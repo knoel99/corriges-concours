@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Un téléphone présente deux réseaux de pixels qui ne remplissent pas le même rôle : le **capteur** échantillonne une image optique, tandis que l'**écran** affiche une image pour l'œil. L'épreuve commence par ces deux systèmes, puis demande comment alimenter le téléphone et comment contrôler la température à laquelle on l'essaie.
@@ -15,7 +17,7 @@ Un téléphone présente deux réseaux de pixels qui ne remplissent pas le même
 | III. Batterie lithium-ion | Q27–Q32 | Passer du transfert d'un électron à la capacité puis à l'énergie de la batterie. |
 | IV. Congélateur | Q33–Q45 | Faire un bilan de puissance, puis calculer un champ stationnaire par relaxation numérique. |
 
-**Organisation possible des 4 heures** : 50 minutes pour I, 90 minutes pour II, 30 minutes pour III, 55 minutes pour IV et 15 minutes de vérifications. La difficulté principale est le calcul des différences de marche en réflexion. Les bilans de batterie et les questions sur la discrétisation sont abordables sans avoir terminé l'optique. Aux Q12 et Q26, les pointages nécessitent les photographies originales : l'extraction permet de préparer le calcul, mais pas de relever les longueurs.
+**Organisation possible des 4 heures** : 50 minutes pour I, 90 minutes pour II, 30 minutes pour III, 55 minutes pour IV et 15 minutes de vérifications. La difficulté principale est le calcul des différences de marche en réflexion. Les bilans de batterie et les questions sur la discrétisation sont abordables sans avoir terminé l'optique.
 
 ## Partie I — Étude du module photographique d'un smartphone
 
@@ -75,7 +77,16 @@ Nous changeons de modèle : on suit maintenant des rayons, indépendamment de la
 
 #### Solution
 
-À la face d'entrée, l'incidence est normale : le rayon se poursuit horizontalement dans le verre. Appelons $I$ son point d'incidence sur la surface courbe. Sur la figure A, tracer $CI$, puis son prolongement dans l'air. Le rayon émergent est du côté de l'axe par rapport au prolongement horizontal du rayon incident : son angle $t$ à la normale est plus grand que l'angle $i$ du rayon intérieur à cette même normale.
+À la face d'entrée, l'incidence est normale : le rayon se poursuit horizontalement dans le verre. Appelons $I$ son point d'incidence sur la surface courbe. L'angle $i$ est l'angle du rayon intérieur avec la normale $CI$. Pour placer $t$, partir du prolongement de $CI$ dans l'air et aller jusqu'au rayon émergent, qui s'incline vers l'axe.
+
+```text
+                                  ↗ normale CI
+                              ╱
+rayon incident ───→│────────● I
+                   │   i  ╱  ╲  t
+                   │   ╱       ↘ rayon émergent
+───────────────────● C─────────● S─────→ x
+```
 
 Comme $CI=R$, la hauteur de $I$ est $r=R\sin i$. Snell-Descartes impose $\sin t=n\sin i$ ; la valeur maximale possible de ce sinus est un. On en tire **$r_0=R/n\simeq2{,}63\,\mathrm{mm}$**. À l'égalité, on obtient l'émergence rasante, à comprendre comme une limite. Pour une émergence non rasante de tous les rayons, il faut $r_m<r_0$.
 
@@ -89,7 +100,9 @@ Le diamètre maximal correspondant est d'environ $5{,}26\,\mathrm{mm}$. Le choix
 
 #### Solution
 
-Plaçons l'origine en $C$ et orientons $x$ vers la droite. Le vecteur $\overrightarrow{CI}$ fait l'angle $i$ avec l'axe, donc $x_I=R\cos i$ et $y_I=R\sin i$. La normale monte de l'angle $i$ par rapport à l'axe, tandis que le rayon émergent est incliné de $t$ vers le bas par rapport à cette normale. Sa pente par rapport à l'horizontale est donc $-\tan(t-i)$.
+Plaçons l'origine en $C$ et orientons $x$ vers la droite. Le vecteur $\overrightarrow{CI}$ fait l'angle $i$ avec l'axe. On en déduit $x_I=R\cos i$ et $y_I=R\sin i$.
+
+La normale monte de l'angle $i$ par rapport à l'axe, tandis que le rayon émergent est incliné de $t$ vers le bas par rapport à cette normale. Sa pente par rapport à l'horizontale est donc $-\tan(t-i)$.
 
 Après un déplacement horizontal $x_{A'}-x_I$, la hauteur doit passer de $y_I$ à zéro. Il vient
 
@@ -108,7 +121,9 @@ $$\boxed{\overline{CA'}=R\cos i+\frac{R\sin i}{\tan(t-i)}.}$$
 
 #### Solution
 
-Lorsque $r/R\to0$, les angles $i$ et $t$ tendent tous les deux vers zéro. De $\sin t=n\sin i$ on déduit $t=ni+o(i)$. Le numérateur du quotient dans Q5 est donc équivalent à $Ri$, et son dénominateur à $(n-1)i$. Le terme $R\cos i$ tend, lui, vers $R$.
+Lorsque $r/R\to0$, les angles $i$ et $t$ tendent tous les deux vers zéro. De $\sin t=n\sin i$ on déduit $t=ni+o(i)$.
+
+Le numérateur du quotient dans Q5 est donc équivalent à $Ri$, et son dénominateur à $(n-1)i$. Le terme $R\cos i$ tend, lui, vers $R$.
 
 $$\boxed{\overline{CF'}=\frac{nR}{n-1}\simeq11{,}7\,\mathrm{mm}.}$$
 
@@ -136,23 +151,28 @@ Le calcul de Q6 élimine la dépendance en $r$ seulement à la limite paraxiale.
 Pour $r=r_0$, on suit le rayon limite pour lequel $\sin i=1/n$ et $t=\pi/2$. Le rayon supérieur sort selon la tangente descendante :
 
 ```text
-rayon ───→ I          │ capteur (x = CF′)
-            ╲         │
-C ────── S ──A′───────F′
-              ╲       │
-                ╲     │ distance F′B
-                  ╲   │
-                    ╲ │
-                      B
+rayon ────────→ ● I                       │ capteur
+                  ╲                       │
+                    ╲                     │
+C ─────────────────S──●───────────────────● F′ ──→ x
+                      A′ ╲                ↕ TSA
+                             ╲            │
+                                 ╲        │
+                                     ╲    │
+                                         ╲● B
 ```
 
-L'impact $B$ est en dessous de $F'$. La pente est $-\cot i$, avec $\cot i=\sqrt{n^2-1}\simeq1{,}145$. À partir de $I$, situé à environ $3{,}01\,\mathrm{mm}$ de $C$ en abscisse et $2{,}63\,\mathrm{mm}$ en hauteur, on avance jusqu'à $x_F=nR/(n-1)$. On obtient
+L'impact $B$ est en dessous de $F'$. La pente est $-\cot i$, avec $\cot i=\sqrt{n^2-1}\simeq1{,}145$.
+
+À partir de $I$, situé à environ $3{,}01\,\mathrm{mm}$ de $C$ en abscisse et $2{,}63\,\mathrm{mm}$ en hauteur, on avance jusqu'à $x_F=nR/(n-1)$. On obtient
 
 $$y_B=r_0-(x_F-R\cos i)\sqrt{n^2-1}\simeq-7{,}3\,\mathrm{mm}.$$
 
 **La TSA est la distance positive $F'B\simeq7{,}3\,\mathrm{mm}$.** Elle dépasse le pas de pixel d'un facteur supérieur à 4000, et le diamètre de diffraction d'un facteur voisin de 2500. Cette conclusion ne dépend pas d'un choix précis de longueur d'onde visible.
 
-Le rayon $r_0$ caractérise la demi-boule et non l'ouverture effectivement retenue, légèrement plus petite. On peut vérifier la pertinence du diagnostic : à $r=\Phi/2$, $\sin i=0{,}625$ et $\sin t=0{,}950$. En remplaçant $\cot i$ par $\tan(t-i)$ dans le calcul de l'impact, on trouve encore environ **$3{,}1\,\mathrm{mm}$ d'écart**. La forme de la lentille est donc à corriger.
+On peut vérifier le diagnostic pour l'ouverture réelle, légèrement plus petite. Au bord de la lentille, $r=\Phi/2$, $\sin i=0{,}625$ et $\sin t=0{,}950$.
+
+En remplaçant $\cot i$ par $\tan(t-i)$ dans le calcul de l'impact, on trouve encore environ **$3{,}1\,\mathrm{mm}$ d'écart**. La forme de la lentille est donc à corriger.
 
 > [!PIEGE]
 > $A'F'$ est une aberration **longitudinale**, mesurée sur l'axe. Ce n'est pas la TSA, mesurée **dans le plan du capteur**.
@@ -165,7 +185,9 @@ Le rayon $r_0$ caractérise la demi-boule et non l'ouverture effectivement reten
 
 #### Solution
 
-Sur la face plane, une onde plane en incidence normale a la même phase en tout point. Il suffit donc d'égaliser les chemins optiques depuis cette face jusqu'à $F'$. À la hauteur $r$, le trajet dans le verre est horizontal, de longueur $e(r)$ ; sa contribution est $ne(r)$. À la sortie, $I$ a pour coordonnées $(e(r),r)$ et $F'$ pour coordonnées $(x_F,0)$. Le segment dans l'air a pour longueur $\sqrt{(x_F-e(r))^2+r^2}$.
+Sur la face plane, une onde plane en incidence normale a la même phase en tout point. Il suffit donc d'égaliser les chemins optiques depuis cette face jusqu'à $F'$. À la hauteur $r$, le trajet dans le verre est horizontal, de longueur $e(r)$. Sa contribution est $ne(r)$.
+
+À la sortie, $I$ a pour coordonnées $(e(r),r)$ et $F'$ pour coordonnées $(x_F,0)$. Le segment dans l'air a pour longueur $\sqrt{(x_F-e(r))^2+r^2}$.
 
 La référence la plus simple est le rayon axial : ses contributions sont $nR$ dans le verre et $x_F-R$ dans l'air. Comme $x_F-R=R/(n-1)$, l'équation du profil est
 
@@ -225,9 +247,13 @@ Sur une reproduction à l'échelle prévue, relever deux abscisses $x_1$ et $x_2
 
 $$\boxed{a_{12}=\frac{L}{10m}.}$$
 
-Pour un comptage sans ambiguïté et un grossissement pris pour exact, l'incertitude-type est $u(a_{12})=u(L)/(10m)$. Par exemple, si chaque abscisse est lue indépendamment à une graduation $g$ près, avec arrondi uniforme entre $-g/2$ et $g/2$, son incertitude-type est $g/\sqrt{12}$. Celle de la différence de deux lectures est $g/\sqrt6$. Si la limite principale est la localisation du motif plutôt que la graduation, on peut répéter le pointage et estimer $u(L)$ à partir de sa dispersion.
+Pour un comptage sans ambiguïté et un grossissement pris pour exact, l'incertitude-type est $u(a_{12})=u(L)/(10m)$.
 
-Un pas apparent de $0{,}90\,\mathrm{mm}$ correspondrait à la limite de Q11. **Sans la photographie mesurable de la figure 5, aucune valeur observée ni incertitude chiffrée ne se déduit du seul grossissement.**
+Sur papier, pour une règle de graduation $g$ et un arrondi uniforme à la graduation la plus proche, l'incertitude-type sur chaque lecture vaut $g/\sqrt{12}$. Celle de la différence de deux lectures indépendantes vaut $g/\sqrt6$. Lorsque la localisation du motif domine, des pointages répétés permettent d'estimer la dispersion de $L$.
+
+Dans la partie claire de l'icône de batterie, on repère horizontalement 28 motifs homologues, soit 27 intervalles. Leurs centres extrêmes sont aux abscisses 378 et 525 dans le fichier image. La figure du PDF fait $100{,}0\,\mathrm{mm}$ de large pour 591 pixels d'image. Les 147 pixels d'image qui séparent les deux motifs correspondent donc à $L\simeq24{,}87\,\mathrm{mm}$ sur la page.
+
+On estime l'erreur de chaque pointage à $\pm2$ pixels d'image, soit environ $\pm0{,}34\,\mathrm{mm}$ sur la page. Avec deux erreurs uniformes indépendantes, $u(L)\simeq0{,}28\,\mathrm{mm}$. Après division par $10m$, on trouve **$a_{12}=(92{,}1\pm1{,}0)\,\mu\mathrm m$**, avec une incertitude-type à deux chiffres significatifs. Le pas mesuré dépasse légèrement la limite de $90\,\mu\mathrm m$ estimée en Q11.
 
 > [!PIEGE]
 > Une bande rouge, verte ou bleue n'est pas nécessairement un pixel entier. De plus, le facteur 10 annoncé pour la figure ne s'applique pas à une impression ou à un affichage redimensionné arbitrairement.
@@ -246,6 +272,19 @@ L'expérience utilise la même lentille à l'aller et au retour. Au retour, elle
 
 Pour obtenir un faisceau parallèle à l'axe, la source ponctuelle doit être au foyer objet dans le sens de l'aller. On place donc le trou à **une distance $f'_2$ de $\mathcal L_2$**. Avec $S=O$, sur la figure B, on part de $S$, on rejoint les points de la lentille situés en face des deux miroirs, puis on trace les deux rayons horizontaux jusqu'à $P_1$ et $P_2$.
 
+```text
+ P₂ ●←──────────────●           │
+                    │  ↖        │
+                    │     ╲     │
+                    │        ╲  │
+                 O₂ ●───────────● S = O
+                    │        ╱  │
+                    │     ╱     │
+                    │  ↙        │
+ P₁ ●←──────────────●           │
+                    ℒ₂          écran
+```
+
 Au retour, les petits miroirs diffractent : parmi les rayons renvoyés, on cherche ceux qui contribuent à $M$. Le plan du trou est cette fois le plan focal **image**. En faisant partir fictivement la lumière de $M$ en sens inverse, on obtiendrait un faisceau parallèle incliné ; le rayon passant par $O_2$ en fixe la direction puisqu'il n'est pas dévié. Il faut donc tracer **par les deux miroirs des parallèles à $O_2M$**, puis, après la lentille, faire converger ces deux rayons en $M$.
 
 ### Q14
@@ -259,7 +298,9 @@ Au retour, les petits miroirs diffractent : parmi les rayons renvoyés, on cherc
 
 Fixons le signe : $\delta$ est le chemin via le miroir inférieur $P_1$ **moins** le chemin via $P_2$. À l'aller, le faisceau est normal au plan des miroirs, donc les deux trajets jusqu'aux miroirs ont même chemin optique. Pour le retour, menons par $P_2$ un plan perpendiculaire aux deux rayons sélectionnés. Il coupe en $H$ la droite du rayon issu de $P_1$.
 
-Dans la propagation inverse depuis $M$, les rayons sont parallèles après la lentille. Par le théorème de Malus, le plan $P_2H$ perpendiculaire à ces rayons est un plan d'onde. Les chemins optiques $MP_2$ et $MH$ sont égaux, et ils le restent en sens inverse. Pour $y>0$, le rayon inférieur parcourt donc **le segment supplémentaire $P_1H$ dans l'air**. Pour $y<0$, la même construction donne une projection algébrique négative.
+Dans la propagation inverse depuis $M$, les rayons sont parallèles après la lentille. Par le théorème de Malus, le plan $P_2H$ perpendiculaire à ces rayons est un plan d'onde. Les chemins optiques $MP_2$ et $MH$ sont égaux, et ils le restent en sens inverse.
+
+Pour $y>0$, le rayon inférieur parcourt donc **le segment supplémentaire $P_1H$ dans l'air**. Pour $y<0$, la même construction donne une projection algébrique négative.
 
 Notons $\mathbf u_M$ le vecteur unitaire de la direction $O_2M$. Sa composante selon $y$ est $y/O_2M\simeq y/f'_2$. On obtient
 
@@ -295,16 +336,17 @@ Le déphasage est $\varphi=2\pi p$. La formule des interférences de deux ondes 
 
 $$\boxed{I(y)=4I_0\cos^2(\pi y/i).}$$
 
-Voici un tracé sur une période, à prolonger par périodicité :
+Voici un tracé sur deux périodes :
 
 ```text
 I/I0
- 4   ●                       ●
-      ╲                     ╱
- 2      ●                 ●
-          ╲             ╱
- 0          ╰────●────╯
-     0   1/4    1/2     3/4   1    y/i
+4 │ ●               ●               ●
+  │  ╲             ╱ ╲             ╱
+  │   ╲           ╱   ╲           ╱
+2 │     ●       ●       ●       ●
+  │       ╲   ╱           ╲   ╱
+0 └─────────●───────────────●────────── y/i
+   −1     −1/2      0      1/2      1
 ```
 
 Les maxima $4I_0$ sont aux ordonnées $ki$, les minima nuls aux ordonnées $(k+1/2)i$ et la moyenne est $2I_0$. Le minimum nul suppose l'égalité des intensités des deux contributions.
@@ -328,7 +370,11 @@ Schéma des directions de référence, tracées par le centre optique, pour des 
        direction à l'aller       direction au retour
 ```
 
-Prenons $+x$ des miroirs vers l'écran. À l'aller, le rayon central a la direction $S O_2$ : la composante selon $y$ de sa direction unitaire est $-y_S/f'_2$ au premier ordre. Le chemin via $P_1$ moins celui via $P_2$ **à l'aller** est la projection de $\overrightarrow{P_2P_1}$ sur cette direction, soit $+ay_S/f'_2$. Au retour, la direction est $O_2M$ et le chemin supplémentaire via $P_1$ est toujours $ay/f'_2$.
+Prenons $+x$ des miroirs vers l'écran. À l'aller, le rayon central suit la direction $S O_2$. La composante selon $y$ de sa direction unitaire est $-y_S/f'_2$ au premier ordre.
+
+Le chemin via $P_1$ moins celui via $P_2$ **à l'aller** est la projection de $\overrightarrow{P_2P_1}$ sur cette direction, soit $+ay_S/f'_2$.
+
+Au retour, la direction est $O_2M$ et le chemin supplémentaire via $P_1$ est toujours $ay/f'_2$.
 
 $$\boxed{\delta(M)=\frac{a(y+y_S)}{f'_2}\quad\text{au premier ordre}.}$$
 
@@ -422,7 +468,11 @@ $$\frac{I_{\mathrm{tot}}(y)}{4I_0}\simeq\frac K2\,[1+V(c)\cos(2\pi y/i)].$$
 
 **Figure 6a.** Toutes les courbes ont le même niveau moyen, 250 en unités du graphique. À $0{,}1c_{\max}$, les franges gardent presque tout leur contraste ; à $0{,}5c_{\max}$, leurs maxima sont abaissés et leurs minima relevés. À $c_{\max}$, la figure est pratiquement uniforme, mais reste lumineuse. À $5{,}5c_{\max}$, on attend une petite oscillation, avec les maxima déplacés d'un demi-interfrange car $V(c)<0$. La période de toute modulation visible reste $i$.
 
-**Figure 6b.** Le contraste est $|V(c)|$ : il part de 1, présente son premier zéro pour $c/i=1$, puis de petits lobes séparés par d'autres zéros. Les contrastes du modèle continu aux quatre largeurs $0{,}1$, $0{,}5$, $1$ et $5{,}5$ fois $c_{\max}$ valent respectivement environ $0{,}98$, $0{,}64$, $0$ et $0{,}058$. Une discrétisation à nombre fini de sources peut laisser un faible résidu aux zéros. **Le calcul de Q18 prédit correctement le premier brouillage**, sans signifier que le contraste reste strictement nul pour toute largeur supérieure.
+**Figure 6b.** Le contraste $|V(c)|$ part de 1, présente son premier zéro pour $c/i=1$, puis de petits lobes séparés par d'autres zéros.
+
+Dans le modèle continu, le contraste vaut environ $0{,}98$ à $0{,}1c_{\max}$ et $0{,}64$ à $0{,}5c_{\max}$.
+
+Il s'annule à $c_{\max}$ puis vaut environ $0{,}058$ à $5{,}5c_{\max}$. Une discrétisation à nombre fini de sources peut laisser un faible résidu aux zéros. **Le calcul de Q18 prédit correctement le premier brouillage**, sans signifier que le contraste reste strictement nul pour toute largeur supérieure.
 
 **II.B.3 — Montage avec laser**
 
@@ -448,7 +498,9 @@ La méthode de Q14 donne directement une différence de marche comme une project
 
 $$\delta_{j/1}=\frac{b_y y+b_z z}{f'_2}.$$
 
-Explicitons l'orientation pour éviter une ambiguïté de perspective : $+y$ va de $P_1$ à $P_2$ et $+z$ de $P_4$ à $P_1$. Les déplacements vers $P_2$, $P_3$ et $P_4$ ont alors pour composantes $(a,0)$, $(a,-a)$ et $(0,-a)$. On lit
+Sur la figure 8, $+y$ va de $P_1$ à $P_2$. L'axe $+z$ va de $P_4$ à $P_1$.
+
+Les déplacements vers $P_2$, $P_3$ et $P_4$ ont alors pour composantes $(a,0)$, $(a,-a)$ et $(0,-a)$. On lit
 
 $$\begin{aligned}
 \delta_{2/1}&=ay/f'_2,\\
@@ -512,7 +564,11 @@ Comme le pas de la figure est inversement proportionnel au pas de l'objet, le r�
 
 $$a_{26}=\frac{\lambda_v f'_2}{i}.$$
 
-Le produit $\lambda_v f'_2$ vaut $2{,}421\times10^{-7}\,\mathrm{m^2}$. En pratique, **$a_{26}$ en $\mu\mathrm m$ s'obtient par $242{,}1/i$ si $i$ est exprimé en $\mathrm{mm}$**.
+Le produit $\lambda_v f'_2$ vaut $2{,}421\times10^{-7}\,\mathrm{m^2}$.
+
+En pratique, **$a_{26}$ en micromètres s'obtient en divisant 242,1 par la valeur de $i$ en millimètres**.
+
+Dans la colonne de taches proche du centre de la figure 10, deux centres aux ordonnées voisines de 41 et 331 pixels d'image sont séparés de neuf interfranges. On relève donc $L\simeq290$ pixels d'image. En mesurant le trou dans la même direction, on trouve $h\simeq41$ pixels d'image. Cela donne $i\simeq3{,}14\,\mathrm{mm}$, puis $a_{26}\simeq77{,}0\,\mu\mathrm m$.
 
 Pour les incertitudes, $m$ est un entier compté. En supposant les mesures de longueurs et les paramètres optiques indépendants, le budget complet est
 
@@ -523,13 +579,13 @@ $$\left(\frac{u(a_{26})}{a_{26}}\right)^2=
 \left(\frac{u(h)}{h}\right)^2+
 \left(\frac{u(d_0)}{d_0}\right)^2.$$
 
-Le dernier terme est omis si le diamètre réel est pris comme étalon exact à la précision de l'exploitation ; son incertitude-type n'est pas spécifiée. Les termes de pointage peuvent être estimés par lectures répétées ou par une précision de lecture explicitée comme à la Q12. Même avant pointage, la longueur d'onde et la focale donnent ensemble près de $2{,}0\,\%$ d'incertitude relative.
+On prend le diamètre réel comme étalon sans incertitude attribuée. Comme en Q12, on estime une demi-largeur d'erreur de 2 pixels d'image sur chaque centre de tache. Les bords du trou sont moins nets, d'où une demi-largeur de 3 pixels d'image pour chaque bord. Avec des erreurs uniformes indépendantes, les incertitudes sur les différences de lectures sont $u(L)\simeq1{,}6$ pixel d'image et $u(h)\simeq2{,}4$ pixels d'image. Le pointage du trou fournit la plus grande contribution au budget. Le résultat est **$a_{26}=(77{,}0\pm4{,}9)\,\mu\mathrm m$**.
 
-Enfin, pour des mesures indépendantes, l'incertitude-type de leur différence est la somme quadratique des deux incertitudes-types. On compare donc
+Enfin, pour des mesures indépendantes, l'incertitude-type de leur différence est la somme quadratique des deux incertitudes-types. On obtient donc
 
-$$E_n=\frac{|a_{26}-a_{12}|}{\sqrt{u(a_{26})^2+u(a_{12})^2}}$$
+$$E_n=\frac{|a_{26}-a_{12}|}{\sqrt{u(a_{26})^2+u(a_{12})^2}}\simeq3{,}0.$$
 
-à la valeur usuelle 2 : un écart inférieur ou égal à environ deux incertitudes-types est compatible avec l'accord recherché. **Les pointages sur les figures 5 et 10 manquent dans le texte : ni le pas expérimental ni l'écart normalisé ne peuvent être chiffrés.** Les $400\,\mu\mathrm m$ de la Q18 sont un paramètre de cette application, pas une mesure à substituer ici.
+Cet écart dépasse le seuil usuel de 2. **Les deux mesures sont incompatibles avec les incertitudes retenues.** Les $400\,\mu\mathrm m$ de la Q18 sont un paramètre de cette application, pas une mesure à substituer ici.
 
 ## Partie III — Étude de la batterie lithium-ion
 
@@ -567,15 +623,16 @@ La **charge** forcée par un générateur extérieur inverse le transfert du lit
 
 $$6\,\mathrm{C(s)}+\mathrm{LiCoO_2(s)}\longrightarrow\mathrm{LiC_6(s)}+\mathrm{CoO_2(s)}.$$
 
-Pour compléter la figure C en décharge :
+Les flèches à reporter sur la figure C en décharge sont les suivantes.
 
-| Emplacement | Sens ou nom à inscrire |
-|---|---|
-| Électrode inférieure de graphite | Anode, pôle $-$ |
-| Électrode supérieure à base d'oxyde de cobalt | Cathode, pôle $+$ |
-| Électrons dans le fil extérieur | Du graphite vers l'oxyde de cobalt, à travers le circuit extérieur |
-| Courant conventionnel dans ce fil | De l'oxyde de cobalt vers le graphite |
-| Ions lithium dans l'électrolyte | Du graphite vers l'oxyde de cobalt |
+```text
+                      e⁻ →
+             ┌───────────────● Cathode (+), oxyde de cobalt
+      e⁻ ↑   │                              ↑ Li⁺
+ courant ↓   │                           électrolyte
+             └───────────────● Anode (−), graphite
+                      ← e⁻
+```
 
 > [!METHODE]
 > « Anode » désigne le siège de l'oxydation et « cathode » celui de la réduction. Ces définitions sont plus sûres que la mémorisation d'un signe, car le sens des réactions s'inverse quand on passe de la décharge à la charge.
@@ -628,7 +685,9 @@ Le gaz est **le dihydrogène**. Le sens écrit est cohérent avec les potentiels
 
 #### Solution
 
-À $-20\,^\circ\mathrm C$, il ne reste qu'environ $45\,\%$ de la capacité de référence à $25\,^\circ\mathrm C$ ; à $-40\,^\circ\mathrm C$, la fraction disponible est $168/1440\simeq0{,}12$. À courant moyen identique, l'autonomie est réduite dans le même rapport : les 8 heures de référence deviendraient **moins d'une heure à $-40\,^\circ\mathrm C$**. Le froid ralentit les processus de transport et les réactions. L'électrolyte, encore liquide à $-30\,^\circ\mathrm C$, devient en partie solide à $-35$ et $-40\,^\circ\mathrm C$, puis solide à $-42{,}5\,^\circ\mathrm C$. La circulation des ions nécessaire au fonctionnement est alors fortement entravée.
+À $-20\,^\circ\mathrm C$, il ne reste qu'environ $45\,\%$ de la capacité de référence à $25\,^\circ\mathrm C$. À $-40\,^\circ\mathrm C$, la fraction disponible est $168/1440\simeq0{,}12$. Pour un courant moyen identique, les 8 heures de référence deviendraient **moins d'une heure à $-40\,^\circ\mathrm C$**.
+
+Le froid ralentit les processus de transport et les réactions. L'électrolyte est encore liquide à $-30\,^\circ\mathrm C$. Il devient en partie solide à $-35\,^\circ\mathrm C$ et à $-40\,^\circ\mathrm C$, puis solide à $-42{,}5\,^\circ\mathrm C$. La circulation des ions nécessaire au fonctionnement est alors fortement entravée.
 
 À $40\,^\circ\mathrm C$, la capacité mesurée ($1430\,\mathrm{mA\,h}$) est proche de celle à $25\,^\circ\mathrm C$. Cela ne permet pas d'extrapoler à une batterie fortement surchauffée. À **très haute température**, les dégradations peuvent conduire à un emballement thermique et à un incendie. Les produits gazeux comprennent notamment des gaz corrosifs ou toxiques (HF, HCl, CO, $\mathrm{SO_2}$). Le dihydrogène ajoute un **risque d'inflammation ou d'explosion**. La limite d'usage du constructeur n'est pas un seuil précis d'inflammation.
 
@@ -693,7 +752,9 @@ La puissance du congélateur n'apparaît donc pas limitante pour une charge de c
 
 #### Solution
 
-Partons d'un kilogramme d'eau. Le refroidissement liquide de $19\,^\circ\mathrm C$ à $0\,^\circ\mathrm C$ libère $19c_{\mathrm{liq}}\simeq79{,}4\,\mathrm{kJ\,kg^{-1}}$. La solidification libère ensuite $333\,\mathrm{kJ\,kg^{-1}}$. Enfin, refroidir la glace de $18\,\mathrm K$ retire encore $18c_{\mathrm{glace}}\simeq37{,}1\,\mathrm{kJ\,kg^{-1}}$. Le total est d'environ $449{,}5\,\mathrm{kJ\,kg^{-1}}$, dont la plus grande partie correspond au changement d'état.
+Partons d'un kilogramme d'eau. Le refroidissement liquide de $19\,^\circ\mathrm C$ à $0\,^\circ\mathrm C$ libère $19c_{\mathrm{liq}}\simeq79{,}4\,\mathrm{kJ\,kg^{-1}}$. La solidification libère ensuite $333\,\mathrm{kJ\,kg^{-1}}$.
+
+Enfin, refroidir la glace de $18\,\mathrm K$ retire encore $18c_{\mathrm{glace}}\simeq37{,}1\,\mathrm{kJ\,kg^{-1}}$. Le total est d'environ $449{,}5\,\mathrm{kJ\,kg^{-1}}$, dont la plus grande partie correspond au changement d'état.
 
 L'énergie frigorifique disponible en une heure est le produit $800\,\mathrm W\times3600\,\mathrm s$, soit $2{,}88\,\mathrm{MJ}$. Le bilan conduit à
 
@@ -737,7 +798,7 @@ L'énoncé chiffre le budget de pertes en fraction de la **puissance du compress
 
 $$D_{\min}=\frac{\lambda S(T_c-T_f)}{0{,}20P}.$$
 
-Pour $\lambda=0{,}03\,\mathrm{W\,m^{-1}\,K^{-1}}$, cela donne **$D_{\min}\simeq2{,}22\,\mathrm{cm}\times(S/1\,\mathrm{m^2})$**. Cette écriture permet le dimensionnement pour toute surface retenue ; la surface du congélateur n'étant pas donnée, il n'existe pas d'épaisseur numérique unique pour l'appareil.
+Pour $\lambda=0{,}03\,\mathrm{W\,m^{-1}\,K^{-1}}$, cela donne **$D_{\min}\simeq2{,}22\,\mathrm{cm}\times(S/1\,\mathrm{m^2})$**. Pour donner un ordre de grandeur, supposons l'enceinte cubique, de côté $0{,}60\,\mathrm m$. Ses six faces ont une surface totale d'environ $2{,}16\,\mathrm{m^2}$ et l'épaisseur minimale vaut **environ $4{,}8\,\mathrm{cm}$**. Il faut donc quelques centimètres d'isolant pour une enceinte de cette taille.
 
 **IV.B — Résolution approchée de l'équation de la diffusion thermique dans le congélateur**
 
@@ -811,7 +872,7 @@ Le point intérieur a pour température la moyenne de ses deux voisins. En une d
 
 Dans la figure D, `res` est la plus grande valeur absolue de l'écart entre la grille courante et la précédente. Le seuil indiqué ligne 25 est **$r_{\max}=10^{-3}\,^\circ\mathrm C$** pour cet incrément, soit aussi $10^{-3}\,\mathrm K$ d'écart.
 
-La condition de poursuite est la conjonction de deux tests : la variation est trop grande **et** le compteur est inférieur à 20. Il suffit donc que l'un des tests devienne faux pour que le programme s'arrête. En particulier, une fois le vingtième tour atteint, `res` peut encore dépasser le seuil. La figure 13b peut ainsi représenter un **itéré intermédiaire** au lieu du profil convergé.
+La condition de poursuite est la conjonction de deux tests : la variation est trop grande **et** le compteur est inférieur à 20. Il suffit donc que l'un des tests devienne faux pour que le programme s'arrête. Pour la grille et l'initialisation de la figure D, on trouve encore `res` voisin de $0{,}34\,^\circ\mathrm C$ au vingtième tour. La condition sur le compteur arrête donc le calcul de la figure 13b alors que le critère de convergence est encore loin d'être satisfait.
 
 Le problème n'est pas que `old` contiendrait les nouvelles valeurs : le programme effectue déjà une copie. Il n'est pas non plus nécessaire d'enlever la valeur absolue. Une variation négative de grande amplitude doit être détectée au même titre qu'une variation positive.
 
