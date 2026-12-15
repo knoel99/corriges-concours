@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les exercices 1, 2 et 3 sont communs. Le candidat traite aussi une seule des deux options, A ou B, qu’il indique sur sa copie. Chacun des quatre exercices traités vaut cinq points. La calculatrice avec mode examen actif ou la calculatrice sans mémoire de type collège est autorisée.
@@ -756,7 +758,7 @@ Soit $y$ une fonction dérivable sur $\mathbb R$ et posons $h=y-g$. Par linéari
 
 $$h'(x)+h(x)=\bigl(y'(x)+y(x)\bigr)-\bigl(g'(x)+g(x)\bigr)$$
 
-Comme $g$ vérifie $(E)$, le membre de droite est nul pour tout $x$ exactement lorsque $y$ vérifie $(E)$. Résoudre $(E)$ revient donc à prendre une solution $h$ de l’équation homogène et à lui ajouter $g$. On a $h(x)=\lambda\mathrm{e}^{-x}$ avec $\lambda$ réel. La somme comporte le coefficient $2+\lambda$ devant $\mathrm{e}^{-x}$, qui parcourt tous les réels. Toutes les solutions sont ainsi données par
+Comme $g$ vérifie $(E)$, le membre de droite est nul pour tout $x$ exactement lorsque $y$ vérifie $(E)$. Résoudre $(E)$ revient donc à prendre une solution $h$ de l’équation homogène et à lui ajouter $g$. On a $h(x)=\lambda\mathrm{e}^{-x}$ avec $\lambda$ réel. Dans la somme, le coefficient $2+\lambda$ de $\mathrm{e}^{-x}$ parcourt tous les réels. Toutes les solutions sont ainsi données par
 
 $$\boxed{y(x)=\mathrm{e}^x-x+C\mathrm{e}^{-x}}$$
 
@@ -805,7 +807,7 @@ Pour tout réel $x$, l’exponentielle $\mathrm{e}^{-x}$ est strictement positiv
 
 ## Bilan
 
-- **Suite affine et seuil.** Vérifier le niveau d’équilibre par récurrence, étudier la différence de deux termes consécutifs, puis exprimer l’écart à l’équilibre. Pour un seuil, traduire le mot « strictement » dans le test de boucle ou dans l’inégalité et préciser si le temps est entier ou réel.
+- **Suite affine et seuil.** Montrer par récurrence que le niveau d’équilibre majore la suite, étudier la différence de deux termes consécutifs, puis exprimer l’écart à l’équilibre. Pour un seuil, traduire le mot « strictement » dans le test de boucle ou dans l’inégalité et préciser si le temps est entier ou réel.
 - **Quadrilatère dans l’espace.** Utiliser les mêmes coordonnées pour trouver les intersections, vérifier l’égalité de vecteurs sur deux côtés opposés, comparer les longueurs de deux côtés consécutifs et tester leur orthogonalité.
 - **Probabilités et logarithme.** Construire la loi à partir d’événements indépendants, puis traduire une comparaison d’espérances en une inégalité. Un encadrement d’une racine réelle peut suffire pour décider quels entiers conviennent.
 - **Tangente et équation différentielle.** Distinguer l’ordonnée du point de tangence et la pente de la droite. Après vérification d’une solution particulière, utiliser la différence de deux solutions pour retrouver l’équation homogène.
