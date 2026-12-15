@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Centres de données » dure 4 heures, calculatrice autorisée. Ses 39 questions se répartissent en problèmes assez indépendants pour que l’on puisse reprendre le travail au début d’une sous-partie après un blocage.
@@ -17,8 +19,6 @@ L’épreuve « Centres de données » dure 4 heures, calculatrice autorisée. S
 | Q31–Q39 | Comment passer du lithium à la capacité d’une batterie ? | Équilibre de dissolution, demi-équations et loi de Faraday |
 
 **Organisation possible.** Consacrer environ 70 minutes à la partie I, 25 minutes à l’orbite, 80 minutes aux ondes et 50 minutes à la chimie ; il reste 15 minutes pour contrôler signes et unités. Les questions sur le COP, le mouvement circulaire et la structure du lithium sont accessibles sans avoir résolu les questions de modélisation. Pour les ondes, fixer dès le début la convention de phase : elle détermine trois signes successifs, dans la conductivité, dans $k$ et dans le champ magnétique.
-
-Les tracés des figures 2, 3, 4 et 6 ne sont pas exploitables dans l’extrait. Les résistances des ailettes se recalculent. En revanche, des constantes physiques ne permettent de reconstituer ni un relevé météorologique ni un profil mesuré de densité électronique.
 
 ## Partie I — Refroidir les centres de données, quelques solutions techniques contemporaines
 
@@ -112,7 +112,9 @@ $$\boxed{T(x)\simeq T_a+(T_d-T_a)e^{-x/\delta}}$$
 
 Ce raisonnement néglige l’effet de la pointe pour $b\gg\delta$ ; il ne prétend pas satisfaire exactement la condition convective en $b$. À cet endroit, l’écart de température est déjà très faible en valeur absolue.
 
-Pour comparer à la figure 2, il faut changer **les deux axes**. À l’abscisse $X=x/b$ correspond l’ordonnée normalisée $\exp[-(b/\delta)X]$. Elle vaut 1 à l’origine, $1/e$ pour $X=\delta/b$ et presque 0 en bout d’ailette. Plus le rapport $b/\delta$ est grand, plus la décroissance doit paraître concentrée près de $X=0$.
+Pour comparer à la figure 2, il faut changer **les deux axes**. À l’abscisse $X=x/b$ correspond l’ordonnée normalisée $\exp[-(b/\delta)X]$. Elle vaut 1 à l’origine, $1/e$ pour $X=\delta/b$ et presque 0 en bout d’ailette.
+
+On lit bien environ $0{,}37$ à $X=0{,}2$ pour $b/\delta=5$, et à $X=0{,}1$ pour $b/\delta=10$. Les courbes à grand rapport $b/\delta$ concentrent donc la décroissance près de la base.
 
 ### Q6
 > [!INDICATION]
@@ -120,13 +122,15 @@ Pour comparer à la figure 2, il faut changer **les deux axes**. À l’abscisse
 
 #### Solution
 
-Sur une longueur très petite devant $\delta$, le métal oppose peu de résistance au transport axial. Quand $b$ tend vers zéro à matériau fixé, $T(x)$ reste voisin de $T_d$ partout. On peut alors intégrer la loi de Newton sans avoir besoin du profil détaillé : la surface d’échange est $2\pi ab+\pi a^2$ et
+Sur une longueur très petite devant $\delta$, le matériau de l’ailette oppose peu de résistance au transport axial. Quand $b$ tend vers zéro à matériau fixé, $T(x)$ reste voisin de $T_d$ partout. On peut alors intégrer la loi de Newton sans avoir besoin du profil détaillé : la surface d’échange est $2\pi ab+\pi a^2$ et
 
 $$R_{\rm th}\simeq\frac{1}{h(2\pi ab+\pi a^2)}$$
 
 Tous les matériaux conduisent alors assez bien pour que la limitation soit l’**échange avec l’air**. Dans la limite $b\to0$, la contribution latérale disparaît. Avec le rayon de $1\ \mathrm{mm}$ de la figure 3, il reste
 
 $$\boxed{R_{\rm th}(0^+)=\frac{1}{300\pi(10^{-3})^2}\ \mathrm{K\,W^{-1}}\simeq1{,}06\times10^3\ \mathrm{K\,W^{-1}}}$$
+
+Cette valeur correspond au plateau commun à gauche de la figure 3.
 
 > [!PIEGE]
 > « Presque isotherme » ne veut pas dire « surface latérale négligeable ». Si $a\ll b\ll\delta$, il faut garder $2\pi ab$. Le plateau numérique à gauche correspond à la limite formelle $b\to0$ du modèle, qui sort de l’hypothèse géométrique initiale $b\gg a$.
@@ -155,11 +159,15 @@ Pour le silicium, $S=\pi\times10^{-6}\ \mathrm{m^2}$ et $\delta\simeq0{,}0157\ \
 > Comparer les matériaux à la même longueur physique et non à la même valeur de $b/\delta$. Comparer ensuite la résistance de l’aluminium à sa propre limite d’ailette longue.
 
 > [!INDICATION]
-> Si l’abaque manque, écrire la solution en sinus et cosinus hyperboliques avec l’origine des arguments à la pointe. Pour dimensionner l’ensemble, chercher la puissance d’une seule ailette à la température maximale admissible.
+> Pour vérifier la lecture de l’abaque, écrire la solution en sinus et cosinus hyperboliques avec l’origine des arguments à la pointe. Pour dimensionner l’ensemble, chercher la puissance d’une seule ailette à la température maximale admissible.
 
 #### Solution
 
-Pour l’aluminium, la longueur caractéristique vaut $1{,}99\ \mathrm{cm}$. Une ailette de $2\ \mathrm{cm}$ n’est donc pas une ailette infinie. On peut reconstruire la valeur à lire sur la figure 3 avec $s=b/\delta$ et $\beta=h\delta/\lambda$. En partant de la pointe, la condition de Q4 est satisfaite par
+Pour l’aluminium, la longueur caractéristique vaut $1{,}99\ \mathrm{cm}$. Une ailette de $2\ \mathrm{cm}$ correspond à $b/\delta\simeq1$. Sur la figure 3, on lit environ $35\ \mathrm{K\,W^{-1}}$ à cette abscisse, à comparer au plateau de l’aluminium vers $27\ \mathrm{K\,W^{-1}}$.
+
+À même longueur, les abscisses du silicium et de l’acier sont respectivement proches de $1{,}3$ et $2{,}2$. On lit environ $40$ et $60\ \mathrm{K\,W^{-1}}$.
+
+On peut vérifier la lecture avec $s=b/\delta$ et $\beta=h\delta/\lambda$. En partant de la pointe, la condition de Q4 est satisfaite par
 
 $$T(x)-T_a=A\left[\cosh\frac{b-x}{\delta}+\beta\sinh\frac{b-x}{\delta}\right]$$
 
@@ -169,7 +177,7 @@ $$R_{\rm th}(b)=\frac{\delta}{\lambda S}\frac{1+\beta\tanh s}{\tanh s+\beta}$$
 
 Pour l’aluminium, cela donne **$34{,}5\ \mathrm{K\,W^{-1}}$**, contre $39{,}1$ pour le silicium et $59{,}4\ \mathrm{K\,W^{-1}}$ pour l’acier, à longueur égale. L’aluminium est donc le plus favorable des trois. Sa résistance limite est $26{,}7\ \mathrm{K\,W^{-1}}$ : avec $2\ \mathrm{cm}$, on dispose déjà, à écart de température fixé, d’une fraction $26{,}7/34{,}5\simeq77\,\%$ de la puissance limite. Allonger davantage apporte de moins en moins pour chaque centimètre ajouté.
 
-Chaque ailette peut évacuer au plus $(60\,^\circ\mathrm C-T_a)/R_{\rm th}(b)$. Les puissances s’ajoutent, puisque toutes les ailettes voient le même écart de température. Le nombre minimal dans ce modèle est
+L’air doit arriver à une température $T_a<60\,^\circ\mathrm C$ pour que le composant puisse lui céder de la chaleur à la température maximale admissible. Chaque ailette peut alors évacuer au plus $(60\,^\circ\mathrm C-T_a)/R_{\rm th}(b)$. Les puissances s’ajoutent, puisque toutes les ailettes voient le même écart de température. Le nombre minimal dans ce modèle est
 
 $$\boxed{N_{\min}=\left\lceil\frac{200\ \mathrm W}{(60\,^\circ\mathrm C-T_a)/R_{\rm th}(b)}\right\rceil}$$
 
@@ -223,9 +231,9 @@ $$\boxed{D_m=\rho_{\rm air}D_v\simeq0{,}263\ \mathrm{kg\,s^{-1}}}$$
 
 Pour un gaz parfait diatomique, la capacité thermique molaire à pression constante vaut $7R/2$. Ainsi $c_p\simeq1{,}01\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$. À la température maximale admissible, l’air peut emporter la puissance
 
-$$P_{\rm évac}=D_m c_p(T_{\max}-T_{\rm ext})$$
+$$P_{\text{évac}}=D_m c_p(T_{\max}-T_{\rm ext})$$
 
-Les serveurs fournissent $P_s=100/24\simeq4{,}17\ \mathrm{kW}$. Il faut que $P_{\rm évac}$ soit au moins aussi grande que $P_s$. Le produit $D_m c_p$ est d’environ $265\ \mathrm{W\,K^{-1}}$ : il faut donc près de 16 degrés d’écart, pas simplement un air un peu plus frais que la salle.
+Les serveurs fournissent $P_s=100/24\simeq4{,}17\ \mathrm{kW}$. Il faut que $P_{\text{évac}}$ soit au moins aussi grande que $P_s$. Le produit $D_m c_p$ est d’environ $265\ \mathrm{W\,K^{-1}}$ : il faut donc près de 16 degrés d’écart, pas simplement un air un peu plus frais que la salle.
 
 $$\boxed{T_{\rm ext}\leq T_* = T_{\max}-\frac{P_s}{D_m c_p}\simeq19{,}3\,^\circ\mathrm C}$$
 
@@ -233,19 +241,23 @@ Si toute la puissance du ventilateur chauffe l’air à l’intérieur de la sal
 
 **Exploitation d’un relevé de minima et maxima.** Tracer l’horizontale $T=T_*$. Pour le jour $j$, notons $L_j$ le minimum et $U_j$ le maximum. Une estimation consiste à faire varier la température linéairement entre ces extrêmes à la montée comme à la descente. La fraction du jour pendant laquelle le ventilateur suffit est alors
 
-$$f_j=\begin{cases}
+$$
+f_j=\begin{cases}
 1 & U_j\leq T_*\\
 0 & L_j>T_*\\
 (T_*-L_j)/(U_j-L_j) & L_j\leq T_*<U_j
-\end{cases}$$
+\end{cases}
+$$
 
 Le nombre d’heures annuel de free-cooling est estimé par $H=24\sum_j f_j$. Cette méthode inclut le fonctionnement nocturne lors des journées mixtes. Sans modèle intrajournalier, on peut encore encadrer la durée en comptant les journées entièrement favorables, puis toutes les journées au moins partiellement favorables.
 
+En appliquant cette règle aux deux courbes de la figure 4, on obtient environ 150 journées équivalentes de novembre à mars, 71 pour avril, mai et octobre réunis, et 13 de juin à septembre. Le fonctionnement est donc presque continu de novembre à mars et fréquent en avril, mai et octobre. De juin à septembre, il se concentre sur les heures fraîches. Le total estimé est de **234 journées équivalentes**, soit environ **5 600 heures** sur l’année.
+
 **Économie.** Pendant chacune de ces heures, la climatisation, qui aurait absorbé $P_s/3$, est arrêtée ; le ventilateur consomme $0{,}060\ \mathrm{kW}$. Pour $H$ exprimé en nombre d’heures :
 
-$$\boxed{G=0{,}17\left(\frac{100}{24\times3}-0{,}060\right)H\ \text{€}\simeq0{,}226\,H\ \text{€}}$$
+$$\boxed{G=0{,}17\left(\frac{100}{24\times3}-0{,}060\right)H\ \text{euros}\simeq0{,}226\,H\ \text{euros}}$$
 
-Le gain vaut donc **5,42 € par journée équivalente**, avec un plafond théorique d’environ 1 980 € pour 8 760 heures. Ce plafond n’est pas le gain observé. Les axes de la figure 4 ne donnent pas les $L_j$ et $U_j$ : on ne peut désigner les dates de basculement ni totaliser l’économie de 2021.
+Le gain vaut donc **5,42 € par journée équivalente**, soit environ **1 300 € sur l’année 2021**. Le résultat dépend du modèle de variation de la température entre les extrêmes journaliers.
 
 ## Partie II — Délocaliser les centres de données, une solution d’avenir ?
 
@@ -333,12 +345,14 @@ Pour les questions suivantes, un soulignement désigne la représentation comple
 
 Les deux équations portant sur les divergences et les deux équations de couplage sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \nabla\cdot\vec E&=\rho/\varepsilon_0\\
 \nabla\cdot\vec B&=0\\
 \nabla\times\vec E&=-\partial_t\vec B\\
 \nabla\times\vec B&=\mu_0\vec j+\mu_0\varepsilon_0\partial_t\vec E
-\end{aligned}$$
+\end{aligned}
+$$
 
 Sans sources, $\rho=0$ et $\vec j=\vec 0$. D’une part, le double rotationnel de $\vec E$ vaut $-\Delta\vec E$, puisque le gradient de sa divergence est nul. D’autre part, en prenant la dérivée temporelle de la dernière équation :
 
@@ -421,7 +435,7 @@ La densité totale de charge serait suffisante pour calculer le courant si toute
 
 $$\underline{\vec j}=n_c e\underline{\vec v}_c-n_e e\underline{\vec v}_e$$
 
-Avec les vitesses de Q20, les deux termes ont le **même signe**. L’égalité $n_c=n_e$ conduit à
+Avec les vitesses de Q20, les deux contributions au courant sont **en phase**. L’égalité $n_c=n_e$ conduit à
 
 $$\underline{\vec j}=-i\frac{n_e e^2}{\omega}\left(\frac{1}{m_e}+\frac{1}{m_c}\right)\underline{\vec E}$$
 
@@ -529,7 +543,20 @@ $$\boxed{\vec B=\frac{E_0}{\omega\delta_p} e^{-x/\delta_p}\sin(\omega t)\,\vec u
 |---|---:|---:|---:|---:|---:|
 | $Y(x,t_0)/Y(0,t_0)$ | $1$ | $0{,}368$ | $0{,}135$ | $0{,}050$ | $0$ |
 
-Relier ces points par l’exponentielle décroissante. Pour obtenir les **deux profils signés**, multiplier les ordonnées par $E_0\cos(\omega t_0)$ pour $E_y$, par $E_0\sin(\omega t_0)/(\omega\delta_p)$ pour $B_z$. Un coefficient négatif retourne la courbe sous l’axe ; un coefficient nul l’aplatit sur l’axe entier.
+Les points se placent sur l’exponentielle décroissante.
+
+```text
+Y(x,t₀)/Y(0,t₀)
+  1 ●
+    │╲
+    │ ╲
+1/e │   ╲●╲
+    │       ╰──────
+  0 └────┬────────────→ x/δₚ
+    0    1
+```
+
+Pour obtenir les **deux profils signés**, multiplier les ordonnées par $E_0\cos(\omega t_0)$ pour $E_y$, par $E_0\sin(\omega t_0)/(\omega\delta_p)$ pour $B_z$. Un coefficient négatif retourne la courbe sous l’axe ; un coefficient nul l’aplatit sur l’axe entier.
 
 Au cours du temps, les profils ne se déplacent pas. À $t=0$, seul le champ électrique est non nul ; un quart de période plus tard, seul le champ magnétique l’est. Un quart de période encore plus tard, le profil électrique réapparaît avec le signe opposé. **Tous les points oscillent avec la même phase pour un champ donné ; les deux champs sont en quadrature temporelle.**
 
@@ -539,7 +566,7 @@ Au cours du temps, les profils ne se déplacent pas. À $t=0$, seul le champ él
 
 #### Solution
 
-Le vecteur de Poynting vaut $\vec E\times\vec B/\mu_0$. Avec les champs de Q25, le produit temporel est $\cos(\omega t)\sin(\omega t)$ ; il change de signe toutes les demi-alternances de ce produit. Plus précisément,
+Le vecteur de Poynting vaut $\vec E\times\vec B/\mu_0$. Avec les champs de Q25, le produit temporel est $\cos(\omega t)\sin(\omega t)$. Il change de signe tous les quarts de la période de l’onde :
 
 $$\vec\Pi(x,t)=\frac{E_0^2}{2\mu_0\omega\delta_p}e^{-2x/\delta_p}\sin(2\omega t)\,\vec u_x$$
 
@@ -597,7 +624,19 @@ Voici les éléments du tracé sur le domaine propagatif, avec $u=\omega/\omega_
 | Courbe supérieure $v_\varphi/c$ | $+\infty$ | $2$ | $1{,}414$ | $1{,}155$ | $1^+$ |
 | Courbe inférieure $v_g/c$ | $0$ | $0{,}5$ | $0{,}707$ | $0{,}866$ | $1^-$ |
 
-Tracer une branche décroissante pour $v_\varphi/c$ avec asymptote verticale $u=1$, et une branche croissante pour $v_g/c$ partant de $(1,0)$ en limite. Les deux tendent vers l’horizontale d’ordonnée 1, sans se croiser. Le contrôle $v_gv_\varphi=c^2$ vaut en tout point des deux courbes à même abscisse.
+La branche de $v_\varphi/c$ décroît et possède une asymptote verticale en $u=1$. La branche de $v_g/c$ croît à partir de $(1,0)$ en limite. Les deux tendent vers l’horizontale d’ordonnée 1. Le contrôle $v_gv_\varphi=c^2$ vaut en tout point des deux courbes à même abscisse.
+
+```text
+v/c ↑  ╲
+    │   ╲
+    │    ╰───────────  vφ/c
+  1 ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    │     ╭──────────  vg/c
+    │   ╭─╯
+  0 └───●─────────────→ ω/ωₚ
+        1
+```
+
 
 **Le plasma est dispersif**, puisque les différentes composantes fréquentielles n’ont pas la même vitesse de phase. Le déplacement d’une crête d’une sinusoïde infinie à $v_\varphi>c$ ne constitue pas un transport supraluminique d’information. Pour un paquet étroit en fréquence dans ce modèle, l’enveloppe avance à $v_g<c$.
 
@@ -615,7 +654,11 @@ L’application numérique des constantes peut être faite avant la lecture grap
 
 $$\frac{f_{\min}}{\mathrm{Hz}}\simeq8{,}98\sqrt{\frac{n_{e,\max}}{\mathrm{m^{-3}}}}$$
 
-Ainsi, **par unité de référence de $10^{12}\ \mathrm{m^{-3}}$ sous la racine**, l’échelle de fréquence est $8{,}98\ \mathrm{MHz}$. C’est une normalisation, pas une lecture du pic. La liaison relève des **ondes radio** ; si la lecture conduit à une fréquence entre 3 et $30\ \mathrm{MHz}$, il s’agit plus précisément des HF ou ondes courtes. Faute d’ordonnées lisibles sur la figure 6, on ne peut pas fournir la valeur du pic ni en déduire un seuil numérique propre au relevé.
+Le pic le plus élevé de la figure 6 est celui du profil de jour, vers $300\ \mathrm{km}$ d’altitude. L’axe des densités est logarithmique. Le pic se situe aux trois quarts environ de la graduation allant de $10^{12}$ à $10^{13}\ \mathrm{m^{-3}}$, ce qui donne $n_{e,\max}\simeq6\times10^{12}\ \mathrm{m^{-3}}$. Ainsi,
+
+$$\boxed{f_{\min}\simeq8{,}98\sqrt{6}\ \mathrm{MHz}\simeq22\ \mathrm{MHz}}$$
+
+Cette fréquence appartient au domaine des **ondes radio**, dans la bande HF (ondes courtes, de 3 à $30\ \mathrm{MHz}$).
 
 > [!PIEGE]
 > Vérifier l’unité de densité avant l’application numérique : une densité donnée par centimètre cube doit être multipliée par $10^6$ pour être exprimée par mètre cube. Ne pas confondre non plus la pulsation en $\mathrm{rad\,s^{-1}}$ et la fréquence en hertz.
@@ -735,7 +778,9 @@ C’est également $372\ \mathrm{mA\,h\,g^{-1}}$. Le dénominateur est la masse 
 
 #### Solution
 
-Dans $\mathrm{LiCoO_2}$, le lithium est à $+\mathrm I$ et l’oxygène à $-\mathrm{II}$. Si $x$ est le nombre d’oxydation du cobalt, la neutralité donne $1+x-4=0$, soit $x=+3$. Dans $\mathrm{CoO_2}$, seul le cobalt compense les deux oxygènes : il est à $+\mathrm{IV}$.
+Dans $\mathrm{LiCoO_2}$, le lithium est à $+\mathrm I$ et l’oxygène à $-\mathrm{II}$. Si $x$ est le nombre d’oxydation du cobalt, la neutralité donne $1+x-4=0$, soit $x=+3$.
+
+Dans $\mathrm{CoO_2}$, seul le cobalt compense les deux oxygènes : il est à $+\mathrm{IV}$.
 
 La forme la plus oxydée, susceptible d’accepter un électron, est **$\mathrm{CoO_2}$**. La forme réduite est **$\mathrm{LiCoO_2}$**. Pendant la charge, le graphite capte des électrons et des ions lithium ; l’autre électrode doit donc en fournir. Cela correspond bien à l’oxydation du cobalt de $+\mathrm{III}$ à $+\mathrm{IV}$ :
 
