@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 19 juin 2024 comporte deux exercices en quatre heures. Le candidat choisit **une seule dissertation**, en indique le numéro sur sa copie et rédige **l’étude critique de document obligatoire**. Chaque exercice vaut 10 points. L’usage de la calculatrice et du dictionnaire est interdit. L’unique document fourni est un entretien de presse reproduit sur les deux dernières pages pour l’étude critique.
@@ -67,12 +69,12 @@ Le plan suit les transformations du rapport entre climat et sociétés. La succe
 > Comparer une communauté installée dans un milieu contraignant avec une population qui peut faire venir des vivres d’autres régions. D’où vient la différence de marge de manœuvre ?
 
 > [!INDICATION]
-> Rechercher un événement de courte durée au sein de la période froide. Expliquer ce que cet exemple apprend sur les crises, puis sur la durée du petit âge glaciaire.
+> Rechercher un événement de courte durée au sein de la période froide. Expliquer ce que cet exemple apprend sur les crises, puis distinguer la durée de l’épisode de celle du petit âge glaciaire.
 
 ##### Solution
 
 - **II.1 — Les territoires peuvent diversifier leurs ressources, avec des résultats inégaux.** Le petit âge glaciaire regroupe des phases de refroidissement relatif dont les dates et l’intensité diffèrent selon les régions. L’alimentation des habitants du Groenland norrois se tourne davantage vers les ressources marines. La disparition des dernières communautés norroises au XVe siècle invite à examiner les difficultés de navigation, l’isolement et l’évolution des échanges en même temps que le refroidissement. Distinguer une adaptation observée d’une explication certaine de l’abandon.
-- **II.2 — L’organisation de l’approvisionnement influe sur les crises de subsistance.** En France, l’hiver de 1709 détruit des cultures et renchérit les grains alors que la guerre mobilise les ressources du royaume. En Suisse, les mauvaises récoltes de 1816 illustrent les effets à distance de l’éruption du Tambora de 1815. Mobiliser les deux cas pour montrer comment les réserves et les secours amortissent le choc, et pourquoi l’accès aux vivres dépend aussi des transports et des moyens d’achat. L’éruption explique un refroidissement temporaire, au sein d’une période plus longue de fluctuations.
+- **II.2 — L’organisation de l’approvisionnement influe sur les crises de subsistance.** En France, l’hiver de 1709 détruit des cultures et renchérit les grains alors que la guerre mobilise les ressources du royaume. En Suisse, les mauvaises récoltes de 1816 illustrent les effets à distance de l’éruption du Tambora de 1815. En 1817, le manque de moyens du canton de Thurgovie limite les secours qu’il distribue face à la disette. Mobiliser les deux cas pour montrer comment les réserves et les secours amortissent le choc, et pourquoi l’accès aux vivres dépend aussi des transports et des moyens d’achat. L’éruption explique un refroidissement temporaire, au sein d’une période plus longue de fluctuations.
 - *Transition.* Les sociétés industrielles disposent de nouveaux moyens d’intervention, tandis que l’usage massif des énergies fossiles transforme les causes du changement climatique.
 
 #### Partie III — Le réchauffement d’origine humaine appelle des réponses locales et mondiales
@@ -105,7 +107,7 @@ Le plan suit les transformations du rapport entre climat et sociétés. La succe
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Dans l’introduction, choisir une amorce qui donne accès à la longue durée. Pour la conclusion, formuler en deux phrases une continuité historique et une transformation contemporaine.
+> Dans l’introduction, choisir une amorce qui donne accès à la longue durée. Pour la conclusion, formuler une continuité historique et une transformation contemporaine.
 
 ##### Solution
 
@@ -160,7 +162,7 @@ La formulation conduit à présenter les institutions et à évaluer ce qu’ell
 
 ### Plan détaillé
 
-Le plan part des fondations juridiques de l’après-guerre, puis compare les procès des années 1990 à plusieurs échelles et les possibilités ouvertes par une cour permanente. Les exemples font apparaître dans chaque partie les effets des procédures sur la connaissance des crimes et leurs limites concrètes.
+Le plan part des fondations juridiques de l’après-guerre, puis examine à quelles échelles sont jugés les crimes des années 1990 et quelles possibilités ouvre une cour permanente. Les exemples font apparaître dans chaque partie les effets des procédures sur la connaissance des crimes et leurs limites concrètes.
 
 #### Partie I — L’après-guerre pose les bases de la responsabilité pénale individuelle
 
@@ -186,7 +188,7 @@ Le plan part des fondations juridiques de l’après-guerre, puis compare les pr
 
 ##### Solution
 
-- **II.1 — Les tribunaux internationaux qualifient et sanctionnent des crimes commis dans un conflit déterminé.** Le Tribunal pénal international pour l’ex-Yougoslavie, créé en 1993 et installé à La Haye, établit notamment le génocide de Srebrenica en juillet 1995. Dans l’affaire Mladić, distinguer l’arrestation avec l’aide des autorités serbes en 2011 et le jugement de condamnation en 2017. Le Tribunal pénal international pour le Rwanda, créé en 1994 et établi à Arusha, condamne Jean-Paul Akayesu en 1998. La décision donne un exemple précis de l’application de la définition juridique du génocide par une juridiction internationale.
+- **II.1 — Les tribunaux internationaux qualifient et sanctionnent des crimes commis dans un conflit déterminé.** Le Tribunal pénal international pour l’ex-Yougoslavie, créé en 1993 et installé à La Haye, reconnaît le génocide commis à Srebrenica en juillet 1995. Dans l’affaire Mladić, distinguer l’arrestation par les autorités serbes en 2011 et la condamnation en 2017. Les juges établissent son intention de détruire les Musulmans de Bosnie qui vivaient dans l’enclave. Le Tribunal pénal international pour le Rwanda, créé en 1994 et établi à Arusha, condamne Jean-Paul Akayesu en 1998 pour sa participation au génocide des Tutsi en 1994. La décision donne un exemple précis de l’application de la définition juridique du génocide par une juridiction internationale.
 - **II.2 — Les juridictions locales élargissent le traitement judiciaire, avec des garanties fragiles.** Les *gacaca* rwandaises sont des juridictions inspirées d’une pratique communautaire et réorganisées par l’État. Les premières audiences pilotes se tiennent en 2002, puis les juridictions sont généralisées et fonctionnent jusqu’en 2012. Les témoignages des voisins et les aveux peuvent éclairer les responsabilités et le sort des victimes dans les communes. La proximité facilite la collecte de certains témoignages, tandis que les pressions exercées sur certains témoins et les difficultés de la défense nuisent à la qualité de certains procès.
 - *Transition.* La multiplication des formes de jugement pose la question des compétences et des moyens d’une cour qui puisse intervenir au-delà d’un conflit particulier.
 
@@ -204,7 +206,7 @@ Le plan part des fondations juridiques de l’après-guerre, puis compare les pr
 ##### Solution
 
 - **III.1 — La complémentarité répartit les poursuites entre la Cour et les États.** Le Statut de Rome, adopté en 1998, entre en vigueur en 2002. La Cour pénale internationale peut intervenir quand les juridictions compétentes manquent de volonté ou de capacité de traiter véritablement l’affaire, dans le cadre fixé par le Statut. Sa première condamnation, celle de Thomas Lubanga en 2012, concerne le recrutement et l’utilisation d’enfants de moins de quinze ans dans un conflit en Ituri. Préciser qu’il s’agit de crimes de guerre fait travailler la distinction posée dans l’introduction.
-- **III.2 — L’étendue des poursuites et leur exécution dépendent du droit et de la coopération.** Pour les crimes abordés ici, le lien avec le territoire ou les ressortissants d’un État partie fonde généralement la compétence de la Cour, sous réserve des règles du Statut. Une acceptation de compétence ou un renvoi par le Conseil de sécurité permet aussi d’intervenir dans certaines situations. Le renvoi du Darfour en 2005 en donne un exemple. Les mandats d’arrêt de 2009 et de 2010 contre Omar el-Béchir illustrent une étape différente. À la date du sujet, sa remise à la Cour dépend encore de la coopération des autorités compétentes.
+- **III.2 — L’étendue des poursuites et leur exécution dépendent du droit et de la coopération.** Pour les crimes abordés ici, la Cour est en principe compétente si les faits ont été commis sur le territoire d’un État partie ou si la personne accusée est ressortissante d’un État partie. Une acceptation de compétence ou un renvoi par le Conseil de sécurité permet aussi d’intervenir dans certaines situations. Le renvoi du Darfour en 2005 en donne un exemple. Les mandats d’arrêt de 2009 et de 2010 contre Omar el-Béchir illustrent une étape différente. À la date du sujet, sa remise à la Cour dépend encore de la coopération des autorités compétentes.
 
 ### Références et exemples
 
@@ -235,7 +237,7 @@ Le plan part des fondations juridiques de l’après-guerre, puis compare les pr
 > Employer « génocide » pour exprimer la gravité d’un massacre. Dans un exemple judiciaire, identifier le groupe visé et l’intention établie par le tribunal. À Nuremberg, les juges se prononcent notamment sur les crimes contre l’humanité, tandis que la Convention de 1948 définit le génocide dans un texte international distinct.
 
 > [!PIEGE]
-> Confondre le Tribunal pénal international pour l’ex-Yougoslavie et la Cour pénale internationale parce qu’ils siègent tous les deux à La Haye. Les distinguer par leur acte fondateur, leur champ de compétence et leur durée.
+> Confondre le Tribunal pénal international pour l’ex-Yougoslavie, qui a siégé à La Haye jusqu’en 2017, et la Cour pénale internationale, qui y siège toujours. Les distinguer par leur acte fondateur, leur champ de compétence et leur durée.
 
 ### Bilan
 
@@ -298,7 +300,7 @@ Le plan part de la capacité à accéder aux nouveaux espaces et à y agir. Il e
 
 ##### Solution
 
-- **I.1 — Les missions démontrent des capacités et donnent du prestige.** Achilleas rappelle la rivalité des États-Unis et de l’URSS dans la course à la Lune (l. 4 à 8). Spoutnik en 1957 et Apollo 11 en 1969 jalonnent cette compétition. La perspective d’une course vers Mars et les propos sur la Chine et l’Inde (l. 25 à 32) montrent que le prestige reste un moteur. Chang’e 4 se pose sur la face cachée de la Lune en 2019 et Chandrayaan-3 alunit en 2023. Le vol d’Artemis I autour de la Lune en 2022 invite à préciser les propos de 2016 sur la répartition des destinations. L’exemple de Rosetta, qui rejoint une comète en 2014, permet aussi de mesurer la place de l’exploration dans les activités spatiales européennes, à côté des télécommunications.
+- **I.1 — Les missions démontrent des capacités et donnent du prestige.** Achilleas rappelle la rivalité des États-Unis et de l’URSS dans la course à la Lune (l. 4 à 8). Spoutnik en 1957 et Apollo 11 en 1969 jalonnent cette compétition. La perspective d’une course vers Mars et les propos sur la Chine et l’Inde (l. 25 à 32) montrent que le prestige reste un moteur. Chang’e 4 se pose sur la face cachée de la Lune en 2019 et Chandrayaan-3 alunit en 2023. Le vol d’Artemis I autour de la Lune en 2022 invite à préciser les propos de 2016 sur la répartition des destinations. Pour discuter les propos sur « la part de rêve » (l. 30), citer les dessins animés diffusés en 2014 par l’Agence spatiale européenne pour faire vivre au public le voyage de Rosetta vers une comète.
 - **I.2 — La maîtrise des moyens techniques soutient des intérêts stratégiques.** Les usages militaires qu’évoque le dernier passage (l. 35 à 44) incluent l’appui que fournissent depuis l’orbite des satellites de communication, de navigation ou d’observation. Les essais antisatellites cités dans le document montrent la vulnérabilité des infrastructures dont dépendent ces fonctions. Sur les océans, les marines protègent les navires et les flux. Lancée en 2008 au large de la Somalie, l’opération européenne Atalante illustre la capacité d’agir pour la sécurité maritime et de protéger le transport d’aide alimentaire.
 - *Transition.* L’intérêt d’accéder à ces espaces tient aussi à la valeur économique des services et à l’anticipation d’un accès aux ressources.
 
@@ -327,7 +329,7 @@ Le plan part de la capacité à accéder aux nouveaux espaces et à y agir. Il e
 ##### Solution
 
 - **III.1 — Des textes distincts fixent des libertés, des droits et des responsabilités.** La Convention de Montego Bay de 1982 garantit des libertés en haute mer, dont la navigation. La Zone désigne les fonds marins et leur sous-sol au-delà des juridictions nationales. Elle relève, avec ses ressources, du patrimoine commun de l’humanité. Dans une zone économique exclusive, l’État côtier dispose de droits souverains en matière d’exploration et d’exploitation des ressources. Le traité de l’espace de 1967 prévoit la liberté d’exploration et d’utilisation (article I) et la non-appropriation nationale de l’espace et des corps célestes (article II). L’article VI place les activités spatiales des opérateurs privés sous la responsabilité internationale de leur État, chargé de les autoriser et de les surveiller. La notion de patrimoine commun appliquée à la Lune et à ses ressources figure dans l’accord sur la Lune de 1979, auquel les États-Unis n’ont pas adhéré. L’analogie des lignes 8 à 15 aide à comparer des principes. Pour établir un statut juridique, préciser le texte et les États qu’il engage.
-- **III.2 — Les usages militaires et leurs effets rendent la coordination nécessaire.** Le début de la dernière réponse évoque un principe « en trompe-l’œil » (l. 35). Le traité réserve la Lune et les autres corps célestes à des fins exclusivement pacifiques, tandis que sa règle concernant le placement d’armes en orbite terrestre vise les armes nucléaires et les autres armes de destruction massive. Pour apprécier la licéité d’une activité donnée, il faut également tenir compte des autres dispositions et du droit international applicable. Les débris issus de l’essai antisatellite chinois de 2007 montrent qu’une action ponctuelle affecte d’autres usagers des orbites. L’article IX du traité prévoit des consultations dans certaines situations où une activité projetée pourrait gêner celles d’un autre État partie. La Station spatiale internationale, occupée en permanence depuis 2000, illustre la mise en commun de moyens et la coordination des acteurs pour faire durer une présence en orbite.
+- **III.2 — Les usages militaires et leurs effets rendent la coordination nécessaire.** Le début de la dernière réponse évoque un principe « en trompe-l’œil » (l. 35). Le traité réserve la Lune et les autres corps célestes à des fins exclusivement pacifiques, tandis que sa règle concernant le placement d’armes en orbite terrestre vise les armes nucléaires et les autres armes de destruction massive. Pour apprécier la licéité d’une activité donnée, il faut également tenir compte des autres dispositions et du droit international applicable. Les débris issus de l’essai antisatellite chinois de 2007 montrent qu’une action ponctuelle affecte d’autres usagers des orbites. Selon l’article IX, un État partie doit engager des consultations préalables s’il a des raisons de penser que son projet ou celui de ses ressortissants risque de nuire aux activités spatiales pacifiques d’un autre État partie. La Station spatiale internationale, occupée en permanence depuis 2000, illustre la mise en commun de moyens et la coordination des acteurs pour faire durer une présence en orbite.
 
 > [!METHODE]
 > Pour analyser l’analogie juridique, passer de la phrase du document à ses implications. Par exemple, partir de « patrimoine commun de l’humanité » (l. 11), rattacher ce statut au bon accord et préciser la façon dont son champ d’application influe sur les possibilités d’exploitation. Cette démarche explique le rapprochement tout en mesurant ses limites.
