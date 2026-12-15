@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D 2024 - Energies et Environnement 2024 · Corrigé guidé
+# Bac technologique STI2D — Énergies et Environnement 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -188,7 +190,7 @@ Pour comparer les durées, on convertit les 14 min de trajet routier en secondes
 | DR3 | Vitesse 1, heures normales | Vitesse 2, heures de pointe |
 |---|---:|---:|
 | Vitesse maximale | 6 m/s | **6,8 m/s** |
-| Durée lue sur le DT7 | Entre 550 et 560 s | **Entre 500 et 510 s** |
+| Durée du trajet | 560 s (donnée du DR3) | **Entre 500 et 510 s** (lecture du DT7) |
 | Comparaison à 840 s | Inférieure | **Inférieure** |
 
 **Les deux réglages sont plus rapides que la voiture en circulation normale.** La précision de lecture du DT7 suffit à trancher.
@@ -326,10 +328,10 @@ Le produit vaut 272,325 €. Avec un arrondi au centime, **l’économie est de 
 
 **Le réglage horaire réduit la puissance demandée quand la fréquentation est plus faible.** Les cabines atteignent 6 m/s en heures normales et 6,8 m/s en pointe. Ce réglage économise 3 631 kWh par jour par rapport à la marche à vitesse maximale.
 
-| Période | Borne supérieure lue sur le DT7 | Limite de temps de parcours du DT1 |
+| Période | Durée du trajet | Limite de temps de parcours du DT1 |
 |---|---:|---:|
-| Faible affluence | 560 s | 12 min, soit 720 s |
-| Pointe | 510 s | 10 min, soit 600 s |
+| Faible affluence | 560 s (DR3) | 12 min, soit 720 s |
+| Pointe | Entre 500 et 510 s (DT7) | 10 min, soit 600 s |
 
 Les durées restent également sous les 840 s de la voiture en circulation normale. **L’économie s’accompagne donc du respect des temps de parcours demandés.**
 
