@@ -4,28 +4,30 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-**Corrigé incomplet.** La notice de la session 2025 renvoie à la page 2 du fascicule commun de la BEL. Le texte allemand et la consigne de traduction manquent dans les documents disponibles.
-
-L’épreuve associe deux travaux sur un même texte. Les repères Q1 et Q2 les distinguent ici. La numérotation de l’énoncé original reste inconnue.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Commentaire en allemand
 
-### Q1
+Daniel Kehlmanns Roman *F* (2013) setzt mit der Erinnerung an einen Ausflug ein. Arthur Friedland ist mit den Zwillingen unterwegs, um seinen ältesten Sohn Martin abzuholen. Als Martin über die Straße läuft, entgeht er knapp einem Zusammenstoß. Wie macht die Erzählung dieses Beinaheunfalls sichtbar, was die Mitglieder der Familie Friedland trennt? Der Wechsel der Perspektive lässt zunächst erkennen, wie verschieden sie dieselbe Begegnung erleben. Das Motiv der Verdoppelung verbindet dann Martins Erlebnis mit der Stellung der drei Brüder zueinander. In den Gesprächen nach dem Beinaheunfall zeigt sich schließlich, wie begrenzt die Verständigung zwischen Vater und Söhnen bleibt.
 
-#### Solution
+Schon der erste Satz stellt die Brüder nebeneinander und trennt sie zugleich. Als Erwachsene teilen sie eine Erinnerung an den Nachmittag, doch jeder ist in sein eigenes „Unglück“ verstrickt (Z. 1–3). Keiner weiß mehr, von wem die Idee zum Besuch beim Hypnotiseur stammte. Auf diese Erinnerungslücke folgt die genaue Datierung der Fahrt auf 1984 (Z. 4). Der Roman beginnt damit bei einer zunächst alltäglichen Fahrt, deren Bedeutung für die Söhne sich erst im Laufe der Erzählung erschließt.
 
-**La problématique du passage reste indéterminée.** La mention de l’ENS de Lyon et de l’ENS (Paris) identifie les établissements figurant sur la couverture. Elle ne renseigne ni sur l’auteur ni sur l’œuvre. Sans le texte, aucune lecture de sa progression ne peut être étayée par des citations.
+Auf der Hinfahrt redet Arthur ungezwungen mit den Zwillingen. Die Verbindung von „Nietzsche und Kaugummimarken“ (Z. 7–8) und die anschließende Reihe von Fragen über Filmfiguren zeigen, wie leicht die drei von einem Thema zum nächsten wechseln. Der Erlöser im Zeichentrickfilm lässt zudem ein Motiv anklingen, das im Gespräch über Gottes Eingreifen wiederkehrt. Auf Arthurs Hupen folgt nur Sekunden später das Aufspringen der Haustür (Z. 11–12). Für Martin dagegen steht diese Ankunft am Ende von zwei Stunden des Wartens. Das Plusquamperfekt führt hinter das soeben erzählte Hupen zurück. Das wiederholte Beschlagen und Abwischen der Scheibe, das Ticken der Uhr und die vorbeifahrenden Autos lassen das Warten lang erscheinen. In der Frage „warum dauerte es so lange?“ (Z. 17–18) tritt Martins Ungeduld unmittelbar hervor. Das zweimalige Hupen verbindet beide Schilderungen. Erst aus Martins Sicht wird spürbar, wie sehr er die Ankunft seines Vaters herbeigesehnt hat.
+
+Mit Martins Mutter kommt auch Arthurs frühere Beziehung in den Blick. Arthurs jetzige Frau, die Mutter der Zwillinge, verdient als Augenärztin Geld (Z. 4–6). Martin rennt an dem Zimmer vorbei, in das sich seine Mutter zurückgezogen hat. Der Rückgriff auf die Trennung vor vierzehn Jahren erklärt ihren Rückzug (Z. 21–24). Sie leidet noch immer darunter, dass Arthur ohne sie leben kann. Während sie der Begegnung ausweicht, läuft Martin seinem Vater entgegen. Die Aufzählung seiner Bewegungen, von den Stufen bis über die Straße, beschleunigt den Satz. In seiner Eile übersieht Martin den heranrasenden Wagen. Auf das Bremsgeräusch folgt unvermittelt das Bild des Jungen auf dem Beifahrersitz. Die Wörter „schon“ und „jetzt erst“ (Z. 26–27) markieren den Abstand zwischen dem Augenblick, in dem Martin sich in Sicherheit befindet, und dem Aussetzen seines Herzschlags.
+
+Die Verdoppelung, die sich in den beiden Schilderungen der Ankunft bereits abzeichnet, erfasst nun Martin selbst. Nachdem der rote Golf weitergefahren ist, hat Martin den Eindruck, auf dem Beifahrersitz zu sein und zugleich auf dem Asphalt zu liegen. Die Konstruktion „als hätte“ (Z. 35) kennzeichnet die Spaltung als seinen Eindruck. Mit „auch er“ (Z. 37) bezieht der Erzähler das flüchtige Gegenbild auf die beiden wirklichen Zwillinge. Für einen Augenblick hat der ältere Halbbruder seinerseits einen Zwilling. In diesem Bild erlebt er, wie nahe die Möglichkeit seines Todes lag. Dass der Doppelgänger allmählich verblasst und sich danach Martins Herzschlag beruhigt, zeigt, wie das Überleben wieder selbstverständlich zu werden beginnt (Z. 35–38 und 48–50).
+
+Die Zwillinge sprechen über dieselbe Gefahr, die Martin als Spaltung erlebt. Nach der ersten Überlegung kann Martin nichts zustoßen, wenn Gott noch etwas mit ihm vorhat. Die andere geht vom bloßen Vorwissen Gottes aus. Die wiederholten Bedingungssätze führen zu dem Einwand, dass es dann gleichgültig wäre, wie man handelt (Z. 41–46). Einer der Söhne bittet den Vater daraufhin um eine Erklärung. Arthur entzieht dem Gespräch mit „Gott gibt es nicht“ (Z. 47) seine Voraussetzung. Das steht in auffälliger Spannung zu seinem zweimaligen Ausruf „Mein Gott“ (Z. 28 und 32), in dem der erste Schreck hörbar wurde. Auf die Antwort folgen Schweigen und Weiterfahrt. Die Frage nach dem Zusammenhang zwischen Martins Handeln und seinem Überleben bleibt offen.
+
+Arthurs Frage nach der Schule könnte ein Gespräch mit Martin eröffnen. An der Aufzählung der Fächer und am Erzählhinweis auf sein hastiges Sprechen erkennt man, wie viel Martin dem Vater mitteilen will, solange dieser ihm zuhört. Mitten in der Antwort bricht der Satz am Gedankenstrich ab. Arthur wendet sich an Iwan und fragt nach den Eintrittskarten, die sich in seiner eigenen Tasche befinden (Z. 51–59). Damit lenkt Arthur das Gespräch auf die geplante Vorstellung. Für Martin, der der Begegnung am Fenster so lange entgegengefiebert hatte, bleibt das Gespräch mit dem Vater ein kurzer Versuch, sich Gehör zu verschaffen.
+
+Nach dem Beinaheunfall sitzen Vater und Söhne im selben Wagen. Gerade der Wechsel zwischen ihren Blickwinkeln, das Bild des Zwillings und der Abbruch der Gespräche lassen erkennen, wie verschieden sie den Vorfall erleben. **Martin entgeht der Gefahr und gewinnt die Aufmerksamkeit seines Vaters nur für kurze Zeit.**
 
 ## Traduction en français
 
-### Q2
+Son fils aîné, Martin, avait passé les deux heures précédentes à les attendre, assis à la fenêtre, étourdi d’impatience et d’ennui. La vitre était embuée par son souffle, il y avait dessiné du doigt des visages, certains graves, d’autres rieurs, d’autres encore aux gueules grandes ouvertes. Encore et encore, il avait essuyé le carreau jusqu’à le rendre transparent et regardé son souffle le voiler d’une fine buée. L’horloge au mur avait fait tic-tac, tic-tac, pourquoi cela durait-il si longtemps ? Une voiture encore, et une fois de plus ce n’était pas la leur, et puis une autre, et ce n’étaient toujours pas eux.
 
-#### Solution
+Et soudain une voiture s’arrêta et klaxonna deux fois.
 
-L’intitulé commun prévoit la traduction d’une partie ou de la totalité du texte. **L’étendue de la version allemande reste inconnue.** Le renvoi à la page 2 indique où commence la rubrique d’allemand. Il ne délimite pas les phrases à traduire.
-
-## Bilan
-
-Le commentaire et la version restent à rédiger à partir du texte allemand intégral et de la consigne qui délimite la traduction.
+Martin courut le long du couloir et passa devant la pièce où sa mère s’était retirée pour ne pas avoir à voir Arthur. Il y avait quatorze ans qu’il avait disparu de sa vie, vite et avec désinvolture, mais le savoir capable de vivre sans avoir besoin d’elle la tourmentait toujours. Martin dévala les marches, longea le couloir du bas, sortit et traversa la rue — si vite qu’il ne vit pas la voiture qui fonçait vers lui. Des freins crissèrent à côté de lui, mais il se trouvait déjà assis sur le siège du passager, les mains jointes au-dessus de la tête, et ce fut alors seulement que son cœur cessa de battre un instant.
