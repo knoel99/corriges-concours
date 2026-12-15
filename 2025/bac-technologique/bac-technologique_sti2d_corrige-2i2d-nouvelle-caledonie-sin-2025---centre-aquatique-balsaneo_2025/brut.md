@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 4 h porte sur le centre aquatique Balsan’éo de Châteauroux. La partie commune étudie la démarche HQE, les besoins de chauffage, la gestion de l’eau et le confort des baigneurs. La partie spécifique SIN suit la transmission des mesures jusqu’au poste de supervision, puis la commande du chauffage de l’air.
@@ -165,11 +167,11 @@ La puissance thermique perdue est bien de **146 kW** à l’arrondi demandé.
 ### Q2.5
 #### Solution
 
-Châteauroux se situe en zone H2 sur la carte du DT5. Pour chaque orientation, on multiplie l’irradiation de janvier $I_s$ par la surface vitrée $S$.
+Châteauroux se situe en zone H2 sur la carte du DT5. Pour chaque orientation, on multiplie la puissance solaire reçue par mètre carré en janvier, $I_s$, par la surface vitrée $S$.
 
 $$A_{\mathrm{sth}}=I_s S$$
 
-**DR2, tableau 3.** Avec les valeurs retenues dans le corrigé fourni, on obtient les apports suivants.
+**DR2, tableau 3.** Les valeurs du DT5 en zone H2 donnent les apports suivants.
 
 ```text
 Orientation      Calcul (W/m² × m²)  Apport (W)
@@ -177,16 +179,14 @@ Orientation      Calcul (W/m² × m²)  Apport (W)
 Verticale sud            84,5 × 292      24 674
 Verticale est              37 × 208       7 696
 Verticale nord           21,8 × 274     5 973,2
-Verticale ouest            37 × 263       9 731
+Verticale ouest           37,8 × 263     9 941,4
 Horizontale              57,7 × 193    11 136,1
-Total                                  59 210,3
+Total                                  59 420,7
 ```
 
 $$A_{\mathrm{sth,tot}}=\sum_i I_{s,i}S_i$$
 
-$$\boxed{A_{\mathrm{sth,tot}}\simeq 59\,210{,}3\ \mathrm{W}}$$
-
-La ligne « Ouest » du DT5 de l’énoncé donne toutefois **37,8 W/m²** en zone H2. Avec cette donnée, l’apport ouest vaut $37{,}8\times 263$, soit **9 941,4 W**, et le total atteint **59 420,7 W**.
+$$\boxed{A_{\mathrm{sth,tot}}=59\,420{,}7\ \mathrm{W}}$$
 
 ### Q2.6
 #### Solution
@@ -195,11 +195,11 @@ La fraction des pertes couverte par le soleil, exprimée en pourcentage, vaut
 
 $$p_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
 
-$$p_{\mathrm{sol}}=100\,\frac{59\,210{,}3}{146\,029}$$
+$$p_{\mathrm{sol}}=100\,\frac{59\,420{,}7}{146\,029}$$
 
-$$\boxed{p_{\mathrm{sol}}\simeq 40{,}5\,\%}$$
+$$\boxed{p_{\mathrm{sol}}\simeq 40{,}7\,\%}$$
 
-Avec la valeur ouest du DT5, on trouve **40,7 %**. Les deux résultats dépassent le tiers demandé. **L’exigence 1.2 est satisfaite en janvier.**
+Cette proportion dépasse le tiers demandé. **L’exigence 1.2 est satisfaite en janvier.**
 
 ## Partie 3 – Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 
