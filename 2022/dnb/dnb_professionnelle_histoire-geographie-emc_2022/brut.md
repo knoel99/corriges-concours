@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure deux heures et vaut 50 points. Elle porte sur le passage à l’euro en histoire, sur l’aménagement et les repères du territoire français en géographie, puis sur l’engagement des militaires en opérations extérieures et sa commémoration en EMC. L’annexe de la page 9 est à rendre avec la copie.
@@ -16,7 +18,7 @@ L’épreuve dure deux heures et vaut 50 points. Elle porte sur le passage à l�
 
 #### Solution
 
-La une de *Libération* annonce **la création officielle de l’euro le 1er janvier 1999**. L’euro devient la monnaie commune de onze pays européens, dont la France.
+La une de *Libération* annonce **la création officielle de l’euro le 1er janvier 1999**. L’euro devient la monnaie commune de onze pays européens, dont la France. C’est une étape majeure de la construction européenne sur le plan économique et monétaire.
 
 ### Q2
 
@@ -36,7 +38,7 @@ Le personnage est vêtu **comme un super-héros**, avec une cape jaune orangé, 
 
 | Nom et fonction de l’auteur du discours | Destinataires du discours | Thème du discours |
 | --- | --- | --- |
-| Jacques Chirac, président de la République française | Les Français, auxquels il s’adresse par « Mes chers compatriotes » | L’arrivée de l’euro dans la vie quotidienne et le remplacement du franc par l’euro |
+| Jacques Chirac, président de la République française | Les Français, auxquels il s’adresse par « Mes chers compatriotes » | L’arrivée de l’euro, qui remplace le franc dans la vie quotidienne des Français et renforce, selon Jacques Chirac, l’unité européenne |
 
 ### Q5
 
@@ -73,7 +75,7 @@ Le métro peut remplacer une partie des déplacements en voiture et limiter les 
 #### Solution
 
 - **Massifs montagneux**. Remplir en gris le rectangle de la légende, comme les surfaces qui représentent les massifs sur la carte.
-- **Ronds noirs**. Inscrire « Principales villes françaises » dans la légende.
+- **Ronds noirs**. Inscrire « Principales aires urbaines françaises » dans la légende.
 
 | Photographie | Numéro à reporter |
 | --- | --- |
@@ -97,7 +99,7 @@ Ce monument honore **les militaires français morts pour la France en opération
 | Élément du monument | Ce qu’il évoque |
 | --- | --- |
 | Gerbe de fleurs tricolore (bleu, blanc, rouge) | La gerbe reprend les couleurs du drapeau français et exprime l’hommage de la nation aux militaires morts pour la France. |
-| Six statues de militaires portant des uniformes différents | La diversité des missions et des militaires engagés en OPEX. |
+| Six statues de militaires dont les coiffes différentes symbolisent plusieurs corps de l’armée française | La diversité des missions et des militaires engagés en OPEX. |
 | Cercueil invisible | La mort des militaires en opérations extérieures et le vide laissé par leur disparition. |
 
 ### Q3

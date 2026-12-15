@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure deux heures et vaut 50 points. En histoire, la première page d’un journal et un discours présidentiel éclairent une étape de la construction européenne. La géographie comporte un développement d’une quinzaine de lignes et une carte à compléter. En EMC, les premières questions préparent un texte sur l’engagement des militaires.
@@ -23,7 +25,7 @@ Le titre et l’image d’une une donnent un point de vue sur l’événement. D
 
 #### Solution
 
-La une de *Libération* annonce **la création officielle de l’euro le 1er janvier 1999**. L’euro devient alors la monnaie commune de onze pays européens, dont la France.
+La une de *Libération* annonce **la création officielle de l’euro le 1er janvier 1999**. L’euro devient alors la monnaie commune de onze pays européens, dont la France. C’est une étape majeure de la construction européenne sur le plan économique et monétaire.
 
 ### Q2
 
@@ -55,7 +57,7 @@ Le personnage est vêtu **comme un super-héros**, avec une cape jaune orangé, 
 
 | Nom et fonction de l’auteur du discours | Destinataires du discours | Thème du discours |
 | --- | --- | --- |
-| Jacques Chirac, président de la République française | Les Français, auxquels il s’adresse par « Mes chers compatriotes » | L’arrivée de l’euro dans la vie quotidienne et le remplacement du franc par l’euro |
+| Jacques Chirac, président de la République française | Les Français, auxquels il s’adresse par « Mes chers compatriotes » | L’arrivée de l’euro, qui remplace le franc dans la vie quotidienne des Français et renforce, selon Jacques Chirac, l’unité européenne |
 
 > [!PIEGE]
 > La formule d’ouverture identifie le public. Le discours peut ensuite évoquer une population plus large.
@@ -124,7 +126,7 @@ Le métro peut remplacer une partie des déplacements en voiture et limiter les 
 #### Solution
 
 - **Massifs montagneux**. Coloriez en gris le rectangle vide de la légende pour reproduire le figuré de surface de la carte.
-- **Ronds noirs**. Écrivez « Principales villes françaises » à côté du rond noir de la légende.
+- **Ronds noirs**. Écrivez « Principales aires urbaines françaises » à côté du rond noir de la légende.
 
 | Photographie | Numéro | Repère sur la carte |
 | --- | --- | --- |
@@ -134,7 +136,7 @@ Le métro peut remplacer une partie des déplacements en voiture et limiter les 
 | Élevage de poulets en Bretagne | **1** | Dans la péninsule de l’ouest de la France |
 
 > [!METHODE]
-> Un figuré de surface couvre une zone, comme un massif montagneux. Un figuré ponctuel place un lieu, comme une ville.
+> Un figuré de surface couvre une zone, comme un massif montagneux. Un figuré ponctuel place un lieu, comme une ville. À l’échelle de cette carte, chaque rond représente toute une aire urbaine, avec son pôle urbain et sa couronne périurbaine.
 
 ## Exercice 3. Mobiliser des compétences relevant de l’enseignement moral et civique (10 points)
 
@@ -162,7 +164,7 @@ Ce monument honore **les militaires français morts pour la France en opération
 | Élément du monument | Ce qu’il évoque |
 | --- | --- |
 | Gerbe de fleurs tricolore (bleu, blanc, rouge) | La gerbe reprend les couleurs du drapeau français et exprime l’hommage de la nation aux militaires morts pour la France. |
-| Six statues de militaires portant des uniformes différents | La diversité des missions et des militaires engagés en OPEX. |
+| Six statues de militaires dont les coiffes différentes symbolisent plusieurs corps de l’armée française | La diversité des missions et des militaires engagés en OPEX. |
 | Cercueil invisible | La mort des militaires en opérations extérieures et le vide laissé par leur disparition. Les mains des statues dessinent le geste de porter ensemble un cercueil. |
 
 ### Q3
