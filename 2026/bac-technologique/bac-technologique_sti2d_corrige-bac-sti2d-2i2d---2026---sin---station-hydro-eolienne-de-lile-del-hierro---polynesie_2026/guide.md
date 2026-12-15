@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’île d’El Hierro est isolée du réseau électrique des autres îles. Quand le vent souffle assez fort, les éoliennes alimentent les usagers et l’excédent sert à remonter de l’eau. Lorsque la production éolienne devient insuffisante, la descente de cette eau entraîne les turbines. Le sujet demande jusqu’où ce stockage permet de se passer du diesel et comment surveiller le parc.
@@ -633,7 +635,7 @@ La capture a été prise au hasard. Cette moyenne sur deux minutes peut donc dif
 
 #### Solution
 
-La variable `vitesse` est un réel de type `float`. La variable `direction` est un entier de type `integer`. On exprime ici le résultat de `arctan` en degrés et on l’arrondit au degré le plus proche lors de son affectation. Les durées mesurées sont en microsecondes.
+La variable `vitesse` est un réel de type `float`. La variable `direction` est un entier de type `integer`. On exprime le résultat de `arctan` en degrés et `arrondir` donne l’entier le plus proche. Les durées mesurées sont en microsecondes.
 
 **DRS2 — Pseudo-code complété**
 
@@ -656,7 +658,7 @@ FONCTION Calcul
     V_NS ← (distance / T1 - distance / T2) / 2
     V_EW ← (distance / T3 - distance / T4) / 2
     vitesse ← racine(V_NS^2 + V_EW^2)
-    direction ← arctan(V_EW / V_NS)
+    direction ← arrondir(arctan(V_EW / V_NS))
 FIN FONCTION
 ```
 
