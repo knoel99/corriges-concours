@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La **version** porte sur l’action climatique des villes, dans un article de Júlia López Ventura paru dans *El País* le 9 novembre 2022. Le **thème** est tiré d’un éditorial du *Monde* du 14 octobre 2022 sur la laïcité à l’école après l’assassinat de Samuel Paty. L’**expression écrite** s’appuie sur « La bicicleta y el día de la marmota », une tribune de Francisco Bastida publiée sur *El País.com* le 14 novembre 2022.

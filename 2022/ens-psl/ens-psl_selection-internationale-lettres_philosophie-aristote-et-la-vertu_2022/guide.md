@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite du 7 février 2022 se déroule de 14 h à 16 h. Elle propose un extrait du début du livre II de l’*Éthique à Nicomaque*, dans la traduction de J. Tricot, et quatre questions. La Q1 situe l’auteur et le traité. La Q2 explique la distinction sur laquelle s’ouvre l’extrait. La Q3 mobilise une définition donnée plus loin dans le traité. La Q4 demande de relier trois concepts au problème de la formation et de l’exercice des vertus.
@@ -95,7 +97,7 @@ Cette distinction résout la difficulté soulevée par le raisonnement du passag
 
 Le juste milieu est la réponse proportionnée à la situation entre deux manières de se tromper, par excès et par défaut. Dans l’exemple de la nourriture au livre II, chapitre 6, la moyenne arithmétique entre deux et dix vaut six pour tout le monde. Le maître de gymnastique tient compte de la personne qu’il entraîne. La ration qui est insuffisante pour Milon peut être excessive pour le débutant. La mesure à retenir dépend alors de l’état de l’athlète et du but de l’exercice.
 
-La transposition aux vertus porte sur la nécessité d’apprécier le cas. Le téméraire pèche par excès d’assurance, et le lâche, notamment, par excès de crainte. Le courageux éprouve la crainte au degré qui convient et affronte le danger lorsqu’il y a lieu de le faire (II, 6–7). La fermeté requise peut être considérable si le bien à préserver le demande. Ainsi, le milieu désigne la justesse de la réponse entre les deux vices, et cette justesse est un sommet en matière d’excellence. Certains types d’actions, comme le vol, sont blâmables par eux-mêmes et échappent à ce modèle de l’excès et du défaut (II, 6).
+La transposition aux vertus porte sur la nécessité d’apprécier le cas. Le téméraire pèche par excès d’assurance, tandis que le lâche manque d’assurance et éprouve trop de crainte. Le courageux éprouve la crainte au degré qui convient et affronte le danger lorsqu’il y a lieu de le faire (II, 6–7). La fermeté requise peut être considérable si le bien à préserver le demande. Ainsi, le milieu désigne la justesse de la réponse entre les deux vices, et cette justesse est un sommet en matière d’excellence. Certains types d’actions, comme le vol, sont blâmables par eux-mêmes et échappent à ce modèle de l’excès et du défaut (II, 6).
 
 **c. Prudence (*phronesis*)**
 

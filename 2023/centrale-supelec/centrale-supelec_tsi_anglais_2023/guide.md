@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Il faut produire en quatre heures une synthèse en anglais de **360 à 440 mots, titre inclus**, puis indiquer le total exact. La difficulté est de changer d’échelle : le dossier interroge aussi bien les relations entre États que la réaction d’un spectateur ou le droit de parole d’un joueur. Un plan limité aux succès et aux échecs diplomatiques des Jeux laisserait de côté une partie du sujet.
+Il faut produire en quatre heures une synthèse en anglais de **400 mots**, titre obligatoire compris. La tolérance est de 360 à 440 mots et le total exact doit figurer à la fin de la copie. La difficulté est de changer d’échelle : le dossier interroge aussi bien les relations entre États que la réaction d’un spectateur ou le droit de parole d’un joueur. Un plan limité aux succès et aux échecs diplomatiques des Jeux laisserait de côté une partie du sujet.
 
 Le plan proposé n’est pas le seul possible. On peut réserver une heure à la lecture annotée, 45 minutes à la confrontation et au plan, 1 h 45 à la rédaction, puis 30 minutes à la relecture et au décompte.
 
@@ -15,11 +17,11 @@ Le plan proposé n’est pas le seul possible. On peut réserver une heure à la
 ### Document 1 — American League against War and Fascism, affiche (1936)
 
 > [!INDICATION]
-> Distinguer ce que révèle le nom de l’organisme de ce qu’il faudrait voir ou lire sur l’affiche pour pouvoir l’affirmer.
+> Repérer l’action demandée au lecteur et chercher comment les symboles de l’affiche la justifient.
 
 #### Solution
 
-La notice établit la date, le support et l’identité de l’émetteur : une organisation opposée à la guerre et au fascisme. Cette voix militante est contemporaine des Jeux de Berlin dont parlent les trois textes. Avec l’original, on confronterait le motif central aux mots de l’affiche pour identifier son destinataire et l’action éventuellement demandée. L’extraction ne permet pas cette dernière étape.
+La Ligue américaine contre la guerre et le fascisme appelle à boycotter les Jeux de Berlin de 1936. L’affiche rapproche les anneaux olympiques d’une croix gammée pour dénoncer l’usage des Jeux par le régime nazi. Un homme en uniforme qui tient une hache donne à la formule « GERMANY WANTS TO SEE YOU... » le ton d’une invitation menaçante. Le refus de participer est présenté comme un moyen de lutter contre la guerre et le fascisme.
 
 ### Document 2 — Keith Rathbone, « Despite good intentions, the Olympics has its limits in promoting peace » (5 février 2018)
 
@@ -61,9 +63,9 @@ Dans cet essai polémique de *Tribune*, Orwell admet qu’on puisse jouer par pl
 
 | Question | Affiche de 1936 | Rathbone | McCleary | Orwell |
 |---|---|---|---|---|
-| Que permet la rencontre ? | Pas d’effet diplomatique déductible. | Passage protégé, équipes communes, mais pas de paix garantie. | À Olympie, se rencontrer permet aussi de négocier. | Rencontrer un adversaire n’assure pas la bonne entente. |
-| Pourquoi le prestige compte-t-il ? | Point de vue antifasciste contemporain de Berlin. | Les Jeux peuvent servir un régime. | Influence culturelle et démonstration de puissance. | Le public prend le score pour une mesure de la valeur nationale. |
-| Qui fixe le sens de l’événement ? | Une organisation militante a aussi voix au débat. | L’objectif des organisateurs ne détermine pas l’issue politique. | Les athlètes peuvent contredire le message officiel. | Le sens prêté au résultat dépend aussi des spectateurs. |
+| Que permet la rencontre ? | La Ligue appelle à refuser de participer aux Jeux de Berlin. | Passage protégé, équipes communes, mais pas de paix garantie. | À Olympie, se rencontrer permet aussi de négocier. | Rencontrer un adversaire n’assure pas la bonne entente. |
+| Pourquoi le prestige compte-t-il ? | Les anneaux olympiques et la croix gammée sont rapprochés pour dénoncer la mise en scène du régime. | Les Jeux peuvent servir un régime. | Influence culturelle et démonstration de puissance. | Le public prend le score pour une mesure de la valeur nationale. |
+| Qui fixe le sens de l’événement ? | La Ligue conteste le message des hôtes en appelant au boycott. | L’objectif des organisateurs ne détermine pas l’issue politique. | Les athlètes peuvent contredire le message officiel. | Le sens prêté au résultat dépend aussi des spectateurs. |
 
 ### Partie I — Que peut accomplir une trêve sportive ?
 
@@ -83,7 +85,7 @@ Dans cet essai polémique de *Tribune*, Orwell admet qu’on puisse jouer par pl
 #### Solution
 
 - **II.1 — Du score au prestige.** Pour Orwell, la défaite devient intolérable quand le public se croit lui-même déshonoré. Cela explique pourquoi le désir de l’emporter peut primer sur le respect des règles.
-- **II.2 — De l’audience à l’influence.** Distinguer l’attrait culturel des tournées de la NBA de la propagande raciale à Berlin. Rapprocher l’affiche du second exemple par sa date et son émetteur, sans lui attribuer de slogan.
+- **II.2 — De l’audience à l’influence.** Distinguer l’attrait culturel des tournées de la NBA de la propagande raciale à Berlin. L’affiche conteste cette vitrine en rapprochant les anneaux olympiques de la croix gammée et en appelant au boycott.
 
 ### Partie III — Un organisateur peut-il imposer son message ?
 
@@ -93,7 +95,7 @@ Dans cet essai polémique de *Tribune*, Orwell admet qu’on puisse jouer par pl
 #### Solution
 
 - **III.1 — Produire un effet sans le revendiquer.** Les quatre victoires d’Owens ont une portée politique parce qu’elles contredisent le discours que les organisateurs voulaient accréditer.
-- **III.2 — Choisir de s’exprimer.** À Mexico, les poings levés sont un geste délibéré. La controverse sur l’hymne dans la NFL déplace alors la question : ce n’est pas l’apparition de la politique qui est nouvelle, mais la contestation du droit des joueurs à utiliser leur audience.
+- **III.2 — Choisir de s’exprimer.** À Mexico, les poings levés sont un geste délibéré. La controverse sur l’hymne dans la NFL montre que l’usage croissant de cette visibilité par les joueurs ravive un débat ancien sur leur droit de s’exprimer.
 
 > [!METHODE]
 > Pour passer d’un paragraphe au suivant, conserver un exemple et changer la question qu’on lui pose. Berlin clôt ici l’analyse de la propagande et ouvre celle de ses limites : le régime choisit la vitrine, pas le vainqueur.
@@ -111,11 +113,11 @@ Plans for the two Koreas to march under one flag at the 2018 Winter Olympics rai
 
 * * *
 
-In a 2018 article for *The Conversation*, Rathbone recalls that the ancient truce gave athletes safe passage to Olympia. Yet the same gathering, McCleary observes in *Northeastern University Political Review* (2019), also enabled Greek cities to negotiate military alliances. Coubertin hoped that regular contact between young competitors would dispel prejudice. Such encounters can foster cooperation: in 1994, Orthodox, Catholic and Muslim athletes shared a Bosnian bobsleigh while war raged at home. The International Olympic Committee has won United Nations support for ceasefires, but diplomatic endorsement does not guarantee compliance. The proposal for Korean women to play hockey on the same side followed repeated joint appearances by countries still technically at war.
+In a 2018 article for *The Conversation*, Rathbone recalls that the ancient truce gave athletes safe passage to Olympia. Yet the same gathering, McCleary observes in *Northeastern University Political Review* (2019), also enabled Greek cities to negotiate military alliances. Coubertin hoped that regular contact between young competitors would dispel prejudice. Such encounters can foster cooperation: in 1994, a Bosnian bobsleigh team brought together Orthodox, Catholic and Muslim athletes while fighting continued. The International Olympic Committee has won United Nations support for ceasefires, but diplomatic endorsement does not guarantee compliance. The proposal for Korean women to play hockey on the same side followed repeated joint appearances by countries still technically at war.
 
 * * *
 
-In his 1945 essay for *Tribune*, Orwell goes further: competition can feed the antagonism it is supposed to suspend. A village game may be played for pleasure; international contests invite spectators to treat victory as a measure of national worth. Once defeat means collective disgrace, humiliating an opponent counts for more than winning fairly. National prestige also makes sport a means of exercising power. For McCleary, NBA tours of China foster cultural exchange while extending American influence. Rathbone finds a starker case at the 1936 Berlin Olympics, a showcase for Nazi racial ideology. The poster issued that year by the American League against War and Fascism brings a contemporary antifascist voice into the debate.
+In his 1945 essay for *Tribune*, Orwell goes further: competition can feed the antagonism it is supposed to suspend. A village game may be played for pleasure; international contests invite spectators to treat victory as a measure of national worth. Once defeat means collective disgrace, humiliating an opponent counts for more than winning fairly. National prestige also makes sport a means of exercising power. For McCleary, NBA tours of China foster cultural exchange while extending American influence. Rathbone finds a starker case at the 1936 Berlin Olympics, a showcase for Nazi racial ideology. In its poster, the American League against War and Fascism paired the Olympic rings with a swastika to urge a boycott.
 
 * * *
 
@@ -133,7 +135,7 @@ Sport can therefore bring adversaries onto the same team without settling their 
 > Ne pas confondre l’espoir de Coubertin avec le diagnostic de Rathbone, ni présenter l’opinion polémique d’Orwell comme un fait établi sur tout sport. Attribuer chaque thèse à celui qui la défend.
 
 > [!PIEGE]
-> Ne pas transformer l’affiche en appel avéré au boycott : contrairement aux boycotts de la guerre froide que Rathbone mentionne explicitement, le mot d’ordre de 1936 n’est pas lisible dans l’extraction.
+> Distinguer l’appel au boycott des Jeux de Berlin, que montre l’affiche, des boycotts de la guerre froide effectivement menés et relatés par Rathbone.
 
 ## Bilan
 

@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 heures, calculatrice autorisée. La partie I (Q1–Q30) porte sur la complexité du voyageur de commerce et sur l'algorithme de Christofides, en C. La partie II (Q31–Q52) étudie deux graphes dont les sommets sont eux-mêmes des arbres ; la programmation est en OCaml.
 
-Pour les tournées, on traite le cas usuel $n\geq 3$. Dans un `Chemin` représentant un circuit, le sommet de départ est répété à la fin. Les codes C utilisent `<stdlib.h>`, les structures et les primitives du sujet ; les allocations sont supposées réussir et les calculs entiers tenir dans les types employés.
+Sauf mention contraire, on traite les tournées pour $n\geq 3$. Dans un `Chemin` représentant un circuit, le sommet de départ est répété à la fin. Les codes C utilisent `<stdlib.h>` et `<stdbool.h>`, les structures et les primitives du sujet ; les allocations sont supposées réussir et les calculs entiers tenir dans les types employés.
 
 ## Partie I — Problème du voyageur de commerce
 
@@ -22,11 +24,13 @@ Le circuit **$A,C,B,D,A$ a pour poids 5** : il emprunte les deux diagonales, de 
 ### Q2
 #### Solution
 
-On fixe le départ et on permute les $n-1$ autres sommets. Les deux sens décrivent le même circuit non orienté, d'où
+Pour $n\geq 3$, on fixe le départ et on permute les $n-1$ autres sommets. Les deux sens décrivent le même circuit non orienté, d'où
 
 $$\boxed{\frac{(n-1)!}{2}\text{ circuits distincts}.}$$
 
 Si l'on distingue les sens, il y en a $(n-1)!$ à départ fixé. En donnant **le poids 1 à chaque arête**, on rend tous les circuits optimaux, de poids $n$.
+
+Avec un sommet, le seul circuit est réduit à ce sommet et a un poids nul. Avec deux sommets, le seul circuit fait un aller-retour sur leur arête, de poids total 2 si l'arête pèse 1.
 
 ### Q3
 #### Solution
@@ -40,9 +44,9 @@ typedef struct Arete Arete;
 
 int poids_chemin(Graphe g, Chemin c) {
     int p = 0;
-    for (int k = 1; k < c.longueur; ++k) {
+    for (int k = 1; k < c.longueur; k = k + 1) {
         int u = c.l_sommets[k-1], v = c.l_sommets[k];
-        p += g.adj[u*g.V + v];
+        p = p + g.adj[u*g.V + v];
     }
     return p;
 }
@@ -81,37 +85,32 @@ Un chemin orienté solution s'étend en parcourant chaque triplet dans l'ordre $
 ### Q8
 #### Solution
 
-Il faut exhiber des **couvertures par chemins orientés disjoints**, et non trois chemins hamiltoniens indépendants. Voici le test donnant les témoins à partir de la figure. Pour chacun des ensembles $P=\{1\}$, $\{1,2\}$, $\{1,2,3\}$, activer les entrées $e_p$ et les sorties $s_p$ pour $p\in P$. Énumérer les sous-ensembles d'arcs internes. Conserver ceux qui, en comptant les arcs de frontière activés, donnent à chaque sommet un prédécesseur et un successeur. Éliminer tout choix contenant un cycle interne. Suivre alors chaque entrée et vérifier qu'elle atteint la sortie **de même indice**. Les chemins ainsi lus couvrent exactement une fois tous les sommets.
+La figure 2 donne les cycles orientés $e_1\to e_2\to e_3\to e_1$ et $s_1\to s_3\to s_2\to s_1$, ainsi que les arcs $e_p\to s_p$.
 
-La figure 2 extraite ne contient pas les flèches du graphe $A$. **Les suites effectives d'arcs ne sont pas déterminables** à partir des six noms de ports.
+- Un chemin : $e_1\to e_2\to e_3\to s_3\to s_2\to s_1$.
+- Deux chemins : $e_1\to s_1$ et $e_2\to e_3\to s_3\to s_2$.
+- Trois chemins : $e_1\to s_1$, $e_2\to s_2$ et $e_3\to s_3$.
+
+Dans chaque cas, les chemins sont disjoints, couvrent les six sommets et relient les entrées aux sorties de même indice. La rotation cyclique des indices conserve les arcs de $A$ et donne une couverture pour tout ensemble non vide de positions.
 
 ### Q9
 #### Solution
 
 Il faut lire **« pour toute valuation satisfaisante »**. Pour chaque $y_k$, on choisit la chaîne positive si la variable est vraie, négative sinon. Une chaîne sans occurrence est comprise comme l'arc direct $v_k\to v_{k+1}$ ; les chaînages portent sur les occurrences.
 
-Dans chaque $A_i$, les positions choisies forment l'ensemble non vide des littéraux vrais de $C_i$. On utilise la couverture correspondante de Q8, avec permutation des ports suivant les positions concernées, comme le requiert le gadget. Chaque occurrence est ainsi traversée de son entrée à sa sortie homologue. En suivant les chaînages de $v_1$ à $v_{m+1}$, on visite une fois chaque $v_k$ et, par disjonction et couverture dans chaque copie, une fois chaque sommet de clause. **Le chemin est hamiltonien.** Si une clause est fausse, la construction ne visite pas sa copie.
+Dans chaque $A_i$, les positions choisies forment l'ensemble non vide des littéraux vrais de $C_i$. On utilise la couverture de Q8 obtenue par rotation cyclique des indices. Chaque occurrence est ainsi traversée de son entrée à sa sortie homologue. En suivant les chaînages de $v_1$ à $v_{m+1}$, on visite une fois chaque $v_k$ et, par disjonction et couverture dans chaque copie, une fois chaque sommet de clause. **Le chemin est hamiltonien.** Si une clause est fausse, la construction ne visite pas sa copie.
 
 ### Q10
 #### Solution
 
-Le point local à vérifier sur la figure est que, dans une couverture induite par le chemin, **l'ensemble des indices d'entrée utilisés coïncide avec celui des indices de sortie**. Alors l'utilisation d'un arc se propage sur toute sa chaîne d'occurrences. L'unique départ de $v_k$ sélectionne un signe ; on donne à $y_k$ la valeur rendant ce signe vrai. Si les deux chaînes sont vides, la valeur est libre. Toute copie $A_i$ doit être visitée, donc recevoir une entrée sélectionnée : $C_i$ est vraie. La valuation satisfait la formule. La propriété locale nécessaire à cet argument ne découle pas de la seule existence des couvertures de Q8 ; sa vérification graphique manque dans l'extraction.
+Dans chaque copie, lisons les indices modulo 3. Si le chemin utilise $e_p\to s_p$, il n'utilise ni $e_p\to e_{p+1}$ ni $s_{p+1}\to s_p$. Sinon, il utilise ces deux arcs, seuls autres choix pour le successeur de $e_p$ et le prédécesseur de $s_p$. Ainsi, une entrée extérieure en $e_p$ est utilisée exactement lorsque $e_{p-1}\to e_p$ est inutilisé, donc lorsque $s_p\to s_{p-1}$ est inutilisé, ce qui impose la sortie extérieure de $s_p$.
+
+L'utilisation des arcs se propage donc le long de chaque chaîne d'occurrences. Le départ de $v_k$ sélectionne l'un des deux signes de $y_k$ (au choix si les deux chaînes sont vides). Chaque copie doit recevoir une entrée, donc chaque clause contient un littéral rendu vrai par ces choix.
 
 ### Q11
 #### Solution
 
-En composant la réduction de 3-SAT au chemin hamiltonien orienté avec Q7, Q5 et Q6, on obtient la NP-difficulté du circuit hamiltonien et de la décision du voyageur de commerce. Les copies de gadgets sont de taille constante et il y a trois occurrences par clause. Le circuit hamiltonien est dans NP par vérification d'un ordre cyclique ; pour le voyageur de commerce, c'est Q4. **Les deux problèmes sont NP-complets.**
-
-On peut établir le premier maillon **indépendamment de la figure 2**, ce qui donne une preuve complète de la conclusion malgré la limite de Q10. Voici une autre réduction. Pour chaque variable, construire une ligne parcourable dans les deux sens, où $d$ est son nombre d'occurrences :
-
-$$L,\ g_0,\ a_1,b_1,\ g_1,\ \ldots,\ a_d,b_d,\ g_d,\ R.$$
-
-Relier $v_k$ aux deux bouts par des arcs sortants, et les deux bouts à $v_{k+1}$. Pour chaque clause créer un sommet $c$. À chaque occurrence positive de cette clause autoriser le détour $a_h\to c\to b_h$, et à chaque occurrence négative le détour inverse $b_h\to c\to a_h$.
-
-- Une valuation satisfaisante oriente les lignes (de gauche à droite pour vrai). On choisit une occurrence vraie par clause et on y prend le détour. Cela donne le chemin hamiltonien demandé.
-- Réciproquement, chaque garde $g_h$ doit utiliser ses deux voisins distincts. Si $p\to c$ est utilisé dans une paire d'occurrence $\{p,q\}$, alors $p$ utilise déjà sa garde et $c$. Ainsi $q$ ne peut pas être relié à $p$ dans le chemin ; outre sa garde, sa seule possibilité est **le même $c$**, qui doit donc ressortir vers $q$. Chaque détour revient dans sa propre paire. Après contraction des détours, chaque ligne est parcourue de bout en bout. Son sens donne la valeur de la variable et la visite de chaque $c$ atteste un littéral vrai.
-
-Cette construction est de taille linéaire en variables et occurrences.
+Q9 et Q10 établissent la réduction de 3-SAT au chemin hamiltonien orienté. Elle est polynomiale, car les copies de $A$ sont de taille constante et il y a trois occurrences par clause. En composant avec Q7, Q5 et Q6, on obtient la NP-difficulté du circuit hamiltonien et de la décision du voyageur de commerce. Le circuit hamiltonien est dans NP par vérification d'un ordre cyclique ; pour le voyageur de commerce, c'est Q4. **Les deux problèmes sont NP-complets.**
 
 ### I.B.2 — Approximation
 
@@ -144,10 +143,15 @@ Pour respecter les poids entiers, on peut remplacer le grand poids par $kn+1$ av
 ```c
 Arete *liste_aretes(Graphe g) {
     int n = g.V, k = n*(n-1)/2, h = 0;
-    Arete *a = malloc((size_t)k * sizeof *a);
-    for (int i = 0; i < n; ++i)
-        for (int j = i+1; j < n; ++j)
-            a[h++] = (Arete){i, j, g.adj[i*n+j]};
+    Arete *a = malloc(k * sizeof(Arete));
+    for (int i = 0; i < n; i = i + 1) {
+        for (int j = i+1; j < n; j = j + 1) {
+            a[h].s1 = i;
+            a[h].s2 = j;
+            a[h].p = g.adj[i*n+j];
+            h = h + 1;
+        }
+    }
     return a;
 }
 ```
@@ -157,10 +161,12 @@ Les indices $i<j$ donnent chaque arête non orientée exactement une fois.
 ### Q16
 #### Solution
 
+On suppose $g$ connexe. La construction de Q15 énumère toutes les paires de sommets, même pour un graphe incomplet, où le poids 0 indique une arête absente. Kruskal ignore ces entrées.
+
 ```c
-static Graphe graphe_nul(int n) {
+Graphe graphe_nul(int n) {
     Graphe t = alloue_graphe(n);
-    for (int i = 0; i < n*n; ++i) t.adj[i] = 0;
+    for (int i = 0; i < n*n; i = i + 1) t.adj[i] = 0;
     return t;
 }
 
@@ -169,16 +175,16 @@ Graphe kruskal(Graphe g) {
     Graphe t = graphe_nul(n);
     Arete *a = liste_aretes(g);
     tri_aretes(a, k);
-    int *c = malloc((size_t)n * sizeof *c);
-    for (int i = 0; i < n; ++i) c[i] = i;
+    int *c = malloc(n * sizeof(int));
+    for (int i = 0; i < n; i = i + 1) c[i] = i;
     int nb = 0;
-    for (int h = 0; h < k && nb < n-1; ++h) {
+    for (int h = 0; h < k && nb < n-1; h = h + 1) {
         int u = a[h].s1, v = a[h].s2;
         int x = c[u], y = c[v];
-        if (x != y) {
+        if (a[h].p != 0 && x != y) {
             t.adj[u*n+v] = t.adj[v*n+u] = 1;
-            ++nb;
-            for (int j = 0; j < n; ++j)
+            nb = nb + 1;
+            for (int j = 0; j < n; j = j + 1)
                 if (c[j] == y) c[j] = x;
         }
     }
@@ -205,8 +211,8 @@ Invariant : la forêt retenue $F$ est incluse dans un arbre couvrant minimal $T_
 ```c
 int degre(Graphe g, int i) {
     int d = 0;
-    for (int j = 0; j < g.V; ++j)
-        if (g.adj[i*g.V+j] != 0) ++d;
+    for (int j = 0; j < g.V; j = j + 1)
+        if (g.adj[i*g.V+j] != 0) d = d + 1;
     return d;
 }
 ```
@@ -216,10 +222,13 @@ int degre(Graphe g, int i) {
 
 ```c
 int *sommets_impairs(Graphe g, int *nb_sommets) {
-    int *s = malloc((size_t)g.V * sizeof *s);
+    int *s = malloc(g.V * sizeof(int));
     int k = 0;
-    for (int i = 0; i < g.V; ++i)
-        if (degre(g, i) % 2 != 0) s[k++] = i;
+    for (int i = 0; i < g.V; i = i + 1)
+        if (degre(g, i) % 2 != 0) {
+            s[k] = i;
+            k = k + 1;
+        }
     *nb_sommets = k;
     return s;
 }
@@ -247,16 +256,18 @@ Le circuit eulérien visite tous les sommets de $H$ : leur nombre est un plus le
 ```c
 Chemin euler_to_hamilton(Chemin c) {
     int n = 0;
-    for (int k = 0; k < c.longueur; ++k)
+    for (int k = 0; k < c.longueur; k = k + 1)
         if (c.l_sommets[k] >= n) n = c.l_sommets[k]+1;
-    unsigned char *vu = calloc((size_t)n, sizeof *vu);
+    bool *vu = malloc(n * sizeof(bool));
+    for (int v = 0; v < n; v = v + 1) vu[v] = false;
     Chemin r = alloue_chemin(n+1);
     int j = 0;
-    for (int k = 0; k < c.longueur; ++k) {
+    for (int k = 0; k < c.longueur; k = k + 1) {
         int v = c.l_sommets[k];
         if (!vu[v]) {
-            vu[v] = 1;
-            r.l_sommets[j++] = v;
+            vu[v] = true;
+            r.l_sommets[j] = v;
+            j = j + 1;
         }
     }
     r.l_sommets[j] = r.l_sommets[0];
@@ -270,7 +281,7 @@ Chemin euler_to_hamilton(Chemin c) {
 ### Q23
 #### Solution
 
-Les trois arêtes de poids 1, $AD$, $BC$ et la diagonale la plus légère, forment un chemin couvrant : **c'est $T$, de poids 3**. Les deux sommets impairs en sont les extrémités ; leur couplage consiste en l'autre diagonale, de poids 2. Ainsi $H$ est déjà le circuit **$A,C,B,D,A$**. C'est son propre raccourci hamiltonien, de poids **5**. Cette description est indépendante de l'attribution des deux poids aux diagonales.
+Les trois arêtes de poids 1, $AD$, $AC$ et $BC$, forment le chemin couvrant $D,A,C,B$ : **c'est $T$, de poids 3**. Ses sommets impairs sont $D$ et $B$. Leur couplage consiste en l'arête $BD$, de poids 2. Ainsi $H$ est déjà le circuit **$A,C,B,D,A$**. C'est son propre raccourci hamiltonien, de poids **5**.
 
 ### Q24
 #### Solution
@@ -283,8 +294,8 @@ Chemin christofides(Graphe g) {
     Graphe gi = graphe_induit(g, k, s);
     Graphe m = couplage(gi);
     Graphe grand = graphe_nul(g.V);
-    for (int i = 0; i < k; ++i)
-        for (int j = 0; j < k; ++j)
+    for (int i = 0; i < k; i = i + 1)
+        for (int j = 0; j < k; j = j + 1)
             grand.adj[s[i]*g.V+s[j]] = m.adj[i*k+j];
 
     struct Multigraphe h = multigraphe(t, grand);
@@ -370,7 +381,7 @@ La représentation OCaml du sujet donne pour l'arbre 1 **$12|4|35$**. Voici les 
 | 12 | 5 | 34 |
 | 12 | 3 | 45 |
 
-En effet un NNI conserve une cerise et change l'autre. La description de l'arbre 5 identifie $e$ comme la branche séparant $35$ de $1,2,4$. Pour le SPR non trivial donnant l'arbre 2, on déplace donc $35$ : déplacer l'autre côté ne ferait que le rattacher entre 3 et 5 comme auparavant. Soit $x$ la feuille de $\{1,2\}$ sur la branche de laquelle $35$ est greffé. **Échanger $4$ et $x$ par NNI**, sur la branche interne incidente à la cerise $12$, donne exactement le même arbre : $x$ devient centrale, $4$ forme une cerise avec l'autre feuille. Cette identification en fonction de $f$ ne nécessite pas de trancher entre ses deux positions sur le dessin extrait.
+Un NNI conserve une cerise et change l'autre, avec deux choix autour de chaque branche interne. Dans la figure 3, le SPR qui donne l'arbre 2 coupe la branche $e$ pour déplacer la cerise $35$, puis la greffe sur la branche $f$ portant la feuille 2. L'arbre obtenu est $14|2|35$. On l'obtient aussi en **échangeant les feuilles 2 et 4**, par NNI sur la branche interne incidente à la cerise $12$.
 
 ### Q32
 #### Solution
@@ -406,7 +417,7 @@ Les trois partitions en deux cerises donnent **un triangle** : chacune des deux 
 
 Pour $n\geq 3$, il y a $2n-3-n=n-3$ branches internes. Pour chacune, les quatre sous-arbres incidents admettent deux nouvelles partitions en deux paires. Elles sont distinctes puisque les feuilles sont étiquetées. Seule la bipartition des feuilles portée par la branche centrale change ; deux branches centrales différentes ne donnent donc pas le même voisin.
 
-$$\boxed{\deg_{G_{\mathrm{NNI}}(n)}=2(n-3)\quad(n\geq 3).}$$
+$$\boxed{\deg_{G_{\mathrm{NNI}}(n)}=2(n-3).}$$
 
 Pour $n=2$, le degré vaut 0.
 
@@ -488,15 +499,24 @@ let feuilles t =
 #### Solution
 
 ```ocaml
+let rec applique f liste =
+  match liste with
+  | [] -> []
+  | x :: reste -> f x :: applique f reste
+
 let degres (g : graphe) =
-  List.map (fun (_, voisins) -> List.length voisins) g
+  applique (fun (_, voisins) -> List.length voisins) g
 ```
 
 ### Q43
 #### Solution
 
 ```ocaml
-let egaux (a : arbre) (b : arbre) = a = b
+let rec egaux a b =
+  match a, b with
+  | Feuille i, Feuille j -> i = j
+  | Noeud (g1,d1), Noeud (g2,d2) -> egaux g1 g2 && egaux d1 d2
+  | _ -> false
 ```
 
 La racine fictive est fixée par la feuille maximale ; à chaque bifurcation, le fils contenant le maximum doit être à droite. Par récurrence, un arbre non raciné étiqueté a donc une unique représentation conforme. **L'égalité structurelle convient.**
@@ -505,21 +525,26 @@ La racine fictive est fixée par la feuille maximale ; à chaque bifurcation, le
 #### Solution
 
 ```ocaml
-let appartient liste a = List.exists (egaux a) liste
+let rec appartient liste a =
+  match liste with
+  | [] -> false
+  | b :: reste -> egaux a b || appartient reste a
 ```
 
 ### Q45
 #### Solution
 
 ```ocaml
-let rec maximum = function
+let rec maximum t =
+  match t with
   | Feuille i -> i
   | Noeud (_,d) -> maximum d
 
 let joint a b =
   if maximum a < maximum b then Noeud (a,b) else Noeud (b,a)
 
-let rec changements = function
+let rec changements t =
+  match t with
   | Feuille _ -> []
   | Noeud (l,r) ->
       let tourne enfant frere =
@@ -529,12 +554,13 @@ let rec changements = function
             [joint a (joint b frere); joint b (joint a frere)]
       in
       tourne l r @ tourne r l
-      @ List.map (fun l' -> joint l' r) (changements l)
-      @ List.map (fun r' -> joint l r') (changements r)
+      @ applique (fun l' -> joint l' r) (changements l)
+      @ applique (fun r' -> joint l r') (changements r)
 
-let voisinsNNI = function
+let voisinsNNI t =
+  match t with
   | Feuille _ -> []
-  | Noeud (u,f) -> List.map (fun v -> joint v f) (changements u)
+  | Noeud (u,f) -> applique (fun v -> joint v f) (changements u)
 ```
 
 Dans `changements`, le côté extérieur vers le parent reste fixe. Autour d'un enfant interne $(a,b)$ de frère $r$, on remplace le groupe $ab$ par $br$ ou $ar$. La récursion traite les branches plus profondes. On commence **sous la racine fictive** ; chaque vraie branche interne est traitée une seule fois et `joint` restaure l'ordre canonique.
@@ -543,10 +569,13 @@ Dans `changements`, le côté extérieur vers le parent reste fixe. Autour d'un 
 #### Solution
 
 ```ocaml
-let rec chenille n =
-  if n < 1 then invalid_arg "chenille"
-  else if n = 1 then Feuille 1
-  else Noeud (chenille (n-1), Feuille n)
+let chenille n =
+  let rec construit k =
+    if k = 1 then Feuille 1
+    else Noeud (construit (k-1), Feuille k)
+  in
+  if n < 2 then failwith "Il faut au moins deux feuilles"
+  else construit n
 ```
 
 L'emboîtement met les feuilles le long d'un axe, dans l'ordre demandé ; pour $n\geq 2$, le dernier nœud construit est la racine fictive.
@@ -555,7 +584,10 @@ L'emboîtement met les feuilles le long d'un axe, dans l'ordre demandé ; pour $
 #### Solution
 
 ```ocaml
-let present a g = List.exists (fun (s,_) -> egaux a s) g
+let rec present a g =
+  match g with
+  | [] -> false
+  | (s,_) :: reste -> egaux a s || present a reste
 
 let insere a g =
   if present a g then g else (a,[]) :: g
@@ -570,7 +602,7 @@ Les deux sommets sont supposés présents.
 let relie g a b =
   let ajoute x l = if appartient l x then l else x :: l in
   if egaux a b then g
-  else List.map (fun (s,l) ->
+  else applique (fun (s,l) ->
     if egaux s a then (s, ajoute b l)
     else if egaux s b then (s, ajoute a l)
     else (s,l)) g
@@ -582,14 +614,21 @@ let relie g a b =
 ```ocaml
 let grapheNNI n =
   let s = chenille n in
-  let rec explore g = function
+  let rec traite a g pile voisins =
+    match voisins with
+    | [] -> (g, pile)
+    | b :: reste ->
+        if present b g then
+          traite a (relie g a b) pile reste
+        else
+          let g' = insere b g in
+          traite a (relie g' a b) (b :: pile) reste
+  in
+  let rec explore g pile =
+    match pile with
     | [] -> g
     | a :: reste ->
-        let traite (h,pile) b =
-          if present b h then (relie h a b, pile)
-          else (relie (insere b h) a b, b :: pile)
-        in
-        let g',pile' = List.fold_left traite (g,reste) (voisinsNNI a) in
+        let g', pile' = traite a g reste (voisinsNNI a) in
         explore g' pile'
   in
   explore (insere s []) [s]
@@ -616,7 +655,7 @@ Pour $n=4$, le triangle de Q34 est aussi dans le graphe SPR et contient tous les
 
 Étiquetons les $r-1$ premières arêtes du cycle alternativement par 1 et 2 et la dernière par 3. Deux arêtes consécutives, même à la fermeture, ont des étiquettes distinctes. Pour une arête $t_it_j$ d'étiquette $k$, prenons la liaison $t_i^{(k)}t_j^{(k)}$ de Q51. Chaque clique a alors une entrée et une sortie **distinctes**. Par complétude, on peut les joindre en visitant une fois chacun des autres sommets de la clique, dans n'importe quel ordre. En concaténant ces chemins et les liaisons choisies, on obtient un circuit passant exactement une fois par chaque arbre de $B(n+1)$.
 
-**$G_{\mathrm{SPR}}(n)$ est donc hamiltonien pour $n\geq 4$.** Aux rangs 2 et 3, le graphe est réduit à un sommet ; il admet le circuit trivial si celui-ci est compté, mais pas de cycle simple de longueur au moins 3.
+Aux rangs 2 et 3, le graphe est réduit à un sommet d'après Q33. La suite réduite à ce sommet commence et finit au même endroit et le visite une seule fois. C'est donc un circuit hamiltonien au sens du sujet. **$G_{\mathrm{SPR}}(n)$ est hamiltonien pour tout $n\geq 2$.**
 
 ## Bilan
 

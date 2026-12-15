@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème part d'une question de réciproque. Multiplier une matrice par des matrices inversibles, à gauche et à droite, ne change pas son rang. La transposer non plus. **Peut-on obtenir toutes les applications linéaires qui conservent le rang en combinant ces opérations ?** Une fois la réponse établie, on peut déterminer ce qui change si l'on exige la conservation du déterminant ou du polynôme caractéristique.
@@ -12,7 +14,7 @@ Le problème part d'une question de réciproque. Multiplier une matrice par des 
 - **II, Q5 à Q19.** On étudie l'application $M\mapsto AM$, puis les deux familles $M\mapsto PMQ$ et $M\mapsto PM^\top Q$. L'ordre des facteurs est essentiel dans les formules de composition et d'inversion.
 - **III, Q20 à Q25.** Le choix de deux bases permet de réduire une matrice de rang $r$. La dernière question demande un seul couple de bases pour deux matrices différentes.
 - **IV, Q26 à Q40.** C'est la partie la plus longue en calcul. On travaille dans $\mathcal M_2(\mathbb R)$, de dimension **quatre**. On impose le rang un à quelques matrices bien choisies pour déterminer les coefficients d'une matrice d'ordre quatre.
-- **V, Q41 à Q49.** Une contradiction relie déterminant et rang. Les propriétés de la trace permettent ensuite de reconnaître une similitude, avec ou sans transposition préalable.
+- **V, Q41 à Q49.** Une contradiction relie déterminant et rang. Les propriétés de la trace permettent ensuite de reconnaître une conjugaison, avec ou sans transposition préalable.
 
 **Organisation possible des 4 heures :** 20 minutes pour I, 55 pour II, 25 pour III, 80 pour IV, 50 pour V, puis 10 de relecture. Les questions de cours Q1–Q4, Q20–Q23 et Q45–Q48 sont abordables indépendamment des calculs de IV.C. En cas de blocage à Q36, les résultats de classification indiqués par le sujet permettent de poursuivre en V.
 
@@ -263,7 +265,7 @@ Que la matrice centrale soit $M$ ou $M^\top$ ne change pas son déterminant. La 
 $$\boxed{\det P\,\det Q=1}$$
 
 > [!PIEGE]
-> La condition porte sur le produit des déterminants. Elle n'impose ni que chacun vaille $1$, ni que les deux matrices soient inverses.
+> La condition porte sur le produit des déterminants. Les deux déterminants peuvent être différents de $1$. En ordre un, on a nécessairement $Q=P^{-1}$. À partir de l'ordre deux, d'autres couples conviennent.
 
 ### Q17
 > [!INDICATION]
@@ -271,7 +273,7 @@ $$\boxed{\det P\,\det Q=1}$$
 
 #### Solution
 
-Avec $Q=P^{-1}$, la première transformation est une similitude. En effet
+Avec $Q=P^{-1}$, la première transformation est une conjugaison. En effet
 $$XI_n-PMP^{-1}=P(XI_n-M)P^{-1},$$
 et la prise des déterminants laisse $\chi_M(X)$ inchangé. Cette preuve fonctionne aussi en partant de $M^\top$. Enfin $XI_n-M^\top$ est la transposée de $XI_n-M$, qui a le même déterminant. Il en résulte que **$\Phi_{P,P^{-1}}$ et $\Psi_{P,P^{-1}}$ conservent le polynôme caractéristique**.
 
@@ -583,8 +585,10 @@ Pour revenir à l'endomorphisme initial, on compose à gauche par $(\Phi_{P_1,Q_
 Dans cette branche, $c_2\ne0$ et $b_2c_2=0$, donc $b_2=0$. On conserve également les informations de Q32 sur les colonnes extrêmes et $d_2=d_3=0$.
 
 La colonne $j$ de la matrice cherchée représente $\Phi'(\mathcal T(B_j))$. Puisque $\mathcal T$ échange $B_2$ et $B_3$ seulement, les colonnes sont successivement $C_1,C_3,C_2,C_4$. On obtient
-$$\mathrm M_{\mathcal B_{\mathrm{ca}}}(\Phi'\circ\mathcal T)
-=\begin{pmatrix}1&a_3&a_2&0\\0&b_3&0&0\\0&c_3&c_2&c_4\\0&0&0&d_4\end{pmatrix}.$$
+$$
+\mathrm M_{\mathcal B_{\mathrm{ca}}}(\Phi'\circ\mathcal T)
+=\begin{pmatrix}1&a_3&a_2&0\\0&b_3&0&0\\0&c_3&c_2&c_4\\0&0&0&d_4\end{pmatrix}.
+$$
 
 > [!PIEGE]
 > Précomposer donne $M'T$, pas $TM'$. Une permutation des vecteurs à l'entrée permute les colonnes.
@@ -722,7 +726,9 @@ Cette quantité est positive ou nulle, et elle est nulle seulement si tous les c
 
 #### Solution
 
-Avec la convention $\chi_M(X)=\det(XI_n-M)$, l'évaluation en zéro est $\det(-M)$, soit $(-1)^n\det M$. Quant au coefficient de $X^{n-1}$, il s'obtient en prenant $X$ sur $n-1$ positions diagonales et le terme $-m_{ii}$ sur la dernière : seule la permutation identité peut fixer $n-1$ positions. La somme de ces contributions est $-\operatorname{tr}M$.
+Avec la convention $\chi_M(X)=\det(XI_n-M)$, l'évaluation en zéro est $\det(-M)$, soit $(-1)^n\det M$.
+
+Notons $M_i$ la colonne $i$ de $M$ et $e_i$ le vecteur canonique d'indice $i$. Par multilinéarité du déterminant, le coefficient de $X^{n-1}$ est la somme des déterminants obtenus en remplaçant une colonne $e_i$ de l'identité par $-M_i$. En développant chacun de ces déterminants suivant la colonne $i$, on obtient $-m_{ii}$. La somme vaut donc $-\operatorname{tr}M$.
 
 Si $\chi_{\Phi(M)}=\chi_M$, leurs termes constants et leurs coefficients de $X^{n-1}$ sont égaux. **Le déterminant et la trace sont donc conservés**. En ordre un, ces deux informations coïncident.
 
@@ -745,12 +751,10 @@ Réciproquement, Q17 a montré que la conjugaison par $P$, avec ou sans transpos
 
 ## Bilan
 
-| Propriété à conserver | Transformations obtenues |
-|---|---|
-| Rang | $M\mapsto PMQ$ ou $M\mapsto PM^\top Q$, avec $P,Q$ inversibles |
-| Déterminant | Mêmes formes, avec $\det(PQ)=1$ |
-| Polynôme caractéristique | Mêmes formes, avec $Q=P^{-1}$ |
+- **Rang** — $M\mapsto PMQ$ ou $M\mapsto PM^\top Q$, avec $P,Q$ inversibles.
+- **Déterminant** — Mêmes formes, avec $\det(PQ)=1$.
+- **Polynôme caractéristique** — Mêmes formes, avec $Q=P^{-1}$.
 
 **Trois méthodes à retenir.** Pour comparer les réductions de deux opérateurs, chercher s'ils ont les mêmes polynômes annulateurs (Q9–Q12). Pour traiter le rang, adapter **deux** bases, puis exploiter le rang de sommes judicieusement choisies (Q25, Q31, Q36). Enfin, une identité de trace valable pour **toute** matrice test peut imposer une égalité de matrices (Q47–Q49).
 
-**Pour vérifier la portée du dernier argument :** la trace seule n'oblige pas une application à être une similitude. En effet, $\Phi$ conserve la trace si et seulement si $\Phi-\mathrm{Id}_E$ prend toutes ses valeurs dans le sous-espace des matrices de trace nulle. En Q49, la trace n'impose $Q=P^{-1}$ qu'après que le déterminant a réduit la recherche aux deux formes de Q44.
+**Portée de Q49.** La conservation de la trace seule caractérise une famille plus large. En effet, $\Phi$ conserve la trace si et seulement si $\Phi-\mathrm{Id}_E$ prend toutes ses valeurs dans le sous-espace des matrices de trace nulle. En Q49, la trace impose $Q=P^{-1}$ une fois les deux formes de Q44 obtenues par conservation du déterminant.

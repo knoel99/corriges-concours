@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment choisir les coefficients d’une combinaison linéaire de variables aléatoires pour qu’elle conserve le plus de variance possible ? Le sujet conduit à l’analyse en composantes principales en trois étapes :
@@ -169,7 +171,7 @@ Pour toute valeur propre $\lambda$, soit $V$ un vecteur propre associé. L’it�
 
 #### Solution
 
-La fonction $f:U\mapsto \sum_{i=1}^n u_i^2$ est continue sur l’espace des colonnes, identifié à $\mathbb R^n$. La sphère unité se décrit par $C=f^{-1}(\{1\})$. Le singleton est fermé dans $\mathbb R$ ; son image réciproque par $f$ est donc fermée dans $\mathbb R^n$.
+Pour $U=(u_1,\ldots,u_n)^\top$, posons $f(U)=\sum_{i=1}^n u_i^2$. La fonction $f$ est polynomiale en les coordonnées de $U$, donc continue sur $\mathbb R^n$. La sphère unité se décrit par $C=f^{-1}(\{1\})$. Le singleton est fermé dans $\mathbb R$ ; son image réciproque par $f$ est donc fermée dans $\mathbb R^n$.
 
 ### Q11
 > [!INDICATION]
@@ -177,9 +179,9 @@ La fonction $f:U\mapsto \sum_{i=1}^n u_i^2$ est continue sur l’espace des colo
 
 #### Solution
 
-Tous les vecteurs de $C$ ont pour norme 1, donc $C$ est borné. Comme il est aussi fermé, c’est un compact de l’espace de dimension finie $\mathbb R^n$. Il est non vide, car il contient par exemple le premier vecteur de la base canonique.
+Tous les vecteurs de $C$ ont pour norme 1, donc $C$ est borné. Il est aussi fermé d’après Q10. Il est non vide, car il contient par exemple le premier vecteur de la base canonique.
 
-La fonction $U\mapsto U^\top AU$ est polynomiale en les coordonnées de $U$. En prenant ensuite la valeur absolue, on conserve la continuité. **Une fonction réelle continue sur ce compact non vide y atteint un maximum.**
+La fonction $U\mapsto U^\top AU$ est polynomiale en les coordonnées de $U$. En prenant ensuite la valeur absolue, on conserve la continuité. Le théorème des bornes atteintes s’applique à une fonction réelle continue sur un fermé borné non vide d’un espace de dimension finie. **La fonction atteint donc un maximum sur $C$.**
 
 ### Q12
 > [!INDICATION]
@@ -187,7 +189,7 @@ La fonction $U\mapsto U^\top AU$ est polynomiale en les coordonnées de $U$. En 
 
 #### Solution
 
-Le spectre réel est supposé non vide et il est fini. Prenons une valeur propre $\lambda$ dont le module est maximal. Si $V$ est un vecteur propre correspondant, $U=V/\|V\|$ appartient à $C$ et reste propre pour $\lambda$. On a donc
+Le spectre réel est supposé non vide et il est fini. Prenons une valeur propre $\lambda$ dont le module est maximal. Si $V$ est un vecteur propre correspondant, $U=V/\|V\|$ appartient à $C$. Il reste propre pour $\lambda$. On a donc
 
 $$\begin{aligned}
 |U^\top AU|
@@ -271,13 +273,13 @@ Notons $m=\mathbb E(Y)$ et $Y_c=Y-m$. **Rappel de cours :** la covariance de deu
 
 #### Solution
 
-Le coefficient de ligne $i$ et de colonne $j$ du produit $Y_cY_c^\top$ est $(Y_i-m_i)(Y_j-m_j)$. Par définition, son espérance est la covariance de $Y_i$ et $Y_j$. Comme l’espérance matricielle se calcule terme à terme, on a
+Le coefficient $(i,j)$ du produit $Y_cY_c^\top$ est $(Y_i-m_i)(Y_j-m_j)$. Son espérance existe par hypothèse et vaut $\operatorname{cov}(Y_i,Y_j)$. Comme l’espérance matricielle se calcule terme à terme, on a
 
 $$\boxed{\Sigma_Y=\mathbb E(Y_cY_c^\top)}$$
 
 Le produit des deux réels centrés ne dépend pas de leur ordre, ce qui prouve aussi la symétrie de $\Sigma_Y$.
 
-Maintenant, pour $U$ déterministe, l’espérance de $Y+U$ est $m+U$. Le vecteur centré de $Y+U$ est donc exactement $Y_c$. Son produit par sa transposée ne change pas : **$\Sigma_{Y+U}=\Sigma_Y$**.
+Maintenant, pour $U$ déterministe, chaque composante $Y_i+u_i$ admet pour espérance $m_i+u_i$ par linéarité. Le vecteur centré de $Y+U$ est donc exactement $Y_c$. Les produits des composantes centrées sont les mêmes que pour $Y$ et admettent donc une espérance finie. Ainsi **$\Sigma_{Y+U}=\Sigma_Y$**.
 
 ### Q17
 > [!INDICATION]
@@ -292,9 +294,9 @@ Maintenant, pour $U$ déterministe, l’espérance de $Y+U$ est $m+U$. Le vecteu
 
 $$|Z_k|^2\le \left(\sum_{j=1}^n m_{k,j}^2\right)\sum_{j=1}^n Y_j^2$$
 
-Le membre de droite est intégrable. Chaque $Z_k$ a donc un moment d’ordre deux et une espérance finie ; de plus chaque produit $Z_k Z_\ell$ est intégrable, à nouveau par Cauchy-Schwarz. Cela justifie l’existence de tous les termes à calculer.
+Le membre de droite est intégrable. Chaque $Z_k$ a donc un moment d’ordre deux et une espérance finie. De plus, l’inégalité $2|Z_kZ_\ell|\le Z_k^2+Z_\ell^2$ justifie l’intégrabilité de chaque produit, donc l’existence de toutes les covariances.
 
-La linéarité de l’espérance appliquée à chaque ligne donne $\mathbb E(Z)=Mm$. Ainsi $Z-\mathbb E(Z)=MY_c$, et Q16 donne
+Par linéarité, on obtient $\mathbb E(Z_k)=\sum_{j=1}^n m_{k,j}\mathbb E(Y_j)$ pour chaque $k$, d’où $\mathbb E(Z)=Mm$. Ainsi $Z-\mathbb E(Z)=MY_c$, et Q16 donne
 
 $$\begin{aligned}
 \Sigma_Z
@@ -304,7 +306,7 @@ $$\begin{aligned}
 \end{aligned}$$
 
 > [!METHODE]
-> Vérifier les dimensions : le vecteur transformé a $p$ composantes, donc sa covariance doit avoir $p$ lignes et $p$ colonnes, même si $M$ est rectangulaire.
+> Le vecteur transformé a $p$ composantes. Vérifier que sa matrice de covariance est bien carrée de taille $p$, même si $M$ est rectangulaire.
 
 ## II.B — Propriété des valeurs propres
 
@@ -333,7 +335,7 @@ $$\begin{aligned}
 
 #### Solution
 
-D’une part, le coefficient d’indice $(i,i)$ de $D$ est une valeur propre $\lambda_i$ de $\Sigma_Y$. D’autre part, c’est le coefficient $(i,i)$ de $\Sigma_X$, donc la variance de $X_i$. On en déduit
+La matrice $D$ contient les valeurs propres $\lambda_i$ de $\Sigma_Y$ dans l’ordre fixé en Q18. Comme $\Sigma_X=D$, son coefficient diagonal d’indice $i$ est la variance de $X_i$. On en déduit
 
 $$\boxed{\lambda_i=\mathbb V(X_i)\ge 0}$$
 
@@ -368,7 +370,7 @@ Les variances individuelles peuvent changer ; **c’est leur somme qui est conse
 
 #### Solution
 
-Choisissons $n$ variables $B_i$ indépendantes de loi de Bernoulli de paramètre $1/2$, sur l’espace $\Omega$ fixé. Les variables $\varepsilon_i=2B_i-1$ prennent les valeurs $-1$ et $1$ avec la même probabilité. Elles sont donc centrées et leur carré vaut 1, d’où une variance égale à 1. Elles restent indépendantes car chacune ne dépend que de $B_i$.
+Sur $\Omega$, choisissons $n$ variables indépendantes $B_i$ de loi de Bernoulli de paramètre un demi. Les variables $\varepsilon_i=2B_i-1$ prennent les valeurs $-1$ et $1$ avec la même probabilité. Elles sont donc centrées et leur carré vaut 1, d’où une variance égale à 1. Elles restent indépendantes car chacune ne dépend que de $B_i$.
 
 Posons $Z_i=\sqrt{\lambda_i}\,\varepsilon_i$. La variance est multipliée par le carré du facteur, donc $\mathbb V(Z_i)=\lambda_i$. Deux composantes distinctes sont indépendantes et ont donc une covariance nulle. Ainsi le vecteur des $Z_i$ a **exactement la covariance $D$**. Il ne prend qu’un nombre fini de valeurs. La construction fonctionne aussi pour $\lambda_i=0$ : la composante correspondante est alors nulle.
 
@@ -413,7 +415,7 @@ Cette égalité va permettre d’interpréter une direction du noyau de $\Sigma_
 
 #### Solution
 
-Le rang est la dimension de l’image. Si $r=n$, celle-ci est un sous-espace de $\mathbb R^n$ de dimension $n$, donc c’est $\mathbb R^n$ tout entier. Quelle que soit l’issue $\omega$, le vecteur centré $Y_c(\omega)$ appartient à cet espace. L’événement considéré est donc $\Omega$ et a probabilité 1.
+Le rang est la dimension de l’image. Si $r=n$, celle-ci occupe toute la dimension de $\mathbb R^n$. Elle est donc égale à l’espace d’arrivée. Quelle que soit l’issue $\omega$, le vecteur centré $Y_c(\omega)$ appartient à cet espace. L’événement considéré est donc $\Omega$ et a probabilité 1.
 
 ### Q25
 > [!INDICATION]
@@ -453,7 +455,7 @@ car $V_j$ est dans le noyau. Il n’est pas nécessaire que $Y$ lui-même soit c
 
 #### Solution
 
-La variable $W_j=V_j^\top Y_c$ a pour espérance $V_j^\top\mathbb E(Y_c)$, qui vaut 0. Sa variance de Q26 est donc l’espérance de $W_j^2$. Une variable positive ou nulle d’espérance nulle étant nulle presque sûrement, $W_j^2$ et donc $W_j$ sont nuls presque sûrement. Cela prouve
+La variable $W_j=V_j^\top Y_c$ a pour espérance $V_j^\top\mathbb E(Y_c)$, qui vaut 0. Sa variance de Q26 est donc l’espérance de $W_j^2$. Cette espérance est nulle et s’écrit comme une somme de termes positifs ou nuls. Si $W_j$ prenait une valeur non nulle avec une probabilité strictement positive, le terme correspondant serait strictement positif. Cela prouve
 
 $$\boxed{\mathbb P(V_j^\top Y_c=0)=1}$$
 
@@ -498,7 +500,7 @@ admet pour variances individuelles $9,5,4$ et pour covariances hors diagonale 0.
 
 #### Solution
 
-Pour n’importe quel $Y$ de covariance $A_2$, et pas seulement celui construit en Q29, on obtient
+Pour tout $Y$ de covariance $A_2$ et tout $U=(u_1,u_2,u_3)^\top\in C$, Q23 donne
 
 $$q_Y(U)=9u_1^2+5u_2^2+4u_3^2$$
 
@@ -557,7 +559,7 @@ $$\boxed{\Sigma_Y=\sigma^2\big((1-\gamma)I_n+\gamma J\big)}$$
 
 #### Solution
 
-Avec $e=(1,\ldots,1)^\top$, toutes les lignes de $J$ donnent la même somme, donc
+Posons $e=(1,\ldots,1)^\top$ et prenons $U=(u_1,\ldots,u_n)^\top$. Toutes les lignes de $J$ donnent la même somme, donc
 
 $$JU=\left(\sum_{i=1}^n u_i\right)e$$
 
@@ -592,7 +594,7 @@ En Q34, $U_0$ est unitaire et propre pour la plus grande valeur propre. Ainsi $\
 
 $$\boxed{\frac{\mathbb V(Z)}{\mathbb V_T(Y)}=\frac{1+(n-1)\gamma}{n}}$$
 
-En pourcentage, cela donne $\dfrac{100[1+(n-1)\gamma]}{n}\,\%$. Deux contrôles : quand $\gamma$ tend vers 0, la part tend vers $1/n$ ; quand $\gamma=1$, elle atteint 1, et la seule direction de variance non nulle concentre toute la variance totale.
+En pourcentage, cela donne $\dfrac{100[1+(n-1)\gamma]}{n}\,\%$. Quand $\gamma$ tend vers 0, la part tend vers $1/n$. Quand $\gamma=1$, elle atteint 1. La projection sur $U_0$ concentre alors toute la variance totale et les projections sur les directions orthogonales à $U_0$ ont une variance nulle.
 
 ## III.D
 
@@ -600,13 +602,13 @@ On revient au cas général et l’on suppose cette fois les $n$ valeurs propres
 
 ### Q36
 > [!INDICATION]
-> Reprendre l’argument d’existence de Q11. Que devient la compacité lorsqu’on impose la nouvelle équation ? Vérifier aussi qu’il reste au moins un vecteur admissible.
+> Reprendre l’argument d’existence de Q11. La nouvelle équation permet-elle encore d’appliquer le théorème des bornes atteintes ? Vérifier aussi qu’il reste au moins un vecteur admissible.
 
 #### Solution
 
-La contrainte $U_0^\top U=0$ définit le noyau d’une forme linéaire continue, donc un fermé. L’ensemble $C'=C\cap U_0^\perp$ est alors fermé dans le compact $C$, donc compact. En outre, l’orthogonal de $U_0$ est de dimension $n-1\ge 1$. En y choisissant un vecteur non nul et en le normalisant, on obtient un élément de $C'$.
+La contrainte $U_0^\top U=0$ définit le noyau d’une forme linéaire continue, donc un fermé. L’ensemble $C'=C\cap U_0^\perp$ est alors fermé dans $\mathbb R^n$ comme intersection de deux fermés. Il est borné puisqu’il est contenu dans $C$. En outre, l’orthogonal de $U_0$ est de dimension $n-1\ge 1$. En y choisissant un vecteur non nul et en le normalisant, on obtient un élément de $C'$.
 
-Enfin, la variance $q_Y(U)$ est donnée par un polynôme de degré au plus deux en les coordonnées de $U$. Sa restriction au compact non vide $C'$ est continue. **Son maximum sur $C'$ est atteint.**
+Enfin, la variance $q_Y(U)$ est donnée par un polynôme de degré au plus deux en les coordonnées de $U$. La fonction $q_Y$ est donc continue sur $C'$. Le théorème des bornes atteintes sur un fermé borné non vide donne **l’existence du maximum sur $C'$**.
 
 ### Q37
 > [!INDICATION]

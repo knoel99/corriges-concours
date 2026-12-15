@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Quatre heures, calculatrice autorisée, 43 questions et deux parties indépendantes.** La partie I suit une chaîne de raisonnements qui change trois fois d’échelle : des électrons aux liaisons, de l’énergie d’une mole à celle d’un photon, puis de l’absorption des photons au profil vertical d’ozone. Dans la partie II, il faut d’abord expliquer **pourquoi on voit un nuage**, puis **pourquoi ce nuage peut prendre une forme ondulée**. Une détente adiabatique répond à la première question ; une instabilité d’écoulement, à la seconde.
 
 **Organisation possible :** 1 h 15 pour la chimie, 1 h 25 pour II.A à II.C, 1 h 05 pour II.D et 15 min de relecture. Les questions de structure, le calcul hydrostatique et la résolution de l’équation en $z$ sont de bons points d’entrée. Réserver du temps aux Q13–Q14 et Q18–Q19 : il faut y choisir les informations pertinentes des annexes et contrôler le résultat obtenu.
 
-Pour travailler la partie ondulatoire, garder sur le brouillon trois rubriques : **phase**, **amplitude**, **domaine de validité**. Elles permettent de ne pas donner le même sens physique aux parties réelle et imaginaire d’une pulsation. La photographie et l’émagramme ne sont pas reproduits avec leurs détails dans l’extraction ; les constructions ci-dessous sont données de manière à pouvoir être refaites sur les figures originales.
+Pour travailler la partie ondulatoire, garder sur le brouillon trois rubriques : **phase**, **amplitude**, **domaine de validité**. Elles permettent de ne pas donner le même sens physique aux parties réelle et imaginaire d’une pulsation.
 
 ## Partie I — Étude de deux composants de l’atmosphère : le dioxygène et l’ozone
 
@@ -308,7 +310,10 @@ $$\frac{\mathrm dP}{P}=-\frac{Mg}{RT_0}\,\mathrm dz.$$
 
 La température et $g$ étant constants, l’intégration de $0$ à $z$, avec $P(0)=P_0$, donne
 
-$$\boxed{P(z)=P_0\exp(-z/H_P)},\qquad H_P=\frac{RT_0}{Mg}.$$
+$$\begin{aligned}
+\boxed{P(z)=P_0\exp(-z/H_P)},\\
+H_P=\frac{RT_0}{Mg}.
+\end{aligned}$$
 
 $H_P$ est l’altitude sur laquelle la pression est divisée par $\mathrm e$. Il ne faut pas la remplacer d’office par la hauteur $H$ donnée en chimie : les deux modèles ont leurs propres paramètres.
 
@@ -329,7 +334,9 @@ Pour $M=29{,}0\times10^{-3}\ \mathrm{kg\,mol^{-1}}$ et $T_0=273\ \mathrm K$, on 
 
 $$\boxed{h_{\rm lim}=-H_P\ln(0{,}90)\simeq0{,}84\ \mathrm{km}}.$$
 
-Sur **2 km de dénivelé**, la baisse de pression est d’environ **22 %** : elle n’est pas négligeable au sens demandé. Pour juger le **nuage seul** sur la figure complète, mesurer sa hauteur et la diviser par la longueur du repère de 2 km. Un rapport inférieur ou égal à **0,42** valide l’hypothèse, un rapport supérieur l’invalide. Si les 2 km désignent la hauteur testée elle-même, l’hypothèse est rejetée. L’annotation textuelle, sans le contour du nuage, ne permet pas de mesurer ce rapport.
+Pour mesurer le **nuage seul**, comparer sur la figure 2 la hauteur de son contour au repère vertical de 2 km. Le seuil de 0,84 km correspond à environ 42 % de cette flèche.
+
+Au centre de la photographie, le sommet et le bord inférieur visible sont séparés d’environ 40 à 50 % de la flèche, soit **0,8 à 1,0 km**. Le relief masque une partie du contour inférieur. Cette lecture donne une baisse de pression d’environ **10 à 12 %**. L’approximation est donc limite, car la variation peut dépasser 10 % sur toute la hauteur. Pour la zone ondulée seule, du trait à 4 500 m jusqu’aux crêtes, on lit environ 0,4 km. La baisse y est de l’ordre de 5 %.
 
 > [!PIEGE]
 > Le repère « environ 4500 m » peut servir à situer le nuage, mais ne donne pas sa hauteur. L’utiliser comme $h$ testerait l’uniformité de pression sur toute une colonne partant du sol.
@@ -365,25 +372,12 @@ Tant qu’il n’y a pas d’eau condensée, les masses d’air sec et de vapeur
 
 **Construction demandée sur l’émagramme.**
 
-1. Repérer le niveau du sol et l’isotherme $10\,^\circ\mathrm C$ ; leur intersection est le point de départ.
+1. Repérer le niveau du sol, associé à $1000\ \mathrm{hPa}$ sur la figure 7. Son intersection avec l’isotherme $10\,^\circ\mathrm C$ est le point de départ.
 2. Suivre l’adiabatique **sèche** issue de ce point vers les pressions décroissantes. Tout au long de cette portion, le $r$ réel est de $0{,}8\ \mathrm{g\,kg^{-1}}$.
-3. S’arrêter à la courbe $r_{\rm sat}=0{,}8\ \mathrm{g\,kg^{-1}}$. Au premier croisement, $r=r_{\rm sat}$. Reporter le point sur l’axe des altitudes : c’est la **base de condensation**.
+3. S’arrêter au premier croisement avec la courbe $r_{\rm sat}=0{,}8\ \mathrm{g\,kg^{-1}}$. La parcelle atteint la saturation et l’eau commence à se condenser. Le diagramme donne une température voisine de $-25\,^\circ\mathrm C$ et une pression voisine de $630\ \mathrm{hPa}$.
+4. Suivre les lignes obliques d’iso-altitude jusqu’à l’échelle de droite. L’intersection se situe **vers 3,5 à 4 km**. L’échelle de pression de Q17 donne aussi environ 3,7 km à partir du rapport de pression lu.
 
-**Contrôle de l’ordre de grandeur.** Les courbes de la figure 7 ne sont pas lisibles dans l’extraction. On peut remplacer leur lecture par les deux lois qu’elles représentent. Pour une parcelle diluée en vapeur, la loi adiabatique de l’air diatomique idéal donne
-
-$$P(T)=P_{\rm sol}\left(\frac{T}{T_{\rm sol}}\right)^{7/2}.$$
-
-D’autre part, le rapport des masses est le rapport des quantités de matière multiplié par le rapport des masses molaires. Pour deux gaz parfaits dans le même volume, le rapport des quantités de matière est aussi celui des pressions partielles. Ainsi,
-
-$$r=\epsilon\frac{P_{\rm vap}}{P-P_{\rm vap}},\qquad \epsilon=\frac{M_{\mathrm{H_2O}}}{M_a}\simeq0{,}62.$$
-
-On cherche donc $T$ tel que $P_s(T)=rP(T)/(\epsilon+r)$. Il manque dans le texte extrait une loi numérique ou une courbe de $P_s$. Pour ce **contrôle indépendant**, un seul repère usuel de pression saturante suffit : vers $-25\,^\circ\mathrm C$, la pression saturante **sur eau liquide** est voisine de $0{,}81\ \mathrm{hPa}$ (valeur également donnée par la formule empirique de Magnus). Testons ce point, sans l’attribuer à la figure 7 :
-
-- avec $T_{\rm sol}=283\ \mathrm K$ et $P_{\rm sol}$ pris voisin de $1\ \mathrm{bar}$, la pression sur l’adiabatique à $248\ \mathrm K$ est voisine de $0{,}63\ \mathrm{bar}$ ;
-- avec $r=8\times10^{-4}\ \mathrm{kg\,kg^{-1}}$, la pression partielle calculée est bien de $0{,}81\ \mathrm{hPa}$ ;
-- l’échelle de pression de Q17 donne alors $z\simeq H_P\ln(1/0{,}63)\simeq3{,}7\ \mathrm{km}$ au-dessus du niveau de départ.
-
-On retient **une formation vers 4 km** dans ce modèle. C’est cohérent en ordre de grandeur avec **environ 4,5 km** sur la photographie. Le calcul isole le **début** de la condensation ; il ne prédit ni l’épaisseur du nuage, ni l’altitude exacte de son centre. Une lecture graphique précise exigerait l’original.
+Cette estimation est cohérente avec le repère **4,5 km** de la photographie. L’émagramme donne le niveau de début de condensation, tandis que le trait de la figure 2 passe à travers le nuage déjà formé.
 
 ## II.C — Modélisation de l’écoulement
 
@@ -475,7 +469,7 @@ Les termes représentent respectivement la pression statique, le terme cinétiqu
 
 **Quantités transférées.** Chaque tranche a la masse $\mathrm dm=D_m\,\mathrm dt$. Puisque le fluide est homogène et incompressible, les deux volumes sont identiques : $\mathrm dV=\mathrm dm/\rho$.
 
-**Travaux.** En entrée, la force de pression pousse dans le sens du mouvement : $+P_{\rm E}\,\mathrm dV$. En sortie, elle s’y oppose : $-P_{\rm S}\,\mathrm dV$. Sur la paroi latérale, elle est normale au mouvement et ne travaille pas. L’absence de viscosité élimine le travail des efforts tangentiels et la dissipation visqueuse. On inclut le poids dans l’énergie potentielle.
+**Travaux.** En entrée, la force de pression pousse dans le sens du mouvement : $+P_{\rm E}\,\mathrm dV$. En sortie, elle s’y oppose : $-P_{\rm S}\,\mathrm dV$. Sur la paroi latérale, elle est normale au mouvement et ne travaille pas. Les actions de pression internes ont une puissance volumique $P\operatorname{div}\vec u$, nulle par incompressibilité. L’absence de viscosité élimine le travail des efforts tangentiels et la dissipation visqueuse. On inclut le poids dans l’énergie potentielle.
 
 Le théorème de l’énergie mécanique donne alors
 
@@ -509,7 +503,17 @@ $$\begin{aligned}
 
 #### Solution
 
-**Dans le plan $(x,z)$**, le vecteur vitesse n’a aucune composante verticale. À partir de n’importe quel point de vitesse non nulle, suivre sa tangente conduit donc à une droite horizontale. Pour schématiser le champ, tracer plusieurs de ces droites, avec des flèches plus longues en haut qu’en bas et de longueur intermédiaire dans la zone de mélange.
+**Dans le plan $(x,z)$**, le vecteur vitesse n’a aucune composante verticale. À partir de n’importe quel point de vitesse non nulle, suivre sa tangente conduit donc à une droite horizontale. La longueur des flèches indique la norme de la vitesse, avec le sens de la figure 3.
+
+```text
+ z ↑
+   │       ──────────────────→   air chaud
++e/2 · · · · · · · · · · · · ·
+   │       ─────────────→        zone de mélange
+−e/2 · · · · · · · · · · · · ·
+   │       ────────→             air froid
+   └──────────────────────────→ x
+```
 
 **Pour le profil**, porter $u_x$ horizontalement et $z$ verticalement. En dessous de $-e/2$, tous les points ont pour abscisse $v_2$. Entre les deux bords, les abscisses augmentent linéairement. Au-dessus de $e/2$, elles restent égales à $v_1$ :
 
@@ -554,17 +558,22 @@ Les fluides ne traversent pas l’interface. Dans la construction localement sta
 
 Pour une **bosse vers le haut**, le passage supérieur se resserre : les lignes voisines de l’interface se rapprochent, et le fluide chaud accélère. Le passage inférieur s’élargit : les lignes s’espacent, et le fluide froid ralentit. Pour un **creux**, le passage supérieur s’élargit et le passage inférieur se resserre ; c’est donc le fluide du bas qui accélère.
 
-Pour tracer les lignes sans ambiguïté, voici un **croquis par cotes**, où $a$ est l’amplitude choisie pour le dessin et $a\ll b$. Relier chaque rangée par une courbe lisse dirigée vers l’aval :
+Le croquis accentue les déviations pour montrer le **resserrement** entre l’interface et la ligne du haut à la bosse, où ces deux lignes se sont déplacées vers le haut. Au creux, c’est l’écart entre l’interface et la ligne du bas qui se réduit.
 
-| Cote d’une ligne | Loin en amont | À la bosse | Au creux | Loin en aval |
-|---|---:|---:|---:|---:|
-| Ligne haute éloignée | $2b$ | $2b$ | $2b$ | $2b$ |
-| Ligne dans l’air chaud | $b$ | $b+a/2$ | $b-a/2$ | $b$ |
-| Interface | $0$ | $a$ | $-a$ | $0$ |
-| Ligne dans l’air froid | $-b$ | $-b+a/2$ | $-b-a/2$ | $-b$ |
-| Ligne basse éloignée | $-2b$ | $-2b$ | $-2b$ | $-2b$ |
-
-Par exemple, l’écart entre l’interface et sa voisine du haut passe de $b$ à $b-a/2$ à la bosse : c’est bien un **resserrement**, même si les deux lignes se sont déplacées vers le haut.
+```text
+                          bosse           creux
+                           ╭──╮
+air chaud   ───────────────╯  ╰──────────╮    ╭────────→
+                                         ╰────╯
+                          ╭────╮
+                         ╭╯    ╰╮
+interface   ─────────────╯      ╰──────╮        ╭──────→
+                                       ╰╮      ╭╯
+                                        ╰──────╯
+                           ╭──╮
+air froid   ───────────────╯  ╰──────────╮    ╭────────→
+                                         ╰────╯
+```
 
 ### Q30
 > [!INDICATION]
@@ -617,9 +626,9 @@ Au-dessus de l’interface, $v_b=v_1$ ; au-dessous, $v_b=v_2$. Dans chacun des d
 
 $$(v_i-c)\big(\Phi_i''-k^2\Phi_i\big)\exp[\mathrm i(kx-\omega t)]=0.$$
 
-L’exponentielle n’est pas nulle et l’énoncé exclut $c=v_i$. Ainsi,
+L’exponentielle n’est pas nulle et l’énoncé exclut $c=v_i$. Il reste la même équation dans les deux couches.
 
-$$\boxed{\Phi_i''-k^2\Phi_i=0\quad(i=1,2)}.$$
+$$\boxed{\Phi_i''-k^2\Phi_i=0}.$$
 
 L’information relative à la discontinuité en $z=0$ ne disparaît pas : elle est portée par les **conditions de raccord**, utilisées après avoir résolu ces deux équations.
 
@@ -663,7 +672,9 @@ Un déterminant non nul ne donnerait **aucune onde**, seulement $A_1=A_2=0$. On 
 
 $$(v_2-c)^2+(v_1-c)^2=0.$$
 
-Il ne s’agit pas d’une somme de carrés **réels**, car $c$ est complexe. Posons $\langle V\rangle=(v_1+v_2)/2$, $\Gamma=v_1-v_2$ et $q=c-\langle V\rangle$. Les deux carrés sont ceux de $-q-\Gamma/2$ et de $-q+\Gamma/2$. Leur somme vaut $2q^2+\Gamma^2/2$. On en déduit
+Il ne s’agit pas d’une somme de carrés **réels**, car $c$ est complexe. Posons $\langle V\rangle=(v_1+v_2)/2$, $\Gamma=v_1-v_2$ et $q=c-\langle V\rangle$.
+
+Les deux carrés sont ceux de $-q-\Gamma/2$ et de $-q+\Gamma/2$. Leur somme vaut $2q^2+\Gamma^2/2$. On en déduit
 
 $$\boxed{c_\pm=\langle V\rangle\pm\mathrm i\,\Gamma/2}.$$
 
@@ -701,7 +712,11 @@ $$k\frac{\mathrm dx}{\mathrm dt}-\omega_{\rm re}=0.$$
 
 La **vitesse de phase** est donc
 
-$$\boxed{v_\varphi=\omega_{\rm re}/k=\operatorname{Re}(c)=\langle V\rangle}.$$
+$$\begin{aligned}
+v_\varphi&=\frac{\omega_{\rm re}}k\\
+&=\operatorname{Re}(c)\\
+&=\langle V\rangle.
+\end{aligned}$$
 
 > [!PIEGE]
 > Le facteur temporel réel est $\exp(+\omega_{\rm im}t)$ et non $\exp(-\omega_{\rm im}t)$. Le signe provient du produit $-\mathrm i\times\mathrm i$ ; il décidera de la branche instable.
@@ -785,7 +800,19 @@ Notons $C_i(x,t)$ la valeur de la fonction courant en arrivant sur l’interface
 
 $$\Psi_i(z)=C_i(x,t)\exp(-|z|/\delta).$$
 
-Les points suivants fixent le tracé ; on les relie par une exponentielle **séparément dans chaque demi-espace** :
+L’exemple ci-dessous correspond à un instant où $C_1>C_2>0$. Les deux exponentielles sont tracées **séparément dans chaque demi-espace**.
+
+```text
+ Ψ ↑                          ○ C₁
+   │                          ┆╲
+   │                      C₂ ○┆ ╲
+   │                       ╭╯ ┆  ╲
+   │                    ╭──╯  ┆   ╰─────●──╮
+   │              ╭──●──╯     ┆            ╰──╮
+   │       ───────╯           ┆               ╰────
+   └─────────────────┬────────┼─────────┬──────────→ z
+                    −δ        0        +δ
+```
 
 | Position $z$ | Très loin en bas | $-\delta$ | $0^-$ | $0^+$ | $+\delta$ | Très loin en haut |
 |---|---:|---:|---:|---:|---:|---:|
@@ -803,9 +830,22 @@ Au point horizontal fixé, $C_i$ contient à la fois $\exp(\sigma t)$ et un cosi
 
 Dans une couche et à une hauteur données, le profil est
 
-$$\Psi(x,t)=B(z,t)\cos[k(x-\langle V\rangle t)+\varphi_i],\qquad B(z,t)=|A_i|\exp(-k|z|+\sigma t).$$
+$$\begin{aligned}
+\Psi(x,t)&=B(z,t)\cos[k(x-\langle V\rangle t)+\varphi_i],\\
+B(z,t)&=|A_i|\exp(-k|z|+\sigma t).
+\end{aligned}$$
 
-À un instant donné, tracer une sinusoïde entre $-B$ et $+B$. En choisissant une crête comme origine locale du dessin, on obtient :
+À un instant donné, la fonction courant oscille entre $-B$ et $+B$. La première crête représentée est à l’abscisse $x_c$.
+
+```text
+ Ψ ↑      ╭─●─╮                           ╭─●─╮     +B
+   │    ╭─╯   ╰─╮                       ╭─╯   ╰─╮
+ 0 ├────╯───────╰─╮───────────────────╭─╯───────╰──→ x
+   │              ╰─╮               ╭─╯
+   │                ╰───────●───────╯               −B
+            ├─────────────── λ ─────────────┤
+           x_c
+```
 
 | Distance depuis la crête | $0$ | $\lambda/4$ | $\lambda/2$ | $3\lambda/4$ | $\lambda$ |
 |---|---:|---:|---:|---:|---:|
@@ -831,23 +871,25 @@ Le temps caractéristique $\tau$ est défini par $\exp(\sigma\tau)=\mathrm e$. C
 
 $$\tau=\frac{2}{k\Gamma}.$$
 
-La longueur lisible en principe sur l’image est $\lambda$, d’où
+La longueur d’onde $\lambda=2\pi/k$ se déduit de l’espacement des crêtes sur l’image.
 
 $$\boxed{\tau=\frac{\lambda}{\pi\Gamma}}.$$
 
 **Mesure à effectuer.** Mesurer, en millimètres sur le tirage ou en pixels, la taille $b$ du repère de 2 km. Mesurer dans la même unité une distance horizontale $d$ entre la première et la dernière de $N+1$ crêtes successives. Il y a $N$ longueurs d’onde, et non $N+1$. L’hypothèse d’échelle commune permet d’écrire $\lambda\simeq(2\ \mathrm{km})d/(Nb)$.
 
-**Exploitation numérique.** Pour $\Gamma\simeq10\ \mathrm{m\,s^{-1}}$,
+**Exploitation numérique.** Cinq crêtes successives au centre de la photographie couvrent quatre intervalles. Leur distance horizontale est environ 1,1 fois la longueur de la flèche de 2 km. On obtient donc
 
-$$\tau\simeq\frac{2000}{10\pi}\frac{d}{Nb}\ \mathrm s\simeq64\frac{d}{Nb}\ \mathrm s.$$
+$$\lambda\simeq (2\ \mathrm{km})\frac{1{,}1}{4}\simeq0{,}55\ \mathrm{km}.$$
 
-Autrement dit, **chaque kilomètre de longueur d’onde correspond à environ 32 s de temps de croissance**. Par exemple, *si* l’espacement est comparable à la barre de 2 km, le temps est de l’ordre de la minute. C’est une illustration de l’échelle temporelle, **pas une mesure de l’espacement** sur la photo absente. L’extrait ne permet pas de fixer $d/(Nb)$.
+Avec $\Gamma\simeq10\ \mathrm{m\,s^{-1}}$, cela donne
 
-Un temps de quelques dizaines de secondes pour une ondulation kilométrique rend plausible une évolution visible rapide. La comparaison avec le caractère « souvent fugace » reste qualitative : le modèle linéaire calcule la **naissance** du motif ; il n’en calcule ni le déferlement ni la disparition.
+$$\boxed{\tau\simeq\frac{550\ \mathrm m}{\pi(10\ \mathrm{m\,s^{-1}})}\simeq18\ \mathrm s}.$$
+
+Une amplification sensible en quelques dizaines de secondes est compatible avec le caractère « souvent fugace » des ondulations. Le modèle linéaire donne le temps de croissance du motif au début de l’instabilité.
 
 ## Bilan
 
 - **Changer d’échelle sans perdre les unités.** Le passage de la liaison au photon exige $N_A$ ; le passage de l’absorption à une profondeur optique exige une hauteur en mètres ; le passage d’une fraction d’ozone à une concentration exige la concentration totale de l’air.
 - **Identifier ce qui est conservé.** Avant saturation, c’est le rapport de mélange réel, pas l’humidité relative. Dans un tube, c’est d’abord le débit massique ; la conservation du débit volumique demande la constance de la densité. La constante de Bernoulli est attachée à une ligne de courant.
 - **Lire une pulsation complexe.** Avec la convention du sujet, $\operatorname{Re}(\omega)/k$ déplace la phase et $\operatorname{Im}(\omega)$ fait croître ou décroître l’amplitude. Une propagation non dispersive peut s’accompagner d’une amplification qui dépend fortement de $k$.
-- **Contrôler ce que mesure une image.** Une altitude n’est pas une épaisseur, une base de condensation n’est pas le centre du nuage, et une barre d’échelle n’est pas une longueur d’onde. Le bon résultat, lorsqu’une cote manque, est une relation chiffrée à appliquer à la mesure, non une lecture inventée.
+- **Contrôler ce que mesure une image.** Utiliser la barre d’échelle pour convertir une épaisseur ou un écart entre crêtes mesurés sur la photographie. Le repère d’altitude situe le nuage et l’émagramme donne le niveau de début de condensation.

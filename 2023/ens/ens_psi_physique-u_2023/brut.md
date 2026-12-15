@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le sujet **Boîte à photons et boîte à électrons** comporte 71 questions en six heures, sans calculatrice. La première partie utilise des nanotubes de carbone pour étudier la quantification de la charge (Q1 à Q17) puis les interférences électroniques (Q18 à Q37). Les équations de Maxwell conduisent ensuite au modèle d'une ligne coaxiale (Q38 à Q52), puis à celui d'un résonateur micro-onde (Q53 à Q64). La phase de l'onde transmise sert enfin à mesurer une variation d'occupation électronique (Q65 à Q71).
@@ -106,7 +108,9 @@ Les égalités délimitent les seuils de transfert.
 
 ### Q8
 #### Solution
-À polarisation nulle, les valeurs extrêmes de $\alpha_g y$ sont $(2N-1)U$ et $(2N+1)U$. Au sommet supérieur, $\alpha_g y+\alpha_1x$ atteint la borne haute tandis que $\alpha_g y-(1-\alpha_1)x$ atteint la borne basse. Leur différence vaut $x$. Le sommet inférieur s'en déduit par symétrie centrale. Ainsi la demi-hauteur $H$ et la largeur $W$ en volts sont
+À polarisation nulle, les valeurs extrêmes de $\alpha_g y$ sont $(2N-1)U$ et $(2N+1)U$.
+
+Au sommet supérieur, $\alpha_g y+\alpha_1x$ atteint la borne haute tandis que $\alpha_g y-(1-\alpha_1)x$ atteint la borne basse. Leur différence vaut $x$. Le sommet inférieur s'en déduit par symétrie centrale. Ainsi la demi-hauteur $H$ et la largeur $W$ en volts sont
 
 $$\boxed{H=\frac{2U}{e}}$$
 
@@ -187,7 +191,7 @@ Dans le modèle de paliers proposé, $I$ est constant dans chaque cellule. En ba
 #### Solution
 Sur la figure 1.2, à polarisation nulle, les cinq croisements successifs se lisent vers 1,286 V, 1,3025 V, 1,313 V, 1,324 V et 1,3345 V de grille.
 
-On lit un grand intervalle de largeur $w_G\simeq16{,}5\,\mathrm{mV}$ puis trois petits de largeur moyenne $w\simeq10{,}7\,\mathrm{mV}$. Cette suite suggère **quatre états de même énergie**, puis un saut $\delta\epsilon$ vers le quadruplet suivant. La figure permet d'identifier un groupe, sans établir la répétition indéfinie du motif.
+On lit un grand intervalle de largeur $w_G\simeq16{,}5\,\mathrm{mV}$ puis trois petits de largeur moyenne $w\simeq10{,}7\,\mathrm{mV}$. Le grand intervalle indique un saut $\delta\epsilon$, suivi de quatre niveaux dont les énergies sont compatibles avec une **dégénérescence d'ordre quatre**. La figure permet d'identifier un groupe, sans établir la répétition indéfinie du motif.
 
 On suit les deux familles de traits de $-2$ à $+2\,\mathrm{mV}$ en ordonnée. Leurs décalages horizontaux respectifs sont d'environ $+9{,}5$ et $-2{,}5\,\mathrm{mV}$. On en tire les pentes $s_+\simeq0{,}42$ et $s_-\simeq-1{,}6$. Par Q9 et Q11,
 
@@ -221,33 +225,45 @@ Le rayon du nanotube et l'épaisseur d'oxyde sont de quelques nanomètres. La la
 
 ### Q16
 #### Solution
-Dans le diélectrique homogène de permittivité $\varepsilon$, l'équation de Poisson est $\Delta V=-\rho/\varepsilon$, avec second membre nul hors des conducteurs. La réflexion par le plan médian échange les charges opposées. Le potentiel des deux fils, pris nul à l'infini transverse, est donc antisymétrique par cette réflexion. **Il est nul sur le plan médian.**
+Dans le diélectrique homogène de permittivité $\varepsilon$, l'équation de Poisson donne $\Delta V=0$ à l'extérieur des conducteurs. À l'équilibre, les cylindres sont équipotentiels. On impose leurs charges par unité de longueur, opposées dans le problème à deux cylindres, et on prend le potentiel nul à l'infini transverse.
 
-Dans le demi-espace conservé, la différence $u$ des deux solutions est harmonique, nulle sur le plan et tend vers zéro à l'infini. Elle est constante sur le cylindre équipotentiel. La charge par unité de longueur étant la même, le théorème de Gauss impose un flux total nul de $\nabla u$ à travers son contour. En intégrant la divergence de $u\nabla u$ dans la section extérieure $\Omega$ et en repoussant le bord lointain à l'infini, on obtient
+Pour montrer l'unicité, considérons la différence $u$ de deux potentiels qui ont les mêmes conditions aux limites et les mêmes charges sur les cylindres. On a $\Delta u=0$. Sur chaque cylindre, $u$ est constante et le flux de $\nabla u$ est nul d'après Gauss, puisque les charges sont les mêmes. Sur un éventuel plan à la masse, $u=0$.
 
-$$\int_\Omega |\nabla u|^2\,\mathrm dS=\oint_{\partial\Omega}u\,\partial_n u\,\mathrm dl.$$
+Pour $\eta>0$, posons $g(s)=[\max(s-\eta,0)]^2$. On applique le théorème de la divergence à $g(u)\nabla u$ sur une section tronquée $\Omega$ assez grande pour que $|u|<\eta$ sur son bord lointain. Comme $\Delta u=0$,
 
-Chaque contribution de bord s'annule, notamment celle du cylindre où la constante multiplie un flux nul. Ainsi $\nabla u$ est nul et la condition sur le plan fixe **$u=0$ dans tout le demi-espace étudié**.
+$$\int_\Omega g'(u)|\nabla u|^2\,\mathrm dS=\oint_{\partial\Omega}g(u)\,\partial_n u\,\mathrm dl.$$
+
+Le membre de droite est nul. En effet, $g(u)$ s'annule sur le bord lointain et sur le plan, et il est constant sur chaque cylindre, où le flux est nul.
+
+Comme $g'(u)>0$ là où $u>\eta$, le gradient s'y annule. En appliquant le même raisonnement à $-u$ et en prenant $\eta$ arbitrairement petit, on obtient $\nabla u=0$ partout, par continuité. La condition à l'infini fixe $u=0$.
+
+Pour les deux cylindres, réfléchir le potentiel par rapport au plan médian puis changer son signe préserve les charges et les autres conditions. L'unicité impose donc un potentiel antisymétrique et **nul sur le plan médian**. Sa restriction au demi-espace contenant le cylindre réel satisfait alors toutes les conditions du problème cylindre-plan. L'unicité dans ce demi-espace établit l'égalité demandée.
 
 ### Q17
 #### Solution
-Pour une même charge sur le fil réel, les potentiels des deux fils sont opposés. La tension fil-plan est la moitié de la tension entre les deux fils, d'où, en notant $h$ la distance de l'axe au plan,
+Pour une même charge sur le fil réel, les potentiels des deux fils sont opposés. La tension fil-plan est la moitié de la tension entre les deux fils, d'où, en notant $a$ la distance de l'axe au plan,
 
-$$\boxed{C_{\mathrm{fil-plan}}=2C_{2\,\mathrm{fils}}(2h).}$$
+$$\boxed{C_{\mathrm{fil-plan}}=2C_{2\,\mathrm{fils}}(2a).}$$
 
-Avec la formule (1.2) telle qu'imprimée et le rapport $h/r\simeq2$ suggéré par le sujet,
+Avec la formule (1.2) telle qu'imprimée,
 
-$$C_g^{(1.2)}=\frac{2\varepsilon_0\varepsilon_r l}{\operatorname{arccosh}(h/r)}.$$
+$$C_g^{(1.2)}=\frac{2\varepsilon_0\varepsilon_r l}{\operatorname{arccosh}(a/r)}.$$
+
+La valeur de $\operatorname{arccosh}(2)$ fournie par le sujet invite à prendre $a\simeq h$. Si $h$ est l'épaisseur séparant le plan de la surface du tube, la distance axe-plan vaut $a=h+r$ et le rapport $a/r$ est voisin de 3. Les deux lectures donnent le même ordre de grandeur.
 
 Pour $l\simeq100\,\mathrm{nm}$ et $\varepsilon_r\simeq9$, on en déduit
 
 $$\boxed{C_g^{(1.2)}\simeq 1\times10^{-17}\,\mathrm F.}$$
 
-L'ordre de grandeur concorde avec Q14. La formule imprimée semble omettre un facteur $\pi$. Pour le vérifier, plaçons deux fils fictifs de charges linéiques $\pm\lambda$ aux cotes $\pm d$ avec $d=\sqrt{h^2-r^2}$. À distance $s$ d'un fil positif, le théorème de Gauss donne un champ radial $\lambda/(2\pi\varepsilon_0\varepsilon_r s)$. En intégrant et en superposant les deux potentiels, on obtient, pour des distances $s_\pm$ aux deux fils,
+L'ordre de grandeur concorde avec Q14. La formule imprimée omet un facteur $\pi$ dans le modèle homogène. Pour le vérifier, plaçons deux fils fictifs de charges linéiques $\pm\lambda$ aux cotes $\pm d$, avec $d=\sqrt{a^2-r^2}$.
+
+À distance $s$ d'un fil positif, le théorème de Gauss donne un champ radial $\lambda/(2\pi\varepsilon_0\varepsilon_r s)$. En intégrant et en superposant les deux potentiels, on obtient, pour des distances $s_\pm$ aux deux fils,
 
 $$V=\frac{\lambda}{2\pi\varepsilon_0\varepsilon_r}\ln\frac{s_-}{s_+}.$$
 
-Sur le cercle de centre à la cote $h$ et de rayon $r$, $s_-/s_+=(h+d)/r$. Le logarithme vaut donc $\operatorname{arccosh}(h/r)$. La capacité $\lambda l/V$ du modèle homogène vaut alors $\pi$ fois la valeur issue de (1.2), soit environ **$4\times10^{-17}\,\mathrm F$** à géométrie identique.
+Sur le cercle de centre à la cote $a$ et de rayon $r$, on a $s_-/s_+=(a+d)/r$. Le logarithme vaut donc $\operatorname{arccosh}(a/r)$.
+
+La capacité $\lambda l/V$ du modèle homogène vaut alors $\pi$ fois la valeur issue de (1.2), soit environ **$4\times10^{-17}\,\mathrm F$** si $a/r\simeq2$ et **$3\times10^{-17}\,\mathrm F$** si $a/r\simeq3$.
 
 ## 1.2 Régime cohérent
 
@@ -263,7 +279,7 @@ $$\boxed{J_1=\frac{e\hbar k}{m_e}(|A_1|^2-|B_1|^2)}$$
 
 $$\boxed{J_2=\frac{e\hbar k}{m_e}(|B_2|^2-|A_2|^2).}$$
 
-Avec le facteur temporel $e^{-iEt/\hbar}$, les flèches de la figure 1.3 correspondent à $k<0$ dans (1.4). On notera $\kappa=-k>0$ le nombre d'onde d'une particule allant vers la droite.
+Le facteur temporel $e^{-iEt/\hbar}$ résulte de (1.3) pour un état stationnaire d'énergie $E$. Avec cette convention, les flèches de la figure 1.3 correspondent à $k<0$ dans (1.4). On notera $\kappa=-k>0$ le nombre d'onde d'une particule allant vers la droite.
 
 ### Q19
 #### Solution
@@ -375,12 +391,16 @@ $$\boxed{S=e^{i\theta}\begin{pmatrix}\sqrt{1-T}\,e^{i\eta}&i\sqrt T\\ i\sqrt T&\
 
 $$\boxed{\frac{\mathrm d\phi}{\mathrm dx}=-k}$$
 
-$$\boxed{\Delta\phi=\kappa L.}$$
+Ainsi $\phi(x)-\phi(0)=-kx$. Pour un aller entre $0$ et $L$,
 
-La phase du retour est identique, car le sens du vecteur d'onde et celui du déplacement s'inversent simultanément.
+$$\boxed{\Delta\phi=-kL.}$$
+
+Le résultat s'écrit aussi $\Delta\phi=\kappa L$. La phase du retour est identique, car le sens du vecteur d'onde et celui du déplacement s'inversent simultanément.
 
 ### Q28
 #### Solution
+On rapporte les amplitudes à l'entrée en $x=0$ et à la sortie en $x=L$.
+
 Posons $p=e^{i\kappa L}$ et $R_j=1-T_j$. Le trajet direct comporte deux transmissions $i\sqrt{T_j}$ et une traversée de la cavité. Il donne $-\sqrt{T_1T_2}\,p$. Chaque aller-retour supplémentaire multiplie ce terme par $\sqrt{R_1R_2}\,p^2$, car les réflexions de (1.8) sont réelles positives. Le nombre $m$ d'allers-retours parcourt les entiers naturels, zéro compris.
 
 $$\boxed{\tau_{\mathrm{tot}}=-\sqrt{T_1T_2}\,p\sum_{m\in\mathbb{N}}\big(\sqrt{R_1R_2}\,p^2\big)^m.}$$
@@ -433,15 +453,16 @@ Pour $0<T_0<1$, les maxima de période $\Delta E$ valent **exactement 1**, même
 
 $$T_{\min}=\left(\frac{T_0}{2-T_0}\right)^2.$$
 
-Voici deux tracés sur la même échelle horizontale. Les creux valent respectivement $1/81$ et $4/9$.
+Voici les deux courbes schématisées sur une période. Le minimum se trouve en $M_m=E_m+\Delta E/2$. Le creux de gauche est rehaussé pour le distinguer de l'axe.
 
 ```text
- T₀ = 1/5                       T₀ = 4/5
- 1 ┤╮           ╭╮           ╭   1 ┤╮           ╭╮           ╭
-   ││           ││           │     │ ╲         ╱  ╲         ╱
-   │╰╮         ╭╯╰╮         ╭╯ 4/9 ┤  ╰───────╯    ╰───────╯
- 0 ┼─╰─────────╯──╰─────────╯→ E 0 ┼─────────────────────────→ E
-   Eₘ           Eₘ₊₁        Eₘ₊₂   Eₘ           Eₘ₊₁        Eₘ₊₂
+ T(E)        T₀ = 1/5              T(E)        T₀ = 4/5
+ 1    ┤●                   ●       1    ┤●                   ●
+      ││                   │            │ ╲                 ╱
+      │ ╲                 ╱             │   ╲             ╱
+ 1/81 ┤  ╰────────●────────╯        4/9  ┤     ╰────●────╯
+ 0    └┬─────────┬─────────┬──→ E  0    └┬─────────┬─────────┬──→ E
+       Eₘ        Mₘ        Eₘ₊₁         Eₘ        Mₘ        Eₘ₊₁
 ```
 
 Les pics se resserrent quand $T_0$ diminue. À la résonance, les amplitudes réfléchies se compensent et tout le flux est transmis.
@@ -456,7 +477,11 @@ Donc
 
 $$\boxed{G_{\mathrm{cl}}=G_0\frac{T_1T_2}{T_1+T_2}.}$$
 
-La conductance cohérente $G_0T(k)$ oscille avec l'énergie. Pour des contacts identiques, la valeur classique est $G_0T_0/2$, tandis que le maximum cohérent vaut $G_0$. À faible transparence, le minimum cohérent, voisin de $G_0T_0^2/4$, est inférieur à la valeur classique.
+La conductance cohérente $G_{\mathrm{coh}}=G_0T(k)$ oscille avec l'énergie. En prenant la transmission de Q29, pour deux contacts de transmission non nulle,
+
+$$\frac{G_{\mathrm{coh}}}{G_{\mathrm{cl}}}=\frac{T_1+T_2}{1+R_1R_2-2\sqrt{R_1R_2}\cos(2\kappa L)}.$$
+
+Pour des contacts identiques, la valeur classique est $G_0T_0/2$, tandis que le maximum cohérent vaut $G_0$. À faible transparence, le minimum cohérent, voisin de $G_0T_0^2/4$, est inférieur à la valeur classique.
 
 ### Q35
 #### Solution
@@ -494,7 +519,9 @@ Avec Q31 et $v_g=v_F$, la flèche entre les pointillés donne, en énergie,
 
 $$\boxed{e\Delta V=\frac{hv_F}{L}.}$$
 
-Les pointillés sont vers $+3{,}7$ et $-3{,}7\,\mathrm{mV}$, soit environ $7{,}5\,\mathrm{mV}$ d'écart. Avec $v_F=8\times10^5\,\mathrm{m\,s^{-1}}$ et $h$ en $\mathrm{J\,s}$,
+Vers $V_G=0{,}95\,\mathrm V$, les deux zones claires voisines des pointillés sont séparées par une zone sombre. On lit une période verticale en prenant l'écart des pointillés, situés vers $+3{,}7$ et $-3{,}7\,\mathrm{mV}$, soit environ $7{,}5\,\mathrm{mV}$.
+
+Avec $v_F=8\times10^5\,\mathrm{m\,s^{-1}}$ et $h$ en $\mathrm{J\,s}$,
 
 $$L=\frac{hv_F}{e\Delta V}$$
 
@@ -543,6 +570,8 @@ $$\boxed{\gamma^2=-\omega^2\mu\varepsilon.}$$
 On choisit $\gamma=j\omega\sqrt{\mu\varepsilon}$ de partie réelle positive ou nulle et de partie imaginaire positive. Les profils sont liés par
 
 $$\mathbf H_\pm=\pm\sqrt{\frac{\varepsilon}{\mu}}\,\mathbf u_z\times\mathbf E_\pm.$$
+
+Maxwell-Gauss impose aussi une divergence transverse nulle pour les profils électriques. La projection de Faraday selon $z$ impose que leur rotationnel ait une composante longitudinale nulle. Les conditions aux parois fixeront la dépendance transverse.
 
 ### Q40
 #### Solution
@@ -598,7 +627,9 @@ $$\boxed{g'=-j\omega\varepsilon h.}$$
 
 ### Q44
 #### Solution
-Posons $\Lambda=\ln(b/a)$. À $z$ fixé, le champ transverse dérive d'un potentiel dans la section. La tension du conducteur central par rapport à l'extérieur est l'intégrale de $E_\rho$ de $a$ à $b$. Le courant compté selon $+z$ vaut la circulation de $\mathbf H$ autour de l'âme, car le déplacement électrique est transverse et le conducteur est parfait. Il vient
+Posons $\Lambda=\ln(b/a)$. À $z$ fixé, le champ transverse dérive d'un potentiel dans la section. La tension du conducteur central par rapport à l'extérieur est l'intégrale de $E_\rho$ de $a$ à $b$.
+
+Le courant compté selon $+z$ vaut la circulation de $\mathbf H$ autour de l'âme, car le déplacement électrique est transverse et le conducteur est parfait. Il vient
 
 $$\boxed{V(z)=\Lambda h(z)}$$
 
@@ -659,6 +690,8 @@ $$\boxed{C_\ell=\frac{\varepsilon'\mathcal E}{|V|^2}}$$
 $$\boxed{L_\ell=\frac{\mu\mathcal H}{|I|^2}}$$
 
 $$\boxed{G_\ell=\frac{\omega\varepsilon''\mathcal E}{|V|^2}.}$$
+
+Pour un tronçon de longueur $\mathrm dz$, la résistance de fuite vaut $1/(G_\ell\,\mathrm dz)$. La résistance série de Q48 décrit les pertes dans les conducteurs.
 
 ### Q47
 #### Solution
@@ -765,6 +798,8 @@ $$Z_e=Z_0\frac{Z_L\cosh(\gamma l)+Z_0\sinh(\gamma l)}{Z_0\cosh(\gamma l)+Z_L\sin
 Après division par $\cosh(\gamma l)$, on obtient (2.7),
 
 $$\boxed{Z_e=Z_0\frac{Z_L+Z_0\tanh(\gamma l)}{Z_0+Z_L\tanh(\gamma l)}.}$$
+
+Si $\cosh(\gamma l)=0$, la forme précédente en $\cosh$ et $\sinh$ donne directement $Z_e=Z_0^2/Z_L$. À ces fréquences, un circuit ouvert est vu comme un court-circuit et réciproquement.
 
 ## 2.2 Résonateur micro-onde
 

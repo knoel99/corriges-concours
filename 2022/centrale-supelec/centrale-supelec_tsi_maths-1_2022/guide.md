@@ -4,16 +4,16 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 En 4 heures, calculatrice autorisée, on passe d’une fonction réelle à une matrice qui fait évoluer toute une condition initiale. Le fil conducteur est le suivant : lorsque l’argument ou le temps s’additionne, les facteurs exponentiels se multiplient.
 
-| Partie | Questions | Travail demandé |
-|---|---|---|
-| I — L’exponentielle réelle | Q1–Q15 | Caractériser une fonction par une identité, puis sommer des probabilités à l’aide d’une série entière. |
-| II — Forme exponentielle des fonctions trigonométriques | Q16–Q23 | Traduire des identités complexes en symétries pour tracer et mesurer une courbe. |
-| III — Exponentielles de deux matrices | Q24–Q35 | Réduire les puissances d’une matrice à deux matrices fixes, puis sommer les coefficients scalaires. |
-| IV — Un système différentiel | Q36–Q41 | Choisir une base propre, résoudre trois équations scalaires et revenir à la donnée initiale. |
+- **I — L’exponentielle réelle (Q1–Q15).** Caractériser une fonction par une identité, puis sommer des probabilités à l’aide d’une série entière.
+- **II — Forme exponentielle des fonctions trigonométriques (Q16–Q23).** Traduire des identités complexes en symétries pour tracer et mesurer une courbe.
+- **III — Exponentielles de deux matrices (Q24–Q35).** Réduire les puissances d’une matrice à deux matrices fixes, puis sommer les coefficients scalaires.
+- **IV — Un système différentiel (Q36–Q41).** Choisir une base propre, résoudre trois équations scalaires et revenir à la donnée initiale.
 
 **Gestion du temps.** Une répartition possible est de réserver 50 minutes à la partie I, 60 à la partie II, 60 à la partie III, 50 à la partie IV et 20 à la relecture. Les premières identités fonctionnelles, les symétries de Q16 et les calculs de noyaux de Q36–Q37 sont abordables indépendamment du tracé. Les étapes qui demandent le plus de soin sont le changement d’indice de Q14, le tableau conjoint de Q22 et le passage des constantes d’intégration aux coordonnées initiales en Q41.
 
@@ -87,7 +87,9 @@ Le choix de $t$ étant arbitraire, l’égalité vaut pour tout couple de réels
 
 #### Solution
 
-Prenons $s=0$ dans Q5 et notons $a=f'(0)$. On trouve l’équation différentielle $f'=af$ sur $\mathbb R$. Pour la résoudre sans hypothèse supplémentaire, calculons
+Prenons $s=0$ dans Q5 et notons $a=f'(0)$. On trouve l’équation différentielle $f'=af$ sur $\mathbb R$. Il s’agit d’une équation linéaire homogène du premier ordre à coefficient constant.
+
+D’après le cours, ses solutions sont de la forme $t\mapsto ke^{at}$ avec $k\in\mathbb R$. On retrouve cette forme en calculant
 $$\frac{\mathrm d}{\mathrm dt}\big(e^{-at}f(t)\big)=e^{-at}\big(f'(t)-af(t)\big).$$
 Le membre de droite est nul. Une fonction de dérivée nulle sur un intervalle est constante. Il existe donc $k\in\mathbb R$ tel que $e^{-at}f(t)=k$ pour tout $t$. D’où
 $$\boxed{f(t)=ke^{f'(0)t}}$$
@@ -160,7 +162,9 @@ Les hypothèses assurent $u>0$, donc $e^{-u}<1$ : le numérateur $1-e^{-u}$ est 
 
 #### Solution
 
-Conditionnellement à $N_\theta=s$, on considère les $s$ indicatrices de présence au-delà de $\theta$. Chacune vaut $1$ avec probabilité $p$ ; les maintiens sont supposés indépendants dans le modèle. Pour avoir $k$ patients restants lorsque $k\le s$, on choisit leurs $k$ indices parmi les $s$. Chaque choix a pour probabilité $p^kq^{s-k}$. S’il y a plus de patients restants que d’arrivées, l’événement est impossible. Ainsi
+La probabilité de $N_\theta=s$ est strictement positive puisque $\theta>0$. On interprète les hypothèses du modèle à effectif fixé. Conditionnellement à $N_\theta=s$, les $s$ indicatrices de présence au-delà de $\theta$ sont indépendantes et suivent chacune la loi de Bernoulli de paramètre $p$.
+
+Pour avoir $k$ patients restants lorsque $k\le s$, on choisit leurs $k$ indices parmi les $s$. Chaque choix a pour probabilité $p^kq^{s-k}$. S’il y a plus de patients restants que d’arrivées, l’événement est impossible. Ainsi
 $$\mathbb P(R_\theta=k\mid N_\theta=s)=
 \begin{cases}
 \displaystyle\binom{s}{k}p^kq^{s-k},&k\le s,\\
@@ -174,7 +178,7 @@ C’est **une loi binomiale conditionnelle**. La formule couvre $s=0$ : sans arr
 
 #### Solution
 
-La probabilité de $N_\theta=s$ est strictement positive puisque $\theta>0$. La définition du conditionnement donne, pour $0\le k\le s$,
+La définition du conditionnement donne, pour $0\le k\le s$,
 $$\begin{aligned}
 \mathbb P\big((R_\theta=k)\cap(N_\theta=s)\big)
 &=\mathbb P(R_\theta=k\mid N_\theta=s)\,\mathbb P(N_\theta=s)\\
@@ -300,12 +304,13 @@ z'(t)&=\frac{2i}{3}e^{-it/2}\big(e^{3it/2}-e^{-3it/2}\big)\\
 \end{aligned}$$
 Sur l’intervalle ouvert, $\sin(3t/2)>0$. L’angle $t/2$ est entre $0$ et $\pi/3$ ; son sinus et son cosinus sont positifs. L’abscisse décroît donc strictement car $x'=-\frac43\cos(t/2)\sin(3t/2)$. L’ordonnée croît strictement car $y'=\frac43\sin(t/2)\sin(3t/2)$. Le point intermédiaire de paramètre $\pi/3$ permet de placer l’arc plutôt que de tracer la corde du triangle.
 
-| $t$ | $0$ | $]0,\pi/3[$ | $\pi/3$ | $]\pi/3,2\pi/3[$ | $2\pi/3$ |
-|---|---:|:---:|---:|:---:|---:|
-| $x'(t)$ | $0$ | $-$ | $-2\sqrt3/3$ | $-$ | $0$ |
-| $y'(t)$ | $0$ | $+$ | $2/3$ | $+$ | $0$ |
-| $x(t)$ | $1$ | $\searrow$ | $1/6$ | $\searrow$ | $-1/2$ |
-| $y(t)$ | $0$ | $\nearrow$ | $\sqrt3/6$ | $\nearrow$ | $\sqrt3/2$ |
+$$\begin{array}{c|ccccc}
+t & 0 & ]0,\pi/3[ & \pi/3 & ]\pi/3,2\pi/3[ & 2\pi/3\\ \hline
+x'(t) & 0 & - & -2\sqrt3/3 & - & 0\\
+y'(t) & 0 & + & 2/3 & + & 0\\ \hline
+x(t) & 1 & \searrow & 1/6 & \searrow & -1/2\\
+y(t) & 0 & \nearrow & \sqrt3/6 & \nearrow & \sqrt3/2
+\end{array}$$
 
 Notons $S_j=M(t_j)$. **Tangentes.** En $S_2=(1,0)$, l’axe réel est la tangente admise. Une rotation envoie une tangente à l’arc sur la tangente à l’arc image. La droite initiale passant par $O$, ses deux images passent aussi par $O$. Celle de $S_3$ a l’angle $2\pi/3$ avec l’axe réel ; celle de $S_1$ a l’angle $-2\pi/3$. On obtient
 $$\begin{aligned}
@@ -345,9 +350,11 @@ S1
 
 #### Solution
 
-Pour un arc de classe $\mathcal C^1$, la longueur se calcule en intégrant $|z'|$. Le facteur $e^{-it/2}$ de Q22 est de module $1$, donc
+Le facteur $e^{-it/2}$ de Q22 est de module $1$, donc
 $$|z'(t)|=\tfrac43|\sin(3t/2)|.$$
-Sur $[0,2\pi/3]$, le sinus est positif ou nul. L’arc y est parcouru une seule fois par stricte monotonie de $x$. Sa longueur est
+Sur $[0,2\pi/3]$, le sinus est positif ou nul. L’arc y est parcouru une seule fois par stricte monotonie de $x$. Sur $[\varepsilon,2\pi/3-\varepsilon]$ avec $0<\varepsilon<\pi/3$, la vitesse est strictement positive. La longueur de cette portion régulière s’obtient donc en intégrant $|z'|$ entre ces bornes.
+
+Pour chacune des deux portions retranchées, on peut approcher sa longueur par des lignes polygonales inscrites. Chaque segment de la ligne polygonale a une longueur majorée par la somme des écarts absolus de ses coordonnées. Comme $x$ et $y$ sont monotones, ces écarts s’additionnent pour donner les écarts absolus entre les extrémités de la portion. Par continuité, la borne obtenue tend vers zéro avec $\varepsilon$. La longueur de l’arc complet est donc la limite des longueurs sur les intervalles tronqués. On obtient
 $$\begin{aligned}
 L_0&=\tfrac43\int_0^{2\pi/3}\sin(3t/2)\,\mathrm dt\\
 &=\tfrac43\left[-\tfrac23\cos(3t/2)\right]_{0}^{2\pi/3}\\
@@ -427,7 +434,10 @@ $$\boxed{A=Q_1+2Q_2}$$
 #### Solution
 
 L’expression proposée au rang $0$ est $Q_1+Q_2$, qui vaut bien $I_2$. Supposons l’expression établie au rang $k$. Alors
-$$A^{k+1}=(Q_1+2Q_2)(Q_1+2^kQ_2).$$
+$$\begin{aligned}
+A^{k+1}&=(Q_1+2Q_2)(Q_1+2^kQ_2)\\
+&=Q_1^2+2^kQ_1Q_2+2Q_2Q_1+2^{k+1}Q_2^2.
+\end{aligned}$$
 Les deux produits croisés disparaissent. Le premier carré se réduit à $Q_1$ et le second projecteur reçoit le coefficient $2\cdot 2^k$. On obtient la formule au rang $k+1$. Ainsi, pour tout entier naturel,
 $$\boxed{A^k=Q_1+2^kQ_2}$$
 On peut aussi lire la formule sur chaque droite : appliquer $A$ à répétition ne change pas une composante de $F_1$, mais multiplie par $2$ à chaque étape celle de $F_2$.

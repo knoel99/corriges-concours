@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 h et se compose de cinq exercices de 20 points. Elle porte sur des notions de calcul, de statistiques, de probabilités, de fonctions, de géométrie et de programmation. Le QCM et le diagramme à compléter figurent sur les deux annexes à rendre avec la copie.
@@ -130,13 +132,13 @@ La droite représentant le prix de lancement coupe l’axe des ordonnées à 4 5
 
 #### Solution
 
-Pour respecter le budget, le prix total doit être inférieur ou égal à 8 000 000 €.
+On retire le forfait du budget pour obtenir la somme disponible en euros.
 
-$$15\,000x+4\,500\,000\leq 8\,000\,000$$
+$$8\,000\,000-4\,500\,000=3\,500\,000$$
 
-$$x\leq\frac{8\,000\,000-4\,500\,000}{15\,000}$$
+On divise cette somme par le prix d’un kilogramme supplémentaire.
 
-$$x\leq\frac{700}{3}$$
+$$\frac{3\,500\,000}{15\,000}=\frac{700}{3}$$
 
 La masse supplémentaire maximale est de **$\frac{700}{3}$ kg**, soit environ **233,33 kg**. Si l’on compte en kilogrammes entiers, le maximum est de **233 kg supplémentaires**.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Une application linéaire de déterminant 1 peut-elle faire entrer la boule unité dans un cylindre très fin ? Oui, pourvu qu’il reste des directions où l’on puisse dilater. L’intérêt du sujet est de découvrir une quantité qui interdit cette opération lorsqu’elle aussi doit être conservée : la forme bilinéaire $b_s$. Le problème en construit les outils avant de revenir aux boules et aux cylindres.
@@ -90,13 +92,15 @@ Prenons $a\ne0$ et posons $F=\mathbb R a$. Tout vecteur de $F$ est orthogonal à
 
 ### Q6
 > [!INDICATION]
-> Identifier le noyau de $d_\omega$. Pour passer de l’injectivité à la bijectivité, comparer l’espace et son dual.
+> Identifier le noyau de $d_\omega$. Pour comparer les dimensions, se demander quelles valeurs déterminent une forme linéaire.
 
 #### Solution
 
 Notons $E^*=\mathcal L(E,\mathbb R)$. La linéarité dans le second argument assure que $d_\omega(x)$ appartient bien à $E^*$ ; la linéarité dans le premier assure que $d_\omega$ est linéaire. Or $d_\omega(x)=0$ signifie que $\omega(x,y)=0$ pour **tout** $y\in E$. Par non-dégénérescence, cela impose $x=0$.
 
-L’application est injective, et sa source et son but ont même dimension : une base de $E$ possède une base duale de même cardinal. **$d_\omega$ est donc un isomorphisme.**
+Pour tout espace réel $H$ de dimension finie $d$, choisissons une base $(h_1,\ldots,h_d)$. L’application $\ell\mapsto(\ell(h_1),\ldots,\ell(h_d))$ est linéaire. Les valeurs sur la base peuvent être fixées librement et déterminent la forme linéaire. L’application est donc bijective de $\mathcal L(H,\mathbb R)$ sur $\mathbb R^d$.
+
+On obtient $\dim\mathcal L(H,\mathbb R)=d$. Appliqué à $E$, ce calcul montre que la source et le but de $d_\omega$ ont la même dimension. Comme $d_\omega$ est injective, **c’est un isomorphisme.**
 
 ### Q7
 > [!INDICATION]
@@ -589,8 +593,8 @@ La récurrence est établie : **$4m=2n$ transvections au plus suffisent.**
 
 #### Solution
 
-Appliquons Q40 à l’espace standard. Pour $M\in\mathrm{Sp}_n(\mathbb R)$ fixé, écrivons l’endomorphisme associé comme composée de transvections de directions $a_k$ et de paramètres $\lambda_k$, pour $1\le k\le p$. À $t\in[0,1]$, associons la matrice dans la base canonique de la composée
-$$\gamma(t)=\tau_{a_p}^{t\lambda_p}\circ\cdots\circ\tau_{a_1}^{t\lambda_1}.$$
+Appliquons Q40 à l’espace standard. Pour $M\in\mathrm{Sp}_n(\mathbb R)$ fixé, écrivons l’endomorphisme associé comme composée de transvections de directions $a_k$ et de paramètres $\lambda_k$, pour $1\le k\le p$. À $t\in[0,1]$, associons la matrice suivante dans la base canonique.
+$$\gamma(t)=\operatorname{Mat}_{\mathrm{can}}\bigl(\tau_{a_p}^{t\lambda_p}\circ\cdots\circ\tau_{a_1}^{t\lambda_1}\bigr).$$
 Pour chaque facteur, les coefficients de la matrice sont affines en $t$, et pour le produit ils sont polynomiaux. On a donc un chemin continu dans $\mathcal M_n(\mathbb R)$. Il reste dans le groupe par Q27 et la propriété de groupe. En $t=0$, tous les facteurs sont l’identité ; en $t=1$, on obtient la matrice $M$.
 
 Tout élément peut donc être relié à l’identité. Pour deux éléments, on parcourt en sens inverse le chemin du premier, puis le chemin du second. **Le groupe est connexe par arcs.**
@@ -745,4 +749,4 @@ Réciproquement, si $R\le R'$, tout point de la boule de rayon $R$ vérifie $x_1
 - **Orthogonaux.** Calculer leur dimension avec le rang ; décider de la somme directe en étudiant séparément la restriction de la forme. Q5 et Q9 donnent le contre-exemple et le critère.
 - **Déterminants.** L’équation matricielle donne seulement le module. Pour obtenir le signe, on peut construire des facteurs dont le signe est connu, ou relier continûment la matrice à l’identité dans le groupe.
 - **Récurrence sur un espace muni d’une forme.** Fixer un plan non dégénéré permet de perdre deux dimensions tout en conservant la structure. Le point décisif est de prolonger les transformations du supplémentaire sans défaire la correction sur le plan.
-- **Inclusions géométriques.** Sur une boule, l’homogénéité contrôle une norme d’opérateur. Sur un cylindre, seules deux coordonnées sont contrôlées, mais la forme standard apparie précisément ces deux directions. C’est cette dernière contrainte, absente pour le seul déterminant 1, qui empêche le tassement.
+- **Inclusions géométriques.** Pour une inclusion de boules, l’homogénéité étend à tout vecteur la majoration établie sur la sphère unité. Sur un cylindre, seules deux coordonnées sont contrôlées, mais la forme standard apparie précisément ces deux directions. C’est cette dernière contrainte, absente pour le seul déterminant 1, qui empêche le tassement.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Concision et ambiguïté » dure quatre heures. Elle comprend 34 questions. Les deux premières parties étudient le lien entre déterminisme et ambiguïté, puis construisent un test d’ambiguïté par produit d’automates. Les deux dernières établissent des écarts exponentiels de taille au moyen de deux familles de langages.
@@ -112,7 +114,9 @@ La table donne les états accessibles de $\widehat A_1$ et leurs transitions. L�
 
 **(iii)** Si $\rho$ est acceptant, ses deux coordonnées d’état finales sont dans $F$, donc les deux projections sont acceptantes.
 
-**(iv)** Puisque $L(A)\ne\varnothing$, choisissons un calcul acceptant $q_0\cdots q_n$. Dans $\widehat A$, la suite $(q_0,q_0,0)\cdots(q_n,q_n,0)$ part d’un état initial et n’emploie que des arcs de $T_1$. Ses projections sont toutes deux acceptantes, mais son bit final vaut $0$ et il est rejeté.
+**(iv)** Pour un mot $w$ fixé, l’existence d’une projection acceptante impose $w\in L(A)$. Réciproquement, prenons $w\in L(A)$, ce qui est possible puisque $L(A)\ne\varnothing$, et choisissons un calcul acceptant $q_0\cdots q_n$ sur $w$.
+
+Dans $\widehat A$, la suite $\rho=(q_0,q_0,0)\cdots(q_n,q_n,0)$ part d’un état initial et n’emploie que des arcs de $T_1$. Ses projections sont toutes deux acceptantes, mais son bit final vaut $0$, donc $\rho$ n’est pas acceptant.
 
 ### Q2.3
 
@@ -207,7 +211,7 @@ $$
 b'_{rs}=b_{rs}\lor\delta_{rs}
 $$
 
-Les états finaux ont leurs $k$ coordonnées dans $F$ et tous les bits à $1$. À chaque rang, le bit d’une paire signale que ses deux préfixes de calcul ont différé à un rang déjà lu. Ainsi tout calcul acceptant projette $k$ calculs acceptants deux à deux distincts. Réciproquement, tout choix ordonné de $k$ calculs acceptants distincts se relève avec les bits déterminés par ces préfixes. Pour $k=1$, il n’y a aucun bit à stocker. **L’automate reconnaît $\operatorname{Amb}_{\ge k}(A)$, qui est régulier.**
+Les états finaux ont leurs $k$ coordonnées dans $F$ et tous les bits à $1$. À chaque rang, le bit d’une paire signale que ses deux préfixes de calcul ont différé à un rang déjà lu. Ainsi tout calcul acceptant se projette sur $k$ calculs acceptants deux à deux distincts. Réciproquement, tout choix ordonné de $k$ calculs acceptants distincts se relève avec les bits déterminés par ces préfixes. Pour $k=1$, il n’y a aucun bit à stocker. **L’automate reconnaît $\operatorname{Amb}_{\ge k}(A)$, qui est régulier.**
 
 ### Q2.9
 
@@ -407,4 +411,4 @@ La construction de Q4.3 atteint cette borne pour $n\ge 2$.
 
 ## Bilan
 
-L’ambiguïté est invariante par miroir et se teste en temps quadratique par accessibilité dans un produit muni d’un bit de divergence. Pour $L_n$, les constructions donnent $n+1$ états non ambigus contre un minimum de $2^n$ états déterministes complets. Pour $K_n$, on construit un automate ambigu à $n+2$ états. Pour $n\ge 2$, le minimum non ambigu est de $2^n+1$ états.
+L’ambiguïté est invariante par miroir et se teste en temps quadratique par accessibilité dans un produit muni d’un bit de divergence. Pour $L_n$, les constructions donnent $n+1$ états non ambigus contre un minimum de $2^n$ états déterministes complets. Pour $n\ge 1$, l’automate de Q4.2 reconnaît $K_n$ avec $n+2$ états et il est ambigu, car les trois paires d’occurrences d’une lettre $x$ dans $xxx$ donnent trois calculs acceptants. Pour $n\ge 2$, le minimum non ambigu est de $2^n+1$ états.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de deux heures, notée sur 50 points, porte sur les mobilités transfrontalières dans l’Union européenne, sur les combattants de la Première Guerre mondiale et sur l’égalité entre les femmes et les hommes. Le sujet compte trois exercices. Le tableau de l’exercice 2 se complète sur l’annexe de la page 7, à rendre avec la copie.

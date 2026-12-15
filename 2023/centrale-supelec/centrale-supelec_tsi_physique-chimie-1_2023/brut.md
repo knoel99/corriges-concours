@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure 4 heures, calculatrice autorisée. Ses 47 questions portent sur quatre fonctions d’une installation maraîchère : pomper l’eau d’irrigation (Q1 à Q7), doser son dioxygène dissous (Q8 à Q22), chauffer la serre (Q23 à Q32) et refroidir la chambre de stockage (Q33 à Q47). Les données du document réponse sont utilisées ci-dessous. Deux lectures ne sont pas possibles sur l’extrait : le numéro de la pompe et la valeur numérique du titre en vapeur après détente.
+L’épreuve dure 4 heures, calculatrice autorisée. Ses 47 questions portent sur quatre fonctions d’une installation maraîchère : pomper l’eau d’irrigation (Q1 à Q7), doser son dioxygène dissous (Q8 à Q22), chauffer la serre (Q23 à Q32) et refroidir la chambre de stockage (Q33 à Q47). Les données du document réponse sont utilisées ci-dessous.
 
 ## Partie I — Puisage de l’eau pour l’irrigation
 
@@ -63,7 +65,7 @@ La hauteur manométrique nécessaire est :
 
 $$H=h+\frac{P_S-P_0}{\rho g}\simeq 35\ \mathrm m.$$
 
-Le **point de service** est donc **$3{,}6\ \mathrm{m^3\,h^{-1}}$ pour $35\ \mathrm m$**. Il faut choisir la courbe passant par ce point ou, à défaut, celle qui fournit au débit demandé une hauteur suffisante avec le plus faible excédent. **Le numéro de la pompe n’est pas identifiable : les courbes de la figure 2 ne sont pas visibles.**
+Le **point de service** correspond à **$3{,}6\ \mathrm{m^3\,h^{-1}}$ pour $35\ \mathrm m$**. À ce débit, la figure 2 indique environ $30\ \mathrm m$ pour la pompe n° 5 et $37\ \mathrm m$ pour la pompe n° 6. La **pompe n° 6** est celle qui fournit la hauteur requise avec le plus faible excédent.
 
 ## Partie II — Analyse de l’eau captée
 
@@ -133,7 +135,7 @@ $$\boxed{E^\circ_{\mathrm{Mn^{2+}/Mn}}\simeq-1{,}19\ \mathrm V}$$
 
 Il faut intersecter chaque domaine avec la bande de stabilité de l’eau comprise entre les deux droites de Q10. **Le métal Mn**, sous la droite du dihydrogène, **et l’ion libre $\mathrm{Mn^{3+}}$**, au-dessus de celle du dioxygène, **ne sont pas thermodynamiquement stables dans l’eau** sur la plage de pH étudiée.
 
-Entre $\mathrm{pH}_1$ et $\mathrm{pH}_2$, la frontière 5/2 consomme trois protons pour un électron en réduction. Elle part d’environ $1{,}51\ \mathrm V$ à $\mathrm{pH}_1$ et a pour pente $-3s$. Son intersection avec la droite du dioxygène est donc vers $\mathrm{pH}_*\simeq6{,}6$. Dans la bande de l’eau, hors frontières :
+Sur la figure 3, la frontière 5/2 coupe la droite du dioxygène vers $\mathrm{pH}_*\simeq6{,}2$. Le tracé est schématique. La pente théorique $-3s$ (trois protons consommés par électron) donnerait un croisement vers $6{,}6$ en partant de $1{,}51\ \mathrm V$ à $\mathrm{pH}_1=2{,}8$. La lecture du diagramme donne les domaines suivants dans la bande de l’eau, hors frontières.
 
 | pH | Espèces du manganèse thermodynamiquement stables |
 |---|---|
@@ -143,7 +145,7 @@ Entre $\mathrm{pH}_1$ et $\mathrm{pH}_2$, la frontière 5/2 consomme trois proto
 
 En particulier, en milieu basique, le dioxygène peut oxyder l’hydroxyde de manganèse(II).
 
-### II.B — Dosage du dioxygène dissout dans l’eau par la méthode de Winkler
+### II.B — Dosage du dioxygène dissous dans l’eau par la méthode de Winkler
 
 ### II.B.1) Première étape
 
@@ -224,9 +226,7 @@ Pour exécuter le programme extrait, il faut aussi respecter la casse à la lign
 ### Q22
 #### Solution
 
-Le programme calcule une concentration en $\mathrm{g\,L^{-1}}$. La figure 5 n’affiche pas de valeurs lisibles dans l’extrait. La moyenne attendue est voisine de $0{,}0120\ \mathrm{g\,L^{-1}}$. Pour les tirages indépendants du programme, l’estimation au premier ordre de l’écart-type relatif est :
-
-$$\frac{u(c)}{c}\simeq\sqrt{\left(\frac{u(C_1)}{C_1}\right)^2+\left(\frac{u(V_{\mathrm{eq}})}{V_{\mathrm{eq}}}\right)^2+\left(\frac{u(V_0)}{V_0}\right)^2}\simeq0{,}1005.$$
+La figure 5 donne une moyenne de $0{,}011986\ \mathrm{g\,L^{-1}}$ et un écart-type de $0{,}0012095\ \mathrm{g\,L^{-1}}$.
 
 L’écriture attendue à la précision de l’expérience, avec une **incertitude-type**, est :
 
@@ -377,17 +377,24 @@ Sur le diagramme des frigoristes, $h$ croît vers la droite et $P$ vers le haut,
 | $2{,}7\ \mathrm{bar}$ | $6:256$ ; $7:397$ ; $1:402$ |
 | $11{,}6\ \mathrm{bar}$ | $5:256$ ; $4:264$ ; $3:421$ ; $2:442$ |
 
-Tracé orienté, hors échelle :
+Tracé orienté dans la zone utile de la figure A. Les pointillés indiquent les bords de la cloche de saturation.
 
 ```text
-P (bar)
-11,6    5 ← 4 ←──────────────────── 3 ←── 2
-        ↓                                ↗
- 2,7    6 ──────────────────→ 7 → 1
-        ───────────────────────────────────→ h
+P (bar, échelle logarithmique)
+      ↑
+ 16,7 │                            ·                                  ·
+ 11,6 │                    5←4──────────────────←───────────────────3──←──2
+  8,0 │                 ·  │                                       ·   ╱
+  5,6 │             ·      ↓                                      ·  ↗
+  3,9 │         ·          │                                    · ╱
+  2,7 │     ·              6──────────────────→───────────────7→1
+  1,9 │  ·                                                  ·
+      └──────┬────────────┬───────────┬────────────┬───────────┬────────────┬→
+            200          250         300          350         400          450
+                                                                     h (kJ/kg)
 ```
 
-Relier 1 à 2 par une isentrope montante ; aller de 2 à 5 sur l’isobare haute, puis de 5 à 6 à enthalpie constante. Revenir de 6 à 1 sur l’isobare basse. **Le trajet $3\to4$ est une condensation totale isobare.**
+La montée de 1 à 2 schématise la compression isentropique. Aller de 2 à 5 sur l’isobare haute, puis de 5 à 6 à enthalpie constante. Revenir de 6 à 1 sur l’isobare basse. Les points 3 et 7 sont sur le bord vapeur, le point 4 sur le bord liquide et le point 6 à l’intérieur de la cloche. **Le trajet $3\to4$ est une condensation totale isobare.**
 
 ### Q39
 #### Solution
@@ -402,11 +409,11 @@ Le cycle est parcouru **dans le sens antihoraire** : vers la droite à basse pre
 ### Q41
 #### Solution
 
-Le point 6 est diphasé. Il faut lire ou interpoler la courbe isotitre passant par le point $(h_6,P_6)=(256\ \mathrm{kJ\,kg^{-1}},2{,}7\ \mathrm{bar})$. De façon équivalente, en notant $h_\ell$ l’enthalpie du liquide saturé à cette pression et en utilisant $h_7$ pour la vapeur saturée :
+Le point 6 est diphasé. Sur la figure A, le point $(h_6,P_6)=(256\ \mathrm{kJ\,kg^{-1}},2{,}7\ \mathrm{bar})$ est au voisinage de la courbe isotitre $x_v=0{,}30$.
 
-$$\boxed{x_{v,6}=\frac{h_6-h_\ell}{h_7-h_\ell}=\frac{256-h_\ell}{397-h_\ell}}$$
+$$\boxed{x_{v,6}\simeq0{,}30}$$
 
-Dans la dernière expression, les enthalpies sont en $\mathrm{kJ\,kg^{-1}}$. **La valeur numérique n’est pas déterminable sur l’extrait** : ni le réseau d’isotitres ni la valeur de $h_\ell$ à basse pression ne sont disponibles.
+À cette pression, le bord liquide donne $h_\ell\simeq197\ \mathrm{kJ\,kg^{-1}}$. Avec $h_7=397\ \mathrm{kJ\,kg^{-1}}$ pour la vapeur saturée, on retrouve la lecture par la relation $x_{v,6}=(256-197)/(397-197)\simeq0{,}295$.
 
 ### Q42
 #### Solution

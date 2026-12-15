@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve d'option informatique dure 4 heures, calculatrice autorisée. La partie I (Q1 à Q10), indépendante, porte sur l'insertion et la rotation de mots dans des langages. Les parties II à IV (Q11 à Q39) comparent des représentations d'ensembles d'entiers : structures triées classiques, arbre binaire complet à étiquettes booléennes, puis arbre de van Emde Boas. Les programmes sont en OCaml. Le successeur est toujours **strict**, que l'entier fourni appartienne ou non à l'ensemble.
@@ -21,7 +23,7 @@ Dans un mot de $(ab)^*$, une coupure entre deux blocs $ab$, y compris aux extré
 
 $$\boxed{(ba)^*\triangleright(ab)^*=(ab)^*(ba)^*(ab)^*}$$
 
-Enfin, l'insertion conserve l'unique $b$. Réciproquement, $a^i b a^j$ s'obtient par insertion de $a^i$ au début de $b a^j$, mot admissible puisque $0\le j$. Donc :
+Enfin, l'insertion conserve l'unique $b$. Réciproquement, $a^i b a^j$ s'obtient par insertion de $a^i$ au début de $b a^j$. Ce support est admissible puisque $0\le j$. Donc :
 
 $$\boxed{a^*\triangleright\{a^pba^q:p\le q,\ p,q\in\mathbb N\}=a^*ba^*}$$
 
@@ -36,24 +38,34 @@ $$\boxed{L\triangleright(K_1K_2)=(L\triangleright K_1)K_2\cup K_1(L\trianglerigh
 
 $$\boxed{L\triangleright K_1^*=L\cup K_1^*(L\triangleright K_1)K_1^*}$$
 
-Dans le produit de zéro facteur, l'insertion donne exactement $L$. Dans un produit d'au moins un facteur de $K_1$, on choisit un facteur contenant la coupure, éventuellement à son bord : lui seul subit l'insertion. Réciproquement, chaque mot de la seconde branche correspond à une telle insertion. Le terme $L$ est indispensable en général : si $K_1=K_2=\varnothing$, les deux langages $L\triangleright K_i$ sont vides mais $L\triangleright K_1^*=L$.
+Dans le produit de zéro facteur, l'insertion donne exactement $L$. Dans un produit d'au moins un facteur de $K_1$, on choisit un facteur contenant la coupure, éventuellement à son bord : lui seul subit l'insertion. Réciproquement, chaque mot de la seconde branche correspond à une telle insertion.
+
+Le terme $L$ est indispensable en général. Prenons $K_1=K_2=\varnothing$. Les deux langages $L\triangleright K_i$ sont vides pour tout choix de $L$, alors que $L\triangleright K_1^*=L$.
 
 ### Q3
 #### Solution
 
-Fixons $L$ régulier et raisonnons par induction sur une expression régulière de $K$. Pour les expressions de base, l'insertion dans $\varnothing$ donne $\varnothing$, l'insertion dans $\{\varepsilon\}$ donne $L$, et l'insertion dans $\{x\}$, pour une lettre $x$, donne $L\{x\}\cup\{x\}L$. Ces langages sont réguliers. Les trois formules de Q2 et la stabilité par réunion, produit et étoile établissent l'hérédité. **$L\triangleright K$ est régulier.**
+Fixons $L$ régulier et raisonnons par induction sur une expression régulière de $K$.
+
+L'insertion dans le langage vide donne le langage vide. L'insertion dans $\{\varepsilon\}$ donne $L$. Pour une lettre $x$, l'insertion dans $\{x\}$ donne $L\{x\}\cup\{x\}L$. Ces langages sont réguliers.
+
+Les trois formules de Q2 et la stabilité par réunion, produit et étoile établissent l'hérédité. **$L\triangleright K$ est régulier.**
 
 ### Q4
 #### Solution
 
 Prenons $L=a^*$ et $K=\{a^pba^q:p\le q,\ p,q\in\mathbb N\}$. Par Q1, **$L\triangleright K=a^*ba^*$ est régulier**.
 
-Si un automate fini déterministe reconnaissait $K$, deux préfixes $a^i$ et $a^j$, avec $i<j$, conduiraient au même état. En poursuivant par $ba^i$, on devrait obtenir le même verdict. Or $a^iba^i\in K$ et $a^jba^i\notin K$. C'est contradictoire ; **$K$ n'est pas régulier**.
+Supposons qu'un automate fini déterministe reconnaisse $K$. Deux préfixes $a^i$ et $a^j$, avec $i<j$, conduiraient au même état.
+
+En poursuivant par $ba^i$, on devrait obtenir le même verdict. Or $a^iba^i\in K$ et $a^jba^i\notin K$. C'est contradictoire. **$K$ n'est pas régulier.**
 
 ### Q5
 #### Solution
 
-Soient $\mathcal A_K=(Q_K,I_K,F_K,\Delta_K)$ et $\mathcal A_L=(Q_L,I_L,F_L,\Delta_L)$. On lit le début du mot de $K$ dans une première copie de $\mathcal A_K$. Depuis l'état $q$, on lit le mot inséré dans une copie de $\mathcal A_L$ propre à $q$, puis on reprend la lecture en $q$ dans une seconde copie de $\mathcal A_K$.
+Soient $\mathcal A_K=(Q_K,I_K,F_K,\Delta_K)$ et $\mathcal A_L=(Q_L,I_L,F_L,\Delta_L)$. On lit le début du mot de $K$ dans une première copie de $\mathcal A_K$.
+
+Depuis l'état $q$, on lit le mot inséré dans la copie de $\mathcal A_L$ associée à cet état. On reprend ensuite la lecture en $q$ dans une seconde copie de $\mathcal A_K$.
 
 L'automate construit est $(Q',I',F',\Delta')$, avec des états d'étiquettes distinctes :
 
@@ -81,7 +93,7 @@ $$\boxed{\widehat L_1=(ab)^*\cup(ba)^*}$$
 
 En effet, la deuxième rotation redonne le mot initial, et $\varepsilon$ est fixe.
 
-Pour $L_2=a^*(ba\mid b)$, les mots $a^nba$ donnent $a^{n+1}b$ et les mots $a^nb$ donnent $ba^n$. Ainsi :
+Pour $L_2=a^*(ba\mid b)$, les mots $a^nba$ donnent $a^{n+1}b$. Les mots $a^nb$ donnent $ba^n$. Ainsi :
 
 $$\boxed{\sigma(L_2)=aa^*b\cup ba^*}$$
 
@@ -96,17 +108,19 @@ Posons $D=\{\varepsilon\}$ si $I\cap F\ne\varnothing$, et $D=\varnothing$ sinon.
 
 $$\boxed{\sigma(L)=D\cup\bigcup_{i\in I,\,q\in Q,\,f\in F}(L_{q,f}\cap X)L_{i,q}}$$
 
-Un mot accepté non vide s'écrit $ux$, où $u$ mène de $i$ à $q$ et la lettre $x$ de $q$ à $f$. Sa rotation est $xu$. Inversement, un mot de l'un de ces produits fournit ces deux chemins, donc provient de $ux\in L$. Le terme $D$ traite exactement le chemin acceptant de longueur nulle.
+Sur un chemin acceptant non vide, le préfixe $u$ mène de $i$ à $q$. La dernière transition mène de $q$ à $f$ en lisant la lettre $x$.
+
+La rotation de $ux$ est donc $xu$. Inversement, un mot de l'un de ces produits fournit ces deux chemins, donc provient de $ux\in L$. Le terme $D$ traite exactement le chemin acceptant de longueur nulle.
 
 ### Q8
 #### Solution
 
-$L_{q,r}$ est reconnu par l'automate de transitions $\Delta$, d'unique état initial $q$ et d'unique état final $r$. Le langage fini $X$ est régulier. La formule de Q7 ne fait intervenir que des intersections, concaténations et réunions finies de langages réguliers. **$\sigma(L)$ est régulier.**
+Pour reconnaître $L_{q,r}$, on conserve les transitions de l'automate. On choisit $q$ comme seul état initial et $r$ comme seul état final. Le langage fini $X$ est régulier. La formule de Q7 ne fait intervenir que des intersections, concaténations et réunions finies de langages réguliers. **$\sigma(L)$ est régulier.**
 
 ### Q9
 #### Solution
 
-La rotation inverse $\tau$ fixe $\varepsilon$ et transforme $xu$ en $ux$ pour $x\in X$. Pour un langage régulier $M$, dans un automate le reconnaissant, on isole cette fois la première lettre :
+La rotation inverse $\tau$ fixe $\varepsilon$. Pour une lettre $x$, elle transforme $xu$ en $ux$. Pour un langage régulier $M$, dans un automate le reconnaissant, on isole cette fois la première lettre :
 
 $$\tau(M)=D\cup\bigcup_{i\in I,\,q\in Q,\,f\in F} L_{q,f}(L_{i,q}\cap X)$$
 
@@ -115,13 +129,13 @@ Ici $D=M\cap\{\varepsilon\}$. Cette réunion est régulière comme en Q8. Si $\s
 ### Q10
 #### Solution
 
-Les rotations itérées de $uv$ donnent les échanges de deux facteurs $uv\mapsto vu$ : on déplace le suffixe $v$ en $|v|$ rotations et, sur un mot non vide, le nombre de rotations se réduit modulo sa longueur. Pour un automate reconnaissant $L$, on coupe donc un chemin acceptant à l'état $q$ :
+En $|v|$ rotations, le mot $uv$ devient $vu$. Sur un mot non vide, on peut réduire le nombre de rotations modulo sa longueur, de sorte que toute rotation itérée s'obtient par un tel échange de facteurs. Pour un automate reconnaissant $L$, on coupe donc un chemin acceptant à l'état $q$ :
 
 $$\boxed{\widehat L=\bigcup_{i\in I,\,q\in Q,\,f\in F}L_{q,f}L_{i,q}}$$
 
 Le mot vide est inclus exactement si un état est initial et final. La réunion est finie, donc **$\widehat L$ est régulier si $L$ l'est**.
 
-**La réciproque est fausse.** Le langage $K$ de Q4 n'est pas régulier, mais contient $ba^n$ pour tout $n$ et n'a que des mots à un seul $b$. Ainsi $\widehat K=a^*ba^*$.
+**La réciproque est fausse.** Le langage $K$ de Q4 n'est pas régulier. Il contient $ba^n$ pour tout $n$ et n'a que des mots à un seul $b$. Ainsi $\widehat K=a^*ba^*$.
 
 ## Partie II — Représentations classiques d'ensembles
 
@@ -177,23 +191,24 @@ Le premier indice de valeur $>x$, pris égal à $n+1$ par défaut, reste dans $[
 ### Q15
 #### Solution
 
-On fusionne les deux séquences triées. Le code prend $N$ égal à la longueur physique d'une entrée, comme écrit en Q15 ; la sortie a $N+1$ cases, cardinal compris. Si les entrées ont déjà $N+1$ cases selon la convention introductive de II.B, on alloue simplement `Array.length t1` cases en sortie.
+On fusionne les deux séquences triées. Selon la convention de II.B, les entrées et la sortie ont $N+1$ cases, cardinal compris. Si on lit littéralement Q15 avec des entrées de longueur $N$, on alloue `Array.length t1 + 1` cases en sortie pour pouvoir y ranger $N$ clés.
 
 ```ocaml
 let union_vect t1 t2 =
-  let n1 = t1.(0) and n2 = t2.(0) in
-  let r = Array.make (Array.length t1 + 1) 0 in
-  let i = ref 1 and j = ref 1 and k = ref 0 in
+  let (n1, n2) = (t1.(0), t2.(0)) in
+  let r = Array.make (Array.length t1) 0 in
+  let (i, j, k) = (ref 1, ref 1, ref 0) in
   while !i <= n1 || !j <= n2 do
     let y =
       if !i > n1 then t2.(!j)
       else if !j > n2 then t1.(!i)
-      else min t1.(!i) t2.(!j)
+      else if t1.(!i) <= t2.(!j) then t1.(!i)
+      else t2.(!j)
     in
-    incr k;
+    k := !k + 1;
     r.(!k) <- y;
-    if !i <= n1 && t1.(!i) = y then incr i;
-    if !j <= n2 && t2.(!j) = y then incr j
+    if !i <= n1 && t1.(!i) = y then i := !i + 1;
+    if !j <= n2 && t2.(!j) = y then j := !j + 1
   done;
   r.(0) <- !k;
   r
@@ -209,7 +224,8 @@ Chaque minimum restant est émis une seule fois, même s'il est présent dans le
 ```ocaml
 type abr = Nil | Noeud of int * abr * abr
 
-let rec min_abr = function
+let rec min_abr a =
+  match a with
   | Nil -> -1
   | Noeud (y, Nil, _) -> y
   | Noeud (_, g, _) -> min_abr g
@@ -234,7 +250,7 @@ let rec partitionne_abr a x =
         (b, Noeud (y, g, u), v)
 ```
 
-Si $x<y$, la racine et tout le fils droit sont du côté $>x$ ; la partie du fils gauche à leur rattacher contient les clés strictement entre $x$ et $y$. L'autre cas est symétrique.
+Si $x<y$, la racine et tout le fils droit sont du côté $>x$. La partie du fils gauche à leur rattacher contient les clés strictement entre $x$ et $y$. L'autre cas est symétrique.
 
 ### Q18
 #### Solution
@@ -245,7 +261,7 @@ let insertion_abr a x =
   Noeud (x, g, d)
 ```
 
-Les deux arbres excluent $x$, donc la nouvelle racine en est l'unique occurrence. La partition suit un chemin et reconstruit au plus un nœud par niveau. Pour un arbre non vide de hauteur $h$, le pire temps est **$\Theta(h+1)$**. Pour $n=|E|$, il est **$\Theta(n+1)$**, un arbre pouvant être réduit à une chaîne.
+Les deux arbres excluent $x$, donc la nouvelle racine en est l'unique occurrence. La partition suit un chemin et reconstruit au plus un nœud par niveau. Pour un arbre non vide de hauteur $h$, le pire temps est **$\Theta(h+1)$**, atteint en choisissant pour $x$ la clé d'un nœud de profondeur maximale. Pour $n=|E|$, il est **$\Theta(n+1)$**, un arbre pouvant être réduit à une chaîne. Dans le cas vide, seule la nouvelle racine est créée.
 
 ### Q19
 #### Solution
@@ -253,7 +269,8 @@ Les deux arbres excluent $x$, donc la nouvelle racine en est l'unique occurrence
 ```ocaml
 let rec union_abr a b =
   match a, b with
-  | Nil, t | t, Nil -> t
+  | Nil, _ -> b
+  | _, Nil -> a
   | Noeud (x, g, d), t ->
       let (_, u, v) = partitionne_abr t x in
       Noeud (x, union_abr g u, union_abr d v)
@@ -268,14 +285,18 @@ On pose $U=2^p$. Les $U$ feuilles codent, de gauche à droite, les entiers de 0 
 ### Q20
 #### Solution
 
-Il y a $2^k$ nœuds à la profondeur $k$, précédés de $2^k-1$ nœuds. Leurs numéros sont donc **de $2^k$ à $2^{k+1}-1$ inclus**. Le nœud $i$ est à la profondeur $\lfloor\log_2 i\rfloor$, donc son sous-arbre a :
+Il y a $2^k$ nœuds à la profondeur $k$, précédés de $2^k-1$ nœuds. Leurs numéros sont donc **de $2^k$ à $2^{k+1}-1$ inclus**.
+
+Le nœud $i$ est à la profondeur $\lfloor\log_2 i\rfloor$, donc son sous-arbre a :
 
 $$\boxed{2^{p-\lfloor\log_2 i\rfloor}\text{ feuilles}}$$
 
 ### Q21
 #### Solution
 
-Écrivons $i=2^k+j$, où $j$ est le rang à partir de zéro sur le niveau. Les fils ont pour rangs $2j$ et $2j+1$ au niveau suivant. Leurs numéros sont donc **$2i$ et $2i+1$** si $i$ n'est pas une feuille. Inversement, le père de $i>1$ a pour numéro **$\lfloor i/2\rfloor$** ; la racine n'a pas de père.
+Écrivons $i=2^k+j$, où $j$ est le rang à partir de zéro sur le niveau. Les fils ont pour rangs $2j$ et $2j+1$ au niveau suivant.
+
+Leurs numéros sont donc **$2i$ et $2i+1$** si $i$ n'est pas une feuille. Inversement, le père de $i>1$ a pour numéro **$\lfloor i/2\rfloor$**. La racine n'a pas de père.
 
 ### Q22
 #### Solution
@@ -296,8 +317,16 @@ Les gardes excluent les entiers hors univers avant l'accès à la feuille. **Tem
 ```ocaml
 let fabrique l u =
   let e = Array.make (2 * u) false in
-  List.iter (fun x -> e.(u + x) <- true) l;
-  for i = u - 1 downto 1 do
+  let rec marque cles =
+    match cles with
+    | [] -> ()
+    | x :: suite ->
+        e.(u + x) <- true;
+        marque suite
+  in
+  marque l;
+  for j = 1 to u - 1 do
+    let i = u - j in
     e.(i) <- e.(2 * i) || e.(2 * i + 1)
   done;
   e
@@ -358,7 +387,9 @@ Dans un sous-arbre non vide, on privilégie le fils gauche s'il contient un él�
 ### Q27
 #### Solution
 
-À chaque étape, le nœud $i$ code un bloc consécutif contenant $x$. **Invariant : dans ce bloc, aucun élément de $E$ n'est strictement supérieur à $x$.** Il est vrai pour la feuille initiale.
+À chaque étape, le nœud $i$ code un bloc consécutif contenant $x$.
+
+**Dans ce bloc, aucun élément de $E$ n'est strictement supérieur à $x$.** Cet invariant est vrai pour la feuille initiale.
 
 Si le voisin droit du même niveau existe et est vide, on peut monter : si $i$ est fils gauche, le père ajoute ce voisin vide ; si $i$ est fils droit, le père n'ajoute que des valeurs à gauche. L'invariant est conservé.
 
@@ -385,7 +416,9 @@ let successeur e x =
 ### Q29
 #### Solution
 
-Soit $r$ le nombre de remontées avant de trouver le bloc non vide contenant le successeur $y$. La descente de `minlocal` comporte $r$ arêtes ; le coût total est en $O(1+r)$. Si $r\ge1$, juste avant la dernière remontée, le voisin droit, de longueur $2^{r-1}$, était vide. Par l'invariant de Q27, ce bloc est entièrement entre $x$ et $y$. Ainsi :
+Soit $r$ le nombre de remontées avant de trouver le bloc non vide contenant le successeur $y$. La descente de `minlocal` comporte $r$ arêtes. Le coût total est en $O(1+r)$.
+
+Si $r\ge1$, juste avant la dernière remontée, le voisin droit, de longueur $2^{r-1}$, était vide. Par l'invariant de Q27, ce bloc est entièrement entre $x$ et $y$. Ainsi :
 
 $$y-x\ge 2^{r-1}+1$$
 
@@ -410,26 +443,35 @@ Depuis le minimum, les successeurs parcourent chaque élément une et une seule 
 ### Q31
 #### Solution
 
-Si $n=0$, le temps est **$\Theta(1)$**. Sinon, notons $x_1<\cdots<x_n$ les éléments, $x_{n+1}=U$ et $d_i=x_{i+1}-x_i$. La recherche du minimum coûte $\Theta(p+1)$. Par Q29, y compris la borne admise pour le dernier appel, les autres opérations coûtent $O(n+\sum_i\log_2 d_i)$. Par concavité :
+Si $n=0$, le temps est **$\Theta(1)$**. Sinon, notons $x_1<\cdots<x_n$ les éléments, $x_{n+1}=U$ et $d_i=x_{i+1}-x_i$.
 
-$$\sum_{i=1}^n\log_2 d_i\le n\log_2\left(\frac{U-x_1}{n}\right)\le n\log_2(U/n)$$
+La recherche du minimum coûte $\Theta(p+1)$. Par Q29, y compris la borne admise pour le dernier appel, les autres opérations coûtent $O(n+\sum_i\log_2 d_i)$. Comme la somme des écarts vaut $U-x_1$, la concavité donne
+
+$$
+\begin{aligned}
+\sum_{i=1}^n\log_2 d_i &\le n\log_2\left(\frac{U-x_1}{n}\right)\\
+&\le n\log_2(U/n).
+\end{aligned}
+$$
 
 Comme $p=\log_2 n+\log_2(U/n)$, le coût initial est absorbé. Pour $n\ge1$, le **temps dans le pire cas** est :
 
 $$\boxed{\Theta\bigl(n(1+\log_2(2^p/n))\bigr)}$$
 
-En effet, pour $n\ge2$, on peut choisir $0,s,\ldots,(n-1)s$ avec $s=2^{\lfloor\log_2(U/n)\rfloor}$. Après $r$ remontées réussissant à localiser le successeur, les deux clés sont dans deux blocs adjacents de taille $2^r$, donc leur écart est au plus $2^{r+1}-1$. Pour un écart $s$, il faut ainsi $r\ge\log_2 s$. Les $n-1$ appels réussis atteignent l'ordre annoncé. Pour $n=1$, la recherche initiale du minimum suffit à l'atteindre.
+En effet, pour $n\ge2$, on peut choisir $0,s,\ldots,(n-1)s$ avec $s=2^{\lfloor\log_2(U/n)\rfloor}$. Après $r$ remontées réussissant à localiser le successeur, les deux clés sont dans deux blocs adjacents de taille $2^r$, donc leur écart est au plus $2^{r+1}-1$.
+
+Pour un écart $s$, il faut ainsi $r\ge\log_2 s$. Les $n-1$ appels réussis atteignent l'ordre annoncé. Pour $n=1$, la recherche initiale du minimum suffit à l'atteindre.
 
 ### Q32
 #### Solution
 
 La structure offre **l'appartenance en temps constant**, des mises à jour en $O(p+1)$ sans décalage ni équilibrage, et un successeur dont le coût dépend de l'écart à parcourir. L'énumération d'un ensemble dense coûte $O(n)$. Contrairement à un simple tableau de présence, on peut sauter des blocs vides.
 
-En contrepartie, **l'univers doit être borné et la mémoire est en $\Theta(2^p)$**, même pour un singleton. Cette structure convient à un univers connu, de taille comparable au cardinal, avec de nombreux tests et recherches ordonnées. Pour un ensemble très clairsemé, un arbre de recherche équilibré stockant seulement les clés peut être préférable.
+En contrepartie, **l'univers doit être borné et la mémoire est en $\Theta(2^p)$**, même pour un singleton. Cette structure convient à un univers connu, de taille comparable au cardinal, avec de nombreux tests et recherches ordonnées. Pour un ensemble très clairsemé, un arbre binaire de recherche stockant seulement les clés occupe moins d'espace.
 
 ## Partie IV — Arbres de van Emde Boas
 
-L'ordre est $N=2^{2^p}$. Pour $N>2$, on note $b=\sqrt N$ : il y a $b$ blocs et un résumé, tous d'ordre $b$. Le minimum est conservé **hors des blocs**.
+L'ordre est $N=2^{2^p}$. Pour $N>2$, on note $b=\sqrt N$. Il y a $b$ blocs et un résumé, tous d'ordre $b$. Le minimum est conservé **hors des blocs**.
 
 ### Q33
 #### Solution
@@ -462,12 +504,18 @@ type veb = { mutable mini : int; mutable maxi : int; table : veb array }
 let rec creer_veb p =
   if p = 0 then { mini = -1; maxi = -1; table = [||] }
   else
-    let b = 1 lsl (1 lsl (p - 1)) in
+    let rec ordre r =
+      if r = 0 then 2
+      else
+        let b = ordre (r - 1) in
+        b * b
+    in
+    let b = ordre (p - 1) in
     { mini = -1; maxi = -1;
       table = Array.init (b + 1) (fun _ -> creer_veb (p - 1)) }
 ```
 
-`Array.init` construit des enfants distincts, condition nécessaire puisque leurs champs sont mutables.
+L'ordre se calcule en partant de 2 et en élevant au carré à chaque niveau. `Array.init` appelle la fonction de création pour chaque indice. Les enfants sont donc distincts, ce qui est nécessaire puisque leurs champs sont mutables.
 
 ### Q35
 #### Solution
@@ -503,7 +551,7 @@ let rec successeur_veb v x =
   else if Array.length v.table = 0 then v.maxi
   else
     let b = Array.length v.table - 1 in
-    let h = x / b and l = x mod b in
+    let (h, l) = (x / b, x mod b) in
     let c = v.table.(h) in
     if l < c.maxi then
       b * h + successeur_veb c l
@@ -526,8 +574,8 @@ let rec insertion_veb v x =
   if v.mini = -1 then remplit_vide v x
   else if x = v.mini || x = v.maxi then ()
   else if Array.length v.table = 0 then begin
-    v.mini <- min v.mini x;
-    v.maxi <- max v.maxi x
+    if x < v.mini then v.mini <- x
+    else if x > v.maxi then v.maxi <- x
   end
   else begin
     let y =
@@ -537,9 +585,9 @@ let rec insertion_veb v x =
         ancien
       end else x
     in
-    v.maxi <- max v.maxi y;
+    if y > v.maxi then v.maxi <- y;
     let b = Array.length v.table - 1 in
-    let h = y / b and l = y mod b in
+    let (h, l) = (y / b, y mod b) in
     let c = v.table.(h) in
     if c.mini = -1 then begin
       remplit_vide c l;

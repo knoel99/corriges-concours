@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de série générale dure 2 heures et compte six exercices sur 100 points. Elle porte sur le calcul numérique, la divisibilité, la géométrie, les grandeurs, les fonctions et la programmation Scratch. Les annexes des pages 9 et 10 sont à rendre avec la copie.
@@ -306,10 +308,14 @@ La représentation d’une fonction affine est une droite. Le tracé $\mathcal C
 
 La lecture des ordonnées sur la courbe donne le tableau suivant. Les deux premières images étaient fournies.
 
-| Cellule de la ligne des images | B2 | C2 | D2 | E2 | F2 | G2 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| $x$ | −3 | −2 | −1 | 0 | 1 | 2 |
-| $f(x)$ | 0 | −3 | **−4** | **−3** | **0** | **5** |
+$$
+\begin{array}{c|c|cccccc}
+  & \mathrm{A} & \mathrm{B} & \mathrm{C} & \mathrm{D} & \mathrm{E} & \mathrm{F} & \mathrm{G} \\
+\hline
+1 & x & -3 & -2 & -1 & 0 & 1 & 2 \\
+2 & f(x) & 0 & -3 & \mathbf{-4} & \mathbf{-3} & \mathbf{0} & \mathbf{5}
+\end{array}
+$$
 
 ### Q1.c
 

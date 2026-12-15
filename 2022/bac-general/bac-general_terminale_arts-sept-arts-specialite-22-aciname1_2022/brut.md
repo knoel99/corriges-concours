@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité cinéma-audiovisuel du 11 mai 2022 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Le candidat indique le sujet qu’il choisit. Le sujet 1 porte sur *Ready Player One* de Steven Spielberg (2018) et le sujet 2 sur *Cléo de 5 à 7* d’Agnès Varda (1962). Pour le film choisi, le candidat analyse un extrait sur 10 points, puis traite au choix la réécriture A ou l’essai B, également sur 10 points. Les deux corrigés proposent les deux parcours et leurs options.
 
-L’énoncé donne les bornes des extraits et le dossier de chaque essai. Les analyses s’appuient sur la situation narrative et la connaissance des films. Les extraits vidéo sont absents des fichiers locaux. Le relevé précis des plans, des raccords et des sons demande de les visionner.
+L’énoncé donne les bornes des extraits et le dossier de chaque essai. Les extraits vidéo sont absents des fichiers locaux. Les analyses s’appuient sur la connaissance des films et sur des descriptions publiées des deux séquences.
 
 **Sujet 1 — *Ready Player One*, Steven Spielberg (2018)**
 
@@ -20,15 +22,15 @@ Le passage retenu, de 00:45:04 à 00:47:32, appartient à la scène du club virt
 
 * * *
 
-Le club rend perceptible une propriété du monde virtuel. Dans la danse, les avatars peuvent s’affranchir de l’appui au sol et se mouvoir dans la hauteur comme dans la largeur. La possibilité de prendre un partenaire par la main devient celle de l’entraîner dans une trajectoire commune. Le couple se définit par la coordination de ses mouvements au milieu d’un espace fréquenté par d’autres. Cette liberté importe à la mise en scène. Un cadrage qui inclut le déplacement entier donne à lire la figure qu’ils dessinent ensemble. Le rapprochement sur un geste ou une réaction peut donner à cette figure le sens d’une invitation ou d’une hésitation. Le relevé des changements d’échelle permet de préciser comment l’extrait fait passer du spectacle de la danse à la relation qui se noue.
+Le club rend perceptible une propriété du monde virtuel. Dans la danse, les avatars peuvent s’affranchir de l’appui au sol et se mouvoir dans la hauteur comme dans la largeur. Parzival fait apparaître sous leurs pieds un damier lumineux et multicolore. Sur *Stayin’ Alive* des Bee Gees, il reprend les gestes de John Travolta dans *La Fièvre du samedi soir*. Art3mis entre dans le jeu. Les plans larges permettent de reconnaître la figure de danse, mais la caméra tourne avec les partenaires et le fond bascule. Le damier qui semblait rétablir un sol devient une piste suspendue dans le vide. Au rythme régulier du morceau répond le vertige d’un espace où le haut et le bas s’échangent.
 
 * * *
 
-Les apparences choisies pour l’OASIS rendent possible un premier rapprochement. Wade rencontre une personne à travers les gestes et la voix d’Art3mis, une figure que Samantha a choisie pour évoluer dans ce monde. Le mouvement conjoint des deux danseurs donne à l’entente une réalité sensible. L’écoute de la musique et des voix précise la place accordée à cette entente. Une pulsation commune aide à percevoir les gestes comme une danse. Quand la parole devient intelligible dans un espace sonore collectif, elle peut donner à une adresse entre deux personnes un relief que l’image des corps en mouvement préparait. Pour situer ce déplacement dans l’extrait, il faut repérer ce qui reste audible au moment où l’attention se resserre sur le couple.
+La musique choisie par Parzival donne d’abord le tempo aux deux avatars. Puis Art3mis interroge son partenaire sur son équipement et lui demande s’il sent son geste. À la main qui touche Parzival dans l’OASIS répond, dans le monde réel, une lueur violette sur la combinaison de Wade. Ce raccord rend visible une sensation que le spectateur ne peut éprouver directement. Les retours sur Wade, seul sous son casque, font aussi mesurer ce qui sépare les partenaires au moment où la danse les rapproche. On comprend alors son désir de rencontrer Art3mis en personne.
 
 * * *
 
-Cette intimité se construit dans un lieu public. Dans la scène du club, à l’échelle du récit, Wade va jusqu’à révéler son prénom et Art3mis mesure le danger de cette confidence. Le pseudonyme facilite l’échange tout en protégeant une identité civile. Le prénom engage la personne qui vit hors de l’OASIS et sonne différemment selon que la parole paraît réservée à l’autre ou accessible à des tiers. Il faut relever, dans les bornes proposées, les changements de distance, de direction du regard et d’attention sonore qui rendent perceptible le degré d’isolement des personnages. Le film met ainsi à l’épreuve le sentiment de sécurité que procure la liberté du corps virtuel.
+Cette intimité se construit dans un lieu public. À la proposition de Wade, Art3mis répond que son visage et son corps diffèrent de ceux de son avatar. Les gros plans nous invitent pourtant à chercher sur ces visages virtuels la réaction de chacun. Quand Wade livre son prénom, Art3mis l’interrompt au moment où il va le répéter. Une coupe franche montre I-R0k qui se redresse. Lui aussi a entendu. Le spectateur découvre ainsi qu’une parole qui semblait réservée à la partenaire peut servir à identifier le joueur. Wade déclare son amour alors que nous mesurons déjà le danger. L’irruption des Sixers brise le mouvement du couple.
 
 * * *
 
@@ -54,7 +56,7 @@ Je filme leur premier essai en pied. Les semelles accrochent le revêtement et l
 | 4 · 9 s | Travelling en arc. Les danseurs changent de direction d’un pas commun. Au terme du tour, la porte vitrée revient dans la profondeur. | La musique continue. Le souffle de Wade devient audible à mesure que la caméra se rapproche. |
 | 5 · 5 s | Plan rapproché de Wade. Une silhouette passe derrière la vitre, dans le même cadre. Il suspend son geste et tourne la tête vers le bruit. | Pas étouffés côté rue. La pulsation continue pendant l’arrêt. |
 | 6 · 9 s | Plan rapproché à deux. Wade prononce son prénom. Samantha répond en donnant le sien, puis déplace un pied pour relancer la danse. | « Wade. » Puis « Samantha. » Voix basses, musique tenue au second plan du mixage. |
-| 7 · 7 s | Retour au plan d’ensemble. Les deux personnages prolongent le tour en franchissant le joint du sol. | La pièce retrouve sa résonance. Les deux appuis s’entendent sous la musique. |
+| 7 · 7 s | Retour au plan d’ensemble. Les deux personnages reprennent le pas et franchissent ensemble le joint du sol. | La pièce retrouve sa résonance. Les deux appuis s’entendent sous la musique. |
 
 **Deuxième partie — Sujet B · Essai (10 points)**
 
@@ -72,13 +74,13 @@ Sur la photographie du tournage de *Ready Player One* (document 3), Spielberg fa
 
 La fabrication de l’image prolonge cette mise en scène. Dans les entretiens de P. Pinteau publiés en avril 2018 (document 2), l’extrait défend des ombres et des contrastes plus accentués que ceux d’un rendu numérique uniforme. Certaines imperfections associées à la prise de vues peuvent donner du relief au monde de l’OASIS, tout en laissant aux avatars leur allure de personnages de jeu. Le travail d’Industrial Light & Magic est donc celui d’une équipe qui règle les propriétés sensibles de cet univers. L’écart entre le monde des empilements de caravanes où vit Wade et celui des espaces qu’il traverse dans l’OASIS devient une donnée de mise en scène que le film peut faire varier selon les situations.
 
-Laurent Jullier, dans *Positif* en 2011 (document 4), étudie la façon dont un déplacement vers l’avant, un paysage sonore contrasté ou des raccords soutenus par une pulsation musicale sollicitent physiquement le spectateur. La course pour la première clé permet d’éprouver ce rapprochement entre cinéma et jeu. Le déplacement rapide dans la profondeur rend pressante l’arrivée des obstacles. Le spectateur éprouve l’urgence de choisir une trajectoire au milieu des véhicules, tandis que le montage distribue son accès à l’action. Lorsque Wade découvre qu’il peut prendre le parcours à rebours, le changement de direction donne une forme visuelle à sa compréhension de l’énigme. Une sensation de vitesse et une décision narrative deviennent lisibles dans le même espace.
+Laurent Jullier, dans *Positif* en 2011 (document 4), étudie la façon dont un déplacement vers l’avant, un paysage sonore contrasté ou des raccords soutenus par une pulsation musicale sollicitent physiquement le spectateur. La course pour la première clé permet d’éprouver ce rapprochement entre cinéma et jeu. Le déplacement rapide dans la profondeur rend pressante l’arrivée des obstacles. Le spectateur éprouve l’urgence de choisir une trajectoire au milieu des véhicules, tandis que le montage distribue son accès à l’action. Lors d’une nouvelle tentative, Wade fait marche arrière au départ et accède à une voie cachée sous le circuit. Les obstacles que le spectateur voyait foncer sur lui se découvrent alors par-dessous. Ce changement de point de vue donne une forme visuelle à la résolution de l’énigme. Une sensation de vitesse et une décision narrative deviennent lisibles dans le même espace.
 
 * * *
 
 L’expérience transforme aussi le rapport aux films antérieurs. Pour la deuxième épreuve, les avatars pénètrent dans l’hôtel Overlook de *Shining* de Stanley Kubrick (1980). Les couloirs, les jumelles et le flot de sang qui surgit de l’ascenseur deviennent des éléments d’un lieu où les personnages circulent et réagissent. Le spectateur qui connaît Kubrick reconnaît une mise en scène de l’épouvante. Celui qui la découvre peut suivre la progression des joueurs et saisir le danger que l’espace leur oppose. Le passage fait travailler ensemble la mémoire d’un film et les attentes attachées à un niveau de jeu.
 
-Cette traversée prend son sens à partir du regret de Halliday. L’enjeu de la deuxième clé est lié à la danse qu’il n’avait pas osé proposer à Kira. La circulation dans un décor emprunté oriente le récit vers un geste adressé à quelqu’un. Le choix d’une trajectoire, le regard sur un personnage et le moment d’une décision demeurent ainsi des opérations centrales du cinéma de Spielberg. Les outils numériques multiplient les espaces où ces opérations deviennent possibles et les formes qu’elles peuvent prendre.
+Cette traversée prend son sens à partir du regret de Halliday. Halliday n’avait pas osé embrasser Kira lors de leur rendez-vous. Art3mis comprend ce que signifie le saut qu’il n’a pas fait. Elle s’élance à son tour dans le vide pour rejoindre Kira et l’invite à danser. C’est cette invitation qui lui vaut la deuxième clé. La circulation dans un décor emprunté oriente le récit vers un geste adressé à quelqu’un. Le choix d’une trajectoire, le regard sur un personnage et le moment d’une décision demeurent ainsi des opérations centrales du cinéma de Spielberg. Les outils numériques multiplient les espaces où ces opérations deviennent possibles et les formes qu’elles peuvent prendre.
 
 * * *
 
@@ -90,23 +92,23 @@ Spielberg expérimente donc une autre organisation du tournage et de la fabricat
 
 **Problématique** : Comment la rencontre avec Antoine transforme-t-elle l’expérience que Cléo fait de l’attente et du regard des autres ?
 
-Le passage de 01:12:35 à 01:16:02 se situe dans la dernière partie de *Cléo de 5 à 7*, autour de la rencontre au parc Montsouris. La chanteuse redoute les résultats d’un examen médical. Au cours de sa traversée de Paris, le rapport à son image et la peur de la maladie ont donné un poids particulier aux regards qu’elle croise. Antoine, soldat en permission, entre dans cette attente avec une inquiétude qui lui est propre. Dans le cadre ouvert du parc, la rencontre rend possible une autre manière de parler et d’être regardée.
+Le passage de 01:12:35 à 01:16:02 se situe au début du dernier chapitre de *Cléo de 5 à 7*. La chanteuse redoute les résultats d’un examen médical. Elle s’est confiée à Antoine, un soldat en permission qui doit repartir en Algérie. Ils ont décidé d’aller ensemble à l’hôpital de la Salpêtrière. Pour la première fois, le titre d’un chapitre réunit deux noms, « Cléo et Antoine ». Du parc Montsouris à la plate-forme d’un autobus, Varda nous fait partager d’abord leur marche, puis leur regard.
 
 * * *
 
-Le parc donne une forme nouvelle au temps qui sépare Cléo du résultat. Dans la ville, elle s’est déplacée entre des activités déjà réglées, dont la répétition avec ses musiciens. La promenade ménage des occasions de s’arrêter, de regarder ailleurs et d’engager une conversation. Le temps demeure compté par le récit, mais peut être vécu dans la disponibilité d’une rencontre. Il importe de relever comment les déplacements et les pauses se distribuent dans l’extrait. La place des personnages sur un chemin ou dans un cadre ouvert peut rendre visible le passage d’une solitude à un espace partagé. L’attention aux ambiances du parc aide à apprécier la durée laissée aux pauses entre les paroles.
+Dans le parc, un long travelling règle sa vitesse sur celle des promeneurs, avec de légers écarts. La caméra les rattrape, les dépasse juste assez pour les voir de trois quarts face, puis les laisse s’éloigner de dos. Tantôt on peut guetter la réaction de l’un aux paroles de l’autre, tantôt on voit surtout l’accord de leurs pas. Les notes de harpe accompagnent cette marche tranquille. Le carton du chapitre fixe les limites du dernier quart d’heure du récit, de 18 h 15 à 18 h 30. La durée du plan laisse pourtant aux deux promeneurs tout le loisir de s’écarter du sujet qui les a réunis.
 
 * * *
 
-Antoine est un interlocuteur rencontré au hasard, en dehors du milieu professionnel de Cléo. La parole peut prendre un autre objet que l’image publique de la chanteuse. À l’échelle de la rencontre, Cléo peut dire sa peur de l’examen. Le départ du soldat vers l’Algérie donne à leur échange une autre inquiétude. Un rapport d’écoute se forme à partir de ces deux expériences de l’incertitude. Pour en préciser la mise en scène, il faut observer à qui l’image donne du temps pendant la parole de l’autre. Un regard, une pause ou une modification de la distance entre les corps peut faire percevoir l’attention avant même qu’une réplique la formule.
+Le passage de l’ombre des arbres à la clarté presque blanche des pelouses fait ressortir la silhouette sombre de Cléo. Antoine, lui, trouve dans la nature de quoi jouer avec les mots. Quand il évoque la déesse Flore, la chanteuse lui apprend qu’elle s’appelle en réalité Florence. À ce prénom, il associe l’Italie, Botticelli et une rose. Dans le même cadre, Cléo peut écouter, rire et faire dévier le discours de son compagnon. Celle qui cherchait dans les miroirs la confirmation de sa beauté choisit ce qu’elle révèle d’elle-même, jusqu’à distinguer son prénom de son nom de scène.
 
 * * *
 
-La rencontre prépare la poursuite du trajet vers l’hôpital. Le changement décisif touche à la façon d’affronter le résultat. Une présence devient possible auprès de Cléo au moment où elle s’approche de l’échéance. La sortie du passage est donc aussi importante que l’approche d’Antoine. La direction des regards et des déplacements, ainsi que la continuité ou l’interruption de l’ambiance, permettent de mesurer si un projet commun commence déjà à se dessiner dans les limites de l’extrait.
+Le rythme s’accélère lorsque les deux promeneurs descendent l’escalier et courent pour attraper le bus 67. Les bruits de moteur prennent le relais de la musique. Sur la plate-forme arrière, Cléo et Antoine n’ont plus à marcher pour que Paris continue de défiler. Le mouvement de la caméra épouse alors leur regard vers la rue, où deux hommes transportent une couveuse jusqu’à une ambulance. Antoine vient d’associer la nudité à la naissance, alors que Cléo y voyait un signe de maladie. Hors champ, une passagère compare la couveuse au cercueil de Blanche-Neige. L’image du cercueil de verre, que Cléo chantait dans *Sans toi*, revient dans la bouche d’une inconnue. Or ce que nous voyons à travers la vitre, c’est un enfant en vie.
 
 * * *
 
-Le parc donne une durée à l’échange qui infléchit le trajet de Cléo. L’expérience du temps et celle du regard se rejoignent. La chanteuse peut parler de sa peur à quelqu’un qui a lui-même un avenir incertain, et envisager avec lui le moment où elle connaîtra son diagnostic.
+Le trajet vers l’hôpital change ainsi le sens de l’attente. D’abord soucieuse de l’image qu’elle offre aux autres, Cléo découvre avec Antoine le plaisir de regarder autour d’elle. La peur de la mort demeure, mais la vue du nouveau-né donne à Cléo et au spectateur une autre façon de comprendre les mots de la chanson.
 
 **Deuxième partie — Sujet A · Réécriture (10 points)**
 
@@ -114,20 +116,24 @@ Le parc donne une durée à l’échange qui infléchit le trajet de Cléo. L’
 
 **Note d’intention**
 
-Je travaille sur un moment de la rencontre au parc Montsouris. Le gravier clair, le ciel et les herbes les plus éclairées occupent d’abord une grande part du cadre. Leur tonalité ivoire déborde sur le visage de Cléo. Sa robe sombre trace une silhouette dans cette clarté qui rend les distances difficiles à apprécier. Je choisis une allée qui longe un massif d’arbres pour obtenir, avec un déplacement de quelques pas, un changement de lumière perceptible dans la même prise.
+Je reprends la marche de Cléo et d’Antoine au parc Montsouris, puis leur départ en autobus. Le gravier clair, le ciel et les herbes les plus éclairées occupent d’abord une grande part du cadre. Leur tonalité ivoire déborde sur le visage de Cléo. Sa robe sombre trace une silhouette dans cette clarté qui rend les distances difficiles à apprécier. Je choisis une allée qui longe un massif d’arbres pour obtenir, avec un déplacement de quelques pas, un changement de lumière perceptible dans la même prise.
 
-Antoine entre par le bord ombragé de l’allée. Sa veste gris brun et le vert des feuilles gardent des nuances que le soleil efface dans le fond clair. Cléo fait un pas vers ce bord. Lorsque les deux visages entrent dans une même zone de lumière diffuse, leurs teints et leurs regards deviennent également lisibles. Un morceau de ciel pâle reste visible au loin. La peur a encore sa place dans l’image tandis que l’échange donne à Cléo un autre point où fixer son attention. L’écoute suit le même mouvement. Les bruits de la ville et du parc installent une durée ordinaire. Puis le rapprochement des voix et le temps donné à un silence font entendre la qualité de l’écoute d’Antoine.
+Antoine marche à la hauteur de Cléo, du côté ombragé de l’allée. Sa veste gris brun et le vert des feuilles gardent des nuances que le soleil efface dans le fond clair. Cléo fait un pas vers ce bord. Lorsqu’elle dit son prénom, Florence, les deux visages entrent dans une même zone de lumière diffuse. Leurs teints et leurs regards deviennent également lisibles. Un morceau de ciel pâle reste visible au loin. La peur a encore sa place dans l’image tandis que l’échange donne à Cléo un autre point où fixer son attention.
+
+Après la course pour attraper le bus, je retrouve l’ivoire du gravier dans le linge de la couveuse. Cette fois, la surface claire occupe une petite partie de l’écran et attire leurs deux regards. Le bruit du moteur se prolonge sur le plan de la rue pour que le spectateur continue d’entendre la scène depuis le bus.
 
 **Fragment de découpage — Au bord de l’ombre**
 
 | Plan | Image, lumière et jeu | Son |
 | --- | --- | --- |
-| 1 · 8 s | Plan d’ensemble. Cléo traverse de gauche à droite une allée claire. La pelouse la plus exposée et le gravier se rapprochent par leur teinte ivoire. | Pas sur le gravier, froissement des feuilles, circulation lointaine. |
-| 2 · 6 s | Plan rapproché de trois quarts. Cléo plisse les yeux. Un reflet du sol éclaircit le côté de son visage tourné vers l’allée. | Deux pas hors champ la font tourner la tête. |
-| 3 · 8 s | Plan moyen raccordé sur son regard. Antoine s’arrête à la lisière des arbres. L’ocre gris de sa veste et les verts de l’ombre prennent du relief. | Antoine la salue. Les feuilles et la circulation restent audibles. |
-| 4 · 10 s | Travelling latéral à deux. Cléo se décale vers Antoine et ils font quelques pas à la même hauteur. Leurs visages entrent dans une lumière diffuse. | Pas rapprochés. Cléo dit qu’elle attend le résultat d’un examen. |
-| 5 · 8 s | Plan à deux plus serré. Antoine la regarde jusqu’au bout de sa phrase. Cléo relève les yeux pendant le silence qui suit. | Les pas s’arrêtent. Le bruit du parc se prolonge dans le silence des personnages. |
-| 6 · 9 s | Plan d’ensemble de dos. Les personnages reprennent leur marche côte à côte. Une trouée pâle reste visible au fond de l’allée. | Antoine propose de l’accompagner. Le gravier reprend sous leurs pas. |
+| 1 · 8 s | Plan d’ensemble. Cléo et Antoine longent une allée, elle en pleine lumière, lui à l’ombre des arbres. La pelouse la plus exposée et le gravier se rapprochent par leur teinte ivoire. | Pas sur le gravier, froissement des feuilles, circulation lointaine. |
+| 2 · 6 s | Plan rapproché de trois quarts. Cléo plisse les yeux. Un reflet du sol éclaircit le côté de son visage tourné vers l’allée. | Hors champ, Antoine évoque Flore. Cléo tourne la tête vers lui. |
+| 3 · 8 s | Plan moyen raccordé sur son regard. Antoine marche à la lisière des arbres. Le gris brun de sa veste et les verts de l’ombre prennent du relief. | Il finit sa phrase. Les feuilles et la circulation restent audibles. |
+| 4 · 10 s | Travelling latéral à deux. Cléo se rapproche d’Antoine sans rompre le pas. Leurs visages entrent dans une lumière diffuse. | Pas rapprochés. Cléo lui confie son vrai prénom, Florence. |
+| 5 · 8 s | Plan à deux plus serré. Antoine la regarde jusqu’au bout de sa phrase. Cléo relève les yeux pendant le silence qui suit. | Elle explique le choix de son nom de scène. Dans le silence qui suit, on entend encore les pas et les feuilles. |
+| 6 · 9 s | Plan d’ensemble de dos. Ils descendent l’escalier et courent vers le bus. Le vert du marchepied rappelle le feuillage. | Antoine appelle le conducteur. Leurs pas précipités se mêlent au bruit du moteur. |
+| 7 · 6 s | Plan à deux sur la plate-forme arrière. Les visages à l’ombre se tournent ensemble vers la rue. | Par-dessus le bruit du moteur, Cléo associe la nudité à la maladie, Antoine à la naissance. |
+| 8 · 7 s | Raccord sur leur regard. Depuis le bus, la caméra suit la couveuse portée vers l’ambulance. Le linge ivoire se détache sur le gris de la rue. | Même bruit de moteur. Une passagère évoque Blanche-Neige hors champ. |
 
 **Deuxième partie — Sujet B · Essai (10 points)**
 

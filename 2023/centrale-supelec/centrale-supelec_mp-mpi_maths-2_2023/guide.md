@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment une marche dont chaque pas vaut $-1$ ou $1$ peut-elle avoir une limite décrite par une intégrale ? Le sujet construit le lien : à chaque valeur possible de la marche normalisée, on associe une cellule dont **l’aire est la probabilité de cette valeur**. Les hauteurs des cellules approchent la fonction gaussienne ; les aires de cellules consécutives approchent donc l’intégrale de cette fonction.
@@ -214,7 +216,7 @@ Sur $A$, l’ensemble des indices $p$ tels que $|R_p|\ge 3x$ est fini et non vid
 
 Le premier indice est unique, donc l’union obtenue est disjointe :
 $$\boxed{A=\bigsqcup_{p=1}^n A_p.}$$
-Si $n=1$, cette écriture se réduit à $A=A_1$.
+Pour $n=1$, on pose $A_1=A$ et la décomposition reste valable.
 
 ### Q14
 > [!INDICATION]
@@ -265,7 +267,7 @@ Posons $M=\max_{1\le j\le n}\mathbb P(|R_j|\ge x)$. Chacune des deux probabilit�
 $$\boxed{\mathbb P\!\left(\max_{1\le p\le n}|R_p|\ge 3x\right)\le 3\max_{1\le p\le n}\mathbb P(|R_p|\ge x).}$$
 
 > [!METHODE]
-> Une simple majoration par la somme des probabilités de franchissement coûterait un facteur $n$. Partitionner selon le **premier** franchissement a permis de remplacer cette somme par une moyenne pondérée dont le poids total est au plus $1$.
+> Une simple majoration par la somme des probabilités de franchissement coûterait un facteur $n$. Partitionner selon le **premier** franchissement fait apparaître des poids $\mathbb P(A_p)$ dont la somme vaut $\mathbb P(A)\le 1$.
 
 ## Partie II — Étude d’une suite de fonctions
 
@@ -477,7 +479,7 @@ $$\boxed{\lim_{n\to\infty}\int_{u_n}^{v_n}f_n(x)\,dx=\int_u^v f(x)\,dx.}$$
 
 #### Solution
 
-La variable $Y_i=(X_i+1)/2$ vaut $1$ pour un pas positif et $0$ pour un pas négatif. C’est donc une Bernoulli de paramètre $1/2$. Ces variables sont indépendantes car chacune est une fonction de son seul pas $X_i$. Leur somme $T_n$ compte les pas positifs ; sa loi est binomiale :
+La variable $Y_i=(X_i+1)/2$ vaut $1$ sur $\{X_i=1\}$ et $0$ sur $\{X_i=-1\}$. C’est donc une Bernoulli de paramètre $1/2$. Ces variables sont indépendantes car chacune est une fonction de son seul pas $X_i$. Leur somme $T_n$ compte presque sûrement les pas positifs et suit une loi binomiale :
 $$\mathbb P(T_n=j)=2^{-n}\binom nj.$$
 La cellule d’indice $j$ a pour largeur $2/\sqrt n$ et pour hauteur $(\sqrt n/2)\,2^{-n}\binom nj$. Le produit est exactement la probabilité précédente. La valeur en l’extrémité droite ne modifie pas l’intégrale, donc
 $$\boxed{\mathbb P(T_n=j)=\int_{x_{n,j}-1/\sqrt n}^{x_{n,j}+1/\sqrt n}B_n(x)\,dx.}$$
@@ -491,9 +493,9 @@ $$\boxed{\mathbb P(T_n=j)=\int_{x_{n,j}-1/\sqrt n}^{x_{n,j}+1/\sqrt n}B_n(x)\,dx
 
 #### Solution
 
-S’il y a $T_n$ pas positifs, il y a $n-T_n$ pas négatifs. La position finale vaut donc $S_n=2T_n-n$. En posant $W_n=S_n/\sqrt n$, la condition $u\le W_n\le v$ s’écrit
+En sommant les identités $X_i=2Y_i-1$, on obtient $S_n=2T_n-n$. En posant $W_n=S_n/\sqrt n$, la condition $u\le W_n\le v$ s’écrit
 $$\frac{n+u\sqrt n}{2}\le T_n\le\frac{n+v\sqrt n}{2}.$$
-Comme $T_n$ est à valeurs dans $\{0,\ldots,n\}$, cet événement est la réunion des $\{T_n=j\}$ pour $j\in J_n$. La réunion est disjointe, d’où
+Comme $T_n$ est presque sûrement à valeurs dans $\{0,\ldots,n\}$, cet événement coïncide, à un événement de probabilité nulle près, avec la réunion des $\{T_n=j\}$ pour $j\in J_n$. La réunion est disjointe, d’où
 $$\boxed{\mathbb P(u\le W_n\le v)=\sum_{j\in J_n}\mathbb P(T_n=j).}$$
 
 ### Q31
@@ -507,14 +509,18 @@ $$\boxed{\mathbb P(u\le W_n\le v)=\sum_{j\in J_n}\mathbb P(T_n=j).}$$
 
 **Sur un intervalle borné.** L’indice $j$ appartient à $J_n$ exactement lorsque $x_{n,j}\in[u,v]$. Pour $n$ assez grand, $-\sqrt n<u<v<\sqrt n$ et le pas $2h_n$ est plus petit que $v-u$. Il y a donc au moins un centre dans $[u,v]$ et tous les indices sélectionnés sont consécutifs.
 
-Appelons $c_n$ le premier centre retenu et $d_n$ le dernier. Le centre précédent $c_n$ est à gauche de $u$, et le centre suivant $d_n$ est à droite de $v$. Ainsi $0\le c_n-u<2h_n$ et $0\le v-d_n<2h_n$. La réunion des cellules est l’intervalle de borne gauche $a_n=c_n-h_n$ et de borne droite $b_n=d_n+h_n$. On a bien $a_n\to u$ et $b_n\to v$ ; l’écart de chaque borne à sa limite est au plus $h_n$.
+Appelons $c_n$ le premier centre retenu et $d_n$ le dernier. Le centre qui précède $c_n$ est strictement à gauche de $u$. Celui qui suit $d_n$ est strictement à droite de $v$. Ainsi $0\le c_n-u<2h_n$ et $0\le v-d_n<2h_n$.
+
+La réunion des cellules est $[a_n,b_n[$, avec $a_n=c_n-h_n$ et $b_n=d_n+h_n$. L’écart de chaque borne à sa limite est au plus $h_n$, donc $a_n\to u$ et $b_n\to v$.
 
 Par Q29 et Q30, la probabilité cherchée est l’intégrale de $B_n$ entre $a_n$ et $b_n$. L’intégrande converge uniformément vers $\varphi$ par Q27. Toutes les hypothèses de Q28 sont réunies, d’où
 $$\boxed{\lim_{n\to\infty}\mathbb P(u\le W_n\le v)=\int_u^v\varphi(t)\,dt.}$$
 
 **Sur une demi-droite.** Chaque pas est centré et de variance $1$. Les pas étant indépendants, $S_n$ est de variance $n$ et $W_n$ est centrée de variance $1$. Pour tout $v>\max(u,0)$, l’inégalité de Bienaymé-Tchebychev donne $\mathbb P(W_n>v)\le 1/v^2$, uniformément en $n$. On a par conséquent
 $$0\le\mathbb P(W_n\ge u)-\mathbb P(u\le W_n\le v)\le \frac{1}{v^2}.$$
-À $v$ fixé, la limite inférieure de $\mathbb P(W_n\ge u)$ est au moins $\int_u^v\varphi$ ; sa limite supérieure est au plus $\int_u^v\varphi+v^{-2}$. Faisons maintenant tendre $v$ vers $+\infty$. Les deux bornes tendent vers la même intégrale :
+Pour tout $\eta>0$, choisissons $v>\max(u,0)$ tel que $v^{-2}+\int_v^\infty\varphi(t)\,dt<\eta/2$. À $v$ fixé, la première limite de Q31 rend l’écart entre $\mathbb P(u\le W_n\le v)$ et $\int_u^v\varphi(t)\,dt$ inférieur à $\eta/2$ pour $n$ assez grand.
+
+L’écart entre $\mathbb P(W_n\ge u)$ et $1-\Phi(u)$ est donc inférieur à $\eta$, en ajoutant l’erreur de troncature sur la probabilité et sur l’intégrale. Ainsi
 $$\boxed{\lim_{n\to\infty}\mathbb P(W_n\ge u)=1-\Phi(u).}$$
 
 > [!PIEGE]

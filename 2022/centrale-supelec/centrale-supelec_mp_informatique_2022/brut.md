@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve d'option informatique dure 4 heures et comporte 50 questions. La partie I construit un automate déterministe minimal par transposition et déterminisation. La partie II passe d'un automate à une expression rationnelle par l'étoile d'une matrice. La partie III effectue le passage inverse par les dérivées partielles d'Antimirov. Les programmes sont écrits en Caml ; les coûts indiqués sont des coûts temporels dans le pire cas.
@@ -52,7 +54,7 @@ let transpose a =
 ### Q5
 #### Solution
 
-Pour $m=|T|$, `List.map` traite $m$ triplets en temps constant chacun. Les listes initiale et finale sont échangées sans copie. Le coût est **$O(1+m)$**.
+Si $m$ est la longueur de la liste des transitions, `List.map` traite $m$ triplets en temps constant chacun. Les listes initiale et finale sont échangées sans copie. Le coût est **$O(1+m)$**.
 
 ### I.B — Palindromes et rationalité
 
@@ -284,7 +286,11 @@ Chaque état inscrit est accessible. Inversement, l'exploration traite les deux 
 ### Q25
 #### Solution
 
-Notons $m=|T|$. Pour chacune des $N$ parties, on parcourt les $m$ transitions, on examine au plus $n$ états finaux et on effectue deux recherches dans une liste de taille au plus $N$. La construction initiale coûte $O(1+n)$. Puisque l'alphabet est binaire, $m\leq 2n^2$ pour une liste représentant les transitions sans répétition. Le coût est donc
+Notons $\ell_I$, $\ell_F$ et $\ell_T$ les longueurs des listes d'états initiaux, d'états finaux et de transitions. L'initialisation coûte $O(1+\ell_I)$.
+
+Pour chacune des $N$ parties, on parcourt les transitions et au plus toute la liste des états finaux, puis on effectue deux recherches parmi au plus $N$ couples. Le coût est en $O\bigl(1+\ell_I+N(\ell_T+\ell_F+N)\bigr)$.
+
+Si ces listes codent les ensembles sans répétition, les longueurs $\ell_I$ et $\ell_F$ sont majorées par $n$. L'alphabet binaire donne $\ell_T\leq 2n^2$. Le coût est alors
 
 $$\boxed{O\bigl(N(n^2+N)\bigr)}.$$
 
@@ -368,7 +374,7 @@ let se = function
 ### Q33
 #### Solution
 
-Chaque réduction $b\cdot\varnothing\equiv\varnothing$ élimine une concaténation et rend possible la réduction au niveau supérieur. Après les $n$ concaténations, on réduit $a+\varnothing$ en $a$. Il faut **exactement $n+1$ applications**.
+Notons $\mathsf{Vide}$ l'expression du langage vide. Chaque réduction $b\cdot\mathsf{Vide}\equiv\mathsf{Vide}$ élimine une concaténation et rend possible la réduction au niveau supérieur. Après les $n$ concaténations, on réduit $a+\mathsf{Vide}$ en $a$. Il faut **exactement $n+1$ applications**.
 
 ### Q34
 #### Solution
@@ -398,14 +404,15 @@ let somme (a : mat) (b : mat) =
     Array.mapi (fun j e -> Union (e, b.(i).(j))) ligne) a
 ```
 
-Pour des dimensions positives $n\times p$, le coût est **$O(np)$** : un constructeur est alloué par case, sans copie des sous-expressions.
+On construit un tableau par ligne et un constructeur par case sans copier les sous-expressions. Le coût est $O(1+n+np)$, soit **$O(np)$** pour des dimensions positives.
 
 ### Q36
 #### Solution
 
 ```ocaml
 let produit (a : mat) (b : mat) =
-  let p = Array.length b and q = Array.length b.(0) in
+  let p = Array.length b in
+  let q = if p = 0 then 0 else Array.length b.(0) in
   Array.init (Array.length a) (fun i ->
     Array.init q (fun j ->
       let s = ref Vide in
@@ -415,14 +422,14 @@ let produit (a : mat) (b : mat) =
       !s))
 ```
 
-Chaque case accumule l'union des $p$ concaténations dans l'ordre premier facteur, second facteur. Pour des matrices $n\times p$ et $p\times q$ de dimensions positives, le coût est **$O(npq)$**.
+Chaque case accumule l'union des $p$ concaténations dans l'ordre premier facteur, second facteur. Un tableau sans ligne ne stocke aucune largeur. On convient qu'il représente la matrice de taille $0\times 0$. Le coût est $O(1+n+npq)$, soit **$O(npq)$** pour des dimensions positives.
 
 **II.B.2) Étude de l'étoile d'une matrice de taille 2**
 
 ### Q37
 #### Solution
 
-Posons $U=(a+bd^\star c)^\star$ et $V=(d+ca^\star b)^\star$. Les retours élémentaires en 0 lisent $a$ ou $bd^\star c$, et ceux en 1 lisent $d$ ou $ca^\star b$. Pour passer de 0 à 1, on lit $a^\star b$ jusqu'à la première arrivée en 1, puis un retour en 1 ; de même dans l'autre sens. La matrice des expressions représentant les $L_{i,j}$ est donc
+Posons $U=(a+bd^\star c)^\star$ et $V=(d+ca^\star b)^\star$. Les retours élémentaires en 0 lisent $a$ ou $bd^\star c$, et ceux en 1 lisent $d$ ou $ca^\star b$. Pour passer de 0 à 1, on lit $a^\star b$ jusqu'à la première arrivée en 1, puis on suit un chemin fermé en 1, éventuellement vide. Le raisonnement est le même dans l'autre sens. La matrice des expressions représentant les $L_{i,j}$ est donc
 
 $$\begin{pmatrix}U&a^\star bV\\ d^\star cU&V\end{pmatrix}.$$
 
@@ -459,7 +466,9 @@ Au niveau $j$, le coût hors appels est en $O(n^3/2^j)$ ; les feuilles sont au n
 ### Q40
 #### Solution
 
-On peut partager $n$ en $\lfloor n/2\rfloor$ et $\lceil n/2\rceil$. L'arbre des coûts est majoré par celui de la puissance de deux $p$ immédiatement supérieure ou égale à $n$ : à toute profondeur, le nombre d'appels et leurs tailles sont majorés par ceux de cet arbre. Comme $p<2n$ pour $n\geq 1$, on conserve **$O(n^3)$**. On pourrait aussi compléter à la taille $p$ par des indices isolés, avec des coefficients $\varnothing$, puis extraire le bloc des indices d'origine.
+On peut partager $n$ en $\lfloor n/2\rfloor$ et $\lceil n/2\rceil$. L'arbre des coûts est majoré par celui de la puissance de deux $p$ immédiatement supérieure ou égale à $n$ : à toute profondeur, le nombre d'appels et leurs tailles sont majorés par ceux de cet arbre. Comme $p<2n$ pour $n\geq 1$, on conserve **$O(n^3)$**.
+
+On pourrait aussi compléter à la taille $p$ par des indices isolés, avec des coefficients $\mathsf{Vide}$. Après le calcul de l'étoile, le bloc extrait représente les mêmes langages de chemins entre indices d'origine.
 
 ### Q41
 #### Solution
@@ -484,7 +493,7 @@ let rec etoile (m : mat) : mat =
 ### Q42
 #### Solution
 
-On choisit $x_i=\varepsilon$ si $i\in I$, et $x_i=\varnothing$ sinon. De même, $y_j=\varepsilon$ si $j\in F$, et $y_j=\varnothing$ sinon. Dans le coefficient du produit, le terme $x_i[M_A^\star]_{i,j}y_j$ représente le langage vide sauf si $i\in I$ et $j\in F$, auquel cas il représente $L_{i,j}$. D'après Q9,
+On choisit $x_i=\varepsilon$ si $i\in I$, et $x_i=\mathsf{Vide}$ sinon. De même, $y_j=\varepsilon$ si $j\in F$, et $y_j=\mathsf{Vide}$ sinon. Dans le coefficient du produit, le terme $x_i[M_A^\star]_{i,j}y_j$ représente le langage vide sauf si $i\in I$ et $j\in F$, auquel cas il représente $L_{i,j}$. D'après Q9,
 
 $$\boxed{\mathcal L\bigl([XM_A^\star Y]_{0,0}\bigr)=L_A}.$$
 
@@ -506,7 +515,11 @@ let langage a =
     (produit (produit x (etoile m)) y).(0).(0)
 ```
 
-La construction de $M_A$ coûte $O(n^2+|T|)$. Les deux produits avec les vecteurs coûtent respectivement $O(n^2)$ et $O(n)$. Avec l'étoile, le temps est **$O(n^3+|T|)$**, soit **$O(n^3)$ à alphabet fixé**. Il s'agit de construire l'expression avec partage des sous-expressions, non de l'imprimer intégralement.
+Notons $\ell_I$, $\ell_F$ et $\ell_T$ les longueurs des listes d'états initiaux, d'états finaux et de transitions. Pour $n\geq 1$, la construction de $M_A$ coûte $O(n^2+\ell_T)$.
+
+Les deux vecteurs coûtent $O(n+\ell_I+\ell_F)$ à construire, puis les produits coûtent respectivement $O(n^2)$ et $O(n)$. Avec l'étoile, le temps est en $O(n^3+\ell_I+\ell_F+\ell_T)$.
+
+Si les listes codent des ensembles sans répétition, cela donne **$O(n^3+|T|)$**, soit **$O(n^3)$ à alphabet fixé**, car $|T|\leq |\Sigma|n^2$. Cette borne compte la construction de l'expression avec partage des sous-expressions.
 
 ## Partie III — Automate des dérivées d'Antimirov
 
@@ -530,7 +543,7 @@ Depuis $P$, seule la lecture de $b$ est possible et redonne $E$. Depuis l'expres
   [E] ──b──→ [a] ──a──→ [ε] →
 ```
 
-Les occurrences de $E$ désignent le même sommet. **$Q=\{E,P,a,\varepsilon\}$, $I=\{E\}$, $F=\{\varepsilon\}$.**
+Les occurrences de $E$ désignent le même sommet. Parmi les quatre expressions atteintes, seule $\varepsilon$ représente un langage qui contient le mot vide. **$Q=\{E,P,a,\varepsilon\}$, $I=\{E\}$, $F=\{\varepsilon\}$.**
 
 ### Q46
 #### Solution
@@ -540,7 +553,9 @@ Un mot $t$ appartient à $v^{-1}(u^{-1}L)$ si et seulement si $vt\in u^{-1}L$, c
 ### Q47
 #### Solution
 
-Le quotient par une lettre commute aux unions. En appliquant la propriété admise à chaque expression de $S$, on obtient $\mathcal L(\partial_x(S))=x^{-1}\mathcal L(S)$. Pour $w=\varepsilon$, $\partial_\varepsilon(S)=S$. Si le résultat est vrai pour $u$, alors
+Le quotient par une lettre commute aux unions. En appliquant la propriété admise à chaque expression de $S$, on obtient $\mathcal L(\partial_x(S))=x^{-1}\mathcal L(S)$. Pour $w=\varepsilon$, $\partial_\varepsilon(S)=S$.
+
+En réunissant l'identité $\partial_{ux}(G)=\partial_x(\partial_u(G))$ pour les expressions $G$ de $S$, on obtient $\partial_{ux}(S)=\partial_x(\partial_u(S))$ car la dérivation ensembliste commute aux unions. Si le résultat est vrai pour $u$, alors
 
 $$\begin{aligned}
 \mathcal L(\partial_{ux}(S))
@@ -555,7 +570,11 @@ par Q46. La propriété est démontrée pour tout mot par récurrence.
 ### Q48
 #### Solution
 
-Pour le mot vide, l'ensemble atteint est $\{E\}=\partial_\varepsilon(E)$. Si l'ensemble atteint après $u$ est $\partial_u(E)$, l'ensemble atteint après $ux$ est l'union des successeurs par $x$ de ses éléments. Par définition des transitions, cette union est $\partial_x(\partial_u(E))=\partial_{ux}(E)$. La récurrence donne l'égalité demandée.
+Pour le mot vide, l'ensemble atteint est $\{E\}=\partial_\varepsilon(E)$.
+
+Supposons que l'ensemble atteint après $u$ soit $\partial_u(E)$. Pour tout $G$ de cet ensemble, $\partial_x(G)\subseteq\partial_{ux}(E)$. Chaque expression obtenue appartient bien à $Q$ et constitue donc un successeur de $G$ par $x$.
+
+L'ensemble atteint après $ux$ est la réunion de ces dérivées, soit $\partial_x(\partial_u(E))=\partial_{ux}(E)$. La récurrence donne l'égalité demandée.
 
 ### Q49
 #### Solution
@@ -565,7 +584,7 @@ D'après Q48, $w$ est accepté si et seulement si $\partial_w(E)$ contient une e
 ### Q50
 #### Solution
 
-Raisonnons par induction sur la syntaxe. Pour $\varnothing$ et $\varepsilon$, $Q$ est vide. Pour une lettre $x$, $Q(x)=\{\varepsilon\}$. La borne est donc vraie aux feuilles. En réunissant (III.1) à (III.3) sur tous les mots non vides, et en notant que les suffixes utilisés sont non vides, on obtient :
+Raisonnons par induction sur la syntaxe. Les ensembles $Q(\mathsf{Vide})$ et $Q(\varepsilon)$ sont vides, puisque toutes les dérivées par une lettre sont vides. Pour une lettre $x$, $Q(x)=\{\varepsilon\}$. La borne est donc vraie aux feuilles. En réunissant (III.1) à (III.3) sur tous les mots non vides, et en notant que les suffixes utilisés sont non vides, on obtient :
 
 $$\begin{aligned}
 Q(G+H)&=Q(G)\cup Q(H),\\

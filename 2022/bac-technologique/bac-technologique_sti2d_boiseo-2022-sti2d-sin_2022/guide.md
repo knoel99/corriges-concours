@@ -1,12 +1,14 @@
-# Bac technologique STI2D — boiseo 2022 sti2d sin 2022 · Corrigé guidé
+# Bac technologique STI2D — Boiséo (SIN) 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve d’ingénierie, innovation et développement durable (I2D), spécifique Système d’information et numérique (SIN), dure 4 heures. Le sujet porte sur la piscine Boiséo, à La Broque. Il suit les usages de l’établissement depuis l’accès du public jusqu’au chauffage des bassins, puis étudie deux fonctions numériques du complexe.
+L’épreuve d’ingénierie, innovation et développement durable (2I2D), enseignement spécifique Système d’information et numérique (SIN), dure 4 heures. Le sujet porte sur la piscine Boiséo, à La Broque. Il suit les usages de l’établissement depuis l’accès du public jusqu’au chauffage des bassins, puis étudie deux fonctions numériques du complexe.
 
 | Partie de l’épreuve | Temps indicatif et points | Travail demandé |
 | --- | --- | --- |
@@ -40,7 +42,7 @@ Les pics les plus élevés du DT1 surviennent les **deux premiers week-ends de j
 
 #### Solution
 
-Le bloc « Communauté de Communes de la Vallée de la Bruche » du DT2 indique **3 255 scolaires**.
+Le bloc « Communauté de Communes de la Vallée de la Bruche » du DT2 (exigence 1.7.2) indique **3 265 scolaires**.
 
 ### Q1.3
 
@@ -64,11 +66,11 @@ Le bloc « Affluence » du DT2 fixe la capacité d’accueil à **700 personnes 
 | Catégorie | Exigences rattachées à « Bassin de vie » |
 | --- | --- |
 | Sociale | **1.1 Nager santé**, avec l’apprentissage, le sport et la détente. **1.3 Accessibilité**, avec le parcours PMR et l’accès à l’eau. **1.8 Gestion de la sécurité**, avec la prévention de l’incendie et de la noyade. |
-| Économique | **1.7 Développement économique**, pour renforcer l’attractivité de la vallée, notamment par l’amplitude d’ouverture de l’établissement. |
-| Environnementale | **1.2 Implanté local**, pour limiter les déplacements en bus. **1.4 Enveloppe**, pour l’insertion dans le paysage et l’adaptation aux aléas naturels. **1.5 Gestion de l’énergie**, pour maîtriser la consommation. **1.6 Respecter les normes sanitaires**, dont le texte vise la réduction de l’impact énergétique et dont découlent les exigences de qualité de l’air et de l’eau. |
+| Économique | **1.2 Implanté local**, pour réduire les frais de transport en bus. **1.5 Gestion de l’énergie**, pour limiter les dépenses de chauffage et d’éclairage. **1.7 Développement économique**, pour renforcer l’attractivité de la vallée, notamment par l’amplitude d’ouverture de l’établissement. |
+| Environnementale | **1.4 Enveloppe**, pour l’insertion dans le paysage et l’adaptation aux aléas naturels. **1.5 Gestion de l’énergie**, pour maîtriser la consommation. **1.6 Respecter les normes sanitaires**, dont le texte vise la réduction de l’impact énergétique et dont découlent les exigences de qualité de l’air et de l’eau. |
 
 > [!METHODE]
-> Justifie le classement des exigences qui touchent plusieurs domaines. L’implantation locale facilite l’accès des scolaires et réduit leurs déplacements. La réduction des trajets en bus motive ici le classement environnemental. La gestion de la qualité de l’air et de l’eau protège aussi la santé des usagers.
+> Justifie le classement des exigences qui touchent plusieurs domaines. L’implantation locale facilite l’accès des scolaires et réduit leurs déplacements. La réduction des trajets en bus a aussi un effet environnemental en limitant les émissions. La maîtrise des consommations réduit à la fois les dépenses et les prélèvements sur les ressources. La gestion de la qualité de l’air et de l’eau protège aussi la santé des usagers.
 
 ### Q1.5
 
@@ -92,7 +94,7 @@ Suis le parcours d’un usager, du parking au pédiluve. Les vérifications port
 
 #### Solution
 
-Le plan DT3 montre un **pictogramme de fauteuil roulant peint au sol** sur chacune des places adaptées et un **panneau de stationnement réservé à côté des places**, pour le repérage vertical.
+Sur le DT3, la signalisation horizontale est un **pictogramme de fauteuil roulant peint au sol** sur chacune des places adaptées. La signalisation verticale associe un **panneau d’interdiction barré en croix** à un **panonceau portant le même pictogramme** pour réserver ces places aux personnes autorisées.
 
 ### Q2.2
 
@@ -119,15 +121,15 @@ L’arrondi réglementaire se fait à l’entier supérieur. Il faut **au moins 
 
 #### Solution
 
-Sur le DT3 reproduit à sa taille d’origine, on mesure environ $2{,}9\ \mathrm{cm}$ en longueur et $2{,}0\ \mathrm{cm}$ en largeur. À l’échelle $1/180$, la dimension réelle s’obtient par
+Sur le DT3 reproduit à sa taille d’origine, on mesure entre les bords intérieurs des traits environ $2{,}8\ \mathrm{cm}$ en longueur et $1{,}9\ \mathrm{cm}$ en largeur. À l’échelle $1/180$, la dimension réelle s’obtient par
 
 $$d_{\text{réel}}=180\,d_{\mathrm{plan}}$$
 
-On multiplie par 180 la longueur de $0{,}029\ \mathrm{m}$ et la largeur de $0{,}020\ \mathrm{m}$ mesurées sur le plan.
+On multiplie par 180 la longueur de $0{,}028\ \mathrm{m}$ et la largeur de $0{,}019\ \mathrm{m}$ mesurées sur le plan.
 
-$$\boxed{L_{\text{réelle}}\approx5{,}2\ \mathrm{m}}$$
+$$\boxed{L_{\text{réelle}}\approx5{,}04\ \mathrm{m}}$$
 
-$$\boxed{\ell_{\text{réelle}}\approx3{,}6\ \mathrm{m}}$$
+$$\boxed{\ell_{\text{réelle}}\approx3{,}42\ \mathrm{m}}$$
 
 > [!METHODE]
 > À l’échelle $1/180$, chaque centimètre du plan représente $1{,}80\ \mathrm{m}$ sur le terrain. Sur un PDF, la longueur mesurée à la règle change avec le zoom ou l’ajustement à la taille du papier. Utilise les dimensions de la page à 100 % ou étalonne la mesure sur une cote lisible du même plan.
@@ -263,7 +265,7 @@ L’option mobilise deux modèles. Le masque IPv4 fixe la partie commune des adr
 
 #### Solution
 
-Le masque `255.255.255.0` fixe le préfixe `200.128.10` du réseau DR1. Voici une proposition d’adresses distinctes, qui évite celles déjà affectées au routeur, au serveur et au poste caisse 2.
+Le masque `255.255.255.0` indique que les trois premiers octets identifient le réseau. On lit donc le préfixe `200.128.10` dans l’adresse `200.128.10.1` du routeur sur le DR1. Voici une proposition d’adresses distinctes, qui évite celles déjà affectées au routeur, au serveur et au poste caisse 2.
 
 | Case du DR1 | Adresse proposée |
 | --- | --- |
@@ -642,7 +644,7 @@ On repère les champs selon les positions hexadécimales du DTS2. Dans la requê
 | Destination — unité de traitement | `0h` à `5h` → **`00:50:C2:3E:71:93`** | `1Eh` à `21h` → `C8 80 0A 64` | **`200.128.10.100`** |
 
 > [!METHODE]
-> Conserve les octets de MAC en hexadécimal. Pour chaque octet d’une IPv4, compte les seizièmes et les unités afin d’écrire sa valeur en décimal. Par exemple, `33h` vaut trois fois 16 plus 3, soit 51. Pour l’adresse IPv4 de destination, le champ commence en fin de ligne `0010` et se termine au début de `0020`.
+> Conserve les octets de MAC en hexadécimal. Pour convertir chaque octet de l’adresse IPv4 en décimal, multiplie la valeur du chiffre hexadécimal de gauche par 16 et ajoute celle du chiffre de droite. Par exemple, `33h` vaut trois fois 16 plus 3, soit 51. Pour l’adresse IPv4 de destination, le champ commence en fin de ligne `0010` et se termine au début de `0020`.
 
 ### QB.2
 
@@ -753,7 +755,7 @@ En sortie, la voie **B est en retard d’un quart de période** sur la voie A. E
 Au début du tracé du DRS3, le premier niveau bas de A est déjà visible. B est d’abord haut et descend un quart de période avant le premier front montant de A.
 
 > [!METHODE]
-> Sur le chronogramme d’entrée, le front montant de B arrive un quart de période avant celui de A et B est haut quand A monte. En sortie, le changement de signe du déphasage fait passer B à l’état bas au front montant de A. Un échantillon de B au bon instant suffit donc à distinguer les deux sens.
+> Sur le chronogramme d’entrée, le front montant de B arrive un quart de période avant celui de A et B est haut quand A monte. En sortie, B est déjà à l’état bas quand A monte. Son front descendant a eu lieu un quart de période plus tôt. Un échantillon de B au bon instant suffit donc à distinguer les deux sens.
 
 ### QD.2
 
@@ -794,7 +796,7 @@ void FrontMontantVoieA()
 }
 ```
 
-Dans le DRS3, le mot-clé `INTPUT` se corrige en `INPUT`. L’appel à `digitalPinToInterrupt(VoieA)` fixe le déclenchement sur la broche 2. La broche 3 mentionnée par erreur dans un commentaire imprimé sert à lire le niveau de B.
+Dans le DRS3, il faut remplacer la coquille `INTPUT` par `INPUT` pour configurer la broche en entrée. L’appel à `digitalPinToInterrupt(VoieA)` fixe le déclenchement sur la broche 2. La broche 3 mentionnée par erreur dans un commentaire imprimé sert à lire le niveau de B.
 
 ### QD.3
 

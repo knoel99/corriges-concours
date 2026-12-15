@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La brochure donne **62 entrées d’oral**, réparties entre Lettres et arts (Q1 à Q12), Langues vivantes (Q13 à Q54) et Sciences humaines (Q55 à Q62). En Langues vivantes, on distingue l’explication d’un texte d’auteur en LV1, l’analyse hors programme en LV1 et l’analyse hors programme en LV2. La numérotation sert à retrouver une entrée dans les deux corrigés. Chacune se travaille séparément.
 
-**Ce que l’on a sous les yeux.** Les 52 entrées de presse donnent des titres datés. Les dix entrées littéraires donnent des pages et des titres ou des bornes. Les extraits eux-mêmes manquent. On peut commenter avec précision un choix de mots, éclairer une scène par l’œuvre et replacer un débat dans son contexte. Pour résumer la progression d’un article ou commenter chaque vers, il faudrait la feuille de passage. Les solutions proposent donc des prises de parole en espagnol à partir des éléments disponibles. Les indications en français servent à préparer une lecture personnelle.
+**Ce que l’on a sous les yeux.** Les 52 entrées de presse donnent des titres datés. Les dix entrées littéraires donnent des pages et des titres ou des bornes. La brochure ne reproduit pas les extraits distribués. Les solutions proposent des pistes d’exposé en espagnol à partir des formulations de la brochure, des œuvres au programme et des articles d’origine quand ils sont identifiables. Les indications en français servent à préparer une lecture personnelle.
 
-**Entraînement.** La brochure ne précise aucune durée. Pour un travail sur un titre, consacrez le premier tiers de la préparation à une reformulation factuelle, le deuxième à deux observations de langue, le dernier à une objection et à la réponse que vous lui apporteriez. Avec un texte complet, donnez la priorité à sa lecture, notez ses articulations, puis rattachez-y les observations retenues. À l’oral, annoncez le média et la date ou situez le passage dans l’œuvre avant de poser votre question.
+**Entraînement.** La plaquette du concours 2022 prévoit une heure de préparation et trente minutes devant le jury. Donnez la priorité à la lecture de l’extrait, repérez ses articulations et rattachez-y les observations retenues. À l’oral, situez le texte avant de poser votre question. Le jury apprécie un résumé bref quand il est utile, un commentaire appuyé sur la progression et l’écriture du passage, ainsi qu’un échange où chaque lecture peut être justifiée.
 
 > [!METHODE]
 > Distinguez à voix haute trois degrés de certitude. *El titular atribuye…* introduit un fait de langue observable. *En aquel momento…* apporte un repère extérieur. *Cabe preguntarse si…* ouvre une interprétation. Pour tester votre exposé, faites suivre chaque affirmation d’une relance, *¿En qué palabra se apoya?*
@@ -26,7 +28,7 @@ Les douze références font passer de la mémoire et de la représentation polit
 *El País* · 10/05/2022 · «Los muertos que todo un país quiere borrar»
 
 > [!INDICATION]
-> Relisez d’abord le titre en vous arrêtant à *Los muertos*. Quel complément vient ensuite identifier ces morts ?
+> Relisez d’abord le titre en vous arrêtant à *Los muertos*. Quelle proposition relative vient ensuite identifier ces morts ?
 
 > [!INDICATION]
 > Cherchez le sujet grammatical de *quiere*. Imaginez la différence de sens si on remplaçait *borrar* par *olvidar*.
@@ -35,15 +37,15 @@ Les douze références font passer de la mémoire et de la représentation polit
 
 **Problématique** · ¿Cómo puede un titular devolver a unos muertos el lugar que se les quiere quitar?
 
-Lo primero que leemos es precisamente lo que se querría borrar. Antes de conocer un país o una fecha, nos encontramos con «Los muertos». La relativa los identifica por lo que los vivos pretenden hacer con ellos. Y borrar supone que queda una huella. Se puede borrar un nombre de un registro o de una placa. Cada acto hace más difícil que alguien reconstruya una vida.
+Lo primero que leemos es precisamente lo que se querría borrar. Antes de conocer un país o una fecha, nos encontramos con «Los muertos». La relativa los identifica por lo que los vivos pretenden hacer con ellos. En la columna de Diana Giraldo, se trata de civiles colombianos asesinados por militares y presentados falsamente como guerrilleros caídos en combate. La autora parte de una audiencia en Ocaña ante la Jurisdicción Especial para la Paz. Allí, exmilitares reconocen su responsabilidad y las madres escuchan cómo se restituye públicamente la identidad de sus hijos.
 
-Me llama la atención la unanimidad que sugiere «todo un país». ¿Dónde quedan entonces quienes guardan una fotografía o reclaman que se identifique a un familiar? La propia publicación del titular abre una fisura en esa unanimidad. **La exageración da la medida del silencio y, al mismo tiempo, invita a buscar las voces que lo rompen.** El título deja pendiente la identidad del país y de quienes tienen poder para borrar esas huellas.
+Me llama la atención la unanimidad que sugiere «todo un país». Es una hipérbole polémica. La propia columna muestra a las familias que sostuvieron durante años su exigencia de verdad y contrapone esa lucha a la escasa atención pública que, según Giraldo, recibió la audiencia. **La exageración da la medida del silencio y, al mismo tiempo, invita a escuchar las voces que lo rompen.** Borrar alude tanto a la falsificación inicial de la identidad de las víctimas como al posterior riesgo de que se olvide lo ocurrido.
 
 > [!METHODE]
-> Faites entendre la différence entre *se olvidó* et *alguien quiso borrarlo*. Le second énoncé appelle une enquête sur l’agent et ses moyens. Dans l’extrait, un nom propre ou un lieu permettrait de rattacher l’analyse à un cas précis.
+> Faites entendre la différence entre *se olvidó* et *alguien quiso borrarlo*. Le second énoncé appelle une enquête sur l’agent et ses moyens. Rattachez cette différence à l’audience d’Ocaña et au travail des familles pour rétablir l’identité des victimes.
 
 > [!PIEGE]
-> L’espagnol *todo un país* peut intensifier la portée d’un fait. Un titre publié dans un journal espagnol ne permet pas à lui seul de situer ce fait en Espagne.
+> L’espagnol *todo un país* peut intensifier la portée d’un fait. Situez les « falsos positivos » dans le conflit armé colombien et expliquez le rôle de la juridiction qui entend les anciens militaires.
 
 ### Q2
 
@@ -61,10 +63,10 @@ Me llama la atención la unanimidad que sugiere «todo un país». ¿Dónde qued
 
 El 27 de mayo de 2022 aún faltaban unos días para la Cumbre de las Américas de Los Ángeles. La palabra «cumbre» reúne a los máximos representantes de distintos países en un mismo punto. Tras los dos puntos, Estados Unidos queda solo y «desconectado». La imagen resulta especialmente incisiva porque le corresponde convocar a los demás.
 
-Una de las controversias previas giraba en torno a la participación de Cuba, Venezuela y Nicaragua. Para Washington, la naturaleza de los regímenes podía pesar en la lista de invitados. Para quienes discutían ese criterio, la capacidad de reunir a interlocutores en desacuerdo daba sentido a la reunión. **El título mide el liderazgo por la capacidad de escuchar incluso a quienes impugnan las reglas de la convocatoria.** De ahí la paradoja de ocupar el centro de la reunión y correr el riesgo de quedar al margen de la conversación.
+Matías Bianchi juzga un error estratégico la exclusión de Cuba, Venezuela y Nicaragua. La negativa anunciada por el presidente mexicano a asistir y la acusación de boicot de Washington le sirven para mostrar que el anfitrión desconocía el malestar acumulado de sus vecinos. Contrapone además las prioridades estadounidenses al interés latinoamericano por la recuperación económica y por los efectos de la guerra de Ucrania sobre los precios. **La convocatoria sirve así de prueba de una desconexión política más antigua.** De ahí la paradoja de ocupar el centro de la reunión y correr el riesgo de quedar al margen de la conversación.
 
 > [!METHODE]
-> Pour ouvrir l’exposé, *la cumbre iba a celebrarse en junio* situe le futur dans le passé. Pour répondre à une relance sur la métaphore, développez *estar desconectado de las preocupaciones de otros gobiernos*. Le complément est votre interprétation.
+> Pour ouvrir l’exposé, *la cumbre iba a celebrarse en junio* situe le futur dans le passé. Pour répondre à une relance sur la métaphore, développez *estar desconectado de las preocupaciones de otros gobiernos*. Justifiez ce complément par les priorités divergentes que Bianchi examine.
 
 ### Q3
 
@@ -82,7 +84,7 @@ Una de las controversias previas giraba en torno a la participación de Cuba, Ve
 
 Durante la dictadura de Augusto Pinochet, entre 1973 y 1990, la desaparición forzada dejó a familias enteras sin una respuesta sobre la suerte de sus allegados. En junio de 2022, el titular pone a Chile en posición de sujeto de una búsqueda. El giro es decisivo. Donde una familia podía verse obligada a llamar de puerta en puerta, la fórmula «Chile emprende» hace de esa tarea una responsabilidad pública.
 
-La cifra de mil ciento sesenta y dos da una idea de la magnitud del trabajo pendiente. Para una familia, sin embargo, la pregunta sigue en singular. ¿Qué le ocurrió a la persona que falta? Abrir archivos, contrastar testimonios e identificar restos son operaciones distintas que pueden acercarla a una respuesta. **El verbo «emprende» compromete al país con una tarea cuyo resultado queda abierto.** El tiempo transcurrido desde el fin de la dictadura aumenta la urgencia de escuchar a los testigos.
+El Gobierno de Gabriel Boric anuncia un plan nacional de búsqueda. Las cifras que cita el artículo dan mil ciento sesenta y dos personas todavía desaparecidas, al descontar las 307 identificaciones de las 1.469 víctimas registradas de desaparición forzada. Para una familia, sin embargo, la pregunta sigue en singular. ¿Qué le ocurrió a la persona que falta? Abrir archivos, contrastar testimonios e identificar restos son operaciones distintas que pueden acercarla a una respuesta. **El verbo «emprende» compromete al país con una tarea cuyo resultado queda abierto.** El tiempo transcurrido desde el fin de la dictadura aumenta la urgencia de escuchar a los testigos.
 
 > [!PIEGE]
 > Le point de *1.162* sépare les milliers. Le nombre porte sur les disparus visés par la recherche annoncée. Le transformer en bilan de toutes les victimes ou en nombre de personnes retrouvées modifierait le sens de la phrase.
@@ -105,10 +107,10 @@ La cifra de mil ciento sesenta y dos da una idea de la magnitud del trabajo pend
 
 Suele decirse que el país de acogida abre sus puertas. En este titular son los exilios los que abren espacio, y lo hacen dentro de la cultura que los recibe. El plural conserva la diversidad de las salidas forzadas. Los exilios provocados por las dictaduras de Chile y Argentina en los años setenta, por ejemplo, tuvieron calendarios distintos. Quienes salieron llevaron consigo vínculos con autores, lectores y editores de varios países.
 
-Pensemos en lo que cambia cuando una editorial publica en Madrid a autores antes separados de sus lectores por la censura. Cambian el catálogo, el español que circula y la idea de quién participa en la cultura española. También quedan lectores privados de esos encuentros en el país de origen. **«Ensanchan» permite reconocer la iniciativa de los exiliados, siempre que el beneficio para España no oculte el coste del destierro.**
+El Premio Cervantes a la uruguaya Cristina Peri Rossi es el punto de partida del artículo de Juan Cruz. Su comparación va en dos direcciones. Recuerda lo que los exiliados republicanos españoles aportaron a países como México y lo que escritores y artistas perseguidos en América han aportado después a España. La lengua común favorece la circulación de las obras y permite reconocer acentos y experiencias diferentes dentro de una historia compartida. **«Ensanchan» permite reconocer la iniciativa de los exiliados, siempre que el beneficio para España no oculte el coste del destierro.**
 
 > [!METHODE]
-> Le déplacement de point de vue se travaille avec deux sujets différents. *España acoge a quienes se exilian. Quienes se exilian transforman la cultura española.* Le cas de l’édition illustre le mécanisme. Il faudrait un nom et un passage de l’article pour en faire un exemple rapporté.
+> Le déplacement de point de vue se travaille avec deux sujets différents. *España acoge a quienes se exilian. Quienes se exilian transforman la cultura española.* Partez du prix Cervantes de Cristina Peri Rossi, puis repérez le changement de direction entre les deux mouvements d’exil évoqués par Juan Cruz.
 
 ### Q5
 
@@ -118,15 +120,15 @@ Pensemos en lo que cambia cuando una editorial publica en Madrid a autores antes
 > Dépliez le nom *afinidad* en une relation entre deux personnes. Le titre précise-t-il lesquelles ?
 
 > [!INDICATION]
-> Distinguez la composition d’une liste, le public visé par une campagne et le vote observé.
+> Distinguez le récit personnel de la candidate, le public qu’elle cherche à convaincre et le vote effectivement observé.
 
 #### Solution
 
 **Problématique** · ¿Hasta dónde puede traducirse una identificación de género en apoyo electoral?
 
-El 9 de junio de 2022, en plena campaña andaluza, Vox tenía como candidata a la presidencia de la Junta a Macarena Olona. La circunstancia permite precisar el problema de la afinidad. Una electora puede reconocer en una candidata una experiencia común y discrepar de sus propuestas sobre igualdad. Otra puede votar al mismo partido por motivos que apenas tengan que ver con el género.
+El 9 de junio de 2022, en plena campaña andaluza, Vox tenía como candidata a la presidencia de la Junta a Macarena Olona. En su tribuna, Marta Fraile examina cómo Olona intenta activar esa afinidad, especialmente entre las jóvenes. Al contar su propia experiencia de la maternidad, la candidata intenta convertir una vivencia compartida en motivo de identificación política.
 
-Hay, por tanto, dos preguntas distintas. ¿A quién ofrece la campaña como figura de identificación? ¿Qué razones dan las personas que deciden su voto? Una fotografía electoral puede ayudar a contestar la primera. Para la segunda harían falta datos sobre las motivaciones del electorado. **La conjunción «y» plantea una relación por investigar y deja abierta incluso la dirección de su efecto.** Sería aventurado deducir del sexo de quien encabeza una candidatura el voto de las mujeres.
+Fraile compara esa estrategia con la de otras dirigentes de la extrema derecha europea. Contrasta el relato personal de Olona con la falta de medidas concretas de conciliación que señala en su campaña. **De esa distancia entre identificación y propuestas nace la crítica de la autora.** Queda abierta la cuestión de cómo respondieron las electoras, que requeriría datos de voto y de motivación.
 
 > [!METHODE]
 > Le cours de civilisation distingue la *representación descriptiva* (qui est élu) de la *representación sustantiva* (quels intérêts sont défendus). Testez cette distinction sur la candidature, puis revenez au troisième terme, la manière dont le public la reçoit.
@@ -145,12 +147,12 @@ Hay, por tanto, dos preguntas distintas. ¿A quién ofrece la campaña como figu
 
 **Problématique** · ¿En qué sentido pueden dos lugares de un mismo país vivir a distinta velocidad ante la Guerra Civil?
 
-La Guerra Civil española se libró entre 1936 y 1939. La fecha de su final es la misma para todo el territorio. Lo que puede avanzar a ritmos distintos es la respuesta que hoy recibe una familia si pide localizar una fosa, consultar un archivo o retirar de una calle un homenaje a quienes la persiguieron. La preposición «ante» sitúa a la España de 2022 frente a una cuestión todavía abierta.
+La Guerra Civil española se libró entre 1936 y 1939. La preposición «ante» sitúa a la España de 2022 frente a una cuestión todavía abierta. En La Rioja, el Parlamento autonómico aprobó una ley de memoria que prevé un censo de víctimas, un banco público de ADN y la enseñanza de lo ocurrido en la región. En la vecina Castilla y León se cuestionaba el decreto de memoria tras la entrada de Vox en el gobierno autonómico.
 
-La metáfora tiene una ventaja y un límite. Permite comparar plazos de actuación y medios disponibles. A la vez, da por supuesto que todos avanzan hacia una misma meta. Puede haber desacuerdos sobre la legitimidad de esa meta. **La diferencia de velocidad se vuelve un problema de igualdad cuando el lugar de residencia determina cuánto hay que esperar para obtener una respuesta pública.**
+La metáfora tiene una ventaja y un límite. Permite comparar plazos de actuación y medios disponibles. La imagen del ritmo parece presuponer una meta común. El contraste entre las dos comunidades muestra un desacuerdo político sobre el rumbo que debe tomar la memoria pública. **La diferencia de velocidad se vuelve un problema de igualdad cuando el lugar de residencia determina cuánto hay que esperar para obtener una respuesta pública.**
 
 > [!PIEGE]
-> La formule *dos velocidades* ne désigne d’elle-même ni les deux camps de la guerre ni deux territoires nommés. Pour préciser la comparaison, repérez dans l’article l’unité retenue, par exemple un délai, une décision locale ou une pratique scolaire.
+> La formule *dos velocidades* ne désigne d’elle-même ni les deux camps de la guerre ni deux territoires nommés. Pour préciser la comparaison, partez de la loi votée en La Rioja et du décret contesté en Castille-et-León. Le contraste interroge la direction suivie autant que le rythme.
 
 ### Q7
 
@@ -166,12 +168,12 @@ La metáfora tiene una ventaja y un límite. Permite comparar plazos de actuaci�
 
 **Problématique** · ¿Qué retrato de la inmigración madrileña permite trazar esta mayoría?
 
-El denominador es decisivo. Se habla de los extranjeros que llegan a Madrid durante un periodo que habría que precisar. Una mujer que lleva diez años en Madrid puede figurar en el padrón sin aparecer entre las recién llegadas. Confundir las llegadas con la población residente cambiaría el alcance del dato.
+El denominador es decisivo. El titular habla de quienes llegan, pero el dato de casi el 53 % que desarrolla el artículo se refiere a las personas de nacionalidad extranjera empadronadas en la Comunidad de Madrid el 1 de enero de 2022. Una mujer que lleva diez años en Madrid puede figurar en el padrón. Las 497.755 mujeres divididas por las 945.933 personas de nacionalidad extranjera representan aproximadamente el 52,6 %.
 
-El titular destaca el peso de las mujeres y asocia ese perfil con dos procedencias de escala muy distinta, un país, Rumania, y un continente, América. Leído literalmente, el mismo grupo mayoritario reúne las dos características. ¿Cómo se distribuye entre ambos orígenes? La coordinación deja esa proporción en la sombra. **La mayoría anunciada hace visibles a las mujeres como protagonistas de la movilidad hacia Madrid.** Para hablar de sus empleos, proyectos familiares o motivos de salida se necesitarían otras fuentes.
+El titular asocia el peso de las mujeres con Rumanía y América. El artículo precisa que se trata principalmente de Rumanía, América del Sur y América Central, y recoge datos de empleo que permiten entender el peso del trabajo doméstico y de los servicios. La coordinación del titular deja en sombra qué proporción corresponde a cada origen. **La mayoría anunciada hace visibles a las mujeres en un retrato de la población extranjera residente.** Los motivos individuales de la migración quedan abiertos.
 
 > [!METHODE]
-> En démographie, *las llegadas durante un año* mesurent un flux et *la población residente a una fecha dada* un stock. Même si l’on connaît la part des femmes et la part de chaque provenance séparément, on ignore leur répartition croisée. Le texte permettrait de contrôler la portée du *y*.
+> En démographie, *las llegadas durante un año* mesurent un flux et *la población residente a una fecha dada* un stock. Même si l’on connaît la part des femmes et la part de chaque provenance séparément, on ignore leur répartition croisée. Contrôlez le dénominateur de la proportion et les origines principales indiquées par l’enquête présentée dans l’article.
 
 ### Q8
 
@@ -187,7 +189,7 @@ El titular destaca el peso de las mujeres y asocia ese perfil con dos procedenci
 
 **Problématique** · ¿Cómo observar desde La Rioja una lengua que tiene tantos centros?
 
-Un observatorio se define a la vez por el lugar desde el que mira y por aquello que alcanza a ver. En este caso, el Gobierno español fija una sede en La Rioja y da a la institución un nombre de ambición mundial. La distancia entre ambos términos plantea un problema de representación. La mayor parte de los hablantes de español vive en América.
+Un observatorio se define a la vez por el lugar desde el que mira y por aquello que alcanza a ver. En este caso, el Gobierno español fija una sede en La Rioja y da a la institución un nombre de ambición mundial. La distancia entre ambos términos plantea un problema de representación. El artículo anuncia que el Observatorio dependerá del Instituto Cervantes y que su estudio de la lengua tendrá un interés especial por la economía digital. La mayor parte de los hablantes de español vive en América.
 
 Basta pensar en el pronombre con que dos amigos se dirigen el uno al otro. Si se estudiara el trato de confianza a partir de un corpus exclusivamente peninsular, costaría entender la vitalidad de «vos» en Buenos Aires. Elegir qué conversaciones se graban y con qué instituciones se colabora modifica el mapa resultante. **El alcance global del observatorio dependerá de la variedad de voces que recoja y de quién participe en su interpretación.**
 
@@ -204,7 +206,7 @@ Basta pensar en el pronombre con que dos amigos se dirigen el uno al otro. Si se
 > Combien d’œuvres et de créateurs faut-il distinguer dans le titre ?
 
 > [!INDICATION]
-> Imaginez deux cases successives à partir du même tableau. Quels choix leur enchaînement imposerait-il au lecteur ?
+> Quel effet sur la lecture peut produire une bande dessinée organisée en cinq mouvements comme une composition musicale ?
 
 #### Solution
 
@@ -212,10 +214,10 @@ Basta pensar en el pronombre con que dos amigos se dirigen el uno al otro. Si se
 
 Las *Pinturas negras* ocuparon paredes de la Quinta del Sordo. En una habitación, el visitante puede volver la cabeza y elegir qué imagen mirar primero. La página de un cómic propone otro recorrido. El dibujante decide dónde empieza la secuencia, qué detalle ocupa una viñeta entera y cuánto tiempo parece separar dos miradas.
 
-Pensemos en *Saturno*. Pasar de un primer plano de los ojos a una vista del conjunto haría que el lector descubriese poco a poco la causa del espanto. Invertir el orden lo llevaría a buscar en la mirada del personaje una explicación de lo que acaba de ver. De esa elección narrativa depende también la lectura de los «demonios» íntimos o históricos. **El cómic puede construir una interpretación de la lucha de Goya mediante el orden de las imágenes.** Ese orden pertenece a la adaptación.
+Jacobo Rivero presenta *Goya. Saturnalia*, de Manuel Gutiérrez y Manuel Romero. Los cinco movimientos del cómic evocan una composición musical, mientras que la paleta ocre que describe Romero aproxima su dibujo a las pinturas. La aparición de artistas de otras épocas permite además poner en relación las obsesiones del pintor con la libertad de creación. **El cómic construye una interpretación de la lucha de Goya mediante el ritmo de las imágenes, el color y el diálogo entre épocas.** Así se entiende que el artículo pueda discutir juntos los «demonios» íntimos y los conflictos históricos.
 
 > [!PIEGE]
-> Le conditionnel dans *haría* signale une expérience de lecture proposée à l’oral. *Basado en* désigne une source d’inspiration. On ne connaît ici ni les cases reproduites ni le choix des tableaux par le dessinateur.
+> *Basado en* désigne une source d’inspiration. Appuyez l’analyse sur la composition en mouvements et la palette ocre évoquées par les créateurs. Pour analyser une case, partez ensuite de la planche visible.
 
 ### Q10
 
@@ -246,18 +248,18 @@ Llamar maya a una infraestructura puede invocar una herencia cultural y atraer v
 > Cherchez deux propositions qui pourraient être vraies en même temps et paraître pourtant incompatibles. Quel lien faudrait-il établir entre elles ?
 
 > [!INDICATION]
-> Faites varier l’échelle de temps et l’identité de celui qui décide.
+> Distinguez ce qu’une enquête mesure et ce qu’elle permet d’avancer sur les comportements collectifs.
 
 #### Solution
 
-**Problématique** · ¿Cómo distinguir una contradicción climática de un conflicto entre necesidades?
+**Problématique** · ¿Por qué una preocupación tan extendida por el clima puede traducirse en tan poca acción colectiva?
 
-El plural del título abre una investigación. Imaginemos que un gobierno anuncia una reducción del consumo de combustibles fósiles y, ante una subida de precios, subvenciona la gasolina. La ayuda inmediata puede proteger a quienes dependen del coche para trabajar. Si se prolonga y absorbe los fondos destinados al transporte colectivo, dificulta precisamente el cambio que ese gobierno prometió facilitar.
+El plural del título abre una investigación. Fabián Echegaray parte de una encuesta en la que siete de cada diez entrevistados latinoamericanos se declaran plenamente de acuerdo en que el calentamiento global es una amenaza grave. De esa preocupación cabría esperar una movilización pública a la altura del problema. El autor hace de la distancia entre ambas el punto de partida de su argumento.
 
-La duración de la medida cambia, por tanto, el diagnóstico. También importa quién puede elegir. Para una familia sin alternativa de transporte, seguir utilizando el coche puede ser perfectamente coherente con sus posibilidades. **La contradicción política aparece con mayor claridad allí donde quien fija un objetivo sostiene a la vez los incentivos que impiden alcanzarlo.** El ejemplo muestra por qué conviene identificar al responsable de cada decisión antes de repartir culpas por igual.
+El artículo explica la distancia por la confianza en que se encontrará una solución y por la tendencia a cargar el esfuerzo sobre los individuos. Las decisiones de empresas y gobiernos condicionan, sin embargo, las opciones cotidianas de consumo, movilidad y energía. **El contraste entre lo que los encuestados temen y a quién atribuyen el deber de actuar ayuda a entender la dificultad de movilizarse colectivamente.** Las respuestas de una encuesta miden percepciones. Para comprobar su efecto político habría que observar también las decisiones tomadas.
 
 > [!METHODE]
-> Un titre nominal très général appelle un test. Écrivez *quién se compromete*, *qué decide* et *en qué plazo*. Dans l’extrait, cherchez deux décisions attribuables au même acteur. L’hypothèse introduite par *imaginemos que* illustre ce test et reste distincte des faits du document.
+> Suivez l’ordre de l’argument. Partez de l’inquiétude mesurée, puis examinez l’effet que l’auteur attribue à l’optimisme et au partage des responsabilités entre individus, entreprises et États.
 
 ### Q12
 
@@ -275,10 +277,10 @@ La duración de la medida cambia, por tanto, el diagnóstico. También importa q
 
 En «El lenguaje está vivo» resuena una idea habitual. Las lenguas cambian con las generaciones. La conjunción «si» introduce una condición que le da un sentido político a esa imagen biológica. La prueba de que una lengua vive sería que los hablantes encuentren en ella los medios de reconocerse y de darse un nombre.
 
-El cambio se oye con claridad si comparamos dos frases. *Nos pueden nombrar* deja en otras manos la elección de la palabra. *Nos podemos nombrar* sitúa en el mismo grupo a quienes hablan y a quienes reciben el nombre. En los debates argentinos sobre el lenguaje inclusivo, esta diferencia ayuda a entender por qué una terminación puede convertirse en asunto público. **Lo que está en juego es la posibilidad de intervenir en las palabras con las que uno aparece ante los demás.** Queda abierta la cuestión de a quiénes incluye ese «nos».
+El cambio se oye con claridad si comparamos dos frases. *Nos pueden nombrar* deja en otras manos la elección de la palabra. *Nos podemos nombrar* sitúa en el mismo grupo a quienes hablan y a quienes reciben el nombre. Lila María Feldman vincula esa toma de la palabra a movilizaciones feministas como *Ni una menos*. Cuando el término *feminicidio* sustituye a *crimen pasional*, el cambio de vocabulario hace visible una violencia de género que la segunda expresión presenta como un asunto privado. **Lo que está en juego es la posibilidad de intervenir en las palabras con las que uno aparece ante los demás.** Queda abierta la cuestión de a quiénes incluye ese «nos».
 
 > [!METHODE]
-> *Podemos nombrarnos* et *nos podemos nombrar* sont deux placements possibles du pronom dans cette périphrase. Prononcez ensuite *nos pueden nombrar*. Le changement de personne du verbe conjugué modifie l’agent. C’est un moyen court de faire entendre l’argument à l’oral.
+> *Podemos nombrarnos* et *nos podemos nombrar* sont deux placements possibles du pronom dans cette périphrase. Prononcez ensuite *nos pueden nombrar*. Le changement de personne du verbe conjugué modifie l’agent. Rattachez ensuite ce changement d’agent à l’exemple analysé par Feldman, qui montre que le nom d’une violence peut aussi changer son interprétation publique.
 
 ## Série Langues vivantes — Explication d’un texte d’auteur (LV1)
 
@@ -302,12 +304,12 @@ Alfonsina Storni · *Antología poética*, p. 48-50 · «Tú me quieres blanca»
 
 Al empezar a leer «Tú me quieres», se puede oír una declaración de cariño. Con «blanca», el verbo adquiere otro sentido. El interlocutor quiere que la mujer sea de cierta manera. Como en español bastaría con *me quieres*, la presencia de «Tú» lo señala con el dedo. La mujer, por su parte, aparece de momento bajo la forma átona «me». La blancura, asociada en el poema a la nieve y a las flores, parece primero un delicado elogio. La acumulación de imágenes de pureza va haciendo sentir lo asfixiante del ideal.
 
-El retrato de quien exige tanto altera el color y el ritmo del poema. Al blanco se contraponen el morado de los labios y el rojo de la ropa. Las referencias al banquete y a Baco recuerdan los placeres que el hombre se ha permitido. Al insistir en el pronombre «tú», la voz convierte al juez en objeto de examen. ¿De dónde le viene la autoridad para pedir una pureza que él mismo ha desdeñado?
+El retrato de quien exige tanto altera el color y el ritmo del poema. Al blanco se contraponen el morado de los labios y el rojo de la ropa. Las referencias al banquete y a Baco recuerdan los placeres que el hombre se ha permitido. En los versos de seis sílabas, la asonancia *a-a* de *blanca* y *casta* contrasta con la asonancia *a-o* que enlaza *morados* y *Baco* en el retrato del hombre. Al insistir en el pronombre «tú», la voz convierte al juez en objeto de examen. ¿De dónde le viene la autoridad para pedir una pureza que él mismo ha desdeñado?
 
 En la última parte, la mujer encadena imperativos. Manda al hombre al bosque, a la tierra, al agua, a una larga prueba de renovación del cuerpo. Solo después podrá volver a formular su demanda. La condición aplaza ese derecho hasta hacerlo casi inalcanzable. **La voz que empezó como complemento de un deseo ajeno termina decidiendo en qué condiciones podrá hablar su interlocutor.**
 
 > [!METHODE]
-> En espagnol, *blanca* est attribut du complément *me* (*complemento predicativo del objeto directo*). Pour rendre l’écart sensible, passez de « tu m’aimes » à « tu me veux pure ». Relevez ensuite sur la feuille un exemple précis de chaque série d’images et faites entendre le changement de rythme des impératifs.
+> En espagnol, *blanca* est attribut du complément *me* (*complemento predicativo del objeto directo*). Pour rendre l’écart sensible, passez de « tu m’aimes » à « tu me veux pure ». Relevez ensuite sur la feuille un exemple précis de chaque série d’images. Comparez les voyelles à partir de la syllabe tonique dans *blanca*, *casta*, *morados* et *Baco*, puis faites entendre l’enchaînement des impératifs.
 
 > [!PIEGE]
 > La blancheur désigne d’abord une exigence de l’interlocuteur. L’attribuer sans distance à la poète effacerait l’ironie de la condition finale.
@@ -320,7 +322,7 @@ Alfonsina Storni · *Antología poética*, p. 83-84 · «Rosales de suburbio»
 > Imaginez que le titre soit *Rosas* ou *Rosales del jardín*. Quelles différences les deux substitutions font-elles apparaître ?
 
 > [!INDICATION]
-> Cherchez dans les vers les mots qui indiqueraient où se tient la voix par rapport à ce qu’elle regarde. Quel indice autoriserait une lecture sociale ?
+> Repérez à qui parle la voix du poème. Comparez les maisons où fleurit le rosier à celles qu’il choisirait s’il se comportait comme les humains.
 
 #### Solution
 
@@ -328,15 +330,15 @@ Alfonsina Storni · *Antología poética*, p. 83-84 · «Rosales de suburbio»
 
 Storni elige «Rosales». La palabra contiene la rosa, pero la mantiene unida a la planta, con sus ramas, sus espinas y la tierra de la que depende. Y el plural invita a abarcar con la mirada un conjunto. Una rosa cortada podría pasar de mano en mano como emblema amoroso. Unos rosales obligan a preguntarse dónde y en qué condiciones crecen.
 
-La respuesta llega en las dos palabras siguientes. «De suburbio» vincula las plantas a la periferia de la ciudad. El giro se distingue incluso de *en un suburbio*, que se limitaría a situarlas. Casi parece que pudiéramos reconocer una variedad particular por el lugar al que pertenece. El título reúne así un motivo de larga tradición lírica y una geografía urbana que rara vez ocupa el centro de la mirada.
+«De suburbio» vincula las plantas a la periferia de la ciudad. El título reúne un motivo de larga tradición lírica y una geografía urbana que rara vez ocupa el centro de la mirada. Aunque el título está en plural, la voz se dirige a un rosal concreto que trepa por las casas pobres. Imagina que, si se comportara como los hombres, elegiría las paredes lujosas. La tierra le basta en cualquier lugar y la voz incluso supone que luce mejor en las casas modestas. Desde el comienzo, un endecasílabo anuncia la primavera y un heptasílabo nombra la lata y la madera de las casas. La variación de la medida ayuda a pasar de la evocación de la estación al detalle material. El paréntesis sobre el agua de lluvia, que todavía cae sin impuestos, introduce la ironía social en el elogio de la planta.
 
-**Al darles un lugar a las flores, el poema da también al suburbio un lugar en la poesía.** Dos lecturas quedan en tensión. La belleza puede dignificar un espacio desdeñado o hacer más visible la precariedad del entorno. Para saber si una de las dos se impone habría que escuchar el tono con que la voz poética se dirige al lector.
+La personificación acerca la belleza a quienes viven allí. Los tallos se vuelven brazos que entran por las ventanas sin vidrios y las corolas parecen saludar al cuarto. El rosal deja caer disimuladamente una flor sobre la cabeza de un niño. La comparación final con un Eros harapiento reúne en una sola imagen la corona, la alegría del niño y sus harapos. **Al darles un lugar a las flores, el poema hace visible la precariedad del suburbio y concede a sus habitantes una dignidad que la mirada social suele reservar a otros.**
 
 > [!METHODE]
-> Le nom *rosal* désigne le rosier, *rosa* la fleur. Pour prolonger la lecture, classez les mots du poème selon qu’ils décrivent les plantes, le bâti ou des personnes. Une comparaison explicite ou une reprise de vocabulaire entre les groupes permettrait de justifier une identification métaphorique.
+> Le nom *rosal* désigne le rosier, *rosa* la fleur. Relevez les termes qui désignent à la fois le végétal et le corps, puis montrez comment la dernière comparaison associe la figure mythologique aux détails concrets de la pauvreté.
 
 > [!PIEGE]
-> *Suburbio* ne suffit à établir ni une ville précise ni le statut social de chaque personnage éventuel. Une hypothèse sur le regard porté sur la périphérie doit rester compatible avec une tonalité ironique.
+> La note ironique sur l’eau et les détails matériels des maisons accompagnent l’image finale du garçon couronné. Gardez ces deux aspects ensemble pour commenter le regard porté sur le quartier.
 
 ### Q15
 
@@ -346,25 +348,25 @@ Alfonsina Storni · *Antología poética*, p. 110-111 · «II. La otra amiga» e
 > Lisez les deux intitulés à la suite en marquant une pause à la fin du premier. Quels mots renvoient à une prise de parole antérieure ?
 
 > [!INDICATION]
-> Comparez les moyens employés pour identifier chacune des amies. Quel verbe attendrait-on après le premier titre ?
+> Retrouvez au début du second sonnet l’idée reprise à la fin du premier. Quel adverbe donne à cette reprise une valeur d’hypothèse ?
 
 #### Solution
 
 **Problématique** · ¿Cómo se construye una conversación entre voces que el lector solo va conociendo por turnos?
 
-En el apartado II, «La otra amiga» exige un pequeño esfuerzo de memoria. Para que una sea la otra tiene que haber ya una figura respecto de la cual distinguirla. El artículo determinado supone ese conocimiento compartido. A la vez, «amiga» define a la persona por un vínculo. Antes de oír lo que pueda decir, la leemos en relación con alguien.
+En el apartado II, «La otra amiga» anuncia una voz que se distingue de la anterior. El primer verso indica a quién habla, a la narradora que recoge la charla. La amiga habla en nombre de las «mujeres mentales» y convierte el amor en un negocio desigual. La metáfora de las plataformas presenta a esas mujeres como un apoyo del que los hombres se sirven para cultivarse. Cuando ellas piden reciprocidad, otra se lleva el fruto de ese trabajo. El adjetivo con que la segunda amiga la descalifica deja oír el resentimiento de su propia voz.
 
-El apartado III cambia la forma del encabezamiento. «Y» enlaza la nueva intervención con la anterior por encima del corte tipográfico. Aparece un verbo en presente, «agrega», y solo entonces descubrimos al sujeto, «la tercera». El verbo suscita una expectativa precisa. Queremos saber qué faltaba por decir. Incluso si la tercera coincidiera con la anterior, el mero hecho de añadir algo impediría tomar la segunda voz por definitiva.
+En el apartado III, «Y» prolonga el intercambio por encima del corte entre los sonetos. La tercera recoge desde el primer verso la idea de que otra se lleva al hombre, pero la abre con «Acaso». A la queja de la amiga añade una explicación posible, la búsqueda de una vida más fácil y de una compañera que se ajuste a lo que él espera de la casa. En los tercetos distingue la compañía cotidiana del amor y sugiere que el hombre también podría soñar con un ideal que su vida doméstica no satisface.
 
-Leídos juntos, los dos títulos hacen convivir la separación visible de los apartados y la continuidad audible de una charla. **La palabra pasa de una amiga a otra y el sentido depende de lo que cada intervención hace con la anterior.** El gesto de agregar admite tanto una confirmación como una réplica irónica.
+Los dos sonetos mantienen la misma medida, el alejandrino de dos hemistiquios de siete sílabas, y la rima consonante organiza sus cuartetos. **La palabra pasa de una amiga a otra y el sentido depende de lo que cada intervención hace con la anterior.** A la seguridad del diagnóstico colectivo del segundo soneto responde una voz que matiza las causas y deja abierta, hasta el último verso, la pregunta por lo que cada cual desea.
 
 > [!METHODE]
-> Pour expliquer les deux volets ensemble, relevez dans chacun une manière de désigner la locutrice, le destinataire et un mot repris ou contesté. Formulez ensuite *La tercera retoma…, pero al cambiar…*. Ne retenez la valeur d’opposition que si les vers la justifient.
+> Pour expliquer les deux volets ensemble, repérez qui introduit la parole et qui prend ensuite le relais. Rapprochez les formulations placées de part et d’autre du changement de sonnet, puis montrez comment la troisième amie distingue les rôles d’amant et de compagnon.
 
 > [!PIEGE]
-> La liste associe II et III sur une seule ligne. Le renvoi à un avant se lit dans *otra* et *tercera*. Il ne donne pas le contenu du premier volet.
+> Rapportez le jugement sur la femme dite médiocre à la deuxième amie. La troisième déplace le jugement et fait de la médiocrité un trait de la vie quotidienne décrite à la fin.
 
-**Relance** · *¿Cómo sabe que las amigas están de acuerdo?* — *No lo sabemos. Agregar algo implica tomar en cuenta lo anterior. La tercera podría completar lo dicho, matizarlo o contradecirlo. Buscaría qué palabra retoma y con qué tono.*
+**Relance** · *¿Cómo sabe que las amigas están de acuerdo?* — *La tercera retoma la idea de que otra se lleva al hombre. Los dos usos de «Acaso» dan a la respuesta un carácter de hipótesis. Al distinguir al amante del compañero, esa voz complica el diagnóstico de la segunda amiga.*
 
 ### Q16
 
@@ -382,9 +384,9 @@ Federico García Lorca · *Bodas de sangre*, p. 120-123 · De «(Se oyen unos al
 
 De momento, el invitado es un ruido. «Se oyen unos aldabonazos» pone en alerta a los personajes y al público a la vez. Ambos oyen que alguien quiere entrar antes de poder verle la cara. Los golpes anuncian una visita perfectamente explicable el día de una boda. La tensión nace cuando resulta que quien se ha adelantado a los demás es Leonardo, antiguo amor de la Novia.
 
-La llegada temprana abre un intervalo peligroso. Ante la Criada, encargada de que todo esté a punto para la ceremonia, los antiguos amantes tienen ocasión de hablar del pasado. Las razones sociales que pudieron separarlos, y en particular el dinero, vuelven a discutirse precisamente cuando el matrimonio va a dar por zanjada la cuestión. La presencia de la Criada recuerda que hasta una conversación íntima tiene testigos. Cuando la Novia compara el efecto de la voz de Leonardo con la embriaguez, da a entender que incluso quedarse a escucharlo la pone en peligro.
+La llegada temprana abre un intervalo peligroso. Ante la Criada, encargada de que todo esté a punto para la ceremonia, los antiguos amantes tienen ocasión de hablar del pasado. Las razones sociales que pudieron separarlos, y en particular el dinero, vuelven a discutirse precisamente cuando el matrimonio va a dar por zanjada la cuestión. La Criada intenta cortar la conversación y llega a agarrar a Leonardo por las solapas. Su intervención hace visible la presión que imponen las convenciones de la boda. Cuando la Novia compara el efecto de la voz de Leonardo con la embriaguez, da a entender que incluso quedarse a escucharlo la pone en peligro.
 
-Al final leemos «Sale corriendo a su cuarto». A la insistencia sonora del que quería entrar contesta la prisa visible de quien busca retirarse. **La puerta ha dejado pasar el pasado de la Novia y la carrera final muestra lo difícil que será mantenerlo fuera de la fiesta.**
+Cuando las voces de los invitados se acercan cantando, la Novia repite su estribillo y, según la acotación, sale corriendo hacia su cuarto. Los golpes habían abierto un espacio para la conversación íntima. El canto colectivo vuelve a cerrarlo y la carrera de la Novia vuelve visible ese cambio. **La puerta ha dejado pasar el pasado de la Novia y la carrera final muestra lo difícil que será mantenerlo fuera de la fiesta.**
 
 > [!METHODE]
 > Une *acotación* donne une consigne de jeu, de décor ou de son. Faites le trajet du bruit à sa source, puis de la parole au mouvement du corps. En situation d’oral, le nom de la Criada mérite une explication, car sa tâche domestique lui donne aussi un rôle de tiers dans le dialogue.
@@ -405,7 +407,7 @@ Federico García Lorca · *Bodas de sangre*, p. 153-156 · De «Ya dimos el paso
 
 «Ya dimos el paso» presenta una decisión consumada. El adverbio cierra la discusión antes de que empiece y el plural atribuye la decisión a ambos amantes. Dar el paso significa atreverse a romper con la boda y tiene, en medio del bosque, un sentido físico inmediato. Para escapar de quienes los persiguen, Leonardo y la Novia tendrán que seguir andando.
 
-Sin embargo, el diálogo en verso vuelve sobre el reparto de la iniciativa. Leonardo interroga a la Novia acerca de la bajada por las escaleras y de los preparativos del caballo. Ella reconoce sus propios gestos. Al evocar las manos que ayudaron a la fuga, la Novia puede expresar a la vez la entrega y el deseo de apartar a Leonardo. Las preguntas cortas y las respuestas que se encadenan dan al intercambio la urgencia de una disputa mientras se agota el tiempo.
+Sin embargo, el diálogo en verso vuelve sobre el reparto de la iniciativa. Leonardo interroga a la Novia acerca de la bajada por las escaleras y de los preparativos del caballo. Ella reconoce sus propios gestos. Al evocar las manos que ayudaron a la fuga, la Novia puede expresar a la vez la entrega y el deseo de apartar a Leonardo. Las preguntas cortas y las respuestas que se encadenan dan al intercambio la urgencia de una disputa mientras se agota el tiempo. Un octosílabo se reparte entre las dos voces cuando Leonardo enlaza una pregunta con la respuesta anterior de la Novia. La asonancia *e-a* enlaza *cerca*, *fuerza* y *escaleras*. El verso sostiene así la continuidad de un diálogo de réplicas entrecortadas. Leonardo recuerda que quiso olvidar a la Novia, pero cuenta que el caballo tomaba el camino hacia su puerta. Después desplaza la culpa hacia la tierra y el deseo que lo atrae. El hombre que exige de la Novia que reconozca sus propios actos presenta así su propia conducta como una fuerza que apenas gobierna.
 
 La acotación «La arrastra» ofrece al espectador una última distribución de papeles. Un cuerpo imprime el movimiento y el otro lo recibe. **El gesto final obliga a distinguir entre haber participado en la huida y disponer en cada instante de la libertad de continuarla.** De ahí la fuerza trágica de ese plural tan seguro al principio y tan difícil de sostener en escena.
 
@@ -429,13 +431,13 @@ Federico García Lorca · *Bodas de sangre*, p. 140-143 · De «NOVIO. ¿Qué ti
 
 #### Solution
 
-**Problématique** · ¿Cómo se convierte una impresión íntima del Novio en el motor de una persecución?
+**Problématique** · ¿Cómo se pasa de la inquietud íntima del Novio al enfrentamiento de dos familias?
 
 «¿Qué tienes?» pide a la Novia que explique lo que le pasa. Casi sin dejarle tiempo para contestar, el Novio ensaya una respuesta. «¡Estás como asustada!» El adverbio «como» introduce una vacilación en plena exclamación. El Novio ve un indicio de miedo y desconoce su causa. Para el público que ha asistido al encuentro con Leonardo antes de la boda, el mismo indicio puede tener un sentido mucho más preciso.
 
-Por paradójico que parezca, la Novia consigue desaparecer de una fiesta en la que todas las miradas deberían dirigirse a ella. Al buscarla, los invitados van convirtiendo una ausencia en noticia. La Mujer de Leonardo anuncia la huida de los dos. El cambio de escala es brutal. Una pregunta que la pareja podía resolver en privado exige ahora, ante las familias reunidas, una respuesta al agravio.
+Por paradójico que parezca, la Novia consigue desaparecer de una fiesta en la que todas las miradas deberían dirigirse a ella. La Mujer de Leonardo ya había buscado a su marido y advertido que faltaba el caballo. Cuando el Novio y los demás descubren la ausencia de la Novia, ella confirma que los dos han huido a caballo. El cambio de escala es brutal. El Novio propone salir en su busca y el Padre se resiste a creer lo que acaba de oír.
 
-La Madre conoce el precio de la violencia entre familias. Su vacilación entre detener al hijo y alentarlo a salir da a la persecución su dimensión trágica. **Al caer el telón, la incertidumbre sobre el gesto de una mujer ha dado paso a una certeza colectiva sobre lo que el honor exige de los hombres.** El público queda a la espera de las consecuencias.
+La Madre conoce el precio de la violencia entre familias. Su vacilación entre detener al hijo y alentarlo a salir da a la persecución su dimensión trágica. La Madre acaba por dividir a los presentes en dos bandos y la acotación hace visible esa división. **Al caer el telón, la Madre ha convertido la fuga de la pareja en un conflicto entre familias.** El público queda a la espera de las consecuencias.
 
 > [!METHODE]
 > L’ironie dramatique tient à l’écart entre ce que sait la salle et ce que comprend le personnage. Comparez le savoir du Novio, de la Mujer et du public avant puis après l’annonce de la fuite. La coupure de l’acte crée une attente dont la poursuite au bois sera le prolongement.
@@ -448,20 +450,20 @@ Diego de San Pedro · *Cárcel de amor*, p. 75-78 · De «E como acabé de respo
 > Relevez les personnes grammaticales des deux verbes au passé. À quel moment faut-il vérifier sur la page qu’un locuteur a changé ?
 
 > [!INDICATION]
-> Que laisse attendre *acabé de responder* au début d’un passage ? Comparez cette attente à ce que présuppose *dubda*.
+> Reconstituez le trajet entre la prison et la cour, puis distinguez le but du messager et l’offense que Laureola dit avoir subie.
 
 #### Solution
 
-**Problématique** · ¿Cómo aprende el lector a descifrar la prisión de Leriano al seguir las preguntas y respuestas del narrador?
+**Problématique** · ¿Cómo se convierte el testigo de la prisión de Leriano en un intermediario expuesto a la réplica de Laureola?
 
 La primera palabra, «E», engancha la escena a un intercambio ya empezado. «Como acabé de responder» establece una sucesión temporal. Antes de contar lo siguiente, el yo recuerda que acaba de intervenir. Lo encontramos en una posición doble, la de quien dispone los hechos al narrarlos y la de quien, dentro de esos hechos, ha tenido que contestar a otro.
 
-Esta duplicidad es esencial en *Cárcel de amor*. El personaje designado como el Autor entra en el mundo de Leriano, intenta comprender el sentido de su prisión y llegará a servirle de intermediario ante Laureola. El propio guía que lleva a Leriano preso encarna el Deseo. Ver a un prisionero conducido por otro hombre es una cosa. Reconocer en esa relación de fuerza el poder de una pasión exige interpretar la escena. Para avanzar, el testigo necesita explicaciones de quienes habitan ese mundo.
+El Autor sale de la prisión y se dirige a Suria, donde se encuentra la corte del rey de Macedonia. Observa sus usos, se gana la confianza de unos jóvenes cortesanos y consigue hablar con Laureola a solas. Al pedirle clemencia por Leriano, el enviado vuelve a contar lo que presenció y apela a la virtud que atribuye a su interlocutora. Su propia vacilación antes de hablar subraya el peligro de la empresa.
 
-La otra frontera del pasaje, «en la cual posiste dubda», contiene una segunda persona y mira hacia una dificultad anterior. Alguien recuerda a su interlocutor que ha dudado. **El lector aprende a leer la alegoría siguiendo el trabajo de un testigo que pregunta, responde y depende de la palabra ajena.** La duda da ocasión a la explicación.
+La otra frontera del pasaje, «en la cual posiste dubda», pertenece a la respuesta de Laureola. Con la segunda persona, ella dirige hacia el Autor la acusación de haber puesto en duda su bondad. La petición que debía mostrar la piedad de Laureola puede hacer sospechar que ella dio pie al atrevimiento del mensajero. **El paso de la narración al intercambio de discursos revela que defender a Leriano también expone la honra de Laureola y la del intermediario.**
 
 > [!METHODE]
-> En castillan ancien, *e* peut se rendre par *y*, *como* a ici une valeur temporelle et *posiste dubda* se rapproche de *pusiste en duda*. Sur le passage, cherchez l’antécédent féminin de *la cual* avant de préciser l’objet du doute.
+> En castillan ancien, *e* peut se rendre par *y*, *como* a ici une valeur temporelle et *posiste dubda* se rapproche de *pusiste en duda*. Rapportez *la cual* à *bondad*, puis comparez l’éloge de la vertu de Laureola dans le discours de l’Autor au reproche qu’elle lui adresse.
 
 > [!PIEGE]
 > Le personnage de l’*Autor* intervient dans la fiction. Les paroles qu’il échange avec les autres personnages ne constituent pas un témoignage autobiographique de Diego de San Pedro.
@@ -474,7 +476,7 @@ Diego de San Pedro · *Cárcel de amor*, p. 132-135 · De «Tefeo, para que reci
 > Quelle est l’échelle du débat au vocatif initial et celle du dernier groupe nominal ?
 
 > [!INDICATION]
-> Cherchez quel intérêt chacun des deux interlocuteurs a à défendre ou à accuser les femmes. Distinguez l’intention et le type de preuve.
+> Distinguez la peine que mériterait Tefeo et ce que Leriano, son ami, veut obtenir de lui. Repérez ensuite les différentes autorités invoquées dans les quinze causes.
 
 #### Solution
 
@@ -482,9 +484,9 @@ Diego de San Pedro · *Cárcel de amor*, p. 132-135 · De «Tefeo, para que reci
 
 El nombre «Tefeo» coloca una disputa dentro del relato sentimental. Tefeo quiere aliviar a su amigo apartándolo del amor y para ello recurre a argumentos contra las mujeres. Aceptar el consuelo tendría para Leriano un precio intolerable. Le exigiría rebajar a la persona cuyo servicio da sentido a su vida. El amante enfermo se convierte así en orador.
 
-La construcción «para que recibieras» dirige la atención al efecto que la palabra debe producir en quien escucha. Leriano se propone persuadir a su amigo. Para hacerlo sale del caso de Laureola y ensancha el campo de la prueba. ¿En qué quedarían las virtudes que cultivan los hombres para merecer la estima de las mujeres? El argumento vuelve contra el detractor sus propios ideales de conducta.
+La construcción «para que recibieras» introduce, al comienzo, el castigo que merecería Tefeo si lo contradijera alguien que lo quisiera menos. Leriano presenta su réplica como una corrección de amigo. Anuncia quince causas contra la difamación, veinte razones para mostrar la deuda de los hombres con las mujeres y ejemplos de su bondad. En el fragmento desarrolla las quince causas. Recurre a la fe cristiana, al deber de honrar a la madre y a los preceptos de la caballería. También señala el daño que las calumnias pueden causar en la vida de las mujeres.
 
-En el extremo final, «sustentación del linage umanal» lleva la deuda hasta la continuidad misma de la humanidad. El salto desde los dos amigos hasta el género humano da a la réplica su ambición y también deja ver su límite. **Leriano confiere a las mujeres un valor universal que sigue midiendo, en buena parte, por lo que hacen posible para otros.** Ahí reside la tensión de esta defensa cortesana.
+En la última causa, «sustentación del linage umanal» lleva el elogio hasta la continuidad de la humanidad. Leriano atribuye a las mujeres el origen de los hombres cuyas hazañas, saberes e invenciones hicieron posible esa subsistencia. El salto desde los dos amigos hasta el género humano da a la réplica su ambición y también deja ver su límite. **Leriano confiere a las mujeres un valor universal que sigue midiendo, en buena parte, por lo que hacen posible para otros.** Ahí reside la tensión de esta defensa cortesana.
 
 > [!METHODE]
 > La *querella de las mujeres* désigne une tradition de débats sur la valeur, les capacités et les vertus des femmes. Dans une réfutation, repérez la thèse adverse, la valeur admise par les deux interlocuteurs et le retournement de cette valeur contre l’adversaire. *Linage umanal* correspond à *linaje humano*.
@@ -500,7 +502,7 @@ Diego de San Pedro · *Cárcel de amor*, p. 91-93 · De «Recebida la carta de L
 > Dans *Recebida la carta de Laureola*, faites l’accord du participe et cherchez quel nom de personne est présent. Quel rôle reste à préciser ?
 
 > [!INDICATION]
-> Relevez les deux directions temporelles créées par le participe d’ouverture et l’adjectif *siguientes*.
+> Suivez ce que produit la lecture de la lettre dans la prison, puis demandez-vous sur quels indices Persio bâtit son accusation à la cour.
 
 #### Solution
 
@@ -508,24 +510,24 @@ Diego de San Pedro · *Cárcel de amor*, p. 91-93 · De «Recebida la carta de L
 
 «Recebida la carta de Laureola» convierte la llegada de un escrito en el punto de partida de otra acción. La concordancia del participio con «carta» hace que lo primero que se imponga sea el objeto recibido. Sabemos de quién procede. Para saber quién lo recibe y cómo lo entiende hay que seguir la frase. La sintaxis separa por un instante el viaje de la carta del efecto que va a tener.
 
-Esa distancia es crucial para los amores de Leriano y Laureola. Responder a quien sufre puede ser un acto de compasión. Para el enamorado, recibir una respuesta puede bastar para alimentar la esperanza. Y la existencia material de una carta expone a su autora a que un tercero la lea como prueba de una relación. El intermediario lleva consigo esa posibilidad de interpretaciones incompatibles.
+Quien recibe primero la carta es el Autor. Para llevarla a Leriano, reúne en orden de batalla a figuras alegóricas como la Esperanza, la Alegría y el Descanso. Los guardianes huyen y, mientras Leriano lee la carta, las figuras le devuelven el ánimo y las fuerzas. La personificación da forma visible al efecto que tienen sobre él las palabras de Laureola.
 
-La fórmula «las razones siguientes» anuncia al final otro acto de palabra. La narración selecciona el momento en que va a ceder espacio a un discurso. **La carta hace avanzar la acción porque, una vez entregada, la intención de Laureola deja de gobernar por sí sola el sentido del escrito.**
+Ya en la corte, Persio interpreta los cambios que observa en Leriano según sus celos. Afirma ante el rey que los dos se aman y se ven a escondidas. El rey manda prender a Laureola y ordena a Persio que acuse a Leriano de traición. «Las razones siguientes» anuncia las palabras que Persio le envía en un cartel de acusación. **El fragmento va de una carta de consuelo que libera a Leriano a un escrito de acusación que amenaza a los dos personajes.**
 
 > [!METHODE]
 > Une proposition participiale absolue possède son propre sujet. On peut développer *Recebida la carta* en *una vez recibida la carta*. Cherchez ensuite le sujet du verbe principal. Pour *razones*, envisagez « propos » ou « paroles » avant de retenir le sens moderne de « motifs ».
 
 > [!PIEGE]
-> Dans *la carta de Laureola*, le complément du nom identifie ici l’origine de l’écrit. Il faut encore chercher son destinataire. L’expression *las razones siguientes* à elle seule ne permet pas de décider si la suite est une lettre, une réponse orale ou un autre discours.
+> L’Autor reçoit la lettre de Laureola pour la remettre à Leriano. Persio fonde son accusation sur ce qu’il croit lire dans le comportement de Leriano. Identifiez les voix et les destinataires de ces deux écrits avant de comparer leurs effets.
 
-**Relance** · *¿Por qué importa que haya una carta?* — *Una palabra de consuelo puede quedar entre dos personas. Una carta se puede guardar, enseñar o interceptar. Por eso Laureola también arriesga su honra al escribir.*
+**Relance** · *¿En qué se apoyan las palabras de Persio?* — *Persio observa los cambios de Leriano y los interpreta según sus celos. Su acusación convierte una sospecha en afirmación y, por orden del rey, pasa a un cartel dirigido a Leriano.*
 
 ### Q22
 
 Diego de San Pedro · *Cárcel de amor*, p. 147-149 · De «¡O alegre descanso» à «las manos de vuestra merced»
 
 > [!INDICATION]
-> Lisez les deux adresses en changeant d’intonation. Quel destinataire appelle une exclamation et quelle relation sociale suppose une formule de respect ?
+> Lisez les deux adresses en changeant d’intonation. Identifiez qui prononce la plainte initiale, puis qui emploie la formule finale de respect.
 
 > [!INDICATION]
 > Dans le dénouement du roman, suivez le destin des écrits. Qui pourrait encore les lire, et qui reçoit le récit ?
@@ -534,11 +536,11 @@ Diego de San Pedro · *Cárcel de amor*, p. 147-149 · De «¡O alegre descanso�
 
 **Problématique** · ¿Cómo consigue la novela transmitir una historia cuyo protagonista quiere preservar el secreto?
 
-La exclamación inicial, «¡O alegre descanso», convierte el consuelo anhelado en interlocutor. En el contexto de la muerte de Leriano, la dulzura de esas palabras hace más sensible la pérdida. Al otro extremo, «las manos de vuestra merced» pertenece al lenguaje de la cortesía. Entre ambos registros cambia incluso la clase de respuesta que se espera de quien escucha.
+Con «¡O alegre descanso», la madre de Leriano se dirige al hijo que agoniza. Llama descanso de su vejez a quien debía aliviarla y cuya muerte prematura la deja sola. En el lamento se suceden los malos presagios, el elogio del hijo y la invectiva contra la muerte. Al otro extremo, «las manos de vuestra merced» pertenece al lenguaje de la cortesía. La voz es ya la del Autor, que ha presenciado la agonía y se despide del destinatario de su relato.
 
-El destino de las cartas de Laureola concentra el problema del desenlace. Guardarlas permitiría que otro las leyera y pusiera en peligro la honra de su autora. Destruirlas supone separarse de lo que queda de ella. Leriano las hace pedazos y las bebe con agua. La escena da forma material al deseo de guardar dentro de sí aquello que más importa. La lectura de las cartas se vuelve físicamente imposible.
+El destino de las cartas de Laureola concentra el problema del desenlace. Confiar las dos cartas a otra persona permitiría que fueran leídas y pusieran en peligro la honra de su autora. Romperlas le parece a Leriano una ofensa, por el valor que da a sus palabras. Al hacerlas pedazos y beberlas con agua, convierte su destrucción en un gesto de fidelidad. La escena da forma material al deseo de guardar dentro de sí aquello que más importa.
 
-Queda, sin embargo, quien ha presenciado el final y puede referirlo. La fórmula de respeto devuelve la voz al marco en que el Autor se dirige al destinatario de su relato. **Mientras desaparece el documento que comprometería a Laureola, la narración que conserva la fidelidad de Leriano llega a otras manos.** El cierre hace depender la memoria del amante de un nuevo acto de entrega.
+El Autor ha presenciado el final y puede referirlo. **Mientras desaparecen los escritos que podrían comprometer a Laureola, la narración que conserva la fidelidad de Leriano llega a otras manos.** El cierre hace depender la memoria del amante de un nuevo acto de entrega.
 
 > [!METHODE]
 > L’*apóstrofe* littéraire interpelle un destinataire. La formule *vuestra merced* marque le respect et commande la troisième personne. Dans l’extrait, vérifiez les changements de voix et l’identité de chaque allocutaire avant de leur donner un nom. Le contraste des deux registres s’entend déjà aux bornes.
@@ -557,21 +559,21 @@ Neuf références d’*El País* et une d’*El Mundo* mettent notamment en jeu 
 *El País* · 24/05/2022 · «El camino de las nacionalidades»
 
 > [!INDICATION]
-> Distinguez d’abord les sens de *nacionalidad* dans un formulaire d’état civil et dans un débat territorial.
+> Quel sens territorial *nacionalidad* prend-il dans le discours de Feijóo sur la Catalogne ?
 
 > [!INDICATION]
-> Que suppose la métaphore d’un seul chemin au regard du pluriel qui suit ?
+> Que suppose la métaphore d’un seul chemin au regard du pluriel qui suit ? Rapprochez-la de l’image du chemin parcouru en solitaire dans le discours de Feijóo.
 
 #### Solution
 
 **Problématique** · ¿En qué medida pueden varias nacionalidades recorrer un mismo camino?
 
-«Camino» hace pensar en etapas y en una meta. El artículo determinado da incluso la impresión de que el itinerario ya se conoce. En cambio, el plural «nacionalidades» multiplica a los posibles protagonistas. La tensión entre el singular y el plural se entiende de distintas maneras según el sentido político o jurídico de la última palabra.
+«Camino» hace pensar en etapas y en una meta. En cambio, el plural «nacionalidades» multiplica a los posibles protagonistas. En el artículo de Pilar Mera, el término remite al debate territorial español. La autora parte de un discurso en Barcelona en el que Alberto Núñez Feijóo, recién llegado a la presidencia del PP, habló de la nacionalidad catalana. La expresión abrió una polémica dentro de la derecha. La imagen del camino dialoga, además, con la advertencia de Feijóo sobre el callejón sin salida al que llevaría caminar en solitario.
 
-En el debate territorial español, por ejemplo, la Constitución de 1978 reconoce en su artículo 2 la autonomía de las nacionalidades y regiones dentro de la unidad de la nación española. En ese marco, compartir un camino podría significar acordar unas reglas que permitan expresar proyectos políticos diferentes. Si se hablara de adquirir una nacionalidad individual, la misma imagen dirigiría la atención hacia los trámites y las condiciones de acceso. **La metáfora presenta como recorrido lo que exige, en ambos casos, decidir quién fija la meta y en qué condiciones se llega a ella.**
+La Constitución de 1978 reconoce en su artículo 2 el derecho a la autonomía de las nacionalidades y regiones dentro de la unidad de la nación española. Mera propone que Feijóo se valga de ese marco para reconocer la diversidad territorial y recuperar la capacidad de pactar más allá de su bloque, frente a la posición de Vox. **El camino del título convierte una controversia sobre las palabras en una pregunta sobre las alianzas y la convivencia política.**
 
 > [!PIEGE]
-> Le titre seul ne localise pas le débat. Le cadre constitutionnel espagnol est un exemple. Cherchez des indices tels que *autonomía* ou *ciudadanía* pour départager les lectures avant de développer celle que l’article retient.
+> Dans l’article 2 de la Constitution espagnole, distinguez la garantie du droit à l’autonomie des nationalités et régions et l’affirmation de l’unité de la nation. Expliquez comment Pilar Mera s’appuie sur ce cadre pour défendre la recherche d’accords politiques.
 
 ### Q24
 
@@ -581,7 +583,7 @@ En el debate territorial español, por ejemplo, la Constitución de 1978 reconoc
 > Essayez de remplacer le second *Vox* par un adjectif. Quelle connaissance du lecteur chaque remplacement supposerait-il ?
 
 > [!INDICATION]
-> Imaginez deux intonations opposées pour la même phrase. Quelle information manquerait-il pour choisir ?
+> Comparez la parole d’un élu au sein d’une institution et celle qu’il adresse à son public sur un réseau social. Qu’est-ce qui permettrait d’établir une continuité ?
 
 #### Solution
 
@@ -589,10 +591,10 @@ En el debate territorial español, por ejemplo, la Constitución de 1978 reconoc
 
 En «Vox es Vox» el segundo nombre parece dejar al oyente exactamente donde estaba. Sin embargo, al repetir un nombre propio como atributo, el hablante da por supuesto que el lector ya le asocia una serie de rasgos. La fórmula funciona como una invitación a completar la frase de memoria. Dos lectores podrían completarla con juicios opuestos y estar de acuerdo con la literalidad del titular.
 
-En la primavera de 2022, la entrada de Vox en el gobierno de Castilla y León junto al Partido Popular daba actualidad a una pregunta concreta. ¿Hasta qué punto las responsabilidades de gobierno modifican la conducta de un partido? En este contexto, la repetición puede sugerir continuidad. **La aparente evidencia de la identidad ahorra al titular la demostración de qué rasgos persisten.** Esa demostración exigiría comparar declaraciones o decisiones en momentos diferentes.
+En la primavera de 2022, la entrada de Vox en el Gobierno de Castilla y León junto al Partido Popular daba actualidad a una pregunta concreta. ¿Cambia la manera de dirigirse al público cuando se asumen responsabilidades de gobierno? El asunto que se plantea aquí es el uso de las redes sociales por los dirigentes del partido. La repetición puede sugerir que, incluso desde un cargo institucional, los mensajes siguen siendo reconocibles como los de Vox. **La aparente evidencia de la identidad deja al artículo la tarea de mostrar qué rasgos persisten.** Para comprobarlo conviene comparar quién publica cada mensaje, a quién se dirige y qué recursos utiliza para llamar la atención.
 
 > [!METHODE]
-> Une tautologie est ici informative par ce qu’elle suppose partagé. Dites tour à tour *se mantiene fiel a su programa* et *sigue haciendo lo mismo*. Ces reformulations font entendre deux jugements possibles. Seuls les indices d’évaluation dans l’article permettraient d’en retenir un.
+> Une tautologie est ici informative par ce qu’elle suppose partagé. Relevez les indices de ton dans les publications rapportées, puis dans les phrases où le journaliste les introduit. Un jugement exprimé dans un message peut être repris sur le mode de la citation ou de la critique.
 
 ### Q25
 
@@ -633,7 +635,7 @@ La decisión puede leerse en el contexto del cuestionamiento internacional de la
 
 El 14 de junio de 2022 Gustavo Petro aún se disputaba la presidencia de Colombia con Rodolfo Hernández. Faltaban cinco días para la segunda vuelta. El presente «busca» sitúa al lector en ese momento de incertidumbre. Atribuye al candidato un propósito cuyo éxito depende también de la reacción de sus interlocutores.
 
-El verbo «suavizar» deja entender que ya hay asperezas. En el caso de Petro, antiguo miembro de la guerrilla del M-19 y candidato de izquierda, la cuestión de la confianza adquiere particular relieve. ¿Cómo defender cambios en las instituciones de seguridad y a la vez asegurar a sus integrantes que tendrán un lugar en el nuevo escenario político? La mención separada de militares y policías recuerda que se dirige a públicos distintos. **El acercamiento tiene un doble destinatario, los propios cuerpos y los electores que se preguntan cómo gobernaría el candidato.**
+El verbo «suavizar» deja entender que ya hay asperezas. En el caso de Petro, antiguo miembro de la guerrilla del M-19 y candidato de izquierda, la cuestión de la confianza adquiere particular relieve. En una carta dirigida a los uniformados, Petro elogia su aportación al país y promete mejorar su acceso a la vivienda, la salud y la educación. Estas propuestas permiten comprender la elección del verbo: el candidato intenta ganar su confianza al mismo tiempo que plantea transformar la fuerza pública, por ejemplo, apartando a la Policía del Ministerio de Defensa. La mención separada de militares y policías recuerda que la reforma afecta de manera diferente a ambos cuerpos. **El acercamiento tiene un doble destinatario, los propios cuerpos y los electores que se preguntan cómo gobernaría el candidato.**
 
 > [!METHODE]
 > Travaillez les paires *busca suavizar / ha suavizado* et *si gana, tendrá que… / si ganara, tendría que…*. Elles permettent de distinguer une démarche en cours, son aboutissement éventuel et deux façons d’envisager la victoire à la date de l’article.
@@ -652,12 +654,12 @@ El verbo «suavizar» deja entender que ya hay asperezas. En el caso de Petro, a
 
 **Problématique** · ¿Qué responsabilidades invita a investigar la expresión «en la Iglesia»?
 
-El título nombra en plural una violencia y la sitúa en un ámbito institucional. La preposición «en» abarca espacios muy distintos, desde una parroquia hasta un centro educativo. Quedan por identificar las personas que sufrieron los abusos, quienes los cometieron y quienes tuvieron conocimiento de los hechos. La concisión del titular lleva directamente a la cuestión de cómo se reconstruyen esas responsabilidades.
+El título nombra en plural una violencia y la sitúa en un ámbito institucional. La preposición «en» abarca espacios muy distintos, desde una parroquia hasta un centro educativo. Quedan por identificar las personas que sufrieron los abusos, quienes los cometieron y quienes tuvieron conocimiento de los hechos. En España, a principios de febrero de 2022, las denuncias sobre abusos en la Iglesia católica habían abierto un debate sobre la forma de investigarlos. Por entonces, la Fiscalía solicitaba información sobre los casos en trámite y el Congreso daba un primer paso hacia una eventual comisión de investigación.
 
 Un testimonio puede permitir conocer una experiencia que durante años careció de escucha pública. El registro de una denuncia, la correspondencia interna y las decisiones posteriores de los responsables permitirían reconstruir qué hizo la institución cuando supo de ella. Son dos cronologías que pueden estar separadas por décadas. **Relacionar la historia de los actos con la de las respuestas recibidas permite comprender por qué la posibilidad de ser escuchado forma parte del problema institucional.**
 
 > [!METHODE]
-> En analyse de presse, distinguez *dar testimonio*, *denunciar*, *investigar* et *dictar sentencia*. Ces verbes renvoient à des actes différents. Le titre nominal ne précise ni le lieu exact ni l’étape atteinte. Pour ajouter ces éléments, il faudrait relever qui fait quoi dans le passage.
+> En analyse de presse, distinguez *dar testimonio*, *denunciar*, *investigar* et *dictar sentencia*. Ces verbes renvoient à des actes différents. Replacez le passage en Espagne et repérez qui reçoit les témoignages, qui est en mesure d’enquêter et à quel stade en est l’initiative évoquée.
 
 ### Q28
 
@@ -675,10 +677,10 @@ Un testimonio puede permitir conocer una experiencia que durante años careció 
 
 El lector oye la amenaza antes de saber a quién va dirigida. En «vamos» se presenta un grupo que habla con una sola voz. El posesivo «tu» aísla a la persona interpelada y extiende el peligro a sus seres queridos. Solo después se identifica en el titular a dos periodistas de Chiapas y se atribuye la amenaza al narcotráfico.
 
-El adjetivo «última» sugiere una serie. Bajo esa presión, la decisión de publicar una investigación puede tener consecuencias para personas que nunca eligieron participar en ella. La intimidación afecta también a la vida pública. Si una noticia se queda sin publicar o una fuente deja de hablar, los habitantes de la región pierden información necesaria para comprender lo que ocurre a su alrededor. **El salto del «tu» familiar al trabajo de dos periodistas revela el alcance colectivo de una coacción que empieza en la intimidad.**
+El adjetivo «última» sugiere una serie. En la crónica, Elena Reina vuelve a la llamada que decidió a Juan de Dios García Davish y a su esposa, también periodista, María de Jesús Peters, a dejar Tapachula. El relato pasa así de la amenaza oída por uno de ellos a las consecuencias de la salida para ambos. La intimidación afecta también a la vida pública. Si una noticia se queda sin publicar o una fuente deja de hablar, los habitantes de la región pierden información necesaria para comprender lo que ocurre a su alrededor. **El salto del «tu» familiar al trabajo de dos periodistas revela el alcance colectivo de una coacción que empieza en la intimidad.**
 
 > [!PIEGE]
-> *Última* peut signifier « la plus récente ». Le titre ne donne ni le nombre de menaces antérieures ni les décisions prises par les journalistes. La subordonnée introduite par *si* permet d’examiner une conséquence possible pour le public sans prétendre qu’elle s’est produite.
+> *Última* peut signifier « la plus récente ». La chronique montre la conséquence concrète de la série de menaces pour les deux journalistes. La subordonnée introduite par *si* permet, à partir de leur départ, d’examiner une conséquence possible pour le public.
 
 ### Q29
 
@@ -696,10 +698,10 @@ El adjetivo «última» sugiere una serie. Bajo esa presión, la decisión de pu
 
 A la izquierda de los dos puntos, «Cumbre de las Américas» podría figurar en un calendario diplomático. A la derecha, la ausencia de verbo da la impresión de un diagnóstico inmediato. «Desconectado» califica a un Estado entero y deja que el lector reconstruya el vínculo interrumpido. ¿Se trata de una distancia respecto de otros gobiernos, de sus sociedades o de los problemas que estos consideran prioritarios?
 
-En vísperas de la reunión de Los Ángeles, la discusión sobre a quién invitar ofrecía una manera de poner a prueba ese diagnóstico. El desacuerdo entre Washington y el Gobierno mexicano sobre las exclusiones revelaba diferencias acerca de quién podía hablar en nombre del continente. Para extender el diagnóstico a las sociedades habría que escuchar a otros actores. **La eficacia de la elipsis consiste en convertir un desacuerdo diplomático en una pregunta más amplia sobre la representatividad de la cumbre.** Ahí radica también el riesgo de generalizar.
+En vísperas de la reunión de Los Ángeles, Matías Bianchi emplea en el cuerpo de la tribuna la expresión inglesa *out of touch* y la aclara con «desconectado». Al reproducir la acusación estadounidense de boicot, le da la vuelta. A su juicio, la respuesta revela que Washington no ha entendido ni los cambios políticos de sus vecinos ni sus prioridades económicas. También pone en cuestión el uso selectivo del criterio democrático para excluir a determinados gobiernos. **La elipsis del título deja que esos ejemplos vayan llenando de sentido el diagnóstico.** Ahí radica también el riesgo de generalizar.
 
 > [!METHODE]
-> Cette référence figure aussi en Q2. Ici, faites deux essais de reformulation, *Washington discrepa de varios gobiernos* puis *Washington desconoce las prioridades de la población*. Quelle source serait nécessaire pour défendre la seconde affirmation ? Ce test permet de discuter la portée d’un titre elliptique.
+> Cette référence figure aussi en Q2. Ici, partez de la glose *out of touch* et demandez-vous comment l’auteur retourne l’accusation de boycott pour étayer son diagnostic.
 
 ### Q30
 
@@ -709,18 +711,18 @@ En vísperas de la reunión de Los Ángeles, la discusión sobre a quién invita
 > Un nom propre peut-il à lui seul annoncer un portrait élogieux ou critique ? Donnez deux suites possibles au titre.
 
 > [!INDICATION]
-> Replacez la personne nommée dans le gouvernement espagnol de juin 2022. Quelles autres personnes faudrait-il faire apparaître pour raconter une négociation ?
+> Situez son intervention à Cordoue dans la campagne andalouse. À quel scrutin renvoie la perspective de mener une candidature nationale ?
 
 #### Solution
 
 **Problématique** · ¿Qué se gana y qué se pierde al convertir un nombre propio en titular político?
 
-«Yolanda Díaz» ocupa todo el espacio del título. Sin cargo, partido ni verbo, el nombre exige del lector un conocimiento previo del personaje. En junio de 2022, Díaz era vicepresidenta segunda del Gobierno español y ministra de Trabajo y Economía Social. Su nombre podía evocar tanto una acción de gobierno como la cuestión del liderazgo en la izquierda.
+La referencia de la lista del concurso se reduce a un nombre propio, «Yolanda Díaz». Sin cargo, partido ni verbo, el nombre exige del lector un conocimiento previo del personaje. En junio de 2022, Díaz era vicepresidenta segunda del Gobierno español y ministra de Trabajo y Economía Social. Su nombre podía evocar tanto una acción de gobierno como la cuestión del liderazgo en la izquierda.
 
-El ejemplo de la reforma laboral permite medir el efecto de ese encuadre. Una ministra puede personificar una negociación y hacer reconocible ante la opinión pública la responsabilidad de defender un acuerdo. Para explicar por qué se alcanzó, sin embargo, hay que volver a los sindicatos, las organizaciones empresariales y los demás actores políticos. **La personalización da un rostro a la política y corre el riesgo de dejar fuera de campo las relaciones que hacen posible una decisión.** El nombre por sí solo deja en suspenso la valoración de la protagonista.
+El 11 de junio Díaz intervino en la campaña de las elecciones andaluzas en Córdoba. Su intervención apoyaba la candidatura de Por Andalucía y, al mismo tiempo, sugería que estaba dispuesta a encabezar una candidatura en las futuras elecciones generales. Las fuentes consultadas discrepan sobre si sus palabras constituyen ya un anuncio de candidatura. La expectativa que despiertan convierte un mitin regional en noticia nacional. **La personalización hace visible una posible figura de liderazgo y deja en segundo plano la tarea de reunir a las fuerzas políticas cuyo apoyo necesitaría.**
 
 > [!METHODE]
-> Une relance possible serait *¿Qué verbo añadiría al nombre?* Répondez d’abord avec un fait de contexte, *Díaz ocupa la cartera de Trabajo*. Expliquez ensuite ce qu’ajouterait un verbe de jugement comme *triunfa* ou *fracasa*. Cette évaluation demanderait un indice dans l’extrait.
+> À la relance *¿Qué alcance tuvo su intervención en Córdoba?*, rappelez le soutien apporté à Por Andalucía, puis expliquez en quoi les paroles de Díaz ont aussi été lues à l’échelle nationale. La formulation *se mostró dispuesta a* permet d’exprimer une disponibilité à agir à la date de l’article.
 
 ### Q31
 
@@ -738,7 +740,7 @@ El ejemplo de la reforma laboral permite medir el efecto de ese encuadre. Una mi
 
 La novedad solo se entiende en relación con un marco anterior. En España, la ley de 2010 había establecido un sistema de plazos para la interrupción voluntaria del embarazo. En mayo de 2022 se discutía una reforma de ese marco. La fecha del 11 de mayo devuelve al título la temporalidad que la frase nominal ha dejado fuera.
 
-En el lenguaje periodístico, dar a una propuesta el nombre de la futura ley permite identificar enseguida el asunto en discusión. Esa economía tiene un coste. El lector puede tomar por definitivo algo que todavía depende de acuerdos y de un procedimiento parlamentario. Además, el reconocimiento de un derecho y las condiciones para ejercerlo plantean problemas distintos. **El adjetivo «nueva» concentra una expectativa de cambio y obliga a precisar qué se pretende modificar y qué decisiones quedan pendientes.**
+En el lenguaje periodístico, dar a una propuesta el nombre de la futura ley permite identificar enseguida el asunto en discusión. Esa economía tiene un coste. El lector puede tomar por definitivo algo que todavía depende de acuerdos y de un procedimiento parlamentario. El borrador que se discutía en ese momento mantenía el sistema de plazos y contemplaba que las jóvenes de 16 y 17 años pudieran interrumpir el embarazo sin permiso de sus padres. Ese ejemplo muestra que cambiar las condiciones para ejercer un derecho puede ser el núcleo de una reforma. **El adjetivo «nueva» concentra una expectativa de cambio y obliga a precisar qué se pretende modificar y qué decisiones quedan pendientes.**
 
 > [!PIEGE]
 > À la date indiquée, le débat espagnol porte sur une réforme. La mention *ley* dans un titre sans verbe ne date ni son adoption ni son entrée en vigueur. *El proyecto prevé que…* est une formulation à réserver aux dispositions effectivement lues.
@@ -757,9 +759,9 @@ En el lenguaje periodístico, dar a una propuesta el nombre de la futura ley per
 
 **Problématique** · ¿Por qué importa en el conflicto cubano que el público pueda seguir lo que ocurre en un juicio?
 
-El 11 de julio de 2021 hubo protestas en numerosas localidades de Cuba. La abreviatura «11-J» presupone que el lector reconoce ya una fecha convertida en acontecimiento. En mayo de 2022, el foco se desplaza a quienes afrontan un juicio y a lo que los demás pueden conocer de él.
+El 11 de julio de 2021 hubo protestas en numerosas localidades de Cuba. La abreviatura «11-J» presupone que el lector reconoce ya una fecha convertida en acontecimiento. El 30 de mayo de 2022 empezó el juicio de dos artistas del Movimiento San Isidro, Luis Manuel Otero Alcántara y Maykel Castillo Pérez. La presión sobre el proceso preocupaba ya a Amnistía Internacional, que había pedido acceso para observadores internacionales.
 
-La frase enfrenta dos maneras de designar a los protagonistas. «La revolución» atribuye una acción presente al nombre histórico con el que se identifica el poder cubano. Frente a esa abstracción, los «rostros emblemáticos» dan una fisonomía humana al movimiento de protesta. Entre unos y otros se levanta un «cerco». La imagen espacial acerca la censura de la información a la presión sobre las personas que podrían hacerla circular. **La noticia se juega también fuera de la sala, en la posibilidad de observar el proceso y contar lo sucedido.** Calificar esos obstáculos de represión es ya una toma de posición del titular.
+La frase enfrenta dos maneras de designar a los protagonistas. «La revolución» atribuye una acción presente al nombre histórico con el que se identifica el poder cubano. Frente a esa abstracción, los «rostros emblemáticos» dan una fisonomía humana al movimiento de protesta. Entre unos y otros se levanta un «cerco». La imagen espacial acerca la censura de la información a la presión sobre las personas que podrían hacerla circular. La prensa independiente denunció que sus periodistas se habían visto impedidos de cubrir el juicio. **La noticia se juega también fuera de la sala, en la posibilidad de observar el proceso y contar lo sucedido.** Calificar esos obstáculos de represión es ya una toma de posición del titular.
 
 > [!METHODE]
 > *En torno a* a un sens spatial et peut introduire un thème. Cherchez dans l’article les faits qui appuient l’image du siège, les personnes qui en témoignent et la réponse éventuelle des autorités. Gardez la date du procès distincte de celle des manifestations.
@@ -796,7 +798,7 @@ Un ejemplo chileno permite entender ese desplazamiento. Desde 2016, los sellos n
 *El País* · 22/06/2022 · «Un aula de Vallecas se rebela contra los libros de texto que silencian a las mujeres»
 
 > [!INDICATION]
-> Soulignez les deux sujets des verbes conjugués. Quels êtres humains se trouvent derrière les deux noms inanimés ?
+> Identifiez le sujet de *se rebela*, puis l’antécédent du relatif sujet de *silencian*. Quels êtres humains se trouvent derrière les noms en question ?
 
 > [!INDICATION]
 > Imaginez qu’un manuel comporte le nom d’une autrice mais aucun de ses textes. Que faudrait-il examiner pour apprécier sa place ?
@@ -805,12 +807,12 @@ Un ejemplo chileno permite entender ese desplazamiento. Desde 2016, los sellos n
 
 **Problématique** · ¿Cómo puede un aula discutir la autoridad de un libro de texto?
 
-El primer sujeto sorprende. «Un aula» se rebela. El espacio de la clase representa a las personas que lo ocupan y les da una voz colectiva. Vallecas, en Madrid, sitúa esa iniciativa en un lugar concreto. El segundo sujeto, «los libros de texto», también parece actuar por sí mismo. El verbo «silencian» lleva a preguntarse quién selecciona los nombres, los hechos y las obras que se enseñan.
+El primer sujeto sorprende. «Un aula» se rebela. El espacio de la clase representa a las personas que lo ocupan y les da una voz colectiva. Vallecas, en Madrid, sitúa esa iniciativa en un lugar concreto. En la relativa, «que» retoma a «los libros de texto» y les atribuye la acción de silenciar. El verbo «silencian» lleva a preguntarse quién selecciona los nombres, los hechos y las obras que se enseñan.
 
-La presencia de una mujer en el índice podría contar como una inclusión y, sin embargo, dejar intacta su ausencia en la explicación del tema. Pensemos en una escritora mencionada en un recuadro cuya obra jamás se lee en clase. Al discutir la selección, el alumnado aprende a leer el manual como resultado de decisiones. **La rebeldía consiste en ejercer sobre la propia herramienta de aprendizaje el juicio crítico que se aprende en la escuela.**
+La presencia de una mujer en el índice podría contar como una inclusión y, sin embargo, dejar intacta su ausencia en la explicación del tema. El artículo muestra cómo una clase de cuarto de ESO del instituto Tirso de Molina de Vallecas descubre que su manual omite a las escritoras conocidas como las Sinsombrero y escribe a las ministras de Educación e Igualdad. Al discutir la selección, el alumnado aprende a leer el manual como resultado de decisiones. **La rebeldía consiste en ejercer sobre la propia herramienta de aprendizaje el juicio crítico que se aprende en la escuela.**
 
 > [!METHODE]
-> Deux métonymies structurent la phrase. Reformulez *un aula* par *quienes estudian en esa clase*, puis *los libros* par *quienes elaboran los manuales*. Relevez ce que cette reformulation fait apparaître et ce qu’elle risque de simplifier, notamment le rôle du personnel enseignant.
+> Le titre combine la métonymie de la salle de classe et la personnification des manuels. Reformulez *un aula* par *quienes estudian en esa clase*, puis *los libros* par *quienes elaboran los manuales*. Relevez ce que cette reformulation fait apparaître et ce qu’elle risque de simplifier, notamment le rôle du personnel enseignant.
 
 ### Q35
 
@@ -851,31 +853,31 @@ El verbo «descubriera» distribuye los papeles. Colón realiza la acción y Am�
 
 La segunda parte del titular enuncia una decisión identificable. La televisión pública catalana reduce el contenido político en su programación. Podríamos comprobarlo comparando espacios y horas de emisión en dos temporadas. La primera parte plantea una dificultad distinta. «Agotados» está en plural y el nombre de la cadena, que rige «reduce», funciona en singular. Falta el grupo humano al que se atribuye el cansancio.
 
-El *procés*, el proceso soberanista catalán, ocupó durante años un espacio central en la actualidad. ¿Se habrían cansado los espectadores, los profesionales de la cadena o unos y otros? Los dos puntos nos llevan a leer esa fatiga como causa del cambio. **El titular enlaza un cambio que se puede medir en la parrilla con un estado de ánimo cuyo alcance habría que investigar.** Hasta una caída de audiencia admitiría más de una explicación.
+El *procés*, el proceso soberanista catalán, ocupó durante años un espacio central en la actualidad. El artículo relaciona el desgaste de la actualidad independentista con la pérdida de audiencia del programa *FAQ’s*. La nueva dirección anuncia la supresión del programa y un espacio de entretenimiento para el sábado. **El titular enlaza una decisión de programación con una interpretación del cansancio del público.** La caída de audiencia admite más de una explicación.
 
 > [!METHODE]
-> Le vocabulaire utile comprend *la parrilla* (la grille), *la audiencia* (le public ou l’audience mesurée) et *la cadena* (la chaîne). Un relevé d’horaires renseigne sur l’offre. Pour comprendre une motivation, il faudrait aussi des enquêtes, des témoignages ou une déclaration de la direction.
+> Le vocabulaire utile comprend *la parrilla* (la grille), *la audiencia* (le public ou l’audience mesurée) et *la cadena* (la chaîne). Identifiez le programme que la direction annonce supprimer. Distinguez la décision vérifiable, l’évolution d’audience rapportée et l’interprétation de cette évolution par le journaliste.
 
 ### Q37
 
 *El País* · 21/06/2022 · «Los errores se pagan»
 
 > [!INDICATION]
-> Donnez un sujet humain à *pagan*, puis imaginez qu’une autre personne ait commis l’erreur. La phrase d’origine le permet-elle ?
+> Transformez *los errores se pagan* en une phrase avec un sujet humain exprimé. Quel camp politique devient le payeur dans la chronique ?
 
 > [!INDICATION]
-> Observez le temps verbal. Qu’apporte le présent à une formule qui pourrait commenter un fait passé ?
+> Observez le temps verbal. Qu’apporte le présent à une formule que le chroniqueur applique aux élections andalouses du 19 juin ?
 
 #### Solution
 
 **Problématique** · ¿Quién acaba pagando cuando se afirma que «Los errores se pagan»?
 
-La frase suena a refrán. El presente convierte una consecuencia posible en regla general y la imagen del pago transforma el error en una deuda. Con muy pocas palabras, el titular hace que una pérdida parezca previsible, incluso merecida. Todavía desconocemos qué decisión se está juzgando y cuánto habría costado.
+La frase suena a refrán. El presente convierte una consecuencia posible en regla general y la imagen del pago transforma el error en una deuda. Con muy pocas palabras, el titular hace que una pérdida parezca previsible, incluso merecida. La columna de Enrique Gil Calvo aplica esa fórmula a las elecciones andaluzas del 19 de junio de 2022, en las que el PP de Juan Manuel Moreno obtuvo la mayoría absoluta.
 
-Se puede decir que alguien paga sus propios errores o que otros pagan por él. El «se» deja esa diferencia sin resolver. Pensemos en una mala decisión de gestión cuyas consecuencias recaen sobre los trabajadores. En ese caso, el tono de justicia de la fórmula daría paso a una denuncia de la desigualdad. **Todo el juicio depende de si coinciden quien decidió y quien soporta las consecuencias.** La fecha de publicación permite buscar un contexto, pero por sí sola no identifica al responsable ni el episodio.
+El «se» deja sin nombrar a quien paga. El columnista interpreta el resultado como un castigo electoral a la izquierda y como un revés para la estrategia del Gobierno de Pedro Sánchez, que, a su juicio, se apoyaba en movilizar el miedo a Vox. A la vez, el autor expresa su inquietud por la mayoría absoluta del PP y celebra lo que interpreta como una posible desradicalización del electorado. **El titular presenta como una regla general lo que la columna construye como una lectura política del resultado.**
 
 > [!PIEGE]
-> Dans la lecture passive de *se pagan*, *los errores* commande le pluriel. Comparez *el error se paga*. Ni le nom du payeur ni le domaine de l’erreur ne figurent dans la phrase. Une proximité de date avec un scrutin reste un indice insuffisant pour en faire un éditorial électoral.
+> Dans la lecture passive de *se pagan*, *los errores* commande le pluriel. Comparez *el error se paga*. Attribuez à Gil Calvo le diagnostic de vote-sanction. La majorité absolue du PP est un résultat électoral et le diagnostic est l’interprétation proposée dans la chronique.
 
 ### Q38
 
@@ -933,12 +935,12 @@ Cuando se publica el titular, el 23 de junio de 2022, Márquez acaba de ser eleg
 
 **Problématique** · ¿Qué lectura de las condenas propone el modo de nombrar a los condenados?
 
-La noticia distingue dos penas de prisión, una de cinco años y otra de nueve. El sujeto «La justicia de Cuba» presenta la decisión como un acto institucional. Para designar a los condenados, en cambio, el titular adopta una categoría política. Llamarlos «los dos principales opositores» les da una posición representativa dentro del Movimiento San Isidro.
+La noticia distingue dos penas de prisión. Un tribunal de La Habana condena al artista Luis Manuel Otero Alcántara a cinco años y al rapero Maykel Castillo a nueve. El sujeto «La justicia de Cuba» presenta la decisión como un acto institucional. Para designar a los condenados, en cambio, el titular adopta una categoría política. Llamarlos «los dos principales opositores» les da una posición representativa dentro del Movimiento San Isidro.
 
-El movimiento surgió en Cuba en defensa de la libertad de creación artística. En ese contexto se entiende que las trayectorias del artista Luis Manuel Otero Alcántara y del rapero Maykel Castillo, conocido como Maykel Osorbo, puedan leerse tanto en el campo cultural como en el político. **Al destacar la oposición, el titular invita a pensar en el efecto de las penas sobre quienes siguen expresándose en público.** Para analizar las razones invocadas por el tribunal haría falta conocer los cargos y la motivación de la sentencia.
+El movimiento surgió en Cuba en defensa de la libertad de creación artística. El artículo contrasta la versión de la Fiscalía con la de organizaciones y opositores que atribuyen las condenas al activismo de los dos artistas. La noticia enlaza los cargos de desórdenes públicos, atribuidos a ambos, con la discusión sobre cómo se juzgan distintas formas de protesta. **Al destacar la oposición, el titular invita a pensar en el efecto de las penas sobre quienes siguen expresándose en público.**
 
 > [!PIEGE]
-> Les deux durées concernent deux personnes. Le titre ne les nomme pas et ne distribue pas les peines. À l’oral, distinguez le repère de civilisation sur les artistes, la décision annoncée et le choix du mot *opositores*. Ne confondez pas non plus le mouvement et l’ensemble des manifestants du 11 juillet 2021.
+> Les deux durées concernent deux personnes. L’article permet d’attribuer chaque peine. À l’oral, distinguez la décision du tribunal, la version de la Fiscalía et l’interprétation des organisations qui dénoncent les condamnations. Ne confondez pas non plus le mouvement et l’ensemble des manifestants du 11 juillet 2021.
 
 ### Q41
 
@@ -966,21 +968,21 @@ Lo primero que leemos, sin embargo, es «Sobrevivir». Una ciudad donde se encue
 *El País* · 10/05/2022 · «América Latina está de vuelta»
 
 > [!INDICATION]
-> Formulez les trois questions que provoquerait l’annonce du retour d’une personne. Lesquelles restent sans réponse quand le sujet est une région ?
+> Qu’est-ce qui a pu disparaître puis revenir quand le sujet du titre est une région ? Rapprochez la formule de l’image du phare employée par Vergara.
 
 > [!INDICATION]
-> Comparez *volver a crecer* et *volver a ocupar un lugar central*. Quels indices faudrait-il pour choisir ?
+> Identifiez les deux livres rapprochés par Vergara. À quelle échelle chacun permet-il de relire l’actualité ou l’histoire des pays évoqués ?
 
 #### Solution
 
-**Problématique** · ¿De dónde había desaparecido América Latina para que se anuncie su vuelta?
+**Problématique** · ¿En qué sentido puede decirse que América Latina vuelve a contar como conjunto?
 
-La expresión «está de vuelta» nos coloca al final de una ausencia que el titular da por conocida. Aplicada a una región tan diversa, la fórmula dice mucho de la perspectiva del observador. Una población sigue viviendo, trabajando y votando aunque quienes la miran desde fuera hayan dejado de prestarle atención.
+La expresión «está de vuelta» presupone una ausencia. Alberto Vergara abre con la imagen de una región olvidada y amplía enseguida la perspectiva. Vista a lo largo de su historia, América Latina se asemeja a un faro cuya luz aparece y desaparece. Lo que gana o pierde fuerza en esos vaivenes es la idea de una región que puede pensarse en común.
 
-El regreso puede medirse de distintas maneras. Si se trata de protagonismo diplomático, habría que observar la capacidad de varios gobiernos para impulsar una negociación común. Si se trata de visibilidad en la prensa, habría que comparar la atención que recibe la región en distintos momentos. Una medida puede aumentar sin que lo haga la otra. **Antes de celebrar el retorno, importa saber en qué escenario vuelve a contar América Latina y para quién.** El singular regional deja en segundo plano posibles divergencias entre países.
+El autor examina dos señales de ese regreso: *Ñamérica*, de Martín Caparrós, y *Delirio americano*, de Carlos Granés. Uno recorre el continente mediante el reportaje y el otro relaciona la historia política con la creación artística. Los dos permiten leer las experiencias nacionales a escala regional. La pandemia, las migraciones y el cambio climático llevan esa misma pregunta fuera del ámbito cultural, porque sus efectos desbordan las fronteras estatales. **El regreso designa la renovada pertinencia de una mirada regional.**
 
 > [!METHODE]
-> *Estar de vuelta* décrit la situation de quelqu’un qui est revenu. *Volver a* suivi d’un infinitif marque la reprise d’une action. L’exercice consiste à proposer deux infinitifs, puis à repérer dans l’article l’indicateur et la période qui justifieraient celui que vous gardez.
+> *Estar de vuelta* décrit la situation de quelqu’un qui est revenu. *Volver a* suivi d’un infinitif marque la reprise d’une action. Reformulez le titre avec *volver a* et un infinitif. Appuyez votre choix sur un exemple culturel et sur un exemple qui traverse les frontières des États.
 
 ### Q43
 
@@ -998,10 +1000,10 @@ El regreso puede medirse de distintas maneras. Si se trata de protagonismo diplo
 
 En «Sojaguay» se oye todavía el final de Paraguay, mientras que la soja ocupa todo el comienzo del nombre. Es una manera muy económica de representar el avance de un cultivo sobre un territorio. Incluso quien carezca de cifras sobre la producción puede percibir el juicio que entraña reemplazar parte del nombre de un país por su principal cultivo de exportación.
 
-La segunda mitad del titular permite pasar de la planta al «agronegocio». Para que la soja llegue al mercado internacional hacen falta tierras, capital, vías de transporte y compradores. Un aumento de las exportaciones puede beneficiar a los dueños de grandes explotaciones y al mismo tiempo elevar el precio de la tierra para pequeños productores. **El juego verbal pregunta cuánto poder de ordenar el territorio adquiere una actividad cuando parece capaz de dar nombre al país entero.**
+La segunda mitad del titular permite pasar de la planta al «agronegocio». El artículo recuerda que una empresa había presentado el Cono Sur como una supuesta república de la soja. Recuperar esa imagen en clave crítica le permite contrastar la prosperidad prometida con la degradación del suelo y las consecuencias del avance de los cultivos intensivos para comunidades indígenas y campesinas. **El juego verbal pregunta cuánto poder de ordenar el territorio adquiere una actividad cuando parece capaz de dar nombre al país entero.**
 
 > [!METHODE]
-> Ici, l’amalgame de deux mots (*cruce de palabras*) condense une thèse. Dessinez ensuite la chaîne allant de la terre au port. Pour chaque maillon, demandez qui décide et qui bénéficie de la valeur créée. Il faudrait des données sur le foncier pour conclure à une évolution précise.
+> Ici, l’amalgame de deux mots (*cruce de palabras*) condense une thèse. Repérez d’où vient l’image de la république du soja. Comparez la visée de la publicité à celle du néologisme dans un article qui examine les effets du modèle de production sur la terre et les populations.
 
 ### Q44
 
@@ -1019,10 +1021,10 @@ La segunda mitad del titular permite pasar de la planta al «agronegocio». Para
 
 Se remienda una prenda a la que todavía se le reconoce un valor. La rotura exige trabajo y deja una señal incluso cuando la costura logra reunir los bordes. «Una Colombia rota» da por existente esa herida colectiva antes de que podamos preguntar por sus causas. El infinitivo «remendar» dirige la mirada hacia lo que queda por hacer.
 
-«A puntadas» introduce el tiempo lento del gesto repetido. Dos días después de la segunda vuelta presidencial del 19 de junio de 2022, la imagen ofrece una manera de pensar en la distancia entre ganar una elección y recomponer relaciones deterioradas por años de conflicto. Si hay personas cosiendo de verdad, interesa también quiénes son y qué memoria guarda la tela. **La fuerza de la imagen reside en que admite una unión en la que la cicatriz sigue siendo visible.**
+«A puntadas» introduce el tiempo lento del gesto repetido. El artículo presenta a Virgelina Chará, víctima de desplazamiento en el conflicto armado, y el trabajo de la Unión de Costureros. Allí se cosen telas que conservan testimonios y se organizan obras colectivas para llevar esa memoria al espacio público. El proyecto de cubrir el Palacio de Justicia de Bogotá con tejidos bordados muestra cómo una labor del taller puede convertirse en un reclamo público de verdad. **La fuerza de la imagen reside en que admite una unión en la que la cicatriz sigue siendo visible.**
 
 > [!PIEGE]
-> La date autorise une mise en contexte électorale. Elle ne dit ni à quelle fracture le titre renvoie précisément ni si l’article suit un atelier de couture. Pour vérifier la lecture littérale, cherchez les noms de matières, d’objets et de personnes associés au geste.
+> Suivez les deux emplois de la couture. Dans l’atelier, le tissu recueille les récits. Dans le projet d’installation au Palais de justice, il rend publique une demande de vérité liée au conflit armé.
 
 ### Q45
 
@@ -1040,7 +1042,7 @@ Se remienda una prenda a la que todavía se le reconoce un valor. La rotura exig
 
 El sujeto de la noticia es un tribunal de Madrid. Su decisión recae sobre unas medidas cautelares que impedían realizar exhumaciones en el Valle de los Caídos. Dos verbos producen el efecto de apertura. Primero hubo una medida que impedía actuar y ahora el tribunal la levanta. Lo que cambia de inmediato es la posibilidad de intervenir en el lugar.
 
-Para comprender la importancia de ese paso hay que recordar la doble condición del recinto, monumento de la dictadura franquista y lugar de enterramiento de miles de personas de ambos bandos de la Guerra Civil. Para una familia interesada en recuperar unos restos, el levantamiento de la suspensión puede abrir una etapa de localización e identificación. **El tiempo del procedimiento judicial y el tiempo de la respuesta que espera una familia se cruzan aquí sin llegar todavía a coincidir.**
+Para comprender la importancia de ese paso hay que recordar la doble condición del recinto, monumento de la dictadura franquista y lugar de enterramiento de miles de personas de ambos bandos de la Guerra Civil. El plan afecta a los restos reclamados por 104 familias. El levantamiento de la suspensión puede abrir una etapa de localización e identificación en las criptas. **El tiempo del procedimiento judicial y el tiempo de la respuesta que espera una familia se cruzan aquí sin llegar todavía a coincidir.**
 
 > [!PIEGE]
 > En contexte judiciaire, *levantar las medidas cautelares* signifie « lever les mesures conservatoires ». Testez la compréhension avec *ya se han exhumado los restos*. Cette phrase ajouterait une opération matérielle dont le titre n’annonce pas l’achèvement.
@@ -1061,12 +1063,12 @@ Para comprender la importancia de ese paso hay que recordar la doble condición 
 
 **Problématique** · ¿Cómo nos lleva una enumeración a preguntarnos por el reparto de la responsabilidad?
 
-«El tirano» contiene ya un juicio sobre el ejercicio del poder. «El funcionario» designa a una persona por el puesto que ocupa. La yuxtaposición inquieta porque acerca una figura de autoridad abusiva a otra que podría formar parte de la administración más corriente. ¿Qué decisiones personales caben en el cumplimiento de una función?
+«El tirano» contiene ya un juicio sobre el ejercicio del poder. «El funcionario» designa a una persona por el puesto que ocupa. Carlos Manuel Álvarez contrapone en su tribuna las figuras de Fidel Castro y Miguel Díaz-Canel para preguntarse dónde se ejerce el poder en Cuba. A su juicio, el paso del dirigente carismático a un gestor discreto deja ver el peso del aparato de Seguridad del Estado.
 
-La última expresión complica la serie. «El cuerpo» mantiene el singular de los otros dos grupos, pero «de lobos» introduce una pluralidad y hace oír una referencia animal. Si se entiende *cuerpo* como una colectividad organizada, la imagen de la manada sugiere la fuerza del grupo. Esa lectura requeriría saber a quién se aplica la expresión. **La enumeración invita a examinar el paso de una voluntad individual a una actuación colectiva.** Deja pendientes tanto la identidad de los personajes como la relación que guardan entre sí.
+La última expresión complica la serie. «El cuerpo» mantiene el singular de los otros dos grupos, pero «de lobos» introduce una pluralidad y hace oír una referencia animal. La metáfora sugiere el poder de unos policías que actúan en grupo y preservan su anonimato. La comparación con los vigilantes de la antigua Esparta presta a esa lectura un antecedente histórico. **La enumeración desplaza la atención de los gobernantes visibles al cuerpo que, según el autor, mantiene los mecanismos de control.**
 
 > [!METHODE]
-> Commencez par la syntaxe observable, *tres grupos nominales coordinados*. La valeur allégorique est une hypothèse. Il faut l’éprouver sur les emplois de *cuerpo* et *lobos* dans le passage avant d’identifier des acteurs ou de donner un pays.
+> Commencez par la syntaxe observable, *tres grupos nominales coordinados*. Identifiez ensuite la lecture de l’auteur sur la Sécurité d’État cubaine. Demandez-vous à quoi sert la citation littéraire lorsqu’il décrit un pouvoir qui cherche à rester anonyme.
 
 ### Q47
 
@@ -1168,12 +1170,12 @@ Las etiquetas citadas plantean otro problema. Un mismo alumno puede hablar catal
 
 **Problématique** · ¿Qué puede cambiar al llevar la cuestión de la impunidad franquista al Parlamento Europeo?
 
-El sujeto que «llegará» es una palabra abstracta, «la impunidad». Lo que puede desplazarse hasta una institución europea es una denuncia, una petición o un debate sobre esa impunidad. Al dar protagonismo al término, el titular de *Público* presenta la falta de respuesta ante los crímenes como un problema que sigue vivo décadas después del final de la dictadura.
+El sujeto que «llegará» es una palabra abstracta, «la impunidad». Lo que va a trasladar esa cuestión al Parlamento Europeo es una visita de asociaciones memorialistas. El artículo anuncia reuniones y una intervención ante la Comisión de Peticiones. Al dar protagonismo al término, el titular de *Público* presenta la falta de respuesta ante los crímenes como un problema que sigue vivo décadas después del final de la dictadura.
 
 El lector pasa de una noción abstracta, la impunidad, a la gravedad concreta de las torturas y los asesinatos denunciados. El cambio de escala ofrece a las víctimas y a sus familiares otro espacio de interlocución y puede aumentar la visibilidad de sus demandas. **El futuro «llegará» anuncia la entrada de una cuestión en la esfera política europea.** El resultado de esa intervención y las responsabilidades que pueda establecer una investigación judicial son asuntos abiertos.
 
 > [!PIEGE]
-> Le Parlement européen, la Cour européenne des droits de l’homme et les juridictions nationales ont des fonctions distinctes. Restez au degré d’information du titre, *la cuestión se planteará ante el Parlamento*. La procédure précise reste à identifier.
+> Le Parlement européen, la Cour européenne des droits de l’homme et les juridictions nationales ont des fonctions distinctes. Reliez le titre à la démarche des associations auprès de la commission des pétitions. Le futur annonce leur intervention et laisse son issue ouverte.
 
 ### Q52
 
@@ -1191,10 +1193,10 @@ El lector pasa de una noción abstracta, la impunidad, a la gravedad concreta de
 
 Los tres primeros términos son adjetivos. «Verde» evoca la relación con el medio ambiente, «feminista» remite a los debates sobre la igualdad y «social» abre la cuestión de la función de la escuela frente a las desigualdades. Su brevedad facilita el acuerdo sobre palabras cuyo contenido habría que concretar en el aula.
 
-Al final, «en catalán» rompe el paralelismo gramatical. La preposición introduce la lengua en la que se impartiría la enseñanza. Se puede enseñar en catalán una materia cuyo contenido apenas tenga relación con los tres objetivos anteriores. ¿Qué justifica, entonces, ponerlos en la misma serie? **La coordinación presenta la lengua de enseñanza como parte de una identidad escolar compartida con otras aspiraciones.** La lista podría ser una reivindicación o una manera de tomar distancia ante tantas etiquetas. El tono del artículo permitiría precisar su sentido.
+Al final, «en catalán» rompe el paralelismo gramatical. La preposición introduce la lengua en la que se impartiría la enseñanza. Se puede enseñar en catalán una materia cuyo contenido apenas tenga relación con los tres objetivos anteriores. ¿Qué justifica, entonces, ponerlos en la misma serie? **La coordinación presenta la lengua de enseñanza como parte de una identidad escolar compartida con otras aspiraciones.** Pablo Planas retoma esa fórmula al criticar la política lingüística que defiende el consejero de Educación, Josep Gonzàlez-Cambray. La enumeración le permite reservar para el final lo que su columna presenta como el asunto decisivo, el lugar del castellano en la enseñanza de Cataluña. El juicio sobre las intenciones del nacionalismo pertenece al articulista.
 
 > [!METHODE]
-> *Enseñar catalán* désigne l’enseignement d’une langue et *enseñar en catalán* son emploi comme langue d’enseignement, *lengua vehicular*. Pour discuter la série, proposez une pratique scolaire concrète qui rende observable l’un des trois qualificatifs. L’orientation du média ne remplace pas une marque textuelle d’ironie.
+> *Enseñar catalán* désigne l’enseignement d’une langue et *enseñar en catalán* son emploi comme langue d’enseignement, *lengua vehicular*. Identifiez qui reprend la formule et dans quel but. Rattachez la distance de l’auteur à son argumentation sur la place du castillan dans l’enseignement.
 
 ### Q53
 
@@ -1258,12 +1260,12 @@ Les huit références associent histoire, politique de l’eau, langue, environn
 
 **Problématique** · ¿Qué le ocurre a una fórmula de homenaje cuando se añade «y por el relato franquista»?
 
-En la España de la posguerra, la fórmula que evocaba a los caídos por Dios y por España ocupó lugares muy visibles, entre ellos fachadas de iglesias. El participio «caídos» ennoblecía la muerte e inscribía a determinados muertos en la comunidad de los vencedores. Los nombres que faltaban en ese espacio público también decían algo del orden político que se estaba construyendo.
+El artículo de Paco Cerdà presenta *Cruces de memoria y olvido*, el ensayo en el que Miguel Ángel del Arco Blanco estudia los monumentos franquistas a los caídos. En la posguerra, sus cruces y sus inscripciones dieron a la fórmula «por Dios y por España» un lugar visible en el espacio público. El participio «caídos» ennoblecía la muerte e inscribía a determinados muertos en la comunidad de los vencedores. Los nombres que faltaban en ese espacio público también decían algo del orden político que se estaba construyendo.
 
-El titular repite la preposición una tercera vez. Tras dos causas por las que supuestamente se había dado la vida, aparece «el relato franquista». Resulta extraño imaginar a alguien que muere voluntariamente por un relato posterior. De ahí que la preposición pueda adquirir un valor causal. Es por efecto de ese relato como ciertas muertes llegan a considerarse sacrificios ejemplares. **El añadido vuelve visible el trabajo político que convierte a los muertos en personajes de una historia oficial.** La fórmula se convierte en objeto de examen.
+El titular repite la preposición una tercera vez. Tras dos causas por las que supuestamente se había dado la vida, aparece «el relato franquista». Ese último «por» permite oír un efecto de la propaganda. Las cruces hicieron que ciertas muertes se recordaran como sacrificios ejemplares y sirvieron para sostener una versión oficial de la guerra. **El añadido vuelve visible el trabajo político que convierte a los muertos en personajes de una historia oficial.** La fórmula se convierte en objeto de examen.
 
 > [!METHODE]
-> L’effet de rupture naît de la répétition. Comparez *morir por una causa* et *ser presentado como héroe por un régimen*. Pour passer à l’histoire, interrogez l’auteur d’une éventuelle inscription, son emplacement et les critères de sélection des noms. La présence d’une formule commémorative renseigne sur ceux qui l’ont choisie.
+> L’effet de rupture naît de la répétition. Comparez *morir por una causa* et *ser presentado como héroe por un régimen*. Dans l’essai présenté par l’article, examinez le choix de la croix, son emplacement et les critères de sélection des noms. La présence d’une formule commémorative renseigne sur ceux qui l’ont choisie.
 
 ### Q56
 
@@ -1273,18 +1275,18 @@ El titular repite la preposición una tercera vez. Tras dos causas por las que s
 > Pourquoi trouve-t-on deux indications de distance ou de point de départ après un simple nom propre ?
 
 > [!INDICATION]
-> Quel document permettrait de mettre à l’épreuve une affirmation sur le régime de Franco ?
+> Quels témoignages le critique invoque-t-il pour expliquer la démarche de la série ? À quelle présentation du passé les oppose-t-il ?
 
 #### Solution
 
-**Problématique** · ¿Cómo podría demostrarse el rigor que el titular reivindica al abordar la figura de Franco?
+**Problématique** · ¿Cómo justifica el artículo el rigor que atribuye a una serie documental sobre Franco?
 
-La coma separa un nombre, «Franco», de dos indicaciones sobre la manera de estudiarlo. «Desde» presenta el rigor como punto de partida y «lejos de» traza una distancia respecto de la manipulación. Antes de formular una tesis sobre el dictador, el título pide al lector que confíe en un método. La afirmación de rigor crea así una obligación de prueba.
+La coma separa un nombre, «Franco», de dos indicaciones sobre la manera de estudiarlo. «Desde» presenta el rigor como punto de partida y «lejos de» traza una distancia respecto de la manipulación. El título pide al lector que confíe en un método. En su crítica televisiva, Jesús Ruiz Mantilla atribuye ese rigor a *La dura verdad sobre la dictadura de Franco*, una serie producida para la televisión pública alemana y difundida en Netflix.
 
-Supongamos que se quisiera establecer cómo funcionó la censura durante la dictadura. Una norma indicaría lo que las autoridades podían exigir. Un expediente mostraría cómo actuaron en un caso concreto. Comparar el manuscrito con la edición publicada permitiría medir las consecuencias de esa actuación y plantear otras causas posibles de los cambios. **El rigor se reconoce en la posibilidad de reconstruir el camino que lleva de documentos distintos a una conclusión que otros puedan contrastar.** El título enuncia esa exigencia y deja al texto la tarea de cumplirla.
+Ruiz Mantilla contrapone los testimonios de historiadores como Paul Preston y Ángel Viñas a la negación del golpe de Estado de julio de 1936 que cita al comienzo. Al poner frente a frente una afirmación comprobable y los intentos de desfigurarla, explica qué entiende por rigor. La serie también ayuda, a su juicio, a reconocer huellas de la dictadura en la sociedad democrática. **El elogio de una obra de divulgación se convierte así en una intervención en el debate sobre la memoria del franquismo.**
 
 > [!PIEGE]
-> Le titre ne nomme aucun historien, livre ou film. Dans le passage intégral, identifiez d’abord l’objet présenté. La critique externe examine l’origine et la date d’une source, la critique interne son vocabulaire, sa visée et ses silences.
+> Identifiez les différents niveaux de parole. Ruiz Mantilla évalue une série documentaire. Les historiens cités y apportent leurs connaissances et leurs travaux. Attribuez à chacun les jugements et les arguments qui lui reviennent.
 
 ### Q57
 
@@ -1294,7 +1296,7 @@ Supongamos que se quisiera establecer cómo funcionó la censura durante la dict
 > Quelles propriétés d’un réservoir sont transférées à la mer ? Qu’advient-il de la différence entre eau douce et eau salée ?
 
 > [!INDICATION]
-> Faites varier *se prepara para convertir*, *convierte* et *ha convertido*. À quelle étape le titre s’arrête-t-il ?
+> Faites varier *se prepara para convertir*, *convierte* et *ha convertido*. À quelle étape en est l’augmentation de capacité annoncée ?
 
 #### Solution
 
@@ -1302,10 +1304,10 @@ Supongamos que se quisiera establecer cómo funcionó la censura durante la dict
 
 Un embalse guarda agua en previsión de los momentos en que escasee. Aplicar la imagen al Mediterráneo resulta atractivo para Cataluña porque sugiere una reserva inmensa disponible incluso si llueve poco. El verbo «convertir» encierra, sin embargo, una dificultad física. El agua del mar contiene sal y su abundancia apenas dice nada de la cantidad de agua dulce que puede llegar a los hogares.
 
-La desalación permite comprender la metáfora. Entre el mar y el grifo intervienen instalaciones, suministro de energía, tratamiento de la salmuera y una red de distribución. La capacidad de producir y transportar agua en un plazo determinado importa tanto como el volumen de la reserva. **El problema de la disponibilidad se desplaza de la lluvia a la capacidad y al coste de las infraestructuras.** «Se prepara» deja claro que se habla de una transformación todavía en proyecto.
+El reportaje de Carlos Garfella parte de la desalinizadora de El Prat, que ya funcionaba al publicarse el artículo. El plan del Govern preveía duplicar la capacidad anual de desalación, de 80 a 160 hectómetros cúbicos. Entre el mar y el grifo intervienen instalaciones, suministro de energía, tratamiento de la salmuera y una red de distribución. **El «gran embalse» ofrece un complemento frente a la sequía cuya aportación depende de la capacidad y del coste de esas infraestructuras.** «Se prepara» remite a la ampliación prevista.
 
 > [!METHODE]
-> À la relance *¿Es inagotable ese embalse?*, distinguez le volume présent en mer et le débit d’eau douce disponible chaque jour. *Desalar* et *desalinizar* expriment l’élimination du sel. Le titre ne chiffre ni le débit ni le calendrier d’une usine particulière.
+> À la relance *¿Es inagotable ese embalse?*, distinguez le volume présent en mer et le débit d’eau douce disponible chaque jour. *Desalar* et *desalinizar* expriment l’élimination du sel. Distinguez la production déjà assurée par El Prat et la capacité annuelle totale annoncée par le Govern.
 
 ### Q58
 
@@ -1315,18 +1317,18 @@ La desalación permite comprender la metáfora. Entre el mar y el grifo intervie
 > Donnez deux traductions d’*una lengua* et deux emplois de *cortar*. Quelles associations font sens dans ce titre sans verbe conjugué ?
 
 > [!INDICATION]
-> Essayez de transformer le participe en verbe actif. Quels éléments faut-il alors ajouter pour former une phrase précise ?
+> Essayez de transformer le participe en verbe actif. Qui exerce la contrainte dans le récit sur Carthage et dans la tribune sur le Nicaragua ?
 
 #### Solution
 
 **Problématique** · ¿Cómo puede una expresión tan breve hacer sentir lo que significa perder la palabra?
 
-En «Lengua cortada» la primera palabra permite pasar del órgano que interviene en el habla al sistema que una comunidad comparte. El participio trae consigo la idea de un corte ya producido. Al leer las dos palabras juntas, la imagen corporal presta una intensidad dolorosa a la posibilidad de una interrupción del habla.
+En «Lengua cortada» la primera palabra permite pasar del órgano que interviene en el habla al sistema que una comunidad comparte. El participio trae consigo la idea de un corte ya producido. Sergio Ramírez parte de un relato sobre Hanón de Cartago, quien habría ordenado cortar la lengua a quienes hablaran entre sí. Los habitantes recurren a los gestos y el tirano trata de prohibir también esos recursos.
 
-Cortar a alguien mientras habla le quita el turno. Interrumpir la transmisión de una lengua entre generaciones compromete la posibilidad de hablarla en el futuro. Son dos escalas en las que se puede poner a prueba el título. La frase carece de artículo, de posesivo y de agente expreso. ¿De quién es esa lengua y quién o qué ha producido el corte? **La concisión hace perceptible una pérdida antes de que podamos atribuirle una causa.** Solo el contexto permitiría elegir entre una experiencia individual, un conflicto lingüístico u otra lectura.
+La columna traslada esa imagen al cierre de la Academia Nicaragüense de la Lengua y de otras asociaciones bajo el gobierno de Daniel Ortega. El título omite el agente del corte. El desarrollo permite identificarlo y entender el paso del castigo corporal en el relato antiguo a la supresión de instituciones en el presente. **La alusión a Cartago hace visible cómo la censura se extiende a las formas de expresión y de organización que escapan al poder.**
 
 > [!PIEGE]
-> Le participe *cortada* s’accorde avec *lengua*. Il peut évoquer un état résultant d’une action. Identifiez dans l’extrait le premier indice de référence concrète. Ni une langue particulière ni une mesure de censure ne sont nommées dans le titre.
+> Le participe *cortada* s’accorde avec *lengua*. Il peut évoquer un état résultant d’une action. Rattachez le sens littéral au châtiment évoqué dans le récit ancien et le sens figuré à la fermeture d’institutions sous Daniel Ortega.
 
 ### Q59
 
@@ -1344,12 +1346,12 @@ Cortar a alguien mientras habla le quita el turno. Interrumpir la transmisión d
 
 «El hambre fue hambruna» parece al principio una repetición. El segundo término convierte la experiencia de sentir hambre en un fenómeno colectivo grave y prolongado, cuya distribución en el tiempo y entre grupos sociales se puede estudiar. La segunda afirmación, «no hubo pertinaz sequía», ataca una explicación que desplazaba la atención hacia la naturaleza. El adjetivo «pertinaz» pertenece al vocabulario con que el régimen justificó la escasez.
 
-Para explicar la crisis alimentaria de la posguerra española habría que estudiar las políticas autárquicas, la intervención de los mercados, el racionamiento y el acceso desigual al mercado negro. Las series de lluvias permiten contrastar la explicación climática. Los precios, los salarios y la mortalidad ayudan a averiguar quiénes padecieron con mayor intensidad la escasez.
+La investigación de Miguel Ángel del Arco que presenta el artículo distingue la sequedad de la temporada agrícola de 1944-1945 de una crisis alimentaria mucho más prolongada. Cuestiona también el uso de los destrozos de la guerra y del aislamiento internacional como explicaciones suficientes. En su interpretación, la autarquía redujo la capacidad de producir y aprovisionar al país. Los precios, los salarios y la mortalidad ayudan a averiguar quiénes padecieron con mayor intensidad la escasez.
 
 El «cómo» que aparece tras los dos puntos da la manipulación por establecida y anuncia una explicación de sus mecanismos. **Discutir el nombre de la crisis permite preguntar por las decisiones que distribuyeron sus consecuencias y por el interés del régimen en atribuirlas al clima.**
 
 > [!METHODE]
-> Le nom *hambre* est féminin, comme le montre *mucha hambre*. Au singulier, l’article défini placé directement devant ce nom prend la forme *el* en raison du *a* tonique initial, même précédé d’un *h* muet. Pour l’analyse historique, distinguez les pluies d’une année, la durée de la crise et l’accès à la nourriture. Un épisode sec ne suffirait pas à expliquer l’ensemble de la famine.
+> Le nom *hambre* est féminin, comme le montre *mucha hambre*. Au singulier, l’article défini placé directement devant ce nom prend la forme *el* en raison du *a* tonique initial, même précédé d’un *h* muet. Pour l’analyse historique, distinguez les pluies d’une année, la durée de la crise et l’accès à la nourriture. L’étude présentée reconnaît une saison particulièrement sèche en 1944-1945 et examine le rôle de l’autarcie dans la durée de la crise.
 
 **Relance** · *¿Y si un año llovió poco?* — *Ese dato explicaría parte de una mala cosecha. Aún quedaría por explicar por qué unos grupos accedieron a los alimentos y otros pasaron hambre durante años.*
 
@@ -1361,18 +1363,18 @@ El «cómo» que aparece tras los dos puntos da la manipulación por establecida
 > Donnez deux sens de *estar en primera línea*. Imaginez la scène que chacun ferait apparaître.
 
 > [!INDICATION]
-> Faites varier une contrainte concrète, la distance à un point d’eau par exemple. Qui supporte la charge et qui décide de l’aménagement ?
+> Dans l’exemple des productrices de café jamaïcaines, repérez ce qui relève du climat et ce qui dépend de l’accès aux moyens de s’y adapter.
 
 #### Solution
 
 **Problématique** · ¿En qué sentidos pueden las mujeres rurales estar «en la primera línea» del cambio climático?
 
-La imagen sitúa a las mujeres donde primero se sienten los efectos de un problema y donde se organizan respuestas. Imaginemos una comunidad en la que haya que ir cada vez más lejos para recoger agua en época de sequía. La prolongación del trayecto puede restar tiempo al trabajo remunerado o al descanso de quien se encarga del suministro doméstico. Una alteración ambiental acaba teniendo efectos distintos según el reparto previo de las tareas.
+La imagen sitúa a las mujeres donde primero se sienten los efectos de un problema y donde se organizan respuestas. El artículo examina el caso de las productoras de café de las Montañas Azules de Jamaica. La exposición de sus cultivos a los cambios del clima se suma a desigualdades previas en el acceso al asesoramiento agrícola y a la formación. La misma alteración ambiental tiene efectos distintos según los recursos con que cuenta cada persona para adaptarse.
 
-Quien conoce los puntos de abastecimiento y sus variaciones estacionales también tiene algo que aportar a la gestión del agua. Poder intervenir en las decisiones depende, entre otras cosas, del acceso a la tierra y de la participación en las organizaciones locales. **Estar en primera línea puede dar un conocimiento indispensable sin garantizar que ese conocimiento se escuche.** La escala latinoamericana del titular invita a comparar situaciones rurales diversas.
+Quien conoce las parcelas y las necesidades del cultivo tiene algo que aportar a las decisiones de adaptación. Poder intervenir en ellas depende también del acceso a la tierra y de la capacidad de ocupar puestos de decisión en las organizaciones locales. **Estar en primera línea puede dar un conocimiento indispensable sin garantizar que ese conocimiento se escuche.** La escala latinoamericana del titular invita a comparar situaciones rurales diversas.
 
 > [!METHODE]
-> Pour passer du climat à une inégalité sociale, exposez une chaîne causale précise. *Si se aleja el punto de abastecimiento, aumenta el tiempo de desplazamiento de quien recoge el agua.* Il reste à établir par des observations locales qui accomplit la tâche et qui prend part aux décisions.
+> Pour passer du climat à une inégalité sociale, exposez une chaîne causale précise. Expliquez par exemple comment un accès inégal à la formation technique peut limiter les possibilités d’adaptation des caféicultrices.
 
 ### Q61
 
@@ -1388,12 +1390,12 @@ Quien conoce los puntos de abastecimiento y sus variaciones estacionales tambié
 
 **Problématique** · ¿Cómo puede la memoria de una mujer conservar una pluralidad de luchas?
 
-El nombre de Octorina Zamora abre el título de *Página/12*. La coma permite leer «memoria de rebeldías» como una segunda manera de nombrarla. Una persona puede ser objeto de recuerdo para otros y haber sido ella misma quien guardó y transmitió la experiencia de una comunidad. El título deja oír esas dos posibilidades.
+El nombre de Octorina Zamora abre el título de *Página/12*. La coma permite leer «memoria de rebeldías» como una segunda manera de nombrarla. Una persona puede ser objeto de recuerdo para otros y haber sido ella misma quien guardó y transmitió la experiencia de una comunidad. El homenaje de Claudia Korol reúne esas dos posibilidades. Recupera palabras de Zamora pronunciadas en un taller de educación popular y recoge el testimonio de su hija, que recuerda las luchas iniciadas por su madre.
 
 Zamora fue una referente wichí del norte argentino, vinculada a la defensa del territorio y de los derechos de las mujeres indígenas. A la luz de ese recorrido, el plural «rebeldías» merece atención. Defender la tierra y hacer oír la palabra de las mujeres son acciones que pueden encontrarse y que plantean, cada una, la pregunta de quién está autorizado a hablar por la comunidad. **El nombre propio da una cara a la memoria colectiva y el plural impide encerrar esa memoria en una biografía individual.**
 
 > [!METHODE]
-> En espagnol rioplatense, *una referente* désigne une personne reconnue dans un collectif. Distinguez *la memoria de Octorina* au sens du souvenir qu’on garde d’elle et *la memoria que Octorina transmitió*. Pour choisir l’accent dominant du portrait, cherchez qui prend la parole après le titre.
+> En espagnol rioplatense, *una referente* désigne une personne reconnue dans un collectif. Distinguez *la memoria de Octorina* au sens du souvenir qu’on garde d’elle et *la memoria que Octorina transmitió*. Repérez le passage de la parole de Zamora à celle de sa fille et de l’autrice. Chaque voix apporte un mode de transmission.
 
 ### Q62
 
@@ -1411,10 +1413,10 @@ Zamora fue una referente wichí del norte argentino, vinculada a la defensa del 
 
 Un filón es una veta de mineral que merece la pena explotar. Trasladar esa imagen al agua la presenta como una fuente de ganancias todavía por aprovechar. Lo nuevo, en principio, es la mirada que se dirige al recurso. Las últimas palabras del titular de *La Jornada* atribuyen a expertos financieros la valoración de su rentabilidad a largo plazo.
 
-Para entender qué se está valorando conviene separar el agua, las obras necesarias para distribuirla y el servicio que llega a los hogares. Un sistema de abastecimiento puede necesitar inversiones duraderas. Preguntar cómo se financian esas obras deja abierta otra cuestión, la de quién podrá pagar el servicio y quién garantizará su continuidad donde resulte más costoso prestarlo. **La metáfora del filón destaca el rendimiento esperado por unos actores y deja fuera de campo las condiciones de acceso de los demás.**
+En el diario mexicano, Clara Zepeda explica cómo el interés financiero pasa por fondos cotizados que reúnen acciones de empresas del sector del agua. Quien compra una participación en esos fondos puede obtener un beneficio si esta se revaloriza. La pregunta de quién podrá pagar el servicio y quién garantizará su continuidad donde resulte más costoso prestarlo sigue abierta. **La metáfora del filón destaca el rendimiento esperado por unos actores y deja fuera de campo las condiciones de acceso de los demás.**
 
 > [!PIEGE]
-> Dans la presse hispanophone, le groupe placé après les deux-points peut désigner la source d’une déclaration. Rétablissez *según expertos financieros* au début. Le titre seul ne précise ni le support de l’investissement ni le régime de propriété ou de distribution de l’eau.
+> Dans la presse hispanophone, le groupe placé après les deux-points peut désigner la source d’une déclaration. Rétablissez *según expertos financieros* au début. L’article permet de préciser ce que l’investisseur peut acquérir, des parts de fonds exposés à des entreprises du secteur. On peut alors examiner séparément la prévision de rendement et les conditions d’accès au service.
 
 **Relance** · *¿Qué pregunta añadiría a la de la rentabilidad?* — *Preguntaría qué hogares seguirían recibiendo agua si la distribución fuera más costosa en su zona. Así se distingue la continuidad del servicio del rendimiento de una inversión.*
 
@@ -1432,4 +1434,4 @@ Para entender qué se está valorando conviene separar el agua, las obras necesa
 
 **Pour l’entretien**, faites-vous opposer une autre lecture. À *¿Por qué no traducir simplemente «Tú me quieres» por «tu m’aimes»?*, on peut répondre *Esa lectura es posible durante un instante. Al llegar a «blanca», oímos también una condición que el interlocutor impone a la mujer.* La réponse reconnaît ce que l’autre lecture explique et désigne le mot qui oblige à aller plus loin.
 
-**Dernière vérification.** Pouvez-vous montrer à votre interlocuteur la phrase qui justifie chaque citation et préciser l’origine de chaque exemple ? Lorsque seul le titre est disponible, nommez l’indice qui départagerait les interprétations. Pour *Lengua cortada*, par exemple, une mention de transmission entre générations donnerait un poids particulier à la lecture collective.
+**Dernière vérification.** Pouvez-vous montrer à votre interlocuteur la phrase qui justifie chaque citation et préciser l’origine de chaque exemple ? Lorsque seul le titre est disponible, nommez l’indice qui départagerait les interprétations. Dans *Lengua cortada*, le récit sur Carthage et le passage à l’Académie nicaraguayenne permettent de justifier la lecture de la métaphore comme une critique de la censure.

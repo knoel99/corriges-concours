@@ -4,16 +4,16 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le sujet « Modélisations autour de la Formule 1 » demande de passer d’une description d’un circuit à trois résultats différents : son tracé, le temps minimal pour le parcourir et les statistiques que l’on peut tirer des courses effectivement disputées. Il comporte **29 questions en 3 heures**, calculatrice autorisée.
 
-| Partie | Questions | Travail principal |
-|---|---|---|
-| I — Circuit sur quadrillage | Q1 à Q7 | Suivre un état discret, reconnaître une trajectoire fermée sans croisement. |
-| II — Circuit avec arcs | Q8 à Q12 | Valider des données et passer de la géométrie locale d’un virage aux coordonnées écran. |
-| III — Parcours d’une voiture | Q13 à Q24 | Transformer des formules de cinématique en un algorithme tenant compte des contraintes futures. |
-| IV — Résultats | Q25 à Q29 | Lire les clés, joindre les tables, agréger à la bonne échelle. |
+- **I — Circuit sur quadrillage (Q1 à Q7).** Suivre un état discret et reconnaître une trajectoire fermée sans croisement.
+- **II — Circuit avec arcs (Q8 à Q12).** Valider des données et passer de la géométrie locale d’un virage aux coordonnées écran.
+- **III — Parcours d’une voiture (Q13 à Q24).** Transformer des formules de cinématique en un algorithme tenant compte des contraintes futures.
+- **IV — Résultats (Q25 à Q29).** Lire les clés, joindre les tables et agréger à la bonne échelle.
 
 **Organisation possible.** Consacrer 35 minutes à I, 30 à II, 75 à III, 30 à IV et garder 10 minutes pour relire. Les questions Q1 à Q3, Q7 à Q10, Q13 à Q16 et Q25 à Q27 abordent des techniques directement identifiables. Les difficultés se concentrent en Q6, Q12 et Q20 à Q22 : avant de coder, préciser ce que représentent les variables à l’entrée d’une itération. On peut utiliser une fonction antérieure selon sa spécification sans avoir réussi à l’écrire.
 
@@ -46,11 +46,7 @@ En particulier, la longueur d’un trajet fermé n’est pas nulle : c’est son
 
 #### Solution
 
-Les deux premiers `"A"` sont recopiés sans rotation. On lit ensuite :
-
-| Instruction lue | `"G"` | `"D"` | `"G"` | `"G"` | `"G"` |
-|---|---:|---:|---:|---:|---:|
-| `nbg` après lecture | 1 | 0 | 1 | 2 | 3 |
+Les deux premiers `"A"` sont recopiés sans rotation. Après chacune des instructions `"G"`, `"D"`, `"G"`, `"G"`, `"G"`, `nbg` prend successivement les valeurs 1, 0, 1, 2 et 3.
 
 Le compteur décrit la rotation **en attente** depuis la dernière avancée : on compte les rotations à gauche positivement et celles à droite négativement, modulo 4. Avant la première avancée, le décompte part du début de la liste. `nbg` n’est donc pas le cap absolu de la voiture.
 
@@ -62,14 +58,12 @@ Lors du dernier `"A"`, `res.extend(virages[3])` ajoute `"D"`, puis `res.append("
 
 #### Solution
 
-Pendant un bloc ne contenant que des rotations, le point du circuit ne change pas. Seule compte, pour l’avancée suivante, l’orientation obtenue à la fin du bloc. La fonction remplace chaque bloc par le représentant choisi dans `virages` :
+Pendant un bloc ne contenant que des rotations, le point du circuit ne change pas. Seule compte, pour l’avancée suivante, l’orientation obtenue à la fin du bloc. Les entrées de `virages` correspondent au nombre de quarts de tour à gauche modulo 4.
 
-| Rotation nette en quarts de tour à gauche, modulo 4 | Remplacement |
-|---:|---|
-| 0 | `[]` |
-| 1 | `["G"]` |
-| 2 | `["G", "G"]` |
-| 3 | `["D"]` |
+- Le reste 0 donne `[]` (pas de rotation).
+- Le reste 1 donne `["G"]`.
+- Le reste 2 donne `["G", "G"]`.
+- Le reste 3 donne `["D"]`.
 
 Chacun a la longueur minimale : un demi-tour nécessite deux quarts de tour tandis que trois quarts à gauche se font en un quart à droite. Pour le demi-tour, deux rotations à droite auraient la même longueur. Le dernier `extend`, après la boucle, traite le bloc terminal même s’il n’est suivi d’aucune avancée. **La fonction conserve le trajet orienté et le cap final, en supprimant les rotations inutiles.**
 
@@ -80,23 +74,41 @@ Chacun a la longueur minimale : un demi-tour nécessite deux quarts de tour tand
 > [!INDICATION]
 > Après application de la figure 2, inspecter les blocs de rotations qui ont encore besoin de deux instructions.
 
+> [!INDICATION]
+> Dans un circuit fermé, quelles rotations la voiture enchaîne-t-elle en repassant par la ligne de départ ?
+
 #### Solution
 
-Pour reconnaître un demi-tour géométrique, on examine la rotation nette de chaque bloc. Dans la liste minimale, chaque demi-tour est écrit avec deux `"G"` consécutifs. Comparer une case à la précédente à partir de l’indice 1 convient aussi pour les listes de longueur zéro ou un.
+Pour reconnaître un demi-tour géométrique, on examine la rotation nette de chaque bloc. Dans la liste minimale, un demi-tour à l’intérieur de la liste est écrit avec deux `"G"` consécutifs. Comparer une case à la précédente à partir de l’indice 1 convient aussi pour les listes de longueur zéro ou un.
+
+Dans un circuit fermé, le bloc final et le bloc initial se suivent d’un tour à l’autre. Une fois les demi-tours intérieurs écartés, il reste au plus un quart de tour à chaque bord. Leur somme fait un demi-tour s’ils sont tous deux à gauche ou tous deux à droite. On vérifie la fermeture à l’aide d’une fonction auxiliaire qui fait avancer d’un segment ou tourner d’un quart de tour.
 
 ```python
+PAS = ((1, 0), (0, 1), (-1, 0), (0, -1))
+
+def étape1(x, y, cap, e):
+    """État après e, en unités de segment et en quarts de tour depuis l'est."""
+    if e == "G":
+        return x, y, (cap + 1) % 4
+    if e == "D":
+        return x, y, (cap - 1) % 4
+    dx, dy = PAS[cap]
+    return x + dx, y + dy, cap
+
 def contient_demi_tour1(c):
     m = représentation_minimale(c)
-    return any(m[i - 1] == m[i] == "G" for i in range(1, len(m)))
+    for i in range(1, len(m)):
+        if m[i - 1] == m[i] == "G":
+            return True
+    if len(m) < 2 or m[0] == "A" or m[0] != m[-1]:
+        return False
+    x = y = cap = 0
+    for e in m:
+        x, y, cap = étape1(x, y, cap, e)
+    return (x, y, cap) == (0, 0, 0)
 ```
 
-La nuance porte sur les listes non minimales : trois `"G"` consécutifs contiennent littéralement une paire de `"G"`, mais leur effet global est un virage à droite. Si l’on cherche **une paire dans le texte de la liste** plutôt qu’un demi-tour du trajet réduit, le corps de la fonction devient :
-
-```python
-    return any(c[i - 1] == c[i] != "A" for i in range(1, len(c)))
-```
-
-Ici la liste est lue du début à la fin, comme en Q2. Pour étudier spécifiquement les rotations entre deux avancées de **tours successifs**, on peut décaler circulairement la liste de façon à commencer par un `"A"`, s’il y en a un, avant de réduire les blocs.
+Trois `"G"` consécutifs contiennent littéralement une paire de `"G"`, mais leur effet global est un virage à droite. Si l’on cherche une paire **dans les instructions écrites**, le test linéaire est `any(c[i - 1] == c[i] != "A" for i in range(1, len(c)))`.
 
 ### Q5
 > [!INDICATION]
@@ -106,20 +118,9 @@ Ici la liste est lue du début à la fin, comme en Q2. Pour étudier spécifique
 
 On fixe le départ en $(0,0)$, orienté vers l’axe horizontal positif. Une translation ou une rotation de tout le circuit ne changerait pas son caractère fermé. La longueur commune des segments peut être prise comme unité.
 
-On numérote les caps dans le sens trigonométrique : est, nord, ouest, sud. Cette numérotation permet de traiter les deux changements de cap par une opération modulo 4.
+Dans `étape1` (Q4), les caps sont numérotés dans le sens trigonométrique : est, nord, ouest, sud. Cette numérotation permet de traiter les deux changements de cap par une opération modulo 4.
 
 ```python
-PAS = ((1, 0), (0, 1), (-1, 0), (0, -1))
-
-def étape1(x, y, cap, e):
-    """Renvoie la position et le cap obtenus après une instruction."""
-    if e == "G":
-        return x, y, (cap + 1) % 4
-    if e == "D":
-        return x, y, (cap - 1) % 4
-    dx, dy = PAS[cap]
-    return x + dx, y + dy, cap
-
 def est_fermé1(c):
     x = y = cap = 0
     for e in c:
@@ -145,19 +146,25 @@ Une arête horizontale est située à une ordonnée entière ; une verticale, à
 
 Pour une marche fermée, écrivons les sommets successifs $P_0,P_1,\ldots,P_k$ avec $P_k=P_0$. On teste que les **départs** $P_0,\ldots,P_{k-1}$ sont distincts. Cela autorise le raccordement de deux segments consécutifs et le retour final. Cela exclut un carrefour visité deux fois. Reprendre une arête en la parcourant en sens inverse imposerait un sommet répété ou un aller-retour immédiat, ce dernier étant exclu par Q4.
 
+On trie la liste des départs par abscisse, puis par ordonnée. Les éventuelles occurrences d’un même sommet se retrouvent ainsi côte à côte.
+
 ```python
 def circuit_convenable1(c):
     if contient_demi_tour1(c):
         return False
-    départs = set()
+    départs = []
     x = y = cap = 0
     for e in c:
         if e == "A":
-            if (x, y) in départs:
-                return False
-            départs.add((x, y))
+            départs.append((x, y))
         x, y, cap = étape1(x, y, cap, e)
-    return (x, y, cap) == (0, 0, 0)
+    if (x, y, cap) != (0, 0, 0):
+        return False
+    départs.sort()
+    for i in range(1, len(départs)):
+        if départs[i - 1] == départs[i]:
+            return False
+    return True
 ```
 
 > [!METHODE]
@@ -268,12 +275,10 @@ Un contrôle de signe consiste à prendre $t=90$ degrés : le vecteur orienté v
 
 #### Solution
 
-| Paramètre | Nature et signification |
-|---|---|
-| `pos` | Vecteur NumPy de taille 2 : position de la voiture au début de l’arc dans le repère fixe. |
-| `dir` | Angle du cap initial, en degrés, compté depuis l’axe des abscisses dans le sens trigonométrique. |
-| `r` | Rayon positif, nombre exprimé dans l’unité des coordonnées : en pixels si `pos` est en pixels. |
-| `alpha` | Angle entier du virage, en degrés. Son signe indique le côté du virage. |
+- `pos` est le vecteur NumPy de taille 2 qui donne la position de la voiture au début de l’arc dans le repère fixe.
+- `dir` est l’angle entier du cap initial, en degrés, mesuré depuis l’axe des abscisses dans le sens trigonométrique.
+- `r` est le rayon, un réel strictement positif exprimé dans la même unité que les coordonnées de `pos`.
+- `alpha` est l’angle entier du virage, en degrés. Son signe indique le côté du virage.
 
 Dans le repère local où la voiture va vers la droite, les deux positions possibles du centre sont les suivantes :
 
@@ -308,6 +313,8 @@ $$P'-C=R(\alpha)(P-C).$$
 
 La tangente a tourné du même angle que le rayon. Il faut donc actualiser **à la fois la position et le cap**.
 
+L’arrondi du point de départ déplace légèrement l’arc dessiné. On translate son centre du même vecteur pour conserver le rayon et la direction. L’arrivée de l’arc dessiné subit alors la même translation. Son pixel peut différer du pixel de l’arrivée géométrique d’au plus une unité par axe. Dans ce cas, on relie ces deux pixels pour raccorder le tracé à la primitive suivante.
+
 ```python
 def pixel(p):
     """Convertit un point géométrique en indices du pixel le plus proche."""
@@ -326,8 +333,14 @@ def dessine_circuit3(s, c, échelle):
             r, alpha = e
             if alpha != 0:
                 centre = cc(pos, cap, échelle * r, alpha)
-                arc(s, pixel(pos), centre, alpha)
-                pos = centre + matrot(alpha) @ (pos - centre)
+                fin = centre + matrot(alpha) @ (pos - centre)
+                début = pixel(pos)
+                décalage = début - pos
+                arc(s, début, centre + décalage, alpha)
+                fin_arc, arrivée = pixel(fin + décalage), pixel(fin)
+                if tuple(fin_arc) != tuple(arrivée):
+                    ligne(s, fin_arc, arrivée)
+                pos = fin
                 cap = (cap + alpha) % 360
 ```
 
@@ -425,13 +438,11 @@ Ce seuil n’est pas la distance minimale pour passer directement de $v_1$ à $v
 
 #### Solution
 
-Les trois phases du profil optimal sont :
+Le profil optimal comporte trois phases.
 
-| Phase | Distance | Durée |
-|---|---|---|
-| Accélération maximale | $(V^2-v_1^2)/(2a)$ | $(V-v_1)/a$ |
-| Parcours à vitesse maximale | $d-d_{\min}$ | $(d-d_{\min})/V$ |
-| Freinage maximal | $(V^2-v_2^2)/(2b)$ | $(V-v_2)/b$ |
+- L’accélération maximale couvre $(V^2-v_1^2)/(2a)$ en $(V-v_1)/a$ secondes.
+- Le palier à vitesse maximale couvre $d-d_{\min}$ en $(d-d_{\min})/V$ secondes.
+- Le freinage maximal couvre $(V^2-v_2^2)/(2b)$ en $(V-v_2)/b$ secondes.
 
 Accélérer moins fort ou freiner plus tôt remplacerait une partie du parcours rapide par un parcours à plus petite vitesse. La somme des durées donne
 
@@ -469,7 +480,7 @@ Notons $B_i$ la borne à l’entrée de l’élément d’indice $i$. Pour $m$ �
 - **Droite de longueur $d$.** Si la vitesse d’entrée excède $B_{i+1}$, il faut pouvoir la ramener à cette valeur en au plus $d$ mètres. À la limite de freinage, le carré de la vitesse peut diminuer de $2bd$. D’où $B_i=\min(V,\sqrt{B_{i+1}^2+2bd})$.
 - **Virage de rayon $r$.** La vitesse est constante. Elle doit satisfaire à la fois la recommandation du rayon et la contrainte de sortie : $B_i=\min(v_r(r),B_{i+1})$, où $v_r$ est la fonction `vr`.
 
-Ces bornes sont maximales : sur la droite on dispose du freinage indiqué, et dans le virage il suffit de garder la vitesse. On écrit directement à l’indice `i` pour restituer le résultat **dans l’ordre du parcours**.
+Ces bornes sont maximales lorsque le parcours est réalisable. Sur une droite, la distance suffit pour respecter la borne suivante si un freinage est nécessaire. Sur un arc de longueur positive, une vitesse constante strictement positive est nécessaire pour passer en temps fini. Si sa borne vaut zéro, Q22 signale l’impossibilité. On écrit directement à l’indice `i` pour restituer le résultat **dans l’ordre du parcours**.
 
 ```python
 def vitesses_entrée_max(c, vf):
@@ -499,7 +510,7 @@ def vitesses_entrée_max(c, vf):
 
 On écrête la borne demandée au plafond physique : $L=\min(v_2,V)$.
 
-**1. Peut-on respecter la borne ?** Si la voiture entre à plus de $\sqrt{L^2+2bd}$, même un freinage maximal sur toute la distance ne suffit pas. C’est le cas d’exception. Dans le cas contraire, une sortie sous la borne est possible.
+**1. Peut-on respecter la borne ?** Une borne négative est impossible à respecter. Pour $L\ge 0$, si la voiture entre à plus de $\sqrt{L^2+2bd}$, même un freinage maximal sur toute la distance ne suffit pas. À l’égalité, le freinage occupe toute la droite.
 
 **2. À quelle vitesse sortir ?** On ne peut pas dépasser $L$, ni ce que permet une accélération maximale depuis l’entrée. La plus grande vitesse de sortie réalisable vaut donc
 
@@ -511,17 +522,26 @@ $$v(x)\le\min\!\left(V,\sqrt{v_1^2+2ax},\sqrt{w^2+2b(d-x)}\right).$$
 
 Le profil accélération–palier éventuel–freinage atteint cette enveloppe. Abaisser $w$ ne peut la relever nulle part : cela ne pourrait donc pas faire gagner du temps.
 
-**3. Combien de temps dure le parcours ?** `vmax_droite(d, v1, w)` fournit le pic pour des extrémités désormais compatibles. Le seuil calculé en Q17, avec $w$ en sortie, détermine s’il faut ajouter un temps à vitesse constante. L’écriture `max(0.0, d - seuil)` rassemble les cas Q18 et Q19.
+**3. Combien de temps dure le parcours ?** Si la vitesse de sortie sans freinage respecte la borne, on accélère au maximum jusqu’à la sortie ou jusqu’au plafond $V$. Il peut alors rester un palier à $V$. On calcule directement ce profil et le cas limite du freinage sur toute la droite, ce qui évite de soumettre des vitesses limites arrondies à `vmax_droite`. Sinon, `vmax_droite(d, v1, w)` fournit le pic pour des extrémités compatibles, puis le seuil de Q17 indique s’il faut ajouter un palier.
 
 ```python
 def temps_droite(d, v1, v2):
     limite = min(v2, VMAX)
-    if v1 > math.sqrt(limite**2 - 2 * FMAX * d):
+    if limite < 0:
+        raise ValueError("borne de sortie négative")
+    entrée_max = math.sqrt(limite**2 - 2 * FMAX * d)
+    if v1 > entrée_max:
         raise ValueError("freinage insuffisant")
-    sortie = min(limite, math.sqrt(v1**2 + 2 * AMAX * d))
+    if v1 == entrée_max:
+        return (limite - v1) / FMAX, limite
+    sortie_libre = min(VMAX, math.sqrt(v1**2 + 2 * AMAX * d))
+    distance_acc = (VMAX**2 - v1**2) / (2 * AMAX)
+    if sortie_libre <= limite:
+        temps = (sortie_libre - v1) / AMAX + max(0.0, d - distance_acc) / VMAX
+        return temps, sortie_libre
+    sortie = limite
     pic = vmax_droite(d, v1, sortie)
-    seuil = ((VMAX**2 - v1**2) / (2 * AMAX)
-             + (sortie**2 - VMAX**2) / (2 * FMAX))
+    seuil = distance_acc + (sortie**2 - VMAX**2) / (2 * FMAX)
     temps = ((pic - v1) / AMAX + (sortie - pic) / FMAX
              + max(0.0, d - seuil) / VMAX)
     return temps, sortie

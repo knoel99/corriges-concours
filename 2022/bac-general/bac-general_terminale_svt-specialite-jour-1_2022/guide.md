@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30, sans calculatrice ni dictionnaire. Choisissez l’une des deux
@@ -59,7 +61,12 @@ antagonistes. Le même étirement entraîne donc des effets différents sur les 
 selon les synapses par lesquelles il agit.
 
 Les **potentiels postsynaptiques** sont des variations locales du potentiel de membrane
-provoquées par les synapses. Une synapse excitatrice dépolarise la membrane du motoneurone
+provoquées par les synapses. À chaque synapse, l’arrivée de potentiels d’action dans la
+terminaison du neurone présynaptique déclenche la libération d’un neurotransmetteur.
+Sa concentration dans la fente synaptique influe sur le nombre de récepteurs activés
+sur le motoneurone et donc sur l’amplitude du potentiel postsynaptique.
+
+Une synapse excitatrice dépolarise la membrane du motoneurone
 et rapproche son potentiel du seuil. Une synapse inhibitrice rend l’émission de potentiels
 d’action moins probable, par exemple en hyperpolarisant la membrane. Le motoneurone intègre
 l’ensemble de ces effets.
@@ -97,7 +104,11 @@ est suffisamment rapprochée, une nouvelle libération de calcium intervient alo
 concentration due à la précédente décroît encore. La fibre est réactivée avant la fin du
 relâchement et la tension obtenue dépasse celle d’une secousse isolée. Quand les messages
 sont suffisamment rapprochés, les secousses se confondent en une contraction soutenue,
-appelée tétanos physiologique. **La fréquence des potentiels d’action issue de l’intégration
+appelée tétanos physiologique.
+
+Si on laisse la fibre soulever une même charge, le maintien d’une concentration élevée
+en calcium prolonge le glissement des filaments. La fibre peut alors se raccourcir davantage
+qu’après une stimulation isolée. **La fréquence des potentiels d’action issue de l’intégration
 nerveuse règle ainsi l’intensité de contraction d’une même fibre musculaire.**
 
 > [!METHODE]
@@ -281,7 +292,7 @@ descendance.
 > [!PIEGE]
 > Attribuez les mesures à leur espèce et à leur variable. Les écarts de température
 > sont mesurés pour *P. solimoesense*. L’odeur et les visites sont documentées pour
-> *P. adamantum*. Sur les appâts, c’est le nombre d’approches qui est compté.
+> *P. adamantum*. Dans le document 4a, on compte les insectes qui s’approchent de chaque appât.
 
 ## Bilan
 
@@ -294,5 +305,6 @@ baisse du CO₂ sur le bilan radiatif.
 Dans l’exercice 2, rattachez chaque donnée au raisonnement. Le profil d’expression
 situe l’activité du gène UCP, le graphique compare les températures, les appâts
 éprouvent l’attraction olfactive et les photographies situent le transport de pollen
-dans le cycle de maturation. Révisez le parcours du grain de pollen du stigmate à
-l’ovule pour relier précisément la pollinisation à la fécondation.
+dans le cycle de maturation. Pour relier la pollinisation à la fécondation, décrivez
+la germination du grain de pollen sur le stigmate, puis le trajet des gamètes mâles
+dans le tube pollinique jusqu’à l’ovule.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 4 heures, comporte 34 questions. La partie I contrôle les dérivées d’une fonction à partir de sa dérivée d’ordre $K$ et de ses valeurs en $K$ points. La partie II en déduit un théorème de dérivation des séries de fonctions. La partie III établit la convergence presque sûre d’une série de Rademacher à coefficients de carrés sommables. La partie IV combine ces résultats pour dériver des séries aléatoires de fonctions.
@@ -120,7 +122,7 @@ $$\boxed{F_0^{(k)}=F_k\qquad(1\le k\le K)}.$$
 
 Posons $r_n(t)=(-1)^n2^{-nt^2}$ et
 $$u_n(x)=\int_1^x(x-t)r_n(t)\,\mathrm dt.$$
-Alors $u_n(1)=0$ et $u_n'(x)=\int_1^x r_n(t)\,\mathrm dt$, donc $u_n''=r_n$. La fonction
+On a $u_n(1)=0$. En écrivant $u_n(x)=x\int_1^x r_n(t)\,\mathrm dt-\int_1^x t r_n(t)\,\mathrm dt$, le théorème fondamental de l’analyse donne $u_n'(x)=\int_1^x r_n(t)\,\mathrm dt$, puis $u_n''=r_n$. La fonction
 $$\boxed{f_n(x)=u_n(x)-(x-1)u_n(2)}$$
 est de classe $\mathcal C^2$ sur $]0,+\infty[$, de dérivée seconde $r_n$, et s’annule en $1$ et en $2$. Deux solutions diffèrent d’une fonction affine nulle en ces deux points, donc sont égales.
 
@@ -263,13 +265,15 @@ $$\sum_{n=0}^N X_n P_n=\sum_{\ell=1}^K c_{\ell,N}L_\ell.$$
 Posons $H=\sum_{\ell=1}^K c_\ell L_\ell$. À tout ordre $0\le k\le K$,
 $$\left\|\sum_{n=0}^N X_nP_n^{(k)}-H^{(k)}\right\|_\infty
 \le\sum_{\ell=1}^K |c_{\ell,N}-c_\ell|\,\|L_\ell^{(k)}\|_\infty.$$
-Cette somme finie tend vers $0$. Sur l’intersection de $E$ avec l’événement de Q32, on additionne les conclusions pour $P_n$ et $R_n$. On obtient **la convergence uniforme de toutes les séries jusqu’à l’ordre $K$, une somme de classe $\mathcal C^K$ et, presque sûrement,**
+Cette somme finie tend vers $0$. L’intersection de $E$ avec l’événement de Q32 est de probabilité $1$. Sur cette intersection, on additionne les conclusions pour $P_n$ et $R_n$. On obtient **la convergence uniforme de toutes les séries jusqu’à l’ordre $K$** et, à l’ordre $0$, **une somme de classe $\mathcal C^K$** dont les dérivées vérifient
 $$\boxed{\left(\sum_{n\ge0}X_nf_n\right)^{(k)}=\sum_{n\ge0}X_nf_n^{(k)}\qquad(0\le k\le K)}.$$
 
 ### Q34
 #### Solution
 
-Prenons $\boxed{K=2}$. Pour $n\ge1$, on a $f_n(x)=h(x/n)$ avec $h(t)=\ln(1+\sin t)$, de classe $\mathcal C^2$ sur $[0,1]$. Comme $h''(t)=-1/(1+\sin t)$,
+Prenons $\boxed{K=2}$. La fonction $h(t)=\ln(1+\sin t)$ est de classe $\mathcal C^2$ sur $[0,1]$. Pour $n\ge1$, on a $f_n(x)=h(x/n)$.
+
+En dérivant $h'(t)=\cos t/(1+\sin t)$, on obtient $h''(t)=-1/(1+\sin t)$. La règle de dérivation en chaîne donne $f_n''(x)=n^{-2}h''(x/n)$, d’où
 $$\|f_n''\|_\infty\le n^{-2}.$$
 Ainsi (H1) est satisfaite. De plus, pour $0\le x\le1$,
 $$0\le f_n(x)\le\sin(x/n)\le 1/n.$$

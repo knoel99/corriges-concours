@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et vaut 100 points. Une calculatrice avec mode examen actif ou une calculatrice sans mémoire de type collège est autorisée. Le symbole F désigne le franc CFP. Les annexes 1 et 2, pages 7 et 8, sont à compléter et à joindre à la copie.
@@ -81,7 +83,7 @@ $$f(3)=5$$
 
 #### Solution
 
-Les points $G$, $B$, $K$ sont alignés, ainsi que $G$, $M$, $H$. Les droites $(BM)$ et $(KH)$ sont parallèles. D’après le théorème de Thalès,
+Les points $G, B, K$ sont alignés, ainsi que $G, M, H$. Les droites $(BM)$ et $(KH)$ sont parallèles. D’après le théorème de Thalès,
 
 $$\frac{GB}{GK}=\frac{GM}{GH}$$
 
@@ -122,7 +124,9 @@ $$\boxed{\mathcal A_1=4\,800\,\mathrm{m}^2}$$
 
 #### Solution
 
-Les segments $[FD]$ et $[DC]$ portent le même codage, donc leurs longueurs sont égales. Comme $FD$ est le côté opposé à $AB$ dans le rectangle, **$DC=60\,\mathrm m$**. Dans ce même rectangle, $BD=AF$, donc $BD=80\,\mathrm m$.
+Les segments $[FD]$ et $[DC]$ portent le même codage, donc leurs longueurs sont égales. Comme $FD$ est le côté opposé à $AB$ dans le rectangle, **$DC=60\,\mathrm m$**.
+
+Dans ce même rectangle, $BD=AF$, donc $BD=80\,\mathrm m$.
 
 Les côtés $[BD]$ et $[DC]$ sont perpendiculaires. On peut prendre $DC$ pour base et $BD$ pour hauteur.
 
@@ -142,7 +146,7 @@ $$\boxed{\mathcal A_2=2\,400\,\mathrm{m}^2}$$
 
 #### Solution
 
-Le point $B$ est au même niveau que $A$ et les points $B$, $D$, $E$ sont alignés dans cet ordre. La cote verticale indique donc $BE=150\,\mathrm m$. Comme $BD=80\,\mathrm m$, il reste
+Le point $B$ est au même niveau que $A$ et les points $B, D, E$ sont alignés dans cet ordre. La cote verticale indique donc $BE=150\,\mathrm m$. Comme $BD=80\,\mathrm m$, il reste
 
 $$DE=BE-BD$$
 
@@ -150,7 +154,7 @@ $$DE=(150-80)\,\mathrm m$$
 
 $$\boxed{DE=70\,\mathrm m}$$
 
-Dans le triangle $FDE$ rectangle en $D$, la hauteur correspondant à la base $FD$ est $DE$. La base mesure 60 m, comme le côté opposé $AB$ du rectangle.
+Le triangle $FDE$ est rectangle en $D$. La hauteur correspondant à la base $FD$ est $DE$. La base mesure 60 m, comme le côté opposé $AB$ du rectangle.
 
 $$\mathcal A_3=\frac{FD\times DE}{2}$$
 
@@ -513,7 +517,9 @@ répéter 3 fois
     avancer de 60 pas
 ~~~
 
-Chaque passage dans la boucle trace un carré de 60 pas de côté. Le lutin retrouve son point de départ après avoir tracé le carré, puis avance de 60 pas vers la droite, stylo relevé. Le carré suivant démarre ainsi au bord du précédent. Le déplacement après le troisième carré ne laisse aucune trace, puisque le stylo est relevé.
+L’annexe ne détaille pas le bloc « Tracer carré ». On suppose que le lutin part vers la droite et qu’à chaque appel, le bloc abaisse le stylo puis répète quatre fois « avancer de 60 pas » et « tourner de 90° », comme dans le programme 1.
+
+Après les quatre quarts de tour, le lutin retrouve son point de départ et son orientation initiale. Il avance alors de 60 pas vers la droite, stylo relevé. Le carré suivant démarre ainsi au bord du précédent. Le déplacement après le troisième carré ne laisse aucune trace, puisque le stylo est relevé.
 
 ## Bilan
 

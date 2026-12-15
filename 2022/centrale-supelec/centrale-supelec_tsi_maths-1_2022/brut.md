@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures, calculatrice autorisée. Ses 41 questions étudient l’exponentielle sous quatre aspects : caractérisation de l’exponentielle réelle et application aux probabilités ; géométrie d’une courbe paramétrée complexe ; calcul de deux exponentielles matricielles par les séries ; résolution d’un système différentiel par diagonalisation.
@@ -45,9 +47,11 @@ pour tous réels $s,t$.
 ### Q6
 #### Solution
 
-Le choix $s=0$ donne $f'(t)=f'(0)f(t)$. En posant $a=f'(0)$, on obtient
+Le choix $s=0$ donne $f'(t)=f'(0)f(t)$. En posant $a=f'(0)$, on reconnaît l’équation différentielle linéaire homogène du premier ordre $y'=ay$, à coefficient constant.
+
+Ses solutions sont de la forme $t\mapsto ke^{at}$ avec $k\in\mathbb R$. On retrouve cette forme par le calcul
 $$\frac{\mathrm d}{\mathrm dt}\big(e^{-at}f(t)\big)=e^{-at}\big(f'(t)-af(t)\big)=0.$$
-La fonction dérivée ici est donc constante sur $\mathbb R$. Il existe ainsi $k\in\mathbb R$ tel que
+La fonction $t\mapsto e^{-at}f(t)$ est donc constante sur $\mathbb R$. Il existe ainsi $k\in\mathbb R$ tel que
 $$\boxed{f(t)=ke^{f'(0)t}}$$
 
 ### Q7
@@ -86,7 +90,9 @@ Posons $u=\alpha\theta>0$. Comme $e^{-u}<1$, le numérateur de $p$ est positif. 
 ### Q12
 #### Solution
 
-Sachant que $N_\theta=s$, on compte, parmi $s$ patients, les présences au-delà de $\theta$, indépendantes et de même probabilité $p$ dans le modèle. La loi conditionnelle est binomiale de paramètres $s,p$. Avec $q=1-p$,
+Comme $\theta>0$, l’événement $N_\theta=s$ est de probabilité strictement positive. On interprète les hypothèses du modèle à effectif fixé. Conditionnellement à $N_\theta=s$, les $s$ indicatrices de présence au-delà de $\theta$ sont indépendantes et suivent chacune la loi de Bernoulli de paramètre $p$.
+
+Leur somme suit donc la loi binomiale de paramètres $s,p$. Avec $q=1-p$,
 $$\mathbb P(R_\theta=k\mid N_\theta=s)=
 \begin{cases}
 \displaystyle\binom{s}{k}p^kq^{s-k},&0\le k\le s,\\
@@ -128,11 +134,12 @@ $$\boxed{\mathbb E(R_\theta)=\frac{1-e^{-\alpha\theta}}{\alpha}}$$
 ### Q16
 #### Solution
 
-Les deux termes de $3z(t)=2e^{it}+e^{-2it}$ sont $2\pi$-périodiques. Remplacer $t$ par $-t$ les conjugue et leurs coefficients sont réels. Ainsi
+La formule d’addition de l’exponentielle complexe et l’identité $e^{2ik\pi}=1$ pour $k\in\mathbb Z$ donnent
 $$\begin{aligned}
-z(t+2\pi)&=z(t),\\
-z(-t)&=\overline{z(t)}.
+z(t+2\pi)&=\tfrac13\big(2e^{it}e^{2i\pi}+e^{-2it}e^{-4i\pi}\big)\\
+&=z(t).
 \end{aligned}$$
+Remplacer $t$ par $-t$ conjugue les deux exponentielles et leurs coefficients sont réels. Ainsi $z(-t)=\overline{z(t)}$.
 
 ### Q17
 #### Solution
@@ -178,10 +185,11 @@ y'(t)&=\tfrac43\sin(3t/2)\sin(t/2).
 \end{aligned}$$
 Sur l’intérieur de l’intervalle, $x'<0$ et $y'>0$ ; les deux dérivées s’annulent aux extrémités.
 
-| $t$ | $0$ | | $\pi/3$ | | $2\pi/3$ |
-|---|---:|:---:|---:|:---:|---:|
-| $x(t)$ | $1$ | $\searrow$ | $1/6$ | $\searrow$ | $-1/2$ |
-| $y(t)$ | $0$ | $\nearrow$ | $\sqrt3/6$ | $\nearrow$ | $\sqrt3/2$ |
+$$\begin{array}{c|ccccc}
+t & 0 & & \pi/3 & & 2\pi/3\\ \hline
+x(t) & 1 & \searrow & 1/6 & \searrow & -1/2\\
+y(t) & 0 & \nearrow & \sqrt3/6 & \nearrow & \sqrt3/2
+\end{array}$$
 
 Notons $S_j=M(t_j)$. La tangente en $S_2$ est $(Ox)$. Ses images par les rotations d’angles $-2\pi/3$ et $2\pi/3$ sont respectivement les tangentes en $S_1$ et $S_3$. **Les trois tangentes sont donc :**
 $$\begin{aligned}
@@ -215,7 +223,9 @@ S1
 ### Q23
 #### Solution
 
-La vitesse est $|z'(t)|=\frac43|\sin(3t/2)|$. Le premier arc est simple par stricte décroissance de $x$. Son intérieur est dans le secteur d’angles $0$ et $2\pi/3$ : pour $0<t<2\pi/3$, on a $y(t)>0$ et $y(t-2\pi/3)<0$. Les trois arcs obtenus par rotation ne se recouvrent donc qu’aux extrémités. Par la formule de longueur d’un arc paramétré,
+La vitesse est $|z'(t)|=\frac43|\sin(3t/2)|$. Le premier arc est simple par stricte décroissance de $x$. Son intérieur est dans le secteur d’angles $0$ et $2\pi/3$ : pour $0<t<2\pi/3$, on a $y(t)>0$ et $y(t-2\pi/3)<0$. Les trois arcs obtenus par rotation ne se recouvrent donc qu’aux extrémités.
+
+La formule de longueur d’un arc régulier s’applique sur $[\varepsilon,2\pi/3-\varepsilon]$ pour $0<\varepsilon<\pi/3$, puisque $z'$ ne s’y annule pas. Sur chaque portion retranchée, l’inégalité triangulaire et la monotonie des coordonnées majorent la longueur de toute ligne polygonale inscrite par la somme des écarts absolus d’abscisse et d’ordonnée entre les extrémités de la portion. Cette borne tend vers zéro par continuité de $x$ et de $y$. En faisant tendre $\varepsilon$ vers zéro,
 $$\begin{aligned}
 L_{\mathrm{arc}}
 &=\frac43\int_0^{2\pi/3}\sin(3t/2)\,\mathrm dt\\
@@ -266,6 +276,7 @@ Pour $k=0$, Q26 donne bien $A^0=Q_1+Q_2$. Si la formule est vraie au rang $k$, a
 $$\begin{aligned}
 A^{k+1}
 &=(Q_1+2Q_2)(Q_1+2^kQ_2)\\
+&=Q_1^2+2^kQ_1Q_2+2Q_2Q_1+2^{k+1}Q_2^2\\
 &=Q_1+2^{k+1}Q_2
 \end{aligned}$$
 par idempotence et annulation des produits croisés. Par récurrence,
@@ -361,7 +372,7 @@ Les lignes sont proportionnelles et non nulles : **le rang vaut $1$**. Le noyau 
 
 On a
 $$A+I_3=\begin{pmatrix}1&-1&0\\-1&1&0\\1&1&2\end{pmatrix}.$$
-La deuxième ligne est l’opposée de la première et la troisième en est indépendante : **le rang vaut $2$**. Le système du noyau impose $x=y$ puis $z=-x$. Ainsi **le noyau est la droite dirigée par $v_3=(1,1,-1)$.**
+La deuxième ligne est l’opposée de la première. La première est non nulle et de dernier coefficient nul, tandis que le dernier coefficient de la troisième vaut $2$. Ces deux lignes sont donc indépendantes et **le rang vaut $2$**. Le système du noyau impose $x=y$ puis $z=-x$. Ainsi **le noyau est la droite dirigée par $v_3=(1,1,-1)$.**
 
 ### Q38
 #### Solution

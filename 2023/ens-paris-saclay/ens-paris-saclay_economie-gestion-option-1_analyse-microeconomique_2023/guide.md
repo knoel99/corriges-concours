@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures, sans calculatrice, étudie le consommateur, la fiscalité et l’équilibre général. Les **questions 1.1 à 1.9.3** articulent choix optimal, dépense minimale et effets de prix. Les **questions 2.1 à 2.7.4.2** font comparer des solutions de coin, puis utilisent cette comparaison pour étudier une taxe. Les **questions 3.1 à 3.9** ajoutent une firme, la distribution des profits, les bilans de marché et l’optimalité de Pareto.
@@ -123,7 +125,7 @@ $$V(p_1,p_2,R)=\left(\frac{2R}{5p_1}\right)^2\left(\frac{3R}{5p_2}\right)^3$$
 
 $$\boxed{V(p_1,p_2,R)=\frac{108R^5}{3125p_1^2p_2^3}}$$
 
-Les puissances de $R$ s’additionnent. Un contrôle consiste à multiplier les deux prix et le revenu par un même facteur. L’ensemble budgétaire et la valeur de $V$ sont alors identiques.
+Dans le produit $R^2R^3$, les exposants de $R$ s’additionnent. Un contrôle consiste à multiplier les deux prix et le revenu par un même facteur. L’ensemble budgétaire et la valeur de $V$ sont alors identiques.
 
 ### Q1.7
 
@@ -147,7 +149,7 @@ $$E(p_1,p_2,V(p_1,p_2,R))=R$$
 
 $$V(p_1,p_2,E(p_1,p_2,u))=u$$
 
-Une multiplication des deux prix par un même facteur multiplie la dépense minimale par ce facteur puisque chaque panier voit son coût augmenter dans la même proportion.
+Multiplier les deux prix par un même facteur strictement positif multiplie le coût de chaque panier, donc la dépense minimale, par ce facteur.
 
 ### Q1.8
 
@@ -273,11 +275,15 @@ Les signes « • », « + » et « : » repèrent respectivement $D_0$, $D_1$ e
 
 La courbe initiale en pointillé passe par $A$ et $C$ et y est tangente aux droites correspondantes. La courbe d’indifférence passant par $B$, figurée par les tildes et tangente à $D_1$, est de niveau supérieur.
 
-| Panier | Problème résolu | Coordonnées pour l’utilité du sujet |
-| --- | --- | --- |
-| $A$ | Optimum initial | $(x_1^*,x_2^*)$ |
-| $C$ | Dépense minimale à $p'$ pour atteindre $u_0$ | $(k x_1^*,2k x_2^*)$ |
-| $B$ | Utilité maximale à $p'$ avec le revenu $R$ | $(x_1^*,2x_2^*)$ |
+$$
+\begin{array}{c|l|c}
+\text{Panier} & \text{Problème résolu} & \text{Coordonnées pour }U \\
+\hline
+A & \text{Optimum initial} & (x_1^*,x_2^*) \\
+C & \text{Dépense minimale à }p'\text{ pour atteindre }u_0 & (k x_1^*,2k x_2^*) \\
+B & \text{Utilité maximale à }p'\text{ avec le revenu }R & (x_1^*,2x_2^*)
+\end{array}
+$$
 
 En effet, la formule de Q1.7 donne $E(p',u_0)=kR$. L’effet de substitution de Hicks $A\to C$ réduit la demande du bien 1 et accroît celle du bien 2. Le facteur $k$ est inférieur à un, et le facteur $2k=2^{2/5}$ est supérieur à un.
 
@@ -285,10 +291,15 @@ L’effet de revenu $C\to B$ accroît les deux demandes, proportionnelles au rev
 
 Sous la forme différentielle de Slutsky, évaluée au panier initial, on retrouve les signes et la compensation exacte pour le bien 1. Chaque terme hicksien est dérivé à utilité constante.
 
-| Bien $j$ | Substitution $\partial h_j/\partial p_2$ | Revenu $-x_2^*\partial x_j/\partial R$ | Total $\partial x_j/\partial p_2$ |
-| --- | --- | --- | --- |
-| 1 | $3x_1^*/(5p_2)$ | $-3x_1^*/(5p_2)$ | $0$ |
-| 2 | $-2x_2^*/(5p_2)$ | $-3x_2^*/(5p_2)$ | $-x_2^*/p_2$ |
+$$
+\begin{array}{c|ccc}
+\text{Bien} & \text{Substitution} & \text{Revenu} & \text{Total} \\
+j & \partial h_j/\partial p_2 & -x_2^*\,\partial x_j/\partial R & \partial x_j/\partial p_2 \\
+\hline
+1 & 3x_1^*/(5p_2) & -3x_1^*/(5p_2) & 0 \\
+2 & -2x_2^*/(5p_2) & -3x_2^*/(5p_2) & -x_2^*/p_2
+\end{array}
+$$
 
 La compensation de Hicks ramène le revenu disponible aux nouveaux prix à la dépense strictement nécessaire pour conserver le niveau $u_0$. Dans la fonction de dépense, l’exposant de $p_2$ vaut $3/5$. On en déduit le facteur $k$ dans le revenu compensé. L’étape de substitution et l’étape de revenu donnent les variations exactes suivantes.
 
@@ -428,11 +439,15 @@ La fonction $w$ est strictement convexe. Pour tout point intérieur au segment, 
 
 Pour le voir sur le graphique, on trace la courbe d’indifférence qui passe par $B$. Elle coupe l’axe horizontal en $\sqrt{R/p_2}$.
 
-| Intersection du budget avec l’axe horizontal | Équilibre |
-| --- | --- |
-| À gauche de la coupure de la courbe | Le coin en bien 2 seul |
-| À la coupure | Les deux coins |
-| À droite de la coupure | Le coin en bien 1 seul |
+$$
+\begin{array}{l|l}
+\text{Intersection du budget avec l’axe horizontal} & \text{Équilibre} \\
+\hline
+\text{À gauche de la coupure de la courbe} & \text{Le coin en bien 2 seul} \\
+\text{À la coupure} & \text{Les deux coins} \\
+\text{À droite de la coupure} & \text{Le coin en bien 1 seul}
+\end{array}
+$$
 
 Sur le schéma, les points pleins représentent le budget au seuil, corde de l’arc en pointillé passant par $A$ et $B$. L’arc est au-dessus de la corde entre les coins, et les deux optima sont $A$ et $B$.
 
@@ -474,11 +489,15 @@ L’utilité au coin $A$ vaut $(R/p_1)^2$. Au coin $B$, elle vaut $R/p_2$.
 
 Posons $R_c=p_1^2/p_2$. Puisque $R>0$, le signe de la différence entre les deux niveaux est celui de $R-R_c$.
 
-| Condition | Paniers demandés |
-| --- | --- |
-| $R<R_c$ | $(0,R/p_2)$ |
-| $R=R_c$ | $(0,R/p_2)$ ou $(R/p_1,0)$ |
-| $R>R_c$ | $(R/p_1,0)$ |
+$$
+\begin{array}{c|c}
+\text{Condition} & \text{Paniers demandés} \\
+\hline
+R<R_c & (0,R/p_2) \\
+R=R_c & (0,R/p_2)\text{ ou }(R/p_1,0) \\
+R>R_c & (R/p_1,0)
+\end{array}
+$$
 
 Au seuil, **la demande est une correspondance à deux valeurs**. La stricte convexité de $w$ le long du budget exclut les points intermédiaires.
 
@@ -548,17 +567,23 @@ Notons $q=p_1(1+t)$ le prix payé pour le bien 1 et $\bar q=\sqrt{Rp_2}$ le prix
 - Si $q>\bar q$, le choix est $(0,R/p_2)$. Les effets locaux de substitution et de revenu sont tous deux nuls pour cette hausse de prix.
 - Au seuil, la demande comporte deux paniers distincts. Le passage de part et d’autre implique une bascule d’un coin à l’autre, que l’équation différentielle de Slutsky ne décrit pas.
 
-Pour une hausse finie, la décomposition de Hicks se construit en comparant les coûts des deux coins aux nouveaux prix pour l’utilité initiale. Si le prix initial $q_a$ est strictement inférieur à $\bar q$, la cible vaut $u_a=(R/q_a)^2$. Le prix de bascule compensé $p_2\sqrt{u_a}$ est alors supérieur à $\bar q$. Entre ces deux seuils, la demande effective est déjà au coin en bien 2, tandis que le panier compensé reste celui initial en bien 1. L’effet de revenu explique alors la bascule. Au-delà du seuil compensé, le panier compensé bascule aussi vers le bien 2, ce qui donne un effet de substitution non nul. Au seuil compensé, les deux coins sont possibles.
+Pour une hausse finie, la décomposition de Hicks se construit en comparant les coûts des deux coins aux nouveaux prix pour l’utilité initiale. Si le prix initial $q_a$ est strictement inférieur à $\bar q$, la cible vaut $u_a=(R/q_a)^2$. Le prix de bascule compensé $p_2\sqrt{u_a}$ est alors supérieur à $\bar q$.
+
+Entre ces deux seuils, la demande effective est déjà au coin en bien 2, tandis que le panier compensé reste le panier initial en bien 1. L’effet de revenu explique alors la bascule. Au-delà du seuil compensé, le panier compensé bascule aussi vers le bien 2, ce qui donne un effet de substitution non nul. Au seuil compensé, les deux coins minimisent la dépense.
 
 Sur la branche strictement favorable au bien 1, le terme de revenu donne à lui seul la dérivée de la demande en $q$. On a $\partial x_1/\partial R=1/q$ et le produit de cette dérivée par $-x_1$ vaut $-R/q^2$.
 
 Si le panier initial est strictement au coin en bien 1, on peut lire la hausse finie avec les deux prix de bascule. Pour le seuil compensé, notons $q_H=p_2\sqrt{u_a}$ et appelons $q_b$ le nouveau prix.
 
-| Nouveau prix | Panier de moindre coût pour $u_a$ | Panier choisi avec $R$ |
-| --- | --- | --- |
-| $q_b<\bar q$ | Coin initial en bien 1 | Coin en bien 1, de quantité plus faible en cas de hausse |
-| $\bar q<q_b<q_H$ | Coin initial en bien 1 | Coin en bien 2 |
-| $q_b>q_H$ | $(0,u_a)$ | $(0,R/p_2)$ |
+$$
+\begin{array}{c|c|c}
+\text{Nouveau prix} & \text{Panier de moindre coût pour }u_a & \text{Panier choisi avec }R \\
+\hline
+q_b<\bar q & (R/q_a,0) & (R/q_b,0) \\
+\bar q<q_b<q_H & (R/q_a,0) & (0,R/p_2) \\
+q_b>q_H & (0,u_a) & (0,R/p_2)
+\end{array}
+$$
 
 À chacun des deux seuils, le problème correspondant admet deux paniers. Pour $q_b>q_H$, l’effet de substitution reporte la demande sur le bien 2. L’effet de revenu réduit ensuite la quantité de bien 2 entre le panier compensé et le panier effectivement choisi.
 
@@ -649,7 +674,7 @@ Le prix relatif gouverne les décisions de la firme et des ménages. Le revenu d
 ### Q3.1
 
 > [!INDICATION]
-> Écrire le bénéfice de la firme comme la valeur de ce qu’elle produit diminuée du prix de son intrant.
+> Écrire le bénéfice de la firme comme la valeur de ce qu’elle produit diminuée du coût total de l’intrant utilisé.
 
 > [!INDICATION]
 > La racine carrée de la quantité de facteur peut servir de nouvelle variable et transformer l’objectif en trinôme.
@@ -662,7 +687,7 @@ En posant $z=\sqrt F$, le profit devient le trinôme strictement concave $10p_1z
 
 $$\boxed{X_2^F(p_1,p_2)=25s^2}$$
 
-La même condition se lit en termes de productivité marginale. Pour $F>0$, la firme égalise la valeur de la production supplémentaire due à une unité de facteur et le coût de cette unité.
+La même condition se lit en termes de productivité marginale. À l’optimum intérieur, la valeur de la productivité marginale du facteur est égale à son prix.
 
 $$p_1\frac{5}{\sqrt F}=p_2$$
 
@@ -769,13 +794,17 @@ Les dépenses des ménages totalisent $1600p_2+\pi$. La firme crée un revenu ne
 
 On substitue $s=4$ et $p_2^*=1$ dans les expressions précédentes. Le revenu de chaque consommateur vaut $20$ en unités du numéraire, dont $4$ de dividendes.
 
-| Grandeur | Calcul à l’équilibre | Valeur |
-| --- | --- | --- |
-| Consommation individuelle $x_1^*$ | $2R/(5p_1^*)$ | **2 unités de bien 1** |
-| Consommation individuelle $x_2^*$ | $3R/(5p_2^*)$ | **12 unités de bien 2** |
-| Offre $Y_1^*$ | $50s$ | **200 unités de bien 1** |
-| Demande de facteur $X_2^{F*}$ | $25s^2$ | **400 unités de bien 2** |
-| Profit $\pi^*$ | $25(p_1^*)^2/p_2^*$ | **400 unités du numéraire** |
+$$
+\begin{array}{l|c|l}
+\text{Grandeur} & \text{Calcul à l’équilibre} & \text{Valeur} \\
+\hline
+\text{Consommation individuelle }x_1^* & 2R/(5p_1^*) & \textbf{2 unités de bien 1} \\
+\text{Consommation individuelle }x_2^* & 3R/(5p_2^*) & \textbf{12 unités de bien 2} \\
+\text{Offre }Y_1^* & 50s & \textbf{200 unités de bien 1} \\
+\text{Demande de facteur }X_2^{F*} & 25s^2 & \textbf{400 unités de bien 2} \\
+\text{Profit }\pi^* & 25(p_1^*)^2/p_2^* & \textbf{400 unités du numéraire}
+\end{array}
+$$
 
 La consommation agrégée du bien 2 absorbe $1200$ unités. La production du bien 1 utilise les $400$ restantes.
 
@@ -853,7 +882,7 @@ Elle est positive avant $F=400$ et négative pour $400<F<1600$. L’objectif est
 
 La puissance deux de $x_1$ transforme la racine carrée de la technologie en un facteur linéaire $F$ dans l’objectif du planificateur. Après dérivation, le facteur $(1600-F)^2$ est strictement positif à l’intérieur de l’intervalle. Le signe de la dérivée dépend donc du seul facteur affine $1600-4F$.
 
-Le plan consacre ainsi un quart de la dotation du bien 2 à la production. Au panier commun $(2,12)$, l’utilité individuelle vaut $6912$ et leur somme vaut $691\,200$.
+Le plan consacre ainsi un quart de la dotation du bien 2 à la production. Au panier commun $(2,12)$, l’utilité individuelle vaut $6912$ et la somme des utilités vaut $691\,200$.
 
 ### Q3.8.3
 
@@ -903,14 +932,18 @@ $$50s_c^2+25s_c^2=1600$$
 
 Au seuil, le revenu $r(s_c)$ vaut $64/3$ en unités du bien 2, valeur égale à $s_c^2$. Pour $p_2=1$, le détail de l’allocation et de la production permet de contrôler les deux équations du marché.
 
-| Élément | Valeur à l’équilibre |
-| --- | --- |
-| Panier des $50$ consommateurs au coin en bien 1 | $(8/\sqrt 3,0)$ |
-| Panier des $50$ consommateurs au coin en bien 2 | $(0,64/3)$ |
-| Offre totale de bien 1 | $400/\sqrt 3$ |
-| Bien 2 utilisé comme facteur | $1600/3$ |
-| Bien 2 consommé par les ménages | $3200/3$ |
-| Profit de la firme en unités du numéraire | $1600/3$ |
+$$
+\begin{array}{l|c}
+\text{Élément} & \text{Valeur à l’équilibre} \\
+\hline
+\text{Panier individuel des }50\text{ consommateurs au coin en bien 1} & (8/\sqrt 3,0) \\
+\text{Panier individuel des }50\text{ consommateurs au coin en bien 2} & (0,64/3) \\
+\text{Offre totale de bien 1} & 400/\sqrt 3 \\
+\text{Bien 2 utilisé comme facteur} & 1600/3 \\
+\text{Bien 2 consommé par les ménages} & 3200/3 \\
+\text{Profit de la firme en unités du numéraire} & 1600/3
+\end{array}
+$$
 
 > [!METHODE]
 > À l’indifférence, le nombre de ménages qui choisissent un coin peut varier entre zéro et cent, par pas d’une unité. La quantité agrégée compatible avec l’équilibre doit correspondre à un de ces nombres entiers. Ici le calcul donne exactement cinquante. Tous les ménages maximisent individuellement leur utilité, chacun avec un panier de coin, et l’allocation des biens entre ménages est asymétrique.
@@ -918,7 +951,7 @@ Au seuil, le revenu $r(s_c)$ vaut $64/3$ en unités du bien 2, valeur égale à 
 ## Bilan
 
 - **Prouver l’optimum avant de calculer la demande.** Vérifier l’existence et repérer les coins admissibles. Une condition de premier ordre détermine un candidat, dont la nature dépend de la courbure de l’objectif le long de la contrainte. Dans la partie 1, le logarithme permet de mobiliser la stricte concavité. Dans la partie 2, la convexité de l’objectif le long du budget conduit à comparer les extrémités.
-- **Relier les deux problèmes du consommateur.** À prix fixés, inverser la valeur indirecte en revenu pour obtenir la dépense minimale. Dériver ensuite la dépense à utilité cible fixée. Sur un dessin de variation de prix, l’effet de substitution relie les deux paniers au même niveau d’utilité. L’effet de revenu relie les deux paniers aux nouveaux prix.
+- **Relier les deux problèmes du consommateur.** À prix fixés, inverser la valeur indirecte en revenu pour obtenir la dépense minimale. Lorsque la dépense est différentiable en prix, la dériver à utilité cible fixée. Au seuil $p_1=p_2\sqrt u$ de Q2.6, les deux branches de $D$ ont des dérivées différentes en $p_1$. On détermine alors les deux paniers compensés en comparant directement les coûts. Sur un dessin de variation de prix, l’effet de substitution relie les deux paniers au même niveau d’utilité. L’effet de revenu relie les deux paniers aux nouveaux prix.
 - **Repérer les choix multiples et leurs conséquences.** La décroissance de la quantité taxée est progressive sur la branche en bien 1, puis la base taxable s’annule à la bascule vers le bien 2. Examiner le choix exact à l’indifférence pour distinguer un maximum fiscal d’un supremum.
 - **Fermer les marchés et vérifier l’allocation obtenue.** Ajouter les dividendes aux budgets, puis écrire deux bilans physiques. L’efficacité de Pareto et l’égalité du panier Cobb-Douglas expliquent la coïncidence avec le planificateur égalitaire. Avec $W$, l’indifférence entre deux coins permet d’équilibrer les marchés en répartissant les $100$ consommateurs en deux groupes de $50$.
 

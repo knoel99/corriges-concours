@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La rédaction dure 1 h 30 et vaut 40 points. Vous choisissez le sujet d’imagination ou le sujet de réflexion et vous composez sur une copie distincte. Le dictionnaire est autorisé. L’énoncé laisse la longueur libre et demande une copie anonyme, sans signature ni nom du candidat, d’un camarade ou de son établissement.
@@ -120,7 +122,7 @@ Un proche s’étonne du temps que vous consacrez à une passion. La composition
 
 #### Solution
 
-Une **passion** est un intérêt fort et durable auquel on revient volontiers. L’expression « remplit votre vie » invite à montrer la place qu’elle prend dans des journées ordinaires. Le proche voit le temps que vous y passez. La réponse lui fait découvrir ce que ce temps rend possible. Le père de Fanny offre un point d’appui, puisque son goût pour les fleurs nourrit encore ses relations à la maison de retraite. Dans la composition, l’élève s’adresse à son frère et part de l’heure que celui-ci l’a vu consacrer à une affiche.
+Une **passion** est un intérêt fort et durable auquel on revient volontiers. L’expression « remplit votre vie » invite à montrer la place qu’elle prend dans des journées ordinaires. Le proche voit le temps que vous y passez. La réponse lui fait découvrir ce que ce temps rend possible. Le père de Fanny offre un point d’appui, puisque son goût pour les fleurs nourrit encore ses relations à la maison de retraite. Dans la composition, l’élève s’adresse à son frère. Il travaillait depuis une heure sur une affiche quand son frère est venu le chercher.
 
 > [!METHODE]
 > La thèse est l’idée que l’on défend. Un argument donne une raison de l’accepter. Un exemple met cette raison à l’épreuve d’une situation concrète. Après l’exemple, une phrase peut expliquer ce qu’il montre.
@@ -168,11 +170,11 @@ Le raisonnement part d’un effet personnel que le proche peut comprendre. Il mo
 ##### Solution
 
 - **III.1 — Construire une affiche à deux.** Avec une voisine, l’élève reprend la disposition des éléments pour rendre lisible l’affiche de la collecte de livres. Le projet donne un usage concret au temps passé à dessiner.
-- **III.2 — S’appuyer sur le père de Fanny.** À la maison de retraite, il propose ses services à un voisin qui a un jardin. Le jardinage devient pour lui une manière d’entrer en relation avec quelqu’un.
+- **III.2 — S’appuyer sur le père de Fanny.** Quelques jours après son arrivée à la maison de retraite, il propose ses services à un voisin qui a un jardin. Le jardinage devient pour lui une manière d’entrer en relation avec quelqu’un.
 - *Transition vers la conclusion.* Reconnaître que l’attente a pu gêner le proche, puis proposer un horaire convenu ensemble.
 
 > [!METHODE]
-> Une concession reconnaît ce qu’il y a de recevable dans l’objection. Ici, on comprend que le proche souhaite partir à l’heure. La proposition d’un horaire précis rend crédible l’engagement de l’élève à mieux répartir son temps.
+> Une concession reconnaît ce qu’il y a de recevable dans l’objection. Ici, on comprend que le proche souhaite partir à l’heure. En proposant de fixer ensemble l’heure du départ, l’élève rend crédible son engagement à mieux répartir son temps.
 
 ### Références et exemples
 

@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Pourquoi choisir des coefficients au hasard pour démontrer un résultat d'algèbre ou de géométrie ? Le sujet donne deux réponses : établir qu'une matrice de signes a une probabilité non nulle d'être inversible, et construire une famille dont **tous** les produits scalaires entre vecteurs distincts sont petits.
+Pourquoi choisir des coefficients au hasard pour démontrer un résultat d'algèbre ou de géométrie ? Le sujet montre qu'une matrice de signes a une probabilité non nulle d'être inversible et établit l'existence d'une famille dont les produits scalaires entre vecteurs d'indices distincts sont **tous** petits en valeur absolue.
 
 - **Partie I, Q1–Q12.** La trace relie le calcul matriciel, le produit scalaire sur les matrices et la réduction des matrices nilpotentes. Le critère en dimension deux sert à Q23.
 - **Partie II, Q13–Q32.** On commence par compter les vecteurs de signes susceptibles d'appartenir à un sous-espace. On étudie ensuite la trace, le déterminant et la liberté des colonnes d'une matrice aléatoire. Les points délicats sont le carré d'un développement par cofacteurs (Q22) et le passage d'un sous-espace aléatoire à un sous-espace fixé (Q30).
@@ -53,7 +55,7 @@ Pour chaque $j$, le coefficient diagonal $(A^\top B)_{jj}$ est le produit scalai
 $$\operatorname{tr}(A^\top B)=\sum_{j=1}^n\sum_{i=1}^n a_{ij}b_{ij}.$$
 L'expression est linéaire par rapport à chacune des matrices et ne change pas si on les échange. Enfin,
 $$\operatorname{tr}(A^\top A)=\sum_{j=1}^n\sum_{i=1}^n a_{ij}^2.$$
-Cette quantité est positive ou nulle. Si elle est nulle, chaque carré est nul, donc $A=0_n$. Les propriétés de bilinéarité, symétrie et définition positive donnent le **produit scalaire demandé**.
+Cette quantité est positive ou nulle. Si elle est nulle, chaque carré est nul, donc $A=0_n$. La forme est bilinéaire, symétrique et définie positive. C'est le **produit scalaire demandé**.
 
 ### Q3
 > [!INDICATION]
@@ -61,7 +63,7 @@ Cette quantité est positive ou nulle. Si elle est nulle, chaque carré est nul,
 
 #### Solution
 
-De $A^\top A=0_n$ on déduit que $\operatorname{tr}(A^\top A)=0$. Le carré de la norme de $A$ est nul, donc **$A=0_n$**. Seule la définition positive de Q2 intervient dans cette déduction.
+De $A^\top A=0_n$ on déduit que $\operatorname{tr}(A^\top A)=0$. Le carré de la norme de $A$ est nul. Comme le produit scalaire de Q2 est défini positif, **$A=0_n$**.
 
 **I.B – Quelques propriétés de $\mathcal N_n$**
 
@@ -158,7 +160,7 @@ Cette matrice est nulle. Ainsi $B$ satisfait exactement les deux hypothèses de 
 
 Pour $n\ge 3$, prenons
 $$D=\operatorname{diag}(1,-1,0,\ldots,0),$$
-avec $n-2$ coefficients nuls. Les deux premiers termes se compensent dans la trace ; la présence d'au moins un zéro impose $\det(D)=0$. En revanche, le premier vecteur canonique est vecteur propre pour $1$. **$D$ n'est donc pas nilpotente.**
+avec $n-2$ coefficients nuls. Les deux premiers termes se compensent dans la trace. La présence d'au moins un zéro impose $\det(D)=0$. Le premier vecteur canonique est vecteur propre pour $1$, donc **$D$ n'est pas nilpotente** d'après Q4.
 
 > [!METHODE]
 > Pour tester une réciproque portant sur la trace, le déterminant et le spectre, commencer par des matrices diagonales : on cherche alors une liste de réels dont on contrôle la somme et le produit.
@@ -225,7 +227,7 @@ Si $d=0$, le seul vecteur de $\mathcal W$ est nul et n'est pas une colonne de si
 
 ### Q17
 > [!INDICATION]
-> Établir la correspondance entre les issues de $X$ et celles de la variable transformée.
+> Établir la correspondance entre les valeurs possibles de $X$ et celles de la variable transformée.
 
 #### Solution
 
@@ -258,7 +260,7 @@ Le produit ne peut prendre que les valeurs $-1$ et $1$. Pour qu'il vaille $1$, i
 
 #### Solution
 
-Par définition, $\tau_n=\sum_{i=1}^n m_{ii}$. Chaque terme suit la loi de Q18. La linéarité de l'espérance donne **$\mathbb E(\tau_n)=0$**. Pour la variance, les coefficients diagonaux distincts sont indépendants, donc leurs covariances sont nulles. Il reste la somme des $n$ variances unitaires, soit **$\mathbb V(\tau_n)=n$**.
+Par définition, $\tau_n=\sum_{i=1}^n m_{ii}$. Chaque terme suit la loi $\mathcal R$. Par Q18 et par linéarité de l'espérance, **$\mathbb E(\tau_n)=0$**. Pour la variance, les coefficients diagonaux distincts sont indépendants, donc leurs covariances sont nulles. Il reste la somme des $n$ variances unitaires, soit **$\mathbb V(\tau_n)=n$**.
 
 ### Q21
 > [!INDICATION]
@@ -287,7 +289,7 @@ $$\delta_n=\sum_{j=1}^n(-1)^{1+j}m_{1j}D_j.$$
 Au carré, il y a deux types de termes :
 
 - Pour un indice $j$ répété, la contribution est $D_j^2$, puisque le coefficient de première ligne et le signe du cofacteur ont tous deux pour carré $1$. La sous-matrice a exactement la loi d'une matrice de signes indépendants d'ordre $n-1$. La contribution moyenne est donc $s_{n-1}$.
-- Pour $j\ne k$, le produit $D_jD_k$ ne fait intervenir aucun coefficient de la première ligne. Par le lemme des coalitions,
+- Pour $j\ne k$, le produit $D_jD_k$ dépend des coefficients hors de la première ligne. Le lemme des coalitions garantit l'indépendance de ce produit et de $m_{1j}m_{1k}$, car ils sont fonctions de groupes disjoints de coefficients mutuellement indépendants. Ainsi,
   $$\mathbb E(m_{1j}m_{1k}D_jD_k)=\mathbb E(m_{1j}m_{1k})\,\mathbb E(D_jD_k).$$
   Le premier facteur est nul car $m_{1j}$ et $m_{1k}$ sont indépendants et centrés. Le signe du terme croisé n'a donc pas d'effet.
 
@@ -304,7 +306,7 @@ Seuls les $n$ termes diagonaux subsistent en espérance. La récurrence $s_n=ns_
 
 Écrivons $M_2=\begin{pmatrix}a&b\\c&d\end{pmatrix}$. D'après Q9, la nilpotence équivaut à l'annulation de la trace et du déterminant. La trace s'annule si et seulement si $d=-a$. Alors le produit diagonal $ad$ vaut $-1$. Pour annuler le déterminant $ad-bc$, il faut et il suffit que $bc=-1$, c'est-à-dire $c=-b$.
 
-On doit donc avoir des signes opposés dans le couple $(a,d)$ et des signes opposés dans le couple $(b,c)$. Chaque condition a probabilité $1/2$, et les deux conditions sont indépendantes car les couples portent sur des coefficients disjoints. Finalement,
+On doit donc avoir des signes opposés dans le couple $(a,d)$ et dans le couple $(b,c)$. Chaque condition a probabilité $1/2$ par Q19. Le lemme des coalitions donne leur indépendance, car les couples portent sur des coefficients disjoints. Finalement,
 $$\boxed{\mathbb P(M_2\in\mathcal N_2)=\tfrac14}.$$
 
 ### Q24
@@ -313,7 +315,7 @@ $$\boxed{\mathbb P(M_2\in\mathcal N_2)=\tfrac14}.$$
 
 #### Solution
 
-Avec les notations précédentes, $M_2$ est inversible exactement si $ad\ne bc$. Les variables $ad$ et $bc$ suivent la loi $\mathcal R$ par Q19. Elles sont indépendantes, étant fonctions de deux groupes disjoints de coefficients indépendants. Une fois la valeur du premier produit fixée, le second a une chance sur deux de prendre le signe opposé. Donc
+Avec les notations précédentes, $M_2$ est inversible exactement si $ad\ne bc$. Les variables $ad$ et $bc$ suivent la loi $\mathcal R$ par Q19. Le lemme des coalitions donne leur indépendance, car elles sont fonctions de deux groupes disjoints de coefficients indépendants. Une fois la valeur du premier produit fixée, le second a une chance sur deux de prendre le signe opposé. Donc
 $$\boxed{\mathbb P(M_2\in\mathrm{GL}_2(\mathbb R))=\tfrac12}.$$
 
 > [!PIEGE]
@@ -347,7 +349,7 @@ Fixons $\omega$. Les deux colonnes sont non nulles car toutes leurs coordonnées
 
 #### Solution
 
-Les colonnes dépendent de deux groupes disjoints de signes indépendants. Ainsi, sachant $C=v$, la seconde colonne reste uniforme sur $\mathcal S$. Q26 ne laisse que deux valeurs favorables, $v$ et $-v$, qui sont distinctes. La probabilité conditionnelle est donc $2/2^n$ pour chaque $v$. En moyennant sur $C$, on obtient la même valeur :
+Pour toutes les colonnes de signes $v$ et $w$, les indicatrices des événements $\{C=v\}$ et $\{C'=w\}$ dépendent de groupes disjoints de signes mutuellement indépendants. Le lemme des coalitions donne l'indépendance des deux événements. Ainsi, sachant $C=v$, la seconde colonne reste uniforme sur $\mathcal S$. Q26 ne laisse que deux valeurs favorables, $v$ et $-v$, qui sont distinctes. La probabilité conditionnelle est donc $2/2^n$ pour chaque $v$. En moyennant sur $C$, on obtient la même valeur.
 $$\boxed{\mathbb P\bigl((C,C')\text{ est liée}\bigr)=2^{1-n}}.$$
 
 **II.D.2)**
@@ -393,7 +395,7 @@ Fixons $j$. Pour chaque $v=(v_1,\ldots,v_j)\in\mathcal S^j$, posons
 $$F_v=\bigcap_{\ell=1}^j\{C_\ell=v_\ell\}.$$
 Les événements $F_v$ forment un système complet. Notons $H_v=\operatorname{Vect}(v_1,\ldots,v_j)$. Il s'agit maintenant d'un espace **fixé**. On a l'identité d'événements
 $$E_j\cap F_v=\{C_{j+1}\in H_v\}\cap F_v.$$
-À droite, le premier événement ne dépend que de la colonne $j+1$, et le second seulement des colonnes $1$ à $j$. Ils sont indépendants, car les coefficients des différentes colonnes sont mutuellement indépendants. En sommant les probabilités des intersections, on trouve
+À droite, le premier événement ne dépend que de la colonne $j+1$, et le second seulement des colonnes $1$ à $j$. Le lemme des coalitions s'applique à leurs indicatrices, puisque les coefficients concernés sont disjoints et mutuellement indépendants. En sommant les probabilités des intersections, on trouve
 $$\boxed{\mathbb P(E_j)=\sum_{v\in\mathcal S^j}\mathbb P(C_{j+1}\in H_v)\,\mathbb P(F_v)}.$$
 
 > [!METHODE]
@@ -486,12 +488,10 @@ Avec les tirages renouvelés du programme, une case donnée a probabilité $(1-p
 
 #### Solution
 
-La quantité observée lors d'un essai est la valeur renvoyée par `nb_tours(p, n)`. Chaque appel construit sa propre matrice initiale. On accumule les observations, puis on divise par `nbe`, et non par le nombre d'étapes d'un essai particulier.
+La quantité observée lors d'un essai est la valeur renvoyée par `nb_tours(p, n)`. Chaque appel construit sa propre matrice initiale. On accumule les observations, puis on divise par `nbe`, qui doit être strictement positif pour que la moyenne soit définie.
 
 ```python
 def moyenne_tours(p, n, nbe):
-    if nbe <= 0:
-        raise ValueError("Il faut au moins un essai.")
     total = 0
     for _ in range(nbe):
         total += nb_tours(p, n)
@@ -506,7 +506,7 @@ L'orthogonalité exacte limite la taille d'une famille à la dimension de l'espa
 
 ### Q36
 > [!INDICATION]
-> Avant de chercher un maximum, vérifier les conditions d'existence d'une borne supérieure réelle. Utiliser la normalisation des vecteurs.
+> Pour appliquer le théorème de la borne supérieure, examiner l'ensemble des valeurs admissibles. Utiliser la normalisation des vecteurs.
 
 #### Solution
 

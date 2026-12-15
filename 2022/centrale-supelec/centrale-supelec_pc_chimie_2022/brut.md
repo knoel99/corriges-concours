@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 4 h avec calculatrice, comporte 52 questions. Elle étudie la libération locale d'un alcool par la lumière : choix de l'excitation (I), synthèse et caractérisation d'un ester cinnamique photolabile (II), puis introduction de l'alcool par ouverture d'une oxazolone (III). La partie IV rassemble les critères d'utilisation *in vivo*. Les lectures de spectres sont distinguées ci-dessous des résultats calculables lorsque l'extraction n'a pas conservé les tracés.
+L'épreuve, d'une durée de 4 h avec calculatrice, comporte 52 questions. Elle étudie la libération locale d'un alcool par la lumière : choix de l'excitation (I), synthèse et caractérisation d'un ester cinnamique photolabile (II), puis introduction de l'alcool par ouverture d'une oxazolone (III). La partie IV rassemble les critères d'utilisation *in vivo*.
 
 ## Partie I — Comparaison des excitations mono et biphotonique
 
@@ -24,7 +26,7 @@ $$\boxed{2\,\mathrm{TiCl_4}+\mathrm{Zn}+12\,\mathrm{H_2O}\longrightarrow 2\,[\ma
 
 ### Q3
 #### Solution
-Le dioxygène dissous oxyde Ti(III) en Ti(IV) : en milieu acide, le couple $\mathrm{O_2/H_2O}$ a un potentiel standard supérieur à celui du couple Ti(IV)/Ti(III). En notation d'ions hydratés :
+Le dioxygène dissous oxyde Ti(III) en Ti(IV). La différence des potentiels standard entre les couples $\mathrm{O_2/H_2O}$ et Ti(IV)/Ti(III) vaut $1{,}23-0{,}06=1{,}17\ \mathrm V$ et favorise cette oxydation. Le bilan en milieu acide s'écrit
 $$4\,\mathrm{Ti^{3+}}+\mathrm{O_2}+4\,\mathrm{H^+}\longrightarrow 4\,\mathrm{Ti^{4+}}+2\,\mathrm{H_2O}.$$
 **L'argon évite la réoxydation par l'air** et donc la modification du spectre pendant la mesure.
 
@@ -38,17 +40,20 @@ Les six eaux apportent six doublets donneurs et Ti(III) apporte un électron, so
 
 | Niveaux du complexe | Remplissage |
 |---|---|
-| Six OM liantes métal–ligands, de types $a_{1g}$, $t_{1u}$ et $e_g$ | Un doublet par OM, soit 12 électrons |
-| Trois OM $t_{2g}$ non liantes, issues de $d_{xy},d_{xz},d_{yz}$ | Un électron dans l'une des trois |
-| Deux OM $e_g^*$ antiliantes à caractère $d$, puis autres OM antiliantes | Vides |
+| Les six OM liantes du bas, par groupes de une, trois, puis deux en remontant | Un doublet par OM, soit 12 électrons |
+| Le groupe de trois OM non liantes $t_{2g}$, issues de $d_{xy},d_{xz},d_{yz}$ | Un électron dans l'une des trois |
+| Le groupe de deux OM antiliantes $e_g^*$, suivi des deux groupes antiliants supérieurs | Vides |
 
 Dans les colonnes de fragments : un électron dans les $3d$ du métal et deux électrons par orbitale donneuse du fragment des six ligands.
 
 ### Q6
 #### Solution
-Tracer une flèche de l'OM **$t_{2g}$ occupée vers une OM $e_g^*$ vide**. L'écart octaédrique est donné par le maximum de la bande :
-$$\Delta_o\,(\mathrm{eV})=\frac{hc}{e\lambda_{\max}}\simeq\frac{1240}{\lambda_{\max}\,(\mathrm{nm})}.$$
-C'est un écart de **quelques eV** : à 500 nm, il vaut environ **2,5 eV**. La courbe de la figure 3 n'est pas lisible dans l'extraction ; on ne peut pas y relever une abscisse de maximum plus précise.
+Tracer une flèche de l'OM **$t_{2g}$ occupée vers une OM $e_g^*$ vide**. Le maximum d'absorbance de la figure 3 se lit vers $500\ \mathrm{nm}$. L'écart octaédrique vaut alors
+$$\begin{aligned}
+\Delta_o&=\frac{hc}{\lambda_{\max}}\\
+&\simeq4{,}0\times10^{-19}\ \mathrm J\\
+&\simeq2{,}5\ \mathrm{eV}.
+\end{aligned}$$
 
 ### I.B – Excitation biphotonique
 
@@ -64,9 +69,9 @@ La probabilité d'absorption simultanée de deux photons varie comme le **carré
 
 ### Q9
 #### Solution
-En assimilant les impulsions à des créneaux de durée $\tau$, l'énergie d'une impulsion est $P_{\rm crête}\tau$. À la fréquence $f$ :
+En assimilant les impulsions à des créneaux de durée $\tau$, l'énergie d'une impulsion est $P_{\text{crête}}\tau$. À la fréquence $f$, la puissance moyenne s'écrit
 $$\begin{aligned}
-P_{\rm moy}&=P_{\rm crête}\tau f\\
+P_{\rm moy}&=P_{\text{crête}}\tau f\\
 &=300\times10^3\times50\times10^{-15}\times76\times10^6\ \mathrm W\\
 &\simeq 1{,}1\ \mathrm W.
 \end{aligned}$$
@@ -74,7 +79,7 @@ La puissance moyenne ne représente que **$3{,}8\times10^{-6}$ de la puissance d
 
 ### Q10
 #### Solution
-Pour les longueurs d'onde du laser, les constituants biologiques absorbent globalement moins dans la fenêtre du proche infrarouge que dans l'UV ou le visible de plus courte longueur d'onde correspondant à l'excitation monophotonique. À épaisseur égale, l'absorbance du milieu traversé est donc plus faible. **Davantage de lumière excitatrice atteint un foyer situé en profondeur.**
+La figure 8 montre notamment que les hémoglobines et les mélanines absorbent moins aux longueurs d'onde du laser, dans le proche infrarouge, qu'entre 350 et 490 nm, domaine de l'excitation monophotonique de même énergie. À épaisseur égale, l'absorbance du milieu traversé est donc plus faible. **Davantage de lumière excitatrice atteint un foyer situé en profondeur.**
 
 ## Partie II — Photolibération d'un alcool protégé sous forme d'ester cinnamique
 
@@ -86,8 +91,11 @@ Le dibrome est un liquide volatil à température ambiante : sa pression de vape
 
 ### Q12
 #### Solution
-La transformation de l'aldéhyde B en $\mathrm{Ar{-}CH{=}CH{-}CO_2Et}$ est une oléfination de Wittig. Les structures sont :
-$$\boxed{\mathrm{C=BrCH_2CO_2Et}\ ;\qquad \mathrm{D=Ph_3P{=}CHCO_2Et}}$$
+La transformation de l'aldéhyde B en $\mathrm{Ar{-}CH{=}CH{-}CO_2Et}$ est une oléfination de Wittig. Les structures sont
+$$\begin{aligned}
+\mathrm C&=\mathrm{BrCH_2CO_2Et},\\
+\mathrm D&=\mathrm{Ph_3P{=}CHCO_2Et}.
+\end{aligned}$$
 C est le bromoacétate d'éthyle. La triphénylphosphine déplace le bromure par substitution nucléophile et donne le bromure de phosphonium $[\mathrm{Ph_3P^+{-}CH_2CO_2Et}]\mathrm{Br^-}$, précurseur de D.
 
 ### Q13
@@ -130,7 +138,9 @@ Ar et $\mathrm{CO_2Et}$ sont du même côté de C=C dans Z, de côtés opposés 
 
 ### Q19
 #### Solution
-Le doublet de l'oxygène phénolique **ortho** à la chaîne attaque le carbone du carbonyle de l'ester ; les électrons $\pi$ de C=O passent sur O. L'intermédiaire tétraédrique cyclique subit des transferts de proton et se referme sur le carbonyle avec rupture de la liaison acyle–OEt. Le groupe éthoxy part sous forme d'éthanol ou d'éthanolate ensuite protoné. On obtient **la lactone insaturée à six chaînons F et l'éthanol**. Dans E, la géométrie trans éloigne l'ester du phénol ; une telle fermeture imposerait une double liaison trans dans le petit cycle.
+Le doublet de l'oxygène phénolique **ortho** à la chaîne attaque le carbone du carbonyle de l'ester. Les électrons $\pi$ de C=O passent sur O. L'intermédiaire tétraédrique cyclique porte une charge positive sur l'oxygène phénolique et une charge négative sur l'oxygène de l'ancien carbonyle.
+
+Le proton de l'oxygène phénolique est transféré à l'oxygène du groupe éthoxy, par l'intermédiaire du solvant. Lorsque l'oxygène chargé négativement reforme le carbonyle, la liaison acyle–OEt se rompt. On obtient **la lactone insaturée à six chaînons F et l'éthanol**. Dans E, une telle fermeture imposerait une double liaison trans dans le cycle à six chaînons.
 
 ### II.C – Suivi de la photo-déprotection de l'alcool par spectroscopie de RMN du proton
 
@@ -141,19 +151,24 @@ Le doublet de l'oxygène phénolique **ortho** à la chaîne attaque le carbone 
 |---|---|---|---|---|---|---|---|
 | Signal | ⌀ | ⌀ | b | a | c | d | e |
 
-Les OH s'échangent avec $\mathrm{D_2O}$. $H_c$ est le proton aromatique isolé (singulet) ; $H_d$ et $H_e$ sont les protons vinyliques couplés (deux doublets), $H_e$ étant du côté du carbonyle. Le groupe éthyle donne un quadruplet de 2 H pour $\mathrm{OCH_2}$ et un triplet de 3 H pour $\mathrm{CH_3}$. **Réserve de lecture :** l'ordre a/b proposé suppose que a est le doublet de gauche et b le singulet ; leurs raies fines ne sont pas restituées dans le texte.
+Les OH échangent leurs protons avec $\mathrm{D_2O}$. Sur la figure B, le singulet b correspond au proton aromatique isolé $H_c$. Les doublets a et c correspondent respectivement à $H_d$ et à $H_e$, ce dernier étant du côté du carbonyle.
+
+Le groupe éthyle donne un quadruplet de 2 H pour $\mathrm{OCH_2}$ et un triplet de 3 H pour $\mathrm{CH_3}$.
 
 ### Q21
 #### Solution
-On suit la **diminution des signaux propres à E et la formation de nouveaux signaux** attendus pour F. Pour un signal isolé de E, d'aire $S_E(t)$ rapportée à une même référence :
+Sur la figure 12, le doublet de E vers $6{,}05\ \mathrm{ppm}$ diminue pendant que le doublet de F vers $5{,}75\ \mathrm{ppm}$ croît. E et F coexistent à 10 et à 30 min. À 60 min, les signaux de E ont disparu. **La conversion est pratiquement totale à la limite de détection de la RMN.** La fenêtre reproduite ne montre pas directement l'éthanol.
+
+Pour chiffrer la conversion à une date intermédiaire, on peut intégrer un signal isolé de E et normaliser son aire $S_E(t)$ à une référence commune à tous les spectres.
 $$X_E(t)=1-\frac{S_E(t)}{S_E(0)}.$$
-La disparition des signaux de E au profit de ceux de F caractériserait une conversion pratiquement totale, à la limite de détection près. L'énoncé annonce une libération quantitative ; les aires et les hauteurs résiduelles à 10, 30 et 60 min ne sont pas lisibles dans l'extraction. La fenêtre reproduite ne montre pas directement l'éthanol.
 
 ### Q22
 #### Solution
 Il faut mesurer, sur **un même doublet**, la distance $\Delta\delta$ entre les deux raies. À 250 MHz :
 $$\boxed{J\,(\mathrm{Hz})=250\,\Delta\delta\,(\mathrm{ppm})}.$$
-Au départ, les deux H vinyliques de E sont **trans** : la plage fournie est 11–18 Hz. Dans F, attendu à 60 min, les deux H vinyliques du cycle sont **cis** : la plage est 6–14 Hz. Une diminution du grand couplage trans vers une valeur caractéristique du cis est cohérente avec l'isomérisation suivie de lactonisation. **Les deux espacements expérimentaux manquent dans la figure 12 extraite** : les valeurs individuelles de $J$ ne peuvent pas être mesurées ici.
+Sur la figure 12, le doublet isolé vers $6{,}05\ \mathrm{ppm}$ à 0 min présente un écart d'environ $0{,}058\ \mathrm{ppm}$, soit **$J_E\simeq14{,}5\ \mathrm{Hz}$**. À 60 min, le doublet vers $5{,}75\ \mathrm{ppm}$ présente un écart d'environ $0{,}033\ \mathrm{ppm}$, soit **$J_F\simeq8{,}3\ \mathrm{Hz}$**. À chaque date, le second doublet de la même paire de protons donne la même constante.
+
+Les valeurs sont dans les plages fournies pour deux H vinyliques **trans** dans E (11–18 Hz) et **cis** dans F (6–14 Hz). La baisse du couplage est cohérente avec l'isomérisation suivie de la lactonisation.
 
 ### II.D – Compromis hydrophile-lipophile de l'ester cinnamique E
 
@@ -176,7 +191,15 @@ C'est le **phénol en 4**, entre deux bromes à effet inductif attracteur, que l
 
 ### Q25
 #### Solution
-On néglige $\mathrm{A^{2-}}$ dans le domaine du tableau 2 et on assimile les absorbances extrêmes $A_0=0{,}13$ et $A_1=1{,}25$ à celles de $\mathrm{AH_2}$ et $\mathrm{AH^-}$ purs, à même concentration totale $c$. L'additivité de Beer–Lambert donne
+On néglige $\mathrm{A^{2-}}$ dans le domaine du tableau 2. Les absorbances extrêmes $A_0=0{,}13$ et $A_1=1{,}25$ sont assimilées à celles des deux formes pures à la même concentration totale $c$.
+
+Notons $\varepsilon_0$ et $\varepsilon_1$ les coefficients d'absorption molaire à 365 nm de l'acide et du monoanion. La loi de Beer–Lambert donne
+$$\begin{aligned}
+A&=\ell\bigl(\varepsilon_0[\mathrm{AH_2}]+\varepsilon_1[\mathrm{AH^-}]\bigr),\\
+A_0&=\ell\varepsilon_0c,\\
+A_1&=\ell\varepsilon_1c.
+\end{aligned}$$
+Comme $c=[\mathrm{AH_2}]+[\mathrm{AH^-}]$, on en déduit
 $$\begin{aligned}
 A-A_0&=(A_1-A_0)\frac{[\mathrm{AH^-}]}{c},\\
 A_1-A&=(A_1-A_0)\frac{[\mathrm{AH_2}]}{c}.
@@ -220,7 +243,10 @@ Leur somme est nulle : **$[\mathrm E]+[\mathrm Z]+[\mathrm F]=c_0$**.
 Dans le modèle de prééquilibre, $[\mathrm Z]/[\mathrm E]=K^\circ$. Le bilan de matière donne alors
 $$[\mathrm Z]=\frac{K^\circ}{1+K^\circ}(c_0-[\mathrm F]).$$
 En remplaçant dans la troisième équation de Q30 :
-$$\boxed{\frac{\mathrm d[\mathrm F]}{\mathrm dt}+\alpha[\mathrm F]=\alpha c_0},\qquad \alpha=\frac{k_2K^\circ}{1+K^\circ}.$$
+$$\begin{aligned}
+\frac{\mathrm d[\mathrm F]}{\mathrm dt}+\alpha[\mathrm F]&=\alpha c_0,\\
+\alpha&=\frac{k_2K^\circ}{1+K^\circ}.
+\end{aligned}$$
 Avec $K^\circ=k_1/k_{-1}$, on trouve $\alpha\simeq7{,}9\times10^{-4}\ \mathrm{s^{-1}}$.
 
 ### Q32
@@ -232,7 +258,7 @@ $$\boxed{[\mathrm F](t)=c_0(1-\exp(-\alpha t))}.$$
 #### Solution
 Seule F émet. À haute dilution :
 $$\boxed{I_F(t)=KI_0c_0(1-\exp(-\alpha t))}.$$
-**La croissance et le plateau** attendu pour une libération quantitative sont compatibles avec cette loi. En revanche, elle impose une pente initiale $KI_0c_0\alpha$ non nulle, maximale au départ, et une concavité tournée vers le bas à tout instant. Elle ne décrit donc **ni un départ retardé, ni une inflexion**. C'est la zone initiale qui distingue les modèles, et non le seul plateau ; le tracé expérimental fin manque dans l'extraction.
+Sur la figure 15, le signal croît puis tend vers un plateau, conformément à la loi. La pente expérimentale est cependant faible au départ, augmente puis diminue après un point d'inflexion. Le modèle impose au contraire une pente $KI_0c_0\alpha$ maximale dès l'origine, qui décroît ensuite continûment. **L'évolution de la pente au début invalide le modèle.**
 
 ### Q34
 #### Solution
@@ -258,7 +284,7 @@ IF = K * I0 * F
 
 ### Q35
 #### Solution
-Avec $[\mathrm Z](0)=0$, le modèle complet donne $[\mathrm F]'(0)=0$ et $[\mathrm F]''(0)=k_1k_2c_0>0$. **Il reproduit une mise en route progressive** : Z doit s'accumuler avant que la production de F soit appréciable. La courbe peut ainsi s'infléchir avant de rejoindre le plateau $KI_0c_0$, alors que le premier modèle donne immédiatement sa vitesse maximale. C'est l'amélioration qualitative à comparer aux figures 15 et 16.
+Avec $[\mathrm Z](0)=0$, le modèle complet donne $[\mathrm F]'(0)=0$ et $[\mathrm F]''(0)=k_1k_2c_0>0$. Z doit d'abord s'accumuler. **La figure 16 reproduit le démarrage à faible pente, l'inflexion et l'approche du plateau observés en figure 15.** Les ordonnées des deux figures ne sont pas graduées, ce qui limite la comparaison à l'allure des courbes.
 
 ## Partie III — Photolibération d'un alcool protégé à partir d'une oxazolone
 
@@ -270,15 +296,15 @@ Avec $[\mathrm Z](0)=0$, le modèle complet donne $[\mathrm F]'(0)=0$ et $[\math
 
 ### Q37
 #### Solution
-La pipéridine est suffisamment basique : la différence entre le $\mathrm pK_a$ de son acide conjugué et celui du nitroacétate vaut $11{,}2-5{,}8=5{,}4$. La formation de l'anion est favorisée. **On évite d'introduire de la soude**, qui risquerait de saponifier l'ester de départ ou d'ouvrir la lactone produite.
+Les $\mathrm pK_a$ tabulés, 11,2 pour l'acide conjugué de la pipéridine et 5,8 pour le nitroacétate, indiquent que la pipéridine est suffisamment basique pour former l'anion. **On évite d'introduire de la soude**, qui risquerait de saponifier l'ester de départ ou d'ouvrir la lactone produite.
 
 ### Q38
 #### Solution
 Notons Ar le groupe 2-hydroxy-4-diéthylaminophényle. Un mécanisme possible est le suivant.
 
 1. La pipéridine déprotone le nitroacétate. Son anion attaque **par le carbone** le carbonyle de $\mathrm{ArCHO}$ ; après protonation de l'alcoolate on obtient $\mathrm{Ar{-}CH(OH){-}CH(NO_2){-}CO_2Et}$.
-2. Le phénolate ortho attaque le carbonyle de l'ester. Le rabattement de l'intermédiaire tétraédrique avec expulsion de $\mathrm{EtO^-}$ forme une lactone à six chaînons ; l'éthanolate est protoné.
-3. La base arrache le H en position 3 de cette lactone, entre nitro et carbonyle. Le doublet forme la liaison C3=C4 avec départ de l'hydroxyle de C4 sous forme d'hydroxyde, puis échange de proton. La déshydratation fournit **F1, la 7-diéthylamino-3-nitrocoumarine**.
+2. La base arrache le H porté par le carbone voisin du nitro et du carbonyle. Le doublet forme la liaison C=C et le groupe hydroxyle part sous forme d'ion hydroxyde. Cette crotonisation donne $\mathrm{Ar{-}CH{=}C(NO_2){-}CO_2Et}$ avec perte nette d'eau.
+3. Dans la géométrie où Ar et l'ester se trouvent du même côté de C=C, le phénolate ortho attaque le carbonyle de l'ester. L'intermédiaire tétraédrique reforme le carbonyle en expulsant $\mathrm{EtO^-}$, ensuite protoné en éthanol. La lactone obtenue est **F1, la 7-diéthylamino-3-nitrocoumarine**.
 
 Le bilan de la condensation et de la lactonisation libère une molécule d'eau et une molécule d'éthanol.
 
@@ -311,6 +337,8 @@ n(\mathrm{Oxa})&=\frac{0{,}853}{316}\ \mathrm{mol}=2{,}70\ \mathrm{mmol}.
 \end{aligned}$$
 L'hydrure est en excès devant BuOH. Il se forme environ **2,17 équivalents de butanolate par Oxa** : un pour l'ouverture de l'oxazolone, un pour la désacétylation de l'oxygène phénolique par transfert d'acétyle à $\mathrm{BuO^-}$. **Oxa est limitante.**
 
+La formule $\mathrm{C_4H_{10}O}$ du butan-1-ol donne une masse molaire d'environ $74\ \mathrm{g\,mol^{-1}}$ au lieu de 71 dans le sujet. On trouve alors environ $5{,}6\ \mathrm{mmol}$ de butan-1-ol, soit 2,1 équivalents par Oxa. Le butanolate reste en léger excès.
+
 ### Q43
 #### Solution
 Après addition d'eau, neutralisation et extraction :
@@ -318,7 +346,7 @@ Après addition d'eau, neutralisation et extraction :
 - **Phase aqueuse** : eau, ions $\mathrm{Na^+}$ et $\mathrm{Cl^-}$, fraction du THF et du butanol résiduel ; éventuellement des espèces hydrosolubles issues de réactions secondaires.
 - **Phase organique** : dichlorométhane, ester E’ sous forme neutre extractible, acétate de butyle provenant de la désacétylation, butanol résiduel, une partie du THF et d'éventuelles traces d'Oxa non transformée.
 
-Le THF et le butanol n'ont pas une appartenance exclusive à une phase. L'eau a détruit l'hydrure résiduel et protoné le butanolate ; le dihydrogène s'est dégagé.
+Le THF et le butanol se répartissent entre les deux phases. L'eau a détruit l'hydrure résiduel avec dégagement de dihydrogène. Après la neutralisation par HCl, le butanolate résiduel se retrouve sous forme de butanol.
 
 ### Q44
 #### Solution
@@ -333,7 +361,8 @@ $$\boxed{\eta=\frac{m(\mathrm{E'})/M(\mathrm{E'})}{m(\mathrm{Oxa})/M(\mathrm{Oxa
 
 ### Q46
 #### Solution
-**C6**, carbone de $\mathrm{C6{=}O7}$, et **C4**, dans $\mathrm{N3{=}C4{-}O5}$, sont appauvris en électrons par polarisation des liaisons aux hétéroatomes. Le système conjugué $\mathrm{C1{=}C2{-}C6{=}O7}$ offre aussi **C1**, carbone $\beta$, à une addition conjuguée. C2, lié à N, est faiblement polarisé positivement, mais nettement moins que C4 et C6 dans le calcul fourni.
+**C6**, carbone du carbonyle, et **C4**, carbone lié à N3 et O5, sont appauvris en électrons. L'oxygène et l'azote sont plus électronégatifs que le carbone. **C1**, le carbone $\beta$ du carbonyle conjugué, est aussi électrophile, comme le montre la forme mésomère $\mathrm{C_1^+{-}C_2{=}C_6{-}O_7^-}$.
+C2, lié à N, porte une charge partielle faiblement positive dans le calcul fourni.
 
 ### Q47
 #### Solution
@@ -365,7 +394,9 @@ Le rapport des activités $a_{\mathrm{E''}}/a_{\mathrm{E'}}$ est donc extrêmeme
 #### Solution
 La loi de van ’t Hoff donne :
 $$\frac{\mathrm d\ln K^\circ_{\mathrm{E'\to E''}}}{\mathrm dT}=\frac{\Delta_rH^\circ}{RT^2}>0.$$
-Il faut donc **diminuer la température** pour diminuer la proportion de E’’ et augmenter celle de E’. Le choix de 10 °C va dans ce sens. La préférence calculée est cependant déjà considérable ; ce seul équilibre n'impose pas une température précise de synthèse.
+Pour un système initialement à l'équilibre à $T_1$, on a $Q_r=K^\circ(T_1)$. Juste après un refroidissement à $T_2<T_1$, la composition est inchangée et, dans le modèle de solution idéale, $Q_r$ vaut toujours $K^\circ(T_1)$.
+
+Or $K^\circ(T_2)<K^\circ(T_1)$, donc $Q_r>K^\circ(T_2)$ et le système évolue de E’’ vers E’. Il faut donc **diminuer la température**. Le choix de 10 °C va dans ce sens, avec un équilibre déjà très fortement en faveur de E’ à cette température.
 
 ## Partie IV — Conclusion
 

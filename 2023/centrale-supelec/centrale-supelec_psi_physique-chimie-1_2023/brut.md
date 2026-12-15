@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve comporte 45 questions en trois parties largement indépendantes : fonctionnement électrochimique et échauffement d’un accumulateur 18650 ; évacuation de la chaleur d’un ensemble d’accumulateurs ; alimentation d’un véhicule par des panneaux solaires et conversion de tension. Certaines courbes ne sont pas visibles dans l’extraction : on distingue ci-dessous les calculs numériques possibles des résultats qui nécessitent une lecture graphique.
+L’épreuve comporte 45 questions en trois parties largement indépendantes : fonctionnement électrochimique et échauffement d’un accumulateur 18650 ; évacuation de la chaleur d’un ensemble d’accumulateurs ; alimentation d’un véhicule par des panneaux solaires et conversion de tension.
 
 ## Partie I — Étude d’un accumulateur Li-ion
 
@@ -57,7 +59,7 @@ On utilise un **potentiostat** avec une électrode de travail constituée du mat
 ### Q6
 #### Solution
 
-Notons $E'=E-E^\circ_{\mathrm{Li^+/Li}}$. Pour le phosphate, à activité unitaire des ions lithium, le potentiel d’équilibre sur cet axe vaut $0{,}6-(-3{,}0)=3{,}6\ \mathrm V$. Le courant positif de la portion (a) est compatible avec la **désinsertion anodique du lithium** :
+Notons $E'=E-E^\circ_{\mathrm{Li^+/Li}}$. Pour le phosphate, à activité unitaire des ions lithium, le potentiel d’équilibre sur cet axe vaut $0{,}6-(-3{,}0)=3{,}6\ \mathrm V$. Sur la figure 2, la portion (a) apparaît vers $3{,}5\ \mathrm V$. Son courant positif est compatible avec la **désinsertion anodique du lithium** :
 
 $$\boxed{\mathrm{LiFePO_4}\longrightarrow
 \mathrm{Li}_{0{,}4}\mathrm{FePO_4}+0{,}6\,\mathrm{Li^+}+0{,}6\,e^-}$$
@@ -65,7 +67,7 @@ $$\boxed{\mathrm{LiFePO_4}\longrightarrow
 ### Q7
 #### Solution
 
-La limite supérieure d’inertie de l’EPC correspond à $E'=2{,}1-(-3{,}0)=5{,}1\ \mathrm V$. À ces potentiels, **l’oxydation du solvant** peut donner un courant anodique important : c’est le mur d’oxydation, distinct de la passivation de la portion (b).
+La limite supérieure d’inertie de l’EPC correspond à $E'=2{,}1-(-3{,}0)=5{,}1\ \mathrm V$, proche du début de la montée (c) vers $5{,}0\ \mathrm V$ sur la figure 2. À ces potentiels, **l’oxydation du solvant** peut donner un courant anodique important : c’est le mur d’oxydation, distinct de la passivation de la portion (b).
 
 ### Q8
 #### Solution
@@ -78,14 +80,14 @@ $$E'_{\rm eq}=E^\circ_{\mathrm{Li^+/LiC_6}}-E^\circ_{\mathrm{Li^+/Li}}
 On trouve $E'_{\rm eq}=0{,}10+0{,}059\log_{10}4$, soit **environ $0{,}14\ \mathrm V$**. Allure de la branche d’insertion seule, pour un transport conduisant à un palier :
 
 ```text
- j
- 0  ───────────────────────────●────→ E′
-                              /  E′éq
-                            _/
- −jlim  ───────────────────´
+       j ↑
+       0 ┼──────────────────────●────→ E′
+         │                     ╱  E′éq
+         │                   ╭╯
+  −|jlim|├───────────────────╯
 ```
 
-Le courant devient négatif dès que le potentiel descend sous le potentiel d’équilibre, sans surtension d’activation notable pour le système rapide. À transport identique, $|j_{\rm lim}|$ est proportionnel à $C_0$ : **une concentration élevée autorise un courant d’insertion plus intense avant limitation par le transport**. La réduction de l’EPC peut se superposer à cette branche vers $E'=0\ \mathrm V$ et en deçà.
+Le courant devient négatif dès que le potentiel descend sous le potentiel d’équilibre, sans surtension d’activation notable pour le système rapide. Au palier, la concentration de $\mathrm{Li^+}$ est presque nulle à la surface. La loi de Fick donne alors un flux d’ions de l’ordre de $DC_0/\delta$, où $D$ est le coefficient de diffusion et $\delta$ l’épaisseur de la couche de diffusion. Comme un électron est échangé par ion, $|j_{\rm lim}|\simeq\mathcal F DC_0/\delta$. **Une concentration élevée autorise donc un courant limite plus intense** à conditions de transport identiques. La réduction de l’EPC peut se superposer à cette branche vers $E'=0\ \mathrm V$ et en deçà.
 
 **I.C — Échauffement d’un accumulateur**
 
@@ -131,7 +133,7 @@ Le signe négatif traduit une **combustion exothermique**.
 ### Q13
 #### Solution
 
-Le retour vers la température ambiante après le pic, mentionné en Q14, implique une perte de chaleur vers l’extérieur après la réaction. Le calorimètre **n’est pas parfaitement calorifugé**.
+Après le pic, la figure 4 montre un retour progressif vers la température ambiante. L’ensemble perd de la chaleur vers l’extérieur après la réaction. Le calorimètre **n’est pas parfaitement calorifugé**.
 
 ### Q14
 #### Solution
@@ -140,7 +142,9 @@ Soient $t_m$ l’instant du maximum, $T_m$ la température maximale et $T_\infty
 
 $$T(t_{1/e})=T_\infty+\frac{T_m-T_\infty}{e}.$$
 
-Le temps caractéristique est **$\tau=t_{1/e}-t_m$**. Si la durée de la montée brutale est très inférieure à $\tau$, les pertes sont négligeables pendant cette montée : **l’explosion est alors assimilable à une transformation adiabatique**, non le refroidissement ultérieur. Le tracé de la figure 4 manque dans l’extraction ; les graduations seules ne permettent pas de chiffrer $\tau$.
+Sur la figure 4, le maximum d’environ $900\ ^\circ\mathrm C$ est atteint vers $138\ \mathrm{min}$. Avec une ambiante voisine de $25\ ^\circ\mathrm C$, le seuil est proche de $347\ ^\circ\mathrm C$ et la courbe le franchit vers $156\ \mathrm{min}$. Le temps caractéristique vaut **$\tau=t_{1/e}-t_m\simeq18\ \mathrm{min}$**.
+
+La montée brutale paraît verticale à l’échelle du tracé. Sa durée est très inférieure à $\tau$, ce qui permet de traiter **l’explosion comme adiabatique**.
 
 ### Q15
 #### Solution
@@ -149,7 +153,7 @@ Posons $q=-\Delta_rH^\circ>0$ et $T_0=402{,}15\ \mathrm K$ au déclenchement. Se
 
 $$\boxed{n=\frac{mc_p}{q}(T_m-T_0)}$$
 
-Le coefficient est de $6{,}66\times10^{-5}\ \mathrm{mol\,K^{-1}}$. Une hausse **globale** de l’ordre des $900\ \mathrm K$ évoqués pour l’échauffement local représenterait environ $6\times10^{-2}\ \mathrm{mol}$. Ce n’est pas une lecture expérimentale : il faut l’ordonnée du pic de la figure 4 pour estimer la quantité propre à l’essai.
+La figure 4 donne un pic d’environ $900\ ^\circ\mathrm C$. L’élévation depuis le déclenchement à $129\ ^\circ\mathrm C$ vaut donc environ $771\ \mathrm K$. Avec $mc_p\simeq33{,}2\ \mathrm{J\,K^{-1}}$ et $q=4{,}988\times10^5\ \mathrm{J\,mol^{-1}}$, on obtient **$n\simeq5{,}1\times10^{-2}\ \mathrm{mol}$**.
 
 ### Q16
 #### Solution
@@ -160,7 +164,9 @@ L’enceinte contient initialement $n_i=P_iV_0/(RT_i)\simeq6{,}06\times10^{-3}\ 
 
 $$\boxed{n_{\rm lim}(T_f)=\frac{1}{5}\left(\frac{p_{\rm lim}V_0}{RT_f}-n_i\right)}.$$
 
-On peut aussi déterminer **le seuil adiabatique depuis $T_0$**, sans lecture graphique : la température est alors elle-même fixée par la quantité consommée. Avec $b=q/C_{\rm acc}\simeq1{,}50\times10^4\ \mathrm{K\,mol^{-1}}$, on a $T_f=T_0+bn$. L’équation du seuil est
+En prenant pour $T_f$ le pic expérimental, soit environ $1173\ \mathrm K$, on obtient **$n_{\rm lim}(T_f)\simeq2{,}2\times10^{-2}\ \mathrm{mol}$**.
+
+Pour prédire **le seuil adiabatique depuis $T_0$** lorsque la quantité consommée détermine aussi la température, on pose $b=q/C_{\rm acc}\simeq1{,}50\times10^4\ \mathrm{K\,mol^{-1}}$. On a alors $T_f=T_0+bn$. L’équation du seuil est
 
 $$(n_i+5n_{\rm lim})(T_0+bn_{\rm lim})=\frac{p_{\rm lim}V_0}{R}.$$
 
@@ -169,7 +175,7 @@ Sa racine positive pour $p_{\rm lim}=7{,}5\times10^6\ \mathrm{Pa}$ et $V_0=1{,}5
 ### Q17
 #### Solution
 
-Dans le modèle adiabatique fermé, un échauffement de plus de $858-402\simeq456\ \mathrm K$ dû à (I.3) suffirait pour franchir le seuil de pression. La **vanne de sécurité** permet d’évacuer du gaz en cas de surpression et de protéger l’enceinte contre la rupture. Le transducteur mesure la pression mais ne la limite pas.
+La quantité estimée en Q15 dépasse les seuils de Q16. Au pic mesuré, la loi des gaz parfaits donnerait environ $170\ \mathrm{bar}$ si l’enceinte restait fermée, au-delà des $75\ \mathrm{bar}$ admissibles. La **vanne de sécurité** permet d’évacuer du gaz en cas de surpression et de protéger l’enceinte contre la rupture. Le transducteur indique la pression.
 
 **I.D — Emballement thermique**
 
@@ -178,9 +184,9 @@ Dans le modèle adiabatique fermé, un échauffement de plus de $858-402\simeq45
 
 La quantité d’acide restante vaut $n=n_0(1-\alpha_{\rm diss})$. À volume constant, la vitesse volumique de disparition, positive, est
 
-$$\boxed{v_{\rm disp}=-\frac{1}{V}\frac{dn}{dt}
-=\frac{n_0}{V}\frac{d\alpha_{\rm diss}}{dt}
-=k\frac{n_0}{V}(1-\alpha_{\rm diss})}.$$
+$$\boxed{v_{\rm disp}=-\frac{1}{V}\frac{dn}{dt}=k\frac{n_0}{V}(1-\alpha_{\rm diss})}.$$
+
+En dérivant $n=n_0(1-\alpha_{\rm diss})$, on a aussi $v_{\rm disp}=(n_0/V)\,d\alpha_{\rm diss}/dt$.
 
 ### Q19
 #### Solution
@@ -194,7 +200,7 @@ $A$ est le facteur préexponentiel et $T$ est en kelvins. Pour $E_a>0$, une él�
 ### Q20
 #### Solution
 
-Pour $d\xi=n_0\,d\alpha_{\rm diss}$, l’étape chimique isotherme et isobare donne $dH_{\rm chim}=\Delta_rH\,n_0\,d\alpha_{\rm diss}$. L’échauffement isobare à composition fixée donne $dH_{\rm th}=C\,dT$. Dans le modèle isobare adiabatique, sans autre travail que celui de pression, leur somme est nulle. Les Q18 et Q19 conduisent à
+Pour $d\xi=n_0\,d\alpha_{\rm diss}$, l’étape chimique isotherme et isobare donne $dH_{\rm chim}=\Delta_rH\,n_0\,d\alpha_{\rm diss}$. L’échauffement isobare à composition fixée donne $dH_{\rm th}=C\,dT$. Dans le modèle isobare adiabatique, sans autre travail que celui de pression, leur somme est nulle. On suppose $C$ et $\Delta_rH$ constants sur l’intervalle étudié. Les Q18 et Q19 conduisent à
 
 $$\boxed{\frac{dT}{dt}=\beta(1-\alpha_{\rm diss})\exp\left(-\frac{E_a}{RT}\right)}$$
 
@@ -216,7 +222,7 @@ Si $s$ est la pente numérique de la droite sur les axes de la figure 5, alors
 
 $$\boxed{\frac{E_a}{\mathrm{kJ\,mol^{-1}}}=-8{,}31\,s}.$$
 
-Il faut mesurer $s=\Delta Y/\Delta X$ sur la droite. Ni la droite ni ses points ne sont visibles dans l’extraction ; **la valeur numérique de $E_a$ ne découle pas des bornes des axes**.
+La tendance de la figure 5 passe près des points $(1{,}90\,;\,6{,}1)$ et $(2{,}15\,;\,0{,}9)$. On lit une pente $s\simeq(0{,}9-6{,}1)/(2{,}15-1{,}90)\simeq-21$, d’où **$E_a\simeq1{,}7\times10^2\ \mathrm{kJ\,mol^{-1}}$**.
 
 ## Partie II — Contrôle thermique d’un ensemble d’éléments
 
@@ -265,16 +271,16 @@ $$T(0)-T_{\rm ext}=(T_l-T_{\rm ext})\left(1-\frac{1}{\cosh(L/H)}\right).$$
 - À $h_{cc}$ fixé, augmenter $\lambda$ augmente $H$ sans changer $T_l$ : les extrémités refroidissent une plus grande longueur, le maximum et l’écart de température diminuent.
 - À $\lambda$ fixé, augmenter $h_{cc}$ renforce l’évacuation latérale et abaisse le niveau de température. $T_l$ se rapproche de $T_{\rm ext}$ ; $H$ diminue, de sorte que l’influence propre des extrémités est plus localisée.
 
-Parmi les valeurs proposées, **$\lambda=10\ \mathrm{W\,m^{-1}K^{-1}}$** dans la première série et **$h_{cc}=100\ \mathrm{W\,m^{-2}K^{-1}}$** dans la seconde sont les choix les plus favorables à la limitation de la surchauffe et de l’écart centre-bords. La température moyenne absolue dépend aussi de $T_{\rm ext}$.
+Parmi les valeurs proposées, **$\lambda=10\ \mathrm{W\,m^{-1}K^{-1}}$** dans la première série et **$h_{cc}=100\ \mathrm{W\,m^{-2}K^{-1}}$** dans la seconde sont les choix les plus favorables à la limitation de la surchauffe et de l’écart centre-bords. Sur la figure 7, le premier choix ramène cet écart vers $1{,}5\ \mathrm K$, sous l’objectif de $10\ \mathrm K$, tandis que le second laisse un écart d’environ $20\ \mathrm K$. La température moyenne absolue dépend aussi de $T_{\rm ext}$.
 
 **II.B — Étude sur banc d’essai**
 
 ### Q28
 #### Solution
 
-On interprète l’agencement comme un réseau carré de cylindres tangents, et $d_{\rm écoulement}$ comme la largeur de l’interstice sur la diagonale entre deux cylindres opposés. Les centres sont distants de $\sqrt2\,d$ ; il faut retrancher deux rayons :
+On interprète l’agencement comme un réseau carré de cylindres tangents, et $d_{\text{écoulement}}$ comme la largeur de l’interstice sur la diagonale entre deux cylindres opposés. Les centres sont distants de $\sqrt2\,d$ ; il faut retrancher deux rayons :
 
-$$\boxed{d_{\rm écoulement}=(\sqrt2-1)d\simeq7{,}5\ \mathrm{mm}}.$$
+$$\boxed{d_{\text{écoulement}}=(\sqrt2-1)d\simeq7{,}5\ \mathrm{mm}}.$$
 
 C’est le diamètre du cercle inscrit entre quatre éléments, non le diamètre d’un cercle de même aire que l’interstice.
 
@@ -294,7 +300,7 @@ $$\boxed{v=\frac{Q_{V,e}}{S_{\rm libre}}\simeq8{,}9\ \mathrm{m\,s^{-1}}}.$$
 
 Avec la longueur caractéristique de Q28,
 
-$$\boxed{\mathrm{Re}=\frac{v\,d_{\rm écoulement}}{\nu}\simeq4{,}1\times10^3}.$$
+$$\boxed{\mathrm{Re}=\frac{v\,d_{\text{écoulement}}}{\nu}\simeq4{,}1\times10^3}.$$
 
 Au regard des ordres de grandeur des seuils en écoulement interne, **un régime turbulent est plausible**, à proximité de la zone de transition. Le seuil précis dépend de la géométrie du passage.
 
@@ -321,9 +327,9 @@ La valeur avant arrondi est d’environ $147\ \mathrm W$, du pack vers l’air.
 ### Q33
 #### Solution
 
-On compte les surfaces latérales balayées par l’air, en négligeant les bases et les zones de contact : $S_{\rm éch}=N\pi dh\simeq0{,}529\ \mathrm{m^2}$. La température moyenne de l’air est $\bar\theta=22{,}75\ ^\circ\mathrm C$. Par la loi de Newton,
+On compte les surfaces latérales balayées par l’air, en négligeant les bases et les zones de contact : $S_{\text{éch}}=N\pi dh\simeq0{,}529\ \mathrm{m^2}$. La température moyenne de l’air est $\bar\theta=22{,}75\ ^\circ\mathrm C$. Par la loi de Newton,
 
-$$\boxed{h_{cc}=\frac{\mathcal P}{S_{\rm éch}(\theta_{\rm pack}-\bar\theta)}
+$$\boxed{h_{cc}=\frac{\mathcal P}{S_{\text{éch}}(\theta_{\rm pack}-\bar\theta)}
 \simeq38\ \mathrm{W\,m^{-2}K^{-1}}}.$$
 
 ### Q34
@@ -336,7 +342,7 @@ $$\boxed{h_{cc}=\frac{\mathcal P}{S_{\rm éch}(\theta_{\rm pack}-\bar\theta)}
 
 La puissance mécanique communiquée au fluide pour compenser la perte de charge vaut $\Delta P\,Q_{V,e}$. Avec $\Delta P=10^3\ \mathrm{Pa}$ et $\eta=0{,}60$ :
 
-$$\boxed{P_{\rm élec}=\frac{\Delta P\,Q_{V,e}}{\eta}\simeq37\ \mathrm W}.$$
+$$\boxed{P_{\text{élec}}=\frac{\Delta P\,Q_{V,e}}{\eta}\simeq37\ \mathrm W}.$$
 
 Cette consommation représente environ **un quart de la puissance thermique évacuée** : le coût énergétique de la ventilation n’est pas négligeable.
 
@@ -353,7 +359,7 @@ $$\eta_{\rm pv}S_{\rm pv}G_{\max}=\tfrac12 C_x\rho_{\rm air}S_fv_{\max}^3.$$
 
 $$\boxed{v_{\max}=\left(\frac{2\eta_{\rm pv}S_{\rm pv}G_{\max}}{C_x\rho_{\rm air}S_f}\right)^{1/3}}.$$
 
-Rapportée au haut de l’échelle de la figure, cette estimation s’écrit $v_{\max}\simeq54\,(G_{\max}/(800\ \mathrm{W\,m^{-2}}))^{1/3}\ \mathrm{km\,h^{-1}}$. **Dans ce modèle, $54\ \mathrm{km\,h^{-1}}$ est une borne supérieure** si le profil tient dans le cadre gradué ; le tracé manque pour lire le maximum effectif de la journée type.
+La figure 12 donne $G_{\max}\simeq750\ \mathrm{W\,m^{-2}}$ vers $10\ \mathrm h\ 15$ UTC, soit environ $1{,}1\ \mathrm{kW}$ de puissance solaire convertie. On estime ainsi **$v_{\max}\simeq14{,}6\ \mathrm{m\,s^{-1}}$**, soit environ **$53\ \mathrm{km\,h^{-1}}$**.
 
 **III.B — Conversion de puissance**
 
@@ -381,7 +387,9 @@ $$\boxed{i_L(t)=i_{L,\min}+\frac{V_{ps}}{L}t}.$$
 ### Q39
 #### Solution
 
-Le condensateur se décharge seul dans $R$, avec $v_s(t)=v_s(0)\exp[-t/(RC)]$. **Le temps caractéristique est $\tau=RC$.** La variation relative est faible pendant la phase active si $\alpha T\ll RC$. Une condition suffisante indépendante du rapport cyclique est **$C\gg T/R$**.
+En phase active, le condensateur se décharge seul dans $R$, avec $v_s(t)=v_s(0)\exp[-t/(RC)]$. **Le temps caractéristique est $\tau=RC$.** La variation relative est faible pendant cette phase si $\alpha T\ll RC$.
+
+Dans l’autre phase, la diode fournit un courant positif ou nul à la sortie. La tension décroît donc au plus aussi vite qu’en décharge libre. En régime périodique, la chute relative du maximum au minimum suivant est ainsi au plus $1-\exp[-T/(RC)]$. Une condition suffisante est **$C\gg T/R$**.
 
 **III.B.2) Phase de roue libre : $\alpha T\leq t<T$**
 
@@ -419,11 +427,17 @@ $$\boxed{\Delta i_L=\frac{(v_s-V_{ps})(1-\alpha)T}{L}}.$$
 ### Q43
 #### Solution
 
-Le courant est **triangulaire et continu**. Le chronogramme sur deux périodes s’obtient en reliant par des segments les points suivants :
+Le courant est **triangulaire et continu**. Il monte pendant $\alpha T$ puis descend pendant $(1-\alpha)T$ à chaque période. Le chronogramme suivant est schématique.
 
-| $t$ | $0$ | $\alpha T$ | $T$ | $(1+\alpha)T$ | $2T$ |
-|---|---:|---:|---:|---:|---:|
-| $i_L$ | $i_{L,\min}$ | $i_{L,\max}$ | $i_{L,\min}$ | $i_{L,\max}$ | $i_{L,\min}$ |
+```text
+       iL ↑
+  iL,max  │           ●                   ●
+          │        ╱    ╲              ╱    ╲
+          │     ╱          ╲        ╱          ╲
+  iL,min  ●                   ●                   ●
+          └───────────┬───────┬───────────┬───────┬──→ t
+          0           αT      T           T+αT    2T
+```
 
 ### Q44
 #### Solution
@@ -439,7 +453,7 @@ $$\boxed{\langle v_s\rangle=\frac{V_{ps}}{1-\alpha}}.$$
 ### Q45
 #### Solution
 
-Pour $0<\alpha<1$, la tension de sortie est supérieure à celle du panneau : **le hacheur est survolteur**. Pour viser $350\ \mathrm V$ avec $72\ \mathrm V$ en entrée :
+Le transistor commute périodiquement entre ouverture et fermeture, d’où le terme **hacheur**. Pour $0<\alpha<1$, le gain en tension dépasse l’unité et le hacheur est **survolteur**. Pour viser $350\ \mathrm V$ avec $72\ \mathrm V$ en entrée :
 
 $$\boxed{\alpha=1-\frac{V_{ps}}{\langle v_s\rangle}\simeq0{,}794}.$$
 

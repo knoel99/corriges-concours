@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette étude de cas d’économie et gestion hôtelière (22-HREGHME1, 11 mai 2022, 4 h, coefficient 16) suit Noéline Perbet, cheffe de la brasserie Fleur de Sel à Aurillac. Après une fermeture administrative de cinq mois et demi en 2021, elle évalue ses résultats et étudie l’installation, au 1er janvier 2023, d’un distributeur automatique de plats cuisinés.
@@ -181,7 +183,7 @@ La progression de la vente à emporter pendant la crise et ces évolutions de pl
 
 #### Solution
 
-**La location préserve la trésorerie au démarrage.** Le paiement est réparti dans le temps par des loyers mensuels connus. Le bailleur conserve la propriété du distributeur. Fleur de Sel finance l’usage du matériel en réglant les loyers et préserve la possibilité de mobiliser ses fonds pour d’autres besoins.
+**La location préserve la trésorerie au démarrage.** Le paiement est réparti dans le temps par des loyers mensuels connus. Le bailleur conserve la propriété du distributeur. Fleur de Sel évite ainsi d’alourdir son bilan avec l’emprunt envisagé pour l’achat. Elle finance l’usage du matériel en réglant les loyers et préserve la possibilité de mobiliser ses fonds pour d’autres besoins.
 
 **L’entretien prévu au contrat est intégré au loyer.** L’annexe 6 présente les services qui peuvent accompagner la location. Dans l’offre de l’annexe 7, la maintenance comprise facilite le suivi du coût d’exploitation du distributeur.
 
@@ -242,13 +244,13 @@ Il vaut 55 %. Les charges fixes totalisent 5 800 €, à partir des 4 200 € de
 | Chiffre d’affaires HT | $(10\,350 \times 12)/1{,}10$ | 112 909 | 100 % |
 | Charges variables | $\text{CA HT} \times 0{,}45$ | 50 809 | 45 % |
 | Marge sur charges variables | $\text{CA HT} \times 0{,}55$ | 62 100 | 55 % |
-| Charges fixes | $4\,200+1\,600$ | 5 800 | 5,14 % |
+| Charges fixes | | 5 800 | |
 | Résultat courant avant impôt | $62\,100-5\,800$ | **56 300** | 49,86 % |
 
-Le taux des charges fixes est la part des 5 800 € dans le chiffre d’affaires prévisionnel HT. Le taux de résultat s’obtient en rapportant de la même façon les 56 300 € au chiffre d’affaires HT. Les taux sont calculés avant arrondi des montants à l’euro.
+Seul le montant de 5 800 € est à reporter sur la ligne « Charges fixes », car les deux autres cases sont barrées. Le taux de résultat s’obtient en rapportant les 56 300 € au chiffre d’affaires HT avant arrondi.
 
 > [!METHODE]
-> Conserver les valeurs non arrondies pour les calculs intermédiaires. Arrondir les montants en remplissant l’annexe et vérifier que le taux de marge sur charges variables est la somme du poids des charges fixes et du taux de résultat.
+> Conserver les valeurs non arrondies pour les calculs intermédiaires. Arrondir les montants en remplissant l’annexe. Pour vérifier le taux de marge sur charges variables, calculer à part le poids des charges fixes dans le chiffre d’affaires HT (5,14 %) et l’ajouter au taux de résultat (49,86 %). On retrouve 55 %.
 
 ### Q3.4
 
@@ -344,7 +346,7 @@ Le candidat choisit Q4.1 ou Q4.2. L’annexe 8 donne le cadre du pacte national,
 
 **La prévention améliore la marge.** Le pacte de l’annexe 8 fixe un objectif de réduction de moitié du gaspillage alimentaire à l’horizon 2025. À l’échelle de Fleur de Sel, mesurer les pertes puis ajuster les commandes et les portions permet d’économiser des denrées pour un même volume de ventes. Une meilleure prévision des quantités peut aussi diminuer les dépenses d’énergie liées à la production et les frais de gestion des déchets. Si le chiffre d’affaires se maintient, l’économie de matières améliore la marge brute et la baisse des charges améliore le résultat d’exploitation.
 
-**La valorisation peut procurer une recette supplémentaire.** L’annexe 10 montre que les Cafés Merling proposent des paniers d’invendus à prix réduit. Fleur de Sel pourrait s’en inspirer pour des plats encore commercialisables. La contribution au résultat dépend de la recette nette après les frais supplémentaires, par exemple les emballages ou une éventuelle commission. Elle suppose aussi de préserver les ventes qui auraient été réalisées au prix habituel.
+**La valorisation peut procurer une recette supplémentaire.** L’annexe 10 montre que les Cafés Merling proposent des paniers d’invendus à prix réduit. Fleur de Sel pourrait s’en inspirer pour des plats encore commercialisables. Du prix encaissé pour les paniers, il faut déduire les frais supplémentaires, par exemple les emballages ou une éventuelle commission. Si des clients achètent un panier à la place d’un plat au prix habituel, il faut aussi déduire la marge perdue sur ces ventes. Le résultat s’améliore si le solde est positif.
 
 **La démarche peut soutenir la fréquentation.** Une offre anti-gaspillage cohérente avec les achats locaux peut mieux faire connaître la brasserie et fidéliser des clients. Pour mesurer l’effet économique, Noéline peut rapprocher la valeur des produits jetés, le ratio matières et les recettes nettes des paniers, d’une période à l’autre.
 

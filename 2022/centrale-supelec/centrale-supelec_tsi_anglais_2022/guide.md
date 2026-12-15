@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Il faut rédiger une seule synthèse en anglais, avec un titre et un décompte final : **400 mots, à 10 % près, titre inclus**. La difficulté tient à une distinction : constater qu’un usage fait souffrir ne suffit pas à expliquer cette souffrance ni à déterminer qui peut y remédier.
@@ -12,14 +14,16 @@ Le plan proposé est un plan possible. Sur les quatre heures, on peut consacrer 
 
 ## Analyse du dossier
 
-### Document 1 — Grizelda, dessin de presse
+### Document 1 — Grizelda, dessin de presse, *Private Eye*, 2018
 
 > [!INDICATION]
-> Distinguez ce que le crédit permet d’identifier de ce qu’il faudrait voir pour interpréter le dessin.
+> Comparez l’attitude de l’enfant et celle de ses parents. Qui parle de dépendance et qui regarde un écran ?
 
 #### Solution
 
-Le crédit nomme Grizelda et *Private Eye* ; la présentation du sujet indique une diffusion sur Facebook. Cela permet un rapprochement précis avec la lettre : le réseau où Bustamante retrouve ses amis est aussi un lieu de diffusion de dessins de presse. L’image elle-même manque dans l’extraction. Sur l’original, il faudrait relever la situation représentée, lire l’éventuelle légende et expliquer le décalage qui produit l’effet comique avant d’attribuer une critique précise au dessin.
+À table, l’enfant confie à ses parents qu’il pense être dépendant des réseaux sociaux. Tous deux fixent leur téléphone au moment où il s’adresse à eux. Ce décalage rend la scène ironique et invite à lire la dépendance comme une question qui touche aussi les adultes. Il fait écho à la banalisation des usages décrite par Kiberd et à l’appel de Michael Rich, dans l’article de Klass, à mieux accompagner les adolescents en ligne.
+
+La présentation du sujet situe la diffusion sur Facebook au 26 janvier 2019. La diffusion de cette satire sur le réseau dont Bustamante se sert pour garder le contact renforce l’ironie. La synthèse reprend l’année du crédit sous le dessin, qui indique *Private Eye*, 26 janvier 2018.
 
 ### Document 2 — Roisin Kiberd, *Social media addiction is not natural or normal — but is it really a disease?*, 19 mars 2019
 
@@ -55,15 +59,18 @@ Dans cette lettre publiée sur *The Odyssey Online*, Bustamante s’adresse aux 
 
 #### Solution
 
-**When Does Staying Connected Become a Medical Problem?** La question ne présuppose ni l’innocuité des réseaux ni l’existence d’une maladie autonome. Elle conduit aussi à interroger la réponse choisie : soigner un adolescent, modifier une interface et réglementer une entreprise ne portent pas sur la même cause possible du dommage.
+**How can the harms of everyday social media use be reduced?** Cette question amène à examiner ce qui pousse les utilisateurs à rester en ligne, ce que les observations permettent d’établir sur la souffrance et les réponses envisageables. Elle s’inscrit à la fin de l’introduction, sous le titre informatif **Social Media Use, Dependence and Responsibility**.
+
+> [!JURY]
+> Dans l’introduction, présentez les quatre documents en indiquant la nature, la source, l’année et le nom complet de chaque auteur quand il est donné. Sur la copie manuscrite, soulignez les noms des publications. Ouvrez chaque partie par une phrase directrice et confrontez au moins trois documents autour de cette idée. [Rapport du jury TSI 2022, Anglais, p. E–34 à E–36](https://www.concours-centrale-supelec.fr/sites/default/files/documents/rapCS2022TSI.pdf#page=40)
 
 ## Plan détaillé
 
 | Question | Grizelda | Kiberd | Klass | Bustamante |
 |---|---|---|---|---|
-| Pourquoi rester ? | Diffusion du dessin sur Facebook | Nécessités professionnelles ; conception des plateformes | Relations avec les pairs | Liens à distance, nouveauté, expression |
-| À quoi reconnaître un dommage ? | Non déductible du crédit | Angoisse, perspective rétrécie | Vulnérabilité préalable, contenu rencontré, sommeil | Comparaison sociale, inquiétude quand le téléphone manque |
-| Sur quoi agir ? | Position indéterminable | Recherche et régulation plutôt qu’abandon | Soins, accompagnement parental, conception des services | Témoignage, sans prescription collective |
+| Pourquoi rester ? | L’attention des parents reste fixée sur les écrans | Conception des plateformes et nécessité professionnelle | Relations avec les pairs et recherche de soutien | Liens à distance, nouveauté, expression |
+| À quoi reconnaître un dommage ? | Doute exprimé par l’enfant et comportement des parents | Angoisse, perspective rétrécie | Vulnérabilité préalable, contenu rencontré, sommeil | Comparaison sociale et anxiété loin des réseaux |
+| Sur quoi agir ? | Disponibilité des parents pour écouter l’enfant | Recherche et régulation plutôt qu’abandon | Soins, accompagnement parental, conception des services | Témoignage, sans prescription collective |
 
 ### Partie I — Pourquoi revient-on sur les réseaux ?
 
@@ -75,8 +82,8 @@ Dans cette lettre publiée sur *The Odyssey Online*, Bustamante s’adresse aux 
 
 #### Solution
 
-- **I.1 — Une raison de rester.** La circulation du dessin, l’amitié à distance chez Bustamante et les nécessités du travail chez Kiberd interdisent de réduire toute connexion à une compulsion.
-- **I.2 — Une difficulté à partir.** La nouveauté que recherche Bustamante alimente aussi la collecte de données. Un fil peut sans cesse présenter de nouveaux messages tout en renforçant, comme l’explique Kiberd, des préférences déjà acquises.
+- **I.1 — Une raison de rester.** Bustamante apprécie les liens à distance et la possibilité de voir comment vivent les autres. Klass décrit des adolescents qui trouvent sur les réseaux un soutien qui leur manque chez eux.
+- **I.2 — Une difficulté à partir.** Les images qui plaisent à Bustamante l’amènent aussi à se comparer aux autres. Les adolescents dont parle Klass peuvent recevoir du soutien et avoir du mal à éviter certains contenus. Kiberd rappelle que les réseaux sont parfois difficiles à quitter pour les personnes dont la situation professionnelle est précaire. Les plateformes ont aussi intérêt à retenir l’attention et à collecter des données. Un fil peut sans cesse présenter de nouveaux messages tout en renforçant des préférences déjà acquises.
 
 ### Partie II — Que prouvent les signes de souffrance ?
 
@@ -85,8 +92,8 @@ Dans cette lettre publiée sur *The Odyssey Online*, Bustamante s’adresse aux 
 
 #### Solution
 
-- **II.1 — Un signal, pas un seuil diagnostique.** Les 27 % désignent des enfants présentant des symptômes **parmi ceux qui passent au moins trois heures par jour en ligne**. Le chiffre ne dit ni que ces heures sont toutes consacrées aux réseaux ni qu’elles causent les symptômes.
-- **II.2 — Le sens de la relation.** Chez Klass, la détresse peut être antérieure à la connexion et infléchir la lecture d’un message. L’exemple du groupe de musique montre en outre que, pour une même personne, plaisir et exposition à un contenu éprouvant peuvent se succéder.
+- **II.1 — Des signes à interpréter.** L’enfant de Grizelda se croit dépendant alors que ses parents sont les seuls personnages absorbés par leurs écrans. Chez Kiberd, les 27 % désignent des enfants présentant des symptômes **parmi ceux qui passent au moins trois heures par jour en ligne**. Cette statistique porte sur le temps passé sur internet et laisse ouverte la question des causes.
+- **II.2 — Le sens de la relation.** Klass rappelle qu’une coïncidence dans le temps ne permet pas d’établir un lien de causalité. Ana Radovic explique que la détresse peut être antérieure à la connexion et infléchir la lecture d’un message.
 
 ### Partie III — Comment intervenir sans supprimer les liens utiles ?
 
@@ -95,8 +102,8 @@ Dans cette lettre publiée sur *The Odyssey Online*, Bustamante s’adresse aux 
 
 #### Solution
 
-- **III.1 — Soigner et réglementer.** Traiter une dépression peut aider un patient ; cela ne change pas l’intérêt économique d’une plateforme à le retenir. Kiberd distingue le bénéfice clinique possible d’un diagnostic et le risque politique d’en faire toute la réponse.
-- **III.2 — Agir sur l’expérience quotidienne.** L’essai canadien concernant les *likes* vise la pression de la comparaison. L’accompagnement parental défendu dans l’article de Klass vise notamment le sommeil et la recherche d’aide, sans couper l’adolescent de ses pairs.
+- **III.1 — Soigner et réglementer.** Selon Michael Rich, cité par Klass, traiter un trouble préexistant peut rendre l’usage compulsif plus facile à maîtriser. Kiberd distingue le bénéfice clinique possible d’un diagnostic et le risque de faire porter la responsabilité sur les personnes vulnérables. Le groupe parlementaire évoque aussi le financement de la recherche par une taxe sur les entreprises du secteur.
+- **III.2 — Agir au quotidien.** Le manque d’attention des parents chez Grizelda éclaire l’appel de Rich à une présence parentale dans la vie numérique des adolescents. Radovic envisage d’aider les adolescents à protéger leur sommeil, à éviter des contenus éprouvants et à trouver du soutien. L’essai canadien concernant les *likes*, mentionné par Klass, vise à réduire la pression de la comparaison.
 
 > [!METHODE]
 > En anglais, choisissez le verbe selon la force de la preuve : *coincided with* situe deux faits dans le temps ; *may reflect* propose une interprétation ; *caused* affirme une causalité. Changer de verbe peut changer la thèse attribuée à un auteur.
@@ -108,29 +115,27 @@ Dans cette lettre publiée sur *The Odyssey Online*, Bustamante s’adresse aux 
 
 #### Solution
 
-**When Does Staying Connected Become a Medical Problem?**
+**Social Media Use, Dependence and Responsibility**
 
-Readers can find a *Private Eye* cartoon by Grizelda on Facebook, the same network that Bustamante values for keeping in touch with distant friends. For many in a precarious job market, Kiberd observes in *The Guardian*, leaving social media is not a realistic choice. Yet the fact that checking a feed has become ordinary hardly means that it is harmless.
-
-* * *
-
-In her 2016 open letter, Bustamante welcomes a stream of pictures that lets her see how others live, yet finds herself measuring her looks and income against theirs. An invitation to express herself becomes a demand to say something short enough to post and popular enough to earn likes. For Kiberd, the difficulty of looking away is no accident. Platforms borrow cues from gambling to keep users scrolling and generating valuable data. While Bustamante worries about mistaking novelty for truth, Kiberd explains how algorithms can supply fresh material indefinitely without ever challenging a familiar view.
+Checking social media can become routine even when it causes distress. A 2018 *Private Eye* cartoon by Grizelda sets this tension at a family table. It also runs through two 2019 articles by Roisin Kiberd in *The Guardian* and Perri Klass in *The New York Times*, and a 2016 open letter by Clarissa Bustamante in *The Odyssey Online*. How can the harms of everyday social media use be reduced?
 
 * * *
 
-Kiberd cites surveys in which 27% of children spending at least three hours online each day show signs of mental ill health. But such figures say little about what happens during those hours. In *The New York Times*, Klass describes teenagers who find acceptance online when they lack support at home. Yet one girl who took comfort in following a favourite band unexpectedly saw a picture of a member harming herself.
-
-The direction of influence is no easier to establish. A rise in adolescent suicides around the release of a television series does not prove that discussing the series online caused it. Distress may precede heavy use and affect how someone reads a post. Clinicians interviewed by Klass find that treating an underlying condition such as depression can make compulsive behaviour more manageable.
+The benefits that keep users connected can also draw them into habits they struggle to control. Bustamante welcomes a stream of pictures that lets her see how others live, yet finds herself measuring her looks and income against theirs. Klass likewise shows how teenagers can find support online when they lack it at home, yet struggle to filter out upsetting material. For Kiberd, social media can be hard to give up in a precarious job market. Platforms also borrow cues from gambling to keep users scrolling and generating valuable data. Algorithms can supply fresh material indefinitely without ever challenging a familiar view.
 
 * * *
 
-What, then, would a diagnosis change? A British parliamentary group proposes recognising internet addiction as a disease and taxing social media companies to fund studies tracking health over time. Recognition might prompt professionals to take suffering more seriously, but Kiberd warns against shifting responsibility from governments that have failed to regulate these services onto vulnerable users. In Canada, Klass notes, Instagram was exploring whether removing likes might ease the pressure of comparison. Clinicians urge parents to help teenagers protect their sleep and find reliable support online.
+Signs of distress alone tell us little about what causes it. Grizelda makes that uncertainty comic when a boy wonders aloud if he is addicted while both parents are too absorbed in their phones to look up. Kiberd cites surveys in which 27% of children spending at least three hours online each day show signs of mental ill health. Similarly, Klass notes that a rise in adolescent suicides around the release of a television series does not prove that discussing the series online caused it. As Dr Ana Radovic explains in the article, prior distress can shape how teenagers interpret what they see online.
+
+* * *
+
+Potential responses span clinical care, parental involvement, platform design and government regulation. The distracted parents in the cartoon illustrate an obstacle to the parental involvement that Dr Michael Rich calls for in the article by Klass. Rich also notes that treating an underlying condition can make compulsive behaviour more manageable. A British parliamentary group suggests that internet addiction could be classified as a disease and that a tax on social media companies could fund long-term research into its effects on mental health. Recognition might prompt professionals to take suffering more seriously, but Kiberd warns against shifting responsibility from governments that have failed to regulate these services onto vulnerable users. In Canada, Klass notes, Instagram was exploring whether removing likes might ease the pressure of comparison.
 
 * * *
 
 Care and regulation can thus target harmful patterns without severing the social ties that make staying connected worthwhile.
 
-*(400 mots)*
+*(424 mots)*
 
 ## Pièges à éviter
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La version porte sur les critères de logement des jeunes Italiens dans un article de Flaminia Giurato (*la Repubblica*, 12 octobre 2021). Le thème est tiré d’un article d’Erica Jozsef (*Libération*, 22 avril 2012) sur la protestation du directeur du Centre d’art contemporain de Casoria. L’expression écrite s’appuie sur « La questione meridionale non è mai finita » d’Alessandro Leogrande (*Internazionale*, 3 août 2015). La première réponse explique les dimensions du fossé entre le Nord et le Sud. La seconde propose des mesures en faveur des jeunes du Mezzogiorno qui ne travaillent ni n’étudient. Chacune doit être rédigée en italien et compter entre 225 et 275 mots.
@@ -32,7 +34,7 @@ La performance environnementale du bien compte beaucoup. C’est pourquoi les je
 
 #### Rappels de cours
 
-- **Le logement et ses équipements.** *Di proprietà* indique ici que l’occupant est propriétaire. Dans *nello stabile*, *stabile* est le nom de l’immeuble. Dans *un lavoro stabile*, c’est l’adjectif qui qualifie l’emploi. *Posto auto* désigne une place de stationnement et *aree verdi attrezzate* des espaces verts aménagés.
+- **Le logement et ses équipements.** *Di proprietà* indique ici que l’occupant est propriétaire. Dans *nello stabile*, *stabile* est un nom commun qui signifie « immeuble ». Dans *un lavoro stabile*, c’est l’adjectif qui qualifie l’emploi. *Posto auto* désigne une place de stationnement et *aree verdi attrezzate* des espaces verts aménagés.
 - **L’ordre des mots.** *A risultare essenziale […] è la presenza* met en relief le caractère prioritaire d’un équipement. Le français peut placer le sujet en tête et rendre l’insistance par l’adjectif « essentielle ». De même, *Molto importante è la sostenibilità ambientale dell’immobile* se prête à une phrase simple qui fait porter l’accent sur l’importance du critère.
 - **Le souhait et le temps.** *Si augura di poter vivere* associe un souhait à une possibilité, d’où « espèrent pouvoir vivre ». Dans *non appena sarà possibile*, le futur italien a son équivalent direct dans « dès que cela leur sera possible ».
 
@@ -53,7 +55,7 @@ La performance environnementale du bien compte beaucoup. C’est pourquoi les je
 
 «Non posso più fermarmi. Lunedì darò alle fiamme l’opera di un artista tedesco. Martedì toccherà a quella di un’artista italiana». Antonio Manfredi interrompe per un istante il suo elenco incendiario, poi prosegue: «Mercoledì, l’opera di un artista cinese».
 
-Il Centro d’arte contemporanea di Casoria, in provincia di Napoli, conta circa mille opere. A questo ritmo potrebbero volerci quasi tre anni per distruggerle tutte. Il direttore, però, insiste: «Se l’Italia vuole che la cultura muoia, allora è meglio che si suicidi». Per protestare contro i tagli al bilancio e l’indifferenza delle istituzioni nei confronti del mondo della cultura, Antonio Manfredi ha scelto, con il consenso degli artisti coinvolti, questa iniziativa radicale.
+Il Centro d’arte contemporanea di Casoria, in provincia di Napoli, conta circa mille opere. A questo ritmo potrebbero volerci quasi tre anni per distruggerlo completamente. Il direttore, però, insiste: «Se l’Italia vuole che la cultura muoia, allora è meglio che si suicidi». Per protestare contro i tagli al bilancio e l’indifferenza delle istituzioni nei confronti del mondo della cultura, Antonio Manfredi ha scelto, con il consenso degli artisti coinvolti, questa iniziativa radicale.
 
 La storia di questo museo si inserisce nel tentativo di creare uno spazio culturale nel cuore del territorio campano controllato dalla camorra. Fondato nel 2005 con il sostegno del Comune, il museo va avanti da sette anni senza sovvenzioni. «Dopo sei mesi l’amministrazione comunale è stata sciolta per infiltrazioni mafiose», racconta Manfredi. «Da allora non ricevo sovvenzioni pubbliche e preferisco non rivolgermi agli unici privati che qui avrebbero abbastanza denaro per fare da mecenati».
 

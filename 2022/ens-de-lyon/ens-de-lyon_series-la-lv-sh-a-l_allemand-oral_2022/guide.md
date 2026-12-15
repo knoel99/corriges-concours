@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le document de l’ENS de Lyon est une liste de **33 supports d’oral**. Les numéros servent à retrouver une référence entre les deux corrigés. Chaque entrée se travaille séparément. Le sujet ne précise ici ni durée, ni longueur, ni questions d’entretien.
+Le document de l’ENS de Lyon est une liste de **33 supports d’oral**. Les numéros servent à retrouver une référence entre les deux corrigés. Chaque entrée se travaille séparément. La [plaquette de la session](https://www.ens-lyon.fr/sites/default/files/2021-12/plaquette_concours%20entree%20ENS%202022_web.pdf#page=2) indique une heure de préparation et trente minutes devant le jury, avec un entretien après l’exposé.
 
 | Série et exercice | Repères | Point de départ |
 |---|---|---|
@@ -16,7 +18,7 @@ Le document de l’ENS de Lyon est une liste de **33 supports d’oral**. Les nu
 | Langues vivantes, analyse hors programme en LV2 | Q17 à Q28 | Douze titres sur les pratiques sociales, les ressources, le patrimoine et les choix collectifs |
 | Sciences humaines | Q29 à Q33 | Cinq manières de désigner un groupe, de raconter l’histoire ou de qualifier un événement |
 
-**Limite documentaire.** Les articles et les passages intégraux ne figurent ni dans les quatre pages de la liste ni dans sa transcription. Les solutions proposent des interventions en allemand à partir des titres et des bornes lisibles. Un exemple de civilisation ou un épisode de l’œuvre sert à discuter une lecture. On ne peut en faire un élément du texte manquant. Les problématiques et les relances sont des propositions d’entraînement.
+**Limite documentaire.** Les articles et les passages intégraux ne figurent ni dans les quatre pages de la liste ni dans sa transcription. Les solutions proposent des interventions en allemand à partir de la liste de l’ENS et des textes qui ont pu être retrouvés. Quand une solution s’appuie sur un titre ou un chapeau, un exemple inventé reste une hypothèse à éprouver avec le texte intégral. Les problématiques et les relances sont des propositions d’entraînement.
 
 **Au brouillon**, consacrer un premier temps aux mots exacts, puis formuler la question qu’ils soulèvent. Essayer une réponse sans ouvrir la solution. Garder le dernier temps pour défendre un exemple à voix haute. Si l’on dispose de l’extrait, retrouver le passage décisif, reformuler la progression du texte et éprouver l’hypothèse du titre à la lumière de la fin. Le titre peut très bien faire entendre un point de vue que l’article discute.
 
@@ -42,7 +44,7 @@ In einem Schaufenster lassen sich ein schwarzer Mantel und ein grüner Schal in 
 
 Die CDU wird in Wahlgrafiken schwarz dargestellt. Bei den Grünen gehört die Farbe sogar zum Namen. Auf einer solchen Grafik sieht man auf einen Blick, ob die Sitze der beiden Parteien zusammen für eine Mehrheit reichen. Ob es etwa beim Ausbau der Windenergie eine gemeinsame Linie gibt, lässt die Farbprobe offen.
 
-Warum gerade im Mai 2022? Nach den Landtagswahlen in Schleswig-Holstein und Nordrhein-Westfalen kam in beiden Ländern eine schwarz-grüne Regierung infrage. Was an einem Ort eine Besonderheit sein könnte, erscheint durch die Wiederholung als Trend. Aber wer im Frühjahr von der Saison spricht, denkt schon an die nächste Kollektion.
+Warum gerade im Mai 2022? Nach den Landtagswahlen in Schleswig-Holstein und Nordrhein-Westfalen kam in beiden Ländern eine schwarz-grüne Regierung infrage. Schlieben zeigt aber, dass die Konstellationen verschieden sind. In Schleswig-Holstein hätte die CDU auch mit der FDP eine Mehrheit gehabt. In Nordrhein-Westfalen reichten die Sitze dafür nicht mehr. Gerade aus diesen unterschiedlichen Ausgangslagen ergibt sich für ihn ein Trend, der auch auf Bundesebene interessant werden könnte. Aber wer im Frühjahr von der Saison spricht, denkt schon an die nächste Kollektion.
 
 **Die Pointe liegt für mich in den zwei Zeithorizonten.** Eine Mehrheit lässt sich am Wahlabend ausrechnen. Ob sich die Partner auch bei der ersten strittigen Entscheidung einigen, zeigt sich erst im Lauf der Wahlperiode.
 
@@ -67,7 +69,7 @@ Alan Posener, *Die Zeit*, 06/06/2022 — **Für Wehrkunde im Schulunterricht**
 
 **Problématique** — Wie müsste der Unterricht über Landesverteidigung gestaltet sein, damit Schülerinnen und Schüler sich selbst ein Urteil bilden können?
 
-Das erste Wort genügt, um Alan Poseners Stellung in der Debatte zu erkennen. Er spricht sich dafür aus, Wehrkunde in der Schule zu unterrichten. Der Ausdruck lässt offen, ob er dabei an ein eigenes Fach denkt. Interessant finde ich, dass man über den Inhalt streiten kann, noch bevor man über den Stundenplan spricht.
+Das erste Wort genügt, um Alan Poseners Stellung in der Debatte zu erkennen. Er spricht sich dafür aus, Wehrkunde in der Schule zu unterrichten. Im Kommentar ordnet Posener die Wehrkunde der politischen Bildung zu. Schülerinnen und Schüler sollen verstehen, welche Aufgaben eine Armee in einer Demokratie hat. Interessant finde ich, dass man über den Inhalt streiten kann, noch bevor man über den Stundenplan spricht.
 
 In Deutschland hat das Wort eine Geschichte. In der DDR gehörte Wehrunterricht zur staatlichen Erziehung. Wer diesen Hintergrund kennt, wird besonders genau fragen, wie viel Widerspruch im Unterricht erwünscht ist. Zugleich hat der russische Angriff auf die Ukraine im Februar 2022 Fragen der Verteidigung in den politischen Alltag gerückt. Auch Jugendliche müssen sich zu öffentlichen Entscheidungen eine Meinung bilden können.
 
@@ -76,7 +78,7 @@ Wie unterscheidet sich politische Bildung von der Erziehung zur Zustimmung? Ich 
 **Die Glaubwürdigkeit eines solchen Unterrichts hinge für mich davon ab, wie frei die Schülerinnen und Schüler in ihrem Urteil sind.**
 
 > [!PIEGE]
-> *Für* régit l’accusatif, même quand aucun article ne le montre. On peut expliciter avec *Posener tritt für einen solchen Unterricht ein*. Transformer *im Schulunterricht* en *als Pflichtfach* ajouterait une obligation absente du titre.
+> *Für* régit l’accusatif, même quand aucun article ne le montre. On peut expliciter avec *Posener tritt für einen solchen Unterricht ein*. Posener rattache cet enseignement à la formation civique. Il écarte l’idée de discipliner ou de militariser les élèves.
 
 **Relance possible** — *Warum spielt die Erinnerung an die DDR hier eine Rolle?*
 
@@ -96,7 +98,7 @@ Johannes Bobrowski, *Nachbarschaft*, Wagenbach, p. 21 — **Der Ilmensee 1941**
 > Dire le titre une première fois en s’arrêtant au nom propre, puis le reprendre en entier. Quelle information oblige à reprendre la lecture ?
 
 > [!INDICATION]
-> Mettre en rapport le lieu précis et l’échelle géographique suggérée par le titre du volume. D’où regarderait-on ce lieu ?
+> Repérer où paraît la première personne du pluriel. Suivre ensuite les reprises du lac à travers les jours, les nuits et les années.
 
 #### Solution
 
@@ -106,12 +108,12 @@ Wenn ich „Der Ilmensee“ höre, könnte ich nach einer Karte greifen. Wenn ic
 
 Der See liegt bei Nowgorod. 1941 überfiel das nationalsozialistische Deutschland die Sowjetunion. Bobrowski selbst war damals Soldat der Wehrmacht. Dieser biografische Zusammenhang stellt die scheinbar harmlose Frage, wer den See betrachtet, in ein anderes Licht. Was für einen deutschen Soldaten eine fremde Landschaft ist, ist für die Menschen am See die eigene Heimat, in die der Krieg einbricht. Dafür braucht sich am Umriss des Sees auf der Karte nichts zu ändern.
 
-Auch der Bandtitel *Nachbarschaft* bekommt von hier aus einen schwierigen Klang. Wer von Nachbarschaft spricht, setzt meist ein Verhältnis auf Gegenseitigkeit voraus. Was bleibt von dieser Gegenseitigkeit, wenn die einen als Besatzer kommen und die anderen um ihr Zuhause fürchten?
+Im Gedicht erscheint die Landschaft zunächst in knappen Satzfragmenten. Verkohlte Zweige und ein geborstenes Dach lassen Spuren der Zerstörung erkennen. Dann setzt das rückblickende *wir* ein. Der wiederkehrende Blick auf den See gliedert die Erinnerung in Tage, Nächte und Jahre. Das Licht weicht der Finsternis und das Bild des Wolfs kehrt wieder. Auf das rückblickende *wir* folgt im letzten Teil eine Frage an ein *du*. Am Ende bleibt das Heulen des Wolfs zu hören. So wirkt die Bedrohung fort, auch wenn die Stimme von damals erzählt. Die Jahreszahl im Titel verankert diese Bilder im Krieg von 1941.
 
 **Die Jahreszahl macht aus der Frage nach dem Ort eine Frage nach dem Standort des Betrachtenden.** Wer sich an diesen See erinnert, muss sich auch fragen lassen, in welcher Rolle er dort war.
 
 > [!METHODE]
-> L’allemand distingue *der Ort* (le lieu), *der Standort* (la position d’où l’on regarde) et *der Standpunkt* (le point de vue que l’on défend). Avec le texte, relever les pronoms, les indications de direction et les temps avant d’identifier une voix. Le titre seul ne donne aucun « je ». Le repère biographique ne suffit pas à identifier l’auteur à la voix du texte.
+> L’allemand distingue *der Ort* (le lieu), *der Standort* (la position d’où l’on regarde) et *der Standpunkt* (le point de vue que l’on défend). Avec le texte, relever les pronoms, les indications de direction et les temps avant d’identifier une voix. Le *wir* rétrospectif du poème construit un point de vue collectif. Le repère biographique éclaire sa situation sans décider de l’identité de tous ceux qu’il désigne.
 
 **Relance possible** — *Was leistet die bloße Zahl im Vergleich zu einer ausformulierten Datierung?*
 
@@ -125,22 +127,22 @@ Annette von Droste-Hülshoff, *Die Judenbuche*, Reclam, p. 19, l. 31 à p. 21, l
 > Remplacer mentalement *beide* par *zwei*. Que suppose chacune des deux formulations sur ce que le lecteur sait déjà ?
 
 > [!INDICATION]
-> Tester le verbe final avec un complément de personne, puis de chose. Quelle information manque entre les deux bornes ?
+> Retrouver le sujet et le complément de *entbehren konnten*. Quel écart la fin crée-t-elle avec l’inquiétude de Margreth au début ?
 
 #### Solution
 
 **Problématique** — Wie viel Gleichheit steckt in der Bezeichnung „beide Knaben“?
 
-Am Anfang der ausgewählten Stelle stehen zwei Jungen grammatisch auf derselben Stufe. „Beide“ setzt voraus, dass man schon weiß, welche zwei gemeint sind. Für den Augenblick genügt eine einzige Bezeichnung für sie. Das einleitende „Als“ weckt zudem eine Erwartung. Erst der Hauptsatz wird sagen, was sich in diesem Augenblick ereignet.
+Am Anfang der ausgewählten Stelle stehen zwei Jungen grammatisch auf derselben Stufe. „Beide“ setzt voraus, dass man schon weiß, welche zwei gemeint sind. Im Hauptsatz geht der Blick sofort von den Jungen weg und richtet sich auf Margreth. Als die beiden fort sind, bricht ihre Verzweiflung über den mutmaßlichen falschen Eid ihres Bruders Simon hervor. Sie vermutet, dass Johannes sein Sohn ist.
 
-Wie folgenreich die Ähnlichkeit zwischen Friedrich Mergel und Johannes Niemand ist, zeigt die späte Heimkehr Friedrichs unter dem Namen des anderen. Johannes ahmt Friedrich nach. Das setzt Nähe voraus, verteilt die Rollen aber höchst ungleich. Einer gibt das Muster ab, der andere richtet sich danach. Schon die Bezeichnung „Niemand“ lässt sich wie eine Auskunft darüber hören, wie wenig dieser Junge in den Augen anderer zählt.
+Friedrich kehrt mit einer Münze zurück, die Simon ihm für seine Arbeit gegeben hat. Margreth will zuerst, dass er das Geld wegwirft, dann soll er es den Armen geben und schließlich behalten. Der Wechsel in ihren Anweisungen zeigt, wie ihr Misstrauen gegen Simon mit der eigenen Armut in Konflikt gerät. Im Zeitraffer am Ende des Ausschnitts wird sichtbar, wie Friedrich durch Simon an Selbstbewusstsein gewinnt und wie stolz seine Mutter darauf ist.
 
-Am Ende des Ausschnitts fällt das Verb „entbehren“ auf. Wer jemanden entbehren kann, kommt ohne ihn aus. Wer etwas entbehren muss, leidet womöglich Mangel. Beim Lesen von „entbehren konnten“ würde ich deshalb besonders auf das Objekt achten. Geht es um Menschen, deren Hilfe verzichtbar ist, oder um Dinge, auf die man verzichten kann?
+In der Schlusswendung sind es Friedrichs Fähigkeiten, die angeblich auf Margreths Rat als Förderungsmittel verzichten können. Die feierliche Umschreibung lässt den mütterlichen Stolz hören und macht zugleich Raum für Ironie. Simons wachsender Einfluss erscheint als Förderung, obwohl der Ausschnitt mit Margreths Angst um ihren Sohn begonnen hat.
 
-**Das kleine Wort „beide“ eröffnet damit ein Grundproblem der Novelle.** Wer zwei Menschen zusammenfasst, kann ihre Ähnlichkeit treffend beschreiben und dabei das Machtgefälle zwischen ihnen übersehen.
+**Das kleine Wort „beide“ eröffnet damit ein Grundproblem der Novelle.** Der gemeinsame Auftritt lenkt den Blick auf zwei verschiedene Lebenswege und auf den Einfluss, den Simon vor allem auf Friedrich gewinnt.
 
 > [!PIEGE]
-> *Jemanden entbehren können* signifie « pouvoir se passer de quelqu’un ». *Etwas entbehren müssen* signifie « devoir se priver de quelque chose ». Le pluriel de *konnten* ne permet pas, à deux pages de distance, d’en faire automatiquement le verbe des deux garçons.
+> *Jemanden entbehren können* signifie « pouvoir se passer de quelqu’un ». Le verbe admet aussi des compléments de chose, comme ici le conseil maternel, au génitif dans l’édition consultée. Le sujet de *konnten* désigne les dispositions de Friedrich.
 
 **Relance possible** — *Wie wird die Verwechslung am Ende der Novelle aufgeklärt?*
 
@@ -158,18 +160,18 @@ Annette von Droste-Hülshoff, *Die Judenbuche*, Reclam, p. 33, l. 20 à p. 35, l
 
 #### Solution
 
-**Problématique** — Was verrät der Abstand zwischen dem Sonntag im Dorf und der Not zu Hause über den Wert des Ansehens?
+**Problématique** — Wie verbindet die Erzählung die unterlassene Beichte mit Friedrichs Streben nach Ansehen?
 
-„Am nächsten Sonntage“ verspricht zunächst eine Fortsetzung. Man kann in Gedanken im Kalender weiterblättern. Das Wort „nächsten“ bindet den Ausschnitt an die Zeit davor. Der Sonntag hat im Dorf aber auch eine soziale Bedeutung. Es gibt Gelegenheiten, einander zu sehen, Kleidung zu vergleichen und sich ein Urteil über andere zu bilden.
+„Am nächsten Sonntage“ verspricht zunächst eine Fortsetzung. Das Wort „nächsten“ knüpft an die Untersuchung des Todes des Försters an. Es ist Mariä Himmelfahrt. Friedrich steht früh auf, weil er zur Beichte gehen will. Der Feiertag weckt hier zunächst die Erwartung, dass er über seine Rolle bei der Begegnung mit dem Förster sprechen wird.
 
-Für Friedrich Mergel steht in der Novelle viel auf dem Spiel, wenn andere ihn sehen. Man denke an die Uhr, für die er dem Händler Aaron noch Geld schuldet. Zunächst kann Friedrich mit der Uhr seinen Wohlstand zur Schau stellen. Als Aaron ihn vor anderen an die Schuld erinnert, wird aus demselben Schmuckstück ein Anlass zur Beschämung.
+Noch vor dem Aufbruch fängt Simon ihn ab. Friedrich erinnert ihn daran, dass das Gebot falsches Zeugnis verbietet. Simon macht daraus ein Verbot jedes Zeugnisses gegen einen anderen, selbst in der Beichte. Simon gibt sich ahnungslos und warnt Friedrich vor den Folgen neuer Nachforschungen für die armen Leute im Dorf. Friedrich belastet, dass er den Förster auf den falschen Weg geschickt hat. Trotzdem geht er an diesem Morgen nicht zur Beichte.
 
-Die Schlussworte des Ausschnitts eröffnen einen anderen Maßstab. „Seine Mutter“ bezeichnet die Frau über die familiäre Bindung. „Darbte“ lässt an eine Not denken, die andauert. Ein Auftritt dauert vielleicht nur einen Sonntag, Entbehrung kann die ganze Woche bestimmen.
+Die Schlussworte des Ausschnitts eröffnen einen anderen Maßstab. Die Erzählung geht von diesem einen Sonntag zu Friedrichs Gewohnheiten über. Während er sich daran gewöhnt, mit seinem Äußeren aufzufallen, leidet seine Mutter Not. Das Bindewort *während* macht beides gleichzeitig sichtbar.
 
 **Der Blick auf die Mutter korrigiert, was das Dorf am Sonntag sehen kann. Wer Ansehen genießt, kann zu einer Familie gehören, in der es am Nötigsten fehlt.**
 
 > [!METHODE]
-> *Am nächsten Sonntage* présente l’ancien datif singulier en *-e*. À l’oral courant, on dira *am nächsten Sonntag*. Pour faire un rapprochement avec un autre épisode, dire *An einer anderen Stelle der Novelle …* quand on en connaît l’emplacement, ou *In der Novelle …* pour rester à l’échelle de l’œuvre.
+> *Am nächsten Sonntage* présente l’ancien datif singulier en *-e*. À l’oral courant, on dira *am nächsten Sonntag*. Repérer aussi *während* : la conjonction marque la simultanéité et relie ici deux situations opposées.
 
 **Relance possible** — *Beweisen die Schlussworte, dass der Sohn die Not verursacht hat?*
 
@@ -189,16 +191,16 @@ Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte IV, p. 116 à 118 — *Ad
 
 **Problématique** — Welchen Trost bietet die Aussicht auf ein künftiges Urteil, wenn die Wahrheit schon heute bekannt sein soll?
 
-Die Anweisung „Adler tritt ein“ lässt sich auf der Bühne eindeutig ausführen. Wir sehen, wer gemeint ist. Gerade deshalb fällt mir auf, wie schwer es am Ende des Ausschnitts ist, die Menschen zu benennen, die über die Wahrheit verfügen sollen. Gleich zweimal heißt es „man“.
+Mit der Anweisung „Adler tritt ein“ erscheint ein Zeuge des Prozesses. Adler hält das Verfahren weiterhin für nötig, wundert sich aber, dass das Gericht Hochroitzpointner mehr geglaubt hat als ihm und Cyprian. Gerade deshalb fällt mir auf, wie schwer es am Ende des Ausschnitts ist, die Menschen zu benennen, die über die Wahrheit verfügen sollen. Gleich zweimal heißt es „man“.
 
-In Schnitzlers Stück verwehrt der jüdische Arzt Bernhardi einem Priester den Zutritt zu einer Sterbenden, die sich auf dem Weg der Besserung glaubt. Aus der Entscheidung am Krankenbett wird eine politische Affäre. Angesichts der antisemitischen Angriffe auf den Arzt kommt es auch darauf an, wer bereit ist, seine Darstellung der Ereignisse öffentlich zu bestätigen.
+In Schnitzlers Stück verwehrt der jüdische Arzt Bernhardi einem Priester den Zutritt zu einer Sterbenden, die sich auf dem Weg der Besserung glaubt. Aus der Entscheidung am Krankenbett wird eine politische Affäre. Nach dem Urteil will Goldenthal die Verurteilung juristisch anfechten. Bernhardi lehnt das ab. Für ihn würde ein Freispruch allein die Verantwortung seiner Gegner nicht klären. Ihr Gespräch macht den Unterschied zwischen dem, was die Beteiligten wissen, und dem, was sich vor Gericht beweisen lässt, sichtbar.
 
-„Man wird wissen“ klingt zunächst wie ein Versprechen. Die Zeit könnte etwas aufklären. Doch „geradeso wie“ nimmt dem Futur seine tröstliche Kraft. Wenn man heute schon Bescheid weiß, fehlt es offenbar an etwas anderem als an Zeit. Wer wird aussprechen, was er weiß, und dafür einstehen?
+Bernhardis „Man wird wissen“ klingt zunächst wie ein Versprechen. Die Zeit könnte etwas aufklären. Doch „geradeso wie“ nimmt dem Futur seine tröstliche Kraft. Wenn man heute schon Bescheid weiß, fehlt es offenbar an etwas anderem als an Zeit. Wer wird aussprechen, was er weiß, und dafür einstehen?
 
 **Der Satz lässt sich bitter spielen. Das Wissen hat eine Zukunft, der Mut zum öffentlichen Wort womöglich nicht.**
 
 > [!METHODE]
-> Pour justifier une lecture scénique, s’appuyer sur la syntaxe. Marquer une pause après *liegt*, puis appuyer *heute*. Expliquer ce que l’auditeur a eu le temps d’espérer. Le futur *wird wissen* et le présent *weiß* (lecture proposée) ont ici le même objet, repris par *’s* pour *es*.
+> Pour justifier une lecture scénique, s’appuyer sur la syntaxe. Marquer une pause après *liegt*, puis appuyer *heute*. Expliquer ce que l’auditeur a eu le temps d’espérer. Le futur *wird wissen* et le présent *weiß* (la graphie est confirmée par le texte de la pièce, qui donne par ailleurs *ist* là où le relevé de l’ENS indique *liegt*) ont ici le même objet, repris par *’s* pour *es*.
 
 **Relance possible** — *Wäre auch ein zuversichtlicher Ton denkbar?*
 
@@ -220,14 +222,14 @@ Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte II, p. 71 à 73 — Flint
 
 Flint beginnt mit „Mein guter Bernhardi“. Ich würde die Anrede zunächst sehr herzlich sprechen. Sie erinnert an die persönliche Nähe der beiden Männer. Unmittelbar danach kann dieselbe Herzlichkeit etwas Herablassendes bekommen. Nach dieser Anrede kann „die Politik“ so klingen, als müsste ein erfahrener Mann einem Anfänger erst die Welt erklären.
 
-Als Minister kennt Flint die Bedingungen politischen Handelns. Bernhardi hat als Arzt in einem bestimmten Augenblick für eine Patientin entschieden. Im Gespräch mit dem Minister stellt sich die Frage, wie viel ein solches Urteil noch gilt, wenn es für eine ganze Institution Folgen hat. Gerade ein alter Bekannter kann besonders wirksam auf Zugeständnisse drängen.
+Als Minister kennt Flint die Bedingungen politischen Handelns. Bernhardi unterbricht ihn, als er mit der Politik ansetzt. Der Arzt hält den Arzt Wenger für den besseren Kandidaten für eine freie Stelle. Ebenwald hat seine Hilfe gegen eine parlamentarische Anfrage an ein Votum für Hell geknüpft. Bernhardi lässt sich darauf nicht ein. Flint rückt daraufhin den Einzelfall in ein anderes Licht. Eine Anfrage könnte ihm die Gelegenheit bieten, im Parlament über die Zustände im Land zu sprechen.
 
-In den letzten Worten des Ausschnitts hören wir wieder Flint. Aus dem weiten Begriff „Politik“ ist die „politische Laufbahn“ geworden. Mit *prädestiniert* lässt sich die Eignung für eine Karriere wie eine im Voraus feststehende Eigenschaft darstellen. Ob Flint diese Eignung jemandem zu- oder abspricht, hängt vom vollständigen Satz ab.
+In den letzten Worten des Ausschnitts hören wir wieder Flint. Aus dem weiten Begriff „Politik“ ist die „politische Laufbahn“ geworden. Flint erklärt, dass er in jedem Einzelfall ein Symbol sehe. Gerade diese Fähigkeit hält er für seine eigene Eignung zur politischen Laufbahn. Für Bernhardi ging es um eine ärztliche Entscheidung, für Flint ist daraus eine Gelegenheit zum politischen Handeln geworden.
 
 **Flints Anrede ist doppeldeutig. Sie schafft Vertrautheit und kann ihm zugleich die Rolle dessen sichern, der den anderen beurteilt.**
 
 > [!PIEGE]
-> Les deux mentions de Flint identifient le locuteur à chaque borne. Elles ne renseignent ni sur la distribution des répliques entre ces points, ni sur la personne visée ou la présence éventuelle d’une négation dans la dernière phrase. Le tiret peut signaler une suspension. Il ne désigne pas à lui seul celui qui aurait interrompu Flint.
+> Le pronom *mich* dans la dernière réplique désigne Flint. Dans l’édition consultée, *prädestiniert* est la forme conjuguée de *prädestinieren*. Flint présente sa tendance à voir un symbole dans chaque cas comme un atout politique.
 
 **Relance possible** — *Wie würden Sie die zweite Lesart der Anrede hörbar machen?*
 
@@ -235,7 +237,7 @@ Ich würde „guter“ dehnen und vor „die Politik“ eine kleine Pause machen
 
 ### Q8
 
-Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte II, p. 42 à la fin de la p. 43 — *Lowenstein kommt* / *es stünde hundertmal besser –*
+Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte II, p. 42 à la fin de la p. 43 — *Löwenstein kommt* / *es stünde hundertmal besser –*
 
 > [!INDICATION]
 > Demander à deux lecteurs de jouer ce qui est impérativement prescrit par la première borne. Quels gestes relèveraient déjà d’un choix de mise en scène ?
@@ -247,16 +249,16 @@ Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte II, p. 42 à la fin de la
 
 **Problématique** — Wie weit reicht die Macht einer Figur, die sich auf der Bühne eine bessere Lage ausmalt?
 
-Die kurze Anweisung „Lowenstein kommt“ verändert die Gesprächslage. Wer jetzt das Wort ergreift, muss mit einem weiteren Zuhörer rechnen. Schon eine kurze Pause oder ein Blick zur Tür könnte dem Publikum zeigen, ob diese Anwesenheit willkommen ist.
+Die kurze Anweisung „Löwenstein kommt“ verändert die Gesprächslage. Löwenstein bringt die Nachricht, dass die Fürstin Stixenstein das Protektorat für den Ball der Klinik niedergelegt hat. Die Fürstin nennt ihre Gründe nicht. Im Gespräch über den Vorfall am Krankenbett hält Filitz es für möglich, dass auch ein christlicher Arzt Anstoß erregt hätte. Löwenstein erwidert, ein christlicher Arzt hätte mehr Rückhalt gefunden.
 
-Am anderen Ende des Ausschnitts hören wir, wie gut die Dinge unter anderen Umständen stehen könnten. Im Indikativ hieße es *Es steht besser*. Mit dem Konjunktiv *stünde* lässt sich dagegen eine Möglichkeit ausmalen. Der Komparativ „besser“ verlangt nach einem Vergleich, und „hundertmal“ scheint den Unterschied sogar zu messen. Dabei erfährt man aus dieser großen Zahl allein weder, was sich ändern müsste, noch, für wen sich die Lage bessern würde.
+Am anderen Ende des Ausschnitts wirft Filitz Löwenstein vor, die Gegensätze zu verschärfen, indem er überall Antisemiten vermute. Im Indikativ hieße es *Es steht besser*. Mit dem Konjunktiv *stünde* malt sich Filitz aus, wie die Lage ohne dieses Verhalten wäre. „Hundertmal“ klingt wie eine Messung, verstärkt aber lediglich seinen Vorwurf.
 
-Das ist im ärztlichen Kollegium des Stücks eine entscheidende Frage. Was dem Ansehen einer Klinik nützt, kann für einen einzelnen Arzt sehr teuer werden.
+Filitz deutet die Bedingung durch seinen Vorwurf an. Sein Redefluss bricht ab, als Bernhardi eintritt. Die Bühne zeigt damit, wie schnell ein neuer Zuhörer die Auseinandersetzung verändern kann.
 
 **Die neue Gesprächslage ist auf der Bühne sofort sichtbar. Die bessere Lage dagegen lässt sich mit „hundertmal“ beschwören, aber noch lange nicht beweisen.**
 
 > [!METHODE]
-> *Es steht gut um jemanden* se traduit par « la situation de quelqu’un est bonne ». Au *Konjunktiv II*, *es stünde besser um ihn* envisage une autre situation. Avant de compléter par une proposition en *wenn*, chercher si le texte donne vraiment une condition, et sous quelle forme.
+> *Es steht gut um jemanden* se traduit par « la situation de quelqu’un est bonne ». Au *Konjunktiv II*, *es stünde besser um ihn* envisage une autre situation. Dans l’extrait, formuler la condition implicite à partir du reproche de Filitz et distinguer cette hypothèse de ce que la scène établit.
 
 **Relance possible** — *Was verrät die Zahl über den Sprecher?*
 
@@ -276,16 +278,16 @@ Arthur Schnitzler, *Professor Bernhardi*, Reclam, acte IV, p. 124 à 125 — Pfa
 
 **Problématique** — Was kann ein Gespräch nach dem Prozess noch klären?
 
-„Ja.“ Dieses Wort dauert kaum einen Augenblick, und doch trägt es eine Vorgeschichte in den Ausschnitt hinein. Der Pfarrer reagiert auf etwas, das vor der gewählten Stelle gesagt oder gefragt wurde. Nach dem Punkt holt er eine zweite Gesprächssituation auf die Bühne. „Vor Gericht“ steht noch vor dem „ich“. Das Präteritum „gab“ führt in die Vergangenheit des Prozesses zurück.
+„Ja.“ Dieses Wort dauert kaum einen Augenblick, und doch trägt es eine Vorgeschichte in den Ausschnitt hinein. Der Pfarrer bestätigt, dass er weiter gehen will als mit seiner Aussage vor Gericht. Nach dem Punkt holt er eine zweite Gesprächssituation auf die Bühne. „Vor Gericht“ steht noch vor dem „ich“. Das Präteritum „gab“ führt in die Vergangenheit des Prozesses zurück.
 
-Im Stück treffen am Krankenbett zwei Vorstellungen von Beistand aufeinander. Der Arzt fürchtet, der Anblick des Priesters könne der Patientin ihren nahen Tod bewusst machen. Für den Priester kann gerade die Nähe des Todes den geistlichen Beistand dringlich machen. Was vor Gericht als ein bestimmter Vorgang beschrieben werden soll, ist für jeden der Beteiligten mit einer Verpflichtung verbunden.
+Im Stück treffen am Krankenbett zwei Vorstellungen von Beistand aufeinander. Vor Gericht hat der Pfarrer Bernhardi eine kirchenfeindliche Absicht abgesprochen. Im Gespräch unter vier Augen geht er weiter. Er räumt ein, dass Bernhardi aus ärztlicher Sicht richtig gehandelt hat. Diese Einsicht hat er vor Gericht verschwiegen, weil er fürchtete, eine solche Aussage könne gegen die Kirche verwendet werden.
 
-Am Schluss steht die Wendung *schützen zu müssen*. Wer schützen will, benennt eine Absicht. Wer glaubt, schützen zu müssen, beruft sich auf eine Pflicht. Das kann eine Entscheidung verständlich machen. Es kann aber auch die Frage verdrängen, welche Freiheit der Betreffende noch hatte.
+Am Schluss greift Bernhardi diese Begründung auf. Mit *schützen zu müssen* bezeichnet er die Pflicht, auf die sich der Pfarrer nach seiner Auffassung beruft. Das Verb bezieht sich auf die Wahrheit, die der Pfarrer zu schützen glaubt. Bernhardi warnt, dass ein solches Schweigen bei einer wichtigeren Aussage einer Wahrheit schaden könnte, die schwerer wiegt als diejenige, die der Pfarrer zu verteidigen meint.
 
 **Das Theater eröffnet hier eine zweite Prüfung. Zum früheren Handeln kommt die Art hinzu, wie ein Mensch im Rückblick seine Verantwortung begründet.**
 
 > [!PIEGE]
-> Dans *schützen zu müssen*, *zu* précède le modal à l’infinitif. Pour préciser de qui émane la nécessité, remonter au verbe qui commande le groupe infinitif. Le fragment ne nomme pas la personne ou l’institution à protéger. Il ne suffit pas davantage pour identifier un aveu ou une rétractation.
+> Dans *schützen zu müssen*, *zu* précède le modal à l’infinitif. La borne finale appartient à Bernhardi. Pour retrouver l’objet de *schützen* et comprendre au nom de quoi le prêtre a limité son témoignage, remonter au nom *Wahrheit* dans sa réplique.
 
 **Relance possible** — *Worauf würden Sie als Zuschauer im Gespräch mit dem Pfarrer achten?*
 
@@ -313,7 +315,7 @@ Die erste Hälfte der Überschrift könnte den Eintrag in einem Gerichtskalender
 
 Zum Hintergrund gehört der Tod eines jungen Mitarbeiters einer Tankstelle in Idar-Oberstein im September 2021. Dem Geschehen war ein Streit über die Maskenpflicht vorausgegangen. Gerade der Abstand zwischen einer alltäglichen Aufforderung und dem Tod eines Menschen macht den Fall so schwer begreiflich. Die zeitliche Abfolge erklärt noch lange nicht, warum es dazu kam.
 
-Mich beschäftigt, dass die Überschrift offenlässt, für wen die Tat unfassbar ist. Die Lesenden können sich in dieser Formulierung wiederfinden. Darin liegt eine Chance für Anteilnahme und eine Gefahr für die Berichterstattung. Ein gemeinsames Gefühl des Entsetzens kann die Suche nach Gründen zu früh beenden.
+Mich beschäftigt, dass die Überschrift offenlässt, für wen die Tat unfassbar ist. Die Lesenden können sich in dieser Formulierung wiederfinden. Darin liegt eine Chance für Anteilnahme und eine Gefahr für die Berichterstattung. Konrad Litschko beginnt mit der Mutter des Opfers und dem bevorstehenden Prozess. Später fragt er nach der politischen Einordnung. Der Beschuldigte erklärte, ein Zeichen gegen die Corona-Politik setzen zu wollen. Die Polizei hatte die Tat zum Zeitpunkt des Artikels keiner politischen Richtung zugeordnet. Der Bericht macht sichtbar, dass Anteilnahme und die genaue Prüfung des Motivs zusammengehören.
 
 **Die Stärke der Formulierung liegt darin, dass sie eine Grenze des Verstehens benennt. Gerade an dieser Grenze beginnt die Aufgabe, den Fall genau zu untersuchen.**
 
@@ -322,7 +324,7 @@ Mich beschäftigt, dass die Überschrift offenlässt, für wen die Tat unfassbar
 
 **Relance possible** — *Ist „nicht fassbar“ ein Zitat von Angehörigen?*
 
-Die Formulierung könnte ihre Erfahrung treffen. Die Überschrift nennt aber keine Person, der man diese Worte zuschreiben dürfte.
+Die Formulierung könnte ihre Erfahrung treffen. Der Titel kennzeichnet die Worte nicht als Zitat. Im Artikel verwendet allerdings der Bürgermeister von Idar-Oberstein eine ähnliche Formulierung.
 
 ### Q11
 
@@ -340,9 +342,9 @@ Die Formulierung könnte ihre Erfahrung treffen. Die Überschrift nennt aber kei
 
 Ein Versprechen soll Halt geben. Man kann heute eine Entscheidung treffen, weil man sich darauf verlässt, dass ein anderer morgen sein Wort hält. Das Adjektiv „wacklige“ ruft dagegen das Bild eines Stuhls hervor, auf den man sich lieber nicht setzt. Der Zweifel betrifft die Gegenwart, obwohl sich die Zusage erst in der Zukunft bewähren muss.
 
-Am 8. Mai 2022, dem Jahrestag des Kriegsendes in Europa, wandte sich Olaf Scholz in einer Fernsehansprache zum Krieg in der Ukraine an die Bevölkerung. Vor diesem Hintergrund ist die Verlässlichkeit des Bundeskanzlers eine politische Frage. Welche einzelnen Zusagen gemeint sind, verrät der Plural in der Überschrift allerdings nicht.
+Am 8. Mai 2022, dem Jahrestag des Kriegsendes in Europa, wandte sich Olaf Scholz in einer Fernsehansprache zum Krieg in der Ukraine an die Bevölkerung. Vor diesem Hintergrund ist die Verlässlichkeit des Bundeskanzlers eine politische Frage. Christian Bangel greift im Kommentar unter anderem die Zusage auf, die NATO werde sich nicht zur Kriegspartei machen. Er fragt, ob eine solche Festlegung auch bei einer weiteren Eskalation Bestand haben könnte.
 
-Man kann sich zwei sehr verschiedene Fälle vorstellen. Ein Ziel ist klar, doch die Mittel fehlen. Oder es stehen Mittel bereit, aber niemand kann sagen, wann das Ziel erreicht wäre. Im ersten Fall fehlt die Grundlage für die Umsetzung, im zweiten der Maßstab für die Kontrolle.
+Am Ende prüft Bangel das Bild eines Felsens in der Brandung. Wenn selbst der Boden bebt, bietet die Festigkeit des Felsens wenig Sicherheit. Damit richtet sich sein Einwand gegen den Ton der Gewissheit, mit dem Scholz die politischen Leitlinien vorträgt.
 
 **„Wacklig“ ist ein Urteil über die Tragfähigkeit einer Zusage. Den Vorwurf einer bewussten Täuschung müsste man eigens belegen.**
 
@@ -371,7 +373,7 @@ Nach dem ersten Teil erwarte ich ein Porträt des neuen Vorsitzenden. Dann steht
 
 Bei der Bundestagswahl 2021 hatten CDU und CSU deutlich an Stimmen verloren. Im Dezember war Olaf Scholz Bundeskanzler geworden. Für die CDU stellte sich nach Jahren im Kanzleramt die Frage, wie sie als Oppositionspartei wieder erkennbar werden konnte. In dieser Lage lässt sich die Wahl von Merz als ein Ruf der Partei nach Orientierung lesen.
 
-Die Rollen ließen sich auch anders verteilen. Selbst ein frisch gewählter Vorsitzender braucht die Unterstützung derer, die bislang andere Bewerber bevorzugt haben. Dann wäre er auf Hilfe angewiesen.
+Der Artikel konkretisiert diese Lesart. Florian Gathmann deutet die knapp 95 Prozent Zustimmung der Delegierten als Vertrauensvorschuss. In seinem Bild ruft die Partei nach Hilfe, und Merz soll sie nach der Wahlniederlage wieder aufrichten. Zugleich zeigt die Frage nach seinem Kurs in die politische Mitte, dass seine Wahl allein die Schwierigkeiten nicht löst.
 
 **Gerade die erste Lesart finde ich ergiebig. Sie macht aus einer Entscheidung über eine Person eine Aussage über den Zustand der Partei, die sie gewählt hat.**
 
@@ -380,7 +382,7 @@ Die Rollen ließen sich auch anders verteilen. Selbst ein frisch gewählter Vors
 
 **Relance possible** — *Wie würden Sie herausfinden, welche Lesart der Artikel stützt?*
 
-Ich würde darauf achten, wessen Schwierigkeiten zuerst beschrieben werden und an wen sich eine konkrete Erwartung richtet.
+Ich würde darauf achten, wer in der Darstellung des Autors auf Merz hofft. Die Zustimmung der Delegierten ist für Gathmann ein Zeichen dieser Hoffnung. Ob Merz die Erwartungen erfüllen kann, bleibt offen.
 
 ### Q13
 
@@ -398,7 +400,7 @@ Ich würde darauf achten, wessen Schwierigkeiten zuerst beschrieben werden und a
 
 Dreimal setzt die Überschrift neu an. Mit jedem „kein“ verschwindet eine Möglichkeit, auf etwas anderes auszuweichen. Wer beim Gas noch an Öl gedacht hat, hört sofort „kein Öl“. Am Ende scheint überhaupt keine Zeit zum Nachdenken zu bleiben. Dabei steht in der ganzen Reihe kein Verb, das uns sagen würde, ob die Energieträger bereits fehlen oder unter bestimmten Umständen fehlen könnten.
 
-Der Beitrag ist auf den Tag nach Beginn des russischen Großangriffs auf die Ukraine datiert. Die Abhängigkeit Deutschlands von russischen Energielieferungen machte damals aus einer Frage der Versorgung zugleich eine Frage außenpolitischer Handlungsfreiheit.
+Der Beitrag ist auf den Tag nach Beginn des russischen Großangriffs auf die Ukraine datiert. Die Abhängigkeit Deutschlands von russischen Energielieferungen machte damals aus einer Frage der Versorgung zugleich eine Frage außenpolitischer Handlungsfreiheit. Die Autoren fragen, wie sich mögliche Ausfälle russischer Lieferungen abfedern lassen, ohne die Energiewende zu gefährden. Sie ziehen dafür Einschätzungen aus der Wissenschaft heran.
 
 Nach dem Gedankenstrich gibt „nun“ das Tempo vor, „muss“ den Grad der Dringlichkeit. Das Passiv lässt die Zuständigkeit offen. Eine Familie kann ihre Heizung niedriger einstellen. Über die Infrastruktur, von der sie abhängt, entscheidet sie kaum allein.
 
@@ -427,7 +429,7 @@ Man kann den Verbrauch kurzfristig senken. Bis ein Wohnviertel eine andere Wärm
 
 Zu Beginn erfahren wir, gegen wen sich der Einschüchterungsversuch richtete. Betroffen war eine Politikerin. „Versuch“ sagt etwas über die Absicht der Handelnden, lässt den Erfolg aber offen. Im zweiten Teil wechselt die Hauptrolle. Jetzt wandert „die Wut“. Die Alliteration von „Wenn“, „Wut“ und „wandert“ gibt der Formulierung einen einprägsamen Rhythmus. Ein Gefühl bekommt Beine, während die handelnden Menschen in den Hintergrund treten.
 
-Der Ortswechsel hat Folgen. Wo sich Menschen aus Gemeinde, Verein oder Nachbarschaft kennen, können die Folgen eines politischen Konflikts bis in den Alltag hineinreichen. Wer in einer solchen Umgebung ein Amt übernehmen möchte, muss unter Umständen auch an die Belastung der eigenen Familie denken.
+Der Artikel führt von Drohungen in Telegram-Gruppen zu einer Versammlung vor dem Wohnhaus der sächsischen Gesundheitsministerin Petra Köpping. Anschließend beschreibt Julius Geiler, wie sich die radikalisierten Proteste gegen die Corona-Maßnahmen dezentral ausbreiteten und in anderen Bundesländern Nachahmer fanden. Dieser Ortswechsel hat Folgen. Wo sich Menschen aus Gemeinde, Verein oder Nachbarschaft kennen, können die Folgen eines politischen Konflikts bis in den Alltag hineinreichen. Wer in einer solchen Umgebung ein Amt übernehmen möchte, muss unter Umständen auch an die Belastung der eigenen Familie denken.
 
 Auffällig ist die Richtung „in die Provinz“. Von wo aus betrachtet erscheint ein Ort eigentlich als Provinz? Die Bezeichnung verrät etwas über den Blick aus einem Zentrum. Sie belegt keinen Gegensatz zwischen friedlichen Städten und wütenden Dörfern.
 
@@ -456,7 +458,7 @@ Auch harte Kritik kann eine Antwort in der Sache verlangen. Einschüchterung zie
 
 Jemanden willkommen zu heißen, dauert einen Augenblick. Jemandem einen Platz im Schulleben zu geben, kann Monate dauern. Schon im Wort „Willkommensklassen“ steckt deshalb eine Frage nach der Zeit. Wie lange bleibt ein neu angekommenes Kind Gast?
 
-In Berlin sollen solche Klassen neu zugewanderten Kindern und Jugendlichen den Einstieg mit besonderer Sprachförderung ermöglichen. Das Wort „Neustart“ beschreibt diesen Einstieg von der aufnehmenden Schule aus. Ein Jugendlicher kann aber schon jahrelang Mathematik gelernt haben. In diesem Fach hätte er womöglich viel zu verlieren, wenn er noch einmal ganz von vorn beginnen müsste.
+In Berlin sollen solche Klassen neu zugewanderten Kindern und Jugendlichen den Einstieg mit besonderer Sprachförderung ermöglichen. Der Artikel berichtet über das Berliner Dreilinden-Gymnasium, das ukrainische Schülerinnen und Schüler aufgenommen hat. Für viele stellt sich die Frage, wie viel Zeit sie noch dem ukrainischen Fernunterricht widmen sollen. Der „Neustart“ kann also mit der Fortsetzung des bisherigen Unterrichts zusammenfallen. Ein Jugendlicher kann aber schon jahrelang Mathematik gelernt haben. In diesem Fach hätte er womöglich viel zu verlieren, wenn er noch einmal ganz von vorn beginnen müsste.
 
 Nehmen wir an, eine Schülerin versteht nach einigen Monaten die Aufgabenstellung auf Deutsch. Das wäre ein Erfolg. Kann sie zu diesem Zeitpunkt auch im Fachunterricht weiterarbeiten und hat sie Mitschülerinnen, mit denen sie in der Pause spricht? Diese Fragen könnten ganz andere Antworten ergeben.
 
@@ -465,13 +467,13 @@ Nehmen wir an, eine Schülerin versteht nach einigen Monaten die Aufgabenstellun
 > [!METHODE]
 > Le groupe *ins deutsche Schulsystem* indique la destination. Pour juger le trajet, mobiliser *der Übergang in die Regelklasse*, *am Fachunterricht teilnehmen* et *an Vorkenntnisse anknüpfen*. Le premier verbe à particule appelle *an* et le datif, le second *an* et l’accusatif.
 
-**Relance possible** — *Welche Beobachtung könnte gegen Ihre Einschätzung sprechen?*
+**Relance possible** — *Woran würden Sie erkennen, dass die Unterstützung nach dem Wechsel noch nicht ausreicht?*
 
-Wenn Schülerinnen und Schüler unmittelbar nach dem Wechsel den Anschluss verlieren, wäre der frühe Übergang allein kein Erfolg. Dann müsste man auch die weitere Unterstützung untersuchen.
+Wenn Schülerinnen und Schüler unmittelbar nach dem Wechsel den Anschluss verlieren, wäre der frühe Übergang allein kein Erfolg. Ich würde dann untersuchen, ob sie im Fachunterricht weiter sprachlich unterstützt werden.
 
 ### Q16
 
-*Zeit online*, 02.06.2022 — **Rechnet endlich mit ihnen !**
+*Zeit online*, 02.06.2022 — **Rechnet endlich mit ihnen!**
 
 > [!INDICATION]
 > Modifier la terminaison de l’impératif *rechnet* pour s’adresser à une personne tutoyée. Puis retirer *endlich*.
@@ -487,12 +489,12 @@ Wenn Schülerinnen und Schüler unmittelbar nach dem Wechsel den Anschluss verli
 
 Und wer sind die anderen? Das kleine „ihnen“ nach „mit“ steht im Dativ Plural. Es kann Menschen bezeichnen, aber auch Dinge oder Ereignisse. Besonders aufschlussreich finde ich die Wendung *mit jemandem rechnen*. Wenn ich mit jemandem rechne, erwarte ich, dass er kommt. Wenn es von einer Gruppe heißt, mit ihr sei zu rechnen, nehme ich auch ihren Einfluss ernst. In einem passenden Zusammenhang könnte sogar das Rechnen mit Zahlen anklingen.
 
-Diese Möglichkeiten haben unterschiedliche Folgen. Eine erwartete Schwierigkeit verlangt Vorsorge. Eine übersehene Gruppe verlangt womöglich Mitsprache. Erst der Bezug des Pronomens würde hier entscheiden.
+Der Vorspann des Artikels klärt, wer gemeint ist. Christiane Grefe und Katharina Menne fragen, warum noch immer so wenige Frauen in technischen Berufen arbeiten. Das Beispiel der Ingenieurin Babette Müller-Reichenwallner zeigt, wie überraschend ihr Fachwissen für einen Kunden war. In diesem Zusammenhang fordert der Titel dazu auf, die Kompetenz von Frauen in technischen Berufen selbstverständlich einzukalkulieren. Dabei kann das Rechnen zugleich als Anspielung auf die Fachgebiete anklingen.
 
-**Der Titel verteilt die Rollen schon vor ihrer Besetzung. Die Angesprochenen sollen ihre Erwartungen ändern, und sie hätten es offenbar früher tun sollen.**
+**Der Imperativ verlangt einen Wechsel der Erwartungen. Wer in technischen Berufen selbstverständlich mit Frauen rechnet, wird von ihrer Fachkenntnis weniger überrascht sein.**
 
 > [!PIEGE]
-> *Mit ihnen rechnen* permet d’envisager leur venue ou de tenir compte d’eux. *Auf sie zählen* signifie compter sur leur aide. La minuscule de *ihnen* au milieu de la phrase écarte ici le pronom de politesse *Ihnen*. Aucun groupe précis n’est nommé.
+> *Mit ihnen rechnen* permet d’envisager leur venue ou de tenir compte d’eux. *Auf sie zählen* signifie compter sur leur aide. La minuscule de *ihnen* au milieu de la phrase écarte ici le pronom de politesse *Ihnen*. Le titre abrégé du sujet laisse le référent ouvert. Le surtitre de l’article le précise.
 
 **Relance possible** — *Würden Sie die Aufforderung mit „Rechnen Sie endlich mit ihnen!“ wiedergeben?*
 
@@ -506,7 +508,7 @@ Pour l’oral, préparer une première phrase courte et un exemple que l’on pe
 
 ### Q17
 
-*Die Welt*, 09.06.2022 — **Mehr Doppelnamen und Namensänderungen? Was für die Deutschen leichter werden soll**
+*Die Welt*, 09.06.2022 selon le relevé ENS (08.06.2022 en ligne) — **Mehr Doppelnamen und Namensänderungen? Was für die Deutschen leichter werden soll**
 
 > [!INDICATION]
 > Décomposer *Doppelname* et *Namensänderung*. Pourrait-on avoir l’un sans passer soi-même par l’autre ?
@@ -522,7 +524,7 @@ Ein Name steht in einem Ausweis. Er wird aber auch jeden Tag ausgesprochen, etwa
 
 Ich stelle mir eine Familie vor, in der die Eltern verschiedene Nachnamen tragen. Das Kind trägt bisher nur einen davon. Mit einem Doppelnamen könnte es die Verbindung zu beiden Eltern auch für Außenstehende sichtbar machen. Ein anderes Kind möchte vielleicht gerade den Namen behalten, unter dem seine Freunde es kennen. Beide Wünsche haben mit Zugehörigkeit zu tun.
 
-Die Überschrift beginnt mit der Frage nach der Zahl solcher Namen und wechselt dann zu den Möglichkeiten der Menschen. „Leichter“ sagt etwas über eine Hürde. „Soll“ verweist auf ein Vorhaben. Wie viele Menschen davon Gebrauch machen würden, ist eine weitere Frage.
+Die Überschrift beginnt mit der Frage nach der Zahl der Doppelnamen und der Namensänderungen und wechselt dann zu den Möglichkeiten der Menschen. „Leichter“ sagt etwas über eine Hürde. „Soll“ verweist auf ein Vorhaben. Die Ampelkoalition wollte unter anderem ermöglichen, dass beide Eheleute einen gemeinsamen Doppelnamen führen und ihn an ihre Kinder weitergeben. Wie viele Menschen davon Gebrauch machen würden, ist eine weitere Frage.
 
 **Der Wert der Wahlfreiheit lässt sich kaum an der Zahl der Namensänderungen messen. Wer sich frei entscheiden kann, darf sich auch dafür entscheiden, seinen Namen zu behalten.**
 
@@ -531,7 +533,7 @@ Die Überschrift beginnt mit der Frage nach der Zahl solcher Namen und wechselt 
 
 **Relance possible** — *Welche Zahlen könnten die erste Frage beantworten?*
 
-Man könnte vergleichen, wie viele Doppelnamen in zwei gleich langen Zeiträumen gewählt wurden. Um eine Entwicklung zu erkennen, bräuchte man auch die Gesamtzahl der Fälle, in denen eine Wahl möglich war.
+Man könnte vergleichen, wie viele Doppelnamen gewählt und wie viele Namen geändert wurden, jeweils in zwei gleich langen Zeiträumen. Um eine Entwicklung zu erkennen, bräuchte man auch die Gesamtzahl der Fälle, in denen eine Wahl möglich war.
 
 ### Q18
 
@@ -551,7 +553,7 @@ Man könnte vergleichen, wie viele Doppelnamen in zwei gleich langen Zeiträumen
 
 Für die Beliebtheit eines teuren Kleidungsstücks gibt es mindestens zwei plausible Gründe. Wer ein seltenes Modell trägt, hebt sich von anderen ab. Doch dazu müssen andere das Modell erkennen. Gerade die Gruppe, von der man sich unterscheiden möchte, muss also wissen, was an dieser Jacke besonders ist. Schon das gemeinsame Wissen über die Marke kann ein Gefühl von Zugehörigkeit schaffen.
 
-Ein kleiner Versuch wäre aufschlussreich. Wie würden dieselben Jugendlichen die Jacke beurteilen, wenn man das Logo verdeckte?
+Eine dpa-Fassung mit derselben Überschrift verweist auch auf soziale Medien. Wenn Influencerinnen und Influencer eine Marke sichtbar machen, kann eine Gruppe über Plattformen hinweg lernen, ein bestimmtes Modell zu erkennen. Ein kleiner Versuch wäre aufschlussreich. Wie würden dieselben Jugendlichen die Jacke beurteilen, wenn man das Logo verdeckte?
 
 **Die Marke kann zugleich ein Erkennungszeichen für die Gruppe und ein Mittel zur Unterscheidung innerhalb dieser Gruppe sein.** Verkaufszahlen allein würden darüber wenig verraten.
 
@@ -576,16 +578,16 @@ Nein. Manche erkennen den Schnitt auch ohne Logo. Außerdem kann das Zeichen fü
 
 **Problématique** — Warum wird jemand, der beruflich beobachtet, selbst zum Gegenstand der Beobachtung?
 
-Ein Preisermittler soll herausfinden, wie viel eine Ware oder eine Dienstleistung kostet. In der Überschrift erfahren wir zuerst etwas über den Preisermittler selbst. Der erste Satzteil, „Verwunderte Blicke“, lenkt unsere Aufmerksamkeit sofort auf die Reaktion der Umstehenden. Für einen Augenblick sehen wir die Person aus der Sicht der anderen.
+Knut Schirrmeister notiert regelmäßig Preise für das Statistische Landesamt. Seine Daten fließen in die Berechnung der Inflationsrate ein. In der Überschrift erfahren wir zuerst etwas über den Preisermittler selbst. Der erste Satzteil, „Verwunderte Blicke“, lenkt unsere Aufmerksamkeit sofort auf die Reaktion der Umstehenden. Für einen Augenblick sehen wir die Person aus der Sicht der anderen.
 
 Im Alltag ist es ganz normal, ein Preisschild zu lesen. Wer aber zum wiederholten Mal viele Preise aufschreibt und dann vielleicht nichts kauft, fällt auf. Was aus Sicht eines Kunden seltsam wirken kann, ist für einen Preisvergleich über längere Zeit wichtig. Bei einer billigeren Packung muss man zum Beispiel prüfen, ob sie noch genauso viel enthält wie beim letzten Mal.
 
-Besonders gut hört man den Gesprächston im letzten Wort. In der Wendung „bekomme ich schon“ klingt für mich ein Zugeständnis an. Man könnte danach eine Einschränkung erwarten, ohne zu wissen, wie sie ausfällt.
+Besonders gut hört man den Gesprächston im letzten Wort. In der Wendung „bekomme ich schon“ klingt für mich ein Zugeständnis an. Im Interview folgt tatsächlich eine Einschränkung. Schirrmeister berichtet von verwunderten Blicken, angesprochen hätten ihn aber nur Verkäuferinnen und Verkäufer.
 
 **Im Mittelpunkt steht ein Tausch der Rollen. Wer eben noch Waren und Preise verglichen hat, fragt sich plötzlich, wie er selbst auf andere wirkt.**
 
 > [!METHODE]
-> Dans une phrase déclarative en allemand, le groupe placé avant le verbe conjugué peut être un complément entier. Dans la citation, le pluriel en tête contraste avec *bekomme* à la première personne du singulier. À l’oral, restituer le témoignage par *Die Person räumt ein, dass …* si l’on retient la valeur concessive.
+> Dans une phrase déclarative en allemand, le groupe placé avant le verbe conjugué peut être un complément entier. Dans la citation, *verwunderte Blicke* occupe la première position. L’accord de *bekomme* permet de reconnaître *ich* comme sujet. À l’oral, restituer le témoignage par *Die Person räumt ein, dass …* si l’on retient la valeur concessive.
 
 **Relance possible** — *Wie lässt sich Ihr Beispiel mit der Packung überprüfen?*
 
@@ -640,10 +642,10 @@ Nennen wir die Person probeweise *Schuhmacher*. Jetzt denke ich zuerst an ein Ha
 
 Warum könnte sich die Mühe lohnen? Angenommen, ein Paar erinnert mich an meinen ersten Auftritt mit einer Tanzgruppe. Dann wäre ein neues Paar derselben Marke zwar ein Ersatz für den Alltag. Die Erinnerung hinge aber immer noch an den alten Schuhen.
 
-**Der spielerische Titel macht verständlich, warum jemand einen ganz bestimmten Gegenstand erhalten möchte.** Ob es tatsächlich um Pflege, Reparatur oder ein anderes Angebot geht, lässt der Name offen.
+**Der spielerische Titel macht verständlich, warum jemand einen ganz bestimmten Gegenstand erhalten möchte.** Ein Zeit-Online-Interview mit derselben Rubrik stellt den Schuhreparateur Hagen Matuszak vor. Er repariert auch gewöhnliche Turnschuhe. Das Interview erschien allerdings im Mai, während die Themenliste den 21. Juni 2022 angibt.
 
 > [!PIEGE]
-> Un composé peut suggérer une histoire sans en attester les circonstances. L’exemple de la danse se signale par *angenommen*. On ne connaît à partir du titre ni l’identité d’une personne, ni son lieu de travail, ni le nom d’une éventuelle entreprise.
+> Un composé peut suggérer une histoire sans en attester les circonstances. L’exemple de la danse se signale par *angenommen*. L’entretien de mai donne un exemple réel des activités suggérées par le titre. L’écart de date laisse incertaine son identification avec le support de l’oral.
 
 **Relance possible** — *Ist eine Reparatur automatisch umweltfreundlich?*
 
@@ -667,7 +669,7 @@ Frankreich handelt, Klimt hat gemalt. Über die Person, der das Bild genommen wu
 
 Zum historischen Hintergrund gehört das Schicksal der jüdischen Eigentümerin Nora Stiasny. Sie musste 1938 nach dem „Anschluss“ Österreichs ein Gemälde Gustav Klimts unter dem Druck der nationalsozialistischen Verfolgung verkaufen. Das Bild *Rosen unter Bäumen* gelangte später in das Pariser Musée d’Orsay. Für die Frage nach den Ansprüchen ihrer Erben ist damit entscheidend, was sich hinter dem Wort *Verkauf* verbirgt. Konnte die Eigentümerin das Angebot überhaupt ablehnen?
 
-Auch das Verb „beschließt“ ist wichtig. Zwischen der Entscheidung über die Rückgabe und der Übergabe an die Berechtigten können weitere Schritte liegen.
+Auch das Verb „beschließt“ ist wichtig. Die französische Nationalversammlung hatte am 25. Januar 2022 den Gesetzentwurf in erster Lesung angenommen. Zwischen diesem parlamentarischen Schritt und der Übergabe des Gemäldes lagen weitere Schritte.
 
 **Wenn man den Weg des Gemäldes nachzeichnet, bekommt die Rückgabe einen Adressaten. Zur Geschichte des Kunstwerks gehört auch die Geschichte der Familie, die es verlor.**
 
@@ -680,7 +682,7 @@ Sie macht den Druck der Verfolgung sichtbar. Ein Preis und eine Unterschrift sag
 
 ### Q23
 
-*Süddeutsche Zeitung*, 30.12.2022 (date portée sur la liste, postérieure à la session) — **Historie: Toxische Denkmäler**
+*Süddeutsche Zeitung*, 30.12.2021 (l’ENS indique 2022 par erreur) — **Historie: Toxische Denkmäler**
 
 > [!INDICATION]
 > À quel domaine emprunte-t-on l’adjectif ? Chercher qui ou quoi pourrait être atteint si l’on poursuit la métaphore.
@@ -694,14 +696,14 @@ Sie macht den Druck der Verfolgung sichtbar. Ein Preis und eine Unterschrift sag
 
 Wer ein Denkmal „toxisch“ nennt, leiht sich ein Wort aus der Sprache der Gifte. Die Metapher lenkt den Blick auf die Wirkung und auf diejenigen, die ihr ausgesetzt sind. Was geschieht mit einem öffentlichen Platz, wenn dort jemand geehrt wird, der einen Teil der Bevölkerung ausgegrenzt hat?
 
-Stellen wir uns dieselbe Statue an zwei Orten vor. Vor dem Rathaus schaut die dargestellte Person von oben auf die Menschen herab, die dort ihre Angelegenheiten regeln. In einer Ausstellung könnte man neben der Statue Briefe der Menschen lesen, die gegen ihre Errichtung protestiert haben. Am Material der Figur hat sich dabei nichts geändert. Verändert hat sich, wer in ihrer Nähe zu Wort kommt.
+Der Artikel führt in die Spandauer Ausstellung *Enthüllt*. Dort stehen unter anderem Figuren der Berliner Siegesallee, die einst preußische Herrscher und Staatsmänner ehrten. Der Wechsel des Ortes ändert, wie die Besucherinnen und Besucher diesen Figuren begegnen. Stellen wir uns dieselbe Statue an zwei Orten vor. Vor dem Rathaus schaut die dargestellte Person von oben auf die Menschen herab, die dort ihre Angelegenheiten regeln. In einer Ausstellung könnte man neben der Statue Briefe der Menschen lesen, die gegen ihre Errichtung protestiert haben. Am Material der Figur hat sich dabei nichts geändert. Verändert hat sich, wer in ihrer Nähe zu Wort kommt.
 
 Das Wort „toxisch“ kann eine Debatte eröffnen, weil es die Folgen einer Ehrung ernst nimmt. Es kann die Debatte auch verkürzen, wenn es schon als Beweis für einen Schaden gelten soll.
 
 **Beim Streit um ein Denkmal geht es also auch darum, wer an diesem Ort bis heute das letzte Wort hat.**
 
 > [!METHODE]
-> *An jemanden erinnern* signifie rappeler le souvenir de quelqu’un, *jemanden ehren* lui rendre hommage. Illustrer la différence avec *die Inschrift* (l’inscription), *der Sockel* (le socle) ou *der Standort* (l’emplacement). Le pluriel ne livre aucun monument précis. La date imprimée est conservée sans lui substituer une année supposée.
+> *An jemanden erinnern* signifie rappeler le souvenir de quelqu’un, *jemanden ehren* lui rendre hommage. Illustrer la différence avec *die Inschrift* (l’inscription), *der Sockel* (le socle) ou *der Standort* (l’emplacement). L’article présente des sculptures retirées de l’espace public. Comparer les raisons de leur érection et la manière dont l’exposition les présente.
 
 **Relance possible** — *Würde eine zusätzliche Tafel immer ausreichen?*
 
@@ -721,7 +723,7 @@ Das ist fraglich. Sie müsste dafür im Alltag überhaupt wahrgenommen werden. E
 
 **Problématique** — Wie lenkt die Rede von einem einzigen Gerechten den Blick auf die übrigen Figuren eines Passionsspiels?
 
-In Oberammergau in Bayern stellen viele Menschen gemeinsam die Passion Jesu auf der Bühne dar. Auf diesen kollektiven Vorgang folgt in der Überschrift ein scharfer Wechsel zum Singular. „Ein Gerechter“ würde schon jemanden hervorheben. Mit „einziger“ scheint für einen zweiten Gerechten kein Platz mehr zu sein.
+In Oberammergau in Bayern stellen viele Menschen gemeinsam die Passion Jesu auf der Bühne dar. Die Rezension bespricht die Premiere der Inszenierung von Christian Stückl im Mai 2022 nach der pandemiebedingten Verschiebung. Auf diesen kollektiven Vorgang folgt in der Überschrift ein scharfer Wechsel zum Singular. „Ein Gerechter“ würde schon jemanden hervorheben. Mit „einziger“ scheint für einen zweiten Gerechten kein Platz mehr zu sein.
 
 Diese Zuspitzung hat Folgen für die Zuschauer. Sie könnten darauf warten, den einen Menschen zu erkennen, auf dessen Seite sie stehen sollen. Dabei kann schon die Anordnung auf der Bühne ihr Urteil beeinflussen. Steht eine Figur allein im Licht und die Menge geschlossen im Dunkeln, sieht man kaum, ob es in dieser Menge Widerspruch gibt.
 
@@ -750,7 +752,7 @@ Schon eine Person, die beim Ruf der anderen schweigt und einen Schritt zurücktr
 
 **Problématique** — Wer darf über die Zukunft eines Gegenstands entscheiden, wenn seine Herkunft Fragen aufwirft?
 
-Die Frage „Was wird aus …?“ richtet den Blick nach vorn. Das Wort „belasteten“ zwingt uns zugleich, zurückzuschauen. Einem Gegenstand sieht man oft gar nicht an, warum es problematisch sein könnte, dass ein bestimmtes Museum ihn besitzt.
+Die Frage „Was wird aus …?“ richtet den Blick nach vorn. Das Wort „belasteten“ zwingt uns zugleich, zurückzuschauen. Einem Gegenstand sieht man oft gar nicht an, warum es problematisch sein könnte, dass ein bestimmtes Museum ihn besitzt. Der Artikel geht von Sammlungen in österreichischen Museen aus. Im Januar 2022 setzte Österreich eine Expertengruppe ein, die Empfehlungen zum Umgang mit Objekten aus kolonialen Kontexten in den Bundesmuseen erarbeiten sollte.
 
 Nehmen wir eine Schale, bei der das Museum zwar den Namen eines Sammlers kennt, aber kaum etwas über die früheren Besitzer weiß. Dann wäre zuerst zu klären, woher der Sammler sie hatte. Inventarbücher können weiterhelfen. Vielleicht wissen Menschen am Herkunftsort, wozu die Schale diente und unter welchen Umständen sie fortgebracht wurde. Sie hätten dem Museum dann mehr mitzuteilen als eine fehlende Jahreszahl.
 
@@ -781,7 +783,7 @@ Nein. Sie zeigt zunächst, was wir noch nicht wissen. Man müsste die Quellen au
 
 Ich stelle die Frage einmal anders. *Finanziert Scholz die Rüstung, ohne das Soziale zu kürzen?* Jetzt steht zur Debatte, ob beides überhaupt vereinbar ist. Mit dem einleitenden „Wie“ setzt die Überschrift diese Vereinbarkeit schon voraus und verspricht eine Erklärung.
 
-Zum politischen Hintergrund im Juni 2022 gehört das Sondervermögen für die Bundeswehr in Höhe von 100 Milliarden Euro. Das Wort „Vermögen“ kann den Eindruck erwecken, das Geld liege schon bereit. Tatsächlich ging es um die Möglichkeit, dafür gesondert Kredite aufzunehmen. So lassen sich zusätzliche Ausgaben finanzieren, ohne im selben Haushalt sofort Sozialausgaben um denselben Betrag zu kürzen.
+Zum politischen Hintergrund im Juni 2022 gehört das Sondervermögen für die Bundeswehr in Höhe von 100 Milliarden Euro. Das Wort „Vermögen“ kann den Eindruck erwecken, das Geld liege schon bereit. Tatsächlich ging es um eine eigene Kreditermächtigung außerhalb des regulären Bundeshaushalts. Für diese Kredite gilt die Schuldenbremse nicht. Der Bundestag stimmte der Regelung am 3. Juni 2022 zu. So lassen sich zusätzliche Ausgaben finanzieren, ohne im selben Haushalt sofort Sozialausgaben um denselben Betrag zu kürzen.
 
 Was geschieht später? Kredite verursachen Zinskosten und müssen bedient werden. Welche Folgen das für den Spielraum künftiger Haushalte hat, hängt auch von Einnahmen und anderen politischen Entscheidungen ab.
 
@@ -812,7 +814,7 @@ Wer jemanden „auf Linie“ bringt, gibt eine Richtung vor und erwartet, dass d
 
 Für Wien ist 1938 eine entscheidende Zäsur. Nach dem „Anschluss“ Österreichs waren jüdische Künstlerinnen und Künstler Verfolgung und Ausgrenzung ausgesetzt. Die Eingriffe betrafen auch die Institutionen, die Werke ankauften, ausstellten oder aus ihren Sammlungen entfernten. So bestimmte die NS-Kunstpolitik auch über die beruflichen Chancen derjenigen, die ihre Werke der Öffentlichkeit zeigen wollten.
 
-Wie könnte man die Auswahl selbst zeigen? Neben einem Bild könnte ein Museum etwa zwei Verzeichnisse aus der Zeit vor und nach einem Eingriff zeigen. Ein verschwundener Name würde zur Frage führen, was mit diesem Menschen geschehen ist.
+Die Ausstellung im MUSA des Wien Museums macht diese Auswahl unter anderem anhand von Akten der Reichskammer der bildenden Künste sichtbar. Die Mitgliedschaft bestimmte, wer in diesem Bereich beruflich arbeiten durfte. Wie könnte man einen Ausschluss im Einzelfall zeigen? Neben einem Bild könnte ein Museum etwa zwei Verzeichnisse aus der Zeit vor und nach einem Eingriff zeigen. Ein verschwundener Name würde zur Frage führen, was mit diesem Menschen geschehen ist.
 
 **Eine Ausstellung über Kunstpolitik kann dort besonders aufschlussreich sein, wo sie erklärt, wessen Werke das damalige Publikum nicht mehr zu sehen bekam.**
 
@@ -839,7 +841,7 @@ Er zeigt möglicherweise, dass ein Name fehlt. Warum die Person fehlt, müsste m
 
 Karl Lueger war von 1897 bis 1910 Bürgermeister von Wien. Er machte Antisemitismus zu einem Mittel seiner Politik. Wenn die Stadt heute über sein Denkmal spricht, geht es deshalb auch darum, welche Form der Anerkennung sie einem früheren Bürgermeister auf Dauer gewährt.
 
-„Wien kündigt … an.“ Das klingt zunächst nach einer klaren Handlung. Doch was Spaziergänger auf dem Platz einmal sehen werden, lässt sich dem langen Ausdruck „künstlerische Kontextualisierung“ kaum entnehmen. Die Anführungszeichen laden dazu ein, diese Wortwahl genauer zu prüfen. Ein Kontext kann eine Ehrung erklären. Er kann sie auch stören.
+„Wien kündigt … an.“ Das klingt zunächst nach einer klaren Handlung. Doch was Spaziergänger auf dem Platz einmal sehen werden, lässt sich dem langen Ausdruck „künstlerische Kontextualisierung“ kaum entnehmen. Die Anführungszeichen laden dazu ein, diese Wortwahl genauer zu prüfen. Die Wiener Kulturstadträtin Veronica Kaup-Hasler kündigte an, dafür einen Wettbewerb vorzubereiten. Der Wettbewerb sollte erst zeigen, wie der Eingriff aussehen könnte. Ein Kontext kann eine Ehrung erklären. Er kann sie auch stören.
 
 Ich stelle mir vor, man sähe schon von weitem neben dem Namen Luegers die Worte von Menschen, die unter seiner Politik gelitten haben. Dann würden sich die Ehrung und der Einspruch auf demselben Platz begegnen. Wer nur auf eine entfernte Informationstafel verwiesen wird, könnte dagegen an der Ehrung vorbeigehen, ohne den Widerspruch zu bemerken.
 
@@ -874,12 +876,12 @@ Ich möchte den Satz Wort für Wort hören. „Wir Täter“ klingt nach einem B
 
 Mit „ja“ tut die Stimme so, als wären wir uns schon einig. Mit „auch“ verlangt sie zunächst nur eine Ergänzung. Es wäre durchaus möglich, dass ein Mensch in einem Zusammenhang Täter und in einem anderen Opfer ist. Bei „irgendwie“ könnte man nun eine Erklärung erwarten, worin die eigene Opfererfahrung bestanden haben soll. Stattdessen führt „hauptsächlich“ eine Rangordnung ein. Mit erstaunlicher Sicherheit wird gewichtet, was eben noch kaum bestimmt werden konnte.
 
-Der Verweis auf das *ZDF Magazin Royale* legt es nahe, diese Bewegung als satirische Vorführung einer Entlastungsstrategie zu lesen. Die Stimme, die so redet, das Fernsehformat und die Zeitung, die den Satz herausgreift, sind dabei auseinanderzuhalten.
+Jan Böhmermann spricht den Satz in der Sendung ironisch. Anlass sind unter anderem Reaktionen auf das Instagram-Projekt über Sophie Scholl. Er spielt eine Stimme, die die Erinnerung an den Nationalsozialismus dazu benutzt, die Deutschen vor allem als Opfer zu sehen. Die Zeitung greift den Satz als Beispiel für diese satirische Umkehrung auf.
 
 **Die Ausrede verrät sich im Übergang von „auch“ zu „hauptsächlich“. Wer zunächst eine zweite Erfahrung hinzufügen wollte, erklärt sie am Ende zur Hauptsache. Die eigene Täterschaft wird zur Nebensache.**
 
 > [!PIEGE]
-> Le nom de Jan Böhmermann situe l’émission. On ne peut lui attribuer la phrase comme une conviction personnelle. Pour commenter une voix mise en scène, dire *die zitierte Stimme* ou *die Sprecherrolle*. La particule *ja* non accentuée présente un élément comme déjà admis.
+> Jan Böhmermann prononce la phrase et joue un rôle satirique. Distinguer les mots qu’il prononce de la thèse qu’il tourne en dérision. Pour commenter une voix mise en scène, dire *die zitierte Stimme* ou *die Sprecherrolle*. La particule *ja* non accentuée présente un élément comme déjà admis.
 
 **Relance possible** — *Worin bestünde hier der Unterschied zwischen einer ernsthaften Ergänzung und einer Ausrede?*
 
@@ -932,12 +934,12 @@ An dem Wort „nur“ hängt hier sehr viel. Ohne dieses Wort würde der Satz be
 
 Der 27. Januar ist der Jahrestag der Befreiung von Auschwitz durch die Rote Armee 1945. An diesem Tag lässt sich gut zeigen, was die beiden Perspektiven leisten. Um zu verstehen, wie die Nationalsozialisten die Verfolgung und Ermordung der europäischen Jüdinnen und Juden organisierten, muss man die Täter, die beteiligten deutschen Behörden, ihre Helfer und die Orte der Verbrechen genau benennen.
 
-Wer heute in einem anderen Land die Zeugnisse der Überlebenden liest, muss keine deutsche Familiengeschichte haben, um sich davon angesprochen zu fühlen. Der Kreis derer, die zuhören und die Erinnerung weitertragen können, ist größer als der Kreis derer, die für ein bestimmtes Verbrechen verantwortlich waren.
+Saba-Nur Cheema schildert in ihrem Gastbeitrag, wie sie durch das Tagebuch von Anne Frank von der Schoah erfuhr. Damit gibt sie der Aussage des Titels eine persönliche Grundlage. Wer das Tagebuch liest, braucht keine deutsche Familiengeschichte, um sich davon angesprochen zu fühlen. Der Kreis derer, die zuhören und die Erinnerung weitertragen können, ist größer als der Kreis derer, die für ein bestimmtes Verbrechen verantwortlich waren.
 
 **Der Satz erweitert den Kreis der Angesprochenen. Die Verantwortung für die Verbrechen bleibt dabei historisch genau zuzuordnen.**
 
 > [!METHODE]
-> Dans la citation, le nom *Geschichte* se restitue après *deutsche*. La construction usuelle *nicht nur …, sondern auch …* aide à comprendre la portée de la négation. Respecter en citant la formulation resserrée du titre, sans y ajouter *auch*. Les guillemets ne donnent pas l’identité de la personne citée.
+> Dans la citation, le nom *Geschichte* se restitue après *deutsche*. La construction usuelle *nicht nur …, sondern auch …* aide à comprendre la portée de la négation. Respecter en citant la formulation resserrée du titre, sans y ajouter *auch*. L’original identifie la signataire de la tribune, Saba-Nur Cheema.
 
 **Relance possible** — *Wie könnte man beide Perspektiven im Unterricht verbinden?*
 
@@ -948,25 +950,25 @@ Man könnte vom Zeugnis einer Überlebenden ausgehen, die für ihre Verfolgung v
 *Deutsche Welle*, 03/12/2021 — **Humboldt-Forum: Immer wieder Streit ums Stadtschloss**
 
 > [!INDICATION]
-> Comparer les deux noms propres qui encadrent le titre. Lequel pourrait continuer à désigner une institution si elle changeait d’adresse ?
+> Comparer les deux désignations qui encadrent le titre. Lequel pourrait continuer à désigner une institution si elle changeait d’adresse ?
 
 > [!INDICATION]
-> Se placer sur la place actuelle avec deux photographies anciennes de périodes différentes. De quel cliché un passant aurait-il le plus besoin ?
+> Distinguer la reconstitution d’un élément architectural et le message qu’il peut porter pour le public d’aujourd’hui.
 
 #### Solution
 
 **Problématique** — Warum dauert der Streit um das Berliner Schloss auch nach dem Wiederaufbau der Fassaden an?
 
-Die Überschrift gibt einem Ort zwei Namen. „Humboldt-Forum“ bezeichnet eine Kulturinstitution in Berlin. „Stadtschloss“ lenkt den Blick auf die Geschichte und die äußere Gestalt des Gebäudes. Zwischen den beiden Bezeichnungen steht das eigentliche Thema, der wiederkehrende Streit.
+Die Überschrift verbindet eine Kulturinstitution mit dem Gebäude, in dem sie untergebracht ist. „Humboldt-Forum“ bezeichnet eine Kulturinstitution in Berlin. „Stadtschloss“ lenkt den Blick auf die Geschichte und die äußere Gestalt des Gebäudes. Zwischen den beiden Bezeichnungen steht das eigentliche Thema, der wiederkehrende Streit.
 
 An diesem Ort stand das im Krieg beschädigte Berliner Schloss, das die DDR 1950 sprengen ließ. Später entstand dort der Palast der Republik, der nach der Wiedervereinigung abgetragen wurde. Der Neubau für das Humboldt Forum zeigt auf mehreren Seiten rekonstruierte barocke Fassaden. Wer heute über den Schlossplatz geht, kann sich eine Vorstellung von der früheren Residenz machen. Für den Palast der Republik braucht derselbe Spaziergänger eher ein Foto.
 
-Gerade diese ungleiche Sichtbarkeit hilft, „immer wieder“ zu verstehen. Für die einen kehrt ein vertrautes Stadtbild zurück. Andere müssen erst erklären, welches Gebäude zu ihrer eigenen Erinnerung an Berlin gehört. Und wer eine Ausstellung im Inneren besucht, kann erneut fragen, wie der äußere Rahmen die Wahrnehmung der Sammlungen prägt.
+Der Bericht der Deutschen Welle behandelt einen konkreten Streit um die Kuppel. Bei ihrer Rekonstruktion wurden ein Kreuz und eine biblische Inschrift wieder angebracht. Wer darin vor allem ein historisches Zeugnis sieht, kann die Rekonstruktion als Teil der Baugeschichte verteidigen. Wer fragt, wie das Humboldt Forum heute auf seine Besucherinnen und Besucher wirkt, kann die Inschrift als öffentliche Botschaft lesen. Daraus ergibt sich die Frage, wie die christliche Symbolik am Gebäude zu einer Institution passt, die Kulturen aus vielen Teilen der Welt präsentiert. Der Artikel stellt auch den Vorschlag vor, Texte aus dem Grundgesetz und der Menschenrechtserklärung als Leuchtschrift vor dem Spruchband zu zeigen.
 
-**Mit der Fassade erhält eine bestimmte Vergangenheit einen dauerhaften Platz im Alltag. Warum gerade sie den Platz prägen soll, kann jede neue Generation wieder fragen.**
+**Der Wiederaufbau macht eine historische Botschaft im heutigen Stadtraum sichtbar. Der Streit geht weiter, weil sich die Funktion des Gebäudes inzwischen geändert hat.**
 
 > [!METHODE]
-> *Ums* contracte *um das*. On dit *der Streit um etwas* avec l’accusatif, *über etwas streiten* et *sich mit jemandem streiten*. *Immer wieder* suggère des reprises successives. La chronologie du lieu propose une explication sans identifier l’épisode précis que traitait la Deutsche Welle.
+> *Ums* contracte *um das*. On dit *der Streit um etwas* avec l’accusatif, *über etwas streiten* et *sich mit jemandem streiten*. *Immer wieder* suggère des reprises successives. L’édition en ligne de la Deutsche Welle donne *Wieder* seul. L’article aide à expliquer la reprise du débat à partir de la croix et de l’inscription de la coupole.
 
 **Relance possible** — *Könnte auch das Innere des Gebäudes zu dieser Debatte beitragen?*
 
@@ -990,12 +992,12 @@ Man könnte den Titel auf ein einziges Wort kürzen, „Abschied“. Dann wüsst
 
 „Comeback“ klingt nach einer öffentlichen Rolle. Ein Publikum hat jemanden eine Zeit lang vermisst und könnte nun den erneuten Auftritt feiern. „Abschied“ bezeichnet dagegen auch eine Beziehung zwischen Menschen, die sich trennen. Ein letzter Auftritt kann äußerlich genauso aussehen wie der Anfang einer Rückkehr. Erst die Aussicht auf das, was danach kommt, unterscheidet die beiden.
 
-Am 2. Dezember 2021 gab es in der deutschsprachigen Politik gleich mehrere Anlässe, über Abschiede zu sprechen. In Österreich kündigte Sebastian Kurz seinen Rückzug aus der Politik an. In Berlin wurde Angela Merkel feierlich verabschiedet. Gerade dieses Nebeneinander zeigt, warum das Datum allein die Leerstelle im Titel nicht füllt.
+Der vollständige Titel der *taz* nennt Österreichs Ex-Kanzler Sebastian Kurz. Nach seinem Rücktritt als Bundeskanzler im Oktober war eine politische Rückkehr im Gespräch. Am 2. Dezember erklärte Kurz, auch seine übrigen politischen Ämter aufzugeben. Mit diesem Schritt begründet der Artikel, warum er an diesem Tag von einem Abschied spricht.
 
-**Die Überschrift ist entschieden in ihrem Urteil und offen in ihrem Bezug. Sie korrigiert eine Erwartung, ohne zu verraten, auf wen oder was sie sich bezieht.**
+**Das Wort „Abschied“ deutet den Rückzug aus den verbliebenen Ämtern. „Comeback“ benennt die Erwartung, die der Artikel angesichts dieser Entscheidung zurückweist.**
 
 > [!PIEGE]
-> *Kein* nie ici le groupe nominal *Comeback*. *Sondern* introduit le terme qui le remplace. Un calendrier fournit des rapprochements possibles. Chercher dans le chapeau ou les premières lignes un indice qui identifie le sujet de l’article. Les deux événements cités illustrent cette difficulté.
+> *Kein* nie ici le groupe nominal *Comeback*. *Sondern* introduit le terme qui le remplace. Un calendrier fournit des rapprochements possibles. Chercher dans le surtitre ou le chapeau l’indice qui identifie la personne. Le départ de Kurz est établi par la publication originale.
 
 **Relance possible** — *Wenn es um eine Person geht, schließt der Titel dann jede spätere Rückkehr aus?*
 

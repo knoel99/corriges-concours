@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passe-t-on de la chaleur libérée dans un petit réacteur au travail d'un piston, puis à une puissance électrique ? Le sujet traite cette chaîne en quatre parties. Chacune peut être commencée sans avoir achevé la précédente.
@@ -17,7 +19,7 @@ Comment passe-t-on de la chaleur libérée dans un petit réacteur au travail d'
 
 **Organisation possible des 4 heures, calculatrice autorisée :** 55 minutes pour I, 45 pour II, 65 pour III et 55 pour IV, ce qui laisse 20 minutes pour la lecture et les vérifications. Q15–Q20 et Q26–Q29 sont des questions de cours accessibles. Les calculs de Q33–Q36 sont courts si l'on note d'abord le sens de chaque transformation. Garder du temps pour Q14, Q37 et Q53 : la difficulté y est de choisir ce que l'on compte comme réserve, comme apport ou comme perte.
 
-Chercher chaque réponse avant d'ouvrir les indications. Pour les tracés, distinguer la **construction à partir d'un modèle** de la **mesure sur une figure** : la première reste possible avec le texte ; pour Q31, il manque effectivement la boucle à mesurer.
+Chercher chaque réponse avant d'ouvrir les indications. En Q31, le travail se mesure sur la figure B. En Q32, le tracé se déduit des transformations du cycle idéal.
 
 ## Partie I — Le cœur du réacteur
 
@@ -371,7 +373,11 @@ Elle vaut $-571{,}6\ \mathrm{kJ\,mol^{-1}}$ à 293 K. Le dénominateur $RT^2$ da
 #### Solution
 Sur une figure de maille cubique, on compte séparément chaque espèce. Un ion au sommet appartient à huit mailles, un ion d'arête à quatre, un ion de face à deux et un ion intérieur à une seule. On réduit ensuite le rapport des deux effectifs à ses plus petits entiers.
 
-Ici, l'extraction laisse les légendes mais ne restitue pas les positions. On peut néanmoins déterminer le rapport sans supposer de sites : si la maille contient $a$ ions $\mathrm{Na^+}$ et $b$ ions $\mathrm{O^{2-}}$, sa charge est $(a-2b)e$. La neutralité impose $a=2b$. **La formule de l'oxyde est donc $\mathrm{Na_2O}$.**
+Sur la figure 6, les ions oxyde occupent les huit sommets et les six centres de faces. Leur nombre par maille est
+
+$$N_{\mathrm{O^{2-}}}=8\times\frac18+6\times\frac12=4$$
+
+Les huit ions sodium sont tous à l'intérieur de la maille, donc $N_{\mathrm{Na^+}}=8$. Le rapport sodium sur oxyde vaut $8/4=2$. **La formule de l'oxyde est donc $\mathrm{Na_2O}$.** On retrouve bien la neutralité électrique avec deux ions de charge $+e$ pour un ion de charge $-2e$.
 
 ### Q26
 > [!INDICATION]
@@ -426,30 +432,34 @@ On étudie d'abord un travail lu dans le plan $(V,p)$, puis un travail calculé 
 
 ### Q30
 > [!INDICATION]
-> Comparer ce que le gaz fournit en augmentant son volume et ce qu'il faut lui restituer pour le comprimer. À quelle étape la pression est-elle en moyenne la plus forte ?
+Lire le sens des flèches sur la figure B. Quelle branche correspond à une augmentation du volume ?
 
 #### Solution
-Pendant la détente, la force exercée par le gaz sur le piston fournit le travail élémentaire $p\,\mathrm dV>0$. Pendant la compression, $\mathrm dV<0$ et cette contribution au travail fourni est négative. La description place la détente du côté chaud, à pression en moyenne plus élevée que lors de la compression du côté froid.
+Pendant la détente, la force exercée par le gaz sur le piston fournit le travail élémentaire $p\,\mathrm dV>0$. Pendant la compression, $\mathrm dV<0$ et cette contribution au travail fourni est négative. La flèche de la branche haute pointe vers les volumes croissants et celle de la branche basse vers les volumes décroissants.
 
 La boucle correspond donc à une détente sur la branche haute vers la droite et à un retour sur la branche basse vers la gauche : c'est le **sens horaire**. L'aire algébrique $\oint p\,\mathrm dV$ est positive. **Le gaz fournit plus de travail en détente qu'il n'en reçoit en compression : le cycle est moteur.**
 
 ### Q31
 > [!INDICATION]
-> Quel est le sens physique de l'aire intérieure de la boucle ? Calculer ce que vaut une unité d'aire avec les deux facteurs d'échelle de la figure B.
+> Quel est le sens physique de l'aire intérieure de la boucle ? Calculer ce que vaut un petit carreau avec les deux facteurs d'échelle de la figure B.
 
 > [!INDICATION]
-> Sur une copie lisible du graphe, une estimation peut se faire par bandes verticales. Quelle hauteur faut-il mesurer pour chaque bande ?
+> Découper l'intérieur de la boucle en bandes verticales d'un carreau de large. Quelle différence de pression faut-il lire au milieu de chaque bande ?
 
 #### Solution
 En prenant à chaque abscisse la pression sur la branche de détente moins celle sur la branche de compression, on calcule le travail net et non le seul travail de détente :
 
-$$W_{\mathrm{fourni}}=\int_{V_{\min}}^{V_{\max}}\!\big[p_{\mathrm{détente}}(V)-p_{\mathrm{compression}}(V)\big]\,\mathrm dV$$
+$$W_{\mathrm{fourni}}=\int_{V_{\min}}^{V_{\max}}\!\big[p_{\text{détente}}(V)-p_{\text{compression}}(V)\big]\,\mathrm dV$$
 
-Une méthode graphique consiste à relever cette différence de pression à plusieurs volumes, puis à additionner les aires des trapèzes. On peut aussi compter les carreaux en pondérant les carreaux partiellement couverts. Si $A_{\mathrm{graph}}$ est l'aire exprimée en unités des axes imprimés, la conversion est
+Un petit carreau de la figure B représente $10^{-4}\ \mathrm{m^3}$ en abscisse et $10^5\ \mathrm{Pa}$ en ordonnée. Son aire correspond donc à $10\ \mathrm J$. En comptant les carreaux entiers et en estimant les fractions de carreaux au bord de la boucle, on obtient l'équivalent d'environ 13,5 carreaux.
 
-$$\boxed{W_{\mathrm{fourni}}=100\,A_{\mathrm{graph}}\ \mathrm J}$$
+$$\boxed{W_{\mathrm{fourni}}\simeq13{,}5\times10\ \mathrm J=135\ \mathrm J}$$
 
-En effet, une unité d'ordonnée vaut $10^5\ \mathrm{Pa}$ et une unité d'abscisse $10^{-3}\ \mathrm{m^3}$. **La boucle réelle n'est pas restituée dans l'extrait : son aire et donc la valeur numérique du travail ne sont pas mesurables ici.** Utiliser le rectangle des axes ou le cycle idéal de Q32 ne mesurerait pas le cycle demandé.
+On peut aussi sommer les aires de six bandes verticales d'un carreau de large. En lisant la hauteur au milieu de chaque bande, on obtient
+
+$$W_{\mathrm{fourni}}\simeq(1{,}6+2{,}5+2{,}8+2{,}8+2{,}5+1{,}6)\times10\ \mathrm J$$
+
+Cette méthode donne environ $138\ \mathrm J$, en accord avec le comptage direct.
 
 ### III.B — Modélisation du cycle
 
@@ -467,19 +477,19 @@ L'équation d'état $p=nRT/V$ donne deux hyperboles décroissantes. À chaque vo
 | $3\to4$ | $(V_2,nRT_3/V_2)$ vers $(V_1,nRT_3/V_1)$ | Hyperbole chaude, vers la droite et le bas |
 | $4\to1$ | À $V_1$, de $nRT_3/V_1$ à $nRT_1/V_1$ | Verticale vers le bas |
 
-Allure schématique, sans échelle :
+Sur la figure B, les verticales passent par $V_2\simeq2{,}2\times10^{-3}\ \mathrm{m^3}$ et $V_1\simeq2{,}8\times10^{-3}\ \mathrm{m^3}$. L'allure du cycle est donnée ci-dessous, sans échelle.
 
 ```text
 p
 ↑
-|   3 ●╲
-|     ↑ ╲____  →
-|     │      ╲_____● 4
-|     │            ↓
-|   2 ●╲           │
-|       ╲____  ←   │
-|            ╲_____● 1
-+-----V₂-----------V₁----→ V
+│   3 ●╲
+│     ↑ ╲
+│     │  ╲____ → ____● 4
+│     │              ↓
+│   2 ●╲             │
+│       ╲_____ ← ____● 1
+└─────┴──────────────┴──→ V
+      V₂             V₁
 ```
 
 Le cycle est fermé et horaire. Les coins correspondent au changement de nature de la transformation ; il ne s'agit pas de décalquer la boucle expérimentale arrondie.
@@ -591,7 +601,7 @@ Lors du refroidissement isochore, le régénérateur stocke $-Q_{41}$. Il restit
 
 Le diagramme et le travail utile n'ont pas changé. En revanche le dénominateur du rendement se réduit à $Q_{34}=nRT_3\ln r$. Il vient
 
-$$\boxed{\eta_{\mathrm{rég}}=1-\frac{T_1}{T_3}=\eta_{\mathrm C}}$$
+$$\boxed{\eta_{\text{rég}}=1-\frac{T_1}{T_3}=\eta_{\mathrm C}}$$
 
 La régénération n'a pas créé de travail supplémentaire sur le cycle idéal considéré : elle a supprimé une dépense de chaleur extérieure.
 
@@ -609,7 +619,7 @@ $$\eta_{\mathrm C}=1-\frac{333{,}15}{913{,}15}\simeq0{,}635$$
 
 Les rendements effectivement envisagés vont donc d'environ $0{,}191$ à $0{,}318$. La puissance électrique de 180 W est déjà celle **des deux moteurs réunis**. Avec une génératrice supposée parfaite, c'est aussi leur puissance mécanique utile. La puissance chaude se calcule par division :
 
-$$P_{\mathrm{chaud}}=\frac{180\ \mathrm W}{\eta_{\mathrm{réel}}}$$
+$$P_{\mathrm{chaud}}=\frac{180\ \mathrm W}{\eta_{\text{réel}}}$$
 
 Le meilleur rendement conduit à environ $567\ \mathrm W$, le moins bon à environ $945\ \mathrm W$. Ainsi **la puissance thermique fournie aux deux moteurs est comprise entre environ $0{,}57$ et $0{,}94\ \mathrm{kW}$**. Une estimation centrale, pour $0{,}40\eta_{\mathrm C}$, est $0{,}71\ \mathrm{kW}$. Il s'agit de la puissance reçue par ces deux moteurs, pas nécessairement de toute la puissance produite par le cœur.
 
@@ -641,16 +651,20 @@ Si l'on choisit plutôt de compter le courant de $N$ vers $M$, il faut employer 
 
 ### Q43
 > [!INDICATION]
-> Examiner d'abord le sens de $\vec v\times\vec B$ pour une charge positive dans la tige. Vérifier ensuite par la loi de Lenz le sens de la force sur la barre.
+Quand la barre avance, comment varie le flux magnétique orienté vers $+\vec e_z$ ? Appliquer la loi de Lenz pour orienter le courant, puis la formule de Q42 pour orienter la force de Laplace.
 
 #### Solution
-Les axes sont pris directs, la tige avançant suivant $+\vec e_x$ dans le champ $B\vec e_z$. La force magnétique de mouvement sur les charges positives est dirigée suivant $-\vec e_y$. Avec $N$ en haut et $M$ en bas, voici les flèches à reporter :
+La barre avance vers la droite. L'aire du circuit et le flux du champ orienté vers $+\vec e_z$ augmentent. D'après la loi de Lenz, le courant induit crée un champ vers $-\vec e_z$ à travers la boucle. Vu depuis $+Oz$, il circule donc dans le sens horaire.
 
-- **f.é.m. de mouvement** : de $N$ vers $M$ sur la barre ;
-- **courant** : de $N$ vers $M$, puis vers la gauche sur le rail inférieur, à travers la résistance et vers $N$ sur le rail supérieur ;
-- **force de Laplace sur la barre** : vers la gauche, opposée à la force appliquée et à la vitesse.
+Sur la barre, le courant va de $N$ vers $M$. La f.é.m. motrice est orientée dans le même sens, choisi positif pour $i$ et $e$. La longueur orientée suivant ce courant pointe vers $-\vec e_y$. Son produit vectoriel avec le champ imposé donne une force de Laplace vers $-\vec e_x$, en accord avec le freinage prévu à la Q41.
 
-Vu depuis $+Oz$, le courant circule dans le sens horaire, qui crée un champ induit opposé à l'augmentation du flux suivant $+\vec e_z$. On adopte désormais ce sens horaire comme **sens positif** pour $i$ et $e$.
+```text
+     ┌──────→───────● N
+     ↑              │
+    [R]       F_L ← │   ↓ e(t)   ↓ i(t)
+     │              │
+     └──────←───────● M
+```
 
 ### IV.B — Étude temporelle
 
@@ -738,14 +752,17 @@ La vitesse augmente sans dépasser $v_\infty$ et la pente décroît. À $t=\tau$
 
 ```text
 v/v∞
-1     | - - - - - - - - - - - - - - -  asymptote
-      |                   __________
-      |             _____/
-0,632 |         ●--´
-      |      .´ :
-      |   .´    :
-0     +---------|--------------------→ t
-                τ
+1     │ - - - - - - - - - - - - - - - - -   asymptote
+      │                           · · · ·
+      │                   · · · ·
+      │             · · ·
+0,632 │          ●
+      │       ·  :
+      │     ·    :
+      │   ·      :
+      │ ·        :
+0     ●──────────┼───────────────────────→ t
+                 τ
 ```
 
 Sur le graphe non normalisé, la tangente à l'origine a pour pente $v_\infty/\tau=F/m$. Elle coupe la droite $v=v_\infty$ au temps $\tau$, mais **la courbe elle-même n'atteint pas sa limite en un temps fini**. On retrouve bien la prédiction de Q41.

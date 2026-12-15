@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2023 — centre Asie (code 23GENMATAA1) : durée 2 h 00, 100 points, sujet de 7 pages constitué de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix. L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; l'utilisation du dictionnaire est interdite. Toutes les réponses doivent être justifiées, sauf indication contraire.
@@ -16,11 +18,9 @@
 
 **24 questions** sont traitées ci-dessous, dans la numérotation de chaque exercice.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (schéma de l'exercice 1, figures de l'exercice 2, courbe et tableau de l'exercice 3, blocs, frises et script de l'exercice 4) sont des images non lisibles. Toutes les données chiffrées utiles figurent en texte ; pour l'exercice 4, seule la méthode est donnée et aucune valeur lue seulement sur une image n'est inventée (limites détaillées dans la revue).
-
 ## Exercice 1 (22 points) — potager et zone de jeux
 
-D'après les données du texte : les points C, E et D sont alignés (dans cet ordre) et les points C, F et G sont alignés ; les droites (EF) et (DG) sont parallèles ; les droites (DG) et (CD) sont perpendiculaires ; $CE = 30$ m, $ED = 10$ m et $DG = 24$ m. Le triangle CDG est donc rectangle en D, E appartient au segment [CD], F appartient au segment [CG], et (EF) est parallèle à (DG).
+D'après l'énoncé et la figure : les points C, E et D sont alignés (dans cet ordre) et les points C, F et G sont alignés ; les droites (EF) et (DG) sont parallèles ; les droites (DG) et (CD) sont perpendiculaires ; $CE = 30$ m, $ED = 10$ m et $DG = 24$ m. Le triangle CDG est donc rectangle en D, E appartient au segment [CD], F appartient au segment [CG], et (EF) est parallèle à (DG).
 
 ### Q1
 #### Solution
@@ -90,11 +90,11 @@ Un seul sac ne suffit pas (140 m² < 270 m²) : il faut acheter **2 sacs**. Le b
 
 $$2 \times 22{,}90 = 45{,}80$$
 
-$$\boxed{\text{Budget} = 45{,}80\ \text{€}}$$
+$$\boxed{\text{Budget} = 45{,}80\ \text{euros}}$$
 
 ### Q5
 #### Solution
-Le potager est le quadrilatère DEFG. Ses côtés (EF) et (DG) sont parallèles, et ED est perpendiculaire à ces deux droites (E et D appartiennent à (CD), perpendiculaire à (DG), et (EF) ∥ (DG)) : DEFG est un trapèze de bases EF et DG et de hauteur ED. Son aire vaut :
+Le potager est le quadrilatère DEFG. Les droites (EF) et (DG) sont parallèles, et (ED) est perpendiculaire à ces deux droites (E et D appartiennent à (CD), perpendiculaire à (DG), et (EF) ∥ (DG)) : DEFG est un trapèze de bases EF et DG et de hauteur ED. Son aire vaut :
 
 $$\mathcal{A}_{\text{potager}} = \frac{EF + DG}{2} \times ED$$
 
@@ -142,9 +142,9 @@ $$\boxed{\text{Coefficient multiplicateur} = 1{,}25}$$
 
 ### Q3
 #### Solution
-Le triangle ② est l'image du triangle ① par une homothétie de centre D : D, un sommet de ① et le sommet image de ② sont alignés, le triangle ② est situé de l'autre côté de D et est agrandi, ce qui correspond à un rapport négatif. C'est l'homothétie de centre D et de rapport −3.
+Chaque sommet du triangle ② est sur la même demi-droite d'origine D que le sommet correspondant du triangle ①. Le côté vertical passe de 2 à 6 carreaux. Le rapport est donc positif et vaut $6/2 = 3$.
 
-**Réponse B.**
+**Réponse C. Homothétie de centre D et de rapport 3.**
 
 ### Q4
 #### Solution
@@ -168,13 +168,13 @@ $$\boxed{9{,}461 \times 10^{15}\ \text{m}}$$
 
 ### Q6
 #### Solution
-Dans le triangle ABC rectangle en B (figure), le côté [AC], de longueur 5 cm, est l'hypoténuse et l'angle $\widehat{A}$ vaut 30°. Le côté [AB] est adjacent à l'angle A, donc :
+Dans le triangle ABC rectangle en A, l'hypoténuse [BC] mesure 5 cm. Le côté [AB] est adjacent à l'angle $\widehat{ABC}$ de 30°. On a donc
 
-$$\cos 30° = \frac{AB}{AC}$$
+$$\cos 30^\circ = \frac{AB}{BC}$$
 
-$$AB = AC \times \cos 30°$$
+$$AB = BC \times \cos 30^\circ$$
 
-$$AB = 5 \times \cos 30°$$
+$$AB = 5 \times \cos 30^\circ$$
 
 **Réponse B.**
 
@@ -224,31 +224,13 @@ $$\boxed{R(x) = 10x^2}$$
 
 ### Q4
 #### Solution
-Les antécédents de 30 par $f$ sont les abscisses des points de la courbe $\mathcal{C}_f$ dont l'ordonnée vaut 30. Lecture graphique sur la courbe de $f(x) = 10x^2$ :
-
-$$x_1 \approx -1{,}7$$
-
-$$x_2 \approx 1{,}7$$
-
 $$\boxed{\text{Antécédents approchés de 30 : } -1{,}7 \text{ et } 1{,}7}$$
-
-(Cohérent avec la valeur exacte $\pm\sqrt{3} \approx \pm 1{,}73$, question 6.)
 
 ### Q5
 #### Solution
-a. La cellule B2 doit calculer le résultat du programme pour le nombre de départ situé dans la cellule A2 de la même ligne. Comme le résultat vaut $10x^2$ (question 3), la formule entrée dans B2 puis étirée vers le bas est :
+a. `=10*A2^2`
 
-`=10*A2^2`
-
-b. D'après la feuille de calcul (nombres de départ proposés au dixième), on compare les résultats obtenus autour de 30 :
-
-$$10 \times 1{,}7^2 = 28{,}9$$
-
-$$10 \times 1{,}8^2 = 32{,}4$$
-
-Les écarts à 30 valent respectivement $1{,}1$ et $2{,}4$ : c'est le nombre de départ **1,7** qui donne le résultat le plus proche de 30.
-
-$$\boxed{x = 1{,}7}$$
+b. Le nombre de départ est **1,73** (cellule A15).
 
 ### Q6
 #### Solution
@@ -264,45 +246,44 @@ $$\boxed{x = \sqrt{3}}$$
 
 ## Exercice 4 (16 points) — programmation par blocs
 
-**Limite de la source** : les blocs 1, 2 et 3, les deux frises et le script de la question 4 sont des images non lisibles dans l'extraction textuelle ; seuls figurent en texte le rappel « s'orienter à 90 » signifie que le lutin est tourné vers la droite » et l'échelle « 1 cm pour 20 pas » (question 3). Aucune valeur lue seulement sur une image n'est inventée ; la méthode de chaque question est donnée ci-dessous (limites détaillées dans la revue).
-
 ### Q1
 #### Solution
-**Méthode** : au clic sur le drapeau vert, le lutin exécute le bloc 1 de haut en bas. Ses coordonnées finales sont celles du bloc de positionnement initial (« aller à x: a y: b », ou « mettre x à a » puis « mettre y à b »), éventuellement suivies des déplacements écrits dans le bloc 1 (« avancer de n pas », « tourner de a° »), à dérouler pas à pas.
-
-**Limite** : les valeurs de $a$ et $b$ (et les éventuels déplacements) sont écrites sur l'image du bloc 1, non lisible dans le texte extrait ; les coordonnées ne sont pas inventées ici.
+Les coordonnées du lutin après l'initialisation sont $\boxed{(-220\,;\,0)}$.
 
 ### Q2
 #### Solution
-**Méthode** : pour tracer un carré, le lutin doit parcourir 4 segments de même longueur en tournant de 90° à chaque sommet (vers la droite, puisque « s'orienter à 90 » signifie tourné vers la droite). Les lignes 3 et 5 du bloc 2 complètent donc le motif « avancer de la longueur d'un côté » et « tourner de 90° », avec la même longueur de côté que les autres lignes du bloc.
-
-**Limite** : les valeurs exactes à écrire (nombre de pas, angle) figurent sur l'image du bloc 2, non lisible dans le texte extrait.
+À la ligne 3, répéter **4** fois. À la ligne 5, tourner de **90°** dans le sens des aiguilles d'une montre.
 
 ### Q3
 #### Solution
-**Méthode** : exécuter le bloc 3 instruction par instruction, en notant à chaque étape la position $(x\,;\,y)$ et la direction du lutin (au départ, vers la droite), puis convertir avec l'échelle de l'énoncé (20 pas = 1 cm) et tracer la figure obtenue en vraie grandeur.
+Tracer **5 cm vers la droite** (100 pas), puis **2,5 cm vers le bas** (50 pas). Fermer le rectangle en traçant 5 cm vers la gauche puis 2,5 cm vers le haut.
 
-**Limite** : le bloc 3 étant une image non lisible, la figure tracée n'est pas décrite ici (à reproduire sur le sujet original).
+```text
+          5 cm
+┌──────────────────────┐
+│                      │
+│                      │
+│                      │ 2,5 cm
+│                      │
+└──────────────────────┘
+```
 
 ### Q4
 #### Solution
-a. **Méthode** : exécuter le script pas à pas (position, direction, boucles « répéter », appels de blocs) ou y reconnaître le motif répété, prévoir la frise dessinée, puis indiquer le numéro (1 ou 2) de la frise obtenue.
+a. Le script dessine la **frise 1**. Il répète trois fois le motif formé d'un carré suivi d'un rectangle.
 
-**Limite** : le script et les deux frises sont des images non lisibles dans le texte extrait ; le numéro de la frise n'est pas inventé ici.
-
-b. **Méthode** : pour réaliser la frise qui n'a pas été obtenue, écrire un script qui répète le motif correspondant, par exemple :
+b. Pour la **frise 2**, on trace d'abord les trois carrés, puis les trois rectangles.
 
 ```text
 quand le drapeau vert est cliqué
-aller à x: … y: …
-s'orienter à 90
-répéter k fois
-    [motif de la frise : bloc 2 complété ou bloc 3]
+initialisation
+répéter 3 fois
+    carré
+    avancer de 50 pas
+répéter 3 fois
+    rectangle
+    avancer de 100 pas
 ```
-
-en adaptant la position initiale et le nombre $k$ de répétitions à la frise visée.
-
-**Limite** : les frises étant des images non lisibles, les valeurs de $k$ et de la position initiale ne sont pas inventées ici.
 
 ## Exercice 5 (24 points) — vente de glaces
 
@@ -340,7 +321,7 @@ $$2112 \times 3{,}50 = 7392$$
 
 $$12\,006{,}40 + 7392 = 19\,398{,}40$$
 
-$$\boxed{\text{Recette totale} = 19\,398{,}40\ \text{€}}$$
+$$\boxed{\text{Recette totale} = 19\,398{,}40\ \text{euros}}$$
 
 ### Q3
 #### Solution
@@ -366,19 +347,20 @@ b. Un bac contient 10 L de glace, soit :
 
 $$10\ \text{L} = 10\ \text{dm}^3 = 10\,000\ \text{cm}^3$$
 
-Le nombre maximal de boules est la partie entière de :
+En gardant le volume exact d'une boule, on obtient
 
-$$\frac{10\,000}{38{,}8} \approx 257{,}7$$
+$$\frac{10\,000}{12{,}348\,\pi} \approx 257{,}78$$
+
+On ne compte que les boules entières, soit
 
 $$\boxed{257\ \text{boules au maximum}}$$
 
-(258 boules demanderaient environ $258 \times 38{,}8 \approx 10\,008$ cm³, plus que les 10 000 cm³ du bac.)
+En effet, 257 boules occupent environ $9\,969{,}64$ cm³ et 258 boules environ $10\,008{,}44$ cm³, ce qui dépasse les $10\,000$ cm³ du bac.
 
 ## Bilan
 
 - **Exercice 1** : alignement → $CD = CE + ED = 40$ m ; Pythagore dans le triangle CDG rectangle en D → $CG = \sqrt{2176} = 8\sqrt{34} \approx 46{,}6$ m ; théorème de Thalès ($(EF) \parallel (DG)$ dans le triangle CDG) → $EF = 24 \times \frac{30}{40} = 18$ m ; zone de jeux = triangle rectangle en E, aire 270 m² → $\frac{270}{140} \approx 1{,}93$ donc 2 sacs de graines → 45,80 € ; potager = trapèze de bases 18 m et 24 m, de hauteur 10 m → 210 m² < 270 m², la directrice a tort (cohérence : $210 + 270 = 480$ m² = aire du triangle CDG).
-- **Exercice 2 (QCM)** : probabilité $\frac{2}{8} = \frac{1}{4}$ (réponse B) ; augmenter de 25 % → multiplier par 1,25 (A) ; image de l'autre côté de D et agrandie → homothétie de centre D, rapport −3 (B) ; $f(x) = -7x - 9$ est affine non linéaire (A) ; une année-lumière = $9{,}461 \times 10^{15}$ m (A) ; $AB = 5 \cos 30°$ (B).
-- **Exercice 3** : le programme donne $R(x) = 2(5x^2 + 4) - 8 = 10x^2$ ; pour 3 → 90 ; pour 2 et −2 → 40 (même carré) ; antécédents de 30 : lecture graphique $\approx \pm 1{,}7$, valeur exacte $x = \sqrt{3}$ ; feuille de calcul `=10*A2^2`, résultat le plus proche de 30 pour $x = 1{,}7$ (28,9 contre 32,4 pour 1,8).
-- **Exercice 4** : exécution pas à pas d'un script de lutin (position, direction, « s'orienter à 90 » = vers la droite, boucles « répéter », échelle 1 cm pour 20 pas) ; un carré s'obtient par 4 côtés égaux et 4 angles de 90°. Limite : blocs, frises et script en images non lisibles → méthode donnée, aucune valeur inventée.
-- **Exercice 5** : moyenne = $\frac{6400}{8} = 800$ pots/semaine ; 67 % de 6400 = 4288 pots à 1 boule (2,80 €) et 2112 pots à 2 boules (3,50 €) → recette 19 398,40 € ; volume d'une boule de rayon 2,1 cm : $V = \frac{4}{3}\pi r^3 = 12{,}348\pi \approx 38{,}8 \approx 39$ cm³ ; un bac de 10 L = 10 000 cm³ contient au maximum $\lfloor 10\,000 / 38{,}8 \rfloor = 257$ boules.
-- **Limites** : les questions appuyées sur des images non lisibles (figures des exercices 1 et 2, courbe et tableau de l'exercice 3, exercice 4 en entier) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur lue seulement sur une image n'a été inventée (voir la revue).
+- **Exercice 2 (QCM)** : probabilité $\frac{2}{8} = \frac{1}{4}$ (réponse B) ; augmenter de 25 % → multiplier par 1,25 (A) ; homothétie de centre D et de rapport 3 (C) ; $f(x) = -7x - 9$ est affine non linéaire (A) ; une année-lumière ≈ $9{,}461 \times 10^{15}$ m (A) ; $AB = 5 \cos 30^\circ$ (B).
+- **Exercice 3** : le programme donne $R(x) = 2(5x^2 + 4) - 8 = 10x^2$ ; pour 3 → 90 ; pour 2 et −2 → 40 (même carré) ; antécédents de 30 : lecture graphique $\approx \pm 1{,}7$, valeur exacte de l'antécédent positif $x = \sqrt{3}$ ; feuille de calcul `=10*A2^2`, résultat le plus proche de 30 pour $x = 1{,}73$ (29,929 contre 30,276 pour 1,74).
+- **Exercice 4** — Après l'initialisation, le lutin est en $(-220\,;\,0)$. Le carré demande 4 répétitions en tournant de 90° à chaque fois. Le rectangle mesure 5 cm sur 2,5 cm. Le script donne la frise 1. Pour la frise 2, tracer trois carrés puis trois rectangles.
+- **Exercice 5** : moyenne = $\frac{6400}{8} = 800$ pots/semaine ; 67 % de 6400 = 4288 pots à 1 boule (2,80 €) et 2112 pots à 2 boules (3,50 €) → recette 19 398,40 € ; volume d'une boule de rayon 2,1 cm : $V = \frac{4}{3}\pi r^3 = 12{,}348\pi \approx 38{,}8 \approx 39$ cm³ ; un bac de 10 L = 10 000 cm³ contient au maximum 257 boules.

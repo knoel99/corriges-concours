@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre proposés, chacun sur 7 points, puis le total est ramené sur 20. Les quatre exercices sont traités ci-dessous. Ils portent sur l’exponentielle et les suites, la géométrie dans l’espace, les probabilités et l’analyse de fonctions. Les repères Q1 à Q39 suivent l’ordre des sous-questions, dont la numérotation d’origine est indiquée sous chaque titre.
@@ -610,7 +612,7 @@ $$
 
 ## Exercice 4 — Fonctions numériques
 
-Pour le QCM, l’énoncé demande d’indiquer une lettre par question.
+Pour chaque question du QCM, l’énoncé demande d’indiquer son numéro et la lettre de la réponse choisie.
 
 ### Q34
 

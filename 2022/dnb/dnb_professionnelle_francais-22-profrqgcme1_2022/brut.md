@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 1 h 10 et compte pour 50 points. Elle associe un extrait de *Numéro Six* de Véronique Olmi (2002) à la photographie de l’herbier dit « des tranchées ». Fanny évoque son père à travers des souvenirs d’enfance, des lettres écrites pendant la guerre et les visites qu’elle lui rend à la maison de retraite. Les questions de compréhension et d’interprétation valent 32 points et celles de langue, 18 points.
@@ -58,7 +60,7 @@ Le père dit « Ce n’est pas la légion d’honneur qu’on aurait dû me donn
 
 **a)** Cet herbier est particulier par **l’origine des plantes et la manière dont elles ont été recueillies**. Louise Gailleton, une marraine de guerre, a demandé aux soldats avec qui elle correspondait de lui envoyer, avec leurs lettres, des plantes et des fleurs récoltées sur les champs de bataille ou dans des jardins abandonnés.
 
-**b)** **Oui.** D’après sa légende, cet herbier témoigne d’un geste que l’on retrouve dans le récit. Comme les soldats qui écrivent à Louise Gailleton, le père de Fanny cueille une fleur dans un lieu marqué par les combats, au bord d’une tranchée, et la joint à une lettre. La fleur retrouvée séchée par Fanny et les plantes conservées dans l’herbier gardent la trace de ces échanges. Elles montrent comment, en temps de guerre, une fleur pouvait entretenir un lien entre un soldat et les personnes auxquelles il écrivait.
+**b)** **Oui.** Sur la page photographiée, les fleurs séchées près du nom « Verdun » rappellent celle que Fanny retrouve dans la lettre de 1915. Comme les soldats qui écrivent à Louise Gailleton, le père de Fanny cueille une fleur dans un lieu marqué par les combats, au bord d’une tranchée, et la joint à une lettre. La fleur retrouvée séchée par Fanny et les plantes conservées dans l’herbier gardent la trace de ces échanges. Elles montrent comment, en temps de guerre, une fleur pouvait entretenir un lien entre un soldat et les personnes auxquelles il écrivait.
 
 ## Grammaire et compétences linguistiques (18 points)
 

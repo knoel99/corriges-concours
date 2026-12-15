@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 11 mai 2022 (22-HREGHME1, 4 h, coefficient 16) porte sur Fleur de Sel, la brasserie de Noéline Perbet à Aurillac. Les quatre dossiers concernent les résultats de 2021, l’offre de plats à emporter, la rentabilité du distributeur et la lutte contre le gaspillage.
@@ -124,7 +126,7 @@ Le loyer mensuel HT est de 350 €. Sur une année entière, **la charge d’exp
 
 #### Solution
 
-La prévision porte sur douze mois. Le chiffre d’affaires est converti en HT au taux de TVA de 10 %. Les charges variables représentent 45 % du chiffre d’affaires HT, dont 30 % de coût matières et 15 % d’autres charges variables. Les charges fixes comprennent le loyer annuel HT et les frais divers. Dans les prévisions de l’annexe 7, Noéline prépare elle-même les plats et son salaire reste comptabilisé dans l’activité existante.
+La prévision porte sur douze mois. Le chiffre d’affaires est converti en HT au taux de TVA de 10 %. Les charges variables représentent 45 % du chiffre d’affaires HT, dont 30 % de coût matières et 15 % d’autres charges variables. Les charges fixes comprennent le loyer annuel HT et les frais divers, soit $4\,200+1\,600=5\,800$ €. Dans les prévisions de l’annexe 7, Noéline prépare elle-même les plats et son salaire reste comptabilisé dans l’activité existante.
 
 **Annexe B complétée — Compte de résultat par variabilité prévisionnel 2023**
 
@@ -133,10 +135,10 @@ La prévision porte sur douze mois. Le chiffre d’affaires est converti en HT a
 | Chiffre d’affaires HT | $(10\,350 \times 12)/1{,}10$ | 112 909 | 100 % |
 | Charges variables | $\text{CA HT} \times (0{,}30+0{,}15)$ | 50 809 | 45 % |
 | Marge sur charges variables | $\text{CA HT} \times (1-0{,}45)$ | 62 100 | 55 % |
-| Charges fixes | $4\,200+1\,600$ | 5 800 | 5,14 % |
+| Charges fixes | | 5 800 | |
 | Résultat courant avant impôt | $62\,100-5\,800$ | **56 300** | 49,86 % |
 
-Les deux derniers pourcentages sont obtenus en divisant chaque montant par le chiffre d’affaires HT, puis en multipliant par 100.
+Les deux cases barrées de la ligne « Charges fixes » restent vides. Le taux de résultat s’obtient en divisant 56 300 € par le chiffre d’affaires HT, puis en multipliant par 100.
 
 ### Q3.4
 
@@ -198,7 +200,7 @@ Cela représente environ 30 plats par jour, pour un seuil d’environ 3 plats pa
 
 Le pacte de l’annexe 8 fixe un objectif de réduction de moitié du gaspillage alimentaire à l’horizon 2025. Pour Fleur de Sel, prévenir le gaspillage présente également un intérêt économique. Le suivi des pertes, l’ajustement des achats et le contrôle des portions réduisent le coût des denrées consommées pour un même volume de ventes. Une production mieux ajustée peut réduire les dépenses d’énergie et de traitement des déchets. **À chiffre d’affaires constant, la baisse de ces charges améliore la marge et le résultat d’exploitation.**
 
-Comme l’illustre l’exemple des Cafés Merling, vendre à prix réduit des invendus encore commercialisables génère une recette. Elle contribue au résultat si elle couvre les frais supplémentaires de mise en vente et préserve les ventes au prix habituel. La démarche prolonge l’engagement locavore de la brasserie et peut attirer ou fidéliser des clients sensibles à cet engagement.
+Comme l’illustre l’exemple des Cafés Merling, vendre à prix réduit des invendus encore commercialisables génère une recette. La vente améliore le résultat si cette recette dépasse la somme des frais supplémentaires de mise en vente et de la marge éventuellement perdue sur les ventes au prix habituel. La démarche prolonge l’engagement locavore de la brasserie et peut attirer ou fidéliser des clients sensibles à cet engagement.
 
 ## Bilan
 

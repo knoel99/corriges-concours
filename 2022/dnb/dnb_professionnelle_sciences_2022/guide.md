@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Les deux disciplines durent chacune 30 minutes et valent 25 points. Elles se traitent sur la même copie. L’annexe de la page 8 est à compléter et à rendre avec la copie. Le sujet autorise une calculatrice en mode examen actif ou une calculatrice sans mémoire de type collège.

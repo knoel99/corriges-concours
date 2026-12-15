@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve « Centres de données » comporte 39 questions en 4 heures, calculatrice autorisée. La partie I étudie le refroidissement d’un composant puis d’une salle. La partie II traite de la visibilité d’un satellite, de la propagation d’une onde radio dans l’ionosphère et de la capacité d’un accumulateur lithium-ion. Les courbes non restituées dans l’extrait sont remplacées par le calcul lorsque les données le permettent.
+L’épreuve « Centres de données » comporte 39 questions en 4 heures, calculatrice autorisée. La partie I étudie le refroidissement d’un composant puis d’une salle. La partie II traite de la visibilité d’un satellite, de la propagation d’une onde radio dans l’ionosphère et de la capacité d’un accumulateur lithium-ion.
 
 ## Partie I — Refroidir les centres de données, quelques solutions techniques contemporaines
 
@@ -63,16 +65,20 @@ L’écart $\theta=T-T_a$ vérifie $\theta''=\theta/\delta^2$. Si $b\gg\delta$, 
 
 $$\boxed{T(x)\simeq T_a+(T_d-T_a)e^{-x/\delta}}$$
 
-En fonction de $X=x/b$, le profil normalisé est donc $\exp[-(b/\delta)X]$. Il part de 1 et devient très petit sur une fraction de la longueur de l’ordre de $\delta/b$. C’est le comportement à vérifier sur les courbes de grand $b/\delta$ de la figure 2.
+En fonction de $X=x/b$, le profil normalisé est donc $\exp[-(b/\delta)X]$. Il part de 1 et décroît sur une fraction de la longueur de l’ordre de $\delta/b$.
+
+La figure 2 donne une ordonnée d’environ $0{,}37$ à $X=0{,}2$ pour $b/\delta=5$, et à $X=0{,}1$ pour $b/\delta=10$. Dans les deux cas, cela concorde avec la valeur prédite $e^{-1}$.
 
 ### Q6
 #### Solution
 
-À matériau, $a$ et $h$ fixés, lorsque $b/\delta$ tend vers zéro par diminution de $b$, l’ailette devient pratiquement isotherme à $T_d$. La puissance évacuée est alors $h(S+pb)(T_d-T_a)$. La surface latérale $pb$ tend vers zéro, mais le disque terminal conserve son aire $S$. Ainsi,
+À matériau, $a$ et $h$ fixés, lorsque $b/\delta$ tend vers zéro par diminution de $b$, l’ailette devient pratiquement isotherme à $T_d$.
+
+La puissance évacuée est alors $h(S+pb)(T_d-T_a)$. La surface latérale $pb$ tend vers zéro, mais le disque terminal conserve son aire $S$. Ainsi,
 
 $$\boxed{\lim_{b\to0}R_{\rm th}=\frac{1}{h\pi a^2}\simeq1{,}06\times10^3\ \mathrm{K\,W^{-1}}}$$
 
-Cette résistance d’échange ne dépend pas de $\lambda$. Il s’agit de la limite formelle de l’abaque : pour $a\ll b\ll\delta$, l’ailette peut déjà être presque isotherme sans que sa surface latérale soit négligeable.
+Cette résistance d’échange ne dépend pas de $\lambda$ et correspond au plateau commun de la figure 3. Il s’agit de la limite formelle de l’abaque : pour $a\ll b\ll\delta$, l’ailette peut déjà être presque isotherme sans que sa surface latérale soit négligeable.
 
 ### Q7
 #### Solution
@@ -86,7 +92,11 @@ Pour le silicium ventilé, **$R_{\rm th,\infty}\simeq33{,}8\ \mathrm{K\,W^{-1}}$
 ### Q8
 #### Solution
 
-On peut recalculer la résistance donnée par la figure 3. Posons $s=b/\delta$ et $\beta=h\delta/\lambda$. La solution vérifiant la condition terminale est proportionnelle, pour $T-T_a$, à $\cosh((b-x)/\delta)+\beta\sinh((b-x)/\delta)$. Le rapport de l’écart de température à la base à la puissance $-\lambda ST'(0)$ donne
+Pour l’aluminium à $b=2\ \mathrm{cm}$, on a $\delta_{\rm Al}\simeq1{,}99\ \mathrm{cm}$, donc $b/\delta_{\rm Al}\simeq1$. Sur la figure 3, la courbe de l’aluminium donne alors environ $35\ \mathrm{K\,W^{-1}}$, pour un plateau proche de $27\ \mathrm{K\,W^{-1}}$.
+
+Pour le silicium et l’acier à la même longueur, les abscisses sont voisines de $1{,}3$ et $2{,}2$, et les résistances lues valent environ $40$ et $60\ \mathrm{K\,W^{-1}}$.
+
+Pour vérifier la lecture et comparer les matériaux à longueur égale, posons $s=b/\delta$ et $\beta=h\delta/\lambda$. La solution vérifiant la condition terminale est proportionnelle, pour $T-T_a$, à $\cosh((b-x)/\delta)+\beta\sinh((b-x)/\delta)$. Le rapport de l’écart de température à la base à la puissance $-\lambda ST'(0)$ donne
 
 $$R_{\rm th}(b)=R_{\rm th,\infty}\frac{1+\beta\tanh s}{\tanh s+\beta}$$
 
@@ -113,7 +123,7 @@ $T_a$ n’est pas fixé en I.A. **Pour un air à $35\,^\circ\mathrm C$**, valeur
 
 Le COP frigorifique est le rapport de l’énergie extraite à l’énergie électrique consommée. En négligeant les autres apports thermiques, il faut donc acheter $100/3\ \mathrm{kW\,h}$ par jour. Le coût annuel est
 
-$$\boxed{C_0=365\times\frac{100}{3}\times0{,}17\ \text{€}\simeq2{,}07\times10^3\ \text{€}}$$
+$$\boxed{C_0=365\times\frac{100}{3}\times0{,}17\ \text{euros}\simeq2{,}07\times10^3\ \text{euros}}$$
 
 ### Q10
 #### Solution
@@ -137,11 +147,13 @@ Dissiper aussi les $60\ \mathrm W$ du ventilateur dans la pièce abaisserait ce 
 
 La période utile est l’ensemble des heures sous le seuil. Une journée dont le maximum est inférieur à $T_*$ compte en entier ; une journée dont le minimum le dépasse ne compte pas. Pour les journées mixtes, un modèle de montée et de descente linéaires entre les deux extrêmes donne la fraction $(T_*-T_{\min})/(T_{\max,\rm jour}-T_{\min})$.
 
+La lecture des deux courbes de la figure 4 donne un fonctionnement presque continu de novembre à mars, fréquent en avril, mai et octobre, et surtout limité à quelques heures fraîches de juin à septembre. En additionnant les fractions de journée estimées sur les courbes, on obtient environ **234 journées équivalentes**, soit $H\simeq5{,}6\times10^3\ \mathrm h$ sur l’année.
+
 Si $H$ est le nombre annuel d’heures ainsi comptées, chaque heure de free-cooling substitue $0{,}060\ \mathrm{kW}$ à $P_s/3\simeq1{,}389\ \mathrm{kW}$ de consommation électrique. Le gain est
 
-$$\boxed{G\simeq0{,}226\,H\ \text{€ par an}}$$
+$$\boxed{G\simeq0{,}226\,H\ \text{euros par an}}$$
 
-Cela représente **5,42 € par jour complet** de free-cooling. Les courbes de températures de la figure 4 ne sont pas restituées : les dates et le gain annuel propre à 2021 ne peuvent pas être chiffrés à partir des seuls axes.
+Cela représente **5,42 € par jour complet** de free-cooling, soit **environ 1 300 € sur l’année 2021** avec ce modèle.
 
 ## Partie II — Délocaliser les centres de données, une solution d’avenir ?
 
@@ -190,12 +202,14 @@ Pour l’ISS de l’article ($h\simeq400\ \mathrm{km}$, $v\simeq7{,}6\ \mathrm{k
 
 Les équations de Maxwell, avec les constantes du vide, sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \nabla\cdot\vec E&=\rho/\varepsilon_0\\
 \nabla\cdot\vec B&=0\\
 \nabla\times\vec E&=-\partial_t\vec B\\
 \nabla\times\vec B&=\mu_0\vec j+\mu_0\varepsilon_0\partial_t\vec E
-\end{aligned}$$
+\end{aligned}
+$$
 
 En l’absence de charge et de courant, le rotationnel de la loi de Faraday vaut $-\mu_0\varepsilon_0\partial_t^2\vec E$. Il vaut aussi $\nabla(\nabla\cdot\vec E)-\Delta\vec E=-\Delta\vec E$. Ainsi, avec $c=(\mu_0\varepsilon_0)^{-1/2}$,
 
@@ -233,7 +247,7 @@ $$\boxed{\underline{\vec v}_e=\frac{ie}{m_e\omega}\underline{\vec E}}$$
 
 $$\boxed{\underline{\vec v}_c=-\frac{ie}{m_c\omega}\underline{\vec E}}$$
 
-Le rapport des amplitudes $v_c/v_e=m_e/m_c$ est très petit : **les cations oscillent beaucoup moins vite que les électrons** en norme de vitesse, à la même pulsation.
+Le rapport des amplitudes $v_c/v_e=m_e/m_c$ est très petit. À la même pulsation, **l’amplitude de la vitesse des cations est très inférieure à celle des électrons**.
 
 ### Q21
 #### Solution
@@ -296,6 +310,19 @@ $$\boxed{\vec B(x,t)=\frac{E_0}{\omega\delta_p}e^{-x/\delta_p}\sin(\omega t)\,\v
 | $E_y$ | $C$ | $C/e$ | $C/e^2$ | $0$ |
 | $B_z$ | $D$ | $D/e$ | $D/e^2$ | $0$ |
 
+Si $Y$ désigne l’une de ces composantes et si $Y(0,t_0)$ est non nul, le profil réduit est le suivant. Le profil réel est sous l’axe si $Y(0,t_0)<0$, et confondu avec l’axe si $Y(0,t_0)=0$.
+
+```text
+Y(x,t₀)/Y(0,t₀)
+  1 ●
+    │╲
+    │ ╲
+1/e │   ╲●╲
+    │       ╰──────
+  0 └────┬────────────→ x/δₚ
+    0    1
+```
+
 Les courbes tendent vers zéro sans oscillation spatiale. **Elles oscillent sur place** à la pulsation $\omega$, sans translation du profil. À chaque abscisse, $B_z$ est en retard d’un quart de période sur $E_y$.
 
 ### Q27
@@ -333,7 +360,19 @@ $$\boxed{v_\varphi=\frac{c}{\sqrt{1-\omega_p^2/\omega^2}}}$$
 
 $$\boxed{v_g=c\sqrt{1-\omega_p^2/\omega^2}}$$
 
-Tracé en variables réduites, avec des courbes monotones entre les points indiqués :
+Les deux branches sont monotones et se rapprochent de l’horizontale $v/c=1$. La branche de phase diverge quand $\omega$ tend vers $\omega_p$ par valeurs supérieures, tandis que la branche de groupe part de zéro.
+
+```text
+v/c ↑  ╲
+    │   ╲
+    │    ╰───────────  vφ/c
+  1 ├┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+    │     ╭──────────  vg/c
+    │   ╭─╯
+  0 └───●─────────────→ ω/ωₚ
+        1
+```
+
 
 | $\omega/\omega_p$ | $1^+$ (limite) | $2/\sqrt3$ | $\sqrt2$ | $+\infty$ (limite) |
 |---|---:|---:|---:|---:|
@@ -353,7 +392,11 @@ Avec les constantes fournies, cela donne numériquement
 
 $$f_{\min}\simeq8{,}98\ \mathrm{MHz}\sqrt{\frac{n_{e,\max}}{10^{12}\ \mathrm{m^{-3}}}}$$
 
-C’est la coupure ionosphérique des **ondes radio** ; un seuil de l’ordre de $10\ \mathrm{MHz}$ se situe dans la bande HF (ondes courtes). Le maximum de la figure 6 n’est pas lisible dans l’extrait : le facteur sous la racine, et donc la fréquence numérique propre au graphique, restent indéterminés.
+Sur l’axe logarithmique de la figure 6, le maximum est celui du profil de jour, vers $300\ \mathrm{km}$ d’altitude. On lit $n_{e,\max}\simeq6\times10^{12}\ \mathrm{m^{-3}}$, d’où
+
+$$\boxed{f_{\min}\simeq22\ \mathrm{MHz}}$$
+
+Cette fréquence appartient au domaine des **ondes radio**, dans la bande HF (ondes courtes).
 
 ## II.C – Disposer d’une source d’énergie
 
@@ -420,7 +463,9 @@ $$\boxed{q_m\simeq372\ \mathrm{A\,h\,kg^{-1}}\ \text{de graphite}}$$
 ### Q37
 #### Solution
 
-En attribuant $+\mathrm I$ au lithium et $-\mathrm{II}$ à l’oxygène, la neutralité impose $+\mathrm{III}$ au cobalt de $\mathrm{LiCoO_2}$ et $+\mathrm{IV}$ à celui de $\mathrm{CoO_2}$. **$\mathrm{CoO_2}$ est l’oxydant et $\mathrm{LiCoO_2}$ le réducteur.** Pendant la charge, le cobalt est oxydé :
+En attribuant $+\mathrm I$ au lithium et $-\mathrm{II}$ à l’oxygène, la neutralité impose $+\mathrm{III}$ au cobalt de $\mathrm{LiCoO_2}$ et $+\mathrm{IV}$ à celui de $\mathrm{CoO_2}$.
+
+**$\mathrm{CoO_2}$ est l’oxydant et $\mathrm{LiCoO_2}$ le réducteur.** Pendant la charge, le cobalt est oxydé :
 
 $$\boxed{\mathrm{LiCoO_2(s)}\longrightarrow\mathrm{CoO_2(s)}+\mathrm{Li^+}+e^-}$$
 

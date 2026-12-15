@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de lettres classiques dure trois heures. La version porte sur les vingt-trois premiers vers de l’*Hippolyte* d’Euripide. Aphrodite ouvre la tragédie sous le nom de Cypris.
@@ -15,17 +17,17 @@ L’épreuve de spécialité de lettres classiques dure trois heures. La version
 ### Q1
 #### Solution
 
-Puissante et non sans renom chez les mortels comme au ciel, je suis la déesse qu’on nomme Cypris.
+Déesse puissante et nullement inconnue, je porte le nom de Cypris chez les mortels comme au ciel.
 
-Parmi tous ceux qui voient la lumière du soleil et habitent entre le Pont-Euxin et les bornes d’Atlas, j’honore ceux qui révèrent ma puissance, mais j’abats ceux qui me traitent avec arrogance. Car les dieux, eux aussi, sont ainsi faits qu’ils se réjouissent des honneurs que leur rendent les hommes.
+Parmi tous ceux qui voient la lumière du soleil et habitent entre le Pont-Euxin et les bornes d’Atlas, j’honore ceux qui révèrent ma puissance, mais j’abats ceux qui me traitent avec arrogance. Car ce trait se retrouve aussi chez les dieux. Ils se réjouissent d’être honorés par les hommes.
 
-Je montrerai bientôt la vérité de mes paroles. Car le fils de Thésée, l’enfant de l’Amazone, Hippolyte, qu’éleva le pieux Pitthée, est le seul citoyen de cette terre de Trézène à dire que je suis par nature la plus vile des divinités.
+Je montrerai bientôt la vérité de mes paroles. Pour preuve, le fils de Thésée, l’enfant de l’Amazone, Hippolyte, qu’éleva le pieux Pitthée, est le seul citoyen de cette terre de Trézène à dire que je suis par nature la plus vile des divinités.
 
-Il dédaigne le lit d’amour et se tient à l’écart du mariage. C’est Artémis, sœur de Phébus et fille de Zeus, qu’il honore, la tenant pour la plus grande des divinités.
+Il dédaigne les plaisirs de l’amour et se refuse aux noces. Mais il honore Artémis, sœur de Phébus et fille de Zeus, la tenant pour la plus grande des divinités.
 
-Toujours aux côtés de la déesse vierge, il parcourt les bois verdoyants et, avec ses chiennes rapides, purge le pays de ses fauves. Il a trouvé là une compagnie plus qu’humaine.
+Toujours aux côtés de la déesse vierge, il parcourt les bois verdoyants et, avec ses chiennes rapides, purge le pays de ses fauves. Il a trouvé là mieux que la compagnie des mortels.
 
-De tout cela, je ne suis certes pas jalouse. Pourquoi le serais-je ? Mais pour les offenses qu’il m’a faites, je tirerai vengeance d’Hippolyte aujourd’hui même. J’ai depuis longtemps fait le plus gros de l’ouvrage. Je n’ai plus guère de peine à me donner.
+De tout cela, je ne suis certes pas jalouse. Pourquoi le faudrait-il donc ? Mais pour les offenses qu’il m’a faites, je tirerai vengeance d’Hippolyte aujourd’hui même. Comme j’ai depuis longtemps fait le plus gros de l’ouvrage, je n’ai plus guère de peine à me donner.
 
 ## Bilan
 

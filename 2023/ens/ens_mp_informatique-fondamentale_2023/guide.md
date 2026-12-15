@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La composition **Concision et ambiguïté**, commune aux filières MP et MPI, dure quatre heures, sans calculatrice. Elle compte 34 questions. Son fil directeur est le suivant. Un automate peut essayer plusieurs lectures d’un mot. Que gagne-t-on en nombre d’états si on lui permet aussi de réussir de plusieurs façons ?
@@ -71,7 +73,7 @@ $$
 
 Par exemple, $bb$ admet les suites d’états $(1,2,2)$ et $(1,1,2)$. L’automate est **ambigu**.
 
-**Dans $\mathcal A_2$**, un calcul quittant $1$ trop tôt se bloque au $b$ suivant. Choisir le dernier $b$ est nécessaire et suffisant. Un mot qui en contient a donc exactement un calcul acceptant. Les autres en ont zéro.
+**Dans $\mathcal A_2$**, si la lecture quitte $1$ avant le dernier $b$, elle se bloque au $b$ suivant. Choisir le dernier $b$ est nécessaire et suffisant. Un mot qui en contient a donc exactement un calcul acceptant. Les autres en ont zéro. L’automate est **non ambigu**.
 
 $$
 \boxed{\operatorname{Amb}(\mathcal A_2)=\varnothing}
@@ -89,13 +91,13 @@ $$
 ### Q1.4
 
 > [!INDICATION]
-> Écrire les deux dernières transitions du calcul initial puis les parcourir en sens inverse. Dans quel ordre lit-on leurs étiquettes ?
+> Sur un mot de deux lettres, écrire les deux transitions du calcul initial puis les parcourir en sens inverse. Dans quel ordre lit-on leurs étiquettes ?
 
 #### Solution
 
-Écrivons $w=a_0\ldots a_{n-1}$. Le dernier état $q_n$ est dans $F$, donc initial dans le miroir. En inversant le dernier arc, on va de $q_n$ à $q_{n-1}$, toujours sur la lettre $a_{n-1}$.
+Écrivons $w=a_0\ldots a_{n-1}$. Le dernier état $q_n$ est dans $F$, donc initial dans le miroir.
 
-Plus généralement, l’arc d’indice $i$ devient $q_{i+1}\xrightarrow{a_i}q_i$. En prenant les indices par ordre décroissant, on lit ainsi
+Si $n\ge 1$, le dernier arc inversé va de $q_n$ à $q_{n-1}$ et porte la lettre $a_{n-1}$. Plus généralement, l’arc d’indice $i$ devient $q_{i+1}\xrightarrow{a_i}q_i$. En prenant les indices par ordre décroissant, on lit ainsi
 
 $$
 \boxed{\widetilde w=a_{n-1}\ldots a_0}
@@ -643,12 +645,12 @@ Il y a deux possibilités pour chaque lettre dans une partie, présente ou absen
 
 Pour la suite, $n\ge 2$ et $A$ est un automate non ambigu reconnaissant $K_n$. La notation $q_{u,v}$ n’est définie que si $uv$ est accepté. Elle désigne l’état atteint juste après $u$ dans le calcul qui accepte **le mot entier**.
 
-**(i)** Notons $q$ l’état de coupure commun. Les deux calculs se décomposent en chemins dont les étiquettes sont indiquées sur les flèches.
+**(i)** Notons $q$ l’état de coupure commun. Dans le tableau, une double flèche représente un chemin dont l’étiquette est le mot lu, éventuellement vide.
 
 | Mot accepté | Début du calcul | Fin du calcul |
 |---|---|---|
-| $uv$ | $i\xrightarrow{u}q$ | $q\xrightarrow{v}f$ |
-| $u'v'$ | $i'\xrightarrow{u'}q$ | $q\xrightarrow{v'}f'$ |
+| $uv$ | $i\overset{u}{\Longrightarrow}q$ | $q\overset{v}{\Longrightarrow}f$ |
+| $u'v'$ | $i'\overset{u'}{\Longrightarrow}q$ | $q\overset{v'}{\Longrightarrow}f'$ |
 
 Les états de départ sont initiaux et ceux d’arrivée sont finaux. On peut suivre le premier début jusqu’à $q$, puis la seconde fin jusqu’à $f'$. On lit ainsi $uv'$. Le second début suivi de la première fin donne un calcul acceptant sur $u'v$. **Les deux mots croisés sont dans $K_n$.**
 
@@ -666,10 +668,12 @@ Les états de départ sont initiaux et ceux d’arrivée sont finaux. On peut su
 
 La suite de départ représente la seule partie de l’alphabet vide. Chaque étape conserve la liste précédente et la duplique en ajoutant la nouvelle lettre à la fin de chaque mot de la copie. Par récurrence, la suite finale énumère chaque partie de $\Sigma_n$ une fois, sous forme d’un mot aux lettres strictement croissantes. En particulier, $s_0$ est le mot vide.
 
-On sépare les indices en deux moitiés de $2^{n-1}$ éléments. La première reprend les anciens mots. La seconde les reprend dans le même ordre, avec $\alpha_n$ en plus.
+On sépare les indices en deux moitiés de $m=2^{n-1}$ éléments. Notons $t_0,\ldots,t_{m-1}$ les mots de l’étape précédente. Pour $0\le i<m$, on a $s_i=t_i$ et $s_{m+i}=t_i\alpha_n$.
 
-- Si au moins un des deux indices appartient à la première moitié, $\alpha_n$ ne peut pas être commune aux deux mots. L’intersection dépend des anciens mots seuls. Cela donne trois copies de $M_{n-1}$.
-- Si les deux indices appartiennent à la seconde moitié, la lettre $\alpha_n$ est commune. Toutes les cases du dernier bloc valent un.
+Fixons $i,j$ entre $0$ et $m-1$.
+
+- Les positions $(i,j)$, $(i,m+j)$ et $(m+i,j)$ se trouvent dans les trois premiers blocs. Dans ces trois cas, au moins un des mots est dans la première moitié. Les lettres communes sont exactement celles de $t_i$ et $t_j$. Le coefficient est donc $M_{n-1}[i,j]$.
+- À la position $(m+i,m+j)$, les deux mots contiennent $\alpha_n$. Le coefficient vaut $1$.
 
 Avec la notation $\mathbf 1_{n-1}$ pour la matrice dont tous les coefficients valent un, on obtient
 
@@ -849,4 +853,4 @@ Les deux lignes donnent chacune un écart exponentiel. Dans la première, une le
 - **Séparer des préfixes.** Pour deux mémoires candidates d’un automate déterministe, trouver une continuation dont l’acceptation dépend de leur différence. Le choix de la longueur du suffixe en Q3.5 suffit à distinguer toutes les positions.
 - **Compter par le rang.** Quand un préfixe peut mener à plusieurs états, s’appuyer sur l’unique calcul qui accepte le mot entier. La Q4.7 décompose chaque colonne en une somme sans double comptage. La Q4.10 explique ensuite quels états échappent à cette première estimation.
 
-Pour reprendre les points délicats, reconstruire la table de Q2.1 et y suivre les calculs sur $bb$, puis refaire Q4.5 à Q4.8 sur la suite $(\varepsilon,a,b,ab)$. Dans les deux cas, la question décisive est de déterminer quand deux calculs doivent être distingués.
+Pour reprendre les points délicats, reconstruire la table de Q2.1 et y suivre les calculs sur $bb$, puis refaire Q4.5 à Q4.8 sur la suite $(\varepsilon,a,b,ab)$. En Q4.7, prendre l’automate de Q4.3 sur $\{a,b\}$ pour calculer les états de coupure et retrouver chaque colonne à partir de ces états.

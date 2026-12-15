@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et est notée sur 100 points. Elle comporte cinq exercices indépendants sur les fonctions et le calcul littéral, la géométrie d’un support de panneaux photovoltaïques, les probabilités, un programme de calcul et une piste de karting. La calculatrice conforme aux consignes est autorisée. Les repères Q1 à Q26 suivent l’ordre de l’énoncé, dont les numéros sont rappelés dans chaque exercice.
@@ -194,7 +196,7 @@ On peut ajouter **une boule N et deux boules P**. Le sac contiendra alors huit b
 
 #### Solution
 
-On reprend le sac du jeu 1 décrit au début de l’exercice, avec cinq boules. Chaque boule peut être associée à chacun des six secteurs, ce qui donne $5\times 6$ couples équiprobables. Pour gagner, il faut l’une des deux boules G et l’un des trois secteurs premiers, soit $2\times 3$ couples favorables.
+On reprend le sac du jeu 1 décrit au début de l’exercice, avec cinq boules. Chaque boule a la même chance d’être tirée et, quelle que soit la boule tirée, les six secteurs de la roue restent équiprobables. Les $5\times 6$ couples sont donc équiprobables. Pour gagner, il faut l’une des deux boules G et l’un des trois secteurs portant un nombre premier, soit $2\times 3$ couples favorables.
 
 $$
 P(\text{gain})=\frac{2\times 3}{5\times 6}

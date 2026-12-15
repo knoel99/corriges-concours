@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 h et compte 100 points. Les cinq exercices indépendants portent sur des affirmations à justifier, des tarifs à lire sur un graphique, des briques de jus, un programme de calcul et la « chenille » du centre Pompidou. La calculatrice est autorisée dans les conditions indiquées sur le sujet. L’annexe Scratch est à rendre avec la copie.

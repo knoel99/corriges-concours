@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve (4 h, calculatrice autorisée) étudie le robot suspendu CAROCA. Huit câbles déplacent et orientent une plate-forme chargée de masse maximale $616\ \mathrm{kg}$. Dans le plan médian, les câbles sont regroupés par paires en quatre câbles équivalents. Il faut distinguer la longueur d’un câble, l’effort résultant d’une paire et le couple fourni par **un** moteur.
@@ -48,7 +50,7 @@ $$\boxed{\lambda_1=\sqrt{(x-f_1(\beta))^2+(y-f_2(\beta))^2}}$$
 
 L’attitude plane a trois degrés de liberté. Hors singularité, il faut **trois longueurs indépendantes pilotées en position**. Par exemple, $\lambda_1$ et $\lambda_2$ fixent la forme du triangle $CM_1M_2$, dont le troisième côté est rigide. Il reste une rotation d’ensemble autour de $C$, fixée localement par $\lambda_3$ sur la branche d’assemblage retenue. La quatrième longueur est alors imposée par la géométrie.
 
-On pilote le quatrième câble **en effort**, par une consigne de tension positive et un couple d’enroulement adapté : le tambour suit la longueur requise sans laisser de mou ni imposer une quatrième contrainte de position indépendante.
+On pilote le quatrième câble équivalent **en effort**. Ses deux moteurs sont commandés de manière coordonnée pour que chaque brin suive la longueur requise tout en restant sous tension.
 
 ## Partie II — Commande des moteurs pour une évolution rectiligne de la plate-forme dans le plan médian
 
@@ -78,9 +80,9 @@ $$\boxed{\dot\lambda_1=-R\rho\omega_m}$$
 Les quatre rotors contribuent à l’énergie cinétique de rotation et la plate-forme est en translation. D’après Q4 et Q5, $\dot y=r\omega_m$ avec $r=R\rho/\cos\alpha_1$. Ainsi :
 $$\begin{aligned}
 E_c(\Sigma/R_0)&=4\,\frac12 J_m\omega_m^2+\frac12 M\dot y^2\\
-&=\frac12 J_{\mathrm{éq}}\omega_m^2.
+&=\frac12 J_{\text{éq}}\omega_m^2.
 \end{aligned}$$
-$$\boxed{J_{\mathrm{éq}}=4J_m+M\left(\frac{R\rho}{\cos\alpha_1}\right)^2}$$
+$$\boxed{J_{\text{éq}}=4J_m+M\left(\frac{R\rho}{\cos\alpha_1}\right)^2}$$
 
 ### Q7
 #### Solution
@@ -94,7 +96,7 @@ $$\boxed{\mathcal C=4C_m-Mg\,\frac{R\rho}{\cos\alpha_1}}$$
 #### Solution
 
 Le théorème de l’énergie cinétique donne $\mathrm dE_c/\mathrm dt=\mathcal P_{\mathrm{ext}}$, les pertes internes étant nulles. Après dérivation, puis simplification par $\omega_m$ en mouvement :
-$$J_{\mathrm{éq}}\dot\omega_m+\tfrac12\dot J_{\mathrm{éq}}\omega_m=4C_m-Mgr.$$
+$$J_{\text{éq}}\dot\omega_m+\tfrac12\dot J_{\text{éq}}\omega_m=4C_m-Mgr.$$
 Comme $\dot r=r\tan\alpha_1\,\dot\alpha_1$, il vient
 $$\boxed{C_m=\frac14\left[(4J_m+Mr^2)\dot\omega_m+Mr^2\tan\alpha_1\,\dot\alpha_1\omega_m+Mgr\right]}$$
 où $r=R\rho/\cos\alpha_1$.
@@ -115,7 +117,39 @@ $$\boxed{V_{\max}=\sqrt{a_y d}\simeq0{,}707\ \mathrm{m\,s^{-1}}}$$
 | $0\le t\le T/2$ | $a_y t$ | $h+a_y t^2/2$ |
 | $T/2\le t\le T$ | $a_y(T-t)$ | $h+d-a_y(T-t)^2/2$ |
 
-La vitesse relie par des segments les valeurs $0$, $0{,}707$, $0$ aux instants $0$, $1{,}41$, $2{,}83\ \mathrm{s}$. Aux mêmes instants, les deux arcs paraboliques de position passent par $0{,}50$, $1{,}00$, $1{,}50\ \mathrm m$, avec tangentes horizontales au départ et à l’arrivée.
+La vitesse est affine sur chaque demi-intervalle et s’annule aux deux extrémités. Les deux arcs paraboliques de position ont une tangente commune de pente $V_{\max}$ à $T/2$ et des tangentes horizontales au départ et à l’arrivée.
+
+```text
+Vitesse verticale (m/s)
+ 0,707 |                *
+       |              ** **
+       |            **     **
+       |           *         *
+       |         **           **
+       |        *               *
+       |      **                 **
+       |    **                     **
+       |   *                         *
+       | **                           **
+     0 |*                               *
+       ++---------------+---------------+>
+        0             1,41            2,83  t (s)
+
+Hauteur du centre G (m)
+   1,5 |                           ******
+       |                        ***
+       |                     ***
+       |                   **
+       |                 **
+     1 |                *
+       |              **
+       |            **
+       |         ***
+       |      ***
+   0,5 |******
+       ++---------------+---------------+>
+        0             1,41            2,83  t (s)
+```
 
 ### Q10
 #### Solution
@@ -148,15 +182,17 @@ $$\boxed{\Delta\lambda_{\mathrm{cod}}=R\rho\,\frac{2\pi}{8192}\simeq1{,}15\times
 #### Solution
 
 Le jeu indiqué est déjà ramené en sortie du réducteur. Ainsi
-$$\boxed{\Delta\lambda_{\mathrm{réd}}=R\,\frac{\pi}{180}\frac{10}{60}\simeq0{,}175\ \mathrm{mm}}$$
+$$\boxed{\Delta\lambda_{\text{réd}}=R\,\frac{\pi}{180}\frac{10}{60}\simeq0{,}175\ \mathrm{mm}}$$
 
 ### Q14
 #### Solution
 
-L’amplification géométrique $1/\cos\alpha_1$ est maximale en haut de course : la distance horizontale reste constante et la dénivelée est minimale. Avec $2H=3\ \mathrm m$, $h=0{,}50\ \mathrm m$ et $y=h+d=1{,}50\ \mathrm m$, on a $v=1{,}00\ \mathrm m$. Comme $u=3{,}50-0{,}75=2{,}75\ \mathrm m$, le facteur maximal vaut $\sqrt{u^2+v^2}/v\simeq2{,}93$.
+L’amplification géométrique $1/\cos\alpha_1$ est maximale en haut de course, où la dénivelée est minimale. La distance horizontale reste constante.
+
+Avec $2H=3\ \mathrm m$ et $h=0{,}50\ \mathrm m$, on a $v=1{,}00\ \mathrm m$ à la cote $y=h+d=1{,}50\ \mathrm m$. La distance horizontale vaut $u=3{,}50-0{,}75=2{,}75\ \mathrm m$ et le facteur maximal est $\sqrt{u^2+v^2}/v\simeq2{,}93$.
 $$\begin{aligned}
 \Delta y_{\mathrm{cod}}&\simeq2{,}93\,\Delta\lambda_{\mathrm{cod}}\simeq0{,}00337\ \mathrm{mm},\\
-\Delta y_{\mathrm{réd}}&\simeq2{,}93\,\Delta\lambda_{\mathrm{réd}}\simeq0{,}511\ \mathrm{mm}.
+\Delta y_{\text{réd}}&\simeq2{,}93\,\Delta\lambda_{\text{réd}}\simeq0{,}511\ \mathrm{mm}.
 \end{aligned}$$
 **Même cumulées, ces deux contributions restent très inférieures aux $10\ \mathrm{mm}$ admissibles ; leur compensation n’est pas nécessaire à ce titre.**
 
@@ -211,10 +247,52 @@ G_2&=-10\log_{10}(1+s^2).
 
 | Courbe | Asymptote pour $s<1$ | Asymptote pour $s>1$ | Gain réel à $s=1$ |
 |---|---|---|---|
-| $H_1$ | $20\log_{10}s$, pente $+20\ \mathrm{dB/décade}$ | $0\ \mathrm{dB}$ | $-3{,}01\ \mathrm{dB}$ |
-| $H_2$ | $0\ \mathrm{dB}$ | $-20\log_{10}s$, pente $-20\ \mathrm{dB/décade}$ | $-3{,}01\ \mathrm{dB}$ |
+| $H_1$ | $20\log_{10}s$, pente $+20\ \text{dB/décade}$ | $0\ \mathrm{dB}$ | $-3{,}01\ \mathrm{dB}$ |
+| $H_2$ | $0\ \mathrm{dB}$ | $-20\log_{10}s$, pente $-20\ \text{dB/décade}$ | $-3{,}01\ \mathrm{dB}$ |
 
 Les courbes réelles, arrondies sous les asymptotes, se coupent à $\omega=K_f$. **$H_1$ est un passe-haut sur l’angle gyrométrique ; $H_2$ est un passe-bas sur l’angle accélérométrique.**
+
+Les points `.` figurent les asymptotes, les étoiles `*` les courbes réelles et les `x` les portions confondues à l’échelle du tracé.
+
+```text
+Gain de H1 (passe-haut) (dB)
+     0 |                ......xxxxxxxxxxx
+       |               .  ****
+    -3 |             ..***
+       |            . *
+       |           .**
+       |          x*
+    -9 |         x
+       |        x
+       |      xx
+       |     x
+   -15 |    x
+       |   x
+       | .x
+       |x*
+   -21 |
+       ++---------------+---------------+>
+        0,1             1              10  ω/K_f (log)
+
+Gain de H2 (passe-bas) (dB)
+     0 |xxxxxxxxxxx......
+       |           ****  .
+    -3 |               ***..
+       |                  * .
+       |                   **.
+       |                     *x
+    -9 |                       x
+       |                        x
+       |                         xx
+       |                           x
+   -15 |                            x
+       |                             x
+       |                              x.
+       |                               *x
+   -21 |
+       ++---------------+---------------+>
+        0,1             1              10  ω/K_f (log)
+```
 
 ### Q20
 #### Solution
@@ -242,15 +320,15 @@ Définition du filtre
     B = 1 - A
 
 Attente → Traitement
-    [Dt >= Te]
+    when(Dt >= Te)
 
 Traitement
-    Angle_X = A * (Angle_X + Dt * 1e-6 * GyrX) + B * AccX
-    Angle_Y = A * (Angle_Y + Dt * 1e-6 * GyrY) + B * AccY
-    Angle_Z = A * (Angle_Z + Dt * 1e-6 * GyrZ) + B * AccZ
+    Angle_X = A * (Angle_X + Te * 1e-6 * GyrX) + B * AccX
+    Angle_Y = A * (Angle_Y + Te * 1e-6 * GyrY) + B * AccY
+    Angle_Z = A * (Angle_Z + Te * 1e-6 * GyrZ) + B * AccZ
 ```
 
-Au pas nominal, `Dt = Te = 2000` et $K_f=10\ \mathrm{s^{-1}}$, d’où $A\simeq0{,}98039$ et $B\simeq0{,}01961$. Les variables `AccX`, `AccY`, `AccZ` représentent ici les **angles** issus du traitement accélérométrique, selon la légende de la figure C.
+Le pas de calcul est $T_e=2\ \mathrm{ms}$. Avec $K_f=10\ \mathrm{s^{-1}}$, on obtient $A\simeq0{,}98039$ et $B\simeq0{,}01961$. Les variables `AccX`, `AccY`, `AccZ` représentent les **angles** issus du traitement accélérométrique, selon la légende de la figure C.
 
 ## Partie IV — Étude de l’exigence « fournir l’énergie électrique aux moteurs »
 
@@ -298,6 +376,8 @@ E&=\frac{134}{\sqrt3}\frac{n}{1000}\simeq165{,}9\ \mathrm V,\\
 I_s&=\frac{C_m}{k_t}\simeq2{,}25\ \mathrm A,\\
 f&=\frac{4\omega_m}{2\pi}\simeq142{,}9\ \mathrm{Hz}.
 \end{aligned}$$
+Le bilan de conversion électromécanique à $\psi=0$ donne $3EI_s=C_m\omega_m$. Il confirme $E\simeq166\ \mathrm V$ avec les constantes constructeur arrondies.
+
 Avec $\omega=4\omega_m=898\ \mathrm{rad\,s^{-1}}$, les chutes résistive et inductive valent respectivement $2{,}55$ et $24{,}3\ \mathrm V$. Q23 donne :
 $$\boxed{V_s\simeq170{,}1\ \mathrm V}$$
 $$\boxed{U_s=\sqrt3\,V_s\simeq295\ \mathrm V}$$
@@ -316,13 +396,13 @@ Au réseau minimal, $U_r=0{,}90\times400=360\ \mathrm V$. Le bus fournit alors e
 ### Q26
 #### Solution
 
-En descente ou en freinage, le moteur peut fonctionner en génératrice et renvoyer de l’énergie vers le bus continu. La résistance de freinage, mise en service par le circuit de freinage, **dissipe l’excédent par effet Joule pour éviter une surtension du bus** lorsque cette énergie ne peut pas être renvoyée au réseau.
+En descente freinée, le moteur peut fonctionner en génératrice et renvoyer de l’énergie vers le bus continu. Le pont de diodes de la figure 9 bloque le retour vers le réseau. Le transistor $T_F$ met alors en circuit la résistance $R_F$, qui **dissipe l’excédent par effet Joule et limite la tension du bus**.
 
 ### Q27
 #### Solution
 
 Pour une descente entre deux états de même énergie cinétique, l’énergie récupérable est la diminution d’énergie potentielle. Par moteur :
-$$\boxed{W_{\mathrm{réc}}=\frac M4\,g d=154\times9{,}81\times1\simeq1{,}51\ \mathrm{kJ}}$$
+$$\boxed{W_{\text{réc}}=\frac M4\,g d=154\times9{,}81\times1\simeq1{,}51\ \mathrm{kJ}}$$
 Pour l’ensemble des quatre moteurs porteurs, cela représente $6{,}04\ \mathrm{kJ}$.
 
 ### Q28
@@ -354,7 +434,7 @@ Alors $\varepsilon=c\mu$.
 $$\boxed{H_{\mathrm{bo}}(j\omega)=\frac{K}{j\omega(1+j\tau\omega)}}$$
 avec $K=abc\simeq1777\ \mathrm{s^{-1}}$ et $\omega_b=1/\tau\simeq1256\ \mathrm{rad\,s^{-1}}$.
 
-Le gain asymptotique vaut $20\log_{10}(K/\omega)$ avant la cassure et $20\log_{10}(K\omega_b/\omega^2)$ après. Les pentes sont $-20$ puis $-40\ \mathrm{dB/décade}$. **À la cassure : gain asymptotique $+3{,}01\ \mathrm{dB}$ ; gain réel pratiquement $0\ \mathrm{dB}$.**
+Le gain asymptotique vaut $20\log_{10}(K/\omega)$ avant la cassure et $20\log_{10}(K\omega_b/\omega^2)$ après. Les pentes sont $-20$ puis $-40\ \text{dB/décade}$. **À la cassure : gain asymptotique $+3{,}01\ \mathrm{dB}$ ; gain réel pratiquement $0\ \mathrm{dB}$.**
 
 $$\begin{aligned}
 G(\omega)&=20\log_{10}(K/\omega)-10\log_{10}(1+\tau^2\omega^2),\\
@@ -362,10 +442,70 @@ G(\omega)&=20\log_{10}(K/\omega)-10\log_{10}(1+\tau^2\omega^2),\\
 \end{aligned}$$
 La phase a pour asymptotes $-90^\circ$ et $-180^\circ$ ; l’approximation linéaire raccorde ces niveaux de $\omega_b/10$ à $10\omega_b$. Points du tracé réel, avec l’arctangente en degrés :
 
-| $\omega$ ($\mathrm{rad\,s^{-1}}$) | $10$ | $100$ | $1000$ | $1256$ | $10^4$ | $10^5$ |
-|---|---:|---:|---:|---:|---:|---:|
-| Gain ($\mathrm{dB}$) | $45{,}0$ | $25{,}0$ | $2{,}86$ | $0{,}00$ | $-33{,}1$ | $-73{,}0$ |
-| Phase (°) | $-90{,}5$ | $-94{,}6$ | $-128{,}5$ | $-135$ | $-172{,}8$ | $-179{,}3$ |
+| $\omega$ ($\mathrm{rad\,s^{-1}}$) | Gain ($\mathrm{dB}$) | Phase (°) |
+|---:|---:|---:|
+| $10$ | $45{,}0$ | $-90{,}5$ |
+| $100$ | $25{,}0$ | $-94{,}6$ |
+| $1000$ | $2{,}86$ | $-128{,}5$ |
+| $1256$ | $0{,}00$ | $-135$ |
+| $10^4$ | $-33{,}1$ | $-172{,}8$ |
+| $10^5$ | $-73{,}0$ | $-179{,}3$ |
+
+Les points `.` figurent les asymptotes, les étoiles `*` les courbes réelles et les `x` les portions confondues à l’échelle du tracé.
+
+```text
+Gain (dB)
+       |xx
+    40 |  xxx
+       |     xx
+       |       xxx
+       |          xxx
+    20 |             xxx
+       |                xx
+       |                  xxx
+       |                     xx.
+     0 |                       *.
+       |                        *x
+       |                          xx
+       |                            x
+   -20 |                             xx
+       |                               x
+       |                                x
+       |                                 xx
+   -40 |                                   x
+       |                                    x
+       |                                     xx
+       |                                       x
+   -60 |                                        xx
+       |                                          x
+       |                                           x
+       |                                            x
+       ++----------+----------+----------+----------+>
+        10^1     10^2       10^3       10^4       10^5  ω (rad/s, log)
+
+Phase (°)
+   -90 |xxxxxxxxx....
+       |         ****x
+       |              xx
+  -105 |                x*
+       |                 .*
+       |                  .*
+  -120 |                   .x
+       |                     x
+       |                      x
+  -135 |                       x
+       |                        x
+       |                         x.
+  -150 |                          *.
+       |                           *.
+       |                            *.
+  -165 |                             *x.
+       |                               *x
+       |                                 x*****
+  -180 |                                  .....xxxxxx
+       ++----------+----------+----------+----------+>
+        10^1     10^2       10^3       10^4       10^5  ω (rad/s, log)
+```
 
 ### Q32
 #### Solution
@@ -389,7 +529,9 @@ Pour la rampe $\Theta_c(p)=\omega_0/p^2$ :
 $$\boxed{\mu_v=\lim_{p\to0}\frac{\omega_0}{p(1+H_{\mathrm{bo}}(p))}=\frac{\omega_0}{abc}}$$
 C’est une **erreur d’angle** : $\mu_v/\omega_0=1/K\simeq5{,}63\times10^{-4}\ \mathrm s$. Pour une pente unitaire en $\mathrm{rad\,s^{-1}}$, elle vaut $5{,}63\times10^{-4}\ \mathrm{rad}$.
 
-**L’exigence statique est satisfaite.** Rapportée à l’angle commandé en une seconde, l’erreur de poursuite représente **$0{,}0563\,\%<0{,}1\,\%$**. Rapportée à la rampe effective $\omega_0t$, l’erreur relative en régime établi tend vers zéro comme $1/(Kt)$. Un pourcentage de la *pente* seule, sans temps de référence, ne serait pas homogène.
+**L’exigence statique est satisfaite.** Pour une rampe de pente non nulle, la référence du critère relatif est l’angle commandé $\theta_c(t)=\omega_0t$. En régime établi,
+$$\frac{|\mu_v|}{|\theta_c(t)|}=\frac{1}{Kt}\simeq\frac{5{,}63\times10^{-4}\ \mathrm s}{t}.$$
+Ce rapport tend vers zéro. **En régime établi, il est inférieur à $0{,}1\,\%$ dès que $t>0{,}563\ \mathrm s$ environ.**
 
 ## Partie VI — Synthèse
 

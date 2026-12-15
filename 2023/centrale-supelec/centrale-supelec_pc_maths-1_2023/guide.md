@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer du signe des **coefficients** d’une matrice à des informations sur ses **valeurs propres** ? Le sujet donne deux exemples de ce passage. Dans la preuve de Perron-Frobenius, on remplace les coordonnées d’un vecteur par leurs valeurs absolues sans changer sa norme euclidienne. Dans l’application de Ky Fan, on utilise les coordonnées d’un vecteur strictement positif pour changer l’échelle des axes.
@@ -88,7 +90,7 @@ $$\boxed{z_k=e^{i\theta}|z_k|\quad\text{pour tout }k.}$$
 
 ## Partie II — Matrices strictement positives de $\mathcal M_2(\mathbb R)$
 
-On ne suppose pas ici que $b=c$ : le théorème spectral des matrices symétriques n’est pas l’outil approprié. En taille deux, le discriminant permet de décider de la diagonalisation, et la trace de comparer deux valeurs propres de signes éventuellement différents.
+On ne suppose pas ici que $b=c$ : le théorème spectral des matrices symétriques n’est pas l’outil approprié. Le discriminant permet de déterminer si le polynôme caractéristique a deux racines réelles distinctes. La trace sert ensuite à comparer les modules des valeurs propres.
 
 ### Q5
 > [!INDICATION]
@@ -112,8 +114,10 @@ C’est la seconde écriture qui sera utile.
 #### Solution
 
 Le carré $(a-d)^2$ est positif ou nul et $4bc>0$. Donc $\Delta>0$. Le polynôme caractéristique possède deux racines réelles distinctes :
-$$\lambda=\frac{a+d-\sqrt{\Delta}}2,\qquad
-\mu=\frac{a+d+\sqrt{\Delta}}2.$$
+$$\begin{aligned}
+\lambda&=\frac{a+d-\sqrt{\Delta}}2,\\
+\mu&=\frac{a+d+\sqrt{\Delta}}2.
+\end{aligned}$$
 On a $\lambda<\mu$. En dimension deux, un vecteur propre pour chacune des deux valeurs propres fournit une base, car des vecteurs propres associés à des valeurs propres distinctes sont indépendants. En plaçant d’abord celui de $\mu$, on obtient la matrice
 $$\begin{pmatrix}\mu&0\\0&\lambda\end{pmatrix}.$$
 Ainsi la similitude demandée est bien **réelle**.
@@ -163,9 +167,9 @@ Elle fixe la droite propre de $\mu$ et annule celle de $\lambda$. Elle est donc 
 
 L’équation $Bu=u$ pour $u=(x,y)^\top$ se réduit à $\alpha x=\beta y$. Prenons $u=(\beta,\alpha)^\top$. Sur la droite des vecteurs de somme nulle, choisissons $v=(1,-1)^\top$. Un calcul donne
 $$Bv=\begin{pmatrix}1-\alpha-\beta\\-(1-\alpha-\beta)\end{pmatrix}.$$
-Ainsi $u$ et $v$ ont les valeurs propres demandées, dans l’ordre des coefficients de $D$. Plaçons-les en colonnes :
+Les vecteurs propres $u$ et $v$ correspondent aux valeurs propres dans l’ordre de la diagonale de $D$. Plaçons-les en colonnes.
 $$S=\begin{pmatrix}\beta&1\\\alpha&-1\end{pmatrix}.$$
-Son déterminant est $-(\alpha+\beta)\ne 0$. En lisant colonne par colonne, on a $BS=SD$, donc **$B=SDS^{-1}$**.
+Son déterminant $-(\alpha+\beta)$ est strictement négatif puisque $\alpha,\beta>0$. En lisant colonne par colonne, on a $BS=SD$, donc **$B=SDS^{-1}$**.
 
 ### Q10
 > [!INDICATION]
@@ -173,11 +177,10 @@ Son déterminant est $-(\alpha+\beta)\ne 0$. En lisant colonne par colonne, on a
 
 #### Solution
 
-Notons $s=\alpha+\beta$. On a $0<s<2$, d’où $|1-s|<1$. Pour $Y=(x,y)^\top$, écrivons $Y=c u+d v$. Comme la somme des coordonnées de $u$ vaut $s$ et que celle de $v$ est nulle, on a $c=(x+y)/s$. Alors
+Notons $s=\alpha+\beta$. On a $0<s<2$, d’où $|1-s|<1$. Pour $Y=(x,y)^\top$, écrivons $Y=c u+d v$. La somme des coordonnées de $u$ vaut $s$, et celle de $v$ est nulle. On obtient $c=(x+y)/s$, puis
 $$B^kY=c u+(1-s)^k d v.$$
-Le second terme disparaît à la limite. L’application limite envoie donc $Y$ sur $(x+y)u/s$. En particulier les deux vecteurs de la base canonique ont la même image limite : en lisant les colonnes, on trouve
-$$\boxed{B^k\longrightarrow\Lambda},\qquad
-\Lambda=\frac{1}{\alpha+\beta}\begin{pmatrix}\beta&\beta\\ \alpha&\alpha\end{pmatrix}.$$
+Le second terme disparaît à la limite. L’application limite envoie donc $Y$ sur $(x+y)u/s$. En particulier, les deux vecteurs de la base canonique ont la même image limite. En lisant les colonnes, on trouve que $B^k$ converge vers
+$$\boxed{\Lambda=\frac{1}{\alpha+\beta}\begin{pmatrix}\beta&\beta\\ \alpha&\alpha\end{pmatrix}.}$$
 
 > [!METHODE]
 > Pour expliciter une limite de puissances diagonalisables, il n’est pas toujours nécessaire d’inverser la matrice de passage. On peut déterminer l’action du projecteur limite sur un vecteur arbitraire, puis lire sa matrice.
@@ -225,7 +228,7 @@ $$\begin{aligned}
 &\le \left(\sum_k|A_{ik}|^2\right)^{1/2}
       \left(\sum_k|B_{kj}|^2\right)^{1/2}.
 \end{aligned}$$
-Notons $a_i$ la somme des carrés dans la ligne $i$ de $A$, et $b_j$ la somme des carrés dans la colonne $j$ de $B$. Après élévation au carré, le majorant est $a_i b_j$. Sa somme sur les couples $(i,j)$ vaut $(\sum_i a_i)(\sum_j b_j)$. Ainsi
+Notons $a_i$ la somme des carrés des modules dans la ligne $i$ de $A$. Notons de même $b_j$ la somme des carrés des modules dans la colonne $j$ de $B$. Après élévation au carré, le majorant est $a_i b_j$. Sa somme sur les couples $(i,j)$ vaut $(\sum_i a_i)(\sum_j b_j)$. Ainsi
 $$\|AB\|_2^2\le\|A\|_2^2\,\|B\|_2^2.$$
 Les quantités étant positives ou nulles, **la racine carrée donne la sous-multiplicativité**.
 
@@ -263,7 +266,7 @@ $$\boxed{\rho(S^{-1}AS)=\rho(A).}$$
 
 #### Solution
 
-**Rappel de cours :** une matrice est trigonalisable lorsque son polynôme caractéristique est scindé sur le corps considéré. C’est le cas ici puisque ce corps est $\mathbb C$. Notons $T$ une matrice triangulaire supérieure semblable à $A$ et $\lambda_i$ son coefficient diagonal d’indice $i$.
+**Rappel de cours :** une matrice est trigonalisable lorsque son polynôme caractéristique est scindé sur le corps considéré. C’est le cas ici puisque ce corps est $\mathbb C$. Notons $T$ une matrice triangulaire supérieure semblable à $A$. Son coefficient diagonal d’indice $i$ est noté $\lambda_i$.
 
 Le produit de matrices triangulaires supérieures est triangulaire supérieur, et ses coefficients diagonaux sont les produits des coefficients diagonaux correspondants. Ainsi $T^k$ porte les $\lambda_i^k$ sur sa diagonale. Comme $A^k$ lui est semblable, on obtient, pour $k\ge 1$,
 $$\boxed{\rho(A^k)=\rho(A)^k.}$$
@@ -298,9 +301,9 @@ On veut maintenant garder les valeurs propres de la forme triangulaire $T$ tout 
 
 #### Solution
 
-La colonne $j$ de $TD_\tau$ est la colonne $j$ de $T$ multipliée par $\tau^{j-1}$. De même, à gauche, $D_\tau^{-1}$ multiplie la ligne $i$ par $1/\tau^{i-1}$. Ainsi, pour $\tau>0$,
+La multiplication à droite par $D_\tau$ agit sur les colonnes. Elle multiplie la colonne $j$ de $T$ par $\tau^{j-1}$. De même, à gauche, $D_\tau^{-1}$ multiplie la ligne $i$ par $1/\tau^{i-1}$. Ainsi, pour $\tau>0$,
 $$(D_\tau^{-1}TD_\tau)_{ij}=\tau^{j-i}T_{ij}.$$
-Sous la diagonale, le coefficient est nul puisque $T_{ij}=0$. Sur la diagonale il vaut $T_{ii}$. **Au-dessus de la diagonale, le facteur est une puissance strictement positive de $\tau$**, par exemple $\tau$ sur la première surdiagonale et $\tau^2$ sur la suivante.
+Sous la diagonale, le coefficient est nul puisque $T_{ij}=0$. Sur la diagonale il vaut $T_{ii}$. **Au-dessus de la diagonale, le facteur est une puissance de $\tau$ d’exposant strictement positif**, par exemple $\tau$ sur la première surdiagonale et $\tau^2$ sur la suivante.
 
 ### Q18
 > [!INDICATION]
@@ -313,8 +316,10 @@ Sous la diagonale, le coefficient est nul puisque $T_{ij}=0$. Sur la diagonale i
 
 Pour $\tau\ne 0$, la même formule diagonale définit $D_\tau$ même si $\tau<0$. En notant $U(\tau)=D_\tau^{-1}TD_\tau$, la somme des modules de sa ligne $i$ est
 $$f_i(\tau)=|T_{ii}|+\sum_{j>i}|\tau|^{j-i}|T_{ij}|.$$
-Le membre de droite définit une fonction continue sur $\mathbb R$, qui vaut $|T_{ii}|$ en zéro. Le maximum $f$ de ces $n$ fonctions est continu. Puisque $T$ est triangulaire, $f(0)=\max_i|T_{ii}|=\rho(T)$. Pour $\varepsilon>0$, il existe donc $\eta>0$ tel que $|\tau|<\eta$ entraîne $f(\tau)<\rho(T)+\varepsilon$. En prenant par exemple $\delta=\eta/2$, on obtient la majoration voulue jusque sur les bords $|\tau|=\delta$ :
-$$\boxed{0<|\tau|\le\delta\ \Longrightarrow\ \|U(\tau)\|_\infty\le\rho(T)+\varepsilon.}$$
+Le membre de droite définit une fonction continue sur $\mathbb R$, qui vaut $|T_{ii}|$ en zéro. Le maximum $f$ de ces $n$ fonctions est continu. Puisque $T$ est triangulaire, $f(0)=\max_i|T_{ii}|=\rho(T)$.
+
+Fixons $\varepsilon>0$. Par continuité, il existe $\eta>0$ tel que $f(\tau)<\rho(T)+\varepsilon$ dès que $|\tau|<\eta$. Avec $\delta=\eta/2$, on obtient donc, pour $0<|\tau|\le\delta$,
+$$\boxed{\|U(\tau)\|_\infty\le\rho(T)+\varepsilon.}$$
 
 **Précision en zéro.** Pour $n\ge 2$, la matrice diagonale $D_0$ serait singulière. Ce n’est donc pas le produit avec $D_0^{-1}$ que l’on évalue. On prolonge $U$ par la matrice diagonale de coefficients $T_{ii}$ ; sa norme est $f(0)$ et vérifie aussi la majoration. Pour la suite du problème, seuls les $\tau$ strictement positifs sont nécessaires.
 
@@ -346,7 +351,10 @@ $$\boxed{N(A)\le\rho(A)+\varepsilon.}$$
 #### Solution
 
 **Nécessité.** Supposons $A^k\to 0$. En particulier $\|A^k\|_\infty\to 0$. Les questions 15 et 16 donnent
-$$\rho(A)^k=\rho(A^k)\le\|A^k\|_\infty.$$
+$$\begin{aligned}
+\rho(A)^k&=\rho(A^k)\\
+&\le\|A^k\|_\infty.
+\end{aligned}$$
 La suite géométrique de terme général $\rho(A)^k$ tend donc vers zéro. Comme $\rho(A)\ge 0$, cela impose $\rho(A)<1$.
 
 **Suffisance.** Supposons $\rho(A)<1$ et prenons $\varepsilon=(1-\rho(A))/2$. Par Q19, on dispose d’une norme sous-multiplicative telle que $N(A)\le(1+\rho(A))/2<1$. Une récurrence sur $k$ donne $N(A^k)\le N(A)^k$. La majoration géométrique entraîne $N(A^k)\to 0$. L’espace des matrices étant de dimension finie, les normes y sont équivalentes : cette convergence est bien la convergence matricielle usuelle. Finalement,
@@ -446,9 +454,9 @@ On renforce maintenant l’hypothèse en $A>0$. Il faut distinguer trois conclus
 
 #### Solution
 
-On a $\|X\|=1$ et $AX=rX$, d’où $X^\top AX=r$. D’après Q25, le nombre $|X|^\top A|X|$ est au moins égal à $r$, et au plus égal à $\mu$, qui vaut précisément $r$. Ainsi $|X|$ réalise lui aussi le maximum de la forme sur la sphère unité. Q24 montre que
+On a $\|X\|=1$ et $AX=rX$, d’où $X^\top AX=r$. D’après Q25, le nombre $|X|^\top A|X|$ est compris entre $r$ et $\mu$. Comme $\mu=r$, le vecteur $|X|$ réalise lui aussi le maximum de la forme sur la sphère unité. Q24 montre que
 $$A|X|=r|X|.$$
-Le vecteur $|X|$ est positif ou nul coefficient par coefficient, et n’est pas nul puisque sa norme vaut un. Q1 avec $A>0$ assure donc que $A|X|$ est strictement positif. En divisant par $r>0$, on conclut : **$|X|$ est un vecteur propre unitaire strictement positif de $r$.**
+Le vecteur $|X|$ est positif ou nul coefficient par coefficient, et n’est pas nul puisque sa norme vaut un. Q1 avec $A>0$ assure donc que $A|X|$ est strictement positif. En divisant par $r>0$, on obtient $|X|>0$. Ainsi **$|X|$ est un vecteur propre unitaire strictement positif de $A$ associé à $r$**.
 
 ### Q28
 > [!INDICATION]
@@ -461,8 +469,7 @@ Le vecteur $|X|$ est positif ou nul coefficient par coefficient, et n’est pas 
 
 Comme $AX=rX$, on a $|AX|=r|X|$. Par Q27, le membre de droite est aussi $A|X|$. Considérons par exemple la première ligne :
 $$\left|\sum_j A_{1j}X_j\right|=\sum_j A_{1j}|X_j|.$$
-Le membre de droite est la somme des modules des termes de gauche. Par Q4, tous les termes non nuls $A_{1j}X_j$ ont la même direction dans le plan complexe ; ici ils sont réels, donc ils ont le même signe. Or tous sont non nuls par Q27 et chaque $A_{1j}$ est strictement positif. Les $X_j$ ont donc tous le même signe :
-$$\boxed{X=|X|\quad\text{ou}\quad X=-|X|.}$$
+Le membre de droite est la somme des modules des termes de gauche. Par Q4, tous les termes non nuls $A_{1j}X_j$ ont la même direction dans le plan complexe ; ici ils sont réels, donc ils ont le même signe. Or tous sont non nuls par Q27 et chaque $A_{1j}$ est strictement positif. Les $X_j$ ont donc tous le même signe. **Ainsi $X=|X|$ ou $X=-|X|$.**
 
 ### Q29
 > [!INDICATION]
@@ -488,14 +495,14 @@ Dans une base de diagonalisation, le nombre d’occurrences de $r$ sur la diagon
 
 Considérons maintenant $C=A^2$. Elle est symétrique, et chacun de ses coefficients $\sum_k A_{ik}A_{kj}$ est strictement positif. Les valeurs propres de $C$ se lisent en élevant au carré la diagonale d’une forme diagonale de $A$ ; son rayon spectral est ainsi $r^2$. Q29 s’applique donc également à $C$ : l’espace propre de $C$ pour $r^2$ est une droite.
 
-Si $A$ avait une valeur propre $-r$, un vecteur propre associé et un vecteur propre pour $r$ seraient indépendants, puisque $r>0$. Mais $C$ multiplierait chacun d’eux par $r^2$, et la droite précédente contiendrait deux vecteurs indépendants. C’est impossible. Le spectre étant réel, **$r$ est la seule valeur propre de module $r$**.
+Si $A$ avait une valeur propre $-r$, un vecteur propre associé et un vecteur propre pour $r$ seraient indépendants. Leurs valeurs propres sont en effet distinctes car $r>0$. Mais $C$ multiplierait chacun d’eux par $r^2$, et la droite précédente contiendrait deux vecteurs indépendants. C’est impossible. Le spectre étant réel, **$r$ est la seule valeur propre de module $r$**.
 
 > [!PIEGE]
 > La simplicité de $r$ **pour $A$ seule** n’empêche pas l’existence d’une autre valeur propre simple $-r$. C’est la dimension de l’espace propre **pour $A^2$** qui fournit la contradiction.
 
 ### Q31
 > [!INDICATION]
-> Chercher une matrice symétrique positive qui échange les deux vecteurs de la base canonique. Comment agit-elle sur leur somme et sur leur différence ?
+> En dimension deux, quelle relation entre les valeurs propres permettrait d’en obtenir deux distinctes de même module ? Quel coefficient du polynôme caractéristique permettrait d’imposer cette relation ?
 
 #### Solution
 
@@ -518,12 +525,12 @@ Seule une puissance $C=A^p$ est supposée strictement positive. Il faut rapatrie
 
 #### Solution
 
-La matrice $C=A^p$ est réelle symétrique, et elle est strictement positive par hypothèse. Dans une base propre orthonormée de $A$, la diagonale de $C$ est formée des $\lambda_i^p$, donc $\rho(C)=r^p$. Par Q27 et Q29, l’espace propre de $C$ pour $r^p$ est une droite admettant un générateur $W>0$.
+La matrice $C=A^p$ est réelle symétrique, et elle est strictement positive par hypothèse. Dans une base propre orthonormée de $A$, la diagonale de $C$ est formée des $\lambda_i^p$. Ainsi $\rho(C)=r^p$. Par Q27 et Q29, l’espace propre de $C$ pour $r^p$ est une droite admettant un générateur $W>0$.
 
 Pour tout $X$ tel que $AX=rX$, l’itération de l’équation donne $CX=r^pX$. On en déduit
 $$\ker(A-rI_n)\subset\ker(C-r^pI_n).$$
 Le membre de gauche n’est pas nul puisque $r$ est valeur propre de $A$ par Q26. Un sous-espace non nul d’une droite est la droite entière. Ainsi
-$$\boxed{\ker(A-rI_n)=\mathbb R W,\qquad W>0.}$$
+$$\boxed{\ker(A-rI_n)=\mathbb R W.}$$
 
 ### Q33
 > [!INDICATION]
@@ -587,7 +594,7 @@ $$\boxed{\operatorname{sp}(A)\subset
 \bigcup_{i=1}^n\left\{z\in\mathbb C:\ |z-A_{ii}|\le \rho(B)-B_{ii}\right\}.}$$
 
 > [!METHODE]
-> En termes de vecteurs, si $Y$ est propre pour $A$, alors $D^{-1}Y$ est propre pour $C$. La « plus grande coordonnée » de Q34 est devenue celle qui maximise $|Y_i|/X_i$ : le changement de base introduit exactement les poids qui permettent d’exploiter $B$.
+> Si $Y$ est un vecteur propre de $A$, le vecteur $D^{-1}Y$ est propre pour la matrice conjuguée. La « plus grande coordonnée » de Q34 est devenue celle qui maximise $|Y_i|/X_i$. Le changement de base introduit les poids qui permettent d’exploiter $B$.
 
 ## Bilan
 

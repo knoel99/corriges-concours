@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve du DNB général (22GENMATAS1) dure 2 h et vaut 100 points. La calculatrice en mode examen ou sans mémoire est autorisée. Le sujet comporte cinq exercices indépendants, à traiter dans l’ordre de son choix.
@@ -213,11 +215,15 @@ $$\boxed{t\approx7{,}8\,\%}$$
 
 Les trois lignes ci-dessous donnent des valeurs strictement croissantes.
 
-| Type d’énergie | 2017 (TWh) | 2018 (TWh) | 2019 (TWh) |
-| --- | ---: | ---: | ---: |
-| **Éolien** | 24,1 | 27,8 | 34,1 |
-| **Solaire** | 9,2 | 10,2 | 11,6 |
-| **Bioénergies** | 9,5 | 9,7 | 9,9 |
+$$
+\begin{array}{lrrr}
+\text{Production (TWh)} & 2017 & 2018 & 2019 \\
+\hline
+\textbf{Éolien} & 24{,}1 & 27{,}8 & 34{,}1 \\
+\textbf{Solaire} & 9{,}2 & 10{,}2 & 11{,}6 \\
+\textbf{Bioénergies} & 9{,}5 & 9{,}7 & 9{,}9
+\end{array}
+$$
 
 La production thermique diminue de 53,9 à 39,4 TWh lors du premier passage. Le nucléaire et l’hydraulique reculent lors du second, de 393,2 à 379,5 TWh et de 68,3 à 60 TWh respectivement.
 
@@ -450,15 +456,19 @@ $$4\times8=32$$
 
 Un seul lot de 100 vis couvre le besoin. On ajoute son prix à celui des planches et des équerres.
 
-| Matériel | Quantité achetée | Coût |
-| --- | ---: | ---: |
-| Planches | 4 | 22,40 € |
-| Équerres | 4 | 11,60 € |
-| Vis | 1 lot de 100 | 5,70 € |
+$$
+\begin{array}{lrr}
+\text{Matériel} & \text{Quantité achetée} & \text{Coût en euros} \\
+\hline
+\text{Planches} & 4 & 22{,}40 \\
+\text{Équerres} & 4 & 11{,}60 \\
+\text{Vis} & \text{1 lot de 100} & 5{,}70
+\end{array}
+$$
 
-$$C=(22{,}40+11{,}60+5{,}70)\,\text{€}$$
+$$C=(22{,}40+11{,}60+5{,}70)\,\text{euros}$$
 
-$$\boxed{C=39{,}70\,\text{€}}$$
+$$\boxed{C=39{,}70\,\text{euros}}$$
 
 ### Q22
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Ce fascicule contient une **dictée de 20 minutes, notée sur 10 points**. L’extrait de *Numéro six*, de Véronique Olmi, se déroule dans un jardin à l’automne. Le candidat écrit une ligne sur deux.

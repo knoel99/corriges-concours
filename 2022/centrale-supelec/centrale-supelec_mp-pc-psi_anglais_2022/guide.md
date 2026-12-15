@@ -4,22 +4,24 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Une seule production est demandée : une synthèse en anglais, titrée, de **450 à 550 mots, titre inclus**, avec décompte final. Les quatre documents ne portent pas exactement sur le même objet. Un paiement par carte peut remplacer un paiement en billets sans changer la monnaie utilisée ; créer Libra, en revanche, reviendrait à proposer une nouvelle monnaie. La difficulté consiste à relier ces deux évolutions sans les confondre.
+L’épreuve demande une synthèse titrée en anglais. La cible est de **500 mots, titre inclus**, avec une tolérance de 450 à 550 mots et un décompte final. Les quatre documents ne portent pas exactement sur le même objet. Un paiement par carte peut remplacer un paiement en billets sans changer la monnaie utilisée ; créer Libra, en revanche, reviendrait à proposer une nouvelle monnaie. La difficulté consiste à relier ces deux évolutions sans les confondre.
 
 Le plan proposé est un plan possible. Sur les quatre heures, on peut consacrer une heure à la lecture annotée, quarante minutes à la confrontation des sources et au plan, une heure cinquante à la rédaction et trente minutes au contrôle des attributions, de la langue et du décompte.
 
 ## Analyse du dossier
 
-### Document 1 — Paresh Nath, dessin de presse, 17 juillet 2019
+### Document 1 — Paresh Nath, *Facing Facebook’s Cryptocurrency…*, dessin de presse, 17 juillet 2019
 
 > [!INDICATION]
-> Distinguer ce qu’atteste la notice de ce qu’il faudrait voir pour interpréter le dessin.
+> Comparer la manière dont Libra est présentée à gauche et accueillie à droite. Que précisent les inscriptions ?
 
 #### Solution
 
-L’auteur, le genre et la date sont établis. La notice présente Nath comme dessinateur en chef du *National Herald* ; elle ne dit pas que ce dessin précis y a été publié. Sur l’original illustré, il faudrait relever un détail vérifiable — inscription, geste ou contraste d’échelle, par exemple — puis expliquer quel argument des textes il confirme ou déplace. Ici, faute d’image, on peut situer le dessin dans le débat de juillet 2019, mais ni décrire la scène ni désigner la cible du dessinateur.
+Dans la vignette de gauche, un homme assis sur le trottoir brandit un téléphone au logo de Facebook et vante les « Zuckerbucks » comme un moyen de gagner vite de l’argent. La scène donne une tournure satirique à la promesse d’inclusion qu’examine Zagorsky. À droite, un personnage se protège des projectiles de la foule derrière une pièce marquée « Libra ». Trois observateurs à la loupe illustrent les inquiétudes liées à la vie privée, à la protection des consommateurs et au blanchiment d’argent. La question de la vie privée rejoint celle de la traçabilité des paiements dans l’éditorial et le poème.
 
 ### Document 2 — Jay L. Zagorsky, *Facebook claims Libra offers economic empowerment to billions – an economist is skeptical*, 18 juin 2019
 
@@ -55,13 +57,13 @@ Le poème narratif oppose deux formes de monnaie **toutes deux numériques**. L�
 
 #### Solution
 
-**Qui gagne en liberté lorsque payer sans espèces devient possible, et qui garde le pouvoir de choisir lorsque cela devient indispensable ?** Cette question fait tenir ensemble le coût d’un transfert, la possibilité matérielle de l’effectuer et le droit de le faire. Une question limitée à la fiabilité de Libra laisserait de côté les commerces sans espèces et la portée politique du poème.
+**Qui gagne en liberté lorsque payer sans espèces devient possible, et qui garde le pouvoir de choisir lorsque cela devient indispensable ?** Cette question fait tenir ensemble le coût d’un transfert, la possibilité matérielle de l’effectuer et le droit de le faire. La copie formule cette tension dans l’introduction anglaise, en des termes distincts de ceux du titre. Une question limitée à la fiabilité de Libra laisserait de côté les commerces sans espèces et la portée politique du poème.
 
 ## Plan détaillé
 
 | Source | Qu’y gagne-t-on ? | De qui ou de quoi dépend-on ? | Qui préserverait le choix ? |
 |---|---|---|---|
-| Nath | Repère contemporain : juillet 2019. | Position graphique non vérifiable. | Position graphique non vérifiable. |
+| Nath | Promesse d’argent facile mise en scène avec les « Zuckerbucks ». | Libra essuie le rejet de la foule et fait l’objet d’un examen à la loupe. | Le dessin pose la question des garanties pour les consommateurs, du respect de la vie privée et de la lutte contre le blanchiment. |
 | Zagorsky | Transferts moins chers, valeur plus stable. | Équipement, connexion, électricité. | Certaines villes protègent déjà le paiement en espèces. |
 | *The Economist* | Économies, nouveaux marchés, accès au crédit. | Prestataires, infrastructures et détenteurs des données. | Les pouvoirs publics, par la concurrence, la confidentialité et une transition graduelle. |
 | McCardell | Autonomie grâce à une monnaie sans maître unique. | Un émetteur dominant pourrait interdire toute dépense. | Les citoyens, s’ils défendent ensemble leur choix. |
@@ -73,8 +75,8 @@ Le poème narratif oppose deux formes de monnaie **toutes deux numériques**. L�
 
 #### Solution
 
-- **I.1 — Les intérêts des acteurs.** Le chiffre norvégien donne l’échelle du changement. Expliquer ensuite pourquoi clients, banques et prestataires peuvent le souhaiter pour des raisons différentes.
-- **I.2 — Le cas des échanges à distance.** Rapprocher le petit commerçant qui peut vendre à l’étranger chez *The Economist* du migrant qui pourrait envoyer de l’argent à moindre coût chez Zagorsky. La réserve de Libra répond à une autre difficulté : la volatilité.
+- **I.1 — Les intérêts des acteurs.** Le chiffre norvégien mesure le faible poids du numéraire dans la valeur des achats. Expliquer ensuite pourquoi clients, banques et prestataires peuvent souhaiter le changement pour des raisons différentes.
+- **I.2 — Le cas des échanges à distance.** Rapprocher le petit commerçant qui peut vendre à l’étranger chez *The Economist* du migrant qui pourrait envoyer de l’argent à moindre coût chez Zagorsky. Mettre en regard les gains envisagés par le macroéconomiste et la promesse de gain facile des « Zuckerbucks » chez Nath. La réserve de Libra vise à limiter la volatilité de la monnaie.
 
 ### Partie II — Que perd-on lorsque l’autre option disparaît ?
 
@@ -87,7 +89,7 @@ Le poème narratif oppose deux formes de monnaie **toutes deux numériques**. L�
 #### Solution
 
 - **II.1 — L’accès réel.** L’abonnement peut être trop cher pour un ménage ; la panne peut atteindre tous les ménages à la fois. L’exemple sud-américain atteste une panne électrique, non l’effondrement constaté d’une économie sans espèces.
-- **II.2 — De la trace au veto.** Un achat enregistré peut révéler une fraude, mais aussi les habitudes d’un particulier. Le poème franchit un degré supplémentaire : le dissident peut se voir refuser de quoi manger alors même qu’il dispose d’argent et que le réseau fonctionne.
+- **II.2 — De la trace au veto.** Le panneau droit de Nath donne une forme visuelle aux inquiétudes entourant Libra. La vie privée relie le dessin à l’éditorial, où un achat enregistré peut révéler une fraude ou exposer les habitudes d’un particulier. Dans le poème, les autorités disposent aussi du pouvoir de bloquer les achats d’un dissident, même si son compte est approvisionné.
 
 ### Partie III — À qui confier la protection du choix ?
 
@@ -96,8 +98,8 @@ Le poème narratif oppose deux formes de monnaie **toutes deux numériques**. L�
 
 #### Solution
 
-- **III.1 — Organiser la transition.** À Philadelphie, la mesure citée par Zagorsky vise les commerces sans espèces. Les dix ans proposés par *The Economist* concernent les **banques** : maintenir les dépôts et retraits donnerait du temps pour ouvrir des comptes, former les usagers âgés et améliorer l’accès rural à Internet.
-- **III.2 — Répartir le pouvoir.** L’éditorial veut qu’un prestataire puisse en remplacer un autre et que le client sache ce qu’il cède en échange de la gratuité. La conclusion peut alors faire ressortir le désaccord politique : l’éditorial charge les gouvernements de protéger une liberté que, dans le rêve, les citoyens doivent reconquérir.
+- **III.1 — Organiser la transition.** La règle citée par Zagorsky à Philadelphie et la transition proposée par *The Economist* protègent la possibilité de payer en espèces à deux niveaux. La première s’applique aux commerces. La seconde obligerait les banques des zones peuplées à accepter et à distribuer des espèces pendant dix ans, le temps d’aider les ménages modestes à ouvrir un compte, de former les usagers âgés et d’améliorer l’accès à Internet en zone rurale.
+- **III.2 — Répartir le pouvoir.** L’éditorial veut qu’un prestataire puisse en remplacer un autre. Les banques garderaient leur obligation de confidentialité et les prestataires numériques pourraient monétiser les données s’ils expliquaient leur modèle économique. Certains clients préféreraient payer pour préserver leur vie privée. Le rapprochement avec le poème fait ressortir qui peut protéger le choix des usagers. L’éditorial s’en remet aux pouvoirs publics. Chez McCardell, les citoyens se rassemblent face à la répression pour défendre le choix de la monnaie elle-même.
 
 > [!METHODE]
 > En anglais, le verbe choisi indique le statut de l’idée. *Reports* convient à un constat daté ; *would be backed* décrit le fonctionnement annoncé de Libra ; *proposes* attribue une prescription à l’éditorial ; *recounts a dream* évite de transformer le poème en reportage.
@@ -111,27 +113,23 @@ Le poème narratif oppose deux formes de monnaie **toutes deux numériques**. L�
 
 **Who gets to choose when cash disappears?**
 
-A shop that accepts mobile payments gives its customers another option. One that refuses cash may leave some with none. The question of choice links a 2017 poem by McCardell with the debate of 2019, represented here by a July cartoon by Nath, an article by Zagorsky in *The Conversation* and an *Economist* editorial.
+A shop that accepts mobile payments gives its customers another option. One that refuses cash may leave some with none. A 2017 poem by Steve McCardell imagines a struggle over who controls digital money. In 2019, macroeconomist Jay Zagorsky examined Libra in *The Conversation*, Paresh Nath satirised the reception of the Facebook project in a cartoon, and *The Economist* urged governments to prepare for cashless payments. How can digital payments widen access while leaving users free to choose how they pay?
 
 * * *
 
-The editorial reports that cash accounted for just six per cent of purchases by value in Norway. Younger customers prize convenience, but suppliers have reasons of their own to hasten the switch. Banks save on storing and moving notes; technology firms can earn fees and collect data. Small traders gain access to markets abroad, and transaction records can help buyers obtain credit. Zagorsky sees a further gain for migrants in Libra, the currency proposed by Facebook and its partners. Its vast potential reach and the low cost of an extra transfer could make sending money home cheaper. Each unit would be fully backed by bank deposits and government securities in several currencies, making Libra less volatile than bitcoin. Competition from stable money might even help curb inflation.
+The retreat of cash offers economic gains. The editorial reports that cash accounted for just six per cent of purchases by value in Norway. Convenience appeals to younger customers. Banks save on handling notes, and technology firms can earn fees and collect data. Small traders gain access to markets abroad, and transaction records can help buyers obtain credit. Zagorsky sees a further gain for migrants in Libra. Its vast potential reach and the low cost of an extra transfer could make sending money home cheaper. Each unit would be fully backed by bank deposits and short-term government securities in several currencies, making Libra less volatile than bitcoin. Drawing on Hayek, Zagorsky suggests that competition from stable money might even curb inflation. Nath gives the promise of financial inclusion a satirical edge in his first panel, where a man sitting on the pavement pitches “Zuckerbucks” as easy money.
 
 * * *
 
-Yet a cheap transaction need not mean affordable access. As Zagorsky notes, a smartphone and an internet connection cost money even when no payments are made. Older people, poorer households and those without bank accounts may be unable to shop; the editorial singles out rural communities. Both articles stress that even those able to afford the technology depend on secure networks and a working grid. A blackout left millions without power in South America; without cash, Zagorsky argues, an outage could bring everyday trade to a standstill.
+Yet a cheap transaction need not mean affordable access. As Zagorsky notes, a smartphone and an internet connection cost money. Older people, poorer households and those without bank accounts may be unable to shop. The editorial also singles out rural communities. Both articles stress dependence on secure networks and a working grid. A blackout left millions without power in South America. Without cash, Zagorsky argues, an outage could bring everyday trade to a standstill.
 
-A record of every purchase can likewise serve more than one purpose. The editorial welcomes easier detection of tax evasion but worries that governments might monitor shoppers and firms might exploit their data. McCardell recounts a dream in which a government beholden to corporations tries to ban a decentralised currency, then replaces cash with digital money it controls. A promise to feed the poor wins converts, even as officials acquire the means to stop a dissenter from buying food. Branding users of the independent currency as terrorists backfires: the crackdown unites citizens in defence of their freedom to choose.
-
-* * *
-
-The editorial looks to regulation rather than resistance. It advocates cheap, instant transfers between bank accounts. Opening payment networks to competitors would keep charges down and give users alternatives if one provider failed. Banks would remain bound by confidentiality; other firms could offer free services in exchange for purchase data provided users knew the terms and could pay for privacy instead. Zagorsky cites the Philadelphia ban on cashless stores. The editorial proposes requiring banks in populated areas to accept and dispense cash for a decade, buying time to help poorer people open accounts, train older users and extend rural internet coverage.
+Digital payments also create a record of purchases. In the second panel, a figure shelters behind a Libra coin as a crowd closes in. Observers with magnifying glasses signal concerns over privacy, consumer protection and money laundering. The first concern echoes the editorial, which welcomes easier detection of tax evasion but worries that governments might monitor shoppers and firms exploit their data. In the poem, a government beholden to corporations tries to ban a decentralised currency, then replaces cash with digital money it controls. Its promise to feed the poor wins converts, even as officials acquire the power to stop a dissenter from buying food.
 
 * * *
 
-Zagorsky doubts the promised gains in access, while the editorial entrusts governments with protecting the very freedom that McCardell hopes citizens will reclaim for themselves.
+Cash can preserve choice during a transition. Zagorsky cites a ban on cashless stores in Philadelphia, while *The Economist* proposes that banks in populated areas accept and dispense cash for a decade, giving governments time to help poorer people open accounts, train older users and extend rural internet coverage. The editorial advocates cheap, instant transfers between bank accounts and open payment networks where competitors would keep charges down and serve users if one provider failed. It would retain bank confidentiality and allow digital firms to monetise transaction data if they explained their business model. It envisages some users paying for privacy. Where the editorial relies on governments to protect choice, McCardell imagines citizens defending their own freedom to use an independent currency after officials brand its users as terrorists.
 
-*(500 mots)*
+*(543 mots)*
 
 ## Pièges à éviter
 
@@ -143,4 +141,4 @@ Zagorsky doubts the promised gains in access, while the editorial entrusts gover
 
 ## Bilan
 
-Pour vérifier une synthèse, relire chaque paragraphe en demandant : **quel rapprochement fait-il que deux résumés séparés ne feraient pas ?** Ici, le coût d’un transfert se comprend par contraste avec le coût de l’accès au réseau ; la lutte contre la fraude, par contraste avec le pouvoir de surveillance. Le titre compte pour 7 mots et le texte anglais pour 493. La présentation française et la ligne annonçant le total ne font pas partie de la copie à compter.
+Pour vérifier une synthèse, relire chaque paragraphe en demandant : **quel rapprochement fait-il que deux résumés séparés ne feraient pas ?** Ici, le coût d’un transfert se comprend par contraste avec le coût de l’accès au réseau ; la lutte contre la fraude, par contraste avec le pouvoir de surveillance. Le titre compte pour 7 mots et le texte anglais pour 536, soit **543 mots** au total. La présentation française et la ligne annonçant le total ne font pas partie de la copie à compter.

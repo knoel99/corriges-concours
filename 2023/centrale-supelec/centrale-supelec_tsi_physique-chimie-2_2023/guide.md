@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment mettre une aiguille en mouvement périodique, obtenir une couleur à partir d'un solide, puis déposer de l'énergie dans ce solide plutôt que dans la peau ? Ces trois problèmes successifs constituent les 38 questions de l'épreuve (4 heures, calculatrice autorisée).
@@ -13,8 +15,6 @@ Comment mettre une aiguille en mouvement périodique, obtenir une couleur à par
 - **III — Détatouage, Q20 à Q38.** Propagation d'une onde, atténuation, bilans de puissance et diffusion thermique. Il faut distinguer trois grandeurs : un flux surfacique, une puissance volumique et une fluence.
 
 Une répartition possible est de consacrer 75 minutes à la partie I, 25 minutes à la partie II et 120 minutes à la partie III, en gardant 20 minutes pour les vérifications. Si le calcul d'onde bloque, les résultats fournis en Q31 et Q34 permettent de reprendre le problème. Les lois de cours de Q20 et Q33 ainsi que les ordres de grandeur de Q32 et Q35 sont directement accessibles.
-
-Dans cet extrait, les figures ont perdu leurs tracés. Pour les lectures graphiques, on distinguera le **critère de sélection**, que l'on peut établir, de l'étiquette ou de l'intervalle que seule la figure permet de lire.
 
 ## Partie I — Le dermographe, machine à tatouer électrique
 
@@ -42,6 +42,7 @@ Schéma en coupe, pour un enroulement dont le champ intérieur est orienté vers
 ```text
         courants vers le lecteur
      …   ⊙   ⊙   ⊙   ⊙   ⊙   …
+                   M            base en M : ↑ u_r, ⊙ u_φ, → u_z
  Oz  ─────────────→────────────  z
                B intérieur
      …   ⊗   ⊗   ⊗   ⊗   ⊗   …
@@ -91,7 +92,7 @@ Une ligne de champ est tangente à $\vec B$ en chacun de ses points. On représe
                                    ╰─────────←─────────╯
 ```
 
-Pour la **bobine infinie**, le résultat de Q2 vaut partout à l'intérieur et il n'y a pas de champ à tracer à l'extérieur. Pour la **bobine finie**, il subsiste, si elle est assez longue, une région centrale de champ presque uniforme. Les lignes s'écartent à l'approche d'une extrémité ; le champ sur l'axe y est moins intense qu'au centre. Les lignes qui sortent d'un côté reviennent vers l'autre par l'extérieur, où le champ est non uniforme et tend vers zéro loin de la bobine.
+Pour la **bobine infinie**, le résultat de Q2 vaut partout à l'intérieur et il n'y a pas de champ à tracer à l'extérieur. Pour la **bobine finie**, il subsiste, si elle est assez longue, une région centrale de champ presque uniforme. Les lignes s'écartent à l'approche d'une extrémité. Comme $\nabla\cdot\vec B=0$ et qu'aucun flux ne traverse la paroi d'un tube de lignes, le flux reste le même à travers chaque section du tube. Quand celle-ci augmente, le champ moyen normal à la section diminue. Les lignes qui sortent d'un côté reviennent vers l'autre par l'extérieur, où le champ est non uniforme et tend vers zéro loin de la bobine.
 
 ### I.B – Fonctionnement du dermographe simplifié
 
@@ -104,13 +105,22 @@ Pour la **bobine infinie**, le résultat de Q2 vaut partout à l'intérieur et i
 
 #### Solution
 
-Notons $P$ le palet, $\vec u_r$ la direction de $O$ vers $P$, et $\vec u_\theta=\vec u_z\times\vec u_r$ la tangente orientée vers les angles croissants. Dans la tige, le courant va **du pivot au palet** ; il rejoint ensuite l'arc conducteur. Pour rendre la construction du produit vectoriel lisible, on peut tourner le dessin dans son plan et regarder depuis $+\vec u_z$ :
+Notons $P$ le palet, $\vec u_r$ la direction de $O$ vers $P$, et $\vec u_\theta=\vec u_z\times\vec u_r$ la tangente orientée vers les angles croissants.
+
+Dans la tige, le courant va **du pivot au palet**. Il rejoint ensuite l'arc conducteur. On reprend le repère de la figure 2 avec $P_0$ la position du palet pour $\theta=0$.
 
 ```text
-                    F_L
-                     ↑                B entre dans la page : ⊗
- du pôle + ─ O ───── G ───────→ P ─── arc vers le pôle −
-                            I
+        ╭──────── −│+ ─────────────╮
+        │                          │      ← u_x   ⊙ u_z
+        ╰──╮                       │               ↓ u_y
+          P₀ · · · · · · · · · · · O
+           │                 θ  ╱
+           │               ╱
+           │        G ● ╱
+           │      ╱    ↘ F_L
+ palet P   ●  ↙ I
+            ╲
+             S               ⊗ B
 ```
 
 Sur le segment $\mathrm dr\,\vec u_r$, la force de Laplace vaut
@@ -282,7 +292,9 @@ Cette formule n'est valable que tant que le palet reste hors de l'arc. Elle expl
 
 #### Solution
 
-L'aiguille étant entraînée par l'extrémité de la tige, son excursion correspond au passage de l'angle nul à l'angle $\theta_{\max}=0{,}096\,\mathrm{rad}$ donné par la question. La longueur d'arc parcourue vaut $\ell\theta_{\max}$ ; la projection sur la direction de déplacement initiale vaut $\ell\sin\theta_{\max}$. À un angle inférieur à $0{,}1\,\mathrm{rad}$, les deux sont pratiquement égales :
+La tige revient en $S$ à la vitesse $-v_1$ par conservation de l'énergie mécanique hors contact. La reprise du contact lui fait retracer la phase alimentée jusqu'au repos à $\theta=0$.
+
+L'aiguille étant entraînée par l'extrémité de la tige, son excursion va ainsi de l'angle nul à l'angle $\theta_{\max}=0{,}096\,\mathrm{rad}$ donné par la question. La longueur d'arc parcourue vaut $\ell\theta_{\max}$ ; la projection sur la direction de déplacement initiale vaut $\ell\sin\theta_{\max}$. À un angle inférieur à $0{,}1\,\mathrm{rad}$, les deux sont pratiquement égales :
 
 $$\boxed{\ell\sin\theta_{\max}\simeq 2{,}9\,\mathrm{mm}}.$$
 
@@ -303,7 +315,7 @@ Au départ, la pente est nulle, mais $\ddot\theta(0^+)=A>0$. Pendant le contact,
 
 À l'ouverture, l'angle et sa pente sont conservés, mais l'accélération chute de $A$. Hors contact, $\ddot\theta=-\omega_0^2\theta$ est négative : la courbe est **concave**. La vitesse s'annule au sommet, puis devient négative. Sous l'action du seul rappel, la tige repasse en $S$ avec la vitesse $-v_1$ : à angle égal, l'énergie potentielle est la même et la norme de la vitesse aussi.
 
-À la reprise de contact, la loi de Q9 est alors parcourue en sens inverse jusqu'à $\theta=0$, où la tige retrouve une vitesse nulle. **On cherche donc des bosses périodiques entre zéro et un maximum positif, arrondies au sommet et au creux, avec continuité de pente mais changement de courbure en $S$.** Il ne doit y avoir ni angle négatif ni arrêt au point de coupure. Les seules mentions « Courbe 1 » à « Courbe 4 », sans les tracés de la figure 3, ne permettent pas de donner le numéro correspondant.
+À la reprise de contact, la loi de Q9 est alors parcourue en sens inverse jusqu'à $\theta=0$, où la tige retrouve une vitesse nulle. **La courbe 1 de la figure 3 est la bonne.** Elle présente des bosses identiques entre zéro et un maximum positif, arrondies au sommet et au creux, avec continuité de pente et changement de courbure en $S$. Les pointes des courbes 2 et 4 exigeraient un saut de vitesse. Dans la courbe 3, les excursions de durées différentes sont incompatibles avec des départs successifs à angle et vitesse nuls.
 
 ## Partie II — Les pigments du tatouage
 
@@ -315,16 +327,14 @@ Le cristal fournit une proportion d'ions, non un nombre de « molécules » isol
 
 #### Solution
 
-Pour une maille cubique, un sommet compte pour $1/8$, un milieu d'arête pour $1/4$, un centre de face pour $1/2$ et un site intérieur pour 1. Dans la description usuelle de l'oxyde ferreux, de type NaCl, le comptage s'organise ainsi :
+Pour une maille cubique, un sommet compte pour $1/8$, un milieu d'arête pour $1/4$, un centre de face pour $1/2$ et un site intérieur pour 1. D'après les positions et la légende de la figure 4, le comptage s'organise ainsi :
 
-| Sous-réseau de la maille conventionnelle | Population par maille |
-|---|---:|
-| Sommets et centres de faces | $8/8+6/2=4$ |
-| Milieux d'arêtes et centre du cube | $12/4+1=4$ |
+| Espèce | Sites occupés | Population par maille |
+|---|---|---:|
+| Fer, disques noirs | Sommets et centres de faces | $8/8+6/2=4$ |
+| Ions oxyde, disques clairs | Milieux d'arêtes et centre du cube | $12/4+1=4$ |
 
-Intervertir les espèces dans cette description en changeant l'origine ne change pas le rapport. Il y a autant d'ions fer que d'ions oxygène : **la formule est $\mathrm{FeO}$**.
-
-La figure 4 de l'extrait ne montre pas les sites eux-mêmes. On dispose néanmoins d'une vérification indépendante : l'énoncé indique que le minerai $\mathrm{FeTiO_3}$ associe $\mathrm{TiO_2}$ et l'oxyde de fer ; le bilan des atomes laisse un Fe pour un O dans ce dernier.
+Il y a autant d'ions fer que d'ions oxyde. **La formule est $\mathrm{FeO}$.**
 
 ### Q16
 > [!INDICATION]
@@ -348,7 +358,7 @@ Le retrait d'un terme négatif explique le signe du résultat :
 
 $$\boxed{\Delta_r H^\circ=(-110)-(-266)=+156\ \mathrm{kJ\,mol^{-1}}}.$$
 
-**Le sens direct est endothermique** : à pression constante, la transformation consomme de la chaleur.
+**Le sens direct est endothermique.** Si la réaction se déroule dans les conditions standard à $298\,\mathrm K$, le système reçoit de la chaleur.
 
 ### Q18
 > [!INDICATION]
@@ -358,8 +368,10 @@ $$\boxed{\Delta_r H^\circ=(-110)-(-266)=+156\ \mathrm{kJ\,mol^{-1}}}.$$
 
 Sous l'hypothèse d'une enthalpie standard de réaction constante, on la sort de l'intégrale de Van't Hoff :
 
-$$\ln K^\circ(T)-\ln K^\circ(T_0)
-=\frac{\Delta_r H^\circ}{R}\int_{T_0}^{T}\frac{\mathrm dT'}{T'^2}.$$
+$$
+\ln K^\circ(T)-\ln K^\circ(T_0)
+=\frac{\Delta_r H^\circ}{R}\int_{T_0}^{T}\frac{\mathrm dT'}{T'^2}.
+$$
 
 La primitive est $-1/T'$. En regroupant les logarithmes puis en prenant l'exponentielle, on obtient
 
@@ -432,7 +444,9 @@ On a reconnu la célérité $c=1/\sqrt{\mu_0\varepsilon_0}$.
 
 #### Solution
 
-Le champ est uniforme dans un plan $x=\text{constante}$ : le laplacien se réduit à $\partial_x^2$. Sur l'onde proposée, dériver par rapport à $x$ revient à multiplier par $-jk$ ; dériver par rapport à $t$ revient à multiplier par $j\omega$. Les dérivées secondes font donc apparaître $-k^2$ et $-\omega^2$.
+Le champ est uniforme dans un plan $x=\text{constante}$ : le laplacien se réduit à $\partial_x^2$.
+
+Sur l'onde proposée, dériver par rapport à $x$ revient à multiplier par $-jk$ ; dériver par rapport à $t$ revient à multiplier par $j\omega$. Les dérivées secondes font donc apparaître $-k^2$ et $-\omega^2$.
 
 L'équation de propagation exige $-k^2+\omega^2/c^2=0$ pour un champ non nul. Avec $\omega>0$, une phase $\omega t-kx$ qui se déplace vers $+x$ correspond à $k>0$. Ainsi,
 
@@ -489,11 +503,13 @@ Le facteur d'atténuation de Q24 vaut alors 1 : **le milieu est transparent au s
 
 #### Solution
 
-Le dépôt doit être réalisé dans le **pigment**, pas dans les tissus que le faisceau traverse d'abord. L'absorption du noir variant peu dans le domaine considéré, on choisit surtout la longueur d'onde en fonction de la peau : chercher sur les spectres une **zone commune de faible absorption** de la mélanine, de l'hémoglobine et de l'eau. Un minimum d'une seule des courbes ne suffit pas.
+Le faisceau traverse les tissus avant de déposer de l'énergie dans le **pigment**. Puisque l'absorption du noir varie peu avec la longueur d'onde dans le domaine considéré, on cherche une **zone de faible absorption commune** à la mélanine, à l'oxyhémoglobine et à l'eau.
 
-Ce critère porte sur une épaisseur traversée. Par exemple, pour une épaisseur homogène $d$, la fraction du flux restant vaut $e^{-2k''_{\mathrm{peau}}d}$ en l'absence de réflexion. Pour $d\simeq1\,\mathrm{mm}$, le coefficient qui rendrait l'exposant égal à 1 est déjà $1/(2d)\simeq500\,\mathrm{m^{-1}}$. On souhaite rester en dessous de cette échelle, et pas seulement en dessous du $k''$ du pigment.
+Dans le modèle d'une couche homogène d'épaisseur $d$, la fraction du flux transmise, en l'absence de réflexion, vaut $e^{-2k''_{\mathrm{peau}}d}$. La figure 5 indique comment les coefficients des différents constituants varient avec la longueur d'onde.
 
-**La zone à privilégier est la fenêtre optique allant du rouge au proche infrarouge, notamment vers $1\,\mu\mathrm m$.** On s'écarte ainsi des fortes absorptions aux courtes longueurs d'onde sans aller dans les fortes bandes infrarouges de l'eau. La longueur d'onde de $1064\,\mathrm{nm}$ envisagée en Q32 est cohérente avec ce choix. Les bornes précises requièrent les tracés de la figure 5 : elles ne sont pas chiffrables sur l'extrait.
+L'absorption de l'oxyhémoglobine chute vers $700\,\mathrm{nm}$. Celle de la mélanine diminue vers les grandes longueurs d'onde, tandis que celle de l'eau remonte nettement vers $1300\,\mathrm{nm}$. **On retient donc une fenêtre approximative de $700$ à $1300\,\mathrm{nm}$, avec un compromis favorable entre $1000$ et $1250\,\mathrm{nm}$.**
+
+À $1064\,\mathrm{nm}$, les coefficients de la mélanine et de l'oxyhémoglobine sont de l'ordre de $10\,\mathrm{cm^{-1}}$ et celui de l'eau est de l'ordre de $1\,\mathrm{cm^{-1}}$. Le pigment noir reste fortement absorbant, avec $5\times10^4\,\mathrm{m^{-1}}=500\,\mathrm{cm^{-1}}$. Les courbes donnent un choix qualitatif de fenêtre. Une transmission chiffrée demanderait le coefficient effectif de la peau.
 
 ### Q27
 > [!INDICATION]
@@ -501,16 +517,15 @@ Ce critère porte sur une épaisseur traversée. Par exemple, pour une épaisseu
 
 #### Solution
 
-Pour chaque jeu de spectres, il faudrait délimiter le visible, relever les bandes fortement absorbées, puis identifier la ou les bandes **épargnées**. Ce sont ces dernières qui peuvent être renvoyées par l'encre éclairée en lumière blanche.
+Pour chaque jeu de la figure 6, on repère dans le visible les bandes fortement absorbées et celles que l'encre peut encore renvoyer sous lumière blanche. En première approximation, la teinte observée est complémentaire de la teinte absorbée.
 
-| Lecture possible dans le visible | Interprétation |
-|---|---|
-| Le rouge est nettement moins absorbé que le bleu et le vert | Encre à dominante rouge |
-| Le vert est relativement préservé | Encre à dominante verte |
-| Le bleu est relativement préservé | Encre à dominante bleue |
-| Forte absorption dans tout le visible | Encre sombre, possiblement noire |
+| Jeu | Lecture des spectres | Teintes des encres |
+|---|---|---|
+| a | Pic dans le bleu, vers $450\,\mathrm{nm}$. Le vert et le rouge sont mieux préservés. | Jaune (P.Y.83, P.Y.106) et orange (P.O.13) |
+| b | Forte absorption dans le bleu-vert ou le vert, vers $500$ à $550\,\mathrm{nm}$. Le rouge est peu absorbé au-delà de $600\,\mathrm{nm}$. | Rouge, jusqu'au magenta (P.R.122) |
+| c | P.V.23 absorbe surtout dans le vert, autour de $520\,\mathrm{nm}$. Les trois autres courbes absorbent surtout dans l'orange et le rouge, entre environ $600$ et $730\,\mathrm{nm}$, et préservent davantage le bleu ou le vert. | Violet (P.V.23), vert (P.G.7) et bleu (P.B.15a, P.B.15b) |
 
-Une large bande absorbée peut aussi se traduire par une couleur perçue complémentaire. **Un pic d'absorption dans le rouge ne constitue donc pas une signature d'encre rouge.** Les bandes des jeux a, b et c n'apparaissent pas dans le texte fourni ; sans elles, il n'est pas possible d'affecter les couleurs aux lettres.
+Les références de pigments de la légende permettent de distinguer les teintes proches du jeu c, dont les bandes d'absorption se recouvrent en partie.
 
 ### Q28
 > [!INDICATION]
@@ -557,8 +572,10 @@ Le terme en sinus est en quadrature avec le champ électrique ; il disparaît si
 
 Dans le modèle non magnétique du sujet, $\vec\Pi=\vec E\times\vec B/\mu_0$. La direction du produit est $\vec u_y\times\vec u_z=\vec u_x$. En regroupant les termes de Q29, la composante instantanée vaut
 
-$$\Pi_x=\frac{E_0^2}{\mu_0\omega}e^{-2k''x}
-\left(k'\cos^2\phi+k''\sin\phi\cos\phi\right).$$
+$$
+\Pi_x=\frac{E_0^2}{\mu_0\omega}e^{-2k''x}
+\left(k'\cos^2\phi+k''\sin\phi\cos\phi\right).
+$$
 
 À position fixée, la moyenne de $\cos^2\phi$ sur une période optique vaut $1/2$, celle de $\sin\phi\cos\phi$ vaut zéro. Il vient
 
@@ -618,7 +635,7 @@ $$\boxed{\vec j_{\mathrm{th}}=-\lambda_p\,\frac{\partial T}{\partial x}\,\vec u_
 
 | Grandeur | Interprétation | Unité SI |
 |---|---|---|
-| $\vec j_{\mathrm{th}}$ | Puissance thermique traversant une unité de surface orientée | $\mathrm{W\,m^{-2}}$ |
+| $\vec j_{\mathrm{th}}$ | Densité vectorielle de flux thermique | $\mathrm{W\,m^{-2}}$ |
 | $\lambda_p$ | Conductivité thermique du pigment | $\mathrm{W\,m^{-1}\,K^{-1}}$ |
 | $T$ | Température | $\mathrm K$ |
 | $x$ | Abscisse | $\mathrm m$ |
@@ -646,7 +663,7 @@ Avec $j_x=-\lambda_p\,\partial_xT$ et $\lambda_p$ uniforme :
 
 $$\boxed{\rho_p c_p\,\partial_tT=\lambda_p\,\partial_x^2T+p_v}.$$
 
-L'extrait affiche $\rho_c$ dans l'équation demandée ; la masse de la tranche impose bien la **masse volumique du pigment**, notée $\rho_p$ dans les données. Tous les termes de cette équation sont des puissances volumiques.
+L'équation de l'énoncé comporte une coquille sur la masse volumique. Il faut lire $\rho_p$, notation des données pour la **masse volumique du pigment**. Tous les termes de cette équation sont des puissances volumiques.
 
 ### Q35
 > [!INDICATION]
@@ -654,7 +671,9 @@ L'extrait affiche $\rho_c$ dans l'équation demandée ; la masse de la tranche i
 
 #### Solution
 
-Après l'impulsion, l'équation devient $\partial_tT=D\,\partial_x^2T$, où la diffusivité vaut $D=\lambda_p/(\rho_p c_p)$. Si la variation thermique caractéristique est $\Delta T$ sur une distance $d$, le terme temporel est d'ordre $\Delta T/\tau$ et le terme de diffusion d'ordre $D\Delta T/d^2$. L'amplitude $\Delta T$ s'élimine :
+Après l'impulsion, l'équation devient $\partial_tT=D\,\partial_x^2T$, où la diffusivité vaut $D=\lambda_p/(\rho_p c_p)$.
+
+Si la variation thermique caractéristique est $\Delta T$ sur une distance $d$, le terme temporel est d'ordre $\Delta T/\tau$ et le terme de diffusion d'ordre $D\Delta T/d^2$. L'amplitude $\Delta T$ s'élimine :
 
 $$\boxed{\tau_{\mathrm{diff}}\sim\frac{d^2}{D}=\frac{\rho_p c_p d^2}{\lambda_p}}.$$
 

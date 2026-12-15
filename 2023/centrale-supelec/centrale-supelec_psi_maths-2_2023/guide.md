@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Quelques applications de la formule de Stirling.** Pourquoi une formule sur les factorielles renseigne-t-elle sur la date du dernier retour d’une marche aléatoire ? Après $2n$ pas, les chemins qui reviennent en zéro sont comptés par un coefficient binomial. Pour passer d’un dénombrement exact à une loi limite, il faut estimer ce coefficient lorsque ses indices grandissent.
 
-- **I, Q1 à Q7.** Calcul d’une intégrale impropre sans chercher de primitive explicite de la gaussienne : deux intégrales à paramètre ont des dérivées qui se compensent.
+- **I, Q1 à Q7.** Calcul d’une intégrale impropre sans chercher de primitive explicite de la gaussienne. On montre que la dérivée de $f+g^2$ est nulle.
 - **II, Q8 à Q22.** Deux étapes distinctes : la convergence dominée donne l’équivalent de $n!$ ; une série de différences donne ensuite l’erreur relative au premier ordre.
 - **III, Q23 à Q33.** Une marche peut être à l’origine après y être déjà revenue. Distinguer « retour » et « premier retour » fait apparaître un produit de séries entières.
 - **IV, Q34 à Q46.** Pour la pièce équilibrée, une réflexion de chemins donne la loi exacte du dernier zéro. Les coefficients binomiaux et une somme de Riemann donnent la loi de l’arcsinus.
@@ -334,27 +336,25 @@ $$\boxed{\operatorname{Var}(S_n)=4npq}$$
 > Deux entiers suffisent pendant la simulation. À quel moment de l’itération faut-il tester le passage à l’origine pour exclure l’instant initial ?
 
 #### Solution
-On prépare la fonction pour une pièce donnée : `pour_piece(p)` renvoie un simulateur dont l’unique argument est le nombre de lancers. À chaque tour, un tirage uniforme inférieur à `p` code une montée. On actualise la position **avant** de tester le retour.
+On fixe au préalable la variable `p` du module au paramètre de la pièce. À chaque tour, un tirage uniforme inférieur à `p` code une montée. On actualise la position **avant** de tester le retour.
 
 ```python
 import random
 
-def pour_piece(p):
-    def retours(n):
-        position = 0
-        nombre = 0
-        for _ in range(n):
-            if random.random() < p:
-                position += 1
-            else:
-                position -= 1
-            if position == 0:
-                nombre += 1
-        return nombre
-    return retours
+def retours(n):
+    position = 0
+    nombre = 0
+    for _ in range(0, n):
+        if random.random() < p:
+            position = position + 1
+        else:
+            position = position - 1
+        if position == 0:
+            nombre = nombre + 1
+    return nombre
 ```
 
-Pour le paramètre $p$ du problème, on pose `retours = pour_piece(p)` puis on appelle `retours(n)`. Après $j$ itérations, `position` vaut $S_j$ et `nombre` compte les zéros parmi $S_1,\ldots,S_j$. Ces propriétés donnent le résultat voulu, aussi pour $n=0$ où la boucle est vide. On n’a pas besoin de stocker la trajectoire.
+Après $j$ itérations, `position` vaut $S_j$ et `nombre` compte les zéros parmi $S_1,\ldots,S_j$. Ces propriétés donnent le résultat voulu, aussi pour $n=0$ où la boucle est vide. On n’a pas besoin de stocker la trajectoire.
 
 ### Q25
 > [!INDICATION]
@@ -380,7 +380,7 @@ $$\boxed{R=\frac{1}{2\sqrt{pq}}}$$
 
 ### Q27
 > [!INDICATION]
-> Comparer $4pq$ à $(p+q)^2$. Si $x=1$ est une borne du disque de convergence, le quotient de Q26 ne conclut plus : revenir au terme général.
+> Comparer $4pq$ à $(p+q)^2$. Si $x=1$ est une extrémité de l’intervalle ouvert de convergence, revenir au terme général pour décider de la convergence en $1$.
 
 #### Solution
 Comme $p+q=1$, on a $4pq=1-(p-q)^2\le1$. Si la pièce est biaisée, l’inégalité est stricte et $R>1$. La série converge alors en $1$.
@@ -457,6 +457,10 @@ $$\boxed{B(x)=1-\sqrt{1-4pqx^2}\qquad(|x|\le R)}$$
 #### Solution
 La formule algébrique pose seulement la condition $1-4pq\ge0$. Or $1-4pq=(p-q)^2$ ; la racine est réelle, même lorsque $p=q$. L’expression est donc définie pour **tout** $p\in ]0,1[$.
 
+Le rayon de la série de $B$ vaut au moins $R$ par Q30. S’il dépassait $R$, alors $B$ serait dérivable en $R$. Or, pour $0<r<R$, la formule de Q31 et l’identité $4pq=1/R^2$ donnent
+$$\frac{B(R)-B(r)}{R-r}=\frac{\sqrt{R+r}}{R\sqrt{R-r}}.$$
+Ce quotient tend vers $+\infty$ quand $r$ tend vers $R$ par valeurs inférieures. Le rayon de la série de $B$ est donc exactement $R$.
+
 Quant à la série en $x=1$, ses sommes partielles ont une interprétation directe :
 $$\sum_{k=1}^N b_k=\mathbb P(\text{un premier retour a lieu au plus tard au temps }2N).$$
 Elles sont croissantes et majorées par $1$, donc convergentes quel que soit $p$. Pour identifier la somme à l’expression algébrique, on utilise Q31 : $1$ est intérieur à l’intervalle si $p\ne q$, et c’en est une borne incluse si $p=q$. Ainsi
@@ -496,7 +500,7 @@ Pour une longueur nulle, le chemin vide a déplacement zéro : $N_{0,0}=1$ et to
 
 ### Q35
 > [!INDICATION]
-> Les déplacements possibles ne sont pas équiprobables ; ce sont les chemins complets qui le sont.
+> Compter les chemins qui réalisent le déplacement demandé. Tous les chemins de longueur $n$ sont équiprobables.
 
 #### Solution
 L’événement $\{S_n=x\}$ est la réunion des réalisations correspondant aux $N_{n,x}$ chemins de Q34. Ces réalisations sont incompatibles deux à deux et ont toutes la probabilité $2^{-n}$. On trouve donc
@@ -533,11 +537,12 @@ Inversement, tout chemin de $-x$ à $y$ passe par zéro : ses hauteurs sont enti
 > Compter le complémentaire de la contrainte « ne pas toucher l’axe ». Une translation permet ensuite d’utiliser la notation $N$.
 
 #### Solution
-De $(1,1)$ à $(n,x)$, la durée est $n-1$ et le déplacement vertical $x-1$. Sans contrainte, cela fait $N_{n-1,x-1}$ chemins. Parmi eux, ceux qui touchent l’axe sont en bijection, par Q37 avec origine des temps décalée à $1$, avec les chemins quelconques de $(1,-1)$ à $(n,x)$. Cette fois, le déplacement est $x+1$, d’où $N_{n-1,x+1}$ chemins.
+Si $n=1$, aucun pas n’est effectué. Il y a un chemin qui évite l’axe si $x=1$, et aucun sinon. Par la convention de Q34, la différence $N_{0,x-1}-N_{0,x+1}$ donne ces mêmes valeurs, puisque $x\ge 1$.
+
+Supposons $n\ge 2$. De $(1,1)$ à $(n,x)$, la durée est $n-1$ et le déplacement vertical $x-1$. Sans contrainte, cela fait $N_{n-1,x-1}$ chemins. Parmi eux, ceux qui touchent l’axe sont en bijection, par Q37 avec origine des temps décalée à $1$, avec les chemins quelconques de $(1,-1)$ à $(n,x)$. Cette fois, le déplacement est $x+1$, d’où $N_{n-1,x+1}$ chemins.
 
 Le nombre de chemins qui **évitent** l’axe s’obtient par soustraction :
 $$\boxed{N_{n-1,x-1}-N_{n-1,x+1}}$$
-La convention de Q34 couvre aussi le cas $n=1$, sans pas à effectuer.
 
 ### Q39
 > [!INDICATION]
