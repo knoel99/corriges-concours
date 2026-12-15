@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve « Optimisation de réseau » dure 4 heures et comporte 36 questions. La partie I établit des propriétés des arbres et programme le tri fusion. La partie II étudie Kruskal inversé. La partie III réduit la satisfaisabilité en 3-FNC à un problème d'arbre de Steiner. La partie IV utilise les distances de Floyd-Warshall pour construire un arbre approché. Les programmes sont en OCaml. On note $n=|S|$ et $m=|A|$ lorsqu'il s'agit d'analyser un algorithme de graphe.
@@ -45,12 +47,18 @@ On suppose $n\geq 1$. Un arbre étant connexe et sans cycle, les deux bornes de 
 
 **Il faut supposer $G$ connexe** : deux sommets isolés donnent un contre-exemple à l'existence. Sous cette hypothèse, supprimer des arêtes de cycles jusqu'à disparition des cycles fournit un arbre couvrant. Il y a un nombre fini d'arbres couvrants, donc un minimum de poids.
 
-Si deux arbres minimaux distincts $T$ et $U$ existaient, soit $a$ l'arête la plus légère de leur différence symétrique, avec, quitte à les échanger, $a\in T\setminus U$. La chaîne de $U$ entre les extrémités de $a$ franchit la coupure définie par les deux composantes de $T-a$. Une de ses arêtes $b$ franchissant cette coupure appartient à $U\setminus T$. Par injectivité, $f(a)<f(b)$. Or $U+a-b$ est un arbre couvrant plus léger que $U$, contradiction. **Le minimum est unique.**
+Si deux arbres minimaux distincts $T$ et $U$ existaient, soit $a$ l'arête la plus légère de leur différence symétrique. Quitte à échanger les arbres, on a $a\in T\setminus U$.
+
+La chaîne de $U$ entre les extrémités de $a$ franchit la coupure définie par les deux composantes de $T-a$. Une de ses arêtes $b$ franchissant cette coupure appartient à $U\setminus T$.
+
+Par injectivité, $f(a)<f(b)$. Or $U+a-b$ est un arbre couvrant plus léger que $U$, contradiction. **Le minimum est unique.**
 
 ### Q5
 #### Solution
 
-Si $a$ appartenait à $T^*$, sa suppression séparerait cet arbre en deux composantes. Le reste du cycle reliant les extrémités de $a$, il contient une arête $b$ entre les deux composantes. L'injectivité des poids donne $f(b)<f(a)$. L'arbre couvrant $T^*-a+b$ serait plus léger que $T^*$. Ainsi **$a\notin B^*$**.
+Si $a$ appartenait à $T^*$, sa suppression séparerait cet arbre en deux composantes. Le reste du cycle reliant les extrémités de $a$, il contient une arête $b$ entre les deux composantes.
+
+L'injectivité des poids donne $f(b)<f(a)$. L'arbre couvrant $T^*-a+b$ serait plus léger que $T^*$. Ainsi **$a\notin B^*$**.
 
 ### Q6
 #### Solution
@@ -106,9 +114,15 @@ Le tri coûte $O(m\log(m+1))$. Une structure d'ensembles disjoints avec union pa
 ### Q10
 #### Solution
 
-Il faut examiner les poids de 14 à 1 et effacer une arête si ses deux extrémités restent reliées sans elle. Le résultat est **un arbre unique de huit arêtes sur les neuf sommets** ; six arêtes sont effacées. Les poids 1 et 2 sont conservés : aucune de ces arêtes ne peut être la plus lourde d'un cycle dans ce graphe simple à poids distincts.
+```text
+s0 --3-- s1 --7-- s4 --12-- s5 --4-- s6 --9-- s8 --2-- s7
+                  |         |
+                  5         1
+                  |         |
+                  s2        s3
+```
 
-Dans l'extraction fournie, les traits de la figure 4 manquent et aucune liste d'adjacence de $G_3$ n'est donnée. **Le dessin exact de l'arbre ne peut pas être établi à partir des seules étiquettes.**
+**Poids : 43.**
 
 ### Q11
 #### Solution
@@ -176,7 +190,9 @@ Maintenons l'invariant : **les arêtes courantes contiennent un arbre couvrant d
 
 Si $a$ est supprimée, elle appartient à un cycle courant $C$. Aucune autre arête de $C$ ne peut avoir été examinée et conservée auparavant : elle serait un pont, même dans le graphe courant. L'ordre de traitement donne donc $f(b)\leq f(a)$ pour les autres arêtes $b$ de $C$.
 
-Soit $U$ un arbre optimal contenu dans l'ensemble courant. Si $a\notin U$, il reste disponible. Sinon, $C-a$ contient une arête $b$ entre les composantes de $U-a$. L'arbre $U-a+b$ n'est pas plus lourd que $U$, donc est encore optimal, et subsiste après la suppression. L'invariant est établi. À la fin, l'arbre de Q14 contient un arbre couvrant optimal et lui est donc égal. **La preuve autorise les ex æquo.**
+Soit $U$ un arbre optimal contenu dans l'ensemble courant. Si $a\notin U$, il reste disponible. Sinon, $C-a$ contient une arête $b$ entre les composantes de $U-a$.
+
+L'arbre $U-a+b$ n'est pas plus lourd que $U$, donc est encore optimal, et subsiste après la suppression. L'invariant est établi. À la fin, l'arbre de Q14 contient un arbre couvrant optimal et lui est donc égal. **La preuve autorise les ex æquo.**
 
 ### Q16
 #### Solution
@@ -192,7 +208,9 @@ Cette borne est atteinte, par exemple, sur des graphes denses dont les $n-1$ ar�
 ### Q17
 #### Solution
 
-**L'arbre demandé avec strictement moins de deux sommets de Steiner n'existe pas pour le $G_1$ défini dans le texte.** Le terminal $s_5$ impose son unique voisin $s_2$. Pour raccorder $s_4$, il faut aussi $s_0$ ou $s_3$. Cela impose deux sommets non terminaux distincts. A fortiori, zéro sommet de Steiner ne suffit pas.
+La figure 3 omet $s_5$ et l'arête $s_2s_5$. On utilise la définition écrite de $G_1$.
+
+**L'arbre demandé avec strictement moins de deux sommets de Steiner n'existe pas.** Le terminal $s_5$ impose son unique voisin $s_2$. Pour raccorder $s_4$, il faut aussi $s_0$ ou $s_3$. Cela impose deux sommets non terminaux distincts. A fortiori, zéro sommet de Steiner ne suffit pas.
 
 Le minimum est **deux**, atteint par la chaîne suivante :
 
@@ -205,7 +223,7 @@ s5 -- s2 -- s1 -- s3 -- s4
 ### Q18
 #### Solution
 
-**$\{s_1,s_4,s_5\}$ est un stable de cardinal maximal 3** : aucune arête n'en joint deux sommets. Les trois arêtes disjointes $s_0s_4$, $s_1s_3$ et $s_2s_5$ partitionnent les six sommets en trois paires adjacentes. Un stable ne peut prendre qu'un sommet au plus dans chaque paire.
+Pour le graphe défini par la liste d'arêtes de l'énoncé, **$\{s_1,s_4,s_5\}$ est un stable de cardinal maximal 3** : aucune arête n'en joint deux sommets. Les trois arêtes disjointes $s_0s_4$, $s_1s_3$ et $s_2s_5$ partitionnent les six sommets en trois paires adjacentes. Un stable ne peut prendre qu'un sommet au plus dans chaque paire.
 
 ### Q19
 #### Solution
@@ -248,16 +266,20 @@ Partant d'un modèle, choisissons dans chaque clause une occurrence de littéral
 ### Q22
 #### Solution
 
-Soit $I$ le stable et $D=S\setminus I$. Toute arête de $G$ a une extrémité dans $D$, sinon ses deux extrémités seraient dans $I$. Dans $G'$, $D$ forme une clique. Prenons un arbre couvrant de cette clique, puis attachons chaque terminal $s_a$ par une seule arête à une extrémité de $a$ appartenant à $D$. Chaque ajout est celui d'une feuille.
+Soit $I$ le stable et $D=S\setminus I$. Toute arête de $G$ a une extrémité dans $D$, sinon ses deux extrémités seraient dans $I$.
 
-L'arbre obtenu a exactement **$|D|=|S|-k$ sommets de Steiner**. Si $D$ est vide, $A$ et $X$ le sont aussi ; ce cas relève de la convention de l'arbre vide si on l'autorise.
+Dans $G'$, $D$ forme une clique. Prenons un arbre couvrant de cette clique, puis attachons chaque terminal $s_a$ par une seule arête à une extrémité de $a$ appartenant à $D$. Chaque ajout est celui d'une feuille.
+
+L'arbre obtenu a exactement **$|D|=|S|-k$ sommets de Steiner**. Si $D$ est vide, $A$ et $X$ le sont aussi. Le graphe vide convient d'après les définitions du sujet, puisqu'il est connexe par vacuité et sans cycle.
 
 ### Q23
 #### Solution
 
-Notons $D$ les $k$ sommets non terminaux de l'arbre. Si l'arbre a au moins deux sommets, chaque terminal $s_a$ a un voisin dans l'arbre. Ses seuls voisins possibles sont les extrémités de $a$. Ainsi $D$ rencontre toute arête de $G$ et **$S\setminus D$ est un stable de cardinal $|S|-k$**.
+Notons $D$ les $k$ sommets non terminaux de l'arbre. Si l'arbre a au moins deux sommets, chaque terminal $s_a$ a un voisin dans l'arbre. Ses seuls voisins possibles sont les extrémités de $a$.
 
-Ceci s'applique en particulier si $|A|\geq 2$. Si $A$ est vide, la conclusion est immédiate. Il y a une exception à l'énoncé sans restriction : si $G$ a une seule arête $a$, l'arbre réduit à $s_a$ a zéro sommet de Steiner, alors que $S$ n'est pas stable.
+Ainsi $D$ rencontre toute arête de $G$. Son complémentaire **$S\setminus D$ est un stable de cardinal $|S|-k$**.
+
+Ceci s'applique en particulier si $|A|\geq 2$. Si $A$ est vide, la conclusion est immédiate. Il y a une exception à l'énoncé si $G$ a une seule arête $a$. L'arbre réduit à $s_a$ a alors zéro sommet de Steiner et $S$ contient deux sommets adjacents.
 
 ### Q24
 #### Solution
@@ -266,7 +288,7 @@ Posons $N=|S_\varphi|$ et notons $\alpha$ la taille maximale d'un stable de $G_\
 
 $$\boxed{k_{\min}=N-\alpha.}$$
 
-Il suffit donc de tester si le minimum renvoyé vaut **$N-m$**. Avec le test de décision « strictement moins de », le seuil équivalent est $N-m+1$. Si $G_\varphi$ a zéro ou une arête, on lit directement $\alpha$ : il vaut respectivement $N$ ou $N-1$.
+Il suffit donc de tester si le minimum renvoyé vaut **$N-m$**. Avec le test de décision « strictement moins de », le seuil équivalent est $N-m+1$. Si $G_\varphi$ a zéro ou une arête, on lit directement $\alpha$. La valeur est respectivement $N$ ou $N-1$.
 
 Il y a au plus $3m$ sommets dans $G_\varphi$ et $O(m^2)$ arêtes. Le second graphe ajoute un sommet par arête, une clique sur les anciens sommets et deux incidences par ancien couple adjacent. Les deux constructions sont polynomiales. **Un algorithme polynomial de minimisation donnerait donc un test polynomial de satisfaisabilité en 3-FNC.**
 
@@ -297,7 +319,7 @@ Sans sommet intermédiaire, il faut une arête directe entre deux sommets distin
 ### Q27
 #### Solution
 
-Une chaîne admissible à l'étape $k+1$ évite $k$ comme intermédiaire, ou se décompose en $k$ en deux chaînes admissibles à l'étape $k$. Son poids est donc au moins le minimum ci-dessous.
+Une chaîne admissible à l'étape $k+1$ peut éviter $k$ comme intermédiaire. Sinon, elle se décompose en $k$ en deux chaînes admissibles à l'étape $k$. Dans les deux cas, son poids est au moins le minimum ci-dessous.
 
 Réciproquement, une chaîne de l'étape $k$ reste admissible. Pour la seconde possibilité, si les deux distances sont finies, concaténons deux chaînes minimales en $k$ ; on peut supprimer les portions fermées éventuellement créées sans augmenter le poids, les poids étant non négatifs. On obtient une chaîne admissible. Avec la convention de distance infinie, il vient :
 
@@ -331,7 +353,13 @@ let floyd_warshall mat =
   (dist, pred)
 ```
 
-La ligne et la colonne $k$ des distances ne changent pas pendant l'étape $k$, car la distance diagonale est nulle : le calcul en place applique Q27. En cas d'amélioration, le dernier pas est celui du chemin de $k$ à $t$. On laisse $-1$ sur la diagonale, la chaîne triviale n'ayant pas de prédécesseur.
+La ligne et la colonne $k$ des distances ne changent pas pendant l'étape $k$, car la distance diagonale est nulle : le calcul en place applique Q27. La ligne $k$ des prédécesseurs reste donc elle aussi inchangée. On laisse $-1$ sur la diagonale, la chaîne triviale n'ayant pas de prédécesseur.
+
+Initialement, les prédécesseurs reconstruisent les arêtes directes. À l'étape $k$, si une chaîne minimale de $s$ à $t$ existait et que la distance ne diminue pas, aucun préfixe de cette chaîne ne peut être amélioré. Sinon, on pourrait le raccorder à l'ancien suffixe et ôter les répétitions pour améliorer la distance jusqu'à $t$. La chaîne reste donc inchangée.
+
+Si la distance diminue via $k$, considérons l'ancienne chaîne du pivot à $t$. Pour chaque sommet de cette chaîne après le pivot, la distance depuis $s$ diminue aussi. Sinon, une ancienne chaîne de $s$ jusqu'à ce sommet, suivie du suffixe vers $t$, donnerait après effacement des répétitions une chaîne admissible avant le pivot et de poids au plus égal à la nouvelle distance. Cela contredit l'amélioration stricte.
+
+Les prédécesseurs mis à jour remontent donc jusqu'à $k$ dans cette chaîne, puis suivent l'ancienne chaîne de $s$ à $k$, restée inchangée. La reconstruction donne ainsi une chaîne minimale à chaque étape.
 
 ### Q29
 #### Solution
@@ -354,14 +382,16 @@ let chaine_min pred s t =
   remonte t []
 ```
 
-Avec la matrice de Q28, on obtient la chaîne dans l'ordre de $s$ vers $t$, `[s]` si $s=t$, et `[]` si $t$ est inaccessible.
+Avec la matrice de Q28, on obtient la chaîne dans l'ordre de $s$ vers $t$. La fonction renvoie `[s]` si $s=t$ et `[]` si la destination est inaccessible.
 
 ### IV.B — Solution approchée
 
 ### Q31
 #### Solution
 
-Le remplacement d'une arête de $T_1$ par une chaîne conserve la liaison entre ses extrémités et raccorde chaque sommet inséré. Ainsi $H_2$ est un sous-graphe connexe de $G$ contenant $X$. Un arbre couvrant de $H_2$ contient tous ses sommets, donc tous les terminaux. **$T$ est un arbre de Steiner de $G$.**
+Si $X=\varnothing$, la construction donne le graphe vide, qui est un arbre au sens de l'énoncé. Sinon, le remplacement d'une arête de $T_1$ par une chaîne conserve la liaison entre ses extrémités et raccorde chaque sommet inséré. Ainsi $H_2$ est un sous-graphe connexe de $G$ contenant $X$.
+
+Un arbre couvrant de $H_2$ contient tous ses sommets, donc tous les terminaux. **$T$ est un arbre de Steiner de $G$.**
 
 ### Q32
 #### Solution
@@ -375,7 +405,7 @@ Supprimer une feuille non terminale et son unique arête ne supprime aucun termi
 
 **Règle corrigée :** réaliser chaque arête de $T_1$ par une chaîne de poids $d_G(s,t)$, y compris si une arête directe plus chère existe. Alors $H_2$ est l'union de ces chaînes ; les arêtes communes n'y sont comptées qu'une fois. Les poids étant non négatifs et $T$ étant contenu dans $H_2$, on obtient **$f(T)\leq g(T_1)$**.
 
-Parcourons $T^*$ en aller-retour à partir d'un terminal, en suivant chaque arête une fois dans chaque sens. La marche a un poids $2f(T^*)$. Les terminaux pris dans l'ordre de leur première visite forment une chaîne couvrante de $H_1$ : la distance entre deux terminaux successifs ne dépasse pas le poids du tronçon de marche correspondant. Ces tronçons étant disjoints dans la marche, la chaîne a un poids au plus $2f(T^*)$. L'arbre minimal $T_1$ ne coûte pas plus que cette chaîne. Pour la règle corrigée :
+Si $X=\varnothing$, l'arbre renvoyé a un poids nul et la borne est immédiate. Sinon, parcourons $T^*$ en aller-retour à partir d'un terminal, en suivant chaque arête une fois dans chaque sens. La marche a un poids $2f(T^*)$. Les terminaux pris dans l'ordre de leur première visite forment une chaîne couvrante de $H_1$ : la distance entre deux terminaux successifs ne dépasse pas le poids du tronçon de marche correspondant. Ces tronçons étant disjoints dans la marche, la chaîne a un poids au plus $2f(T^*)$. L'arbre minimal $T_1$ ne coûte pas plus que cette chaîne. Pour la règle corrigée :
 
 $$\boxed{f(T)\leq 2f(T^*).}$$
 
@@ -474,14 +504,18 @@ let steiner_approche (g : graphe) tab_x =
   acpm h2
 ```
 
-Pour la **version à facteur deux**, remplacer le test sur `mat.(u).(v)` et ses deux branches par `marque (chaine_min pred u v)`. La sortie est numérotée suivant `ny`, dans l'ordre croissant des anciens numéros de $Y$ ; elle ne contient pas de sommets isolés ajoutés pour représenter $S\setminus Y$. Pour $X$ vide, le code adopte la convention de la sortie vide.
+Pour la **version à facteur deux**, remplacer le test sur `mat.(u).(v)` et ses deux branches par `marque (chaine_min pred u v)`. La sortie est numérotée suivant `ny`, dans l'ordre croissant des anciens numéros de $Y$ ; elle ne contient pas de sommets isolés ajoutés pour représenter $S\setminus Y$. Pour $X$ vide, le code renvoie l'arbre vide de Q31.
 
 ### Q36
 #### Solution
 
-Posons $q=|X|$. Floyd-Warshall coûte $\Theta(n^3)$. Sur un graphe connexe à $v$ sommets et $e$ arêtes, `acpm` coûte $O(v+e(v+e))$ : à chaque essai, les deux filtrages et le parcours sont en $O(v+e)$, et cette borne totale absorbe le tri. Sur $H_1$, complet, cela donne $O(1+q^4)$.
+Posons $q=|X|$. Floyd-Warshall coûte $\Theta(n^3)$.
 
-Le développement des $q-1$ arêtes pour $q\geq 1$ coûte $O(qn)$. Le marquage matriciel et la relecture de $G$ pour constituer $H_2$ coûtent en plus $O(n^2+m)$. Le dernier `acpm` travaille sur au plus $n$ sommets et $m$ arêtes. Une borne du temps total, valable pour les deux règles de développement, est donc :
+Sur un graphe connexe à $v$ sommets et $e$ arêtes, `acpm` coûte $O(v+e(v+e))$. À chaque essai, les deux filtrages et le parcours sont en $O(v+e)$, et la borne totale absorbe le tri. Sur $H_1$, complet, cela donne $O(1+q^4)$.
+
+Le développement des $q-1$ arêtes pour $q\geq 1$ coûte $O(qn)$. Le marquage matriciel et la relecture de $G$ pour constituer $H_2$ coûtent en plus $O(n^2+m)$.
+
+Le dernier `acpm` travaille sur au plus $n$ sommets et $m$ arêtes. Une borne du temps total, valable pour les deux règles de développement, est donc :
 
 $$\boxed{O\bigl(n^3+q^4+m(n+m)\bigr).}$$
 
