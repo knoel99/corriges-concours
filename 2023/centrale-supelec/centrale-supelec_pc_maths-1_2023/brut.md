@@ -4,13 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-L’épreuve dure 4 heures, calculatrice autorisée. Les 35 questions portent sur le rayon spectral et le théorème de Perron-Frobenius. La partie I établit des inégalités et des cas d’égalité ; la partie II traite les matrices strictement positives de taille deux. La partie III caractérise la convergence des puissances d’une matrice vers zéro. La partie IV étudie la valeur propre dominante des matrices symétriques positives, puis localise les valeurs propres d’une matrice complexe.
-
-Les inégalités entre matrices et la valeur absolue d’une matrice s’entendent **coefficient par coefficient**.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie I — Résultats préliminaires
+
+Les inégalités entre matrices et la valeur absolue d’une matrice s’entendent **coefficient par coefficient**.
 
 ### Q1
 #### Solution
@@ -66,8 +64,10 @@ $$\boxed{\Delta=(a-d)^2+4bc.}$$
 #### Solution
 
 Comme $bc>0$, on a $\Delta>0$. Les deux racines réelles de $\chi_A$ sont
-$$\lambda=\frac{a+d-\sqrt{\Delta}}{2},\qquad
-\mu=\frac{a+d+\sqrt{\Delta}}{2}.$$
+$$\begin{aligned}
+\lambda&=\frac{a+d-\sqrt{\Delta}}{2},\\
+\mu&=\frac{a+d+\sqrt{\Delta}}{2}.
+\end{aligned}$$
 Elles vérifient $\lambda<\mu$. Des vecteurs propres respectivement associés à $\mu$ et $\lambda$ forment donc une base de $\mathbb R^2$. **La matrice $A$ est semblable sur $\mathbb R$ à $\operatorname{diag}(\mu,\lambda)$.**
 
 ### Q7
@@ -90,9 +90,9 @@ Cette matrice est de rang un et vérifie $L^2=L$. **La convergence vers une matr
 ### Q9
 #### Solution
 
-Posons $u=(\beta,\alpha)^\top$ et $v=(1,-1)^\top$. Le calcul donne $Bu=u$ et $Bv=(1-\alpha-\beta)v$. La matrice
+Posons $u=(\beta,\alpha)^\top$ et $v=(1,-1)^\top$. Le calcul donne $Bu=u$ et $Bv=(1-\alpha-\beta)v$. Comme $\alpha,\beta>0$, la matrice
 $$S=\begin{pmatrix}\beta&1\\ \alpha&-1\end{pmatrix}$$
-a pour déterminant $-(\alpha+\beta)\ne 0$. L’égalité $BS=SD$, avec $D=\operatorname{diag}(1,1-\alpha-\beta)$, donne
+a un déterminant strictement négatif, égal à $-(\alpha+\beta)$. L’égalité $BS=SD$, avec $D=\operatorname{diag}(1,1-\alpha-\beta)$, donne
 $$\boxed{B=SDS^{-1}.}$$
 
 ### Q10
@@ -100,9 +100,9 @@ $$\boxed{B=SDS^{-1}.}$$
 
 Comme $0<\alpha+\beta<2$, on a $|1-\alpha-\beta|<1$. Donc $D^k\to\operatorname{diag}(1,0)$. Or
 $$S^{-1}=\frac{1}{\alpha+\beta}\begin{pmatrix}1&1\\ \alpha&-\beta\end{pmatrix}.$$
-En multipliant $S\operatorname{diag}(1,0)S^{-1}$, on obtient **la limite demandée** :
-$$\lim_{k\to\infty}B^k=\Lambda=\frac{1}{\alpha+\beta}
-\begin{pmatrix}\beta&\beta\\ \alpha&\alpha\end{pmatrix}.$$
+En multipliant $S\operatorname{diag}(1,0)S^{-1}$, on obtient la limite
+$$\boxed{\Lambda=\frac{1}{\alpha+\beta}
+\begin{pmatrix}\beta&\beta\\ \alpha&\alpha\end{pmatrix}.}$$
 
 ## Partie III — Normes sous-multiplicatives sur $\mathcal M_n(\mathbb C)$ ; rayon spectral
 
@@ -135,8 +135,13 @@ En prenant la racine carrée, on obtient **$\|AB\|_2\le\|A\|_2\|B\|_2$**.
 ### Q13
 #### Solution
 
-L’application $\Phi:A\mapsto S^{-1}AS$ est un isomorphisme linéaire. Par conséquent $\nu=N\circ\Phi$ est une norme : l’injectivité donne la séparation, et la linéarité transmet l’homogénéité et l’inégalité triangulaire. De plus, $\Phi(AB)=\Phi(A)\Phi(B)$, d’où
-$$\boxed{\nu(AB)\le N(\Phi(A))N(\Phi(B))=\nu(A)\nu(B).}$$
+L’application $\Phi:A\mapsto S^{-1}AS$ est un isomorphisme linéaire. La fonction $\nu=N\circ\Phi$ est positive ou nulle puisque $N$ l’est. L’injectivité de $\Phi$ donne la séparation, et sa linéarité transmet l’homogénéité et l’inégalité triangulaire.
+
+Enfin, $\Phi(AB)=\Phi(A)\Phi(B)$. Par sous-multiplicativité de $N$, on obtient
+$$\begin{aligned}
+\nu(AB)&=N(\Phi(A)\Phi(B))\\
+&\le \nu(A)\nu(B).
+\end{aligned}$$
 
 ### III.B — Rayon spectral
 
@@ -151,7 +156,9 @@ $$\boxed{\rho(S^{-1}AS)=\rho(A).}$$
 ### Q15
 #### Solution
 
-Le polynôme caractéristique de $A$ est scindé sur $\mathbb C$, donc **$A$ est trigonalisable**. Si $T$ est une forme triangulaire semblable à $A$, ses coefficients diagonaux $\lambda_i$ sont les valeurs propres de $A$, comptées avec multiplicité. Les matrices $T^k$ et $\alpha T$ sont triangulaires de diagonales respectives $(\lambda_i^k)_i$ et $(\alpha\lambda_i)_i$. En prenant les maxima des modules :
+Le polynôme caractéristique de $A$ est scindé sur $\mathbb C$, donc **$A$ est trigonalisable**. Soit $T$ une matrice triangulaire semblable à $A$. Ses coefficients diagonaux $\lambda_i$ sont les valeurs propres de $A$, comptées avec multiplicité.
+
+La diagonale de $T^k$ est formée des $\lambda_i^k$. Celle de $\alpha T$ est formée des $\alpha\lambda_i$. Ces deux matrices sont triangulaires. Par similitude et en prenant les maxima des modules, on obtient
 $$\boxed{\rho(A^k)=\rho(A)^k.}$$
 $$\boxed{\rho(\alpha A)=|\alpha|\,\rho(A).}$$
 
@@ -159,7 +166,10 @@ $$\boxed{\rho(\alpha A)=|\alpha|\,\rho(A).}$$
 #### Solution
 
 Soit $\lambda$ une valeur propre et $X\ne 0$ un vecteur propre associé. Formons $H$ de première colonne $X$ et de toutes les autres colonnes nulles. Alors $H\ne 0$ et $AH=\lambda H$. Il en résulte
-$$|\lambda|N(H)=N(AH)\le N(A)N(H).$$
+$$\begin{aligned}
+|\lambda|N(H)&=N(AH)\\
+&\le N(A)N(H).
+\end{aligned}$$
 Comme $N(H)>0$, on a $|\lambda|\le N(A)$. Le maximum sur le spectre donne
 $$\boxed{\rho(A)\le N(A).}$$
 
@@ -168,7 +178,7 @@ $$\boxed{\rho(A)\le N(A).}$$
 ### Q17
 #### Solution
 
-La multiplication à droite par $D_\tau$ multiplie la colonne $j$ par $\tau^{j-1}$ et la multiplication à gauche par $D_\tau^{-1}$ multiplie la ligne $i$ par $\tau^{1-i}$. Pour $\tau>0$,
+La multiplication à droite par $D_\tau$ multiplie la colonne $j$ par $\tau^{j-1}$. La multiplication à gauche par $D_\tau^{-1}$ multiplie la ligne $i$ par $\tau^{1-i}$. Pour $\tau>0$,
 $$(D_\tau^{-1}TD_\tau)_{ij}=
 \begin{cases}
 0 & \text{si }i>j,\\
@@ -182,8 +192,8 @@ T_{ii} & \text{si }i=j,\\
 
 Posons $M=\max_i\sum_{j>i}|T_{ij}|$. La formule de Q17 reste valable pour $\tau$ réel non nul si l’on définit $D_\tau$ par la même diagonale. Pour $0<|\tau|\le 1$, chaque somme de ligne vérifie
 $$\sum_j |(D_\tau^{-1}TD_\tau)_{ij}|\le |T_{ii}|+|\tau|M.$$
-Or $\max_i|T_{ii}|=\rho(T)$. Avec $\delta=\min(1,\varepsilon/(1+M))>0$, on a donc
-$$\boxed{0<|\tau|\le\delta\ \Longrightarrow\ \|D_\tau^{-1}TD_\tau\|_\infty\le\rho(T)+\varepsilon.}$$
+Or $\max_i|T_{ii}|=\rho(T)$. Posons $\delta=\min(1,\varepsilon/(1+M))>0$. Pour $0<|\tau|\le\delta$, on a donc
+$$\boxed{\|D_\tau^{-1}TD_\tau\|_\infty\le\rho(T)+\varepsilon.}$$
 
 **Au point $\tau=0$**, l’inverse $D_0^{-1}$ n’existe pas. La matrice calculée en Q17 admet toutefois pour prolongement en zéro $\operatorname{diag}(T_{11},\ldots,T_{nn})$, dont la norme vaut $\rho(T)$. L’inégalité incluant zéro est vraie pour ce prolongement.
 
@@ -212,7 +222,7 @@ $$\boxed{A^k\longrightarrow 0\quad\Longleftrightarrow\quad\rho(A)<1.}$$
 ### Q21
 #### Solution
 
-Par le théorème spectral réel, **$A$ est diagonalisable dans une base orthonormée de $\mathbb R^n$**. Ses valeurs propres sont réelles et ses sous-espaces propres associés à des valeurs propres distinctes sont orthogonaux ; leur somme directe est $\mathbb R^n$.
+Comme $A$ est réelle et symétrique, le théorème spectral assure qu’elle est **diagonalisable dans une base orthonormée de $\mathbb R^n$**. Ses valeurs propres sont réelles et ses sous-espaces propres associés à des valeurs propres distinctes sont orthogonaux. Leur somme directe est $\mathbb R^n$.
 
 ### Q22
 #### Solution
@@ -231,8 +241,7 @@ Comme $\lambda_i\le\mu$ pour tout $i$, on en déduit **$X^\top AX\le\mu$**.
 
 Avec les notations de Q23,
 $$\mu-X^\top AX=\sum_i(\mu-\lambda_i)x_i^2.$$
-Tous les termes sont positifs ou nuls. La somme est nulle exactement lorsque $x_i=0$ pour tout $i$ tel que $\lambda_i<\mu$, c’est-à-dire lorsque $X$ appartient à l’espace propre de $\mu$. Comme $X$ est unitaire,
-$$\boxed{X^\top AX=\mu\quad\Longleftrightarrow\quad AX=\mu X.}$$
+Tous les termes sont positifs ou nuls. La somme est nulle exactement lorsque $x_i=0$ pour tout $i$ tel que $\lambda_i<\mu$. Cela signifie que $X$ appartient à l’espace propre de $\mu$. Comme $X$ est unitaire, **l’égalité $X^\top AX=\mu$ équivaut donc à $AX=\mu X$**.
 
 ### Q25
 #### Solution
@@ -265,8 +274,7 @@ Pour $X$ unitaire tel que $AX=rX$, on a $X^\top AX=r$. Les deux bornes de Q25 co
 
 Les formes quadratiques en $X$ et en $|X|$ valent toutes deux $r$. Par différence,
 $$\sum_{i,j}A_{ij}\bigl(|X_i|\,|X_j|-X_iX_j\bigr)=0.$$
-Tous les termes sont positifs ou nuls et $A_{ij}>0$. Ainsi $X_iX_j=|X_i|\,|X_j|$ pour chaque couple. Les coordonnées, non nulles par Q27, ont toutes le même signe :
-$$\boxed{X=|X|\quad\text{ou}\quad X=-|X|.}$$
+Tous les termes sont positifs ou nuls et $A_{ij}>0$. Ainsi $X_iX_j=|X_i|\,|X_j|$ pour chaque couple. Les coordonnées, non nulles par Q27, ont toutes le même signe. **Ainsi $X=|X|$ ou $X=-|X|$.**
 
 ### Q29
 #### Solution
@@ -279,14 +287,16 @@ $$\boxed{\dim\ker(A-rI_n)=1.}$$
 
 Comme $A$ est diagonalisable, la multiplicité algébrique de $r$ est la dimension de son espace propre. **Cette multiplicité vaut donc un.**
 
-La matrice $A^2$ est symétrique et strictement positive : chaque coefficient est une somme de produits strictement positifs. En diagonalisant $A$, on voit que $\rho(A^2)=r^2$. Par Q29 appliquée à $A^2$, son espace propre pour $r^2$ est de dimension un. Si $-r$ était valeur propre de $A$, des vecteurs propres de $A$ pour $r$ et $-r$, indépendants car $r>0$, appartiendraient tous deux à cet espace. C’est impossible. **Ainsi $-r$ n’est pas valeur propre et $r$ est l’unique valeur propre de module $r$.**
+La matrice $A^2$ est symétrique et strictement positive : chaque coefficient est une somme de produits strictement positifs. En diagonalisant $A$, on voit que $\rho(A^2)=r^2$. Par Q29 appliquée à $A^2$, son espace propre pour $r^2$ est de dimension un.
+
+Si $-r$ était valeur propre de $A$, un vecteur propre associé et un vecteur propre pour $r$ appartiendraient tous deux à cet espace. Ces vecteurs sont indépendants car leurs valeurs propres pour $A$ sont distinctes. C’est impossible. **Ainsi $-r$ n’est pas valeur propre et $r$ est l’unique valeur propre de module $r$.**
 
 ### Q31
 #### Solution
 
 La matrice symétrique positive
 $$A=\begin{pmatrix}0&1\\1&0\end{pmatrix}$$
-a pour valeurs propres $1$ et $-1$, associées respectivement à $(1,1)^\top$ et $(1,-1)^\top$. Son rayon spectral vaut $1$. **L’unicité de la valeur propre de module maximal est donc fausse sous la seule hypothèse de positivité.**
+fixe $(1,1)^\top$ et envoie $(1,-1)^\top$ sur son opposé. Ses valeurs propres sont donc $1$ et $-1$, et son rayon spectral vaut $1$. **L’unicité de la valeur propre de module maximal est donc fausse sous la seule hypothèse de positivité.**
 
 ### IV.C
 
@@ -302,7 +312,7 @@ Si $AX=rX$, alors $CX=r^pX$. Ainsi $\ker(A-rI_n)$ est contenu dans cette droite 
 
 Les valeurs propres de $A$ sont réelles ; il suffit d’exclure $-r$.
 
-- Si $p$ est impair, un vecteur propre pour $-r$ donnerait un vecteur propre de $C$ pour $-r^p$, valeur exclue par Q30 appliquée à $C$.
+- Si $p$ est impair, supposons que $-r$ soit valeur propre de $A$. Un vecteur propre associé serait alors propre pour $C$ en la valeur $-r^p$, exclue par Q30.
 - Si $p$ est pair, ce vecteur appartiendrait à $\ker(C-r^pI_n)$, qui est $\ker(A-rI_n)$ d’après Q32. Or les espaces propres de $A$ associés à $r$ et $-r$ ont une intersection nulle.
 
 **Dans les deux cas, $r$ est l’unique valeur propre de $A$ de module $r$.**
@@ -330,9 +340,3 @@ $$\begin{aligned}
 L’inclusion de Q34 appliquée à $C$ donne
 $$\boxed{\operatorname{sp}(A)\subset
 \bigcup_{i=1}^n\left\{z\in\mathbb C:\ |z-A_{ii}|\le\rho(B)-B_{ii}\right\}.}$$
-
-## Bilan
-
-Pour une matrice complexe, le rayon spectral est la borne inférieure des valeurs $N(A)$ lorsque $N$ parcourt les normes sous-multiplicatives. Il est strictement inférieur à un exactement lorsque les puissances tendent vers zéro.
-
-Pour $A$ symétrique positive non nulle, le rayon spectral est la plus grande valeur propre. Si $A$ est strictement positive, ou admet une puissance strictement positive, cette valeur propre est simple, seule de son module, et admet un vecteur propre strictement positif. Dans l’application de Ky Fan, un tel vecteur fournit les poids du changement de base qui contrôle les rayons des disques spectraux.
