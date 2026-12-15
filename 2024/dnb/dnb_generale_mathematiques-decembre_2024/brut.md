@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — sujet de décembre 2024 (code 24GENMATAS1, durée 2 h 00, 100 points, 6 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; l'utilisation du dictionnaire est interdite. Le sujet est constitué de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre qui lui convient :
@@ -14,19 +16,17 @@
 - **Exercice 4 — Terrain en pente (20 points)** : théorème de Pythagore, trigonométrie dans le triangle rectangle, comparaison d'un angle à un seuil, volume d'un prisme droit ;
 - **Exercice 5 — Blocs de programmation (14 points)** : paramétrage d'un bloc « Losange », exécution d'un bloc « Motif A », écriture du script d'un bloc « Motif B ».
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (le solide et les vues de la question 2 du QCM, la carte de la question 4 de l'exercice 3, les cotes du prisme de l'exercice 4, les blocs et figures de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
-
 ## Exercice 1 — QCM (20 points)
 
 Pour chacune des cinq questions, trois réponses sont proposées et une seule convient.
 
 ### Q1
 #### Solution
-L'urne contient 3 jetons verts et 2 jetons blancs, soit 5 jetons au total. Les jetons sont indiscernables au toucher : chaque jeton a la même probabilité d'être tiré.
+L'urne contient 3 jetons verts et 2 jetons blancs, soit 5 jetons au total. Le tirage se fait au hasard, donc chaque jeton a la même probabilité d'être tiré.
 
-$$P(\text{« obtenir un jeton blanc »}) = \frac{\text{nombre de jetons blancs}}{\text{nombre total de jetons}}$$
+$$P(\text{obtenir un jeton blanc}) = \frac{\text{nombre de jetons blancs}}{\text{nombre total de jetons}}$$
 
-$$P(\text{« obtenir un jeton blanc »}) = \frac{2}{5}$$
+$$P(\text{obtenir un jeton blanc}) = \frac{2}{5}$$
 
 $$\boxed{\frac{2}{5}}$$
 
@@ -34,7 +34,9 @@ $$\boxed{\frac{2}{5}}$$
 
 ### Q2
 #### Solution
-**Limite de la source** : le solide et les trois vues proposées (A, B, C) sont des images non lisibles dans l'extraction textuelle. **Méthode** : la vue de droite d'un solide est sa projection orthogonale sur un plan vertical situé à droite du solide ; on y reconnaît les faces visibles lorsqu'on regarde le solide depuis la droite (on lit la hauteur et la profondeur du solide, ainsi que les arêtes apparentes). La bonne réponse est la vue A, B ou C qui correspond à cette projection ; elle se lit sur la figure du sujet original et n'est pas déductible du texte seul : aucune lettre n'est inventée ici (limite signalée dans la revue).
+Dans le sens de la flèche, les cubes alignés dans la direction du regard se superposent sur la vue. On obtient trois carrés à gauche et deux à droite. Le carré inférieur de droite descend d'un niveau sous la colonne de gauche.
+
+**Réponse B.**
 
 ### Q3
 #### Solution
@@ -124,37 +126,29 @@ La cellule B2 contient l'image par $f$ de la valeur $x$ située dans la cellule 
 
 ### Q1e
 #### Solution
-On cherche un nombre $x$ qui a la même image par $f$ et par $g$, c'est-à-dire tel que $f(x) = g(x)$ :
+On cherche un nombre $x$ tel que $f(x) = g(x)$. Dans la colonne C du tableau, on lit $f(-3) = g(-3) = 6$.
 
-$$x^2 - x - 6 = -2x$$
-
-$$x^2 + x - 6 = 0$$
-
-$$(x + 3)(x - 2) = 0$$
-
-Un produit de facteurs est nul si et seulement si l'un des facteurs est nul :
-
-$$\boxed{S = \{-3\,;\,2\}}$$
-
-**Oui**, les nombres $-3$ et $2$ ont la même image par $f$ et par $g$. Vérification avec le tableau : $f(-3) = 6 = g(-3)$ et $f(2) = -4 = g(2)$.
+**Oui**, le nombre $-3$ convient. La colonne H fournit un autre exemple, car $f(2) = g(2) = -4$.
 
 ### Q2a
 #### Solution
 Développons le produit (double distributivité) :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 (x+2)(x-3) &= x^2 - 3x + 2x - 6 \\
 &= x^2 - x - 6 \\
 &= f(x)
-\end{aligned}$$
+\end{aligned}
+$$
 
 Pour tout nombre $x$, $f(x) = (x+2)(x-3)$.
 
 ### Q2b
 #### Solution
-Résoudre $f(x) = 0$, d'après la question 2a :
+D'après la question 2a, résoudre $f(x) = 0$ revient à résoudre $(x+2)(x-3) = 0$.
 
-$$f(x) = 0 \iff (x+2)(x-3) = 0$$
+Un produit est nul si et seulement si au moins un de ses facteurs est nul. On a donc $x+2 = 0$ ou $x-3 = 0$.
 
 $$\boxed{S = \{-2\,;\,3\}}$$
 
@@ -197,17 +191,22 @@ Au centième de seconde près, le guépard parcourt 100 m en environ **3,13 s**.
 #### Solution
 Le nombre de guépards est passé de 1 200 en 1999 à 170 en 2016. Le taux d'évolution de ce nombre est :
 
-$$\frac{170 - 1200}{1200} \times 100 = \frac{-1030}{1200} \times 100$$
+$$
+\begin{aligned}
+\frac{170 - 1200}{1200} &= \frac{-1030}{1200} \\
+&\approx -0{,}8583
+\end{aligned}
+$$
 
-$$\approx -85{,}83\ \%$$
-
-La baisse vaut environ 85,83 %, qui arrondie à l'entier le plus proche vaut 86 % :
+Cela correspond à une baisse d'environ 85,83 %, soit 86 % en arrondissant à l'unité.
 
 $$\boxed{\text{Oui, le nombre de guépards a baissé d'environ } 86\ \% \text{ entre 1999 et 2016}}$$
 
 ### Q4
 #### Solution
-**Limite de la source** : la carte est une image non lisible dans l'extraction textuelle. **Méthode** : on repère le symbole « Parc national d'Etosha » sur la carte de Namibie et on lit sa position par rapport au quadrillage (graticule) gradué en degrés : la Namibie se trouve dans l'hémisphère Sud, donc la latitude est **sud**, et à l'est du méridien de Greenwich, donc la longitude est **est**. **Réponse déductible** : le parc national d'Etosha se situe approximativement à **19° de latitude sud et 16° de longitude est** (lecture à la précision de la carte près, sur le sujet original ; limite signalée dans la revue).
+La croix du parc se trouve juste au nord du parallèle 20° S. Entre les méridiens 0° et 30° E, il y a deux intervalles de 15°. La croix est légèrement à l'est du méridien 15° E.
+
+On lit donc environ **19° de latitude sud et 16° de longitude est**.
 
 ## Exercice 4 — Terrain en pente (20 points)
 
@@ -235,11 +234,11 @@ Dans le triangle ABC rectangle en C, par rapport à l'angle $\widehat{ABC}$, le 
 
 $$\sin\left(\widehat{ABC}\right) = \frac{AC}{AB} = \frac{2{,}6}{17} \approx 0{,}1529$$
 
-$$\widehat{ABC} = \arcsin\left(\frac{2{,}6}{17}\right) \approx 8{,}8°$$
+$$\widehat{ABC} = \arcsin\left(\frac{2{,}6}{17}\right) \approx 8{,}8^\circ$$
 
-Or $8{,}8° > 8{,}5°$ :
+Or $8{,}8^\circ > 8{,}5^\circ$ :
 
-$$\boxed{\widehat{ABC} \approx 8{,}8° > 8{,}5° \text{ : oui, cela entraînera un surcoût}}$$
+$$\boxed{\widehat{ABC} \approx 8{,}8^\circ > 8{,}5^\circ \text{ : oui, cela entraînera un surcoût}}$$
 
 ### Q3
 #### Solution
@@ -251,15 +250,16 @@ $$A = \frac{AC \times CB}{2} = \frac{2{,}6 \times 16{,}8}{2}$$
 
 $$A = 21{,}84\ \text{m}^2$$
 
-Volume de terre à enlever :
+On lit $AD = 30\ \text{m}$ sur la figure. Comme $CF = AD$, le prisme a pour hauteur $30\ \text{m}$.
 
-$$V = A \times CF = 21{,}84 \times CF$$
+$$
+\begin{aligned}
+V &= A \times CF \\
+  &= 21{,}84 \times 30
+\end{aligned}
+$$
 
-**Limite de la source** : la longueur CF (égale à AD d'après l'énoncé) est indiquée sur la figure, image non lisible dans l'extraction textuelle. **Méthode** : lire CF = AD sur la figure du sujet original, puis conclure en remplaçant dans le calcul :
-
-$$V = 21{,}84 \times AD\ \text{m}^3$$
-
-Aucune valeur numérique de AD n'étant dans le texte, aucune valeur de volume n'est inventée ici (limite signalée dans la revue).
+$$\boxed{V = 655{,}2\ \text{m}^3}$$
 
 ## Exercice 5 — Blocs de programmation (14 points)
 
@@ -267,20 +267,36 @@ Dans cet exercice, aucune justification n'est attendue pour les réponses aux qu
 
 ### Q1
 #### Solution
-**Limite de la source** : le bloc « Losange » et le losange obtenu sont des images non lisibles dans l'extraction textuelle. **Méthode** : dans le bloc « Losange », a et b sont les deux paramètres des instructions de tracé (longueurs de déplacement et/ou mesures d'angles) ; pour obtenir le losange représenté, il faut remplacer a et b par les grandeurs correspondantes lues sur ce losange (en les reportant dans l'ordre des instructions du bloc). Les valeurs exactes se lisent sur la figure du sujet original ; elles ne sont pas déductibles du texte seul et ne sont pas inventées ici (limite signalée dans la revue).
+Les quatre côtés du losange ont la même longueur. Le premier mesure 20 pas, donc **$a = 20$**.
+
+Pour tracer le troisième côté, le lutin doit avoir fait un demi-tour depuis le départ. Il a déjà tourné de $60^\circ$ vers la droite. Il lui reste à tourner de $180^\circ - 60^\circ = 120^\circ$ dans le même sens, donc **$b = 120$**.
 
 ### Q2
 #### Solution
-**Limite de la source** : le bloc « Motif A » et les figures 1, 2 et 3 sont des images non lisibles dans l'extraction textuelle. **Méthode** : exécuter le bloc « Motif A » pas à pas — partir du point et de l'orientation de départ, appliquer chaque instruction dans l'ordre, y compris à l'intérieur des boucles « répéter … fois » —, tracer la figure obtenue, puis la comparer aux figures 1, 2 et 3. La réponse est la figure identique à celle qui est tracée ; elle se lit sur le sujet original et n'est pas déductible du texte seul (limite signalée dans la revue).
+À la fin de chaque appel de « Losange », le lutin retrouve la position et la direction qu'il avait au début de cet appel. Le bloc « Motif A » le fait alors tourner de $60^\circ$ vers la droite. Les trois losanges ont donc un sommet commun et occupent trois secteurs voisins de $60^\circ$, sous la ligne horizontale.
+
+On obtient la **figure 3**.
 
 ### Q3
 #### Solution
-**Limite de la source** : la figure obtenue en exécutant le bloc « Motif B » est une image non lisible dans l'extraction textuelle. **Méthode** : écrire le script du bloc « Motif B » en décrivant, étape par étape, la construction de la figure obtenue — séquence d'instructions du type « avancer de … », « tourner à droite/gauche de …° », éventuellement regroupées dans une boucle « répéter … fois » — de façon que l'exécution du script reproduise exactement cette figure. Le script exact dépend de la figure du sujet original ; il n'est pas inventé ici (limite signalée dans la revue).
+Un script possible est le suivant.
+
+```text
+définir Motif B
+s'orienter à 90 degrés
+répéter 2 fois
+    Losange
+    avancer de 40 pas
+fin de la boucle
+Losange
+```
+
+Le lutin part vers la droite. Chaque appel de « Losange » le ramène à son point de départ avec la même orientation et le stylo relevé. Sur le dessin, deux sommets de départ consécutifs sont espacés de deux longueurs de côté, soit $2 \times 20 = 40$ pas. Les deux déplacements séparent donc les trois losanges sans tracer de trait entre eux.
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : probabilité = effectif favorable / effectif total (Q1 : 2/5) ; théorème de Thalès dans la configuration de deux sécantes issues de B avec (DH) // (AC) (Q3 : DH = 3,2 cm) ; dans un engrenage, dents × tours est conservé (Q4 : 3 tours) ; une homothétie de centre A envoie chaque sommet sur le sommet correspondant (Q5 : triangle BDC). La Q2 dépend d'une figure (image non lisible) : méthode donnée, aucune lettre inventée.
-- **Exercice 2** : l'image de x est f(x) ; l'antécédent de y se cherche en résolvant f(x) = y (Q1b : −2) ; lecture de tableur avec références relatives (Q1d : `=B1^2-B1-6`) ; l'égalité f(x) = g(x) se ramène à une équation produit nul (Q1e : −3 et 2) ; factorisation $x^2 - x - 6 = (x+2)(x-3)$, racines −2 et 3 (Q2b).
-- **Exercice 3** : comparer des probabilités en les ramenant à la même écriture (Q1 : 6/10 = 0,6 est la plus grande) ; convertir km/h en m/s (diviser par 3,6) puis durée = distance / vitesse (Q2 : 3,13 s) ; taux d'évolution = (arrivée − départ) / départ (Q3 : −85,83 % ≈ −86 %, donc oui) ; coordonnées géographiques lues sur le graticule : latitude sud, longitude est (Q4 : environ 19° S et 16° E, carte en image).
-- **Exercice 4** : Pythagore dans le triangle rectangle (Q1 : CB = √(17² − 2,6²) = 16,8 m) ; sinus = côté opposé / hypoténuse (Q2 : sin(ABC) = 2,6/17, angle ≈ 8,8° > 8,5° → surcoût) ; volume d'un prisme droit = aire de la base × hauteur (Q3 : aire = 21,84 m², V = 21,84 × CF, CF lu sur la figure).
-- **Exercice 5** : exécution pas à pas d'un bloc de programmation, paramétrage d'un bloc par les grandeurs de la figure visée, écriture d'un script comme séquence d'instructions reproduisant la figure. Blocs et figures en images non lisibles : méthodes données, aucune valeur inventée.
+- **Exercice 1 (QCM)** : probabilité = effectif favorable / effectif total (Q1 : 2/5) ; vue de droite (Q2, réponse B) ; théorème de Thalès dans la configuration de deux sécantes issues de B avec (DH) // (AC) (Q3 : DH = 3,2 cm) ; dans un engrenage, dents × tours est conservé (Q4 : 3 tours) ; une homothétie de centre A envoie chaque sommet sur le sommet correspondant (Q5 : triangle BDC).
+- **Exercice 2** : l'image de x est f(x) ; l'antécédent de y se cherche en résolvant f(x) = y (Q1b : −2) ; lecture de tableur avec références relatives (Q1d : `=B1^2-B1-6`) ; on lit f(x) = g(x) dans les colonnes C et H (Q1e, −3 et 2) ; factorisation $x^2 - x - 6 = (x+2)(x-3)$, racines −2 et 3 (Q2b).
+- **Exercice 3** : comparer des probabilités en les ramenant à la même écriture (Q1 : 6/10 = 0,6 est la plus grande) ; convertir km/h en m/s (diviser par 3,6) puis durée = distance / vitesse (Q2 : 3,13 s) ; taux d'évolution = (arrivée − départ) / départ (Q3 : −85,83 % ≈ −86 %, donc oui) ; coordonnées géographiques lues sur le graticule : latitude sud, longitude est (Q4 : environ 19° S et 16° E).
+- **Exercice 4** : Pythagore dans le triangle rectangle (Q1 : CB = √(17² − 2,6²) = 16,8 m) ; sinus = côté opposé / hypoténuse (Q2 : sin(ABC) = 2,6/17, angle ≈ 8,8° > 8,5° → surcoût) ; volume d'un prisme droit = aire de la base × hauteur (Q3 : aire = 21,84 m², CF = AD = 30 m, V = 655,2 m³).
+- **Exercice 5** : exécution pas à pas d'un bloc de programmation, paramétrage d'un bloc par les grandeurs de la figure visée, écriture d'un script comme séquence d'instructions reproduisant la figure.

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — sujet de décembre 2024 (code 24GENMATAS1, durée 2 h 00, 100 points, 6 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; l'utilisation du dictionnaire est interdite. Le sujet est constitué de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre qui lui convient :
@@ -14,11 +16,9 @@
 - **Exercice 4 — Terrain en pente (20 points)** : théorème de Pythagore, sinus dans le triangle rectangle, comparaison d'un angle à un seuil de surcoût, volume d'un prisme droit ;
 - **Exercice 5 — Blocs de programmation (14 points)** : paramétrage d'un bloc « Losange », exécution d'un bloc « Motif A », écriture du script d'un bloc « Motif B » (aucune justification demandée en Q1 et Q2).
 
-**Notions du programme mobilisées** : probabilités (équiprobabilité, probabilité d'un événement) ; géométrie plane (théorème de Thalès, homothétie, vues de solides) ; engrenages (conservation du produit dents × tours) ; fonctions (image, antécédent, lecture de tableur et références relatives) ; calcul littéral (factorisation, équation produit nul) ; vitesse (conversions km/h, m/s) ; pourcentage et taux d'évolution ; coordonnées géographiques (latitude, longitude, hémisphères) ; théorème de Pythagore ; trigonométrie dans le triangle rectangle (sinus) ; volume d'un prisme droit ; exécution pas à pas de scripts par blocs.
+**Notions du programme mobilisées** : probabilités (équiprobabilité, probabilité d'un événement) ; géométrie plane (théorème de Thalès, homothétie) et géométrie dans l'espace (vues de solides) ; engrenages (conservation du produit dents × tours) ; fonctions (image, antécédent, lecture de tableur et références relatives) ; calcul littéral (factorisation, équation produit nul) ; vitesse (conversions km/h, m/s) ; pourcentage et taux d'évolution ; coordonnées géographiques (latitude, longitude, hémisphères) ; théorème de Pythagore ; trigonométrie dans le triangle rectangle (sinus) ; volume d'un prisme droit ; exécution pas à pas de scripts par blocs.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points sur 5 exercices, soit environ 24 minutes par exercice en moyenne. L'exercice 1 (QCM) se traite sans rédaction : on enchaîne les cinq questions. L'exercice 2 est le plus long mais très balisé (calculs courts, tableur donné). L'exercice 3 enchaîne quatre questions indépendantes rapides. L'exercice 4 demande du soin en rédaction (Pythagore, puis sinus, puis volume). L'exercice 5 est rapide si l'on exécute les blocs méthodiquement. **Questions abordables à ne pas laisser passer** : tout le QCM (Q1, Q3, Q4, Q5 sans la moindre rédaction), les Q1a à Q1e et Q2a de l'exercice 2 (calculs directs), les quatre questions de l'exercice 3, les Q1 et Q2 de l'exercice 4.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (solide et vues de la Q2 du QCM, carte de la Q4 de l'exercice 3, cotes du prisme de l'exercice 4, blocs et figures de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points sur 5 exercices, soit environ 24 minutes par exercice en moyenne. L'exercice 1 (QCM) se traite sans rédaction : on enchaîne les cinq questions. L'exercice 2 est le plus long mais très balisé (calculs courts, tableur donné). L'exercice 3 enchaîne quatre questions indépendantes rapides. L'exercice 4 demande du soin en rédaction (Pythagore, puis sinus, puis volume). L'exercice 5 est rapide si l'on exécute les blocs méthodiquement. **Questions abordables à ne pas laisser passer** : tout le QCM (aucune justification demandée), les Q1a à Q1e et Q2a de l'exercice 2 (calculs directs), les quatre questions de l'exercice 3, les Q1 et Q2 de l'exercice 4.
 
 ## Exercice 1 — QCM (20 points)
 
@@ -32,11 +32,11 @@
 > Quelle formule donne la probabilité d'un événement lorsque toutes les issues sont équiprobables ?
 
 #### Solution
-L'urne contient 3 jetons verts et 2 jetons blancs, soit 5 jetons au total. Les jetons sont indiscernables au toucher : chaque jeton a la même probabilité d'être tiré.
+L'urne contient 3 jetons verts et 2 jetons blancs, soit 5 jetons au total. Le tirage se fait au hasard, donc chaque jeton a la même probabilité d'être tiré.
 
-$$P(\text{« obtenir un jeton blanc »}) = \frac{\text{nombre de jetons blancs}}{\text{nombre total de jetons}}$$
+$$P(\text{obtenir un jeton blanc}) = \frac{\text{nombre de jetons blancs}}{\text{nombre total de jetons}}$$
 
-$$P(\text{« obtenir un jeton blanc »}) = \frac{2}{5}$$
+$$P(\text{obtenir un jeton blanc}) = \frac{2}{5}$$
 
 $$\boxed{\frac{2}{5}}$$
 
@@ -50,7 +50,9 @@ $$\boxed{\frac{2}{5}}$$
 > Que représente la « vue de droite » d'un solide ? Depuis quel côté regarde-t-on, et quelles dimensions du solide y apparaissent ?
 
 #### Solution
-**Limite de la source** : le solide et les trois vues proposées (A, B, C) sont des images non lisibles dans l'extraction textuelle. **Méthode** : la vue de droite d'un solide est sa projection orthogonale sur un plan vertical situé à droite du solide ; on y reconnaît les faces visibles lorsqu'on regarde le solide depuis la droite (on lit la hauteur et la profondeur du solide, ainsi que les arêtes apparentes). La bonne réponse est la vue A, B ou C qui correspond à cette projection ; elle se lit sur la figure du sujet original et n'est pas déductible du texte seul : aucune lettre n'est inventée ici (limite signalée dans la revue).
+Dans le sens de la flèche, les cubes alignés dans la direction du regard se superposent sur la vue. On obtient trois carrés à gauche et deux à droite. Le carré inférieur de droite descend d'un niveau sous la colonne de gauche.
+
+**Réponse B.**
 
 > [!PIEGE]
 > Ne pas confondre vue de droite, vue de dessus et vue de face : chaque vue est une projection orthogonale sur un plan différent.
@@ -130,7 +132,9 @@ $$\boxed{\text{triangle } BDC}$$
 
 On considère deux fonctions $f$ et $g$ définies par $f(x) = x^2 - x - 6$ et $g(x) = -2x$.
 
-**Rappel de cours** : l'image de $x$ par $f$ s'obtient en remplaçant $x$ par ce nombre dans l'expression de $f(x)$ ; un antécédent de $y$ par $f$ est un nombre $x$ tel que $f(x) = y$. Dans un tableur, une référence relative (B1) s'adapte lorsqu'on étire la formule : elle avance d'une colonne quand on étire d'une colonne vers la droite. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.
+**Rappel de cours** : l'image de $x$ par $f$ s'obtient en remplaçant $x$ par ce nombre dans l'expression de $f(x)$.
+
+Un antécédent de $y$ par $f$ est un nombre $x$ tel que $f(x) = y$. Dans un tableur, une référence relative (B1) s'adapte lorsqu'on étire la formule : elle avance d'une colonne quand on étire d'une colonne vers la droite. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.
 
 ### Q1a
 > [!INDICATION]
@@ -175,7 +179,7 @@ D'après la ligne $f(x)$ du tableau, $f(-4) = 14$ ; d'après la question 1a, $f(
 $$\boxed{-4 \text{ et } 5 \text{ sont deux antécédents de } 14 \text{ par } f}$$
 
 > [!METHODE]
-> Lire un tableau de valeurs : la ligne du haut donne les x, la ligne du bas donne les f(x) correspondants. Ici, −4 et 5 ne figurent pas dans la même ligne, mais l'un est lu dans le tableau et l'autre calculé.
+> Pour lire un antécédent de 14 par $f$, repère 14 sur la ligne 2, puis lis la valeur de $x$ juste au-dessus, en B1. La ligne 3 donne les images par $g$. Le second antécédent, 5, vient du calcul de la question 1a.
 
 ### Q1d
 > [!INDICATION]
@@ -189,32 +193,22 @@ La cellule B2 contient l'image par $f$ de la valeur $x$ située dans la cellule 
 ```
 
 > [!PIEGE]
-> Avec des références absolues ($B$1), l'étirement recopierait toujours la même cellule : la formule resterait « figée » sur la valeur de la colonne B.
+> Avec des références absolues (`$B$1`), l'étirement recopierait toujours la même cellule : la formule resterait « figée » sur la valeur de la colonne B.
 
 ### Q1e
 > [!INDICATION]
-> « Même image par f et par g » se traduit par quelle équation ? Ramène tout dans un même membre.
+> Dans une même colonne du tableau, que représentent les valeurs des lignes 2 et 3 ?
 
 > [!INDICATION]
-> Factorise le trinôme obtenu (produit de deux facteurs du type (x + a)(x + b)) ou résous directement, puis vérifie dans le tableau.
+> Repère une colonne où ces deux valeurs sont égales, puis lis le nombre inscrit sur la ligne 1.
 
 #### Solution
-On cherche un nombre $x$ qui a la même image par $f$ et par $g$, c'est-à-dire tel que $f(x) = g(x)$ :
+On cherche un nombre $x$ tel que $f(x) = g(x)$. Dans la colonne C du tableau, on lit $f(-3) = g(-3) = 6$.
 
-$$x^2 - x - 6 = -2x$$
-
-$$x^2 + x - 6 = 0$$
-
-$$(x + 3)(x - 2) = 0$$
-
-Un produit de facteurs est nul si et seulement si l'un des facteurs est nul :
-
-$$\boxed{S = \{-3\,;\,2\}}$$
-
-**Oui**, les nombres $-3$ et $2$ ont la même image par $f$ et par $g$. Vérification avec le tableau : $f(-3) = 6 = g(-3)$ et $f(2) = -4 = g(2)$.
+**Oui**, le nombre $-3$ convient. La colonne H fournit un autre exemple, car $f(2) = g(2) = -4$.
 
 > [!METHODE]
-> « Même image par f et g » ⇔ résoudre f(x) = g(x) : on ramène tout à gauche pour obtenir un trinôme, puis on factorise (forme canonique ou discriminant) ou on reconnaît un produit nul.
+> Pour prouver qu'il existe un nombre ayant la même image par deux fonctions, un seul exemple suffit.
 
 ### Q2a
 > [!INDICATION]
@@ -223,11 +217,13 @@ $$\boxed{S = \{-3\,;\,2\}}$$
 #### Solution
 Développons le produit (double distributivité) :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 (x+2)(x-3) &= x^2 - 3x + 2x - 6 \\
 &= x^2 - x - 6 \\
 &= f(x)
-\end{aligned}$$
+\end{aligned}
+$$
 
 Pour tout nombre $x$, $f(x) = (x+2)(x-3)$.
 
@@ -236,20 +232,20 @@ Pour tout nombre $x$, $f(x) = (x+2)(x-3)$.
 > Utilise la forme factorisée de f(x) de la question 2a : quand un produit de facteurs est-il nul ?
 
 #### Solution
-Résoudre $f(x) = 0$, d'après la question 2a :
+D'après la question 2a, résoudre $f(x) = 0$ revient à résoudre $(x+2)(x-3) = 0$.
 
-$$f(x) = 0 \iff (x+2)(x-3) = 0$$
+Un produit est nul si et seulement si au moins un de ses facteurs est nul. On a donc $x+2 = 0$ ou $x-3 = 0$.
 
 $$\boxed{S = \{-2\,;\,3\}}$$
 
 Vérification : $f(-2) = 4 + 2 - 6 = 0$ (visible dans le tableau) et $f(3) = 9 - 3 - 6 = 0$.
 
 > [!METHODE]
-> Pour résoudre f(x) = 0 quand f est factorisée : produit nul ⇔ un facteur nul. C'est la méthode la plus rapide (plus rapide que le discriminant).
+> Pour résoudre f(x) = 0 quand f est factorisée : produit nul ⇔ un facteur nul.
 
 ## Exercice 3 — Les félins (22 points)
 
-**Rappel de cours** : comparer des fractions ou des pourcentages en les ramenant à une même écriture (décimale ou sur 100). Conversions : 1 km/h = $\frac{1}{3{,}6}$ m/s (car 1 km = 1 000 m et 1 h = 3 600 s) ; durée = distance / vitesse. Taux d'évolution d'une grandeur entre une valeur de départ $V_D$ et une valeur d'arrivée $V_A$ : $\frac{V_A - V_D}{V_D} \times 100$ (en %). Coordonnées géographiques : la latitude se lit nord/sud de l'équateur, la longitude est/ouest du méridien de Greenwich.
+**Rappel de cours** : comparer des fractions ou des pourcentages en les ramenant à une même écriture (décimale ou sur 100). Conversions : 1 km/h = $\frac{1}{3{,}6}$ m/s (car 1 km = 1 000 m et 1 h = 3 600 s) ; durée = distance / vitesse. Pour une valeur de départ $V_D$ non nulle et une valeur d'arrivée $V_A$, le taux d'évolution est $\frac{V_A - V_D}{V_D}$. Coordonnées géographiques : la latitude se lit nord/sud de l'équateur, la longitude est/ouest du méridien de Greenwich.
 
 ### Q1
 > [!INDICATION]
@@ -310,26 +306,31 @@ Au centième de seconde près, le guépard parcourt 100 m en environ **3,13 s**.
 #### Solution
 Le nombre de guépards est passé de 1 200 en 1999 à 170 en 2016. Le taux d'évolution de ce nombre est :
 
-$$\frac{170 - 1200}{1200} \times 100 = \frac{-1030}{1200} \times 100$$
+$$
+\begin{aligned}
+\frac{170 - 1200}{1200} &= \frac{-1030}{1200} \\
+&\approx -0{,}8583
+\end{aligned}
+$$
 
-$$\approx -85{,}83\ \%$$
-
-La baisse vaut environ 85,83 %, qui arrondie à l'entier le plus proche vaut 86 % :
+Cela correspond à une baisse d'environ 85,83 %, soit 86 % en arrondissant à l'unité.
 
 $$\boxed{\text{Oui, le nombre de guépards a baissé d'environ } 86\ \% \text{ entre 1999 et 2016}}$$
 
 > [!METHODE]
-> Taux d'évolution = $\frac{\text{valeur d'arrivée} - \text{valeur de départ}}{\text{valeur de départ}} \times 100$ : on divise toujours par la valeur de départ. Un taux négatif signifie une baisse.
+> On divise la variation de l'effectif par l'effectif de départ. Pour exprimer le taux en pourcentage, on multiplie son écriture décimale par 100 et on ajoute le symbole %.
 
 ### Q4
 > [!INDICATION]
 > Sur la carte, repère le symbole du parc par rapport au quadrillage gradué en degrés. La Namibie est-elle au nord ou au sud de l'équateur ? À l'est ou à l'ouest de Greenwich ?
 
 #### Solution
-**Limite de la source** : la carte est une image non lisible dans l'extraction textuelle. **Méthode** : on repère le symbole « Parc national d'Etosha » sur la carte de Namibie et on lit sa position par rapport au quadrillage (graticule) gradué en degrés : la Namibie se trouve dans l'hémisphère Sud, donc la latitude est **sud**, et à l'est du méridien de Greenwich, donc la longitude est **est**. **Réponse déductible** : le parc national d'Etosha se situe approximativement à **19° de latitude sud et 16° de longitude est** (lecture à la précision de la carte près, sur le sujet original ; limite signalée dans la revue).
+La croix du parc se trouve juste au nord du parallèle 20° S. Entre les méridiens 0° et 30° E, il y a deux intervalles de 15°. La croix est légèrement à l'est du méridien 15° E.
+
+On lit donc environ **19° de latitude sud et 16° de longitude est**.
 
 > [!METHODE]
-> Coordonnées d'un lieu sur une carte graduée : latitude = parallèle de l'équateur (nord ou sud), lu sur l'axe vertical ; longitude = méridien de Greenwich (est ou ouest), lu sur l'axe horizontal.
+> Pour lire la latitude, suis le parallèle du lieu jusqu'à la graduation et précise s'il est au nord ou au sud de l'équateur. Pour la longitude, suis le méridien du lieu et précise s'il est à l'est ou à l'ouest de celui de Greenwich.
 
 ## Exercice 4 — Terrain en pente (20 points)
 
@@ -374,11 +375,11 @@ Dans le triangle ABC rectangle en C, par rapport à l'angle $\widehat{ABC}$, le 
 
 $$\sin\left(\widehat{ABC}\right) = \frac{AC}{AB} = \frac{2{,}6}{17} \approx 0{,}1529$$
 
-$$\widehat{ABC} = \arcsin\left(\frac{2{,}6}{17}\right) \approx 8{,}8°$$
+$$\widehat{ABC} = \arcsin\left(\frac{2{,}6}{17}\right) \approx 8{,}8^\circ$$
 
-Or $8{,}8° > 8{,}5°$ :
+Or $8{,}8^\circ > 8{,}5^\circ$ :
 
-$$\boxed{\widehat{ABC} \approx 8{,}8° > 8{,}5° \text{ : oui, cela entraînera un surcoût}}$$
+$$\boxed{\widehat{ABC} \approx 8{,}8^\circ > 8{,}5^\circ \text{ : oui, cela entraînera un surcoût}}$$
 
 > [!PIEGE]
 > Le sinus, c'est opposé sur hypoténuse — pas adjacent sur hypoténuse (ce serait le cosinus) ni opposé sur adjacent (ce serait la tangente).
@@ -399,15 +400,16 @@ $$A = \frac{AC \times CB}{2} = \frac{2{,}6 \times 16{,}8}{2}$$
 
 $$A = 21{,}84\ \text{m}^2$$
 
-Volume de terre à enlever :
+On lit $AD = 30\ \text{m}$ sur la figure. Comme $CF = AD$, le prisme a pour hauteur $30\ \text{m}$.
 
-$$V = A \times CF = 21{,}84 \times CF$$
+$$
+\begin{aligned}
+V &= A \times CF \\
+  &= 21{,}84 \times 30
+\end{aligned}
+$$
 
-**Limite de la source** : la longueur CF (égale à AD d'après l'énoncé) est indiquée sur la figure, image non lisible dans l'extraction textuelle. **Méthode** : lire CF = AD sur la figure du sujet original, puis conclure en remplaçant dans le calcul :
-
-$$V = 21{,}84 \times AD\ \text{m}^3$$
-
-Aucune valeur numérique de AD n'étant dans le texte, aucune valeur de volume n'est inventée ici (limite signalée dans la revue).
+$$\boxed{V = 655{,}2\ \text{m}^3}$$
 
 > [!METHODE]
 > Volume d'un prisme droit = aire de la base × hauteur : d'abord calculer l'aire de la base (ici un triangle rectangle), puis multiplier par la longueur de l'arête latérale (ici CF).
@@ -416,20 +418,22 @@ Aucune valeur numérique de AD n'étant dans le texte, aucune valeur de volume n
 
 Dans cet exercice, aucune justification n'est attendue pour les réponses aux questions 1 et 2.
 
-**Rappel de cours** : un bloc de programmation est une suite d'instructions (avancer, tourner, répéter…) que l'on exécute pas à pas à partir d'un point et d'une orientation de départ. Les paramètres d'un bloc (ici a et b) sont remplacés par des valeurs numériques au moment de l'appel du bloc. Pour exécuter un script, on déroule les instructions dans l'ordre, y compris à l'intérieur des boucles « répéter n fois », et l'on trace au fur et à mesure.
+**Rappel de cours** : un bloc de programmation est une suite d'instructions (avancer, tourner, répéter…) que l'on exécute pas à pas à partir d'un point et d'une orientation de départ. Ici, $a$ et $b$ sont deux valeurs à compléter dans la définition du bloc « Losange ». Pour exécuter un script, on déroule les instructions dans l'ordre, y compris à l'intérieur des boucles « répéter n fois », et l'on trace au fur et à mesure.
 
 ### Q1
 > [!INDICATION]
 > Dans le bloc « Losange », quelles instructions dépendent de a et de b ? Quelles grandeurs du losange à construire ces paramètres représentent-ils (côté, angle) ?
 
 > [!INDICATION]
-> Quelles valeurs lisibles sur le losange obtenu faut-il reporter à la place de a et de b, et dans quel ordre (celui des instructions du bloc) ?
+> Compare les longueurs des côtés d'un losange. Après les deux premiers côtés, dans quel sens le lutin doit-il avancer pour tracer le troisième ?
 
 #### Solution
-**Limite de la source** : le bloc « Losange » et le losange obtenu sont des images non lisibles dans l'extraction textuelle. **Méthode** : dans le bloc « Losange », a et b sont les deux paramètres des instructions de tracé (longueurs de déplacement et/ou mesures d'angles) ; pour obtenir le losange représenté, il faut remplacer a et b par les grandeurs correspondantes lues sur ce losange (en les reportant dans l'ordre des instructions du bloc). Les valeurs exactes se lisent sur la figure du sujet original ; elles ne sont pas déductibles du texte seul et ne sont pas inventées ici (limite signalée dans la revue).
+Les quatre côtés du losange ont la même longueur. Le premier mesure 20 pas, donc **$a = 20$**.
+
+Pour tracer le troisième côté, le lutin doit avoir fait un demi-tour depuis le départ. Il a déjà tourné de $60^\circ$ vers la droite. Il lui reste à tourner de $180^\circ - 60^\circ = 120^\circ$ dans le même sens, donc **$b = 120$**.
 
 > [!PIEGE]
-> Un losange a quatre côtés de même longueur : si le bloc fait intervenir deux longueurs a et b, vérifier sur la figure lequel des deux côtés (ou quelle autre grandeur, comme un angle) chaque paramètre représente, plutôt que d'échanger a et b.
+> La valeur de $b$ indique de combien le lutin tourne au sommet. Cet angle de rotation est le supplément de l'angle intérieur du losange.
 
 ### Q2
 > [!INDICATION]
@@ -439,7 +443,9 @@ Dans cet exercice, aucune justification n'est attendue pour les réponses aux qu
 > Compare la figure tracée aux figures 1, 2 et 3 : laquelle est identique ?
 
 #### Solution
-**Limite de la source** : le bloc « Motif A » et les figures 1, 2 et 3 sont des images non lisibles dans l'extraction textuelle. **Méthode** : exécuter le bloc « Motif A » pas à pas — partir du point et de l'orientation de départ, appliquer chaque instruction dans l'ordre, y compris à l'intérieur des boucles « répéter … fois » —, tracer la figure obtenue, puis la comparer aux figures 1, 2 et 3. La réponse est la figure identique à celle qui est tracée ; elle se lit sur le sujet original et n'est pas déductible du texte seul (limite signalée dans la revue).
+À la fin de chaque appel de « Losange », le lutin retrouve la position et la direction qu'il avait au début de cet appel. Le bloc « Motif A » le fait alors tourner de $60^\circ$ vers la droite. Les trois losanges ont donc un sommet commun et occupent trois secteurs voisins de $60^\circ$, sous la ligne horizontale.
+
+On obtient la **figure 3**.
 
 > [!METHODE]
 > Pour exécuter un script par blocs, on « joue le rôle de la machine » : on note la position et l'orientation courante après chaque instruction, ce qui évite de se perdre dans les boucles.
@@ -449,26 +455,36 @@ Dans cet exercice, aucune justification n'est attendue pour les réponses aux qu
 > Décris la construction de la figure obtenue étape par étape : quels déplacements, quelles rotations, et combien de répétitions ?
 
 > [!INDICATION]
-> Écris le script du bloc « Motif B » comme une séquence d'instructions (avancer, tourner, répéter) qui reproduit exactement cette figure.
+> Compare la distance entre deux sommets de départ consécutifs à la longueur d'un côté. Dans quelle position se trouve le stylo à la fin du bloc « Losange » ?
 
 #### Solution
-**Limite de la source** : la figure obtenue en exécutant le bloc « Motif B » est une image non lisible dans l'extraction textuelle. **Méthode** : écrire le script du bloc « Motif B » en décrivant, étape par étape, la construction de la figure obtenue — séquence d'instructions du type « avancer de … », « tourner à droite/gauche de …° », éventuellement regroupées dans une boucle « répéter … fois » — de façon que l'exécution du script reproduise exactement cette figure. Le script exact dépend de la figure du sujet original ; il n'est pas inventé ici (limite signalée dans la revue).
+Un script possible est le suivant.
+
+```text
+définir Motif B
+s'orienter à 90 degrés
+répéter 2 fois
+    Losange
+    avancer de 40 pas
+fin de la boucle
+Losange
+```
+
+Le lutin part vers la droite. Chaque appel de « Losange » le ramène à son point de départ avec la même orientation et le stylo relevé. Sur le dessin, deux sommets de départ consécutifs sont espacés de deux longueurs de côté, soit $2 \times 20 = 40$ pas. Les deux déplacements séparent donc les trois losanges sans tracer de trait entre eux.
 
 > [!METHODE]
-> Pour écrire un script de construction, compter les côtés et les angles de la figure : un polygone régulier à n côtés se construit souvent avec une boucle « répéter n fois » contenant « avancer de … » et « tourner de 360/n degrés ».
+> Avant de répéter un bloc de dessin, vérifie où se trouve le lutin, dans quelle direction il regarde et si son stylo est relevé. Tu peux alors choisir le déplacement qui le mène au début du tracé suivant.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - **Probabilités** : probabilité = favorable / total en situation d'équiprobabilité (QCM Q1) ; pour comparer des probabilités, tout convertir dans la même écriture (exercice 3, Q1).
-- **Géométrie** : théorème de Thalès dès que deux droites parallèles coupent deux sécantes (QCM Q3) ; homothétie = correspondance sommet par sommet (QCM Q5) ; vue de droite = projection orthogonale depuis la droite (QCM Q2, figure en image) ; Pythagore pour une longueur dans un triangle rectangle (exercice 4, Q1) ; sinus = opposé / hypoténuse pour un angle (exercice 4, Q2) ; volume d'un prisme droit = aire de la base × hauteur (exercice 4, Q3).
-- **Fonctions et tableur** : image = f(x), antécédent = résoudre f(x) = y (Q1a, Q1b) ; références relatives pour étirer une formule (Q1d) ; f(x) = g(x) ramené à un produit nul (Q1e) ; factorisation de x² − x − 6 (Q2a) et équation f(x) = 0 (Q2b).
-- **Grandeurs et évolutions** : conversion km/h ↔ m/s (÷ 3,6 ou × 3,6), durée = distance / vitesse (exercice 3, Q2) ; taux d'évolution = (arrivée − départ) / départ × 100 (exercice 3, Q3) ; coordonnées géographiques lues sur un graticule (exercice 3, Q4).
+- **Géométrie** : théorème de Thalès dès que deux droites parallèles coupent deux sécantes (QCM Q3) ; homothétie = correspondance sommet par sommet (QCM Q5) ; vue de droite = projection orthogonale depuis la droite (QCM Q2) ; Pythagore pour une longueur dans un triangle rectangle (exercice 4, Q1) ; sinus = opposé / hypoténuse pour un angle (exercice 4, Q2) ; volume d'un prisme droit = aire de la base × hauteur (exercice 4, Q3).
+- **Fonctions et tableur** : image = f(x), antécédent = résoudre f(x) = y (Q1a, Q1b) ; références relatives pour étirer une formule (Q1d) ; recherche de valeurs égales dans une même colonne pour vérifier f(x) = g(x) (Q1e) ; factorisation de x² − x − 6 (Q2a) et équation f(x) = 0 (Q2b).
+- **Grandeurs et évolutions** : conversion km/h ↔ m/s (÷ 3,6 ou × 3,6), durée = distance / vitesse (exercice 3, Q2) ; taux d'évolution = (arrivée − départ) / départ (exercice 3, Q3) ; coordonnées géographiques lues sur un graticule (exercice 3, Q4).
 - **Programmation par blocs** : exécution pas à pas d'un script, rôle des paramètres d'un bloc, écriture d'un script comme séquence d'instructions reproduisant une figure (exercice 5).
 
 **Pré-requis à revoir** : théorème de Thalès et homothétie ; Pythagore et trigonométrie du triangle rectangle ; images/antécédents et équations produit nul ; pourcentages et taux d'évolution ; lecture de tableaux de valeurs et de tableur ; vocabulaire des coordonnées géographiques.
 
 **Questions classiques transposables à d'autres sujets** : QCM Q1 (urne à n jetons), QCM Q3 (Thalès avec (DH) // (AC)), QCM Q4 (engrenages ou poulies), QCM Q5 (homothétie et polygones), exercice 2 Q1e (intersection de deux courbes, f(x) = g(x)), exercice 2 Q2 (résolution d'équation produit nul), exercice 3 Q2 (conversion et durée), exercice 3 Q3 (taux d'évolution d'un effectif), exercice 4 Q1–Q2 (triangle rectangle, longueur puis angle), exercice 4 Q3 (volume de prisme droit).
-
-**Limites** : les questions appuyées sur des images non OCRisées (QCM Q2, exercice 3 Q4, exercice 4 Q3 pour la valeur de CF = AD, exercice 5 entier) ont été traitées par la méthode, avec la réponse déductible du texte ou la position usuelle (carte) indiquée ; aucune valeur lisible seulement sur une image n'a été inventée. La revue détaille ces limites.
