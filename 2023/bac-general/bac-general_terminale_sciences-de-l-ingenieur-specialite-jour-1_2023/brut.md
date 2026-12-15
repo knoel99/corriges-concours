@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 mars 2023 dure 4 heures. La partie sciences de l’ingénieur (3 heures indicatives) étudie la stabilité, l’élévation de la turbine et l’autonomie du robot anti-incendie TAF35. La partie sciences physiques (1 heure indicative) traite du mouvement d’un volant de badminton et de l’isolation thermique d’un méthanier. Les deux parties sont obligatoires et se composent sur des copies séparées, avec les documents réponses DR1 à DR3 pour la première et l’annexe de chronophotographie pour la seconde.
@@ -217,13 +219,13 @@ La course nécessaire, d’environ $480\ \mathrm{mm}$, est inférieure à la cou
 | Sortie des vérins d’élévation ou d’inclinaison | Force $F$ en N | Vitesse linéaire $v$ en $\mathrm{m\,s^{-1}}$ |
 | Moteur hydraulique vers la turbine | Couple $C$ en $\mathrm{N\,m}$ | Vitesse angulaire $\omega$ en $\mathrm{rad\,s^{-1}}$ |
 | Moteur hydraulique vers sa chenille | Couple $C$ en $\mathrm{N\,m}$ | Vitesse angulaire $\omega$ en $\mathrm{rad\,s^{-1}}$ |
-| Sortie de chacune des deux chenilles | Force tangentielle de propulsion $T$ en N | Vitesse d’avance $V$ en $\mathrm{m\,s^{-1}}$ |
+| Sortie de chacune des deux chenilles | Force tangentielle de propulsion $T_{\mathrm{g}}$ ou $T_{\mathrm{d}}$ en N | Vitesse d’avance $V$ en $\mathrm{m\,s^{-1}}$ |
 
 ### Q1.16
 
 #### Solution
 
-La vitesse est constante. En projetant le théorème de la résultante dynamique sur $\vec{x}_1$, orienté vers le haut de la pente, la réaction normale a une projection nulle. La réaction tangentielle équilibre la composante du poids dirigée vers l’aval.
+En montée rectiligne, la force de propulsion totale a pour norme $T=T_{\mathrm{g}}+T_{\mathrm{d}}$. La vitesse est constante. On projette le théorème de la résultante dynamique sur $\vec{x}_1$, orienté vers le haut de la pente. La réaction normale a une projection nulle. La réaction tangentielle équilibre la composante du poids dirigée vers l’aval.
 
 $$
 T=mg\sin\alpha
@@ -391,7 +393,7 @@ Cette valeur est plus du double des $18\ \mathrm{m\,s^{-1}}$ mesurés. **Le mod�
 
 #### Solution
 
-La force de traînée est opposée à la vitesse. **Depuis $G_1$, tracer une flèche parallèle à $(G_0G_2)$, orientée de $G_2$ vers $G_0$**, vers le bas et la gauche. Le segment $(G_0G_2)$ fournit la direction approchée de la tangente en $G_1$.
+La force de traînée est opposée à la vitesse. **Depuis $G_1$, tracer une flèche parallèle à $(G_0G_2)$, orientée de $G_2$ vers $G_0$**, vers le bas et la gauche. Le segment $[G_0G_2]$ fournit la direction approchée de la tangente en $G_1$.
 
 ### Q7
 
