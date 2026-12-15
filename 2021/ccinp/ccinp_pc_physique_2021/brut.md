@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique du concours CCINP, filière PC, session 2021 (épreuve PC2P, durée 4 h, calculatrices autorisées). Le sujet, intitulé « De la physique dans le vivant », est un problème constitué de **trois parties indépendantes**, réparties environ 30 % / 30 % / 40 %, comprenant **41 questions** :
@@ -11,8 +13,6 @@
 - **Partie I — Le gecko (Q1–Q9)** : interactions entre molécules polaires (dipôle rigide, potentiel et champ dipolaires, énergie d'interaction, force de Van der Waals moyenne de Keesom), puis force d'adhérence d'un gecko au plafond modélisée par la force de Van der Waals entre deux plans infinis (constante de Hamaker) et freinage sur une paroi verticale ;
 - **Partie II — Le manchot empereur (Q10–Q21)** : généralités sur la conduction thermique radiale dans un conducteur cylindrique (loi de Fourier, bilan sur une couronne, résistance thermique), puis bilan thermique complet d'un manchot modélisé par un cylindre multicouche (graisse, air, plumes) échangeant avec l'air par conducto-convection et rayonnement, et discussion des mesures de thermorégulation sociale ;
 - **Partie III — La feuille de lotus (Q22–Q41)** : mesure d'une tension superficielle par la surpression d'une bulle (loi de Laplace, manomètre à eau), mesure interférométrique d'un angle de contact (franges d'égale épaisseur), puis écoulement de Poiseuille plan avec glissement aux parois (conditions de Navier, longueur de glissement, débit, résistance hydraulique).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 9 sont des images sans texte. Toutes les données chiffrées nécessaires figurent dans le texte (notamment le tableau 2 des rayons d'anneaux) et les géométries utiles (dipôle, calotte sphérique, canal plan) sont décrites dans l'énoncé ou déductibles ; aucune valeur non déductible n'est inventée.
 
 ## Partie I — Le gecko
 
@@ -24,11 +24,22 @@ Dans la molécule HCl, la liaison H–Cl est covalente polarisée : le chlore, p
 
 Avec les charges +q en P et −q en N, distantes de a = PN :
 
-$$\boxed{\vec{p_1} = q\,\overrightarrow{NP} = qa\,\vec{u_z} \qquad (p_1 = qa)}$$
+$$\boxed{\vec{p_1} = q\,\overrightarrow{NP} = qa\,\vec{u_z}}$$
 
 ### Q2
 #### Solution
-Le potentiel créé en M par les deux charges ponctuelles est $V_1(M) = \frac{q}{4\pi\varepsilon_0}\left(\frac{1}{MP} - \frac{1}{MN}\right)$. Dans l'**approximation dipolaire** $r \gg a$ (distance grande devant la taille du dipôle), on développe au premier ordre en $a/r$ :
+Le potentiel créé en M par les deux charges ponctuelles est $V_1(M) = \frac{q}{4\pi\varepsilon_0}\left(\frac{1}{MP} - \frac{1}{MN}\right)$. Dans l'**approximation dipolaire** $r \gg a$ (distance grande devant la taille du dipôle), on développe au premier ordre en $a/r$.
+
+La géométrie de la figure 1 donne $MP^2=r^2-ar\cos\theta+a^2/4$ et $MN^2=r^2+ar\cos\theta+a^2/4$. Avec $(1+x)^{-1/2}\simeq 1-x/2$, on obtient
+
+$$
+\begin{aligned}
+\frac{1}{MP}&\simeq\frac{1}{r}\left(1+\frac{a\cos\theta}{2r}\right),\\
+\frac{1}{MN}&\simeq\frac{1}{r}\left(1-\frac{a\cos\theta}{2r}\right).
+\end{aligned}
+$$
+
+Les termes en $1/r$ se compensent. Avec $p_1=qa$, il vient
 
 $$V_1(M) = \frac{\vec{p_1}\cdot\vec{u_r}}{4\pi\varepsilon_0 r^2}$$
 
@@ -36,7 +47,7 @@ $$\boxed{V_1(M) = \frac{p_1\cos\theta}{4\pi\varepsilon_0 r^2}}$$
 
 ### Q3
 #### Solution
-$\vec{E_1} = -\overrightarrow{\mathrm{grad}}\,V_1$, avec en coordonnées sphériques $\overrightarrow{\mathrm{grad}}\,U = \frac{\partial U}{\partial r}\vec{u_r} + \frac{1}{r}\frac{\partial U}{\partial\theta}\vec{u_\theta}$ (formule du gradient donnée dans l'énoncé) :
+$\vec{E_1} = -\overrightarrow{\mathrm{grad}}\,V_1$, avec, pour un potentiel $U$ indépendant de l'azimut par symétrie de révolution, $\overrightarrow{\mathrm{grad}}\,U = \frac{\partial U}{\partial r}\vec{u_r} + \frac{1}{r}\frac{\partial U}{\partial\theta}\vec{u_\theta}$ (formule du gradient donnée dans l'énoncé) :
 
 $$E_{1r} = -\frac{\partial V_1}{\partial r} = \frac{2p_1\cos\theta}{4\pi\varepsilon_0 r^3}$$
 
@@ -46,7 +57,9 @@ $$\boxed{\vec{E_1}(M) = \frac{p_1}{4\pi\varepsilon_0 r^3}\left(2\cos\theta\,\vec
 
 ### Q4
 #### Solution
-En $\theta = 0$, le champ de Q3 est $\vec{E_1}(M) = \frac{2p_1}{4\pi\varepsilon_0 r^3}\vec{u_z}$ : il est porté par l'axe $(O,\vec{u_z})$. Le couple $\vec{\Gamma} = \vec{p_2}\wedge\vec{E_1}(M)$ tend à aligner $\vec{p_2}$ sur $\vec{E_1}$ (il ramène l'angle α vers 0). L'équilibre **stable** est le minimum de l'énergie d'interaction $\mathcal{E}_{12} = -\vec{p_2}\cdot\vec{E_1}$ :
+En $\theta = 0$, le champ de Q3 est $\vec{E_1}(M) = \frac{2p_1}{4\pi\varepsilon_0 r^3}\vec{u_z}$ : il est porté par l'axe $(O,\vec{u_z})$.
+
+Le couple $\vec{\Gamma} = \vec{p_2}\wedge\vec{E_1}(M)$ tend à aligner $\vec{p_2}$ sur $\vec{E_1}$ (il ramène l'angle α vers 0). L'équilibre **stable** est le minimum de l'énergie d'interaction $\mathcal{E}_{12} = -\vec{p_2}\cdot\vec{E_1}$ :
 
 $$\boxed{\text{À l'équilibre stable, } \vec{p_2} \text{ est aligné avec } \vec{E_1} \text{ (} \alpha = 0 \text{), même sens}}$$
 
@@ -72,9 +85,9 @@ $$C_K = \frac{1}{k_BT}\left(\frac{p^2}{2\pi\varepsilon_0}\right)^2 = \frac{1}{4{
 
 $$\boxed{C_K \sim 10^{-77}\ \text{J·m}^6}$$
 
-La force dérive de $\mathcal{E}_{12} = -C_K/r^6$, qui ne dépend que de r :
+La force dérive de $\langle\mathcal{E}_{12}\rangle = -C_K/r^6$, qui ne dépend que de r :
 
-$$\vec{F}_{1/2} = -\overrightarrow{\mathrm{grad}}\,\mathcal{E}_{12} = -\frac{d\mathcal{E}_{12}}{dr}\vec{u_r}$$
+$$\vec{F}_{1/2} = -\overrightarrow{\mathrm{grad}}\,\langle\mathcal{E}_{12}\rangle = -\frac{d\langle\mathcal{E}_{12}\rangle}{dr}\vec{u_r}$$
 
 $$\boxed{\vec{F}_{1/2} = -\frac{6C_K}{r^7}\vec{u_r}}$$
 
@@ -86,7 +99,13 @@ Comme $C_K > 0$, la force est dirigée selon $-\vec{u_r}$, c'est-à-dire vers l'
 #### Solution
 $f(D)$ est une force surfacique : $[f] = \mathrm{N\cdot m^{-2}}$. De $f(D) = \frac{A}{6\pi D^3}$ :
 
-$$[A] = [f]\,[D^3] = \mathrm{N\cdot m^{-2}\cdot m^3} = \mathrm{N\cdot m}$$
+$$
+\begin{aligned}
+[A] &= [f]\,[D]^3\\
+    &= \mathrm{N\cdot m^{-2}\cdot m^3}\\
+    &= \mathrm{N\cdot m}.
+\end{aligned}
+$$
 
 $$\boxed{A \text{ est homogène à une énergie (exprimée en joules)}}$$
 
@@ -108,23 +127,29 @@ $$N_{\text{nécessaires}} = \frac{mg}{f_{\text{sétule}}} \approx \frac{0{,}49}{
 
 $$\boxed{\frac{N_{\text{nécessaires}}}{N_{\text{total}}} = \frac{4{,}6\times10^{3}}{6\times10^{6}} \approx 7{,}7\times10^{-4} \approx 0{,}08\ \%}$$
 
-Ce pourcentage (ordre de grandeur $10^{-2}\ \%$) est du même ordre que les 0,04 % mesurés par l'équipe de Kellar Autumn : **oui, les facultés d'adhérence du gecko sont bien imputables aux interactions de Van der Waals**. Le gecko mobilise néanmoins beaucoup plus de sétules que le minimum statique, comme marge de sécurité face aux sollicitations dynamiques (déplacements à plusieurs m/s, accélérations, chocs), à la rugosité des surfaces réelles, et pour pouvoir se détacher puis se rattacher rapidement.
+L'estimation est environ deux fois supérieure aux 0,04 % mesurés par l'équipe de Kellar Autumn. Cet accord en ordre de grandeur **conforte l'explication de l'adhérence par les interactions de Van der Waals**. Le gecko mobilise néanmoins beaucoup plus de sétules que le minimum statique, comme marge de sécurité face aux sollicitations dynamiques (déplacements à plusieurs m/s, accélérations, chocs), à la rugosité des surfaces réelles, et pour pouvoir se détacher puis se rattacher rapidement.
 
 ### Q9
 #### Solution
-**Notations** : $m = 50$ g, $h = 10$ cm, force de cisaillement mobilisée $F = 50\ \% \times 10\ \text{N} = 5$ N.
+Le gecko de masse $m=50\ \mathrm{g}$ tombe sans vitesse initiale d'une hauteur $h=10\ \mathrm{cm}$. On l'assimile à un point matériel en translation verticale et on néglige la résistance de l'air.
 
-**Hypothèses** : chute libre verticale sans frottement de l'air ; au rattrapage, la patte exerce sur le mur une force de cisaillement constante $F$ opposée au glissement, le poids continuant de s'appliquer pendant le freinage.
+Pendant le freinage, le mur exerce sur la patte une force de cisaillement verticale vers le haut, de norme constante $F=0{,}50\times 10\ \mathrm{N}=5\ \mathrm{N}$. La réaction normale ne travaille pas.
 
-Vitesse à la prise de contact sur la paroi verticale :
-
-$$v = \sqrt{2gh} = \sqrt{2\times9{,}81\times0{,}10} \approx 1{,}4\ \text{m·s}^{-1}$$
+Le travail du poids pendant la chute donne $\tfrac12 mv^2=mgh$, où $v$ est la vitesse à la prise de contact sur la paroi verticale.
 
 Théorème de l'énergie cinétique pendant le freinage sur la distance $d$ (le poids travaille selon le déplacement, le cisaillement en sens inverse) :
 
 $$(mg - F)\,d = -\frac{1}{2}mv^2 = -mgh$$
 
-$$d = \frac{mgh}{F - mg} = \frac{0{,}050\times9{,}81\times0{,}10}{5 - 0{,}49} \approx 1{,}1\times10^{-2}\ \text{m}$$
+L'arrêt est possible si $F>mg$, et la distance parcourue vaut
+
+$$d=\frac{mgh}{F-mg}.$$
+
+Numériquement, cette condition est satisfaite puisque $mg\simeq 0{,}49\ \mathrm{N}$.
+
+$$v = \sqrt{2gh} = \sqrt{2\times9{,}81\times0{,}10} \approx 1{,}4\ \text{m·s}^{-1}$$
+
+$$d\simeq\frac{0{,}050\times9{,}81\times0{,}10}{5 - 0{,}49}\ \mathrm{m}\approx 1{,}1\times10^{-2}\ \mathrm{m}$$
 
 $$\boxed{d \approx 1\ \text{cm}}$$
 
@@ -136,7 +161,7 @@ $$\boxed{d \approx 1\ \text{cm}}$$
 
 ### Q10
 #### Solution
-$\vec{j}_{th}$ est le vecteur densité de courant thermique : sa norme représente la **puissance thermique qui traverse, par unité de temps, l'unité de surface perpendiculaire à la direction du flux** (densité surfacique de flux thermique).
+$\vec{j}_{th}$ est le vecteur densité de courant thermique : sa norme représente la **puissance thermique par unité de surface perpendiculaire à la direction du flux** (densité surfacique de flux thermique).
 
 $$\boxed{\lVert\vec{j}_{th}\rVert \text{ s'exprime en } \mathrm{W\cdot m^{-2}}}$$
 
@@ -150,7 +175,11 @@ Le signe moins traduit le sens spontané du transfert : la chaleur diffuse des z
 
 ### Q12
 #### Solution
-Bilan thermique entre $t$ et $t+dt$ pour la couronne cylindrique de rayons $\rho$ et $\rho+d\rho$, de longueur $\ell$ : en régime stationnaire et en l'absence de source, l'énergie interne est constante, donc le flux entrant égale le flux sortant ; le flux thermique $\Phi(\rho) = j_{th}(\rho)\,2\pi\rho\ell$ est **conservé** :
+Bilan thermique entre $t$ et $t+dt$ pour la couronne cylindrique de rayons $\rho$ et $\rho+d\rho$, de longueur $\ell$ : en régime stationnaire et en l'absence de source, l'énergie interne est constante.
+
+$$0=\bigl[\Phi(\rho)-\Phi(\rho+d\rho)\bigr]dt.$$
+
+Le flux thermique $\Phi(\rho) = j_{th}(\rho)\,2\pi\rho\ell$ est **conservé** :
 
 $$\Phi = -\lambda\frac{dT}{d\rho}\,2\pi\rho\ell = \text{constante}$$
 
@@ -170,6 +199,8 @@ Par analogie avec la loi d'Ohm électrique, on définit la résistance thermique
 
 $$\boxed{R_{th} = \frac{1}{2\pi\lambda\ell}\ln\frac{R_2}{R_1}}$$
 
+**II.2 — Détermination du métabolisme d'un manchot.**
+
 ### Q14
 #### Solution
 Manchot supposé constitué d'eau : $V = \frac{m}{\rho_e} = \frac{30}{1{,}00\times10^{3}} = 3{,}0\times10^{-2}$ m³. Pour un cylindre de rayon R et de longueur $\ell = 1{,}2$ m, $V = \pi R^2\ell$ :
@@ -177,8 +208,6 @@ Manchot supposé constitué d'eau : $V = \frac{m}{\rho_e} = \frac{30}{1{,}00\tim
 $$R = \sqrt{\frac{V}{\pi\ell}} = \sqrt{\frac{3{,}0\times10^{-2}}{\pi\times1{,}2}} \approx 8{,}9\times10^{-2}\ \text{m}$$
 
 $$\boxed{R \approx 9\ \text{cm}, \text{ soit l'ordre de grandeur } 10\ \text{cm}}$$
-
-**II.2 — Détermination du métabolisme d'un manchot.**
 
 ### Q15
 #### Solution
@@ -190,9 +219,11 @@ $$\boxed{\Phi_{th} = \Pi_m}$$
 #### Solution
 Les trois couches (graisse, air du duvet, plumes) sont traversées successivement par le **même flux radial** : les résistances thermiques sont **en série** :
 
-$$R_{th,1} = \sum_{i} \frac{\ln(R_{i+1}/R_i)}{2\pi\lambda_i\ell}$$
+On pose $R_0=R$, $R_1=R_0+e_g$, $R_2=R_1+e_a$ et $R_3=R_2+e_p$. D'après Q13,
 
-Avec $R_0 = 0{,}10$ m, $e_g = 2{,}0$ cm, $e_a = 1{,}0$ cm, $e_p = 2{,}0$ cm (rayons 0,12 ; 0,13 ; 0,15 m) et $\ell = 1{,}2$ m :
+$$R_{th,1} = \frac{1}{2\pi\ell}\left(\frac{\ln(R_1/R_0)}{\lambda_g}+\frac{\ln(R_2/R_1)}{\lambda_a}+\frac{\ln(R_3/R_2)}{\lambda_p}\right).$$
+
+Avec $R = 0{,}10$ m, $e_g = 2{,}0$ cm, $e_a = 1{,}0$ cm, $e_p = 2{,}0$ cm (rayons 0,12 ; 0,13 ; 0,15 m) et $\ell = 1{,}2$ m :
 
 $$R_{th,g} = \frac{\ln(0{,}12/0{,}10)}{2\pi\times0{,}20\times1{,}2} \approx 0{,}121\ \text{K/W}$$
 
@@ -210,7 +241,7 @@ $$\boxed{R_{th,cc} = \frac{1}{hS}}$$
 
 ### Q18
 #### Solution
-Le flux radiatif total émis par la surface latérale est $\Phi_r = \phi_r S = 4\sigma T_e^3(T_p - T_e)S$, d'où :
+Pour deux températures proches, le flux radiatif net échangé par la surface latérale est $\Phi_r = \phi_r S \simeq 4\sigma T_e^3(T_p - T_e)S$. Dans cette approximation,
 
 $$\boxed{R_r = \frac{1}{4\sigma T_e^3 S}}$$
 
@@ -222,27 +253,31 @@ $$\frac{1}{R_{th,2}} = \frac{1}{R_{th,cc}} + \frac{1}{R_r} = hS + 4\sigma T_e^3 
 
 $$\boxed{R_{th,2} = \frac{1}{S\,(h + 4\sigma T_e^3)}}$$
 
-Application numérique : $S = 2\pi R\ell = 2\pi\times0{,}10\times1{,}2 \approx 0{,}754$ m² ; $T_e = -17\ °C = 256$ K ; $h = 5{,}7 + 3{,}5\times5{,}0 = 23{,}2$ W·m⁻²·K⁻¹.
+La face extérieure du plumage a pour rayon $R_3=R+e_g+e_a+e_p=0{,}15\ \mathrm{m}$. L'aire d'échange vaut donc $S=2\pi R_3\ell\approx 1{,}131\ \mathrm{m}^2$.
+
+Pour $T_e=-17\,^\circ\mathrm{C}\simeq256\ \mathrm{K}$ et $h = 5{,}7 + 3{,}5\times5{,}0 = 23{,}2$ W·m⁻²·K⁻¹, on obtient
 
 $$4\sigma T_e^3 = 4\times5{,}67\times10^{-8}\times256^3 \approx 3{,}8\ \text{W·m}^{-2}\text{·K}^{-1}$$
 
-$$R_{th,2} = \frac{1}{0{,}754\times(23{,}2+3{,}8)} \approx 4{,}9\times10^{-2}\ \text{K/W}$$
+$$R_{th,2} \simeq \frac{1}{1{,}131\times(23{,}2+3{,}8)} \approx 3{,}27\times10^{-2}\ \text{K/W}$$
 
-$$\boxed{R_{th,2} \approx 0{,}049\ \text{K/W}}$$
+$$\boxed{R_{th,2} \approx 0{,}033\ \text{K/W}}$$
 
 ### Q20
 #### Solution
 Le flux traverse d'abord les couches du manchot ($R_{th,1}$), puis l'interface surface/air ($R_{th,2}$) : association **en série**, même flux :
 
-$$R_{th,tot} = R_{th,1} + R_{th,2} \approx 1{,}07 + 0{,}049 \approx 1{,}12\ \text{K/W}$$
+$$R_{th,tot} = R_{th,1} + R_{th,2} \approx 1{,}104\ \text{K/W}$$
 
-$$\Pi_m = \Phi_{th} = \frac{T_i - T_e}{R_{th,tot}} = \frac{37{,}7-(-17)}{1{,}12} = \frac{54{,}7}{1{,}12}$$
+D'après Q15, en conservant les valeurs non arrondies,
 
-$$\boxed{\Pi_m \approx 49\ \text{W} \sim 50\ \text{W}}$$
+$$\Pi_m = \frac{T_i - T_e}{R_{th,tot}} \simeq \frac{37{,}7-(-17)}{1{,}104}\ \mathrm{W} \approx 49{,}5\ \mathrm{W}$$
+
+$$\boxed{\Pi_m \approx 50\ \text{W}}$$
 
 ### Q21
 #### Solution
-La modélisation prévoit $\Pi_m \approx 50$ W pour un manchot seul. Les mesures de l'équipe de Caroline Gilbert donnent 85 W (isolé), 52 W (petits groupes de 5–10) et 43 W (grands groupes) : l'ordre de grandeur est bon, mais le modèle **sous-estime le manchot isolé** (il néglige les effets de bord — les deux bases du cylindre — et la géométrie réelle de l'animal) et ne décrit pas la baisse observée en groupe. Dans un grand rassemblement compact, chaque individu a une partie de sa surface latérale **à l'abri du vent** : le coefficient d'échange effectif et la surface effective d'échange diminuent, donc les pertes thermiques diminuent et la puissance métabolique nécessaire baisse (43 W &lt; 52 W &lt; 85 W).
+La modélisation prévoit $\Pi_m \approx 50$ W pour un manchot seul. Les mesures de l'équipe de Caroline Gilbert donnent 85 W (isolé), 52 W (petits groupes de 5–10) et 43 W (grands groupes) : l'ordre de grandeur est bon, mais le modèle **sous-estime le manchot isolé** (il néglige les effets de bord — les deux bases du cylindre — et la géométrie réelle de l'animal) et ne décrit pas la baisse observée en groupe. Dans un grand rassemblement compact, chaque individu a une partie de sa surface latérale **à l'abri du vent** : le coefficient d'échange effectif et la surface effective d'échange diminuent, donc les pertes thermiques diminuent et la puissance métabolique nécessaire baisse ($43\ \mathrm W < 52\ \mathrm W < 85\ \mathrm W$).
 
 ## Partie III — La feuille de lotus
 
@@ -252,13 +287,13 @@ La modélisation prévoit $\Pi_m \approx 50$ W pour un manchot seul. Les mesures
 #### Solution
 La bulle est une calotte sphérique de rayon R et de hauteur b, posée sur l'ouverture circulaire de rayon a. Le cercle d'ouverture appartient à la sphère de centre O :
 
-$$a^2 + (R-b)^2 = R^2 \quad\Longleftrightarrow\quad a^2 = 2Rb - b^2$$
+$$a^2 + (R-b)^2 = R^2$$
 
 $$\boxed{R = \frac{a^2 + b^2}{2b}}$$
 
 ### Q23
 #### Solution
-La dénivellation $h$ du manomètre à eau mesure la surpression dans la bulle :
+Dans l'eau au repos, le point A de la figure 5a se trouve à la profondeur $h$ sous le niveau de B. Ainsi $P_A-P_B=\rho_e g h$. En négligeant les variations de pression dans l'air, $P_A$ est la pression dans la bulle et $P_B$ la pression atmosphérique. On en déduit
 
 $$\boxed{\Delta P = \rho_e\,g\,h}$$
 
@@ -280,15 +315,21 @@ C'est environ 2,6 fois moins que $\gamma_e = 0{,}073$ N·m⁻¹ pour l'interface
 
 ### Q25
 #### Solution
-En un point P situé à la distance r de l'axe, la différence de marche entre les deux rayons réfléchis (dioptre air/liquide en P, dioptre liquide/substrat en I) ne dépend que de l'épaisseur locale $e(r)$ de la goutte : tous les points de même épaisseur donnent la même figure d'interférence, d'où le nom de **franges d'égale épaisseur**. La goutte étant de révolution autour de $(O,\vec{u_z})$, $e$ ne dépend que de r : les franges sont des **cercles centrés sur l'axe**.
+En un point P situé à la distance r de l'axe, la différence de marche entre les deux rayons réfléchis (dioptre air/liquide en P, dioptre liquide/substrat en I) ne dépend que de l'épaisseur locale $e(r)$ de la goutte : les deux ondes ont le même déphasage en tous les points de même épaisseur, d'où le nom de **franges d'égale épaisseur**. La goutte étant de révolution autour de $(O,\vec{u_z})$, $e$ ne dépend que de r : les franges sont des **cercles centrés sur l'axe**.
 
 ### Q26
 #### Solution
-Les deux rayons réfléchis (en P sur l'interface air/liquide, en I sur l'interface liquide/substrat) sont quasi parallèles et ne se coupent qu'au voisinage du plan du substrat, la goutte étant mince : les franges sont **localisées au niveau du substrat**. On les observe en pratique avec un **microscope focalisé sur le plan du substrat** (ou en imageant ce plan sur un écran ou une caméra).
+Les franges sont localisées au voisinage du plan du substrat. On les observe avec un **microscope focalisé sur le plan du substrat** ou en formant l'image de ce plan sur un écran ou une caméra à l'aide d'une lentille convergente.
 
 ### Q27
 #### Solution
-La ligne de contact ($r = d/2$, $e = 0$) appartient à la sphère de centre O et de rayon R, donc $d/2 = R\sin\theta_E$, et le centre O se trouve à la profondeur $R\cos\theta_E$ sous le plan du substrat. Un point P de la sphère, à la distance r de l'axe, est à la hauteur $e(r)$ au-dessus du substrat :
+La ligne de contact ($r = d/2$, $e = 0$) appartient à la sphère de centre O et de rayon R, donc $d/2 = R\sin\theta_E$, et le centre O se trouve à la profondeur $R\cos\theta_E$ sous le plan du substrat. En effet, le rayon au point de contact, perpendiculaire à la tangente, fait l'angle $\theta_E$ avec la verticale.
+
+Les projections de $\overrightarrow{OP}$ donnent
+
+$$r^2+\bigl(e(r)+R\cos\theta_E\bigr)^2=R^2.$$
+
+Le point P étant au-dessus de O, on retient la racine positive.
 
 $$\boxed{e(r) = \sqrt{R^2 - r^2} - R\cos\theta_E}$$
 
@@ -296,9 +337,11 @@ $$\boxed{e(r) = \sqrt{R^2 - r^2} - R\cos\theta_E}$$
 #### Solution
 De $d/2 = R\sin\theta_E$ :
 
-$$R = \frac{d}{2\sin\theta_E} \approx \frac{d}{2\theta_E}$$
+$$R = \frac{d}{2\sin\theta_E} \simeq \frac{d}{2\theta_E}\left(1+\frac{\theta_E^2}{6}\right).$$
 
-(à l'ordre 2 en $\theta_E$ : $\sin\theta_E \approx \theta_E$, $\cos\theta_E \approx 1 - \theta_E^2/2$ et $\sqrt{R^2-r^2} \approx R - \frac{r^2}{2R}$). Alors :
+En effet, $\sin\theta_E/\theta_E\simeq 1-\theta_E^2/6$ à l'ordre deux. Comme $r/R\leq\sin\theta_E$, les deux termes conservés dans $e(r)/R$ sont déjà d'ordre deux. La valeur dominante $R\simeq d/(2\theta_E)$ suffit donc pour calculer l'épaisseur.
+
+On utilise $\cos\theta_E\simeq 1-\theta_E^2/2$ et $\sqrt{R^2-r^2}\simeq R-r^2/(2R)$. Alors
 
 $$e(r) \approx R - \frac{r^2}{2R} - R\left(1-\frac{\theta_E^2}{2}\right) = \frac{R\theta_E^2}{2} - \frac{r^2}{2R}$$
 
@@ -308,35 +351,50 @@ $$\boxed{e(r) \approx \frac{d\theta_E}{4}\left(1 - \frac{4r^2}{d^2}\right)}$$
 
 ### Q29
 #### Solution
-La différence de marche correspond à un aller-retour dans la goutte, d'indice $n_\lambda$ :
+La différence de marche correspond à un aller-retour dans la goutte, d'indice $n_\ell$ :
 
-$$\delta(r) = 2n_\lambda\,e(r)$$
+$$\delta(r) = 2n_\ell\,e(r)$$
 
 L'ordre d'interférences vaut $p(r) = \delta(r)/\lambda_0$, soit avec Q28 :
 
-$$\boxed{p(r) = \frac{2n_\lambda e(r)}{\lambda_0} = \frac{n_\lambda d\theta_E}{2\lambda_0}\left(1 - \frac{4r^2}{d^2}\right)}$$
+$$\boxed{p(r) = \frac{2n_\ell e(r)}{\lambda_0} \simeq \frac{n_\ell d\theta_E}{2\lambda_0}\left(1 - \frac{4r^2}{d^2}\right)}$$
 
 ### Q30
 #### Solution
-On écrit $p(0) = p_0 + \varepsilon$ avec $p_0$ entier et $0 \le \varepsilon < 1$. $p(r)$ décroît lorsque r augmente ; les anneaux brillants correspondent aux valeurs entières de p. Le m-ième anneau brillant (m = 1 pour le premier à partir du centre) vérifie :
+On écrit $p(0)=p_0+\varepsilon$ avec $p_0$ entier et $0\leq\varepsilon<1$. L'ordre décroît du centre jusqu'à zéro au bord. Les anneaux brillants **strictement intérieurs** à la goutte correspondent aux ordres entiers tels que $0<p<p(0)$.
 
-$$\boxed{p(r_m) = p_0 - m + 1}$$
+- Si $0<\varepsilon<1$, le premier ordre rencontré est $p_0$ et le dernier est 1, à condition que $p_0\geq 1$.
+- Si $\varepsilon=0$, le maximum d'ordre $p_0$ est un point au centre. Le premier anneau éventuel a donc pour ordre $p_0-1$.
 
-p varie de $p_0 + \varepsilon$ au centre à 0 au bord ($r = d/2$) : les valeurs entières rencontrées sont $p_0, p_0-1, \dots, 1$, soit
+Pour les anneaux numérotés à partir de $m=1$, on obtient
 
-$$\boxed{N = p_0 \text{ anneaux brillants observables}}$$
+$$
+\boxed{p(r_m)=\begin{cases}
+p_0-m+1 & \text{si } 0<\varepsilon<1,\\
+p_0-m & \text{si } \varepsilon=0.
+\end{cases}}
+$$
+
+$$
+\boxed{N_{\mathrm{int}}=\begin{cases}
+p_0 & \text{si } 0<\varepsilon<1,\\
+p_0-1 & \text{si } \varepsilon=0.
+\end{cases}}
+$$
+
+Au bord $r=d/2$, l'épaisseur s'annule et les deux interfaces se rejoignent. Si l'on compte aussi ce cercle d'ordre zéro comme un anneau brillant du modèle, on obtient **$p_0+1$ anneaux** pour $\varepsilon>0$ et **$p_0$ anneaux** pour $\varepsilon=0$.
 
 ### Q31
 #### Solution
-D'après Q29–Q30, avec $A = \frac{n_\lambda d\theta_E}{2\lambda_0}$ :
+D'après Q29–Q30, avec $A = \frac{n_\ell d\theta_E}{2\lambda_0}$ et pour un centre d'ordre non entier,
 
 $$p(r_m) = A\left(1-\frac{4r_m^2}{d^2}\right) = p_0 - m + 1$$
 
 $$\frac{4A}{d^2}\,r_m^2 = A - p_0 - 1 + m$$
 
-**$r_m^2$ est affine en m** : en portant $r_m^2$ en fonction de m, la pente $s$ du graphe vaut $s = \frac{d^2}{4A}$, d'où $A = \frac{d^2}{4s}$ et :
+Si le centre est brillant, seul le terme constant change. Dans les deux cas, **$r_m^2$ est affine en m** : en portant $r_m^2$ en fonction de m, la pente $s$ du graphe vaut $s = \frac{d^2}{4A}$, d'où $A = \frac{d^2}{4s}$ et :
 
-$$\theta_E = \frac{2\lambda_0 A}{n_\lambda d} = \frac{\lambda_0 d}{2n_\lambda s}$$
+$$\theta_E = \frac{2\lambda_0 A}{n_\ell d} = \frac{\lambda_0 d}{2n_\ell s}$$
 
 Régression linéaire sur le tableau 2 ($r_m^2 = 900\ ;\ 2116\ ;\ 3249\ ;\ 4489\ ;\ 5625\ ;\ 6889\ \mu\text{m}^2$ pour $m = 1\dots6$) :
 
@@ -344,7 +402,7 @@ $$s \approx 1{,}19\times10^{3}\ \mu\text{m}^2 = 1{,}19\times10^{-9}\ \text{m}^2$
 
 $$\theta_E = \frac{658\times10^{-9}\times174\times10^{-6}}{2\times1{,}4\times1{,}19\times10^{-9}} \approx 3{,}4\times10^{-2}\ \text{rad}$$
 
-$$\boxed{\theta_E \approx 0{,}034\ \text{rad} \approx 2°}$$
+$$\boxed{\theta_E \approx 0{,}034\ \text{rad} \approx 2^\circ}$$
 
 Valeur cohérente avec l'hypothèse de petits angles ($\theta_E \ll 1$ rad).
 
@@ -352,19 +410,19 @@ Valeur cohérente avec l'hypothèse de petits angles ($\theta_E \ll 1$ rad).
 
 ### Q32
 #### Solution
-- $\rho(\vec{v}\cdot\overrightarrow{\mathrm{grad}})\vec{v}$ : terme d'inertie (convectif), force d'inertie par unité de volume (masse volumique × accélération) ;
+- $\rho(\vec{v}\cdot\overrightarrow{\mathrm{grad}})\vec{v}$ : terme d'inertie, produit de la masse volumique par l'accélération convective de la particule fluide ;
 - $-\overrightarrow{\mathrm{grad}}\,P$ : force de pression par unité de volume ;
 - $\eta\Delta\vec{v}$ : terme visqueux, force de frottement visqueux par unité de volume (diffusion de la quantité de mouvement).
 
 ### Q33
 #### Solution
-$$Re = \frac{\rho V h}{\eta} = \frac{1{,}00\times10^{3}\times10^{-3}\times10\times10^{-6}}{1{,}00\times10^{-3}} = 10^{-2}$$
+$$Re = \frac{\rho V h}{\eta} = \frac{1{,}00\times10^{3}\times10^{-3}\times10\times10^{-6}}{1{,}00\times10^{-3}}$$
 
 $$\boxed{Re = 10^{-2} \ll 1}$$
 
 Le terme d'inertie est négligeable devant le terme visqueux : l'équation de Navier-Stokes se réduit à l'**équation de Stokes** :
 
-$$0 = -\overrightarrow{\mathrm{grad}}\,P + \eta\Delta\vec{v}$$
+$$\vec{0} = -\overrightarrow{\mathrm{grad}}\,P + \eta\Delta\vec{v}$$
 
 ### Q34
 #### Solution
@@ -372,11 +430,11 @@ Avec $\vec{v} = v_x(z)\vec{u_x}$, le terme convectif s'annule **identiquement** 
 
 $$(\vec{v}\cdot\overrightarrow{\mathrm{grad}})\vec{v} = v_x(z)\frac{\partial v_x}{\partial x}\vec{u_x} = \vec{0}$$
 
-car $v_x$ ne dépend pas de x. La forme parallèle du champ de vitesses conduit donc à la même simplification $0 = -\overrightarrow{\mathrm{grad}}\,P + \eta\Delta\vec{v}$, **indépendamment de la valeur de Re**.
+car $v_x$ ne dépend pas de x. La forme parallèle du champ de vitesses conduit donc à la même simplification $\vec{0} = -\overrightarrow{\mathrm{grad}}\,P + \eta\Delta\vec{v}$, **indépendamment de la valeur de Re**.
 
 ### Q35
 #### Solution
-Avec $\vec{v} = v_x(z)\vec{u_x}$ : $\Delta\vec{v} = \frac{d^2v_x}{dz^2}\vec{u_x}$. La composante selon $\vec{u_z}$ de l'équation de Stokes donne $\frac{\partial P}{\partial z} = 0$ (P ne dépend que de x) ; selon $\vec{u_x}$, avec $\frac{\partial P}{\partial x} = -K$ :
+Avec $\vec{v} = v_x(z)\vec{u_x}$ : $\Delta\vec{v} = \frac{d^2v_x}{dz^2}\vec{u_x}$. Les deux composantes transversales de l'équation de Stokes donnent $\partial P/\partial y = \partial P/\partial z = 0$ (P ne dépend que de x) ; selon $\vec{u_x}$, avec $\frac{\partial P}{\partial x} = -K$ :
 
 $$0 = -\frac{\partial P}{\partial x} + \eta\frac{\partial^2 v_x}{\partial z^2}$$
 
@@ -390,7 +448,7 @@ $$\frac{dv_x}{dz} = -\frac{K}{\eta}z + C_1$$
 
 $$v_x(z) = -\frac{K}{2\eta}z^2 + C_1 z + C_2$$
 
-Les conditions aux limites de Navier sont symétriques par rapport à $z=0$, le profil est pair : $C_1 = 0$. En $z = +h/2$ : $v_x = -L_g\frac{dv_x}{dz}$, soit
+En soustrayant les deux conditions de Navier, on obtient $C_1h=-L_g[v'_x(h/2)+v'_x(-h/2)]=-2L_gC_1$. Comme $h+2L_g>0$, on a $C_1=0$ et le profil est pair. En $z = +h/2$ : $v_x = -L_g\frac{dv_x}{dz}$, soit
 
 $$-\frac{Kh^2}{8\eta} + C_2 = -L_g\left(-\frac{Kh}{2\eta}\right) = \frac{KL_g h}{2\eta}$$
 
@@ -402,23 +460,25 @@ $$\boxed{v_x(z) = \frac{K}{2\eta}\left(\frac{h^2}{4} - z^2\right) + \frac{KL_g h
 #### Solution
 Les plans où $v_x$ s'annulerait vérifient $v_x(z_0) = 0$ :
 
-$$\frac{h^2}{4} - z_0^2 + L_g h = 0 \quad\Longrightarrow\quad z_0 = \pm\sqrt{\frac{h^2}{4} + L_g h}$$
+$$\frac{h^2}{4} - z_0^2 + L_g h = 0$$
+
+$$z_0 = \pm\sqrt{\frac{h^2}{4} + L_g h}$$
 
 Dans l'hypothèse $L_g \ll h$, à l'ordre 1 en $L_g/h$ :
 
 $$z_0 \approx \pm\left(\frac{h}{2} + L_g\right)$$
 
-$$\boxed{L_g = |z_0| - \frac{h}{2}}$$
+$$\boxed{L_g \simeq |z_0| - \frac{h}{2}}$$
 
-Le profil de vitesse, prolongé fictivement, s'annule à une distance $L_g$ **au-delà de la paroi** : $L_g$ mesure l'épaisseur de la couche fictive où le liquide « glisse », d'où l'appellation **longueur de glissement**.
+Le prolongement de la parabole s'annule donc, au premier ordre, à la distance $L_g$ au-delà de chaque paroi. Pour la tangente au profil, cette distance est exacte, car la condition de Navier donne $v_x(h/2)+L_g v'_x(h/2)=0$ à la paroi supérieure, et de même par symétrie en bas. C'est l'origine du nom de **longueur de glissement**.
 
 ### Q38
 #### Solution
-Débit volumique à travers une section droite, de largeur $\lambda$ selon $\vec{u_y}$ :
+Débit volumique à travers une section droite, de largeur $\ell$ selon $\vec{u_y}$ :
 
-$$D_v = \lambda\int_{-h/2}^{h/2} v_x(z)\,dz = \lambda\frac{K}{2\eta}\left[L_g h\cdot h + \frac{h^2}{4}\cdot h - \frac{h^3}{12}\right]$$
+$$D_v = \ell\int_{-h/2}^{h/2} v_x(z)\,dz = \ell\frac{K}{2\eta}\left[L_g h\cdot h + \frac{h^2}{4}\cdot h - \frac{h^3}{12}\right]$$
 
-$$\boxed{D_v = \frac{K\lambda h^3}{12\eta}\left(1 + \frac{6L_g}{h}\right)}$$
+$$\boxed{D_v = \frac{K\ell h^3}{12\eta}\left(1 + \frac{6L_g}{h}\right)}$$
 
 ### Q39
 #### Solution
@@ -432,26 +492,34 @@ $$\boxed{K = \frac{\Delta P}{L}}$$
 #### Solution
 En reportant $K = \Delta P/L$ dans l'expression de $D_v$ (Q38) :
 
-$$D_v = \frac{\Delta P\,\lambda h^3}{12\eta L}\left(1+\frac{6L_g}{h}\right) \quad\Longleftrightarrow\quad \Delta P = R_h\,D_v$$
+$$D_v = \frac{\Delta P\,\ell h^3}{12\eta L}\left(1+\frac{6L_g}{h}\right)$$
 
-$$\boxed{R_h = \frac{12\eta L}{\lambda h^3\left(1 + 6L_g/h\right)}}$$
+On a donc $\Delta P = R_h\,D_v$ avec
+
+$$\boxed{R_h = \frac{12\eta L}{\ell h^3\left(1 + 6L_g/h\right)}}$$
 
 **Analogie électrique** : la différence de pression $\Delta P$ joue le rôle d'une différence de potentiel, le débit volumique $D_v$ celui d'un courant, et $R_h = \Delta P/D_v$ celui d'une résistance : c'est la loi d'Ohm du circuit hydraulique, d'où le nom de **résistance hydraulique**.
 
 ### Q41
 #### Solution
-En l'absence de glissement ($L_g = 0$) : $R_{h,ng} = \frac{12\eta L}{\lambda h^3}$. Avec $L_g/h = 0{,}5$ :
+En l'absence de glissement ($L_g = 0$) : $R_{h,ng} = \frac{12\eta L}{\ell h^3}$. Avec $L_g/h = 0{,}5$ :
 
-$$\frac{R_h}{R_{h,ng}} = \frac{1}{1 + 6L_g/h} = \frac{1}{1+6\times0{,}5} = \frac{1}{4}$$
+$$\frac{R_h}{R_{h,ng}} = \frac{1}{1 + 6L_g/h} = \frac{1}{4}$$
 
 $$\boxed{\frac{R_h}{R_{h,ng}} = 0{,}25}$$
 
-**Conclusion** : avec une longueur de glissement $L_g = h/2$, la résistance hydraulique est divisée par 4 (à perte de charge égale, le débit est multiplié par 4) : le glissement réduit fortement les frottements à la paroi en microfluidique.
+**Conclusion** : avec $L_g=h/2$, la résistance hydraulique est divisée par 4. À débit fixé, la perte de charge et la contrainte de cisaillement à la paroi sont donc divisées par 4. En effet, d'après Q36 et Q39,
+
+$$\eta\,|v'_x(\pm h/2)|=\frac{Kh}{2}=\frac{\Delta P\,h}{2L}.$$
+
+À perte de charge fixée, cette contrainte reste inchangée et le débit est multiplié par 4.
 
 ## Bilan
 
-- **Partie I (gecko)** : potentiel et champ d'un dipôle dans l'approximation $r \gg a$ ; énergie de deux dipôles alignés $\mathcal{E}_{12} = -\frac{2p^2}{4\pi\varepsilon_0 r^3} \approx -1{,}6\times10^{-21}$ J, à comparer à $k_BT \approx 4\times10^{-21}$ J (rapport ≈ 0,4) ; énergie moyenne de Keesom $\mathcal{E}_{12} = -C_K/r^6$ avec $C_K \sim 10^{-77}$ J·m⁶ et force attractive $\vec{F} = -\frac{6C_K}{r^7}\vec{u_r}$ ; constante de Hamaker homogène à une énergie, force surfacique $f = \frac{A}{6\pi D^3}$ ; adhérence : ≈ 0,08 % des sétules suffisent (0,04 % mesuré par Autumn) → Van der Waals confirmé ; freinage sur paroi verticale : $d = \frac{mgh}{F-mg} \approx 1$ cm.
-- **Partie II (manchot)** : loi de Fourier, bilan sur une couronne cylindrique → profil logarithmique $T(\rho)$ et $R_{th} = \frac{\ln(R_2/R_1)}{2\pi\lambda\ell}$ ; couches en série ($R_{th,1} \approx 1{,}07$ K/W) ; échanges conducto-convectif et radiatif en parallèle à la surface ($R_{th,2} = \frac{1}{S(h+4\sigma T_e^3)} \approx 0{,}049$ K/W) ; total en série → $\Pi_m = \frac{T_i-T_e}{R_{th,tot}} \approx 49$ W ≈ 50 W ; discussion : mesures 85/52/43 W, effet d'abri du vent dans les grands groupes.
-- **Partie III (lotus)** : loi de Laplace $\Delta P = 4\gamma/R$ et manomètre $\Delta P = \rho_e g h$ → $\gamma = \frac{\rho_e g h(a^2+b^2)}{8b} \approx 0{,}028$ N/m (le savon abaisse $\gamma$) ; interférométrie : $e(r) \approx \frac{d\theta_E}{4}(1-\frac{4r^2}{d^2})$, $p(r) = \frac{2n_\lambda e(r)}{\lambda_0}$, $r_m^2$ affine en m → $\theta_E \approx 0{,}034$ rad ; Poiseuille plan avec glissement : $v_x(z) = \frac{K}{2\eta}(\frac{h^2}{4}-z^2) + \frac{KL_g h}{2\eta}$, $D_v = \frac{K\lambda h^3}{12\eta}(1+\frac{6L_g}{h})$, $R_h = \frac{12\eta L}{\lambda h^3(1+6L_g/h)}$, et $\frac{R_h}{R_{h,ng}} = \frac{1}{4}$ pour $L_g/h = 0{,}5$.
+- **Partie I (gecko)** : potentiel et champ d'un dipôle dans l'approximation $r \gg a$ ; énergie de deux dipôles alignés $\mathcal{E}_{12} = -\frac{2p^2}{4\pi\varepsilon_0 r^3} \approx -1{,}6\times10^{-21}$ J, à comparer à $k_BT \approx 4\times10^{-21}$ J (rapport ≈ 0,4) ; énergie moyenne de Keesom $\langle\mathcal{E}_{12}\rangle = -C_K/r^6$ avec $C_K \sim 10^{-77}$ J·m⁶ et force attractive $\vec{F} = -\frac{6C_K}{r^7}\vec{u_r}$.
+  Constante de Hamaker homogène à une énergie, force surfacique $f = \frac{A}{6\pi D^3}$ ; adhérence : ≈ 0,08 % des sétules suffisent (0,04 % mesuré par Autumn) → accord en ordre de grandeur avec le modèle de Van der Waals ; freinage sur paroi verticale : $d = \frac{mgh}{F-mg} \approx 1$ cm.
+- **Partie II (manchot)** : loi de Fourier, bilan sur une couronne cylindrique → profil logarithmique $T(\rho)$ et $R_{th} = \frac{\ln(R_2/R_1)}{2\pi\lambda\ell}$ ; couches en série ($R_{th,1} \approx 1{,}07$ K/W) ; échanges conducto-convectif et radiatif en parallèle à la surface ($R_{th,2} = \frac{1}{S(h+4\sigma T_e^3)} \approx 0{,}033$ K/W) ; total en série → $\Pi_m = \frac{T_i-T_e}{R_{th,tot}} \approx 49{,}5$ W ≈ 50 W ; discussion : mesures 85/52/43 W, effet d'abri du vent dans les grands groupes.
+- **Partie III (lotus)** : loi de Laplace $\Delta P = 4\gamma/R$ et manomètre $\Delta P = \rho_e g h$ → $\gamma = \frac{\rho_e g h(a^2+b^2)}{8b} \approx 0{,}028$ N/m (le savon abaisse $\gamma$).
+  Interférométrie : $e(r) \approx \frac{d\theta_E}{4}(1-\frac{4r^2}{d^2})$, $p(r) = \frac{2n_\ell e(r)}{\lambda_0}$, $r_m^2$ affine en m → $\theta_E \approx 0{,}034$ rad.
+  Poiseuille plan avec glissement : $v_x(z) = \frac{K}{2\eta}(\frac{h^2}{4}-z^2) + \frac{KL_g h}{2\eta}$, $D_v = \frac{K\ell h^3}{12\eta}(1+\frac{6L_g}{h})$, $R_h = \frac{12\eta L}{\ell h^3(1+6L_g/h)}$, et $\frac{R_h}{R_{h,ng}} = \frac{1}{4}$ pour $L_g/h = 0{,}5$.
 - **Méthodes transversales** : analyse dimensionnelle (Q7), bilan de flux conservé en stationnaire (Q12), analogies série/parallèle et loi d'Ohm thermique puis hydraulique (Q13, Q16, Q19, Q20, Q40), développements limités (Q28), régression linéaire (Q31), TEC (Q9), nombre de Reynolds et écoulement parallèle (Q33–Q34).
-- **Limites** : figures 1–9 en images non OCRisées, mais toutes les données utiles figurent dans le texte (géométries standard, tableau 2 des rayons d'anneaux) ; aucune valeur non déductible n'a été inventée.
