@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de **sciences physiques et chimiques en laboratoire** du 12 mai 2022 (22-TLSPCLME1) dure 3 heures. Le sujet « À propos du jus d’orange » étudie l’acide ascorbique, son dosage et deux contrôles en cuve. La partie 1 est obligatoire et vaut 10 points. Il faut ensuite choisir deux parties parmi A, B et C, chacune sur 5 points.
@@ -89,7 +91,7 @@ Les étoiles repèrent le carbone $\mathrm{CH}$ du cycle et le carbone $\mathrm{
 ```text
 ┌───────────────────┐
 │                   │
-O—C(=O)—C(OH)=C(OH)—CH*—CH*(OH)—CH2—OH
+O—C(=O)—C(OH)=C(OH)—C*H—C*H(OH)—CH2—OH
 ```
 
 Les deux centres peuvent prendre chacun deux configurations. Les deux positions sont différentes et aucune symétrie de la molécule ne réduit le total.
@@ -159,6 +161,31 @@ $$
 $$
 
 Tracer le rayon à partir de $I$, vers le bas et la droite, à environ $25^\circ$ de la normale descendante. Orienter la flèche en s’éloignant de $I$. Placer l’arc de réfraction entre cette normale et le rayon tracé, du côté de l’acide.
+
+Schéma de la construction (angles indiqués, tracé non à l’échelle)
+
+```text
+Rayon incident      Normale
+        ╲              ┆
+          ↘            ┆
+           ╲   i ≈ 40° ┆
+             ╲         ┆        Air
+               ╲       ┆
+                ╲  ╭───┤
+                  ╲    ┆
+                    ╲  ┆
+                     ╲ ┆
+───────────────────────I───────────────────────
+                       ┆╲
+                       ┆ ╲
+                       ┆  ╲
+                       ├──╯╲
+  Acide ascorbique     ┆    ╲  r ≈ 25,2°
+                       ┆     ╲
+                       ┆      ↘
+                       ┆       ╲
+                       ┆        ╲  Rayon réfracté
+```
 
 ### Q13
 
@@ -256,7 +283,7 @@ $$
 \boxed{K \simeq 7{,}9\times10^9}
 $$
 
-La valeur est très supérieure à $10^3$. La neutralisation est donc considérée comme totale et elle est rapide. Elle peut servir de support à un titrage acido-basique de l’acide ascorbique seul.
+La valeur est très supérieure à $10^3$. La neutralisation est donc considérée comme totale. Ce transfert de proton en solution aqueuse est par ailleurs rapide. Elle peut servir de support à un titrage acido-basique de l’acide ascorbique seul.
 
 ### Q21
 
@@ -273,16 +300,18 @@ Le document 5 indique que le jus contient aussi de l’acide citrique, qui réag
 #### Solution
 
 ```text
-        Support ─┤ Burette graduée
-                 │ Solution de thiosulfate de sodium
-                 │ Thiosulfate S2O3^2−(aq), espèce titrante
-                 ▼ Robinet
-                 ↓ Ajout goutte à goutte
-           ┌──────────────┐
-           │ Bécher       │ Jus après réaction avec le diiode
-           │      ━       │ Diiode I2(aq) restant, espèce titrée
-           └──────────────┘ Empois d’amidon et barreau aimanté
-             Agitateur magnétique
+              │─  │  Burette graduée
+    Support ──┼─  │  Solution de thiosulfate de sodium
+              │─  │  Ion thiosulfate S2O3^2−(aq), espèce titrante
+              └─┬─┘
+               ─┼─   Robinet
+                ↓    Ajout goutte à goutte
+        │               │  Bécher
+        │~~~~~~~~~~~~~~~│  Jus après réaction avec le diiode
+        │               │  Diiode I2(aq) restant, espèce titrée
+        │      ━━━      │  Empois d’amidon et barreau aimanté
+        └───────────────┘
+        Agitateur magnétique
 ```
 
 L’acide ascorbique du prélèvement a déjà réagi avec une partie du diiode avant le titrage à la burette.
@@ -555,7 +584,7 @@ if (temperature < 1.0f) {
 }
 ```
 
-Cette affectation laisse l’état inchangé quand la température atteint exactement le seuil bas ou lui est supérieure.
+Entre $1\,^\circ\mathrm{C}$ et $4\,^\circ\mathrm{C}$, bornes comprises, aucun des deux tests ne modifie la commande. Au-dessus de $4\,^\circ\mathrm{C}$, la ligne 28 impose la marche.
 
 ## Partie C — Mesure du niveau de jus d’orange dans une cuve
 

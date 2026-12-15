@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de sciences physiques et chimiques en laboratoire, intitulée « À propos du jus d’orange », dure 3 heures. La calculatrice en mode examen ou sans mémoire est autorisée. La partie 1, sur 10 points, est obligatoire. Il faut indiquer sur la copie les deux parties choisies parmi A, B et C, sur 5 points chacune. La page 15, qui porte la construction de réfraction, est à rendre.
@@ -42,7 +44,7 @@ Le carbone entouré est doublement lié à un oxygène et simplement lié à un 
 
 #### Solution
 
-Dans le D-glucose sous la forme dessinée, le carbone terminal porte le groupe $\mathrm{-CHO}$, caractéristique d’un **aldéhyde**. L’hydrogénation de l’étape 1 transforme ce groupe en $\mathrm{-CH_2OH}$. La fonction qui apparaît dans le D-sorbitol est un **alcool primaire**, puisque le carbone portant le groupe hydroxyle est relié à un seul autre carbone.
+Dans la forme du D-glucose dessinée, le carbone terminal doublement lié à l’oxygène fait partie du groupe $\mathrm{-CHO}$, caractéristique d’un **aldéhyde**. L’hydrogénation de l’étape 1 transforme ce groupe en $\mathrm{-CH_2OH}$. La fonction qui apparaît dans le D-sorbitol est un **alcool primaire**, puisque le carbone portant le groupe hydroxyle est relié à un seul autre carbone.
 
 ### Q3
 
@@ -153,11 +155,11 @@ La représentation ci-dessous montre l’enchaînement des groupes de la formule
 ```text
 ┌───────────────────┐
 │                   │
-O—C(=O)—C(OH)=C(OH)—CH*—CH*(OH)—CH2—OH
+O—C(=O)—C(OH)=C(OH)—C*H—C*H(OH)—CH2—OH
 ```
 
-- Le $\mathrm{CH^*}$ du cycle est lié à un hydrogène, à l’oxygène de l’ester, au carbone voisin du cycle et au carbone hydroxylé de la chaîne latérale.
-- Le $\mathrm{CH^*(OH)}$ de la chaîne latérale est lié à un hydrogène, au groupe $\mathrm{OH}$, au groupe $\mathrm{CH_2OH}$ et au carbone asymétrique du cycle.
+- Le $\mathrm{C^{*}H}$ du cycle est lié à un hydrogène, à l’oxygène de l’ester, au carbone voisin du cycle et au carbone hydroxylé de la chaîne latérale.
+- Le $\mathrm{C^{*}H(OH)}$ de la chaîne latérale est lié à un hydrogène, au groupe $\mathrm{OH}$, au groupe $\mathrm{CH_2OH}$ et au carbone asymétrique du cycle.
 
 On peut choisir deux configurations pour chacun des deux centres. Leurs environnements sont différents, donc aucune symétrie n’identifie les combinaisons. Le petit cycle fixe la géométrie de sa double liaison.
 
@@ -259,6 +261,31 @@ $$
 $$
 
 Sur le document-réponse, compter environ $25^\circ$ depuis la demi-normale du bas, vers la droite. Tracer le rayon de $I$ vers la graduation obtenue et le flécher vers le milieu réfractant. Dessiner le second arc, centré en $I$, entre la demi-normale descendante et ce rayon.
+
+Schéma de la construction (angles indiqués, tracé non à l’échelle)
+
+```text
+Rayon incident      Normale
+        ╲              ┆
+          ↘            ┆
+           ╲   i ≈ 40° ┆
+             ╲         ┆        Air
+               ╲       ┆
+                ╲  ╭───┤
+                  ╲    ┆
+                    ╲  ┆
+                     ╲ ┆
+───────────────────────I───────────────────────
+                       ┆╲
+                       ┆ ╲
+                       ┆  ╲
+                       ├──╯╲
+  Acide ascorbique     ┆    ╲  r ≈ 25,2°
+                       ┆     ╲
+                       ┆      ↘
+                       ┆       ╲
+                       ┆        ╲  Rayon réfracté
+```
 
 > [!METHODE]
 > Quand le rayon entre dans le milieu d’indice plus grand, son angle avec la normale diminue. Ici, $25^\circ$ est bien inférieur à $40^\circ$.
@@ -448,16 +475,18 @@ Le document 5 indique $1{,}5\ \mathrm g$ d’acide citrique pour $100\ \mathrm{m
 La burette contient le thiosulfate de sodium, dont l’ion thiosulfate est l’espèce titrante. Le bécher contient le jus filtré après sa réaction avec le diiode et quelques gouttes d’empois d’amidon. L’espèce titrée est le diiode encore présent après cette première réaction.
 
 ```text
-        Support ─┤ Burette graduée
-                 │ Solution de thiosulfate de sodium
-                 │ Thiosulfate S2O3^2−(aq), espèce titrante
-                 ▼ Robinet
-                 ↓ Ajout goutte à goutte
-           ┌──────────────┐
-           │ Bécher       │ Jus après réaction avec le diiode
-           │      ━       │ Diiode I2(aq) restant, espèce titrée
-           └──────────────┘ Empois d’amidon et barreau aimanté
-             Agitateur magnétique
+              │─  │  Burette graduée
+    Support ──┼─  │  Solution de thiosulfate de sodium
+              │─  │  Ion thiosulfate S2O3^2−(aq), espèce titrante
+              └─┬─┘
+               ─┼─   Robinet
+                ↓    Ajout goutte à goutte
+        │               │  Bécher
+        │~~~~~~~~~~~~~~~│  Jus après réaction avec le diiode
+        │               │  Diiode I2(aq) restant, espèce titrée
+        │      ━━━      │  Empois d’amidon et barreau aimanté
+        └───────────────┘
+        Agitateur magnétique
 ```
 
 Le barreau et l’agitateur homogénéisent le mélange après chaque ajout de titrant. Le volume équivalent est relevé sur la burette.
@@ -625,7 +654,7 @@ Cette quantité est celle du prélèvement de $10{,}0\ \mathrm{mL}$. Elle corres
 
 #### Solution
 
-On prend le verre comme un prélèvement du même jus. Le verre contient quinze fois le volume titré. La masse est donc donnée par
+On prend le verre comme un prélèvement du même jus. Le verre contient quinze fois le volume de jus prélevé avant l’ajout du diiode. La masse est donc donnée par
 
 $$
 m_{150} = n_a M_a \frac{V_{\mathrm{verre}}}{V_{\mathrm{jus}}}
@@ -667,7 +696,7 @@ L’air ambiant est à $\theta_C=20\,^\circ\mathrm{C}$ et le jus est initialemen
 **B2**
 
 > [!INDICATION]
-> Isoler la puissance dans la relation du document 9. Exprimer l’écart de température dans l’unité de la résistance thermique.
+> Isoler la puissance dans la relation du document 9. Exprimer l’écart de température en kelvins pour utiliser la résistance thermique donnée en $\mathrm{K\,W^{-1}}$.
 
 #### Solution
 
