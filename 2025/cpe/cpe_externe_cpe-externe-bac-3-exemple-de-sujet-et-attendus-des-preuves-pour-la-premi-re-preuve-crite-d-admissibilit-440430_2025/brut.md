@@ -1,8 +1,10 @@
-# CPE Externe — cpe externe bac 3 exemple de sujet et attendus des preuves pour la premi re preuve crite d admissibilit 440430 2025 · Corrigé
+# CPE externe bac + 3 — Le bien-être et les apprentissages à l’école (sujet 0, mai 2025) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 **Problématique** : Comment le bien-être à l’école peut-il soutenir l’engagement de tous les élèves dans les apprentissages, y compris de ceux qui ont besoin de premières réussites pour prendre confiance ?
 
@@ -42,7 +44,7 @@ Dans *Les inégalités d’apprentissage* (2009), Élisabeth Bautier et Patrick 
 
 Une première réponse consiste à faire de la demande d’aide elle-même un objet d’apprentissage. Depuis la rentrée 2023, tous les élèves de sixième bénéficient en France d’un temps d’accompagnement dans le cadre de *Devoirs faits*. À l’entrée au collège, où se multiplient les interlocuteurs et les consignes, cette disposition offre une occasion de partager des méthodes que certains enfants pouvaient déjà découvrir chez eux. Le professeur de français peut confier aux adultes qui accompagnent le travail personnel deux réponses anonymisées, toutes deux assorties d’une citation. Dans l’une seulement, l’auteur explique le rapport entre les mots retenus et son interprétation. En comparant les réponses, un élève apprend à préciser sa demande. Il a trouvé le passage pertinent et cherche comment en tirer argument. Son camarade peut alors l’aider en l’interrogeant sur le mot décisif. En répétant cet échange à tour de rôle, chacun s’exerce à solliciter de l’aide et à en donner sans faire le travail d’autrui. Au retour en classe, le professeur peut vérifier sur un nouveau passage ce que chacun sait désormais justifier seul.
 
-Il serait pourtant vain d’apprendre à demander de l’aide à celui qui a de bonnes raisons de craindre les suites de sa demande. Les résultats de l’enquête française EnCLASS publiés par Santé publique France en 2024 font apparaître une dégradation de la santé mentale des collégiens et des lycéens entre 2018 et 2022. L’enquête ne permet pas d’attribuer cette évolution à l’école. L’établissement est en revanche responsable de la réponse qu’il donne à une alerte. Imaginons que les hésitations d’un élève à l’oral lui valent des moqueries répétées jusque dans une messagerie de classe. Lui demander pour toute réponse de mieux maîtriser ses émotions reviendrait à lui laisser la charge de sa propre protection.
+Il serait pourtant vain d’apprendre à demander de l’aide à celui qui a de bonnes raisons de craindre les suites de sa demande. Les résultats d’EnCLASS 2022 publiés par Santé publique France en 2024 font apparaître une dégradation de la santé mentale des collégiens et des lycéens de France hexagonale entre 2018 et 2022. L’enquête ne permet pas d’attribuer cette évolution à l’école. L’établissement est en revanche responsable de la réponse qu’il donne à une alerte. Imaginons que les hésitations d’un élève à l’oral lui valent des moqueries répétées jusque dans une messagerie de classe. Lui demander pour toute réponse de mieux maîtriser ses émotions reviendrait à lui laisser la charge de sa propre protection.
 
 Le conseiller principal d’éducation (CPE) peut mettre en relation le récit de l’élève en entretien, les absences relevées par les assistants d’éducation et le retrait observé en cours par les professeurs. Avec la direction et l’équipe du programme de lutte contre le harcèlement pHARe, il contribue à protéger l’élève et à faire cesser les faits. Il maintient le lien avec la famille, sollicite au besoin les personnels sociaux et de santé et vérifie régulièrement auprès de l’élève que les moqueries n’ont pas repris. En classe, une première lecture préparée en binôme peut permettre à l’élève de reprendre la parole à son rythme. Ce travail commun donne sa portée au suivi pédagogique et éducatif confié au CPE par le référentiel professionnel du 1er juillet 2013. Il s’agit de rendre à l’élève un accès effectif à une activité dont les humiliations l’avaient privé.
 
