@@ -4,15 +4,17 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-La version de grec ancien est une épreuve de spécialité de la série Lettres et arts de l’ENS de Lyon. **La notice ne reproduit pas le passage de 2023.** Elle renvoie à la [page 4 du fascicule LC 363](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=4). Le rappel de cours ci-dessous s’appuie sur deux phrases de Platon tirées d’un autre sujet.
+La version de grec ancien est une épreuve de spécialité de la série Lettres et arts de l’ENS de Lyon. Le passage à traduire est tiré de l’*Oraison funèbre* de Lysias (§§ 21–23). L’orateur expose les calculs des généraux perses avant de louer la conduite des Athéniens. Seuls les dictionnaires grec-français sont autorisés. [Sujet, p. 4](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=4)
 
-Selon la notice, le sujet affiche 3 heures et la [page 2 du rapport de grec](https://www.ens-lyon.fr/sites/default/files/2023-11/Grec-2023.pdf#page=2) précise que la durée passe à **4 heures** en 2023. Pour un entraînement de quatre heures, on peut réserver vingt minutes à la lecture d’ensemble et les vingt dernières à deux relectures, d’abord avec le grec sous les yeux, puis en français seul.
+Le sujet affiche 3 heures. Le rapport confirme que la durée est passée à **4 heures** en 2023. Pour un entraînement de quatre heures, on peut réserver vingt minutes à la lecture d’ensemble et les vingt dernières à deux relectures, d’abord avec le grec sous les yeux, puis en français seul. [Rapport du jury, p. 2](https://www.ens-lyon.fr/sites/default/files/2023-11/Grec-2023.pdf#page=2)
 
 ## Version grecque
 
-### Q1
+### La stratégie des Perses à Marathon
 
 > [!INDICATION]
 > Au premier passage, encadrer les verbes à un mode personnel. Pour chacun, chercher le sujet et relever les mots qui rattachent la proposition à la précédente.
@@ -20,9 +22,32 @@ Selon la notice, le sujet affiche 3 heures et la [page 2 du rapport de grec](htt
 > [!INDICATION]
 > Lorsqu’un verbe commande un infinitif, chercher si les deux formes verbales ont le même sujet. Vérifier ensuite quels compléments admet l’infinitif.
 
+> [!INDICATION]
+> Associer chaque hypothèse du § 22 à la conséquence que lui prêtent les généraux. Dans la dernière phrase, se demander qui accomplit chacune des deux actions placées après le verbe « attendre », puis chercher ce que l’opposition finale permet de sous-entendre.
+
 #### Solution
 
-**La version française de 2023 reste à établir.** La notice ne contient aucune phrase grecque. Sans le passage et ses limites, on ne peut déterminer les sujets des verbes, les référents des pronoms ni les liens entre les propositions.
+Car le roi d’Asie, qui ne se contentait pas des richesses qu’il possédait et espérait soumettre aussi l’Europe, envoya une armée de 500 000 hommes.
+
+Persuadés qu’ils domineraient aisément le reste des Grecs s’ils faisaient de notre cité leur alliée avec son assentiment ou s’ils la soumettaient malgré elle, les généraux perses débarquèrent à Marathon. Ils pensaient que les Grecs auraient le moins d’alliés possible s’ils engageaient le combat alors que la Grèce était encore divisée sur la manière de repousser les envahisseurs.
+
+De plus, les actes passés de notre cité les avaient amenés à penser que, s’ils marchaient d’abord contre une autre cité, ils auraient à combattre ses habitants et les Athéniens. Ceux-ci s’empresseraient en effet de venir secourir les victimes de l’agression. Si, en revanche, les Perses arrivaient d’abord ici, aucun des autres Grecs n’oserait s’attirer leur hostilité déclarée en portant secours aux Athéniens.
+
+Voilà donc ce que pensaient les Perses. Nos ancêtres, eux, connaissaient les dangers de la guerre autrement que par le raisonnement et estimaient qu’une mort glorieuse laisse un souvenir impérissable des exploits accomplis. Ils ne redoutèrent pas le nombre de leurs adversaires et se fièrent plutôt à leur propre courage.
+
+Honteux de la présence des barbares sur leur territoire, ils n’attendirent ni que leurs alliés l’apprennent ni qu’ils leur viennent en aide. Ils estimaient n’avoir à remercier personne de leur salut. À leurs yeux, les autres Grecs devaient, eux, savoir gré aux Athéniens de les avoir sauvés.
+
+#### Points de langue
+
+- **L’expédition (§ 21).** Avec le datif, ἀγαπάω signifie ici « se contenter ». L’infinitif futur moyen δουλώσεσθαι a un sens actif. Une myriade vaut 10 000. Cinquante myriades font donc 50 × 10 000 = 500 000 hommes.
+- **Le débarquement (§ 21).** La note donne « les généraux perses » comme sujet d’ἀπέβησαν (« débarquèrent »). Le participe ἡγησάμενοι se rapporte à eux et commande l’infinitif futur ἄρξειν. Le groupe désignant Athènes est le complément des deux verbes de l’hypothèse. Les adjectifs ἑκοῦσαν et ἄκουσαν s’accordent avec ce groupe et indiquent le consentement ou le refus de la cité.
+- **Le choix du moment (§ 21).** Τοὺς Ἕλληνας est le sujet d’εἶναι. La particule ἄν donne à l’infinitif une valeur de potentiel et οὕτως annonce la condition introduite par εἰ. Celle-ci va jusqu’à ποιήσαιντο. Elle contient un génitif absolu qui décrit les divisions de la Grèce, suivi de l’interrogative qui en précise l’objet.
+- **Les deux hypothèses perses (§ 22).** Dans la première, les Perses auraient à combattre deux groupes, les habitants de l’autre cité et les Athéniens. Les Athéniens sont le sujet d’ἥξουσι et le participe futur βοηθήσοντες indique le but de leur venue. Dans la seconde, « ici » désigne Athènes. Les autres Grecs sont le sujet à l’accusatif de τολμήσειν et le restent pour l’action exprimée par καταθέσθαι, dont φανερὰν ἔχθραν est le complément d’objet. Le pronom dans πρὸς ἐκείνους désigne cette fois les Perses.
+- **Le courage des ancêtres (§ 23).** Dans l’infinitive qui suit νομίζοντες, « une mort glorieuse » est le sujet et « un souvenir impérissable » est le complément d’objet. Ἀθάνατον s’accorde avec λόγον. La traduction comprend τῶν ἀγαθῶν comme un neutre pluriel et rattache la négation de οὐ λογισμῷ à la manière dont les ancêtres connaissent les dangers.
+- **Les alliés et le salut (§ 23).** Τοὺς συμμάχους est le sujet des deux infinitifs πυθέσθαι et βοηθῆσαι. L’expression χάριν εἰδέναι signifie « savoir gré ». Dans le dernier membre de phrase, le grec sous-entend qu’il faut savoir gré, avec les autres Grecs pour sujet et les Athéniens pour destinataires de la reconnaissance.
+
+> [!JURY]
+> Le jury a accepté deux portées de la négation dans οὐ λογισμῷ εἰδότες et les lectures neutre et masculine de τῶν ἀγαθῶν. Il insiste aussi sur la correction du français, notamment les accords et les conjugaisons. [Rapport du jury, p. 4](https://www.ens-lyon.fr/sites/default/files/2023-11/Grec-2023.pdf#page=4)
 
 ## Rappel de cours — L’accusatif et l’infinitif
 
@@ -45,4 +70,4 @@ Le verbe de déclaration φημί introduit une proposition infinitive. Quand ce
 
 ## Bilan
 
-À la relecture, remplacer mentalement chaque pronom par son référent. Dans l’exercice, **Alcibiade fait l’éloge de Socrate**, puis **Socrate ressemble à Marsyas**. Ce contrôle permet de repérer une inversion de sens même lorsque le français paraît naturel.
+À la relecture, remplacer mentalement chaque pronom par son référent. Dans la version, les Perses envisagent l’attaque et les Athéniens viendraient au secours de la cité attaquée. Dans l’exercice, **Alcibiade fait l’éloge de Socrate**, puis **Socrate ressemble à Marsyas**. Ce contrôle permet de repérer une inversion de sens même lorsque le français paraît naturel.
