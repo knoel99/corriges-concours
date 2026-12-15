@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Architecture et Construction - Nouvelle Calédonie - 2023 2023 · Corrigé
+# Bac technologique STI2D — Architecture et construction — Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -82,7 +84,7 @@ $$
 
 #### Solution
 
-Avec le nombre théorique $N_{\mathrm{th}}$ de 1 384 sacs fourni par le sujet, la majoration de taux $t$ vaut
+Avec le nombre théorique $N_{\mathrm{th}}$ de 1 384 sacs fourni par le sujet, le nombre de sacs après une majoration de taux $t$ vaut
 
 $$
 N = N_{\mathrm{th}}(1+t)
@@ -247,7 +249,7 @@ $$
 
 **La donnée 0x11 commande la fermeture de la trappe des sacs orange** d'après DT6. Pour la chaîne 3, cela correspond au bloc 3.1. Cette fermeture empêche le sac bleu de tomber dans le bac orange. L'ordre d'ouverture de la trappe bleue serait 0x03.
 
-Le débit est conforme, la parité est paire et l'octet décodé correspond à une commande attendue. **La transmission est cohérente sur l'exemple étudié.** La parité permet de détecter une altération isolée parmi les bits de données et de parité. Un nombre pair d'inversions dans ces bits conserve la parité.
+Le débit est conforme et l'octet décodé correspond à une commande attendue. **La transmission est cohérente sur l'exemple étudié.** Le DR3 permet de calculer le bit de parité attendu, mais laisse sa valeur reçue inconnue. La parité permet de détecter une altération isolée parmi les bits de données et de parité. Un nombre pair d'inversions dans ces bits conserve la parité.
 
 ## Partie 4 — Les intérêts économiques et environnementaux des panneaux photovoltaïques sont-ils justifiés ?
 
