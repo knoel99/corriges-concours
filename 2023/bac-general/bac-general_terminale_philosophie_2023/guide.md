@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de philosophie du 14 juin 2023 dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat traite **un seul sujet au choix**. L’énoncé propose deux dissertations et une explication de texte, sans limite de mots. Le guidé présente un plan possible pour chacune des trois options.
@@ -69,7 +71,7 @@ On part de décisions sur lesquelles le sujet a une prise effective. L’objecti
 
 - **I.3 — Agir sur les conditions que l’on peut changer**
 
-  Si une personne subordonne son bonheur à l’admiration générale, elle le rend dépendant de réactions qu’elle ne maîtrise que partiellement. Le jugement permet de se demander à quoi on tient dans cette activité une fois mis de côté le classement ou les compliments. On peut alors choisir un objectif auquel ses actes contribuent, par exemple acquérir une compétence.
+  Si une personne subordonne son bonheur à l’admiration générale, elle le rend dépendant de réactions qu’elle ne maîtrise que partiellement. Le musicien peut ainsi se demander ce qui l’attache à la pratique de son instrument une fois mis de côté le classement ou les compliments. On peut alors choisir un objectif auquel ses actes contribuent, par exemple acquérir une compétence.
 
 *Transition.* L’examen des choix permet de réduire certaines causes d’insatisfaction. On peut encore se demander s’il permet de savoir d’avance quelle vie nous satisfera.
 
@@ -140,7 +142,7 @@ On part de décisions sur lesquelles le sujet a une prise effective. L’objecti
 
 **Introduction**
 
-On peut consacrer plusieurs soirées à répéter un morceau difficile et trouver dans cette activité une satisfaction que le plaisir immédiat de se distraire n’aurait pas procurée. Le jugement intervient ici pour rapporter un effort présent à un bien dont on reconnaît la valeur. Le bonheur désigne une satisfaction qui engage l’ensemble d’une vie ou de la manière dont on la mène. Il peut donc comprendre des efforts et des peines. Dire qu’il est affaire de raison, c’est demander si notre capacité à examiner nos désirs et à délibérer suffit à nous rendre heureux, ou si elle contribue seulement à une vie heureuse. La difficulté vient de ce qu’il faut choisir comment vivre avant même de savoir tout ce qui nous rendra heureux. Si la raison nous aide à ordonner nos désirs, jusqu’où peut-elle déterminer le bonheur quand celui-ci dépend aussi de ce que nous éprouvons et de ce qui nous arrive ? Le jugement permet d’abord de conduire sa vie en considérant ses désirs dans la durée. Les limites de la prévision obligent ensuite à préciser ce que la réflexion peut accomplir dans une vie dont une partie nous échappe.
+On peut consacrer plusieurs soirées à répéter un morceau difficile et trouver dans cette activité une satisfaction que le plaisir immédiat de se distraire n’aurait pas procurée. Le jugement intervient ici pour rapporter un effort présent à un bien dont on reconnaît la valeur. Le bonheur désigne une satisfaction qui engage l’ensemble d’une vie ou de la manière dont on la mène. Il peut donc comprendre des efforts et des peines. En demandant si le bonheur est affaire de raison, on cherche à savoir si notre capacité à examiner nos désirs et à délibérer suffit à nous rendre heureux, ou si elle contribue seulement à une vie heureuse. La difficulté vient de ce qu’il faut choisir comment vivre avant même de savoir tout ce qui nous rendra heureux. Si la raison nous aide à ordonner nos désirs, jusqu’où peut-elle déterminer le bonheur quand celui-ci dépend aussi de ce que nous éprouvons et de ce qui nous arrive ? Le jugement permet d’abord de conduire sa vie en considérant ses désirs dans la durée. Les limites de la prévision obligent ensuite à préciser ce que la réflexion peut accomplir dans une vie dont une partie nous échappe.
 
 **Conclusion**
 
@@ -179,7 +181,7 @@ La **paix** peut désigner la cessation de la violence ouverte et la sécurité 
 
 La **justice** concerne ce qui est dû à chacun. Dans ce sujet, elle peut s’exprimer par la reconnaissance de droits égaux, l’examen impartial d’un grief, l’établissement des responsabilités et la réparation d’un tort. La légalité d’une décision désigne sa conformité au droit en vigueur. Sa légitimité demande si l’on peut justifier la règle qui l’autorise. Un ordre peut faire respecter ses lois et donner à certains de bonnes raisons d’en contester le contenu. Ce repère permet d’examiner ce que vaut la sécurité produite par cet ordre.
 
-**Vouloir** désigne le but qu’on poursuit et implique des décisions sur les moyens et obligations qu’on accepte. Une partie peut chercher l’arrêt des combats pour sa sécurité, l’autre parce qu’elle estime ses droits bafoués. La question porte sur l’intention des parties et sur le lien entre le but qu’elles se donnent et les engagements qui lui donnent effet.
+**Vouloir**, c’est se donner une fin et se déterminer à agir pour l’atteindre. Ce choix engage à examiner les moyens à employer et les obligations à accepter. Une partie peut chercher l’arrêt des combats pour sa sécurité, l’autre parce qu’elle estime ses droits bafoués. La question porte sur l’intention des parties et sur le lien entre le but qu’elles se donnent et les engagements qui lui donnent effet.
 
 ### Problématique
 
@@ -190,7 +192,7 @@ La **justice** concerne ce qui est dû à chacun. Dans ce sujet, elle peut s’e
 
 **Quand nous voulons faire cesser la violence, voulons-nous déjà que chacun obtienne ce qui lui est dû, ou cette exigence apparaît-elle lorsque nous cherchons à établir une paix durable et commune ?**
 
-L’urgence de faire cesser les violences rend possible un accord entre des personnes qui jugent différemment les torts et leurs remèdes. Toutefois, un peuple ou une partie de la population qui demeure à la merci d’une autre a des raisons de douter de la sécurité que l’accord promet. La tension concerne aussi l’ordre des décisions. La sécurité permet de rouvrir la discussion sur les torts, et la possibilité de les faire examiner aide à consolider cette sécurité.
+L’urgence de faire cesser les violences rend possible un accord entre des personnes qui jugent différemment les torts et leurs remèdes. Toutefois, si l’une des parties demeure à la merci de l’autre, elle a des raisons de douter de la sécurité que l’accord promet. La tension concerne aussi l’ordre des décisions. La sécurité permet de rouvrir la discussion sur les torts, et la possibilité de les faire examiner aide à consolider cette sécurité.
 
 Une variante pourrait demander si une paix dans laquelle certains n’ont aucun recours peut être voulue par tous. Elle devrait préciser la notion de consentement quand les personnes manquent de moyens sûrs pour contester ce qui leur est imposé.
 
@@ -242,7 +244,7 @@ L’accord qui met fin à la violence permet d’isoler les motifs pour lesquels
 
 - **II.3 — Donner une voie à l’expression du désaccord**
 
-  Supposons que deux personnes revendiquent le même bien. Si l’une décide à partir de son seul intérêt et avec ses propres moyens de contrainte, la décision demeure celle d’une des parties. Une instance de règlement peut entendre les raisons des deux parties et motiver une décision qui leur est opposable. Même si l’une reste en désaccord, elle a pu faire valoir sa prétention dans un cadre sûr. C’est la possibilité de traiter ainsi un conflit qui fait de l’exigence de justice une condition de la paix en un sens durable.
+  Supposons que deux personnes revendiquent le même bien. Si l’une décide à partir de son seul intérêt et avec ses propres moyens de contrainte, la décision demeure celle d’une des parties. Une instance de règlement peut entendre les raisons des deux parties et motiver une décision qui leur est opposable. Même si l’une reste en désaccord, elle a pu faire valoir sa prétention dans un cadre sûr. C’est la possibilité de traiter ainsi un conflit qui fait de l’exigence de justice une condition d’une paix durable et commune.
 
 *Transition.* Le droit rend possible la prise en charge des différends. Le passage d’un conflit à un ordre de droit soulève à son tour la question du délai et des moyens d’une réparation.
 
@@ -264,9 +266,9 @@ L’accord qui met fin à la violence permet d’isoler les motifs pour lesquels
 
   La Commission vérité et réconciliation instituée par la loi sud-africaine de 1995 offre un exemple de choix entre des exigences difficiles à satisfaire ensemble. Une amnistie individuelle pouvait être accordée pour certains actes liés à un objectif politique à condition, notamment, que les faits pertinents soient pleinement divulgués. Cette procédure peut contribuer à rendre publics des faits et à faire entendre des victimes. L’amnistie retire à la justice pénale la possibilité de sanctionner les actes qu’elle couvre. Là se trouve la difficulté à exposer. La reconnaissance du tort et la sanction de son auteur répondent à deux demandes différentes de justice. On peut discuter la place donnée à chacune au cours d’une transition, et identifier qui supporte le coût de l’accord.
 
-- **III.3 — Formuler l’engagement impliqué par une paix durable**
+- **III.3 — Formuler l’engagement impliqué par une paix durable et commune**
 
-  S’engager pour un ordre durable implique d’accepter des recours et des règles qui s’appliquent également lorsque leurs effets nous déplaisent. Des désaccords sur les réparations et les sanctions peuvent demeurer après l’établissement des faits. La possibilité de les faire entendre et de les réexaminer permet de maintenir ce désaccord dans un cadre commun.
+  S’engager pour une paix dont chacun puisse durablement bénéficier implique d’accepter des recours et des règles qui s’appliquent également lorsque leurs effets nous déplaisent. Des désaccords sur les réparations et les sanctions peuvent demeurer après l’établissement des faits. La possibilité de les faire entendre et de les réexaminer permet de les traiter dans un cadre commun.
 
 > [!METHODE]
 > Pour exploiter un exemple historique, isolez une décision précise et formulez le point qu’elle établit. Dans le cas sud-africain, la condition de divulgation et les effets de l’amnistie permettent d’évaluer le compromis du point de vue de la vérité et de la sanction.
@@ -293,7 +295,7 @@ Les personnes qui demandent la fin d’un affrontement peuvent s’accorder sur 
 
 **Conclusion**
 
-**On peut vouloir l’arrêt des violences pour des motifs de sécurité. Vouloir une paix que chacun puisse partager engage en outre à reconnaître des droits réciproques et à instituer des voies de règlement des torts.** Paix et justice demeurent deux fins dont les exigences peuvent entrer en tension. La paix durable dépend de la possibilité de traiter cette tension dans un cadre commun où chacun peut demander justice.
+**On peut vouloir l’arrêt des violences pour des motifs de sécurité. Vouloir une paix que chacun puisse partager engage en outre à reconnaître des droits réciproques et à instituer des voies de règlement des torts.** Paix et justice demeurent deux fins dont les exigences peuvent entrer en tension. La durée d’une telle paix dépend de la possibilité de traiter cette tension dans un cadre commun où chacun peut demander justice.
 
 ### Pièges à éviter
 
