@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité du 11 mai 2022 dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit **une dissertation ou une épreuve composée**, A ou B, et indique son choix sur sa copie.
@@ -117,7 +119,7 @@ L’accumulation du travail et du capital est une source importante de croissanc
 > Précisez le dénominateur de chaque indicateur. Le taux d’investissement du document 3 est rapporté à la valeur ajoutée des entreprises non financières. La part de la dépense d’éducation du document 4 est rapportée au PIB. Une comparaison des pourcentages exige de tenir compte de ces bases différentes.
 
 > [!PIEGE]
-> La productivité du travail augmente, par exemple, quand un salarié dispose de machines plus nombreuses. La PGF renseigne sur l’efficacité de la combinaison, une fois prises en compte les contributions mesurées du travail et du capital. Nommez la grandeur adaptée au mécanisme que vous décrivez.
+> La productivité horaire du travail augmente, par exemple, si des machines supplémentaires permettent à un salarié de produire davantage dans le même temps. La PGF renseigne sur l’efficacité de la combinaison, une fois prises en compte les contributions mesurées du travail et du capital. Nommez la grandeur adaptée au mécanisme que vous décrivez.
 
 ## Épreuve composée — Sujet A
 
@@ -226,7 +228,7 @@ L’intégration sociale désigne le fait de trouver une place dans la société
 
 Le chômage peut affaiblir l’intégration parce qu’il prive de l’activité professionnelle et de certains liens qui l’accompagnent. Dans le document 3, le dénominateur du taux de chômage est la population active. En France hors Mayotte, environ 3,5 % des actifs sont au chômage en 1975 et environ 8 % en 2020. La courbe connaît des variations, avec des périodes où le taux dépasse 10 %. Quand une personne perd son emploi, ses ressources diminuent souvent, y compris lorsqu’elle est indemnisée. Elle peut devoir renoncer à des activités ou reporter des projets. La perte des contacts réguliers avec un collectif de travail et la difficulté à se définir par un statut professionnel peuvent aussi fragiliser ses liens sociaux. Plus la situation se prolonge, plus la reprise d’un emploi peut être difficile, notamment lorsque le réseau professionnel se réduit.
 
-La précarisation d’une partie des emplois peut affaiblir à son tour la stabilité économique et relationnelle. D’après le document 2, la part des CDD et celle de l’intérim dans l’emploi total montent respectivement de 4,1 % à 9,1 % et de 0,4 % à 2,4 % entre 1982 et 2019. La succession de contrats courts et de périodes sans emploi rend les revenus moins prévisibles et peut rendre plus difficile l’accès au logement. Les changements fréquents de lieu de travail limitent aussi les occasions de tisser des liens durables. Le temps partiel représente 18,1 % de l’emploi en 2019, contre 9,4 % en 1982. S’il est subi, il peut réduire le revenu mensuel et la possibilité d’être autonome financièrement. La part des CDI reste majoritaire, à 74,6 % en 2019. L’affaiblissement du lien à l’emploi concerne donc certaines trajectoires.
+La précarisation d’une partie des emplois peut affaiblir à son tour la stabilité économique et relationnelle. D’après le document 2, la part des CDD et celle de l’intérim dans l’emploi total montent respectivement de 4,1 % à 9,1 % et de 0,4 % à 2,4 % entre 1982 et 2019. La succession de contrats courts et de périodes sans emploi rend les revenus moins prévisibles et peut rendre plus difficile l’accès au logement. Si les interruptions se prolongent, le salarié peut ne pas avoir travaillé assez longtemps sur la période de référence pour bénéficier de l’assurance chômage. Les changements fréquents de lieu de travail limitent aussi les occasions de tisser des liens durables. Le temps partiel représente 18,1 % de l’emploi en 2019, contre 9,4 % en 1982. S’il est subi, il peut réduire le revenu mensuel et la possibilité d’être autonome financièrement. La part des CDI reste majoritaire, à 74,6 % en 2019. L’affaiblissement du lien à l’emploi concerne donc certaines trajectoires.
 
 La polarisation est une transformation de la structure de l’emploi. Selon Gregory Verdugo, dans le document 1, les technologies numériques se substituent surtout au travail humain dans les tâches routinières, fréquentes dans des postes intermédiaires. Des professions fortement qualifiées qui reposent sur des tâches abstraites non routinières bénéficient des nouveaux outils. Une partie des emplois faiblement payés repose sur des tâches manuelles non routinières, pour lesquelles les machines sont moins facilement substituables au travail humain. L’emploi peut donc se développer aux deux extrémités de la distribution et se contracter au milieu. Cette évolution peut accentuer les écarts de salaires et réduire les débouchés intermédiaires pour certains travailleurs. Les effets de l’emploi sur les ressources et les perspectives de ces personnes sont alors plus inégaux.
 

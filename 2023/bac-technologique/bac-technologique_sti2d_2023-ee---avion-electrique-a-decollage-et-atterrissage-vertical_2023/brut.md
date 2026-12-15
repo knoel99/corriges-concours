@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de STI2D, spécialité Énergies et environnement (2023-22-EE), étudie l’avion électrique à décollage et atterrissage vertical e-hang 216 lors d’une mission de secours. Les questions 1 à 5 portent sur le développement durable, la sustentation, le dimensionnement des moteurs et la transmission vidéo. Les questions 6 à 10 exploitent une simulation pour déterminer l’autonomie du retour avec une personne secourue à bord.

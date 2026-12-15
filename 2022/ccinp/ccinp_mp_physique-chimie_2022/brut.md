@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique-Chimie de la filière MP (MP2PC), session 2022 : durée 4 h, calculatrices autorisées. Le sujet s'articule autour de la première sortie extravéhiculaire d'Alexeï Leonov (18 mars 1965, vaisseau Voskhod-2) et comporte **neuf parties indépendantes**, pour **21 questions** (Q1 à Q21, avec sous-questions) :
@@ -15,8 +17,6 @@
 - **Parties VIII–IX** (chimie) : combustion du méthane et thermokarst (Q17), diamant, nickel, cristallographie et procédé Mond (Q18–Q21).
 
 Notions mobilisées : mécanique du point en référentiel non galiléen, gravitation képlérienne, équation de fusée, loi des aires ; conduction thermique (loi de Fourier) et diffusion thermique ; électromagnétisme dans un plasma, relation de dispersion, réseaux d'antennes ; thermochimie (enthalpies de formation, combustion), équilibres chimiques et loi de van't Hoff, changements d'état, cristallographie CFC.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR des figures ; les figures 3 à 8 (orbite, relevés de positions, trajectoires, réseau d'antennes, sol) sont des images sans texte. Pour les questions qui s'y appuient (Q6, Q8, Q9, Q11g, Q12), la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée.
 
 ## Partie I — Préparation des cosmonautes
 
@@ -33,6 +33,8 @@ avec $\vec{g_0}$ champ de pesanteur terrestre, de norme $g_0 = 9{,}81\ \mathrm{m
 
 $$\vec{F}_{ie} = -m\,\vec{\Upsilon}_e$$
 
+Pour un point fixe dans un référentiel tournant, la même expression s'applique avec l'accélération d'entraînement locale. La force de Coriolis est alors nulle.
+
 **Poids apparent.** Dans R′, on définit le poids apparent comme la résultante du poids et de la force d'inertie d'entraînement :
 
 $$\vec{P}_{\mathrm{app}} = \vec{P} + \vec{F}_{ie} = m\left(\vec{g_0} - \vec{\Upsilon}_e\right)$$
@@ -48,7 +50,7 @@ $$\vec{F}_{ic} = m\,\omega^2 r\,\vec{u}_r$$
 
 (opposée à l'accélération d'entraînement $-\omega^2 r\,\vec{u}_r$).
 
-**Poids apparents extrêmes.** Sur la balançoire (centre de masse à r = 2 m de l'axe), le poids apparent est $\vec{P}_{\mathrm{app}} = m\vec{g_0} + m\omega^2 r\,\vec{u}_r$. Sa norme est maximale en bas de la trajectoire ($\vec{u}_r$ colinéaire à $\vec{g_0}$) :
+**Poids apparents extrêmes.** Sur la balançoire (centre de masse à r = 2 m de l'axe), le poids apparent est $\vec{P}_{\mathrm{app}} = m\vec{g_0} + m\omega^2 r\,\vec{u}_r$. Sa norme est maximale en bas de la trajectoire ($\vec{u}_r$ de même sens que $\vec{g_0}$) :
 
 $$P_{\mathrm{app,max}} = m\left(g_0 + \omega^2 r\right)$$
 
@@ -69,7 +71,7 @@ $$\boxed{\omega = \sqrt{\frac{3g_0}{r}} = \sqrt{\frac{3\times 9{,}81}{2}} \appro
 
 **a)** Pendant la manœuvre parabolique, la résultante des forces utiles s'exerçant sur l'avion se réduit à son poids (la poussée des réacteurs compense la traînée) : son accélération dans le référentiel terrestre est $\vec{g_0}$. Dans le référentiel de l'avion, la force d'inertie $-m\vec{g_0}$ compense exactement le poids : le poids apparent y est nul, d'où l'**apesanteur** ressentie à bord.
 
-**b)** La portion parabolique est la parabole de chute libre de même sommet. En notant $V_0 = 685\ \mathrm{km\cdot h^{-1}} = 190{,}3\ \mathrm{m\cdot s^{-1}}$ et $\alpha = 50°$ l'inclinaison de la vitesse au début du mouvement parabolique, le sommet est atteint après $t_s = V_0\sin\alpha/g_0$ ; la parabole étant symétrique par rapport à son sommet, la durée totale d'apesanteur (même altitude en entrée et en sortie de la parabole) vaut
+**b)** La portion parabolique est la parabole de chute libre de même sommet. En notant $V_0 = 685\ \mathrm{km\cdot h^{-1}} = 190{,}3\ \mathrm{m\cdot s^{-1}}$ et $\alpha = 50°$ l'inclinaison de la vitesse au début du mouvement parabolique, le sommet est atteint après $t_s = V_0\sin\alpha/g_0$ ; en supposant les deux extrémités de la phase de chute libre symétriques par rapport à la verticale du sommet, la durée d'apesanteur vaut
 
 $$\Delta t = \frac{2V_0\sin\alpha}{g_0}$$
 
@@ -86,7 +88,7 @@ Les distances au foyer (centre C de la Terre) sont $r_{\min} = R_T + 167\ \mathr
 
 $$\boxed{a = \frac{6537 + 6845}{2} = 6691\ \mathrm{km} \approx 6{,}69\times10^{6}\ \mathrm{m}}$$
 
-Par la suite, on assimile l'orbite au cercle de rayon a. Avec $GM_T = g_0R_T^2$, la vitesse circulaire vaut
+Par la suite, on assimile l'orbite au cercle de rayon a. La projection radiale du principe fondamental de la dynamique donne $v^2/a=GM_T/a^2$. Avec $GM_T = g_0R_T^2$, la vitesse circulaire vaut
 
 $$v = \sqrt{\frac{g_0R_T^2}{a}}$$
 
@@ -105,7 +107,7 @@ $$\boxed{T = \frac{2\pi\times 6{,}691\times10^{6}}{7{,}713\times10^{3}} \approx 
 
 $$\Delta E = E_{\mathrm{orb}} - E_{\mathrm{sol}} = mg_0R_T\left(1 - \frac{R_T}{2a}\right) - \frac{1}{2}m\omega_T^2R_T^2\cos^2\lambda$$
 
-Avec $\lambda = 45°57′53″$ (soit $\cos\lambda \approx 0{,}695$) et $m = 1000$ kg :
+Avec $\lambda = 45^\circ 57^{\prime}53^{\prime\prime}$ (soit $\cos\lambda \approx 0{,}695$) et $m = 1000$ kg :
 
 $$\boxed{\Delta E \approx 1000\times 9{,}81\times 6{,}37\times10^{6}\times\left(1 - \frac{6370}{13382}\right) - \frac{1000}{2}\times(7{,}29\times10^{-5}\times 6{,}37\times10^{6}\times 0{,}695)^2 \approx 3{,}27\times10^{10}\ \mathrm{J}}$$
 
@@ -118,7 +120,7 @@ Le vaisseau est visible de B tant qu'il est au-dessus de l'horizon de B. À l'ap
 
 $$\cos\varphi = \frac{CB}{CA} = \frac{R_T}{a}$$
 
-Le vaisseau décrit l'arc ADA, d'angle au centre $2\varphi$, à la vitesse angulaire $2\pi/T$. La durée de visibilité $\theta$ vérifie donc
+Le vaisseau décrit l'arc AQD, d'angle au centre $2\varphi$, à la vitesse angulaire $2\pi/T$. La durée de visibilité $\theta$ vérifie donc
 
 $$\frac{\theta}{T} = \frac{2\varphi}{2\pi} = \frac{\arccos(R_T/a)}{\pi}$$
 
@@ -133,15 +135,17 @@ On oriente l'axe vertical ascendant. Le PFD appliqué à la fusée (système ouv
 
 $$m\frac{\mathrm{d}v}{\mathrm{d}t} = -mg_0 - u\frac{\mathrm{d}m}{\mathrm{d}t}$$
 
-(équation (1) de l'énoncé, à la convention de signe sur v près).
+C'est l'équation (1) de l'énoncé.
 
-**a)** Au décollage, $v = 0$ et il faut $\mathrm{d}v/\mathrm{d}t \geq 0$, soit
+**a)** Au départ, $v(0)=0$. Pour avoir une accélération initiale strictement positive, la poussée doit dépasser le poids initial, soit
 
-$$-u\frac{\mathrm{d}m}{\mathrm{d}t}\Big|_{0} \geq m_0 g_0$$
+$$-u\frac{\mathrm{d}m}{\mathrm{d}t}\Big|_{0} > m_0 g_0$$
 
-Le débit massique doit donc dépasser
+Le débit massique éjecté $D=-\mathrm{d}m/\mathrm{d}t$ doit donc dépasser le seuil
 
-$$\boxed{D_{\min} = \frac{m_0g_0}{u} = \frac{(30+90)\times10^{3}\times 9{,}81}{3000} \approx 3{,}9\times10^{2}\ \mathrm{kg\cdot s^{-1}}}$$
+$$\boxed{D_{\min}=\frac{m_0g_0}{u}=392{,}4\ \mathrm{kg\cdot s^{-1}}}$$
+
+À l'égalité, l'accélération initiale est nulle. Avec les données de b), $D=\alpha m_{\mathrm{comb}}=450\ \mathrm{kg\cdot s^{-1}}$, ce qui permet le décollage.
 
 **b)** Phase 1 (combustion, $0 \leq t \leq t_1 = 1/\alpha$, avec $m(t) = m_0 - m_{\mathrm{comb}}\alpha t$ et $\mathrm{d}m/\mathrm{d}t = -\alpha m_{\mathrm{comb}}$) :
 
@@ -169,55 +173,75 @@ $$\boxed{t_2 = t_1 + \frac{v_1}{g_0} = 200 + \frac{2197}{9{,}81} \approx 424\ \m
 
 Théorème de l'énergie cinétique entre $t_1$ et $t_2$ (seul le poids travaille) :
 
-$$\frac{1}{2}Mv^2(t_2) - \frac{1}{2}Mv_1^2 = -Mg(H - h)$$
+$$\frac{1}{2}Mv^2(t_2) - \frac{1}{2}Mv_1^2 = -Mg_0(H - h)$$
 
 Comme $v(t_2) = 0$, il vient $H = h + \dfrac{v_1^2}{2g_0}$ :
 
 $$\boxed{H = 126\,541 + \frac{(2197)^2}{2\times 9{,}81} \approx 3{,}73\times10^{5}\ \mathrm{m} \approx 373\ \mathrm{km}}$$
 
-**Discussion de l'hypothèse d'uniformité du champ de pesanteur** : à 373 km d'altitude, $g = g_0\left(\dfrac{R_T}{R_T+H}\right)^2 \approx 8{,}8\ \mathrm{m\cdot s^{-2}}$, soit environ 10 % de moins que $g_0$ ; en phase 2, l'hypothèse sous-estime donc H d'environ 10 % (les frottements atmosphériques, négligés ici, joueraient en sens inverse). L'ordre de grandeur reste correct.
+**Discussion de l'hypothèse d'uniformité du champ de pesanteur** : à 373 km d'altitude, $g = g_0\left(\dfrac{R_T}{R_T+H}\right)^2 \approx 8{,}8\ \mathrm{m\cdot s^{-2}}$, soit environ 11 % de moins que $g_0$.
 
-**d)** h ≈ 127 km et H ≈ 373 km encadrent les altitudes de l'orbite réelle (167–475 km, altitude moyenne 321 km) : la fusée atteint bien le domaine de l'orbite. La durée entre le départ et la mise sur orbite est de l'ordre de $t_2 \approx 424$ s, soit **environ 7 minutes**, à comparer à la période de révolution $T \approx 1{,}51$ h.
+À $h$ et $v_1$ fixés, le modèle uniforme surestime le freinage gravitationnel et sous-estime donc $H$. L'écart relatif sur $g$ au sommet ne mesure pas directement l'erreur sur $H$. L'ordre de grandeur reste correct.
+
+**d)** La combustion s'achève à $h\simeq127\ \mathrm{km}$, sous le périgée (167 km). Le sommet $H\simeq373\ \mathrm{km}$ dépasse l'altitude de l'orbite circulaire équivalente (321 km) et reste sous l'apogée (475 km). La montée prend quelques centaines de secondes ($t_2\simeq424\ \mathrm{s}$, soit **environ 7 min** jusqu'au sommet). C'est un ordre de grandeur du délai de mise en orbite. Le tir vertical seul ne permet aucune satellisation, car il manque la vitesse tangentielle de $7{,}71\ \mathrm{km\cdot s^{-1}}$ calculée en Q4.
 
 ### Q8
 #### Solution
 
-**Première proposition (sortie commencée à la fin de la première orbite).** La fenêtre de la figure 4 (8 h 30 – 8 h 50) dure environ 20 min, très inférieure à la période $T \approx 1{,}51$ h (Q4) : la sortie s'inscrit donc dans une seule orbite. La phase de montée durant environ 7 min (Q7d), la sortie commence moins d'une période après la fin de la montée : elle a bien lieu pendant la première orbite. **Proposition confirmée.**
+**Première proposition.** La figure 4 situe le lancement le 18 mars à 7 h 00 TU et le début de la sortie à 8 h 30 TU. En retranchant les quelque 7 min de montée (Q7d), on obtient $90-7=83$ min en orbite, soit $83/90{,}8\simeq0{,}91$ tour (Q4). La sortie débute donc bien **vers la fin de la première orbite**.
 
-**Seconde proposition (manœuvres de retour après une quinzaine de tours).** En divisant l'écart entre les relevés de la figure 4 (sortie) et ceux de la figure 5 (dernière orbite) par la période $T \approx 1{,}51$ h, on trouve environ 15 révolutions. **Proposition confirmée** (cohérent avec une durée totale de mission d'environ 26 h, soit 26/1,51 ≈ 17 orbites).
-
-*Limite* : les figures 4 et 5 sont des images non OCRisées ; les heures exactes de lancement n'y sont pas lisibles en texte. Le contrôle repose sur les ordres de grandeur déductibles du texte (20 min ≪ T ; écart fig. 5 − fig. 4 ≈ 15 T).
+**Seconde proposition.** Le 19 mars, la figure 5 signale les premiers ordres de descente manuelle vers 7 h 15 TU. Depuis le début de la sortie, il s'est écoulé 22 h 45 min, soit $1365/90{,}8\simeq15{,}0$ tours. Depuis la mise en orbite, vers 7 h 07 la veille, on compte $1448/90{,}8\simeq15{,}9$ tours. **Une quinzaine de tours** est donc un bon ordre de grandeur. Le rétrofreinage lui-même intervient plus tard, vers 8 h 35 TU.
 
 ## Partie III — Début de la sortie
 
 ### Q9
 #### Solution
 
-Le surcroît de vitesse $\vec{v_0}$ est orthogonal à la trajectoire, donc radial : il ne modifie pas la composante orthoradiale de la vitesse. Le moment cinétique par unité de masse du capuchon est donc celui du vaisseau :
+Le surcroît de vitesse $\vec{v_0}$ est dans le plan orbital et orthogonal à la trajectoire, donc radial : il ne modifie pas la composante orthoradiale de la vitesse. Le moment cinétique par unité de masse du capuchon est donc celui du vaisseau :
 
-$$h_{\mathrm{cap}} = a\,v_c = h_{\mathrm{vaisseau}} = \sqrt{GM_Ta}$$
+$$h_{\mathrm{cap}}=h_{\mathrm{vaisseau}}=a\,v_c$$
 
-Par la **loi des aires**, les deux corps balaient des aires égales pendant des temps égaux (même vitesse aréolaire $h/2$). Le capuchon décrit une ellipse de paramètre $p = h^2/GM_T = a$, qui recoupe le cercle décrit par le vaisseau (les deux trajectoires fermées passent par le point de départ et par le point diamétralement opposé). À l'ordre 1 en $v_0$ (surplus « très léger »), cette ellipse a le même grand axe et la même période que le cercle : après une révolution — temps T pendant lequel le vaisseau a balayé l'aire $\pi a^2$ de son orbite et est revenu à son point de départ —, le capuchon a balayé la même aire et se retrouve à la position du vaisseau (dans le référentiel tournant du vaisseau, la trajectoire relative du capuchon est une ellipse fermée parcourue en une période).
+Par la **loi des aires**, les deux corps ont la même vitesse aréolaire $h/2$, où $h=a\,v_c=\sqrt{GM_Ta}$. Le rapport de leurs périodes est donc celui des aires de leurs orbites. Il reste à comparer ces aires.
 
-$$\boxed{\text{Le cosmonaute peut récupérer le capuchon, après environ une révolution.}}$$
+Posons $\varepsilon=v_0/v_c\ll1$ avec $v_c^2=GM_T/a$. L'énergie mécanique par unité de masse du capuchon vaut $(v_c^2+v_0^2)/2-GM_T/a$. Aux distances extrêmes $r_-$ et $r_+$, la vitesse est purement orthoradiale, de norme $h/r$. La conservation de l'énergie donne
+
+$$\frac{h^2}{2r^2}-\frac{GM_T}{r}=-\frac{v_c^2}{2}(1-\varepsilon^2)$$
+
+En divisant par $v_c^2/2$, on obtient $(a/r-1)^2=\varepsilon^2$, donc $r_-=a/(1+\varepsilon)$ et $r_+=a/(1-\varepsilon)$.
+
+Le demi-grand axe vaut $a'=(r_++r_-)/2=a/(1-\varepsilon^2)$. À l'une des extrémités du petit axe, les distances aux deux foyers sont égales et leur somme vaut $2a'$. Chacune vaut donc $a'$. Par Pythagore, avec $b'$ le demi-petit axe, $b'^2=a'^2-[(r_+-r_-)/2]^2=r_+r_-$.
+
+La surface délimitée par l'ellipse se déduit du disque unité par deux dilatations de facteurs $a'$ et $b'$. Il vient donc
+
+$$\frac{T_{\mathrm{cap}}}{T}=\frac{\pi a'b'}{\pi a^2}=(1-\varepsilon^2)^{-3/2}\simeq 1+\frac32\varepsilon^2$$
+
+Quand le capuchon repasse au point de lâcher, le vaisseau ne l'a dépassé que d'un arc de longueur $2\pi a(T_{\mathrm{cap}}/T-1)\simeq3\pi a\varepsilon^2$. **La récupération est donc possible après environ un tour si l'impulsion est assez faible pour que cet écart reste à portée.** Le retour simultané n'est exact qu'au premier ordre.
 
 ## Partie IV — Difficultés du retour dans le vaisseau
 
 ### Q10
 #### Solution
 
-**a)** L'équilibre $\mathrm{N_2,dissous} \rightleftharpoons \mathrm{N_2,gaz}$ s'écrit, en solution diluée, avec $K°(T) = \dfrac{p_{\mathrm{N_2}}/p°}{c_{\mathrm{N_2,dissous}}/c°}$. On en tire la loi de Henry $c = c°\,\dfrac{p_{\mathrm{N_2}}}{K°p°}$. À 37 °C, $K° = 1640$ : le sang, saturé sous la pression initiale du scaphandre (pression partielle de N₂ voisine de 0,79 bar), contient une concentration de N₂ dissous bien supérieure à la solubilité d'équilibre sous 270 hPa ($p_{\mathrm{N_2}} \approx 0{,}79\times 0{,}27 \approx 0{,}21$ bar, solubilité divisée par 1000/270 ≈ 3,7). Le sang est en **sursaturation** : le diazote dissous dégaze et forme des bulles dans les vaisseaux et les tissus — c'est la **maladie de décompression**, d'autant plus grave que la baisse de pression est rapide.
+**a)** Pour l'équilibre $\mathrm{N_2(dissous)}\rightleftharpoons\mathrm{N_2(g)}$ en solution diluée, $K^\circ=(p_{\mathrm{N_2}}/p^\circ)/(c_{\mathrm{N_2}}/c^\circ)$. On en tire la loi de Henry
 
-**b)** À 37 °C, la pression de vapeur saturante de l'eau vaut $P_{\mathrm{sat}} = 60$ hPa. Si la pression dans le scaphandre tombait en dessous de 60 hPa, l'eau liquide de l'organisme (sang, alvéoles pulmonaires) entrerait en ébullition à la température corporelle. La **pressurisation au-dessus de 60 hPa est donc obligatoire** pour éviter l'ébullition des liquides biologiques (à 270 hPa, pas d'ébullition ; mais le problème du diazote dissous subsiste, d'où le risque de la question a).
+$$c_{\mathrm{eq}}=\frac{c^\circ}{K^\circ}\frac{p_{\mathrm{N_2}}}{p^\circ}$$
+
+La pression partielle initiale du diazote n'est pas précisée. Supposons par exemple le sang initialement à l'équilibre avec de l'air à 1 bar, soit $p_{\mathrm{N_2}}\simeq0{,}79\ \mathrm{bar}$. Avec $K^\circ=1640$, $p^\circ=1\ \mathrm{bar}$ et $c^\circ=1\ \mathrm{mol\cdot L^{-1}}$, on trouve $c_i\simeq4{,}8\times10^{-4}\ \mathrm{mol\cdot L^{-1}}$.
+
+Après détente, $p_{\mathrm{N_2}}\leq 0{,}270\ \mathrm{bar}$, donc $c_{\mathrm{eq}}\leq1{,}65\times10^{-4}\ \mathrm{mol\cdot L^{-1}}$. Si la baisse de pression est rapide, le sang n'a pas le temps d'éliminer l'excès de diazote. Cette **sursaturation** peut entraîner la formation de bulles et provoquer la maladie de décompression.
+
+**b)** À 37 °C, la pression de vapeur saturante de l'eau vaut $P_{\mathrm{sat}}=60\ \mathrm{hPa}$. Dans le vide, l'eau des liquides corporels exposés à la pression ambiante entrerait en ébullition à cette température. Il faut donc **maintenir la pression au-dessus de 60 hPa** pour éviter ce phénomène. À 270 hPa, cette condition est satisfaite, même si le risque de dégazage du diazote subsiste.
 
 ## Partie V — Communications entre le vaisseau et le centre terrestre
 
 ### Q11
 #### Solution
 
-**a)** $\vec{E}_{\mathrm{phys}} = E_0\cos(\omega t - kz)\,\vec{e_x}$ est une **onde plane harmonique progressive** : polarisée rectilignement suivant $\vec{e_x}$, se propageant vers les z croissants (forme $\omega t - kz$), de pulsation $\omega$ et de vecteur d'onde $\vec{k} = k\vec{e_z}$, de vitesse de phase $v_\varphi = \omega/k$ (égale à c dans le vide). Le champ magnétique associé est transverse : $\vec{B} = \dfrac{1}{c}\vec{e_z}\wedge\vec{E} = \dfrac{E_0}{c}\cos(\omega t - kz)\,\vec{e_y}$ ; l'onde est TEM ($\vec{E} \perp \vec{B} \perp \vec{e_z}$).
+**a)** $\vec{E}_{\mathrm{phys}} = E_0\cos(\omega t - kz)\,\vec{e_x}$ est une **onde plane harmonique progressive** : polarisée rectilignement suivant $\vec{e_x}$, se propageant vers les z croissants (forme $\omega t - kz$), de pulsation $\omega$ et de vecteur d'onde $\vec{k} = k\vec{e_z}$, de vitesse de phase $v_\varphi = \omega/k$ (égale à c dans le vide).
 
-**b)** PFD sur un électron du plasma, en négligeant le poids et la force magnétique $q\vec{v}\wedge\vec{B}$ (d'ordre $v/c$ devant la force électrique) :
+Le champ magnétique associé est transverse, $\vec B_{\mathrm{phys}}=(k/\omega)\vec e_z\wedge\vec E_{\mathrm{phys}}$ (voir c). Dans le vide, $k/\omega=1/c$. L'onde est transverse électromagnétique (TEM).
+
+**b)** Les ions, beaucoup plus lourds que les électrons, contribuent très peu au courant à cette fréquence. On néglige les collisions sur une période dans ce plasma dilué, ainsi que le poids. On suppose les oscillations faibles et non relativistes. Pour l'onde propagative, le rapport des forces magnétique et électrique est de l'ordre de $vB/E=v/v_\varphi\leq v/c\ll1$. Au premier ordre, le PFD sur un électron s'écrit
 
 $$m_e\frac{\mathrm{d}\vec{v}}{\mathrm{d}t} = -e\vec{E}$$
 
@@ -227,7 +251,7 @@ $$\vec{j} = -\frac{ine^2}{m_e\omega}\vec{E}$$
 
 $$\boxed{\gamma = -\frac{i\,ne^2}{m_e\omega}}$$
 
-**c)** Équations de Maxwell dans le plasma (milieu globalement neutre, $\rho = 0$, $\vec{j} = \gamma\vec{E}$) :
+**c)** On utilise les équations de Maxwell du vide avec les sources du plasma. Pour cette onde transverse, le plasma reste localement neutre ($\rho=0$) et $\vec j=\gamma\vec E$. La constante $\mu_0$ est la perméabilité du vide.
 
 $$\vec{\nabla}\cdot\vec{E} = 0$$
 
@@ -237,11 +261,19 @@ $$\vec{\nabla}\wedge\vec{E} = -\frac{\partial\vec{B}}{\partial t}$$
 
 $$\vec{\nabla}\wedge\vec{B} = \mu_0\varepsilon_0\frac{\partial\vec{E}}{\partial t} + \mu_0\gamma\vec{E}$$
 
-Pour une onde plane $\vec{E} = E_0e^{i(\omega t - kz)}\vec{e_x}$, la structure est $\vec{B} = B_0e^{i(\omega t - kz)}\vec{e_y}$ (onde TEM). En combinant les équations de Maxwell, on obtient la relation de dispersion :
+Avec la convention $e^{i(\omega t-kz)}$, on remplace $\vec\nabla$ par $-ik\vec e_z$ et $\partial_t$ par $i\omega$. Les divergences nulles imposent des champs transverses. Maxwell-Faraday donne
+
+$$\vec B=\frac{k}{\omega}\vec e_z\wedge\vec E=\frac{k}{\omega}E_0e^{i(\omega t-kz)}\vec e_y$$
+
+Ainsi, $\vec E$, $\vec B$ et $\vec e_z$ forment un trièdre direct pour $k>0$ réel. En reportant dans Maxwell-Ampère, on obtient
+
+$$-ik\vec e_z\wedge\vec B=\frac{ik^2}{\omega}\vec E=\left(\frac{i\omega}{c^2}+\mu_0\gamma\right)\vec E$$
+
+D'où, avec $\mu_0\varepsilon_0=1/c^2$,
 
 $$k^2 = \frac{\omega^2}{c^2} - i\omega\mu_0\gamma$$
 
-En injectant l'expression de $\gamma$ :
+Dans le vide sans courant, on retrouve $k=\omega/c$ pour la propagation vers les $z$ croissants. Dans le plasma, en injectant l'expression de $\gamma$ :
 
 $$\boxed{k^2 = \frac{\omega^2 - \omega_c^2}{c^2}}$$
 
@@ -251,7 +283,7 @@ avec $\omega_c^2 = \dfrac{ne^2}{m_e\varepsilon_0} = \left(\dfrac{2\pi c}{\lambda
 
 $$\boxed{\omega_c = \sqrt{\frac{ne^2}{m_e\varepsilon_0}} = \frac{2\pi c}{\lambda_c}}$$
 
-**e)** $\omega > \omega_c$ équivaut à $\dfrac{2\pi c}{\lambda} > \dfrac{2\pi c}{\lambda_c}$, soit
+**e)** On note $\lambda=2\pi c/\omega$ la longueur d'onde dans le vide. $\omega > \omega_c$ équivaut à $\dfrac{2\pi c}{\lambda} > \dfrac{2\pi c}{\lambda_c}$, soit
 
 $$\boxed{\lambda < \lambda_c}$$
 
@@ -259,7 +291,11 @@ La vitesse de phase $v_\varphi = \omega/k = c\,\omega/\sqrt{\omega^2 - \omega_c^
 
 $$\boxed{v_g = c\sqrt{1 - \frac{\omega_c^2}{\omega^2}} = c\sqrt{1 - \left(\frac{\lambda}{\lambda_c}\right)^2}}$$
 
-**f)** En modulation de fréquence, chaque composante spectrale du signal acoustique module la porteuse à sa propre fréquence ; comme $v_g$ croît avec $\omega$, **les sons aigus (hautes fréquences) arrivent les premiers** à la réception, les graves en dernier.
+**f)** La vitesse $v_g$ croît avec la fréquence **électromagnétique**. Si l'on associait à chaque son une onde radio distincte de fréquence d'autant plus élevée que le son est aigu, les aigus arriveraient en premier. Or une modulation de fréquence (FM) utilise une porteuse commune. Par exemple, pour un son de pulsation $\Omega$ et un faible indice de modulation $b$, le signal s'écrit au premier ordre
+
+$$\cos(\omega_0t+b\sin\Omega t)\simeq\cos(\omega_0t)+\frac b2\left[\cos((\omega_0+\Omega)t)-\cos((\omega_0-\Omega)t)\right]$$
+
+Un même son produit donc des composantes de part et d'autre de la porteuse. En bande étroite, $k(\omega)\simeq k(\omega_0)+(\omega-\omega_0)/v_g(\omega_0)$, donc sur une distance $L$ toute la modulation subit le même retard $L/v_g(\omega_0)$. **Graves et aigus arrivent ensemble à cette approximation.** Au-delà, la dispersion peut déformer le signal sans imposer d'ordre général d'arrivée.
 
 **g)** $f_c = \dfrac{1}{2\pi}\sqrt{\dfrac{ne^2}{\varepsilon_0 m_e}}$. Le jour ($n = 10^{12}\ \mathrm{m^{-3}}$) :
 
@@ -269,35 +305,47 @@ La nuit ($n = 2\times10^{10}\ \mathrm{m^{-3}}$) :
 
 $$\boxed{f_{c,\mathrm{nuit}} \approx 1{,}3\times10^{6}\ \mathrm{Hz} \approx 1{,}3\ \mathrm{MHz}}$$
 
-La fréquence de la porteuse indiquée sur la figure 5 (image non OCRisée ; porteuse usuelle en VHF, quelques dizaines de MHz) est très supérieure à 9 MHz : la communication est possible le jour comme la nuit. Ondes réfléchies faute de pouvoir se propager : le jour, les longueurs d'onde $\lambda > \lambda_{c,\mathrm{jour}} = c/f_{c,\mathrm{jour}} \approx 33\ \mathrm{m}$ (soit $f < 9$ MHz) ; la nuit, $\lambda > \lambda_{c,\mathrm{nuit}} \approx 236\ \mathrm{m}$ (soit $f < 1{,}3$ MHz). Une fréquence supérieure à 9 MHz est donc un **bon choix** pour communiquer en permanence avec le vaisseau.
+La figure 5 indique une fréquence de balise $f=19{,}996\ \mathrm{MHz}$, soit $\lambda=c/f\simeq15{,}0\ \mathrm{m}$. Cette fréquence dépasse les deux fréquences de coupure. Les ondes réfléchies faute de propagation ont $f<f_c$, soit $\lambda>\lambda_c=c/f_c$. Avec les valeurs non arrondies des fréquences, le seuil vaut **33,5 m le jour** et **237 m la nuit**. À la coupure elle-même, $k=0$. La fréquence indiquée est donc **bien choisie** de jour comme de nuit dans ce modèle.
 
 **h)** Pendant la rentrée, $n_p \geq 10^{15}\ \mathrm{m^{-3}}$ :
 
-$$f_{c,p} = \frac{1}{2\pi}\sqrt{\frac{10^{15}\times(1{,}60\times10^{-19})^2}{8{,}85\times10^{-12}\times 9{,}11\times10^{-31}}} \approx 2{,}8\times10^{8}\ \mathrm{Hz} = 284\ \mathrm{MHz}$$
+$$f_{c,p} \geq \frac{1}{2\pi}\sqrt{\frac{10^{15}\times(1{,}60\times10^{-19})^2}{8{,}85\times10^{-12}\times 9{,}11\times10^{-31}}} \approx 2{,}84\times10^{8}\ \mathrm{Hz} = 284\ \mathrm{MHz}$$
 
-La porteuse (quelques dizaines de MHz) est alors inférieure à la fréquence de coupure du plasma dense : l'onde y est évanescente, elle ne s'y propage plus → **coupure des communications** pendant le freinage atmosphérique (black-out de rentrée).
+La fréquence de $19{,}996\ \mathrm{MHz}$ est alors très inférieure à la fréquence de coupure du plasma dense. L'onde est évanescente, ce qui explique la **coupure des communications** pendant le freinage atmosphérique.
 
 ### Q12
 #### Solution
 
-**a)** Pour N antennes identiques, cohérentes (ondes en phase à l'émission), réparties avec le pas d le long de l'axe $\vec{e_z}$, l'onde émise dans la direction faisant l'angle $\theta$ avec cet axe subit d'une antenne à la suivante un déphasage $\varphi = kd\cos\theta$. L'amplitude totale est la somme géométrique $\sum_j e^{-ij\varphi}$, maximale quand $\varphi = 2m\pi$, d'où la **formule des réseaux** (m entier relatif) :
+**a)** À grande distance, la différence de marche entre deux antennes voisines est, au signe près, la projection $d\cos\theta$ de leur séparation sur la direction d'observation (figure 7). Pour les $N$ antennes identiques excitées en phase, on pose $\varphi=kd\cos\theta$ avec $k=2\pi/\lambda$.
+
+En numérotant les sources dans l'ordre des trajets croissants pour $\cos\theta>0$, l'amplitude complexe résultante est proportionnelle à $\sum_{j=0}^{N-1}e^{-ij\varphi}$. Son module atteint $N$ fois celui d'une antenne lorsque tous les termes sont en phase, soit $\varphi=2m\pi$. On obtient la **formule des réseaux** ($m$ entier relatif)
 
 $$\boxed{d\cos\theta = m\lambda}$$
 
-L'avantage d'un très grand nombre d'antennes est la sélectivité : au maximum, l'amplitude est proportionnelle à N (l'intensité à N²), et la largeur angulaire des pics est de l'ordre de $\lambda/(Nd)$, très étroite → forte directivité et gain de puissance.
+L'avantage d'un très grand nombre d'antennes est la sélectivité. Au maximum principal, l'amplitude est proportionnelle à $N$ et l'intensité à $N^2$.
 
-**b)** Avec $d = \lambda/2$, on a $\varphi = \pi\cos\theta$. L'intensité émise par N antennes vaut $I_N = I_1\left|\sum_{j=0}^{N-1}e^{-ij\varphi}\right|^2 = I_1\dfrac{\sin^2(N\varphi/2)}{\sin^2(\varphi/2)}$. Au voisinage de $\theta = \pi/2$ ($\varphi \to 0$, toutes les ondes sont en phase) :
+D'après la somme géométrique de b), les premiers zéros de part et d'autre du maximum correspondent à un décalage de phase de $2\pi/N$, soit un écart de $\lambda/(Nd)$ en $\cos\theta$. Au voisinage de $\pi/2$, c'est aussi l'ordre de grandeur de la largeur angulaire du pic, qui diminue quand $N$ augmente.
+
+**b)** Avec $d=\lambda/2$, on a $\varphi=\pi\cos\theta$. Hors des maxima principaux, la somme des amplitudes complexes rapportée à celle de la première antenne vaut $(1-e^{-iN\varphi})/(1-e^{-i\varphi})$. En prenant le module au carré et en utilisant $|1-e^{-iu}|^2=4\sin^2(u/2)$, on obtient
+
+$$\frac{I_N}{I_1}=\frac{\sin^2(N\varphi/2)}{\sin^2(\varphi/2)}$$
+
+Pour $N=4$, la formule de l'angle double donne, par continuité en $\varphi=0$, $I_4/I_1=16\cos^2(\varphi/2)\cos^2\varphi$. Ce rapport tend vers 16 au voisinage de $\theta=\pi/2$ et vaut exactement, dans cette direction,
 
 $$\boxed{\frac{I_4}{I_1} = 4^2 = 16}$$
 
-Les autres directions de maximum vérifient $d\cos\theta = m\lambda$, soit $\cos\theta = 2m$ : seul $m = 0$ est réalisable, c'est-à-dire $\theta = \pi/2$. **Il n'existe donc pas d'autre direction de maximum** : avec un pas $d = \lambda/2$, le réseau rayonne uniquement perpendiculairement à son axe (pas de lobe de réseau), d'autant plus étroitement que N est grand.
+Les maxima principaux vérifient $\cos\theta=2m$. Seul $m=0$ est réalisable, donc **le maximum absolu est unique en angle polaire**, à $\theta=\pi/2$. Il correspond à toutes les directions perpendiculaires à l'axe.
+
+Le réseau rayonne aussi ailleurs. En posant $x=\cos\varphi$, on a $I_4/I_1=8x^2(1+x)$ pour $-1\leq x\leq 1$. La dérivée $8x(2+3x)$ s'annule en $x=0$ (minimum) et $x=-2/3$ (maximum local).
+
+On trouve donc **deux maxima secondaires**, pour $\theta=\arccos[\arccos(-2/3)/\pi]\simeq42{,}9^\circ$ et son supplémentaire $137{,}1^\circ$. Leur intensité vaut seulement $32I_1/27$, contre $16I_1$ au maximum principal.
 
 ## Partie VI — Difficile survie sur Terre à cause du froid
 
 ### Q13
 #### Solution
 
-**a)** En régime permanent, le flux thermique traversant le derme (épaisseur e, conductivité λ, surface S) s'écrit $\Phi = \dfrac{T_{\mathrm{eq}} - T_h}{R_{\mathrm{diff}}}$ avec
+**a)** En régime permanent, le flux thermique traversant le derme (épaisseur e, conductivité λ, surface S) est uniforme. Par la loi de Fourier en géométrie plane, il vaut $\Phi=\lambda S(T_{\mathrm{eq}}-T_h)/e$. On définit la résistance par $\Phi = \dfrac{T_{\mathrm{eq}} - T_h}{R_{\mathrm{diff}}}$ avec
 
 $$R_{\mathrm{diff}} = \frac{e}{\lambda S}$$
 
@@ -327,19 +375,17 @@ C'est plus de quatre fois les 150 W que peut fournir le métabolisme d'un homme 
 
 $$R_{\mathrm{scaph}} = \frac{e'}{\lambda'\,0{,}9S} = \frac{0{,}05}{0{,}05\times 1{,}35} \approx 0{,}741\ \mathrm{K\cdot W^{-1}}$$
 
-Les 10 % de peau nue restants donnent $R_{\mathrm{nu}} = \dfrac{R_{\mathrm{diff}} + R_{\mathrm{cr}}}{0{,}1} \approx 0{,}751\ \mathrm{K\cdot W^{-1}}$. Les deux branches étant en parallèle :
+Sur les 10 % de peau nue, on néglige aussi la résistance du derme comme l'autorise l'énoncé. Il reste $R_{\mathrm{nu}}=1/(0{,}1\alpha S)\simeq0{,}741\ \mathrm{K\cdot W^{-1}}$. Les deux branches sont soumises au même écart de température, donc en parallèle.
 
-$$\frac{1}{R_{\mathrm{eq}}} = \frac{1}{R_{\mathrm{scaph}}} + \frac{1}{R_{\mathrm{nu}}} = \frac{1}{0{,}741} + \frac{1}{0{,}751}$$
+$$\frac{1}{R_{\mathrm{eq}}}=\frac{1}{R_{\mathrm{scaph}}}+\frac{1}{R_{\mathrm{nu}}}=2{,}70\ \mathrm{W\cdot K^{-1}}$$
 
-$$\boxed{R_{\mathrm{eq}} \approx 0{,}373\ \mathrm{K\cdot W^{-1}}}$$
+$$\boxed{R_{\mathrm{eq}}\simeq0{,}370\ \mathrm{K\cdot W^{-1}}}$$
 
-À $T_{\mathrm{ext}} = 263$ K (−10 °C) :
+À $T_{\mathrm{ext}}=263\ \mathrm{K}$, il faut par cosmonaute
 
-$$P_m' = P_e + \frac{T_{\mathrm{eq}} - T_{\mathrm{ext}}}{R_{\mathrm{eq}}} = 8 + \frac{47}{0{,}373}$$
+$$\boxed{P'_m=P_e+\frac{T_{\mathrm{eq}}-T_{\mathrm{ext}}}{R_{\mathrm{eq}}}=8+47\times2{,}70\simeq135\ \mathrm{W}}$$
 
-$$\boxed{P_m' \approx 1{,}34\times10^{2}\ \mathrm{W} \approx 134\ \mathrm{W} < 150\ \mathrm{W}}$$
-
-**Commentaire** : habillés de leur scaphandre, les cosmonautes ont besoin d'environ 134 W, valeur inférieure aux 150 W fournis par le métabolisme : ils peuvent survivre à −10 °C.
+Si l'on conserve le derme sur la seule peau nue, $R_{\mathrm{nu}}=(R_{\mathrm{diff}}+R_{\mathrm{cr}})/0{,}1$ et l'on trouve $R_{\mathrm{eq}}\simeq0{,}373\ \mathrm{K\cdot W^{-1}}$ et $P'_m\simeq134\ \mathrm{W}$. Dans les deux cas, la puissance nécessaire reste inférieure à 150 W. **Le maintien de la température corporelle est possible à $-10\,^\circ\mathrm{C}$ dans ce modèle.**
 
 ## Partie VII — Existence du pergélisol
 
@@ -386,26 +432,28 @@ Vitesse de phase ($v_\varphi = \omega\delta$) :
 
 $$\boxed{v_\varphi = \sqrt{2\omega D} = \sqrt{\frac{2\omega\lambda}{\mu c}}}$$
 
-**d)** Variation annuelle : $\omega = \dfrac{2\pi}{365\times 24\times 3600} \approx 1{,}99\times10^{-7}\ \mathrm{rad\cdot s^{-1}}$. Avec $\lambda = 1{,}5\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}$, $c = 9{,}0\times10^{2}\ \mathrm{J\cdot kg^{-1}\cdot K^{-1}}$, $\mu = 1{,}6\times10^{3}\ \mathrm{kg\cdot m^{-3}}$ :
+**d)** Pour une période annuelle, $\omega=2\pi/(365\times24\times3600)\simeq1{,}99\times10^{-7}\ \mathrm{rad\cdot s^{-1}}$. La capacité thermique massique vaut $c=9{,}0\times10^2\ \mathrm{J\cdot kg^{-1}\cdot K^{-1}}$ (le $\mathrm{m^{-1}}$ imprimé à la place de $\mathrm{K^{-1}}$ est une coquille).
 
-$$\delta = \sqrt{\frac{2\times 1{,}5}{1{,}6\times10^{3}\times 9{,}0\times10^{2}\times 1{,}99\times10^{-7}}}$$
+Avec $\mu=1{,}6\times10^3\ \mathrm{kg\cdot m^{-3}}$ et la conductivité imprimée $\lambda=1{,}5\times10^3\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}$, il vient
 
-$$\boxed{\delta_{\mathrm{annuel}} \approx 3{,}2\ \mathrm{m}}$$
+$$\boxed{\delta=\sqrt{\frac{2\times1{,}5\times10^3}{1{,}6\times10^3\times9{,}0\times10^2\times1{,}99\times10^{-7}}}\simeq102\ \mathrm{m}}$$
 
-**e)** En été, la température maximale à la profondeur z vaut $T_{\max}(z) = T_0 + |\theta_0|\,e^{-z/\delta}$, avec $T_0 = -16\ °C$ et $|\theta_0| = 40\ °C$. Le sol reste gelé en été ($T_{\max} \leq 0\ °C$) si
+Cette conductivité paraît très élevée pour un sol. Si le facteur $10^3$ est une coquille et que $\lambda=1{,}5\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}$, la longueur de pénétration est divisée par $\sqrt{1000}$ et vaut alors $3{,}23\ \mathrm{m}$.
 
-$$-16 + 40\,e^{-z/\delta} \leq 0$$
+**e)** À la profondeur $z$, le maximum **annuel** de la température est $T_{\max}(z)=T_0+|\theta_0|e^{-z/\delta}$. Le déphasage modifie la date de ce maximum. Pour que le sol reste gelé toute l'année, il faut, en degrés Celsius,
 
-$$\boxed{z \geq \delta\ln\frac{40}{16} = \delta\ln 2{,}5 \approx 3{,}2\times 0{,}916 \approx 3{,}0\ \mathrm{m}}$$
+$$-16+40\,e^{-z/\delta}\leq0$$
 
-En dessous d'environ **3 m de profondeur**, le sol reste gelé toute l'année : c'est le pergélisol.
+$$\boxed{z\geq z_*=\delta\ln(40/16)\simeq0{,}916\,\delta}$$
+
+Le sol reste gelé **à partir d'environ 94 m de profondeur** avec la conductivité imprimée. Avec l'hypothèse $\lambda=1{,}5\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}$, ce seuil serait de **3,0 m**.
 
 ## Partie VIII — Thermokarst dû aux bulles de méthane
 
 ### Q17
 #### Solution
 
-**a)** Configurations électroniques : H : $1s^1$ ; C : $1s^2 2s^2 2p^2$ ; O : $1s^2 2s^2 2p^4$. Formules de Lewis : H₂O (deux liaisons O–H et deux doublets non liants sur O) ; CH₄ (quatre liaisons C–H) ; CO₂ : O=C=O (deux doubles liaisons) ; CO : C≡O (triple liaison, un doublet non liant sur chaque atome).
+**a)** Configurations électroniques : H : $1s^1$ ; C : $1s^2 2s^2 2p^2$ ; O : $1s^2 2s^2 2p^4$. Formules de Lewis : H₂O (deux liaisons O–H et deux doublets non liants sur O) ; CH₄ (quatre liaisons C–H) ; CO₂ : O=C=O (deux doubles liaisons et deux doublets non liants sur chaque oxygène) ; CO : $\mathrm{C}^{-}\!\equiv\!\mathrm{O}^{+}$ (triple liaison, un doublet non liant sur chaque atome, charges formelles $-1$ sur C et $+1$ sur O).
 
 **b)** Combustion complète (réaction 1) :
 
@@ -445,15 +493,17 @@ Volume d'air nécessaire (air à 20 % de O₂ ; 2 mol de O₂ par mol de CH₄ ;
 
 $$\boxed{V_{\mathrm{air}} = \frac{2}{0{,}20}\,V \approx 10\times 2{,}68\times10^{5} \approx 2{,}7\times10^{6}\ \mathrm{m^3}}$$
 
-**e)** Combustion isobare adiabatique : $\Delta H = 0$. On part de 27 °C = 300 K ; l'eau produite (2 mol) est vaporisée ($L_{\mathrm{vap}} = 40{,}8\ \mathrm{kJ\cdot mol^{-1}}$) et les gaz formés sont chauffés à $C_p = 21\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$ (en comptant l'azote de l'air nécessaire, soit 8 mol de N₂ par mol de CH₄, 11 mol de gaz au total) :
+**e)** Pour la combustion isobare adiabatique, $\Delta H=0$. On part de $T_i\simeq300\ \mathrm{K}$ (27 °C) avec la quantité d'air stœchiométrique de d). Par mole de méthane, l'air apporte 2 mol de dioxygène et 8 mol de diazote. La réaction à $T_i$ produit une mole de $\mathrm{CO_2}$ et deux moles d'eau liquide. Il y a donc 9 mol de gaz avant vaporisation de l'eau et 11 mol ensuite.
 
-$$0 = \Delta_rH°_1 + 2L_{\mathrm{vap}} + 11\,C_p\,(T_f - 298)$$
+Les unités imprimées de $C'_p$ et $L_{\mathrm{vap}}$ sont incohérentes. On prend $C'_p=75\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$ pour l'eau liquide et on interprète la chaleur de vaporisation comme $L_{\mathrm{vap}}=40{,}8\ \mathrm{kJ\cdot mol^{-1}}$ à $T_b\simeq373\ \mathrm K$ sous 1 bar.
 
-$$T_f = 298 + \frac{890\,700 - 2\times 40\,800}{11\times 21}$$
+On chauffe les produits jusqu'à $T_b$, on vaporise l'eau puis on chauffe les gaz jusqu'à $T_f$. Avec $C_p=21\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$ et l'enthalpie de réaction supposée indépendante de la température, le bilan par mole de méthane est
 
-$$\boxed{T_f \approx 298 + 3503 \approx 3{,}8\times10^{3}\ \mathrm{K}}$$
+$$0=\Delta_rH^\circ_1+(9C_p+2C'_p)(T_b-T_i)+2L_{\mathrm{vap}}+11C_p(T_f-T_b)$$
 
-(Sans compter l'azote de l'air, on trouverait $T_f \approx 1{,}3\times10^{4}$ K, encore plus élevé.) Dans tous les cas, $T_f$ dépasse de très loin la température d'auto-inflammation des herbes sèches et brindilles (≈ 300 °C) : le méthane des bulles **s'auto-enflamme** au contact de l'air, ce qui explique les feux de la taïga et les feux-follets au-dessus des marécages. Le modèle à $C_p$ constants et sans dissociation des produits surestime $T_f$ (réelle ≈ 2000–2300 K), mais la conclusion est robuste.
+$$\boxed{T_f=373+\frac{890\,700-339\times73-2\times40\,800}{11\times21}\simeq3{,}77\times10^3\ \mathrm K}$$
+
+Cette température théorique dépasse largement les $300\,^\circ\mathrm C$ (573 K) d'auto-inflammation des herbes sèches et brindilles. **Une combustion déjà amorcée peut donc enflammer la végétation** et entretenir un incendie. Ce bilan ne permet pas de conclure à l'auto-inflammation du méthane au contact de l'air. L'hypothèse de capacités thermiques constantes et l'absence de dissociation des produits limitent la précision du calcul.
 
 ## Partie IX — Ressources minières de la Sibérie
 
@@ -462,13 +512,13 @@ $$\boxed{T_f \approx 298 + 3503 \approx 3{,}8\times10^{3}\ \mathrm{K}}$$
 ### Q18
 #### Solution
 
-**a)** Le potentiel chimique d'un constituant est $\mu = \left(\dfrac{\partial G}{\partial n}\right)_{T,P}$ ; pour un corps pur, $\mu = G_m$ (enthalpie libre molaire). À 298 K et 1 bar, la variété thermodynamiquement stable est celle de plus petit potentiel chimique : $\mu°(\mathrm{graphite}) = 0 < \mu°(\mathrm{diamant}) = 2{,}88\times10^{3}\ \mathrm{J\cdot mol^{-1}}$, donc **le graphite est la variété stable** dans les conditions habituelles (le diamant est métastable).
+**a)** Le potentiel chimique d'un constituant $i$ est $\mu_i=\left(\dfrac{\partial G}{\partial n_i}\right)_{T,P,n_{j\ne i}}$ ; pour un corps pur, $\mu = G_m$ (enthalpie libre molaire). À 298 K et 1 bar, la variété thermodynamiquement stable est celle de plus petit potentiel chimique : $\mu°(\mathrm{graphite}) = 0 < \mu°(\mathrm{diamant}) = 2{,}88\times10^{3}\ \mathrm{J\cdot mol^{-1}}$, donc **le graphite est la variété stable** dans les conditions habituelles (le diamant est métastable).
 
 **b)** Pour un corps pur en phase condensée, $G = n\mu$ et $\mathrm{d}G = V\,\mathrm{d}P - S\,\mathrm{d}T + \mu\,\mathrm{d}n$ donnent, par identification (Gibbs-Duhem pour un corps pur), $\mathrm{d}\mu = V_m\,\mathrm{d}P - S_m\,\mathrm{d}T$, d'où
 
 $$\boxed{\left(\frac{\partial\mu}{\partial P}\right)_T = V_m}$$
 
-**c)** À l'équilibre entre graphite et diamant à 298 K : $\mu_g(P) = \mu_d(P)$, avec $\mu_i(P) = \mu°_i + V_{m,i}(P - p°)$ (phases condensées incompressibles, $V_m$ constante). Avec $V_m = M/\rho$ et M = 12 g/mol :
+**c)** À l'équilibre entre graphite et diamant à 298 K : $\mu_g(P) = \mu_d(P)$, avec $\mu_i(P) = \mu°_i + V_{m,i}(P - p°)$ (phases condensées incompressibles, $V_m$ constant). Avec $V_m = M/\rho$ et M = 12 g/mol :
 
 $$\mu°_d - \mu°_g = (V_{m,g} - V_{m,d})(P - p°)$$
 
@@ -483,16 +533,22 @@ $$\boxed{P \approx 1{,}42\times10^{9}\ \mathrm{Pa} \approx 1{,}4\ \mathrm{GPa}\ 
 ### Q19
 #### Solution
 
-Masse atomique moyenne à partir des cinq isotopes stables (⁵⁸Ni, ⁶⁰Ni, ⁶¹Ni, ⁶²Ni, ⁶⁴Ni ; le dernier complétant à 100 %, soit 0,93 %) :
+L'énoncé annonce cinq isotopes stables mais imprime trois fois $^{60}\mathrm{Ni}$. On interprète les deux dernières occurrences comme $^{61}\mathrm{Ni}$ et $^{62}\mathrm{Ni}$. L'abondance restante de $^{64}\mathrm{Ni}$ est $100-(68{,}08+26{,}22+1{,}14+3{,}63)=0{,}93\,\%$.
 
-$$M = 0{,}6808\times 58 + 0{,}2622\times 60 + 0{,}0114\times 61 + 0{,}0363\times 62 + 0{,}0093\times 64$$
+En assimilant la masse de chaque isotope de nombre de masse $A$ à $A\,\mathrm u$, on obtient la masse atomique moyenne
+
+$$\frac{\overline m}{\mathrm u} \simeq 0{,}6808\times 58 + 0{,}2622\times 60 + 0{,}0114\times 61 + 0{,}0363\times 62 + 0{,}0093\times 64$$
+
+$$\boxed{\overline m\simeq58{,}76\ \mathrm u\simeq9{,}76\times10^{-26}\ \mathrm{kg}}$$
+
+La masse molaire à utiliser ensuite vaut donc
 
 $$\boxed{M \approx 58{,}76\ \mathrm{g\cdot mol^{-1}}}$$
 
 ### Q20
 #### Solution
 
-**a)** En structure cubique à faces centrées (CFC), les atomes se touchent suivant la diagonale d'une face : $4R = a\sqrt{2}$, et $\rho = \dfrac{4M}{N_Aa^3}$. Donc
+**a)** En structure cubique à faces centrées (CFC), les atomes se touchent suivant la diagonale d'une face : $4R = a\sqrt{2}$, et la maille contient $8/8+6/2=4$ atomes, d'où $\rho = \dfrac{4M}{N_Aa^3}$. Donc
 
 $$a = \left(\frac{4M}{N_A\rho}\right)^{1/3} = \left(\frac{4\times 58{,}76\times10^{-3}}{6{,}022\times10^{23}\times 8{,}9\times10^{3}}\right)^{1/3}$$
 
@@ -504,7 +560,7 @@ $$\boxed{R = \frac{a\sqrt{2}}{4} = \frac{a}{2\sqrt{2}} \approx 125\ \mathrm{pm}}
 
 $$r_{\mathrm{oct}} + R = \frac{a}{2}$$
 
-$$\boxed{r_{\mathrm{oct}} = \frac{a}{2} - R \approx 176 - 125 \approx 52\ \mathrm{pm}}$$
+$$\boxed{r_{\mathrm{oct}} = \frac{a}{2} - R \approx 176{,}32 - 124{,}68 \approx 52\ \mathrm{pm}}$$
 
 Le site tétraédrique (27,8 pm donné) est encore plus exigu. Comme R(Fe) = 124 pm est très voisin de R(Ni) = 125 pm mais très supérieur aux rayons des sites interstitiels, le fer se place sur les nœuds du réseau CFC à la place du nickel : les ferronickels sont des **alliages de substitution**.
 
@@ -513,59 +569,70 @@ Le site tétraédrique (27,8 pm donné) est encore plus exigu. Comme R(Fe) = 124
 
 On considère la carbonylation : $\mathrm{Ni(s) + 4\,CO(g) \rightleftharpoons Ni(CO)_4(g)}$, au-dessus de 316 K (carbonyle gazeux).
 
-**a)** Pour Ni(CO)₄ liquide, les données donnent $\Delta_rH° = -632 - 4\times(-111) - 0 = -188\ \mathrm{kJ\cdot mol^{-1}}$ et $\Delta_rS° = 320 - 4\times 198 - 30 = -502\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$. Le passage à l'état gazeux à 316 K ajoute $\Delta_{\mathrm{vap}}H° = 30\ \mathrm{kJ\cdot mol^{-1}}$ et $\Delta_{\mathrm{vap}}S° = 30000/316 \approx 94{,}9\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$. Pour le gaz :
+**a)** Pour Ni(CO)₄ liquide, les données donnent $\Delta_rH° = -632 - 4\times(-111) - 0 = -188\ \mathrm{kJ\cdot mol^{-1}}$ et $\Delta_rS° = 320 - 4\times 198 - 30 = -502\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$. Le passage à l'état gazeux à 316 K ajoute $\Delta_{\mathrm{vap}}H° = 30\ \mathrm{kJ\cdot mol^{-1}}$ et $\Delta_{\mathrm{vap}}S^\circ=\Delta_{\mathrm{vap}}H^\circ/T_{\mathrm{vap}}=30000/316\simeq94{,}9\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$, car $\Delta_{\mathrm{vap}}G^\circ=0$ à cette température sous 1 bar. Pour le gaz :
 
 $$\Delta_rH° = -188 + 30 = -158\ \mathrm{kJ\cdot mol^{-1}}$$
 
-$$\Delta_rS° = -502 + 94{,}9 = -407\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$$
+$$\Delta_rS° = -502 +\frac{30000}{316}\simeq -407\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}}$$
 
-$$\boxed{\Delta_rG°(T) = \alpha + \beta T = -1{,}58\times10^{5} + 407\,T\ \ \mathrm{(J\cdot mol^{-1})}}$$
+$$\boxed{\Delta_rG°(T) = \alpha + \beta T \simeq -1{,}58\times10^{5} + 407\,T\ \ \mathrm{(J\cdot mol^{-1})}}$$
 
 Température d'inversion $T_i$ ($\Delta_rG° = 0$) :
 
-$$\boxed{T_i = \frac{158000}{407} \approx 388\ \mathrm{K}}$$
+$$\boxed{T_i=\frac{158000}{\beta}\simeq\frac{158000}{407} \approx 388\ \mathrm{K}}$$
 
-Constantes d'équilibre $K = \exp(-\Delta_rG°/RT)$.
+On calcule les constantes d'équilibre $K=\exp(-\Delta_rG^\circ/RT)$ en conservant la valeur non arrondie $\beta=502-30000/316$ en $\mathrm{J\cdot mol^{-1}\cdot K^{-1}}$.
 
-À 50 °C = 323 K : $\Delta_rG° = -158000 + 407\times 323 \approx -2{,}65\times10^{4}\ \mathrm{J\cdot mol^{-1}}$
+À 50 °C = 323 K : $\Delta_rG° = -158000 + \beta\times 323 \approx -2{,}65\times10^{4}\ \mathrm{J\cdot mol^{-1}}$
 
-$$\boxed{K(323\ \mathrm{K}) = \exp\left(\frac{26520}{8{,}31\times 323}\right) \approx 2{,}0\times10^{4}}$$
+$$\boxed{K(323\ \mathrm{K}) \simeq\exp\left(\frac{26519}{8{,}31\times 323}\right) \approx 2{,}0\times10^{4}}$$
 
-À 160 °C = 433 K : $\Delta_rG° = -158000 + 407\times 433 \approx +1{,}83\times10^{4}\ \mathrm{J\cdot mol^{-1}}$
+À 160 °C = 433 K : $\Delta_rG° = -158000 + \beta\times 433 \approx +1{,}83\times10^{4}\ \mathrm{J\cdot mol^{-1}}$
 
-$$\boxed{K(433\ \mathrm{K}) = \exp\left(-\frac{18257}{8{,}31\times 433}\right) \approx 6{,}3\times10^{-3}}$$
+$$\boxed{K(433\ \mathrm{K}) \simeq\exp\left(-\frac{18258}{8{,}31\times 433}\right) \approx 6{,}3\times10^{-3}}$$
 
-**b)** Signes : $\alpha < 0$ (réaction **exothermique**) et $\beta = -\Delta_rS° > 0$ car $\Delta_rS° = -407\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}} < 0$ (5 mol de gaz donnent 1 mol de gaz). Effet d'une augmentation **isobare** de température : $\Delta_rG°$ augmente, K diminue (loi de van't Hoff pour une réaction exothermique) → l'équilibre se déplace dans le sens de la **décomposition** de Ni(CO)₄, ce qui est le principe de la purification à 220–250 °C. Effet d'une augmentation **isotherme** de pression : Le Chatelier, $\Delta_rV_{\mathrm{gaz}} = -3$ mol < 0 → la haute pression favorise la **formation** de Ni(CO)₄.
+**b)** On a $\alpha < 0$ (réaction **exothermique**) et $\beta = -\Delta_rS° > 0$ car $\Delta_rS° \simeq -407\ \mathrm{J\cdot mol^{-1}\cdot K^{-1}} < 0$ (4 mol de CO gazeux donnent 1 mol de carbonyle gazeux, le nickel étant solide). Effet d'une augmentation **isobare** de température : $\Delta_rG°$ augmente, K diminue (loi de van't Hoff pour une réaction exothermique) → l'équilibre se déplace dans le sens de la **décomposition** de Ni(CO)₄, ce qui est le principe de la purification à 220–250 °C.
 
-**c)** À $T_1 = 316$ K et $p° = 1$ bar, la carbonylation est fortement exothermique : pour maintenir 50 °C (où K est grand et la réaction avancée), il faut évacuer la chaleur dégagée, d'où le refroidissement vigoureux à l'eau du four. Chaleur à évacuer pour une tonne de nickel ($n = 10^{6}/58{,}76 \approx 1{,}70\times10^{4}$ mol) :
+Lors d'une compression **isotherme** à composition initialement inchangée, le quotient de réaction varie comme $P^{\Delta\nu_{\mathrm{gaz}}}$ avec $\Delta\nu_{\mathrm{gaz}}=1-4=-3$. Il devient inférieur à $K$, ce qui favorise la **formation** de Ni(CO)₄.
+
+**c)** L'énoncé mentionne deux températures différentes, $T_1=316\ \mathrm K$ (environ 43 °C) et 50 °C (environ 323 K). Dans les deux cas, la carbonylation est fortement exothermique. Le refroidissement à l'eau évacue la chaleur dégagée pour maintenir la température et éviter de déplacer l'équilibre vers la décomposition. Chaleur à évacuer pour une tonne de nickel ($n = 10^{6}/58{,}76 \approx 1{,}70\times10^{4}$ mol) :
 
 $$\boxed{Q = n\,|\Delta_rH°| \approx 1{,}70\times10^{4}\times 1{,}58\times10^{5} \approx 2{,}7\times10^{9}\ \mathrm{J\ par\ tonne\ de\ Ni}}$$
 
-Fraction molaire x de Ni(CO)₄ à l'équilibre à 316 K et 1 bar (phase gazeuse : CO + Ni(CO)₄, avec $x + x_{\mathrm{CO}} = 1$ et $K = \dfrac{x}{(1-x)^4}\left(\dfrac{p°}{P}\right)^{3} = \dfrac{x}{(1-x)^4}$ à 1 bar ; $K(316\ \mathrm{K}) = \exp\left(\dfrac{29369}{8{,}31\times 316}\right) \approx 7{,}2\times10^{4}$) :
+On suppose le nickel solide encore présent, d'activité unité, et les gaz parfaits. Si $x$ est la fraction molaire de carbonyle, sa pression partielle et celle du CO valent respectivement $xP$ et $(1-x)P$. À l'équilibre,
+
+$$K=\frac{xP/p^\circ}{[(1-x)P/p^\circ]^4}=\frac{x}{(1-x)^4}\left(\frac{p^\circ}{P}\right)^3$$
+
+À $T_1=316\ \mathrm K$ et $P=p^\circ=1\ \mathrm{bar}$, on obtient $K=\exp[29368/(8{,}31\times316)]$, donc
 
 $$\frac{x}{(1-x)^4} \approx 7{,}2\times10^{4}$$
 
+La réaction étant supposée très avancée, on remplace $x$ par 1 au numérateur, ce qui donne $1-x\simeq K^{-1/4}\simeq0{,}061$. Ainsi,
+
 $$\boxed{x \approx 0{,}94}$$
 
-La réaction est bien très avancée dans le sens de l'écriture.
+La réaction est bien très avancée dans le sens de l'écriture. Si l'on retient plutôt 50 °C, la même équation donne $x\simeq0{,}917$ à 1 bar avec $K(323\ \mathrm K)\simeq1{,}95\times10^4$.
 
-**d)** État physique à 433 K : par la loi de van't Hoff appliquée à l'équilibre liquide-vapeur du carbonyle, $\ln\dfrac{P_{\mathrm{sat}}(433)}{1\ \mathrm{bar}} = -\dfrac{30000}{8{,}31}\left(\dfrac{1}{433} - \dfrac{1}{316}\right) \approx 3{,}09$, soit $P_{\mathrm{sat}}(433\ \mathrm{K}) \approx 22$ bar. À P = 20 bar < 22 bar, le tétracarbonyle est **gazeux** (vapeur non saturée).
+**d)** État physique à 433 K : par la loi de van't Hoff appliquée à l'équilibre liquide-vapeur du carbonyle, $\ln\dfrac{P_{\mathrm{sat}}(433)}{1\ \mathrm{bar}} = -\dfrac{30000}{8{,}31}\left(\dfrac{1}{433} - \dfrac{1}{316}\right) \approx 3{,}09$, soit $P_{\mathrm{sat}}(433\ \mathrm{K}) \approx 22$ bar. Puisque $xP\leq P=20\ \mathrm{bar}<P_{\mathrm{sat}}$, le tétracarbonyle est **gazeux** (vapeur non saturée).
 
 **e)** À 433 K et P = 20 bar : $K = \dfrac{x}{(1-x)^4}\left(\dfrac{p°}{P}\right)^{3}$, donc
 
 $$\frac{x}{(1-x)^4} = K\left(\frac{P}{p°}\right)^{3} = 6{,}3\times10^{-3}\times 20^3 \approx 50$$
 
+Pour $x=0{,}66$, le rapport $0{,}66/0{,}34^4\simeq49{,}4$ est proche de 50. La fonction $x\mapsto x/(1-x)^4$ étant strictement croissante sur $[0,1[$, il y a une seule solution, voisine de $0{,}661$.
+
 $$\boxed{x \approx 0{,}66}$$
 
-Commentaire : malgré une constante d'équilibre défavorable à 433 K, la haute pression (20 bar) ramène la fraction molaire de carbonyle à environ 0,66, ce qui permet de carbonylner rapidement à haute température (cinétique favorable) ; c'est tout l'intérêt du procédé Mond.
+Commentaire : malgré une constante d'équilibre défavorable à 433 K, la haute pression (20 bar) ramène la fraction molaire de carbonyle à environ 0,66, ce qui permet de réaliser la carbonylation à température plus élevée, où la pénétration du CO est plus rapide.
 
 ## Bilan
 
 - **Mécanique en référentiel non galiléen** (Q1–Q3) : poids apparent $\vec{P}_{\mathrm{app}} = m(\vec{g_0} - \vec{\Upsilon}_e)$ ; force d'inertie centrifuge $m\omega^2r$ ; apesanteur en chute libre ; centrifugeuse : $\omega = \sqrt{3g_0/r} \approx 3{,}84\ \mathrm{rad\cdot s^{-1}}$ ; vol zéro-g : $\Delta t = 2V_0\sin\alpha/g_0 \approx 30$ s.
-- **Gravitation et mise en orbite** (Q4–Q6, Q9) : ellipse, $r_{\min}+r_{\max} = 2a$ → a = 6691 km ; $v = \sqrt{g_0R_T^2/a} \approx 7{,}7\ \mathrm{km\cdot s^{-1}}$ et $T \approx 1{,}51$ h ; énergie de mise en orbite (avec terme de rotation terrestre) $\Delta E \approx 3{,}27\times10^{10}$ J pour 1000 kg ; visibilité $\theta/T = \arccos(R_T/a)/\pi \approx 0{,}099$ ; loi des aires : le capuchon lancé radialement a le même moment cinétique que le vaisseau et lui revient après environ une révolution.
-- **Fusée** (Q7–Q8) : décollage si $D \geq m_0g_0/u \approx 392\ \mathrm{kg\cdot s^{-1}}$ ; $v(t) = u\ln(m_0/m) - g_0t$ ; $v_1 \approx 2{,}20\ \mathrm{km\cdot s^{-1}}$, h ≈ 127 km, $t_2 \approx 424$ s, H ≈ 373 km (champ uniforme : erreur ~10 % à cette altitude) ; durée de montée ~7 min ≪ T ; sortie en première orbite, retour après ~15 tours.
-- **Physico-chimie du scaphandre** (Q10) : loi de Henry avec K° = 1640 à 37 °C → sursaturation en N₂ sous 270 hPa → bulles (maladie de décompression) ; pressurisation obligatoire au-dessus de $P_{\mathrm{sat}}(\mathrm{eau}, 37\ °C) = 60$ hPa (ébullition des liquides biologiques).
-- **Électromagnétisme** (Q11–Q12) : plasma, $\gamma = -ine^2/(m_e\omega)$, $k^2 = (\omega^2-\omega_c^2)/c^2$ ; filtre passe-haut, $\lambda < \lambda_c$, $v_g = c\sqrt{1-(\lambda/\lambda_c)^2}$ ; $f_c \approx 9{,}0$ MHz (jour), 1,3 MHz (nuit), 284 MHz (rentrée, black-out) ; les aigus arrivent avant les graves en FM ; réseau d'antennes : $d\cos\theta = m\lambda$, $I_4/I_1 = 16$ pour $d = \lambda/2$ (un seul lobe, à $\theta = \pi/2$).
-- **Thermodynamique** (Q13–Q16) : résistances thermiques en série/parallèle — homme nu à −10 °C : $P_m \approx 630$ W > 150 W (impossible) ; avec scaphandre : $R_{\mathrm{eq}} \approx 0{,}373\ \mathrm{K\cdot W^{-1}}$, $P_m' \approx 134$ W < 150 W (survie possible) ; diffusion thermique $\partial T/\partial t = D\partial^2T/\partial z^2$, onde thermique amortie, $\delta = \sqrt{2\lambda/(\mu c\omega)} \approx 3{,}2$ m (annuel), pergélisol en dessous d'environ 3 m.
-- **Chimie** (Q17–Q21) : combustions du CH₄ ($\Delta_rH°_1 = -890{,}7$ kJ/mol, $\Delta_rH°_2 = -608{,}2$ kJ/mol) ; bulle de 40 m : $n \approx 1{,}18\times10^{7}$ mol, $E_{\max} \approx 1{,}05\times10^{13}$ J, $V_{\mathrm{air}} \approx 2{,}7\times10^{6}$ m³, $T_f \approx 3{,}8\times10^{3}$ K ≫ 300 °C (auto-inflammation) ; allotropie carbone : graphite stable à 298 K, équilibre diamant à ≈ 1,4 GPa ; CFC du nickel : a ≈ 353 pm, R ≈ 125 pm, $r_{\mathrm{oct}} \approx 52$ pm → alliage de substitution ; procédé Mond : $\Delta_rG° = -1{,}58\times10^{5} + 407T$, $T_i \approx 388$ K, K(50 °C) ≈ 2,0×10⁴, K(160 °C) ≈ 6,3×10⁻³, Q ≈ 2,7×10⁹ J/tonne de Ni, x ≈ 0,94 à 316 K/1 bar et x ≈ 0,66 à 433 K/20 bar (carbonyle gazeux car $P_{\mathrm{sat}}(433\ \mathrm{K}) \approx 22$ bar > 20 bar).
-- **Limites de la source** : figures 3 à 8 non OCRisées (Q6, Q8, Q9, Q11g, Q12 traitées par la méthode et les ordres de grandeur déductibles du texte) ; quelques données imprimées de façon ambiguë (λ de la partie VII, $L_{\mathrm{vap}}$, masses isotopiques) interprétées au sens physique — voir la revue pour le détail.
+- **Gravitation et mise en orbite** (Q4–Q6, Q9) : ellipse, $r_{\min}+r_{\max} = 2a$ → a = 6691 km ; $v = \sqrt{g_0R_T^2/a} \approx 7{,}7\ \mathrm{km\cdot s^{-1}}$ et $T \approx 1{,}51$ h ; énergie de mise en orbite (avec terme de rotation terrestre) $\Delta E \approx 3{,}27\times10^{10}$ J pour 1000 kg ; visibilité $\theta/T = \arccos(R_T/a)/\pi \approx 0{,}099$ ; loi des aires : le capuchon lancé radialement a la même vitesse aréolaire que le vaisseau et revient à proximité après un tour pour une impulsion suffisamment faible.
+- **Fusée** (Q7–Q8) : accélération initiale positive si $D > m_0g_0/u \approx 392\ \mathrm{kg\cdot s^{-1}}$ ; $v(t) = u\ln(m_0/m) - g_0t$ ; $v_1 \approx 2{,}20\ \mathrm{km\cdot s^{-1}}$, h ≈ 127 km, $t_2 \approx 424$ s, H ≈ 373 km (écart sur le champ d'environ 11 % à cette altitude) ; durée de montée ~7 min ≪ T ; sortie vers la fin du premier tour, premiers ordres de descente environ 15 tours plus tard.
+- **Physico-chimie du scaphandre** (Q10) : loi de Henry avec K° = 1640 à 37 °C → risque de sursaturation en N₂ et de bulles lors d'une décompression rapide à 270 hPa (maladie de décompression) ; pressurisation obligatoire au-dessus de $P_{\mathrm{sat}}(\mathrm{eau}, 37\ °C) = 60$ hPa (ébullition des liquides biologiques).
+- **Électromagnétisme** (Q11) : plasma, $\gamma = -ine^2/(m_e\omega)$, $k^2 = (\omega^2-\omega_c^2)/c^2$ ; filtre passe-haut, $\lambda < \lambda_c$, $v_g = c\sqrt{1-(\lambda/\lambda_c)^2}$ ; $f_c \approx 9{,}0$ MHz (jour), 1,3 MHz (nuit), seuil minimal voisin de 284 MHz à la rentrée, supérieur aux 19,996 MHz de la balise ; en FM à bande étroite, même retard au premier ordre pour graves et aigus.
+- **Réseau d'antennes** (Q12) — $d\cos\theta = m\lambda$, $I_4/I_1 = 16$ pour $d = \lambda/2$ à $\theta = \pi/2$ (unique maximum principal, deux maxima secondaires).
+- **Thermodynamique** (Q13–Q16) : résistances thermiques en série/parallèle — homme nu à −10 °C : $P_m \approx 630$ W > 150 W (impossible) ; avec scaphandre : $R_{\mathrm{eq}} \approx 0{,}370\ \mathrm{K\cdot W^{-1}}$, $P_m' \approx 135$ W < 150 W (survie possible) ; diffusion thermique $\partial T/\partial t = D\partial^2T/\partial z^2$, onde thermique amortie, $\delta = \sqrt{2\lambda/(\mu c\omega)} \approx 102$ m pour l'onde annuelle, pergélisol à partir de 94 m (respectivement 3,23 m et 3,0 m si $\lambda=1{,}5\ \mathrm{W\cdot m^{-1}\cdot K^{-1}}$).
+- **Combustion du CH₄** (Q17) ($\Delta_rH°_1 = -890{,}7$ kJ/mol, $\Delta_rH°_2 = -608{,}2$ kJ/mol) ; bulle de 40 m : $n \approx 1{,}18\times10^{7}$ mol, $E_{\max} \approx 1{,}05\times10^{13}$ J, $V_{\mathrm{air}} \approx 2{,}7\times10^{6}$ m³, $T_f \approx 3{,}8\times10^{3}$ K ≫ 300 °C (inflammation possible de la végétation).
+- **Ressources minières** (Q18–Q21) : graphite stable à 298 K, équilibre diamant à ≈ 1,4 GPa ; CFC du nickel : a ≈ 353 pm, R ≈ 125 pm, $r_{\mathrm{oct}} \approx 52$ pm → alliage de substitution ; procédé Mond : $\Delta_rG° = -1{,}58\times10^{5} + 407T$, $T_i \approx 388$ K, K(50 °C) ≈ 2,0×10⁴, K(160 °C) ≈ 6,3×10⁻³, Q ≈ 2,7×10⁹ J/tonne de Ni, x ≈ 0,94 à 316 K/1 bar et x ≈ 0,66 à 433 K/20 bar (carbonyle gazeux car $P_{\mathrm{sat}}(433\ \mathrm{K}) \approx 22$ bar > 20 bar).

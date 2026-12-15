@@ -1,8 +1,10 @@
-# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — s2tmd culture et sciences chor graphiques 2023 · Corrigé guidé
+# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — Culture et sciences chorégraphiques 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -253,10 +255,10 @@ Le choix sonore dépend du projet. Le silence, que Wigman utilise dans certains 
 
 **La voie de Kurt Jooss.** Formé auprès de Laban, il développe une écriture qui combine des apports du ballet et une gestuelle d’une grande force dramatique. Dans *La Table verte* (présentée à Paris en 1932), la scène de négociation autour de la table revient après les scènes de guerre. Le retour des diplomates et la présence de la Mort structurent la satire. Après son départ d’Allemagne en 1933, Jooss poursuit son activité en Angleterre, puis transmet de nouveau en Allemagne son approche à la Folkwangschule d’Essen.
 
-**Le Tanztheater de Pina Bausch.** Formée auprès de Jooss à Essen, Bausch explore la force dramatique de gestes familiers, repris et transformés. Dans *Café Müller* (Wuppertal, 1978), un tiers place deux interprètes dans une étreinte qui se défait. La scène recommence et s’accélère jusqu’à donner à cette étreinte l’allure d’un geste subi. L’intensification du geste prolonge une recherche expressive et prend chez Bausch la forme d’une action quotidienne répétée. Le lien avec la danse d’expression passe ici par Jooss et la formation d’Essen.
+**Le Tanztheater de Pina Bausch.** Formée auprès de Jooss à Essen, Bausch explore la force dramatique de gestes familiers, repris et transformés. Dans *Café Müller* (Wuppertal, 1978), un tiers sépare deux interprètes enlacés, soulève la danseuse et la dépose dans les bras de son partenaire. Elle tombe, se relève et l’enlace de nouveau. La séquence s’accélère et le couple finit par répéter seul le porté imposé et la chute. L’intensification du geste prolonge une recherche expressive et prend chez Bausch la forme d’une action quotidienne répétée. Le lien avec la danse d’expression passe ici par Jooss et la formation d’Essen.
 
 ## Bilan
 
-- **Analyser une œuvre.** Rassembler des observations brèves, les dater dans l’extrait par des repères audibles ou visibles, puis comparer leurs effets. Les questions sur le rapport au son et sur le canon demandent de comparer deux déroulements dans le temps.
+- **Analyser une œuvre.** Rassembler des observations brèves, les dater dans l’extrait par des repères audibles ou visibles, puis comparer leurs effets. Pour analyser le rapport au son ou repérer un éventuel canon, comparer deux déroulements dans le temps.
 - **Construire une dissertation d’histoire.** Revoir le ballet de cour, le ballet d’action, le ballet romantique et les expérimentations de la danse moderne et contemporaine. Pour chaque période, retenir un couple formé par un choix matériel et un effet chorégraphique précis.
 - **Expliquer une esthétique et ses prolongements.** Retenir les liens Jaques-Dalcroze–Wigman et Laban–Wigman pour la formation, Wigman–Holm pour la transmission directe et Laban–Jooss–Bausch pour l’autre filiation. Associer à chaque lien une pratique ou une œuvre qui permette de l’expliquer.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices sur quatre. Chacun vaut sept points et le total est ramené sur vingt. L’énoncé autorise la calculatrice en mode examen actif ainsi que les modèles sans mémoire de type collège. Les quatre exercices sont corrigés ici.
@@ -17,7 +19,7 @@ L’arbre pondéré et les coordonnées du pavé sont des questions directes. Da
 
 ## Exercice 1 — Probabilités
 
-L’exercice passe d’un tir de type quelconque à des séries indépendantes de tirs à trois points.
+L’exercice passe d’un tir de type quelconque à des séries de tirs à trois points. Dans chaque série, les tirs sont indépendants.
 
 **Rappel de cours.** Dans un arbre pondéré, les branches issues d’un même nœud ont des probabilités dont la somme vaut $1$. La probabilité d’un chemin est le produit de ses poids. Pour obtenir la probabilité d’un événement, on additionne les probabilités des chemins qui y mènent.
 
@@ -170,7 +172,7 @@ $$P(A_{11})\approx 0{,}99125$$
 
 ## Exercice 2 — Fonctions et logarithme
 
-**Rappel de cours.** Sur $]0\,;\,+\infty[$, la dérivée de $\ln x$ est $1/x$. Une dérivée de signe strict sur un intervalle donne le sens de variation sur cet intervalle. Une dérivée seconde strictement positive donne la stricte convexité.
+**Rappel de cours.** Sur $]0\,;\,+\infty[$, la dérivée de $\ln x$ est $1/x$. Une dérivée de signe strict sur un intervalle donne le sens de variation sur cet intervalle. Une dérivée seconde positive sur un intervalle assure la convexité sur cet intervalle.
 
 ### Q1
 
@@ -213,17 +215,17 @@ $$\boxed{y=x-\mathrm e-2}$$
 
 $$f''(x)=\frac{1}{x}$$
 
-La dérivée seconde est strictement positive sur tout le domaine. **La fonction est strictement convexe sur $]0\,;\,+\infty[$.**
+La dérivée seconde est strictement positive sur tout le domaine. **La fonction est convexe sur $]0\,;\,+\infty[$.**
 
-**d)** La courbe d’une fonction convexe est au-dessus de chacune de ses tangentes. Par stricte convexité, **$\mathcal C_f$ est strictement au-dessus de $T$ hors du point de tangence $(\mathrm e\,;\,-2)$**.
+**d)** La courbe d’une fonction convexe est au-dessus de chacune de ses tangentes. Ainsi, **$\mathcal C_f$ est au-dessus de $T$**.
 
-On peut retrouver la position relative en étudiant l’écart vertical $h$.
+Pour vérifier que l’égalité n’a lieu qu’au point de tangence $(\mathrm e\,;\,-2)$, étudions l’écart vertical $h$.
 
 $$h(x)=f(x)-(x-\mathrm e-2)$$
 
 $$h'(x)=\ln x-1$$
 
-L’écart décroît jusqu’à $\mathrm e$, puis croît. Son minimum vaut $h(\mathrm e)=0$.
+La dérivée est strictement négative avant $\mathrm e$ et strictement positive après. L’écart atteint donc son minimum $h(\mathrm e)=0$ uniquement en $\mathrm e$.
 
 ### Q2
 
@@ -381,7 +383,7 @@ $$\boxed{G(6\,;\,0\,;\,4)}$$
 
 Le pavé a pour base $ABCD$, un rectangle de six unités sur quatre. Sa hauteur est de quatre unités. La pyramide a pour base $EFGH$, de même aire, située dans le plan $z=4$. Le sommet $S$ a pour cote $6$, d’où une hauteur de $2$ unités.
 
-Une diagonale de $EFGH$ partage la pyramide en deux tétraèdres de même hauteur. En additionnant leurs volumes, on retrouve pour la pyramide le tiers du produit de l’aire de la base par la hauteur.
+Le plan passant par $S$ et la diagonale $[EG]$ de $EFGH$ partage la pyramide en deux tétraèdres de même hauteur. En additionnant leurs volumes, on retrouve pour la pyramide le tiers du produit de l’aire de la base par la hauteur.
 
 Les deux volumes, en unités de volume, valent
 
@@ -515,7 +517,7 @@ Un point de $\Delta$ appartient à $(PQ)$ si son abscisse et son ordonnée valen
 
 $$-4+6s=2$$
 
-Elle impose $s=1$. Pour cette valeur, l’ordonnée de $\Delta$ est
+Elle impose $s=1$. Pour cette valeur, l’ordonnée du point de $\Delta$ est
 
 $$7-4s=3$$
 
@@ -532,9 +534,9 @@ Sur $[PQ]$, la cote appartient à $[5\,;\,5{,}5]$. Le point $M$ est donc au-dess
 
 ## Exercice 4 — QCM sur les suites, les limites et les primitives
 
-La lettre suffit sur la copie.
+Pour chaque question, indiquer sur la copie son numéro et la lettre choisie. Aucune justification n’est demandée.
 
-**Rappel de cours.** Le terme de rang $n$ d’une suite géométrique de raison $q$ est son terme initial multiplié par $q^n$. Pour étudier la monotonie d’une suite, on peut chercher le signe de la différence de deux termes consécutifs ou utiliser la monotonie d’une fonction qui relie les termes.
+**Rappel de cours.** Le terme de rang $n$ d’une suite géométrique de raison $q$ est son terme de rang zéro multiplié par $q^n$. Pour étudier la monotonie d’une suite, on peut chercher le signe de la différence de deux termes consécutifs ou utiliser la monotonie d’une fonction qui relie les termes.
 
 ### Q1
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique dure quatre heures et a un coefficient de 16. Elle étudie Caraïbes Fumés, PME guadeloupéenne qui commercialise ses produits sous la marque Cap Créole et envisage de se développer en Martinique. Les trois dossiers portent sur le diagnostic de l’entreprise (34 points), ses performances commerciale et sociale (32 points) et le projet martiniquais (34 points), selon le barème sur 100 du sujet.
@@ -16,9 +18,9 @@ L’épreuve de management, sciences de gestion et numérique dure quatre heures
 
 #### Solution
 
-**Activité principale.** Caraïbes Fumés transforme et conserve des poissons, puis commercialise les produits obtenus sous la marque Cap Créole. Son offre comprend notamment des rillettes, des poissons fumés, des filets et des farces.
+**Activité principale.** Caraïbes Fumés transforme et conserve des poissons, puis commercialise les produits obtenus sous la marque Cap Créole. Son offre comprend notamment des rillettes, des poissons fumés, des filets et des farces. Les cafés, hôtels et restaurants constituent une clientèle professionnelle. Les particuliers sont aussi servis par les boutiques et le site marchand.
 
-**Partenaires clés.** Les pêcheurs locaux et les fournisseurs extérieurs assurent l’approvisionnement en poisson. Des fournisseurs d’emballages, dont un fournisseur local de cartons, complètent ce réseau. Les grandes surfaces de l’île distribuent les produits et les cafés, hôtels et restaurants constituent une clientèle professionnelle. Les particuliers sont aussi servis par les boutiques et le site marchand (doc. 1 et 5).
+**Partenaires clés.** Les pêcheurs locaux et les fournisseurs extérieurs assurent l’approvisionnement en poisson. Des fournisseurs d’emballages, dont un fournisseur local de cartons, complètent ce réseau. Les grandes surfaces de l’île distribuent les produits (doc. 1 et 5).
 
 **Ressources clés.** L’entreprise mobilise une trentaine de salariés, dont le chef de production et fondateur Olivier Berhault. Elle dispose d’un laboratoire d’environ 800 m², d’un fumoir professionnel, d’équipements de conservation et de trois boutiques. Sa marque, ses recettes, son savoir-faire de fumage, son site marchand et son logiciel de suivi de production contribuent à la création et à la vente de son offre (doc. 1 et 5).
 
@@ -52,7 +54,7 @@ Ces éléments ressortent du fonctionnement décrit dans les documents 1, 5 et 6
 
 **Caraïbes Fumés cherche à réduire les déchets liés à sa production et à sa distribution.** Elle valorise les chutes de poisson en rillettes, emploie des emballages biodégradables pour réduire l’usage du plastique et projette de vendre certains produits en bocaux en verre consignés. Elle limite aussi l’usage des prospectus en recourant aux messages électroniques et aux réseaux sociaux. Le dirigeant accepte une marge plus faible pour réduire l’impact environnemental (doc. 1 et 5).
 
-Les emballages plus respectueux de l’environnement répondent à une demande de clients que le dirigeant identifie. Les achats auprès des pêcheurs guadeloupéens et d’un fournisseur local de cartons soutiennent les débouchés de ces partenaires, avec un surcoût accepté pour les cartons. Le choix de travailler avec la filière locale rejoint aussi les préférences exprimées dans le baromètre, où trois quarts des répondants préfèrent les produits français et six sur dix privilégient l’achat auprès de producteurs locaux (doc. 1 et 3).
+Les emballages plus respectueux de l’environnement répondent à une demande de clients que le dirigeant identifie. Les achats auprès des pêcheurs guadeloupéens et d’un fournisseur local de cartons soutiennent les débouchés de ces partenaires, avec un surcoût accepté pour les cartons. En constituant des réserves de poisson local en haute saison, l’entreprise peut limiter les transports de poisson depuis l’Amérique latine lorsque les prises diminuent. Le choix de travailler avec la filière locale rejoint aussi les préférences exprimées dans le baromètre, où trois quarts des répondants préfèrent les produits français et six sur dix privilégient l’achat auprès de producteurs locaux (doc. 1 et 3).
 
 ### Q1.4b
 

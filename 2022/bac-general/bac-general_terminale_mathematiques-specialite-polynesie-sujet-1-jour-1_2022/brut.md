@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre proposés. Chaque exercice vaut 7 points et le total est ramené sur 20. La calculatrice en mode examen ou sans mémoire est autorisée. Le corrigé couvre les quatre exercices.

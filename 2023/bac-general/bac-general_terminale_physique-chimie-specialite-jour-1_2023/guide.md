@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30 et comporte 30 questions réparties en trois exercices indépendants. La calculatrice est autorisée dans les conditions indiquées sur le sujet. L’annexe optique est à rendre avec la copie.
@@ -124,7 +126,9 @@ Ce rapport est sans unité. Un grossissement supérieur à un correspond à une 
 
 #### Solution
 
-Le rayon passant par $O_1$ conserve sa direction initiale. L’angle en $O_1$ du triangle rectangle $O_1A_1B_1$ a donc pour mesure $\theta$. Du côté de l’oculaire, le rayon passant par $O_2$ fixe l’angle de sortie. Dans le triangle $O_2A_1B_1$, l’angle aigu en $O_2$ a pour mesure $\theta'$.
+Le rayon passant par $O_1$ conserve sa direction initiale. L’angle en $O_1$ du triangle rectangle $O_1A_1B_1$ a donc pour mesure $\theta$.
+
+Du côté de l’oculaire, le rayon passant par $O_2$ fixe l’angle de sortie. Dans le triangle $O_2A_1B_1$, l’angle aigu en $O_2$ a pour mesure $\theta'$.
 
 Les deux triangles ont pour côté opposé $A_1B_1$. Les côtés adjacents sont les distances focales correspondantes.
 
@@ -416,7 +420,12 @@ $$
 
 #### Solution
 
-Les deux molécules possèdent une liaison $\mathrm{C{=}O}$, cohérente avec la bande forte et fine vers $1\,700\,\mathrm{cm^{-1}}$ dans chaque spectre. Le spectre A montre en plus un large creux autour de $3\,000\,\mathrm{cm^{-1}}$. Cette absorption, qui s’étend vers les nombres d’onde plus bas, est caractéristique du $\mathrm{O-H}$ d’un acide carboxylique. Le spectre B montre des absorptions plus resserrées dans la zone des liaisons $\mathrm{C-H}$.
+Les deux molécules possèdent une liaison $\mathrm{C{=}O}$, cohérente avec la bande forte et fine vers $1\,700\,\mathrm{cm^{-1}}$ dans chaque spectre.
+
+Le spectre A montre en plus un large creux autour de $3\,000\,\mathrm{cm^{-1}}$. Il s’étend jusqu’à environ $3\,500\,\mathrm{cm^{-1}}$, au-delà de la limite de $3\,100\,\mathrm{cm^{-1}}$ donnée pour les liaisons $\mathrm{C-H}$.
+
+Cette bande large recouvre une partie de la plage de $3\,200$ à $3\,700\,\mathrm{cm^{-1}}$ indiquée pour la liaison $\mathrm{O-H}$ de l’acide.
+Le spectre B montre des absorptions plus resserrées dans la zone des liaisons $\mathrm{C-H}$ et aucune bande large comparable.
 
 **Le spectre A correspond à l’acide éthanoïque et le spectre B à l’éthanoate de 3-méthylbutyle.**
 
@@ -636,17 +645,25 @@ Pour la DL-lysine, $5{,}0$ appartient au domaine compris entre $2{,}2$ et $9{,}2
 
 #### Solution
 
-Avec un acide fort, le titrant apporte des ions $\mathrm{H_3O^+}$. L’ion acétylsalicylate $\mathrm{A^-}$ se protonne selon
+Avec un acide fort, le titrant apporte des ions $\mathrm{H_3O^+}$. L’ion acétylsalicylate $\mathrm{A^-}$ peut capter un proton selon l’équilibre
 
 $$
-\mathrm{A^-}+\mathrm{H_3O^+}\longrightarrow\mathrm{AH}+\mathrm{H_2O}
+\mathrm{A^-}+\mathrm{H_3O^+}\rightleftharpoons\mathrm{AH}+\mathrm{H_2O}
 $$
 
 La forme majoritaire de la DL-lysine, notée $\mathrm{Lys^+}$, porte aussi un carboxylate susceptible de fixer un proton. Elle devient alors le dication $\mathrm{Lys^{2+}}$.
 
 $$
-\mathrm{Lys^+}+\mathrm{H_3O^+}\longrightarrow\mathrm{Lys^{2+}}+\mathrm{H_2O}
+\mathrm{Lys^+}+\mathrm{H_3O^+}\rightleftharpoons\mathrm{Lys^{2+}}+\mathrm{H_2O}
 $$
+
+À $\mathrm{pH}=2{,}2$, les formes $\mathrm{Lys^+}$ et $\mathrm{Lys^{2+}}$ sont en proportions égales. Pour l’aspirine, la relation de la Q3 donne alors
+
+$$
+\frac{[\mathrm{A^-}]}{[\mathrm{AH}]}=10^{2{,}2-3{,}5}\simeq0{,}05
+$$
+
+La protonation de la lysine est donc déjà bien avancée alors que celle de l’ion acétylsalicylate reste incomplète.
 
 **Cette consommation de titrant par les deux espèces empêche de déterminer directement la quantité d’acétylsalicylate par titrage à l’acide fort.**
 

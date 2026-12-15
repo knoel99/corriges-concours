@@ -4,11 +4,13 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de Sciences industrielles de l'ingénieur du concours CCINP, filière PSI, session 2023 (épreuve PSI7SI, mutualisée avec E3A-Politech, durée 4 h, **calculatrices interdites**). Sujet de 20 pages, 9 annexes et un document réponse de 12 pages, en **7 parties et 34 questions**, portant sur le **chariot de pose/dépose de moteurs d'avion JacXson U70** (groupe EXCENT, Toulouse) : préhension du moteur par son « stand », levage et orientation (tangage, roulis) par quatre ensembles « bras élévateur » à mécanisme de Scott-Russell actionnés par des vérins électriques, déplacements omnidirectionnels télécommandés.
+Épreuve de Sciences industrielles de l'ingénieur du concours CCINP, filière PSI, session 2023 (épreuve PSI7SI, mutualisée avec e3a-Polytech, durée 4 h, **calculatrices interdites**). Sujet de 20 pages, 9 annexes et un document réponse de 12 pages, en **7 parties et 34 questions**, portant sur le **chariot de pose/dépose de moteurs d'avion JacXson U70** (groupe EXCENT, Toulouse) : préhension du moteur par son « stand », levage et orientation (tangage, roulis) par quatre ensembles « bras élévateur » à mécanisme de Scott-Russell actionnés par des vérins électriques, déplacements omnidirectionnels télécommandés.
 
-- **Partie 1 (Q1–Q4)** — autonomie énergétique : échanges MEI entre blocs, essai de montée/descente d'une charge de 5 t, scripts Python (puissance, énergie, couple thermique équivalent), bilan batterie ;
+- **Partie 1 (Q1–Q4)** — autonomie énergétique : échanges MEI entre blocs, essai de montée/descente d'une charge de 5 t, script Python (puissance, énergie), bilan batterie ;
 - **Partie 2 (Q5–Q8)** — géométrie de l'ensemble bras élévateur (Scott-Russell) : lois H(θ) et λ(θ), entraxe du vérin l₃(θ), course utile, longueur filetée de la vis ;
 - **Partie 3 (Q9–Q21)** — validation du moteur d'un vérin par le théorème de l'énergie cinétique : torseurs cinématiques et cinétiques, énergies cinétiques, bilan de puissances, couple moteur, couple thermique équivalent ;
 - **Partie 4 (Q22)** — architecture des liaisons « poutre-bras » : isostaticité et mobilités ;
@@ -16,42 +18,34 @@
 - **Partie 6 (Q25–Q33)** — asservissement en position d'un vérin : modèle de la MCC, FTBO, correcteurs P puis PI, marges de stabilité, réponses temporelles ;
 - **Partie 7 (Q34)** — synthèse.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; de nombreuses figures (annexes 1, 2, 3, 6, 7, figures 7, 8, 13, 15, 16, diagrammes d'exigences et documents réponse) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée (et détaillée dans la revue).
-
 ## Partie 1 — Autonomie du JacXson U70
 
 ### Q1
 #### Solution
-L'annexe 1 (image non OCRisée) comporte quatre blocs numérotés ; la chaîne d'énergie usuelle du chariot se reconstruit comme suit (numérotation à confirmer sur l'annexe 1) :
+Les quatre repères de l'annexe 1 désignent les échanges suivants.
 
 | N° | Échange entre blocs | Type MEI | Grandeur de flux | Grandeur d'effort |
 |---|---|---|---|---|
-| 1 | Pupitre de télécommande → carte de commande | Information | — (signaux logiques tout-ou-rien) | — |
-| 2 | Batterie → variateurs | Énergie électrique | intensité du courant $I$ | tension $U$ |
-| 3 | Variateur → moteur électrique (vérins, roues) | Énergie électrique (hachée) | intensité du courant $I$ | tension $U$ |
-| 4 | Moteur → mécanisme (bras, poutres, roues) | Énergie mécanique | vitesse de rotation $\omega$ | couple $C$ |
-
-En complétant : mécanisme → charge (stand + moteur d'avion) : énergie mécanique, flux = vitesse de translation $V$, effort = force $F$ ; capteurs (butées, position) → carte de commande : information.
+| 1 | Variateurs de levage → freins | Énergie électrique | intensité $I$ | tension $U$ |
+| 2 | Réducteurs → systèmes vis-écrou | Énergie mécanique de rotation | vitesse angulaire $\omega$ | couple $C$ |
+| 3 | Codeurs → sortie du système de levage | Information de position angulaire | — | — |
+| 4 | Systèmes vis-écrou → mécanismes de Scott-Russell | Énergie mécanique de translation | vitesse de translation $V$ | force $F$ |
 
 ### Q2
 #### Solution
-Lors de l'essai (montée puis descente d'une charge de 5 t), on entoure sur les courbes de $I_{bat}(t)$ et $P_{bat}(t)$ :
+On entoure les mêmes intervalles sur les courbes de courant et de puissance du document réponse (DR), puisque $P_{bat}=U_{bat}I_{bat}$ à tension constante.
 
-- la **zone de montée en charge** : première zone, où la puissance fournie par la batterie est **maximale et positive** (la batterie débite fortement pour vaincre le poids) ;
-- la **zone de descente à vide** : dernière zone, où la puissance est **minimale** (charge à vide ; elle peut devenir négative si la descente est récupérative).
+- **Montée, de 0 à environ 130 s.** Après la pointe de démarrage, la puissance décroît d'environ 4 à 2,2 kW. Les vérins soulèvent la charge.
+- **Descente, d'environ 130 à 260 s.** Après la chute du courant, la puissance reste faible et remonte progressivement jusqu'à environ 1,1 kW, avant le saut final.
 
-La phase intermédiaire de maintien est assurée par le frein (puissance quasi nulle).
+Les bras portent les 5 t pendant les deux phases de l'essai. La descente à vide de la figure 5 concerne la pose d'un moteur.
 
 ### Q3
 #### Solution
-La tension de l'association de 6 batteries étant supposée constante, $U_{bat} = 72$ V, la puissance fournie par la batterie vaut $P_{bat} = U_{bat} \times I_{bat}$. À partir de la ligne 35 :
+La tension de l'association de 6 batteries étant supposée constante, $U_{bat} = 72$ V, la puissance fournie par la batterie vaut $P_{bat} = U_{bat} \times I_{bat}$. À la ligne 35, dans la boucle de lecture, on aligne l'instruction suivante sur `Ibat.append(...)`.
 
 ```python
-Ubat = 72                      # V, tension nominale de l'association des 6 batteries
-for i in range(n):
-    t.append(float(feuille.cell_value(i+1, 0)))
-    Ibat.append(float(feuille.cell_value(i+1, 1)))
-    Pbat.append(Ubat * Ibat[-1])   # ligne 35 : Pbat[i] = Ubat * Ibat[i]
+Pbat.append(Ubat * Ibat[i])
 ```
 
 L'énergie consommée s'obtient par la méthode des rectangles (puissance constante par morceaux) :
@@ -66,50 +60,63 @@ def energie(p, t):
 
 ### Q4
 #### Solution
-Batterie BAT412060081 en technologie C5 : capacité $C_{bat} = 52$ Ah. L'association de 6 batteries en série fournit $U_{bat} = 72$ V et la même capacité :
+Batterie BAT412060081 au régime de décharge C5 : capacité $C_{bat} = 52$ Ah. L'association de 6 batteries en série fournit $U_{bat} = 72$ V et la même capacité :
 
 $$
-W_{bat} = U_{bat}\, C_{bat} = 72 \times 52 = 3\,744\ \text{Wh}
+\begin{aligned}
+W_{bat} &= U_{bat}\, C_{bat}\\
+&= 72 \times 52\ \text{Wh}\\
+&= 3\,744\ \text{Wh}.
+\end{aligned}
 $$
 
 $$
-W_{bat} = 3\,744 \times 3\,600 = 13\,478\,400\ \text{J} \approx 13{,}48\ \text{MJ}
+W_{bat} = 3\,744 \times 3\,600\ \text{J} = 13\,478\,400\ \text{J} \approx 13{,}48\ \text{MJ}
 $$
 
 Avec 80 % de la charge disponible :
 
 $$
-W_{dispo} = 0{,}8 \times 13\,478\,400 = 10\,782\,720\ \text{J} \approx 10{,}78\ \text{MJ}
+W_{dispo} = 0{,}8 \times 13\,478\,400\ \text{J} = 10\,782\,720\ \text{J} \approx 10{,}78\ \text{MJ}
 $$
 
 Énergie d'une opération complète (aller-retour de 100 m + pose et dépose) :
 
 $$
-W_{op} = W_{deplacement} + W_{cycle} = 2\,392 + 420 = 2\,812\ \text{kJ} = 2\,812\,000\ \text{J}
+\begin{aligned}
+W_{op} &= W_{deplacement} + W_{cycle}\\
+&= (2\,392 + 420)\ \text{kJ}\\
+&= 2\,812\,000\ \text{J}.
+\end{aligned}
 $$
 
 $$
-N = \left\lfloor \frac{W_{dispo}}{W_{op}} \right\rfloor = \left\lfloor \frac{10\,782\,720}{2\,812\,000} \right\rfloor = \lfloor 3{,}836 \rfloor
+\begin{aligned}
+N &= \left\lfloor \frac{W_{dispo}}{W_{op}} \right\rfloor\\
+&= \left\lfloor \frac{10\,782\,720}{2\,812\,000} \right\rfloor\\
+&= \lfloor 3{,}8345\ldots \rfloor.
+\end{aligned}
 $$
 
 $$
-\boxed{N = 3\ \text{opérations complètes de pose/dépose par charge de batterie}}$$
+\boxed{N = 3\ \text{opérations complètes de pose/dépose par charge de batterie}}
+$$
 
-**Cohérence** : le résultat est cohérent avec le cahier des charges constructeur dès que l'exigence d'autonomie requiert au plus 3 opérations par charge (le libellé exact de l'exigence est une image du sujet — à confirmer).
+**L'exigence 1 est satisfaite.** Elle demande trois allers-retours de 100 m par charge, chacun accompagné d'une pose et d'une dépose.
 
 ## Partie 2 — Paramètres géométriques d'un ensemble bras élévateur
 
-Rappel du paramétrage (annexe 6) : $OB = AB = BC = L$ ; $A$ est en appui ponctuel de normale $(A,\vec{y_0})$ (donc $A$ se déplace sur l'axe $(O,\vec{x_0})$) ; $C$ se déplace sur l'axe $(O,\vec{y_0})$ ; $\theta(t) = (\vec{x_0},\vec{x_1})$ ; $\beta = \pi - \theta$.
+L'annexe 6 donne $OB = AB = BC = L$, $\theta(t) = (\vec{x_0},\vec{x_1})$ et $\beta = \pi - \theta$. Le point $A$ se déplace sur l'axe horizontal et le point $C$ sur la verticale de $O$.
 
 ### Q5
 #### Solution
-Dans le triangle $OAB$ isocèle en $B$ ($OB = AB = L$), la base $OA$ est sur l'axe $(O,\vec{x_0})$ et l'angle en $O$ vaut $\theta$ : la projection de $OB$ sur $\vec{x_0}$ donne $OA = 2L\cos\theta$, soit :
+Dans le triangle $OAB$ isocèle en $B$, la projection de $\overrightarrow{OB}$ sur $\vec{x_0}$ vaut $OA/2=L\cos\theta$. Ainsi
 
 $$
 \boxed{\lambda(t) = OA = 2L\cos\theta(t)}
 $$
 
-De même, $C$ appartient à l'axe $(O,\vec{y_0})$ et $CB = L$ avec $B = L\vec{x_1}$ ; en écrivant $\overrightarrow{OC} = \overrightarrow{OB} + \overrightarrow{BC}$ et en projetant sur $\vec{y_0}$ (avec $\overrightarrow{BC} = L\vec{x_2}$ et $\vec{x_2}\cdot\vec{y_0} = \sin\theta$) :
+Avec $\overrightarrow{OB}=L\vec{x_1}$ et $\overrightarrow{BC}=L\vec{x_2}$, les deux termes de $\overrightarrow{OC}=\overrightarrow{OB}+\overrightarrow{BC}$ ont la même projection $L\sin\theta$ sur $\vec{y_0}$. Il vient
 
 $$
 \boxed{H(t) = OC = 2L\sin\theta(t)}
@@ -149,30 +156,36 @@ $$
 \boxed{D_3 = l_2 - l_1 = -223{,}5\ \text{mm}}
 $$
 
+On retrouve bien
+
+$$
+l_3=\sqrt{(A_3\cos\theta+B_3\sin\theta)^2+(C_3\cos\theta+D_3\sin\theta)^2}.
+$$
+
 ### Q7
 #### Solution
-La course utile du vérin est la variation de l'entraxe $l_3$ entre les deux butées mécaniques :
+Entre les butées mécaniques basse ($H=370$ mm) et haute ($H=1\,545$ mm), la figure 7 donne un entraxe $l_3$ qui **décroît** d'environ 610 à 235 mm. La course utile est positive.
 
 $$
-\Delta l_3 = l_3(H_{\text{méca haute}}) - l_3(H_{\text{méca basse}})
+\boxed{\Delta l_3=l_3(H_{\text{méca basse}})-l_3(H_{\text{méca haute}})\simeq 375\ \text{mm}}
 $$
-
-avec $H = 2L\sin\theta$, lu directement sur la figure 7 (évolution de $l_3$ en fonction de $H$) : on relève $l_3$ aux deux altitudes extrêmes des butées mécaniques et on fait la différence. (Valeurs numériques sur la figure 7, image non OCRisée — lecture à faire sur le DR ; la méthode et la formule sont données.)
 
 ### Q8
 #### Solution
-Lorsque le vérin est en butée haute, l'écrou est en fin de course ; pour qu'il reste toujours engagé sur la vis (sécurité), le filetage doit exister sur toute la course utile **plus** la longueur de l'écrou :
+Le filetage doit couvrir la course utile et toute la longueur de l'écrou.
 
 $$
 \boxed{L_{filet} \geq \Delta l_3 + L_{\text{écrou}}}
 $$
 
-La longueur filetée retenue par le constructeur (annexe 2, image non OCRisée) se justifie donc par cette inégalité : elle garantit que l'écrou ne puisse jamais sortir de la vis, même en butée mécanique haute.
+Pour que l'écrou reste entièrement engagé sur toute la course, on ajoute sa longueur de 65 mm (annexe 2). Le minimum vaut donc $375+65=440$ mm. **Les 510 mm de filetage retenus conviennent**, avec environ 70 mm de marge.
 
 ## Partie 3 — Validation du moteur d'un vérin électrique
 
 ### Q9
 #### Solution
+On compte positivement la rotation du moteur qui fait sortir la tige.
+
 Le moteur tourne à $N_m$ tr/min, soit $\omega_m = 2\pi N_m/60$ rad/s. Le réducteur de rapport $r = 1/40$ donne $\omega_r = r\,\omega_m$, et le système vis-écrou de pas $p = 5$ mm transforme la rotation en translation : $v_{43} = \dfrac{p}{2\pi}\,\omega_r$. D'où :
 
 $$
@@ -206,13 +219,13 @@ $$
 $$
 
 $$
-\overrightarrow{V}(M,3/0) = \overrightarrow{V}(M,1/0) = \vec{\Omega}(1/0) \wedge \overrightarrow{OM}
+\overrightarrow{V}(M,3/0) = \overrightarrow{V}(M,1/0) = \overrightarrow{V}(B,2/0)+\vec{\Omega}(1/0)\wedge\overrightarrow{BM}
 $$
 
-La vitesse de glissement de la tige dans le corps s'en déduit par projection sur $\vec{x_3}$ (formule admise par l'énoncé) :
+En effet, les deux bras ont la même vitesse en $B$ et, d'après Q10, $\vec{\Omega}(2/0)=-\vec{\Omega}(1/0)$. En soustrayant la seconde relation de la première, le terme commun en $B$ s'annule. La projection sur $\vec{x_3}$ donne
 
 $$
-\boxed{v_{43}(t) = \bigl(\overrightarrow{V}(N,4/0) - \overrightarrow{V}(M,3/0)\bigr)\cdot\vec{x_3} = -\bigl(\vec{\Omega}(1/0) \wedge (\overrightarrow{BM} + \overrightarrow{MN})\bigr)\cdot\vec{x_3}}
+\boxed{v_{43}(t)=-\bigl(\vec{\Omega}(1/0)\wedge(\overrightarrow{BM}+\overrightarrow{BN})\bigr)\cdot\vec{x_3}}
 $$
 
 On pose ensuite $k(t) = \dfrac{\dot{\theta}(t)}{\omega_m(t)}$.
@@ -226,12 +239,27 @@ T_{1/0} = \frac{1}{2}m_1 a_1^2 \dot{\theta}^2 + \frac{1}{2}\bigl(C_1 - m_1a_1^2\
 $$
 
 $$
-\boxed{T_{1/0} = \frac{1}{2}J_1\dot{\theta}^2(t)\ \text{avec}\ J_1 = C_1(O) = 3{,}5\times10^{7}\ \text{kg}\cdot\text{mm}^2 = 35\ \text{kg}\cdot\text{m}^2}
+\boxed{\begin{aligned}
+T_{1/0} &= \frac12 J_1\dot\theta^2(t),\\
+J_1 &= C_1(O)\\
+&= 3{,}5\times10^7\ \text{kg}\cdot\text{mm}^2\\
+&= 35\ \text{kg}\cdot\text{m}^2.
+\end{aligned}}
 $$
 
 ### Q13
 #### Solution
-$\vec{\Omega}(2/0) = -\dot{\theta}\,\vec{z_0}$ et $\overrightarrow{BG_2} = a_2\vec{x_2}$ ; avec $\overrightarrow{V}(B,2/0) = L\dot{\theta}\,\vec{y_1}$ et la projection $\vec{y_1} = \sin(2\theta)\,\vec{x_2} - \cos(2\theta)\,\vec{y_2}$ :
+Le transport de la vitesse de $B$ à $G_2$ sur le bras (2) donne
+
+$$
+\begin{aligned}
+\overrightarrow{V}(G_2,2/0)
+&=\overrightarrow{V}(B,2/0)+\vec{\Omega}(2/0)\wedge\overrightarrow{BG_2}\\
+&=L\dot{\theta}\,\vec{y_1}-a_2\dot{\theta}\,\vec{y_2}.
+\end{aligned}
+$$
+
+On remplace $\vec{y_1}$ par $\sin(2\theta)\,\vec{x_2}-\cos(2\theta)\,\vec{y_2}$, d'où
 
 $$
 \overrightarrow{V}(G_2,2/0) = L\dot{\theta}\sin(2\theta)\,\vec{x_2} - \bigl(L\cos(2\theta) + a_2\bigr)\dot{\theta}\,\vec{y_2}
@@ -287,7 +315,7 @@ $$
 
 ### Q17
 #### Solution
-Avec $\vec{\Omega}(3/0) \approx 0$, seul le rotor tourne : $T_{mot/0} = \dfrac{1}{2}J_m\omega_m^2$. L'énergie cinétique de $\Sigma$ vaut $T_{\Sigma/0} = T_{1/0} + T_{2/0} + T_{M_{ch}/0} + T_{mot/0}$, et avec $\dot{\theta} = k(t)\omega_m$ :
+Conformément aux hypothèses, on néglige l'énergie de translation du rotor et on retient son inertie de rotation $J_m$. Avec $\vec{\Omega}(3/0)\approx\vec{0}$, sa vitesse de rotation par rapport au bâti est celle qu'il a par rapport au corps du vérin. Ainsi $T_{mot/0}=\frac12 J_m\omega_m^2$. L'énergie cinétique de $\Sigma$ vaut $T_{\Sigma/0} = T_{1/0} + T_{2/0} + T_{M_{ch}/0} + T_{mot/0}$, et avec $\dot{\theta} = k(t)\omega_m$ :
 
 $$
 T_{\Sigma/0} = \frac{1}{2}\Bigl[J_1 + J_2(t) + J_{M_{ch}}(t)\Bigr]k^2(t)\,\omega_m^2 + \frac{1}{2}J_m\omega_m^2 = \frac{1}{2}J_{\Sigma}(t)\,\omega_m^2(t)
@@ -299,14 +327,21 @@ $$
 
 ### Q18
 #### Solution
-Bilan des puissances pour $\Sigma$ : les liaisons étant parfaites, les actions du bâti (pivot en $O$, appui ponctuel en $A$ glissant selon $\vec{x_0}$ sans frottement) ont une puissance nulle. Il reste la pesanteur sur $M_{ch}$ (hypothèse : les autres poids sont négligés) et le couple moteur du vérin (action interne 3/4) :
+Bilan des puissances pour $\Sigma$ : les liaisons étant parfaites, les actions du bâti (pivot en $O$, appui ponctuel en $A$ glissant selon $\vec{x_0}$ sans frottement) ont une puissance nulle. Il reste la pesanteur sur $M_{ch}$ (hypothèse : les autres poids sont négligés) et le couple moteur entre stator et rotor. Les autres actions intérieures sont celles de liaisons parfaites, de puissance mutuelle nulle. Ainsi
 
 $$
-P_{ext} = P_{pes}, \qquad P_{int} = C_m(t)\,\omega_m(t)
+\begin{aligned}
+P_{ext} &= P_{pes},\\
+P_{int} &= C_m(t)\,\omega_m(t).
+\end{aligned}
 $$
 
 $$
-P_{pes} = M_{ch}\vec{g}\cdot\overrightarrow{V}(C,2/0) = -M_{ch}\,g\,V_C = -2M_{ch}\,g\,L\cos\theta\,\dot{\theta}
+\begin{aligned}
+P_{pes} &= M_{ch}\vec{g}\cdot\overrightarrow{V}(C,2/0)\\
+&= -M_{ch}\,g\,V_C\\
+&= -2M_{ch}\,g\,L\cos\theta\,\dot{\theta}.
+\end{aligned}
 $$
 
 Avec $\dot{\theta} = k(t)\omega_m$, on écrit $P_{pes} = C_{pes}(t)\,\omega_m(t)$ :
@@ -315,18 +350,35 @@ $$
 \boxed{C_{pes}(t) = -2\,M_{ch}\,g\,L\,k(t)\cos\theta(t)}
 $$
 
-(négatif en montée : la pesanteur s'oppose au mouvement). Le TEC $\dfrac{dT_{\Sigma/0}}{dt} = P_{ext} + P_{int}$ donne alors :
+Le théorème de l'énergie cinétique $\dfrac{dT_{\Sigma/0}}{dt} = P_{ext} + P_{int}$ donne alors, pour $\omega_m\ne 0$,
 
 $$
-C_m(t) = J_{\Sigma}(t)\frac{d\omega_m}{dt} + \frac{1}{2}\frac{dJ_{\Sigma}}{dt}\omega_m(t) - C_{pes}(t) = C_{aa}(t) + \frac{1}{2}\frac{dJ_{\Sigma}}{dt}\omega_m(t) - C_{pes}(t)
+C_m(t) = J_{\Sigma}(t)\frac{d\omega_m}{dt} + \frac{1}{2}\frac{dJ_{\Sigma}}{dt}\omega_m(t) - C_{pes}(t) = C_a(t) + \frac{1}{2}\frac{dJ_{\Sigma}}{dt}\omega_m(t) - C_{pes}(t)
 $$
+
+L'expression du couple se prolonge au démarrage par continuité.
+
+En montée, $P_{pes}<0$. Avec le sens positif de Q9, la tige rentre, donc $\omega_m<0$ et $C_{pes}>0$. La figure 8 donne les couples à fournir en valeur positive.
 
 ### Q19
 #### Solution
-- Courbe « couple à vitesse constante » ($\omega_m = $ cste, donc $\dot{\omega}_m = 0$, $C_{aa} = 0$) : elle ne contient que les termes $\frac{1}{2}\frac{dJ_\Sigma}{dt}\omega_m - C_{pes}$ ;
-- courbe « couple de démarrage » : elle contient en plus le terme $C_{aa} = J_\Sigma\dot{\omega}_m > 0$ (démarrage en phase d'accélération).
+Pour comparer les courbes de la figure 8, on compte ici les couples et la vitesse moteur positivement dans le sens du levage. À angle initial identique, le terme de charge $-C_{pes}$ est commun aux deux essais.
 
-**Conclusion** : la forte variation du couple moteur selon $\theta$ est portée par le **couple dû à la charge** $C_{pes}$ (terme prépondérant, via $\cos\theta$ et $k(t)$) ; le **couple dû à l'accélération** $C_{aa}$ est significatif au démarrage (écart entre les deux courbes) ; le terme $\frac{1}{2}\frac{dJ_\Sigma}{dt}\omega_m$ est faible car $J_\Sigma$ varie lentement avec $\theta$.
+- À vitesse constante, $C_a=0$. Il reste $C_{\text{établi}}=-C_{pes}+\tfrac12\dot J_\Sigma\omega_m$.
+- Au démarrage de la rampe, $\omega_m(0)=0$. Il reste $C_{\text{dém}}=-C_{pes}+J_\Sigma\dot\omega_m(0)$.
+
+La différence des deux courbes est donc
+
+$$
+C_{\text{dém}}-C_{\text{établi}}
+=C_a(0)-\left(\tfrac12\dot J_\Sigma\omega_m\right)_{\text{établi}}.
+$$
+
+On lit un écart d'environ 0,06 N·m pour des couples de 1,6 à 4,4 N·m.
+
+La figure 13 permet de distinguer les deux contributions. Au minimum de $J_\Sigma$, vers $58^\circ$, le terme en $\dot J_\Sigma$ s'annule. L'écart y donne donc $C_a(0)$.
+
+Comme $J_\Sigma$ varie de moins de 4 % sur la plage, le couple d'accélération varie lui aussi de moins de 4 % pour une même pente de rampe. L'écart des deux courbes reste presque constant. Les deux termes inertiels sont donc faibles devant le **couple dû à la charge**, qui explique l'essentiel de la variation.
 
 ### Q20
 #### Solution
@@ -345,144 +397,221 @@ def Ctherm(C, t):
 
 ### Q21
 #### Solution
-L'exécution donne $C_{th} = 2{,}34$ N·m. La validation du moteur consiste à comparer ce couple thermique équivalent au **couple nominal** $C_{nom}$ du moteur donné en annexe 2 (image non OCRisée) :
+Le couple thermique équivalent donné par le sujet vaut $C_{th}=2{,}34$ N·m. D'après l'annexe 2 et la figure 8,
 
 $$
-\text{Moteur validé si}\ C_{th} \leq C_{nom}\ \text{(avec marge)}
+\begin{aligned}
+C_{th}&=2{,}34\ \text{N·m}<C_{nom}=2{,}9\ \text{N·m},\\
+C_{\text{pointe}}&\simeq 4{,}4\ \text{N·m}<C_{\max}=9{,}9\ \text{N·m}.
+\end{aligned}
 $$
 
-Avec $C_{th} = 2{,}34$ N·m, le choix du moteur est **validé** dès que son couple nominal dépasse 2,34 N·m avec la marge prévue au cahier des charges (le moteur retenu, avec son réducteur de rapport 1/40, satisfait cette condition — valeur exacte de $C_{nom}$ à lire en annexe 2).
+**Le moteur convient** pour l'échauffement sur le cycle et pour le démarrage. Avec le réducteur parfait de rapport $1/40$, la pointe en sortie vaut environ $40\times4{,}4=176$ N·m, en deçà des 180 N·m admissibles.
 
 ## Partie 4 — Analyse de la structure du chariot JacXson
 
 ### Q22
 #### Solution
-On isole la poutre (51). Chaque bielle (6i), articulée par deux liaisons sphériques, ne transmet qu'un effort dirigé suivant son axe : **1 inconnue d'effort par bielle**, soit 3 inconnues au total. Le PFS de la poutre fournit 6 équations ; les 3 contraintes sont indépendantes (configuration non dégénérée des trois axes de bielles), donc :
+La figure 11 comporte six solides mobiles (deux bras, trois bielles et la poutre). Les deux glissières et les six liaisons sphériques introduisent $N_s=2\times 5+6\times 3=28$ inconnues de liaison.
+
+- Les deux translations commandées des bras suivant $\vec{y_0}$ permettent le levage par mouvement commun et le tangage par mouvement différentiel.
+- À bras immobilisés, la poutre conserve les trois mobilités indiquées dans le sujet, deux translations suivant $\vec{x}$ et $\vec{z}$ et une rotation autour de $\vec{y}$.
+- Chaque bielle peut tourner autour de la droite joignant ses deux centres de rotule, soit trois mobilités internes.
+
+Avec $m=2+3+3=8$ et $n=6$ solides mobiles, on trouve
 
 $$
-m = 6 - 3 = 3\ \text{mobilités}, \qquad h = 3 - (6 - 3) = 0
+\boxed{\begin{aligned}
+h&=N_s-6n+m\\
+&=28-36+8\\
+&=0.
+\end{aligned}}
 $$
 
-$$
-\boxed{\text{Le positionnement de la poutre (51) par rapport au bâti est isostatique } (h = 0)}
-$$
-
-Les 3 mobilités sont : **1 rotation limitée autour de l'axe $\vec{y_0}$**, et **2 translations limitées selon $\vec{x_0}$ et $\vec{z_0}$** (les bras étant en glissière d'axe $\vec{y_0}$ avec le châssis). **Exigence satisfaite** : Id « 5.1 » (mobilités transversales libres selon $\vec{x}$ et $\vec{z}$, et mobilité d'orientation, pour faciliter l'engagement des broches).
+Le montage est **isostatique**. Les efforts de liaison sont donc déterminables, comme le demande l'exigence **5.2**. Les deux translations libres satisfont l'exigence **5.1**. Ce décompte ne vérifie pas les amplitudes des déplacements.
 
 ## Partie 5 — Commandes des vérins électriques
 
 ### Q23
 #### Solution
-En suivant le gabarit du diagramme d'état composite du Mode Roulis (annexe 7, image) — chaque mode comporte un état « attente » et un état actif, avec arrêt sur l'événement Butée — on complète :
+**Mode Levage.** Les actions à inscrire dans les deux états sont les suivantes.
 
-**Mode Levage** (commande identique des quatre actionneurs) :
+| État | Action |
+|---|---|
+| LEVER | do / VG1+ VG2+ VD1+ VD2+ |
+| BAISSER | do / VG1− VG2− VD1− VD2− |
 
-| Transition | Événement | Actions |
+**Mode Tangage.** On reprend les transitions du mode Roulis de l'annexe 7 en remplaçant les ordres de roulis par ceux de tangage. Les actions sont celles du DR.
+
+| Élément du diagramme | Sens direct, à gauche | Sens indirect, à droite |
 |---|---|---|
-| Attente → Levage | $L+$ | $VG1+ = VG2+ = VD1+ = VD2+ = 1$ |
-| Attente → Descente | $L-$ | $VG1- = VG2- = VD1- = VD2- = 1$ |
-| état actif → Attente | Butée (ou fin de commande) | toutes les commandes à 0 |
+| Depuis Attente | [T+] | [T−] |
+| Action | do / VG1− VG2+ VD1− VD2+ | do / VG1+ VG2− VD1+ VD2− |
+| Boucle sur l'état | [T+ ET NON (Butée)] | [T− ET NON (Butée)] |
+| Vers l'état final | [Butée] | [Butée] |
 
-**Mode Tangage** (rotation autour de $\vec{z_0}$, les deux vérins « 1 » en opposition des deux vérins « 2 ») :
-
-| Transition | Événement | Actions |
-|---|---|---|
-| Attente → Tangage direct | $T+$ | $VG1+ = VD1+ = 1$ et $VG2- = VD2- = 1$ |
-| Attente → Tangage indirect | $T-$ | $VG1- = VD1- = 1$ et $VG2+ = VD2+ = 1$ |
-| état actif → Attente | Butée | toutes les commandes à 0 |
+Dans les deux modes, une butée coupe tous les ordres et ramène le diagramme principal à l'initialisation.
 
 (Le Mode Roulis donné en annexe 7 suit le même gabarit avec le groupement par côté : $R+$ commande $VG1+ = VG2+ = 1$ et $VD1- = VD2- = 1$.)
 
 ### Q24
 #### Solution
-Commande $L+$ sur $[0, t_1]$ suivie de $T+$ sur $[t_1, t_2]$ (Butée = 0) :
+Le chronogramme du DR comporte un temps d'arrêt entre les deux ordres. On note $t_1$ et $t_2$ le début et la fin du levage, $t_3$ le début du tangage et $t_4$ le front montant de Butée, qui précède la fin de $T+$.
 
-| Signal | $[0, t_1]$ (L+) | $[t_1, t_2]$ (T+) |
-|---|---|---|
-| $VG1+$ | 1 | 1 |
-| $VG1-$ | 0 | 1 |
-| $VD2+$ | 1 | 0 |
-| $VD2-$ | 0 | 1 |
+| Signal | Avant $t_1$ | $[t_1,t_2[$ | $[t_2,t_3[$ | $[t_3,t_4[$ | Dès $t_4$ |
+|---|---|---|---|---|---|
+| VG1+ | 0 | 1 | 0 | 0 | 0 |
+| VG1− | 0 | 0 | 0 | 1 | 0 |
+| VD2+ | 0 | 1 | 0 | 1 | 0 |
+| VD2− | 0 | 0 | 0 | 0 | 0 |
 
- soit $VG1+ = 1$ sur $[0,t_2]$, $VG1- = 1$ sur $[t_1,t_2]$, $VD2+ = 1$ sur $[0,t_1]$, $VD2- = 1$ sur $[t_1,t_2]$. Si une butée soft est atteinte (Butée = 1), toutes les commandes retombent à 0.
+Ainsi, VD2+ présente deux créneaux. Le second s'interrompt dès la butée. À la disparition de celle-ci, $T+$ est déjà retombé.
 
 ## Partie 6 — Asservissement en position d'un bras
 
 ### Q25
 #### Solution
-Sur l'intervalle $\theta \in [45°, 65°]$, la figure 13 (image) montre que $J_\Sigma$ varie très peu : on fait l'hypothèse que **$J_\Sigma$ est constante** sur cet intervalle, et on retient la **valeur moyenne arrondie à l'entier** (en kg·mm²) lue sur la figure 13. (Valeur numérique à lire sur la figure 13, image non OCRisée — hypothèse et méthode données.)
+Sur $[45^\circ,65^\circ]$, la figure 13 donne environ 173,2 à 173,4 kg·mm². Les variations sont inférieures à 0,2 %. On assimile donc l'inertie équivalente à une constante et on retient, à l'entier près,
+
+$$
+\boxed{J_\Sigma\simeq 173\ \mathrm{kg\,mm^2}=1{,}73\times 10^{-4}\ \mathrm{kg\,m^2}.}
+$$
 
 ### Q26
 #### Solution
-Chaîne directe : consigne $L_{3C}(p)$ → comparateur → $D(p) = K_D$ → MCC ($u$, $i$, $e = K_e\omega$, $C_m = K_c i$) → réducteur $K_R = r$ → vis-écrou $K_V = \dfrac{p_p}{2\pi}$ → intégration $\dfrac{1}{p}$ → $L_3(p)$, avec retour unitaire de $L_3$. La FTBO vaut :
+Pour distinguer le pas de vis $p_p=5$ mm de la variable de Laplace $p$, on note $q=K_RK_V=r p_p/(2\pi)$, en mm/rad. Comme $L_3$ est exprimée en mm, $K_D$ est exprimé en V/mm.
+
+Avec $C_R(p)=0$, les équations de la figure 14 donnent
 
 $$
-F(p) = K_D\cdot\frac{K_c}{(R+Lp)(J_\Sigma p + f) + K_eK_c}\cdot r\cdot\frac{p_p}{2\pi}\cdot\frac{1}{p}
+\begin{aligned}
+(R+Lp)I(p)&=U(p)-K_e\Omega(p),\\
+(J_\Sigma p+f)\Omega(p)&=K_cI(p),\\
+L_3(p)&=\frac{q}{p}\Omega(p).
+\end{aligned}
 $$
 
+En éliminant $I(p)$ puis en incluant le correcteur, on obtient
+
 $$
-\boxed{F(p) = \frac{K_D\, r\, p_p\, K_c}{2\pi\, p\,\bigl((R+Lp)(J_\Sigma p + f) + K_eK_c\bigr)}}
+F(p) = \frac{K_D\, r\, p_p\, K_c}{2\pi\, p\,\bigl((R+Lp)(J_\Sigma p + f) + K_eK_c\bigr)}.
 $$
 
-Forme canonique : $F(p) = \dfrac{K}{p\,(1+\tau_1 p)(1+\tau_2 p)}$ avec $K = \dfrac{K_D r p_p K_c}{2\pi(Rf + K_eK_c)}$. Le système est **classe 1** (un intégrateur $\frac{1}{p}$) : l'erreur statique de position est **nulle** pour une consigne en échelon — le critère de précision vis-à-vis de la consigne est respecté.
+Posons $a=Rf+K_eK_c$, $b=RJ_\Sigma+Lf$ et $c=LJ_\Sigma$. La forme canonique est
+
+$$
+\boxed{F(p)=\frac{K_D q K_c/a}{p\left(1+\dfrac{b}{a}p+\dfrac{c}{a}p^2\right)}.}
+$$
+
+La boucle est de classe 1. Pour une consigne en échelon d'amplitude $A$ et une boucle fermée stable, l'erreur finale vaut $\lim_{p\to0} A/(1+F(p))=0$. **L'exigence 4.3.1 est satisfaite.**
 
 ### Q27
 #### Solution
-Le diagramme de Bode de $F(p)$ pour $K_D = 1$ (DR, image) part de $-90°$ (intégrateur) et tend vers $-270°$ (trois pôles). **Construction** : multiplier $K_D$ ne change que le gain ($+20\log_{10}K_D$ dB), pas la phase. Soit $\omega_{-135°}$ la pulsation où la phase vaut $-135°$ (marge de phase visée $\Delta\varphi = 45°$) : on relève $G_{dB}(\omega_{-135°})$ pour $K_D = 1$ et l'on règle
+L'exigence 4.2 impose $M_\varphi>60^\circ$ et $M_G>18$ dB. Pour $K_D>0$, la phase reste inchangée et le gain se translate de $\Delta=20\log_{10}K_D$ dB par rapport au tracé pour $K_D=1$.
+
+Sur le DR, on trace les horizontales de phase ci-dessous. De chaque intersection avec la courbe, on remonte verticalement jusqu'à la courbe de gain.
+
+| Phase | Pulsation approximative | Gain pour $K_D=1$ | Condition sur $\Delta$ |
+|---|---|---|---|
+| $-120^\circ$ | 560 rad/s | $-73$ dB | $\Delta<73$ dB |
+| $-180^\circ$ | 830 rad/s | $-73{,}6$ dB | $\Delta<73{,}6-18=55{,}6$ dB |
+
+La marge de gain est la plus contraignante. La limite graphique de $K_D$ est donc voisine de $10^{55{,}6/20}\simeq 600$. On choisit **$K_D=500$ V/mm**, valeur retenue pour la suite, soit $\Delta\simeq54$ dB.
+
+Pour lire la coupure, on trace l'horizontale à $-54$ dB sur le diagramme initial prolongé vers les basses fréquences. À partir de $-62$ dB à 100 rad/s, la pente de $-20$ dB par décade donne $\omega_{0\,\mathrm{dB}}\simeq100\times10^{-8/20}\simeq40$ rad/s. En dessous de $\sqrt{a/c}$, la phase de Q26 vaut
 
 $$
-20\log_{10}K_D = -G_{dB,\,K_D=1}(\omega_{-135°})
+\varphi(\omega)=-90^\circ-\arctan\!\left(\frac{b\omega}{a-c\omega^2}\right).
 $$
 
-La marge de gain se lit à la pulsation $\omega_{-180°}$ où la phase vaut $-180°$ : $MG = -G_{dB}(\omega_{-180°})$ après réglage. (Valeurs numériques à lire sur le diagramme de Bode du DR, image non OCRisée — méthode et constructions données.)
+Elle est donc proche de $-92^\circ$ à la coupure. Les deux marges sont
+
+$$
+\boxed{\begin{aligned}
+M_\varphi&\simeq180^\circ-92^\circ=88^\circ,\\
+M_G&\simeq73{,}6-54\simeq20\ \mathrm{dB}.
+\end{aligned}}
+$$
+
+**Les deux marges conviennent.** Le tracé diffère légèrement du modèle de l'annexe 9. Avec les coefficients de Q26, à $\omega=\sqrt{a/c}\simeq833$ rad/s, la phase vaut $-180^\circ$ et le module vaut $K_D q K_c/(b\omega^2)$, soit une marge de gain calculée d'environ 22,6 dB. La conclusion est la même.
 
 ### Q28
 #### Solution
-**Temps de réponse à 5 %** : bande $[0{,}95\times372\,;\,1{,}05\times372] = [353{,}4\,;\,390{,}6]$ mm autour de la valeur finale ; on lit sur la courbe du DR l'instant où $l_3(t)$ entre définitivement dans cette bande. (Lecture graphique sur image — valeur à reporter du DR.)
+**Temps de réponse à 5 %.** La bande autour de 372 mm est $[353{,}4\,;\,390{,}6]$ mm. La réponse du DR est croissante. On trace l'horizontale à 353,4 mm et on projette son intersection avec la courbe sur l'axe des temps. On lit **$T_{r5\%}\simeq0{,}065$ s**.
 
-**Tension maximale à $t = 0^+$** : à $t = 0^+$, $l_3(0^+) = 0$ et $\omega(0^+) = 0$, donc $e(0^+) = 0$ ; l'erreur $\varepsilon(0^+) = L_{3C} - l_3 = 372$ mm est maximale, d'où la tension commandée :
+**Tension maximale.** La position est continue et $l_3(0^+)=0$. La commande proportionnelle est donc maximale à l'instant où la consigne passe à 372 mm.
 
 $$
-\boxed{u(0^+) = K_D\,\varepsilon(0^+) = 500 \times 0{,}372 = 186\ \text{V} > U_{nom} = 72\ \text{V}}
+\boxed{\begin{aligned}
+u(0^+)&=K_D\bigl(l_{3C}(0^+)-l_3(0^+)\bigr)\\
+&=500\times372\ \text{V}\\
+&=186\,000\ \text{V}.
+\end{aligned}}
 $$
 
-**Conclusion** : le modèle linéaire non saturé n'est **pas valide** physiquement (la tension commandée dépasserait la tension nominale du moteur) ; il faut ajouter un bloc de saturation à 72 V — ce qui est fait à la question suivante.
+Cette valeur correspond à la pointe initiale de la figure 15. Elle dépasse très largement les 72 V disponibles. **Le modèle linéaire ne convient pas pour cet échelon.** Il faut introduire une saturation.
+
+La suite de la figure 15 présente des tensions négatives, incompatibles avec la courbe du DR pour ce même correcteur proportionnel. En effet, $u=K_D(372-l_3)$ reste positif tant que $l_3<372$ mm.
 
 ### Q29
 #### Solution
-Sur la courbe de $l_3(t)$ avec saturation : la **zone saturée** est la zone initiale, tant que $|u| = 72$ V (erreur maximale, montée à vitesse maximale) ; la **zone non saturée** est la zone finale, lorsque l'erreur devient assez faible pour que $|u| < 72$ V (approche de la consigne). Le temps de réponse à 5 % se lit dans la bande $[353{,}4\,;\,390{,}6]$ mm (lecture sur le DR, image). **Conclusion** : la rapidité est conforme au cahier des charges si ce $T_{r5\%}$ est inférieur à la valeur exigée (diagramme d'exigences, image non OCRisée — à confirmer).
+Sur le DR, la **zone saturée** correspond à la rampe presque rectiligne de 0 à environ 2,6 s. La tension est plafonnée, d'où une vitesse pratiquement constante après le démarrage. La **zone non saturée** se situe au raccordement avec le palier à 372 mm, puis sur ce palier.
+
+L'horizontale à 353,4 mm coupe la rampe vers 2,5 s. La réponse reste ensuite dans la bande à 5 %. Ainsi, **$T_{r5\%}\simeq 2{,}5\ \text{s}<120\ \text{s}$**, ce qui satisfait l'exigence 4.1 sur la courbe fournie.
+
+La pente du DR, voisine de 140 mm/s, ne concorde toutefois pas avec une saturation à 72 V et les paramètres de l'annexe 9. En régime établi, sans couple résistant, Q26 donne pour cette tension
+
+$$
+V_{\text{établie}}=\frac{qK_c}{a}\times72\simeq5{,}7\ \text{mm/s}.
+$$
+
+La valeur de 2,5 s est donc une lecture du DR.
 
 ### Q30
 #### Solution
-Avec $L_{3C}(p) = 0$ et $C_R(p)$ injecté sur la sommation de couple moteur, le schéma bloc donne :
+À consigne nulle, $U(p)=-K_D L_3(p)$. Le couple résistant se soustrait au couple moteur **après** le bloc $K_c$. En reprenant les notations de Q26,
 
 $$
-L_3(p) = \frac{r p_p}{2\pi p}\cdot\frac{K_c\bigl(u - (R+Lp)\frac{C_R}{K_c}\bigr)}{(R+Lp)(J_\Sigma p+f)+K_eK_c}, \quad u = -K_D L_3(p)
+\begin{aligned}
+(J_\Sigma p+f)\Omega(p)&=K_c I(p)-C_R(p),\\
+(a+bp+cp^2)\Omega(p)&=K_c U(p)-(R+Lp)C_R(p).
+\end{aligned}
 $$
 
-D'où, sous forme canonique (gain $-R/K_D$, un zéro $\tau_e = L/R$, trois pôles) :
+Avec $pL_3(p)=q\Omega(p)$, on obtient
 
 $$
-\boxed{G(p) = \frac{L_3(p)}{C_R(p)} = -\frac{r\,p_p\,K_c\,(R+Lp)}{2\pi\,p\,\bigl((R+Lp)(J_\Sigma p+f)+K_eK_c\bigr) + K_D\,r\,p_p\,K_c}}
+G(p)=\frac{L_3(p)}{C_R(p)}
+=-\frac{q(R+Lp)}{p(a+bp+cp^2)+K_DqK_c}.
+$$
+
+En divisant par le terme constant du dénominateur, on trouve la forme canonique
+
+$$
+\boxed{G(p)=-\frac{R}{K_DK_c}\,
+\frac{1+\dfrac LR p}{1+\dfrac{a}{K_DqK_c}p+\dfrac{b}{K_DqK_c}p^2+\dfrac{c}{K_DqK_c}p^3}.}
 $$
 
 ### Q31
 #### Solution
-Par le théorème de la valeur finale appliqué à l'échelon $C_R(p) = \dfrac{C_{R0}}{p}$ :
+La boucle est stable pour le réglage de Q27. Le théorème de la valeur finale appliqué à $C_R(p)=C_{R0}/p$ donne
 
 $$
-l_{3\infty} = \lim_{p\to 0} p\,G(p)\,\frac{C_{R0}}{p} = G(0)\,C_{R0} = -\frac{R}{K_D}\,C_{R0}
+\begin{aligned}
+l_{3\infty}
+&=\lim_{p\to 0}p\,G(p)\frac{C_{R0}}{p}\\
+&=-\frac{R}{K_D K_c}C_{R0}.
+\end{aligned}
 $$
 
-$$
-l_{3\infty} = -\frac{0{,}24}{500}\times 2{,}3 = -1{,}104\times10^{-3}\ \text{m}
-$$
+Avec $K_D=500$ V/mm, on obtient
 
 $$
-\boxed{l_{3\infty} \approx -1{,}1\ \text{mm}}
+\boxed{l_{3\infty}=-\frac{0{,}24\times 2{,}3}{500\times0{,}24}\ \text{mm}
+=-0{,}0046\ \text{mm}.}
 $$
 
-Erreur relative : $\dfrac{1{,}1}{372} \approx 0{,}30\ \%$. **Précision** : l'erreur statique n'est pas nulle (le couple résistant entre avant l'intégrateur) ; l'exigence de précision est respectée si le CdC tolère 0,3 % (valeur exacte de l'exigence en image — à confirmer), ce qui motive l'amélioration de la question Q32.
+La consigne étant nulle, l'erreur finale vaut $+4{,}6\ \mu\text{m}$. **L'exigence 4.3.2 n'est pas satisfaite**, car elle impose une erreur nulle pour un échelon de couple. La précision vis-à-vis de la consigne seule (4.3.1) reste acquise.
 
 ### Q32
 #### Solution
@@ -490,11 +619,15 @@ $$
 D(p) = \frac{K_i(1+T_i p)}{T_i p} = K_i + \frac{K_i}{T_i p}
 $$
 
-C'est un **correcteur PI** (proportionnel-intégral). **Justification** : le pôle ajouté à l'origine porte la FTBO à la classe 2, donc l'erreur statique vis-à-vis d'un échelon de couple résistant devient nulle ; le zéro $(1+T_i p)$, placé à basse fréquence ($T_i$ grand devant les constantes de temps du système), ne dégrade pas la dynamique : on règle $T_i$ pour conserver la même pulsation de coupure $\omega_{0dB}$ (et donc la même marge de phase) qu'avec le correcteur proportionnel.
+C'est un **correcteur proportionnel-intégral (PI)**. L'intégrateur supplémentaire, placé en amont de la perturbation, porte la boucle ouverte à la classe 2. En remplaçant $K_D$ par $D(p)$ dans la première expression de $G(p)$ en Q30, on voit que son dénominateur tend en module vers l'infini quand $p\to0$. Ainsi $G_{\mathrm{PI}}(0)=0$ et, si la boucle est stable, l'erreur finale due à un échelon de couple s'annule.
+
+À la pulsation de coupure initiale $\omega_c$, on règle $K_i$ pour avoir $\lvert D(j\omega_c)\rvert=K_D$. Le PI ajoute un retard de phase de $\arctan(1/(T_i\omega_c))$. Choisir $T_i\omega_c\gg1$ **limite la perte de marge de phase** sans l'annuler.
 
 ### Q33
 #### Solution
-Sur la figure 16 : la réponse à l'échelon de consigne de 372 mm atteint 372 mm ; à $t = 500$ s, l'échelon de couple résistant de 2,3 N·m provoque une chute transitoire (≈ 371 mm sur l'agrandissement) puis la position **revient à 372 mm** en régime permanent grâce à l'action intégrale. **Conclusion** : le correcteur PI élimine l'erreur statique due au couple résistant (précision améliorée) sans dégrader la stabilité ni la rapidité (même $\omega_{0dB}$) : le choix et le réglage de ce correcteur sont **pertinents** vis-à-vis des exigences de précision.
+Sur la figure 16, après le dépassement initial, la position se stabilise à 372 mm pour une consigne de 372 mm. À $t=500$ s, l'échelon de couple résistant de 2,3 N·m provoque une chute transitoire jusqu'à environ 370,1 mm sur l'agrandissement, puis la position **revient à 372 mm**.
+
+Le PI conserve la précision en poursuite (4.3.1) et annule l'écart permanent dû à la perturbation (4.3.2). **Le choix et le réglage satisfont les deux exigences de précision.**
 
 ## Partie 7 — Synthèse
 
@@ -503,18 +636,21 @@ Sur la figure 16 : la réponse à l'échelon de consigne de 372 mm atteint 372 m
 | Question du tableau | Réponse |
 |---|---|
 | Mode le plus énergivore | **Roulage** (aller-retour de 100 m : 2 392 kJ > 420 kJ pour un cycle de pose/dépose) |
-| Termes prépondérants du couple moteur | **Couple dû à la charge** (prépondérant) ; **couple dû à l'accélération** significatif au démarrage |
+| Termes prépondérants du couple moteur | **Couple dû à la charge** seul (Q19) |
 | Commandes identiques en Roulis sens positif | $VG1 = VG2$ **et** $VD1 = VD2$ (groupement par côté, en opposition gauche/droite) |
-| Influence du deuxième correcteur (PI) | Id 4.3.1 (précision) : **amélioration** ; Id 4.3.2 (stabilité) : **pas de changement** ($\omega_{0dB}$ conservée) ; Id 4.2 (rapidité) : **pas de changement** |
-
-(La correspondance exacte des Id d'exigences figure sur le diagramme d'exigences, image non OCRisée.)
+| Id 4.3.1, précision vis-à-vis de la consigne | **Pas de changement**. L'erreur finale était déjà nulle avec le correcteur P. |
+| Id 4.3.2, précision vis-à-vis de la perturbation | **Amélioration**. L'action intégrale annule l'erreur permanente. |
+| Id 4.2, stabilité | **Dégradation**. À coupure identique, le PI réduit la marge de phase (Q32). |
 
 ## Bilan
 
-- **Partie 1 (énergie)** : échanges MEI (flux/effort) ; $P = U\times I$ à tension constante ; énergie par intégration numérique (rectangles) ; $W_{bat} = U_{bat}C_{bat}$ (Wh → J × 3 600) ; 6 batteries en série, 72 V, 52 Ah (C5) → 3 744 Wh, soit **3 opérations** complètes à 80 % de charge (2 812 kJ/opération).
-- **Partie 2 (géométrie Scott-Russell)** : avec $OB = AB = BC = L$, $H = 2L\sin\theta$ et $\lambda = 2L\cos\theta$ ; entraxe du vérin $l_3 = \sqrt{(A_3\cos\theta + B_3\sin\theta)^2 + (C_3\cos\theta + D_3\sin\theta)^2}$ avec $A_3 = 2L - l_1 - l_2$, $B_3 = e_1 - e_2$, $C_3 = -(e_1+e_2)$, $D_3 = l_2 - l_1$ ; course utile = $\Delta l_3$ entre butées ; longueur filetée $\geq$ course + longueur d'écrou.
-- **Partie 3 (TEC)** : torseurs cinématiques/cinétiques ; $J_1 = C_1$ ; $J_2(t) = C_2 + m_2[L^2\sin^2 2\theta + (L\cos 2\theta + a_2)^2]$ ; $J_{M_{ch}}(t) = 4M_{ch}L^2\cos^2\theta$ ; $J_\Sigma = J_m + k^2(J_1 + J_2 + J_{M_{ch}})$ ; $C_m = J_\Sigma\dot\omega_m + \frac{1}{2}\frac{dJ_\Sigma}{dt}\omega_m - C_{pes}$ avec $C_{pes} = -2M_{ch}gLk\cos\theta$ ; couple thermique $C_{th} = \sqrt{\sum T_iC_i^2/T_{cycle}} = 2{,}34$ N·m < couple nominal → moteur validé.
-- **Partie 4 (structure)** : 3 bielles à rotules = 3 inconnues, 3 mobilités indépendantes → $h = 0$, isostatique ; mobilités $R_y$, $T_x$, $T_z$ ; exigence Id 5.1.
+- **Partie 1 (énergie)** : échanges MEI (flux/effort) ; $P = U\times I$ à tension constante ; énergie par intégration numérique (rectangles) ; $W_{bat} = U_{bat}C_{bat}$ (Wh → J × 3 600) ; 6 batteries en série, 72 V, 52 Ah (C5) → 3 744 Wh, soit **3 opérations** complètes avec 80 % de l'énergie disponible (2 812 kJ/opération).
+- **Partie 2 (géométrie Scott-Russell)** : avec $OB = AB = BC = L$, $H = 2L\sin\theta$ et $\lambda = 2L\cos\theta$ ; entraxe du vérin $l_3 = \sqrt{(A_3\cos\theta + B_3\sin\theta)^2 + (C_3\cos\theta + D_3\sin\theta)^2}$
+  avec $A_3 = 2L - l_1 - l_2$, $B_3 = e_1 - e_2$, $C_3 = -(e_1+e_2)$, $D_3 = l_2 - l_1$ ; course utile $\Delta l_3\simeq 375$ mm entre butées mécaniques, filetage de 510 mm pour 440 mm requis.
+- **Partie 3 (TEC)** : torseurs cinématiques/cinétiques ; $J_1 = C_1$ ; $J_2(t) = C_2 + m_2[L^2\sin^2 2\theta + (L\cos 2\theta + a_2)^2]$ ; $J_{M_{ch}}(t) = 4M_{ch}L^2\cos^2\theta$ ; $J_\Sigma = J_m + k^2(J_1 + J_2 + J_{M_{ch}})$.
+  $C_m = J_\Sigma\dot\omega_m + \frac{1}{2}\frac{dJ_\Sigma}{dt}\omega_m - C_{pes}$ avec $C_{pes} = -2M_{ch}gLk\cos\theta$ ; couple thermique $C_{th} = \sqrt{\sum T_iC_i^2/T_{cycle}} = 2{,}34$ N·m < couple nominal → moteur validé.
+- **Partie 4 (structure)**. Les deux glissières et six rotules imposent 28 inconnues. Avec huit mobilités dont trois internes, $h=0$. Les translations libres répondent à l'exigence 5.1 et la détermination des efforts à la partie statique de l'exigence 5.2.
 - **Partie 5 (commande)** : Levage = 4 vérins identiques ; Tangage = vérins « 1 » en opposition des « 2 » ; Roulis = groupement par côté ($VG1 = VG2$, $VD1 = VD2$) ; arrêt sur Butée.
-- **Partie 6 (asservissement)** : MCC ($R$, $L$, $K_e = K_c$, $f$, réducteur $r$, vis-écrou $p_p/2\pi$) ; FTBO classe 1 → erreur de position nulle ; $K_D$ réglé par la marge de phase (Bode) ; $u_{max} = K_D\varepsilon_{max} = 186$ V > 72 V → saturation nécessaire ; $G(p) = L_3/C_R$ de gain statique $-R/K_D$ → $l_{3\infty} \approx -1{,}1$ mm pour $C_{R0} = 2{,}3$ N·m ; correcteur **PI** pour annuler cette erreur sans changer $\omega_{0dB}$.
-- **Limites** : questions appuyées sur des images non OCRisées (annexes 1, 2, 3, 6, 7, figures 7, 8, 13, 15, 16, DR, diagrammes d'exigences) traitées par la méthode et les réponses déductibles du texte ; lectures graphiques et valeurs de CdC à confirmer sur les planches originales (détails dans la revue).
+- **Partie 6 (asservissement)** : MCC ($R$, $L$, $K_e = K_c$, $f$, réducteur $r$, vis-écrou $p_p/2\pi$).
+  FTBO classe 1 → erreur de position nulle ; $K_D=500$ V/mm respecte les deux marges de stabilité. La tension initiale de $186\,000$ V impose de modéliser la saturation.
+  Le gain statique $G(0)=-R/(K_DK_c)$ donne $l_{3\infty}=-0{,}0046$ mm pour $C_{R0} = 2{,}3$ N·m ; correcteur **PI** pour annuler cette erreur sans changer $\omega_{0dB}$.

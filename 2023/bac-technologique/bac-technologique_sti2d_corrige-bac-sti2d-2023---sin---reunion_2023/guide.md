@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D 2023 - SIN - Réunion 2023 · Corrigé guidé
+# Bac technologique STI2D — SIN — Le Trambus du Pays Basque · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -13,7 +15,7 @@ Peut-on attirer les automobilistes vers les transports collectifs et assurer une
 - **Partie commune, 2 h 30 pour 12 points.** Les lectures de Q1.2 et Q3.2 et les calculs d’émissions permettent d’avancer vite. Réserver du temps au bilan d’énergie de Q4.7, puis aux tracés de statique et à la synthèse. Le document de correction comporte aussi une étude du réseau.
 - **Enseignement spécifique SIN, 1 h 30 pour 8 points.** On étudie le capteur, la liaison LIN puis l’algorithme de recharge. Le décodage est l’étape délicate. Découper la trame au brouillon avant de remplir le DRS2 et garder quelques minutes pour tester la boucle de charge.
 
-**Repères de lecture.** Le document de correction fourni porte la mention « SESSION 2022 » et le code `22-2D2IDSINME2C`. On conserve ses 41 repères, y compris le passage de Q5.1 à Q5.3. Pour travailler avec l’énoncé Réunion 2023 (`23-2D2IDSINLR1`), seules les correspondances suivantes changent.
+**Repères de lecture.** Le PDF fourni est un document de correction de la session 2022, de code `22-2D2IDSINME2C`. Les 41 repères de ce document sont conservés. L’énoncé Réunion 2023 (`23-2D2IDSINLR1`) complète les consignes et les figures. Le tableau donne la correspondance des repères qui diffèrent.
 
 | Travail demandé | Repère dans ce corrigé | Repère dans l’énoncé 2023 |
 |---|---|---|
@@ -66,9 +68,9 @@ $$365\,274-160\,000=\boxed{205\,274\ \text{personnes}}$$
 
 Le dénominateur du taux d’augmentation est l’effectif de départ.
 
-$$t=\frac{\Delta N}{N_{\text{hors saison}}}\times100$$
+$$t=\frac{\Delta N}{N_{\text{hors saison}}}$$
 
-$$t=\frac{205\,274}{160\,000}\times100$$
+$$t=\frac{205\,274}{160\,000}$$
 
 $$\boxed{t\approx128{,}3\,\%}$$
 
@@ -198,9 +200,9 @@ En ville, l’entraînement électrique ne rejette pas de CO₂ à l’échappem
 
 À l’échelle du cycle de vie, le taux de réduction se calcule par rapport au diesel.
 
-$$r=\frac{f_{\mathrm{diesel}}-f_{\mathrm{VEB}}}{f_{\mathrm{diesel}}}\times100$$
+$$r=\frac{f_{\mathrm{diesel}}-f_{\mathrm{VEB}}}{f_{\mathrm{diesel}}}$$
 
-$$\frac{1\,544-244}{1\,544}\times100\approx\boxed{84{,}2\,\%}$$
+$$\frac{1\,544-244}{1\,544}\approx\boxed{84{,}2\,\%}$$
 
 **L’économie d’émissions sur le cycle de vie confirme l’intérêt écologique du VEB pour le service étudié.**
 
@@ -538,7 +540,7 @@ Pour équilibrer la borne, le sol doit exercer deux actions.
 
 **Une liaison encastrement obtenue par ancrage dans une fondation convient.** La forme de la borne seule laisse subsister le moment de basculement.
 
-## Partie 6 — Le réseau informatique du Trambus
+## Partie 6 — Le réseau informatique du Trambus (document de correction 2022)
 
 Le DT7 et le DTS3 donnent le plan du réseau. On cherche combien de passagers peuvent recevoir une adresse.
 
@@ -694,9 +696,9 @@ $$\boxed{U_{\mathrm{max}}=4{,}8\ \mathrm{V}}$$
 
 Le convertisseur admet des tensions de 0 à 5 V. La part de son étendue effectivement utilisée vaut
 
-$$u=\frac{U_{\mathrm{max}}}{U_{\mathrm{PE}}}\times100$$
+$$u=\frac{U_{\mathrm{max}}}{U_{\mathrm{PE}}}$$
 
-$$\frac{4{,}8}{5}\times100=\boxed{96\,\%}$$
+$$\frac{4{,}8}{5}=\boxed{96\,\%}$$
 
 **Le courant maximal est mesurable sans saturation.** Il reste une marge de 0,2 V avant la pleine échelle.
 
@@ -838,21 +840,21 @@ Sur le DRS2, on inscrit donc **75 pour le SoH et 50 pour le SoC**.
 ### QB.5
 
 > [!INDICATION]
-> Dans les deux rapports du DTS1, comparer les dénominateurs. Imaginer un bloc dont la capacité à neuf vaudrait 100 Ah pour suivre les deux pourcentages.
+> Dans les deux rapports du DTS1, comparer les dénominateurs. Imaginer un bloc qui pourrait stocker 100 kWh à l’état neuf pour suivre les deux pourcentages.
 
 #### Solution
 
-Le **SoH de 75 %** décrit le vieillissement. La capacité maximale que le bloc peut encore stocker représente 75 % de sa capacité à neuf. Le **SoC de 50 %** indique la fraction encore disponible de cette capacité réduite.
+Le **SoH de 75 %** décrit le vieillissement. L’énergie maximale que le bloc peut encore stocker représente 75 % de sa capacité énergétique à neuf. Le **SoC de 50 %** indique la fraction encore disponible de cette capacité réduite.
 
-En notant $C_0$ la capacité du bloc neuf, $C_{\mathrm{max}}$ sa capacité maximale actuelle et $C$ la charge disponible, on a
+On note $E_0$ l’énergie maximale du bloc neuf, $E_{\mathrm{max}}$ son énergie maximale actuelle et $E$ l’énergie disponible.
 
-$$C_{\mathrm{max}}=0{,}75\,C_0$$
+$$E_{\mathrm{max}}=0{,}75\,E_0$$
 
-$$C=0{,}50\,C_{\mathrm{max}}$$
+$$E=0{,}50\,E_{\mathrm{max}}$$
 
-$$\frac{C}{C_0}=0{,}50\times0{,}75$$
+$$\frac{E}{E_0}=0{,}50\times0{,}75$$
 
-Ainsi, **le bloc est à moitié chargé et contient 37,5 % de sa capacité à neuf**. Par exemple, sur une base de 100 Ah à neuf, il ne pourrait plus stocker que 75 Ah et en contiendrait 37,5 au moment de la mesure.
+Ainsi, **le bloc est à moitié chargé et contient 37,5 % de sa capacité énergétique à neuf**. Un bloc qui pouvait stocker 100 kWh à neuf aurait une capacité actuelle de 75 kWh et contiendrait 37,5 kWh au moment de la mesure.
 
 ### QB.6
 
@@ -905,25 +907,27 @@ Le système arbitre entre ponctualité et autonomie après avoir vérifié l’�
 
 #### Solution
 
-Pour un véhicule fonctionnel et à l’heure, on cherche à atteindre 90 % de charge moyenne. Selon le document de correction, dès que le seuil est atteint, ce premier motif de charge disparaît. Pour la somme $S$ des trois pourcentages, le test s’écrit
+Pour un véhicule fonctionnel et à l’heure, l’énoncé 2023 demande la charge tant que les batteries ne sont pas chargées en moyenne à plus de 90 %. Pour la somme $S$ des trois états de charge exprimés en pourcentage, le test s’écrit
 
-$$\frac{S}{3}<90$$
+$$\frac{S}{3}\le 90$$
 
 En multipliant par trois, on obtient
 
-$$S<270$$
+$$S\le 270$$
 
 L’autre motif de charge est le manque d’énergie pour le prochain trajet. Il suffit à lui seul, même en cas de retard. L’expression à utiliser est donc
 
 ```text
-(NON Retard ET (SOC1 + SOC2 + SOC3 < 270)) OU (EBatt < Emin)
+(NON Retard ET (SOC1 + SOC2 + SOC3 ≤ 270)) OU (EBatt < Emin)
 ```
+
+Le document de correction de 2022 utilise $S<270$. À 90 % exactement, la condition liée à l’horaire est donc satisfaite selon l’énoncé 2023 et fausse avec le test de 2022.
 
 | Énergie disponible | Horaire | Demande de charge |
 |---|---|---|
 | Inférieure au minimum | Quelconque | Oui |
 | Au moins égale au minimum | En retard | Non |
-| Au moins égale au minimum | À l’heure | Oui uniquement si la moyenne est inférieure à 90 % |
+| Au moins égale au minimum | À l’heure | Oui si la moyenne vaut au plus 90 % |
 
 > [!PIEGE]
 > Si `NON Retard` portait sur l’ensemble de l’expression, le véhicule en retard ne pourrait jamais demander de charge, même à court d’énergie. Les parenthèses doivent garder ce deuxième motif indépendant.
@@ -938,7 +942,7 @@ L’autre motif de charge est le manque d’énergie pour le prochain trajet. Il
 
 #### Solution
 
-La ligne 3 utilise les trois SoH pour produire un booléen. Aux lignes 6 et 11, l’estimation de l’énergie nécessite les six valeurs dans l’ordre des couples santé-charge. La ligne 7 reprend la condition de QC.1. Les lignes 13 et 15 correspondent aux deux issues du DTS4.
+La ligne 3 utilise les trois SoH pour produire un booléen. Aux lignes 6 et 11, l’estimation de l’énergie nécessite les six valeurs dans l’ordre des couples santé-charge. La ligne 7 reprend la condition de QC.1 pour l’énoncé 2023. Les lignes 13 et 15 correspondent aux deux issues du DTS4.
 
 ```text
  1 Fonction gererBiberonnage(idTram)
@@ -947,7 +951,7 @@ La ligne 3 utilise les trois SoH pour produire un booléen. Aux lignes 6 et 11, 
  4   SI tramFonctionnel ALORS
  5     Retard ← horaireDepasse(idTram)
  6     EBatt ← estimerEnergie(SOH1, SOC1, SOH2, SOC2, SOH3, SOC3)
- 7     TANT QUE (NON Retard ET (SOC1 + SOC2 + SOC3 < 270))
+ 7     TANT QUE (NON Retard ET (SOC1 + SOC2 + SOC3 ≤ 270))
                 OU (EBatt < Emin) FAIRE
  8       demanderCharge(idTram)
  9       Retard ← horaireDepasse(idTram)
@@ -961,7 +965,7 @@ La ligne 3 utilise les trois SoH pour produire un booléen. Aux lignes 6 et 11, 
 ```
 
 - **Ligne 13.** Lorsque les deux motifs de recharge ont disparu, `stopperCharge` informe le conducteur qu’il peut interrompre la charge et repartir.
-- **Ligne 15.** Si l’état général est insatisfaisant, la branche `SINON` mène à `stopperTram`. Le conducteur doit immobiliser le véhicule.
+- **Ligne 15.** Si l’état général est insatisfaisant, la branche `SINON` mène à `stopperTram`. Le conducteur reçoit l’ordre de stopper définitivement le véhicule.
 
 > [!METHODE]
 > Pour vérifier une boucle, retrouver dans son corps les instructions qui actualisent son test. Ici, la ligne 9 actualise le retard, la ligne 10 les mesures et la ligne 11 l’énergie. Sans ces mises à jour, la décision pourrait rester inchangée malgré la recharge.

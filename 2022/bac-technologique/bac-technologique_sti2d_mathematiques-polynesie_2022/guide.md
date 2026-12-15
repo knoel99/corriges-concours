@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité de **physique-chimie et mathématiques** dure trois heures. La calculatrice est autorisée dans les conditions précisées sur le sujet. Les deux pages du document réponse sont à rendre avec la copie.
@@ -13,7 +15,7 @@ Cette épreuve de spécialité de **physique-chimie et mathématiques** dure tro
 - **Exercice 3 (4 points).** Répondre à quatre questions indépendantes parmi six. Les choix couvrent l’équation différentielle, les nombres complexes, l’exponentielle, le logarithme et les variations.
 - **Exercice 4 (6 points).** Choisir la pile à combustible au méthanol (A) ou la combustion du kérosène (B), puis indiquer ce choix sur la copie. Les deux options mobilisent la quantité de matière et la stœchiométrie.
 
-Le corrigé traite l’ensemble des choix. Les questions directes de l’exercice 3 permettent d’avancer rapidement. Pour les exercices 2 et 4, réserver du temps pour repérer les graduations, relire les unités et reporter les réponses sur le document prévu. En cas de blocage, lire une indication, reprendre le calcul, puis vérifier avec la solution.
+Le corrigé traite l’ensemble des choix. Les questions directes de l’exercice 3 permettent d’avancer rapidement. Dans l’exercice 2, bien repérer les graduations et vérifier les unités. Sur le document réponse, compléter le tableau et le script de l’exercice 1 puis, si l’option A est choisie, le schéma de l’exercice 4. En cas de blocage, lire une indication, reprendre le calcul, puis vérifier avec la solution.
 
 ## Exercice 1 — Évolution de la température d’une boisson (4 points)
 
@@ -223,7 +225,7 @@ $$
 
 #### Solution
 
-Pour une harmonique de rang $n$, la fréquence doit vérifier
+Pour un harmonique de rang $n$, la fréquence doit vérifier
 
 $$
 f_n=n f_1
@@ -266,7 +268,7 @@ Le premier pic principal du son synthétisé est d’abscisse voisine de $390\,\
 
 #### Solution
 
-Le timbre dépend des harmoniques présentes et de leurs amplitudes relatives. Les deux spectres montrent des composantes marquées près du fondamental, puis dans les zones de ses premiers multiples, autour de $0{,}8\,\mathrm{kHz}$ et $1{,}2\,\mathrm{kHz}$. Les deux sons sont complexes et **cette parenté de composition spectrale explique que le son synthétisé rappelle le timbre du violon**.
+Le timbre dépend des harmoniques présents et de leurs amplitudes relatives. Les deux spectres montrent des composantes marquées près du fondamental, puis dans les zones de ses premiers multiples, autour de $0{,}8\,\mathrm{kHz}$ et $1{,}2\,\mathrm{kHz}$. Les deux sons sont complexes et **cette parenté de composition spectrale explique que le son synthétisé rappelle le timbre du violon**.
 
 Le spectre du violon présente un deuxième pic principal plus haut que le premier. Le spectre synthétisé présente deux premiers pics principaux de hauteurs proches. La ressemblance se juge ici qualitativement, à partir de l’ensemble des pics.
 
@@ -347,7 +349,7 @@ $$
 \mathrm{e}^{-0{,}45t_0}=\frac12
 $$
 
-Le logarithme est défini pour les deux membres, qui sont positifs.
+Le logarithme est défini pour les deux membres, qui sont strictement positifs.
 
 $$
 -0{,}45t_0=\ln\left(\frac12\right)
@@ -382,13 +384,13 @@ Sur $]0\,;+\infty[$, le dénominateur $x$ est strictement positif. Pour trouver 
 
 #### Solution
 
-Pour $x>0$, les arguments $x$ et $x+30$ sont positifs. Une différence de logarithmes est le logarithme du quotient. En utilisant aussi la règle $\ln(a^k)=k\ln a$ pour $a>0$, on trouve
+Pour $x>0$, les arguments $x$ et $x+30$ sont strictement positifs. Une différence de logarithmes est le logarithme du quotient. En utilisant aussi la règle $\ln(a^k)=k\ln a$ pour $a>0$, on trouve
 
 $$
 \ln\left(\frac{x^3}{x+30}\right)=\ln(25)
 $$
 
-Le logarithme est strictement croissant sur les réels positifs. On peut donc égaler les arguments.
+Le logarithme est strictement croissant sur $]0\,;+\infty[$. On peut donc égaler les arguments.
 
 $$
 \frac{x^3}{x+30}=25

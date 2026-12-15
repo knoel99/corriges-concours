@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et propose quatre exercices indépendants. Le candidat en choisit trois. Chaque exercice est noté sur 7 points et le total est ramené sur 20. La calculatrice en mode examen ou sans mémoire est autorisée. Les deux corrigés traitent les quatre exercices.
 
-- **Exercice 1.** Six questions à choix multiples sur le logarithme, les suites géométriques, la dérivation et un programme de recherche de seuil. Sur la copie, seule la lettre choisie est demandée pour chaque question.
+- **Exercice 1.** Six questions à choix multiples sur le logarithme, les suites géométriques, la dérivation et un programme de recherche de seuil. Sur la copie, indiquer le numéro de chaque question et la lettre choisie. Aucune justification n’est demandée.
 - **Exercice 2.** Un test de dépistage sert à étudier les probabilités conditionnelles, la loi binomiale et la probabilité d’obtenir au moins un succès.
 - **Exercice 3.** Quelques termes et un script Python préparent l’étude d’une suite récurrente. L’exercice distingue l’existence de la limite, le calcul de cette limite et la recherche d’une formule explicite.
 - **Exercice 4.** Le produit scalaire donne successivement un angle droit, un angle aigu et un vecteur normal. La projection orthogonale fournit la hauteur d’une pyramide.
@@ -26,7 +28,7 @@ Le QCM alterne calculs, lectures de figures et lecture de code. Pour les questio
 
 #### Solution
 
-Pour $x>0$, $u(x)$ est strictement positif. On peut donc appliquer la formule
+Pour $x>0$, $u(x)=x^2+x+1$ est strictement positif. On peut donc appliquer la formule
 
 $$\bigl(\ln(u)\bigr)'=\frac{u'}{u}.$$
 
@@ -39,7 +41,7 @@ $$\boxed{g'(x)=\frac{2x+1}{x^2+x+1}}.$$
 ### Q2
 
 > [!INDICATION]
-> Dériver la proposition qui contient le produit de $x$ par $\ln(x)$. Tenir compte du terme ajouté ou retranché à ce produit.
+> Dériver les fonctions proposées et comparer chaque dérivée à $\ln(x)$. Selon le cas, utiliser la formule du produit ou celle du quotient.
 
 #### Solution
 
@@ -354,7 +356,9 @@ Une suite décroissante et minorée converge. Ici, $0$ est un minorant puisque c
 
 #### Solution
 
-Comme tous les termes sont positifs, $\ell\geq0$. Le décalage d’un rang conserve la limite, donc $u_{n+1}$ tend également vers $\ell$. Le dénominateur $1+u_n$ tend vers $1+\ell$, qui est strictement positif. Le quotient a alors pour limite $\frac{\ell}{1+\ell}$. La relation de récurrence impose
+Notons $\ell$ la limite de $(u_n)$ dont l’existence a été établie en Q3. Comme tous les termes sont positifs, $\ell\geq0$. Le décalage d’un rang conserve la limite, donc $u_{n+1}$ tend également vers $\ell$.
+
+Le dénominateur $1+u_n$ tend vers $1+\ell$, qui est strictement positif. Le quotient a alors pour limite $\frac{\ell}{1+\ell}$. La relation de récurrence impose
 
 $$\ell=\frac{\ell}{1+\ell}.$$
 

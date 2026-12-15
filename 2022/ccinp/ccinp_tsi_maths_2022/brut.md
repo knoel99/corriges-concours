@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de mathématiques de la filière TSI, durée 4 heures, calculatrices interdites. Le sujet comporte **deux problèmes indépendants**, pour **60 questions** au total (Q1 à Q60).
@@ -33,7 +35,7 @@ Elle se démontre par récurrence sur $k$ à l'aide de la relation de Pascal $\b
 
 #### Solution
 
-En appliquant le binôme de Newton dans l'anneau commutatif $\mathbb{R}[X]$ avec $a = X$ et $b = 1$ :
+La démonstration de Q1 par récurrence reste valable pour les polynômes, dont la multiplication est commutative. Avec $a = 1$ et $b = X$, on obtient
 
 $$(X+1)^k = \sum_{i=0}^{k} \binom{k}{i} X^{i}\, 1^{k-i}.$$
 
@@ -45,7 +47,7 @@ $$\boxed{(X+1)^k = \sum_{i=0}^{k} \binom{k}{i} X^{i}.}$$
 
 #### Solution
 
-Par définition, $\Phi(P)(X) = P(X+1) - P(X)$ :
+La formule $\Phi(P)(X) = P(X+1) - P(X)$ a un sens pour tout $P \in \mathbb{R}[X]$. On l'utilise aussi lorsque le degré des polynômes de l'exemple dépasse $n$. On obtient
 
 $$\Phi(P_0)(X) = 1 - 1 = 0,$$
 
@@ -79,7 +81,9 @@ $$\Phi(P+Q)(X) = P(X+1)+Q(X+1) - P(X) - Q(X) = \Phi(P)(X) + \Phi(Q)(X),$$
 
 $$\Phi(\lambda P)(X) = \lambda P(X+1) - \lambda P(X) = \lambda \Phi(P)(X).$$
 
-**Stabilité** : si $P \in \mathbb{R}_n[X]$, alors $P(X+1) \in \mathbb{R}_n[X]$ (mêmes coefficients dominants), donc $\Phi(P) = P(X+1) - P(X) \in \mathbb{R}_n[X]$.
+**Stabilité.** D'après Q2, si $P$ est non nul, $P(X+1)$ a le même terme dominant que $P(X)$.
+
+Ainsi, pour tout $P \in \mathbb{R}_n[X]$, y compris le polynôme nul, $P(X+1)$ appartient à $\mathbb{R}_n[X]$. Il en va donc de même de la différence $\Phi(P)$.
 
 $\Phi$ est donc un endomorphisme de $\mathbb{R}_n[X]$.
 
@@ -91,7 +95,11 @@ Soit $P$ non constant de degré $k \geq 1$, de coefficient dominant $a_k \neq 0$
 
 $$\Phi(P)(X) = a_k\big[(X+1)^k - X^k\big] + \big[R(X+1) - R(X)\big].$$
 
-D'après Q2, $(X+1)^k - X^k = \sum_{i=0}^{k-1} \binom{k}{i} X^i$ est de degré $k-1$, de coefficient dominant $\binom{k}{k-1} = k$. Le terme $a_k[(X+1)^k - X^k]$ est donc de degré $k-1$ et de coefficient dominant $k a_k \neq 0$ (car $k \geq 1$ et $a_k \neq 0$). Enfin $\deg[R(X+1)-R(X)] \leq k-2$.
+D'après Q2, $(X+1)^k - X^k = \sum_{i=0}^{k-1} \binom{k}{i} X^i$ est de degré $k-1$, de coefficient dominant $\binom{k}{k-1} = k$.
+
+Le terme $a_k[(X+1)^k - X^k]$ est donc de degré $k-1$ et de coefficient dominant $k a_k \neq 0$ (car $k \geq 1$ et $a_k \neq 0$).
+
+D'après Q2, $R(X+1)$ et $R(X)$ ont le même coefficient de $X^{k-1}$. Leur différence est donc de degré au plus $k-2$ et elle est nulle si $k=1$.
 
 Ainsi :
 
@@ -147,17 +155,17 @@ $$\boxed{(H_i)_{0 \leq i \leq n} \text{ est une base de } \mathbb{R}_n[X].}$$
 
 #### Solution
 
-Pour $i \in [1, n]$, le produit defining $H_i$ contient le facteur $X$ (obtenu pour $k=0$) :
+Pour $i \in \{1,\dots,n\}$, le produit définissant $H_i$ contient le facteur $X$ (obtenu pour $k=0$) :
 
 $$H_i(0) = \frac{1}{i!} \times 0 \times (-1) \times \cdots \times (-i+1) = 0.$$
 
-$$\boxed{\forall i \in [1,n],\quad H_i(0) = 0.}$$
+$$\boxed{\forall i \in \{1,\dots,n\},\quad H_i(0) = 0.}$$
 
 ### Q12
 
 #### Solution
 
-Pour $i \in [1, n]$ :
+Pour $i \in \{1,\dots,n\}$, on utilise les identités suivantes, où le produit vide vaut $1$ lorsque $i=1$.
 
 $$H_i(X+1) = \frac{1}{i!} \prod_{k=0}^{i-1} (X+1-k) = \frac{1}{i!} (X+1) \prod_{j=0}^{i-2} (X-j),$$
 
@@ -175,17 +183,17 @@ $$\boxed{\Phi(H_i)(X) = H_{i-1}(X).}$$
 
 Par récurrence sur $i$, en utilisant Q12 : $\Phi^i(H_i) = \Phi^{i-1}\big(\Phi(H_i)\big) = \Phi^{i-1}(H_{i-1})$, et ainsi de suite jusqu'à $\Phi(H_1) = H_0 = 1$. Pour $i = 1$ : $\Phi(H_1)(X) = \Phi(X) = 1$.
 
-$$\boxed{\forall i \in [1,n],\quad \Phi^i(H_i) = 1.}$$
+$$\boxed{\forall i \in \{1,\dots,n\},\quad \Phi^i(H_i) = 1.}$$
 
 ### Q14
 
 #### Solution
 
-Soit $P = \sum_{k=0}^{n} a_k H_k$. D'après Q11, $H_k(0) = 0$ pour $k \geq 1$ et $H_0(0) = 1$, donc :
+On convient que $\Phi^0$ est l'identité. Soit $P = \sum_{k=0}^{n} a_k H_k$. D'après Q11, $H_k(0) = 0$ pour $k \geq 1$ et $H_0(0) = 1$, donc :
 
 $$P(0) = \sum_{k=0}^{n} a_k H_k(0) = a_0.$$
 
-Soit $l \in [1, n]$. Appliquons $\Phi^l$ des deux côtés de $P = \sum a_k H_k$ (linéarité, Q5) :
+Soit $l \in \{1,\dots,n\}$. Appliquons $\Phi^l$ des deux côtés de $P = \sum a_k H_k$ (linéarité, Q5) :
 
 $$\Phi^l(P) = \sum_{k=0}^{n} a_k \Phi^l(H_k).$$
 
@@ -197,13 +205,13 @@ En évaluant en 0 :
 
 $$\Phi^l(P)(0) = a_l \times 1 = a_l.$$
 
-$$\boxed{P(0) = a_0 \quad\text{et}\quad \forall l \in [1,n],\; a_l = \Phi^l(P)(0).}$$
+$$\boxed{P(0) = a_0 \quad\text{et}\quad \forall l \in \{1,\dots,n\},\; a_l = \Phi^l(P)(0).}$$
 
 ### Q15
 
 #### Solution
 
-D'après Q14, pour tout $k \in [0,n]$ (le cas $k=0$ étant $a_0 = P(0) = \Phi^0(P)(0)$) :
+D'après Q14, pour tout $k \in \{0,\dots,n\}$ (le cas $k=0$ étant $a_0 = P(0) = \Phi^0(P)(0)$) :
 
 $$a_k = \Phi^k(P)(0).$$
 
@@ -226,6 +234,8 @@ $$\boxed{X = 0 \times H_0(X) + 1 \times H_1(X).}$$
 ### Q17
 
 #### Solution
+
+Pour les sommes des Q17 à Q20, la borne $n$ peut être inférieure au degré de $Q$. En effet, le télescopage de Q9 vaut pour toute borne entière $n \geq 0$, et les calculs des Q11 et Q12 restent valables pour tout entier $i \geq 1$ en définissant $H_i$ par le même produit.
 
 Appliquons Q9 avec $P = X$ et $Q = H_2$ : d'après Q12, $\Phi(H_2) = H_1 = X = P$. Alors :
 
@@ -267,7 +277,12 @@ $$\boxed{\sum_{k=0}^{n} k^2 = \frac{n(n+1)(2n+1)}{6}.}$$
 
 On cherche $\sum_{k=0}^{n} k^3$. La décomposition de $X^3$ dans la base $(H_i)$ est $X^3 = H_1 + 6H_2 + 6H_3$ (vérification : $X + 3X(X-1) + X(X-1)(X-2) = X^3$). Avec $Q = H_2 + 6H_3 + 6H_4$, on a $\Phi(Q) = H_1 + 6H_2 + 6H_3 = X^3$, donc par Q9 :
 
-$$\sum_{k=0}^{n} k^3 = Q(n+1) = H_2(n+1) + 6H_3(n+1) + 6H_4(n+1) = \left(\frac{n(n+1)}{2}\right)^2.$$
+$$\begin{aligned}
+\sum_{k=0}^{n} k^3 &= Q(n+1)-Q(0) \\
+&= H_2(n+1) + 6H_3(n+1) + 6H_4(n+1) \\
+&= \frac{n(n+1)}{4}\big[2+4(n-1)+(n-1)(n-2)\big] \\
+&= \left(\frac{n(n+1)}{2}\right)^2.
+\end{aligned}$$
 
 D'où la fonction demandée :
 
@@ -277,11 +292,11 @@ def somme_cubes(n):
     return (n * (n + 1) // 2) ** 2
 ```
 
-(On peut aussi écrire la boucle `for k in range(n + 1): s += k**3`, mais la forme fermée est exacte et en temps constant.)
+On peut aussi initialiser `s = 0`, puis écrire la boucle `for k in range(n + 1): s += k**3`. La formule fermée utilise un nombre constant d'opérations arithmétiques.
 
 ## Problème 2 — Trajectoires orthogonales
 
-Rappel admis par l'énoncé : si la famille $(\Gamma_\lambda)$ vérifie $(ED) : f(x,y,y') = 0$, une équation différentielle des trajectoires orthogonales est $(EDO) : f\left(x, y, -\frac{1}{y'}\right) = 0$.
+Rappel admis par l'énoncé : si la famille $(\Gamma_\lambda)$ vérifie $(ED) : f(x,y,y') = 0$, une équation différentielle des trajectoires orthogonales, là où $y' \neq 0$, est $(EDO) : f\left(x, y, -\frac{1}{y'}\right) = 0$.
 
 ### Partie I — Quelques calculs dans le plan $(S)$
 
@@ -379,7 +394,7 @@ $$\boxed{A' = \left(-\frac{2}{3}, \frac{1}{3}, \frac{1}{3}\right).}$$
 
 Vérification : $-\frac{2}{3} + \frac{1}{3} + \frac{1}{3} = 0$, et $\overrightarrow{AA'} = \left(-\frac{2}{3}, -\frac{2}{3}, -\frac{2}{3}\right)$ est bien colinéaire à $(1,1,1)$.
 
-Schéma (dans le plan contenant $A$, $A'$ et la normale) : la droite $(AA')$ est perpendiculaire à $(S)$ en $A'$, et $A'$ est le pied de la perpendiculaire issue de $A$.
+Pour le schéma, on peut se placer dans le plan $(OAA')$. La droite $(AA')$ est perpendiculaire à $(S)$ en $A'$, et $A'$ est le pied de la perpendiculaire issue de $A$.
 
 ### Q30
 
@@ -509,7 +524,7 @@ $$Q = \begin{pmatrix} \frac{2}{3} & -\frac{1}{3} & -\frac{1}{3} \\ -\frac{1}{3} 
 
 $Q$ est la matrice, dans la base orthonormale $B$, de la projection orthogonale $p$ sur le plan $(S)$ : c'est une matrice symétrique ($Q^{\mathrm T} = Q$, visible sur l'énoncé). D'après le théorème spectral, toute matrice réelle symétrique est diagonalisable : **oui**, $Q$ est diagonalisable.
 
-De plus $p \circ p = p$ (projection). Si $\lambda$ est valeur propre de $p$ et $v \neq 0$ un vecteur propre associé, $p(v) = \lambda v$ et $p^2(v) = p(v)$, donc $\lambda^2 v = \lambda v$, d'où $\lambda^2 = \lambda$ et $\lambda \in \{0, 1\}$. Les deux valeurs sont effectivement atteintes : $1$ sur le plan $(S)$ (dimension 2) et $0$ sur la droite normale (dimension 1).
+D'après Q38 et Q39, $Q$ est semblable à $R = \mathrm{diag}(1,1,0)$. On lit donc sans calcul ses deux valeurs propres sur la diagonale de $R$. La projection fixe les vecteurs du plan $(S)$ et annule ceux de la droite normale.
 
 $$\boxed{\mathrm{Sp}(Q) = \{0, 1\}.}$$
 
@@ -533,26 +548,29 @@ Dans le plan $z = 0$ muni du repère $(O, x, y)$, la droite $D_\lambda$ passe pa
 
 $$\boxed{D_\lambda : y = \lambda x.}$$
 
-Dessin (schéma textuel) : dans le repère orthonormé du plan, $D_\lambda$ est la droite passant par $O$ et le point d'abscisse 1 et d'ordonnée $\lambda$, c'est-à-dire la droite de pente $\lambda$ :
+Schéma pour $\lambda > 0$. Les pointillés repèrent les coordonnées de $M_\lambda$.
 
 ```text
-      y
-      |        Mλ = (1, λ)
-      |       /
-      |      /  Dλ : y = λ x
-      |     /
-  ----O----/-------- x
-     /|   / 1
-    / |  /
+         y
+         |           /  Dλ
+         |         /
+       λ + - - - * Mλ(1, λ)
+         |     / :
+         |   /   :
+         | /     :
+---------O-------+-------------> x
+       / |       1
+     /   |
+   /     |
 ```
 
-(cas particuliers : $\lambda = 0$ donne l'axe $(Ox)$, et $\lambda \to \pm\infty$ donne la direction verticale $x = 0$.)
+Pour $\lambda = 0$, on retrouve l'axe $(Ox)$. La verticale $x=0$ donne une direction limite lorsque $\lambda\to\pm\infty$ et ne fait pas partie de la famille.
 
 ### Q43
 
 #### Solution
 
-Les courbes de la famille sont les $y = \lambda x$. En dérivant : $y' = \lambda$. En éliminant $\lambda$ entre $y = \lambda x$ et $y' = \lambda$, on obtient $\lambda = \frac{y}{x}$ (pour $x \neq 0$), d'où :
+Les droites de la famille ont pour équation $y = \lambda x$. En dérivant, on obtient $y' = \lambda$. On remplace donc $\lambda$ par $y'$ dans l'équation de la droite, ce qui vaut aussi en $x = 0$.
 
 $$\boxed{(ED_1) : y - x\, y' = 0.}$$
 
@@ -572,7 +590,9 @@ $$\boxed{(EDO_1) : y'\, y + x = 0.}$$
 
 #### Solution
 
-Soit $\mu > 0$. La fonction $f_\mu : x \mapsto \sqrt{\mu - x^2}$ est définie ssi $\mu - x^2 \geq 0$, c'est-à-dire $|x| \leq \sqrt{\mu}$ :
+Si $\mu = 0$, la fonction est définie seulement en $0$. Son domaine est réduit à $\{0\}$ et son ensemble de dérivabilité est vide.
+
+Supposons désormais $\mu > 0$. La fonction $f_\mu : x \mapsto \sqrt{\mu - x^2}$ est définie ssi $\mu - x^2 \geq 0$, c'est-à-dire $|x| \leq \sqrt{\mu}$ :
 
 $$\boxed{D_{f_\mu} = [-\sqrt{\mu}, \sqrt{\mu}].}$$
 
@@ -600,7 +620,11 @@ Donc $f_\mu$ est solution de $(EDO_1)$ sur $]-\sqrt{\mu}, 0[ \cup \,]0, \sqrt{\m
 
 Si $y = f_\mu(x) = \sqrt{\mu - x^2}$, alors $y^2 = \mu - x^2$, soit $x^2 + y^2 = \mu$. La branche inférieure $y = -\sqrt{\mu - x^2}$ convient aussi : $y' = \frac{x}{\sqrt{\mu - x^2}}$ et $y'y + x = \frac{x}{\sqrt{\mu-x^2}}(-\sqrt{\mu-x^2}) + x = 0$.
 
-Les trajectoires orthogonales vérifient donc :
+Plus généralement, sur tout intervalle de solution de $(EDO_1)$, on a
+
+$$\frac{d}{dx}\bigl(x^2+y(x)^2\bigr) = 2(x+yy') = 0.$$
+
+Ainsi $x^2+y^2$ est constant sur cet intervalle. La constante est strictement positive, car l'intervalle contient au moins un $x$ non nul. Les trajectoires orthogonales vérifient donc
 
 $$\boxed{(EC_1) : x^2 + y^2 = \mu, \quad \mu > 0.}$$
 
@@ -608,7 +632,7 @@ $$\boxed{(EC_1) : x^2 + y^2 = \mu, \quad \mu > 0.}$$
 
 #### Solution
 
-$(EC_1)$ est l'équation, dans le plan, d'un **cercle** de centre $O = (0,0)$ et de rayon $\sqrt{\mu}$.
+$(EC_1)$ est l'équation, dans le plan, d'un **cercle** de centre $O = (0,0)$ et de rayon $\sqrt{\mu}$. En chaque point d'intersection avec $D_\lambda$, le rayon est porté par cette droite. La tangente au cercle est donc perpendiculaire à $D_\lambda$, y compris pour $\lambda=0$ où elle est verticale.
 
 $$\boxed{\text{Ce sont les cercles centrés en } O \text{ de rayon } \sqrt{\mu}.}$$
 
@@ -624,7 +648,7 @@ $x(t) = \frac{1}{\cos t}$ et $y(t) = \tan t$ sont définies ssi $\cos t \neq 0$,
 
 De plus $x(t+\pi) = -x(t)$ et $y(t+\pi) = y(t)$ : la courbe est invariante par la symétrie $(x,y) \mapsto (-x, y)$, c'est-à-dire la **symétrie d'axe $(Oy)$**. Sur $]-\frac{\pi}{2}, \frac{\pi}{2}[$, on a aussi $x(-t) = x(t)$ et $y(-t) = -y(t)$ : symétrie d'axe $(Ox)$.
 
-On peut donc se restreindre à l'étude sur $]-\frac{\pi}{2}, \frac{\pi}{2}[$, puis compléter par les symétries ; en pratique, l'étude sur $]0, \frac{\pi}{2}[$ (Q50) suffit, les autres branches s'en déduisant par symétrie par rapport à $(Ox)$ puis à $(Oy)$.
+On peut donc se restreindre à l'étude sur $]-\frac{\pi}{2}, \frac{\pi}{2}[$, puis compléter par les symétries ; en pratique, l'étude sur $[0, \frac{\pi}{2}[$ (Q50) suffit, les autres branches s'en déduisant par symétrie par rapport à $(Ox)$ puis à $(Oy)$.
 
 ### Q50
 
@@ -655,17 +679,31 @@ La droite $D : y = x$ est donc **asymptote** à la courbe en $+\infty$.
 
 #### Solution
 
-Dans un repère orthonormé d'unité 1 cm, $D : y = x$ et $D' : y = -x$ sont les deux droites passant par $O$ et faisant un angle de $45°$ avec l'axe $(Ox)$, symétriques l'une de l'autre par rapport à $(Ox)$ :
+Dans un repère orthonormé d'unité 1 cm, $D : y = x$ et $D' : y = -x$ sont les deux droites passant par $O$ et faisant un angle de $45^\circ$ avec l'axe $(Ox)$, symétriques l'une de l'autre par rapport à $(Ox)$.
+
+Pour les tracer, relier $O$ à $(1,1)$ pour $D$ et à $(1,-1)$ pour $D'$, puis prolonger les deux droites de part et d'autre de $O$.
 
 ```text
-        y
-        |    / D : y = x
-        |   /
-        |  / 45°
-  ------+-------- x
-        |  \ 45°
-        |   \ D' : y = -x
-        |
+      D'                y                D
+      \                 |                 /
+        \               |               /
+          \             |             /
+            \           |           /
+              \         |         /
+                \     1 +       /
+                  \     |     /
+                    \   |   /
+                      \ | /
+----------------+-------O-------+--------------> x
+               -1     / | \     1
+                    /   |   \
+                  /     |     \
+                /       |       \
+              /         |         \
+            /           |           \
+          /             |             \
+        /               |               \
+      /                 |                 \
 ```
 
 ### Q52
@@ -682,23 +720,39 @@ Les deux droites sont donc **orthogonales**.
 
 #### Solution
 
-Sur $]0, \frac{\pi}{2}[$, la courbe part de $(1,0)$ avec une tangente verticale, puis $x$ et $y$ croissent vers $+\infty$ en restant sous l'asymptote $y = x$ (car $y - x \to 0^-$). Par symétrie par rapport à $(Ox)$, on obtient la branche inférieure (sous $y = -x$) ; par symétrie par rapport à $(Oy)$, la branche de gauche ($x < 0$). Au total :
+Sur $[0,\frac{\pi}{2}[$, la courbe part de $(1,0)$ avec une tangente verticale, puis $x$ et $y$ croissent vers $+\infty$ en restant sous l'asymptote $y = x$, car $y-x=-\cos t/(1+\sin t)<0$ (Q50).
+
+Par symétrie par rapport à $(Ox)$, on obtient l'arc inférieur droit, **au-dessus** de $y = -x$. La symétrie par rapport à $(Oy)$ donne la branche de gauche ($x < 0$). Au total,
 
 $$x^2 - y^2 = \frac{1}{\cos^2 t} - \tan^2 t = 1,$$
 
-la courbe $C$ est **l'hyperbole équilatère d'équation $x^2 - y^2 = 1$**, d'asymptotes $D$ et $D'$, de sommet $(1,0)$ (et $(-1,0)$).
+et $y=\tan t$ parcourt $\mathbb{R}$ sur $]-\pi/2,\pi/2[$. On obtient donc tous les points de la branche $x=\sqrt{1+y^2}$ et, par symétrie, de la branche $x=-\sqrt{1+y^2}$.
 
-Schéma textuel de l'allure :
+La courbe $C$ est **l'hyperbole équilatère d'équation $x^2-y^2=1$**, d'asymptotes $D$ et $D'$ et de sommets $(1,0)$ et $(-1,0)$.
+
+Sur le repère de Q51, placer les sommets, puis les points d'abscisses $\pm\sqrt{2}$ aux ordonnées $\pm 1$ et ceux d'abscisses $\pm\sqrt{5}$ aux ordonnées $\pm 2$. Les étoiles représentent les deux branches de $C$.
 
 ```text
-            y
-            |   .´ D : y = x
-            | .´ |
-            |´   |   branche x > 0 de x² − y² = 1
-   ---------O----|-------- x
-            |`.  |  (sommet (1,0), tangente verticale)
-            |  `.|
-            |    `. D' : y = −x
+      D'                y                D
+    * \                 |                 / *
+      * \               |               / *
+        * \             |             / *
+          * \           |           / *
+           *  \         |         /  *
+             *  \     1 +       /  *
+              *   \     |     /   *
+               *    \   |   /    *
+                *     \ | /     *
+----------------*-------O-------*--------------> x
+                *     / | \     *
+               *    /   |   \    *
+              *   /     |     \   *
+             *  /       |       \  *
+           *  /         |         \  *
+          * /           |           \ *
+        * /             |             \ *
+      * /               |               \ *
+    * /                 |                 \ *
 ```
 
 ### Q54
@@ -717,17 +771,15 @@ Les courbes $(H_\lambda)$ vérifient $(EC_2) : x^2 - y^2 + \lambda y = 1$. En d�
 
 $$2x - 2y y' + \lambda y' = 0 \iff \lambda y' = 2y y' - 2x.$$
 
-Pour $y' \neq 0$, $\lambda = \frac{2y y' - 2x}{y'}$. En reportant dans $(EC_2)$ :
-
-$$x^2 - y^2 + y \cdot \frac{2y y' - 2x}{y'} = 1.$$
-
-En multipliant par $y'$ :
+Multiplions $(EC_2)$ par $y'$ et remplaçons $\lambda y'$ par l'expression précédente. Ce calcul reste valable même si $y'=0$. On obtient
 
 $$(x^2 - y^2 - 1)y' + 2y^2 y' - 2xy = 0,$$
 
 soit $(x^2 + y^2 - 1)y' - 2xy = 0$, c'est-à-dire :
 
 $$\boxed{(ED_2) : 2xy + (1 - x^2 - y^2)\, y' = 0.}$$
+
+Pour $\lambda=\pm2$, l'équation $(EC_2)$ se réduit à $x^2=(y-\lambda/2)^2$. Elle décrit alors deux droites sécantes. Le calcul reste valable sur chacune d'elles.
 
 ### Q56
 
@@ -769,25 +821,33 @@ $$\boxed{z_p(x) = 1 - \frac{x^2}{3}.}$$
 
 #### Solution
 
-$(E_1)$ s'écrit $x z' + z = 1 - x^2$. Sur un intervalle $I$ ne contenant pas 0 (c'est-à-dire $I \subset \,]0,+\infty[$ ou $I \subset \,]-\infty, 0[$), on reconnaît une dérivée de produit :
+$(E_1)$ s'écrit $x z' + z = 1 - x^2$. Sur tout intervalle $I$, on reconnaît une dérivée de produit
 
 $$(x z)' = x z' + z = 1 - x^2.$$
 
-En intégrant : $x z(x) = x - \frac{x^3}{3} + \mu$, avec $\mu \in \mathbb{R}$, d'où :
+En intégrant sur $I$, on obtient
+
+$$xz(x) = x - \frac{x^3}{3} + \mu,\qquad \mu \in \mathbb R.$$
+
+Si $0 \notin I$, on peut diviser par $x$. Les solutions sont
 
 $$\boxed{z(x) = 1 - \frac{x^2}{3} + \frac{\mu}{x}, \quad \mu \in \mathbb{R}, \text{ sur } I.}$$
 
 C'est la somme de la solution particulière $z_p$ (Q58) et de la solution générale de l'équation homogène $x z' + z = 0$, qui est $z_h = \frac{\mu}{x}$.
 
+Si $0 \in I$, l'égalité intégrée évaluée en $0$ impose $\mu = 0$.
+
+Pour $x\ne 0$, il vient $z(x)=1-x^2/3$, et $(E_1)$ donne $z(0)=1$. La solution de Q58 est donc l'unique solution sur un tel intervalle.
+
 ### Q60
 
 #### Solution
 
-Les courbes orthogonales sont données par $z = y^2$, donc d'après Q59 :
+Pour tout arc solution de $(EDO_2)$ avec $y'\ne 0$, on remplace $z$ par $y^2$ dans l'égalité intégrée de Q59, avant toute division par $x$. On obtient
 
-$$y^2 = 1 - \frac{x^2}{3} + \frac{\mu}{x}.$$
+$$xy^2 = x - \frac{x^3}{3} + \mu.$$
 
-En multipliant par $3x$ (pour $x \neq 0$) :
+En multipliant par $3$, il vient
 
 $$3x y^2 = 3x - x^3 + 3\mu,$$
 
@@ -795,9 +855,11 @@ soit $x^3 + 3x y^2 - 3x - 3\mu = 0$, c'est-à-dire :
 
 $$\boxed{x(x^2 + 3y^2 - 3) - 3\mu = 0.}$$
 
+Il s'agit d'une condition nécessaire. Un arc solution avec $y'\ne 0$ ne peut traverser $x=0$ car Q59 imposerait $y(0)^2=1$ et $2y(0)y'(0)=z'(0)=0$, donc $y'(0)=0$.
+
 ## Bilan
 
-- **Problème 1** : $\Phi$ est un endomorphisme de $\mathbb{R}_n[X]$ ; $\deg \Phi(P) = \deg P - 1$ pour $P$ non constant (Q6) ; $\ker \Phi = \mathrm{Vect}(1)$ et $\mathrm{Im}\,\Phi = \mathbb{R}_{n-1}[X]$ (Q7-Q8) ; la formule de télescopage $\sum_{i=0}^n P(i) = Q(n+1) - Q(0)$ dès que $\Phi(Q) = P$ (Q9) ; la base $(H_i)$ des polynômes « coefficients binomiaux » vérifie $\Phi(H_i) = H_{i-1}$ (Q12), d'où la décomposition $P = \sum_k \Phi^k(P)(0) H_k$ (Q15) ; application : $\sum k = \frac{n(n+1)}{2}$, $\sum k^2 = \frac{n(n+1)(2n+1)}{6}$, $\sum k^3 = \left(\frac{n(n+1)}{2}\right)^2$.
-- **Problème 2** : dans $\mathbb{R}^3$, le plan $(S) : x+y+z=0$ a pour vecteur normal $(1,1,1)$ ; $\overrightarrow{OM} \wedge \overrightarrow{ON} = (1,1,1)$ et le produit mixte $(\overrightarrow{OM}, \overrightarrow{ON}, \overrightarrow{OA}) = 2$ donne le volume du parallélépipède et la distance $d(A,(S)) = \frac{2}{\sqrt{3}}$ ; la base $\tilde B$ est orthonormale directe, $P_{\tilde B,B} = P_{B,\tilde B}^{\mathrm T}$, et $(S)$ a pour équation $z=0$ dans $(O,\tilde B)$ ; la projection orthogonale sur $(S)$ a pour matrice $Q = P_{B,\tilde B} R P_{\tilde B,B}$, symétrique, diagonalisable, de valeurs propres 0 et 1. Trajectoires orthogonales : remplacer $y'$ par $-1/y'$ dans l'équation différentielle de la famille ; pour les droites $y = \lambda x$ on trouve les cercles $x^2+y^2 = \mu$ ; pour les hyperboles équilatères $x^2 - y^2 + \lambda y = 1$, le changement $z = y^2$ ramène à l'équation linéaire $x z' + z = 1 - x^2$, de solution $z = 1 - \frac{x^2}{3} + \frac{\mu}{x}$, d'où les trajectoires $x(x^2 + 3y^2 - 3) = 3\mu$.
+- **Problème 1** : $\Phi$ est un endomorphisme de $\mathbb{R}_n[X]$ ; $\deg \Phi(P) = \deg P - 1$ pour $P$ non constant (Q6) ; $\ker \Phi = \mathrm{Vect}(1)$ et $\mathrm{Im}\,\Phi = \mathbb{R}_{n-1}[X]$ (Q7-Q8) ; la formule de télescopage $\sum_{i=0}^n P(i) = Q(n+1) - Q(0)$ dès que $\Phi(Q) = P$ (Q9) ; la base $(H_i)$ des polynômes « coefficients binomiaux » vérifie $\Phi(H_i) = H_{i-1}$ pour $1 \leq i \leq n$ (Q12), d'où la décomposition $P = \sum_k \Phi^k(P)(0) H_k$ (Q15) ; application : $\sum k = \frac{n(n+1)}{2}$, $\sum k^2 = \frac{n(n+1)(2n+1)}{6}$, $\sum k^3 = \left(\frac{n(n+1)}{2}\right)^2$.
+- **Problème 2** : dans $\mathbb{R}^3$, le plan $(S) : x+y+z=0$ a pour vecteur normal $(1,1,1)$ ; $\overrightarrow{OM} \wedge \overrightarrow{ON} = (1,1,1)$ et le produit mixte $(\overrightarrow{OM}, \overrightarrow{ON}, \overrightarrow{OA}) = 2$ donne le volume du parallélépipède et la distance $d(A,(S)) = \frac{2}{\sqrt{3}}$ ; la base $\tilde B$ est orthonormale directe, $P_{\tilde B,B} = P_{B,\tilde B}^{\mathrm T}$, et $(S)$ a pour équation $z=0$ dans $(O,\tilde B)$ ; la projection orthogonale sur $(S)$ a pour matrice $Q = P_{B,\tilde B} R P_{\tilde B,B}$, symétrique, diagonalisable, de valeurs propres 0 et 1. Trajectoires orthogonales : lorsque $y' \neq 0$, remplacer $y'$ par $-1/y'$ dans l'équation différentielle de la famille ; pour les droites $y = \lambda x$ on trouve les cercles $x^2+y^2 = \mu$ ; pour les hyperboles équilatères $x^2 - y^2 + \lambda y = 1$, le changement $z = y^2$ ramène à l'équation linéaire $x z' + z = 1 - x^2$, dont l'intégration donne $xz = x - \frac{x^3}{3} + \mu$. Les trajectoires vérifient $x(x^2 + 3y^2 - 3) = 3\mu$.
 
-Méthodes à retenir : binôme de Newton dans $\mathbb{R}[X]$ (Q2) ; degré de $\Phi(P)$ et conséquences sur noyau/image via le théorème du rang (Q6-Q8) ; somme télescopique (Q9) ; base échelonnée en degrés (Q10) ; relation $\Phi(H_i) = H_{i-1}$ et itération (Q12-Q13) ; produit vectoriel, produit mixte et distance à un plan (Q23, Q26, Q29-Q30) ; matrice orthogonale = inverse = transposée, changement de base d'une projection (Q35, Q39) ; critère $p^2 = p$ pour les valeurs propres d'une projection (Q40) ; élimination du paramètre pour trouver l'EDO d'une famille de courbes (Q43, Q55) ; substitution $y' \mapsto -1/y'$ pour les trajectoires orthogonales (Q44, Q56) ; changement de variable $z = y^2$ pour linéariser (Q57) ; résolution de $xz' + z = f(x)$ par le facteur intégrant $x$ (Q59).
+Méthodes à retenir : binôme de Newton dans $\mathbb{R}[X]$ (Q2) ; degré de $\Phi(P)$ et conséquences sur noyau/image via le théorème du rang (Q6-Q8) ; somme télescopique (Q9) ; base échelonnée en degrés (Q10) ; relation $\Phi(H_i) = H_{i-1}$ et itération (Q12-Q13) ; produit vectoriel, produit mixte et distance à un plan (Q23, Q26, Q29-Q30) ; l'inverse d'une matrice orthogonale est sa transposée, changement de base d'une projection (Q35, Q39) ; lecture des valeurs propres d'une projection dans une base où sa matrice est diagonale (Q40) ; élimination du paramètre pour trouver l'EDO d'une famille de courbes (Q43, Q55) ; substitution $y' \mapsto -1/y'$ pour les trajectoires orthogonales (Q44, Q56) ; changement de variable $z = y^2$ pour linéariser (Q57) ; résolution de $xz' + z = f(x)$ par le facteur intégrant $x$ (Q59).

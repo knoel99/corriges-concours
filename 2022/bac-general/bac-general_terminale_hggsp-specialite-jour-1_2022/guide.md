@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat choisit **une dissertation**, sur 10 points, et en indique le numéro sur sa copie. Il traite aussi **l’étude critique de documents**, sur 10 points. Les plans qui suivent sont des propositions. Réserver 10 minutes à la lecture et au choix du sujet, 1 h 45 à chaque exercice, brouillon compris, puis 20 minutes à la relecture est une répartition possible.
@@ -22,7 +24,7 @@ Le sujet mobilise le thème « De nouveaux espaces de conquête », en particuli
 > Demander ce qui commence en 1957. Quelles capacités distinctes peut-on acquérir après ce premier succès ?
 
 > [!INDICATION]
-> Relever les deux mots qui suivent les deux-points. Chercher, au brouillon, trois types d’acteurs susceptibles de se concurrencer ou de s’associer.
+> Relever les deux noms qui suivent les deux-points. Chercher, au brouillon, trois types d’acteurs susceptibles de se concurrencer ou de s’associer.
 
 ##### Solution
 
@@ -60,8 +62,8 @@ Le plan suit l’évolution des acteurs et de leurs relations. Ce choix chronolo
 
 ##### Solution
 
-- **I.1 — Un affrontement de prestige et de capacités stratégiques.** Spoutnik 1 en 1957 et le vol orbital de Youri Gagarine en 1961 rendent l’avance soviétique visible. Les États-Unis créent la NASA en 1958. Apollo 11 manifeste leur maîtrise des lanceurs et des vols habités avec un premier alunissage en juillet 1969. La **dualité des usages** désigne la possibilité de servir des objectifs civils et militaires. Les lanceurs dérivent de technologies liées aux missiles et les satellites de reconnaissance servent à observer l’adversaire.
-- **I.2 — Des règles communes et une mission conjointe.** Le traité de l’espace de 1967 consacre la liberté d’exploration et d’utilisation et le principe de non-appropriation nationale. Il interdit le placement d’armes de destruction massive en orbite et réserve les corps célestes aux usages pacifiques. L’observation et les communications militaires par satellite restent possibles. L’arrimage d’Apollo et Soyouz en 1975, pendant la détente, illustre un autre type de coopération. Les deux pays adaptent leurs équipements et leurs procédures pour faire travailler ensemble leurs équipages.
+- **I.1 — Un affrontement de prestige et de capacités stratégiques.** Spoutnik 1 en 1957 et le vol orbital de Youri Gagarine en 1961 rendent l’avance soviétique visible. Les États-Unis créent la NASA en 1958. Apollo 11 manifeste leur maîtrise des lanceurs et des vols habités avec le premier alunissage habité en juillet 1969. La **dualité des usages** désigne la possibilité de servir des objectifs civils et militaires. Les lanceurs dérivent de technologies liées aux missiles et les satellites de reconnaissance servent à observer l’adversaire.
+- **I.2 — Des règles communes et une mission conjointe.** Le traité de l’espace de 1967 consacre la liberté d’exploration et d’utilisation et le principe de non-appropriation nationale. Il interdit le placement d’armes de destruction massive en orbite et réserve les corps célestes aux usages pacifiques. L’observation et les communications militaires par satellite restent possibles. L’amarrage des vaisseaux Apollo et Soyouz en 1975, pendant la détente, illustre un autre type de coopération. Les deux pays adaptent leurs équipements et leurs procédures pour faire travailler ensemble leurs équipages.
 
 *Transition.* L’amarrage de 1975 donne un précédent aux projets communs. Le passage à des programmes permanents suppose de partager des investissements sur une durée beaucoup plus longue.
 
@@ -195,7 +197,7 @@ Le plan suit les décisions depuis la transformation des territoires jusqu’à 
 ##### Solution
 
 - **II.1 — Des compétences partagées et des initiatives territoriales.** La révision du Clean Air Act en 1970 donne un cadre fédéral à la qualité de l’air. L’Agence fédérale de protection de l’environnement (EPA), créée la même année, établit des normes nationales. Les États fédérés établissent des plans de mise en œuvre. Ils peuvent aussi prendre l’initiative. La Californie adopte en 2006 une loi de réduction des émissions de gaz à effet de serre qui débouche sur un dispositif d’échange de quotas.
-- **II.2 — La justice environnementale à partir du cas de Flint.** Après le changement d’approvisionnement en eau en 2014, un traitement anticorrosion inadéquat favorise la contamination au plomb de l’eau de Flint. L’exposition concerne une ville du Michigan à la population majoritairement noire. La mobilisation des habitants et les enquêtes scientifiques donnent un retentissement national à la crise. L’EPA intervient en 2016. La **justice environnementale** interroge à la fois la répartition des nuisances et la capacité des populations touchées à faire entendre leur voix.
+- **II.2 — La justice environnementale à partir du cas de Flint.** Après le changement d’approvisionnement en eau en 2014, l’absence de traitement anticorrosion favorise la contamination au plomb de l’eau de Flint. L’exposition concerne une ville du Michigan à la population majoritairement noire. La mobilisation des habitants et les enquêtes scientifiques donnent un retentissement national à la crise. L’EPA alerte la ville et l’État du Michigan en 2015, puis leur impose des mesures d’urgence en janvier 2016. La **justice environnementale** interroge à la fois la répartition des nuisances et la capacité des populations touchées à faire entendre leur voix.
 
 *Transition.* La diversité des réponses à l’intérieur du pays compte aussi à l’étranger, où l’action américaine passe à la fois par des engagements fédéraux et par des initiatives venues des territoires.
 
@@ -273,7 +275,7 @@ Les cavaliers du premier plan, les formations de fantassins et les panaches de f
 > [!METHODE]
 > Si l’on travaille à partir de la seule transcription, présenter la nature, l’auteur, le titre et la datation grâce à la légende. La date de la bataille, les belligérants et la conséquence diplomatique relèvent des connaissances historiques. Pour une analyse de la composition, localiser les détails effectivement observables dans l’image de la page 3.
 
-#### Document 2 — Stanley McChrystal, propos dans *Foreign Policy*, 2011, repris par Jérémy Scahill en 2014
+#### Document 2 — Stanley McChrystal, propos dans *Foreign Policy*, 2011, repris par Jeremy Scahill en 2014
 
 > [!INDICATION]
 > Repérer les pronoms qui indiquent de quel côté se place le narrateur. À quelle expérience les propos renvoient-ils et avec quel recul sont-ils publiés ?
@@ -283,7 +285,7 @@ Les cavaliers du premier plan, les formations de fantassins et les panaches de f
 
 ##### Solution
 
-Le « nous » désigne le camp américain. McChrystal revient en 2011 sur son expérience du commandement des forces spéciales américaines de 2003 à 2008. Jérémy Scahill reprend ses propos dans *Dirty Wars. Le nouvel art de la guerre*, paru en français en 2014.
+Le « nous » désigne le camp américain. McChrystal revient en 2011 sur son expérience à la tête du commandement interarmées américain des opérations spéciales (*Joint Special Operations Command*) de 2003 à 2008. Jeremy Scahill reprend ses propos dans *Le nouvel art de la guerre* (*Dirty Wars*), paru en français en 2014.
 
 L’origine étrangère d’une partie des combattants et leur allégeance à Oussama Ben Laden éclairent la dimension transnationale d’AQI. L’objectif d’instaurer un califat donne un sens politique aux violences contre la coalition et le nouvel État irakien. Le choix des chiites comme cibles révèle aussi une dimension confessionnelle.
 
@@ -348,7 +350,7 @@ Le tableau organise les rapprochements à faire dans les paragraphes. Chaque doc
 ##### Solution
 
 - **III.1 — Deux points de vue situés.** Rugendas propose une perception d’ensemble qui met en relief le caractère spectaculaire et l’ampleur d’Austerlitz. L’estampe se prête à l’analyse de la représentation du combat. L’étude des décisions de commandement ou des pertes exigerait d’autres sources. McChrystal rend compte du passage d’une lecture hiérarchique à une lecture en réseau. Ce déplacement éclaire le regard du commandement américain. Le récit provient d’un camp engagé et son sujet est AQI, une composante du conflit irakien. Pour le prolonger, chercher des sources irakiennes sur les autres groupes, sur les institutions et sur les populations touchées.
-- **III.2 — Des formes de guerre qui se combinent et une finalité politique qui demeure.** L’invasion de l’Irak par une coalition menée par les États-Unis en 2003 comporte une phase de combats contre l’armée régulière du régime de Saddam Hussein. L’occupation puis l’insurrection mettent en jeu d’autres acteurs et d’autres modes d’action. À l’inverse, des guérillas contre l’occupation napoléonienne existent en Espagne à partir de 1808, dans une époque contemporaine de l’estampe. Ces exemples nuancent une périodisation qui identifierait un seul type de guerre à chaque siècle. L’idée de Clausewitz, dans *De la guerre* dont la publication posthume commence en 1832, selon laquelle la guerre prolonge l’action politique, aide à comprendre à la fois la recherche d’un traité avantageux après Austerlitz et la volonté d’AQI de refonder le pouvoir irakien.
+- **III.2 — Des formes de guerre qui se combinent et une finalité politique qui demeure.** L’invasion de l’Irak par une coalition menée par les États-Unis en 2003 comporte une phase de combats contre l’armée régulière du régime de Saddam Hussein. L’insurrection qui se développe dès 2003 pendant l’occupation met en jeu d’autres acteurs et d’autres modes d’action. À l’inverse, des guérillas contre l’occupation napoléonienne existent en Espagne à partir de 1808, dans une époque contemporaine de l’estampe. Ces exemples nuancent une périodisation qui identifierait un seul type de guerre à chaque siècle. L’idée de Clausewitz, dans *De la guerre* dont la publication posthume commence en 1832, selon laquelle la guerre prolonge l’action politique, aide à comprendre à la fois la recherche d’un traité avantageux après Austerlitz et la volonté d’AQI de refonder le pouvoir irakien.
 
 ### Pièges à éviter
 

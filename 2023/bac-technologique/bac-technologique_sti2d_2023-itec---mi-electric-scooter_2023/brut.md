@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle prévoit une heure de préparation et vingt minutes d’interrogation, dont dix minutes d’exposé. Les questions 1 à 5 portent sur l’autonomie du Mi Electric Scooter 3, le choix d’une batterie et les émissions liées à la recharge. Les questions 6 à 9 dimensionnent la planche en flexion, puis mettent le choix du matériau en regard de l’usage envisagé.
@@ -76,7 +78,7 @@ L’énoncé impose une capacité d’au moins 12 A·h. Le DTR5 demande une tens
 | AMP9192 | Masse totale de 16,6 kg |
 | AMP9202 | Durée de vie limitée à 400 cycles |
 
-**Le modèle AML9182 satisfait les quatre critères de sélection.**
+**On retient le modèle AML9182.** Les 600 cycles annoncés dépassent les 500 cycles exigés. Il reste à vérifier que la puissance se maintient au-dessus de 70 % pendant ces 500 cycles, car le DTR2 ne le précise pas.
 
 ### Q5
 

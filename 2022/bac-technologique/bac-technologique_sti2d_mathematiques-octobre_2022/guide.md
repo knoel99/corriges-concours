@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques (22-2DPCMANC1) dure trois heures. Le sujet compte treize pages numérotées, dont le document réponse de l’exercice 2, à joindre à la copie. La calculatrice avec mode examen actif et la calculatrice sans mémoire de type collège sont autorisées.
@@ -593,7 +595,7 @@ $$\phi\approx\frac{60\times 10^6\times(-15)}{86\,400}\,\mathrm W$$
 $$\boxed{\phi\approx -10{,}4\,\mathrm{kW}}$$
 
 > [!METHODE]
-> Pour un flux moyen sur un intervalle, prendre la variation de température entre ses deux extrémités et diviser par la durée de cet intervalle.
+> Pour calculer le flux thermique moyen, multiplier la variation de température $\Delta T$ par la capacité thermique $C$ de la maison, puis diviser l’énergie obtenue par la durée $\Delta t$ de l’intervalle.
 
 ### Q6
 

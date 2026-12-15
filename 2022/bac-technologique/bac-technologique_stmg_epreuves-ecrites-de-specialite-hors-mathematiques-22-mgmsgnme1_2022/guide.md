@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de management, sciences de gestion et numérique dure quatre heures, avec un coefficient de 16. Le sujet comporte 14 pages et 13 documents. La calculatrice est autorisée avec le mode examen actif ou, pour un modèle de type collège, sans mémoire. Le cas étudie Caraïbes Fumés, la PME guadeloupéenne qui vend les produits Cap Créole. Comment poursuivre son développement quand le marché d’origine approche de la saturation ?
@@ -28,12 +30,12 @@ Le modèle économique explique comment une entreprise crée de la valeur pour s
 
 #### Solution
 
-**Caraïbes Fumés transforme et conserve des poissons puis vend les produits obtenus sous la marque Cap Créole.** Le fumage et la transformation permettent de proposer notamment des poissons fumés, des rillettes, des filets et des farces. La société, qui fournissait à l’origine les cafés, hôtels et restaurants, a élargi son offre aux particuliers.
+**Caraïbes Fumés transforme et conserve des poissons puis vend les produits obtenus sous la marque Cap Créole.** Le fumage et la transformation permettent de proposer notamment des poissons fumés, des rillettes, des filets et des farces. La société, qui fournissait à l’origine les cafés, hôtels et restaurants, a élargi son offre aux particuliers. Elle leur vend ses produits en direct dans ses trois boutiques et sur son site marchand.
 
 | Composante du modèle économique | Application à Caraïbes Fumés |
 |---|---|
 | Partenaires de l’approvisionnement | Les pêcheurs guadeloupéens fournissent du poisson local. L’entreprise complète ses achats auprès de fournisseurs extérieurs selon la saison. Elle travaille aussi avec des fournisseurs d’emballages, dont un fournisseur local de cartons. |
-| Partenaires de la commercialisation | Les supermarchés et hypermarchés distribuent les produits Cap Créole. Les restaurateurs achètent également les produits pour leur activité. L’entreprise vend en direct aux particuliers dans ses trois boutiques et sur son site marchand. |
+| Partenaires de la commercialisation | Les supermarchés et hypermarchés distribuent les produits Cap Créole. |
 | Ressources humaines | Une trentaine de salariés et l’expertise culinaire du fondateur Olivier Berhault, devenu chef de production, rendent possibles la fabrication et la création de nouvelles recettes. |
 | Ressources matérielles et immatérielles | Le laboratoire d’environ 800 m², le fumoir professionnel et les moyens de conservation soutiennent la production. La marque Cap Créole, les secrets de fumage, le logiciel de suivi de production et le site marchand contribuent à la qualité de l’offre et à sa commercialisation. |
 
@@ -92,7 +94,7 @@ Ces éléments sont tirés des documents 1, 5 et 6. **La capacité à fabriquer 
 
 Une finalité correspond à un objectif durable qui oriente les choix de l’organisation. **Caraïbes Fumés poursuit une finalité environnementale en cherchant à limiter les déchets et à mieux utiliser les matières qu’elle achète.** En production, l’entreprise transforme les chutes de poisson en rillettes. Dans la vente, elle choisit des emballages biodégradables et envisage de consigner des bocaux en verre pour certains produits. Pour sa communication, elle limite les prospectus et privilégie les courriels et les réseaux sociaux. Le dirigeant indique qu’il accepte de réduire sa marge pour limiter l’impact environnemental (doc. 1 et 5).
 
-Ces décisions rejoignent des attentes identifiables. Le dirigeant signale que les clients demandent des emballages plus respectueux de l’environnement. Le projet de consigne leur offrirait un moyen de rendre les contenants en vue de leur réemploi. Les achats de poisson en haute saison donnent des débouchés aux pêcheurs locaux. Le recours à un fournisseur local de cartons, malgré le surcoût, soutient l’activité d’un autre partenaire de l’île. Enfin, la préférence pour des filières de proximité est cohérente avec le baromètre du document 3, dans lequel trois répondants sur quatre préfèrent consommer des produits français et six sur dix privilégient l’achat auprès de producteurs locaux.
+Ces décisions rejoignent des attentes identifiables. Le dirigeant signale que les clients demandent des emballages plus respectueux de l’environnement. Le projet de consigne leur offrirait un moyen de rendre les contenants en vue de leur réemploi. Les achats de poisson en haute saison donnent des débouchés aux pêcheurs locaux. En congelant une partie des prises, l’entreprise peut réduire ses besoins de transport depuis l’Amérique latine en basse saison (doc. 1). Le recours à un fournisseur local de cartons, malgré le surcoût, soutient l’activité d’un autre partenaire de l’île. Enfin, la préférence pour des filières de proximité est cohérente avec le baromètre du document 3, dans lequel trois répondants sur quatre préfèrent consommer des produits français et six sur dix privilégient l’achat auprès de producteurs locaux.
 
 > [!METHODE]
 > Appuyez l’analyse sur un effet précis de chaque action. Valoriser une chute de poisson réduit les pertes de matière. Consigner un bocal permet son réemploi. Le choix d’un fournisseur local soutient un débouché de proximité.
@@ -120,7 +122,7 @@ Un avantage concurrentiel est un atout qui donne à l’entreprise une position 
 
 ## Dossier 2 — Un management au service des performances commerciale et sociale de Caraïbes Fumés
 
-La performance apprécie les résultats obtenus au regard des objectifs fixés. La performance sociale porte notamment sur les salariés, leurs conditions de travail et leur fidélisation. La performance commerciale s’apprécie à travers les résultats de marché, comme le volume de ventes, le chiffre d’affaires et la fidélité des clients.
+La performance s’apprécie en comparant les résultats obtenus aux objectifs fixés. La performance sociale porte notamment sur les salariés, leurs conditions de travail et leur fidélisation. La performance commerciale s’apprécie à travers les résultats de marché, comme le volume de ventes, le chiffre d’affaires et la fidélité des clients.
 
 ### Q2.1
 
@@ -241,7 +243,7 @@ la visibilité des produits, la relation avec les clients et la qualité du suiv
 effets se complètent dans une entreprise dont les ventes passent par plusieurs canaux.
 
 > [!PIEGE]
-> Précisez la nature de chaque indicateur. Les hausses de 40 % et de 10 % portent sur le volume produit de rillettes de marlin. Pour les ventes en ligne, le dossier atteste une progression et en laisse l’ampleur indéterminée.
+> Précisez la nature de chaque indicateur. Les hausses de 40 % et de 10 % portent sur le volume produit de rillettes de marlin. Le document 1 attribue au site marchand une hausse des ventes de l’entreprise, sans préciser l’évolution des seules ventes en ligne.
 
 ## Dossier 3 — L’implantation en Martinique, une piste de développement pour Caraïbes Fumés
 
@@ -282,11 +284,11 @@ La **création de richesse progresse** en 2020, avec une valeur ajoutée en haus
 Le **bénéfice net** diminue plus fortement, de 29,32 %. Pour l’interpréter, on calcule le solde exceptionnel en retranchant les charges exceptionnelles des produits exceptionnels.
 
 $$
-\text{Résultat exceptionnel 2020} = (50\,810 - 815)\,\text{€}
+\text{Résultat exceptionnel 2020} = (50\,810 - 815)\,\text{euros}
 $$
 
 $$
-\text{Résultat exceptionnel 2020} = 49\,995\,\text{€}
+\text{Résultat exceptionnel 2020} = 49\,995\,\text{euros}
 $$
 
 La baisse de ce solde depuis 2019, où il atteignait 219 058 €, explique l’essentiel du recul du résultat net. En 2020, les postes financiers sont nuls. L’addition du résultat d’exploitation et du solde exceptionnel confirme le bénéfice de 428 175 €.
@@ -328,7 +330,7 @@ Les deux décisions sont complémentaires. La première phase, consacrée à la 
 
 Le FRNG est positif. Les ressources stables, constituées des capitaux propres et des emprunts et dettes financières du bilan, financent tous les emplois stables. Il reste 741 592 € pour le cycle d’exploitation.
 
-Le BFR est positif. Les stocks mobilisent des fonds et les créances correspondent à des ventes dont l’encaissement est différé. Le crédit accordé à l’entreprise par ses fournisseurs couvre une partie de ce besoin de financement. Le besoin restant atteint 523 622 €. Le surplus des ressources stables suffit à le financer, laissant une trésorerie nette positive de 217 970 €.
+Le BFR est positif. Les stocks mobilisent des fonds et les créances représentent des sommes que l’entreprise doit encore encaisser. Le crédit accordé à l’entreprise par ses fournisseurs couvre une partie de ce besoin de financement. Le besoin restant atteint 523 622 €. Le surplus des ressources stables suffit à le financer, laissant une trésorerie nette positive de 217 970 €.
 
 Le calcul direct permet de contrôler ce résultat.
 

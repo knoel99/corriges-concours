@@ -4,42 +4,37 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de polonais de l’ENS de Lyon demande une traduction du français vers le polonais. La notice désigne la page 15 du fascicule *Épreuve de spécialité* (LC 363). **Le texte français manque dans le dossier.** Ce guide propose une méthode de lecture et des rappels de grammaire.
+Le thème de polonais de l’ENS de Lyon demande une traduction du français vers le polonais en quatre heures, sans dictionnaire. Dans cet extrait du *Planétarium* de Nathalie Sarraute (1959), un homme fait visiter son logement à une femme. La scène passe du dialogue courtois à une évocation de visite royale, puis au malaise de l’homme et aux questions qu’il se pose.
 
 **Problématique** · Comment restituer en polonais le point de vue du texte français et le déroulement des actions ?
 
 ## Thème polonais
 
-### Q1
+### Traduction de l’extrait
 
 > [!INDICATION]
-> Lire le passage jusqu’au bout avant de traduire la première phrase. Un accord situé plusieurs lignes plus loin peut renseigner sur la personne qui parle.
+> Lire le passage jusqu’au bout avant de traduire la première phrase. Repérer qui prononce chaque réplique et à qui elle s’adresse. En polonais, ces deux informations guident le choix des formes de politesse et des marques de genre.
 
 > [!INDICATION]
-> Pour chaque verbe, chercher ce que le lecteur sait à la fin de la phrase. Sait-il que l’action a abouti, ou seulement qu’elle a eu lieu pendant un certain temps ?
+> Relever le vocabulaire de la cour, puis les mots qui désignent le meuble domestique. Observer le changement de registre quand la visiteuse en parle.
+
+> [!INDICATION]
+> Dans la seconde moitié, repérer la série de questions qui suit le malaise et l’énumération finale. Observer où la phrase s’interrompt et quel personnage reste au centre de chaque série.
 
 #### Solution
 
-La notice indique où trouver le sujet. Elle contient une observation sur la couverture, sans reproduire la consigne ni l’extrait. **Aucune phrase du thème de 2023 ne peut être traduite à partir de cette notice.**
-
-**Rappels de cours**
-
-Les formes du tableau illustrent le couple *pisać* et *napisać* (« écrire »). Ce sont des exemples de grammaire indépendants du sujet.
-
-| Formes polonaises | Effet du choix grammatical |
-|---|---|
-| *pisałam* / *pisałem* | Les deux formes peuvent traduire « j’écrivais ». La première marque le féminin, la seconde le masculin. |
-| *pisała list* / *napisała list* | L’imperfectif présente l’activité d’écrire une lettre. Le perfectif présente la lettre comme achevée. |
-| *napisała list* / *nie napisała listu* | À la forme affirmative, *list* est à l’accusatif. Sous la négation, le complément direct passe ici au génitif, *listu*. |
+„No, a teraz niech mi pan wszystko pokaże… Wie pan, że jeszcze nic nie widziałam, wygląda na to, że u pana jest naprawdę wspaniale…” No, odwagi, zostawia mu nadzieję, daje mu szansę… chwyta ją za rękę, pomaga jej wstać… „Tak, właśnie, proszę za mną. Proszę wybaczyć, pójdę przodem, żeby pani pokazać…”, idzie wąskim korytarzem o krok przed nią, zwrócony ku niej, otwiera wszystkie drzwi […] królowa jest u siebie w każdej z siedzib swoich wasali, nad zamkiem, który odwiedza, powiewa królewska chorągiew… Przygląda się wszystkiemu z życzliwą ciekawością, inauguruje, uruchamia, odsłania dla innych, którzy przyjdą po niej podziwiać, zdumiewać się… Drobiazg przykuwa jej wzrok, maleńka rzecz, ta ażurowa szafka na brudną bieliznę pod oknem w łazience… „Dobre to, bardzo wygodne, moim zdaniem, te ustrojstwa…” Coś się w nim przesuwa… jakiś niejasny niepokój, rozdrażnienie, jakby cień odrazy, trochę się w sobie kurczy, ma ochotę się odwrócić, odsunąć – odzywa się w nim mimo woli ten stary odruch obronny, ten, który ma… Ale gdzie mu się zdaje, że jest? Z kim? O czym myśli? Przed czym chce się tu bronić? Przed jaką pospolitością? Przed jakim ciasnym praktycyzmem? Przed jaką małostkowością? Tu przecież jesteśmy w wielkopańskim gronie, można sobie na to pozwolić, oglądać z tym błyskiem podniecenia w oczach, z tym żywym zainteresowaniem, niemal z zazdrością, szafki na brudną bieliznę […] ona może sobie pozwolić na ten luksus i docenić te „ustrojstwa” jako praktyczna kobieta, którą też potrafi być, jakież to godne podziwu, jakież to wzruszające… Sama pieli w swoim ogrodzie, sadzi kapustę, prowadzi rachunki, bezbłędnie, lubi gotować…
 
 > [!PIEGE]
-> Un passé composé français ne commande pas automatiquement le perfectif. On peut dire *pisała przez godzinę* pour « elle a écrit pendant une heure ». La durée est connue, mais rien ne dit si elle a terminé. Avec *napisała list w godzinę*, la lettre a été achevée en une heure.
+> Le premier « vous » s’adresse à l’homme, d’où *pan* avec un verbe à la troisième personne. C’est la visiteuse qui parle, d’où le féminin *widziałam*. Dans la réponse, l’homme s’adresse à elle, d’où *pani*.
 
 > [!METHODE]
-> Relire d’abord le polonais seul. À chaque changement de voix, vérifier que les terminaisons permettent de retrouver qui parle. Reprendre ensuite le français et contrôler, pour chaque perfectif, quel indice autorise à présenter l’action comme accomplie.
+> Relire d’abord le polonais seul. Vérifier le passage du registre de la cour, avec *wasale* et *królewska chorągiew*, à la familiarité d’*ustrojstwa*, qui revient à la fin. La répétition de *przed* marque l’insistance des questions intérieures. Les présents de la dernière énumération expriment des habitudes et les points de suspension en laissent la liste ouverte.
 
 ## Bilan
 
-Le contexte éclaire le genre des formes au passé, le sens de la proposition guide le choix de l’aspect et la construction du verbe détermine le cas du complément. Il faut disposer de la page 15 pour appliquer ces vérifications à l’ensemble du thème.
+Identifier les voix avant de choisir les marques de politesse et de genre. Conserver les reprises lexicales, les interrogations brèves et les suspensions qui relient la conversation au mouvement intérieur. Les deux coupures du sujet restent entre crochets.

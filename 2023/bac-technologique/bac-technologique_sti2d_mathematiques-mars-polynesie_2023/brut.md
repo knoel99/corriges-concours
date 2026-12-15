@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure 3 h. Les quatre exercices portent sur la sécurité d’un four à pyrolyse, la mesure de température par la vitesse du son, l’étude d’une fonction et les nombres complexes, puis l’ajustement du pH d’un sol et d’une eau d’arrosage. Ils sont respectivement notés sur 4, 6, 4 et 6 points.
@@ -227,10 +229,13 @@ $$
 
 On a $f(0)=0$ et $f(1)=1/\mathrm e$. Avec la limite de la question a), on obtient le tableau suivant.
 
-| $x$ | $0$ | | $1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $0$ | $\nearrow$ | $1/\mathrm e$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & 1 & & +\infty \\ \hline
+\text{Signe de } f'(x) & & + & 0 & - & \\ \hline
+\text{Variations de } f & 0 & \nearrow & \dfrac{1}{\mathrm e} & \searrow & 0
+\end{array}
+$$
 
 **Le maximum de $f$ vaut $1/\mathrm e$ et est atteint en $x=1$.**
 

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — boiseo 2022 sti2d sin 2022 · Corrigé guidé
+# Bac technologique STI2D — Systèmes d’information et numérique 2022 — Boiséo · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -113,7 +115,7 @@ Du parking au pédiluve, on vérifie la signalisation, les dimensions et les seu
 
 Le DT3 montre un **pictogramme de personne en fauteuil roulant** peint sur chaque place. C’est la signalisation horizontale.
 
-La signalisation verticale associe **un panneau d’interdiction et un panonceau** précisant les véhicules autorisés à stationner.
+La signalisation verticale associe **un panneau d’interdiction de stationner** à un **panonceau au pictogramme de fauteuil roulant** qui signale l’exception pour les véhicules autorisés à utiliser ces places adaptées.
 
 ### Q2.2
 
@@ -195,9 +197,9 @@ $$p=100\,\frac{0{,}44}{9{,}16}$$
 
 $$\boxed{p\simeq4{,}8\,\%}$$
 
-**Justification du palier.** La zone 3 respecte la limite de 5 %. Dès 4 %, le DT3 exige un palier tous les 10 m, en plus des paliers en haut et en bas des plans inclinés. Les tronçons 3 et 5 cumulent 18,64 m de parcours incliné, avec 9,16 m avant la zone 4 et 9,48 m après.
+**Justification du palier.** La zone 3 respecte la limite de 5 %. Le DT3 exige un palier de repos en haut et en bas de chaque plan incliné, quelle que soit sa longueur. **La zone 4 sert de palier en haut de la zone 3 et en bas de la zone 5.** À partir de 4 % de pente, il faut aussi prévoir un palier tous les 10 m. Les 9,16 m de la zone 3 entre les zones 2 et 4 respectent cet espacement.
 
-Les deux cotes de la zone 4 indiquent 325,62 m. L’usager dispose donc d’un **palier horizontal** à moins de 10 m de chaque extrémité des deux rampes. L’espace d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
+Les deux cotes de la zone 4 indiquent 325,62 m. Le palier est horizontal. L’espace d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
 
 > [!METHODE]
 > Une pente de 4,8 % correspond à une élévation de 4,8 cm par mètre horizontal. Sur un peu plus de 9 m, on retrouve bien environ 44 cm.
@@ -397,19 +399,22 @@ Sur la deuxième ligne, la sortie est demandée mais aucun mouvement dans le sen
 
 #### Solution
 
-Le symbole `[&]` réalise un ET, `[≥1]` réalise un OU. Le bloc `[1]` suivi d’un cercle inverse la valeur de son entrée.
+Le symbole `&` désigne un ET et `≥1` désigne un OU. Le triangle en sortie du bloc `[1]` marque l’inversion, selon le symbole fourni.
 
 Les deux portes ET de gauche détectent les passages à contresens. Le OU réunit les deux défauts. **Le dernier ET reçoit le défaut et l’inverse de l’acquittement.**
 
 ```text
-SD  ──┐
-      [&]───┐
-SED ──┘     │
-            [≥1]────┐
-ED  ──┐     │       │
-      [&]───┘       [&]── ALARME
-SSD ──┘             │
-AA  ────────[1]○────┘
+      ┌───┐
+SD ───┤   │       ┌────┐
+      │ & ├───────┤    │
+SED ──┤   │       │ ≥1 ├────────┐
+      └───┘       │    │        │    ┌───┐
+      ┌───┐   ┌───┤    │        └────┤   │
+ED ───┤   │   │   └────┘             │ & ├── ALARME
+      │ & ├───┘                ┌─────┤   │
+SSD ──┤   │                    │     └───┘
+      └───┘                    │
+AA ───[ 1 ]▷───────────────────┘
 ```
 
 On peut contrôler le câblage en suivant AA. Quand cette entrée vaut 1, l’inverseur impose un 0 à la dernière porte ET, ce qui reproduit les quatre dernières lignes du DR1.
@@ -878,6 +883,8 @@ Chaque octet code un caractère. Ainsi, l’octet `32` représente le chiffre `2
 | Caractère ASCII | `+` | `2` | `6` | `.` | `0` |
 
 La chaîne `+26.0` correspond, sur la plage demandée, à **+26,0 °C**.
+
+La cellule HTML capturée contient toutefois `+26.06 &deg;C`. Le dernier chiffre est codé par l’octet `36` à la position `0194`, au-delà de la plage indiquée dans l’énoncé.
 
 > [!PIEGE]
 > La conversion en degrés a déjà eu lieu avant la construction de la page. On décode ici le texte qui écrit le nombre.

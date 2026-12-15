@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d'ingénierie, innovation et développement durable (2023-20-EE) étudie l'équipement solaire d'une tour de l'île d'Or, à Saint-Raphaël. L'habitation est isolée du réseau électrique et occupée de juin à août. L'installation doit fournir de l'électricité et de l'eau chaude sanitaire.
@@ -73,6 +75,8 @@ Le DTR3 situe les douze bits utiles à la suite du bit nul, dans l'ordre de $B_{
 $$
 \boxed{N_{\mathrm{bat}} = (\mathtt{100011101001})_2}
 $$
+
+Ce mot vaut 2 281 en décimal. Avec le montage du DTR2, on obtient $V_{\mathrm{bat}} \approx 10\times \frac{2\,281}{4\,096}\times 5\ \mathrm{V}$, soit environ **27,84 V**. La trame simulée du DTR4 ne correspond donc pas aux 47,25 V de Q3.
 
 ### Q5
 

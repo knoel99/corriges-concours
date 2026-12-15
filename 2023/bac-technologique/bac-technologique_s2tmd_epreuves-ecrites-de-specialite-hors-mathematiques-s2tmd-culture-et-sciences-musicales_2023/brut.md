@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve du 20 mars 2023 dure quatre heures. Elle comprend un relevé de Schumann (3 points), un commentaire comparé de David Chalmin et d’Igorrr (6 points), une analyse du finale du quatuor K. 155 de Mozart (4 points) et trois questions d’histoire de la musique et des arts à partir d’un texte de Nikolaus Harnoncourt (7 points). Les repères de mesures sont tirés des partitions du sujet. Les deux premiers exercices dépendent des pistes diffusées en salle, absentes du dossier local.
+L’épreuve du 20 mars 2023 dure quatre heures. Elle comprend un relevé de Schumann (3 points), un commentaire comparé de David Chalmin et d’Igorrr (6 points), une analyse du finale du quatuor K. 155 de Mozart (4 points) et trois questions d’histoire de la musique et des arts à partir d’un texte de Nikolaus Harnoncourt (7 points). Les repères de mesures sont tirés des partitions du sujet. Les deux premiers exercices dépendent des pistes diffusées en salle, absentes du dossier local. Le commentaire prend pour références le concert de Deauville pour Chalmin et la version de l’album pour Igorrr. Les limites exactes des extraits restent inconnues.
 
 ## Première partie — Relevé musical
 
@@ -14,28 +16,30 @@ L’épreuve du 20 mars 2023 dure quatre heures. Elle comprend un relevé de Sch
 
 La deuxième *Romance* pour hautbois et piano de Robert Schumann, op. 94, « Einfach, innig », commence en **la majeur**, avec fa♯, do♯ et sol♯ à l’armure. L’anacrouse occupe deux temps. La première mesure entière contient quatre croches puis deux noires au hautbois. **L’indication de mesure à compléter est 4/4**, couramment notée C. Les deux noires initiales du hautbois, do♯ et mi, reviennent à la fin de m. 4 avant la reprise de l’incipit en m. 5.
 
+Le do3 désigne le do central du piano. Les liaisons de phrasé, la nuance et le ralentissement sont proposés d’après les passages analogues et les indications conservées.
+
 | Emplacement sur la page 3 | Éléments du corrigé |
 | --- | --- |
-| Hautbois, fin de m. 2 à début de m. 4, notes, rythme et phrasé | La phrase aboutit dans la zone de retour à la tonique, avec la à la basse en m. 4. Les deux noires do♯–mi déjà imprimées y lancent la phrase suivante. Ce sont les deux points d’appui pour compléter et phraser la portion effacée à l’écoute. |
-| Piano, m. 5, nuance | Le retour du motif se fait dans le contexte du *p* initial. Le signe demandé au piano doit être relevé sur l’évolution de l’intensité au retour du thème. |
-| Piano, clé de fa, de la seconde moitié de m. 6 au début de m. 8, notes et rythme | Les notes manquantes s’insèrent entre la blanche imprimée de m. 6 et l’entrée écrite de la seconde moitié de m. 8. La voix en clé de sol conserve des subdivisions qui fixent les temps auxquels placer les attaques de la voix grave. |
-| Hautbois, fin de m. 7 et début de m. 8, indication de tempo | Le phrasé s’achève sur mi, prolongé en blanche à m. 8. L’indication *a tempo* au troisième temps de m. 8 marque le retour au mouvement initial. Un ralentissement de fin de phrase (*ritardando*) est à vérifier à l’écoute. |
-| Piano, clé de fa, m. 9, notes, rythme et phrasé | La première croche est déjà imprimée dans le prolongement de m. 8. Il faut compléter la ligne grave à partir de cette attaque et la conduire jusqu’à la blanche écrite au début de m. 10. |
-| Piano, clé de sol, première moitié de m. 10, notes | Le premier accord si–ré et la ligature des quatre croches donnent la durée de l’ensemble. Les hauteurs des trois attaques suivantes sont à relever. |
-| Hautbois, seconde moitié de m. 11 et première moitié de m. 12, notes, rythme et phrasé | La blanche si de m. 11 et les croches si–do♮–mi–fa♯ de m. 12 encadrent le blanc. Le piano fixe le placement de ces deux moitiés de mesure. La courbe et les durées de la mélodie se déterminent par l’audition. |
-| Hautbois et piano, m. 15, altérations | Le hautbois a quatre noires sur les degrés écrits mi, fa, sol, la. Au piano, dans le grave, les deux do liés depuis m. 14 gardent leur bécarre au passage de la barre. Le ré♯ imprimé au piano à m. 16 appartient à l’accord de si sur lequel aboutit le chant. Il reste à relever les altérations des autres notes dans m. 15. |
+| Hautbois, fin de m. 2 à début de m. 4, notes, rythme et phrasé | M. 2, après le do♯4 imprimé, ajouter **mi4 noire** au quatrième temps. M. 3, **la3–do♯4–fa♯3–ré4** en croches, puis **do♯4–si3** en noires. Lier ce dessin jusqu’au **do♯4 blanche** de m. 4. Respirer avant les deux noires do♯4–mi4 déjà imprimées. |
+| Nuance, m. 5 | **Crescendo** à partir du *p* initial, jusqu’au début du diminuendo de m. 6. |
+| Piano, clé de fa, de la seconde moitié de m. 6 au début de m. 8, notes et rythme | Jouer chaque note en octaves. M. 6, **do♯1 et do♯2** en blanches. M. 7, **si0 et si1** en noires pointées, **do♯1 et do♯2** en croches, puis **si0 et si1** en blanches. M. 8, **mi0 et mi1** en blanches, une octave sous les mi déjà écrits au troisième temps. |
+| Hautbois, fin de m. 7 et début de m. 8, indication de tempo | **Ritardando** à partir du fa♯ pointé après le triolet, jusqu’au mi tenu de m. 8. Reprendre le mouvement initial à l’*a tempo* imprimé. |
+| Piano, clé de fa, m. 9, notes, rythme et phrasé | Après le mi2 croche lié depuis m. 8, écrire **ré2 noire, si1 croche, mi2 noire, fa♯2 noire**. Lier du ré2 au fa♯2. |
+| Piano, clé de sol, première moitié de m. 10, notes | Après l’accord si3–ré4, compléter les trois croches par **fa♯3–ré3–si2**. |
+| Hautbois, seconde moitié de m. 11 et première moitié de m. 12, notes, rythme et phrasé | **Ré4–mi4–la3–la♯3** en croches, sous une liaison de phrasé qui aboutit au **si3 blanche** de m. 12. |
+| Hautbois et piano, m. 15, altérations | Au hautbois, **mi3–fa♯3–sol♮3–la3**. Au piano, mettre les bécarres sur **sol2 et do3** dans l’arpège en clé de fa, puis sur **sol3** en clé de sol. Les deux do graves liés depuis m. 14 restent naturels. Réinscrire les bécarres sur **do1 et do2** à leur nouvelle attaque au troisième temps. Les fa♯ sont à l’armure. |
 
 ## Deuxième partie — Commentaire comparé de deux extraits d’œuvres enregistrées
 
 #### Solution
 
-Dans la perspective « Hybridation des langages de la musique », *Sept particules* (particule n° 2, 2018) de David Chalmin et *Tout petit moineau* (album *Hallelujah*, 2012) d’Igorrr invitent à repérer la façon dont une écriture actuelle fait entendre une tradition plus ancienne. Les références permettent de construire le commentaire suivant. Les rapprochements avec des procédés précis sont à étayer sur les passages diffusés.
+Dans la perspective « Hybridation des langages de la musique », *Sept particules* (particule n° 2, 2018) de David Chalmin et *Tout petit moineau* (album *Hallelujah*, 2012) d’Igorrr invitent à repérer la façon dont une écriture actuelle fait entendre une tradition plus ancienne. Chez Chalmin, le lien avec le baroque passe par les timbres de l’ensemble. Chez Igorrr, il passe d’abord par le chant.
 
-Chez Chalmin, une première manière de reconnaître la tradition consiste à suivre la circulation et les retours du matériau. La réapparition d’une même cellule mélodique dans un autre registre, avec un accompagnement qui change, permettrait de décrire un travail de variation. La persistance d’une même basse sous ces transformations préciserait la parenté avec la variation sur basse obstinée, pratiquée à l’époque baroque. Si la cellule est reprise en décalage par une autre partie, c’est l’imitation entre les lignes qui donne un point de comparaison avec le contrepoint ancien. La description doit préciser ce que la transformation des timbres ou du nombre de parties fait à la figure reconnue.
+Dans la *Particule n° 2*, David Chalmin s’associe à l’ensemble Le Consort et à deux instrumentistes à vent. Dans la version de Deauville, le clavecin, les violons, la viole de gambe et les vents rappellent les formations de chambre baroques. L’attaque brève des cordes pincées du clavecin se détache des sons que le souffle ou l’archet peuvent soutenir et faire enfler. Chalmin ajoute à cette palette les sons du synthétiseur. Les sons entretenus des instruments et ceux de l’électronique peuvent ainsi se fondre les uns dans les autres, tandis que le clavecin dessine les attaques.
 
-Chez Igorrr, le chant lyrique et les rythmes électroniques fragmentés appartiennent à l’univers de *Hallelujah*. Dans *Tout petit moineau*, le rapprochement avec le chant savant se préciserait en relevant un phrasé lié et des ornements, par exemple plusieurs notes chantées sur une voyelle. Le rapport à la production actuelle s’étudie dans la manière dont les attaques rythmiques et les changements de texture traitent ce chant. Des attaques très rapprochées sous une ligne tenue feraient coexister deux manières d’organiser le temps musical. Une rupture placerait successivement la voix dans deux univers sonores différents.
+Dans *Tout petit moineau*, le piano introduit la voix de Laure Le Prunenec. La ligne liée, les tenues sur les voyelles et l’ampleur croissante du chant évoquent un air lyrique. Lorsque les sons électroniques font irruption sous la voix, les attaques très rapprochées et irrégulièrement découpées du *breakcore* contrastent avec la continuité du souffle. La phrase vocale reste reconnaissable, mais son accompagnement bouleverse la perception du temps.
 
-**La comparaison porte ainsi sur la fonction de l’élément ancien.** Chez Chalmin, on cherche comment une technique d’écriture peut donner une continuité à des sonorités changeantes. Chez Igorrr, on examine comment une manière de chanter prend un sens nouveau au contact d’une autre production rythmique et sonore. Pour établir la différence, on localise dans chaque extrait un retour, une entrée de voix ou une rupture et on précise ce que l’on entend de part et d’autre.
+**Les deux œuvres font dialoguer un héritage savant et l’électronique.** Chalmin recherche les points de rencontre entre les timbres de l’ensemble baroque et les sons de synthèse. Igorrr rend sensible la différence entre le temps long d’une voix chantée et les brèves impulsions qui se superposent à elle.
 
 ## Troisième partie — Analyse musicale d’un extrait de partition diffusé à plusieurs reprises
 
@@ -81,7 +85,7 @@ Le refrain initial, m. 1–16, associe l’élan des croches à deux violons, de
 
 Le premier couplet, m. 17–32, met le premier violon au premier plan. Ses triolets de croches enchaînent gammes et changements de direction. Les autres parties ponctuent d’abord les débuts de mesure, puis s’allègent en valeurs plus longues, comme le mi tenu du deuxième violon à partir de m. 21. L’animation rythmique de la voix aiguë et l’arrivée en la majeur distinguent ce couplet du refrain. Le retour de m. 33–48 rétablit le dessin initial à deux violons et les deux membres de huit mesures.
 
-Le deuxième couplet, m. 49–66, s’ouvre *piano* en ré mineur. Le premier violon chante en notes plus longues, souvent prolongées par des liaisons. Le deuxième violon fait entendre de petits groupes de croches après le premier appui. L’alto et le violoncelle ponctuent par une noire suivie d’un silence dans les premières mesures du couplet. Ce partage des attaques et le changement de mode donnent une autre couleur à la même mesure à deux temps. Les trilles de m. 63 et 65 animent la fin du couplet. La levée *forte* en m. 66 annonce le retour abrégé du refrain, m. 67–74.
+Le deuxième couplet, m. 49–66, s’ouvre *piano* en ré mineur. Le premier violon chante en valeurs plus longues. En m. 49, une liaison de phrasé unit le la noire pointée au si♭ croche. Le deuxième violon fait entendre de petits groupes de croches après le premier appui. L’alto et le violoncelle ponctuent par une noire suivie d’un silence dans les premières mesures du couplet. Ce partage des attaques et le changement de mode donnent une autre couleur à la même mesure à deux temps. Les trilles de m. 63 et 65 animent la fin du couplet. La levée *forte* en m. 66 annonce le retour abrégé du refrain, m. 67–74.
 
 Le troisième couplet, m. 75–90, accélère la subdivision. Les traits de doubles croches du premier violon, d’abord principalement descendants, se détachent sur le la aigu tenu du deuxième violon et sur la marche des parties graves. À m. 88, le deuxième violon participe aux doubles croches. Le dernier retour, m. 91–102, commence *piano* avec les deux violons seuls. L’alto revient en m. 95, puis le violoncelle rejoint les autres à l’attaque *forte* en m. 96. Les quatre instruments terminent ensemble en croches parallèles, à l’unisson ou à l’octave, puis sur ré.
 

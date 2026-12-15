@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve du 12 mai 2022 dure 3 h 30. L'exercice I est obligatoire et vaut 10 points. Les candidats traitent ensuite deux exercices à 5 points parmi A, B et C. Les trois options sont corrigées ici. Les tracés à rendre concernent la lunette de l'exercice I et la cellule Volta de l'exercice C.
@@ -19,7 +21,7 @@ Une répartition possible est de consacrer environ 1 h 40 à l'exercice I et 45 
 
 ### 1. Observation de Mars avec une lunette astronomique
 
-**Rappel de cours.** Pour une lentille mince, un rayon passant par le centre optique poursuit sa route en ligne droite. Un faisceau de rayons parallèles converge en un point du plan focal image. Réciproquement, un faisceau issu d'un point du plan focal objet ressort sous forme de rayons parallèles.
+**Rappel de cours.** Pour une lentille mince convergente, un rayon passant par le centre optique poursuit sa route en ligne droite. Un faisceau de rayons parallèles converge en un point du plan focal image. Réciproquement, un faisceau issu d'un point du plan focal objet ressort sous forme de rayons parallèles.
 
 ### Q1
 
@@ -33,7 +35,7 @@ Une répartition possible est de consacrer environ 1 h 40 à l'exercice I et 45 
 ### Q2
 
 > [!INDICATION]
-> Pour que l'image finale soit à l'infini, déterminer comment doivent ressortir les rayons provenant d'un même point.
+> Que devient un faisceau de rayons parallèles après avoir traversé une lunette afocale ? Que peut-on en déduire sur la position de l'image finale ?
 
 > [!INDICATION]
 > Repérer le plan où l'objectif fait converger ces rayons, puis celui d'où l'oculaire doit les recevoir.
@@ -71,7 +73,7 @@ La somme des distances focales vaut ici 920 mm.
 3. **Indiquer $\theta'$ entre les directions des deux faisceaux émergents**, par exemple entre les prolongements vers la droite de $P'_1O_2$ et de $P'_2O_2$.
 
 > [!PIEGE]
-> Mesurer $\theta'$ entre les deux directions de sortie. Avec la construction symétrique de l'annexe, l'angle entre un seul faisceau et l'axe représente un demi-angle.
+> Marquer $\theta'$ entre les deux directions de sortie sans mesurer sa valeur sur le schéma, qui n'est pas à l'échelle. Avec la construction symétrique de l'annexe, l'angle entre un seul faisceau et l'axe représente un demi-angle.
 
 ### Q4
 
@@ -307,11 +309,11 @@ Pour vérifier les formules, le cycle trisubstitué fournit $\mathrm{C_6H_3}$. O
                           O──
                           │
                 ╭─────────╮
-               ╱           ╲
-    O         ╱      ○      ╲
-    ║        ╱               ╲
-    ╰───────<                 >───OH
-             ╲               ╱
+  ╭┄┄┄╮        ╱           ╲
+  ┊ O ┊       ╱             ╲
+  ┊ ║ ┊      ╱               ╲  ╭┄┄┄┄╮
+  ┊ ╰───────<        ○        >───OH ┊
+  ╰┄┄┄╯      ╲               ╱  ╰┄┄┄┄╯
               ╲             ╱
                ╲           ╱
                 ╰─────────╯
@@ -329,7 +331,7 @@ Pour vérifier les formules, le cycle trisubstitué fournit $\mathrm{C_6H_3}$. O
 
 #### Solution
 
-Entourer le groupe terminal $-\mathrm{C(=O)H}$ à gauche du cycle, caractéristique des **aldéhydes**. Entourer le groupe hydroxyle $-\mathrm{OH}$ à droite. Lié directement au cycle aromatique, il caractérise ici la famille des **phénols**.
+Sur la formule de Q2, le cadre en pointillés à gauche du cycle entoure le groupe terminal $-\mathrm{C(=O)H}$, caractéristique des **aldéhydes**. Celui de droite entoure le groupe hydroxyle $-\mathrm{OH}$. Lié directement au cycle aromatique, il caractérise ici la famille des **phénols**.
 
 Le pont oxygène entre le cycle et le groupe méthyle correspond aussi à une fonction éther. Les deux groupes entourés dans cette proposition sont l'aldéhyde et l'hydroxyle phénolique.
 
@@ -438,7 +440,7 @@ n_{\mathrm{essai}}=C_{\mathrm a}\Delta V
 $$
 
 $$
-n_{\mathrm{essai}}\simeq 4{,}2\times10^{-5}\,\mathrm{mol}
+n_{\mathrm{essai}}\simeq 4{,}18\times10^{-5}\,\mathrm{mol}
 $$
 
 Le volume total $V_{\mathrm S}$ de solution S est de $100{,}0\,\mathrm{mL}$. La masse de vanilline de l'échantillon initial est ainsi donnée par
@@ -448,7 +450,7 @@ m_{\mathrm{van}}=M n_{\mathrm{essai}}\frac{V_{\mathrm S}}{V_{\mathrm{essai}}}.
 $$
 
 $$
-m_{\mathrm{van}}\simeq 1{,}3\times10^{-2}\,\mathrm g
+m_{\mathrm{van}}\simeq 1{,}27\times10^{-2}\,\mathrm g
 $$
 
 Pour une masse d'échantillon $m_{\mathrm{prod}}$ de $0{,}31\,\mathrm g$, la fraction massique vaut
@@ -551,7 +553,7 @@ $$
 w_{\mathrm{bleu}}=\frac{n_{\mathrm{cart}}M_{\mathrm{bleu}}}{\rho_{\mathrm{encre}}V_{\mathrm{cartouche}}}
 $$
 
-Avec une masse de colorant d'environ $0{,}022\,\mathrm g$ et une masse d'encre de $0{,}66\,\mathrm g$, on obtient
+Avec une masse de colorant de $0{,}022131\,\mathrm g$ avant arrondi et une masse d'encre de $0{,}66\,\mathrm g$, on obtient
 
 $$
 \boxed{w_{\mathrm{bleu}}\simeq 3{,}4\,\%}.
@@ -712,15 +714,18 @@ La cathode est le siège de la réduction. Les ions $\mathrm{H^+}$ captent les �
 **Le zinc est le pôle négatif, le cuivre le pôle positif.** Dans le circuit extérieur, les électrons vont du zinc au cuivre et le courant conventionnel va du cuivre au zinc. Dans le feutre, les cations se déplacent vers le cuivre et les anions vers le zinc.
 
 ```text
-    Zinc (−) ──────────────────┐
-       │                       │ ↓ électrons
-       │  Feutre               R
-       │  ↑ anions             │ ↑ courant I
-       │  ↓ cations            │
-    Cuivre (+) ────────────────┘
+    ┌─────────────────┐
+    │ Zinc (−)        ├────────┐
+    ├─────────────────┤        │ ↓ électrons
+    │ Feutre          │        R
+    │ ↑ anions        │        │ ↑ courant I
+    │ ↓ cations       │        │
+    ├─────────────────┤        │
+    │ Cuivre (+)      ├────────┘
+    └─────────────────┘
 ```
 
-L'arrivée des anions du côté zinc compense l'apparition d'ions $\mathrm{Zn^{2+}}$ dans le feutre. Les cations se déplacent vers le compartiment où la réduction consomme des ions $\mathrm{H^+}$.
+L'arrivée des anions du côté zinc compense l'apparition d'ions $\mathrm{Zn^{2+}}$ dans le feutre. Les cations se déplacent vers le cuivre, où la réduction consomme des ions $\mathrm{H^+}$.
 
 ### Q4
 

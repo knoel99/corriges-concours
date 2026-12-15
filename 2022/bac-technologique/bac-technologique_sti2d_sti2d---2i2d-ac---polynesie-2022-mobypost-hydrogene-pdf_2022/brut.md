@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D - 2I2D AC - polynesie-2022 MobyPost Hydrogène pdf 2022 · Corrigé
+# Bac technologique STI2D — 2I2D AC, Polynésie 2022 — MobyPost et l’hydrogène · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -52,7 +54,7 @@ L’utilisation d’une ressource fossile peut entraîner des **émissions de CO
 
 #### Solution
 
-MAHYTEC propose le **stockage d’hydrogène gazeux comprimé** en réservoir composite et le **stockage à basse pression sous forme d’hydrures métalliques**, dit stockage solide.
+D’après le DT1.4, MAHYTEC propose le **stockage d’hydrogène gazeux comprimé à haute pression** en réservoir composite et le **stockage à basse pression sous forme d’hydrures métalliques**, dit stockage solide.
 
 ### Q2.2
 
@@ -195,7 +197,7 @@ $$
 E_u = (19{,}2 \times 0{,}65 + 0{,}82 \times 0{,}012 \times 685 + 0{,}011 \times 685)\,\mathrm{MJ}
 $$
 
-Il faut **26,8 MJ pour 100 km**. Comme 1 kWh vaut 3,6 MJ, cela donne
+On obtient 26,7554 MJ, soit environ **26,8 MJ pour 100 km**. Comme 1 kWh vaut 3,6 MJ, on divise la valeur non arrondie par 3,6.
 
 $$
 \boxed{E_u \simeq 7{,}43\,\mathrm{kWh}\ \text{pour }100\,\mathrm{km}}
@@ -426,7 +428,7 @@ Sur le DR2.1, compléter les cadres comme suit.
 
 #### Solution
 
-La carte du DT2.1 associe Kamsar au code **Am**, soit un **climat tropical de mousson**. Toutes les températures mensuelles moyennes dépassent 18 °C. Les précipitations annuelles dépassent 1 500 mm et le mois le plus sec reçoit moins de 60 mm. Le DT2.2 confirme ces critères avec 2 049 mm par an et des mois secs à 0 mm.
+La carte du DT2.1 associe Kamsar au code **Am**, soit un **climat tropical de mousson**. Selon ce document, le climat tropical (A) se caractérise par des températures mensuelles moyennes supérieures à 18 °C, l’absence de saison hivernale et des précipitations annuelles supérieures à l’évaporation annuelle. Pour le régime de mousson (m), les précipitations annuelles dépassent 1 500 mm et le mois le plus sec reçoit moins de 60 mm. Le DT2.2 confirme ces deux seuils avec 2 049 mm par an et des mois secs à 0 mm.
 
 ### QA.3
 
@@ -512,6 +514,8 @@ $$
 $$
 \boxed{L_{\text{nord}} \simeq 1{,}10\,\mathrm{m}}
 $$
+
+Sur la coupe du DR2.2 au 1/100, on mesure environ 2,4 cm au sud et 1,5 cm au nord. Les débords correspondants de **2,4 m au sud et 1,5 m au nord** dépassent les deux minima. La position représentée protège donc les deux façades à 13 h aux quatre dates étudiées, comme le montrent les simulations.
 
 La protection des façades est et ouest se vérifie avec les rayons plus bas du matin et de l’après-midi.
 

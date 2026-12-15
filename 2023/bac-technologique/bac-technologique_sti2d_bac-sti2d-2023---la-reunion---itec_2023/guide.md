@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 4 heures porte sur le Trambus du Pays Basque, un bus électrique à batteries rechargé au dépôt et aux terminus. La partie commune (12 points, 2 h 30 indicatives) étudie son intérêt sociétal, écologique et économique, son alimentation électrique et la stabilité de la borne de recharge. La partie ITEC (8 points, 1 h 30 indicative) étudie le pantographe de recharge, ses mouvements, ses ressorts, son vérin et la résistance de son bras. Les deux parties sont indépendantes et se traitent sur des copies séparées.
@@ -152,7 +154,7 @@ Cela correspond à une **réduction d’environ 84 %** par rapport au diesel sur
 
 #### Solution
 
-En service, le bus électrique évite les rejets de gaz d’échappement en ville et réduit le bruit de la motorisation. Ces avantages améliorent le confort et réduisent les nuisances pour les riverains. Sur l’ensemble du cycle de vie comparé dans le DT2, **son empreinte carbone est nettement inférieure à celle du diesel**. Le choix est donc écologiquement pertinent dans les conditions de l’analyse.
+En service, le bus électrique évite les rejets de gaz d’échappement en ville et réduit le bruit de la motorisation. Ces avantages améliorent le confort et réduisent les nuisances pour les riverains. D’après le DT2, le VEB coûte aussi moins cher à la collectivité que le diesel si l’on tient compte des coûts sanitaires liés au bruit et à la pollution de l’air ainsi que de l’impact sur le climat. Sur l’ensemble du cycle de vie comparé dans le DT2, **son empreinte carbone est nettement inférieure à celle du diesel**. Le choix est donc écologiquement pertinent dans les conditions de l’analyse.
 
 > [!PIEGE]
 > Réserver l’absence de gaz d’échappement à la phase de roulage du VEB. Pour conclure sur le climat, utiliser les émissions résiduelles indiquées par le bilan de cycle de vie.
@@ -225,9 +227,9 @@ Les **61 trajets par sens** correspondent à **environ 61 allers-retours pour l�
 
 On répartit les 61 allers-retours entre les huit véhicules et on arrondit par excès, ce qui donne **huit allers-retours par véhicule** pour le dimensionnement. Un aller simple mesure 13,3 km.
 
-$$d_{\mathrm{véhicule}} = 8\times 2\times 13{,}3\ \mathrm{km}$$
+$$d_{\text{véhicule}} = 8\times 2\times 13{,}3\ \mathrm{km}$$
 
-$$\boxed{d_{\mathrm{véhicule}} = 212{,}8\ \mathrm{km}}$$
+$$\boxed{d_{\text{véhicule}} = 212{,}8\ \mathrm{km}}$$
 
 > [!PIEGE]
 > Le DT4 permet d’estimer 61 allers-retours pour la flotte. L’arrondi à huit allers-retours par véhicule dimensionne une journée chargée pour un véhicule.
@@ -255,7 +257,7 @@ $$\boxed{E_{\mathrm{jour}} = 740\ \mathrm{kW\cdot h}}$$
 
 #### Solution
 
-$$N_{\mathrm{théorique}} = \frac{740}{50}$$
+$$N_{\text{théorique}} = \frac{740}{50}$$
 
 Il faut arrondir 14,8 à l’entier supérieur. **Quinze batteries** de 50 kW·h seraient nécessaires pour stocker toute l’énergie du jour en une seule fois.
 
@@ -308,7 +310,7 @@ $$\boxed{E_{\mathrm{fin}}\simeq64{,}7\ \mathrm{kW\cdot h}}$$
 À la dernière arrivée, **avant** son éventuelle recharge, il reste 23 kW·h. Cette valeur correspond aussi au bilan de fin de service si l’on compte uniquement les quinze recharges entre trajets.
 
 > [!METHODE]
-> Pour contrôler la valeur à la dernière arrivée, prendre 16 dépenses et 15 recharges. On a $E_{\mathrm{arrivée}} = E_{\mathrm{fin}}-E_{\mathrm{recharge}}$ lorsque le bilan après la dernière recharge est déjà établi.
+> Pour contrôler la valeur à la dernière arrivée, prendre 16 dépenses et 15 recharges. On a $E_{\text{arrivée}} = E_{\mathrm{fin}}-E_{\mathrm{recharge}}$ lorsque le bilan après la dernière recharge est déjà établi.
 
 ### Q4.8
 
@@ -329,11 +331,11 @@ Chaque cycle trajet–recharge prélève de l’énergie sur la réserve. L’é
 ### Q5.1
 
 > [!INDICATION]
-> Placer les deux coordonnées du point dans le repère du DR3, en utilisant les graduations de référence des axes.
+> Convertir les coordonnées en longueurs à l’échelle indiquée sur le DR3 et chercher le point le plus proche de la position obtenue.
 
 #### Solution
 
-Reporter l’abscisse 1 830 mm et l’ordonnée 2 090 mm sur le DR3. Leur intersection correspond au point **$G_1$**.
+À l’échelle 1/20 du DR3, l’abscisse de 1 830 mm et l’ordonnée de 2 090 mm placent $G$ à 9,15 cm à droite de $O$ et 10,45 cm plus haut. Seul **$G_1$** est proche de cette position. La graduation verticale de 3 500 mm est décalée sur le dessin.
 
 ### Q5.2
 
@@ -658,7 +660,11 @@ Le DTS3 donne une vitesse de tige **d’environ 22 mm/s**. La course est la diff
 
 $$c = \bigl[61{,}7 - (-21{,}5)\bigr]\ \mathrm{mm}$$
 
-La course utile vaut **83,2 mm**. Le premier standard qui la couvre est **100 mm**, soit le suffixe **M10**. Parmi les familles retenues, **10B65** est la plus rapide dans la plage de charge du repliement, environ 19 à 26 mm/s. Les familles 20B65 et 21B65 sont trop lentes pour cette course en cinq secondes. Avec l’alimentation de **24 V**, la référence complète est **DA24-10B65M10**. La vitesse sur catalogue varie avec la charge et descend sous 22 mm/s en fin de repliement.
+La course utile vaut **83,2 mm**. Le premier standard qui la couvre est **100 mm**, soit le suffixe **M10**.
+
+Pour parcourir 83,2 mm en 3 à 5 s, la vitesse moyenne doit être comprise entre $83{,}2/5=16{,}64\ \mathrm{mm/s}$ et $83{,}2/3\simeq27{,}7\ \mathrm{mm/s}$. Parmi les familles retenues, **10B65** est la plus rapide dans la plage de charge du repliement, environ 19 à 26 mm/s. Les vitesses indiquées sur le DTS4 pour les familles 20B65 et 21B65 ne dépassent pas 16 mm/s, ce qui est insuffisant.
+
+Avec l’alimentation de **24 V**, la référence complète est **DA24-10B65M10**. La vitesse sur catalogue varie avec la charge et descend sous 22 mm/s en fin de repliement.
 
 > [!METHODE]
 > Sur l’abaque, les vitesses du modèle 10B65, de l’ordre de 19 à 26 mm/s pour les charges de la simulation, conduisent à un temps de parcours d’environ 3,2 à 4,4 s sur 83,2 mm. Ce contrôle s’appuie sur des lectures approchées. Le graphe de déplacement du DTS3 donne une vitesse moyenne voisine de 19,4 mm/s, tandis que le graphe de vitesse affiche environ 22 mm/s. Retenir la lecture directe de chaque grandeur. La charge maximale admissible du modèle 10B65 dépasse l’effort simulé de 26 N.

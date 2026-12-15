@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’écrit de spécialité danse du lundi 20 mars 2023 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Vous traitez **un seul sujet** et indiquez son numéro sur la copie. Le sujet 1 porte sur le renouvellement de l’art chorégraphique et la transmission. Le sujet 2 porte sur le rapport au spectateur depuis le début du XXe siècle et s’appuie sur deux photographies légendées et un extrait d’entretien. Les deux sujets demandent de mobiliser vos connaissances et vos expériences. Chaque option ci-dessous présente un plan possible.
@@ -18,7 +20,7 @@ Le même exercice de préparation sert aux deux options. Décrivez une décision
 
 ### Présentation du sujet
 
-L’affirmation à commenter est « L’art chorégraphique ne cesse de se renouveler, tout en prenant appui sur le passé. » Elle mobilise l’analyse du mouvement, l’histoire des œuvres et des pratiques, la transmission du répertoire et le rôle de l’interprète. La difficulté est de montrer comment une forme héritée agit concrètement dans une création. La comparaison des deux *Sacre du printemps* fournit un point de départ, car leur partition commune permet de mettre en évidence des choix distincts de mouvement et de mise en scène.
+L’affirmation à commenter est « L’art chorégraphique ne cesse de se renouveler, tout en prenant appui sur le passé. » Elle mobilise l’analyse du mouvement, l’histoire des œuvres et des pratiques, la transmission du répertoire et le rôle de l’interprète. La difficulté est de montrer comment une forme héritée agit concrètement dans une création. La comparaison des deux *Sacre du printemps* fournit un point de départ, car leur partition commune permet de mettre en évidence des choix distincts de mouvement et de mise en scène. Avec *Cendrillon*, on retrouve une des références du programme de terminale, la démarche artistique de Maguy Marin.
 
 ### Analyse du sujet
 
@@ -64,7 +66,7 @@ Le raisonnement suit trois échelles. Il part de l’interprète qui transforme 
 
 ##### Solution
 
-- **I.1 — Faire varier un geste appris.** La technique règle notamment les appuis, les orientations et les transferts de poids. Pour éprouver la variation, partez de quatre pas suivis d’un arrêt. Gardez le même trajet et le même compte dans deux essais, l’un avec un arrêt dressé, l’autre avec une flexion de la jambe d’appui. Comparez ce que chacun laisse attendre. Selon la manière dont l’interprète organise le dernier appui, l’arrêt peut évoquer une pose ou amorcer une relance. Un spectateur d’atelier peut dire à quel moment il a perçu cette différence.
+- **I.1 — Faire varier un geste appris.** La technique règle notamment les appuis, les orientations et les transferts de poids. Partez d’une variation que vous avez éprouvée en atelier. Dans l’exemple des quatre pas suivis d’un arrêt, le trajet et le compte restent identiques. Comparez l’arrêt du premier essai, buste dressé, à celui du second, jambe d’appui fléchie. Quelle différence sentez-vous au moment de repartir ? Selon la manière dont l’interprète organise le dernier appui, l’arrêt peut évoquer une pose ou amorcer une relance. Un spectateur d’atelier peut dire à quel moment il a perçu cette différence.
 - **I.2 — Mettre la discipline du ballet au service d’une autre dynamique.** Dans *Le Sacre du printemps* des Ballets russes, créé en 1913 au Théâtre des Champs-Élysées, Vaslav Nijinski compose avec des interprètes formés au ballet. Les orientations vers l’intérieur, les genoux fléchis et les frappes des pieds font voir le poids et les accents. La précision de l’ensemble donne de la force aux masses dansées et à la représentation d’un rituel. L’héritage tient à la formation et au travail de groupe. Le déplacement porte sur la qualité et la fonction du mouvement.
 
 Un **appui** est le contact sur lequel le corps s’équilibre ou prend son élan. Un **transfert de poids** déplace le soutien d’un appui vers un autre. L’**en-dehors** du ballet classique désigne la rotation externe des jambes à partir des hanches. Ces mots aident à décrire comment se construit une impression de stabilité, d’élan ou de poids.
@@ -82,7 +84,8 @@ Un **appui** est le contact sur lequel le corps s’équilibre ou prend son éla
 ##### Solution
 
 - **II.1 — Identifier ce que la reprise reçoit.** La partition d’Igor Stravinski fournit aux deux versions une architecture sonore reconnaissable. Le sacrifice d’une Élue reste un ressort de la pièce. Le passage d’une version à l’autre permet donc de rapporter les différences d’effet aux choix chorégraphiques et scéniques. Une partition peut faire entendre des durées et des accents communs tout en laissant ouverte la distribution des gestes dans l’espace.
-- **II.2 — Expliquer ce que la reprise compose.** À Wuppertal en 1975, le sol couvert de terre donne aux déplacements une surface qui porte leurs traces. L’effort se lit dans les courses, les chutes et les reprises d’appui. Lorsque l’Élue revêt la robe rouge, la couleur permet au public de suivre son isolement. Pina Bausch articule ainsi le poids, l’endurance et la désignation d’un corps par le groupe. Ces choix font du sacrifice une expérience de la contrainte collective. En atelier, on peut comparer un accent exécuté en unisson à ce même accent confié à un seul interprète. Cette redistribution permet de sentir comment la même musique soutient des rapports de groupe différents.
+- **II.2 — Expliquer ce que la reprise compose.** À Wuppertal en 1975, le scénographe Rolf Borzik recouvre le plateau de tourbe. Cette surface meuble garde la trace des déplacements. L’effort se lit dans les courses, les chutes et les reprises d’appui. Lorsque l’Élue revêt la robe rouge, la couleur permet au public de suivre son isolement. Pina Bausch articule ainsi le poids, l’endurance et la désignation d’un corps par le groupe. Ces choix font du sacrifice une expérience de la contrainte collective. En atelier, on peut comparer un accent exécuté à l’unisson à ce même accent confié à un seul interprète. Cette redistribution permet de sentir comment la même musique soutient des rapports de groupe différents.
+- **II.3 — Relire un conte par le geste.** Dans *Cendrillon* (Lyon, 1985), Maguy Marin reprend le conte de Perrault et la partition de Prokofiev. Observez la démarche hésitante des interprètes masqués et leurs déhanchements accentués. La précision des appuis leur permet d’évoquer la maladresse d’un enfant. Le vocabulaire du ballet change ainsi de fonction.
 
 L’**unisson** désigne l’exécution simultanée d’un même motif par plusieurs interprètes. Une chorégraphe peut faire ressortir l’écart d’un corps en réservant un moment du motif à un seul interprète. L’effet dépend du moment de l’écart, de la disposition des autres corps et de la durée pendant laquelle le public peut le percevoir.
 
@@ -109,7 +112,8 @@ L’**unisson** désigne l’exécution simultanée d’un même motif par plusi
 | --- | --- | --- |
 | Vaslav Nijinski, *Le Sacre du printemps*, Ballets russes, Paris, 1913 | Pieds tournés vers l’intérieur, frappes et accentuation collective | I.2, pour montrer une transformation du vocabulaire |
 | Igor Stravinski, *Le Sacre du printemps*, Paris, 1913 | Partition commune aux versions de Nijinski et de Bausch | II.1, pour isoler un matériau hérité |
-| Pina Bausch, *Le Sacre du printemps*, Wuppertal, 1975 | Sol couvert de terre, rapport entre le groupe et l’Élue, robe rouge | II.2, pour expliquer comment une reprise change la perception du sacrifice |
+| Pina Bausch, *Le Sacre du printemps*, Wuppertal, 1975 | Scénographie et costumes de Rolf Borzik, sol de tourbe, isolement de l’Élue en robe rouge | II.2, pour expliquer comment une reprise change la perception du sacrifice |
+| Maguy Marin, *Cendrillon*, Lyon, 1985 | Conte de Perrault, musique de Prokofiev, pas hésitants et déhanchements | II.3, pour montrer comment le travail des appuis transforme un personnage |
 | Jean-Philippe Rameau, *Les Indes galantes*, Paris, 1735. Production mise en scène par Clément Cogitore et chorégraphiée par Bintou Dembélé, Opéra Bastille, 2019 | Répartition des accents entre la musique et les corps, présence du krump | III, pour relier le répertoire, le geste et la visibilité des pratiques |
 | Deux essais sur une phrase courte | Modification du dernier appui avec durée et trajet conservés | I.1, pour décrire une variation éprouvée dans la pratique |
 
@@ -122,7 +126,7 @@ L’**unisson** désigne l’exécution simultanée d’un même motif par plusi
 
 **Introduction**
 
-En 1975 à Wuppertal, Pina Bausch fait danser *Le Sacre du printemps* sur un plateau couvert de terre. La musique est celle de Stravinski, sur laquelle Vaslav Nijinski avait composé sa chorégraphie en 1913 à Paris. La même partition donne lieu à deux organisations différentes des corps et de l’espace. Cet exemple éclaire l’affirmation selon laquelle l’art chorégraphique se renouvelle en prenant appui sur le passé. Ce passé est fait de techniques que les danseurs apprennent, d’œuvres qu’ils peuvent reprendre et de pratiques qui ont leur propre histoire. Parler de renouvellement suppose de pouvoir reconnaître ce que l’emploi de ces ressources change dans l’écriture des gestes ou dans leur perception. On peut examiner comment l’apprentissage d’un vocabulaire rend possible son déplacement, puis comment une œuvre change à travers ses reprises, avant d’étudier ce qui se joue quand des héritages différents se rencontrent sur une scène.
+En 1975 à Wuppertal, Pina Bausch fait danser *Le Sacre du printemps* sur un plateau couvert de tourbe. La musique est celle de Stravinski, sur laquelle Vaslav Nijinski avait composé sa chorégraphie en 1913 à Paris. La même partition donne lieu à deux organisations différentes des corps et de l’espace. Cet exemple éclaire l’affirmation selon laquelle l’art chorégraphique se renouvelle en prenant appui sur le passé. Ce passé est fait de techniques que les danseurs apprennent, d’œuvres qu’ils peuvent reprendre et de pratiques qui ont leur propre histoire. Parler de renouvellement suppose de pouvoir reconnaître ce que l’emploi de ces ressources change dans l’écriture des gestes ou dans leur perception. On peut examiner comment l’apprentissage d’un vocabulaire rend possible son déplacement, puis comment une œuvre change à travers ses reprises, avant d’étudier ce qui se joue quand des héritages différents se rencontrent sur une scène.
 
 **Conclusion**
 
@@ -131,7 +135,7 @@ L’art chorégraphique se renouvelle quand il donne une fonction nouvelle à ce
 ### Pièges à éviter
 
 > [!PIEGE]
-> Distinguez le titre de la pièce, la partition et la version que vous analysez. Pour les *Sacre*, attribuez les choix de geste, de sol et de groupe à leur chorégraphe. La musique est l’un des éléments que les deux versions ont en commun.
+> Distinguez le titre de la pièce, la partition et la version que vous analysez. Dans le *Sacre* de 1975, Pina Bausch règle les mouvements et les formations de groupe, tandis que Rolf Borzik conçoit le décor et les costumes. La musique est l’un des éléments que les deux versions ont en commun.
 
 > [!PIEGE]
 > Décrivez ce que le passé permet de faire. Une liste de dates ou de reprises devient un argument lorsque vous montrez comment le choix d’un élément hérité infléchit un geste, une structure ou le regard.
@@ -168,7 +172,7 @@ Dans le **document 2**, des lignes courbes se forment sur une pelouse. Plusieurs
 Le **document 3** est un extrait d’entretien donné par Maguy Marin en 2018 à propos d’*Umwelt*, créé en 2004. La chorégraphe rapporte des cris, des montées sur scène et le souhait d’être remboursé. Les guillemets autour de « produit artistique » invitent à examiner les attentes que ces personnes peuvent associer à l’achat d’une place. La source renseigne sur une réception conflictuelle à travers le récit de l’artiste. La date et le lieu précis de la représentation évoquée restent indéterminés dans le dossier.
 
 > [!METHODE]
-> Pour une photographie, relevez d’abord les données d’identification dans la légende. Décrivez ensuite un indice visible, par exemple une limite architecturale, une orientation ou des mains jointes. Reliez-le à une interprétation. Avec la seule transcription, le lieu et la nature du gala permettent de questionner la distribution de la scène et de la salle. La notice d’Halprin permet d’expliquer l’invitation et la marche circulaire. Le PDF donne les détails de disposition nécessaires à la description des deux images.
+> Pour une photographie, relevez d’abord les données d’identification dans la légende. Décrivez ensuite un indice visible, par exemple une limite architecturale, une orientation ou des mains jointes. Reliez-le à une interprétation. Avec la seule transcription, le lieu et la nature du gala permettent de questionner la distribution de la scène et de la salle. La notice du document 2 permet d’expliquer l’invitation et la marche circulaire. Le PDF donne les détails de disposition nécessaires à la description des deux images.
 
 ### Problématique
 
@@ -208,12 +212,12 @@ La **frontalité** désigne ici une organisation de la scène et de la salle aut
 > Dans le document 2, suivez une ligne de mains jointes, puis observez ce qui se passe en bordure. Quels rôles sont possibles dans cet espace ?
 
 > [!INDICATION]
-> Imaginez deux versions d’une même marche. Dans l’une, vous l’observez. Dans l’autre, vous entrez dans la trajectoire commune. Quelles décisions deviennent perceptibles depuis chaque place ?
+> Repensez à un atelier où vous avez observé puis rejoint un groupe. Qu’avez-vous perçu depuis chaque place ? Comment cette perception a-t-elle guidé vos gestes ?
 
 ##### Solution
 
 - **II.1 — Relier forme et invitation.** La marche circulaire et la liaison entre les danseurs rendent possible une action partagée. La personne qui entre peut régler sa vitesse et sa distance en fonction des autres, et sa présence influe à son tour sur le groupe. L’ouverture à tout âge est énoncée dans la notice. L’objectif de paix et d’attention à la planète donne un sens commun que les participants peuvent éprouver dans la coordination des corps. La photographie montre la coexistence de personnes en mouvement et de personnes en bordure.
-- **II.2 — Éprouver le changement de place.** On peut essayer la même marche de quatre pas suivis d’une pause dans deux configurations. D’abord, un groupe l’adresse à une rangée assise qui peut comparer les départs. Ensuite, il la déploie en cercle et offre une entrée sur un signal convenu. Une personne qui rejoint le groupe peut comparer sa perception du temps et des distances depuis les deux positions. Le signal et le maintien de la règle laissent une initiative aux personnes présentes tout en donnant une forme reconnaissable à l’action.
+- **II.2 — Éprouver le changement de place.** Choisissez une expérience vécue et reliez une sensation précise à une décision. Dans l’exemple du corrigé, la personne assise repère à l’œil les départs décalés. Une main tendue l’invite à rejoindre le cercle. La tension des bras de ses voisins l’amène à raccourcir son pas pour s’arrêter avec eux au bout de quatre pas. Elle contribue désormais au rythme commun. La main tendue et les quatre pas sont des consignes de cet atelier, distinctes des informations du document 2.
 
 Une **consigne de composition** fixe des contraintes, comme un trajet et un nombre de pas, puis laisse des choix aux interprètes, comme la modulation de la distance ou du regard. Pour analyser la participation, précisez qui peut entrer, quelle action est proposée et quels choix demeurent possibles une fois dans la danse.
 

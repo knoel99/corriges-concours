@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — sti2d 2i2d sin mayotte 2022 2022 · Corrigé
+# Bac technologique STI2D — 2I2D SIN, Mayotte 2022 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 

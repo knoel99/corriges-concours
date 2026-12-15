@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 mars 2023 dure quatre heures et porte sur le suivi médical en périnatalité. Le sujet prévoit deux copies. Consacrez environ une heure à la chimie (coefficient 3) et trois heures à la biologie et physiopathologie humaines (coefficient 13). Les pages 7 et 17 sont les annexes à rendre avec les copies correspondantes.
@@ -237,9 +239,9 @@ $$V_{\mathrm{huile}}=110\times\frac{50\,000}{10\,000}\,\mathrm{mL}$$
 
 $$V_{\mathrm{huile}}=550\,\mathrm{mL}$$
 
-Si $V_{\mathrm{cuillère}}$ est la contenance fixée à 2 mL par l’énoncé, le nombre de cuillères est donné par
+Si $V_{\text{cuillère}}$ est la contenance fixée à 2 mL par l’énoncé, le nombre de cuillères est donné par
 
-$$N=\frac{V_{\mathrm{huile}}}{V_{\mathrm{cuillère}}}$$
+$$N=\frac{V_{\mathrm{huile}}}{V_{\text{cuillère}}}$$
 
 $$\boxed{N=275}$$
 
@@ -437,7 +439,7 @@ Le **dioxyde de carbone** diffuse **du sang fœtal vers le sang maternel**. Sa p
 
 #### Solution
 
-Le CO inhalé passe dans le sang de la mère et se fixe à l’hémoglobine. Cette fixation forme de la carboxyhémoglobine et diminue la capacité du sang maternel à transporter le dioxygène. C’est l’**hypoxémie maternelle** au sens de baisse de l’oxygénation du sang dans la question. Le CO passe aussi la barrière placentaire. En se liant à l’hémoglobine fœtale, il contribue à l’**hypoxémie fœtale**. La quantité de dioxygène apportée aux cellules du fœtus diminue. Cette **hypoxie fœtale** peut entraîner un ralentissement de la croissance et perturber le développement.
+Le CO inhalé passe dans le sang de la mère et se fixe à l’hémoglobine. Cette fixation forme de la carboxyhémoglobine et diminue la capacité du sang maternel à transporter le dioxygène. On parle ici d’**hypoxémie maternelle** au sens d’une diminution du contenu du sang en O₂. Même si la pression partielle d’O₂ reste normale, le sang maternel peut alors céder moins d’O₂ au sang fœtal à travers le placenta. Le CO passe aussi la barrière placentaire. En se liant à l’hémoglobine fœtale, il contribue à l’**hypoxémie fœtale**. La quantité de dioxygène apportée aux cellules du fœtus diminue. Cette **hypoxie fœtale** peut entraîner un ralentissement de la croissance et perturber le développement.
 
 ### Q2.5
 
@@ -524,7 +526,7 @@ Chez l’enfant atteint, le foie ne transforme qu’insuffisamment la phénylala
 
 Le sujet fournit le **brin transcrit** d’ADN, écrit de 3′ vers 5′. L’ARNm complémentaire se lit de 5′ vers 3′. Face à A, T, G et C de l’ADN matrice, on place respectivement U, A, C et G dans l’ARNm.
 
-Les 828 bases qui précèdent le fragment forment exactement 276 triplets. On peut donc commencer le découpage en codons dès la première base fournie. Le code génétique donne, pour chaque triplet d’ARNm, l’acide aminé incorporé.
+Les 828 bases qui précèdent le fragment forment exactement 276 triplets. On peut donc commencer le découpage en codons dès la première base fournie. Le code génétique donne, pour chaque triplet d’ARNm du fragment, l’acide aminé incorporé.
 
 | Allèle | Brin transcrit (3′ → 5′) | Codons de l’ARNm (5′ → 3′) | Peptide (N-terminal → C-terminal) |
 |---|---|---|---|
@@ -625,7 +627,7 @@ Un caryotype montre les chromosomes et permet de repérer une anomalie de leur n
 |---|---|---|
 | **Début de la grossesse** | Le test urinaire révèle la présence d’hCG. Le dosage plasmatique confirme la grossesse. L’échographie de datation peut préciser son stade. | La confirmation permet d’engager le suivi de grossesse. |
 | **Suivi de la grossesse** | Le bilan biologique relève une hyperglycémie à jeun, une glycosurie et une hypercholestérolémie. L’HGPO, programmée entre 24 et 28 semaines d’aménorrhée, confirme le diabète gestationnel. L’insulinémie oriente vers une insulinorésistance. | L’arrêt du tabac, l’abstention d’alcool et l’avis médical avant de prendre un médicament réduisent l’exposition du fœtus aux substances qui peuvent franchir le placenta. |
-| **Trois jours après la naissance** | Le test de Guthrie analyse le sang du talon déposé sur un buvard. Il révèle une phénylcétonurie. | Un régime pauvre en phénylalanine limite son accumulation et vise à protéger le développement du système nerveux. |
+| **Trois jours après la naissance** | Le test de Guthrie analyse le sang du talon déposé sur un buvard. Il détecte un excès de phénylalanine dans le sang. Un résultat positif nécessite une confirmation. Dans le cas présenté, l’enfant est atteint de phénylcétonurie. | Un régime pauvre en phénylalanine limite son accumulation et vise à protéger le développement du système nerveux. |
 
 ## Bilan
 

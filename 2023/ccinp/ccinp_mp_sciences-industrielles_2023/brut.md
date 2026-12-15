@@ -4,39 +4,54 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de Sciences industrielles du concours CCINP, filière MP, session 2023 (épreuve MP7SI, mutualisée avec E3A-Polychtech, durée 4 h, calculatrices autorisées). Le sujet, « Contrôle d'une machine de forage », comporte trois parties indépendantes et **41 questions** :
+Épreuve de Sciences industrielles du concours CCINP, filière MP, session 2023 (épreuve MP7SI, mutualisée avec E3A-Polytech, durée 4 h, calculatrices autorisées). Le sujet, « Contrôle d'une machine de forage », comporte trois parties indépendantes et **41 questions** :
 
 - **Partie I (Q1–Q12)** — contrôle de la stabilité de la foreuse (exigences 1.1 et 1.2) : basculement statique (PFS, centre de gravité, dimensionnement des contrepoids), pression du sol modélisée par des répartitions trapézoïdales puis triangulaires, étude séquentielle (diagramme d'états) ;
 - **Partie II (Q13–Q30)** — asservissement en vitesse de la table de forage (exigence 2.1.1) : cinématique du câble et des poulies (roulement sans glissement, rayon équivalent), dynamique de l'amortisseur Kelly (PFD, transformée de Laplace, fonctions de transfert), modélisation hydraulique (servo-pompe, circuit, moteur hydraulique), correcteur PI et diagrammes de Bode ;
 - **Partie III (Q31–Q41)** — informatique commune : requêtes SQL sur la base chantier, scripts Python (vitesse de forage, tracés de courbes), algorithme ConcaveHull (tri rapide, k-plus proches voisins).
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures, le diagramme d'états DR1, les courbes DR2, la grille de Bode DR3, les courbes D4 et l'annexe 5 sont des images sans texte. Pour les questions qui s'y appuient (Q10, Q11, Q28, Q29, Q30, et le placement des blocs de l'annexe 5 en Q19/Q23), la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée.
-
 ## Partie I — Contrôle de la stabilité de la machine de forage
 
-Paramétrage (annexe 1) : $M = 186{,}5$ t (masse de $\Sigma = \{S_1,S_2,S_3\}$), $m = 18$ t (masse de $S_3$), $g = 9{,}8$ m/s², $\overrightarrow{OG} = r\vec{x_2} + z_G\vec{z}$, $\overrightarrow{OF} = R\vec{x_2}$, $(\vec{x},\vec{x_2}) = \theta$, efforts ponctuels du sol en $I$ et $J$ avec $OI = OJ = a = 2{,}1$ m (paramétrage n° 1) ; chenilles de longueur $L = 5{,}4$ m et largeur $l = 1$ m à distance $a$ de $O$ (paramétrage n° 2). On rappelle que $F_{sol} = mg - 2F_w$.
+**Paramétrage de l'annexe 1**
+
+- $M = 186{,}5$ t (masse de $\Sigma = \{S_1,S_2,S_3\}$), $m = 18$ t (masse de $S_3$), $g = 9{,}8$ m/s².
+- $\overrightarrow{OG} = r\vec{x_2} + z_G\vec{z}$, $\overrightarrow{OF} = R\vec{x_2}$, $(\vec{x},\vec{x_2}) = \theta$.
+- Efforts ponctuels du sol en $I$ et $J$ avec $OI = OJ = a = 2{,}1$ m (paramétrage n° 1).
+- Chenilles de longueur $L = 5{,}4$ m et largeur $l = 1$ m à distance $a$ de $O$ (paramétrage n° 2).
 
 ### Q1
 #### Solution
-On isole $S_3 = \{$table de forage + outil$\}$. En quasi-statique, les actions verticales sur $S_3$ sont : le poids $-mg\vec{z}$, l'effort du câble d'avance $2F_w\vec{z}$, et l'effort de forage du sol $F_{sol}\vec{z}$. Le principe fondamental de la statique (résultante nulle) donne :
+On isole l'ensemble $S_3$ formé de la table de forage et de l'outil. Le guidage vertical supposé parfait n'exerce aucun effort selon $\vec z$. En quasi-statique, les actions verticales sur $S_3$ sont : le poids $-mg\vec{z}$, l'effort du câble d'avance $2F_w\vec{z}$, et l'effort de forage du sol $F_{sol}\vec{z}$. Le principe fondamental de la statique (résultante nulle) donne :
 
 $$
-\boxed{F_{sol} + 2F_w - mg = 0 \quad\Rightarrow\quad F_{sol} = mg - 2F_w}
+\begin{aligned}
+F_{sol} + 2F_w - mg &= 0,\\
+F_{sol} &= mg - 2F_w.
+\end{aligned}
 $$
 
-**Intérêt** : le câble d'avance est le seul lien qui transmet la réaction du sol à la machine (via la table) ; mesurer sa tension $2F_w$ (deux brins) suffit donc, par l'équilibre vertical de $S_3$, à connaître $F_{sol}$ sans capteur au niveau de l'outil.
+Chaque brin porte la tension $F_w$. La mesure de cette tension et la connaissance de $m$ suffisent donc pour déduire $F_{sol}$.
 
 ### Q2
 #### Solution
-On isole $\Sigma = \{S_1, S_2, S_3\}$ (le câble, de masse négligée, est alors interne). Actions extérieures : poids $-Mg\vec{z}$ en $G$, $F_{sol}\vec{z}$ en $F$, $F_g\vec{z}$ en $I$ ($\overrightarrow{OI} = -a\vec{x}$) et $F_d\vec{z}$ en $J$ ($\overrightarrow{OJ} = +a\vec{x}$). PFS, résultante sur $\vec{z}$ :
+On isole $\Sigma = \{S_1, S_2, S_3\}$ (le câble, de masse négligée, est alors interne). Les actions extérieures sont les suivantes.
+
+- Le poids $-Mg\vec{z}$ en $G$ et la réaction $F_{sol}\vec{z}$ en $F$.
+- Les réactions $F_g\vec{z}$ en $I$ et $F_d\vec{z}$ en $J$, avec $\overrightarrow{OI} = -a\vec{x}$ et $\overrightarrow{OJ} = +a\vec{x}$.
+
+PFS, résultante sur $\vec{z}$ :
 
 $$
 \boxed{F_g + F_d = Mg - F_{sol}}
 $$
 
-PFS, moment en $O$ sur $\vec{y}$ (avec $\vec{M}_O = \overrightarrow{OP}\wedge F_z\vec{z}$, composante $-x_P F_z$ sur $\vec{y}$, $x_G = r\cos\theta$, $x_F = R\cos\theta$) :
+Le moment $\vec{M}_O = \overrightarrow{OP}\wedge F_z\vec{z}$ a pour composante $-x_P F_z$ sur $\vec{y}$.
+
+Avec $x_G = r\cos\theta$ et $x_F = R\cos\theta$, le bilan des moments en $O$ sur $\vec{y}$ donne
 
 $$
 \boxed{Mg\,r\cos\theta - R F_{sol}\cos\theta + a F_g - a F_d = 0}
@@ -60,13 +75,13 @@ $$
 \boxed{(Mg - F_{sol})\,a + (R F_{sol} - M g r)\cos\theta = 0}
 $$
 
-(basculement effectif lorsque cette expression devient négative, c'est-à-dire $F_g < 0$). Sans effort de forage ($F_{sol} = 0$) : $Mg(a - r\cos\theta) = 0$, soit $r\cos\theta = a$ à la limite ; le basculement est évité si :
+Au-delà de la limite, le modèle exigerait $F_g<0$, impossible pour un contact unilatéral. Sans forage, $F_g=Mg(a-r\cos\theta)/(2a)$. Le basculement à droite est évité si $r\cos\theta<a$. Si l'on impose aussi $F_d>0$ pour éviter le basculement à gauche, on obtient
 
 $$
 \boxed{|r\cos\theta| < a}
 $$
 
-**Interprétation** : la verticale du centre de gravité $G$ doit couper le sol entre les deux lignes d'appui des chenilles (polygone de sustentation, ici le segment $[-a, +a]$ sur l'axe $x$) ; $b\%$ mesure le rapport du moment de renversement actuel $Mg\,r\cos\theta$ au moment stabilisateur maximal $Mg\,a$ :
+**Interprétation.** Dans la projection transversale, la verticale du centre de gravité $G$ doit couper le sol entre les deux lignes d'appui des chenilles (polygone de sustentation, ici le segment $[-a, +a]$ sur l'axe $x$) ; $b\%$ mesure le rapport du moment de renversement actuel $Mg\,|r\cos\theta|$ au moment stabilisateur maximal $Mg\,a$ :
 
 $$
 \boxed{b\% = 100\,\frac{|r\cos\theta|}{a}}
@@ -80,14 +95,13 @@ $$
 \boxed{r = \frac{m_t\times 0 + m_e\times 4{,}4 + n_{cp}m_1\times(-4{,}3)}{m_t + m_e + n_{cp}m_1} = \frac{214{,}72 - 34{,}4\,n_{cp}}{93{,}5 + 8\,n_{cp}}}
 $$
 
-Exigence 1.2 : $b\% < 50\%$ dans la pire posture ($\theta = 0$, extension maximale, sans forage), soit $100\,r/a < 50$ avec $a = 2{,}1$ m, donc $r < 1{,}05$ m :
+À $\theta=0$, l'exigence 1.2 impose $100\,|r|/a < 50$, soit $|r|<1{,}05$ m. Le dénominateur est positif, d'où
 
 $$
-\frac{214{,}72 - 34{,}4\,n_{cp}}{93{,}5 + 8\,n_{cp}} < 1{,}05
-\quad\Longrightarrow\quad
-116{,}545 < 42{,}8\,n_{cp}
-\quad\Longrightarrow\quad
-n_{cp} > 2{,}72
+\begin{aligned}
+-1{,}05(93{,}5+8n_{cp}) &< 214{,}72-34{,}4n_{cp} < 1{,}05(93{,}5+8n_{cp}),\\
+\frac{116{,}545}{42{,}8} &< n_{cp} < \frac{312{,}895}{26}.
+\end{aligned}
 $$
 
 $$
@@ -112,19 +126,33 @@ $$
 
 ### Q6
 #### Solution
-La pression sur la chenille gauche au point $P(x,y,0)$ vaut $p_g(y) = A\,y/L + B$ (chenille à $x = -a$). La force élémentaire et le moment élémentaire en $O$ ($\overrightarrow{OP}\wedge d\vec{F}$, avec $\vec{x}\wedge\vec{z} = -\vec{y}$ et $\vec{y}\wedge\vec{z} = \vec{x}$) :
+La pression sur la chenille gauche au point $P(x,y,0)$ vaut $p_g(y) = A\,y/L + B$ (chenille centrée en $x = -a$).
+
+La force élémentaire et le moment élémentaire en $O$ ($\overrightarrow{OP}\wedge d\vec{F}$, avec $\vec{x}\wedge\vec{z} = -\vec{y}$ et $\vec{y}\wedge\vec{z} = \vec{x}$) :
 
 $$
 \boxed{d\vec{F}_{0\to cg}(P) = \left(A\frac{y}{L} + B\right) dx\,dy\;\vec{z}}
 $$
 
 $$
-\boxed{d\vec{M}_{O,0\to cg}(P) = \left[\left(A\frac{y^2}{L} + B y\right)\vec{x} + a\left(A\frac{y}{L} + B\right)\vec{y}\right] dx\,dy}
+\boxed{d\vec{M}_{O,0\to cg}(P) = \left(A\frac{y}{L}+B\right)(y\vec{x}-x\vec{y})\,dx\,dy}
 $$
 
 ### Q7
 #### Solution
-Intégration sur la chenille gauche ($x \in [-a-l/2, -a+l/2]$, $y \in [-L/2, L/2]$, d'où $\int y\,dy = 0$ et $\int y^2 dy = L^3/12$) :
+Le moment en $O$ dépend de $A$ et $B$ pour la chenille gauche. La mention de $B$ et $D$ en Q7 est une coquille de l'énoncé, car $D$ concerne la chenille droite.
+
+L'intégration sur la largeur et sur la longueur utilise
+
+$$
+\begin{aligned}
+\int_{-a-l/2}^{-a+l/2}(-x)\,dx &= al,\\
+\int_{-L/2}^{L/2} y\,dy &= 0,\\
+\int_{-L/2}^{L/2} y^2\,dy &= \frac{L^3}{12}.
+\end{aligned}
+$$
+
+On obtient alors
 
 $$
 \boxed{\vec{F}_{0\to cg} = B\,L\,l\;\vec{z}}
@@ -144,50 +172,66 @@ Le système (1) provient du **principe fondamental de la statique appliqué à $
 
 ### Q9
 #### Solution
-Avec l'hypothèse $C = A$, le système (1) donne :
+Posons $P_0=-F_{eq}/(2Ll)>0$. Le système (1) donne $D+B=2P_0$ et $D-B=2P_0 e\cos\theta/a$. Avec $C=A$, on en déduit
 
 $$
-\boxed{A = C = -\frac{6\,F_{eq}\,e\sin\theta}{L^2 l}}
+\boxed{\begin{aligned}
+A=C &= -\frac{6F_{eq}\,e\sin\theta}{L^2l},\\
+B &= P_0\left(1-\frac{e\cos\theta}{a}\right),\\
+D &= P_0\left(1+\frac{e\cos\theta}{a}\right).
+\end{aligned}}
 $$
 
-$$
-\boxed{B = -\frac{F_{eq}}{2Ll}\left(1 + \frac{e\cos\theta}{a}\right)}
-$$
+Le maximum de chaque pression affine est atteint en l'une des extrémités $y=\pm L/2$. Pour $e\geq 0$ comme sur la figure 7, on trouve
 
 $$
-\boxed{D = -\frac{F_{eq}}{2Ll}\left(1 - \frac{e\cos\theta}{a}\right)}
+\begin{aligned}
+p_{g,\max} &= B+\frac{|A|}{2}\\
+&=P_0\left(1-\frac{e\cos\theta}{a}+\frac{6e|\sin\theta|}{L}\right),\\
+p_{d,\max} &= D+\frac{|C|}{2}\\
+&=P_0\left(1+\frac{e\cos\theta}{a}+\frac{6e|\sin\theta|}{L}\right).
+\end{aligned}
 $$
 
-Les pressions maximales sont $B + A/2$ (gauche) et $D + C/2$ (droite) ; la plus grande (chenille du côté du renversement, posture étudiée $e\cos\theta > 0$) vaut :
+En retenant le plus grand des deux maxima, on obtient
 
 $$
-\boxed{p_{max} = \frac{-F_{eq}}{2Ll}\left(1 + \frac{e\cos\theta}{a} + \frac{6\,e\sin\theta}{L}\right)}
+\boxed{p_{\max}=\frac{-F_{eq}}{2Ll}\left(1+\frac{e|\cos\theta|}{a}+\frac{6e|\sin\theta|}{L}\right)}.
 $$
 
-($F_{eq} < 0$, donc $p_{max} > 0$.)
+Si $e$ est une abscisse algébrique de signe quelconque, les deux termes du maximum global font intervenir $|e\cos\theta|$ et $|e\sin\theta|$.
 
 ### Q10
 #### Solution
-Les cinq transitions manquantes du DR1 sont celles qui codent la séquence décrite dans l'énoncé (le tracé exact sur le DR1 est une image non OCRisée ; on donne les transitions déductibles du texte, avec leurs gardes) :
+Le DR1 fait fonctionner en parallèle l'acquisition, le contrôle des pressions et celui du basculement. Les cinq gardes à inscrire sur les flèches sont les suivantes.
 
-- ACQUISITION → BASCULEMENT STATIQUE (après acquisition de $b\%$, $r$, $R$ et calcul de $e$ et $F_{eq}$ ; évaluation de $b\%$) ;
-- BASCULEMENT STATIQUE → PRESSIONS DU SOL → VÉRIFICATION DU MINIMUM (évaluation de $p_{min}$) ;
-- VÉRIFICATION DU MINIMUM → TRAPÈZES, garde $[p_{min} > 0]$ ;
-- VÉRIFICATION DU MINIMUM → TRIANGLE-TRAPÈZE, garde $[p_{min} \le 0]$ (répartition triangulaire, pression minimale nulle) ;
-- TRAPÈZES et TRIANGLE-TRAPÈZE → ALARME, garde $[p_{max} > p_{sol}$ ou $b\% > 90\,\%]$ ; sinon retour à ACQUISITION ; ALARME → DÉGAGEMENT sur $[ARU = 1]$, puis DÉGAGEMENT → ACQUISITION sur $[FinDeg = 1]$.
+- TRAPÈZES → TRIANGLE-TRAPÈZE $[p_{\min}<0]$.
+- TRIANGLE-TRAPÈZE → TRAPÈZES $[p_{\min}\geq 0]$.
+- PRESSIONS DU SOL → ALARME $[p_{\max}>p_{sol}]$.
+- BASCULEMENT STATIQUE → ALARME $[b\%>90\,\%]$.
+- DÉGAGEMENT → CONTRÔLE DE LA STABILITÉ $[\mathrm{FinDeg}=1\ \text{et}\ \mathrm{ARU}=0]$.
+
+À $p_{\min}=0$, les deux calculs donnent la même pression maximale. On retient alors le modèle trapézoïdal.
 
 ### Q11
 #### Solution
-À chaque instant, l'ordinateur retient $p_{max}$ = formule trapézoïdale de Q9 si $p_{min} > 0$, formule triangulaire ($p_{max} = \frac{-e F_{eq}}{Ll}\left(\frac{\cos\theta}{a} + \frac{6\sin\theta}{L}\right)$) si $p_{min} \le 0$ : **c'est l'enveloppe des deux formules qui est surlignée sur le DR2**. Le sol étant du **gravier compact**, le tableau 1 donne $p_{sol} = 400$ kPa (réglage sans coefficient de sécurité). **L'alarme se déclenche au premier instant où la courbe $p_{max}$ retenue coupe 400 kPa (ou si $b\% > 90\,\%$)**, à lire sur le DR2 au cours des trois événements (déploiement, orientation, positionnement de la tourelle). Le DR2 étant une image non OCRisée, l'instant exact est une lecture graphique sur le document réponse.
+D'après les formules de la page 7, la pression maximale du modèle trapézoïdal moins celle du modèle triangle-trapèze vaut $p_{\min}$. Le choix de Q10 retient donc la plus grande des deux valeurs.
+
+La courbe de $p_{\min}$ s'annule vers 40 s, 62 s et 86 s. On surligne donc sur le DR2 l'enveloppe supérieure des deux courbes de pression maximale.
+
+- De 0 à 40 s puis de 62 à 86 s, on suit la courbe des trapèzes ($p_{\min}\geq 0$).
+- De 40 à 62 s puis à partir de 86 s, on suit la courbe en pointillés du modèle triangle-trapèze ($p_{\min}<0$).
+
+Pour le gravier compact, le seuil vaut $p_{sol}=400\,\mathrm{kPa}=4\times10^5\,\mathrm{Pa}$. La courbe en pointillés franchit ce seuil **vers 100 s**, pendant le positionnement. On marque l'alarme à cette abscisse. Le taux $b\%$ vaut alors environ $50\,\%$, bien en dessous de $90\,\%$. La suite du tracé est théorique puisque l'alarme arrête les mouvements.
 
 ### Q12
 #### Solution
-$b\%$ et $p_{sol}$ sont deux indicateurs **complémentaires** de l'exigence 1.1 (stabilité de la machine sur le sol) :
+Pour satisfaire l'exigence 1.1, la machine affiche en permanence $b\%$ et, sur demande, la répartition estimée de pression. L'opérateur règle la limite admissible $p_{sol}$ selon le terrain.
 
 - $b\%$ traduit l'**équilibre global** de la machine : risque de **basculement** autour d'une chenille (critère de moment global, position de la verticale de $G$ par rapport au polygone de sustentation, via $r$, $\theta$ et $F_{sol}$) ;
-- $p_{max}$ traduit la **résistance locale du sol** : risque d'**affaissement** sous une chenille (critère de contrainte, via la répartition de pression trapézoïdale/triangulaire sous les chenilles).
+- La comparaison de $p_{max}$ à $p_{sol}$ renseigne sur la **sollicitation locale du sol** : risque d'**affaissement** sous une chenille (critère de contrainte, via la répartition de pression trapézoïdale/triangulaire sous les chenilles).
 
-Une machine peut ne pas basculer mais s'enfoncer (sol de surface peu résistant : $p_{max}$ élevée avec $b\%$ modéré), ou basculer avant que la pression maximale admissible soit atteinte (effort de forage fortement déporté). D'où le blocage des mouvements si $p_{max} > p_{sol}$ **ou** $b\% > 90\,\%$.
+Une machine peut ne pas basculer mais s'enfoncer (sol de surface peu résistant : $p_{max}$ élevée avec $b\%$ modéré), ou basculer avant que la pression maximale admissible soit atteinte (effort de forage fortement déporté). D'où l'alarme et le blocage des mouvements si $p_{max} > p_{sol}$ **ou** $b\% > 90\,\%$.
 
 ## Partie II — Contrôle de la vitesse de la table de forage
 
@@ -195,9 +239,11 @@ Une machine peut ne pas basculer mais s'enfoncer (sol de surface peu résistant 
 #### Solution
 Composition des vitesses au point $I$ (point de début d'enroulement sur la poulie 3) :
 
-$$\vec{V}(I,4/0)\cdot\vec{z} = \vec{V}(I,4/3)\cdot\vec{z} + \vec{V}(I,3/\text{câble})\cdot\vec{z} + \vec{V}(I,\text{câble}/0)\cdot\vec{z}$$
+$$
+\vec{V}(I,4/0)=\vec{V}(I,4/3)+\vec{V}(I,3/\text{câble})+\vec{V}(I,\text{câble}/0).
+$$
 
-Champ des vitesses de la poulie 3 (pivot d'axe $(C,\vec{y})$) : $\vec{V}(I,4/3) = \omega_3\vec{y}\wedge\overrightarrow{CI} = \omega_3\vec{y}\wedge R_3\vec{x}$, soit :
+Le centre $C$ est fixe dans le mouvement de 4 par rapport à 3. Comme $\vec\Omega_{4/3}=-\omega_3\vec y$, on obtient $\vec{V}(I,4/3) = -\omega_3\vec{y}\wedge R_3\vec{x}$. Ainsi
 
 $$
 \vec{V}(I,4/3)\cdot\vec{z} = R_3\omega_3
@@ -214,9 +260,10 @@ $$
 En combinant le résultat de Q13 ($V = R_3\omega_3$) avec la relation donnée en $J$ ($V = -R_3\omega_3 + R_1\omega_1$) :
 
 $$
-2V = R_1\omega_1
-\quad\Longrightarrow\quad
-V = \frac{R_1}{2}\,\omega_1
+\begin{aligned}
+2V &= R_1\omega_1,\\
+V &= \frac{R_1}{2}\,\omega_1.
+\end{aligned}
 $$
 
 Le sous-système « Mécanisme » équivaut donc à un tambour de rayon équivalent entraîné à la vitesse $\omega_w = \omega_1$ :
@@ -230,7 +277,10 @@ $$
 Les $n$ suspensions (ressorts et amortisseurs) sont en parallèle entre la table 4 et l'ensemble 5, donc les raideurs et coefficients s'ajoutent :
 
 $$
-\boxed{k_T = n\,k \qquad \lambda_T = n\,\lambda}
+\boxed{\begin{aligned}
+k_T &= n\,k,\\
+\lambda_T &= n\,\lambda.
+\end{aligned}}
 $$
 
 ### Q16
@@ -238,7 +288,7 @@ $$
 **Première équation** : équilibre de l'ensemble 5 seul, suspendu sans action du sol ($F_{sol} = 0$) ; forces : poids $-M_K g\vec{z}$ et action des ressorts sur 5, $-k_T(\Delta z_0 - \Delta z_e)\vec{z}$ (action-réaction avec celle sur 4) :
 
 $$
-\boxed{k_T(\Delta z_0 - \Delta z_e) = -M_K g \quad\text{(soit } k_T(\Delta z_e - \Delta z_0) = M_K g\text{)}}
+\boxed{k_T(\Delta z_0 - \Delta z_e) = -M_K g}
 $$
 
 **Deuxième équation** : équilibre de $\{4+5\}$ (les suspensions sont alors internes) ; forces : câble $2F_{we}\vec{z}$ et poids $-(M_T+M_K)g\vec{z}$ :
@@ -273,37 +323,52 @@ ce qui est bien le système (2).
 
 ### Q19
 #### Solution
-En Laplace (conditions initiales nulles), avec $V(p) = \mathcal{L}[\dot{z}_4(t)] = p\hat Z_4(p)$ :
+En Laplace (conditions initiales nulles), avec $V(p) = \mathcal{L}[\dot{z}_4(t)] = p\hat Z_4(p)$ et $\Delta F_w(p)=\mathcal{L}[\delta F_w(t)]$, on obtient
 
 $$
-(M_T p^2 + \lambda_T p + k_T)\hat Z_4 - (\lambda_T p + k_T)\hat Z_5 = \delta F_W(p)
+(M_T p^2 + \lambda_T p + k_T)\hat Z_4 - (\lambda_T p + k_T)\hat Z_5 = \Delta F_w(p)
 $$
 
 $$
 (M_K p^2 + \lambda_T p + k_T)\hat Z_5 - (\lambda_T p + k_T)\hat Z_4 = F_{sol}(p)
 $$
 
-En posant $D(p) = (M_T p^2 + \lambda_T p + k_T)(M_K p^2 + \lambda_T p + k_T) - (\lambda_T p + k_T)^2$, la résolution du système $2\times2$ donne :
+Posons $S(p)=\lambda_Tp+k_T$. En remplaçant $\hat Z_4$ par $V/p$, on trouve successivement
 
 $$
-\boxed{H_6(p) = \frac{V(p)}{F_{sol}(p)} = \frac{p(\lambda_T p + k_T)}{D(p)}}
+\begin{aligned}
+\hat Z_5 &= \frac{F_{sol}+(S/p)V}{M_Kp^2+S},\\
+\Delta F_w &= \frac{M_Tp^2+S}{p}V-S\hat Z_5.
+\end{aligned}
 $$
 
-$$
-\boxed{H_7(p) = \frac{\hat Z_5(p)}{F_{sol}(p)} = \frac{M_T p^2 + \lambda_T p + k_T}{D(p)}}
-$$
+Sur l'annexe 5, le premier sommateur ajoute $H_6 V$ à $F_{sol}$. Le second soustrait la sortie de $H_7$ à celle de $H_8$, ce qui donne
 
 $$
-\boxed{H_8(p) = \frac{V(p)}{\delta F_W(p)} = \frac{p\,(M_K p^2 + \lambda_T p + k_T)}{D(p)}}
+\Delta F_w=H_8V-H_7(F_{sol}+H_6V).
 $$
 
-(Le placement exact des trois blocs $H_6, H_7, H_8$ sur l'annexe 5, qui est une image, se lit sur le schéma : $F_{sol}$ et $\Delta F_w$ en entrées, $V(p)$ en sortie ; les expressions ci-dessus sont celles du système (2).)
+Par identification,
+
+$$
+\boxed{\begin{aligned}
+H_6(p) &= \frac{\lambda_T p+k_T}{p},\\
+H_7(p) &= \frac{\lambda_T p+k_T}{M_Kp^2+\lambda_Tp+k_T},\\
+H_8(p) &= \frac{M_Tp^2+\lambda_Tp+k_T}{p}.
+\end{aligned}}
+$$
 
 ### Q20
 #### Solution
-L'équation (v) s'obtient par le **théorème du moment dynamique (TMD) projeté sur l'axe de rotation du moteur**, appliqué à l'isolement constitué du **rotor du moteur hydraulique et de tous les solides tournant avec l'arbre moteur** (réducteur, tambour du winch, poulies solidaires) : $J_{eq}\dot{\omega}_m = C_m - C_r - a\omega_m$.
+On applique le **théorème de l'énergie cinétique** dans le référentiel du châssis, supposé galiléen, à la chaîne d'entraînement du rotor aux poulies (réducteur, tambour et câble compris). Les actions de la table 4 et de l'ensemble 5 sont prises en compte dans le couple résistant $C_r$ via $\Delta F_w$ (annexe 5).
 
-**Méthode pour $J_{eq}$** : écrire l'énergie cinétique de tous les solides en mouvement ramenée sur l'arbre moteur par le théorème de l'énergie cinétique, $E_c = \frac{1}{2}J_{eq}\omega_m^2 = \sum_i \frac{1}{2}J_i\omega_i^2$, où chaque $\omega_i$ s'exprime en fonction de $\omega_m$ par les rapports de transmission (réducteur $k_r$, engrenages, poulies) ; on en déduit $J_{eq} = \sum_i J_i\left(\omega_i/\omega_m\right)^2$.
+On additionne les énergies cinétiques des solides isolés, en incluant la translation des centres des poulies mobiles 3 et 3′ en plus des rotations. Les rapports de transmission et le roulement sans glissement permettent d'exprimer toutes les vitesses en fonction de $\omega_m$. On identifie alors $J_{eq}$ par
+
+$$
+E_c=\frac12 J_{eq}\omega_m^2.
+$$
+
+Le bilan de puissance s'écrit $\mathrm dE_c/\mathrm dt=(C_m-C_r-a\omega_m)\omega_m$, ce qui conduit à (v).
 
 ### Q21
 #### Solution
@@ -355,17 +420,27 @@ $$
 
 ### Q23
 #### Solution
-$K_{ihm}$ est le gain de mise en forme de la **chaîne d'information** : il convertit le signal délivré par le capteur de vitesse (tension $K_{gen}\Omega_m$ de la génératrice tachymétrique) en un signal directement comparable à la consigne $V_c$, c'est-à-dire proportionnel à la vitesse de sortie $V$. La boucle étant ainsi à **retour unitaire** en vitesse, on doit avoir $K_{ihm}\,K_{gen}\,\Omega_m = V$ avec $V = k_r R_{eq}\Omega_m$, d'où :
+Le gain $K_{ihm}$ convertit la consigne de vitesse en une tension comparable à la tension de retour. La génératrice mesure la vitesse de la poulie 2. D'après l'annexe 5,
 
 $$
-\boxed{K_{ihm} = \frac{k_r\,R_{eq}}{K_{gen}}}
+\varepsilon_v=K_{ihm}V_c-K_{gen}\frac{2}{R_2}V.
+$$
+
+Pour que cet écart s'annule lorsque $V=V_c$, il faut
+
+$$
+\boxed{K_{ihm}=\frac{2K_{gen}}{R_2}}.
 $$
 
 ### Q24
 #### Solution
-Sur la figure 11 (rétroaction interne $Q_m = H_4\Omega_m$ et couple résistant $C_r$) :
+En poursuite, la figure 11 ne comporte pas de perturbation de couple ($C_r=0$). Avec $Q_m=H_4\Omega_m$, on a
 
-$$\Omega_m = H_5\left[H_3 H_2 (H_1 U_s - H_4\Omega_m) - C_r\right]$$
+$$
+\Omega_m=H_5H_3H_2(H_1U_s-H_4\Omega_m).
+$$
+
+En regroupant les termes en $\Omega_m$, on obtient
 
 $$
 \boxed{H(p) = \frac{\Omega_m(p)}{U_s(p)} = \frac{H_1(p)H_2(p)H_3(p)H_5(p)}{1 + H_2(p)H_3(p)H_4(p)H_5(p)}}
@@ -373,54 +448,114 @@ $$
 
 ### Q25
 #### Solution
-Sur le schéma simplifié de la figure 12 (retour unitaire), la fonction de transfert en boucle ouverte est le produit de la chaîne directe :
+Sur la figure 12, notons $P_h(p)$ le dernier bloc de la chaîne directe,
 
 $$
-\boxed{G_{BO}(p) = \frac{V(p)}{\varepsilon(p)} = K_0\,C(p) = K_0 K_p}
+P_h(p)=\frac{K_h}{1+\dfrac{2z_h}{\omega_h}p+\dfrac{p^2}{\omega_h^2}}.
+$$
+
+Avec $C(p)=K_p$, le produit des trois blocs donne
+
+$$
+\boxed{G_{BO}(p)=\frac{V(p)}{\varepsilon(p)}=K_0 K_p P_h(p)}.
 $$
 
 ### Q26
 #### Solution
-**Non.** Avec un correcteur proportionnel, la boucle ouverte $G_{BO} = K_0K_p$ est de **type 0** (pas d'intégrateur) : pour un échelon de consigne $V_c$, l'erreur statique vaut
+**Non.** La boucle ouverte est de type 0, de gain statique $K_0 K_p K_h$. Pour un échelon d'amplitude $V_{c0}$ non nulle, le retour unitaire donne
 
 $$
-\varepsilon_\infty = \frac{V_c}{1 + K_0 K_p} \neq 0
+\varepsilon(p)=\frac{V_{c0}}{p\left(1+G_{BO}(p)\right)}.
 $$
 
-L'exigence de précision « erreur statique nulle » (2.1.1) n'est donc pas satisfaite.
+Si la boucle fermée est stable, le théorème de la valeur finale donne
+
+$$
+\boxed{\varepsilon_\infty=\frac{V_{c0}}{1+K_0K_pK_h}\ne 0}.
+$$
+
+L'exigence de précision 2.1.1 n'est donc pas satisfaite pour un gain proportionnel fini.
 
 ### Q27
 #### Solution
-**Oui.** Le correcteur PI $C(p) = K_p\left(1 + \frac{1}{T_i p}\right) = K_p\frac{T_i p + 1}{T_i p}$ apporte un intégrateur : la boucle ouverte $G_{BO} = K_0 K_p\frac{T_i p + 1}{T_i p}$ est de **type 1**, donc pour un échelon de consigne (et si le système bouclé est stable) :
+Le correcteur PI apporte un intégrateur. On a maintenant
 
 $$
-\boxed{\varepsilon_\infty = 0}
+G_{BO}(p)=K_0K_p\frac{1+T_i p}{T_i p}P_h(p).
 $$
 
-L'exigence de précision est satisfaite.
+Comme $P_h(0)=K_h$ est non nul, le gain en boucle ouverte tend vers l'infini à basse fréquence. Pour le même échelon, si la boucle fermée est stable, Q26 donne
+
+$$
+\boxed{\varepsilon_\infty=\lim_{p\to 0}\frac{V_{c0}}{1+G_{BO}(p)}=0}.
+$$
+
+**Oui**, l'exigence de précision est alors satisfaite.
 
 ### Q28
 #### Solution
-Avec $K_p = 1$ et $T_i = 10$ s : $C(p) = \frac{1 + 10p}{10p}$. Pulsation de cassure $\omega_0 = 1/T_i = 0{,}1$ rad/s.
+Avec $K_p = 1$ et $T_i = 10$ s, on a $C(p) = (1 + 10p)/(10p)$. La pulsation de cassure est $\omega_0 = 1/T_i = 0{,}1\,\mathrm{rad/s}$.
 
-- **Gain** : $|C(j\omega)| = \frac{\sqrt{1+(10\omega)^2}}{10\omega}$. Asymptotes : $+20$ dB/décade en dessous de $\omega_0$ (comportement intégrateur $1/(T_i\omega)$, gain nul à l'infini... gain $= 1/(10\omega)$), puis $0$ dB au-dessus de $\omega_0$ (gain $K_p = 1$). La courbe réelle passe par $+3$ dB en $\omega_0$ ($20\log_{10}\sqrt{2}$).
-- **Phase** : $\varphi = 90° - \arctan(10\omega)$, de $+90°$ ($\omega\to 0$) à $0°$ ($\omega\to\infty$), égale à $+45°$ en $\omega_0$.
+**Gain.** Le module vaut $|C(j\omega)|=\sqrt{1+(10\omega)^2}/(10\omega)$. La courbe réelle a donc pour ordonnée, en décibels,
 
-Construction sur le DR3 : placer $\omega_0 = 0{,}1$ rad/s sur l'axe des pulsations, tracer les deux asymptotes de gain se coupant à 0 dB en $\omega_0$, arrondir à $+3$ dB ; tracer la phase de $90°$ à $0°$ avec $45°$ en $\omega_0$.
+$$
+G_C(\omega)=10\log_{10}\left(1+\frac{1}{(10\omega)^2}\right).
+$$
+
+Sur le DR3, tracer la droite de pente **$-20$ dB/décade** passant par $20$ dB à $0{,}01\,\mathrm{rad/s}$ et $0$ dB à la cassure. La prolonger à droite de la cassure par l'horizontale à $0$ dB. La courbe réelle reste au-dessus des asymptotes et passe par $+3{,}01$ dB à la cassure.
+
+**Phase.** Le dénominateur a pour argument $90^\circ$. La phase réelle du PI est donc
+
+$$
+\boxed{\varphi_C(\omega)=\arctan(10\omega)-90^\circ}.
+$$
+
+Tracer les paliers asymptotiques à $-90^\circ$ avant la cassure et à $0^\circ$ après. Relier progressivement les points suivants pour les courbes réelles.
+
+$$
+\begin{array}{c|r|r}
+\omega\ (\mathrm{rad/s}) & G_C\ (\mathrm{dB}) & \varphi_C \\ \hline
+0{,}01 & 20{,}04 & -84{,}3^\circ \\
+0{,}1 & 3{,}01 & -45^\circ \\
+1 & 0{,}043 & -5{,}7^\circ \\
+10 & 0{,}0004 & -0{,}57^\circ
+\end{array}
+$$
 
 ### Q29
 #### Solution
-Modifier $K_p$ (sans toucher à $T_i$) translate verticalement la courbe de gain de la BO de $20\log_{10}(K_p/K_{p0})$ sans changer la courbe de phase. **Méthode sur le DR3** : la marge de phase se mesure à la pulsation de coupure à 0 dB $\omega_c$ de la BO corrigée ; lire sur le DR3 la pulsation $\omega_{150}$ où la phase de la BO vaut $-150°$ (marge de $30°$) ; régler $K_p$ pour que la courbe de gain coupe 0 dB exactement en $\omega_{150}$ :
+Modifier $K_p$ (sans toucher à $T_i$) translate verticalement la courbe de gain de la BO de $20\log_{10}(K_p/K_{p0})$ sans changer la courbe de phase.
+
+La marge de phase se mesure à la pulsation de coupure à 0 dB. Lire sur le DR3 la pulsation $\omega_{150}$ où la phase de la BO vaut $-150^\circ$ (marge de $30^\circ$). Le réglage limite qui place la coupure en $\omega_{150}$ est
 
 $$
-\boxed{K_p = K_{p0}\cdot 10^{-G_{dB}(\omega_{150})/20}}
+\boxed{K_{p,\mathrm{lim}} = K_{p0}\cdot 10^{-G_{dB}(\omega_{150})/20}}
 $$
 
-avec $G_{dB}(\omega_{150})$ lu sur le DR3 pour le réglage initial $K_{p0} = 1$. La valeur retenue est à reporter dans le cadre « Valeur de Kp choisie » du DR3 (lecture graphique ; le DR3 est une image non OCRisée, la valeur numérique dépend de cette lecture).
+Pour $K_{p0}=1$, le DR3 donne $\omega_{150}\simeq 2{,}9\,\mathrm{rad/s}$ et $G_{dB}(\omega_{150})\simeq +11\,\mathrm{dB}$. La translation limite est donc de $-11$ dB, soit $K_{p,\mathrm{lim}}\simeq 10^{-11/20}\simeq 0{,}28$.
+
+Pour tenir compte de la précision graphique, on inscrit **$K_p=0{,}25$** sur le DR3 en conservant $T_i=10$ s. La baisse de $12{,}04$ dB place le passage à 0 dB vers $2{,}76\,\mathrm{rad/s}$. On y lit une phase d'environ $-147^\circ$, soit une **marge de phase de $33^\circ$**.
 
 ### Q30
 #### Solution
-L'amortisseur ajoute un **mode propre supplémentaire** (couplage souple du 2nd ordre entre la table et la barre Kelly) : il influe donc sur les **performances de stabilité relative** — marge de phase (éventuellement marge de gain) et dépassement — aux fréquences moyennes et hautes. En revanche, il ne change ni le gain statique ni le type de la boucle ouverte (l'intégrateur du PI est conservé), donc **pas d'influence sur l'erreur statique**, qui reste nulle. Les courbes du D4 (avec amortisseur en pointillés) montrent qu'avec le correcteur choisi la marge de phase reste supérieure ou égale à 30° (et la marge de gain conforme) : **les exigences 2.1.1 sont donc satisfaites en présence de l'amortisseur** (lecture qualitative sur le D4, image non OCRisée).
+L'amortisseur modifie la résonance, la pulsation de coupure et les marges de stabilité. Il peut ainsi influer sur le dépassement et la rapidité. Sur le D4, la coupure passe d'environ $2{,}6\,\mathrm{rad/s}$ en trait plein à $0{,}13\,\mathrm{rad/s}$ en pointillés, ce qui indique une réponse plus lente.
+
+On vérifie l'exigence 2.1.1 sur les **courbes en pointillés** du D4.
+
+- **Marge de phase.** À la coupure à 0 dB, la phase vaut environ $-80^\circ$. La marge est donc de $180^\circ-80^\circ\simeq100^\circ$, supérieure à $30^\circ$.
+- **Marge de gain.** Vers $20\,\mathrm{rad/s}$, le gain atteint déjà $-40$ dB alors que la phase est encore voisine de $-160^\circ$. Elle n'a pas atteint $-180^\circ$ et le gain continue de décroître. La marge de gain est donc au moins de $40$ dB à la lecture du D4.
+- **Précision.** En poursuite ($F_{sol}=0$), Q19 donne, avec $S=\lambda_Tp+k_T$,
+
+$$
+\frac{\Delta F_w}{V}=H_8-H_7H_6
+=p\left(M_T+\frac{M_K S}{M_Kp^2+S}\right).
+$$
+
+Ce terme tend vers zéro lorsque $p$ tend vers zéro. La charge supplémentaire ne supprime donc pas l'intégrateur du PI. La boucle fermée étant stable, l'erreur statique pour un échelon de vitesse reste nulle.
+
+**Le réglage représenté sur le D4 satisfait donc les trois critères en présence de l'amortisseur.**
+
+Le D4 est à lire comme fourni. À $0{,}1\,\mathrm{rad/s}$, la phase sans amortisseur y est proche de $-80^\circ$, contre environ $-46^\circ$ sur le DR3. Une modification de $K_p$ seule ne peut expliquer cet écart. On ne peut donc pas identifier avec certitude le réglage du D4 à celui de Q29.
 
 ## Partie III — Édition d'un rapport de chantier (Informatique Commune)
 
@@ -445,7 +580,7 @@ WHERE idsite = (SELECT idsite FROM Site WHERE nom = 'Heilbronn');
 ```sql
 SELECT op.temps, op.effort, op.profondeur
 FROM Operation op
-JOIN Forage f ON op.pieunumero = f.pienumero
+JOIN Forage f ON op.pieunumero = f.pieunumero
 JOIN Site s ON f.idsite = s.idsite
 WHERE op.operationnumero = 1
   AND op.pieunumero = 1
@@ -486,15 +621,17 @@ plt.show()
 
 ### Q36
 #### Solution
-La fonction `Tri` est une adaptation du **tri rapide (quicksort)** : choix d'un pivot, segmentation, appels récursifs sur les deux segments. **Complexité au pire cas** : $O(n^2)$ (pivot extrême à chaque appel) ; **au meilleur cas** : $O(n\log n)$ (segments équilibrés).
+Il s'agit du **tri rapide**. La segmentation d'un tableau de taille $n$ coûte $\Theta(n)$. Pour le tri complet, des segments équilibrés donnent $\Theta(\log n)$ niveaux de coût total linéaire par niveau, soit **$\Theta(n\log n)$ au mieux**. Des pivots toujours extrêmes donnent un coût proportionnel à $n+(n-1)+\cdots+2$, soit **$\Theta(n^2)$ au pire**.
+
+Pour la fonction `Tri` de l'annexe 4, **à $k$ fixé**, le meilleur cas est **$\Theta(n)$**. Si le premier pivot a exactement $k$ éléments à gauche, l'appel de droite est évité et il ne reste que $k$ éléments à traiter après le premier parcours. Le pire cas reste quadratique, par exemple pour une liste strictement croissante avec le premier élément comme pivot et $k\geq1$.
 
 ### Q37
 #### Solution
-Après `Segmentation`, on a $L[\text{gauche}..\text{rang}-1] \le$ pivot $\le L[\text{rang}+1..\text{droite}]$. Si $\text{rang} \ge \text{gauche} + k$, le segment gauche contient au moins $k$ éléments tous inférieurs au pivot : **les $k$ plus petites distances sont entièrement dans la partie gauche**, il est donc inutile de trier la partie droite (`Tri(L, rang+1, droite, k)` est sauté). Le test évite ce tri inutile et accélère la recherche des $k$ plus proches voisins.
+Après `Segmentation`, les valeurs à gauche du pivot lui sont strictement inférieures et celles à droite lui sont supérieures ou égales. Si $\text{rang} \ge \text{gauche} + k$, le segment gauche contient au moins $k$ éléments tous inférieurs au pivot : **les $k$ plus petites distances sont entièrement dans la partie gauche**, il est donc inutile de trier la partie droite (`Tri(L, rang+1, droite, k)` est sauté). Le test évite ce tri inutile et accélère la recherche des $k$ plus proches voisins.
 
 ### Q38
 #### Solution
-Partie à compléter de `Segmentation` (segmentation de Hoare autour du pivot `p = L[gauche]`) :
+Partie à compléter de `Segmentation` (partition en un seul parcours autour du pivot `p = L[gauche]`) :
 
 ```python
 def Segmentation(L, gauche, droite):
@@ -527,24 +664,30 @@ def Distances(Points, A):
 
 ### Q40
 #### Solution
+La figure 13 porte la vitesse de rotation $N$ en abscisse et le couple $C$ en ordonnée. Si nécessaire, on répète le premier sommet pour fermer le polygone.
+
 ```python
-Points = list(zip(C, N))          # liste de tuples (x, y) = (couple, vitesse de rotation)
-Hull = ConcaveHull(Points)        # liste des coordonnées (x, y) du polygone enveloppe
+Points = [(N[i], C[i]) for i in range(len(N))]
+Hull = ConcaveHull(Points)
+if Hull and Hull[-1] != Hull[0]:
+    Hull = Hull + [Hull[0]]
 
 plt.figure()
-plt.plot(C, N, '.')                                   # nuage de points
-plt.plot([p[0] for p in Hull], [p[1] for p in Hull])  # enveloppe concave
+plt.plot(N, C, '.')
+plt.plot([p[0] for p in Hull], [p[1] for p in Hull])
 plt.show()
 ```
 
 ### Q41
 #### Solution
-L'enveloppe expérimentale cherchée est la **partie supérieure du nuage** $(C, N)$. Solution plus simple que ConcaveHull : **trier les points par $N$ croissant, puis construire l'enveloppe supérieure par balayage** — pour chaque valeur (ou classe) de $N$, retenir le couple $C$ maximal observé, et relier ces maxima. On obtient l'enveloppe expérimentale en $O(n\log n)$ (un seul tri), sans paramètre $k$, sans tri angulaire ni test de croisement d'arêtes. (Variante encore plus simple : enveloppe convexe du nuage par l'algorithme du « monotone chain », lui aussi en $O(n\log n)$ après tri.)
+On peut **approcher le bord supérieur par des maxima locaux**. Trier les mesures par vitesse de rotation $N$ croissante, puis regrouper les vitesses dans des intervalles étroits de même largeur. Dans chaque intervalle non vide, retenir le point mesuré de couple $C$ maximal. Relier ces points par ordre de vitesse croissante.
+
+Le maximum est recalculé dans chaque intervalle, ce qui permet de conserver les décroissances et les creux de la figure 13. Des intervalles trop larges effacent ces détails, tandis que des intervalles trop fins laissent apparaître le bruit. Le tri coûte $O(n\log n)$ et le parcours qui suit est linéaire.
 
 ## Bilan
 
-- **Partie I (stabilité)** : PFS sur la machine entière pour les réactions d'appui ($F_g$, $F_d$) ; basculement = annulation d'une réaction, critère $|r\cos\theta| < a$ et $b\% = 100|r\cos\theta|/a$ ; barycentre pour les contrepoids ($n_{cp,\min} = 3$) ; pression au sol = torseurs d'une répartition trapézoïdale ($p_g = Ay/L + B$), intégrations ($
-\int y^2 dy = L^3/12$), TMS/TRS pour le système (1), hypothèse $C = A$, formule de $p_{max}$, passage triangulaire si $p_{min} < 0$ ; complémentarité basculement (global) / pression (local) ; diagramme d'états avec gardes.
-- **Partie II (asservissement)** : roulement sans glissement et composition des vitesses au point de contact ($V = R_3\omega_3$, $2V = R_1\omega_1$, $R_{eq} = R_1/2$) ; PFD sur table et barre, changement de variable pour éliminer la pesanteur, système (2), Laplace et résolution $2\times2$ ($D(p)$) ; modèle hydraulique (5 équations, $H_1$ à $H_5$) ; retour unitaire $K_{ihm} = k_r R_{eq}/K_{gen}$ ; FTBO/FTBF ; correcteur P (type 0, erreur statique non nulle) puis PI (type 1, erreur nulle) ; Bode du PI (cassure $1/T_i$) ; réglage de $K_p$ par la marge de phase de 30° à la pulsation de coupure.
-- **Partie III (informatique)** : SQL (SELECT, sous-requête, JOIN, SUM) ; Python (dérivation discrète, `plt.plot(X, profondeur)` avec profondeur en ordonnée) ; tri rapide (pire $O(n^2)$, meilleur $O(n\log n)$), test d'optimisation du tri partiel, quicksort complété, distance euclidienne, enveloppe concave vs enveloppe supérieure par balayage.
-- **Limites** : questions appuyées sur des images non OCRisées (DR1, DR2, DR3, D4, annexe 5, figures) traitées par la méthode et les réponses déductibles du texte ; lectures graphiques (instant d'alarme Q11, valeur de $K_p$ Q29) à faire sur les documents réponse originaux.
+- **Partie I (stabilité)** : PFS sur la machine entière pour les réactions d'appui ($F_g$, $F_d$) ; basculement = annulation d'une réaction, critère $|r\cos\theta| < a$ et $b\% = 100|r\cos\theta|/a$ ; barycentre pour les contrepoids ($n_{cp,\min} = 3$).
+- **Pression au sol.** Torseurs d'une répartition trapézoïdale ($p_g = Ay/L + B$), intégrations ($\int_{-L/2}^{L/2} y^2\,dy = L^3/12$), TMS/TRS pour le système (1), hypothèse $C = A$, formule de $p_{max}$, passage triangulaire si $p_{min} < 0$ ; complémentarité basculement (global) / pression (local) ; diagramme d'états avec gardes.
+- **Partie II (asservissement)** : roulement sans glissement et composition des vitesses au point de contact ($V = R_3\omega_3$, $2V = R_1\omega_1$, $R_{eq} = R_1/2$) ; PFD sur table et barre, changement de variable pour éliminer la pesanteur, système (2), Laplace et identification de $H_6$, $H_7$ et $H_8$.
+- **Modèle hydraulique** (5 équations, $H_1$ à $H_5$) ; adaptation de la consigne par $K_{ihm}=2K_{gen}/R_2$ ; FTBO/FTBF ; correcteur P (type 0, erreur statique non nulle) puis PI (type 1, erreur nulle) ; Bode du PI (cassure $1/T_i$) ; réglage de $K_p$ par la marge de phase de 30° à la pulsation de coupure.
+- **Partie III (informatique)** : SQL (SELECT, sous-requête, JOIN, SUM) ; Python (dérivation discrète, `plt.plot(X, profondeur)` avec profondeur en ordonnée) ; tri rapide complet (pire $O(n^2)$, meilleur $O(n\log n)$), tri partiel de l'annexe 4 (meilleur cas linéaire à $k$ fixé), quicksort complété, distance euclidienne, enveloppe concave vs enveloppe supérieure par balayage.

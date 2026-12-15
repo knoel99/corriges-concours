@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure trois heures. Le sujet répartit les 20 points entre la physique-chimie (14 points) et les mathématiques (6 points). Il comprend quatre exercices sur les transferts thermiques, l’alimentation électrique d’un poêle, les logarithmes, les nombres complexes et l’étude de fonctions, puis l’exploitation d’une mine de sel.
@@ -149,7 +151,13 @@ UI=(234\times1{,}44)\ \mathrm{V\cdot A}
 $$
 
 $$
-\boxed{UI=336{,}96\ \mathrm{V\cdot A}}
+UI=336{,}96\ \mathrm{V\cdot A}
+$$
+
+À trois chiffres significatifs, on obtient
+
+$$
+\boxed{UI\approx337\ \mathrm{VA}}
 $$
 
 ### Q6
@@ -287,10 +295,8 @@ $$
 
 ```python
 from math import exp
-
 def seuil():
-    n = 0
-    y = -1
+    n = 0; y = -1
     while y <= 98:
         n = n + 1
         y = exp(0.01 * n) - 2
@@ -328,6 +334,13 @@ $$
 
 De plus, $f'(0)=0$ et $f(0)=0$.
 
+$$
+\begin{aligned}
+f\left(\frac83\right)&=7{,}88\left(\frac83\right)^2\mathrm e^{-2}\\
+&\approx7{,}58\ \mu\mathrm{g}\cdot\mathrm{mL}^{-1}
+\end{aligned}
+$$
+
 | $t$ | $0$ | $]0\,;\,\frac83[$ | $\frac83$ | $]\frac83\,;\,+\infty[$ |
 | :-- | :--: | :--: | :--: | :--: |
 | Signe de $f'(t)$ | $0$ | $+$ | $0$ | $-$ |
@@ -336,6 +349,8 @@ De plus, $f'(0)=0$ et $f(0)=0$.
 **2. Moment de l’examen.** Le passage de la croissance à la décroissance donne un maximum atteint à $\frac83$ h. Cela correspond à **2 h 40 après l’injection**, entre 2 h et 3 h.
 
 ## Exercice 4 (6 points) — Mine de sel
+
+**Réponses partielles.** Les Q6, Q7 et Q9 à Q11 présentent uniquement les méthodes générales, sans les résultats propres au tir de mine.
 
 ### Q1
 #### Solution
@@ -460,6 +475,6 @@ Dans un mélange binaire de réactifs, une fraction massique supérieure à la f
 
 ## Bilan
 
-Les deux critères thermiques sont respectés dans l’essai avec la boisson froide. Le modèle donne environ 48,1 °C après 8 h pour la boisson initialement à 60 °C, ce qui dépasse la perte de température autorisée. Le poêle consomme environ 1,54 MJ d’électricité par cycle. Le spectre donne un THD de 24,1 %.
+Les deux critères thermiques sont respectés dans l’essai avec la boisson froide. Pour la boisson chaude, le modèle donne environ 48,1 °C après 8 h, contre 60 °C au départ. La baisse de 11,9 °C dépasse les 5,5 °C autorisés. Le poêle consomme environ 1,54 MJ d’électricité par cycle. Le spectre donne un THD de 24,1 %.
 
 En mathématiques, le seuil entier est 461 et la concentration maximale est atteinte 2 h 40 après l’injection. Pour la remontée du sel, le poids fournit un travail d’environ −6,27 MJ et sa compensation à la vitesse maximale demande environ 270 kW.

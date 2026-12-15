@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 14 juin 2023 dure quatre heures. L’usage de la calculatrice et du dictionnaire est interdit. Le candidat traite **un seul sujet au choix** parmi deux dissertations et une explication d’un extrait de *La Pensée sauvage*. Une copie est proposée pour chaque option.
@@ -12,7 +14,7 @@ L’épreuve du 14 juin 2023 dure quatre heures. L’usage de la calculatrice et
 
 **Problématique** : Si la raison nous aide à ordonner nos désirs, jusqu’où peut-elle déterminer le bonheur quand celui-ci dépend aussi de ce que nous éprouvons et de ce qui nous arrive ?
 
-On peut consacrer plusieurs soirées à répéter un morceau difficile et trouver dans cette activité une satisfaction que le plaisir immédiat de se distraire n’aurait pas procurée. Le jugement intervient ici pour rapporter un effort présent à un bien dont on reconnaît la valeur. Le bonheur désigne une satisfaction qui engage l’ensemble d’une vie ou de la manière dont on la mène. Il peut donc comprendre des efforts et des peines. Dire qu’il est affaire de raison, c’est demander si notre capacité à examiner nos désirs et à délibérer suffit à nous rendre heureux, ou si elle contribue seulement à une vie heureuse. La difficulté vient de ce qu’il faut choisir comment vivre avant même de savoir tout ce qui nous rendra heureux. Si la raison nous aide à ordonner nos désirs, jusqu’où peut-elle déterminer le bonheur quand celui-ci dépend aussi de ce que nous éprouvons et de ce qui nous arrive ? Le jugement permet d’abord de conduire sa vie en considérant ses désirs dans la durée. Les limites de la prévision obligent ensuite à préciser ce que la réflexion peut accomplir dans une vie dont une partie nous échappe.
+On peut consacrer plusieurs soirées à répéter un morceau difficile et trouver dans cette activité une satisfaction que le plaisir immédiat de se distraire n’aurait pas procurée. Le jugement intervient ici pour rapporter un effort présent à un bien dont on reconnaît la valeur. Le bonheur désigne une satisfaction qui engage l’ensemble d’une vie ou de la manière dont on la mène. Il peut donc comprendre des efforts et des peines. En demandant si le bonheur est affaire de raison, on cherche à savoir si notre capacité à examiner nos désirs et à délibérer suffit à nous rendre heureux, ou si elle contribue seulement à une vie heureuse. La difficulté vient de ce qu’il faut choisir comment vivre avant même de savoir tout ce qui nous rendra heureux. Si la raison nous aide à ordonner nos désirs, jusqu’où peut-elle déterminer le bonheur quand celui-ci dépend aussi de ce que nous éprouvons et de ce qui nous arrive ? Le jugement permet d’abord de conduire sa vie en considérant ses désirs dans la durée. Les limites de la prévision obligent ensuite à préciser ce que la réflexion peut accomplir dans une vie dont une partie nous échappe.
 
 * * *
 
@@ -70,11 +72,11 @@ L’arrêt de la violence et le traitement des torts ont des urgences différent
 
 En Afrique du Sud, la loi de 1995 qui institue la Commission vérité et réconciliation permet, sous certaines conditions, d’accorder des amnisties individuelles pour des actes liés à un objectif politique, moyennant la divulgation complète des faits pertinents. Le dispositif fait place à la parole des victimes et à l’établissement public de faits que les auteurs pouvaient être incités à taire. Une amnistie écarte cependant la sanction pénale pour les actes qu’elle couvre. La mesure illustre un conflit réel entre différentes exigences de justice au cours d’une transition vers la paix. La recherche de la vérité et la reconnaissance des victimes entrent dans le règlement, tandis que leur demande de sanction peut demeurer insatisfaite. Le compromis reste ainsi justiciable d’un examen public sur ce qu’il obtient et sur ceux qui en supportent le coût.
 
-Vouloir une paix durable implique dès lors de vouloir des conditions dans lesquelles la justice puisse continuer à être recherchée et les décisions contestées. Cette volonté peut se traduire par un ordre de priorités, à commencer par la sécurité des personnes, puis par des institutions qui reconnaissent leurs droits et rendent possibles des recours. Elle prend au sérieux les conflits sur le juste en leur donnant une issue qui épargne le retour à la force.
+Vouloir une paix durable et commune implique dès lors de vouloir des conditions dans lesquelles la justice puisse continuer à être recherchée et les décisions contestées. Cette volonté peut se traduire par un ordre de priorités, à commencer par la sécurité des personnes, puis par des institutions qui reconnaissent leurs droits et rendent possibles des recours. Elle prend au sérieux les conflits sur le juste en leur donnant une issue qui épargne le retour à la force.
 
 * * *
 
-**On peut vouloir l’arrêt des violences pour des motifs de sécurité. Vouloir une paix que chacun puisse partager engage en outre à reconnaître des droits réciproques et à instituer des voies de règlement des torts.** Paix et justice demeurent deux fins dont les exigences peuvent entrer en tension. La paix durable dépend de la possibilité de traiter cette tension dans un cadre commun où chacun peut demander justice.
+**On peut vouloir l’arrêt des violences pour des motifs de sécurité. Vouloir une paix que chacun puisse partager engage en outre à reconnaître des droits réciproques et à instituer des voies de règlement des torts.** Paix et justice demeurent deux fins dont les exigences peuvent entrer en tension. La durée d’une telle paix dépend de la possibilité de traiter cette tension dans un cadre commun où chacun peut demander justice.
 
 ## Sujet 3 — Expliquer le texte suivant :
 
@@ -88,7 +90,7 @@ Le texte commence par reconnaître au bricoleur l’aptitude à exécuter un « 
 
 L’expression « son univers instrumental est clos » précise la contrainte qui en résulte. Au moment d’entreprendre son travail, le bricoleur doit s’arranger avec les « moyens du bord ». Il possède un certain nombre d’outils et de matériaux. Ce nombre est fini « à chaque instant », et ces éléments ont des provenances et des fonctions diverses. La clôture est donc relative au moment où il agit. Les occasions mentionnées ensuite permettent de renouveler et d’enrichir le stock. La prise en compte de ce qu’il contient peut conduire le bricoleur à modifier un détail de son projet ou à concevoir un autre agencement pour atteindre la même fin.
 
-Le caractère « hétéroclite » de l’ensemble s’explique par cette histoire. Ce qui reste d’une construction peut être conservé à côté de ce que l’on a pu récupérer en démontant une autre. Une chute de tasseau peut ainsi provenir d’un meuble fabriqué plusieurs années auparavant sans que l’usage auquel elle servira ait été prévu. Le terme « contingent » signifie que le stock aurait pu être composé autrement si d’autres occasions s’étaient présentées. La diversité des éléments relève donc des circonstances successives de leur acquisition. Reste à comprendre ce qui pousse le bricoleur à garder certains de ces éléments et ce qui fait de leur réunion un ensemble de moyens.
+Cette histoire explique pourquoi les outils et les matériaux sont « hétéroclites ». Ce qui reste d’une construction peut être conservé à côté de ce que l’on a pu récupérer en démontant une autre. Une chute de tasseau peut ainsi provenir d’un meuble fabriqué plusieurs années auparavant sans que l’usage auquel elle servira ait été prévu. Le terme « contingent » signifie que le stock aurait pu être composé autrement si d’autres occasions s’étaient présentées. La diversité des éléments relève donc des circonstances successives de leur acquisition. Reste à comprendre ce qui pousse le bricoleur à garder certains de ces éléments et ce qui fait de leur réunion un ensemble de moyens.
 
 * * *
 

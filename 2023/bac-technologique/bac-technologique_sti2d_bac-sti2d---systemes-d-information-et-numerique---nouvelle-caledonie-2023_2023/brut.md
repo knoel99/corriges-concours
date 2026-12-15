@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Systèmes d'Information et Numérique - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Systèmes d’information et numérique — Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -145,7 +147,7 @@ $$D = \frac{1}{T_b}$$
 
 $$D \approx 9\,600{,}6\ \mathrm{bit\,s^{-1}}$$
 
-Compte tenu de la précision de la durée lue, **le débit est conforme aux 9 600 bauds** configurés, puisqu’il y a ici un bit par baud.
+Compte tenu de la précision de la durée lue, **le débit est conforme aux 9 600 bauds** configurés, puisque chaque symbole transporte ici un bit.
 
 ### Q3.6
 
@@ -212,7 +214,7 @@ Le tableau DT8 donne, à la ligne « Annual » de la colonne « AC Energy », **
 
 $$G_{\text{an}} = E_{\text{an}}\,p$$
 
-$$\boxed{G_{\text{an}} = 9\,229{,}25\ \text{€/an}}$$
+$$\boxed{G_{\text{an}} = 9\,229{,}25\ \text{euros/an}}$$
 
 Le retour simple sur l’investissement initial $C_0$ de 150 000 € vaut
 
@@ -311,7 +313,7 @@ La **LXG-20CP** est le seul modèle qui réunit le type de reconnaissance couleu
 
 #### Solution
 
-En base 16, le chiffre de gauche est pondéré par 16. Les chiffres A, B et E valent respectivement 10, 11 et 14.
+En base 16, le chiffre de gauche est pondéré par 16. Les chiffres A, B, D et E valent respectivement 10, 11, 13 et 14.
 
 $$R = 1 \times 16 + 10$$
 

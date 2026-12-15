@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Elle autorise la calculatrice avec mode examen actif ou la calculatrice sans mémoire de type collège. Elle comporte quatre exercices indépendants de 5 points sur les probabilités, l’étude d’une fonction logarithmique, les suites et la géométrie dans l’espace.
@@ -192,7 +194,7 @@ $$
 
 #### Solution
 
-Sur $]0\,;m]$, $f$ est croissante et sa limite à gauche vaut $1$. On a donc $f(x)\ge 1$ sur cet intervalle.
+Sur $]0\,;m]$, $f$ est croissante et sa limite à droite en $0$ vaut $1$. On a donc $f(x)\ge 1$ sur cet intervalle.
 
 Sur $[m\,;+\infty[$, $f$ est continue et strictement décroissante. Elle vérifie $f(m)>0$ et
 

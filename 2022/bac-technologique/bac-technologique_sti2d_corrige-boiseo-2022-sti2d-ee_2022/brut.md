@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le centre aquatique Boiséo, à La Broque dans le Bas-Rhin, doit permettre aux élèves de la vallée de la Bruche d’apprendre à nager. L’étude porte sur l’accès à l’équipement, la protection des usagers et les besoins énergétiques des bassins.
@@ -41,7 +43,7 @@ Les exigences directement rattachées à « Bassin de vie » se répartissent ai
 ### Q1.5
 #### Solution
 
-Les fortes chaleurs et les jours de repos favorisent les baignades et multiplient les occasions d’accident. Un enfant qui maîtrise mal la nage est particulièrement vulnérable en cas d’immersion. **L’apprentissage de la natation est donc une priorité de prévention.** L’implantation de Boiséo près des établissements de la vallée réduit les trajets en car et permet aux classes de suivre des séances régulières et encadrées.
+Les pics coïncident avec des jours de repos et, au début d’août, avec la canicule. Ces conditions peuvent favoriser les baignades et exposer davantage de personnes au risque de noyade. Un enfant qui maîtrise mal la nage est particulièrement vulnérable en cas d’immersion. **L’apprentissage de la natation est donc une priorité de prévention.** L’implantation de Boiséo près des établissements de la vallée réduit les trajets en car et permet aux classes de suivre des séances régulières et encadrées.
 
 ## Partie 2 — Comment faciliter l’accès des bassins aux personnes à mobilité réduite (P.M.R.) ?
 
@@ -88,7 +90,7 @@ $$p=\frac{0{,}44}{9{,}16}$$
 
 $$\boxed{p\simeq4{,}8\,\%}$$
 
-Cette pente reste sous les 5 % du DT3 et dépasse le seuil de 4 % qui impose un palier tous les 10 m. Entre la zone 2 et le parvis, les deux tronçons inclinés totalisent 18,64 m. **La zone 4 forme le palier de repos intermédiaire.** Elle limite les parcours successifs à 9,16 m et 9,48 m. Ses deux extrémités sont à 325,62 m. Son emprise d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
+Cette pente reste sous les 5 % du DT3 et dépasse le seuil de 4 % qui impose un palier tous les 10 m. Le DT3 exige aussi un palier en haut et en bas de chaque plan incliné. Entre la zone 2 et le parvis, les deux tronçons inclinés totalisent 18,64 m. **La zone 4 forme le palier de repos intermédiaire**, en haut de la zone 3 et en bas de la zone 5. Elle limite les parcours successifs à 9,16 m et 9,48 m. Ses deux extrémités sont à 325,62 m. Son emprise d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
 
 ### Q2.6
 #### Solution
@@ -243,7 +245,7 @@ $$\boxed{S_t\simeq373{,}65\,\mathrm{m^2}}$$
 ### Q5.2
 #### Solution
 
-À La Broque, la ligne « Annuel » de la colonne du rayonnement solaire quotidien horizontal du DT6 donne l’énergie reçue en moyenne par jour et par mètre carré.
+Pour le site de La Broque, le DT6 utilise les données climatiques de référence de Strasbourg-Entzheim. La ligne « Annuel » de la colonne du rayonnement solaire quotidien horizontal donne l’énergie reçue en moyenne par jour et par mètre carré.
 
 $$\boxed{I=3{,}05\,\mathrm{kWh\,m^{-2}\,jour^{-1}}}$$
 
@@ -349,7 +351,7 @@ Il faut environ **24 h 33 min** pour chauffer l’eau après remplissage. La cha
 
 ## Partie A — Quel est l’apport en énergie des nattes solaires ?
 
-### QA1
+### QA.1
 #### Solution
 
 Le DTS1 indique trois avantages pour Boiséo.
@@ -360,7 +362,7 @@ Le DTS1 indique trois avantages pour Boiséo.
 
 **Les nattes fournissent directement la chaleur recherchée**, avec un rendement thermique pouvant atteindre 87 %. À rayonnement égal, un panneau photovoltaïque de rendement 20 % convertit un cinquième de l’énergie reçue en électricité, qui devrait ensuite servir au chauffage.
 
-### QA2
+### QA.2
 #### Solution
 
 Pour un éclairement énergétique $E$ de 1 kW par mètre carré et une surface réelle $S$ de 300 m², la puissance solaire reçue vaut $P_{\mathrm{abs}}=ES$.
@@ -375,14 +377,14 @@ $$P_{\mathrm{th}}=0{,}87\times300\,\mathrm{kW}$$
 
 $$\boxed{P_{\mathrm{th}}=261\,\mathrm{kW}}$$
 
-### QA3
+### QA.3
 #### Solution
 
 Une source est **intermittente** lorsque sa disponibilité varie et peut s’interrompre indépendamment de la demande. Le rayonnement solaire est nul la nuit et fluctue selon la saison et la couverture nuageuse. Il peut donc manquer au moment où l’eau doit être chauffée.
 
 ## Partie B — Quel est l’apport en énergie renouvelable des pompes à chaleur ?
 
-### QB1
+### QB.1
 #### Solution
 
 Le **COP** est le coefficient de performance en chauffage à un point de fonctionnement donné. Il rapporte la puissance thermique fournie à la puissance électrique absorbée.
@@ -395,12 +397,12 @@ $$\mathrm{SCOP}=\frac{W_{\mathrm{chauffage}}}{W_e}$$
 
 La PAC transfère vers les bassins la chaleur prélevée dans le milieu extérieur. Cet apport s’ajoute à l’énergie électrique consommée, ce qui explique des **coefficients supérieurs à 1**.
 
-### QB2
+### QB.2
 #### Solution
 
 **La gamme 30WG convient au chauffage de l’eau à 28 °C.** Le DTS2 indique un SCOP allant jusqu’à 6,37 en régime 30/35 °C. La 61WG vise des températures plus élevées, avec un SCOP annoncé jusqu’à 5,14 en régime 47/55 °C. La 30WGA est destinée au froid seul.
 
-### QB3
+### QB.3
 #### Solution
 
 La colonne 025 du DTS4 donne les deux coefficients de la 30WG-025 pour le chauffage en conditions HW1.
@@ -409,7 +411,7 @@ $$\boxed{\mathrm{COP}=3{,}63}$$
 
 $$\boxed{\mathrm{SCOP}=5{,}45}$$
 
-### QB4
+### QB.4
 #### Solution
 
 Pour une PAC fournissant 90 000 kWh de chaleur par an, la consommation électrique est $W_e=W_{\mathrm{chauffage}}/\mathrm{SCOP}$.
@@ -418,7 +420,7 @@ $$W_e=\frac{90\,000}{5{,}45}\,\mathrm{kWh}$$
 
 $$\boxed{W_e\simeq16\,514\,\mathrm{kWh}}$$
 
-Avec l’air extérieur comme source froide dans le bilan simplifié, la chaleur prélevée dans l’environnement vaut $W_{\mathrm{ext}}=W_{\mathrm{chauffage}}-W_e$.
+Dans le bilan simplifié, la chaleur prélevée par la PAC dans l’environnement vaut $W_{\mathrm{ext}}=W_{\mathrm{chauffage}}-W_e$.
 
 $$W_{\mathrm{ext}}\simeq(90\,000-16\,514)\,\mathrm{kWh}$$
 
@@ -430,7 +432,7 @@ $$f_{\mathrm{ext}}\simeq\frac{73\,486}{90\,000}$$
 
 **Environ 81,7 % de la chaleur fournie provient de la source extérieure renouvelable.** Chaque kilowattheure électrique consommé permet de fournir 5,45 kWh de chaleur.
 
-### QB5
+### QB.5
 #### Solution
 
 En 2020, le rapport de l’énergie thermique fournie à l’énergie électrique absorbée par les trois PAC vaut
@@ -445,16 +447,16 @@ $$d=\frac{\mathrm{SCOP}_{\mathrm{HW1}}-\mathrm{SCOP}_{2020}}{\mathrm{SCOP}_{\mat
 
 $$d=\frac{5{,}45-310\,054/70\,424}{5{,}45}$$
 
-La performance saisonnière mesurée est **inférieure d’environ 19,2 % à la valeur HW1 de 5,45**. Les températures des circuits et les durées de marche à charge partielle peuvent différer de celles des essais du constructeur.
+La performance saisonnière mesurée est **inférieure d’environ 19,2 % à la valeur HW1 de 5,45** et légèrement supérieure à la valeur HW3 de 4,37 du même modèle. Les températures des circuits et la répartition des heures de fonctionnement à charge partielle peuvent différer des conditions de référence du constructeur.
 
 ## Partie C — Comment peut-on installer un éclairage du bassin sportif en toute sécurité ?
 
-### QC1
+### QC.1
 #### Solution
 
 Les projecteurs sont immergés à l’intérieur du bassin, dans le **volume 0** du DTS5. Ce document fixe les tensions maximales à **12 V en alternatif et 30 V en continu**. La **TBTS** est la **très basse tension de sécurité**. Sa source de sécurité doit se trouver hors des volumes 0, 1 et 2.
 
-### QC2
+### QC.2
 #### Solution
 
 Le projecteur du DTS6 fonctionne sous **12 V alternatifs** et présente l’indice **IP68**. D’après le DTS7, le 6 indique l’étanchéité à la poussière et le 8 l’aptitude à l’immersion dans les conditions définies par le constructeur. Ces caractéristiques conviennent à l’usage étudié.
@@ -465,7 +467,7 @@ $$I=\frac{12}{12}\,\mathrm{A}$$
 
 $$\boxed{I=1\,\mathrm{A}}$$
 
-### QC3
+### QC.3
 #### Solution
 
 **Q10 est un disjoncteur-sectionneur différentiel tétrapolaire** en tête d’installation. Il coupe les trois phases et le neutre.
@@ -475,7 +477,7 @@ $$\boxed{I=1\,\mathrm{A}}$$
 
 **Q100 est un disjoncteur-sectionneur phase et neutre**. Il isole le départ de T1 et le protège contre les surcharges et les courts-circuits.
 
-### QC4
+### QC.4
 #### Solution
 
 Les 18 projecteurs du bassin sportif se répartissent entre T1 et T2. T1 alimente neuf projecteurs identiques en parallèle. Les courants s’additionnent au secondaire selon $I_{T1}=9I$.
@@ -494,7 +496,7 @@ $$\boxed{I_p\simeq1{,}09\,\mathrm{A}}$$
 
 Le premier calibre du DTS8 supérieur à ce courant est **2 A**. On retient pour **Q100 la référence MJT702, courbe C**.
 
-### QC5
+### QC.5
 #### Solution
 
 **Protection des personnes.** Les transformateurs de sécurité séparent les circuits immergés en 12 V alternatif du réseau 230 V. La TBTS limite la tension accessible dans le bassin. La fonction différentielle 30 mA de Q10 intervient en amont des transformateurs en cas de défaut d’isolement.

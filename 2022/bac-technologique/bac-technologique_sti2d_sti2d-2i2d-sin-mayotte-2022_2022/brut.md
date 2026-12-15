@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d 2i2d sin mayotte 2022 2022 · Corrigé
+# Bac technologique STI2D — 2I2D SIN, Mayotte 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -128,7 +130,9 @@ Sur le DR3, pour chaque inclinaison testée, joindre le repère « 9 h » au bor
 
 #### Solution
 
-En début de matinée et **jusque vers 10 h**, le **backtracking** réduit l’inclinaison afin d’éviter l’ombre sur la rangée voisine. **À partir de 10 h environ et jusqu’à la fin de la matinée**, le critère d’ombrage permet le **tracking**, c’est-à-dire le suivi du Soleil dans la plage d’inclinaison du tracker.
+Le **backtracking** réduit l’inclinaison pour éviter l’ombre sur la rangée voisine **du début de la matinée jusqu’à 10 h environ** (Q2.3). Sur la journée de septembre représentée page 24, il commence vers 8 h.
+
+Sur le DR3, tracer la perpendiculaire au panneau 1 incliné à $-45^\circ$ en son bord supérieur (point A du DR2). Elle coupe la trajectoire du Soleil vers 11 h. Les panneaux restent donc **en butée à $-45^\circ$ entre 10 h et 11 h environ**. Le **tracking**, qui maintient les panneaux perpendiculaires aux rayons du Soleil, commence **vers 11 h et se poursuit jusqu’à la fin de la matinée**.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -543,7 +547,7 @@ L’écart de $+0{,}5^\circ$ appartient à la zone d’arrêt, puisque le test d
 
 #### Solution
 
-Le DTS6 situe les trackers les plus éloignés à **environ 470 m** du Main Controller d’après l’échelle du plan. La portée de 10 m du Bluetooth du DTS5 est insuffisante. Le Wi-Fi en étoile y est donné pour une portée maximale de 300 m et une consommation de 0,2 W. **ZigBee permet de relayer les messages entre trackers en réseau maillé**, avec une portée de 300 m par liaison selon le tableau et une consommation de 90 µW. Son débit de 20 à 250 kbit/s convient à l’échange de mesures et de consignes.
+Le DTS6 situe les trackers les plus éloignés à **environ 470 m** du Main Controller d’après l’échelle du plan. La portée de 10 m du Bluetooth du DTS5 est insuffisante. Le Wi-Fi en étoile y est donné pour une portée maximale de 300 m et une consommation de 0,2 W. **ZigBee permet de relayer les messages entre trackers en réseau maillé**, avec une portée de 300 m par liaison selon le tableau et une consommation de 90 µW. Sur le DTS6, le Tracker Controller de la colonne centrale situé à hauteur du Main Controller peut servir de relais. Il se trouve à environ 260 m de ce dernier et à moins de 220 m des trackers de la colonne la plus à droite. Le débit de ZigBee, de 20 à 250 kbit/s, convient à l’échange de mesures et de consignes.
 
 ### QD.3
 

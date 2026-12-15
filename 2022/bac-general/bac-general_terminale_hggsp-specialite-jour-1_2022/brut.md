@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures. Le candidat indique le numéro de la dissertation qu’il choisit et traite l’étude critique de documents. Chaque exercice vaut 10 points. Les deux dissertations sont proposées ici avec l’étude obligatoire, qui confronte une estampe de la bataille d’Austerlitz et le témoignage rétrospectif d’un commandant américain sur Al-Qaïda en Irak.
@@ -52,7 +54,7 @@ Les effets cumulés des activités locales peuvent appeler une réponse national
 
 Le fédéralisme organise le partage des responsabilités environnementales. La grande révision du Clean Air Act en 1970 permet d’établir des normes fédérales de qualité de l’air. L’Agence de protection de l’environnement, créée la même année, fixe ces normes et les États fédérés établissent des plans pour les atteindre. Ils peuvent également prendre leurs propres initiatives. En 2006, la Californie adopte une loi qui vise à réduire les émissions de gaz à effet de serre et crée ensuite un système de plafonnement et d’échange de quotas. Le niveau fédéral peut donc fixer un cadre et les États fédérés adapter les mesures ou ouvrir la voie à des politiques plus exigeantes.
 
-L’échelle locale révèle des inégalités que les objectifs nationaux peuvent masquer. À Flint, ville du Michigan placée sous tutelle financière de l’État, le changement d’approvisionnement en eau en 2014 s’accompagne d’un traitement anticorrosion inadéquat. Du plomb issu des canalisations contamine l’eau distribuée. Les mobilisations des habitants et les enquêtes de scientifiques rendent visible l’exposition d’une population majoritairement noire dans une ville touchée par la désindustrialisation. L’Agence fédérale de protection de l’environnement intervient en 2016. Le cas de Flint pose une question de justice environnementale. La répartition des risques et la possibilité de faire entendre les populations touchées comptent autant que l’existence de normes générales.
+L’échelle locale révèle des inégalités que les objectifs nationaux peuvent masquer. À Flint, ville du Michigan placée sous tutelle financière de l’État, le changement d’approvisionnement en eau en 2014 s’effectue sans traitement anticorrosion. Du plomb issu des canalisations contamine l’eau distribuée. Les mobilisations des habitants et les enquêtes de scientifiques rendent visible l’exposition d’une population majoritairement noire dans une ville touchée par la désindustrialisation. En 2015, l’Agence fédérale de protection de l’environnement alerte la ville et l’État du Michigan. En janvier 2016, elle leur impose des mesures d’urgence. Le cas de Flint pose une question de justice environnementale. La répartition des risques et la possibilité de faire entendre les populations touchées comptent autant que l’existence de normes générales.
 
 * * *
 
@@ -68,7 +70,7 @@ L’environnement américain est façonné par des décisions dont les effets d�
 
 **Problématique** : Que révèle la confrontation d’Austerlitz et de l’action d’Al-Qaïda en Irak sur la diversité des acteurs, des buts et des manières de combattre ?
 
-Le 2 décembre 1805, près d’Austerlitz en Moravie, l’armée de Napoléon Ier bat les armées des empires autrichien et russe. L’estampe de Johann Lorenz Rugendas, *La grande bataille d’Austerlitz*, réalisée au début du XIXe siècle, donne à voir cet affrontement. Stanley McChrystal, commandant des forces spéciales américaines de 2003 à 2008, décrit en 2011 dans *Foreign Policy* le fonctionnement d’Al-Qaïda en Irak (AQI). Ses propos sont repris dans *Dirty Wars. Le nouvel art de la guerre*, de Jérémy Scahill, publié en français en 2014. Que révèle leur confrontation des différentes manières de conduire une guerre ? On comparera les acteurs et les buts des conflits, puis leurs modes d’action, avant d’apprécier la portée de chaque source.
+Le 2 décembre 1805, près d’Austerlitz en Moravie, l’armée de Napoléon Ier bat les armées des empires autrichien et russe. L’estampe de Johann Lorenz Rugendas, *La grande bataille d’Austerlitz*, réalisée au début du XIXe siècle, donne à voir cet affrontement. Stanley McChrystal, qui a dirigé le commandement interarmées américain des opérations spéciales de 2003 à 2008, décrit en 2011 dans *Foreign Policy* le fonctionnement d’Al-Qaïda en Irak (AQI). Ses propos sont repris dans *Le nouvel art de la guerre* (*Dirty Wars*), de Jeremy Scahill, publié en français en 2014. Que révèle leur confrontation des différentes manières de conduire une guerre ? On comparera les acteurs et les buts des conflits, puis leurs modes d’action, avant d’apprécier la portée de chaque source.
 
 * * *
 

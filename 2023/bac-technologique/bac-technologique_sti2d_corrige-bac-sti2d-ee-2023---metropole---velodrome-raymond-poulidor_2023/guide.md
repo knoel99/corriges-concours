@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Même à l’abri de la pluie, la piste en béton du vélodrome Raymond Poulidor peut se couvrir de gouttelettes. À Bonnac-la-Côte, près de Limoges, la soufflerie doit à la fois soutenir le dôme et fournir un air assez sec pour limiter la condensation.
@@ -122,6 +124,14 @@ $$
 $$
 
 **Tracer depuis la marque du cycliste une flèche de 4,25 cm vers le haut de la feuille** et la nommer $\vec V_{\mathrm{cycliste/piste}}$.
+
+Schéma de report sur le DR2
+
+```text
+        ^  V (4,25 cm)
+        |
+O ------M
+```
 
 > [!METHODE]
 > Vérifier l’origine, la direction, le sens, la longueur et la légende du vecteur. Le rayon réel de 27 m n’intervient pas dans l’échelle des vitesses.
@@ -348,7 +358,7 @@ Le DR3 code la pression atmosphérique par $+$ et la pression du vélodrome par 
 
 La porte extérieure se ferme avant l’ouverture de la porte intérieure. Seul le volume du sas doit être remis en pression. Une ouverture directe créerait un écoulement continu vers l’extérieur.
 
-**Le sas limite le débit supplémentaire à fournir lors des entrées.** Les générateurs peuvent ainsi maintenir la surpression avec moins de pertes, ce qui réduit le risque d’affaissement de la toiture.
+**Le sas limite le débit supplémentaire à fournir lors des entrées.** Les générateurs peuvent ainsi maintenir la surpression avec moins de pertes, ce qui réduit le risque d’affaissement de la toiture. Cette réduction peut permettre de choisir des générateurs de débit nominal plus faible.
 
 ## Partie 4 — Comment évaluer le risque de condensation sur la piste ?
 
@@ -494,7 +504,7 @@ Dans le cas 3, le sol est encore 2 °C au-dessus de la température minimale de 
 
 Le renouvellement de l’air du dôme prend environ 4 h. Pendant que l’air sec entrant se mélange à l’air intérieur, le sol peut refroidir ou le point de rosée monter.
 
-**La marge de 5 °C permet d’assécher l’air par anticipation.** Pour en calculer la valeur optimale, il faudrait connaître les vitesses d’évolution des températures et de l’humidité.
+**La marge de 5 °C relève le seuil de déclenchement pour commencer à assécher l’air plus tôt.** Les deux minima du DR6 peuvent provenir de zones différentes. Dans chaque zone, on évalue le risque de condensation en comparant la température de la piste au point de rosée local, comme en Q4.2. Pour calculer la valeur optimale de la marge, il faudrait connaître les vitesses d’évolution des températures et de l’humidité.
 
 ## Partie spécifique — Énergie et environnement
 
@@ -656,7 +666,7 @@ Le préfixe 699 désigne la gamme. Les six caractères suivants précisent la va
 | 1 | Réponse linéaire sans filtre |
 | 4 | Sortie en courant de 4 à 20 mA, montage à trois fils |
 
-**Le calibre médian couvre 0 à 300 Pa.** Il convient entre 240 et 280 Pa et atteint la consigne de 300 Pa. Le signal est **un courant analogique linéaire de 4 à 20 mA**.
+**Le calibre médian couvre 0 à 300 Pa** de surpression par rapport à l’extérieur. La consigne de 300 Pa coïncide avec la fin d’échelle du calibre préréglé. Pour mesurer au-delà de 300 Pa et jusqu’à 500 Pa, il faut sélectionner le calibre supérieur. Le signal est **un courant analogique linéaire de 4 à 20 mA**.
 
 > [!PIEGE]
 > La ligne « 100/300/500 » énumère trois fins d’échelle sélectionnables. La valeur 100 Pa est le maximum du plus petit calibre. L’origine de la mesure se lit dans la ligne des plages de sortie.
@@ -1122,7 +1132,7 @@ Les LED indirectes produisent 143,3 lm/W mais la réflexion sur la toile entraî
 
 **Des capteurs peuvent mesurer l’éclairement en plusieurs points de la piste.** La commande sélectionnerait parmi les modes 0, 300, 700 et 1 000 lx le plus économique qui, avec la lumière du jour, satisfait la consigne.
 
-Pour l’entraînement sans spectateurs, le minimum recommandé est de 300 lx. Pour atteindre 1 000 lx en compétition sans soleil et respecter l’uniformité, il faut aussi revoir l’orientation ou l’implantation des appareils, puis vérifier le résultat par simulation et par mesure.
+Pour l’entraînement sans spectateurs, le minimum recommandé est de 300 lx. En compétition, il faut vérifier à la fois que l’éclairement total atteint une moyenne d’au moins 1 000 lx et que son uniformité atteint au moins 0,70, quel que soit l’apport naturel. Sans soleil, il faut aussi revoir l’orientation ou l’implantation des appareils, puis vérifier le résultat par simulation et par mesure.
 
 ## Bilan
 

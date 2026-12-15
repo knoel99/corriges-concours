@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois des quatre exercices, chacun noté sur 7 points, puis le total est ramené sur 20. Le corrigé traite les quatre exercices, consacrés aux probabilités, aux suites, à la géométrie dans l’espace et à la fonction exponentielle.

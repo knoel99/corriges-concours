@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole AC 2023 elem rep 2023 · Corrigé
+# Bac technologique STI2D — Polynésie 2023 — Architecture et construction · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -32,7 +34,7 @@ Il s’agit d’un bâtiment existant construit après 1948. Sa surface de planc
 
 #### Solution
 
-D’après le DT3, le besoin bioclimatique $B_{\mathrm{bio}}$ caractérise les besoins de chauffage, de refroidissement et d’éclairage liés à la conception. Le DT4 contrôle l’isolation globale en fixant une valeur maximale pour $U_{\text{bât}}$. La consommation primaire $C_{\mathrm{ep}}$ doit diminuer d’au moins 30 % et respecter sa référence. La température intérieure maximale en période chaude $T_{\mathrm{ic}}$ doit rester sous sa référence. Des performances minimales sont également exigées pour les composants.
+D’après le DT3, le besoin bioclimatique $B_{\mathrm{bio}}$ caractérise les besoins de chauffage, de refroidissement et d’éclairage liés à la conception. Le DT2 indique qu’il doit rester sous sa valeur de référence. Le DT4 contrôle l’isolation globale en vérifiant que $U_{\text{bât}}$ ne dépasse pas sa valeur maximale. La consommation primaire $C_{\mathrm{ep}}$ doit diminuer d’au moins 30 % et respecter sa référence. La température intérieure maximale en période chaude $T_{\mathrm{ic}}$ doit rester sous sa référence. Des performances minimales sont également exigées pour les composants.
 
 | Vérification du DT4 | Scénario 1 | Scénario 2 |  
 |---|---:|---:|  

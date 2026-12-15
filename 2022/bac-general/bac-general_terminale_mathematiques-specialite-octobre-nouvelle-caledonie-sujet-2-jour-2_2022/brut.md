@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre. Chaque exercice vaut sept points et le total est ramené sur vingt. La calculatrice est autorisée en mode examen actif ou, pour un modèle de type collège, sans mémoire. Ce corrigé traite les quatre exercices.
@@ -144,9 +146,11 @@ $$
 
 $$f''(x)=\frac{1}{x}$$
 
-Cette dérivée seconde est strictement positive. **La fonction $f$ est strictement convexe sur $]0\,;\,+\infty[$.**
+Cette dérivée seconde est strictement positive. **La fonction $f$ est convexe sur $]0\,;\,+\infty[$.**
 
-**d)** Par stricte convexité, **la courbe $\mathcal C_f$ est au-dessus de $T$, avec égalité au seul point de tangence d’abscisse $\mathrm e$**.
+**d)** Par convexité, **la courbe $\mathcal C_f$ est au-dessus de $T$**.
+
+L’écart $h(x)=f(x)-(x-\mathrm e-2)$ a pour dérivée $h'(x)=\ln x-1$, strictement négative avant $\mathrm e$ et strictement positive après. Il atteint donc son minimum $0$ au seul point d’abscisse $\mathrm e$.
 
 ### Q2
 

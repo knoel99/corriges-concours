@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Energie et environnement - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Énergies et environnement · Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -318,7 +320,7 @@ La puissance disponible excède les déperditions d’environ 172 kW. **La chale
 
 #### Solution
 
-Sur le DRS4, tracer **une horizontale à 28 °C** de janvier à décembre. La température intérieure sans chauffage suit les variations saisonnières de la température extérieure et lui reste supérieure sur les douze points. Elle est inférieure à la consigne sauf en juillet (32 °C) et en août (30 °C).
+Sur le DRS4, tracer **une horizontale à 28 °C** de janvier à décembre. La température intérieure sans chauffage suit les variations saisonnières de la température extérieure et lui reste supérieure sur les douze points. L’écart entre l’intérieur et l’extérieur varie de 2,2 °C en mars à 16,7 °C en juillet. La température intérieure est inférieure à la consigne sauf en juillet (32 °C) et en août (30 °C).
 
 Le plus grand écart avec la consigne se produit en janvier, où la température intérieure sans chauffage est de 0 °C.
 
@@ -332,7 +334,7 @@ L’écart maximal est de **28 °C**. Sans régulation, la consigne est loin d�
 
 Selon le DTS5, le DTTH fonctionne entre −40 °C et +60 °C, ce qui inclut les 28 °C demandés. Le boîtier est **IP65**. D’après le DTS6, le chiffre 6 indique l’étanchéité à la poussière et le chiffre 5 la protection contre les jets d’eau provenant de toutes les directions.
 
-La plage de mesure s’étend de 0 à 100 % d’humidité relative (HR). La fiche fixe l’humidité ambiante admissible à **90 % HR au maximum, sans condensation**. **La température et la protection contre les jets conviennent. Le fonctionnement du transmetteur exposé à l’ambiance de 98 % HR annoncée au DTS1 reste à valider.**
+La plage de mesure s’étend de 0 à 100 % d’humidité relative (HR). La fiche fixe l’humidité ambiante admissible à **90 % HR au maximum, sans condensation**. **La température et la protection contre les jets conviennent. Un boîtier directement exposé aux 98 % HR annoncés au DTS1 serait hors des conditions d’utilisation spécifiées.**
 
 ### QB.3
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité de physique-chimie et mathématiques dure trois heures. L’exercice 1 porte sur le refroidissement du lait (4 points) et l’exercice 2 sur le son d’une guitare électrique (6 points). L’exercice 3 propose six questions de mathématiques indépendantes, parmi lesquelles le candidat en choisit quatre et indique leurs numéros (4 points). À l’exercice 4, il indique et traite une seule des deux variantes de physique-chimie (6 points). Toutes les options sont corrigées ci-dessous.
@@ -180,13 +182,13 @@ L’amplitude diminue d’environ **1 %**. L’atténuation est faible.
 
 #### Solution
 
-Sur le graphique de la page 6, les points restent proches de $0{,}09\,\mathrm{dB}$ entre $500\,\mathrm{Hz}$ et $10\,\mathrm{kHz}$. Les amplitudes des composantes de cette bande sont réduites pratiquement dans la même proportion. **Le câble seul produit essentiellement une baisse de niveau uniforme sur la bande étudiée, ce qui conserve le timbre.**
+Sur le graphique de la page 6, les points restent proches de $0{,}09\,\mathrm{dB}$ entre $500\,\mathrm{Hz}$ et $10\,\mathrm{kHz}$. Les amplitudes des composantes de cette bande sont réduites pratiquement dans la même proportion. **Sur la bande étudiée, le câble seul ne présente donc pas d’atténuation sélective des aigus susceptible d’expliquer la modification du timbre.**
 
 ### Q2.4
 
 #### Solution
 
-Dans leur zone positive, les deux courbes de la page 7 montrent un affaiblissement qui croît avec la fréquence. Aux fréquences où les deux courbes sont positives, l’affaiblissement est plus fort avec le câble de 10 m. Vers $10\,\mathrm{kHz}$, on lit environ $20\,\mathrm{dB}$ pour le câble long et $7\,\mathrm{dB}$ pour le câble très court. **L’atténuation accrue des composantes aiguës est compatible avec le son plus terne décrit par les musiciens.**
+À partir d’environ $8\,\mathrm{kHz}$, les deux affaiblissements de la page 7 sont positifs et croissent avec la fréquence. Dans cette plage, l’affaiblissement est plus fort avec le câble de 10 m. Vers $10\,\mathrm{kHz}$, on lit environ $20\,\mathrm{dB}$ pour le câble long et $7\,\mathrm{dB}$ pour le câble très court. **L’atténuation accrue des composantes aiguës est compatible avec le son plus terne décrit par les musiciens.**
 
 ## Exercice 3 — Mathématiques
 
@@ -572,7 +574,7 @@ $$
 m=\frac{1000}{4{,}0}\,\mathrm{kg}.
 $$
 
-On obtient $250\,\mathrm{kg}$. La masse molaire de la cellulose, calculée avec la formule $\mathrm{C_6H_{10}O_5}$, vaut
+On obtient $250\,\mathrm{kg}$. L’énoncé modélise le bois par le motif $\mathrm{C_6H_{10}O_5}$ de la cellulose. La masse molaire de ce motif vaut
 
 $$
 M=6M(\mathrm C)+10M(\mathrm H)+5M(\mathrm O).
@@ -602,7 +604,7 @@ $$
 \mathrm{C_6H_{10}O_5(s)}+6\,\mathrm{O_2(g)}\to 6\,\mathrm{CO_2(g)}+5\,\mathrm{H_2O(g)}.
 $$
 
-Pour une mole de cellulose consommée, six moles de dioxyde de carbone sont libérées. Avec $M(\mathrm{CO_2})=44{,}0\,\mathrm{g}\,\mathrm{mol}^{-1}$, et en gardant la quantité de bois avant arrondi, on obtient
+La combustion d’une mole de motifs $\mathrm{C_6H_{10}O_5}$ libère six moles de dioxyde de carbone. Avec $M(\mathrm{CO_2})=44{,}0\,\mathrm{g}\,\mathrm{mol}^{-1}$, et en gardant la quantité de bois avant arrondi, on obtient
 
 $$
 m_{\mathrm{CO_2}}=6nM(\mathrm{CO_2}).

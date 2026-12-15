@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim mai — e51 2022 corrige 2022 · Corrigé
+# BTS CIM — E51 · Session 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -117,19 +119,33 @@ $$
 **DR1, échelle 6.** Le pignon planétaire du troisième étage est en inox 304 fritté. Seul le pied cylindrique A est repris. La denture de 9 dents au module 0,6 et le trou axial borgne restent libres. On conserve la hauteur totale $5{,}7^{+0{,}2}_{0}$, la hauteur de pied $2{,}5\pm0{,}1$ et l’enveloppe de diamètre $7\pm0{,}2$.
 
 ```text
-Coupe axiale du surmoulage         Pignon vu de dessous
+Coupe A–A du surmoulage                     Coupe A–A du pignon seul
 
-       MMMM   MMMM                       ╭───────╮
-       MMMM   MMMM                    ╭──┤       ├──╮
-       MMMMMMMMMMM                    │  │       │  │
-     PPMMMMMMMMMMMPP                  │  │   +   │  │
-     PPPPMMMMMMMPPPP                  │  │       │  │
-  PPPPPPMMMMMMMMMPPPPPP               ╰──┤       ├──╯
-                                         ╰───────╯
- M = inox    P = plastique             deux méplats
+             MMMMM    MMMMM                       MMMMM    MMMMM
+             MMMMM    MMMMM                       MMMMM    MMMMM
+             MMMMMMMMMMMMMM                       MMMMMMMMMMMMMM
+          PPPMMMMMMMMMMMMMMPPP                    MMMMMMMMMMMMMM ← épaulement
+PPPPPPPPPPPPPPPMMMMMMMMMMPPPPPPPPPPPPPPP            MMMMMMMMMM   ← gorge
+PPPPPPPPPPPPPPMMMMMMMMMMMMPPPPPPPPPPPPPP           MMMMMMMMMMMM  ← talon
+PPP·········PP············PP·········PPP
+PPP·········PP············PP·········PPP
+PPPPPPPPPPPPPP············PPPPPPPPPPPPPP
+
+M = inox    P = plastique    · = évidement
+
+Vue de dessous du talon
+
+         ╭───────╮
+      ╭──╯       ╰──╮
+      │      +      │
+      │             │
+      ╰──╮       ╭──╯
+         ╰───────╯
+      ↑             ↑
+   méplat        méplat
 ```
 
-En coupe, la matière injectée du porte-satellites remplit une **gorge périphérique** entre deux épaulements du pied. Les flancs de la gorge arrêtent la translation axiale dans les deux sens. En vue de dessous, le talon inférieur présente **deux méplats parallèles opposés**. Le plastique prend appui sur ces méplats pour transmettre le couple sans rotation relative. La coupe du pignon seul s’obtient en conservant le profil métallique avec son col et son talon.
+En coupe, la matière injectée du porte-satellites remplit une **gorge périphérique** entre deux épaulements du pied. Les flancs de la gorge arrêtent la translation axiale dans les deux sens. En vue de dessous, le talon inférieur présente **deux méplats parallèles opposés**. Le plastique prend appui sur ces méplats pour transmettre le couple sans rotation relative. La vue de dessous montre le contour du talon seul, sans la denture située derrière.
 
 ## Activité 3 — Choisir un matériau pour satisfaire à l’association produit-matériau-procédé
 
@@ -163,14 +179,14 @@ Sur le premier diagramme du DT10, les trois familles de matières injectables qu
 
 #### Solution
 
-**Le choix est un TPU à 30 % de fibres de verre longues, dans une nuance dépassant 70 MPa en fatigue à $10^7$ cycles.** Parmi les trois candidats, le PA66 reste sous ce seuil et son empreinte dépasse 6 kg de CO₂ par kg. Le PARA atteint environ 70 MPa et coûte plus cher que le TPU. Le TPU présente le prix le plus bas des trois et une empreinte entièrement sous le plafond.
+**Le choix est un TPU à 30 % de fibres de verre longues, dans une nuance dépassant 70 MPa en fatigue à $10^7$ cycles.** Le PA66 coûte moins cher, mais reste sous le seuil de fatigue et dépasse le plafond de 6 kg de CO₂ par kg. Le PARA atteint environ 70 MPa et coûte plus cher que le TPU. L’empreinte du TPU reste entièrement sous le plafond.
 
 1. **Limite élastique.** L’intervalle imposé va de 128 à 192 MPa. Le domaine du TPU se lit approximativement de 128 à 140 MPa.
 2. **Résistance en fatigue à $10^7$ cycles.** Elle s’étend d’environ 58 à 76 MPa.
 3. **Prix.** Il varie d’environ 4,28 à 4,58 €/kg.
 4. **Empreinte carbone.** Elle varie d’environ 4,3 à 4,6 kg de CO₂ par kg de matière.
 
-La partie admissible en fatigue va de **plus de 70 MPa à environ 76 MPa**. Le diagramme seul ne garantit pas cette propriété pour toutes les nuances de la famille.
+La sous-zone du domaine TPU qui respecte les deux seuils mécaniques contient par exemple le point lu à environ **135 MPa en limite élastique et 74 MPa en fatigue**. Il faut vérifier ces deux propriétés sur la fiche de la nuance retenue.
 
 ## Activité 4 — Concevoir une pièce de liaison
 
@@ -178,17 +194,22 @@ La partie admissible en fatigue va de **plus de 70 MPa à environ 76 MPa**. Le d
 
 #### Solution
 
-**DR3, détail A à l’échelle 6, sans représenter les vis.** La bague est un disque épaulé intérieurement, logé dans l’entrée du corps. Ses deux cylindres de centrage ont le même axe. En coupe, B désigne la bague et les traits verticaux extérieurs délimitent l’alésage du corps.
+**DR3, détail A à l’échelle 6, sans représenter les vis.** La bague est un disque épaulé intérieurement, logé dans l’entrée du corps. Ses deux cylindres de centrage ont le même axe. Le croquis repère les passages des vis 2 et 5.
 
 ```text
-           Moteur        ┃ arbre
-       ──────────────┐   ┃   ┌─────────────────
-    │BBBBBBBBBBBBBBBB│   ┃   │BBBBBBBBB   BBBB│
-    │BBBBBBBBBBBBB   └───┃───┘  BBBBBBB   BBBB│
- 2 →          BBBB       ┃  ↕ J BBBBB       BB│
-    │BBBBBBBBBBBBB  ┌────┸────┐ BBBBB       BB│
-    └─────────────  │ pignon  │ ──────────────┘
-                    │         │         ↑ 5
+                             Arbre
+                               │
+       MMMMMMMMMMMMMMMMMMMMMMMM│MMMMMMMMMMMMMMMMMMMMMMMM
+       ───────────────────┐mmmm│mmmm┌───────────────────
+     C│BBBBBBBBBBBBBBBBBBB│mmmm│mmmm│BBBBBBB   BBBBBBBB│C
+2 →  ·┆·············BBBBB│mmmm│mmmm│BBBBBBB   BBBBBBBB│C
+     C│BBBBBBBBBBBBBBBBB┌─┘    │    └─┐BBBBB       BBBB│C
+     C│BBBBBBBBBBBBBBBBB│   ↕J │      │BBBBB       BBBB│C
+     C└─────────────────┘  PPPP│PPPP  └────────────────┘C
+                           PPPP│PPPP          ↑ 5
+                           PPPP│PPPP
+
+M moteur   m bossage   B bague   C corps   P pignon
 ```
 
 - **Côté moteur**, la bague prend appui sur le flasque. Son alésage reçoit le bossage moteur avec l’ajustement **Ø6 H10/h8**. Deux vis axiales M2,5 × 4 se vissent dans le moteur et leurs têtes sont noyées côté réducteur.
@@ -210,7 +231,7 @@ $$
 J_{\min}=(7{,}1-5{,}05-2{,}0)\ \text{mm}
 $$
 
-**Le jeu nominal est de 0,50 mm et le minimum de 0,05 mm.** L’élargissement de l’alésage de la bague commence avant la face du pignon. On fixe la bague au moteur avant de monter le pignon sur l’arbre.
+**Le jeu nominal est de 0,50 mm et le minimum de 0,05 mm.** L’élargissement de l’alésage de la bague doit commencer à moins de 2,05 mm du plan moteur. Cette cote correspond à la position extrême de la face du pignon la plus proche du moteur, donnée par $a_{\min}-b_{\max}$. On fixe la bague au moteur avant de monter le pignon sur l’arbre.
 
 ### Q4.2
 
@@ -219,25 +240,86 @@ $$
 **DR4, échelle 4, dessin non coté.** La coupe brisée B-B passe par le trou radial 2, l’axe commun et le trou axial 5. Le demi-plan passant par 5 est rabattu dans le plan du dessin.
 
 ```text
-                 Face moteur
-   ┌────────────────┐       ┌────────┐   ┌──────┐
-   └─────────┐      │       │        │   │      │
-2 →          │   ┌──┘       └──┐   ┌─┘   └─┐    │
-   ┌─────────┘   │             │   │       │    │
-   └─────────────┘             └───┘       └────┘
-                Face réducteur         ↑ 5
+                    Face moteur                Axe 5
+    ┌──────────────────┐   ┆   ┌──────────┐    ┆    ┌──────┐
+    │//////////////////│   ┆   │//////////│    ┆    │//////│
+    ├───────────┐//////│   ┆   │//////////│    ┆    │//////│
+2 →             │////┌─┘   ┆   └─┐/////┌──┘    ┆    └──┐///│
+    ├───────────┘////│     ┆     │/////│       ┆       │///│
+    └────────────────┘     ┆     └─────┘       ┆       └───┘
+                  Face réducteur             Lamage
 ```
 
 ```text
-    Vue de dessous                     Vue de dessus
-    côté réducteur                     côté moteur
+Dessous (face réducteur)
+                      ───────────────
+                 ╱╱────             ────╲╲ 1
+              ╱╱╱╱        ·······        ╲··╲
+           ╱╱╱╱     ······       ··      ·· ╲╲╲╲
+         ╱╱╱    ····             ·      ··     ╲╲╲
+        ╱╱       ··              ·     ·         ╲╲
+      ╱╱          ··            ·    ··     ···    ╲╲
+     ╱╱  ╱╱╱────╲╲ ··  ··········   ··    ··· ··    ╲╲
+    ╱╱  │╱ ╱╱──╲╲╲╲  ···           ··   ···     ··   ╲╲
+   ││   │  │ 4  │  │     ╱──────── ·   ··        ··   ╲│
+   │    ╲  ╲╲  ╱│ ││  ╱╱╱╱╱──────╲╲╲╲   ··        ·    │
+  ││    ╲╲╲ ──╱╱ ╱╱  ╱╱╱╱╱╱     ╲╲╲╲╲╲   ··       ··   ││
+  │       ╲────╱╱╱  │╱╱╱           ╲╲╲╲   ··       ·    │
+  │                 │ │             │ │    ·       ·    │
+2 ················  ││       +       ││    ·····   ·    │
+  │                 │ │             │ │         ····    │
+  │           ···   ╲╲╲╲           ╱╱╱│  ╱╱╱────╲       │
+  ││    ······· ··   ╲╲╲╲╲╲     ╱╱╱╱╱╱  ╱╱ ╱╱── ╲╲╲    ││
+   │    ·        ··   ╲╲╲╲──────╱╱╱╱╱  ││ │╱  ╲╲  ╲    │
+   │╲   ··        ···    ────────╱ ·   │  ╲  5 │  │   ││
+    ╲╲   ··         ····           ··   ╲╲╲╲──╱╱ ╱│  ╱╱
+     ╲╲    ··          ··········   ··   ╲╲────╱╱╱  ╱╱
+      ╲╲    ···                 ·    ··            ╱╱
+        ╲╲    ···               ··     ·         ╱╱
+         ╲╲╲    ····             ·      ··     ╱╱╱
+           ╲╲╲╲     ······       ·       ·· ╱╱╱╱
+              ╲╲╲╲        ·······        ╱··╱
+                 ╲╲────             ────╱╱ 3
+                      ───────────────
 
-          1                                  3
-  4 ◎    ╱                                  ╱   ○ 5
-2 ────  ◎                            2 ────  ◎
-         ╲    ◎ 5                       4 ○ ╲
-          3                                  1
+Dessus (face moteur)
+                      ───────────────
+                 ╱╱────             ────╲╲ 3
+              ╱╱╱╱        ───────        ╲··╲
+           ╱╱╱╱     ╱─────       │       ·· ╲╲╲╲
+         ╱╱╱    ╱╱╱╱             │      ··     ╲╲╲
+        ╱╱    ╱╱╱               ││     ·         ╲╲
+      ╱╱    ╱╱╱                 │    ··            ╲╲
+     ╱╱    ╱╱          ╱╱───────│   ··              ╲╲
+    ╱╱   ╱╱         ╱╱╱╱           ··     ╱╱╱──╲     ╲╲
+   ││   ╱╱        ╱╱╱              ·      │  5 │      ╲│
+   │    ─        ╱╱       ╱──────         ╲╲  ╱│       │
+  ││    ─────── │╱     ╱╱╱╱     ╲╲╲╲       ╲──╱        ││
+  │           ───     ╱╱           ╲╲                   │
+  │                   │             │           ────    │
+2 ················   │       +       │     ─────   │    │
+  │                   │             │      │       │    │
+  │                   ╲╲           ╱╱     ││       │    │
+  ││        ╱──╲       ╲╲╲╲     ╱╱╱╱     ╱│       ││   ││
+   │       │╱  ╲╲         ──────╱       ╱╱        │    │
+   │╲      ╲ 4  │                  ·   ╲╲        ╱╱   ││
+    ╲╲     ╲──╱╱╱    ╱╲╲           ··   ╲╲╲     ╱╱   ╱╱
+     ╲╲            ╱╱  ╲────────│   ··    ╲╲╲ ╱╱    ╱╱
+      ╲╲          ╱╱            │    ··     ╲╲╱    ╱╱
+        ╲╲       ╱╱              │     ·         ╱╱
+         ╲╲╲    ╱╱╲╲             │      ··     ╱╱╱
+           ╲╲╲╲     ╲─────       ││      ·· ╱╱╱╱
+              ╲╲╲╲        ───────        ╱··╱
+                 ╲╲────             ────╱╱ 1
+                      ───────────────
 ```
+
+| À reporter sur le contour circulaire | Dessous, face réducteur | Dessus, face moteur |
+| --- | --- | --- |
+| Directions des avant-trous 1, 2 et 3 | 1 h, 9 h, 5 h | 5 h, 9 h, 1 h |
+| Centres des passages 4 et 5 | 10 h et 4 h. Deux cercles par passage pour le trou et le lamage. | 8 h et 2 h. Un cercle par passage. |
+| Alésage étagé | Deux cercles concentriques | Un cercle visible |
+| Poches en secteurs de couronne | En haut, à droite et en bas à gauche. Contours en traits interrompus. | En haut à gauche, à droite et en bas. Contours en traits continus. |
 
 - Les axes 1, 2 et 3 portent des avant-trous radiaux borgnes à 120°, débouchant sur la périphérie et alignés sur les trous du corps.
 - Les axes 4 et 5 portent deux passages axiaux diamétralement opposés, d’entraxe nominal 14 mm. Les lamages ouverts côté réducteur reçoivent entièrement les têtes. Le trou central est étagé, petit diamètre côté moteur.
@@ -249,7 +331,7 @@ $$
 
 #### Solution
 
-**DR5.** Entre les deux flasques du porte-satellites, chaque tiroir forme un logement de satellite et une encoche périphérique voisine. Les trois groupes se déduisent par rotations de 120°.
+**DR5.** Entre les deux flasques du porte-satellites, chaque tiroir forme un logement de satellite et une encoche périphérique voisine. Les trois groupes se déduisent par rotations de 120°. Le tableau situe les six zones à reporter sur les vues du DR5.
 
 ```text
 Tiroir   Logement de satellite en B-B   Encoche associée
@@ -258,29 +340,56 @@ Orange   En haut à droite, vers 1 h     À droite, 3 h
 Rouge    En bas à droite, vers 5 h      En bas à gauche, 7 h
 ```
 
-En vue de face, les ouvertures sont rouge, orange et orange de gauche à droite. En A-A, le logement à gauche est jaune et l’encoche à droite est orange. La couleur couvre les faces internes opposées des flasques et les parois latérales ou de fond de chaque évidement. On conserve la même couleur sur les vues en perspective et en coupe. Les trous d’axes, la denture et les faces extérieures restent sans couleur.
+En vue de face, les ouvertures sont rouge, orange et orange de gauche à droite. En A-A, le logement de gauche est jaune. La petite paroi visible au milieu de la fenêtre et l’encoche de droite sont orange. La couleur couvre les faces internes opposées des flasques et les parois latérales ou de fond de chaque évidement. On conserve la même couleur sur les vues en perspective et en coupe. Les trous d’axes, la denture et les faces extérieures restent sans couleur.
 
 ### Q5.2
 
 #### Solution
 
-**DR6.** Pour le tiroir de gauche, T désigne l’acier du tiroir, F les flasques et N le noyau central.
+**DR6.** Le croquis superpose les contours utiles en A-A et en B-B. Le tiroir de gauche est le seul élément déplacé entre les deux positions.
 
 ```text
-          Moule fermé                     Moule ouvert
+A–A fermé
+                      PP│PP
+                      PP│PP
+         TTTTTTTFFFFFFFFNFFFFFFFFFFF
+         TTTTTTTTTTTTTTTN
+         TTTTTTTFFFFFFFFNFFFFFFFFFFF
 
-A-A    TTTTFFFFFFFFFN            TTTT         FFFFFFFFFN  ↑
-       TTTTTTTTTTTTTN            TTTTTTTTTTTTT         N  H
-       TTTTFFFFFFFFFN            TTTT         FFFFFFFFFN  ↓
+A–A ouvert
+                      PP│PP
+                      PP│PP
+ TTTTTTT        FFFFFFFFNFFFFFFFFFFF    ↑
+ TTTTTTTTTTTTTTT        N               H
+ TTTTTTT        FFFFFFFFNFFFFFFFFFFF    ↓
 
-B-B    ┌────────────╮            ┌────────────╮           ↑
-       │            │            │            │           │
-       │     ┌──────╯            │     ┌──────╯           │
-       │     └─────╮             │     └─────╮            L
-       │          ╭╯NN           │          ╭╯         NN │
-       │          ╰╮NN           │          ╰╮         NN │
-       └───────────╯             └───────────╯            ↓
-                                              ←── C ──→
+B–B fermé
+         TTTTTTTTTTTTTTT──────╮
+         TTTTTTTTTTTTTTT      ╰─╮
+         TTTTTTTTTT     ╭────╮   ╲
+         TTTTTTTTTTTTTT╭╯ N  ╰╮  │
+         TTTTTTTTTTTTTT│  N   │  │
+         TTTTTTTTTTTTTT╰╮ N  ╭╯  │
+         TTTTTTTTTTTTTTT╰────╯   ╱
+         TTTTTTTTTTTTT        ╭─╯
+                   ╰──────────╯
+
+B–B ouvert
+ TTTTTTTTTTTTTTT   ╭──────────╮         ↑
+ TTTTTTTTTTTTTTT ╭─╯          ╰─╮
+ TTTTTTTTTT     ╱       ╭────╮   ╲
+ TTTTTTTTTTTTTT │      ╭╯ N  ╰╮  │
+ TTTTTTTTTTTTTT │      │  N   │  │      L
+ TTTTTTTTTTTTTT │      ╰╮ N  ╭╯  │
+ TTTTTTTTTTTTTTT╲       ╰────╯   ╱
+ TTTTTTTTTTTTT   ╰─╮          ╭─╯       ↓
+                   ╰──────────╯
+              ╎       ╎
+              ←── C ──→
+
+T tiroir   F flasque   P pignon   N noyau
+B–B montre le contour projeté des flasques.
+Les pointillés repèrent les deux positions du nez.
 ```
 
 Moule fermé, les deux saillies occupent les volumes repérés en jaune. Le nez concave rejoint le noyau. À l’ouverture, une translation vers la gauche libère les deux flasques.
@@ -333,24 +442,30 @@ La broche traversante de la solution 1 fournie immobilise le tiroir. Il faudrait
 
 #### Solution
 
-**DR8, coupe C-C du moule fermé.** Le DT15 représente un porte-satellites avec pignon moulé en nylon 6/6. P représente la pièce, N le noyau étagé, B les broches, E un éjecteur et A l’arrache-carotte.
+**DR8, coupe C-C du moule fermé.** Le DT15 représente un porte-satellites avec pignon moulé en nylon 6/6. Le croquis montre un seul des trois tiroirs et la paire de broches qui prend appui sur lui.
 
 ```text
-          Empreinte fixe                        Buse
-                B       PNP                       │
-                B      PPNPP                      │ carotte
-Joint ────────PPBPPPPPPNNNPPP ·╭────────canal─────┤
-Tiroir ━━━━━━━━━━━━━━━┫NNNPPP ╱                   A
-              PPBPPPPPPNNNPPP╱                    A
-                B      NNN E
-          Empreinte mobile E
-              Plaque d’éjection
+     Demi-moule fixe                                              Buse
+     Came fixe            f           P│P                          │
+             ╲            f          PP│PP                         │ carotte
+Joint ─────────╲────────PPfPPPPPPPPPPPP│PPPPP      ╭───── canal ───┤
+       ← retrait ╲                  NNN│NNPPP     ╱        G       A
+Tiroir ━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓NNN│NNPPP   ╱          │       A
+       ━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛NNN│NNPPP◄╱   seuil    │
+                       PPPmPPPPPPPPPNNN│NNPPP              │
+                          m         NNN│NNE                ⋮ course morte
+                          m         NNN│NNE                │
+     Demi-moule mobile                    E                │
+     Plaque d’éjection  ══════════════════╧════════════════╧══
+
+f et m broches coaxiales    P pièce    N noyau étagé
+E éjecteur de pièce    G éjecteur de grappe    A arrache-carotte
 ```
 
 - L’empreinte fixe forme la denture supérieure. Le noyau porté par la partie mobile forme le creux central et se prolonge par une broche axiale dans le pignon.
 - Le nez du tiroir de gauche vient entre les flasques au contact du noyau. Les deux broches d’un même axe portent sur ses faces opposées. Les trois paires forment les portées Ø1,45 H10 réparties à 120° sur un cercle de diamètre 12,6 mm.
 - La buse alimente la carotte, puis le canal au plan de joint. Une **attaque en tunnel** débouche sous ce plan sur le côté de la pièce. L’arrache-carotte retient la grappe côté mobile.
-- Dès l’ouverture, les commandes inclinées font reculer les trois tiroirs radialement. Une fois les contre-dépouilles dégagées, les éjecteurs solidaires de la plaque d’éjection poussent sur le flasque inférieur, hors des trous. Le cisaillement du seuil assure le **dégrappage automatique**.
+- Dès l’ouverture, les commandes inclinées font reculer les trois tiroirs radialement. Une fois les contre-dépouilles dégagées, l’éjecteur de pièce pousse sur le flasque inférieur, hors des trous. La grappe est encore retenue par l’arrache-carotte, ce qui cisaille le seuil. Un éjecteur de grappe à course retardée la libère ensuite. La pièce et la grappe sortent ainsi séparément.
 
 ## Activité 6 — Adapter une solution de découpe / emboutissage
 
@@ -464,24 +579,44 @@ $$
 
 #### Solution
 
-**DR9.** La tôle est en trait double. Le poinçon, forme mâle inférieure, reste fixe. La matrice supérieure en creux descend de part et d’autre de cette forme.
+**DR9.** La tôle est en trait double. La matrice d’appui, de profil mâle, reste fixe en bas. Le poinçon de cambrage, de profil femelle, descend de part et d’autre de la matrice.
 
 ```text
-     PMH · avant cambrage              PMB · après cambrage
+PMH — avant cambrage
+       ┌─────────────────────────────────┐
+       │                                 │
+       │           ╭─────────╮           │
+       │        ╭──╯         ╰──╮        │
+       │       ╭╯               ╰╮       │
+       │       │                 │       │
+       │       │                 │       │
+       │       │                 │       │
+    ║  ╰───────╯    ╔═══════╗    ╰───────╯  ║
+    ╚═══════════════╝       ╚═══════════════╝
+                   ╭─────────╮
+                 ╭─╯         ╰─╮
+                 │             │
+                 │             │
+                 │             │
+                 └─────────────┘
 
-      ┌─────────────────────┐
-      │       ╭─────╮       │
-      │   ╭───╯     ╰───╮   │            ┌─────────────────────┐
-      │   │             │   │            │       ╭─────╮       │
-   ║  ╰───╯             ╰───╯  ║         │   ╭───╯     ╰───╮   │
-   ╚══════════╱═════╲══════════╝         │   │╔══╱═════╲══╗│   │
-            ╭─────────╮                  ╰───╯║╭─────────╮║╰───╯
-            │         │                   ════╝│         │╚════
-            │         │                        │         │
+PMB — après cambrage
+       ┌─────────────────────────────────┐
+       │                                 │
+       │           ╭─────────╮           │
+       │        ╭──╯         ╰──╮        │
+       │       ╭╯   ╔═══════╗   ╰╮       │
+       │       │  ╔═╝       ╚═╗  │       │
+       │       │╔═╝╭─────────╮╚═╗│       │
+       │       │║╭─╯         ╰─╮║│       │
+       ╰───────╯║│             │║╰───────╯
+                ║│             │║
+          ══════╝│             │╚══════
+                 └─────────────┘
 ```
 
 - **Au point mort haut (PMH)**, la zone centrale repose sur la forme inférieure. Les extrémités déjà relevées se trouvent à l’extérieur des deux joues de l’outil haut. Le dégagement central préserve l’embouti.
-- **Au point mort bas (PMB)**, les joues ont rabattu les deux montants. Les rayons intérieurs de 3 mm épousent les angles de la forme inférieure de largeur 27 mm. Le profil extérieur suit un rayon de 3,8 mm. L’intervalle nominal entre profils correspond à l’épaisseur de 0,8 mm. La largeur intérieure de la matrice vaut donc $27+2\times0{,}8$ mm, soit 28,6 mm. Les deux pattes percées restent libres et horizontales vers l’extérieur.
+- **Au point mort bas (PMB)**, les joues ont rabattu les deux montants. Les rayons intérieurs de 3 mm épousent les angles de la forme inférieure de largeur 27 mm. Le profil extérieur suit un rayon de 3,8 mm. L’intervalle nominal entre profils correspond à l’épaisseur de 0,8 mm. La largeur du creux du poinçon vaut donc $27+2\times0{,}8$ mm, soit 28,6 mm. Les joues s’arrêtent au-dessus des petits plis déjà formés. Les deux pattes percées restent libres et horizontales vers l’extérieur.
 
 ## Bilan
 

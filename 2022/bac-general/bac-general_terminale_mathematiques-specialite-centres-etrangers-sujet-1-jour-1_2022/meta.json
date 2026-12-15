@@ -16,6 +16,16 @@
       "effort": "max",
       "vitesse": "standard",
       "perimetre": "Corrigé brut et guidé rédigés par une session Codex à partir du sujet extrait en texte (pdftotext -layout, sans OCR)."
+    },
+    {
+      "phase": "relecture_corrige",
+      "modele": "gpt-6.3-astra",
+      "provider": "codex",
+      "effort": "ultra",
+      "vitesse": "standard",
+      "date": "2026-12-15T19:47:55+00:00",
+      "modifications": false,
+      "perimetre": "Relecture indépendante du sujet, des résultats et de la forme ; corrections appliquées au corrigé brut et au corrigé guidé."
     }
   ],
   "figures": [],

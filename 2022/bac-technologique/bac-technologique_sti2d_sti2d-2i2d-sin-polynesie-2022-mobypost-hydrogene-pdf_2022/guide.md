@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d-2i2d-sin-polynesie-2022-mobypost-hydrogène pdf 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D (SIN), MobyPost et l’hydrogène, Polynésie 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -89,7 +91,7 @@ Dans un diagramme d’exigences, un bloc technique relié par « satisfy » dés
 
 #### Solution
 
-Le DT1.4 distingue **le stockage de l’hydrogène gazeux comprimé en réservoir** et **le stockage sous forme d’hydrures, dit solide**, à basse pression.
+Le DT1.4 distingue **le stockage de l’hydrogène gazeux comprimé en réservoir**, à haute pression, et **le stockage sous forme d’hydrures, dit solide**, à basse pression.
 
 ### Q2.2
 
@@ -120,7 +122,7 @@ Une puissance constante multipliée par une durée donne une énergie. Pour comp
 
 $$E=P\Delta t$$
 
-$$\eta=\frac{E_{\mathrm{utile}}}{E_{\mathrm{entrée}}}$$
+$$\eta=\frac{E_{\mathrm{utile}}}{E_{\text{entrée}}}$$
 
 Dans une succession de convertisseurs, l’énergie utile d’un étage devient l’entrée du suivant. Les rendements se multiplient sur ce trajet.
 
@@ -221,7 +223,7 @@ Avec 14,3 kWh restitués pour 61,2 kWh absorbés, le diagramme DR1.1 donne aussi
 
 ## Partie 4 — Quelle est l’autonomie d’un véhicule à hydrogène MobyPost et quels sont ses avantages ?
 
-L’énergie du cycle WLTP correspond à une distance de référence. L’étude fixe la même masse de comparaison pour les équipements embarqués, puis applique un rendement entre l’énergie stockée en hydrogène et l’énergie utile aux roues. Une distance se déduit donc du quotient de deux énergies évaluées au même endroit de la chaîne.
+L’énergie du cycle WLTP correspond à une distance de référence. L’étude fixe la même masse de comparaison pour les équipements embarqués, puis applique un rendement entre l’énergie stockée en hydrogène et l’énergie utile aux roues. Pour obtenir l’autonomie en kilomètres, on multiplie la distance de référence par le rapport entre l’énergie utile disponible et l’énergie utile nécessaire pour parcourir cette distance.
 
 ### Q4.1
 
@@ -659,9 +661,9 @@ Un préfixe IPv4 indique combien de bits sont communs à toutes les adresses d�
 
 Le synoptique DT2.3 indique le réseau **10.10.2.0/24**. Les 24 bits de préfixe correspondent au masque **255.255.255.0**. Il reste huit bits pour les hôtes. Une adresse désigne le réseau et une autre la diffusion.
 
-$$n_{\mathrm{hôtes}}=2^8-2$$
+$$n_{\text{hôtes}}=2^8-2$$
 
-$$n_{\mathrm{hôtes}}=\boxed{254}$$
+$$n_{\text{hôtes}}=\boxed{254}$$
 
 > [!PIEGE]
 > Le nombre de combinaisons des bits d’hôte inclut la combinaison tout à zéro, réservée au réseau, et celle tout à un, réservée à la diffusion. Les autres adresses sont disponibles pour les interfaces des équipements.
@@ -685,7 +687,7 @@ La tablette reçoit l’adresse IPv4 **10.10.2.193**. Avec le masque 255.255.255
 
 #### Solution
 
-Dans la balise `<canvas id="cvs1" width="200" height="200">` du DR2.2, entourer **`width="200"` et `height="200"`**. L’augmentation de ces deux dimensions agrandit la surface de dessin de la jauge.
+Sur la ligne de l’élément `canvas` d’identifiant `cvs1` du DR2.2, entourer **`width="200"` et `height="200"`**. L’augmentation de ces deux dimensions agrandit la surface de dessin de la jauge.
 
 > [!PIEGE]
 > Les bornes `min` et `max` du script fixent l’échelle de pression de la jauge. La géométrie du dessin dépend des dimensions de son canevas.

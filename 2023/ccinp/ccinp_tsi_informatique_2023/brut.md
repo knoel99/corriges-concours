@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve d'informatique de la filière TSI, durée 3 heures, calculatrices interdites. Le sujet comporte cinq parties indépendantes et 22 questions ; les réponses (fonctions Python et requêtes SQL) sont à écrire directement sur le Document Réponse. Les fonctions des questions précédentes peuvent être utilisées même si elles n'ont pas toutes été implémentées.
+Épreuve d'informatique de la filière TSI, durée 3 heures, calculatrices interdites. Le sujet comporte cinq parties indépendantes et 22 questions ; les réponses (fonctions Python, tableau de Dijkstra, chemin et requêtes SQL) sont à écrire directement sur le Document Réponse. Les fonctions des questions précédentes peuvent être utilisées même si elles n'ont pas toutes été implémentées.
 
 - **Partie I (Q1 à Q4)** : numéro de sécurité sociale — chaînes de caractères et clé de contrôle modulo 97.
 - **Partie II (Q5 à Q9)** : validité d'un numéro de carte de crédit par l'algorithme de Luhn — listes, tuples, dictionnaires.
@@ -31,13 +33,13 @@ def num_secu(chaine):
     return int(sans_espaces)
 ```
 
-Vérification : `num_secu("2 91 01 75 018 002")` renvoie `2910175018002`. On peut écrire plus directement `return int(chaine.replace(" ", ""))`.
+Vérification : `num_secu("2 91 01 75 018 002")` renvoie `2910175018002`.
 
 ### Q2
 
 #### Solution
 
-La clé est 97 retranché du reste de la division euclidienne du numéro de 13 chiffres par 97 :
+Pour obtenir la clé, on retranche de 97 le reste de la division euclidienne du numéro à 13 chiffres par 97.
 
 ```python
 def clef(num):
@@ -130,20 +132,24 @@ def traitement_nb_pairs(dico):
 
 Un chiffre doublé vaut au plus $2 \times 9 = 18$ : la « somme des deux chiffres » vaut aussi `valeur - 9` dès que `valeur > 9`. La clé `"impair"` n'est pas modifiée.
 
-Vérification : sur `cree_dico(4532015112830465)`, la clé `"pair"` devient `[3, 0, 7, 2, 1, 0, 6, 8]` ($12 \to 3$, $16 \to 7$, $10 \to 1$).
+Vérification : sur `cree_dico(4532015112830465)`, la liste associée à `"pair"` devient `[3, 0, 7, 2, 1, 0, 6, 8]` ($12 \to 3$, $16 \to 7$, $10 \to 1$).
 
 ### Q9
 
 #### Solution
 
+On utilise `traitement_nb_pairs`, nom donné en Q8 et sur le document réponse, malgré le singulier `traitement_nb_pair` en Q9.
+
 ```python
 def test_num_carte_credit(num):
     dico = traitement_nb_pairs(cree_dico(num))
-    total = sum(dico["pair"]) + sum(dico["impair"])
+    total = 0
+    for chiffre in dico["pair"] + dico["impair"]:
+        total = total + chiffre
     return total % 10 == 0
 ```
 
-Vérification : pour `4532015112830465`, `sum([3, 0, 7, 2, 1, 0, 6, 8]) = 27` et `sum([5, 4, 3, 2, 1, 1, 2, 5]) = 23` ; le total vaut 50, multiple de 10, donc la fonction renvoie `True`.
+Vérification pour `4532015112830465` avec les listes de la Q8. Les chiffres traités de rang pair ont pour somme 27 et les autres 23. Le total vaut 50, multiple de 10, donc la fonction renvoie `True`.
 
 ## Partie III — Tests de QR code
 
@@ -164,7 +170,7 @@ Vérification : `init(4)` renvoie `[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0
 
 #### Solution
 
-Un module du QR code est un bloc de $20 \times 20$ pixels tous identiques : il suffit d'échantillonner un seul pixel par bloc, par exemple le pixel en haut à gauche du bloc, de coordonnées $(20j, 20i)$ pour le module de ligne $i$ et de colonne $j$. On applique la convention binaire de l'énoncé (1 = blanc, 0 = noir), ce que requièrent les exemples des Q13 et Q14 (`mat1` est comparée à des 0/1) :
+Un module du QR code est un bloc de $20 \times 20$ pixels tous identiques : il suffit d'échantillonner un seul pixel par bloc, par exemple le pixel en haut à gauche du bloc, de coordonnées $(20j, 20i)$ pour le module de ligne $i$ et de colonne $j$.
 
 ```python
 def charge_valeur(img):
@@ -174,16 +180,12 @@ def charge_valeur(img):
     for i in range(n):
         ligne = []
         for j in range(n):
-            r, v, b = img.getpixel(20 * j, 20 * i)
-            if (r, v, b) == (255, 255, 255):
-                ligne.append(1)        # module blanc
-            else:
-                ligne.append(0)        # module noir
+            ligne.append(img.getpixel(20 * j, 20 * i))
         mat.append(ligne)
     return mat
 ```
 
-La matrice retournée est de dimension $21 \times 21$. (Si l'on conserve le triplet RVB plutôt que 0/1, il faut alors comparer les triplets à $(0,0,0)$ et $(255,255,255)$ dans `test_bloc`.)
+La matrice retournée contient $21 \times 21$ triplets RVB.
 
 ### Q12
 
@@ -204,19 +206,24 @@ def cree_bloc():
 
 #### Solution
 
-Convention de l'énoncé : dans `test_bloc(x, y, mat)`, le paramètre $x$ est l'indice de ligne et $y$ l'indice de colonne du pixel de départ (c'est pourquoi le bloc en haut à droite commence en $(0, 14)$ et celui en bas à gauche en $(14, 0)$). On compare le bloc $7 \times 7$ extrait de la matrice, pixel par pixel, avec celui de `cree_bloc()` :
+Convention de l'énoncé : dans `test_bloc(x, y, mat)`, le paramètre $x$ est l'indice de ligne et $y$ l'indice de colonne du pixel de départ (c'est pourquoi le bloc en haut à droite commence en $(0, 14)$ et celui en bas à gauche en $(14, 0)$).
+
+Pour le QR code noir et blanc du sujet, on associe à chaque bit du motif de Q12 son triplet RVB. Le test accepte ainsi la matrice de triplets `mat1 = charge_valeur(img)` et sa représentation binaire.
 
 ```python
 def test_bloc(x, y, mat):
     bloc = cree_bloc()
+    couleurs = [(0, 0, 0), (255, 255, 255)]
     for i in range(7):
         for j in range(7):
-            if mat[x + i][y + j] != bloc[i][j]:
+            pixel = mat[x + i][y + j]
+            bit = bloc[i][j]
+            if pixel != bit and pixel != couleurs[bit]:
                 return False
     return True
 ```
 
-Vérification : `test_bloc(0, 0, mat1)` renvoie `True` ; `test_bloc(1, 3, mat1)` renvoie `False` (bloc décalé, donc différent du motif).
+Vérification sur la figure 1. `test_bloc(0, 0, mat1)` renvoie `True`. Pour `test_bloc(1, 3, mat1)`, le premier module examiné est blanc alors que le coin du motif est noir. Le test renvoie donc `False`.
 
 ### Q14
 
@@ -233,7 +240,18 @@ def test_QRcode(mat):
 
 #### Solution
 
-Une rotation de $90°$ dans le sens des aiguilles d'une montre déplace l'élément de coordonnées $(x, y)$ en $(y, n-1-x)$, celui de $(y, n-1-x)$ en $(n-1-x, n-1-y)$, celui de $(n-1-x, n-1-y)$ en $(n-1-y, x)$, et celui de $(n-1-y, x)$ en $(x, y)$ : c'est le cycle de quatre éléments (b, h, o, i) de la figure 5, parcouru dans l'ordre $b \to h \to o \to i \to b$. D'où la procédure, qui échange ces quatre éléments :
+Pour une matrice de côté $n$, un quart de tour horaire envoie la ligne $x$ sur la colonne $n-1-x$ et la colonne $y$ sur la ligne de même indice. En répétant cette transformation, on obtient le cycle de la figure 5.
+
+$$
+\begin{aligned}
+(x,y) &\to (y,n-1-x) \\
+      &\to (n-1-x,n-1-y) \\
+      &\to (n-1-y,x) \\
+      &\to (x,y).
+\end{aligned}
+$$
+
+Pour $n=4$ et un départ en $(0,1)$, on retrouve $b \to h \to o \to i \to b$.
 
 ```python
 def tourHoraire(x, y, mat):
@@ -252,7 +270,7 @@ def tourHoraire(x, y, mat):
 
 #### Solution
 
-La rotation globale se décompose en tous les cycles de quatre éléments ; il suffit d'appliquer `tourHoraire` à chacun d'eux, chaque élément de la matrice étant alors déplacé exactement une fois (l'élément central d'une matrice de taille impaire reste en place) :
+À chaque rang `x`, on parcourt le bord supérieur du carré restant, de la colonne `x` à la colonne `n - 2 - x`. On exclut le coin droit, déjà atteint en faisant tourner le coin gauche. Les trois images de ce bord couvrent les trois autres côtés, chacun privé d'un coin, sans répétition. On traite ainsi chaque case une seule fois, sauf le centre qui reste fixe pour $n$ impair.
 
 ```python
 def rotationHoraire(mat):
@@ -282,49 +300,56 @@ def QRcode_posi(mat):
 
 #### Solution
 
-**Méthode de remplissage du tableau M+.** Le tableau a une colonne par sommet et une ligne par étape de l'algorithme. Initialisation : $M[A] = 0$ et $M[s] = +\infty$ pour tout autre sommet. À chaque étape : on choisit le sommet $s$ hors de $P$ de plus petite distance $M[s]$, on l'ajoute à $P$ (sa colonne porte alors l'élément noté $s(\text{valeur}, \text{prédécesseur})$, par exemple B(2A)), puis, pour chaque voisin $u$ de $s$ hors de $P$, si $M[u] > M[s] + \mathrm{poids}(s, u)$, on met à jour $M[u] = M[s] + \mathrm{poids}(s,u)$ et `Parent[u] = s`. La ligne suivante reprend les distances courantes.
+Après le traitement de B, il reste C à distance 5 par B, E à distance 3 par D et F à distance 7 par B. La distance de E a été obtenue en passant par D, car $1+2=3$. La figure 6 ne comporte aucune arête entre B et E.
 
-**Éléments déductibles du texte de l'énoncé.** L'élément B(2A) signifie qu'à l'étape où B est choisi, sa distance vaut 2 avec le prédécesseur A : l'arête (A, B) a donc pour poids 2. Sur la ligne de B(2A), c'est ensuite la colonne E qui est choisie avec la valeur 3 : on a $M[E] = 3$ avec le prédécesseur B, donc l'arête (B, E) a pour poids $3 - 2 = 1$. On obtient ainsi le fragment suivant (les « … » sont des poids inconnus) :
+- On choisit E. Le trajet jusqu'à C par E coûte $3+2=5$, autant que par B. Comme seule une diminution stricte entraîne une mise à jour, B reste le prédécesseur de C. Pour F, la distance passe de 7 à $3+1=4$. E devient son prédécesseur.
+- On choisit F. Passer par F pour aller à C coûterait $4+2=6$, donc C conserve la distance 5.
+- On choisit enfin C. Tous les sommets sont alors traités.
 
-| Étape | Sommet choisi | A | B | C | D | E | F |
-|---|---|---|---|---|---|---|---|
-| init | — | 0 | $+\infty$ | $+\infty$ | $+\infty$ | $+\infty$ | $+\infty$ |
-| … | A | 0 | 2 (A) | … | … | … | … |
-| … | B | | 2 (A) | … | … | 3 (B) | … |
+Les trois lignes manquantes du tableau M+ figurent ci-dessous. Un tiret marque un sommet déjà traité. Les valeurs encadrées sont à entourer sur le document réponse pour désigner le prochain sommet.
 
-**Limite.** Le graphe complet (sommets, arêtes et poids) est donné par la figure 6 du sujet, image non lisible dans la version texte de l'énoncé : les trois lignes manquantes du tableau M+ sur le Document Réponse dépendent de ces poids et ne peuvent pas être produites ici sans inventer de données.
+$$
+\begin{array}{c|cccccc}
+\text{Étape} & A & B & C & D & E & F \\ \hline
+E(3_D) & - & - & 5 & - & - & \boxed{4} \\
+F(4_E) & - & - & \boxed{5} & - & - & - \\
+C(5_B) & - & - & - & - & - & -
+\end{array}
+$$
 
 ### Q19
 
 #### Solution
 
-**Méthode.** Une fois le tableau M+ complété, la valeur du plus court chemin entre A et F se lit dans la colonne F, sur la ligne de l'étape où F est choisi (élément F(valeur, prédécesseur)). Le chemin lui-même s'obtient en remontant la chaîne des prédécesseurs de F jusqu'à A (Parent[F], puis Parent[Parent[F]], etc.), puis en remettant la liste dans l'ordre A → … → F.
+La valeur 4 entourée dans la colonne F sur la ligne de E est la plus petite distance provisoire restante. Elle devient définitive quand F est choisi à l'étape suivante, car les poids sont positifs. On lit alors $F(4_E)$ dans la première colonne.
 
-**Limite.** La valeur numérique de ce plus court chemin et le chemin A → F dépendent des poids des arêtes de la figure 6, image non lisible dans la version texte de l'énoncé ; ils ne sont pas déductibles du seul texte et ne sont pas donnés ici (aucune valeur n'est inventée).
+En remontant les prédécesseurs indiqués par $F(4_E)$, $E(3_D)$ et $D(1_A)$, on retrouve **le plus court chemin A → D → E → F**, de poids $\boxed{1+2+1=4}$.
 
 ## Partie V — Requêtes SQL
 
-Base Gestion_Entreprise (dialecte SQLite), tables clients, produits et ventes (annexe 2). On rappelle que `ventes.ref_produit` pointe vers la clé primaire `id` de la table produits, et `ventes.num_client` vers `id` de clients.
+Base Gestion_Entreprise, tables clients, produits et ventes (annexe 2). On rappelle que `ventes.ref_produit` pointe vers la clé primaire `id` de la table produits, et `ventes.num_client` vers `id` de clients.
 
 ### Q20
 
 #### Solution
 
-`printf('%,d', ...)` insère des virgules comme séparateurs de milliers ; `REPLACE` les remplace par des underscores. La condition `LIKE '2%'` teste le premier chiffre du numéro de sécurité sociale (on peut aussi écrire `WHERE num_secu BETWEEN 200000000000000 AND 299999999999999`) :
+Un numéro de sécurité sociale à 15 chiffres commence par 2 si et seulement s'il est compris entre $2 \times 10^{14}$ inclus et $3 \times 10^{14}$ exclu.
 
 ```sql
-SELECT REPLACE(printf('%,d', num_CB), ',', '_') AS num_CB
+SELECT num_CB
 FROM clients
-WHERE CAST(num_secu AS TEXT) LIKE '2%';
+WHERE num_secu >= 200_000_000_000_000
+  AND num_secu < 300_000_000_000_000;
 ```
 
-Sur les données de l'annexe 2, les clients dont le numéro de sécurité sociale commence par 2 sont les clients 1, 2 et 3, d'où le résultat :
+On écrit les bornes et les résultats avec le séparateur `_` demandé. La requête renvoie les numéros de carte sous forme d'entiers. Sur l'annexe 2, les clients concernés sont les clients 1, 2 et 3.
 
-| num_CB |
-|---|
-| 6_767_342_589_219_928 |
-| 2_324_563_490_665_454 |
-| 9_889_454_573_204_522 |
+```text
+num_CB
+6_767_342_589_219_928
+2_324_563_490_665_454
+9_889_454_573_204_522
+```
 
 ### Q21
 
@@ -354,11 +379,12 @@ WHERE ventes.date >= '2020-06-01' AND ventes.date <= '2020-07-30';
 
 Sur l'annexe 2, les ventes entre le 1er juin 2020 et le 30 juillet 2020 sont 2020-06-17 (client 1, produit 3), 2020-06-21 (client 7, produit 3) et 2020-07-19 (client 5, produit 4) :
 
-| num_CB | ref_produit | nom_produit |
-|---|---|---|
-| 6767342589219928 | 453 | Table ronde |
-| 8787564521392354 | 453 | Table ronde |
-| 4745342178563217 | 756 | Table ovale |
+```text
+num_CB            ref_produit  nom_produit
+6767342589219928  453          Table ronde
+8787564521392354  453          Table ronde
+4745342178563217  756          Table ovale
+```
 
 ## Bilan
 
@@ -366,5 +392,5 @@ Sur l'annexe 2, les ventes entre le 1er juin 2020 et le 30 juillet 2020 sont 202
 - **Algorithme de Luhn** : lire le numéro de droite à gauche, séparer les chiffres selon la parité de leur position, doubler ceux d'indice pair et réduire tout résultat supérieur à 9 à la somme de ses chiffres ; le numéro est valide si la somme totale est un multiple de 10 (Q5–Q9).
 - **Matrices en listes de listes** : initialisation propre par listes en compréhension (jamais `[[0]*n]*n`, à cause de l'alias), accès par `mat[i][j]`, réduction d'une image 420×420 en 21×21 par échantillonnage d'un pixel par bloc de 20×20 (Q10, Q11).
 - **Rotation de 90°** : décomposition en cycles de quatre éléments, échangés par `tourHoraire`, parcourus exhaustivement par `rotationHoraire` ; repérage de l'orientation correcte par les trois blocs de positionnement (Q12–Q17).
-- **Dijkstra** : à chaque étape, choisir le sommet hors de P de plus petite distance et relaxer ses voisins (M[u] = min(M[u], M[s] + poids(s,u)), Parent[u] = s) ; le plus court chemin se lit en remontant les prédécesseurs (Q18, Q19 — méthode donnée, la figure 6 du graphe étant illisible dans la version texte du sujet).
-- **SQL** : jointures pour croiser clients, ventes et produits, `DISTINCT` contre les doublons, comparaison lexicographique des dates ISO avec bornes incluses, `printf('%,d', …)` + `REPLACE` pour les séparateurs de milliers (Q20–Q22).
+- **Dijkstra** (Q18, Q19) — On choisit à chaque étape le sommet de plus petite distance parmi ceux qui restent à traiter. On ne change la distance et le prédécesseur d'un voisin que si le chemin proposé est strictement plus court. En remontant les prédécesseurs depuis F, on retrouve le chemin A → D → E → F de poids 4.
+- **SQL** (Q20–Q22) — Encadrer un entier de longueur connue pour tester son premier chiffre. Relier les tables par leurs clés étrangères (`ventes.ref_produit` référence `produits.id`), éliminer les doublons avec `DISTINCT` et comparer les dates ISO en incluant les deux bornes.

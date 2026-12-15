@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole SIN 2023 2023 · Corrigé
+# Bac technologique STI2D — Polynésie 2023 · École (SIN) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -30,7 +32,7 @@ L’école est un **bâtiment existant construit après 1948**. Le DT1 donne une
 
 #### Solution
 
-Le **besoin bioclimatique** $B_{\mathrm{bio}}$ (chauffage, rafraîchissement et éclairage liés à la conception du bâti) doit rester sous sa référence. Le DT4 contrôle l’isolation globale avec $U_{\mathrm{bât}}$, qui doit rester au plus égal à sa valeur maximale. Pour la **consommation d’énergie primaire** $C_{\mathrm{ep}}$, le projet doit atteindre une baisse d’au moins 30 % par rapport à l’état initial et rester sous la consommation de référence. En **confort d’été**, la température opérative maximale $T_{\mathrm{ic}}$ sur un jour chaud en période d’occupation doit être inférieure à la référence. Des performances minimales par composant s’ajoutent à ces critères.
+Le **besoin bioclimatique** $B_{\mathrm{bio}}$ (chauffage, rafraîchissement et éclairage liés à la conception du bâti) doit rester sous sa référence. Le DT4 contrôle l’isolation globale avec $U_{\text{bât}}$, qui doit rester au plus égal à sa valeur maximale. Pour la **consommation d’énergie primaire** $C_{\mathrm{ep}}$, le projet doit atteindre une baisse d’au moins 30 % par rapport à l’état initial et rester sous la consommation de référence. En **confort d’été**, la température opérative maximale $T_{\mathrm{ic}}$ sur un jour chaud en période d’occupation doit être inférieure à la référence. Des performances minimales par composant s’ajoutent à ces critères.
 
 | Scénario DT4 | Baisse du $C_{\mathrm{ep}}$ initial | $C_{\mathrm{ep}}$ projet (kWh d’énergie primaire par m²) | $C_{\mathrm{ep}}$ de référence (même unité) | Conformité |
 |---|---:|---:|---:|---|
@@ -59,7 +61,7 @@ $$R=\frac{e}{\lambda}$$
 
 Les couches traversées en série et les résistances superficielles donnent
 
-$$R_{\mathrm{therm}}=R_i+R_{\mathrm{béton}}+R_{\mathrm{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
+$$R_{\mathrm{therm}}=R_i+R_{\text{béton}}+R_{\text{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
 
 La lame d’air et la vêture de brique sont écartées du calcul selon la convention du DR1, car l’ensemble est perméable à l’air.
 
@@ -86,7 +88,7 @@ Sur le DR2, placer **B à gauche** (comparateur, régulation et radiateur), **C 
 
 Dans les deux simulations du DT6, la température intérieure oscille entre 18 et 20 °C. Après travaux, la classe refroidit plus lentement. Sur les 12 heures simulées, on compte **23 impulsions avant rénovation et 5 après**. Avec une durée moyenne de 305 s par impulsion, les temps de marche valent respectivement 7 015 s et 1 525 s.
 
-$$R_t=\frac{t_{\mathrm{avant}}}{t_{\mathrm{après}}}$$
+$$R_t=\frac{t_{\mathrm{avant}}}{t_{\text{après}}}$$
 
 $$R_t=\frac{7\,015}{1\,525}$$
 
@@ -94,7 +96,7 @@ $$\boxed{R_t\approx 4{,}6}$$
 
 Au DT4, dans la colonne **Chauffage** du scénario 2, on relève 188,176 et 53,841 kWh d’énergie primaire par m². La surface étant la même avant et après travaux, le rapport des valeurs par m² est celui des énergies.
 
-$$R_c=\frac{E_{\mathrm{avant}}}{E_{\mathrm{après}}}$$
+$$R_c=\frac{E_{\mathrm{avant}}}{E_{\text{après}}}$$
 
 $$R_c=\frac{188{,}176}{53{,}841}$$
 
@@ -152,7 +154,7 @@ $$\boxed{S\approx 15{,}68\ \mathrm{m^2}}$$
 
 Le DT1 requiert **300 lx sur les plans d’activité**. Un luminaire fournit environ 140 lx dans le modèle, ce qui impose de superposer les contributions de plusieurs luminaires.
 
-$$f=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$f=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$\boxed{f\approx 2{,}14}$$
 
@@ -317,11 +319,11 @@ Le DTS4 indique une interface **Ethernet Gigabit**, le **Wi-Fi bibande 2,4 et 5 
 
 Une adresse de classe B a un préfixe binaire `10`. Avec le masque de classe B, 14 bits de réseau restent libres et 16 bits sont disponibles pour la partie hôte.
 
-$$\boxed{N_{\mathrm{réseaux}}=2^{14}}$$
+$$\boxed{N_{\text{réseaux}}=2^{14}}$$
 
 Soit **16 384 réseaux**. On retire une adresse de réseau et une adresse de diffusion par réseau.
 
-$$N_{\mathrm{hôtes}}=2^{16}-2$$
+$$N_{\text{hôtes}}=2^{16}-2$$
 
 Soit **65 534 hôtes par réseau**, comme dans le DTS5.
 

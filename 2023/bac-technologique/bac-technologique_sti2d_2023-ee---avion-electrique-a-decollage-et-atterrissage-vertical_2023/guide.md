@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de STI2D, spécialité Énergies et environnement (2023-22-EE), porte sur l’e-hang 216, un avion électrique à décollage et atterrissage vertical (ADAV) envisagé pour une mission des sapeurs-pompiers. La préparation dure une heure. Les vingt minutes d’interrogation commencent par un exposé de dix minutes.

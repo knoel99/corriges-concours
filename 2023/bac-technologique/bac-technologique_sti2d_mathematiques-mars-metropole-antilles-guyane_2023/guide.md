@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité Physique-Chimie et Mathématiques du 20 mars 2023 dure trois heures. La calculatrice avec mode examen actif ou sans mémoire est autorisée. Les quatre exercices valent respectivement 4, 6, 4 et 6 points. Le viscosimètre associe un bilan de forces à une équation différentielle. Le stationnement sollicite la lecture de graphiques et les relations entre durée, vitesse et distance. Les quatre questions indépendantes de mathématiques portent sur l’exponentielle, la dérivation, les complexes et le logarithme. Le dernier exercice mobilise les bilans thermiques et la quantité de matière.
@@ -606,6 +608,18 @@ $$
 \boxed{R_{\mathrm{th}}\simeq19\ \mathrm{K}\cdot\mathrm{W}^{-1}}
 $$
 
+Vérifions la cohérence des données. À résistance constante, le flux varie dans le même rapport que l’écart de température. Après six heures, il vaudrait donc
+
+$$
+\Phi_f=\frac{82-25}{95-25}\,\Phi_i
+$$
+
+$$
+\Phi_f\simeq2{,}9\ \mathrm{W}
+$$
+
+Or un flux décroissant ne peut pas finir au-dessus de sa moyenne, qui vaut ici $2{,}5\ \mathrm{W}$ d’après la Q2. La proposition a est le choix attendu, mais les données de l’énoncé ne sont pas toutes compatibles avec ce modèle.
+
 ### Q4
 
 > [!INDICATION]
@@ -722,5 +736,5 @@ Le résultat se situe en deçà du maximum de $5\ \mathrm{mg}\cdot\mathrm{L}^{-1
 
 - Avant de projeter un bilan de forces ou d’évaluer un transfert, fixez une orientation. Le poids, la poussée et les frottements prennent ainsi leur signe dans l’équation du mouvement. De même, l’énergie perdue par l’eau fournit un flux positif lorsqu’on l’oriente vers l’extérieur.
 - Pour un trajet aller-retour, divisez la distance totale parcourue par deux avant de l’interpréter comme une distance à l’obstacle. Pour mesurer une durée entre deux positions d’un véhicule, utilisez sa vitesse et l’écart entre les abscisses.
-- En analyse, revoyez la dérivation d’un produit et le passage du logarithme à son inverse. Pour les complexes, le passage à la forme exponentielle repose sur le module et l’identification simultanée du cosinus et du sinus.
+- En analyse, revoyez la dérivation d’un produit et le passage du logarithme à sa fonction réciproque, l’exponentielle. Pour les complexes, le passage à la forme exponentielle repose sur le module et l’identification simultanée du cosinus et du sinus.
 - Dans un calcul en chaîne, gardez les valeurs intermédiaires avant arrondi et choisissez les unités de la grandeur recherchée. Le calcul d’une conductivité et celui d’une masse à partir d’une quantité de matière illustrent ce réflexe.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 22-NSIJ1ME1 du 11 mai 2022 dure 3 h 30, sans calculatrice. Le candidat traite trois des cinq exercices au choix, chacun noté sur 4 points. Ce corrigé reprend les cinq exercices pour permettre de travailler chaque thème.
@@ -135,7 +137,7 @@ Dans l’extrait, seul **Mourir pour attendre**, d’identifiant 950, franchit c
 
 #### Solution
 
-**a.** **La requête 1** utilise `UPDATE` pour cibler la ligne existante et `SET` pour lui attribuer la nouvelle valeur de `naissance`. La requête 2 demande d’insérer une ligne avec la clé primaire 688. Comme une ligne possède déjà cette clé, le système de gestion rejette l’insertion.
+**a.** **La requête 1** met à jour la table `individu` avec `UPDATE`. La clause `WHERE` cible la ligne de Daniel Crog et `SET` fixe la nouvelle valeur de `naissance`. La requête 2 demande d’insérer une ligne avec la clé primaire 688. Comme une ligne possède déjà cette clé, le système de gestion rejette l’insertion.
 
 **b.** **Oui**, deux lignes peuvent avoir les mêmes valeurs de `nom`, `prenom` et `naissance`. La contrainte d’unicité donnée dans le schéma porte sur `id_ind`. Des identifiants distincts permettent donc d’enregistrer les deux individus.
 
@@ -188,7 +190,7 @@ WHERE individu.prenom = 'Denis' AND individu.nom = 'Johnson';
 ```
 
 > [!PIEGE]
-> Une condition de jointure doit relier des colonnes qui désignent le même objet. Le nom complet de la colonne, comme `emploi.id_ind`, permet de vérifier sa provenance quand plusieurs tables utilisent le même nom.
+> Ici, chaque jointure doit relier une clé étrangère de la table `emploi` à la clé primaire correspondante. Le nom complet de la colonne, comme `emploi.id_ind`, permet de vérifier sa provenance quand plusieurs tables utilisent le même nom.
 
 ## Exercice 3 — Représentations binaires et protocoles de routage
 

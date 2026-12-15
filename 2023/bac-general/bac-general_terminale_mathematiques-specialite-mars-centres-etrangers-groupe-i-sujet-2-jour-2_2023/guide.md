@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures. Sont autorisées les calculatrices avec mode examen actif et les calculatrices sans mémoire de type collège. Les quatre exercices sont indépendants.
@@ -350,7 +352,7 @@ $$\boxed{P\left(2\,;\,\frac23\,;\,\frac43\right)}$$
 > **a.** Les deux vecteurs partent du sommet de l’angle. Soustrayez les coordonnées de $P$ à celles de chacun des deux autres points.
 
 > [!INDICATION]
-> **b.** Dans un repère orthonormé, calculez la norme du vecteur en additionnant les carrés de ses coordonnées.
+> **b.** Dans un repère orthonormé, additionnez les carrés des coordonnées du vecteur, puis prenez la racine carrée de la somme pour obtenir sa norme.
 
 > [!INDICATION]
 > **c.** Reliez le produit scalaire au cosinus de l’angle, puis utilisez une calculatrice réglée en degrés.
@@ -489,7 +491,7 @@ Dans le second scénario, si le groupe a une taille $k$, chacun des quatre candi
 
 ## Bilan
 
-- Pour une suite de la forme $u_{n+1}=f(u_n)$, cherchez un intervalle stable et comparez les deux premiers termes. La croissance de $f$ propage cette comparaison et un majorant permet d’appliquer le théorème de convergence.
+- Pour une suite de la forme $u_{n+1}=f(u_n)$, cherchez un intervalle stable et comparez les deux premiers termes. Si $f$ est croissante et $u_0\le u_1$, la suite est croissante. Un majorant suffit alors pour conclure à sa convergence.
 - Pour une intersection dans l’espace, vérifiez le résultat en le substituant dans les équations des deux objets. Pour un angle entre deux segments, prenez le sommet comme origine des deux vecteurs avant de calculer le produit scalaire.
 - En probabilités, écrivez d’abord l’événement ou la variable dont parle la question. Relisez les conditions d’application de la loi choisie et vérifiez l’ensemble des valeurs sur lesquelles porte l’espérance.
 - Pour travailler le sujet à nouveau, refaites A.3 de l’exercice 2 en distinguant existence, unicité et encadrement. Reprenez ensuite l’exercice 3 en justifiant le lien entre chaque valeur de paramètre et la position du point correspondant.
