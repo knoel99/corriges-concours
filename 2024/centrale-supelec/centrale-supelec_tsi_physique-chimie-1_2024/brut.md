@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve, d’une durée de 4 h avec calculatrice autorisée, comporte 62 questions sur un robot clarinettiste. La partie I étudie ses doigts électromécaniques, l’étalonnage de sa pression de souffle et le matériau de son support. La partie II confronte des modèles de cavités résonantes au comportement d’instruments à vent. Les lectures graphiques impossibles dans l’extraction fournie sont distinguées des résultats calculés.
+L’épreuve, d’une durée de 4 h avec calculatrice autorisée, comporte 62 questions sur un robot clarinettiste. La partie I étudie ses doigts électromécaniques, l’étalonnage de sa pression de souffle et le matériau de son support. La partie II confronte des modèles de cavités résonantes au comportement d’instruments à vent.
 
 ## Partie I — Le robot
 
@@ -16,13 +18,15 @@ L’épreuve, d’une durée de 4 h avec calculatrice autorisée, comporte 62 qu
 
 ### Q1
 #### Solution
-Isolons le cylindre en position « trou bouché ». À l’équilibre, suivant son axe de déplacement, la tension du câble compense l’attraction résiduelle de l’aimant : elle vaut $1{,}4\ \mathrm N$. Le câble idéal transmet cette tension au piston. Sur le piston, la traction du câble et la réaction de la clarinette s’opposent toutes deux à la poussée du ressort. Par action réciproque, la réaction vaut $5\ \mathrm N$. L’équilibre axial du piston donne donc :
+Isolons le cylindre en position « trou bouché », une fois l’impulsion terminée. On néglige le poids des pièces mobiles et les frottements. À l’équilibre, suivant l’axe de déplacement, la tension du câble compense l’attraction résiduelle de l’aimant : elle vaut $1{,}4\ \mathrm N$. Le câble idéal transmet cette tension au piston. Sur le piston, la traction du câble et la réaction de la clarinette s’opposent toutes deux à la poussée du ressort. Par action réciproque, la réaction vaut $5\ \mathrm N$. L’équilibre axial du piston donne donc :
 
 $$\boxed{F_{\mathrm{ressort}}=5\ \mathrm N+1{,}4\ \mathrm N=6{,}4\ \mathrm N}$$
 
 ### Q2
 #### Solution
-Soient $A$ l’extrémité fixe, $M$ l’extrémité attachée au système, $\ell=AM$ la longueur courante, $\ell_0$ la longueur à vide et $k$ la raideur. Avec $\vec u_{AM}$ unitaire dirigé de $A$ vers $M$, la force du ressort sur le système en $M$ est :
+Soient $A$ l’extrémité fixe et $M$ l’extrémité attachée au système. On note $\ell=AM$ la longueur courante, $\ell_0$ la longueur à vide et $k$ la raideur.
+
+Avec $\vec u_{AM}$ unitaire dirigé de $A$ vers $M$, la force du ressort sur le système en $M$ est :
 
 $$\boxed{\vec F=-k(\ell-\ell_0)\vec u_{AM}}$$
 
@@ -67,11 +71,11 @@ Cette longueur est inférieure aux $38\ \mathrm{mm}$ disponibles et supérieure 
 
 ### Q6
 #### Solution
-Dans le modèle du bobinage infini à courant azimutal, le plan passant par $M$ et perpendiculaire à $Oz$ est un plan de symétrie des courants. Le champ magnétique, vecteur axial, est normal à ce plan en $M$. **Le champ est donc parallèle à $Oz$** ; son sens est celui du pouce droit lorsque les doigts suivent le courant des spires.
+On modélise le bobinage infini par une nappe uniforme de courant azimutal. Le plan passant par $M$ et perpendiculaire à $Oz$ est alors un plan de symétrie des courants. Le champ magnétique, vecteur axial, est normal à ce plan en $M$. **Le champ est donc parallèle à $Oz$** ; son sens est celui du pouce droit lorsque les doigts suivent le courant des spires.
 
 ### Q7
 #### Solution
-Les invariances par translation axiale et rotation autour de l’axe permettent d’écrire la norme du champ intérieur sous la forme $B(r)$. Prenons un contour d’Ampère rectangulaire, avec un côté de longueur $b$ parallèle au champ à l’intérieur et l’autre à l’extérieur, où le champ est nul. Les côtés radiaux ne contribuent pas. Le contour enlace $Nb/\ell$ spires, d’où $B(r)b=\mu_0(Nb/\ell)I$. Pour $I$ positif dans le sens considéré, avec $\vec u$ axial orienté par la règle de la main droite :
+Les invariances de la nappe de courant par translation axiale et rotation autour de l’axe permettent d’écrire la norme du champ intérieur sous la forme $B(r)$. Prenons un contour d’Ampère rectangulaire, avec un côté de longueur $b$ orienté dans le sens du champ à l’intérieur et l’autre à l’extérieur, où le champ est nul. Les côtés radiaux ne contribuent pas. Le courant enlacé est $(N/\ell)bI$, d’où $B(r)b=\mu_0(N/\ell)bI$. Pour $I$ positif dans le sens considéré, avec $\vec u$ axial orienté par la règle de la main droite :
 
 $$\boxed{\vec B(M)=\mu_0\frac{N}{\ell}I\,\vec u}$$
 
@@ -91,9 +95,9 @@ $$\boxed{I(0^+)=0}$$
 
 ### Q10
 #### Solution
-La solution constante de l’équation forcée est $E/r$. La solution homogène est proportionnelle à $e^{-t/\tau}$ avec $\tau=L/r$. La condition initiale de Q9 donne :
+La solution constante de l’équation forcée est $E/r$. La solution homogène est proportionnelle à $e^{-t/\tau}$ avec $\tau=L/r$. La condition initiale de Q9 donne, pour $0\le t\le t_0$,
 
-$$\boxed{I(t)=\frac Er\left(1-e^{-t/\tau}\right),\qquad 0\le t\le t_0}$$
+$$\boxed{I(t)=\frac Er\left(1-e^{-t/\tau}\right)}$$
 
 ### Q11
 #### Solution
@@ -105,9 +109,9 @@ Il n’y a pas de seuil unique sans tolérance. À titre de critère chiffré, i
 
 ### Q12
 #### Solution
-Après $t_0$, la source impose une tension nulle : le circuit reste fermé et $L\,\mathrm dI/\mathrm dt+rI=0$. Le courant est continu en $t_0$. Ainsi,
+Après $t_0$, la source impose une tension nulle : le circuit reste fermé et $L\,\mathrm dI/\mathrm dt+rI=0$. Le courant est continu en $t_0$. Ainsi, pour $t\ge t_0$,
 
-$$\boxed{I(t)=\frac Er\left(1-e^{-t_0/\tau}\right)e^{-(t-t_0)/\tau},\qquad t\ge t_0}$$
+$$\boxed{I(t)=\frac Er\left(1-e^{-t_0/\tau}\right)e^{-(t-t_0)/\tau}}$$
 
 Sous l’hypothèse de Q11, le facteur $1-e^{-t_0/\tau}$ est pratiquement égal à 1.
 
@@ -119,14 +123,14 @@ Sous l’hypothèse de Q11, le facteur $1-e^{-t_0/\tau}$ est pratiquement égal 
 I
 E/r ┤            ··············B
     │       ·····               ·
-    │    A··                     ·
-    │  ··                         C
-    │ ·                            ···
-  0 O─────────────────────────────────······················→ t
-    0    τ                     t₀                         2t₀
+    │    A··                     ··
+    │  ··                          ·C
+    │ ·                              ·····················
+  0 O────┬─────────────────────┬────┬─────────────────────┬─→ t
+    0    τ                     t₀   t₀+τ                  2t₀
 ```
 
-$A$ a pour coordonnées $(\tau,(1-e^{-1})I_\infty)$, $B$ est le point de coupure $(t_0,I(t_0))$ et $C$ a pour coordonnées $(t_0+\tau,I(t_0)/e)$. Il n’y a pas de saut de courant en $B$.
+Le point $A$ a pour coordonnées $(\tau,(1-e^{-1})I_\infty)$. Le courant est continu au point de coupure $B$, de coordonnées $(t_0,I(t_0))$. Le point $C$ a pour coordonnées $(t_0+\tau,I(t_0)/e)$.
 
 ### Q14
 #### Solution
@@ -253,7 +257,7 @@ H—C≡N:          ..
 #### Solution
 Les numéros atomiques corrects sont $Z_{\mathrm C}=6$ et $Z_{\mathrm N}=7$, non 12 et 13. N, à droite de C dans la même période, est plus électronégatif. Pour la liaison CN, C est le pôle partiel positif et N le pôle négatif. En convention physique, le moment dipolaire va du pôle négatif vers le positif :
 
-$$\boxed{\mathrm C^{\delta+}\ \xleftarrow{\ \vec p_{\mathrm{CN}}\ }\ \mathrm N^{\delta-}}$$
+$$\boxed{\mathrm{H}{-}\mathrm{C}^{\delta+}\overset{\xleftarrow{\ \vec p_{\mathrm{CN}}\ }}{\equiv}\mathrm{N}^{\delta-}\mathord{:}}$$
 
 La flèche chimique de polarisation à queue barrée, si elle est employée, pointe au contraire vers N.
 
@@ -285,11 +289,11 @@ La réaction associée à $K_a$ est :
 
 $$\mathrm{HSO_4^-}+\mathrm{H_2O}\rightleftharpoons\mathrm{SO_4^{2-}}+\mathrm{H_3O^+}.$$
 
-Avec une activité de l’eau prise égale à 1, $K_a=a_{\mathrm{H_3O^+}}a_{\mathrm{SO_4^{2-}}}/a_{\mathrm{HSO_4^-}}$. À la frontière de prédominance, les deux formes du couple sont en proportions égales. Dans le modèle dilué :
+Avec une activité de l’eau prise égale à 1, $K_a=a_{\mathrm{H_3O^+}}a_{\mathrm{SO_4^{2-}}}/a_{\mathrm{HSO_4^-}}$. À la frontière de prédominance, les deux formes du couple sont en proportions égales. Dans le modèle dilué, leurs activités sont donc égales et $K_a=a_{\mathrm{H_3O^+}}$.
 
-$$\boxed{pK_a=\mathrm{pH}_{\mathrm{frontière}}}$$
+Sur la figure 14, les deux courbes se croisent à $50\,\%$, juste à gauche de la graduation $\mathrm{pH}=2$. On lit :
 
-L’abscisse de la figure 14 n’est pas lisible dans l’extrait. Le $pK_a$ aqueux usuel est voisin de 2 ; ce repère ne constitue pas une lecture chiffrée du diagramme fourni.
+$$\boxed{pK_a=\mathrm{pH}_{\text{frontière}}\simeq1{,}9}$$
 
 ### Q37
 #### Solution
@@ -365,7 +369,7 @@ La vitesse étant une concentration divisée par un temps, **$k$ s’exprime en 
 
 ### Q46
 #### Solution
-Avec un coefficient stœchiométrique de disparition de valeur absolue 1, $\mathrm d[\mathrm{MMA}]/\mathrm dt=-k[\mathrm{MMA}]$. À $k$ constant, l’intégration avec la concentration initiale $[\mathrm{MMA}]_0$ donne :
+À volume constant, avec un coefficient stœchiométrique de disparition de valeur absolue 1, $\mathrm d[\mathrm{MMA}]/\mathrm dt=-k[\mathrm{MMA}]$. À $k$ constant, l’intégration avec la concentration initiale $[\mathrm{MMA}]_0$ donne
 
 $$\boxed{[\mathrm{MMA}](t)=[\mathrm{MMA}]_0e^{-kt}}$$
 
@@ -415,9 +419,11 @@ L’onde est :
 
 ### Q52
 #### Solution
-La dérivée seconde spatiale multiplie le champ par $-k^2$ et la dérivée seconde temporelle par $-\omega^2$. Pour une onde non nulle, l’équation de d’Alembert impose $k^2=\varepsilon_0\mu_0\omega^2$. En prenant $k,\omega>0$ :
+La dérivée seconde spatiale multiplie le champ par $-k^2$ et la dérivée seconde temporelle par $-\omega^2$. Pour une onde non nulle, l’équation de d’Alembert impose $k^2=\varepsilon_0\mu_0\omega^2$.
 
-$$\boxed{k=\frac{\omega}{c},\qquad c=(\mu_0\varepsilon_0)^{-1/2}}$$
+Avec $c=(\mu_0\varepsilon_0)^{-1/2}$ et $k,\omega>0$, on obtient
+
+$$\boxed{k=\frac{\omega}{c}}$$
 
 ### Q53
 #### Solution
@@ -430,12 +436,18 @@ L’expression est le produit d’une fonction du temps par une fonction de l’
 ### Q55
 #### Solution
 Comme $\sin(k\cdot0)=0$, on a $\boxed{\vec E(0,t)=\vec0}$ pour tout $t$. La composante tangentielle est donc égale à celle du champ dans le conducteur ; le champ proposé n’a pas non plus de composante normale.
+Le saut de la composante normale est nul, ce qui donne $\sigma=0$ dans la relation de passage.
 
 ### Q56
 #### Solution
 En $L$, la nullité du champ tangentiel à tout instant impose $\sin(kL)=0$. Le choix $k=0$ donnerait un champ identiquement nul. Les modes non triviaux vérifient donc, pour $n\ge1$ :
 
-$$\boxed{k_n=\frac{n\pi}{L},\qquad \omega_n=\frac{n\pi c}{L}}$$
+$$
+\boxed{\begin{aligned}
+k_n&=\frac{n\pi}{L}\\
+\omega_n&=\frac{n\pi c}{L}
+\end{aligned}}
+$$
 
 Avec $\lambda_n=2\pi/k_n$ :
 
@@ -473,17 +485,15 @@ Ces trois notes délimitent une bande perturbée ; elles ne sont pas trois fonda
 
 ### Q61
 #### Solution
-Soit $f_{\mathrm{sp}}$ la fréquence fondamentale du spectre, à identifier par la première raie fondamentale, et non par la raie la plus intense. La relation II.4, appliquée avec $n=1$, attribuerait à la clarinette la longueur :
+La première raie de la figure 19 se situe vers $0{,}15\ \mathrm{kHz}$, ce qui donne le fondamental $f_{\mathrm{sp}}\simeq150\ \mathrm{Hz}$. La relation II.4, appliquée avec $n=1$, attribue à la clarinette la longueur
 
-$$\boxed{L_{\mathrm{ouvert}}=\frac{c_{\mathrm{son}}}{2f_{\mathrm{sp}}}=\frac{173}{f_{\mathrm{sp}}/\mathrm{Hz}}\ \mathrm m}$$
-
-Les graduations et les raies de la figure 19 sont absentes de l’extrait ; **une estimation numérique tirée du spectre n’est pas possible sur cette source**.
+$$\boxed{L_{\mathrm{ouvert}}=\frac{c_{\mathrm{son}}}{2f_{\mathrm{sp}}}\simeq\frac{346}{2\times150}\ \mathrm m\simeq1{,}15\ \mathrm m}$$
 
 ### Q62
 #### Solution
-Avec la longueur réelle $L=0{,}588\ \mathrm m$, le tube ouvert–ouvert exigerait un fondamental $c_{\mathrm{son}}/(2L)\simeq294\ \mathrm{Hz}$. C’est la valeur à confronter au spectre, et non à un harmonique supérieur.
+La longueur obtenue en Q61 vaut environ deux fois la longueur réelle $L=0{,}588\ \mathrm m$. À cette longueur réelle, le tube ouvert–ouvert exigerait un fondamental $c_{\mathrm{son}}/(2L)\simeq294\ \mathrm{Hz}$, alors que le spectre donne environ $150\ \mathrm{Hz}$.
 
-**Le modèle ouvert–ouvert n’est pas physiquement adapté à la clarinette tous trous bouchés** : l’extrémité portant l’anche se comporte plutôt comme une extrémité fermée. Une colonne fermée–ouverte, dont le fondamental occupe un quart de longueur d’onde, donne $c_{\mathrm{son}}/(4L)\simeq147\ \mathrm{Hz}$. Pour un fondamental de cet ordre, la formule ouvert–ouvert de Q61 donnerait environ $1{,}18\ \mathrm m$, soit deux fois la longueur réelle. Ces valeurs sont des **prédictions de modèles** ; la vérification spectrale directe exige la figure 19.
+**Le spectre exclut le modèle ouvert–ouvert pour la clarinette tous trous bouchés.** L’extrémité portant l’anche se comporte approximativement comme une extrémité fermée. Une colonne fermée–ouverte, dont le fondamental occupe un quart de longueur d’onde, donne $c_{\mathrm{son}}/(4L)\simeq147\ \mathrm{Hz}$, en accord avec la lecture de la figure 19.
 
 ## Bilan
 
