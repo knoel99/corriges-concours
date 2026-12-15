@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La planche comporte deux exercices à présenter dans l’ordre de son choix. La préparation dure 90 minutes et l’interrogation environ 30 minutes. Le sujet recommande 10 à 15 minutes pour l’exposé initial.
