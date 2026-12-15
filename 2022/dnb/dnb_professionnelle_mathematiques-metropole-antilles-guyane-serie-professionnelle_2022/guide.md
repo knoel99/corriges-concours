@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 h et compte cinq exercices de 20 points. L’annexe 1 contient le QCM et l’annexe 2 accueille le diagramme à compléter. Les deux annexes sont à rendre avec la copie.
 
-Le QCM fait réviser les puissances de dix, les statistiques, les équations, les solides et les fréquences. Les exercices suivants partent de données sur les spationautes et les satellites. Ils mobilisent les pourcentages, la lecture de graphiques, un modèle de prix avec forfait, le théorème de Pythagore avec Scratch, puis le théorème de Thalès.
+Le QCM fait réviser les puissances de dix, les statistiques, les équations, les solides et les fréquences. Les exercices 2, 3 et 5 partent de données sur les spationautes et les satellites. L’exercice 4 porte sur un triangle rectangle. Ces quatre exercices mobilisent les pourcentages, la lecture de graphiques, un modèle de prix avec forfait, le théorème de Pythagore avec Scratch, puis le théorème de Thalès.
 
 Les premières questions de calcul offrent des points d’entrée rapides. Le budget demande de distinguer le supplément de la masse totale. Dans le dernier exercice, repérer les alignements sur le schéma aide à écrire les bons rapports. Prévoir quelques minutes pour vérifier les unités et les annexes. Le sujet invite à laisser une trace des recherches, même quand un calcul reste inachevé.
 
@@ -218,17 +220,13 @@ On peut aussi le vérifier avec deux masses supplémentaires positives. Pour 50 
 
 Le prix doit rester inférieur ou égal au budget de 8 000 000 €.
 
-$$15\,000x+4\,500\,000\leq 8\,000\,000$$
+$$8\,000\,000-4\,500\,000=3\,500\,000$$
 
 Après paiement du forfait, il reste 3 500 000 € pour la masse supplémentaire.
 
-$$15\,000x\leq 3\,500\,000$$
+Chaque kilogramme supplémentaire coûte 15 000 €. On divise donc la somme restante par 15 000 pour obtenir le nombre maximal de kilogrammes supplémentaires.
 
-La division par 15 000, qui est positif, conserve le sens de l’inégalité.
-
-$$x\leq\frac{3\,500\,000}{15\,000}$$
-
-$$x\leq\frac{700}{3}$$
+$$\frac{3\,500\,000}{15\,000}=\frac{700}{3}$$
 
 Le maximum du modèle est **$\frac{700}{3}$ kg supplémentaires**, soit environ **233,33 kg**. Pour un nombre entier de kilogrammes, on vérifie le prix de part et d’autre de cette limite.
 
