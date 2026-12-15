@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D-2I2D - 2026 - AC - Station hydro-éolienne de l’île d’El Hierro - Polynésie 2026 · Corrigé guidé
+# Bac technologique STI2D — 2I2D, architecture et construction — Station hydro-éolienne de l’île d’El Hierro, Polynésie 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -110,7 +112,7 @@ L’eau située en hauteur constitue la réserve. En descendant dans la conduite
 | Distribuer | Conduite forcée | Hydraulique |
 | Convertir | Turbine | Mécanique de rotation |
 | Convertir | Alternateur | Électrique |
-| Transmettre | Réseau électrique | Électrique, vers les usagers |
+| Transmettre | Réseau électrique | — |
 
 **Les quatre flèches du DR1** portent donc, dans l’ordre, les énergies potentielle, hydraulique, mécanique et électrique. Le transfert mécanique entre les deux convertisseurs est celui de l’arbre en rotation.
 
@@ -816,7 +818,7 @@ $$
 Pour 9 000 N/m et 5 m, on obtient 28 125 N·m, ce qui correspond à l’arrondi du graphique. Pour les **13 000 N/m** annoncés après B.2, on obtiendrait **40 625 N·m**. Ces deux données décrivent donc des chargements différents.
 
 > [!PIEGE]
-> Le premier diagramme donne un effort en newtons. Les 22 500 N à chaque appui confirment que le chargement simulé totalise 45 000 N sur 5 m.
+> Le premier diagramme donne l’effort tranchant en newtons, de −22 500 N à gauche à +22 500 N à droite. Sa valeur absolue à chaque extrémité donne une réaction d’appui de 22 500 N. Les réactions équilibrent une charge totale de 45 000 N sur 5 m.
 
 ### QB.4
 > [!INDICATION]
