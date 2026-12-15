@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures et comporte 36 questions. La première partie construit en OCaml des flots dont la tête est disponible et la queue différée. Les trois parties suivantes utilisent cette représentation pour estimer un cardinal, combiner des registres à décalage et énumérer des objets combinatoires. On reprend le type du sujet :
@@ -68,7 +70,7 @@ let rec range (a : int) (b : int) : int stream =
 ### Q6
 #### Solution
 
-**Non.** Il n’existe qu’un ensemble dénombrable de programmes OCaml : un code source est un texte fini sur un alphabet fini. En revanche, les suites à valeurs dans les deux seules chaînes `"a"` et `"b"` sont déjà indénombrables, puisqu’elles correspondent aux parties de $\mathbb N$ par les positions de `"a"`. Toutes ne peuvent donc pas être engendrées par un programme. Si le terme de rang $n$ est donné par une fonction totale calculable `sigma`, on peut en revanche former `map sigma integers` avec la fonction de Q11, dans le modèle d’entiers du sujet.
+**Non.** Il n’existe qu’un ensemble dénombrable de programmes OCaml : un code source est un texte fini sur un alphabet fini. En revanche, les suites à valeurs dans les deux seules chaînes `"a"` et `"b"` sont déjà indénombrables. Si on numérote ces suites, on peut en construire une qui, à chaque rang $n$, choisit la chaîne différente de celle au même rang dans la suite numéro $n$. Elle échappe à la numérotation. Toutes ne peuvent donc pas être engendrées par un programme. Si le terme de rang $n$ est donné par une fonction totale calculable `sigma`, on peut en revanche former `map sigma integers` avec la fonction de Q11, dans le modèle d’entiers du sujet.
 
 **1.3. Quelques manipulations de base des flots de données**
 
@@ -204,8 +206,8 @@ Si `x` termine sans erreur, il existe un budget $n$ strictement supérieur à so
 ```ocaml
 let rec ffs (h : int) : int =
   if h = 0 then 63
-  else if (h land 1) = 1 then 1
-  else 1 + ffs (h lsr 1)
+  else if h mod 2 = 1 then 1
+  else 1 + ffs (h / 2)
 ```
 
 Pour $h>0$, le résultat est un plus le nombre de zéros terminaux de l’écriture binaire.
@@ -225,10 +227,21 @@ Flajolet-Martin ne retient qu’un maximum entre 0 et 63 ; `iter` est récursive
 ```ocaml
 let harmonic_mean (z : float array) : float =
   let n = Array.length z in
-  if n = 0 then invalid_arg "harmonic_mean";
-  let somme = Array.fold_left (fun acc x -> acc +. 1. /. x) 0. z in
-  float_of_int n /. somme
+  if n = 0 then failwith "harmonic_mean";
+  let minimum = ref z.(0) in
+  let maximum = ref z.(0) in
+  for i = 1 to n - 1 do
+    minimum := min !minimum z.(i);
+    maximum := max !maximum z.(i)
+  done;
+  let somme = ref 0. in
+  for i = 0 to n - 1 do
+    somme := !somme +. !minimum /. z.(i)
+  done;
+  min !maximum (!minimum *. (float_of_int n /. !somme))
 ```
+
+Multiplier le numérateur et le dénominateur par le plus petit terme donne la même moyenne et évite de calculer l’inverse d’un flottant très petit. La moyenne est au plus égale au maximum, qui sert de borne en cas d’arrondi.
 
 ### Q21
 #### Solution
@@ -255,7 +268,9 @@ let mean_estimate (r : int array) : float =
 
 Avec `alpha16 = 0.6731`, c’est bien l’estimateur demandé :
 
-$$\boxed{\widehat{s}=\frac{\alpha_{16}\,m^2}{\displaystyle\sum_{i=0}^{m-1}2^{-r_i}}}$$
+$$
+\boxed{\widehat{s}=\frac{\alpha_{16}\,m^2}{\displaystyle\sum_{i=0}^{m-1}2^{-r_i}}}
+$$
 
 ### Q23
 #### Solution
@@ -322,9 +337,13 @@ $$
 ### Q26
 #### Solution
 
-Pour toute valeur $x$, la formule $X(x,x)$ a la valeur de $x\land\neg x$, donc $F$. Pour toute valeur $y$, $X(F,y)$ a la valeur de $y$. Ainsi :
+Pour toute valeur $x$, les deux disjonctions de $X(x,x)$ imposent simultanément $x$ et sa négation. On obtient donc la valeur $F$.
 
-$$\boxed{(x\oplus x)\oplus y=y}$$
+Dans $X(F,y)$, la première disjonction vaut $y$ et la seconde est vraie. Ainsi :
+
+$$
+\boxed{(x\oplus x)\oplus y=y}
+$$
 
 Les deux fonctions sont égales sur tout $\mathbb B^2$.
 
@@ -334,18 +353,28 @@ Les deux fonctions sont égales sur tout $\mathbb B^2$.
 ```ocaml
 let lfsr (g : bool array) (c : int list) : bool stream =
   let m = Array.length g in
+  let rec somme s acc = function
+    | [] -> acc
+    | i :: indices -> somme s (acc <> s.(i)) indices
+  in
   let rec produire s =
     Cons (s.(0), fun () ->
-      let b = List.fold_left (fun acc i -> acc <> s.(i)) false c in
+      let b = somme s false c in
       let suivant =
         Array.init m (fun i -> if i = m - 1 then b else s.(i + 1))
       in
       produire suivant)
   in
-  produire (Array.copy g)
+  if m = 0 then
+    let rec zeros = Cons (false, fun () -> zeros) in
+    zeros
+  else
+    produire (Array.copy g)
 ```
 
 Au rang $n$, `s` contient les bits de $b_n$ à $b_{n+m-1}$. L’inégalité de deux booléens réalise leur XOR ; `false` est le neutre, y compris pour une connexion vide.
+
+Si $m=0$, la connexion est nécessairement vide et la récurrence impose directement $b_n=F$ pour tout $n$.
 
 ### Q28
 #### Solution
@@ -387,9 +416,17 @@ Que le dernier exposant répété `(1)` dans la formule transmise soit lu litté
 
 Prenons pour terminaux $a,b$, pour seul non-terminal et axiome $S$, et pour productions :
 
-$$\boxed{S\longrightarrow\varepsilon\ \mid\ aSbS}$$
+$$
+\boxed{S\longrightarrow\varepsilon\ \mid\ aSbS}
+$$
 
-La tête du flot est $\varepsilon$. Si $x,y$ sont émis, Q14 garantit que le couple apparaît dans le produit : $axby$ est donc émis. Une induction sur l’arbre de dérivation donne $L(G)\subseteq D$. Réciproquement, tout mot émis autre que $\varepsilon$ vient de deux mots émis strictement plus courts par la construction $axby$. Une récurrence sur la longueur donne $D\subseteq L(G)$.
+Le produit de Q14 n’utilise que les têtes de ses sources au rang zéro. Pour atteindre un rang $j>0$, il avance d’un rang dans chaque source pour former les deux branches de sa queue. Atteindre le rang $j-1$ de leur entrelacement requiert au plus $j-1$ avancées dans chacune des branches. Par récurrence sur $j$, le produit n’utilise donc aucun maillon source de rang supérieur à $j$.
+
+La tête de `dyck` est $\varepsilon$. Pour accéder à son maillon de rang $n>0$, on accède au rang $n-1$ du produit de `dyck` par lui-même. Seuls des maillons de rang strictement inférieur à $n$ sont requis, ce qui établit par récurrence que chacun est accessible.
+
+Si $x$ et $y$ sont émis, Q14 garantit que leur couple apparaît dans le produit. Le mot $axby$ est donc émis. Une induction sur l’arbre de dérivation donne $L(G)\subseteq D$.
+
+Réciproquement, à part le mot vide, tout mot émis est de la forme $axby$ avec $x$ et $y$ émis et strictement plus courts. Une récurrence sur la longueur donne $D\subseteq L(G)$.
 
 ### Q31
 #### Solution
@@ -405,17 +442,24 @@ Ainsi, dans un mot non vide, **le premier retour à zéro fixe l’unique coupur
 
 $A(1)=1$. Pour $k\ge 2$, les $k$ tours effectuent chacun un appel de taille $k-1$, sans affichage supplémentaire. Ainsi $A(k)=kA(k-1)$, d’où :
 
-$$\boxed{A(k)=k!\quad(k\ge 1)}$$
+$$
+\boxed{A(k)=k!}
+$$
 
-Pris à la lettre pour $k=0$, le pseudo-code exécute une boucle vide et n’affiche rien.
+Cette formule vaut pour $k\ge 1$. Pour $k\le 0$, le pseudo-code exécute une boucle vide, donc $A(k)=0$.
 
 ### Q33
 #### Solution
 
 Raisonnons par récurrence. À $k=1$, l’affichage ne modifie rien. Dans tous les cas, les cases d’indice au moins $k$ ne sont pas touchées. Notons $a_0,\ldots,a_{k-1}$ le préfixe initial.
 
-- **$k$ pair.** Par hypothèse de récurrence, chaque sous-appel, de taille impaire, restitue son préfixe inchangé. Restent les échanges successifs de la case $k-1$ avec les cases $0,1,\ldots,k-1$. La case 0 reçoit $a_{k-1}$ ; chaque case $i$ de 1 à $k-2$ reçoit $a_{i-1}$ ; la dernière garde $a_{k-2}$ après l’ultime échange avec elle-même. C’est la rotation à droite annoncée.
-- **$k$ impair, $k>1$.** À chaque tour, le sous-appel fait tourner à droite les $k-1$ premières cases. Sur un préfixe courant $(v_0,\ldots,v_{k-1})$, il place $v_{k-2}$ en tête. L’échange de la tête avec la dernière case achève la rotation à droite des **$k$** cases, donnant $(v_{k-1},v_0,\ldots,v_{k-2})$. Les $k$ tours effectuent $k$ telles rotations, donc rendent le tableau inchangé.
+- **$k$ pair.** Par hypothèse de récurrence, chaque sous-appel, de taille impaire, restitue son préfixe inchangé. Restent les échanges successifs de la dernière case avec les cases $0,1,\ldots,k-1$.
+
+  La case 0 reçoit $a_{k-1}$. Chaque case $i$ de 1 à $k-2$ reçoit $a_{i-1}$. La dernière garde $a_{k-2}$ après l’ultime échange avec elle-même. C’est la rotation à droite annoncée.
+
+- **$k$ impair supérieur à 1.** À chaque tour, le sous-appel fait tourner à droite les $k-1$ premières cases. Sur un préfixe courant $(v_0,\ldots,v_{k-1})$, il place $v_{k-2}$ en tête.
+
+  L’échange des extrémités achève la rotation à droite du préfixe entier et donne $(v_{k-1},v_0,\ldots,v_{k-2})$. Après $k$ telles rotations, le tableau est inchangé.
 
 Ceci établit **$P(k)$ pour tout $k\ge 1$**.
 
@@ -430,6 +474,8 @@ D’après le détail des tours de Q33, les étiquettes en dernière position **
 - pour $k$ impair supérieur à 1 : $a_{k-1},a_{k-2},\ldots,a_0$.
 
 Chaque étiquette occupe donc cette position pour exactement un sous-appel. On obtient **toutes les permutations des $k$ cases, exactement une fois chacune**, sans modifier le suffixe. Des cases de valeurs égales peuvent donner des affichages identiques.
+
+Pour $k=0$, la permutation du préfixe vide laisserait le tableau entier inchangé. Le pseudo-code n’effectue aucun affichage dans ce cas.
 
 ### Q35
 #### Solution
@@ -466,12 +512,16 @@ let permstream_of_array (t : 'a array) : 'a array stream =
         else
           reprendre a reste
   in
-  emettre (Array.copy t) (descendre (Array.length t) [])
+  let n = Array.length t in
+  if n = 0 then Nil
+  else emettre (Array.copy t) (descendre n [])
 ```
 
 `descendre` suit les premiers sous-appels jusqu’à un affichage. `reprendre` effectue le pivot, **même au dernier tour**, puis descend dans le sous-appel suivant ou remonte d’un niveau. L’ordre est donc celui du pseudo-code.
 
-Le tableau rendu et le tableau de reprise sont des copies distinctes de l’état privé. Une même queue peut être redemandée sans déplacer son point de départ. Pour $n$ cases, l’espace de travail est **$O(n)$** en parcours séquentiel sans conservation des sorties passées ; on ne construit pas les $n!$ permutations à l’avance. Pour $n=0$, on fournit l’unique permutation vide, extension naturelle du cas de base ; pour reproduire strictement l’absence d’affichage de `Heap(0,t)`, il suffit de renvoyer `Nil` dans ce cas.
+Le tableau rendu et le tableau de reprise sont des copies distinctes de l’état privé. Une même queue peut être redemandée sans déplacer son point de départ. Pour $n$ cases, l’espace de travail est **$O(n)$** en parcours séquentiel sans conservation des sorties passées ; on ne construit pas les $n!$ permutations à l’avance.
+
+Pour $n=0$, le code reproduit l’absence d’affichage de `Heap(0,t)`. Si l’on veut énumérer aussi l’unique permutation vide, on peut remplacer cette branche par `Cons ([||], fun () -> Nil)`.
 
 ## Bilan
 

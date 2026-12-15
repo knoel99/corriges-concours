@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème part d’une question propre à un langage strict : comment livrer la tête d’une suite alors que le calcul de sa queue n’est pas terminé ? La réponse consiste à stocker dans chaque maillon **une fonction qui produira la queue**, plutôt que la queue elle-même. Les 36 questions exploitent ensuite cette distinction entre une valeur et un calcul.
@@ -184,7 +186,7 @@ let rec iter (f : 'a -> unit) (t : int) (u : 'a stream) : unit =
         if t > 1 then iter f (t - 1) (suite ())
 ```
 
-Si `t <= 0`, le `if` sans `else` ne fait rien et rend `()`. Sinon, un `Nil` met immédiatement fin au parcours. Devant un `Cons`, l’effet `f x` a lieu **avant** les effets sur les termes suivants. Une fois cet effet réalisé, on ne demande une queue que s’il reste réellement un terme à traiter.
+Si `t <= 0`, le `if` sans `else` ne fait rien et rend `()`. Sinon, un `Nil` met immédiatement fin au parcours. Devant un `Cons`, l’effet `f x` a lieu **avant** les effets sur les termes suivants. Une fois cet effet réalisé, on demande la queue seulement si le budget permet encore de traiter une valeur. La queue peut alors révéler que le flot est épuisé.
 
 > [!METHODE]
 > Un budget de lecture compte les valeurs demandées, pas les appels à `tl`. En particulier, lire une valeur d’un flot non vide ne requiert aucun appel à `tl`. L’appel récursif de cette version est terminal.
@@ -332,13 +334,13 @@ Le cardinal demandé est le nombre de **valeurs distinctes**, pas le nombre de t
 
 #### Solution
 
-Un entier impair a son premier bit activé en position 1. Un entier pair non nul se termine par un zéro : la position cherchée est une unité plus grande que pour cet entier décalé d’un cran vers la droite. On traite zéro par la convention du sujet.
+Un entier impair a son premier bit activé en position 1. Pour un entier pair non nul, la division entière par 2 enlève le zéro terminal, ce qui réduit d’une unité la position cherchée. On traite zéro par la convention du sujet.
 
 ```ocaml
 let rec ffs (h : int) : int =
   if h = 0 then 63
-  else if (h land 1) = 1 then 1
-  else 1 + ffs (h lsr 1)
+  else if h mod 2 = 1 then 1
+  else 1 + ffs (h / 2)
 ```
 
 Par exemple, 8 donne successivement 4, 2 puis 1 : trois zéros ont été supprimés, le résultat est donc 4. Sur des hachés de 62 bits, le nombre d’appels est borné par une constante.
@@ -368,17 +370,26 @@ On ne compte ici ni la représentation initiale du flot ni la taille variable de
 
 #### Solution
 
-Pour $n>0$ valeurs strictement positives, la moyenne harmonique est $n$ divisé par la somme des inverses :
+Pour $n>0$ valeurs strictement positives, la moyenne harmonique est $n$ divisé par la somme des inverses. Pour éviter qu’un inverse déborde, on multiplie le numérateur et le dénominateur par le plus petit terme. Chaque quotient ajouté est alors au plus égal à 1.
 
 ```ocaml
 let harmonic_mean (z : float array) : float =
   let n = Array.length z in
-  if n = 0 then invalid_arg "harmonic_mean";
-  let somme = Array.fold_left (fun acc x -> acc +. 1. /. x) 0. z in
-  float_of_int n /. somme
+  if n = 0 then failwith "harmonic_mean";
+  let minimum = ref z.(0) in
+  let maximum = ref z.(0) in
+  for i = 1 to n - 1 do
+    minimum := min !minimum z.(i);
+    maximum := max !maximum z.(i)
+  done;
+  let somme = ref 0. in
+  for i = 0 to n - 1 do
+    somme := !somme +. !minimum /. z.(i)
+  done;
+  min !maximum (!minimum *. (float_of_int n /. !somme))
 ```
 
-Après le traitement de $j$ cases, `somme` en cours d’accumulation vaut la somme de leurs $j$ inverses. L’accumulation commence donc à `0.`, et non à `1.`. Le cas vide ne définit pas une moyenne ; dans l’application suivante, le tableau aura 16 cases.
+Après le traitement de $j$ cases, `somme` contient la somme des $j$ quotients calculés. Le terme minimal contribue exactement 1, donc la somme complète est strictement positive. Comme la moyenne est au plus égale au plus grand terme, le dernier `min` évite qu’un arrondi fasse dépasser cette borne. Le cas vide ne définit pas une moyenne. Dans l’application suivante, le tableau aura 16 cases.
 
 ### Q21
 > [!INDICATION]
@@ -532,9 +543,13 @@ $$
 
 Les deux séquents admis assurent, par correction des règles, que les deux formules ont la même valeur dans toute valuation : la vérité de chacune entraîne celle de l’autre.
 
-On peut le vérifier sans arbre supplémentaire. $X(x,x)$ demande que $x$ ou $x$ soit vrai, mais aussi que $\neg x$ ou $\neg x$ soit vrai. Les deux exigences sont incompatibles, donc $x\oplus x=F$. Avec $F$ comme premier argument, la première disjonction de $X(F,y)$ a la valeur de $y$, tandis que la seconde est vraie. D’où l’identité **pour tous les couples** :
+On peut le vérifier sans arbre supplémentaire. Dans $X(x,x)$, la première disjonction impose $x$ et la seconde impose sa négation. Les deux exigences sont incompatibles, donc $x\oplus x=F$.
 
-$$\boxed{(x\oplus x)\oplus y=y}$$
+Dans $X(F,y)$, la première disjonction a la valeur de $y$ et la seconde est vraie. D’où l’identité **pour tous les couples** :
+
+$$
+\boxed{(x\oplus x)\oplus y=y}
+$$
 
 ### Q27
 > [!INDICATION]
@@ -550,18 +565,28 @@ L’invariant est le suivant : en entrant dans `produire s` au rang $n$, la case
 ```ocaml
 let lfsr (g : bool array) (c : int list) : bool stream =
   let m = Array.length g in
+  let rec somme s acc = function
+    | [] -> acc
+    | i :: indices -> somme s (acc <> s.(i)) indices
+  in
   let rec produire s =
     Cons (s.(0), fun () ->
-      let b = List.fold_left (fun acc i -> acc <> s.(i)) false c in
+      let b = somme s false c in
       let suivant =
         Array.init m (fun i -> if i = m - 1 then b else s.(i + 1))
       in
       produire suivant)
   in
-  produire (Array.copy g)
+  if m = 0 then
+    let rec zeros = Cons (false, fun () -> zeros) in
+    zeros
+  else
+    produire (Array.copy g)
 ```
 
-Sur des booléens, `<>` réalise le XOR. Le pli commence à `false`, qui est aussi le résultat pour `c = []`. Le premier tableau vérifie l’invariant par définition du germe ; le tableau `suivant` contient alors les bits de $b_{n+1}$ à $b_{n+m}$, ce qui prouve la conservation de l’invariant.
+Sur des booléens, `<>` réalise le XOR. La somme commence à `false`, qui est aussi le résultat pour `c = []`. Le premier tableau vérifie l’invariant par définition du germe ; le tableau `suivant` contient alors les bits de $b_{n+1}$ à $b_{n+m}$, ce qui prouve la conservation de l’invariant.
+
+Pour un germe vide, la connexion est vide. La récurrence impose alors $b_n=F$ à tout rang, ce que fournit `zeros`.
 
 Les tableaux successifs ne sont pas modifiés après leur création. Demander deux fois la queue d’un même maillon repart ainsi du même état. Un seul tableau mutable partagé par toutes les queues ne donnerait pas cette garantie sans précaution supplémentaire.
 
@@ -620,9 +645,13 @@ La deuxième ligne utilise l’associativité ; la dernière, Q26. **Bob récup�
 
 La première valeur est la chaîne vide. Les suivantes sont produites par `f`, qui encadre le premier mot par `a` et `b` puis lui accole le second. La grammaire a donc pour seul non-terminal et axiome $S$, pour alphabet terminal $\{a,b\}$ et pour règles :
 
-$$\boxed{S\longrightarrow\varepsilon\ \mid\ aSbS}$$
+$$
+\boxed{S\longrightarrow\varepsilon\ \mid\ aSbS}
+$$
 
-La définition du flot est productive : le rang 0 est immédiatement disponible. Pour produire un couple de rang $j$, le produit de Q14 ne demande pas d’indice supérieur à $j$ dans ses sources : sa tête ne demande que les têtes, et chaque descente dans la queue décale d’au plus un rang avant l’entrelacement. Ainsi, pour le rang $n>0$ de `dyck`, on utilise le rang $n-1$ du produit, qui ne requiert que des rangs antérieurs de `dyck`.
+Le rang 0 de `dyck` est immédiatement disponible. Pour ses rangs suivants, on borne par récurrence les rangs des maillons que le produit de Q14 demande à ses sources. Sa tête ne demande que les têtes. Pour son rang $j>0$, former les deux branches de sa queue avance d’un rang dans chaque source. Ensuite, obtenir le rang $j-1$ de l’entrelacement demande au plus $j-1$ avancées dans chaque branche. La borne par récurrence sur la branche récursive, et le fait que `map` avance d’un seul maillon à la fois dans l’autre, donnent un rang maximal de $j$ dans les sources.
+
+Ainsi, pour le rang $n>0$ de `dyck`, on utilise le rang $n-1$ du produit, qui ne requiert que des rangs antérieurs de `dyck`. Par récurrence, chaque maillon est donc accessible.
 
 Vérifions ensuite les deux inclusions :
 
@@ -657,9 +686,11 @@ Pour le flot, on raisonne également par longueur. La chaîne vide apparaît à 
 
 Il y a un affichage uniquement au cas de base : $A(1)=1$. Pour $k\ge 2$, la boucle va de 0 à $k-1$ **inclus**, donc crée $k$ sous-appels de taille $k-1$. Aucun pivot n’affiche. On obtient :
 
-$$A(k)=kA(k-1).$$
+$$
+A(k)=kA(k-1).
+$$
 
-L’itération de cette récurrence donne **$A(k)=k!$ pour $k\ge1$**. Par exemple, `Heap(3,t)` fait trois appels de taille 2, qui affichent deux fois chacun. Si on lance littéralement le pseudo-code avec $k=0$, la boucle est vide, donc le nombre d’affichages est 0 et non $0!$.
+L’itération de cette récurrence donne **$A(k)=k!$ pour $k\ge1$**. Par exemple, `Heap(3,t)` fait trois appels de taille 2, qui affichent deux fois chacun. Pour $k\le 0$, la boucle est vide, donc le nombre d’affichages est nul.
 
 ### Q33
 > [!INDICATION]
@@ -682,7 +713,9 @@ On a bien obtenu $(a_{k-1},a_0,\ldots,a_{k-2})$, une rotation à droite.
 
 **Taille impaire supérieure à 1.** Regardons cette fois un seul tour sur un préfixe courant $(v_0,\ldots,v_{k-1})$. Le sous-appel, de taille paire, produit la rotation des $k-1$ premières cases. Juste avant le pivot, le préfixe est :
 
-$$(v_{k-2},v_0,\ldots,v_{k-3},v_{k-1}).$$
+$$
+(v_{k-2},v_0,\ldots,v_{k-3},v_{k-1}).
+$$
 
 Le pivot échange les deux extrémités. On obtient $(v_{k-1},v_0,\ldots,v_{k-2})$ : **un seul tour** a donc réalisé une rotation à droite sur $k$ cases. Les $k$ tours en réalisent $k$, ce qui ramène chaque case à sa place. La récurrence est établie.
 
@@ -703,6 +736,8 @@ Pour traiter aussi les tableaux contenant des doublons, imaginons que chaque cas
 - Si $k$ est impair, chaque tour complet est une rotation à droite, d’après Q33. Les dernières valeurs en début de tour sont donc $a_{k-1},a_{k-2},\ldots,a_0$.
 
 La réponse est oui dans les deux cas. Chaque permutation a une unique dernière étiquette : elle appartient au groupe d’affichages d’un seul sous-appel, où elle apparaît par récurrence. Cela donne exactement toutes les permutations de positions et le suffixe reste inchangé. En oubliant les étiquettes, deux sorties peuvent coïncider si les valeurs initiales ne sont pas distinctes.
+
+La propriété s’applique à $k\ge 1$. Pour $k=0$, l’unique permutation du préfixe vide laisserait le tableau inchangé. Or, comme en Q32, le pseudo-code n’affiche aucun tableau à cette taille.
 
 > [!METHODE]
 > Compter $k!$ affichages n’aurait pas suffi : un algorithme pourrait afficher $k!$ fois le même tableau. La partition par dernière étiquette donne ici l’argument d’exhaustivité manquant.
@@ -762,7 +797,9 @@ let permstream_of_array (t : 'a array) : 'a array stream =
         else
           reprendre a reste
   in
-  emettre (Array.copy t) (descendre (Array.length t) [])
+  let n = Array.length t in
+  if n = 0 then Nil
+  else emettre (Array.copy t) (descendre n [])
 ```
 
 **Vérification de l’ordre.** Pour trois étiquettes `a`, `b`, `c`, la première feuille correspond à la pile `[(2,0); (3,0)]` et émet `abc`. Le pivot `(2,0)` conduit à `bac`. Après sa feuille, on exécute le dernier pivot du niveau 2, puis le pivot du niveau 3 : la nouvelle descente commence par `cab`. La suite complète est `abc`, `bac`, `cab`, `acb`, `bca`, `cba`. Plus généralement, les cadres décrivent exactement les instructions restant à exécuter à une feuille du pseudo-code ; ils assurent donc l’ordre demandé à chaque reprise.
@@ -771,7 +808,7 @@ let permstream_of_array (t : 'a array) : 'a array stream =
 
 **Coût.** Pour $n$ cases, la pile comporte au plus $n-1$ cadres si $n\ge1$. La transition parcourt au plus $O(n)$ cadres et copie un tableau de taille $n$. En lecture séquentielle, l’espace de travail est **linéaire en $n$**, en plus des sorties que le lecteur choisit de conserver. Le nombre total de tableaux produits est factoriel, mais ils ne sont jamais tous préconstruits.
 
-Pour le tableau vide, le code rend un flot à un élément, le tableau vide : c’est l’unique permutation de zéro case. Si l’on privilégie la reproduction littérale de `Heap(0,t)` plutôt que cette extension combinatoire, on traite `Array.length t = 0` séparément en rendant `Nil`.
+Pour le tableau vide, `Heap(0,t)` n’affiche rien et le code rend `Nil`. Si l’on veut énumérer l’unique permutation de zéro case, on peut remplacer cette branche par `Cons ([||], fun () -> Nil)`.
 
 ## Bilan
 
