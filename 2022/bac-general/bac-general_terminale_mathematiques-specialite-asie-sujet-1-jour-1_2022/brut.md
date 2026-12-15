@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois des quatre exercices. Chaque exercice est noté sur 7 points et le total est ramené sur 20. Le sujet autorise les calculatrices en mode examen actif et les calculatrices sans mémoire de type collège. L’annexe de la page 9 est à rendre avec la copie.
@@ -144,7 +146,7 @@ $$\boxed{u_{n+1}=0{,}9u_n+0{,}25}$$
 
 Au rang $0$, on a $u_0=1$ et $u_1=1{,}15$. Donc $u_0\le u_1<5$.
 
-Supposons $u_n\le u_{n+1}<5$ pour un entier naturel $n$. La fonction $x\mapsto0{,}9x+0{,}25$ est croissante. En l’appliquant aux deux termes de la première inégalité, on obtient
+Supposons $u_n\le u_{n+1}<5$ pour un entier naturel $n$. La fonction $x\mapsto0{,}9x+0{,}25$ est strictement croissante. En l’appliquant aux deux termes de la première inégalité, on obtient
 
 $$u_{n+1}\le u_{n+2}$$
 
@@ -298,7 +300,7 @@ Le vecteur $\overrightarrow{PQ}$ est non nul et sa première coordonnée vaut 0,
 
 #### Solution
 
-Dans le repère orthonormé, les produits scalaires s’obtiennent en multipliant les coordonnées de même rang.
+Dans le repère orthonormé, les produits scalaires s’obtiennent en additionnant les produits des coordonnées de même rang.
 
 $$\vec u\cdot\overrightarrow{PQ}=2\times0+1\times2-1\times2$$
 
@@ -422,7 +424,9 @@ Le domaine $\mathbb R$ est symétrique par rapport à 0. Pour tout $x\in\mathbb 
 
 #### Solution
 
-Lorsque $x$ tend vers $+\infty$ ou vers $-\infty$, le terme $x^2+1$ tend vers $+\infty$. Le logarithme tend vers $+\infty$ en $+\infty$ et l’ajout de la constante $3-\ln(2)$ conserve cette limite.
+Lorsque $x$ tend vers $+\infty$ ou vers $-\infty$, le terme $x^2+1$ tend vers $+\infty$.
+
+Le logarithme tend vers $+\infty$ en $+\infty$ et l’ajout de la constante $3-\ln(2)$ conserve cette limite.
 
 $$\boxed{\lim_{x\to-\infty}f(x)=+\infty}$$
 
@@ -438,10 +442,13 @@ $$\boxed{f'(x)=\frac{2x}{x^2+1}}$$
 
 Le dénominateur est strictement positif. Ainsi $f'(x)$ a le signe de $x$ et s’annule en 0. La fonction est strictement décroissante sur $]-\infty;0]$ et strictement croissante sur $[0;+\infty[$. Son minimum est atteint en 0 et vaut $f(0)=3-\ln(2)$.
 
-| $x$ | $-\infty$ | | $0$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $-$ | $0$ | $+$ | |
-| $f(x)$ | $+\infty$ | $\searrow$ | $3-\ln(2)$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & 0 & & +\infty \\ \hline
+f'(x) & & - & 0 & + & \\ \hline
+f(x) & +\infty & \searrow & 3-\ln(2) & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q4
 
