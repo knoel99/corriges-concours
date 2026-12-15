@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 20 mars 2023 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat indique sur sa copie laquelle des deux options il traite.
@@ -27,7 +29,7 @@ Prenez une dizaine de minutes pour parcourir les deux options et identifier les 
 
 #### Solution
 
-**L’action collective** est une action concertée d’individus ou de groupes qui défendent une cause ou des intérêts communs. L’engagement politique est plus large. Il inclut des actes individuels comme le vote, tandis que l’organisation d’une campagne électorale peut relever de l’action collective. La participation associative peut aussi prendre un caractère politique lorsqu’elle vise à faire reconnaître une cause ou infléchir une décision.
+**L’action collective** est une action concertée d’individus ou de groupes qui défendent une cause ou des intérêts communs. Des bénévoles qui organisent ensemble un tournoi sportif mènent une action collective sans nécessairement s’engager en politique. L’engagement politique inclut des actes individuels comme le vote, tandis que l’organisation d’une campagne électorale peut relever de l’action collective. La participation associative peut aussi prendre un caractère politique lorsqu’elle vise à faire reconnaître une cause ou infléchir une décision.
 
 **Les sociétés démocratiques** donnent un cadre à ces mobilisations. Les libertés d’expression, de réunion et d’association permettent notamment aux groupes de se former et de publiciser leurs revendications. Le dossier autorise des comparaisons dans la durée pour la France et apporte, avec les États-Unis, un exemple de lutte minoritaire. Le point de départ retenu est l’après-guerre, période à partir de laquelle le document 1 mesure la syndicalisation des salariés en France métropolitaine.
 
@@ -70,7 +72,7 @@ Le premier mouvement établit l’évolution du cadre syndical et des conflits d
 
 #### Solution
 
-- **II.1 — Les associations offrent des cadres pour s’investir dans des causes variées.** Chez les 18–30 ans bénévoles au sein d’une organisation, l’environnement est cité par 11 % en 2017, 12 % en 2019 et 16 % en 2021 (document 4). Le sport demeure le domaine le plus cité en 2021, avec 31 %. La lutte contre les discriminations l’est par 13 % et la solidarité par 17 %. Ces chiffres montrent la coexistence de plusieurs engagements. Lorsqu’une association fait de la protection de l’environnement une revendication adressée aux pouvoirs publics, elle donne une portée politique à l’engagement de ses membres.
+- **II.1 — Les associations offrent des cadres pour s’investir dans des causes variées.** Chez les 18–30 ans bénévoles au sein d’une organisation, l’environnement est cité par 11 % en 2017, 12 % en 2019 et 16 % en 2021 (document 4). Le sport demeure le domaine le plus cité en 2021, avec 31 %. Parmi ces bénévoles, 13 % citent la lutte contre les discriminations et 17 % la rubrique « Le domaine social, la solidarité ». Ces chiffres montrent la coexistence de plusieurs engagements. Lorsqu’une association fait de la protection de l’environnement une revendication adressée aux pouvoirs publics, elle donne une portée politique à l’engagement de ses membres.
 - **II.2 — Les luttes minoritaires fédèrent des militants et des organisations.** En juillet 2013 aux États-Unis, l’acquittement de George Zimmerman dans l’affaire Trayvon Martin suscite une mobilisation. Alicia Garza, Patrisse Cullors et Opal Tometi contribuent à lui donner un signe de ralliement en lançant le mot-dièse #BlackLivesMatter (document 2). La mobilisation d’organisations existantes et la création de nouvelles structures prolongent une histoire de luttes pour les droits civiques. Le mouvement donne une visibilité collective à la dénonciation du racisme et des violences institutionnelles.
 - *Transition.* Le cas de Black Lives Matter invite également à examiner les moyens qui relient des acteurs dispersés et donnent une audience publique à leurs revendications.
 
@@ -184,7 +186,7 @@ Une entreprise qui finance la recherche et développement engage des coûts avan
 
 Une innovation de procédé qui permet de produire plus avec des quantités données de travail et de capital augmente la productivité globale des facteurs. Si elle se diffuse, elle soutient la progression de la production. Une innovation de produit peut aussi ouvrir de nouveaux débouchés. **La protection des droits de propriété contribue ainsi à la croissance en encourageant l’investissement et l’innovation.**
 
-Dans le document, l’indice du PIB par habitant passe de 100 en 2011 à environ 116 en 2019, tandis que celui du nombre de brevets passe de 100 à environ 108. Cette hausse d’ensemble des deux séries permet d’illustrer la réponse. Entre 2018 et 2019, le nombre de brevets se replie tandis que le PIB par habitant continue d’augmenter. Le graphique donne des trajectoires d’indices. Pour mesurer l’effet de la protection juridique sur la croissance, il faudrait isoler cette protection des autres déterminants de l’investissement, de l’innovation et de la production.
+Au Royaume-Uni, l’indice du PIB par habitant passe de 100 en 2011 à environ 116 en 2019, tandis que celui du nombre de brevets passe de 100 à environ 108. Cette hausse d’ensemble des deux séries permet d’illustrer la réponse. Entre 2018 et 2019, le nombre de brevets se replie tandis que le PIB par habitant continue d’augmenter. Le graphique donne des trajectoires d’indices. Pour mesurer l’effet de la protection juridique sur la croissance, il faudrait isoler cette protection des autres déterminants de l’investissement, de l’innovation et de la production.
 
 > [!METHODE]
 > Organisez la réponse autour de trois liens. La protection modifie le rendement attendu de la recherche. La recherche peut déboucher sur des innovations. Les innovations améliorent les procédés ou transforment l’offre de produits. Ajoutez ensuite un constat chiffré, avec son pays et ses dates.
@@ -239,7 +241,7 @@ Le plan proposé suit trois mécanismes. Il distingue d’abord deux façons de 
 ##### Solution
 
 - **II.1 — La différenciation verticale répond à des demandes de qualité différentes.** Les acheteurs arbitrent entre le prix et les caractéristiques qu’ils associent à la qualité, comme les performances, la finition ou les services. Deux pays industrialisés peuvent se spécialiser dans des gammes distinctes d’une même branche et échanger leurs produits. Les importations compensent alors le choix plus restreint dans certaines gammes sur le marché national.
-- **II.2 — Une économie exporte des biens appartenant à plusieurs gammes.** Dans le document 2, chaque courbe donne une part dans le total des exportations françaises. Le haut de gamme représente environ 35 % en 2000 et 41 % en 2019, après un pic au-dessus de 46 % vers 2009. En 2019, le bas de gamme et la gamme moyenne restent présents, avec respectivement environ 33 % et 26 %. La structure des exportations françaises illustre le poids de la qualité dans la spécialisation. Pour identifier des échanges croisés de gammes avec un partenaire donné, il faudrait aussi la ventilation des importations et la destination des exportations.
+- **II.2 — Une économie exporte des biens appartenant à plusieurs gammes.** Dans le document 2, chaque courbe donne une part dans le total des exportations françaises. Le haut de gamme représente environ 35 % en 2000 et 41 % en 2019, après un pic au-dessus de 46 % vers 2009. En 2019, le bas de gamme et la gamme moyenne restent présents, avec respectivement environ 33 % et 26 %. Ces parts concernent l’ensemble des branches. Pour repérer des échanges de gammes différentes au sein d’une même branche, il faudrait connaître les exportations et les importations par branche, par gamme et par partenaire.
 - *Transition.* La spécialisation porte également sur les opérations nécessaires à la fabrication d’un produit.
 
 #### Partie III — La fragmentation de la production crée des échanges de composants
@@ -250,20 +252,20 @@ Le plan proposé suit trois mécanismes. Il distingue d’abord deux façons de 
 ##### Solution
 
 - **III.1 — Les entreprises répartissent les tâches entre sites spécialisés.** Pour chaque étape, les firmes peuvent rechercher des compétences, un réseau de fournisseurs ou des coûts adaptés. Un site peut réaliser de grandes séries d’un composant et les livrer au site d’assemblage. La division internationale des tâches génère alors des échanges de biens intermédiaires entre pays comparables.
-- **III.2 — L’A380 illustre la complémentarité des sites.** Le CEPII (document 3) indique que des éléments du fuselage viennent d’Allemagne, les ailes du Royaume-Uni et une partie de la queue d’Espagne. Des tâches de production se réalisent aussi en France à Saint-Nazaire pour le nez et à Nantes pour les caissons centraux des ailes. L’assemblage final a lieu à Toulouse. Les arrêts de production en 2020 ont perturbé l’arrivée des composants et l’assemblage. Cette transmission du choc d’un site à l’autre montre la dépendance de la production finale à des livraisons internationales régulières.
+- **III.2 — L’A380 illustre la complémentarité des sites.** Le CEPII (document 3) indique que des éléments du fuselage venaient d’Allemagne, les ailes du Royaume-Uni et une partie de la queue d’Espagne. Des tâches de production se réalisaient aussi en France à Saint-Nazaire pour le nez et à Nantes pour les caissons centraux des ailes. L’assemblage final avait lieu à Toulouse. Les arrêts de production en 2020 ont perturbé l’arrivée des composants et l’assemblage. Cette transmission du choc d’un site à l’autre montre la dépendance de la production finale à des livraisons internationales régulières.
 
 ### Références et exemples
 
 | Document | Appui pour le raisonnement | Utilisation |
 | --- | --- | --- |
 | Direction générale des douanes et droits indirects, données 2021 publiées en 2022 (document 1) | 68,9 milliards d’euros exportés vers l’Allemagne et 81,2 milliards importés d’Allemagne. | Introduire les échanges dans les deux sens entre deux économies comparables. |
-| CEPII, *Profils des pays*, 2021 (document 2) | Parts des gammes dans les exportations françaises de 2000 à 2019. | Illustrer la spécialisation au sein des branches selon la gamme. |
+| CEPII, *Profils des pays*, 2021 (document 2) | Parts des gammes dans les exportations françaises de 2000 à 2019. | Comparer le poids des trois gammes dans l’ensemble des exportations. |
 | *La lettre du CEPII*, juin 2020 (document 3) | A380 assemblé à Toulouse à partir de composants de plusieurs pays. | Relier la division des tâches aux flux de biens intermédiaires. |
 
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Ouvrez sur un exemple chiffré d’échanges dans les deux sens. En conclusion, rapprochez les mécanismes en précisant à quoi les entreprises se spécialisent.
+> Ouvrez sur un exemple chiffré d’échanges dans les deux sens. En conclusion, rapprochez les mécanismes en précisant sur quoi porte la spécialisation des entreprises.
 
 #### Solution
 

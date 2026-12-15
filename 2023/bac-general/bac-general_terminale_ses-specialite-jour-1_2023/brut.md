@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 mars 2023 dure quatre heures, sans calculatrice ni dictionnaire. Le candidat indique sur sa copie l’option choisie. La dissertation porte sur les transformations de l’action collective et s’appuie sur quatre documents. L’épreuve composée traite successivement des classes sociales en France (4 points), des brevets et de la croissance au Royaume-Uni (6 points), puis des échanges commerciaux entre pays comparables (10 points).
@@ -78,11 +80,11 @@ Les pays comparables échangent d’abord parce que les consommateurs recherchen
 
 * * *
 
-Les échanges entre pays comparables tiennent aussi à la différenciation verticale des produits. Au sein d’une même branche, les entreprises proposent des biens de niveaux de qualité différents et à des prix différents. Les importations permettent de satisfaire des demandes variées en matière de qualité, de services associés et de prix. D’après le CEPII, la part du haut de gamme dans la valeur des exportations françaises passe d’environ 35 % en 2000 à 41 % en 2019. Le bas de gamme et la gamme moyenne représentent encore environ 33 % et 26 % des exportations françaises en 2019 (document 2). Une économie peut ainsi se distinguer par le poids d’une gamme dans ses exportations tout en échangeant des produits de plusieurs gammes. La spécialisation peut donc s’effectuer à l’intérieur d’une branche, selon la qualité des biens.
+Les échanges entre pays comparables tiennent aussi à la différenciation verticale des produits. Au sein d’une même branche, les entreprises proposent des biens de niveaux de qualité différents et à des prix différents. Les importations permettent de satisfaire des demandes variées en matière de qualité, de services associés et de prix. D’après le CEPII, la part du haut de gamme dans la valeur des exportations françaises passe d’environ 35 % en 2000 à 41 % en 2019. Le bas de gamme et la gamme moyenne représentent encore environ 33 % et 26 % des exportations françaises en 2019 (document 2). Ces parts concernent l’ensemble des branches. Dans l’automobile, par exemple, un pays peut vendre à son partenaire des voitures haut de gamme et lui acheter des modèles d’entrée de gamme. La spécialisation peut donc s’effectuer à l’intérieur d’une branche, selon la qualité des biens.
 
 * * *
 
-Enfin, les firmes fragmentent leur chaîne de valeur entre plusieurs pays pour tirer parti des compétences, des coûts ou des fournisseurs propres à chaque site. Cette organisation engendre des échanges de produits intermédiaires entre des économies qui participent à la fabrication du même bien final. Ainsi, l’Airbus A380 est assemblé à Toulouse avec, entre autres, des éléments de fuselage produits en Allemagne, des ailes provenant du Royaume-Uni et une partie de la queue fabriquée en Espagne (document 3). En France, le nez est produit à Saint-Nazaire et les caissons centraux des ailes à Nantes. Les arrêts de production lors des confinements de 2020 ont perturbé les livraisons entre sites, ce qui a affecté la production française et l’assemblage final. Des pays comparables peuvent donc réaliser des tâches complémentaires, dont l’enchaînement suppose que des pièces franchissent les frontières.
+Enfin, les firmes fragmentent leur chaîne de valeur entre plusieurs pays pour tirer parti des compétences, des coûts ou des fournisseurs propres à chaque site. Cette organisation engendre des échanges de produits intermédiaires entre des économies qui participent à la fabrication du même bien final. Ainsi, l’Airbus A380 était assemblé à Toulouse avec, entre autres, des éléments de fuselage produits en Allemagne, des ailes provenant du Royaume-Uni et une partie de la queue fabriquée en Espagne (document 3). En France, le nez était produit à Saint-Nazaire et les caissons centraux des ailes à Nantes. Les arrêts de production lors des confinements de 2020 ont perturbé les livraisons entre sites, ce qui a affecté la production française et l’assemblage final. Des pays comparables peuvent donc réaliser des tâches complémentaires, dont l’enchaînement suppose que des pièces franchissent les frontières.
 
 * * *
 
