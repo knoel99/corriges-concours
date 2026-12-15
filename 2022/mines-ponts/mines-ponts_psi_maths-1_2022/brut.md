@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Ce problème de trois heures étudie le nombre $p_n$ de partitions de l'entier $n$. Les parties A et B construisent une fonction $P$ sur le disque unité ouvert $D$ et déterminent le comportement de $P(e^{-t})$ lorsque $t$ tend vers $0^+$. La partie C identifie les coefficients de $P$. Les parties D et E utilisent une intégrale sur un cercle pour majorer $p_n$.
@@ -60,7 +62,7 @@ L'exponentielle ne s'annulant pas, **$P(z)\ne0$**. Par continuité de l'exponent
 
 $$\boxed{P(z)=\lim_{N\to\infty}\prod_{n=1}^N\frac{1}{1-z^n}.}$$
 
-Pour $t>0$, l'exposant qui définit $P(e^{-t})$ est réel. Par Q1, son logarithme réel s'écrit donc
+Pour $t>0$, l'exposant qui définit $P(e^{-t})$ est réel. Ainsi $P(e^{-t})>0$ et le logarithme réel de $P(e^{-t})$ redonne cet exposant. Par Q1,
 
 $$\boxed{\ln P(e^{-t})=-\sum_{n=1}^{\infty}\ln(1-e^{-nt}).}$$
 

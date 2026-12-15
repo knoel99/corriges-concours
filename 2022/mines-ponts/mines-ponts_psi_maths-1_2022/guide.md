@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans une partition, $3+1$ et $1+3$ désignent la même décomposition. Pour compter sans introduire d'ordre, on décrit donc une partition par le nombre de fois où chaque taille de part intervient. C'est ce qui explique le produit de séries géométriques au centre du problème.
