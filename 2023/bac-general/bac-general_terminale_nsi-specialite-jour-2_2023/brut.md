@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure 3 h 30, sans calculatrice. Les trois exercices sont à traiter. Ils portent sur les protocoles de routage, le modèle relationnel et le langage SQL, puis sur les arbres binaires de recherche et les files en Python.
