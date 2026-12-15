@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le centre aquatique Boiséo, à La Broque, doit permettre aux élèves de la vallée de la Bruche d’apprendre à nager et à tous les usagers d’accéder aux bassins. L’épreuve d’ingénierie, innovation et développement durable dure **4 h**.
@@ -48,7 +50,7 @@ Les huit exigences directement rattachées à « Bassin de vie » se répartisse
 
 #### Solution
 
-Les pics coïncident avec des périodes de loisirs et de forte chaleur propices aux baignades. Une fréquentation accrue des plans d’eau expose davantage les enfants qui maîtrisent mal la nage. Si les canicules deviennent plus fréquentes, ces situations d’exposition pourraient se multiplier.
+Plusieurs pics de noyades surviennent le week-end. Celui du début d’août se produit pendant la canicule, quand la chaleur favorise les baignades. Une fréquentation accrue des plans d’eau expose davantage les enfants qui maîtrisent mal la nage. Si les canicules deviennent plus fréquentes, ces situations d’exposition pourraient se multiplier.
 
 **L’apprentissage de la natation est donc prioritaire.** À proximité des écoles et des collèges de la vallée, Boiséo réduit les déplacements en bus et facilite des séances régulières, encadrées, pour les 3 265 scolaires concernés.
 
@@ -102,7 +104,7 @@ En divisant le dénivelé de 0,44 m par la longueur de 9,16 m et en exprimant ce
 
 $$\boxed{p\approx 4{,}8\,\%}$$
 
-Cette pente respecte la limite de 5 % et atteint le seuil de 4 % qui impose un repos tous les 10 m. Les zones inclinées 3 et 5 totalisent 18,64 m, avec 9,16 m pour la première et 9,48 m pour la seconde. **La zone 4 forme le palier intermédiaire** à 325,62 m entre ces deux tronçons. Cet espace horizontal d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
+La pente de la zone 3 respecte la limite de 5 %. Le DT3 exige un palier en haut et en bas de chaque plan incliné, quelle que soit sa longueur. **La zone 4 sert de palier en haut de la zone 3 et en bas de la zone 5.** Ses deux extrémités sont à 325,62 m. Cet espace horizontal d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m. Les tronçons de 9,16 m et de 9,48 m sont chacun plus courts que l’espacement maximal de 10 m prévu entre les paliers dès que la pente atteint 4 %.
 
 ### Q2.6
 
@@ -230,17 +232,20 @@ $$\mathrm{ALARME}=\bigl((\mathrm{SD}\cdot\mathrm{SED})+(\mathrm{ED}\cdot\mathrm{
 Les deux portes ET de gauche détectent chacune un contresens. Leurs sorties alimentent une porte OU. La dernière porte ET reçoit le résultat du OU et le signal d’acquittement inversé.
 
 ```text
-SD  ───┐
-       [&]───┐
-SED ───┘     │
-             [≥1]────┐
-ED  ───┐     │       │
-       [&]───┘       [&]──── ALARME
-SSD ───┘             │
-AA  ─────────[1]○────┘
+      ┌───┐
+SD  ──┤   │
+      │ & ├──┐   ┌────┐
+SED ──┤   │  └───┤    │
+      └───┘      │ ≥1 ├──┐   ┌───┐
+      ┌───┐  ┌───┤    │  └───┤   │
+ED  ──┤   │  │   └────┘      │ & ├── ALARME
+      │ & ├──┘           ┌───┤   │
+SSD ──┤   │              │   └───┘
+      └───┘              │
+AA  ──[1]▷───────────────┘
 ```
 
-Le cercle à la sortie du bloc `1` matérialise la **négation de AA**.
+Le triangle à la sortie du bloc `1` matérialise la **négation de AA**.
 
 ## Partie 5 — Comment estimer les possibilités de récupération d’énergie solaire sur le toit de la piscine « Boiséo » et gérer le chauffage des bassins ?
 
@@ -636,7 +641,7 @@ $$\boxed{R_{e,\min}\approx378{,}6\,\mathrm{MPa}}$$
 
 #### Solution
 
-Sur le DRS4, on trace la verticale à **400 MPa**, puis on conserve les points situés sur cette droite ou à sa droite. Les quatre repères les plus hauts de cette zone correspondent aux meilleurs indices $M$.
+Sur le DRS4, on trace la verticale à **400 MPa**. Pour isoler les indices $M$ les plus élevés à droite de cette verticale, on trace une horizontale entre les repères des aciers, en haut, et ceux des fontes, plus bas. **La zone d’investigation se situe à droite de la verticale, seuil inclus, et au-dessus de l’horizontale.** Elle contient les repères suivants.
 
 - Acier à teneur moyenne en carbone.
 - Acier inoxydable.

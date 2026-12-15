@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À La Broque, Boiséo facilite l’apprentissage de la natation. Comment une personne en fauteuil roulant passe-t-elle du parking à l’eau du bassin ? Cette question relie l’étude du bâtiment à celle du soulève-personne.
@@ -86,7 +88,7 @@ Les huit exigences directement rattachées à « Bassin de vie » se répartisse
 
 #### Solution
 
-Les pics coïncident avec des périodes de loisirs et de forte chaleur propices aux baignades. Une fréquentation accrue des plans d’eau expose davantage les enfants qui maîtrisent mal la nage. Si les canicules deviennent plus fréquentes, ces situations d’exposition pourraient se multiplier.
+Plusieurs pics de noyades surviennent le week-end. Celui du début d’août se produit pendant la canicule, quand la chaleur favorise les baignades. Une fréquentation accrue des plans d’eau expose davantage les enfants qui maîtrisent mal la nage. Si les canicules deviennent plus fréquentes, ces situations d’exposition pourraient se multiplier.
 
 **L’apprentissage de la natation est donc prioritaire.** À proximité des écoles et des collèges de la vallée, Boiséo réduit les déplacements en bus et facilite des séances régulières, encadrées, pour les 3 265 scolaires concernés.
 
@@ -161,7 +163,7 @@ Une aire suffisante pourrait encore masquer un manque de largeur pour sortir le 
 > Repérer les deux points noirs qui délimitent la zone 3 et les cotes correspondantes.
 
 > [!INDICATION]
-> Quel seuil de pente impose un palier ? Examiner le trajet jusqu’au parvis.
+> Que demande le DT3 aux extrémités de chaque plan incliné ? Examiner où se situe la zone 4.
 
 #### Solution
 
@@ -175,12 +177,10 @@ La division de 0,44 par 9,16 donne environ 0,048, soit
 
 $$\boxed{p\approx 4{,}8\,\%}$$
 
-Cette pente respecte la limite de 5 % et atteint le seuil de 4 % qui impose un repos tous les 10 m. Les zones inclinées 3 et 5 mesurent respectivement 9,16 m et 9,48 m. **La zone 4 forme le palier intermédiaire** à 325,62 m entre ces deux tronçons. Cet espace horizontal d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m.
-
-Sans cette coupure, les deux tronçons inclinés totaliseraient 18,64 m. L’égalité des cotes aux deux extrémités du palier confirme qu’il est horizontal.
+La pente de la zone 3 respecte la limite de 5 %. Le DT3 exige un palier en haut et en bas de chaque plan incliné, quelle que soit sa longueur. **La zone 4 sert de palier en haut de la zone 3 et en bas de la zone 5.** L’égalité des cotes à 325,62 m aux deux extrémités confirme que le palier est horizontal. Cet espace d’environ 2 m sur 2 m contient le rectangle minimal de 1,20 m sur 1,40 m. Les tronçons de 9,16 m et de 9,48 m sont chacun plus courts que l’espacement maximal de 10 m prévu entre les paliers dès que la pente atteint 4 %.
 
 > [!PIEGE]
-> Le rapport 0,048 se multiplie par cent pour l’exprimer en pourcentage. Écrire 0,048 % ferait manquer l’obligation de repos.
+> Le rapport 0,048 se multiplie par cent pour l’exprimer en pourcentage. Appliquer la règle des paliers d’extrémité quelle que soit la pente du plan incliné.
 
 ### Q2.6
 
@@ -376,17 +376,20 @@ La ligne 2 contient une demande de sortie seule. Les lignes 3 et 4 correspondent
 Les deux portes ET de gauche détectent chacune un contresens. Leurs sorties alimentent une porte OU. La dernière porte ET reçoit le résultat du OU et le signal d’acquittement inversé.
 
 ```text
-SD  ───┐
-       [&]───┐
-SED ───┘     │
-             [≥1]────┐
-ED  ───┐     │       │
-       [&]───┘       [&]──── ALARME
-SSD ───┘             │
-AA  ─────────[1]○────┘
+      ┌───┐
+SD  ──┤   │
+      │ & ├──┐   ┌────┐
+SED ──┤   │  └───┤    │
+      └───┘      │ ≥1 ├──┐   ┌───┐
+      ┌───┐  ┌───┤    │  └───┤   │
+ED  ──┤   │  │   └────┘      │ & ├── ALARME
+      │ & ├──┘           ┌───┤   │
+SSD ──┤   │              │   └───┘
+      └───┘              │
+AA  ──[1]▷───────────────┘
 ```
 
-Le cercle à la sortie du bloc `1` matérialise la **négation de AA**.
+Le triangle à la sortie du bloc `1` matérialise la **négation de AA**.
 
 `&` traduit ET et `≥1` traduit OU. Aux lignes 3 et 7 du DR1, seul l’acquittement change. La sortie passe bien de 1 à 0.
 
@@ -1064,14 +1067,14 @@ On peut contrôler le seuil de 400 MPa retenu pour la suite. Avec un coefficient
 
 #### Solution
 
-Sur le DRS4, on trace la verticale à **400 MPa**, puis on conserve les points situés sur cette droite ou à sa droite. Les quatre repères les plus hauts de cette zone correspondent aux meilleurs indices $M$.
+Sur le DRS4, on trace la verticale à **400 MPa**. Pour isoler les indices $M$ les plus élevés à droite de cette verticale, on trace une horizontale entre les repères des aciers, en haut, et ceux des fontes, plus bas. **La zone d’investigation se situe à droite de la verticale, seuil inclus, et au-dessus de l’horizontale.** Elle contient les repères suivants.
 
 - Acier à teneur moyenne en carbone.
 - Acier inoxydable.
 - Acier à haute teneur en carbone.
 - Acier faiblement allié.
 
-La verticale se place entre 200 et 500 MPa, près de 500 sur l’échelle logarithmique. Le repère de l’acier à basse teneur en carbone est à gauche de cette limite. À droite, les fontes se situent plus bas que le groupe des quatre aciers retenus.
+La verticale se place entre 200 et 500 MPa, près de 500 sur l’échelle logarithmique. Le repère de l’acier à basse teneur en carbone est à gauche de cette limite.
 
 ### QC.7
 
