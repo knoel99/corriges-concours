@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Planche 1 de l'épreuve orale de mathématiques (tronc commun) du concours BEL BL, session 2024, passée le 15 juin 2024. **Format de l'oral** : deux exercices indépendants à traiter pendant 90 minutes de préparation, puis à présenter tous deux au jury, dans l'ordre de son choix, en 30 minutes environ ; le jury revient ensuite sur les questions de son choix, y compris non abordées pendant la préparation. Conséquence pratique : il faut mener **les deux exercices jusqu'à leurs résultats finaux** pendant la préparation, sans se laisser bloquer longtemps sur une question.
+Planche 1 de l'épreuve orale de mathématiques (tronc commun) du concours BEL BL, session 2024, passée le 15 juin 2024. Après 90 minutes de préparation, le candidat présente les **deux exercices indépendants** dans l'ordre de son choix. L'interrogation dure environ 30 minutes, échange avec le jury compris. Pour l'exposé initial sans intervention du jury, 10 à 15 minutes sont recommandées. Un exposé plus court est admis sans pénalité et le jury interrompt l'exposé au bout de 15 minutes. Le jury peut revenir sur des questions que le candidat n'a pas eu le temps d'aborder pendant la préparation.
 
 **Contenu de la planche** :
 
@@ -17,11 +19,11 @@ Les questions s'enchaînent logiquement : Q1 (la somme des $p_X(n)$ vaut 1) et Q
 
 **Notions mobilisées** : système complet d'événements, indépendance, continuité monotone (limite croissante) d'une probabilité, inégalité de Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ ; sous-espace vectoriel, application linéaire, noyau, isomorphisme, dimension ; suites récurrentes linéaires d'ordre 2 et équation caractéristique.
 
-**Difficulté et gestion du temps** : l'exercice 1 est très guidé (chaque question sert à la suivante) ; l'exercice 2 est classique, son seul point délicat est le cas de la racine double (Q4b), notamment le cas dégénéré $r = 0$. Questions à ne pas laisser passer : Q2 (continuité croissante), Q4a (base dans le cas de racines distinctes), Q5a et Q5b (résolutions explicites). En 90 minutes, compter environ 40 minutes par exercice en visant les résultats encadrés.
+**Difficulté et gestion du temps** : l'exercice 1 est très guidé (les trois premières questions préparent Q4) ; l'exercice 2 est classique, son seul point délicat est le cas de la racine double (Q4b), notamment le cas dégénéré $r = 0$. Questions à ne pas laisser passer : Q2 (continuité croissante), Q4a (base dans le cas de racines distinctes), Q5a et Q5b (résolutions explicites). En 90 minutes, compter environ 40 minutes par exercice en visant les résultats encadrés.
 
 ## Exercice 1 — Indépendance et inégalité de Cauchy-Schwarz
 
-Cet exercice établit une majoration de $P(X=Y)$ par le produit des normes euclidiennes des vecteurs de probabilités de $X$ et de $Y$. Soient $X$ et $Y$ deux variables aléatoires indépendantes à valeurs dans $\mathbb{N} = \{0,1,2,\dots\}$, avec $p_X(n) = P(X=n)$ et $p_Y(n) = P(Y=n)$.
+Cet exercice établit une majoration de $P(X=Y)$ en appliquant Cauchy-Schwarz à des vecteurs de probabilités de longueur finie, puis en passant à la limite. Soient $X$ et $Y$ deux variables aléatoires indépendantes à valeurs dans $\mathbb{N} = \{0,1,2,\dots\}$, avec $p_X(n) = P(X=n)$ et $p_Y(n) = P(Y=n)$.
 
 **Rappel de cours** : si $(A_n)_{n\ge0}$ est une suite **croissante** d'événements, alors $P\bigl(\bigcup_n A_n\bigr) = \lim_n P(A_n)$ (continuité croissante, ou limite monotone, de la probabilité). Inégalité de Cauchy-Schwarz : pour $x, y \in \mathbb{R}^{n+1}$ à coordonnées positives,
 $$\sum_{i=0}^{n} x_i y_i \le \Bigl(\sum_{i=0}^{n} x_i^2\Bigr)^{1/2}\Bigl(\sum_{i=0}^{n} y_i^2\Bigr)^{1/2}.$$
@@ -31,7 +33,7 @@ $$\sum_{i=0}^{n} x_i y_i \le \Bigl(\sum_{i=0}^{n} x_i^2\Bigr)^{1/2}\Bigl(\sum_{i
 > Que vaut la somme des probabilités de toutes les valeurs possibles d'une variable aléatoire à valeurs dans $\mathbb{N}$ ?
 
 > [!INDICATION]
-> Les événements $\{X = n\}$, pour $n$ parcourant $\mathbb{N}$, forment-ils une partition de $\Omega$ ?
+> Les événements $\{X=n\}$ sont-ils deux à deux disjoints ? Quelle est leur réunion lorsque $n$ parcourt $\mathbb{N}$ ?
 
 #### Solution
 
@@ -56,9 +58,12 @@ $$\boxed{\sum_{n=0}^{+\infty} p_X(n) = 1}$$
 
 #### Solution
 
-Posons $A_n = \{X = Y \text{ et } X \le n\}$. La suite $(A_n)$ est **croissante** et
+Pour $n\ge 1$, posons $A_n = \{X = Y \text{ et } X \le n\}$. La suite $(A_n)$ est **croissante** et
 $$\bigcup_{n=1}^{+\infty} A_n = \{X = Y\}$$
-car $X \in \mathbb{N}$, donc $X \le n$ dès que $n \ge X$. Par **continuité croissante** :
+car chaque issue telle que $X=Y$ donne une valeur entière finie commune aux deux variables.
+Pour justifier la **continuité croissante** de la probabilité, posons $B_1=A_1$ et $B_k=A_k\setminus A_{k-1}$ pour $k\ge 2$. Ces événements sont deux à deux disjoints et leur réunion jusqu'au rang $n$ est $A_n$.
+
+Ainsi $P(A_n)$ est la somme partielle de rang $n$ de la série des $P(B_k)$, dont la somme vaut $P(X=Y)$ par sigma-additivité. On obtient donc
 $$P(X=Y) = \lim_{n\to+\infty} P(A_n).$$
 La suite $(a_n)$ est croissante et majorée, donc convergente ; notons $L = \lim_n a_n$. Comme $P(A_n) \le a_n$ pour tout $n$, le passage à la limite (les deux suites convergent) donne
 $$\boxed{P(X=Y) \le L}$$
@@ -81,13 +86,14 @@ $$\boxed{P(X=Y) \le L}$$
 Les événements $\{X=i\}\cap\{Y=i\}$ sont deux à deux disjoints, donc
 $$P(X=Y,\ X\le n) = \sum_{i=0}^{n} P(X=i,\ Y=i)$$
 et l'indépendance donne $P(X=i,\, Y=i) = p_X(i)\,p_Y(i)$, d'où
-$$P(X=Y,\ X\le n) = \sum_{i=0}^{n} p_X(i)\,p_Y(i).$$ Les $p_X(i)$ et $p_Y(i)$ étant positifs, la somme est positive et Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ donne directement
+$$P(X=Y,\ X\le n) = \sum_{i=0}^{n} p_X(i)\,p_Y(i).$$
+Les $p_X(i)$ et $p_Y(i)$ étant positifs, la somme est positive et Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ donne directement
 $$\sum_{i=0}^{n} p_X(i)\,p_Y(i) \le \Bigl(\sum_{i=0}^{n} p_X(i)^2\Bigr)^{1/2}\Bigl(\sum_{j=0}^{n} p_Y(j)^2\Bigr)^{1/2}$$
 d'où
 $$\boxed{P(X=Y,\ X\le n) \le \sqrt{\Bigl(\sum_{i=0}^{n} p_X(i)^2\Bigr)\Bigl(\sum_{j=0}^{n} p_Y(j)^2\Bigr)}}$$
 
 > [!PIEGE]
-> L'inégalité de Cauchy-Schwarz s'écrit avec une valeur absolue ; ici elle est inutile car les coordonnées sont positives, la somme vaut son absolue.
+> La somme des produits est positive ou nulle, donc égale à sa valeur absolue.
 
 ### Q4
 > [!INDICATION]
@@ -148,12 +154,14 @@ Ainsi $E$ est un **sous-espace vectoriel** de $\mathbb{R}^{N+1}$.
 
 ### Q2
 > [!INDICATION]
-> L'application $\phi : u \mapsto (u_0,u_1)$ est clairement linéaire. Pour montrer que c'est un isomorphisme, que suffit-il de montrer (bijectivité) ? Côté noyau : si $u_0 = u_1 = 0$, que donne la récurrence, rang par rang ?
+> L'application $\phi : u \mapsto (u_0,u_1)$ conserve-t-elle les combinaisons linéaires ? Pour étudier son noyau, partir de $u_0 = u_1 = 0$. Que donne la récurrence, rang par rang ?
 
 > [!INDICATION]
 > Côté surjectivité : étant donné $(\alpha,\beta) \in \mathbb{R}^2$, comment construit-on un élément de $E$ dont l'image est $(\alpha,\beta)$ ?
 
 #### Solution
+
+L'application $\phi : E \to \mathbb{R}^2$, $u \mapsto (u_0,u_1)$, est linéaire car prendre les deux premières coordonnées conserve les combinaisons linéaires.
 
 **Injectivité** : si $\phi(u) = (0,0)$, alors $u_0 = u_1 = 0$ et la récurrence donne $u_2 = a u_1 + b u_0 = 0$, puis par récurrence immédiate $u_n = 0$ pour tout $n$ ; ainsi $\ker\phi = \{0\}$.
 
@@ -163,7 +171,7 @@ Ainsi $\phi$ est un **isomorphisme**, et
 $$\boxed{\dim E = 2}$$
 
 > [!METHODE]
-> Pour montrer qu'un espace de suites définies par récurrence est de dimension $d$ : l'application « conditions initiales » $u \mapsto (u_0,\dots,u_{d-1})$ est un isomorphisme vers $\mathbb{R}^d$ — injectivité par récurrence (l'unicité), surjectivité par construction (l'existence).
+> Pour une récurrence linéaire homogène qui exprime chaque terme à partir des $d$ précédents, les $d$ premiers termes peuvent être choisis librement. L'application $u \mapsto (u_0,\dots,u_{d-1})$ est alors un isomorphisme de l'espace des solutions sur $\mathbb{R}^d$. L'existence se prouve par construction et l'unicité par récurrence.
 
 ### Q3
 > [!INDICATION]
@@ -174,7 +182,7 @@ $$\boxed{\dim E = 2}$$
 
 #### Solution
 
-$v_r \in E$ si et seulement si, pour tout $n \in \{0,\dots,N-2\}$,
+Par définition de $v_r$, on prend $r^0=1$ même si $r=0$. $v_r \in E$ si et seulement si, pour tout $n \in \{0,\dots,N-2\}$,
 $$r^{n+2} = a r^{n+1} + b r^n$$
 c'est-à-dire si et seulement si, pour tout $n$,
 $$r^n\bigl(r^2 - ar - b\bigr) = 0.$$
@@ -190,7 +198,7 @@ où $p(x) = x^2 - ax - b$ : les réels cherchés sont les **racines réelles** d
 > Si $p$ a deux racines réelles distinctes $r_1 \ne r_2$, quels vecteurs de $E$ obtient-on grâce à Q3 ? Pour montrer qu'ils forment une base, que sais-tu de $\dim E$ (Q2) ? Que reste-t-il à vérifier ?
 
 > [!INDICATION]
-> Pour la liberté de $v_{r_1}$ et $v_{r_2}$ : écrire $\alpha v_{r_1} + \beta v_{r_2} = 0$ et lire les coordonnées d'indice 0 et 1. Pourquoi $r_1 \ne r_2$ conclut-il ?
+> Pour la liberté de $v_{r_1}$ et $v_{r_2}$ : écrire $\alpha v_{r_1} + \beta v_{r_2} = 0$ et lire les coordonnées d'indice 0 et 1. Pourquoi l'hypothèse $r_1 \ne r_2$ permet-elle de conclure ?
 
 > [!INDICATION]
 > Exprimer $\alpha$ et $\beta$ en fonction de $u_0$ et $u_1$ en résolvant le système des deux premières coordonnées.
@@ -208,7 +216,7 @@ $$\boxed{u_n = \alpha\, r_1^{\,n} + \beta\, r_2^{\,n}}$$
 avec $\alpha = \dfrac{u_1 - r_2 u_0}{r_1 - r_2}$ et $\beta = \dfrac{r_1 u_0 - u_1}{r_1 - r_2}$.
 
 > [!PIEGE]
-> Ne pas oublier de justifier la liberté : deux vecteurs dans un espace de dimension 2 forment une base **si et seulement s'ils sont libres**. Ici, les deux premières coordonnées forment un système de Vandermonde de déterminant $r_2 - r_1 \ne 0$.
+> Ne pas oublier de justifier la liberté : deux vecteurs dans un espace de dimension 2 forment une base **si et seulement s'ils sont libres**. Ici, la matrice du système obtenu avec les deux premières coordonnées a pour déterminant $r_2 - r_1 \ne 0$.
 
 ### Q4b
 > [!INDICATION]
@@ -233,13 +241,16 @@ donc $w \in E$.
 
 - Si $r \ne 0$ : $v_r$ et $w$ sont libres (si $\alpha v_r + \beta w = 0$, la coordonnée d'indice $0$ donne $\alpha = 0$, celle d'indice $1$ donne $\beta r = 0$, donc $\beta = 0$). Comme $\dim E = 2$, $(v_r, w)$ est une base de $E$, et tout élément de $E$ s'écrit, pour tout $n \in \{0,\dots,N\}$,
 $$\boxed{u_n = (\alpha + \beta n)\, r^n}$$
-- Si $r = 0$ (c'est-à-dire $a = b = 0$) : la récurrence devient $u_{n+2} = 0$, donc $E = \{(u_0,u_1,0,\dots,0)\}$ ; dans ce cas $w = 0$ et une base de $E$ est $(e_0, e_1)$ avec $e_0 = (1,0,\dots,0)$ et $e_1 = (0,1,0,\dots,0)$, c'est-à-dire $u_n = 0$ pour tout $n \ge 2$.
+- Si $r = 0$ (c'est-à-dire $a = b = 0$), la récurrence devient $u_{n+2} = 0$. Les deux premières coordonnées sont arbitraires et $u_n = 0$ pour $2 \le n \le N$.
+$$E = \{(s,t,0,\dots,0) \mid (s,t)\in\mathbb{R}^2\}.$$
+Dans ce cas $w = 0$. Une base de $E$ est $(e_0, e_1)$ avec $e_0 = (1,0,\dots,0)$ et $e_1 = (0,1,0,\dots,0)$.
 
 > [!PIEGE]
 > Le cas $r = 0$ est dégénéré : le vecteur $(n r^n)$ est alors le vecteur nul, qui ne peut pas compléter $v_0$ en une base. Il faut traiter ce cas à part (ici $E$ est engendré par $e_0$ et $e_1$).
 
 > [!METHODE]
-> Racine double $r \ne 0$ d'une récurrence linéaire d'ordre 2 : la base canonique est $(r^n)$ et $(n r^n)$, et la solution générale est $u_n = (\alpha + \beta n) r^n$. C'est l'analogue, pour les suites, de la réduction des endomorphismes (vecteur propre + vecteur cyclique).
+> Pour une racine double $r \ne 0$, les vecteurs $(r^n)$ et $(n r^n)$ forment une base de $E$.
+> Dans l'expression $u_n = (\alpha + \beta n) r^n$, les deux premières coordonnées donnent $\alpha=u_0$ et $\beta=u_1/r-u_0$.
 
 ### Q5a
 > [!INDICATION]
@@ -280,9 +291,9 @@ $$\boxed{u_n = n\,2^{n-1}}$$
 
 **Méthodes à retenir** :
 
-- **Exercice 1 (probabilités)** : système complet d'événements ($\sum P(X=n) = 1$) ; continuité croissante de la probabilité sur $A_n = \{X=Y,\ X\le n\} \uparrow \{X=Y\}$ ; indépendance $P(X=i,Y=i) = p_X(i)p_Y(i)$ ; Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ sur les sommes partielles ; passage à la limite justifié car la suite majorante $a_n = \sqrt{\sum_{i\le n}p_X(i)^2 \sum_{j\le n}p_Y(j)^2}$ est croissante et majorée par 1 ($p^2 \le p$ pour $0\le p\le 1$). Résultat : $P(X=Y) \le \lVert(p_X(i))_i\rVert\,\lVert(p_Y(j))_j\rVert$ dans $\ell^2$.
-- **Exercice 2 (récurrences linéaires d'ordre 2)** : $E$ est un sous-espace vectoriel de dimension 2, isomorphe à $\mathbb{R}^2$ par $u \mapsto (u_0,u_1)$ (unicité par récurrence, existence par construction). Les suites géométriques $(r^n)$ sont dans $E$ si et seulement si $p(r) = 0$ avec $p(x) = x^2 - ax - b$. Deux racines distinctes $r_1 \ne r_2$ : base $(v_{r_1}, v_{r_2})$, $u_n = \alpha r_1^n + \beta r_2^n$. Racine double $r \ne 0$ : base $(v_r, (nr^n))$, $u_n = (\alpha+\beta n)r^n$. Cas $r=0$ : $u_n = 0$ pour $n \ge 2$.
+- **Exercice 1 (probabilités)** : système complet d'événements ($\sum P(X=n) = 1$) ; continuité croissante de la probabilité sur $A_n = \{X=Y,\ X\le n\} \uparrow \{X=Y\}$ ; indépendance $P(X=i,Y=i) = p_X(i)p_Y(i)$ ; Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ sur les sommes partielles ; passage à la limite justifié car la suite majorante $a_n = \sqrt{\sum_{i\le n}p_X(i)^2 \sum_{j\le n}p_Y(j)^2}$ est croissante et majorée par 1 ($p^2 \le p$ pour $0\le p\le 1$). Ainsi $P(X=Y)$ est majorée par la limite de $a_n$.
+- **Exercice 2 (récurrences linéaires d'ordre 2)** : $E$ est un sous-espace vectoriel de dimension 2, isomorphe à $\mathbb{R}^2$ par $u \mapsto (u_0,u_1)$ (unicité par récurrence, existence par construction). Les suites géométriques $(r^n)$ sont dans $E$ si et seulement si $p(r) = 0$ avec $p(x) = x^2 - ax - b$. Deux racines réelles distinctes $r_1 \ne r_2$ : base $(v_{r_1}, v_{r_2})$, $u_n = \alpha r_1^n + \beta r_2^n$. Racine double $r \ne 0$ : base $(v_r, (nr^n))$, $u_n = (\alpha+\beta n)r^n$. Si la racine double est nulle, $u_n = 0$ pour $2\le n\le N$.
 
-**Pré-requis à revoir** : axiomes des probabilités et système complet d'événements ; continuité monotone d'une mesure ; inégalité de Cauchy-Schwarz ; sous-espaces vectoriels, isomorphisme, dimension ; suites récurrentes linéaires d'ordre 2 et équation caractéristique.
+**Pré-requis à revoir** : axiomes des probabilités et système complet d'événements ; sigma-additivité et continuité croissante d'une probabilité ; inégalité de Cauchy-Schwarz ; sous-espaces vectoriels, isomorphisme, dimension ; suites récurrentes linéaires d'ordre 2 et équation caractéristique.
 
 **Questions classiques transposables à d'autres sujets** : majorer $P(X=Y)$ pour des variables indépendantes (Cauchy-Schwarz + limite monotone) ; dimension de l'espace des suites vérifiant une récurrence linéaire ; base d'un espace de suites via le polynôme caractéristique, cas racines distinctes / racine double ; résolution explicite d'une récurrence avec conditions initiales (Q5a, Q5b : vérifier toujours le résultat sur les premiers termes).

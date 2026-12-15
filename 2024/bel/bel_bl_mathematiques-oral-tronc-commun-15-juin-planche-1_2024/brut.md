@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Planche 1 de l'épreuve orale de mathématiques (tronc commun) du concours BEL BL, session 2024, passée le 15 juin 2024. Format de l'oral : le candidat dispose de 90 minutes de préparation pour traiter **deux exercices indépendants**, qu'il présente ensuite tous deux au jury, dans l'ordre de son choix, en 30 minutes environ.
+Planche 1 de l'épreuve orale de mathématiques (tronc commun) du concours BEL BL, session 2024, passée le 15 juin 2024. Après 90 minutes de préparation, le candidat présente les **deux exercices indépendants** dans l'ordre de son choix. L'interrogation dure environ 30 minutes, échange avec le jury compris. Pour l'exposé initial sans intervention du jury, 10 à 15 minutes sont recommandées. Un exposé plus court est admis sans pénalité et le jury interrompt l'exposé au bout de 15 minutes.
 
 - **Exercice 1 — Probabilités** : $X$ et $Y$ deux variables aléatoires indépendantes à valeurs dans $\mathbb{N}$ ; on y établit l'inégalité
 $$P(X=Y) \le \sqrt{\Bigl(\sum_{i=0}^{+\infty} p_X(i)^2\Bigr)\Bigl(\sum_{j=0}^{+\infty} p_Y(j)^2\Bigr)}$$
@@ -33,7 +35,10 @@ $$\boxed{\sum_{n=0}^{+\infty} p_X(n) = 1}$$
 
 Posons $A_n = \{X = Y \text{ et } X \le n\}$ pour $n \ge 1$. La suite $(A_n)_{n\ge1}$ est **croissante** ($A_n \subset A_{n+1}$) et
 $$\bigcup_{n=1}^{+\infty} A_n = \{X = Y\}$$
-car $X$ est à valeurs dans $\mathbb{N}$, donc $X \le n$ dès que $n \ge X$. Par **continuité croissante** de la probabilité (limite monotone) :
+car chaque issue telle que $X=Y$ donne une valeur entière finie commune aux deux variables.
+Pour justifier la **continuité croissante** de la probabilité, posons $B_1=A_1$ et $B_k=A_k\setminus A_{k-1}$ pour $k\ge 2$. Ces événements sont deux à deux disjoints et leur réunion jusqu'au rang $n$ est $A_n$.
+
+Ainsi $P(A_n)$ est la somme partielle de rang $n$ de la série des $P(B_k)$, dont la somme vaut $P(X=Y)$ par sigma-additivité. On obtient donc
 $$P(X=Y) = \lim_{n\to+\infty} P(A_n).$$
 
 La suite $(a_n)$ est croissante et majorée, donc **convergente** ; notons $L = \lim_{n\to+\infty} a_n$. Comme $P(A_n) \le a_n$ pour tout $n$, on obtient en passant à la limite (les deux suites convergent) :
@@ -86,7 +91,7 @@ donc $w \in E$.
 ### Q2
 #### Solution
 
-L'application $\phi : E \to \mathbb{R}^2$, $u \mapsto (u_0,u_1)$, est linéaire.
+L'application $\phi : E \to \mathbb{R}^2$, $u \mapsto (u_0,u_1)$, est linéaire car prendre les deux premières coordonnées conserve les combinaisons linéaires.
 
 **Injectivité** : si $\phi(u) = (0,0)$, alors $u_0 = u_1 = 0$ et la récurrence donne $u_2 = a u_1 + b u_0 = 0$, puis une récurrence immédiate donne $u_n = 0$ pour tout $n$ ; ainsi $\ker\phi = \{0\}$.
 
@@ -98,7 +103,8 @@ $$\boxed{\dim E = 2}$$
 ### Q3
 #### Solution
 
-Soit $r \in \mathbb{R}$ et $v_r = (1, r, \dots, r^N)$. Le vecteur $v_r$ appartient à $E$ si et seulement si, pour tout $n \in \{0,\dots,N-2\}$,
+Soit $r \in \mathbb{R}$ et $v_r = (1, r, \dots, r^N)$. Par définition de $v_r$, on prend $r^0=1$ même si $r=0$.
+Le vecteur $v_r$ appartient à $E$ si et seulement si, pour tout $n \in \{0,\dots,N-2\}$,
 $$r^{n+2} = a r^{n+1} + b r^n$$
 c'est-à-dire si et seulement si, pour tout $n$,
 $$r^n\bigl(r^2 - ar - b\bigr) = 0.$$
@@ -133,7 +139,9 @@ donc $w \in E$.
 
 - Si $r \ne 0$ : $v_r$ et $w$ sont libres (si $\alpha v_r + \beta w = 0$, la coordonnée d'indice $0$ donne $\alpha = 0$, celle d'indice $1$ donne $\beta r = 0$, donc $\beta = 0$). Comme $\dim E = 2$, $(v_r, w)$ est une base de $E$, et tout élément de $E$ s'écrit, pour tout $n \in \{0,\dots,N\}$,
 $$\boxed{u_n = (\alpha + \beta n)\, r^n}$$
-- Si $r = 0$ (c'est-à-dire $a = b = 0$) : la récurrence devient $u_{n+2} = 0$, donc $E = \{(u_0,u_1,0,\dots,0)\}$ ; dans ce cas $w = 0$ et une base de $E$ est $(e_0, e_1)$ avec $e_0 = (1,0,\dots,0)$ et $e_1 = (0,1,0,\dots,0)$, c'est-à-dire $u_n = 0$ pour tout $n \ge 2$.
+- Si $r = 0$ (c'est-à-dire $a = b = 0$), la récurrence devient $u_{n+2} = 0$. Les deux premières coordonnées sont arbitraires et $u_n = 0$ pour $2 \le n \le N$.
+$$E = \{(s,t,0,\dots,0) \mid (s,t)\in\mathbb{R}^2\}.$$
+Dans ce cas $w = 0$. Une base de $E$ est $(e_0, e_1)$ avec $e_0 = (1,0,\dots,0)$ et $e_1 = (0,1,0,\dots,0)$.
 
 ### Q5a
 #### Solution
@@ -159,6 +167,6 @@ $$\boxed{u_n = n\,2^{n-1}}$$
 ## Bilan
 
 - **Exercice 1** : $\sum_n p_X(n) = 1$ car $(\{X=n\})_n$ est un système complet d'événements (Q1). L'inégalité repose sur la continuité croissante de $P$ pour la suite croissante $A_n = \{X=Y,\ X\le n\}$ de réunion $\{X=Y\}$ (Q2), sur l'indépendance $P(X=i,Y=i) = p_X(i)p_Y(i)$ et Cauchy-Schwarz dans $\mathbb{R}^{n+1}$ (Q3), puis sur le fait que $a_n = \sqrt{\bigl(\sum_{i\le n}p_X(i)^2\bigr)\bigl(\sum_{j\le n}p_Y(j)^2\bigr)}$ est croissante et majorée par 1 car $p^2 \le p$ pour $0\le p\le 1$ (Q4).
-- **Exercice 2** : $E$ est un espace vectoriel de dimension 2, isomorphe à $\mathbb{R}^2$ par $u \mapsto (u_0,u_1)$ — l'unicité de la suite récurrente connaissant $(u_0,u_1)$ est le point clé (Q1, Q2). Les vecteurs $(r^n)$ sont dans $E$ exactement lorsque $r$ est racine du polynôme caractéristique $p(x) = x^2-ax-b$ (Q3). Deux racines distinctes $r_1 \ne r_2$ donnent la base $(v_{r_1}, v_{r_2})$ et $u_n = \alpha r_1^n + \beta r_2^n$ (Q4a) ; une racine double $r \ne 0$ donne la base $(v_r, (nr^n))$ et $u_n = (\alpha+\beta n)r^n$ (Q4b, avec le cas dégénéré $r=0$ traité à part).
+- **Exercice 2** : $E$ est un espace vectoriel de dimension 2, isomorphe à $\mathbb{R}^2$ par $u \mapsto (u_0,u_1)$ — l'unicité de la suite récurrente connaissant $(u_0,u_1)$ est le point clé (Q1, Q2). Les vecteurs $(r^n)$ sont dans $E$ exactement lorsque $r$ est racine du polynôme caractéristique $p(x) = x^2-ax-b$ (Q3). Deux racines réelles distinctes $r_1 \ne r_2$ donnent la base $(v_{r_1}, v_{r_2})$ et $u_n = \alpha r_1^n + \beta r_2^n$ (Q4a) ; une racine double $r \ne 0$ donne la base $(v_r, (nr^n))$ et $u_n = (\alpha+\beta n)r^n$ (Q4b, avec le cas dégénéré $r=0$ traité à part).
 - **Applications numériques** : Q5a (racines $1$ et $-3$) : $u_n = \frac{1-(-3)^n}{4}$ ; Q5b (racine double $2$) : $u_n = n\,2^{n-1}$.
 - **Méthodes à retenir** : continuité monotone d'une probabilité sur une suite croissante d'événements ; Cauchy-Schwarz pour majorer une somme de produits de probabilités ; pour une récurrence linéaire d'ordre 2, passer par le polynôme caractéristique $x^2-ax-b$, discuter selon ses racines, et utiliser l'isomorphisme $(u_0,u_1) \mapsto u$ pour conclure à la dimension 2.
