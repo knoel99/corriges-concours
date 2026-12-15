@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 2, jour 2 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 2 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -170,7 +172,7 @@ Dans ce modèle, un tirage de 500 véhicules hybrides rechargeables a donc envir
 ### Q1
 
 > [!INDICATION]
-> Calculer la probabilité de tirer un véhicule d’occasion une seule fois, puis utiliser l’indépendance des tirages.
+> Pour un seul tirage, calculer la probabilité d’obtenir un véhicule d’occasion. Utiliser ensuite l’indépendance des tirages.
 
 #### Solution
 
@@ -380,7 +382,7 @@ $$
 Comme la première coordonnée de $\vec n$ vaut $2$, seul son multiple nul a une première coordonnée nulle. Le vecteur $\overrightarrow{GR}$ est non nul et a une première coordonnée nulle. Il est donc non colinéaire à $\vec n$ et **le projeté orthogonal de $G$ sur $(HMF)$ est distinct de $R$**.
 
 > [!METHODE]
-> Un projeté orthogonal sur un plan doit appartenir au plan. Le vecteur qui joint le point de départ à son projeté doit être normal à ce plan.
+> Un projeté orthogonal sur un plan doit appartenir au plan. Si le point de départ appartient déjà au plan, il est son propre projeté. Sinon, le vecteur qui le joint à son projeté doit être normal au plan.
 
 ## Exercice 3
 
