@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures. La partie commune (12 points, 2 h 30 conseillées) étudie le radiateur numérique Q.RAD, qui récupère la chaleur issue de calculs informatiques. La partie spécifique ITEC (8 points, 1 h 30 conseillée) porte sur un drone de surveillance d’intérieur. Les deux parties sont indépendantes et se rendent sur des copies séparées avec les documents réponses.
@@ -84,7 +86,9 @@ L’épaisseur à renseigner pour cette conduction à travers une vitre vaut **0
 ### Q2.3
 #### Solution
 
-Dans le DT1.7, **la température intérieure reste proche de la consigne tracée**. Elle lui est légèrement inférieure une grande partie de la journée et la dépasse un peu au milieu de l’après-midi. La température extérieure varie davantage. Elle descend vers 3 à 4 °C au petit matin et avoisine 19,5 °C au maximum, moment où les courbes intérieure et extérieure se rejoignent presque.
+Dans le DT1.7, **la température intérieure reste proche de la consigne tracée**, voisine de 19 °C. Elle lui est légèrement inférieure une grande partie de la journée et la dépasse un peu au milieu de l’après-midi. Elle varie entre 18 et 19,5 °C environ. Les 19,5 °C souhaités par l’occupant ne sont donc pas maintenus toute la journée.
+
+La température extérieure varie davantage. Elle descend vers 3 à 4 °C au petit matin et avoisine 19,5 °C au maximum, moment où les courbes intérieure et extérieure se rejoignent presque.
 
 Pour la conduction dans une vitre, la puissance thermique transférée en valeur absolue, à écart de température $|\Delta\theta|$ fixé entre ses faces, s’écrit avec la conductivité $\lambda$, la surface $S$ et l’épaisseur $e$.
 
@@ -248,6 +252,8 @@ La **cage de protection** limite le risque de contact avec les hélices. Le lida
 
 Sur le DRS2.1, les stators sont solidaires de la base $D$. Chacun des ensembles hélice-rotor est en **liaison pivot avec la base**, suivant un axe vertical passant par le centre de son moteur et parallèle à $Oy$.
 
+Sur chacun des quatre cylindres déjà dessinés, tracer l’axe du rotor et marquer les deux arrêts axiaux par un trait transversal de chaque côté du cylindre, comme sur le symbole de pivot du DTS2.3. Indiquer le sens de rotation par une flèche courbe en prenant pour référence la flèche du DRS2.1.
+
 | Ensemble | Emplacement en projection sur le plan horizontal | Sens de rotation indiqué |
 | --- | --- | --- |
 | H1 | Côté $x$ négatif, $z$ positif | Positif |
@@ -260,6 +266,8 @@ La masse indiquée par le DTS2.1 pour le drone est de 550 g, soit 0,550 kg. On c
 $$P = mg$$
 
 $$\boxed{P \simeq 5{,}40\ \mathrm{N}}$$
+
+Le DRS2.1 ne repère pas le centre de gravité $G$. Avec les cotes du DTS2.4, on le place dans le plan $(Oxy)$, à 9 mm vers les $x$ négatifs et à 18 mm vers le bas à partir de $O$.
 
 Sur le schéma, tracer **depuis le centre de gravité $G$** une flèche verticale dirigée vers le bas, dans le sens opposé à $\vec{y}$.
 
@@ -294,7 +302,7 @@ Le poids vaut environ 5,40 N. La résultante verticale est dirigée vers le haut
 ### QA.5
 #### Solution
 
-Les relations données fixent les poussées totales aux points $A$ et $B$. Chaque poussée de paire est partagée également entre ses deux hélices dans le modèle symétrique suivant $z$.
+Les relations données, avec des coefficients arrondis au dixième, fixent les poussées totales aux points $A$ et $B$. Chaque poussée de paire est partagée également entre ses deux hélices dans le modèle symétrique suivant $z$.
 
 | Point et ensembles | Poussée totale de la paire | Poussée par hélice |
 | --- | --- | --- |
