@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers le russe. La notice de la session 2025 renvoie à la page 17 du fascicule LC 563, sans reproduire l’extrait. Le corrigé est donc incomplet.
+Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers le russe. L’épreuve dure quatre heures, sans dictionnaire. Dans cet extrait de *Sang famille*, de Michel Bussi (2019), le narrateur regagne le camp sous la pluie en repensant à son agresseur. Le récit alterne avec ses pensées et s’achève sur les paroles de Stéphanie. [Sujet officiel, p. 17](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=17)
 
 **Problématique** — Comment restituer en russe les rapports de temps, le point de vue et le registre du texte français ?
 
@@ -15,14 +17,49 @@ Le thème de spécialité de l’ENS de Lyon demande de traduire du français ve
 ### Q1
 
 > [!INDICATION]
-> Délimiter le passage d’après la consigne. À la première lecture, repérer qui parle, à qui et à quel moment. Relever les changements de voix et les mots qui situent les événements les uns par rapport aux autres.
+> À la première lecture, repérer qui parle, à qui et à quel moment. Relever les changements de voix et les mots qui situent les événements les uns par rapport aux autres. À qui appartiennent les paroles sur le père que le narrateur se remémore à deux reprises ?
 
 > [!INDICATION]
 > Pour chaque verbe, se demander ce que le lecteur doit comprendre à cet endroit. L’action est-elle en cours, habituelle, envisagée dans son ensemble ou évoquée comme une expérience passée ?
+> Comparer la pluie et la panique, qui évoluent peu à peu, avec les gestes successifs du narrateur quand il recueille les rubans.
+
+> [!INDICATION]
+> Après le premier relevé de l’heure, reformuler au discours direct la justification que le narrateur se donne. Au moment où il ramasse les rubans, se demander s’il juge encore possible qu’on l’interroge.
 
 #### Solution
 
-**Le texte français manque.** La phrase répétée dans la notice décrit la couverture du fascicule. Elle ne permet de déterminer ni les limites du passage ni les choix de langue qu’exigerait sa traduction. Il faut la page 17 de `251113.pdf` ou sa transcription intégrale pour proposer une version russe suivie.
+Я приближался к лагерю. Дождь лил всё сильнее. Я промок до нитки. Неважно. Паника понемногу отступала, а последние слова напавшего на меня звучали у меня в голове всё громче.
+
+*Я знаю, где твой отец.*
+
+Меня грызло сомнение: а вдруг это вовсе не ловушка? Да и какая ловушка? Этот тип казался почти беспомощным. Разве я не повёл себя как последний идиот, сбежав без раздумий? Этот сумасшедший первым дал мне реальную возможность выйти на след отца. *Я знаю, где твой отец.* А я взял и удрал! Я заметил, что, даже проклиная себя, продолжаю идти к лагерю: я чувствовал, что мне не хватит духу повернуть назад и вернуться на кладбище.
+
+Страх был сильнее меня. Я взглянул на мокрые наручные часы: 15:52. Вот и удобный предлог: времени уже нет, надо возвращаться в лагерь. Мне важно вернуться вовремя, если я хочу завтра сбежать. Я прибавил шагу, но время от времени всё-таки бросал взгляд назад сквозь дождь.
+
+Никого!
+
+На перекрёстке я свернул налево. Я был на диком полуострове.
+
+А это что такое?
+
+Я заметил маленькие ленточки из красной креповой бумаги, прикреплённые к мокрым кустам вдоль всей тропы. Маршрут нашей команды! Я машинально снял их и убрал в карман. Если меня спросят, я смогу достать их и доказать, что действительно участвовал в игре.
+
+В лагерь я вошёл ровно в 16:07.
+
+Стефани ждала меня между двумя каменными столбами у входа на ферму. Дождь её ничуть не беспокоил. Она сняла одеяние монаха и надела облегающие велосипедные шорты и свободную футболку, прилипшую к груди. Мокрые волосы падали ей на глаза. Это её очень красило. Должно быть, она из тех, кто любит бросать вызов стихии — например, грозе в горах.
+
+— Ты где пропадал? Все уже вернулись. Мы же договорились держаться всей командой. Ты погоду-то видел?
+
+Мишель Бюсси, «Безумство Мазарини» (*Sang famille*, 2019).
+
+> [!METHODE]
+> Les imperfectifs *приближался*, *лил* et *отступала* installent le déplacement et l’évolution de la pluie et de la panique. Les perfectifs *снял* et *убрал* font avancer le récit en présentant deux gestes accomplis. La justification qui suit *15:52* se lit comme une pensée immédiate, avec *надо* et *завтра*. Dans *Если меня спросят, я смогу…*, les futurs russes situent l’interrogation et la réponse parmi les événements encore possibles à ce moment-là.
+
+> [!PIEGE]
+> Dans ce passage, « impotent » décrit l’impression de faiblesse que donne l’agresseur, d’où *почти беспомощным*. Le mot « indice » renvoie à la recherche du père, ce que rend *выйти на след отца*. Garder le registre familier aux endroits où il est marqué en français, par exemple *удрал* et *Ты где пропадал?*
+
+> [!JURY]
+> Le jury insiste sur la précision du lexique courant (*полуостров*, *часы*, *команда*, *карман*) et sur les écarts entre les repères temporels du français et du russe. Il admet les deux aspects pour les gestes répétés avec les rubans et choisit le perfectif dans sa proposition. [Rapport du jury, p. 13–15](https://www.ens-lyon.fr/sites/default/files/2025-11/Russe%202025%20OK%20Lyon%20RELU.pdf#page=13)
 
 ## Rappels de cours
 
@@ -53,4 +90,4 @@ Les exemples de grammaire ci-dessous sont indépendants du sujet de 2025.
 
 ## Bilan
 
-Relire d’abord le russe seul pour vérifier que l’ordre des événements et l’identité de chaque locuteur restent clairs. Reprendre ensuite le français proposition par proposition pour contrôler les négations, les nuances de temps et les compléments des verbes. Cette confrontation reste à faire sur le passage de 2025.
+Relire d’abord le russe seul pour vérifier que l’ordre des événements et l’identité de chaque locuteur restent clairs. Reprendre ensuite le français proposition par proposition pour contrôler les négations, les nuances de temps et les compléments des verbes.
