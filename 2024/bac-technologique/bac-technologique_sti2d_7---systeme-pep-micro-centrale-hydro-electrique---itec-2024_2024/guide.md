@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 7 - Système PEP micro-centrale hydro-électrique - ITEC 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 7 - Système PEP micro-centrale hydro-électrique - ITEC 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -42,7 +44,7 @@ Un mètre cube contient $1\,000\ \mathrm{L}$. Le débit fourni par le sujet devi
 
 $$Q=250\ \mathrm{L\cdot s^{-1}}$$
 
-Sur la figure 2, on porte le débit en abscisse et la hauteur de $270\ \mathrm{m}$ en ordonnée. Les deux axes sont gradués de façon logarithmique. Leur intersection est à l'intérieur du contour rouge correspondant aux turbines Pelton. **L'implantation d'une turbine Pelton est donc possible.**
+Sur la figure 2, on porte le débit en abscisse et la hauteur de $270\ \mathrm{m}$ en ordonnée. Les deux axes sont gradués de façon logarithmique. Le point ainsi placé est à l'intérieur du contour rouge correspondant aux turbines Pelton. **L'implantation d'une turbine Pelton est donc possible.**
 
 Le rendement prend en compte les pertes de conversion et donne la fraction de la puissance hydraulique disponible sous forme électrique. Avec les unités de l'énoncé, la puissance au débit maximal s'écrit
 
@@ -103,7 +105,7 @@ Pour un mouvement à vitesse constante, la distance parcourue est le produit de 
 
 $$t_{\mathrm{ferm}}=\frac{L}{v}$$
 
-La ligne 1L du DTR6 fournit $v=30\ \mathrm{mm\cdot s^{-1}}$. La course est de $80\ \mathrm{mm}$. On peut diviser directement les deux valeurs, puisque les distances sont toutes deux exprimées en millimètres.
+La ligne 1L du DTR6 fournit $v=30\ \mathrm{mm\cdot s^{-1}}$. La course est de $80\ \mathrm{mm}$. En divisant la course en millimètres par la vitesse en millimètres par seconde, on obtient directement une durée en secondes.
 
 $$t_{\mathrm{ferm}}=\frac{80}{30}\ \mathrm{s}$$
 
@@ -206,6 +208,8 @@ La borne supérieure apparente de l'argent reste légèrement sous la ligne des 
 #### Solution
 
 L'exigence Id 3 impose la tenue en milieu humide. La famille des aciers inoxydables présente cette aptitude et comprend des nuances satisfaisant le seuil mécanique. Pour l'Id 4, l'abscisse du DTR10 donne l'empreinte de production primaire par kilogramme. L'inox est placé à gauche des alliages d'aluminium, de nickel et de titane. Pour les familles situées à gauche de l'inox, dont les alliages de cuivre, il faudrait documenter à la fois la tenue dans ce milieu et la limite élastique de la nuance retenue.
+
+On lit environ 4 kg de CO₂ par kilogramme d'alliage de cuivre, contre 5,5 pour l'inox. À masse égale, un alliage de cuivre satisfaisant les deux conditions précédentes serait donc préférable pour l'Id 4. Le DTR10 ne donne aucune indication sur la corrosion et ne permet donc pas de désigner avec certitude le matériau admissible de plus faible empreinte.
 
 **On choisit pour l'axe en B un acier inoxydable de nuance garantissant une limite élastique d'au moins $300\ \mathrm{MPa}$.** Le DTR1 indique déjà l'emploi d'inox 316L pour plusieurs autres pièces. La spécification de l'axe dépend de la limite élastique garantie pour son propre état de livraison.
 
