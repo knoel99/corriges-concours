@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d’ingénierie, innovation et développement durable comporte une heure de préparation et vingt minutes d’interrogation. Le candidat dispose de dix minutes pour exposer ses conclusions, puis répond aux questions de l’examinateur. La calculatrice est autorisée.
@@ -128,7 +130,7 @@ $$\boxed{\eta \approx 34{,}4\;\%}$$
 
 #### Solution
 
-Un usage exclusif rendrait la production dépendante de la campagne sucrière et de la quantité de canne récoltée. La bagasse a aussi un PCI quatre fois plus faible que le charbon. À énergie primaire égale, il faudrait brûler quatre fois plus de tonnes, ce qui augmente la quantité de combustible à stocker et à manutentionner.
+Un usage exclusif rendrait la production dépendante de la campagne sucrière et de la quantité de canne récoltée. Le PCI de la bagasse vaut le quart de celui du charbon. À énergie primaire égale, il faudrait donc brûler quatre tonnes de bagasse pour remplacer une tonne de charbon, ce qui augmente la quantité de combustible à stocker et à manutentionner.
 
 On peut prolonger l’utilisation de la bagasse en stockant une partie de la production de la campagne dans des conditions adaptées. Pour couvrir le manque sur le reste de l’année, le DTR1 prévoit **un complément par d’autres biomasses**, comme le bois et les résidus forestiers. À l’échelle guadeloupéenne, la diversification des sources renouvelables permet de réduire le risque lié à la disponibilité d’un seul combustible.
 
@@ -181,11 +183,11 @@ $$L_{\mathrm{boucle}} = 100 \times 2 \times 500\;\mathrm{m}$$
 
 $$\boxed{L_{\mathrm{boucle}} = 100\,000\;\mathrm{m}}$$
 
-La longueur de câble à deux conducteurs sur les 100 trajets est de 50 000 m. Le tarif de la question s’applique au mètre de **fil** de cuivre de section 0,5 mm². On multiplie donc la longueur cumulée des fils par ce prix unitaire.
+La longueur de câble à deux conducteurs sur les 100 trajets est de 50 000 m. L’énoncé ne précise pas le nombre de conducteurs du câble tarifé. On suppose que le tarif s’applique au mètre de **fil** de cuivre de section 0,5 mm². On multiplie donc la longueur cumulée des fils par ce prix unitaire.
 
 $$C_{\mathrm{boucle}} = p\,L_{\mathrm{boucle}}$$
 
-À 0,25 € par mètre de fil, le coût total est de **25 000 €**.
+À 0,25 € par mètre de fil, le coût total est de **25 000 €**. Si le prix de 0,25 € couvre les deux conducteurs, on facture 50 000 m de câble, soit 12 500 €.
 
 > [!METHODE]
 > Pour une boucle série réelle, vérifier que la tension disponible à la sortie active couvre la somme des chutes de tension dans les entrées et dans les deux conducteurs. Ce contrôle permet de vérifier que la sortie peut toujours imposer 20 mA.
@@ -208,11 +210,13 @@ $$L_{\mathrm{bus}} = 2d$$
 
 $$L_{\mathrm{bus}} = 1\,000\;\mathrm{m}$$
 
-Au même tarif de 0,25 € par mètre, le cuivre du tronc coûte **250 €**.
+Au tarif de 0,25 € par mètre de fil, le cuivre du tronc coûte **250 €**.
 
 $$\Delta C = C_{\mathrm{boucle}} - C_{\mathrm{bus}}$$
 
 L’économie sur les conducteurs de transmission est donc de **24 750 €**. Le DTR4 indique 32 émetteurs et 32 récepteurs dans la configuration de référence. Avec ces interfaces, 100 capteurs requièrent au moins quatre segments. Des répéteurs permettent de régénérer le signal et de séparer les charges électriques des segments. Le chiffrage compare le seul cuivre des liaisons de transmission. Le coût de l’installation dépend aussi du matériel et des longueurs des éventuelles dérivations.
+
+Si les 0,25 € s’appliquent au mètre de câble à deux conducteurs, les 500 m de câble du bus coûtent 125 €. L’économie sur les 12 500 € de la Q7 est alors de 12 375 €.
 
 > [!METHODE]
 > Justifier la portée du bus en examinant ensemble le débit choisi, la longueur de chaque segment et son adaptation aux extrémités. Le DTR7 signale la dépendance entre vitesse et longueur.
@@ -230,7 +234,7 @@ L’économie sur les conducteurs de transmission est donc de **24 750 €**. Le
 Le chronogramme du DTR8 se lit de gauche à droite. Chaque case D0 à D7 code un bit de données. D0 est transmis en premier dans l’octet et a un poids de 1. Avec un niveau haut lu comme un 1, on obtient le relevé suivant.
 
 | Octet | D0 | D1 | D2 | D3 | D4 | D5 | D6 | D7 | Valeur décimale |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Nombre d’octets de mesure | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |
 | Poids fort PF | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Poids faible pf | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 7 |
