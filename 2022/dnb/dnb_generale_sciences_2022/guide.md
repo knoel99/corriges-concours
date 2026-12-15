@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure une heure et vaut 50 points. Les sciences de la vie et de la Terre et la technologie ont chacune quatre questions, pour 25 points et 30 minutes. Les réponses des deux disciplines figurent sur la même copie, accompagnée des deux annexes de technologie.
@@ -39,7 +41,7 @@ Le polype est un animal marin. Il héberge dans ses cellules des algues microsco
 > Repère la grandeur indiquée sur l’axe horizontal et l’unité indiquée sur l’axe vertical. Chaque barre associe une température à une quantité d’algues.
 
 > [!INDICATION]
-> Pars du sommet de chaque barre et rejoins horizontalement l’axe vertical. Compare les valeurs obtenues pour les températures les plus basse et la plus haute, puis situe la valeur intermédiaire.
+> Pars du sommet de chaque barre et rejoins horizontalement l’axe vertical. Compare les valeurs obtenues pour les deux températures extrêmes, puis situe la valeur intermédiaire.
 
 #### Solution
 
@@ -123,7 +125,7 @@ Trier et recycler les déchets collectés permet de réutiliser leur matière. L
 > Repère les entrées « Déchets », « Intensité lumineuse » et « Énergie » dans l’annexe 1. Demande-toi ce qui est mesuré pour les deux premières et ce qui fournit l’énergie pour la troisième.
 
 > [!INDICATION]
-> Remonte la chaîne en partant de l’eau. Quel élément agit sur l’eau ? Quel autre élément le fait tourner sur ordre du module de puissance ?
+> Remonte la chaîne en partant de l’eau. Quel élément agit sur l’eau ? Quel autre élément le fait tourner grâce à l’énergie fournie par le module de puissance ?
 
 #### Solution
 
