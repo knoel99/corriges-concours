@@ -1,12 +1,14 @@
-# Bac technologique STI2D — boiseo 2022 sti2d sin 2022 · Corrigé
+# Bac technologique STI2D — Boiséo (SIN) 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve d’ingénierie, innovation et développement durable (I2D), spécifique Système d’information et numérique (SIN), dure 4 heures. Le sujet porte sur la piscine Boiséo à La Broque, dans la vallée de la Bruche.
+L’épreuve d’ingénierie, innovation et développement durable (2I2D), enseignement spécifique Système d’information et numérique (SIN), dure 4 heures. Le sujet porte sur la piscine Boiséo à La Broque, dans la vallée de la Bruche.
 
 La partie commune vaut 12 points et dure environ 2 h 30. Les parties 1, 2, 5 et 6 sont obligatoires. À l’épreuve, le candidat traite **soit la partie 3, soit la partie 4**. Les deux options figurent dans ce corrigé. L’enseignement spécifique vaut 8 points et dure environ 1 h 30. Ses quatre parties A à D sont obligatoires. Tous les documents réponses sont à rendre avec la copie.
 
@@ -22,7 +24,7 @@ Les pics les plus élevés du DT1 surviennent les **deux premiers week-ends de j
 
 #### Solution
 
-Le bloc « Communauté de Communes de la Vallée de la Bruche » du DT2 indique **3 255 scolaires**.
+Le bloc « Communauté de Communes de la Vallée de la Bruche » du DT2 (exigence 1.7.2) indique **3 265 scolaires**.
 
 ### Q1.3
 
@@ -37,8 +39,8 @@ Le bloc « Affluence » du DT2 fixe la capacité d’accueil à **700 personnes 
 | Catégorie | Exigences rattachées à « Bassin de vie » |
 | --- | --- |
 | Sociale | **1.1 Nager santé**, avec l’apprentissage, le sport et la détente. **1.3 Accessibilité**, avec le parcours PMR et l’accès à l’eau. **1.8 Gestion de la sécurité**, avec la prévention de l’incendie et de la noyade. |
-| Économique | **1.7 Développement économique**, pour renforcer l’attractivité de la vallée, notamment par l’amplitude d’ouverture de l’établissement. |
-| Environnementale | **1.2 Implanté local**, pour limiter les déplacements en bus. **1.4 Enveloppe**, pour l’insertion dans le paysage et l’adaptation aux aléas naturels. **1.5 Gestion de l’énergie**, pour maîtriser la consommation. **1.6 Respecter les normes sanitaires**, dont le texte vise la réduction de l’impact énergétique et dont découlent les exigences de qualité de l’air et de l’eau. |
+| Économique | **1.2 Implanté local**, pour réduire les frais de transport en bus. **1.5 Gestion de l’énergie**, pour limiter les dépenses de chauffage et d’éclairage. **1.7 Développement économique**, pour renforcer l’attractivité de la vallée, notamment par l’amplitude d’ouverture de l’établissement. |
+| Environnementale | **1.4 Enveloppe**, pour l’insertion dans le paysage et l’adaptation aux aléas naturels. **1.5 Gestion de l’énergie**, pour maîtriser la consommation. **1.6 Respecter les normes sanitaires**, dont le texte vise la réduction de l’impact énergétique et dont découlent les exigences de qualité de l’air et de l’eau. |
 
 ### Q1.5
 
@@ -52,7 +54,7 @@ Les week-ends et les fortes chaleurs favorisent la baignade, ce qui accroît l�
 
 #### Solution
 
-Le plan DT3 montre un **pictogramme de fauteuil roulant peint au sol** sur chacune des places adaptées et un **panneau de stationnement réservé à côté des places**, pour le repérage vertical.
+Sur le DT3, la signalisation horizontale est un **pictogramme de fauteuil roulant peint au sol** sur chacune des places adaptées. La signalisation verticale associe un **panneau d’interdiction barré en croix** à un **panonceau portant le même pictogramme** pour réserver ces places aux personnes autorisées.
 
 ### Q2.2
 
@@ -70,15 +72,15 @@ L’arrondi réglementaire se fait à l’entier supérieur. Il faut **au moins 
 
 #### Solution
 
-Sur le DT3 reproduit à sa taille d’origine, on mesure environ $2{,}9\ \mathrm{cm}$ en longueur et $2{,}0\ \mathrm{cm}$ en largeur. À l’échelle $1/180$, la dimension réelle s’obtient par
+Sur le DT3 reproduit à sa taille d’origine, on mesure entre les bords intérieurs des traits environ $2{,}8\ \mathrm{cm}$ en longueur et $1{,}9\ \mathrm{cm}$ en largeur. À l’échelle $1/180$, la dimension réelle s’obtient par
 
 $$d_{\text{réel}}=180\,d_{\mathrm{plan}}$$
 
-On multiplie par 180 la longueur de $0{,}029\ \mathrm{m}$ et la largeur de $0{,}020\ \mathrm{m}$ mesurées sur le plan.
+On multiplie par 180 la longueur de $0{,}028\ \mathrm{m}$ et la largeur de $0{,}019\ \mathrm{m}$ mesurées sur le plan.
 
-$$\boxed{L_{\text{réelle}}\approx5{,}2\ \mathrm{m}}$$
+$$\boxed{L_{\text{réelle}}\approx5{,}04\ \mathrm{m}}$$
 
-$$\boxed{\ell_{\text{réelle}}\approx3{,}6\ \mathrm{m}}$$
+$$\boxed{\ell_{\text{réelle}}\approx3{,}42\ \mathrm{m}}$$
 
 ### Q2.4
 
@@ -96,7 +98,7 @@ $$p=100\frac{h_{\mathrm{haut}}-h_{\mathrm{bas}}}{L_{\mathrm{horizontale}}}$$
 
 $$p=100\frac{325{,}62-325{,}18}{9{,}16}$$
 
-La pente vaut **environ 4,8 %** et respecte la limite ordinaire de 5 % du DT3. La zone 4 garde la même altitude de $325{,}62\ \mathrm{m}$ à ses deux extrémités. Elle constitue **le palier de repos en haut de la zone 3 et au pied de la zone 5**.
+La pente vaut **environ 4,8 %** et respecte la limite ordinaire de 5 % du DT3. Le DT3 impose un palier à chaque extrémité d’un plan incliné et, dès 4 % de pente, tous les 10 m. La zone 4 garde la même altitude de $325{,}62\ \mathrm{m}$ à ses deux extrémités. Elle constitue **le palier de repos en haut de la zone 3 et au pied de la zone 5**.
 
 ### Q2.6
 
@@ -166,7 +168,7 @@ La contrainte est inférieure à la limite d’élasticité. **Le tube satisfait
 
 #### Solution
 
-Le masque `255.255.255.0` fixe le préfixe `200.128.10` du réseau DR1. Voici une proposition d’adresses distinctes, qui évite celles déjà affectées au routeur, au serveur et au poste caisse 2.
+Le masque `255.255.255.0` indique que les trois premiers octets identifient le réseau. On lit donc le préfixe `200.128.10` dans l’adresse `200.128.10.1` du routeur sur le DR1. Voici une proposition d’adresses distinctes, qui évite celles déjà affectées au routeur, au serveur et au poste caisse 2.
 
 | Case du DR1 | Adresse proposée |
 | --- | --- |
