@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le livret de douze pages recense **183 supports d’oral**. Il donne des références de presse et des délimitations de passages, parfois accompagnées de notes. Les articles et les extraits remis aux candidats n’y figurent pas. **Les analyses en anglais portent sur les indices disponibles.** Elles distinguent les mots du livret, le contexte de l’œuvre ou de l’événement et les hypothèses de lecture. Les résumés des articles et les explications suivies des passages absents restent indéterminables.
 
-Les repères Q1 à Q183 suivent l’ordre du livret. Ils désignent des supports distincts, sans numérotation officielle ni consigne de les traiter ensemble. Les problématiques sont proposées pour l’oral. Dates, signatures et repères de pages ou de vers sont ceux du recueil.
+Les repères Q1 à Q183 suivent l’ordre du livret. Ils désignent des supports distincts, sans numérotation officielle ni consigne de les traiter ensemble. Les problématiques sont proposées pour l’oral. Les repères de pages et de vers suivent le recueil. Quelques références de presse ont été précisées à partir de la publication originale.
 
 | Série et exercice | Pages du livret | Repères | Supports |
 |---|---|---|---:|
@@ -20,7 +22,9 @@ Les repères Q1 à Q183 suivent l’ordre du livret. Ils désignent des supports
 | Langues vivantes, analyse hors programme LV2 | 8–9 | Q118 à Q141 | 24 |
 | Sciences humaines | 10–12 | Q142 à Q183 | 42 |
 
-**Préparation.** Le recueil ne précise ni durée ni longueur. Pour s’entraîner sur un support, consacrer un premier quart du temps à l’identification du texte et de la voix, la moitié à deux ou trois observations reliées par une question, puis le reste à une reprise à voix haute. Les exposés plus développés des Q3, Q36, Q47, Q55, Q79, Q138 et Q174 montrent ce que cette démarche donne à l’oral. Les relances proposées après ces exemples sont des exercices.
+**Format de l’oral en 2022.** Pour les textes de presse, préparer une introduction, une synthèse brève, la lecture à voix haute d’un passage choisi, puis un commentaire problématisé et une conclusion. En Lettres et arts, le jury indique vingt minutes d’exposé, dont huit au plus pour l’introduction et la synthèse, puis dix minutes d’entretien. En Sciences humaines, il rappelle aussi les vingt minutes d’exposé. En explication littéraire LV1, il attend un commentaire organisé par axes, ancré dans l’extrait et appuyé sur des références précises aux lignes ou aux vers. [Rapport du jury d’anglais 2022, p. 26–27, 30–33, 36, 41–42 et 45–46](https://www.ens-lyon.fr/sites/default/files/2022-11/Anglais%202022.pdf)
+
+Les exemples développés des Q3, Q36, Q47, Q55, Q79, Q138 et Q174 entraînent à construire un commentaire à partir des indices disponibles. Les relances qui les suivent servent à travailler l’entretien.
 
 **Deux gestes à distinguer.** En presse, annoncer ce que le titre fait attendre, puis éprouver son raisonnement. En littérature, partir d’une particularité de langue et montrer comment elle modifie l’expérience du lecteur ou du spectateur. Le début d’un titre, une réplique ou un pronom fournissent une entrée accessible. La difficulté consiste à ne pas confondre un exemple que l’on construit avec une information lue.
 
@@ -41,9 +45,9 @@ Les titres des pages 2 et 3 font entendre des voix très différentes. Un édito
 
 #### Solution
 
-**Problématique** · What makes a change of government sound like a private acquisition?
+**Problématique** · How does the headline turn political influence into a private acquisition?
 
-Rupert Murdoch is the only person named. The adjective *pliant* imagines a government that will bend under pressure. Governments come and go, while the media proprietor can afford to wait. After the long stretch of *years*, *now* brings the reward within reach. The idiom *he’s got one* even makes a government sound like an item on a shopping list. **The insinuation of ownership is stronger than the evidence of influence.** A policy that suited a newspaper owner would still leave open who persuaded whom.
+Rupert Murdoch is the only person named. The adjective *pliant* imagines a government that will bend under pressure. The immediate context is the removal of restrictions on Murdoch's dealings with *The Times* and *The Sunday Times* under Boris Johnson. The headline is about what an incumbent government has done, years after those restrictions were first imposed. After the long stretch of *years*, *now* brings the reward within reach. The idiom *he’s got one* even makes a government sound like an item on a shopping list. **The insinuation of ownership is stronger than the evidence of influence.** A policy that suited a newspaper owner would still leave open who persuaded whom.
 
 ### Q2
 
@@ -78,7 +82,7 @@ First, *scrapping* already makes abolition sound physical. To scrap something is
 
 How might the comparison hold? Consider a programme in a minority language. Its audience may be too small to attract the revenue needed to make it. A common source of funding can spread the cost and give the programme a future. The value of that arrangement is easier to see once we ask who would lose a voice.
 
-There is still a question for the defence of the fee. Could a different source of income protect that range of programmes just as well? **The image of vandalism makes a compelling case for asking what a public institution preserves. To defend this particular charge it must also show why the protection would disappear with it.**
+There is still a question for the defence of the fee. Could a different source of income protect that range of programmes just as well? **The image of vandalism makes a compelling case for asking what a public institution preserves. To sustain the charge, defenders of the fee must show why losing it would put that protection at risk.**
 
 **Relance possible** · *Does a public service need a single source of funding?*
 
@@ -189,7 +193,7 @@ Public broadcasting and the National Health Service both attract loyalty as nati
 
 **Problématique** · What kind of power does the metaphor of polishing give Johnson?
 
-A surface can be polished without altering what lies underneath. The prediction therefore makes Johnson’s political survival depend on a skill in presentation. Published in December 2021, it gives him a year in which failure could cost him office. It offers no guarantee that a better image would save him. **The conditional makes reputation a necessary part of survival in this forecast, while leaving other threats in play.**
+A surface can be polished without altering what lies underneath. The prediction therefore makes Johnson’s political survival depend on a skill in presentation. Published in December 2021, it predicts his departure at some point in 2022 if he fails to improve his image. It offers no guarantee that a better image would save him. **The conditional makes reputation a necessary part of survival in this forecast, while leaving other threats in play.**
 
 ### Q12
 
@@ -299,7 +303,7 @@ Jan Hoffman · *The New York Times* · 17/09/2021 · « Purdue Pharma Is Dissolv
 
 **Problématique** · What sort of ending does the settlement headline promise?
 
-The passive *Is Dissolved* makes the company’s disappearance sound complete and leaves the agent unnamed. The Sacklers, by contrast, are named as the people who pay. The sum of 4.5 billion dollars gives a striking appearance of precision to this account of responsibility. Yet the amount attached to a settlement tells us little about how it will reach claimants or what they have lost. **The headline gives the dispute a financial endpoint that cannot measure the duration of the harm.**
+The passive *Is Dissolved* makes the company’s disappearance sound complete and leaves the agent unnamed. The active verb *Pay* assigns responsibility to the Sacklers. In September 2021 the bankruptcy court confirmed a plan that provided for dissolution and payments. The headline’s present tense makes those planned outcomes sound immediate. The sum of 4.5 billion dollars gives a striking appearance of precision to this account of responsibility. Yet the amount attached to a settlement tells us little about how it will reach claimants or what they have lost. **The headline gives the dispute a financial endpoint that cannot measure the duration of the harm.**
 
 > [!PIEGE]
 > Le présent d’un titre peut présenter comme acquise une étape dont les effets dépendent de procédures ultérieures. Rester au niveau du règlement annoncé en 2021. La somme du titre ne permet de déduire ni la somme effectivement perçue par chaque plaignant ni l’issue définitive du contentieux.
@@ -335,7 +339,7 @@ Jill Lepore · *The New Yorker* · 04/05/2022 · « Of Course the Constitution H
 Zeke Miller and Chris Megerian · *AP News* · 25/05/2022 · « Biden says ‘we have to act’ after Texas school shooting » · p. 1–2
 
 > [!INDICATION]
-> Rétablir les guillemets dans le discours rapporté. Qui parle, et jusqu’où s’étend le pronom *we* ?
+> Délimiter les mots de Biden cités au discours direct. Qui parle, et jusqu’où s’étend le pronom *we* ?
 
 #### Solution
 
@@ -375,9 +379,9 @@ p. 5–7 · « The fact is, over » … « his coming residency »
 
 #### Solution
 
-**Problématique** · Why does Stevens need to sound so certain about another man’s plans?
+**Problématique** · How does Stevens turn an admission of error into an account of professional competence?
 
-*The fact is* promises to settle a question, yet the far end of the extract looks forward to a residence still to come. In the opening of the novel, Mr Farraday’s plans help determine when Stevens, the butler at Darlington Hall, can take a holiday. Even away from the house, Stevens can organise his account around the movements of the man he serves. *Residency* gives the prospect an official dignity that the ordinary idea of someone coming to stay would lack. **Professional foresight gives Stevens a way of sounding authoritative about a future someone else controls.**
+*The fact is* promises a frank admission. Stevens acknowledges recent mistakes, attributes them to the staffing plan, then goes back to his first meeting with Mr Farraday. At that earlier moment his employer had entrusted him with the preparations for moving into Darlington Hall. *Residency* gives the prospect an official dignity that the ordinary idea of someone coming to stay would lack. **The shift from present errors to an earlier sign of trust lets Stevens defend his competence while admitting that something went wrong.**
 
 ### Q25
 
@@ -390,7 +394,7 @@ p. 14–16 · « It was only after I had mentioned » … « Still feel undecide
 
 **Problématique** · Can a perfectly ordered account explain an unresolved feeling?
 
-The cleft beginning *It was only after* singles out what looks like a decisive moment. The past perfect puts the earlier act of speaking neatly in its place. At the other end, *Still feel undecided* has a quite different rhythm. *Still* stretches a state across the very boundary *after* seemed to draw. In a novel so concerned with Stevens’s powers of recollection, **the precision with which a sequence can be recovered throws the difficulty of reaching a decision into relief.**
+The cleft beginning *It was only after* singles out what looks like a decisive moment. The past perfect puts the mention of Miss Kenton before Stevens’s abrupt realisation that he should say no more. Farraday then teases him about the relationship. The uncertainty that remains concerns a further question, whether Stevens should answer his employer’s banter with a joke of his own. *Still* stretches that hesitation into the time of narration. In a novel so concerned with Stevens’s powers of recollection, **the precision with which a sequence can be recovered throws the difficulty of reaching a decision into relief.**
 
 > [!METHODE]
 > Pour faire entendre la construction clivée, partir d’une phrase d’essai, *I understood it only after the visit*. La reprise *It was only after the visit that I understood it* détache la circonstance. Dans le livret, la proposition qui donnerait l’événement principal manque. L’effet d’attente, lui, est perceptible.
@@ -406,7 +410,7 @@ p. 24–26 · « But then eventually the surroundings » … « off up the footp
 
 **Problématique** · How does the narrative convey the effort of changing direction?
 
-*But then eventually* takes a surprisingly long time to let the surroundings come into view. The landscape seems to claim attention in its own time. Once we hear *off up the footpath*, the little stresses almost do the walking for us. A road trip undertaken by a butler accustomed to the routes of a great house has made room for a quite different pace. **A change in the rhythm of the prose makes the possibility of a detour felt.**
+*But then eventually* takes a surprisingly long time to let the surroundings come into view. The landscape seems to claim attention in its own time. Once we hear *off up the footpath*, the little stresses almost do the walking for us. A road trip undertaken by a butler accustomed to the routes of a great house has made room for a quite different pace. A stranger recommends the view, then questions how long Stevens will still be fit enough to climb. **The final movement up the path makes a detour out of wounded pride as well as curiosity about the view.**
 
 ### Q27
 
@@ -419,20 +423,20 @@ p. 36–38 · « There was a certain story » … « the butler of his story »
 
 **Problématique** · What happens to an ideal of service when it takes the form of a story?
 
-*There was a certain story* makes the anecdote sound as though it already circulated before Stevens took it up. By the close it has an owner, *his*, and a representative figure, *the butler of his story*. The detail matters in a novel where professional dignity is also a legacy from a father. Stevens’s account of the butler who deals discreetly with a tiger is a striking instance of how a tale handed down by his father can become a standard for a son. **In telling the story, Stevens reveals how an example acquires authority through the person who passes it on.**
+*There was a certain story* makes the anecdote sound as though it already circulated before Stevens took it up. By the close it has an owner, *his*, and a representative figure, *the butler of his story*. The detail matters in a novel where professional dignity is also a legacy from a father. Stevens’s account of the butler who deals discreetly with a tiger in British India is a striking instance of how a tale handed down by his father can become a standard for a son. The imperial setting gives that standard a geography and a hierarchy. The butler reproduces English standards of service while supervising Indian staff, whose part in that achievement the anecdote leaves in the background. **In telling the story, Stevens reveals how an example acquires authority through the person who passes it on.**
 
 ### Q28
 
 p. 53–55 · « Miss Kenton and my father » … « kept to a minimum »
 
 > [!INDICATION]
-> Observer l’asymétrie des deux désignations coordonnées. Chercher ce qu’un minimum pourrait mesurer dans une maison où l’on vit et travaille.
+> Observer l’asymétrie des deux désignations coordonnées. Que révèle ensuite le mot *distractions* sur la façon dont Stevens accueille l’initiative de Miss Kenton ?
 
 #### Solution
 
-**Problématique** · How do two forms of address disturb a well-run household?
+**Problématique** · What does Stevens’s language reveal about the boundaries he sets at work?
 
-The syntax puts two people on an equal footing. The names do something more awkward. *Miss Kenton* observes a professional courtesy, while *my father* defines a fellow member of staff through the narrator’s kinship with him. Stevens is already involved before he reports any difference between them. The phrase *kept to a minimum* suggests a manager measuring what he would prefer to contain. **The very language of impartial supervision discloses a son’s divided position.**
+The syntax puts two people on an equal footing. The names do something more awkward. *Miss Kenton* observes a professional courtesy, while *my father* defines a fellow member of staff through the narrator’s kinship with him. Stevens is already involved before he reports any difference between them. When Miss Kenton brings flowers to Stevens’s pantry, he speaks of keeping distractions *to a minimum*. His preference sounds like a rule of professional efficiency. **The passage brings out two boundaries Stevens has to negotiate, between family and staff relations, then between a colleague’s courtesy and his own carefully guarded private space.**
 
 ### Q29
 
@@ -445,33 +449,33 @@ p. 64–66 · « On the particular afternoon » … « As much as ever »
 
 **Problématique** · Why single out an afternoon in a life organised by routine?
 
-A definite article could have picked out the afternoon on its own. *Particular* insists that this one deserves to be recovered. *As much as ever* then needs a whole past against which to measure a present degree. The familiar phrase can sound reassuring or almost defensive, depending on how much strain the speaker puts on *ever*. For a butler whose ideal depends on reliability, **even the claim that things remain the same requires an unusually distinct act of memory.**
+A definite article could have picked out the afternoon on its own. *Particular* insists that this one deserves to be recovered. Lord Darlington singles out what might happen if Stevens’s father were to collapse again while serving at the conference. The account then returns to the father’s earlier collapse and his determination to keep busy *as much as ever*. **The contrast between an exceptional incident and the language of continuity shows why resuming a routine can reassure the father while leaving the employer’s doubts in place.**
 
 ### Q30
 
 p. 67–69 · « I had rarely had reason » … « perfectly relaxed »
 
 > [!INDICATION]
-> Doser les deux expressions *rarely* et *perfectly*. Le premier terme porte-t-il directement sur une émotion ou sur une raison de l’éprouver ?
+> Identifier ce que modifient *rarely* et *perfectly*. Que peut déduire Stevens des signes physiques qu’il observe chez son père ?
 
 #### Solution
 
 **Problématique** · How does Stevens establish what counts as normal behaviour?
 
-*I had rarely had reason* presents the speaker as someone who consults a record before he judges. There is even a distinction between an experience and having grounds for it. *Perfectly relaxed* sounds much less guarded. Its intensifier allows a state of ease to be assessed almost like the quality of a service. **The effort to specify how complete relaxation is makes ease itself seem like an accomplishment under inspection.**
+*I had rarely had reason* presents the speaker as someone who consults a record before he judges. He rarely had occasion to enter his father’s room and now comes to tell him that his duties are to be reduced. At the close, it is the father’s hands that appear *perfectly relaxed*. The apparent ease belongs to an outward sign. **Stevens describes his father’s composure in precise physical terms while leaving his feelings beyond the narrator’s direct knowledge.**
 
 ### Q31
 
 p. 74–76 · « It must have been » … « turned out to be true »
 
 > [!INDICATION]
-> Donner deux traductions de *must*, puis en tester une avec l’infinitif parfait. À quelle date du récit une confirmation devient-elle possible ?
+> Donner deux traductions de *must*, puis en tester une avec l’infinitif parfait. Identifier la voix qui parle à l’autre borne. Quel rapport cette voix établit-elle entre la paix promise et le traité ?
 
 #### Solution
 
-**Problématique** · Can Stevens recover what he knew at the time?
+**Problématique** · How does an uncertain memory become part of Stevens’s account of Darlington’s political motives?
 
-*It must have been* asks us to follow a present inference about the past. At the other boundary, something *turned out to be true*. That expression needs a later point from which an earlier belief can be checked. What could Stevens suspect as a participant, and what can he now confirm as a narrator? **Hindsight confers authority on Stevens while exposing the gaps that make reconstruction necessary.**
+*It must have been* marks Stevens’s retrospective inference about the date of Lord Darlington’s first trip to Berlin. The later phrase *turned out to be true* belongs to Darlington’s speech, overheard while Stevens serves dinner. The lord had promised a German officer that peace would end their enmity. Under the terms of the treaty, he doubts that he can claim his promise was fulfilled. **Stevens can only estimate the date, yet he uses this vivid private recollection to frame Darlington’s political motives as a matter of personal honour.**
 
 > [!PIEGE]
 > *He must have forgotten* se traduit ordinairement par « Il a dû oublier », au sens d’une hypothèse rétrospective forte. *He had to leave* exprime une nécessité passée. Avant de commenter le degré de certitude de Stevens, déterminer l’époque de l’inférence.
@@ -487,7 +491,7 @@ p. 84–86 · « Irritating as Miss Kenton’s behaviour » … « the facts of 
 
 **Problématique** · What can a master of discretion actually say?
 
-The concessive opening foregrounds irritation even as it prepares to put it aside. Miss Kenton’s conduct is filtered through the feelings of a man professionally committed to self-command. At the other end, *the facts of life* is a wonderfully evasive way to refer to intimate matters. A phrase claiming the authority of plain fact saves a speaker the trouble of being explicit. **The comedy lies in how eloquently the language of propriety advertises its own discomfort.**
+The concessive opening foregrounds irritation even as it prepares to put it aside. Miss Kenton’s conduct is filtered through the feelings of a man professionally committed to self-command. At the other end, *the facts of life* is a wonderfully evasive way to refer to intimate matters. Lord Darlington uses it when asking Stevens to explain sex to the young Reginald Cardinal. A phrase claiming the authority of plain fact saves the employer the trouble of being explicit, even as he passes the task down to his butler. **The comedy lies in how eloquently the language of propriety advertises its own discomfort.**
 
 > [!METHODE]
 > Comparer la construction *Tired as he was, he went on* à *As he was tired, he stopped*. L’adjectif placé en tête appelle ici une lecture concessive. En Q32, le mot chargé d’affect est ainsi le premier à s’imposer à l’oreille.
@@ -497,13 +501,13 @@ The concessive opening foregrounds irritation even as it prepares to put it asid
 p. 87–89 · « I coughed again » … « but to hurry on upstairs »
 
 > [!INDICATION]
-> Scander la première proposition. Que laisse entendre *again* avant que l’on sache pourquoi le narrateur monte l’escalier ?
+> Scander la première proposition. Que laisse entendre *again* ? Identifier ensuite le nouvel événement qui fait monter Stevens à l’étage.
 
 #### Solution
 
-**Problématique** · What can a cough do in a narrative of self-control?
+**Problématique** · What happens when Stevens has to manage several demands on his attention?
 
-*I coughed again* makes us wonder whether the sound escapes Stevens or whether he means to attract someone’s attention. The adverb supplies a little history of difficulty. By the end, *hurry on upstairs* gives that difficulty a direction and a speed. At Darlington Hall movement between floors is part of a servant’s ordinary work. **The house gives Stevens a practical language of exits where a direct account of embarrassment might be expected.**
+*I coughed again* marks the effort with which Stevens resumes his attempt to broach a delicate subject with the young Mr Cardinal. He adopts an impersonal tone, but Cardinal takes him to be talking about the conference. Later the unexpected arrival of the American delegate makes him break off his efforts. The last phrase, *hurry on upstairs*, changes the pace and directs his attention to a new duty. **A controlled voice and rapid movement are two ways Stevens responds to demands that he cannot fully manage.**
 
 ### Q34
 
@@ -516,7 +520,7 @@ p. 99–101 · « The bedroom doors of Darlington Hall » … « rather volatile
 
 **Problématique** · How secure are the boundaries of Darlington Hall?
 
-We are introduced to the bedrooms by way of their doors. A door can guarantee privacy to a guest while marking the point at which a servant has to listen, knock or wait. It is an apt place from which to approach a house where public business depends on private hospitality. Even the closing qualification *rather* sounds like an attempt to steady the word *volatile*. **The polished management of access offers only a fragile form of control.**
+We are introduced to the bedrooms by way of their doors. Stevens has paused outside a guest’s bedroom to listen. The thickness of the door keeps him from hearing the whole conversation and limits what he can now report. It is an apt place from which to approach a house where public business depends on private hospitality. Later, Stevens calls the situation downstairs *rather volatile* while talking with his ailing father. The qualification tempers the word *volatile* as Stevens gives a reason to return to his duties. **The polished management of access offers only a fragile form of control.**
 
 ### Q35
 
@@ -527,9 +531,9 @@ p. 113–115 · « He gave a laugh » … « sense of triumph »
 
 #### Solution
 
-**Problématique** · How can a sound become evidence of victory?
+**Problématique** · How does Stevens tell a story of professional triumph on the night of his father’s death?
 
-*He gave a laugh* makes the sound a distinct social gesture. In isolation it might register pleasure, mockery or simple unease. The word *triumph* introduces something far more specific, the idea of a contest with a winner. Yet *sense of* quietly confines that victory to a perception. Stevens is particularly alert to the verdict others might pass on a performance. **His account invites us to measure the distance between social recognition and the private need to have succeeded.**
+*He gave a laugh* makes the sound a distinct social gesture. The young Cardinal laughs at his own speculation and Stevens joins in, keeping the conversation going just after Miss Kenton has told him that his father has died. He continues attending to his guests even after the doctor confirms the death. The later *sense of triumph* belongs to Stevens’s recollection of his performance that evening. **The contrast between another man’s audible amusement and the butler’s retrospective pride makes the personal cost of professional composure visible.**
 
 ### Q36
 
@@ -547,9 +551,9 @@ p. 121–123 · « It is my impression » … « serving humanity »
 
 There is a remarkable promotion in these few words. A butler who can say that he serves a gentleman can also speak of *serving humanity*. What has changed in the meantime? I want to look first at the modesty of Stevens’s voice, then at the ambition of the claim that voice can make.
 
-*It is my impression* allows him to offer a view as though he were anticipating a more authoritative opinion from his listener. The impersonal opening delays the small admission of ownership in *my*. It would be quite easy to mistake courtesy here for a lack of conviction.
+*It is my impression* allows him to offer a view as though he were anticipating a more authoritative opinion from his listener. The impersonal opening delays the small admission of ownership in *my*. It would be quite easy to mistake courtesy here for a lack of conviction. Yet Stevens claims that his generation discovered where political power really lay. The comparison of society to a wheel puts the great houses at its centre and makes the butler’s choice of employer a way of moving closer to that centre.
 
-Now listen to what happens to *service*. At Darlington Hall the person to whom a service is rendered can be named, and a well-run dinner can be seen to go well. Once the object becomes humanity, the familiar verb has to cover a remarkable distance. If a master uses his influence for good, the servant who assists him can imagine a place for himself in public history. The arrangement promises to give every small task its dignity.
+Now listen to what happens to *service*. At Darlington Hall the person to whom a service is rendered can be named, and a well-run dinner can be seen to go well. Once the object becomes humanity, the familiar verb has to cover a remarkable distance. If a master uses his influence for good, the servant who assists him can imagine a place for himself in public history. There is a strain between the modesty with which he describes the butler’s small contribution and the grand language of *serving humanity*. The arrangement promises to give every small task its dignity, while the scale of the claim makes his account of his own motives open to question.
 
 But how is the servant to know that good has been done? He must judge the very political conduct he is professionally inclined to leave to Lord Darlington. **Stevens claims a share in doing good. To secure it, he would have to exercise the independent judgement that his professional deference discourages.**
 
@@ -562,26 +566,26 @@ He may be entirely sincere. What holds my attention is the convenience of a beli
 p. 137–139 · « I lodged last night » … « readers’ letters »
 
 > [!INDICATION]
-> Relever les indices de lieu, de temps et de personne. Comparer la position de celui qui tient un journal à celle d’un lecteur qui écrit au journal.
+> Relever les indices de lieu, de temps et de personne. Quel lien Stevens établit-il entre la conversation à l’auberge et l’émission de radio ?
 
 #### Solution
 
-**Problématique** · Whose voice can enter a private travel record?
+**Problématique** · What does a failed joke reveal about Stevens’s effort to learn banter?
 
-*I lodged last night* anchors the voice to a particular interval in a journey. The formal *lodged* gives the entry the precision of an expense account. *Readers’ letters* opens a quite different space, one in which private individuals address an unknown public. Stevens himself often writes as if an audience shared his professional interests. **The proximity of the two forms makes us hear an appeal for public recognition in the apparently solitary act of keeping a record.**
+*I lodged last night* anchors the voice to a particular interval in a journey. The formal *lodged* gives the entry the precision of an expense account. A joke with the people in the inn receives a puzzled laugh. Stevens then recalls practising for Farraday by listening to a radio programme whose presenters make witty remarks about topics suggested in *readers’ letters*. **He approaches banter as a technique to be learnt, while his evening at the inn shows how much it depends on the people in the room.**
 
 ### Q38
 
 p. 158–160 · « It was evident from the moment » … « curious results »
 
 > [!INDICATION]
-> Remplacer l’amorce impersonnelle par *I thought*. Qu’a-t-on perdu ? Chercher ensuite les deux sens possibles de *curious*.
+> Remplacer l’amorce impersonnelle par *I thought*. Qu’a-t-on perdu ? À quel autre événement renvoie *curious results* ? Examiner le ton qu’adopte Stevens pour le raconter.
 
 #### Solution
 
-**Problématique** · How long can a first impression claim to be self-evident?
+**Problématique** · What kinds of certainty does Stevens claim in recalling the dismissal of the two maids?
 
-*It was evident from the moment* gives certainty both an impersonal guarantee and an exceptionally early starting point. No observer has to own the judgement. *Curious results* reopens the account. The outcome might be odd or merely worthy of attention. That mild adjective allows surprise to enter without a formal admission of error. **The reader is given a reason to look again at what Stevens presents as immediately obvious.**
+*It was evident from the moment* gives certainty both an impersonal guarantee and an exceptionally early starting point. For Stevens, the tears of the two Jewish maids show that Miss Kenton has already told them of their dismissal. *Curious results* refers to a different event. Much later, he brings the matter up with Miss Kenton after Lord Darlington admits it was wrong to dismiss them. **Stevens can register the distress the order produces and still frame his later conversation about it in the mild language of an unexpected outcome.**
 
 ### Q39
 
@@ -594,7 +598,7 @@ p. 184–186 · « Naturally » … « ease her burden a little. »
 
 **Problématique** · How does the language of helpfulness contain an intimate feeling?
 
-*Naturally* assumes that a listener will already understand. In a retrospective defence it can also discourage a listener from asking what else was felt. The closing image of a burden gives distress a weight and *a little* gives assistance a modest limit. It is a vocabulary in which a man trained to anticipate other people’s needs could safely express concern. **Stevens can admit the desire to make another person’s life easier while leaving the depth of his attachment unmeasured.**
+*Naturally* assumes that a listener will already understand. In a retrospective defence it can also discourage a listener from asking what else was felt. Stevens considers offering condolences after Miss Kenton’s aunt dies, then hesitates for fear of intruding on her grief. The closing image of a burden gives distress a weight and *a little* gives assistance a modest limit. It is a vocabulary in which a man trained to anticipate other people’s needs could safely express concern. **Stevens can admit the desire to make another person’s life easier while leaving the depth of his attachment unmeasured.**
 
 ### Q40
 
@@ -605,12 +609,12 @@ p. 237–239 · « Mr. Stevens you mustn’t take » … « to be uplifted by th
 
 #### Solution
 
-**Problématique** · Can someone else tell Stevens how to live with the past?
+**Problématique** · How does Stevens turn a painful encounter into a memory of professional triumph?
 
-Hearing *Mr. Stevens* makes the habitual speaker into somebody else’s listener. The courteous title survives even in the intimate pressure of *you mustn’t*. The infinitive *to be uplifted* gives feeling a physical direction, while *that night* already places a particular experience at a distance. Near the end of a journey devoted to looking back, comfort itself has to be remembered. **The possibility of consolation enters through another voice, and remains subject to Stevens’s way of retelling it.**
+Hearing *Mr. Stevens* makes the habitual speaker into somebody else’s listener. Miss Kenton asks him to take no offence at her earlier words, but he invokes the importance of the meeting upstairs and withdraws from the exchange. The infinitive *to be uplifted* describes his own pride in having kept his composure and served powerful men that night. **The change of voice and perspective shows the tension between an invitation to acknowledge hurt and Stevens’s retrospective account of having done his duty.**
 
 > [!PIEGE]
-> Le fragment qui commence par une interpellation ne donne pas l’identité de la personne qui parle. La suite du roman peut servir à situer le voyage. Elle ne permet pas de réunir deux fragments sous les mêmes guillemets comme s’ils formaient une seule réplique.
+> La liste donne deux bornes. Dans le passage, Miss Kenton s’adresse à Stevens au début, puis Stevens raconte ce qu’il a éprouvé ce soir-là. Identifier ce changement de voix avant d’expliquer le sentiment exprimé à la fin.
 
 ## Marianne Moore, *Complete Poems*
 
@@ -631,7 +635,7 @@ La page 4 juxtapose des débuts de poèmes, des titres seuls et des notes. La no
 
 **Problématique** · What kind of craftsmanship can be seen in a pangolin?
 
-The gloss on *gizzard* takes us inside an animal. The vine attributed to Thomas of Leighton Buzzard takes us to a piece of ironwork in Westminster Abbey. A vine in iron already makes a living form out of hard material. That makes it a particularly telling comparison for the flexible armour of a living creature. The movement suggested by *swarms on him* puts any static design under pressure. **To admire the pangolin’s workmanship is to ask how an intricate structure works in motion.**
+The gloss on *gizzard* takes us inside an animal. The vine attributed to Thomas of Leighton Buzzard takes us to a piece of ironwork in Westminster Abbey. A vine in iron already makes a living form out of hard material. That makes it a particularly telling comparison for the flexible armour of a living creature. When the ants swarm over it, the plates quiver, and the analogy with ironwork becomes a question of how armour moves under attack. **To admire the pangolin’s workmanship is to ask how an intricate structure works in motion.**
 
 > [!METHODE]
 > La note explique *gizzard* par *stomach*. Le français « gésier » conserve la précision anatomique. Une autre note identifie un fragment de ferronnerie à Westminster. Formuler ensuite le point commun que la comparaison rend sensible, par exemple la tension entre dureté et souplesse.
@@ -641,26 +645,26 @@ The gloss on *gizzard* takes us inside an animal. The vine attributed to Thomas 
 *England* · p. 46–47 · du début à « no conclusions may be drawn »
 
 > [!INDICATION]
-> Mettre en regard le statut du titre géographique et la forme passive qui borne l’extrait. Que ferait attendre une série de portraits de pays ?
+> Mettre en regard le titre et la succession des pays dans la première phrase. Suivre ensuite le passage de l’exemple de prononciation à la comparaison des champignons, jusqu’au passif qui clôt l’extrait.
 
 #### Solution
 
 **Problématique** · What can particulars tell us about a country?
 
-A country’s name promises a recognisable whole. Moore’s eye for differences of scale, from rivers to small towns and their imposing religious buildings, makes the act of grouping details conspicuous. Such details can tempt a reader to convert a traveller’s impressions into a national character. The passive *no conclusions may be drawn* gives restraint the authority of a rule. **The passage cultivates the very appetite for generalisation that its last available words put on trial.**
+A country’s name promises a recognisable whole. Moore’s eye for differences of scale, from rivers to small towns and their imposing religious buildings, makes the act of grouping details conspicuous. The repeated *and* soon makes England one example in a list that reaches America, where even the pronunciation of a vowel is offered as a possible basis for judgement. The question about mushrooms and poisonous toadstools exposes the error of inferring a shared character from a resemblance. The passive *no conclusions may be drawn* gives restraint the authority of a rule. **The passage cultivates the very appetite for generalisation that its last available words put on trial.**
 
 ### Q43
 
 *The Staff of Aesculapius* · p. 165–166
 
 > [!INDICATION]
-> Identifier le personnage mythologique. Dessiner mentalement son attribut et se demander ce qu’un bâton fait dans la main de quelqu’un.
+> Partir d’Hippocrate et du contraste entre expérimentation et spéculation. Quel lien la question finale invite-t-elle à faire entre le cadre offert aux cellules et les deux éléments de l’emblème ?
 
 #### Solution
 
-**Problématique** · What does the emblem of healing let us see about support?
+**Problématique** · How does an ancient emblem come to express the work of medical research?
 
-Aesculapius is the god of healing. In the traditional emblem a serpent coils around a single staff. The upright support and the sinuous living line are inseparable. The noun Moore puts first also belongs to ordinary life. A person leans on a staff when walking unaided is difficult. The emblem thus allows us to imagine the weight that the polished sign of a profession might have to bear. **The title offers a way of judging the prestige of healing by the practical support it affords.**
+Aesculapius is the god of healing, and his traditional emblem joins a staff and a serpent. Moore begins with Hippocrates replacing speculation with experiment and follows a virologist still searching for answers. Even a vaccine with temporary effects can yield knowledge for the next attempt. When the poem describes cells growing into an implanted sponge, an inert framework provides support for living tissue. The staff and the serpent reappear in the final question, where the staff provides a framework and the serpent’s shedding of its skin suggests renewal. **Moore uses the old emblem to recognise a kind of mastery achieved through experiment and provisional gains.**
 
 ### Q44
 
@@ -673,7 +677,7 @@ Aesculapius is the god of healing. In the traditional emblem a serpent coils aro
 
 **Problématique** · Who qualifies as a connoisseur?
 
-A critic can explain a preference. A connoisseur is credited with the power to discriminate. Moore tests both claims against the efforts of a small ant carrying a burden. Its repeated adjustments invite admiration for a creature that will never explain its decisions to us. The more closely the watcher follows a tiny movement, the harder it becomes to reserve exacting standards for the cultivated human observer. There is a further joke in the care taken to describe such unstudied care. **The poem performs the discrimination it discovers outside the world of professional taste.**
+A critic can explain a preference. A connoisseur is credited with the power to discriminate. Moore tests both claims against the efforts of a small ant carrying a burden. It circles back to its starting point and repeats the route with a different burden. The precision with which Moore charts this pointless-looking activity makes it an object of attention, even as the poem questions the merit of having had the experience at all. The swan’s appetite and the ant’s persistence also make the word *fastidiousness* harder to treat as straightforward praise. **The poem asks connoisseurs to examine the value of their own habits of attention.**
 
 ### Q45
 
@@ -686,7 +690,7 @@ A critic can explain a preference. A connoisseur is credited with the power to d
 
 **Problématique** · How much of a picture can a viewer own?
 
-*When I buy pictures* allows us to imagine a collector with money to spend. The opening qualification moves the transaction into the imagination of the person looking. The note on a snipe demands a further adjustment of sight. There is a particular marsh bird to recognise where a casual viewer might simply see decoration. **Possession becomes a test of the attention one can give an object, and the object may still exceed the collector’s categories.**
+*When I buy pictures* allows us to imagine a collector with money to spend. The opening qualification moves the transaction into the imagination of the person looking. The note on a snipe demands a further adjustment of sight. It helps us picture the legs evoked by the compound *snipe-legged*, which describes a three-part hieroglyph. **Possession becomes a test of the attention one can give an object, and the object may still exceed the collector’s categories.**
 
 ### Q46
 
@@ -722,7 +726,7 @@ Where should we look for New York? One unexpectedly good answer would be at the 
 
 Take the fur trade. The date 1921 in Moore’s note gives the shift of the wholesale trade from St. Louis to New York the precision of a commercial record. It also makes the city’s importance contingent. Another city used to occupy that place. A *picardel*, an Elizabethan ruff, asks us to imagine an object with a quite different history. In both cases a seemingly self-contained name opens onto a route by which objects acquire meaning and value.
 
-The editor glosses *accrete* as growth by accumulation. It is a useful description of what happens to a reader who follows the notes. Each act of looking something up adds a layer to the poem. Even the phrase *accessibility to experience* comes with an acknowledgement of Henry James, another voice admitted into the portrait.
+The editor glosses *accrete* as growth by accumulation. It is a useful description of what happens to a reader who follows the notes. Each act of looking something up adds a layer to the poem. Even the phrase *accessibility to experience* comes with an acknowledgement of Henry James, another voice admitted into the portrait. The successive refusals in the closing lines distinguish access to experience from possession or plunder, so accumulation alone can hardly define the city.
 
 **Moore’s New York is recognisable by its capacity to receive and rearrange material from elsewhere. Her reader has to practise that hospitality too.**
 
@@ -741,7 +745,7 @@ It records a difficulty that a reader may have. I can use it to describe the wor
 
 **Problématique** · Why does the beginning of a poem about marriage sound like a dispute over terms?
 
-Calling marriage an institution gives it the weight of an established order. To reconsider it as an enterprise puts risk and the work of two people back into the definition. Even Adam, who might have supplied the authority of a first example, enters the language of a trial. *Exonerating* presupposes that someone could have been blamed. **The effort to define marriage turns into an inquiry into the distribution of responsibility between its partners.**
+Calling marriage an institution gives it the weight of an established order. The tentative substitution of *enterprise* makes the reader hear a voice revising its terms as it speaks. The demand for a public promise about a private obligation sharpens the problem of deciding who can judge a marriage. The question put to Adam and Eve turns inherited authority into an imagined conversation, and Adam ends up in the language of a trial. *Exonerating* presupposes that someone could have been blamed. **The effort to define marriage turns into an inquiry into the distribution of responsibility between its partners.**
 
 ### Q49
 
@@ -754,10 +758,10 @@ Calling marriage an institution gives it the weight of an established order. To 
 
 **Problématique** · What room does a union leave for two voices?
 
-*He says* places a frame around the rhetorical flourish *What Monarch*. A speaker may claim a sovereign position, yet the reader can hear that position as one person’s speech among others. At the other end, what does *not* in *not to unity* actually govern? To be opposed to unity and to deny being opposed to it would be quite different positions. Even to hear the closing words correctly, we need to follow the syntax of an argument. The distance between the two spouses can be heard in the way speech has to be attributed. **Moore makes the persistence of separate voices a problem for any effortless definition of togetherness.**
+*He says* places a frame around the rhetorical flourish *What Monarch*. A speaker may claim a sovereign position, yet the reader can hear that position as one person’s speech among others. The counterclaims introduced by *She says* make attribution part of the argument. At the close, the syntax distinguishes opposition between the two opposites from opposition to unity itself. Read in that light, their quarrel poses a real question about the kind of unity that could accommodate both voices. **Moore makes the persistence of separate voices a problem for any effortless definition of togetherness.**
 
 > [!PIEGE]
-> Une négation tronquée ne permet pas d’identifier le sens de toute la proposition. Dans *I object to uniformity, not to unity*, l’objection épargne l’unité. Cet exemple construit éclaire le problème grammatical sans restituer le vers manquant.
+> Le syntagme final ne livre pas seul la portée de la négation. Dans le poème, repérer le participe dont dépendent les deux compléments, puis préciser à quoi les termes s’opposent.
 
 ### Q50
 
@@ -770,20 +774,20 @@ Calling marriage an institution gives it the weight of an established order. To 
 
 **Problématique** · Where can a history of Virginia begin?
 
-*Virginia Britannia* puts the colony into a pair of sonorous names. Jamestown offers an apparently firm point of departure for a British story. Yet the note identifying Werewocomoco as Powhatan’s capital locates another centre of authority on the same ground. A fritillary, the butterfly named in the notes, belongs to a natural history with a different measure of time again. **The act of selecting a beginning becomes visible as a choice about whose geography and whose time will count.**
+*Virginia Britannia* puts the colony into a pair of sonorous names. Jamestown offers an apparently firm point of departure for a British story. As the first permanent English settlement in what became one of the Thirteen Colonies, it can serve as a founding landmark. Yet the note identifying Werewocomoco as Powhatan’s capital locates another centre of authority on the same ground. The temporal clause beginning with *since* places Indigenous knowledge of the land before the English garden. A fritillary, the butterfly named in the notes, belongs to a natural history with a different measure of time again. **The act of selecting a beginning becomes visible as a choice about whose geography and whose time will count.**
 
 ### Q51
 
 *Virginia Britannia* · p. 108–109 · de « Observe the terse Virginian » à « fuchsia and camellia, none »
 
 > [!INDICATION]
-> Comparer la brièveté annoncée par *terse* à la diversité des noms glosés. Lire à voix haute les noms des deux animaux.
+> Identifier le référent de *the terse Virginian* et suivre les sons que cet animal produit. Chercher ensuite ce que le dernier mot, *none*, laisse sous-entendu.
 
 #### Solution
 
 **Problématique** · How can an invitation to observe a type generate so much variety?
 
-*Observe* promises a demonstration and *the terse Virginian* offers a figure one might define in very few words. Then there is the work of saying *whippoorwill* and *katydid*, names that let an English ear hear calls in syllables. Chickahominy can designate both a people and a river. By the time we reach *fuchsia and camellia*, observation has multiplied the possible objects of attention. **A verbal portrait of terseness depends on an extraordinary abundance of names.**
+*Observe* promises a demonstration and *the terse Virginian* initially sounds like a regional character. It turns out to be a mockingbird that imitates, among other sounds, the calls of the whippoorwill and the katydid. The comparison with a sculpted eye and the lead figures on the garden table juxtapose a living imitator and the garden’s own imitations. Chickahominy can designate both an Indigenous people and a river. The clipped *none* at the end concerns the listed flowers’ lack of scent. **The extract repeatedly changes what we are asked to notice, from a bird’s mimicry to the limits of an ornamental garden.**
 
 > [!METHODE]
 > Traiter les gloses comme des aides à la lecture. Le livret associe *whippoorwill* à un oiseau nocturne et *katydid* à un insecte. Les deux noms se prêtent à une lecture sonore. Pour *Chickahominy*, la double désignation d’un peuple et d’un cours d’eau suffit ici.
@@ -793,29 +797,29 @@ Calling marriage an institution gives it the weight of an established order. To 
 *Virginia Britannia* · p. 110–111 · de « Priorities were cradled » à la fin
 
 > [!INDICATION]
-> Écouter le rapprochement entre *Priorities* et *cradled*. À quelles sortes de preuves la graine et la poterie pourraient-elles appartenir ?
+> Écouter le rapprochement entre *Priorities* et *cradled*. Quel rapport les objets du catalogue et le changement d’échelle final entretiennent-ils avec une revendication de préséance ?
 
 #### Solution
 
 **Problématique** · How can a claim to historical precedence be put within reach of the senses?
 
-*Priorities* invites a contest over what came first. *Were cradled* brings the abstraction down to the scale of a child held and tended. The notes on caraway seed and on Lawrence pottery, American earthenware introduced in the 1870s, suggest two quite different ways for a past to persist, through living material and through manufactured objects. **The phrase makes origins depend on what people have nurtured, and the objects invite us to consider what they have kept.**
+*Priorities* invites a contest over what came first. *Were cradled* brings the abstraction down to the scale of a child held and tended. Lawrence pottery places a manufactured object in the history of the region, while the image of caraway seeds describes the markings of a sparrow. The poem also compares colonisers to strangling plants and ends with the clouds dwarfing the town. **The changes of scale and the sequence of glimpses make Virginia’s claim to priority sound less like an established rank than a local boast open to scrutiny.**
 
 > [!METHODE]
-> Les notes mettent un nom de graine, *caraway-seed*, en regard d’une céramique, *Lawrence pottery*, située dans les années 1870. Les prononcer puis donner un exemple de durée propre à chacun des deux objets permet de revenir au mot *Priorities* sans transformer la prise de parole en catalogue.
+> Repérer la fonction de chaque détail dans la phrase. La poterie est un objet du catalogue régional. Le nom de la graine entre dans une description du plumage. Le passage du mobilier au vivant, puis des arbres aux nuages, change la mesure de l’importance.
 
 ### Q53
 
 *To a Giraffe* · p. 215
 
 > [!INDICATION]
-> Remplacer *To* par *The* et imaginer ce que ce changement ferait à la place du spectateur et à celle de l’animal.
+> Comparer *To a Giraffe* et *A Giraffe*. Le corps du poème s’adresse-t-il à l’animal annoncé par le titre ou le fait-il intervenir autrement ?
 
 #### Solution
 
-**Problématique** · Who is looking at whom in an address to a giraffe?
+**Problématique** · What happens when a poem addressed to a giraffe treats it as an example?
 
-*To a Giraffe* turns an animal one might expect to see exhibited into the possible recipient of speech. The choice of *a* still leaves it poised between an individual encounter and an example of a species. Height gives that shift a comic physical dimension. To address this listener, a human observer might actually have to look up. **The direction of the address unsettles the easy superiority of the person doing the describing.**
+*To a Giraffe* makes the animal a possible recipient of speech. In the poem, it appears in the third person as the example of a tall creature able to reach the top leaves, and as an animal with little inclination to converse. The opening conditional asks whether refusing the personal and the literal leaves a speaker any other way to live. Describing the giraffe’s diet gives that abstract question a comic physical form. **The promised address becomes a way to ask what human speakers give up when they try to keep their distance.**
 
 ### Q54
 
@@ -828,7 +832,7 @@ Calling marriage an institution gives it the weight of an established order. To 
 
 **Problématique** · How can a concession generate an argument for strength?
 
-*Nevertheless* makes us hear an objection before we know what it is. The struggling strawberry gives the logic of the title a visible form. What might look like damage draws attention to the extraordinary number of seeds at the surface of the fruit. The eye moves from the injuries of an individual specimen to a capacity for renewal. **The poem earns its confidence by looking closely enough at weakness to discover what can persist through it.**
+*Nevertheless* makes us hear an objection before we know what it is. The struggling strawberry gives the logic of the title a visible form. Where the damaged fragments meet, the seeds make the fruit resemble a hedgehog or a starfish. Later examples separate what is harmed from what can grow, as frost kills the leaves while the roots survive. The ending gives fortitude two tasks, overcoming a threat and mastering oneself. **The concession announced in the title develops from an observation about damage into an argument about what strength requires.**
 
 ## William Shakespeare, *Twelfth Night*
 
@@ -852,11 +856,11 @@ I.1 et I.2.1–5 · « If music be the food of love » … « What think you sai
 
 **Problématique** · What changes when the sound of Orsino’s court gives way to the shore?
 
-I would like to begin by listening for a change of audience. Orsino has people ready to play for him. Viola has to persuade other people to speak to her. The first five lines of the second scene make us hear the first scene differently.
+I would like to begin by listening for a change of audience. Orsino has people ready to play for him. Viola has to ask other people for information she cannot obtain herself. The first five lines of the second scene make us hear the first scene differently.
 
 In *If music be the food of love*, an appetite seems to call for satisfaction. Orsino wants to go a step further. He would like so much music that the appetite itself will die. A musician on stage has to deal with the practical consequences. The same patron can ask for excess, want a favourite passage repeated, then find that it has lost its sweetness. An actor need only let the musicians look at one another for us to feel the comedy of such absolute command over other people’s time.
 
-Now the scene changes. Viola needs a place to be named and a judgement about her brother’s chances of survival. Where Orsino could bring a performance to a halt, she has to leave room for an answer. The appeal *What think you sailors?* is still hanging in the air at the end of the extract. The cut makes us wait with her.
+Now the scene changes. Viola needs a place to be named and a judgement about her brother’s chances of survival. Where Orsino could bring a performance to a halt, she has to leave room for an answer. Viola’s *perchance* holds hope and grief in suspension, and her question to the sailors is still hanging in the air at the end of the extract. The cut makes us wait with her.
 
 Both figures have reason to imagine an absent person. **The difference lies in what they need from an audience. Orsino can have his feeling played back to him. Viola must listen for news that might change hers.**
 
@@ -875,7 +879,7 @@ I.2.1–61 · « What country, friends » … « silence to my wit »
 
 **Problématique** · How does Viola gain the means of acting in a strange country?
 
-Viola first depends on other people to name the place and supply news of Sebastian. *Friends* is already a small act of trust. As the Captain describes Illyria, information turns into material for a plan. Viola can imagine entering Orsino’s service in disguise, provided the man who knows her story will keep it to himself. The wit of the final exchange seals their bargain. **Viola gains a public role by making a private agreement about silence.**
+Viola first depends on other people to name the place and supply news of Sebastian. *Friends* is already a small act of trust. As the Captain describes Illyria, information turns into material for a plan. When serving Olivia proves impracticable, Viola proposes that the Captain present her to Orsino as a eunuch. The extract ends with her request that his silence serve her wit, before he gives his word. **Viola can claim a public role only if the person who knows her story agrees to keep it private.**
 
 ### Q57
 
@@ -930,7 +934,7 @@ I.5.197–253 · « Lady, you are the cruellest » … « let it be »
 
 **Problématique** · Why does a messenger become more persuasive than the lover who sent him?
 
-Cesario begins by accusing Olivia of cruelty should she allow her beauty to die without a copy. Her mock inventory breaks that beauty down into absurdly countable parts. Then the imagined willow cabin gives her something she can hear, a solitary voice calling her name until the landscape answers. Olivia’s interest turns towards the person capable of imagining that voice. **Viola performs desire most convincingly at the very moment when her performance ceases to serve Orsino.**
+Cesario begins by accusing Olivia of cruelty should she allow her beauty to die without a copy. Olivia’s mock inventory breaks that beauty down into absurdly countable parts. The hypothetical first person in the willow-cabin speech puts Cesario in the lover’s place and gives Olivia something she can hear, a solitary voice calling her name until the landscape answers. Olivia’s interest turns towards the person capable of imagining that voice. **Viola performs desire most convincingly at the very moment when her performance ceases to serve Orsino.**
 
 > [!PIEGE]
 > Les deux passages de I.5 partagent les vers 197 à 204 dans les repères du recueil. Le compliment et la riposte d’Olivia peuvent conclure l’examen du dévoilement en Q59 et lancer celui du changement de voix en Q60. Il faut adapter la fonction des mêmes mots à la coupe.
@@ -946,7 +950,7 @@ II.3.74–136 · « For the love of God » … « distinction of our hands »
 
 **Problématique** · How does a quarrel about noise become a plot about writing?
 
-Malvolio hears a household out of order and invokes his mistress’s authority to quiet it. Sir Toby can sing over him and challenge his right to prescribe everyone’s pleasures. Maria has a more durable answer. Her handwriting is close enough to Olivia’s to make the mistress appear to speak when she is absent. **The revellers discover that the very deference on which the steward relies could make him obey a counterfeit command.**
+Maria first asks for quiet, and Malvolio then invokes his mistress’s authority to restore order. Toby and Feste answer in alternating lines of song. Toby’s image of cakes and ale turns a dispute over noise into an argument about whose conduct can determine the pleasures of an entire household. Maria has a more durable answer. Her handwriting is close enough to Olivia’s to make the mistress appear to speak when she is absent. **The revellers discover that the very deference on which the steward relies could make him obey a counterfeit command.**
 
 ### Q62
 
@@ -959,7 +963,7 @@ II.4.1–64 · « Give me some music » … « to weep there »
 
 **Problématique** · Whose love story is Orsino listening to?
 
-Orsino thinks he can read a young man’s love in Cesario’s face. Viola can tell the truth about the age and appearance of the person she loves because her listener assumes that person is a woman. The audience hears a declaration made almost to the beloved’s face. Feste’s song then allows disappointed love to speak quite openly of death and burial. **The court can commission a perfect expression of suffering in song while failing to hear the living lover standing beside it.**
+Orsino thinks he can read a young man’s love in Cesario’s face. Viola can tell the truth about the age and appearance of the person she loves because her listener assumes that person is a woman. Her two replies mirror Orsino’s looks and age back to him, so the audience hears a declaration in what he takes for an echo of his own situation. Feste’s song then allows disappointed love to speak quite openly of death and burial. **The court can commission a perfect expression of suffering in song while failing to hear the living lover standing beside it.**
 
 ### Q63
 
@@ -988,20 +992,20 @@ III.1.1–58 · « Save thee friend » … « taint their wit »
 
 **Problématique** · How can a fool make a living out of the distance between two meanings?
 
-Asked whether he lives by his music, Feste answers in terms of living near a church. The same little word *by* can name a source of income or a neighbour. Viola, herself dependent on a gap between appearance and identity, proves an unusually good partner. Once the fool has gone she measures the intelligence required to adapt a joke to each listener. **Her appreciation turns the apparent freedom to play with words into a demanding form of professional judgement.**
+Asked whether he lives by his music, Feste answers in terms of living near a church. The same little word *by* can introduce a means of earning a living or express proximity. Viola, herself dependent on a gap between appearance and identity, proves an unusually good partner. Once the fool has gone she measures the intelligence required to adapt a joke to each listener. **Her appreciation turns the apparent freedom to play with words into a demanding form of professional judgement.**
 
 ### Q65
 
 III.1.78–137 · « Let the garden door » … « my passion hide »
 
 > [!INDICATION]
-> Suivre les entrées et sorties dans le jardin. À qui profite le tête-à-tête lorsque le sens du mot *mistress* devient incertain ?
+> Suivre les entrées et sorties dans le jardin. Mettre l’aveu final d’Olivia en regard de la réponse par laquelle Viola récuse l’identité qu’Olivia lui prête.
 
 #### Solution
 
 **Problématique** · What does Olivia risk by arranging to speak to Cesario alone?
 
-An order about the garden door lets Olivia control access to herself. She can also dismiss the cover story of the ring and acknowledge how she tried to draw the messenger back. But the greater her candour, the more difficult an equally candid answer becomes for Viola. In reserving her heart to herself alone among women, Viola can tell the truth about her sex in words that Olivia will hear as a refusal by a young man. **Privacy removes Olivia’s witnesses without removing the dramatic irony that makes her declaration so exposed.**
+An order about the garden door lets Olivia control access to herself. She can also dismiss the cover story of the ring and acknowledge how she tried to draw the messenger back. But the greater her candour, the more difficult an equally candid answer becomes for Viola. Viola denies being the person Olivia thinks she is without explaining why. Olivia then swears her love and ends the extract by saying that she cannot hide her passion. **Privacy removes Olivia’s witnesses without removing the dramatic irony that makes her declaration so exposed.**
 
 ### Q66
 
@@ -1034,13 +1038,13 @@ Two reluctant opponents have been made to believe in one another’s ferocity. A
 V.1.295–373 · « My lord so please you » … « it raineth every day »
 
 > [!INDICATION]
-> Distinguer les personnes qui quittent la scène et celle qui garde la parole. Écouter le retour de la pluie après le règlement des mariages.
+> Distinguer les personnes qui quittent la scène et celle qui garde la parole. Écouter le retour de la pluie après la promesse d’une célébration commune.
 
 #### Solution
 
 **Problématique** · Who owns the ending of the comedy?
 
-Once the handwriting has been explained, the audience might expect Malvolio to share its amusement. His departure with a promise of revenge makes the cost of that expectation audible. Orsino can still project a happy future for the couples. Feste has the last word in a different tense. His song carries a person through successive ages while the rain keeps falling. By staying to address the spectators, the hired entertainer outlasts the people who could dismiss him. **The marriages offer an ending for particular characters. The song gives the audience back the ordinary time in which injuries and pleasures recur.**
+Olivia proposes to make the couples’ new alliance public. Once the forgery has been exposed, Fabian appeals to shared laughter, but Malvolio has reason to withhold it. His departure with a promise of revenge makes the cost of that expectation audible. Orsino can still project a happy future for the couples. Feste has the last word in a different tense. His song carries a person through successive ages while the rain keeps falling. By staying to address the spectators, the hired entertainer outlasts the people who could dismiss him. **The prospect of a wedding celebration offers closure for the couples. The song gives the audience back the ordinary time in which injuries and pleasures recur.**
 
 > [!PIEGE]
 > La dernière chanson est la fin de la pièce. Les deux extraits suivants dans le recueil reviennent en arrière dans V.1. À l’oral, restituer ce que sait chaque personnage au moment où la scène se joue.
@@ -1063,13 +1067,13 @@ Orsino recognises the countess he desires. Olivia recognises the person she take
 V.1.200–257 · « One face, one voice » … « woman’s weeds »
 
 > [!INDICATION]
-> Comparer l’effet visuel de l’entrée des jumeaux au temps que prend leur reconnaissance. Que reste-t-il à aller chercher hors scène ?
+> Comparer l’effet visuel de l’entrée de Sebastian, alors que Viola est déjà en scène, au temps que prend leur reconnaissance. Que reste-t-il à aller chercher hors scène ?
 
 #### Solution
 
 **Problématique** · Why is seeing the twins together only the beginning of recognition?
 
-*One face, one voice* gives the onlookers a magnificent paradox. Two bodies stand before them and the senses report a single identity. Sebastian and Viola turn to memories of their father and to dates each can check against a private history. Even then, the clothes in which Viola could present herself as a woman are elsewhere. **The theatre can produce the wonder of doubling in an instant, while kinship, testimony and costume have to restore two distinct social lives.**
+*One face, one voice* gives the onlookers a magnificent paradox. Two bodies stand before them and the senses report a single identity. Sebastian and Viola turn to memories of their father, including the mark on his forehead and his death on Viola’s thirteenth birthday. Even then, the clothes in which Viola could present herself as a woman are elsewhere. **The theatre can produce the wonder of doubling in an instant, while kinship, testimony and costume have to restore two distinct social lives.**
 
 ## Série Langues vivantes — Analyse d’un texte hors programme (LV1)
 
@@ -1103,7 +1107,7 @@ A trigger law is designed to take effect once a specified event occurs. In Texas
 
 **Problématique** · How much credit can one signature claim?
 
-The opening sigh of relief prepares a celebration. Biden appears as the agent of a completed act. Then the 124 years pull attention away from a single president towards generations of people who pressed for federal action against lynching and never saw it taken. **The length of the achievement is also an indictment of the length of the delay.** The signature allows both to be seen at once.
+The opening sigh of relief prepares a celebration. Biden appears as the agent of a completed act: he signed the Emmett Till Antilynching Act on 29 March 2022. The 124 years go back to Ida B. Wells’s appeal for federal action in 1898. The first bill was introduced in Congress in 1900. **The editorial celebrates the passage of a specific federal law while treating the time it took to secure it as evidence of political failure.**
 
 ### Q73
 
@@ -1205,9 +1209,9 @@ Maria Nugent, Gaye Sculthorpe, Howard Morphy · *The Conversation* · 01/12/2021
 
 One word in this headline from *The Conversation* sounds particularly confident. It is the very first one, *We*. The three researchers can speak together about the result of an inventory. Could the same *we* make a decision about the future of the objects?
 
-The first sentence gives us a precise verb, *identified*, and an impressive count of 39,000 objects. It also places two geographical descriptions side by side. Objects described through their Indigenous Australian origins are located through the British institutions that hold them. An inventory can start to close that distance by making the whereabouts of an object known to people who have an interest in it.
+The first sentence gives us a precise verb, *identified*, and an impressive count of 39,000 objects. It also places two geographical descriptions side by side. The headline names UK museums, but the article’s total combines about 38,400 objects in the UK and about 600 in Ireland. Both locations matter because the survey traces Indigenous Australian belongings across British and Irish collections. An inventory can start to close that distance by making the whereabouts of an object known to people who have an interest in it.
 
-Now consider what the number cannot tell us. One item might have a documented history of transfer. Another might require the museum to consult several communities even to establish who should be involved in a decision. Treating the whole collection as a single case could reproduce the exclusion that a return is meant to repair.
+Now consider what the number cannot tell us. The authors give the example of three boomerangs whose sale by their Aboriginal maker was documented in a traveller’s journal but omitted from the museum record. They also warn that incomplete information can leave community members with the authority to speak about particular objects out of discussions. Repatriation is one option, and some communities also seek access to objects for education. Treating the whole collection as a single case could reproduce the exclusion that a return is meant to repair.
 
 That is why the last phrase about time cuts both ways. Consultation takes time. A museum that already has possession can also benefit from every delay. Who can ask for a decision, and who is entitled to say that the inquiry is complete? **The inventory measures the scale of the undertaking. The distribution of authority over its timetable would tell us much more about the fairness of the process.**
 
@@ -1265,7 +1269,7 @@ A demonstrator may predict that a summit will fail in the hope of forcing negoti
 
 **Problématique** · What exactly is being offered under the name of Eton?
 
-The question trades on the surprise of finding a famous fee-paying school available free of charge in northern England. The more precise announcement concerns three sixth forms, institutions for the final years of secondary education. The warning to middle-class readers then introduces the question of eligibility. **The headline first sells the dream of unqualified access to prestige, then makes the reader experience the presence of an admissions boundary.**
+The question plays on the idea of gaining free access to the prestige of a famous fee-paying school. The announcement concerns a plan by Eton and Star Academies for three separate state-funded sixth-form colleges in the Midlands and northern England, for the final years of secondary education. The warning to middle-class readers then introduces the question of eligibility. **The headline first sells the dream of unqualified access to prestige, then makes the reader ask how selective schools would serve the intended communities.**
 
 > [!PIEGE]
 > En Grande-Bretagne, Eton appartient aux *public schools*, établissements privés payants. Une *state school* relève du financement public. *Sixth form* désigne la fin de l’enseignement secondaire, en général après seize ans. Un calque sur la sixième française fausserait tout le commentaire.
@@ -1401,7 +1405,7 @@ A feather in someone’s cap usually gives them something to boast about. The wo
 
 **Problématique** · What does it mean to say that slavery shaped Harvard?
 
-The difficulty announced by *hard* may lie in accepting a truth that unsettles a cherished account of intellectual merit. *Shaped* makes a claim about formation. A connection between an individual donor and slavery would acquire institutional significance if, for instance, the donation determined who could study or what the university could build. **The argument requires a route from historical association to the lasting distribution of educational resources.**
+The difficulty announced by *hard* may lie in accepting a truth that unsettles a cherished account of intellectual merit. *Shaped* makes a claim about formation. Harvard’s president and the chair of its slavery initiative published the piece when the university released its report. The authors trace two concrete connections: enslaved people worked for the university community, and donors who profited from slavery helped to fund Harvard’s growth. **Showing how the institution benefited gives the authors grounds to argue that it also bears a responsibility to act.**
 
 ### Q94
 
@@ -1414,7 +1418,7 @@ The difficulty announced by *hard* may lie in accepting a truth that unsettles a
 
 **Problématique** · How does a count of deaths become a charge of public failure?
 
-*More than* makes a million a threshold already crossed. The present perfect gathers individual deaths into a record that reaches the moment of writing. *Still* then gives that record a second function. It measures how long institutions have had reason to respond. **The number establishes the scale of the emergency.** Judging the adequacy of the response also requires asking which losses an available response could have prevented.
+*More than* makes a million a threshold already crossed. The present perfect gathers individual deaths into a record that reaches the moment of writing. *Still* then stresses how long the response has fallen short. Beth Macy gives that charge substance by describing the work of local outreach providers and comparing their limited means with the national mobilisation against COVID-19. **The number establishes the scale of the emergency.** The contrast between those two responses lets Macy argue that barriers to care and failures of coordination have made the emergency worse.
 
 ### Q95
 
@@ -1427,7 +1431,7 @@ The difficulty announced by *hard* may lie in accepting a truth that unsettles a
 
 **Problématique** · How can enthusiastic supporters be recast as victims of a sales pitch?
 
-*Cheering on* makes conservatives sound like spectators who have chosen their champion. To be sold a bill of goods is to be taken in by a misleading promise. The passive makes room for sympathy with the people deceived while directing ridicule at their enthusiasm. **The idiom puts the burden on the writer to identify the promise and show why it cannot be kept.** It leaves the seller conveniently unnamed.
+*Cheering on* makes conservatives sound like spectators who have chosen their champion. To be sold a bill of goods is to be taken in by a misleading promise. The passive makes room for sympathy with the people deceived while directing ridicule at their enthusiasm. **The idiom puts the burden on the writer to identify the promise and show why it is misleading.** It leaves the seller conveniently unnamed.
 
 ### Q96
 
@@ -1440,7 +1444,7 @@ The difficulty announced by *hard* may lie in accepting a truth that unsettles a
 
 **Problématique** · What can a Korean television success establish about free trade?
 
-An international audience for *Squid Game* gives viewers an immediately recognisable benefit of cultural exchange. A platform that connects a Korean production with viewers abroad expands the range of stories available to both sides of that transaction. But a hit tells us little about which trade barriers mattered or how revenue was divided. **The series vividly illustrates the possibility of a gain from exchange while leaving the distribution of gains open.**
+An international audience for *Squid Game* gives viewers an immediately recognisable benefit of cultural exchange. A streaming platform can give viewers abroad access to more stories and a Korean production access to a larger audience. But a hit tells us little about which trade barriers mattered or how revenue was divided. **The series vividly illustrates the possibility of a gain from exchange while leaving the distribution of gains open.**
 
 ### Q97
 
@@ -1502,13 +1506,13 @@ Readers are told on the first day of the year that Brexit will hurt the Prime Mi
 Adam Forrest · *The Independent* · 09/08/2021 · « Quarter of Tory donations come from just 10 people »
 
 > [!INDICATION]
-> Identifier le dénominateur de *quarter*. Que changerait le remplacement de *donations* par *donors* ?
+> Que faut-il vérifier pour savoir si *quarter* porte sur un nombre de dons ou sur leur montant total ? Que changerait le remplacement de *donations* par *donors* ?
 
 #### Solution
 
 **Problématique** · When does dependence on a few donors raise a democratic question?
 
-A quarter measures a share of donations to the Conservative Party, while ten counts people. We would need the figures behind the headline to distinguish the number of gifts from their total value. The force of *just* comes from bringing those scales together. If a party depends heavily on a few sources of funding, the prospect of losing one could give its preferences unusual weight even without an explicit bargain. **Concentration is a reason to examine access to decision makers.** The proportion on its own cannot demonstrate that a policy was bought.
+In the article, the quarter is a share of the money the Conservative Party received from individuals since Boris Johnson became prime minister. Ten donors contributed just over £10 million out of £38.6 million, roughly 26%. The force of *just* comes from bringing those scales together. If a party depends heavily on a few sources of funding, the prospect of losing one could give its preferences unusual weight even without an explicit bargain. **Concentration is a reason to examine access to decision makers.** The proportion on its own cannot demonstrate that a policy was bought.
 
 ### Q102
 
@@ -1563,7 +1567,7 @@ Ben Lawrence · *The Daily Telegraph* · 07/10/2021 · « A degree of elitism is
 
 **Problématique** · Can a broadcaster select demanding work and still address everyone?
 
-*Elitism* can describe a preference for a narrow social group or a willingness to programme difficult material. The small qualification *a degree of* invites a defence of selectivity. A public broadcaster could make a demanding concert available to people who could never attend it in person. **High standards in the choice of work can widen access, provided the audience is given a genuine way in.**
+*Elitism* can describe a preference for a narrow social group or a willingness to programme difficult material. The small qualification *a degree of* invites a defence of selectivity. A public broadcaster such as the British Broadcasting Corporation (BBC) could make a demanding concert available to people who could never attend it in person. **High standards in the choice of work can widen access, provided the audience is given a genuine way in.**
 
 ### Q106
 
@@ -1576,7 +1580,7 @@ Philip Johnston · *The Daily Telegraph* · 13/04/2022 · « The NHS model has f
 
 **Problématique** · How does a diagnosis of NHS failure limit the range of remedies?
 
-*Model* takes the argument beyond a particular problem such as long waits to the design of the health service. *Until* then makes agreement on that diagnosis a condition of change. Yet delays might respond to an increase in staffing under the same arrangements for funding and access. **A claim about the failure of the whole design needs to explain why improvements within it would fail.** The headline asks readers to accept that conclusion at the outset.
+*Model* takes the argument beyond a particular problem such as long waits to the design of the National Health Service (NHS). *Until* then makes agreement on that diagnosis a condition of change. Yet delays might respond to an increase in staffing under the same arrangements for funding and access. **A claim about the failure of the whole design needs to explain why improvements within it would fail.** The headline asks readers to accept that conclusion at the outset.
 
 ### Q107
 
@@ -1667,14 +1671,14 @@ Tanya Gold · *UnHerd* · 03/02/2022 · « What can we learn from Southend West?
 
 **Problématique** · How far can a lesson from one constituency travel?
 
-Southend West went to the polls after the killing of its MP, David Amess. Labour and the Liberal Democrats stood aside. The choices available to voters in that by-election were therefore exceptional. A local result could therefore be highly revealing about how a community responds to a loss and a poor guide to the balance of party support across Britain. **The invitation to learn from one place calls for a judgement about what makes that place comparable to others.**
+Southend West went to the polls after the killing of its MP, David Amess. Labour and the Liberal Democrats stood aside. The choices available to voters in that by-election were therefore exceptional. A local result could be highly revealing about how a community responds to a loss and a poor guide to the balance of party support across Britain. **The invitation to learn from one place calls for a judgement about what makes that place comparable to others.**
 
 ### Q114
 
 Paul Embery · *UnHerd* · 19/10/2021 · « The Left’s shameful tribalism »
 
 > [!INDICATION]
-> Essayer d’écrire le titre avec un sujet au pluriel. À quelle valeur suppose-t-on que le groupe ait manqué pour qu’il y ait honte ?
+> Essayer de reformuler le titre en nommant plusieurs courants de gauche. À quelle valeur suppose-t-on que le groupe ait manqué pour qu’il y ait honte ?
 
 #### Solution
 
@@ -1756,7 +1760,7 @@ Rex Huppke · *USA Today* · 16/05/2022 · « Great Replacement Theory? Try lang
 
 **Problématique** · Why refuse the word *theory*?
 
-The opening question repeats the name given to a racist conspiracy narrative. *Try* abruptly invites a different description. The focus falls on the people who circulate the language and what they may gain by making others afraid. The metaphor *wielded* assigns responsibility for a rhetorical act. **Renaming the claim challenges its pretence to explain events and asks readers to examine what its circulation can do.**
+The opening question repeats the name of a racist conspiracy theory that falsely casts demographic change as a deliberate plot to replace white populations. *Try* abruptly invites a different description. The focus falls on the people who circulate the language and what they may gain by making others afraid. The metaphor *wielded* assigns responsibility for a rhetorical act. **Renaming the claim challenges its pretence to explain events and asks readers to examine what its circulation can do.**
 
 ### Q120
 
@@ -1776,13 +1780,13 @@ Susan Milligan · *US News & World Report* · 27/05/2022 · « Uvalde, Buffalo S
 Tony Lodge · *The Yorkshire Times* · 23/05/2022 · « Rail ticket experience should mirror Amazon Fresh style retail »
 
 > [!INDICATION]
-> Déplier la comparaison entre une gare et un commerce. Quel client risque de disparaître lorsque l’on parle d’une expérience unique ?
+> Situer *The Yorkshire Times* dans la presse britannique, puis déplier la comparaison entre une gare et un commerce. Quel voyageur risque d’être oublié si tous achètent leur billet de la même façon ?
 
 #### Solution
 
 **Problématique** · What should count as a good experience when buying a rail ticket?
 
-Imagine leaving a shop without stopping at a till. Applied to rail, that retail comparison makes the time and effort spent paying for a journey look like costs in their own right. A regular commuter may prize a transaction that requires almost no attention. An occasional passenger may need a person who can explain which trains a cheaper ticket covers. **The strongest test of convenience is whether the new arrangement makes an unfamiliar journey easier as well as a familiar one faster.**
+Imagine leaving a shop without stopping at a till. Applied to rail, that retail comparison makes the time and effort spent paying for a journey look like costs in their own right. In a regional newspaper from northern England such as *The Yorkshire Times*, the proposal invites readers to consider how it would work at small stations as well as at major hubs. A regular commuter may prize a transaction that requires almost no attention. An occasional passenger may need a person who can explain which trains a cheaper ticket covers. **The strongest test of convenience is whether the new arrangement makes an unfamiliar journey easier as well as a familiar one faster.**
 
 ### Q122
 
@@ -1795,7 +1799,7 @@ Jamelle Bouie · *The New York Times* · 20/05/2022 · « It’s Trump’s Party
 
 **Problématique** · Why make an accusation of lying sound like a familiar pop song?
 
-The possessive makes a political organisation sound like a celebration at which the host can set the rules. The echo of *It’s My Party* invites us to anticipate a familiar rhyme. The substitution of *lie* for *cry* turns a plea for emotional licence into a claim to control the terms of public truth. **The joke is also about the guests who keep attending on those terms.**
+The possessive makes a political organisation sound like a celebration at which the host can set the rules. The echo of *It’s My Party* invites us to recall a familiar refrain. The substitution of *lie* for *cry* turns a plea for emotional licence into a claim to control the terms of public truth. **The joke is also about the guests who keep attending on those terms.**
 
 > [!METHODE]
 > Lire *party* avec ses deux sens, parti et fête. Le rythme suffit à activer le souvenir d’une chanson chez certains auditeurs. Une fois l’allusion repérée, expliquer ce que le remplacement d’un verbe change au droit que le personnage se donne.
@@ -1854,7 +1858,7 @@ The Buffalo shooting has a date. The question it revives has the length of a lif
 
 ### Q127
 
-Anna Isa · *The Independent* · 07/04/2022 · « Revealed: Rishi Sunak’s millionaire wife avoids tax through non-dom status »
+Anna Isaac (le livret indique « Anna Isa ») · *The Independent* · 07/04/2022 · « Revealed: Rishi Sunak’s millionaire wife avoids tax through non-dom status »
 
 > [!INDICATION]
 > Relever le marqueur de révélation, la façon de nommer la personne et le verbe fiscal exact. Quel lien avec la vie publique le titre suggère-t-il ?
@@ -1899,13 +1903,13 @@ Patel and Truss occupy the positions normally given to the protagonists of a con
 Ellen Nakashima and Paulina Villegas · *The Washington Post* · 30/05/2022 · « Biden vows to ‘continue to push’ for gun laws after visiting Uvalde »
 
 > [!INDICATION]
-> Délimiter les mots directement attribués à Biden. Sur quelle partie du résultat porte l’engagement ?
+> Délimiter les mots directement attribués à Biden. Sur quoi porte précisément l’engagement ?
 
 #### Solution
 
 **Problématique** · What does Biden actually promise after visiting Uvalde?
 
-*Vows* gives the statement the solemnity of a personal commitment. The quoted *continue to push* commits Biden to sustained effort and acknowledges that effort has already encountered resistance. Passing federal legislation would also require Congress. Linking the words to the visit gives them a particular audience in a grieving community. **The promise is strongest as an undertaking to keep trying, which leaves a painful distance between the visit and an outcome.**
+*Vows* gives the statement the solemnity of a personal commitment. The quoted *continue to push* points to earlier efforts and commits Biden to keeping them up. Passing federal legislation would also require Congress. Linking the words to the visit gives them a particular audience in a grieving community. **The promise is strongest as an undertaking to keep trying, which leaves a painful distance between the visit and an outcome.**
 
 ### Q131
 
@@ -1918,7 +1922,7 @@ Paul Waldman · *The Washington Post* · 03/05/2022 · « Minority rule is the r
 
 **Problématique** · What political argument is made by speaking of Roe as already dead?
 
-In early May a leaked draft had made a reversal foreseeable. The Court had yet to deliver its final opinion. Speaking in the present turns a prospect into a political fact and moves the debate to the route by which judges acquire power. *Minority rule* invites scrutiny of representation in the institutions that select them. **The provocation lies in asking who governs through the Court before the Court has formally spoken.**
+In early May a leaked draft had made a reversal foreseeable. The Court had yet to deliver its final opinion. The present tense frames the prospective reversal as a foregone conclusion and moves the debate to the route by which judges acquire power. *Minority rule* invites scrutiny of representation in the institutions that select them. **The provocation lies in asking who governs through the Court before the Court has formally spoken.**
 
 > [!METHODE]
 > Une relance possible porterait sur *minority rule*. Le président propose une nomination et le Sénat se prononce. Chaque État a deux sénateurs quelle que soit sa population. Une majorité de sièges peut donc représenter des États totalisant une minorité de la population. Le titre invite à tester cette piste institutionnelle.
@@ -1954,7 +1958,7 @@ Heather Stewart · *The Guardian* · 25/04/2022 · « Angela Rayner hits out at 
 Diane Abbott · *The Guardian* · 30/05/2022 · « The truth is out: Britain’s immigration system is racist, and always has been. Now let’s fix it »
 
 > [!INDICATION]
-> Mettre sur trois lignes la révélation, la durée revendiquée et l’appel final. Quel type de preuve faudrait-il pour chacun ?
+> Mettre sur trois lignes la révélation, la durée revendiquée et l’appel final. Quelles affirmations demandent des preuves ? Comment passer du constat à une proposition de réforme ?
 
 #### Solution
 
@@ -1999,7 +2003,7 @@ Martin Kettle · *The Guardian* · 20/04/2022 · « Johnson will win this vote, 
 
 **Problématique** · How can a forecast of victory make Johnson sound weaker?
 
-The certainty of *will win* lasts only as long as *this vote*. The question brings another contest into view before readers have had time to celebrate the first. A leader who keeps surviving divisions by mobilising the same loyalists may also be using up their willingness to defend him. **The title treats survival as a sequence of increasingly costly tests.** It supplies no date for a final defeat.
+The certainty of *will win* lasts only as long as *this vote*. The question brings another contest into view before readers have had time to celebrate the first. A leader who keeps surviving divisions by mobilising the same loyalists may also be using up their willingness to defend him. **The title distinguishes the prospect of winning a particular vote from the prospect of staying in office.** It supplies no date for a final defeat.
 
 ### Q138
 
@@ -2017,7 +2021,7 @@ Filippo Menczer · *The Conversation* · 09/05/2022 · « Elon Musk is wrong: re
 
 Imagine a discussion where everyone gets to speak once except for a machine that gets to speak a thousand times. Would removing some of its messages leave the discussion any less free? That is the puzzle raised by Filippo Menczer’s title about Twitter in *The Conversation*.
 
-The first words announce a quarrel with Elon Musk. A change of subject then does important work. *Research shows* asks us to move from the prestige of a famous individual to a claim that other people could test. What would we need to measure?
+Menczer was writing in May 2022, shortly after Twitter accepted Musk’s offer to buy the company. After the opening challenge to Musk, the headline makes research the subject of the next clause and invites us to consider what the evidence shows. Menczer cites a study by Twitter researchers who compared the ranked feed with a chronological feed. Ranking amplified posts by politicians on the right more than those by politicians on the left in six of the seven countries studied. That result addresses claims of political bias. What would we need to measure to assess the effects of moderation on a discussion?
 
 If we simply count the messages left online, every removal looks like a reduction. If we count the different people whose contributions actually reach a reader, a rule against artificial repetition might have the opposite effect. A third measure would ask who stops participating because the discussion has become impossible to follow.
 
@@ -2050,17 +2054,17 @@ On 31 October 2021 the Glasgow climate conference was just beginning. *Really* r
 *The Economist* · 02/04/2022 · « Devolution is making the United Kingdom chronically miserable »
 
 > [!INDICATION]
-> Définir *devolution* et déplier l’expression médicale *chronically miserable*. À qui l’adjectif *miserable* prête-t-il un état d’esprit ?
+> Définir *devolution*. Quel effet le rapprochement de *chronically*, fréquent dans le vocabulaire médical, et de *miserable* produit-il ?
 
 #### Solution
 
 **Problématique** · Can a division of powers make a country unhappy?
 
-Devolution gives institutions in different parts of the UK authority over particular fields of policy. Where responsibilities overlap, each government may be able to blame the other for poor results. That could make frustration persistent. Local choice can also give voters more influence over decisions that affect them. **The sweeping diagnosis would need to distinguish frustration with unclear responsibility from opposition to self-government itself.**
+Devolution in the UK has transferred powers in certain policy areas from Westminster to elected institutions in Scotland, Wales and Northern Ireland. Where responsibilities overlap, each government may be able to blame the other for poor results. That could make frustration persistent. Local choice can also give voters more influence over decisions that affect them. **The sweeping diagnosis would need to distinguish frustration with unclear responsibility from opposition to self-government itself.**
 
 ### Q141
 
-Alex AbadSantos · *Vox* · 16/03/2022 · « Disney’s “Don’t Say Gay” stance wasn’t the first time it betrayed its LGBTQ fans »
+Alex Abad-Santos (le livret indique « Alex AbadSantos ») · *Vox* · 16/03/2022 · « Disney’s “Don’t Say Gay” stance wasn’t the first time it betrayed its LGBTQ fans »
 
 > [!INDICATION]
 > Observer le groupe de mots nié par *wasn’t*. Quel contrat implicite faut-il imaginer pour qu’une entreprise puisse trahir son public ?
@@ -2113,13 +2117,13 @@ An economy can use less energy to make each item and still consume more in total
 Michael Sainato · *The Guardian* · 06/06/2022 · « ‘People are stressed’: Apple workers set to begin first in-person union election »
 
 > [!INDICATION]
-> Repérer l’origine de la parole citée sans lui attribuer un nom. Distinguer la portée de *first* de celle de *set to begin*.
+> À qui le titre peut-il donner la parole ? Distinguer ce que *first* qualifie et ce que *set to begin* indique sur la date du vote.
 
 #### Solution
 
 **Problématique** · How does a report of stress acquire a collective political meaning?
 
-*People are stressed* could describe individual experiences with very different causes. The prospect of a union election at Apple places them in a setting where workers can ask for a collective voice. *First in-person* leaves open the possibility of earlier votes held by other means. The vote is still ahead. **The headline makes discontent politically legible while leaving both its representativeness and the outcome of the election undecided.**
+The opening quotation draws on an employee’s account of working conditions during the pandemic. The prospect of an in-person union vote at Apple’s Towson store gives that account a setting in which workers can ask for a collective voice. A store in Atlanta had already filed for an election and withdrawn its petition before voting. In Towson, the vote is still ahead. **The headline makes discontent politically legible while leaving both its representativeness and the outcome of the election undecided.**
 
 ### Q145
 
@@ -2132,7 +2136,7 @@ Robert Reich · *The Guardian* · 01/06/2022 · « Abortion and guns may awaken 
 
 **Problématique** · Why imagine an electorate as a sleeping giant?
 
-A sleeper already possesses the strength that waking will release. Reich’s image therefore suggests that abortion and gun politics could make people who already lean towards the Democrats more likely to vote. A shift in participation could alter an election without anyone changing sides. **The metaphor offers a theory of mobilisation.** The modal *may* preserves the gap between strongly held views and the decision to turn out.
+A sleeper already possesses the strength that waking will release. Reich suggests that abortion rights and gun regulation could draw more people to the polls in the November midterms. He presents support for these policies as extending beyond party lines and argues that higher turnout could benefit Democrats. **The metaphor offers a theory of mobilisation.** The modal *may* preserves the gap between strongly held views and the decision to turn out.
 
 ### Q146
 
@@ -2145,7 +2149,7 @@ Richard Luscombe · *The Guardian* · 22/04/2022 · « Biden: Republicans’ Dis
 
 **Problématique** · How can one dispute over Disney be made to stand for a party’s transformation?
 
-Biden is named as the source of the claim. A dispute involving a familiar company gives a national audience a vivid example from which to imagine a change inside the Republican Party. The words *taken over* imply that a faction has secured control. **What one law can show about the strength of a faction differs from what would establish its dominance over the whole party.** The headline reports Biden making that leap.
+Biden is named as the source of the claim. The dispute concerns a Florida vote to dissolve the special district that gave Disney local governing powers after the company opposed the state’s law restricting classroom instruction on sexual orientation and gender identity. A dispute involving a familiar company gives a national audience a vivid example from which to imagine a change inside the Republican Party. The words *taken over* imply that a faction has secured control. **What one law can show about the strength of a faction differs from what would establish its dominance over the whole party.** The headline reports Biden making that leap.
 
 ### Q147
 
@@ -2411,7 +2415,7 @@ A component can be plentiful in one place and missing where an assembly line dep
 
 **Problématique** · Can teaching a standard make room for a greater variety of English?
 
-The two imperatives address someone with power over education. The first defends a shared written convention. The second quietly admits that the way it is taught may help produce the case against it. A pupil can learn the register expected in an application while retaining the grammar of a regional variety at home. **The democratic promise of instruction lies in enlarging the speaker’s choices without making social rank a measure of linguistic worth.**
+The two imperatives address someone with power over education. The first defends a standard variety used in speech and writing. The second quietly admits that the way it is taught may help produce the case against it. A pupil can learn the register expected in an application while retaining the grammar of a regional variety at home. **The democratic promise of instruction lies in enlarging the speaker’s choices without making social rank a measure of linguistic worth.**
 
 > [!METHODE]
 > Distinguer *accent* (prononciation), *dialect* (variété qui peut avoir sa propre grammaire et son propre lexique) et *register* (choix liés à la situation). Un locuteur peut employer la grammaire standard avec un accent régional.
@@ -2434,7 +2438,7 @@ The conditional imagines a change in the law and then asks how an involuntary lo
 Danielle Kurtzleben · *NPR* · 31/05/2022 · « Progressives take a leaf out of the conservative playbook to target school boards »
 
 > [!INDICATION]
-> Déplier le sens de l’idiome sportif. Quel niveau de décision est visé par *school boards* ?
+> Repérer comment *take a leaf out of someone’s book* se combine avec *playbook*. Quel niveau de décision est visé par *school boards* ?
 
 #### Solution
 
@@ -2444,7 +2448,7 @@ A playbook offers repeatable moves. Progressives can borrow a conservative tacti
 
 ### Q169
 
-April Demboskvi · *NPR* · 02/06/2022 · « California lawmakers ramp up efforts to become a sanctuary state for abortion rights »
+April Dembosky · *NPR* · 02/06/2022 · « California lawmakers ramp up efforts to become a sanctuary state for abortion rights »
 
 > [!INDICATION]
 > Distinguer *lawmakers*, *efforts* et *become*. À quels déplacements possibles le nom *sanctuary* fait-il penser ?
@@ -2466,7 +2470,7 @@ David Gura · *NPR* · 04/06/2022 · « Can the SEC stand up to the richest man 
 
 **Problématique** · What can a financial regulator’s authority mean in the face of extreme wealth?
 
-The US Securities and Exchange Commission appears as an acronym for impersonal public authority. Its opponent appears through a superlative that gives one individual almost planetary stature. A regulator may have formal powers yet face a test of credibility if the cost of a penalty is negligible to the person concerned. **The real measure of standing up to wealth would be whether common standards can shape conduct across enormous differences in resources.**
+The US Securities and Exchange Commission appears as an acronym for impersonal public authority. Elon Musk, whose bid to buy Twitter was under scrutiny at the time, appears through a superlative that gives one individual almost planetary stature. A regulator may have formal powers yet face a test of credibility if the cost of a penalty is negligible to the person concerned. **The real measure of standing up to wealth would be whether common standards can shape conduct across enormous differences in resources.**
 
 ### Q171
 
@@ -2506,7 +2510,7 @@ Hawes Spencer & Susan Svrluga · *Washington Post* · 12/04/2022 · « Pence dra
 
 #### Solution
 
-**Problématique** · What can an uneventful appearance tell us about campus speech?
+**Problématique** · What can a largely welcoming reception tell us about campus speech?
 
 Mike Pence’s appearance at the University of Virginia follows a dispute about speech. The cheers and the scarcity of protests make an attractive reversal of expectations. Yet the people in the room may have chosen to come because they supported the speaker. Others might have disagreed and stayed away. **The event shows that a controversial invitation can lead to an audible welcome. It cannot measure the full range of opinion on campus.**
 
@@ -2549,7 +2553,7 @@ Maureen Dowd · *The New York Times* · 28/05/2022 · « America’s Human Sacri
 
 **Problématique** · What kind of responsibility is implied by the word *sacrifices*?
 
-A sacrifice presupposes something valued enough for a loss to be accepted. The adjective *human* makes the cost almost unbearable, while the national possessive puts a community in relation to that cost. One immediately wants to ask who benefits, who suffers and who gets to consent. **The metaphor invites a moral inquiry into losses treated as acceptable.** Those three words alone do not identify the people or the policy at issue.
+A sacrifice presupposes something valued enough for a loss to be accepted. The adjective *human* makes the cost almost unbearable, while the national possessive puts a community in relation to that cost. Writing after the Uvalde school shooting, Dowd asks why children are made to bear the cost of keeping guns so readily available. The metaphor assigns responsibility to a society that can act on the danger. **Calling the deaths sacrifices presents them as a price people have chosen to accept.**
 
 ### Q176
 
@@ -2566,19 +2570,19 @@ The geological image suggests a sudden release of pressure built up over time. A
 
 ### Q177
 
-*The New York Times* · 27/05/2022 · « Gunman in kills by Alex Kingsbury »
+Alex Kingsbury · *The New York Times* · 27/05/2022 · « Gunman in \_\_ Kills \_\_ »
 
 > [!INDICATION]
-> Lire les trois mots précédant *by* sans combler les blancs. Quel complément appellerait *in* ? Qu’est-ce qui autoriserait à juger ces blancs intentionnels ?
+> Observer les deux blancs du titre publié. Quel type de renseignement manque après *in* et après *kills* ? Quel effet aurait leur répétition au début de l’article ?
 
 #### Solution
 
-**Problématique** · What can be read in the surviving words *Gunman in kills*?
+**Problématique** · What does a headline with blanks suggest about the way mass shootings are reported?
 
-*Gunman* suggests an agent. In the familiar syntax of a news headline, *in* leads us to expect a place and *kills* makes us wait for an object. The wording as listed frustrates both expectations. It might recall a depressingly familiar news formula, but the gaps could also belong to the record of the title. **We can identify a recognisable pattern of reporting without supplying a place, a death toll or an intention for Alex Kingsbury.**
+In the familiar syntax of a news headline, *in* leads us to expect a place and *kills* makes us wait for an object. The original headline leaves both slots blank, and the opening paragraph uses the same device for the details normally supplied in a report. Each blank could be filled differently while the sentence would keep its shape. **Turning the report into a template makes readers confront how readily one mass shooting can replace another in the news.**
 
 > [!PIEGE]
-> Une lacune de transmission et un blanc voulu par l’auteur peuvent produire le même effet sur le lecteur. Pour les départager, il faudrait pouvoir regarder le titre publié et la mise en page de l’article. Le PDF de l’épreuve donne seulement la suite de mots reproduite ici.
+> Le livret imprime « Gunman in kills by Alex Kingsbury ». La référence bibliographique du titre publié rétablit les deux blancs intentionnels. [*The Yale Law Journal*, p. 490, note 2](https://www.yalelawjournal.org/pdf/132.2_Huq_x62v9a1f.pdf#page=4)
 
 ### Q178
 
@@ -2608,7 +2612,7 @@ Andrew Marr · *The New York Times* · 23/03/2022 · « The Zelensky-Churchill C
 
 ### Q180
 
-Michael Stratford · *Politico* · 06/01/2022 · « Biden cancels all remaining student loan debt from Corinthian Colleges »
+Michael Stratford · *Politico* · 01/06/2022 · « Biden cancels all remaining student loan debt from Corinthian Colleges »
 
 > [!INDICATION]
 > Emboîter les trois restrictions portées par *all*, *remaining* et *from Corinthian Colleges*. Où s’arrête l’extension du quantificateur ?
@@ -2617,11 +2621,11 @@ Michael Stratford · *Politico* · 06/01/2022 · « Biden cancels all remaining 
 
 **Problématique** · How sweeping is the announcement about student debt?
 
-*All* offers the satisfaction of a clean sweep. *Remaining* implies a history of earlier changes or payments, and the name Corinthian Colleges confines the announcement to a particular source of debt. That boundary matters in a wider argument about whether relief should respond to the circumstances of specific borrowers or to the structure of education finance. **A measure can be comprehensive within one category and highly selective across the student population.**
+*All* offers the satisfaction of a clean sweep. *Remaining* implies a history of earlier relief or payments. The announcement covers outstanding federal loans taken out to attend Corinthian Colleges. That boundary matters in a wider argument about whether relief should respond to the circumstances of specific borrowers or to the structure of education finance. **A measure can be comprehensive within one category and highly selective across the student population.**
 
 ### Q181
 
-Lara Seligman · *Politico* · 06/03/2022 · « West Point expected to be ordered to take down portrait of Robert E. Lee »
+Lara Seligman · *Politico* · 03/06/2022 · « West Point expected to be ordered to take down portrait of Robert E. Lee »
 
 > [!INDICATION]
 > Déplier les deux passifs du titre. Distinguer l’ordre attendu, le geste matériel et le sens de la présence d’un portrait à West Point.
@@ -2630,11 +2634,11 @@ Lara Seligman · *Politico* · 06/03/2022 · « West Point expected to be ordere
 
 **Problématique** · What does a military academy do when it hangs a portrait?
 
-At West Point a portrait of Robert E. Lee, who commanded Confederate forces, can give a person a place among the figures cadets are invited to remember with honour. Removing it would change that setting while leaving his role in history open to study. The sequence *expected to be ordered* also places action at two removes from the reader. **An anticipated change in public commemoration is already news before anyone has taken the picture down.**
+At West Point a portrait of Robert E. Lee, who commanded Confederate forces, can give a person a place among the figures cadets are invited to remember with honour. Removing it would change that setting while leaving his role in history open to study. The renewed scrutiny of Confederate symbols after the Black Lives Matter protests helps explain why the display was being challenged. The sequence *expected to be ordered* also places action at two removes from the reader. **An anticipated change in public commemoration is already news before anyone has taken the picture down.**
 
 ### Q182
 
-Ronnell Andersen Jones & Lyrissa Lidsky · *Slate* · 01/06/2022 · « Truth Was Never the Point »
+RonNell Andersen Jones & Lyrissa Lidsky · *Slate* · 01/06/2022 · « Truth Was Never the Point »
 
 > [!INDICATION]
 > Se demander ce que qualifie exactement *never*. Distinguer la vérité d’un énoncé et la finalité de sa circulation.
@@ -2643,10 +2647,10 @@ Ronnell Andersen Jones & Lyrissa Lidsky · *Slate* · 01/06/2022 · « Truth Was
 
 **Problématique** · What does the title deny when it says truth was never the point?
 
-The past tense sounds like a verdict reached after the event. *Never* carries that verdict back to the very beginning. A statement can be checked for accuracy, but it may have been circulated to display loyalty or to discredit someone regardless of its accuracy. **The title challenges our assumption about the purpose of a public exchange.** Its brevity withholds the exchange itself and any evidence of what its participants intended.
+The past tense sounds like a verdict reached after the event. *Never* carries that verdict back to the very beginning. The case behind the headline is the defamation trial between Johnny Depp and Amber Heard. A courtroom can decide claims about particular statements, while an audience following the trial may be drawn to the spectacle or to taking sides. **The title asks what people expect a high-profile defamation trial to achieve when public attention is driven by concerns other than establishing the facts.**
 
 > [!METHODE]
-> Faire porter l’accent sur *truth*, puis sur *point*. Dans un cas l’auditeur peut imaginer une autre valeur, dans l’autre il s’interroge sur le but de la prise de parole. Ni la date ni le support ne désignent à eux seuls une affaire précise.
+> Faire porter l’accent sur *truth*, puis sur *point*. Dans un cas l’auditeur peut imaginer une autre valeur, dans l’autre il s’interroge sur le but de la prise de parole. Rattacher ensuite ces deux accentuations au décalage entre ce que le tribunal doit trancher et ce que le public attend du procès en diffamation.
 
 ### Q183
 
