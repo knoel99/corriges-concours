@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 heures, coefficient 16, comporte deux parties indépendantes. Calculatrice et documents sont interdits. La première partie (6 points) mobilise les notions de développement social local et de bien-être social à l’échelle d’un quartier. La seconde porte sur le sport sur ordonnance. Elle associe les notions de santé, de prévention et de parcours de soins à l’étude de l’organisation du système de santé dans deux questions de 7 points.
@@ -14,7 +16,7 @@ Une répartition possible du temps est de consacrer 45 minutes à la première p
 
 Le quartier constitue l’échelle d’observation et d’action. Un exemple suivi permet de montrer ce que font les habitants et leurs partenaires, puis ce que l’action change dans la vie du quartier.
 
-### Q1
+### Question unique
 
 > [!INDICATION]
 > Préciser ce que recouvrent le développement social local et le bien-être. Se demander à quels moments les habitants prennent part à la démarche.
@@ -79,20 +81,20 @@ Enfin, les effets sur le quotidien sont aussi psychologiques et sociaux. La fich
 
 Le **système de santé** rassemble les acteurs, les structures et les moyens qui concourent à préserver et à améliorer la santé de la population. Le sport sur ordonnance mobilise des autorités publiques, des professionnels de santé et des financeurs, en coopération avec les collectivités et les acteurs du sport.
 
-À l’échelle nationale, les ministères chargés de la santé et des sports lancent la stratégie Sport Santé 2019–2024. Elle vise une pratique physique et sportive au quotidien, à tous les âges et pour les personnes avec ou sans pathologie (annexe 2A). Le décret de 2016 rend possible la prescription de séances d’APA par le médecin traitant pour les personnes en affection de longue durée (ALD). L’annexe 2B décrit ensuite un élargissement à des personnes souffrant de maladies chroniques ou présentant des facteurs de risque. Elle indique que les spécialistes peuvent également prescrire. Les estimations d’environ 10 millions puis de plus de 20 millions de personnes correspondent aux publics potentiellement concernés selon les deux périmètres décrits dans cette annexe.
+À l’échelle nationale, les ministères chargés de la santé et des sports lancent la stratégie Sport Santé 2019–2024. Elle vise une pratique physique et sportive au quotidien, à tous les âges et pour les personnes avec ou sans pathologie (annexe 2A). La loi du 26 janvier 2016 autorise le médecin traitant à prescrire de l’APA aux personnes atteintes d’une affection de longue durée (ALD). Le décret du 30 décembre 2016 précise qui peut encadrer les séances et dans quelles conditions. L’annexe 2B décrit ensuite un élargissement à des personnes souffrant de maladies chroniques ou présentant des facteurs de risque. Elle indique que les spécialistes peuvent également prescrire. Les estimations d’environ 10 millions puis de plus de 20 millions de personnes correspondent aux publics potentiellement concernés selon les deux périmètres décrits dans cette annexe.
 
 L’accès effectif dépend de l’existence d’une offre près de chez soi. Dans l’exemple de l’Orne, la Maison Sport Santé a pour mission d’orienter les personnes munies d’une prescription médicale vers une activité compatible avec leur état de santé et de travailler avec les prescripteurs du territoire (annexe 3). L’objectif d’une Maison Sport Santé par département traduit la recherche d’un maillage qui facilite l’accès à des activités adaptées et favorise l’inclusion des personnes fragilisées.
 
 À Saint-Quentin-en-Yvelines, l’Institut de promotion de la santé propose un cycle de séances en 2018, avec le concours de Trappes et de Maurepas, pour des adultes du territoire, notamment ceux atteints d’une pathologie chronique ou éloignés de la pratique sportive. Le médecin discute avec la personne de l’activité adaptée et complète un certificat de non-contre-indication. Un éducateur du Comité départemental olympique et sportif des Yvelines, formé à l’APA, encadre les séances proposées en salle ou en milieu aquatique. L’Agence régionale de santé (ARS), qui met en œuvre la politique de santé à l’échelle régionale, finance le programme avec la Conférence des financeurs. Leur financement permet la gratuité des séances. L’affiche précise que les séances sont proposées sur inscription et avis médical, et indique des communes où elles se déroulent, dont Guyancourt et Élancourt (annexe 4).
 
-La coordination peut aussi être organisée entre professionnels de santé libéraux. Une **communauté professionnelle territoriale de santé (CPTS)** contribue à structurer les parcours sur son territoire (annexe 5). À O’Tours, après une consultation APA, des médecins peuvent inclure des patients douloureux chroniques, en âge de travailler et motivés. Les douze masseurs-kinésithérapeutes engagés dans le projet proposent un parcours de douze séances sur douze semaines. La CPTS finance leur formation complémentaire. Les séances peuvent se tenir, par exemple, au cabinet, dans une salle adaptée ou à domicile par visioconférence. Le bilan final revient au médecin prescripteur, qui dispose ainsi d’un retour pour le suivi du patient.
+La coordination peut aussi être organisée entre professionnels de santé libéraux. Une **communauté professionnelle territoriale de santé (CPTS)** contribue à structurer les parcours sur son territoire (annexe 5). Au sein de la CPTS O’Tours, après une consultation APA, des médecins peuvent inclure des patients douloureux chroniques, en âge de travailler et motivés. Les douze masseurs-kinésithérapeutes engagés dans le projet proposent un parcours de douze séances sur douze semaines. La CPTS finance leur formation complémentaire. Les séances peuvent se tenir, par exemple, au cabinet, dans une salle adaptée ou à domicile par visioconférence. Le bilan final revient au médecin prescripteur, qui dispose ainsi d’un retour pour le suivi du patient.
 
 Enfin, l’accès dépend du montant à payer. L’annexe 2C décrit, en 2017, des prises en charge par certaines complémentaires sur présentation de l’ordonnance et des aides de collectivités, en l’absence d’un remboursement général des séances par la Sécurité sociale. À Strasbourg, la commune offre la première année et applique ensuite une tarification solidaire pendant les deux années suivantes. La participation annuelle, de 20, 50 ou 100 euros selon le coefficient familial, réduit la barrière financière pour les ménages les plus modestes.
 
 **Le système de santé contribue ainsi à l’essor du dispositif en reliant une politique nationale à des parcours concrets de prescription, d’orientation, de pratique encadrée et de suivi. Les partenariats et les financements locaux rendent ces parcours accessibles sur les territoires où ils sont mis en place.**
 
 > [!METHODE]
-> Pour expliquer une coopération, préciser l’action de chacun et ce qu’elle rend possible pour l’usager. À Saint-Quentin-en-Yvelines, l’IPS organise l’offre, le professionnel formé encadre et les financeurs lèvent la barrière du coût. À O’Tours, le bilan transmis au prescripteur relie les séances au suivi médical.
+> Pour expliquer une coopération, préciser l’action de chacun et ce qu’elle rend possible pour l’usager. À Saint-Quentin-en-Yvelines, l’IPS organise l’offre, le professionnel formé encadre et les financeurs lèvent la barrière du coût. Dans le programme de la CPTS O’Tours, le bilan transmis au prescripteur relie les séances au suivi médical.
 
 > [!PIEGE]
 > Le document sur la prescription explique qui peut orienter le patient vers l’APA. Pour traiter le coût des séances, s’appuyer sur l’annexe 2C en datant les informations, puis identifier les financements propres aux exemples locaux.
