@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 En quatre heures, le candidat choisit le commentaire de Romain Gary, sur 20 points, ou une contraction suivie d’un essai, à raison de 10 points par exercice. Pour le second choix, l’œuvre étudiée en classe détermine l’option A, B ou C. Les quatre choix sont traités ci-dessous.
@@ -20,11 +22,11 @@ La mère accueille l’invitation royale comme la confirmation d’une évidence
 
 Cette confiance agit sur l’adolescent. Après « J'hésitai une seconde », les gestes s’enchaînent. La tête baissée traduit une soumission embarrassée. L’image « j'avalai ma honte et ma peur » révèle l’effort qu’il lui faut pour affronter cette épreuve. Le regard maternel est expressément chargé « de confiance totale et d'amour ». C’est sous ce regard qu’il consent à ce qu’il appelle « mon exécution ». Le terme transforme par hyperbole quelques balles échangées en un supplice qu’il s’attend à subir. L’amour lui donne ainsi l’élan nécessaire pour agir et rend le refus difficile.
 
-L’allusion à Varsovie éclaire la force de cette obligation. L’adolescent se souvient d’avoir laissé insulter sa mère, de la gifle reçue et de l’ordre qui l’enjoignait d’aller jusqu’à se faire ramener « sur des brancards ». La répétition de « ni » fait revenir les traces de cet épisode, du souvenir de l’affront au timbre de la voix maternelle. « Il ne pouvait être question pour moi de me dérober » donne à un simple jeu la gravité d’un engagement. On comprend que le garçon cherche, sur ce court, à se montrer à la hauteur d’une leçon de courage reçue bien avant la rencontre avec le roi.
+L’allusion à Varsovie éclaire la force de cette obligation. L’adolescent se souvient d’avoir laissé insulter sa mère, de la gifle reçue et des paroles par lesquelles elle lui enjoignait de se faire ramener « sur des brancards ». La répétition de « ni » fait revenir les traces de cet épisode, du souvenir de l’affront au timbre de la voix maternelle. « Il ne pouvait être question pour moi de me dérober » donne à un simple jeu la gravité d’un engagement. On comprend que le garçon cherche, sur ce court, à se montrer à la hauteur d’une leçon de courage reçue bien avant la rencontre avec le roi.
 
 * * *
 
-L’échec devient, sous la plume du narrateur adulte, un spectacle burlesque. Les imparfaits s’accumulent dans « Je sautais, plongeais, bondissais, pirouettais, courais, tombais, rebondissais, volais ». Cette succession rapide associe les efforts du joueur à ses pertes d’équilibre. La comparaison avec une « danse de pantin désarticulé » achève de transformer la dépense d’énergie en gesticulation. Le resserrement des restrictions, de « tout juste » à « uniquement avec le cadre de bois », fait mesurer le maigre résultat de tant de mouvements. Face à lui, le roi conserve son « œil imperturbable ». L’immobilité du spectateur accentue la frénésie du joueur, et la mention du « fameux canotier » fixe la scène autour d’un détail familier dont le souvenir n’a rien perdu.
+L’échec devient, sous la plume du narrateur adulte, un spectacle burlesque. Les imparfaits s’accumulent dans « Je sautais, plongeais, bondissais, pirouettais, courais, tombais, rebondissais, volais ». Cette succession rapide associe les efforts du joueur à ses pertes d’équilibre. La comparaison avec une « danse de pantin désarticulé » achève de transformer la dépense d’énergie en gesticulation. Le resserrement des restrictions, de « tout juste » à « uniquement avec le cadre de bois », fait mesurer le maigre résultat de tant de mouvements. Face à lui, le roi conserve son « œil imperturbable ». L’impassibilité du spectateur accentue la frénésie du joueur, et la mention du « fameux canotier » fixe la scène autour d’un détail familier dont le souvenir n’a rien perdu.
 
 Le comique laisse pourtant affleurer l’émotion. « Ce fut vite fait » résume la brièveté de l’échange, tandis que « il me semble parfois que j'y suis encore » inscrit l’embarras dans le présent de celui qui écrit. Après l’appel au lecteur, « On se demandera sans doute », le narrateur donne une seconde raison de s’être avancé. À quatorze ans, il attend encore l’intervention d’une « main toute-puissante et invisible ». L’énumération des secours possibles laisse se déployer cette espérance jusqu’aux balles elles-mêmes, qui pourraient obéir à un ordre secret. Le possessif « notre » dans « en notre faveur » associe la mère et le fils dans le même désir de réussir. Le simple « Ce ne fut pas le cas » met fin, d’un coup, à cette rêverie généreuse.
 
@@ -32,17 +34,17 @@ La fin du passage prolonge le jeu avec cette croyance. Après avoir évoqué le 
 
 * * *
 
-L’excès de confiance maternelle soumet donc l’adolescent à une épreuve qu’il affronte par loyauté et par espoir. Le narrateur, en se donnant le rôle du pantin et en rejouant sa croyance au merveilleux, fait partager le ridicule de la défaite autant que ce qui l’a rendue possible. **L’autodérision permet ainsi au récit de reconnaître la démesure de l’amour maternel tout en conservant la tendresse du souvenir.**
+L’excès de confiance maternelle soumet donc l’adolescent à une épreuve qu’il affronte par loyauté et par espoir. Le narrateur, en se donnant le rôle du pantin et en rejouant sa croyance au merveilleux, fait partager le ridicule de la scène autant que ce qui l’a rendue possible. **L’autodérision permet ainsi au récit de reconnaître la démesure de l’amour maternel tout en conservant la tendresse du souvenir.**
 
 **Sujet 2 — Option A. Montaigne, *Essais*, I, 31, « Des Cannibales »**
 
 **Contraction de texte**
 
-**Problématique** : pourquoi la rencontre des Européens avec les habitants de l’Amérique a-t-elle rendu si difficile la connaissance de ces derniers ?
+**Problématique** : pourquoi les Européens ont-ils tant de mal à connaître les peuples qu’ils rencontrent en Amérique ?
 
 Une question géographique se tranche, mais la connaissance des peuples progresse par degrés et reste inachevée. En Amérique, langues et gestes sont opaques de part et d’autre. Les Indiens que Colomb emmène de force pour en faire des interprètes meurent ou s’enfuient. Les Espagnols laissés sur place disparaissent. // (50) Des interprètes sont ensuite signalés, mais les sources des renseignements de Vespucci restent obscures avant la capture de deux hommes destinés à apprendre le portugais.
 
-Les ambitions des navigateurs orientent leurs récits. Pour assurer la poursuite des voyages, Colomb vante les richesses découvertes et dépeint des habitants craintifs et généreux, // (100) faciles à soumettre et à dépouiller. Vespucci cherche surtout à divertir ses lecteurs et à se faire admirer, quitte à arranger les faits.
+Les ambitions des navigateurs orientent leurs récits. Pour assurer la poursuite des voyages, Colomb prétend découvrir des trésors et dépeint des habitants craintifs et généreux, // (100) faciles à soumettre et à dépouiller. Vespucci cherche surtout à divertir ses lecteurs et à se faire admirer, quitte à arranger les faits.
 
 Les récits déjà lus orientent aussi le regard. Persuadé de se trouver en Asie, Colomb croit reconnaître des merveilles déjà racontées. Martyr veut confirmer les récits antiques. // (150) Ces lectures et le désir de séduire favorisent le mythe de l’âge d’or. Colomb le prépare en décrivant des peuples nus, sans religion ni propriété privée. Pour Martyr, ignorer les lois, les livres et l’argent témoigne d’une vie selon la nature.
 
@@ -88,7 +90,7 @@ Autrefois jugée dangereuse, la lecture de fiction est couramment célébrée de
 
 **Problématique** : à quelles conditions le détour par l’imaginaire éclaire-t-il le monde dans lequel nous vivons ?
 
-Quand Perrette voit déjà courir le veau qu’elle espère acheter, elle a encore sur la tête le pot de lait dont elle attend son premier gain. Le saut qu’elle fait en pensée devient un saut véritable, et la réalité de sa situation lui revient en un instant. Cette fable de La Fontaine montre à quel point une image peut prendre la place de ce que nous avons sous les yeux. Par sa capacité à rendre présent ce qui est absent, possible ou inventé, l’imagination modifie en effet notre rapport au monde. Elle peut fausser notre perception, mais aussi rendre visibles des mécanismes et des expériences qui nous échappent d’ordinaire. Son apport dépend alors de l’usage que nous faisons de cette distance.
+Quand Perrette voit déjà sauter le veau qu’elle espère acheter, elle a encore sur la tête le pot de lait dont elle attend son premier gain. Elle saute à son tour, renverse le lait et revient en un instant à la réalité. Cette fable de La Fontaine montre à quel point une image peut prendre la place de ce que nous avons sous les yeux. Par sa capacité à rendre présent ce qui est absent, possible ou inventé, l’imagination modifie en effet notre rapport au monde. Elle peut fausser notre perception, mais aussi rendre visibles des mécanismes et des expériences qui nous échappent d’ordinaire. Son apport dépend alors de l’usage que nous faisons de cette distance.
 
 * * *
 
@@ -102,7 +104,7 @@ Le détour par la fiction peut à l’inverse rendre perceptible une réalité s
 
 Pour que ce détour soit fécond, il faut enfin pouvoir revenir sur ce qu’il a fait voir. « Le Pouvoir des fables » (*Fables*, livre VIII) en offre un exemple. Un orateur capte l’attention des Athéniens par le récit inachevé d’un voyage de Cérès. L’intérêt qu’ils lui portent lui permet de les ramener à la menace que fait peser Philippe sur leur cité. La curiosité, d’abord attachée à une aventure fabuleuse, s’applique alors à une affaire commune.
 
-Éloïse Lhérété décrit le rôle que peut jouer l’imagination dans l’expérience intime du lecteur. L’exemple de Cyrulnik, qui a trouvé dans les romans de quoi se représenter un univers plus accueillant pendant son enfance, montre qu’un refuge imaginaire peut aider à supporter une épreuve. En imaginant la vie de personnages différents de lui, le lecteur rencontre aussi des manières d’exister qu’il peut prendre pour modèles ou mettre à distance. La lecture devient un exercice de jugement lorsqu’il se demande ce que cette expérience fictive lui apprend sur ses propres choix. La rêverie ouvre alors sur une réflexion que sa vie habituelle ne suscitait pas.
+Héloïse Lhérété décrit le rôle que peut jouer l’imagination dans l’expérience intime du lecteur. L’exemple de Cyrulnik, qui a trouvé dans les romans de quoi se représenter un univers plus accueillant pendant son enfance, montre qu’un refuge imaginaire peut aider à supporter une épreuve. En imaginant la vie de personnages différents de lui, le lecteur rencontre aussi des manières d’exister qu’il peut prendre pour modèles ou mettre à distance. La lecture devient un exercice de jugement lorsqu’il se demande ce que cette expérience fictive lui apprend sur ses propres choix. La rêverie ouvre alors sur une réflexion que sa vie habituelle ne suscitait pas.
 
 * * *
 
@@ -118,7 +120,7 @@ Les Lumières supposent que chacun peut penser sans tutelle et que répandre le 
 
 Il faut donc des médiateurs pour transmettre la pratique du jugement critique. La censure expose certains écrivains à la prison ou à l’exil, mais prudence et anonymat permettent // (100) à d’autres de publier des idées audacieuses sans poursuites.
 
-La difficulté principale tient au nouveau public de l’imprimé. L’alphabétisation urbaine, l’abondance des publications et les pratiques nouvelles de lecture créent loin des salons un espace que les philosophes maîtrisent mal. Les philosophes atteignent davantage de lecteurs, // (150) mais la crédulité et le conformisme gagnent du terrain. Les échanges échappent au jugement des pairs qui régulait la République des lettres. Comment apprendre aux lecteurs à se repérer parmi des publications qui flattent leurs goûts ou les abusent ? Voltaire déplore la multiplication de livres sans apport réel.
+La difficulté principale tient au nouveau public de l’imprimé. L’alphabétisation urbaine, l’abondance des publications et les pratiques nouvelles de lecture créent loin des salons un espace que les philosophes maîtrisent mal. Les philosophes atteignent davantage de lecteurs, // (150) mais l’imprimé favorise le mimétisme, voire la crédulité. Les échanges échappent au jugement des pairs qui régulait la République des lettres. Comment apprendre aux lecteurs à se repérer parmi des publications qui flattent leurs goûts ou les abusent ? Voltaire déplore la multiplication de livres sans apport réel.
 
 *(198 mots)*
 

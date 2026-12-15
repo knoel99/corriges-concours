@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le 14 avril 2021, les candidats disposent de **quatre heures** pour rédiger deux textes en espagnol, sans dictionnaire ni appareil de traduction. Les deux exercices portent sur l’avenir de la monarchie espagnole. La difficulté tient surtout au changement de point de vue entre les deux parties.
@@ -20,7 +22,7 @@ Une répartition possible réserve **2 h 15** à la synthèse, dont 50 minutes d
 > Relever les décisions de mars et d’août. Pour chacune, noter qui agit, à quoi cette personne renonce et ce qu’elle entend conserver. Chercher les deux sens que peut prendre le mot *herencia*.
 
 > [!INDICATION]
-> Mettre côte à côte l’article et le dessin datés du 3 août. Quel nom chacun donne-t-il au déplacement de Juan Carlos I ? Dans la photographie d’octobre, identifier le personnage représenté sur le premier socle.
+> Mettre côte à côte l’article et le dessin datés du 3 août. Quel nom chacun donne-t-il au déplacement de Juan Carlos I ? Dans la photographie d’octobre, examiner le rapprochement entre les deux effigies.
 
 > [!INDICATION]
 > Dans les propos rapportés par les documents 2 et 3, chercher un même substantif qui sert à interroger la monarchie puis à justifier son maintien. Comparer aussi la place de la crise sanitaire dans les articles de mars et d’octobre.
@@ -33,11 +35,11 @@ Au brouillon, identifier qui parle. Le 4 octobre, Víctor Ruiz de Almirón donne
 
 | Source | Élément décisif | Rapprochement à faire |
 |---|---|---|
-| 1. David Jiménez, *Monarquía española: regeneración o caída*, *The New York Times*, 20 mars 2020 | Le chroniqueur reconnaît le rôle stabilisateur de la monarchie pendant la Transition. Il juge que sa survie passe par un contrôle effectif du roi. | Confronter sa demande de réforme aux mesures déjà prises par Felipe VI et aux obstacles parlementaires décrits en août. |
-| 2. Lluís Bou et Nicolás Tomás, *Juan Carlos I se exilia de España*, *Nacional.cat*, 3 août 2020 | Le départ du père prolonge le geste du fils. L’article distingue la position de Pedro Sánchez de celle du vice-président Pablo Iglesias. | Relier le départ au dessin du même jour et la question de l’utilité au débat interne du PSOE. |
-| 3. Víctor Ruiz de Almirón, *República, de entrada, no: el dilema del PSOE con el modelo de Estado*, *ABC*, 4 octobre 2020 | Une majorité des électeurs socialistes préfère la monarchie. Le journaliste relève chez de jeunes militants un détachement à son égard. | Distinguer la position des partis au bureau du Congrès, les préférences des électeurs et les revendications des militants. |
-| 4. Photographie, *Euronews*, 12 octobre 2020 | L’effigie de Felipe VI bascule au-dessus d’un socle marqué « REINO DE ESPAÑA ». Des drapeaux basques sont visibles devant le siège du gouvernement de Navarre. | Rapprocher les deux protestations. En mars, l’argent attribué au père motive la mobilisation. Ici, les manifestants s’en prennent à l’image du fils. |
-| 4. Fito Vázquez, *Por la puerta trasera*, *elobrero.es*, 3 août 2020 | La balance identifie la Justice. La couronne lui cache le personnage qui s’éloigne, canne à la main. | La légende « Que no es exilio, que es fuga. » répond au titre de Bou et Tomás. La couronne fait écran, comme la protection dénoncée par Jiménez. |
+| 1. David Jiménez, « Monarquía española: regeneración o caída », *The New York Times*, 20 mars 2020 | Le chroniqueur reconnaît le rôle stabilisateur de la monarchie pendant la Transition. Il juge que sa survie passe par un contrôle effectif du roi. | Confronter sa demande de réforme aux mesures déjà prises par Felipe VI et aux obstacles parlementaires décrits en août. |
+| 2. Lluís Bou et Nicolás Tomás, « Juan Carlos I se exilia de España », *Nacional.cat*, 3 août 2020 | Le départ du père prolonge le geste du fils. L’article distingue la position de Pedro Sánchez de celle du vice-président Pablo Iglesias. | Relier le départ au dessin du même jour et la question de l’utilité au débat interne du PSOE. |
+| 3. Víctor Ruiz de Almirón, « República, de entrada, no: el dilema del PSOE con el modelo de Estado », *ABC*, 4 octobre 2020 | Une majorité des électeurs socialistes préfère la monarchie. Le journaliste relève chez de jeunes militants un détachement à son égard. | Distinguer la position des partis au bureau du Congrès, les préférences des électeurs et les revendications des militants. |
+| 4. Photographie, *Euronews*, 12 octobre 2020 | Les effigies de Felipe VI et de Christophe Colomb basculent. Le premier socle est marqué « REINO DE ESPAÑA ». Des drapeaux basques sont visibles devant le siège du gouvernement de Navarre. | La protestation de mars vise les fonds attribués au père. Le 12 octobre, des manifestants associent la contestation de la Couronne au rejet de l’héritage colonial. |
+| 4. Fito Vázquez, « Por la puerta trasera », *elobrero.es*, 3 août 2020 | La balance identifie la Justice. La couronne lui cache le personnage qui s’éloigne, canne à la main. | La légende « Que no es exilio, que es fuga. » répond au titre de Bou et Tomás. La couronne fait écran, comme la protection dénoncée par Jiménez. |
 
 **Problématique** · Dans quelle mesure Felipe VI peut-il dissocier le sort de la Couronne de la conduite de son père ?
 
@@ -57,19 +59,19 @@ Dans *pedían que los cien millones de dólares que Juan Carlos I habría recibi
 
 **La otra herencia de Felipe VI**
 
-En marzo de 2020, mientras Felipe VI se dirigía a los españoles confinados, miles de ciudadanos hacían sonar sus cacerolas en los balcones. Según relata David Jiménez en *The New York Times*, pedían que los cien millones de dólares que Juan Carlos I habría recibido de Arabia Saudí se destinaran a la sanidad pública. Casi siete meses después, en la fotografía de *Euronews* tomada ante la sede del Gobierno de Navarra, la efigie cuyo derribo escenifican los manifestantes es la del hijo. ¿Hasta dónde puede Felipe VI desvincular el futuro de la Corona de la conducta de su padre?
+En marzo de 2020, mientras Felipe VI se dirigía a los españoles confinados, miles de ciudadanos hacían sonar sus cacerolas en los balcones. Según relata David Jiménez en *The New York Times*, pedían que los cien millones de dólares que Juan Carlos I habría recibido de Arabia Saudí se destinaran a la sanidad pública. En octubre, *Euronews* fotografía el derribo de la efigie del hijo en Navarra. Entretanto, *Nacional.cat* y una viñeta de *elobrero.es* abordan la marcha del emérito, y *ABC* recoge el debate socialista. ¿Hasta dónde puede Felipe VI desvincular el futuro de la Corona de la conducta de su padre?
 
 De las herencias de Juan Carlos I hay una que Felipe VI reivindica. Según Lluís Bou y Nicolás Tomás en *Nacional.cat*, en agosto el rey agradeció a su padre la decisión de abandonar España y destacó los servicios prestados por el emérito a la democracia. El propio Jiménez, muy crítico con la Casa Real, reconoce la contribución de la monarquía a la estabilidad del país durante la Transición. En cambio, del patrimonio familiar Felipe VI ya se había desmarcado en marzo. Tras conocerse que figuraba como segundo beneficiario de una fundación vinculada a los fondos saudíes, anunció que renunciaba a la herencia paterna y retiró al emérito su asignación.
 
 Según Bou y Tomás, la Zarzuela y la Moncloa buscaban proteger la institución, como en 2014 con la abdicación. Ahora bien, el mismo 3 de agosto en que los periodistas hablan de exilio, Fito Vázquez presenta la marcha del emérito como una fuga. En la viñeta de *elobrero.es*, la Justicia llama en vano a un lado de una corona gigantesca. Por el otro se escabulle un anciano con bastón y un saco al hombro. La propia corona impide que la Justicia lo vea salir por la puerta trasera.
 
-Jiménez atribuye la impunidad del emérito tanto a la legislación como a la deferencia de la prensa y de los partidos hacia la Corona. Al silencio del rey sobre el escándalo en su alocución de marzo se sumó la ausencia de la noticia en las principales portadas. Meses después, Bou y Tomás señalan que la Fiscalía examina la posible relevancia penal de hechos posteriores a la abdicación, cuando cesó la inviolabilidad de Juan Carlos I. Entretanto, el PSOE, el PP y Vox han bloqueado en la Mesa del Congreso varias peticiones de investigación. Entre quienes las promovieron figura Unidas Podemos, cuyo dirigente Pablo Iglesias cuestiona la utilidad de la monarquía.
+Jiménez atribuye la impunidad de Juan Carlos I durante su reinado tanto a la legislación como a la deferencia de la prensa y de los partidos hacia la Corona. Al silencio del rey sobre el escándalo en su alocución de marzo se sumó la ausencia de la noticia en las principales portadas. Meses después, Bou y Tomás señalan que la Fiscalía examina la posible relevancia penal de hechos posteriores a la abdicación, cuando cesó la inviolabilidad de Juan Carlos I. Entretanto, el PSOE, el PP y Vox han bloqueado en la Mesa del Congreso varias peticiones de investigación. Entre quienes las promovieron figura Unidas Podemos, cuyo dirigente Pablo Iglesias cuestiona la utilidad de la monarquía.
 
-Precisamente en esa utilidad fundamentan su apoyo a la Corona varios dirigentes socialistas consultados por Víctor Ruiz de Almirón en *ABC*. El PSOE se debate entre su tradición republicana y su compromiso con el pacto de 1978. Según la encuesta que recoge el periodista, el 53 % de los votantes socialistas prefiere la monarquía parlamentaria y el 34 %, la república. Entre los militantes más jóvenes se debilita el vínculo afectivo con la Corona. Ya en 2017 la dirección tuvo que negociar con las Juventudes Socialistas para evitar que prosperase una propuesta de referéndum. Varios dirigentes señalan también el arraigo del republicanismo en ciertas regiones. En la foto del Día de la Hispanidad, las ikurriñas que rodean la efigie del rey confieren a la protesta una dimensión territorial.
+Precisamente en esa utilidad fundamentan su apoyo a la Corona varios dirigentes socialistas consultados por Víctor Ruiz de Almirón en *ABC*. El PSOE se debate entre su tradición republicana y su compromiso con el pacto de 1978. Según la encuesta que recoge el periodista, el 53 % de los votantes socialistas prefiere la monarquía parlamentaria y el 34 %, la república. Entre los militantes más jóvenes se debilita el vínculo afectivo con la Corona. Ya en 2017 la dirección tuvo que negociar con las Juventudes Socialistas para evitar que prosperase una propuesta de referéndum. Varios dirigentes señalan también el arraigo del republicanismo en ciertas regiones. En la foto del Día de la Hispanidad, el derribo simultáneo de las efigies de Felipe VI y Cristóbal Colón entre ikurriñas vincula la protesta contra la Corona con el rechazo del legado imperial.
 
-La crisis sanitaria que en marzo alentó la protesta lleva en octubre a algunos socialistas, incluso de simpatías republicanas, a aplazar el debate. Consideran prioritario salvar vidas y reactivar la economía. Para Jiménez, preservar el trono exige que Felipe VI tome la iniciativa. A su juicio, las primeras medidas de transparencia, como la publicación de los sueldos, resultan insuficientes. Propone reformar la Constitución para limitar los negocios privados del rey, exigir declaraciones patrimoniales y acabar con la inviolabilidad. Así, la reforma que podría devolver credibilidad a la Corona desembocaría, tras la disolución de las Cortes y la celebración de elecciones, en un referéndum que permitiría a los españoles decidir si desean conservarla.
+La pandemia, invocada en marzo para reclamar fondos para la sanidad, lleva en octubre a algunos socialistas, incluso de simpatías republicanas, a pedir que se aplace el debate. Consideran prioritario salvar vidas y reactivar la economía. Para Jiménez, preservar el trono exige que Felipe VI tome la iniciativa. A su juicio, las primeras medidas de transparencia, como la publicación de los sueldos, resultan insuficientes. Propone reformar la Constitución para limitar los negocios privados del rey, exigir declaraciones patrimoniales y acabar con la inviolabilidad. Tras la disolución de las Cortes y las elecciones, el referéndum para ratificar la reforma abriría, según Jiménez, la posibilidad de decidir sobre el modelo de Estado.
 
-*(645 mots)*
+*(664 mots)*
 
 > [!METHODE]
 > Pour tester une transition, repérer le groupe de mots qui passe d’un paragraphe au suivant. Dans la copie, *la utilidad de la monarquía* devient *Precisamente en esa utilidad*. Pablo Iglesias met en question ce que les élus socialistes invoquent pour justifier leur soutien.
@@ -93,7 +95,7 @@ La crisis sanitaria que en marzo alentó la protesta lleva en octubre a algunos 
 
 **Lecture de l’éditorial**
 
-Dans *La única España posible*, *ABC* attribue à la monarchie une double fonction. Elle aurait assuré la continuité nationale au fil des siècles et protégerait aujourd’hui les institutions de l’affrontement entre partis. Pour le journal, cette protection est d’autant plus précieuse que l’Espagne serait particulièrement encline à la division. Il invoque l’histoire des régimes espagnols, une comparaison internationale et l’avis de personnalités consultées par sa rédaction.
+Dans « La única España posible », *ABC* attribue à la monarchie une double fonction. Elle aurait assuré la continuité nationale au fil des siècles et protégerait aujourd’hui les institutions de l’affrontement entre partis. Pour le journal, cette protection est d’autant plus précieuse que l’Espagne serait particulièrement encline à la division. Il invoque l’histoire des régimes espagnols, une comparaison internationale et l’avis de personnalités consultées par sa rédaction.
 
 Le ton change lorsqu’il est question des adversaires de la Couronne. Après avoir reconnu la légitimité d’une révision constitutionnelle, le journal prête à une partie des républicains un projet autoritaire. Une réponse précise peut admettre la première proposition et demander au journal d’étayer la seconde.
 
@@ -105,11 +107,11 @@ La réponse proposée défend une république parlementaire. On pourrait aussi s
 
 | Argument d’*ABC* | Travail de discussion |
 |---|---|
-| La succession héréditaire protège la fonction des rivalités électorales. | Accorder ce point, puis imaginer une élection à la majorité qualifiée. Traiter le risque de blocage créé par cette majorité. |
+| Une autorité indépendante de l’alternance politique garantit la continuité de l’État. | Accorder l’avantage de la succession héréditaire sur ce point, puis imaginer une élection à la majorité qualifiée. Traiter le risque de blocage créé par cette majorité. |
 | Douze des vingt démocraties les plus avancées seraient monarchiques, selon la comparaison attribuée à Felipe González. | Préciser ce que montre le chiffre et formuler la question qui reste ouverte pour les huit autres pays. |
-| La monarchie a su se corriger, les expériences républicaines ont échoué. | Demander pourquoi la faculté d’apprendre des erreurs passées serait réservée à un seul régime. |
-| La colère des indépendantistes après le discours du 3 octobre 2017 témoignerait du rôle de la Couronne dans la défense de l’unité. | Pour apprécier sa capacité de rassemblement, s’intéresser aussi à la réaction des indécis, sans leur prêter une opinion. |
-| Des soutiens parlementaires du gouvernement voudraient instaurer un régime autoritaire. | Distinguer les alliances observables des intentions que le journal en déduit. Demander quelle liberté serait menacée et par quelle mesure. |
+| La monarchie a su se corriger, les expériences républicaines ont échoué. | Appliquer le même critère aux deux régimes en tenant compte de leurs acquis, comme le droit de vote des femmes reconnu par la Constitution de 1931, et de leurs échecs. |
+| La colère des indépendantistes après le discours du 3 octobre 2017 confirmerait qu’ils voient dans la Couronne un obstacle à la sécession. | Pour apprécier sa capacité de rassemblement, s’intéresser aussi à la réaction des indécis, sans leur prêter une opinion. |
+| Les communistes et les séparatistes projetteraient d’instaurer un régime autoritaire avec l’appui d’un secteur du Conseil des ministres. | Distinguer les alliances observables des intentions que le journal en déduit. Demander quelle liberté serait menacée et par quelle mesure. |
 
 **Rappel de cours — Proposer et envisager une hypothèse**
 
@@ -121,7 +123,7 @@ La réponse proposée défend une république parlementaire. On pourrait aussi s
 
 **Una palabra de más**
 
-Del título del editorial de *ABC* del 11 de octubre de 2020, «La única España posible», quitaría una palabra. Me reconozco en la España que el periódico evoca cuando habla de las libertades conquistadas durante la Transición. Me cuesta reconocerla en cuanto se le añade el adjetivo «única». Una de las libertades que más aprecio es precisamente la de poder preguntarme, sin que por ello se ponga en duda mi lealtad al país, por qué ha de heredar alguien el derecho a representarme.
+Del título del editorial de *ABC* del 11 de octubre de 2020, «La única España posible», quitaría una palabra. Me reconozco en la España democrática que, según el periódico, debe a la Corona su continuidad. Me cuesta reconocerla en cuanto se le añade el adjetivo «única». Una de las libertades que más aprecio es precisamente la de poder preguntarme, sin que por ello se ponga en duda mi lealtad al país, por qué ha de heredar alguien el derecho a representarme. Examinaré si una república puede garantizar la misma continuidad y por qué el diario la descarta.
 
 Le concedo al diario su mejor argumento. Cuando unas elecciones dejan un Parlamento dividido y se prolongan las negociaciones para formar gobierno, conviene que alguien siga representando al Estado sin deberles el puesto a quienes se disputan el poder. La sucesión hereditaria deja un sillón fuera del reparto entre partidos. Quienes preferimos una república parlamentaria debemos explicar cómo evitaríamos que ese sillón se convirtiera en moneda de cambio.
 
@@ -129,15 +131,15 @@ Yo propondría que las Cortes eligieran al presidente de la República por una m
 
 Al buscar modelos, empezaría por una cifra que *ABC* atribuye a Felipe González. Si doce de las veinte democracias más avanzadas son monarquías, queda clara la compatibilidad entre la Corona y la libertad. Me interesaría averiguar cómo garantizan las otras ocho la continuidad del Estado.
 
-En cuanto a España, le pediría al diario que aplicara a ambos regímenes el mismo criterio histórico. Cuando un rey perjudica al país, el diario admite que la Corona ha estado mal representada y celebra que haya sabido reformarse. En cambio, los errores de quienes gobernaron durante la Segunda República parecen inhabilitar para siempre a sus posibles sucesores. ¿Por qué concederle a la monarquía cinco siglos para aprender de sus errores y negarle a la república la posibilidad de corregir los suyos?
+En cuanto a España, le pediría al diario que aplicara a ambos regímenes el mismo criterio histórico. Cuando un rey perjudica al país, el diario admite que la Corona ha estado mal representada y celebra que haya sabido reformarse. En cambio, juzga la Segunda República por sus errores y olvida que la Constitución de 1931 reconoció el sufragio femenino. ¿Por qué concederle a la monarquía cinco siglos para aprender de sus errores y negarle a la república la posibilidad de corregir los suyos?
 
-Hay otra dificultad. ¿Cómo se mide la capacidad de un rey para unir a sus conciudadanos? El editorial aduce la indignación que aún suscita entre los independentistas el discurso de Felipe VI del 3 de octubre de 2017. Entiendo que muchos españoles se sintieran amparados por aquellas palabras. También me interesaría saber cuántos catalanes que dudaban de que el rey los representase cambiaron de parecer al escucharlo. La irritación de los adversarios de la Corona dice muy poco sobre su capacidad de persuadir a los indecisos.
+Hay otra dificultad. ¿Cómo se mide la capacidad de un rey para unir a sus conciudadanos? Para el diario, el rechazo independentista al discurso del 3 de octubre de 2017 confirmaría que la Corona obstaculiza la secesión. Entiendo que muchos españoles se sintieran amparados por aquellas palabras. También me interesaría saber cuántos catalanes que dudaban de que el rey los representase cambiaron de parecer al escucharlo. La irritación de los adversarios de la Corona dice muy poco sobre su capacidad de persuadir a los indecisos.
 
-El propio periódico reconoce el derecho a promover una reforma constitucional. Sin embargo, al final acusa a comunistas y separatistas de preparar desde el poder un régimen autoritario. Que el Gobierno dependa de determinados apoyos parlamentarios justifica que leamos con lupa los acuerdos que firma. Para dar por probada una conspiración habría que señalar, por lo menos, qué libertades se proponen suprimir esos socios y cómo piensan hacerlo. El editorial nos deja sin esa explicación.
+El propio periódico reconoce el derecho a promover una reforma constitucional. Sin embargo, al final atribuye a comunistas y separatistas un plan autoritario que, según el diario, apoya un sector del Consejo de Ministros. Que el Gobierno dependa de determinados apoyos parlamentarios justifica que leamos con lupa los acuerdos que firma. Para dar por probada una conspiración habría que señalar, por lo menos, qué libertades se proponen suprimir los implicados y cómo piensan hacerlo. El editorial nos deja sin esa explicación.
 
 Si, tras comparar dos proyectos concretos, mis conciudadanos optaran por conservar la monarquía, seguiría sintiéndome en casa en esa España. Quisiera saber si *ABC* estaría dispuesto a decir lo mismo de una España que hubiera elegido, con idénticas garantías, una república.
 
-*(572 mots)*
+*(592 mots)*
 
 > [!PIEGE]
 > Dans le dernier paragraphe de l’éditorial, bien délimiter la cible de l’accusation. Écrire qu’*ABC* accuse tous les républicains d’autoritarisme ferait perdre la concession explicite du début du texte.
@@ -148,4 +150,4 @@ Si, tras comparar dos proyectos concretos, mis conciudadanos optaran por conserv
 
 **Pour le texte d’opinion**, rapprocher l’entrée et la chute. À l’adjectif *única* du titre répond une question adressée au journal. Accepterait-il, lui aussi, le choix des citoyens si le régime qu’il défendait était écarté ?
 
-**Pour la longueur**, les modèles comptent respectivement 645 et 572 mots, titres espagnols inclus. Si la copie dépasse la limite, raccourcir d’abord les présentations des sources et les répétitions. Préserver les liens entre documents en A et la réponse à une objection en B.
+**Pour la longueur**, les modèles comptent respectivement 664 et 592 mots, titres espagnols inclus. Si la copie dépasse la limite, raccourcir d’abord les présentations des sources et les répétitions. Préserver les liens entre documents en A et la réponse à une objection en B.

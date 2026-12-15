@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de l’ENS de Lyon demande de traduire en allemand les trois paragraphes de Maylis Besserie, *Le tiers temps* (2020), en **quatre heures, sans dictionnaire**.
 
-Le narrateur hésite entre deux prénoms. La dame, elle, croit pouvoir l’identifier à coup sûr grâce à deux initiales. Comment faire entendre, à travers la voix amusée du résident, le réquisitoire qu’elle dresse pour quelques biscottes ?
+Le narrateur hésite entre deux prénoms. La dame s’appuie sur les initiales de l’étiquette pour lui attribuer le pantalon. Comment faire entendre, à travers la voix amusée du résident, le réquisitoire qu’elle dresse pour quelques biscottes ?
 
 Repérer les changements de voix dès la première lecture. Garder une demi-heure pour relire l’allemand seul, puis le comparer au français, incises comprises.
 
@@ -26,11 +28,11 @@ Repérer les changements de voix dès la première lecture. Garder une demi-heur
 
 #### Solution
 
-Gestern, als die ersehnte Stunde des Spaziergangs gekommen war und ich gerade in meine Jacke schlüpfen wollte, bekam ich Schimpfe – ich war wieder Kind – von einer gewissen „Jacqueline“ (es sei denn, es war Catherine – ich neige dazu, diese beiden Vornamen zu verwechseln). Jedenfalls beschuldigte mich die Dame – und damit nahm mein Prozess seinen Anfang –, die Zwiebackscheiben vom Frühstück in meine Hosentaschen gestopft zu haben. Eine abscheuliche Angewohnheit. Nicht genug damit, dass ich zu wenig äße und zu einer „skandalösen“ Verschwendung beitrüge, sagte sie mir. Der Zwieback in meinen Taschen habe obendrein eine ganze Reihe von Unannehmlichkeiten verursacht, deren Tragweite mir offenbar nicht bewusst sei und über die man mich im Einzelnen aufklären müsse.
+Gestern, als die ersehnte Stunde des Spaziergangs gekommen war und ich gerade in meine Jacke schlüpfen wollte, bekam ich Schimpfe – ich war wieder Kind – von einer gewissen „Jacqueline“ (es sei denn, es war Catherine – ich neige dazu, diese beiden Vornamen zu verwechseln). Jedenfalls beschuldigte mich die Dame – und damit nahm mein Prozess seinen Anfang –, die Zwiebackscheiben von meinem Frühstück in meine Hosentaschen gestopft zu haben. Eine abscheuliche Angewohnheit. Ich äße zu wenig und trüge zu einer „skandalösen“ Verschwendung bei, sagte sie mir. Der Zwieback in meinen Taschen habe obendrein eine ganze Reihe von Unannehmlichkeiten verursacht, deren Tragweite mir offenbar nicht bewusst sei und über die man mich im Einzelnen aufklären müsse.
 
-Da die Hausordnung vorsehe, dass „die persönliche Wäsche im Hause gewaschen und gebügelt wird“, sei meine mit Zwieback beladene Hose, ohne dass zuvor jemand die Taschen durchsucht hätte (aus Zeitmangel, sagte sie mir, „Stellen Sie sich vor, wir müssten das bei jedem machen“, und so weiter und so fort), mitten in der Wäsche der anderen gelandet. Meine Hose habe auf diese Weise die Lumpen meiner Mitmenschen mit Krümeln besudelt und hätte zweifellos die so gut wie neue Waschmaschine des Tiers-Temps – sie sei ja erst vor wenigen Monaten angeschafft worden – beschädigt, wenn der Hausmeister nicht anschließend die Filter einer gründlichen Reinigung unterzogen hätte. Das sei unverzeihlich und dürfe sich nicht wiederholen.
+Da die Hausordnung vorsehe, dass „die persönliche Wäsche im Hause gewaschen und gebügelt wird“, sei meine mit Zwieback beladene Hose, ohne dass zuvor jemand die Taschen durchsucht hätte (aus Zeitmangel, sagte sie mir, „Stellen Sie sich vor, wir müssten das bei jedem machen“, und so weiter und so fort), mitten in der Wäsche der anderen gelandet. Meine Hose habe auf diese Weise die Lumpen meiner Mitmenschen mit Krümeln besudelt und hätte zweifellos die so gut wie neue Waschmaschine des Tiers-Temps – sie sei ja erst vor wenigen Monaten angeschafft worden – beschädigt, wenn der für die Wartung zuständige Mitarbeiter nicht anschließend die Filter einer gründlichen Reinigung unterzogen hätte. Das sei unverzeihlich und dürfe sich nicht wiederholen.
 
-Da mir nun das ganze Ausmaß der Verfehlung bewusst geworden war, deren ich mich, ohne es auch nur zu merken, schuldig gemacht hatte, und da ich keinen anderen Ausweg sah, war ich fest entschlossen, demütigst um Verzeihung zu bitten. Leider blieb mir dazu keine Zeit. Die Staatsanwältin, die sich sichtlich auf ein Wortgefecht freute, war in Fahrt. Sie wies mich – für den Fall, dass mich die Lust anwandeln sollte, ihre Anschuldigungen in Zweifel zu ziehen – darauf hin, dass die persönliche Wäsche sorgfältig mit dem Namen des jeweiligen Bewohners gekennzeichnet sei (Artikel 12.2 der Hausordnung, dem Kapitel „Wäsche und sonstige Bedarfsartikel“ entnommen) und sie somit den unwiderlegbaren Beweis für mein Vergehen in Händen halte, nämlich die Hose mit dem Etikett „SB“.
+Da mir nun das ganze Ausmaß der Verfehlung bewusst geworden war, deren ich mich, ohne es auch nur zu merken, schuldig gemacht hatte, und da ich keinen anderen Ausweg sah, war ich fest entschlossen, demütigst um Verzeihung zu bitten. Leider blieb mir dazu keine Zeit. Die Staatsanwältin, die sich sichtlich auf ein Wortgefecht freute, war in Fahrt. Sie wies mich – für den Fall, dass mich die Lust anwandeln sollte, ihre Anschuldigungen in Zweifel zu ziehen – darauf hin, dass die persönliche Wäsche sorgfältig mit dem Namen des jeweiligen Bewohners gekennzeichnet sei (Artikel I2.2 der Hausordnung, dem Kapitel „Wäsche und sonstige Bedarfsartikel“ entnommen) und sie somit den unwiderlegbaren Beweis für mein Vergehen in Händen halte, nämlich die Hose mit dem Etikett „SB“.
 
 ## Rappels de cours et choix de traduction
 
@@ -39,12 +41,12 @@ Da mir nun das ganze Ausmaß der Verfehlung bewusst geworden war, deren ich mich
 > [!PIEGE]
 > Le « ne » de « à moins que ce ne soit Catherine » est explétif. Avec *es sei denn, es war Catherine*, Catherine reste une possibilité. Ajouter *nicht* inverserait le sens.
 
-**Qui mange trop peu ?** *Nicht genug damit, dass ich …* rattache les deux premiers reproches au narrateur. Le sujet change avec *Der Zwieback in meinen Taschen …*. L’adverbe *obendrein* relance l’accusation après le point.
+**Qui mange trop peu ?** *Ich äße … und trüge … bei* rattache les deux premiers reproches au narrateur. Le sujet change avec *Der Zwieback in meinen Taschen …*. L’adverbe *obendrein* relance l’accusation après le point.
 
 **Le discours indirect.** Dans *habe … verursacht* et *sei … gelandet*, les auxiliaires au *Konjunktiv I* signalent que le résident rapporte les propos de la dame. Ces deux parfaits renvoient à des faits antérieurs à la réprimande. Dans *Das sei unverzeihlich und dürfe sich nicht wiederholen*, on entend encore son verdict.
 
 > [!METHODE]
-> Reconstituer au discours direct un reproche possible, *Sie essen zu wenig*. Quand le résident rapporte ces mots, *Sie* devient *ich*. Comme *ich esse* et *ich trage bei* ont la même forme à l’indicatif et au *Konjunktiv I*, on peut employer le *Konjunktiv II* de substitution, ici *äße* et *beitrüge*.
+> Reconstituer au discours direct un reproche possible, *Sie essen zu wenig*. Quand le résident rapporte ces mots, *Sie* devient *ich*. Comme *ich esse* et *ich trage bei* ont la même forme à l’indicatif et au *Konjunktiv I*, on peut employer le *Konjunktiv II* de substitution, ici *äße* et *trüge … bei*.
 
 **Deux hypothèses, deux moments.** Avec *Stellen Sie sich vor, wir müssten das bei jedem machen*, la dame invite son interlocuteur, qu’elle vouvoie, à imaginer la fouille systématique des poches. Avec *und so weiter und so fort*, le résident écourte la tirade.
 

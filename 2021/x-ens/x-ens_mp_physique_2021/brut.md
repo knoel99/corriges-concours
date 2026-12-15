@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Thermodynamique de l’atmosphère** comporte 43 questions en trois parties indépendantes, à traiter en quatre heures sans calculatrice. La première partie relie le profil vertical de température au rayonnement, à la convection et aux changements d’état de l’eau. La deuxième évalue la puissance des vents à l’aide d’un moteur ditherme. La dernière étudie la formation d’une goutte dans l’air puis dans la cavité d’une particule.
@@ -19,6 +21,8 @@ Les résultats numériques sont donnés avec deux chiffres significatifs en Q1 �
 À l’équilibre, le flux émis par le sol compense le flux solaire absorbé. La loi de Stefan donne $sT_0^4=I$, d’où
 
 $$T_0=\left(\frac{I}{s}\right)^{1/4}$$
+
+La puissance de dix donne un facteur $10^2$ après la racine quatrième. L’annexe donne le facteur restant, $(220/5{,}67)^{1/4}\simeq2{,}5$.
 
 $$\boxed{T_0\simeq 2{,}5\times10^2\ \mathrm{K}}$$
 
@@ -39,6 +43,8 @@ Par élimination, le flux sortant au sommet vaut $sT_a^4=I$. On obtient
 $$T_a=\left(\frac{I}{s}\right)^{1/4}$$
 
 $$T_0=2^{1/4}T_a$$
+
+On retrouve pour $T_a$ la valeur numérique de la Q1. En utilisant $2^{1/4}\simeq1{,}2$ donné en annexe, on obtient
 
 $$\boxed{T_a\simeq 2{,}5\times10^2\ \mathrm{K}}$$
 
@@ -105,7 +111,7 @@ Pour un déplacement initial **vers le haut**, deux cas se présentent.
 - Si $T_f<T_e$, la parcelle plus dense redescend vers son niveau initial. L’atmosphère est **stable**.
 - Si $T_f>T_e$, la parcelle plus légère poursuit son ascension. L’atmosphère est **instable**.
 
-Pour un déplacement initial vers le bas, une remontée est cette fois stabilisante. La stabilité correspond toujours à une force de rappel.
+Pour un déplacement initial vers le bas, si $T_f>T_e$, la parcelle remonte vers son niveau initial et l’atmosphère est stable. Si $T_f<T_e$, la parcelle poursuit sa descente et l’atmosphère est instable. La stabilité correspond toujours à une force de rappel.
 
 ### Q8
 
@@ -147,7 +153,7 @@ Entre 3 et 4 km, la température passe d’environ 241 à 231 K. C’est dans ce
 
 #### Solution
 
-Sur la figure 2, la température décroît presque linéairement d’environ 288 K au sol à 216 K vers 11 km. La pente $\Delta T/\Delta z$ vaut environ $-7\ \mathrm{K\,km^{-1}}$. C’est la **troposphère**. La convection transporte de l’énergie vers le haut et atténue la forte décroissance prévue près du sol par le seul rayonnement. La pente est même moins raide que celle de l’adiabatique sèche.
+Sur la figure 2, la température décroît presque linéairement d’environ 288 K au sol à 216 K vers 11 km. La pente $\Delta T/\Delta z$ vaut environ $-7\ \mathrm{K\,km^{-1}}$. C’est la **troposphère**. Sur les cinq premiers kilomètres, la baisse est d’environ 30 K sur la figure 2 et 70 K sur la figure 1. À altitude comparable, le gradient moyen du profil standard est donc environ deux fois moins raide. La convection transporte de l’énergie vers le haut et atténue la forte décroissance prévue près du sol par le seul rayonnement. La pente est même moins raide que celle de l’adiabatique sèche.
 
 La **tropopause** marque la rupture de pente vers 11 km. De là à 20 km, la **basse stratosphère** représentée est pratiquement isotherme, donc stable, comme le haut du profil radiatif. La redistribution convective a modifié le profil sur toute une couche, dont l’épaisseur diffère de celle de la zone initialement instable.
 
@@ -538,7 +544,7 @@ Les deux courbes partent de l’origine pour $G-G(0)$, avec une tangente horizon
 
 #### Solution
 
-À température et pression imposées, la goutte évolue de façon à diminuer $G$. Pour $\mu_l>\mu_v$, **toute goutte s’évapore**. Il en va de même à égalité des potentiels, à cause du coût de surface.
+À température et pression imposées, la goutte évolue de façon à diminuer $G$. Dans le modèle à potentiels fixés de la Q37, pour $\mu_l>\mu_v$, **toute goutte s’évapore**. Il en va de même à égalité des potentiels, à cause du coût de surface.
 
 Pour $\mu_l<\mu_v$, la dérivée s’annule à un rayon positif
 
@@ -592,7 +598,7 @@ $$\boxed{\mathrm dG=\pi r\left[2\sigma+\frac{\rho_0r}{M_e\tan\theta}(\mu_l-\mu_v
 
 #### Solution
 
-Pour $\mu_v>\mu_l$, la différentielle s’annule et change de signe du positif au négatif au rayon
+Pour $\mu_v>\mu_l$, la dérivée $G'(r)$ s’annule et passe du positif au négatif au rayon
 
 $$\boxed{r_{c,\text{cône}}=\frac{2\sigma M_e\tan\theta}{\rho_0(\mu_v-\mu_l)}}$$
 
@@ -614,7 +620,7 @@ Si $\mu_v\leq\mu_l$, la fonction est croissante et aucun rayon critique positif 
 
 $$\boxed{\frac{E_{a,\text{cône}}}{E_{a,\text{sphère}}}=\frac{\tan^2\theta}{4}}$$
 
-Les cavités telles que $\tan\theta<2$ abaissent la barrière si elles sont assez grandes pour accueillir le germe critique. Dans une cavité étroite, un petit disque d’interface suffit pour un volume liquide important. D’après la Q40, la probabilité de formation d’un germe croît alors fortement. **Les particules offrant de tels sites favorisent la formation des nuages par nucléation hétérogène.**
+Les cavités telles que $\tan\theta<2$ abaissent la barrière si elles sont assez grandes pour accueillir le germe critique. Dans une cavité étroite, un petit disque d’interface suffit pour un volume liquide important. À préfacteur identique, la loi de la Q40 prédit un taux de formation des germes plus élevé. L’augmentation peut être forte du fait de la dépendance exponentielle à la barrière. **Les particules offrant de tels sites favorisent la formation des nuages par nucléation hétérogène.**
 
 ## Bilan
 

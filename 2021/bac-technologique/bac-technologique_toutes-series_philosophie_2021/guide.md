@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 21-PHTEME1 du 17 juin 2021 dure quatre heures et compte pour un coefficient de 4. La calculatrice et le dictionnaire sont interdits. Sur les quatre sujets proposés, le candidat en traite un seul. Les sujets 1 à 3 sont des dissertations. Au sujet 4, le candidat indique au début de sa copie s’il suit les questions dans l’ordre (option n°1) ou s’il rédige un développement de son choix (option n°2).
@@ -71,7 +73,7 @@ Le raisonnement part des raisons ordinaires de respecter la loi. Les cas où ell
 
 ##### Solution
 
-- **II.1 — Une règle peut instituer un traitement inégal.** À Montgomery, le 1er décembre 1955, l’ordre donné à Rosa Parks de céder sa place dans le bus vaut par les règles de ségrégation. Son refus est jugé à partir de ces règles par les autorités. Pour juger de sa justice, il faut examiner le droit égal que la règle refuse à certains voyageurs. Le cas fournit un contre-exemple au « toujours ». Le refus s’oppose à un tort qui se répète chaque fois que la règle est appliquée.
+- **II.1 — Une règle peut instituer un traitement inégal.** À Montgomery, le 1er décembre 1955, le conducteur d’un bus ordonne à Rosa Parks de céder sa place au nom des règles de ségrégation. Les tribunaux locaux la condamnent pour son refus. Pour juger si ce refus est juste, il faut examiner le droit égal que la règle refuse à certains voyageurs. Le refus s’oppose à un tort qui se répète chaque fois que la règle est appliquée. Il resterait juste même si la loi exigeait expressément de céder sa place en raison de sa couleur de peau. Ce contre-exemple suffit à réfuter le « toujours ».
 - **II.2 — L’application littérale d’une règle générale peut produire un tort particulier.** Une interdiction d’accès peut être fondée pour protéger un bâtiment communal. Lorsque quelqu’un y est en danger immédiat et qu’on ne peut obtenir de dérogation à temps, l’intérêt protégé par la règle doit être mis en rapport avec le secours dû à la personne. Aristote permet de nommer équité le jugement attentif à la particularité du cas. Son analyse explique pourquoi une règle bien conçue peut demander correction dans son application. Quand une exception est prévue et accessible, la faire appliquer permet de résoudre le conflit dans le cadre de la loi. Le sujet devient plus aigu lorsque ce moyen manque.
 - *Transition vers la partie III.* La possibilité d’un refus juste est établie. On doit encore montrer comment le désobéissant peut justifier son appréciation sans recréer l’arbitraire qu’il dénonce.
 
@@ -85,7 +87,7 @@ Le raisonnement part des raisons ordinaires de respecter la loi. Les cas où ell
 
 ##### Solution
 
-- **III.1 — La raison donnée doit pouvoir valoir pour les autres.** Céder le passage aux secours dans une urgence peut être une exigence pour chacun. Se dispenser d’une règle parce qu’elle gêne personnellement donne un privilège à celui qui se dispense. La distinction tient à la possibilité de rendre le motif commun. Le jugement inclut aussi le tort visé, l’urgence et les moyens de correction disponibles. Le même objectif peut parfois être atteint en faisant appliquer une procédure de recours qui protège les droits de tous.
+- **III.1 — La raison donnée doit pouvoir valoir pour les autres.** Si l’urgence du secours justifie que j’entre dans le bâtiment communal malgré l’interdiction, elle le justifie aussi pour toute autre personne placée dans les mêmes circonstances. Se dispenser d’une règle parce qu’elle gêne personnellement donne un privilège à celui qui se dispense. La distinction tient à la possibilité de rendre le motif commun. Le jugement inclut aussi le tort visé, l’urgence et les moyens de correction disponibles. Le même objectif peut parfois être atteint en faisant appliquer une procédure de recours qui protège les droits de tous.
 - **III.2 — L’acte doit être jugé à la mesure du tort combattu.** La défense de la désobéissance civile par Martin Luther King, à Birmingham en 1963, montre ce qu’apportent la publicité et la non-violence dans une lutte politique contre la ségrégation. La première donne aux autres accès aux raisons du refus. La seconde tient compte de la dignité des personnes touchées par l’action. Étudiez ces deux caractères en fonction de l’exemple. Ils donnent des critères pour apprécier le mode de contestation et les effets qu’il peut légitimement imposer.
 
 ### Références et exemples
@@ -106,11 +108,11 @@ Le raisonnement part des raisons ordinaires de respecter la loi. Les cas où ell
 
 **Introduction**
 
-Refuser de se conformer à une règle qui protège tous les usagers d’une route paraît injuste envers eux. Pourtant, si une loi impose de traiter différemment deux personnes en raison de leur couleur de peau, c’est en lui obéissant que l’on semble commettre une injustice. Les lois dont il est ici question sont les règles publiques et obligatoires édictées dans une société. Leur désobéir consiste à passer outre à ce qu’elles prescrivent. Qualifier cet acte d’injuste revient à se demander s’il méconnaît ce qui est dû à d’autres personnes ou à la collectivité. Le mot « toujours » demande donc si l’illégalité de l’acte suffit à établir cette injustice dans tous les cas. Il faut comprendre pourquoi la vie commune donne de fortes raisons d’obéir, puis examiner les situations où cette obligation entre en conflit avec la justice, afin de juger quand le refus d’obéir devient défendable.
+Refuser de se conformer à une règle qui protège tous les usagers d’une route paraît injuste envers eux. Pourtant, si une loi impose de traiter différemment deux personnes en raison de leur couleur de peau, c’est en lui obéissant que l’on semble commettre une injustice. Les lois dont il est ici question sont les règles publiques et obligatoires édictées dans une société. Leur désobéir consiste à passer outre à ce qu’elles prescrivent. Qualifier cet acte d’injuste, c’est juger qu’il méconnaît ce qui est dû à d’autres personnes ou à la collectivité. Le mot « toujours » demande donc si l’illégalité de l’acte suffit à établir cette injustice dans tous les cas. Il faut comprendre pourquoi la vie commune donne de fortes raisons d’obéir, puis examiner les situations où cette obligation entre en conflit avec la justice, afin de juger quand le refus d’obéir devient défendable.
 
 **Conclusion**
 
-**Désobéir aux lois n’est donc pas toujours injuste.** La justice commande ordinairement de respecter des règles publiques qui rendent possibles la protection et la réciprocité. Elle peut justifier un refus lorsque l’application d’une loi cause un tort grave ou consacre un traitement inégal, sous réserve que les raisons du refus puissent valoir pour tous et que l’action demeure proportionnée. La légalité crée ainsi une raison d’obéir dont la force se juge à la lumière de ce que la loi fait aux personnes qu’elle oblige.
+**Désobéir aux lois n’est donc pas toujours injuste.** La justice commande ordinairement de respecter des règles publiques qui rendent possibles la protection et la réciprocité. Elle peut justifier un refus lorsque l’application d’une loi cause un tort grave ou consacre une différence de traitement injustifiée, sous réserve que les raisons du refus puissent valoir pour tous et que l’action demeure proportionnée. La légalité crée ainsi une raison d’obéir dont la force se juge à la lumière de ce que la loi fait aux personnes qu’elle oblige.
 
 ### Pièges à éviter
 
@@ -155,7 +157,7 @@ La tournure « est-ce » demande si l’absence de croyance définit le savoir. 
 
 ##### Solution
 
-**Le savoir exclut-il toute croyance, ou requiert-il un assentiment dont la vérité et les raisons peuvent être établies ?** Dire qu’on sait engage davantage que l’expression d’une confiance personnelle. Du même mouvement, celui qui sait adhère à ce qu’il affirme. La tension vient de ce que l’exigence de raisons transforme le rapport à une affirmation, alors qu’une adhésion à l’affirmation demeure. On peut aussi demander comment l’examen transforme une adhésion initiale en connaissance, et ce que cet examen suppose déjà d’admettre. Cette variante met l’accent sur la démarche d’enquête.
+**Le savoir exclut-il toute croyance, ou requiert-il l’assentiment à une proposition dont on peut établir la vérité ?** Dire qu’on sait engage davantage que l’expression d’une confiance personnelle. Du même mouvement, celui qui sait adhère à ce qu’il affirme. La tension vient de ce que l’exigence de raisons transforme le rapport à une affirmation, alors qu’une adhésion à l’affirmation demeure. On peut aussi demander comment l’examen transforme une adhésion initiale en connaissance, et ce que cet examen suppose déjà d’admettre. Cette variante met l’accent sur la démarche d’enquête.
 
 ### Plan détaillé
 
@@ -200,7 +202,7 @@ On part de l’écart entre une conviction et un savoir. On examine ensuite ce q
 ##### Solution
 
 - **III.1 — Une hypothèse rend l’expérience intelligible et se laisse éprouver.** Au Panthéon de Paris en 1851, le dispositif de Foucault donne à voir un déplacement du plan d’oscillation par rapport au sol. La rotation de la Terre permet de prévoir un déplacement à une vitesse qui dépend de la latitude du lieu d’observation. L’effet visible prend donc un sens à l’intérieur d’un raisonnement. Pour l’évaluer, il faut pouvoir contrôler l’installation et écarter des perturbations susceptibles de changer le mouvement. Distinguez la prévision, l’observation et le lien établi entre elles. L’examen de cette expérience éclaire une méthode que l’on peut aussi appliquer à l’essai d’une hypothèse encore incertaine.
-- **III.2 — Une confiance contrôlable soutient la connaissance.** On n’a pas besoin de refaire personnellement toutes les expériences dont on connaît les résultats. La possibilité de comparer les comptes rendus, de discuter l’interprétation et de répéter un protocole donne à la confiance des critères. Une hypothèse admise pour voir ce qui en résulte, la fiabilité d’un dispositif et un résultat établi dans des conditions précises reçoivent ainsi des degrés et des formes d’assentiment différents. Cela explique pourquoi la possibilité de rectifier une connaissance empirique est compatible avec le fait de disposer à présent de raisons solides pour la tenir pour vraie.
+- **III.2 — Une confiance contrôlable soutient la connaissance.** On n’a pas besoin de refaire personnellement toutes les expériences dont on connaît les résultats. La possibilité de comparer les comptes rendus, de discuter l’interprétation et de répéter un protocole donne à la confiance des critères. On peut tirer les conséquences d’une hypothèse sans se prononcer sur sa vérité. On peut en même temps avoir de bonnes raisons de se fier au dispositif et d’admettre un résultat établi dans des conditions précises. Cela explique pourquoi la possibilité de rectifier une connaissance empirique est compatible avec le fait de disposer à présent de raisons solides pour la tenir pour vraie.
 
 ### Références et exemples
 
@@ -224,7 +226,7 @@ Lorsqu’on demande à quelqu’un s’il connaît l’heure du départ d’un t
 
 **Conclusion**
 
-**Savoir, c’est tenir pour vrai ce que des raisons adéquates permettent d’établir.** Le savoir exclut donc la simple croyance lorsqu’on parle d’une adhésion qui tient lieu de preuve. Il implique de reconnaître la vérité de ce que l’on sait et se construit souvent grâce à des hypothèses et à des témoignages dont on peut examiner la valeur. On progresse vers le savoir en ajustant son assentiment à ce que les raisons disponibles autorisent à affirmer.
+**Savoir, c’est tenir une proposition pour vraie en s’appuyant sur les raisons qui en établissent la vérité.** Le savoir exclut donc la simple croyance lorsqu’on parle d’une adhésion qui tient lieu de preuve. Il implique de reconnaître la vérité de ce que l’on sait et se construit souvent grâce à des hypothèses et à des témoignages dont on peut examiner la valeur. On progresse vers le savoir en ajustant son assentiment à ce que les raisons disponibles autorisent à affirmer.
 
 ### Pièges à éviter
 
@@ -395,7 +397,7 @@ Quelles sont d’après le texte les caractéristiques du jeu de l’enfant ? En
 
 #### Solution
 
-Le jeu est pour l’enfant une occupation particulièrement importante et intense. Il donne un nouvel ordre aux choses de son monde. Dans le cas de la boîte, le fait qu’elle puisse se déplacer et recevoir de petits objets permet de lui attribuer la fonction d’un bateau transportant une cargaison. L’enfant peut alors s’inquiéter de ce qui arriverait à ces objets dans le scénario du jeu. Il se soucie réellement de l’action imaginaire et distingue en même temps le bateau qu’il joue et la boîte qu’il manipule. Il prend la réalité sensible comme appui de la situation imaginée. C’est ce que Freud appelle l’étayage.
+Le jeu est pour l’enfant une occupation particulièrement importante et intense. Il donne un nouvel ordre aux choses de son monde. Dans le cas de la boîte, le fait qu’elle puisse se déplacer et recevoir de petits objets permet de lui attribuer la fonction d’un bateau transportant une cargaison. L’enfant peut alors s’inquiéter de ce qui arriverait à ces objets dans le scénario du jeu. Il se soucie réellement de l’action imaginaire et distingue en même temps le bateau qu’il imagine de la boîte qu’il manipule. Il prend la réalité sensible comme appui de la situation imaginée. C’est ce que Freud appelle l’étayage.
 
 Le rapprochement avec le poète s’appuie sur la composition d’un monde, l’intensité affective et la distinction entre ce monde et le réel. L’activité du poète fait exister une situation imaginaire dans laquelle il s’engage lui aussi. Freud précise que la manière dont l’enfant appuie son jeu sur des choses visibles et palpables le distingue encore de l’activité imaginaire. Le rapprochement tient donc à des traits communs identifiables, et l’étayage aide à préciser la forme concrète que ces traits prennent dans le jeu.
 
@@ -547,7 +549,7 @@ Ce sérieux permet de comprendre un aspect du travail que peut demander une œuv
 
 ### Bilan
 
-Pour expliquer un texte fondé sur une analogie, partez du problème qui rend le détour nécessaire. Analysez le cas familier et demandez-vous quels traits sont repris quand l’auteur revient à son objet initial. Ici, l’étayage permet d’apprécier la différence entre jeu et activité imaginaire, tandis que l’ordre inventé, l’affect et la distinction d’avec le réel éclairent leur comparaison.
+Pour expliquer un texte fondé sur une analogie, partez du problème qui rend le détour nécessaire. Analysez le cas familier et demandez-vous quels traits sont repris quand l’auteur revient à son objet initial. Ici, l’étayage permet d’apprécier la différence entre jeu et activité imaginaire, tandis que l’ordre inventé, l’affect et la distinction d’avec le réel éclairent le rapprochement entre le jeu et la création poétique.
 
 ## Bilan
 

@@ -4,11 +4,13 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de langue vivante A — anglais (code LVA6AN), session 2021 du concours CCINP, épreuve commune aux filières MP, PC, PSI, TSI et TPC, mutualisée avec E3A-Polytitech (durée 3 h ; l'usage de toute machine, calculatrice ou traductrice, est strictement interdit).
+Épreuve de langue vivante A — anglais (code LVA6AN), session 2021 du concours CCINP, épreuve commune aux filières MP, PC, PSI, TSI et TPC, mutualisée avec E3A-Polytech (durée 3 h ; l'usage de toute machine, calculatrice ou traductrice, est strictement interdit).
 
-**Consignes de l'épreuve** : rédiger en anglais, et en 400 mots, une synthèse des documents proposés, qui devra obligatoirement comporter un titre ; indiquer impérativement le nombre total de mots utilisés (titre inclus) et placer un trait vertical tous les vingt mots pour en faciliter la vérification ; tolérance de ± 10 % avec points de pénalité au-delà. Dans l'introduction, n'indiquer que la source et la date de chaque document ; dans le corps de la synthèse, désigner les documents par « doc. 1 », « doc. 2 », etc. Les quatre documents sont d'égale importance :
+**Consignes de l'épreuve** — Rédiger en anglais une synthèse de 400 mots avec un titre obligatoire. Indiquer le nombre total de mots utilisés (titre inclus) et placer un trait vertical tous les vingt mots. La tolérance est de ± 10 %, avec pénalité au-delà. Dans l'introduction, limiter la présentation de chaque document à sa source et à sa date. Dans le corps de la synthèse, on peut utiliser les renvois « doc. 1 », « doc. 2 », etc. Écrire FIN en fin de composition. Les quatre documents sont d'égale importance.
 
 - doc. 1 — Jim Lanzalotto, « Telecommuting: The Secret to Employer Happiness », Computerworld, 6 août 2007 ;
 - doc. 2 — Zara Abrams, « The Future of Remote Work », American Psychological Association, 1er octobre 2019 ;
@@ -17,45 +19,36 @@
 
 **Enjeu du dossier** : le télétravail (telecommuting, remote work) — promesses (bonheur des salariés, flexibilité, productivité, économies) et limites (isolement, brouillage entre vie professionnelle et vie privée, contrôle des employeurs sur le domicile, articulation avec la garde d'enfants), dans un contexte marqué par la pandémie de COVID-19 (doc. 3).
 
-**Limite de la source** : le document 4 est une image (dessin de presse) dont le contenu graphique n'a pas été extrait en texte ; seules sa légende et son adresse sont connues. La synthèse s'appuie sur le titre et le contexte, sans inventer de détails visuels.
-
-**Problématique** : Does remote work bring real progress or only new forms of control
-
-**Working from Home: Promises, Limits and New Control** |
-This dossier gathers four documents on telecommuting: doc. 1, Computerworld, August 6, 2007; doc. 2, American Psychological Association, October 1, |
-2019; doc. 3, International Business Times, August 12, 2020; and doc. 4, cartoon of politicalcartoons.com dated June 17, 2009. |
-All four texts ask the same question: remote work promises happiness and flexibility, yet it may also bring new control. |
-We will first study the benefits claimed by doc. 1 and doc. 2, then the limits they themselves underline, and |
-finally the risk of control over private life described in doc. 3, before asking whether a balance can exist between |
+**Problématique** — Does remote work bring real progress or only new forms of control?
 
 * * *
 
-flexibility and supervision. The first document presents telecommuting as a cheap way to increase happiness without raising salaries, and it |
-improves the balance between work and private life while boosting productivity: commuting time becomes working time. Some twenty-seven million Americans |
-work from home and forty percent of companies now offer remote work policies. Doc. 2 confirms the trend: between 2005 |
-and 2015, remote work grew by one hundred and fifteen percent. Firms hire talent anywhere and cut overhead costs, while |
-employees save time, transport and child care money. Studies quoted in doc. 2 report higher satisfaction, performance and commitment, plus |
-lower stress. Some jobs, such as programming or call center work, fit remote work better because their results are measurable. |
+**Working from Home: Promises, Limits and New Forms of Control**
+
+The four documents from Computerworld (August 6, 2007), the American | Psychological Association (October 1, 2019), the International Business Times (August 12, 2020) and politicalcartoons.com (June 17, 2009) highlight a tension | between flexibility at work and privacy at home. Does remote work bring real progress or only new forms of control? |
 
 * * *
 
-Yet doc. 2 tempers this optimism: morale and productivity stay debated, since home work offers fewer chances to exchange with |
-colleagues, and boundaries blur between work and family as duties spill beyond office hours. Doc. 3 denounces a darker side: |
-during the pandemic, firms imposed strict rules on home workers, controlling dress, desk time, background and even presence at home. |
-Such control is legal, and telecommuting is no substitute for child care when schools close. Doc. 4, a 2009 cartoon, |
-already showed the humorous side of the work-at-home father, foreshadowing today debates about parents juggling work and children at home. |
+Doc. 1 presents telecommuting as a way to make employees happier without raising salaries. In 2007, up to 27 million | Americans worked from home and nearly 40 percent of companies had remote work policies. Doc. 2 confirms the trend. Between | 2005 and 2015, the number of American employees who telecommuted rose by 115 percent. Firms can hire talent anywhere and | cut overhead costs, while employees save time and spend less on transport and childcare. Doc. 2 cites a 2015 review | reporting greater job satisfaction, better performance, stronger commitment and less stress. Some jobs lend themselves particularly well to telecommuting. Programmers | can work on laptops, while employers can easily measure the productivity of call center staff.
 
 * * *
 
-Yet doc. 3 warns that excessive control destroys the benefits of telecommuting: flexibility is precisely what makes morale, productivity and |
-retention possible, so rigid rules only increase stress and intrusions. Remote work thus appears as real progress only if it |
-stays flexible and respectful of private life, and as a new form of control otherwise. A balance between employer needs |
-and employee autonomy therefore seems the key to a successful remote work policy based on truly mutual and lasting trust. |
+Yet what doc. 1 sees | as a productivity gain may come at a cost. Some employees work during the time they would otherwise spend commuting. | Doc. 2 shows how professional duties can spill beyond office hours, making it hard to switch off. Fewer opportunities to | share information with colleagues can also leave workers isolated. Conversely, family demands can interrupt work. In the cartoon (doc. 4), | a father juggles a laptop, a phone and a baby while vacuuming the kitchen floor. A second child rides the | vacuum cleaner. The scene illustrates why doc. 1 insists that telecommuting is no substitute for childcare.
 
-*(420 mots)*
+* * *
+
+According to doc. 3, | the sudden shift to remote work during the pandemic initially fell short of expectations. With schools and daycare centers closed, | parents could hardly guarantee the quiet workspace many employers demanded. The children and dog in the 2009 cartoon illustrate what | employers might ask parents to keep off camera during video calls. Rules protecting confidential files may be justified, but employers | could dictate what workers wear or who may be at home. Doc. 3 warns that excessive control undermines the benefits | of telecommuting. Flexibility helps firms attract and retain staff, whereas rigid rules can deprive employees of autonomy and increase stress. |
+
+* * *
+
+Remote work can therefore help reconcile work and family life only if employees retain control over how they organize both. |
+
+*(400 mots)*
+
+FIN
 
 ## Bilan
 
-- **Lecture du dossier** : doc. 1 (promesse managériale et chiffrée du télétravail : bonheur sans hausse de budget, 27 millions de télétravailleurs, ~40 % des entreprises équipées, le temps de trajet redevenu temps de travail, et la précaution que le télétravail n'est ni une garde d'enfants ni des vacances) ; doc. 2 (confirmation scientifique : +115 % entre 2005 et 2015, bénéfices réciproques, revue de 2015, mais aussi isolement, brouillage des frontières et débordement horaire, et métiers adaptés au travail à distance) ; doc. 3 (versant sombre : politiques strictes et contrôle légal du domicile pendant la pandémie, télétravail non substitut de la garde d'enfants, flexibilité comme condition des bénéfices) ; doc. 4 (illustration satirique du parent télétravailleur, citée d'après son titre car l'image n'est pas lisible dans la source textuelle).
-- **Problématique et plan de la copie** : « Does remote work bring real progress or only new forms of control? » — partie I, les promesses (docs 1-2) ; partie II, les limites et le risque de contrôle (docs 2-3-4) ; conclusion, la conciliation (flexibilité, respect de la vie privée, confiance).
-- **Consignes respectées** : rédaction en anglais ; titre obligatoire présent ; trait vertical tous les vingt mots ; nombre total de mots annoncé (420, titre et question de la problématique inclus), dans la tolérance ± 10 % autour de 400 mots (360-440) ; source et date seules en introduction, renvois « doc. n » dans le corps ; aucun avis personnel ni connaissance extérieure au dossier ; chaque document cité au moins une fois.
+- **Lecture du dossier** — Le doc. 1 présente les gains possibles du télétravail pour les salariés et les employeurs. Le doc. 2 nuance ce bilan en décrivant l'isolement et les heures de travail qui empiètent sur la vie familiale. Le père du doc. 4 passe l'aspirateur, un bébé dans les bras et le téléphone à l'oreille. La scène illustre la difficulté inverse, celle de tenir la famille à l'écart du travail, particulièrement aiguë pour les parents du doc. 3 pendant les fermetures d'écoles.
+- **Plan de la copie** — Les promesses du télétravail (docs 1 et 2), les interférences entre vie privée et travail (docs 1, 2 et 4), puis les limites du contrôle patronal pendant la pandémie (docs 3 et 4). La conclusion revient sur la marge de décision laissée aux salariés.
+- **Décompte** — Du titre anglais à « both » inclus, la synthèse compte 400 mots, dont 10 pour le titre. La question figure dans l'introduction. Les vingt traits jalonnent la copie tous les vingt mots. La présentation en français, l'annonce du total et FIN restent hors décompte.

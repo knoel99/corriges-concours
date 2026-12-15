@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème « Variables aléatoires entières symétriques à forte dispersion » comporte 22 questions, à traiter en 3 heures sans calculatrice. La condition de dispersion exclut l’existence d’une espérance finie. Deux séries trigonométriques permettent néanmoins de déterminer le comportement en zéro de la fonction caractéristique, puis la limite simple des fonctions caractéristiques des moyennes empiriques $M_n$.
@@ -33,16 +35,11 @@ $$\sum_{x\in D}|x|p_x\le M.$$
 ### Q3
 #### Solution
 
-Posons $N=|X|$, à valeurs dans $\mathbb N$. Par sommation de termes positifs ou nuls, avec égalité possible dans $[0,+\infty]$,
+Posons $N=|X|$, à valeurs dans $\mathbb N$, et $p_m=\mathbb P(N=m)$. Pour tout entier $K\ge1$, dans la somme des $K$ premières probabilités de queue, la masse $p_m$ est comptée $\min(m,K)$ fois. Comme la somme sur $k$ est finie,
 $$
-\begin{aligned}
-\mathbb E(N)
-&=\sum_{m=0}^{\infty}\sum_{k=1}^{m}\mathbb P(N=m)\\
-&=\sum_{k=1}^{\infty}\sum_{m=k}^{\infty}\mathbb P(N=m)\\
-&=\sum_{k=1}^{\infty}\mathbb P(N\ge k).
-\end{aligned}
+\sum_{k=1}^{K}\mathbb P(N\ge k)=\sum_{m=0}^{\infty}\min(m,K)\,p_m.
 $$
-La condition $(D_\alpha)$ et la positivité de $\alpha$ donnent $\mathbb P(N\ge k)\sim\alpha/k$. La série diverge par comparaison avec la série harmonique. Ainsi $\mathbb E(|X|)=+\infty$. De plus, $N^2\ge N$ puisque $N$ est entier, donc $\mathbb E(X^2)=+\infty$.
+La condition $(D_\alpha)$ donne $\mathbb P(N\ge k)\sim\alpha/k$. Comme $\alpha>0$, la somme de gauche tend vers $+\infty$ quand $K\to\infty$. Si la série $\sum_{m\ge0}mp_m$ convergait, sa somme majorerait le membre de droite pour tout $K$, puisque $\min(m,K)\le m$. Elle diverge donc. Enfin, $m^2\ge m$ pour tout entier naturel $m$, donc la série $\sum_{m\ge0}m^2p_m$ diverge aussi.
 
 **Ni $X$ ni $X^2$ ne sont d’espérance finie.**
 
@@ -83,7 +80,7 @@ $$\boxed{1-t<|1-tz|.}$$
 ### Q8
 #### Solution
 
-Posons $\rho(t)=(1-t)/|1-tz|$. On a $\rho(0)=1$ et $0\le\rho(t)<1$ pour $0<t\le1$, d’après Q7. Les fonctions $\rho^n$, dominées par $1$, tendent vers zéro sauf en $0$. Par convergence dominée,
+Posons $\rho(t)=(1-t)/|1-tz|$. On a $\rho(0)=1$ et $0\le\rho(t)<1$ pour $0<t\le1$, d’après Q7. Les fonctions continues $\rho^n$ convergent simplement vers la fonction qui vaut $1$ en $0$ et $0$ ailleurs, continue par morceaux et d’intégrale nulle. Comme $0\le\rho^n\le1$, le théorème de convergence dominée donne
 $$\boxed{\lim_{n\to\infty}\int_0^1\left|\frac{1-t}{1-tz}\right|^n\,dt=0.}$$
 La continuité et la non-annulation de $t\mapsto 1-tz$ sur le segment donnent $m_z=\min_{[0,1]}|1-tz|>0$. Comme $|z|\le1$,
 $$\left|\int_0^1\frac{z^{n+1}(1-t)^n}{(1-tz)^{n+1}}\,dt\right|\le\frac{1}{m_z}\int_0^1\rho(t)^n\,dt.$$
@@ -100,7 +97,7 @@ $$\boxed{L(1)=\sum_{k=1}^{\infty}\frac{z^k}{k}.}$$
 ### Q10
 #### Solution
 
-La fonction $\gamma:(t,u)\mapsto |1+ue^{it}|$ est continue sur $\mathbb R^2$ par composition de fonctions continues. Sur le compact $K_a=[-a,a]\times[0,1]$, son annulation imposerait $u=1$ par passage au module, puis $e^{it}=-1$, impossible car $|t|\le a<\pi$. Elle atteint donc sur $K_a$ un minimum $m_a$ strictement positif :
+La fonction $\gamma:(t,u)\mapsto |1+ue^{it}|$ est continue sur $\mathbb R^2$ par composition de fonctions continues. Pour $a\in]0,\pi[$, le rectangle $K_a=[-a,a]\times[0,1]$ est borné et il est fermé, car les limites des coordonnées d’une suite convergente de ses points restent dans leurs segments respectifs. Sur $K_a$, l’annulation de $\gamma$ imposerait $u=1$ par passage au module, puis $e^{it}=-1$, impossible car $|t|\le a<\pi$. Le théorème des bornes atteintes donne donc un minimum $m_a$ strictement positif :
 $$\boxed{|1+ue^{it}|\ge m_a\qquad((t,u)\in K_a).}$$
 
 ### Q11
@@ -168,8 +165,8 @@ $$\boxed{\Phi_X(t)=1+\sum_{n=1}^{\infty}R_n\bigl[\cos(nt)-\cos((n-1)t)\bigr].}$$
 ### Q17
 #### Solution
 
-Pour $n\ge1$, posons $d_n=R_n-\alpha/n$. Comme $d_n=O(n^{-2})$, la série $H(t)=\sum_{n\ge1}d_ne^{int}$ converge normalement sur $\mathbb R$. Sa somme est continue en zéro, donc
-$$\boxed{H(t)\underset{t\to0^+}{\longrightarrow} C,\qquad C=\sum_{n=1}^{\infty}d_n\in\mathbb R.}$$
+Pour $n\ge1$, posons $d_n=R_n-\alpha/n$. Comme $d_n=O(n^{-2})$, la série $H(t)=\sum_{n\ge1}d_ne^{int}$ converge normalement sur $\mathbb R$. Sa somme est continue en zéro. En posant $C=\sum_{n=1}^{\infty}d_n\in\mathbb R$, on obtient
+$$\boxed{H(t)\underset{t\to0^+}{\longrightarrow} C.}$$
 Pour $t\in]0,2\pi[$, les séries de Q13 et celle qui définit $H$ donnent deux séries convergentes :
 $$
 \begin{aligned}
@@ -235,4 +232,4 @@ Le minorant tend vers $1$ : **la convergence n’est pas uniforme sur $\mathbb R
 
 ## Bilan
 
-La queue en $\alpha/n$ entraîne la divergence de $\mathbb E(|X_1|)$ et donne à $\Phi_{X_1}$ un terme en $-(\pi\alpha/2)|t|$ à l’origine. C’est ce terme qui subsiste dans la puissance $n$ après le changement d’échelle $t\mapsto t/n$. La convergence obtenue est simple, mais les valeurs prises en $2\pi n$ interdisent l’uniformité sur $\mathbb R$.
+La queue en $\alpha/n$ entraîne la divergence de la série qui définit l’espérance de $|X_1|$ et donne à $\Phi_{X_1}$ un terme en $-(\pi\alpha/2)|t|$ à l’origine. C’est ce terme qui subsiste dans la puissance $n$ après le changement d’échelle $t\mapsto t/n$. La convergence obtenue est simple, mais les valeurs prises en $2\pi n$ interdisent l’uniformité sur $\mathbb R$.

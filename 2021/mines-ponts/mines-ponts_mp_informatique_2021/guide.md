@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le même jeu soulève deux questions différentes. Sur un **tablier fixé**, on veut minimiser le nombre de coups composés : il faut choisir les bons sommets et surtout les bons arcs d'un graphe. Sur une **bande de longueur variable**, on veut seulement décider si une suite de coups simples peut laisser un unique fichet : le résultat remarquable est qu'un automate de taille indépendante de la bande suffit.
@@ -75,9 +77,12 @@ Ici, on examine les candidats dans l'ordre décroissant, mais on ajoute chaque n
 
 Une variation d'une unité de l'abscisse change le numéro d'une unité. Une variation d'une unité de l'ordonnée le change de huit unités.
 
-| Direction | Gauche | Droite | Haut | Bas |
-|---|---:|---:|---:|---:|
-| Numéro du voisin, s'il existe | $z-1$ | $z+1$ | $z+8$ | $z-8$ |
+Si le voisin existe, son numéro est donné par le déplacement correspondant.
+
+- À gauche, $z-1$.
+- À droite, $z+1$.
+- En haut, $z+8$.
+- En bas, $z-8$.
 
 L'augmentation de $y$ va bien vers le **haut** dans le repère du sujet.
 
@@ -104,11 +109,13 @@ let numero_vers_ponctuel (z:int) : ponctuel =
 
 #### Solution
 
-Après lecture d'un préfixe de la liste, l'accumulateur doit avoir un 1 à tous les rangs déjà rencontrés. Le OU bit à bit conserve ces bits et allume celui de la nouvelle encoche.
+Après lecture d'un préfixe de la liste, l'accumulateur doit avoir un 1 à chacun des rangs rencontrés qui désignent une encoche du tablier. On teste donc le numéro avec la fonction de Q2. Pour une encoche valide, le OU bit à bit conserve les bits déjà allumés et allume celui de cette encoche.
 
 ```ocaml
 let numeros_vers_motif (l:int list) : motif =
-  List.fold_left (fun m z -> m lor (numero_vers_ponctuel z)) 0 l
+  List.fold_left
+    (fun m z -> if numero_interieur z then m lor (numero_vers_ponctuel z) else m)
+    0 l
 ```
 
 `List.fold_left` est le pli gauche appelé `fold` dans l'aide du sujet. Sur la liste vide, il renvoie sa valeur initiale 0. Si un numéro apparaît deux fois, son bit reste simplement à 1.
@@ -220,7 +227,7 @@ let rec coup_compose ((m, p) : motif * ponctuel)
 `List.concat` réunit les listes de réponses et `List.sort_uniq compare` n'en conserve qu'un exemplaire par couple distinct. La récursion ne s'appelle que sur des sauts simples effectivement joués : à chaque niveau, le nombre de fichets diminue de 1. Même si le fichet mobile revenait sur une encoche déjà visitée, le motif ne pourrait pas redevenir celui d'avant le saut.
 
 > [!PIEGE]
-> Oublier `(m, p)` donnerait les coups composés **non vides** seulement et ferait même disparaître toutes les réponses aux feuilles de la récursion.
+> Si on retire `(m, p)` de la formule récursive, les appels sans saut possible renvoient la liste vide. Tous les autres appels concatènent alors des listes vides et renvoient eux aussi la liste vide.
 
 ### Q13
 > [!INDICATION]
@@ -391,7 +398,9 @@ La série est majorée par 2 d'après le sujet. On peut donc prendre **$S=5$** p
 
 Fixons $k$ et notons $g_j=\varphi^{|j-k|}$. Soient $a$ le départ du saut, $b$ la case sautée et $c$ l'arrivée. La variation du variant est $g_c-g_a-g_b$ ; aucune autre case n'intervient.
 
-Posons $d=|c-k|$. Pour aller de $k$ à $a$, on pourrait aller jusqu'à $c$ puis parcourir deux cases en sens inverse du saut. Ainsi $|a-k|\le d+2$ ; de même $|b-k|\le d+1$. Attention au sens de l'inégalité après exponentiation : la base $\varphi$ est strictement comprise entre 0 et 1. On obtient donc
+Posons $d=|c-k|$. Pour aller de $k$ à $a$ en passant par l'arrivée, il suffit de parcourir deux cases supplémentaires en sens inverse du saut.
+
+Ainsi $|a-k|\le d+2$. De même, $|b-k|\le d+1$. La base $\varphi$ est strictement comprise entre 0 et 1, donc les puissances décroissent avec l'exposant. On obtient
 
 $$g_a+g_b\ge \varphi^d(\varphi^2+\varphi).$$
 
@@ -408,10 +417,8 @@ La parenthèse vaut 1. Les poids supprimés compensent au moins le poids ajouté
 
 On reprend les noms $a,b,c$ de Q22. L'arrivée se remplit, elle ne peut donc pas être $k$. Il reste deux cas.
 
-| Case qui se vide en $k$ | Poids supprimés | Poids ajouté | Perte |
-|---|---|---|---|
-| Départ $a$ | $1$ et $\varphi$ | $\varphi^2$ | $1+\varphi-\varphi^2$ |
-| Milieu $b$ | $\varphi$ et $1$ | $\varphi$ | $1$ |
+- Si $k=a$, les poids supprimés sont $1$ et $\varphi$. On ajoute le poids $\varphi^2$, d'où une perte de $1+\varphi-\varphi^2$.
+- Si $k=b$, le poids $1$ disparaît. Les poids du départ et de l'arrivée valent tous deux $\varphi$ et se compensent. La perte est donc de $1$.
 
 Dans le premier cas $\varphi^2<\varphi$, donc la perte y est même strictement supérieure à 1. Dans les deux cas on a
 
@@ -479,18 +486,14 @@ Le bit, la flèche et le rang appartiennent à des ensembles finis. Un pointeur 
 
 #### Solution
 
-Soient $C,D\in\Delta$, dans cet ordre de gauche à droite. Un coup vu dans $C$ traverse la coupure vers la colonne $D$ exactement quand son rang dans $C$ est $\mathrm{i}$ ou $\mathrm{ii}$. Vu dans $D$, un coup touche aussi $C$ exactement quand son rang dans $D$ est $\mathrm{ii}$ ou $\mathrm{iii}$.
+Soient $C$ et $D$ deux colonnes de $\Delta$, dans cet ordre de gauche à droite. De chaque côté, on extrait les entrées des coups qui traversent la coupure, **dans l'ordre du bas vers le haut**.
 
-On extrait donc les deux listes suivantes, **dans l'ordre du bas vers le haut** :
-
-| Colonne | Entrées retenues | Information de liaison |
-|---|---|---|
-| $C$ à gauche | rang $\mathrm{i}$ ou $\mathrm{ii}$ | hauteur désignée par le pointeur |
-| $D$ à droite | rang $\mathrm{ii}$ ou $\mathrm{iii}$ | hauteur effective de l'entrée |
+- Dans $C$, on retient les entrées de rang $\mathrm{i}$ ou $\mathrm{ii}$. Leur pointeur indique la hauteur de l'entrée suivante du saut.
+- Dans $D$, on retient les entrées de rang $\mathrm{ii}$ ou $\mathrm{iii}$. On relève la hauteur de chacune dans la colonne.
 
 La paire est dite **compatible** si les listes ont même longueur et si, pour chaque paire d'entrées en vis-à-vis dans ces listes :
 
-- le rang passe de $\mathrm{i}$ à $\mathrm{ii}$ ou de $\mathrm{ii}$ à $\mathrm{iii}$ ;
+- les rangs forment le couple $(\mathrm{i},\mathrm{ii})$ ou $(\mathrm{ii},\mathrm{iii})$ ;
 - la flèche est la même ;
 - la hauteur pointée à gauche est exactement la hauteur effective à droite.
 
@@ -524,11 +527,18 @@ On obtient le critère suivant pour un mot non vide :
 2. ses paires consécutives sont compatibles au sens de Q27 ;
 3. sa dernière lettre est dans $F$.
 
-Une trace passe nécessairement ces tests. Pour la réciproque, partons d'un témoin de la première lettre $C_1$. On peut en supprimer les colonnes précédant $C_1$ et les coups qui s'y déroulent : aucun coup ne traverse la coupure juste avant $C_1$, sinon $C_1$ porterait un rang $\mathrm{ii}$ ou $\mathrm{iii}$. Cela donne une trace commençant par la bonne lettre.
+Une trace passe nécessairement ces tests. Pour la réciproque, partons d'un témoin de la première lettre $C_1$. Un coup qui traverse la coupure juste avant cette colonne y laisserait une entrée de rang $\mathrm{ii}$ ou $\mathrm{iii}$, ce que la condition de bord exclut. On peut donc supprimer les colonnes précédentes et les coups qui s'y déroulent. Cela donne une trace commençant par la bonne lettre.
 
-Supposons construit un témoin dont le début est $C_1\cdots C_j$. Conservons ce début et appliquons le recollement de Q27 avec le morceau commençant à une occurrence de $C_{j+1}$ dans son propre témoin. La compatibilité de $C_j,C_{j+1}$ donne une trace qui commence cette fois par $C_1\cdots C_{j+1}$. Après la dernière étape, on supprime ce qui suit $C_n$ : aucun saut ne franchit ce bord puisque $C_n\in F$. Il reste bien une partie sur les $n$ cases voulues. L'argument vaut aussi pour une seule colonne : les deux conditions de bord n'y autorisent aucun saut.
+Supposons construit un témoin dont le début est $C_1\cdots C_j$. Conservons ce début et appliquons le recollement de Q27 avec le morceau commençant à une occurrence de $C_{j+1}$ dans son propre témoin. La compatibilité de $C_j,C_{j+1}$ donne une trace qui commence cette fois par $C_1\cdots C_{j+1}$.
 
-**Automate local.** On crée un état initial $s$ non final et un état par lettre de $\Delta$. Depuis $s$, on peut lire $C$ et arriver en $C$ pour tout $C\in I$. Depuis l'état $C$, on peut lire $D$ et arriver en $D$ exactement si $CD$ passe le test de Q27. Les états acceptants sont ceux de $F$. Il s'agit d'un automate fini partiel ; toutes les transitions d'étiquette $D$ aboutissent au même état $D$. Il est **local** et reconnaît exactement $\mathcal T$.
+Après la dernière étape, on supprime ce qui suit $C_n$. Aucun saut ne franchit ce bord puisque $C_n\in F$. Il reste bien une partie sur les $n$ cases voulues. Pour une seule colonne, les deux conditions de bord interdisent tout saut.
+
+**Automate local.** On crée un état initial $s$ non final et un état par lettre de $\Delta$. Les transitions sont les suivantes.
+
+- Depuis $s$, la transition $s\xrightarrow{C}C$ existe pour toute colonne $C\in I$.
+- La transition $C\xrightarrow{D}D$ existe exactement si $CD$ passe le test de Q27.
+
+Les états acceptants sont ceux de $F$. Toutes les transitions d'étiquette $D$ aboutissent au même état $D$. Cet automate fini partiel est donc **local** et reconnaît exactement $\mathcal T$.
 
 > [!METHODE]
 > L'état mémorise seulement la dernière colonne lue. Ce qui justifie cette économie de mémoire n'est pas la seule finitude de $\Delta$ : c'est la preuve que les tests de bords et de paires **suffisent**.
@@ -544,7 +554,7 @@ Supposons construit un témoin dont le début est $C_1\cdots C_j$. Conservons ce
 
 Soit $b(C)$ le bit à la base d'une colonne et $t(C)$ le dernier bit, sans les annotations. Si la case n'a jamais changé, ces deux bits sont portés par la même entrée. Sur une trace entière, lire les bases donne donc le mot **initial** ; lire les sommets donne le mot **final**.
 
-On forme d'abord un automate produit. Son premier état composant suit l'automate de $\mathcal T$ sur les lettres $C$, et le second suit l'automate de $P$ sur les lettres $t(C)$. On part des deux états initiaux et on accepte si les deux composantes acceptent. Cet automate lit encore des **colonnes** et reconnaît précisément les traces de parties finissant avec un unique fichet.
+On forme d'abord un automate produit. La première composante suit l'automate de $\mathcal T$ sur les lettres $C$. La seconde suit l'automate de $P$ sur les bits $t(C)$. On part des deux états initiaux et on accepte si les deux composantes acceptent. Cet automate lit encore des **colonnes** et reconnaît précisément les traces de parties finissant avec un unique fichet.
 
 On change ensuite chaque étiquette de transition $C$ en $b(C)$, sans changer les états initiaux ni finaux. Plusieurs choix de colonne peuvent maintenant correspondre au même bit lu : c'est permis dans un automate non déterministe.
 

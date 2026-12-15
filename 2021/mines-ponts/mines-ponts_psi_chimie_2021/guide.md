@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Chimie du concours Mines-Ponts, filière PSI, session 2021 : **1 h 30, calculatrice interdite**, énoncé de 5 pages en 5 parties indépendantes et **23 questions**, toutes centrées sur l'élément **strontium** (un même fil conducteur : structure de l'atome, du cristal et des espèces en solution, désintégration du ⁹⁰Sr, thermodynamique de SrCO₃, et une application électrochimique originale, la « batterie nucléaire à eau »).
@@ -16,13 +18,11 @@
 - **D) Thermodynamique du carbonate de strontium (Q10–Q16)** : diagramme de prédominance acide/base, $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ et $\ln K = -\Delta_r G^\circ/RT$, produit de solubilité, loi de Henry, relation de Van't Hoff, combinaison de constantes d'équilibre ;
 - **E) Batterie nucléaire à base d'eau (Q17–Q23)** : montage à trois électrodes et potentiostat, pile à combustible alcaline, équilibrage en milieu basique, formule de Nernst, surtensions, courbes intensité–potentiel, loi de Faraday.
 
-**Difficulté et gestion du temps** : 23 questions en 90 minutes, soit environ 4 minutes par question — il faut avancer sans se bloquer. Les questions rapides et sûres : Q1–Q3, Q4, Q7, Q10, Q12, Q14, Q18, Q20 (calcul direct), Q23. Les questions qui demandent plus de soin : Q11 (calcul thermodynamique complet), Q15–Q16 (combinaison d'équilibres, puis racine cubique), Q21 (allure des courbes). **Questions abordables à ne pas laisser passer** : Q1–Q3, Q7–Q8, Q10, Q12, Q14, Q18, Q20, Q22.
-
-**Limite de la source** : les documents 1 et 2 (schéma du dispositif nucléaire et schéma de la pile AFC) sont des images non lisibles dans l'extraction texte. Pour Q17 et Q19, la méthode et les conclusions indépendantes de la lecture de la figure sont données ; aucun détail propre à l'image n'est inventé (voir la revue).
+**Difficulté et gestion du temps** : 23 questions en 90 minutes, soit environ 4 minutes par question — il faut avancer sans se bloquer. Les questions rapides et sûres : Q1–Q3, Q4, Q7, Q10, Q14, Q18, Q20 (calcul direct), Q23. Les questions qui demandent plus de soin : Q11 (calcul thermodynamique complet), Q12 (hydrolyse du carbonate), Q15–Q16 (combinaison d'équilibres, puis racine cubique), Q21 (allure des courbes). **Questions abordables à ne pas laisser passer** : Q1–Q3, Q7–Q8, Q10, Q12, Q14, Q18, Q20, Q22.
 
 ## A) Structure électronique
 
-Cette partie fixe les espèces chimiques de tout le sujet. **Rappel de cours** : la règle de Klechkowski remplit les sous-couches par $n+\ell$ croissants, et à $n+\ell$ égal par $n$ croissant ; un cœur de gaz noble (dernière couche pleine) est particulièrement stable ; les éléments d'une même colonne ont la même configuration de valence et des propriétés chimiques voisines.
+Cette partie fixe les espèces chimiques de tout le sujet. **Rappel de cours** : la règle de Klechkowski remplit les sous-couches par $n+\ell$ croissants, et à $n+\ell$ égal par $n$ croissant ; un cœur de gaz noble est particulièrement stable. Les alcalino-terreux ont tous une configuration de valence $ns^2$ et des propriétés chimiques voisines.
 
 ### Q1
 > [!INDICATION]
@@ -43,7 +43,7 @@ L'élément au-dessus est le **calcium** ($Z = 20$) :
 
 $$\boxed{\mathrm{Ca} : [\mathrm{Ar}]\,4s^2}$$
 
-Même colonne donc même valence $ns^2$ et mêmes ions $\mathrm{M^{2+}}$ ; les rayons ioniques sont voisins ($\mathrm{Sr^{2+}} \approx 118$ pm, $\mathrm{Ca^{2+}} \approx 100$ pm en coordinence 6). Dans l'os, $\mathrm{Sr^{2+}}$ occupe les sites de $\mathrm{Ca^{2+}}$ (même charge) et y est retenu par les métabolismes du calcium : il s'y substitue et provoque des troubles osseux.
+Même colonne donc même valence $ns^2$ et ions de même charge $+2$ ; les rayons ioniques sont voisins ($r(\mathrm{Sr^{2+}}) \approx 118$ pm, $r(\mathrm{Ca^{2+}}) \approx 100$ pm en coordinence 6). Dans l'os, $\mathrm{Sr^{2+}}$ occupe les sites de $\mathrm{Ca^{2+}}$ (même charge) et y est retenu par les métabolismes du calcium : il s'y substitue et provoque des troubles osseux.
 
 ### Q2
 > [!INDICATION]
@@ -57,10 +57,10 @@ Perdre les deux électrons $5s$ laisse le cœur $[\mathrm{Kr}]$ (gaz noble, trè
 
 $$\boxed{\mathrm{Sr^{2+}} : [\mathrm{Kr}]}$$
 
-le degré $+2$ est quasi exclusif.
+Le degré d'oxydation $+2$ est quasi exclusif.
 
 > [!METHODE]
-> Pour prévoir l'ion stable d'un élément : compter les électrons de valence et chercher la configuration de gaz noble la plus proche.
+> Pour un alcalino-terreux, compter les électrons de valence et chercher la configuration du gaz noble qui le précède.
 
 ### Q3
 > [!INDICATION]
@@ -70,25 +70,29 @@ le degré $+2$ est quasi exclusif.
 > Placer C au centre, répartir les doublets pour satisfaire l'octet de chaque atome, puis calculer les charges formelles de chaque structure limite.
 
 > [!INDICATION]
-> La double liaison peut être placée sur chacun des trois oxygènes : écrire les trois formes et conclure sur l'hybride de résonance (géométrie, ordre de liaison).
+> Les trois oxygènes peuvent-ils échanger leurs rôles sans déplacer les noyaux ?
 
 #### Solution
-24 électrons de valence = 12 doublets. Trois formes de résonance équivalentes, la double liaison $\mathrm{C=O}$ passant successivement sur chaque oxygène :
+On compte $4+3\times 6+2=24$ électrons de valence, soit 12 doublets. L'octet du carbone impose quatre doublets liants à répartir entre trois oxygènes. Les trois positions possibles de la double liaison $\mathrm{C=O}$ donnent trois formes mésomères équivalentes.
 
 ```text
-     O               O⁻              O⁻
-     ‖               |               |
-  ⁻O—C—O⁻   ⇄   O═C—O⁻   ⇄   ⁻O—C═O
+       :O:               ..               ..
+        ║               :O:⁻             :O:⁻
+    ..  ║   ..       ..  │   ..       ..  │   ..
+  ⁻:O───C───O:⁻  ↔   O═══C───O:⁻  ↔ ⁻:O───C═══O
+    ..      ..       ..      ..       ..      ..
 ```
 
-Charges formelles : C = 0, O doublement lié = 0, O simplement lié = $-1$ (total $-2$ ✓). L'hybride de résonance est **plan** (angles 120°) avec trois liaisons $\mathrm{C-O}$ équivalentes d'ordre $\frac{4}{3}$.
+Chaque paire de points représente un doublet non liant. L’oxygène doublement lié en porte deux et chaque oxygène simplement lié en porte trois.
+
+Charges formelles : C = 0, O doublement lié = 0, O simplement lié = $-1$ (total $-2$). L'hybride de résonance est **plan** (angles 120°) avec trois liaisons $\mathrm{C-O}$ équivalentes d'ordre $\frac{4}{3}$.
 
 > [!PIEGE]
 > Ne pas oublier les 2 électrons de la charge dans le décompte, et ne pas laisser une forme avec un carbone à 10 électrons : l'octet du carbone impose exactement une double liaison.
 
 ## B) Cristallographie
 
-Le fluorure de strontium adopte la structure « fluorine » $\mathrm{CaF_2}$. **Rappel de cours** : dans un réseau CFC, il y a 4 entités par maille et 8 sites tétraédriques (positions $(\frac14,\frac14,\frac14)$ et translations) ; la coordinence d'un ion est le nombre de ses plus proches voisins de charge opposée ; deux ions sont au contact lorsque la distance qui les sépare vaut la somme de leurs rayons.
+Le fluorure de strontium adopte la structure « fluorine » $\mathrm{CaF_2}$. **Rappel de cours** : dans un réseau CFC, il y a 4 entités par maille et 8 sites tétraédriques (chacune des trois coordonnées réduites vaut $\frac14$ ou $\frac34$) ; la coordinence d'un ion est le nombre de ses plus proches voisins de charge opposée ; deux ions sont au contact lorsque la distance qui les sépare vaut la somme de leurs rayons.
 
 ### Q4
 > [!INDICATION]
@@ -108,12 +112,23 @@ Maille CFC de cations : $8\times\frac18 + 6\times\frac12 = 4$ ions $\mathrm{Sr^{
 > Coordinence de $\mathrm{Sr^{2+}}$ : combien de $\mathrm{F^-}$ aux sommets du cube dont le $\mathrm{Sr^{2+}}$ est le centre ? Et pour $\mathrm{F^-}$ ?
 
 #### Solution
+Projection sur le plan $(x,y)$. Les lettres repèrent les ions superposés et la légende donne leurs cotes $z/a$.
+
 ```text
-Sr²⁺ (réseau CFC) : coins (0,0,0) et centres de faces
-                   (½,½,0), (½,0,½), (0,½,½), + translations du réseau
-F⁻ (8 sites tétraédriques) :
-   (¼,¼,¼), (¾,¾,¼), (¾,¼,¾), (¼,¾,¾),
-   (¾,¾,¾), (¼,¼,¾), (¼,¾,¼), (¾,¼,¼)
+y/a
+  1     A─────────B─────────A
+        │                   │
+ 3/4    │    F         F    │
+        │                   │
+ 1/2    B         A         B
+        │                   │
+ 1/4    │    F         F    │
+        │                   │
+  0     A─────────B─────────A
+        0   1/4  1/2  3/4   1   x/a
+
+A : Sr²⁺ à 0 et 1       B : Sr²⁺ à 1/2
+F : F⁻ à 1/4 et 3/4
 ```
 
 Coordinence de $\mathrm{Sr^{2+}}$ : **8** (cubique, les 8 $\mathrm{F^-}$ des huitièmes de cube) ; coordinence de $\mathrm{F^-}$ : **4** (tétraédrique, les 4 $\mathrm{Sr^{2+}}$ les plus proches).
@@ -129,16 +144,18 @@ Coordinence de $\mathrm{Sr^{2+}}$ : **8** (cubique, les 8 $\mathrm{F^-}$ des hui
 > Exprimer cette distance en fonction de $a$, égaler à $r + R$, et isoler $r$.
 
 #### Solution
-Le contact se fait le long de la diagonale du huitième de cube, de longueur $\frac{\sqrt3}{4}a$ :
+La distance du sommet au centre du petit cube d'arête $a/2$ vaut la moitié de sa diagonale.
 
 $$r + R = \frac{\sqrt{3}}{4}\,a$$
 
-$$r = \frac{\sqrt{3}\times 576}{4} - 132 = 144\sqrt{3} - 132 \approx 249{,}4 - 132$$
+$$r = (144\sqrt{3} - 132)\ \mathrm{pm}$$
 
 $$\boxed{r \approx 117\ \mathrm{pm}}$$
 
+L'approximation $\sqrt{3}\simeq 7/4$ fournie pour le calcul à la main donne $r\simeq 120\ \mathrm{pm}$.
+
 > [!PIEGE]
-> Le contact n'est pas sur l'arête (où les $\mathrm{F^-}$ ne se touchent pas le cation) mais sur la diagonale du petit cube : c'est $\frac{\sqrt3}{4}a$, pas $\frac{a}{2}$.
+> La diagonale du petit cube mesure $a\sqrt{3}/2$. Le contact entre cation et anion n'en occupe que la moitié, soit $a\sqrt{3}/4$.
 
 ## C) Cinétique
 
@@ -146,7 +163,7 @@ Le ⁹⁰Sr se désintègre par émission $\beta^-$ avec une demi-vie de 30 ans.
 
 ### Q7
 > [!INDICATION]
-> Une désintégration $\beta^-$ conserve le nombre de masse $A$ et augmente $Z$ de 1 : quelles particules sont émises (électron, antineutrino) ?
+> Dans une désintégration $\beta^-$, comment équilibrer les nombres de masse et les charges entre le noyau père, le noyau fils et les particules émises ?
 
 #### Solution
 $Z(\mathrm{Sr}) = 38$ et $A = 90$ (52 neutrons) ; l'yttrium a $Z = 39$ :
@@ -161,6 +178,8 @@ $$\boxed{{}^{90}_{38}\mathrm{Sr} \longrightarrow {}^{90}_{39}\mathrm{Y} + {}^{0}
 > Combien d'années entre 1986 et 2016 ? Combien de demi-vies cela représente-t-il ?
 
 #### Solution
+On interprète « temps d'activité » comme l'**activité résiduelle** du strontium 90 en 2016, puisque la question suivante fixe un seuil en becquerels.
+
 $2016 - 1986 = 30$ ans $= t_{1/2}$ : l'activité est divisée par 2.
 
 $$A(2016) = \frac{A_0}{2} = \frac{8\,000\ \mathrm{TBq}}{2}$$
@@ -175,9 +194,11 @@ $$\boxed{A(2016) \approx 4\,000\ \mathrm{TBq} = 4\times 10^{15}\ \mathrm{Bq}}$$
 > Utiliser $\ln 10 \approx 2{,}3$ pour évaluer $\ln(10^{12})$, puis $t = \ln(A_0/A)/\lambda$.
 
 #### Solution
-$$e^{-\lambda t} = \frac{8\times10^3}{8\times10^{15}} = 10^{-12} \quad\Rightarrow\quad \lambda t = 12\ln 10 \approx 27{,}6$$
+$$e^{-\lambda t}=\frac{8\times10^3}{8\times10^{15}}=10^{-12}$$
 
-$$t = \frac{27{,}6\times 30}{\ln 2} \approx \frac{27{,}6\times 30}{0{,}69}$$
+$$\lambda t=12\ln 10\approx 27{,}6$$
+
+$$t = \frac{12\ln 10}{\ln 2}\,t_{1/2} \approx \frac{27{,}6\times 30}{0{,}69}\ \mathrm{ans}$$
 
 $$\boxed{t \approx 1{,}2\times 10^{3}\ \mathrm{ans}}$$
 
@@ -188,7 +209,11 @@ soit vers l'an $1986 + 1200 \approx 3200$ (environ 40 demi-vies : $t = t_{1/2}\l
 
 ## D) Thermodynamique du carbonate de strontium
 
-Cette partie enchaîne diagramme de prédominance, calcul de constante d'équilibre par la thermodynamique, puis solubilité en eau pure et en milieu $\mathrm{CO_2}$. **Rappel de cours** : frontière acide/base à $\mathrm{pH} = \mathrm{p}K_a$ ; $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ et $\ln K = -\Delta_r G^\circ/(RT)$ ; produit de solubilité $K_s$ de $\mathrm{SrCO_3(s) \rightleftharpoons Sr^{2+} + CO_3^{2-}}$ ; loi de Henry $[\mathrm{gaz\ dissous}] = K\,P_{gaz}$ ; Van't Hoff $\frac{d\ln K}{dT} = \frac{\Delta_r H^\circ}{RT^2}$ ; combinaison d'équilibres : les constantes se multiplient.
+Cette partie enchaîne diagramme de prédominance, calcul de constante d'équilibre par la thermodynamique, puis solubilité en eau pure et en milieu $\mathrm{CO_2}$.
+
+**Rappel de cours**. La frontière acide/base est à $\mathrm{pH}=\mathrm{p}K_a$. Pour une réaction de constante $K$, $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ et $\ln K = -\Delta_r G^\circ/(RT)$. Lorsqu'on additionne des équations de réaction, leurs constantes se multiplient.
+
+On note $K_s$ le produit de solubilité de $\mathrm{SrCO_3(s) \rightleftharpoons Sr^{2+} + CO_3^{2-}}$. La relation de Van't Hoff donne $\frac{d\ln K_s}{dT} = \frac{\Delta_r H^\circ}{RT^2}$. À température fixée, la loi de Henry relie la concentration en gaz dissous à sa pression partielle.
 
 ### Q10
 > [!INDICATION]
@@ -216,7 +241,7 @@ $\mathrm{CO_2,H_2O}$ prédomine pour $\mathrm{pH} < 6{,}4$, $\mathrm{HCO_3^-}$ p
 > En déduire $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ à 298 K, puis $\ln K_s = -\Delta_r G^\circ/(RT)$.
 
 > [!INDICATION]
-> Le rapport $\Delta_r G^\circ/(RT)$ vaut environ 21 : conclure avec l'approximation $\exp(-21) \approx 7{,}6\times10^{-10}$.
+> À quel entier peut-on arrondir $\ln K_s$ pour utiliser l'une des approximations numériques de l'énoncé ?
 
 #### Solution
 $$\Delta_r H^\circ = -546 - 677 + 1219 = -4\ \mathrm{kJ\cdot mol^{-1}}$$
@@ -225,28 +250,58 @@ $$\Delta_r S^\circ = -33 - 57 - 97 = -187\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$
 
 $$\Delta_r G^\circ = -4\,000 + 298\times 187 \approx +51\,700\ \mathrm{J\cdot mol^{-1}}$$
 
-$$\ln K_s = -\frac{51\,700}{8{,}3\times 298} \approx -21$$
+$$\ln K_s = -\frac{\Delta_r G^\circ}{RT} \approx -20{,}91$$
 
-$$\boxed{K_s = e^{-21} \approx 7{,}6\times 10^{-10}\ \text{à } 298\ \mathrm{K}}$$
+En arrondissant l'exposant à l'entier pour utiliser l'approximation fournie, on retrouve la valeur demandée, retenue pour la suite.
+
+$$\boxed{K_s \approx e^{-21} \approx 7{,}6\times 10^{-10}\ \text{à } 298\ \mathrm{K}}$$
 
 > [!PIEGE]
-> $\Delta_r S^\circ$ est **négative** (un solide se dissout en deux ions aqueux, plus ordonné que le solide ? non : ici le bilan entropique global est négatif à cause du terme solide) — c'est $\Delta_r H^\circ - T\Delta_r S^\circ$ avec le signe de $-T\Delta_r S^\circ$ **positif** qui rend $\Delta_r G^\circ > 0$ et $K_s \ll 1$. Ne pas oublier le signe moins dans $\ln K = -\Delta_r G^\circ/RT$.
+> Le signe de $\Delta_r S^\circ$ ne se déduit pas du seul nombre d'ions formés. La somme des entropies molaires standard des ions en solution vaut déjà $-90\ \mathrm{J\cdot K^{-1}\cdot mol^{-1}}$. On retranche ensuite celle du solide. Ici, $-T\Delta_r S^\circ$ est positif et l'emporte sur l'enthalpie négative. On a donc $\Delta_r G^\circ>0$ et $K_s\ll 1$.
 
 ### Q12
 > [!INDICATION]
-> En eau pure, quelles égalités de concentrations la stœchiométrie de la dissolution impose-t-elle ?
+> La dissolution fournit un atome de carbone pour chaque ion $\mathrm{Sr^{2+}}$. Sous quelles formes ce carbone peut-il se trouver en solution ?
 
 > [!INDICATION]
-> Exprimer $K_s$ en fonction de $s$ et conclure.
+> Écrire la réaction acido-basique du carbonate avec l'eau. Utiliser les bilans de matière et de charge pour relier la concentration en ions hydroxyde à celle des ions hydrogénocarbonate.
 
 #### Solution
-$[\mathrm{Sr^{2+}}] = [\mathrm{CO_3^{2-}}] = s$, donc $K_s = s^2$ :
+Dans les calculs des Q12 à Q16, les concentrations sont prises en $\mathrm{mol\cdot L^{-1}}$. On assimile l'activité d'un soluté à sa concentration divisée par $c^\circ=1\ \mathrm{mol\cdot L^{-1}}$.
 
-$$s = \sqrt{K_s} = \sqrt{7{,}6\times10^{-10}}$$
+Si l'on néglige les réactions acido-basiques, on trouve $[\mathrm{Sr^{2+}}]=[\mathrm{CO_3^{2-}}]$ et la solubilité simplifiée vaut
 
-$$\boxed{s \approx 2{,}8\times10^{-5}\ \mathrm{mol\cdot L^{-1}}}$$
+$$s_0=c^\circ\sqrt{K_s}\approx 2{,}8\times10^{-5}\ \mathrm{mol\cdot L^{-1}}.$$
 
-(soit environ $4\times10^{-3}\ \mathrm{g\cdot L^{-1}}$).
+En eau pure, sans apport extérieur de $\mathrm{CO_2}$, une partie du carbonate libéré réagit avec l'eau.
+
+$$\mathrm{CO_3^{2-}+H_2O\rightleftharpoons HCO_3^-+OH^-}$$
+
+$$K_b=\frac{K_e}{K_{a2}}=10^{-3{,}6}\approx 2{,}5\times10^{-4}$$
+
+Posons $x=[\mathrm{HCO_3^-}]$ et $y=[\mathrm{CO_3^{2-}}]$. En négligeant provisoirement $\mathrm{CO_2(aq)}$ et $\mathrm{H^+}$, le bilan du carbone donne $s=[\mathrm{Sr^{2+}}]\simeq x+y$.
+
+L'électroneutralité s'écrit $2s\simeq x+2y+[\mathrm{OH^-}]$, donc $[\mathrm{OH^-}]\simeq x$.
+
+L'équilibre d'hydrolyse donne $K_b\simeq x^2/(y c^\circ)$. Parmi les espèces carbonées, seul le carbonate libre intervient dans le produit de solubilité, d'où $K_s=sy/(c^\circ)^2$.
+
+$$
+\begin{aligned}
+y &\simeq \frac{x^2}{K_b c^\circ},\\
+K_s &\simeq \frac{(x+y)y}{(c^\circ)^2}.
+\end{aligned}
+$$
+
+Le produit $(x+y)y$ croît avec $x$. En essayant successivement les valeurs $5\times10^{-5}$ puis $6\times10^{-5}\ \mathrm{mol\cdot L^{-1}}$, on trouve pour le produit réduit environ $6{,}0\times10^{-10}$ puis $1{,}1\times10^{-9}$. On affine entre ces deux essais.
+
+Pour $x\simeq 5{,}4\times10^{-5}\ \mathrm{mol\cdot L^{-1}}$, on trouve $y\simeq 1{,}16\times10^{-5}\ \mathrm{mol\cdot L^{-1}}$, ce qui redonne $K_s\simeq 7{,}6\times10^{-10}$.
+
+$$\boxed{s\simeq 6{,}6\times10^{-5}\ \mathrm{mol\cdot L^{-1}}}$$
+
+On vérifie que $\mathrm{pH}\simeq 14+\log(x/c^\circ)\simeq 9{,}7$. Ainsi $[\mathrm{H^+}]\ll x$ et $[\mathrm{CO_2}]/x=10^{6{,}4-\mathrm{pH}}\simeq 5\times10^{-4}$. Les deux espèces négligées sont bien minoritaires.
+
+> [!PIEGE]
+> La stœchiométrie impose l'égalité entre la concentration en strontium et la concentration totale en carbone dissous. Au pH obtenu, c'est l'ion hydrogénocarbonate qui prédomine (Q10). Prendre tout le carbone sous forme de carbonate sous-estime donc la solubilité.
 
 ### Q13
 > [!INDICATION]
@@ -255,14 +310,16 @@ $$\boxed{s \approx 2{,}8\times10^{-5}\ \mathrm{mol\cdot L^{-1}}}$$
 #### Solution
 $$\frac{d\ln K_s}{dT} = \frac{\Delta_r H^\circ}{RT^2} < 0$$
 
-puisque $\Delta_r H^\circ = -4\ \mathrm{kJ\cdot mol^{-1}}$ : $K_s$ décroît quand $T$ augmente, donc **la solubilité diminue si on augmente la température** (dissolution exothermique ; Le Chatelier).
+Comme $\Delta_r H^\circ=-4\ \mathrm{kJ\cdot mol^{-1}}<0$, **$K_s$ diminue quand on chauffe** au voisinage de 298 K. Dans le modèle simplifié de la Q12, **la solubilité $s_0$ diminue** donc aussi. Pour conclure sur la solubilité totale $s$ en tenant compte de l'hydrolyse, il faudrait également connaître la variation de $K_e/K_{a2}$ avec la température.
 
 ### Q14
 > [!INDICATION]
-> Appliquer la loi de Henry à l'équilibre $\mathrm{CO_2(g) \rightleftharpoons CO_2(aq)}$ : $[\mathrm{CO_2(aq)}] = K\,P_{\mathrm{CO_2}}$.
+> Pour l'équilibre $\mathrm{CO_2(g) \rightleftharpoons CO_2(aq)}$, écrire l'activité du gaz à l'aide de sa pression partielle et de la pression standard.
 
 #### Solution
-$$[\mathrm{CO_2,H_2O}] = 0{,}024\times 1{,}0\ \mathrm{bar}$$
+$$\frac{[\mathrm{CO_2,H_2O}]}{c^\circ}=K\,\frac{P(\mathrm{CO_2})}{P^\circ}$$
+
+Ici $P(\mathrm{CO_2})=P^\circ=1{,}0\ \mathrm{bar}$ et $K=0{,}024$.
 
 $$\boxed{[\mathrm{CO_2,H_2O}] = 2{,}4\times10^{-2}\ \mathrm{mol\cdot L^{-1}}}$$
 
@@ -274,53 +331,60 @@ $$\boxed{[\mathrm{CO_2,H_2O}] = 2{,}4\times10^{-2}\ \mathrm{mol\cdot L^{-1}}}$$
 > Écrire $K'$ en fonction des concentrations à l'équilibre, puis exprimer $[\mathrm{HCO_3^-}]$ en fonction de $s' = [\mathrm{Sr^{2+}}]$.
 
 #### Solution
-On ajoute $\mathrm{CO_3^{2-} + CO_2,H_2O \rightleftharpoons 2HCO_3^-}$, de constante $\frac{K_{a1}}{K_{a2}} = 10^{10{,}4-6{,}4} = 10^4$ (car $K_{a1} = [\mathrm{H^+}][\mathrm{HCO_3^-}]/[\mathrm{CO_2}]$ et $K_{a2} = [\mathrm{H^+}][\mathrm{CO_3^{2-}}]/[\mathrm{HCO_3^-}]$) :
+On ajoute $\mathrm{CO_3^{2-} + CO_2,H_2O \rightleftharpoons 2HCO_3^-}$. Cette réaction est la somme de la première dissociation acide et de l'inverse de la seconde. Sa constante vaut $\frac{K_{a1}}{K_{a2}} = 10^{10{,}4-6{,}4} = 10^4$.
 
 $$K' = K_s\times\frac{K_{a1}}{K_{a2}} = 7{,}6\times10^{-10}\times10^4$$
 
 $$\boxed{K' = 7{,}6\times10^{-6}}$$
 
-Avec $[\mathrm{Sr^{2+}}] = s'$ et $[\mathrm{HCO_3^-}] = 2s'$ :
+Notons $C=[\mathrm{CO_2,H_2O}]$ et $s'=[\mathrm{Sr^{2+}}]$. Si les ions dominants sont $\mathrm{Sr^{2+}}$ et $\mathrm{HCO_3^-}$, l'électroneutralité donne $[\mathrm{HCO_3^-}]\simeq 2s'$. On obtient alors
 
-$$K' = \frac{[\mathrm{Sr^{2+}}]\,[\mathrm{HCO_3^-}]^2}{[\mathrm{CO_2,H_2O}]} = \frac{4s'^3}{[\mathrm{CO_2,H_2O}]}$$
+$$K'=\frac{s'[\mathrm{HCO_3^-}]^2}{C(c^\circ)^2}\simeq\frac{4(s')^3}{C(c^\circ)^2}.$$
 
 > [!METHODE]
-> Pour combiner des équilibres : écrire la réaction visée comme somme d'autres, et multiplier les constantes. Ici la constante de la réaction « carbonate + CO₂ » vaut $K_{a1}/K_{a2}$, sans $K_e$ car l'eau n'apparaît pas.
+> Lorsqu'on additionne des équations d'équilibre, on multiplie leurs constantes. Inverser une équation revient à prendre l'inverse de sa constante.
 
 ### Q16
 > [!INDICATION]
-> Isoler $s'$ dans $K' = 4s'^3/[\mathrm{CO_2,H_2O}]$ avec $[\mathrm{CO_2,H_2O}]$ de Q14.
+> Isoler $s'$ dans la relation de la Q15, avec la concentration de la Q14. Comment vérifier après le calcul que les deux ions retenus dominent le bilan de charge ?
 
 > [!INDICATION]
-> Calculer la racine cubique de $4{,}56\times10^{-8}$, puis comparer $s'$ à $s$ de Q12 et interpréter (rôle du $\mathrm{CO_2}$ dissous, Le Chatelier).
+> Pour la racine cubique, faire apparaître une puissance de dix dont l'exposant est un multiple de trois. Comparer ensuite à la solubilité de la Q12 et expliquer le rôle du $\mathrm{CO_2}$ dissous.
 
 #### Solution
-$$s'^3 = \frac{K'\,[\mathrm{CO_2,H_2O}]}{4} = \frac{7{,}6\times10^{-6}\times2{,}4\times10^{-2}}{4} = 4{,}56\times10^{-8}$$
+$$(s')^3\simeq\frac{K'C(c^\circ)^2}{4}\simeq 4{,}56\times10^{-8}\ \mathrm{mol^3\cdot L^{-3}}$$
+
+On peut écrire $4{,}56\times10^{-8}=45{,}6\times10^{-9}$. Comme $3{,}6^3\simeq 46{,}7$, la racine cubique est voisine de $3{,}6\times10^{-3}$.
 
 $$\boxed{s' \approx 3{,}6\times10^{-3}\ \mathrm{mol\cdot L^{-1}}}$$
 
-**Commentaire** : $s' \approx 130\,s$. Le $\mathrm{CO_2}$ dissous acidifie le milieu et transforme $\mathrm{CO_3^{2-}}$ en $\mathrm{HCO_3^-}$ ; l'équilibre de dissolution est déplacé vers la droite (Le Chatelier) : $\mathrm{SrCO_3}$ est beaucoup plus soluble en eau chargée en $\mathrm{CO_2}$.
+On vérifie l'approximation de la Q15. Le premier couple donne $\mathrm{pH}\simeq 6{,}4+\log(2s'/C)\simeq 5{,}9$. Les concentrations en $\mathrm{H^+}$ et $\mathrm{OH^-}$ sont donc négligeables devant $2s'$, de même que $[\mathrm{CO_3^{2-}}]=K_s(c^\circ)^2/s'\simeq 2{,}1\times10^{-7}\ \mathrm{mol\cdot L^{-1}}$.
+
+La solubilité est multipliée par **environ 55** par rapport à l'eau pure en tenant compte de l'hydrolyse, ou par environ 130 si l'on compare à $s_0$. Le $\mathrm{CO_2}$ dissous acidifie le milieu et transforme $\mathrm{CO_3^{2-}}$ en $\mathrm{HCO_3^-}$ ; l'équilibre de dissolution est déplacé vers la droite (Le Chatelier) : $\mathrm{SrCO_3}$ est beaucoup plus soluble en eau chargée en $\mathrm{CO_2}$.
 
 ## E) Une batterie nucléaire à base d'eau
 
-Dernière partie, électrochimie : un montage de voltampérométrie (document 1) puis une pile à combustible alcaline classique (document 2). **Rappel de cours** : montage à 3 électrodes (travail ET, auxiliaire CE, référence ER) piloté par un potentiostat ; en milieu basique, on équilibre les demi-équations avec $\mathrm{OH^-}$ et $\mathrm{H_2O}$ ; Nernst : $E = E^\circ - \frac{0{,}06}{n}\log Q$ à 298 K (ici $\frac{RT}{F}\ln 10 \approx 0{,}06$ V) ; f.é.m. $= E_{cathode} - E_{anode}$ ; une pile réelle débite sous une tension inférieure à la f.é.m. à cause des surtensions (activation, ohmique, concentration) ; loi de Faraday : $Q = n_e F$.
+Dernière partie, électrochimie. On étudie un montage de voltampérométrie (document 1) puis une pile à combustible alcaline classique (document 2).
+
+**Rappel de cours**. En milieu basique, on équilibre les demi-équations avec $\mathrm{OH^-}$ et $\mathrm{H_2O}$. Pour une demi-équation écrite en réduction, la loi de Nernst donne $E = E^\circ - \frac{0{,}06}{n}\log Q_r$ à 298 K, où $Q_r$ est le quotient de réaction sans les électrons.
+
+La f.é.m. théorique est la différence des potentiels d'équilibre $E_c-E_a$. La loi de Faraday relie la charge échangée à la quantité d'électrons par $Q=n_eF$.
 
 ### Q17
 > [!INDICATION]
-> Dans un montage à 3 électrodes, qui porte le courant, qui sert de référence de potentiel, et sur quelle électrode trace-t-on la courbe $j(E)$ ?
+> Dans un montage à 3 électrodes, qui porte le courant, qui sert de référence de potentiel, et sur quelle électrode trace-t-on la courbe $I(E)$ ?
 
 > [!INDICATION]
-> Quel appareil impose le potentiel de ET par rapport à ER et mesure le courant ? Comment procède-t-on expérimentalement (balayage de potentiel, courant stationnaire) ?
-
-> [!INDICATION]
-> Quel est le rôle de la source de ⁹⁰Sr dans la solution de KOH 1 M ? (radiolyse de l'eau)
+> Quel appareil impose le potentiel d'ET par rapport à ER et mesure le courant ? Comment procède-t-on expérimentalement (balayage de potentiel, courant stationnaire) ?
 
 #### Solution
-- **ET** = électrode de **travail** ($\mathrm{TiO_2}$ nanostructuré/Pt) : c'est elle dont on trace la courbe intensité–potentiel. Le **potentiostat** impose $E_{\mathrm{ET}}$ par rapport à ER en balayant lentement cette différence de potentiel, et on mesure le courant stationnaire $j = I/S$ qui traverse ET (et CE) à chaque pas ;
-- **CE** = **contre-électrode** (auxiliaire) : elle ferme le circuit et assure le passage du courant ;
-- **ER** = **électrode de référence** : potentiel fixe et stable, courant quasi nul, elle sert de zéro de potentiel.
+Dans le document 1, la source de ${}^{90}\mathrm{Sr}$ protégée par le film de PET se trouve en face de l'électrode de travail, dans la solution de KOH à $1\ \mathrm{mol\cdot L^{-1}}$. On relie les trois électrodes à un potentiostat.
 
-La source de $\mathrm{^{90}Sr}$ irradie la solution de KOH 1 M : la radiolyse de l'eau y produit des électrons solvatés $e^-_{aq}$, $\mathrm{H_2}$, $\mathrm{H_2O_2}$ et des radicaux ; l'électrode plasmonique collecte les électrons.
+- **ET** = électrode de **travail** ($\mathrm{TiO_2}$ nanostructuré/Pt) : c'est elle dont on trace la courbe intensité–potentiel.
+- **CE** = **contre-électrode** (auxiliaire) : elle ferme le circuit et assure le passage du courant ;
+- **ER** = **électrode de référence**. Son potentiel reste stable et le courant qui la traverse est quasi nul.
+
+On impose par paliers la différence de potentiel $E_{\mathrm{ET}}-E_{\mathrm{ER}}$. À chaque palier, on attend la stabilisation du courant $I$ dans le circuit ET–CE, puis on trace $I$ en fonction du potentiel d'ET par rapport à ER. Si l'on rapporte $I$ à la surface $S$ d'ET, on obtient la densité de courant $j=I/S$.
 
 > [!METHODE]
 > Retenir les trois rôles : ER = référence de potentiel (pas de courant), CE = passage du courant, ET = électrode étudiée. C'est le potentiostat qui découple la mesure de potentiel (ET–ER) de la mesure de courant (ET–CE).
@@ -341,13 +405,18 @@ $$\boxed{\mathrm{2H_2(g) + O_2(g) \longrightarrow 2H_2O(l)}}$$
 
 ### Q19
 > [!INDICATION]
-> Sur le schéma, repérer les deux entrées de gaz (combustible et comburant) et l'électrolyte au centre : quelles sont les 4 espèces (2 gaz, eau formée, ions $\mathrm{OH^-}$) ?
+> Suivre le sens des électrons dans le circuit extérieur. Quelle électrode les libère et laquelle les capte ?
 
 > [!INDICATION]
-> L'électrode alimentée en $\mathrm{H_2}$ est le siège de l'oxydation : c'est l'anode (pôle $-$). Celle alimentée en $\mathrm{O_2}$ est la cathode (pôle $+$).
+> Relier les entrées, la sortie et le sens de déplacement des ions dans l'électrolyte aux deux demi-équations de la Q18.
 
 #### Solution
-Les espèces 1 à 4 sont $\mathrm{H_2}$, $\mathrm{O_2}$, $\mathrm{H_2O}$ et $\mathrm{OH^-}$ (électrolyte KOH) — la numérotation exacte se lit sur la figure du sujet (image non lisible dans l'extraction texte). Dans la lecture usuelle du schéma : **a = anode** (arrivée de $\mathrm{H_2}$, pôle $-$) et **b = cathode** (arrivée de $\mathrm{O_2}$, pôle $+$).
+La flèche du document 2 montre que les électrons vont de **a** vers **b** dans le circuit extérieur. L'électrode **a** est donc l'**anode** (oxydation, pôle $-$) et **b** la **cathode** (réduction, pôle $+$). D'après les demi-équations de la Q18, on identifie les flux suivants.
+
+1. Le dioxygène $\mathrm{O_2}$ entre à la cathode **b**.
+2. Le dihydrogène $\mathrm{H_2}$ entre à l'anode **a**.
+3. L'eau $\mathrm{H_2O}$ produite à l'anode en sort.
+4. Les ions hydroxyde $\mathrm{OH^-}$ formés à la cathode migrent dans l'électrolyte vers l'anode, où ils sont consommés.
 
 > [!PIEGE]
 > Dans une pile, l'anode est toujours le siège de l'oxydation (pôle $-$ en décharge) : c'est l'électrode alimentée en combustible, pas celle où arrive $\mathrm{O_2}$.
@@ -363,49 +432,75 @@ Les espèces 1 à 4 sont $\mathrm{H_2}$, $\mathrm{O_2}$, $\mathrm{H_2O}$ et $\ma
 > Pourquoi la valeur réelle est-elle plus faible ? (surtensions données sur Pt, chute ohmique, transport)
 
 #### Solution
-$$E_c = E^\circ(\mathrm{O_2/H_2O}) - 0{,}06\,\mathrm{pH} = 1{,}23 - 0{,}84 = 0{,}39\ \mathrm{V}$$
+Les pressions partielles valent $P^\circ$ et l'activité de l'eau est prise égale à 1. En écrivant les deux demi-équations dans le sens de la réduction, on compte autant de protons consommés que d'électrons échangés. Le terme de Nernst est donc le même dans les deux cas.
 
-$$E_a = E^\circ(\mathrm{H^+/H_2}) - 0{,}06\,\mathrm{pH} = 0{,}00 - 0{,}84 = -0{,}84\ \mathrm{V}$$
+$$
+\begin{aligned}
+E_c &= E^\circ(\mathrm{O_2/H_2O}) - 0{,}06\,\mathrm{pH}\\
+    &= 1{,}23 - 0{,}84 = 0{,}39\ \mathrm{V},\\
+E_a &= E^\circ(\mathrm{H^+/H_2}) - 0{,}06\,\mathrm{pH}\\
+    &= 0{,}00 - 0{,}84 = -0{,}84\ \mathrm{V}.
+\end{aligned}
+$$
 
-$$\boxed{E = E_c - E_a = 0{,}39 - (-0{,}84) = 1{,}23\ \mathrm{V}}$$
+$$\boxed{E = E_c - E_a = 1{,}23\ \mathrm{V}}$$
 
-En réalité plus faible à cause des **surtensions** (0,5 V pour $\mathrm{O_2/H_2O}$, 0,1 V pour $\mathrm{H^+/H_2}$ sur platine), de la **chute ohmique** et des **surtensions de concentration**.
+Lorsque la pile débite, les **surtensions** augmentent le potentiel de l'anode et abaissent celui de la cathode. Sur platine, l'énoncé donne respectivement $0{,}1$ et $0{,}5\ \mathrm{V}$ en valeur absolue. La **chute ohmique** et les limitations du transport des réactifs réduisent aussi la tension disponible. La chute ohmique s'annule à courant nul. En circuit ouvert, des réactions parasites peuvent néanmoins établir des potentiels mixtes aux électrodes et abaisser la tension mesurée.
 
 > [!METHODE]
-> À 298 K, tout couple contenant $\mathrm{H^+}$ (ou $\mathrm{OH^-}$) avec $n$ électrons et $n$ protons voit son potentiel varier de $-0{,}06\,\mathrm{pH}$ — ici les deux couples, donc la f.é.m. ne dépend pas du pH.
+> À 298 K, lorsqu'une réduction consomme $n$ protons pour $n$ électrons, chaque unité de pH supplémentaire abaisse le potentiel de $0{,}06\ \mathrm{V}$, toutes choses égales par ailleurs. Ici, les deux décalages se compensent dans la f.é.m.
 
 ### Q21
 > [!INDICATION]
-> Allure de la courbe $j(E)$ d'une électrode : potentiel d'équilibre à $j=0$, surtension d'activation quand on fait débiter, puis plateau de diffusion (courant limite).
+> Avec la convention d'un courant anodique positif, de quel côté du potentiel d'équilibre faut-il se placer pour oxyder le dihydrogène ? Et pour réduire le dioxygène ?
 
 > [!INDICATION]
-> Tracer $U(j) = E_{cathode}(j) - E_{anode}(j)$ : valeur à $j=0$, valeur avec les surtensions, valeur en court-circuit. Quelles sont les valeurs caractéristiques ?
+> Décaler chaque potentiel d'équilibre de la surtension correspondante avec le bon signe. Tracer les deux branches sur les mêmes axes et envisager une limitation par le transport des gaz dissous.
 
 #### Solution
+On porte l'intensité $i$ en ordonnée et le potentiel $E$ par rapport à l'électrode standard à hydrogène en abscisse. On assimile les surtensions données à des surtensions de seuil. Pour les deux branches utiles en décharge, on obtient
+
+$$
+\begin{aligned}
+E_{a,\mathrm{seuil}} &= -0{,}84 + 0{,}10 = -0{,}74\ \mathrm{V},\\
+E_{c,\mathrm{seuil}} &= +0{,}39 - 0{,}50 = -0{,}11\ \mathrm{V}.
+\end{aligned}
+$$
+
 ```text
-E (V)
- 0,39 ─┬─ cathode : surtension d'activation (−0,5 V) puis plateau de diffusion de O₂
-       │
-       │   pile : U(j) = E_cathode(j) − E_anode(j)
-       │   1,23 V à j = 0 → ≈ 0,63 V en charge → 0 V en court-circuit
-       │
-−0,84 ─┴─ anode : surtension (+0,1 V) puis plateau de diffusion de H₂
-       └────────────→ j
+  i
+  ↑     Oxydation de H₂
+  │                      ╭─────────────
+  │                  ╭───╯
+  │                ╭─╯
+  │              ╭─╯                 −0,11       +0,39
+ 0├────────○─────╯─────────────────────╭───────────○────→ E (V)
+  │      −0,84 −0,74                 ╭─╯
+  │                                ╭─╯
+  │                            ╭───╯
+  │           ─────────────────╯          Réduction de O₂
 ```
 
-Potentiels caractéristiques : $E_c(j=0) = 0{,}39$ V, $E_a(j=0) = -0{,}84$ V, f.é.m. $1{,}23$ V ; en charge avec les surtensions, $U \approx 1{,}23 - 0{,}5 - 0{,}1 \approx 0{,}63$ V, puis chute vers 0 aux courants limites.
+Les cercles indiquent les potentiels d'équilibre. L'oxydation de $\mathrm{H_2}$ donne un courant positif pour $E>-0{,}74\ \mathrm{V}$. La réduction de $\mathrm{O_2}$ donne un courant négatif pour $E<-0{,}11\ \mathrm{V}$. Les paliers apparaissent si le transport des gaz dissous devient limitant. Le tracé est qualitatif.
+
+> [!METHODE]
+> Pour une pile débitant un courant $I>0$, lire le potentiel de l'anode à $i=+I$ et celui de la cathode à $i=-I$. Leur différence, potentiel cathodique moins potentiel anodique, donne la tension avant déduction de la chute ohmique.
 
 ### Q22
 > [!INDICATION]
-> La tension à vide, c'est la tension à courant nul : que vaut $U(j=0)$ ?
+> Lire sur les courbes de la Q21 l'écart des deux seuils lorsque l'intensité débitée tend vers zéro.
 
 > [!INDICATION]
-> Commenter : dépendance au pH ? comparaison à la valeur mesurée en pratique (potentiels mixtes, crossover de $\mathrm{H_2}$).
+> Comparer cet écart à la f.é.m. réversible de la Q20. Que peut-on rapprocher du rendement annoncé ?
 
 #### Solution
-$$\boxed{U_0 = E = 1{,}23\ \mathrm{V}}$$
+Dans le modèle des seuils de la Q21, on estime la **tension à vide** en extrapolant les branches de décharge vers un courant débité très faible. La chute ohmique tend vers zéro.
 
-Cette valeur ne dépend pas du pH (les deux couples se décalent ensemble de $-0{,}06$ V par unité de pH) : c'est la f.é.m. standard de la pile $\mathrm{H_2/O_2}$. En pratique, la tension à vide mesurée est inférieure (≈ 1,0 V) à cause des potentiels mixtes (courants d'échange locaux, diffusion de $\mathrm{H_2}$ à travers la membrane) qui activent partiellement les surtensions même à courant nul.
+$$\boxed{U_0\simeq E_{c,\mathrm{seuil}}-E_{a,\mathrm{seuil}}=0{,}63\ \mathrm{V}}$$
+
+Le rapport $0{,}63/1{,}23\simeq 51\,\%$ est proche du rendement de 50 % annoncé. Cette comparaison porte sur les tensions et ne suffit pas à déterminer le rendement énergétique global.
+
+À l'équilibre réversible strict, les surtensions sont nulles et la tension vaut $1{,}23\ \mathrm{V}$ (Q20), indépendamment du pH commun aux deux électrodes. Les seuls seuils de courant observable ne permettent pas de prédire exactement la tension mesurée en circuit ouvert.
 
 ### Q23
 > [!INDICATION]
@@ -420,13 +515,17 @@ Cette valeur ne dépend pas du pH (les deux couples se décalent ensemble de $-0
 #### Solution
 $$Q = 20\times10^{-6}\times 8\times365\times24\times3600 \approx 5{,}0\times10^{3}\ \mathrm{C}$$
 
-$$n_e = \frac{Q}{F} \approx 5{,}2\times10^{-2}\ \mathrm{mol}, \qquad n(\mathrm{O_2}) = \frac{n_e}{4} \approx 1{,}3\times10^{-2}\ \mathrm{mol}$$
+$$n_e = \frac{Q}{F} \approx 5{,}2\times10^{-2}\ \mathrm{mol}$$
+
+La réduction d'une mole de $\mathrm{O_2}$ consomme quatre moles d'électrons (Q18).
+
+$$n(\mathrm{O_2}) = \frac{n_e}{4} \approx 1{,}3\times10^{-2}\ \mathrm{mol}$$
 
 $$V(\mathrm{O_2}) = n(\mathrm{O_2})\,V_m \approx 1{,}3\times10^{-2}\times 25$$
 
 $$\boxed{V(\mathrm{O_2}) \approx 0{,}33\ \mathrm{L}}$$
 
-Le rendement de 50 % joue sur l'énergie (la tension) délivrée, pas sur le bilan électronique à courant imposé.
+On a interprété les 50 % comme un rendement énergétique et supposé le rendement faradique unitaire. À courant imposé, la quantité de dioxygène consommée est alors fixée par la charge. Si les 50 % désignaient la fraction du dioxygène fourni effectivement utilisée pour produire ce courant, il faudrait fournir le double, soit environ $0{,}65\ \mathrm{L}$.
 
 > [!PIEGE]
 > 8 ans en secondes : $8\times365\times24\times3600 \approx 2{,}52\times10^{8}$ s — l'erreur classique est d'oublier la conversion ans → secondes. Autre piège : 4 électrons par $\mathrm{O_2}$ (et non 2) à la cathode.
@@ -435,14 +534,13 @@ Le rendement de 50 % joue sur l'énergie (la tension) délivrée, pas sur le bil
 
 **Méthodes à retenir** :
 
-- **Structure électronique** : configuration par Klechkowski, cœur de gaz noble = ion stable (Q1–Q2) ; Lewis avec décompte des électrons de valence incluant la charge, charges formelles, formes de résonance (Q3).
-- **Cristallographie** : décompte des entités par maille CFC (4) et des sites tétraédriques (8) ; stœchiométrie + neutralité → occupation totale (Q4) ; coordinence = voisins de charge opposée (Q5) ; contact ionique le long de la diagonale $\frac{\sqrt3}{4}a$ (Q6).
+- **Structure électronique** : configuration par Klechkowski, stabilité de la configuration de gaz noble de $\mathrm{Sr^{2+}}$ (Q1–Q2) ; Lewis avec décompte des électrons de valence incluant la charge, charges formelles, formes de résonance (Q3).
+- **Cristallographie** : décompte des entités par maille CFC (4) et des sites tétraédriques (8) ; stœchiométrie + neutralité → occupation totale (Q4) ; coordinence = voisins de charge opposée (Q5) ; contact ionique sur la demi-diagonale de longueur $\frac{\sqrt3}{4}a$ (Q6).
 - **Cinétique nucléaire** : $A = A_0 e^{-\lambda t}$, $\lambda = \ln2/t_{1/2}$ ; une demi-vie divise l'activité par 2 (Q8) ; $t = t_{1/2}\log_2(A_0/A)$ (Q9).
-- **Thermodynamique des équilibres** : $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$, $\ln K = -\Delta_r G^\circ/RT$ (Q11) ; $K_s = s^2$ en eau pure (Q12) ; Van't Hoff : signe de $\Delta_r H^\circ$ dicte le sens de variation de $K$ avec $T$ (Q13) ; loi de Henry (Q14) ; combinaison d'équilibres (constantes qui se multiplient, $K' = K_s K_{a1}/K_{a2}$, Q15) puis $s' = (K'[\mathrm{CO_2}]/4)^{1/3}$ (Q16).
-- **Électrochimie** : montage à 3 électrodes + potentiostat (Q17) ; équilibrage en milieu alcalin avec $\mathrm{OH^-}$ (Q18) ; Nernst : $E = E^\circ - 0{,}06\,\mathrm{pH}$ pour les couples de l'eau, f.é.m. indépendante du pH (Q20, Q22) ; allure $j(E)$ avec surtensions et plateaux de diffusion (Q21) ; loi de Faraday $Q = n_e F$, 4 e⁻ par $\mathrm{O_2}$ (Q23).
+- **Thermodynamique des équilibres**. On utilise $\Delta_r G^\circ = \Delta_r H^\circ - T\Delta_r S^\circ$ et $\ln K = -\Delta_r G^\circ/(RT)$ (Q11). Distinguer carbonate libre et carbone total en eau pure (Q12). La relation de Van't Hoff donne le sens de variation de $K_s$ avec $T$ (Q13).
+  En présence de dioxyde de carbone, associer la loi de Henry (Q14), la combinaison des équilibres $K'=K_s K_{a1}/K_{a2}$ (Q15) et le bilan de charge pour obtenir $s'\simeq (K'C(c^\circ)^2/4)^{1/3}$ (Q16).
+- **Électrochimie** : montage à 3 électrodes + potentiostat (Q17) ; équilibrage en milieu alcalin avec $\mathrm{OH^-}$ (Q18) ; Nernst : $E = E^\circ - 0{,}06\,\mathrm{pH}$ pour les couples de l'eau, f.é.m. indépendante du pH (Q20, Q22) ; lecture des seuils sur les courbes $i(E)$ pour estimer la tension à vide (Q21–Q22) ; loi de Faraday $Q = n_e F$, 4 e⁻ par $\mathrm{O_2}$ (Q23).
 
-**Pré-requis à revoir** : règle de Klechkowski et énergies d'ionisation ; schémas de Lewis et résonance ; mailles CFC et sites interstitiels ; loi de décroissance radioactive ; relations $\Delta_r G^\circ$–$K$ et de Van't Hoff ; diagrammes de prédominance acide/base ; loi de Henry ; demi-équations redox en milieu basique, formule de Nernst, surtensions ; loi de Faraday.
+**Prérequis à revoir** : règle de Klechkowski et énergies d'ionisation ; schémas de Lewis et résonance ; mailles CFC et sites interstitiels ; loi de décroissance radioactive ; relations $\Delta_r G^\circ$–$K$ et de Van't Hoff ; diagrammes de prédominance acide/base ; loi de Henry ; demi-équations redox en milieu basique, formule de Nernst, surtensions ; loi de Faraday.
 
 **Questions classiques transposables à d'autres sujets** : Q6 (rayon ionique dans une structure fluorine — même calcul pour $\mathrm{CaF_2}$, $\mathrm{UO_2}$…), Q9 (temps pour atteindre un seuil d'activité), Q11 (constante d'équilibre par $\Delta_r G^\circ$), Q15–Q16 (solubilité en milieu acide/CO₂ — transposable aux carbonates de calcium, karsts), Q20 (potentiel de Nernst à pH imposé), Q23 (volume de gaz par la loi de Faraday).
-
-**Limites** : les documents 1 et 2 étant des images non lisibles dans l'extraction texte, Q17 et Q19 ont été traitées par la méthode générale (rôles des trois électrodes, règle d'affectation anode/cathode) sans inventer la numérotation exacte de la figure ; la revue détaille ces points.

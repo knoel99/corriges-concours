@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 17 juin 2021 dure quatre heures et a un coefficient de 5. Son sujet, 21-FRGEME1BIS, comporte trois pages. La calculatrice et le dictionnaire sont interdits. Le candidat rédige un seul devoir sur 20. Pour la dissertation, le choix entre A, B et C dépend de l’œuvre et du parcours étudiés pendant l’année.
@@ -31,7 +33,7 @@ Le poème est tiré des *Poésies de A.O. Barnabooth* (1913). La notice présent
 > Faites l’inventaire des éléments que le poème donne à voir autour de la gare. À côté de chacun, relevez le verbe ou l’adjectif qui l’anime ou le qualifie.
 
 > [!INDICATION]
-> Encadrez les repères temporels. Quand la voix évoque le passé, à quel détail présent revient-elle ensuite ? Relevez deux mots qui désignent des ouvertures et suivez leur évolution.
+> Encadrez les repères temporels. Quand la voix évoque le passé, à quel détail présent revient-elle ensuite ? Relevez aux vers 10 et 14 le même nom au pluriel puis au singulier. Quels adjectifs le qualifient à chaque fois ?
 
 ##### Solution
 
@@ -78,11 +80,11 @@ Le plan suit les inflexions de la voix. Il part de la présence donnée au bâti
 > Quelles expériences se rangent sous la répétition de « tant » au début de ce mouvement ? À qui est attribuée la capacité de les avoir vues ?
 
 > [!INDICATION]
-> Lisez ensemble les vers 14 à 16 en respectant leur syntaxe. À quelle distance du quai conduit le dernier complément ? Relevez les mots qui indiquent le degré de certitude de la voix.
+> Lisez ensemble les vers 14 à 16 en respectant leur syntaxe. Quel nom les mots « De la Terre » complètent-ils et comment modifient-ils l’échelle de la description ? Relevez les mots qui indiquent le degré de certitude de la voix.
 
 ##### Solution
 
-- **II.1 — Le bâtiment comme témoin des passages.** La gare est le sujet d’« as vu ». Elle a été le témoin silencieux d’adieux, de départs et de retours. La reprise de « tant » et la coordination au vers 13 donnent de la force à ces scènes en les présentant comme répétées. Dans l’analyse, rattachez le retentissement affectif à l’alternance même des séparations et des retrouvailles, sans supposer un événement biographique particulier.
+- **II.1 — Le bâtiment comme témoin des passages.** Dans « Ô gare qui as vu tant d’adieux », le pronom relatif « qui » est sujet d’« as vu ». Il a pour antécédent « gare ». La deuxième personne du singulier s’explique par le tutoiement de la gare. Celle-ci a été le témoin silencieux d’adieux, de départs et de retours. La reprise de « tant » et la coordination au vers 13 donnent de la force à ces scènes en les présentant comme répétées. Dans l’analyse, rattachez le retentissement affectif à l’alternance même des séparations et des retrouvailles, sans supposer un événement biographique particulier.
 - **II.2 — Un seuil à deux sens.** La « double porte ouverte » reprend et déplace les portes fermées des salles d’attente du vers 10. On peut rapporter son caractère double aux trajets qui partent de la gare et y arrivent. Le découpage du vers repousse « De la Terre » au début du vers 15. L’élargissement de l’espace s’éprouve ainsi au fil de la lecture. Le quai comporte une dimension symbolique en gardant la mémoire d’un accès au vaste monde.
 - **II.3 — Une découverte qui peut surprendre.** L’expression « quelque part » maintient l’indétermination, tandis que « doit se trouver » présente la découverte comme possible avec une forme de confiance. La comparaison du vers 16 fait de « la joie de Dieu » une expérience qui éblouit et surprend. La lumière qui en rend l’idée sensible rappelle celle du matin au vers 4. La capacité de s’émerveiller s’exerce aussi près de la gare.
 
@@ -164,7 +166,7 @@ Le spectacle comprend les paroles, leur situation d’énonciation, le corps des
 
 La « fantaisie » désigne la liberté d’invention qui autorise une sérénade farcesque ou une cérémonie médicale chantée. On peut l’observer jusque dans la manière dont une conversation bascule dans le jeu. L’adjectif « pure » teste l’idée d’un divertissement qui se suffirait à lui-même. La difficulté consiste à rendre compte de ce plaisir pour lui-même et à expliquer comment ses procédés acquièrent aussi une portée critique et dramatique.
 
-Les limites du sujet sont données par la pièce tout entière. Les peurs d’Argan, les prétentions de certains médecins, l’avenir des filles et l’héritage concernent les liens noués par l’action. Il suffit, pour parler de satire, d’en montrer les cibles et les procédés dans ces scènes. Le médecin travesti, le mariage projeté et l’intérêt de Béline mettent notamment en relation le statut du praticien, la crédulité d’Argan et le pouvoir du père de famille.
+Les limites du sujet sont données par la pièce tout entière. Les peurs d’Argan, les prétentions de certains médecins, l’avenir des filles et l’héritage concernent les liens noués par l’action. Il suffit, pour parler de satire, d’en montrer les cibles et les procédés dans ces scènes. Le déguisement de Toinette en médecin, le mariage projeté et l’intérêt de Béline mettent notamment en relation le statut du praticien, la crédulité d’Argan et le pouvoir du père de famille.
 
 ### Problématique
 
@@ -289,7 +291,7 @@ Un stratagème est une action calculée pour obtenir un résultat en agissant in
 
 Le stratagème est aussi théâtral par sa réception. Les répliques ont une double destination. Elles s’adressent à un partenaire sur la scène et elles sont données à entendre au public, qui a assisté à l’entretien initial de Dubois et de Dorante. Le décalage entre ce que chacun sait crée des effets comiques, notamment lorsque Marton attribue un sens personnel à la présence du portrait. Le public dispose d’une avance sur certains personnages et continue à se demander comment finira l’expérience.
 
-Le « ressort » est un moyen de mettre l’action en mouvement. La restriction « qu’un » conduit à considérer la nature du mouvement produit. Le rire, l’évolution du jugement d’Araminte, l’expression de l’amour et la gêne que suscite une manipulation n’interviennent pas à la même échelle. Une même scène peut avoir plusieurs de ces effets. La réponse doit les rattacher à des moments repérables et prendre en compte les intérêts qui entourent le mariage, dont le procès et la différence de fortune.
+Le « ressort » est un moyen de mettre l’action en mouvement. La restriction « qu’un » conduit à considérer la nature du mouvement produit. Le rire, l’évolution du jugement d’Araminte, l’expression de l’amour et la gêne que suscite une manipulation n’interviennent pas à la même échelle. Une même scène peut avoir plusieurs de ces effets. La réponse doit les rattacher à des moments repérables et prendre en compte les intérêts qui entourent le mariage, dont le risque d’un procès et la différence de fortune.
 
 ### Problématique
 
@@ -316,7 +318,7 @@ On suit la progression des effets. La première partie se place du côté du jeu
 
 ##### Solution
 
-- **I.1 — Le valet ouvre l’action et expose son rôle au public.** Dubois connaît la faiblesse de Dorante en fortune et en position. Il se fait fort de l’aider à réussir. Leur entretien initial donne à l’arrivée de l’intendant deux significations, celle d’une embauche pour la maison et celle d’une entreprise amoureuse pour ceux qui en savent davantage. L’assurance de Dubois amuse d’autant plus qu’elle s’exerce face aux hésitations de celui qu’il dirige.
+- **I.1 — Dès la deuxième scène, le public découvre le projet de Dubois.** Dubois connaît la faiblesse de Dorante en fortune et en position. Il se fait fort de l’aider à réussir. Leur entretien initial donne à l’arrivée de l’intendant deux significations, celle d’une embauche pour la maison et celle d’une entreprise amoureuse pour ceux qui en savent davantage. L’assurance de Dubois amuse d’autant plus qu’elle s’exerce face aux hésitations de celui qu’il dirige.
 - **I.2 — Un objet rend le quiproquo visible.** Marton croit que le portrait apporté la représente. L’oncle de Dorante a encouragé chez elle l’espoir d’un mariage. Le dévoilement du portrait d’Araminte fait tomber sa certitude et change la portée de l’accessoire sous les yeux de tous. L’effet comique vient de l’écart entre l’attente et le résultat, et tient aussi à la possibilité de comprendre comment l’erreur s’est formée.
 - **I.3 — La complicité du public repose sur le jeu des rôles.** Dans *Le Jeu de l’amour et du hasard* (1730), Silvia et Dorante échangent leurs habits et leurs places avec leurs domestiques. Le public comprend la double méprise. Dans *Les Fausses Confidences*, la présentation de Dorante en intendant suffit à installer un rôle qui masque son intérêt amoureux. Le rapprochement explique deux moyens théâtraux de donner au public plus de connaissances qu’aux personnages en train de se parler.
 
@@ -334,7 +336,7 @@ On suit la progression des effets. La première partie se place du côté du jeu
 
 - **II.1 — Dubois obtient qu’Araminte regarde autrement Dorante.** Il lui parle du jeune homme comme d’un amoureux dont il faudrait se méfier, puis laisse connaître la personne qu’il aime. La passion de Dorante est réelle. La mise en garde feinte règle la réception de la nouvelle et pique la curiosité d’Araminte. Le titre de la comédie prend ici un sens précis. Une information vraie peut servir un calcul quand la personne qui la transmet prête à sa démarche une autre intention.
 - **II.2 — Araminte organise sa propre expérience.** Elle dicte à Dorante l’annonce d’un mariage avec le Comte. L’intendant doit écrire ce que son amour lui fait redouter. La situation fait entrer son trouble dans une tâche de bureau apparemment ordinaire. Araminte interprète elle-même ses réactions. Cette initiative permet de lui attribuer un rôle dans la connaissance de l’amour de Dorante et de distinguer la manœuvre qu’elle invente des indications que Dubois lui a fournies.
-- **II.3 — L’intrigue amoureuse rend un choix social sensible.** Madame Argante préfère l’alliance de sa fille avec le Comte. Cette solution satisfait des intérêts de rang et peut arranger le procès. La liaison avec Dorante ouvre à Araminte une possibilité dont sa mère réprouve la différence de fortune. En établissant la valeur d’un désir personnel au milieu de ces intérêts, le stratagème fait du mariage un enjeu de décision pour la veuve.
+- **II.3 — L’intrigue amoureuse rend un choix social sensible.** Madame Argante préfère l’alliance de sa fille avec le Comte. Ce mariage donnerait à Araminte le titre de comtesse et permettrait d’éviter un procès au sujet d’une terre. Madame Argante s’oppose à l’union d’Araminte et de Dorante en raison de leur différence de fortune. En établissant la valeur d’un désir personnel au milieu de ces intérêts, le stratagème fait du mariage un enjeu de décision pour la veuve.
 
 > [!METHODE]
 > Pour analyser une scène de révélation, notez l’information, l’intention du locuteur et l’effet sur son interlocuteur. Chez Marivaux, la combinaison de deux informations exactes, une passion et sa destinataire, peut former une confidence trompeuse par sa manière d’être donnée.
@@ -442,7 +444,7 @@ Le plan élargit progressivement le point de vue. Il étudie la décision de Lou
 ##### Solution
 
 - **I.1 — Un projet donne une forme à ce qui va lui arriver.** Le prologue apprend au public la mort prochaine et le retour décidé par Louis. Les reprises et précisions qui accompagnent cette décision rendent audible son effort pour se représenter la scène à venir. Choisir comment parler est la manière dont il souhaite encore exercer une maîtrise sur sa vie. Il faut donc accorder autant d’attention au projet d’annonce qu’à l’événement annoncé.
-- **I.2 — L’attente s’inscrit dans la visite.** Les sujets ordinaires, le souvenir de l’absence et les difficultés de l’accueil s’imposent dans un ordre que Louis ne peut pas entièrement prévoir. Le public attend que sa raison de venir apparaisse. L’annonce d’un départ proche donne à la visite une issue pratique. Celui qui connaît le prologue entend la portée définitive que peut prendre ce départ.
+- **I.2 — L’attente s’inscrit dans la visite.** Les sujets ordinaires, le souvenir de l’absence et les difficultés de l’accueil s’imposent dans un ordre que Louis ne peut pas entièrement prévoir. Le public attend que sa raison de venir apparaisse. Au début de la deuxième partie, Louis raconte qu’il a demandé à être accompagné à la gare. Celui qui connaît le prologue entend la portée définitive que peut prendre ce départ.
 - **I.3 — L’épilogue donne une image de l’expression retenue.** Louis rapporte sa mort et raconte ensuite une marche nocturne, au cours de laquelle il aurait voulu crier de joie depuis un viaduc. La scène appartient à un souvenir d’avant la visite. Elle associe le regret à une parole ou un cri dont il avait la possibilité. Le rapprochement avec le projet d’aveu donne à ces deux occasions manquées leur force respective, celle d’extérioriser un élan et celle de se faire entendre des proches.
 
 *Transition.* Le silence de Louis prend forme pendant une rencontre. Les paroles des siens montrent ce que cette rencontre signifie pour d’autres que lui.
@@ -459,7 +461,7 @@ Le plan élargit progressivement le point de vue. Il étudie la décision de Lou
 
 - **II.1 — L’absence a donné lieu à plusieurs histoires.** Suzanne revient sur les messages brefs de Louis et dit ce qu’elle en attendait. La Mère raconte les promenades du dimanche avec le père. Le contact réduit aux petits mots chez Suzanne et le souvenir de la vie commune chez la Mère donnent des mesures différentes de la distance qui s’est installée.
 - **II.2 — Catherine éprouve le décalage entre le lien et la connaissance.** Elle présente à Louis la famille qu’il n’a pas vue se constituer et explique le prénom de son fils. Le nom transmis inscrit l’enfant et l’oncle dans une histoire commune. Les précautions de l’échange donnent en même temps la mesure de la distance qu’il faut franchir pour converser. L’intimité familiale se révèle un lien hérité qu’une rencontre doit rendre effectif.
-- **II.3 — Une difficulté ordinaire donne voix à un conflit ancien.** La question du retour en voiture fait éclater le reproche de brutalité adressé à Antoine. Sa prise de parole révèle ensuite le poids qu’a eu pour lui le sentiment que son frère se croyait moins aimé que les autres. Dans *Le Retour au désert* (1988) de Bernard-Marie Koltès, le retour de Mathilde fait également ressortir le conflit qui l’oppose à son frère Adrien. Le contexte de la guerre d’Algérie chez Koltès et les scènes de conversation familiale chez Lagarce donnent deux échelles possibles au drame d’un retour.
+- **II.3 — Une difficulté ordinaire donne voix à un conflit ancien.** La question du retour en voiture fait éclater le reproche de brutalité adressé à Antoine. Il rappelle ensuite que Louis se plaignait de ne pas être aimé. Le cadet dit avoir dû s’effacer pour rassurer son aîné. Dans *Le Retour au désert* (1988) de Bernard-Marie Koltès, le retour de Mathilde fait également ressortir le conflit qui l’oppose à son frère Adrien. Le contexte de la guerre d’Algérie chez Koltès et les scènes de conversation familiale chez Lagarce donnent deux échelles possibles au drame d’un retour.
 
 *Transition.* Tandis que les personnages disent à Louis comment ils ont vécu son absence, le spectateur écoute leurs paroles en gardant à l’esprit ce que Louis était venu leur annoncer.
 
@@ -474,7 +476,7 @@ Le plan élargit progressivement le point de vue. Il étudie la décision de Lou
 ##### Solution
 
 - **III.1 — La reprise met la recherche des mots en scène.** L’épanorthose consiste à revenir sur ce qu’on vient de dire pour le préciser ou le rectifier. Quand Suzanne qualifie les messages de Louis, le passage de l’idée de lettres à celle de petits mots fait entendre l’écart qu’elle éprouve entre le contact reçu et celui qu’elle souhaitait. Une copie peut analyser la durée de cette recherche et ce qu’elle demande à son interlocuteur, le temps et l’attention nécessaires pour l’entendre.
-- **III.2 — Le public vit l’attente à partir d’une information privilégiée.** Le prologue lui apprend le motif du retour. Les dialogues rendent ensuite perceptible chaque occasion où le projet de Louis pourrait s’accomplir. Dans *Phèdre* (1677) de Jean Racine, Phèdre dit à Hippolyte l’amour dont le public connaît la violence. Cet aveu fait avancer l’action. L’aveu attendu chez Lagarce modèle l’écoute du spectateur jusqu’au départ, où la possibilité d’entendre cette vérité disparaît pour les proches.
+- **III.2 — Le public vit l’attente à partir d’une information privilégiée.** Le prologue lui apprend le motif du retour. Les dialogues rendent ensuite perceptible chaque occasion où le projet de Louis pourrait s’accomplir. Dans *Phèdre* (1677) de Jean Racine, Phèdre dit à Hippolyte l’amour dont le public connaît la violence. Cet aveu fait avancer l’action. Chez Lagarce, Louis raconte dès le début de la deuxième partie qu’il est reparti sans avoir révélé son secret. Le public connaît donc déjà l’issue de la visite lorsqu’il assiste à la querelle du départ.
 - **III.3 — Le contraste d’échelle du titre prend un sens partagé.** Le mot « juste » suggère une restriction que dément l’ampleur de « la fin du monde ». La formule traduit l’écart entre la vie ordinaire d’une famille qui se retrouve et l’attente d’une séparation définitive. Les silences, les disputes et le souvenir du cri permettent au public d’éprouver cet écart. L’intime se déploie donc comme une expérience de représentation et d’écoute.
 
 > [!METHODE]

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 4 heures, porte sur la répartition des valeurs propres de $M_n/\sqrt n$. Les coefficients de $M_n$ sont centrés, de variance $1$, de même loi et indépendants dans le triangle supérieur, diagonale comprise. Le triangle inférieur est déterminé par symétrie.
@@ -71,7 +73,9 @@ $$\boxed{\min_{\mathcal B_n(\mathbb R)}f=f(I_n)}$$
 
 ### Q8
 #### Solution
-Les lignes et les colonnes de $P$ étant unitaires, $S=(p_{ij}^2)_{i,j}$ est bistochastique. D'après Q3, $f(S)=\|A-B\|_F^2$. En appliquant Q7 à $S$, on obtient
+Les lignes et les colonnes de $P$ étant unitaires, $S=(p_{ij}^2)_{i,j}$ est bistochastique. D'après Q3, $f(S)=\|A-B\|_F^2$. Comme seuls les coefficients diagonaux de $I_n$ sont non nuls et valent $1$,
+$$f(I_n)=\sum_{i=1}^n(a_i-b_i)^2.$$
+En appliquant Q7 à $S$, on obtient
 $$\boxed{\sum_{i=1}^n\bigl(\lambda_i(A)-\lambda_i(B)\bigr)^2\le\|A-B\|_F^2}$$
 
 ## Partie II — Dénombrement des mots bien parenthésés
@@ -80,7 +84,7 @@ $$\boxed{\sum_{i=1}^n\bigl(\lambda_i(A)-\lambda_i(B)\bigr)^2\le\|A-B\|_F^2}$$
 
 ### Q9
 #### Solution
-En ne conservant que les mots équilibrés dont aucun préfixe ne contient plus de fermetures que d'ouvertures, on trouve :
+Un mot est bien parenthésé si et seulement si les deux signes sont aussi nombreux et qu'aucun préfixe ne contient plus de fermetures que d'ouvertures. Ces conditions sont nécessaires puisque chaque fermeture est appariée à une ouverture antérieure. Elles suffisent en associant chaque fermeture à la dernière ouverture encore libre. On obtient la liste suivante.
 
 | Longueur | Mots bien parenthésés |
 |---|---|
@@ -96,7 +100,9 @@ Il y a deux choix pour chacun des $2n$ caractères d'un mot quelconque, donc $C_
 
 ### Q11
 #### Solution
-Dans un mot non vide, la fermeture associée à la première ouverture termine le premier préfixe non vide équilibré. Le mot se décompose donc de manière unique en $(m)m'$, où $m$ et $m'$ sont bien parenthésés, éventuellement vides. Si $m$ a longueur $2i$, alors $m'$ a longueur $2(k-i-1)$. Réciproquement, tout couple de tels mots convient. En sommant les nombres de couples,
+Dans un mot non vide, la fermeture associée à la première ouverture termine le premier préfixe non vide équilibré. Cette coupure détermine uniquement la décomposition $(m)m'$. L'excès d'ouvertures sur les fermetures reste positif avant la coupure. Dans $m$, cet excès est donc positif ou nul après retrait de l'ouverture initiale et revient à zéro. Le suffixe $m'$ repart d'un excès nul et conserve les mêmes propriétés. Ainsi $m$ et $m'$ sont bien parenthésés, éventuellement vides.
+
+Si $m$ a longueur $2i$, alors $m'$ a longueur $2(k-i-1)$. Réciproquement, tout couple de tels mots convient. En sommant les nombres de couples,
 $$\boxed{C_k=\sum_{i=0}^{k-1}C_iC_{k-1-i}\qquad(k\ge1)}$$
 
 ### II.B
@@ -123,9 +129,13 @@ $$\boxed{F(x)=\frac{2}{1+\sqrt{1-4x}}\qquad(|x|<1/4)}$$
 
 ### Q15
 #### Solution
-Dans la série binomiale de $(1-u)^{1/2}$, le coefficient de $u^j$ pour $j\ge1$ est
-$$(-1)^j\binom{1/2}{j}=-\frac{(2j-2)!}{2^{2j-1}(j-1)!\,j!},$$
-en séparant les facteurs pairs et impairs de $(2j-2)!$. D'où
+Dans la série binomiale de $(1-u)^{1/2}$, le coefficient de $u^j$ pour $j\ge1$ est négatif, car le facteur $(-1)^j$ se combine aux $j-1$ facteurs négatifs du coefficient binomial. Son calcul donne
+$$\begin{aligned}
+(-1)^j\binom{1/2}{j}
+&=-\frac{\prod_{s=1}^{j-1}(2s-1)}{2^j\,j!}\\
+&=-\frac{(2j-2)!}{2^{2j-1}(j-1)!\,j!}.
+\end{aligned}$$
+Le produit est vide pour $j=1$. La dernière égalité s'obtient en divisant $(2j-2)!$ par le produit de ses facteurs pairs, qui vaut $2^{j-1}(j-1)!$. D'où
 $$\boxed{\sqrt{1-u}=1-\sum_{j=1}^\infty\frac{(2j-2)!}{2^{2j-1}(j-1)!\,j!}\,u^j\qquad(|u|<1)}$$
 Le quotient des valeurs absolues de deux coefficients consécutifs tend vers $1$ : le rayon est $1$.
 
@@ -229,7 +239,7 @@ $$L_n(e_{2r})=C_r\frac{n(n-1)\cdots(n-r)}{n^{r+1}}+o(1).$$
 
 ### Q30
 #### Solution
-Pour $P=\sum_{k=0}^d c_k e_k$, la linéarité et les limites de Q26 et Q29 donnent
+Pour $P=\sum_{k=0}^d c_k e_k$, la linéarité et les limites de Q26 et Q29, identifiées aux moments par Q20, donnent
 $$\lim_{n\to\infty}L_n(P)=\sum_{k=0}^d c_k m_k.$$
 Par définition des $m_k$, le membre de droite est $L(P)$. Ainsi **$L_n(P)\to L(P)$ pour tout polynôme $P$**.
 
@@ -242,13 +252,15 @@ $$\boxed{\mathbb E\left[\sum_{|\Lambda_{i,n}|\ge A}|\Lambda_{i,n}|^p\right]\le\f
 
 ### Q32
 #### Solution
-Notons $T_{n,p}(A)$ le membre de gauche de Q31 divisé par $n$. Pour chaque $q$ fixé, Q30 et Q31 donnent
-$$\limsup_{n\to\infty}T_{n,p}(A)\le A^{-p-2q}m_{2(p+q)}.$$
-Comme $|x|\le2$ sur le domaine de $L$ et $m_0=1$, on a $m_{2(p+q)}\le 4^{p+q}$. Le majorant est donc au plus $(4^p/A^p)(4/A^2)^q$, qui tend vers zéro lorsque $q\to\infty$ puisque $A>2$. Par positivité, $\boxed{T_{n,p}(A)\to0}$.
+Notons $T_{n,p}(A)$ le membre de gauche de Q31 divisé par $n$. Par Q31, on a
+$$0\le T_{n,p}(A)\le A^{-p-2q}L_n(e_{2(p+q)}).$$
+Pour $q$ fixé, le majorant tend, par Q30, vers $A^{-p-2q}m_{2(p+q)}$. Comme $|x|\le2$ sur le domaine de $L$ et $m_0=1$, on a
+$$A^{-p-2q}m_{2(p+q)}\le\frac{4^p}{A^p}\left(\frac4{A^2}\right)^q.$$
+Soit $\varepsilon>0$. Comme $A>2$, on peut fixer $q$ de sorte que cette dernière borne soit inférieure à $\varepsilon/2$. Pour $n$ assez grand, le majorant de $T_{n,p}(A)$ est alors inférieur à $\varepsilon$. Ainsi $\boxed{T_{n,p}(A)\to0}$.
 
 ### Q33
 #### Solution
-Écrivons $P(x)=\sum_{j=0}^p c_jx^j$. Si $|x|\ge A>2$, toutes les puissances $|x|^j$ pour $0\le j\le p$ sont majorées par $|x|^p$. Ainsi
+Écrivons $P(x)=\sum_{j=0}^p c_jx^j$, avec $p=0$ et $c_0=0$ si $P=0$. Si $|x|\ge A>2$, toutes les puissances $|x|^j$ pour $0\le j\le p$ sont majorées par $|x|^p$. Ainsi
 $$\boxed{|f(x)-P(x)|\le\left(\|f\|_\infty+\sum_{j=0}^p|c_j|\right)|x|^p}$$
 
 ### Q34
@@ -259,8 +271,10 @@ Avec la constante $D$ de Q33, l'espérance normalisée de la somme de $|f-P|(\La
 
 ### Q35
 #### Solution
-Fixons $A>2$ et $\varepsilon>0$. Par le théorème de Weierstrass, il existe $P$ tel que $\sup_{[-A,A]}|f-P|\le\varepsilon$. Les termes de module spectral inférieur à $A$ contribuent à $L_n(|f-P|)$ pour au plus $\varepsilon$, les autres pour $o(1)$ d'après Q34. Par ailleurs, $|L(P)-L(f)|\le\varepsilon$ car $[-2,2]\subset[-A,A]$ et $L(1)=1$. En insérant $L_n(P)$ et $L(P)$ et en utilisant Q30, il vient
-$$\limsup_{n\to\infty}|L_n(f)-L(f)|\le2\varepsilon.$$
+Fixons $A>2$ et $\varepsilon>0$. Par le théorème de Weierstrass, il existe $P$ tel que $\sup_{[-A,A]}|f-P|\le\varepsilon$. Les termes de module spectral inférieur à $A$ contribuent à $L_n(|f-P|)$ pour au plus $\varepsilon$. La contribution des autres termes tend vers zéro d'après Q34. Par ailleurs, $|L(P)-L(f)|\le\varepsilon$ car $[-2,2]\subset[-A,A]$ et $L(1)=1$.
+
+Par Q30, $|L_n(P)-L(P)|$ tend aussi vers zéro. Pour $n$ assez grand, la somme de cet écart et de la contribution extérieure est au plus $\varepsilon$. En insérant $L_n(P)$ et $L(P)$ dans la différence à estimer, il vient
+$$|L_n(f)-L(f)|\le3\varepsilon.$$
 Comme $\varepsilon$ est arbitraire, **$L_n(f)\to L(f)$ dans le cas uniformément borné**.
 
 ## Partie IV — Loi du demi-cercle, cas général
@@ -313,21 +327,19 @@ $$\boxed{|L_n(f)-\widehat L_{n,C}(f)|\le\frac K n\,\mathbb E\bigl[\|M_n-\widehat
 #### Solution
 Posons $\delta_C^2=\mathbb E[(X_{11}-\widehat X_{11}(C))^2]$ avec $\delta_C\ge0$. Les différences ayant même loi,
 $$\mathbb E\bigl[\|M_n-\widehat M_n(C)\|_F^2\bigr]=n^2\delta_C^2.$$
-Par Cauchy-Schwarz, Q41 donne $|L_n(f)-\widehat L_{n,C}(f)|\le K\delta_C$. Pour $C$ fixé assez grand, Q38 permet d'appliquer Q35 aux variables transformées et à $f$ continue bornée. Ainsi $\widehat L_{n,C}(f)\to L(f)$ et
-$$\limsup_{n\to\infty}|L_n(f)-L(f)|\le K\delta_C.$$
-En faisant tendre $C$ vers l'infini et en utilisant Q40, **on obtient la loi pour toute fonction lipschitzienne bornée**.
+Par Cauchy-Schwarz, Q41 donne $|L_n(f)-\widehat L_{n,C}(f)|\le K\delta_C$. Soit $\varepsilon>0$. D'après Q40, on peut fixer $C$ assez grand pour que $K\delta_C\le\varepsilon/2$ et que les hypothèses de Q38 soient satisfaites.
+
+Q35 appliquée aux coefficients transformés donne $\widehat L_{n,C}(f)\to L(f)$. Pour $n$ assez grand, on a donc $|\widehat L_{n,C}(f)-L(f)|\le\varepsilon/2$. Par l'inégalité triangulaire, $|L_n(f)-L(f)|\le\varepsilon$, ce qui donne **la loi pour toute fonction lipschitzienne bornée**.
 
 ### IV.C
 
 ### Q43
 #### Solution
-Soit $f$ continue bornée et soit $R>2$. Par le moment d'ordre deux calculé en Q41,
+Soit $f$ continue bornée et soit $\varepsilon>0$. Choisissons $R>2$ tel que $2\|f\|_\infty/R^2\le\varepsilon/4$. Par le moment d'ordre deux calculé en Q41,
 $$L_n(\mathbf{1}_{\{|x|>R\}})\le R^{-2}L_n(e_2)=R^{-2}.$$
-Pour tout $\varepsilon>0$, l'uniforme continuité de $f$ sur $[-R,R]$ permet d'y construire, par interpolation affine sur une subdivision assez fine, une fonction $g$ telle que $\sup_{[-R,R]}|f-g|\le\varepsilon$. Prolongée par des constantes aux deux extrémités, $g$ est lipschitzienne bornée et $\|g\|_\infty\le\|f\|_\infty$.
+L'uniforme continuité de $f$ sur $[-R,R]$ permet d'y construire, par interpolation affine sur une subdivision assez fine, une fonction $g$ telle que $\sup_{[-R,R]}|f-g|\le\varepsilon/4$. Prolongée par des constantes aux deux extrémités, $g$ est lipschitzienne bornée et $\|g\|_\infty\le\|f\|_\infty$.
 
-Ainsi $L_n(|f-g|)\le\varepsilon+2\|f\|_\infty/R^2$, tandis que $L(|f-g|)\le\varepsilon$. Comme $L_n(g)\to L(g)$ par Q42,
-$$\limsup_{n\to\infty}|L_n(f)-L(f)|\le2\varepsilon+\frac{2\|f\|_\infty}{R^2}.$$
-En faisant tendre $\varepsilon$ vers zéro puis $R$ vers l'infini, on obtient, sans hypothèse de borne sur les coefficients,
+Ainsi $L_n(|f-g|)\le\varepsilon/2$ et $L(|f-g|)\le\varepsilon/4$. Comme $L_n(g)\to L(g)$ par Q42, on a $|L_n(g)-L(g)|\le\varepsilon/4$ pour $n$ assez grand. En additionnant ces trois erreurs, on obtient $|L_n(f)-L(f)|\le\varepsilon$. D'où, dans le cas général,
 $$\boxed{\lim_{n\to\infty}\mathbb E\left[\frac1n\sum_{i=1}^n f(\Lambda_{i,n})\right]=\frac1{2\pi}\int_{-2}^2 f(x)\sqrt{4-x^2}\,dx}$$
 
 ## Bilan

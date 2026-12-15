@@ -4,20 +4,22 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le candidat compose en **1 h 30**, exclusivement dans sa langue d'inscription. Chacune des six options comporte deux questions d'expression écrite, notées sur **4 et 8 points**, puis un thème du français vers la langue choisie, noté sur **8 points**. Les limites sont de **72 à 88 mots** pour la première réponse et de **162 à 198 mots** pour la seconde. Le nombre de mots est indiqué après chaque réponse.
 
 ## Allemand
 
-**Expression écrite — Problématique** : que prouvent les études sur le numérique scolaire, et quels objectifs devraient guider l'école de demain ?
+**Expression écrite — Problématique** : quels avantages attend-on du numérique scolaire, et quels objectifs devraient guider l'école de demain ?
 
 ### Q1
 #### Solution
 
-Die Verantwortlichen in Glasgow versprechen sich vom Tablet aktuelle Unterrichtsmaterialien, eine leichtere Zusammenarbeit und bessere Berufschancen. Ob das iPad diese Erwartungen erfüllt, ist jedoch noch nicht systematisch untersucht worden. Die ausgewerteten Studien zu anderen Geräten zeigen vor allem, dass Schüler häufiger am Computer sitzen, nicht aber, dass sie mehr lernen. Selbst bei benachteiligten Studierenden war kein verlässlicher Notenanstieg nachweisbar. Manchmal schnitten Schüler mit Computer sogar schlechter ab, möglicherweise weil sie einen Teil der Zeit, die sie sonst für Hausaufgaben nutzten, mit Spielen verbrachten.
+Der Leiter der Glasgower Schulverwaltung verspricht sich vom Einsatz von Tablets mehrere Vorteile. Die digitale Ausstattung werde das Lernen in Schulen und Kindergärten fördern und zu besseren Leistungen führen. Mit digitalen Unterrichtsmaterialien ließen sich rasch veraltende Lehrbücher ersetzen. Die Schüler seien ständig vernetzt und könnten daher auch von verschiedenen Orten aus in Echtzeit miteinander kommunizieren und zusammenarbeiten. Außerdem werde die digitale Ausstattung ihren beruflichen Aufstieg begünstigen. Er rechne daher mit einem hohen Ertrag aus der Investition von 300 Millionen Pfund.
 
-*(83 Wörter)*
+*(80 Wörter)*
 
 ### Q2
 #### Solution
@@ -39,7 +41,7 @@ Er blickte auf und legte seine Brille wieder hin [...]. Die Sache war ihm sehr u
 
 André war wie vor den Kopf geschlagen. Guilloteaux war, was André allerdings noch nicht wusste, für einen krankhaften Geiz bekannt, der seinesgleichen suchte.
 
-„Wissen Sie, ich habe doch jemand anderen beauftragt! Sie müssen das verstehen, mein Lieber: Sie waren verschwunden, und ich brauchte einen Artikel! Den muss ich jetzt bezahlen … Und deshalb …“
+„Wissen Sie, ich habe doch jemand anderen engagiert! Sie müssen das verstehen, mein Lieber: Sie waren verschwunden, und ich brauchte einen Artikel! Den muss ich jetzt bezahlen … Und deshalb …“
 
 Er klappte seine Brille zusammen und hielt André sein Manuskript hin. Die Lage war klar.
 
@@ -58,31 +60,31 @@ André Delcourt war soeben Journalist geworden.
 ### Q1
 #### Solution
 
-Rather than simply hiring firms to carry cargo, NASA wants to buy small samples of dust and rock that private operators would gather on the Moon and bring back to Earth. They would have to photograph the samples and the sites where they were collected. As part of Artemis, the purchase would help prepare astronauts to use local resources on longer missions. It would also set a contested precedent: companies could trade what they extract, although no nation may claim the ground beneath it.
+Rather than simply hiring firms to carry cargo, NASA wants to buy small samples of dust and rock that private operators would gather on the Moon and bring back to Earth. Firms would photograph the samples and their collection sites. The purchase would help future crews use local resources on longer missions. The Artemis Accords envisage safety zones around mining sites. The scheme would set a contested precedent: companies could trade what they extract, although the 1967 Outer Space Treaty bars claims of sovereignty over lunar territory.
 
-*(84 words)*
+*(87 words)*
 
 ### Q2
 #### Solution
 
-A few grams of lunar soil will not keep a lunar base running. What the United States would be buying is a test: can a supplier find material, identify its source and deliver it reliably? If so, American engineers could start designing missions that need fewer supplies from Earth. Scientists elsewhere could benefit too, provided that the samples and the records of their origin are made available to researchers who cannot afford a launch.
+Decades after Apollo, new analyses revealed water in samples the astronauts brought back. A commercial purchase could extend that scientific legacy while making future missions less dependent on Earth. If private suppliers can deliver well-documented samples reliably, American engineers could put lunar materials to the test before crews have to rely on them. NASA could also lend the samples to researchers abroad, as it has with Apollo rocks, giving laboratories without launch capabilities a stake in the project.
 
 My concern is that a contract between one government and one company could end up making rules for people who never had a say in them. A safety zone makes sense while a vehicle is landing. If the same zone stays closed indefinitely around a valuable deposit, other countries might reasonably see it as a territorial claim in all but name. Even the United States would lose if its crews faced rival exclusion zones wherever they went.
 
 I would therefore support the purchase as an experiment, not as a licence for permanent occupation. Publishing site records and agreeing internationally on when safety zones expire would make that distinction credible.
 
-*(183 words)*
+*(187 words)*
 
 ### Thème
 #### Solution
 
-I sat down and admitted to her that, despite my best efforts, our conversations had never touched on anything personal.
+I sat down and admitted to her that, despite my efforts, I had never been able to steer our conversations towards more personal matters.
 
 Miranda seemed exasperated.
 
 “I’m his only daughter. I love him, but I know nothing about him. My father’s conduct has been exemplary, yet he’s still a stranger to me. The only thing I hold against him is this: he’s done everything for me except tell me who he was.”
 
-She pulled a bulky album out of her basket. A family of four smiled out at us from the group photographs. When Miranda turned five, Édith disappeared.
+She pulled a bulky album out of her basket. A family of four smiled in the group photographs. When Miranda turned five, Édith disappeared.
 
 “What happened to your mother?”
 
@@ -99,27 +101,29 @@ She pulled a bulky album out of her basket. A family of four smiled out at us fr
 ### Q1
 #### Solution
 
-نجحت حكومة الفخفاخ في البداية في الحد من الإصابات بفضل الحجر وإيقاف الرحلات، لكنها لم تضع خطة لما بعد انحسار الوباء. فتحت الحدود في أواخر يونيو أملا في إنعاش السياحة، من غير أن تراعي انتشار العدوى في أوروبا أو تستعد لعودة أعداد كبيرة من التونسيين المقيمين في الخارج. فلم يأت السياح بالعدد المنتظر وانتشر المرض في غياب رقابة فعلية. أما حكومة المشيشي فاستهانت بالخطر وتأخرت في اتخاذ تدابير حاسمة رغم ازدياد الوفيات وإصابة العاملين في قطاع صحي يعاني أصلا من ضعف الإمكانات.
+نجحت حكومة الفخفاخ في البداية في الحد من الإصابات بفضل الحجر وإيقاف الرحلات، لكنها لم تضع خطة لما بعد انحسار الوباء. فتحت الحدود في أواخر يونيو أملا في إنعاش السياحة، من غير أن تراعي انتشار العدوى في أوروبا أو تستعد لعودة أعداد كبيرة من التونسيين المقيمين في الخارج. فلم يأت السياح بالعدد المنتظر وتفاقم الوباء مع عودة المغتربين دون رقابة حازمة. أما حكومة المشيشي فاستهانت بالخطر ولم تتخذ تدابير حاسمة رغم ازدياد الوفيات وإصابة العاملين في قطاع صحي يعاني أصلا من ضعف الإمكانات.
 
-*عدد الكلمات: 82*
+*عدد الكلمات: 83*
 
 ### Q2
 #### Solution
+
+كشفت جائحة كورونا عيوبا في سياسات الصحة العامة، فهل يتطلب إصلاحها تغييرا سياسيا شاملا؟
 
 تستطيع وزارات الصحة في بلدان عربية كثيرة أن تحسن بعض الخدمات قبل أن يتغير النظام السياسي كله. فتنظيم مواعيد المرضى في مستوصف ريفي، مثلا، قد يوفر على الأسر رحلات مكلفة إلى المدينة. ولا ينبغي أن تطلب الحكومة من المريض أن ينتظر إصلاح الدستور حتى يجد طبيبا أو دواء. لكن أزمة كورونا بينت أن النجاح في مستوصف واحد لا يكفي لضمان الحق في العلاج في جميع المناطق.
 
 فإذا كانت الاعتمادات توزع وفق قرب المسؤولين من مراكز القرار، فقد يصل جهاز جديد إلى مستشفى لا يحتاج إليه، بينما يعجز مستشفى آخر عن دفع أجور الممرضين. وليس الحل دائما زيادة الميزانية، بل أن يعرف الناس كيف أنفق المال، وأن يستطيع الطبيب الإبلاغ عن نقص المعدات من دون خوف. كما ينبغي أن يكون للمواطنين صوت في تحديد الأولويات، لأن من يقطع مسافة طويلة للوصول إلى أقرب عيادة يعرف ما لا يظهر في جداول الوزارة.
 
-لذلك لا أرى الإصلاح السياسي شرطا يسبق كل إجراء صحي، وإنما أراه شرطا لاستمرار نتائجه. ويمكن أن يبدأ الإصلاح من القطاع نفسه بنشر الحسابات ومناقشتها علنا وإلزام المسؤولين بالرد على الشكاوى. عندئذ تصبح المحاسبة ممارسة يومية لا وعدا مؤجلا إلى ما بعد الأزمة.
+لذلك يمكن إصلاح السياسات الصحية دون تغيير النظام كله، متى توافرت ضمانات الشفافية والمحاسبة. ويمكن أن يبدأ الإصلاح من القطاع نفسه بنشر الحسابات ومناقشتها علنا وإلزام المسؤولين بالرد على الشكاوى. عندئذ تصبح المحاسبة ممارسة يومية لا وعدا مؤجلا إلى ما بعد الأزمة.
 
-*عدد الكلمات: 183*
+*عدد الكلمات: 196*
 
 ### Thème
 #### Solution
 
-حين استيقظت هذا الصباح لم أجد حبيبا هناك. كان قد بكر في النهوض وهمس في أذن حاتم أن عليه أن يشتري شيئا من سوق القلعة، وأنه سيلقانا بعد ذلك عند باب البساتين في الشمال الشرقي من المدينة. وليس الباب بعيدا عن الخان، فما لبثنا أن بلغناه. أجلت بصري في الجهات الأربع فلم أر لحبيب أثرا.
+حين استيقظت هذا الصباح، كان حبيب قد غادر. كان قد بكر في النهوض وهمس في أذن حاتم أن عليه أن يشتري شيئا من سوق القلعة، وأنه سيلقانا بعد ذلك عند باب البساتين في الشمال الشرقي من المدينة. وليس الباب بعيدا عن الخان، فما لبثنا أن بلغناه. أجلت بصري في الجهات الأربع فلم أر لحبيب أثرا.
 
-وبعد ساعة، وقد علت الشمس في السماء، صاح بي حاتم متظاهرا بالحماسة: «ها هو حبيب! إنه يركض ويلوح لنا. إنه فتى طيب في نهاية الأمر، حفظه الله، ودود دائما، مبتسم دائما. المهم يا مولاي أنه لم يصبه مكروه…»
+وبعد ساعة، وقد ارتفعت الشمس عاليا في السماء، صاح بي حاتم متظاهرا بالحماسة: «ها هو حبيب! إنه يركض ويلوح لنا. إنه فتى طيب في نهاية الأمر، حفظه الله، ودود دائما، مبتسم دائما. المهم يا مولاي أنه لم يصبه مكروه…»
 
 وكل تلك الثرثرة، طبعا، حتى لا أنهر حبيبا! لكنني أبيت أن يرق قلبي. ساعة كاملة ونحن ننتظره! ما كنت لأسلم عليه أو أبتسم له، بل لم أشأ حتى أن أنظر إلى الجهة التي كان قادما منها.
 
@@ -130,9 +134,9 @@ She pulled a bulky album out of her basket. A family of four smiled out at us fr
 ### Q1
 #### Solution
 
-Fundado en Santiago en 2010, el museo reúne tras su fachada de vidrio verde testimonios, cartas, fotografías y documentos judiciales que permiten reconstruir la represión bajo Pinochet y poner rostro a las víctimas. Al cumplir diez años, ya es una referencia fuera de Chile. Sin abandonar su cometido original, incorpora obras sobre las protestas contra la desigualdad y las vulneraciones de derechos humanos en democracia. Su director contempla darles un espacio permanente, aunque todavía falta que el Estado decida dónde conservar esos registros.
+Fundado en Santiago en 2010 bajo el Gobierno de Michelle Bachelet, el museo reúne tras su fachada de vidrio verde testimonios, cartas, fotografías y documentos judiciales para reconstruir la represión bajo Pinochet y poner rostro a las víctimas. Diez años después, ha inspirado la creación de instituciones en otros países. Sin abandonar su cometido original, incorpora obras sobre las protestas contra la desigualdad y las vulneraciones de derechos humanos en democracia. Su director contempla darles un espacio permanente, aunque corresponde al Estado decidir dónde conservar esos registros.
 
-*(83 palabras)*
+*(87 palabras)*
 
 ### Q2
 #### Solution
@@ -148,9 +152,9 @@ Ahora bien, una reproducción no transmite la impresión que produce enfrentarse
 ### Thème
 #### Solution
 
-Él me enseñó a evitar las despedidas, a odiar los andenes. Cuando me acompañaba a la estación, fingía no acordarse de la hora de salida. Media hora antes de que saliera el tren, desaparecía y yo me inquietaba. Mi madre decía, compadeciéndose de mí: «Ya sabes, tu padre y sus promesas…». En cuanto el coche aparcaba en la acera, delante de casa, mi madre se callaba. Él abría la puerta de la calle (…) y preguntaba: «(…) ¿Estás lista?».
+Él me enseñó a evitar las despedidas, a odiar los andenes. Cuando me acompañaba a la estación, fingía no acordarse de la hora de salida. Media hora antes de que saliera el tren, desaparecía y yo me inquietaba. Mi madre decía, compadeciéndose de mí: «Ya sabes, tu padre y sus promesas…». El coche aparcaba en la acera, delante de casa, y eso hacía callar a mi madre. Él abría la puerta de la calle (…) y preguntaba: «(…) ¿Estás lista?».
 
-Echaba mi bolsa al maletero, yo me sentaba detrás, él se abrochaba el cinturón, se volvía hacia mí y esperaba a que le dijera: «A la estación, Paul, si es usted tan amable» (…). Conducía sin decir palabra; la estación estaba a diez minutos. Como nos sobraban unos minutos, aprovechaba para llevarme a tomar un café de pie, en la barra. Eso de sentarse no se hace: cosas de parados. Hasta cuando estaba en paro, él se quedaba de pie. Se anunciaba la llegada del tren. Se bebía el café de un trago y se despedía del camarero, que le daba la vuelta, nervioso, a un platillo con una propina más bien escasa. Avanzábamos por el andén.
+Echaba mi bolsa al maletero, yo subía a la parte de atrás, él se abrochaba el cinturón, se volvía hacia mí y esperaba a que le dijera: «A la estación, Paul, si es usted tan amable» (…). Conducía sin decir palabra; la estación estaba a diez minutos. Como nos sobraban unos minutos, aprovechaba para llevarme a tomar un café de pie, en la barra. Eso de sentarse no se hace: cosas de parados. Hasta cuando estaba en paro, él se quedaba de pie. Se anunciaba la llegada del tren. Se bebía el café de un trago y se despedía del camarero, que le daba vueltas nerviosamente a un platillo con una propina más bien escasa. Avanzábamos por el andén.
 
 ## Italien
 
@@ -159,9 +163,9 @@ Echaba mi bolsa al maletero, yo me sentaba detrás, él se abrochaba el cinturó
 ### Q1
 #### Solution
 
-Chi lavora da casa può risparmiare il tempo degli spostamenti e organizzarsi in funzione dei risultati da raggiungere, invece di restare alla scrivania per un numero fisso di ore. Questa autonomia comporta anche una maggiore responsabilità. Nel sondaggio lombardo circa metà di chi aveva già sperimentato questa formula si sente più produttivo. Per molti diminuisce lo stress. Anche tra i principianti sei persone su dieci si dichiarano più soddisfatte e quasi tutte vorrebbero continuare, indipendentemente dai guadagni di produttività.
+Chi lavora da casa può risparmiare il tempo degli spostamenti e gestire con più autonomia la propria giornata. Lavorare per obiettivi responsabilizza i dipendenti e consente all’azienda di verificare i risultati entro scadenze prestabilite. Nel sondaggio lombardo circa metà di chi aveva già sperimentato questa formula si sente più produttivo. Per molti diminuisce lo stress. Tra i principianti sei su dieci si dicono più soddisfatti e quasi tutti vorrebbero continuare, sebbene il 57 per cento si ritenga meno produttivo o produttivo quanto prima.
 
-*(79 parole)*
+*(83 parole)*
 
 ### Q2
 #### Solution
@@ -186,23 +190,23 @@ Lavoro a casa, di fronte al cimitero che, da dietro la tenda, spia le mie finest
 ### Q1
 #### Solution
 
-Речь идёт не столько о тоске по собственной молодости, сколько о вере в благополучный Советский Союз, которого в действительности не было. Молодые люди судят о нём по добрым комедиям, а старшие помнят праздники и забывают об очередях и унижениях. К тому же у советского общества была общая высокая цель, даже когда люди уже не верили в её достижение. Бедность и власть богачей после перехода к рынку словно оживили советские карикатуры на капитализм и сделали прошлое ещё привлекательнее.
+Десницкий говорит о ностальгии по воображаемому Советскому Союзу, стране всеобщего благополучия и больших возможностей. Те, кто не застал СССР, судят о нём по добрым комедиям, а многие из тех, кто там жил, помнят праздники и забывают об очередях и унижениях. К тому же у советского общества была общая высокая цель, даже когда люди уже не верили в её достижение. Бедность и власть богачей после перехода к рынку словно оживили советские карикатуры на капитализм и сделали прошлое ещё привлекательнее.
 
-*(77 слов)*
+*(78 слов)*
 
 ### Q2
 #### Solution
 
-Десницкий помнит, как напоминание о том, что ты советский человек, могло заставить тебя стыдиться недостойного поступка. Но сам он не променял бы возможность выбирать свой путь на уверенность в том, что его жизнь расписана до самой пенсии. За обещанием квартиры стояли десятилетия ожидания, а за внешним единодушием часто скрывался страх сказать то, что думаешь. Дело было не только в бытовых трудностях: если нельзя самому решить даже то, какую книгу читать, привычка притворяться становится условием повседневной жизни.
+Десницкий признаёт, что общая цель давала нравственный ориентир: слова «Вы же советский человек!» можно было сказать в ответ на недостойный поступок. Но сам он не променял бы возможность выбирать свой путь на уверенность в том, что его жизнь расписана до самой пенсии. За обещанием квартиры стояли десятилетия ожидания, а открыто высказывать свои мысли было невозможно. Дело было не только в бытовых трудностях: если нельзя самому решить даже то, какую книгу читать, привычка притворяться становится условием повседневной жизни.
 
-Опасно принимать отобранные памятью счастливые минуты за описание государственного строя. Можно дорожить добротой людей, которых знал в юности, не приписывая эту доброту политическому устройству страны. Иначе из вполне справедливого возмущения сегодняшним неравенством рождается ложный вывод, будто для борьбы с ним достаточно восстановить вчерашние порядки. Но ведь возвращать пришлось бы не одни праздники: вместе с ними вернулись бы и ограничения, о которых предпочли забыть. Кроме того, спор об утраченном рае мешает задать практический вопрос: что именно можно изменить сейчас? Именно поэтому автор сравнивает поклонника прошлого с человеком, который идёт спиной вперёд и не замечает ямы прямо перед собой.
+Думаю, опасность возникает, когда личные воспоминания подменяют оценку всего строя. В Германии, например, остальгия проявляется в интересе к фильмам и повседневным вещам из ГДР. Эти вещи могут быть дороги человеку, но по ним нельзя судить о том, насколько свободной была тогда жизнь. В России же из вполне справедливого возмущения сегодняшним неравенством может родиться ложный вывод, будто для борьбы с ним достаточно восстановить вчерашние порядки. Но ведь возвращать пришлось бы не одни праздники: вместе с ними вернулись бы и ограничения, о которых предпочли забыть. Кроме того, спор об утраченном рае мешает задать практический вопрос: что именно можно изменить сейчас? Именно поэтому автор сравнивает поклонника прошлого с человеком, который идёт спиной вперёд и не замечает ямы прямо перед собой.
 
-*(173 слова)*
+*(194 слова)*
 
 ### Thème
 #### Solution
 
-Было начало июля. Мама не вернулась домой. Мы немного встревожились. Прежде она всегда предупреждала, если собиралась задержаться. Ближе к вечеру она ушла из магазина, не сказав, куда идёт. Мы позвонили дедушке. У него её не было. Мы уже начали ужинать без неё. Хлопнула входная дверь. Влетела мама, сущая фурия. Мы все сидели за столом. Мария подавала ужин.
+Было начало июля. Мама ещё не вернулась домой. Мы немного волновались. Она всегда предупреждала, если её не будет дома. Ближе к вечеру она ушла из магазина, не сказав, куда идёт. Мы позвонили дедушке. У него её не было. Мы уже начали ужинать без неё. Хлопнула входная дверь. Влетела мама, сущая фурия. Мы все сидели за столом. Мария подавала ужин.
 
 — Поль, в банке не хватает пяти миллионов (…)! Где они?
 
@@ -210,7 +214,7 @@ Lavoro a casa, di fronte al cimitero che, da dietro la tenda, spia le mie finest
 
 — Куда ты их дел?
 
-Когда мама переходила на старые франки, это значило, что что-то стряслось. (…)
+Когда мама снова считала в старых франках, это значило, что что-то стряслось. (…)
 
 — Они мне понадобились.
 
@@ -218,4 +222,4 @@ Lavoro a casa, di fronte al cimitero che, da dietro la tenda, spia le mie finest
 
 ## Bilan
 
-Dans chaque option, les trois productions constituent une copie sur **20 points** : une réponse courte fondée sur le texte, une réponse développée à la question posée et une traduction intégrale du passage littéraire, hors indications et références.
+Dans chaque option, les trois productions constituent une copie sur **20 points** : une réponse courte fondée sur le texte, une réponse développée à la question posée et une traduction intégrale du passage littéraire, hors indications de contexte, titres et références.

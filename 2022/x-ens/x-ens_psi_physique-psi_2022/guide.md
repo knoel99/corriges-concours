@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Physique de la filière PSI du concours X-ENS, session 2022 (épreuve XSR, mercredi 27 avril 2022, 08 h–12 h, durée 4 h, **calculatrice non autorisée** — les applications numériques sont des ordres de grandeur simples). Le sujet « Étude et mesure des séismes » compte 16 pages et **49 questions** en quatre parties :
@@ -15,13 +17,12 @@
 
 Les parties III et IV sont indépendantes des parties I et II — on peut les aborder dans n'importe quel ordre. Données : granite, $E_{gr} \simeq 70$ GPa, $\rho_{gr} \simeq 2500$ kg·m⁻³.
 
-**Difficulté et gestion du temps** : 4 h pour 49 questions, beaucoup de questions courtes (Q1–Q3, Q6–Q8, Q14–Q15, Q24–Q25, Q28–Q29 sont des questions de cours ou des calculs directs) qui rapportent vite des points. Les questions plus longues sont le bilan d'énergie (Q8, Q11), le modèle quasi-statique (Q12–Q13, Q16–Q23), la réfraction sismique (Q30–Q33) et l'asservissement (Q43–Q49). Questions abordables à ne pas manquer : Q6 (célérité), Q10 ($A = 1/(Eh)$), Q20–Q22 ($G$, $L_c$, $\tau_{c\,lim}$), Q25–Q26 (angle limite, onde évanescente), Q28–Q31 (ondes D, R, H, $x_d$), Q37 (fonction de transfert), Q41–Q42 (géophone).
-
-**Limite de la source** : extraction texte sans OCR ; les figures (sismogramme figure 11, schéma-bloc figure 17) sont des images sans texte. Pour Q32 et Q44, la méthode est donnée et les réponses déductibles du texte ; aucune valeur de figure n'est inventée.
+**Difficulté et gestion du temps** : 4 h pour 49 questions, beaucoup de questions courtes (Q1–Q3, Q6–Q7, Q14–Q15, Q24–Q25, Q28–Q29 sont des questions de cours ou des calculs directs) qui rapportent vite des points. Les questions plus longues sont le bilan d'énergie (Q8, Q11), le modèle quasi-statique (Q12–Q13, Q16–Q23), la réfraction sismique (Q30–Q33) et l'asservissement (Q43–Q49). Questions abordables à ne pas manquer : Q6 (célérité), Q10 ($A = 1/(Eh)$), Q20–Q22 ($G$, $L_c$, $\tau_{c\,lim}$), Q25–Q26 (angle limite, onde évanescente), Q28–Q31 (ondes D, R, H, $x_d$), Q37 (fonction de transfert), Q41–Q42 (géophone).
 
 ## Partie I — Ondes mécaniques dans les solides
 
-Cette partie pose le modèle de barre élastique (loi de Hooke) et en dérive l'équation de d'Alembert des ondes de compression, avec son bilan d'énergie. **Rappel de cours** : la contrainte $\sigma = F/S$ et la déformation relative $\Delta L/L$ sont liées par la loi de Hooke $\sigma = E\,\Delta L/L$ ; pour une tranche élémentaire, la déformation locale est $\varepsilon = \partial u/\partial x$ ; le PFD sur un élément de volume $\rho S\,dx$ fournit l'équation d'onde, de célérité $c = \sqrt{E/\rho}$.
+Cette partie pose le modèle de barre élastique (loi de Hooke) et en dérive l'équation de d'Alembert des ondes de compression, avec son bilan d'énergie. **Rappel de cours** : la contrainte $\sigma = F/S$ et la déformation relative $\Delta L/L$ sont liées par la loi de Hooke $\sigma = E\,\Delta L/L$ ; pour une tranche élémentaire, la déformation locale est $\varepsilon = \partial u/\partial x$ ;
+le principe fondamental de la dynamique (PFD) appliqué à une tranche de volume $S\,dx$ et de masse $\rho S\,dx$ fournit l'équation d'onde, de célérité $c = \sqrt{E/\rho}$.
 
 ### Q1
 > [!INDICATION]
@@ -35,7 +36,11 @@ $\Delta L/L$ est sans dimension, donc $[E] = [\sigma] = [F/S]$. Avec $F$ en N et
 
 $$[\sigma] = \frac{\mathrm{N}}{\mathrm{m}^2} = \mathrm{kg\cdot m^{-1}\cdot s^{-2}}$$
 
-$$\boxed{[E] = \mathrm{Pa} = \mathrm{N\cdot m^{-2}} = \mathrm{kg\cdot m^{-1}\cdot s^{-2}}}$$
+$$\boxed{\begin{aligned}
+{[E]}&=\mathrm{Pa}\\
+&=\mathrm{N\cdot m^{-2}}\\
+&=\mathrm{kg\cdot m^{-1}\cdot s^{-2}}
+\end{aligned}}$$
 
 ### Q2
 > [!INDICATION]
@@ -48,10 +53,10 @@ $$\boxed{E \to +\infty \ \text{(rigidité parfaite)}}$$
 
 ### Q3
 > [!INDICATION]
-> Exprimer la longueur déformée de la tranche $[x, x+dx]$ en fonction de $u(x,t)$ et $u(x+dx,t)$, puis faire un développement limité (on rappelle $\partial u/\partial x \ll 1$).
+> Exprimer la longueur déformée de la tranche $[x, x+dx]$ en fonction de $u(x,t)$ et $u(x+dx,t)$, puis faire un développement limité (on rappelle $|\partial u/\partial x| \ll 1$).
 
 #### Solution
-La tranche déformée s'étend de $x+u(x,t)$ à $x+dx+u(x+dx,t)$, soit une longueur $dx + u(x+dx,t)-u(x,t) = dx(1+\partial u/\partial x)$ :
+La tranche déformée s'étend de $x+u(x,t)$ à $x+dx+u(x+dx,t)$, soit, au premier ordre en $dx$, une longueur $dx + u(x+dx,t)-u(x,t) = dx(1+\partial u/\partial x)$ :
 
 $$\boxed{\frac{\Delta(dx)}{dx} = \frac{\partial u}{\partial x}}$$
 
@@ -74,9 +79,16 @@ $$\boxed{\frac{1}{S}\frac{\partial F}{\partial x} = E\,\frac{\partial^2 u}{\part
 > Mettre le résultat sous la forme $\partial^2 u/\partial x^2 - \frac{1}{c_p^2}\partial^2 u/\partial t^2 = 0$ et identifier $c_p$. Comment s'appelle cette équation ?
 
 #### Solution
-$$\rho S\,dx\,\frac{\partial^2 u}{\partial t^2} = F(x+dx,t) - F(x,t) = \frac{\partial F}{\partial x}dx = SE\frac{\partial^2 u}{\partial x^2}dx$$
+$$\begin{aligned}
+\rho S\,dx\,\frac{\partial^2 u}{\partial t^2}&=F(x+dx,t) - F(x,t)\\
+&=\frac{\partial F}{\partial x}dx\\
+&=SE\frac{\partial^2 u}{\partial x^2}dx
+\end{aligned}$$
 
-$$\boxed{\frac{\partial^2 u}{\partial x^2} - \frac{1}{c_p^2}\frac{\partial^2 u}{\partial t^2} = 0 \quad \text{avec} \quad c_p = \sqrt{\frac{E}{\rho}}}$$
+$$\boxed{\begin{aligned}
+\frac{\partial^2 u}{\partial x^2} - \frac{1}{c_p^2}\frac{\partial^2 u}{\partial t^2}&=0\\
+c_p&=\sqrt{\frac{E}{\rho}}
+\end{aligned}}$$
 
 C'est l'**équation de d'Alembert** (équation des ondes 1D).
 
@@ -85,7 +97,7 @@ C'est l'**équation de d'Alembert** (équation des ondes 1D).
 
 ### Q6
 > [!INDICATION]
-> Application numérique de $c_p = \sqrt{E/\rho}$ avec $E = 70$ GPa et $\rho = 2500$ kg·m⁻³ (l'énoncé donne l'indice $7/25 \simeq 0{,}53$).
+> Application numérique de $c_p = \sqrt{E/\rho}$ avec $E = 70$ GPa et $\rho = 2500$ kg·m⁻³ (l'énoncé donne l'indice $\sqrt{7/25} \simeq 0{,}53$).
 
 #### Solution
 $$c_p = \sqrt{\frac{70\times 10^{9}}{2500}} = \sqrt{2{,}8\times 10^{7}}\ \mathrm{m/s}$$
@@ -101,7 +113,7 @@ Onde **longitudinale** : déplacement parallèle à la propagation ; **transvers
 
 ### Q8
 > [!INDICATION]
-> Multiplier l'équation (2) par $\partial u/\partial t$, utiliser l'identité proposée et $c_p^2 = E/\rho$, puis reconnaître des dérivées totales en $t$ et en $x$. Quels termes reconnaît-on ?
+> Multiplier l'équation (2) par $\partial u/\partial t$, utiliser l'identité proposée et $c_p^2 = E/\rho$, puis reconnaître des dérivées partielles de produits en $t$ et en $x$. Quels termes reconnaît-on ?
 
 #### Solution
 $$\frac{\partial^2 u}{\partial x^2}\frac{\partial u}{\partial t} - \frac{\rho}{E}\frac{\partial^2 u}{\partial t^2}\frac{\partial u}{\partial t} = 0$$
@@ -110,16 +122,21 @@ Après multiplication par $E$ et identification (identité de l'énoncé) :
 
 $$\boxed{\frac{\partial}{\partial t}\left[\frac{\rho}{2}\left(\frac{\partial u}{\partial t}\right)^{2} + \frac{E}{2}\left(\frac{\partial u}{\partial x}\right)^{2}\right] = E\,\frac{\partial}{\partial x}\left(\frac{\partial u}{\partial x}\frac{\partial u}{\partial t}\right)}$$
 
-- $\frac{\rho}{2}(\partial u/\partial t)^2$ : énergie volumique **cinétique** ;
-- $\frac{E}{2}(\partial u/\partial x)^2 = \frac{1}{2}\sigma\varepsilon$ : énergie volumique **potentielle élastique** ;
-- $\vec{S} = -E\frac{\partial u}{\partial x}\frac{\partial u}{\partial t}\vec{e_x}$ : **vecteur de Poynting**. Pour une onde progressive $u=f(x-c_p t)$, $S_x = Ec_p(\partial u/\partial x)^2 > 0$ : l'énergie se propage de façon **unidirectionnelle** selon $+\vec{e_x}$.
+- La vitesse locale $\partial_t u$ donne l'énergie volumique **cinétique** $\rho(\partial_t u)^2/2$.
+- Pour la déformation $\varepsilon=\partial_x u$, le travail de déformation par unité de volume $\int_0^\varepsilon E\eta\,d\eta=E\varepsilon^2/2$ est l'énergie volumique **potentielle élastique**.
+- $\vec{S} = -E\frac{\partial u}{\partial x}\frac{\partial u}{\partial t}\vec{e_x}$ : **vecteur de Poynting**. Pour une onde progressive $u=f(x-c_p t)$, $S_x = Ec_p(\partial u/\partial x)^2 \ge 0$ : l'énergie se propage de façon **unidirectionnelle** selon $+\vec{e_x}$.
 
 > [!PIEGE]
-> Ne pas oublier le signe du vecteur de Poynting : c'est $-E u_x u_t$, qui ne devient positif (propagation selon $+x$) que pour une onde progressive vers les $x$ croissants.
+> Vérifier le signe en mettant le bilan sous la forme $\partial_t e + \partial_x S_x = 0$. Pour $u=f(x+c_p t)$, le flux est dirigé vers les $x$ décroissants.
 
 #### Compléments de cours — Partie I
 
-**Barre élastique et onde de compression.** Contrainte $\sigma = F/S$, déformation $\varepsilon = \Delta L/L$ (ou localement $\varepsilon = \partial u/\partial x$) ; loi de Hooke $\sigma = E\varepsilon$, $E$ en Pa. Le PFD sur une tranche donne l'équation de d'Alembert $\partial^2 u/\partial x^2 = \frac{1}{c^2}\partial^2 u/\partial t^2$ avec $c = \sqrt{E/\rho}$ (onde longitudinale, dite P en sismologie). **Bilan d'énergie local** : $\frac{\partial e}{\partial t} + \frac{\partial S_x}{\partial x} = 0$ avec $e = \frac{\rho}{2}u_t^2 + \frac{E}{2}u_x^2$ et $S_x = -E u_x u_t$ ; pour une onde progressive, $S_x = c\,e > 0$. Ordre de grandeur : dans le granite, $c_p \approx 5{,}3$ km/s.
+**Barre élastique et onde de compression.** Contrainte $\sigma = F/S$, déformation $\varepsilon = \Delta L/L$ (ou localement $\varepsilon = \partial u/\partial x$) ; loi de Hooke $\sigma = E\varepsilon$, $E$ en Pa.
+
+Le PFD sur une tranche donne l'équation de d'Alembert $\partial^2 u/\partial x^2 = \frac{1}{c^2}\partial^2 u/\partial t^2$ avec $c = \sqrt{E/\rho}$ (onde longitudinale, dite P en sismologie).
+
+**Bilan d'énergie local** : $\frac{\partial e}{\partial t} + \frac{\partial S_x}{\partial x} = 0$ avec $e = \frac{\rho}{2}u_t^2 + \frac{E}{2}u_x^2$ et $S_x = -E u_x u_t$ ;
+pour une onde progressive vers $+x$, $S_x = c\,e \ge 0$, et vers $-x$, $S_x = -c\,e$. Ordre de grandeur : dans le granite, $c_p \approx 5{,}3$ km/s.
 
 ## Partie II — Mécanisme de génération d'un séisme
 
@@ -127,10 +144,10 @@ $$\boxed{\frac{\partial}{\partial t}\left[\frac{\rho}{2}\left(\frac{\partial u}{
 
 ### Q9
 > [!INDICATION]
-> Sur la tranche $[x,x+dx]$ (volume $hH dx$), lister les forces selon $\vec{e_x}$ : traction nette $hH\,\partial\sigma/\partial x\,dx$, cisaillement au sommet $\tau_c H dx$ selon $+\vec{e_x}$, frottement à l'interface $-\tau_f H dx$. Que deviennent les forces normales ?
+> Quelles faces de la tranche portent les tractions longitudinales et lesquelles portent les cisaillements ? Comparer leurs aires et orienter chaque force comme sur la figure 3.
 
 #### Solution
-Les forces normales ($\sigma_N$ au sommet, $\sigma_R$ du substrat) se compensent selon $\vec{e_z}$ (pas de mouvement vertical). Selon $\vec{e_x}$ :
+Le poids étant négligé dans ce modèle, les forces normales $-\sigma_N H\,dx\,\vec e_z$ et $+\sigma_R H\,dx\,\vec e_z$ se compensent en l'absence d'accélération verticale. Ainsi $\sigma_R=\sigma_N$. Selon $x$, la différence des tractions aux extrémités vaut $hH[\sigma(x+dx,t)-\sigma(x,t)]$. Les deux grandes faces ajoutent $(\tau_c-\tau_f)H\,dx$. On obtient au premier ordre
 
 $$\boxed{\vec{F} = \left[hH\,\frac{\partial \sigma}{\partial x} + H(\tau_c - \tau_f)\right]dx\,\vec{e_x}}$$
 
@@ -156,7 +173,7 @@ $$\boxed{A = \frac{1}{Eh}}$$
 $$\frac{\partial}{\partial t}\left[\frac{\rho}{2}\dot{u}^2 + \frac{E}{2}u_x^2\right] = E\frac{\partial}{\partial x}(u_x u_t) + \frac{\tau_c - \tau_f}{h}u_t$$
 
 - $\frac{\tau_c}{h}u_t$ : puissance volumique **motrice** du cisaillement supérieur ;
-- $-\frac{\tau_f}{h}u_t$ : puissance volumique **résistante** du frottement ; par unité de surface d'interface, $-\tau_f u_t$ est la puissance dissipée par frottement → c'est le terme qui traduit l'**échauffement de l'interface**.
+- $-\frac{\tau_f}{h}u_t$ est la puissance volumique **résistante** du frottement. Par unité de surface, la couche perd la puissance $\tau_f u_t\ge 0$, dissipée en chaleur à l'interface.
 
 **II.B — Modèle quasi-statique de fracture.** On adimensionne l'équation (4) pour faire apparaître la limite quasi-statique, puis on modélise le contact par Coulomb et on fait des bilans d'énergie (travail des cisaillements vs énergie élastique) pour définir le taux de restitution $G$. **Rappel de cours** : adimensionnement (choisir des échelles $\ell$, $T$, $u_0$, $\tau_0$) ; énergie élastique volumique $\frac{1}{2}E\varepsilon^2$ ; frottement de Coulomb.
 
@@ -172,7 +189,10 @@ $$\frac{\ell^2}{T^2 c_p^2}\frac{\partial^2 \tilde{u}}{\partial \tilde{t}^2} = \f
 
 Avec $\frac{\ell^2}{T^2c_p^2} \ll 1$ :
 
-$$\boxed{\frac{\partial^2 \tilde{u}}{\partial \tilde{x}^2} = -K(\tilde{\tau}_c-\tilde{\tau}_f), \quad K = \frac{\tau_0\ell^2}{u_0 E h}}$$
+$$\boxed{\begin{aligned}
+\frac{\partial^2 \tilde{u}}{\partial \tilde{x}^2}&=-K(\tilde{\tau}_c-\tilde{\tau}_f)\\
+K&=\frac{\tau_0\ell^2}{u_0 E h}
+\end{aligned}}$$
 
 ### Q13
 > [!INDICATION]
@@ -188,29 +208,41 @@ $$\boxed{K = \frac{F_{\text{cisaillement}}}{F_{\text{rappel élastique}}}}$$
 > Adapter Coulomb ($\|T\| = f\|N\|$) par unité de surface d'interface : $N = \sigma_N$ ; le frottement s'oppose au glissement.
 
 #### Solution
-En glissement :
+La réaction du substrat est $-\tau_f\,\vec e_x$ par unité de surface. En glissement, elle s'oppose à la vitesse $\partial_t u\,\vec e_x$ et sa norme vaut $f\sigma_R=f\sigma_N$ d'après Q9. Ainsi
 
-$$\boxed{\tau_f = \tau_r = f\,\sigma_N}$$
+$$\boxed{\tau_f=\tau_r\,\operatorname{sgn}(\partial_t u)}$$
 
-($\tau_f$ positif selon $-\vec{e_x}$, sens opposé au glissement de la couche).
+Pour le glissement vers $+x$ représenté sur la figure 4, on a donc $\tau_f=\tau_r=f\sigma_N$.
 
 ### Q15
 > [!INDICATION]
 > Non-glissement = la couche reste collée : quelle condition sur $u$ ? Puis lire $\tau_f$ dans l'équation (7).
 
 #### Solution
-Non-glissement : $u(x,t) = 0$. L'équation (7) donne alors :
+L'adhérence au substrat fixe impose $\partial_t u=0$. Dans la zone qui n'a jamais glissé depuis l'état non déformé, on en déduit $u(x,t)=0$. La courbure y est nulle, donc (7) donne
 
-$$\boxed{\tau_f = \tau_c \quad (\text{frottement statique, } |\tau_f|\le\tau_r)}$$
+$$\boxed{\tau_f=Eh\,\partial_x^2 u+\tau_c=\tau_c.}$$
+
+Avec un unique seuil de Coulomb, l'adhérence exigerait $|\tau_c|\le\tau_r$. Pour la suite, le profil de la figure 6 suppose $\tau_c>\tau_r$ et des bords bloqués. Ce modèle de fracture suppose donc que les microcontacts intacts résistent à un cisaillement supérieur au frottement résiduel $\tau_r$ de la zone rompue.
 
 ### Q16
 > [!INDICATION]
-> Dans la zone glissée $[ -\ell_g,\ell_g]$, $\tau_f = \tau_r$ et $\tau_c$ est uniforme : résoudre $\partial^2 u/\partial x^2 = (\tau_r-\tau_c)/(Eh)$ avec la symétrie $u_x(0)=0$ et le raccordement $u=0$ en $\pm\ell_g$.
+> Résoudre (7) séparément dans chaque zone. Quel est l'effet de la symétrie au centre ? Quelle valeur de $u$ impose la continuité aux deux extrémités de la zone glissée ?
 
 #### Solution
-$$\frac{\partial^2 u}{\partial x^2} = -\frac{\tau_c-\tau_r}{Eh} \ \Rightarrow\ u_x = -\frac{(\tau_c-\tau_r)x}{Eh}$$
+Dans la zone glissée, $\tau_f=\tau_r$. Par symétrie $u_x(0)=0$, donc
 
-$$\boxed{u(x) = \frac{(\tau_c-\tau_r)(\ell_g^2-x^2)}{2Eh} \ \ (|x|\le\ell_g), \qquad u(x)=0 \ \ (|x|>\ell_g)}$$
+$$\begin{aligned}
+\frac{\partial^2 u}{\partial x^2}&=-\frac{\tau_c-\tau_r}{Eh},\\
+u_x&=-\frac{(\tau_c-\tau_r)x}{Eh}.
+\end{aligned}$$
+
+Une seconde intégration avec $u(\pm\ell_g)=0$ par continuité avec la zone restée fixe donne
+
+$$\boxed{u(x)=\begin{cases}
+\dfrac{(\tau_c-\tau_r)(\ell_g^2-x^2)}{2Eh} & |x|\le\ell_g,\\
+0 & |x|>\ell_g.
+\end{cases}}$$
 
 Profil parabolique, glissement maximal $u(0) = \frac{(\tau_c-\tau_r)\ell_g^2}{2Eh}$.
 
@@ -227,10 +259,15 @@ Sans glissement $E_e = 0$ : la zone glissée correspond à un **gain** d'énergi
 
 ### Q18
 > [!INDICATION]
-> Travail des cisaillements, par unité de surface de chaque face : $(\tau_c-\tau_f)u$ ; intégrer sur la largeur $H$ et la longueur de la couche.
+> Calculer séparément le travail des deux forces tangentielles sur l'aire $H\,dx$. Sur quel intervalle le déplacement est-il non nul ?
 
 #### Solution
-$$W_{cis} = H\int_0^L (\tau_c-\tau_f)u\,dx = H(\tau_c-\tau_r)\int_{-\ell_g}^{\ell_g}u\,dx$$
+Pour un glissement monotone vers $+x$, les travaux par unité de surface sont $\tau_c u$ sur la face supérieure et $-\tau_r u$ sur la face inférieure. Seule la zone glissée contribue. Avec l'origine de la figure 6, on obtient
+
+$$\begin{aligned}
+W_{cis}&=H(\tau_c-\tau_r)\int_{-\ell_g}^{\ell_g}u(x)\,dx\\
+&=\frac{H(\tau_c-\tau_r)^2}{2Eh}\int_{-\ell_g}^{\ell_g}(\ell_g^2-x^2)\,dx.
+\end{aligned}$$
 
 $$\boxed{W_{cis} = \frac{2H(\tau_c-\tau_r)^2\ell_g^3}{3Eh} = 2E_e}$$
 
@@ -241,7 +278,10 @@ $$\boxed{W_{cis} = \frac{2H(\tau_c-\tau_r)^2\ell_g^3}{3Eh} = 2E_e}$$
 #### Solution
 Avec $L_g = 2\ell_g$ : $W_{cis} = \frac{H(\tau_c-\tau_r)^2}{12Eh}L_g^3$, $E_e = W_{cis}/2$, donc :
 
-$$\frac{dW_{cis}}{d(2\ell_g)} = \frac{H(\tau_c-\tau_r)^2\ell_g^2}{Eh}, \qquad \frac{dE_e}{d(2\ell_g)} = \frac{H(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$$
+$$\begin{aligned}
+\frac{dW_{cis}}{d(2\ell_g)}&=\frac{H(\tau_c-\tau_r)^2\ell_g^2}{Eh}\\
+\frac{dE_e}{d(2\ell_g)}&=\frac{H(\tau_c-\tau_r)^2\ell_g^2}{2Eh}
+\end{aligned}$$
 
 Le travail croît **deux fois plus vite** que l'énergie stockée : il apparaît un **surplus d'énergie** $\frac{1}{H}\frac{d(W_{cis}-E_e)}{d(2\ell_g)} = \frac{(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$.
 
@@ -256,9 +296,11 @@ Cette énergie accumulée sert à **rompre les micro-contacts** de l'interface (
 
 ### Q21
 > [!INDICATION]
-> La progression de la zone glissante exige que l'énergie restituée couvre le coût de fracture $G_c$.
+> Pour une même surface nouvellement rompue, comparer l'énergie disponible et le coût de rupture.
 
 #### Solution
+Pour une aire nouvelle $dS=2H\,d\ell_g$, l'énergie disponible $G\,dS$ doit au moins couvrir le coût $G_c\,dS$. Le seuil de progression est donc donné par
+
 $$\boxed{G(2\ell_g) \ge G_c}$$
 
 ### Q22
@@ -266,7 +308,7 @@ $$\boxed{G(2\ell_g) \ge G_c}$$
 > Écrire l'égalité $G = G_c$ et isoler la taille limite $L_c$ (à $\tau_c$ fixée), puis le seuil $\tau_{c\,lim}$ (à $2\ell_g$ fixée).
 
 #### Solution
-Avec $G(2\ell_g) = \frac{(\tau_c-\tau_r)^2(2\ell_g)^2}{8Eh} = G_c$ :
+Pour $\tau_c>\tau_r$, avec $G(2\ell_g) = \frac{(\tau_c-\tau_r)^2(2\ell_g)^2}{8Eh} = G_c$ :
 
 $$\boxed{L_c = \frac{2\sqrt{2EhG_c}}{\tau_c-\tau_r}}$$
 
@@ -279,14 +321,21 @@ $$\boxed{\tau_{c\,lim} = \tau_r + \frac{\sqrt{2EhG_c}}{\ell_g}}$$
 #### Solution
 $$\frac{dG}{d(2\ell_g)} = \frac{(\tau_c-\tau_r)^2(2\ell_g)}{4Eh} > 0$$
 
-$G$ croît avec la taille : la croissance est **instable**. Si $G > G_c$, la zone glissante s'étend spontanément (fracture instable = séisme). Le surplus $G - G_c$, non stocké élastiquement, devient **énergie cinétique** de la couche (et chaleur à l'interface) : oui, l'énergie cinétique volumique augmente — c'est la rupture dynamique (l'inertie est négligée dans le modèle quasi-statique lui-même).
+$G$ croît avec la taille : la croissance est **instable**. Si $G > G_c$, la zone glissante s'étend spontanément (fracture instable = séisme). Pour une surface rompue $dS=2H\,d\ell_g$, il reste l'énergie $(G-G_c)\,dS$ après rupture des microcontacts. En l'absence d'autres pertes, ce surplus alimente l'**énergie cinétique** de la couche. La densité $\rho(\partial_t u)^2/2$ augmente là où la couche se met en mouvement. Cette accélération marque la sortie du régime quasi-statique, qui ne permet pas de calculer la vitesse de rupture.
 
 > [!PIEGE]
 > « Instable » signifie ici que $G$ croît avec la taille de la fissure : une fois le seuil franchi, plus rien n'arrête la croissance dans ce modèle.
 
 #### Compléments de cours — Partie II
 
-**Couche cisaillée et équation avec source.** Pour une couche d'épaisseur $h$ (petite devant les autres dimensions), le PFD sur une tranche donne $\rho h\,u_{tt} = Eh\,u_{xx} + (\tau_c - \tau_f)$, soit l'équation (4) avec $A = 1/(Eh)$. Le bilan d'énergie fait apparaître la puissance volumique des cisaillements $\frac{\tau_c-\tau_f}{h}u_t$ ; le terme $-\tau_f u_t$ (par unité de surface d'interface) est la puissance dissipée (échauffement). **Adimensionnement** : avec les échelles $\ell$, $T$, $u_0$, $\tau_0$, le rapport sans dimension $K = \frac{\tau_0\ell^2}{u_0Eh}$ compare force de cisaillement et force de rappel élastique ; si $\ell/T \ll c_p$, on est en régime quasi-statique ($u_{xx} = -(\tau_f-\tau_c)/(Eh)$, équation (7)). **Frottement de Coulomb** : en glissement $\tau_f = \tau_r = f\sigma_N$ ; sinon $u = 0$ et $\tau_f = \tau_c$ (statique). **Bilan énergétique de la fracture** : profil parabolique $u = \frac{(\tau_c-\tau_r)(\ell_g^2-x^2)}{2Eh}$ dans la zone glissée, $E_e = \frac{H(\tau_c-\tau_r)^2\ell_g^3}{3Eh}$, $W_{cis} = 2E_e$, d'où $G(2\ell_g) = \frac{(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$ : taux de restitution d'énergie surfacique, croissant avec la taille de la zone (instable), comparé au coût de fracture $G_c$.
+**Couche cisaillée et équation avec source.** Pour une couche d'épaisseur $h$ (petite devant les autres dimensions), le PFD sur une tranche donne $\rho h\,u_{tt} = Eh\,u_{xx} + (\tau_c - \tau_f)$, soit l'équation (4) avec $A = 1/(Eh)$. Le bilan d'énergie fait apparaître la puissance volumique des cisaillements $\frac{\tau_c-\tau_f}{h}u_t$ ; la puissance mécanique surfacique $-\tau_f u_t$ est l'opposé de la puissance dissipée en chaleur.
+
+**Adimensionnement** : avec les échelles $\ell$, $T$, $u_0$, $\tau_0$, le rapport sans dimension $K = \frac{\tau_0\ell^2}{u_0Eh}$ compare force de cisaillement et force de rappel élastique ;
+si $\ell/T \ll c_p$, on est en régime quasi-statique ($u_{xx} = (\tau_f-\tau_c)/(Eh)$, équation (7)).
+
+**Frottement de Coulomb** : pour le glissement vers $+x$, $\tau_f = \tau_r = f\sigma_N$. Dans la zone restée immobile, $u = 0$ et $\tau_f = \tau_c$.
+
+**Bilan énergétique de la fracture** : profil parabolique $u = \frac{(\tau_c-\tau_r)(\ell_g^2-x^2)}{2Eh}$ dans la zone glissée, $E_e = \frac{H(\tau_c-\tau_r)^2\ell_g^3}{3Eh}$, $W_{cis} = 2E_e$, d'où $G(2\ell_g) = \frac{(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$ : taux de restitution d'énergie surfacique, croissant avec la taille de la zone (instable), comparé au coût de fracture $G_c$.
 
 ## Partie III — Propagation d'ondes sismiques
 
@@ -294,10 +343,18 @@ $G$ croît avec la taille : la croissance est **instable**. Si $G > G_c$, la zon
 
 ### Q24
 > [!INDICATION]
-> Plan d'incidence = plan du vecteur d'onde incident et de la normale. L'égalité des composantes tangentielles $k_{ix}=k_{rx}=k_{tx}=k_x$ vient de la continuité de la phase en $z=0$. Exprimer $k_x$ avec $\omega$, $\sin i_1$, $c_{p1}$, et en déduire les deux lois.
+> Repérer la normale et le rayon incident. Pour chacun des trois vecteurs d'onde, projeter sur l'interface en utilisant le module $\omega/c$ propre au milieu.
 
 #### Solution
-Première loi : les trois rayons sont dans le plan d'incidence $(O,\vec{e_x},\vec{e_z})$. Seconde loi : réflexion $r=i_1$ ; transmission :
+Le plan d'incidence est défini par le rayon incident et la normale au point d'incidence. D'après la première loi de Descartes, les rayons réfléchi et transmis appartiennent aussi à ce plan, ici $(O,\vec{e_x},\vec{e_z})$. Les projections tangentielles vérifient
+
+$$\begin{aligned}
+k_x&=\frac{\omega}{c_{p1}}\sin i_1\\
+&=\frac{\omega}{c_{p1}}\sin r\\
+&=\frac{\omega}{c_{p2}}\sin i_2.
+\end{aligned}$$
+
+On en déduit $r=i_1$ pour la réflexion et, pour la transmission,
 
 $$\frac{\sin i_1}{c_{p1}} = \frac{\sin i_2}{c_{p2}}$$
 
@@ -305,14 +362,19 @@ $$\boxed{k_x = \frac{\omega}{c_{p1}}\sin i_1}$$
 
 ### Q25
 > [!INDICATION]
-> Avec $c_{p1}<c_{p2}$, $\sin i_2 = (c_{p2}/c_{p1})\sin i_1$ atteint 1 pour quel angle ?
+> Quelle est la plus grande valeur possible de $\sin i_2$ pour un rayon transmis qui se propage dans le milieu 2 ?
 
 #### Solution
-$$\boxed{\sin i_\ell = \frac{c_{p1}}{c_{p2}}, \quad i_\ell = \arcsin\frac{c_{p1}}{c_{p2}}}$$
+D'après Q24, $\sin i_2=(c_{p2}/c_{p1})\sin i_1$. Comme $c_{p2}>c_{p1}$, la transmission devient rasante pour
+
+$$\boxed{\begin{aligned}
+\sin i_\ell&=\frac{c_{p1}}{c_{p2}}\\
+i_\ell&=\arcsin\frac{c_{p1}}{c_{p2}}
+\end{aligned}}$$
 
 ### Q26
 > [!INDICATION]
-> Au-delà de $i_\ell$, $\cos i_2$ devient imaginaire pur : calculer $k_{tz} = \sqrt{k_t^2-k_x^2} = j/\delta$ et exprimer $\delta$ avec $\sin i_\ell$. Quelle est la structure de l'onde transmise, sa direction et sa vitesse de propagation ?
+> Exprimer $k_{tz}^2$ à partir de $k_x$ et de la célérité dans le milieu 2. Avec la convention temporelle du sujet, laquelle des deux racines évite une divergence quand $z\to+\infty$ ?
 
 > [!INDICATION]
 > Onde réfléchie : $k_{rz} = -k_{iz}$.
@@ -320,20 +382,37 @@ $$\boxed{\sin i_\ell = \frac{c_{p1}}{c_{p2}}, \quad i_\ell = \arcsin\frac{c_{p1}
 #### Solution
 $$\boxed{\vec{k_r} = \frac{\omega}{c_{p1}}(\sin i_1\,\vec{e_x} - \cos i_1\,\vec{e_z})}$$
 
-$$\boxed{\delta = \frac{c_{p1}}{\omega\sqrt{\sin^2 i_1 - \sin^2 i_\ell}} \ \text{(m)}, \qquad k_{tz} = \frac{j}{\delta}}$$
+Pour $i_1>i_\ell$, la relation de dispersion donne
+
+$$\begin{aligned}
+k_{tz}^2&=\frac{\omega^2}{c_{p2}^2}-k_x^2\\
+&=-\frac{\omega^2}{c_{p2}^2}\frac{\sin^2 i_1-\sin^2 i_\ell}{\sin^2 i_\ell}<0.
+\end{aligned}$$
+
+Le facteur spatial $e^{-j k_{tz}z}$ doit décroître pour $z>0$. On retient donc la racine de partie imaginaire négative,
+
+$$\boxed{k_{tz}=-\frac{j}{\delta}}$$
+
+où la profondeur de pénétration est une longueur,
+
+$$\boxed{\delta=\frac{c_{p2}\sin i_\ell}{\omega\sqrt{\sin^2 i_1-\sin^2 i_\ell}}.}$$
 
 $$\vec{u_t} = U_{t0}e^{-z/\delta}e^{j(\omega t - k_x x)}\vec{e_x}$$
 
 Onde **évanescente** polarisée selon $\vec{e_x}$, décroissant sur la profondeur $\delta$, se propageant selon $+\vec{e_x}$ à la vitesse de phase :
 
-$$\boxed{v_\varphi = \frac{\omega}{k_x} = \frac{c_{p1}}{\sin i_1}}$$
+$$\boxed{v_\varphi = \frac{\omega}{k_x} = \frac{c_{p1}}{\sin i_1}<c_{p2}}$$
 
 ### Q27
 > [!INDICATION]
 > À l'incidence limite, la perturbation de l'interface avance à $v = c_{p2} = c_{p1}/\sin i_\ell$ ; en $dt$ elle émet un cercle de rayon $c_{p1}dt$. Le front de Mach est tangent à ces cercles : quel sinus obtient-on ?
 
 #### Solution
-$$\boxed{\sin\theta_c = \frac{c_{p1}dt}{v\,dt} = \frac{c_{p1}}{c_{p2}} = \sin i_\ell}$$
+$$\boxed{\begin{aligned}
+\sin\theta_c&=\frac{c_{p1}dt}{v\,dt}\\
+&=\frac{c_{p1}}{c_{p2}}\\
+&=\sin i_\ell
+\end{aligned}}$$
 
 Sur le schéma (triangle rectangle d'hypoténuse $v\,dt$ et de côté opposé $c_{p1}dt$), la normale au cône — direction de l'onde ré-émise — fait avec la normale à l'interface le même angle que le front avec l'interface : $\theta_c = i_\ell$.
 
@@ -348,23 +427,35 @@ $$\boxed{T_D(x) = \frac{x}{c_1}}$$
 
 ### Q29
 > [!INDICATION]
-> Trajet réfléchi symétrique : deux fois $\sqrt{h^2+(x/2)^2}$ à la vitesse $c_1$. Lire les valeurs en $x=0$ et la limite $x\to\infty$.
+> Où est le point de réflexion par symétrie ? Calculer les deux longueurs du trajet puis étudier la différence avec le temps de l'onde directe.
 
 #### Solution
+Les angles d'incidence et de réflexion sont égaux. Le point de réflexion a donc pour abscisse $x/2$. Chaque trajet oblique a pour longueur $\sqrt{h^2+(x/2)^2}$, d'où
+
 $$\boxed{T_R(x) = \frac{\sqrt{x^2+4h^2}}{c_1}}$$
 
-$T_R(0) = \frac{2h}{c_1}$ ; pour $x\to\infty$, $T_R(x)\sim \frac{x}{c_1}$ (asymptote = onde directe).
+On a $T_R(0)=2h/c_1$. Pour étudier la différence avec $T_D$, on multiplie par la quantité conjuguée,
+
+$$T_R(x)-T_D(x)=\frac{4h^2}{c_1(\sqrt{x^2+4h^2}+x)}\xrightarrow[x\to\infty]{}0.$$
+
+La droite de l'onde directe est donc asymptote à l'hyperbole.
 
 ### Q30
 > [!INDICATION]
 > À l'incidence limite, le rayon longe l'interface à $c_2$ : écrire le temps des deux branches inclinées (angle $i_\ell$) plus le segment horizontal restant, et simplifier avec $\sin i_\ell = c_1/c_2$. Condition d'existence sur $x$ ?
 
 #### Solution
+D'après Q27, la perturbation qui longe l'interface à $c_2$ réémet vers le récepteur sous l'angle $i_\ell$. Les deux branches obliques ont chacune pour longueur $h/\cos i_\ell$ et pour projection horizontale $h\tan i_\ell$. Il reste donc la distance $x-2h\tan i_\ell$ à parcourir sur l'interface, d'où
+
 $$T_H(x) = \frac{x-2h\tan i_\ell}{c_2} + \frac{2h}{c_1\cos i_\ell}$$
 
-$$\boxed{T_H(x) = \frac{x}{c_2} + \tau_1, \quad \tau_1 = \frac{2h\cos i_\ell}{c_1} = \frac{2h}{c_1}\sqrt{1-\frac{c_1^2}{c_2^2}}}$$
+$$\boxed{\begin{aligned}
+T_H(x)&=\frac{x}{c_2} + \tau_1\\
+\tau_1&=\frac{2h\cos i_\ell}{c_1}\\
+&=\frac{2h}{c_1}\sqrt{1-\frac{c_1^2}{c_2^2}}
+\end{aligned}}$$
 
-Condition : $x \ge 2h\tan i_\ell$ :
+Le trajet existe si la distance parcourue sur l'interface est positive ou nulle, soit $x\ge 2h\tan i_\ell$. Ainsi
 
 $$\boxed{x \ge \frac{2hc_1}{\sqrt{c_2^2-c_1^2}}}$$
 
@@ -373,47 +464,144 @@ $$\boxed{x \ge \frac{2hc_1}{\sqrt{c_2^2-c_1^2}}}$$
 > Tracer les trois courbes (deux droites et une hyperbole). Où se coupent $T_D$ et $T_H$ ? Quelle est la forme de la courbe des premières arrivées ?
 
 #### Solution
-$T_D$ : droite de pente $1/c_1$ ; $T_H$ : droite de pente $1/c_2 < 1/c_1$, ordonnée à l'origine $\tau_1$ ; $T_R$ : hyperbole au-dessus. Crossover $T_H(x_d) = T_D(x_d)$ :
+$T_D$ est une droite de pente $1/c_1$ passant par l'origine. L'hyperbole $T_R$ part de $2h/c_1$ et tend vers cette droite par au-dessus.
+
+La demi-droite $T_H$ a pour pente $1/c_2<1/c_1$ et pour ordonnée à l'origine extrapolée $\tau_1$. On cherche l'intersection $T_H(x_d)=T_D(x_d)$.
 
 $$\boxed{x_d = \frac{\tau_1}{\frac{1}{c_1}-\frac{1}{c_2}} = 2h\sqrt{\frac{c_2+c_1}{c_2-c_1}}}$$
+
+La branche H commence en $P$ d'abscisse $x_e=2h\tan i_\ell$. Elle y est tangente à R puisque $T_H(x_e)=T_R(x_e)$ et $T_R'(x_e)=1/c_2$. Elle coupe D en $C$ d'abscisse $x_d>x_e$.
+
+```text
+T ↑                                       R   D
+  │                                       ... /
+  │                                    ... ///
+  │                                 ...  //
+  │                              ...  ///
+  │                           ...   //          H
+  │                        ...   ///       +++++
+  │                     ...    //   +++++++
+  │                 ....     /C+++++
+  │             ....   ++++++/
+  │          ... ++++++   ///
+  │    ...P++++++       //
+  │....              ///
+  │               ///
+  │             //
+  │          ///
+  │        //
+  │     ///
+  │   //
+  │ //
+  O──────────────────────────────────────────────→ x
+```
 
 Au-delà de $x_d$, l'onde H arrive la première. La courbe des premiers temps d'arrivée est une **courbe brisée** à deux segments (D puis H) ; l'onde réfléchie n'y participe jamais.
 
 ### Q32
 > [!INDICATION]
-> Sur le sismogramme (figure 11, image non OCR-isée), les premières arrivées forment deux segments de droite : inverses des pentes = $c_1$, $c_2$ ; ordonnée à l'origine = $\tau_1$ ; intersection = $x_d$. En déduire $h$ et vérifier la cohérence avec $x_d$. Qu'est-ce qui limite la portée en profondeur ?
+> Repérer les axes de la figure 11 et relever les couples distance–temps indiqués par les flèches. Ajuster deux droites et comparer leurs pentes à celles du tracé de Q31. À quelle condition sur la longueur du dispositif peut-on observer le changement de pente ?
 
 #### Solution
-Méthode : $c_1 = 1/\text{pente}_1$, $c_2 = 1/\text{pente}_2$, puis :
+Sur la figure 11, le temps $t$ est en abscisse et la distance $x$ croît vers le bas. On lit approximativement les premières arrivées suivantes.
 
-$$h = \frac{\tau_1 c_1}{2\cos i_\ell} = \frac{\tau_1 c_1}{2\sqrt{1-(c_1/c_2)^2}}, \qquad x_d = 2h\sqrt{\frac{c_2+c_1}{c_2-c_1}}$$
+$$\begin{array}{c|rrrrr}
+x\ (\mathrm{m})&5&14&20&26&38\\
+t\ (\mathrm{ms})&11&29&40&42&46
+\end{array}$$
 
-résultats conformes à Q31 (deux couches). **Les valeurs numériques se lisent sur la figure 11 (image non OCR-isée) et ne sont pas déductibles du texte seul.** Portée limitée en profondeur par l'atténuation géométrique ($\sim 1/r$), l'absorption intrinsèque, l'énergie finie de la source et le bruit ambiant.
+Les flèches suivent deux branches presque rectilignes. La seconde est plus raide sur ce tracé de $x$ en fonction de $t$, donc plus rapide, comme prévu pour le passage de D à H en Q31. La première droite passe approximativement par l'origine. Les pentes $\Delta x/\Delta t$ donnent
+
+$$\begin{aligned}
+c_1&\simeq\frac{20}{40\times10^{-3}}\ \mathrm{m/s}\simeq 500\ \mathrm{m/s},\\
+c_2&\simeq\frac{38-20}{(46-40)\times10^{-3}}\ \mathrm{m/s}\simeq 3\,000\ \mathrm{m/s}.
+\end{aligned}$$
+
+Les droites se coupent vers $\boxed{x_d\simeq 20\ \mathrm{m}}$ à $t_d\simeq40\ \mathrm{ms}$. En extrapolant la seconde branche jusqu'à $x=0$, on trouve
+
+$$\begin{aligned}
+\tau_1&\simeq t_d-x_d/c_2\simeq 33\ \mathrm{ms},\\
+h&=\frac{\tau_1 c_1}{2\sqrt{1-(c_1/c_2)^2}}\simeq\boxed{8{,}5\ \mathrm{m}}.
+\end{aligned}$$
+
+L'estimation de $c_2$ est la moins précise car l'écart lu n'est que de $6\ \mathrm{ms}$. À vitesses fixées, $x_d$ croît proportionnellement à $h$. Il faut donc disposer de récepteurs assez éloignés pour dépasser $x_d$. La divergence des ondes et l'absorption réduisent aussi le signal, qui peut devenir indiscernable du bruit.
 
 ### Q33
 > [!INDICATION]
-> Lister les trajets (direct, réfléchis, réfractés sur 1/2 et sur 2/3). Pour l'onde de tête sur 2/3, écrire Snell-Descartes sur les deux interfaces : $\sin\theta_1/c_1 = \sin i_\ell(2/3)/c_3$ avec $\sin i_\ell(2/3) = c_2/c_3$.
+> Recenser d'abord les trajets qui peuvent remonter vers le récepteur. Pour l'onde longeant l'interface 2/3, suivre le rapport $\sin i/c$ depuis le premier milieu jusqu'au rayon rasant dans le troisième.
 
 > [!INDICATION]
-> Temps d'arrivée = segment horizontal à $c_3$ + deux temps de traversée oblique des couches 1 et 2. Tracer les trois droites et la courbe des premières arrivées.
+> Retrancher de $x$ toutes les projections horizontales des trajets obliques pour obtenir la distance parcourue à $c_3$. Sur quelle portion de chaque droite l'onde arrive-t-elle la première ?
 
 #### Solution
-$$\boxed{\sin\theta_1 = \frac{c_1}{c_3}, \quad \theta_1 = \arcsin\frac{c_1}{c_3}}$$
+Outre l'onde directe D et les réflexions sur 1/2 et 2/3, il existe deux ondes de tête, H12 le long de 1/2 et H23 le long de 2/3. Pour H23, on note $i_2=i_\ell(2/3)$ l'angle dans la deuxième couche. La réfraction est rasante dans le troisième milieu. La loi de Snell-Descartes aux deux interfaces donne
+
+$$\frac{\sin\theta_1}{c_1}=\frac{\sin i_2}{c_2}=\frac{1}{c_3}.$$
+
+$$\boxed{\begin{aligned}
+\sin\theta_1&=\frac{c_1}{c_3}\\
+\theta_1&=\arcsin\frac{c_1}{c_3}
+\end{aligned}}$$
+
+Les traversées obliques aller et retour occupent la distance horizontale $a=2(h_1\tan\theta_1+h_2\tan i_2)$. Pour $x\ge a$, le segment restant a pour longueur $x-a$, donc
+
+$$T_{H,23}(x)=\frac{2h_1}{c_1\cos\theta_1}+\frac{2h_2}{c_2\cos i_2}+\frac{x-a}{c_3}.$$
+
+En utilisant $\sin\theta_1=c_1/c_3$ et $\sin i_2=c_2/c_3$, il vient
 
 $$\boxed{T_{H,23}(x) = \frac{x}{c_3} + \frac{2h_1\cos\theta_1}{c_1} + \frac{2h_2\cos i_\ell(2/3)}{c_2}}$$
 
-Graphique : droites de pentes $1/c_1 > 1/c_2 > 1/c_3$ plus hyperboles de réflexion ; premières arrivées = ligne brisée enveloppe (D, H12, H23). Elle donne les vitesses (inverses des pentes) et les épaisseurs (ordonnées à l'origine) : la structure en couches du sous-sol.
+Pour H12, la Q30 s'applique avec $h=h_1$. Le tracé suivant montre le cas où chaque branche arrive la première sur un intervalle. Les symboles `/`, `+` et `o` représentent respectivement D, H12 et H23. Les deux changements de pente des premières arrivées sont marqués par A et B.
+
+```text
+T ↑
+  │                          //             +++      oooo
+  │                         /             ++   oooooo
+  │                        /           +++ooooo
+  │                      //         ++Booo
+  │                     /      ooooo++
+  │                    /  ooooo+++
+  │                  /oooo  +++
+  │            ooooo/     ++
+  │                /   +++
+  │              // +++
+  │             / ++
+  │            A++
+  │         +++
+  │       ++/
+  │    +++ /
+  │      //
+  │     /
+  │    /
+  │  //
+  │ /
+  O─────────────────────────────────────────────────────→ x
+```
+
+L'enveloppe inférieure donne les premières arrivées. Les pentes $1/c_1$, $1/c_2$ et $1/c_3$ donnent les vitesses. L'ordonnée extrapolée de H12 fournit $h_1$ par Q30. Celle de H23 permet ensuite d'isoler $h_2$ dans la formule précédente. Si le croisement D–H12 ne précède pas le croisement H12–H23, la branche H12 n'apparaît pas sur l'enveloppe. Une couche intermédiaire trop mince peut donc échapper à cette mesure.
 
 ### Q34
 > [!INDICATION]
-> Si $c_2 < c_1$, que vaut $\sin i_\ell(1/2) = c_1/c_2$ ? Y a-t-il une onde de tête sur 1/2 ? Que deviennent les rayons dans la couche 2 (réflexion totale en 2/3) ?
+> Tester séparément les conditions d'incidence limite aux deux interfaces. Quelles pentes subsistent sur la courbe des premières arrivées ?
 
 #### Solution
-$\sin i_\ell(1/2) = c_1/c_2 > 1$ : **pas d'incidence limite** à l'interface 1/2, donc pas d'onde de tête sur 1/2. Les rayons transmis dans la couche 2 sont rabattus vers la normale et subissent une réflexion totale à l'interface 2/3 : la couche 2 piège l'énergie (guide d'onde). Il reste l'onde directe, les réflexions, et éventuellement l'onde de tête sur 2/3 ($\sin\theta_1 = c_1/c_3 < 1$) mais affaiblie. **Limites principales** : vitesses croissantes exigées avec la profondeur ; couche de basse vitesse « aveugle » ; zones d'ombre dans le sismogramme.
+Avec $c_2<c_1<c_3$, l'égalité $\sin i_\ell(1/2)=c_1/c_2$ est impossible. Il n'y a donc **pas d'onde de tête sur 1/2**. Le rayon transmis dans la couche lente se rapproche de la normale.
+
+À l'interface 2/3, l'incidence est critique pour $\sin\theta_1=c_1/c_3$, d'après Q33. En dessous de ce seuil il y a transmission dans le milieu 3, au seuil il existe une onde H23, et au-dessus il y a réflexion totale dans le modèle du sujet. L'onde directe et les réflexions restent possibles.
+
+Les premières arrivées passent de D à H23. Leurs pentes donnent $c_1$ et $c_3$, mais le retard de H23 dépend à la fois de $c_2$, $h_1$ et $h_2$. **La couche lente est invisible sur la courbe des premières arrivées** au sens où aucune branche ne donne sa vitesse. Les seules premières arrivées ne permettent donc pas de reconstituer les trois milieux.
 
 #### Compléments de cours — Partie III
 
-**Snell-Descartes pour les ondes sismiques.** À une interface plane entre deux solides, la continuité de la phase impose $k_{ix}=k_{rx}=k_{tx}=k_x$ (loi de la réflexion $r=i_1$ ; loi de la réfraction $\sin i_1/c_{p1} = \sin i_2/c_{p2}$). Si $c_{p1}<c_{p2}$, angle limite $\sin i_\ell = c_{p1}/c_{p2}$ ; au-delà, $k_{tz}=j/\delta$ et l'onde transmise est évanescente ($e^{-z/\delta}$), se propageant parallèlement à l'interface à $v_\varphi = c_{p1}/\sin i_1$ — d'où le cône de Mach $\sin\theta_c = c_{p1}/c_{p2}$. **Réfraction sismique** (couche $h$ de vitesse $c_1$ sur demi-espace $c_2>c_1$) : $T_D = x/c_1$ ; $T_R = \sqrt{x^2+4h^2}/c_1$ ; $T_H = x/c_2 + 2h\cos i_\ell/c_1$ (existe pour $x \ge 2h\tan i_\ell$) ; crossover $x_d = 2h\sqrt{(c_2+c_1)/(c_2-c_1)}$ ; premières arrivées = ligne brisée D puis H. La pente des segments donne les vitesses, l'ordonnée à l'origine donne les épaisseurs. Multicouche : onde de tête sur l'interface $i/i+1$ si $\sin\theta_1 = c_1/c_{i+1} \le 1$. **Piège** : une couche de basse vitesse ($c_2<c_1$) ne produit aucune onde de tête à son toit et aveugle la méthode.
+**Snell-Descartes pour les ondes sismiques.** À une interface plane entre deux solides, la continuité de la phase impose $k_{ix}=k_{rx}=k_{tx}=k_x$ (loi de la réflexion $r=i_1$ ; loi de la réfraction $\sin i_1/c_{p1} = \sin i_2/c_{p2}$).
+
+Si $c_{p1}<c_{p2}$, angle limite $\sin i_\ell = c_{p1}/c_{p2}$ ; au-delà, $k_{tz}=-j/\delta$ et l'onde transmise est évanescente ($e^{-z/\delta}$), se propageant parallèlement à l'interface à $v_\varphi = c_{p1}/\sin i_1$. À l'incidence limite, le cône de Mach vérifie $\sin\theta_c = c_{p1}/c_{p2}$.
+
+**Réfraction sismique** (couche $h$ de vitesse $c_1$ sur demi-espace $c_2>c_1$) : $T_D = x/c_1$ ; $T_R = \sqrt{x^2+4h^2}/c_1$ ;
+$T_H = x/c_2 + 2h\cos i_\ell/c_1$ (existe pour $x \ge 2h\tan i_\ell$) ;
+crossover $x_d = 2h\sqrt{(c_2+c_1)/(c_2-c_1)}$ ; premières arrivées = ligne brisée D puis H. Sur le tracé de $T(x)$, les inverses des pentes donnent les vitesses des branches visibles. Les ordonnées extrapolées permettent alors de calculer les épaisseurs successives.
+
+Une onde de tête sur l'interface $i/(i+1)$ requiert que $c_{i+1}$ soit supérieure à toutes les vitesses des couches traversées. **Piège** : une couche de basse vitesse ($c_2<c_1$) ne produit aucune onde de tête à son toit et aveugle la méthode.
 
 ## Partie IV — Détection des ondes sismiques : principe du géophone
 
@@ -421,19 +609,28 @@ $\sin i_\ell(1/2) = c_1/c_2 > 1$ : **pas d'incidence limite** à l'interface 1/2
 
 ### Q35
 > [!INDICATION]
-> Équilibre de la masse suspendue : poids $mg$ et tension du ressort $-k(z-\ell_0)$.
+> Lire sur la figure 12 l'altitude du point d'attache du ressort et celle de la masse. Quelle est la longueur du ressort à l'équilibre ?
 
 #### Solution
-$$mg - k(z_{eq}-\ell_0) = 0$$
+L'axe $Oz$ est dirigé vers le haut (figure 12). Le point d'attache est à l'altitude $L$, donc la longueur du ressort au repos est $L-z_{eq}$. La tension équilibre le poids,
 
-$$\boxed{z_{eq} = \ell_0 + \frac{mg}{k}}$$
+$$k(L-z_{eq}-\ell_0)-mg=0.$$
+
+$$\boxed{z_{eq}=L-\ell_0-\frac{mg}{k}}$$
 
 ### Q36
 > [!INDICATION]
-> Position absolue de la masse : $z_m = x + z$ ; écrire le PFD dans le référentiel terrestre (galiléen) avec le frottement $-\alpha\dot z$ ; utiliser $mg = k(z_{eq}-\ell_0)$.
+> Distinguer les positions et les déplacements comptés à partir de l'équilibre (figure 13). Le ressort et l'amortisseur dépendent du mouvement relatif, alors que l'accélération à utiliser dans le référentiel terrestre est celle de la masse.
 
 #### Solution
-$$m(\ddot{x}+\ddot{z}) = mg - k(z+ z_{eq} - \ell_0) - \alpha\dot{z}$$
+Dans le référentiel terrestre supposé galiléen, les altitudes de la masse et du point d'attache sont $z_{eq}+z_m$ et $L+x$. Le déplacement relatif est $z=z_m-x$. En projetant le PFD sur $Oz$ puis en utilisant Q35, on obtient
+
+$$\begin{aligned}
+m\ddot z_m&=-mg+k(L+x-z_{eq}-z_m-\ell_0)-\alpha(\dot z_m-\dot x)\\
+&=-k(z_m-x)-\alpha(\dot z_m-\dot x).
+\end{aligned}$$
+
+En remplaçant $z_m$ par $x+z$, on en déduit
 
 $$\boxed{m\ddot{z} + \alpha\dot{z} + kz = -m\ddot{x}}$$
 
@@ -441,12 +638,32 @@ Le terme $-m\ddot{x}$ est la force d'inertie d'entraînement.
 
 ### Q37
 > [!INDICATION]
-> Passer en complexe : $(-m\omega^2+j\alpha\omega+k)Z = m\omega^2X$ ; mettre sous forme canonique avec $\omega_0$ et $Q$. Allures de Bode : limites $\omega\ll\omega_0$ et $\omega\gg\omega_0$. À quelle grandeur $z$ est-il proportionnel dans chaque régime ?
+> Passer en notation complexe et diviser l'équation par $k$. Simplifier le carré du module pour la valeur de $Q$ imposée. Dans quelles conditions le terme d'amortissement domine-t-il dans le dénominateur ?
 
 #### Solution
+D'après Q36, $(k-m\omega^2+j\alpha\omega)Z=m\omega^2 X$. Avec $\omega_0^2=k/m$ et $Q=m\omega_0/\alpha$, on a
+
 $$\boxed{H_{dm} = \frac{Z}{X} = \frac{(\omega/\omega_0)^2}{1-(\omega/\omega_0)^2 + j(\omega/\omega_0)/Q}}$$
 
-Bode ($Q=1/\sqrt{2}$) : $|H_{dm}|\approx(\omega/\omega_0)^2$ à BF (+40 dB/déc), maximum $\sqrt{2}$ à $\omega_0$, $|H_{dm}|\to 1$ à HF. Régimes : BF $z\propto\ddot{x}$ (**accéléromètre**) ; autour de $\omega_0$ $z\propto\dot{x}$ (vitesse) ; HF $z\propto x$ (capteur de **déplacement**).
+Pour $Q=1/\sqrt{2}$, en posant $y=\omega/\omega_0$, on obtient
+
+$$|H_{dm}|=\frac{y^2}{\sqrt{(1-y^2)^2+2y^2}}=\frac{y^2}{\sqrt{1+y^4}}.$$
+
+Le module croît sans pic et vaut $1/\sqrt{2}$ à $\omega_0$ (environ $-3$ dB). Les asymptotes se coupent à $0$ dB.
+
+```text
+Gain (dB)
+  0 │           ┌──────────────
+    │          /
+    │         /  +40 dB/décade
+    │        /
+    └───────────┬─────────────→ log(ω/ω₀)
+                0
+```
+
+- À basse fréquence, $H_{dm}\simeq y^2$ donne $z\simeq-\ddot x/\omega_0^2$. C'est un **accéléromètre**.
+- Près de $\omega_0$, si $|1-y^2|\ll y/Q$, alors $H_{dm}\simeq-jQy$, soit $z\simeq-(Q/\omega_0)\dot x$. La mesure de **vitesse** est locale en fréquence.
+- À haute fréquence, $H_{dm}\to-1$ et $z\simeq-x$. On mesure le **déplacement** du bâti en opposition de phase.
 
 ### Q38
 > [!INDICATION]
@@ -457,71 +674,115 @@ $kz \approx -m\ddot{x}$, donc $z \approx -\ddot{x}/\omega_0^2$ :
 
 $$\boxed{|\ddot{x}|_{min} = \omega_0^2\Delta z = \frac{k}{m}\Delta z}$$
 
-Optimisation : diminuer $\omega_0$ (raideur $k$ faible, masse $m$ grande).
+Optimisation : diminuer $\omega_0$ (raideur $k$ faible, masse $m$ grande) tout en conservant $m\omega^2\ll k$ et $\alpha\omega\ll k$ dans la bande de mesure.
 
-**IV.B — Géophone (rail de Laplace).** La barre mobile dans l'entrefer crée une f.e.m. d'induction et subit une force de Laplace : c'est un couplage électromécanique qui ajoute un amortissement. **Rappel de cours** : loi de Faraday ($e = \ell B_0\dot z = \sigma\dot z$), force de Laplace ($F = \sigma i$), loi d'Ohm.
+**IV.B — Géophone (rail de Laplace).** Le déplacement de la barre par rapport aux rails fait varier le flux magnétique. Le courant induit exerce en retour une force de Laplace sur la barre. Pour fixer les signes, on oriente le circuit dans le sens de $i$ indiqué sur la figure 15.
 
 ### Q39
 > [!INDICATION]
-> Le mouvement de la barre dans $\vec{B_0}$ change le flux à travers le circuit : quelle loi donne la f.e.m. ? Pourquoi un courant apparaît-il ?
+> Une translation en bloc du circuit dans un champ uniforme modifie-t-elle le flux ? Que change un déplacement de la barre par rapport aux rails ?
 
 #### Solution
-Loi de **Faraday** : $e = -d\Phi/dt = \ell B_0\dot z = \sigma\dot z$, d'où $i = e/R$. La force de Laplace résultante s'oppose au mouvement (loi de Lenz).
+Sur la figure 15, le sens de $i$ fixe la normale au circuit selon $+\vec e_x$. Seul le déplacement relatif de la barre modifie l'aire du circuit, de $\ell z$ par rapport à l'équilibre. Le flux vaut donc $\Phi=\Phi_0+\sigma z$. Par **induction électromagnétique**, la loi de Faraday donne
+
+$$e=-\frac{d\Phi}{dt}=-\sigma\dot z.$$
+
+Cette force électromotrice engendre un courant dans le circuit fermé.
 
 ### Q40
 > [!INDICATION]
-> Écrire l'équation mécanique (force de Laplace $-\sigma i$) et l'équation électrique $e = \sigma\dot z = Ri$ ; éliminer $i$. Quel amortissement supplémentaire apparaît ?
+> Déterminer le sens du courant dans la barre mobile et calculer le produit vectoriel de la force de Laplace. Éliminer ensuite le courant à l'aide de la loi d'Ohm.
 
 #### Solution
-$$m\ddot{z} + \alpha\dot{z} + kz + \sigma i = -m\ddot{x}, \qquad e = \sigma\dot{z} = Ri$$
+Sur la barre, le courant positif circule selon $-\vec e_y$. La force de Laplace vaut $i(-\ell\vec e_y)\times B_0\vec e_x=\sigma i\,\vec e_z$. En négligeant l'inductance propre, les deux équations sont
 
-$$\boxed{m\ddot{z} + \alpha'\dot{z} + kz = -m\ddot{x}, \quad \alpha' = \alpha + \frac{\sigma^2}{R}}$$
+$$\begin{aligned}
+m\ddot z+\alpha\dot z+kz&=-m\ddot x+\sigma i,\\
+Ri&=e=-\sigma\dot z.
+\end{aligned}$$
+
+En éliminant $i$, on retrouve une force $-(\sigma^2/R)\dot z$ opposée au mouvement relatif, en accord avec la loi de Lenz. Ainsi
+
+$$\boxed{\begin{aligned}
+m\ddot{z} + \alpha'\dot{z} + kz&=-m\ddot{x}\\
+\alpha'&=\alpha + \frac{\sigma^2}{R}
+\end{aligned}}$$
 
 Amortissement visqueux électromagnétique ajouté : $\sigma^2/R$.
 
 ### Q41
 > [!INDICATION]
-> $Q' = m\omega_0/\alpha'$ ; pour le régime critique $\alpha' = m\omega_0$ : quelle valeur de $R$ ? Pourquoi ce régime est-il souhaitable ?
+> Écrire l'équation caractéristique du mouvement libre. Quel doit être son discriminant à la frontière entre les régimes pseudo-périodique et apériodique ?
 
 #### Solution
-$$\boxed{Q' = \frac{m\omega_0}{\alpha + \sigma^2/R}}$$
+En identifiant le coefficient de $\dot z$ après division par $m$, on trouve
 
-Protocole : régler $R$ tel que $R = \frac{\sigma^2}{m\omega_0-\alpha}$. Le régime critique ($Q'=1$) est le retour le plus rapide sans dépassement ni oscillation : mesure fidèle des transitoires.
+$$\boxed{\widetilde Q=\frac{m\omega_0}{\alpha'}=\frac{m\omega_0}{\alpha+\sigma^2/R}}.$$
+
+Le régime critique correspond à une racine double de $ms^2+\alpha's+k=0$. Il faut donc $\alpha'^2=4mk$, soit $\alpha'=2m\omega_0$ et $\widetilde Q=1/2$. La résistance à choisir est
+
+$$\boxed{R_c=\frac{\sigma^2}{2m\omega_0-\alpha}}.$$
+
+Une résistance positive finie exige $\alpha<2m\omega_0$. Si l'amortissement mécanique est déjà critique, il faut ouvrir le circuit. S'il est supérieur, la résistance ne peut que l'augmenter.
+
+**Protocole.** Écarter la barre et la lâcher sans vitesse initiale, bâti fixe. Partir d'une grande résistance et la diminuer jusqu'à la disparition des oscillations. On obtient ainsi le retour le plus rapide à l'équilibre sans dépassement, ce qui évite que les oscillations propres masquent la secousse suivante.
 
 ### Q42
 > [!INDICATION]
-> $U = Ri = e = \sigma\dot{z}$ donc $E = \sigma j\omega Z$ ; multiplier $H_{dm}$ par $\sigma j\omega$. Limite haute fréquence : que mesure-t-on ? Quelles limites d'utilisation ?
+> Relier la tension aux bornes de $R$ à la vitesse relative en utilisant Q40. Reprendre la fonction de transfert mécanique de Q37 avec l'amortissement total. Que devient $Z/X$ à haute fréquence ?
 
 #### Solution
-$$\boxed{H_{de} = \frac{E}{X} = \sigma j\omega H_{dm} = \frac{\sigma\omega_0\,j(\omega/\omega_0)^3}{1-(\omega/\omega_0)^2+j(\omega/\omega_0)/Q'}}$$
+La tension mesurée est $Ri=e$, donc $E=-\sigma j\omega Z$. En reprenant Q37 avec $\widetilde Q$ à la place de $Q$ et $y=\omega/\omega_0$, on trouve
 
-À HF ($\omega\gg\omega_0$) : $U \approx \sigma\dot{x}$ — le géophone mesure la **vitesse** (capteur de vitesse). Limites : passe-haut ($|H_{de}|\propto\omega^3$ à BF), utilisable seulement au-dessus de $\omega_0$.
+$$\boxed{H_{de}=\frac{E}{X}=\frac{-j\sigma\omega_0 y^3}{1-y^2+jy/\widetilde Q}}.$$
 
-**IV.C — Asservissement en force.** On ajoute un second rail qui impose un courant $I = -H(j\omega)E$ : la force de Laplace $\sigma I$ rétroagit sur la barre. **Rappel de cours** : schéma-bloc, $H_{BF} = H_{BO}/(1+H_{BO})$ ; un gain pur ajoute de l'amortissement, un intégrateur ajoute de la raideur.
+À haute fréquence, $Z/X\to-1$. Ainsi $E\simeq\sigma j\omega X$, soit
+
+$$\boxed{e(t)\simeq\sigma\dot x(t)}.$$
+
+Le géophone est alors un **capteur de vitesse**. Le rapport $E/(j\omega X)$ est passe-haut. Aux basses fréquences, $|H_{de}|$ décroît comme $\omega^3$ quand $\omega$ tend vers zéro.
+
+Pour une mesure fidèle, il faut que le terme en $y^2$ domine à la fois $1$ et $y/\widetilde Q$. Les grands déplacements risquent de dépasser la course utile ou le domaine linéaire du ressort. À très haute fréquence, le modèle suppose encore l'inductance négligeable.
+
+**IV.C — Asservissement en force.** Le second rail impose un courant $I=-H(j\omega)E$. La force de Laplace correspondante agit sur l'ensemble des deux barres solidaires. On cherche à régler l'amortissement et la raideur par le choix du correcteur.
 
 ### Q43
 > [!INDICATION]
-> Ajouter la force de Laplace du second rail $\sigma I$ au membre de droite de l'équation mécanique.
+> Sur la figure 16, comparer les sens de parcours des deux barres mobiles par les courants positifs. En déduire le signe de la force supplémentaire.
 
 #### Solution
-$$\boxed{m\ddot{z} + \alpha'\dot{z} + kz = -m\ddot{x} + \sigma I}$$
+Dans la seconde barre, le courant positif $I$ circule selon $+\vec e_y$ (figure 16). La force supplémentaire est donc $I\ell\vec e_y\times B_0\vec e_x=-\sigma I\,\vec e_z$. Les deux barres étant solidaires, Q40 devient
+
+$$\boxed{m\ddot z+\alpha'\dot z+kz=-m\ddot x-\sigma I}.$$
 
 ### Q44
 > [!INDICATION]
-> À partir des équations $D(j\omega)Z = -m(j\omega)^2X + \sigma I$, $E = \sigma j\omega Z$, $I = -H(j\omega)E$, compléter la boucle : quels blocs relient $X$ au sommateur, le sommateur à $Z$, $Z$ à $E$, $E$ à $I$, et $I$ à la force de retour ?
+> Identifier successivement les blocs de mesure, de commande et de retour de force. Vérifier les unités des deux entrées du sommateur de la figure 17.
 
 #### Solution
-(figure 17, image non OCR-isée — schéma complété en texte)
+Les trois cases de la figure 17 correspondent à
+
+$$\begin{aligned}
+Z\longrightarrow E&:\quad -\sigma j\omega,\\
+E\longrightarrow I&:\quad -H(j\omega),\\
+I\longrightarrow F&:\quad -\sigma.
+\end{aligned}$$
+
+La figure représente la mécanique par un sommateur. Pour additionner deux forces, il faut multiplier l'accélération $-\omega^2 X$ par $-m$. La somme donne $D Z$, avec $D=k-m\omega^2+j\alpha'\omega$. En explicitant ces conversions, on obtient la boucle suivante.
 
 ```text
-X --[ -m(jω)² ]--> ( + ) --[ 1/( m(jω)² + α' jω + k ) ]--> Z --[ σ jω ]--> E --[ -H(jω) ]--> I --[ σ ]--> (retour au +)
+                ┌───── F ←──── [−σ] ←───────────────────┐
+                ↓                                       │
+−ω²X → [−m] → ( + ) → [1/D] → Z → [−σjω] → E → [−H] → I ┘
 ```
 
 ### Q45
 > [!INDICATION]
-> En boucle fermée, remplacer $I$ par $-H(j\omega)\sigma j\omega Z$ dans l'équation mécanique et isoler $Z/X$.
+> Éliminer $E$ et $I$ dans l'équation mécanique en utilisant les trois blocs de Q44, puis isoler $Z/X$.
 
 #### Solution
+Avec $I=-H(j\omega)E=\sigma j\omega H(j\omega)Z$, on trouve
+
 $$(k - m\omega^2 + j\alpha'\omega)Z = m\omega^2 X - \sigma^2 j\omega H(j\omega)Z$$
 
 $$\boxed{H_d = \frac{Z}{X} = \frac{m\omega^2}{k-m\omega^2+j\alpha'\omega+\sigma^2 j\omega H(j\omega)}}$$
@@ -533,63 +794,129 @@ $$\boxed{H_d = \frac{Z}{X} = \frac{m\omega^2}{k-m\omega^2+j\alpha'\omega+\sigma^
 #### Solution
 $$\alpha_{eff} = \alpha' + g_1\sigma^2$$
 
-La pulsation propre est inchangée, le facteur de qualité **diminue** : amortissement électromagnétique renforcé, résonance plus basse et plus amortie.
+La pulsation propre $\omega_0$ est inchangée. Le facteur de qualité $m\omega_0/\alpha_{eff}$ **diminue**. L'amortissement accru atténue un éventuel pic de résonance et peut le supprimer.
 
 ### Q47
 > [!INDICATION]
-> Si $H = g_2/(j\omega)$, le terme de retour $\sigma^2 j\omega H = g_2\sigma^2$ est constant : il s'ajoute à quelle grandeur ? En déduire $\omega_0'$. Exprimer la force $F = \sigma I = -g_2\sigma^2 Z$ et sa limite basse fréquence ; comparer à la force d'inertie. Que mesure-t-on si l'on relève $u = rI$ ?
+> Avec $H=g_2/(j\omega)$, quel coefficient du dénominateur de $H_d$ change ? Exprimer $F$ en fonction de $Z$ puis revenir au temps en utilisant $-\omega^2 X$. Comparer à la force d'inertie et tenir compte de l'orientation de $u$ sur la figure 16.
 
 #### Solution
+Pour $H=g_2/(j\omega)$, le terme $\sigma^2j\omega H$ du dénominateur de Q45 vaut $g_2\sigma^2$. Il s'ajoute à $k$, donc
+
 $$\boxed{\omega_0'^2 = \omega_0^2 + \frac{g_2\sigma^2}{m}}$$
 
-Le correcteur intégral **augmente la pulsation propre** (rétroaction en force de rappel) : il contrôle la fréquence propre et maintient la barre quasi immobile. $H_d = \frac{m\omega^2}{k+g_2\sigma^2-m\omega^2+j\alpha'\omega}$ ; force $F = \sigma I = -g_2\sigma^2H_dX$, et à basse fréquence :
+Le correcteur intégral **augmente la pulsation propre** (rétroaction en force de rappel) : il contrôle la fréquence propre et réduit le mouvement relatif à basse fréquence. $H_d = \frac{m\omega^2}{k+g_2\sigma^2-m\omega^2+j\alpha'\omega}$ ; force $F = -\sigma I = -g_2\sigma^2H_dX$, et à basse fréquence :
 
 $$f \approx \frac{g_2\sigma^2}{k+g_2\sigma^2}m\ddot{x} \xrightarrow[g_2\sigma^2\gg k]{} m\ddot{x}$$
 
-La force de réaction compense alors la force d'inertie d'entraînement ($-m\ddot{x}$) : c'est l'utilité de la correction. Avec $u = rI$ et $I = F/\sigma \propto \ddot{x}$ : on obtient un **accéléromètre**.
+À basse fréquence et pour $g_2\sigma^2\gg k$, la force de réaction compense presque la force d'inertie d'entraînement $-m\ddot{x}$. La barre se déplace alors très peu par rapport au bâti. Avec l'orientation de la figure 16, $u=rI=-r f/\sigma\simeq-(rm/\sigma)\ddot{x}$. On obtient un **accéléromètre**.
 
 ### Q48
 > [!INDICATION]
-> Pour agir sur $\omega_0'$ (raideur) et sur $Q'$ (amortissement), quelles composantes faut-il à $H(j\omega)$ ? Exprimer $g_1$ et $g_2$ pour un $\omega_0'$ visé et le régime critique.
+> Associer les actions des Q46 et Q47. Reprendre la condition sur le discriminant de Q41 en utilisant la nouvelle pulsation propre, puis vérifier la condition de compensation à basse fréquence.
 
 #### Solution
 $$\boxed{H(j\omega) = g_1 + \frac{g_2}{j\omega}}$$
 
-Réglage : $g_2 = \frac{m(\omega_0'^2-\omega_0^2)}{\sigma^2}$ fixe $\omega_0'$ ; $g_1 = \frac{m\omega_0'-\alpha'}{\sigma^2}$ amène $Q'=1$ (régime critique) avec compensation de la force d'inertie.
+Le dénominateur de Q45 devient $k+g_2\sigma^2-m\omega^2+j\omega(\alpha'+g_1\sigma^2)$. On choisit d'abord $g_2\sigma^2\gg k$ pour que la force de retour compense presque $-m\ddot x$ à basse fréquence (Q47). On impose ensuite l'amortissement critique $\alpha'+g_1\sigma^2=2m\omega_0'$ (Q41), soit
+
+$$\boxed{\begin{aligned}
+g_2&=\frac{m(\omega_0'^2-\omega_0^2)}{\sigma^2},\\
+g_1&=\frac{2m\omega_0'-\alpha'}{\sigma^2}.
+\end{aligned}}$$
+
+On prend donc $\omega_0'\gg\omega_0$ et $2m\omega_0'>\alpha'$ pour avoir des gains positifs. La compensation est approchée dans la bande $\omega\ll\omega_0'$.
 
 ### Q49
 > [!INDICATION]
-> Avec $H = g_1 + g_2/(j\omega) + g_3/(j\omega)^2$, développer le dénominateur de $H_v = H_d/(j\omega)$ : le terme constant donne $\omega_{02}$, le terme en $\omega^2$ donne $\omega_{01}$, le terme en $j\omega$ donne $Q'$. Tracer Bode asymptotique pour $\omega_{02}\gg\omega_{01}$ ; quelle est la nature du capteur sur le palier ?
+> Poser $s=j\omega$, écrire $H_v=H_d/s$ et chasser les puissances négatives de $s$. Diviser par le terme constant du dénominateur et identifier les coefficients de (13). Pour le tracé, comparer les modules des termes du dénominateur deux à deux.
 
 #### Solution
-$$\boxed{\omega_{02}^2 = \frac{\sigma^2 g_3}{m}}$$
+En posant $s=j\omega$ dans Q45 avec $H=g_1+g_2/s+g_3/s^2$, on obtient
 
-$$H_v = \frac{\omega^2/\omega_{02}^2}{1-\frac{\omega^2}{\omega_{01}^2}+j\frac{\omega(\omega_0'^2-\omega^2)}{\omega_{02}^2}}, \quad \omega_0'^2 = \omega_0^2+\frac{\sigma^2 g_2}{m}$$
+$$\begin{aligned}
+H_v&=\frac{H_d}{s}\\
+&=\frac{-ms^2}{ms^3+(\alpha'+\sigma^2g_1)s^2+(k+\sigma^2g_2)s+\sigma^2g_3}.
+\end{aligned}$$
 
-$$\boxed{\frac{1}{\omega_{01}^2} = \frac{\omega_0}{Q\omega_{02}^2}+\frac{g_1}{g_3}}$$
+On divise par $\sigma^2g_3$ et on remplace $s$ par $j\omega$. On retrouve (13),
 
-$$\boxed{\frac{1}{Q'} = \frac{\omega_0^2+\frac{g_2}{g_3}\omega_{02}^2}{\omega_{01}\omega_{02}}}$$
+$$\boxed{H_v=\frac{\omega^2/\omega_{02}^3}
+{1+j\dfrac{\omega}{Q'\omega_{01}}-\dfrac{\omega^2}{\omega_{01}^2}-j\dfrac{\omega^3}{\omega_{02}^3}}}$$
 
-Bode ($\omega_{02}\gg\omega_{01}$) : $+40$ dB/déc à BF ($|H_v|\approx\omega^2/\omega_{02}^2$), **palier** $\approx\omega_{01}^2/\omega_{02}^2$ pour $\omega_{01}<\omega<\omega_{02}$, $-20$ dB/déc au-delà ($|H_v|\approx1/\omega$) : **passe-bande**. Sur le palier, $Z/(j\omega X)\approx$ constante donc $z\propto\dot{x}$ : **capteur de vitesse large bande** (sismomètre large bande).
+avec, par identification,
+
+$$\boxed{\begin{aligned}
+\omega_{02}&=\left(\frac{\sigma^2g_3}{m}\right)^{1/3},\\
+\frac{1}{\omega_{01}^2}&=\frac{\omega_0}{\widetilde Q\,\omega_{02}^3}+\frac{g_1}{g_3},\\
+\frac{1}{Q'\omega_{01}}&=\frac{\omega_0^2}{\omega_{02}^3}+\frac{g_2}{g_3}.
+\end{aligned}}$$
+
+Le premier rail reste fermé sur $R$, d'où le facteur $\widetilde Q$ de Q41. Si $Q$ désigne comme en Q37 le facteur mécanique seul, on doit écrire
+
+$$\frac{1}{\omega_{01}^2}=\frac{\omega_0}{Q\,\omega_{02}^3}+\frac{g_1+1/R}{g_3}.$$
+
+La forme ne faisant intervenir que $Q,\omega_0,\omega_{02},g_1,g_3$ suppose donc que $Q$ inclut l'amortissement électrique ou que celui-ci est négligeable.
+
+Pour $\omega_{02}\gg\omega_{01}$ et $Q'$ de l'ordre de l'unité, les termes dominants du dénominateur sont successivement le terme constant, le terme quadratique et le terme cubique. Les deux derniers ont même module à $\omega_h=\omega_{02}^3/\omega_{01}^2\gg\omega_{02}$. Ainsi
+
+$$|H_v|\simeq\begin{cases}
+\omega^2/\omega_{02}^3 & \omega\ll\omega_{01},\\
+\omega_{01}^2/\omega_{02}^3 & \omega_{01}\ll\omega\ll\omega_h,\\
+1/\omega & \omega\gg\omega_h.
+\end{cases}$$
+
+```text
+Gain (dB, référence 1 s)
+  ↑
+  │             ┌───────────────────────┐
+  │            /                         \
+  │           /                            \
+  │  +40 dB/décade                    −20 dB/décade
+  └─────────────┬───────┬───────────────┬────────→ log ω
+               ω₀₁     ω₀₂             ωₕ
+```
+
+Sur le palier, $H_v\simeq-\omega_{01}^2/\omega_{02}^3$ est une constante en secondes. Le déplacement $z$ est donc proportionnel à $\dot x$. On obtient un **capteur de vitesse** dans la bande demandée $\omega_{01}<\omega<\omega_{02}$, à l'écart de la transition basse.
+
+En toute rigueur, le palier exige aussi $\omega\gg\omega_{01}/Q'$ pour que le terme linéaire soit négligeable devant le terme quadratique. Le seul rapport $\omega_{02}/\omega_{01}$ ne garantit pas ce comportement pour tout réglage. Si le terme linéaire domine, la pente est alors de $+20$ dB/décade.
 
 > [!METHODE]
-> Rétroaction électromagnétique : un gain pur $g_1$ dans $H(j\omega)$ ajoute un frottement $g_1\sigma^2$ (baisse $Q$) ; un intégrateur $g_2/(j\omega)$ ajoute une raideur $g_2\sigma^2$ (monte $\omega_0$) et compense la force d'inertie à basse fréquence ; un double intégrateur $g_3/(j\omega)^2$ ajoute le terme $\omega_{02}^2 = \sigma^2g_3/m$ qui ouvre la bande passante vers le haut. La mesure du courant de retour $I$ donne directement un signal proportionnel à l'accélération.
+> Le gain $g_1$ ajoute un amortissement $g_1\sigma^2$ et l'intégrateur $g_2/(j\omega)$ une raideur $g_2\sigma^2$. Le double intégrateur ajoute le terme constant $\sigma^2g_3$ au dénominateur de degré trois de $H_v$. Il faut distinguer la mesure de l'accélération par le courant de retour en régime de compensation (Q47) et la mesure de la vitesse par le déplacement relatif sur le palier (Q49).
 
 #### Compléments de cours — Partie IV
 
-**Sismomètre mécanique.** $m\ddot{z}+\alpha\dot{z}+kz = -m\ddot{x}$ (la secousse excite le bâti ; $z$ est le mouvement relatif). Fonction de transfert $H_{dm} = \frac{(\omega/\omega_0)^2}{1-(\omega/\omega_0)^2+j(\omega/\omega_0)/Q}$ : passe-haut — à BF $z\approx-\ddot{x}/\omega_0^2$ (accéléromètre, seuil $\omega_0^2\Delta z$, d'où $k$ faible et $m$ grand) ; à HF $z\approx x$ (capteur de déplacement). **Géophone (rail de Laplace)** : couplage $e = \sigma\dot z$, $F = -\sigma i$, $i = e/R$ → amortissement électromagnétique $\alpha' = \alpha+\sigma^2/R$, $Q' = m\omega_0/\alpha'$ ; en mesurant $U = Ri = \sigma\dot z$, on a à HF $U\approx\sigma\dot x$ : capteur de **vitesse**, passe-haut de fréquence propre $\omega_0$. **Asservissement en force** : second rail imposant $I = -H(j\omega)E$, force $\sigma I$ ; $H_d = \frac{m\omega^2}{k-m\omega^2+j\alpha'\omega+\sigma^2j\omega H(j\omega)}$. Gain pur $g_1$ → amortissement $g_1\sigma^2$ ; intégrateur $g_2/(j\omega)$ → raideur $g_2\sigma^2$, $\omega_0'^2 = \omega_0^2+g_2\sigma^2/m$, et à basse fréquence la force de retour compense la force d'inertie ($f\to m\ddot x$) : la barre reste immobile et le courant $I$ mesure l'accélération. Correcteur PID $H = g_1+g_2/(j\omega)+g_3/(j\omega)^2$ : $\omega_{02}^2 = \sigma^2g_3/m$, $\frac{1}{\omega_{01}^2} = \frac{\omega_0}{Q\omega_{02}^2}+\frac{g_1}{g_3}$, $\frac{1}{Q'} = \frac{\omega_0^2+(g_2/g_3)\omega_{02}^2}{\omega_{01}\omega_{02}}$ ; $H_v = Z/(j\omega X)$ est **passe-bande** (+40 dB/déc, palier, −20 dB/déc) : capteur de vitesse large bande pour $\omega_{01}<\omega<\omega_{02}$ (sismomètres large bande type Wielandt-Streckeisen du réseau GEOSCOPE).
+**Sismomètre mécanique.** $m\ddot{z}+\alpha\dot{z}+kz = -m\ddot{x}$ (la secousse excite le bâti ; $z$ est le mouvement relatif).
+
+Fonction de transfert $H_{dm} = \frac{(\omega/\omega_0)^2}{1-(\omega/\omega_0)^2+j(\omega/\omega_0)/Q}$ : passe-haut — à BF $z\approx-\ddot{x}/\omega_0^2$ (accéléromètre, seuil $\omega_0^2\Delta z$, d'où $k$ faible et $m$ grand) ; à HF $z\approx -x$ (capteur de déplacement).
+
+**Géophone (rail de Laplace)** : couplage $e = -\sigma\dot z$, $F_z = \sigma i$, $i = e/R$ → amortissement électromagnétique $\alpha' = \alpha+\sigma^2/R$, $\widetilde Q = m\omega_0/\alpha'$ ;
+en mesurant $e = Ri = -\sigma\dot z$, on a à HF $e\approx\sigma\dot x$ : capteur de **vitesse**, passe-haut de fréquence propre $\omega_0$.
+
+**Asservissement en force** : second rail imposant $I = -H(j\omega)E$, force $-\sigma I$ ; $H_d = \frac{m\omega^2}{k-m\omega^2+j\alpha'\omega+\sigma^2j\omega H(j\omega)}$.
+
+Gain pur $g_1$ → amortissement $g_1\sigma^2$ ; intégrateur $g_2/(j\omega)$ → raideur $g_2\sigma^2$, $\omega_0'^2 = \omega_0^2+g_2\sigma^2/m$.
+
+Pour $g_2\sigma^2\gg k$, la force de retour compense presque la force d'inertie à basse fréquence ($f\simeq m\ddot x$). Le mouvement relatif est alors très faible et le courant $I$ mesure l'accélération.
+
+Correcteur PID $H = g_1+g_2/(j\omega)+g_3/(j\omega)^2$ : $\omega_{02}^3 = \sigma^2g_3/m$, $\frac{1}{\omega_{01}^2} = \frac{\omega_0}{\widetilde Q\,\omega_{02}^3}+\frac{g_1}{g_3}$, $\frac{1}{Q'\omega_{01}} = \frac{\omega_0^2}{\omega_{02}^3}+\frac{g_2}{g_3}$ ;
+pour $Q'$ de l'ordre de l'unité, $H_v = Z/(j\omega X)$ est **passe-bande** (+40 dB/déc, palier, −20 dB/déc) : capteur de vitesse large bande pour $\omega_{01}<\omega<\omega_{02}$ (sismomètres large bande type Wielandt-Streckeisen du réseau GEOSCOPE).
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - Barre élastique : loi de Hooke locale $\sigma = E u_x$, PFD sur une tranche → équation de d'Alembert, $c_p = \sqrt{E/\rho}$ (Q1–Q5) ; bilan d'énergie local $e = \frac{\rho}{2}u_t^2+\frac{E}{2}u_x^2$, vecteur de Poynting $S_x = -E u_x u_t$ (Q8).
-- Couche cisaillée : terme source $\frac{\tau_c-\tau_f}{h}$ dans le PFD, $A = 1/(Eh)$ (Q9–Q10) ; adimensionnement, limite quasi-statique si $\ell/T\ll c_p$, $K = \frac{\tau_0\ell^2}{u_0Eh} = \frac{F_{\text{cis}}}{F_{\text{élastique}}}$ (Q12–Q13) ; Coulomb $\tau_f = \tau_r$ en glissement, $\tau_f = \tau_c$ sinon (Q14–Q15) ; fracture quasi-statique : profil parabolique, $E_e$, $W_{cis} = 2E_e$, $G = \frac{(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$ instable, $G_c$, $L_c$, $\tau_{c\,lim}$ (Q16–Q23).
-- Optique des ondes sismiques : $k_x$ commun, $\frac{\sin i_1}{c_{p1}} = \frac{\sin i_2}{c_{p2}}$, angle limite $\sin i_\ell = c_{p1}/c_{p2}$, onde évanescente $e^{-z/\delta}$ à $v_\varphi = c_{p1}/\sin i_1$, cône de Mach $\sin\theta_c = c_{p1}/c_{p2}$ (Q24–Q27) ; ondes D/R/H, $T_D$, $T_R$, $T_H = x/c_2+\tau_1$, $x_d = 2h\sqrt{(c_2+c_1)/(c_2-c_1)}$, premières arrivées en ligne brisée, lecture des vitesses et épaisseurs sur le sismogramme (Q28–Q33) ; couche de basse vitesse = aveugle (Q34).
-- Détection : oscillateur excité par le bâti, $H_{dm}$ passe-haut, accéléromètre à BF / déplacement à HF (Q35–Q38) ; géophone = amortissement électromagnétique $\sigma^2/R$, capteur de vitesse à HF (Q39–Q42) ; asservissement en force : gain pur → $Q$, intégrateur → $\omega_0'$, compensation de la force d'inertie à BF, accéléromètre par la mesure de $I$ (Q43–Q48) ; PID large bande : $\omega_{02}^2 = \sigma^2g_3/m$, $\omega_{01}$, $Q'$, capteur de vitesse passe-bande pour $\omega_{01}<\omega<\omega_{02}$ (Q49).
+- Couche cisaillée : terme source $\frac{\tau_c-\tau_f}{h}$ dans le PFD, $A = 1/(Eh)$ (Q9–Q10) ; adimensionnement, limite quasi-statique si $\ell/T\ll c_p$, $K = \frac{\tau_0\ell^2}{u_0Eh} = \frac{F_{\text{cis}}}{F_{\text{élastique}}}$ (Q12–Q13) ;
+  Coulomb $\tau_f = \tau_r$ en glissement vers $+x$, $\tau_f = \tau_c$ dans la zone restée fixe (Q14–Q15) ;
+  fracture quasi-statique : profil parabolique, $E_e$, $W_{cis} = 2E_e$, $G = \frac{(\tau_c-\tau_r)^2\ell_g^2}{2Eh}$
+  croissant avec $\ell_g$, seuil $G_c$, $L_c$, $\tau_{c\,lim}$ (Q16–Q23).
+- Optique des ondes sismiques : $k_x$ commun, $\frac{\sin i_1}{c_{p1}} = \frac{\sin i_2}{c_{p2}}$, angle limite $\sin i_\ell = c_{p1}/c_{p2}$, onde évanescente $e^{-z/\delta}$ à $v_\varphi = c_{p1}/\sin i_1$, cône de Mach $\sin\theta_c = c_{p1}/c_{p2}$ (Q24–Q27) ;
+  ondes D/R/H, $T_D$, $T_R$, $T_H = x/c_2+\tau_1$, $x_d = 2h\sqrt{(c_2+c_1)/(c_2-c_1)}$, premières arrivées en ligne brisée, lecture des vitesses et épaisseurs sur le sismogramme (Q28–Q33) ; couche de basse vitesse = aveugle (Q34).
+- Détection : oscillateur excité par le bâti, $H_{dm}$ passe-haut, accéléromètre à BF / déplacement à HF (Q35–Q38) ; géophone = amortissement électromagnétique $\sigma^2/R$, capteur de vitesse à HF (Q39–Q42) ;
+  asservissement en force : gain pur → amortissement, intégrateur → $\omega_0'$, compensation approchée de la force d'inertie à BF pour $g_2\sigma^2\gg k$, accéléromètre par la mesure de $I$ (Q43–Q48) ;
+  PID large bande : $\omega_{02}^3 = \sigma^2g_3/m$, $\omega_{01}$, $Q'$, capteur de vitesse passe-bande pour $Q'$ de l'ordre de l'unité et $\omega_{01}<\omega<\omega_{02}$ (Q49).
 
 **Pré-requis à revoir** : loi de Hooke et équation des ondes, PFD sur un volume élémentaire et analyse dimensionnelle, frottement de Coulomb et bilans énergétiques, lois de Descartes et ondes évanescentes, oscillateur harmonique amorti en régime sinusoïdal forcé et diagramme de Bode, induction électromagnétique et force de Laplace, asservissements (schéma-bloc, boucle fermée, correcteurs P et I).
 
 **Questions classiques transposables** : Q5–Q6 (célérité d'onde dans un solide), Q8 (bilan d'énergie + Poynting), Q10 (terme source d'un cisaillement), Q20–Q22 (taux de restitution d'énergie d'une fissure), Q25–Q26 (angle limite et onde évanescente), Q30–Q31 (ondes de tête et crossover en réfraction sismique), Q37 (fonction de transfert d'un sismomètre), Q41–Q42 (géophone : amortissement électromagnétique, capteur de vitesse), Q47–Q49 (rétroaction en force, correcteur PI/PID).
-
-**Limites** : les figures 11 (sismogramme du Connecticut) et 17 (schéma-bloc de l'asservissement) sont des images non OCR-isées ; Q32 et Q44 ont été traitées par la méthode et les relations déductibles du texte, sans inventer de valeurs de figure — la revue détaille ces limites.

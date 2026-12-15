@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 7 juin 2021 dure trois heures. La physique-chimie compte pour 14 points et les mathématiques pour 6 points. Une calculatrice autorisée par l’énoncé peut servir aux applications numériques. Le document réponse de la page 16 concerne le panneau photovoltaïque de l’exercice 2.
@@ -846,21 +848,21 @@ $$
 
 #### Solution
 
-À chaque fréquence, la différence verticale entre les deux courbes donne l’atténuation en mode passif. En parcourant l’axe logarithmique des fréquences, on distingue deux plages où le casque diminue le niveau mesuré.
+À chaque fréquence, la différence verticale entre les deux courbes donne l’atténuation en mode passif. En parcourant l’axe logarithmique des fréquences, on distingue deux plages principales d’atténuation.
 
 - **D’environ 25 à 60 Hz.** La baisse est surtout nette vers l’extrémité basse du tracé, jusque vers 40 Hz.
-- **À partir d’environ 350 Hz et jusqu’à la fin du graphe.** La baisse devient nette au-delà d’environ 500 Hz.
+- **D’un peu plus de 300 Hz jusqu’à la fin du graphe.** Les courbes se croisent juste après la graduation 300 Hz. La baisse devient nette au-delà d’environ 500 Hz.
 
-Les bornes sont des lectures approchées. Dans les zones où les deux courbes se superposent presque, le gain est très faible.
+Les bornes sont des lectures approchées. Vers 80 Hz, les deux courbes se superposent presque et le gain reste inférieur à 1 dB.
 
 ### Q3.2
 
 > [!INDICATION]
-> Comparer l’aspect du spectre fourni à celui d’un son périodique, dont les composantes se lisent à la fréquence fondamentale et à ses multiples.
+> Comparer l’aspect du spectre fourni à celui d’un son périodique, dont les fréquences sont des multiples entiers de la fréquence fondamentale.
 
 #### Solution
 
-**Rappel de cours.** Le spectre d’un son périodique est formé de raies à la fréquence fondamentale et, selon la forme du signal, à certains de ses multiples entiers. Le spectre de l’avion au décollage occupe une bande de fréquences avec de nombreuses fluctuations et sans série reconnaissable de raies harmoniques. **Ce spectre est celui d’un bruit non périodique.**
+**Rappel de cours.** Pour un son de période fondamentale $T$, les fréquences des raies du spectre sont des multiples entiers de $1/T$. Certaines raies peuvent être absentes, y compris celle de fréquence $1/T$. Le spectre de l’avion au décollage occupe une bande de fréquences avec de nombreuses fluctuations et sans série reconnaissable de raies harmoniques. **Ce spectre est celui d’un bruit non périodique.**
 
 ### Q3.3
 
@@ -914,4 +916,4 @@ $$
 - Pour un seuil dans un modèle exponentiel, isoler le terme exponentiel et vérifier que le logarithme porte sur une quantité positive. Pour justifier un minimum de fonction, étudier le signe de la dérivée sur tout l’intervalle.
 - Garder les valeurs intermédiaires jusqu’au résultat final. Une énergie en joules divisée par une durée en secondes donne des watts. Une puissance en watts multipliée par une durée en heures donne des watts-heures.
 - Pour un dimensionnement, traduire le sens du seuil dans l’arrondi. Le nombre de sacs s’arrondit par excès pour garantir la masse minimale.
-- Pour lire un graphe, commencer par les unités et les graduations. Une période se mesure plus précisément sur plusieurs cycles et une atténuation se calcule en comparant les niveaux à la même fréquence. La puissance de base 10 convertit ensuite l’écart en décibels en rapport d’intensités.
+- Pour lire un graphe, commencer par les unités et les graduations. Une période se mesure plus précisément sur plusieurs cycles et une atténuation se calcule en comparant les niveaux à la même fréquence. Pour une atténuation de $A$ décibels, le rapport de l’intensité sans casque à l’intensité avec casque vaut $10^{A/10}$.

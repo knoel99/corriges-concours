@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le thème italien de l’ENS de Lyon porte sur un extrait de *Trois femmes puissantes* de Marie NDiaye (2009). L’épreuve dure quatre heures, sans dictionnaire. Alors que leur mère attend encore le retour de Sony, Norah et sa sœur savent déjà que leur père le gardera auprès de lui.
@@ -40,7 +42,7 @@ Gli anni passavano e la dolorosa condiscendenza della loro madre ebbe per unica 
 
 Ma lui sapeva che lei mentiva, lo sapeva anche lei e, col fiato mozzo, non poté aggiungere altro.
 
-Che il loro padre non avrebbe mai voluto accollarsi le due figlie, che non avrebbe fatto nulla per trattenerle accanto a sé, era talmente evidente che la madre permise loro di andare laggiù, mandando Norah e sua sorella come emissarie della sua immensa afflizione, del suo amore un po’ disincarnato per un ragazzo di cui il padre le mandava di tanto in tanto una foto, scattata male, sempre sfocata, in cui Sony non mancava mai di sorridere e che attestava anche la sua buona salute, la sua sorprendente bellezza, la magnificenza del suo guardaroba.
+Che il loro padre non avrebbe mai voluto accollarsi le due figlie, che non avrebbe fatto alcun tentativo di trattenerle accanto a sé, era talmente evidente che la madre permise loro di andare laggiù, mandando Norah e sua sorella come emissarie della sua immensa afflizione, del suo amore un po’ disincarnato per un ragazzo il cui padre le mandava di tanto in tanto una foto, scattata male, sempre sfocata, in cui Sony non mancava mai di sorridere e che attestava anche la sua buona salute, la sua sorprendente bellezza, la magnificenza del suo guardaroba.
 
 Perché il villaggio turistico che il loro padre aveva rilevato quando era ancora in costruzione e che aveva attrezzato di tutto punto, con gran lusso, lo stava rendendo assai ricco.
 

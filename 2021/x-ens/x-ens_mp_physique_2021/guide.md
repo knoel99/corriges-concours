@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Comment l’énergie solaire met-elle l’air en mouvement, et pourquoi cet air forme-t-il des nuages en montant ?** Les 43 questions de « Thermodynamique de l’atmosphère » suivent d’abord une parcelle d’air, puis étudient l’ensemble de la troposphère, avant de descendre à l’échelle d’une goutte.
@@ -67,6 +69,8 @@ Par élimination, le flux sortant au sommet vaut $sT_a^4=I$. On obtient
 $$T_a=\left(\frac{I}{s}\right)^{1/4}$$
 
 $$T_0=2^{1/4}T_a$$
+
+On retrouve pour $T_a$ la valeur numérique de la Q1. En utilisant $2^{1/4}\simeq1{,}2$ donné en annexe, on obtient
 
 $$\boxed{T_a\simeq 2{,}5\times10^2\ \mathrm{K}}$$
 
@@ -174,7 +178,7 @@ Pour un déplacement initial **vers le haut**, deux cas se présentent.
 - Si $T_f<T_e$, la parcelle plus dense redescend vers son niveau initial. L’atmosphère est **stable**.
 - Si $T_f>T_e$, la parcelle plus légère poursuit son ascension. L’atmosphère est **instable**.
 
-Pour un déplacement initial vers le bas, une remontée est cette fois stabilisante. La stabilité correspond toujours à une force de rappel.
+Pour un déplacement initial vers le bas, si $T_f>T_e$, la parcelle remonte vers son niveau initial et l’atmosphère est stable. Si $T_f<T_e$, la parcelle poursuit sa descente et l’atmosphère est instable. La stabilité correspond toujours à une force de rappel.
 
 ### Q8
 
@@ -243,7 +247,7 @@ Entre 3 et 4 km, la température passe d’environ 241 à 231 K. C’est dans ce
 
 #### Solution
 
-Sur la figure 2, la température décroît presque linéairement d’environ 288 K au sol à 216 K vers 11 km. La pente $\Delta T/\Delta z$ vaut environ $-7\ \mathrm{K\,km^{-1}}$. C’est la **troposphère**. La convection transporte de l’énergie vers le haut et atténue la forte décroissance prévue près du sol par le seul rayonnement. La pente est même moins raide que celle de l’adiabatique sèche.
+Sur la figure 2, la température décroît presque linéairement d’environ 288 K au sol à 216 K vers 11 km. La pente $\Delta T/\Delta z$ vaut environ $-7\ \mathrm{K\,km^{-1}}$. C’est la **troposphère**. Sur les cinq premiers kilomètres, la baisse est d’environ 30 K sur la figure 2 et 70 K sur la figure 1. À altitude comparable, le gradient moyen du profil standard est donc environ deux fois moins raide. La convection transporte de l’énergie vers le haut et atténue la forte décroissance prévue près du sol par le seul rayonnement. La pente est même moins raide que celle de l’adiabatique sèche.
 
 La **tropopause** marque la rupture de pente vers 11 km. De là à 20 km, la **basse stratosphère** représentée est pratiquement isotherme, donc stable, comme le haut du profil radiatif. La redistribution convective a modifié le profil sur toute une couche, dont l’épaisseur diffère de celle de la zone initialement instable.
 
@@ -883,7 +887,7 @@ Les deux courbes partent de l’origine pour $G-G(0)$, avec une tangente horizon
 
 #### Solution
 
-À température et pression imposées, la goutte évolue de façon à diminuer $G$. Pour $\mu_l>\mu_v$, **toute goutte s’évapore**. Il en va de même à égalité des potentiels, à cause du coût de surface.
+À température et pression imposées, la goutte évolue de façon à diminuer $G$. Dans le modèle à potentiels fixés de la Q37, pour $\mu_l>\mu_v$, **toute goutte s’évapore**. Il en va de même à égalité des potentiels, à cause du coût de surface.
 
 Pour $\mu_l<\mu_v$, le coefficient $a$ est positif. À rayon non nul, le signe de $G'(r)$ est celui de $2\sigma-ar$. La dérivée s’annule donc à un rayon positif
 
@@ -1014,7 +1018,7 @@ $$\boxed{\frac{E_{a,\text{cône}}}{E_{a,\text{sphère}}}=\frac{\tan^2\theta}{4}}
 
 $$\frac{J_{\text{cône}}}{J_{\text{sphère}}}=\exp\left[\frac{E_{a,\text{sphère}}-E_{a,\text{cône}}}{k_{\mathrm B}T}\right]$$
 
-Les cavités telles que $\tan\theta<2$ abaissent la barrière si elles sont assez grandes pour accueillir le germe critique. Dans une cavité étroite, un petit disque d’interface suffit pour un volume liquide important. D’après la Q40, la probabilité de formation d’un germe croît alors fortement. **Les particules offrant de tels sites favorisent la formation des nuages par nucléation hétérogène.**
+Les cavités telles que $\tan\theta<2$ abaissent la barrière si elles sont assez grandes pour accueillir le germe critique. Dans une cavité étroite, un petit disque d’interface suffit pour un volume liquide important. Le taux de formation des germes augmente alors. L’effet peut être important du fait de la dépendance exponentielle à la barrière. **Les particules offrant de tels sites favorisent la formation des nuages par nucléation hétérogène.**
 
 > [!METHODE]
 > Une cavité de demi-angle $45^\circ$ divise la barrière par quatre dans ce modèle. Même si le rayon critique est alors le même que pour une goutte sphérique, le taux de nucléation augmente. Le modèle néglige toute variation d’énergie liée au mouillage de la paroi.
