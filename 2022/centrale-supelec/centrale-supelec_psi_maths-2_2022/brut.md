@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 heures, calculatrice autorisée. On note $w(t)=e^{-t}/t$ pour $t>0$. L'espace $E$ est formé des fonctions réelles continues sur $]0,+\infty[$ telles que $f^2w$ soit intégrable. Les parties I et II étudient cet espace ; la partie III construit un endomorphisme intégral symétrique $U$. La partie IV classe certaines solutions d'une équation différentielle à paramètre. La partie V en déduit des éléments propres de $U$.
@@ -93,7 +95,9 @@ L'intégrale est bien définie par Q9. Elle est bilinéaire par linéarité de l
 
 ### Q12
 #### Solution
-Pour chaque $t>0$, $k_x(t)\to0$ lorsque $x\to0^+$. Pour $0<x\le1$, on a $0\le k_x(t)\le k_1(t)$. Le majorant $k_1^2w$ est intégrable par Q5. Le théorème de convergence dominée donne $\|k_x\|^2\to0$, puis
+Pour chaque $t>0$, $k_x(t)\to0$ lorsque $x\to0^+$. Pour $0<x\le1$, on a $0\le k_x(t)\le k_1(t)$. Le majorant $k_1^2w$ est intégrable par Q5.
+
+Pour toute suite $(x_n)$ de $]0,1]$ tendant vers $0$, le théorème de convergence dominée donne $\|k_{x_n}\|^2\to0$. Par caractérisation séquentielle de la limite et continuité de la racine carrée,
 $$\boxed{\lim_{x\to0^+}\|k_x\|=0.}$$
 
 ### Q13
@@ -104,7 +108,10 @@ $$\boxed{I_k=k!\quad(k\in\mathbb N).}$$
 ### Q14
 #### Solution
 Par Q13, pour $m,n\ge1$,
-$$\langle p_m\mid p_n\rangle=\int_0^\infty t^{m+n-1}e^{-t}\,dt=(m+n-1)!.$$
+$$\begin{aligned}
+\langle p_m\mid p_n\rangle&=\int_0^\infty t^{m+n-1}e^{-t}\,dt\\
+&=(m+n-1)!.
+\end{aligned}$$
 Ce nombre est non nul même si $m\ne n$ : **la famille n'est pas orthogonale**.
 
 ## Partie III — Un opérateur sur $E$
@@ -125,7 +132,7 @@ $$\boxed{u_f(x)=\int_0^x(1-e^{-t})\frac{f(t)}{t}\,dt+(e^x-1)\int_x^\infty f(t)w(
 
 ### Q17
 #### Solution
-Notons $A_f(x)$ la première intégrale de Q16 et $B_f(x)=\int_x^\infty f(t)w(t)\,dt$. Les intégrandes étant continus sur $]0,+\infty[$, ces fonctions sont de classe $\mathcal C^1$ et
+Notons $A_f(x)$ la première intégrale de Q16 et $B_f(x)=\int_x^\infty f(t)w(t)\,dt$. Ces deux intégrales convergent par Q16. Par la relation de Chasles, leurs variations entre deux bornes strictement positives s'écrivent comme des intégrales sur un segment. Les intégrandes étant continus, $A_f$ et $B_f$ sont de classe $\mathcal C^1$ et
 $$\begin{aligned}
 A_f'(x)&=(1-e^{-x})f(x)/x,\\
 B_f'(x)&=-f(x)w(x).
@@ -219,8 +226,10 @@ $$\boxed{\langle f\mid U(g)\rangle=\langle U(f)\mid g\rangle.}$$
 #### Solution
 La dérivation terme à terme est valable pour tout $x$. Pour $f(x)=\sum_{n\ge0}a_nx^n$, on obtient
 $$x(f''-f')+pf=pa_0+\sum_{n\ge1}\bigl(n(n+1)a_{n+1}+(p-n)a_n\bigr)x^n.$$
-La somme est nulle sur $]0,+\infty[$ si et seulement si tous ses coefficients sont nuls, par unicité du développement en $0$. Comme $p\ne0$, les conditions nécessaires et suffisantes sont
-$$a_0=0,\qquad n(n+1)a_{n+1}=(n-p)a_n\quad(n\ge1).$$
+Si cette somme est nulle sur $]0,+\infty[$, tous ses coefficients sont nuls. En effet, un premier coefficient non nul $c_k$ donnerait un équivalent $c_kx^k$ en $0^+$. Réciproquement, l'annulation des coefficients annule la somme.
+
+Comme $p\ne0$, il faut et il suffit que $a_0=0$ et que
+$$n(n+1)a_{n+1}=(n-p)a_n\quad\text{pour tout entier }n\ge1.$$
 
 **IV.A — Recherche de solutions polynomiales**
 
@@ -259,7 +268,7 @@ La constante demandée est **$C=-b_1/p!$**.
 
 ### Q36
 #### Solution
-Pour $p\ne0$ non entier strictement positif, prenons $a_0=0$, $a_1=1$ et définissons les autres coefficients par Q30. Aucun $a_n$ d'indice $n\ge1$ n'est nul puisque $p\notin\mathbb N^*$. Comme
+Pour $p\ne0$ et $p\notin\mathbb N^*$, prenons $a_0=0$, $a_1=1$ et définissons les autres coefficients par Q30. Aucun $a_n$ d'indice $n\ge1$ n'est nul puisque $p\notin\mathbb N^*$. Comme
 $$\left|\frac{a_{n+1}}{a_n}\right|=\frac{|n-p|}{n(n+1)}\longrightarrow0,$$
 la série a un rayon de convergence infini par le critère de d'Alembert. Par Q30, **sa somme est une solution non nulle**. Tout choix $a_1\ne0$ convient de même.
 
@@ -276,7 +285,7 @@ Il y a égalité pour $n=q$.
 
 ### Q39
 #### Solution
-Posons $K=2^q q!|a_q|$, strictement positif car la solution fixée est non nulle et la récurrence ne s'annule pas. Par Q38, pour $x>0$,
+Comme la série de $f$ converge absolument pour tout réel, la série qui définit $\psi$ a un rayon de convergence infini. Sa somme est donc continue. Posons $K=2^q q!|a_q|$, strictement positif car la solution fixée est non nulle et la récurrence ne s'annule pas. Par Q38, pour $x>0$,
 $$\psi(x)\ge K\left(e^{x/2}-\sum_{n=0}^{q-1}\frac{(x/2)^n}{n!}\right).$$
 La somme finie est négligeable devant $e^{x/2}$ en $+\infty$. Pour $x$ assez grand, $\psi(x)\ge Ke^{x/2}/2$, donc $\psi(x)^2w(x)\ge K^2/(4x)$. L'intégrale de ce minorant diverge en $+\infty$ ; **$\psi\notin E$**.
 
