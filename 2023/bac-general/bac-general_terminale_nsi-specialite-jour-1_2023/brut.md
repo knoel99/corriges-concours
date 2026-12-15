@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 23-NSIJ1ME1 du 20 mars 2023 dure 3 h 30 et se traite sans calculatrice. Les trois exercices sont obligatoires. Le premier porte sur les bases relationnelles et SQL (3 points), le deuxième sur le routage IP (3 points) et le troisième sur la programmation objet et la coloration d’une carte en Python (6 points).
