@@ -4,15 +4,20 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’écrit du Département Géographie et Territoires comporte deux tâches, dans cet ordre. Il faut dégager la ou les thèses de l’article dans un résumé critique, puis discuter ses apports et ses limites pour son propre projet de recherche. Les deux exercices doivent tenir dans une copie double. Au brouillon, réserver de la place aux deux tâches et choisir une transition qui relie une difficulté précise du texte à la question de recherche.
 
-Le registre du dépôt identifie Jean-Pierre Orfeuil comme auteur de l’article distribué séparément. En l’absence de cet article dans le dossier local, le plan guide la lecture à faire sur le texte intégral. La discussion prend pour exemple un projet sur les déplacements quotidiens dans l’est lyonnais.
+Le jury choisit l’article en fonction du projet présenté dans le dossier de candidature. La discussion prend pour exemple un projet sur les déplacements quotidiens dans l’est lyonnais.
+
+> [!JURY]
+> Le rapport de 2022 demande de situer les apports et les limites de l’article dans la littérature dès le résumé critique. Dans la discussion, montrez comment la lecture a fait évoluer votre question de recherche ou votre manière d’enquêter.
 
 ## Analyse du dossier
 
-### Document 1 — Article de Jean-Pierre Orfeuil
+### Document 1 — Jean-Pierre Orfeuil, « Les débats sur la densité, la mobilité et la sobriété » (*Constructif*, n° 57, novembre 2020)
 
 > [!INDICATION]
 > À la première lecture, cherchez les passages où l’auteur pose sa question, puis ceux où il y répond. Quelles précisions faudrait-il garder pour que sa réponse reste valable ?
@@ -22,7 +27,7 @@ Le registre du dépôt identifie Jean-Pierre Orfeuil comme auteur de l’article
 
 #### Solution
 
-La seule attribution confirmée par le registre local est le nom de l’auteur. Le libellé « Géographie — densité, mobilité et sobriété » désigne l’épreuve dans le catalogue. La question de l’article, les thèses, la date de publication et les preuves attendent la lecture du document distribué.
+**Orfeuil conteste l’idée que seule la ville compacte permette une mobilité sobre.** Les habitants des centres parcourent moins de kilomètres au quotidien, mais leur mobilité à longue distance peut réduire l’avantage énergétique ainsi acquis. À l’inverse, les habitants du périurbain peuvent limiter certains trajets en voiture si des services de proximité, le télétravail ou des itinéraires cyclables sûrs leur sont accessibles.
 
 Le résumé critique reformule la question traitée et la réponse qu’y apporte l’auteur. Un thème tel que les déplacements en ville désigne un objet général. Pour dégager une thèse, il faut pouvoir énoncer une proposition défendue sur cet objet et expliquer ce qui conduit l’auteur à l’avancer. Une fois le fil établi, conserver les observations qui soutiennent le raisonnement et expliciter la portée de la conclusion. Si l’auteur distingue plusieurs situations, garder les conditions qui expliquent l’écart entre elles.
 
@@ -36,13 +41,13 @@ Le résumé critique reformule la question traitée et la réponse qu’y apport
 
 #### Solution
 
-La question de lecture découle du problème posé par l’auteur. Elle devra reprendre ce qu’il compare, le type de déplacement qu’il considère et le résultat dont il cherche à rendre compte, selon le texte. La discussion pose ensuite une question à instruire sur un nouveau terrain et explique le lien entre les deux démarches.
+La ville compacte est-elle indispensable à la sobriété des déplacements ? Pour répondre, Orfeuil examine quelles mobilités entrent dans le bilan énergétique et de quelles solutions disposent les habitants. Le projet lyonnais reprend la seconde question en se limitant aux déplacements quotidiens.
 
 Pour le projet proposé, la question est la suivante. **Dans quelles conditions la densité résidentielle peut-elle favoriser des déplacements quotidiens moins énergivores tout en préservant l’accès aux emplois et aux services ?** L’accès aux destinations compte dans l’évaluation. Une baisse des kilomètres parcourus pourrait s’expliquer par des trajets plus courts ou par l’abandon de certaines activités. Le protocole doit permettre d’interpréter cette baisse.
 
 ## Plan détaillé
 
-Le résumé suit les étapes du raisonnement et apprécie la portée des conclusions en s’appuyant sur les preuves retenues par l’auteur. Les deux parties qui suivent servent de trame de lecture à adapter au mouvement réel de l’article. La discussion vient à la suite, comme le prescrit le feuillet.
+Le résumé suit les étapes du raisonnement et apprécie la portée des conclusions en s’appuyant sur les preuves retenues par l’auteur. On peut partir des arguments en faveur de la ville compacte, puis examiner ce qui en limite la portée. La discussion vient à la suite, comme le prescrit le feuillet.
 
 | Question au brouillon | Élément à relever dans l’article | Usage dans la copie |
 | --- | --- | --- |
@@ -57,8 +62,8 @@ Le résumé suit les étapes du raisonnement et apprécie la portée des conclus
 
 #### Solution
 
-- **I.1 — Poser le problème étudié.** Présenter l’auteur, l’objet et l’échelle d’étude avec les informations données dans le document. Dégager la réponse centrale. Si l’auteur défend plusieurs propositions, préciser la contribution de chacune à la réponse générale.
-- **I.2 — Rendre compte de la démonstration.** Résumer les arguments dans leur ordre logique en conservant les observations qui les étayent. Pour une comparaison, préciser les unités comparées, l’indicateur retenu et le sens de l’écart. Une éventuelle recommandation d’aménagement doit être rattachée aux observations qui la motivent.
+- **I.1 — Poser le problème étudié.** Aux Pays-Bas, le modèle de la ville compacte répond d’abord au souci de préserver les terres agricoles et les espaces naturels. La courbe de Newman et Kenworthy (1989) ajoute un argument énergétique. En abscisse figure la densité en habitants par hectare, en ordonnée la consommation d’énergie des déplacements en gigajoules par habitant. La courbe est décroissante. Orfeuil souligne que les métropoles comparées ont des niveaux de développement différents et que les ventes de carburant ne corroborent pas l’ampleur des écarts.
+- **I.2 — Changer d’échelle.** En France, les périurbains dépendent davantage de l’automobile et parcourent en moyenne 29 km par jour, contre 17 km pour les habitants des villes-centres. L’économie sur le logement tend à compenser le surcoût des trajets dans le budget des ménages. Cette compensation financière laisse entière la question de l’énergie consommée.
 
 ### Partie II — Délimiter ce que l’argument permet d’établir
 
@@ -67,10 +72,11 @@ Le résumé suit les étapes du raisonnement et apprécie la portée des conclus
 
 #### Solution
 
-- **II.1 — Vérifier le périmètre des mesures.** S’il y a un tableau ou une figure, en lire la source, la période, l’unité, le champ et la légende. Une carte de densité résidentielle renseigne la répartition des habitants selon un découpage donné. Pour expliquer les pratiques de mobilité, il faut également examiner la localisation des destinations et les possibilités d’y accéder. Si un élément graphique est illisible, s’en tenir au résultat que le texte établit.
-- **II.2 — Établir la portée de la comparaison.** Une relation entre deux moyennes de secteurs caractérise ces secteurs. Pour examiner comment jouent les caractéristiques des ménages, il faudrait des observations à leur échelle. Pour attribuer un effet à la densité, il faudrait aussi examiner un facteur qui peut varier avec elle, comme la desserte ou la proximité des emplois, et montrer comment la méthode en tient compte.
+- **II.1 — Vérifier le périmètre des mesures.** Les enquêtes saisissent mal certaines navettes quotidiennes entre agglomérations. Dans les moyennes et grandes agglomérations, les personnes qui travaillent dans une autre agglomération représentent 9 % des actifs. Leurs navettes produisent 29 % des émissions de gaz à effet de serre des trajets domicile-travail. Un habitant du centre peut donc lui aussi parcourir de longues distances en voiture pour travailler. Les voyages occasionnels, même rares, peuvent aussi peser lourd dans le bilan énergétique.
+- **II.2 — Discuter l’explication.** Selon l’hypothèse de l’« effet barbecue », les ménages qui disposent d’un jardin partiraient moins souvent en week-end. À Genève et à Zurich, Sébastien Munafò (2016) observe que les habitants des centres cumulent davantage de kilomètres lors de leurs voyages occasionnels. Certains partent visiter d’autres villes. L’analyse des motifs ne confirme pas l’hypothèse d’un manque de verdure à compenser. Dans les deux agglomérations, les habitants des centres consomment malgré tout moins d’énergie sur l’année pour se déplacer, en grande partie parce qu’ils utilisent moins la voiture.
+- **II.3 — Examiner les solutions proposées.** Orfeuil voit dans la crise sanitaire un accélérateur du télétravail et de l’usage du vélo à assistance électrique. Le premier dépend du métier exercé, le second de la sécurité des itinéraires. En milieu peu dense, un service itinérant peut aussi éviter aux usagers de se déplacer.
 
-La transition vers le projet peut s’appuyer sur une limite qui appelle une vérification précise sur un terrain différent.
+Pour passer au projet, partir d’une difficulté de mesure. Deux ménages qui parcourent peu de kilomètres ont-ils le même accès aux activités dont ils ont besoin ?
 
 ## Discussion du projet de recherche
 
@@ -83,9 +89,9 @@ La transition vers le projet peut s’appuyer sur une limite qui appelle une vé
 #### Solution
 
 - **Terrain et hypothèse.** Comparer en 2022 les Gratte-Ciel à Villeurbanne et des secteurs de Meyzieu et de Genas. Le choix de secteurs à l’intérieur des communes laisse la possibilité d’étudier les variations locales. L’hypothèse de recherche est que le lien entre densité résidentielle et dépense d’énergie des trajets quotidiens varie avec la répartition des destinations et la desserte aux horaires utiles.
-- **Apport à préciser sur pièces.** Si l’article rapproche densité et distances parcourues, en retenir la relation pour construire la comparaison et relever comment ces deux grandeurs y sont mesurées. Dans le projet, comparer les temps d’accès aux mêmes types de destinations à densité proche. Un temps plus court peut tenir à la proximité d’un service ou à la possibilité d’une liaison directe. Ces mécanismes appellent des observations différentes, sur la localisation des activités dans le premier cas et sur les réseaux et horaires dans le second.
-- **Limite et adaptation du protocole.** Si l’article raisonne à partir de moyennes territoriales, préciser le type d’écart qu’elles décrivent avant de passer à l’échelle des ménages. Constituer des groupes aussi proches que possible par la composition familiale, le revenu et les horaires d’activité. Les trajets consignés sur une semaine donneraient les motifs, les distances et les modes. Des facteurs de consommation par mode permettraient d’estimer l’énergie d’usage, avec l’occupation des véhicules lorsqu’elle est pertinente. Les entretiens renseigneraient sur les déplacements auxquels les ménages ont renoncé. Ils permettraient aussi d’examiner si leurs habitudes de mobilité ont pesé sur le choix du quartier, ce qui influerait sur l’interprétation des écarts observés.
-- **Résultat attendu du protocole.** Déterminer dans quels secteurs et pour quels ménages les conditions de desserte et de proximité permettent des trajets moins énergivores à accès comparable. Une semaine de carnets éclaire les déplacements observés pendant cette période. Les voyages à longue distance et la variabilité au fil de l’année demanderaient une enquête complémentaire.
+- **Apport à l’enquête.** Le poids des navettes interurbaines justifie de suivre les actifs au-delà des limites de l’agglomération lyonnaise. En Île-de-France, Orfeuil relie les longues navettes à la concentration des emplois au lieu de travail. Mesurer donc séparément, dans des mailles de même superficie, la densité de population au domicile et la densité d’emplois à destination. À densité résidentielle comparable, relever les temps d’accès aux mêmes types de destinations aux heures utiles. Un temps plus court peut tenir à la proximité d’un service ou à la possibilité d’une liaison directe. Ces mécanismes appellent des observations différentes, sur la localisation des activités dans le premier cas et sur les réseaux et horaires dans le second.
+- **Limite et adaptation du protocole.** Les 12 km d’écart quotidien (29 − 17) entre les deux moyennes ne suffisent pas à isoler l’effet de la densité résidentielle. Constituer des groupes aussi proches que possible par la composition familiale, le revenu et les horaires d’activité. Les trajets consignés sur une semaine donneraient les motifs, les distances et les modes. Pour chaque personne, additionner les dépenses d’énergie de ses trajets. Chacune s’obtient en multipliant la distance parcourue par la consommation par voyageur-kilomètre du mode choisi. Si cette valeur tient déjà compte du remplissage du véhicule, l’utiliser telle quelle. Les entretiens renseigneraient sur les déplacements auxquels les ménages ont renoncé. Ils permettraient aussi d’examiner si leurs habitudes de mobilité ont pesé sur le choix du quartier, ce qui influerait sur l’interprétation des écarts observés.
+- **Résultat attendu du protocole.** Déterminer dans quels secteurs et pour quels ménages les conditions de desserte et de proximité permettent des trajets moins énergivores à accès comparable. Une semaine de carnets éclaire les déplacements observés pendant cette période. Pour tester l’« effet barbecue », comparer sur un an la fréquence et les motifs des départs en week-end de ménages comparables disposant ou non d’un jardin.
 
 ## Pièges à éviter
 
