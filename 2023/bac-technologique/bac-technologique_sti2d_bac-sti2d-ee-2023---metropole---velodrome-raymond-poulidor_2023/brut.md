@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Ingénierie, innovation et développement durable, enseignement spécifique Énergies et environnement, dure 4 h. Elle porte sur la piste et les équipements du vélodrome Raymond Poulidor à Bonnac-la-Côte. La partie commune compte pour 12 points et la partie spécifique pour 8 points. Les deux parties sont indépendantes, se traitent sur des copies séparées et tous les documents réponses sont à rendre.
@@ -103,11 +105,11 @@ $$
 La masse est d’environ 24,2 t. Avec $g$ égal à 9,81 m·s⁻², le poids vaut
 
 $$
-P_{\mathrm{dôme}} = mg
+P_{\text{dôme}} = mg
 $$
 
 $$
-\boxed{P_{\mathrm{dôme}} \simeq 2{,}38\times 10^5\,\mathrm{N}}
+\boxed{P_{\text{dôme}} \simeq 2{,}38\times 10^5\,\mathrm{N}}
 $$
 
 ### Q2.2
@@ -420,7 +422,7 @@ $$
 À 6 % de charge, la courbe du DTS5 donne une consommation $q_{\mathrm{carb}}$ d’environ 7,5 L·h⁻¹. Pour le réservoir plein de 1 100 L,
 
 $$
-t_{\mathrm{autonomie}} = \frac{V_{\mathrm{réservoir}}}{q_{\mathrm{carb}}}
+t_{\mathrm{autonomie}} = \frac{V_{\text{réservoir}}}{q_{\mathrm{carb}}}
 $$
 
 $$
@@ -502,6 +504,8 @@ $$
 $$
 
 Le résultat appartient à la plage de 135 à 160 lm·W⁻¹ du DTS11. **Le luminaire se classe en D**, qui correspond à l’ancienne classe A++ dans la grille du sujet. Le DTS10 annonce aussi une durée de vie de 100 000 h.
+
+Le modèle direct du DTS9 fournit $21\,900/197 \simeq 111{,}2$ lm·W⁻¹. **Le modèle indirect émet donc plus de flux lumineux par watt consommé.**
 
 ### QC.3
 
