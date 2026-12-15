@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d’ingénierie, innovation et développement durable (enseignement spécifique SIN) prévoit **une heure de préparation et vingt minutes d’interrogation**, dont dix pour l’exposé initial. La calculatrice est autorisée. L’étude part de la consommation électrique inutile d’un logement et suit la façon dont Ecojoko aide ses occupants à la réduire.
@@ -203,7 +205,7 @@ Un champ commence par son identifiant, suivi du nombre d’octets prévu dans le
 | Courant | `0x08` | `30 38 36 39 36` | `08696` | $8\,696\ \mathrm{mA}$ |
 | Tension | `0x09` | `32 33 30` | `230` | $230\ \mathrm{V}$ |
 
-Par exemple, `38` code le chiffre `8` et `39` code le chiffre `9`. Le zéro initial de `08696` fixe la largeur du champ. La valeur obtenue retrouve la mesure radio de la Q5. Pour un relevé simultané de tension et de courant, la puissance instantanée est leur produit.
+Par exemple, `38` code le chiffre `8` et `39` code le chiffre `9`. Le DTR6 impose cinq caractères pour le courant. Le zéro initial complète donc `8696` en `08696`. La valeur obtenue retrouve la mesure radio de la Q5. Pour un relevé simultané de tension et de courant, la puissance instantanée est leur produit.
 
 $$
 p(t)=u(t)i(t)
