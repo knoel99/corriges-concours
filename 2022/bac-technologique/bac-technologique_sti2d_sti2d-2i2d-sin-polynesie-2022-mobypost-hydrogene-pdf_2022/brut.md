@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d-2i2d-sin-polynesie-2022-mobypost-hydrogène pdf 2022 · Corrigé
+# Bac technologique STI2D — 2I2D (SIN), MobyPost et l’hydrogène, Polynésie 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -54,7 +56,7 @@ L’utilisation de ressources fossiles entraîne des **émissions de CO₂ en am
 
 #### Solution
 
-Le DT1.4 distingue **le stockage de l’hydrogène gazeux comprimé en réservoir** et **le stockage sous forme d’hydrures, dit solide**, à basse pression.
+Le DT1.4 distingue **le stockage de l’hydrogène gazeux comprimé en réservoir**, à haute pression, et **le stockage sous forme d’hydrures, dit solide**, à basse pression.
 
 ### Q2.2
 
@@ -425,9 +427,9 @@ $J=S$ signifie que le jour courant est du lundi au vendredi. $H=N$ est vrai à p
 
 Le synoptique DT2.3 indique le réseau **10.10.2.0/24**. Les 24 bits de préfixe correspondent au masque **255.255.255.0**. Il reste huit bits pour les hôtes. Une adresse désigne le réseau et une autre la diffusion.
 
-$$n_{\mathrm{hôtes}}=2^8-2$$
+$$n_{\text{hôtes}}=2^8-2$$
 
-$$n_{\mathrm{hôtes}}=\boxed{254}$$
+$$n_{\text{hôtes}}=\boxed{254}$$
 
 ### QC.2
 
@@ -439,7 +441,7 @@ La tablette reçoit l’adresse IPv4 **10.10.2.193**. Avec le masque 255.255.255
 
 #### Solution
 
-Dans la balise `<canvas id="cvs1" width="200" height="200">` du DR2.2, entourer **`width="200"` et `height="200"`**. L’augmentation de ces deux dimensions agrandit la surface de dessin de la jauge.
+Sur la ligne de l’élément `canvas` d’identifiant `cvs1` du DR2.2, entourer **`width="200"` et `height="200"`**. L’augmentation de ces deux dimensions agrandit la surface de dessin de la jauge.
 
 ### QC.4
 
