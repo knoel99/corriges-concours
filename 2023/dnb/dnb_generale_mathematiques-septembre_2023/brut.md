@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et compte 100 points. Les cinq exercices portent sur un QCM de connaissances, des tracés dans Scratch, les tarifs et la fréquentation d’une piscine, un trajet en funiculaire et la géométrie d’un triangle. Les réponses sont à justifier, sauf dans le QCM et à la question 2 de l’exercice 2.
@@ -26,7 +28,7 @@ L’épreuve dure 2 heures et compte 100 points. Les cinq exercices portent sur 
 
 #### Solution
 
-**Réponse A.** L’expression vaut $-15$.
+**Réponse C.** L’expression vaut $-7$.
 
 ### Q4
 
