@@ -4,20 +4,25 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** Le thème de russe de l’ENS de Lyon consiste à traduire un texte français en russe. La notice de 2023 renvoie à la [page 17 du fascicule de spécialité LC 363](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=17).
+Le thème de russe de l’ENS de Lyon consiste à traduire en russe l’extrait « Kotelnitch » de *Yoga* d’Emmanuel Carrère (2020). L’épreuve dure quatre heures et se déroule sans dictionnaire. [Sujet officiel, p. 17](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=17).
 
 **Problématique** — Comment restituer en russe le sens, le registre et le rythme du passage français ?
 
 ## Thème russe
 
-### Q1
+### Traduction du passage
 
 #### Solution
 
-**Le passage français et sa consigne manquent intégralement.** La seule phrase de la notice décrit la page de garde du fascicule. Elle ne fait pas partie du texte à traduire.
+**Котельнич**
 
-## Bilan
+Пятнадцатью годами раньше я снял документальный фильм в российском посёлке Котельнич. Съёмки растянулись на несколько месяцев. За это время мы с моей небольшой съёмочной группой встретили немало людей. Самыми интересными из них — теми, кому предстояло из обычных людей превратиться в персонажей фильма, — оказались начальник местной милиции и его молодая жена.
+Он, Саша, — красивый, обаятельный парень, но при этом взяточник, алкоголик и параноик. То он всячески вставлял нам палки в колёса, то уже на следующий день осыпал нас заверениями в вечной дружбе — на русский лад. Она, Аня, — хорошенькая мечтательница со склонностью к безобидным выдумкам. Она обожала всё французское, и наше присутствие приводило её в восторг, словно мы были, по её выражению, волхвами. Они вызывали у нас любопытство, они нам нравились. А потом случилось страшное: Аню убили — какой-то сумасшедший разрубил топором и её, и её восьмимесячного ребёнка. Поползли слухи, будто к этому был причастен Саша. […]
+Вернувшись в Париж, я взялся за монтаж и по ходу работы заметил, что пережитое нами в Котельниче перекликается с одной мучительной историей из моей собственной жизни — с одной из тех, что называют семейными тайнами и что могут преследовать несколько поколений. Ценой многих слёз […] я устроил подобие погребения для покойного — моего деда по материнской линии. Его никто так и не смог ни похоронить, ни оплакать, и он стал призраком. Я переплёл эти две истории — их и свою. Их семью, мою семью, наши трагедии.
+Закончив монтаж, я вернулся в Котельнич, чтобы показать фильм тем, кто стал его героями, прежде всего Саше. Я с тревогой ждал его реакции. Мы вместе посмотрели по его телевизору видеокассету VHS, которую я привёз с собой. Телевизор был таким старым, что я удивился, увидев цветное изображение. В конце Саша долго и молча разглядывал меня и наконец сказал: «Вот это хорошо. Ты приехал не только за нашим горем: ты и своё привёз».
 
-La traduction russe reste à établir à partir de la page 17 ou de sa transcription intégrale, avec les éventuelles notes.
+Эммануэль Каррер, *Йога*, 2020.
