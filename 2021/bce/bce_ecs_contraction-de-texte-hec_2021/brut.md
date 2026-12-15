@@ -4,24 +4,26 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 **Problématique** : Que se joue-t-il entre le maître et ses élèves dès le premier échange de regards, et qu’en reste-t-il une fois les leçons oubliées ?
 
-Enseigner suppose un dialogue. Pourtant, les théories pédagogiques juxtaposent le plus souvent deux monologues. Le maître expose, l’élève récite. Quelle économie si une seule voix enregistrée instruisait ainsi tout un pays ! Mais que resterait-il de l’éducation si chacun pouvait apprendre en dormant de quoi réussir tous ses examens ? // (50) Le prestige social des diplômes fait oublier que les matières enseignées servent de prétexte à une rencontre décisive.
+Enseigner suppose un dialogue. Pourtant, les théories pédagogiques le réduisent souvent à deux monologues. Le maître expose, l’élève récite. Quelle économie si une seule voix enregistrée instruisait tout un pays ! Or aucun gouvernement ne s’y est risqué. L’éducation disparaîtrait, réduite à de simples leçons apprises en dormant. // (50) Les diplômes ont une valeur sociale, mais les matières enseignées servent de prétexte à une rencontre décisive.
 
-Le premier matin d’école, l’enfant quitte la sécurité du foyer. À midi, sans avoir rien appris, il rentre changé à jamais. Il lui faut désormais se découvrir et découvrir autrui. // (100) Son désarroi, les préoccupations des adultes, puis l’habitude et l’oubli voilent la portée de cette initiation.
-
-* * *
-
-Chaque rentrée renouvelle l’épreuve. L’élève s’interroge sur ses chances et jauge son maître. L’autorité, d’abord attachée à la fonction, dépend désormais du libre assentiment de la classe. // (150) Le premier échange de regards scelle un pacte tacite qui règle la vie commune et infléchit la parole du maître autant que l’écoute des élèves.
-
-La meilleure méthode échoue avec un professeur chahuté, la plus rudimentaire peut réussir avec un maître estimé. Invoquer les méthodes offre un commode alibi. // (200) La pédagogie imagine un maître moyen devant une classe de niveau moyen. Elle explique tout après coup sans guère aider à agir ni à prévoir. Comme l’officier donnant son premier ordre, le professeur doit affronter seul le groupe. La première obéissance, que nul titre ne garantit, engage l’avenir. // (250)
+Le premier matin d’école, l’enfant quitte la sécurité du foyer. À midi, sans avoir rien appris, il rentre changé à jamais. Il lui faut désormais se découvrir et découvrir autrui. Son // (100) désarroi, les soucis des adultes et l’oubli voilent ce premier contact, qui annonce toute son éducation.
 
 * * *
 
-Mais que signifie le silence qui s’établit alors ? La parole du maître s’élabore avec la classe qu’elle forme. Un public adulte peut contester un orateur. Les enfants attendent du maître la vérité et lui prêtent l’infaillibilité jadis reconnue aux parents. Comment avouer ses limites sans déchoir ? // (300) En se levant, les élèves saluent en tout maître, même médiocre, le garant d’un idéal d’humanité. De la maternelle à l’université, chaque leçon ranime une attente qu’aucune ne saurait combler.
+Chaque rentrée renouvelle l’épreuve. L’élève s’interroge sur ses chances et jauge son maître. L’autorité, d’abord attachée à la fonction, dépend désormais du libre assentiment de la classe. Le // (150) premier échange de regards scelle un pacte tacite qui règle la vie commune et infléchit la parole du maître autant que l’écoute des élèves.
 
-Le professeur hésite parfois au seuil de l’amphithéâtre. Un seul mot peut bouleverser deux existences. // (350) Chacun devient pour lui-même une question. Cette épreuve métaphysique justifie les larmes de l’écolier.
+La meilleure méthode échoue avec un professeur chahuté, la plus rudimentaire peut réussir avec un maître estimé. Invoquer les méthodes offre un commode alibi. La // (200) pédagogie imagine un maître moyen devant une classe de niveau moyen. Elle explique tout après coup sans guère aider à agir ni à prévoir. Comme l’officier, le professeur affronte seul le groupe. La hiérarchie appuie le premier ordre sans en garantir l’exécution. La première obéissance engage l’avenir. // (250)
 
-Les horaires, indispensables, permettent cette rencontre sans la garantir. L’éducation passe par l’enseignement, mais s’accomplit parfois sans lui, voire malgré lui. Les leçons s’oublient. Demeure la conscience de soi lentement conquise. // (400)
+* * *
 
-*(400 mots)*
+La banalité du premier cours masque un rituel qui dépasse l’épreuve de force. La parole du maître s’élabore avec la classe qu’elle forme. Un public adulte peut contester un orateur. Les enfants attendent du maître la vérité et lui prêtent l’infaillibilité jadis reconnue aux parents. Comment // (300) avouer ses limites sans déchoir ? En se levant, les élèves saluent en tout maître, même médiocre, le garant d’un idéal d’humanité. De la maternelle à l’université, chaque leçon ranime une attente qu’aucune ne saurait combler.
+
+Au seuil de l’amphithéâtre, le professeur s’inquiète de ce // (350) que chacun attend de l’autre. Un échange peut bouleverser une vie et conduire chacun à s’interroger sur soi. Cette épreuve métaphysique justifie les larmes de l’écolier.
+
+Les horaires, indispensables, ménagent la possibilité du dialogue entre maître et élève. L’éducation passe par l’enseignement, mais s’accomplit // (400) parfois sans lui, voire malgré lui. Les leçons s’oublient. Demeure la conscience de soi lentement conquise.
+
+*(417 mots)*
