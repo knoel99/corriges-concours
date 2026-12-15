@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Manta est un projet de bateau-usine qui collecte, trie et valorise les déchets plastiques en mer. L’épreuve de 2I2D dure **4 h** et comporte **35 questions** réparties en deux parties indépendantes.
@@ -43,9 +45,9 @@ $$\boxed{M_{\mathrm{rejets}}=8\,935\,200\ \mathrm{t}}$$
 
 L’objectif de collecte est de 500 tonnes sur la même période. Sa part dans les rejets annuels est
 
-$$r=100\,\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
+$$r=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
 
-$$r=100\times\frac{500}{8\,935\,200}$$
+$$r=\frac{500}{8\,935\,200}\simeq 0{,}000056$$
 
 $$\boxed{r\simeq 0{,}0056\,\%}$$
 
@@ -61,7 +63,7 @@ Le DT2 demande de **sensibiliser les populations** en recevant du public à quai
 
 **La collecte agit localement, mais sa part dans les rejets mondiaux reste très faible**, environ 0,006 %. Les mesures scientifiques aident à cibler les interventions. Les activités pédagogiques à quai et la diffusion de procédés de traitement peuvent réduire les rejets à la source. Le Manta associe donc action corrective et prévention.
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 ### Q2.1
 
@@ -102,7 +104,7 @@ Pour les seuls filets, la masse collectée pendant une heure est le produit de l
 
 $$M_h=\sigma_d S_R\times 1\ \mathrm h$$
 
-$$M_h=250\times0{,}269\times1\ \mathrm{kg}$$
+$$M_h\simeq 250\times0{,}269\times1\ \mathrm{kg}$$
 
 $$\boxed{M_h\simeq 67{,}3\ \mathrm{kg}}$$
 
@@ -110,9 +112,9 @@ Le DT4 indique 20 heures de collecte par jour. Les 67,25 kg collectés en une he
 
 $$M_j=\sigma_d S_R\times 20\ \mathrm h$$
 
-$$M_j=\frac{67{,}25\times20}{1\,000}\ \mathrm t$$
+$$M_j\simeq\frac{67{,}25\times20}{1\,000}\ \mathrm t$$
 
-$$\boxed{M_j=1{,}345\ \mathrm t}$$
+$$\boxed{M_j\simeq 1{,}345\ \mathrm t}$$
 
 Le calcul sans arrondi intermédiaire donne 1,346325 t, soit également **environ 1,35 t par jour**.
 
@@ -148,7 +150,7 @@ $$\boxed{M_{\mathrm{tot}}=510\ \mathrm t}$$
 
 Le traitement quotidien étant suffisant, **l’objectif annuel de 500 t est réalisable**, avec une marge de 10 t.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 ### Q3.1
 
@@ -189,7 +191,7 @@ Les deux lignes à compléter dans le DR2 se lisent sur le diagramme du DT3. La 
 
 #### Solution
 
-Pour un taux de disponibilité $d$ exprimé en pourcentage, la puissance réellement disponible est
+Pour un taux de disponibilité de $d$ pour cent, la puissance réellement disponible est
 
 $$P_{\mathrm{dispo}}=P_{\max}\frac{d}{100}$$
 
@@ -241,9 +243,9 @@ $$\boxed{C_0=23\,650\ \text{euros}}$$
 
 Pour la suite du sujet, l’énoncé fixe la production embarquée à **72 MWh**. Sa part dans les 110 MWh nécessaires à la propulsion vaut
 
-$$\tau=100\,\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
+$$\tau=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
 
-$$\tau=100\times\frac{72}{110}$$
+$$\tau=\frac{72}{110}\simeq 0{,}655$$
 
 $$\boxed{\tau\simeq 65{,}5\,\%}$$
 
@@ -310,7 +312,7 @@ Le DR3 corrigé porte −1 aux chocs et +1 à l’entretien pour l’acier. Le D
 
 L’accueil du public à quai exige une passerelle accessible et rigide. En mer, l’équipage doit disposer de cabines dont la température peut être maintenue à 22 °C.
 
-## Partie A — Comment rendre accessible le Manta pour les utilisateurs et les visiteurs ?
+## Partie A — Comment rendre accessible le Manta par les utilisateurs et les visiteurs ?
 
 ### QA.1
 
@@ -328,11 +330,11 @@ Le DTS1 tolère 8 % sur une longueur maximale de 2,00 m et 10 % sur 0,50 m au pl
 
 #### Solution
 
-Pour une variation de marée de 0,30 m, le DTS2 donne un dénivelé de 300 mm et une distance horizontale de 7 552 mm. La pente en valeur absolue, exprimée en pourcentage, est
+Pour une variation de marée de 0,30 m, le DTS2 donne un dénivelé de 300 mm et une distance horizontale de 7 552 mm. La pente en valeur absolue est le rapport suivant.
 
-$$p_{0{,}30}=100\,\frac{|\Delta z|}{L_{\mathrm{horizontal}}}$$
+$$p_{0{,}30}=\frac{|\Delta z|}{L_{\mathrm{horizontal}}}$$
 
-$$p_{0{,}30}=100\times\frac{300}{7\,552}$$
+$$p_{0{,}30}=\frac{300}{7\,552}\simeq 0{,}0397$$
 
 $$\boxed{p_{0{,}30}\simeq 3{,}97\,\%}$$
 
