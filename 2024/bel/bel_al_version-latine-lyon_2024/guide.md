@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-La version latine de l’ENS de Lyon, série Lettres et arts, consiste à traduire en français un passage latin. Pour la session 2024, la notice désigne la page 3 du recueil *Épreuves de spécialité*. **Le passage est absent du document fourni.** Les indications et les rappels de cours portent donc sur la méthode de la version. Les formes latines données en exemple servent à réviser la grammaire.
+La version latine de l’ENS de Lyon, série Lettres et arts, consiste à traduire en français un passage latin. Le passage de 2024, intitulé « Un architecte plein d’audace », est tiré de Vitruve, *De architectura*, livre II, préface, § 1–3. Dinocrate attire l’attention d’Alexandre et lui expose son projet pour le mont Athos. Le roi lui répond en examinant les conditions nécessaires à la vie d’une cité.
 
 **Problématique de traduction** — Comment restituer en français le sens et le mouvement de la phrase latine tout en conservant les rapports entre les propositions ?
 
@@ -14,21 +16,31 @@ La version latine de l’ENS de Lyon, série Lettres et arts, consiste à tradui
 
 ### Q1
 > [!INDICATION]
-> Sur la page du sujet, délimiter le passage à traduire. Lire d’abord le texte d’un bout à l’autre en relevant les personnes grammaticales et les changements de temps. Garder pour la relecture les mots dont le sens dépend de la suite.
+> Lire d’abord le texte d’un bout à l’autre en relevant les personnes grammaticales et les changements de temps. S’appuyer sur le chapeau pour retrouver le sujet de *polliciti essent*. Repérer ensuite le passage du récit au dialogue et identifier qui parle à chaque fois.
 
 > [!INDICATION]
-> Dans une phrase longue, souligner les verbes à un mode personnel et entourer les mots qui introduisent une subordonnée. Mettre provisoirement les relatives entre crochets. Peut-on alors repérer le verbe principal et son sujet ?
+> Dans la description du projet, souligner les verbes à un mode personnel et mettre provisoirement les relatives entre crochets. Quel nom *cuius* reprend-il ? Quel nom faut-il rétablir après *dextra* ?
 
 > [!INDICATION]
-> Rétablir chaque relative à sa place. Relier au brouillon les pronoms à leurs antécédents. Vérifier alors qui accomplit chaque action et dans quel ordre les faits se déroulent.
+> Dans le second paragraphe, repérer les deux emplois de *si*. Quel verbe introduit la question sur les terres ? Où se lit la conséquence d’une éventuelle fondation ? Repérer les deux corrélations qui organisent ensuite la réponse d’Alexandre.
 
 #### Solution
 
-**La traduction du passage de 2024 reste à établir.** La notice ne permet ni d’identifier l’auteur ni de délimiter l’extrait. Elle donne deux fois la même indication de provenance « Épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. »
+Les courtisans lui avaient promis de le présenter, mais ils tardèrent trop, attendant le moment propice. Aussi Dinocrate, pensant qu’ils se jouaient de lui, chercha-t-il en lui-même un recours. Il était en effet de très haute taille, avec un visage avenant, une grande beauté et un port majestueux. Se fiant donc à ces dons de la nature, il laissa ses vêtements à son logis, s’enduisit le corps d’huile, se ceignit la tête de feuillage de peuplier, se couvrit l’épaule gauche d’une peau de lion et, tenant une massue de la main droite, s’avança devant l’estrade où le roi rendait la justice. Comme cette apparition singulière avait détourné l’attention de l’assistance, Alexandre l’aperçut. Étonné, il ordonna qu’on lui fît place pour qu’il pût s’approcher et lui demanda qui il était. « Je suis Dinocrate, répondit-il, architecte macédonien, et je t’apporte des idées et des plans dignes de ta gloire. J’ai en effet donné au mont Athos, dans mon projet, la forme d’une statue d’homme. Dans sa main gauche, j’ai dessiné les remparts d’une très vaste cité et, dans sa main droite, une vasque destinée à recueillir l’eau de tous les cours d’eau de cette montagne pour qu’elle se déverse de là dans la mer. »
+
+Séduit par la conception du projet, Alexandre demanda aussitôt s’il y avait alentour des terres capables de faire vivre cette cité en lui fournissant du blé. Quand il eut constaté que ce n’était possible qu’avec des approvisionnements venus d’outre-mer, il prit la parole. « Dinocrate, je reconnais la qualité de l’agencement de ton plan et j’en suis charmé, mais je vois bien que, si quelqu’un fonde une colonie à cet endroit, son jugement sera critiqué. En effet, de même qu’un nouveau-né ne peut, sans le lait d’une nourrice, ni être nourri ni atteindre les étapes successives de sa croissance, de même une cité ne peut grandir sans terres ni récoltes qui en affluent à l’intérieur de ses remparts. Elle ne peut non plus compter de nombreux habitants sans vivres en abondance ni faire vivre sa population sans ressources suffisantes. Aussi, autant j’estime que ton projet mérite d’être approuvé, autant je juge qu’il faut écarter le site. Et je veux que tu restes auprès de moi, car je compte faire appel à tes services. »
+
+#### Analyse des difficultés
+
+**De la promesse à l’audience.** *Polliciti essent* est le plus-que-parfait du subjonctif de *polliceor*, déponent de sens actif. Le comparatif *tardiores* indique un excès et les courtisans attendent le moment opportun. Dans *se existimans ludi*, *se* reprend Dinocrate et sert de sujet à l’infinitif passif *ludi*. *Ab his* désigne les agents de la tromperie et *ab se* indique où Dinocrate cherche son recours. Les ablatifs de qualité qui suivent décrivent son physique et sa prestance. Le superlatif *amplissima* exprime une très grande taille. *Confisus* et *tenens* se rapportent à Dinocrate, tandis que le génitif *dicentis* s’accorde avec *regis*. La peau de lion et la massue évoquent Héraclès. *Nouitas* désigne le caractère insolite du costume, qui détourne l’attention de l’assistance.
+
+**Le projet du mont Athos.** *Athon* est à l’accusatif et se rend par le nom français usuel « Athos ». *Cuius* reprend la statue d’homme et indique à qui appartiennent les mains. Dans *dextra*, *manu* est sous-entendu. Le premier *quae* reprend *pateram* et le subjonctif *exciperet* indique à quoi la vasque est destinée. La seconde relative, à l’indicatif, désigne les cours d’eau de la montagne. *Ut* introduit le but et le sujet du passif *profunderetur* est l’eau recueillie dans la vasque.
+
+**La réponse d’Alexandre.** Après *quaesiit*, *si essent agri* ouvre une interrogative indirecte. Dans la réponse directe, *si qui deduxerit* pose une condition et *fore ut* annonce, après *animaduerto*, la conséquence future pour le fondateur. *Non posse* s’emploie absolument et donne « ce n’était possible que… » avec *nisi*. Dans la comparaison qui suit, *ali* et *perduci* sont des infinitifs passifs. *Tueri*, déponent, a un sens actif dans ses deux occurrences. Le participe *affluentibus* s’accorde avec *fructibus*. Les récoltes proviennent des terres et affluent dans les murs de la ville. La corrélation *ut… sic* rapproche la croissance de l’enfant de celle de la cité. La corrélation *quemadmodum… sic* oppose l’approbation du projet au rejet du site. Les adjectifs verbaux *probandam* et *inprobandum* sont attributs dans deux infinitives à *esse* sous-entendu. Enfin, *sum usurus* exprime l’intention et *tua opera*, à l’ablatif, est le complément de *utor*.
 
 #### Rappels de cours
 
-**Retrouver la fonction du relatif.** Le pronom relatif prend le genre et le nombre de son antécédent. Sa fonction dans la relative détermine son cas. Ainsi, *quos* peut reprendre un nom masculin pluriel au nominatif. Le relatif est lui-même à l’accusatif et, s’il est complément d’objet direct, se traduit par « que ». Pour tester l’analyse, réintroduire l’antécédent dans la relative en lui donnant le cas du pronom.
+**Retrouver la fonction du relatif.** Le pronom relatif prend le genre et le nombre de son antécédent. Sa fonction dans la relative détermine son cas. Ainsi, *quae* est le sujet de *exciperet* et reprend *pateram*, à l’accusatif. Pour tester l’analyse, réintroduire l’antécédent dans la relative en lui donnant le cas du pronom.
 
 **Situer les faits dans une proposition infinitive.** Après un verbe de déclaration, chercher le sujet de l’infinitive à l’accusatif. Le temps de l’infinitif situe le fait par rapport au moment de la déclaration. Pour mesurer l’effet d’un changement de temps dans la principale, comparer les deux dernières colonnes du tableau.
 
@@ -38,14 +50,17 @@ La version latine de l’ENS de Lyon, série Lettres et arts, consiste à tradui
 | *venisse* | Avant la déclaration | qu’il est venu | qu’il était venu |
 | *venturum esse* | Après la déclaration | qu’il viendra | qu’il viendrait |
 
-La forme *venturum* suppose ici un sujet masculin singulier à l’accusatif. Avec un sujet féminin singulier, on aurait *venturam esse*. Dans la dernière case, « viendrait » exprime le futur dans le passé.
+La forme *venturum* suppose ici un sujet masculin singulier à l’accusatif. Avec un sujet féminin singulier, on aurait *venturam esse*. Dans la dernière case, « viendrait » exprime le futur dans le passé. Chez Vitruve, *fore* est l’infinitif futur de *sum* et la tournure *fore ut* exprime une conséquence à venir.
 
 > [!PIEGE]
 > Deux « il » français peuvent désigner des personnes différentes. Dans une déclaration rapportée, *se* sujet de l’infinitive renvoie normalement à celui qui parle, tandis que *eum* peut désigner un autre homme. Si le français laisse planer un doute que le latin lève, répéter le nom de la personne concernée.
+
+> [!PIEGE]
+> Le contexte précise le sens de *populum*. Devant l’estrade du roi, il s’agit de l’assistance. Dans le discours sur le ravitaillement de la cité, il s’agit de sa population.
 
 > [!METHODE]
 > Relire la version une première fois en regard du latin. Pour chaque proposition, pointer le verbe, son sujet, les négations et les mots de liaison. Puis cacher le latin et relire le français seul. Si une action semble changer d’auteur ou si la chronologie devient incertaine, reprendre les pronoms et les temps avant de modifier le vocabulaire.
 
 ## Bilan
 
-Trois vérifications permettent de reprendre une phrase difficile. Quel mot le relatif remplace-t-il ? Qui est le sujet de chaque verbe ? À quel moment se situe chaque action par rapport au verbe principal ? L’application de ces vérifications à la version de 2024 nécessite le texte de la page 3 et ses éventuelles notes.
+Trois vérifications permettent de reprendre une phrase difficile. Quel mot le relatif remplace-t-il ? Qui est le sujet de chaque verbe ? À quel moment se situe chaque action par rapport au verbe principal ? Dans la réponse d’Alexandre, la lecture des corrélations permet aussi de distinguer la comparaison entre l’enfant et la cité du contraste entre le projet et le site.
