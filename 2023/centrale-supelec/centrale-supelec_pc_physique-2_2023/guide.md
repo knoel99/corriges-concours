@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Que faut-il mesurer pour réaliser un kilogramme ou un kelvin sans les définir à partir d'un objet particulier ?** Les deux parties répondent à cette question par des chemins indépendants.
@@ -83,7 +85,7 @@ $$\boxed{\vec F=BlI\,\vec u_z}$$
 
 #### Solution
 
-Soit $b$ le bras de levier de chaque force verticale supplémentaire. Le moment du poids ajouté a pour module $bmg$ et celui de la force de Laplace $bBlI$. Leurs signes sont contraires d'après Q3. Le retour à l'équilibre horizontal donne $bmg=bBlI$, donc
+Soit $b$ le bras de levier de chaque force verticale supplémentaire. Cette longueur est la même des deux côtés par symétrie par rapport au plan $(yCz)$ de la figure 1. Le plan $(xCz)$ cité dans l'énoncé est une coquille. Le moment du poids ajouté a pour module $bmg$ et celui de la force de Laplace $bBlI$. Leurs signes sont contraires d'après Q3. Le retour à l'équilibre horizontal donne $bmg=bBlI$, donc
 
 $$\boxed{m=\frac{BlI}{g}}$$
 
@@ -95,7 +97,9 @@ Il s'agit d'un bilan de **moments**, pas de l'annulation de la somme des deux fo
 
 #### Solution
 
-Une spire de diamètre $d$ a pour périmètre $\pi d$, donc $l=N\pi d$. Avec $N=600$ et $d=0{,}260\ \mathrm m$, cela donne environ $4{,}90\times10^2\ \mathrm m$ de fil actif. La force magnétique avec $|I|=10^{-2}\ \mathrm A$ est voisine de $4{,}9\ \mathrm N$. La masse correspondante est
+Une spire de diamètre $d$ a pour périmètre $\pi d$, donc $l=N\pi d$. Avec $N=600$ et $d=0{,}260\ \mathrm m$, cela donne environ $4{,}90\times10^2\ \mathrm m$ de fil actif.
+
+La force magnétique avec $|I|=10^{-2}\ \mathrm A$ est voisine de $4{,}9\ \mathrm N$. La masse correspondante est
 
 $$\boxed{m=\frac{BN\pi d\,|I|}{g}\simeq0{,}50\ \mathrm{kg}}$$
 
@@ -132,9 +136,12 @@ La tare et la masse auxiliaire disparaissent du résultat, de même qu'un biais 
 
 La première pesée exige une force descendante $mg/2$. À la seconde, la masse $m$ pèse déjà du côté de la bobine : il faut une force **montante** de même module. Par conséquent,
 
-$$\boxed{I_1=\frac{mg}{2Bl},\qquad I_2=-I_1}$$
+$$\boxed{\begin{aligned}
+I_1&=\frac{mg}{2Bl}\\
+I_2&=-I_1
+\end{aligned}}$$
 
-La valeur absolue du courant est moitié moindre que dans le montage de Q4. De plus, l'échauffement Joule, proportionnel à $I^2$ à résistance donnée, est le même lors des deux lectures. C'est utile pour conserver la même géométrie.
+La valeur absolue du courant vaut la moitié de celle du montage de Q4. De plus, la puissance dissipée par effet Joule, proportionnelle à $I^2$ à résistance donnée, est la même lors des deux lectures. Cela réduit le risque d'un écart de température qui modifierait la géométrie.
 
 **I.B.2) Phase dynamique**
 
@@ -144,7 +151,11 @@ La valeur absolue du courant est moitié moindre que dans le montage de Q4. De p
 
 #### Solution
 
-En statique, $mg=BlI$ dans le montage initial. En dynamique, la f.é.m. comptée avec l'orientation du sujet vaut $E=-Blv$. Le produit $EI$ vaut donc $-mgv$ :
+Associons fictivement au courant de pesée $I$ la vitesse $\vec v$ de la phase dynamique. D'après Q3, la puissance mécanique de la force de Laplace vaut
+
+$$\mathcal P_{\mathrm L}=\vec F\cdot\vec v=BlIv$$
+
+La f.é.m. orientée vaut $E=-Blv$. Le produit $EI$ vaut donc $-\mathcal P_{\mathrm L}$, ce qui traduit la conservation de la puissance dans le couplage électromécanique idéal. En statique, $BlI=mg$ dans le montage initial. Il en résulte
 
 $$\boxed{EI+mgv=0}$$
 
@@ -160,8 +171,9 @@ Les deux termes ont la dimension d'une puissance : volt fois ampère d'un côté
 #### Solution
 
 1. Éclairer un **Michelson** avec le laser monochromatique. Fixer le miroir de référence au bâti et le miroir mobile à la suspension qui se déplace avec la bobine. Orienter le bras mobile parallèlement à la vitesse, en incidence normale sur son miroir.
-2. Superposer les deux faisceaux de retour sur le CCD. Une légère inclinaison du miroir de référence permet d'observer des franges. Acquérir l'intensité sur un pixel fixe pendant la partie du mouvement à vitesse constante.
-3. Compter $N_f$ **cycles complets** d'intensité pendant $\Delta t$. Leur fréquence est $f_d=N_f/\Delta t$.
+2. Incliner légèrement le miroir de référence pour former un coin d'air. À la sortie de la séparatrice, dans la zone de recouvrement des faisceaux de retour, utiliser une lentille pour former sur le CCD une image du plan des franges près des miroirs.
+3. Acquérir l'intensité sur un pixel fixe pendant la partie du mouvement à vitesse constante. Choisir une cadence supérieure à $2f_d$ et un temps de pose court devant $1/f_d$.
+4. Compter $N_f$ **cycles complets** d'intensité pendant $\Delta t$. Leur fréquence est $f_d=N_f/\Delta t$.
 
 Dans le vide, ou avec un indice pris égal à 1, le déplacement $v\Delta t$ du miroir change la différence de marche de $2v\Delta t$ à cause de l'aller-retour. Deux maxima consécutifs sont séparés par une variation de différence de marche égale à $\lambda$. Il en résulte
 
@@ -264,23 +276,35 @@ Placer deux spires coaxiales de même rayon dans les plans $z=-a$ et $z=+a$. Les
                                       z ↓
 ```
 
-Les symboles ⊙ et ⊗ figurent le fil en coupe, avec courant respectivement vers le lecteur et vers la feuille. Les lignes représentées s'enroulent autour des brins ; près du centre elles s'approchent du plan médian et se dirigent vers l'extérieur. En un point de ce plan les deux contributions verticales se compensent par symétrie, les contributions radiales ont même sens, et il n'y a pas de champ azimutal. Inverser **les deux** courants donnerait un champ radial entrant.
+Les symboles ⊙ et ⊗ figurent le fil en coupe, avec courant respectivement vers le lecteur et vers la feuille. Le plan médian et les plans méridiens sont des plans d'antisymétrie de la distribution de courants. Le champ magnétique est tangent à ces plans. Dans le plan médian, les composantes axiales se compensent et les contributions radiales s'ajoutent vers l'extérieur. Inverser **les deux** courants donnerait un champ radial entrant.
+
+Dans la même coupe, les lignes proches du plan médian s'en approchent d'abord et s'en écartent ensuite pour revenir vers chaque spire. Voici l'allure à droite de l'axe. À gauche, la figure se déduit par symétrie.
+
+```text
+                       ←──────────────────╮
+                                           ↑
+ proche de l'axe   ↘───────→──────────────↗   loin de l'axe
+ plan z = 0     O ───────────────────────────────→ x
+                    ↗───────→──────────────↘
+                                           ↓
+                       ←──────────────────╯
+```
 
 ### Q15
 > [!INDICATION]
 > Ne pas confondre la valeur d'une composante dans le plan médian avec sa dérivée normale à ce plan.
 
 > [!INDICATION]
-> Près de l'axe, comparer l'effet d'un petit déplacement vers la spire du bas sur chacun des deux champs axiaux. Au loin, raisonner sur le produit $rB_r$.
+> Près de l'axe, comparer l'effet d'un petit déplacement vers la spire du bas sur chacun des deux champs axiaux. Au loin, observer comment les lignes de retour s'inclinent lorsqu'on s'écarte du plan médian.
 
 #### Solution
 
 Le champ dans le plan a pour caractéristiques : direction **radiale**, sens **sortant**, intensité $B_r(r,0)$ commune à tous les points d'un même cercle. Au centre il est nul : aucune direction radiale n'est privilégiée et les champs axiaux des deux spires s'annulent. Au loin son intensité tend aussi vers zéro.
 
 - **Au centre.** Si l'on descend légèrement depuis $O$, la spire du bas, dont le champ axial est dirigé vers le haut, devient prépondérante. Celle du haut est plus éloignée et son champ vers le bas diminue. Ainsi $B_z$ décroît avec $z$ sur l'axe au voisinage du milieu. Par continuité, $\partial_zB_z(r,0)<0$ pour les petits $r$.
-- **À grande distance.** La lecture des lignes de retour est inverse : juste hors du plan médian, le champ s'en écarte. On peut préciser le signe à l'aide du champ lointain d'une petite boucle. Ce champ dipolaire est en $1/r^3$ ; dans le plan équatorial de la boucle il est axial. Le plan d'observation étant décalé de $a$, la petite composante radiale comporte en plus un facteur de l'ordre de $a/r$. Les deux contributions radiales s'ajoutent : $B_r(r,0)\sim C/r^4$ avec $C>0$. Le produit $rB_r$ décroît alors, et $\partial_z B_z=-r^{-1}\partial_r(rB_r)$ est positif.
+- **À grande distance.** Les lignes de retour s'écartent du plan médian. Juste au-dessus, le champ a une composante verticale vers le haut, donc $B_z<0$. Juste au-dessous, $B_z>0$. Comme $B_z(r,0)=0$, l'inclinaison des lignes au premier ordre en $z$ donne un gradient axial positif.
 
-**Le gradient axial est négatif près du centre et tend vers zéro par valeurs positives au loin**, bien que $B_z(r,0)$ soit partout nul.
+**Le gradient axial est négatif près du centre et positif à grande distance**, bien que $B_z(r,0)$ soit partout nul.
 
 ### Q16
 > [!INDICATION]
@@ -295,7 +319,9 @@ Pour $I$ fixé, la norme de la force est
 
 $$F(R,0)=2\pi |I|R B_r(R,0)$$
 
-Au centre, le produit $R B_r$ s'annule. Près de l'axe, sa dérivée vaut $-R\partial_z B_z$, positive et proportionnelle à $R$ au premier ordre : **la courbe démarre en $R^2$**. Pour un grand rayon, le facteur $R$ ne compense pas la décroissance du champ et $F$ tend vers zéro, en décroissant.
+Au centre, le produit $R B_r$ s'annule. Près de l'axe, sa dérivée vaut $-R\partial_z B_z$, positive et proportionnelle à $R$ au premier ordre. **La courbe démarre en $R^2$.** À grande distance, le gradient de Q15 est positif, donc $F$ décroît.
+
+Pour comprendre son affaiblissement, considérer un tube de champ mince centré sur le plan médian. Le flux qui traverse une coupe cylindrique de rayon $R$ est proportionnel à $R B_r$ multiplié par l'épaisseur du tube. Le flux se conserve tandis que les lignes de retour s'écartent de plus en plus du plan en s'éloignant de l'axe. Le produit $R B_r$ devient donc très faible.
 
 ```text
  F
@@ -308,7 +334,7 @@ Au centre, le produit $R B_r$ s'annule. Près de l'axe, sa dérivée vaut $-R\pa
                  Ropt
 ```
 
-Puisque $F$ est continue, positive pour un rayon intermédiaire et tend vers zéro aux deux extrémités, elle atteint un maximum pour au moins un rayon fini $R_{\mathrm{opt}}>0$. Sa tangente y est horizontale. Pour une petite variation de rayon, le terme linéaire du développement de $F$ est donc nul. Le dessin est qualitatif : ni la position chiffrée ni l'unicité du maximum ne sont nécessaires.
+Sur un intervalle qui commence dans la zone de croissance et se termine dans la zone de décroissance, $F$ est continue et atteint son maximum à l'intérieur, pour un rayon $R_{\mathrm{opt}}>0$. Sa tangente y est horizontale. Pour une petite variation de rayon, le terme linéaire du développement de $F$ est donc nul. Le dessin est qualitatif : ni la position chiffrée ni l'unicité du maximum ne sont nécessaires.
 
 ### Q17
 > [!INDICATION]
@@ -349,7 +375,7 @@ Pour le montage à deux pesées, on utilise dans cette formule la différence de
 
 #### Solution
 
-Une fois $h$ et $e$ fixés, $m$ est proportionnelle à $\zeta|UU'|/(gv)$. En notant $u_r(X)=u(X)/|X|$, la propagation au premier ordre pour des mesurages indépendants s'écrit
+Une fois $h$ et $e$ fixés, $m$ est proportionnelle à $\zeta|UU'|/(gv)$. Dans le montage initial, $U'$ est une lecture unique. En notant $u_r(X)=u(X)/|X|$, la propagation au premier ordre pour des mesurages indépendants s'écrit
 
 $$u_r(m)^2=u_r(\zeta)^2+u_r(U)^2+u_r(U')^2+u_r(g)^2+u_r(v)^2$$
 
@@ -358,6 +384,8 @@ Les signes des exposants de $g$ et de $v$ ne changent pas le signe de leurs cont
 $$\boxed{u_r(m)\simeq1{,}4\times10^{-8}}$$
 
 Si les précisions désignent plutôt des erreurs relatives maximales, la borne prudente au premier ordre est $3\times10^{-9}+2\times10^{-8}=2{,}3\times10^{-8}$. L'énoncé ne précise pas les corrélations. La conclusion commune est une précision théorique de **l'ordre de $10^{-8}$**, limitée surtout par la mécanique et la cinématique.
+
+Pour le montage différentiel de Q18, l'incertitude sur la différence des tensions est à calculer à partir de celle des deux lectures.
 
 ### Q20
 > [!INDICATION]
@@ -424,7 +452,9 @@ Avec les données arrondies, $R\simeq8{,}31\ \mathrm{J\,mol^{-1}\,K^{-1}}$. Le f
 
 #### Solution
 
-On développe autour d'un état homogène immobile en écrivant $p=p_0+p_1$, $\mu=\mu_0+\mu_1$ et $v=v_1$. La surpression est petite devant $p_0$, la variation de masse volumique petite devant $\mu_0$, la vitesse particulaire petite devant la célérité du son. L'approximation acoustique retient **seulement le premier ordre** en ces perturbations : par exemple $\mu_0v_1$ est conservé, $\mu_1v_1$ ne l'est pas.
+On développe autour d'un état homogène immobile en écrivant $p=p_0+p_1$, $\mu=\mu_0+\mu_1$ et $v=v_1$. La surpression est petite devant $p_0$, la variation de masse volumique petite devant $\mu_0$, la vitesse particulaire petite devant la célérité du son.
+
+L'approximation acoustique retient **seulement le premier ordre** en ces perturbations : par exemple $\mu_0v_1$ est conservé, $\mu_1v_1$ ne l'est pas.
 
 Pour relier pression et densité, on ajoute le modèle localement **isentropique** : à l'échelle d'une période, les échanges thermiques et les dissipations dans le gaz sont négligés. Cela ne signifie pas que sa température instantanée ne fluctue pas.
 
@@ -506,7 +536,7 @@ $$\boxed{c_s^2=\frac{1}{\mu_0\chi_S}}$$
 
 $$\boxed{c_s=\sqrt{\frac{\gamma RT}{M}}}$$
 
-Pour une estimation de l'air sec à $300\ \mathrm K$, on prend le modèle usuel d'environ quatre cinquièmes de diazote pour un cinquième de dioxygène en quantité de matière. On doit employer les masses molaires des **molécules**, soit environ $28$ et $32\ \mathrm{g\,mol^{-1}}$. La moyenne vaut environ $29\ \mathrm{g\,mol^{-1}}$. Avec $\gamma\simeq7/5$ pour ces molécules diatomiques à température ordinaire,
+Pour une estimation de l'air sec à $300\ \mathrm K$, on prend le modèle usuel d'environ quatre cinquièmes de diazote pour un cinquième de dioxygène en quantité de matière. On doit employer les masses molaires des **molécules**, soit environ $28$ et $32\ \mathrm{g\,mol^{-1}}$. La moyenne vaut environ $29\ \mathrm{g\,mol^{-1}}$. On utilise $\gamma\simeq1{,}4$, valeur usuelle de l'air à cette température, que l'énoncé ne fournit pas. On obtient alors
 
 $$\boxed{c_s\simeq3{,}5\times10^2\ \mathrm{m\,s^{-1}}}$$
 
@@ -610,11 +640,15 @@ Par symétrie, la vitesse normale est la même sur toute sphère centrée en $O$
 
 $$\lim_{r\to0}\underline Q_v(r,t)=\frac{4\pi e^{i\omega t}}{i\omega\mu_0}(A+B)$$
 
-Il n'y a ni source ni puits ponctuel en $O$. La masse de gaz d'une boule tend vers zéro avec son volume et, pour une perturbation régulière, sa variation temporelle aussi. La continuité impose donc une **limite de débit nulle**, ce qui exige
+Il n'y a ni source ni puits ponctuel en $O$. La conservation de la masse dans une boule de rayon $r$ donne
+
+$$\mu_0\underline Q_v(r,t)=-\int_{|\vec x|<r}\partial_t\underline\mu_1(\vec x,t)\,\mathrm dV$$
+
+D'après Q27 et Q34, $\partial_t\underline\mu_1(\vec x,t)$ est au plus d'ordre $1/|\vec x|$ près de l'origine, quels que soient $A$ et $B$. Le facteur radial de l'élément de volume sphérique, proportionnel à $|\vec x|^2$, rend ce terme intégrable. L'intégrale est au plus d'ordre $r^2$. Le débit a donc une **limite nulle**, ce qui exige
 
 $$\boxed{A+B=0}$$
 
-La combinaison radiale devient alors $A(e^{-ikr}-e^{ikr})=-2iA\sin(kr)$. La pression varie comme $\sin(kr)/r$, qui tend vers $k$ à un facteur multiplicatif près. Le champ de pression est bien régulier, contrairement à chacune des deux ondes prise séparément.
+La combinaison radiale devient alors $A(e^{-ikr}-e^{ikr})=-2iA\sin(kr)$. La pression est proportionnelle à $\sin(kr)/r$, dont la limite vaut $k$. Le champ de pression est bien régulier, contrairement à chacune des deux ondes prise séparément.
 
 ### Q37
 > [!INDICATION]
@@ -628,7 +662,9 @@ $$\frac{\mathrm d}{\mathrm dr}\left(\frac{\sin kr}{r}\right)=\frac{kr\cos kr-\si
 
 En posant $x=kr_s$, la condition de paroi devient $x\cos x-\sin x=0$. Un zéro de $\cos x$ ne peut pas convenir ; on peut donc diviser par le cosinus et conclure :
 
-$$\boxed{\tan x=x,\qquad x=\frac{2\pi f r_s}{c_s}>0}$$
+$$\boxed{\tan x=x}$$
+
+On retient les solutions $x>0$, avec $x=2\pi f r_s/c_s$.
 
 > [!PIEGE]
 > Une paroi rigide n'impose pas un nœud de pression. Annuler la pression au lieu de sa dérivée donnerait d'autres fréquences. Quant à $x=0$, il ne s'agit pas d'une oscillation acoustique.

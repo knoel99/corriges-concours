@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 4 heures avec calculatrice autorisée, porte sur la révision du SI entrée en vigueur en 2019. Les Q1 à Q20 relient une masse à des mesures électriques et cinématiques au moyen de la balance de Kibble. Les Q21 à Q43 relient une température aux fréquences de résonance acoustique d'un gaz. Dans les deux expériences, il faut distinguer la relation physique idéale des conditions de sa réalisation.
@@ -52,7 +54,7 @@ $$\boxed{\vec F=BlI\,\vec u_z}$$
 ### Q4
 #### Solution
 
-Les moments des charges initiales s'annulent. Les bras de levier des deux forces supplémentaires étant égaux, l'équilibre impose $BlI=mg$. Ainsi,
+Les moments des charges initiales s'annulent. La figure 1 montre des bras de levier égaux par symétrie par rapport au plan $(yCz)$ (le plan $(xCz)$ cité dans le sujet est une coquille). L'équilibre des moments des deux forces supplémentaires impose $BlI=mg$. Ainsi,
 
 $$\boxed{m=\frac{BlI}{g}}$$
 
@@ -92,7 +94,7 @@ Les puissances dissipées par effet Joule sont alors identiques dans les deux pe
 ### Q8
 #### Solution
 
-Avec le courant d'équilibrage de Q4, $BlI=mg$. En multipliant $E=-Blv$ par $I$, on trouve
+Le couplage idéal de la bobine avec le champ vérifie le bilan de puissance $EI+\vec F\cdot\vec v=0$. En effet, la puissance de la force de Laplace vaut $BlIv$ d'après Q3, et la puissance électrique orientée $EI$ vaut $-BlIv$. Avec la force d'équilibrage de Q4, $BlI=mg$, ce bilan s'écrit
 
 $$\boxed{EI+mgv=0}$$
 
@@ -101,7 +103,9 @@ On égalise en valeur absolue une **puissance électrique** et une **puissance m
 ### Q9
 #### Solution
 
-On utilise un interféromètre de Michelson éclairé par le laser. Un miroir est fixe sur le bâti ; l'autre, solidaire de la bobine, se déplace normalement à sa surface, suivant le faisceau. On règle le recouvrement des faisceaux pour observer des franges sur le CCD. En assimilant l'indice du trajet à 1, un déplacement $\Delta z$ modifie la différence de marche de $2\Delta z$. Sur un pixel fixe, on compte $N_f$ périodes brillantes à brillantes pendant $\Delta t$ :
+On utilise un interféromètre de Michelson éclairé par le laser. Le miroir mobile, solidaire de la bobine, se déplace suivant le faisceau à incidence normale. Le miroir de référence est fixe sur le bâti et légèrement incliné pour former un coin d'air. À la sortie de la séparatrice, dans la zone de recouvrement des deux faisceaux, une lentille forme sur le CCD une image du plan des franges près des miroirs.
+
+Sur un pixel fixe, on enregistre l'intensité avec une cadence supérieure à $2f_d$ et un temps de pose court devant $1/f_d$. On compte $N_f$ cycles de l'intensité pendant $\Delta t$, au cours du déplacement uniforme. En assimilant l'indice du trajet à 1, le déplacement $v\Delta t$ modifie la différence de marche de $2v\Delta t$. Chaque cycle correspond à une variation d'une longueur d'onde. Ainsi,
 
 $$2v\Delta t=N_f\lambda$$
 
@@ -148,7 +152,7 @@ $$\boxed{\frac{R}{F_z}\frac{\partial F_z}{\partial R}=-\frac{R}{B_r}\frac{\parti
 ### Q14
 #### Solution
 
-On place deux spires circulaires coaxiales identiques en $z=-a$ et $z=+a$. Elles portent des courants **égaux en valeur absolue et de sens opposés**. On oriente leurs moments magnétiques vers le centre : $+\vec u_z$ pour la spire du haut, $-\vec u_z$ pour celle du bas. Dans le plan médian, leurs champs axiaux s'annulent et leurs champs radiaux s'ajoutent vers l'extérieur.
+On place deux spires circulaires coaxiales identiques en $z=-a$ et $z=+a$. Elles portent des courants **égaux en valeur absolue et de sens opposés**. On oriente leurs moments magnétiques vers le centre : $+\vec u_z$ pour la spire du haut, $-\vec u_z$ pour celle du bas. Le plan médian et les plans méridiens sont des plans d'antisymétrie des courants. Le champ magnétique est tangent à ces plans. Dans le plan médian, leurs champs axiaux s'annulent et leurs champs radiaux s'ajoutent vers l'extérieur.
 
 Coupe dans le plan $(xOz)$, avec $z$ vers le bas ; ⊙ et ⊗ indiquent respectivement un courant sortant de la coupe et y entrant. Les flèches figurent des lignes de champ.
 
@@ -165,6 +169,18 @@ Coupe dans le plan $(xOz)$, avec $z$ vers le bas ; ⊙ et ⊗ indiquent respecti
                             z ↓
 ```
 
+Allure de deux lignes de retour à droite de l'axe. À gauche, la figure se déduit par symétrie.
+
+```text
+                       ←──────────────────╮
+                                           ↑
+ proche de l'axe   ↘───────→──────────────↗   loin de l'axe
+ plan z = 0     O ───────────────────────────────→ x
+                    ↗───────→──────────────↘
+                                           ↓
+                       ←──────────────────╯
+```
+
 ### Q15
 #### Solution
 
@@ -172,12 +188,12 @@ Dans le plan médian, $B_z=B_\theta=0$ et **$\vec B=B_r(r,0)\vec u_r$**, indépe
 
 Sur l'axe, en passant du haut vers le bas au voisinage de $O$, le champ de la spire du haut, dirigé vers $+z$, s'affaiblit ; celui de la spire du bas, dirigé vers $-z$, se renforce. Donc **$\partial_z B_z<0$ près de $r=0$**.
 
-Au loin, chaque spire a un champ dipolaire en $1/r^3$. Dans le plan médian, sa composante radiale comporte un facteur supplémentaire d'ordre $a/r$, dû au décalage par rapport au plan de la spire. Ainsi $B_r(r,0)\sim C/r^4$ avec $C>0$. Comme $\partial_z B_z=-r^{-1}\partial_r(rB_r)$, **$\partial_z B_z$ tend vers zéro par valeurs positives**.
+Loin de l'axe, les lignes de retour s'écartent du plan médian. Juste au-dessus, $B_z$ est orienté vers le haut, et juste au-dessous, vers le bas. L'inclinaison au premier ordre des lignes de part et d'autre du plan donne ainsi **$\partial_z B_z(r,0)>0$ à grande distance**.
 
 ### Q16
 #### Solution
 
-La norme est $F(R,0)=2\pi |I|R B_r(R,0)$. Près de l'axe, Q13 et le gradient axial négatif donnent une croissance initiale en $R^2$. Au loin, la force décroît et tend vers zéro. Son allure est donc :
+La norme est $F(R,0)=2\pi |I|R B_r(R,0)$. Près de l'axe, Q13 et le gradient axial négatif donnent une croissance initiale en $R^2$. Au loin, le gradient axial devient positif, donc la force décroît. Le flux d'un tube mince est proportionnel au produit de $R B_r$ par l'épaisseur du tube. En s'évasant, le tube conserve son flux, si bien que $R B_r$ s'affaiblit. On trace l'allure suivante.
 
 ```text
  F
@@ -189,7 +205,7 @@ La norme est $F(R,0)=2\pi |I|R B_r(R,0)$. Près de l'axe, Q13 et le gradient axi
                Ropt
 ```
 
-Positive entre ses deux limites nulles, la force continue atteint un maximum pour un rayon $R_{\mathrm{opt}}>0$. En ce point,
+Sur un intervalle allant d'un rayon dans la zone de croissance à un rayon dans la zone de décroissance, la force continue atteint un maximum à l'intérieur. Pour un tel rayon $R_{\mathrm{opt}}>0$,
 
 $$\boxed{\partial_R F(R_{\mathrm{opt}},0)=0}$$
 
@@ -198,7 +214,7 @@ La force y est insensible **au premier ordre** à une variation de rayon.
 ### Q17
 #### Solution
 
-**On choisit le rayon nominal de la spire égal à $R_{\mathrm{opt}}$ et on la centre dans le plan médian.** La variation de force due à une petite dilatation est alors d'ordre $(\mathrm dR)^2$. Cela revient à travailler là où $R B_r$ est stationnaire, ou encore, d'après Q13, là où $\partial_z B_z=0$.
+**On choisit le rayon nominal de la spire égal à $R_{\mathrm{opt}}$ et on la centre dans le plan médian.** La variation de force due à une petite dilatation est alors au plus d'ordre $(\mathrm dR)^2$. Cela revient à travailler là où $R B_r$ est stationnaire, ou encore, d'après Q13, là où $\partial_z B_z=0$.
 
 ### I.C – Mise en pratique de la nouvelle définition du kilogramme
 
@@ -218,11 +234,11 @@ En pesée différentielle, $|U'|$ est remplacé par la valeur absolue de la diff
 ### Q19
 #### Solution
 
-Dans le nouveau SI, $h$ et $e$ sont exacts. Si les précisions indiquées sont des incertitudes-types relatives indépendantes, la loi de propagation pour le produit et le quotient de Q18 donne
+Dans le nouveau SI, $h$ et $e$ sont exacts. Pour le montage initial, $U'$ est une lecture unique. Si les précisions indiquées sont des incertitudes-types relatives indépendantes, la loi de propagation pour le produit et le quotient de Q18 donne
 
 $$\boxed{\frac{u(m)}{m}=\sqrt{3(10^{-9})^2+2(10^{-8})^2}\simeq1{,}4\times10^{-8}}$$
 
-Les mesurages de $g$ et de $v$ dominent. Si les précisions désignent des bornes, leur addition au premier ordre donne une borne de $2{,}3\times10^{-8}$. **L'ordre de grandeur théorique est $10^{-8}$.**
+Les mesurages de $g$ et de $v$ dominent. Si les précisions désignent des bornes, leur addition au premier ordre donne une borne de $2{,}3\times10^{-8}$. **L'ordre de grandeur théorique est $10^{-8}$.** En pesée différentielle, l'incertitude de la différence des tensions se déduit de celle des deux lectures.
 
 ### Q20
 #### Solution
@@ -306,7 +322,7 @@ La loi de Laplace pour un gaz parfait à $\gamma$ constant s'écrit $p\mu^{-\gam
 
 $$\boxed{c_s=\sqrt{\frac{\gamma RT}{M}}}$$
 
-Pour l'air sec à $300\ \mathrm K$, on adopte le modèle usuel d'un mélange diatomique, $\gamma=7/5$, de masse molaire voisine de $29\times10^{-3}\ \mathrm{kg\,mol^{-1}}$. Avec $R\simeq8{,}31\ \mathrm{J\,mol^{-1}\,K^{-1}}$,
+Pour l'air sec à $300\ \mathrm K$, on adopte le modèle usuel d'un mélange diatomique de masse molaire voisine de $29\times10^{-3}\ \mathrm{kg\,mol^{-1}}$. On prend $\gamma\simeq1{,}4$, valeur usuelle de l'air à cette température, que l'énoncé ne fournit pas. Avec $R\simeq8{,}31\ \mathrm{J\,mol^{-1}\,K^{-1}}$,
 
 $$\boxed{c_s\simeq3{,}5\times10^2\ \mathrm{m\,s^{-1}}}$$
 
@@ -367,7 +383,11 @@ Le débit sortant complexe est $\underline Q_v=4\pi r^2\underline v_r$. Son expr
 
 $$\lim_{r\to0}\underline Q_v=\frac{4\pi e^{i\omega t}}{i\omega\mu_0}(A+B)$$
 
-Sans source ponctuelle au centre, le débit à travers une sphère qui se réduit à un point doit tendre vers **zéro**. D'où
+En l'absence de source ponctuelle, la conservation de la masse dans la boule de rayon $r$ donne
+
+$$\mu_0\underline Q_v(r,t)=-\int_{|\vec x|<r}\partial_t\underline\mu_1(\vec x,t)\,\mathrm dV$$
+
+D'après Q27 et Q34, $\partial_t\underline\mu_1(\vec x,t)$ est au plus d'ordre $1/|\vec x|$ près de l'origine. L'intégrale est donc d'ordre $r^2$ au plus, et le débit tend vers **zéro**. D'où
 
 $$\boxed{B=-A}$$
 
@@ -380,11 +400,11 @@ Sur la paroi rigide et immobile, $v_r(r_s,t)=0$, donc $\partial_r p_1(r_s,t)=0$.
 
 $$kr_s\cos(kr_s)-\sin(kr_s)=0$$
 
-Les modes radiaux acoustiques correspondent ainsi aux racines **strictement positives** de
+On pose $x=kr_s$. Si $\cos x=0$, alors $\sin x=\pm 1$ et la condition de paroi est impossible. On peut donc diviser par $\cos x$. Les modes radiaux acoustiques correspondent aux racines **strictement positives** de
 
-$$\boxed{\tan x=x,\qquad x=kr_s=\frac{2\pi f r_s}{c_s}}$$
+$$\boxed{\tan x=x}$$
 
-La racine nulle ne correspond pas à une résonance oscillante.
+Le paramètre $x$ vaut $2\pi f r_s/c_s$. La racine nulle ne correspond pas à une résonance oscillante.
 
 ### Q38
 #### Solution
@@ -393,7 +413,9 @@ Sur $[n\pi,n\pi+\pi/2[$ avec $n\ge1$, la fonction $H(x)=\tan x-x$ part de $-n\pi
 
 $$\boxed{\frac{2n c_s}{4r_s}<f_n<\frac{(2n+1)c_s}{4r_s}}$$
 
-Sur les demi-branches suivantes la tangente est négative et ne peut égaler $x>0$. Pour $n$ grand, si $x_n=(n+1/2)\pi-\varepsilon_n$, alors $\cot\varepsilon_n=x_n\to+\infty$ ; ainsi $\varepsilon_n\to0$. On obtient
+Sur les demi-branches suivantes la tangente est négative et ne peut égaler $x>0$. Sur $]0,\pi/2[$, $H$ croît à partir de $H(0)=0$, donc ne s'annule pas non plus.
+
+Pour $n$ grand, si $x_n=(n+1/2)\pi-\varepsilon_n$, alors $\cot\varepsilon_n=x_n\to+\infty$ et donc $\varepsilon_n\to0$. On obtient
 
 $$\boxed{f_n\simeq\frac{(2n+1)c_s}{4r_s}\quad(n\gg1)}$$
 
