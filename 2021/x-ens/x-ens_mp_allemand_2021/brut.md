@@ -4,47 +4,45 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-L’écrit d’allemand du 14 avril 2021, commun aux filières MP, PC et PSI, dure **4 heures**, sans dictionnaire ni appareil de traduction. Il porte sur le télétravail en Allemagne pendant la pandémie et sur son avenir. La partie A demande une synthèse titrée de **600 à 675 mots**, sans commentaire personnel, à partir de trois articles de la *Deutsche Welle* et d’une caricature. La partie B demande un texte d’opinion de **500 à 600 mots** en réponse à l’éditorial de Martin Menz.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Première partie (A) — Synthèse de documents
 
 ### Q1
 
-#### Solution
+**Problématique** — Wie frei können Beschäftigte in Deutschland ihren Arbeitsort künftig wählen?
 
-**Problématique** — Wie frei können Beschäftigte in Deutschland nach der Pandemie über ihren Arbeitsort entscheiden?
+#### Solution
 
 **Zwischen Küchentisch und Algarve**
 
-Die einen teilen sich mit ihren Kindern den einzigen Rechner der Familie. Den anderen bietet ein Reiseveranstalter einen Schreibtisch an der portugiesischen Küste an. Wie unterschiedlich die Voraussetzungen dafür sind, den Arbeitsort selbst zu wählen, zeigen drei Beiträge der Deutschen Welle aus dem Jahr 2020 und die Karikatur *Im Homeoffice* von Bexte.
+In der Pandemie hat sich die Heimarbeit in Deutschland ausgeweitet. Drei Beiträge der Deutschen Welle beleuchten den Digitalisierungsschub (*COVID-19 könnte unser Arbeitsleben dauerhaft verändern*), den Streit um einen Rechtsanspruch (*Braucht es ein Recht auf Homeoffice?*) und die Arbeit im Ferienclub (*Homeoffice mit Strandblick – eine gute Idee?*). Bettina Bextes Karikatur *Im Homeoffice* zeigt die Doppelbelastung einer berufstätigen Mutter. Wie frei können Beschäftigte ihren Arbeitsort künftig wählen? Das hängt vom Beruf, den Folgen im Alltag und der Verteilung von Kosten und Vorteilen ab.
 
 * * *
 
-Vor der Pandemie ging der Wunsch nach Heimarbeit oft von den Beschäftigten aus und stieß bei den Arbeitgebern auf Widerstand. Im Mai berichtet der Arbeitsmarktforscher Hilmar Schneider im Interview dagegen von Arbeitnehmern, denen gar keine Wahl mehr blieb. Ausgerechnet diese erzwungene Umstellung dürfte den Spielraum beider Seiten auf Dauer erweitern. Viele Unternehmen mussten binnen Wochen in die nötige Technik investieren. Videokonferenzen gehören inzwischen zum Arbeitsalltag. Auch die Einstellung zur Anwesenheit im Büro könnte sich laut Schneider ändern. Wer wegen eines Infekts zu Hause bleibt und so seine Kollegen schützt, dürfte künftig seltener als schwach gelten.
+Vor der Pandemie ging der Wunsch nach Heimarbeit oft von den Beschäftigten aus und stieß bei den Arbeitgebern auf Widerstand. Im Mai berichtet der Arbeitsmarktforscher Hilmar Schneider im Interview dagegen von Arbeitnehmern, denen gar keine Wahl mehr blieb. Ausgerechnet diese erzwungene Umstellung dürfte den Spielraum beider Seiten auf Dauer erweitern. Viele Unternehmen mussten kurzfristig in die nötige Technik investieren. Videokonferenzen gehören inzwischen zum Arbeitsalltag. Auch die Einstellung zur Anwesenheit im Büro könnte sich laut Schneider ändern. Wer wegen eines Infekts zu Hause bleibt und so seine Kollegen schützt, dürfte künftig seltener als schwach gelten.
 
-Wie weit die neue Beweglichkeit reicht, führt der Verfasser des Novemberbeitrags am eigenen Beispiel vor. Auf das Redaktionssystem kann er überall zugreifen, wo die Internetverbindung stabil ist. Zwar entfallen laut Schneider rund 80 Prozent der Tätigkeiten auf Dienstleistungen. Manche davon setzen jedoch persönlichen Kontakt voraus. Der Konstanzer Wirtschaftswissenschaftler Florian Kunze schätzt den Anteil der für Heimarbeit geeigneten Stellen auf etwa 40 Prozent. Das Ifo-Institut nennt eine Spanne von 17 bis 42 Prozent.
+Wie weit die neue Beweglichkeit reicht, führt der Verfasser des Novemberbeitrags am eigenen Beispiel vor. Dank Fernzugriff auf das Redaktionssystem könnte er überall mit stabilem Internet und ohne Ansteckungsgefahr arbeiten. Zwar entfallen laut Schneider rund 80 Prozent der Tätigkeiten auf Dienstleistungen. Manche davon setzen jedoch persönlichen Kontakt voraus. Der Konstanzer Wirtschaftswissenschaftler Florian Kunze schätzt den Anteil der für Heimarbeit geeigneten Stellen auf etwa 40 Prozent. Das Ifo-Institut nennt eine Spanne von 17 bis 42 Prozent.
 
 * * *
 
-Wer nicht mehr pendeln muss, spart Zeit und Geld. Davon könnten besonders Paare profitieren, bei denen beide Eltern berufstätig sind. Das Homeoffice erleichtere es ihnen, sich abzusprechen, erläutert Elke Ahlers von der gewerkschaftsnahen Hans-Böckler-Stiftung. Mehr Gleichberechtigung im Beruf und beim Einkommen lasse sich auf diesem Weg allerdings nur erreichen, wenn die Kinderbetreuung gesichert sei.
+Wer nicht mehr pendeln muss, spart Zeit und Geld. Das Homeoffice erleichtere es zudem berufstätigen Eltern, sich abzusprechen, erläutert Elke Ahlers von der gewerkschaftsnahen Hans-Böckler-Stiftung. Mehr Gleichberechtigung im Beruf und beim Einkommen lasse sich auf diesem Weg allerdings nur erreichen, wenn eine institutionelle Kinderbetreuung gesichert sei.
 
-Was andernfalls einer einzigen Person abverlangt wird, führt Bexte in einer Küchenszene vor. Während Susanne am Telefon einem Kunden höflich ihre Hilfe anbietet, tippt sie mit einer Hand, füttert mit der anderen ein Kind und hält mit den Zehen den Kochlöffel. Dem Anrufer bleibt dieser Balanceakt verborgen. Auch die Arbeitszeit selbst gerät laut Ahlers leicht aus dem Blick. Viele Beschäftigte leisten zu Hause Überstunden, die weder bezahlt noch durch Freizeit ausgeglichen werden. So können höhere Zufriedenheit und Effizienz mit wachsender Erschöpfung einhergehen.
+Was andernfalls einer einzigen Person abverlangt wird, führt Bexte in einer Küchenszene vor. Während Susanne am Telefon einem Kunden höflich ihre Hilfe anbietet, tippt sie mit einer Hand, füttert mit der anderen ein Kind und hält mit den Zehen den Kochlöffel. Dem Anrufer bleibt dieser Balanceakt verborgen. Auch die Arbeitszeit selbst gerät laut Ahlers leicht aus dem Blick. Im Homeoffice arbeiten Beschäftigte oft länger als Kollegen im Büro, häufig ohne Lohn- oder Freizeitausgleich. So können höhere Zufriedenheit und Effizienz mit wachsender Erschöpfung einhergehen.
 
-Wer zu Hause endlich Ruhe findet, vermisst unter Umständen gerade die Unterbrechungen. Schneider zufolge klären Kollegen manches bei einer zufälligen Begegnung, die sich online kaum einplanen lässt. In einer Studie, an der Kunze mitwirkte, gaben 77 Prozent der 700 Befragten an, zu Hause Beruf und Privatleben besser vereinbaren zu können. Zugleich fühlten sich 36 Prozent einsamer als am üblichen Arbeitsplatz.
+Schneider zufolge klären Kollegen manches bei einer zufälligen Begegnung, die sich online kaum einplanen lässt. 77 Prozent der 700 Befragten einer Studie, an der Kunze mitwirkte, waren der Ansicht, Heimarbeit erleichtere die Vereinbarkeit von Beruf und Privatleben. Zugleich gaben 36 Prozent an, sich zu Hause einsamer zu fühlen als am üblichen Arbeitsplatz.
 
 * * *
 
 Wer die Bedingungen der Heimarbeit gestalten soll, ist in Deutschland politisch umstritten. Wie die Deutsche Welle im Oktober berichtet, will Bundesarbeitsminister Hubertus Heil von der SPD Beschäftigten einen Rechtsanspruch auf 24 Tage Homeoffice im Jahr einräumen. Die Union sieht darin einen Widerspruch zum Koalitionsvertrag. Umweltministerin Svenja Schulze erwartet weniger Pendelverkehr und Staus, wobei die Umweltbilanz in Europa bislang wenig erforscht ist. Auch die erhofften Einsparungen bei den Bürokosten relativiert Oliver Stettes vom arbeitgebernahen Institut der deutschen Wirtschaft. Wer seine Mitarbeiter abwechselnd im Betrieb und zu Hause beschäftigt, muss womöglich zwei Arbeitsplätze pro Person ausstatten.
 
-Gerade mit dem, was Susanne in ihrer Küche fehlt, wirbt ein Unternehmen aus der krisengeplagten Reisebranche. Die TUI-Tochter Robinson bietet an der Algarve ruhige Zimmer mit ergonomischen Bürostühlen und auf Wunsch technische Unterstützung an. Ob diese als *Workation* vermarktete Verbindung von Arbeit und Urlaub gelingt, hängt für Kunze davon ab, wie gut der Einzelne beide Bereiche auseinanderhalten kann. Kunze verweist zudem auf den Streit darüber, wer überhaupt zu Hause arbeiten darf. Umso schwerer dürfte es Unternehmen fallen, das zusätzliche Privileg eines Arbeitsplatzes am Meer gegenüber den Kollegen zu rechtfertigen, die vor Ort gebraucht werden.
+Gerade mit dem, was Susanne in ihrer Küche fehlt, wirbt ein Unternehmen aus der krisengeplagten Reisebranche. Die TUI-Tochter Robinson bietet an der Algarve ruhige Zimmer mit ergonomischen Bürostühlen und auf Wunsch technische Unterstützung an. Ob diese als *Workation* vermarktete Verbindung von Arbeit und Urlaub gelingt, hängt für Kunze davon ab, wie diszipliniert der Einzelne arbeitet und wie gut ihm der Wechsel zwischen beiden Rollen gelingt. Kunze verweist zudem auf den Streit darüber, wer überhaupt zu Hause arbeiten darf. Umso schwerer dürfte es Unternehmen fallen, das zusätzliche Privileg eines Arbeitsplatzes am Meer gegenüber den Kollegen zu rechtfertigen, die vor Ort gebraucht werden.
 
 * * *
 
-Die Möglichkeit, den Arbeitsort zu wählen, bleibt somit zunächst eine Frage des Berufs. Wo die Tätigkeit es zulässt, hängt der Gewinn an Selbstbestimmung auch davon ab, wer für die Ausstattung aufkommt, wer die Kinder betreut und wie sich die Arbeitszeit begrenzen lässt.
+Die Möglichkeit, den Arbeitsort zu wählen, bleibt somit zunächst eine Frage des Berufs. Wo die Tätigkeit es zulässt, hängt der Gewinn an Selbstbestimmung auch davon ab, wer für die Ausstattung aufkommt, ob die Kinderbetreuung gesichert ist und wie sich die Arbeitszeit begrenzen lässt.
 
-*(645 mots)*
+*(669 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -62,7 +60,7 @@ In seinem Beitrag für *Cicero* vom 2. Juni 2020 wendet sich der Unternehmer geg
 
 * * *
 
-Da ist zunächst der Kollege, dessen Kopfhörer das Geschrei seiner Kinder nur für ihn selbst ausblenden. Den anderen Teilnehmern der Konferenz dürfte die Geduld bald ausgehen. Mir auch. Wie wäre dieselbe Besprechung wohl verlaufen, wenn die Kinder in der Schule gewesen wären? Menz räumt ein, dass Eltern in der Krise auf Behelfslösungen angewiesen sind. Warum macht er ausgerechnet diese Ausnahmesituation zum Maßstab für den ganz gewöhnlichen Arbeitstag danach?
+Da ist zunächst der Kollege, dessen Kopfhörer das Geschrei seiner Kinder nur für ihn selbst ausblenden. Den anderen Teilnehmern der Konferenz dürfte die Geduld bald ausgehen. Mir auch. Wie wäre dieselbe Besprechung wohl verlaufen, wenn die Kinder in der Schule gewesen wären? Menz räumt ein, dass Eltern in der Krise auf Behelfslösungen angewiesen sind. Wie weit trägt dieses Beispiel als Einwand gegen ein dauerhaftes Recht auf Heimarbeit?
 
 Von den beiden Versuchungen, die Menz beschreibt, fürchte ich vor allem die zweite. Tagsüber kann ich am Schreibtisch wohl der Couch widerstehen. Ob ich abends auf der Couch den Akten widerstehen kann, weiß ich nicht. Mir würde der Heimweg fehlen, um den Kopf frei zu bekommen. Deshalb muss jedem ein Platz im Büro bleiben. Und wer als Chef den Feierabend seiner Mitarbeiter schätzt, sollte mit der Frage nach der Kalkulation bis morgen warten.
 
@@ -82,10 +80,4 @@ Dafür brauche man doch kein Gesetz, könnte Menz einwenden. Aber wie viele Besc
 
 Heil will denjenigen die Wahl lassen, die zu Hause arbeiten möchten und deren Tätigkeit das erlaubt. Menz hält dagegen, keine Mannschaft könne auf Dauer getrennt trainieren. Da hat er recht. Nur folgt daraus keineswegs, dass alle jeden Morgen zur selben Stunde durch dieselbe Bürotür gehen müssen.
 
-*(572 mots)*
-
-## Bilan
-
-**Synthèse.** La possibilité technique de travailler à distance s’est étendue. La liberté d’en profiter dépend encore du métier, de l’équipement, de la garde des enfants et de la maîtrise du temps de travail.
-
-**Texte d’opinion.** La présence commune facilite l’apprentissage et les échanges spontanés. L’auteur de la réponse défend un droit au télétravail compatible avec des jours de présence convenus en équipe et une obligation de motiver les refus.
+*(571 mots)*
