@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 21-HGGSPJ2ME2, datée du 8 juin 2021, dure quatre heures. Le candidat traite **une dissertation parmi les deux et une étude critique de documents parmi les deux**. Chaque exercice vaut 10 points. Reportez les deux numéros choisis sur la copie. Le sujet compte six pages. La calculatrice et le dictionnaire sont interdits.
@@ -77,7 +79,7 @@ Le plan part des litiges nés des guerres autour d’Israël et élargit l’enq
 ##### Solution
 
 - **II.1 — Les deux guerres du Golfe illustrent des objectifs de portée différente.** L’invasion du Koweït par l’Irak en 1990 trouve une réponse collective autorisée par le Conseil de sécurité, avec un résultat mesurable en 1991, le rétablissement de la souveraineté koweïtienne. En 2003, l’intervention menée par les États-Unis, sans nouveau mandat explicite du Conseil de sécurité, aboutit à la chute du régime irakien. L’occupation, les insurrections et les violences qui suivent rendent nécessaire un accord sur les institutions et le partage du pouvoir. Dans la copie, rattachez la comparaison à la difficulté d’établir cet ordre politique.
-- **II.2 — En Syrie, une lutte commune peut coexister avec des projets d’après-guerre divergents.** Le soulèvement de 2011 et sa répression ouvrent une guerre civile. Le régime syrien reçoit notamment le soutien de l’Iran et, militairement à partir de 2015, celui de la Russie. La Turquie soutient des groupes d’opposition et s’oppose à des forces kurdes. Daech contrôle à partir de 2014 des territoires en Irak et en Syrie. Sa défaite territoriale en 2019 résout une partie du conflit. Les rivalités entre acteurs locaux et extérieurs continuent de compliquer la construction d’un compromis.
+- **II.2 — En Syrie, une lutte commune peut coexister avec des projets d’après-guerre divergents.** Le soulèvement de 2011 et sa répression ouvrent une guerre civile. Le régime syrien bénéficie notamment du soutien de l’Iran et, à partir de 2015, de l’intervention militaire directe de la Russie. La Turquie soutient des groupes d’opposition et s’oppose à des forces kurdes. En 2014, Daech proclame un califat sur les territoires qu’il contrôle en Irak et en Syrie. La chute de son dernier bastion territorial en Syrie en 2019 répond à un objectif commun à plusieurs de ses adversaires. Les rivalités entre acteurs locaux et extérieurs continuent de compliquer la construction d’un compromis.
 
 *Transition.* La pluralité des conflits n’empêche pas d’obtenir des résultats sur des engagements précis. Il faut examiner à qui ces engagements s’appliquent et ce qu’ils règlent.
 
@@ -91,7 +93,7 @@ Le plan part des litiges nés des guerres autour d’Israël et élargit l’enq
 
 ##### Solution
 
-- **III.1 — Des engagements définis et exécutables rendent possible une paix bilatérale.** Après la guerre d’octobre 1973, la médiation américaine conduit aux accords de Camp David (1978) et au traité israélo-égyptien (1979). La restitution du Sinaï achevée en 1982 et la reconnaissance mutuelle donnent des contreparties identifiables. Le traité israélo-jordanien de 1994 fournit un deuxième exemple. En 2020, les accords d’Abraham permettent à Israël d’établir des relations officielles avec les Émirats arabes unis et Bahreïn. Analysez la portée de ce rapprochement pour les signataires et pour les Palestiniens.
+- **III.1 — Des engagements définis et exécutables rendent possible une paix bilatérale.** Après la guerre d’octobre 1973, la médiation américaine conduit aux accords de Camp David (1978) et au traité israélo-égyptien (1979). La restitution du Sinaï et la reconnaissance mutuelle donnent des contreparties identifiables. Israël se retire de l’essentiel de la péninsule en 1982. Un arbitrage international tranche le litige frontalier de Taba en 1988 et la localité revient à l’Égypte en 1989. Le traité israélo-jordanien de 1994 fournit un deuxième exemple. En 2020, les accords d’Abraham permettent à Israël d’établir des relations officielles avec les Émirats arabes unis et Bahreïn. Analysez la portée de ce rapprochement pour les signataires et pour les Palestiniens.
 - **III.2 — Un accord par étapes reste exposé jusqu’au règlement des litiges de fond.** En 1993, l’OLP reconnaît le droit d’Israël de vivre en paix et en sécurité, et Israël reconnaît l’OLP comme représentant du peuple palestinien. Les accords d’Oslo ouvrent la voie à une autonomie progressive. Jérusalem, les réfugiés, les colonies et les frontières relèvent du statut final. La poursuite de la colonisation, l’assassinat de Rabin en 1995, la reprise des violences lors de la seconde Intifada et la division entre le Hamas et le Fatah à partir de 2007 rendent cet accord final plus difficile à négocier et à faire respecter.
 
 ### Références et exemples
@@ -102,7 +104,7 @@ Le plan part des litiges nés des guerres autour d’Israël et élargit l’enq
 | Résolution 242 du Conseil de sécurité (1967) | Un cadre international lie le retrait de territoires occupés aux principes de reconnaissance et de sécurité. | I.2 |
 | Guerres du Golfe (1991 et 2003) | Rétablir la souveraineté d’un État envahi et reconstruire l’ordre intérieur d’un autre État sont deux objectifs distincts. | II.1 |
 | Guerre de Syrie (à partir de 2011) et défaite territoriale de Daech (2019) | La victoire sur une organisation armée laisse subsister des conflits entre d’autres acteurs. | II.2 |
-| Camp David (1978), traité israélo-égyptien (1979) et retrait du Sinaï (1982) | La médiation aboutit à une paix bilatérale assortie d’engagements territoriaux mis en œuvre. | III.1 |
+| Camp David (1978), traité israélo-égyptien (1979), retrait de l’essentiel du Sinaï (1982) et restitution de Taba (1989) | La médiation aboutit à une paix bilatérale assortie d’engagements territoriaux mis en œuvre. | III.1 |
 | Accords d’Abraham (2020) | Israël normalise ses relations avec des États arabes dont les intérêts diplomatiques sont distincts de ceux des Palestiniens. | III.1 |
 | Accords d’Oslo (1993) | La reconnaissance mutuelle et l’autonomie intérimaire laissent les questions de statut final ouvertes. | III.2 |
 
@@ -213,7 +215,7 @@ Le plan suit les usages du patrimoine, des retombées locales aux partenariats i
 ##### Solution
 
 - **III.1 — La gestion des flux préserve ce qui attire les visiteurs.** Au Mont-Saint-Michel, le réaménagement de l’accès dans les années 2010, dont la passerelle et le stationnement reporté sur le continent, associe accueil du public et préservation du caractère maritime du site. L’exemple explique pourquoi fréquentation et protection doivent être pensées ensemble. Il permet d’intégrer le coût de la gestion et des travaux au raisonnement sur la valeur économique du patrimoine.
-- **III.2 — Les revendications sur les collections engagent la relation avec d’autres États.** La loi du 24 décembre 2020 autorise le retour au Bénin de vingt-six œuvres d’Abomey prises lors de la conquête du Dahomey en 1892. Une loi est utilisée pour permettre la sortie de biens du domaine public, soumis au principe d’inaliénabilité. À la date du sujet, le fait mobilisé est l’autorisation de restituer. L’enjeu diplomatique tient à la prise en compte d’une demande formulée par un autre État et à la reconnaissance de la provenance des œuvres.
+- **III.2 — Les revendications sur les collections engagent la relation avec d’autres États.** La loi du 24 décembre 2020 autorise le retour au Bénin de vingt-six œuvres saisies en 1892 lors de la prise d’Abomey, capitale du royaume du Dahomey. Une loi est utilisée pour permettre la sortie de biens du domaine public, soumis au principe d’inaliénabilité. À la date du sujet, le fait mobilisé est l’autorisation de restituer. L’enjeu diplomatique tient à la prise en compte d’une demande formulée par un autre État et à la reconnaissance de la provenance des œuvres.
 
 ### Références et exemples
 
@@ -252,7 +254,7 @@ Le patrimoine français soutient l’activité des territoires et donne à la Fr
 
 ### Bilan
 
-Pour une dissertation voisine sur les usages du patrimoine, associez à chaque exemple un lieu ou une pratique, un acteur qui la valorise, un effet économique ou diplomatique et une condition de conservation. Revoyez la patrimonialisation, la reconversion, la diplomatie culturelle et la différence entre la Liste du patrimoine mondial et la Liste représentative du patrimoine culturel immatériel de l’humanité.
+Pour une dissertation voisine sur les usages du patrimoine, associez à chaque exemple un lieu ou une pratique, un acteur qui en assure la valorisation, un effet économique ou diplomatique et une condition de conservation. Revoyez la patrimonialisation, la reconversion, la diplomatie culturelle et la différence entre la Liste du patrimoine mondial et la Liste représentative du patrimoine culturel immatériel de l’humanité.
 
 ## Étude critique de document(s) 1 — Les États et l’enjeu de la connaissance
 
@@ -290,7 +292,7 @@ Adlai Stevenson intervient en pleine crise des missiles. Le renseignement améri
 
 Le rapport parlementaire, publié le 1er juillet 2020 et consulté le 19 octobre d’après l’énoncé, retrace les négociations, leurs clauses et les actions engagées. En 2012, les discussions portent sur 126 appareils, dont 108 à fabriquer en Inde. L’accord intergouvernemental de septembre 2016 porte sur 36 Rafale pour 7,8 milliards d’euros, logistique et armement compris. Le rapport estime les compensations industrielles à 3,9 milliards d’euros. Il les rattache à la politique *Make in India*, qui cherche à développer les activités productives en Inde et, ici, une filière aéronautique privée.
 
-Dassault choisit Reliance et crée avec lui DRAL, en février 2017. D’autres entreprises indiennes participent à des partenariats. À Nagpur, le rapport indique que la production de pièces du Falcon 2000 civil est déjà engagée et présente celle de pièces de Rafale comme une étape ultérieure. Les six mois de formation de cadres indiens à Biarritz et les agréments délivrés en 2019 montrent la place de l’apprentissage et des normes industrielles. La formation des pilotes à Mérignac puis la première livraison, le 8 octobre 2019 dans cette même ville, concernent la capacité à utiliser les avions livrés. Ils relèvent d’une autre forme de transfert de compétences.
+Dassault choisit Reliance et crée avec lui DRAL, en février 2017. D’autres entreprises indiennes participent à des partenariats. À Nagpur, le rapport indique que la production de pièces du Falcon 2000 civil est déjà engagée et présente celle de pièces de Rafale comme une étape ultérieure. Les six mois de formation de cadres indiens à Biarritz et les agréments délivrés en 2019 montrent la place de l’apprentissage et des normes industrielles. La formation des pilotes indiens à Mérignac à partir d’avril 2019 relève d’une autre forme de transfert de compétences. La première livraison a lieu dans cette même ville le 8 octobre 2019.
 
 Le point de vue institutionnel français met en valeur l’ampleur de la coopération. Le rapport prévoit que 30 % des compensations passent par l’organisme public indien de recherche et développement de défense, 28 % par Dassault et 21 % par Thales et Safran. Évaluer les transferts demanderait aussi de connaître les résultats obtenus et l’appréciation des partenaires indiens.
 
@@ -312,7 +314,7 @@ Le développement compare pour chaque argument ce que les connaissances permette
 | Enjeu | Document 1 | Document 2 | Connaissances à mobiliser |
 | --- | --- | --- | --- |
 | Acquérir une capacité stratégique | Les clichés aériens sont présentés comme preuve d’installations à Cuba. | L’achat d’avions est associé à un projet de production locale. | Guerre froide, renseignement et politique industrielle indienne. |
-| Organiser la circulation | Des clichés obtenus par espionnage sont exposés à l’ONU. | Compensations industrielles, partenariats, formations et certifications. | Diplomatie publique, transferts de technologie et apprentissage industriel. |
+| Organiser la circulation | Des clichés obtenus par espionnage sont exposés à l’ONU. | Compensations industrielles, partenariats, formations et premiers agréments. | Diplomatie publique, transferts de technologie et apprentissage industriel. |
 | Évaluer les effets | L’image documente une mise en scène de la preuve. | Le rapport mêle réalisations et engagements prévus. | Négociation américano-soviétique, indicateurs nécessaires à un bilan de production. |
 
 #### Partie I — Les connaissances rendent possible une action autonome
@@ -347,7 +349,7 @@ Le développement compare pour chaque argument ce que les connaissances permette
 ##### Solution
 
 - **III.1 — L’exposition des preuves est l’une des actions américaines pendant la crise.** L’image atteste d’un dévoilement dans une enceinte internationale. La sortie de crise s’explique aussi par une négociation, avec le retrait des missiles soviétiques, une assurance américaine de non-invasion de l’île et le retrait ultérieur de missiles américains de Turquie, convenu discrètement. L’efficacité diplomatique du renseignement s’évalue donc en le replaçant dans le rapport de force et dans le compromis final.
-- **III.2 — La coopération ouvre des possibilités industrielles dont le bilan reste à mesurer.** Le texte établit des étapes concrètes, notamment les premières fabrications civiles, les formations et les certifications. Il emploie aussi le futur pour certaines productions et répartitions de compensations. Les distinguer permet d’argumenter avec justesse. La France tire de l’accord une vente et un partenariat stratégique. L’Inde obtient des moyens d’apprentissage. Pour apprécier l’autonomie effectivement gagnée, il faudrait suivre la fabrication locale et la capacité à poursuivre ces activités avec des compétences acquises sur place.
+- **III.2 — La coopération ouvre des possibilités industrielles dont le bilan reste à mesurer.** Le texte établit des étapes concrètes, notamment les premières fabrications civiles, les formations et les premiers agréments obtenus en vue des certifications. Il emploie aussi le futur pour certaines productions et répartitions de compensations. Les distinguer permet d’argumenter avec justesse. La France tire de l’accord une vente et un partenariat stratégique. L’Inde obtient des moyens d’apprentissage. Pour apprécier l’autonomie effectivement gagnée, il faudrait suivre la fabrication locale et la capacité à poursuivre ces activités avec des compétences acquises sur place.
 
 ### Pièges à éviter
 
@@ -383,9 +385,9 @@ La consigne lie les **représentations de l’environnement** aux **actions men�
 
 Le dossier institutionnel français, consulté le 6 août 2020, revient sur l’attribution du prix Nobel de la paix 2007, annoncée le 12 octobre, à Al Gore et au Giec. Le prix met en valeur deux formes d’action. Al Gore, ancien vice-président américain, transmet à un large public des connaissances sur le changement climatique avec le livre et le documentaire *Une vérité qui dérange*, parus en 2006. Les Oscars obtenus par le film témoignent de sa visibilité internationale. Le Giec, créé en 1988 à l’initiative du Programme des Nations unies pour l’environnement et de l’Organisation météorologique mondiale, évalue les travaux scientifiques disponibles. Les délégations des États participent à l’élaboration et à l’approbation des résumés destinés aux décideurs avec les scientifiques. La coopération rend les résultats utilisables dans des discussions politiques internationales.
 
-Le texte insiste sur l’origine humaine du réchauffement et rapporte une fourchette de hausse de 1,8 à 4 °C d’ici 2100 dans le contexte des évaluations de 2007. Le dossier chiffre aussi le coût possible d’une limitation du réchauffement à 2 °C en rapportant une baisse de 0,12 % du taux de croissance du PIB à partir de 2030. Ce nombre est présenté comme une estimation dans le texte. L’indicateur concerné est le taux de croissance, distinct du niveau du PIB. Cette présentation rend l’action intelligible en l’associant à un objectif et à une estimation économique. Pour apprécier l’incertitude des résultats, il faudrait se reporter aux scénarios et aux hypothèses des rapports scientifiques que le dossier résume.
+Le texte insiste sur l’origine humaine du réchauffement et rapporte une fourchette de hausse de 1,8 à 4 °C d’ici 2100 dans le contexte des évaluations de 2007. Les deux bornes correspondent aux estimations centrales de deux scénarios d’émissions pour la fin du siècle, par rapport à la période 1980-1999. Le dossier chiffre aussi le coût possible d’une limitation du réchauffement à 2 °C en rapportant une baisse de 0,12 % du taux de croissance du PIB à partir de 2030. Comparez cette formulation à l’estimation du Giec en 2007. Dans les scénarios de stabilisation les plus exigeants, le Giec évalue à moins de 0,12 point de pourcentage la baisse du taux de croissance annuel moyen du PIB mondial par rapport au scénario de référence. Ce calcul porte sur la période allant jusqu’en 2030. L’indicateur concerné est le taux de croissance, distinct du niveau du PIB. Cette présentation rend l’action intelligible en l’associant à un objectif et à une estimation économique. Pour apprécier l’incertitude des résultats, il faudrait se reporter aux scénarios et aux hypothèses des rapports scientifiques que le dossier résume.
 
-#### Document 2 — Carte publiée dans *L’Histoire*, février 2020, et complément de l’énoncé de juillet 2020
+#### Document 2 — Carte publiée dans *L’Histoire*, février 2020, et mention dans l’énoncé de l’ordonnance du 6 juillet 2020
 
 > [!INDICATION]
 > Suivez le trait de l’oléoduc de son point de départ à la destination nommée. Comparez ensuite les figurés de la légende autour du lac Oahe.
@@ -427,7 +429,7 @@ Le plan commence par les façons de définir le problème, puis rapproche les mo
 
 ##### Solution
 
-- **I.1 — Le climat est appréhendé comme un système à l’échelle planétaire.** Exploitez le passage sur les travaux de milliers de chercheurs et la fourchette de hausse rapportée dans le document 1. Cette manière de représenter le problème le rend comparable entre pays. Les décisions d’atténuation peuvent s’appuyer sur une mesure commune, avec des objectifs formulés en degrés et des évaluations de leur coût. Rappelez que la fourchette appartient au contexte des travaux évoqués par le dossier.
+- **I.1 — Le climat est appréhendé comme un système à l’échelle planétaire.** Exploitez le passage sur les travaux de milliers de chercheurs et la fourchette de hausse rapportée dans le document 1. Une projection mondiale donne aux États un repère commun, mais ne suffit pas à comparer le réchauffement d’un pays à l’autre. Les décisions d’atténuation peuvent s’appuyer sur une mesure commune, avec des objectifs formulés en degrés et des évaluations de leur coût. Rappelez que la fourchette appartient au contexte des travaux évoqués par le dossier.
 - **I.2 — Le tracé de l’oléoduc révèle plusieurs manières de valoriser un territoire.** Le trait relie les champs de Bakken à l’Illinois. On peut en déduire un intérêt de l’industrie à acheminer cette ressource. Près du lac Oahe, la carte met en relation réserves, site sacré, camp sioux et tracé. Pour les communautés mobilisées, l’eau et les lieux de mémoire ont une valeur propre. Le rapprochement des documents aide à distinguer un problème défini pour la planète et les effets territoriaux d’un choix d’infrastructure qui mobilise une ressource fossile.
 
 *Transition.* Une représentation devient un enjeu politique lorsque des acteurs parviennent à intéresser des publics et à saisir des institutions capables de décider.
@@ -439,7 +441,7 @@ Le plan commence par les façons de définir le problème, puis rapproche les mo
 
 ##### Solution
 
-- **II.1 — Expertise et médiatisation créent des conditions de coopération.** Le Giec rend accessibles des évaluations issues de multiples pays. Le film d’Al Gore sensibilise un public plus large et le Nobel donne aux deux actions une visibilité internationale. L’accord de Paris de 2015 illustre le passage de l’expertise à une négociation politique. Les États y fixent le but de maintenir la hausse de la température nettement en dessous de 2 °C et de poursuivre l’effort vers 1,5 °C. L’accord s’appuie sur des contributions établies à l’échelle nationale.
+- **II.1 — Expertise et médiatisation créent des conditions de coopération.** Le Giec rend accessibles des évaluations issues de multiples pays. Dans le documentaire réalisé par Davis Guggenheim, Al Gore sensibilise un public plus large. Le Nobel donne aux deux actions une visibilité internationale. L’accord de Paris de 2015 illustre le passage de l’expertise à une négociation politique. Les États y fixent le but de maintenir la hausse de la température nettement en dessous de 2 °C par rapport aux niveaux préindustriels et de poursuivre l’effort vers 1,5 °C. L’accord s’appuie sur des contributions établies à l’échelle nationale.
 - **II.2 — Autour de Standing Rock, une revendication locale atteint une instance fédérale.** Le camp sioux de Sacred Stone, établi en 2016, rend visible la mobilisation. Les enjeux liés à l’eau et au respect des lieux donnent un contenu à la contestation. Le contentieux autour de l’autorisation du franchissement du lac Oahe illustre le passage à une action fédérale. Comparez ces échelles avec celle du projet, dont l’envergure se lit le long du tracé à travers plusieurs États fédérés.
 
 *Transition.* Faire reconnaître un problème élargit les possibilités d’action. Les choix publics restent aussi liés aux intérêts économiques et politiques propres à chaque échelle.
