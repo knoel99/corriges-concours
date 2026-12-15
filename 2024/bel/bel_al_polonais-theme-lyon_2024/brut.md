@@ -4,17 +4,31 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de polonais de l’ENS de Lyon consiste à traduire un texte français en polonais. La notice de 2024 situe l’épreuve à la page 16 du fascicule *Épreuves de spécialité*.
+Le thème de polonais de l’ENS de Lyon consiste à traduire en polonais un extrait de *Connemara* de Nicolas Mathieu (2022). L’épreuve dure quatre heures. Tout dictionnaire est interdit.
 
 **Problématique** — Comment retrouver en polonais la voix et le rythme du texte français tout en respectant les nuances de sens de l’original ?
 
 ### Q1
 #### Solution
 
-**Le passage français manque en totalité.** La seule phrase de la notice, répétée deux fois, indique quelle école figure sur la couverture. Rien ne permet de la retenir comme texte du thème.
+Odkąd znów zamieszkali na prowincji, Philippe zdawał się uważać, że niczego więcej nie można już od niego wymagać. Przecież dla niej rzucił złotą posadę w firmie Axa, zostawił kumpli z badmintona i, ogólnie rzecz biorąc, pożegnał się z perspektywami nieporównanie lepszymi od tych, jakie oferowała ta okolica. A wszystko dlatego, że jego żona nie dała rady. Zresztą czy w ogóle doszła do siebie? Ten wymuszony wyjazd wciąż wisiał między nimi jak dług. Takie przynajmniej wrażenie odnosiła Hélène.
 
-## Bilan
+— No, do wieczora — rzucił jej facet.
 
-La traduction reste à établir à partir de la page 16 du fascicule de spécialité. La page 16 du fascicule commun concerne une autre épreuve, le commentaire et la traduction.
+— Do wieczora.
+
+Potem Hélène zwróciła się do dziewczynek:
+
+— No już, myć zęby, ubierać się, wychodzimy. Muszę jeszcze założyć soczewki. I nie powiem tego drugi raz.
+
+— Mamo… — spróbowała odezwać się Mouche.
+
+Ale Hélène już wyszła z pokoju. W pośpiechu, ze związanymi włosami i uniesioną pupą, wchodziła po schodach na pierwsze piętro, sprawdzając wiadomości na WhatsAppie.
+
+Manuel przysłał jej kolejną wiadomość — do wieczora, pisał — i znów poczuła to rozkoszne ukłucie, ten strach w piersi, w którym było coś z czasów, kiedy miała piętnaście lat.
+
+Pół godziny później dziewczynki były już w szkole, a Hélène niedaleko biura. Odruchowo przejrzała w myślach plan spotkań na dziś. O dziesiątej miała spotkanie z ludźmi z Vinci. O czternastej miała oddzwonić do babki z Porette, cementowni w Dieuze. Szykował się plan restrukturyzacji, a ona miała pomysł na reorganizację działów przekrojowych, dzięki czemu można by zapobiec pięciu zwolnieniom. Z jej wyliczeń wynikało, że mogła zapewnić im niemal pół miliona euro oszczędności rocznie, zmieniając strukturę organizacyjną, usprawniając pracę działu zakupów i lepiej wykorzystując flotę samochodową. Erwann, jej szef, powiedział jej: „Nie możemy tego zawalić, to mega ważna sprawa, po prostu nie możemy tego zawalić”. No i o szesnastej ta jej słynna prezentacja w ratuszu. Przed wyjściem trzeba będzie po raz ostatni sprawdzić slajdy. Poprosić Lison, żeby wydrukowała materiały dla każdego uczestnika, dwustronnie, żeby jej jakiś czepialski ekolog nie dał popalić. Nie zapomnieć o spersonalizowanej stronie tytułowej. Znała ludzi z administracji, kierowników wydziałów, te wszystkie kliki ważniaków i ludzi pełnych obaw, które tworzyły kadrę kierowniczą miejskich służb. Faceci szaleli z radości, gdy tylko ktoś umieszczał ich nazwisko na teczce albo na pierwszej stronie oficjalnego dokumentu. Gdy w tych swoich pogmatwanych karierach osiągali pewien szczebel, liczyło się dla nich już tylko to, żeby odróżnić się od pionków i wyróżnić się wśród kolegów.
