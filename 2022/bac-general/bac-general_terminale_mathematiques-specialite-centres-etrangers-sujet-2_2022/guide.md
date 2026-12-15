@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et tient sur six pages. Il faut choisir trois exercices sur quatre. Chaque exercice vaut 7 points et le total des trois est ramené sur 20. Les calculatrices avec mode examen actif ou sans mémoire sont autorisées. Le guide traite les quatre exercices.
@@ -251,10 +253,15 @@ $$
 
 Le passage de la décroissance à la croissance établit le minimum. Les valeurs aux extrémités du tableau sont les limites de la question 1.
 
-| $x$ | $0$ | $]0\,;\mathrm{e}^{-1}[$ | $\mathrm{e}^{-1}$ | $]\mathrm{e}^{-1}\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $1$ (limite) | $\searrow$ | $1-\mathrm{e}^{-1}$ | $\nearrow$ | $+\infty$ (limite) |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & \mathrm{e}^{-1} & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & 1 & \searrow & 1-\mathrm{e}^{-1} & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q2.c
 
@@ -679,10 +686,15 @@ $$
 
 La remise rend les deux tirages indépendants. Les issues BB et NN ont pour probabilités respectives $p_{\mathrm{B}}^2$ et $p_{\mathrm{N}}^2$. Le gain de 5 euros correspond à deux chemins distincts, BN et NB. On additionne leurs probabilités, chacune égale à $p_{\mathrm{B}}p_{\mathrm{N}}$.
 
-| Gain $x$ en euros | $-9$ | $-1$ | $5$ |
-| --- | --- | --- | --- |
-| Issues correspondantes | BB | NN | BN ou NB |
-| $\mathbb{P}(X=x)$ | $\dfrac{9}{(N+3)^2}$ | $\dfrac{N^2}{(N+3)^2}$ | $\dfrac{6N}{(N+3)^2}$ |
+$$
+\begin{array}{c|ccc}
+x\ \text{(en euros)} & -9 & -1 & 5 \\
+\hline
+\text{Issues} & \mathrm{BB} & \mathrm{NN} & \mathrm{BN}\ \text{ou}\ \mathrm{NB} \\
+\hline
+\mathbb{P}(X=x) & \dfrac{9}{(N+3)^2} & \dfrac{N^2}{(N+3)^2} & \dfrac{6N}{(N+3)^2}
+\end{array}
+$$
 
 On retrouve un total de probabilité égal à $1$ puisque
 
@@ -817,6 +829,6 @@ $$
 ## Bilan
 
 - Pour exploiter un graphique de dérivée, identifiez la fonction représentée avant d’interpréter le signe. Pour contrôler une primitive, dérivez-la sur tout l’intervalle.
-- Dans une récurrence de la forme $u_{n+1}=f(u_n)$, repérez une partie stable du domaine et étudiez la position de la courbe de $f$ par rapport à la droite d’équation $y=x$. Cette comparaison donne le sens de variation de la suite. Une borne adaptée permet ensuite de conclure à la convergence.
+- Dans une récurrence de la forme $u_{n+1}=f(u_n)$, repérez une partie stable du domaine contenant $u_0$. Étudiez la position de la courbe de $f$ par rapport à la droite d’équation $y=x$ sur cette partie. Si $f(x)-x$ y garde un signe constant, ce signe donne le sens de variation de la suite. Une borne adaptée permet ensuite de conclure à la convergence.
 - En géométrie dans l’espace, entraînez-vous à combiner un test d’appartenance au plan et un test d’orthogonalité. Les deux servent à identifier le pied d’une hauteur.
 - Pour les probabilités, revoyez les règles de produit le long d’un chemin et de somme entre chemins distincts. Elles mènent à la loi du gain. Pour « au moins un » dans une série d’essais indépendants, l’événement contraire se calcule directement.
