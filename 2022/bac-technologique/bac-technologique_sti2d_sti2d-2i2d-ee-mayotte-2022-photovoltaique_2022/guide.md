@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d 2i2d ee mayotte 2022 photovoltaique 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D, Énergies et Environnement · Mayotte 2022 · Centrale photovoltaïque de Porette de Nérone · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -48,7 +50,7 @@ $$\boxed{N_{\mathrm{tep}}\simeq490\,\mathrm{tep}}$$
 
 #### Solution
 
-La production annuelle s’obtient en multipliant la surface par la productivité annuelle de la culture, exprimée ici en tep par hectare.
+La production annuelle maximale s’obtient en multipliant la surface par la productivité maximale des biocarburants de deuxième génération.
 
 $$E_{\mathrm{bio}}=7{,}8\,\mathrm{ha}\times7{,}5\,\mathrm{tep/(ha\cdot an)}$$
 
@@ -189,11 +191,13 @@ Sur le DR3, pour une même inclinaison des deux panneaux, tracer la droite passa
 ### Q2.5
 
 > [!INDICATION]
-> Repérer le moment où les panneaux inclinés comme sur le DR2 cessent de produire de l’ombre sur la rangée voisine. Relier cet instant à la fonction de chaque mode.
+> Repérer le moment où les panneaux inclinés comme sur le DR2 cessent de produire de l’ombre sur la rangée voisine. Vérifier ensuite à partir de quand la course du mécanisme permet de placer les panneaux perpendiculairement aux rayons.
 
 #### Solution
 
-Sur la portion de matinée représentée, le **backtracking est utilisé de 9 h à environ 10 h**. Il réduit l’inclinaison pour dégager la rangée voisine. **À partir d’environ 10 h, le tracking prend le relais** sur la suite de la plage dessinée, jusqu’au repère 14 h du DR3. Le changement de mode correspond à la disparition de l’ombre avec les panneaux inclinés à $45^\circ$ en valeur absolue.
+Sur la portion de matinée représentée, le **backtracking est utilisé de 9 h à environ 10 h**. Il réduit l’inclinaison pour dégager la rangée voisine. Vers 10 h, l’ombre disparaît même à $-45^\circ$ (Q2.3). **La commande de suivi peut alors reprendre** jusqu’au repère 14 h du DR3.
+
+Pour estimer quand les panneaux peuvent être perpendiculaires aux rayons, on prend comme référence le milieu des deux pivots, à l’aplomb du repère 14 h. Depuis ce milieu, la normale au panneau en butée à $-45^\circ$ monte vers l’est à $45^\circ$ et rencontre la trajectoire solaire vers 12 h. Avec cette lecture du DR3, les panneaux restent en butée de 10 h à environ 12 h, puis **le suivi perpendiculaire est possible d’environ 12 h à 14 h**.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -596,7 +600,7 @@ $$G_{\mathrm{centrale}}=\frac{G_{\mathrm{ap}}}{E_{\mathrm{fixe}}}\,E_{\mathrm{ce
 
 $$G_{\mathrm{centrale}}\simeq\frac{196}{1\,330}\times4\,970\,\mathrm{MWh}$$
 
-$$\boxed{G_{\mathrm{centrale}}\simeq732\,\mathrm{MWh/an}}$$
+$$\boxed{G_{\mathrm{centrale}}\simeq732\,\mathrm{MWh}}$$
 
 > [!METHODE]
 > Quelques dixièmes de point de pourcentage, appliqués aux 4 970 MWh de la centrale, déplacent le résultat de plusieurs MWh. Garder le quotient du DRS1 pendant le calcul et annoncer la valeur comme une estimation.
@@ -612,7 +616,7 @@ Le fonctionnement cumulé par moteur représente $365\times2/60$ heures par an. 
 
 $$E_{\mathrm{acm}}=101\times4{,}680\,\mathrm{kW}\times\frac{2}{60}\,\mathrm h\times365$$
 
-$$\boxed{E_{\mathrm{acm}}\simeq5{,}75\,\mathrm{MWh/an}}$$
+$$\boxed{E_{\mathrm{acm}}\simeq5{,}75\,\mathrm{MWh}}$$
 
 > [!PIEGE]
 > Le moteur tourne environ 12 h 10 min sur une année de 365 jours. Cette durée cumule déjà les trajets d’aller et de retour, car le sujet donne deux minutes pour le cycle entier.
@@ -628,7 +632,7 @@ On retranche la consommation des motoréducteurs au supplément de production. E
 
 $$G_{\mathrm{net}}=G_{\mathrm{centrale}}-E_{\mathrm{acm}}$$
 
-$$\boxed{G_{\mathrm{net}}\simeq727\,\mathrm{MWh/an}}$$
+$$\boxed{G_{\mathrm{net}}\simeq727\,\mathrm{MWh}}$$
 
 Les motoréducteurs consomment environ **0,8 % de l’énergie supplémentaire**. Le tracking reste nettement avantageux dans ce bilan, avec un gain net proche de **15 %** de la production sans tracker.
 
@@ -831,7 +835,7 @@ Il est inférieur à ceux des liaisons (environ 99 %), des onduleurs (98 %) et d
 
 Le cas étudié associe un bilan économique, des choix d’implantation et des bilans de puissance. Sous les hypothèses du sujet, les 101 blocs et leurs 11 817 modules couvrent l’équivalent de la consommation annuelle d’Aléria. Le temps de retour simple est d’environ 18,6 ans. L’ordre de grandeur du gain net du suivi est de 727 MWh par an, avec des moteurs qui absorbent environ 5,75 MWh par an. Sur le profil journalier donné, la commande MPPT apporte environ 10 % d’énergie supplémentaire. Du rayonnement à l’électricité injectée, le rendement global est de 18,3 % environ.
 
-- **Bilans et conversions.** En Q1.2, Q1.5 et QA.4, écrire les unités pendant le calcul. Un rendement, un gain relatif et un temps de retour ont chacun une grandeur de référence à identifier. QA.2, QA.5 et QB.6 en donnent trois applications.
+- **Bilans et conversions.** En Q1.2, Q1.5 et QA.4, écrire les unités pendant le calcul. Un rendement, un gain relatif et un temps de retour ont chacun une grandeur de référence à identifier. QD.2, QA.2 et Q1.6 en donnent trois applications.
 - **Lecture des schémas.** Pour l’ombre, tracer le rayon qui rase un bord et chercher le moment où il quitte l’autre rangée. Pour l’implantation, tester la place occupée par des rectangles entiers. Pour les efforts, passer de la force inclinée à ses projections, puis repérer la ligne d’action.
 - **Capteur et réseau.** En Q5.1–Q5.5, revoir la lecture d’une pente, le calcul du pas d’un convertisseur et l’usage d’un masque IPv4. Ce sont trois vérifications directement réutilisables avec d’autres valeurs.
 - **Chaîne de puissance.** Refaire Q6.5 avec un autre nombre de branches, puis QD.1 en écrivant la puissance d’entrée de chaque étage. Q6.7 et QC.3 examinent deux contraintes complémentaires à l’entrée de l’onduleur, la puissance à accepter et la plage de tension.
