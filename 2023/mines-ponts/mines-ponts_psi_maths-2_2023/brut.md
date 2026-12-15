@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Deuxième épreuve de mathématiques du concours Mines-Ponts, filière PSI, session 2023 : **3 heures, calculatrice et tout dispositif électronique interdits**, 22 questions en trois parties, sur un thème unique — la **distance en variation totale** entre distributions de probabilités sur $\mathbb{N}$, appliquée au nombre de points fixes d'une permutation aléatoire.
@@ -13,8 +15,6 @@ Deuxième épreuve de mathématiques du concours Mines-Ponts, filière PSI, sess
 - **Partie 3 — Autres estimations de distances en variation totale (Q16–Q22)** : loi convolée $x*y$ (Q16), $p_{X+Y} = p_X * p_Y$ pour $X,Y$ indépendantes (Q17), inégalité de sous-additivité $d_{VT}(x*y,u*v) \le d_{VT}(x,u)+d_{VT}(y,v)$ (Q18–Q19), théorème de Poisson $d_{VT}(\mathcal{B}(n,\lambda),\pi_{n\lambda}) \le n\lambda^2$ (Q20), convergence $\mathcal{B}(n,\alpha/n) \to \mathcal{P}(\alpha)$ (Q21), continuité lipschitzienne $\lambda \mapsto \pi_\lambda$ (Q22).
 
 Notions mobilisées : dénombrement, séries entières (produit de Cauchy, unicité des coefficients, rayon), séries numériques (série alternée, signe et majoration du reste), probabilités discrètes (lois de Bernoulli, binomiale, de Poisson ; espérance, variance ; fonction génératrice), interversion de sommes infinies (Tonelli, termes positifs). Difficulté croissante : la partie 1 est classique et très guidée ; la partie 2 exige de la rigueur sur les sommes infinies et le signe des restes ; Q15 et Q22 demandent une astuce (somme de coefficients binomiaux ; masse de Dirac).
-
-**Limite de la source** : le texte fourni est une extraction sans figures. Deux formules ont perdu des valeurs absolues à l'extraction (Q13 : valeur absolue sur la somme intérieure et facteur $e^{-1}$ sur la queue ; Q18 : valeurs absolues des deux membres) ; les corrigés rétablissent la forme exacte, déductible du reste de l'énoncé (voir la revue).
 
 ## Partie 1 — Nombre de points fixes d'une permutation
 
@@ -41,7 +41,7 @@ D'où le nombre cherché :
 
 $$\boxed{\binom{n}{k} d_{n-k}}$$
 
-Par uniforme sur $S_n$ :
+Par équiprobabilité sur $S_n$, on obtient
 
 $$P_n(X_n = k) = \frac{\binom{n}{k}d_{n-k}}{n!}$$
 
@@ -50,7 +50,7 @@ $$\boxed{P_n(X_n = k) = \frac{d_{n-k}}{k!\,(n-k)!}}$$
 ### Q3
 #### Solution
 
-Posons $a_n = \frac{d_n}{n!}$. Par produit de Cauchy (les deux séries entières ont un rayon $\ge 1$, donc leur produit aussi, et s'obtient terme à terme pour $|x|<1$), le coefficient de $x^n$ dans $s(x)e^x$ est
+Posons $a_n = \frac{d_n}{n!}$. Les deux séries convergent absolument pour $|x|<1$ d'après Q1 et le développement de l'exponentielle. Par produit de Cauchy, le coefficient de $x^n$ dans $s(x)e^x$ est
 
 $$\sum_{k=0}^{n} \frac{d_k}{k!}\cdot\frac{1}{(n-k)!} = \frac{1}{n!}\sum_{k=0}^{n}\binom{n}{k}d_k$$
 
@@ -58,7 +58,7 @@ Or, d'après Q2, en classant les permutations de $[[1,n]]$ selon leur nombre de 
 
 $$\sum_{k=0}^{n}\binom{n}{k}d_k = n!$$
 
-Le coefficient de $x^n$ dans $s(x)e^x$ vaut donc $1$, d'où, pour $|x|<1$ :
+Pour $n=0$, la même identité résulte de $d_0=1$. Le coefficient de $x^n$ dans $s(x)e^x$ vaut donc $1$, d'où, pour $|x|<1$ :
 
 $$
 \begin{aligned}
@@ -69,7 +69,7 @@ $$
 
 $$\boxed{\forall x \in ]-1,1[,\quad s(x)e^x = \frac{1}{1-x}}$$
 
-Comme $e^x \ne 0$, on en tire $s(x) = \frac{e^{-x}}{1-x}$ sur $]-1,1[$. Si $R > 1$, $s$ serait développable en série entière au voisinage de $1$, donc bornée au voisinage de $1$ ; or $s(x) = \frac{e^{-x}}{1-x} \to +\infty$ quand $x \to 1^-$, contradiction. Donc $R \le 1$, et avec Q1 :
+Comme $e^x \ne 0$, on en tire $s(x) = \frac{e^{-x}}{1-x}$ sur $]-1,1[$. Si $R > 1$, $s$ serait continue en $1$, point intérieur de son intervalle de convergence, donc bornée au voisinage de $1$ ; or $s(x) = \frac{e^{-x}}{1-x} \to +\infty$ quand $x \to 1^-$, contradiction. Donc $R \le 1$, et avec Q1 :
 
 $$\boxed{R = 1}$$
 
@@ -110,7 +110,7 @@ $$\boxed{\forall k \in [[0,n]],\quad P_n(X_n = k) = \frac{1}{k!}\sum_{i=0}^{n-k}
 ### Q6
 #### Solution
 
-L'ensemble des permutations telles que $\sigma(i) = i$ s'identifie à $S_{n-1}$ (permutations des $n-1$ autres éléments), donc
+On convient que $S_0$ contient l'unique permutation de l'ensemble vide. L'ensemble des permutations telles que $\sigma(i) = i$ s'identifie à $S_{n-1}$ (permutations des $n-1$ autres éléments), donc
 
 $$
 \begin{aligned}
@@ -151,7 +151,7 @@ $$
 
 $$\boxed{E(X_n) = 1}$$
 
-Pour la variance, on développe le carré en utilisant $U_i^2 = U_i$ et Q6 :
+Pour $n=1$, $X_1=1$ presque sûrement, donc $V(X_1)=0$. Pour $n\ge 2$, on développe le carré en utilisant $U_i^2 = U_i$ et Q6.
 
 $$
 \begin{aligned}
@@ -161,11 +161,9 @@ E(X_n^2) &= \sum_{i=1}^{n} E(U_i^2) + \sum_{i \ne j} E(U_iU_j) \\
 \end{aligned}
 $$
 
-car $E(X_n^2) = 2$ et $E(X_n) = 1$ :
+On en déduit pour $n\ge 2$ que $V(X_n)=E(X_n^2)-E(X_n)^2=2-1=1$. Ainsi
 
-$$\boxed{V(X_n) = E(X_n^2) - E(X_n)^2}$$
-
-$$\boxed{V(X_n) = 1}$$
+$$\boxed{V(X_n)=\begin{cases}0 & \text{si } n=1,\\ 1 & \text{si } n\ge 2.\end{cases}}$$
 
 ### Q8
 #### Solution
@@ -197,7 +195,17 @@ Soit $s \in \mathbb{R}$. Pour $k$ fixé, $P_n(X_n = k) \to y_k = \frac{e^{-1}}{k
 
 $$\left|s^k P_n(X_n = k)\right| \le \frac{|s|^k}{k!}$$
 
-et $\sum_{k\ge0} \frac{|s|^k}{k!} = e^{|s|} < +\infty$. Par convergence dominée pour les séries (théorème de Tannery) :
+et $\sum_{k\ge0} \frac{|s|^k}{k!} = e^{|s|} < +\infty$.
+
+Pour justifier le passage à la limite, fixons un entier $K\ge 0$. Comme $P_n(X_n=k)=0$ pour $k>n$ et $y_k=e^{-1}/k!$, on a
+
+$$
+\left|G_{X_n}(s)-\sum_{k\ge0}y_k s^k\right|
+\le \sum_{k=0}^{K}|s|^k\left|P_n(X_n=k)-y_k\right|
++2\sum_{k>K}\frac{|s|^k}{k!}.
+$$
+
+On peut rendre le second terme arbitrairement petit en choisissant $K$ assez grand, puis le premier en faisant tendre $n$ vers l'infini à $K$ fixé (Q8). Ainsi
 
 $$
 \begin{aligned}
@@ -286,7 +294,7 @@ $$\boxed{d_{VT}(p_X,\pi_\lambda) \le \lambda^2}$$
 ### Q13
 #### Solution
 
-Posons $a_m = \sum_{i=0}^{m}\frac{(-1)^i}{i!}$ et $S_m = \sum_{i=m}^{+\infty}\frac{(-1)^i}{i!}$, de sorte que $e^{-1} = a_{m-1} + S_m$. Par Q5, pour $0 \le k \le n$ :
+Posons $a_m = \sum_{i=0}^{m}\frac{(-1)^i}{i!}$ et, pour $m\ge 1$, $S_m = \sum_{i=m}^{+\infty}\frac{(-1)^i}{i!}$, de sorte que $e^{-1} = a_{m-1} + S_m$. Par Q5, pour $0 \le k \le n$ :
 
 $$
 \begin{aligned}
@@ -295,7 +303,7 @@ p_{X_n}(k) - \pi_1(k) &= \frac{a_{n-k} - e^{-1}}{k!} \\
 \end{aligned}
 $$
 
-La série $\sum_{i\ge m}\frac{(-1)^i}{i!}$ est alternée à termes décroissants en valeur absolue : $S_m$ est du signe de son premier terme $(-1)^m$ et $|S_m| \le \frac{1}{m!}$. La valeur absolue est donc indispensable, et pour $k \le n$ :
+La série $\sum_{i\ge m}\frac{(-1)^i}{i!}$ est alternée à termes décroissants en valeur absolue : $S_m$ est du signe de son premier terme $(-1)^m/m!$ et $|S_m| \le \frac{1}{m!}$. La valeur absolue est donc indispensable, et pour $k \le n$ :
 
 $$
 \begin{aligned}
@@ -307,8 +315,6 @@ $$
 Pour $k \ge n+1$, $p_{X_n}(k) = 0$ donc $\left|p_{X_n}(k)-\pi_1(k)\right| = \frac{e^{-1}}{k!}$. En sommant sur $k$ :
 
 $$\boxed{2d_{VT}(p_{X_n},\pi_1) = \sum_{k=0}^{n}\frac{1}{k!}\left|\sum_{i=n-k+1}^{+\infty}\frac{(-1)^i}{i!}\right| + e^{-1}\sum_{k=n+1}^{+\infty}\frac{1}{k!}}$$
-
-(sous forme signée, $\left|S_{n-k+1}\right| = (-1)^{n-k+1}S_{n-k+1}$ ; c'est la relation de l'énoncé, la valeur absolue et le facteur $e^{-1}$ ayant été perdus dans l'extraction du texte — voir la revue).
 
 ### Q14
 #### Solution
@@ -419,7 +425,7 @@ $$\boxed{d_{VT}(x*y,u*v) \le d_{VT}(x,u) + d_{VT}(y,v)}$$
 ### Q20
 #### Solution
 
-Écrivons $U = U_1 + \cdots + U_n$ avec $U_i$ i.i.d. de loi $\mathcal{B}(\lambda)$. Par Q17 (récurrence), $p_U = p_{U_1} * \cdots * p_{U_n}$. De plus, $\pi_\lambda * \pi_\mu = \pi_{\lambda+\mu}$ car
+Soient $Z_1,\ldots,Z_n$ des variables de Bernoulli indépendantes de paramètre $\lambda$. Leur somme suit la loi binomiale $\mathcal{B}(n,\lambda)$, donc a même loi que $U$. Par Q17 appliquée de proche en proche, $p_U = p_{Z_1} * \cdots * p_{Z_n}$. De plus, pour tous $\lambda,\mu>0$, $\pi_\lambda * \pi_\mu = \pi_{\lambda+\mu}$ car
 
 $$
 \begin{aligned}
@@ -430,16 +436,16 @@ $$
 
 (formule du binôme), donc $\pi_{n\lambda} = \pi_\lambda^{*n}$. Par Q19 appliquée récursivement :
 
-$$d_{VT}(p_U,\pi_{n\lambda}) \le \sum_{i=1}^{n} d_{VT}(p_{U_i},\pi_\lambda)$$
+$$d_{VT}(p_U,\pi_{n\lambda}) \le \sum_{i=1}^{n} d_{VT}(p_{Z_i},\pi_\lambda)$$
 
-et Q12 donne $d_{VT}(p_{U_i},\pi_\lambda) \le \lambda^2$ pour chaque $i$, d'où :
+et Q12 donne $d_{VT}(p_{Z_i},\pi_\lambda) \le \lambda^2$ pour chaque $i$, d'où :
 
 $$\boxed{d_{VT}(p_U,\pi_{n\lambda}) \le n\lambda^2}$$
 
 ### Q21
 #### Solution
 
-Par Q20 avec $\lambda = \frac{\alpha}{n}$ :
+Comme $n>\lfloor\alpha\rfloor$ et $n$ est entier, $0<\alpha/n<1$. On peut appliquer Q20 avec $\lambda = \frac{\alpha}{n}$.
 
 $$
 \begin{aligned}
@@ -458,7 +464,7 @@ $$\boxed{\forall k \in \mathbb{N},\quad \lim_{n\to+\infty} P(B_n = k) = e^{-\alp
 ### Q22
 #### Solution
 
-Par symétrie de $d_{VT}$, supposons $\beta \ge \alpha$ et posons $h = \beta - \alpha \ge 0$. Alors $\pi_\beta = \pi_\alpha * \pi_h$ (Q20). Notons $\delta_0 \in D_N$ la distribution de la variable constante égale à $0$ (élément neutre de $*$). Appliquons Q19 à $(x,y,u,v) = (\pi_\alpha,\delta_0,\pi_\alpha,\pi_h)$ :
+Si $\alpha=\beta$, la distance est nulle. Sinon, par symétrie de $d_{VT}$, supposons $\beta > \alpha$ et posons $h = \beta - \alpha > 0$. Alors $\pi_\beta = \pi_\alpha * \pi_h$ (Q20). Notons $\delta_0 \in D_N$ la distribution de la variable constante égale à $0$ (élément neutre de $*$). Appliquons Q19 à $(x,y,u,v) = (\pi_\alpha,\delta_0,\pi_\alpha,\pi_h)$ :
 
 $$
 \begin{aligned}
@@ -483,8 +489,8 @@ $$\boxed{d_{VT}(\pi_\alpha,\pi_\beta) \le 1-e^{-|\beta-\alpha|} \le |\beta-\alph
 
 ## Bilan
 
-- **Partie 1** : permutations à $k$ points fixes : $\binom{n}{k}d_{n-k}$ (Q2) ; série entière des dérangements $s(x) = \frac{e^{-x}}{1-x}$, rayon $R=1$ (Q3) ; formule explicite $\frac{d_n}{n!} = \sum_{i=0}^{n}\frac{(-1)^i}{i!}$ (Q4) ; loi exacte de $X_n$ (Q5) ; $U_i \sim \mathcal{B}(1/n)$ et $U_iU_j \sim \mathcal{B}(1/(n(n-1)))$ pour $i \ne j$ (Q6) ; $X_n = \sum U_i$, $E(X_n) = V(X_n) = 1$ (Q7) ; $P_n(X_n=k) \to \frac{e^{-1}}{k!}$ (Q8) et $G_{X_n}(s) \to e^{s-1} = G_Y(s)$ (Q9) : $X_n$ converge vers $\mathcal{P}(1)$.
+- **Partie 1** : permutations à $k$ points fixes : $\binom{n}{k}d_{n-k}$ (Q2) ; série entière des dérangements $s(x) = \frac{e^{-x}}{1-x}$, rayon $R=1$ (Q3) ; formule explicite $\frac{d_n}{n!} = \sum_{i=0}^{n}\frac{(-1)^i}{i!}$ (Q4) ; loi exacte de $X_n$ (Q5) ; $U_i \sim \mathcal{B}(1/n)$ et $U_iU_j \sim \mathcal{B}(1/(n(n-1)))$ pour $i \ne j$ (Q6) ; $X_n = \sum U_i$, $E(X_n)=1$, $V(X_1)=0$ et $V(X_n)=1$ pour $n\ge 2$ (Q7) ; $P_n(X_n=k) \to \frac{e^{-1}}{k!}$ (Q8) et $G_{X_n}(s) \to e^{s-1} = G_Y(s)$ (Q9) : $X_n$ converge vers $\mathcal{P}(1)$.
 - **Partie 2** : $d_{VT}$ est une distance sur $D_N$, à valeurs dans $[0,1]$ (Q10) ; $d_{VT}(\mathcal{B}(\lambda),\mathcal{B}(\mu)) = |\lambda-\mu|$ (Q11) ; $d_{VT}(\mathcal{B}(\lambda),\pi_\lambda) = \lambda(1-e^{-\lambda}) \le \lambda^2$ (Q12) ; identité exacte de Q13 ; $r_n \sim \frac{1}{(n+1)!}$ (Q14) ; $d_{VT}(p_{X_n},\pi_1) = O\!\left(\frac{2^n}{(n+1)!}\right) \to 0$ (Q15).
 - **Partie 3** : $x*y \in D_N$ (Q16) ; $p_{X+Y} = p_X*p_Y$ si $X,Y$ indépendantes (Q17) ; sous-additivité $d_{VT}(x*y,u*v) \le d_{VT}(x,u)+d_{VT}(y,v)$ (Q18–Q19) ; $d_{VT}(\mathcal{B}(n,\lambda),\pi_{n\lambda}) \le n\lambda^2$ (Q20) ; $\mathcal{B}(n,\alpha/n) \to \mathcal{P}(\alpha)$ en variation totale (Q21) ; $d_{VT}(\pi_\alpha,\pi_\beta) \le |\beta-\alpha|$ (Q22).
-- **Méthodes à retenir** : partitionner selon les points fixes (Q2) ; produit de Cauchy + unicité des coefficients (Q3–Q4) ; variables indicatrices pour l'espérance et la variance (Q6–Q7) ; série alternée : la queue est du signe du premier terme et majorée par sa valeur absolue (Q13–Q14) ; Tannery (convergence dominée pour les séries) en Q9 ; inégalité triangulaire + Tonelli pour manipuler les convolutions (Q16–Q19) ; écrire une binomiale comme somme de Bernoulli i.i.d. et appliquer Q19 en cascade (Q20) ; insérer une masse de Dirac $\delta_0$ pour comparer $\pi_\alpha$ et $\pi_\beta$ (Q22).
+- **Méthodes à retenir** : partitionner selon les points fixes (Q2) ; produit de Cauchy + unicité des coefficients (Q3–Q4) ; variables indicatrices pour l'espérance et la variance (Q6–Q7) ; série alternée : pour des termes décroissant en valeur absolue vers $0$, le reste est du signe du premier terme omis et sa valeur absolue est majorée par celle de ce terme (Q13 et Q15) ; contrôle uniforme du reste en Q9 ; inégalité triangulaire + Tonelli pour manipuler les convolutions (Q16–Q19) ; reconnaître la loi binomiale comme loi d'une somme de Bernoulli indépendantes de même paramètre et appliquer Q19 en cascade (Q20) ; insérer une masse de Dirac $\delta_0$ pour comparer $\pi_\alpha$ et $\pi_\beta$ (Q22).
 - **Précautions** : justifier toute interversion de sommes infinies (Tonelli, car les termes sont positifs) ; ne pas oublier la valeur absolue sur la queue de série alternée (Q13) ; utiliser $e^{u} \ge 1+u$ (Q12, Q22).

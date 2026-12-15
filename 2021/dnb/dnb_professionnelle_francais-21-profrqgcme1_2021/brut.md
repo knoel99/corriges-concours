@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le travail sur le texte littéraire et sur l’image dure **1 h 10** et vaut **50 points**. Il associe « Voyage » de Louis-Philippe Dalembert, publié dans l’*Anthologie de poésie haïtienne contemporaine* (2015), et *Tout Monde*, huile sur toile de Titouan Lamazou (Martinique, 2017).
@@ -82,10 +84,10 @@ et nous nous envolions
 ### Q11
 #### Solution
 
-| Groupe nominal avec le nom noyau encadré | Nature de l’expansion soulignée |
-|---|---|
-| une $\boxed{\text{branche}}$ $\underline{\text{d’arbre}}$ | **Groupe prépositionnel** introduit par *de*, complément du nom *branche*. |
-| les $\boxed{\text{cailloux}}$ $\underline{\text{que j’avais oublié de semer}}$ | **Proposition subordonnée relative** introduite par le pronom relatif *que*, dont l’antécédent est *cailloux*. |
+Les noms noyaux sont encadrés et leurs expansions soulignées.
+
+- « une $\boxed{\text{branche}}$ $\underline{\text{d’arbre}}$ » a pour expansion un **groupe prépositionnel** introduit par *de*, complément du nom *branche*.
+- « les $\boxed{\text{cailloux}}$ $\underline{\text{que j’avais oublié de semer}}$ » a pour expansion une **proposition subordonnée relative** introduite par le pronom relatif *que*, dont l’antécédent est *cailloux*.
 
 ### Q12
 #### Solution

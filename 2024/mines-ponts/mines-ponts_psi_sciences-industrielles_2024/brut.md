@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Sciences industrielles du concours Mines-Ponts, filière PSI, session 2024 (épreuve A2024 SI PSI, durée 4 h, calculatrice et tout dispositif électronique interdits). L'énoncé comporte 20 pages de texte et 2 pages d'annexes ; le travail est reporté sur un document-réponse de 16 pages. Le sujet porte sur l'étude de l'**inverseur de poussée électrique eTras®** (Electrical Thrust Reverser Actuation System) de Safran, qui équipe la nacelle de l'Airbus A380 : un moteur à courant continu de 25 kW entraîne, via des flex-shafts, quatre systèmes vis-écrou qui translatent la partie mobile de la nacelle et déploient 22 volets déviant le flux d'air secondaire.
@@ -12,39 +14,37 @@ Le sujet comporte **six parties et 34 questions** :
 
 - **Partie 2 — Mise en situation (Q1 à Q6)** : freinage d'un A380 de 400 t à 260 km/h sur la piste glacée (2700 m) de Paris-Charles de Gaulle ; décélération (PFD), théorème de l'énergie cinétique, schéma d'Euler explicite, lecture de courbes de travaux, intérêt des inverseurs de poussée ;
 - **Partie 3 — Chaîne structurelle (Q7 à Q8)** : chaîne de puissance et d'information, schéma-bloc fonctionnel de l'asservissement ;
-- **Partie 4 — Aval des flex-shafts (Q9 à Q22)** : cinématique de l'ouverture (fermeture géométrique, course, régression linéaire, temps d'ouverture), couple dû à la contre-poussée (torseurs, inertie équivalente, TMC), hyperstatisme du mécanisme ;
+- **Partie 4 — Aval des flex-shafts (Q9 à Q22)** : cinématique de l'ouverture (fermeture géométrique, course, régression linéaire, temps d'ouverture), couple dû à la contre-poussée (torseurs, inertie équivalente, bilan des puissances), hyperstatisme du mécanisme ;
 - **Partie 5 — Asservissement (Q23 à Q33)** : moteur à courant continu et asservissement en intensité (correcteur PI), modèle du flex-shaft (frottement fluide + raideur), asservissement en position et correcteur à avance de phase (Bode, marge de phase) ;
 - **Partie 6 — Conclusion (Q34)** : validation des critères du diagramme des exigences.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures, le diagramme des exigences (Figure 2), les annexes et le document-réponse sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
 
 ## Partie 2 — Mise en situation : freinage de l'A380 sur piste glacée
 
 ### Q1
 #### Solution
-On isole l'avion (carlingue + 22 roues bloquées). Bilan des actions : le poids $M g$ (vertical), les actions de la piste sur les roues $\sum_i \vec R(P\to R_i) = \sum_i T_i\,\vec x + \sum_i N_i\,\vec y$, et la force aérodynamique $\vec F_a = -\frac{1}{2}\rho S C_x v^2\,\vec x$. Les roues bloquées glissent sur la piste : le frottement de Coulomb donne $\sum T_i = -f\sum N_i$ (opposé au mouvement), et l'équilibre vertical donne $\sum N_i = Mg$. Par le **théorème de la résultante cinétique (PFD)** projeté sur $\vec x$ :
+On isole l'avion (carlingue + 22 roues bloquées). Bilan des actions : le poids $M g$ (vertical), les actions de la piste sur les roues $\sum_i \vec R(P\to R_i) = \sum_i T_i\,\vec x + \sum_i N_i\,\vec y$, et la force aérodynamique $\vec F_a = -\frac{1}{2}\rho S C_x v^2\,\vec x$. Les roues bloquées glissent sur la piste : le frottement de Coulomb donne $\sum T_i = -f\sum N_i$ (opposé au mouvement), et l'équilibre vertical donne $\sum N_i = Mg$. Par le **théorème de la résultante dynamique** projeté sur $\vec x$ :
 
 $$M a = -f M g - \frac{1}{2}\rho S C_x v^2$$
 
 $$\boxed{a = -f g - \frac{\rho S C_x}{2M}\,v^2}$$
 
-soit $a(t) = A_0 + A_1 v(t)^2$ avec $A_0 = -fg = -1\ \text{m.s}^{-2}$ et $A_1 = -\dfrac{\rho S C_x}{2M} < 0$. Méthode : PFD sur l'avion isolé, projection sur la direction du mouvement.
+soit $a(t) = A_0 + A_1 v(t)^2$ avec $A_0 = -fg = -1\ \text{m.s}^{-2}$ et $A_1 = -\dfrac{\rho S C_x}{2M} < 0$.
 
 ### Q2
 #### Solution
-**Théorème de l'énergie cinétique (TEC) sous forme intégrée** entre l'instant initial (contact avec la piste, vitesse $v_0$) et l'instant final $T$ (arrêt) :
+**Théorème de l'énergie cinétique (TEC) sous forme intégrée** entre l'instant initial (contact avec la piste, vitesse $v_0$) et l'instant final $T$ (arrêt). Le poids et les réactions normales ont une puissance nulle, car l'avion et ses roues bloquées se déplacent horizontalement.
 
 $$\Delta E_c = W_f + W_a$$
 
 $$E_c(T) - E_c(0) = -\frac{1}{2}M v_0^2$$
 
-Les travaux, sous forme intégrale (avec $d$ la distance d'arrêt) :
+Les travaux des actions tangentielles et de la traînée s'écrivent
 
 $$W_f = \int_0^T \left(-f M g\right) v(t)\,dt$$
 
 $$W_a = -\int_0^T \frac{1}{2}\rho S C_x\, v(t)^3\,dt$$
 
-Énergie cinétique initiale à dissiper, avec $M = 400\ \text{t} = 4{,}0\times10^5$ kg et $v_0 = 260\ \text{km.h}^{-1} = 72{,}22\ \text{m.s}^{-1}$ :
+Énergie cinétique initiale à dissiper, avec $M = 400\ \text{t} = 4{,}0\times10^5$ kg et $v_0 = 260\ \text{km.h}^{-1} \approx 72{,}22\ \text{m.s}^{-1}$ :
 
 $$E_c(0) = \frac{1}{2}M v_0^2$$
 
@@ -54,7 +54,7 @@ $$\boxed{E_c(0) \approx 1{,}04\times10^9\ \text{J}}$$
 
 ### Q3
 #### Solution
-Schéma d'Euler explicite : on évalue la dérivée à l'instant $t_i$. Les lignes à compléter du programme (extrait du document-réponse, image) sont les mises à jour de la vitesse, de la position et des travaux :
+Dans le schéma d'Euler explicite, on évalue les dérivées à l'instant $t_i$.
 
 $$v_{i+1} = v_i + \Delta t\, F(v_i)$$
 
@@ -64,23 +64,18 @@ $$W_{a,i+1} = W_{a,i} - \Delta t\, \frac{1}{2}\rho S C_x\, v_i^3$$
 
 $$W_{f,i+1} = W_{f,i} - \Delta t\, f M g\, v_i$$
 
-avec $F(v_i) = A_0 + A_1 v_i^2$. Code correspondant :
+avec $F(v_i) = A_0 + A_1 v_i^2$. Les quatre lignes à compléter dans le cahier-réponse sont
 
 ```python
-def F(vi):
-    return A0 + A1*vi**2
-
-def eulerExplicite(Cini, FI, dt, n):
-    v = [Cini]*(n+1); x = [0.0]*(n+1); Wa = [0.0]*(n+1); Wf = [0.0]*(n+1)
-    for i in range(n):
-        v[i+1]  = v[i] + dt*FI(v[i])                    # ligne 13 : vitesse
-        x[i+1]  = x[i] + dt*v[i]                        # ligne 14 : position
-        Wa[i+1] = Wa[i] - dt*0.5*rho*S*Cx*v[i]**3       # ligne 15 : travail aero
-        Wf[i+1] = Wf[i] - dt*f*M*g*v[i]                 # ligne 18 : travail frottement
-    return v, x, Wa, Wf
+while v > 0:                              # 13
+    v = v + pas * FI(v)                   # 14
+    x.append(x[-1] + pas * V[-1])         # 15
+    V.append(v)                            # 16, fournie
+    Wf.append(Wf[-1] + M*A0*v*pas)         # 17, fournie
+    Wa.append(Wa[-1] + M*A1*V[-2]**3*pas)  # 18
 ```
 
-(L'extrait exact du DR étant une image, les lignes 13, 14, 15, 18 correspondent à ces quatre mises à jour explicites ; voir la revue.)
+À la ligne 15, `V[-1]` vaut encore $v_i$. Après l'ajout de $v_{i+1}$ à la ligne 16, `V[-2]` vaut $v_i$. La ligne 17 fournie utilise déjà $v_{i+1}$ pour le frottement. Pour appliquer aussi Euler à gauche à $W_f$, il faudrait y remplacer `v` par `V[-2]`.
 
 ### Q4
 #### Solution
@@ -88,52 +83,60 @@ Les actions de la piste sont supposées **constantes** pendant le freinage : la 
 
 $$W_f(x) = -f M g\, x$$
 
-**$W_f(x)$ est une droite décroissante passant par l'origine**, de pente $-fMg$ : c'est l'allure observée sur la Figure 5 (travail des frottements linéaire en la position). À l'arrêt ($x = d$), $W_f = -fMgd$.
+Le travail algébrique est négatif. La figure 5 représente l'énergie dissipée $-W_f(x)=fMg\,x$, donc une **droite croissante passant par l'origine**. Sa pente est la valeur absolue de la résultante des frottements.
 
 ### Q5
 #### Solution
-La Figure 6.a (piste sèche, sans inverseur) et la Figure 5 (piste glacée, modèle) présentent la **même allure** : travaux cumulés monotones croissants en fonction de la distance, qui atteignent en fin d'arrêt **100 % de l'énergie cinétique initiale** (conservation de l'énergie : toute l'énergie cinétique initiale est dissipée). Valeur finale identique : $W_{total} = E_c(0) \approx 1{,}04$ GJ.
+Les deux graphiques montrent une énergie dissipée croissante, presque linéaire pour le total. À l'arrêt, $-(W_f+W_a)=E_c(0)$, soit environ 1,04 GJ ou 100 %. Sur la figure 5, vers 710 m, on lit environ 0,84 GJ pour le frottement et 0,19 GJ pour la traînée. Cette dernière contribution s'aplatit quand la vitesse diminue. La figure 6.a donne des parts voisines de 68 % et 32 %, contre environ 81 % et 19 % en simulation.
 
-Distances d'arrêt (lecture des abscisses où les courbes atteignent 100 %) : sur piste sèche sans inverseur (6.a), environ 2 000 à 2 500 m, **inférieure à 2 700 m** → conforme au cahier des charges (piste de CDG : 2 700 m) ; sur piste glacée sans inverseur (6.c), la distance d'arrêt **dépasse 2 700 m** (axe gradué jusqu'à 4 000 m) → **non conforme**. Commentaire : sur piste mouillée ou glacée (facteur de frottement $f = 0{,}1$), les seuls freins et la traînée aérodynamique ne suffisent pas à arrêter l'avion dans la longueur de piste. (Graduations des figures lisibles en image seulement ; ordres de grandeur donnés, voir la revue.)
+La pente de la droite de la figure 5 donne $f\simeq 0{,}84\times10^9/(710\,Mg)\simeq 0{,}30$. Cette simulation est plus proche du cas sec que du cas glacé du tableau 1 ($f=0{,}1$).
+
+Sur glace ou piste mouillée, l'exigence 1.5.1 impose de laisser libre un tiers de la piste, donc $d\leq 2L/3=1\,800\ \mathrm{m}$. Sur piste sèche, on compare à la longueur disponible de 2 700 m.
+
+| Piste | Sans inverseur (figures 6.a, 6.c) | Avec inverseurs (figures 6.b, 6.d) |
+|---|---|---|
+| Sèche | ≈ 800 m, conforme | ≈ 750 m, conforme |
+| Glacée | ≈ 3 850 m, non conforme | ≈ 1 150 m, conforme |
 
 ### Q6
 #### Solution
-En comparant (a) et (b) sur piste sèche, puis (c) et (d) sur piste glacée, la présence des inverseurs de poussée ajoute une **troisième contribution** à la dissipation (légende « Inverseur de poussée ») et **réduit fortement la distance d'arrêt** : sur piste glacée, de plus de 2 700 m (6.c) à une valeur **inférieure à 2 700 m** (6.d), ramenant l'arrêt dans la longueur de piste. Intérêt pour une compagnie aérienne : **sécurité** (éviter la sortie de piste en cas d'adhérence dégradée, cas du CDG piste glacée), marge d'arrêt quelle que soit l'adhérence, et **réduction de l'usure et de l'échauffement des freins** puisque les inverseurs dissipent une part importante de l'énergie cinétique. (Lectures sur les figures 6, images ; voir la revue.)
+Sur piste sèche, le gain est modeste, environ $800-750=50\ \mathrm{m}$, soit 6 %. Sur glace, la distance diminue d'environ $3\,850-1\,150=2\,700\ \mathrm{m}$, soit **70 %**. L'inversion dissipe environ 15 % de l'énergie initiale sur le sec et près de la moitié sur glace (zones gris moyen de la figure 6).
+
+La contre-poussée dépend peu de l'adhérence des pneus. La compagnie peut ainsi desservir une piste qui serait trop courte dans les conditions de l'étude, limiter les déroutements et réduire l'échauffement et l'usure des freins.
 
 ## Partie 3 — Analyse de la chaîne structurelle de l'eTras®
 
 ### Q7
 #### Solution
-Chaîne de puissance et d'information à reporter sur le document-réponse (schéma en image) :
+**Chaîne de puissance**
 
-- **Puissance** : génératrice de l'avion (115 V alternatif, 360–800 Hz) → **TRCU** (transforme en 24 V continu) → électronique de puissance → **moteur CC 25 kW** → **flex-shafts** → **4 systèmes vis-écrou** → translation de la partie mobile de la nacelle (écrou) → **volets** (chaîne cinématique de synchronisation) ;
-- **Information** : consigne de déploiement → **calculateur de l'inverseur** → TRCU ; mesures en retour : **codeur incrémental** sur l'arbre moteur (position angulaire $\theta_m$, signal $N_m$) et **RVDT** sur chacune des 4 vis (synchronisme des 4 systèmes vis-écrou), renvoyées vers le calculateur.
+- Alimenter le système par la génératrice du turboréacteur (115 V alternatif, 360 à 800 Hz).
+- Distribuer la puissance avec l'électronique du TRCU, qui fournit du 24 V continu.
+- Convertir l'énergie électrique en rotation avec l'unique moteur à courant continu de 25 kW.
+- Transmettre la rotation par les flex-shafts primaires et secondaires et les renvois d'angle. Les quatre systèmes vis-écrou la transforment en translation de la nacelle. Les bielles commandent alors la rotation des volets, qui dévient le flux secondaire.
 
-```
-Puissance : 115 V~ (360-800 Hz) -> [TRCU : redresseur 24 V=] -> [Electronique de puissance]
-             -> [Moteur CC 25 kW] -> [Flex-shafts x4] -> [Vis-ecrou x4] -> [Partie mobile + volets]
-Information : [Calculateur eTras] -> [TRCU]
-              [Codeur incremental (Nm)] -> [Calculateur] ; [RVDT x4 (theta_f)] -> [Calculateur]
-```
+**Chaîne d'information**
+
+Le codeur incrémental acquiert la position angulaire du moteur. Les quatre capteurs RVDT mesurent les positions angulaires des vis pour contrôler leur synchronisme. Le calculateur de l'inverseur traite ces mesures et la consigne, puis envoie les ordres au TRCU.
 
 ### Q8
 #### Solution
-Schéma-bloc fonctionnel de l'asservissement (document-réponse, image) : la consigne de position angulaire $\theta_c$ est convertie en consigne numérique $N_c$ ; l'écart $\varepsilon = N_c - N_m$ (information du codeur incrémental) est corrigé par le **correcteur + TRCU**, dont la sortie est la tension $U_m$ du moteur ; la position moteur $\theta_m$ traverse le **flex-shaft** ($\theta_f$), les **dispositifs vis-écrou** (translation $\lambda_v = \frac{p}{2\pi}\theta_f$) et la **chaîne cinématique des volets** ($\theta_b$) ; le couple résistant $C_r$ (actions aérodynamiques en phase de reverse) perturbe la chaîne :
+Le comparateur forme $\varepsilon=N_c-N_m$. Le codeur prélève $\theta_m$ en amont du flex-shaft. Le couple résistant $C_r$ agit sur le moteur.
 
-```
-theta_c -> [Numerisation] -> Nc --( - )--> [Correcteur + TRCU] -> Um -> [Moteur] -> theta_m
-                                     ^                                     |
-                                     | Nm (codeur)                         v
-                                     +---- [Flex-shaft] -> theta_f -> [Vis-ecrou] -> lambda_v
-                                                                    -> [Volets] -> theta_b
-                                     perturbation : Cr (contre-poussee) sur la chaine
+```text
+θc → [Adaptateur] → Nc → (+) → ε → [Correcteur + TRCU] → Um → [Moteur] → θm
+                          −                                      ↑        │
+                          ↑                                     Cr        │
+                          └──────── Nm ← [Codeur incrémental] ←───────────┘
+
+θm → [Flex-shaft] → θf → [Vis-écrou] → λv → [Nacelle, bielles et volets] → θb
 ```
 
 ## Partie 4 — Modélisation du comportement du système en aval des flex-shafts
 
 ### Q9
 #### Solution
-Figures de changement de bases (rotations) : avec $\vec x_2 = \vec x_0$, $\vec y_2 = \vec y_0$, $\vec z_2 = \vec z_0$ (glissière de direction $\vec x_0$) et $\vec z_3 = \vec z_0$ :
+La glissière conserve l'orientation de la base 2, donc $\mathcal B_2=\mathcal B_0$. Les normales sortant du plan de chaque figure directe sont $\vec x_1=\vec x_0$ pour la vis et $\vec z_4=\vec z_3=\vec z_2=\vec z_0$ pour les autres rotations. On a $\theta_{40}=\theta_b+\theta_{43}$ modulo $2\pi$.
 
 Rotation $\theta_f$ autour de $\vec x_0$ :
 
@@ -161,43 +164,41 @@ $$\vec y_4 = -\sin\theta_{40}\,\vec x_0 + \cos\theta_{40}\,\vec y_0$$
 
 ### Q10
 #### Solution
-Fermeture de la chaîne géométrique $O_0 \to O_2 \to O_3 \to O_4 \to O_0$ :
+On ferme la chaîne $O_1\to O_2\to O_3\to O_4\to O_1$ avec les vecteurs de l'énoncé.
 
-$$\overrightarrow{O_0O_2} + \overrightarrow{O_2O_3} + \overrightarrow{O_3O_4} + \overrightarrow{O_4O_0} = \vec 0$$
+$$\lambda\vec x_0+L_3\vec x_3+L_4\vec y_4-L\vec x_0-H\vec y_0=\vec 0$$
 
-avec $\overrightarrow{O_0O_2} = \lambda\,\vec x_0$, $\overrightarrow{O_2O_3} = L\,\vec x_2$, $\overrightarrow{O_3O_4} = L_3\,\vec x_3$ et $\overrightarrow{O_4O_0} = -L_4\,\vec x_4 - H\,\vec y_0$. Projection sur $(\vec x_0, \vec y_0)$ :
+Les projections sur $\vec x_0$ et $\vec y_0$ donnent
 
-$$\lambda + L + L_3\cos\theta_b - L_4\cos\theta_{40} = 0$$
+$$\begin{aligned}
+\lambda+L_3\cos\theta_b-L &= L_4\sin\theta_{40},\\
+H-L_3\sin\theta_b &= L_4\cos\theta_{40}.
+\end{aligned}$$
 
-$$L_3\sin\theta_b - L_4\sin\theta_{40} - H = 0$$
+En sommant les carrés, on élimine $\theta_{40}$. Sur les figures 7 et 8, $O_3$ est à droite de $O_4$, donc $\lambda+L_3\cos\theta_b-L>0$. Ainsi
 
-d'où $\sin\theta_{40} = \dfrac{L_3\sin\theta_b - H}{L_4}$, puis (branche $\cos\theta_{40} > 0$ de la Figure 7) :
-
-$$\boxed{\lambda(\theta_b) = -L - L_3\cos\theta_b + L_4\sqrt{1 - \left(\dfrac{L_3\sin\theta_b - H}{L_4}\right)^2}}$$
+$$\boxed{\lambda(\theta_b)=L-L_3\cos\theta_b+\sqrt{L_4^2-(H-L_3\sin\theta_b)^2}}$$
 
 ### Q11
 #### Solution
-La course est l'écart entre les valeurs extrêmes de $\lambda$ sur $\theta_b \in [5°; 85°]$ : $C = \lambda(85°) - \lambda(5°)$ (lecture sur la Figure 9, image). Avec $L = 422$ mm, $L_3 = 320$ mm, $L_4 = 400$ mm, $H = 400$ mm : $\lambda(5°) \approx -594$ mm et $\lambda(85°) \approx -58$ mm, soit :
+Sur la figure 9, $\lambda$ croît d'environ 250 mm à 785 mm entre $5^\circ$ et $85^\circ$. La loi de la Q10 avec les cotes du tableau 3 donne respectivement 250 mm et 786 mm à un millimètre près.
 
-$$\boxed{C \approx 536\ \text{mm} \approx 0{,}54\ \text{m}}$$
+$$\boxed{C=\lambda(85^\circ)-\lambda(5^\circ)\approx 536\ \mathrm{mm}}$$
 
-Comparaison au cahier des charges : la valeur exigée figure sur le diagramme des exigences (Figure 2, image non OCRisée) ; la course calculée $C \approx 0{,}54$ m est **conforme** pour une exigence de course inférieure à cette valeur. (Valeur exacte du CdC à lire sur la Figure 2 ; voir la revue.)
+La course d'environ 54 cm **dépasse les 50 cm requis** par l'exigence 1.2.2.
 
 ### Q12
 #### Solution
-**Intérêt de la régression linéaire univariée** : elle exploite **toutes les mesures** du fichier et fournit un modèle global (droite des moindres carrés) valable sur toute la plage de fonctionnement, alors qu'une linéarisation autour d'un point de fonctionnement n'est que la tangente en ce point, valable localement, avec une erreur qui croît dès qu'on s'en éloigne. **Critique sur $[5°; 30°]$** : les données de la Figure 10 montrent une relation quasi linéaire sur cet intervalle (pente quasi constante), donc un modèle linéaire global y est justifié ; en revanche, au-delà de 30° (jusqu'à 85°), la relation $\lambda(\theta_b)$ s'incurve (Figure 9) : il ne faut pas extrapoler la droite au-delà de la plage de mesure. Code complété (bibliothèque Scikit-Learn, annexe image) :
+La nacelle parcourt toute la plage de $5^\circ$ à $85^\circ$. Une tangente ne décrit qu'un voisinage du point choisi. La régression univariée ajuste $\lambda=a\theta_b+b$ en minimisant la somme des carrés des écarts de position sur **toute la course**.
+
+Sur $[5^\circ,30^\circ]$, la pente locale passe d'environ 14 à 6,5 mm par degré (figure 11.b). La droite globale surestime $\lambda$ d'environ 50 mm à $5^\circ$ et représente mal le rapport des vitesses au début de l'ouverture. La pente se stabilise ensuite autour de 6 mm par degré.
+
+Dans le cahier-réponse, `X_train` contient les angles en degrés en une colonne et `Y` les déplacements en millimètres. On complète les lignes 22, 24 et 25.
 
 ```python
-import numpy as np
-from sklearn.linear_model import LinearRegression
-
-donnees = np.loadtxt("mesure.txt", delimiter=";")
-X = donnees[:, 0].reshape(-1, 1)     # theta_b
-Y = donnees[:, 1]                     # d lambda / d theta_b
-modele = LinearRegression()
-modele.fit(X, Y)
-a = modele.coef_[0]                   # pente de la droite
-b = modele.intercept_                 # ordonnee a l'origine
+model_linReg.fit(X_train, Y)  # 22
+a = model_linReg.coef_[0]     # 24
+b = model_linReg.intercept_   # 25
 ```
 
 ### Q13
@@ -206,54 +207,80 @@ Par définition $V_{20} = \dfrac{d\lambda}{dt}$ et $\omega_b = \dfrac{d\theta_b}
 
 $$K_{cc} = \frac{\omega_b}{V_{20}}$$
 
-soit $K_{cc} = \dfrac{d\theta_b}{d\lambda} = \dfrac{1}{d\lambda/d\theta_b}$. C'est la **pente du modèle de régression** de la Figure 11.a (droite $\omega_b = K_{cc} V_{20}$) ; d'après les premières lignes de `mesure.txt` (Figure 10), la pente entre les couples extrêmes affichés vaut environ $\dfrac{308{,}7 - 250{,}0}{9{,}85 - 5{,}00} \approx 12$ (lecture, unités du fichier ; voir la revue car la Figure 11 est une image).
+En dérivant $\lambda=a\theta_b+b$, on obtient $V_{20}=a\omega_b$ dans les unités de la régression. Sur la droite de la figure 11.a, on lit environ 300 mm à $5^\circ$ et 800 mm à $85^\circ$, d'où
+
+$$a\simeq\frac{800-300}{85-5}=6{,}25\ \mathrm{mm/{}^\circ}.$$
+
+Le gain cherché est l'inverse de cette pente. On multiplie la valeur en degrés par millimètre par $10^3\pi/180$ pour passer en radians par mètre.
+
+$$\boxed{K_{cc}=\frac{1}{a}\simeq 0{,}16\ {}^\circ\mathrm{mm}^{-1}\simeq 2{,}8\ \mathrm{rad\,m^{-1}}}$$
 
 ### Q14
 #### Solution
-À vitesse constante du moteur $N = N_m = 2000$ tr.min$^{-1}$, la liaison hélicoïdale (pas $p = 8$ mm.tr$^{-1}$) donne la vitesse de translation de la partie mobile :
+À vitesse constante du moteur $N = N_m = 2000$ tr.min$^{-1}$, la liaison hélicoïdale (pas $p = 8$ mm.tr$^{-1}$) donne, en prenant la fréquence de rotation de la vis égale à celle du moteur, la vitesse d'ouverture en valeur absolue.
 
 $$V_{20} = \frac{p\, N_m}{60}$$
 
 soit $V_{20} = \dfrac{8\times10^{-3} \times 2000}{60} \approx 0{,}267\ \text{m.s}^{-1}$ (16 m.min$^{-1}$). Le temps d'ouverture est le temps de parcourir la course $C$ (Q11) à cette vitesse :
 
-$$t_{ouv} = \frac{C}{V_{20}}$$
+$$t_{ouv}=\frac{C}{V_{20}}=\frac{60C}{pN_m}$$
 
-$$\boxed{t_{ouv} \approx 2{,}0\ \text{s}}$$
+$$\boxed{t_{ouv}\simeq\frac{60\times536}{8\times2\,000}\ \mathrm{s}\simeq 2{,}0\ \mathrm{s}}$$
 
-Conclusion : à comparer à l'exigence de rapidité de déploiement du diagramme des exigences (Figure 2, image) ; la Figure 22 montre une ouverture complète ($\theta_b \approx 85°$) en environ 1 s en simulation réelle — **l'exigence de temps d'ouverture est validée** (quelques secondes).
+À vitesse constante, le temps obtenu est **inférieur aux 3 s** de l'exigence 1.1.1. La figure 22 donne environ 2,6 s pour le système asservi, également conforme.
 
 ### Q15
 #### Solution
-La pression $p_s$ uniforme du flux secondaire s'exerce sur la surface $S_3$ du volet, de normale $\vec y_3$ : la résultante élémentaire est normale au volet. La résultante globale, appliquée au centre de poussée (milieu du volet, à $L_3/2$ de $O_2$ selon $\vec x_3$), vaut $F_{air} = p_s S_3$ (surface du volet lue sur la Figure 12, image). Torseur en $O_2$, dans la base $B_3$ :
+Sur la figure 12, le flux arrive du côté de la normale extérieure $\vec y_3$. Il pousse le volet vers $-\vec y_3$, direction dont la composante selon $\vec x_0$ est positive. Avec $\overrightarrow{O_2M}=u\vec x_3+w\vec z_3$, on obtient
+
+$$\begin{aligned}
+d\vec R &=-p_s\,du\,dw\,\vec y_3,\\
+d\vec M_{O_2}&=p_s(w\vec x_3-u\vec z_3)\,du\,dw.
+\end{aligned}$$
+
+On intègre pour $0\le u\le L_3$ et $-b/2\le w\le b/2$. Le terme en $w$ s'annule par symétrie. En notant $F_{air}=-p_sbL_3$ la composante algébrique de la résultante, le centre de poussée est le milieu $G_3$ du rectangle.
 
 $$\vec R_{air\to3} = F_{air}\,\vec y_3$$
 
-$$\vec M(O_2,\, air\to3) = \overrightarrow{O_2C}\wedge\vec R = \frac{L_3}{2}F_{air}\,\vec z_3$$
+$$\vec M(O_2,air\to3)=\overrightarrow{O_2G_3}\wedge\vec R_{air\to3}=\frac{L_3}{2}F_{air}\,\vec z_3$$
 
 $$\{\mathcal{T}_{air\to3}\}_{O_2} = \begin{pmatrix} F_{air}\,\vec y_3 \\ \frac{L_3}{2}F_{air}\,\vec z_3 \end{pmatrix}_{B_3}$$
 
-C'est bien le torseur glisseur donné dans l'énoncé (résultante selon $\vec y_3$, moment selon $\vec z_3$).
+Pour le modèle de la figure 12, on prend $L_3=0{,}30\ \mathrm{m}$ (le tableau 3 indiquait 0,32 m pour la cinématique) et $b=0{,}25\ \mathrm{m}$. Avec $p_s=2\,500\ \mathrm{Pa}$, on trouve **$F_{air}=-187{,}5\ \mathrm{N}$** et un moment selon $\vec z_3$ de **$-28{,}1\ \mathrm{N\,m}$**.
 
 ### Q16
 #### Solution
-Graphe de structure du mécanisme d'ouverture (document-réponse, image) : solides 0 (bâti), 1 (vis), 2 (écrou/partie mobile), 3 (volet), 4 (bielle) ; liaisons : pivot $(O_0,\vec x_0)$ entre 1 et 0 ; sphère-cylindre de centre $O$, axe $(O,\vec x_0)$ entre 1 et 0 ; hélicoïdale d'axe $(O_0,\vec x_0)$ entre 1 et 2 ; glissière de direction $\vec x_0$ entre 2 et 0 ; pivot glissant $(O_2,\vec z_2)$ entre 3 et 2 ; pivot $(O_3,\vec z_3)$ entre 3 et 4 ; pivot $(O_4,\vec z_0)$ entre 4 et 0. Actions extérieures autres que les liaisons : couple du flex-shaft $\mathcal{T}_{flex\to1} = \{C_f\,\vec x_0\}$ et action de l'air sur le volet $\mathcal{T}_{air\to3}$ (glisseur, Q15) ; poids négligé ou appliqué en chaque centre de gravité.
+Le graphe de la figure 13 comporte les arêtes suivantes.
 
-```
-        [T_flex->1 = Cf x0]        [T_air->3 glisseur]
-                 |                        |
-   0 --pivot(O0,x0)-- 1 --helicoidale-- 2 --glissiere(x0)-- 0
-   |   --sphere-cyl(O,x0)--|             |
-   |                         pivot glissant (O2,z2)
-   |                               3 --pivot(O3,z3)-- 4 --pivot(O4,z0)-- 0
-```
+| Solides | Liaison et caractéristiques |
+|---|---|
+| 0 et 1 | Pivot d'axe $(O_0,\vec x_0)$ |
+| 0 et 1 | Sphère-cylindre de centre $O_0$ et d'axe $(O_0,\vec x_0)$ |
+| 1 et 2 | Hélicoïdale d'axe $(O_0,\vec x_0)$, de pas $p$ à droite |
+| 0 et 2 | Glissière de direction $\vec x_0$ |
+| 2 et 3 | Pivot glissant d'axe $(O_2,\vec z_2)$ |
+| 3 et 4 | Pivot d'axe $(O_3,\vec z_2)$ |
+| 4 et 0 | Pivot d'axe $(O_4,\vec z_0)$ |
+
+Ajouter le couple $C_f\vec x_0$ du flex-shaft sur 1, l'action de l'air sur 3 (Q15) et les poids de 1, 2 et 3 appliqués à leurs centres de gravité, suivant $-\vec y_0$. La masse de la bielle 4 est négligeable.
 
 ### Q17
 #### Solution
-**Vis 1** : solide de révolution autour de l'axe $(O_0,\vec x_0)$ → tout plan contenant $\vec x_0$ est plan de symétrie, donc la matrice d'inertie est diagonale dans une base contenant $\vec x_0$, et la symétrie de révolution impose de plus $B_1 = C_1$ (moments égaux selon toute direction perpendiculaire à l'axe). **Volet 3** : plaque présentant les plans $(y_3O z_0)$ et $(x_3O z_0)$ comme plans de symétrie → matrice diagonale dans $(\vec x_3,\vec y_3,\vec z_0)$ ; si la plaque est mince et perpendiculaire à $\vec z_3$, on a de plus $C_3 = A_3 + B_3$. D'où les formes données.
+**Vis 1.** On assimile la vis à un solide de révolution d'axe $(O_0,\vec x_0)$. Les plans contenant cet axe sont des plans de symétrie matérielle. Leurs normales sont des directions principales en $O_0$, donc la matrice est diagonale. L'invariance par rotation d'un quart de tour impose $B_1=C_1$.
+
+**Volet 3.** Pour la plaque rectangulaire homogène de la figure 12, les plans médians passant par $G_3$ et normaux à $\vec x_3$, $\vec y_3$ et $\vec z_3$ sont des plans de symétrie. Leurs normales forment donc une base principale en $G_3$.
+
+La plaque mince est dans le plan $(G_3,\vec x_3,\vec z_3)$, ce qui donne dans la limite d'épaisseur nulle $B_3=A_3+C_3$.
 
 ### Q18
 #### Solution
-On écrit l'énergie cinétique de $\{1,2,3,4\}/0$ et on l'identifie à $\frac{1}{2}J_{eq}\,\omega_1^2$ (bielle 4 de masse négligeable). Relations cinématiques : $V_{20} = \dfrac{p}{2\pi}\omega_1$ (hélicoïdale) et $\omega_b = K_{cc} V_{20}$. Avec $G_3$ à $\frac{L_3}{2}\vec x_3$ de $O_2$ :
+On identifie l'énergie cinétique de $\{1,2,3,4\}/0$ à $\frac12 J_{eq}\omega_1^2$, avec $\omega_1=\dot\theta_f$. La bielle 4 a une masse négligeable. Le pas est à droite et la vis est fixe en translation. La vitesse axiale de 1 par rapport à 2 vaut donc $-V_{20}=p\omega_1/(2\pi)$.
+
+On pose $r=p/(2\pi)>0$. Ainsi $V_{20}=-r\omega_1$ et $\omega_b=K_{cc}V_{20}$. Le volet a un mouvement plan général.
+
+$$\vec V(G_3/0)=V_{20}\vec x_0+\frac{L_3}{2}\omega_b\vec y_3$$
+
+Comme $\vec x_0\cdot\vec y_3=-\sin\theta_b$, on obtient
 
 $$V(G_3/0)^2 = V_{20}^2 + \frac{L_3^2\omega_b^2}{4} - L_3 V_{20}\omega_b\sin\theta_b$$
 
@@ -261,7 +288,7 @@ $$E_c = \frac{1}{2}A_1\omega_1^2 + \frac{1}{2}M_2 V_{20}^2 + \frac{1}{2}M_3 V(G_
 
 $$E_c = \frac{1}{2}J_{eq}\,\omega_1^2$$
 
-d'où, en posant $r = \dfrac{p}{2\pi}$ :
+En remplaçant les vitesses, seuls des termes en $r^2$ subsistent dans les contributions de 2 et 3.
 
 $$\boxed{J_{eq} = A_{eq} + B_{eq}\sin\theta_b}$$
 
@@ -271,43 +298,74 @@ $$B_{eq} = -M_3 L_3 K_{cc}\, r^2 = -M_3 L_3 K_{cc}\left(\frac{p}{2\pi}\right)^2$
 
 ### Q19
 #### Solution
-On isole l'ensemble $\{1,2,3,4\}$ et on applique le **théorème du moment cinétique en $O_0$ autour de l'axe $(O_0,\vec x_0)$** ; en régime permanent ($\dot\omega_1 = 0$), le moment du poids et des liaisons en $O_0$ selon $\vec x_0$ est nul, il reste :
+On isole $\{1,2,3,4\}$ et on applique le **théorème de l'énergie cinétique** dans le référentiel du bâti supposé galiléen. Les liaisons parfaites ne fournissent aucune puissance au système. Le centre de la vis reste fixe, le solide 2 se déplace horizontalement et la masse de 4 est négligeable. Seul le poids de 3 intervient.
 
-$$C_f = \frac{\omega_b}{\omega_1}\cdot \frac{L_3}{2}F_{air}$$
+Posons $\ell=L_3/2$ et $V=V_{20}$. La résultante de l'air travaille en $O_2$ et son moment travaille dans la rotation du volet. Avec $\vec y_3\cdot\vec x_0=-\sin\theta_b$, les puissances sont
 
-avec $\dfrac{\omega_b}{\omega_1} = K_{cc}\dfrac{p}{2\pi}$ (Q18) :
+$$\begin{aligned}
+\mathcal P_{air}&=F_{air}(-V\sin\theta_b+\ell\omega_b),\\
+\mathcal P_{g}&=-M_3g\ell\omega_b\cos\theta_b,\\
+\mathcal P_{flex}&=C_f\omega_1.
+\end{aligned}$$
 
-$$\boxed{C_f = K_{cc}\,\frac{p}{2\pi}\,\frac{L_3}{2}\,F_{air}}$$
+En mouvement, on dérive l'énergie de la Q18 en tenant compte de la variation de $J_{eq}$.
 
-(couple sur une vis, pour un volet ; pour l'ensemble des 22 volets, multiplier par 22 — c'est la courbe de la Figure 14).
+$$J_{eq}\omega_1\dot\omega_1+\tfrac12\dot J_{eq}\omega_1^2
+=C_f\omega_1+V D$$
+
+$$D=F_{air}(\ell K_{cc}-\sin\theta_b)-M_3g\ell K_{cc}\cos\theta_b$$
+
+Avec $V=-r\omega_1$ et $\omega_b=K_{cc}V$, il vient pour $\omega_1\ne 0$
+
+$$\boxed{C_f=J_{eq}\dot\omega_1+\tfrac12\dot J_{eq}\omega_1+rD}$$
+
+**En position statique**, toutes les puissances réelles sont nulles. On applique le principe fondamental de la statique à chaque solide. On multiplie scalairement son équation de résultante par la vitesse d'un point et son équation de moment en ce point par la vitesse angulaire, pour un mouvement fictif compatible avec les liaisons. En sommant, les termes des liaisons parfaites s'éliminent. Il reste $C_f\omega_1^*+V^*D=0$ avec $V^*=-r\omega_1^*$. Pour le mécanisme à un volet étudié,
+
+$$\boxed{C_f=\frac{p}{2\pi}\left[F_{air}(\ell K_{cc}-\sin\theta_b)-M_3g\ell K_{cc}\cos\theta_b\right]}$$
+
+Le premier terme entre crochets est la contribution de l'air. La figure 14 porte déjà sur les 22 volets en mouvement.
 
 ### Q20
 #### Solution
-Sur la Figure 14 (évolution du couple moteur pour l'ensemble des volets, image) : **phase A** = transitoire de mise en charge (montée du couple à la mise en pression des volets) ; **phase B** = **régime permanent stabilisé** (couple constant égal au couple résistant de contre-poussée) ; **phase C** = relâchement (décroissance du couple, fin de déploiement/arrêt). En régime stabilisé, à $N_m = 2000$ tr.min$^{-1}$ soit $\Omega_m = \dfrac{2\pi N_m}{60} \approx 209{,}4$ rad.s$^{-1}$ :
+La phase **A** correspond à l'accélération initiale (environ $+14\ \mathrm{N\,m}$), **B** à l'ouverture à vitesse stabilisée et **C** au freinage final (environ $-26{,}5\ \mathrm{N\,m}$). En B, le couple varie d'environ $-5{,}3$ à $-7\ \mathrm{N\,m}$. La puissance mécanique vaut $P=C_m\Omega_m$. À 2 000 tr/min, sa valeur absolue maximale en phase B se calcule ainsi.
 
-$$P_{max} = C_B\,\Omega_m$$
+$$|\Omega_m|=\frac{2\pi N_m}{60}\simeq 209{,}4\ \mathrm{rad\,s^{-1}}$$
 
-$$\boxed{P_{max} \approx 209{,}4\, C_B\ \text{W}}$$
+$$\boxed{\max_B |P|\simeq 7\times209{,}4\ \mathrm{W}\simeq 1{,}47\ \mathrm{kW}}$$
 
-($C_B$ en N·m, lu sur la Figure 14.)
-
-La lecture de $C_B$ sur la Figure 14 (image) donne une puissance maximale inférieure à la puissance disponible du moteur : **le moteur de 25 kW convient, avec marge** (voir la revue pour la limite de lecture).
+Pour une vitesse moteur comptée positive, le couple négatif en B correspond à une puissance absorbée par le moteur. La puissance échangée reste très inférieure aux **25 kW** annoncés en partie 3. Il faut aussi pouvoir freiner la charge.
 
 ### Q21
 #### Solution
-Le choix d'un moteur de **22 kW** (25 kW en crête) se justifie par la puissance maximale à fournir en régime de contre-poussée (phase B de la Figure 14) à 2000 tr.min$^{-1}$, à laquelle s'ajoutent les **pointes transitoires** de la phase A et une marge pour l'échauffement, le vieillissement et les dispersions de fabrication : la puissance nominale 22 kW couvre le besoin permanent avec une marge de sécurité, les 25 kW absorbant les transitoires.
+Le dimensionnement doit tenir compte du démarrage et du freinage. La pointe de couple en C atteint environ $26{,}5\ \mathrm{N\,m}$, soit près de quatre fois le maximum en B en valeur absolue. Même à 2 000 tr/min, cette pointe correspondrait à environ $26{,}5\times 209{,}4\simeq 5\,550\ \mathrm{W}$ pour l'ensemble des volets.
+
+Cela justifie une réserve par rapport au régime stabilisé. **Les données ne permettent pas d'établir la nécessité de 22 kW.** Il manque notamment les conditions de charge les plus sévères et les rendements. La partie 3 annonce 25 kW et la Q21 cite 22 kW, sans préciser de distinction entre puissances nominale et de crête.
 
 ### Q22
 #### Solution
-Comptage des inconnues de liaison (modèle spatial, Figure 15) : 5 solides dont 4 mobiles ; mobilité utile $m = 1$ (la rotation de la vis commande tout). Liaisons et contraintes : pivot 1/0 (5) ; sphère-cylindre 1/0 (4) ; hélicoïdale 1/2 (5) ; glissière 2/0 (5) ; pivot glissant 3/2 (4) ; pivot 3/4 (5) ; pivot 4/0 (5), soit $\sum c = 33$. Degré d'hyperstatisme :
+La figure 15 remplace le pivot en $O_3$ de la figure 13 par une **rotule**. La sphère-cylindre autorise trois rotations et une translation axiale, donc impose deux contraintes.
 
-$$h = \sum c - 6(n-1) + m$$
+| Liaison | Nombre de contraintes |
+|---|---:|
+| Pivot 1/0 | 5 |
+| Sphère-cylindre 1/0 | 2 |
+| Hélicoïdale 1/2 | 5 |
+| Glissière 2/0 | 5 |
+| Pivot glissant 3/2 | 4 |
+| Rotule 3/4 | 3 |
+| Pivot 4/0 | 5 |
 
-$$h = 33 - 24 + 1$$
+Pour $n=5$ solides, bâti compris, la mobilité est $m=1$. La vis impose la translation de 2, puis la fermeture de la chaîne fixe les rotations du volet et de la bielle. La position de la rotule, imposée par la bielle dans le plan, empêche tout coulissement indépendant du volet suivant $\vec z_2$.
 
-$$\boxed{h = 10}$$
+$$h=\sum_i c_i-6(n-1)+m$$
 
-L'hyperstatisme apparaît dans trois cycles : le cycle $\{0,1\}$ (pivot + sphère-cylindre de même axe : 4 contraintes redondantes), le cycle $\{0,1,2\}$ (guidage vis-écrou : pivot + hélicoïdale + glissière, 4 degrés en trop) et le cycle $\{0,2,3,4\}$ (boucle glissière + pivot glissant + deux pivots, 2 degrés en trop). **Intérêt de la sphère-cylindre en bout de vis** : elle réalise un appui simple qui supporte l'extrémité de la vis tout en autorisant la **flexion et les défauts d'alignement** transmis par le flex-shaft (et la dilatation thermique), évitant ainsi des efforts parasites et une fatigue prématurée de la vis ; dans le modèle idéal elle rend le guidage hyperstatique, mais dans la réalité elle compense les imperfections géométriques.
+$$\boxed{h=29-24+1=6}$$
+
+- **Cycle 0–1–0.** Le pivot assure déjà le guidage de la vis. La sphère-cylindre ajoute deux contraintes redondantes.
+- **Cycle 0–1–2–0.** En ne comptant que le pivot, l'hélicoïdale et la glissière, on obtient $15-12+1=4$ contraintes redondantes.
+- **Cycle 0–2–3–4–0.** Les liaisons du volet et de la bielle ajoutent $4+3+5=12$ contraintes pour deux solides supplémentaires. Il n'y a aucune redondance supplémentaire.
+
+L'appui en bout de vis reprend des efforts radiaux et **augmente la rigidité en flexion**. Il laisse libre la dilatation axiale et ne transmet pas de couple.
 
 ## Partie 5 — Étude de l'asservissement de la chaîne de transmission de puissance
 
@@ -325,39 +383,61 @@ $$K_4(p) = K_m$$
 
 ### Q24
 #### Solution
-Schéma-bloc complété (document-réponse, image) : boucle d'asservissement en intensité autour du moteur — consigne $I_c$, comparateur $\varepsilon_i = I_c - R_e I$, **correcteur $C(p)$**, **adaptateur $K_a$**, puis le moteur ($U \to H_1 \to I \to K_2 \to C_m \to H_3 \to \Omega_m$) ; le **capteur de courant de gain $R_e$** reboucle la sortie $I$ sur le comparateur :
+L'adaptateur agit sur la consigne et le capteur mesure le courant en sortie de $H_1$. Le correcteur commande la tension du moteur.
 
+$$\begin{aligned}
+\varepsilon_i(p)&=K_a I_c(p)-R_e I(p),\\
+U(p)&=C(p)\varepsilon_i(p).
+\end{aligned}$$
+
+```text
+Ic → [Ka] → (+) → εi → [C(p)] → U → (+) → [H1] → I
+             −                       −           │
+             ↑                       ↑           │
+             │                       E           │
+             └──────────── [Re] ←────────────────┘
+
+I → [K2] → Cm → (+) → [H3] → Ωm → [K4] → E
+                 −
+                 ↑
+                 Cr
 ```
-Ic --( - )--> [ C(p) ] --[ Ka ]--> U --[H1=1/(R+Lp)]--> I --[K2=Km]--> Cm --[H3=1/(Jm p)]--> Omega_m
-  ^                            |
-  └-------- [ Re ] <-----------┘
-```
+
+Le retour de force contre-électromotrice $E=K_m\Omega_m$ se soustrait à $U$ et le couple résistant $C_r$ se soustrait à $C_m$.
+
+Pour que l'annulation de $\varepsilon_i$ corresponde à $I=I_c$, il faut $K_a=R_e$.
 
 ### Q25
 #### Solution
-En boucle fermée, avec $C(p) = K_c\dfrac{1+\tau p}{\tau p}$ et $\tau = \dfrac{L}{R}$ :
+La réponse corrigée de la figure 18 est monotone et d'allure exponentielle. Pour un échelon supposé de 1 A, le plateau de 1 A donne un gain statique sans dimension voisin de 1. Le courant atteint environ 0,63 A à $0{,}10\ \mathrm{ms}$. On retient donc un **premier ordre** de constante de temps $\tau_b\simeq10^{-4}\ \mathrm{s}$, sans retard perceptible.
 
-$$\frac{I(p)}{I_c(p)} = \frac{K_a C(p)}{R + L p + R_e K_a C(p)}$$
+$$\boxed{\frac{I(p)}{I_c(p)}\simeq\frac{1}{1+10^{-4}p}}$$
 
-Le correcteur annule le pôle électrique : $K_a C(p) H_1(p) = \dfrac{K_a K_c}{L p}$ (compensation pôle-zéro, $\tau = L/R$), d'où un modèle du **premier ordre** :
+Sur cette durée très courte, si la variation de force contre-électromotrice est négligeable, le PI avec $\tau=L/R$ compense le pôle électrique. On retrouve alors
 
-$$\boxed{\frac{I(p)}{I_c(p)} = \frac{1/R_e}{1 + \tau_b p}}$$
-
-$$\tau_b = \frac{L}{R_e K_a K_c}$$
-
-Gain statique $1/R_e$ (erreur statique nulle grâce à l'intégrateur), constante de temps $\tau_b = \dfrac{L}{R_e K_a K_c} \ll \dfrac{L}{R}$ : la boucle est nettement accélérée, ce que montre la Figure 18 (réponse à ≈ 0,2 ms avec correcteur contre ≈ 1 ms sans).
+$$\begin{aligned}
+C(p)H_1(p)&=\frac{K_c}{Lp},\\
+\frac{I(p)}{I_c(p)}&\simeq\frac{K_a C(p)H_1(p)}{1+R_e C(p)H_1(p)}\\
+&=\frac{K_a/R_e}{1+\dfrac{L}{R_e K_c}p}.
+\end{aligned}$$
 
 ### Q26
 #### Solution
-Le correcteur PI ($\tau = L/R$) **compense la constante de temps électrique** du moteur : la boucle d'intensité passe d'un système lent (pôle $L/R$) à un premier ordre de constante de temps $\tau_b = L/(R_e K_a K_c)$, beaucoup plus rapide, sans erreur statique en régime permanent (présence de l'intégrateur). C'est conforme aux performances attendues du diagramme des exigences (Figure 2, image) : **rapidité de déploiement** de l'inverseur exigée par le cahier des charges (la Figure 18 montre le temps de réponse divisé par environ 5).
+Sans correction, pour une consigne de 1 A, le courant se stabilise vers 0,09 A, soit une erreur d'environ 0,91 A. Avec le PI, l'intégrateur annule en régime établi l'écart au comparateur pour cet essai. Avec $K_a=R_e$, **l'erreur statique de courant est nulle**, en accord avec le plateau mesuré.
+
+Pour le premier ordre identifié, le temps de réponse à 5 % vérifie $\exp(-t_{5\,\%}/\tau_b)=0{,}05$, soit
+
+$$t_{5\,\%}=\tau_b\ln 20\simeq 0{,}30\ \mathrm{ms}.$$
+
+Le modèle avec $\tau_b=0{,}10\ \mathrm{ms}$ donne environ 0,2996 ms. Le seuil strict de 0,3 ms est donc tout juste respecté dans ce modèle. **La précision du graphique ne permet pas de garantir l'inégalité stricte.** L'amélioration manifeste porte sur la précision statique.
 
 ### Q27
 #### Solution
 À partir du modèle de connaissance ($C_r = C_{ff} + C_e$, $C_{ff} = f(\omega_m - \omega_f)$, $C_e = k(\theta_m - \theta_f)$, $\Omega_f = C_r/(J_r p)$) :
 
-$$G_1(p) = 1$$
+$$G_1(p) = f$$
 
-$$G_2(p) = f$$
+$$G_2(p) = \frac{k}{p}$$
 
 $$C_e(p) = \frac{k}{p}\bigl(\Omega_m(p) - \Omega_f(p)\bigr)$$
 
@@ -377,65 +457,109 @@ $\Delta\Omega = \Omega_m - \Omega_f = \Omega_m\,\dfrac{J_r p^2}{J_r p^2 + f p + 
 
 $$\Delta\Omega(p) = \frac{a_{m0} J_r}{J_r p^2 + f p + k}$$
 
-Par le théorème de la valeur finale (pôles de $\Delta\Omega(p)$ à partie réelle négative) :
+Pour $J_r,f,k>0$, les racines du dénominateur ont une somme négative et un produit positif. Réelles ou complexes conjuguées, elles ont donc une partie réelle strictement négative. Le théorème de la valeur finale donne
 
 $$\lim_{t\to\infty}\bigl(\omega_m(t) - \omega_f(t)\bigr) = \lim_{p\to 0} p\,\Delta\Omega(p)$$
 
-$$\boxed{\omega_m - \omega_f \xrightarrow[t\to\infty]{} \frac{a_{m0} J_r}{k}}$$
+$$\boxed{\lim_{t\to\infty}(\omega_m-\omega_f)=\lim_{p\to0}\frac{p\,a_{m0}J_r}{J_rp^2+fp+k}=0}$$
 
 ### Q30
 #### Solution
-À temps infini, pour une entrée en rampe de pente $a_{m0}$ : le flex-shaft se comporte comme un **suiveur avec erreur de traînage constante** $\Delta\omega = a_{m0}J_r/k$ ; le couple de frottement fluide vaut $C_{ff} = f\,\Delta\omega = f a_{m0}J_r/k$ (constant), et le **couple élastique croît linéairement** : $C_e = k\int \Delta\omega\,dt = a_{m0} J_r\, t$ — c'est le ressort de torsion du flex-shaft qui transmet le couple d'accélération de la vis.
+Les vitesses se rejoignent, donc $C_{ff}=f(\omega_m-\omega_f)\to0$. La torsion a pour transformée $\Delta\Theta(p)=\Delta\Omega(p)/p$. En utilisant la Q29 et le théorème de la valeur finale,
+
+$$\lim_{t\to\infty}(\theta_m-\theta_f)=\lim_{p\to0}\Delta\Omega(p)=\frac{a_{m0}J_r}{k}.$$
+
+Le flex-shaft transmet la rampe **sans erreur permanente de vitesse**, mais conserve une torsion constante. Le ressort fournit à lui seul le couple d'accélération $C_e\to J_r a_{m0}$.
 
 ### Q31
 #### Solution
-Correcteur à avance de phase $C_2(p) = C_2\dfrac{1+a\tau p}{1+\tau p}$ ($a>1$). Pulsations de cassure : $\omega_1 = \dfrac{1}{a\tau}$ (zéro) et $\omega_2 = \dfrac{1}{\tau}$ (pôle). **Diagramme de Bode asymptotique** : gain $20\log_{10} C_2$ en basse fréquence, pente $+20$ dB/décade entre $\omega_1$ et $\omega_2$, gain $20\log_{10}(C_2 a)$ en haute fréquence ; allure réelle lissée autour des cassures. **Phase** : nulle en BF et HF, positive entre les deux, maximale en $\omega_{max} = \dfrac{1}{\sqrt{a\tau}}$ avec :
+Pour $C_2(p)=C_2(1+a\tau p)/(1+\tau p)$ avec $a>1$ et $C_2>0$, les cassures sont $\omega_1=1/(a\tau)$ et $\omega_2=1/\tau$.
+
+Posons $G_0=20\log_{10} C_2$ et $G_\infty=G_0+20\log_{10}a$.
+
+```text
+Gain asymptotique (dB)          Gain réel (dB)
+G∞ │                ┌────────   G∞ │                    ______
+   │              ╱                │                _.-'
+   │            ╱  +20 dB/déc      │             .-'
+G₀ │──────────┘                 G₀ │__________.-'
+   └──────────┬──┬──┬──→ log ω     └──────────┬──┬──┬──→ log ω
+              ω₁ ωm ω₂                        ω₁ ωm ω₂
+
+Phase asymptotique (°)          Phase réelle (°)
+90 │          ┌─────┐           φm │            .-^-.
+   │          │     │              │          .'     '.
+ 0 │──────────┘     └────────    0 │________.'         '._____
+   └──────────┬──┬──┬──→ log ω     └──────────┬──┬──┬──→ log ω
+              ω₁ ωm ω₂                        ω₁ ωm ω₂
+```
+
+Les plateaux asymptotiques de gain sont horizontaux. Le tracé réel passe progressivement de l'un à l'autre. La phase réelle tend vers zéro aux deux extrémités. Ses valeurs et celles du gain sont données par
+
+$$\begin{aligned}
+G(\omega)&=G_0+10\log_{10}\frac{1+(a\tau\omega)^2}{1+(\tau\omega)^2},\\
+\phi(\omega)&=\arctan(a\tau\omega)-\arctan(\tau\omega).
+\end{aligned}$$
+
+Sur le croquis, $\omega_m$ désigne ici la pulsation du maximum de phase et $\phi_m$ sa valeur. En annulant la dérivée de la phase, on obtient $a(\tau\omega_m)^2=1$. Ainsi
+
+$$\boxed{\omega_{\max}=\sqrt{\omega_1\omega_2}=\frac{1}{\tau\sqrt a}}$$
+
+Dans la formule du sujet, la racine porte uniquement sur $a$. Le module vaut alors $C_2\sqrt a$, soit le gain médian $(G_0+G_\infty)/2$ en décibels. L'avance maximale vérifie
 
 $$\sin\phi_{max} = \frac{a-1}{a+1}$$
 
 ### Q32
 #### Solution
-Sur la Figure 21, sans correcteur, à la pulsation $\omega_{BP}$ le gain vaut 0 dB et la phase vaut $-180°$ : la marge de phase est nulle. Le cahier des charges impose une marge de phase d'au moins 45° à la pulsation de coupure $\omega_{BP}$ ; le correcteur à avance de phase doit donc apporter au point $\omega_{BP}$ :
+La figure 21 situe la coupure **sans correction** près de $\omega_{BP}/100$. À la pulsation visée $\omega_{BP}$, on lit, à la précision des graduations, un gain voisin de $-40\ \mathrm{dB}$ et une phase voisine de $-180^\circ$.
 
-$$\boxed{\phi_{max} = 45°}$$
+Pour une marge de $45^\circ$, il faut une phase de boucle ouverte de $-180^\circ+45^\circ=-135^\circ$ à la nouvelle coupure. En centrant l'avance sur $\omega_{BP}$, on retient donc, avec ces lectures arrondies,
+
+$$\boxed{\phi_{\max}\simeq45^\circ}$$
 
 ### Q33
 #### Solution
-Avec $\sin\phi_{max} = \dfrac{a-1}{a+1}$ et $\phi_{max} = 45°$ :
+Avec $\sin\phi_{max} = \dfrac{a-1}{a+1}$ et $\phi_{max} = 45^\circ$ :
 
 $$a = \frac{1+\sin\phi_{max}}{1-\sin\phi_{max}}$$
 
 $$\boxed{a = 3 + 2\sqrt2 \approx 5{,}83}$$
 
-On place le maximum de phase à la pulsation de coupure : $\omega_{max} = \omega_{BP} = \dfrac{1}{\sqrt{a\tau}}$, d'où :
+On impose $\omega_{\max}=\omega_{BP}$, d'où
 
-$$\boxed{\tau = \frac{1}{a\,\omega_{BP}^2}}$$
+$$\boxed{\tau=\frac{1}{\omega_{BP}\sqrt a}}$$
 
-Pour conserver la coupure à 0 dB en $\omega_{BP}$ (où $|H_{BO}(j\omega_{BP})| = 1$ et $|C_2(j\omega_{BP})| = C_2\sqrt a$) :
+Soit $G_{BP}$ le gain en décibels de la boucle ouverte non corrigée à $\omega_{BP}$. À cette pulsation, le correcteur a pour module $C_2\sqrt a$. La condition de coupure s'écrit
 
-$$\boxed{C_2 = \frac{1}{\sqrt a} \approx 0{,}414}$$
+$$G_{BP}+20\log_{10}(C_2\sqrt a)=0.$$
 
-Le calcul numérique de $C_2(p)$ se pose avec la valeur de $\omega_{BP}$ lue sur la Figure 21 (image) : $C_2(p) = 0{,}414\,\dfrac{1 + 5{,}83\,\tau p}{1 + \tau p}$ avec $\tau = 1/(5{,}83\,\omega_{BP}^2)$.
+Avec $G_{BP}\simeq-40\ \mathrm{dB}$, le calcul demandé est donc
+
+$$\boxed{C_2=\frac{10^{-G_{BP}/20}}{\sqrt a}\simeq\frac{10^{40/20}}{\sqrt{5{,}83}}\simeq41{,}4}$$
+
+La figure 21 ne donne pas de valeur absolue de $\omega_{BP}$. Le réglage est sensible aux arrondis de lecture. En lisant plus finement le tracé à $\omega_{BP}$, on trouve environ $-38{,}1\ \mathrm{dB}$ et $-182{,}5^\circ$.
+
+Pour viser la même marge de $45^\circ$ avec ces valeurs, il faut prendre $\phi_{\max}\simeq47{,}5^\circ$, soit $a\simeq6{,}6$ et $C_2\simeq31$.
 
 ## Partie 6 — Conclusion
 
 ### Q34
 #### Solution
-Validation des critères du diagramme des exigences (Figure 2, image) :
+La figure 22 montre que le volet passe de $5^\circ$ à $85^\circ$ en environ 2,6 s. Ce temps inclut la mise en mouvement, alors que le calcul à vitesse constante donnait 2,0 s.
 
-- **Efficacité du freinage** : sur piste glacée (2700 m), sans inverseur la distance d'arrêt dépasse la longueur de piste (Q5, Figure 6.c) ; avec l'eTras®, l'arrêt a lieu dans la piste (Figure 6.d) → critère validé ;
-- **Rapidité de déploiement** : temps d'ouverture calculé $t_{ouv} \approx 2{,}0$ s (Q14) ; la Figure 22 montre $\theta_b$ atteignant ≈ 85° en environ 1 s → critère validé ;
-- **Puissance du moteur** : puissance maximale en régime stabilisé $P_{max} = C_B\Omega_m < 25$ kW (Q20) → critère validé ;
-- **Stabilité de l'asservissement** : correcteur à avance de phase réglé pour une marge de phase de 45° à $\omega_{BP}$ (Q31–Q33) → critère validé ;
-- **Course de la partie mobile** : $C \approx 0{,}54$ m (Q11), conforme à l'exigence.
+| Id. | Exigence de la figure 2 | Valeur trouvée | Validation |
+|---|---|---|---|
+| 1.1.1 | Ouverture en moins de 3 s | ≈ 2,6 s | Oui |
+| 1.2.1 | Rotation des volets de 5° à 85° | De 5° à 85°, soit 80° | Oui |
+| 1.2.2 | Course d'au moins 50 cm | ≈ 53,6 cm | Oui |
+| 1.4.1 | Erreur statique de courant nulle et réponse en moins de 0,3 ms | Erreur nulle et temps à 5 % ≈ 0,30 ms | Précision validée, rapidité à la limite de lecture |
+| 1.4.2 | Marge de phase d'au moins 45° et coupure à $\omega_{BP}$ | 45° à $\omega_{BP}$ après réglage | Oui, sur le modèle approché |
 
-**Conclusion** : la nacelle équipée du système eTras® valide les critères du cahier des charges ; l'inverseur de poussée électrique est pertinent, notamment sur piste à faible adhérence.
+Sur glace, l'arrêt en environ 1 150 m avec les inverseurs laisse 1 550 m libres, au-delà des 900 m requis (1.5.1). **Le freinage et l'ouverture satisfont les critères étudiés.** Pour le courant, il faudrait une mesure plus précise du temps de réponse pour certifier le respect du seuil strict.
 
 ## Bilan
 
 - **Mécanique du point et de l'énergie (Q1–Q6)** : PFD sur l'ensemble avion isolé (frottement de Coulomb en glissement $T = -fN$) ; TEC intégré ($\Delta E_c = W_f + W_a$) ; schéma d'Euler explicite ($v_{i+1} = v_i + \Delta t F(v_i)$) ; travail d'une force constante = force × déplacement (droite $W_f(x)$).
-- **Cinématique des mécanismes (Q9–Q14)** : fermetures géométriques projetées sur une base fixe ; régression linéaire univariée (moindres carrés, Scikit-Learn) pour un modèle global, à ne pas extrapoler hors de la plage de mesure ; $V_{20} = pN/60$ (hélicoïdale), $t = C/V_{20}$.
-- **Actions mécaniques et dynamique (Q15–Q22)** : torseur de pression (résultante au centre de poussée), graphe de liaisons, matrices d'inertie (symétries), inertie équivalente par le TEC ($J_{eq} = A_{eq} + B_{eq}\sin\theta_b$), TMC en régime permanent ($C_f = (\omega_b/\omega_1)\frac{L_3}{2}F_{air}$), degré d'hyperstatisme $h = \sum c - 6(n-1) + m$.
-- **Asservissement (Q23–Q33)** : moteur CC (quatre fonctions de transfert $1/(R+Lp)$, $K_m$, $1/(J_m p)$, $K_m$) ; correcteur PI à compensation de pôle ($
-\tau = L/R$) → premier ordre de constante de temps $L/(R_e K_a K_c)$ ; flex-shaft : $\Omega_f/\Omega_m = (fp+k)/(J_rp^2+fp+k)$, erreur de traînage $a_{m0}J_r/k$ en rampe ; correcteur à avance de phase ($a = 3+2\sqrt2$, $\tau = 1/(a\omega_{BP}^2)$, $C_2 = 1/\sqrt a$) pour une marge de phase de 45°.
-- **Limites** : questions appuyées sur des images non OCRisées (Figures 2, 5, 6, 9, 10, 11, 12, 14, 21, 22, annexes, document-réponse) → méthodes données, valeurs déduites du texte ou lectures signalées ; voir la revue.
+- **Cinématique des mécanismes (Q9–Q14)** : fermetures géométriques projetées sur une base fixe ; régression linéaire univariée (moindres carrés, Scikit-Learn) pour un modèle global, à ne pas extrapoler hors de la plage de mesure ; $|V_{20}| = pN/60$ (hélicoïdale), $t = C/|V_{20}|$.
+- **Actions mécaniques et dynamique (Q15–Q22)** : torseur de pression (résultante au centre de poussée), graphe de liaisons, matrices d'inertie (symétries), inertie équivalente par identification de l’énergie cinétique ($J_{eq} = A_{eq} + B_{eq}\sin\theta_b$), bilan des puissances en mouvement et équilibre statique, degré d'hyperstatisme $h = \sum c - 6(n-1) + m$.
+- **Asservissement (Q23–Q33)**. La boucle de courant corrigée a une constante de temps voisine de $0{,}10\ \mathrm{ms}$. Le transfert du flexible est $(fp+k)/(J_rp^2+fp+k)$. Pour une rampe de vitesse, la torsion tend vers $a_{m0}J_r/k$ et l'écart de vitesse vers zéro. Le correcteur à avance de phase est centré sur $\omega_{BP}$ avec $\tau=1/(\omega_{BP}\sqrt a)$. Son gain compense l'atténuation lue à cette pulsation.

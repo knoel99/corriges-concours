@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, sans calculatrice. Les deux problèmes sont indépendants. Le premier (Q1 à Q20) détermine à quelles énergies les protons du Soleil fusionnent le plus souvent. Le second (Q21 à Q37) compare deux modèles de moteur ditherme pour distinguer rendement maximal et rendement à puissance maximale.
@@ -122,7 +124,24 @@ $$
 
 La courbe **croît de 0 à 1**. Elle part avec une tangente horizontale, passe de convexe à concave au point $I$ d’abscisse $E_G/9$ et d’ordonnée $e^{-3}$, puis tend vers l’asymptote horizontale d’ordonnée 1. Cette dernière limite extrapole la formule au-delà du régime de faible transmission.
 
-Le croquis agrandit le début de la courbe pour faire apparaître $I$.
+Allure d’ensemble de la courbe du modèle.
+
+```text
+  Θ
+  ↑
+1 ├· · · · · · · · · · · · · · · · · · · · ·
+  │                            •••••••••••••
+  │                   •••••••••
+  │              •••••
+  │           •••
+  │         ••
+  │       ••
+  │    •••
+  ●─────────────────────────────────────────→ E
+  0
+```
+
+Le second croquis agrandit le début de la courbe pour faire apparaître $I$.
 
 ```text
       Θ
@@ -178,7 +197,7 @@ et
 
 $$\boxed{P^*(v)\propto\exp\left(-\frac{\mu v^2}{2k_BT}\right).}$$
 
-Les deux vitesses sont indépendantes. La vitesse relative suit la **loi gaussienne centrée d’une particule de masse $\mu$ à la température $T$**, de variance $k_BT/\mu$.
+Les deux vitesses sont indépendantes. La vitesse relative suit la **loi gaussienne centrée d’une particule de masse $\mu$ à la température $T$**. Par équipartition, $\mu\langle v^2\rangle/2=k_BT/2$, ce qui donne la variance $k_BT/\mu$.
 
 ### Q12
 
@@ -239,7 +258,7 @@ $$
 
 Lorsque $E_G\gg k_BT$, le premier est grand et le second petit. **L’énergie $E_0$ est très supérieure à $k_BT$ et très inférieure à $E_G$.**
 
-Au cœur du Soleil, $E_0^3\simeq 281\,\mathrm{keV}^3$. Les cubes de $6{,}5$ et $6{,}6$ valent environ 275 et 287. On obtient, à deux chiffres significatifs,
+Au cœur du Soleil, $E_0^3\simeq 281{,}25\,\mathrm{keV}^3$. Les cubes de $6{,}55$ et $6{,}6$ valent environ 281,01 et 287,50. La racine est donc légèrement supérieure à 6,55 et s’arrondit, à deux chiffres significatifs, à
 
 $$\boxed{E_0\simeq 6{,}6\,\mathrm{keV}.}$$
 
@@ -278,7 +297,8 @@ La fonction $\Gamma$ part de zéro avec une tangente horizontale, croît jusqu�
     │      •     ┆       ••
     │      •     ┆         ••
     │    ••      ┆           •••••
-    ●••••────────┬──────────────────••••••••→ E
+    │••••        ┆                ••••••••••
+    ●────────────┬──────────────────────────→ E
    0            E₀
 ```
 
@@ -307,6 +327,10 @@ $$\boxed{\mu=\frac{m_1m_2}{m_1+m_2}.}$$
 L’énergie potentielle vaut désormais $Z_1Z_2A/x$, d’où $L=Z_1Z_2A/E$ et
 
 $$\boxed{E_G=\frac{2\pi^2\mu}{\hbar^2}\left(\frac{Z_1Z_2e^2}{4\pi\varepsilon_0}\right)^2.}$$
+
+Le changement de vitesses a pour déterminant $-(m_1+m_2)/M=-1$. La densité conjointe se factorise comme en Q11. La densité de la vitesse du barycentre vaut, à une constante près,
+
+$$P_G(v_G)\propto\exp\left(-\frac{Mv_G^2}{2k_BT}\right).$$
 
 La loi de $v$ reste celle de Q11 avec cette masse réduite. Les dépendances en énergie de $p$, $\Theta$ et $\Gamma$ gardent la même forme. Les expressions de $E_0$ et $\varphi(E_0)$ restent valables avec la nouvelle énergie de Gamow.
 

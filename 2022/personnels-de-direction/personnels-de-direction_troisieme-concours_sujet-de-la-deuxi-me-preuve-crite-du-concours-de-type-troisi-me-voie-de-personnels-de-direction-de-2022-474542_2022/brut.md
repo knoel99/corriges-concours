@@ -1,8 +1,10 @@
-# Personnels de direction Troisième concours — sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2022 474542 2022 · Corrigé
+# Personnels de direction, troisième concours 2022 — Note de synthèse (PDT 2) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Problématique** : Comment le label « cité éducative » organise-t-il l’alliance autour de l’École et comment le conseil école-collège peut-il y contribuer ?
 
@@ -12,7 +14,7 @@ Le comité national a labellisé le territoire en vue de la rentrée 2022, aprè
 
 * * *
 
-Le vadémécum interministériel d’octobre 2020 présente le label comme un cadre de coopération pour réduire les écarts de réussite et accompagner les 0 à 25 ans. La DEPP relève en 2020 un creusement des écarts entre l’éducation prioritaire et le public hors éducation prioritaire en début de CE1, notamment en lecture. En début de sixième, l’écart de maîtrise satisfaisante ou très bonne entre le REP+ et le public hors éducation prioritaire atteint 22,1 points en français et 34,2 en mathématiques. Ces résultats s’apprécient au regard du profil social des publics.
+Le vadémécum interministériel d’octobre 2020 présente le label comme un cadre de coopération pour réduire les écarts de réussite et accompagner les 0 à 25 ans. En début de CE1, la DEPP relève qu’entre 2019 et 2020, les écarts avec le public hors éducation prioritaire se creusent en défaveur des élèves de l’éducation prioritaire, notamment en lecture. En début de sixième en 2020, le taux de maîtrise satisfaisante ou très bonne est plus faible en REP+ que dans le public hors éducation prioritaire. L’écart atteint 22,1 points en français et 34,2 en mathématiques. Ces résultats s’apprécient au regard du profil social des publics.
 
 Le référentiel ministériel fixe trois objectifs. Conforter le rôle de l’École passe par le suivi des apprentissages. Promouvoir la continuité éducative associe familles, équipes scolaires et acteurs de la petite enfance et du périscolaire. Ouvrir le champ des possibles élargit l’accès à la culture, à la mobilité, à la formation et à l’emploi.
 
@@ -26,10 +28,10 @@ Le pilotage opérationnel réunit la préfecture, le principal chef de file pour
 
 Le conseiller technique du recteur d’une autre académie rapporte que la coopération a facilité le soutien aux familles pendant la crise sanitaire. Il préconise de consolider le suivi au lycée et vers l’insertion. Les inspections générales invitent aussi à mieux associer les parents et les acteurs de la petite enfance. Un principal de la première vague décrit deux moyens de suivi prévus dans le projet, un observatoire des actions et un référent de parcours supplémentaire.
 
-Coprésidé par le principal et l’inspecteur de l’Éducation nationale de la circonscription, le conseil école-collège peut rapprocher les constats des équipes et proposer au pilotage un suivi commun des apprentissages en lecture de l’école à la sixième. Selon l’Institut national de la jeunesse et de l’éducation populaire, 36 % des collégiens de 13 ou 14 ans déclarent avoir exercé l’une des fonctions étudiées depuis leur entrée au collège. Le lien entre engagement et acquis scolaires invite à recueillir aussi la parole des élèves peu représentés, en lien avec le conseil de la vie collégienne.
+Coprésidé par le principal et l’inspecteur de l’Éducation nationale de la circonscription, le conseil école-collège peut rapprocher les constats des équipes et proposer au pilotage un suivi commun des apprentissages en lecture de l’école à la sixième. Selon l’Institut national de la jeunesse et de l’éducation populaire, 36 % des collégiens de 13 ou 14 ans déclarent avoir exercé au moins une des cinq fonctions étudiées depuis leur entrée au collège. Les élèves aux acquis les plus fragiles exercent moins souvent ces fonctions. Ce constat invite à recueillir aussi la parole des élèves peu représentés, en lien avec le conseil de la vie collégienne.
 
 * * *
 
 Les constats du conseil peuvent ainsi nourrir le plan territorial. Un retour sur les actions communes avec les familles éclairera les suites à leur donner.
 
-*(619 mots)*
+*(642 mots)*

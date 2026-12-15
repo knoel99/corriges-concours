@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 7 juin 2021 (21-2SCBPHME2) porte sur les perturbateurs endocriniens. Elle dure 4 h et se compose sur deux copies. La chimie vaut un coefficient 3, pour une durée indicative de 1 h. La biologie et physiopathologie humaines (BPH) vaut un coefficient 13, pour une durée indicative de 3 h.
 
-En chimie, le candidat choisit deux des trois exercices. En BPH, il traite la partie 1, une seule des parties 2A et 2B, puis la synthèse correspondant à son parcours. Les pages 10 et 22 sont à joindre aux copies respectives. Le corrigé couvre toutes les options.
+En chimie, le candidat choisit deux des trois exercices et indique son choix au début de la copie. En BPH, il traite la partie 1, une seule des parties 2A et 2B, puis la synthèse correspondant à son parcours. Il précise sur sa copie de BPH la partie choisie. Les pages 10 et 22 sont à joindre aux copies respectives. Le corrigé couvre toutes les options.
 
 ## Partie Chimie — Bisphénol A et cancer
 
@@ -157,7 +159,7 @@ $$\boxed{A(120\,\mathrm{j})\simeq4{,}0\,\mathrm{MBq}}$$
 
 #### Solution
 
-L’activité diminue progressivement après la pose des implants. Durant les six premiers mois, les capsules émettent encore des rayonnements ionisants susceptibles d’atteindre les personnes proches du patient. **Limiter les contacts rapprochés et prolongés réduit la dose reçue par le fœtus ou le jeune enfant**, particulièrement sensibles à ces rayonnements.
+L’activité diminue progressivement après la pose des implants. En six mois, soit environ trois périodes de 60 jours, elle tombe à un huitième de sa valeur initiale. Durant les six premiers mois, les capsules émettent encore des rayonnements ionisants susceptibles d’atteindre les personnes proches du patient. **Limiter les contacts rapprochés et prolongés réduit la dose reçue par le fœtus ou le jeune enfant**, particulièrement sensibles à ces rayonnements.
 
 ### Q9
 
@@ -250,7 +252,7 @@ L’écart avec les 10 g annoncés est d’environ 2 %. **L’estimation est coh
 1. **Canal déférent.**
 2. **Urètre.**
 3. **Pénis.**
-4. **Région du gland**, au niveau du repli cutané du prépuce.
+4. **Prépuce**, repli cutané qui recouvre le gland.
 5. **Méat urétral** (orifice urogénital externe).
 6. **Bourse** (scrotum).
 7. **Testicule.**

@@ -4,12 +4,14 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 7 juin 2021 (21-2SCBPHME2) dure 4 h. Elle prend pour fil conducteur les perturbateurs endocriniens, des substances susceptibles de modifier les régulations hormonales. Les deux disciplines font l’objet de copies séparées. Une calculatrice en mode examen ou une calculatrice sans mémoire est autorisée.
 
-- **Chimie, 1 h indicative, coefficient 3.** Choisir deux exercices parmi les trois proposés. Le premier relie la structure du bisphénol A à sa solubilité et fait calculer une exposition journalière. Le deuxième mobilise l’écriture des noyaux et la période radioactive. Le troisième enchaîne dilution et dosage par étalonnage. L’annexe à rendre est en page 10.
-- **Biologie et physiopathologie humaines, 3 h indicatives, coefficient 13.** Traiter la partie 1 sur la reproduction, puis choisir la partie 2A sur les cancers ou la partie 2B sur le diabète de type 2. La synthèse obligatoire s’appuie sur la partie 1 et la seule option traitée. La page 22 est à joindre à la copie.
+- **Chimie, 1 h indicative, coefficient 3.** Choisir deux exercices parmi les trois proposés et indiquer ce choix au début de la copie de chimie. Le premier relie la structure du bisphénol A à sa solubilité et fait calculer une exposition journalière. Le deuxième mobilise l’écriture des noyaux et la période radioactive. Le troisième enchaîne dilution et dosage par étalonnage. L’annexe à rendre est en page 10.
+- **Biologie et physiopathologie humaines, 3 h indicatives, coefficient 13.** Traiter la partie 1 sur la reproduction, puis choisir la partie 2A sur les cancers ou la partie 2B sur le diabète de type 2. Indiquer la partie choisie sur la copie de BPH. La synthèse obligatoire s’appuie sur la partie 1 et la seule option traitée. La page 22 est à joindre à la copie.
 
 Le guide traite les trois exercices de chimie, les deux options de BPH et les deux synthèses possibles. En chimie, les calculs sont courts quand les volumes et les masses sont exprimés dans les bonnes unités. En BPH, les réponses les plus développées demandent d’associer à chaque observation une interprétation précise. Les définitions, les repères anatomiques et les comparaisons à un instant donné sont accessibles dès la première lecture. Garder quelques minutes pour la synthèse et la vérification des annotations reportées sur les pages à rendre.
 
@@ -378,7 +380,7 @@ Le testicule est une gonade à double fonction. Il produit des gamètes dans les
 1. **Canal déférent**, long conduit qui remonte de l’épididyme et contourne la vessie.
 2. **Urètre**, conduit qui traverse la prostate puis le pénis.
 3. **Pénis**, dont le trait désigne le corps de l’organe.
-4. **Région du gland**, à l’extrémité du pénis, au niveau du repli cutané du prépuce.
+4. **Prépuce**, repli cutané qui recouvre le gland à l’extrémité du pénis.
 5. **Méat urétral**, orifice extérieur dans le prolongement de l’urètre.
 6. **Bourse ou scrotum**, enveloppe du testicule.
 7. **Testicule**, organe ovoïde dans la bourse.

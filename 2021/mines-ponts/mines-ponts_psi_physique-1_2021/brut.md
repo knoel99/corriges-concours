@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve comporte 24 questions en 3 heures, sans calculatrice. La première partie étudie le transport d'un signal électrique sur une ligne, ses pertes et sa réflexion sur une charge. La seconde explique comment une onde radio peut atteindre un récepteur situé au-delà de l'horizon, puis établit la loi de dispersion du plasma ionosphérique.
@@ -28,44 +30,54 @@ Il faut **environ 1 h 20 min**. C'est une estimation pour le codage proposé, no
 ### Q2
 #### Solution
 
-On note $v_0$ la constante dont le symbole est effacé dans l'extraction, au dénominateur de $R_0/v_0$. En orientant le courant de sorte que $ui$ soit la puissance transportée vers $+z$, les équations s'écrivent
+Dans la convention de la figure 1, $ui$ est la puissance transportée vers $+z$. Les équations du sujet s'écrivent
 
 $$\begin{aligned}
--\partial_z u&=\frac{R_0}{v_0}\partial_t i+\frac{R_0}{\ell_0}i,\\
--\partial_z i&=\frac{1}{R_0v_0}\partial_t u.
+-\partial_z u&=\frac{R_0}{\chi_0}\partial_t i+\frac{R_0}{\ell_0}i,\\
+-\partial_z i&=\frac{1}{R_0\chi_0}\partial_t u.
 \end{aligned}$$
 
-Les coefficients de $\partial_t i$ et de $\partial_t u$ s'expriment respectivement en $\mathrm{H\,m^{-1}}$ et en $\mathrm{F\,m^{-1}}$. Leur quotient est $R_0^2$, leur produit $1/v_0^2$. Enfin $R_0/\ell_0$ s'exprime en $\Omega\,\mathrm{m^{-1}}$. Les unités usuelles sont donc **l'ohm pour $R_0$, le mètre par seconde pour $v_0$ et le mètre pour $\ell_0$**.
+Les deux dérivées temporelles fixent les unités des coefficients $l=R_0/\chi_0$ et $c_\ell=1/(R_0\chi_0)$. Ce sont respectivement des $\mathrm{H\,m^{-1}}$ et des $\mathrm{F\,m^{-1}}$. Le terme proportionnel au courant impose que $r=R_0/\ell_0$ soit en $\Omega\,\mathrm{m^{-1}}$.
+
+Les trois relations donnent
+
+$$\begin{aligned}
+R_0&=\sqrt{l/c_\ell},\\
+\chi_0&=\frac{1}{\sqrt{lc_\ell}},\\
+\ell_0&=\frac{R_0}{r}.
+\end{aligned}$$
+
+On utilise les relations $\mathrm{H/F}=\Omega^2$ et $\mathrm{H\,F}=\mathrm{s^2}$. Les unités usuelles sont **l'ohm pour $R_0$, le mètre par seconde pour $\chi_0$ et le mètre pour $\ell_0$**.
 
 ### Q3
 #### Solution
 
-**Oui, comme modèle effectif fil-terre.** Le fil assure l'aller du courant ; les prises de terre aux deux extrémités permettent le retour par le sol. La géométrie et les paramètres linéiques ne sont pas ceux de deux fils métalliques identiques, mais le circuit est bien fermé.
+**Oui, comme modèle effectif fil-terre.** Le fil assure l'aller du courant ; les prises de terre aux deux extrémités permettent le retour par le sol. La terre sert de référence à la tension du fil. La géométrie et les paramètres linéiques ne sont pas ceux de deux fils métalliques identiques, mais le circuit est bien fermé.
 
 ### Q4
 #### Solution
 
 On dérive la première équation par rapport à $z$ et on élimine $\partial_z i$ par la seconde :
 
-$$\boxed{\partial_z^2 u=\frac{1}{v_0^2}\partial_t^2 u+\frac{1}{v_0\ell_0}\partial_t u.}$$
+$$\boxed{\partial_z^2 u=\frac{1}{\chi_0^2}\partial_t^2 u+\frac{1}{\chi_0\ell_0}\partial_t u.}$$
 
 Pour une onde proportionnelle à $e^{i(\omega t-\underline k z)}$, de vecteur d'onde $\underline k\,\vec e_z$, la relation de dispersion est
 
-$$\boxed{\underline k^2=\frac{\omega^2}{v_0^2}-i\frac{\omega}{v_0\ell_0}.}$$
+$$\boxed{\underline k^2=\frac{\omega^2}{\chi_0^2}-i\frac{\omega}{\chi_0\ell_0}.}$$
 
 ### Q5
 #### Solution
 
-Le paramètre de faibles pertes est $\eta=v_0/(\omega\ell_0)\ll1$. Pour la propagation vers $+z$, on choisit la racine de partie réelle positive :
+Le paramètre de faibles pertes est $\eta=\chi_0/(\omega\ell_0)\ll1$. Pour la propagation vers $+z$, on choisit la racine de partie réelle positive :
 
 $$\begin{aligned}
-\underline k&=\frac{\omega}{v_0}\sqrt{1-i\eta}\\
-&\simeq\frac{\omega}{v_0}-\frac{i}{2\ell_0}.
+\underline k&=\frac{\omega}{\chi_0}\sqrt{1-i\eta}\\
+&\simeq\frac{\omega}{\chi_0}-\frac{i}{2\ell_0}.
 \end{aligned}$$
 
 Le courant a le même nombre d'onde que la tension, d'après les équations couplées. Leur vitesse de phase est donc
 
-$$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq v_0.}$$
+$$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq \chi_0.}$$
 
 **Il n'y a pas de dispersion au premier ordre** : cette vitesse est indépendante de la pulsation.
 
@@ -74,7 +86,7 @@ $$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq v_0.}$$
 
 L'amplitude complexe de tension est $\underline U(z)=U_0 e^{-i\underline k z}$ ; son module décroît comme $e^{-z/(2\ell_0)}$. La seconde équation de ligne donne
 
-$$\underline I(z)=\frac{\omega}{R_0v_0\underline k}\,\underline U(z).$$
+$$\underline I(z)=\frac{\omega}{R_0\chi_0\underline k}\,\underline U(z).$$
 
 Au premier ordre, le rapport $\underline I/\underline U$ vaut $(1+i\eta/2)/R_0$. En prenant la moyenne du produit des grandeurs réelles, on obtient
 
@@ -108,9 +120,9 @@ $$\begin{aligned}
 -\partial_z i&=c_u\partial_t u.
 \end{aligned}$$
 
-En éliminant successivement le courant et la tension, on obtient
+En éliminant successivement le courant et la tension, on obtient la même équation pour $f=u$ et pour $f=i$.
 
-$$\boxed{\partial_z^2 f=l_uc_u\,\partial_t^2 f\qquad(f=u\ \text{ou}\ f=i).}$$
+$$\boxed{\partial_z^2 f=l_uc_u\,\partial_t^2 f.}$$
 
 ### Q8
 #### Solution
@@ -164,7 +176,18 @@ Ce rapport vaut $2|\underline\Gamma|/(1-|\underline\Gamma|)$, et non $|\underlin
 ### Q12
 #### Solution
 
-On ajoute au schéma de Q7 une résistance $r_u\,dz$ sur l'âme et une résistance $r'_u\,dz$ sur le retour par la tresse. Le courant de boucle traverse les deux ; posons $r=r_u+r'_u$. La loi de maille devient $-\partial_z u=l_u\partial_t i+ri$ et la loi des nœuds est inchangée. Il vient
+On ajoute au schéma de Q7 une résistance $r_u\,dz$ sur l'âme et une résistance $r'_u\,dz$ sur le retour par la tresse.
+
+```text
+âme     o──[ r_u dz ]──[ l_u dz ]──o────o
+                                   │
+                               [ c_u dz ]
+                                   │
+tresse  o───────[ r'_u dz ]────────o────o
+        z                               z + dz
+```
+
+Le courant de boucle traverse les deux ; posons $r=r_u+r'_u$. La loi de maille devient $-\partial_z u=l_u\partial_t i+ri$ et la loi des nœuds est inchangée. Il vient
 
 $$\boxed{\partial_z^2u=l_uc_u\partial_t^2u+rc_u\partial_tu.}$$
 
@@ -215,16 +238,18 @@ En revanche, pour une même onde incidente, la tension en D est multipliée par 
 ### Q16
 #### Solution
 
-Soit T le centre de la Terre. À la limite de visibilité, ER est tangent à la surface en R, donc perpendiculaire à TR :
+Soit T le centre de la Terre. À la limite de visibilité, ER est tangent à la surface en R, donc perpendiculaire à TR.
 
 ```text
-          E
-         /|
-        / |
-       /  | ER
-      /   |
-     T----R
-       R_T
+                    E
+                  ╱ │
+       .--------╱.  │
+     .'       ╱   '.│ ER
+    /       ╱       │
+   |       T────────R
+    \              /
+     '.          .'
+       '--------'
 ```
 
 Comme $\mathrm{TE}=R_T+h$, le théorème de Pythagore donne
@@ -267,7 +292,19 @@ $k'_z$ est imaginaire pur. Le champ physique décroît avec $z$ dans le plasma :
 ### Q20
 #### Solution
 
-Dans le modèle plan à un écho, la réflexion est à mi-distance des deux stations. La demi-portée horizontale est $d/2$ et la hauteur est $H$. Ainsi,
+Dans le modèle plan à un écho, on néglige l'altitude de l'émetteur devant $H$. L'égalité des angles avec la normale place la réflexion à mi-distance des deux stations.
+
+```text
+                point d'écho
+                      ●
+                    ╱ │ ╲
+                  ╱   │ H ╲
+                ╱     │     ╲
+               E──────┴──────R  sol
+                  d/2    d/2
+```
+
+On obtient alors
 
 $$\cos\theta=\frac{H}{\sqrt{H^2+(d/2)^2}}\simeq0{,}10.$$
 
@@ -286,20 +323,28 @@ Les ions sont supposés immobiles et les collisions négligées. En l'absence de
 
 $$m_e\partial_t\vec v=-e\vec E.$$
 
-En régime harmonique, $i\omega m_e\underline{\vec v}=-e\underline{\vec E}$. Comme $\underline{\vec J}=-ne\underline{\vec v}$, on obtient $\underline{\vec J}=\underline\sigma(\omega)\underline{\vec E}$ avec
+En régime harmonique, $i\omega m_e\underline{\vec v}=-e\underline{\vec E}$. Comme $\underline{\vec J}=-ne\underline{\vec v}$, on obtient $\underline{\vec J}=\underline\gamma(\omega)\underline{\vec E}$ avec
 
-$$\boxed{\underline\sigma(\omega)=\frac{ne^2}{i m_e\omega}=-i\frac{ne^2}{m_e\omega}.}$$
+$$\boxed{\underline\gamma(\omega)=-i\frac{ne^2}{m_e\omega}.}$$
 
 C'est la **conductivité électrique complexe**, en $\mathrm{S\,m^{-1}}$, de dimension $M^{-1}L^{-3}T^3I^2$.
 
 ### Q22
 #### Solution
 
-La neutralité impose $\operatorname{div}\vec E=0$. En prenant le rotationnel de Maxwell-Faraday puis en utilisant Maxwell-Ampère, on obtient
+Pour l'onde plane, $\partial_t$ équivaut à la multiplication par $i\omega$ et le rotationnel à $-i\vec k\times$. La neutralité et Maxwell-Gauss donnent $\vec k\cdot\underline{\vec E}=0$. Les équations de Maxwell-Faraday et de Maxwell-Ampère donnent
 
-$$\Delta\vec E=\frac{1}{c^2}\partial_t^2\vec E+\mu_0\partial_t\vec J.$$
+$$\begin{aligned}
+\vec k\times\underline{\vec E}&=\omega\underline{\vec B},\\
+-i\vec k\times\underline{\vec B}&=\mu_0\underline{\vec J}+\frac{i\omega}{c^2}\underline{\vec E}.
+\end{aligned}$$
 
-Or $\partial_t\vec J=(ne^2/m_e)\vec E$ d'après Q21. Pour une onde plane, il vient
+On remplace $\underline{\vec B}$ par son expression et $\underline{\vec J}$ par le résultat de Q21. Il vient
+
+$$\vec k\times(\vec k\times\underline{\vec E})
+=\left(\frac{\mu_0ne^2}{m_e}-\frac{\omega^2}{c^2}\right)\underline{\vec E}.$$
+
+Dans un repère où $\vec k=k\vec e_z$, le champ transverse est dans le plan $xy$. Deux produits successifs par $k\vec e_z$ multiplient donc le champ par $-k^2$. On obtient
 
 $$\boxed{\omega^2=\omega_p^2+c^2\vec k\cdot\vec k,}$$
 
@@ -312,9 +357,21 @@ $$\boxed{\omega_p=\sqrt{\frac{ne^2}{m_e\varepsilon_0}}.}$$
 
 La puissance moyenne fournie par le champ aux charges par unité de volume est
 
-$$\left\langle\vec J\cdot\vec E\right\rangle=\frac12\operatorname{Re}(\underline\sigma)\,|\underline{\vec E}|^2=0.$$
+$$\begin{aligned}
+\left\langle\vec J\cdot\vec E\right\rangle
+&=\frac12\operatorname{Re}(\underline\gamma)\,|\underline{\vec E}|^2\\
+&=0.
+\end{aligned}$$
 
-**Il n'y a pas de dissipation moyenne** : les électrons restituent sur une période l'énergie reçue. Dans le cas de l'écho, le champ évanescent ne transporte pas de puissance moyenne vers la profondeur du demi-espace plasma. Par conservation de l'énergie, **toute la puissance incidente sur l'interface est réfléchie** dans le modèle sans pertes.
+**Il n'y a pas de dissipation moyenne** : les électrons restituent sur une période l'énergie reçue. Dans le cas de l'écho, Maxwell-Faraday donne $\underline B_x=-k'_z\underline E_y/\omega$. Comme $k'_z$ est imaginaire pur, le flux moyen normal dans le plasma s'annule.
+
+$$\begin{aligned}
+\left\langle\Pi_z\right\rangle
+&=-\frac{1}{2\mu_0}\operatorname{Re}(\underline E_y\underline B_x^*)\\
+&=0.
+\end{aligned}$$
+
+Par conservation de l'énergie, **toute la puissance incidente sur l'interface est réfléchie** dans le modèle sans pertes.
 
 ### Q24
 #### Solution

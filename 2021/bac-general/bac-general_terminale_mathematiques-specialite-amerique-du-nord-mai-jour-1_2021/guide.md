@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les exercices 1, 2 et 3 sont obligatoires. Il faut y ajouter un seul exercice parmi A et B et signaler son choix sur la copie. Chacun des quatre exercices traités vaut 5 points. Sont autorisées les calculatrices en mode examen actif et les calculatrices sans mémoire de type collège. L’énoncé invite à faire figurer sur la copie les traces de recherche, même incomplètes.
@@ -76,7 +78,7 @@ $$
 > Repérez l’événement qui suit le mot « sachant ». C’est lui qui détermine la population de référence.
 
 > [!INDICATION]
-> Dans le rapport de probabilités conditionnelles, utilisez au numérateur le chemin de l’arbre où le test est positif et l’athlète dopé.
+> Au numérateur du quotient qui définit la probabilité conditionnelle, placez la probabilité du chemin où l’athlète est dopé et le test positif.
 
 #### Solution
 
@@ -271,10 +273,13 @@ $$
 
 Sur $[0\,;1]$, le facteur $1-0{,}30x$ est au moins égal à $0{,}70$. La dérivée est donc strictement positive sur l’intervalle. La fonction est strictement croissante, avec $f(0)=0$ et $f(1)=0{,}6375$.
 
-| $x$ | $0$ | | $1$ |
-| --- | ---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | |
-| $f(x)$ | $0$ | $\nearrow$ | $0{,}6375$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 1 \\ \hline
+\text{Signe de } f'(x) & & + & \\ \hline
+f(x) & 0 & \nearrow & 0{,}6375
+\end{array}
+$$
 
 ### Q11
 
@@ -384,7 +389,7 @@ Les 20 individus du seuil correspondent à $0{,}02$ millier. La suite tend vers 
 
 #### Solution
 
-La fonction donnée dans le sujet est la suivante.
+Dans le sujet, il manque les deux-points à la fin de la ligne `while u > 0.02`. Sans eux, Python signale une erreur de syntaxe. On les rétablit ci-dessous.
 
 ```python
 def menace():
@@ -400,9 +405,12 @@ Au départ, `u` contient $u_0$ et `n` vaut $0$. Chaque passage calcule le terme 
 
 Les calculs successifs donnent les valeurs suivantes, en milliers.
 
-| Rang $n$ | $9$ | $10$ | $11$ |
-| --- | ---: | ---: | ---: |
-| $u_n$ approché | $0{,}03334$ | $0{,}02488$ | $0{,}01859$ |
+$$
+\begin{array}{c|ccc}
+\text{Rang }n & 9 & 10 & 11 \\ \hline
+u_n\text{ approché} & 0{,}03334 & 0{,}02488 & 0{,}01859
+\end{array}
+$$
 
 La décroissance de la suite assure que tous les termes avant $u_{10}$ sont aussi au-dessus du seuil. La condition échoue pour la première fois avec $u_{11}$.
 
@@ -429,7 +437,7 @@ Le repère du cube utilise les trois arêtes issues de $A$. Une droite est déte
 
 Deux droites parallèles sont coplanaires. Supposons qu’un plan contienne $(AI)$ et $(KH)$. Il contient alors $A$ et $K$, donc la droite $(AE)$. Il contient aussi $I$.
 
-Les points $A$, $E$ et $I$ sont non alignés. Ils déterminent le plan de la face $ABEF$. Or $H$ appartient à la face opposée $DCGH$. L’hypothèse d’un plan commun est donc impossible. **Les deux droites ne sont pas parallèles.**
+Les points $A$, $E$ et $I$ sont non alignés. Ils déterminent le plan de la face $ABFE$. Or $H$ appartient à la face opposée $DCGH$. L’hypothèse d’un plan commun est donc impossible. **Les deux droites ne sont pas parallèles.**
 
 ### Q18
 
@@ -532,7 +540,7 @@ Le jour de l’épreuve, traitez un seul des exercices A et B.
 
 ## Exercice A
 
-Pour justifier une affirmation universelle fausse, un seul contre-exemple suffit. Pour une affirmation vraie, appliquez le résultat de cours au cas général et vérifiez ses hypothèses.
+Pour réfuter une affirmation universelle, un seul contre-exemple suffit. Pour une affirmation vraie, appliquez le résultat de cours au cas général et vérifiez ses hypothèses.
 
 ### Q23
 
@@ -611,7 +619,7 @@ $$
 **Affirmation 4**
 
 > [!INDICATION]
-> Pour résoudre la question, établissez d’abord l’existence d’un zéro, puis son unicité.
+> La fonction s’annule-t-elle sur l’intervalle ? Peut-elle s’y annuler plus d’une fois ?
 
 > [!INDICATION]
 > Étudiez les signes aux deux bornes de l’intervalle, puis le signe de la dérivée sur l’intervalle.
@@ -776,10 +784,13 @@ $$
 
 Le dénominateur est positif. Sur $]0\,;1[$, le logarithme est négatif, donc $f'(x)>0$. En $1$, la dérivée s’annule. Sur $]1\,;+\infty[$, le logarithme est positif, donc $f'(x)<0$. On reporte aussi la valeur $f(1)=4$ et les limites aux deux extrémités.
 
-| $x$ | $0^+$ | | $1$ | | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $4$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & 1 & & +\infty \\ \hline
+\text{Signe de } f'(x) & & + & 0 & - & \\ \hline
+f(x) & -\infty & \nearrow & 4 & \searrow & 0
+\end{array}
+$$
 
 La fonction atteint donc son maximum de $4$ en $1$.
 
@@ -798,7 +809,7 @@ $$
 f''(x)=8x^{-3}\ln x-4x^{-2}\frac1x
 $$
 
-On met $x^{-3}$ en facteur et on l’écrit au dénominateur.
+On met $x^{-3}$ en facteur, puis on utilise $x^{-3}=1/x^3$.
 
 $$
 \boxed{f''(x)=\frac{-4+8\ln x}{x^3}}

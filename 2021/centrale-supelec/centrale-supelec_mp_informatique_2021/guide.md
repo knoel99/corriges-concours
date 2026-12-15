@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Arbres couvrants et pavages** relie deux problèmes d'apparence différente : tirer au hasard un arbre dans un graphe, puis recouvrir un échiquier par des dominos. La correspondance devient concrète quand on identifie une case blanche au **milieu d'une arête**. Il faut alors décider lequel de deux arbres, le primal ou le dual, utilise cette arête.
@@ -11,7 +13,7 @@
 - **I, Q1 à Q6 :** listes d'adjacence, tableaux, division euclidienne et numérotation du quadrillage.
 - **II, Q7 à Q15 :** caractérisations d'un arbre, puis représentation d'une partition par une forêt de pointeurs. La hauteur commande le coût de recherche.
 - **III, Q16 à Q20 :** marche aléatoire, terminaison presque sûre, effacement des boucles et greffe.
-- **IV, Q21 à Q26 :** lecture des dominos comme directions à partir des cases noires. Les dessins des Q21 et Q22 sont incomplets dans le texte extrait ; les règles de construction, elles, sont disponibles.
+- **IV, Q21 à Q26 :** lecture des dominos comme directions à partir des cases noires et construction réciproque sur un exemple.
 - **V, Q27 à Q38 :** dualité plane, parcours d'arbres, changement de représentation et algorithme de pavage.
 
 **Organisation des 4 heures.** On peut réserver environ 30 minutes à I, 55 à II, 40 à III, 25 à IV, 80 à V et 10 à la relecture. Les Q1 à Q3, Q11, Q16, Q24 à Q26 et Q31 sont des points d'entrée courts. Les questions à travailler au brouillon sont surtout Q18 (quel tableau faut-il vraiment maintenir ?), Q29–Q30 (que sépare un cycle ?) et Q36 (quelle arête mène à l'extérieur ?). Une fonction dont le contrat est donné peut servir pour la suite, même si son écriture a posé problème.
@@ -160,7 +162,9 @@ La preuve utile à l'algorithme consiste à regarder les arêtes **dans leur ord
 
 Prenons la relation « il existe un chemin de $s$ à $t$ ». Le chemin de longueur nulle donne la réflexivité. Comme les arêtes ne sont pas orientées, on peut lire un chemin à l'envers : c'est la symétrie. La concaténation de chemins donne la transitivité.
 
-Chaque $C_s$ est la classe de $s$, et contient en particulier $s$. Leur réunion contient donc tous les sommets, et ne contient que des sommets. Enfin, si $v$ appartient à $C_s$ et $C_t$, on peut aller de $s$ à $t$ par $v$. Tout sommet accessible depuis l'un est alors accessible depuis l'autre. Les deux classes sont égales ; sinon elles sont disjointes. **On a les trois propriétés d'une partition.**
+Chaque $C_s$ est la classe de $s$, et contient en particulier $s$. Leur réunion contient donc tous les sommets, et ne contient que des sommets.
+
+Enfin, si $v$ appartient à $C_s$ et $C_t$, on peut aller de $s$ à $t$ par $v$. Tout sommet accessible depuis l'un est alors accessible depuis l'autre, donc les deux classes sont égales. **On a les trois propriétés d'une partition.**
 
 ### Q8
 > [!INDICATION]
@@ -316,7 +320,7 @@ Deux structures coexistent : `parent` dit ce qui est **déjà greffé**, `suivan
 
 #### Solution
 
-Le départ est $1$. Les cases d'indices $1$, $2$, puis $5$ donnent respectivement $2$, $5$, puis $4$. Comme `fin = 4`, on s'arrête sans consulter la case d'indice $4$. **Le chemin est $(1,2,5,4)$**, de longueur trois.
+En partant de $1$, on lit les successeurs $2$, puis $5$, puis $4$. Comme `fin = 4`, on s'arrête sans consulter la case d'indice $4$. **Le chemin est $(1,2,5,4)$**, de longueur trois.
 
 ### Q17
 > [!INDICATION]
@@ -428,24 +432,22 @@ Il y a deux échelles : un pas sur l'échiquier relie une case colorée à une b
 
 À partir d'un noir, prolonger le domino d'un pas donne l'arête à garder. À partir d'un gris, le blanc occupé ne peut pas servir à un noir : c'est l'arête passant par ce blanc qu'il faut **exclure**, et non la direction grise qu'il faut reporter sur le graphe primal.
 
-| Case et direction lisibles | Lecture dans le quadrillage |
+| Case et direction | Lecture dans le quadrillage |
 |---|---|
 | $(2,4)$, sud | Le sommet $9$ pointe vers $5$. |
 | $(4,2)$, ouest | Le sommet $6$ pointe vers $5$. |
 | $(3,3)$, nord | Le blanc $(3,4)$ est occupé par un gris : pas d'arête $\{9,10\}$. |
 | $(5,1)$, est | Le blanc $(6,1)$ est occupé par un gris : pas d'arête $\{3,7\}$. |
 
-On peut encore conclure par connexité : $3$ est un coin du quadrillage, de voisins $2$ et $7$. L'arête vers $7$ étant exclue, celle vers $2$ est imposée. Voici l'arbre **dans la mesure où le texte le détermine**, sans orientation (`x` signifie exclue) :
+On peut aussi vérifier l'arête du coin $3$ par connexité. Ses deux voisins dans le quadrillage sont $2$ et $7$. L'arête vers $7$ étant exclue, celle vers $2$ est imposée. En lisant les onze dominos noirs de la figure 7, on obtient **l'arbre non enraciné suivant**.
 
 ```text
- 8  ?  9  x 10  ? 11
- ?     |     ?     ?
- 4  ?  5 --  6  ?  7
- ?     ?     ?     x
- 0  ?  1  ?  2 --  3
+ 8     9    10 -- 11
+ |     |           |
+ 4 --  5 --  6 --  7
+ |           |
+ 0     1 --  2 --  3
 ```
-
-Sur une figure 7 lisible, on répéterait la lecture sur les onze noirs autres que le coin supprimé. Ici, rien n'autorise à remplacer les points d'interrogation par un choix particulier.
 
 ### Q22
 > [!INDICATION]
@@ -456,11 +458,19 @@ Sur une figure 7 lisible, on répéterait la lecture sur les onze noirs autres q
 
 #### Solution
 
-Depuis $0$, parcourir l'arbre de la figure 8 : chaque sommet rencontré pour la première fois a pour père son prédécesseur de parcours. Mettre un domino entre chaque noir autre que $0$ et le blanc situé à mi-chemin de son père. Il y a $4\times 3-1=11$ placements de ce type.
+Parcourir l'arbre de la figure 8 depuis $0$. Chaque sommet découvert a pour père son prédécesseur de parcours. On lit ainsi le tableau `[|-1; 0; 6; 2; 0; 1; 5; 3; 9; 10; 6; 10|]`. Mettre un domino entre chaque noir autre que $0$ et le blanc situé à mi-chemin de son père. Il y a $4\times 3-1=11$ placements de ce type.
 
 Pour finir le dessin, prendre les arêtes **non** utilisées par l'arbre et les traverser dans le dual. Comme le justifie Q30, elles dessinent un arbre sur les faces. L'orienter vers l'extérieur. Chaque face bornée donne un domino allant de son gris au blanc de l'arête qui la relie à son père. Quand le père est l'extérieur, c'est le blanc du côté effectivement traversé qu'il faut prendre. Les six faces bornées fournissent les six dominos restants.
 
-La figure 8 extraite ne donne pas le tracé de $\mathcal T_2$. On connaît la procédure et le nombre de dominos, **pas les 17 positions particulières** du dessin demandé.
+Les lettres `A` à `K` désignent les dominos des noirs $1$ à $11$. Les lettres `L` à `Q` désignent ceux des six gris, de gauche à droite en partant de la rangée du bas. Par exemple, le gris $(3,1)$ rejoint l'extérieur par le blanc $(3,0)$, ce qui donne le domino `M`. Voici **le pavage complet**, avec les lignes de haut en bas et un point pour le coin retiré.
+
+```text
+H H I I J K K
+O O P P J Q Q
+D L E F F N G
+D L E M B N G
+. A A M B C C
+```
 
 **IV.B — Calcul de l'arbre couvrant associé à un pavage**
 
@@ -579,7 +589,7 @@ let dual () : graphe =
 
 #### Solution
 
-Dans une face bornée, les arcs du sommet dual vers les milieux des côtés découpent la face en secteurs, chacun incident à un coin. On fait le même dessin dans la face extérieure en reliant son sommet dual aux milieux des côtés du bord, dans leur ordre cyclique. On peut voir le plan complété à l'infini comme une sphère pour traiter les deux côtés du bord de la même manière.
+Dans une face bornée, les arcs du sommet dual vers les milieux des côtés découpent la face en secteurs, chacun incident à un coin. On fait le même dessin dans la face extérieure en reliant son sommet dual aux milieux des côtés du bord, dans leur ordre cyclique. Ces arcs peuvent être tracés par des lignes polygonales.
 
 Autour d'un sommet primal $s$, les secteurs incidents se raccordent à travers les demi-arêtes issues de $s$. Ils forment une seule région du complémentaire du dessin dual. On ne passe pas de ces secteurs à ceux d'un autre sommet primal sans franchir un arc dual. Ce découpage rend compte de toutes les régions : **une face du dual correspond à un sommet du primal**.
 
@@ -596,7 +606,9 @@ Enfin, le long de $a_i^*$, les deux régions sont celles des deux extrémités d
 
 Sur le cycle, choisir une portion fermée de longueur positive minimale entre deux occurrences d'un même sommet, en autorisant le départ et l'arrivée du cycle entier. Elle n'a pas de répétition intermédiaire. Dans le dessin du quadrillage, c'est un contour polygonal simple fait d'arêtes de $B$.
 
-Une face au moins est à l'intérieur, et la face extérieure est de l'autre côté. Un trajet dual qui les relierait devrait sortir du contour. Or un arc dual ne coupe qu'une arête primale, celle qui lui correspond. Pour sortir, il faudrait donc utiliser une duale d'une arête du contour. La définition de $B^*$ a précisément retiré toutes ces duales. **Il n'y a pas de chemin dans $B^*$ entre les deux côtés.**
+Pour justifier la séparation, on lance depuis un point une demi-droite de direction fixée, non parallèle aux côtés du contour, et on note la parité du nombre d'intersections. Si la demi-droite passe par un sommet, on la décale légèrement. Les deux décalages donnent la même parité, car deux intersections peuvent apparaître ou disparaître ensemble, ou l'intersection simplement passer d'un côté incident à l'autre. La parité est donc constante le long d'un trajet qui ne franchit pas le contour. Elle change quand le point de départ traverse un côté du contour loin de ses extrémités.
+
+Les deux faces de part et d'autre d'une arête du contour ont ainsi des parités différentes. Or un arc dual ne coupe qu'une arête primale, celle qui lui correspond. Pour changer de parité, il faudrait utiliser une duale d'une arête du contour. La définition de $B^*$ a précisément retiré toutes ces duales. **Il n'y a pas de chemin dans $B^*$ entre les deux faces.**
 
 > [!PIEGE]
 > Avec la convention du sujet, $B^*$ n'est pas l'image directe de $B$. Il faut dualiser les arêtes du **complémentaire** de $B$. Sans ce complément, l'argument de séparation ne fonctionnerait pas.

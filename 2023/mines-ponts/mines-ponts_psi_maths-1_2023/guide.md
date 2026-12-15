@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment appliquer une inégalité de convexité à des matrices dont on ne connaît pas les coefficients ? Pour une matrice symétrique, le théorème spectral ramène la question à ses valeurs propres. Pour une paire de matrices, le choix d’une même transformation pour les deux est le point décisif du problème.
@@ -90,6 +92,8 @@ f(sy+\lambda_p x_p)&\le s f(y)+\lambda_p f(x_p)\\
 Puisque $s\mu_i=\lambda_i$, on obtient au rang $p$, et donc pour tout entier $p\ge 1$,
 $$\boxed{f\left(\sum_{i=1}^p\lambda_i x_i\right)\le\sum_{i=1}^p\lambda_i f(x_i).}$$
 
+**Cas d’égalité pour une fonction strictement convexe.** Si les points de poids strictement positif ne coïncident pas tous, on renumérote les points pour que $x_p$ soit le plus petit de ces points. Alors $0<\lambda_p<1$ et la moyenne $y$ des autres points est strictement supérieure à $x_p$. La première inégalité du calcul est donc stricte. Si tous les points de poids strictement positif coïncident, l’égalité est immédiate.
+
 > [!METHODE]
 > Pour une fonction concave, appliquer cette inégalité à son opposé : le sens est alors inversé. C’est la version qui servira pour le logarithme.
 
@@ -108,12 +112,12 @@ La trace fournit la somme des valeurs propres, le déterminant leur produit. La 
 
 Notons $\lambda_i$ les valeurs propres de $M$, comptées avec multiplicité. Elles sont réelles positives ou nulles par la Q1. Si l’une est nulle, $\det M=0$ tandis que $\operatorname{Tr}(M)\ge 0$ : l’inégalité est acquise.
 
-Supposons-les toutes strictement positives et notons $a=\operatorname{Tr}(M)/n$. La dérivée seconde de $-\ln$ est strictement positive sur $]0,+\infty[$. Appliquons la Q4 à cette fonction aux $n$ points $\lambda_i$, tous de poids $1/n$. Il vient
+Supposons-les toutes strictement positives et notons $a=\operatorname{Tr}(M)/n$. La dérivée seconde de $-\ln$ est strictement positive sur $]0,+\infty[$. Appliquons la Q4 à cette fonction en prenant les $n$ points $\lambda_i$, tous de poids $1/n$. Il vient
 $$-\ln a\le-\frac{1}{n}\sum_{i=1}^n\ln\lambda_i.$$
 Après changement de signe puis exponentiation, $a$ est supérieur ou égal à la racine $n$-ième du produit des $\lambda_i$. Autrement dit,
 $$\boxed{\frac{\operatorname{Tr}(M)}{n}\ge(\det M)^{1/n}.}$$
 
-**Cas d’égalité.** Si $M$ est singulière et non nulle, l’une au moins des valeurs propres est strictement positive, donc la trace est strictement positive. Dans le cas inversible, la stricte convexité de $-\ln$ impose, pour l’égalité, que toutes les valeurs propres coïncident. L’égalité caractérise ainsi les matrices $M=cI_n$ avec $c>0$ dans le cadre de cette partie.
+**Cas d’égalité.** Si $M$ est singulière et non nulle, l’une au moins des valeurs propres est strictement positive, donc la trace est strictement positive. Si $M$ est inversible, la stricte convexité de $-\ln$ permet d’utiliser le cas d’égalité de la Q4. L’égalité impose donc que toutes les valeurs propres coïncident. Elle caractérise ainsi les matrices $M=cI_n$ avec $c>0$ dans le cadre de cette partie.
 
 ### Q6
 > [!INDICATION]
@@ -200,14 +204,14 @@ $$\begin{aligned}
 \det(A+B)&=(\det A)\prod_{i=1}^n(1+d_i).
 \end{aligned}$$
 
-Pour comparer les produits, posons $u_i=\ln d_i$ et notons $\bar u$ leur moyenne. Par Jensen pour $h(t)=\ln(1+e^t)$,
+Pour comparer les produits, posons $u_i=\ln d_i$ et notons $\bar u$ leur moyenne. La Q4 appliquée à $h(t)=\ln(1+e^t)$ donne
 $$\ln(1+e^{\bar u})\le\frac{1}{n}\sum_{i=1}^n\ln(1+d_i).$$
 L’exponentielle de $\bar u$ est la moyenne géométrique des $d_i$. L’exponentielle du membre de droite est celle des $1+d_i$. Il vient
 $$1+\left(\prod_{i=1}^n d_i\right)^{1/n}\le\left(\prod_{i=1}^n(1+d_i)\right)^{1/n}.$$
 Multiplions les deux membres par $(\det A)^{1/n}$. Les identités de déterminants donnent exactement
 $$\boxed{(\det(A+B))^{1/n}\ge(\det A)^{1/n}+(\det B)^{1/n}.}$$
 
-**Complément.** Puisque $h$ est strictement convexe et que tous les poids sont non nuls, il y a égalité si et seulement si les $u_i$ coïncident. Cela revient à $D=cI_n$ pour un $c>0$, c’est-à-dire à $B=cA$.
+**Complément.** Comme $h$ est strictement convexe et que tous les poids sont non nuls, le cas d’égalité de la Q4 montre qu’il y a égalité si et seulement si les $u_i$ coïncident. Cela revient à $D=cI_n$ pour un $c>0$, c’est-à-dire à $B=cA$.
 
 ### Q11
 > [!INDICATION]
@@ -255,8 +259,8 @@ On étudie maintenant une fonction d’une seule variable réelle. L’identité
 
 #### Solution
 
-Si $Av_i=\lambda_i v_i$, alors $(I_n+tA)v_i=(1+t\lambda_i)v_i$. Les $v_i$ peuvent être choisis pour former une base, indépendante de $t$. Ainsi, pour tout réel $t$,
-$$\boxed{g(t)=\det(I_n+tA)=\prod_{i=1}^n(1+t\lambda_i).}$$
+Si $Av_i=\lambda_i v_i$, alors $(I_n+tA)v_i=(1+t\lambda_i)v_i$. Les $v_i$ peuvent être choisis pour former une base, indépendante de $t$. On en déduit l’expression du déterminant $g(t)=\det(I_n+tA)$ pour tout réel $t$.
+$$\boxed{g(t)=\prod_{i=1}^n(1+t\lambda_i).}$$
 Ce produit fini de fonctions affines est un polynôme. Son coefficient dominant est le produit des $\lambda_i$, strictement positif. Ainsi $g$ est de degré $n$, et en particulier **de classe $C^\infty$ sur $\mathbb R$**.
 
 ### Q14

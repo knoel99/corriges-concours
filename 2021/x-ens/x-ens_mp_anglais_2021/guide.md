@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’anglais du 14 avril 2021 dure **quatre heures**, sans dictionnaire ni outil de traduction. Elle demande deux textes en anglais. Le changement de point de vue entre les deux fait la difficulté de l’épreuve.
 
 | Partie | Travail à rendre | Point de vigilance |
 |---|---|---|
-| A · Q1 | Une synthèse de **600 à 675 mots**, précédée d’un titre, sur les trois articles et le graphique des documents 1 à 4. | Distinguer ce qui a été mesuré, estimé ou promis. Reformuler et confronter les sources sans donner son avis. |
+| A · Q1 | Une synthèse de **600 à 675 mots**, précédée d’un titre, sur les trois articles et le graphique des documents 1 à 4. | Distinguer ce qui a été mesuré, estimé ou promis. Confronter les sources et situer les enjeux dans le contexte anglophone, sans donner son avis. |
 | B · Q2 | Un texte d’opinion de **500 à 600 mots** en réponse à l’éditorial du *Guardian* (document 5). | Préciser ce que l’on accepte et ce que l’on discute dans le raisonnement du journal. |
 
 On peut consacrer **45 minutes** à la lecture du dossier A, **20 minutes** à son plan et **75 minutes** à sa rédaction. Garder **20 minutes** pour lire et annoter l’éditorial, **60 minutes** pour écrire la réponse et **20 minutes** pour relire les deux textes et compter les mots. Pour chaque partie, le corrigé propose un plan parmi d’autres.
@@ -27,7 +29,7 @@ On peut consacrer **45 minutes** à la lecture du dossier A, **20 minutes** à s
 > Chercher dans le premier article ce qui explique la hauteur de la dernière barre. Repérer les choix de calcul et les hypothèses qui pourraient faire varier le résultat.
 
 > [!INDICATION]
-> Relever dans les articles de Griffin et de Mehta deux passages consacrés au refroidissement. Faire ensuite le même travail sur l’électricité éolienne chez Lu et Mehta. Quel rôle l’IA joue-t-elle dans chacun de ces passages ?
+> Relever dans les articles de Griffin et de Mehta deux passages consacrés au refroidissement. Faire ensuite le même travail sur l’électricité renouvelable chez Lu et Mehta. Dans chaque passage, comment la question énergétique est-elle liée à l’IA ?
 
 #### Solution
 
@@ -40,29 +42,31 @@ On peut consacrer **45 minutes** à la lecture du dossier A, **20 minutes** à s
 | 3 · Angeli Mehta, *Reuters Events*, 24 juin 2019, p. 6 et 7 | L’enquête porte sur les économies d’énergie dans les foyers et les centres de données, ainsi que sur l’intégration des renouvelables au réseau. La reconnaissance de régularités aide à déceler un gaspillage ou à prévoir la production d’une éolienne. | Lu présente Google en acheteur d’électricité renouvelable. Mehta montre comment ses algorithmes augmentent la valeur de cette électricité en annonçant quand elle sera disponible. |
 | 4 · *Environmental Sustainability and AI*, *Forbes*, 21 août 2020, p. 8 | Le graphique *CO2 emission benchmarks* situe l’entraînement d’un modèle parmi des activités familières. Les données de l’université du Massachusetts à Amherst ont été réunies le 9 octobre 2019. | Le rapprochement avec Lu permet de retrouver les hypothèses que la présentation en barres laisse de côté. |
 
-**Lire le graphique.** L’axe vertical est gradué en milliers de livres de CO₂. Les deux premières barres représentent les émissions d’un vol de New York à San Francisco par passager (2 000 livres) et les émissions annuelles moyennes par personne (11 000 livres). Pour un Américain, la moyenne annuelle indiquée est de 36 200 livres. La voiture américaine représente 126 000 livres pour sa fabrication et le carburant consommé durant toute sa vie.
+**Lire le graphique.** L’axe vertical est gradué en milliers de livres d’équivalent CO₂. Les deux premières barres représentent les émissions d’un vol de New York à San Francisco par passager (2 000 livres) et les émissions annuelles moyennes par personne (11 000 livres). Pour un Américain, la moyenne annuelle indiquée est de 36 200 livres. La voiture américaine représente 126 000 livres pour sa fabrication et le carburant consommé durant toute sa vie.
 
 Le robot surmonte une barre de **626 200 livres** pour l’entraînement d’un modèle. En divisant cette quantité par les 126 000 livres de la voiture, on obtient un rapport de **4,97**. Une livre pesant environ 454 grammes, on retrouve les **284 tonnes d’équivalent CO₂** de l’article de Lu. L’expression *as much as* est décisive. Elle situe ce chiffre dans le haut des estimations. Le robot rend le contraste visible, mais le calcul porte sur l’entraînement du modèle.
 
-**Problématique retenue** — Comment l’IA peut-elle réduire les émissions alors que ses propres besoins en électricité augmentent ? Les 65 mots de l’introduction rapprochent deux sources. Griffin montre que l’IA accroît les besoins de refroidissement. Mehta y voit un moyen de limiter l’électricité dépensée pour refroidir les serveurs.
+**Problématique retenue** — Comment l’IA peut-elle réduire les émissions alors que ses propres besoins en électricité augmentent ? L’introduction (74 mots) rapproche Griffin et Mehta autour du refroidissement des centres de données. Elle relie ensuite l’article de Lu au graphique de *Forbes* sur le coût de l’entraînement. Les quatre documents sont ainsi identifiés dès l’introduction, conformément à l’attente du jury.
 
 **Plan détaillé**
 
-- **I. Mesurer le coût d’un entraînement** (paragraphes 2 et 3, 212 mots). Les documents 4 et 1 donnent l’échelle, puis la méthode. Pour Transformer, la recherche automatique d’une architecture multiplie les essais. À quantité de calcul donnée, les sources d’électricité des prestataires évoqués par Lu et Griffin font encore varier les émissions.
-- **II. Agir sur les centres de données** (paragraphes 4 et 5, 136 mots). La consommation indirecte liée à Netflix chez Mehta éclaire la demande de traitement décrite par Griffin. Les exploitants peuvent évacuer la chaleur avec moins d’électricité ou, comme le propose Vigilent, cibler les excès de refroidissement.
-- **III. Coordonner production et consommation** (paragraphes 6 à 8, 238 mots). Le cas de Google relie les achats d’électricité aux prévisions de production éolienne. Au Royaume-Uni, Verv envisage d’agir sur la demande. La conclusion revient au graphique après avoir précisé les conditions de la projection mondiale pour 2030.
+- **I. Mesurer le coût d’un entraînement** (paragraphes 2 et 3, 185 mots). Les documents 4 et 1 donnent l’échelle, puis la méthode. Pour Transformer, la recherche automatique d’une architecture multiplie les essais. Des algorithmes plus efficaces réduiraient la consommation électrique de l’entraînement. À consommation égale, le bouquet électrique des prestataires évoqués par Lu et Griffin fait encore varier les émissions.
+- **II. Agir sur les centres de données** (paragraphes 4 et 5, 134 mots). La consommation indirecte liée à Netflix chez Mehta éclaire la demande de traitement décrite par Griffin. Les exploitants peuvent évacuer la chaleur avec moins d’électricité ou, comme le propose Vigilent, cibler les excès de refroidissement.
+- **III. Coordonner production et consommation** (paragraphes 6 à 8, 214 mots). Le cas de Google relie les achats d’électricité aux prévisions de production éolienne. Au Royaume-Uni, Verv envisage d’agir sur la demande. La projection mondiale pour 2030 dépend aussi du développement de la production distribuée, du stockage et des équipements industriels connectés.
+
+La conclusion (paragraphe 9, 51 mots) réunit les conditions qui gouvernent le bilan d’émissions.
 
 **Synthèse rédigée**
 
 **Can more computing mean lower emissions?**
 
-In August 2020, Thomas Griffin explained in *Forbes* how the spread of machine learning was making it harder to keep data centres cool. Yet in June 2019, Angeli Mehta had reported for *Reuters Events* that a Californian company planned to tackle that very problem with machine learning. How far can artificial intelligence (AI) help curb emissions when its development and use require so much electricity?
+In *Forbes*, Thomas Griffin (August 2020) examines the growing cost of cooling data centres, a problem that Angeli Mehta (*Reuters Events*, June 2019) suggests artificial intelligence (AI) could help solve. Yet Donna Lu (*New Scientist*, June 2019) and the August 2020 *Forbes* chart *Environmental Sustainability and AI* show how large the emissions from training a model can be. How far can AI help curb emissions when its development and use require so much electricity?
 
-An August 2020 chart in *Forbes* puts the cost of training a model into perspective. The robot towering over the other figures represents 626,200 pounds of carbon dioxide for training an AI model, almost five times the 126,000 pounds attributed to the manufacture and lifetime fuel consumption of an average US car. Both the chart and a June 2019 article by Donna Lu in *New Scientist* draw on research at the University of Massachusetts Amherst. What appears as a single figure in the chart emerges in Lu’s account as an upper estimate of 284 tonnes of carbon dioxide equivalent.
+The chart puts the cost of training a model into perspective. The bar beneath the robot represents 626,200 pounds of carbon dioxide equivalent, almost five times the 126,000 pounds attributed to manufacturing and fuelling an average US car over its lifetime. The chart and Lu’s article draw on the same study from the University of Massachusetts Amherst. Lu’s account makes clear that the figure of about 284 tonnes is an upper estimate.
 
-Much depends on how a model is developed. To learn how words fit together, language models process vast quantities of text. The researchers monitored four such models for a day each and used published training times to estimate total electricity consumption. In the case of Transformer, automating the search for the best network design meant trying out so many alternatives that energy use rose by a factor of 3,000. Lu explains that the researchers then based their emissions estimates on the average US electricity mix. Yet as both she and Griffin report, cloud providers such as Amazon are investing in wind and solar power, which can change the footprint of a given computation.
+Much depends on how a model is developed. To learn how words fit together, language models process vast quantities of text. The researchers monitored four such models for a day each and used published training times to estimate total electricity consumption. In the case of Transformer, automating the search for the best network design meant trying out so many alternatives that energy use rose by a factor of 3,000. More efficient algorithms could reduce electricity use. The emissions from that electricity depend on how it is generated. The researchers used the US average. Lu reports that Amazon was investing in wind and solar power, while Griffin notes its cloud division’s commitment to renewables.
 
-AI also shares data centres with other digital services whose energy needs are rising. Mehta reports that the energy consumed indirectly through Netflix viewing almost doubled between 2016 and 2018. Griffin expects the volume of data stored worldwide to exceed 175 zettabytes by 2025. As demand for processing power grows, the concentration of heat in data centres is rising again despite improvements in equipment.
+AI also shares data centres with other digital services whose energy needs are rising. Mehta reports that the energy consumed indirectly through Netflix viewing almost doubled between 2016 and 2018. Griffin expects the volume of data stored worldwide to exceed 175 zettabytes by 2025. As demand for processing power grows, some analysts have seen heat density rise again despite improvements in equipment.
 
 Pressure from customers to account for emissions gives operators a further incentive to rethink cooling. Griffin describes how they can save electricity by circulating liquid close to processors or locating facilities in colder climates. Vigilent, the Californian firm profiled by Mehta, plans to use AI to identify where cooling is excessive. The company and its partners aim to cut annual carbon emissions from data centres and telecoms facilities by 50 million tonnes.
 
@@ -70,9 +74,11 @@ The link between computing and renewable energy also runs both ways. While Lu de
 
 In Britain, which is aiming for net zero carbon emissions by 2050, matching demand to supply could further reduce reliance on fossil fuels. Mehta describes how the British firm Verv can already distinguish individual appliances from their electrical signatures. The firm believes such detailed feedback could help households cut their electricity consumption by about a tenth. With smart plugs, briefly switching off fridges across a neighbourhood could ease demand at peak times, sparing grid operators the expense of bringing reserve fossil fuel plants online. Such coordination would depend on consumers having a reason to share their data.
 
-Mehta cites a study by PwC and Microsoft on the use of AI in energy, transport, agriculture and water management. It puts the potential reduction in global greenhouse gas emissions by 2030 at between 1.5% and 4%. Those gains depend on advances in energy storage and local generation. For all the precision of the *Forbes* chart, the net effect of AI on emissions remains uncertain.
+Mehta cites a PwC and Microsoft study of AI in energy, transport, agriculture and water management. Its projected global greenhouse gas emissions reduction of 1.5% to 4% by 2030 assumes advances such as distributed generation, energy storage and networked industrial equipment.
 
-*(651 mots)*
+Taken together, the documents show how cleaner electricity and more efficient computing can limit AI’s footprint, while AI can help avoid waste and integrate renewable power. The overall effect on emissions depends on how the models are trained and powered, and on whether the necessary infrastructure and incentives are in place.
+
+*(658 mots)*
 
 > [!METHODE]
 > Pour éviter une succession de résumés, employer *while* avec deux propositions complètes. Dans le paragraphe sur Google, *While Lu describes…* ouvre une comparaison entre deux fonctions de la même entreprise. *While* prend ici le sens de « tandis que ».
@@ -99,7 +105,7 @@ Mehta cites a study by PwC and Microsoft on the use of AI in energy, transport, 
 **Lire l’éditorial.** Dans son texte du 1er janvier 2019, *The Guardian* s’interroge sur la responsabilité humaine à mesure que les machines acquièrent des capacités nouvelles. Deux avancées structurent son raisonnement.
 
 - **L’apprentissage autonome.** AlphaZero illustre la puissance d’un programme dans un jeu à information parfaite. Le journal passe de la performance à l’opacité. Il compare l’enquête sur un accident d’avion, qui peut en principe remonter la chaîne des causes, à la difficulté de retracer la décision d’un réseau de neurones. Dans le cas d’une image médicale, la liste des indices fournie après coup peut être instructive sans restituer le chemin suivi.
-- **La diffusion des modèles entraînés.** L’entraînement peut coûter très cher alors que l’exécution devient accessible. Le journal redoute notamment les usages répressifs ou criminels. Par *anarchisation*, il désigne le risque de voir les moyens d’agir se diffuser plus vite que la capacité collective de fixer des règles et de les faire respecter.
+- **L’accès aux logiciels et au matériel puissants.** Le journal l’illustre par le cas des réseaux de neurones. Leur entraînement peut coûter très cher, puis les modèles entraînés peuvent fonctionner sur des appareils simples et peu coûteux. Le journal redoute notamment les usages répressifs ou criminels. Par *anarchisation*, il désigne le risque de voir les moyens d’agir se diffuser plus vite que la capacité collective de fixer des règles et de les faire respecter.
 
 **Problématique retenue** — De quel pouvoir une personne doit-elle disposer face à une décision prise avec l’aide d’un algorithme ? La réponse défend un **droit de recours effectif**. L’exemple fictif d’une candidature à l’université permet d’en éprouver les conditions. Il est introduit par *Suppose* pour que le lecteur distingue immédiatement l’hypothèse des exemples de l’éditorial.
 
@@ -144,4 +150,4 @@ So what would I like to see at the bottom of that letter? The name of someone wh
 
 **Pour la synthèse**, relire chaque donnée avec son unité, sa source et son degré de certitude. Vérifier que le graphique sert au raisonnement et que le titre annonce bien la question commune. **Pour le texte d’opinion**, retrouver une idée précise de l’éditorial à laquelle on répond et une conséquence concrète de la position défendue.
 
-Hors titres, les deux textes comptent **651 mots** et **572 mots**. En comptant aussi les titres, on obtient respectivement **657 mots** et **577 mots**. Les deux décomptes respectent les fourchettes du sujet.
+Hors titres, les deux textes comptent **658 mots** et **572 mots**. En comptant aussi les titres, on obtient respectivement **664 mots** et **577 mots**. Les deux décomptes respectent les fourchettes du sujet.

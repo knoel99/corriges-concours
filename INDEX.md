@@ -4476,6 +4476,8 @@
 | 2024 | Mines-Ponts | PSI | Chimie | [md](2024/mines-ponts/mines-ponts_psi_chimie_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_psi_chimie_2024/guide.md) |
 | 2025 | Mines-Ponts | PSI | Chimie | [md](2025/mines-ponts/mines-ponts_psi_chimie_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_psi_chimie_2025/guide.md) |
 | 2026 | Mines-Ponts | PSI | Chimie | [md](2026/mines-ponts/mines-ponts_psi_chimie_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_psi_chimie_2026/guide.md) |
+| 2016 | Mines-Ponts | PSI | Langue vivante | [md](2016/mines-ponts/mines-ponts_psi_langue-vivante_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_langue-vivante_2016/guide.md) |
+| 2017 | Mines-Ponts | PSI | Langue vivante | [md](2017/mines-ponts/mines-ponts_psi_langue-vivante_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_psi_langue-vivante_2017/guide.md) |
 | 2020 | Mines-Ponts | PSI | Langue vivante | [md](2020/mines-ponts/mines-ponts_psi_langue-vivante_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_psi_langue-vivante_2020/guide.md) |
 | 2015 | Mines-Ponts | PSI | Maths 1 | [md](2015/mines-ponts/mines-ponts_psi_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_psi_maths-1_2015/guide.md) |
 | 2016 | Mines-Ponts | PSI | Maths 1 | [md](2016/mines-ponts/mines-ponts_psi_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_psi_maths-1_2016/guide.md) |
@@ -4735,16 +4737,67 @@
 | 2011 | X-ENS | MP-PC | Italien | [md](2011/x-ens/x-ens_mp-pc_italien_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_italien_2011/guide.md) |
 | 2011 | X-ENS | MP-PC | Portugais | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_portugais_2011/guide.md) |
 | 2011 | X-ENS | MP-PC | Russe | [md](2011/x-ens/x-ens_mp-pc_russe_2011/brut.md) | [md](2011/x-ens/x-ens_mp-pc_russe_2011/guide.md) |
+| 2011 | X-ENS | MP | Allemand | [md](2011/x-ens/x-ens_mp_allemand_2011/brut.md) | [md](2011/x-ens/x-ens_mp_allemand_2011/guide.md) |
+| 2012 | X-ENS | MP | Allemand | [md](2012/x-ens/x-ens_mp_allemand_2012/brut.md) | [md](2012/x-ens/x-ens_mp_allemand_2012/guide.md) |
+| 2013 | X-ENS | MP | Allemand | [md](2013/x-ens/x-ens_mp_allemand_2013/brut.md) | [md](2013/x-ens/x-ens_mp_allemand_2013/guide.md) |
+| 2014 | X-ENS | MP | Allemand | [md](2014/x-ens/x-ens_mp_allemand_2014/brut.md) | [md](2014/x-ens/x-ens_mp_allemand_2014/guide.md) |
+| 2015 | X-ENS | MP | Allemand | [md](2015/x-ens/x-ens_mp_allemand_2015/brut.md) | [md](2015/x-ens/x-ens_mp_allemand_2015/guide.md) |
+| 2016 | X-ENS | MP | Allemand | [md](2016/x-ens/x-ens_mp_allemand_2016/brut.md) | [md](2016/x-ens/x-ens_mp_allemand_2016/guide.md) |
+| 2017 | X-ENS | MP | Allemand | [md](2017/x-ens/x-ens_mp_allemand_2017/brut.md) | [md](2017/x-ens/x-ens_mp_allemand_2017/guide.md) |
+| 2018 | X-ENS | MP | Allemand | [md](2018/x-ens/x-ens_mp_allemand_2018/brut.md) | [md](2018/x-ens/x-ens_mp_allemand_2018/guide.md) |
 | 2019 | X-ENS | MP | Allemand | [md](2019/x-ens/x-ens_mp_allemand_2019/brut.md) | [md](2019/x-ens/x-ens_mp_allemand_2019/guide.md) |
 | 2020 | X-ENS | MP | Allemand | [md](2020/x-ens/x-ens_mp_allemand_2020/brut.md) | [md](2020/x-ens/x-ens_mp_allemand_2020/guide.md) |
 | 2021 | X-ENS | MP | Allemand | [md](2021/x-ens/x-ens_mp_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_mp_allemand_2021/guide.md) |
+| 2011 | X-ENS | MP | Anglais | [md](2011/x-ens/x-ens_mp_anglais_2011/brut.md) | [md](2011/x-ens/x-ens_mp_anglais_2011/guide.md) |
+| 2012 | X-ENS | MP | Anglais | [md](2012/x-ens/x-ens_mp_anglais_2012/brut.md) | [md](2012/x-ens/x-ens_mp_anglais_2012/guide.md) |
+| 2013 | X-ENS | MP | Anglais | [md](2013/x-ens/x-ens_mp_anglais_2013/brut.md) | [md](2013/x-ens/x-ens_mp_anglais_2013/guide.md) |
+| 2014 | X-ENS | MP | Anglais | [md](2014/x-ens/x-ens_mp_anglais_2014/brut.md) | [md](2014/x-ens/x-ens_mp_anglais_2014/guide.md) |
+| 2015 | X-ENS | MP | Anglais | [md](2015/x-ens/x-ens_mp_anglais_2015/brut.md) | [md](2015/x-ens/x-ens_mp_anglais_2015/guide.md) |
+| 2016 | X-ENS | MP | Anglais | [md](2016/x-ens/x-ens_mp_anglais_2016/brut.md) | [md](2016/x-ens/x-ens_mp_anglais_2016/guide.md) |
+| 2017 | X-ENS | MP | Anglais | [md](2017/x-ens/x-ens_mp_anglais_2017/brut.md) | [md](2017/x-ens/x-ens_mp_anglais_2017/guide.md) |
+| 2018 | X-ENS | MP | Anglais | [md](2018/x-ens/x-ens_mp_anglais_2018/brut.md) | [md](2018/x-ens/x-ens_mp_anglais_2018/guide.md) |
 | 2019 | X-ENS | MP | Anglais | [md](2019/x-ens/x-ens_mp_anglais_2019/brut.md) | [md](2019/x-ens/x-ens_mp_anglais_2019/guide.md) |
 | 2020 | X-ENS | MP | Anglais | [md](2020/x-ens/x-ens_mp_anglais_2020/brut.md) | [md](2020/x-ens/x-ens_mp_anglais_2020/guide.md) |
 | 2021 | X-ENS | MP | Anglais | [md](2021/x-ens/x-ens_mp_anglais_2021/brut.md) | [md](2021/x-ens/x-ens_mp_anglais_2021/guide.md) |
+| 2011 | X-ENS | MP | Arabe | [md](2011/x-ens/x-ens_mp_arabe_2011/brut.md) | [md](2011/x-ens/x-ens_mp_arabe_2011/guide.md) |
+| 2012 | X-ENS | MP | Arabe | [md](2012/x-ens/x-ens_mp_arabe_2012/brut.md) | [md](2012/x-ens/x-ens_mp_arabe_2012/guide.md) |
+| 2013 | X-ENS | MP | Arabe | [md](2013/x-ens/x-ens_mp_arabe_2013/brut.md) | [md](2013/x-ens/x-ens_mp_arabe_2013/guide.md) |
+| 2014 | X-ENS | MP | Arabe | [md](2014/x-ens/x-ens_mp_arabe_2014/brut.md) | [md](2014/x-ens/x-ens_mp_arabe_2014/guide.md) |
+| 2015 | X-ENS | MP | Arabe | [md](2015/x-ens/x-ens_mp_arabe_2015/brut.md) | [md](2015/x-ens/x-ens_mp_arabe_2015/guide.md) |
+| 2016 | X-ENS | MP | Arabe | [md](2016/x-ens/x-ens_mp_arabe_2016/brut.md) | [md](2016/x-ens/x-ens_mp_arabe_2016/guide.md) |
+| 2017 | X-ENS | MP | Arabe | [md](2017/x-ens/x-ens_mp_arabe_2017/brut.md) | [md](2017/x-ens/x-ens_mp_arabe_2017/guide.md) |
+| 2018 | X-ENS | MP | Arabe | [md](2018/x-ens/x-ens_mp_arabe_2018/brut.md) | [md](2018/x-ens/x-ens_mp_arabe_2018/guide.md) |
+| 2019 | X-ENS | MP | Arabe | [md](2019/x-ens/x-ens_mp_arabe_2019/brut.md) | [md](2019/x-ens/x-ens_mp_arabe_2019/guide.md) |
 | 2020 | X-ENS | MP | Arabe | [md](2020/x-ens/x-ens_mp_arabe_2020/brut.md) | [md](2020/x-ens/x-ens_mp_arabe_2020/guide.md) |
 | 2021 | X-ENS | MP | Arabe | [md](2021/x-ens/x-ens_mp_arabe_2021/brut.md) | [md](2021/x-ens/x-ens_mp_arabe_2021/guide.md) |
+| 2012 | X-ENS | MP | Chinois | [md](2012/x-ens/x-ens_mp_chinois_2012/brut.md) | [md](2012/x-ens/x-ens_mp_chinois_2012/guide.md) |
+| 2013 | X-ENS | MP | Chinois | [md](2013/x-ens/x-ens_mp_chinois_2013/brut.md) | [md](2013/x-ens/x-ens_mp_chinois_2013/guide.md) |
+| 2014 | X-ENS | MP | Chinois | [md](2014/x-ens/x-ens_mp_chinois_2014/brut.md) | [md](2014/x-ens/x-ens_mp_chinois_2014/guide.md) |
+| 2015 | X-ENS | MP | Chinois | [md](2015/x-ens/x-ens_mp_chinois_2015/brut.md) | [md](2015/x-ens/x-ens_mp_chinois_2015/guide.md) |
+| 2016 | X-ENS | MP | Chinois | [md](2016/x-ens/x-ens_mp_chinois_2016/brut.md) | [md](2016/x-ens/x-ens_mp_chinois_2016/guide.md) |
+| 2017 | X-ENS | MP | Chinois | [md](2017/x-ens/x-ens_mp_chinois_2017/brut.md) | [md](2017/x-ens/x-ens_mp_chinois_2017/guide.md) |
+| 2018 | X-ENS | MP | Chinois | [md](2018/x-ens/x-ens_mp_chinois_2018/brut.md) | [md](2018/x-ens/x-ens_mp_chinois_2018/guide.md) |
+| 2019 | X-ENS | MP | Chinois | [md](2019/x-ens/x-ens_mp_chinois_2019/brut.md) | [md](2019/x-ens/x-ens_mp_chinois_2019/guide.md) |
+| 2011 | X-ENS | MP | Composition française | [md](2011/x-ens/x-ens_mp_composition-francaise_2011/brut.md) | [md](2011/x-ens/x-ens_mp_composition-francaise_2011/guide.md) |
+| 2012 | X-ENS | MP | Composition française | [md](2012/x-ens/x-ens_mp_composition-francaise_2012/brut.md) | [md](2012/x-ens/x-ens_mp_composition-francaise_2012/guide.md) |
+| 2013 | X-ENS | MP | Composition française | [md](2013/x-ens/x-ens_mp_composition-francaise_2013/brut.md) | [md](2013/x-ens/x-ens_mp_composition-francaise_2013/guide.md) |
+| 2014 | X-ENS | MP | Composition française | [md](2014/x-ens/x-ens_mp_composition-francaise_2014/brut.md) | [md](2014/x-ens/x-ens_mp_composition-francaise_2014/guide.md) |
+| 2015 | X-ENS | MP | Composition française | [md](2015/x-ens/x-ens_mp_composition-francaise_2015/brut.md) | [md](2015/x-ens/x-ens_mp_composition-francaise_2015/guide.md) |
+| 2016 | X-ENS | MP | Composition française | [md](2016/x-ens/x-ens_mp_composition-francaise_2016/brut.md) | [md](2016/x-ens/x-ens_mp_composition-francaise_2016/guide.md) |
+| 2017 | X-ENS | MP | Composition française | [md](2017/x-ens/x-ens_mp_composition-francaise_2017/brut.md) | [md](2017/x-ens/x-ens_mp_composition-francaise_2017/guide.md) |
+| 2011 | X-ENS | MP | Espagnol | [md](2011/x-ens/x-ens_mp_espagnol_2011/brut.md) | [md](2011/x-ens/x-ens_mp_espagnol_2011/guide.md) |
+| 2012 | X-ENS | MP | Espagnol | [md](2012/x-ens/x-ens_mp_espagnol_2012/brut.md) | [md](2012/x-ens/x-ens_mp_espagnol_2012/guide.md) |
+| 2013 | X-ENS | MP | Espagnol | [md](2013/x-ens/x-ens_mp_espagnol_2013/brut.md) | [md](2013/x-ens/x-ens_mp_espagnol_2013/guide.md) |
+| 2014 | X-ENS | MP | Espagnol | [md](2014/x-ens/x-ens_mp_espagnol_2014/brut.md) | [md](2014/x-ens/x-ens_mp_espagnol_2014/guide.md) |
+| 2015 | X-ENS | MP | Espagnol | [md](2015/x-ens/x-ens_mp_espagnol_2015/brut.md) | [md](2015/x-ens/x-ens_mp_espagnol_2015/guide.md) |
+| 2016 | X-ENS | MP | Espagnol | [md](2016/x-ens/x-ens_mp_espagnol_2016/brut.md) | [md](2016/x-ens/x-ens_mp_espagnol_2016/guide.md) |
+| 2017 | X-ENS | MP | Espagnol | [md](2017/x-ens/x-ens_mp_espagnol_2017/brut.md) | [md](2017/x-ens/x-ens_mp_espagnol_2017/guide.md) |
+| 2018 | X-ENS | MP | Espagnol | [md](2018/x-ens/x-ens_mp_espagnol_2018/brut.md) | [md](2018/x-ens/x-ens_mp_espagnol_2018/guide.md) |
+| 2019 | X-ENS | MP | Espagnol | [md](2019/x-ens/x-ens_mp_espagnol_2019/brut.md) | [md](2019/x-ens/x-ens_mp_espagnol_2019/guide.md) |
 | 2020 | X-ENS | MP | Espagnol | [md](2020/x-ens/x-ens_mp_espagnol_2020/brut.md) | [md](2020/x-ens/x-ens_mp_espagnol_2020/guide.md) |
 | 2021 | X-ENS | MP | Espagnol | [md](2021/x-ens/x-ens_mp_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_mp_espagnol_2021/guide.md) |
+| 2018 | X-ENS | MP | Français | [md](2018/x-ens/x-ens_mp_francais_2018/brut.md) | [md](2018/x-ens/x-ens_mp_francais_2018/guide.md) |
+| 2019 | X-ENS | MP | Français | [md](2019/x-ens/x-ens_mp_francais_2019/brut.md) | [md](2019/x-ens/x-ens_mp_francais_2019/guide.md) |
 | 2020 | X-ENS | MP | Français | [md](2020/x-ens/x-ens_mp_francais_2020/brut.md) | [md](2020/x-ens/x-ens_mp_francais_2020/guide.md) |
 | 2021 | X-ENS | MP | Français | [md](2021/x-ens/x-ens_mp_francais_2021/brut.md) | [md](2021/x-ens/x-ens_mp_francais_2021/guide.md) |
 | 2010 | X-ENS | MP | Informatique A | [md](2010/x-ens/x-ens_mp_informatique-a_2010/brut.md) | [md](2010/x-ens/x-ens_mp_informatique-a_2010/guide.md) |
@@ -4764,6 +4817,7 @@
 | 2024 | X-ENS | MP-MPI | Informatique A | [md](2024/x-ens/x-ens_mp_informatique-a_2024/brut.md) | [md](2024/x-ens/x-ens_mp_informatique-a_2024/guide.md) |
 | 2025 | X-ENS | MP-MPI | Informatique A | [md](2025/x-ens/x-ens_mp_informatique-a_2025/brut.md) | [md](2025/x-ens/x-ens_mp_informatique-a_2025/guide.md) |
 | 2026 | X-ENS | MP-MPI | Informatique A | [md](2026/x-ens/x-ens_mp_informatique-a_2026/brut.md) | [md](2026/x-ens/x-ens_mp_informatique-a_2026/guide.md) |
+| 2011 | X-ENS | MP | Italien | [md](2011/x-ens/x-ens_mp_italien_2011/brut.md) | [md](2011/x-ens/x-ens_mp_italien_2011/guide.md) |
 | 2010 | X-ENS | MP | Maths A | [md](2010/x-ens/x-ens_mp_maths-a_2010/brut.md) | [md](2010/x-ens/x-ens_mp_maths-a_2010/guide.md) |
 | 2011 | X-ENS | MP | Maths A | [md](2011/x-ens/x-ens_mp_maths-a_2011/brut.md) | [md](2011/x-ens/x-ens_mp_maths-a_2011/guide.md) |
 | 2012 | X-ENS | MP | Maths A | [md](2012/x-ens/x-ens_mp_maths-a_2012/brut.md) | [md](2012/x-ens/x-ens_mp_maths-a_2012/guide.md) |
@@ -4799,12 +4853,19 @@
 | 2024 | X-ENS | MP | Physique | [md](2024/x-ens/x-ens_mp_physique_2024/brut.md) | [md](2024/x-ens/x-ens_mp_physique_2024/guide.md) |
 | 2025 | X-ENS | MP | Physique | [md](2025/x-ens/x-ens_mp_physique_2025/brut.md) | [md](2025/x-ens/x-ens_mp_physique_2025/guide.md) |
 | 2026 | X-ENS | MP | Physique | [md](2026/x-ens/x-ens_mp_physique_2026/brut.md) | [md](2026/x-ens/x-ens_mp_physique_2026/guide.md) |
+| 2011 | X-ENS | MP | Portugais | [md](2011/x-ens/x-ens_mp_portugais_2011/brut.md) | [md](2011/x-ens/x-ens_mp_portugais_2011/guide.md) |
+| 2011 | X-ENS | MP | Russe | [md](2011/x-ens/x-ens_mp_russe_2011/brut.md) | [md](2011/x-ens/x-ens_mp_russe_2011/guide.md) |
 | 2023 | X-ENS | MPI | Informatique C | [md](2023/x-ens/x-ens_mpi_informatique-c_2023/brut.md) | [md](2023/x-ens/x-ens_mpi_informatique-c_2023/guide.md) |
 | 2024 | X-ENS | MPI | Informatique C | [md](2024/x-ens/x-ens_mpi_informatique-c_2024/brut.md) | [md](2024/x-ens/x-ens_mpi_informatique-c_2024/guide.md) |
 | 2025 | X-ENS | MPI | Informatique C | [md](2025/x-ens/x-ens_mpi_informatique-c_2025/brut.md) | [md](2025/x-ens/x-ens_mpi_informatique-c_2025/guide.md) |
 | 2026 | X-ENS | MPI | Informatique C | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_informatique-c_2026/guide.md) |
 | 2025 | X-ENS | MPI | Physique MPI | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/brut.md) | [md](2025/x-ens/x-ens_mpi_physique-mpi_2025/guide.md) |
 | 2026 | X-ENS | MPI | Physique MPI | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/brut.md) | [md](2026/x-ens/x-ens_mpi_physique-mpi_2026/guide.md) |
+| 2011 | X-ENS | PC | Allemand | [md](2011/x-ens/x-ens_pc_allemand_2011/brut.md) | [md](2011/x-ens/x-ens_pc_allemand_2011/guide.md) |
+| 2012 | X-ENS | PC | Allemand | [md](2012/x-ens/x-ens_pc_allemand_2012/brut.md) | [md](2012/x-ens/x-ens_pc_allemand_2012/guide.md) |
+| 2013 | X-ENS | PC | Allemand | [md](2013/x-ens/x-ens_pc_allemand_2013/brut.md) | [md](2013/x-ens/x-ens_pc_allemand_2013/guide.md) |
+| 2014 | X-ENS | PC | Allemand | [md](2014/x-ens/x-ens_pc_allemand_2014/brut.md) | [md](2014/x-ens/x-ens_pc_allemand_2014/guide.md) |
+| 2015 | X-ENS | PC | Allemand | [md](2015/x-ens/x-ens_pc_allemand_2015/brut.md) | [md](2015/x-ens/x-ens_pc_allemand_2015/guide.md) |
 | 2020 | X-ENS | PC | Allemand | [md](2020/x-ens/x-ens_pc_allemand_2020/brut.md) | [md](2020/x-ens/x-ens_pc_allemand_2020/guide.md) |
 | 2021 | X-ENS | PC | Allemand | [md](2021/x-ens/x-ens_pc_allemand_2021/brut.md) | [md](2021/x-ens/x-ens_pc_allemand_2021/guide.md) |
 | 2020 | X-ENS | PC | Anglais | [md](2020/x-ens/x-ens_pc_anglais_2020/brut.md) | [md](2020/x-ens/x-ens_pc_anglais_2020/guide.md) |

@@ -4,11 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le bassin de traction du LHEEA permet de remorquer une maquette à vitesse imposée, en eau calme ou sur une houle régulière. L'épreuve dure 3 h, sans calculatrice. Elle comporte trois études : assurer une durée de mesure suffisante sans glissement des roues (Q1 à Q9), régler l'asservissement de vitesse (Q10 à Q17), puis dimensionner l'entraînement hydraulique du batteur à houle (Q18 à Q26).
-
-Les résultats calculables sont distingués des lectures sur le cahier réponses et sur les annexes, non reproduits dans l'extraction.
 
 ## 2 — Étude de l'exigence 1.1.1 : « Durée de l'essai »
 
@@ -36,7 +36,9 @@ Le palier occupe $80\ \mathrm m$ sur les $120\ \mathrm m$ utiles. Une accéléra
 ### Q2
 #### Solution
 
-On note $O_i$ le centre de la roue $i$, $I_i$ son contact avec le rail, $R$ son rayon et $J_R$ son moment d'inertie axial. Le centre $O_1$ est centre d'inertie et $\omega_R=-V_3/R$. Le moment dynamique vaut donc
+On note $O_i$ le centre de la roue $i$ et $I_i$ son contact avec le rail. Le rayon d'une roue est $R$ et son moment d'inertie axial est $J_R$.
+
+Le roulement sans glissement donne $\omega_R=-V_3/R$. Le moment dynamique au centre d'inertie $O_1$ vaut donc
 
 $$\boxed{\vec\delta_{O_1,1/0}=J_R\dot\omega_R\,\vec z_0=-\frac{J_R a}{R}\,\vec z_0.}$$
 
@@ -108,23 +110,27 @@ En valeurs absolues, les blocs à placer dans l'ordre sont :
 | Composant | Entrée → sortie | Gain cinématique |
 |---|---|---|
 | Roue et vis sans fin | $\omega_{mL}\to\omega_{\rm roue}$ | $n_{\rm vis}/Z_{\rm roue}=2/50$ |
-| Réducteur de levage | $\omega_{\rm roue}\to\omega_{\rm pignon}$ | $|k_L|$ |
+| Réducteur de levage | $\omega_{\rm roue}\to\omega_{\rm pignon}$ | $k_L=1/40$ |
 | Pignon-crémaillère, tige solidaire | $\omega_{\rm pignon}\to V_T$ | $d_{\rm pignon}/2$ |
 
 D'où
 
-$$\boxed{V_T=\frac{d_{\rm pignon}}{2}|k_L|\frac{n_{\rm vis}}{Z_{\rm roue}}|\omega_{mL}|=0{,}080\,|k_L|\ \mathrm{m\,s^{-1}}.}$$
-
-La valeur de la fraction donnant $k_L$ est illisible dans l'extraction.
+$$
+\begin{aligned}
+V_T&=\frac{d_{\rm pignon}}{2}k_L\frac{n_{\rm vis}}{Z_{\rm roue}}|\omega_{mL}|\\
+&=0{,}01\times\frac1{40}\times\frac2{50}\times200
+ =\boxed{2{,}0\times10^{-3}\ \mathrm{m\,s^{-1}}.}
+\end{aligned}
+$$
 
 ### Q9
 #### Solution
 
 Pour la course $C_T=0{,}01\ \mathrm m$ à vitesse constante,
 
-$$\boxed{T_V=\frac{C_T}{V_T}=\frac{2C_T Z_{\rm roue}}{d_{\rm pignon}|k_L|n_{\rm vis}|\omega_{mL}|}=\frac{0{,}125}{|k_L|}\ \mathrm s.}$$
+$$T_V=\frac{C_T}{V_T}=\frac{2C_T Z_{\rm roue}}{d_{\rm pignon}k_Ln_{\rm vis}|\omega_{mL}|}.$$
 
-Pour un rapport $|k_L|=1/N$, le temps en secondes est donc $N/8$. **L'exigence 3.3.2 est satisfaite si ce temps ne dépasse pas le temps admissible.** Le rapport numérique et la borne du cahier des charges ne sont pas lisibles ici.
+Numériquement, $T_V=0{,}01/(2{,}0\times10^{-3})=5\ \mathrm s$. L'annexe 4 impose $T_V\le 5\ \mathrm s$. **L'exigence 3.3.2 est satisfaite à la limite.**
 
 ## 3 — Étude de l'exigence 1.2 : « Garantir un déplacement du chariot à vitesse constante »
 
@@ -133,19 +139,19 @@ Pour un rapport $|k_L|=1/N$, le temps en secondes est donc $N/8$. **L'exigence 3
 ### Q10
 #### Solution
 
-En orientant les vitesses de la chaîne de sorte qu'elles soient positives en marche avant, le roulement sans glissement donne
+Avec les rotations comptées autour de $\vec z_0$, comme en Q2, le roulement sans glissement d'une roue de rayon $R$ donne $V=-R\omega_R$. Pour la roue motrice,
 
-$$\boxed{K_8=R=0{,}25\ \mathrm{m\,rad^{-1}}}$$
+$$\boxed{K_8=-R=-0{,}25\ \mathrm{m\,rad^{-1}}.}$$
 
-pour la roue motrice, et
+Pour la roue libre, le bloc convertit la translation en rotation :
 
-$$\boxed{K_9=\frac1r\simeq6{,}67\ \mathrm{rad\,m^{-1}}}$$
-
-pour la roue libre. Si les rotations sont algébriques sur $\vec z_0$ comme en Q2, les relations correspondantes portent un signe moins ; il faut alors conserver les signes dans toute la chaîne.
+$$\boxed{K_9=-\frac1r\simeq-6{,}67\ \mathrm{rad\,m^{-1}}.}$$
 
 La tension de mesure est $U_{\rm mes}=K_{11}K_{10}K_9 V$. Pour que $K_1V_c-U_{\rm mes}=0$ lorsque $V=V_c$, il faut
 
 $$\boxed{K_1=K_{11}K_{10}K_9\quad [\mathrm{V\,s\,m^{-1}}].}$$
+
+Avec les gains donnés, $K_1=-160\ \mathrm{V\,s\,m^{-1}}$.
 
 **3.2 — Influence de la perturbation sur la réponse**
 
@@ -154,7 +160,7 @@ $$\boxed{K_1=K_{11}K_{10}K_9\quad [\mathrm{V\,s\,m^{-1}}].}$$
 
 Posons $D(p)=(1+T_e p)(1+T_m p)$ et $K_{\rm BO}=C K_a K_b K_m$. L'équation de boucle est
 
-$$V=K_b H_m(p)\big[C K_a(V_c-V)-K_cF_{\rm res}\big].$$
+$$V=K_b H_m(p)\big[C K_a(V_c-V)-K_c(1+T_e p)F_{\rm res}\big].$$
 
 Dans l'écriture $V=H_1V_c-H_2F_{\rm res}$, on trouve
 
@@ -162,7 +168,7 @@ $$\boxed{H_1(p)=\frac{K_{\rm BO}}{D(p)+K_{\rm BO}}}$$
 
 et
 
-$$\boxed{H_2(p)=\frac{K_b K_m K_c}{D(p)+K_{\rm BO}}.}$$
+$$\boxed{H_2(p)=\frac{K_b K_m K_c(1+T_e p)}{D(p)+K_{\rm BO}}.}$$
 
 La boucle est stable pour $C>0$ : le dénominateur est du second ordre à coefficients positifs. Les réponses permanentes aux deux échelons sont donc
 
@@ -181,68 +187,83 @@ $$\frac{|v_2|}{|v_1|}=\frac{K_c|F_0|}{C K_a |V_0|}.$$
 
 Le rapport doit être au plus égal à 0,1. Avec les données fournies,
 
-$$\boxed{C\ge C_{\rm pert}=\frac{10K_c|F_0|}{K_a|V_0|}=\frac{10\times0{,}1\times400}{1000\times8}=0{,}05.}$$
+$$
+\begin{aligned}
+C&\ge C_{\rm pert}\\
+C_{\rm pert}&=\frac{10K_c|F_0|}{K_a|V_0|}\\
+&=\frac{10\times0{,}1\times400}{1000\times8}=0{,}05.
+\end{aligned}
+$$
 
 **3.3 — Choix d'un correcteur**
 
 ### Q13
 #### Solution
 
-Avec le proportionnel seul, la boucle ouverte est de classe zéro et de gain statique $C K_V$. En l'absence de perturbation, l'écart permanent sur un échelon vaut
+Avec le proportionnel seul, la boucle ouverte est de classe zéro et de gain statique $C K_N$. En l'absence de perturbation, l'écart permanent sur un échelon vaut
 
-$$\boxed{\varepsilon_\infty=\frac{V_0}{1+C K_V}.}$$
+$$\boxed{\varepsilon_\infty=\frac{V_0}{1+C K_N}.}$$
 
-**La précision statique parfaite ne peut pas être assurée par un proportionnel de gain fini.** Augmenter $C$ réduit l'écart sans l'annuler. Les critères de marge et de rapidité relèvent d'un réglage, non de cette impossibilité de classe. Le libellé détaillé du critère de précision manque dans l'extrait.
+L'exigence 1.2.3 impose un écart statique nul pour l'échelon de $8\ \mathrm{m\,s^{-1}}$. **C'est le seul critère qu'un proportionnel de gain fini ne peut satisfaire par principe.** Augmenter $C$ réduit l'écart sans l'annuler.
 
 ### Q14
 #### Solution
 
 Pour $T_i=T_m$, le zéro du PI compense le pôle mécanique, d'où la boucle ouverte corrigée
 
-$$L(p)=\frac{C K_V}{T_m p(1+T_e p)}.$$
+$$L(p)=\frac{C K_N}{T_m p(1+T_e p)}.$$
 
-À la pulsation de coupure à 0 dB, notée $\omega_c$, la marge de phase est $90^\circ-\arctan(T_e\omega_c)$. Si la marge minimale exigée est $\Phi$, il faut $\omega_c\le\cot(\Phi)/T_e$. La condition de module est $C K_V=T_m\omega_c\sqrt{1+(T_e\omega_c)^2}$. Son membre de droite croît avec $\omega_c$, donc
+La marge de phase exigée est d'au moins $45^\circ$. La phase $-90^\circ-\arctan(T_e\omega)$ atteint $-135^\circ$ à $\omega_\varphi=1/T_e=2\ \mathrm{rad\,s^{-1}}$.
 
-$$\boxed{0<C\le C_\varphi=\frac{T_m}{K_V T_e}\frac{\cos\Phi}{\sin^2\Phi}.}$$
+Le module décroît avec la pulsation. La coupure à $0\ \mathrm{dB}$ doit donc se produire à $\omega_\varphi$ ou avant, ce qui impose $|L(j\omega_\varphi)|\le 1$.
 
-Numériquement, $C_\varphi=0{,}50\cos\Phi/\sin^2\Phi$. Sur le Bode à $C=1$, on lirait le gain $G_1$ en dB à la phase $-180^\circ+\Phi$, puis $C_\varphi=10^{-G_1/20}$. **La valeur de $\Phi$ de l'exigence 1.2.2 n'est pas fournie dans l'extrait.**
+$$
+\begin{aligned}
+0&<C\le C_\varphi\\
+C_\varphi&=\frac{\sqrt{2}\,T_m}{K_N T_e}\simeq0{,}71.
+\end{aligned}
+$$
+
+Sur le Bode à $C=1$, le gain à $-135^\circ$ vaut environ $3\ \mathrm{dB}$. On retrouve la borne par $C_\varphi\simeq10^{-3/20}$.
 
 ### Q15
 #### Solution
 
 En retour unitaire, $\mathrm{FTBF}=L/(1+L)$, soit
 
-$$\boxed{\mathrm{FTBF}(p)=\frac{1}{1+\dfrac{T_m}{C K_V}p+\dfrac{T_m T_e}{C K_V}p^2}.}$$
+$$\boxed{\mathrm{FTBF}(p)=\frac{1}{1+\dfrac{T_m}{C K_N}p+\dfrac{T_m T_e}{C K_N}p^2}.}$$
 
 Par identification à $K_F/(1+2\zeta p/\omega_0+p^2/\omega_0^2)$ :
 
 $$K_F=1,$$
 
-$$\boxed{\omega_0=\sqrt{\frac{C K_V}{T_m T_e}},}$$
+$$\boxed{\omega_0=\sqrt{\frac{C K_N}{T_m T_e}},}$$
 
-$$\boxed{\zeta=\frac12\sqrt{\frac{T_m}{C K_V T_e}}.}$$
+$$\boxed{\zeta=\frac12\sqrt{\frac{T_m}{C K_N T_e}}.}$$
 
 ### Q16
 #### Solution
 
-Le réglage rapide à 5 % du second ordre se situe au voisinage de $\zeta=0{,}7$, à la limite où le premier dépassement tient dans la bande. Plus précisément, $e^{-\pi\zeta/\sqrt{1-\zeta^2}}=0{,}05$ donne $\zeta_5\simeq0{,}69$. On choisit le gain au voisinage de cette limite, du côté $\zeta\ge\zeta_5$ :
+Comme $1/\omega_0=2T_e\zeta$, on minimise le produit $\zeta(\omega_0 t_{5\%})$ à partir de la figure 10. Le meilleur réglage se lit au pied du saut, vers $\zeta=0{,}69$ à $0{,}70$, où le premier dépassement reste tout juste dans la bande à 5 %.
 
-$$C=\frac{T_m}{4K_VT_e\zeta^2}.$$
+$$C_{\rm rapid}=\frac{T_m}{4K_NT_e\zeta^2}\simeq0{,}26.$$
 
-**Réglage de rapidité : $C$ voisin de 0,25** ($0{,}26$ à la limite de dépassement de 5 % ; $0{,}25$ pour $\zeta=1/\sqrt2$). L'amplitude de l'échelon ne modifie pas le temps de réponse relatif du modèle linéaire.
+Le gain de $0{,}25$ choisi dans le sujet correspond à $\zeta=1/\sqrt2$ et reste proche du réglage optimal. L'amplitude de l'échelon ne modifie pas le temps de réponse relatif du modèle linéaire.
 
 ### Q17
 #### Solution
 
-La bande à tracer autour de $8\ \mathrm{m\,s^{-1}}$ est $[7{,}6\,;\,8{,}4]\ \mathrm{m\,s^{-1}}$. On cherche la dernière entrée dans cette bande. À défaut de la courbe du cahier réponses, le modèle à $C=0{,}25$ donne, avec $t$ en secondes,
+La bande à tracer autour de $8\ \mathrm{m\,s^{-1}}$ est $[7{,}6\,;\,8{,}4]\ \mathrm{m\,s^{-1}}$. La courbe du cahier réponses atteint la limite basse vers $2{,}1\ \mathrm s$ et reste ensuite dans la bande.
 
-$$v(t)=8\big[1-e^{-t}(\cos t+\sin t)\big]\ \mathrm{m\,s^{-1}}.$$
+L'abaque de la figure 10 confirme cet ordre de grandeur. Pour $C=0{,}25$, on a $\omega_0=\sqrt2\ \mathrm{rad\,s^{-1}}$ et $\zeta=1/\sqrt2$. L'ordonnée $\omega_0t_{5\%}$ vaut environ $3$.
 
-Le premier dépassement relatif vaut $e^{-\pi}<0{,}05$. La première entrée par $7{,}6\ \mathrm{m\,s^{-1}}$ est donc définitive ; elle vérifie $e^{-t}(\cos t+\sin t)=0{,}05$. D'où
+$$\boxed{t_{5\%}\simeq\frac3{\sqrt2}\ \mathrm s\simeq2{,}1\ \mathrm s.}$$
 
-$$\boxed{t_{5\%}\simeq2{,}07\ \mathrm s\quad\text{(prévision du modèle)}.}$$
+L'exigence 1.2 est satisfaite dans le modèle étudié :
 
-**Le PI annule l'écart statique et le texte précise que la marge de phase est satisfaite.** La rapidité est conforme si le temps admissible est au moins d'environ $2{,}1\ \mathrm s$ ; la borne de l'annexe 4 manque pour certifier la conformité globale.
+- **Rapidité** — $t_{5\%}\simeq2{,}1\ \mathrm s$ est inférieur au seuil de $3\ \mathrm s$.
+- **Stabilité** — $C<C_\varphi$ assure la marge de phase de $45^\circ$. La phase de la boucle ouverte reste supérieure à $-180^\circ$ pour toute pulsation finie, donc la marge de gain est infinie et dépasse $12\ \mathrm{dB}$.
+- **Précision** — Le gain statique unitaire en boucle fermée donne un écart permanent nul sur l'échelon.
 
 ## 4 — Étude de l'exigence 2 : « Générer une houle unidirectionnelle régulière »
 
@@ -255,20 +276,20 @@ La fermeture $\overrightarrow{AB}+\overrightarrow{BD}=\overrightarrow{AD}$ donne
 
 $$\lambda\vec x_9=d\vec x_0+b\vec y_0-b\vec y_7.$$
 
-Avec $\vec y_7=-\sin\alpha\,\vec x_0+\cos\alpha\,\vec y_0$, la norme du membre de droite fournit la longueur du vérin :
+Avec $\vec y_7=-\sin\theta\,\vec x_0+\cos\theta\,\vec y_0$, la norme du membre de droite fournit la longueur du vérin :
 
-$$\boxed{\lambda=\sqrt{d^2+2bd\sin\alpha+2b^2(1-\cos\alpha)}.}$$
+$$\boxed{\lambda=\sqrt{d^2+2bd\sin\theta+2b^2(1-\cos\theta)}.}$$
 
-Puisque $d>0$, le développement limité en $\alpha=0$ donne
+Puisque $d>0$, le développement limité en $\theta=0$ donne
 
-$$\boxed{\lambda=d+b\alpha+O(\alpha^2).}$$
+$$\boxed{\lambda=d+b\theta+O(\theta^2).}$$
 
 ### Q19
 #### Solution
 
-Dans le modèle linéarisé, $\lambda-d=b\alpha$. Par dérivation :
+Dans le modèle linéarisé, $\lambda-d=b\theta$. Par dérivation :
 
-$$\boxed{\dot\alpha=\frac{\dot\lambda}{b}.}$$
+$$\boxed{\dot\theta=\frac{\dot\lambda}{b}.}$$
 
 ### Q20
 #### Solution
@@ -277,24 +298,24 @@ Posons $\overrightarrow{AM}=u\vec y_7$. Le champ des vitesses du volet en rotati
 
 $$\boxed{\vec V_{M\in7/0}=-\frac{u}{b}\dot\lambda\,\vec x_7.}$$
 
-Écrivons $\Delta p=c_p\rho\|\vec V_{M\in7/0}\|^2$ : le préfacteur est mal extrait ; $c_p=1/2$ correspond à la pression dynamique usuelle et à la normalisation de puissance retenue en 4.4. Pour $\dot\alpha>0$, la force est dirigée suivant $+\vec x_7$, à l'opposé de la vitesse :
+Le sujet donne $\Delta p=\tfrac12\rho\|\vec V_{M\in7/0}\|^2$. Pour $\dot\theta>0$, la force de pression est normale au volet, suivant $+\vec x_7$, à l'opposé de la vitesse :
 
-$$\boxed{\mathrm d\vec F=c_p\rho\frac{u^2}{b^2}\dot\lambda^2\,\mathrm dS\,\vec x_7.}$$
+$$\boxed{\mathrm d\vec F=\frac{\rho}{2}\frac{u^2}{b^2}\dot\lambda^2\,\mathrm dS\,\vec x_7.}$$
 
 Par produit scalaire,
 
-$$\boxed{\mathrm dP=-c_p\rho\frac{u^3}{b^3}\dot\lambda^3\,\mathrm dS.}$$
+$$\boxed{\mathrm dP=-\frac{\rho}{2}\frac{u^3}{b^3}\dot\lambda^3\,\mathrm dS.}$$
 
 ### Q21
 #### Solution
 
-Au voisinage de la verticale, une bande immergée a pour aire $L\,\mathrm du$, avec $0\le u\le h$ à l'ordre retenu. L'intégration de $u^3$ donne $h^4/4$. Pour $\lambda=d+\lambda_0\sin(\omega_Bt)$ et sur l'alternance $\dot\alpha>0$,
+Au voisinage de la verticale, une bande immergée a pour aire $l\,\mathrm du$, avec $0\le u\le h$ à l'ordre retenu. L'intégration de $u^3$ donne $h^4/4$. Pour $\lambda=d+\lambda_0\sin(\omega_Bt)$ et sur l'alternance $\dot\theta>0$,
 
-$$\boxed{P_{e\to7/0}(t)=-\frac{c_p\rho L h^4}{4b^3}(\lambda_0\omega_B)^3\cos^3(\omega_Bt).}$$
+$$\boxed{P_{e\to7/0}(t)=-\frac{\rho l h^4}{8b^3}(\lambda_0\omega_B)^3\cos^3(\omega_Bt).}$$
 
 Sur le cycle entier il faut remplacer $\cos^3$ par $|\cos|^3$ car la puissance reste résistante. La puissance maximale **dissipée**, en valeur absolue, est
 
-$$\boxed{|P_{e\to7/0}|_{\max}=\frac{\rho Lh^4}{8b^3}(\lambda_0\omega_B)^3\quad(c_p=1/2).}$$
+$$\boxed{|P_{e\to7/0}|_{\max}=\frac{\rho l h^4}{8b^3}(\lambda_0\omega_B)^3.}$$
 
 La puissance de l'eau sur le volet est l'opposé de cette valeur à l'instant le plus défavorable.
 
@@ -303,13 +324,19 @@ La puissance de l'eau sur le volet est l'opposé de cette valeur à l'instant le
 ### Q22
 #### Solution
 
-À chaque fréquence $f_H$, conserver les cases pour lesquelles $a_0$ ne dépasse **aucune** des trois limites : débattement, vitesse hydraulique, déferlement. Barrer les autres, puis entourer le plus grand produit $f_Ha_0$ **parmi les cases conservées**.
+À chaque fréquence $f_H$, on barre les cases dont la hauteur $a_0$ est au-dessus de la frontière de la zone claire sur la figure 12. Le tableau donne les produits $f_Ha_0$ en $\mathrm{m\,s^{-1}}$.
 
-Le couple annoncé pour la suite, $a_0=0{,}50\ \mathrm m$ et $\omega_H=4\ \mathrm{rad\,s^{-1}}$, correspond à
+La valeur à entourer est $0{,}27\ \mathrm{m\,s^{-1}}$, à $0{,}60\ \mathrm{Hz}$ et $0{,}45\ \mathrm m$.
 
-$$\boxed{f_H a_0=\frac{\omega_Ha_0}{2\pi}\simeq0{,}32\ \mathrm{m\,s^{-1}}.}$$
-
-C'est la valeur déduite du cas retenu, non une lecture de la grille. La figure 12 et le tableau du cahier réponses manquent pour identifier case par case les croix et la valeur tabulée exacte.
+```text
+f_H (Hz) →  0,20   0,40   0,60   0,80   1,00   1,20
+a_0 (m) ↓
+0,55          ×      ×      ×      ×      ×      ×
+0,45          ×     0,18  [0,27]   ×      ×      ×
+0,35          ×     0,14   0,21    ×      ×      ×
+0,25          ×     0,10   0,15   0,20    ×      ×
+0,15         0,03   0,06   0,09   0,12   0,15    ×
+```
 
 ### Q23
 #### Solution
@@ -318,11 +345,14 @@ En régime sinusoïdal permanent, la sortie du système linéaire a la fréquenc
 
 $$\boxed{\lambda^*(t)=\lambda_0^*\sin\big(4t+\arg H(j4)\big).}$$
 
-Si $G_{\rm dB}(4)$ est l'ordonnée de la figure 13 à $4\ \mathrm{rad\,s^{-1}}$, alors
+Sur la figure 13, le gain à $4\ \mathrm{rad\,s^{-1}}$ est d'environ $-3{,}4\ \mathrm{dB}$. Ainsi,
 
-$$\boxed{\lambda_0^*=a_0|H(j4)|=0{,}50\,10^{G_{\rm dB}(4)/20}\ \mathrm m.}$$
-
-La valeur numérique du gain à cette pulsation n'est pas lisible.
+$$
+\begin{aligned}
+\lambda_0^*&=a_0\,10^{G_{\rm dB}(4)/20}\\
+&\simeq0{,}50\times10^{-3{,}4/20}\ \mathrm m\simeq\boxed{0{,}34\ \mathrm m.}
+\end{aligned}
+$$
 
 **4.4 — Vérification du dimensionnement du vérin et du groupe hydraulique**
 
@@ -333,9 +363,14 @@ On isole le volet. Son inertie et son poids sont négligés ; le pivot parfait e
 
 $$0=F_VV_V+P_{e\to7/0}.$$
 
-La loi en $V_V^3$ compatible avec les données numériques de 4.4 est $|P_{e\to7/0}|=\rho K V_V^3/2$. Ainsi,
+La partie 4.4 donne $P_{e\to7/0}=-\rho K V_V^3/2$. Ainsi,
 
-$$\boxed{F_V=\frac{\rho K V_V^2}{2}=\frac{6\,000}{2}=3\,000\ \mathrm N.}$$
+$$
+\begin{aligned}
+F_V&=\frac{\rho K V_V^2}{2}\\
+&=\frac{1\,000\times1{,}5\times2^2}{2}\ \mathrm N=\boxed{3\,000\ \mathrm N.}
+\end{aligned}
+$$
 
 ### Q25
 #### Solution
@@ -355,7 +390,13 @@ $$\boxed{F_{V,\max}=\eta_3\Delta P_{V,\max}S_V\simeq0{,}8\times 50\times10^5\tim
 
 La puissance mécanique à garantir est $s|P_{e\to7/0}|_{\max}$ avec $s=4$. Les rendements en cascade se multiplient. Il faut fournir à l'entrée du groupe
 
-$$\boxed{P_{\rm élec,réelle}=\frac{s|P_{e\to7/0}|_{\max}}{\eta_1\eta_2\eta_3}=\frac{4\times6}{0{,}75\times0{,}5\times0{,}8}=80\ \mathrm{kW}.}$$
+$$
+\begin{aligned}
+P_{\text{élec, réelle}}&=\frac{s|P_{e\to7/0}|_{\max}}{\eta_1\eta_2\eta_3}\\
+&=\frac{4\times6}{0{,}75\times0{,}5\times0{,}8}\ \mathrm{kW}
+ =\boxed{80\ \mathrm{kW}.}
+\end{aligned}
+$$
 
 **Le groupe de $90\ \mathrm{kW}$ convient**, avec $10\ \mathrm{kW}$ de puissance électrique disponible au-delà du besoin calculé.
 

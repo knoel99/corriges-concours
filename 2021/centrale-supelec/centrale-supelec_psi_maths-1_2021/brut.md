@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comporte 35 questions, pour une durée de 4 heures, calculatrice autorisée. La partie I compare deux marches aléatoires dont les comportements à long terme diffèrent. La partie II établit la convergence des puissances d’une matrice stochastique à coefficients strictement positifs. La partie III applique ce résultat au classement des pages du web et compare deux algorithmes de calcul d’une puissance matricielle.
@@ -24,7 +26,7 @@ $$\boxed{\sum_{i=1}^n p_i^{(k)}=1}$$
 ### Q2
 #### Solution
 
-Pour atteindre $j$ à l’étape $k+1$ depuis $i$, il faut être en $i$ à l’étape $k$, puis effectuer la transition de probabilité $t_{ij}$. La formule des probabilités totales donne
+Les événements $\{X_k=i\}$ forment un système complet d’événements d’après Q1. Si $p_i^{(k)}>0$, la probabilité conditionnelle d’atteindre $j$ à l’étape suivante sachant que le point est en $i$ vaut $t_{ij}$. Si $p_i^{(k)}=0$, le terme correspondant est nul. La formule des probabilités totales donne
 
 $$p_j^{(k+1)}=\sum_{i=1}^n p_i^{(k)}t_{ij}.$$
 

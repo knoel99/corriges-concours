@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures, sans calculatrice. Ses 23 questions se répartissent en trois parties indépendantes : interroger une base de randonnées puis exploiter un relevé GPS (Q1 à Q9), simuler un mouvement brownien par la méthode d’Euler (Q10 à Q12), enfin construire des chemins auto-évitants sur une grille carrée (Q13 à Q23).
@@ -263,7 +265,7 @@ $$\boxed{T(n)=\Theta(n^2)}$$
 
 En abscisse figure la longueur demandée $n$, de 1 à 350. En ordonnée figure **la fréquence d’échec** : le nombre d’appels renvoyant `None`, divisé par 10 000, pour cette longueur.
 
-La probabilité d’échec est nulle jusqu’à $n=7$ inclus et ne peut que croître au sens large : atteindre $n+1$ pas exige d’avoir atteint $n$ pas. Les fréquences mesurées peuvent fluctuer. La tendance attendue est une proportion d’échecs élevée pour les longues marches : lorsque cette proportion est proche de 1, il faut recommencer de nombreuses fois pour obtenir un seul chemin. **La construction gloutonne est mal adaptée aux grandes longueurs.**
+La probabilité d’échec est nulle jusqu’à $n=7$ inclus et ne peut que croître au sens large : atteindre $n+1$ pas exige d’avoir atteint $n$ pas. Les fréquences mesurées peuvent fluctuer. Sur le graphique, la fréquence d’échec augmente globalement, atteint environ $0{,}8$ vers 100 pas et est proche de 1 vers 250 pas. Lorsque cette proportion est proche de 1, il faut généralement recommencer de nombreuses fois pour obtenir un seul chemin. **La construction gloutonne est mal adaptée aux grandes longueurs.**
 
 ### Q18
 #### Solution

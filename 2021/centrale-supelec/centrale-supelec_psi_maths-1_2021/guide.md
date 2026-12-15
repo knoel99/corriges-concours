@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème pose une question de convergence : **si l’on suit au hasard les arêtes d’un graphe, finit-on par oublier le sommet de départ ?** Pour le classement des pages du web, la question est décisive : un score obtenu après une longue navigation ne doit pas dépendre de la première page visitée.
@@ -39,7 +41,9 @@ $$\boxed{\sum_{i=1}^n p_i^{(k)}=1}$$
 
 #### Solution
 
-L’événement $\{X_{k+1}=j\}$ est la réunion disjointe des événements « être en $i$ au rang $k$ et passer en $j$ ». La probabilité de chacun est $p_i^{(k)}t_{ij}$ par la règle de déplacement ; si la probabilité d’être en $i$ est nulle, ce terme est nul. On en déduit
+D’après Q1, les événements $\{X_k=i\}$ forment un système complet d’événements. L’événement $\{X_{k+1}=j\}$ est la réunion disjointe des événements « être en $i$ au rang $k$ et passer en $j$ ».
+
+La probabilité de chacun est $p_i^{(k)}t_{ij}$ par la règle de déplacement. Si la probabilité d’être en $i$ est nulle, ce terme est nul. La formule des probabilités totales donne
 
 $$p_j^{(k+1)}=\sum_{i=1}^n p_i^{(k)}t_{ij}.$$
 
@@ -147,7 +151,7 @@ On peut même lire la vitesse dans Q7 : en notant $U=(1/4,1/4,1/4,1/4)$, on trou
 
 #### Solution
 
-Les traits de la figure 2 ne sont pas restitués dans l’extraction. La lecture géométrique utilisée ici est celle du squelette de la pyramide tronquée : le carré extérieur est numéroté $1,2,3,4$ dans l’ordre, le carré intérieur $5,6,7,8$ dans le même ordre. Les liaisons entre les deux bases joignent les sommets correspondants. La marche vers chacun des sommets reliés parcourt ces arêtes dans les deux sens.
+La figure 2 montre deux carrés. Le carré extérieur est numéroté $1,2,3,4$ dans l’ordre, le carré intérieur $5,6,7,8$ dans le même ordre. Les liaisons entre les deux bases joignent les sommets correspondants. Les flèches aux deux extrémités des traits indiquent que chaque liaison se parcourt dans les deux sens.
 
 Dans une même base, chaque sommet a pour voisins le précédent et le suivant dans l’ordre cyclique. Le tableau des voisinages internes est
 
@@ -332,7 +336,9 @@ Il faut donc $\operatorname{Re}(\lambda)\ge 1$. Sur le cercle unité, seul $\lam
 
 #### Solution
 
-Soit $Mu=u$ et soit $h$ tel que $u_h=\min_i u_i$. La coordonnée $u_h$ est la moyenne des $u_i$ avec les poids de la ligne $h$. En utilisant la somme des poids, on écrit cette égalité sous la forme
+Soit $u\in\mathbb R^n$ tel que $Mu=u$. Choisissons $h$ tel que $u_h=\min_i u_i$.
+
+La coordonnée $u_h$ est la moyenne des $u_i$ avec les poids de la ligne $h$. En utilisant la somme des poids, on écrit cette égalité sous la forme
 
 $$0=\sum_i m_{hi}(u_i-u_h).$$
 
@@ -345,7 +351,7 @@ $$\boxed{\ker(M-I_n)=\mathbb R\mathbf{1}_n}$$
 La dimension demandée est **$1$**.
 
 > [!PIEGE]
-> Si certains poids étaient nuls, la somme ne renseignerait pas sur les composantes correspondantes. Par exemple, l’identité a une diagonale strictement positive, mais fixe tous les vecteurs.
+> Si certains poids étaient nuls, la somme ne renseignerait pas sur les composantes correspondantes. Pour $n\ge 2$, l’identité illustre ce cas. Sa diagonale est strictement positive, ses coefficients hors diagonale sont nuls et elle fixe tous les vecteurs.
 
 ### Q20
 > [!INDICATION]
@@ -409,7 +415,7 @@ Aucun terme n’est négatif. Celui de rang $j_1$ utilise l’ancien minimum et 
 
 $$\boxed{c_k-c_{k+1}\ge m_{i_1j_1}(c_k-a_k)}$$
 
-Le minimum avance parce que l’ancienne valeur maximale participe à sa moyenne ; le maximum recule parce que l’ancienne valeur minimale participe à la sienne.
+Si $c_k>a_k$, le minimum augmente strictement parce que l’ancienne valeur maximale participe à sa moyenne, et le maximum diminue strictement parce que l’ancienne valeur minimale participe à la sienne. Si $c_k=a_k$, les deux bornes restent fixes d’après Q21.
 
 ### Q24
 > [!INDICATION]
@@ -629,10 +635,10 @@ Si le chiffre retiré est $1$, l’exposant de cet appel est impair et il faut c
 
 $$\boxed{N_2(k)=p+s_2(k)-1}$$
 
-| Pour $2^p\le k<2^{p+1}$ | Meilleur cas : $k=2^p$ | Pire cas : $k=2^{p+1}-1$ |
-|---|---:|---:|
-| `puissance1` | $2^p$ appels | $2^{p+1}-1$ appels |
-| `puissance2` | $p$ appels | $2p$ appels |
+Pour les exposants tels que $2^p\le k<2^{p+1}$, les deux fonctions atteignent leurs extrêmes aux mêmes exposants.
+
+- **Meilleur cas, $k=2^p$.** On compte $2^p$ appels pour `puissance1` et $p$ pour `puissance2`.
+- **Pire cas, $k=2^{p+1}-1$.** On compte $2^{p+1}-1$ appels pour `puissance1` et $2p$ pour `puissance2`.
 
 Par exemple, $13$ s’écrit $1101$ en base deux. L’exposant suit les valeurs $13,6,3,1$ : trois carrés, et deux produits supplémentaires pour $13$ et $3$, soit cinq appels. On retrouve le coût logarithmique pour la méthode rapide, contre un coût linéaire en $k$ pour la méthode naïve, en comptant les produits matriciels.
 
@@ -645,4 +651,4 @@ Par exemple, $13$ s’écrit $1101$ en base deux. L’exposant suit les valeurs 
 - **Pour les matrices stochastiques**, la colonne des uns teste la conservation de la masse. Une composante de module maximal localise les valeurs propres ; une composante réelle minimale permet d’exploiter le cas d’égalité dans une moyenne.
 - **Pour une convergence de puissances**, suivre une colonne à la fois. L’emboîtement encadre toutes ses entrées ; la stricte positivité fournit un poids minimal, qui réduit l’écart entre les deux bornes. L’indépendance vis-à-vis de la loi initiale se lit ensuite sur l’égalité des lignes limites.
 - **Pour PageRank**, séparer le suivi d’un lien, le maintien faute de lien et le saut uniforme. Cette séparation donne à la fois la bonne probabilité de sortie et la bonne équation de pertinence aux pages sans liens sortants.
-- **Pour le calcul rapide**, associer à chaque division de l’exposant un carré de matrice, puis à chaque bit impair traité un produit supplémentaire. Les cas de base déterminent les constantes du décompte exact.
+- **Pour le calcul rapide**, associer à chaque division de l’exposant un carré de matrice. Chaque chiffre binaire égal à $1$ retiré par la division entraîne un produit supplémentaire. Les cas de base déterminent les constantes du décompte exact.

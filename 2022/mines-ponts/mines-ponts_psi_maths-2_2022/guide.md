@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment lire sur une matrice réelle le comportement en temps long de toutes les solutions de $X'=MX$ ? L'épreuve, d'une durée de 3 heures sans calculatrice, traite cette question pour les matrices **semi-simples**, c'est-à-dire diagonalisables sur $\mathbb C$. Les valeurs propres peuvent ne pas être réelles alors que l'on cherche à contrôler la norme de vecteurs réels : le passage d'une base complexe à une base réelle est donc une étape essentielle.
@@ -75,7 +77,7 @@ $$\begin{aligned}
 V&=U+iW,\\
 \overline V&=U-iW.
 \end{aligned}$$
-Ainsi $U,W$ engendrent $\mathbb C^2$ sur $\mathbb C$ ; ils sont en particulier indépendants sur $\mathbb R$. Ce sont bien deux vecteurs d'une base de $\mathbb R^2$.
+Ainsi $U,W$ engendrent $\mathbb C^2$ sur $\mathbb C$. Ils sont en particulier indépendants sur $\mathbb R$. Ce sont bien deux vecteurs d'une base de $\mathbb R^2$.
 
 Dans le produit $(a+ib)(U+iW)$, la partie réelle est $aU-bW$ et la partie imaginaire est $bU+aW$. Ce sont respectivement $MU$ et $MW$. Pour la matrice de passage $R$ de colonnes $U,W$, on obtient donc
 $$R^{-1}MR=\begin{pmatrix}a&b\\-b&a\end{pmatrix}.$$
@@ -103,7 +105,9 @@ Ainsi **les deux possibilités du sujet décrivent exactement les matrices semi-
 
 Soit $T$ presque diagonale. Les axes de son bloc diagonal réel fournissent déjà des vecteurs propres. Sur chacun des plans restants, le bloc $M(a_j,b_j)$ a pour polynôme caractéristique
 $$\chi_{M(a_j,b_j)}(X)=(X-a_j)^2+b_j^2.$$
-Ses racines sont distinctes puisque $b_j\ne0$, d'où une base propre complexe du plan complexifié. On prolonge par zéro les vecteurs de chaque base sur les autres blocs. Les espaces de coordonnées étant en somme directe, la réunion est une base propre de $\mathbb C^n$, même si deux blocs ont des valeurs propres en commun.
+Ses racines $a_j\pm ib_j$ sont distinctes puisque $b_j\ne0$. Par multiplication directe, $(1,\pm i)^{\mathsf T}$ est un vecteur propre pour $a_j\pm ib_j$, avec le même choix de signe. Ces vecteurs forment une base propre complexe du bloc.
+
+On prolonge par zéro les vecteurs de chaque base sur les autres blocs. Les espaces de coordonnées étant en somme directe, la réunion est une base propre de $\mathbb C^n$, même si deux blocs ont des valeurs propres en commun.
 
 La similitude entre $N$ et $T$ transporte cette base propre à $N$. **$N$ est semi-simple.**
 
@@ -119,14 +123,16 @@ La similitude entre $N$ et $T$ transporte cette base propre à $N$. **$N$ est se
 
 #### Solution
 
-Comme $\chi_N$ est unitaire à coefficients réels, sa factorisation sur $\mathbb C$ est inchangée lorsqu'on conjugue toutes les racines. Les racines réelles distinctes seront notées $\rho_i$, de multiplicités $m_i$. Dans chaque paire non réelle, choisissons $\mu_j=a_j+ib_j$ avec $b_j>0$ ; notons $d_j$ sa multiplicité, qui est aussi celle de $\overline{\mu_j}$. Alors
+Comme $\chi_N$ est unitaire à coefficients réels, sa factorisation sur $\mathbb C$ est inchangée lorsqu'on conjugue toutes les racines. Les $s$ racines réelles distinctes sont notées $\rho_1,\ldots,\rho_s$, de multiplicités $m_1,\ldots,m_s$.
+
+Notons $h$ le nombre de paires distinctes de racines non réelles conjuguées. Dans chaque paire, choisissons $\mu_j=a_j+ib_j$ avec $b_j>0$. Sa multiplicité $d_j$ est aussi celle de $\overline{\mu_j}$. Alors
 $$\chi_N(X)=\prod_{i=1}^{s}(X-\rho_i)^{m_i}
 \prod_{j=1}^{h}\big[(X-\mu_j)^{d_j}(X-\overline{\mu_j})^{d_j}\big].$$
 Un produit est vide s'il n'existe pas de racine du type correspondant. La somme des multiplicités vaut $n$.
 
 Supposons maintenant $N$ semi-simple. La somme directe de ses espaces propres complexes est $\mathbb C^n$, et la dimension de chacun est la multiplicité de la valeur propre correspondante.
 
-- **Pour $\rho_i$ réelle**, prenons une base réelle de son espace propre réel. Si $Z=U+iW$ est propre sur $\mathbb C$ pour $\rho_i$, les deux vecteurs $U,W$ vérifient la même équation réelle. Notre famille engendre donc l'espace propre complexe. Elle y est aussi libre : dans une relation complexe entre ses vecteurs réels, la partie réelle et la partie imaginaire sont deux relations réelles. Elle fournit ainsi $m_i$ vecteurs de base.
+- **Pour $\rho_i$ réelle**, prenons une base réelle de son espace propre réel. Si $Z=U+iW$ est un vecteur propre complexe pour $\rho_i$, les deux vecteurs $U,W$ vérifient la même équation réelle. Notre famille engendre donc l'espace propre complexe. Elle y est aussi libre : dans une relation complexe entre ses vecteurs réels, la partie réelle et la partie imaginaire sont deux relations réelles. Elle fournit ainsi $m_i$ vecteurs de base.
 - **Pour $\mu_j$ non réelle**, choisissons une base $(V_{j,1},\ldots,V_{j,d_j})$ de l'espace propre de $\mu_j$. La conjugaison envoie cette base sur une base de l'espace propre de $\overline{\mu_j}$, car elle échange les deux espaces et est sa propre inverse.
 
 Nous avons pour l'instant une base propre complexe complète. Dans celle-ci, à chaque couple $V,\overline V$, substituons les vecteurs
@@ -151,7 +157,9 @@ Pour qu'un sous-espace $G$ soit un supplémentaire de $F$, deux vérifications s
 
 #### Solution
 
-Si $F$ contenait tous les $v_k$, il contiendrait leurs combinaisons linéaires, donc tout $E$. Comme $F$ est propre, il existe $k$ tel que $v_k\notin F$. Si $c v_k\in F$ avec $c\ne0$, la multiplication par $1/c$ donnerait $v_k\in F$. Ainsi
+Si $F$ contenait tous les $v_k$, il contiendrait leurs combinaisons linéaires, donc tout $E$. Comme $F$ est propre, il existe $k$ tel que $v_k\notin F$.
+
+Si $c v_k\in F$ avec $c\ne0$, on peut diviser par $c$. On obtiendrait alors $v_k\in F$. Ainsi
 $$F\cap\mathbb C v_k=\{0\}.$$
 **La somme est directe**, sans que l'on prétende encore qu'elle vaut $E$.
 
@@ -180,7 +188,7 @@ Soit $H\in\mathcal A$ de dimension $r$. S'il manque des vecteurs à $F+H$, il ma
 $$H'=H+\mathbb C v_k.$$
 La somme est directe puisque $v_k\notin H$. Ses deux termes sont stables par $u$, donc $H'$ l'est également.
 
-Il reste l'intersection. Pour $f\in F\cap H'$, écrivons $f=h+c v_k$. Si $c\ne0$, alors $v_k=(f-h)/c$ appartient à $F+H$, contrairement au choix de $v_k$. Ainsi $c=0$ ; mais alors $f\in F\cap H$, donc $f=0$.
+Il reste l'intersection. Pour $f\in F\cap H'$, écrivons $f=h+c v_k$. Si $c\ne0$, alors $v_k=(f-h)/c$ appartient à $F+H$, ce qui contredit le choix du vecteur. Ainsi $c=0$. On en déduit que $f\in F\cap H$, donc $f=0$.
 
 Nous avons construit un élément de $\mathcal A$ de dimension $r+1$, ce qui contredit Q8. Donc $F+H=E$. **Le supplémentaire stable cherché est $G=H$.**
 
@@ -200,7 +208,7 @@ Notons $S$ la somme des espaces propres. Si $u$ n'est pas diagonalisable, les ve
 
 L'hypothèse fournit un supplémentaire stable de $H$. Il est de dimension un : écrivons-le $\mathbb C v$, avec $v\ne0$. Sa stabilité donne $u(v)=\lambda v$ pour un certain scalaire $\lambda$. Ce générateur est donc propre et appartient à $S$. On aurait ainsi $v\in H$, alors que $\mathbb C v$ est un supplémentaire de $H$. La contradiction prouve la diagonalisabilité.
 
-Inversement, Q9 a traité tous les sous-espaces propres non nuls au sens de l'inclusion, sans exiger qu'ils soient stables. Pour $F=\{0\}$, on prend $G=E$ ; pour $F=E$, on prend $G=\{0\}$. En identifiant une matrice à son endomorphisme de $\mathbb C^n$, on conclut :
+Inversement, Q9 s'applique à tout sous-espace $F$ strictement compris entre le sous-espace nul et $E$. Pour $F=\{0\}$, on prend $G=E$. Pour $F=E$, on prend $G=\{0\}$. En identifiant une matrice à son endomorphisme de $\mathbb C^n$, on obtient la caractérisation suivante.
 
 **La diagonalisabilité sur $\mathbb C$ équivaut à l'existence, pour tout sous-espace, d'un supplémentaire stable.**
 
@@ -256,7 +264,7 @@ Le coefficient de $X$ est positif grâce au signe de $a$ ; le terme constant est
 Les couples $(1,2)$ et $(2,1)$ fournissent le même facteur, tandis que les couples diagonaux comptent eux aussi. On a
 $$Q(X)=(X-2z_1)(X-z_1-z_2)^2(X-2z_2).$$
 
-- Si les deux racines de $P$ sont réelles, $2z_1$ et $2z_2$ sont des racines réelles de $Q$. Par Q11, elles sont strictement négatives. Les deux racines de $P$ le sont donc aussi, y compris dans le cas d'une racine double.
+- Si les deux racines de $P$ sont réelles, leurs doubles $2z_1$ et $2z_2$ sont des racines réelles du polynôme auxiliaire. Par Q11 appliquée à $Q$, elles sont strictement négatives. Les deux racines de $P$ le sont donc aussi, y compris dans le cas d'une racine double.
 - Si une racine n'est pas réelle, l'autre est sa conjuguée, puisque $P$ est réel de degré deux. La racine $z_1+z_2$ de $Q$ est alors réelle et vaut $2\Re z_1$. Elle est strictement négative par Q11, et les deux racines de $P$ ont la même partie réelle.
 
 **Oui, la positivité stricte des coefficients de $Q$ suffit ici à prouver que $P$ est de Hurwitz.**
@@ -267,7 +275,7 @@ $$Q(X)=(X-2z_1)(X-z_1-z_2)^2(X-2z_2).$$
 
 #### Solution
 
-Notons $p=\deg A$ et $q=\deg B$. Pour contribuer au coefficient de $X^k$, un terme $a_iX^i$ de $A$ doit rencontrer le terme de degré $k-i$ de $B$. Cela exige à la fois $0\le i\le p$ et $0\le k-i\le q$, d'où la formule
+Notons $p=\deg A$ et $q=\deg B$. Leurs coefficients sont notés $a_i$ et $b_j$. Une contribution au coefficient de $X^k$ s'obtient en multipliant un terme $a_iX^i$ par un terme de $B$. Ce dernier doit être de degré $k-i$. Cela exige à la fois $0\le i\le p$ et $0\le k-i\le q$, d'où la formule
 $$[X^k](AB)=\sum_{i=\max(0,k-q)}^{\min(p,k)}a_i b_{k-i},$$
 où $[X^k]$ désigne l'extraction du coefficient de degré $k$.
 
@@ -286,7 +294,7 @@ Pour $0\le k\le p$, on peut prendre $i=k$ et utiliser le terme constant de $B$. 
 
 Or $P$ et $Q$ sont réels par hypothèse et unitaires par leur définition. On peut donc factoriser chacun d'eux en produit d'irréductibles réels unitaires, sans facteur scalaire négatif devant le produit. Chaque irréductible est un diviseur, donc de Hurwitz par Q12. Q13 donne la positivité stricte de ses coefficients. En multipliant les facteurs un à un et en appliquant Q15 à chaque étape, on obtient la positivité stricte de tous les coefficients de $P$ et de $Q$.
 
-**Des coefficients au demi-plan.** Supposons maintenant cette positivité acquise. Pour tout indice $k$, le nombre $\overline{z_k}$ est une racine de $P$ puisque $P$ est réel. Choisissons un indice $l$ correspondant, éventuellement $l=k$ pour une racine réelle. La liste des racines de $Q$ contient donc le nombre réel
+**Des coefficients au demi-plan.** Supposons maintenant cette positivité acquise. Comme $P$ est réel, le conjugué $\overline{z_k}$ de chaque racine est encore une racine. Choisissons un indice $l$ correspondant, éventuellement $l=k$ pour une racine réelle. La liste des racines de $Q$ contient donc le nombre réel
 $$z_k+\overline{z_k}=2\Re z_k.$$
 Par Q11 appliquée à $Q$, ce nombre est strictement négatif. Ceci vaut pour tout $k$, donc **$P$ est de Hurwitz**. Dans ce dernier sens, seule la positivité des coefficients de $Q$ a été nécessaire.
 
@@ -303,7 +311,7 @@ La similitude transforme le système en équations sur des droites et des plans 
 
 #### Solution
 
-Prenons la convention $M=RTR^{-1}$. Si $X'=MX$, posons $Y=R^{-1}X$. La matrice $R^{-1}$ est constante, donc
+Prenons la convention $M=RTR^{-1}$. Si $X'=MX$, posons $Y=R^{-1}X$. La multiplication par $R^{-1}$ est une application linéaire fixe et commute avec la dérivation. On obtient
 $$\begin{aligned}
 Y'&=R^{-1}X'\\
 &=R^{-1}MRY\\
@@ -311,7 +319,7 @@ Y'&=R^{-1}X'\\
 \end{aligned}$$
 L'égalité $X=RY$ donne alors exactement les combinaisons demandées :
 $$x_i(t)=\sum_{j=1}^n r_{ij}y_j(t).$$
-Réciproquement, pour toute solution $Y$ de $Y'=TY$, la dérivée de $RY$ vaut $RTY=MRY$. On dispose ainsi d'une **bijection entre les ensembles de solutions**, avec correspondance des conditions initiales par la même matrice.
+Réciproquement, si $Y'=TY$, la dérivée de $RY$ vaut $RTY=MRY$. On dispose ainsi d'une **bijection entre les ensembles de solutions**, avec correspondance des conditions initiales par la même matrice.
 
 ### Q18
 > [!INDICATION]
@@ -345,14 +353,14 @@ Le signe moins est dans l'angle de la rotation ; il n'affecte pas le facteur de 
 $$J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.$$
 Le bloc de Q2 est $2I_2+3J$. Dans les coordonnées $Y=Q^{-1}X$, la formule que l'on vient d'obtenir s'écrit
 $$Y(t)=e^{2t}\bigl(\cos(3t)I_2+\sin(3t)J\bigr)Y(0).$$
-Pour revenir à $X$, on multiplie à gauche par $Q$ et on remplace $Y(0)$ par $Q^{-1}X(0)$. La relation de similitude en Q2 donne $QJQ^{-1}=(B-2I_2)/3$. Par conséquent,
+Pour revenir à $X$, on multiplie à gauche par $Q$. La condition initiale dans la base du bloc est $Y(0)=Q^{-1}X(0)$. La relation de similitude en Q2 donne $QJQ^{-1}=(B-2I_2)/3$. Par conséquent,
 $$X(t)=e^{2t}\left(\cos(3t)I_2+\frac{\sin(3t)}3(B-2I_2)\right)X(0).$$
 Explicitement, notons $(x_0,y_0)$ la condition initiale, $c_t=\cos(3t)$ et $s_t=\sin(3t)$. Les coordonnées dans la base d'origine sont
 $$\begin{aligned}
 x(t)&=e^{2t}\left(x_0c_t+\frac{x_0+2y_0}{3}s_t\right),\\
 y(t)&=e^{2t}\left(y_0c_t-\frac{5x_0+y_0}{3}s_t\right).
 \end{aligned}$$
-À $t=0$, on retrouve bien $(x_0,y_0)$, et les dérivées initiales sont $3x_0+2y_0$ et $-5x_0+y_0$.
+À $t=0$, on retrouve bien $(x_0,y_0)$. Les dérivées initiales sont $3x_0+2y_0$ et $-5x_0+y_0$.
 
 ### Q19
 > [!INDICATION]
@@ -360,7 +368,7 @@ y(t)&=e^{2t}\left(y_0c_t-\frac{5x_0+y_0}{3}s_t\right).
 
 #### Solution
 
-En dimension finie, tendre vers le vecteur nul revient à avoir toutes ses coordonnées de limite nulle. De plus, $X=RY$ entraîne que si $Y$ tend vers zéro, alors $X$ aussi ; utiliser $R^{-1}$ donne la réciproque. On peut donc étudier la limite dans la base la plus adaptée.
+En dimension finie, tendre vers le vecteur nul revient à avoir toutes ses coordonnées de limite nulle. De plus, la relation $X=RY$ montre que si $Y$ tend vers zéro, alors $X$ aussi. En appliquant $R^{-1}$, on obtient la réciproque. On peut donc étudier la limite dans la base la plus adaptée.
 
 **Valeurs propres réelles.** La matrice semi-simple est alors diagonalisable sur $\mathbb R$ par Q4. Chaque coordonnée propre évolue selon $y_j(t)=y_j(0)e^{\lambda_j t}$. Si toutes les valeurs propres sont strictement négatives, toutes les coordonnées tendent vers zéro. À l'inverse, une seule valeur propre positive ou nulle empêche cette propriété : il suffit de choisir une condition initiale non nulle sur sa droite propre.
 
@@ -404,7 +412,9 @@ Les constantes **$k=1$ et $\alpha=\beta$** conviennent quelle que soit la soluti
 
 **1. De $A_3$ à $A_2$ : utiliser le majorant.** Fixons une solution $\Phi$. Le nombre $k\|\Phi(0)\|$ est constant, tandis que $e^{-\alpha t}$ tend vers zéro pour $\alpha>0$. L'estimation $A_3$ entraîne donc que $\Phi(t)$ tend vers zéro. On obtient $A_2$.
 
-**2. De $A_2$ à $A_1$ : isoler chaque bloc.** Par semi-simplicité et Q6, écrivons $M=RTR^{-1}$ avec $T$ presque diagonale. Si toutes les solutions pour $M$ tendent vers zéro, il en va de même pour toutes les solutions pour $T$ : pour une telle solution $Y$, appliquer $A_2$ à $RY$ puis revenir à $Y$ au moyen de $R^{-1}$.
+Pour les deux implications suivantes, la semi-simplicité et Q6 permettent d'écrire $M=RTR^{-1}$ avec $T$ presque diagonale.
+
+**2. De $A_2$ à $A_1$ : isoler chaque bloc.** Prenons une solution $Y$ pour $T$. La solution $RY$ tend vers zéro par $A_2$. En appliquant $R^{-1}$, on obtient la convergence de $Y$ vers zéro.
 
 Les équations des blocs de $T$ sont indépendantes. Sur une droite correspondant à une valeur propre réelle $\rho$, on peut choisir la solution $e^{\rho t}$ et prendre zéro sur tous les autres blocs. Sa convergence vers zéro impose $\rho<0$. Sur un plan de bloc $M(a_j,b_j)$, on choisit un vecteur initial non nul, encore avec zéro ailleurs. Sa norme est multipliée par $e^{a_jt}$, d'après Q18, donc $a_j<0$. Ces droites et ces plans épuisent le spectre. Ainsi **toutes les racines de $\chi_M$ ont une partie réelle strictement négative** : c'est $A_1$.
 
@@ -422,7 +432,7 @@ Q20 s'applique à $T$.
 
 Il reste à transporter l'estimation. Pour une matrice réelle fixe $R=(r_{ij})$, l'inégalité de Cauchy-Schwarz appliquée à chaque ligne donne
 $$\|RY\|^2\le\left(\sum_{i,j}r_{ij}^2\right)\|Y\|^2.$$
-Notons $c_R$ la racine carrée de la somme entre parenthèses, et définissons de même $c_{R^{-1}}$. Si $\Phi$ est une solution pour $M$, alors $Y=R^{-1}\Phi$ est une solution pour $T$. Pour $t\ge0$,
+Notons $c_R$ la racine carrée de la somme entre parenthèses, et définissons de même $c_{R^{-1}}$. Si $\Phi$ est une solution pour $M$, alors $Y=R^{-1}\Phi$ résout le système transformé. Pour $t\ge0$,
 $$\begin{aligned}
 \|\Phi(t)\|&\le c_R\|Y(t)\|\\
 &\le c_R e^{-\beta t}\|Y(0)\|\\
@@ -438,7 +448,7 @@ $$\boxed{A_1\ \Longleftrightarrow\ A_2\ \Longleftrightarrow\ A_3.}$$
 
 - **Réduction réelle.** Pour une valeur propre non réelle, passer du couple $V,\overline V$ au couple $\Re V,\Im V$. Le premier prouve l'indépendance, le second donne les colonnes réelles du bloc.
 - **Supplémentaire stable.** Pour compléter un sous-espace, agrandir une somme directe à l'aide de droites propres. Pour prouver la réciproque, tester les hyperplans : le générateur de leur supplémentaire stable est nécessairement un vecteur propre.
-- **Critère polynomial.** Se rappeler pourquoi $Q$ contient $2\Re z$ parmi ses racines lorsque $z$ est racine du polynôme réel $P$. C'est cette observation, et non une règle générale sur les signes des coefficients de $P$, qui fournit le sens difficile du critère.
+- **Critère polynomial.** Soit $z$ une racine du polynôme réel $P$. Le point décisif du sens réciproque est que $2\Re z$ est une racine de $Q$.
 - **Stabilité différentielle.** Tester une condition initiale sur un seul bloc donne une condition nécessaire. Pour obtenir une estimation suffisante uniforme, sommer les inégalités sur les blocs, puis contrôler le changement de base aux deux extrémités de l'évolution.
 
 Pour reprendre le problème sans aide, deux exercices concentrent ses difficultés : reconstruire toute la base de Q6 en tenant compte des multiplicités, puis refaire Q21 en indiquant à chaque étape dans quelles coordonnées la norme est estimée.

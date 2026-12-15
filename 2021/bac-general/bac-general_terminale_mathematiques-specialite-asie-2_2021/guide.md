@@ -4,17 +4,19 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat traite les exercices 1, 2 et 3, puis choisit entre les options A et B. Chaque exercice vaut cinq points. Les deux options sont corrigées ici.
 
-Le QCM porte sur les limites, la convexité et les suites. Les exercices suivants enchaînent les calculs de projection et de volume, puis le dénombrement, l’espérance et la loi binomiale. L’option A compare une suite géométrique et une équation différentielle dans deux modèles de croissance. L’option B étudie la convergence d’une suite définie avec le logarithme.
+Le QCM porte sur les limites, la convexité et les suites. Les exercices suivants enchaînent les calculs de projection et de volume, puis le dénombrement, l’espérance et la loi binomiale. L’option A étudie successivement deux modèles de croissance du bambou, l’un défini par une récurrence et l’autre par une équation différentielle. L’option B étudie la convergence d’une suite définie avec le logarithme.
 
 Les premières questions des exercices 2 et 3 sont rapides. La projection et l’étude de la suite en B mobilisent plusieurs résultats successifs. Prévoir 55 minutes par exercice laisse 20 minutes pour la relecture.
 
 ## Exercice 1 — QCM
 
-Sur la copie, les lettres choisies suffisent.
+L’énoncé demande d’indiquer le numéro de chaque question et la lettre choisie, sans justification. La question 5 présente une anomalie.
 
 ### Q1
 
@@ -688,10 +690,15 @@ $$
 
 Comme $\ln(1)=0$, le minimum vaut $2$. La limite à droite de $1$ a été calculée en Q1. La limite en $+\infty$ est admise dans l’énoncé. Le tableau est donc
 
-| $x$ | $1$ | | $2$ | | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| $f'(x)$ | | $-$ | $0$ | $+$ | |
-| $f$ | $+\infty$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & 2 & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & +\infty & \searrow & 2 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q2.c
 

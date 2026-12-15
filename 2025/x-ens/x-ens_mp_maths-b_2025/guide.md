@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment choisir les nœuds d’interpolation d’une fonction absolument monotone sur $[-1,1]$ pour que l’interpolant vérifie une propriété de positivité sur la sphère ? Les **21 questions** du problème conduisent à construire l’interpolant un nœud à la fois. L’ordre dans lequel on introduit les nœuds sera décisif.
@@ -278,7 +280,7 @@ Pour $R\in\mathbb R_{m-1}[X]$, on en déduit $\langle R,q_m\rangle_j=0$ par orth
 
 ### Q9
 > [!INDICATION]
-> **9a.** Développer la différence dans la base de Q8. Dans un produit scalaire intégral, le facteur $X$ peut passer d’un argument à l’autre.
+> **9a.** Développer la différence dans la base de Q8. Dans la formule intégrale de $\langle\cdot,\cdot\rangle_j$, le facteur $X$ peut passer d’un argument à l’autre.
 
 > [!INDICATION]
 > **9b et 9c.** Isoler la coordonnée selon $q_{i-2}$. Comparer ensuite $Xq_{i-2}$ et $q_{i-1}$ en commençant par leur terme dominant.
@@ -744,7 +746,7 @@ Ce poids continu s’annule aux deux extrémités mais reste strictement positif
 
 **Conductivité des facteurs.** Pour tout $r\in{]-1,1[}$, le polynôme $X-r$ est $N$-conductif. En effet, l’interpolant $H(f,X-r)$ est la constante $f(r)\ge 0$. Pour une famille de $k$ points, notons $\mathbf 1$ la colonne de taille $k$ dont chaque composante vaut un. La matrice obtenue est $f(r)\mathbf 1\mathbf 1^T$, positive par 18a.
 
-**Ordre des facteurs.** Les racines sont numérotées par ordre décroissant. Les produits $P_j$ pour lesquels nous connaissons le type positif rassemblent les plus petites racines. On commence donc avec $P_{n-1}=X-r_n$, qui est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, il est aussi de type positif. Q20 appliquée au couple $(P_j,X-r_j)$ montre que
+**Ordre des facteurs.** Les racines sont numérotées par ordre décroissant. Les produits $P_j$ pour lesquels nous connaissons le type positif rassemblent les plus petites racines. On commence donc avec $P_{n-1}=X-r_n$, qui est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
 
 $$P_{j-1}=P_j\cdot(X-r_j)$$
 
@@ -764,7 +766,7 @@ $$\boxed{\left(H\left(f,\prod_{\ell=1}^n(X-r_\ell)\right)(x_i\cdot x_j)\right)_{
 **Trois raisonnements à savoir refaire.**
 
 - **Compter avec les multiplicités.** Retrouver la formule du reste de Q5 avec un seul nœud de multiplicité $d$. On retrouve le reste de Taylor avec un point intermédiaire. Avec $d$ nœuds simples, on retrouve le reste de l’interpolation de Lagrange.
-- **Déplacer le facteur $X$.** En Q9, ce déplacement fait disparaître les coordonnées de faible indice. En Q17, il abaisse le degré du monôme contre lequel on intègre. Ces deux arguments utilisent la même symétrie du produit scalaire.
+- **Déplacer le facteur $X$.** En Q9, ce déplacement fait disparaître les coordonnées de faible indice. En Q17, il abaisse le degré du monôme contre lequel on intègre. Dans les deux cas, la formule intégrale permet de placer le facteur $X$ dans l’un ou l’autre des arguments.
 - **Choisir l’ordre de la récurrence.** Pour Q17d, on fait croître le degré en gardant tous les paramètres disponibles. Pour Q21, on fait décroître l’indice du produit afin que le premier facteur de Q20 vérifie les deux hypothèses exigées.
 
 **Pour se vérifier.** Refaire Q13 en degré deux. Le produit complet est le dernier vecteur de la base. Pour le facteur $X-r_2$, la coordonnée selon $a_0$ est strictement positive. Celle selon $a_1$ vaut un. Cette différence explique pourquoi la positivité au sens large est exactement celle dont on a besoin à la fin du problème.

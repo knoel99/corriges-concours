@@ -1,8 +1,10 @@
-# Personnels de direction Interne — sujet de l preuve crite du concours interne de personnels de direction de 2022 474536 2022 · Corrigé guidé
+# Concours interne de recrutement des personnels de direction — Épreuve écrite d’admissibilité 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -49,7 +51,7 @@ En 2019, 77 % des candidats réussissent le DNB, avec une valeur ajoutée acadé
 
 L’accès de la troisième au DNB présente une valeur ajoutée académique de +2 points en 2020, tandis que le taux d’accès de la sixième à la troisième est passé de 80 % en 2016 à 72 % en 2020. Il faut examiner la part des mobilités et celle des ruptures de parcours. Après la troisième, 4,2 % redoublent, contre 2,3 % dans l’académie. Les passages en seconde professionnelle sont plus fréquents (26,3 % contre 21,1 %). À quels moments la difficulté est-elle repérée et traitée ? Comment les bilans d’acquis éclairent-ils les aides, les vœux et les décisions d’orientation (doc. 1 et 3) ?
 
-Les relations avec les professeurs sont jugées bonnes ou très bonnes par 76,6 % des élèves répondants, contre 87 % dans la référence nationale. En quatrième, environ 65 % jugent leurs résultats justes. Les parts affichées pour l’ensemble du collège à cette question totalisent 104,5 %. Nous en demanderons le recalcul sur les effectifs répondants. Parmi les personnels répondants, 62,3 % se disent peu ou pas du tout satisfaits du climat scolaire. L’audit relève des écarts d’attendus et des difficultés de concertation. Les élèves connaissent-ils les critères avant l’épreuve et savent-ils quoi retravailler après le retour de leur copie (doc. 2 et 4) ?
+Les relations avec les professeurs sont jugées bonnes ou très bonnes par 76,6 % des élèves répondants, contre 87 % dans la référence nationale. En quatrième, environ 65 % jugent leurs résultats justes, contre au moins 74 % dans chacun des trois autres niveaux. Les parts affichées pour l’ensemble du collège à cette question totalisent 104,5 %. Si les deux parts négatives sont exactes, la part favorable serait de 74,9 % au lieu des 79,4 % affichés. Nous en demanderons la vérification à partir des effectifs de répondants. Parmi les personnels répondants, 62,3 % se disent peu ou pas du tout satisfaits du climat scolaire. L’audit relève des écarts d’attendus et des difficultés de concertation. Les élèves connaissent-ils les critères avant l’épreuve et savent-ils quoi retravailler après le retour de leur copie (doc. 2 et 4) ?
 
 **Trois axes de travail**
 

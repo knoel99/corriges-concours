@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Flexion et flambage de systèmes mécaniques** est une épreuve de quatre heures sans calculatrice. Les 45 questions se répartissent en trois parties largement indépendantes. La chaîne d’aimants (Q1 à Q25) et la lame encastrée (Q26 à Q38) fléchissent sous leur poids. Le verre (Q39 à Q45) vibre autour d’une forme déjà courbe. Dans chaque cas, le terme quadratique de l’énergie potentielle détermine le rappel et, avec l’énergie cinétique, la pulsation.
@@ -27,14 +29,16 @@ $$\boxed{r=C\sin^2\theta}.$$
 Le tracé est symétrique de part et d’autre de $Oz$. Les lignes **sortent du côté nord** de la bille, s’écartent de l’axe, traversent le plan équatorial vers le bas à la distance $C$, puis **rentrent du côté sud**. En effet, $B_\theta$ est positif pour $0<\theta<\pi$. Sur les deux demi-axes, le champ pointe vers $+z$.
 
 ```text
-                  z
-                  ↑
-           ↖      ↑      ↗
-       ↖      ↖   N   ↗      ↗
-     ↓       ↓   (↑)   ↓       ↓     → y
-       ↘      ↘   S   ↙      ↙
-           ↗      ↑      ↖
-                  ↑
+                    ↑ z
+                    ↑
+        ╭────←────╮   ╭────→────╮
+     ╭──╯         ╰─N─╯         ╰──╮
+     │             (↑)             │
+     ↓───────────── O ─────────────↓──→ y
+     │             ( )             │
+     ╰──╮         ╭─S─╮         ╭──╯
+        ╰────→────╯   ╰────←────╯
+                    ↑
 ```
 
 ### Q2
@@ -77,7 +81,9 @@ Avec les données de l’énoncé, cela donne **$9{,}4\times10^{-2}\ \mathrm T$*
 
 #### Solution
 
-Posons $a=D/2$. Sur la bille fixe, l’arc parcouru de $I_0$ au contact $I$ a pour longueur algébrique $a\theta$. Sur la bille mobile, la direction du contact a tourné de $\theta$ alors que le rayon matériel allant vers $I_1$ a tourné de $\theta_1$. Les arcs roulés se correspondent en sens opposés, d’où
+Posons $a=D/2$. Sur la bille fixe, l’arc parcouru de $I_0$ au contact $I$ a pour longueur algébrique $a\theta$.
+
+Sur la bille mobile, la direction du contact a tourné de $\theta$ alors que le rayon matériel allant vers $I_1$ a tourné de $\theta_1$. Le roulement sans glissement impose l’égalité des longueurs des arcs parcourus en sens opposés sur les deux billes. On obtient donc
 
 $$a\theta=a(\theta_1-\theta).$$
 
@@ -155,25 +161,26 @@ $$\boxed{E_{g1}=mgD(\cos\theta-1)}.$$
 
 #### Solution
 
-Les deux courbes sont paires. Le tableau donne leurs points remarquables et leur sens de variation sur les mêmes axes.
+Les deux courbes sont paires. Sur $[0,\pi]$, $E_B$ monte de zéro jusqu’à $K/2$ au milieu de l’intervalle, puis redescend à zéro. Sur ce même intervalle, $E_{g1}$ décroît de zéro à $-2mgD$ et vaut $-mgD$ au milieu.
 
-| $\theta$ | $-\pi$ | | $-\pi/2$ | | $0$ | | $\pi/2$ | | $\pi$ |
-|---|---|---|---|---|---|---|---|---|---|
-| $E_B$ | $0$ | ↗ | $K/2$ | ↘ | $0$ | ↗ | $K/2$ | ↘ | $0$ |
-| $E_{g1}$ | $-2mgD$ | ↗ | $-mgD$ | ↗ | $0$ | ↘ | $-mgD$ | ↘ | $-2mgD$ |
+Les deux courbes se rejoignent avec une **tangente horizontale en $\theta=0$**. Elles ont aussi une tangente horizontale en $\theta=\pm\pi$. Les deux maxima de $E_B$ en $\theta=\pm\pi/2$ ont eux aussi une tangente horizontale.
 
 ```text
-    Énergie
-       ↑
-   K/2 │       ╭───╮               ╭───╮       EB
-       │    ╭──╯   ╰──╮         ╭──╯   ╰──╮
-       │  ╭─╯         ╰─╮     ╭─╯         ╰─╮
-     0 ├──●─────────────╰──●──╯─────────────●──→ θ
-       │              ╭────┴────╮
-  −mgD │          ╭───╯         ╰───╮          Eg1
-       │      ╭───╯                 ╰───╮
- −2mgD │  ●───╯                         ╰───●
-         −π      −π/2      0       π/2      π
+ Énergie ↑
+     K/2 │           •••••                   •••••            E_B
+         │         ••     •                 •     ••
+         │        •        ••             ••        •
+         │       •           •           •           •
+         │      •             •         •             •
+         │  ••••               •••• ••••               ••••
+       0 ├─●───────────────────────●───────────────────────●──→ θ
+         │                 ×××××××× ××××××××
+         │               ××                 ××
+    −mgD │            ×××                     ×××             E_g1
+         │         ×××                           ×××
+         │      ×××                                 ×××
+   −2mgD │ ×××××                                       ×××××
+           −π        −π/2          0          π/2          π
 ```
 
 Les hauteurs sont schématiques. Le magnétisme favorise les deux alignements verticaux. La pesanteur favorise la position basse et déstabilise la position haute. **La stabilité en haut dépend donc des courbures des deux courbes à l’origine.**
@@ -226,7 +233,9 @@ C’est un oscillateur harmonique de pulsation
 
 $$\boxed{\omega_1=\sqrt{\frac{5g}{7D}(S-1)}}.$$
 
-Pour $S\gg1$, on peut remplacer $S-1$ par $S$. Avec $S$ pris égal à $10^2$ et $D=13\ \mathrm{mm}$, on trouve $\omega_1\simeq 2{,}3\times10^2\ \mathrm{rad\,s^{-1}}$. La fréquence $f_1=\omega_1/(2\pi)$ vaut donc
+Pour $S\gg1$, on peut remplacer $S-1$ par $S$.
+
+Avec $S\simeq 100$ et $D=13\ \mathrm{mm}$, on trouve $\omega_1\simeq 2{,}3\times10^2\ \mathrm{rad\,s^{-1}}$. La fréquence $f_1=\omega_1/(2\pi)$ vaut donc
 
 $$\boxed{f_1\simeq 37\ \mathrm{Hz}}.$$
 
@@ -248,7 +257,9 @@ Le champ dipolaire et l’énergie de couplage à orientations fixées décroiss
 
 #### Solution
 
-Notons $\beta_j$ l’inclinaison de la droite orientée $O_{j-1}O_j$ et $\varphi_j$ la rotation propre de la bille $j$, toutes deux depuis la verticale. Les deux angles fléchés de la figure 4, lus sur les prolongements des liaisons, donnent $\beta_1=\alpha$, puis $\beta_2=2\alpha$. Avec $H_\alpha$,
+Notons $\beta_j$ l’inclinaison de la droite orientée $O_{j-1}O_j$ par rapport à la verticale. Notons $\varphi_j$ la rotation de la bille $j$ depuis la configuration verticale.
+
+Les deux angles fléchés de la figure 4, lus sur les prolongements des liaisons, donnent $\beta_1=\alpha$, puis $\beta_2=2\alpha$. Avec $H_\alpha$,
 
 $$\beta_j=j\alpha.$$
 
@@ -314,7 +325,7 @@ Sans l’approximation intégrale, la somme des $n(n+1)(2n+1)$ vaut $N(N+1)^2(N+
 
 #### Solution
 
-Pour qu’il y ait un rappel linéaire, le coefficient de $\alpha^2$ dans $E_{BN}+E_{gN}$ doit être strictement positif. Avec Q19 et Q23, cette condition s’écrit
+L’énergie potentielle est paire en $\alpha$, donc sa dérivée s’annule dans la configuration verticale. Cette configuration est un minimum local à l’ordre deux si le coefficient de $\alpha^2$ dans $E_{BN}+E_{gN}$ est strictement positif. Avec Q19 et Q23, cette condition s’écrit
 
 $$N^4<12S\left\lceil\frac N2\right\rceil.$$
 
@@ -322,7 +333,7 @@ Pour conserver seulement le terme dominant en $N$ comme dans (8), on remplace le
 
 $$\boxed{N^3<6S}.$$
 
-L’égalité marque l’annulation du rappel linéaire. La rigidité magnétique croît comme $N$ et l’effet déstabilisant du poids comme $N^4$. L’approximation intégrale **sous-estime la perte d’altitude** et surestime donc la hauteur stable. Elle est médiocre si le nombre critique est de l’ordre de dix.
+Si le terme quadratique s’annule, la stabilité dépend des termes d’ordre supérieur. La rigidité magnétique croît comme $N$ et l’effet déstabilisant du poids comme $N^4$. L’approximation intégrale **sous-estime la perte d’altitude** et surestime donc la hauteur stable. Elle est médiocre si le nombre critique est de l’ordre de dix.
 
 ### Q25
 
@@ -342,7 +353,9 @@ Elle donne sept billes mobiles stables, la huitième déstabilisant l’édifice
 
 $$\Delta z_n\simeq-\frac{D\alpha^2}{24}n(4n^2-1).$$
 
-Les deux premières variations seraient alors $-D\alpha^2/8$ et $-5D\alpha^2/4$. Le terme dominant de Q23 reste le même, mais le rappel de Q19 conduit à $N^3<3S$, soit un seuil voisin de $6{,}7$. Enfin, attribuer directement à chaque contact l’énergie $K\alpha^2/2$ de la première paire donnerait $E_{BN}\simeq NK\alpha^2/2$. Le critère serait alors $N^3<12S$, soit un seuil d’environ onze billes. Cette dernière estimation suppose des ressorts angulaires identiques sollicités chacun de $\alpha$ et omet la rotation des billes intermédiaires dans la loi de roulement.
+Les deux premières variations seraient alors $-D\alpha^2/8$ et $-5D\alpha^2/4$. Le terme dominant de Q23 reste le même, mais le rappel de Q19 conduit à $N^3<3S$, soit un seuil voisin de $6{,}7$.
+
+Enfin, attribuer directement à chaque contact l’énergie $K\alpha^2/2$ de la première paire donnerait $E_{BN}\simeq NK\alpha^2/2$. Le critère serait alors $N^3<12S$, soit un seuil d’environ onze billes. Cette dernière estimation suppose des ressorts angulaires identiques sollicités chacun de $\alpha$ et omet la rotation des billes intermédiaires dans la loi de roulement.
 
 ## 2 — Instabilité de flambage d’une lame
 
@@ -380,7 +393,11 @@ Sur la figure 7, $L=R\theta$. La fibre repérée par $h$ décrit le même angle 
 
 $$u(h)=h\theta.$$
 
-Appliquons Q27 à la couche de section $b\,\mathrm dh$ et de longueur initiale $L$. En sommant sur les deux côtés de la surface neutre, on obtient
+Appliquons Q27 à la couche de section $b\,\mathrm dh$ et de longueur initiale $L$. Son énergie élastique vaut
+
+$$\mathrm dE_Y=\frac{Yb}{2L}u(h)^2\,\mathrm dh.$$
+
+En sommant sur les deux côtés de la surface neutre, on obtient
 
 $$E_Y=\frac{Yb\theta^2}{2L}\int_{-e/2}^{e/2}h^2\,\mathrm dh,$$
 
@@ -438,7 +455,9 @@ $$s=-p,$$
 
 $$t=-p.$$
 
-Il reste donc un unique groupe indépendant formé avec ces quatre paramètres. L’homogénéité autorise toute loi de la forme
+Il reste donc un unique groupe indépendant formé avec ces quatre paramètres. Pour le voir apparaître dans la loi cherchée, prenons $e$ pour unité de longueur, $\sqrt{e/g}$ pour unité de temps et $\rho e^3$ pour unité de masse.
+
+Dans ces unités, $e$, $g$ et $\rho$ ont pour valeur numérique 1. Seule la valeur de $Y$, égale à $Y/(\rho ge)$ dans ces unités, peut alors faire varier le rapport sans dimension $L_c/e$. L’homogénéité autorise donc toute loi de la forme
 
 $$\frac{L_c}{e}=\Phi\left(\frac{Y}{\rho ge}\right).$$
 
@@ -454,7 +473,7 @@ Sur la figure 8, en suivant la bande courbe depuis la prise entre les doigts jus
 
 $$Y=\frac{\rho g L_c^3}{e^2}.$$
 
-On trouve environ $6\times10^9\ \mathrm{Pa}$, soit **un ordre de grandeur de $10^{10}\ \mathrm{Pa}$**. La perspective et la position des doigts rendent la lecture de la longueur incertaine. Comme $Y$ varie en $L_c^3$, une erreur relative de 10 % sur $L_c$ se traduit au premier ordre par une erreur relative de 30 % sur $Y$.
+On trouve environ $6\times10^9\ \mathrm{Pa}$, soit **un ordre de grandeur de $10^{10}\ \mathrm{Pa}$**. La perspective et la position des doigts rendent la lecture de la longueur incertaine. Comme $Y$ varie en $L_c^3$, une erreur relative de 10 % sur cette longueur se traduit au premier ordre par une erreur relative de 30 % sur le module.
 
 ### Q34
 
@@ -500,7 +519,9 @@ $$I=\frac{\rho beL^3}{20},$$
 
 $$C=\frac{be}{12L}(Ye^2-\rho gL^3).$$
 
-La conservation de l’énergie donne $I\ddot\theta+C\theta=0$. Posons $q=L/L_c$. Pour $q<1$, la pulsation est la racine positive de $C/I$. On trouve
+On dérive l’énergie mécanique constante et on simplifie par $\dot\theta$ entre les points de rebroussement. L’équation $I\ddot\theta+C\theta=0$ se prolonge par continuité en ces points.
+
+Posons $q=L/L_c$. Pour $q<1$, la pulsation est la racine positive de $C/I$. On trouve
 
 $$\boxed{\omega=\sqrt{\frac{5g}{3L}\left(q^{-3}-1\right)}}.$$
 
@@ -528,7 +549,9 @@ La déstabilisation est très lente près du seuil. Pour $L\gg L_c$, on retrouve
 
 #### Solution
 
-Le contour et sa tangente doivent se raccorder après un tour. Pour une amplitude non nulle, il faut donc $\sin(2\pi k)=0$ et $\cos(2\pi k)=1$. Ainsi $k$ est entier positif. Pour $k=1$, l’équation polaire décrit au premier ordre un cercle de même rayon décalé de $a_0\varepsilon$ selon $Oy$. En effet, avec $x=a\cos\theta$ et $y=a\sin\theta$,
+Le contour et sa tangente doivent se raccorder après un tour. Pour une amplitude non nulle, il faut donc $\sin(2\pi k)=0$ et $\cos(2\pi k)=1$. Ainsi $k$ est entier positif.
+
+Pour $k=1$, l’équation polaire décrit au premier ordre un cercle de même rayon décalé de $a_0\varepsilon$ selon $Oy$. En effet, avec $x=a\cos\theta$ et $y=a\sin\theta$,
 
 $$x^2+(y-a_0\varepsilon)^2=a_0^2+O(a_0^2\varepsilon^2).$$
 
@@ -615,7 +638,7 @@ $$\boxed{E_c=\frac{\pi\rho bea_0^3}{2}\dot\varepsilon^2}.$$
 
 #### Solution
 
-Pendant les oscillations libres, la conservation de $E_c+E_Y$ donne au premier ordre
+Pendant les oscillations libres, on dérive l’énergie mécanique constante $E_c+E_Y$ et on simplifie par $\dot\varepsilon$ entre les points de rebroussement. On obtient au premier ordre l’équation suivante, qui se prolonge par continuité en ces points.
 
 $$\pi\rho bea_0^3\ddot\varepsilon+\frac{\pi Ybe^3}{12a_0}(k^2-1)^2\varepsilon=0.$$
 

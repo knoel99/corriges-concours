@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
-## Présentation du sujet
-
-L’épreuve dure quatre heures, sans calculatrice. Les trois premières parties étudient indépendamment l’interpolation d’Hermite (Q1 à Q6), les polynômes orthogonaux associés à une formule de quadrature (Q7 à Q13) et les polynômes définis par une fonction génératrice (Q14 à Q17). La quatrième (Q18 à Q21) réunit ces résultats pour établir la positivité de matrices construites à partir de points d’une sphère.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Première partie
 
@@ -458,7 +456,7 @@ D’après 16b et 17e, les polynômes $A_i^{(\lambda)}/d_i^{(\lambda)}$ constitu
 
 Pour tout $r\in{]-1,1[}$, le polynôme $X-r$ est $N$-conductif. En effet, l’interpolant $H(f,X-r)$ est la constante $f(r)\ge 0$. Pour une famille de $k$ points, notons $\mathbf 1$ la colonne de taille $k$ dont chaque composante vaut un. La matrice obtenue est $f(r)\mathbf 1\mathbf 1^T$, positive par 18a.
 
-Ainsi $P_{n-1}=X-r_n$ est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, il est aussi de type positif. Q20 appliquée au couple $(P_j,X-r_j)$ montre que
+Ainsi $P_{n-1}=X-r_n$ est $N$-conductif. Si $1\le j\le n-1$ et si $P_j$ est $N$-conductif, son type positif établi ci-dessus permet d’appliquer Q20 au couple $(P_j,X-r_j)$. On en déduit que
 
 $$P_{j-1}=P_j\cdot(X-r_j)$$
 
@@ -467,7 +465,3 @@ est $N$-conductif. La récurrence descendante atteint $P_0$. Soit $f$ absolument
 $$\boxed{\left(H\left(f,\prod_{\ell=1}^n(X-r_\ell)\right)(x_i\cdot x_j)\right)_{i,j}\in S_k^+.}$$
 
 **L’interpolant demandé est de type positif en dimension $N$.**
-
-## Bilan
-
-Le passage successif aux quotients par les facteurs linéaires préserve la monotonie absolue. L’orthogonalité et l’entrelacement donnent, dans la base unitaire, des coordonnées positives ou nulles pour les produits formés à partir des plus petites racines. Cette propriété suffit pour appliquer la stabilité du type positif par produit et établir la $N$-conductivité du polynôme complet.

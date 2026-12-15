@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Modélisation (TPC5MO) du concours CCINP, filière TPC, session 2021 (durée 4 h, calculatrices autorisées, sujet de 13 pages avec annexe). Le sujet porte sur la **modélisation de la fuite de dioxyde de carbone gazeux hors d'un réservoir indéformable et adiabatique**, en quatre parties indépendantes et 34 questions :
@@ -12,8 +14,6 @@
 - **Partie II (Q11–Q19)** : traitement numérique en Python du modèle (préambule figure 4, équations (11)–(13)) : fonction $f(T)$ du modèle A, méthode des rectangles, fonction $g$, méthode de Newton pour $T_s$, primitive exacte, schéma d'Euler pour le système (12) ;
 - **Partie III (Q20–Q27)** : développement de corrélations pour $C_{P,m}/R$ du CO₂ — calorimétrie (Q20), analyse dimensionnelle (Q21), interpolation polynomiale de degré 5 (modèle B, équations (15)–(16), préambule figure 5) et tracé avec matplotlib (Q26–Q27) ;
 - **Partie IV (Q28–Q34)** : traitement informatique des données — tri récursif d'une liste en Python (figure 7) et requêtes SQL sur les tables `general` et `capa`.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; la figure 6 (confrontation des points expérimentaux et des deux modèles) et les schémas graphiques attendus (Q12a, Q14a, Q20) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée.
 
 ## Partie I — Modélisation de la fuite d'un réservoir : mise en équation
 
@@ -33,11 +33,15 @@ $$\boxed{\frac{dm}{dt}=D_{m,e}-D_{m,s}}$$
 
 ### Q3
 #### Solution
-Le premier principe pour le système ouvert s'écrit, en faisant apparaître les débits d'énergie transportés par la matière (enthalpie + énergie cinétique massique) :
+En régime stationnaire, la masse du volume de contrôle est constante. D'après (1), $D_{m,e}=D_{m,s}=D_m$. Pendant $\mathrm{d}t$, la même masse $\delta m=D_m\,\mathrm{d}t$ entre et sort.
 
-$$\frac{dU}{dt}=\dot Q+\dot W+D_{m,e}\left(h_e+\frac{v_e^2}{2}\right)-D_{m,s}\left(h_s+\frac{v_s^2}{2}\right)$$
+Suivons le système fermé formé du fluide initialement dans le volume et de la masse qui y entre. À la fin, il comprend le fluide dans le volume et la masse sortie. L'énergie stockée dans le volume est constante. Le premier principe donne donc, avec $\Delta u=u_s-u_e$ et les masses volumiques $\rho_e$ et $\rho_s$,
 
-En régime stationnaire, $\frac{dU}{dt}=0$ et la conservation de la matière impose $D_{m,e}=D_{m,s}=D_m$ ; il vient :
+$$\delta m\,(\Delta u+\Delta e_c)
+=(\dot Q+\dot W)\,\mathrm{d}t
++P_e\frac{\delta m}{\rho_e}-P_s\frac{\delta m}{\rho_s}.$$
+
+Les deux derniers termes sont les travaux des forces de pression, reçus à l'entrée et cédés à la sortie. En les regroupant avec l'énergie interne grâce à $h=u+P/\rho$, puis en divisant par $\mathrm{d}t$, on obtient
 
 $$\boxed{D_m\,\Delta h+D_m\,\Delta e_c=\dot Q+\dot W}$$
 
@@ -45,7 +49,7 @@ avec $\Delta h=h_s-h_e$ et $\Delta e_c=\dfrac{v_s^2-v_e^2}{2}$.
 
 ### Q4
 #### Solution
-L'équation (3) exprime que la variation de l'énergie interne du système (terme d'accumulation) est égale au **débit d'énergie entrant** (énergie transportée par la matière entrante, en enthalpie et énergie cinétique massique) **moins le débit d'énergie sortant** (énergie transportée par la matière sortante).
+L'équation (3) donne le **taux de variation** de l'énergie interne lorsque l'énergie cinétique stockée est constante ou négligeable. Le bilan compte les flux d'enthalpie et d'énergie cinétique transportés par la matière, ainsi que les puissances thermique et utile, positives si elles sont reçues. Si le débit total d'énergie entrant dépasse le débit sortant, $U$ augmente. Dans le cas inverse, $U$ diminue. À égalité, $U$ reste constante.
 
 ### Q5
 #### Solution
@@ -61,7 +65,7 @@ d'où le système (4).
 
 ### Q6
 #### Solution
-**a)** Un gaz réel s'identifie exactement à un gaz parfait dans la **limite des pressions tendant vers zéro** (gaz très dilué : interactions entre molécules et volume propre négligeables).
+**a)** Un gaz réel s'identifie exactement à un gaz parfait dans la **limite des pressions tendant vers zéro** à température fixée (gaz très dilué : interactions entre molécules et volume propre négligeables).
 
 **b)** Pour un gaz parfait monoatomique, $C_{V,m}=\frac{3R}{2}$ et (relation de Mayer) $C_{P,m}=C_{V,m}+R$, donc :
 
@@ -69,7 +73,9 @@ $$\boxed{\frac{C_{P,m}}{R}=\frac{5}{2}}$$
 
 **c)** Le CO₂ est une molécule polyatomique (linéaire triatomique) : ses degrés de liberté de vibration ont des niveaux d'énergie quantifiés qui ne s'excitent que progressivement quand la température augmente. À basse température, seules translation et rotation contribuent ($C_{P,m}/R\approx 7/2$) ; à haute température, les vibrations s'ajoutent et $C_{P,m}/R$ croît vers une limite plus élevée — d'où la dépendance en température observée.
 
-**d)** Pour un gaz parfait, $h=u+\dfrac{PV}{m}=u+\dfrac{nRT}{m}=u+\dfrac{RT}{M}$. Comme $h$ ne dépend que de $T$ pour un gaz parfait, en dérivant : $\dfrac{dh}{dT}=\dfrac{du}{dT}+\dfrac{R}{M}$. L'enthalpie molaire vaut $Mh$ et $C_{P,m}=\dfrac{d(Mh)}{dT}$, donc $C_{P,m}=M\dfrac{du}{dT}+R$, soit :
+**d)** Pour un gaz parfait, $h=u+\dfrac{PV}{m}=u+\dfrac{nRT}{m}=u+\dfrac{RT}{M}$. Comme $h$ ne dépend que de $T$ pour un gaz parfait, en dérivant : $\dfrac{dh}{dT}=\dfrac{du}{dT}+\dfrac{R}{M}$.
+
+L'enthalpie molaire vaut $Mh$ et $C_{P,m}=\dfrac{d(Mh)}{dT}$, donc $C_{P,m}=M\dfrac{du}{dT}+R$, soit :
 
 $$\boxed{\frac{du}{dT}=\frac{R}{M}\bigl(f(T)-1\bigr)}$$
 
@@ -109,9 +115,9 @@ $$\boxed{v_s=\sqrt{\frac{2R}{M}\int_{T_s}^{T}f(T')\,\mathrm{d}T'}}$$
 
 ### Q10
 #### Solution
-**a)** Pour rendre expérimentalement l'écoulement pratiquement isentropique : réaliser l'orifice sous forme d'un **convergent profilé** (parois lisses et polies, raccordement progressif sans arête vive), de sorte que le gaz accélère de façon quasi réversible, sans décollement ni frottement pariétal notable, et rester en écoulement subsonique (faible rapport des pressions) pour éviter tout choc.
+**a)** On **isole thermiquement** la conduite pour rendre l'écoulement adiabatique. On limite aussi la création d'entropie en utilisant un **convergent profilé** à parois lisses, sans arête vive, pour limiter les frottements et les décollements. On peut choisir un écart de pression assez faible pour rester en régime subsonique et éviter les chocs. L'écoulement est alors pratiquement adiabatique et réversible, donc presque isentropique.
 
-**b)** Isentropique signifie $\mathrm{d}s=0$. Pour un gaz parfait, $\mathrm{d}s=C_{P,m}\dfrac{\mathrm{d}T}{T}-R\dfrac{\mathrm{d}P}{P}$ (par mole), d'où :
+**b)** Isentropique signifie $\mathrm{d}s_m=0$. Pour un gaz parfait, $\mathrm{d}s_m=C_{P,m}\dfrac{\mathrm{d}T}{T}-R\dfrac{\mathrm{d}P}{P}$ (par mole), d'où :
 
 $$\frac{C_{P,m}}{R}\frac{\mathrm{d}T}{T}=\frac{\mathrm{d}P}{P}$$
 
@@ -136,7 +142,29 @@ def f(T):
 
 ### Q12
 #### Solution
-**a)** Sur $[T_1,T_2]$ découpé en $N$ sous-intervalles de largeur $\dfrac{T_2-T_1}{N}$, le rectangle construit sur un sous-intervalle avec la hauteur $\dfrac{f(T)}{T}$ prise en un point $T$ de ce sous-intervalle a pour aire $\dfrac{T_2-T_1}{N}\times\dfrac{f(T)}{T}$ : c'est l'aire de l'un des rectangles de la méthode des rectangles approchant l'aire sous la courbe de $\dfrac{f(T)}{T}$. Pour un calcul sur 100 sous-intervalles : $N=100$.
+**a)** Pour $T_2>T_1$, on partage l'intervalle en $N$ sous-intervalles de largeur $p=(T_2-T_1)/N$. Posons $x_k=T_1+kp$ et $F(x)=f(x)/x$.
+
+```text
+  ↑ F(x)
+  │   ·
+  │     ·
+  │       ·
+  │         ●─────────────┐
+  │         │  ··         │
+  │         │     ···     │
+  │         │         ····│
+  │         │             │·····
+  │         │             │
+  └─────────┴─────────────┴────────→ x (K)
+           x_k         x_(k+1)
+            ←───── p ─────→
+```
+
+Le coin supérieur gauche $(x_k,F(x_k))$ est sur la courbe. La hauteur vaut $F(x_k)$, donc l'aire du rectangle est
+
+$$pF(x_k)=\frac{T_2-T_1}{N}\frac{f(x_k)}{x_k}.$$
+
+Pour 100 sous-intervalles, **$N=100$**. Si $T_2<T_1$, le pas est négatif et la somme donne une intégrale orientée, comme en Q13.
 
 **b)**
 ```python
@@ -159,13 +187,42 @@ def g(T, Ts, m):
 
 ### Q14
 #### Solution
-**a)** On trace la courbe $y=g(T_s)$ ($T$ et $m$ étant fixés). Au point $(T_n,g(T_n))$, la tangente, de pente $g'(T_n)$, coupe l'axe des abscisses en $T_{n+1}=T_n-\dfrac{g(T_n)}{g'(T_n)}$ ; en itérant, la suite $(T_n)$ converge vers le zéro de $g$, c'est-à-dire la valeur de $T_s$ cherchée (schéma : courbe coupant l'axe, tangentes successives convergeant vers la racine).
+**a)** À $T$ et $m$ fixés, posons $G(x)=g(T,x,m)$. Du point d'abscisse $x_n$ sur l'axe, on rejoint verticalement la courbe de $G$ puis on suit sa tangente jusqu'à l'axe. L'abscisse de l'intersection est $x_{n+1}$.
 
-**b)** Les instructions demandées :
+```text
+↑ G(x)                                                     ···
+│   x0                  x1                      x2      Ts
+┼───┼───────────────────┼───────────────────────┼───────●────→ x (K)
+│   │                  /│                   /// │ ·····
+│   │                 / │               ///   ··●·
+│   │               //  │           ///  ·····
+│   │              /    │        ///·····
+│   │             /     │     //····
+│   │            /      │  //···
+│   │          //       ●··
+│   │         /     ····
+│   │        /   ···
+│   │       /  ··
+│   │      / ··
+│   │    //··
+│   │   /··
+│   │  /·
+│   │ /·
+│   ●·
+│  ·
+```
 
-- `[instruction1]` : `residu = 1.0` (initialisation d'un résidu supérieur au seuil $10^{-10}$ pour entrer dans la boucle `while`) ;
-- `[instruction2]` : `gn = g(T, Ts, m)` ;
-- `[instruction3]` : `Ts = Tsold - gn / gpn`.
+Les pointillés figurent la courbe et les traits obliques les tangentes. On a noté $x_n$ l'itéré $T_n$ de l'énoncé. Les écarts sont exagérés pour rendre les deux étapes visibles. En annulant l'ordonnée $G(x_n)+G'(x_n)(x-x_n)$ de la tangente, on retrouve
+
+$$x_{n+1}=x_n-\frac{G(x_n)}{G'(x_n)}.$$
+
+Ce sont les abscisses successives qui convergent vers $T_s$, comme l'admet l'énoncé.
+
+**b)** On complète les trois emplacements du programme en conservant les affectations déjà écrites.
+
+- `[instruction1]` → `residu = 1.0` (initialisation d'un résidu supérieur au seuil $10^{-10}$ pour entrer dans la boucle `while`)
+- `[instruction2]` → `g(T, Ts, m)`
+- `[instruction3]` → `Tsold - gn / gpn`.
 
 (La dérivée $\dfrac{\partial g}{\partial T_s}=\dfrac{f(T_s)}{T_s}$ est déjà fournie par la ligne `gpn = f(Ts) / Ts`.)
 
@@ -191,25 +248,25 @@ Phase d'initialisation de l'algorithme 1 : `dt = 0.10` (pas de temps, en s) ; `N
 
 ```python
 Ts = chercheTs(T, m)
-Dm = (K / Ts) * sqrt(integ2(T, Ts))     # débit massique de fuite Dm,s
+Dm = (K / Ts) * sqrt(integ2(Ts, T))     # débit massique de fuite Dm,s
 mp = m - Dm * dt
 Tp = T + (T / (m * (f(T) - 1))) * (mp - m)
 ```
 
-avec $\dfrac{dm}{dt}=-\dfrac{K}{T_s}\sqrt{\displaystyle\int_T^{T_s}f(T')\,\mathrm{d}T'}$ et $\dfrac{dT}{dt}=\dfrac{T}{m\,[f(T)-1]}\dfrac{dm}{dt}$ (évaluée ici avec $\dfrac{dm}{dt}\mathrm{d}t=mp-m$).
+Ici $\dfrac{dm}{dt}=-\dfrac{K}{T_s}\sqrt{\displaystyle\int_{T_s}^{T} f(\theta)\,\mathrm{d}\theta}$ et $\dfrac{dT}{dt}=\dfrac{T}{m[f(T)-1]}\dfrac{dm}{dt}$. Pendant la fuite, $T_s<T$, ce qui rend l'intégrale sous la racine positive. L'incrément `mp - m` vaut $\Delta t\,dm/dt$ dans le schéma d'Euler.
 
 ### Q18
 #### Solution
 ```python
 def Euler():
     dt = 0.10                     # pas de temps (s)
-    N = int(10.0 / dt)            # nombre de pas : t de 0 s a 10 s
+    N = int(10.0 / dt)            # nombre de pas : t de 0 s à 10 s
     T = T0                        # température initiale (K)
     m = m0                        # masse initiale (kg)
     P = m * R * T / (M * V)       # pression initiale (Pa)
     for k in range(N):
-        Ts = chercheTs(T, m)      # température de sortie a l'instant t
-        Dm = (K / Ts) * sqrt(integ2(T, Ts))
+        Ts = chercheTs(T, m)      # température de sortie à l'instant t
+        Dm = (K / Ts) * sqrt(integ2(Ts, T))
         mp = m - Dm * dt          # schéma d'Euler pour m
         Tp = T + (T / (m * (f(T) - 1))) * (mp - m)   # schéma d'Euler pour T
         m = mp                    # actualisation des variables
@@ -226,11 +283,31 @@ En pratique, la fuite s'arrête lorsque la **pression dans le réservoir atteint
 
 ### Q20
 #### Solution
-Schéma : un **calorimètre adiabatique** (enceinte isolée, double paroi) contient le corps étudié (masse $m$, ou $n$ moles) ; une **résistance électrique** $R$ plongée dans le corps est alimentée sous une tension $U$ et un courant $I$ mesurés, pendant une durée $\Delta t$ mesurée ; un **thermomètre** (avec agitateur) suit la température. L'énergie fournie par effet Joule est $Q=UI\,\Delta t$ ; l'enceinte étant adiabatique, cette énergie est entièrement reçue par l'ensemble {corps + parties internes du calorimètre} :
+On place $n$ moles de gaz dans un **calorimètre adiabatique** muni d'un piston mobile sans frottement. Une charge constante maintient la pression du gaz pratiquement constante lors d'un chauffage lent.
+
+```text
+                  charge constante
+                         ↓
+             │══════════════════════│ ← piston isolant
+             │                      │
+thermomètre ─┤──●      gaz          │ ← paroi isolante
+             │               ┌──────┼──┐
+             │          résistance  │  │ alimentation
+             │               └──────┼──┘ (U, I)
+             └──────────────────────┘
+```
+
+On maintient la tension $U$ et l'intensité $I$ constantes pendant la durée $\Delta t$ du chauffage. On mesure ces trois grandeurs et l'élévation de température $\Delta T$ entre deux états d'équilibre.
+
+Le travail électrique reçu vaut $UI\,\Delta t$. À pression constante, le gaz fournit un travail $P\,\Delta V$. L'énergie fournie sert donc à augmenter l'enthalpie du gaz de $\Delta H_{\mathrm{gaz}}=\Delta U_{\mathrm{gaz}}+P\,\Delta V$ et à chauffer le calorimètre.
+
+Pour un faible échauffement, les capacités thermiques sont pratiquement constantes et l'on obtient
 
 $$UI\,\Delta t=\bigl(m\,c_p+C_{cal}\bigr)\Delta T$$
 
-où $C_{cal}$ est la capacité thermique du calorimètre, déterminée au préalable par un étalonnage (à l'eau par exemple). Pour un gaz maintenu à pression constante, on en déduit $c_p$ puis $C_{P,m}=M c_p$ ; pour $n$ moles : $C_{P,m}=\dfrac{1}{n}\left(\dfrac{UI\,\Delta t}{\Delta T}-C_{cal}\right)$.
+La capacité thermique $C_{cal}$ de l'appareil est déterminée par étalonnage. Comme $m c_p=n C_{P,m}$, on en déduit
+
+$$\boxed{C_{P,m}=\frac{1}{n}\left(\frac{UI\,\Delta t}{\Delta T}-C_{cal}\right)}.$$
 
 ### Q21
 #### Solution
@@ -252,7 +329,7 @@ $$Y=\begin{pmatrix} C_1\\ C_2\\ C_3\\ C_4\\ C_5\\ C_6\end{pmatrix}$$
 
 $$B=\begin{pmatrix} B_0\\ B_1\\ B_2\\ B_3\\ B_4\\ B_5\end{pmatrix}$$
 
-et $M$ matrice carrée $6\times6$ de terme général $M_{j,i}=\left(\dfrac{T_j}{T_c}\right)^i$ pour $0\le i\le 5$ :
+et $M$ matrice carrée $6\times6$ de terme général $M_{j,i+1}=\left(\dfrac{T_j}{T_c}\right)^i$ pour $1\le j\le 6$ et $0\le i\le 5$ :
 
 $$M=\begin{pmatrix}
 1 & \frac{T_1}{T_c} & \left(\frac{T_1}{T_c}\right)^2 & \cdots & \left(\frac{T_1}{T_c}\right)^5\\
@@ -265,7 +342,9 @@ La ligne $j$ de $M$ est donc $\begin{pmatrix}1 & \frac{T_j}{T_c} & \left(\frac{T
 
 ### Q24
 #### Solution
-Il faut **inverser la matrice $M$** (inversible car les $\frac{T_j}{T_c}$ sont distincts — déterminant de Vandermonde non nul) :
+Si $MB=0$, le polynôme $\sum_{i=0}^5 B_i X^i$ s'annule aux six abscisses distinctes $T_j/T_c$. Son degré étant au plus 5, il est nul, donc $B=0$.
+
+La matrice carrée $M$ est ainsi inversible. En multipliant $Y=MB$ à gauche par $M^{-1}$, on obtient
 
 $$B=M^{-1}Y$$
 
@@ -282,6 +361,7 @@ B = np.linalg.inv(M) @ Y
 Par exemple le tracé du modèle A et du nuage de points expérimentaux :
 
 ```python
+A1, A2, A3 = 8.303, -2810, 485.6  # modèle A, équation (13)
 Tv = np.linspace(100, 4000, 400)
 plt.plot(Tv, A1 + A2 / (Tv + A3), label="modèle A")
 plt.plot(T, CpmR, 'o', label="données expérimentales")
@@ -295,17 +375,21 @@ plt.show()
 
 ### Q27
 #### Solution
-La figure 6 est une image non OCRisée dans l'extraction ; on peut néanmoins commenter les deux modèles à partir de leurs propriétés : le **modèle B** (polynôme de degré 5) passe exactement par les 6 points expérimentaux, mais un polynôme de degré 5 oscille entre les nœuds et n'est pas fiable hors de $[100\,;\,4000]$ K ; le **modèle A** est lisse et croissant, avec une asymptote finie $f\to A_1=8{,}303$ quand $T\to\infty$ (saturation des degrés de liberté, comportement physique attendu), au prix d'un léger écart aux points. **Je retiendrais le modèle A**, plus physique et utilisable en extrapolation ; le modèle B ne sert que d'interpolation à l'intérieur de la plage mesurée.
+Sur la figure 6, les deux courbes sont proches et croissantes de $100$ à $4\,000\ \mathrm{K}$. La croissance est rapide aux basses températures puis s'atténue. Le **modèle B** (trait plein) passe par les six mesures, sans oscillation visible. Le **modèle A** (pointillés) surestime légèrement la mesure à $500\ \mathrm{K}$ ($5{,}452$ contre $5{,}367$).
+
+À $1\,000\ \mathrm{K}$, il la sous-estime ($6{,}412$ contre $6{,}532$).
+
+**Je retiendrais le modèle A** pour simuler la fuite. Il décrit bien la tendance avec trois coefficients et reste borné quand la température croît. Le modèle B est préférable si l'on exige de retrouver exactement les six mesures, mais son terme de degré 5 finit par dominer hors de la plage étudiée. La limite $A_1=8{,}303$ du modèle A est empirique et les mesures ne valident aucune extrapolation.
 
 ## Partie IV — Traitement informatique des données expérimentales
 
 ### Q28
 #### Solution
-C'est le **tri rapide** (*quicksort*). Il est récursif car la fonction `tri` s'appelle elle-même sur les deux sous-listes `L1` et `L2`. Complexité temporelle dans le meilleur cas (partitions équilibrées à chaque appel) : $O(n\log n)$.
+C'est le **tri rapide** (*quicksort*). Il est récursif car la fonction `tri` s'appelle elle-même sur les deux sous-listes `L1` et `L2`. Complexité temporelle dans le meilleur cas (partitions équilibrées à chaque appel) : $O(n\log n)$. Chaque niveau coûte au plus un temps linéaire pour répartir puis concaténer les listes, et des partitions équilibrées donnent un nombre de niveaux logarithmique.
 
 ### Q29
 #### Solution
-`a` est le **pivot** (dernier élément de la liste, choisi comme élément de partition) ; `L1` regroupe les éléments inférieurs ou égaux au pivot, `L2` les éléments strictement supérieurs. Noms plus pertinents : `pivot`, `inferieurs` (ou `gauche`), `superieurs` (ou `droite`).
+`a` est le **pivot**, dernier élément de la liste. La boucle parcourt uniquement `L[:-1]`. Elle met dans `L1` les éléments inférieurs ou égaux au pivot, y compris ses éventuels doublons, et dans `L2` les éléments strictement supérieurs. On peut appeler ces variables `pivot`, `inferieurs_ou_egaux` et `superieurs`.
 
 ### Q30
 #### Solution
@@ -332,7 +416,9 @@ WHERE idcas = '124-38-9';
 
 ### Q33
 #### Solution
-La requête renvoie, pour chaque molécule présente dans la table `capa` (groupement par `c.idcas`), son **symbole** (lu dans `general` grâce à la jointure) et **`nb`, le nombre de mesures** de $C_{P,m}/R$ disponibles pour cette molécule dans `capa` : `count(*)` compte les lignes de chaque groupe.
+La requête renvoie, pour chaque molécule présente dans la table `capa` (groupement par `c.idcas`), son **symbole** (lu dans `general` grâce à la jointure) et **`nb`, le nombre de mesures** de $C_{P,m}/R$ disponibles pour cette molécule dans `capa`. La clé primaire `general.idcas` assure à chaque mesure une seule correspondance. Ainsi `count(*)` compte les lignes de la jointure dans chaque groupe.
+
+Si le moteur SQL exige que toute colonne sélectionnée hors agrégat figure dans le regroupement, on écrit `GROUP BY c.idcas, g.symbole`.
 
 ### Q34
 #### Solution
@@ -345,8 +431,9 @@ GROUP BY idcas;
 
 ## Bilan
 
-- **Partie I (bilans en système ouvert)** : bilan de matière $\frac{dm}{dt}=D_{m,e}-D_{m,s}$ ; premier principe $\frac{dU}{dt}=\dot Q+\dot W+D_{m,e}(h_e+e_{c,e})-D_{m,s}(h_s+e_{c,s})$, forme stationnaire $D_m\Delta h+D_m\Delta e_c=\dot Q+\dot W$ ; réservoir adiabatique : $\frac{dm}{dt}=-D_{m,s}$ et $\frac{dU}{dt}=-D_{m,s}h$ ; gaz parfait : $h=u+\frac{RT}{M}$, $\frac{du}{dT}=\frac{R}{M}(f(T)-1)$ ; équation de bilan $\bigl(f(T)-1\bigr)\frac{dT}{dt}=\frac{T}{m}\frac{dm}{dt}$ ; fuite : $D_{m,s}=\frac{S v_s M P_{ext}}{R T_s}$, $v_s=\sqrt{\frac{2R}{M}\int_{T_s}^{T}f\,\mathrm{d}T}$, loi isentropique $\int_T^{T_s}\frac{f(T')}{T'}\mathrm{d}T'+\ln\frac{mRT}{MVP_{ext}}=0$.
+- **Partie I (bilans en système ouvert)** : bilan de matière $\frac{dm}{dt}=D_{m,e}-D_{m,s}$ ; premier principe à énergie cinétique stockée constante $\frac{dU}{dt}=\dot Q+\dot W+D_{m,e}(h_e+e_{c,e})-D_{m,s}(h_s+e_{c,s})$, forme stationnaire $D_m\Delta h+D_m\Delta e_c=\dot Q+\dot W$.
+- **Réservoir adiabatique** : $\frac{dm}{dt}=-D_{m,s}$ et $\frac{dU}{dt}=-D_{m,s}h$ ; gaz parfait : $h=u+\frac{RT}{M}$, $\frac{du}{dT}=\frac{R}{M}(f(T)-1)$ ; équation de bilan $\bigl(f(T)-1\bigr)\frac{dT}{dt}=\frac{T}{m}\frac{dm}{dt}$.
+- **Fuite** : $D_{m,s}=\frac{S v_s M P_{ext}}{R T_s}$, $v_s=\sqrt{\frac{2R}{M}\int_{T_s}^{T}f\,\mathrm{d}T}$, loi isentropique $\int_T^{T_s}\frac{f(T')}{T'}\mathrm{d}T'+\ln\frac{mRT}{MVP_{ext}}=0$.
 - **Partie II (numérique)** : rectangles (`integ1`), Newton pour $g(T_s)=0$ (`chercheTs`), primitive exacte de $f$ (`integ2`), schéma d'Euler pour le système (12) ; la fuite cesse quand $P=P_{ext}$.
-- **Partie III (corrélation)** : calorimétrie par effet Joule en enceinte adiabatique ($UI\Delta t=(mc_p+C_{cal})\Delta T$) ; interpolation polynomiale $Y=MB$ (matrice de Vandermonde), $B=M^{-1}Y$ ; modèle A retenu (lisse, asymptote physique $f\to 8{,}303$) plutôt que le modèle B (interpolation exacte mais oscillante hors plage).
+- **Partie III (corrélation)** : calorimétrie par effet Joule à pression constante en enceinte adiabatique ($UI\Delta t=(mc_p+C_{cal})\Delta T$) ; interpolation polynomiale $Y=MB$ (matrice de Vandermonde), $B=M^{-1}Y$ ; modèle A retenu pour la fuite (trois coefficients et limite finie), modèle B pour interpoler exactement les mesures.
 - **Partie IV (informatique)** : tri rapide récursif, meilleur cas $O(n\log n)$, complété par `tri(L1) + [a] + tri(L2)` ; requêtes SQL de base (`SELECT`, `WHERE`, `JOIN`, `GROUP BY`, `AVG`, `count(*)`).
-- **Limites** : figure 6 et schémas graphiques non OCRisés → méthodes données, réponses déductibles du texte, limites signalées dans la revue.
