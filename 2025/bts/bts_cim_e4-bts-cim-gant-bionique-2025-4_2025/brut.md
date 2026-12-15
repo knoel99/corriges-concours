@@ -1,8 +1,10 @@
-# BTS CIM — e4 bts cim — gant bionique 2025 4 2025 · Corrigé
+# BTS CIM — Épreuve E4 — Gant bionique (2025) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -58,15 +60,17 @@ $$
 ### Q4
 #### Solution
 
-La mesure du tracé vert du tendon artificiel sur le DR1 à l’échelle 1/1 donne, pour le majeur XL, **environ 135 mm doigt déplié et 45 mm doigt plié**. Il faut reprendre la différence de longueur.
+Pour le majeur XL, en suivant le tracé vert du tendon artificiel sur le DR1 à l’échelle 1/1, on mesure environ **140 mm doigt déplié et 55 mm doigt plié**. Il faut reprendre la différence de longueur.
 
 $$
 c_{\mathrm{gant}}=L_{\text{déplié}}-L_{\text{plié}}
 $$
 
 $$
-\boxed{c_{\mathrm{gant}}\simeq90\,\mathrm{mm}}
+\boxed{c_{\mathrm{gant}}\simeq85\,\mathrm{mm}}
 $$
+
+Les éléments de correction retiennent les estimations de 135 et 45 mm, soit une course de 90 mm. On reprend cette valeur en Q5 pour retrouver leur dimensionnement.
 
 ### Q5
 #### Solution
@@ -77,7 +81,7 @@ $$
 c_{\min}=1{,}5\,(c_{\mathrm{gant}}+\Delta L)
 $$
 
-Le calcul donne environ 136,4 mm. En arrondissant l’allongement au millimètre supérieur, on retient
+Avec les 85 mm mesurés en Q4, on trouve environ 129 mm. Avec les 90 mm retenus dans les éléments de correction, le calcul donne environ 136,4 mm. Pour ce second calcul, en réservant 1 mm à l’allongement, on retient
 
 $$
 c_{\min,\mathrm{retenue}}=1{,}5\,(90+1)\,\mathrm{mm}
@@ -111,19 +115,19 @@ La suite impose une force de 15 N et une course de 150 mm par unité.
 ### Q7
 #### Solution
 
-La grille ci-dessous reprend les avantages cochés dans les éléments de correction pour le DR1.
+La grille du DR1 se complète à partir des avantages du DT8.
 
 | Solution | Simplicité | Rendement | Fiabilité | Rigidité (réactivité) | Faible encombrement |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Tambour d’enroulement | X | — | — | — | — |
 | Pignon-crémaillère | X | — | — | — | — |
 | Levier | X | — | X | — | — |
-| Vis-écrou classique | X | — | — | — | X |
+| Vis-écrou classique | X | — | — | X | X |
 | **Vis-écrou à billes** | **X** | **X** | **X** | **X** | **X** |
 | Moteur linéaire | X | — | X | X | — |
 | Pignon et courroie d’entraînement | — | X | — | — | — |
 
-Le DT8 cite aussi la rigidité de la vis classique. Même en lui accordant cette case, son mauvais rendement et son risque d’usure l’écartent. **Seule la vis à billes réunit les cinq avantages.**
+Le DT8 cite la rigidité de la vis classique, d’où la croix dans cette colonne laissée vide par les éléments de correction. Son mauvais rendement et son risque d’usure l’écartent. **Seule la vis à billes réunit les cinq avantages.**
 
 ### Q8
 #### Solution
@@ -154,7 +158,13 @@ $$
 ### Q10
 #### Solution
 
-La vis reçoit un couple et entraîne l’écrou en translation. Sur un tour, le travail utile est $Fp$ et le travail fourni vaut $2\pi C_{\mathrm{vis}}$. Avec le pas en mètres,
+La vis reçoit un couple et entraîne l’écrou en translation, ce qui correspond au cas 1 du DT10. Sa formule donne le couple en N·m avec le pas exprimé en millimètres.
+
+$$
+C_{\mathrm{vis}}=\frac{F\,p_{\mathrm{mm}}}{2\,000\pi\eta_{\mathrm{vis}}}
+$$
+
+Sur un tour, le travail utile est $Fp$ et le travail fourni vaut $2\pi C_{\mathrm{vis}}$. Avec le pas en mètres, on retrouve la même relation.
 
 $$
 C_{\mathrm{vis}}=\frac{Fp}{2\pi\eta_{\mathrm{vis}}}
@@ -247,11 +257,13 @@ $$
 ### Q15
 #### Solution
 
-Le point minimal de sélection est fixé à 3 mN·m et 6 200 tr/min. Les critères du constructeur sont $C_m<C_d/2$ et $N>N_0/2$. Évalués à ce point, ils imposent
+Le point minimal de sélection est fixé à 3 mN·m et 6 200 tr/min. Le critère $C_m<C_d/2$ impose
 
 $$
 C_d>6\,\mathrm{mN\,m}
 $$
+
+Pour garantir $N>N_0/2$ dès la vitesse minimale de 6 200 tr/min, on retient le critère de présélection
 
 $$
 N_0<12\,400\,\mathrm{tr/min}
@@ -266,7 +278,13 @@ La tension nominale doit rester au plus égale à 15 V. On complète le DR2 avec
 | CR 2657 012 | Oui, 12 V | Oui, 278 | Oui, 6 300 |
 | S/G 1624 012S | Oui, 12 V | Non, 4,23 | Non, 13 000 |
 
-Les deux modèles présélectionnés sont le CXR 1741 et le CR 2657 012. Le premier mesure 17 mm de diamètre sur 41 mm de long, contre 26 mm sur 57 mm pour le second. On choisit le **Faulhaber 1741U012CXR**, plus compact. Sa vitesse en charge reste à vérifier.
+Les deux modèles présélectionnés sont le CXR 1741 et le CR 2657 012. En approchant la caractéristique couple-vitesse par une droite entre les points à vide et au blocage, on estime leur vitesse à 3 mN·m.
+
+$$
+N\simeq N_0\left(1-\frac{C_m}{C_d}\right)
+$$
+
+On obtient respectivement environ 6 780 et 6 230 tr/min pour un seuil de 6 200 tr/min. Le premier mesure 17 mm de diamètre sur 41 mm de long, contre 26 mm sur 57 mm pour le second. On choisit le **Faulhaber 1741U012CXR**, plus compact. Le DR2 permet de confirmer sa vitesse en charge.
 
 ### Q16
 #### Solution
@@ -341,10 +359,47 @@ Coupe I-I au droit du crochet             Vue côté courroie
 ```
 
 - **Paliers.** Reprendre les deux roulements dessinés et les portées de vis Ø5 H7/p6 du DR3. À l’avant, retenir la bague extérieure entre épaulement et flasque. Immobiliser la bague intérieure sur la vis par le montage serré et deux arrêts, par exemple un anneau d’arrêt et une entretoise en appui sur le moyeu de la poulie. À l’arrière, laisser la bague extérieure coulisser axialement dans son logement avec une réserve de jeu. La vis reste guidée radialement aux deux extrémités.
-- **Supports.** Centrer chaque support par un emboîtement court dans le profilé et l’appuyer sur la face d’extrémité. Le maintenir par quatre vis autotaraudeuses passant librement dans le support et prenant dans les quatre canaux d’angle du tube. Dégager les têtes côté courroie.
+- **Supports.** Centrer chaque support par un emboîtement court dans le profilé et l’appuyer sur la face d’extrémité. Le maintenir par quatre vis autotaraudeuses passant librement dans le support et prenant dans les quatre canaux d’angle du tube. Choisir un diamètre adapté à ces canaux et une longueur donnant une prise suffisante dans le tube. Dégager les têtes côté courroie.
 - **Moteur.** Prolonger le support avant vers le bas. Centrer le nez Ø6 dans un alésage avec jeu de montage et plaquer la face du moteur par des vis M1,6 sur le cercle Ø10 du DT14. Limiter leur pénétration à la profondeur taraudée de 3,5 mm.
 - **Transmission.** Aligner la poulie motrice de 21 dents, alésage Ø2 (6A18M021DF3002), et la poulie de vis de 40 dents, alésage Ø3 (6A18M040DF3003). Monter la seconde sur la vis en Ø3 H7/p6. Le croquis de correction indique Ø2 H7/p6 côté moteur. Avec l’arbre de série du DT14, de diamètre inférieur à 2 mm, on propose un collage de retenue du moyeu pour assurer sa fixation. Représenter une courroie crantée non croisée de 72 dents au pas de 1 mm et de largeur 3 mm. Laisser un jeu entre les pièces tournantes et le support.
 - **Écrou et crochet.** Loger l’écrou cylindrique Ø10 g6, de longueur 14 mm, dans un patin solidaire du crochet. Le retenir entre deux joues axiales et engager un ergot dans sa rainure longitudinale de largeur 2 mm pour interdire sa rotation. Visser les deux moitiés du patin de part et d’autre du crochet. Guider le patin dans le profilé avec un jeu de glissement. Le crochet sort par la fente et suit l’écrou sur les 150 mm de course.
+
+Les détails suivants complètent les vues de principe. BE désigne la bague extérieure, BI la bague intérieure.
+
+```text
+Arrêts axiaux des roulements                         côté poulies →
+Palier arrière
+   Support   │ jeu axial │  [BE]  │ jeu axial │   logement glissant
+   Vis   ───────────────────[BI]────────────────   Ø5 H7/p6
+
+Palier avant
+   Support          épaulement│[BE]│flasque
+   Vis   ───────────── anneau ─[BI]─ entretoise ─ poulie menée
+                            Ø5 H7/p6              Ø3 H7/p6
+
+Fixation d’un support (coupe par une vis d’angle)
+   Extérieur │   support    │ profilé
+      tête ■──── passage ───┼─/\/\/\/→ canal du tube
+                  avec jeu  │ prise du filetage
+                            ↑ faces en appui
+
+Montage du moteur en coupe (vis de fixation ramenée dans le plan)
+        moteur               support avant             transmission
+   taraudage M1,6 ←────────── vis, passage libre
+   face du moteur ┤├───────── face d’appui
+          nez Ø6 ─┼────────── alésage de centrage
+        arbre Ø2 ═╪══════════════════════════════════ poulie collée
+
+Écrou et patin (coupe longitudinale)
+                          crochet vissé au patin
+                                   │
+               patin ┌─────────────┴─────────────┐
+           vis ──────┼── joue│[écrou Ø10]│joue ──┼──────
+                     └───────────────────────────┘
+                                 14 mm
+```
+
+En coupe I-I, dessiner l’ergot en prise avec la rainure de l’écrou, ainsi que le jeu de glissement entre le patin et les flancs du profilé. Le dessin complet du DR3 corrigé donne la disposition des trois vues. [Éléments de correction, page 6](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/18620/18620-elements-de-correction-e4-gant-bionique-2025.pdf#page=6)
 
 ## Problématique 3 — Choisir la batterie en rapport avec l’autonomie indiquée dans le cahier des charges tout en minimisant l’encombrement
 
@@ -458,7 +513,7 @@ La table du DT16 donne les états à inscrire sous les trois phases du DR4. X d�
 | MODE | X | 1 | X |
 | nSLEEP | 1 | 1 | 1 |
 
-**Le freinage lent maintient le pont actif et court-circuite le moteur.** On peut choisir PHASE à 1 pendant cet arrêt.
+**Le freinage lent maintient le pont actif et court-circuite le moteur.** La dernière ligne du DT16 comporte une coquille. Le freinage rapide demande MODE à 0 dans les deux sens. [Fiche du DRV8800, tableau 8-1](https://www.ti.com/lit/ds/symlink/drv8800.pdf#page=14)
 
 ### Q29
 #### Solution
@@ -468,10 +523,10 @@ Durant le retour commandé, la butée se manifeste par **l’absence prolongée 
 ### Q30
 #### Solution
 
-On mesure la tension aux bornes de la résistance $R_{\mathrm{SENSE}}$ du DRV8800.
+Pendant la phase alimentée, on mesure la tension aux bornes de la résistance $R_{\mathrm{SENSE}}$ du DRV8800. Le courant dans cette résistance est dirigé vers la masse pour les deux polarités de la tension moteur. Si $I_m$ désigne le courant moteur orienté,
 
 $$
-U_{\mathrm{SENSE}}=R_{\mathrm{SENSE}} I_m
+U_{\mathrm{SENSE}}=R_{\mathrm{SENSE}}\,|I_m|
 $$
 
 Quand le moteur s’immobilise sous tension, sa force contre-électromotrice s’annule et le courant augmente. **Un dépassement durable du seuil de courant**, après la pointe de démarrage, permet de détecter le blocage et de commander l’arrêt.
@@ -485,21 +540,21 @@ La télécommande affiche la charge et reçoit la consigne. Le capteur de chaque
 ### Q31
 #### Solution
 
-On parcourt les seuils du plus élevé au plus faible et on conserve le préfixe `$` du DR4 pour les valeurs du port.
+On parcourt les seuils du plus élevé au plus faible. On écrit les valeurs du port en décimal. Ainsi, 15 vaut 01111 en binaire pour les quatre DEL blanches et 16 vaut 10000 pour la DEL rouge seule.
 
 ```text
 Début
     Lire NCAN
     Si NCAN > 828 alors
-        PORTB ← $15
+        PORTB ← 15
     Sinon si NCAN > 796 alors
-        PORTB ← $7
+        PORTB ← 7
     Sinon si NCAN > 767 alors
-        PORTB ← $3
+        PORTB ← 3
     Sinon si NCAN > 736 alors
-        PORTB ← $1
+        PORTB ← 1
     Sinon
-        PORTB ← $16
+        PORTB ← 16
     Fin si
 Fin
 ```
@@ -587,6 +642,6 @@ Sur le DR5, chaque poussoir normalement ouvert relie son entrée au +5 V. Chaque
 
 ## Bilan
 
-Chaque tendon en HMPE transmet **15 N**. La course retenue de **150 mm** couvre les 136,5 mm nécessaires avec majoration. La vis à billes de pas 2 mm doit tourner à 3 000 tr/min. Le **1741U012CXR** associé au **DRV8800** satisfait les critères de vitesse, de couple, de tension et de courant de crête.
+Chaque tendon en HMPE transmet **15 N**. La course retenue de **150 mm** couvre les 136,5 mm calculés avec les estimations des éléments de correction et la majoration. La vis à billes de pas 2 mm doit tourner à 3 000 tr/min. Le **1741U012CXR** associé au **DRV8800** satisfait les critères de vitesse, de couple, de tension et de courant de crête.
 
 La **RRC2054** couvre les 8 h prévues avec le plus faible encombrement des trois modèles. Le codeur **IE2-512** distingue des déplacements angulaires inférieurs au degré. La mesure de force avec **2,7 kΩ** fournit environ 3,91 V à 20 N.

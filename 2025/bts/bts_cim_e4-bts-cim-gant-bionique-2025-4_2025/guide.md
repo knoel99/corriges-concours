@@ -1,8 +1,10 @@
-# BTS CIM — e4 bts cim — gant bionique 2025 4 2025 · Corrigé guidé
+# BTS CIM — Épreuve E4 — Gant bionique (2025) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -18,7 +20,7 @@ Le dossier de travail demandé (TD) conseille **20 min de lecture** pour situer 
 | Q25 à Q30 | 30 min | Compter les impulsions et commander le retour en butée. |
 | Q31 à Q36 | 40 min | Construire l’affichage, dimensionner un pont diviseur et câbler deux entrées. |
 
-La difficulté principale est de changer de grandeur au bon endroit. La course de l’écrou, le nombre de tours de la vis et celui du moteur décrivent le même mouvement dans trois unités différentes. **Réserver du temps au DR3** pour la Q21. Les Q1, Q11, Q22 à Q25 et Q36 restent accessibles indépendamment du dessin. Les données imposées en début de sous-partie permettent de reprendre les calculs après un blocage.
+La difficulté principale est de changer de grandeur au bon endroit. Le pas relie la course de l’écrou en millimètres au nombre de tours de la vis. Le rapport de transmission relie ensuite le nombre de tours de la vis à celui du moteur. **Réserver du temps au DR3** pour la Q21. Les Q1, Q11, Q22 à Q25 et Q36 restent accessibles indépendamment du dessin. Les données imposées en début de sous-partie permettent de reprendre les calculs après un blocage.
 
 ## Problématique 1 — Associer un matériau aux tendons synthétiques et déterminer les grandeurs d’actionnement (force et course) des tendons au niveau des unités de traction
 
@@ -109,8 +111,8 @@ On perd donc un peu moins d’un millimètre de déplacement du crochet pour met
 
 | Configuration du DR1 | Mesure approchée du trajet |
 |---|---:|
-| Doigt déplié | 135 mm |
-| Doigt plié | 45 mm |
+| Doigt déplié | 140 mm |
+| Doigt plié | 55 mm |
 
 La partie située dans le gant se raccourcit quand le doigt se ferme. L’unité doit tirer la longueur libérée.
 
@@ -119,8 +121,10 @@ c_{\mathrm{gant}}=L_{\text{déplié}}-L_{\text{plié}}
 $$
 
 $$
-\boxed{c_{\mathrm{gant}}\simeq90\,\mathrm{mm}}
+\boxed{c_{\mathrm{gant}}\simeq85\,\mathrm{mm}}
 $$
+
+Les éléments de correction donnent 135 mm et 45 mm, soit 90 mm par différence. Les longueurs sont des estimations obtenues par lecture du dessin. La Q5 reprend les 90 mm pour retrouver la course du corrigé de référence.
 
 > [!PIEGE]
 > Une mesure à la règle sur une impression réduite fausserait les deux longueurs. La vue pliée impose aussi de suivre les coudes du tracé, car la distance en ligne droite entre les extrémités est très courte.
@@ -131,13 +135,13 @@ $$
 
 #### Solution
 
-Les deux déplacements consomment de la course dans le même sens. Si l’on tirait seulement les 90 mm de la Q4 sous charge, une partie de ce déplacement servirait à allonger le tendon.
+Les deux déplacements consomment de la course dans le même sens. Une partie du déplacement du crochet sert à allonger le tendon sous charge.
 
 $$
 c_{\min}=1{,}5\,(c_{\mathrm{gant}}+\Delta L)
 $$
 
-Avec 0,92 mm, la course majorée vaut environ 136,4 mm. Comme la géométrie est estimée au millimètre, on peut réserver 1 mm entier à l’allongement. On obtient alors
+Avec les 85 mm relevés sur le DR1 en Q4, la course majorée vaut environ 129 mm. Les 90 mm des éléments de correction donnent environ 136,4 mm. Pour ce second calcul, en réservant 1 mm entier à l’allongement, on obtient
 
 $$
 c_{\min,\mathrm{retenue}}=1{,}5\,(90+1)\,\mathrm{mm}
@@ -196,19 +200,19 @@ Le TD2 fixe la force à **15 N** et la course à **150 mm** pour toute cette ét
 
 #### Solution
 
-Les croix correspondent aux avantages retenus dans les éléments de correction pour le DR1.
+Les croix du DR1 se déduisent des avantages décrits au DT8.
 
 | Solution | Simplicité | Rendement | Fiabilité | Rigidité (réactivité) | Faible encombrement |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Tambour d’enroulement | X | — | — | — | — |
 | Pignon-crémaillère | X | — | — | — | — |
 | Levier | X | — | X | — | — |
-| Vis-écrou classique | X | — | — | — | X |
+| Vis-écrou classique | X | — | — | X | X |
 | **Vis-écrou à billes** | **X** | **X** | **X** | **X** | **X** |
 | Moteur linéaire | X | — | X | X | — |
 | Pignon et courroie d’entraînement | — | X | — | — | — |
 
-Le levier devient encombrant pour une grande course. Le moteur linéaire limite l’usure, mais son encombrement pénalise l’intégration dans le harnais. La courroie seule est flexible. Le DT8 attribue également une bonne rigidité à la vis classique. Lui ajouter cette croix ne remédie ni au mauvais rendement ni au risque d’usure.
+Le levier devient encombrant pour une grande course. Le moteur linéaire limite l’usure, mais son encombrement pénalise l’intégration dans le harnais. La courroie seule est flexible. La rigidité de la vis classique figure au DT8, d’où la croix dans cette colonne laissée vide par les éléments de correction. Cette solution présente un mauvais rendement et un risque d’usure.
 
 La **vis à billes** associe compacité et rigidité. Le roulement des billes réduit les pertes par frottement lors de la transformation de mouvement. Elle réunit les cinq critères, au prix d’un coût supérieur à celui de la vis classique.
 
@@ -427,7 +431,7 @@ $$
 C_d>6\,\mathrm{mN\,m}
 $$
 
-Le constructeur souhaite aussi que $N>N_0/2$. En appliquant ce test à la vitesse minimale demandée de 6 200 tr/min, on obtient
+Le constructeur souhaite aussi que $N>N_0/2$. Pour satisfaire ce test dès la vitesse minimale demandée de 6 200 tr/min, on retient le critère de présélection
 
 $$
 N_0<12\,400\,\mathrm{tr/min}
@@ -442,7 +446,13 @@ Les quatre modèles sont alimentés sous 12 V, tension compatible avec la limite
 | CR 2657 012 | Oui, 12 V | Oui, 278 | Oui, 6 300 |
 | S/G 1624 012S | Oui, 12 V | Non, 4,23 | Non, 13 000 |
 
-Les SR 1016 et S/G 1624 échouent notamment sur le couple de démarrage. Les deux autres passent les trois tests de présélection. Le CXR 1741 a un diamètre de 17 mm pour une longueur de 41 mm. Le CR 2657 012 mesure 26 mm de diamètre pour 57 mm de longueur. Pour les cinq unités du harnais, on choisit donc le **Faulhaber 1741U012CXR**, qui réduit les deux dimensions.
+Les SR 1016 et S/G 1624 échouent sur le couple de démarrage. Les deux autres passent les trois tests de présélection. On estime ensuite la vitesse en charge à 3 mN·m en assimilant la caractéristique de chaque moteur à la droite reliant le point à vide, de vitesse $N_0$, au point de blocage, de couple $C_d$.
+
+$$
+N\simeq N_0\left(1-\frac{C_m}{C_d}\right)
+$$
+
+L’estimation donne environ 6 780 tr/min pour le CXR 1741 et 6 230 tr/min pour le CR 2657 012. Les deux valeurs dépassent 6 200 tr/min. Le CXR 1741 a un diamètre de 17 mm pour une longueur de 41 mm. Le CR 2657 012 mesure 26 mm de diamètre pour 57 mm de longueur. Pour les cinq unités du harnais, on choisit donc le **Faulhaber 1741U012CXR**, qui réduit les deux dimensions.
 
 > [!PIEGE]
 > La vitesse à vide se mesure lorsque le moteur n’entraîne aucune charge utile. Un contrôle sur cette seule valeur ne garantit pas que la vitesse restera suffisante une fois le tendon tendu. Les Q16 à Q18 vérifient le fonctionnement en charge.
@@ -586,7 +596,7 @@ Coupe I-I au droit du crochet             Vue côté courroie
 - Au palier avant, un épaulement et un flasque retiennent la bague extérieure. Un anneau d’arrêt côté tube et une entretoise prenant appui sur le moyeu de la poulie peuvent arrêter la bague intérieure. L’entretoise ne doit toucher que cette bague. Ce palier reprend la poussée axiale dans les deux sens.
 - Au palier arrière, guider radialement la bague extérieure et prévoir un ajustement glissant ainsi qu’un jeu axial dans le logement. On évite de contraindre la distance entre les deux roulements lors du serrage des supports.
 
-**2. Fixer les supports au corps.** En vue de bout, utiliser les quatre canaux ouverts aux angles du tube. Chaque support se centre par un emboîtement court adapté au profil intérieur et prend appui sur la face du tube. Des vis autotaraudeuses traversent les supports avec jeu et se vissent dans les canaux du profilé. Représenter une fixation en coupe locale, avec la tête en appui sur le support et le filetage engagé dans le tube. Côté avant, ménager le dégagement des poulies et de la courroie.
+**2. Fixer les supports au corps.** En vue de bout, utiliser les quatre canaux ouverts aux angles du tube. Chaque support se centre par un emboîtement court adapté au profil intérieur et prend appui sur la face du tube. Des vis autotaraudeuses traversent les supports avec jeu et se vissent dans les canaux du profilé. Leur diamètre dépend des canaux et leur longueur doit ménager une prise suffisante dans le tube. Représenter une fixation en coupe locale, avec la tête en appui sur le support et le filetage engagé dans le tube. Côté avant, ménager le dégagement des poulies et de la courroie.
 
 **3. Fixer le moteur.** Centrer le nez Ø6 du moteur dans un alésage du support avec un faible jeu de montage. La face avant du moteur vient en appui plan. Des vis traversantes dans le support se vissent dans les taraudages M1,6 du moteur sur le cercle Ø10 du DT14. La longueur engagée doit rester compatible avec la profondeur de 3,5 mm. Le boîtier reste fixe et l’arbre tourne librement.
 
@@ -601,6 +611,43 @@ Coupe I-I au droit du crochet             Vue côté courroie
 Le croquis de correction prévoit un emmanchement Ø2 H7/p6 sur le moteur. Or le DT14 cote l’arbre de 1,991 à 1,996 mm. L’alésage Ø2 H7 laisse donc du jeu sur l’arbre de série. Le collage de retenue proposé assure l’immobilisation axiale et la transmission du couple.
 
 **5. Relier l’écrou au crochet.** Le DT9 donne pour la vis $5\times2$ un écrou cylindrique de longueur 14 mm et de diamètre extérieur Ø10 g6. Le loger dans un patin en deux parties solidaires du crochet. Deux joues reprennent les faces d’extrémité de l’écrou. Un ergot du patin engagé dans la rainure de largeur 2 mm et de longueur 8 mm empêche la rotation de l’écrou. Assembler les deux parties du patin par vis. En coupe I-I, faire apparaître le guidage latéral dans le profilé et le jeu de glissement à la sortie du crochet.
+
+Les détails suivants complètent les vues de principe. BE désigne la bague extérieure, BI la bague intérieure.
+
+```text
+Arrêts axiaux des roulements                         côté poulies →
+Palier arrière
+   Support   │ jeu axial │  [BE]  │ jeu axial │   logement glissant
+   Vis   ───────────────────[BI]────────────────   Ø5 H7/p6
+
+Palier avant
+   Support          épaulement│[BE]│flasque
+   Vis   ───────────── anneau ─[BI]─ entretoise ─ poulie menée
+                            Ø5 H7/p6              Ø3 H7/p6
+
+Fixation d’un support (coupe par une vis d’angle)
+   Extérieur │   support    │ profilé
+      tête ■──── passage ───┼─/\/\/\/→ canal du tube
+                  avec jeu  │ prise du filetage
+                            ↑ faces en appui
+
+Montage du moteur en coupe (vis de fixation ramenée dans le plan)
+        moteur               support avant             transmission
+   taraudage M1,6 ←────────── vis, passage libre
+   face du moteur ┤├───────── face d’appui
+          nez Ø6 ─┼────────── alésage de centrage
+        arbre Ø2 ═╪══════════════════════════════════ poulie collée
+
+Écrou et patin (coupe longitudinale)
+                          crochet vissé au patin
+                                   │
+               patin ┌─────────────┴─────────────┐
+           vis ──────┼── joue│[écrou Ø10]│joue ──┼──────
+                     └───────────────────────────┘
+                                 14 mm
+```
+
+En coupe I-I, dessiner l’ergot en prise avec la rainure de l’écrou, ainsi que le jeu de glissement entre le patin et les flancs du profilé. Le dessin complet du DR3 corrigé donne la disposition des trois vues. [Éléments de correction, page 6](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/18620/18620-elements-de-correction-e4-gant-bionique-2025.pdf#page=6)
 
 **Contrôle du montage.** Quand la vis tourne, le patin ne peut pas tourner dans le profilé. L’écrou l’entraîne donc en translation. La fente et le volume intérieur doivent dégager le crochet et l’écrou sur 150 mm, y compris aux deux extrémités de la course.
 
@@ -810,7 +857,7 @@ Le circuit reste éveillé pendant toute la séquence. Pour le retour et le serr
 | MODE | X | 1 | X |
 | nSLEEP | 1 | 1 | 1 |
 
-**X signifie que l’entrée peut prendre 0 ou 1** dans la ligne considérée. Avec MODE fixé à 1 pendant les trois phases, il suffit de changer ENABLE et PHASE. On peut mettre PHASE à 1 dès le freinage. Ce choix évite le recouvrement, dans le DT16, avec la dernière ligne de freinage rapide.
+**X signifie que l’entrée peut prendre 0 ou 1** dans la ligne considérée. Avec MODE fixé à 1 pendant les trois phases, il suffit de changer ENABLE et PHASE. La dernière ligne du DT16 comporte une coquille. Le fabricant indique MODE à 0 pour le freinage rapide dans les deux sens. [Fiche du DRV8800, tableau 8-1](https://www.ti.com/lit/ds/symlink/drv8800.pdf#page=14)
 
 > [!PIEGE]
 > Si nSLEEP passe à 0, les sorties deviennent à haute impédance. Le moteur est alors déconnecté. Le freinage lent demandé exige au contraire un chemin fermé pour le courant du moteur.
@@ -834,10 +881,10 @@ On détecte donc **l’absence prolongée de fronts sur A et B alors que le reto
 
 #### Solution
 
-Le courant du pont traverse la résistance de mesure $R_{\mathrm{SENSE}}$. Sa tension permet de déterminer le courant moteur pendant la commande.
+Pendant la phase alimentée, le courant traverse la résistance de mesure $R_{\mathrm{SENSE}}$ vers la masse pour les deux polarités de la tension moteur. La tension mesurée donne la valeur absolue du courant orienté $I_m$.
 
 $$
-U_{\mathrm{SENSE}}=R_{\mathrm{SENSE}}I_m
+U_{\mathrm{SENSE}}=R_{\mathrm{SENSE}}\,|I_m|
 $$
 
 Le couple électromagnétique est proportionnel au courant. Lorsque la vitesse tombe à zéro, la force contre-électromotrice s’annule. Sous tension maintenue, le courant tend alors vers le courant de blocage de la Q19.
@@ -861,21 +908,21 @@ Trois informations circulent dans cette partie. La commande lit un nombre issu d
 
 Le code du CAN augmente avec le taux de charge. Les quatre limites utiles sont celles de 80 %, 60 %, 40 % et 20 %. À 100 %, le code 859 relève déjà du premier cas. Sur le DR4, chaque branche « oui » écrit la valeur dans le port puis rejoint la fin. Les branches « non » conduisent au test suivant, jusqu’au dernier cas.
 
-On reprend la notation avec le préfixe `$` du document réponse.
+On écrit les valeurs du port en décimal, conformément aux combinaisons de DEL demandées dans le TD7. Ainsi, 15 vaut 01111 en binaire pour les quatre DEL blanches et 16 vaut 10000 pour la DEL rouge seule.
 
 ```text
 Début
     Lire NCAN
     Si NCAN > 828 alors
-        PORTB ← $15
+        PORTB ← 15
     Sinon si NCAN > 796 alors
-        PORTB ← $7
+        PORTB ← 7
     Sinon si NCAN > 767 alors
-        PORTB ← $3
+        PORTB ← 3
     Sinon si NCAN > 736 alors
-        PORTB ← $1
+        PORTB ← 1
     Sinon
-        PORTB ← $16
+        PORTB ← 16
     Fin si
 Fin
 ```
