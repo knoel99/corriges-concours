@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 2 heures, notée sur 100 points, comprend cinq exercices indépendants. Les repères en italique reprennent la numérotation de l’énoncé dans chaque exercice.
@@ -89,7 +91,7 @@ $$
 $$
 
 > [!PIEGE]
-> Le terme $-1$ se distribue sur les deux termes de la seconde parenthèse. Il donne deux produits négatifs.
+> Le terme $-1$ se distribue sur les deux termes de la seconde parenthèse. On obtient $-3x$ et $-4$.
 
 ### Q5
 
