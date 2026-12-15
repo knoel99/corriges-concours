@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Le sujet du 7 juin 2021 est prévu pour quatre heures, avec calculatrice autorisée dans les conditions indiquées par l’énoncé. Les trois exercices communs portent sur l’étude d’une fonction exponentielle dans un QCM (4 points), les probabilités (5 points) et deux modèles de décongélation (6 points). Le candidat traite aussi un seul exercice au choix, A en géométrie de l’espace ou B sur les équations différentielles et l’étude d’une fonction (5 points). Les deux options sont corrigées ci-dessous.
+Le sujet du 7 juin 2021 est prévu pour quatre heures, avec calculatrice autorisée dans les conditions indiquées par l’énoncé. Les trois exercices communs portent sur l’étude de la fonction $x\mapsto \mathrm{e}^{2x}/x$ dans un QCM (4 points), les probabilités (5 points) et deux modèles de décongélation (6 points). Le candidat traite aussi un seul exercice au choix, A en géométrie de l’espace ou B sur les équations différentielles et l’étude d’une fonction (5 points). Les deux options sont corrigées ci-dessous.
 
 ## Exercice 1 — QCM
 
@@ -274,7 +276,7 @@ $$T_{17}\approx 9{,}63\,{}^\circ\mathrm{C}.$$
 
 $$T_{18}\approx 10{,}55\,{}^\circ\mathrm{C}.$$
 
-La suite étant croissante, la première minute entière où la température atteint ou dépasse $10\,{}^\circ\mathrm{C}$ est la 18e. **Le seuil se situe entre 17 et 18 minutes après la sortie du congélateur.**
+La suite étant croissante, la première minute entière où la température atteint ou dépasse $10\,{}^\circ\mathrm{C}$ est la 18e. Si l’on suppose que la température augmente de façon continue entre les relevés, **le seuil se situe entre 17 et 18 minutes après la sortie du congélateur.**
 
 **c.** Le programme complété est le suivant.
 
@@ -344,11 +346,13 @@ Le vecteur $\overrightarrow{AA'}$ de coordonnées $(0;0;-2)$ a un produit scalai
 
 Les droites $(AM_0)$ et $(AA')$ sont sécantes, donc $d$ est orthogonale au plan qu’elles déterminent. Elle le coupe en $M_0$.
 
-Comme $O$ appartient à $d$, le point $M_0$ est le projeté orthogonal de $O$ sur ce plan. Pour tout point $P$ du plan, le théorème de Pythagore donne
+Comme $O$ appartient à $d$, le point $M_0$ est le projeté orthogonal de $O$ sur ce plan.
+
+Pour tout point $P$ du plan distinct de $M_0$, le théorème de Pythagore dans le triangle $OM_0P$ donne
 
 $$OP^2=OM_0^2+M_0P^2.$$
 
-Le deuxième terme est nul uniquement en $P=M_0$. **Le point $M_0$ est donc le point du plan le plus proche de $O$.**
+Comme $M_0P^2>0$, on a $OP>OM_0$. **Le point $M_0$ est donc le point du plan le plus proche de $O$.**
 
 ### Q5
 
@@ -414,10 +418,15 @@ L’exponentielle étant strictement positive, $u'(x)$ a le signe du produit $x(
 
 **b.** On obtient le tableau de variations suivant.
 
-| $x$ | $]-\infty;-2[$ | $-2$ | $]-2;0[$ | $0$ | $]0;+\infty[$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $u'$ | $+$ | $0$ | $-$ | $0$ | $+$ |
-| Variations de $u$ | $\nearrow$ | $4\mathrm{e}^{-2}$ | $\searrow$ | $0$ | $\nearrow$ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & -2 & & 0 & & +\infty \\
+\hline
+u'(x) & & + & 0 & - & 0 & + & \\
+\hline
+u(x) & & \nearrow & 4\mathrm{e}^{-2} & \searrow & 0 & \nearrow &
+\end{array}
+$$
 
 **c.** En dérivant la forme factorisée de $u'$,
 
