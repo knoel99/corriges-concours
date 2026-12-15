@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer d’une lettre désignée par son code à une page de texte justifiée ? Le sujet fait travailler trois représentations successives : des **enregistrements** pour choisir le dessin d’un caractère, des **points** puis des **pixels** pour le tracer, enfin des **longueurs de mots** pour composer un paragraphe.
@@ -206,7 +208,7 @@ def transforme(f, v):
     return [[f(p) for p in ligne] for ligne in v]
 ```
 
-Si l’entrée contient deux traits de longueurs 3 et 1, la sortie contient encore deux traits de longueurs 3 et 1. Avec la fonction `applique` de l’énoncé, la construction intérieure pourrait aussi s’écrire `applique(f, ligne)`.
+Si les deux multi-lignes de l’entrée contiennent respectivement trois points et un point, celles de la sortie contiennent les mêmes nombres de points. Avec la fonction `applique` de l’énoncé, la construction intérieure pourrait aussi s’écrire `applique(f, ligne)`.
 
 > [!METHODE]
 > Pour écrire une compréhension imbriquée, partir de la forme voulue en sortie : faut-il une seule liste de résultats ou une liste de listes de résultats ?
@@ -298,7 +300,7 @@ L’erreur ne vient **pas de l’arrondi** : même avec des calculs exacts, les 
 
 #### Solution
 
-Dans le quadrant sud, `dy` est strictement positif pour un segment non réduit à un point, et `abs(dx) <= dy`. À la rangée `y0 + k`, la fraction de segment parcourue est `k / dy`. On l’utilise pour déterminer le décalage horizontal et on arrondit comme dans le code de l’énoncé.
+Dans le quadrant sud, `dy` est strictement positif pour un segment non réduit à un point, et `dx` est compris entre `-dy` et `dy`. À la rangée `y0 + k`, la fraction de segment parcourue est `k / dy`. On l’utilise pour déterminer le décalage horizontal et on arrondit comme dans le code de l’énoncé.
 
 ```python
 from math import floor
@@ -307,7 +309,7 @@ def trace_quadrant_sud(im, p0, p1):
     x0, y0 = p0
     x1, y1 = p1
     dx, dy = x1 - x0, y1 - y0
-    assert dy > 0 and abs(dx) <= dy
+    assert dy > 0 and -dy <= dx and dx <= dy
     for k in range(dy + 1):
         x = x0 + floor(0.5 + k * dx / dy)
         im.putpixel((x, y0 + k), 0)
@@ -324,15 +326,15 @@ Il y a un pixel dans chaque rangée de `y0` à `y1`. Sur l’exemple de Q15, on 
 
 #### Solution
 
-On sépare trois cas : le point unique ; le segment à dominante horizontale, que l’on oriente vers l’est ; le segment à dominante verticale, que l’on oriente vers le sud. Une égalité des deux amplitudes pour un segment non nul peut être classée dans le cas horizontal.
+On sépare trois cas : le point unique ; le segment à dominante horizontale, que l’on oriente vers l’est ; le segment à dominante verticale, que l’on oriente vers le sud. Comparer les carrés revient à comparer les amplitudes des déplacements. Une égalité des deux amplitudes pour un segment non nul peut être classée dans le cas horizontal.
 
 ```python
 def trace_segment(im, p0, p1):
     dx = p1[0] - p0[0]
     dy = p1[1] - p0[1]
     if dx == 0 and dy == 0:
-        im.putpixel(tuple(p0), 0)
-    elif abs(dx) >= abs(dy):
+        im.putpixel((p0[0], p0[1]), 0)
+    elif dx * dx >= dy * dy:
         if dx < 0:
             p0, p1 = p1, p0
         trace_quadrant_est(im, p0, p1)
@@ -399,11 +401,13 @@ def affiche_car(page, c, police, roman, pz, taille):
     for ligne in glyphe(c, police, roman):
         a = position(ligne[0], pz, taille)
         page.putpixel(a, 0)
-        droite = max(droite, a[0])
+        if a[0] > droite:
+            droite = a[0]
         for k in range(1, len(ligne)):
             b = position(ligne[k], pz, taille)
             trace_segment(page, a, b)
-            droite = max(droite, b[0])
+            if b[0] > droite:
+                droite = b[0]
             a = b
     return droite - pz[0] + 1
 ```
@@ -474,7 +478,7 @@ Le total du glouton est $0+16+16$, soit **32**. Le total du découpage dynamique
 
 #### Solution
 
-Pour `lmots` et `L` fixés, définissons $d(i)$ comme le coût minimal du **suffixe commençant en** $i$. Si la prochaine ligne commence en $j$, la ligne courante finit en $j-1$. On a $d(n)=0$ et, pour les autres états :
+Pour `lmots` et `L` fixés, définissons $d(i)$ comme le coût minimal du **suffixe commençant en** $i$. Si la prochaine ligne commence en $j$, la ligne courante finit en $j-1$. Pour un paragraphe de $n$ mots, on a $d(n)=0$ et, pour les autres états :
 
 $$d(i)=\min_{i<j\le n}\bigl(\operatorname{cout}(i,j-1)+d(j)\bigr).$$
 
@@ -489,7 +493,9 @@ def progd_memo(i, lmots, L, memo):
     for j in range(i + 1, len(lmots) + 1):
         ligne = cout(i, j - 1, lmots, L)
         suite = progd_memo(j, lmots, L, memo)
-        meilleur = min(meilleur, ligne + suite)
+        d = ligne + suite
+        if d < meilleur:
+            meilleur = d
 
     memo[i] = meilleur
     return meilleur
@@ -571,23 +577,23 @@ Pour `k` mots, avec `k >= 2`, il y a `g = k - 1` intervalles. Le nombre **total*
 
 ```python
 def formatage(lignesdemots, L):
-    texte = []
+    texte = ""
+    separateur = ""
     for mots in lignesdemots:
-        k = len(mots)
-        if k == 1:
-            texte.append(mots[0])
-            continue
-
-        g = k - 1
-        espaces = L - sum(len(mot) for mot in mots)
-        q, r = divmod(espaces, g)
-        morceaux = [mots[0]]
-        for i in range(g):
-            nb = q + (1 if i < r else 0)
-            morceaux.append(" " * nb)
-            morceaux.append(mots[i + 1])
-        texte.append("".join(morceaux))
-    return "\n".join(texte)
+        texte = texte + separateur + mots[0]
+        separateur = "\n"
+        g = len(mots) - 1
+        if g > 0:
+            espaces = L
+            for mot in mots:
+                espaces = espaces - len(mot)
+            q, r = espaces // g, espaces % g
+            for i in range(g):
+                nb = q
+                if i < r:
+                    nb = nb + 1
+                texte = texte + " " * nb + mots[i + 1]
+    return texte
 ```
 
 Les tailles des intervalles diffèrent d’au plus 1 et leur somme est exactement `espaces`. Toute ligne de plusieurs mots atteint donc la marge droite, y compris la dernière si elle contient plusieurs mots. Pour une ligne d’un seul mot, on ne peut pas étirer un intervalle : on laisse le mot à gauche. Les listes de mots passées à cette fonction viennent de Q25, donc aucune ligne n’est vide ; un paragraphe vide donne la chaîne vide.
