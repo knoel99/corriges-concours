@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, sans calculatrice. La première partie étudie un consommateur à préférences Cobb-Douglas, ses demandes et les effets d’une baisse de prix. La deuxième étudie des choix en coin, puis leurs conséquences pour les recettes d’une taxe. La troisième détermine l’équilibre concurrentiel d’une économie avec production et le compare à une allocation planifiée.
@@ -172,11 +174,15 @@ Les signes « • », « + » et « : » repèrent respectivement $D_0$, $D_1$ e
 
 La courbe initiale en pointillé passe par $A$ et $C$ et y est tangente aux droites correspondantes. La courbe d’indifférence passant par $B$, figurée par les tildes et tangente à $D_1$, est de niveau supérieur.
 
-| Panier | Problème résolu | Coordonnées pour l’utilité du sujet |
-| --- | --- | --- |
-| $A$ | Optimum initial | $(x_1^*,x_2^*)$ |
-| $C$ | Dépense minimale à $p'$ pour atteindre $u_0$ | $(k x_1^*,2k x_2^*)$ |
-| $B$ | Utilité maximale à $p'$ avec le revenu $R$ | $(x_1^*,2x_2^*)$ |
+$$
+\begin{array}{c|l|c}
+\text{Panier} & \text{Problème résolu} & \text{Coordonnées pour }U \\
+\hline
+A & \text{Optimum initial} & (x_1^*,x_2^*) \\
+C & \text{Dépense minimale à }p'\text{ pour atteindre }u_0 & (k x_1^*,2k x_2^*) \\
+B & \text{Utilité maximale à }p'\text{ avec le revenu }R & (x_1^*,2x_2^*)
+\end{array}
+$$
 
 En effet, la formule de Q1.7 donne $E(p',u_0)=kR$. L’effet de substitution de Hicks $A\to C$ réduit la demande du bien 1 et accroît celle du bien 2. Le facteur $k$ est inférieur à un, et le facteur $2k=2^{2/5}$ est supérieur à un.
 
@@ -184,10 +190,15 @@ L’effet de revenu $C\to B$ accroît les deux demandes, proportionnelles au rev
 
 Sous la forme différentielle de Slutsky, évaluée au panier initial, on retrouve les signes et la compensation exacte pour le bien 1. Chaque terme hicksien est dérivé à utilité constante.
 
-| Bien $j$ | Substitution $\partial h_j/\partial p_2$ | Revenu $-x_2^*\partial x_j/\partial R$ | Total $\partial x_j/\partial p_2$ |
-| --- | --- | --- | --- |
-| 1 | $3x_1^*/(5p_2)$ | $-3x_1^*/(5p_2)$ | $0$ |
-| 2 | $-2x_2^*/(5p_2)$ | $-3x_2^*/(5p_2)$ | $-x_2^*/p_2$ |
+$$
+\begin{array}{c|ccc}
+\text{Bien} & \text{Substitution} & \text{Revenu} & \text{Total} \\
+j & \partial h_j/\partial p_2 & -x_2^*\,\partial x_j/\partial R & \partial x_j/\partial p_2 \\
+\hline
+1 & 3x_1^*/(5p_2) & -3x_1^*/(5p_2) & 0 \\
+2 & -2x_2^*/(5p_2) & -3x_2^*/(5p_2) & -x_2^*/p_2
+\end{array}
+$$
 
 ### Q1.9.3
 
@@ -284,11 +295,15 @@ La fonction $w$ est strictement convexe. Pour tout point intérieur au segment, 
 
 Pour le voir sur le graphique, on trace la courbe d’indifférence qui passe par $B$. Elle coupe l’axe horizontal en $\sqrt{R/p_2}$.
 
-| Intersection du budget avec l’axe horizontal | Équilibre |
-| --- | --- |
-| À gauche de la coupure de la courbe | Le coin en bien 2 seul |
-| À la coupure | Les deux coins |
-| À droite de la coupure | Le coin en bien 1 seul |
+$$
+\begin{array}{l|l}
+\text{Intersection du budget avec l’axe horizontal} & \text{Équilibre} \\
+\hline
+\text{À gauche de la coupure de la courbe} & \text{Le coin en bien 2 seul} \\
+\text{À la coupure} & \text{Les deux coins} \\
+\text{À droite de la coupure} & \text{Le coin en bien 1 seul}
+\end{array}
+$$
 
 Sur le schéma, les points pleins représentent le budget au seuil, corde de l’arc en pointillé passant par $A$ et $B$. L’arc est au-dessus de la corde entre les coins, et les deux optima sont $A$ et $B$.
 
@@ -322,11 +337,15 @@ L’utilité au coin $A$ vaut $(R/p_1)^2$. Au coin $B$, elle vaut $R/p_2$.
 
 Posons $R_c=p_1^2/p_2$. Puisque $R>0$, le signe de la différence entre les deux niveaux est celui de $R-R_c$.
 
-| Condition | Paniers demandés |
-| --- | --- |
-| $R<R_c$ | $(0,R/p_2)$ |
-| $R=R_c$ | $(0,R/p_2)$ ou $(R/p_1,0)$ |
-| $R>R_c$ | $(R/p_1,0)$ |
+$$
+\begin{array}{c|c}
+\text{Condition} & \text{Paniers demandés} \\
+\hline
+R<R_c & (0,R/p_2) \\
+R=R_c & (0,R/p_2)\text{ ou }(R/p_1,0) \\
+R>R_c & (R/p_1,0)
+\end{array}
+$$
 
 Au seuil, **la demande est une correspondance à deux valeurs**. La stricte convexité de $w$ le long du budget exclut les points intermédiaires.
 
@@ -362,7 +381,11 @@ Notons $q=p_1(1+t)$ le prix payé pour le bien 1 et $\bar q=\sqrt{Rp_2}$ le prix
 - Si $q>\bar q$, le choix est $(0,R/p_2)$. Les effets locaux de substitution et de revenu sont tous deux nuls pour cette hausse de prix.
 - Au seuil, la demande comporte deux paniers distincts. Le passage de part et d’autre implique une bascule d’un coin à l’autre, que l’équation différentielle de Slutsky ne décrit pas.
 
-Pour une hausse finie, la décomposition de Hicks se construit en comparant les coûts des deux coins aux nouveaux prix pour l’utilité initiale. Si le prix initial $q_a$ est strictement inférieur à $\bar q$, la cible vaut $u_a=(R/q_a)^2$. Le prix de bascule compensé $p_2\sqrt{u_a}$ est alors supérieur à $\bar q$. Entre ces deux seuils, la demande effective est déjà au coin en bien 2, tandis que le panier compensé reste celui initial en bien 1. L’effet de revenu explique alors la bascule. Au-delà du seuil compensé, le panier compensé bascule aussi vers le bien 2, ce qui donne un effet de substitution non nul. Au seuil compensé, les deux coins sont possibles.
+Pour une hausse finie, la décomposition de Hicks se construit en comparant les coûts des deux coins aux nouveaux prix pour l’utilité initiale. Si le prix initial $q_a$ est strictement inférieur à $\bar q$, la cible vaut $u_a=(R/q_a)^2$. Le prix de bascule compensé $p_2\sqrt{u_a}$ est alors supérieur à $\bar q$.
+
+Entre ces deux seuils, la demande effective est déjà au coin en bien 2, tandis que le panier compensé reste le panier initial en bien 1. L’effet de revenu explique alors la bascule. Au-delà du seuil compensé, le panier compensé bascule aussi vers le bien 2, ce qui donne un effet de substitution non nul. L’effet de revenu ramène alors la quantité de bien 2 de $u_a$ à $R/p_2$. Au seuil compensé, les deux coins minimisent la dépense.
+
+Si le consommateur achetait initialement le seul bien 2, les deux effets sont nuls. Si $q_a=\bar q$ et qu’il avait choisi le bien 1, toute hausse stricte conduit au panier $(0,R/p_2)$, dont le coût compensé vaut $R$. La bascule tient alors entièrement à l’effet de substitution.
 
 ### Q2.7.2
 
@@ -484,13 +507,17 @@ $$\boxed{p_1^*=4}$$
 
 On substitue $s=4$ et $p_2^*=1$ dans les expressions précédentes. Le revenu de chaque consommateur vaut $20$ en unités du numéraire, dont $4$ de dividendes.
 
-| Grandeur | Calcul à l’équilibre | Valeur |
-| --- | --- | --- |
-| Consommation individuelle $x_1^*$ | $2R/(5p_1^*)$ | **2 unités de bien 1** |
-| Consommation individuelle $x_2^*$ | $3R/(5p_2^*)$ | **12 unités de bien 2** |
-| Offre $Y_1^*$ | $50s$ | **200 unités de bien 1** |
-| Demande de facteur $X_2^{F*}$ | $25s^2$ | **400 unités de bien 2** |
-| Profit $\pi^*$ | $25(p_1^*)^2/p_2^*$ | **400 unités du numéraire** |
+$$
+\begin{array}{l|c|l}
+\text{Grandeur} & \text{Calcul à l’équilibre} & \text{Valeur} \\
+\hline
+\text{Consommation individuelle }x_1^* & 2R/(5p_1^*) & \textbf{2 unités de bien 1} \\
+\text{Consommation individuelle }x_2^* & 3R/(5p_2^*) & \textbf{12 unités de bien 2} \\
+\text{Offre }Y_1^* & 50s & \textbf{200 unités de bien 1} \\
+\text{Demande de facteur }X_2^{F*} & 25s^2 & \textbf{400 unités de bien 2} \\
+\text{Profit }\pi^* & 25(p_1^*)^2/p_2^* & \textbf{400 unités du numéraire}
+\end{array}
+$$
 
 La consommation agrégée du bien 2 absorbe $1200$ unités. La production du bien 1 utilise les $400$ restantes.
 
