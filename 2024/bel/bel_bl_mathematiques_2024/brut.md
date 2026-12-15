@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La composition de quatre heures est commune aux ENS Ulm, Lyon et Paris-Saclay, à l’ENSAE et à l’ENSAI. La calculatrice est interdite. Les 24 questions sont réparties en trois problèmes indépendants. Le problème A étudie des lancers de dés et la construction de lois discrètes à partir de densités. Le problème B porte sur une suite définie par récurrence et des équations à paramètre. Le problème C étudie des transformations de l’espace qui conservent le produit scalaire.
@@ -18,9 +20,12 @@ La composition de quatre heures est commune aux ENS Ulm, Lyon et Paris-Saclay, �
 
 **(1a)** Les six faces sont équiprobables. On note $p_j=\mathbb P(R_0=j)$ pour tout entier $j$. La loi de $R_0$ est donnée par le tableau suivant.
 
-| $j$ | $1$ | $2$ | $3$ | $4$ | $5$ |
-| --- | --- | --- | --- | --- | --- |
-| $p_j$ | $1/6$ | $1/6$ | $1/6$ | $1/6$ | $1/3$ |
+$$
+\begin{array}{c|ccccc}
+j & 1 & 2 & 3 & 4 & 5\\ \hline
+p_j & \frac16 & \frac16 & \frac16 & \frac16 & \frac13
+\end{array}
+$$
 
 Les probabilités sont nulles pour les autres valeurs.
 
@@ -138,18 +143,23 @@ $$\boxed{f(2+\ln 2)=\frac12}$$
 
 **(8c)** On trace de l’origine à $(2,1)$ le segment d’équation $y=x/2$. À partir du point de raccord, on trace la branche d’équation $y=e^{2-x}$.
 
-La seconde branche est décroissante et convexe, et tend vers l’axe des abscisses. Les points d’ordonnée $1/2$ ont pour abscisses $1$ et $2+\ln 2$.
+La seconde branche décroît vers l’axe des abscisses. Sa pente $-e^{2-x}$ croît de $-1$ vers $0$. Les points d’ordonnée $1/2$ ont pour abscisses $1$ et $2+\ln 2$.
 
 ```text
  f(x)
-  ^
-1 +                *
-  |             /   \
-  |          /       \
-  |       /            \_.
-  |    /                  \___...
-0 *----------------+-----------------> x
-  0                2
+    ^
+  1 +                   *
+    |                 /  \
+    |               /     \
+    |             /         \
+    |           /            \
+1/2 +         *                *
+    |       /                    \
+    |     /                         \_
+    |   /                               \___
+    | /                                        \_____...
+  0 *---------+---------+------+--------------------------> x
+    0         1         2    2+ln 2
 ```
 
 ### Q9
@@ -248,7 +258,7 @@ $$\boxed{\lim_{x\to 0^+}g(x)=0}$$
 
 #### Solution
 
-**(13a)** En $0^+$, le logarithme tend vers $-\infty$ et le terme linéaire tend vers zéro. En $+\infty$, le quotient $\ln(t)/t$ tend vers zéro, donc $h(t)$ est équivalent à $-t$. Ainsi
+**(13a)** En $0^+$, le logarithme tend vers $-\infty$ et le terme linéaire tend vers zéro. En $+\infty$, le quotient $\ln(t)/t$ tend vers zéro, donc $h(t)/t$ tend vers $-1$. Ainsi
 
 $$\boxed{\lim_{t\to0^+}h(t)=-\infty}$$
 
@@ -260,10 +270,13 @@ $$\boxed{h'(t)=\frac{1-t}{t}}$$
 
 **(13c)** Le dénominateur étant positif, le signe de $h'(t)$ est celui de $1-t$. On obtient le tableau suivant.
 
-| $t$ | $0^+$ | $]0,1[$ | $1$ | $]1,+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $h'(t)$ | | $+$ | $0$ | $-$ | |
-| Variations de $h$ | $-\infty$ | $\nearrow$ | $-1$ | $\searrow$ | $-\infty$ |
+$$
+\begin{array}{c|ccccc}
+t & 0^+ & ]0,1[ & 1 & ]1,+\infty[ & +\infty\\ \hline
+h'(t) & & + & 0 & - & \\ \hline
+h(t) & -\infty & \nearrow & -1 & \searrow & -\infty
+\end{array}
+$$
 
 **(13d)** Le maximum de $h$ vaut $-1$. En particulier $h(2)<-1$, d’où $\ln 2<1$. Pour tout $t>0$,
 
@@ -325,7 +338,7 @@ Pour $n\ge q$, l’écart entre les termes de rangs $0$ et $p$ est donc majoré 
 
 $$\boxed{\bigl|u_n^{-\alpha}-u_0^{-\alpha}\bigr|\le 2\varepsilon n}$$
 
-**(15e)** En divisant par $n$ dans (15d), on voit que $(u_n^{-\alpha}-u_0^{-\alpha})/n$ tend vers $0$ puisque $\varepsilon est arbitraire$. Le quotient $u_0^{-\alpha}/n$ tend lui aussi vers $0$. Ainsi
+**(15e)** En divisant par $n$ dans (15d), on voit que $(u_n^{-\alpha}-u_0^{-\alpha})/n$ tend vers $0$ puisque $\varepsilon$ est arbitraire. Le quotient $u_0^{-\alpha}/n$ tend lui aussi vers $0$. Ainsi
 
 $$\boxed{\lim_{n\to+\infty}\frac{u_n^{-\alpha}}{n}=0}$$
 
@@ -359,11 +372,14 @@ On a donc $r=-\ln y$.
 
 **(17b)** D’après (13c), $h$ est continue, strictement croissante avant $1$ et strictement décroissante après $1$. Elle atteint son maximum $-1$ en $1$ et tend vers $-\infty$ aux deux extrémités. Le théorème des valeurs intermédiaires et la stricte monotonie donnent le décompte suivant.
 
-| Niveau $r$ | Solutions de $h(t)=r$ |
-| --- | --- |
-| $r<-1$ | **Deux**, une de chaque côté de $1$ |
-| $r=-1$ | **Une**, $t=1$ |
-| $r>-1$ | **Aucune** |
+$$
+\begin{array}{c|l}
+\text{Niveau }r & \text{Solutions de }h(t)=r\\ \hline
+r<-1 & \textbf{Deux}\text{, une de chaque côté de }1\\
+r=-1 & \textbf{Une}\text{, }t=1\\
+r>-1 & \textbf{Aucune}
+\end{array}
+$$
 
 **(17c)** Par (17a), le nombre de solutions est le même pour $F(x,y)=0$ et pour $h(t)=-\ln y$. Il y a **deux solutions si $y>e$**, **une solution $x=1$ si $y=e$** et **aucune si $0<y<e$**.
 
