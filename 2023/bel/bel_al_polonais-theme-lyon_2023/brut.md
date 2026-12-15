@@ -4,20 +4,10 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-Le thème de polonais de l’ENS de Lyon consiste à traduire du français vers le polonais. La notice de 2023 situe le sujet à la page 15 du fascicule *Épreuve de spécialité* (LC 363).
+**Révision** · GPT-6.2 Sol Ultra standard
 
 **Problématique** · Comment restituer en polonais le point de vue du texte français et le déroulement des actions ?
 
 ## Thème polonais
 
-### Q1
-
-#### Solution
-
-**Le passage français à traduire manque.** La notice indique seulement que la couverture du fascicule porte le nom de l’ENS de Lyon. Cette indication ne permet de restituer aucune phrase du thème.
-
-## Bilan
-
-La traduction intégrale reste à établir à partir de la page 15 ou de sa transcription complète, consigne comprise.
+„No, a teraz niech mi pan wszystko pokaże… Wie pan, że jeszcze nic nie widziałam, wygląda na to, że u pana jest naprawdę wspaniale…” No, odwagi, zostawia mu nadzieję, daje mu szansę… chwyta ją za rękę, pomaga jej wstać… „Tak, właśnie, proszę za mną. Proszę wybaczyć, pójdę przodem, żeby pani pokazać…”, idzie wąskim korytarzem o krok przed nią, zwrócony ku niej, otwiera wszystkie drzwi […] królowa jest u siebie w każdej z siedzib swoich wasali, nad zamkiem, który odwiedza, powiewa królewska chorągiew… Przygląda się wszystkiemu z życzliwą ciekawością, inauguruje, uruchamia, odsłania dla innych, którzy przyjdą po niej podziwiać, zdumiewać się… Drobiazg przykuwa jej wzrok, maleńka rzecz, ta ażurowa szafka na brudną bieliznę pod oknem w łazience… „Dobre to, bardzo wygodne, moim zdaniem, te ustrojstwa…” Coś się w nim przesuwa… jakiś niejasny niepokój, rozdrażnienie, jakby cień odrazy, trochę się w sobie kurczy, ma ochotę się odwrócić, odsunąć – odzywa się w nim mimo woli ten stary odruch obronny, ten, który ma… Ale gdzie mu się zdaje, że jest? Z kim? O czym myśli? Przed czym chce się tu bronić? Przed jaką pospolitością? Przed jakim ciasnym praktycyzmem? Przed jaką małostkowością? Tu przecież jesteśmy w wielkopańskim gronie, można sobie na to pozwolić, oglądać z tym błyskiem podniecenia w oczach, z tym żywym zainteresowaniem, niemal z zazdrością, szafki na brudną bieliznę […] ona może sobie pozwolić na ten luksus i docenić te „ustrojstwa” jako praktyczna kobieta, którą też potrafi być, jakież to godne podziwu, jakież to wzruszające… Sama pieli w swoim ogrodzie, sadzi kapustę, prowadzi rachunki, bezbłędnie, lubi gotować…
