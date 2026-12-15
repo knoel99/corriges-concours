@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite de spécialité musique du mercredi 11 mai 2022 dure 3 h 30 et se compose de trois exercices. Le premier (40 minutes, 5 points) demande de caractériser une version de *Jerusalem* à partir de quatre diffusions du même extrait. Le deuxième (1 h 55, 8 points) confronte le rock instrumental de Jeff Beck et le rock progressif de Pink Floyd. Le document 1 donne le début d’*Atom Heart Mother* en partition. Le troisième (55 minutes, 7 points) associe la lecture d’un article sur la musique enregistrée et le spectacle vivant à une expérience ou à des exemples musicaux précis. **Une seule question est à traiter dans le troisième exercice.** Les deux solutions en proposent chacune un modèle.
 
 Les silences entre les diffusions servent à construire le relevé. Le sujet prévoit environ vingt minutes de rédaction après la dernière écoute de *Jerusalem* et environ cinquante minutes après celle des extraits comparés. Pour le dernier exercice, on peut consacrer une dizaine de minutes à la lecture et au choix des exemples, trente-cinq minutes à la rédaction et les dernières minutes à la relecture. La calculatrice et les documents personnels sont interdits. La page 6 fournit du papier à musique pour d’éventuels exemples dans les exercices 1 et 2. Elle est à rendre avec la copie.
 
-Le texte du sujet et la partition permettent de travailler ici sur le début de Pink Floyd. Les trois fichiers sonores de l’épreuve manquent au dossier. Les étapes d’écoute aident à établir les observations qui dépendent de ces enregistrements.
+Le texte du sujet et la partition permettent de travailler ici sur le début de Pink Floyd. Les enregistrements des trois extraits manquent au dossier. La comparaison de l’exercice 2 s’appuie aussi sur les versions d’album. Le découpage exact des extraits reste à vérifier à l’écoute.
 
 ## Exercice 1 — Description d’un bref extrait d’une œuvre
 
@@ -24,7 +26,7 @@ La pulsation est le battement de référence, et le tempo en désigne la vitesse
 
 #### Solution
 
-Le sujet présente *Jerusalem* comme un traditionnel irlandais du XVIe siècle. Les quatre auditions portent sur un extrait de 3 min 11 s. L’attribution situe le répertoire. La version d’épreuve doit être entendue pour déterminer les sources sonores, les événements successifs et la façon dont ils s’articulent.
+Le sujet présente *Jerusalem* comme un traditionnel irlandais du XVIe siècle. Les quatre auditions portent sur un extrait de 3 min 11 s. L’attribution situe le répertoire, mais le sujet ne nomme ni l’interprète ni l’arrangement. **En l’absence de l’enregistrement, seule une méthode d’écoute peut être proposée pour cet exercice.**
 
 | Diffusion | Relevé à faire pendant l’écoute et le silence qui suit |
 | --- | --- |
@@ -58,7 +60,7 @@ Un **riff** est une courte figure répétée, souvent caractéristique d’un mo
 
 #### Solution
 
-*Earthquake*, de Jeff Beck (2001, 2 min 17 s), appartient à un univers de rock instrumental où la guitare électrique rencontre des procédés de production associés aux musiques électroniques. *Father’s Shout*, première partie d’*Atom Heart Mother*, de Pink Floyd (1970, 2 min 57 s), élargit les ressources du rock progressif par une écriture de cuivres. Le document 1, avec la mention « d’après Pink Floyd / Ron Geesin », montre comment le début de cette deuxième œuvre organise ses plans.
+*Earthquake*, composé par Jennifer Batten et interprété par Jeff Beck sur *You Had It Coming* (2001, extrait de 2 min 17 s), appartient à un univers de rock instrumental où la guitare électrique rencontre des procédés de production associés aux musiques électroniques. *Father’s Shout*, première partie d’*Atom Heart Mother*, de Pink Floyd (1970, extrait de 2 min 57 s), élargit les ressources du rock progressif par une écriture de cuivres. Le document 1, avec la mention « d’après Pink Floyd / Ron Geesin », montre comment le début de cette deuxième œuvre organise ses plans.
 
 | Repère sur le document 1 | Ce qui change dans la texture |
 | --- | --- |
@@ -67,11 +69,13 @@ Un **riff** est une courte figure répétée, souvent caractéristique d’un mo
 | Mesures 5 et 6 | Le premier trombone rejoint le grave. Les trois trompettes entrent avec sourdine et à la nuance *pp*, après un soupir. Leurs figures ascendantes comportent des triolets et mènent à des tenues. Le registre s’étend tandis que la pédale se poursuit. |
 | Mesure 7 et suivantes | La ligne des cors devient mobile sous les tenues des trompettes. Les trompettes reprennent ensuite avec de brèves attaques suivies de sons longs, puis des figures rapides. Le premier plan change par relais au-dessus des sons qui se poursuivent. |
 
-Cette progression donne au début de Pink Floyd un caractère d’abord suspendu, puis plus ample. Le roulement et l’orgue installent un fond continu. Les crescendos et decrescendos du grave font varier le relief avant l’ouverture du registre vers l’aigu. Le mouvement ascendant des trompettes apporte une direction. Pour qualifier l’expression chez Beck, on cherche de la même façon un lien entre un caractère et un fait précis. Des attaques serrées, si elles sont repérées, donnent de l’élan. Une tenue de guitare qui se prolonge au-dessus d’accents réguliers peut faire ressortir un autre rapport entre mouvement et continuité.
+Cette progression donne au début de Pink Floyd un caractère d’abord suspendu, puis plus ample. Le roulement et l’orgue installent un fond continu. Les crescendos et decrescendos du grave font varier le relief avant l’ouverture du registre vers l’aigu. Le mouvement ascendant des trompettes apporte une direction. Chez Beck, le son saturé de la guitare et les attaques martelées du riff donnent à la musique un caractère heurté. Pour retrouver le début du riff, on peut compter six pulsations, puis cinq. Si l’on attend un second groupe de six, l’accent initial revient un temps plus tôt que prévu. Ce cycle de onze temps crée une tension rythmique là où Pink Floyd installe l’attente par l’entrée progressive des cuivres sur le mi grave.
 
-Le contraste entre un registre aigu mis en relief et un fond grave est lisible chez Pink Floyd. Chez Beck, on peut confronter le grain de la guitare et la netteté des attaques rythmiques, puis vérifier quels éléments se détachent ou se fondent dans l’accompagnement. La localisation à gauche, au centre ou à droite, et le sentiment de proximité ou de lointain, demandent une écoute de l’enregistrement. Pour discuter la rencontre des esthétiques, on peut partir chez Pink Floyd de la coexistence de la batterie, de l’orgue et de l’écriture à plusieurs parties de cuivres. Chez Beck, la question se pose à travers la relation entre le geste de jeu électrique et la production du son et du rythme en studio.
+Le contraste entre un registre aigu mis en relief et un fond grave est lisible chez Pink Floyd. Chez Beck, le montage en boucles permet de superposer au riff d’autres sons de guitare. Le filtrage modifie la part des graves et des aigus dans le son, ce qui peut faire ressortir une ligne au sein de l’ensemble. La voix elle-même sert de motif rythmique. La localisation à gauche, au centre ou à droite, et le sentiment de proximité ou de lointain, demandent une écoute de l’enregistrement. Chez Pink Floyd, la batterie et l’orgue se mêlent à une écriture orchestrale à plusieurs parties de cuivres. Chez Beck, le travail en studio rapproche le jeu de la guitare électrique des musiques électroniques.
 
-Le développement est lisible dans la succession des entrées et le relais des cors sur la pédale de Pink Floyd. Lors des diffusions, il faut retrouver ces repères puis relever les transformations de la suite de l’extrait. Chez Beck, si une figure revient, on décrit son rythme et son contour et on les suit d’une occurrence à l’autre. Le motif peut rester identique pendant que le timbre, le registre ou la texture évoluent. S’il est lui-même modifié, on précise ce qui permet de le reconnaître malgré cette modification. Pour les deux œuvres, cette distinction permet de préciser ce qui relève du retour d’une idée, de sa variation et de l’évolution des plans autour d’elle.
+Le dessin des cors de la mesure 7 annonce le thème qui se déploie ensuite avec l’appui du groupe de rock. Dans la suite de *Father’s Shout*, un épisode contraste avec l’allure de fanfare du thème. Les trompettes répètent un motif chromatique, qui procède par demi-tons, sur les accords des cuivres graves. Des hennissements et un bruit de moteur se mêlent aux instruments. Après l’introduction, on distingue ainsi le thème (A), l’épisode contrastant (B) et la reprise du thème (A′).
+
+Chez Beck, le retour des accents du riff fournit un repère à plus courte échelle. La superposition des boucles fait varier la densité autour de ce repère. Pour distinguer une transformation de la texture d’une variation du riff lui-même, on peut frapper son rythme à chaque retour, puis en chanter le contour. Si tous deux se maintiennent, l’impression de nouveauté peut venir des autres plans ou du timbre de la guitare.
 
 > [!METHODE]
 > Pour chaque paragraphe du commentaire, nommez un objet commun aux deux extraits. Situez ensuite un fait dans chacun, puis tirez-en une comparaison. Par exemple, pour étudier un fond stable, précisez quel élément le porte, ce qui se transforme au-dessus et l’effet produit. Un numéro de mesure sert à la partition, un repère d’écoute à l’enregistrement.
@@ -93,7 +97,7 @@ L’extrait de *Réseaux* (2007, p. 179) réunit des observations sur des lieux 
 
 #### Solution
 
-L’article de *Réseaux* de 2007 décrit deux changements liés à l’enregistrement. Dans certains lieux publics, la diffusion de musique enregistrée a pris la place de musiciens présents. Le cas du juke-box qui remplace les chanteurs de bar illustre un recul bien réel de certaines occasions de jouer. Le texte associe aussi ces transformations à un déplacement du temps d’écoute vers le domicile. Des appareils de plus en plus individuels, du transistor au baladeur, permettent de choisir sa musique et le moment de l’écouter.
+L’article de *Réseaux* de 2007 décrit deux changements liés à l’enregistrement. Dans certains lieux publics, la diffusion de musique enregistrée a pris la place de musiciens présents. Le cas du juke-box qui remplace les chanteurs de bar illustre un recul bien réel de certaines occasions de jouer. Le texte associe aussi ces transformations à un déplacement du temps d’écoute vers le domicile. Le passage du poste familial au transistor dans la chambre individualise l’écoute. La station de radio choisit encore les morceaux et l’heure de leur diffusion. Avec le baladeur, l’auditeur peut choisir lui-même quel enregistrement écouter et à quel moment.
 
 Le texte envisage d’abord un secteur du spectacle vivant qui subsisterait grâce au financement public. Il met ensuite cette perspective à l’épreuve. En mars 2006, *Music Week* faisait état de records de ventes de billets au cours des deux années précédentes. Cette donnée renseigne sur la vitalité commerciale du spectacle dans le contexte évoqué. Pour juger de la situation des petits lieux ou des pratiques amateurs, il faut d’autres observations. La disparition de certaines formes de présence musicale peut coexister avec la prospérité d’une autre partie du spectacle vivant.
 
