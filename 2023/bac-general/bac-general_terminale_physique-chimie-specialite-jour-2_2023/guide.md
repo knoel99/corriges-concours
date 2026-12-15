@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Ce sujet du 21 mars 2023 (23-PYCJ2ME1) dure 3 h 30. Il comporte 31 questions réparties en trois exercices indépendants. La calculatrice est autorisée dans les conditions indiquées sur le sujet.
@@ -764,7 +766,7 @@ $$
 \varepsilon_{\min}\simeq 8{,}7\times10^{-11}\,\mathrm{F\cdot m^{-1}}
 $$
 
-Sur la figure 2, l’unité de l’axe vertical est $10^{-10}\,\mathrm{F\cdot m^{-1}}$. On part donc de la graduation $0{,}87$, on trace une horizontale jusqu’à la courbe, puis on descend jusqu’à l’axe horizontal. **La plus petite teneur en eau mesurable est d’environ $14\,\%$.**
+Sur la figure 2, l’unité de l’axe vertical est $10^{-10}\,\mathrm{F\cdot m^{-1}}$. On place donc l’ordonnée $0{,}87$ entre les graduations $0{,}8$ et $0{,}9$. On trace une horizontale jusqu’à la courbe, puis on descend jusqu’à l’axe horizontal. **La plus petite teneur en eau mesurable est d’environ $14\,\%$.**
 
 > [!PIEGE]
 > Avant de placer une permittivité sur le graphique, exprimer sa valeur dans l’unité de l’axe. Ici, une ordonnée de 1 représente $10^{-10}\,\mathrm{F\cdot m^{-1}}$.
@@ -776,7 +778,9 @@ Sur la figure 2, l’unité de l’axe vertical est $10^{-10}\,\mathrm{F\cdot m^
 
 #### Solution
 
-Le programme prend l’instant initial $t_i$, puis la boucle effectue des mesures de la tension du condensateur. Dès qu’une mesure atteint ou dépasse le seuil correspondant au temps caractéristique, la boucle se termine et le programme relève $t_f$. **Il estime $\tau$ par la différence $t_f-t_i$ et affiche ce temps.** Cette durée peut ensuite servir à calculer la teneur en eau.
+Le programme prend l’instant initial $t_i$, puis la boucle effectue des mesures de la tension du condensateur. Dès qu’une mesure atteint ou dépasse le seuil correspondant au temps caractéristique, la boucle se termine et le programme relève $t_f$. **L’objectif est d’estimer $\tau$ par la différence $t_f-t_i$ et d’afficher ce temps.** Cette durée peut ensuite servir à calculer la teneur en eau.
+
+En Python, l’instruction de la ligne 6 doit être indentée dans la boucle et commencer par `tension =`, sans le mot `float`. Les appels à `time.time()` donnent des temps en secondes. Pour afficher la durée en millisecondes comme l’annonce la ligne 9, il faut donc afficher `1000 * (t_f - t_i)`.
 
 ### Q8
 
@@ -823,5 +827,5 @@ On lit l’abscisse sur la figure 2 à l’ordonnée $1{,}3$, dans l’unité de
 
 - **Dosage par excès.** En Q8 et Q9 de l’exercice 1, les coefficients de titrage donnent le réactif restant. Le bilan de matière donne la quantité consommée. Le rapport entre les volumes ramène le prélèvement à la préparation entière.
 - **Deux usages d’une courbe.** La pente locale donne une vitesse de disparition (exercice 1, Q12). La correspondance entre une ordonnée et une abscisse donne une teneur en eau (exercice 3, Q6 et Q9). Dans chaque cas, les graduations déterminent la précision du résultat.
-- **Équations horaires.** Revoir la projection des vecteurs et l’utilisation des conditions initiales. Pour transposer l’exercice 2, écrire l’altitude de réception avant de résoudre la durée du vol, puis utiliser la vitesse verticale pour repérer le sommet.
+- **Équations horaires.** Revoir la projection des vecteurs et l’utilisation des conditions initiales. Pour transposer l’exercice 2, écrire l’altitude de réception avant de déterminer la durée du vol, puis utiliser la vitesse verticale pour repérer le sommet.
 - **Charge d’un condensateur.** Revoir la loi des mailles, la relation charge-tension et la dérivation d’une exponentielle. Le seuil à $63\,\%$ donne un repère temporel qui se combine avec la fréquence d’échantillonnage et l’étalonnage du capteur.
