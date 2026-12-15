@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 4 heures, comporte 49 questions. Après deux préliminaires, la partie II étudie les formes bilinéaires antisymétriques non dégénérées et leurs endomorphismes symplectiques. La partie III démontre de deux façons qu’une matrice symplectique réelle est de déterminant 1. La partie IV compare les contraintes de plongement d’une boule imposées par la conservation du déterminant et par celle de la forme symplectique standard.
@@ -50,7 +52,9 @@ est donc **un sous-espace vectoriel de $E$.**
 ### Q6
 #### Solution
 
-La bilinéarité assure la linéarité de $d_\omega:E\to E^*$, où $E^*=\mathcal L(E,\mathbb R)$. Son noyau est nul par non-dégénérescence. Comme $\dim E^*=\dim E<\infty$, **$d_\omega$ est un isomorphisme.**
+La bilinéarité assure la linéarité de $d_\omega:E\to E^*$, où $E^*=\mathcal L(E,\mathbb R)$. Son noyau est nul par non-dégénérescence.
+
+Pour tout espace réel $H$ de dimension finie $d$, l’évaluation sur les vecteurs d’une base définit un isomorphisme de $\mathcal L(H,\mathbb R)$ sur $\mathbb R^d$. En effet, les $d$ valeurs sur la base déterminent une unique forme linéaire et peuvent être choisies arbitrairement. Ainsi $\dim E^*=\dim E$ et **$d_\omega$ est un isomorphisme.**
 
 ### Q7
 #### Solution
@@ -293,7 +297,11 @@ Par construction, $v=\delta\circ u$ fixe $e_1$ et $f_1$. Par linéarité, il fix
 #### Solution
 
 Pour $x\in P^\omega$ et $p\in P$, on a $v(p)=p$. La conservation de $\omega$ donne
-$$\omega(v(x),p)=\omega(v(x),v(p))=\omega(x,p)=0.$$
+$$\begin{aligned}
+\omega(v(x),p)&=\omega(v(x),v(p))\\
+&=\omega(x,p)\\
+&=0.
+\end{aligned}$$
 Donc **$P^\omega$ est stable par $v$.**
 
 ### Q39
@@ -377,15 +385,18 @@ $$b_s(\psi^\top(e_1),\psi^\top(f_1))=b_s(e_1,f_1)=-1.$$
 ### Q48
 #### Solution
 
-Pour $h=e_1$ ou $h=f_1$ et tout $x$ unitaire, l’appartenance de $\psi(x)$ au cylindre implique $|\langle\psi(x),h\rangle|\le r$. Par transposition et passage au supremum,
-$$\|\psi^\top(h)\|=\sup_{\|x\|=1}|\langle\psi(x),h\rangle|\le r.$$
+Fixons $h\in\{e_1,f_1\}$ et posons $w=\psi^\top(h)$. Pour tout $x$ unitaire, l’appartenance de $\psi(x)$ au cylindre implique
+$$|\langle\psi(x),h\rangle|\le r.$$
+Par transposition, on obtient $|\langle x,w\rangle|\le r$. Si $w\ne0$, le choix $x=w/\|w\|$ donne $\|w\|\le r$. Cette inégalité vaut aussi si $w=0$.
+
 Comme l’une de ces deux normes est au moins 1 par Q47, **$1\le r$.**
 
 ### Q49
 #### Solution
 
-Par linéarité, $\psi(B^{2m}(R))\subset Z^{2m}(R')$ équivaut à $\psi(B^{2m}(1))\subset Z^{2m}(R'/R)$. Par Q48, cela impose $R\le R'$. Réciproquement, si $R\le R'$, la somme $x_1^2+y_1^2$ est au plus $R'^2$ sur la boule de rayon $R$ : l’identité, symplectique, convient. Ainsi
-$$\boxed{\exists\,\psi\in\mathrm{Symp}_{b_s}(\mathbb R^{2m}),\quad \psi(B^{2m}(R))\subset Z^{2m}(R')\iff R\le R'}$$
+Par linéarité, $\psi(B^{2m}(R))\subset Z^{2m}(R')$ équivaut à $\psi(B^{2m}(1))\subset Z^{2m}(R'/R)$. Par Q48, cela impose $R\le R'$. Réciproquement, si $R\le R'$, la somme $x_1^2+y_1^2$ est au plus $R'^2$ sur la boule de rayon $R$ : l’identité, symplectique, convient.
+
+**Le plongement symplectique demandé existe si et seulement si $R\le R'$.**
 
 ## Bilan
 
