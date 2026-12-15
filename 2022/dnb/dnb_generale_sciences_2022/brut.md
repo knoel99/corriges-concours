@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure une heure et compte pour 50 points. Les sciences de la vie et de la Terre et la technologie disposent chacune de 30 minutes et valent chacune 25 points. Les deux disciplines sont traitées sur la même copie, avec les deux annexes de technologie à rendre.

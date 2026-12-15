@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment obtenir à la fois l'insertion en tête d'une liste chaînée et un accès rapide par indice ? Le sujet propose de découper la suite en blocs. Chaque bloc est un arbre dont on connaît la taille sans avoir à le parcourir. La difficulté est de choisir les tailles des blocs pour qu'ajouter une valeur en tête ne provoque pas une cascade de réorganisations.
@@ -108,19 +110,21 @@ Pour transcrire le type en C standard, `enum { N = 8 };` fournit la constante en
 
 #### Solution
 
-On utilisera aussi la fonction `poids` dans la partie III. Le décalage donné en annexe calcule une puissance de deux en une opération dans le modèle du sujet. Pour la hauteur $-1$, la même expression donnera 0.
+On utilisera aussi la fonction `poids` dans la partie III, avec un poids nul pour la hauteur $-1$. Pour une hauteur $h\ge 0$, on décompose le poids en $2^h+(2^h-1)$. Il suffit ainsi de calculer $2^h$ par un décalage, et chaque résultat intermédiaire tient dans un `int` dès lors que le poids y tient.
 
 ```c
-static int poids(int h) {
-    return (1 << (h + 1)) - 1;
+int poids(int h) {
+    if (h == -1) return 0;
+    int puissance = 1 << h;
+    return puissance + (puissance - 1);
 }
 
 int rg_to_int(rg g) {
     int m = 0;
-    for (int i = 0; i < N; ++i) {
+    for (int i = 0; i < N; i = i + 1) {
         if (g.chiffres[i]) {
             int d = (g.position == i) ? 2 : 1;
-            m += d * poids(i);
+            m = m + d * poids(i);
         }
     }
     return m;
@@ -201,7 +205,7 @@ bool rg_decr(rg *s) {
     int j = s->position;
     if (j == -1) {
         j = 0;
-        while (j < N && !s->chiffres[j]) ++j;
+        while (j < N && !s->chiffres[j]) j = j + 1;
         if (j == N) return false;
     }
 
@@ -325,12 +329,12 @@ arb arb_trouve(arb a, int n, int k) {
         int debut_droit = 1 << n;
         if (k < debut_droit) {
             a = a->fils_g;
-            --k;
+            k = k - 1;
         } else {
             a = a->fils_d;
-            k -= debut_droit;
+            k = k - debut_droit;
         }
-        --n;
+        n = n - 1;
     }
     return a;
 }
@@ -405,7 +409,7 @@ lg lg_init(int N) {
     lg l = { .hauteur_e = -1, .extra = NULL, .nb_arbres = N };
     l.arbres = malloc((size_t)N * sizeof *l.arbres);
     assert(l.arbres != NULL);
-    for (int i = 0; i < N; ++i) l.arbres[i] = NULL;
+    for (int i = 0; i < N; i = i + 1) l.arbres[i] = NULL;
     return l;
 }
 ```
@@ -423,8 +427,8 @@ On additionne un poids par arbre non vide, et non un poids par valeur distincte 
 ```c
 int lg_card(lg l) {
     int m = poids(l.hauteur_e);
-    for (int i = 0; i < l.nb_arbres; ++i)
-        if (l.arbres[i] != NULL) m += poids(i);
+    for (int i = 0; i < l.nb_arbres; i = i + 1)
+        if (l.arbres[i] != NULL) m = m + poids(i);
     return m;
 }
 ```
@@ -443,16 +447,16 @@ La liste des blocs à examiner est l'exceptionnel, puis les arbres ordinaires da
 arb lg_trouve(lg l, int k) {
     int t = poids(l.hauteur_e);
     if (k < t) return arb_trouve(l.extra, l.hauteur_e, k);
-    k -= t;
+    k = k - t;
 
-    for (int i = 0; i < l.nb_arbres; ++i) {
+    for (int i = 0; i < l.nb_arbres; i = i + 1) {
         if (l.arbres[i] != NULL) {
             t = poids(i);
             if (k < t) return arb_trouve(l.arbres[i], i, k);
-            k -= t;
+            k = k - t;
         }
     }
-    return NULL;  /* impossible sous la precondition */
+    return NULL;  /* inaccessible pour un indice valide */
 }
 ```
 
@@ -592,16 +596,18 @@ Pour le type initial du sujet, une réalisation possible est :
 ```c
 bool lg_agrandit(lg *l) {
     int n = l->nb_arbres;
-    arb *a = realloc(l->arbres, (size_t)(n + 1) * sizeof *a);
+    arb *a = malloc((size_t)(n + 1) * sizeof *a);
     if (a == NULL) return false;
+    for (int i = 0; i < n; i = i + 1) a[i] = l->arbres[i];
     a[n] = NULL;
+    free(l->arbres);
     l->arbres = a;
     l->nb_arbres = n + 1;
     return true;
 }
 ```
 
-Le pointeur temporaire évite de perdre l'ancien tableau en cas d'échec. En cas de succès, on conserve le **même descripteur** et les **mêmes nœuds**. En revanche, on ne peut imposer à l'allocateur de conserver l'adresse du tableau : si l'espace contigu suivant est indisponible, il faut déplacer $N$ pointeurs. Le pire cas est donc en $\Theta(N)$, logarithmique en la capacité maximale de la liste initiale.
+Avec une allocation initiale de $N$ cases, la case d'indice $N$ est hors du tableau. En cas d'échec de la nouvelle allocation, l'ancien tableau reste utilisable. En cas de succès, on conserve le **même descripteur** et les **mêmes nœuds**. On déplace le tableau en recopiant ses $N$ pointeurs. L'opération coûte donc $\Theta(N)$, soit un temps logarithmique en la capacité maximale de la liste initiale.
 
 **Pour des agrandissements répétés**, on peut distinguer le nombre de rangs utilisables de la taille physique réservée. Ajouter un rang coûte un temps constant tant qu'il reste une case de réserve. En doublant la taille physique lorsqu'elle est épuisée, les nombres de pointeurs recopiés forment une progression géométrique : le coût devient constant **amorti**, pas nécessairement constant pour chaque appel. Si l'on abandonne le tableau au profit d'une chaîne des seuls rangs occupés, le nouveau rang vide peut même rester implicite : il suffit alors de modifier la borne $N$.
 
@@ -646,7 +652,7 @@ sem_init(&libres, 0, M_N)
 sem_init(&occupes, 0, 0)
 ```
 
-Avec un cardinal initial $m$ différent de zéro, on initialiserait plutôt `libres` à $M_N-m$ et `occupes` à $m$. `sem_wait` prélève un jeton s'il y en a un, sinon attend ; `sem_post` rend un jeton.
+Avec un cardinal initial $m$ différent de zéro, on initialiserait `libres` à $M_N-m$ et `occupes` à $m$. Le rappel de l'annexe doit être précisé au passage par zéro. `sem_wait` prélève un jeton s'il y en a un, y compris le dernier. S'il n'y en a aucun, le fil attend qu'un `sem_post` en fournisse un.
 
 ```text
 Producteur :
@@ -669,7 +675,7 @@ Consommateur :
         utiliser v hors de la section critique
 ```
 
-La réservation garantit qu'une place ou un élément est disponible pour l'opération ; le booléen de cette opération doit donc indiquer le succès. Le mutex garantit, lui, qu'aucun autre agent ne voit la liste pendant la fusion ou la séparation des blocs. Les jetons ne nomment pas les éléments : l'ordre de retrait reste bien celui d'une **pile**.
+Chaque jeton initial correspond à une place ou à un élément effectivement disponible. Une opération rend le jeton opposé après avoir créé la ressource correspondante. De plus, chaque fil doit obtenir son propre jeton avant d'utiliser une ressource. Il reste donc assez de places ou d'éléments pour les opérations en attente d'exécution dont le jeton a déjà été réservé, ce qui garantit le succès de l'empilement ou du dépilement. Le mutex rend les manipulations de la liste exclusives. Les jetons servent à compter les éléments disponibles, et le dépilement impose leur ordre de retrait.
 
 > [!PIEGE]
 > Prendre le mutex puis attendre un jeton peut bloquer tout le système : le fil qui pourrait fournir ce jeton aurait besoin du même mutex. Autre distinction utile : pendant une opération, un jeton peut déjà avoir été réservé sans que la liste ait encore été modifiée. Les compteurs décrivent des disponibilités, pas une lecture instantanée du cardinal à chaque instruction.

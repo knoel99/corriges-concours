@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Pour l’épreuve de 3 h 30, indiquez sur la copie le numéro du seul sujet choisi. Chaque dossier réunit trois documents. Il donne lieu à une **synthèse en anglais d’environ 500 mots** (16 points), puis à une **traduction en français** (4 points). Le dictionnaire unilingue non encyclopédique est autorisé.
@@ -23,7 +25,7 @@ Vous pouvez consacrer 40 minutes au choix et à la lecture, 35 au tableau de con
 
 #### Solution
 
-Le souvenir passe d’une photographie découverte dans un magazine chez le coiffeur de Pinner à l’écoute de *Heartbreak Hotel* en famille. La curiosité de la mère, qui achète le disque, et l’irritation du père dessinent deux réceptions au sein du foyer. La comparaison avec un extraterrestre relie une allure inconnue à un son lent et chargé d’écho. Le rappel de *Rock Around The Clock* situe cette étrangeté au sein même du rock and roll. John relit l’événement à la lumière du malaise de la Grande-Bretagne des années 1950 tout en affirmant son attachement à Pinner.
+Le souvenir passe d’une photographie découverte dans un magazine chez le coiffeur de Pinner à l’écoute de *Heartbreak Hotel* en famille. L’enthousiasme de la mère, qui achète le disque, contraste avec le jugement du père, pour qui c’est à peine de la musique. La comparaison avec un extraterrestre relie une allure inconnue à un son lent et chargé d’écho. Le rappel de *Rock Around The Clock* situe cette étrangeté au sein même du rock and roll. John relit l’événement à la lumière du malaise de la Grande-Bretagne des années 1950 tout en affirmant son attachement à Pinner.
 
 ### Document B — Bruce Springsteen, *Born to Run*, 2016
 
@@ -107,7 +109,7 @@ Le plan suit la circulation de l’image et du son, leurs effets sur les conduit
 
 #### Solution
 
-Le week-end précédent, je feuilletais les magazines chez le coiffeur du quartier en attendant qu’on me coupe les cheveux, quand je suis tombé sur une photo de l’homme le plus bizarre que j’aie jamais vu. Ses vêtements, ses cheveux, jusqu’à sa façon de se tenir, tout chez lui avait l’air extraordinaire. À côté des gens qu’on pouvait voir à travers la vitrine du salon, à Pinner, dans la banlieue nord-ouest de Londres, il aurait tout aussi bien pu être vert vif, avec des antennes qui lui sortaient du front.
+Le week-end précédent, je feuilletais les magazines chez le coiffeur du quartier en attendant qu’on me coupe les cheveux, quand je suis tombé sur une photo d’un homme qui avait l’allure la plus bizarre que j’aie jamais vue. Ses vêtements, ses cheveux, jusqu’à sa façon de se tenir, tout chez lui avait l’air extraordinaire. À côté des gens qu’on pouvait voir à travers la vitrine du salon, à Pinner, dans la banlieue nord-ouest de Londres, il aurait tout aussi bien pu être vert vif, avec des antennes qui lui sortaient du front.
 
 > [!METHODE]
 > Dans un récit au passé, le français peut utiliser l’imparfait pour une action déjà en cours quand survient un événement. Le repère « le week-end précédent » situe le retour en arrière. Le passé composé marque la trouvaille, et le conditionnel passé préserve l’image de l’extraterrestre suggérée par *might as well have been*.
@@ -217,7 +219,7 @@ J’ai levé les yeux vers le plafond, haut et fissuré, et, pendant une quinzai
 ## Pièges à éviter
 
 > [!PIEGE]
-> Distinguez les lieux traversés des lieux imaginés chez Kerouac. Le narrateur évoque Denver et San Francisco depuis le camion. Sa halte effective se situe à Des Moines.
+> Distinguez les lieux traversés des lieux imaginés chez Kerouac. Le narrateur évoque Denver et San Francisco depuis le camion. Après une première halte de nuit dans une ville de l’Iowa, il s’arrête à l’hôtel à Des Moines.
 
 ## Bilan
 

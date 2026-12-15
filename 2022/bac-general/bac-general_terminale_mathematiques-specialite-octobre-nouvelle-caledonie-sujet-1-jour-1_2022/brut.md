@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 22-MATJ1NC1 dure quatre heures et autorise la calculatrice selon les modalités de l’énoncé. Le candidat choisit trois des quatre exercices, chacun noté sur 7 points, puis le total est ramené sur 20. Les quatre exercices sont corrigés ici. Ils portent sur le logarithme et la convexité, les suites et l’exponentielle, la géométrie dans l’espace et les probabilités.
@@ -234,7 +236,7 @@ $$
 
 On en déduit $x_I=\tfrac32$. En reportant cette valeur dans l’équation du plan $(EHI)$, on obtient $z_I=2$.
 
-La figure de la page 4 place le pignon $EIF$ dans le prolongement de la façade $ABFE$, dans le plan d’équation $y=0$. On en déduit
+Comme le suggère la figure de la page 4, on suppose que le pignon $EIF$ est dans le plan de la façade $ABFE$, d’équation $y=0$. Cette hypothèse donne $y_I=0$. On en déduit
 
 $$
 \boxed{I\left(\tfrac32\,;\,0\,;\,2\right)}

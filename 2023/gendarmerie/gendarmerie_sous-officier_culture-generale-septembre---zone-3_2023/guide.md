@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 « Le monde de demain sera-t-il virtuel ? » est le sujet de la composition de culture générale du concours externe. L’épreuve dure trois heures, son coefficient est de 7 et toute note inférieure à 6 sur 20 est éliminatoire. L’extrait de l’arrêté du 27 avril 2011 modifié reproduit sur la feuille demande un point de vue argumenté en français, organisé en introduction, parties et conclusion. La longueur est libre.
@@ -43,7 +45,7 @@ Une autre problématique est possible. Dans quelle mesure la vie collective pour
 
 ## Plan détaillé
 
-Ce plan suit les degrés de substitution possibles. Il part des activités que l’on peut exercer en ligne, examine les conditions dont elles dépendent et en tire des critères pour organiser leur coexistence avec les activités sur place.
+Ce plan suit les degrés de substitution possibles. Il part des activités que l’on peut mener à distance ou en simulation, examine les conditions dont elles dépendent et en tire des critères pour les associer aux actes qui exigent une présence physique.
 
 ### Partie I — Les espaces virtuels deviennent des lieux ordinaires d’action
 
@@ -57,7 +59,7 @@ Ce plan suit les degrés de substitution possibles. Il part des activités que l
 
 - **I.1 — Continuer à agir ensemble malgré la distance.** L’exemple de l’entreprise chez Pierre Lévy montre comment des échanges réguliers et des documents partagés organisent le travail de personnes dispersées. Au printemps 2020, en France, les cours à distance ont permis de maintenir certains échanges entre enseignants et élèves pendant la fermeture des classes. Cette possibilité garde son intérêt quand le trajet fait obstacle à un rendez-vous régulier.
 - **I.2 — Créer un environnement sur lequel on peut agir.** Dans *Minecraft*, un groupe peut élaborer un projet au fil de plusieurs connexions grâce aux traces laissées par chaque joueur dans l’espace partagé. Un simulateur de vol exploite autrement la possibilité de modifier l’environnement. En répétant une manœuvre sous différentes conditions météorologiques, l’élève peut isoler l’effet d’un paramètre et comprendre comment ajuster sa décision. La coopération et l’entraînement bénéficient ainsi de propriétés de l’environnement simulé.
-- *Transition.* Ces usages expliquent pourquoi certaines activités pourraient se dérouler principalement en ligne. Pour apprécier la portée de ce changement, il faut revenir aux conditions de leur réalisation.
+- *Transition.* Une classe à distance dépend d’un réseau, tandis qu’un simulateur peut fonctionner hors ligne. De quels moyens matériels chacune de ces activités a-t-elle besoin ?
 
 ### Partie II — Les activités virtualisées gardent des conditions matérielles et humaines
 
@@ -83,7 +85,7 @@ Ce plan suit les degrés de substitution possibles. Il part des activités que l
 
 #### Solution
 
-- **III.1 — Rendre la combinaison des accès praticable.** Certaines démarches en ligne affranchissent des horaires du guichet. La fracture numérique désigne les inégalités d’équipement, de connexion et de compétences qui peuvent empêcher un usager de mener la démarche à son terme. Dans une maison France services, un conseiller peut aider à saisir les informations demandées et à comprendre la suite du dossier. Mesurez le bénéfice du numérique en suivant la démarche jusqu’à sa validation, possibilités d’aide comprises.
+- **III.1 — Rendre la combinaison des accès praticable.** Certaines démarches en ligne affranchissent les usagers des horaires du guichet. La fracture numérique désigne les inégalités d’équipement, de connexion et de compétences qui peuvent empêcher un usager de mener la démarche à son terme. Dans une maison France services, un conseiller peut aider à saisir les informations demandées et à comprendre la suite du dossier. Mesurez le bénéfice du numérique en suivant la démarche jusqu’à sa validation, possibilités d’aide comprises.
 - **III.2 — Assurer la protection des données et la possibilité d’un recours.** Le gestionnaire d’une plateforme fixe ses modalités d’accès et les informations à renseigner. Le principe de minimisation du règlement général sur la protection des données permet de juger ses demandes au regard du but du traitement. Pour un devoir, l’établissement a besoin de pouvoir attribuer le fichier à son auteur. En cas d’erreur bloquant l’envoi, la possibilité de joindre un interlocuteur rend l’accès plus fiable.
 - *Transition vers la conclusion.* Ces choix aident à comprendre pourquoi l’essor du virtuel peut prendre des formes différentes à possibilités techniques comparables.
 

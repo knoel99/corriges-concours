@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment le vent peut-il faire avancer une planche vers l’amont ? Pourquoi les crêtes des vagues arrivent-elles souvent presque parallèles à la plage ? Les deux parties de **Planche à voile et vagues** traitent ces questions indépendamment. Dans les deux cas, la difficulté tient au choix du bilan : additionner des forces n’est pas additionner leurs intensités ; raccorder des phases n’est pas raccorder des flux d’énergie.
@@ -11,7 +13,7 @@ Comment le vent peut-il faire avancer une planche vers l’amont ? Pourquoi les 
 - **Q1 à Q14 — Planche à voile.** Le flux de quantité de mouvement donne d’abord un ordre de grandeur de la poussée. On passe ensuite à des lois de force mesurées, quadratiques en vitesse relative. Au près, les bases dans lesquelles s’expriment les actions de l’air et de l’eau sont différentes.
 - **Q15 à Q30 — Vagues.** Les bilans de masse et de quantité de mouvement conduisent à un problème pour le potentiel des vitesses. Sa résolution demande de distinguer le fond, la surface mobile et la surface au repos. On utilise ensuite la relation de dispersion sans avoir à recalculer l’écoulement.
 
-**Organisation possible des 4 heures, sans calculatrice :** réserver environ 1 h 30 à la planche, 2 h 10 aux vagues et 20 min à la lecture et aux vérifications. Les bilans de Q1–Q3 et Q15–Q17, le changement de référentiel de Q5 et les limites de Q25 constituent des entrées accessibles. Les calculs les plus sensibles aux signes sont Q4, Q7 et Q19–Q24. Pour les schémas absents de l’extraction, les solutions précisent les constructions plutôt que de supposer une orientation du dessin.
+**Organisation possible des 4 heures, sans calculatrice :** réserver environ 1 h 30 à la planche, 2 h 10 aux vagues et 20 min à la lecture et aux vérifications. Les bilans de Q1–Q3 et Q15–Q17, le changement de référentiel de Q5 et les limites de Q25 constituent des entrées accessibles. Les calculs les plus sensibles aux signes sont Q4, Q7 et Q19–Q24.
 
 ## Partie I — Étude de la planche à voile
 
@@ -42,7 +44,7 @@ $$\boxed{N=\frac{\rho_a}{m}S v_v\tau}$$
 
 Dans le référentiel galiléen où la voile est fixe, la quantité de mouvement incidente est $m v_v\hat e_x$. Le modèle suppose qu’elle est entièrement cédée à la voile : il ne s’agit pas d’une réflexion élastique. L’impulsion de la voile sur la molécule est donc $-m v_v\hat e_x$, si l’on néglige les actions extérieures sur la molécule pendant le choc.
 
-L’impulsion réciproque a le signe opposé. En divisant son intégrale temporelle par la durée du transfert, on trouve la force moyenne **de la molécule sur la voile** :
+L’impulsion réciproque a le signe opposé. En divisant cette impulsion par la durée du transfert, on trouve la force moyenne **de la molécule sur la voile** :
 
 $$\boxed{\vec f=\frac{m v_v}{\tau}\hat e_x}$$
 
@@ -77,18 +79,17 @@ Appelons $T$ la tête de mât et $B$ le sommet libre de la voile. Le triangle co
 
 $$\boxed{S=\tfrac12 a^2\sin\alpha}$$
 
-La verticale issue de $O$ rencontre $TB$ en $I$. Prenons d’abord le morceau $OTI$, qui contient le mât. Son angle en $O$ est $\theta$, celui en $T$ est $\alpha$, et celui en $I$ est donc $\pi-(\alpha+\theta)$. La loi des sinus s’écrit
+La verticale issue de $O$ rencontre $TB$ en $I$. Le morceau grisé à droite sur la figure 1 est le triangle $OTI$, qui contient le mât.
+
+Ses angles en $O$ et en $T$ sont $\theta$ et $\alpha$. L’angle restant vaut $\pi-(\alpha+\theta)$. La loi des sinus s’écrit
 
 $$\frac{TI}{\sin\theta}=\frac{a}{\sin(\alpha+\theta)}.$$
 
-Pour comparer les aires, changeons de base : les bases $TI$ et $TB$ sont portées par la même droite et le sommet $O$ est commun. Le rapport des aires vaut donc $TI/TB$. Cela identifie les deux morceaux sans ambiguïté :
+Pour comparer les aires, changeons de base : les bases $TI$ et $TB$ sont portées par la même droite et le sommet $O$ est commun. Le rapport des aires vaut donc $TI/TB$, d’où
 
-| Morceau à droite sur la vue choisie | Aire $S'$ |
-|---|---|
-| Triangle $OTI$, contenant le mât | $\displaystyle \frac{a^2\sin\alpha}{2}\frac{\sin\theta}{\sin(\alpha+\theta)}$ |
-| Triangle $OIB$, pour la vue miroir | $\displaystyle \frac{a^2\sin\alpha}{2}\left(1-\frac{\sin\theta}{\sin(\alpha+\theta)}\right)$ |
+$$\boxed{S'=\frac{a^2\sin\alpha}{2}\frac{\sin\theta}{\sin(\alpha+\theta)}}$$
 
-La vue extraite ne montre pas le grisé. En revanche, le réglage est indépendant du sens de vue. La force par unité d’aire est la même sur toute la voile ; pour partager la poussée en deux, $I$ doit être **le milieu de $TB$**. On obtient successivement
+La force par unité d’aire est la même sur toute la voile. Pour partager la poussée en deux, $I$ doit être **le milieu de $TB$**. On obtient successivement
 
 $$\begin{aligned}
 2\sin\theta_d&=\sin(\alpha+\theta_d),\\
@@ -99,7 +100,7 @@ Ainsi,
 
 $$\boxed{\tan\theta_d=\frac{\sin\alpha}{2-\cos\alpha}}$$
 
-Pour $\alpha=60^\circ$, le triangle est équilatéral : la médiane issue de $O$ y est aussi bissectrice. On retrouve, sans calculatrice, **$\theta_d=30^\circ$**, soit $0{,}52\ \mathrm{rad}$. Ce cas particulier vérifie le signe moins au dénominateur, mal restitué dans l’extraction.
+Pour $\alpha=60^\circ$, le triangle est équilatéral : la médiane issue de $O$ y est aussi bissectrice. On retrouve, sans calculatrice, **$\theta_d=30^\circ$**, soit $0{,}52\ \mathrm{rad}$.
 
 > [!METHODE]
 > Une droite issue d’un sommet partage un triangle en deux aires égales si elle passe par le milieu du côté opposé. Elle ne partage pas pour autant l’angle en deux angles égaux dans un triangle quelconque.
@@ -126,11 +127,11 @@ L’eau est au repos dans le référentiel d’étude : la résistance de l’ea
 
 $$\tfrac12\rho_a C_v S(v_v-v_p)^2=\tfrac12\rho_e C_p S_p v_p^2.$$
 
-Notons $\gamma=\sqrt{\rho_e C_p S_p/(\rho_a C_v S)}$. Toutes les grandeurs dont on prend la racine sont maintenant de signe connu ; il reste $v_v-v_p=\gamma v_p$, puis
+Avec $\sigma=\sqrt{\rho_e C_p S_p/(\rho_a C_v S)}$, la racine positive donne $v_v-v_p=\sigma v_p$, puis
 
-$$\boxed{v_p=\frac{v_v}{1+\gamma}}$$
+$$\boxed{v_p=\frac{v_v}{1+\sigma}}$$
 
-Pour une résistance non nulle, $\gamma>0$ : **la vitesse est strictement inférieure à celle du vent**. L’essai $v_p=v_v$ le confirme immédiatement : il resterait de la résistance dans l’eau, mais il n’y aurait plus de vent dans la voile.
+Pour une résistance non nulle, $\sigma>0$ : **la vitesse est strictement inférieure à celle du vent**. L’essai $v_p=v_v$ le confirme immédiatement : il resterait de la résistance dans l’eau, mais il n’y aurait plus de vent dans la voile.
 
 ### I.B — Navigation « au près »
 
@@ -163,9 +164,24 @@ Leur intensité est la même. Cela ne dit pas que leurs points d’application c
 
 1. Au centre des efforts de la voile, additionner la portance normale au vent apparent et la traînée parallèle à ce vent. La diagonale issue de ce centre est $\vec F_{\rm pro}$.
 2. Au niveau de la planche et de sa dérive, tracer $\vec F_{\rm res}$ parallèle à cette diagonale, en sens contraire et de même longueur à l’échelle des forces.
-3. Choisir un point $A$ et tracer $\overrightarrow{AB}=\vec v_p$ dans la direction de la **route**, vers l’avant. Respecter l’angle entre cette route et l’axe de la planche. De $B$, reporter le vecteur vent apparent $\overrightarrow{BC}=\vec v_{\rm va}$. La flèche de $A$ vers $C$ est le vent réel, car $\vec v_v=\vec v_p+\vec v_{\rm va}$.
+3. Tracer $\overrightarrow{AB}=\vec v_p$ de longueur arbitraire selon la flèche qui indique la **route**, vers l’avant.
+4. Le vent réel est dirigé selon $+\hat e_x$, vers le bas sur la figure 2. Depuis $A$, tracer une demi-droite dans cette direction. Depuis $B$, tracer une demi-droite parallèle au vent apparent indiqué en figure 3 et de même sens. Leur intersection donne $C$.
 
-La projection de $\vec v_v$ sur la route doit être négative pour représenter l’allure demandée. Ce contrôle fixe le bon sens du triangle sans avoir besoin des longueurs de la figure.
+La flèche $\overrightarrow{BC}$ représente le vent apparent. La flèche $\overrightarrow{AC}$ représente le vent réel puisque $\vec v_v=\vec v_p+\vec v_{\rm va}$. La projection de $\vec v_v$ sur la route est négative, comme attendu au près.
+
+```text
+                                  ● B
+                              ↗  ╱
+                        v_p ╱   ╱
+                           ╱   ╱
+                        A ●   ↙ v_va
+                          │  ╱
+                      v_v ↓ ╱
+                          │╱
+                        C ●
+
+   ↖ F_res (planche et dérive)     ↘ F_pro (voile, en C_E)
+```
 
 > [!PIEGE]
 > La résultante de l’eau n’est pas une simple force de frottement tangentielle à la route. La dérive permet aussi une force latérale. Par ailleurs, le bilan de translation n’est pas un bilan des moments des forces.
@@ -189,7 +205,7 @@ En revanche, en projetant la force de la voile, on élimine sa portance par orth
 
 $$\vec F_{\rm pro}\cdot\vec v_{\rm va}=\tfrac12\rho_a S C_{v,\parallel}v_{\rm va}^3\geq0.$$
 
-Ces deux projections ne peuvent être celles de vecteurs positivement colinéaires. La force aérodynamique a donc une composante **transversale à la route** que l’eau doit compenser. On en déduit **$\beta_e\ne0$**. C’est une condition nécessaire, pas une condition suffisante d’équilibre.
+Ces deux projections ne peuvent être celles de vecteurs positivement colinéaires. Une traînée hydrodynamique axiale seule ne peut donc équilibrer la force de la voile. On en déduit **$\beta_e\ne0$**. C’est une condition nécessaire, pas une condition suffisante d’équilibre.
 
 ### Q10
 > [!INDICATION]
@@ -210,11 +226,11 @@ $$\|\vec F_{\rm res}\|=\tfrac12\rho_e S_p v_p^2\sqrt{C_{p,\perp}^2+C_{p,\paralle
 
 Les coefficients de voile sont pris à l’angle d’attaque de la voile ; ceux de planche à l’angle de dérive. En isolant le rapport $v_{\rm va}^2/v_p^2$, on obtient le paramètre sans dimension
 
-$$\boxed{\gamma_1=\frac{\rho_e S_p}{\rho_a S}\frac{\sqrt{C_{p,\parallel}^2+C_{p,\perp}^2}}{\sqrt{C_{v,\parallel}^2+C_{v,\perp}^2}}}$$
+$$\boxed{\sigma_1=\frac{\rho_e S_p}{\rho_a S}\frac{\sqrt{C_{p,\parallel}^2+C_{p,\perp}^2}}{\sqrt{C_{v,\parallel}^2+C_{v,\perp}^2}}}$$
 
 Enfin, l’expression géométrique de $v_{\rm va}^2$ obtenue en Q7 fournit la relation (5) :
 
-$$\boxed{v_p^2+v_v^2+2v_pv_v\cos\beta_0=\gamma_1 v_p^2}$$
+$$\boxed{v_p^2+v_v^2+2v_pv_v\cos\beta_0=\sigma_1 v_p^2}$$
 
 > [!PIEGE]
 > Égaler les deux traînées entre elles et les deux portances entre elles serait injustifié : la direction du vent apparent n’est pas la direction de la route. L’égalité des normes est nécessaire ; elle ne dispense pas du réglage des directions pour réaliser effectivement l’équilibre.
@@ -227,9 +243,9 @@ $$\boxed{v_p^2+v_v^2+2v_pv_v\cos\beta_0=\gamma_1 v_p^2}$$
 
 Introduisons deux nombres sans dimension : le rapport $r=v_v/v_p$ et le cosinus $c=\cos\beta_0$. Le premier est strictement positif pour la navigation envisagée ; le second appartient à $]0,1[$. L’équation se réduit à
 
-$$\gamma_1=1+r^2+2rc.$$
+$$\sigma_1=1+r^2+2rc.$$
 
-Les deux termes dépendant de $r$ sont positifs. Ainsi **$\gamma_1>1$**. On retrouve l’interprétation de Q7 : $\gamma_1$ est le rapport du carré du vent apparent au carré de la vitesse de la planche.
+Les deux termes dépendant de $r$ sont positifs. Ainsi **$\sigma_1>1$**. On retrouve l’interprétation de Q7 : $\sigma_1$ est le rapport du carré du vent apparent au carré de la vitesse de la planche.
 
 ### Q12
 > [!INDICATION]
@@ -237,31 +253,33 @@ Les deux termes dépendant de $r$ sont positifs. Ainsi **$\gamma_1>1$**. On retr
 
 #### Solution
 
-Pour une direction donnée, la fonction $h(r)=1+r^2+2rc$ a pour dérivée $2(r+c)>0$. Le régime uniforme impose $h(r)=\gamma_1$ et le seuil $v_p=v_v$ correspond à $r=1$. Il suffit donc d’évaluer la fonction au seuil : $h(1)=2+2c$.
+Pour une direction donnée, la fonction $h(r)=1+r^2+2rc$ a pour dérivée $2(r+c)>0$. Le régime uniforme impose $h(r)=\sigma_1$ et le seuil $v_p=v_v$ correspond à $r=1$. Il suffit donc d’évaluer la fonction au seuil : $h(1)=2+2c$.
 
-La planche est plus rapide que le vent si $r$ est **inférieur** à $1$, soit si $\gamma_1<h(1)$. On trouve bien
+La planche est plus rapide que le vent si $r$ est **inférieur** à $1$, soit si $\sigma_1<h(1)$. On trouve bien
 
-$$\boxed{\cos\beta_0>\frac{\gamma_1-2}{2}}$$
+$$\boxed{\cos\beta_0>\frac{\sigma_1-2}{2}}$$
 
-L’égalité caractérise des vitesses égales. À titre de contrôle, si $\gamma_1\geq4$, aucun angle aigu ne vérifie le critère ; pour $1<\gamma_1\leq2$, tout angle du domaine le vérifie dans l’équation scalaire.
+L’égalité caractérise des vitesses égales. À titre de contrôle, si $\sigma_1\geq4$, aucun angle aigu ne vérifie le critère ; pour $1<\sigma_1\leq2$, tout angle du domaine le vérifie dans l’équation scalaire.
 
 ### Q13
 > [!INDICATION]
-> Garder le vent réel et le réglage $\gamma_1$ fixes. Étudier comment doit varier $r$ quand le cosinus de l’angle augmente.
+> Garder le vent réel et le réglage $\sigma_1$ fixes. Étudier comment doit varier $r$ quand le cosinus de l’angle augmente.
 
 #### Solution
 
-La solution positive de $r^2+2cr+1-\gamma_1=0$ est
+La solution positive de $r^2+2cr+1-\sigma_1=0$ est
 
-$$r=\sqrt{c^2+\gamma_1-1}-c.$$
+$$r=\sqrt{c^2+\sigma_1-1}-c.$$
 
 L’autre solution est négative et ne peut pas être un rapport de normes. À réglage fixé,
 
-$$\frac{\mathrm dr}{\mathrm dc}=\frac{c}{\sqrt{c^2+\gamma_1-1}}-1<0.$$
+$$\frac{\mathrm dr}{\mathrm dc}=\frac{c}{\sqrt{c^2+\sigma_1-1}}-1<0.$$
 
-Quand $c$ croît, $r$ diminue et la vitesse $v_v/r$ augmente. Or le cosinus est décroissant en $\beta_0$ dans le domaine étudié. **Il faut donc choisir l’angle $\beta_0$ le plus petit possible.** L’intervalle étant ouvert, il s’agit mathématiquement d’une borne supérieure, obtenue en faisant tendre $c$ vers $1$ :
+Quand $c$ croît, $r$ diminue et la vitesse $v_v/r$ augmente. Or le cosinus est décroissant en $\beta_0$ dans le domaine étudié. **Il faut donc choisir l’angle $\beta_0$ le plus petit possible.**
 
-$$\boxed{\lim_{\beta_0\to0^+}v_p=\frac{v_v}{\sqrt{\gamma_1}-1}}$$
+L’intervalle étant ouvert, il s’agit mathématiquement d’une borne supérieure, obtenue en faisant tendre $c$ vers $1$ :
+
+$$\boxed{\lim_{\beta_0\to0^+}v_p=\frac{v_v}{\sqrt{\sigma_1}-1}}$$
 
 Cette optimisation porte sur (5) à coefficient constant. Elle ne constitue pas une démonstration qu’une voile réelle, dont les coefficients et la direction de poussée dépendent du réglage, puisse propulser directement face au vent.
 
@@ -271,9 +289,11 @@ Cette optimisation porte sur (5) à coefficient constant. Elle ne constitue pas 
 
 #### Solution
 
-À $c$ constant, $1+r^2+2rc$ augmente avec $r$. Un réglage qui diminue $\gamma_1$ diminue donc $r$ et augmente la vitesse de la planche. Il faut **réaliser le plus petit $\gamma_1$ compatible avec le matériel et l’équilibre vectoriel**, en respectant $\gamma_1>1$.
+À $c$ constant, $1+r^2+2rc$ augmente avec $r$. Un réglage qui diminue $\sigma_1$ diminue donc $r$ et augmente la vitesse de la planche.
 
-On peut contrôler ce résultat sur la racine de Q13. Pour $\gamma_1\to1^+$ et $c>0$, le radical tend vers $c$ et $r$ tend vers zéro. La vitesse formelle divergerait. Le sujet ne donne pas de plage expérimentale des coefficients qui permettrait d’en déduire un maximum numérique ou un angle d’attaque optimal.
+Il faut **réaliser le plus petit $\sigma_1$ compatible avec le matériel et l’équilibre vectoriel**, en respectant $\sigma_1>1$.
+
+On peut contrôler ce résultat sur la racine de Q13. Pour $\sigma_1\to1^+$ et $c>0$, le radical tend vers $c$ et $r$ tend vers zéro. La vitesse formelle divergerait. Le sujet ne donne pas de plage expérimentale des coefficients qui permettrait d’en déduire un maximum numérique ou un angle d’attaque optimal.
 
 ## Partie II — Physique des vagues
 
@@ -424,7 +444,7 @@ La séparation définit $X$ et $Z$ à un facteur multiplicatif réciproque près
 
 $$\boxed{X(x,t)=\sin(kx-\omega t)}$$
 
-$$\boxed{Z'(0)=A\omega}$$
+$$\boxed{\gamma=Z'(0)=A\omega}$$
 
 Ce choix satisfait l’équation horizontale pour $\mu=k^2$. La dimension de $Z'(0)$ est bien celle d’une vitesse : c’est l’amplitude de la vitesse verticale en surface.
 
@@ -465,7 +485,7 @@ Le fond et la condition cinématique sont déjà pris en compte. Il reste la con
 
 $$Z(0)=\frac{A\omega}{k}\frac{\cosh(kH)}{\sinh(kH)}.$$
 
-Sa dérivée en temps vaut $-\omega Z(0)\cos(kx-\omega t)$. L’identité doit être vraie pour toute phase : $\omega Z(0)=gA$. Après simplification par l’amplitude non nulle,
+La dérivée temporelle du potentiel en surface vaut $-\omega Z(0)\cos(kx-\omega t)$. L’identité doit être vraie pour toute phase : $\omega Z(0)=gA$. Après simplification par l’amplitude non nulle,
 
 $$\boxed{\omega^2=gk\tanh(kH)}$$
 
@@ -506,7 +526,9 @@ La vitesse de groupe est la dérivée de $\omega(k)$, et non celle du quotient $
 
 $$2\omega v_g=g\left[\tanh(kH)+\frac{kH}{\cosh^2(kH)}\right].$$
 
-C’est déjà l’expression de $v_g$ à profondeur arbitraire après division par $2\omega$. Pour faire apparaître $v_\varphi$, divisons par $\omega/k$ et remplaçons $\omega^2$ par $gk\tanh(kH)$. Avec $s=kH$, il vient
+C’est déjà l’expression de $v_g$ à profondeur arbitraire après division par $2\omega$.
+
+Pour faire apparaître $v_\varphi$, divisons par $\omega/k$ et remplaçons $\omega^2$ par $gk\tanh(kH)$. Avec $s=kH$, il vient
 
 $$\frac{v_g}{v_\varphi}=\frac12\left(1+\frac{s}{\sinh s\cosh s}\right).$$
 
@@ -514,7 +536,9 @@ D’où **$n=2$** et
 
 $$\boxed{v_g=\frac{v_\varphi}{2}\left(1+\frac{2kH}{\sinh(2kH)}\right)}$$
 
-Pour $s>0$, $\sinh(2s)>2s$ ; le terme correctif est compris strictement entre $0$ et $1$. En faible profondeur, il tend vers $1$ : la vitesse de groupe rejoint la vitesse de phase, comme on l’attend d’une onde non dispersive. En grande profondeur, il tend vers $0$ : **$v_g/v_\varphi$ tend vers $1/2$**. Ce sont des bornes limites ; pour $kH$ fini et non nul, $1/2<v_g/v_\varphi<1$.
+Pour $s>0$, $\sinh(2s)>2s$ ; le terme correctif est compris strictement entre $0$ et $1$.
+
+En faible profondeur, il tend vers $1$ : la vitesse de groupe rejoint la vitesse de phase, comme on l’attend d’une onde non dispersive. En grande profondeur, il tend vers $0$ : **$v_g/v_\varphi$ tend vers $1/2$**. Ce sont des bornes limites ; pour $kH$ fini et non nul, $1/2<v_g/v_\varphi<1$.
 
 ### Q27
 > [!INDICATION]
@@ -534,13 +558,14 @@ k'&=\tfrac12(k_2+k_1),\\
 \omega'&=\tfrac12(\omega_2+\omega_1).
 \end{aligned}$$
 
-Ainsi $k<k'$, et la résultante est
+Ainsi $k<k'$ et $\omega<\omega'$. La résultante est
 
 $$\boxed{\eta(x,t)=2A\cos(kx-\omega t)\cos(k'x-\omega't)}$$
 
 À $t=0$, les courbes $+2A\cos(kx)$ et $-2A\cos(kx)$ bornent le profil. Elles se croisent en $\lambda/4$, $3\lambda/4$, etc., où la vague est nécessairement nulle. Entre elles oscille la porteuse de longueur d’onde $\lambda'$. Voici les hauteurs du profil tracées par points ; on a choisi huit périodes de porteuse par période de modulation **pour le dessin seulement** :
 
 ```text
+η(x,0)
  2A |*                           *       *                           *
     | *      *                    *     *                    *      *
     |       * *          *      *         *      *          * *
@@ -594,7 +619,7 @@ La fonction demandée est la racine carrée. À incidence normale les deux sinus
 
 #### Solution
 
-La loi de Q28 s’applique localement à la direction de propagation : la composante du vecteur d’onde parallèle aux lignes d’égale profondeur reste constante pour un fond ne variant qu’en $x$. En régime peu profond, cela revient à conserver $\sin i/\sqrt H$.
+Si la profondeur varie peu sur une longueur d’onde, on peut appliquer Q28 à une succession de zones de profondeur presque constante. Pour un fond ne variant qu’en $x$, leurs raccords sont parallèles et la composante du vecteur d’onde le long de ces raccords se conserve. En régime peu profond, cela revient à conserver $\sin i/\sqrt H$.
 
 Lorsque la vague entre dans une zone moins profonde, elle ralentit et sa longueur d’onde diminue à pulsation inchangée. Puisque $\sin i$ diminue lui aussi, **le vecteur d’onde se rapproche de la normale aux lignes d’égale profondeur**. Les crêtes, qui lui sont perpendiculaires, deviennent de plus en plus parallèles à ces lignes, donc à la côte si elles suivent le rivage. Une onde arrivant déjà à incidence normale ne change pas de direction.
 

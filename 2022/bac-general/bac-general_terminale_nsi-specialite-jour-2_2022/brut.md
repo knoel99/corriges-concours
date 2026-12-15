@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 12 mai 2022 dure **3 h 30**, sans calculatrice. Le candidat choisit **trois exercices parmi les cinq proposés**, chacun sur 4 points. Les cinq sont corrigés ici. Ils portent sur les arbres binaires de recherche, les piles, le routage IPv4, les bases de données relationnelles et la construction récursive d’un labyrinthe. Les figures et la formule de coût absentes de l’extraction texte sont lues dans le PDF du sujet.

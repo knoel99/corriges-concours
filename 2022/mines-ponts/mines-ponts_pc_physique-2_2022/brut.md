@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 4 h sans calculatrice, comporte 25 questions en trois parties indépendantes. La première compare les forces aérodynamiques et électrostatiques qui peuvent soulever une araignée. La deuxième étudie les fréquences propres d’une corde de soie, d’abord souple puis résistante à la flexion. La troisième détermine, par deux méthodes, quelles perturbations d’un film d’eau conduisent à la formation d’un chapelet de gouttes.
@@ -22,7 +24,7 @@ Pour $d=2\,\mathrm{mm}$, on trouve **$4\,\mathrm{mg}$** ; pour $d=7\,\mathrm{mm}
 ### Q2
 #### Solution
 
-On oriente l’axe vertical vers le haut. Au voisinage immédiat du sol conducteur, le champ normal extérieur vaut $\sigma/\varepsilon_0$, le champ intérieur étant nul. Ainsi,
+On oriente l’axe vertical vers le haut. Sur une petite boîte de Gauss de section $S$ à cheval sur la surface du sol, le flux vaut $-E_0 S$ par la face supérieure et zéro par la face intérieure au conducteur. Le flux latéral est négligeable lorsque la hauteur tend vers zéro. La boîte enferme la charge $\sigma S$, d’où
 
 $$\boxed{\sigma=-\varepsilon_0 E_0\simeq-1\times10^{-9}\,\mathrm{C\,m^{-2}}.}$$
 
@@ -35,7 +37,9 @@ Cette valeur est vingt fois plus grande que les $360\,\mathrm{kV}$ mesurés. Le 
 ### Q3
 #### Solution
 
-Le nombre de Reynolds compare le terme d’inertie convective au terme visqueux de l’équation du mouvement. Pour caractériser l’air au voisinage d’un brin, on le forme avec la dimension transversale de l’obstacle, son diamètre $d_f=2r$. En estimant la masse volumique de l’air par $\rho_a=P M_a/(R T_{\rm air})$ dans les conditions ambiantes usuelles, on obtient
+Le nombre de Reynolds compare le terme d’inertie convective au terme visqueux de l’équation du mouvement. Au voisinage du fil, l’adhérence freine l’air à sa surface et crée des variations de vitesse dans la direction radiale. On choisit donc la dimension transversale du fil, son diamètre $d_f=2r$, comme échelle locale.
+
+En estimant la masse volumique de l’air par $\rho_a=P M_a/(R T_{\rm air})$ dans les conditions ambiantes usuelles, on obtient
 
 $$\boxed{\mathrm{Re}_{d_f}=\frac{\rho_a U(2r)}{\eta_a}\sim 10^{-2}.}$$
 
@@ -44,7 +48,9 @@ L’échelle du diamètre est donc dominée par la viscosité. Le nombre formé 
 ### Q4
 #### Solution
 
-La traînée axiale dépend de la vitesse relative $U$, de $r$, de $L$, de $\eta_a$ et, en général, de $\rho_a$. Dans une description purement visqueuse, elle est proportionnelle à $\eta_a U L$, avec un facteur sans dimension dépendant de l’élancement $L/r$.
+La traînée axiale dépend de la vitesse relative $U$, de $r$, de $L$, de $\eta_a$ et, en général, de $\rho_a$.
+
+Dans une description purement visqueuse, elle est proportionnelle à $\eta_a U L$, avec un facteur sans dimension dépendant de l’élancement $L/r$.
 
 Si les forces ascendantes s’ajoutent, il faut $N F_{\rm air}\gtrsim m_g g$. Pour les plus petites araignées et $F_{\rm air}\sim10^{-6}\,\mathrm N$ par fil,
 
@@ -55,7 +61,9 @@ Quelques dizaines de fils peuvent donc, en ordre de grandeur, soulever les plus 
 ### Q5
 #### Solution
 
-Le cercle des extrémités a pour rayon $R_f=L\sin\alpha$. Depuis une charge de référence, la distance à la charge d’indice $k$ est la corde $d_k=2R_f\sin(\pi k/(2n))$. En isolant la charge diamétralement opposée et en groupant les indices $k$ et $2n-k$, on trouve
+Le cercle des extrémités a pour rayon $R_f=L\sin\alpha$. Pour $1\le k<n$, l’angle au centre entre la charge de référence et la charge d’indice $k$ vaut $\pi k/n$. La hauteur issue du centre partage cet angle et la corde en deux. La distance cherchée vaut donc $d_k=2R_f\sin(\pi k/(2n))$.
+
+En isolant la charge diamétralement opposée et en groupant les indices $k$ et $2n-k$, on trouve
 
 $$G(n)=1+2\sum_{k=1}^{n-1}\frac{1}{\sin(\pi k/(2n))}.$$
 
@@ -95,7 +103,9 @@ L’équilibre intérieur de l’éventail dirigé vers le haut vérifie $U'(\al
 
 $$\boxed{\frac{\sin^3\alpha}{\cos\alpha}=-\frac{qG(n)}{16\pi\varepsilon_0 E_0 L^2}.}$$
 
-Il faut donc $q<0$. Le membre de gauche croît de zéro à l’infini sur $]0,\pi/2[$. Comme $G(n)$ croît avec $n$, **l’ouverture augmente avec $|q|$ et avec $n$ à charge par fil fixée ; elle diminue avec $L$ et avec $E_0$.**
+Il faut donc $q<0$. Le membre de gauche croît de zéro à l’infini sur $]0,\pi/2[$. Quand $n$ augmente, chacun des termes déjà présents dans la somme de Q5 augmente et un terme positif s’ajoute.
+
+**L’ouverture augmente avec $|q|$ et avec $n$ à charge par fil fixée. Elle diminue avec $L$ et avec $E_0$.**
 
 Avec les données relatives aux six fils :
 
@@ -128,11 +138,13 @@ Un conducteur est équipotentiel. Près d’une pointe exposée, de faible rayon
 
 En notant $z_x=\partial z/\partial x$ et en orientant la tangente dans le sens des $x$ croissants, la géométrie donne
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 ds&=\sqrt{1+z_x^2}\,dx,\\
 \cos\alpha&=\frac{1}{\sqrt{1+z_x^2}},\\
 \sin\alpha&=\frac{z_x}{\sqrt{1+z_x^2}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 L’accélération longitudinale est nulle : $T_x(x+dx,t)-T_x(x,t)=0$. Donc $\partial_xT_x=0$. Comme $T=T_x/\cos\alpha$, **la norme de la tension est uniforme en $x$ au premier ordre**. Elle est prise égale à la tension constante de repos : la variation de longueur due au mouvement transversal est du second ordre en pente.
 
@@ -150,10 +162,12 @@ La grandeur **$c=\sqrt{T/\mu}$ est la célérité des ondes transversales** sur 
 
 Pour $z=f(x-ct)+g(x+ct)$, avec $f$ et $g$ deux fois dérivables,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 z_{xx}&=f''(x-ct)+g''(x+ct),\\
 z_{tt}&=c^2\big[f''(x-ct)+g''(x+ct)\big].
-\end{aligned}$$
+\end{aligned}
+$$
 
 L’équation de propagation est vérifiée. **Le profil $f$ se déplace sans déformation vers les $x$ croissants et le profil $g$ vers les $x$ décroissants**, à la même célérité $c$.
 
@@ -162,7 +176,9 @@ L’équation de propagation est vérifiée. **Le profil $f$ se déplace sans d�
 
 Les extrémités fixes imposent $z(0,t)=z(\ell,t)=0$ à tout instant. La première condition donne $A+B=0$. La seconde impose, pour une vibration non nulle, $\sin(k\ell)=0$. Comme $\omega=ck$,
 
-$$\boxed{\omega_n=\frac{n\pi c}{\ell},\qquad n=1,2,\ldots}$$
+$$\boxed{\omega_n=\frac{n\pi c}{\ell}}$$
+
+L’indice $n$ est un entier strictement positif.
 
 Le déplacement réel est proportionnel à $\sin(n\pi x/\ell)\cos(\omega_n t+\varphi)$. C’est une **onde stationnaire**, superposition de deux ondes de même amplitude se propageant en sens contraires ; ses nœuds sont fixes.
 
@@ -173,9 +189,7 @@ La fondamentale a pour fréquence $f_1=c/(2\ell)$, d’où
 
 $$\boxed{T=\mu(2\ell f_1)^2.}$$
 
-On a $\mu=5\times10^{-7}\,\mathrm{kg\,m^{-1}}$. Avec **$\ell=13\,\mathrm m$ tel que se lit l’extrait**, on trouve **$T\simeq3\times10^1\,\mathrm N$**, supérieur à $T_e\sim10\,\mathrm N$ : le fonctionnement ne serait pas élastique.
-
-Si « 13 » représente la fraction **$\ell=1/3\,\mathrm m$** dont la barre aurait disparu à l’extraction, on trouve au contraire **$T=2\times10^{-2}\,\mathrm N$** : le régime élastique est alors largement respecté.
+Avec $\ell=\frac13\,\mathrm m$ et $f_1=300\,\mathrm{Hz}$, la célérité vaut $2\times10^2\,\mathrm{m\,s^{-1}}$. La masse linéique vaut $\mu=5\times10^{-7}\,\mathrm{kg\,m^{-1}}$, d’où **$T=2\times10^{-2}\,\mathrm N$**. Cette tension est très inférieure à $T_e\sim10\,\mathrm N$. **La corde fonctionne dans son régime élastique.**
 
 ### Q15
 #### Solution
@@ -205,7 +219,16 @@ Sur une longueur d’onde $\lambda$, le volume initial de liquide est
 
 $$\boxed{V=\pi\lambda(R_0^2-a^2).}$$
 
-Posons $R_m=a+h_m$. Dans l’état modulé, la moyenne du cosinus sur une période est nulle et celle de son carré vaut $1/2$. La conservation du volume donne donc
+Posons $R_m=a+h_m$. Dans l’état modulé, la moyenne du cosinus sur une période est nulle et celle de son carré vaut $1/2$. Le volume modulé est donc
+
+$$
+\begin{aligned}
+V_{\mathrm{mod}}&=\pi\int_0^\lambda\big[(R_m+\epsilon\cos(kz))^2-a^2\big]\,dz\\
+&=\pi\lambda\left(R_m^2+\frac{\epsilon^2}{2}-a^2\right).
+\end{aligned}
+$$
+
+La conservation du volume donne
 
 $$R_m^2+\frac{\epsilon^2}{2}=R_0^2.$$
 
@@ -213,7 +236,7 @@ En prenant la racine positive puis en développant pour $\epsilon\ll R_0$, ce qu
 
 $$\boxed{h_m=h_0-\frac{\epsilon^2}{4R_0}+O\!\left(\frac{\epsilon^4}{R_0^3}\right).}$$
 
-L’entier cherché est **4**. La périodicité permet d’ignorer les effets de bout lorsque $kL\gg1$.
+L’entier cherché est **$\chi=4$**. La périodicité permet d’ignorer les effets de bout lorsque $kL\gg1$.
 
 ### Q17
 #### Solution
@@ -246,37 +269,37 @@ L’axisymétrie exclut une dépendance en $\theta$. Pour un champ purement axia
 
 $$\boxed{\frac{\eta}{r}\frac{d}{dr}\left(r\frac{dv}{dr}\right)-\frac{\partial P}{\partial z}=0.}$$
 
-Le terme visqueux ne dépend que de $r$, le gradient de pression que de $z$. Leur valeur commune est donc **une constante algébrique $K=\partial_zP$**.
+Le terme visqueux ne dépend que de $r$, le gradient de pression que de $z$. Leur valeur commune est donc **une constante algébrique $\beta=\partial_zP$**.
 
 ### Q20
 #### Solution
 
 Une première intégration avec $v'(R_0)=0$ donne
 
-$$v'(r)=\frac{K}{2\eta}\left(r-\frac{R_0^2}{r}\right).$$
+$$v'(r)=\frac{\beta}{2\eta}\left(r-\frac{R_0^2}{r}\right).$$
 
 Une deuxième intégration, entre $a$ et $r$, tient compte de $v(a)=0$. Il vient
 
-$$\boxed{v(r)=\alpha\left[\left(\frac{R_0}{a}\right)^2\ln\frac{r}{a}+\frac12\left(1-\frac{r^2}{a^2}\right)\right],}$$
+$$\boxed{v(r)=-\alpha\left[\left(\frac{R_0}{a}\right)^2\ln\frac{r}{a}+\frac12\left(1-\frac{r^2}{a^2}\right)\right],}$$
 
-où **$\alpha=-Ka^2/(2\eta)$**.
+où **$\alpha=\beta a^2/(2\eta)$**.
 
 ### Q21
 #### Solution
 
 Posons $y=R_0/a=1+x$ et $u=r/a$. Le débit dans la direction des $z$ croissants est
 
-$$Q=2\pi a^2\alpha\int_1^y u\left[y^2\ln u+\frac{1-u^2}{2}\right]du.$$
+$$Q=-2\pi a^2\alpha\int_1^y u\left[y^2\ln u+\frac{1-u^2}{2}\right]du.$$
 
 L’intégrale vaut $(4y^4\ln y-3y^4+4y^2-1)/8$. En réintroduisant $h_0=ax$, on obtient
 
-$$\boxed{Q=-\frac{2\pi a h_0^3}{3\eta}\,\xi(x)\,K,}$$
+$$\boxed{Q=\frac{2\pi a h_0^3\beta}{3\eta}\,\xi(x),}$$
 
 avec
 
-$$\boxed{\xi(x)=\frac{3}{16x^3}\left[4(1+x)^4\ln(1+x)-3(1+x)^4+4(1+x)^2-1\right].}$$
+$$\boxed{\xi(x)=\frac{3}{16x^3}\left[1+3(1+x)^4-4(1+x)^4\ln(1+x)-4(1+x)^2\right].}$$
 
-Le crochet est équivalent à $16x^3/3$ en zéro. On a bien $\xi(0^+)=1$ et le débit est dirigé vers les pressions décroissantes.
+Le crochet est équivalent à $-16x^3/3$ en zéro. On a bien $\xi(x)\to-1$ quand $x\to0^+$, et le débit est dirigé vers les pressions décroissantes.
 
 ### Q22
 #### Solution
@@ -285,36 +308,42 @@ Avec $\gamma>0$, le gradient capillaire de la relation (5) s’écrit $P_z=-\gam
 
 $$\boxed{P_z=\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
 
-En notant $M(h)=2\pi a h^3\xi(h/a)/(3\eta)$ la mobilité locale, la loi de débit devient
+Dans la loi de Q21, on remplace $\beta$ par le gradient local $P_z(z,t)$, en conservant le coefficient calculé pour l’épaisseur $h_0$. Ainsi,
 
-$$\boxed{Q(z,t)=-M(h)\,\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
+$$\boxed{Q(z,t)=\frac{2\pi a h_0^3}{3\eta}\,\xi(h_0/a)\,\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
 
-Au premier ordre en amplitude, $M(h)$ peut être remplacée par $M(h_0)$ puisque le gradient est déjà du premier ordre.
+Une variation du coefficient avec l’épaisseur locale contribuerait à l’ordre $\epsilon^2$, car le gradient est déjà d’ordre $\epsilon$.
 
 ### Q23
 #### Solution
 
-La section de liquide est $\mathcal A=\pi(R^2-a^2)$. L’accroissement de volume entre $z$ et $z+dz$ par unité de temps est le débit entrant moins le débit sortant, soit $-\partial_z Q\,dz$. Ainsi $\partial_t\mathcal A+\partial_z Q=0$, c’est-à-dire
+La section de liquide est $\mathcal A=\pi(R^2-a^2)$. L’accroissement de volume entre $z$ et $z+dz$ par unité de temps est le débit entrant moins le débit sortant, soit $-\partial_z Q\,dz$.
+
+Ainsi $\partial_t\mathcal A+\partial_z Q=0$, c’est-à-dire
 
 $$\boxed{\frac{\partial Q}{\partial z}=-2\pi R\frac{\partial R}{\partial t}.}$$
 
 ### Q24
 #### Solution
 
-Pour $h_0\ll a$, on a $\xi(h_0/a)\simeq1$ et l’on peut remplacer $R$ par $a$ dans le facteur de la relation de conservation. Au premier ordre, $R_t=\dot\epsilon\cos(kz)$. En dérivant le débit de Q22 par rapport à $z$ puis en identifiant les coefficients de $\cos(kz)$, on trouve
+Pour $h_0\ll a$, on a $\xi(h_0/a)\simeq-1$ et l’on remplace $R$ par $a$ dans le facteur de la relation de conservation. Au premier ordre, $R_t=\dot\epsilon\cos(kz)$.
 
-$$\boxed{\dot\epsilon+\beta(a^2k^4-k^2)\epsilon=0,}$$
+En dérivant le débit de Q22 par rapport à $z$ puis en identifiant les coefficients de $\cos(kz)$, on trouve
+
+$$\boxed{\dot\epsilon+\delta(a^2k^4-k^2)\epsilon=0,}$$
 
 où
 
-$$\boxed{\beta=\frac{\gamma h_0^3}{3\eta a^2}>0.}$$
+$$\boxed{\delta=\frac{\gamma h_0^3}{3\eta a^2}>0.}$$
 
-Le taux de croissance exponentielle est $s(k)=\beta k^2(1-a^2k^2)$. **Les modes $0<ka<1$ croissent ; les modes $ka>1$ s’amortissent ; le mode $ka=1$ est neutre au premier ordre.** Le mode uniforme $k=0$ ne produit pas de chapelet et un changement uniforme d’épaisseur est exclu à volume fixé. Le seuil concorde avec Q18 puisque $R_0\simeq a$.
+Le taux de croissance exponentielle est $s(k)=\delta k^2(1-a^2k^2)$. **Les modes $0<ka<1$ croissent. Les modes $ka>1$ s’amortissent. Le mode $ka=1$ est neutre au premier ordre.** Le mode uniforme $k=0$ ne produit pas de chapelet et un changement uniforme d’épaisseur est exclu à volume fixé. Le seuil concorde avec Q18 puisque $R_0\simeq a$.
 
 ### Q25
 #### Solution
 
-La longueur d’onde $633\,\mathrm{nm}$ correspond au **rouge**. Par le principe de Babinet, les premiers minima de diffraction du fil sont ceux d’une fente de largeur $2a$. Aux petits angles, la largeur totale de la tache centrale vaut $b\simeq 2D\lambda_0/(2a)$. Ainsi,
+La longueur d’onde $633\,\mathrm{nm}$ correspond au **rouge**. Le fil assimilé à un obstacle opaque et une fente de largeur $2a$ transmettent des portions complémentaires du faisceau. La somme de leurs champs redonne le faisceau sans obstacle. En diffraction lointaine, hors du faisceau direct, leurs champs sont donc opposés et leurs minima coïncident.
+
+Le premier minimum de la fente vérifie $\sin\theta_1=\lambda_0/(2a)$. Aux petits angles, $\sin\theta_1\simeq b/(2D)$. Ainsi,
 
 $$\boxed{a\simeq\frac{\lambda_0 D}{b}\simeq 1\times10^{-5}\,\mathrm m.}$$
 
@@ -322,7 +351,7 @@ Dans la limite du film mince, la longueur d’onde minimale des modulations inst
 
 $$\lambda_c\simeq\frac{2\pi\lambda_0D}{b}\simeq 9\times10^{-5}\,\mathrm m.$$
 
-**L’échelle axiale minimale du chapelet est donc de l’ordre de $10^{-4}\,\mathrm m$.** Il s’agit d’une longueur d’onde, donc d’un espacement caractéristique. Le diamètre d’une goutte après redistribution du liquide ne se déduit pas de ce seul seuil.
+**L’échelle axiale minimale de formation d’une goutte est donc de l’ordre de $10^{-4}\,\mathrm m$.** Dans le modèle sinusoïdal, la surépaisseur qui donne naissance à une goutte s’étend sur une demi-période, et deux surépaisseurs successives sont séparées d’une période. Le diamètre final dépend notamment du volume d’eau recueilli par la goutte.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 **Problématique** : Comment la Russie et la Turquie convertissent-elles leurs ancrages inégaux en influence en Afrique et au Moyen-Orient, et jusqu’où peuvent-elles, séparément ou de concert, en fixer les équilibres ?
 
 Le 22 juillet 2022, à Istanbul, la médiation de la Turquie et des Nations unies permet un accord avec la Russie et l’Ukraine sur la reprise des exportations agricoles depuis des ports ukrainiens de la mer Noire. Pour l’Égypte, grande importatrice de blé où le pain subventionné compte dans le budget des familles, l’enjeu dépasse la destination de chaque cargaison : c’est aussi le prix des approvisionnements qui se joue. La guerre menée par la Russie et la capacité de la Turquie à parler aux belligérants ont ainsi des conséquences jusque sur les rives du Nil. Mais lorsque Moscou refuse la prolongation de l’accord en juillet 2023, Ankara ne peut en garantir la survie.

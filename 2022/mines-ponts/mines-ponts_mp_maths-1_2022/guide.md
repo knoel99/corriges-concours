@@ -4,12 +4,14 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment dénombrer les partitions d'un très grand entier sans les énumérer ? Pour une taille de part $k$, les multiplicités possibles sont $0,1,2,\ldots$ : elles sont codées par les puissances $1,z^k,z^{2k},\ldots$. Le produit de ces séries géométriques contient donc l'information cherchée. La difficulté est de retrouver, à partir de ce produit, non seulement l'ordre de grandeur de $p_n$, mais sa **constante multiplicative exacte**.
 
 - **A et B (Q1–Q7)** : construire le produit sur le disque unité, identifier ses coefficients, puis isoler $p_n$ par une intégrale sur un cercle de rayon $e^{-t}$.
-- **C (Q8–Q9)** : montrer que le module de l'intégrande décroît quand on s'éloigne de l'angle nul.
+- **C (Q8–Q9)** : borner le module de l'intégrande en fonction de l'écart à l'angle nul.
 - **D (Q10–Q12)** : approcher des sommes par des intégrales avec un reste. Ces estimations fixeront l'échelle angulaire pertinente.
 - **E (Q13–Q21)** : relier les dérivées d'une fonction caractéristique aux moments d'une loi géométrique. Un contrôle du moment d'ordre quatre permet de comparer une fonction caractéristique centrée à une exponentielle gaussienne.
 - **F et G (Q22–Q27)** : appliquer cette comparaison facteur par facteur, intégrer la limite et rassembler les constantes.
@@ -135,7 +137,7 @@ La valeur $P(e^{-t})$ est strictement positive, par exemple d'après sa série �
 $$\boxed{p_n=\frac{e^{nt}P(e^{-t})}{2\pi}\int_{-\pi}^{\pi}e^{-in\theta}\frac{P(e^{-t+i\theta})}{P(e^{-t})}\,d\theta}$$
 
 > [!METHODE]
-> Dans cette formule (1), le rayon est encore libre. Le normaliser par la valeur de $P$ à l'angle zéro sépare un facteur réel, qui porte la croissance de $p_n$, et un quotient dont il faudra étudier les oscillations.
+> Dans cette formule (1), le rayon est encore libre. Diviser $P(e^{-t+i\theta})$ par $P(e^{-t})$ dans l'intégrale sépare un facteur réel, qui porte la croissance de $p_n$, et un quotient dont il faudra étudier les oscillations.
 
 ## Partie C — Contrôle de $P$
 
@@ -267,7 +269,7 @@ Le module de la raison est strictement inférieur à $1$, quels que soient $a$ e
 $$\boxed{\Phi_{aX+b}(\theta)=\frac{p e^{i(a+b)\theta}}{1-qe^{ia\theta}}}$$
 
 > [!PIEGE]
-> Une géométrique portée par $\{0,1,\ldots\}$ aurait un facteur de phase différent. Garder le premier rang $1$ : sa contribution sera compensée, mais seulement en partie, par le centrage de Q23.
+> Une géométrique portée par $\{0,1,\ldots\}$ aurait un facteur de phase différent. En Q23, le facteur $e^{ik\theta}$ dû au premier rang se combine avec le facteur de centrage $e^{-ik\theta\mathbb E(Z_k)}$ pour donner $e^{-ik\theta(\mathbb E(Z_k)-1)}$.
 
 ### Q15
 > [!INDICATION]
@@ -285,9 +287,9 @@ $$\Phi_X^{(k)}(\theta)=\sum_{r\ge1}pq^{r-1}(ir)^k e^{ir\theta}.$$
 > Utiliser la forme rationnelle de Q14 et isoler la variable $w=qe^{i\theta}$. Après dérivation, ramener tous les termes à une puissance commune de $1-w$.
 
 #### Solution
-Pour $k=0$, Q14 avec $a=1$ et $b=0$ donne le numérateur polynomial $P_0=1$. Supposons la forme annoncée obtenue au rang $k$. Pour $w=qe^{i\theta}$, la dérivée de $w$ est $iw$ : dériver un facteur $e^{i\theta}f(w)$ donne $i e^{i\theta}(f(w)+wf'(w))$.
+Pour $k=0$, Q14 avec $a=1$ et $b=0$ donne le numérateur polynomial $P_0=1$. Supposons la forme annoncée obtenue au rang $k$. Pour $w=qe^{i\theta}$, la dérivée de $w$ est $iw$. La dérivation de $P_k(w)$ par rapport à $\theta$, effectuée monôme par monôme, donne $iwP_k'(w)$.
 
-Prenons ici $f(w)=P_k(w)/(1-w)^{k+1}$. Au dénominateur $(1-w)^{k+2}$, le nouveau numérateur s'écrit
+Dérivons la formule au rang $k$ par rapport à $\theta$ à l'aide des règles du produit et du quotient. Au dénominateur $(1-w)^{k+2}$, le nouveau numérateur s'écrit
 $$\begin{aligned}
 P_{k+1}(w)
 &=(1-w)P_k(w)+w(1-w)P_k'(w)+(k+1)wP_k(w)\\
@@ -340,7 +342,7 @@ Le centrage n'a pas servi ici ; il sera utilisé dès la question suivante.
 
 ### Q20
 > [!INDICATION]
-> Utiliser une formule de Taylor dont le reste peut être majoré en module sur tout un segment. Dans l'application aléatoire, prendre l'espérance avant de majorer le terme linéaire.
+> Utiliser une formule de Taylor dont le reste peut être majoré en module sur tout un segment. Dans l'application aléatoire, quel effet le centrage a-t-il sur l'espérance du terme linéaire ?
 
 #### Solution
 Appliquons la formule de Taylor à l'ordre deux à $s\mapsto e^{isu}$ entre $0$ et $1$. Elle donne
@@ -491,7 +493,7 @@ Sur l'intervalle d'intégration, le module de $j(t,u)$ vaut celui de $h(t,u/\sig
 $$|f_t(u)|\le e^{-\beta u^2}+e^{-\gamma |u|^{2/3}}.$$
 La somme convient quelle que soit l'alternative réalisée. Le premier terme est intégrable. Pour le second, sur la demi-droite positive, le changement de variable $s=u^{2/3}$ donne
 $$\int_0^\infty e^{-\gamma u^{2/3}}\,du=\frac32\int_0^\infty s^{1/2}e^{-\gamma s}\,ds<\infty.$$
-Le majorant est indépendant de $t$. Les fonctions étant continues par morceaux, on peut appliquer la convergence dominée (aux parties réelle et imaginaire). L'intégrale gaussienne admise fournit alors
+Le majorant est indépendant de $t$. La convergence normale de Q7 donne la continuité de $j(t,\cdot)$ pour chaque $t$, donc $f_t$ est continue par morceaux. On peut appliquer la convergence dominée (aux parties réelle et imaginaire). L'intégrale gaussienne admise fournit alors
 $$\boxed{\lim_{t\to0^+}\int_{-\pi\sigma_t}^{\pi\sigma_t}j(t,u)\,du=\int_{\mathbb R}e^{-u^2/2}\,du=\sqrt{2\pi}}$$
 
 > [!PIEGE]

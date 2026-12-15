@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 3 heures sans calculatrice, étudie en 21 questions une chaîne de Markov en temps continu. Les préliminaires construisent les matrices $H_t$ à partir d’un noyau $K$. La partie 1 en donne une interprétation probabiliste. La partie 2 établit une inégalité spectrale que la partie 3 applique à $I_N-K$ pour déterminer la limite de $H_t$ et majorer l’erreur de convergence.
@@ -196,7 +198,7 @@ Posons $Y=X-p(X)$. Comme $p(Y)=0$, Q17 donne $p(H_tY)=0$. La question 10 s’app
 $$\boxed{\phi_Y'(t)\leq-2\lambda\phi_Y(t)}$$
 Ici $\lambda>0$ existe puisque $N\geq2$ et que $0$ est valeur propre simple de l’endomorphisme autoadjoint positif $u$.
 
-La dérivée de $t\mapsto e^{2\lambda t}\phi_Y(t)$ est positive ou nulle multipliée par aucun facteur de signe inconnu : elle vaut $e^{2\lambda t}(\phi_Y'(t)+2\lambda\phi_Y(t))\leq0$. Cette fonction est donc décroissante. Or $\phi_Y(0)=\|Y\|^2$, et $H_tp(X)=p(X)$ puisque $p(X)$ est proportionnel à $U$. Il vient
+La dérivée de $t\mapsto e^{2\lambda t}\phi_Y(t)$ vaut $e^{2\lambda t}(\phi_Y'(t)+2\lambda\phi_Y(t))\leq0$. Cette fonction est donc décroissante. Or $\phi_Y(0)=\|Y\|^2$, et $H_tp(X)=p(X)$ puisque $p(X)$ est proportionnel à $U$. Il vient
 $$\boxed{\|H_tX-p(X)\|^2\leq e^{-2\lambda t}\|X-p(X)\|^2}$$
 
 ### Q19

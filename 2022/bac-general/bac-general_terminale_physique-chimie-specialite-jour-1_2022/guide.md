@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 h 30 combine la lecture de données expérimentales et l’application de modèles du programme. La calculatrice est autorisée dans les conditions précisées sur le sujet. L’exercice I vaut 10 points et doit être traité par tous les candidats. Deux exercices parmi A, B et C complètent la copie, à raison de 5 points chacun. Le corrigé traite les trois options et utilise le PDF du sujet pour les lectures graphiques.
@@ -30,7 +32,7 @@ Le même colorant sert de fil conducteur à trois problèmes. L’espèce qui ab
 
 #### Solution
 
-- Groupe A — **groupe hydroxyle, de type alcool**. Comme le $-\mathrm{OH}$ est directement lié à un cycle aromatique, il s’agit précisément d’un phénol.
+- Groupe A — **phénol**. Le groupe hydroxyle $-\mathrm{OH}$ est directement lié à un carbone du cycle aromatique.
 - Groupe B — **cétone**. Le carbone du groupe carbonyle est lié à deux atomes de carbone.
 - Groupe C — **acide carboxylique**, caractérisé par le groupe $-\mathrm{COOH}$.
 
@@ -110,7 +112,7 @@ La stœchiométrie fixe la quantité maximale de produit à partir des réactifs
 ### Q5
 
 > [!INDICATION]
-> Distinguer la formation du produit, sa récupération et les opérations qui renseignent sur son identité.
+> Pour chaque étape, repérer les opérations effectuées. Que changent-elles pour le produit ou que permettent-elles de savoir sur lui ?
 
 #### Solution
 
@@ -232,11 +234,11 @@ Juste après le mélange, le tracé A est fortement incliné. Vers la fin, il de
 
 #### Solution
 
-La figure 2 donne une concentration initiale $c_0\simeq 8{,}5\ \mathrm{\mu mol\,L^{-1}}$. Comme la forme colorée est consommée, le temps de demi-réaction correspond à
+La figure 2 donne une concentration initiale $c_0\simeq 8{,}5\ \mu\mathrm{mol\,L^{-1}}$. Comme la forme colorée est consommée, le temps de demi-réaction correspond à
 
 $$c(t_{1/2})=\frac{c_0}{2}$$
 
-On trace l’horizontale de niveau $4{,}25\ \mathrm{\mu mol\,L^{-1}}$ jusqu’à la courbe A et on projette l’intersection sur l’axe des temps.
+On trace l’horizontale de niveau $4{,}25\ \mu\mathrm{mol\,L^{-1}}$ jusqu’à la courbe A et on projette l’intersection sur l’axe des temps.
 
 $$\boxed{t_{1/2,\mathrm{A}}\simeq 150\ \mathrm{s}}$$
 
@@ -726,7 +728,7 @@ $$\tau_{\mathrm{graph}}=t_*-t_2$$
 
 $$\boxed{\tau_{\mathrm{graph}}\simeq 0{,}015\ \mathrm{s}}$$
 
-La valeur théorique $\tau_{\text{décharge}}=RC$ donne $0{,}015\ \mathrm{s}$ pour $R=10\ \mathrm{k\Omega}$ et $C=1{,}5\ \mathrm{\mu F}$. Les valeurs sont en accord à la précision de la lecture graphique.
+La valeur théorique $\tau_{\text{décharge}}=RC$ donne $0{,}015\ \mathrm{s}$ pour $R=10\ \mathrm{k}\Omega$ et $C=1{,}5\ \mu\mathrm{F}$. Les valeurs sont en accord à la précision de la lecture graphique.
 
 Le niveau $U_2/\mathrm{e}$ vient de l’expression de la décharge, écrite avec l’origine de temps au basculement.
 
@@ -749,7 +751,7 @@ Après cinq constantes de temps de décharge, il reste une fraction $\mathrm{e}^
 
 $$t_{\text{décharge}}\simeq 5RC$$
 
-Pour $C=170\ \mathrm{\mu F}$, les résistances extrêmes $50\ \mathrm{\Omega}$ et $150\ \mathrm{\Omega}$ donnent des durées d’environ **$0{,}043\ \mathrm{s}$ à $0{,}13\ \mathrm{s}$**. Elles sont inférieures à la borne de $4\ \mathrm{s}$ annoncée dans la notice.
+Pour $C=170\ \mu\mathrm{F}$, les résistances extrêmes $50\ \Omega$ et $150\ \Omega$ donnent des durées d’environ **$0{,}043\ \mathrm{s}$ à $0{,}13\ \mathrm{s}$**. Elles sont inférieures à la borne de $4\ \mathrm{s}$ annoncée dans la notice.
 
 L’intervalle de résistances produit un intervalle de durées, car le temps est proportionnel à $R$ pour une capacité fixée. La tension annoncée fixe le niveau initial. Elle s’élimine lorsqu’on exprime le seuil de fin de décharge en fraction de ce niveau.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures, sans calculatrice. Les questions Q1 à Q14 portent sur la compression : comptage des caractères en Python, calcul de fréquences en SQL et codage arithmétique. Les questions Q15 à Q25 portent sur le décodage d’un message bruité : on cherche un chemin de poids maximal dans un graphe en couches, d’abord par une stratégie gloutonne, puis par programmation dynamique.
@@ -41,9 +43,13 @@ La fonction renvoie **`['a', 'b', 'c']`**. Elle lit `s` de gauche à droite et a
 ### Q4
 #### Solution
 
-Chacun des $n$ tests d’appartenance examine au plus $k$ éléments, d’où un coût en $O(nk)$. Considérons une chaîne commençant par ses $k$ caractères distincts et se poursuivant uniquement par le dernier d’entre eux. Les insertions demandent au total $k(k-1)/2$ comparaisons et les $n-k$ recherches suivantes en demandent $k$ chacune. Avec le coût fixe des $n$ tours, on atteint bien la borne :
+Chacun des $n$ tests d’appartenance examine au plus $k$ éléments, d’où un coût en $O(nk)$.
 
-$$\boxed{\Theta(nk)\text{ dans le pire cas}}$$
+Considérons une chaîne commençant par ses $k$ caractères distincts et se poursuivant uniquement par le dernier d’entre eux. Les insertions demandent au total $k(k-1)/2$ comparaisons et les $n-k$ recherches suivantes en demandent $k$ chacune. Avec le coût fixe des $n$ tours, on atteint bien la borne :
+
+$$
+\boxed{\Theta(nk)\text{ dans le pire cas}}
+$$
 
 ### Q5
 #### Solution
@@ -84,29 +90,31 @@ FROM corpus;
 ### Q9
 #### Solution
 
-Pour une fréquence **en français**, le dénominateur est la longueur totale des livres en français, supposée non nulle.
+Le numérateur compte les occurrences dans les livres en français. Le dénominateur est la longueur totale des textes de tout le corpus, supposée non nulle.
 
 ```sql
 SELECT f.symbole,
        1.0 * SUM(f.nb) / (
            SELECT SUM(nombreCaracteres)
            FROM corpus
-           WHERE langue = 'Français'
        ) AS frequence
 FROM (
-    SELECT c.symbole, o.nombreOccurrences AS nb
+    SELECT c.symbole, SUM(o.nombreOccurrences) AS nb
     FROM caractere AS c
     JOIN occurrences AS o ON o.idCar = c.idCar
     JOIN corpus AS l ON l.idLivre = o.idLivre
     WHERE l.langue = 'Français'
-    UNION ALL
+    GROUP BY c.symbole
+    UNION
     SELECT symbole, 0 AS nb
     FROM caractere
 ) AS f
 GROUP BY f.symbole;
 ```
 
-L’ajout d’un effectif nul par symbole assure sa présence même s’il est absent des livres français. `UNION ALL` conserve tous les effectifs et `1.0` impose une division non entière. Chaque livre français est compté une seule fois au dénominateur. Si « tout le corpus » désigne littéralement le fonds multilingue au dénominateur, il suffit d’enlever le filtre de langue **dans ce dénominateur seulement**.
+Les effectifs français sont additionnés par symbole avant l’union. L’ajout d’un effectif nul par symbole assure sa présence même s’il est absent des livres français. `UNION` fusionne les deux lignes d’un symbole uniquement si son total vaut déjà zéro. Le facteur `1.0` impose une division non entière. Chaque livre est compté une seule fois au dénominateur.
+
+Pour calculer la fréquence parmi les seuls caractères des livres français, on ajoute `WHERE langue = 'Français'` dans la sous-requête du dénominateur.
 
 ## 1.3 — Compression
 
@@ -172,14 +180,16 @@ On conserve `x` et on affine l’intervalle après chaque caractère ordinaire. 
 ### Q15
 #### Solution
 
-On suppose $N\geq 1$ et $K\geq 1$. Chacune des $N$ couches contient $K$ sommets. Chacune des $N-1$ paires de couches consécutives est reliée par $K^2$ arcs orientés. En excluant la source, la cible et les arcs associés, on compte **$NK$ sommets et $(N-1)K^2$ arcs**.
+On suppose $N\geq 1$ et $K\geq 1$. Chacune des $N$ couches contient $K$ sommets. Chacune des $N-1$ paires de couches consécutives est reliée par $K^2$ arcs orientés.
+
+En excluant la source, la cible et les arcs associés, on compte **$NK$ sommets et $(N-1)K^2$ arcs**.
 
 ### Q16
 #### Solution
 
 Le graphe comporte deux couches de trois sommets, d’indices de symbole $0,1,2$ dans cet ordre.
 
-- De $\sigma$ aux sommets $S_{i,0}$, les poids sont ceux de la ligne 2 de $E$ : **$(0{,}1\,;\,0{,}1\,;\,0{,}6)$**.
+- De $\sigma$ aux sommets $S_{i,0}$, les poids sont ceux de la ligne `E[2]`, soit **$(0{,}1\,;\,0{,}1\,;\,0{,}6)$**.
 - De $S_{i,0}$ à $S_{k,1}$, le poids vaut $P_{i,k}E_{0,k}$. La matrice des neuf arcs, **départs en lignes et arrivées en colonnes**, est :
 
 $$
@@ -244,7 +254,7 @@ L’initialisation parcourt $K$ valeurs. Chacune des $N-1$ étapes suivantes con
 ### Q21
 #### Solution
 
-Avec la lecture des diagonales $0\to1$ de poids $0{,}1$ et $1\to0$ de poids $0{,}9$ (traits non restitués dans l’extraction), le glouton choisit d’abord $0$ car $0{,}6>0{,}4$, puis $0$ car $0{,}5>0{,}1$.
+Dans la figure 4, le glouton choisit d’abord l’état 0 car $0{,}6>0{,}4$. Il choisit ensuite l’arc vers l’état 0 car $0{,}5>0{,}1$.
 
 Le chemin **$\sigma\to S_{0,0}\to S_{0,1}\to\tau$**, soit **`[0, 0]`**, a pour poids $0{,}6\times0{,}5=0{,}30$. Le chemin `[1, 0]` a pour poids $0{,}4\times0{,}9=0{,}36$. **L’approche gloutonne ne garantit pas l’optimum global.**
 
@@ -292,7 +302,9 @@ La séquence dans l’ordre chronologique est **`[2, 0, 0, 2, 1, 1, 0, 0]`**.
 ### Q25
 #### Solution
 
-L’initialisation des deux tables coûte $\Theta(NK)$. Pour chacune des $K(N-1)$ cases à compléter dans `T`, on examine $K$ prédécesseurs. Pour $N\geq 2$, le temps est donc **$\Theta(NK^2)$** ; pour $N=1$, il se réduit à $\Theta(K)$. La recherche du dernier état et la remontée, en $O(K+N)$, ne changent pas ces ordres.
+L’initialisation des deux tables coûte $\Theta(NK)$. Pour chacune des $K(N-1)$ cases à compléter dans `T`, on examine $K$ prédécesseurs.
+
+Pour $N\geq 2$, le temps est donc **$\Theta(NK^2)$**. Pour $N=1$, il se réduit à $\Theta(K)$. La recherche du dernier état et la remontée, en $O(K+N)$, ne changent pas ces ordres.
 
 L’espace de travail, hors données d’entrée, est **$\Theta(NK)$** pour les deux tables, la liste temporaire des $K$ candidats ne changeant pas cet ordre.
 

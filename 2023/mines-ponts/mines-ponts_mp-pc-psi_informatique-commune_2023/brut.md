@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et comporte 26 questions en six parties. Elle suit la composition d’un texte : identification d’un glyphe, recherche dans une base de polices en SQL, transformation de listes de points en Python, tracé en pixels, affichage de mots et justification d’un paragraphe. Les fonctions fournies par le sujet, notamment `glyphe`, `trace_quadrant_est` et `cout`, sont supposées disponibles.
@@ -78,7 +80,11 @@ La jointure interne exclut les familles sans police. Chaque police figure une fo
 
 ```python
 def points(v):
-    return [p for ligne in v for p in ligne]
+    resultat = []
+    for ligne in v:
+        for p in ligne:
+            resultat.append(p)
+    return resultat
 ```
 
 La liste contient les points dans l’ordre de parcours, avec leurs répétitions éventuelles.
@@ -107,9 +113,11 @@ Les extrémités des segments suffisent pour déterminer les abscisses extrêmes
 
 ```python
 def obtention_largeur(police):
-    return [largeur(glyphe(c, police, roman))
-            for c in "abcdefghijklmnopqrstuvwxyz"
-            for roman in (True, False)]
+    resultat = []
+    for c in "abcdefghijklmnopqrstuvwxyz":
+        for roman in (True, False):
+            resultat.append(largeur(glyphe(c, police, roman)))
+    return resultat
 ```
 
 On obtient **52 largeurs**, les deux variantes de chaque lettre étant consécutives, romane d’abord.
@@ -122,7 +130,7 @@ def transforme(f, v):
     return [[f(p) for p in ligne] for ligne in v]
 ```
 
-Chaque multi-ligne produit une multi-ligne de même longueur ; l’ordre des points est conservé.
+Chaque multi-ligne conserve son nombre de points et leur ordre.
 
 ### Q11
 #### Solution
@@ -181,7 +189,7 @@ def trace_quadrant_sud(im, p0, p1):
     x0, y0 = p0
     x1, y1 = p1
     dx, dy = x1 - x0, y1 - y0
-    assert dy > 0 and abs(dx) <= dy
+    assert dy > 0 and -dy <= dx and dx <= dy
     for k in range(dy + 1):
         x = x0 + floor(0.5 + k * dx / dy)
         im.putpixel((x, y0 + k), 0)
@@ -197,8 +205,8 @@ def trace_segment(im, p0, p1):
     dx = p1[0] - p0[0]
     dy = p1[1] - p0[1]
     if dx == 0 and dy == 0:
-        im.putpixel(tuple(p0), 0)
-    elif abs(dx) >= abs(dy):
+        im.putpixel((p0[0], p0[1]), 0)
+    elif dx * dx >= dy * dy:
         if dx < 0:
             p0, p1 = p1, p0
         trace_quadrant_est(im, p0, p1)
@@ -208,7 +216,7 @@ def trace_segment(im, p0, p1):
         trace_quadrant_sud(im, p0, p1)
 ```
 
-L’axe de plus grand déplacement est parcouru par pas de 1 dans le sens croissant. Sur l’autre axe, la coordonnée arrondie varie d’au plus 1 par pas : **le tracé est continu au sens des pixels voisins, diagonales comprises**.
+La comparaison des carrés choisit l’axe de plus grand déplacement en valeur absolue. On le parcourt par pas de 1 dans le sens croissant. Sur l’autre axe, la coordonnée arrondie varie d’au plus 1 par pas, ce qui donne un **tracé continu au sens des pixels voisins, diagonales comprises**.
 
 ## Partie V — Affichage de texte
 
@@ -313,7 +321,9 @@ Pour la liste de longueurs `m`, on initialise `memo = {len(m): 0}` puis on appel
 
 Posons $n=\operatorname{len}(\text{lmots})$. Un essai qui place $h$ mots sur la ligne coûte $\Theta(h)$ additions ou soustractions, car `cout` somme les $h$ longueurs.
 
-- **Récursion naïve : $\Theta(2^n)$.** L’appel d’indice 0 est unique ; un indice $i>0$ est atteint $2^{i-1}$ fois, une fois par choix des coupures strictement comprises entre 0 et $i$. Un essai de longueur $h$ est donc effectué $2^{n-h}$ fois, tous indices de départ confondus. La somme des travaux est de l’ordre de $\sum_{h=1}^n h\,2^{n-h}$, soit $\Theta(2^n)$.
+- **Récursion naïve.** L’appel d’indice 0 est unique. Un indice $i>0$ est atteint $2^{i-1}$ fois, une fois par choix des coupures strictement comprises entre 0 et $i$.
+
+  Un essai de longueur $h$ est donc effectué $2^{n-h}$ fois, tous indices de départ confondus. La somme des travaux est de l’ordre de $\sum_{h=1}^n h\,2^{n-h}$, soit **$\Theta(2^n)$**.
 - **Bas en haut, avec le `cout` fourni : $\Theta(n^3)$.** Un essai de longueur $h$ est effectué à chacun des $n-h+1$ départs possibles, une seule fois par départ. La somme $\sum_{h=1}^n h(n-h+1)$ est d’ordre cubique.
 
 La programmation dynamique supprime les recalculs de suffixes. Avec des sommes préfixes pour évaluer `cout` en temps constant, les $n(n+1)/2$ essais du bas en haut ne demanderaient plus que **$\Theta(n^2)$** opérations.
@@ -342,22 +352,23 @@ Dans la version modifiée de `progd_bashaut`, `return M[-1]` renvoie le coût nu
 
 ```python
 def formatage(lignesdemots, L):
-    texte = []
+    texte = ""
+    separateur = ""
     for mots in lignesdemots:
-        k = len(mots)
-        if k == 1:
-            texte.append(mots[0])
-        else:
-            g = k - 1
-            s = L - sum(len(mot) for mot in mots)
-            q, r = divmod(s, g)
-            morceaux = [mots[0]]
+        texte = texte + separateur + mots[0]
+        separateur = "\n"
+        g = len(mots) - 1
+        if g > 0:
+            espaces = L
+            for mot in mots:
+                espaces = espaces - len(mot)
+            q, r = espaces // g, espaces % g
             for i in range(g):
-                nb = q + (1 if i < r else 0)
-                morceaux.append(" " * nb)
-                morceaux.append(mots[i + 1])
-            texte.append("".join(morceaux))
-    return "\n".join(texte)
+                nb = q
+                if i < r:
+                    nb = nb + 1
+                texte = texte + " " * nb + mots[i + 1]
+    return texte
 ```
 
 Les lignes produites en Q25 sont non vides et admissibles. S’il y a `g` intervalles entre les mots, les `r` premiers reçoivent `q + 1` espaces et les autres `q`, avec `q >= 1`. La ligne mesure alors exactement `L` caractères. Un mot seul reste aligné à gauche, sans espaces finaux. Pour l’exemple en minuscules, le résultat est **`"ut    enim\nad  minima\nveniam"`**.

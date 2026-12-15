@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 heures et comporte 33 questions. On construit d’abord un algorithme de coupe minimale dans un réseau, puis on l’utilise pour extraire un sous-graphe induit de densité maximale. La dernière partie donne un algorithme approché en temps linéaire.
 
-On note $c_J(u,v)$ la multiplicité dans un réseau $J$, prolongée par zéro aux arcs absents, et $C_J(S)$ la somme des multiplicités de $S$ vers son complémentaire. Les codes utilisent les types du sujet, avec les corrections de dimension précisées en Q2–Q3. Pour les calculs de densité, le graphe est non vide ; on suppose les indices et résultats représentables, avec des `int` d’au moins 32 bits.
+On note $c_J(u,v)$ la multiplicité dans un réseau $J$, prolongée par zéro aux arcs absents, et $C_J(S)$ la somme des multiplicités de $S$ vers son complémentaire. Les codes utilisent les types du sujet, avec les corrections de dimension précisées en Q2–Q3. Pour les calculs de densité, le graphe est non vide. On suppose que les indices et les résultats, y compris les multiplicités résiduelles, sont représentables, avec des `int` d’au moins 32 bits.
 
 ## Partie I — Entourage de plus petite bordure
 
@@ -24,13 +26,18 @@ On note $c_J(u,v)$ la multiplicité dans un réseau $J$, prolongée par zéro au
 
 Placer `#include "network.h"` en tête de `network.c`. L’en-tête fournit les types et prototypes ; le fichier `.c` définit `H`, `A` et les fonctions. Les clients incluent l’en-tête et sont liés avec le fichier objet `network.o`, sans inclure `network.c`.
 
-En C, la ligne 6 telle qu’imprimée ne donne pas une expression constante entière utilisable comme dimension d’un membre de structure. Elle introduit aussi une définition d’objet dans chaque unité incluant l’en-tête. On la remplace par :
+En C, l’objet constant de la ligne 6 ne peut pas servir de dimension à un membre de structure. De plus, la ligne le définit dans chaque unité de traduction. Pour conserver la capacité du sujet, on écrit dans l’en-tête les dimensions littérales et la déclaration partagée de `NMAX`.
 
 ```c
-enum { NMAX = 102 };
+extern const unsigned int NMAX;
+
+struct network_s {
+    unsigned int n;
+    unsigned mu[102][102];
+};
 ```
 
-L’en-tête doit disposer de la définition de `bool`, par exemple en incluant `<stdbool.h>` en C17.
+Dans `network.c`, on place l’unique définition `const unsigned int NMAX = 102;` et on déclare le tableau global par `int A[102];`. L’en-tête doit disposer de la définition de `bool`, par exemple en incluant `<stdbool.h>` en C17.
 
 ### Q3
 #### Solution
@@ -41,8 +48,8 @@ L’indice du puits est `n+1`. Avec les tableaux fournis, la précondition néce
 void nw_init(unsigned int n) {
     assert(n <= NMAX - 2);
     H.n = n;
-    for (unsigned int u = 0; u < n + 2; ++u)
-        for (unsigned int v = 0; v < n + 2; ++v)
+    for (unsigned int u = 0; u < n + 2; u = u + 1)
+        for (unsigned int v = 0; v < n + 2; v = v + 1)
             H.mu[u][v] = 0;
 }
 ```
@@ -50,10 +57,12 @@ void nw_init(unsigned int n) {
 ### Q4
 #### Solution
 
+`UINT_MAX`, fourni par `<limits.h>`, est la plus grande valeur du type `unsigned`.
+
 ```c
 void nw_add(int u, int v) {
     assert(H.mu[u][v] < UINT_MAX);
-    ++H.mu[u][v];
+    H.mu[u][v] = H.mu[u][v] + 1;
 }
 ```
 
@@ -63,7 +72,7 @@ void nw_add(int u, int v) {
 ```c
 void nw_remove(int u, int v) {
     assert(H.mu[u][v] > 0);
-    --H.mu[u][v];
+    H.mu[u][v] = H.mu[u][v] - 1;
 }
 ```
 
@@ -72,7 +81,7 @@ void nw_remove(int u, int v) {
 
 ```c
 void _arr_init(int *T) {
-    for (unsigned int v = 0; v < H.n + 2; ++v)
+    for (unsigned int v = 0; v < H.n + 2; v = v + 1)
         T[v] = -1;
 }
 ```
@@ -83,18 +92,21 @@ void _arr_init(int *T) {
 ```c
 bool _bfs_tree(void) {
     int N = (int)H.n + 2;
-    int file[NMAX], debut = 0, fin = 0;
+    int file[102], debut = 0, fin = 0;
     _arr_init(A);
-    for (int v = N; v < NMAX; ++v) A[v] = -1;
+    for (int v = N; v < (int)NMAX; v = v + 1) A[v] = -1;
 
     A[0] = 0;
-    file[fin++] = 0;
+    file[fin] = 0;
+    fin = fin + 1;
     while (debut < fin) {
-        int u = file[debut++];
-        for (int v = 0; v < N; ++v) {
+        int u = file[debut];
+        debut = debut + 1;
+        for (int v = 0; v < N; v = v + 1) {
             if (H.mu[u][v] > 0 && A[v] == -1) {
                 A[v] = u;
-                file[fin++] = v;
+                file[fin] = v;
+                fin = fin + 1;
             }
         }
     }
@@ -128,12 +140,16 @@ void _residue(void) {
 
 **L’égalité de réseaux demandée est fausse en général**, même avec des multiplicités unitaires et des augmentations selon de plus courts chemins.
 
-Considérons le chemin $s\to a\to b\to x\to c\to d\to t$, l’arc $c\to b$, un chemin $L$ de $s$ à $d$ de longueur 6 et un chemin $D$ de $a$ à $t$ de longueur 6. Les intérieurs de $L$ et $D$ sont nouveaux et disjoints. Il n’y a pas d’autres arcs.
+Considérons le chemin $s\to a\to b\to x\to c\to d\to t$ et l’arc $c\to b$.
+
+Ajoutons un chemin $L$ de $s$ à $d$ et un chemin $D$ de $a$ à $t$, tous deux de longueur 6. Leurs sommets intérieurs sont nouveaux et disjoints. Il n’y a pas d’autres arcs.
 
 1. Le premier plus court chemin est celui affiché, de longueur 6 ; passer par $L$ ou $D$ demande au moins 7 arcs.
 2. Dans le résiduel, le plus court chemin emprunte $L$, puis $d\to c\to b\to a$, puis $D$. Entre $c$ et $b$, l’arc direct est plus court que le retour par $x$.
 
-Après ces deux augmentations, la multiplicité de $a\to b$ est revenue à 1, mais celle de $b\to x$ vaut 0. Une famille de chemins dans le réseau **initial** donnant ce résiduel ne pourrait pas utiliser $a\to b$, puisque $b\to a$ n’existait pas initialement. Elle devrait pourtant utiliser $b\to x$, alors que la seule entrée dans $\{b,x,c\}$ était $a\to b$. C’est impossible.
+Après ces deux augmentations, la multiplicité de $a\to b$ est revenue à 1, mais celle de $b\to x$ vaut 0.
+
+Une famille de chemins dans le réseau **initial** donnant ce résiduel ne pourrait pas utiliser $a\to b$, puisque $b\to a$ n’existait pas initialement. Elle devrait pourtant utiliser $b\to x$, alors que la seule entrée dans $\{b,x,c\}$ était $a\to b$. C’est impossible.
 
 L’utilisation nette comporte ici le cycle $b\to x\to c\to b$, en plus de deux chemins de $s$ à $t$. Supprimer le cycle conserve le nombre de chemins mais **change le résiduel**.
 
@@ -166,7 +182,9 @@ $$\boxed{k\leq \mu(\partial S)}$$
 ### Q13
 #### Solution
 
-Notons $h(u,v)$ le nombre d’utilisations de $(u,v)$ par $\Pi_0$. Pour $u\in S_0$ et $v\notin S_0$, il n’existe pas d’arc résiduel $u\to v$, sans quoi $v$ serait accessible. Ainsi,
+Notons $h(u,v)$ le nombre d’utilisations de $(u,v)$ par $\Pi_0$.
+
+Fixons $u\in S_0$ et $v\notin S_0$. Il n’existe pas d’arc résiduel $u\to v$, sans quoi $v$ serait accessible. Ainsi,
 
 $$0=c_H(u,v)-h(u,v)+h(v,u).$$
 
@@ -189,7 +207,9 @@ $$\boxed{k_0=\mu(\partial S_0)}.$$
 
 Q12 minore toute bordure par $k_0$, et Q15 donne une bordure de cette valeur. Ainsi **$k_0=\sigma(H)$**.
 
-Pour justifier la conclusion algorithmique sans l’assertion erronée de Q9, fixons un entourage quelconque $S$. Sur un chemin de $s$ à $t$, le nombre de sorties de $S$ excède de 1 le nombre d’entrées. Inverser ce chemin diminue donc de 1 la bordure courante de $S$. Après $k$ augmentations, le réseau final $R$ vérifie
+Pour justifier la conclusion algorithmique sans l’assertion erronée de Q9, fixons un entourage quelconque $S$. Sur un chemin de $s$ à $t$, le nombre de sorties de $S$ excède de 1 le nombre d’entrées. Inverser ce chemin diminue donc de 1 la bordure courante de $S$.
+
+Après $k$ augmentations, le réseau final $R$ vérifie
 
 $$C_R(S)=C_H(S)-k,$$
 
@@ -202,15 +222,19 @@ où $H$ désigne ici le réseau **initial**. Ainsi $C_H(S)\geq k$ pour tout ento
 ### Q17
 #### Solution
 
+`SIZE_MAX`, fourni par `<stdint.h>`, borne le nombre d’octets que l’on peut passer à `malloc` en un appel. L’assertion contrôle la taille de l’allocation avant de calculer le produit.
+
 ```c
 graph *gr_create(unsigned int n) {
     graph *G = malloc(sizeof *G);
-    if (G == NULL) abort();
+    assert(G != NULL);
+    size_t len = n;
+    assert(len == n && len < SIZE_MAX / sizeof *G->neighbours);
+    len = len + 1;
     G->n = n;
-    size_t len = (size_t)n + 1;
     G->neighbours = malloc(len * sizeof *G->neighbours);
-    if (G->neighbours == NULL) abort();
-    for (size_t v = 0; v < len; ++v)
+    assert(G->neighbours != NULL);
+    for (size_t v = 0; v < len; v = v + 1)
         G->neighbours[v] = NULL;
     return G;
 }
@@ -222,7 +246,7 @@ graph *gr_create(unsigned int n) {
 ```c
 static void add_half(graph *G, int u, int v) {
     link *p = malloc(sizeof *p);
-    if (p == NULL) abort();
+    assert(p != NULL);
     p->node = v;
     p->prev = NULL;
     p->next = G->neighbours[u];
@@ -248,7 +272,7 @@ Le test de présence peut être omis si l’arête est supposée absente avant l
 int degree(graph *G, int v) {
     int d = 0;
     for (link *p = G->neighbours[v]; p != NULL; p = p->next)
-        ++d;
+        d = d + 1;
     return d;
 }
 ```
@@ -258,9 +282,9 @@ int degree(graph *G, int v) {
 
 ```c
 int edges(graph *G) {
-    long long somme = 0;
-    for (unsigned int v = 1; v <= G->n; ++v)
-        somme += degree(G, (int)v);
+    uint64_t somme = 0;
+    for (unsigned int v = 1; v <= G->n; v = v + 1)
+        somme = somme + degree(G, (int)v);
     return (int)(somme / 2);
 }
 ```
@@ -289,16 +313,16 @@ void reduce(graph *G, int r) {
     assert(r >= 0);
     nw_init(G->n);
     int n = (int)G->n, m = edges(G);
-    unsigned long long q = 1ULL * n * n;
-    unsigned long long a = q * (unsigned)m;
+    uint64_t q = (uint64_t)n * n;
+    uint64_t a = q * (unsigned)m;
     assert(a <= UINT_MAX);
-    for (int u = 1; u <= n; ++u) {
+    for (int u = 1; u <= n; u = u + 1) {
         int d = 0;
         for (link *p = G->neighbours[u]; p != NULL; p = p->next) {
             H.mu[u][p->node] = (unsigned)q;
-            ++d;
+            d = d + 1;
         }
-        unsigned long long b = q * (unsigned)(m - d);
+        uint64_t b = q * (unsigned)(m - d);
         assert((unsigned)r <= (UINT_MAX - b) / 2);
         H.mu[0][u] = (unsigned)a;
         H.mu[u][n + 1] = (unsigned)b + 2u * (unsigned)r;
@@ -320,7 +344,9 @@ $$\boxed{\delta(G_X)=\frac{\sum_{v\in X}\deg_G(v)-b(X)}{2|X|}}.$$
 ### Q24
 #### Solution
 
-Les arcs sortants de $S$ vont de $s$ vers $V\setminus X$, de $X$ vers $V\setminus X$, ou de $X$ vers $t$. D’où, par Q23,
+Depuis $s$, les arcs de la bordure vont vers $V\setminus X$. Depuis $X$, ils vont soit vers $V\setminus X$, soit vers $t$.
+
+D’où, par Q23,
 
 $$
 \begin{aligned}
@@ -354,10 +380,10 @@ $$\boxed{\sigma(H)=mn^3\ \Longleftrightarrow\ \rho(G)\leq r/n^2}.$$
 bool oracle(graph *G, int r) {
     assert(G->n > 0 && G->n <= NMAX - 2 && r >= 0);
     int n = (int)G->n;
-    if (r >= 1LL * n * n * (n - 1) / 2) return false;
+    if (r >= (int64_t)n * n * (n - 1) / 2) return false;
     reduce(G, r);
     nw_disconnect();
-    for (int v = 1; v <= n; ++v)
+    for (int v = 1; v <= n; v = v + 1)
         if (A[v] >= 0) return true;
     return false;
 }
@@ -372,7 +398,7 @@ Après déconnexion, le nombre d’augmentations vaut $\sigma(H)$ par Q16. La bo
 ### Q27
 #### Solution
 
-La séparation s’entend en **valeur absolue**, ou après avoir placé la plus grande fraction en premier. Pour deux fractions distinctes, le numérateur de la différence réduite au même dénominateur est un entier non nul. Ainsi,
+Pour deux fractions distinctes, le numérateur de la différence réduite au même dénominateur est un entier non nul. Ainsi,
 
 $$
 \begin{aligned}
@@ -395,12 +421,12 @@ void binary_search(graph *G) {
     assert(G->n > 0 && G->n <= NMAX - 2);
     int n = (int)G->n;
     if (edges(G) == 0) {
-        for (int v = 0; v <= n; ++v) A[v] = 0;
+        for (int v = 0; v <= n; v = v + 1) A[v] = 0;
         A[n + 1] = -1;
         return;
     }
     int lo = 0;
-    int hi = (int)(1LL * n * n * (n - 1) / 2);
+    int hi = (int)((int64_t)n * n * (n - 1) / 2);
     while (hi - lo > 1) {
         int mid = lo + (hi - lo) / 2;
         if (oracle(G, mid)) lo = mid;
@@ -410,7 +436,9 @@ void binary_search(graph *G) {
 }
 ```
 
-Sans arête, $V$ convient. Sinon le seuil `lo` est vrai et `hi` faux, initialement et après chaque itération. À la fin, `hi = lo + 1`. Le dernier appel sur la borne **vraie** restaure un témoin $X$ tel que $\delta(G_X)>\mathrm{lo}/n^2$, alors que $\rho(G)\leq(\mathrm{lo}+1)/n^2$. L’écart est strictement inférieur à $1/n^2$ : Q28 donne l’optimalité. Il y a **$O(\log n)$ appels à l’oracle** pour $n\geq 2$.
+Sans arête, $V$ convient. Sinon le seuil `lo` est vrai et `hi` faux, initialement et après chaque itération. À la fin, `hi = lo + 1`.
+
+Le dernier appel sur la borne **vraie** restaure un témoin $X$ tel que $\delta(G_X)>\mathrm{lo}/n^2$, alors que $\rho(G)\leq(\mathrm{lo}+1)/n^2$. L’écart est strictement inférieur à $1/n^2$, donc Q28 donne l’optimalité. Il y a **$O(\log n)$ appels à l’oracle** pour $n\geq 2$.
 
 ### Q30
 #### Solution
@@ -419,7 +447,7 @@ Sans arête, $V$ convient. Sinon le seuil `lo` est vrai et `hi` faux, initialeme
 
 ```c
 extern network H;
-extern int A[NMAX];
+extern int A[102];
 ```
 
 Conserver les deux définitions, sans `extern`, dans `network.c` uniquement. Compiler séparément les deux `.c` et lier leurs fichiers objets avec celui du programme principal.

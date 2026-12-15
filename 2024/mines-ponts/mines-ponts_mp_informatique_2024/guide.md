@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’option informatique MP dure **3 heures**, sans calculatrice ni dispositif électronique. Ses 25 questions étudient un même objet, un ordre fini, à l’aide de trois représentations : une matrice de booléens, des listes de sommets et un graphe biparti. Le code demandé est en OCaml.
@@ -124,14 +126,16 @@ Les trois propriétés sont nécessaires et, ensemble, suffisantes. Cet ordre d�
 
 #### Solution
 
-Fixer l’origine `i` revient à fixer la ligne `r.(i)`. Chaque `true` y représente un arc sortant. Un pli, initialisé à zéro, calcule le nombre de `true` ; `Array.map` applique ce comptage à toutes les lignes.
+Fixer l’origine `i` revient à fixer la ligne `r.(i)`. Chaque `true` y représente un arc sortant. `Array.iter` parcourt la ligne et incrémente un compteur à chaque `true`. `Array.map` applique ce comptage à toutes les lignes.
 
 ```ocaml
 let outdegrees (r:order) : int array =
-  Array.map
-    (fun ligne ->
-      Array.fold_left (fun d arc -> if arc then d + 1 else d) 0 ligne)
-    r
+  let degre ligne =
+    let d = ref 0 in
+    Array.iter (fun arc -> if arc then d := !d + 1) ligne;
+    !d
+  in
+  Array.map degre r
 ```
 
 > [!PIEGE]
@@ -146,7 +150,7 @@ let outdegrees (r:order) : int array =
 ```ocaml
 let argmin (d:int array) : int =
   let n = Array.length d in
-  if n = 0 then invalid_arg "argmin"
+  if n = 0 then failwith "argmin : tableau vide"
   else begin
     let meilleur = ref 0 in
     for j = 1 to n - 1 do
@@ -164,7 +168,7 @@ Avant d’examiner `j`, `!meilleur` est un indice du minimum du préfixe déjà 
 
 #### Solution
 
-Pour $n>0$, soit $x=\tau^{-1}(n-1)$ l’indice portant le dernier numéro. Si $x\preceq j$, la propriété du tri impose $\tau(x)\le\tau(j)$. Le seul numéro disponible qui soit au moins égal à $n-1$ est $n-1$ lui-même. Comme $\tau$ est une permutation, il vient $j=x$.
+Pour $n>0$, soit $x=\tau^{-1}(n-1)$ l’indice portant le dernier numéro. Si $x\preceq j$, la propriété du tri impose $\tau(j)\ge n-1$. Le dernier numéro étant le plus grand, l’injectivité de $\tau$ impose $j=x$.
 
 Il n’y a donc aucun arc sortant vers un autre sommet. Mais $x\preceq x$ par réflexivité : il y a exactement un arc sortant. Tous les autres sommets ont eux aussi au moins leur boucle. La constante cherchée est :
 
@@ -224,7 +228,11 @@ Soit $U$ l’ensemble des indices dont le numéro est encore `-1`, et $S$ l’en
 
 **Initialisation.** Aucun numéro n’est attribué ; Q6 compte les successeurs dans l’ensemble entier. Les contraintes portant sur $S$ sont vides.
 
-**Conservation.** Soit $x$ l’indice choisi. D’après l’invariant des degrés et l’existence d’un maximal, $x$ n’a pas de successeur strict dans $U$. Son passage dans $S$ ne crée donc pas d’arc interdit vers les sommets restants. Il n’y avait pas non plus d’arc d’un ancien sommet de $S$ vers $x$. Les seules relations strictes à vérifier dans le nouveau $S$ qui impliquent $x$ vont ainsi de $x$ vers un numéro supérieur à $k$. Le nouveau numéro est distinct des précédents. Enfin, on retire exactement la contribution de $x$ à chaque degré restant, puis on dispose bien des degrés du nouvel ensemble $U$.
+**Conservation.** Soit $x$ l’indice choisi. D’après l’invariant des degrés et l’existence d’un maximal, $x$ n’a pas de successeur strict dans $U$. Son passage dans $S$ ne crée donc pas d’arc interdit vers les sommets restants.
+
+Il n’y avait pas non plus d’arc d’un ancien sommet de $S$ vers $x$. Les seules relations strictes à vérifier dans le nouveau $S$ qui impliquent $x$ partent donc de lui et aboutissent à un sommet dont le numéro dépasse $k$. Le nouveau numéro est distinct des précédents.
+
+Enfin, on retire exactement la contribution de $x$ à chaque degré restant, puis on dispose bien des degrés du nouvel ensemble $U$.
 
 **Terminaison.** Il y a $n$ tours. Une fois $U$ vide, la bijection porte sur tous les indices, et la propriété d’ordre sur $S$ est celle du tri demandé.
 
@@ -367,7 +375,7 @@ Supposons qu’au cours de cette exécution une case hors diagonale, d’indices
 
 La bonne réponse est maintenant `false`. Or l’exécution fait les mêmes lectures et reçoit les mêmes réponses, donc rendrait encore `true`. Cette contradiction impose la lecture de **chaque case hors diagonale** sur la première entrée.
 
-Le pire cas demande au moins $\alpha(\alpha-1)$ lectures. Avec Q15, la complexité optimale dans ce modèle est **quadratique**. La borne proposée est donc impossible, même si l’on autorise un facteur $(\log\alpha)^2$ au lieu d’un simple logarithme.
+Le pire cas demande au moins $\alpha(\alpha-1)$ lectures. Avec Q15, la complexité optimale dans ce modèle est **quadratique**. La borne $O(\alpha\log_2\alpha)$ proposée dans l’énoncé est donc impossible.
 
 > [!METHODE]
 > Pour établir une borne inférieure, exhiber deux entrées valides aux réponses différentes, mais indiscernables tant qu’une certaine donnée n’a pas été lue. Ici, le choix de l’ordre réduit à l’égalité est décisif : la modification locale ne force aucune autre modification par transitivité.
@@ -469,7 +477,7 @@ Par exemple, pour le chemin $a\to b\to c$, on part de $c$. L’accumulateur cont
 
 #### Solution
 
-Une chaîne non vide étant totalement ordonnée, notons ses indices $i_1,\ldots,i_t$ dans l’ordre strictement croissant. Relions la gauche $i_s$ à la droite $n+i_{s+1}$ pour chaque paire **consécutive**. Ces arêtes existent puisque le graphe des poursuites contient toutes les comparaisons strictes.
+Une chaîne non vide étant totalement ordonnée, énumérons ses indices selon l’ordre strict de la relation donnée, $i_1\prec\cdots\prec i_t$. Relions la gauche $i_s$ à la droite $n+i_{s+1}$ pour chaque paire **consécutive**. Ces arêtes existent puisque le graphe des poursuites contient toutes les comparaisons strictes.
 
 Un sommet intérieur à la chaîne utilise sa copie droite pour recevoir une arête du précédent, et sa copie gauche pour fournir une arête au suivant. Ce sont deux sommets distincts du graphe biparti. Chaque copie sert au plus une fois dans la chaîne, et les autres chaînes ne la réutilisent pas puisque les parts sont disjointes.
 
@@ -573,7 +581,7 @@ Notons $f$ le nombre d’arêtes. Les trois étapes de Q24 n’ont pas le même 
 
 Dans une tentative, il peut y avoir plusieurs appels arrivant à la même gauche, mais seul le premier parcourt sa liste ; les autres coûtent un test de marquage, imputable à l’arête qui a provoqué l’appel. Le total est donc $O(n^2+nf)$. L’antisymétrie autorise au plus une comparaison stricte par paire non ordonnée, donc $f\le n(n-1)/2$. On en déduit une borne **cubique**.
 
-Pour voir qu’il ne s’agit pas d’une simple surestimation de ce programme, prenons $n=2s$. Les $s$ premiers sommets sont tous strictement inférieurs à chacun des $s$ derniers, sans comparaisons strictes à l’intérieur de chaque niveau. Q18 fabrique alors pour les premières gauches des listes de voisins identiques, dans le même ordre.
+Pour établir une borne inférieure pour ce programme, posons $s=\lfloor n/2\rfloor$. Les $s$ premiers sommets sont tous strictement inférieurs à chacun des $s$ suivants, sans comparaisons strictes à l’intérieur de chaque niveau. Si $n$ est impair, on ajoute un dernier sommet incomparable à tous les autres. Q18 fabrique alors pour les premières gauches des listes de voisins identiques, dans le même ordre.
 
 À la première tentative, on prend le premier voisin. À la deuxième, on tente de déplacer son partenaire, qui examine d’abord ce même voisin puis le second. Plus généralement, à la tentative $t$, les $t-1$ premiers voisins sont occupés par des partenaires distincts. La recherche repart au début de la même liste chez chacun d’eux : au niveau suivant, tous les partenaires des premières cases sont déjà marqués, jusqu’au premier qui ne l’est pas ou jusqu’à la droite libre. Les nombres de cases examinées dans les appels successifs sont $1,2,\ldots,t$. Le coût de cette tentative est donc $\Theta(t^2)$, et la somme jusqu’à $s$ est $\Theta(s^3)$.
 

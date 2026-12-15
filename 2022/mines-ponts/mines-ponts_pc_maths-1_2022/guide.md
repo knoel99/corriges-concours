@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment majorer le nombre de partitions d’un entier sans énumérer ces partitions ? L’idée du sujet est de faire de $p_n$ le coefficient d’une série entière $P$. Deux renseignements deviennent alors utiles : la taille de $P$ au point réel $e^{-t}$ et la variation de son module quand on parcourt le cercle de ce rayon.
@@ -326,7 +328,7 @@ Comme $|z^N|<1$, on a
 $$\frac1{1-z^N}=\sum_{j=0}^\infty z^{Nj}.$$
 Le coefficient $a_{n,N}$ est donc **$1$ si $n$ est multiple de $N$, et $0$ sinon**, le coefficient constant valant bien $1$.
 
-Pour $N=1$, il y a une seule liste de poids $n$, à savoir $(n)$ ; la série des $p_{n,1}$ est donc celle de $1/(1-z)$. Supposons maintenant le résultat acquis au rang $N$. Les séries étant absolument convergentes pour $|z|<1$, on peut multiplier la série du produit au rang $N$ par celle de $1/(1-z^{N+1})$ en utilisant le produit de Cauchy. Le coefficient de $z^n$ obtenu est
+Pour $N=1$, il y a une seule liste de poids $n$, à savoir $(n)$ ; la série des $p_{n,1}$ est donc celle de $1/(1-z)$. Supposons maintenant le résultat acquis au rang $N$. Comme les coefficients $p_{n,N}$ sont positifs ou nuls, l’hypothèse de récurrence appliquée en $|z|$ assure la convergence absolue de la série en $z$. La série géométrique de $1/(1-z^{N+1})$ converge aussi absolument. Le produit de Cauchy donne alors pour coefficient de $z^n$
 $$\sum_{j=0}^{\lfloor n/(N+1)\rfloor}p_{n-(N+1)j,N}.$$
 En effet, le nouveau facteur fournit un exposant $(N+1)j$, et il faut compléter l’exposant avec les $N$ anciens facteurs. Du côté des listes, une fois $a_{N+1}=j$ fixé, les $N$ autres coordonnées doivent représenter exactement $n-(N+1)j$. Les classes ainsi comptées sont disjointes et épuisent les possibilités. La somme vaut donc $p_{n,N+1}$, ce qui achève la récurrence :
 $$\boxed{\prod_{k=1}^N\frac1{1-z^k}=\sum_{n=0}^\infty p_{n,N}z^n.}$$
@@ -443,18 +445,18 @@ En remplaçant $a$ par $1-x$, on a les deux majorations annoncées, **l’une ou
 ### Q24
 
 > [!INDICATION]
-> Pour obtenir une inégalité sur tout $[-\pi,\pi]$, utiliser la concavité du sinus sur un demi-quadrant, ou prolonger en $0$ le quotient de $1-\cos\theta$ par $\theta^2$.
+> Pour obtenir une inégalité sur tout $[-\pi,\pi]$, écrire $1-\cos\theta$ à l’aide du sinus de l’angle moitié, puis étudier les variations de $y\mapsto\sin(y)/y$ sur $]0,\pi/2]$.
 
 > [!INDICATION]
 > Choisir une plage de $t$ garantissant l’hypothèse sur $x$ de Q23. Dans le second cas, se servir de la borne supérieure de $|\theta|$ pour introduire le même angle redimensionné que dans le premier.
 
 #### Solution
 
-Sur $[0,\pi/2]$, le graphe de $\sin$ est au-dessus de la corde joignant ses extrémités. Il vient $\sin y\ge 2y/\pi$. En appliquant cette inégalité à $y=|\theta|/2$, on obtient
+Sur $]0,\pi/2]$, la dérivée de $y\mapsto\sin(y)/y$ vaut $(y\cos y-\sin y)/y^2$. Le numérateur est nul en $0$ et sa dérivée $-y\sin y$ est négative ou nulle sur le segment. Le quotient est donc décroissant et reste supérieur ou égal à sa valeur $2/\pi$ en $\pi/2$. On a ainsi $\sin y\ge 2y/\pi$, également en $0$. En appliquant cette inégalité à $y=|\theta|/2$ dans l’identité $1-\cos\theta=2\sin^2(\theta/2)$, on obtient
 $$1-\cos\theta\ge\alpha\theta^2,\qquad \alpha=\frac{2}{\pi^2}.$$
 C’est une borne sur tout le segment, et non un simple équivalent local.
 
-Prenons $t_0=\ln 2$. Pour $0<t\le t_0$, on a $x=e^{-t}\ge1/2$. De plus, $1-e^{-t}\le t$ par l’inégalité de l’exponentielle avec sa tangente en $0$. Dans le premier cas de Q23, l’exposant pris avec son signe positif vérifie
+Prenons $t_0=\ln 2$. Pour $0<t\le t_0$, on a $x=e^{-t}\ge1/2$. D’après Q11, $h(t)\le1$, donc $1-e^{-t}\le t$. Dans le premier cas de Q23, l’exposant pris avec son signe positif vérifie
 $$\frac{1-\cos\theta}{6(1-e^{-t})^3}\ge\frac{\alpha}{6}\frac{\theta^2}{t^3}.$$
 Avec $\beta=\alpha/6$, la première borne est donc
 $$R(e^{-t},\theta)\le e^{-\beta(t^{-3/2}\theta)^2}.$$

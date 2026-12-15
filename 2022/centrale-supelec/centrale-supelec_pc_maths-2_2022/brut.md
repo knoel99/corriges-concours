@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures, calculatrice autorisée, comporte 40 questions. La partie I établit les propriétés des polynômes de Lagrange et une propriété extrémale des polynômes de Tchebychev. La partie II en tire des estimations de l’erreur d’interpolation. La partie III construit un exemple où cette erreur tend en valeur absolue vers l’infini en une extrémité du segment. On note $\|u\|_\infty$ la norme uniforme sur le segment considéré.
@@ -77,7 +79,7 @@ Si deux polynômes vérifient cette relation, leur différence s’annule sur $[
 ### Q10
 #### Solution
 
-Les angles $\theta_k=(2k-1)\pi/(2n)$, pour $1\le k\le n$, sont distincts dans $]0,\pi[$. Leurs cosinus $y_{k,n}$ sont distincts. D’après Q9, ils annulent $T_n$, car $\cos(n\theta_k)=0$. Le degré et le coefficient dominant de Q8 donnent
+Les angles $\theta_k=(2k-1)\pi/(2n)$, pour $1\le k\le n$, sont distincts dans $]0,\pi[$. La stricte décroissance du cosinus sur cet intervalle assure que les $y_{k,n}$ sont distincts. D’après Q9, ils annulent $T_n$, car $\cos(n\theta_k)=0$. Le degré et le coefficient dominant de Q8 donnent
 $$\boxed{T_n(X)=2^{n-1}\prod_{k=1}^n(X-y_{k,n})}.$$
 
 ### I.C — Norme uniforme d’un polynôme unitaire
@@ -98,7 +100,7 @@ $$\boxed{Q=mT_n-W\in\mathbb R_{n-1}[X]}.$$
 
 Pour $z_k=\cos(k\pi/n)$, on a $T_n(z_k)=(-1)^k$. Si $\|W\|_\infty<m$, alors
 $$(-1)^k Q(z_k)=m-(-1)^kW(z_k)>0.$$
-Par conséquent, $Q(z_k)Q(z_{k+1})<0$ pour $0\le k<n$. Comme $z_0>\cdots>z_n$, le théorème des valeurs intermédiaires donne une racine dans chacun des $n$ intervalles disjoints $]z_{k+1},z_k[$. Or $Q$ est non nul puisque $Q(z_0)>0$, et son degré est au plus $n-1$. Cette contradiction prouve
+Par conséquent, $Q(z_k)Q(z_{k+1})<0$ pour $0\le k<n$. Comme le cosinus est strictement décroissant sur $[0,\pi]$, les angles croissants $k\pi/n$ donnent $z_0>\cdots>z_n$. Le théorème des valeurs intermédiaires donne une racine dans chacun des $n$ intervalles disjoints $]z_{k+1},z_k[$. Or $Q$ est non nul puisque $Q(z_0)>0$, et son degré est au plus $n-1$. Cette contradiction prouve
 $$\boxed{\|W\|_\infty\ge 2^{1-n}}.$$
 
 ### Q14
@@ -150,7 +152,7 @@ Le rapport de deux majorants successifs est $(b-a)/(n+1)$, qui tend vers zéro. 
 ### Q20
 #### Solution
 
-Prenons $Q_n(X)=\sum_{k=0}^{n-1} X^k/k!$. Pour $x\ne 0$, la formule de Taylor-Lagrange donne, pour un réel $\xi$ entre $0$ et $x$,
+Prenons $Q_n(X)=\sum_{k=0}^{n-1} X^k/k!$. Pour $x\ne 0$, posons $K=(e^x-Q_n(x))/x^n$ et $r(t)=e^t-Q_n(t)-Kt^n$. On a $r(x)=0$ et $r^{(j)}(0)=0$ pour $0\le j<n$. En appliquant successivement Rolle à partir de ces zéros, entre zéro et le dernier zéro obtenu, on trouve un réel $\xi$ entre $0$ et $x$ tel que $r^{(n)}(\xi)=0$. Comme $r^{(n)}(\xi)=e^\xi-n!K$, il vient
 $$e^x-Q_n(x)=e^\xi\frac{x^n}{n!}.$$
 Ce reste est non nul. En $0$, il y a égalité. Avec $A=\max(|a|,|b|)$, l’erreur uniforme est au plus $e^A A^n/n!$, qui tend vers zéro. **La suite $(Q_n)$ remplit les deux conditions.**
 
@@ -240,7 +242,7 @@ Sur $[0,1[$, l’argument du logarithme est strictement positif et continu. De p
 $$h_\alpha'(t)=-\frac{2t}{1-t^2}-\frac{2t}{\alpha^2+t^2}\le 0.$$
 Enfin, on a la décomposition
 $$h_\alpha(t)=\ln(1-t)+\ln(1+t)-\ln(\alpha^2+t^2).$$
-Les deux derniers termes sont continus sur $[0,1]$, et $\int_0^1|\ln(1-t)|\,dt=1$ en posant $u=1-t$. Ainsi **$h_\alpha$ est continue, décroissante et intégrable sur $[0,1[$.**
+Les deux derniers termes sont continus sur $[0,1]$. En posant $u=1-t$, on ramène l’intégrale de $|\ln(1-t)|$ à celle de $-\ln u$ sur $]0,1]$. Sa primitive $u-u\ln u$ tend vers zéro en $0^+$, donc cette intégrale converge et vaut $1$. Ainsi **$h_\alpha$ est continue, décroissante et intégrable sur $[0,1[$.**
 
 ### Q31
 #### Solution
@@ -324,4 +326,4 @@ $$\boxed{\lim_{n\to\infty}|f_\alpha(1)-R_n(1)|=+\infty}.$$
 
 ## Bilan
 
-Le polynôme unitaire de norme uniforme minimale sur $[-1,1]$ est uniquement $2^{1-n}T_n$. Ses racines, convenablement dilatées, minimisent le facteur nodal de la majoration de l’erreur d’interpolation. Le choix des points importe : pour une fonction rationnelle sans singularité réelle, l’interpolation aux nœuds équidistants de la partie III peut diverger dès le point $1$, malgré la régularité $\mathcal C^\infty$ de la fonction.
+Parmi les polynômes unitaires de degré $n$ fixé, seul $2^{1-n}T_n$ minimise la norme uniforme sur $[-1,1]$. Ses racines, convenablement dilatées, minimisent le facteur nodal de la majoration de l’erreur d’interpolation. Le choix des points importe : pour une fonction rationnelle sans singularité réelle, l’interpolation aux nœuds équidistants de la partie III peut diverger dès le point $1$, malgré la régularité $\mathcal C^\infty$ de la fonction.

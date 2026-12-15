@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comporte vingt questions en trois parties indépendantes, à traiter en 1 h 30 sans calculatrice. La première partie étudie la production de dihydrogène, puis son stockage dans un alliage fer–titane. La deuxième relie la réaction d’une pile zinc–air à sa tension, à sa durée de fonctionnement et à l’énergie fournie. La troisième est un dosage du glucose en retour, interprété à l’aide de la chimie de l’iode.
@@ -131,13 +133,13 @@ Le rapport $V_m/V_m'$ vaut environ $2{,}2\times10^3$. **À quantité d’hydrog�
 
 $$\mathrm{Zn}+2\,\mathrm{OH^-}\longrightarrow\mathrm{ZnO}+\mathrm{H_2O}+2\,\mathrm{e^-}.$$
 
-**L’électrode de zinc, côté H, est l’anode ; son collecteur est la borne négative.** Elle fournit les électrons au circuit extérieur.
+**L’électrode de zinc, dans la zone H, est l’anode.** Elle fournit les électrons au circuit extérieur. Le revêtement $A_1$, au contact du zinc, constitue la **borne négative**.
 
 À l’électrode à air, le dioxygène est réduit :
 
 $$\mathrm{O_2}+2\,\mathrm{H_2O}+4\,\mathrm{e^-}\longrightarrow4\,\mathrm{OH^-}.$$
 
-**L’électrode alimentée en air par l’orifice C est la cathode ; son collecteur est la borne positive.**
+**L’électrode alimentée en air par l’orifice C est la cathode.** Le revêtement $A_2$, du côté de l’entrée d’air, constitue la **borne positive**.
 
 ### Q11
 #### Solution
@@ -219,7 +221,9 @@ Cela correspond à environ $0{,}83\,\mathrm{Wh}$.
 ### Q16
 #### Solution
 
-Le nombre d’oxydation de l’iode est **$0$ dans $\mathrm{I_2}$**, corps simple, et **$-1$ dans $\mathrm{I^-}$**, ion monoatomique. Dans $\mathrm{IO_3^-}$, les trois oxygènes sont au nombre d’oxydation $-2$. L’équation $x+3(-2)=-1$ donne **$+5$ pour l’iode**.
+Le nombre d’oxydation de l’iode est **$0$ dans $\mathrm{I_2}$**, corps simple, et **$-1$ dans $\mathrm{I^-}$**, ion monoatomique.
+
+Dans $\mathrm{IO_3^-}$, les trois oxygènes sont au nombre d’oxydation $-2$. L’équation $x+3(-2)=-1$ donne **$+5$ pour l’iode**.
 
 ### Q17
 #### Solution
@@ -268,7 +272,7 @@ Avec le produit $\mathrm{C_6H_{12}O_7}$ écrit dans le document 1, le bilan équ
 
 $$3\,\mathrm{C_6H_{12}O_6}+\mathrm{IO_3^-}\longrightarrow3\,\mathrm{C_6H_{12}O_7}+\mathrm{I^-}.$$
 
-Une mole d’iodate provient de trois moles de diiode et oxyde trois moles de glucose. L’iodate restant régénère trois moles de diiode par mole. **La quantité de glucose du prélèvement est donc la différence entre le diiode introduit et le diiode régénéré.**
+Une mole d’iodate provient de trois moles de diiode et oxyde trois moles de glucose. La dismutation a déjà fourni les cinq moles d’iodure nécessaires à la médiamutation pour chaque mole d’iodate formée. Chaque mole d’iodate restant régénère ainsi trois moles de diiode. **La quantité de glucose du prélèvement est donc la différence entre la quantité de diiode introduite et la quantité de diiode régénérée.**
 
 En notant $C_T$ la concentration en thiosulfate, on a :
 

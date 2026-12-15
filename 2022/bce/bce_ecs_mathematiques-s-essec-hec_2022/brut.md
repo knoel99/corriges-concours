@@ -4,45 +4,910 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de **Mathématiques** de la Banque Commune d'Épreuves (BCE), filière **ECS**, session 2022 :
-l'épreuve « **Mathématiques S** » destinée à **ESSEC-HEC**. Le code imprimé en couverture est **282**
-(référence Imprimerie Nationale « 22 1124 – D'après documents fournis »). Le sujet déposé
-(`data/sources/annales/bce_ecs_mathematiques-s-essec-hec_2022/sujet.pdf`) est un document de **5 pages**.
+Épreuve de **Mathématiques** de la Banque Commune d'Épreuves (BCE), filière **ECS**, session 2022, « **Mathématiques S** » pour **ESSEC-HEC**. Le code imprimé en couverture est **282**
+(référence Imprimerie Nationale « 22 1124 – D'après documents fournis »). L’épreuve dure **4 h, sans calculatrice ni document**. Ses 60 questions portent sur les endomorphismes cycliques et la décomposition de Frobenius.
 
-**Limite de la source.** Le fichier texte fourni avec le PDF (`sujet.txt`, 112 octets) ne contient que
-la ligne de couverture (« Code sujet : 282 ») et la mention d'Imprimerie Nationale, suivies de sauts de
-page : aucun énoncé. Le PDF lui-même est un **scan de 5 pages** (une image JPEG pleine page par page),
-**sans couche de texte**. Avec des outils de lecture de fichiers seuls, le corps du sujet — énoncé des
-questions, numérotation, figures, données numériques, consignes sur la calculatrice — est donc
-**illisible**.
+## Partie I — Premières propriétés
 
-Pour mémoire, sur les sessions de la même famille publiées et lisibles dans ce dépôt (2017, 2018) :
-épreuve de **4 h sans calculatrice**, long problème découpé en un préliminaire et des parties avec
-**numérotation continue des questions**, et questions d'informatique en **Scilab**. Ces éléments
-d'organisation ne sont pas lisibles sur le scan 2022 et restent **à confirmer** sur le PDF.
+## Section A — Étude des sous-espaces $E_u(e)$
 
-## Énoncé des questions
+On travaille sur $\mathbb K=\mathbb R$ ou $\mathbb C$. Pour $e\ne 0$, on note
+$\mathcal B(e,k)=(e,u(e),\ldots,u^{k-1}(e))$ et $E_u(e)$ le sous-espace engendré par $\mathcal B(e,n)$.
 
-L'épreuve étant à questions, le corrigé devrait suivre la numérotation exacte du sujet (`### Q<n>` puis
-`#### Solution` pour chaque question). Ici, cette numérotation n'est pas lisible dans la source fournie.
-Conformément à la règle « figures illisibles dans le texte : méthode et réponse déductible, limite
-signalée dans la revue ; n'invente rien », **aucune question n'est transcrite et aucune solution n'est
-rédigée** : ouvrir des sections `### Q<n>` sans énoncé lisible reviendrait à inventer le sujet. Ce
-corrigé ne comporte donc **aucune section `### Q<n>` et aucune réponse chiffrée**. La limite est
-signalée en détail dans la revue (`revue_bce_ecs_mathematiques-s-essec-hec_2022.md`). En production, le
-sujet se lit page par page sur le PDF (chaque page du scan est une image lisible à l'œil), ce que la
-lecture de fichiers texte seule ne permet pas ici.
+### Q1
 
-## Bilan
+#### Solution
 
-- **Source lisible** : code sujet 282, 5 pages, scan sans couche de texte — énoncé illisible en lecture
-  de fichiers seule.
-- **Contenu de ce corrigé** : présentation et bilan seulement ; **zéro question fabriquée, zéro
-  solution inventée**, la limite étant renvoyée à la revue.
-- **Dès que le scan est lisible** (lecture page par page du PDF) : relever durée, calculatrice,
-  consignes, nombre de questions et thèmes, puis rédiger le corrigé complet question par question.
-- **Famille de l'épreuve** (sessions 2017–2018 publiées et lisibles dans ce dépôt) : 4 h sans
-  calculatrice, problème en parties à numérotation continue, questions Scilab possibles — à confirmer
-  sur le sujet 2022.
+La famille $\mathcal B(e,n+1)$ compte $n+1$ vecteurs dans un espace de dimension $n$. Elle est donc **liée**.
+
+### Q2
+
+#### Solution
+
+Comme $e\ne 0$, la famille $(e)$ est libre. Les entiers $k$ pour lesquels $\mathcal B(e,k)$ est libre forment donc une partie non vide de $\{1,\ldots,n\}$ par Q1. Cette partie finie admet **un maximum $d(e)$**.
+
+### Q3
+
+#### Solution
+
+Posons $d=d(e)$. Dans une relation non triviale entre les vecteurs de $\mathcal B(e,d+1)$, le coefficient de $u^d(e)$ est non nul, puisque $\mathcal B(e,d)$ est libre. On obtient donc des scalaires $a_i$ tels que
+
+$$
+u^d(e)=\sum_{i=0}^{d-1}a_i u^i(e).
+$$
+
+Soit $H$ l’espace engendré par $\mathcal B(e,d)$. L’image de chacun des $d-1$ premiers vecteurs est le suivant, et celle du dernier appartient à $H$ par la relation précédente. Ainsi $u(H)\subset H$.
+À partir de $u^d(e)\in H$, une récurrence donne $u^k(e)\in H$ pour tout $k\ge d$.
+
+Comme $d\le n$, on a $H\subset E_u(e)$, et l’inclusion inverse résulte de ce qui précède. La famille libre $\mathcal B(e,d)$ est donc **une base de $E_u(e)$**. En particulier,
+
+$$
+\boxed{\dim E_u(e)=d(e).}
+$$
+
+### Q4
+
+#### Solution
+
+La stabilité de $H$ établie en Q3 donne celle de $E_u(e)$.
+Si un sous-espace $F$ stable par $u$ contient $e$, il contient par récurrence tous les itérés de ce vecteur et leurs combinaisons linéaires. Ainsi **$E_u(e)$ est le plus petit sous-espace stable par $u$ contenant $e$**.
+
+### Q5
+
+#### Solution
+
+Comme $e\ne 0$, être vecteur propre de $u$ équivaut à avoir $u(e)\in\operatorname{Vect}(e)$. La première famille liée est alors, et alors seulement, $\mathcal B(e,2)$. La condition est donc **$d(e)=1$**.
+
+### Q6
+
+#### Solution
+
+Si $u$ est une homothétie, tout vecteur non nul est propre, donc vérifie $d(e)=1$ par Q5.
+
+Réciproquement, sous cette condition, choisissons une base $(b_1,\ldots,b_n)$. Par Q5, $u(b_i)=\lambda_i b_i$. Pour $i\ne j$, le vecteur $b_i+b_j$ est aussi propre, de valeur propre $\mu$. Par linéarité,
+
+$$
+\lambda_i b_i+\lambda_j b_j=\mu(b_i+b_j).
+$$
+
+La liberté de $(b_i,b_j)$ impose $\lambda_i=\lambda_j=\mu$. Les $\lambda_i$ sont donc tous égaux et **$u=\lambda_1\operatorname{id}_E$**.
+
+### Q7
+
+#### Solution
+
+Par Q3, $E_u(e)=E$ équivaut à $d(e)=n$. Comme $E_u(0)=\{0\}$, **$u$ est cyclique si et seulement s’il existe $e\ne 0$ tel que $d(e)=n$**.
+
+## Section B — Premières propriétés des endomorphismes cycliques
+
+On suppose désormais dans cette section que $E=E_u(e)$.
+
+### Q8
+
+#### Solution
+
+Notons $e_j=u^j(e)$ pour $0\le j<n$. Par Q7 et Q3, ces vecteurs forment une base. Pour $j<n-1$, on a $u(e_j)=e_{j+1}$. Enfin, $u(e_{n-1})=\sum_{i=0}^{n-1}a_i e_i$ par Q3.
+
+Les $n-1$ premières colonnes de $A$ ont donc un $1$ juste sous la diagonale et des zéros ailleurs. La dernière est $(a_0,\ldots,a_{n-1})^{\mathsf T}$. C’est **une matrice de Frobenius**.
+
+### Q9
+
+#### Solution
+
+Par Q8, pour $P_A(X)=X^n-\sum_{i=0}^{n-1}a_i X^i$,
+
+$$
+\begin{aligned}
+P_A(u)(e)&=u^n(e)-\sum_{i=0}^{n-1}a_i u^i(e)\\
+&=0.
+\end{aligned}
+$$
+
+Chaque puissance de $u$ commute avec $u^k$, donc $P_A(u)$ aussi. Pour $1\le k\le n-1$,
+
+$$
+\begin{aligned}
+P_A(u)(u^k(e))&=u^k(P_A(u)(e))\\
+&=0.
+\end{aligned}
+$$
+
+Cet endomorphisme s’annule sur une base. Ainsi **$P_A(u)=0$**.
+
+### Q10
+
+#### Solution
+
+Supposons $\sum_{k=0}^{n-1}c_k u^k=0$. En appliquant cette égalité à $e$, on obtient $\sum_{k=0}^{n-1}c_k e_k=0$. Tous les $c_k$ sont nuls puisque les $e_k$ forment une base. La famille **$(\operatorname{id}_E,u,\ldots,u^{n-1})$ est libre**.
+
+### Q11
+
+#### Solution
+
+Un polynôme non nul de degré inférieur à $n$ annulant $u$ fournirait une relation non triviale entre les endomorphismes de Q10. Or $P_A$ est unitaire de degré $n$ et annule $u$ par Q9. Il est donc **de degré minimal parmi les annulateurs non nuls**.
+
+### Q12
+
+#### Solution
+
+Si $u(x)=\lambda x$ avec $x\ne 0$, alors $P_A(u)(x)=P_A(\lambda)x$. Par Q9, on en déduit $P_A(\lambda)=0$.
+
+Réciproquement, si $P_A(\lambda)=0$, écrivons $P_A=(X-\lambda)Q$. Le vecteur $y=Q(u)(e)$ est non nul, car $Q$ est unitaire de degré $n-1$ et $\mathcal B(e,n)$ est libre. Or
+
+$$
+\begin{aligned}
+(u-\lambda\operatorname{id}_E)(y)&=P_A(u)(e)\\
+&=0.
+\end{aligned}
+$$
+
+Ainsi **les valeurs propres de $u$ sont exactement les racines de $P_A$ dans $\mathbb K$**.
+
+Dans les lignes $2$ à $n$, les $n-1$ premières colonnes de $A-\lambda I_n$ forment une matrice triangulaire supérieure à diagonale égale à $1$. Elles sont donc libres. Pour une valeur propre, le noyau est non nul et le rang vaut exactement $n-1$. Par le théorème du rang,
+
+$$
+\boxed{\dim\ker(u-\lambda\operatorname{id}_E)=1.}
+$$
+
+### Q13
+
+#### Solution
+
+Les sous-espaces propres sont en somme directe. Par Q12, la dimension de leur somme est le nombre de racines distinctes de $P_A$ dans $\mathbb K$. La diagonalisabilité équivaut à ce que cette dimension vaille $n$. Comme $\deg P_A=n$, il faut et il suffit que **$P_A$ soit scindé à racines simples sur $\mathbb K$**.
+
+## Section C — Un premier exemple
+
+### Q14
+
+#### Solution
+
+La matrice $F$ est réelle et symétrique. Elle est donc diagonalisable dans une base orthonormée de $\mathbb R^3$. En particulier, **$f$ est diagonalisable sur $\mathbb R$**.
+
+### Q15
+
+#### Solution
+
+Avec $V=(1,y,z)$, l’équation $f(V)=\lambda V$ s’écrit
+
+$$
+\begin{cases}
+z=\lambda,\\
+-z=\lambda y,\\
+1-y-z=\lambda z.
+\end{cases}
+$$
+
+Si $\lambda=0$, on obtient $z=0$ et $y=1$. Sinon, $y=-1$ et la dernière équation donne $(\lambda+2)(\lambda-1)=0$. On trouve, par ordre croissant,
+
+$$
+\begin{aligned}
+V_1&=(1,-1,-2),\\
+V_2&=(1,1,0),\\
+V_3&=(1,-1,1).
+\end{aligned}
+$$
+
+Ces trois vecteurs propres associés à des valeurs propres distinctes forment **la base demandée**, avec $(\lambda_1,\lambda_2,\lambda_3)=(-2,0,1)$.
+
+### Q16
+
+#### Solution
+
+On a $V=V_1+V_2+V_3$. Si un polynôme $Q$ de degré au plus deux vérifie $Q(f)(V)=0$, alors
+
+$$
+Q(-2)V_1+Q(0)V_2+Q(1)V_3=0.
+$$
+
+Par liberté, $Q$ s’annule en trois points distincts. Il est donc nul. Cela prouve la liberté de $(V,f(V),f^2(V))$. Ainsi **$d(V)=3$ et $f$ est cyclique** par Q7.
+
+### Q17
+
+#### Solution
+
+Le produit matriciel donne
+
+$$
+\begin{aligned}
+G^2&=\begin{pmatrix}2&-2&0\\-2&2&0\\0&0&4\end{pmatrix}\\
+&=2G.
+\end{aligned}
+$$
+
+Ainsi **$X(X-2)$** annule $g$. Aucun polynôme constant non nul ne l’annule et un annulateur de degré un ferait de $G$ une matrice scalaire, alors que son coefficient en position $(1,2)$ vaut $-1$.
+Le degré minimal est donc $2$. D’après Q11, il vaudrait $3$ si $g$ était cyclique. **$g$ n’est pas cyclique.**
+
+### Q18
+
+#### Solution
+
+On a $g(x,y,z)=(x-y,y-x,2z)$. En particulier,
+
+$$
+\begin{aligned}
+g(V_1)&=2V_1,\\
+g(V_2)&=0,\\
+g(V_3)&=2V_3.
+\end{aligned}
+$$
+
+La base de Q15 est donc **une base propre commune à $f$ et $g$**.
+
+## Section D — Avec Scilab
+
+### Q19
+
+#### Solution
+
+Le polynôme $1$ divise $P$ et $Q$. Les degrés de leurs diviseurs communs forment donc une partie non vide de $\{0,\ldots,\min(\deg P,\deg Q)\}$. Elle admet un maximum, atteint par un diviseur commun $D$.
+Si $c$ est son coefficient dominant, **$\Delta=D/c$** reste un diviseur commun de même degré et est unitaire. C’est un pgcd au sens du sujet.
+
+### Q20
+
+#### Solution
+
+Pour une racine complexe $z$ de multiplicité $r$, écrivons $P=(X-z)^r H$ avec $H(z)\ne 0$. Alors
+
+$$
+P'=(X-z)^{r-1}\bigl(rH+(X-z)H'\bigr).
+$$
+
+Le facteur entre parenthèses vaut $rH(z)\ne 0$ en $z$. Ainsi $P'(z)=0$ équivaut à $r\ge 2$.
+
+Si $z$ est une racine multiple réelle, $X-z$ divise $P$ et $P'$. Si elle est non réelle, $\bar z$ est aussi racine des deux polynômes, car leurs coefficients sont réels. Le produit $(X-z)(X-\bar z)$ est alors un diviseur commun réel de degré deux. Dans les deux cas, un pgcd est de degré au moins un.
+
+Réciproquement, un pgcd non constant admet une racine complexe par le théorème de d’Alembert-Gauss. Commune à $P$ et $P'$, cette racine est multiple pour $P$. On a donc **l’équivalence demandée**.
+
+### Q21
+
+#### Solution
+
+Pour un polynôme non constant, on teste si le pgcd est constant. On peut aussi traiter à part les constantes non nulles, qui n’ont aucune racine.
+
+```scilab
+function b = racSimp(c)
+    p = poly(c,'x','c');
+    if degree(p) <= 0 then
+        b = (sum(abs(c)) <> 0);
+    else
+        d = bezout(p,derivat(p));
+        b = (degree(d) == 0);
+    end
+endfunction
+```
+
+Une matrice de Frobenius est cyclique, car les $n$ premiers itérés du premier vecteur canonique forment la base canonique. Si `a` est sa dernière colonne transposée, les coefficients de $P_A$ dans l’ordre croissant des degrés sont $(-a_0,\ldots,-a_{n-1},1)$.
+
+Par Q13 et Q20, **`racSimp([-a,1])` teste la diagonalisabilité sur $\mathbb C$**. Sur $\mathbb R$, il faut en outre que toutes les racines soient réelles. Par exemple, $X^2+1$ a deux racines simples mais aucune racine réelle.
+
+### Q22
+
+#### Solution
+
+Le polynôme $P$ est continu et prend des valeurs de signes opposés en $x_k$ et $x_{k+1}$. Il s’annule donc dans $]x_k,x_{k+1}[$ pour $1\le k\le n$. Ces intervalles sont disjoints.
+On obtient au moins $n$ racines réelles distinctes, donc **exactement $n$**, toutes simples, puisque $\deg P=n$.
+
+### Q23
+
+#### Solution
+
+Si $|z|\le 1$, la borne est immédiate. Sinon, $P(z)=0$ et l’inégalité triangulaire donnent
+
+$$
+\begin{aligned}
+|z|^n&=\left|\sum_{k=0}^{n-1}a_k z^k\right|\\
+&\le\sum_{k=0}^{n-1}|a_k|\,|z|^k\\
+&\le |z|^{n-1}\sum_{k=0}^{n-1}|a_k|.
+\end{aligned}
+$$
+
+En divisant par $|z|^{n-1}>0$ et en regroupant les deux cas, on obtient
+
+$$
+\boxed{|z|\le \max\left(1,\sum_{k=0}^{n-1}|a_k|\right).}
+$$
+
+### Q24
+
+#### Solution
+
+**Coquille de l’énoncé.** Notons $m$ la borne obtenue en Q23 et posons $h=\mathrm{pas}>0$. En partant de $m-h/2$ comme imprimé, on arrive dès le premier pas en $m+h/2$, à droite de toutes les racines par Q23. On ne peut alors détecter qu’un changement de signe au plus, alors que $n\ge 2$.
+Pour parcourir tout $[-m,m]$, on part de **$-m-h/2$**.
+
+Ici `c` contient les $a_k$. Il faut donc changer leurs signes et ajouter le coefficient dominant $1$.
+
+```scilab
+function val = racSimpApprox(c,pas)
+    p = poly([-c,1],'x','c');
+    m = max([1,sum(abs(c))]);
+    x = -m-pas/2;
+    y = horner(p,x);
+    compteur = 0;
+    while x <= m+pas/2
+        x = x+pas;
+        z = horner(p,x);
+        if y*z < 0 then
+            compteur = compteur+1;
+        end
+        y = z;
+    end
+    val = "ind";
+    if compteur == degree(p) then
+        val = %t;
+    end
+endfunction
+```
+
+À chaque passage, `y` et `z` sont les valeurs en deux points consécutifs. Le compteur relève exactement les changements de signe stricts jusqu’au premier point qui dépasse $m+h/2$.
+
+### Q25
+
+#### Solution
+
+Avec `a` défini en Q21, on appelle **`racSimpApprox(a,pas)`**. En arithmétique exacte, chaque changement de signe fournit une racine dans un intervalle ouvert distinct, comme en Q22. Si la fonction renvoie `%t`, les $n$ racines sont réelles et distinctes. Par Q13, **la matrice est diagonalisable sur $\mathbb R$**.
+
+La fonction renvoie `"ind"` si elle détecte moins de $n$ changements de signe. C’est inévitable en présence d’une racine non réelle ou multiple. Même avec $n$ racines réelles simples, le test échoue si une racine tombe sur un point de la grille (produit nul) ou si plusieurs sont dans le même intervalle (au plus un changement compté).
+
+Ces cas épuisent les possibilités en arithmétique exacte. En effet, si les $n$ racines sont chacune à l’intérieur d’un intervalle différent, dans chaque intervalle concerné un seul facteur de la forme $X-z$ change de signe. Ainsi **`"ind"` ne permet pas de conclure**.
+
+## Partie II — Étude de deux cas particuliers
+
+## Section A — Endomorphismes diagonalisables qui sont cycliques
+
+### Q26
+
+#### Solution
+
+Notons $\lambda_1,\ldots,\lambda_p$ les valeurs propres distinctes de $u$ et posons $R(X)=\prod_{i=1}^p(X-\lambda_i)$.
+Soit $x$ un vecteur propre associé à $\lambda_j$. Chaque facteur $u-\lambda_i\operatorname{id}_E$ agit sur $x$ par multiplication par $\lambda_j-\lambda_i$. Ainsi
+
+$$
+\begin{aligned}
+R(u)(x)&=\left(\prod_{i=1}^p(\lambda_j-\lambda_i)\right)x\\
+&=0
+\end{aligned}
+$$
+
+à cause du facteur d’indice $j$. Comme $u$ est diagonalisable, ces vecteurs propres engendrent $E$. Le produit demandé est donc **l’endomorphisme nul**.
+
+### Q27
+
+#### Solution
+
+Le polynôme $R$ est unitaire de degré $p$. En notant $c_0,\ldots,c_{p-1}$ ses autres coefficients, Q26 s’écrit
+
+$$
+u^p+\sum_{k=0}^{p-1}c_k u^k=0.
+$$
+
+Le coefficient de $u^p$ vaut $1$. La relation est non triviale, donc **$(\operatorname{id}_E,u,\ldots,u^p)$ est liée**.
+
+### Q28
+
+#### Solution
+
+Si $u$ est cyclique et si $p<n$, la famille liée de Q27 est extraite de la famille libre de Q10, ce qui est impossible. Comme un endomorphisme en dimension $n$ a au plus $n$ valeurs propres distinctes, **$p=n$**.
+
+### Q29
+
+#### Solution
+
+Soit $e=\sum_{i=1}^n e_i$. Pour toute relation $\sum_{k=0}^{n-1}c_k u^k(e)=0$, posons $Q(X)=\sum_{k=0}^{n-1}c_k X^k$. En utilisant $u^k(e_i)=\lambda_i^k e_i$, il vient
+
+$$
+\sum_{i=1}^n Q(\lambda_i)e_i=0.
+$$
+
+La famille $(e_1,\ldots,e_n)$ est libre. Ainsi $Q$ s’annule aux $n$ points distincts $\lambda_i$.
+Comme il est de degré au plus $n-1$, il est nul et tous les $c_k$ sont nuls. **$\mathcal B(e,n)$ est libre**, donc c’est une base de $E$.
+
+Avec Q28, on conclut que **pour un endomorphisme diagonalisable, la cyclicité équivaut à l’existence de $n$ valeurs propres distinctes**.
+
+### Q30
+
+#### Solution
+
+Par Q15 et Q18, dans la base $(V_1,V_2,V_3)$, la matrice de $u_\alpha=g+\alpha f$ est
+
+$$
+\begin{pmatrix}
+2-2\alpha&0&0\\
+0&0&0\\
+0&0&2+\alpha
+\end{pmatrix}.
+$$
+
+Ainsi **$u_\alpha$ est diagonalisable pour tout réel $\alpha$**. Le premier coefficient diagonal s’annule pour $\alpha=1$, le troisième pour $\alpha=-2$. Le premier et le troisième sont égaux exactement pour $\alpha=0$. Par Q28 et Q29,
+
+$$
+\boxed{u_\alpha\text{ est cyclique}\iff \alpha\notin\{-2,0,1\}.}
+$$
+
+## Section B — Endomorphismes nilpotents qui sont cycliques
+
+### Q31
+
+#### Solution
+
+Supposons $\sum_{k=0}^{r-1}c_k u^k(e)=0$ et soit $j$ le plus petit indice tel que $c_j\ne 0$, s’il en existe un. Appliquons $u^{r-1-j}$.
+Pour $k>j$, l’exposant obtenu est au moins $r$, donc le terme disparaît puisque $u^r=0$. Il reste
+
+$$
+c_j u^{r-1}(e)=0,
+$$
+
+ce qui contredit $u^{r-1}(e)\ne 0$. La famille **$(e,u(e),\ldots,u^{r-1}(e))$ est libre**.
+
+### Q32
+
+#### Solution
+
+Par définition de l’indice, $u^{r-1}\ne 0$, y compris pour $r=1$ puisque $u^0=\operatorname{id}_E$. Il existe donc un vecteur $e$ comme en Q31. La liberté de la famille de $r$ vecteurs donne **$r\le n$**.
+
+Si $r=n$, cette famille est une base et $u$ est cyclique.
+Si $r<n$, pour tout $x\in E$, la famille $\mathcal B(x,n)$ contient $u^r(x)=0$ et ne peut être une base.
+Ainsi **$u$ est cyclique si et seulement si $r=n$**.
+
+Lorsque $r=n$, $u$ envoie chacun des $n-1$ premiers vecteurs sur le suivant et le dernier sur $0$.
+Sa matrice $J_n$ dans $\mathcal B(e,n)$ est donnée, pour $1\le i,j\le n$, par
+
+$$
+(J_n)_{ij}=
+\begin{cases}
+1 & \text{si } i=j+1,\\
+0 & \text{sinon}.
+\end{cases}
+$$
+
+## Section C — Un second exemple
+
+On travaille dans $E=\mathbb R_{n-1}[X]$, identifié à l’espace des fonctions polynomiales réelles de degré au plus $n-1$.
+
+### Q33
+
+#### Solution
+
+Pour $k\ge 0$, la fonction $t\mapsto t^k e^{-t}$ est continue sur $[0,+\infty[$ et vaut $o(t^{-2})$ en $+\infty$ par croissances comparées. Son intégrale $I_k$ sur cet intervalle converge.
+
+Pour $0\le j\le n-1$, la formule du binôme et la linéarité de l’intégrale donnent
+
+$$
+\int_0^{+\infty}(x+t)^j e^{-t}\,dt
+=\sum_{k=0}^j\binom jk I_k x^{j-k}.
+$$
+
+L’intégrale converge absolument et le membre de droite est un polynôme en $x$ de degré au plus $j$. En décomposant $P$ sur les monômes, on obtient **la convergence absolue pour tout réel $x$ et l’appartenance de $u(P)$ à $E$**.
+
+### Q34
+
+#### Solution
+
+Par Q33, $u$ envoie $E$ dans $E$. Pour $P,Q\in E$ et $\lambda,\mu\in\mathbb R$, la linéarité de l’intégrale convergente donne en tout point $x$
+
+$$
+u(\lambda P+\mu Q)(x)=\lambda u(P)(x)+\mu u(Q)(x).
+$$
+
+Ainsi **$u$ est un endomorphisme de $E$**.
+
+### Q35
+
+#### Solution
+
+Sur $[0,T]$, on dérive $t\mapsto P(x+t)$ et on prend $-e^{-t}$ comme primitive de $e^{-t}$. L’intégration par parties donne
+
+$$
+\begin{aligned}
+\int_0^T P(x+t)e^{-t}\,dt
+&=\bigl[-P(x+t)e^{-t}\bigr]_0^T+\int_0^T P'(x+t)e^{-t}\,dt\\
+&=P(x)-P(x+T)e^{-T}+\int_0^T P'(x+t)e^{-t}\,dt.
+\end{aligned}
+$$
+
+Le terme $P(x+T)e^{-T}$ tend vers $0$ par croissances comparées. Les deux intégrales convergent par Q33, d’où
+
+$$
+\boxed{u(P)(x)=P(x)+u(P')(x).}
+$$
+
+### Q36
+
+#### Solution
+
+Pour $1\le j\le n$, une récurrence donne
+
+$$
+u(P)=\sum_{k=0}^{j-1}P^{(k)}+u(P^{(j)}).
+$$
+
+Le cas $j=1$ est Q35 et le passage au rang suivant consiste à appliquer Q35 à $P^{(j)}$. Comme $P^{(n)}=0$, la linéarité de $u$ donne
+
+$$
+\boxed{u(P)=\sum_{k=0}^{n-1}P^{(k)}.}
+$$
+
+### Q37
+
+#### Solution
+
+Pour $x$ fixé, posons $s=x+t$. On a $ds=dt$ et $e^{-t}=e^x e^{-s}$.
+L’intervalle $[0,T]$ devient $[x,x+T]$. En faisant tendre $T$ vers $+\infty$ et en utilisant Q33, on obtient
+
+$$
+\boxed{u(P)(x)=e^x\int_x^{+\infty}P(s)e^{-s}\,ds.}
+$$
+
+### Q38
+
+#### Solution
+
+Notons $H(x)=\int_x^{+\infty}P(s)e^{-s}\,ds$. L’intégrale $H(0)$ converge par Q33. Par la relation de Chasles,
+
+$$
+H(x)=H(0)-\int_0^xP(s)e^{-s}\,ds.
+$$
+
+L’intégrande est continu sur $\mathbb R$. Ainsi $H$ est dérivable sur $\mathbb R$ et $H'(x)=-P(x)e^{-x}$. Par Q37, $u(P)$ est donc dérivable et
+
+$$
+\begin{aligned}
+(u(P))'(x)&=e^xH(x)+e^xH'(x)\\
+&=u(P)(x)-P(x).
+\end{aligned}
+$$
+
+Par Q35, on en déduit **$(u(P))'=u(P')$**.
+
+### Q39
+
+#### Solution
+
+D’après Q36, pour $0\le j<n$,
+
+$$
+\begin{aligned}
+u(X^j)&=\sum_{k=0}^j\frac{j!}{(j-k)!}X^{j-k}\\
+&=\sum_{i=0}^j\frac{j!}{i!}X^i.
+\end{aligned}
+$$
+
+En numérotant les lignes et les colonnes de $0$ à $n-1$, la matrice $U$ dans la base des monômes a pour coefficients
+
+$$
+U_{ij}=
+\begin{cases}
+\dfrac{j!}{i!} & \text{si } i\le j,\\
+0 & \text{si } i>j.
+\end{cases}
+$$
+
+Elle est triangulaire supérieure à diagonale égale à $1$. Donc **$\operatorname{Sp}(u)=\{1\}$**.
+
+### Q40
+
+#### Solution
+
+Soit $D$ la dérivation sur $E$. Par Q38, $v=u-\operatorname{id}_E=D\circ u$.
+Comme $0$ n’est pas valeur propre de $u$ par Q39, $u$ est bijectif. On a donc $\operatorname{Im}(v)=D(E)$.
+
+La dérivation abaisse le degré et tout polynôme de degré au plus $n-2$ possède une primitive de degré au plus $n-1$. Ainsi
+
+$$
+\boxed{\operatorname{Im}(v)=\mathbb R_{n-2}[X].}
+$$
+
+### Q41
+
+#### Solution
+
+Par Q36, $v(P)=\sum_{k=1}^{n-1}P^{(k)}$. Cet endomorphisme annule les constantes. Supposons que $P$ ait pour terme dominant $aX^j$ avec $j\ge 1$. Seule la première dérivée contribue au degré $j-1$.
+Le terme dominant de $v(P)$ est donc $jaX^{j-1}$.
+
+Ainsi $v^n=0$ sur $E$, tandis qu’en itérant cette règle on obtient
+
+$$
+v^{n-1}(X^{n-1})=(n-1)!\ne 0.
+$$
+
+L’indice de nilpotence est **exactement $n$**. Par Q32, **$v$ est cyclique**.
+
+## Partie III — Décomposition de Frobenius et applications
+
+La propriété $(\mathcal R)$ demande d’écrire $E$ comme somme directe de sous-espaces non nuls stables par $u$, sur chacun desquels $u$ induit un endomorphisme cyclique.
+
+## Section A — Cas d’une homothétie
+
+### Q42
+
+#### Solution
+
+Si $u=\lambda\operatorname{id}_E$, choisissons une base $(b_1,\ldots,b_n)$ et posons $F_i=\operatorname{Vect}(b_i)$. Chaque droite est stable et la restriction de $u$ à une droite est cyclique par convention.
+Comme $E=F_1\oplus\cdots\oplus F_n$, **$(\mathcal R)$ est réalisée avec $p=n$**.
+
+## Section B — Cas où $u$ n’est pas une homothétie
+
+### Q43
+
+#### Solution
+
+Par Q6, il existe **$e\ne 0$ tel que $d(e)\ne 1$**. Les valeurs de $d(x)$ pour $x\ne 0$ forment une partie non vide de $\{1,\ldots,n\}$.
+On peut donc choisir $e$ qui réalise leur maximum $d$, avec $d\ge 2$.
+
+On note $e_k=u^k(e)$ pour $0\le k<d$ et $F_1=E_u(e)$.
+
+### Q44
+
+#### Solution
+
+Si $d=n$, Q3 donne $F_1=E$ et $u$ est cyclique par Q7. **Un seul sous-espace suffit**, avec $p=1$.
+
+### Q45
+
+#### Solution
+
+Supposons $2\le d<n$ et complétons $(e_0,\ldots,e_{d-1})$ en une base $\mathcal B=(e_0,\ldots,e_{n-1})$ de $E$. Pour $x,y\in E$ et $\lambda,\mu\in\mathbb K$, l’unicité des coordonnées donne
+
+$$
+\begin{aligned}
+\varphi(\lambda x+\mu y)&=\lambda x_{d-1}+\mu y_{d-1}\\
+&=\lambda\varphi(x)+\mu\varphi(y).
+\end{aligned}
+$$
+
+L’application est à valeurs dans $\mathbb K$ et $\varphi(e_{d-1})=1$. C’est **une forme linéaire non nulle**.
+
+### Q46
+
+#### Solution
+
+Les composantes de $\Phi$ sont les applications $\varphi\circ u^j$, prises dans l’ordre $j=d-1,\ldots,0$.
+Toutes sont linéaires par composition, donc **$\Phi$ est linéaire de $E$ dans $\mathbb K^d$**.
+
+On note $G=\ker\Phi$ et $\widetilde\Phi$ la restriction de $\Phi$ à $F_1$.
+
+### Q47
+
+#### Solution
+
+Par définition de $\varphi$, on a $\varphi(e_j)=0$ pour $0\le j<d-1$ et $\varphi(e_{d-1})=1$. De plus, $\varphi(u^d(e))=a_{d-1}$ par Q3. On obtient
+
+$$
+\begin{aligned}
+\Phi(e_0)&=(1,0,\ldots,0),\\
+\Phi(e_1)&=(a_{d-1},1,0,\ldots,0).
+\end{aligned}
+$$
+
+En numérotant les composantes à partir de zéro, on a pour $0\le i,k<d$
+
+$$
+\bigl(\Phi(e_k)\bigr)_i=\varphi\bigl(u^{d-1-i+k}(e)\bigr).
+$$
+
+Si $i>k$, l’exposant est compris entre $0$ et $d-2$, donc la composante est nulle. Si $i=k$, elle vaut $1$.
+Pour $i<k$, notons-la $\beta_{i,k}$. On a bien, pour $1\le k<d$,
+
+$$
+\boxed{\Phi(e_k)=(\beta_{0,k},\ldots,\beta_{k-1,k},1,0,\ldots,0),}
+$$
+
+avec $d-1-k$ zéros après le $1$.
+
+### Q48
+
+#### Solution
+
+La colonne d’indice $k$ est $\Phi(e_k)$. Dans les bases demandées, la matrice $B$ de $\widetilde\Phi$ est donc donnée, en indices de $0$ à $d-1$, par
+
+$$
+B_{ik}=
+\begin{cases}
+\beta_{i,k} & \text{si } i<k,\\
+1 & \text{si } i=k,\\
+0 & \text{si } i>k.
+\end{cases}
+$$
+
+Cette matrice triangulaire supérieure a tous ses coefficients diagonaux égaux à $1$. Elle est inversible, donc **$\widetilde\Phi$ est bijective**.
+
+### Q49
+
+#### Solution
+
+Pour $x\in E$, posons $y=\widetilde\Phi^{-1}(\Phi(x))$. Alors $y\in F_1$ et $\Phi(x-y)=0$.
+La décomposition $x=y+(x-y)$ donne $E=F_1+G$. De plus, $F_1\cap G=\ker\widetilde\Phi=\{0\}$ par Q48. Ainsi
+
+$$
+\boxed{E=F_1\oplus G.}
+$$
+
+Soit maintenant $x\in G$. On sait que $\varphi(u^j(x))=0$ pour $0\le j<d$. Pour avoir $u(x)\in G$, il reste seulement à vérifier $\varphi(u^d(x))=0$.
+
+C’est immédiat si $x=0$. Sinon, par maximalité de $d$, on a $d(x)\le d$. Par Q3 appliquée à $x$,
+
+$$
+u^d(x)\in\operatorname{Vect}\bigl(x,u(x),\ldots,u^{d-1}(x)\bigr).
+$$
+
+La forme linéaire $\varphi$ s’annule sur tous ces générateurs, donc sur $u^d(x)$. Ainsi $\Phi(u(x))=0$ et **$G$ est stable par $u$**.
+
+### Q50
+
+#### Solution
+
+Par Q4, $F_1$ est stable. Les itérés de $e$ par $u_{\mid F_1}$ sont les mêmes que par $u$.
+Les $d$ premiers forment la base $\mathcal B(e,d)$ de $F_1$ par Q3. Donc **$u_{\mid F_1}$ est cyclique**.
+
+### Q51
+
+#### Solution
+
+Tout vecteur non nul $e'$ de $G$ appartient à $E\setminus\{0\}$. Par le choix de $e$ en Q43, **$d(e')\le d$**.
+Par stabilité, les itérés de $e'$ par $u_{\mid G}$ et par $u$ coïncident. La même borne vaut donc pour la restriction.
+
+### Q52
+
+#### Solution
+
+Montrons $(\mathcal R)$ par récurrence forte sur la dimension. En dimension un, tout endomorphisme est cyclique et l’espace lui-même convient.
+
+Soit $n\ge 2$ et supposons la propriété vraie en toute dimension strictement positive inférieure à $n$. Les cas d’une homothétie et de $d=n$ sont réglés par Q42 et Q44. Dans le cas restant, Q49 et Q50 donnent un premier sous-espace cyclique $F_1$ et un supplémentaire stable $G$.
+Sa dimension $n-d$ est comprise entre $1$ et $n-1$.
+
+Appliquons l’hypothèse de récurrence à $u_{\mid G}$. On obtient $G=F_2\oplus\cdots\oplus F_p$ avec $p-1\le n-d$. Chaque $F_i$ ainsi obtenu est stable par $u$ et la restriction y est cyclique. En ajoutant $F_1$, on obtient
+
+$$
+\boxed{E=F_1\oplus F_2\oplus\cdots\oplus F_p}
+$$
+
+avec $1\le p\le 1+n-d\le n$. **La propriété $(\mathcal R)$ est démontrée.**
+
+## Section C — Première application, décomposition de Jordan des endomorphismes nilpotents
+
+### Q53
+
+#### Solution
+
+Si $b$ appartient à la base de $F_k$, alors $u(b)\in F_k$ par stabilité. Seules les lignes correspondant à $F_k$ peuvent donc être non nulles dans cette colonne.
+En notant $A_k$ la matrice de $u_{\mid F_k}$ dans $\mathcal B_{F_k}$, on obtient **une matrice diagonale par blocs**,
+
+$$
+\operatorname{Mat}_{\mathcal B}(u)=\operatorname{diag}(A_1,\ldots,A_p).
+$$
+
+### Q54
+
+#### Solution
+
+Soit $p$ l’indice de nilpotence de $u$. Par Q52, on dispose d’une somme directe de $q$ sous-espaces stables $F_k$ de dimensions $n_k$, sur lesquels les restrictions sont cycliques. Comme $u^p=0$, chaque restriction est nilpotente.
+
+Par Q32, on peut choisir dans chaque $F_k$ une base où la matrice de la restriction est $J_{n_k}$, avec $J_1=(0)$ en dimension un. D’après Q53, la concaténation de ces bases donne
+
+$$
+\boxed{T=\operatorname{diag}(J_{n_1},\ldots,J_{n_q}).}
+$$
+
+La diagonale est nulle. La première sous-diagonale contient des $1$ à l’intérieur de chaque bloc et des $0$ aux jonctions. Tous les autres coefficients sont nuls.
+
+## Section D — Deuxième application, toute matrice carrée est semblable à sa transposée
+
+On se place sur $\mathbb R$. La matrice de $u$ dans la base canonique est $M$. De Q55 à Q59, $u$ est cyclique.
+On note $A$ sa matrice dans la base $(e_0,\ldots,e_{n-1})$ où $e_j=u^j(e)$. Dans cette même base, $S$ représente l’endomorphisme $f$ défini dans cette section.
+
+### Q55
+
+#### Solution
+
+Pour la première colonne, la relation de Q8 permet la simplification
+
+$$
+\begin{aligned}
+u(f(e))&=u^n(e)-\sum_{k=1}^{n-1}a_k e_k\\
+&=a_0e.
+\end{aligned}
+$$
+
+Pour la deuxième colonne, on obtient
+
+$$
+u(f(u(e)))=e_{n-1}-\sum_{k=2}^{n-1}a_k e_{k-1}.
+$$
+
+Plus généralement, pour $1\le j\le n-2$, on applique $u$ à chaque vecteur $e_{k-j-1}$ et à $e_{n-j-1}$. Tous les indices augmentent d’une unité, d’où
+
+$$
+\boxed{u(f(u^j(e)))=e_{n-j}-\sum_{k=j+1}^{n-1}a_k e_{k-j}.}
+$$
+
+Enfin, $f(e_{n-1})=e$ donne **$u(f(u^{n-1}(e)))=e_1$**. Cela concorde avec la formule précédente en prenant une somme vide, y compris pour la deuxième colonne lorsque $n=2$.
+
+### Q56
+
+#### Solution
+
+Le produit $S_1=AS$ représente $u\circ f$. En indices de $0$ à $n-1$, sa première colonne vaut $(a_0,0,\ldots,0)^{\mathsf T}$ et la première ligne est nulle après $a_0$.
+
+Pour $i,j\ge 1$, le terme $e_{n-j}$ de Q55 contribue lorsque $i+j=n$. Dans la somme, $e_{k-j}$ intervient à la ligne $i$ pour $k=i+j$. On obtient donc le bloc restant de la matrice demandée,
+
+$$
+(S_1)_{ij}=
+\begin{cases}
+-a_{i+j} & \text{si } i+j<n,\\
+1 & \text{si } i+j=n,\\
+0 & \text{si } i+j>n.
+\end{cases}
+$$
+
+Cette expression est inchangée en échangeant $i$ et $j$. Ainsi **$S_1$ est symétrique**.
+
+### Q57
+
+#### Solution
+
+La matrice $S$ est symétrique, avec des $1$ sur l’antidiagonale et des zéros au-dessous de celle-ci. En inversant l’ordre des colonnes, on obtient une matrice triangulaire supérieure à diagonale égale à $1$. Comme la permutation des colonnes est réversible, **$S$ est inversible**.
+
+Posons $S_2=S^{-1}$. On a $S_2^{\mathsf T}=(S^{\mathsf T})^{-1}=S_2$. De $S_1=AS$, on tire **$A=S_1S_2$**, produit de deux matrices symétriques réelles dont la seconde est inversible.
+
+### Q58
+
+#### Solution
+
+Les colonnes de $P$ sont les coordonnées des $e_j$ dans la base canonique. La formule de changement de base et Q57 donnent
+
+$$
+\begin{aligned}
+M&=PAP^{-1}\\
+&=PS_1S_2P^{-1}\\
+&=(PS_1P^{\mathsf T})\bigl((P^{\mathsf T})^{-1}S_2P^{-1}\bigr).
+\end{aligned}
+$$
+
+Posons $V=PS_1P^{\mathsf T}$ et $W=(P^{-1})^{\mathsf T}S_2P^{-1}$. La transposition de chaque produit le laisse inchangé puisque $S_1$ et $S_2$ sont symétriques. De plus, $W$ est un produit de matrices inversibles.
+Ainsi **$M=VW$ vérifie $(\mathcal S)$**.
+
+### Q59
+
+#### Solution
+
+Par symétrie des facteurs,
+
+$$
+\begin{aligned}
+M^{\mathsf T}&=WV\\
+&=W(VW)W^{-1}\\
+&=WMW^{-1}.
+\end{aligned}
+$$
+
+La matrice cherchée est donc
+
+$$
+\boxed{Q=W^{-1}=PSP^{\mathsf T}.}
+$$
+
+Elle est réelle, symétrique et inversible par Q57 et Q58. On a bien **$M^{\mathsf T}=Q^{-1}MQ$**.
+
+### Q60
+
+#### Solution
+
+Par Q52 et Q53, il existe une matrice réelle inversible $P$ telle que $M=PDP^{-1}$, où $D=\operatorname{diag}(A_1,\ldots,A_p)$ et chaque bloc représente un endomorphisme cyclique.
+
+Par Q59, pour chaque bloc de taille au moins deux, il existe une matrice symétrique réelle inversible $Q_i$ telle que $A_i^{\mathsf T}=Q_i^{-1}A_iQ_i$. En taille un, on prend $Q_i=(1)$. Alors $T=\operatorname{diag}(Q_1,\ldots,Q_p)$ est symétrique inversible et $D^{\mathsf T}=T^{-1}DT$.
+
+Posons $Q=PTP^{\mathsf T}$, également symétrique inversible. On calcule
+
+$$
+\begin{aligned}
+M^{\mathsf T}&=(P^{\mathsf T})^{-1}D^{\mathsf T}P^{\mathsf T}\\
+&=(P^{\mathsf T})^{-1}T^{-1}DT P^{\mathsf T}\\
+&=(PTP^{\mathsf T})^{-1}M(PTP^{\mathsf T})\\
+&=Q^{-1}MQ.
+\end{aligned}
+$$
+
+**Toute matrice carrée réelle est donc semblable à sa transposée.**

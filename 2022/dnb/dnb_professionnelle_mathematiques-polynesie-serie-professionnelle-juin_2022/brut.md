@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure deux heures et comporte six exercices indépendants, notés sur 100 points. Le QCM ouvre le sujet. Les autres exercices portent sur la production de coprah, des figures dessinées avec Scratch, l’observation de baleines, des tirages sans remise et les tarifs d’un cinéma. Les annexes des pages 9 et 10 sont à rendre avec la copie.

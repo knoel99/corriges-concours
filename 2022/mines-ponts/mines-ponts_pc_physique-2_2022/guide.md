@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Trois expériences posent trois questions différentes : une araignée peut-elle décoller, une corde de soie produit-elle un spectre harmonique, et pourquoi la rosée se rassemble-t-elle en gouttes au lieu de rester en film continu ? Les parties sont indépendantes. Les applications numériques sont demandées à un chiffre significatif, sans calculatrice.
@@ -71,7 +73,9 @@ Le désaccord est d’un facteur vingt. **La relation locale entre champ et char
 
 Avec une échelle de vitesse $U$ et une échelle de longueur $d_f$, le terme convectif par unité de volume est de l’ordre de $\rho_a U^2/d_f$. Le terme visqueux est de l’ordre de $\eta_a U/d_f^2$. Leur rapport est le nombre de Reynolds.
 
-Pour caractériser l’écoulement **à l’échelle locale du fil**, on choisit sa dimension transversale $d_f=2r$. Le passage du rayon au diamètre a peu d’incidence ici ; le passage du diamètre à la longueur de $1\,\mathrm m$ changerait complètement l’échelle examinée. Pour estimer $\rho_a$, on peut utiliser le gaz parfait à pression et température ambiantes usuelles :
+L’air adhère au fil et sa vitesse augmente quand on s’éloigne radialement de sa surface. Pour caractériser l’écoulement **au voisinage du fil**, on choisit donc sa dimension transversale $d_f=2r$. Le rayon donnerait le même ordre de grandeur.
+
+La loi des gaz parfaits à pression et température ambiantes usuelles fournit l’estimation suivante.
 
 $$\rho_a=\frac{P M_a}{R T_{\rm air}}\sim 1\,\mathrm{kg\,m^{-3}}.$$
 
@@ -104,11 +108,15 @@ Il vient **environ quarante fils**. Ce nombre est compatible, en ordre de grande
 
 #### Solution
 
-La longueur $L$ est une génératrice du cône ; sa projection horizontale donne le rayon $R_f=L\sin\alpha$. Numérotons les sommets de $0$ à $2n-1$. L’angle au centre entre les sommets $0$ et $k$ est $\pi k/n$. La distance entre eux est donc
+La longueur $L$ est une génératrice du cône. Sa projection horizontale donne le rayon $R_f=L\sin\alpha$. Numérotons les sommets de $0$ à $2n-1$.
+
+L’angle orienté au centre entre les sommets $0$ et $k$ est $\pi k/n$. La longueur de la corde vaut donc
 
 $$d_k=2R_f\sin\left(\frac{\pi k}{2n}\right).$$
 
-Le potentiel au sommet $0$ est la somme des $q/(4\pi\varepsilon_0d_k)$ pour $k\ne0$. Après extraction du facteur commun $q/(8\pi\varepsilon_0R_f)$, le terme $k=n$ vaut 1 ; les termes $k$ et $2n-k$ sont égaux. On retrouve donc
+Le potentiel au sommet $0$ est la somme des $q/(4\pi\varepsilon_0d_k)$ pour $k\ne0$. Après extraction du facteur commun $q/(8\pi\varepsilon_0R_f)$, le terme $k=n$ vaut 1.
+
+Les termes $k$ et $2n-k$ sont égaux. On retrouve donc
 
 $$G(n)-1=2\sum_{k=1}^{n-1}\frac{1}{\sin(\pi k/(2n))}.$$
 
@@ -116,7 +124,9 @@ La somme des inverses des cosinus est égale à celle des inverses des sinus : i
 
 $$\boxed{V=\frac{qG(n)}{8\pi\varepsilon_0L\sin\alpha}.}$$
 
-L’entier demandé est **$p=8$**. Tous les sommets ont le même potentiel dû aux autres. La somme des $2n$ termes $qV$ compte cependant l’interaction de $i$ avec $j$, puis celle de $j$ avec $i$. Après division par deux,
+L’entier demandé est **$p=8$**. Tous les sommets ont le même potentiel dû aux autres.
+
+La somme des $2n$ termes $qV$ compte cependant l’interaction de $i$ avec $j$, puis celle de $j$ avec $i$. Après division par deux,
 
 $$\boxed{U_{\rm int}=\frac{nq^2G(n)}{8\pi\varepsilon_0 L\sin\alpha}.}$$
 
@@ -216,11 +226,13 @@ Le premier modèle attribue la force de rappel à la tension d’un fil déjà t
 
 À un instant donné, la portion orientée vers la droite a pour projections $dx$ et $dz=z_x\,dx$. Par le théorème de Pythagore puis par projection de la tangente unitaire,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 ds&=dx\sqrt{1+z_x^2},\\
 \cos\alpha&=(1+z_x^2)^{-1/2},\\
 \sin\alpha&=z_x(1+z_x^2)^{-1/2}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 La partie droite du fil exerce en $x+dx$ la traction $+\vec T(x+dx,t)$ sur le tronçon ; la partie gauche exerce en $x$ la traction $-\vec T(x,t)$. Aucun mouvement longitudinal n’est considéré. La projection horizontale de la résultante cinétique impose donc
 
@@ -255,10 +267,12 @@ La quantité **$c=\sqrt{T/\mu}$** a la dimension d’une vitesse, puisque $T/\mu
 
 Chaque dérivation temporelle d’une fonction de $x-ct$ apporte un facteur $-c$ ; pour une fonction de $x+ct$, ce facteur est $+c$. Après deux dérivations, le signe a disparu dans les deux cas. Pour $f$ et $g$ deux fois dérivables,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \partial_t^2 z&=c^2f''(x-ct)+c^2g''(x+ct),\\
 \partial_x^2 z&=f''(x-ct)+g''(x+ct).
-\end{aligned}$$
+\end{aligned}
+$$
 
 La somme des deux profils vérifie donc l’équation de Q11. Un point repéré dans le profil $f$ par $x-ct=x_0$ se retrouve à $x=x_0+ct$ : **$f$ voyage vers la droite**. Par le même raisonnement, **$g$ voyage vers la gauche**. Dans ce modèle de fil souple, ni l’un ni l’autre ne se déforme au cours de sa propagation.
 
@@ -275,7 +289,9 @@ En notation complexe, le déplacement est la partie réelle de $e^{j\omega t}(Ae
 
 Si $A$ est non nul, la corde contient donc un nombre entier de demi-longueurs d’onde. Pour le fil souple, la substitution d’une onde sinusoïdale dans Q11 donne $\omega^2=c^2 k^2$. Les pulsations positives permises sont
 
-$$\boxed{\omega_n=\frac{n\pi c}{\ell},\qquad n=1,2,\ldots}$$
+$$\boxed{\omega_n=\frac{n\pi c}{\ell}}$$
+
+L’indice $n$ est un entier strictement positif.
 
 Le déplacement est le produit d’un facteur spatial $\sin(n\pi x/\ell)$ par un facteur sinusoïdal temporel. Les points où le facteur spatial s’annule ne bougent jamais. C’est une **onde stationnaire** construite avec deux ondes progressives de sens opposés et de même amplitude.
 
@@ -289,14 +305,9 @@ Le mode fondamental a une longueur d’onde $2\ell$ ; sa célérité est donc $2
 
 $$\boxed{T=\mu(2\ell f_1)^2.}$$
 
-Il faut utiliser $0{,}5\,\mathrm{mg\,m^{-1}}=5\times10^{-7}\,\mathrm{kg\,m^{-1}}$. Le résultat étant proportionnel à $\ell^2$, la lecture de la longueur est déterminante :
+Il faut utiliser $0{,}5\,\mathrm{mg\,m^{-1}}=5\times10^{-7}\,\mathrm{kg\,m^{-1}}$. Avec $\ell=\frac13\,\mathrm m$ et $f_1=300\,\mathrm{Hz}$, la célérité $2\ell f_1$ vaut $2\times10^2\,\mathrm{m\,s^{-1}}$. Son carré, multiplié par la masse linéique, donne **$T=2\times10^{-2}\,\mathrm N$**.
 
-| Lecture de la longueur | Tension pour $300\,\mathrm{Hz}$ | Comparaison à $T_e\sim10\,\mathrm N$ |
-|---|---|---|
-| $\ell=13\,\mathrm m$, lecture littérale de l’extrait | $3\times10^1\,\mathrm N$ | Le seuil élastique est dépassé. |
-| $\ell=1/3\,\mathrm m$, si une barre de fraction a disparu | $2\times10^{-2}\,\mathrm N$ | La tension est très inférieure au seuil. |
-
-La seconde longueur est cohérente avec l’échelle d’un violon, mais elle ne doit pas remplacer silencieusement la première. Par exemple, avec la lecture fractionnaire, $2\ell f_1$ vaut $200\,\mathrm{m\,s^{-1}}$ : son carré, multiplié par la faible masse linéique, donne bien une tension de quelques centièmes de newton. **Dépasser la limite élastique n’équivaut pas à démontrer une rupture** : aucune valeur numérique de la tension de rupture n’est fournie.
+Cette tension est très inférieure à $T_e\sim10\,\mathrm N$. **La corde fonctionne dans son régime élastique.**
 
 ### Q15
 > [!INDICATION]
@@ -357,7 +368,12 @@ $$V_0=\pi\lambda(R_0^2-a^2).$$
 
 Dans l’état modulé, écrivons $R(z)=R_m+\epsilon\cos(kz)$ avec $R_m=a+h_m$. L’intégrale de la section contient un terme linéaire en cosinus, de moyenne nulle, et un terme en cosinus carré, de moyenne $1/2$. Elle donne
 
-$$V=\pi\lambda\left(R_m^2+\frac{\epsilon^2}{2}-a^2\right).$$
+$$
+\begin{aligned}
+V&=\pi\int_0^\lambda\big[(R_m+\epsilon\cos(kz))^2-a^2\big]\,dz\\
+&=\pi\lambda\left(R_m^2+\frac{\epsilon^2}{2}-a^2\right).
+\end{aligned}
+$$
 
 Le liquide est incompressible et l’on suit un motif périodique : les échanges nets entre les deux sections séparées d’une période sont nuls. L’égalité des volumes impose $R_m^2=R_0^2-\epsilon^2/2$. La condition $kL\gg1$ justifie de négliger les extrémités du fil. Pour $\epsilon\ll h_0$, on peut développer la racine positive :
 
@@ -367,7 +383,7 @@ Après soustraction de $a$, au premier ordre non nul de la correction,
 
 $$\boxed{h_m=h_0-\frac{\epsilon^2}{4R_0}+O\!\left(\frac{\epsilon^4}{R_0^3}\right).}$$
 
-L’entier vaut **4**. Le rayon moyen doit donc **diminuer** : maintenir $h_m=h_0$ tout en ondulant le film créerait du volume de liquide.
+L’entier vaut **$\chi=4$**. Le rayon moyen doit donc **diminuer**. Maintenir $h_m=h_0$ tout en ondulant le film créerait du volume de liquide.
 
 ### Q17
 > [!INDICATION]
@@ -425,7 +441,7 @@ Le terme instationnaire est nul et le terme convectif est $v\partial_z(v\hat e_z
 
 $$\frac{\eta}{r}\frac{d}{dr}\left(r\frac{dv}{dr}\right)=\frac{dP}{dz}.$$
 
-À gauche ne figure que $r$, à droite que $z$. L’égalité devant être vraie pour tout point du film, les deux expressions sont constantes. Notons **$K=dP/dz$ le gradient algébrique** : pour un courant vers $+z$, on s’attend à $K<0$.
+À gauche ne figure que $r$, à droite que $z$. L’égalité devant être vraie pour tout point du film, les deux expressions sont constantes. On note **$\beta=dP/dz$ le gradient algébrique**. Pour un courant vers $+z$, on s’attend à $\beta<0$.
 
 > [!METHODE]
 > Dans cet écoulement parallèle établi, le terme convectif est nul par la forme du champ de vitesse. Il n’est pas nécessaire de le supprimer sur la base d’une estimation du nombre de Reynolds.
@@ -436,33 +452,33 @@ $$\frac{\eta}{r}\frac{d}{dr}\left(r\frac{dv}{dr}\right)=\frac{dP}{dz}.$$
 
 #### Solution
 
-L’équation radiale à résoudre est $(rv')'=Kr/\eta$. Une première intégration donne $rv'=Kr^2/(2\eta)+C_1$. La contrainte tangentielle est prise nulle à la surface libre : $v'(R_0)=0$, donc $C_1=-KR_0^2/(2\eta)$. Il reste
+L’équation radiale à résoudre est $(rv')'=\beta r/\eta$. Une première intégration donne $rv'=\beta r^2/(2\eta)+C_1$. La contrainte tangentielle est prise nulle à la surface libre. La condition $v'(R_0)=0$ donne $C_1=-\beta R_0^2/(2\eta)$. Il reste
 
-$$v'(r)=\frac{K}{2\eta}\left(r-\frac{R_0^2}{r}\right).$$
+$$v'(r)=\frac{\beta}{2\eta}\left(r-\frac{R_0^2}{r}\right).$$
 
 L’intégration de $a$ à $r$ utilise directement l’adhérence à la fibre, $v(a)=0$. On obtient
 
-$$v(r)=\frac{K}{2\eta}\left[\frac{r^2-a^2}{2}-R_0^2\ln\left(\frac ra\right)\right].$$
+$$v(r)=\frac{\beta}{2\eta}\left[\frac{r^2-a^2}{2}-R_0^2\ln\left(\frac ra\right)\right].$$
 
 En factorisant, cette expression s’écrit sous la forme de l’énoncé :
 
-$$v(r)=\alpha\left[\left(\frac{R_0}{a}\right)^2\ln\left(\frac ra\right)+\frac12\left(1-\frac{r^2}{a^2}\right)\right],$$
+$$v(r)=-\alpha\left[\left(\frac{R_0}{a}\right)^2\ln\left(\frac ra\right)+\frac12\left(1-\frac{r^2}{a^2}\right)\right],$$
 
 avec
 
-$$\boxed{\alpha=-\frac{Ka^2}{2\eta}.}$$
+$$\boxed{\alpha=\frac{\beta a^2}{2\eta}.}$$
 
-Contrôle : si $K<0$, la vitesse est croissante depuis la fibre jusqu’à la surface libre, où sa dérivée s’annule ; le liquide avance bien vers les basses pressions.
+Si $\beta<0$, la vitesse est croissante depuis la fibre jusqu’à la surface libre, où sa dérivée s’annule. Le liquide avance bien vers les basses pressions.
 
 ### Q21
 > [!INDICATION]
-> Découper la section en anneaux de rayon $r$ et d’épaisseur $dr$. Rendre adimensionnées les bornes de l’intégrale avant d’utiliser la primitive du formulaire.
+> Découper la section en anneaux de rayon $r$ et d’épaisseur $dr$. Introduire une variable d’intégration sans dimension avant d’utiliser la primitive du formulaire.
 
 #### Solution
 
 Un anneau de section $2\pi r\,dr$ transporte le débit $2\pi r v(r)\,dr$. Posons $u=r/a$ et $y=1+x=R_0/a$. En utilisant Q20,
 
-$$Q=2\pi a^2\alpha\int_1^y u\left[y^2\ln u+\frac{1-u^2}{2}\right]du.$$
+$$Q=-2\pi a^2\alpha\int_1^y u\left[y^2\ln u+\frac{1-u^2}{2}\right]du.$$
 
 Une primitive de l’intégrande est
 
@@ -470,17 +486,17 @@ $$y^2\left(\frac{u^2}{2}\ln u-\frac{u^2}{4}\right)+\frac{u^2}{4}-\frac{u^4}{8}.$
 
 Entre $1$ et $y$, elle donne $(4y^4\ln y-3y^4+4y^2-1)/8$. Le débit s’écrit donc d’abord
 
-$$Q=-\frac{\pi K a^4}{8\eta}\left[4y^4\ln y-3y^4+4y^2-1\right].$$
+$$Q=\frac{\pi\beta a^4}{8\eta}\left[1+3y^4-4y^4\ln y-4y^2\right].$$
 
-Or $a h_0^3=a^4 x^3$. Extraire ce facteur permet d’identifier la loi de mobilité :
+Or $a h_0^3=a^4 x^3$. En extrayant ce facteur, on obtient l’expression demandée.
 
-$$\boxed{Q=-\frac{2\pi a h_0^3}{3\eta}\xi(x)K.}$$
+$$\boxed{Q=\frac{2\pi a h_0^3\beta}{3\eta}\,\xi(x).}$$
 
-Avec la convention $K=\partial_zP$, la fonction de géométrie positive est
+La fonction introduite dans l’énoncé est
 
-$$\boxed{\xi(x)=\frac{3}{16x^3}\left[4(1+x)^4\ln(1+x)-3(1+x)^4+4(1+x)^2-1\right].}$$
+$$\boxed{\xi(x)=\frac{3}{16x^3}\left[1+3(1+x)^4-4(1+x)^4\ln(1+x)-4(1+x)^2\right].}$$
 
-On peut vérifier le signe sans refaire l’intégration : pour un film très mince, le crochet vaut $16x^3/3+O(x^4)$, d’où $\xi(x)\to1$. Le débit est donc proportionnel **à l’opposé** du gradient de pression. Le facteur $h_0^3$ explique la forte diminution du débit lorsque l’épaisseur de liquide diminue.
+Pour un film très mince, le crochet vaut $-16x^3/3+O(x^4)$, d’où $\xi(x)\to-1$. Le débit est donc proportionnel à l’opposé du gradient de pression. Le facteur $h_0^3$ explique la forte diminution du débit lorsque l’épaisseur de liquide diminue.
 
 ### Q22
 > [!INDICATION]
@@ -488,7 +504,7 @@ On peut vérifier le signe sans refaire l’intégration : pour un film très mi
 
 #### Solution
 
-Dans la convention où $\gamma$ est la tension superficielle positive, la loi capillaire fournie se lit
+La loi capillaire fournie s’écrit
 
 $$P_z=-\gamma\left(\frac{h_z}{a^2}+h_{zzz}\right).$$
 
@@ -496,11 +512,11 @@ Le premier terme vient de la variation de courbure autour du fil ; le second, de
 
 $$\boxed{P_z=\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
 
-Notons $M(h)=2\pi a h^3\xi(h/a)/(3\eta)$ la mobilité d’une couche d’épaisseur $h$. L’hypothèse locale de l’énoncé consiste à utiliser $Q=-M(h)P_z$ malgré la modulation. Elle donne
+On reprend le coefficient de proportionnalité entre le débit et le gradient de pression trouvé en Q21. Il est évalué à l’épaisseur de référence $h_0$. Seul le gradient $\beta$ est remplacé par $P_z(z,t)$ dans cette loi. On obtient
 
-$$\boxed{Q(z,t)=-M(h)\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
+$$\boxed{Q(z,t)=\frac{2\pi a h_0^3}{3\eta}\,\xi(h_0/a)\,\gamma k(a^{-2}-k^2)\epsilon(t)\sin(kz).}$$
 
-Si l’on ne conserve que le premier ordre, on évalue $M$ en $h_0$ : sa variation est déjà multipliée par un gradient d’ordre $\epsilon$.
+Une variation du coefficient avec l’épaisseur locale contribuerait à l’ordre $\epsilon^2$, car le gradient est déjà d’ordre $\epsilon$.
 
 **Vérification physique.** Prenons une surépaisseur en $z=0$ et une grande longueur d’onde. Juste à droite de cette surépaisseur, le gradient calculé est positif et le débit négatif : l’eau revient vers la surépaisseur. C’est précisément le comportement déstabilisant attendu en Q18.
 
@@ -519,7 +535,7 @@ Pour tout intervalle, cela entraîne $\partial_t\mathcal A=-\partial_zQ$. Comme 
 $$\boxed{\partial_zQ=-2\pi R\,\partial_tR.}$$
 
 > [!PIEGE]
-> Si le débit de sortie dépasse le débit d’entrée, le rayon du film doit diminuer. Ce test impose le signe moins, même lorsqu’un signe a disparu à la lecture d’une formule.
+> Si le débit de sortie dépasse le débit d’entrée, le rayon du film doit diminuer. Cela permet de vérifier le signe moins de la relation.
 
 ### Q24
 > [!INDICATION]
@@ -530,7 +546,9 @@ $$\boxed{\partial_zQ=-2\pi R\,\partial_tR.}$$
 
 #### Solution
 
-Au premier ordre, $h_m$ ne varie pas d’après Q16. La dérivée temporelle du rayon vaut donc $\dot\epsilon\cos(kz)$. Dans le produit $R\,\partial_t R$, on peut remplacer le premier facteur par $R_0$, puis par $a$ puisque $h_0\ll a$. Dans le débit, la mobilité à l’état de base se réduit à $2\pi a h_0^3/(3\eta)$.
+Au premier ordre, $h_m$ ne varie pas d’après Q16. La dérivée temporelle du rayon vaut donc $\dot\epsilon\cos(kz)$.
+
+Dans le produit $R\,\partial_t R$, on peut remplacer le premier facteur par $R_0$, puis par $a$ puisque $h_0\ll a$. Dans la loi de débit, cette même limite donne $\xi(h_0/a)\simeq-1$.
 
 En dérivant l’expression de Q22 par rapport à $z$, il vient à cet ordre
 
@@ -538,19 +556,19 @@ $$\partial_zQ=-\frac{2\pi a h_0^3\gamma}{3\eta}\,k^2(a^{-2}-k^2)\epsilon\cos(kz)
 
 L’autre expression de $\partial_zQ$ est $-2\pi a\dot\epsilon\cos(kz)$. En identifiant les amplitudes de ces deux fonctions de $z$, on trouve
 
-$$\boxed{\dot\epsilon+\beta(a^2k^4-k^2)\epsilon=0,}$$
+$$\boxed{\dot\epsilon+\delta(a^2k^4-k^2)\epsilon=0,}$$
 
 avec
 
-$$\boxed{\beta=\frac{\gamma h_0^3}{3\eta a^2}.}$$
+$$\boxed{\delta=\frac{\gamma h_0^3}{3\eta a^2}.}$$
 
 Ce coefficient positif est en $\mathrm{m^2\,s^{-1}}$. La solution vaut $\epsilon(t)=\epsilon(0)e^{s(k)t}$, où
 
-$$s(k)=\beta k^2(1-a^2k^2).$$
+$$s(k)=\delta k^2(1-a^2k^2).$$
 
 - Si **$0<ka<1$**, le taux est positif : une fluctuation, même petite, est amplifiée.
 - Si **$ka>1$**, la modulation s’amortit.
-- Si **$ka=1$**, le mode est marginal dans la théorie linéaire. Le cas $k=0$ ne décrit pas un motif de gouttes ; une modification uniforme du volume est interdite ici.
+- Si **$ka=1$**, le mode est marginal dans la théorie linéaire. Le cas $k=0$ ne décrit pas un motif de gouttes. Une variation uniforme de l’épaisseur changerait le volume, fixé ici.
 
 On retrouve $\lambda_c=2\pi a$, limite de $2\pi R_0$ pour un film mince. On peut en outre distinguer le **seuil** du **mode le plus rapide** : le maximum de $k^2-a^2k^4$ est atteint pour $ka=1/\sqrt2$, non pour $ka=1$. Si l’on se restreint strictement aux très longues ondes $ka\ll1$, on ne parcourt que la branche croissante en temps, instable, du modèle.
 
@@ -563,7 +581,9 @@ On retrouve $\lambda_c=2\pi a$, limite de $2\pi R_0$ pour un film mince. On peut
 
 #### Solution
 
-À $633\,\mathrm{nm}$, la lumière est **rouge**. En diffraction lointaine, le principe de Babinet donne, hors du faisceau direct, les mêmes positions de minima pour le fil opaque et pour une fente de largeur égale au **diamètre** du fil. L’angle du premier minimum vérifie donc
+À $633\,\mathrm{nm}$, la lumière est **rouge**. Le fil assimilé à un obstacle opaque et une fente de largeur $2a$ transmettent des portions complémentaires du faisceau. La somme de leurs champs redonne le faisceau sans obstacle. En diffraction lointaine, hors du faisceau direct, leurs champs sont donc opposés et leurs minima coïncident. C’est le principe de Babinet.
+
+La largeur de la fente est le **diamètre** du fil. L’angle du premier minimum vérifie donc
 
 $$\sin\theta_1=\frac{\lambda_0}{2a}.$$
 
@@ -575,7 +595,7 @@ Pour le seuil, il est préférable d’utiliser directement les données, et non
 
 $$\lambda_c\simeq 2\pi\frac{(2\,\mathrm m)(633\times10^{-9}\,\mathrm m)}{9\times10^{-2}\,\mathrm m}\simeq9\times10^{-5}\,\mathrm m.$$
 
-L’ordre de grandeur demandé pour **l’échelle axiale minimale du motif de gouttes** est donc **un dixième de millimètre**. Au sens strict, le calcul donne la longueur d’onde au seuil ; deux bosses successives de la modulation sont séparées d’une période. Pour attribuer un diamètre à la goutte finale, il faudrait connaître le volume d’eau qu’elle récupère, donc notamment l’épaisseur du film initial. Un espacement ne mesure pas ce diamètre.
+L’ordre de grandeur demandé pour **l’échelle axiale minimale de formation d’une goutte** est donc **un dixième de millimètre**. Deux bosses successives de la modulation sont séparées d’une période $\lambda$. Chaque zone où $h>h_m$ s’étend sur une demi-période et donne la même échelle d’ordre de grandeur. Pour attribuer un diamètre à la goutte finale, il faudrait connaître le volume d’eau qu’elle récupère, donc notamment l’épaisseur du film initial.
 
 ## Bilan
 

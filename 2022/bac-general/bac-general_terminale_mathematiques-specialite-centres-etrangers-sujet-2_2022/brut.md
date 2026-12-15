@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois des quatre exercices, chacun sur 7 points. Le total est ramené sur 20. Les calculatrices avec mode examen actif ou sans mémoire sont autorisées.
@@ -146,10 +148,15 @@ $$
 
 Le logarithme est strictement croissant. La dérivée s’annule en $\mathrm{e}^{-1}$, est négative avant cette abscisse et positive après.
 
-| $x$ | $0$ | $]0\,;\mathrm{e}^{-1}[$ | $\mathrm{e}^{-1}$ | $]\mathrm{e}^{-1}\,;+\infty[$ | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $1$ (limite) | $\searrow$ | $1-\mathrm{e}^{-1}$ | $\nearrow$ | $+\infty$ (limite) |
+$$
+\begin{array}{c|ccccc}
+x & 0^+ & & \mathrm{e}^{-1} & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & 1 & \searrow & 1-\mathrm{e}^{-1} & \nearrow & +\infty
+\end{array}
+$$
 
 Comme $\ln(\mathrm{e}^{-1})=-1$, **le minimum vaut $1-\mathrm{e}^{-1}$ et est atteint en $\mathrm{e}^{-1}$.**
 
@@ -401,9 +408,13 @@ $$
 
 Pour chaque tirage, la probabilité d’un blanc est $3/(N+3)$ et celle d’un noir est $N/(N+3)$. Les tirages avec remise sont indépendants. Les deux issues BN et NB donnent chacune un gain de 5 euros, et leurs probabilités s’additionnent.
 
-| Gain $x$ en euros | $-9$ | $-1$ | $5$ |
-| --- | --- | --- | --- |
-| $\mathbb{P}(X=x)$ | $\dfrac{9}{(N+3)^2}$ | $\dfrac{N^2}{(N+3)^2}$ | $\dfrac{6N}{(N+3)^2}$ |
+$$
+\begin{array}{c|ccc}
+x\ \text{(en euros)} & -9 & -1 & 5 \\
+\hline
+\mathbb{P}(X=x) & \dfrac{9}{(N+3)^2} & \dfrac{N^2}{(N+3)^2} & \dfrac{6N}{(N+3)^2}
+\end{array}
+$$
 
 ### Q2.b
 

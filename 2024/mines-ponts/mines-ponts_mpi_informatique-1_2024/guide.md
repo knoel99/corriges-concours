@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le problème demande de choisir, dans un graphe non orienté, des sommets dont le sous-graphe induit maximise le **nombre d’arêtes par sommet**. Garder le plus d’arêtes possible ne suffit pas : ajouter des sommets isolés ne change pas le numérateur mais détériore la densité.
+Le problème demande de choisir, dans un graphe non orienté, des sommets dont le sous-graphe induit maximise le **nombre d’arêtes par sommet**. Ajouter des sommets isolés à un sous-graphe qui contient au moins une arête conserve le nombre d’arêtes et diminue sa densité.
 
 - **Partie I, Q1–Q16.** On programme un parcours en largeur dans un multigraphe orienté. On inverse ensuite une unité le long de chaque chemin trouvé. La difficulté est d’expliquer pourquoi, à l’arrêt, les sommets encore accessibles décrivent une coupe optimale du réseau de départ.
 - **Partie II, Q17–Q30.** On passe des listes d’adjacence à un réseau construit pour un seuil de densité. Le calcul de la bordure relie les deux problèmes ; une dichotomie sur des entiers évite tout test approché sur les flottants.
@@ -14,7 +16,7 @@ Le problème demande de choisir, dans un graphe non orienté, des sommets dont l
 
 **Organisation possible des 3 heures :** 70 minutes sur le réseau et sa preuve, 65 minutes sur la réduction et la dichotomie, 35 minutes sur le glouton, 10 minutes de relecture. Les fonctions courtes de Q3–Q8 et Q17–Q21, le double comptage de Q23 et la moyenne de Q31 sont abordables indépendamment des preuves les plus délicates. En particulier, il ne faut pas rester bloqué en Q9 : la propriété demandée y est trop forte, mais on peut établir directement le certificat nécessaire en Q16.
 
-Les programmes sont en C. `H.n` compte les sommets **autres** que la source et le puits ; `G->n` compte tous les sommets du graphe non orienté. On suppose des indices et résultats représentables et, pour le code numérique, des `int` d’au moins 32 bits. Une densité ou un sous-graphe optimal n’est demandé que pour un graphe ayant au moins un sommet.
+Les programmes sont en C. `H.n` compte les sommets **autres** que la source et le puits, tandis que `G->n` compte tous les sommets du graphe non orienté. On suppose que les indices et les résultats, y compris les multiplicités résiduelles, sont représentables, avec des `int` d’au moins 32 bits. Une densité ou un sous-graphe optimal n’est demandé que pour un graphe ayant au moins un sommet.
 
 ## Partie I — Entourage de plus petite bordure
 
@@ -45,14 +47,18 @@ C’est une **garde d’inclusion**. Elle empêche notamment de rencontrer deux 
 
 Un autre `.c` qui utilise le réseau inclut **le même en-tête**, mais pas `network.c`. Lors de l’édition de liens, on fournit `network.o` : c’est lui qui contient les définitions.
 
-Il faut corriger la déclaration de `NMAX` pour compiler les tableaux à dimensions fixes en C. Un objet `const unsigned int` n’est pas une expression constante entière au sens requis pour la dimension d’un membre de structure. De plus, la définition d’objet de la ligne 6 serait répétée dans les différents `.c`. Une seule modification résout les deux problèmes :
+Un objet `const unsigned int` ne peut pas servir de dimension à un membre de structure en C. De plus, la ligne 6 définit cet objet dans chaque unité de traduction. On écrit les dimensions littéralement et on déclare la constante partagée dans l’en-tête.
 
 ```c
-enum { NMAX = 102 };
+extern const unsigned int NMAX;
+
+struct network_s {
+    unsigned int n;
+    unsigned mu[102][102];
+};
 ```
 
-> [!METHODE]
-> Réserver l’en-tête aux informations à partager. Pour une constante entière destinée aux dimensions statiques, un énumérateur ou une macro évite d’avoir un objet global à définir et à lier.
+Le fichier `network.c` contient l’unique définition `const unsigned int NMAX = 102;`, ainsi que `int A[102];` pour le tableau global. La déclaration `extern` permet aux autres fichiers d’utiliser la même constante.
 
 ### Q3
 > [!INDICATION]
@@ -71,8 +77,8 @@ On renforce explicitement la précondition du sujet. Sans cela, pour `n = NMAX-1
 void nw_init(unsigned int n) {
     assert(n <= NMAX - 2);
     H.n = n;
-    for (unsigned int u = 0; u < n + 2; ++u)
-        for (unsigned int v = 0; v < n + 2; ++v)
+    for (unsigned int u = 0; u < n + 2; u = u + 1)
+        for (unsigned int v = 0; v < n + 2; v = v + 1)
             H.mu[u][v] = 0;
 }
 ```
@@ -90,7 +96,7 @@ Il ne s’agit pas de positionner un booléen de présence, mais d’incrémente
 ```c
 void nw_add(int u, int v) {
     assert(H.mu[u][v] < UINT_MAX);
-    ++H.mu[u][v];
+    H.mu[u][v] = H.mu[u][v] + 1;
 }
 ```
 
@@ -105,7 +111,7 @@ L’assertion, avec `UINT_MAX` de `<limits.h>`, protège la représentation si u
 ```c
 void nw_remove(int u, int v) {
     assert(H.mu[u][v] > 0);
-    --H.mu[u][v];
+    H.mu[u][v] = H.mu[u][v] - 1;
 }
 ```
 
@@ -119,7 +125,7 @@ Une multiplicité de 1 devient 0 : l’arc disparaît sans autre mise à jour. A
 
 ```c
 void _arr_init(int *T) {
-    for (unsigned int v = 0; v < H.n + 2; ++v)
+    for (unsigned int v = 0; v < H.n + 2; v = v + 1)
         T[v] = -1;
 }
 ```
@@ -140,18 +146,21 @@ La file contient les sommets découverts dont la ligne de matrice n’a pas enco
 ```c
 bool _bfs_tree(void) {
     int N = (int)H.n + 2;
-    int file[NMAX], debut = 0, fin = 0;
+    int file[102], debut = 0, fin = 0;
     _arr_init(A);
-    for (int v = N; v < NMAX; ++v) A[v] = -1;
+    for (int v = N; v < (int)NMAX; v = v + 1) A[v] = -1;
 
     A[0] = 0;
-    file[fin++] = 0;
+    file[fin] = 0;
+    fin = fin + 1;
     while (debut < fin) {
-        int u = file[debut++];
-        for (int v = 0; v < N; ++v) {
+        int u = file[debut];
+        debut = debut + 1;
+        for (int v = 0; v < N; v = v + 1) {
             if (A[v] == -1 && H.mu[u][v] > 0) {
                 A[v] = u;
-                file[fin++] = v;
+                file[fin] = v;
+                fin = fin + 1;
             }
         }
     }
@@ -208,19 +217,23 @@ Voici un réseau entièrement spécifié. Tous les arcs ont multiplicité 1 :
 
 Les intérieurs des deux chemins ajoutés ne rencontrent ni $P$ ni l’autre chemin ajouté. Aucun autre arc n’est présent. Initialement, $P$ a longueur 6, contre au moins 7 pour un trajet par $L$ ou $D$ ; c’est le premier chemin choisi.
 
-Après son inversion, on ne peut quitter $s$ que par $L$. Arrivé en $d$, on doit revenir en $c$. Pour gagner $b$, le trajet direct $c\to b$ prend un arc, contre deux par $c\to x\to b$. On rejoint ensuite $a$ par $b\to a$, puis $t$ par $D$. C’est donc bien le **plus court chemin du résiduel**. Suivons quelques cases :
+Après l’inversion, on ne peut quitter $s$ que par $L$. Arrivé en $d$, on doit revenir en $c$.
 
-| Arc | Initialement | Après la première inversion | Après la seconde |
-|---|---:|---:|---:|
-| $a\to b$ | 1 | 0 | 1 |
-| $b\to x$ | 1 | 0 | 0 |
-| $x\to c$ | 1 | 0 | 0 |
-| $c\to b$ | 1 | 1 | 0 |
-| $c\to d$ | 1 | 0 | 1 |
+Pour gagner $b$, le trajet direct $c\to b$ prend un arc, contre deux par $c\to x\to b$. On emprunte ensuite $b\to a$, puis le chemin $D$ jusqu’au puits. C’est donc bien le **plus court chemin du résiduel**.
 
-Supposons qu’une famille de deux chemins **initiaux** explique la dernière colonne. Elle n’a pas pu emprunter $a\to b$ : l’arc opposé n’existait pas initialement, donc aucun de ses chemins ne pourrait compenser cette consommation. Or $a\to b$ est l’unique entrée initiale dans $\{b,x,c\}$. La famille ne peut donc pas avoir consommé $b\to x$, contrairement à la deuxième ligne du tableau.
+Les multiplicités suivantes sont données dans l’ordre initial, après la première inversion, puis après la seconde.
 
-**Ce qui reste vrai.** Notons $c_H$ et $c_R$ les matrices initiale et courante, nulles sur les arcs absents. Le bilan $f(u,v)=c_H(u,v)-c_R(u,v)$ est antisymétrique : une inversion modifie deux cases opposées de quantités opposées. Sa partie positive donne des utilisations entières dans les capacités initiales. Leur excédent sortant sur l’entrant vaut $k$ en $s$, $-k$ en $t$ et zéro ailleurs. Tant que l’excédent en $s$ est positif, on peut extraire un chemin vers $t$ : sinon, l’ensemble accessible depuis $s$ par les utilisations positives aurait un excédent positif mais aucune sortie. En retranchant une unité sur le chemin, on peut recommencer. On obtient ainsi $k$ chemins, **avec éventuellement des cycles restants**. Ici, le cycle restant est $b\to x\to c\to b$. L’abandonner préserve la valeur transportée, pas le résiduel.
+- Pour $a\to b$ et $c\to d$, elles valent successivement $1,0,1$.
+- Pour $b\to x$ et $x\to c$, elles valent successivement $1,0,0$.
+- Pour $c\to b$, elles valent successivement $1,1,0$.
+
+Supposons qu’une famille de deux chemins **initiaux** explique les multiplicités finales. Elle n’a pas pu emprunter $a\to b$ car l’arc opposé n’existait pas initialement et aucun de ses chemins ne pourrait compenser cette consommation. Or $a\to b$ est l’unique entrée initiale dans $\{b,x,c\}$. La famille ne peut donc pas avoir consommé $b\to x$, dont la multiplicité est pourtant tombée à zéro.
+
+Notons $c_H$ et $c_R$ les matrices initiale et courante, nulles sur les arcs absents. Le bilan $f(u,v)=c_H(u,v)-c_R(u,v)$ est antisymétrique car une inversion modifie deux cases opposées de quantités opposées. Sa partie positive donne des utilisations entières dans les capacités initiales.
+
+L’excédent des utilisations sortantes sur les entrantes vaut $k$ à la source, $-k$ au puits et zéro ailleurs. Tant que l’excédent en $s$ est positif, on peut extraire un chemin vers $t$. Sinon, l’ensemble accessible depuis $s$ par les utilisations positives aurait un excédent positif en l’absence de toute sortie. En retranchant une unité sur le chemin, on peut recommencer.
+
+On obtient ainsi $k$ chemins, **avec éventuellement des cycles restants**. Ici, abandonner le cycle $b\to x\to c\to b$ préserve le nombre de chemins et modifie le résiduel.
 
 > [!METHODE]
 > Quand une égalité d’objets paraît plausible, vérifier ce qu’elle impose case par case. Une égalité des valeurs totales ne suffit pas à démontrer l’égalité de deux matrices.
@@ -277,7 +290,9 @@ Il n’est pas nécessaire de supposer qu’un chemin quelconque ne traverse qu�
 
 #### Solution
 
-Prenons $u\in S_0$ et $v\notin S_0$. Si une occurrence de $u\to v$ était encore disponible, on prolongerait un chemin résiduel de $s$ à $u$ jusqu’à $v$. La multiplicité résiduelle de $u\to v$ est donc nulle.
+Prenons $u\in S_0$ et $v\notin S_0$. Si une occurrence de $u\to v$ était encore disponible, on prolongerait jusqu’à $v$ un chemin de la source à $u$.
+
+La multiplicité résiduelle de $u\to v$ est donc nulle.
 
 Notons $h(u,v)$ le nombre de chemins de $\Pi_0$ qui utilisent $u\to v$, avec zéro pour un arc absent. L’égalité de multiplicité résiduelle s’écrit
 
@@ -345,15 +360,19 @@ Le code change de représentation : les arêtes de $G$ sont dans des listes ; le
 
 Un graphe vide **à $n$ sommets** contient les sommets, mais aucune arête. Chaque tête de liste doit donc être un pointeur nul. Comme l’indice zéro est réservé, on alloue `n+1` têtes.
 
+La macro `SIZE_MAX` de `<stdint.h>` donne la plus grande valeur de `size_t`, le type des tailles en octets. On vérifie que la conversion de `n` conserve sa valeur, puis que le nombre de têtes multiplié par la taille d’une tête tient dans ce type.
+
 ```c
 graph *gr_create(unsigned int n) {
     graph *G = malloc(sizeof *G);
-    if (G == NULL) abort();
+    assert(G != NULL);
+    size_t len = n;
+    assert(len == n && len < SIZE_MAX / sizeof *G->neighbours);
+    len = len + 1;
     G->n = n;
-    size_t len = (size_t)n + 1;
     G->neighbours = malloc(len * sizeof *G->neighbours);
-    if (G->neighbours == NULL) abort();
-    for (size_t v = 0; v < len; ++v)
+    assert(G->neighbours != NULL);
+    for (size_t v = 0; v < len; v = v + 1)
         G->neighbours[v] = NULL;
     return G;
 }
@@ -376,7 +395,7 @@ La fonction auxiliaire insère `v` en tête des voisins de `u`. La nouvelle têt
 ```c
 static void add_half(graph *G, int u, int v) {
     link *p = malloc(sizeof *p);
-    if (p == NULL) abort();
+    assert(p != NULL);
     p->node = v;
     p->prev = NULL;
     p->next = G->neighbours[u];
@@ -408,7 +427,7 @@ Chaque maillon désigne un voisin distinct de `v`. Le degré est donc la longueu
 int degree(graph *G, int v) {
     int d = 0;
     for (link *p = G->neighbours[v]; p != NULL; p = p->next)
-        ++d;
+        d = d + 1;
     return d;
 }
 ```
@@ -425,9 +444,9 @@ Pour une arête $\{u,v\}$, il existe un maillon dans la liste de `u` et un dans 
 
 ```c
 int edges(graph *G) {
-    long long somme = 0;
-    for (unsigned int v = 1; v <= G->n; ++v)
-        somme += degree(G, (int)v);
+    uint64_t somme = 0;
+    for (unsigned int v = 1; v <= G->n; v = v + 1)
+        somme = somme + degree(G, (int)v);
     return (int)(somme / 2);
 }
 ```
@@ -467,17 +486,17 @@ void reduce(graph *G, int r) {
     assert(r >= 0);
     nw_init(G->n);
     int n = (int)G->n, m = edges(G);
-    unsigned long long q = 1ULL * n * n;
-    unsigned long long a = q * (unsigned)m;
+    uint64_t q = (uint64_t)n * n;
+    uint64_t a = q * (unsigned)m;
     assert(a <= UINT_MAX);
 
-    for (int u = 1; u <= n; ++u) {
+    for (int u = 1; u <= n; u = u + 1) {
         int d = 0;
         for (link *p = G->neighbours[u]; p != NULL; p = p->next) {
             H.mu[u][p->node] = (unsigned)q;
-            ++d;
+            d = d + 1;
         }
-        unsigned long long b = q * (unsigned)(m - d);
+        uint64_t b = q * (unsigned)(m - d);
         assert((unsigned)r <= (UINT_MAX - b) / 2);
         H.mu[0][u] = (unsigned)a;
         H.mu[u][n + 1] = (unsigned)b + 2u * (unsigned)r;
@@ -513,15 +532,13 @@ $$\boxed{\delta(G_X)=\frac{\sum_{v\in X}\deg_G(v)-b(X)}{2|X|}}.$$
 
 #### Solution
 
-Pour $S=\{s\}\cup X$, les contributions sont les suivantes :
+Pour $S=\{s\}\cup X$, trois familles d’arcs contribuent à la bordure.
 
-| Famille sortante | Nombre ou index | Multiplicité unitaire de l’arc considéré |
-|---|---|---|
-| de $s$ vers $V\setminus X$ | $n-|X|$ arcs potentiels | $mn^2$ |
-| de $X$ vers $V\setminus X$ | $b(X)$ arcs | $n^2$ |
-| de $X$ vers $t$ | un terme pour chaque $u\in X$ | $(m-\deg_G(u))n^2+2r$ |
+- De $s$ vers $V\setminus X$, il y a $n-|X|$ arcs potentiels de multiplicité $mn^2$.
+- De $X$ vers $V\setminus X$, il y a $b(X)$ arcs de multiplicité $n^2$. Chaque arête traversante a une seule orientation sortant de $S$.
+- De $X$ vers $t$, chaque sommet $u\in X$ fournit un terme $(m-\deg_G(u))n^2+2r$.
 
-Dans la ligne du milieu, on ne double pas $b(X)$ : bien que les deux orientations existent, une seule sort de $S$. On obtient
+On obtient
 
 $$
 \begin{aligned}
@@ -536,7 +553,7 @@ Pour $X$ non vide, on reconnaît $|E_X|=|X|\delta(G_X)$, d’où
 
 $$\boxed{C_H(S)=mn^3+2|X|\bigl(r-n^2\delta(G_X)\bigr)}.$$
 
-Pour $X$ vide, il n’y a pas de densité à introduire : la première ligne du tableau donne directement **$C_H(\{s\})=mn^3$**.
+Pour $X$ vide, seuls les arcs issus de $s$ contribuent, d’où **$C_H(\{s\})=mn^3$**.
 
 ### Q25
 > [!INDICATION]
@@ -579,11 +596,11 @@ Par Q25, le second cas est exactement celui d’une réponse vraie. En outre, po
 bool oracle(graph *G, int r) {
     assert(G->n > 0 && G->n <= NMAX - 2 && r >= 0);
     int n = (int)G->n;
-    if (r >= 1LL * n * n * (n - 1) / 2) return false;
+    if (r >= (int64_t)n * n * (n - 1) / 2) return false;
 
     reduce(G, r);
     nw_disconnect();
-    for (int v = 1; v <= n; ++v)
+    for (int v = 1; v <= n; v = v + 1)
         if (A[v] >= 0)
             return true;
     return false;
@@ -600,7 +617,7 @@ Le premier `if` évite de grands seuils inutiles : sur $j$ sommets, un graphe si
 
 #### Solution
 
-On cherche une **distance** entre densités. Il faut donc lire la différence en valeur absolue, ou ordonner les deux fractions avant de les soustraire. Sinon, une différence négative contredirait immédiatement la minoration annoncée.
+L’énoncé demande de minorer la **distance** entre les deux fractions.
 
 Si les deux fractions sont distinctes, $m_1n_2-m_2n_1$ est un entier non nul, donc de valeur absolue au moins 1. Les deux dénominateurs sont entre 1 et $n$. Ainsi,
 
@@ -648,13 +665,13 @@ void binary_search(graph *G) {
     assert(G->n > 0 && G->n <= NMAX - 2);
     int n = (int)G->n;
     if (edges(G) == 0) {
-        for (int v = 0; v <= n; ++v) A[v] = 0;
+        for (int v = 0; v <= n; v = v + 1) A[v] = 0;
         A[n + 1] = -1;
         return;
     }
 
     int lo = 0;
-    int hi = (int)(1LL * n * n * (n - 1) / 2);
+    int hi = (int)((int64_t)n * n * (n - 1) / 2);
     while (hi - lo > 1) {
         int mid = lo + (hi - lo) / 2;
         if (oracle(G, mid))
@@ -684,14 +701,14 @@ Les deux `.c` incluent `network.h`. Outre les types et prototypes de fonctions, 
 
 ```c
 extern network H;
-extern int A[NMAX];
+extern int A[102];
 ```
 
 Ces **déclarations** n’allouent pas une seconde matrice ni un second tableau. Les **définitions** restent dans `network.c` :
 
 ```c
 network H;
-int A[NMAX];
+int A[102];
 ```
 
 On utilise la correction de `NMAX` de Q2. Par exemple, `cc -c network.c densest_subgraph.c` produit les deux objets ; on les donne ensuite à l’éditeur de liens avec l’objet du programme principal. Inclure textuellement `network.c` dans le second `.c` irait à l’encontre de cette compilation séparée.
@@ -751,7 +768,7 @@ $$
 \end{aligned}
 $$
 
-Le maximum de droite est, au facteur 2 près, la densité renvoyée : la boucle teste tous les $G_i$ pour $i\geq2$, tandis que $G_1$ de densité nulle ne peut améliorer le résultat. Si $n=1$, l’initialisation suffit. Enfin, le résultat est lui-même un sous-graphe induit. Donc
+On a $\delta(\Gamma)=\max_{1\leq i\leq n}\delta(G_i)$. En effet, la boucle teste tous les $G_i$ pour $i\geq2$, tandis que $G_1$, de densité nulle, ne peut améliorer le résultat. Si $n=1$, l’initialisation suffit. Enfin, le résultat est lui-même un sous-graphe induit. Donc
 
 $$\boxed{\rho(G)/2\leq\delta(\Gamma)\leq\rho(G)}.$$
 
@@ -764,7 +781,7 @@ On parle de **facteur d’approximation 2**, ou de garantie de récupérer au mo
 > Une suppression ne change que les degrés des voisins encore présents, et ne les change que d’une unité. Organiser les sommets pour rendre ce déplacement peu coûteux.
 
 > [!INDICATION]
-> Deux opérations risquent de cacher un coût quadratique : rechercher le premier degré non vide en repartant de zéro et copier le graphe à chaque nouveau record. Comment éviter chacune ?
+> Comment repérer le premier degré non vide et compter le coût total de ces recherches ? Comment conserver le meilleur graphe rencontré sans le copier à chaque nouveau record ?
 
 #### Solution
 
@@ -781,10 +798,12 @@ On parle de **facteur d’approximation 2**, ou de garantie de récupérer au mo
 
 **Justification du coût.** Les listes d’adjacence sont balayées au plus une fois par sommet retiré : au total, au plus $2m$ maillons. Une arête entraîne une seule décrémentation, lorsque sa première extrémité est supprimée alors que l’autre est active. Les déplacements entre listes d’un degré au suivant coûtent donc $O(m)$ en tout.
 
-Il reste à compter les avances de `p`. Avant une décrémentation, le sommet déplacé a un degré $d\geq p$. Son nouveau degré est donc au moins $p-1$ : `p` ne peut descendre que d’un cran par décrémentation. Il y a au plus $m$ pas descendants. Puisque `p` reste entre 0 et $n$, il ne peut faire plus de $m+n$ pas montants. On obtient ainsi **$O(n+m)$ en temps**, y compris la reconstruction, et **$O(n)$ en mémoire auxiliaire** hors stockage du graphe et de la sortie.
+Il reste à compter les avances de `p`. Avant une décrémentation, le sommet déplacé a un degré $d\geq p$. Son nouveau degré est donc au moins $p-1$. Ainsi, `p` ne peut descendre que d’un cran par décrémentation. Il y a au plus $m$ pas descendants. Puisque `p` reste entre 0 et $n$, il ne peut faire plus de $m+n$ pas montants.
+
+On obtient ainsi **$O(n+m)$ en temps**, y compris la reconstruction, et **$O(n)$ en mémoire auxiliaire** hors stockage du graphe et de la sortie.
 
 > [!METHODE]
-> Une recherche vers la droite dans un tableau de listes n’est pas nécessairement coûteuse. Il faut compter les déplacements du pointeur sur **toute l’exécution** et expliquer à quoi on impute ses retours vers la gauche.
+> On peut aussi repartir de zéro à chaque recherche du degré minimum. Si le sommet extrait a pour degré $d$, on teste $d+1$ cases. La somme des degrés à la suppression vaut $m$, car chaque arête est comptée lors de la suppression de sa première extrémité. Cette variante prend donc aussi $O(n+m)$ au total.
 
 ## Bilan
 
@@ -792,6 +811,6 @@ Trois arguments de l’épreuve sont particulièrement réutilisables :
 
 - **Certifier un optimum par une égalité.** Une borne pour toutes les coupes et une coupe qui atteint cette borne suffisent. Ici, compter sorties moins entrées sur un chemin est plus fiable que tenter de reconstituer tout l’historique des chemins.
 - **Conserver un témoin pendant une recherche.** L’oracle donne davantage qu’un booléen : en cas de succès, son tableau identifie les sommets. Une dichotomie exacte doit préserver ou recalculer ce témoin, et traiter séparément le graphe sans arête.
-- **Prouver une complexité totale.** Pour Charikar, chaque arête finance un nombre constant de mises à jour. Enregistrer l’ordre de suppression plutôt que copier des graphes, puis borner les déplacements de l’indice du degré minimum, est indispensable pour atteindre le temps linéaire.
+- **Prouver une complexité totale.** Pour Charikar, chaque arête entraîne une seule mise à jour de degré. Enregistrer l’ordre de suppression et borner le coût cumulé des recherches du degré minimum donne une implantation linéaire.
 
 Pour refaire le sujet, on peut d’abord reprogrammer le parcours en largeur et la dichotomie, puis reprendre sans code les deux certificats : la coupe des sommets accessibles pour Goldberg, et l’orientation restreinte à un optimum pour Charikar.

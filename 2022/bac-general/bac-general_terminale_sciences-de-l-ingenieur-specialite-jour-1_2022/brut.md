@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures. Les sciences de l’ingénieur occupent trois heures à titre indicatif et les sciences physiques une heure. Les deux parties se traitent sur des copies séparées.
@@ -71,11 +73,11 @@ $$
 La vitesse initiale vaut $v_0=10/3{,}6\,\mathrm{m\,s^{-1}}$. Pendant le freinage, $v(t)=v_0+At$. À l’arrêt, la vitesse est nulle.
 
 $$
-t_{\mathrm{arrêt}}=\frac{v_0}{|A|}
+t_{\text{arrêt}}=\frac{v_0}{|A|}
 $$
 
 $$
-\boxed{t_{\mathrm{arrêt}}\simeq 2{,}5\,\mathrm{s}}
+\boxed{t_{\text{arrêt}}\simeq 2{,}5\,\mathrm{s}}
 $$
 
 La vitesse décroît linéairement de $v_0$ à zéro. La distance est le produit de la durée par la vitesse moyenne $v_0/2$.
@@ -162,7 +164,7 @@ Cela correspond à **environ $49\,\%$**.
 
 #### Solution
 
-Sur le DR1, tracer le poids $\vec P$ de l’ensemble S en G, vertical vers le bas. Tracer les réactions du sol vers le haut en A et B, ainsi que la résultante des réactions des deux roues en E. Cette dernière regroupe les actions en C et D.
+Sur le DR1, tracer le poids $\vec P$ de l’ensemble S en G, vertical vers le bas. On modélise les appuis ponctuels par des contacts sans frottement sur le sol horizontal. Tracer donc verticalement vers le haut les réactions du sol en A et B et, en E, la résultante des actions du sol sur les roues en C et D.
 
 ```text
              G
@@ -193,7 +195,7 @@ $$
 2R_A+2R_C=P
 $$
 
-Le DR1 fixe $R_A=R_B=180\,\mathrm N$ dans les trois cas. Par symétrie, la réaction de chaque roue est verticale vers le haut et a pour intensité
+Le DR1 fixe $R_A=R_B=180\,\mathrm N$ dans les trois cas. D’après l’énoncé, les réactions en C et D sont égales. Chacune a donc pour intensité
 
 $$
 \boxed{R_C=\frac{P-2R_A}{2}}
@@ -262,6 +264,8 @@ $$
 #### Solution
 
 Pour une pente positive, la figure 20 donne la puissance en watts par le polynôme $0{,}5p^2+27{,}7p+53$, avec $p$ exprimé en pourcentage. Pour une pente négative ou nulle, on retient la valeur à pente nulle.
+
+Les trois blancs du DR2 sont, dans l’ordre, `pente[i]`, `0.5 * pente[i]**2 + 27.7 * pente[i] + 53` et `53`. Pour rendre la fonction exécutable en Python, on écrit les mots-clés en minuscules et on remplace `pente[i]` par un nom de paramètre simple dans sa définition.
 
 ```python
 def calc_P_absorbee(pente):
@@ -412,11 +416,11 @@ $$
 Tracer **un arc de parabole concave vers le bas**, partant de $O$ avec la direction de $\vec v_0$. Pour ce tir, le ballon franchit la ligne de but au point $B$ de coordonnées $(D,h/2)$, dans la branche descendante comme le confirment les vitesses de la Q5.
 
 ```text
- y ↑                         ligne de but
+ y ↑           g ↓           ligne de but
    │                              ┆╲    ← barre (hauteur h)
    │             ········         ┆ ╲
-   │         ···          ···     ┆  ╲
-   │     ···                 ·····●   ╲   B (hauteur h/2)
+   │     v₀  ····        ····     ┆  ╲
+   │     ↗···                ·····●   ╲   B (hauteur h/2)
    │  ···                         ┆    ╲
  O └──────────────────────────────┴─────┴──→ x
                                   D
@@ -605,7 +609,7 @@ En l’absence de pertes dans le milieu, toute sphère centrée sur la source is
              .-----------------.
            .'    .---------.    '.
           /    .' sphère r₁ '.    \
-         |    |  S ────────→  | ──→|
+         |←── | ←──── S ────→ | ──→|
           \    '.           .'    /
            '.    '---------'    .'
              '-----------------'

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Max standard
+
 ## Présentation du sujet
 
 « Russie et Turquie en Afrique et au Moyen orient. » Le libellé tient en une ligne. Il s’agit de la première épreuve d’admissibilité du concours interne, voie Orient, section Europe orientale et Asie centrale : **une composition de cinq heures, coefficient 3**. La page ne fixe pas de longueur et ne comporte pas de dossier documentaire. Le plan qui suit est **un plan possible**, non un plan officiel.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe de sous-officier de gendarmerie dure trois heures. Elle est affectée du coefficient 7. Une note strictement inférieure à 6/20 est éliminatoire. Le sujet unique est « Enjeux et opportunités des Jeux Olympiques de Paris de 2024. » L’énoncé demande un point de vue argumenté dans une langue maîtrisée, avec une introduction, des parties et une conclusion. La longueur est libre.
@@ -15,7 +17,7 @@ Sur trois heures, prévoir par exemple 15 minutes pour analyser l’intitulé, 2
 ## Analyse du sujet
 
 > [!INDICATION]
-> Pour chacun des deux noms du sujet, pensez à un acteur différent de l’événement. Qu’a-t-il à gagner ou à perdre ? Quelles possibilités peut-il saisir ?
+> Choisissez deux acteurs de l’événement. Pour chacun, distinguez les « enjeux » des « opportunités ». Qu’a-t-il à gagner ou à perdre ? Quelles possibilités peut-il saisir ?
 
 > [!INDICATION]
 > Reportez-vous à la date du concours. Quels faits étaient déjà établis ? À quel moment pourrait-on apprécier les conséquences d’un projet ?
@@ -58,7 +60,7 @@ Le plan part des possibilités ouvertes par la visibilité et l’échéance, pu
 
 #### Solution
 
-- **I.1 — Donner de la visibilité aux territoires hôtes.** L’ouverture prévue sur la Seine illustre l’association d’un spectacle sportif et d’un site patrimonial. Les retransmissions donnent à voir le territoire à des personnes qui pourront ensuite décider de le visiter. La sélection du Centre national de tir sportif de Châteauroux en juillet 2022 montre comment un équipement en service permet d’associer une ville hors de la région parisienne à l’accueil de la compétition. Dans les deux cas, préciser la chaîne qui relie la décision de site, le public touché et le bénéfice espéré.
+- **I.1 — Donner de la visibilité aux territoires hôtes.** L’ouverture prévue sur la Seine illustre l’association d’un spectacle sportif et d’un site patrimonial. Les retransmissions donnent à voir le territoire à des personnes qui pourront ensuite décider de le visiter. Le choix du Centre national de tir sportif de Châteauroux, proposé en juillet 2022 par le comité d’organisation et validé en septembre par le Comité international olympique, montre comment un équipement en service permet d’associer une ville hors de la région parisienne à l’accueil de la compétition. Dans les deux cas, préciser la chaîne qui relie la décision de site, le public touché et le bénéfice espéré.
 - **I.2 — Faire participer les entreprises, les salariés et les habitants.** Une **retombée additionnelle** correspond à l’activité qui s’ajoute à un niveau attendu en l’absence de l’événement. Dans l’hôtellerie, des clients habituels peuvent décaler leur séjour face aux prix ou à l’affluence. Cette éviction partielle doit entrer dans l’évaluation. Pour les salariés, la possibilité de valoriser leur expérience après les épreuves donne une portée supplémentaire à l’emploi temporaire. Le volontariat et les animations de quartier illustrent un autre effet, la possibilité pour les habitants de participer à la fête au-delà des tribunes.
 - **I.3 — Mettre les chantiers au service d’une échéance commune.** Le prolongement de la ligne 14 vers Saint-Denis Pleyel, en chantier en 2023, doit contribuer à la desserte des Jeux. L’échéance oblige les maîtres d’ouvrage et les exploitants à coordonner le calendrier des travaux et la mise en service. L’exemple illustre l’accélération possible d’un programme de transport dont l’utilité quotidienne dépasse l’été 2024.
 

@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve du 11 mai 2022, conçue par HEC Paris (code 303), porte sur un seul texte. On dispose de **3 heures** pour en restituer les idées essentielles et leur enchaînement en **400 mots à 5 % près**, soit **380 à 420 mots**. La copie doit être entièrement rédigée et impersonnelle. Il faut marquer le décompte **tous les 50 mots** et indiquer le total à la fin. Les documents, les calculatrices et le matériel électronique sont interdits.
+L’épreuve du 11 mai 2022, conçue par HEC Paris (code 303), porte sur un seul texte. On dispose de **3 heures** pour en restituer les idées essentielles et leur enchaînement en **400 mots à 5 % près**, soit **380 à 420 mots**. La copie doit être entièrement rédigée et impersonnelle. Il faut placer une double barre **tous les 50 mots**, indiquer le cumul et reporter le total à la fin. Les documents, les calculatrices et le matériel électronique sont interdits.
 
 Jean-Michel Besnier s’interroge sur le soulagement que certains éprouvent à imaginer la disparition de l’homme. La difficulté est de distinguer sa voix de celles des penseurs qu’il cite. Le plan en trois mouvements proposé ici est une lecture possible. On peut réserver 45 minutes à la lecture annotée, 30 au plan, 75 à la rédaction et 30 au décompte et à la relecture.
 
@@ -46,9 +48,9 @@ Les changements de question donnent les deux coupures. La première intervient q
 
 | Mouvement | Passage | Mots visés | Cumul |
 |---|---|---:|---:|
-| I | Du début à la fin du premier paragraphe de la page 4 | 172 | 172 |
-| II | Des questions sur les Grecs, page 4, au paragraphe sur l’identité, page 6 | 143 | 315 |
-| III | Du retour aux utopies posthumaines, page 6, à la fin de la page 7 | 85 | 400 |
+| I | Du début à la fin du premier paragraphe de la page 4 | 168 | 168 |
+| II | Des questions sur les Grecs, page 4, au paragraphe sur l’identité, page 6 | 144 | 312 |
+| III | Du retour aux utopies posthumaines, page 6, à la fin de la page 7 | 105 | 417 |
 
 ### Partie I — Que devient l’homme quand la machine lui sert de modèle ?
 
@@ -64,13 +66,13 @@ Les changements de question donnent les deux coupures. La première intervient q
 - **I.2 — La réponse de Besnier.** Une création peut *montrer* ce que la science ne peut *démontrer*. Le cerveau est une condition nécessaire pour composer. La description des neurones de Mozart ne suffit pourtant pas à rendre compte de sa musique. On garde la distinction logique en retranchant les noms des artistes.
 - **I.3 — La docilité quotidienne.** Pour condenser l’exemple du téléphone, supprimer les détails du dispositif et garder la contrainte qu’il impose à l’usager. Dans la vie intime, la disponibilité des corps évince la parole du désir. Les blogs et les récits autobiographiques peuvent se ramener à un paradoxe, celui d’une intimité toujours plus exposée et toujours plus pauvre.
 
-**Rédaction possible en 172 mots**
+**Rédaction possible en 168 mots**
 
-La machine pense-t-elle ? Encore faudrait-il savoir si l’homme pense. Skinner s’en tient aux conduites observables, communes à l’homme, à l’animal et à l’automate. Celui-ci, dont le fonctionnement est connu, éclairerait donc l’esprit. Les sciences cognitives supposent que même l’intuition procède par calcul inconscient. (50) Comment invoquer une conscience et une sensibilité si mal définies ? Déterminé par son espèce et son histoire, l’homme serait, comme ses machines, privé de liberté, donc de responsabilité.
+Comment savoir si les machines pensent quand la pensée humaine reste en question ? Skinner étudie les conduites observables que partagent hommes, animaux et automates. La machine, dont on connaît le fonctionnement, éclairerait donc l’esprit. Pour les sciences cognitives, même l’intuition suivrait des règles à notre insu. Comment invoquer // (50) une conscience et une sensibilité si mal définies ? Déterminé par son espèce et son histoire, l’homme serait, comme ses machines, privé de liberté, donc de responsabilité.
 
-Ce réductionnisme nourrit le mépris de soi. Pourtant l’esprit, scientifiquement indémontrable, se révèle dans des œuvres et des décisions imprévisibles. (100) Indispensable à toute création, le cerveau ne suffit pas à expliquer comment l’homme incarne des valeurs qui transforment le monde.
+Ce réductionnisme nourrit le mépris de soi. Pourtant l’esprit, scientifiquement indémontrable, se révèle dans des œuvres et des décisions imprévisibles. Nécessaire à // (100) la création humaine, le cerveau ne suffit pas à expliquer comment l’homme incarne des valeurs qui transforment le monde.
 
-Or les sociétés techniciennes érigent l’automatisme en norme, condamnant l’avenir à répéter le passé. Au téléphone, pour se faire entendre d’un automate, il faut l’imiter. (150) La sexualité mécanisée dispense d’exprimer le désir. Et l’intimité s’exhibe à mesure qu’elle se vide. Régression ou mutation ?
+Or les sociétés techniciennes érigent l’automatisme en norme, condamnant l’avenir à répéter le passé. Au téléphone, il faut imiter l’automate pour être entendu. La sexualité mécanisée dispense // (150) d’exprimer le désir. Et l’intimité s’exhibe à mesure qu’elle se vide. Régression ou mutation ?
 
 ### Partie II — De quel homme annonce-t-on la fin ?
 
@@ -84,13 +86,13 @@ Or les sociétés techniciennes érigent l’automatisme en norme, condamnant l�
 
 - **II.1 — L’histoire de la subjectivité.** Avant l’invention grecque de la liberté et la conception chrétienne de l’intériorité, l’homme était-il un automate ? Les questions sur le droit de la Chine ancienne et sur les peuples étudiés par Descola prolongent cette interrogation. On peut les fondre en une seule.
 - **II.2 — Du soupçon à la relève.** Marx, Nietzsche et Freud contestent l’image que l’homme se fait de lui-même. Les utopistes l’invitent à consentir à son remplacement. L’accueil réservé à cette annonce renseigne déjà sur le présent, quelle que soit la valeur de la prédiction.
-- **II.3 — Deux voies vers la perte d’une identité fixe.** Chez les héritiers de Hegel, la reconnaissance universelle tarirait le désir qui animait l’histoire. Kojève conserve l’opposition entre nature et histoire. Sa vision de corps privés d’esprit et d’un esprit figé dans un livre évoque pourtant la Singularité annoncée par Kurzweil. Leroi-Gourhan imagine, lui, que l’évolution défasse ce qu’elle avait accompli en redressant le corps et en libérant la main.
+- **II.3 — Deux scénarios et une identité mouvante.** Chez les héritiers de Hegel, la reconnaissance universelle tarirait le désir qui animait l’histoire. Kojève conserve l’opposition entre nature et histoire. Sa vision de corps privés de puissance créatrice et d’un esprit figé dans un livre évoque pourtant la Singularité annoncée par Kurzweil. Leroi-Gourhan imagine, lui, que l’évolution défasse ce qu’elle avait accompli en redressant le corps et en libérant la main. Ces deux conjectures rejoignent, par des voies différentes, l’idée d’une identité en devenir chez Kurzweil.
 
-**Rédaction possible en 143 mots**
+**Rédaction possible en 144 mots**
 
-Qu’était donc l’homme avant que les Grecs découvrent la liberté et les chrétiens l’intériorité ? Si seule sa complexité le distingue, pourquoi chercherait-il à se dépasser ? (200) Les maîtres du soupçon voulaient le détromper sur lui-même. Les utopies posthumaines l’invitent à accueillir sa relève. Le soulagement que cette perspective lui inspire parfois trahit son renoncement.
+Qu’était donc l’homme avant que les Grecs inventent la liberté et les chrétiens conçoivent l’intériorité ? Si seule sa complexité le distingue, comment justifier son ambition de dépasser sa nature ? // (200) Les maîtres du soupçon voulaient dissiper ses illusions. Les utopies posthumaines l’invitent à accueillir sa relève. Le soulagement que cette perspective lui inspire parfois trahit son renoncement.
 
-Quel homme disparaîtrait donc ? Selon les héritiers de Hegel, la démocratie universelle comblerait le désir de reconnaissance, moteur des luttes historiques. (250) Ainsi finirait l’histoire. Comment conjurer l’ennui d’une existence redevenue animale ? Sans annoncer de relève posthumaine, Kojève imagine pourtant des corps sans pensée côtoyant un esprit sans vie. Leroi-Gourhan envisage que l’évolution prive un jour l’homme de la station debout et de l’usage des mains. (300) L’identité humaine perdrait ainsi toute consistance. Kurzweil la réduit à une simple configuration changeante.
+Quel homme disparaîtrait donc ? Selon les héritiers de Hegel, la démocratie universelle comblerait le désir de reconnaissance, moteur des luttes historiques. Ainsi // (250) finirait l’histoire. Comment conjurer l’ennui d’une existence redevenue animale ? Sans annoncer de relève posthumaine, Kojève imagine pourtant des corps privés de puissance créatrice côtoyant un esprit sans vie. Un paléontologue envisage la perte de la station debout et de l’usage des mains. Ces conjectures rejoignent la // (300) conception de Kurzweil, pour qui l’identité personnelle est une configuration changeante.
 
 ### Partie III — Pourquoi placer son espoir dans l’imprévisible ?
 
@@ -103,15 +105,15 @@ Quel homme disparaîtrait donc ? Selon les héritiers de Hegel, la démocratie u
 #### Solution
 
 - **III.1 — Une volonté paradoxale.** L’humanité agirait pour préparer un avenir où elle ne pourrait plus agir en tant que telle. Préserver la différence entre les deux issues envisagées, l’élargissement de l’humanité au non-humain et son remplacement par des machines.
-- **III.2 — Les usages de l’émergence.** La régularité des rapports de cause à effet donnait à l’action un cadre rassurant. Lorsque l’effet semble disproportionné à sa cause, cette assurance vacille. Les visionnaires y puisent la promesse d’un recommencement. Besnier s’interroge sur les déceptions qui ont pu conduire à confier à la seule science du désordre le soin de sonder l’avenir.
+- **III.2 — Les usages de l’émergence.** La régularité des rapports de cause à effet donnait à l’action un cadre rassurant. Lorsque l’effet semble disproportionné à sa cause, cette assurance vacille. Les visionnaires y puisent la promesse d’un recommencement. Des savants maintiennent leur idéal déterministe et voient dans l’émergence une épreuve pour la raison. Besnier s’interroge sur les déceptions qui ont pu conduire à confier à la seule science du désordre le soin de sonder l’avenir.
 
-**Rédaction possible en 85 mots**
+**Rédaction possible en 105 mots**
 
-Lasse d’elle-même, l’humanité travaillerait donc à sa disparition. Le posthumanisme assigne encore des fins à l’action, mais en sacrifie le sujet. La foi dans l’émergence transforme alors l’incertitude en espérance, (350) celle d’une humanité élargie au non-humain ou supplantée par les machines.
+Par lassitude, l’humanité travaillerait donc à sa disparition. Le posthumanisme assigne encore des fins à l’action, mais en sacrifie le sujet. Le culte de l’émergence fait espérer une humanité élargie à d’autres êtres ou // (350) supplantée par les machines.
 
-Qu’un effet semble excéder sa cause ébranle la confiance en un monde prévisible. Pour certains savants, l’émergence défie la raison sans invalider le déterminisme. Il faut bien des désillusions pour attendre du seul chaos le renouveau. (400)
+Un ordre causal prévisible rassurait et guidait l’action. Qu’un effet semble excéder sa cause ébranle cette confiance. Les visionnaires attendent alors du chaos un monde inédit. Des savants maintiennent leur idéal déterministe et voient dans l’émergence une épreuve pour la raison. Il faut // (400) bien des désillusions pour confier à la seule science du désordre le soin d’éclairer l’avenir.
 
-*(400 mots)*
+*(417 mots)*
 
 > [!METHODE]
 > **Rappel de cours sur le raisonnement.** Une difficulté à prévoir un effet touche aux limites de la connaissance. Pour conclure que cet effet échappe à toute détermination, il faudrait un argument supplémentaire. Le verbe « semble » préserve ici cette distinction.
@@ -131,4 +133,4 @@ Qu’un effet semble excéder sa cause ébranle la confiance en un monde prévis
 
 Pour relire la contraction, vérifier d’abord les changements de point de vue. Le lecteur doit pouvoir distinguer la thèse exposée, l’objection de Besnier et les espoirs qu’il prête aux utopistes. Si le texte est trop long, raccourcir une illustration avant de supprimer le lien qui lui donne son sens.
 
-**Contrôle du décompte.** L’apostrophe sépare deux mots, le trait d’union les réunit. Dans les deux premières phrases, « pense-t-elle » et « faudrait-il » comptent chacun pour un mot et « l’homme » pour deux. On obtient dix mots. Refaire le calcul par tranches de 50, sans compter la problématique éditoriale ni les repères. Les huit tranches donnent **400 mots**.
+**Contrôle du décompte.** Le rapport HEC de 2009 explicite la convention de cette épreuve. Les espaces, les apostrophes et les traits d’union séparent les mots. Le *t* de liaison est exclu du compte. Ainsi, « l’homme », « pense-t-elle » et « faudrait-il » comptent chacun pour deux mots. Refaire le calcul par tranches de 50, hors problématique éditoriale et repères de décompte. Les huit tranches et les 17 derniers mots donnent **417 mots**.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures. Elle traite de l’automédication et se compose de deux parties indépendantes à rendre sur deux copies distinctes. La chimie dure environ une heure (coefficient 3) et la biologie et physiopathologie humaines, ou BPH, environ trois heures (coefficient 13).
@@ -192,7 +194,7 @@ Le document 1 donne un intervalle de 0,35 à 1,40 g·L⁻¹ chez la femme adulte
 
 #### Solution
 
-**Il est conseillé de limiter les morceaux gras de bœuf** car la graisse de bœuf est riche en triglycérides saturés. La patiente peut choisir des morceaux maigres et varier ses sources de protéines, par exemple avec de la volaille, conformément au document 2.
+**Il est conseillé de limiter les morceaux gras de bœuf** car la graisse de bœuf est riche en acides gras saturés. La patiente peut choisir des morceaux maigres et varier ses sources de protéines, par exemple avec de la volaille, conformément au document 2.
 
 ### Q6.1
 
@@ -301,6 +303,8 @@ Sur le document 5, tracer les flèches dans le sens indiqué.
 
 - **En bleu**. Tube digestif (intestin grêle) → plasma sanguin → foie. La fraction transformée en para-aminophénol selon l’énoncé suit ensuite le trajet foie → plasma sanguin → liquide interstitiel → milieu intracellulaire.
 - **En rouge**. Foie → plasma sanguin → reins → urine. La dernière flèche sort de la case « Reins ».
+
+## 1.3. Risques de la consommation excessive de paracétamol
 
 ### Q1.3.1
 
@@ -427,7 +431,7 @@ Dans la population initiale, les bactéries sensibles (S) sont majoritaires et q
 Population initiale (beaucoup de S, quelques R)
 ├─ Avec antibiotique → les S sont inhibées ou éliminées → les R se multiplient et dominent
 └─ Sans antibiotique → S et R se multiplient
-                     → mélange à dominante S si leur croissance est comparable
+                     → les S restent majoritaires à taux de croissance égaux
 ```
 
 ### Q3.5

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 22-MATJ1NC1 dure quatre heures. La calculatrice est autorisée en mode examen ou, sans mémoire, de type collège. Le candidat choisit trois des quatre exercices. Chaque exercice vaut 7 points et le total est ramené sur 20. Le corrigé couvre les quatre exercices.
@@ -168,7 +170,7 @@ Si deux termes de la suite appartiennent à un intervalle où $f$ est croissante
 
 #### Solution
 
-On calcule $(-1)^3e^{-1}$ pour le premier terme.
+On calcule $(-1)^3e^{-1}$ pour obtenir $u_1$.
 
 $$
 \boxed{u_1=-e^{-1}}
@@ -279,7 +281,7 @@ Comme $f(0)=0$ et que $u_{n+1}\ge -1$ par l’hypothèse de récurrence, $\mathc
 ### Q2.d
 
 > [!INDICATION]
-> Extrayez de l’encadrement le sens de variation de la suite et une borne supérieure commune à tous les termes.
+> Repérez dans l’encadrement un majorant de la suite et l’inégalité qui donne son sens de variation.
 
 #### Solution
 
@@ -373,7 +375,9 @@ $$
 
 On en déduit $x_I=\tfrac32$, puis $z_I=2$ en reportant l’abscisse dans l’équation de $(EHI)$.
 
-La figure de la page 4 place le pignon $EIF$ dans le prolongement de la façade $ABFE$. Le plan de cette façade est dirigé par $\vec i$ et $\vec k$. Il passe par $A$ et a pour équation $y=0$.
+L’égalité des distances et l’équation de $(EHI)$ laissent $y_I$ libre. Comme le suggère la figure de la page 4, on suppose que le pignon $EIF$ est dans le plan de la façade $ABFE$.
+
+Le plan de cette façade est dirigé par $\vec i$ et $\vec k$. Il passe par $A$ et a pour équation $y=0$. On obtient donc $y_I=0$.
 
 $$
 \boxed{I\left(\tfrac32\,;\,0\,;\,2\right)}
@@ -618,5 +622,5 @@ La première est au-dessus du seuil $0{,}1$ et la seconde au-dessous. **Réponse
 
 - Pour une équation du type $f(x)=0$, exercez-vous à établir séparément l’existence par continuité et l’unicité par stricte monotonie. Pour une corde, révisez la position relative du graphe et du segment sur un intervalle de convexité ou de concavité.
 - Pour une suite itérée, relevez l’intervalle sur lequel la fonction est croissante. Vérifiez que l’encadrement se propage, puis utilisez-le pour sélectionner le point fixe compatible avec la limite.
-- En géométrie, une normale et un point déterminent une équation de plan. En substituant les coordonnées d’une droite paramétrée dans cette équation, on obtient le point d’intersection. Une comparaison avec les extrémités vérifie ensuite l’appartenance au segment.
+- En géométrie, une normale et un point déterminent une équation de plan. En y substituant les coordonnées d’un point de la droite, on obtient une équation en $t$. Si elle admet une unique solution, celle-ci donne le paramètre du point d’intersection. Une comparaison avec les extrémités vérifie ensuite l’appartenance au segment.
 - En probabilités, identifiez le conditionnement avant d’écrire un quotient et la réussite avant d’appliquer la loi binomiale. Les Q3, Q6 et Q7 entraînent respectivement au calcul d’une conditionnelle, à l’événement contraire et à un seuil sur le nombre d’essais.

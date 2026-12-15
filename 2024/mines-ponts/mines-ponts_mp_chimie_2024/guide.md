@@ -4,17 +4,17 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve suit l’uranium à travers plusieurs formes chimiques. Ses **19 questions en 1 h 30, sans calculatrice**, se répartissent en cinq études indépendantes :
 
-| Questions | Étude | Notion déterminante |
-|---|---|---|
-| Q1–Q5 | Dioxyde d’uranium cristallisé | Passer de la position des ions à la masse et au volume d’une maille |
-| Q6–Q13 | Obtention du trioxyde et dosage préalable | Lire deux diagrammes potentiel-pH au même pH, puis équilibrer le titrage |
-| Q14–Q17 | Réduction par l’ammoniac | Relier les données de formation, $\Delta_{\mathrm r}G^\circ$ et $K^\circ$ |
-| Q18 | Réduction par le carbone | Distinguer vitesse de perte de masse et perte de masse cumulée |
-| Q19 | Formation du tétrafluorure | Déduire les activités gazeuses d’un rapport de pressions |
+- **Q1–Q5 — Dioxyde d’uranium cristallisé.** Passer de la position des ions à la masse et au volume d’une maille.
+- **Q6–Q13 — Obtention du trioxyde et dosage préalable.** Lire deux diagrammes potentiel-pH au même pH, puis équilibrer le titrage.
+- **Q14–Q17 — Réduction par l’ammoniac.** Relier les données de formation, $\Delta_{\mathrm r}G^\circ$ et $K^\circ$.
+- **Q18 — Réduction par le carbone.** Distinguer vitesse de perte de masse et perte de masse cumulée.
+- **Q19 — Formation du tétrafluorure.** Déduire les activités gazeuses d’un rapport de pressions.
 
 **Gestion du temps.** On peut consacrer 20 minutes à la maille, 30 au dosage et aux diagrammes, 20 à la thermodynamique de la réaction 1, puis 15 aux deux dernières études, en gardant 5 minutes de vérification. La lecture des domaines en Q6 est le passage le plus délicat ; elle ne doit pas empêcher de traiter Q13 ou Q14–Q17. Pour les calculs mentaux, conserver les puissances de dix jusqu’à la dernière ligne.
 
@@ -47,9 +47,11 @@ $$\boxed{M(\mathrm U)\simeq238\,\mathrm{g\,mol^{-1}}}$$
 
 #### Solution
 
-Le réseau cubique à faces centrées place les $\mathrm{U^{4+}}$ aux huit sommets et aux six centres de faces. Le centre du tétraèdre voisin de l’origine a pour coordonnées réduites $(1/4,1/4,1/4)$. Par symétrie, les trois coordonnées de chaque site tétraédrique peuvent prendre indépendamment les valeurs $1/4$ et $3/4$. Chacun de ces sites porte un $\mathrm{O^{2-}}$.
+Le réseau cubique à faces centrées place les $\mathrm{U^{4+}}$ aux huit sommets et aux six centres de faces. Le centre du tétraèdre voisin de l’origine a pour coordonnées réduites $(1/4,1/4,1/4)$.
 
-**Maille en coupes**, vue suivant l’axe $z$ : `U` désigne un cation, `O` un anion, et le point une position vide. Dans chaque carré, $x/a$ va de $0$ à $1$ de gauche à droite et $y/a$ de $0$ à $1$ de bas en haut.
+Par symétrie, les trois coordonnées de chaque site tétraédrique peuvent prendre indépendamment les valeurs $1/4$ et $3/4$. Chacun de ces sites porte un $\mathrm{O^{2-}}$.
+
+Sur la **maille en coupes** vue suivant l’axe $z$, `U` désigne un cation, `O` un anion et le point une position vide. Dans chaque carré, $x/a$ croît de gauche à droite et $y/a$ de bas en haut. Les deux coordonnées vont de 0 à 1.
 
 ```text
 z/a = 0 ou 1       z/a = 1/4 ou 3/4       z/a = 1/2
@@ -150,18 +152,16 @@ Dans $\mathrm{UO_2^{2+}}$, les deux oxygènes comptent pour $-4$ au total : l’
 
 À gauche du diagramme, quand le potentiel diminue, les formes dissoutes se succèdent du degré le plus oxydé au plus réduit, jusqu’au métal. Vers la droite, l’augmentation de l’activité des hydroxydes peut faire apparaître un précipité. Ces deux lectures donnent :
 
-| Degré d’oxydation | Domaine en milieu acide | Domaine solide correspondant |
-|---|---|---|
-| $+\mathrm{VI}$ | **A** : $\mathrm{UO_2^{2+}}$ | **B** : $\mathrm{UO_2(OH)_2}$ |
-| $+\mathrm{IV}$ | **C** : $\mathrm{U^{4+}}$ | **D** : $\mathrm{U(OH)_4}$ |
-| $+\mathrm{III}$ | **E** : $\mathrm{U^{3+}}$ | Pas de domaine de $\mathrm{U(OH)_3}$ |
-| $0$ | **F** : $\mathrm U$ métallique aux plus bas potentiels | Le métal lui-même |
+- Au degré $+\mathrm{VI}$, **A** correspond à $\mathrm{UO_2^{2+}}$ en milieu acide et **B** à $\mathrm{UO_2(OH)_2}$ solide.
+- Au degré $+\mathrm{IV}$, **C** correspond à $\mathrm{U^{4+}}$ en milieu acide et **D** à $\mathrm{U(OH)_4}$ solide.
+- Au degré $+\mathrm{III}$, **E** correspond à $\mathrm{U^{3+}}$ en milieu acide.
+- Au degré $0$, **F** correspond à $\mathrm U$ métallique, aux potentiels les plus bas.
 
 **Pourquoi sept espèces pour six domaines ?** À activité unité de $\mathrm{U^{3+}}$, la précipitation de $\mathrm{U(OH)_3}$ demanderait un pH de $14-19/3$, soit environ $7{,}7$. Or le domaine E se ferme auparavant. On peut le vérifier : au contact de $\mathrm{U(OH)_4}$, son produit de solubilité impose $a_{\mathrm{U^{4+}}}=10^{7-4\mathrm{pH}}$. La frontière IV/III a alors pour équation :
 
 $$E/\mathrm V=-0{,}60+0{,}06(7-4\,\mathrm{pH}).$$
 
-Elle rejoint la frontière III/métal, de potentiel $-1{,}8\,\mathrm V$, dès $\mathrm{pH}\simeq6{,}8$. Il ne faut donc pas attribuer artificiellement une lettre à l’hydroxyde d’uranium(III).
+Elle rejoint la frontière III/métal, de potentiel $-1{,}8\,\mathrm V$, dès $\mathrm{pH}\simeq6{,}8$. À partir de ce point, la figure 2 montre une frontière directe entre D et F jusqu’à $\mathrm{pH}=14$. Aucun domaine de l’hydroxyde d’uranium(III) ne s’intercale.
 
 ### Q7
 > [!INDICATION]
@@ -203,10 +203,8 @@ Avec une activité unité pour l’uranyle, $K_s=a_{\mathrm{OH^-}}^2$. À la fro
 
 En général, avec $m$ hydroxydes ainsi libérés, $\mathrm{pOH}=pK_s/m$. On passe au pH en retranchant le pOH à $pK_e=14$ :
 
-| Frontière | $pK_s$ | $m$ | pOH | pH |
-|---|---:|---:|---:|---:|
-| A/B | 24 | 2 | 12 | **2** |
-| C/D | 49 | 4 | 12,25 | **1,75** |
+- Pour **A/B**, $pK_s=24$ et $m=2$. Le pOH vaut $12$ et le **pH vaut 2**.
+- Pour **C/D**, $pK_s=49$ et $m=4$. Le pOH vaut $12{,}25$ et le **pH vaut 1,75**.
 
 Les deux frontières sont donc proches sur l’axe horizontal, mais ne coïncident pas.
 
@@ -299,10 +297,10 @@ Les quatre questions utilisent la même équation, avec trois moles de trioxyde 
 
 Pour la réaction des trois $\mathrm{UO_3}$ avec deux $\mathrm{NH_3}$, les produits sont trois $\mathrm{UO_2}$, un $\mathrm{N_2}$ et trois $\mathrm{H_2O}$ gazeuses. La loi de Hess est une somme « produits moins réactifs » :
 
-| Contribution | Calcul à partir des enthalpies de formation ($\mathrm{kJ\,mol^{-1}}$) |
-|---|---:|
-| Produits | $3(-1100)+0+3(-240)=-4020$ |
-| Réactifs | $3(-1200)+2(-47)=-3694$ |
+Les sommes pondérées des enthalpies de formation, en $\mathrm{kJ\,mol^{-1}}$, sont les suivantes.
+
+- Pour les **produits**, $3(-1100)+0+3(-240)=-4020$.
+- Pour les **réactifs**, $3(-1200)+2(-47)=-3694$.
 
 Par différence :
 
@@ -366,7 +364,9 @@ Les termes enthalpique et entropique contribuent donc ici tous deux à rendre l�
 
 $$\ln K_1^\circ=-\frac{\Delta_{\mathrm r}G_1^\circ}{RT}.$$
 
-Avec le $R$ de l’annexe, $RT$ vaut $7{,}2\,\mathrm{kJ\,mol^{-1}}$. Le quotient $614/7{,}2$ est voisin de $85$ ; c’est **le logarithme népérien**, non la constante. Pour passer au logarithme décimal, on divise par $\ln 10$, soit environ $2{,}3$. Ainsi :
+Avec le $R$ de l’annexe, $RT$ vaut $7{,}2\,\mathrm{kJ\,mol^{-1}}$. Le quotient $614/7{,}2$ donne un **logarithme népérien** voisin de $85$.
+
+On divise par $\ln 10$, soit environ $2{,}3$, pour obtenir le logarithme décimal. On en déduit la constante.
 
 $$\boxed{K_1^\circ(900\,\mathrm K)\simeq10^{37}}$$
 
@@ -385,11 +385,13 @@ La thermogravimétrie suit la masse de ce qui **reste** dans l’échantillon. I
 
 #### Solution
 
-Lors de la première étape, à $440\,^\circ\mathrm C$, le carbone participe à la transformation du trioxyde en $\mathrm{U_3O_8}$. Le départ de $\mathrm{CO_2}$ se traduit par une perte de $2{,}3\,\%$ dans le mélange broyé. La seconde étape, à $590\,^\circ\mathrm C$, forme $\mathrm{UO_2}$ à partir de $\mathrm{U_3O_8}$ ; la perte associée est de $4{,}7\,\%$. Le rapport des deux pertes est cohérent : pour trois uranium, la seconde équation libère une mole de $\mathrm{CO_2}$, contre une demi-mole pour la première.
+Lors de la première étape, à $440\,^\circ\mathrm C$, le carbone participe à la transformation du trioxyde en $\mathrm{U_3O_8}$. Le départ de $\mathrm{CO_2}$ se traduit par une perte de $2{,}3\,\%$ dans le mélange broyé.
 
-**C’est le signal à $590\,^\circ\mathrm C$ qu’il faut comparer entre les deux essais.** Un pic de vitesse plus intense en valeur absolue indique un départ de gaz plus rapide ; une marche de masse plus grande indique un avancement plus important de cette étape. Il ne faut pas attribuer au dioxyde toute la perte du mélange non broyé, pour lequel un autre pic est signalé à $550\,^\circ\mathrm C$ sans attribution dans le texte.
+La seconde étape, à $590\,^\circ\mathrm C$, forme $\mathrm{UO_2}$ à partir de $\mathrm{U_3O_8}$. La perte associée est de $4{,}7\,\%$. Pour trois atomes d’uranium, cette étape libère deux fois plus de $\mathrm{CO_2}$ que la première, ce qui concorde avec le rapport des pertes de masse.
 
-**L’effet favorable du broyage s’interprète par la cinétique de contact.** La fragmentation et le mélange des grains augmentent l’aire d’interface oxyde-carbone et peuvent raccourcir les distances de diffusion. La transformation en dioxyde est ainsi facilitée pendant la chauffe, sans modification de la constante thermodynamique. La marche du mélange non broyé n’étant pas chiffrable sur l’extraction fournie, on ne peut en tirer ni un rapport de conversions ni un gain numérique de rendement.
+Sur la figure 3, on compare les pics à $590\,^\circ\mathrm C$ sur les courbes en trait plein, à l’aide des axes de droite. Leur amplitude est d’environ $0{,}30\,\%\,\mathrm{min^{-1}}$ avec broyage et $0{,}09\,\%\,\mathrm{min^{-1}}$ sans broyage. Le pic à $550\,^\circ\mathrm C$ du mélange non broyé est un signal distinct, sans attribution dans l’énoncé.
+
+**Le broyage accélère donc la formation du dioxyde pendant la chauffe.** La fragmentation et le mélange des grains augmentent l’aire d’interface oxyde-carbone et peuvent raccourcir les distances de diffusion. Cela explique un effet sur la vitesse, à constante thermodynamique fixée pour une température donnée.
 
 ## Partie V — Obtention du tétrafluorure d’uranium
 

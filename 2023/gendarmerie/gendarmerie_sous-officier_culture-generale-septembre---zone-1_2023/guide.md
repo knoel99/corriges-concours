@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de composition du concours externe dure **3 heures**. Son coefficient est **7** et une note inférieure à **6/20** est éliminatoire. La feuille donne les consignes puis un sujet unique, « l’environnement est-il en danger ? ». Le candidat doit exposer son point de vue dans un devoir argumenté, structuré en introduction, parties et conclusion. La maîtrise du français est évaluée et la longueur de la copie est laissée à son appréciation.
@@ -135,7 +137,7 @@ L’environnement est donc en danger. Le réchauffement, les pollutions et la di
 > Une tempête ou un incendie isolé illustre une situation locale. L’attribution du réchauffement mondial repose sur des observations et des analyses à une autre échelle. Gardez cette différence à l’esprit en reliant une amorce concrète au diagnostic général.
 
 > [!PIEGE]
-> Une liste de mesures laisse la question de leur efficacité ouverte. Pour chaque action retenue, précisez le risque visé, le mécanisme d’action et une condition de réussite. L’efficacité d’une rénovation, par exemple, s’apprécie à partir des économies d’énergie réalisées et de l’accès effectif des ménages aux travaux.
+> Une liste de mesures laisse la question de leur efficacité ouverte. Pour chaque action retenue, précisez le risque visé, le mécanisme d’action et une condition de réussite. L’efficacité d’une aide à la rénovation, par exemple, s’apprécie à partir des économies d’énergie réalisées et de l’accès effectif des ménages aux travaux.
 
 ## Bilan
 

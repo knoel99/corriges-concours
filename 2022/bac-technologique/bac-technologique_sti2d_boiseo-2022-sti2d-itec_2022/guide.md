@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le complexe aquatique Boiséo, à La Broque, doit offrir un accès de proximité à l’apprentissage de la natation tout en maîtrisant son fonctionnement et sa consommation d’énergie. L’épreuve du 12 mai 2022 dure quatre heures. La partie commune compte pour 12 points et la partie spécifique ITEC pour 8 points.
@@ -92,22 +94,22 @@ Le parcours s’étudie du parking jusqu’aux bassins. À l’échelle $1/n$, u
 
 #### Solution
 
-La signalisation **horizontale** est matérialisée par un **pictogramme de fauteuil roulant peint au sol** sur chaque place adaptée. La signalisation **verticale** est assurée par le **panneau sur support** indiqué au bord des places sur le plan.
+La signalisation **horizontale** est matérialisée par un **pictogramme de fauteuil roulant peint au sol** sur chaque place adaptée. La signalisation **verticale** est assurée par un **panneau d’interdiction d’arrêt et de stationnement** complété par un **panonceau portant le pictogramme du fauteuil roulant**.
 
 ### Q2.2
 
 > [!INDICATION]
-> Identifiez le nombre de places pour les véhicules légers. Relevez dans le DT3 le taux minimal et la règle d’arrondi.
+> Repérez les places prévues pour le public. Relevez dans le DT3 le taux minimal et la règle d’arrondi.
 
 #### Solution
 
-D’après le DT3, les places adaptées représentent au moins 2 % des places de stationnement pour les véhicules légers du public. Le minimum s’obtient en arrondissant à l’entier supérieur.
+D’après le DT3, les places adaptées représentent au moins 2 % du nombre total de places de stationnement prévues pour le public. Le minimum s’obtient en arrondissant à l’entier supérieur.
 
 $$
-N_{\min}=\left\lceil 0{,}02 N_{\mathrm{VL}}\right\rceil
+N_{\min}=\left\lceil 0{,}02 N_{\mathrm{public}}\right\rceil
 $$
 
-Le produit $0{,}02\times120$ donne 2,4 avant arrondi.
+Pour les 120 places de véhicules légers, le produit $0{,}02\times120$ donne 2,4 avant arrondi. Même en incluant les 3 places de bus et les 8 emplacements pour motos, on obtient $0{,}02\times131=2{,}62$, soit le même minimum après arrondi.
 
 $$
 \boxed{N_{\min}=3}
@@ -129,19 +131,19 @@ $$
 Une place adaptée mesure environ **29 mm de long et 19,5 mm de large sur le plan** du DT3 à son format d’origine. À l’échelle 1:180, chaque dimension réelle est obtenue en multipliant la mesure sur le plan par 180.
 
 $$
-L_{\mathrm{réelle}}=180L_{\mathrm{plan}}
+L_{\text{réelle}}=180L_{\mathrm{plan}}
 $$
 
 $$
-\boxed{L_{\mathrm{réelle}}\simeq 5{,}2\ \mathrm{m}}
+\boxed{L_{\text{réelle}}\simeq 5{,}2\ \mathrm{m}}
 $$
 
 $$
-\ell_{\mathrm{réelle}}=180\ell_{\mathrm{plan}}
+\ell_{\text{réelle}}=180\ell_{\mathrm{plan}}
 $$
 
 $$
-\boxed{\ell_{\mathrm{réelle}}\simeq 3{,}5\ \mathrm{m}}
+\boxed{\ell_{\text{réelle}}\simeq 3{,}5\ \mathrm{m}}
 $$
 
 Par exemple, en convertissant dès le départ la largeur sur le plan en mètres, on obtient $180\times 0{,}0195\ \mathrm{m}$, soit 3,51 m avant arrondi.
@@ -386,7 +388,7 @@ SED ─┘    │
 ED  ─┐    │     [&]── ALARME
      [&]──┘     │
 SSD ─┘          │
-AA ──[NON]──────┘
+AA ──[1]◺───────┘
 ```
 
 Sur le schéma à rendre, l’inverseur NON est le bloc marqué « 1 » muni du symbole de complémentation en sortie.
@@ -699,7 +701,7 @@ Le DTS1 fixe la **durée maximale d’entrée dans l’eau à 5 s** et la **vale
 
 #### Solution
 
-Le DTS2 donne la durée totale jusqu’au retour de la vitesse à zéro. Le DTS3 donne le plus grand écart de l’accélération horizontale de la PMR par rapport à zéro.
+Le DTS2 donne la durée totale jusqu’au retour de la vitesse à zéro. Sur le DTS3, on relève le plus grand écart de l’accélération horizontale de la PMR par rapport à zéro. **La vérification du balancement se limite aux 4,6 s représentées**, y compris pour les tests 2 et 3 qui durent plus longtemps.
 
 | Critère du DRS2 | Test 1 | Test 2 | Test 3 |
 | --- | --- | --- | --- |
@@ -709,7 +711,7 @@ Le DTS2 donne la durée totale jusqu’au retour de la vitesse à zéro. Le DTS3
 Le **test 2** est le seul à valider les deux critères à partir des courbes fournies. Sa phase d’accélération dure **1,0 s** et se termine à 0,033 m·s⁻¹.
 
 $$
-a_{\mathrm{tige}}=\frac{v_{\mathrm{palier}}-v_{\mathrm{départ}}}{\Delta t}
+a_{\mathrm{tige}}=\frac{v_{\mathrm{palier}}-v_{\text{départ}}}{\Delta t}
 $$
 
 $$
@@ -730,9 +732,11 @@ La phase descendante, de 4 à 5 s, donne une pente négative et correspond à un
 
 La construction donne une **course utile d’environ 250 mm**, compatible en amplitude avec la course nominale de 650 mm relevée en QB.1. La consigne du test 2 atteint une **vitesse de palier de 33 mm·s⁻¹** et une **accélération initiale de la tige de 0,033 m·s⁻²**.
 
-L’aire sous la courbe de vitesse de ce test correspond à $0{,}033(3+0{,}5+0{,}5)\ \mathrm{m}$, soit **132 mm** de déplacement de tige. Le test valide les deux critères du DRS2 pour la phase simulée, sur un déplacement inférieur à la course géométrique de 250 mm.
+L’aire sous la courbe de vitesse de ce test correspond à $0{,}033(3+0{,}5+0{,}5)\ \mathrm{m}$, soit **132 mm** de déplacement de tige. Le test 2 respecte la durée imposée et le seuil de balancement sur l’intervalle observé. Il ne couvre qu’une partie des 250 mm de course utile.
 
-Sur les 5 s du test 2, la vitesse est au palier pendant 3 s et les deux rampes de 1 s valent ensemble 1 s à vitesse de palier. Pour parcourir 250 mm au plafond de 33 mm·s⁻¹, il faudrait au minimum environ 7,6 s. Le test valide la phase simulée. Pour étendre le résultat à tout le débattement, il faudrait préciser la phase couverte.
+Sur les 5 s du test 2, la vitesse est au palier pendant 3 s et les deux rampes de 1 s valent ensemble 1 s à vitesse de palier. Pour parcourir 250 mm au plafond de 33 mm·s⁻¹, il faudrait au minimum environ 7,6 s. Si les 5 s s’appliquent à tout le débattement, les exigences de durée et de vitesse sont donc incompatibles.
+
+La vitesse de 33 mm·s⁻¹ est une **consigne de simulation**. Sur la plage de charge du DTS5, le vérin de 8 000 N retenu en QB.1 ne fournit qu’environ 5 à 7 mm·s⁻¹. Il ne peut donc pas suivre cette consigne dans les conditions indiquées.
 
 ## Partie B — Comment diagnostiquer l’efficience de la chaine de puissance de l’appareil ?
 
@@ -757,9 +761,13 @@ La référence EWELLIX MAX30-A 650 930 A25100-516 se lit à l’aide du DTS4. Le
 
 #### Solution
 
-Pour l’extraction en poussée, utiliser l’abaque de charge statique du DTS5 correspondant à $S=2$. Sur la courbe noire du modèle de 8 000 N, à 650 mm de course, on lit **$F_e\simeq 4\,000\ \mathrm{N}$**. Cette valeur reportée sur les courbes noires de courant et de vitesse donne **$I\simeq 2{,}6\ \mathrm{A}$** et **$V\simeq 6{,}0\times10^{-3}\ \mathrm{m\cdot s^{-1}}$**.
+Le facteur de sécurité est défini par $S=F/F_e$. Avec $S=2$ et une charge nominale de 8 000 N, on obtient
 
-La formule imprimée $S=F_e/F$ donnerait 16 000 N, hors des courbes. La suite utilise le point de fonctionnement lu sur l’abaque de poussée.
+$$
+\boxed{F_e=\frac{F}{S}=4\,000\ \mathrm{N}}
+$$
+
+L’abaque de poussée du DTS5 pour $S=2$ confirme cette valeur à 650 mm de course sur la courbe noire du modèle de 8 000 N. Cette valeur reportée sur les courbes noires de courant et de vitesse donne **$I\simeq 2{,}6\ \mathrm{A}$** et **$V\simeq 6{,}0\times10^{-3}\ \mathrm{m\cdot s^{-1}}$**.
 
 Sur les abaques de vitesse et de courant, partez de $F_e$ sur l’axe horizontal. Montez jusqu’au trait noir et reportez la hauteur sur l’axe vertical. Les 6 mm·s⁻¹ lus deviennent 0,006 m·s⁻¹. Les valeurs et les rendements qui en découlent sont approximatifs, car ce sont des lectures graphiques.
 
@@ -798,15 +806,15 @@ $$
 Le rendement du vérin est le rapport de la puissance utile à la puissance absorbée. Les rendements en série du variateur, du vérin et du bras se multiplient.
 
 $$
-\eta_{\mathrm{vérin}}=\frac{P_u}{P_{\mathrm{abs}}}
+\eta_{\text{vérin}}=\frac{P_u}{P_{\mathrm{abs}}}
 $$
 
 $$
-\boxed{\eta_{\mathrm{vérin}}\simeq 38\ \%}
+\boxed{\eta_{\text{vérin}}\simeq 38\ \%}
 $$
 
 $$
-\eta_g=\eta_1\,\eta_{\mathrm{vérin}}\,\eta_2
+\eta_g=\eta_1\,\eta_{\text{vérin}}\,\eta_2
 $$
 
 $$
@@ -870,9 +878,9 @@ $$
 
 #### Solution
 
-La géométrie intervient par le moment quadratique $I_{Gz}$ et la distance $v=h/2$ à la fibre extrême. À moment fléchissant fixé, la contrainte maximale diminue lorsque $W_f=I_{Gz}/v$ augmente. Pour la même aire de matière de 685 mm², le **tube rectangulaire creux de 40 mm de large et 80 mm de haut** est le meilleur. Sa section a le plus grand module de flexion du DTS9, **13 963 mm³**. Ses dimensions intérieures de 34 mm sur 74 mm donnent une paroi de 3 mm.
+La géométrie intervient par le moment quadratique $I_{Gz}$ et la distance $v=h/2$ à la fibre extrême. À moment fléchissant fixé, la contrainte maximale diminue lorsque $W_f=I_{Gz}/v$ augmente. Parmi les sections d’aire voisine de 685 mm² du DTS9, le **tube rectangulaire creux de 40 mm de large et 80 mm de haut** est le meilleur. Sa section a le plus grand module de flexion du DTS9, **13 963 mm³**. Ses dimensions intérieures de 34 mm sur 74 mm donnent une paroi de 3 mm.
 
-Le même volume de matière par unité de longueur signifie aussi la même masse linéique à matériau fixé. Une section creuse et haute place davantage de matière loin de l’axe neutre.
+Les cotes du tube donnent une aire de métal de $40\times80-34\times74=684\ \mathrm{mm^2}$. Les sections du tableau ont donc, à matériau fixé, des masses linéiques voisines. Une section creuse et haute place davantage de matière loin de l’axe neutre.
 
 ### QC.4
 
@@ -884,7 +892,7 @@ Le même volume de matière par unité de longueur signifie aussi la même masse
 
 #### Solution
 
-Une ligne d’équi-performance vérifie $E=M^2\rho^2$. Sur le diagramme logarithmique DRS3, prendre le point de départ à 1 GPa sur le repère de densité $10^3\ \mathrm{kg\cdot m^{-3}}$. Tracer la droite de pente 2, qui passe aussi par **4 GPa à $2\times10^3\ \mathrm{kg\cdot m^{-3}}$**. La région d’investigation se situe **au-dessus de la droite** car, à masse volumique fixée, un module d’Young plus élevé accroît $M$. On y repère des candidats parmi les **métaux et alliages** et les **composites**.
+Une ligne d’équi-performance vérifie $E=M^2\rho^2$. Sur le diagramme logarithmique DRS3, prendre le point de départ à 1 GPa au repère de masse volumique $10^3\ \mathrm{kg\cdot m^{-3}}$. Tracer la droite de pente 2, qui passe aussi par **4 GPa à $2\times10^3\ \mathrm{kg\cdot m^{-3}}$**. La région d’investigation se situe **au-dessus de la droite** car, à masse volumique fixée, un module d’Young plus élevé accroît $M$. Dans cette région, seuls les domaines en gris foncé du DRS3 représentent les candidats encore en lice. Ils appartiennent aux familles des **métaux et alliages** et des **composites**.
 
 Pour tracer la droite sur le quadrillage du DRS3, on peut s’appuyer sur la relation suivante à partir du point de référence $(\rho_{\mathrm{ref}},E_{\mathrm{ref}})$.
 

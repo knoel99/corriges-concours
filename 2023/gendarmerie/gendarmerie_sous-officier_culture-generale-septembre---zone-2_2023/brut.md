@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : À quelles conditions la mobilisation pour les Jeux de Paris 2024 peut-elle produire des bénéfices durables et partagés, à la mesure des ressources engagées ?
 
 Le 13 septembre 2017, à Lima, le Comité international olympique a désigné Paris pour accueillir les Jeux d’été de 2024, un siècle après ceux de 1924. À l’approche de la compétition, la réussite sportive et l’image de la France sont en jeu, de même que la sécurité du public, les finances et le cadre de vie des habitants. Les opportunités tiennent aux possibilités qu’ouvre cette concentration de moyens et d’attention, qu’il s’agisse de soutenir l’activité, d’améliorer la desserte d’un quartier ou d’élargir l’accès à la pratique sportive. Leur réalisation dépend de décisions prises dès les préparatifs.
@@ -12,7 +14,7 @@ Le 13 septembre 2017, à Lima, le Comité international olympique a désigné Pa
 
 * * *
 
-L’attribution des Jeux donne à la France l’occasion de faire connaître un territoire et ses savoir-faire à une audience internationale. La cérémonie d’ouverture prévue sur la Seine associerait l’accueil des délégations à un paysage urbain familier aux téléspectateurs du monde entier. L’intérêt de cette exposition tient à ce qu’elle peut susciter des visites et des échanges après les épreuves. D’autres villes peuvent en bénéficier. La décision prise en juillet 2022 d’utiliser le Centre national de tir sportif de Châteauroux associe à l’événement un territoire situé hors de la région parisienne, en s’appuyant sur un équipement déjà en service.
+L’attribution des Jeux donne à la France l’occasion de faire connaître un territoire et ses savoir-faire à une audience internationale. La cérémonie d’ouverture prévue sur la Seine associerait l’accueil des délégations à un paysage urbain familier aux téléspectateurs du monde entier. L’intérêt de cette exposition tient à ce qu’elle peut susciter des visites et des échanges après les épreuves. D’autres villes peuvent en bénéficier. En juillet 2022, le comité d’organisation a retenu le Centre national de tir sportif de Châteauroux. Ce choix, validé en septembre par le Comité international olympique, associe à l’événement un territoire situé hors de la région parisienne en s’appuyant sur un équipement déjà en service.
 
 Les préparatifs créent des débouchés pour les entreprises du bâtiment, puis l’accueil des participants et du public devrait soutenir l’activité de l’hôtellerie et des métiers de l’événementiel. La portée du gain local dépendra notamment de l’accès des petites entreprises aux marchés et de la possibilité pour les salariés de valoriser ensuite les compétences acquises. Une partie des visiteurs habituels pourrait aussi reporter son séjour devant l’affluence attendue. Pour apprécier le surcroît d’activité dans l’hôtellerie, il faudrait donc comparer les nuitées de l’été olympique à celles que Paris aurait accueillies au cours d’un été ordinaire.
 

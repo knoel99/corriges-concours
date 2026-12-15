@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Déformations élastiques » comporte 29 questions en trois parties, pour 3 heures sans calculatrice. La première partie étudie la loi de Hooke, des masses couplées et une tige en rotation. La deuxième relie le module d’élasticité à l’énergie de confinement d’un électron. La troisième déduit les fluctuations de position d’un ressort de la loi de Boltzmann.
 
-On note $\lambda=1/k$ la souplesse d’un ressort et $\gamma_i\geq 0$ le coefficient de frottement visqueux de la masse $m_i$.
+On note $\sigma=1/k$ la souplesse d’un ressort et $\lambda_i\geq 0$ le coefficient de frottement visqueux de la masse $m_i$.
 
 ## Partie I — Ressorts et loi de Hooke
 
@@ -17,20 +19,23 @@ On note $\lambda=1/k$ la souplesse d’un ressort et $\gamma_i\geq 0$ le coeffic
 ### Q1
 #### Solution
 
-Puisque $\overrightarrow{OM}=\ell\vec u$ et que $\vec u$ est unitaire, $\vec u\cdot\mathrm d\overrightarrow{OM}=\mathrm d\ell$. Le travail élémentaire de la traction appliquée $\vec T$ est une différentielle exacte :
-$$\delta W_{\mathrm{appl}}=k(\ell-\ell_0)\,\mathrm d\ell=\mathrm d\!\left[\frac{k}{2}(\ell-\ell_0)^2\right].$$
+Puisque $\overrightarrow{OM}=\ell\vec u$ et que $\vec u$ est unitaire, $\vec u\cdot\mathrm d\overrightarrow{OM}=\mathrm d\ell$. La force du sujet est $\vec T=-T\vec u$, avec $T=k(\ell-\ell_0)$. Elle fournit le travail élémentaire
+$$
+\begin{aligned}
+\delta W&=-T\,\mathrm d\ell\\
+&=-\mathrm d\!\left[\frac{k}{2}(\ell-\ell_0)^2\right].
+\end{aligned}
+$$
 
-La traction et la force de rappel opposée sont donc conservatives. **L’énergie élastique stockée**, dont dérive la force de rappel du ressort sur son extrémité, vaut, en prenant zéro à vide :
-$$\boxed{E_p(T,\lambda)=\frac{\lambda T^2}{2}}$$
-
-Si l’on désigne littéralement par force étudiée la traction *extérieure* $+\vec T$, son potentiel est au contraire $-\lambda T^2/2$ : son travail augmente l’énergie stockée.
+La force est donc conservative. En prenant l’énergie potentielle nulle à vide et en utilisant $\ell-\ell_0=\sigma T$, on obtient
+$$\boxed{E_p(T,\sigma)=\frac{\sigma T^2}{2}}$$
 
 ### Q2
 #### Solution
 
-Avec $M$ à droite de $P$, l’allongement algébrique est $e=x_1-x_2-\ell_0$. Les forces élastiques sur les deux masses sont opposées. La projection du principe fondamental de la dynamique sur $(Ox)$ donne :
-$$\boxed{m_1\ddot x_1=-ke-\gamma_1\dot x_1}$$
-$$\boxed{m_2\ddot x_2=+ke-\gamma_2\dot x_2}$$
+Avec $M$ à droite de $P$, l’allongement algébrique est $e=x_1-x_2-\ell_0$. Les forces élastiques sur les deux masses sont opposées. Le poids et la réaction normale de l’axe ont une projection nulle sur $(Ox)$. Dans le référentiel galiléen $(R)$, la projection du principe fondamental de la dynamique donne
+$$\boxed{m_1\ddot x_1=-ke-\lambda_1\dot x_1}$$
+$$\boxed{m_2\ddot x_2=+ke-\lambda_2\dot x_2}$$
 
 ### Q3
 #### Solution
@@ -43,7 +48,7 @@ Les $x_{0i}$ décrivent une configuration d’équilibre. Seule la distance est 
 ### Q4
 #### Solution
 
-Posons $D_i=m_i\mu^2+\gamma_i\mu+k$. Les amplitudes vérifient
+Posons $D_i=m_i\mu^2+\lambda_i\mu+k$. Les amplitudes vérifient
 $$
 \begin{pmatrix}
 D_1&-k\\
@@ -54,7 +59,7 @@ D_1&-k\\
 $$
 
 Pour une solution non nulle, le déterminant doit s’annuler :
-$$\boxed{(m_1\mu^2+\gamma_1\mu+k)(m_2\mu^2+\gamma_2\mu+k)-k^2=0}$$
+$$\boxed{(m_1\mu^2+\lambda_1\mu+k)(m_2\mu^2+\lambda_2\mu+k)-k^2=0}$$
 
 Ce polynôme est de degré quatre et son terme constant est nul.
 
@@ -63,7 +68,7 @@ Ce polynôme est de degré quatre et son terme constant est nul.
 
 Pour deux masses égales sans frottement, l’équation devient $m\mu^2(m\mu^2+2k)=0$. Il existe deux modes physiquement distincts :
 
-- **Translation sans déformation** : $\mu=0$ est racine double et $a_2/a_1=1$. L’exponentielle constante donne un déplacement commun statique ; plus généralement, les deux masses peuvent avoir une même vitesse constante, le ressort gardant sa longueur à vide.
+- **Translation sans déformation** : $\mu=0$ est racine double et $a_2/a_1=1$. L’exponentielle constante donne un déplacement commun statique. L’addition des équations de Q2 donne $\ddot x_1+\ddot x_2=0$. Dans ce mode, les deux masses peuvent donc aussi avoir une même vitesse constante, le ressort gardant sa longueur à vide.
 - **Oscillation interne** : $\mu=\pm\mathrm j\sqrt{2k/m}$ et $a_2/a_1=-1$. Les deux racines conjuguées décrivent le même mode réel : les masses oscillent en opposition de phase, avec la même amplitude, autour d’un centre de masse fixe dans ce mode.
 
 ### I.B — Association de ressorts
@@ -75,11 +80,13 @@ Orientons l’axe de $P$ vers $M$. Les tensions algébriques sont
 $$T_1=k_1(x_A-x_P-\ell_{01}),$$
 $$T_2=k_2(x_M-x_A-\ell_{02}).$$
 
-Sur $P$, le premier ressort exerce $+T_1\vec e_x$ ; sur $A$, il exerce $-T_1\vec e_x$. Le second exerce $+T_2\vec e_x$ sur $A$ et $-T_2\vec e_x$ sur $M$. Le point $A$ étant de masse négligeable, $T_1=T_2=T$. En additionnant les longueurs :
-$$x_M-x_P=\ell_{01}+\ell_{02}+(\lambda_1+\lambda_2)T.$$
+Sur $A$, les deux ressorts exercent respectivement $-T_1\vec e_x$ et $+T_2\vec e_x$. Aux extrémités gauche et droite, ils exercent respectivement $+T_1\vec e_x$ et $-T_2\vec e_x$.
+
+Le point $A$ étant de masse négligeable, $T_1=T_2=T$. En additionnant les longueurs :
+$$x_M-x_P=\ell_{01}+\ell_{02}+(\sigma_1+\sigma_2)T.$$
 
 C’est la loi d’un ressort de caractéristiques
-$$\boxed{\lambda=\lambda_1+\lambda_2}$$
+$$\boxed{\sigma=\sigma_1+\sigma_2}$$
 $$\boxed{\ell_0=\ell_{01}+\ell_{02}}$$
 
 ### Q7
@@ -99,7 +106,7 @@ $$\boxed{k_{\mathrm{eq}}=k_1+k_2}$$
 ### Q8
 #### Solution
 
-Pour un conducteur homogène de conductivité $\sigma$, la conductance est $G=\sigma s/L$ et la résistance est $R=L/(\sigma s)$. **La raideur est l’analogue de la conductance, la souplesse celui de la résistance.** Les lois d’association sont les mêmes.
+Pour un conducteur homogène de conductivité $\sigma_{\mathrm{el}}$, la conductance est $G=\sigma_{\mathrm{el}} s/L$ et la résistance est $R=L/(\sigma_{\mathrm{el}} s)$. **La raideur est l’analogue de la conductance, la souplesse celui de la résistance.** Les lois d’association sont les mêmes.
 
 Comme $E=kL/s$, le module d’élasticité a la dimension d’une force par unité de surface :
 $$\boxed{[E]=\mathsf M\,\mathsf L^{-1}\mathsf T^{-2}}$$
@@ -115,7 +122,7 @@ La masse linéique dans l’état au repos vaut $M/L$. Ainsi,
 $$\boxed{\mathrm dM=\frac{M}{L}\,\mathrm dr}$$
 
 La relation (1) appliquée à la tranche de longueur initiale $\mathrm dr$ donne une raideur $Es/\mathrm dr$, soit une souplesse
-$$\boxed{\mathrm d\lambda=\frac{\mathrm dr}{Es}}$$
+$$\boxed{\mathrm d\sigma=\frac{\mathrm dr}{Es}}$$
 
 ### Q10
 #### Solution
@@ -128,22 +135,20 @@ La force exercée sur la partie intérieure est $T(r)\vec e_r$, orientée vers l
 ### Q11
 #### Solution
 
-La tranche est immobile dans le référentiel tournant. La différence des tensions compense la force centrifuge dirigée vers l’extérieur :
+La tranche est immobile dans le référentiel tournant à vitesse angulaire constante. La force d’inertie de Coriolis est nulle. La résultante radiale des forces de contact est $T(r+\mathrm dr)-T(r)$. En y ajoutant la force centrifuge, dirigée vers l’extérieur, le bilan donne au premier ordre en $\mathrm dr$
 $$T'(r)\,\mathrm dr+\frac{M}{L}\,\mathrm dr\,\omega_0^2\big[r+\xi(r)\big]=0.$$
 
 Posons
-$$\boxed{\eta=\frac{M\omega_0^2}{EsL}}$$
+$$\boxed{\chi=\frac{M\omega_0^2}{EsL}}$$
 
-Avec le rayon déformé, le bilan donne $\xi''=-\eta(r+\xi)$. La forme demandée s’obtient **au premier ordre en petite déformation**, en remplaçant le rayon par $r$ dans la charge centrifuge :
-$$\boxed{\xi''(r)\simeq-\eta r}$$
-
-Le coefficient signé de $r$ est donc négatif.
+Avec le rayon déformé, le bilan donne $\xi''=-\chi(r+\xi)$. Pour une faible déformation relative, $|\xi'|\ll1$. Comme $\xi(0)=0$, on en déduit $|\xi(r)|\ll r$ pour $r>0$. On obtient alors l’équation demandée en évaluant la force centrifuge au rayon non déformé :
+$$\boxed{\xi''(r)\simeq-\chi r}$$
 
 ### Q12
 #### Solution
 
-L’attache est fixe, donc $\xi(0)=0$. L’extrémité libre n’est soumise à aucune traction, donc $T(L)=0$, soit $\xi'(L)=0$. Dans l’approximation précédente, une première intégration donne $\xi'(r)=\eta(L^2-r^2)/2$, puis
-$$\boxed{\xi(r)=\frac{\eta}{6}\big(3L^2r-r^3\big)}$$
+L’attache est fixe, donc $\xi(0)=0$. L’extrémité libre n’est soumise à aucune traction, donc $T(L)=0$, soit $\xi'(L)=0$. Dans l’approximation précédente, une première intégration donne $\xi'(r)=\chi(L^2-r^2)/2$, puis
+$$\boxed{\xi(r)=\frac{\chi}{6}\big(3L^2r-r^3\big)}$$
 
 La tension maximale est à l’attache :
 $$\boxed{T(0)=\frac{M\omega_0^2L}{2}}$$
@@ -157,7 +162,9 @@ C’est la résultante des forces centrifuges évaluées sur la tige non déform
 ### Q13
 #### Solution
 
-La constante de Planck a pour dimension $\mathsf M\mathsf L^2\mathsf T^{-1}$. Dans le produit $m_e^\alpha h^\beta a^\gamma$, les exposants de masse, de longueur et de temps sont respectivement $\alpha+\beta$, $2\beta+\gamma$ et $-\beta$. En les identifiant à $1$, $-1$ et $-2$, on trouve
+La constante de Planck a pour dimension $\mathsf M\mathsf L^2\mathsf T^{-1}$. Dans le produit $m_e^\alpha h^\beta a^\gamma$, les exposants de masse, de longueur et de temps sont respectivement $\alpha+\beta$, $2\beta+\gamma$ et $-\beta$.
+
+En les identifiant à $1$, $-1$ et $-2$, on trouve
 $$\boxed{(\alpha,\beta,\gamma)=(-1,2,-5)}$$
 $$\boxed{E=C\frac{h^2}{m_ea^5}}$$
 
@@ -190,8 +197,12 @@ Il s’agit d’un **état stationnaire** : la densité de probabilité est ind�
 ### Q17
 #### Solution
 
-À l’intérieur, le potentiel est constant. Pour $\phi=\prod_i F_i(x_i)$, avec $(x_1,x_2,x_3)=(x,y,z)$, la somme des $F_i''/F_i$ est constante. Chaque terme dépendant d’une coordonnée distincte, il est constant. Les parois imposent $F_i(0)=F_i(a_i)=0$ ; une solution non nulle est sinusoïdale. La première condition élimine le cosinus, la seconde quantifie le nombre d’onde :
-$$\boxed{F_i(x_i)=A_i\sin\!\left(\frac{n_i\pi x_i}{a_i}\right),\qquad n_i\in\mathbb N^*}$$
+À l’intérieur, le potentiel est constant. Pour $\phi=\prod_i F_i(x_i)$, avec $(x_1,x_2,x_3)=(x,y,z)$, la somme des $F_i''/F_i$ est constante. Chaque terme dépendant d’une coordonnée distincte, il est constant, ce qui donne $F_i''=c_iF_i$.
+
+Les parois imposent $F_i(0)=F_i(a_i)=0$. Pour $c_i=0$, ces deux conditions annulent la solution affine. Pour $c_i>0$, elles annulent aussi la solution, car la condition en zéro ne laisse qu’un multiple de $\sinh(\sqrt{c_i}x_i)$.
+
+Ainsi $c_i<0$. La condition en zéro sélectionne un sinus et celle en $a_i$ impose un nombre d’onde $n_i\pi/a_i$, avec $n_i\in\mathbb N^*$ :
+$$\boxed{F_i(x_i)=A_i\sin\!\left(\frac{n_i\pi x_i}{a_i}\right)}$$
 
 La fonction d’onde est nulle à l’extérieur du puits.
 
@@ -242,57 +253,59 @@ $$\boxed{\Delta E_t=N\frac{K}{2}(\Delta a)^2=\frac{Ks}{2aL}(\Delta L)^2}$$
 Le travail élémentaire des forces de compression est $F\,\mathrm d(\Delta L)$, où $\Delta L$ est le rapprochement total des extrémités. En dérivant l’énergie par rapport à ce rapprochement, on obtient l’intensité
 $$\boxed{F=\frac{Ks}{a}\frac{\Delta L}{L}}$$
 
+La longueur initiale $L$ intervient aussi dans le résultat, car la compression locale est déterminée par le raccourcissement relatif $\Delta L/L$.
+
 ### Q24
 #### Solution
 
 La relation (1) impose $F=(Es/L)\Delta L$. Par comparaison avec Q23, $E=K/a$. Pour un électron :
 $$\boxed{E=\frac{3h^2}{4m_ea^5}}$$
 
-La dépendance de Q13 est retrouvée, avec **$C=3/4$ dans ce modèle**.
+Le quotient $h^2/(m_ea^2)$ a la dimension d’une énergie. Sa division par $a^3$ donne celle d’une pression. La dépendance de Q13 est retrouvée, avec **$C=3/4$ dans ce modèle**.
 
 ## Partie III — L’expérience de Kappler
 
 ### Q25
 #### Solution
 
-Orientons $(Oz)$ vers le bas, depuis le point d’attache. Le poids est alors positif en projection et la force de rappel vaut $-(z-\ell_0)/\lambda$. Leur somme s’annule pour
-$$\boxed{z_0=\ell_0+\lambda mg}$$
+Sur l’axe $(Oz)$ orienté vers le haut comme sur la figure 6, la longueur du ressort est $-z$. Le poids se projette en $-mg$ et la force de rappel en $-(z+\ell_0)/\sigma$. Leur somme s’annule pour
+$$\boxed{z_0=-\ell_0-\sigma mg}$$
 
-Le potentiel total est $(z-\ell_0)^2/(2\lambda)-mgz$ à une constante près. En prenant l’origine des énergies à l’équilibre et en posant $z'=z-z_0$, il reste
-$$\boxed{E_p(z')=\frac{z'^2}{2\lambda}}$$
+Le potentiel total est $(z+\ell_0)^2/(2\sigma)+mgz$ à une constante près. En prenant l’origine des énergies à l’équilibre et en posant $z'=z-z_0$, il reste
+$$\boxed{E_p(z')=\frac{z'^2}{2\sigma}}$$
 
 ### Q26
 #### Solution
 
-La densité de Boltzmann est proportionnelle à $\exp[-E_p/(k_B\theta)]$, avec $\theta$ en kelvins. En écrivant l’exponentielle sous la forme $\exp[-\alpha(\theta)z'^2]$, on trouve
-$$\boxed{\alpha(\theta)=\frac{1}{2\lambda k_B\theta}}$$
+La densité de Boltzmann est proportionnelle à $\exp[-E_p/(k_B\theta)]$, avec $\theta$ en kelvins. En écrivant l’exponentielle sous la forme $\exp[-\gamma(\theta)z'^2]$, on trouve
+$$\boxed{\gamma(\theta)=\frac{1}{2\sigma k_B\theta}}$$
 
 La normalisation de la gaussienne sur la droite donne
-$$\zeta(\theta)=2\int_0^\infty e^{-\alpha(\theta)u^2}\,\mathrm du,$$
+$$\zeta(\theta)=2\int_0^\infty e^{-\gamma(\theta)u^2}\,\mathrm du,$$
 soit
-$$\boxed{\zeta(\theta)=\sqrt{2\pi\lambda k_B\theta}}$$
+$$\boxed{\zeta(\theta)=\sqrt{2\pi\sigma k_B\theta}}$$
 
 ### Q27
 #### Solution
 
-La densité est paire : les écarts opposés sont équiprobables. Ainsi
+La densité est paire. Deux intervalles images l’un de l’autre par $z'\mapsto-z'$ ont la même probabilité, donc
 $$\boxed{\langle z'\rangle=0}$$
 
 ### Q28
 #### Solution
 
-En notant $\alpha=\alpha(\theta)$ et en utilisant la seconde intégrale fournie,
+En notant $\gamma=\gamma(\theta)$ et en utilisant la seconde intégrale fournie,
 $$
 \begin{aligned}
 \langle z'^2\rangle
-&=\frac{2}{\zeta(\theta)}\int_0^\infty u^2 e^{-\alpha u^2}\,\mathrm du\\
-&=\frac{1}{2\zeta(\theta)}\sqrt{\frac{\pi}{\alpha^3}}\\
-&=\frac{1}{2\alpha}.
+&=\frac{2}{\zeta(\theta)}\int_0^\infty u^2 e^{-\gamma u^2}\,\mathrm du\\
+&=\frac{1}{2\zeta(\theta)}\sqrt{\frac{\pi}{\gamma^3}}\\
+&=\frac{1}{2\gamma}.
 \end{aligned}
 $$
 
 Donc
-$$\boxed{\langle z'^2\rangle=\lambda k_B\theta}$$
+$$\boxed{\langle z'^2\rangle=\sigma k_B\theta}$$
 
 Il en résulte $\langle E_p\rangle=k_B\theta/2$, conformément à **l’équipartition pour un terme quadratique** de l’énergie.
 
@@ -308,4 +321,4 @@ Les mesures de vitesses par jets moléculaires, comme celles de Stern, testent �
 
 ## Bilan
 
-La traction est la dérivée de l’énergie élastique par rapport à l’allongement ; sa dérivée à l’équilibre est la raideur. Cette même idée donne le module $E$ à partir de l’énergie électronique de confinement. Réciproquement, une raideur connue permet de mesurer une énergie thermique : pour l’oscillateur de Kappler, $k\langle z'^2\rangle=k_B\theta$.
+La tension algébrique $T$ est la dérivée de l’énergie élastique par rapport à l’allongement. En dérivant de nouveau à l’équilibre, on obtient la raideur. Cette même idée donne le module $E$ à partir de l’énergie électronique de confinement. Réciproquement, une raideur connue permet de mesurer une énergie thermique : pour l’oscillateur de Kappler, $k\langle z'^2\rangle=k_B\theta$.

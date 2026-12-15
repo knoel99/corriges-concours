@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et comporte cinq exercices indépendants, notés sur 100 points. Elle porte sur les fonctions affines et le calcul littéral, les statistiques et la vitesse moyenne, la géométrie, la programmation avec Scratch, puis la divisibilité et les volumes. Les 24 réponses suivent l’ordre de l’épreuve et les repères en italique reprennent la numérotation de l’énoncé.
@@ -316,7 +318,7 @@ Les deux virages successifs sont les suppléments des angles intérieurs de $140
 
 #### Solution
 
-**Il faut appuyer sur la touche Espace.**
+Le programme de l’élève B commence par le bloc « quand espace est pressé ». **Il faut appuyer sur la touche Espace.**
 
 ### Q18
 

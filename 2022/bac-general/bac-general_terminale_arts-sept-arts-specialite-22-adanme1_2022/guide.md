@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite de spécialité danse du mercredi 11 mai 2022 dure 3 h 30. Le candidat choisit un seul des deux sujets et indique son choix sur la copie. Le sujet d’ordre général est sans dossier. L’analyse de documents s’appuie sur trois photographies légendées qui figurent aux pages 4 à 6 du sujet. La longueur de la réponse est libre. L’usage de la calculatrice et du dictionnaire est interdit.
 
-Chaque parcours présente un plan possible. Le premier mobilise l’histoire des formes chorégraphiques, l’adresse et la réception. Le second demande de relier l’observation des documents à des connaissances sur les œuvres et leurs contextes. Dans les deux cas, donnez sa valeur à une expérience en expliquant le lien entre ce que vous avez fait ou observé et un choix de composition.
+Chaque parcours présente un plan possible. Le premier mobilise l’histoire des formes chorégraphiques, l’adresse et la réception. Le second demande de relier l’observation des documents à des connaissances sur les œuvres et leurs contextes. Les deux récits d’atelier du corrigé sont fictifs. Pour votre copie, choisissez une expérience réellement vécue et expliquez le lien entre ce que vous avez fait ou observé et un choix de composition.
 
 Une répartition possible consacre 15 minutes au choix et au repérage, 40 minutes à la construction de la problématique et du plan, 2 h 15 à la rédaction et 20 minutes à la relecture. Pendant le repérage, essayez d’associer à chaque œuvre une action visible ou une consigne précise et formulez en une phrase ce qu’elle aide à montrer.
 
@@ -78,7 +80,7 @@ La comparaison de deux versions du *Sacre* établit d’abord le rôle des modif
 ##### Solution
 
 - **II.1 — Décrire la continuité de la phrase.** Reliez l’interrogation sur la séduction du public dans le *Manifeste du NON* (1965) de Rainer au phrasé de *Trio A*, présenté à New York en 1966. La liaison des transferts de poids et des changements d’orientation laisse peu d’accents majeurs. Quand l’interprète évite de croiser le regard du public, l’attention peut s’attacher à ces liaisons, aux appuis ou à la succession des directions. La précision du travail se découvre dans les transitions.
-- **II.2 — Éprouver la différence entre un geste mis en relief et un geste lié.** Gardez le transfert d’appui, la rotation et le déplacement, ainsi que la disposition des observateurs face au groupe. Faites varier le temps qui sépare la rotation du déplacement. L’arrêt donne au regard le temps de se fixer sur le dernier geste. La liaison continue incite à suivre l’enchaînement. Demandez aux observateurs de nommer le moment qu’ils retiennent et de le rapporter à un détail de la phrase. La comparaison permet de préciser l’effet de la durée sur le regard.
+- **II.2 — Éprouver la différence entre un geste mis en relief et un geste lié.** Dans l’exemple d’atelier, le groupe conserve le transfert d’appui, la rotation et le déplacement. À la seconde exécution, il supprime la pause qui suit le tour. Avec l’arrêt, le spectateur retient la position des bras. Sans l’arrêt, il suit le pied qui relie le tour au premier pas. Cette différence de perception éclaire le rôle des transitions dans *Trio A*. Pour étayer votre comparaison, nommez le détail qui a retenu votre attention dans chaque version.
 
 > [!METHODE]
 > **Rappel de cours.** Le phrasé est la manière de lier, de ponctuer ou d’accentuer les mouvements d’une phrase dansée. Un arrêt, un changement de vitesse ou un changement de direction peut prendre un relief particulier selon ce qui le précède et le suit.
@@ -135,7 +137,7 @@ Dans un sujet sur le spectateur, reliez un procédé précis à une forme d’at
 
 ### Présentation du sujet
 
-La question « Comment les artistes, par leurs œuvres chorégraphiques, témoignent-ils de leur époque ? » appelle un développement fondé sur les trois documents, des connaissances et des expériences. Le texte extrait donne les légendes et les notes. Les observations visuelles viennent des photographies du PDF.
+La question « Comment les artistes, par leurs œuvres chorégraphiques, témoignent-ils de leur époque ? » appelle un développement fondé sur les trois documents, des connaissances et des expériences. Les trois photographies sont légendées. Une note accompagne chacun des deux premiers documents.
 
 ### Analyse du sujet
 
@@ -151,7 +153,7 @@ La question « Comment les artistes, par leurs œuvres chorégraphiques, témoig
 
 **« Témoignent-ils ».** Une chorégraphie peut recueillir une parole, donner une forme sensible à des conséquences habituellement dispersées ou rendre visibles des conventions. Une note peut attester le lien avec une réalité historique, comme la guerre du Vietnam. Un rapprochement argumenté permet aussi de proposer une lecture, comme celle des déchets par rapport à la consommation.
 
-**« Leur époque ».** Datez la version étudiée et repérez le contexte qu’elle engage. La marche de Halprin est créée à la fin des années 1960 et photographiée lors de la recréation de 2016. Le titre repris par Masilo signale un matériau plus ancien dont la version de 2010 se saisit.
+**« Leur époque ».** Datez la version étudiée et repérez le contexte qu’elle engage. La légende du document 1 date la création d’Anna Halprin de 1967 et la recréation d’Anne Collod de 2016. Elle ne précise pas la date de prise de vue. Le titre repris par Masilo signale un matériau plus ancien dont la version de 2010 se saisit.
 
 > [!METHODE]
 > Utilisez des formulations qui indiquent sur quoi repose chaque proposition. Par exemple, « on distingue deux seaux inclinés » décrit la photographie. « La note précise que les détritus s’accumulent » donne une information écrite sur la durée. « Cette accumulation peut évoquer les effets d’une consommation quotidienne » formule une interprétation que les deux premières observations permettent d’étayer.
@@ -181,7 +183,7 @@ Le développement suit trois opérations. Il examine comment une œuvre crée l�
 
 ##### Solution
 
-- **I.1 — Situer l’œuvre et relier le dispositif de la marche au contexte.** La photo de la recréation d’Anne Collod en 2016 montre une file dans la ville. La répétition des pancartes la rend reconnaissable comme un défilé. La note situe la création de Halprin à San Francisco à la fin des années 1960, dans le contexte de la guerre du Vietnam et du mécontentement social.
+- **I.1 — Situer l’œuvre et relier le dispositif de la marche au contexte.** Sur la photographie de la recréation d’Anne Collod, les participants forment une file dans la ville. La répétition des pancartes la rend reconnaissable comme un défilé. La note situe la création de Halprin à San Francisco à la fin des années 1960, dans le contexte de la guerre du Vietnam et du mécontentement social.
 - **I.2 — Expliquer ce que l’organisation du défilé fait advenir.** La note décrit une marche silencieuse d’une trentaine de danseurs. Lorsque des passants interrogent la file, les interprètes leur demandent ce qu’ils souhaitent contester et recueillent leurs réponses. Le silence et la blancheur de la pancarte donnent de la place à cette parole. La recréation permet de poser la question à d’autres personnes en 2016. La teneur de leurs réponses demanderait un relevé des échanges.
 
 *Transition* — Les paroles laissent une trace de la rencontre dans la marche de Halprin. Dans la pièce de Marin, la trace s’inscrit directement dans l’espace visible de la scène.
@@ -197,7 +199,7 @@ Le développement suit trois opérations. Il examine comment une œuvre crée l�
 ##### Solution
 
 - **II.1 — Passer de l’instant photographié à la durée attestée par la légende.** Dans *Umwelt* de Maguy Marin (2004), deux interprètes inclinent des seaux au milieu de panneaux verticaux. Des fragments tombent et d’autres sont déjà au sol. La note précise que les détritus s’amassent jusqu’à transformer la scène en décharge. La brièveté de l’action et la durée de ses effets deviennent perceptibles dans un même espace.
-- **II.2 — Construire une interprétation en la reliant à une observation.** Au début du XXIe siècle, les préoccupations écologiques conduisent à s’interroger sur les déchets issus de la vie quotidienne. Le plateau peut évoquer cette question parce qu’il conserve les effets des gestes au fil de la pièce. En atelier, on peut faire traverser le même lieu à plusieurs danseurs qui y déposent chacun un papier. À chaque traversée, l’état du sol résulte des actions précédentes. Reliez la progression visible et l’idée de conséquence collective.
+- **II.2 — Construire une interprétation en la reliant à une observation.** Au début du XXIe siècle, les préoccupations écologiques conduisent à s’interroger sur les déchets issus de la vie quotidienne. Le plateau peut évoquer cette question parce qu’il conserve les effets des gestes au fil de la pièce. Dans l’exemple d’atelier, chaque danseur dépose un papier en traversant le plateau. Au retour, éviter les papiers oblige à raccourcir les pas et à s’écarter de la diagonale. L’effet de l’accumulation se lit jusque dans les appuis. Cette expérience aide à comprendre comment, dans *Umwelt*, les gestes individuels transforment un espace commun.
 
 > [!METHODE]
 > **Rappel de cours.** Un motif est une unité de mouvement que la composition permet de reconnaître. Sa répétition peut rendre sensible une transformation quand chaque occurrence produit une trace qui s’ajoute aux précédentes. Dans le document 2, le geste de verser offre un repère et la note atteste l’accumulation de traces à l’échelle de la pièce.
@@ -214,7 +216,7 @@ Le développement suit trois opérations. Il examine comment une œuvre crée l�
 
 ##### Solution
 
-- **III.1 — Identifier l’héritage et décrire l’écart visible.** Le titre *Swan Lake*, les tutus blancs et les ornements de tête renvoient au *Lac des cygnes*. Au centre, des corps rapprochés se détachent du groupe au fond. À droite, le tutu attire l’attention par son association à un torse nu. Ce détail fait réfléchir à l’association traditionnelle entre tutu et corps de ballet féminin. Une représentation ou une captation permettrait de poursuivre l’analyse par la distribution des rôles et les relations entre les personnages.
+- **III.1 — Identifier l’héritage et décrire l’écart visible.** Le titre *Swan Lake*, les tutus blancs et les ornements de tête renvoient au *Lac des cygnes*. Au centre, des corps rapprochés se détachent du groupe au fond. À droite, le tutu attire l’attention par son association à un torse nu. Ce détail fait réfléchir à l’association traditionnelle entre tutu et corps de ballet féminin. Distinguez ensuite ce que vous savez de la pièce de ce que montre le cliché. La famille du prince le pousse à épouser Odette. Or c’est avec le cygne noir, interprété par un homme, que le prince danse un pas de deux amoureux. Ce décalage entre les attentes de la famille et le désir du prince permet à Masilo d’interroger l’homophobie dans l’Afrique du Sud de son temps.
 - **III.2 — Éclairer le travail de reprise par un exemple de répertoire.** Dans *Les Indes galantes* à l’Opéra Bastille en 2019, décrivez un accent du buste ou un appui frappé dans le krump, introduit par la chorégraphie de Bintou Dembélé dans la production de Clément Cogitore. À Bastille, cette présence pose la question des pratiques de danse auxquelles une institution patrimoniale donne accès à son plateau. Chez Masilo, le travail sur le répertoire permet d’examiner la visibilité des différents corps et rôles du ballet.
 
 > [!METHODE]
@@ -246,7 +248,7 @@ Le développement suit trois opérations. Il examine comment une œuvre crée l�
 > Trois descriptions rangées dans l’ordre du dossier laissent la question en suspens. Formulez l’idée établie par chaque document et faites-la reprendre dans une transition par un problème commun, comme le rôle d’une trace ou le déplacement d’un signe.
 
 > [!PIEGE]
-> Une photographie fixe un instant. Dans *Umwelt*, la légende donne un appui pour parler de la progression. Pour *Swan Lake*, restez au plus près de ce que le costume et les positions permettent d’étudier, puis précisez par quels documents vous pourriez examiner la musique, la durée ou l’évolution des rôles.
+> Une photographie fixe un instant. Dans *Umwelt*, la légende donne un appui pour parler de la progression. Pour *Swan Lake*, le costume et les positions sont visibles sur le cliché. L’identité des personnages et leurs relations amoureuses relèvent de la connaissance de la pièce.
 
 ### Bilan
 

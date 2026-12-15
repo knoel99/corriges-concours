@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Chimie et énergie » dure 1 h 30, sans calculatrice. Elle comporte trois parties indépendantes : production et stockage de l’hydrogène (Q1 à Q9), fonctionnement d’une pile zinc–air (Q10 à Q15) et dosage du glucose dans un jus d’orange (Q16 à Q20). Les applications numériques utilisent les constantes arrondies des annexes.
@@ -151,7 +153,7 @@ $$
 \mathrm{O_2(g)}+2\,\mathrm{H_2O}+4\,\mathrm{e^-}\longrightarrow 4\,\mathrm{HO^-}.
 $$
 
-**L’électrode à air est la cathode et le pôle positif.** Les revêtements métalliques prennent la polarité de l’électrode à laquelle ils sont reliés.
+**L’électrode à air est la cathode et le pôle positif.** Sur la figure 1, le revêtement $\mathrm{A_1}$, en contact avec la poudre de zinc H, est la borne négative. Le revêtement $\mathrm{A_2}$, relié à l’électrode à air, est la borne positive.
 
 ### Q11
 #### Solution
@@ -161,7 +163,7 @@ Les deux potentiels de l’annexe sont des potentiels standard de réduction, do
 $$
 \begin{aligned}
 e^\circ&=E^\circ(\mathrm{O_2/H_2O})-E^\circ(\mathrm{ZnO/Zn})\\
-&=1{,}23-(-0{,}43)\ \mathrm V.
+&=\bigl(1{,}23-(-0{,}43)\bigr)\ \mathrm V.
 \end{aligned}
 $$
 
@@ -174,9 +176,9 @@ Pour la réaction $2\,\mathrm{Zn(s)}+\mathrm{O_2(g)}\longrightarrow 2\,\mathrm{Z
 
 $$
 \begin{aligned}
-\Delta_{\mathrm r}H^\circ&=2(-350)-2(0)-0\\
+\Delta_{\mathrm r}H^\circ&=\bigl[2(-350)-2(0)-0\bigr]\ \mathrm{kJ\,mol^{-1}}\\
 &=-700\ \mathrm{kJ\,mol^{-1}},\\
-\Delta_{\mathrm r}S^\circ&=2(40)-2(40)-200\\
+\Delta_{\mathrm r}S^\circ&=\bigl[2(40)-2(40)-200\bigr]\ \mathrm{J\,K^{-1}\,mol^{-1}}\\
 &=-200\ \mathrm{J\,K^{-1}\,mol^{-1}}.
 \end{aligned}
 $$
@@ -186,7 +188,7 @@ On en déduit à $298\ \mathrm K$ :
 $$
 \begin{aligned}
 \Delta_{\mathrm r}G^\circ&=\Delta_{\mathrm r}H^\circ-T\Delta_{\mathrm r}S^\circ\\
-&=-700-298(-0{,}200)\ \mathrm{kJ\,mol^{-1}}.
+&=\bigl[-700-298(-0{,}200)\bigr]\ \mathrm{kJ\,mol^{-1}}.
 \end{aligned}
 $$
 
@@ -241,7 +243,9 @@ $$\boxed{W\simeq 3{,}0\times10^3\ \mathrm J\simeq 0{,}83\ \mathrm{Wh}}$$
 ### Q16
 #### Solution
 
-Dans le corps simple $\mathrm{I_2}$, le nombre d’oxydation de l’iode est **$0$**. Dans l’ion monoatomique $\mathrm{I^-}$, il est **$-\mathrm I$**. Dans $\mathrm{IO_3^-}$, les trois oxygènes sont au degré $-\mathrm{II}$ ; l’équation $x+3(-2)=-1$ donne **$+\mathrm V$** pour l’iode.
+Dans le corps simple $\mathrm{I_2}$, le nombre d’oxydation de l’iode est **$0$**. Dans l’ion monoatomique $\mathrm{I^-}$, il est **$-\mathrm I$**.
+
+Dans $\mathrm{IO_3^-}$, les trois oxygènes sont au degré $-\mathrm{II}$. L’équation $x+3(-2)=-1$ donne **$+\mathrm V$** pour l’iode.
 
 ### Q17
 #### Solution
@@ -293,15 +297,15 @@ $$
 \longrightarrow 3\,\mathrm{C_6H_{12}O_7}+\mathrm{I^-}.
 $$
 
-Un iodate provient de trois diiodes, oxyde trois glucoses ou, s’il reste en excès, redonne trois diiodes à l’acidification. La quantité de glucose oxydé est donc la différence entre les quantités de diiode introduit et régénéré. Notons $V_I$ le volume de solution de diiode et $C_T$ la concentration du thiosulfate :
+Un iodate provient de trois diiodes et oxyde trois glucoses. La dismutation a fourni cinq iodures par iodate, ce qui suffit à la médiamutation de tout l’iodate restant. À l’acidification, chaque iodate non consommé redonne donc trois diiodes. La quantité de glucose oxydé est la différence entre les quantités de diiode introduit et régénéré. Notons $V_I$ le volume de solution de diiode et $C_T$ la concentration du thiosulfate.
 
 $$
 \begin{aligned}
 n_0(\mathrm{I_2})&=CV_I\\
 &=1{,}00\ \mathrm{mmol},\\
-n_{\mathrm{rég}}(\mathrm{I_2})&=\frac{C_TV_{\text{éq}}}{2}\\
+n_{\text{rég}}(\mathrm{I_2})&=\frac{C_TV_{\text{éq}}}{2}\\
 &=0{,}44\ \mathrm{mmol},\\
-n_G&=n_0(\mathrm{I_2})-n_{\mathrm{rég}}(\mathrm{I_2})\\
+n_G&=n_0(\mathrm{I_2})-n_{\text{rég}}(\mathrm{I_2})\\
 &=0{,}56\ \mathrm{mmol}.
 \end{aligned}
 $$

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 En 4 heures, calculatrice autorisée, le sujet propose 56 questions sur deux applications de la physique-chimie à la santé.
@@ -59,9 +61,9 @@ Une même espèce est à la fois oxydée et réduite : c’est une **dismutation
 
 #### Solution
 
-Le lien suggéré avec Q2 est **l’oxygène libéré par l’eau oxygénée** : l’espèce écrite comme produit de la dismutation est le **dioxygène $\mathrm{O_2}$**.
+L’agent blanchissant est **le peroxyde d’hydrogène $\mathrm{H_2O_2}$**. Les espèces oxygénées réactives qu’il peut former oxydent les groupes responsables de la couleur des pigments.
 
-Il faut distinguer cette réponse de bilan du mécanisme chimique. Le produit blanchissant est **$\mathrm{H_2O_2}$** ; il permet, directement ou par des espèces oxygénées réactives qui en dérivent, l’oxydation des groupes responsables de la couleur des pigments. La réaction de Q2 décrit un dégagement de gaz ; elle ne permet pas de prouver que la molécule $\mathrm{O_2}$ est elle-même l’espèce qui attaque un pigment.
+Le **dioxygène $\mathrm{O_2}$** est le gaz libéré par la dismutation de Q2. Le bilan de cette réaction décrit la décomposition du peroxyde. L’oxydation des pigments est une réaction distincte.
 
 ### Q4
 > [!INDICATION]
@@ -112,8 +114,8 @@ $$2\,\mathrm{H_2O(l)}\rightleftharpoons\mathrm{H_3O^+(aq)}+\mathrm{OH^-(aq)}.$$
 Notons $h=[\mathrm{H_3O^+}]$. En conservant l’approximation justifiée $[\mathrm{H_2O_2}]\simeq C$, les équilibres donnent
 
 $$\begin{aligned}
-[\mathrm{OH^-}]&=\frac{K_e(c^\circ)^2}{h},\\
-[\mathrm{HO_2^-}]&\simeq\frac{K_a c^\circ C}{h}.
+\bigl[\mathrm{OH^-}\bigr]&=\frac{K_e(c^\circ)^2}{h},\\
+\bigl[\mathrm{HO_2^-}\bigr]&\simeq\frac{K_a c^\circ C}{h}.
 \end{aligned}$$
 
 La neutralité impose $h=[\mathrm{OH^-}]+[\mathrm{HO_2^-}]$. Après multiplication par $h$, on obtient
@@ -233,9 +235,11 @@ La pression obtenue est **$3{,}22\,\mathrm{bar}$ absolus**, au lieu de $1{,}69\,
 
 #### Solution
 
-La feuille est située au milieu d’une charge poreuse. Si la vapeur y pénètre correctement, **tout le motif thermosensible vire uniformément au noir** : c’est le test réussi. Si une zone reste grise ou si la coloration est irrégulière, l’exposition n’a pas été homogène : **le test a échoué**. Une feuille dont seule la périphérie aurait viré ne validerait donc pas le test.
+La feuille est située au milieu d’un pack poreux. Le motif thermosensible passe du gris au noir lorsqu’il est exposé à la vapeur d’eau saturée dans les conditions du test. Un virage uniforme montre que la vapeur a atteint toute la feuille.
 
-L’image **a** sert de **référence de comparaison**, normalement pour l’aspect avant exposition. Dans l’extraction fournie, les lettres **b** et **c** sont présentes, mais pas la coloration des feuilles. Le critère de décision est déterminé ; **l’affectation des lettres ne l’est pas**.
+- **a** présente le motif gris avant exposition. Elle sert de témoin pour apprécier l’étendue du virage.
+- **b correspond au test réussi.** Tout le motif a noirci, y compris le carré central.
+- **c correspond au test échoué.** La périphérie a noirci et le centre reste gris, signe que la vapeur saturée n’a pas atteint ce point dans les conditions requises.
 
 ### Q15
 > [!INDICATION]
@@ -287,11 +291,15 @@ $$\boxed{\Delta\vec E-\frac{1}{c^2}\partial_t^2\vec E=\vec 0}.$$
 
 #### Solution
 
-Les plans d’onde sont les plans perpendiculaires à $Oz$ : le champ ne dépend ni de $x$ ni de $y$. Une onde progressive vers les $z$ croissants reproduit à l’abscisse $z$ le signal de l’origine avec un retard $z/c$. La dépendance monochromatique est sinusoïdale, ici selon la direction fixe $\vec u_x$ :
+Les plans d’onde sont perpendiculaires à $Oz$. Le champ ne dépend ni de $x$ ni de $y$. Une onde progressive vers les $z$ croissants reproduit à l’abscisse $z$ le signal de l’origine avec un retard $z/c$.
+
+La dépendance monochromatique est sinusoïdale, ici selon la direction fixe $\vec u_x$.
 
 $$\boxed{\vec E(z,t)=E_m\cos(\omega t-kz+\varphi_0)\,\vec u_x}.$$
 
-$E_m$ est la valeur crête du champ, $\varphi_0$ la phase pour $t=z=0$, $\omega=2\pi f$ la pulsation. Le nombre d’onde $k=2\pi/\lambda$ vérifie $k=\omega/c$. En suivant une crête, on maintient $\omega t-kz$ constant ; elle avance donc bien vers les $z$ croissants.
+$E_m$ est la valeur crête du champ et $\varphi_0$ la phase pour $t=z=0$. La pulsation vaut $\omega=2\pi f$.
+
+Le nombre d’onde $k=2\pi/\lambda$ vérifie $k=\omega/c$. En suivant une crête, on maintient $\omega t-kz$ constant. Elle avance donc bien vers les $z$ croissants.
 
 ### Q18
 > [!INDICATION]
@@ -327,7 +335,7 @@ Son unité est le $\mathrm{W\,m^{-2}}$ : son flux à travers une surface est une
 
 #### Solution
 
-Ni l’amplitude ni la direction de $\vec\Pi$ ne varient dans la moyenne à calculer ; seul intervient le facteur $\cos^2\Phi$. L’identité $\cos^2\Phi=(1+\cos 2\Phi)/2$ montre que sa moyenne temporelle vaut $1/2$. Ainsi,
+À position fixée, seul le facteur $\cos^2\Phi$ dépend du temps. L’identité $\cos^2\Phi=(1+\cos 2\Phi)/2$ montre que sa moyenne temporelle vaut $1/2$. Ainsi,
 
 $$\boxed{\langle\vec\Pi\rangle=\frac{\varepsilon_0 c E_m^2}{2}\vec u_z}.$$
 
@@ -584,7 +592,9 @@ Enfin $E_\varphi=0$ : une rotation autour de l’axe du dipôle ne change pas le
 
 #### Solution
 
-L’axe dirigé de $O$ vers $M$ porte le vecteur $\vec u_r$. Dans le plan du champ, la composante sur cet axe est $E_r$ et la composante perpendiculaire est $E_\theta$. Pour $E_r\ne0$ on forme leur rapport : le facteur commun en $p/r^3$ disparaît. On obtient
+L’axe dirigé de $O$ vers $M$ porte le vecteur $\vec u_r$. Dans le plan du champ, la composante sur cet axe est $E_r$ et la composante perpendiculaire est $E_\theta$.
+
+Pour $E_r\ne0$, on forme leur rapport, dans lequel le facteur commun en $p/r^3$ disparaît. On obtient
 
 $$\boxed{\tan\alpha=\frac12\tan\theta}.$$
 
@@ -726,7 +736,7 @@ La différence de pression est de $10{,}4\times10^3\,\mathrm{Pa}$. On obtient **
 
 #### Solution
 
-En supposant maintenu le régime au repos, le nombre quotidien de battements est $70\times60\times24$, soit $100\,800$. Le travail mécanique utile de la journée est alors d’environ $8{,}1\times10^4\,\mathrm J$.
+En supposant maintenu le régime au repos, le nombre quotidien de battements est $N=70\times60\times24$, soit $100\,800$. Le travail mécanique utile de la journée est alors d’environ $8{,}1\times10^4\,\mathrm J$.
 
 Par définition, le rendement est le rapport de ce travail utile à l’énergie totale mobilisée. Pour $\rho=0{,}60$ :
 
@@ -758,7 +768,9 @@ La dimension demandée est donc **$\mathsf{M\,L^{-1}\,T^{-1}}$**. Cette unité e
 
 #### Solution
 
-Le taux de cisaillement indique de combien la vitesse change d’une couche de fluide à la suivante, par unité de distance. Dans la plage où la viscosité apparente diminue lorsque le cisaillement augmente, le sang est **rhéofluidifiant** : une seule constante de viscosité ne décrit pas toute la courbe.
+Le taux de cisaillement indique de combien la vitesse change d’une couche de fluide à la suivante, par unité de distance. La figure montre une légère remontée aux taux les plus faibles, puis une large plage où la viscosité apparente diminue avec le cisaillement. Le sang est **rhéofluidifiant** dans cette plage.
+
+À température fixée, pour un fluide **newtonien**, la contrainte de cisaillement est proportionnelle au taux de cisaillement. La viscosité est le coefficient constant de cette proportionnalité.
 
 Aux grands taux de cisaillement, la figure associe le domaine de **l’aorte** à une viscosité pratiquement constante, de l’ordre de quelques $\mathrm{mPa\,s}$ (repère $4\times10^{-3}\,\mathrm{Pa\,s}$). **C’est sur ce palier que l’approximation newtonienne est pertinente.** Dans le domaine associé aux capillaires sur le graphique, la variation ne peut pas être négligée de la même façon. Il n’est pas nécessaire de fixer une abscisse précise de transition.
 
@@ -873,7 +885,7 @@ L’unité obtenue est le newton-mètre, et le signe est celui de la vitesse ang
 Sur la surface latérale intérieure, $\mathrm dS=R_1\,\mathrm d\theta\,\mathrm dz$. Le facteur $2\eta A R_1$ est constant sur cette surface, donc
 
 $$\begin{aligned}
-\Gamma&=2\eta A R_1\int_{\mathrm{latérale}}\mathrm dS\\
+\Gamma&=2\eta A R_1\int_{\text{latérale}}\mathrm dS\\
 &=4\pi\eta A R_1^2L.
 \end{aligned}$$
 

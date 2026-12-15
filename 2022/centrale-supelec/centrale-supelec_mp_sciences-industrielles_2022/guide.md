@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Sled emporte un siège, un passager et des capteurs sur une plateforme mobile. Le problème de conception est double : produire un mouvement longitudinal prescrit dans une salle de longueur limitée et savoir à quel point une simulation prédit le mouvement effectivement subi par le passager.
@@ -36,9 +38,9 @@ On commence avec un mouvement imposé : aucune loi de moteur n'est nécessaire. 
 
 #### Solution
 
-La composante horizontale de l'accélération est constante entre 0 et $T$. On intègre $\dot v(t)=a_c$ à partir de la vitesse initiale nulle :
+La composante horizontale de l'accélération est constante entre 0 et $T$. Sur cet intervalle, on intègre $\dot v(t)=a_c$ à partir de la vitesse initiale nulle.
 
-$$\boxed{v(t)=a_ct\qquad(0\leq t\leq T)}$$
+$$\boxed{v(t)=a_ct}$$
 
 L'accélération passe brusquement de zéro à $a_c$ dans ce modèle ; la vitesse, elle, part continûment de zéro.
 
@@ -210,7 +212,7 @@ La consigne d'essai est une accélération, le comparateur agit sur des vitesses
 
 #### Solution
 
-A prépare la consigne : à partir du créneau d'accélération, il produit par **intégration** la consigne de vitesse, qui est une rampe pendant la première seconde. En sortie, B correspond à l'observation du mouvement simulé du mobile : la vitesse est utilisée dans le retour de mesure et l'accélération s'obtient par **dérivation** de la vitesse. Sur le schéma fonctionnel équivalent, on trouve donc $1/p$ en amont de la boucle de vitesse et $p$ en aval pour former la sortie d'accélération.
+A **intègre la consigne d'accélération** pour produire la consigne de vitesse, qui est une rampe pendant la première seconde. B **dérive la vitesse simulée** pour produire l'accélération simulée. Le signal du capteur de vitesse alimente le retour en amont de B. La figure 7 représente donc A par $1/p$ et B par $p$.
 
 ### Q14
 > [!INDICATION]
@@ -218,7 +220,7 @@ A prépare la consigne : à partir du créneau d'accélération, il produit par 
 
 #### Solution
 
-À conditions initiales nulles, $V_{\mathrm{consigne}}=a_{\mathrm{consigne}}/p$. La vitesse simulée s'en déduit par $H_{\mathrm{BF}}$ ; enfin $a_{\mathrm{simulée}}=pV_{\mathrm{simulée}}$. Les deux transformations extérieurement en cascade se compensent :
+À conditions initiales nulles, $V_{\mathrm{consigne}}=a_{\mathrm{consigne}}/p$. La vitesse simulée s'en déduit par $H_{\mathrm{BF}}$. Enfin, $a_{\text{simulée}}=pV_{\text{simulée}}$. Les deux transformations en cascade se compensent.
 
 $$\boxed{H_{\mathrm{acc}}(p)=p\,H_{\mathrm{BF}}(p)\frac1p=H_{\mathrm{BF}}(p)}$$
 
@@ -230,7 +232,7 @@ Le bureau d'études peut donc travailler sur une boucle mesurant la vitesse et p
 
 #### Solution
 
-Pour la marge de phase, il faudrait une pulsation à laquelle le module vaut 1. Or même au sommet de la résonance, le gain n'est que de $-40{,}4\,\mathrm{dB}$. Pour la marge de gain, il faudrait que la phase atteigne $-180^\circ$ ; pour ce second ordre elle ne le fait qu'à la limite de fréquence infinie, où le gain tend vers zéro.
+Pour la marge de phase, il faudrait une pulsation à laquelle le module vaut 1. Sur la figure 8, même au sommet de la résonance, le gain est d'environ $-40\,\mathrm{dB}$ ($-40{,}4\,\mathrm{dB}$ d'après les données du sujet). Pour lire la marge de gain, on cherche la pulsation à laquelle la phase atteint $-180^\circ$. Pour ce second ordre, elle tend vers cette valeur à fréquence infinie, où le gain tend vers zéro.
 
 **Marge de gain infinie ; pas de coupure à 0 dB et donc pas de valeur finie de marge de phase** (convention fréquente : marge infinie). Au sens des marges de sécurité, l'exigence 1.1.1.1.1 n'est pas mise en défaut. La stabilité de la BF se vérifie aussi avec son dénominateur du second degré à coefficients positifs.
 
@@ -268,11 +270,13 @@ $$H_{\mathrm{BF}}(p)=\frac{K}{1+K+2\xi p/\omega_0+p^2/\omega_0^2}.$$
 
 Le coefficient constant du dénominateur doit être ramené à 1. Le coefficient en $p^2$ donne alors la pulsation propre, puis celui en $p$ donne l'amortissement :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 K_{\mathrm{BF}}&=\frac{K}{1+K},\\
 \omega_{0\,\mathrm{BF}}&=\omega_0\sqrt{1+K},\\
 \xi_{\mathrm{BF}}&=\frac{\xi}{\sqrt{1+K}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 > [!METHODE]
 > Identifier d'abord le terme quadratique évite de confondre le facteur d'amortissement $\xi$ et le coefficient de $p$, qui dépend aussi de $\omega_0$.
@@ -283,7 +287,7 @@ K_{\mathrm{BF}}&=\frac{K}{1+K},\\
 
 #### Solution
 
-La figure 9, ou la loi du premier dépassement d'un second ordre sans zéro, donne pour $\xi_{\mathrm{BF}}=0{,}5$ :
+À $\xi_{\mathrm{BF}}=0{,}5$, la figure 9 donne une ordonnée d'environ $0{,}16$. La loi du premier dépassement d'un second ordre sans zéro confirme la lecture.
 
 $$D_1=\exp\left(\frac{-\pi\times 0{,}5}{\sqrt{1-0{,}5^2}}\right)\simeq 0{,}163.$$
 
@@ -394,6 +398,19 @@ $$\boxed{\varphi_C(\omega)=\arctan(\omega T_{\mathrm{corr}})-90^\circ}$$
 
 Placer une abscisse logarithmique et tracer les horizontales de basse et haute fréquence, à $-90^\circ$ et à $0^\circ$. La transition est centrée sur $\omega_{\mathrm{corr}}=1/T_{\mathrm{corr}}$. Le diagramme asymptotique à paliers change de palier à cette abscisse. Pour l'approximation continue à trois segments, raccorder les paliers sur deux décades, avec une pente de $+45^\circ$ par décade.
 
+```text
+Phase (°)
+     0 │                     ┌──────────────── palier asymptotique
+       │                     │         ·●····  courbe réelle
+       │                     │    ·····  ↕ 5,7°
+   −45 │                     ●···
+       │                ·····│
+       │     ···●·······     │
+   −90 │─────────────────────┘                 palier asymptotique
+       └────────┬────────────┬──────────┬─────→ ω/ωcorr (échelle log)
+               0,1           1          10
+```
+
 | Abscisse | $0{,}1\omega_{\mathrm{corr}}$ | $\omega_{\mathrm{corr}}$ | $10\omega_{\mathrm{corr}}$ |
 |---|---:|---:|---:|
 | Approximation continue | $-90^\circ$ | $-45^\circ$ | $0^\circ$ |
@@ -467,7 +484,7 @@ D'où **`M_phi - 180 + 5.7`** : le code ajoute la réserve de phase que le PI co
 
 #### Solution
 
-Sur le tracé de Q26, se placer **une décade à droite de la cassure**. Y marquer le point de la courbe réelle à $-5{,}71^\circ$ et tracer un segment vertical jusqu'à l'asymptote $0^\circ$. Annoter ce segment **$5{,}71^\circ$**. Il indique le retard de phase restant à cette pulsation, non la marge de phase du système complet.
+La flèche de Q26 se place **une décade à droite de la cassure**. Elle relie l'ordonnée $-5{,}71^\circ$ de la courbe réelle à l'asymptote $0^\circ$. Sa longueur de **$5{,}71^\circ$** mesure le retard de phase du PI à la coupure visée.
 
 Le module du PI y est déjà très voisin de $K_{\mathrm{corr}}$ : le facteur supplémentaire est $\sqrt{1+0{,}1^2}$. Cela explique pourquoi la ligne 28 règle le gain en compensant simplement le gain en dB non corrigé au point choisi.
 
@@ -477,52 +494,25 @@ Le module du PI y est déjà très voisin de $K_{\mathrm{corr}}$ : le facteur su
 > [!INDICATION]
 > Sur les deux diagrammes de Bode, utiliser la même verticale : partir de la coupure en gain et descendre sur la courbe de phase.
 
-> [!INDICATION]
-> À défaut du trait de la figure, le module et l'argument du produit complexe « BO de la figure 10 × PI retenu » donnent les deux lectures.
-
 #### Solution
 
-Prenons les valeurs du code : $K_{\mathrm{BO}}=0{,}0084$, $\omega_0=71\,\mathrm{rad\,s^{-1}}$ et $\xi=0{,}5$. Pour le réglage retenu, posons $k=354K_{\mathrm{BO}}$, $b=15\,\mathrm{s^{-1}}$ et $u=\omega/\omega_0$. Le produit complexe est :
+Sur le diagramme de gain de la figure 11, le passage à $0\,\mathrm{dB}$ se trouve un peu à droite de $10^2\,\mathrm{rad\,s^{-1}}$, vers $111\,\mathrm{rad\,s^{-1}}$. À la même abscisse sur le diagramme inférieur, on lit environ $-142^\circ$. La marge est l'écart à la phase critique.
 
-$$L(j\omega)=k\frac{1-jb/\omega}{1-u^2+ju}.$$
+$$MP\simeq 180^\circ-142^\circ=38^\circ.$$
 
-La coupure se trouve en résolvant $k^2(1+b^2/\omega^2)=(1-u^2)^2+u^2$. On obtient environ $130\,\mathrm{rad\,s^{-1}}$. À cette pulsation, la phase de la partie non corrigée est voisine de $-142^\circ$, celle du PI de $-6{,}6^\circ$. Ainsi **$MP\simeq 31^\circ\geq 30^\circ$**.
-
-La phase corrigée reste au-dessus de $-180^\circ$ : la partie imaginaire de $L$ a le signe de $-[b/\omega+(1-b/\omega_0)u]$, négatif à toute pulsation finie. La marge de gain n'est donc pas limitante. **Id 1.1.1.1.1 est satisfaite**, avec peu de réserve en phase. Ce calcul reconstitue la lecture demandée, les traits de la figure 11 manquant dans le texte.
+La marge dépasse les $30^\circ$ requis. La phase tend vers $-180^\circ$ en haute fréquence, sans atteindre cette valeur à pulsation finie. La marge de gain est infinie. **Id 1.1.1.1.1 est satisfaite.**
 
 ### Q34
 > [!INDICATION]
-> Sur le zoom de la figure 12, il faut la première crête et le plateau du premier échelon. Calculer d'abord l'ordonnée de crête qui serait tout juste acceptable.
-
-> [!INDICATION]
-> Pour retrouver une estimation sans le tracé, fermer la boucle corrigée. L'ajout du PI change l'ordre du système.
+> Sur le zoom de la figure 12, relever la première crête et le plateau du même échelon. Le dépassement relatif se rapporte à ce plateau.
 
 #### Solution
 
-Le plateau théorique est égal à $a_c$ grâce à l'intégration en BO. Le critère strict est donc $a_1<1{,}20a_c$, soit **$a_1<3{,}5316\,\mathrm{m\,s^{-2}}$**. Ce n'est pas la crête négative de la commutation à $1\,\mathrm s$ qu'il faut utiliser.
+Le zoom montre un premier pic vers $0{,}025\,\mathrm s$ à environ $3{,}56\,\mathrm{m\,s^{-2}}$. Le plateau de cette réponse est voisin de $3{,}00\,\mathrm{m\,s^{-2}}$. La crête admissible doit rester sous $1{,}20$ fois ce plateau, soit environ $3{,}60\,\mathrm{m\,s^{-2}}$.
 
-Puisque le tracé de la figure 12 n'est pas restitué, évaluons la crête **du modèle paramétré**. Avec les notations de Q33 et en conservant $\xi$ dans l'écriture, la fonction de transfert fermée entre accélérations est :
+$$D_1\simeq\frac{3{,}56-3{,}00}{3{,}00}\simeq 18{,}7\,\%.$$
 
-$$H(p)=\frac{k\omega_0^2(p+b)}{p^3+2\xi\omega_0p^2+(1+k)\omega_0^2p+kb\omega_0^2}.$$
-
-Par exemple, le calcul suivant évalue sa réponse indicielle normalisée et repère son **premier** maximum :
-
-```python
-import numpy as np
-from scipy.signal import TransferFunction, step
-
-ac = 0.3 * 9.81
-w0, xi, b = 71., 0.5, 15.
-k = 354 * 8.4e-3
-H = TransferFunction([k*w0**2, k*w0**2*b],
-                     [1., 2*xi*w0, (1+k)*w0**2, k*b*w0**2])
-t, y = step(H, T=np.linspace(0., 1., 10001))
-j = 1 + np.flatnonzero((y[1:-1] > y[:-2]) & (y[1:-1] > y[2:]))[0]
-a1 = ac * y[j]
-depassement = 100 * (y[j] - 1)
-```
-
-Avec ces valeurs arrondies, on trouve une première crête vers $0{,}024\,\mathrm s$, de l'ordre de $3{,}56\,\mathrm{m\,s^{-2}}$ : **environ 21 %**. Le modèle ainsi recalculé est **légèrement hors exigence**. L'écart au seuil n'est que d'environ $0{,}03\,\mathrm{m\,s^{-2}}$ ; pour se prononcer sur la courbe publiée plutôt que sur ce calcul, il faut le tracé original.
+**Id 1.1.1.1.2 est satisfaite**, puisque $D_1$ est inférieur à 20 %.
 
 > [!PIEGE]
 > La formule de Q18 ne s'applique plus : la boucle fermée corrigée contient trois pôles et un zéro. De même, une marge de phase supérieure à $30^\circ$ n'est pas une preuve de dépassement inférieur à 20 %.
@@ -533,7 +523,7 @@ Avec ces valeurs arrondies, on trouve une première crête vers $0{,}024\,\mathr
 
 #### Solution
 
-Quand $p$ tend vers zéro, le gain de BO diverge à cause du terme intégral du PI. Le gain statique de $H=L/(1+L)$ vaut donc 1, comme on le vérifie aussi en comparant les termes constants de Q34. La boucle étant stable, le théorème de la valeur finale donne $a_\infty=a_c$ pour l'échelon. **L'erreur relative permanente est de 0 %, donc inférieure à 10 %** (Id 1.1.1.2.1). Cela concerne le plateau et non le maximum transitoire.
+Quand $p$ tend vers zéro, le gain de BO diverge à cause du terme intégral du PI. En notant $L$ la fonction de transfert de BO corrigée, le gain statique de $H=L/(1+L)$ vaut donc 1. La boucle étant stable, le théorème de la valeur finale donne $a_\infty=a_c$ pour l'échelon. **L'erreur relative permanente est nulle dans le modèle.** La lecture du plateau à $3{,}00\,\mathrm{m\,s^{-2}}$ sur la figure 12 donne, par comparaison à la consigne nominale $2{,}943\,\mathrm{m\,s^{-2}}$, un écart apparent d'environ 2 %. Id 1.1.1.2.1 est satisfaite au seuil de 10 %.
 
 ## Partie IV — Réalisation d’un Sled 0,3 g
 
@@ -563,11 +553,9 @@ Les poulies 2 et 3 ont la même vitesse angulaire car elles sont solidaires. Le 
 
 $$|v|=\frac{D_3}{2k}|\omega_1|.$$
 
-Or $D_3=D_2$, donc le facteur cinématique se réduit à **$D_1/2$**. Pour conserver la convention d'orientation jusqu'au couple, écrivons :
+Or $D_3=D_2$, donc le facteur cinématique se réduit à **$D_1/2$**. La figure 14 montre que le chariot est attaché au brin supérieur de C2. Au point haut de la poulie, le rayon est suivant $+\vec y_0$. Une rotation positive suivant $\vec z_0$ donne alors une vitesse suivant $-\vec x_0$. Dans les axes du sujet,
 
-$$v=s\frac{D_1}{2}\omega_1.$$
-
-Au point haut de la poulie, le rayon est suivant $+\vec y_0$, de sorte qu'une rotation positive suivant $\vec z_0$ donne une vitesse suivant $-\vec x_0$. Pour une attache sur ce brin supérieur, **$s=-1$** avec les axes du sujet. Si l'on choisit de compter la rotation dans le sens moteur qui fait avancer, on écrit simplement $v=(D_1/2)\omega_{\mathrm{avance}}$.
+$$\boxed{v=-\frac{D_1}{2}\omega_1}.$$
 
 > [!METHODE]
 > Séparer la réduction en module du signe géométrique. Changer l'orientation de l'axe moteur change les signes de sa vitesse et de son couple, mais pas celui de leur produit.
@@ -580,11 +568,13 @@ Au point haut de la poulie, le rayon est suivant $+\vec y_0$, de sorte qu'une ro
 
 Pour $P_1$, en rotation autour de l'axe moteur, on utilise le moment d'inertie sur cet axe. Pour $P_2$, on utilise l'inertie équivalente déjà rapportée à l'axe 2, où $\omega_2=\omega_1/k$. Enfin $S$ a une translation de vitesse $v$. Les résultats sont :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_c(P_1/S_0)&=\tfrac12J_{P1}\omega_1^2,\\
 E_c(P_2/S_0)&=\tfrac12J_{P2}\left(\frac{\omega_1}{k}\right)^2,\\
 E_c(S/S_0)&=\tfrac12m_S\left(\frac{D_1\omega_1}{2}\right)^2.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Le signe de Q37 disparaît dans le carré. La courroie C1 ne fournit pas de terme d'énergie cinétique dans les hypothèses du sujet.
 
@@ -635,11 +625,16 @@ Les valeurs aux bords des phases se comprennent par limite unilatérale ; l'équ
 
 #### Solution
 
-De $v=sD_1\omega_1/2$, avec $s=\pm1$, on déduit $\dot\omega_1=(2s/D_1)\dot v$. La loi du couple devient :
+De Q37, on déduit $\dot\omega_1=-(2/D_1)\dot v$. En reportant dans Q40, on obtient la loi du couple orienté sur $\vec z_0$.
 
-$$\boxed{C_m=\alpha\frac{\mathrm dv}{\mathrm dt},\qquad \alpha=s\frac{2J_{\mathrm{eq}}}{\eta D_1}}$$
+$$
+\begin{aligned}
+C_m&=\alpha\frac{\mathrm dv}{\mathrm dt},\\
+\alpha&=-\frac{2J_{\mathrm{eq}}}{\eta D_1}.
+\end{aligned}
+$$
 
-Pour un couple et une vitesse moteur orientés dans le sens de l'avance, le coefficient est positif. Son module est d'environ $6{,}65\,\mathrm{kg\,m}$ avec les données numériques de la suite. Multiplié par une accélération, il donne bien des $\mathrm{N\,m}$.
+Le module de $\alpha$ vaut environ $6{,}65\,\mathrm{kg\,m}$ avec les données numériques de la suite. Multiplié par une accélération, il donne bien des $\mathrm{N\,m}$.
 
 ### Q42
 > [!INDICATION]
@@ -651,12 +646,15 @@ Le premier segment a pour pente $+a_c$ et le second pour pente $-a_c$ ; hors de 
 
 $$C_*=\frac{2\times0{,}064\times(0{,}3\times9{,}81)}{0{,}55\times0{,}035}\,\mathrm{N\,m}\simeq 19{,}6\,\mathrm{N\,m}.$$
 
-Pour tracer, placer des sauts à $0$, $1$ et $2\,\mathrm s$ et relier par des horizontales :
+Sur l'axe $\vec z_0$, le couple est négatif pendant l'accélération et positif pendant le freinage. Le modèle donne des sauts à $0$, $1$ et $2\,\mathrm s$.
 
-| Convention de couple | Repos initial | Accélération (1 s) | Freinage (1 s) | Repos final |
-|---|---:|---:|---:|---:|
-| Positif dans le sens moteur de l'avance | 0 | $+C_*$ | $-C_*$ | 0 |
-| Sur $+\vec z_0$, attache au brin supérieur | 0 | $-C_*$ | $+C_*$ | 0 |
+```text
+ Cₘ (N·m)
+ +19,6           ┌────────┐
+     0 ─┬────────┼────────┴──────→ t (s)
+ −19,6  └────────┘
+        0        1        2
+```
 
 Le couple a donc le signe de la vitesse angulaire en accélération et le signe opposé en décélération. **C'est le tracé de la loi à $\alpha$ constant demandée.** Pour calculer finement un freinage réel avec inversion du flux de puissance, il faudrait distinguer régime moteur et régime récepteur dans le modèle des pertes.
 
@@ -676,21 +674,31 @@ Le constructeur annonce $C_{m,\max}=32\,\mathrm{N\,m}$. La sollicitation maximal
 
 #### Solution
 
-Voici le **principe de repérage** sur la partie positive d'un essai, et non la transcription d'une mesure :
+Sur la figure 16, suivre l'essai 1 (trait plein) jusqu'à $1\,\mathrm s$. La première crête est voisine de $3{,}84\,\mathrm{m\,s^{-2}}$ à $0{,}16\,\mathrm s$. Le premier creux est proche de $2{,}4\,\mathrm{m\,s^{-2}}$ à $0{,}35\,\mathrm s$. Ensuite, la courbe oscille autour d'un niveau d'environ $2{,}9\,\mathrm{m\,s^{-2}}$ avant l'inversion.
 
 ```text
-accélération
-   a1 |         sommet 1
-      |           /\
- ainf |----------/--\---- oscillations puis plateau ----
-      |         /
-    0 +------------------------------------------------ temps
-      0                                              1 s
+a (m·s⁻²)
+4,0 │        ●
+    │       • ••
+    │           ••
+3,0 │······•······••······••••••••··••••··•••····••·····
+    │     •         ••  ••        ••    ••   •  •  ••••
+    │                 •●                      ••       •
+2,0 │    •
+    │   •
+    │  •
+1,0 │
+    │ •
+    │•
+0,0 └┬───────┬─────────┬───────────────────────────────┬→ t (s)
+     0      0,16      0,35                           1
 ```
 
-Sur la courbe effective, lire $a_1$ et estimer $a_\infty$ dans la zone établie. Le dépassement en pourcentage est $100(a_1-a_\infty)/a_\infty$. Une construction directe consiste à tracer l'horizontale $1{,}20a_\infty$ : le premier sommet doit rester **strictement au-dessous**. Pour un plateau égal à la consigne, le seuil est $3{,}532\,\mathrm{m\,s^{-2}}$, soit un excès maximal strict de $0{,}589\,\mathrm{m\,s^{-2}}$.
+Le dépassement relatif à ce niveau établi vaut
 
-La figure 16 extraite ne contient pas les ordonnées des tracés d'essai. Le croquis coté et le verdict expérimental pour Id 1.1.1.1.2 ne peuvent donc pas être restitués. Employer la valeur du modèle de Q34 à la place du pic mesuré ne serait pas une validation expérimentale.
+$$D_1\simeq\frac{3{,}84-2{,}9}{2{,}9}\simeq 32\,\%.$$
+
+**Id 1.1.1.1.2 n'est pas satisfaite.** Le verdict est le même avec un plateau arrondi à $3{,}0\,\mathrm{m\,s^{-2}}$, qui donne un dépassement d'environ 28 %.
 
 ### Q45
 > [!INDICATION]
@@ -702,9 +710,13 @@ Pour chaque couple d'essais, la figure 17 représente $r_{ij}=100(a_i-a_j)/a_i$.
 
 $$|a_i-a_j|<0{,}05|a_i|.$$
 
-Sur un plateau proche de $+0{,}3g$ ou $-0{,}3g$, la tolérance est donc d'environ **$0{,}15\,\mathrm{m\,s^{-2}}$** entre les deux mesures. À la transition autour de $1\,\mathrm s$, un petit décalage temporel peut produire un très grand écart relatif, surtout si $a_i$ passe près de zéro. Cette zone est exclue par le protocole d'interprétation.
+Sur les plateaux, les trois tracés de la figure 17 restent entre environ $-3\,\%$ et $+3\,\%$ **selon la graduation affichée**. Le pic d'écart autour du changement de signe de l'accélération appartient à la transition exclue par l'énoncé. La lecture demandée donne ainsi **Id 1.1.1.3.1 satisfaite** pour les trois essais à 80 kg.
 
-**Le résultat que demande de mettre en évidence Q45 est la répétabilité conforme à 80 kg** (Id 1.1.1.3.1). Les seuils sont chiffrables, mais le maximum effectivement atteint sur les plateaux n'est pas conservé dans le texte de la figure 17. On ne peut pas lui attribuer un pourcentage mesuré.
+Un contrôle sur la figure 16 révèle une incohérence d'échelle. Vers $0{,}70\,\mathrm s$, les essais 1 et 2 donnent respectivement environ $2{,}80$ et $2{,}30\,\mathrm{m\,s^{-2}}$.
+
+$$\frac{2{,}80-2{,}30}{2{,}80}\simeq 0{,}18.$$
+
+Cette fraction représente **18 %**, alors que l'ordonnée correspondante de la figure 17 est voisine de $0{,}18$ sur un axe étiqueté en pourcentage. La conformité déduite de la graduation de la figure 17 reste donc à confirmer sur les données expérimentales.
 
 ### IV.C — Évolutions du modèle multiphysique
 
@@ -714,9 +726,7 @@ Sur un plateau proche de $+0{,}3g$ ou $-0{,}3g$, la tolérance est donc d'enviro
 
 #### Solution
 
-Dans le premier modèle, une transformation rigide associe directement translation et rotation. Sur le prototype, le chariot est entraîné par la **courroie C2 entre les poulies 3 et 4**. La prise en compte de la souplesse de cette transmission est l'interprétation mécanique de l'ajout entouré. Une courroie peut s'allonger sous effort puis restituer l'énergie élastique : couplée aux inerties, elle permet des oscillations que la contrainte cinématique parfaitement rigide éliminait.
-
-C'est bien une modification du **modèle mécanique**, non un nouveau correcteur PI. Le texte et le contraste des deux transmissions permettent cette identification ; les symboles et les paramètres internes de l'ovale ne sont pas restitués dans l'extraction.
+Dans le premier modèle, une transformation rigide associe directement translation et rotation. Sur le prototype, le chariot est entraîné par la **courroie C2 entre les poulies 3 et 4**. Dans l'ovale de la figure 21, le ressort et l'amortisseur en parallèle représentent respectivement sa souplesse et la dissipation. L'allongement de la courroie permet de stocker de l'énergie élastique. Couplé aux inerties, ce stockage explique les oscillations supplémentaires qu'on observe sur la figure 18.
 
 ## Partie V — Synthèse des performances réalisées par le modèle multiphysique n°2 et évolution du prototype (ou dispositif expérimental) du Sled 0,3 g
 
@@ -739,9 +749,17 @@ Sur chacune des cinq simulations positives, on peut en principe vérifier le niv
 | Id 1.1.1.2.1, précision | Comparer $a_\infty$ à $a_c=2{,}943\,\mathrm{m\,s^{-2}}$ | $a_\infty$ hors de l'intervalle **ouvert** $(0{,}9a_c\,;\,1{,}1a_c)$ |
 | Id 1.1.1.4.1, rapidité | Repérer l'entrée après laquelle la courbe ne ressort plus de $[0{,}95a_\infty\,;\,1{,}05a_\infty]$ avant la fin du palier | $t_{r,5\,\%}>0{,}25\,\mathrm s$ |
 
-Pour s'aider du quadrillage, l'intervalle de précision est environ $(2{,}649\,;\,3{,}237)\,\mathrm{m\,s^{-2}}$. Si le plateau vaut la consigne, la crête limite est à $3{,}532\,\mathrm{m\,s^{-2}}$ et la bande à 5 % s'étend de $2{,}796$ à $3{,}090\,\mathrm{m\,s^{-2}}$. Pour chaque critère en échec, reporter la première masse en défaut dans l'ordre **30, 50, 80, 100, 150 kg**, puis vérifier les courbes de masses supérieures avant d'écrire « à partir de ». Ces masses sont discrètes : le graphe ne donnerait pas à lui seul une masse critique exacte entre deux simulations.
+La figure 19 donne un plateau voisin de $3{,}0\,\mathrm{m\,s^{-2}}$ pour les courbes établies. Sur le quadrillage, cela place la crête limite à $3{,}60\,\mathrm{m\,s^{-2}}$ et la bande à 5 % entre $2{,}85$ et $3{,}15\,\mathrm{m\,s^{-2}}$. On relève les valeurs approximatives suivantes.
 
-Les axes et la légende de la figure 19 sont présents, pas les cinq tracés. **La liste effective des critères non validés et leurs masses seuils ne sont pas déductibles de cette extraction.** On ne peut pas davantage lire des marges de Bode sur ce graphe, ni vérifier la répétabilité en comparant des simulations de masses volontairement différentes.
+| Masse du passager (kg) | 30 | 50 | 80 | 100 | 150 |
+|---|---:|---:|---:|---:|---:|
+| Première crête ($\mathrm{m\,s^{-2}}$) | 3,71 | 3,89 | 4,11 | 4,22 | 4,50 |
+| Dépassement par rapport à 3,0 ($\%$) | 24 | 30 | 37 | 41 | 50 |
+| Entrée définitive dans la bande à 5 % (s) | 0,31 | 0,35 | 0,52 | 0,71 | Au-delà du tracé |
+
+Le dépassement (Id 1.1.1.1.2) et le temps de réponse (Id 1.1.1.4.1) sont **non validés dès la première masse testée, 30 kg**. Pour cette masse, la crête dépasse déjà $3{,}60\,\mathrm{m\,s^{-2}}$ et le retour définitif dans la bande a lieu après $0{,}25\,\mathrm s$. Les masses supérieures échouent également sur ces deux critères.
+
+Les courbes établies sont à environ 2 % de la consigne nominale, dans la tolérance de précision de 10 %. La courbe à 150 kg oscille encore à $1\,\mathrm s$, donc sa dernière valeur affichée ne suffit pas pour mesurer l'erreur en régime permanent.
 
 > [!PIEGE]
 > Pour le temps de réponse à 5 %, la première traversée de la bande ne suffit pas : une oscillation ultérieure peut en ressortir. Pour la précision, à l'inverse, le pic transitoire n'est pas le niveau à comparer à la consigne.
@@ -755,10 +773,10 @@ Les axes et la légende de la figure 19 sont présents, pas les cinq tracés. **
 Sur la figure B, repasser le chemin suivant :
 
 1. Du **Début** aller au **Prédimensionnement**, puis au **Modèle sans correction** et à l'initialisation $(0,0)$ des compteurs. Le premier test **simulé/attendu** a pour réponse **Oui, il y a un écart**, puisque la précision est très insuffisante.
-2. Descendre vers **Modèle avec correction**. Le P ne résout pas le compromis précision/dépassement : si l'on reporte cette recherche de réglage, elle correspond à une boucle **Oui** vers la correction. La version corrigée simulée et retenue pour construire le Sled est le modèle n°1 avec PI.
-3. Suivre **« Non et $n_{\mathrm{exp}}=0$ »** vers **Dispositif expérimental** : le réglage nominal est retenu comme suffisant pour passer à la réalisation. Cette branche traduit la décision prise à la fin de III.B.4, non une certification de chaque seuil pour chaque masse.
+2. Descendre vers **Modèle avec correction**. Le P est écarté au calcul sur le compromis précision/dépassement. La version corrigée simulée et retenue pour construire le Sled est le modèle n°1 avec PI.
+3. Suivre **« Non et $n_{\mathrm{exp}}=0$ »** vers **Dispositif expérimental**. Les vérifications de Q33 à Q35 valident les critères examinés pour ce réglage nominal.
 4. Après le premier prototype, le test porte cette fois sur **simulé/expérimental**. La réponse est **Oui, il y a un écart** : la réponse mesurée est plus oscillatoire que celle du modèle n°1 corrigé. Revenir à **Modèle avec correction** : on conserve le PI mais on améliore la modélisation de la transmission, d'où le modèle n°2.
-5. **Situation à entourer : comparaison des performances simulées du modèle n°2 aux performances attendues** (test sous « Modèle avec correction »). Q47 est précisément ce contrôle sur la plage de masses. S'il reste des critères en défaut, la sortie concernée est **Oui**, vers une nouvelle correction. On ne descend pas jusqu'à **Fin**.
+5. **Entourer le losange « Écart entre les performances simulées et attendues ? »** sous « Modèle avec correction », au stade du modèle n°2. Les deux écarts établis à Q47 conduisent à la branche **Oui**, vers une nouvelle correction à effectuer.
 
 En ne comptant que les versions corrigées effectivement soumises à simulation, et non le P écarté par calcul, on a **deux versions corrigées et un dispositif expérimental**, soit $(2,1)$. Rien dans le parcours ne correspond à la construction du Sled $1g$.
 
