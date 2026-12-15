@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Après exactement $n$ impulsions, l’évolution du système est décrite par $K^n$. Mais si l’on regarde le système à un instant fixé $t$, le nombre d’impulsions est aléatoire. La matrice $H_t$ combine les différents $K^n$ avec les poids d’une loi de Poisson. Le but est de savoir si les lignes de $H_t$ finissent par devenir identiques, et de mesurer à quelle vitesse l’état initial est oublié.
@@ -336,7 +338,7 @@ Par ailleurs, **$H_tp(X)=p(X)$** puisque $p(X)$ est un multiple de $U$. Les deux
 
 ### Q18
 > [!INDICATION]
-> La minoration de Q10 ne vaut avec une constante strictement positive que sur un certain sous-espace. Vérifier que le vecteur auquel on souhaite l’appliquer y reste pendant l’évolution.
+> À quelle condition peut-on appliquer Q10 à $H_tY$ sans soustraire son projeté ? Vérifier que cette condition est satisfaite pendant l’évolution.
 
 > [!INDICATION]
 > Une fois l’inégalité différentielle obtenue, chercher un facteur exponentiel qui rende décroissante la fonction multipliée par ce facteur.
