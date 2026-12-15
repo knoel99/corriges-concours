@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — sti2d 2i2d ee mayotte 2022 photovoltaique 2022 · Corrigé guidé
+# Bac technologique STI2D — Énergie et environnement, Mayotte 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -297,7 +299,7 @@ Tôt le matin, l’orientation qui ferait le mieux face au Soleil masquerait une
 | De 10 h à 18 h | Tracking | Suivre directement le Soleil |
 | Après 18 h | Backtracking | Éviter l’ombre de la rangée ouest |
 
-Pour la matinée demandée, **le changement de mode a lieu à 10 h**. Le tracé du DR3 s’arrête à 14 h, quand le Soleil est au plus haut. Par symétrie, la limite du soir se situe quatre heures après 14 h.
+Pour la matinée demandée, **le changement de mode a lieu à 10 h**. Le tracé du DR3 s’arrête à 14 h. L’horaire de 18 h est donné par la correction officielle et complète le tableau pour la fin de journée.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -369,7 +371,9 @@ Le côté gauche est rectiligne et oblique à partir de la deuxième bande. Pour
 
 Si $L_i$ est la longueur utilisable en mètres de la bande $i$, le nombre de blocs est la partie entière du quotient suivant.
 
-$$n_i=\left\lfloor\frac{L_i}{15}\right\rfloor$$
+$$
+n_i=\left\lfloor\frac{L_i}{15}\right\rfloor
+$$
 
 | Bande | Longueur utilisable (m) | Blocs entiers | Repères de droite à gauche |
 |---|---:|---:|---|
@@ -380,7 +384,9 @@ $$n_i=\left\lfloor\frac{L_i}{15}\right\rfloor$$
 
 Le contrôle des longueurs confirme le choix. Dans la deuxième bande, trente blocs occupent 450 m et il reste 5 m. Dans la troisième, vingt-six blocs occupent 390 m et il reste 10 m. Aucun des deux restes ne suffit pour placer un bloc supplémentaire.
 
-$$34+30+26+11=101$$
+$$
+34+30+26+11=101
+$$
 
 **Les quatre bandes accueillent bien 101 blocs** tout en laissant libres les zones de circulation.
 
@@ -401,7 +407,7 @@ $$
 
 Le DT2 indique **11 817 modules**, en accord avec l’implantation proposée. Un second contrôle sera possible en multipliant cet effectif par la puissance nominale d’un module pour retrouver la puissance totale du champ photovoltaïque.
 
-## Partie 4 — Comment assurer le non-renversement des portiques en cas de rafale de vent inattendue ?
+## Partie 4 — Comment assurer l’ancrage des portiques en cas de vent extrême ?
 
 **Première option de la partie commune.** Le portique supporte treize panneaux, mais le calcul du moment porte sur le poteau intermédiaire seul. **Rappel de cours.** Une force se décompose en projections signées. Son moment par rapport à un point dépend de la distance perpendiculaire entre ce point et sa droite d’action.
 
@@ -505,7 +511,7 @@ Un ancrage sur **1,5 m de profondeur** permet au sol de réagir tout le long de 
 
 Les pressions latérales du sol s’exercent à différentes profondeurs. Elles peuvent ainsi créer un moment résistant qui s’oppose au renversement calculé en Q4.4. **L’ancrage profond répond aux trois sollicitations.** La résistance du sol et les dimensions détaillées du profil seraient nécessaires pour vérifier par le calcul que 1,5 m suffit.
 
-## Partie 5 — Comment obtenir la vitesse du vent pour piloter le tracker ?
+## Partie 5 — Comment mesurer la vitesse du vent pour piloter le tracker ?
 
 **Seconde option de la partie commune.** La station météorologique transforme une vitesse de vent en tension, puis en un nombre transmis au contrôleur. **Rappel de cours.** La sensibilité d’un capteur mesure la variation de sa sortie par unité de la grandeur mesurée. Le pas d’un convertisseur sépare deux codes successifs.
 
@@ -582,12 +588,12 @@ Un pas de 39,2 mV est plus de quatre fois plus petit que cette variation. Pour l
 
 $$
 \begin{aligned}
-\Delta v_{\mathrm{pas}} &= 3{,}6\,\frac{q}{s} \\
-\Delta v_{\mathrm{pas}} &\approx 0{,}71\ \mathrm{km/h}.
+\Delta v_{\mathrm{pas}} &= \frac{q}{s} \\
+\Delta v_{\mathrm{pas}} &\approx 0{,}196\ \mathrm{m/s}.
 \end{aligned}
 $$
 
-**Le convertisseur est suffisamment fin pour l’exigence de ±3 km/h.** Ce calcul porte sur la numérisation. La précision propre de l’anémomètre interviendrait aussi dans une vérification de l’ensemble de la chaîne de mesure.
+Ce pas vaut environ 0,71 km/h. **Le convertisseur est suffisamment fin pour l’exigence de ±3 km/h.** Ce calcul porte sur la numérisation. La précision propre de l’anémomètre interviendrait aussi dans une vérification de l’ensemble de la chaîne de mesure.
 
 ### Q5.4
 
@@ -741,7 +747,9 @@ $$
 
 Les 101 blocs doivent tous être raccordés. On commence par répartir le même nombre de blocs sur les six entrées.
 
-$$101=6\times16+5.$$
+$$
+101=6\times16+5.
+$$
 
 Six groupes de seize utilisent 96 blocs. Il en reste cinq. En ajoutant un bloc à chacun des cinq premiers groupes, l’écart maximal entre groupes se limite à un seul bloc.
 
@@ -847,7 +855,7 @@ $$
 
 #### Solution
 
-On suppose que le gain relatif mesuré sur une partie de la centrale s’applique à l’ensemble. Les 4 970 MWh correspondent à la production annuelle qui serait obtenue avec des panneaux fixes. On leur applique le rapport exact des deux énergies de la QA.2.
+On suppose que le gain relatif mesuré sur une partie de la centrale s’applique à l’ensemble. Les 4 970 MWh correspondent à la production annuelle qui serait obtenue avec des panneaux fixes. On leur applique le gain relatif de la QA.2, calculé en divisant les 196 kWh gagnés par les 1 330 kWh de la structure fixe.
 
 $$
 \begin{aligned}

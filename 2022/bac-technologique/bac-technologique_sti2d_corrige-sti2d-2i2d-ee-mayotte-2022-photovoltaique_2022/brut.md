@@ -1,14 +1,12 @@
-# Bac technologique STI2D — Corrigé — sti2d 2i2d ee mayotte 2022 photovoltaique 2022 · Corrigé
+# Bac technologique STI2D — Énergie et environnement, Mayotte 2022 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
+**Révision** · GPT-6.2 Sol Ultra standard
 
-La centrale photovoltaïque de Porette de Nérone, en Corse, produit près de 5 700 MWh par an. L’étude porte sur le choix du site, l’orientation et l’implantation des panneaux, leur tenue au vent et la conversion de l’énergie solaire en électricité.
-
-L’épreuve dure **4 h**. Dans la partie commune (2 h 30, 12 points), les parties 1, 2, 3 et 6 sont obligatoires et le candidat choisit **la partie 4 ou la partie 5**. Les deux options sont corrigées ici. Les parties A à D de l’enseignement spécifique Énergie et environnement (1 h 30, 8 points) sont toutes obligatoires.
+Dans la partie commune, le candidat choisit **la partie 4 ou la partie 5**. Les deux options sont corrigées ici.
 
 ## Partie 1 — Pourquoi implanter la centrale à Porette de Nérone ?
 
@@ -170,7 +168,7 @@ Sur le DR3, on cherche parmi les positions en pointillés celle pour laquelle le
 
 **Le matin, le système fonctionne en backtracking jusqu’à 10 h, puis en tracking à partir de 10 h.** Le premier mode réduit l’inclinaison pour éviter l’ombre entre rangées. Le second oriente les panneaux au plus près de la perpendiculaire aux rayons.
 
-Par symétrie autour de 14 h, le suivi direct s’étend **de 10 h à 18 h**. La correction d’ombrage reprend après 18 h, tant que le Soleil éclaire le site.
+Pour le reste de la journée, la correction officielle indique que le tracking se poursuit jusqu’à 18 h, puis que le backtracking reprend tant que le Soleil éclaire le site.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -244,7 +242,7 @@ $$
 
 **Les 11 817 panneaux correspondent exactement à l’effectif du DT2.**
 
-## Partie 4 — Comment assurer le non-renversement des portiques en cas de rafale de vent inattendue ?
+## Partie 4 — Comment assurer l’ancrage des portiques en cas de vent extrême ?
 
 ### Q4.1
 
@@ -314,7 +312,7 @@ $$
 
 **L’enfouissement de 1,5 m** mobilise le sol autour du poteau. Les réactions verticales s’opposent à l’enfoncement ou à l’arrachement et les réactions latérales réparties en profondeur s’opposent au renversement. La vérification numérique de la profondeur nécessiterait les caractéristiques du sol.
 
-## Partie 5 — Comment obtenir la vitesse du vent pour piloter le tracker ?
+## Partie 5 — Comment mesurer la vitesse du vent pour piloter le tracker ?
 
 ### Q5.1
 
@@ -468,7 +466,9 @@ $$
 
 La division du nombre de blocs par le nombre d’onduleurs donne
 
-$$101=6\times16+5.$$
+$$
+101=6\times16+5.
+$$
 
 Après attribution de seize blocs à chacun, les cinq blocs restants sont affectés à cinq onduleurs distincts. Sur le DR7, on inscrit donc **17 blocs sur chacun des onduleurs 1 à 5 et 16 blocs sur l’onduleur 6**.
 
@@ -620,7 +620,9 @@ L’onduleur MPPT adapte la tension pour atteindre le sommet de chaque courbe de
 
 Sur chaque palier de deux heures, l’énergie du panneau à tension constante vaut
 
-$$E_{\mathrm{C}}=P_{\mathrm{C}}\,\Delta t.$$
+$$
+E_{\mathrm{C}}=P_{\mathrm{C}}\,\Delta t.
+$$
 
 Par exemple, à 200 W/m², la puissance de 58 W fournit 116 Wh en deux heures.
 
@@ -634,7 +636,9 @@ Par exemple, à 200 W/m², la puissance de 58 W fournit 116 Wh en deux heures.
 
 Avec la commande MPPT, on applique la même durée à la puissance maximale de chaque palier.
 
-$$E_{\mathrm{MPPT}}=P_{\max}\,\Delta t.$$
+$$
+E_{\mathrm{MPPT}}=P_{\max}\,\Delta t.
+$$
 
 | Éclairement (W/m²) | 200 | 400 | 600 | 800 | 1 000 |
 |---|---:|---:|---:|---:|---:|
@@ -748,9 +752,3 @@ $$
 $$
 
 Les onduleurs et les transformateurs ont respectivement des rendements de 98 % et 96 %. **Les panneaux photovoltaïques ont le rendement le plus faible, avec 19,6 %.**
-
-## Bilan
-
-La centrale de **101 blocs et 11 817 modules** produit, en bilan annuel, davantage que la consommation des habitants d’Aléria. L’investissement est amorti au cours de la dix-neuvième année dans les deux hypothèses de production.
-
-Le suivi solaire procure **environ 14,6 % de gain annuel net** après alimentation des moteurs. Le MPPT apporte **9,85 % sur les cinq paliers étudiés**. Le rendement de conversion du rayonnement en électricité livrée au réseau est de **18,3 %**.
