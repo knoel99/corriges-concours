@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 21-SCIPCJ2ME2 dure quatre heures. La partie de sciences de l’ingénieur (trois heures indicatives, coefficient 12) étudie l’autonomie énergétique et la propulsion du navire Energy Observer. Les sous-parties 1 et 2 sont obligatoires. Le candidat choisit ensuite entre le pilotage des ailes (sous-partie 3) et la gestion de l’énergie (sous-partie 4). La partie de sciences physiques (une heure indicative, coefficient 4) propose trois exercices dont deux sont à traiter. Les deux parties sont à rédiger sur des copies séparées. Le corrigé couvre toutes les options.
@@ -116,7 +118,7 @@ En série, les tensions des panneaux s’additionnent. En parallèle, les intens
 
 #### Solution
 
-**Avec apport solaire**, le premier jour, le taux mesuré culmine vers 95 à 96 %, quelques points au-dessus du taux simulé qui atteint environ 90 %. Le deuxième jour, les valeurs restent plus proches, autour de 70 à 78 %, avec des variations et des instants de maximum différents.
+**Avec apport solaire**, le premier jour, le taux mesuré culmine vers 95 à 96 %, quelques points au-dessus du taux simulé qui atteint environ 90 %. En milieu de deuxième journée, les deux taux sont proches, autour de 70 à 78 %. Ils s’écartent ensuite. Vers 21 h 02, on lit environ 55 % de charge mesurée et 65 % de charge simulée.
 
 **Sans apport solaire**, les deux courbes montrent une décharge suivie d’une recharge par la pile. Les pentes de décharge sont du même ordre, particulièrement au début de la première nuit. La simulation fait remonter les batteries à 80 % plus rapidement après le déclenchement de la pile. En deuxième soirée, la courbe mesurée atteint 30 % plus tôt que la simulation.
 
@@ -473,7 +475,7 @@ Sur la médiatrice, les chemins depuis les deux enceintes ont même longueur. Le
 
 #### Solution
 
-Pour des sources synchrones émises en phase, les ondes interfèrent destructivement si elles arrivent en opposition de phase. En notant $\delta=|D_1-D_2|$ la différence de marche,
+Deux ondes de même fréquence émises en phase interfèrent destructivement lorsqu’elles arrivent en opposition de phase. En notant $\delta=|D_1-D_2|$ la différence de marche,
 
 $$\boxed{\delta=\left(k+\frac12\right)\lambda}$$
 
@@ -483,7 +485,7 @@ Avec $\delta$ pris positif ou nul, on choisit $k$ entier positif ou nul. L’att
 
 #### Solution
 
-La différence de marche vaut $|3{,}34-3{,}00|\ \mathrm{m}$, soit $0{,}34\ \mathrm{m}$. Pour cette différence de marche fixée, la plus grande longueur d’onde destructive correspond au premier ordre, $k=0$.
+La différence de marche vaut $|3{,}34-3{,}00|\ \mathrm{m}$, soit $0{,}34\ \mathrm{m}$. Pour cette différence de marche fixée, la longueur d’onde $\lambda=2\delta/(2k+1)$ est maximale pour le plus petit entier admissible, $k=0$.
 
 $$\lambda_1=2|D_1-D_2|$$
 
@@ -493,7 +495,7 @@ $$\boxed{\lambda_1=0{,}68\ \mathrm m}$$
 
 #### Solution
 
-On utilise la relation $f=c/\lambda$ dans la condition d’interférence destructive.
+Avec $c=v_{\mathrm{son}}=340\ \mathrm{m\,s^{-1}}$, on utilise la relation $f=c/\lambda$ dans la condition d’interférence destructive.
 
 $$f_k=\frac{(2k+1)c}{2\delta}$$
 
@@ -503,7 +505,7 @@ Ici, $c/(2\delta)$ vaut 500 Hz. Les quatre premières fréquences atténuées so
 
 #### Solution
 
-En allant vers O, intersection de l’axe de déplacement et de la médiatrice, les deux distances aux enceintes se rapprochent. La différence de marche décroît. À ordre $k$ fixé, la fréquence d’atténuation varie comme $1/\delta$. **Les fréquences perturbées augmentent et sortent progressivement du domaine audible.** En O, les deux chemins sont égaux et les composantes émises en phase interfèrent constructivement.
+En allant vers O, intersection de l’axe de déplacement et de la médiatrice, les deux distances aux enceintes se rapprochent. La différence de marche décroît. Pour une valeur fixée de $k$, la fréquence d’atténuation varie comme $1/\delta$. **Les fréquences perturbées augmentent et sortent progressivement du domaine audible.** En O, les deux chemins sont égaux et les composantes émises en phase interfèrent constructivement.
 
 ### Q7
 
