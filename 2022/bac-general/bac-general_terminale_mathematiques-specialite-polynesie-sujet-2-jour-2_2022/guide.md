@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre et traite uniquement ceux-ci sur sa copie. Chaque exercice vaut sept points et le total est ramené sur vingt. Les calculatrices avec mode examen actif et les calculatrices sans mémoire de type collège sont autorisées.
@@ -14,7 +16,7 @@ Pour choisir vos exercices, parcourez aussi leurs dernières questions. Le calcu
 
 ## Exercice 1 — Fonctions, primitives, probabilités
 
-Pour le QCM, une seule lettre est attendue par question et aucune justification n’est demandée. Les calculs ci-dessous montrent comment vérifier chaque choix.
+Pour le QCM, indiquez le numéro de chaque question et une seule lettre de réponse. Aucune justification n’est demandée. Les calculs ci-dessous montrent comment vérifier chaque choix.
 
 ### Q1
 
@@ -172,12 +174,15 @@ La première information porte sur l’ensemble des casques. Les deux taux de d�
 
 #### Solution
 
-Les deux niveaux de l’arbre sont décrits dans le tableau. Les deux dernières colonnes donnent des probabilités conditionnelles.
+Les deux niveaux de l’arbre sont décrits dans le tableau. Pour chaque catégorie $E$, les deux dernières colonnes donnent les probabilités conditionnelles de défaut et d’absence de défaut.
 
-| Catégorie | Probabilité de la catégorie | Défaut dans cette catégorie | Absence de défaut dans cette catégorie |
-| --- | --- | --- | --- |
-| $C$ | $0{,}20$ | $0{,}10$ | $0{,}90$ |
-| $\overline C$ | $0{,}80$ | $0{,}02$ | $0{,}98$ |
+$$
+\begin{array}{c|ccc}
+E & P(E) & P_E(D) & P_E(\overline D)\\ \hline
+C & 0{,}20 & 0{,}10 & 0{,}90\\
+\overline C & 0{,}80 & 0{,}02 & 0{,}98
+\end{array}
+$$
 
 On multiplie la probabilité de la première branche par la probabilité conditionnelle portée par la seconde branche.
 
@@ -416,14 +421,17 @@ $$
 
 Cette expression est strictement positive pour $0\le x<100$ et nulle en $100$. **La fonction $f$ est strictement croissante sur $[0\,;\,100]$.**
 
-| $x$ | $0$ | | $100$ |
-| --- | --- | --- | --- |
-| $f(x)$ | $0$ | $\nearrow$ | $80$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 100\\ \hline
+f(x) & 0 & \nearrow & 80
+\end{array}
+$$
 
 ### Q3b
 
 > [!INDICATION]
-> Initialisez avec $u_0$ et $u_1$. Au rang suivant, il faut comparer $u_{n+1}$ à $u_{n+2}$ et conserver une borne supérieure.
+> Initialisez avec $u_0$ et $u_1$. Au rang suivant, il faut comparer $u_{n+1}$ à $u_{n+2}$ et conserver le même majorant.
 
 > [!INDICATION]
 > Appliquez la fonction croissante $f$ à la comparaison des deux termes consécutifs, puis utilisez la valeur de $f(100)$.
@@ -468,7 +476,7 @@ $$
 ### Q3c
 
 > [!INDICATION]
-> Associez l’ordre des deux termes consécutifs et la borne supérieure à un théorème sur les suites.
+> Associez l’ordre des deux termes consécutifs et l’existence d’un majorant à un théorème sur les suites.
 
 #### Solution
 
@@ -661,7 +669,7 @@ Le volume d’un tétraèdre est le tiers du produit de l’aire d’une face pa
 > Identifiez la face du cube qui contient les trois points $A$, $I$ et $B$.
 
 > [!INDICATION]
-> Dans cette face, cherchez deux directions sécantes auxquelles l’arête $(GF)$ est orthogonale.
+> Dans cette face, cherchez deux droites sécantes auxquelles la droite $(GF)$ est orthogonale.
 
 #### Solution
 
@@ -783,4 +791,4 @@ $$
 - Pour une limite contenant un logarithme, cherchez une forme qui fait apparaître une limite de référence. Pour une tangente, réunissez la valeur de la fonction et celle de la dérivée au même point.
 - Dans un arbre pondéré, multipliez les probabilités le long d’un chemin et additionnez celles des chemins disjoints qui réalisent l’événement. Dans un modèle binomial, traduisez « au moins un » par le complément de « aucun » avant de calculer un seuil.
 - Pour une suite $u_{n+1}=f(u_n)$, étudiez les variations de $f$ sur un intervalle qui contient les termes. Démontrez la convergence avant de chercher la limite par l’équation de point fixe.
-- En géométrie de l’espace, deux directions non colinéaires d’un plan suffisent pour vérifier qu’un vecteur est normal. Lorsque le point et le plan définissent un tétraèdre, changer de face de base permet aussi de calculer la hauteur recherchée.
+- En géométrie de l’espace, deux directions non colinéaires d’un plan suffisent pour vérifier qu’un vecteur est normal. Lorsque le point est un sommet d’un tétraèdre dont la face opposée est dans le plan, changer de base permet aussi de calculer la hauteur recherchée.

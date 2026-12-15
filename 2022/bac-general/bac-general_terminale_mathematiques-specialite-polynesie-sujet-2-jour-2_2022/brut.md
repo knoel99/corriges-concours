@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure quatre heures. Le candidat choisit trois des quatre exercices, chacun sur sept points. Le corrigé traite les quatre exercices dans l’ordre du sujet. Il justifie les réponses au QCM, pour lequel la lettre suffit sur la copie.
+L’épreuve dure quatre heures. Le candidat choisit trois des quatre exercices, chacun sur sept points. Le corrigé traite les quatre exercices dans l’ordre du sujet. Il justifie les réponses au QCM, pour lequel le numéro de la question et la lettre choisie suffisent sur la copie.
 
 ## Exercice 1 — Fonctions, primitives, probabilités
 
@@ -172,7 +174,7 @@ $$
 
 #### Solution
 
-Les 35 commandes sont modélisées par 35 tirages indépendants avec remise. Pour chacun, le succès « le casque présente un défaut » a la même probabilité $p=0{,}036$. Comme $X$ compte les succès,
+La commande de 35 casques est modélisée par 35 tirages indépendants avec remise. Pour chacun, le succès « le casque présente un défaut » a la même probabilité $p=0{,}036$. Comme $X$ compte les succès,
 
 $$
 \boxed{X\sim\mathcal B(35\,;\,0{,}036)}
@@ -210,7 +212,7 @@ $$
 
 #### Solution
 
-Pour $n$ commandes, l’événement contraire d’« au moins un défaut » est « aucun défaut ». Par indépendance,
+Pour un lot de $n$ casques, l’événement contraire d’« au moins un défaut » est « aucun défaut ». Par indépendance,
 
 $$
 P(X\ge 1)=1-(0{,}964)^n
@@ -276,9 +278,12 @@ $$
 
 La dérivée est strictement positive pour $0\le x<100$ et nulle pour $x=100$. **La fonction $f$ est strictement croissante sur $[0\,;\,100]$.**
 
-| $x$ | $0$ | | $100$ |
-| --- | --- | --- | --- |
-| $f(x)$ | $0$ | $\nearrow$ | $80$ |
+$$
+\begin{array}{c|ccc}
+x & 0 & & 100\\ \hline
+f(x) & 0 & \nearrow & 80
+\end{array}
+$$
 
 ### Q3b
 
