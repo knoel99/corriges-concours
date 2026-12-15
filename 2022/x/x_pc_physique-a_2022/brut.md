@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de Physique A (épreuve n° 3, code XE) du concours d'admission 2022 de l'École polytechnique — ESPCI, filière PC, le mardi 26 avril 2022, durée 4 h, calculatrices non autorisées. Le sujet, intitulé « Flotter sous un liquide en lévitation », retrace le cheminement de l'article d'Apfel, Novkoski, Eddi et Fort (ESPCI, Nature 2020) : une vibration verticale du récipient peut stabiliser une poche d'air sous une couche de liquide, et un flotteur peut alors flotter « la tête en bas » à l'interface inférieure du liquide.
+Épreuve de Physique A (épreuve n° 3, code XE) du concours d'admission 2022 de l'École polytechnique — ESPCI, filière PC, le mardi 26 avril 2022, durée 4 h, calculatrices non autorisées. Le sujet, intitulé « Flotter sous un liquide en lévitation », retrace le cheminement de l'article d'Apffel, Novkoski, Eddi et Fort (ESPCI, Nature 2020) : une vibration verticale du récipient peut stabiliser une poche d'air sous une couche de liquide, et un flotteur peut alors flotter « la tête en bas » à l'interface inférieure du liquide.
 
 Le sujet comporte **40 questions en quatre parties** :
 
@@ -16,8 +18,6 @@ Le sujet comporte **40 questions en quatre parties** :
 - **Partie IV (Q32–Q40)** — équilibre d'un flotteur cylindrique : poussée d'Archimède, petites oscillations verticales, effet de la vibration du récipient, et équilibre stable sous le liquide en lévitation.
 
 L'énoncé demande des réponses courtes, sauf aux questions **10, 17, 23, 24, 25, 28** où une justification est explicitement requise.
-
-**Limite de la source** : le sujet disponible est une extraction textuelle ; les figures 1, 2 et 3 sont des images non lisibles. Pour les questions qui s'y appuient (Q10, Q11, Q15, Q31), la méthode est donnée et la réponse déductible du texte de l'énoncé est indiquée ; la limite est signalée dans la revue.
 
 ## Partie I — Comportement d'une bulle dans un bain en vibration
 
@@ -43,7 +43,7 @@ $$H \approx 10{,}3\ \text{m} \approx 10\ \text{m}$$
 
 ### Q3
 #### Solution
-La poussée d'Archimède est la résultante des forces de pression exercées par le liquide sur la bulle ; d'après le théorème d'Archimède, elle égale le poids du volume de liquide déplacé, soit en norme :
+La poussée d'Archimède, résultante des forces de pression exercées par le liquide sur la bulle, est opposée au poids du liquide déplacé. Sa norme vaut
 
 $$F_A = \rho_l V g$$
 
@@ -81,13 +81,13 @@ $$V(t) \approx V_1\left(1-\frac{P(t)-P_1}{P_1}\right) = V_1\left(1-\frac{\rho_l 
 
 ### Q7
 #### Solution
-En combinant Q5 et Q6 et en développant le produit au premier ordre :
+On note désormais $F_A=\vec F_A\cdot\vec e_z$ la composante verticale algébrique de la poussée. On multiplie le volume linéarisé de Q6 par $\rho_l(g+\ddot Z)$ sans supposer $\ddot Z$ petit devant $g$.
 
 $$F_A(t) \approx \rho_l V_1 g + \rho_l V_1\ddot Z(t)\left(1-\frac{\rho_l D g}{P_1}\right) - \frac{\rho_l^2 V_1 D}{P_1}\ddot Z(t)^2$$
 
 En moyennant sur une période $2\pi/\omega$, $\langle\ddot Z\rangle = 0$ et il reste :
 
-$$\langle F_A\rangle = \rho_l V_1 g - \frac{\rho_l^2 V_1 D}{P_1}\langle\ddot Z^2\rangle$$
+$$\langle F_A\rangle \approx \rho_l V_1 g - \frac{\rho_l^2 V_1 D}{P_1}\langle\ddot Z^2\rangle$$
 
 La correction au résultat statique de Q3 est bien **proportionnelle à $\langle\ddot Z^2\rangle$** (et négative : la vibration réduit la poussée moyenne). Avec $Z(t) = A\cos\omega t$ :
 
@@ -95,36 +95,41 @@ $$\langle\ddot Z^2\rangle = \frac{A^2\omega^4}{2}$$
 
 ### Q8
 #### Solution
-La bulle s'enfonce lorsque la poussée d'Archimède moyenne ne compense plus son poids (poids de l'air négligeable devant la poussée) : $\langle F_A\rangle = 0$, soit :
+Le poids de l'air étant négligeable, la bulle s'enfonce si $\langle F_A\rangle<0$. Au seuil, $\langle F_A\rangle=0$, d'où
 
 $$D^* = \frac{P_1 g}{\rho_l\langle\ddot Z^2\rangle}$$
 
 Avec $P_1\approx P_0 = \rho_l g H$ et $\langle\ddot Z^2\rangle = A^2\omega^4/2$, en introduisant le paramètre sans dimension :
 
-$$\Gamma = \frac{A\omega^2}{g}$$
+$$\gamma = \frac{A\omega^2}{g}$$
 
 on obtient :
 
-$$\boxed{D^* = \frac{2H}{\Gamma^2}}$$
+$$\boxed{D^* = \frac{2H}{\gamma^2}}$$
 
 ### Q9
 #### Solution
 À la profondeur $D^*$, l'écart relatif de pression vaut au maximum (Q5) :
 
-$$\frac{|P(t)-P_1|}{P_1} \approx \frac{\rho_l D^* A\omega^2}{P_0} = \frac{2}{\Gamma}$$
+$$\max_t\frac{|P(t)-P_1|}{P_1} \approx \frac{\rho_l D^* A\omega^2}{P_0} = \frac{2}{\gamma}$$
 
-car $D^* = 2H/\Gamma^2$ et $P_0 = \rho_l g H$. L'approximation $|P(t)-P_1|\ll P_1$ se traduit donc par :
+car $D^* = 2H/\gamma^2$ et $P_0 = \rho_l g H$. L'approximation $|P(t)-P_1|\ll P_1$ se traduit donc par :
 
-$$\boxed{\Gamma \gg 1}$$
+$$\boxed{\gamma \gg 1}$$
 
 **Interprétation physique** : l'amplitude d'accélération de la vibration, $A\omega^2$, doit être grande devant $g$ — la vibration du récipient doit être « violente », avec une accélération très supérieure à la pesanteur.
 
 ### Q10
 #### Solution
-Justification demandée. D'après la légende de la figure 1, $D^* = c/A^2$ avec $c = 5{,}5$ mm³ ; pour les amplitudes de la figure ($A$ de l'ordre du millimètre au centimètre), $D^*$ est de l'ordre du millimètre au centimètre.
+La figure 1 donne des profondeurs critiques d'environ $14$ à $25\ \mathrm{mm}$ pour les points expérimentaux. Avec $H\simeq 10\ \mathrm{m}$, le plus grand écart relatif de pression statique vérifie donc
 
-- Approximation $P_1\approx P_0$ : $D^*/H \lesssim 10^{-2}/10 \sim 10^{-3} \ll 1$, donc $P_1 = P_0(1+D^*/H) \approx P_0$ : **justifiée**.
-- Approximation $|P(t)-P_1|\ll P_1$ : d'après Q9, le rapport vaut $2/\Gamma$ à la profondeur $D^*$. Or $\Gamma^2 = A^2\omega^4/g^2 = 2HA^2/c$ (avec $\omega^4 = 2Hg^2/c$, voir Q11) ; pour $A \gtrsim 1$ mm, $\Gamma^2 \gtrsim 2\times10\times10^{-6}/(5{,}5\times10^{-9}) \sim 3{,}6\times10^3$, donc $\Gamma \gg 1$ et $2/\Gamma \ll 1$ : **justifiée**.
+$$\frac{P_1-P_0}{P_0}=\frac{D^*}{H}\lesssim 2{,}5\times 10^{-3}.$$
+
+D'après Q8 et Q9, la variation relative maximale au cours d'une période vaut
+
+$$\max_t\frac{|P(t)-P_1|}{P_1}\simeq\frac{2}{\gamma}=\sqrt{\frac{2D^*}{H}}.$$
+
+Elle est comprise entre environ $5\,\%$ et $7\,\%$.
 
 **Les deux approximations sont justifiées à la profondeur critique $D^*$.**
 
@@ -152,9 +157,9 @@ $$P(z) = P_a\frac{h_a}{h_a+z} \approx P_a\left(1-\frac{z}{h_a}\right)$$
 
 La variation de pression lorsque l'épaisseur vaut $h_a+z$ ($|z|\ll h_a$) est :
 
-$$\Delta P = -\frac{P_a}{h_a}z$$
+$$\delta P \simeq -\frac{P_a}{h_a}z$$
 
-La force de rappel subie par le liquide (surface $S$) vaut $\Delta P\times S$ ; la couche d'air se comporte comme un ressort de raideur :
+Au premier ordre, la force de rappel sur le liquide vaut $S\,\delta P$. La couche d'air se comporte comme un ressort de raideur
 
 $$\boxed{k = \frac{P_a S}{h_a}}$$
 
@@ -176,18 +181,23 @@ En notation complexe ($z = \mathrm{Re}(\underline z\,e^{i\omega t})$, excitation
 
 $$\underline z\left(\omega_0^2-\omega^2+i\frac{\omega_0\omega}{Q}\right) = A\omega^2$$
 
-Avec $x = \omega/\omega_0$, l'amplitude complexe du mouvement du liquide est :
+Avec $x=\omega/\omega_0$, on obtient pour le déplacement relatif au récipient
 
-$$\boxed{\underline{A_l} = A\,\frac{x^2}{1-x^2+i\dfrac{x}{Q}}}$$
+$$\underline z=A\,\frac{x^2}{1-x^2+i x/Q}.$$
+
+Le déplacement du liquide dans le laboratoire est $Z+z$. L'amplitude complexe correspondant à la figure 3 est donc
+
+$$\boxed{\underline{A_l}=A+\underline z=A\,\frac{1+i x/Q}{1-x^2+i x/Q}}.$$
 
 ### Q15
 #### Solution
-Sur la figure 3 (amplitude $A_l/A$ et déphasage en fonction de $\omega$) :
+La courbe pointillée de la figure 3 présente un pic étroit vers $103\ \mathrm{Hz}$, avec un déphasage proche de $-\pi/2$. On peut donc assimiler la fréquence du pic à la fréquence propre $f_0$ à la précision de lecture près.
 
-- la **pulsation propre** $\omega_0$ se lit à la **résonance** : position du pic de $A_l/A$, avec un déphasage de $-90°$ entre l'oscillation du liquide et celle du support ;
-- le **facteur de qualité** $Q$ se lit à la **hauteur du pic** ($A_l/A \approx Q$ à la résonance) ou à sa **largeur** ($\Delta\omega = \omega_0/Q$).
+$$\boxed{\omega_0=2\pi f_0\simeq 6{,}5\times10^2\ \mathrm{rad\,s^{-1}}}$$
 
-Les valeurs numériques de $\omega_0$ et $Q$ sont des lectures graphiques sur la figure 3, image non lisible dans l'extraction textuelle du sujet : la méthode est donnée ici et la limite est signalée dans la revue.
+À $x=1$, Q14 donne $\underline{A_l}/A=1-iQ$. Le gain du modèle vaut alors $\sqrt{1+Q^2}\simeq 12$ sur la figure, d'où
+
+$$\boxed{Q\simeq 12}$$
 
 ## Partie III — Étude de la stabilité d'une interface liquide-air
 
@@ -195,25 +205,32 @@ Les valeurs numériques de $\omega_0$ et $Q$ sont des lectures graphiques sur la
 
 ### Q16
 #### Solution
-La surface est $z = \xi(t)\cos kx$ ; sa pente vaut $\partial z/\partial x = -k\xi\sin kx$, de valeur maximale $k|\xi|$. La surface est peu inclinée en tout point si cette pente reste très inférieure à 1 à chaque instant :
+La surface est $z = \zeta(t)\cos kx$ ; sa pente vaut $\partial z/\partial x = -k\zeta\sin kx$, de valeur absolue maximale $k|\zeta|$. La surface est peu inclinée en tout point si cette pente reste très inférieure à 1 à chaque instant :
 
-$$\boxed{k|\xi(t)| \ll 1}$$
+$$\boxed{k|\zeta(t)| \ll 1}$$
 
 ### Q17
 #### Solution
-Justification demandée. Le champ de vitesses (1) s'écrit, les signes étant fixés par les conditions aux limites :
+Pour le champ (1) donné dans l'énoncé, $v_y=0$ et les deux autres composantes sont
 
-$$v_x(x,z,t) = -\dot\xi(t)\,e^{kz}\sin kx$$
+$$v_x(x,z,t) = -\dot\zeta(t)\,e^{kz}\sin kx$$
 
-$$v_z(x,z,t) = \dot\xi(t)\,e^{kz}\cos kx$$
+$$v_z(x,z,t) = \dot\zeta(t)\,e^{kz}\cos kx$$
 
-**Incompressibilité** : $\partial v_x/\partial x + \partial v_z/\partial z = -k\dot\xi e^{kz}\cos kx + k\dot\xi e^{kz}\cos kx = 0$. (vérifié)
+**Incompressibilité** : $\partial v_x/\partial x + \partial v_z/\partial z = -k\dot\zeta e^{kz}\cos kx + k\dot\zeta e^{kz}\cos kx = 0$.
 
-**Irrotationnalité** (composante selon $y$ du rotationnel) : $\partial v_z/\partial x - \partial v_x/\partial z = -k\dot\xi e^{kz}\sin kx + k\dot\xi e^{kz}\sin kx = 0$. (vérifié)
+Les composantes selon $x$ et $z$ du rotationnel sont nulles car $v_y=0$ et le champ est indépendant de $y$. Pour la dernière composante, on trouve
+
+$$\begin{aligned}
+(\vec\nabla\times\vec v)_y&=\frac{\partial v_x}{\partial z}-\frac{\partial v_z}{\partial x}\\
+&=-k\dot\zeta e^{kz}\sin kx+k\dot\zeta e^{kz}\sin kx=0.
+\end{aligned}$$
+
+L'écoulement est donc irrotationnel.
 
 **Conditions aux limites** :
-- à la surface libre $z\approx0$ : $v_z(x,0,t) = \dot\xi\cos kx = \partial(\xi\cos kx)/\partial t$, la composante verticale du fluide épouse bien le déplacement de la surface (condition cinématique linéarisée) ;
-- au fond $z = -h_l$ : $v_z = \dot\xi\,e^{-kh_l}\cos kx \approx 0$ car $kh_l\gg1$ ($h_l$ grande devant les autres longueurs caractéristiques).
+- À la surface $z=\eta(x,t)=\zeta(t)\cos kx$, la condition cinématique est $v_z=\partial_t\eta+v_x\partial_x\eta$. Au premier ordre, le produit est négligeable et on évalue la vitesse en $z=0$. On trouve bien $v_z(x,0,t)=\dot\zeta\cos kx=\partial_t\eta$.
+- Au fond $z=-h_l$, $v_z=\dot\zeta\,e^{-kh_l}\cos kx\simeq 0$ car $kh_l\gg 1$ dans l'approximation d'eau profonde.
 
 ### Q18
 #### Solution
@@ -221,43 +238,51 @@ Sur les parois verticales $x=0$ et $x=L_x$, la condition d'imperméabilité impo
 
 $$\boxed{k_n = \frac{n\pi}{L_x}}$$
 
-avec $n\in\mathbb{N}^*$.
+avec $n\in\mathbb{N}^*$. Le mode uniforme $k=0$ est exclu pour une oscillation, car il ferait varier le volume du liquide.
 
-(Les parois selon $y$ sont satisfaites identiquement puisque $v_y = 0$.)
+Sur les parois $y=0$ et $y=L_y$, l'imperméabilité est automatique puisque $v_y=0$.
 
 ### Q19
 #### Solution
-On a $v_x^2+v_z^2 = \dot\xi^2 e^{2kz}$ (indépendant de $x$). L'énergie cinétique du liquide vaut :
+On a $v_x^2+v_z^2 = \dot\zeta^2 e^{2kz}$ (indépendant de $x$). À l'ordre quadratique, on peut intégrer jusqu'au plan de repos $z=0$.
 
-$$E_c(t) = \frac{1}{2}\rho_l\dot\xi^2 S\int_{-h_l}^{0}e^{2kz}\,dz \approx \frac{\rho_l S}{4k}\dot\xi^2$$
+$$E_c(t) = \frac{1}{2}\rho_l\dot\zeta^2 S\int_{-h_l}^{0}e^{2kz}\,dz \approx \frac{\rho_l S}{4k}\dot\zeta^2$$
 
 car $\int_{-h_l}^0 e^{2kz}dz = (1-e^{-2kh_l})/(2k) \approx 1/(2k)$ pour $kh_l\gg1$. Donc :
 
-$$\boxed{E_c(t) = \frac{\rho_l S}{4k}\dot\xi(t)^2}$$
+$$\boxed{E_c(t) = \frac{\rho_l S}{4k}\dot\zeta(t)^2}$$
 
 ### Q20
 #### Solution
-Pour un déplacement de surface $\eta(x) = \xi\cos kx$ de moyenne nulle, la variation d'énergie potentielle de pesanteur est $\Delta E_p = \frac{1}{2}\rho_l g\int\eta^2\,dS$. Avec $\langle\cos^2kx\rangle = 1/2$ sur la surface :
+Avec $\eta(x,t)=\zeta(t)\cos kx$, la variation d'énergie dans chaque colonne s'obtient par intégration entre l'ancienne surface et la nouvelle.
 
-$$\boxed{E_p(t) = \frac{\rho_l g S}{4}\xi(t)^2}$$
+$$E_p(t)=\int_S\left(\int_0^\eta \rho_l g z\,dz\right)dS=\frac{\rho_l g}{2}\int_S\eta^2\,dS.$$
+
+Pour les modes de Q18, $\langle\cos^2 kx\rangle=1/2$ sur la surface, d'où
+
+$$\boxed{E_p(t) = \frac{\rho_l g S}{4}\zeta(t)^2}$$
 
 ### Q21
 #### Solution
-L'aire de la surface ondulée augmente de $\Delta A = \frac{1}{2}\int(\partial\eta/\partial x)^2\,dS$, avec $\partial\eta/\partial x = -k\xi\sin kx$ et $\langle\sin^2kx\rangle = 1/2$. L'énergie de tension superficielle (coefficient $\sigma$) vaut $\sigma\Delta A$ :
+Pour une faible pente, l'augmentation d'aire vaut
 
-$$\boxed{E_s(t) = \frac{\sigma k^2 S}{4}\xi(t)^2}$$
+$$\Delta A=\int_S\left(\sqrt{1+(\partial_x\eta)^2}-1\right)dS\simeq\frac12\int_S(\partial_x\eta)^2\,dS.$$
+
+Or $\partial_x\eta=-k\zeta\sin kx$ et $\langle\sin^2kx\rangle=1/2$. Le coefficient de tension superficielle $\gamma_s$ est l'énergie par unité d'aire créée, donc $E_s=\gamma_s\Delta A$.
+
+$$\boxed{E_s(t) = \frac{\gamma_s k^2 S}{4}\zeta(t)^2}$$
 
 ### Q22
 #### Solution
-L'énergie mécanique $E = E_c+E_p+E_s$ s'écrit :
+En l'absence de dissipation, l'énergie mécanique $E=E_c+E_p+E_s$ se conserve.
 
-$$E = \frac{\rho_l S}{4k}\dot\xi^2 + \frac{S}{4}\left(\rho_l g + \sigma k^2\right)\xi^2$$
+$$E = \frac{\rho_l S}{4k}\dot\zeta^2 + \frac{S}{4}\left(\rho_l g + \gamma_s k^2\right)\zeta^2$$
 
-C'est un oscillateur harmonique de masse effective $m_{\rm eff} = \rho_l S/(2k)$ et de raideur effective $k_{\rm eff} = S(\rho_l g+\sigma k^2)/2$ ; $\xi(t)$ varie donc sinusoïdalement avec la pulsation :
+C'est un oscillateur harmonique de masse effective $m_{\rm eff} = \rho_l S/(2k)$ et de raideur effective $k_{\rm eff} = S(\rho_l g+\gamma_s k^2)/2$ ; $\zeta(t)$ varie donc sinusoïdalement avec la pulsation :
 
-$$\Omega^2(k) = \frac{k_{\rm eff}}{m_{\rm eff}} = gk + \frac{\sigma}{\rho_l}k^3$$
+$$\Omega^2(k) = \frac{k_{\rm eff}}{m_{\rm eff}} = gk + \frac{\gamma_s}{\rho_l}k^3$$
 
-$$\boxed{\Omega(k) = \sqrt{gk + \frac{\sigma}{\rho_l}k^3}}$$
+$$\boxed{\Omega(k) = \sqrt{gk + \frac{\gamma_s}{\rho_l}k^3}}$$
 
 C'est la relation de dispersion des ondes de gravité-capillarité en profondeur grande.
 
@@ -265,49 +290,53 @@ C'est la relation de dispersion des ondes de gravité-capillarité en profondeur
 
 ### Q23
 #### Solution
-Justification demandée. D'après la partie I (Q9), la vibration est caractérisée par $\Gamma = A\omega^2/g \gg 1$ : l'accélération d'inertie $A\omega^2$ est grande devant $g$. Dans le référentiel du récipient, la force d'inertie d'entraînement, de norme $\rho_l A\omega^2$ par unité de volume, domine donc largement le poids $\rho_l g$ par unité de volume. Il est légitime de négliger la pesanteur devant la force d'inertie.
+D'après Q8 et Q10, le rapport $\gamma=A\omega^2/g$ est de l'ordre de $30$. L'amplitude $\rho_l A\omega^2$ de la force d'inertie par unité de volume est donc très supérieure au poids volumique $\rho_l g$. Cette comparaison d'amplitudes justifie de négliger la pesanteur pour le mouvement rapide, même si la force d'inertie s'annule deux fois par période.
 
 ### Q24
 #### Solution
-Justification demandée. L'équation d'Euler dans le référentiel du récipient, sans terme convectif et sans pesanteur (Q23), s'écrit :
+Dans le référentiel du récipient, l'équation d'Euler sans terme convectif ni pesanteur (Q23) s'écrit
 
 $$\rho_l\frac{\partial\vec v}{\partial t} = -\vec{\nabla}P - \rho_l\ddot Z(t)\,\vec e_z$$
 
-En composantes : $\rho_l\,\partial v_x/\partial t = -\partial P/\partial x$ et $\rho_l\,\partial v_z/\partial t = -\partial P/\partial z - \rho_l\ddot Z$. À la surface libre $z = h(x)$, la pression est constante ($P = P_{\rm atm}$), donc en dérivant le long de la surface : $\partial P/\partial x + (\partial P/\partial z)\,h'(x) = 0$. En éliminant la pression entre les deux composantes et en ne gardant que le premier ordre en la pente $h'$ (faible d'après Q16, le terme en $(\partial v_z/\partial t)h'$ étant d'ordre deux en la pente) :
+La pression $P(x,h(x),t)$ est uniforme sur la surface libre puisque la tension superficielle est négligée. Sa dérivée le long du profil est $\partial_xP+h'\partial_zP=0$. En projetant l'équation sur la tangente $\vec e_x+h'\vec e_z$, on obtient donc
 
-$$\frac{\partial v_x}{\partial t} = \ddot Z(t)\,\frac{dh}{dx}$$
+$$\partial_t v_x+h'\partial_t v_z=-\ddot Z\,h'.$$
 
-(au signe près selon l'orientation choisie pour $Z$ et $h$, conforme à l'équation (2) de l'énoncé).
+Pour une surface plane, le liquide reste au repos dans le récipient. L'accélération relative $\partial_t v_z$ est donc du premier ordre en l'amplitude de la déformation. Le produit $h'\partial_t v_z$ est du second ordre. Il reste, au premier ordre, l'équation (2) du sujet.
+
+$$\boxed{\frac{\partial v_x}{\partial t}=-\ddot Z(t)\,\frac{dh}{dx}}$$
 
 ### Q25
 #### Solution
-Justification demandée. Le champ cherché doit être incompressible, irrotationnel (Euler sans terme convectif, fluide initialement au repos), s'annuler au fond ($z\to-\infty$) et vérifier (2) à la surface. En intégrant (2) par rapport au temps, $v_x = \dot Z\,dh/dx$ à la surface ; la dépendance en $z$ qui satisfait l'incompressibilité et l'irrotationnalité est $e^{kz}$. Avec $h(x) = \xi\cos kx$, soit $dh/dx = -k\xi\sin kx$ :
+La composante rapide est de moyenne nulle. À pente fixée, l'intégration de (2) donne, à la surface ramenée à $z=0$ au premier ordre,
 
-$$v_x(x,z,t) = -\dot Z(t)\,k\xi\,e^{kz}\sin kx$$
+$$v_x(x,0,t)=-\dot Z\,h'(x)=\dot Z\,k\zeta\sin kx.$$
 
-$$v_z(x,z,t) = \dot Z(t)\,k\xi\,e^{kz}\cos kx$$
+Le liquide est incompressible. L'écoulement initialement au repos reste irrotationnel car le second membre de l'équation d'Euler de Q24 est un gradient. On retrouve le mode de Q17 en remplaçant $\dot\zeta$ par $-\dot Z\,k\zeta$. Cette substitution conserve la divergence et le rotationnel nuls ainsi que la décroissance en profondeur. On obtient bien le champ (3).
 
-On vérifie : $\partial v_x/\partial x + \partial v_z/\partial z = 0$ ; $\partial v_z/\partial x = \partial v_x/\partial z$ ; et à la surface, $\partial v_x/\partial t|_{z=0} = -\ddot Z k\xi\sin kx = \ddot Z\,dh/dx$ (vérifié).
+$$v_x(x,z,t)=\dot Z(t)\,k\zeta\,e^{kz}\sin kx$$
+
+$$v_z(x,z,t)=-\dot Z(t)\,k\zeta\,e^{kz}\cos kx$$
 
 ### Q26
 #### Solution
-On a $v_x^2+v_z^2 = \dot Z^2 k^2\xi^2 e^{2kz}$, donc l'énergie cinétique instantanée vaut :
+On a $v_x^2+v_z^2 = \dot Z^2 k^2\zeta^2 e^{2kz}$, donc l'énergie cinétique instantanée vaut :
 
-$$E_v(t) = \frac{1}{2}\rho_l\dot Z^2 k^2\xi^2 S\int_{-\infty}^{0}e^{2kz}dz = \frac{\rho_l S k}{4}\xi^2\dot Z(t)^2$$
+$$E_v(t) = \frac{1}{2}\rho_l\dot Z^2 k^2\zeta^2 S\int_{-\infty}^{0}e^{2kz}dz = \frac{\rho_l S k}{4}\zeta^2\dot Z(t)^2$$
 
 En moyennant sur une période, avec $\langle\dot Z^2\rangle = A^2\omega^2/2$ :
 
-$$\boxed{E_v = \frac{\rho_l S k A^2\omega^2}{8}\,\xi^2}$$
+$$\boxed{E_v = \frac{\rho_l S k A^2\omega^2}{8}\,\zeta^2}$$
 
 ### Q27
 #### Solution
 Le seul effet du mouvement rapide sur le mouvement lent est l'ajout de $E_v$ à l'énergie mécanique. L'énergie lente s'écrit :
 
-$$E = \frac{\rho_l S}{4k}\dot\xi^2 + \frac{S}{4}\left(\rho_l g + \sigma k^2 + \frac{\rho_l k A^2\omega^2}{2}\right)\xi^2$$
+$$E = \frac{\rho_l S}{4k}\dot\zeta^2 + \frac{S}{4}\left(\rho_l g + \gamma_s k^2 + \frac{\rho_l k A^2\omega^2}{2}\right)\zeta^2$$
 
 La raideur effective est augmentée de $\rho_l S k A^2\omega^2/4$, et la relation de dispersion de Q22 devient :
 
-$$\boxed{\Omega^2(k) = gk + \frac{\sigma}{\rho_l}k^3 + \frac{A^2\omega^2}{2}k^2}$$
+$$\boxed{\Omega^2(k) = gk + \frac{\gamma_s}{\rho_l}k^3 + \frac{A^2\omega^2}{2}k^2}$$
 
 Le mouvement de vibration ajoute à $\Omega^2$ le terme $\frac{1}{2}A^2\omega^2 k^2$.
 
@@ -315,13 +344,15 @@ Le mouvement de vibration ajoute à $\Omega^2$ le terme $\frac{1}{2}A^2\omega^2 
 
 ### Q28
 #### Solution
-Justification demandée (sans calcul). Le mouvement rapide du liquide est entièrement piloté par le **mouvement relatif liquide–récipient** : c'est l'accélération relative qui apparaît dans l'équation (2), la forme de la surface $h(x)$ étant figée à l'échelle d'une période. Or, en lévitation, le liquide oscille par rapport au récipient avec l'amplitude complexe $A_l$ (définition de Q14) : dans le référentiel du liquide, ce sont les parois qui oscillent avec l'amplitude $A_l$. Par invariance galiléenne de la dynamique rapide, le résultat de Q26 s'applique donc en remplaçant $A$ par $A_l$.
+En III B, le liquide sans ondulation suit le récipient. En lévitation, on se place dans le référentiel en translation avec la couche liquide. La force d'inertie dépend alors de l'accélération de la couche dans le laboratoire. C'est dans ce dernier que la couche oscille avec l'amplitude $A_l$ (Q14).
+
+La pression de l'air reste uniforme le long de l'interface. En passant de la face supérieure à la face inférieure, le champ de vitesse décroît dans le liquide de l'autre côté de l'interface. Cette symétrie conserve le carré de la vitesse et le déphasage disparaît dans la moyenne sur une période. Il suffit donc de **remplacer $A$ par $A_l$** dans Q26.
 
 ### Q29
 #### Solution
-Pour l'interface inférieure (liquide au-dessus de l'air), la configuration est instable en l'absence de vibration (type Rayleigh–Taylor) : le terme de pesanteur change de signe, $E_p = -\rho_l g S\xi^2/4$. Avec le terme de vibration de Q27 (avec $A\to A_l$, Q28), la relation de dispersion de l'interface inférieure est :
+Au voisinage de l'interface inférieure, le liquide occupe la région au-dessus de la surface. Les tranches ajoutées en Q20 sont maintenant retranchées, d'où $E_p=-\rho_l g S\zeta^2/4$. La tension superficielle reste stabilisante. Avec le terme de vibration de Q28, on obtient
 
-$$\boxed{\Omega^2(k) = \frac{\sigma}{\rho_l}k^3 + \frac{A_l^2\omega^2}{2}k^2 - gk}$$
+$$\boxed{\Omega^2(k) = \frac{\gamma_s}{\rho_l}k^3 + \frac{A_l^2\omega^2}{2}k^2 - gk}$$
 
 ### Q30
 #### Solution
@@ -337,11 +368,9 @@ $$\boxed{L^* = \frac{\pi A_l^2\omega^2}{2g}}$$
 
 ### Q31
 #### Solution
-$L^* \propto A_l^2\omega^2$. D'après Q14, $A_l(\omega) = A\,x^2/\sqrt{(1-x^2)^2+x^2/Q^2}$ est **maximale à la résonance** de la couche liquide, au pic de la figure 3 (où $A_l \approx QA$). Il faut donc choisir :
+D'après Q30, $L^*$ est proportionnelle à $(\omega A_l)^2$. À amplitude $A$ fixée, il faut donc maximiser le produit de la fréquence par le gain $A_l/A$. Dans la plage de la figure 3, ce produit est maximal au voisinage du pic étroit, vers $103$ à $104\ \mathrm{Hz}$. On choisit donc
 
-$$\boxed{\omega = \omega_0}$$
-
-(pulsation propre de la couche liquide, lue au pic de la figure 3), ce qui maximise $A_l$ et donc $L^*$.
+$$\boxed{\omega\simeq\omega_0\simeq 6{,}5\times 10^2\ \mathrm{rad\,s^{-1}}}$$
 
 ## Partie IV — Équilibre d'un corps flottant
 
@@ -355,13 +384,17 @@ $$\boxed{D_0 = h_0\frac{\rho_f}{\rho_l}}$$
 
 ### Q33
 #### Solution
-On écarte le flotteur de $\varepsilon$ vers le haut : le bas du flotteur passe de la profondeur $D_0$ à $D = D_0-\varepsilon$ (avec $\varepsilon < D_0$ pour rester partiellement immergé). Le travail du poids vaut $W_g = -mg\varepsilon = -\rho_f s h_0 g\varepsilon = -\rho_l s D_0 g\varepsilon$ (avec Q32). Lorsque la profondeur du bas est $D$, la poussée d'Archimède vaut $\rho_l s D g$ ; son travail pendant le déplacement (qui fait passer $D$ de $D_0$ à $D_0-\varepsilon$) est :
+On écarte le flotteur de $\delta$ vers le haut : le bas du flotteur passe de la profondeur $D_0$ à $D = D_0-\delta$ (avec $\delta < D_0$ pour rester partiellement immergé).
 
-$$W_A = \int_{D_0}^{D_0-\varepsilon}\rho_l s D g\,(-dD) = \rho_l s g D_0\varepsilon - \frac{\rho_l s g}{2}\varepsilon^2$$
+Le travail du poids vaut $W_g = -mg\delta = -\rho_f s h_0 g\delta = -\rho_l s D_0 g\delta$ (avec Q32).
 
-Le travail total des forces conservatives vaut $W = W_g+W_A = -\frac{1}{2}\rho_l s g\,\varepsilon^2$, d'où la variation d'énergie potentielle $\Delta E_p = -W$ :
+Lorsque la profondeur du bas est $D$, la poussée d'Archimède vaut $\rho_l s D g$ ; son travail pendant le déplacement (qui fait passer $D$ de $D_0$ à $D_0-\delta$) est :
 
-$$\boxed{\Delta E_p = \frac{1}{2}B\varepsilon^2}$$
+$$W_A = \int_{D_0}^{D_0-\delta}\rho_l s D g\,(-dD) = \rho_l s g D_0\delta - \frac{\rho_l s g}{2}\delta^2$$
+
+Le travail total des forces conservatives vaut $W = W_g+W_A = -\frac{1}{2}\rho_l s g\,\delta^2$, d'où la variation d'énergie potentielle $\Delta E_p = -W$ :
+
+$$\boxed{\Delta E_p = \frac{1}{2}B\delta^2}$$
 
 avec :
 
@@ -369,9 +402,13 @@ $$B = \rho_l g s$$
 
 ### Q34
 #### Solution
-Aux petites oscillations autour de $D_0$, la résultante des forces est $-B\varepsilon$ ; avec $m = \rho_f s h_0 = \rho_l s D_0$ (Q32), le principe fondamental donne $m\ddot\varepsilon = -B\varepsilon$, soit :
+Aux petites oscillations autour de $D_0$, la résultante des forces est $-B\delta$ ; avec $m = \rho_f s h_0 = \rho_l s D_0$ (Q32), le principe fondamental donne $m\ddot\delta = -B\delta$, soit :
 
-$$\omega_f^2 = \frac{B}{m} = \frac{\rho_l g s}{\rho_l s D_0} = \frac{g}{D_0}$$
+$$\begin{aligned}
+\omega_f^2 &= \frac{B}{m}\\
+&= \frac{\rho_l g s}{\rho_l s D_0}\\
+&= \frac{g}{D_0}.
+\end{aligned}$$
 
 $$\boxed{\omega_f = \sqrt{\frac{g}{D_0}}}$$
 
@@ -395,21 +432,24 @@ $$\boxed{\ddot D = \frac{\bigl(g+\ddot Z(t)\bigr)(D_0-D)}{D_0}}$$
 
 ### Q37
 #### Solution
-On néglige la pesanteur devant la force d'inertie (Q23, $\Gamma\gg1$) et on pose $D(t) = \bar D + z(t)$ avec $|z| \ll \bar D$ ; l'équation de Q36 devient :
+On note $\bar D$ la profondeur moyenne et $\delta=D_0-\bar D$ le déplacement moyen vers le haut (Q33). Puisque $D(t)=\bar D-z(t)$, Q36 donne, à $\bar D$ fixée sur une période,
 
-$$\ddot z = \ddot Z\,\frac{D_0-\bar D}{D_0} - \ddot Z\,\frac{z}{D_0} \approx \ddot Z\,\frac{D_0-\bar D}{D_0}$$
+$$\ddot z=-(g+\ddot Z)\frac{\delta+z}{D_0}.$$
 
-le second terme étant négligeable devant le premier. En intégrant deux fois (grandeurs oscillantes de moyenne nulle) :
+On néglige la pesanteur pour le mouvement rapide (Q23) et on remplace l'immersion par sa moyenne au second membre. Ainsi $\ddot z\simeq-(\delta/D_0)\ddot Z$. La périodicité et la moyenne nulle de $z$ fixent les deux constantes d'intégration.
 
-$$z(t) = \alpha Z(t)$$
+$$z(t)=\alpha Z(t)$$
 
-$$\boxed{\alpha = \frac{D_0-\bar D}{D_0}}$$
+$$\boxed{\alpha=-\frac{\delta}{D_0}=\frac{\bar D-D_0}{D_0}}$$
 
-**Cas limites** : $\bar D = 0$ donne $\alpha = 1$, soit $z = Z$ (le flotteur ne suit pas le récipient : il reste immobile dans le référentiel terrestre) ; $\bar D = D_0$ donne $\alpha = 0$, soit $z = 0$ (le flotteur est au repos dans le référentiel du récipient : il le suit).
+Pour $\delta\ne 0$, on vérifie a posteriori que $\max_t|z|/|\delta|=A/D_0$. Le terme en $z$ négligé devant $\delta$ est donc petit si $A\ll D_0$.
+
+- Si $\bar D=0$, on obtient formellement $\alpha=-1$. Le déplacement rapide $Z+z$ dans le laboratoire s'annule. Cette limite sort du domaine $|z|\ll\bar D$.
+- Si $\bar D=D_0$, on a $\alpha=0$ et $z=0$ est solution de l'équation complète. Le flotteur suit le récipient.
 
 ### Q38
 #### Solution
-Dans le référentiel du récipient, l'énergie cinétique du flotteur vaut $E_c(t) = \frac{1}{2}m\dot D^2 = \frac{1}{2}m\dot z^2 = \frac{1}{2}m\alpha^2\dot Z^2$. Moyennée sur une période, avec $\langle\dot Z^2\rangle = A^2\omega^2/2$, $m = \rho_l s D_0$ et $\alpha = (D_0-\bar D)/D_0$ :
+Dans le référentiel du récipient, l'énergie cinétique du flotteur vaut $E_c(t) = \frac{1}{2}m\dot D^2 = \frac{1}{2}m\dot z^2 = \frac{1}{2}m\alpha^2\dot Z^2$. Moyennée sur une période, avec $\langle\dot Z^2\rangle = A^2\omega^2/2$, $m = \rho_l s D_0$ et $\alpha = (\bar D-D_0)/D_0$ :
 
 $$\boxed{\langle E_c\rangle = \frac{m\alpha^2 A^2\omega^2}{4} = \frac{\rho_l s A^2\omega^2}{4D_0}(\bar D-D_0)^2}$$
 
@@ -429,11 +469,15 @@ La vibration augmente la pulsation des petites oscillations du flotteur (effet r
 
 ### Q40
 #### Solution
-En lévitation, on se place dans le référentiel du liquide : d'après Q28, l'amplitude du mouvement relatif est $A_l$ (et non $A$). Pour un flotteur placé **sous** l'interface inférieure et immergé sur la longueur $x$ (son sommet dans le liquide), l'énergie potentielle statique est celle d'une configuration instable : $E_p = -\frac{1}{2}\rho_l g s(x-D_0)^2$ (équilibre en $x = D_0$ instable sans vibration). Le mouvement rapide ajoute (Q38 avec $A\to A_l$) :
+Dans le référentiel qui suit la couche liquide, on note $x$ la hauteur immergée du flotteur sous l'interface inférieure. Quand le flotteur monte, $x$ augmente. Sans vibration, la composante ascendante de la résultante vaut $\rho_l s g(x-D_0)$, d'où, à une constante près,
+
+$$E_p=-\frac12\rho_l s g(x-D_0)^2.$$
+
+L'équilibre en $x=D_0$ est donc instable en statique. Notons $Z_l$ le déplacement de la couche dans le laboratoire et $x$ l'immersion moyenne sur une période. Comme en Q37, la composante rapide de l'accélération du flotteur par rapport à la couche vaut $(x-D_0)\ddot Z_l/D_0$ au premier ordre. On retrouve donc l'énergie de Q38 avec l'amplitude $A_l$ de Q28.
 
 $$E_v = \frac{\rho_l s A_l^2\omega^2}{4D_0}(x-D_0)^2$$
 
-L'équilibre en $x = D_0$ est stable si la raideur totale est positive :
+L'équilibre en $x = D_0$ est stable si la raideur totale est positive, ce qui impose
 
 $$\frac{A_l^2\omega^2}{2D_0} > g$$
 
@@ -443,12 +487,16 @@ $$\boxed{h_0 < \frac{\rho_l}{\rho_f}\,\frac{A_l^2\omega^2}{2g}}$$
 
 **Position d'équilibre** : le flotteur flotte sous l'interface inférieure, son sommet immergé dans le liquide sur la longueur $D_0 = h_0\rho_f/\rho_l$ — la même fraction immergée $\rho_f/\rho_l$ que dans la flottaison ordinaire, mais la tête en bas.
 
-**Commentaire** : sur la photographie de l'énoncé, le bateau flotte quille en l'air sous la couche de liquide en lévitation. La vibration verticale stabilise l'interface inférieure (Q30) et restaure pour le flotteur un équilibre de type poussée d'Archimède dirigé vers le bas : tout se passe comme si la gravité était inversée.
+**Commentaire** — La photographie montre deux bateaux de quelques centimètres, l'un à la surface supérieure et l'autre sous le liquide, quille en haut et voile vers le bas. À l'équilibre, la poussée moyenne est dirigée vers le haut dans les deux cas et compense le poids. La vibration stabilise l'interface inférieure (Q30) et assure le rappel du flotteur inversé si sa hauteur est inférieure au seuil calculé.
 
 ## Bilan
 
-- **Hydrostatique en référentiel non galiléen** : on ajoute la force d'inertie d'entraînement $-m\ddot Z\vec e_z$ ; la pression devient $P(t) = P_1+\rho_l D\ddot Z(t)$ et la poussée d'Archimède $\rho_l V(t)(g+\ddot Z(t))$ (Q4–Q5). Gaz parfait isotherme, développement au premier ordre, puis moyennage sur une période ($\langle\ddot Z\rangle=0$, $\langle\ddot Z^2\rangle = A^2\omega^4/2$) : la poussée moyenne est réduite, et la profondeur critique d'enfoncement d'une bulle vaut $D^* = 2H/\Gamma^2$ avec $\Gamma = A\omega^2/g \gg 1$ et $H = P_0/(\rho_l g) \approx 10$ m (Q6–Q9). La fréquence de vibration se déduit de la loi $D^* = c/A^2$ : $f \sim 10^2$ Hz (Q10–Q11).
-- **Couche d'air comme ressort** : raideur $k = P_aS/h_a$, pulsation propre $\omega_0 = \sqrt{P_a/(\rho_l h_l h_a)}$ ; oscillateur forcé amorti : $\underline{A_l} = A x^2/(1-x^2+ix/Q)$, lu sur la courbe de résonance (Q12–Q15).
-- **Ondes de surface** : énergies $E_c = \rho_l S\dot\xi^2/(4k)$, $E_p = \rho_l g S\xi^2/4$, $E_s = \sigma k^2S\xi^2/4$ ; dispersion $\Omega^2 = gk+\sigma k^3/\rho_l$ (Q16–Q22). Une vibration rapide ajoute à $\Omega^2$ le terme $\frac{1}{2}A^2\omega^2k^2$, énergie cinétique moyenne du mouvement rapide (Q23–Q27). Pour l'interface inférieure, le terme de pesanteur change de signe et la stabilité exige $L_x < L^* = \pi A_l^2\omega^2/(2g)$, maximale à la résonance $\omega = \omega_0$ (Q28–Q31).
-- **Flotteur** : $D_0 = h_0\rho_f/\rho_l$, $B = \rho_l g s$, $\omega_f = \sqrt{g/D_0}$ (Q32–Q34). Sous vibration : $z = \alpha Z$ avec $\alpha = (D_0-\bar D)/D_0$, énergie cinétique moyenne $\rho_l s A^2\omega^2(\bar D-D_0)^2/(4D_0)$, pulsation modifiée $\omega'^2 = g/D_0 + A^2\omega^2/(2D_0^2)$ (Q35–Q39). Équilibre stable **sous** le liquide en lévitation si $h_0 < (\rho_l/\rho_f)A_l^2\omega^2/(2g)$, à l'immersion $D_0 = h_0\rho_f/\rho_l$ (Q40).
-- **Limite** : Q15 (valeurs numériques de $\omega_0$ et $Q$) s'appuie sur la figure 3, image non lisible dans la source textuelle — méthode donnée, limite signalée dans la revue.
+- **Hydrostatique en référentiel non galiléen** : on ajoute la force d'inertie d'entraînement $-m\ddot Z\vec e_z$ ; la pression devient $P(t) = P_1+\rho_l D\ddot Z(t)$ et la poussée d'Archimède $\rho_l V(t)(g+\ddot Z(t))$ (Q4–Q5).
+- Gaz parfait isotherme, développement au premier ordre, puis moyennage sur une période ($\langle\ddot Z\rangle=0$, $\langle\ddot Z^2\rangle = A^2\omega^4/2$) : la poussée moyenne est réduite, et la profondeur critique d'enfoncement d'une bulle vaut $D^* = 2H/\gamma^2$ avec $\gamma = A\omega^2/g \gg 1$ et $H = P_0/(\rho_l g) \approx 10$ m (Q6–Q9).
+- La fréquence de vibration se déduit de la loi $D^* = c/A^2$ : $f \sim 10^2$ Hz (Q10–Q11).
+- **Couche d'air comme ressort** : raideur $k = P_aS/h_a$, pulsation propre $\omega_0 = \sqrt{P_a/(\rho_l h_l h_a)}$. Le liquide se déplace de $Z+z$ dans le laboratoire, avec $\underline{A_l}=A(1+ix/Q)/(1-x^2+ix/Q)$. La figure 3 donne $\omega_0\simeq 650\ \mathrm{rad\,s^{-1}}$ et $Q\simeq 12$ (Q12–Q15).
+- **Ondes de surface** : énergies $E_c = \rho_l S\dot\zeta^2/(4k)$, $E_p = \rho_l g S\zeta^2/4$, $E_s = \gamma_s k^2S\zeta^2/4$ ; dispersion $\Omega^2 = gk+\gamma_s k^3/\rho_l$ (Q16–Q22).
+- Une vibration rapide ajoute à $\Omega^2$ le terme $\frac{1}{2}A^2\omega^2k^2$, issu de l'énergie cinétique moyenne du mouvement rapide (Q23–Q27). Pour l'interface inférieure, le terme de pesanteur change de signe et, sans tension superficielle, la stabilité exige $L_x < L^* = \pi A_l^2\omega^2/(2g)$. Dans la plage étudiée, $L^*$ est maximale près de $\omega_0$ (Q28–Q31).
+- **Flotteur** : $D_0 = h_0\rho_f/\rho_l$, $B = \rho_l g s$, $\omega_f = \sqrt{g/D_0}$ (Q32–Q34).
+- Sous vibration, $z = \alpha Z$ avec $\alpha = (\bar D-D_0)/D_0$, énergie cinétique moyenne $\rho_l s A^2\omega^2(\bar D-D_0)^2/(4D_0)$, pulsation modifiée $\omega'^2 = g/D_0 + A^2\omega^2/(2D_0^2)$ (Q35–Q39).
+- Équilibre stable **sous** le liquide en lévitation si $h_0 < (\rho_l/\rho_f)A_l^2\omega^2/(2g)$, à l'immersion $D_0 = h_0\rho_f/\rho_l$ (Q40).
