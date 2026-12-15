@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 3 h sans calculatrice, porte sur les expériences de Jean Perrin et l'hypothèse atomique. On établit d'abord le profil vertical d'un gaz parfait, puis celui d'une suspension de grains. Deux mesures de la constante de Boltzmann sont proposées : l'une utilise la sédimentation, l'autre le mouvement brownien. La dernière partie étudie le microscope nécessaire aux observations. Les figures 1 et 2 ne livrent pas de points numériques dans l'extrait fourni ; on distingue ci-dessous les résultats expérimentaux à en tirer des prévisions du modèle.
+L'épreuve, d'une durée de 3 h sans calculatrice, porte sur les expériences de Jean Perrin et l'hypothèse atomique. On établit d'abord le profil vertical d'un gaz parfait, puis celui d'une suspension de grains. Deux mesures de la constante de Boltzmann sont proposées : l'une utilise la sédimentation, l'autre le mouvement brownien. La dernière partie étudie le microscope nécessaire aux observations.
 
 ## Partie I — Équilibre vertical d'un gaz à la température ambiante
 
@@ -19,7 +21,7 @@ $$\boxed{V_m=\frac{RT_0}{P_0}\simeq 2\times10^{-2}\,\mathrm{m^3\,mol^{-1}}}$$
 
 Une mole contient $N_A$ molécules. Avec $R_m\simeq 10^{-10}\,\mathrm m$, la fraction du volume occupée par les sphères vaut donc :
 
-$$\boxed{\frac{V_{\rm sphères}}{V}=\frac{N_A(4\pi R_m^3/3)}{V_m}\simeq 10^{-4}}$$
+$$\boxed{\frac{V_{\text{sphères}}}{V}=\frac{N_A(4\pi R_m^3/3)}{V_m}\simeq 10^{-4}}$$
 
 ### Q2
 #### Solution
@@ -63,7 +65,11 @@ Puisque $R=N_Ak_B$, la hauteur caractéristique vaut :
 
 $$\boxed{H=\frac{k_BT_0}{m_mg}\simeq8\times10^3\,\mathrm m}$$
 
-Pour $h\ll H$, la chute de pression est $P_0-P(h)\simeq P_0h/H$, soit environ $10\,\mathrm{Pa}$ par mètre. Quelques dizaines de pascals sont généralement indécelables sur un manomètre usuel destiné à mesurer des pressions de l'ordre du bar, mais pas sur un capteur différentiel sensible. Dans l'eau liquide, la chute de pression est $\mu_e gh$, soit environ $10^4\,\mathrm{Pa}$ par mètre : **elle est aisément détectable**.
+Pour $h\ll H$, la chute de pression est $P_0-P(h)\simeq P_0h/H$, soit environ $10\,\mathrm{Pa}$ par mètre. Sur $3\,\mathrm m$, l'écart est d'environ $40\,\mathrm{Pa}$.
+
+Un manomètre de résolution $1\,\mathrm{mbar}$, soit $100\,\mathrm{Pa}$, ne peut pas détecter cet écart. Un capteur différentiel plus sensible pourrait le mesurer.
+
+Dans l'eau liquide, la chute de pression est $\mu_e gh$, soit environ $3\times10^4\,\mathrm{Pa}$ sur la même hauteur. **Elle est aisément détectable avec la même résolution.**
 
 ### Q6
 #### Solution
@@ -147,20 +153,28 @@ $$\boxed{c_0=\frac{N}{S H_b}}$$
 ### Q13
 #### Solution
 
-Pour une tranche mince de section observée $S_{\rm obs}$ et d'épaisseur $e$, $c(z)\simeq n(z)/(S_{\rm obs}e)$. Même pour une épaisseur finie et constante, l'intégrale de l'exponentielle entre $z$ et $z+e$ reste proportionnelle à $e^{-z/H_b}$. Deux comptages à des altitudes $z_1<z_2$ donnent donc :
+Pour une tranche mince d'aire observée $S_{\mathrm{obs}}$ et d'épaisseur $e$, la concentration locale est approximativement la concentration moyenne dans la tranche :
 
-$$\boxed{H_b^{\rm mes}=\frac{z_2-z_1}{\ln[n(z_1)/n(z_2)]}}$$
+$$c(z)\simeq \frac{n(z)}{S_{\mathrm{obs}}e}$$
 
-Les valeurs de la figure 1 ne sont pas lisibles dans l'extrait. **Contrôle théorique distinct de la mesure :** avec le $k_B$ fourni et $T_0=293\,\mathrm K$, on prévoit $H_b\simeq6\times10^{-5}\,\mathrm m$, soit $60\,\mu\mathrm m$. Pour $h_1=100\,\mu\mathrm m$, la fraction du profil infini au-dessus de $h_1$ serait $e^{-h_1/H_b}\simeq0{,}2$. **D'après ces paramètres, l'approximation de hauteur infinie n'est pas précise pour la normalisation.**
+Même pour une épaisseur finie et constante, l'intégrale de l'exponentielle sur la tranche reste proportionnelle à $e^{-z/H_b}$. La pente de $\ln n(z)$ vaut donc $-1/H_b$. L'ajustement de la figure 1 donne une pente de $-24/1000\,\mu\mathrm{m}^{-1}$. On en déduit :
+
+$$\boxed{H_b^{\mathrm{mes}}=\frac{1000}{24}\,\mu\mathrm m\simeq4\times10^{-5}\,\mathrm m}$$
+
+Pour $h_1=100\,\mu\mathrm m$, la fraction que le profil prolongé à l'infini placerait au-dessus de $h_1$ est $e^{-h_1/H_b}=e^{-2{,}4}\simeq0{,}09$. **La borne infinie convient pour estimer la normalisation à environ 10 % près.**
 
 ### Q14
 #### Solution
 
 La mesure de sédimentation donne :
 
-$$\boxed{k_B^{\rm séd}=\frac{(\mu_b-\mu_e)V_b g}{T_0}\,H_b^{\rm mes}}$$
+$$k_B^{\text{séd}}=\frac{(\mu_b-\mu_e)V_b g}{T_0}\,H_b^{\mathrm{mes}}$$
 
-Le multiplicateur $m^\ast g/T_0$ vaut environ $2\times10^{-19}\,\mathrm{J\,K^{-1}\,m^{-1}}$. La valeur expérimentale de $k_B$ ne peut être chiffrée sans la pente de la figure 1. Les fluctuations de comptage, l'incertitude sur les altitudes, la dispersion des rayons ($V_b\propto R_b^3$), l'incertitude sur la différence des masses volumiques ou des courants de convection affectent cette détermination.
+Avec $T_0=293\,\mathrm K$ et la hauteur déduite de la pente en Q13 avant arrondi, on obtient :
+
+$$\boxed{k_B^{\text{séd}}\simeq9\times10^{-24}\,\mathrm{J\,K^{-1}}}$$
+
+Les fluctuations de comptage, l'incertitude sur les altitudes, la dispersion des rayons ($V_b\propto R_b^3$), l'incertitude sur la différence des masses volumiques ou des courants de convection affectent cette détermination.
 
 ## Partie III — Le modèle de Langevin
 
@@ -212,11 +226,15 @@ $$\boxed{D_x=\frac{2k_BT_0}{\alpha}=2D}$$
 ### Q20
 #### Solution
 
-Si $p$ est la pente expérimentale de $\langle x^2\rangle$ en fonction de $t$, en $\mathrm{m^2\,s^{-1}}$, la mesure de diffusion donne :
+La droite d'ajustement de la figure 2 passe près de l'origine et atteint environ $190\,\mu\mathrm{m}^2$ à $120\,\mathrm s$. Sa pente vaut :
 
-$$\boxed{k_B^{\rm diff}=\frac{\alpha p}{2T_0}}$$
+$$D_x\simeq\frac{190}{120}\times10^{-12}\,\mathrm{m^2\,s^{-1}}$$
 
-À $20\,^\circ\mathrm C$, le $k_B$ de référence ferait prévoir une pente de l'ordre de $2\times10^{-12}\,\mathrm{m^2\,s^{-1}}$ ; ce n'est pas une lecture de la figure 2. Pour que les deux mesures de Perrin concordent, il faut que $p\simeq2v_\ell H_b^{\rm mes}$ aux incertitudes près. **Faute de points lisibles sur les figures 1 et 2, ni la valeur expérimentale ni l'écart entre les deux déterminations ne peuvent être chiffrés.**
+Par la Q19, à $T_0=293\,\mathrm K$, on obtient :
+
+$$\boxed{k_B^{\mathrm{diff}}=\frac{\alpha D_x}{2T_0}\simeq1\times10^{-23}\,\mathrm{J\,K^{-1}}}$$
+
+Avant arrondi, la diffusion donne une valeur environ $30\,\%$ plus élevée que la sédimentation. Les deux méthodes indépendantes donnent le même ordre de grandeur. Il faudrait un bilan des incertitudes pour juger de la compatibilité des mesures.
 
 ## Partie IV — Observations optiques
 
@@ -231,26 +249,37 @@ Les conditions de Gauss consistent à utiliser des rayons proches de l'axe optiq
 ### Q22
 #### Solution
 
-On place $A$ juste en amont de $F_1$ et l'on règle sa position pour que $A_1=F_2$. Schéma de principe, non à l'échelle :
+On place $A$ juste en amont de $F_1$ et l'on règle sa position pour que $A_1=F_2$. Le schéma, hors échelle, montre deux rayons du faisceau issu de $B$. Le signe `>` indique le sens de propagation de gauche à droite.
 
 ```text
-             L₁                                  L₂
- B           │                                   │
- ↑╲  ╲       │                                   │
- │  ╲    ╲   │                                   │             ↗     ↗
-─A───F₁──────O₁──────F′₁─────────────F₂──────────O₂──────────F′₂──────→
-      ╲      │   ╲                   │           │         ╱     ╱
-        ╲    │       ╲               │           │       ╱     ╱
-         ╲   │           ╲           │           │     ╱     ╱
-          ╲  │               ╲       │           │   ╱     ╱
-            ╲│                   ╲   ↓           │ ╱     ╱
-             I────────────→──────────B₁──────────J     ╱
-                                         ╲       │   ╱
-                                             ╲   │ ╱
-                                                 K
+             L1                      L2
+B *           |                       |
+  |\-         |                       |
+  | \\-       |                       |
+  |  \ \>     |                       |                 >
+  |   \  \-   |                       |               /-
+  |    \   \- |   F'1   A1=F2         |             /-
+--+-----+----\+-----+-----+-----------+-----------+---------->
+ A    F1 \ O1 |\-         :         O2|         /- F'2
+          \   |  \-       :           |       /-
+           >  |    \-     :           |     /-          >
+            \ |      >-   :           |   /-          /-
+             \|        \- :           | /-          /-
+              *-----------*----->-----*-          /-
+            I |         B1 \-       J |         /-
+              |              \-       |       /-
+              |                \-     |     /-
+              |                  >-   |   /-
+              |                    \- | /-
+              |                      \*-
+              |                     K |
 ```
 
-Le rayon $BF_1I$ ressort de l'objectif parallèlement à l'axe ; le rayon $BO_1$ n'est pas dévié. Ils se coupent en $B_1$, sous l'axe. Le premier atteint l'oculaire en $J$ et ressort par $F'_2$. Le second l'atteint en $K$ et ressort **parallèlement au premier** : $B_1$ appartient au plan focal objet de $L_2$. Leur direction commune est celle de $B_1O_2$.
+Le rayon $BF_1I$ ressort de l'objectif parallèlement à l'axe. Le rayon $BO_1$ traverse l'objectif sans déviation. Les deux rayons se coupent en $B_1$, sous l'axe.
+
+Le premier atteint l'oculaire en $J$ et ressort par $F'_2$. Le second l'atteint en $K$ et ressort **parallèlement au premier**, puisque $B_1$ appartient au plan focal objet de $L_2$.
+
+Leur direction commune est celle de $B_1O_2$. Pour le point $A$, le faisceau converge en $F_2$ et ressort parallèle à l'axe.
 
 ### Q23
 #### Solution
