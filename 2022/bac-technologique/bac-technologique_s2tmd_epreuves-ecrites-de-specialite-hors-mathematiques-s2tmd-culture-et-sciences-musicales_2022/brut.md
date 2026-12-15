@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures, sans calculatrice ni document personnel. Elle comporte un relevé musical sur 3 points, un commentaire comparé sur 6 points, une analyse de partition sur 4 points et une partie d’histoire de la musique et des arts sur 7 points. Les pages 3, 11 et 12 sont à rendre avec la copie. Les deux dernières permettent de joindre des exemples musicaux.
@@ -18,17 +20,17 @@ En quatrième partie, le candidat indique la série choisie et répond à ses tr
 
 L’Andante du Quatuor à cordes n° 15 de Mozart, KV 421, s’ouvre **en fa majeur, à 6/8**. Le fa grave, le do de l’alto et le fa du second violon accompagnent le la du premier violon. La première mesure vaut six croches, réparties en deux groupes de trois. Au premier violon, le premier groupe est constitué de deux la séparés par un demi-soupir. Le second groupe fait entendre sol–si♭–sol sous une liaison. La partie d’alto se lit en clé de sol sur la feuille-réponse.
 
-| Lacune de la page 3 | Éléments lisibles ou déductibles |
-| --- | --- |
-| Violon I, mesure 3, et violon II, mesure 6 | Une croche et un silence de double croche précèdent la lacune, puis deux croches de do la suivent dans chaque cas. Il reste l’équivalent de cinq doubles croches à inscrire. Dans les deux mesures, la portée de l’autre violon fournit le modèle de trois doubles croches conduisant sous une liaison à une croche. Ce modèle donne un rythme et un phrasé à confronter à l’écoute de la voix lacunaire. |
-| Violon I, mesures 4 et 5 | À la mesure 4, quatre hauteurs manquent après le premier do et le demi-soupir. Une croche isolée et trois croches ligaturées restent lisibles. À la mesure 5, les têtes sont effacées sur la noire initiale, la double croche suivie de deux triples croches et la croche qui vient ensuite. Le silence de double croche et les trois dernières doubles croches sont imprimés. |
-| Violoncelle, mesure 8 | Les trois hauteurs manquantes se placent sur une noire et deux croches, avant les deux demi-soupirs. |
-| Violon I, mesure 10, et violon II, mesure 12 | Les deux emplacements demandent une nuance. Les nuances lisibles autour de ces mesures donnent le niveau de référence pour apprécier le changement à l’écoute. |
-| Violoncelle, mesure 11 | **Fa♯ sur la première note** est la restitution que soutient l’harmonie. Il complète l’accord de septième diminuée fa♯–la–do–mi♭, dont la basse monte sur sol tandis que les violons font entendre sol et si♭. |
-| Violon I, mesure 12 | Il faut restituer une mesure entière de six croches, silences compris. Les trois autres parties donnent les repères harmoniques, de la sonorité de mi♭ à l’accord de ré avec fa♯ au second groupe. |
-| Violoncelle, mesures 14 et 15 | Les têtes manquantes correspondent à deux croches à la mesure 14 et à la première croche visible de la mesure 15. À la mesure 14, les autres voix donnent d’abord ré, fa♯ et la, puis do et sol. |
+Dans le relevé, **do3** désigne le do central du piano, sur la première ligne supplémentaire sous la portée en clé de sol.
 
-Pour les hauteurs effacées, on repère la voix demandée grâce à sa dernière note imprimée, puis on suit son contour jusqu’au prochain point d’appui. La pulsation et les autres voix permettent de contrôler ce relevé. **Les hauteurs, phrasés et nuances qui restent ouverts exigent l’enregistrement ou une partition complète concordante.**
+| Lacune de la page 3 | Restitution |
+| --- | --- |
+| Violon I, mesure 3, et violon II, mesure 6 | **Do3–fa3–la3** en doubles croches, puis **do4** en croche, les quatre notes sous une même liaison. Le motif occupe cinq doubles croches. La mesure 3 commence par un la en croche et la mesure 6 par un demi-soupir. Dans les deux cas, un quart de soupir précède immédiatement le motif. Les deux dernières croches de do4 sont déjà écrites. |
+| Violon I, mesures 4 et 5 | À la mesure 4, après le do4 et le demi-soupir, **do4–ré4–mi4–fa4** en croches. À la mesure 5, **do4** noire, **si♭3** double croche trillée, **la3–si♭3** en triples croches, puis **la3** croche. Le silence de double croche et les trois dernières doubles croches sont imprimés. |
+| Violoncelle, mesure 8 | **Sol2** noire, puis **sol1–do2** en croches, avant les deux demi-soupirs. |
+| Violon I, mesure 10, et violon II, mesure 12 | **Forte** (*f*) au violon I au début de la mesure 10 et **pianissimo** (*pp*) au violon II au début de la mesure 12. |
+| Violoncelle, mesure 11 | **Fa♯ sur la première note** est la restitution que soutient l’harmonie. Il complète l’accord de septième diminuée fa♯–la–do–mi♭, dont la basse monte sur sol tandis que les violons font entendre sol et si♭. |
+| Violon I, mesure 12 | Sous une même liaison, **ré4** noire, **do4** double croche pointée et **sol3** triple croche. Puis **la3** croche, un quart de soupir et **ré3–fa♯3–la3** en doubles croches, sous une liaison qui va jusqu’au ré4 initial de la mesure 13. |
+| Violoncelle, mesures 14 et 15 | **Ré2** et **mi2** en croches sur les deux temps de la mesure 14, puis **fa2** en croche au début de la mesure 15. |
 
 ## Deuxième partie — Commentaire comparé de deux extraits d’œuvres enregistrées
 
@@ -40,7 +42,7 @@ L’ouverture de *L’Enlèvement au sérail* de Mozart, créée avec l’opéra
 
 Dans l’ouverture, le Presto en ut majeur joue sur des changements de dynamique. Des phrases légères alternent avec des interventions éclatantes de l’orchestre. La grosse caisse, les cymbales et le triangle donnent du relief au tutti. L’Andante central, en ut mineur, installe un caractère chantant avant le retour de l’agitation du Presto. Ces changements de texture et de tempo donnent une fonction formelle à la percussion. Ils préparent aussi le cadre dramatique du sérail où Konstanze est retenue.
 
-La musique militaire ottomane associe traditionnellement des vents de forte projection et des percussions. Une pulsation nettement marquée et des formules répétées peuvent servir à coordonner les gestes, à signaler une présence et à donner de l’éclat à une cérémonie. Dans l’interprétation d’Erguner, la place exacte de ces procédés s’établit à l’écoute en suivant le rapport entre les attaques percussives, la pulsation et le retour des formules mélodiques. Ces repères permettent de comparer le rôle du rythme dans l’Air et la façon dont Mozart met en relief ses réponses orchestrales.
+Dans l’*Air des Janissaires*, l’ensemble de l’armée de la République turque dirigé par Erguner fait revivre la tradition du *mehter*, la musique militaire ottomane. L’éclat des cymbales offre un point de comparaison avec Mozart. Dans le *mehter*, leurs frappes participent avec celles des tambours à un cycle rythmique dont le retour guide les musiciens. La sonorité perçante de la *zurna*, un instrument à anche double, permet à la mélodie de se détacher sur ces percussions. Dans l’ouverture, les cordes exposent le motif initial *piano*. Quand le tutti leur répond *forte*, le piccolo fait ressortir la mélodie dans l’aigu et les cymbales accentuent le contraste. La répétition rend donc sensible à la fois le retour des appuis dans la musique du *mehter* et le jeu de contrastes que Mozart propose au spectateur.
 
 Le goût viennois pour les « turqueries » donne une valeur théâtrale à cette couleur sonore, intégrée à une ouverture classique. Dans la tradition militaire et cérémonielle ottomane, la puissance et la netteté des attaques ont une valeur collective. L’interprétation enregistrée de l’Air invite à son tour à apprécier le détail d’un répertoire associé à un autre cadre d’usage. **La relativité des goûts et des valeurs tient ici au rôle que chaque public donne à des qualités sonores telles que l’éclat, la répétition ou la force des accents.**
 
@@ -52,17 +54,17 @@ Le goût viennois pour les « turqueries » donne une valeur théâtrale à cett
 
 **La tonalité principale de *L’Oiseau prophète* de Schumann est sol mineur.** Les deux bémols à la clé sont compatibles avec cette tonalité. L’arpège initial de sol–si♭–ré, les appuis de basse sur sol et le retour du même accord aux dernières mesures établissent le mode mineur.
 
-Le chiffrage indique l’état des accords. `5` désigne l’état fondamental d’une triade, `6` son premier renversement. La septième de dominante en position fondamentale peut se chiffrer `+7`.
+Le chiffrage indique l’état des accords. `5` désigne l’état fondamental d’une triade, `6` son premier renversement. La septième de dominante en position fondamentale se chiffre `7/+`, avec le 7 au-dessus du signe + qui désigne la sensible.
 
 | Emplacement | Tonalité ou appui local | Degré, chiffrage et notes constitutives | Notes étrangères |
 | --- | --- | --- | --- |
-| Anacrouse | Sol mineur | Arpège incomplet de la tonique, sans basse écrite | Do♯, appoggiature inférieure de ré. |
+| Anacrouse | Sol mineur | i, arpège ré–sol–si♭ de la tonique, sans basse écrite | Do♯, appoggiature inférieure de ré. |
 | Mesure 1, temps 1 et 2 | Sol mineur | i, `5` sur l’ensemble de la figure. Sol à la basse, puis ré et si♭ au deuxième temps. | Do♯, appoggiature inférieure de ré. |
 | Mesure 1, temps 4 | Sol mineur | iv, `6`. Do–mi♭–sol, avec mi♭ à la basse. | Les notes de la figure aiguë et sa petite note de sol appartiennent à l’accord. |
 | Mesure 2, temps 1 et 2 | Sol mineur | i, `5`, sur le même arpège qu’au début de la mesure 1. | Do♯, appoggiature inférieure de ré. |
 | Mesure 2, temps 4, puis mesure 3, temps 1 | Sol mineur | Prolongation mélodique de i, sans basse écrite. Ré–do–si♭–sol, repris une octave plus bas. | Do naturel, note de passage entre ré et si♭ dans les deux figures. |
 | Mesure 3, temps 2 et 3 | Attraction de fa, dominante de si♭ | vii° de fa, `6`. Mi♮–sol–si♭, avec sol à la basse. | Ré♯, appoggiature inférieure chromatique de mi♮ à chacun des deux temps. |
-| Mesure 3, temps 4 | Si♭ majeur | V avec septième, `+7`. Fa–la–do–mi♭, avec fa à la basse. | Ré♮, appoggiature supérieure de do. |
+| Mesure 3, temps 4 | Si♭ majeur | V avec septième, `7/+`. Fa–la–do–mi♭, avec fa à la basse. | Ré♮, appoggiature supérieure de do. |
 | Mesure 4, temps 1 et 2 | Si♭ majeur | I, `5` sur l’ensemble de la figure. Si♭ à la basse, puis fa et ré au deuxième temps. | Do♯, appoggiature inférieure de ré, tierce de l’accord. |
 
 Au troisième temps des mesures 1 et 2, les deux mains sont en silence. La progression de la mesure 3 conduit à l’accord de tonique de si♭ majeur, relatif de sol mineur, au premier temps de la mesure 4.
@@ -107,7 +109,7 @@ La comparaison de Chopin avec Mozart ou de Liszt avec Haydn étend ce constat à
 
 Dans le *Prélude en mi mineur* de Frédéric Chopin, op. 28 n° 4, publié dans le recueil de 1839, la main gauche répète des accords en croches tandis que la main droite déroule un chant lent, avec des notes répétées et de petits déplacements conjoints. Le balancement régulier rend perceptible la progression chromatique des voix qui composent les accords. Une note mélodique maintenue ou répétée prend ainsi une couleur différente à chaque nouvelle harmonie.
 
-Chopin conserve l’ancrage tonal et l’élan vers la cadence. Sa liberté réside dans la conduite de la phrase par les déplacements de demi-ton et la tension des harmonies successives, au sein d’une texture très simple. **Il donne au prélude bref l’autonomie expressive d’une miniature**, dans un recueil qui parcourt les vingt-quatre tonalités majeures et mineures.
+Chopin conserve l’ancrage tonal et l’élan vers la cadence. Sa liberté réside dans la conduite de la phrase par les déplacements de demi-ton et la tension des harmonies successives, au sein d’une texture très simple. À son époque, le prélude sert encore souvent à préparer l’oreille à la tonalité de la pièce suivante. Ici, la progression des accords mène à un sommet puis à une conclusion qui se suffit à elle-même. **Il donne au prélude bref l’autonomie expressive d’une miniature**, dans un recueil qui parcourt les vingt-quatre tonalités majeures et mineures.
 
 ### Q3
 
