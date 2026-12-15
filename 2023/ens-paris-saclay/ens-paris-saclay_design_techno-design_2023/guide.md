@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de huit heures donne cinq documents illustrés. Ils vont du masque porté à l’habillage monumental et permettent d’étudier ce que font les enveloppes, comment on les produit et de quelle économie elles relèvent. Quatre heures sont réservées à l’**analyse**, sur quatre A3 au plus, et quatre heures à l’**esquisse**, sur six A3 au plus. Chaque feuille du dossier anonyme porte son numéro et le titre de la phase, « analyse » ou « esquisse ». Les croquis en texte ci-dessous occupent la place des dessins en coupe, en élévation et en plan qu’une copie tracerait sur A3. Les essais prennent la forme de protocoles dessinés et légendés dans le dossier d’épreuve.
@@ -28,7 +30,7 @@ Sur les quatre premières heures, on peut consacrer quarante minutes au relevé 
 
 **Empaqueter un monument, habiller un chantier**
 
-Pour *L’Arc de Triomphe, Wrapped*, Christo et Jeanne-Claude conçoivent l’intervention en 1961. Elle est réalisée à Paris en 2021. Le sujet précise la couture entre bandes de tissu en polypropylène recyclé, le revers bleu, la face argentée et l’emploi d’appendices de protection pour les ornements. La vue d’ensemble donne la direction dominante des plis et la découpe visible de l’arche. Les gros plans attestent les deux faces. On peut dessiner une élévation avec la direction des plis, puis une coupe locale avec les saillies de pierre, les protections et le passage extérieur de la membrane. Les ancrages et les valeurs de tension restent indéterminés.
+Pour *L’Arc de Triomphe, Wrapped*, Christo et Jeanne-Claude conçoivent l’intervention en 1961. Elle est réalisée à Paris en 2021. Le sujet précise la couture entre bandes de tissu en polypropylène recyclé, le revers bleu, la face argentée et l’emploi d’appendices de protection pour les ornements. La vue d’ensemble donne la direction dominante des plis et la découpe visible de l’arche. Les gros plans à l’échelle 1 montrent sur les deux faces les croisements de la chaîne et de la trame. Le tissage forme chaque bande. On peut dessiner une élévation avec la direction des plis, puis une coupe locale avec les saillies de pierre, les protections et le passage extérieur de la membrane. Les ancrages et les valeurs de tension restent indéterminés.
 
 La couture permet de passer de bandes à une surface à l’échelle du monument. Un pli révèle un excédent local de matière ou une géométrie de mise en forme par retenues. Orienter et réunir les bandes, présenter le tissu puis en régler la tenue sont donc des opérations à expliciter. Le temps entre la conception et la réalisation situe cette enveloppe dans l’histoire d’une œuvre de site. Les ressources de production se concentrent sur une fabrication et un montage singuliers, ainsi que sur la protection et la remise en état du site.
 
@@ -53,7 +55,9 @@ La bâche PVC imprimée de Dior habille l’échafaudage d’une rénovation sur
 
 Dans *Masks*, série engagée en 2010, le Studio Bertjan Pot met des cordons côte à côte et les coud. Le parcours des cordons est visible par la couleur et les reliefs. Les zones du nez et du pourtour des yeux permettent de lire le passage entre une courbe à plat, l’épaisseur de cordons voisins et un relief sur le visage. Pour le représenter, dessiner d’abord de face deux trajets qui contournent un œil, puis une coupe locale avec deux sections de cordon et un trait qui figure leur liaison. Le dessin explique la continuité de la peau et la place ménagée pour voir. Un examen rapproché permettrait de relever le point de couture. Une fiche d’atelier préciserait la matière des cordes et les opérations de mise en forme. La même opération d’atelier produit une série de pièces singulières en faisant varier parcours, couleurs et densité. Une augmentation du nombre de rangées peut aussi allonger le temps de couture.
 
-*High tea pot*, Studio Wieki Somers, 2003, associe porcelaine de Chine non émaillée, raton laveur, inox et cuir. La fiche donne 25 cm de hauteur, 47 cm de longueur et 20 cm de profondeur. Le récipient comporte visiblement un bec, une anse et des reliefs qui évoquent un crâne. Dans la première image, la couverture de fourrure est posée à côté. Dans la seconde, elle recouvre le dessus du volume. Deux vignettes avec la même coupe suffisent à montrer ce changement d’état. Le corps rigide fournit le volume de départ et la peau souple ajoute une autre perception et un geste de manipulation.
+Pour comprendre comment la surface prend du relief, comparer deux essais de cordons peu extensibles enroulés autour d’un même centre. À plat, chaque tour doit gagner en longueur pour entourer le précédent à écartement constant. Si ce gain est insuffisant, les rangs cousus peuvent se soulever en formant une calotte. C’est une hypothèse de mise en forme à vérifier sur un échantillon.
+
+Pour *High tea pot* du Studio Wieki Somers (2003), la légende du sujet mentionne la porcelaine de Chine non émaillée, le raton laveur, l’inox et le cuir. La fiche donne 25 cm de hauteur, 47 cm de longueur et 20 cm de profondeur. Le récipient comporte visiblement un bec, une anse et des reliefs qui évoquent un crâne. Dans la première image, la couverture de fourrure est posée à côté. Dans la seconde, un exemplaire découvert au premier plan laisse voir les reliefs du crâne. À l’arrière-plan, la couverture en masque une partie en laissant dégagés le bec et l’anse. Deux vignettes avec la même coupe suffisent à montrer ce changement d’état. Le corps rigide fournit le volume de départ et la peau souple ajoute une autre perception et un geste de manipulation.
 
 Pour une pièce creuse à reliefs, on peut proposer le coulage d’une barbotine de porcelaine dans un moule poreux. Une couche s’y forme au contact du moule. Le surplus évacué laisse un intérieur creux, puis la forme sèche et cuit. Cette chaîne plausible est à légender comme hypothèse, de même que la pose des éléments souples ou métalliques après cuisson. Une comparaison du refroidissement avec et sans la couverture permettrait de tester sa contribution thermique. Le musée de la céramique Princessehof, à Leeuwarden, a initié le projet. Cette situation de production explique la place donnée à l’exploration de la céramique et au rapport tactile entre matériaux.
 
@@ -99,7 +103,7 @@ Les deux échelles de façade donnent un principe de support distinct et des él
 
 | Fait observé | Question pour l’atelier |
 | --- | --- |
-| Les bords assemblent les bandes de l’Arc. L’échafaudage porte l’habillage Dior. | Comment faire durer un support lorsque les panneaux connaissent plusieurs montages et déposes ? |
+| Les coutures assemblent les bandes tissées de l’Arc. L’échafaudage porte l’habillage Dior. | Comment faire durer un support lorsque les panneaux connaissent plusieurs montages et déposes ? |
 | Pot forme des passages pour les yeux. Somers laisse un volume perceptible dans deux états de couverture. | Comment rendre une ouverture réglable et remettre en état sa lisière ? |
 | La lumière révèle le lustre à travers le cylindre de Bey. L’impression Dior compose une façade lisible depuis la rue. | Depuis l’allée, quels éléments faut-il rendre perceptibles et par quel effet de surface ou de lumière ? |
 
@@ -131,7 +135,21 @@ PANNEAUX             [ zone opaque ] [ ouverture ]   passage libre
 ATELIER              [ bacs        ] [ établi et mains au travail ]
 ```
 
-Un plan montre les directions du regard et de la marche. Une coupe ajoute une silhouette assise et une silhouette debout, en regard de l’établi. On y dessine deux hauteurs possibles pour l’ouverture. On vérifie qu’en arrivant depuis l’allée, on peut identifier l’entrée, suivre un geste sans se pencher et circuler pendant qu’une autre personne observe.
+Un plan montre les directions du regard et de la marche. Une coupe ajoute une silhouette assise et une silhouette debout, en regard de l’établi. Sur la coupe verticale, les lignes de vue en pointillé traversent le plan du pan à deux hauteurs différentes. L’ouverture doit englober ces deux points de passage.
+
+```text
+Allée                  Pan     Atelier
+Debout ●               │
+           ·           │
+               ·
+Assis  ●           ·
+               ·       ·
+                       ·   ·
+                       │       ● mains
+                       │    ───────── établi
+```
+
+On peut alors essayer deux positions de l’ouverture en conservant ces deux lignes de vue. On vérifie qu’en arrivant depuis l’allée, on peut identifier l’entrée, suivre un geste sans se pencher et circuler pendant qu’une autre personne observe.
 
 > [!METHODE]
 > Le plan répond à « par où passe-t-on ? ». La coupe répond à « que voit-on à cette hauteur ? ». Mettre les mêmes repères sur les deux dessins permet de rattacher la visibilité à une position concrète.
@@ -148,14 +166,14 @@ Un plan montre les directions du regard et de la marche. Une coupe ajoute une si
 
 **Deux bords pour tendre une bâche déposée**
 
-Prélever des coupons de largeur comparable, orientés de la même façon dans un lot identifié. Repérer l’usure, les lignes de pli et les amorces de déchirure. Dans la première variante, replier et coudre le bord en fourreau. La baguette logée dans le fourreau transmet la traction du pan aux attaches du cadre. Dans la seconde, replier le bord autour d’une baguette prise dans des pinces à mâchoires larges et démontables. Les pinces reprennent la traction par serrage sans perforer le pan. Les deux coupes font apparaître une flèche de traction et la pièce que l’on tient pour démonter.
+Dans un lot identifié, prélever deux coupons de même largeur et de même orientation en zone saine et deux autres près d’un bord usé. Dans chaque paire, affecter un coupon à chaque variante. Repérer l’usure, les lignes de pli et les amorces de déchirure. Dans la première variante, replier et coudre le bord en fourreau. La baguette logée dans le fourreau transmet la traction du pan aux attaches du cadre. Dans la seconde, replier le bord autour d’une baguette prise dans des pinces à mâchoires larges et démontables. Les pinces reprennent la traction par serrage sans perforer le pan. Sur les deux coupes, indiquer par une flèche le sens de la traction et repérer la pièce que l’on tient pour démonter.
 
 | Variante | Hypothèse à confronter à l’essai | Relevé |
 | --- | --- | --- |
-| Fourreau cousu à baguette extractible | Une couture répartie sur la longueur peut stabiliser le pli. Ses piqûres peuvent fragiliser une bâche déjà usée. | État de la piqûre, tenue du pli, temps de changement du pan. |
+| Fourreau cousu à baguette extractible | Une couture répartie sur la longueur peut stabiliser le pli. Ses piqûres peuvent fragiliser une bâche déjà usée. | État de la piqûre, tenue du pli, temps de remise en tension. |
 | Baguette tenue par des pinces | L’équipe peut séparer les pièces avec peu d’outils. La pression locale des pinces peut marquer le revêtement et le pli peut glisser. | Traces au bord, déplacement sous une traction identique, facilité de remise en tension. |
 
-Faire les mêmes cycles de montage sur les deux variantes. Marquer la position du pli avant et après chaque essai pour distinguer un glissement progressif d’une déchirure. Garder le cadre commun aux deux variantes. L’esquisse transpose ainsi la séparation entre la structure à conserver et l’enveloppe à renouveler, rendue visible par les deux chantiers du dossier.
+Pour chaque paire, appliquer la même traction et le même nombre de cycles aux deux montages. Dans les deux cas, relever le glissement, les dommages et le temps de remise en tension du coupon. Réserver la mesure du temps de changement d’un pan entier à l’essai grandeur nature. Marquer la position du pli avant et après chaque essai pour distinguer un glissement progressif d’une déchirure. Garder le cadre commun aux deux variantes. L’esquisse transpose ainsi la séparation entre la structure à conserver et l’enveloppe à renouveler, rendue visible par les deux chantiers du dossier.
 
 ### Planche 7 — esquisse
 
@@ -169,12 +187,29 @@ Faire les mêmes cycles de montage sur les deux variantes. Marquer la position d
 
 **L’ouverture comme pièce remplaçable**
 
-Coudre des cordons sur une bande de bord distincte avant de l’attacher au pan. La bande reçoit le pourtour de la fente, à la manière des courbes cousues autour des yeux de *Masks*. Essayer un cordon plat contre la lisière et un renfort replié qui l’enveloppe. Pour chaque section, dessiner le pan, la couture dans la bande et les liens démontables vers l’insert. Ce montage permet de tester la couture sur de petits coupons et de remplacer une lisière sans refaire le panneau entier.
+Coudre des cordons sur une bande de bord distincte, puis la fixer au pan avec des pinces amovibles. Répéter le montage sur l’autre pan. Les deux bandes bordent ainsi la fente, à la manière des courbes cousues autour des yeux de *Masks*. Des liens indépendants des pinces relient l’insert aux bandes. Comparer la bande posée à plat et la même bande repliée autour du bord. Pour chaque section, dessiner le pan, la couture dans la bande et les liens démontables vers l’insert. Ce montage permet de tester la couture sur de petits coupons et de remplacer une lisière sans refaire le panneau entier.
 
-Tracer en coupe horizontale une **fente directe** pour la démonstration de face. Puis décaler un **rabat amovible** devant la fente sur une partie de sa largeur. Le pli peut cacher la table à la vue frontale tout en ménageant un regard de biais. Le recouvrement et l’écart entre les deux plans sont les variables. Le rabat transpose le principe d’une couverture dissociable de son volume, lu sur les deux vues de Somers. Reporter au sol où la main reste visible et où le rabat cache la zone de travail. Refaire le test après plusieurs ouvertures et fermetures, en vérifiant la prise de la main et la tenue de la lisière.
+Tracer en coupe horizontale une **fente directe** pour la démonstration de face. Puis placer un **rabat amovible** en avant de la fente. Dans la coupe ci-dessous, il recouvre les deux bords et masque les mains de face. L’écart entre les plans laisse passer une ligne de vue oblique à côté du rabat puis à travers la fente. Si le recouvrement augmente à écart constant, le bord du rabat peut aussi couper cette ligne de vue.
+
+```text
+Atelier                 ● mains
+                       ╱
+                      ╱
+Pans         ─────── ╱      ───────
+                    ╱
+                   ╱
+                  ╱
+Rabat            ╱ ─────┬─────
+                ╱       │
+               ╱        │
+Allée         ●         ●
+           de biais   de face
+```
+
+Le recouvrement et l’écart entre les deux plans sont les variables. Le rabat transpose le principe d’une couverture dissociable de son volume, lu sur les deux vues de Somers. Reporter au sol où la main reste visible et où le rabat cache la zone de travail. Refaire le test après plusieurs ouvertures et fermetures, en vérifiant la prise de la main et la tenue de la lisière.
 
 > [!PIEGE]
-> Une ouverture lisible en élévation peut se fermer visuellement en arrivant de côté. Tracez la position du regard et l’épaisseur réelle du recouvrement en coupe.
+> Une ouverture lisible en élévation peut se fermer visuellement en arrivant de côté. Sur la coupe, reportez la position de l’œil, la largeur du recouvrement et l’écart entre les plans.
 
 ### Planche 8 — esquisse
 
@@ -185,7 +220,7 @@ Tracer en coupe horizontale une **fente directe** pour la démonstration de face
 
 **Éclairer le geste derrière l’ouverture**
 
-Sur une ouverture de géométrie fixe, comparer un **témoin vide**, une **maille** et une **feuille translucide**. Les inserts se déposent indépendamment du pan. Positionner une lampe de travail derrière le panneau, dirigée vers le geste. La comparaison suit une grille de trois inserts, deux ambiances lumineuses et deux points de vue repérés dans l’allée. Conserver le même geste et la même pièce à saisir à chaque répétition. Dans chaque état, noter si la main en mouvement, la pièce saisie et le bord de l’établi sont reconnus, et si un reflet gêne le regard. Une vignette de l’ouverture par état utile illustre le relevé.
+Sur une ouverture de géométrie fixe, comparer un **témoin vide**, une **maille** et une **feuille translucide**. Les inserts se déposent indépendamment du pan. Positionner une lampe de travail derrière le panneau, dirigée vers le geste. Les deux inserts et le témoin sans insert donnent trois configurations. Pour chacune, croiser deux ambiances lumineuses avec deux points de vue repérés dans l’allée, soit quatre observations par configuration et douze par série. Conserver le même geste et la même pièce à saisir à chaque répétition. Dans chaque état, noter si la main en mouvement, la pièce saisie et le bord de l’établi sont reconnus, et si un reflet gêne le regard. Une vignette de l’ouverture par état utile illustre le relevé.
 
 Une maille crée une alternance de zones pleines et d’ouvertures. Une feuille diffusante transmet de la lumière en la répartissant, avec une perte de netteté possible. L’ouverture vide donne une lecture de référence des détails et des reflets de la scène. À partir de Bey, l’hypothèse porte sur une variation de visibilité entre l’ambiance seule et l’ambiance avec lampe de travail. Si la feuille fait apparaître un mouvement tout en effaçant la pièce, elle peut servir de signal depuis l’allée. Si une démonstration exige de reconnaître cette pièce, la maille ou l’ouverture vide reste à comparer selon l’angle de vue. L’insert retenu peut ainsi dépendre du type de séance.
 
@@ -198,7 +233,7 @@ Une maille crée une alternance de zones pleines et d’ouvertures. Une feuille 
 
 **Organiser la dépose et la réparation**
 
-Le déposant fournit l’information disponible sur le lot de bâche. L’atelier relève son état, le nettoie et repère les surfaces exploitables, les bords usés et les zones trop fragiles. Il prépare les pans, garde une bande saine comme réserve de réparation et identifie les éléments pour les retrouver au rangement. Le cadre, les attaches, les lisières et les inserts se déposent indépendamment. Au changement de séance, l’équipe détend le pan concerné, remplace la lisière usée sur l’établi et en vérifie la tenue au remontage. Conserver une trace des fractions séparées et orienter les chutes vers les usages ou filières accessibles selon leur état et leur composition. Pour une bâche enduite, la séparation des couches du matériau dépend de sa constitution, même lorsque la bâche se dépose facilement du cadre.
+Le déposant fournit l’information disponible sur le lot de bâche. L’atelier relève son état, le nettoie et repère les surfaces exploitables, les bords usés et les zones trop fragiles. Il prépare les pans, garde une bande saine comme réserve de réparation et identifie les éléments pour les retrouver au rangement. Le cadre, les attaches, les lisières et les inserts se déposent indépendamment. Au changement de séance, l’équipe détend le pan concerné et le dépose sur l’établi. Elle dénoue les liens de l’insert, ouvre les pinces de la lisière usée, fixe la bande de rechange et renoue les liens. Elle vérifie la tenue de la lisière au remontage. Conserver une trace des fractions séparées et orienter les chutes vers les usages ou filières accessibles selon leur état et leur composition. Pour une bâche enduite, la séparation des couches du matériau dépend de sa constitution, même lorsque la bâche se dépose facilement du cadre.
 
 ```text
 Chantier → dépose → lot identifié → tri et préparation
@@ -206,7 +241,7 @@ Atelier  → coupe   → montage     → contrôle des bords
 Séance   → usage   → reprise     → démontage et rangement
 ```
 
-Sur un même nombre de séances et pour un service comparable, confronter la bâche récupérée à une toile neuve sur le même cadre. Relever le temps de collecte et de préparation, le temps de montage et de dépose, la surface de bâche devenue utilisable et les pièces de rechange consommées. Les opérations d’entretien relèvent aussi de l’économie du projet. Si un bord se déchire à chaque pose, le temps de reprise peut annuler l’intérêt pratique du matériau initial. Si la réparation d’une lisière maintient le pan en service, la pièce remplaçable donne une conséquence mesurable au dessin d’assemblage.
+Sur un même nombre de séances et pour un service comparable, confronter la bâche récupérée à une toile neuve sur le même cadre. Pour chaque solution, cumuler les temps de collecte, de préparation, de montage, de réparation et de dépose. Relever aussi la surface de bâche devenue utilisable et les pièces de rechange consommées. Les opérations d’entretien relèvent aussi de l’économie du projet. Si un bord se déchire à chaque pose, le temps de reprise peut annuler l’intérêt pratique du matériau initial. Si la réparation d’une lisière maintient le pan en service, la pièce remplaçable donne une conséquence mesurable au dessin d’assemblage.
 
 ### Planche 10 — esquisse
 
@@ -221,7 +256,7 @@ Sur un même nombre de séances et pour un service comparable, confronter la bâ
 | --- | --- | --- |
 | Éprouvettes | Enchaîner les mêmes cycles sur les deux bords et relever la tenue sous la même traction. | Une piqûre qui se déchire commande de revoir la répartition des efforts ou d’essayer le bord pincé. |
 | Maquette d’ouverture | Essayer les deux directions de regard avec la fente directe et le rabat, puis comparer les inserts à ouverture fixe. | Une zone de vision trop étroite commande de revoir le recouvrement ou la place de la fente. |
-| Un pan à l’échelle d’usage | Monter à deux, approcher debout et assis, regarder le geste, traverser le passage et changer une bande. | Une prise inaccessible ou une gêne dans le passage commande de déplacer l’assemblage ou l’entrée. |
+| Un panneau à l’échelle d’usage | Monter à deux, approcher debout et assis, regarder le geste, traverser le passage. Pour chaque montage, chronométrer séparément le changement d’une bande et celui d’un pan entier, remise en tension comprise. | Une prise inaccessible ou une gêne dans le passage commande de déplacer l’assemblage ou l’entrée. |
 
 L’équipe qui manipule les pans note l’ordre des gestes et l’outillage requis. Les personnes qui approchent depuis l’allée signalent à quel endroit elles comprennent l’activité et trouvent l’entrée. Une seconde version reprend le bord qui tient au montage et la géométrie qui donne un champ de vue adéquat. Si les critères d’observation diffèrent entre une démonstration et un temps de réparation courant, deux inserts interchangeables peuvent répondre à ces états. L’objectif de recherche est d’établir à quelles conditions une bâche peut devenir un pan d’atelier réparable et réglable lors de séances temporaires.
 

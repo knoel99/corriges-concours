@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, sans calculatrice. Elle étudie un seul problème sous plusieurs angles. On veut choisir le moins de sommets possible parmi ceux d’un graphe, de façon que chaque arête ait au moins une extrémité choisie. Le sujet exploite le fait qu’une même difficulté peut être abordée par une preuve combinatoire, un parcours, une recherche récursive ou une relaxation linéaire.
@@ -12,7 +14,7 @@ L’épreuve dure quatre heures, sans calculatrice. Elle étudie un seul problè
 - **Partie II, II.1 à II.3.** La structure des arbres autorise deux méthodes exactes, l’une gloutonne par échange et l’autre par programmation dynamique.
 - **Partie III, III.1 à III.7.** On construit des contre-exemples à deux heuristiques, puis on justifie une garantie multiplicative à l’aide d’un couplage.
 - **Partie IV, IV.1 à IV.6.** On passe de l’énumération à des arbres de recherche dont la taille dépend du budget.
-- **Partie V, V.1 à V.6.** Deux règles de suppression préservent la décision et bornent la taille de l’instance réduite.
+- **Partie V, V.1 à V.6.** Deux règles de suppression préservent la décision et bornent la taille de l’instance réduite lorsque la réponse est positive.
 - **Partie VI, VI.1 à VI.10.** La relaxation fractionnaire sert à approcher le problème, puis à prouver que certains sommets peuvent être fixés dans un optimum entier.
 
 Les calculs sur les familles de graphes, les équivalences de branchement et les premières questions de relaxation se traitent rapidement une fois les définitions posées. Gardez du temps pour II.2, où le choix de la structure de données fait partie de la preuve, et pour VI.7–VI.10, qui enchaînent admissibilité, optimalité et réduction. Les sections suivent l’ordre du sujet et chaque solution porte son repère d’origine. Essayez une question avant de découvrir son indication, puis reprenez la recherche avant de lire la solution.
@@ -31,7 +33,9 @@ Pour certifier un minimum, exhibez une solution et fournissez un argument qui in
 
 #### Solution
 
-*I.1.* Les arêtes sont $ab$, $bc$, $bd$ et $cd$. La paire d’arêtes disjointes $\{ab,cd\}$ forme un couplage de taille maximale sur quatre sommets et impose au moins deux sommets dans toute couverture. L’ensemble $\{b,c\}$ couvre les quatre arêtes. Un indépendant prend au plus un sommet dans chacune des paires $\{a,b\}$ et $\{c,d\}$. L’ensemble $\{a,c\}$ atteint cette borne.
+*I.1.* Les arêtes sont $ab$, $bc$, $bd$ et $cd$. La paire d’arêtes disjointes $\{ab,cd\}$ forme un couplage de taille maximale sur quatre sommets et impose au moins deux sommets dans toute couverture. L’ensemble $\{b,c\}$ couvre les quatre arêtes.
+
+Un indépendant prend au plus un sommet dans chacune des paires $\{a,b\}$ et $\{c,d\}$. L’ensemble $\{a,c\}$ atteint cette borne.
 
 $$
 \boxed{\tau(G)=2}
@@ -67,7 +71,9 @@ $$
 \boxed{\tau(P_n)=\left\lfloor\frac n2\right\rfloor}
 $$
 
-Pour $n\ge3$, le cycle a $n$ arêtes et chaque sommet en couvre au plus deux. Pour atteindre la borne, prendre les sommets pairs et, si $n$ est impair, ajouter $n$ pour couvrir $\{n,1\}$. Pour $n=2$, l’ajout de l’arête des extrémités de $P_2$ laisse le graphe simple à une seule arête. La formule vaut donc pour tout cycle défini dans le sujet, à partir de $n=2$.
+Pour $n\ge3$, le cycle a $n$ arêtes et chaque sommet en couvre au plus deux. Pour atteindre la borne, prendre les sommets pairs et, si $n$ est impair, ajouter $n$ pour couvrir $\{n,1\}$.
+
+Pour $n=2$, l’ajout de l’arête des extrémités de $P_2$ laisse le graphe simple à une seule arête. La formule vaut donc pour tout cycle défini dans le sujet, à partir de $n=2$.
 
 $$
 \boxed{\tau(C_n)=\left\lceil\frac n2\right\rceil}
@@ -141,7 +147,11 @@ Dans un arbre enraciné, chaque sommet autre que la racine a un parent et les so
 
 #### Solution
 
-*II.1.* Soit $S$ une couverture minimum. Si $u$ appartient à $S$, alors $v$ en est absent, car on pourrait sinon retirer $v$ et l’arête $uv$ resterait couverte. Si $u$ est absent de $S$, l’arête $uv$ impose $v\in S$. Remplacer $v$ par $u$ conserve la taille et couvre encore cette arête, la seule incidente à $v$. **Il existe donc une couverture minimum contenant $u$ et omettant $v$.**
+*II.1.* Soit $S$ une couverture minimum. Si $u$ appartient à $S$, alors $v$ en est absent, car on pourrait sinon retirer $v$ et l’arête $uv$ resterait couverte.
+
+Si $u$ est absent de $S$, l’arête $uv$ impose $v\in S$.
+
+Remplacer $v$ par $u$ conserve la taille et couvre encore cette arête, la seule incidente à $v$. **Il existe donc une couverture minimum contenant $u$ et omettant $v$.**
 
 > [!METHODE]
 > Une preuve par échange part d’un optimum arbitraire et le transforme pour qu’il soit compatible avec le choix de l’algorithme. L’argument doit contrôler les arêtes qui pourraient perdre leur unique extrémité choisie.
@@ -156,7 +166,9 @@ Dans un arbre enraciné, chaque sommet autre que la racine a un parent et les so
 
 #### Solution
 
-*II.2.* On conserve des listes fixes $L$ des voisins initiaux et on utilise les ensembles $T$ pour maintenir les voisinages résiduels. Les sommets isolés restent dans le tableau.
+*II.2.* Pour les deux algorithmes, on suppose que la représentation fournie permet d’énumérer les éléments de $T[i]$ en $O(1+|T[i]|)$, par exemple grâce à une liste des voisins. Les quatre opérations en temps constant de l’énoncé ne garantissent pas ce parcours. Avec une simple table de présence et un compteur par sommet, tester toutes les paires pour construire les listes demanderait un temps quadratique.
+
+On conserve des listes fixes $L$ des voisins initiaux et on utilise les ensembles $T$ pour maintenir les voisinages résiduels. Les sommets isolés restent dans le tableau.
 
 ```text
 S ← ensemble vide
@@ -224,10 +236,10 @@ calculer(r, aucun)
 renvoyer D[r]
 ```
 
-Chaque sommet reçoit un appel. Le travail hors appels récursifs est constant par sommet et par entrée d’adjacence. Il y a $2(n-1)$ entrées. **On obtient $\tau(T)=D(r)$ en temps $O(n)$.**
+Chaque sommet reçoit un appel. Avec le coût d’énumération précisé en II.2, le travail hors appels récursifs est constant par sommet et par entrée d’adjacence. Il y a $2(n-1)$ entrées. **On obtient $\tau(T)=D(r)$ en temps $O(n)$.**
 
 > [!METHODE]
-> Les sommes sur les enfants portent sur des sous-arbres indépendants une fois le statut de leur parent fixé. Pour une feuille, les sommes sont vides et le pseudo-code prend en charge le cas de base grâce à ses valeurs initiales.
+> Les sommes sur les enfants portent sur des sous-arbres indépendants une fois le statut de leur parent fixé. Pour un sommet sans enfant, les sommes sont vides et le pseudo-code prend en charge le cas de base grâce à ses valeurs initiales.
 
 ## Partie III
 
@@ -249,7 +261,7 @@ Un algorithme d’approximation doit toujours produire une solution admissible. 
 
 #### Solution
 
-*III.2.* Pour $n\ge2$, prendre l’étoile $K_{1,n-1}$. Son centre suffit à couvrir le graphe et l’existence d’une arête impose au moins un sommet. En choisissant les feuilles l’une après l’autre, chacune a encore degré un au moment de son choix. L’exécution choisit donc les $n-1$ feuilles.
+*III.2.* Pour $n\ge2$, prendre l’étoile $K_{1,n-1}$. Le sommet de la première partie joue le rôle de centre, même pour $n=2$. Ce sommet suffit à couvrir le graphe et l’existence d’une arête impose au moins un sommet. On peut choisir successivement les $n-1$ sommets de l’autre partie, car chacun reste de degré un jusqu’à son choix.
 
 $$
 \boxed{\frac{\mathrm{Heuristique}(K_{1,n-1})}{\mathrm{OPT}(K_{1,n-1})}\ge n-1}
@@ -299,7 +311,13 @@ Pour expliquer les valeurs, les quatre arêtes de la première classe forment un
 
 #### Solution
 
-*III.4.* La classe $B_n^1$ fournit $n$ arêtes disjointes, et $A_n$ couvre toutes les arêtes. Ainsi $\mathrm{OPT}(G_n)=n$. Considérons une exécution qui choisit les sommets de $B_n$ par classe d’indice décroissant. Quand elle traite $B_n^k$, les classes d’indice supérieur ont disparu. Chaque sommet de $A_n$ a au plus un voisin par classe restante, donc a degré au plus $k$. Chaque sommet encore présent dans $B_n^k$ a ses $k$ voisins initiaux, puisque $A_n$ reste intact. Les sommets des classes d’indice inférieur ont un degré strictement inférieur à $k$. Le choix d’un sommet de $B_n^k$ est donc autorisé. Cette exécution sélectionne tout $B_n$, si bien que
+*III.4.* La classe $B_n^1$ fournit $n$ arêtes disjointes, et $A_n$ couvre toutes les arêtes. Ainsi $\mathrm{OPT}(G_n)=n$.
+
+Considérons une exécution qui choisit les sommets de $B_n$ par classe d’indice décroissant. Quand elle traite $B_n^k$, les classes d’indice supérieur ont disparu. Chaque sommet de $A_n$ a au plus un voisin par classe restante, donc a degré au plus $k$.
+
+Chaque sommet encore présent dans $B_n^k$ a ses $k$ voisins initiaux, puisque $A_n$ reste intact. Les sommets des classes d’indice inférieur ont un degré strictement inférieur à $k$.
+
+Le choix d’un sommet de $B_n^k$ est donc autorisé. Cette exécution sélectionne tout $B_n$, si bien que
 
 $$
 \frac{\mathrm{Glouton}(G_n)}{\mathrm{OPT}(G_n)}
@@ -393,7 +411,13 @@ $$
 
 #### Solution
 
-*IV.2.* Toute couverture de taille au plus $k$ contient $u$ ou $v$ pour couvrir $uv$. Si elle contient $u$, le retirer donne une couverture de $G-\{u\}$ de taille au plus $k-1$. Le cas de $v$ est symétrique. Réciproquement, une couverture de $G-\{u\}$ de taille au plus $k-1$ s’étend en ajoutant $u$, qui couvre les arêtes supprimées. Le même argument vaut pour $v$. En notant $R(H,b)$ l’existence d’une couverture de $H$ d’au plus $b$ sommets, on a
+*IV.2.* Toute couverture de taille au plus $k$ contient $u$ ou $v$ pour couvrir $uv$.
+
+Si elle contient $u$, le retirer donne une couverture de $G-\{u\}$ de taille au plus $k-1$. Le cas de $v$ est symétrique.
+
+Réciproquement, une couverture de $G-\{u\}$ de taille au plus $k-1$ s’étend en ajoutant $u$, qui couvre les arêtes supprimées. Le même argument vaut pour $v$.
+
+En notant $R(H,b)$ l’existence d’une couverture de $H$ d’au plus $b$ sommets, on a
 
 $$
 \boxed{R(G,k)\ \Longleftrightarrow\ R(G-\{u\},k-1)\ \lor\ R(G-\{v\},k-1)}
@@ -457,7 +481,11 @@ Avec la seule matrice imposée par l’énoncé, le coût est **$O(n^2)$**, et c
 
 #### Solution
 
-*IV.5.* Si une couverture contient $v$, son reste couvre $G-\{v\}$. Réciproquement, ajouter $v$ à une couverture de ce résidu couvre $G$. Si la couverture omet $v$, elle contient tous les sommets de $N(v)$ pour couvrir les arêtes incidentes à $v$. En retirant ces $d(v)$ sommets, il reste une couverture de $G-N[v]$. Réciproquement, ajouter $N(v)$ à une couverture de $G-N[v]$ couvre toutes les arêtes supprimées, y compris celles incidentes à $v$. Avec la notation $R$ de IV.2, les deux possibilités donnent
+*IV.5.* Si une couverture contient $v$, son reste couvre $G-\{v\}$. Réciproquement, ajouter $v$ à une couverture de ce résidu couvre $G$.
+
+Si la couverture omet $v$, elle contient tous les sommets de $N(v)$ pour couvrir les arêtes incidentes à $v$. En retirant ces $d(v)$ sommets, il reste une couverture de $G-N[v]$.
+
+Réciproquement, ajouter $N(v)$ à une couverture de $G-N[v]$ couvre toutes les arêtes supprimées, y compris celles incidentes à $v$. Avec la notation $R$ de IV.2, les deux possibilités donnent
 
 $$
 \boxed{R(G,k)\ \Longleftrightarrow\ R(G-\{v\},k-1)\ \lor\ R(G-N[v],k-d(v))}
@@ -493,7 +521,9 @@ fonction décider(G, k)
 
 On peut construire les listes de voisins pendant le balayage de la matrice. L’appel de IV.4 est alors linéaire après ce balayage. Les autres appels sont corrects par IV.5 et par récurrence sur le budget, avec rejet dès qu’il devient négatif.
 
-Chaque nœud coûte $O(n^2)$ au plus, même si l’on copie la matrice. Pour tout budget entier $b$, le nombre de feuilles du sous-arbre correspondant est au plus $f(b+3)$, où $f$ est celle de l’énoncé. Pour $b<0$, le nœud est une feuille et $f(b+3)=1$. Un appel terminal à budget non négatif vérifie aussi la borne. Sinon, les budgets fils sont $b-1$ et $b-d$. La fonction $f$ est croissante au sens large par sa récurrence et $d\ge3$. La somme des bornes des deux fils est donc au plus
+Chaque nœud coûte $O(n^2)$ au plus, même si l’on copie la matrice. Pour tout budget entier $b$, le nombre de feuilles du sous-arbre correspondant est au plus $f(b+3)$, où $f$ est celle de l’énoncé. Pour $b<0$, le nœud est une feuille et $f(b+3)=1$. Un appel terminal à budget non négatif vérifie aussi la borne.
+
+Sinon, les budgets fils sont $b-1$ et $b-d$. La fonction $f$ est croissante au sens large par sa récurrence et $d\ge3$. La somme des bornes des deux fils est donc au plus
 
 $$
 f(b+2)+f(b)=f(b+3)
@@ -524,13 +554,15 @@ Un noyautage est un prétraitement qui transforme une instance en une instance �
 
 #### Solution
 
-*V.1.* Soit $(G',k')$ le noyau calculé en temps polynomial, et posons $n'=|V(G')|$. Lorsque le seuil $f(k)$ est disponible en temps polynomial, on rejette si $n'>f(k)$, puisque le cas positif satisfait la borne de taille. En deçà du seuil, on applique IV.1, en traitant directement les budgets négatifs et les graphes d’au plus un sommet. Pour $n'\ge2$ et $k'\ge0$, le coût de cette décision est majoré à partir de
+*V.1.* Soit $(G',k')$ le noyau calculé en temps polynomial, et posons $n'=|V(G')|$. Lorsque le seuil $f(k)$ est disponible en temps polynomial, on rejette si $n'>f(k)$, puisque le cas positif satisfait la borne de taille.
+
+Si $n'\le f(k)$, on applique IV.1, en traitant directement les budgets négatifs et les graphes d’au plus un sommet. Pour $n'\ge2$ et $k'\ge0$, le coût de cette décision est majoré à partir de
 
 $$
 (n')^{k'+2}\le f(k)^{k+2}
 $$
 
-On peut obtenir la borne même sans calculer $f$. Par croissance, les $k$ tels que $f(k)\ge4$ forment un segment terminal dont le seuil, s’il existe, est une constante. Avant ce seuil, un noyau positif a au plus trois sommets. Il suffit donc de rejeter les sorties à partir de quatre sommets et de décider directement sur les autres. À partir du seuil, IV.3 sur le graphe initial suffit, car
+On peut obtenir la borne même sans calculer $f$. Par croissance, les $k$ tels que $f(k)\ge4$ forment un segment terminal dont le seuil, s’il existe, est une constante. Avant ce seuil, ou pour tout budget si ce segment est vide, un noyau positif a au plus trois sommets. Il suffit donc de rejeter les sorties à partir de quatre sommets et de décider directement sur les autres. À partir du seuil, IV.3 sur le graphe initial suffit, car
 
 $$
 2^k n^2\le\frac{4^k+n^4}{2}
@@ -558,7 +590,11 @@ $$
 
 #### Solution
 
-*V.3.* Si une couverture omet $v$, elle contient tous ses voisins, donc au moins $k+1$ sommets. Toute couverture de taille au plus $k$ doit alors contenir $v$. Retirer $v$ de cette couverture laisse une couverture de $G-\{v\}$ de taille au plus $k-1$. Réciproquement, ajouter $v$ à une couverture de $G-\{v\}$ couvre les arêtes incidentes à $v$. **La suppression de $v$ avec décrémentation du budget préserve la réponse.**
+*V.3.* Si une couverture omet $v$, elle contient tous ses voisins, donc au moins $k+1$ sommets. Toute couverture de taille au plus $k$ doit alors contenir $v$.
+
+Retirer $v$ de cette couverture laisse une couverture de $G-\{v\}$ de taille au plus $k-1$. Réciproquement, ajouter $v$ à une couverture de $G-\{v\}$ couvre les arêtes incidentes à $v$.
+
+**La suppression de $v$ avec décrémentation du budget préserve la réponse.**
 
 ### Q25
 
@@ -730,7 +766,9 @@ Le membre de droite tend vers l’infini. **Il n’existe pas de majorant unifor
 
 #### Solution
 
-*VI.4.* Pour un sommet de $V_0$ et un sommet de $V_0\cup V_{1/2}$, la première coordonnée est strictement inférieure à $1/2$ et la seconde au plus égale à $1/2$. Leur somme est donc strictement inférieure à $1$, ce que la contrainte d’arête interdit pour deux sommets adjacents. **$V_0$ est indépendant et n’a aucune arête vers $V_{1/2}$.**
+*VI.4.* Pour un sommet de $V_0$ et un sommet de $V_0\cup V_{1/2}$, la première coordonnée est strictement inférieure à $1/2$ et la seconde au plus égale à $1/2$. Leur somme est donc strictement inférieure à $1$, ce que la contrainte d’arête interdit pour deux sommets adjacents.
+
+**$V_0$ est indépendant et n’a aucune arête vers $V_{1/2}$.**
 
 ### Q32
 
@@ -768,7 +806,9 @@ Calculer un optimum fractionnaire par l’algorithme polynomial admis, puis rete
 
 #### Solution
 
-*VI.6.* Les arêtes qui touchent $V_1$ sont couvertes par $V_1\subseteq S$. Toutes les autres arêtes ont leurs deux extrémités dans $V_{1/2}$ par VI.4. Comme $S^*$ les couvre, elles sont couvertes par $V_{1/2}\cap S^*$, qui est inclus dans $S$. **L’ensemble $S$ couvre donc $G$.**
+*VI.6.* Les arêtes qui touchent $V_1$ sont couvertes par $V_1\subseteq S$.
+
+Toutes les autres arêtes ont leurs deux extrémités dans $V_{1/2}$ par VI.4. Comme $S^*$ les couvre, elles sont couvertes par $V_{1/2}\cap S^*$, qui est inclus dans $S$. **L’ensemble $S$ couvre donc $G$.**
 
 ### Q34
 
@@ -786,12 +826,16 @@ $$
 \varepsilon=\min_{v\in V_0\cup V_1}\left|x_v-\frac12\right|
 $$
 
-Le passage de $x$ à $y$ enlève $\varepsilon$ sur $A$ et l’ajoute sur $B$. Les coordonnées de $A$ restent au moins égales à $1/2$ et celles de $B$ restent au plus égales à $1/2$. Toutes restent donc dans $[0,1]$.
+Le passage de $x$ à $y$ enlève $\varepsilon$ sur $A$ et l’ajoute sur $B$.
 
-Une arête sans extrémité dans $A$ conserve ou augmente la somme de ses coordonnées. Pour une arête ayant une extrémité dans $A$, si l’autre est dans $V_{1/2}\cup V_1$, les deux valeurs finales sont au moins égales à $1/2$. Si l’autre extrémité est dans $V_0$, elle appartient nécessairement à $S^*$, puisque la première est hors de $S^*$. Elle est donc dans $B$ et les deux variations s’annulent. **Le vecteur $y$ satisfait toutes les contraintes de la relaxation.**
+Les coordonnées de $A$ restent au moins égales à $1/2$ et celles de $B$ restent au plus égales à $1/2$. Toutes restent donc dans $[0,1]$.
+
+Une arête sans extrémité dans $A$ conserve ou augmente la somme de ses coordonnées. Pour une arête ayant une extrémité dans $A$, si l’autre est dans $V_{1/2}\cup V_1$, les deux valeurs finales sont au moins égales à $1/2$.
+
+Si l’autre extrémité est dans $V_0$, elle appartient nécessairement à $S^*$, puisque la première est hors de $S^*$. Elle est donc dans $B$ et les deux variations s’annulent. **Le vecteur $y$ satisfait toutes les contraintes de la relaxation.**
 
 > [!METHODE]
-> Lors d’une perturbation, commencez par les contraintes qui peuvent se dégrader. Ici, la perturbation préserve soit une borne de $1/2$ pour les deux extrémités, soit la somme initiale de l’arête.
+> Lors d’une perturbation, commencez par les contraintes qui peuvent se dégrader. Pour chaque arête qui touche $A$, les deux coordonnées finales sont au moins égales à $1/2$ ou leur somme reste inchangée.
 
 ### Q35
 
@@ -809,7 +853,13 @@ $$
 \sum_{v\in V(G)}(y_v-x_v)=\varepsilon\bigl(|B|-|A|\bigr)
 $$
 
-Elle est non négative, puisque $x$ est optimal et $y$ admissible. Si $V_0\cup V_1$ est non vide, $\varepsilon>0$ et donc $|B|\ge|A|$. Sinon, $A$ et $B$ sont vides et cette inégalité vaut encore. Or $S$ s’obtient en retirant $B$ de $S^*$ puis en ajoutant $A$. On a donc $|S|\le|S^*|$. Comme VI.6 établit que $S$ est couvrant, **$S$ est une couverture minimum**.
+Elle est non négative, puisque $x$ est optimal et $y$ admissible.
+
+Si $V_0\cup V_1$ est non vide, $\varepsilon>0$ et donc $|B|\ge|A|$. Sinon, $A$ et $B$ sont vides et cette inégalité vaut encore.
+
+Or $S$ s’obtient en retirant $B$ de $S^*$ puis en ajoutant $A$. On a donc $|S|\le|S^*|$.
+
+Comme VI.6 établit que $S$ est couvrant, **$S$ est une couverture minimum**.
 
 > [!PIEGE]
 > Vérifiez que la perturbation a un pas strictement positif avant de déduire une inégalité entre effectifs. Lorsque le pas est nul, les deux ensembles intervenant dans la comparaison sont vides.
@@ -841,7 +891,9 @@ Le même raisonnement montre que le deuxième test est redondant pour un optimum
 
 #### Solution
 
-*VI.10.* Posons $H=G-V_0-V_1$. Par VI.8, il existe une couverture minimum contenant $V_1$ et évitant $V_0$. En lui retirant $V_1$, on obtient une couverture de $H$. Inversement, toute couverture de $H$ s’étend à $G$ en lui ajoutant $V_1$, puisque VI.4 assure que toute arête hors de $H$ touche $V_1$. Ces deux constructions donnent
+*VI.10.* Posons $H=G-V_0-V_1$. Par VI.8, il existe une couverture minimum contenant $V_1$ et évitant $V_0$. En lui retirant $V_1$, on obtient une couverture de $H$.
+
+Inversement, toute couverture de $H$ s’étend à $G$ en lui ajoutant $V_1$, puisque VI.4 assure que toute arête hors de $H$ touche $V_1$. Ces deux constructions donnent
 
 $$
 \boxed{\tau(G)=|V_1|+\tau(H)}
@@ -862,6 +914,6 @@ Pour construire le noyau, on calcule l’optimum fractionnaire, forme $H$ et ren
 
 Sur les arbres, refaites les deux algorithmes de la partie II sans vous reporter au corrigé. Pour l’algorithme par feuilles, formulez l’égalité qui relie le minimum avant et après la suppression des arêtes. Pour la programmation dynamique, retrouvez les états en vous demandant quelle information sur le sommet courant peut être utile à son parent.
 
-Pour les graphes généraux, gardez les trois objectifs en tête. Un algorithme exact doit explorer assez de cas pour atteindre un optimum. Une approximation peut accepter un coût plus élevé si elle prouve un facteur uniforme. Un noyautage garantit la conservation de la réponse à une question de décision et borne le nombre de sommets en fonction du budget.
+Pour les graphes généraux, gardez les trois objectifs en tête. Un algorithme exact doit explorer assez de cas pour atteindre un optimum. Une approximation peut accepter un coût plus élevé si elle prouve un facteur uniforme. Un noyautage garantit la conservation de la réponse à une question de décision et, pour les instances positives, borne le nombre de sommets du graphe réduit en fonction du budget initial.
 
 Les arguments de III.6, IV.6 et VI.8 se réutilisent dans d’autres sujets. Le premier borne une dépense par un objet combinatoire simple. Le deuxième convertit des baisses de budget en une récurrence de recherche. Le dernier transforme l’optimalité d’une solution continue en une inégalité sur des cardinaux. Pour les retravailler, distinguez les hypothèses qui assurent la faisabilité de celles qui interviennent dans la borne finale.

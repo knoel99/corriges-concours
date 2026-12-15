@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** La notice disponible situe le polonais à la page 16 du fascicule commun de 2024. Il manque l’extrait, sa référence et les consignes. Les deux exercices sont repérés ici par Q1 et Q2. Les formes polonaises étudiées dans les rappels de cours servent à expliquer la méthode. Aucune n’est donnée comme une citation du sujet.
+L’épreuve demande de commenter en polonais un extrait d’*Imperium* (1993), de Ryszard Kapuściński, puis de traduire en français les lignes 24 à 41. Le narrateur revient sur son enfance à Pińsk, sous l’occupation soviétique en 1939. Les repères Q1 et Q2 désignent les deux exercices. La garde commune fixe la durée à six heures, autorise le dictionnaire unilingue et interdit la calculatrice.
 
 À la première lecture, noter qui parle et à quel moment se situent les faits. Sur le brouillon, relever séparément les limites du texte à commenter et celles du passage à traduire. Garder un temps de relecture pour confronter les deux réponses, notamment là où le français oblige à préciser qui parle ou qui agit.
 
@@ -15,41 +17,35 @@
 ### Q1
 
 > [!INDICATION]
-> Czy po lekturze ostatniego akapitu początek fragmentu nabiera innego znaczenia? Jeśli tak, wskaż słowa, które skłaniają cię do zmiany interpretacji.
+> Co zmienia się w doświadczeniu dziecka między sceną przy moście a scenami szkolnymi? Zwróć uwagę na to, co dziecko widzi i słyszy.
 
 > [!INDICATION]
-> Zaznacz słowa, które wyrażają ocenę lub stopień pewności. Komu można przypisać tę ocenę? Sprawdź, czy w innym miejscu tekstu znajdziesz uzasadnienie swojej odpowiedzi.
+> Porównaj reakcję uczniów na pierwszą literę alfabetu z ich sposobem traktowania podobizn przywódców. Co w obu sytuacjach dostrzega czytelnik dzięki swojej wiedzy o okupacji?
 
 #### Solution
 
-Le texte manque pour rédiger le commentaire en polonais. La problématique devra rendre compte d’un effet précis de l’écriture et s’appuyer sur plusieurs passages de l’extrait.
+W opublikowanym w 1993 roku *Imperium*, reportażu literackim o Związku Sowieckim, Ryszard Kapuściński powraca pamięcią do Pińska. Przed wojną miasto należało do II Rzeczypospolitej. Po wojnie znalazło się w granicach Białoruskiej SRR, a dziś leży na Białorusi. Wydarzenia zaczynają się pod koniec września 1939 roku, po wkroczeniu wojsk sowieckich do Polski 17 września. Narrator przywołuje własne dziecięce doświadczenie wojny i okupacji. Jak spojrzenie dziecka, ujęte z perspektywy dorosłego narratora, pozwala ukazać zarazem przemoc okupacji i granice oddziaływania propagandy?
 
-**Rappel de cours — La source d’une information et le degré de certitude**
+Zwięzłe „Wszędzie wojna” zapowiada serię obrazów, w których groza sąsiaduje z codziennością. Widać płonące wsie i zabite konie, ale uwagę dziecka przyciągają również czajniki i garnki niesione przez uchodźców. Seria pytań oddaje dezorientację kogoś, kto widzi te szczegóły, choć nie umie ich jeszcze wyjaśnić. Wśród ludzi o nieznanym celu matka wyznacza kierunek. Prowadzi dzieci do domu. Na moście nad Piną uzbrojeni marynarze zatrzymują powracających. Nagromadzenie odgłosów, gestów i obrazów broni oraz czas teraźniejszy odtwarzają bezpośredniość zagrożenia. Użyte już na początku słowo „Imperium” nadaje tej scenie sens, który wykracza poza wiedzę siedmiolatka. Dorosły narrator widzi w zapamiętanym spotkaniu początek doświadczenia historycznego.
 
-En polonais, deux énoncés qui appellent une traduction française prudente peuvent exprimer des rapports très différents à l’information. Le test consiste à retirer mentalement le mot qui nuance l’énoncé, puis à préciser ce que le lecteur perd.
+W szkole przemoc przybiera postać nakazów, które regulują mowę i zachowanie. Uczniowie zaczynają naukę alfabetu rosyjskiego od pierwszej litery nazwiska Stalina. Pytanie z głębi klasy ujawnia absurd tej zasady, a przygnębiony głos nauczyciela świadczy o przymusie, jakiemu podlega nawet ten, kto ją przekazuje. Złocone litery na okładce jedynego egzemplarza książki kontrastują z niepewną lekturą Władzia, który sylabizuje zdanie o rozkazie Lenina. Dziecko zapamiętuje wygląd książki i głosy obecnych w klasie. Czytelnik może rozpoznać w tych szczegółach podporządkowanie nauki kultowi przywódcy. Matki uczą dzieci, że bezpieczniej jest powstrzymać się od pytań. Metafora miasta jako pola minowego oddaje zasięg tego lęku. Groźny wydaje się nawet głębszy oddech.
 
-| Mot étudié | Valeur à examiner | Question à poser au texte |
-|---|---|---|
-| *chyba* | Le locuteur avance une supposition. | *Na czym opiera się ten domysł?* |
-| *podobno* | Le locuteur rapporte une information qui lui vient d’autrui. | *Od kogo pochodzi ta wiadomość?* |
-| *rzekomo* | Le locuteur présente une affirmation comme sujette à caution. | *Co każe wątpić w prawdziwość tej informacji?* |
+Wizyta NKWD w szkole ukazuje różnicę między tym, co dostrzegają dzieci, a tym, co rozumie dorosły odbiorca. Dorośli ściszają głos, wymawiając nazwę instytucji, której dzieci jeszcze nie znają. Dziecięce rozumowanie opiera się na tym, co widać. Rangę funkcjonariuszy pozwala odgadnąć elegancja ich mundurów. Podobnie rozmiar odznaki Stalina znajduje w oczach uczniów uzasadnienie w grubości jego książki. Władza chce, by dzieci nosiły podobizny przywódców. Dzieci zamieniają je w przedmioty kolekcjonerskie i ustalają własne reguły wymiany. Nazwisko potężnego przywódcy może oznaczać kilka posiadanych przez jednego ucznia odznak. Stąd komizm dostrzegalny dla czytelnika, który rozumie, kogo przedstawiają te przedmioty. Zabawa staje się niezamierzonym sposobem obchodzenia reguł narzuconego rytuału. Wymiana odznak ma dla dzieci własny cel.
 
-Le cas de *podobno* illustre la prudence à garder dans un commentaire en polonais.
-
-*Słowo „podobno” wskazuje, że mówiący przekazuje informację uzyskaną od kogoś innego. Nie rozstrzyga jednak, czy sam w nią wierzy. Żeby przypisać mu sceptycyzm, trzeba znaleźć w tekście inne sygnały dystansu.*
+Przejście od mostu do szkoły ukazuje okupację jako władzę nad ruchem, słowem i codziennymi gestami. Dorosły narrator zachowuje w opowieści zarówno dziecięcy lęk, jak i swobodę spojrzenia, dzięki której przedmioty propagandy zyskują w zabawie nowe znaczenie.
 
 > [!METHODE]
-> Pour construire un paragraphe, partir d’une hypothèse de lecture. Citer les quelques mots qui la motivent, expliquer ce qui changerait sans eux, puis confronter cette lecture à un deuxième passage. Si celui-ci la contredit, chercher à quel moment et pour quelle raison le point de vue change.
+> Pour construire un paragraphe, partir d’une hypothèse de lecture. Citer les quelques mots qui la motivent, expliquer ce qui changerait sans eux, puis confronter cette lecture à un deuxième passage. Le barrage sur le pont et la métaphore du champ de mines montrent comment la peur change de forme.
 
 > [!PIEGE]
-> Une opinion rapportée peut appartenir à un personnage. Avant d’y voir la position de l’auteur, vérifier qui prend en charge le jugement et comment le reste du texte le présente.
+> Avant d’attribuer un jugement à l’auteur, vérifier qui le formule et comment le texte le présente. L’enfant mesure l’importance du NKWD à l’élégance des uniformes. Le chuchotement des adultes permet au lecteur de percevoir la peur que l’institution inspire.
 
 ## Version française
 
 ### Q2
 
 > [!INDICATION]
-> Relever les premiers et derniers mots visés par la consigne. Si la version commence en cours d’extrait, lire aussi ce qui précède. Quels noms ou repères de temps faudra-t-il garder en mémoire pour traduire la première phrase ?
+> Repérer les lignes 24 et 41. Lire aussi la scène du pont, qui explique le climat de peur dans lequel se déroule la leçon d’alphabet.
 
 > [!INDICATION]
 > Entourer chaque verbe conjugué. Pour chacun, chercher les marques de personne, de nombre et, lorsqu’elles sont présentes, de genre. Où le français oblige-t-il à exprimer un sujet que le polonais laisse implicite ?
@@ -59,7 +55,21 @@ Le cas de *podobno* illustre la prudence à garder dans un commentaire en polona
 
 #### Solution
 
-La notice ne contient aucune phrase du passage à traduire. Les choix de personne, de temps et de registre de la version française dépendent de ce passage et de son contexte.
+Lignes 24 à 41, de « W szkole od pierwszej… » à « … zniżają głos do szeptu. »
+
+À l’école, dès la première leçon, nous apprenons l’alphabet russe. Nous commençons par la lettre « s ».
+
+— Comment ça, par le « s » ? demande quelqu’un au fond de la classe. Mais on doit commencer par le « a » !
+
+— Les enfants, dit le maître d’une voix abattue (il est polonais), regardez la couverture de notre livre. Quelle est la première lettre sur cette couverture ? « S » !
+
+Petruś, qui est biélorusse, peut lire toute l’inscription « Staline, Questions du léninisme ». C’est le seul livre dans lequel nous apprenons le russe, et il n’y en a qu’un exemplaire.
+
+Sur la couverture rigide, revêtue d’une toile de lin grise, de grandes lettres dorées.
+
+EN NOUS QUITTANT, LE CAMARADE LÉNINE NOUS A ORDONNÉ, ânonne au premier rang Władzio, docile et silencieux. Mieux vaut ne pas demander qui était Lénine. Nos mères nous ont toutes déjà dit de ne poser aucune question. D’ailleurs, ces mises en garde n’étaient même pas nécessaires. Je ne saurais dire ce que c’était, je ne saurais dire d’où cela venait, mais il y avait dans l’air quelque chose de si angoissant, de si tendu et de si lourd que la ville où nous gambadions autrefois à cœur joie, comme des fous, était soudain devenue un champ de mines insidieux et dangereux. Nous avions peur de respirer plus profondément, de crainte de provoquer une explosion.
+
+Tous les enfants devront rejoindre les Pionniers ! Un jour, une voiture arrive dans la cour de l’école. Il en descend des messieurs en uniforme bleu clair. Quelqu’un dit que c’est le NKWD. Ce qu’est le NKWD, on ne le sait pas très bien. Mais une chose est sûre. Quand les grandes personnes prononcent ce nom, elles baissent la voix jusqu’à chuchoter.
 
 **Rappel de cours — Retrouver le sujet du verbe**
 
@@ -79,8 +89,8 @@ L’imperfectif peut montrer une action en cours, une répétition ou le simple 
 > Pour chaque phrase française, retrouver dans le polonais l’indice qui justifie le sujet choisi. Puis souligner dans l’original les négations, les restrictions et les marques de doute. Vérifier que chacune garde sa portée en français.
 
 > [!PIEGE]
-> Si l’on traduit indistinctement *chyba* et *podobno* par « sans doute », on risque d’effacer la provenance de l’information. Selon le contexte, « paraît-il » peut conserver la valeur de *podobno*.
+> « Ânonner » rend l’effort d’une lecture à voix haute. « Premier rang » est idiomatique dans une salle de classe. L’expression « uniforme bleu clair » conserve la nuance de couleur.
 
 ## Bilan
 
-Un même mot peut engager les deux exercices. Lorsqu’un commentaire attribue une information à une autre voix, relire la phrase française correspondante et vérifier que le lecteur peut encore percevoir cette distance. Pour achever le corrigé de 2024, il faut disposer de l’extrait intégral et des consignes, à rechercher aux pages 16 et 17 du fascicule commun.
+Un même détail peut éclairer les deux exercices. Le dialogue sur les lettres « a » et « s » doit rester lisible en français. Dans le commentaire, l’étonnement de l’élève rend perceptible l’absurdité de l’ordre imposé.

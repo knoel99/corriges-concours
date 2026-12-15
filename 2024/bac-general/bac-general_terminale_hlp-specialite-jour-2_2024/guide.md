@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du jeudi 20 juin 2024 (24-HLPJ2ME1) compte quatre pages. L’épreuve dure quatre heures, sans calculatrice ni dictionnaire. Les deux parties sont obligatoires, se traitent sur des copies séparées et valent chacune dix points. Le sujet fixe la durée et le barème. La longueur des deux réponses est laissée à l’appréciation du candidat.
@@ -33,7 +35,7 @@ Le mot *comment* invite à examiner par quels moyens le sentiment devient percep
 > Relevez les verbes de perception dans le récit de la reine et observez ce qu’elle dit de Charles Deux et de son ministre. Quel regard porte-t-elle sur leurs conduites respectives ?
 
 > [!INDICATION]
-> Réunissez les deux répliques du vers 27, puis rapprochez le geste de la reine au début de la scène et les paroles de Ruy Blas au vers 36. Interrogez le rôle du rang social dans les gestes et les mots de chacun.
+> Réunissez les deux hémistiches du vers 27, puis rapprochez le geste de la reine au début de la scène et les paroles de Ruy Blas au vers 36. Interrogez le rôle du rang social dans les gestes et les mots de chacun.
 
 #### Solution
 
@@ -45,7 +47,7 @@ Dès son apparition, la reine exprime une émotion que le jeu scénique rend per
 
 Le récit de la reine prolonge cet élan. L’exclamation « J’écoutais avec toute mon âme ! » (v. 6) dit à quel point elle est touchée par ce qu’elle entend. Elle a même soulevé le bord de la tapisserie pour voir le ministre. De sa cachette, elle a déjà observé Charles Deux assister en silence au pillage politique. Le monosyllabe « Rien » et la mention de la chasse (v. 13-14) résument la passivité du roi. L’exclamation « Mais vous ! » (v. 15) isole Ruy Blas parmi les hommes qu’elle a vus. La reine recompose la scène à travers les signes de sa présence, de l’« accent qui menace » à l’œil qui foudroie. Le jugement « irrité sans furie » (v. 19) présente son indignation comme maîtrisée. Elle lui prête même une voix qui parle « comme devrait parler celle des rois » (v. 25). L’attention aux qualités du ministre donne ainsi à son admiration une intensité personnelle, jusqu’à la comparaison avec « Dieu même » (v. 26).
 
-À la série de questions de la reine, Ruy Blas répond en achevant le vers qu’elle a commencé (v. 27). Les deux répliques, « Si terrible et si grand ? » et « Parce que je vous aime ! », tiennent dans un même alexandrin. Le rapprochement de « même » et d’« aime » à la rime associe la grandeur qu’elle lui prête à la cause qu’il en donne. L’anaphore de « Parce que » (v. 27, 28 et 30) relie ensuite l’amour à la conduite du ministre. Ce que les Grands détruisent menace la reine elle-même, selon la reprise de « crouler » dans « s’écroulera sur vous » (v. 29). Le redoublement de « sauver » (v. 31) porte ce dévouement à l’hyperbole. Dans la bouche de Ruy Blas, sauver le monde serait à la mesure de l’effort qu’il ferait pour la défendre.
+À la série de questions de la reine, Ruy Blas répond en achevant le vers qu’elle a commencé (v. 27). La fin de la question, « Si terrible et si grand ? », et le début de la tirade, « Parce que je vous aime ! », forment les deux hémistiches d’un même alexandrin. Le rapprochement de « même » et d’« aime » à la rime associe la grandeur qu’elle lui prête à la cause qu’il en donne. L’anaphore de « Parce que » (v. 27, 28 et 30) relie ensuite l’amour à la conduite du ministre. Ce que les Grands détruisent menace la reine elle-même, selon la reprise de « crouler » dans « s’écroulera sur vous » (v. 29). Le redoublement de « sauver » (v. 31) porte ce dévouement à l’hyperbole. Dans la bouche de Ruy Blas, sauver le monde serait à la mesure de l’effort qu’il ferait pour la défendre.
 
 Une fois prononcé, l’aveu fait entendre la fragilité de l’homme que la reine admirait pour son assurance. Il se dit « un malheureux » (v. 32). La gradation « de loin, d’en bas, du fond de l’ombre » (v. 35) donne une forme spatiale à la distance qui sépare un valet d’une souveraine. Les comparaisons de l’aveugle et de l’ange (v. 33 et 37) associent à cette distance un désir de lumière et un éblouissement. Il affirme qu’il n’oserait toucher le bout du doigt de la reine. Cette parole rappelle la main qu’elle lui a prise d’emblée. Le contraste entre « Je vous parle à présent » (v. 39) et « Je vous fuyais » (v. 40) mesure le chemin parcouru. Il s’adresse toujours à « votre majesté » (v. 43). En s’imaginant prêt à mourir sur un ordre de la reine (v. 44), il pousse l’expression de son dévouement jusqu’à la soumission. L’extrait s’interrompt sur sa demande de pardon, « Pardonnez ! » (v. 45). La reine entend ces paroles comme venant du duc qu’elle croit connaître. Le public, qui connaît le nom d’emprunt et le projet de don Salluste, saisit la précarité de ce rapprochement.
 
@@ -61,7 +63,7 @@ Une fois prononcé, l’aveu fait entendre la fragilité de l’homme que la rei
 
 Au vers 27, la fin de la question de la reine et la première déclaration de Ruy Blas occupent chacune six syllabes. La réponse vient ainsi dans le mouvement même de la question. Dans la tirade, Ruy Blas prolonge ce lien syntaxique par l’anaphore de « Parce que ». L’aveu surprend par la cause qu’il désigne, tout en épousant le rythme de la question qui l’a suscité. Associez dans votre paragraphe le détail du vers, la situation des personnages et l’effet produit.
 
-L’espace donne un autre fil de lecture. Dans le récit de la reine, le cabinet permet au roi d’assister aux conseils « comme une ombre » (v. 10). Quand Ruy Blas dit aimer « du fond de l’ombre » (v. 35), le mot figure la clandestinité de son amour et la place sociale qu’il occupe sous son titre d’emprunt. Le rapprochement enrichit l’étude du secret, à condition de garder à chaque occurrence son contexte.
+L’espace donne un autre fil de lecture. Dans le récit de la reine, le cabinet permet au roi d’assister aux conseils « comme une ombre » (v. 10). Quand Ruy Blas dit aimer « du fond de l’ombre » (v. 35), le mot figure la clandestinité de son amour et la condition de valet que dissimule son nom d’emprunt. Le rapprochement enrichit l’étude du secret, à condition de garder à chaque occurrence son contexte.
 
 > [!METHODE]
 > Pour analyser une hyperbole, précisez ce que le grossissement révèle du personnage. Au vers 31, les deux compléments du verbe sauver, « vous » et « le monde », font de la sûreté de la reine la mesure d’un effort qui s’étendrait au monde entier.
@@ -118,7 +120,7 @@ Cette difficulté permet de préciser ce que l’amour peut gagner. Dans *Le Deu
 
 | Appui | Usage dans le raisonnement |
 | --- | --- |
-| Victor Hugo, *Ruy Blas* (1838), acte III, scène troisième | Les conduites antérieures de Ruy Blas deviennent lisibles à partir de ce qu’il dit éprouver. Le titre d’emprunt complique aussi l’accès de la reine à l’identité de celui qui lui parle. |
+| Victor Hugo, *Ruy Blas* (1838), acte III, scène troisième | Les conduites antérieures de Ruy Blas deviennent lisibles à partir de ce qu’il dit éprouver. Le nom d’emprunt dissimule toutefois à la reine l’identité de celui qui lui parle. |
 | Edmond Rostand, *Cyrano de Bergerac*, créé en 1897, acte III, scène 7 | Des paroles sincères suscitent une émotion que Roxane rapporte à Christian. La scène distingue le pouvoir d’émouvoir et la possibilité de se faire reconnaître comme celui qui aime. |
 | Simone de Beauvoir, *Le Deuxième Sexe* (1949), tome II, chapitre *L’amoureuse* | Beauvoir examine le risque de faire de l’être aimé la source de toute valeur et pense un amour fondé sur la reconnaissance mutuelle. Ce critère permet de juger la manière de déclarer son amour et d’accueillir la réponse. |
 

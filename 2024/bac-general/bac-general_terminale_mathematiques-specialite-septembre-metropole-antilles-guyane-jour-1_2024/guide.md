@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures comporte quatre exercices obligatoires. La calculatrice est autorisée en mode examen actif, ainsi que la calculatrice sans mémoire de type collège.
@@ -132,7 +134,7 @@ Le point $K$ est situé au-delà de $E$ sur la droite $(AE)$, puisque sa cote es
 ### Q3.c
 
 > [!INDICATION]
-> Pour caractériser le projeté orthogonal, vérifier séparément l’appartenance de $L$ au plan et la direction de $(KL)$.
+> Vérifier que $L$ appartient au plan $(BDG)$, puis préciser la position de la droite $(KL)$ par rapport à ce plan.
 
 #### Solution
 

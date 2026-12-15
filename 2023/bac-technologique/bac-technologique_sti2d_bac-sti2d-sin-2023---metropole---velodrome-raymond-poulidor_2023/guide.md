@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures étudie le vélodrome Raymond Poulidor à Bonnac-la-Côte. Elle comporte 42 questions réparties entre deux volets indépendants. Le sujet prévoit des copies séparées et demande de rendre tous les documents réponses.
@@ -141,17 +143,17 @@ Le poids est le produit d’une masse par l’intensité de la pesanteur. Une pr
 
 Le bloc « Dôme » du DT2 indique une masse surfacique de 2,17 kg/m² et une surface réelle de 11 158 m².
 
-$$m_{\mathrm{dôme}}=\sigma S_{\mathrm{dôme}}$$
+$$m_{\text{dôme}}=\sigma S_{\text{dôme}}$$
 
-$$m_{\mathrm{dôme}}=2{,}17\times 11\,158\ \mathrm{kg}$$
+$$m_{\text{dôme}}=2{,}17\times 11\,158\ \mathrm{kg}$$
 
 La masse vaut environ 24 213 kg. Le poids est dirigé vers le bas.
 
-$$P_{\mathrm{dôme}}=m_{\mathrm{dôme}}g$$
+$$P_{\text{dôme}}=m_{\text{dôme}}g$$
 
-$$P_{\mathrm{dôme}}=24\,212{,}86\times 9{,}81\ \mathrm{N}$$
+$$P_{\text{dôme}}=24\,212{,}86\times 9{,}81\ \mathrm{N}$$
 
-$$\boxed{P_{\mathrm{dôme}}\approx 2{,}38\times 10^5\ \mathrm{N}}$$
+$$\boxed{P_{\text{dôme}}\approx 2{,}38\times 10^5\ \mathrm{N}}$$
 
 ### Q2.2
 
@@ -184,7 +186,7 @@ Cette force vers le haut dépasse le poids d’un facteur d’environ 9,1. **La 
 
 ## Partie 3 — Comment sélectionner les générateurs d’air chaud ?
 
-Le débit volumique mesure le volume d’air qui traverse une section pendant une durée donnée. Pour une vitesse uniforme et perpendiculaire à la section, on multiplie la vitesse par l’aire de la section. Il faut ensuite mettre les débits dans la même unité pour les comparer.
+Le débit volumique est le volume d’air qui traverse une section par unité de temps. Pour une vitesse uniforme et perpendiculaire à la section, on multiplie la vitesse par l’aire de la section. Il faut ensuite mettre les débits dans la même unité pour les comparer.
 
 ### Q3.1
 
@@ -475,7 +477,7 @@ De la Pt100 au transmetteur, la grandeur est une résistance qui varie continûm
 
 #### Solution
 
-Douze bits donnent $2^{12}$ codes, soit 4 096 valeurs de 0 à 4 095. L’entrée de 4 mA correspond au code 0 et celle de 20 mA au code 4 095. Pour $I$ en mA, l’écart $I-4$ représente la progression sur l’étendue de 16 mA. Le code est la partie entière de cette fraction multipliée par l’étendue des codes.
+Douze bits donnent $2^{12}$ codes, soit 4 096 valeurs de 0 à 4 095. L’entrée de 4 mA correspond au code 0 et celle de 20 mA au code 4 095. Pour $I$ en mA, la fraction de la plage parcourue depuis 4 mA vaut $(I-4)/16$. Le code est la partie entière de cette fraction multipliée par l’étendue des codes.
 
 $$N=\operatorname{ENT}\!\left[\frac{2^{12}-1}{20-4}(I-4)\right]$$
 
@@ -568,7 +570,7 @@ $$\boxed{\delta_{\mathrm{tot}}\approx 0{,}208\ ^\circ\mathrm{C}}$$
 
 Il faut **18 entrées 4–20 mA**, soit trois entrées pour chacune des six zones. Le DTS4 donne 12 voies intégrées. Le tableau du DTS5 réserve les six voies restantes aux modules et indique quatre entrées 4–20 mA par TXM1.
 
-$$n_{\mathrm{entrées\,en\,extension}}=18-12$$
+$$n_{\text{entrées en extension}}=18-12$$
 
 Un module couvre quatre entrées. **Deux TXM1** en couvrent huit et laissent deux voies libres. Ce nombre est compatible avec la limite de quatre modules du DTS4. La commande D0 relève de la sortie numérique indiquée dans le DTS5.
 
@@ -739,9 +741,9 @@ $$C_{\mathrm{requise}}\approx 1{,}71\ \mathrm{TB}$$
 
 Le DTS7 donne 28 jours avec 2 TB pour une caméra. Le même disque, partagé entre les huit caméras, fournit la durée suivante.
 
-$$t_{\mathrm{8\,caméras}}=\frac{28}{8}\ \mathrm{jours}$$
+$$t_{\text{8 caméras}}=\frac{28}{8}\ \mathrm{jours}$$
 
-$$\boxed{t_{\mathrm{8\,caméras}}=3{,}5\ \mathrm{jours}}$$
+$$\boxed{t_{\text{8 caméras}}=3{,}5\ \mathrm{jours}}$$
 
 **Le disque de 2 TB est le plus petit proposé qui permette de conserver trois jours.** Cette durée laisse un délai pour examiner la vidéo après un événement et reste compatible avec le disque choisi.
 

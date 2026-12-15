@@ -4,13 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
+**Révision** · GPT-6.2 Sol Ultra standard
 
-La rédaction du brevet, série professionnelle, dure **1 h 30** et vaut **40 points**. Un seul des deux sujets est à traiter. Les deux propositions s’appuient sur « Une famille d’arbres », extrait des *Histoires naturelles* de Jules Renard, et sur la photographie *Tree of half life* de Storm Thorgerson.
+Un seul des deux sujets est à traiter.
 
 * * *
 
-**Sujet d’imagination**
+## Sujet d’imagination
 
 **Problématique** — Comment le poète trouve-t-il sa place dans la famille des arbres en s’installant dans la forêt ?
 
@@ -44,7 +44,7 @@ Nous sommes tous là.
 
 * * *
 
-**Sujet de réflexion**
+## Sujet de réflexion
 
 **Problématique** — Comment convaincre la direction de faire construire le bâtiment sans sacrifier l’arbre centenaire du parc ?
 
@@ -65,7 +65,3 @@ Je comprends que nous ayons besoin de nouvelles salles. Pourriez-vous demander �
 Avant le début des travaux, accepteriez-vous de nous retrouver sous l’arbre pour examiner ce plan ?
 
 Je vous prie d’agréer, Madame la Principale, l’expression de mon respect.
-
-## Bilan
-
-Dans le récit, le poète tend la main à une branche et passe de « ils » à « nous ». Dans la lettre, le souvenir d’une place offerte sur un banc conduit à défendre un lieu de vie commun et à proposer de réexaminer l’emplacement du bâtiment.

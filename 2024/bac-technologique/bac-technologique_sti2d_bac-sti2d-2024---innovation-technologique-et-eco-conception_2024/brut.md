@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve étudie Téléo, le téléphérique urbain reliant l’Université Paul Sabatier (UPS) et l’Oncopole via le CHU de Rangueil. La partie commune porte sur le service de transport, l’efficacité énergétique, l’accessibilité, la vidéoprotection et la ventilation. La partie spécifique étudie les efforts exercés sur le véhicule, le dimensionnement du câble tracteur et la remise en vitesse des véhicules en sortie de gare. Les deux parties sont indépendantes et comptent respectivement pour 12 et 8 points.

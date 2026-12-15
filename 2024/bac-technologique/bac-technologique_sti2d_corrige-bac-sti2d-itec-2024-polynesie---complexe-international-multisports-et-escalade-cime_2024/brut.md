@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D ITEC 2024 Polynésie - Complexe International Multisports et Escalade CIME 2024 · Corrigé
+# Bac technologique STI2D ITEC — Polynésie 2024 — Complexe international multisports et escalade (CIME) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -315,6 +317,8 @@ $$
 
 Les quotients de la puissance installée par les 400 W d’un bloc valent successivement 3,12, 5,16, 4,34 et 2,94. Leur arrondi par excès donne le nombre de blocs de la dernière colonne.
 
+Le courant maximal de 16,5 A sous 24 V limite la puissance à 396 W par bloc. En répartissant les longueurs à raison de 39 m, 43 m, 43,4 m et 49 m par bloc, respectivement, on atteint au plus 392 W pour le tennis, soit 16,33 A. Les nombres de blocs calculés permettent donc aussi de respecter la limite de courant.
+
 ### Q4.3
 #### Solution
 
@@ -489,7 +493,7 @@ $$
 \end{aligned}
 $$
 
-Sur le DTS4, la zone située au-dessus de 138,6 MPa et à gauche de 4 €/kg recoupe la famille **métaux et alliages**, à entourer sur le DRS2.
+Sur le DTS4, on retient les résistances au moins égales au seuil calculé, soit environ 138,6 MPa, et les prix inférieurs à 4 €/kg. Cette zone recoupe la famille **métaux et alliages**, à entourer sur le DRS2.
 
 ### QA.5
 #### Solution

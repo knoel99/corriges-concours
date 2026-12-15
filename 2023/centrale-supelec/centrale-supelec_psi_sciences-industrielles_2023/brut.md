@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve étudie la commande des articulations de hanche et de genou de l'exosquelette Atalante, dans le plan sagittal, pendant la phase où le pied ne touche pas le sol. Les 32 questions relient une exigence de précision du talon à un modèle dynamique à deux axes, puis au réglage de deux niveaux de commande : la production d'un couple par le moteur et le calcul du couple à appliquer au patient. Le résultat recherché diffère selon l'exercice : **céder à un effort avec une raideur prescrite**, ou **suivre une trajectoire imposée**.
@@ -38,14 +40,16 @@ $$\boxed{\Delta_{YZ}=\sqrt{\Delta Y^2+\Delta Z^2}\simeq |\Delta\theta|\sqrt{L_2^
 ### Q4
 #### Solution
 
-Le seuil est $5\,\mathrm{mm}=0{,}5\,\mathrm{cm}$. Les échelles de la figure 5 donnent, par ordre croissant de $S_\theta$, environ $2{,}88$, $5{,}75$, $8{,}63$ et $11{,}5\,\mathrm{mm}$. **Parmi les quatre valeurs proposées, la seule admissible selon la figure est donc $S_{\theta,\max}=0{,}01\,\mathrm{rad}$.**
+Le seuil est $5\,\mathrm{mm}=0{,}5\,\mathrm{cm}$. Les échelles de la figure 5 donnent, par ordre croissant de $S_\theta$, environ $2{,}88$, $5{,}75$, $8{,}63$ et $11{,}5\,\mathrm{mm}$.
+
+**Parmi les quatre valeurs proposées, la seule admissible selon la figure est donc $S_{\theta,\max}=0{,}01\,\mathrm{rad}$.**
 
 Il existe un écart entre cette figure et les données littérales : avec l'annexe B, le facteur sous lequel $|\Delta\theta|$ est multiplié en Q3 vaut au minimum $|2L_3-L_2|=0{,}70\,\mathrm m$. Il donnerait donc au moins $7\,\mathrm{mm}$ pour $0{,}01\,\mathrm{rad}$. La suite utilise le seuil angulaire explicitement imposé.
 
 ### Q5
 #### Solution
 
-Il faut vérifier $|\theta_{1,\mathrm{ref}}(t)-\theta_1(t)|\leq 0{,}01\,\mathrm{rad}$ sur tout le pas. Le constat expérimental annoncé à la suite de la figure 6 est que l'erreur de hanche sort de cette tolérance. **Les asservissements séparés ne garantissent pas l'exigence 1.2.1.1 ; la commande doit tenir compte du couplage.** Le tracé n'étant pas restitué, on ne peut pas chiffrer le maximum mesuré.
+Il faut vérifier $|\theta_{1,\mathrm{ref}}(t)-\theta_1(t)|\leq 0{,}01\,\mathrm{rad}$. Sur la figure 6, l'erreur de la hanche gauche atteint environ $0{,}036\,\mathrm{rad}$ lors du premier appui sur la jambe droite, alors que la jambe gauche est en l'air. Le seuil angulaire est dépassé. **Les asservissements séparés ne garantissent pas l'exigence 1.2.1.1. La commande doit tenir compte du couplage.**
 
 ## Partie II — Élaboration et analyse d'un modèle dynamique de l'exosquelette
 
@@ -230,18 +234,16 @@ Le réducteur idéal de rapport de vitesse $r$ multiplie le couple par $1/r$. Co
 ### Q20
 #### Solution
 
-Pour l'échelon unitaire, il faut lire le plateau et la dernière entrée dans la bande $[0{,}95\,;\,1{,}05]\,\mathrm{N\,m}$. En l'absence du trait de la figure 10 dans l'extraction, on peut faire la vérification avec la réponse du modèle réglé. En posant $x=\omega_ct$, elle s'écrit :
+Sur la figure 10, la sortie converge vers $1\,\mathrm{N\,m}$, ce qui donne un écart permanent nul à la résolution du tracé. La réponse est apériodique, sans dépassement. Le caractère critique des pôles vient du réglage de Q18.
 
-$$\frac{C_2(t)}{1\,\mathrm{N\,m}}=1+\big[(\omega_cT-1)x-1\big]e^{-x}.$$
-
-Le plateau vaut **$1\,\mathrm{N\,m}$ : la précision est respectée**. Le pôle double est réel négatif, donc le dénominateur est **stable et critique**. Le zéro, négligé pour le réglage mais présent dans la réponse, entraîne un dépassement d'environ $11\,\%$. Le dernier passage à $1{,}05\,\mathrm{N\,m}$ correspond à $x\simeq3{,}94$, soit **$t_{r,5\,\%}\simeq0{,}079\,\mathrm{ms}$**. C'est plus rapide que $0{,}1\,\mathrm{ms}$, mais hors de l'intervalle strict $[0{,}09\,;\,0{,}11]\,\mathrm{ms}$. La réponse n'est pas monotone.
+Sur le zoom, la sortie franchit $0{,}95\,\mathrm{N\,m}$ vers $0{,}06\,\mathrm{ms}$, puis reste dans la bande à $5\,\%$. **La précision est respectée et le tracé présente l'allure apériodique demandée. Le temps de réponse est inférieur à la borne basse de $0{,}09\,\mathrm{ms}$ fixée par la tolérance, donc l'exigence de rapidité n'est pas respectée au sens strict.**
 
 **III.A.3 — Vérification de la cohérence de la commande en couple sur l'exosquelette**
 
 ### Q21
 #### Solution
 
-Sur les fenêtres simulées, les échelles des écarts sont de quelques $10^{-10}\,\mathrm{rad}$ pour Mod1 moins Mod2 (figure 11), et de quelques $10^{-5}\,\mathrm{N\,m}$ pour Mod2 moins Mod3 (figure 12). Le premier écart est négligeable devant $0{,}01\,\mathrm{rad}$ ; le second est négligeable devant l'échelon de $1\,\mathrm{N\,m}$. **La dynamique de la boucle de couple modifie très peu le mouvement simulé ; réciproquement, le couplage modifie très peu la réponse en couple.** À l'échelle de mouvement étudiée, l'actionneur peut être considéré comme transparent et assimilé à un gain unité en couple articulaire.
+Sur les fenêtres simulées, l'écart angulaire maximal entre Mod1 et Mod2 est d'environ $2{,}9\times10^{-10}\,\mathrm{rad}$ (figure 11), négligeable devant $0{,}01\,\mathrm{rad}$. L'écart maximal de couple entre Mod2 et Mod3 est d'environ $1{,}8\times10^{-5}\,\mathrm{N\,m}$ (figure 12), négligeable devant l'échelon de $1\,\mathrm{N\,m}$. Les deux écarts reviennent vers zéro. **La dynamique de la boucle de couple modifie très peu le mouvement simulé et le couplage modifie très peu la réponse en couple.** À l'échelle de mouvement étudiée, l'actionneur peut être considéré comme transparent et assimilé à un gain unité en couple articulaire.
 
 **III.B — Synthèse de la loi de commande de l'exosquelette**
 
@@ -337,34 +339,29 @@ Malgré le signe de $K_{p22}$, le terme constant de $D_2$ est positif : il vaut 
 ### Q30
 #### Solution
 
-Dans le modèle linéarisé fourni, à variation de couple patient nulle, maintenir un angle de genou non nul nécessite une commande permanente pour équilibrer le terme de position. Or un PD donne une commande nulle si la position demandée est atteinte exactement et que le mouvement est arrêté. Le réglage de renforcement, volontairement souple, **ne garantit donc pas la précision de poursuite de $0{,}01\,\mathrm{rad}$**. Si l'on repart du modèle compensé avec un couple patient *total* nul, le terme de raideur dû au point de fonctionnement disparaît ; le gain de position négatif du genou n'est alors même plus un gain de rappel.
+En proprioception, le couple patient est nul. D'après Q22, le modèle compensé vérifie alors $\ddot\Theta=U$. Les gains du PD de renforcement donnent $K_{p21}=0$ et $K_{p22}<0$. Si le genou est immobile au-dessus d'une consigne constante, l'écart est négatif et la commande proportionnelle produit une accélération positive qui l'éloigne de la consigne. **Ce réglage déstabilise le genou et ne permet pas de respecter la précision demandée.**
 
 ### Q31
 #### Solution
 
-Notons $L(j\omega)$ la boucle ouverte du genou, boucle de hanche fermée. À la pulsation $\omega_u$ de passage à $0\,\mathrm{dB}$, il faut lire la phase ; à la pulsation $\omega_\pi$ de passage à $-180^\circ$, il faut lire le gain :
+Sur le diagramme de Bode de la boucle de genou, avec la boucle de hanche fermée, le gain passe par $0\,\mathrm{dB}$ vers $5\,\mathrm{rad\,s^{-1}}$. La phase vaut alors environ $-101^\circ$, d'où une **marge de phase d'environ $79^\circ$**.
 
-$$\boxed{M_\varphi=180^\circ+\arg L(j\omega_u)}$$
+La phase passe par $-180^\circ$ vers $55\,\mathrm{rad\,s^{-1}}$. Le gain y vaut environ $-28\,\mathrm{dB}$, d'où une **marge de gain d'environ $28\,\mathrm{dB}$**.
 
-$$\boxed{M_{G,\mathrm{dB}}=-20\log_{10}|L(j\omega_\pi)|}$$
-
-Il faut examiner tous les croisements s'il y en a plusieurs. Pour un croisement usuel unique, des marges positives, sous l'hypothèse de l'énoncé sur les pôles ouverts, permettent de conclure à la stabilité en boucle fermée par le critère du revers. Une intégrale effective en boucle ouverte permet alors une erreur finale nulle sur un échelon de position. **Seules les graduations de l'annexe D sont restituées : les marges et leur signe ne peuvent pas être lus.** On ne peut donc ni certifier la stabilité à partir de cette extraction, ni déduire des seules marges une borne d'erreur sur toute une trajectoire.
+Les deux croisements sont uniques. Les marges positives et l'hypothèse sur les pôles en boucle ouverte permettent de conclure à la **stabilité de la boucle fermée du genou**. En basse fréquence, la pente de $-20\,\mathrm{dB}$ par décade et la phase proche de $-90^\circ$ traduisent l'action intégrale. Le gain de boucle tend vers l'infini quand la fréquence tend vers zéro, donc l'écart final est nul pour une consigne constante. La précision du talon au cours de la marche reste à vérifier sur une trajectoire.
 
 ## Partie IV — Synthèse
 
 ### Q32
 #### Solution
 
-**Figure 14 — Renforcement.** Pour $C_{\mathrm{genou}}=1\,\mathrm{N\,m}$ en variation, les valeurs finales prévues par Q28 sont :
+**Figure 14 — Renforcement.** Pour l'échelon de couple de $1\,\mathrm{N\,m}$, les réponses sont amorties, avec un léger dépassement. On lit environ $0{,}001\,\mathrm{rad}$ à la hanche et $0{,}215\,\mathrm{rad}$ au genou en régime permanent. Les raideurs correspondantes sont d'environ $1000\,\mathrm{N\,m\,rad^{-1}}$ pour l'effet croisé à la hanche et $4{,}7\,\mathrm{N\,m\,rad^{-1}}$ au genou. Le comportement observé est proche du réglage visé en Q28. La raideur au genou est légèrement inférieure aux $5\,\mathrm{N\,m\,rad^{-1}}$ prescrits et le déplacement de la hanche est environ 215 fois plus faible que celui du genou.
 
-$$\begin{aligned}
-\tilde\theta_1(\infty)&=\frac{1}{1000}\,\mathrm{rad}=10^{-3}\,\mathrm{rad},\\
-\tilde\theta_2(\infty)&=\frac{1}{5}\,\mathrm{rad}=0{,}20\,\mathrm{rad}.
-\end{aligned}$$
+**Figure 15 — Proprioception.** Après un léger dépassement, les réponses se stabilisent aux consignes de $0{,}014\,\mathrm{rad}$ et $0{,}009\,\mathrm{rad}$. L'écart final est nul à la résolution des tracés. Au saut de consigne, l'écart de hanche vaut toutefois $0{,}014\,\mathrm{rad}$ et dépasse le seuil de $0{,}01\,\mathrm{rad}$. À cet instant, les écarts d'orientation absolue des deux segments valent $0{,}014\,\mathrm{rad}$ et $0{,}023\,\mathrm{rad}$. Par la géométrie de Q1 et l'inégalité triangulaire inverse, l'écart de position du talon est au moins
 
-Ces valeurs correspondent aux échelles de la figure. Les deux réponses calculées sont amorties, celle de la hanche étant plus rapide. **Le modèle réalise la raideur prescrite au genou et un mouvement de hanche 200 fois moindre.**
+$$2L_3\sin(0{,}023/2)-2L_2\sin(0{,}014/2)\simeq 7{,}05\,\mathrm{mm}.$$
 
-**Figure 15 — Proprioception.** Les deux plateaux à contrôler sont $0{,}014\,\mathrm{rad}$ et $0{,}009\,\mathrm{rad}$. Leur ralliement stable sans écart final est le comportement attendu de la commande intégrale. Il satisfait alors la précision en position finale. Pour juger de l'équilibre pendant le mouvement, il faut en plus comparer les erreurs instantanées au seuil angulaire, ou directement la position du talon à sa consigne à $5\,\mathrm{mm}$ près. Si le ralliement est un échelon depuis zéro, l'écart initial de hanche vaut déjà $0{,}014\,\mathrm{rad}$ : précision finale et précision à tout instant ne se confondent pas. **Les traces de la figure 15 ne sont pas lisibles dans l'extraction ; leurs écarts maximaux ne sont pas vérifiables.**
+**L'essai valide le ralliement en régime permanent. La limite de $5\,\mathrm{mm}$ est dépassée au début du transitoire et l'équilibre du patient sur une marche complète reste à vérifier.**
 
 ## Bilan
 

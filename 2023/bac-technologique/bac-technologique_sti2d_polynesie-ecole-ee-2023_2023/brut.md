@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole EE 2023 2023 · Corrigé
+# Bac technologique STI2D — Polynésie 2023 · École (EE) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -30,7 +32,7 @@ L’école est un bâtiment existant construit après 1948. Sa surface de planch
 
 #### Solution
 
-Le DT3 distingue trois exigences de performance. La conception du bâti doit limiter le besoin bioclimatique $B_{\mathrm{bio}}$ de chauffage, de rafraîchissement et d’éclairage. Le moteur du DT4 vérifie l’isolation du bâti en comparant le coefficient de déperdition $U_{\mathrm{bât}}$ à sa limite. La consommation d’énergie primaire du projet doit diminuer d’au moins 30 % par rapport à l’état initial et respecter la référence calculée. La température opérative en période occupée lors d’un jour chaud, $T_{\mathrm{ic}}$, doit rester sous sa référence. Les garde-fous imposent en outre des performances minimales aux composants.
+Le DT3 distingue trois exigences de performance. La conception du bâti doit limiter le besoin bioclimatique $B_{\mathrm{bio}}$ de chauffage, de rafraîchissement et d’éclairage. Le moteur du DT4 vérifie l’isolation du bâti en comparant le coefficient de déperdition $U_{\text{bât}}$ à sa limite. La consommation d’énergie primaire du projet doit diminuer d’au moins 30 % par rapport à l’état initial et rester inférieure à la référence calculée. La température opérative en période occupée lors d’un jour chaud, $T_{\mathrm{ic}}$, doit rester sous sa référence. Les garde-fous imposent en outre des performances minimales aux composants.
 
 | Critère vérifié dans le DT4 | Scénario 1 | Scénario 2 |
 | --- | --- | --- |
@@ -97,7 +99,7 @@ $$R_c=\frac{188{,}176}{53{,}841}$$
 
 $$\boxed{R_c\simeq3{,}50}$$
 
-Le modèle de la salle prévoit une réduction du temps de chauffe d’environ 78 %, contre une réduction de 71 % de l’énergie primaire annuelle de chauffage dans le DT4. À puissance installée inchangée, la durée de marche représente l’énergie délivrée dans la salle modélisée. Le DR2 retient les pertes par la paroi, la capacité thermique de l’air et un profil extérieur de 12 h. La ventilation, les infiltrations, les apports des occupants et du soleil, ainsi que l’inertie propre du mobilier et des parois, y sont absents. Le DT4 étudie le bâtiment entier sur l’année et un ensemble de travaux comprenant les menuiseries, la toiture et la VMC double flux.
+Le modèle de la salle prévoit une réduction du temps de chauffe d’environ 78 %, contre une réduction de 71 % de l’énergie primaire annuelle de chauffage dans le DT4. À puissance de chauffe constante, l’énergie délivrée dans la salle est proportionnelle à la durée de marche selon la relation $E=Pt$. Le DR2 retient les pertes par la paroi, la capacité thermique de l’air et un profil extérieur de 12 h. La ventilation, les infiltrations, les apports des occupants et du soleil, ainsi que l’inertie propre du mobilier et des parois, y sont absents. Le DT4 étudie le bâtiment entier sur l’année et un ensemble de travaux comprenant les menuiseries, la toiture et la VMC double flux.
 
 ### Q1.8
 
@@ -113,7 +115,7 @@ Pour 1 m² de paroi étudié sur 50 ans, le DT7 donne 6,99 kg éq. CO₂ pour le
 
 La résistance de la paroi passe d’environ 1,26 à 7,62 m²·K·W⁻¹. À écart de température et surface identiques, le flux transmis varie en proportion inverse de cette résistance.
 
-$$\frac{P_{\mathrm{paroi,après}}}{P_{\mathrm{paroi,avant}}}=\frac{R_{\mathrm{avant}}}{R_{\mathrm{après}}}$$
+$$\frac{P_{\text{paroi, après}}}{P_{\text{paroi, avant}}}=\frac{R_{\mathrm{avant}}}{R_{\text{après}}}$$
 
 Le flux est ramené à environ 16,5 % de sa valeur initiale, ce qui réduit les besoins de chauffage et ralentit le refroidissement de la classe. **L’ITE avec le panneau en mousse rigide est adaptée.** Le panneau respecte le critère de masse et affiche le plus faible impact climatique des deux produits comparés. La baisse attendue des dépenses de chauffage favorise l’investissement. Son temps de retour dépend du coût des travaux et des économies réellement obtenues.
 
@@ -153,7 +155,7 @@ $$\boxed{S\simeq15{,}68\ \mathrm{m^2}}$$
 
 Le DT1 exige **300 lx** sur les plans d’activité. Un luminaire apporte environ 140 lx selon le modèle de l’énoncé. Il faut donc combiner les apports de plusieurs appareils.
 
-$$f=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$f=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$\boxed{f\simeq2{,}14}$$
 
@@ -199,7 +201,7 @@ $$\boxed{E_{\mathrm{avec\ gestion}}=442{,}8\ \mathrm{kWh}}$$
 
 Le gain de 664,2 kWh par an est valorisé à 0,20 € par kWh.
 
-$$\boxed{\text{Économie annuelle}=132{,}84\ \text{€}}$$
+$$\boxed{\text{Économie annuelle}=132{,}84\ \text{euros}}$$
 
 ### Q1.17
 

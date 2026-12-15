@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 h, calculatrice autorisée. La partie I détermine le gain de puissance associé à un casque profilé à partir d'essais en roue libre, puis estime l'effet du positionnement GPS sur ces essais. La partie II relie la traînée au décollement de la couche limite sur le dos du cycliste et évalue l'intérêt d'un casque qui y réinjecte de l'air.
@@ -81,7 +83,11 @@ En effet, au voisinage du plateau, un petit écart est multiplié à chaque pas 
 ### Q7
 #### Solution
 
-La vitesse limite n'est atteinte qu'asymptotiquement. Prenons comme critère $v\geq0{,}99v_{\rm lim}$. Sur la courbe 1, reconstituable par le programme, le seuil de $19{,}8\,\mathrm{m\,s^{-1}}$ est franchi vers $58\,\mathrm s$. La distance est **l'aire sous la courbe** jusqu'à ce temps, et non l'aire du rectangle de hauteur $v_{\rm lim}$. Une somme de trapèzes donne
+La vitesse limite n'est atteinte qu'asymptotiquement. Prenons comme critère $v\geq0{,}99v_{\rm lim}$.
+
+Sur la courbe 1 de la figure 5, on lit environ $14{,}5\,\mathrm{m\,s^{-1}}$ à $20\,\mathrm s$ et $19\,\mathrm{m\,s^{-1}}$ à $40\,\mathrm s$. Le seuil de $19{,}8\,\mathrm{m\,s^{-1}}$ est franchi vers $58\,\mathrm s$.
+
+La distance est **l'aire sous la courbe** jusqu'à ce temps. Trois trapèzes, entre les instants 0, 20, 40 et 58 s, donnent environ $0{,}83\,\mathrm{km}$. La même méthode sur le maillage fin donne
 
 $$\boxed{L_{\rm RP}\simeq8{,}5\times10^2\,\mathrm m,\quad\text{soit de l'ordre du kilomètre}.}$$
 
@@ -222,23 +228,36 @@ $$\boxed{V_\varphi=\frac{\omega}{k}=\frac{c}{\sqrt{1-\omega_p^2/\omega^2}}.}$$
 ### Q19
 #### Solution
 
-La vitesse de groupe est la vitesse de déplacement de l'enveloppe d'un paquet d'ondes à bande étroite. En norme, en dérivant la relation de dispersion :
+La vitesse de groupe est la vitesse de déplacement de l'enveloppe d'un paquet d'ondes à bande étroite. En dérivant la relation de dispersion, on obtient $\mathrm d\omega/\mathrm dk=c^2k/\omega$. La norme vaut alors
 
-$$\boxed{V_g=\frac{\mathrm d\omega}{\mathrm dk}=\frac{c^2k}{\omega}=c\sqrt{1-\omega_p^2/\omega^2}.}$$
+$$\boxed{V_g=c\sqrt{1-\omega_p^2/\omega^2}.}$$
 
 L'enveloppe se déplace également vers le capteur, donc vers $-z$.
 
 ### Q20
 #### Solution
 
-Allure des deux branches propagatives, avec $\omega$ en abscisse :
+Allure des deux branches propagatives en coordonnées réduites.
 
-| Ordonnée | $\omega\to\omega_p^+$ | Variation | $\omega\to+\infty$ |
-|---|---:|:---:|---:|
-| $V_\varphi$ | $+\infty$ | décroît | $c$ par excès |
-| $V_g$ | $0$ | croît | $c$ par défaut |
+```text
+V/c
+  ^
+  |       :\  V_phi/c
+  |       : \
+  |       :  \____
+  |       :       \___________________
+1 | - - - : - - - - - - - - - - - - - -
+  |       :      _____________________
+  |       :   __/  V_g/c
+  |       : _/
+  |       :/
+0 +-------o-----------------------------> omega/omega_p
+  0       1
+```
 
-La droite d'ordonnée $c$ est asymptote aux deux branches, et $V_\varphi V_g=c^2$. Aux fréquences GPS, les deux vitesses sont proches de $c$, mais **le paquet subit un retard** puisque $V_g<c$.
+À droite de la coupure $\omega_p$, $V_\varphi$ décroît depuis $+\infty$ et $V_g$ croît depuis 0.
+
+La droite d'ordonnée réduite 1 est asymptote aux deux branches, et $V_\varphi V_g=c^2$. Aux fréquences GPS, les deux vitesses sont proches de $c$, mais **le paquet subit un retard** puisque $V_g<c$.
 
 ### Q21
 #### Solution
@@ -254,7 +273,7 @@ Le rapport des normes des forces magnétique et électrique est au plus de l'ord
 
 Au zénith, le paquet parcourt $d=720\,\mathrm{km}$ dans le plasma. Par rapport au vide, son retard est $d/V_g-d/c$. Au premier ordre en $\omega_p^2/\omega^2$ :
 
-$$\boxed{\tau_{\rm zénith}\simeq\frac{d}{2c}\frac{\omega_p^2}{\omega^2}.}$$
+$$\boxed{\tau_{\text{zénith}}\simeq\frac{d}{2c}\frac{\omega_p^2}{\omega^2}.}$$
 
 ### Q23
 #### Solution
@@ -275,20 +294,18 @@ Pour une distance géométrique $R$, le temps de vol est $R/c+\tau$ si l'on ne c
 ### Q25
 #### Solution
 
-En notant $G$ le DOP maximal, le décalage maximal au sol est
+Le maximum du DOP se lit vers 11 h sur la figure 8 et vaut $G\simeq1{,}10$. Le décalage maximal au sol est
 
-$$\boxed{B=Gc\tau_{\max}\simeq83G\,\mathrm m.}$$
+$$\boxed{B=Gc\tau_{\max}\simeq91\,\mathrm m.}$$
 
-Le tracé du DOP n'est pas lisible dans l'extrait. L'échelle monte à $1{,}15$ : en prenant son bord supérieur comme majorant graphique, on obtient une **estimation haute de $95\,\mathrm m$**, non une lecture précise du pic.
-
-Pour une erreur **signée le long de la route** modélisée par une loi uniforme sur $[-B,B]$, $u_x=B/\sqrt3$, soit environ **$55\,\mathrm m$** avec cette estimation haute. Si la grandeur modélisée est le **module** du décalage, uniforme sur $[0,B]$, son écart-type est $B/(2\sqrt3)$, soit environ **$28\,\mathrm m$**. Ce ne sont pas les mêmes grandeurs.
+Pour une erreur **signée le long de la route** modélisée par une loi uniforme sur $[-B,B]$, l'incertitude-type vaut $u_x=B/\sqrt3\simeq53\,\mathrm m$. Pour le **module** du décalage modélisé par une loi uniforme sur $[0,B]$, elle vaut $B/(2\sqrt3)\simeq26\,\mathrm m$.
 
 ### Q26
 #### Solution
 
 Pour deux extrémités du tronçon affectées d'erreurs longitudinales indépendantes de même incertitude-type $u_x$, l'incertitude sur la différence de positions est $\sqrt2\,u_x$. À vitesse constante, cela équivaut à une incertitude $\sqrt2\,u_x/v$ sur la durée du passage. Avec le modèle signé de Q25,
 
-$$\boxed{\frac{u(v)}{v}\simeq\frac{\sqrt2\,u_x}{L'}\ \lesssim\ 1{,}6\,\%.}$$
+$$\boxed{\frac{u(v)}{v}\simeq\frac{\sqrt2\,u_x}{L'}\simeq1{,}5\,\%.}$$
 
 C'est une estimation haute, de l'ordre du pour cent, contre $s_c/\bar v_c\simeq0{,}62\,\%$ pour la répétabilité d'un essai. **L'effet GPS n'est pas a priori négligeable** à cette échelle, sans nécessairement masquer l'écart d'environ 4 % entre les casques. Un décalage commun aux deux extrémités se compenserait.
 
@@ -338,7 +355,7 @@ $$\boxed{\frac{p_e}{\rho}+\frac{v_e^2}{2}=\frac{p_0}{\rho}+\frac{v_0^2}{2}.}$$
 ### Q33
 #### Solution
 
-En suivant la surface depuis le point d'arrêt amont, les tubes de courant se resserrent, puis s'élargissent après le maître-couple. En effet,
+Sur la figure 12, les tubes de courant se resserrent du point d'arrêt amont au maître-couple, puis s'élargissent. À débit constant, la vitesse augmente donc, puis diminue. Bernoulli donne sur la surface
 
 $$p_e(a,\theta)=p_0+\tfrac12\rho v_0^2(1-4\sin^2\theta).$$
 
@@ -381,7 +398,9 @@ Pour $L\sim1\,\mathrm m$ et $Re\simeq7{,}6\times10^5$ comme en Q1, $\delta\sim1{
 ### Q38
 #### Solution
 
-Posons $\epsilon=\delta/L\sim10^{-3}$. L'hypothèse (1) est satisfaite. La continuité $\partial_{x'}u+\partial_{y'}v_{y'}=0$ conduit à $|v_{y'}|\sim\epsilon U$ pour $u$ d'échelle $U$ : c'est (2). Enfin, les rapports des échelles des dérivées longitudinales aux transversales de $u$ sont $\epsilon$ au premier ordre et $\epsilon^2$ au second : c'est (3). **Ces estimations concernent une couche attachée.**
+Posons $\epsilon=\delta/L\sim10^{-3}$. L'hypothèse (1) est satisfaite. Avec $v_{y'}=0$ à la paroi, la continuité $\partial_{x'}u+\partial_{y'}v_{y'}=0$ conduit à $|v_{y'}|\sim\epsilon U$ pour une vitesse tangentielle d'échelle $U$. C'est l'hypothèse (2).
+
+Enfin, les rapports des échelles des dérivées longitudinales aux transversales de $u$ sont $\epsilon$ au premier ordre et $\epsilon^2$ au second. On retrouve (3). **Ces estimations concernent une couche attachée.**
 
 **II.B.2) Décollement de la couche limite**
 
@@ -395,20 +414,20 @@ $$\boxed{\partial_{x'}p(x',0)=\eta\,\partial_{y'}^2u(x',0).}$$
 ### Q40
 #### Solution
 
-En chacun des points $A,B,C$, il faut examiner $u$ en fonction de $y'$ **tout près de la paroi** :
+Sur la figure 13, on lit la variation de la longueur des flèches à intervalles égaux de hauteur **tout près de la paroi**. D'après Q39, le gradient de pression a le signe de la courbure de $u(y')$ au mur.
 
-| Pente $\partial_{y'}u$ quand on s'éloigne du mur | Signe de $\partial_{x'}p$ |
-|---|---:|
-| Elle diminue | $-$ |
-| Elle est stationnaire au mur (courbure nulle) | $0$ |
-| Elle augmente | $+$ |
+- En $A$, les accroissements diminuent, donc $\partial_{x'}p<0$.
+- En $B$, le profil est localement rectiligne à la précision du schéma, donc $\partial_{x'}p\simeq0$.
+- En $C$, les accroissements augmentent, donc $\partial_{x'}p>0$.
 
-Au décollement régulier, la pente au mur s'annule mais $u$ redevient positif juste au-dessus : le profil a une courbure positive dans le cas non dégénéré. **Un gradient adverse, $\partial_{x'}p>0$, est nécessaire au décollement considéré ; il n'est pas suffisant.** Les traits des profils de la figure 13 manquent dans l'extrait : l'attribution individuelle des signes aux trois lettres n'en est pas déductible.
+Au point de décollement $C$, la pente au mur s'annule et $u$ est positif juste au-dessus. Le profil a une courbure positive dans le cas non dégénéré. **Le décollement considéré exige un gradient adverse, $\partial_{x'}p>0$.** Une couche encore attachée peut aussi subir ce gradient.
 
 ### Q41
 #### Solution
 
-Dans le sens du courant de $M$ vers $N$, la pression extérieure diminue (Q33). Ce gradient favorable ne peut pas provoquer le décollement. De $N$ vers $P$, la pression remonte : son gradient est adverse, également dans la couche limite attachée où $p=p_e$. **Le décollement est possible sur $NP$, non sur $MN$.**
+Dans le sens du courant de $M$ vers $N$, la pression extérieure diminue (Q33). Ce gradient favorable ne peut pas provoquer le décollement. De $N$ vers $P$, la pression remonte et son gradient est adverse, également dans la couche limite attachée où $p=p_e$.
+
+**Seule la portion $NP$ présente le gradient adverse nécessaire au décollement.**
 
 ### Q42
 #### Solution
@@ -459,7 +478,7 @@ $$\lambda=-0{,}075\left(\frac{49{,}522}{(2-X)^6}-1\right).$$
 
 La solution appartenant à $[0{,}1;1]$ est
 
-$$\boxed{X_{\rm déc}=2-\left(\frac{49{,}522}{1+0{,}0820/0{,}075}\right)^{1/6}\simeq0{,}306.}$$
+$$\boxed{X_{\text{déc}}=2-\left(\frac{49{,}522}{1+0{,}0820/0{,}075}\right)^{1/6}\simeq0{,}306.}$$
 
 La couche décolle donc **dans le premier tiers du dos**, en partant des épaules.
 

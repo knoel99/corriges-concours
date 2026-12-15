@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Le sujet d’arts plastiques du lundi 20 mars 2023 (23-AAPME1) comporte sept pages et se traite en 3 h 30. La première partie vaut 12 points. Elle demande à tous les candidats d’analyser au moins deux œuvres de l’annexe 1 et de les mettre en relation avec des références personnelles sur l’axe « la représentation et son rapport au réel ». Les documents font varier le cadrage, le rôle de la couleur, le format et les conditions dans lesquelles le public voit l’œuvre. La seconde partie vaut 8 points. Il faut annoncer sur la copie l’option choisie, **A ou B**. L’annexe 2 sert au commentaire critique A. L’option B s’appuie sur une œuvre de l’annexe 1 pour concevoir une exposition inspirée du titre « Décor ».
+Le sujet d’arts plastiques du lundi 20 mars 2023 (23-AAPME1) comporte sept pages et se traite en 3 h 30. La première partie vaut 12 points. Elle demande à tous les candidats d’analyser au moins deux œuvres de l’annexe 1 et de les mettre en relation avec des références personnelles sur l’axe « la représentation et son rapport au réel ». Les documents font varier le cadrage, le rôle de la couleur, le format et les conditions dans lesquelles le public voit l’œuvre. La seconde partie vaut 8 points. Il faut annoncer sur la copie l’option choisie, **A ou B**. Dans les deux cas, la rédaction doit tenir en une à deux pages. L’annexe 2 sert au commentaire critique A. L’option B s’appuie sur une œuvre de l’annexe 1 pour concevoir une exposition inspirée du titre « Décor ». Quelques schémas et croquis doivent obligatoirement accompagner la note d’intention.
 
 Les plans qui suivent sont des propositions. Le premier exploite les quatre documents de l’annexe 1. Dans le temps de l’épreuve, un choix resserré de deux ou trois œuvres peut donner une réflexion aussi solide, à condition de confronter des observations précises. On peut réserver 20 minutes à la lecture, au relevé des documents et au choix de l’option, 1 h 40 à la première partie, 1 h 15 à la seconde et 15 minutes à la relecture. Commencez par chercher avec les légendes et les reproductions du PDF, puis ouvrez les indications au besoin. Cherchez de nouveau avant de lire la solution.
 
@@ -87,7 +89,7 @@ Le raisonnement part de la reconnaissance d’un motif, se déplace vers la faç
 #### Solution
 
 - **III.1 — Repérer les signes qui donnent du crédit à la scène.** Dans les deux tirages, le registre des façades, les gravats et les groupes de personnages font penser à un même espace. La fumée et les tenues font reconnaître des signes habituels de l’imagerie de guerre. Le grand format laisse revenir du détail à l’ensemble. Le cadre et l’intervalle des deux volets ponctuent cette lecture et attirent l’attention sur la façon dont le champ de la scène est distribué.
-- **III.2 — Interpréter la mise en scène.** La légende établit que des personnes ont composé cette scène dans un décor de western près de Los Angeles. Le procédé photographique rend compte de ces éléments présents à la prise de vue. Le leurre tient à l’événement que nous croyons pouvoir reconstruire à partir d’eux. Dans *La Trahison des images*, l’inscription sous la pipe peinte attire déjà l’attention sur l’écart entre le motif et l’objet. Chez Baudelaire, il faut préciser en plus ce que l’appareil photographique a effectivement enregistré.
+- **III.2 — Interpréter la mise en scène.** La notice situe la scène dans un décor de western près de Los Angeles. Le Frac Auvergne précise que les différentes scènes ont été photographiées successivement. Les personnages et le décor ont bien été devant l’objectif, mais c’est le montage qui donne l’impression que tous les gestes sont simultanés. Le leurre tient à l’événement que nous croyons pouvoir reconstruire à partir de ces gestes. Dans *La Trahison des images*, l’inscription sous la pipe peinte attire déjà l’attention sur l’écart entre le motif et l’objet. Chez Baudelaire, il faut préciser en plus ce que l’appareil photographique a effectivement enregistré.
 - *Vers la conclusion.* On peut distinguer la ressemblance d’une image avec son motif, la réalité de ce qui s’est trouvé devant l’objectif et l’identification de l’événement que l’image semble raconter. Ce sont trois jugements qui demandent des preuves différentes.
 
 ### Références et exemples
@@ -95,11 +97,11 @@ Le raisonnement part de la reconnaissance d’un motif, se déplace vers la faç
 | Œuvre | Observation à exploiter | Fonction dans le plan |
 | --- | --- | --- |
 | Vincent Van Gogh, *Amandier en fleurs*, 1890, musée Van Gogh, Amsterdam | Des rameaux traversent le cadre sur un fond bleu. | I.1 et II.1. Reconnaître un motif à partir d’éléments choisis. |
-| Katsushika Hokusai, *Sous la vague au large de Kanagawa*, vers 1831 | La vague au premier plan et le petit mont Fuji sont mis en relation par leur placement. | I.2. Comparer deux façons de disposer le proche et le lointain. |
+| Katsushika Hokusai, *Sous la vague au large de Kanagawa*, Japon, vers 1831 | La vague au premier plan et le petit mont Fuji sont mis en relation par leur placement. | I.2. Comparer deux façons de disposer le proche et le lointain. |
 | Joan Mitchell, *Untitled (Sans titre)*, vers 1949, Joan Mitchell Foundation | La masse rouge et le réseau oblique donnent deux qualités de présence différentes. | II.1. Analyser ce que font les formes avec une identification ouverte. |
 | Claude Monet, *Cycle des Nymphéas* du musée de l’Orangerie, 1897–1926 selon le dossier | Les parois courbes accueillent les peintures horizontales de grande dimension. | II.2. Passer du motif peint à une expérience du lieu. |
 | Éric Baudelaire, *The Dreadful Details*, collection du Centre national des arts plastiques | Le diptyque donne une ampleur documentaire à une scène montée dans un décor. | III. Décrire les signes de vraisemblance et penser les limites de l’attestation. |
-| René Magritte, *La Trahison des images*, 1929 | L’inscription sous la pipe peinte interroge ce que nous nommons devant le tableau. | III.2. Distinguer l’image et son référent. |
+| René Magritte, *La Trahison des images*, 1929, musée d’art du comté de Los Angeles | L’inscription sous la pipe peinte interroge ce que nous nommons devant le tableau. | III.2. Distinguer l’image et son référent. |
 
 ### Introduction et conclusion rédigées
 
@@ -160,7 +162,7 @@ L’argumentation suit d’abord les mouvements de l’entretien. Elle vérifie 
 #### Solution
 
 - **I.1 — Justifier l’engagement par l’attention aux autres.** Les questions successives contestent l’idée que le peintre puisse se définir par les yeux seuls. En parlant aussi de musicien, de poète et de boxeur, Picasso fait valoir qu’une activité spécialisée s’exerce dans la vie commune. L’expression « être politique » prend ici le sens d’une vigilance à l’égard des événements et des hommes. Le passage parle aussi d’événements « doux ». Le lien aux autres précède la situation de combat et lui donne son sens.
-- **I.2 — Interpréter le vocabulaire du combat.** L’appartement représente la destination privée que Picasso récuse pour sa peinture dans cette réponse. Les termes « offensive » et « défensive » permettent de penser l’image qui met une violence en accusation et l’image qui préserve une mémoire menacée. Le lieu de publication, une revue où l’artiste s’adresse à des lecteurs, donne une forme concrète à cette prise de position publique.
+- **I.2 — Interpréter le vocabulaire du combat.** Par « décorer les appartements », Picasso vise la réduction de la peinture à un simple agrément privé. Les termes « offensive » et « défensive » permettent de penser l’image qui met une violence en accusation et l’image qui préserve une mémoire menacée. Le lieu de publication, une revue où l’artiste s’adresse à des lecteurs, donne une forme concrète à cette prise de position publique.
 - *Transition.* L’efficacité de cette prise de parole dépend aussi de ce qu’une peinture est capable de faire éprouver à un public.
 
 ### Partie II — La composition et la diffusion rendent les victimes visibles
@@ -260,6 +262,20 @@ La note suit l’ordre de la visite. À chaque étape, elle précise une action 
 - **I.2 — Préparer l’accrochage avec le prêteur.** La régie vérifie la capacité du mur à supporter l’ensemble encadré et fait valider l’ordre, le niveau et l’écartement des deux volets. Le constat d’état et les conditions de conservation encadrent le prêt. Une lumière douce et répartie permet de lire les tirages sous diasec en limitant les reflets. Une limite d’approche protège l’ensemble en laissant le public circuler devant la paroi.
 - *Transition.* Après avoir examiné des détails qui rendent cohérente la scène photographiée, le visiteur peut observer comment un décor produit cet effet à partir d’un point de vue donné.
 
+**Croquis d’accrochage — Mur de 7 m vu de face**
+
+```text
+┌───────────────────────────────────────────┐
+│          ←────── 3,75 m ───────→          │
+│        ↑ ┌─────────┐ ┌─────────┐          │
+│        │ │         │ │         │          │
+│ 2,09 m │ │  gauche │ │ droite  │ □ cartel │
+│        │ │         │ │         │          │
+│        ↓ └─────────┘ └─────────┘          │
+│                                           │
+└───────────────────────────────────────────┘
+```
+
 ### Partie II — Donner à voir le décor de face puis de dos
 
 > [!INDICATION]
@@ -270,6 +286,26 @@ La note suit l’ordre de la visite. À chaque étape, elle précise une action 
 - **II.1 — Concevoir un dispositif autonome.** Dans la seconde salle, une façade peinte avec deux pans et une arcade est montée sur un support stable. Une ouverture verticale dans la cloison à l’entrée cadre la face du décor, à hauteur de regard pour une personne assise ou debout. Elle donne un champ à l’observation. Le visiteur découvre ensuite les chants et les renforts en tournant autour de la façade. Le passage libre rend ce déplacement possible en fauteuil roulant.
 - **II.2 — Identifier le statut des éléments.** Une légende situe cette construction comme matériel de médiation. Son motif architectural sert à éprouver un découpage visuel. La seconde salle accueille son éclairage et ses supports. On peut alors faire le rapprochement entre le cadre de la cloison et le champ des tirages, tout en comparant les effets propres à chacun de ces dispositifs.
 - *Transition.* Une dernière étape aide à faire le lien entre les deux observations. Elle demande au visiteur de préciser ce que le déplacement lui a appris sur le lieu apparent.
+
+**Schéma du parcours — Vue de dessus, sans échelle**
+
+```text
+       Salle 1                   Salle 2
+                            Sortie
+┌────══════ ══════────┬───    ↑    ───────────────┐
+│       diptyque      │       └── pupitre ←────┐  │
+│   ···············   │        ossature        ↑  │
+│          ↑          │      ═════════════     │  │
+│ banc     ⋮          │         façade         │  │
+│        ≈ 5 m        │            ⋮           │  │
+│          ⋮          │      ─────   ─────     ↑  │
+│          ○ ────────────────────→ ○ ──────────┘  │
+└──────    ↑    ──────┴───────────────────────────┘
+        Entrée
+
+○  Point d’observation    ⋮  Axe du regard
+···  Limite d’approche    ───   ───  Cloison percée
+```
 
 > [!METHODE]
 > **Rappel de cours sur la scénographie.** Elle règle les rapports entre œuvres, espace et visiteurs. Décrivez le point où se tient le public, ce qu’il voit depuis ce point et ce que le déplacement lui apporte. Pour ce projet, l’accrochage fixe les conditions de lecture du diptyque. La médiation organise une expérience complémentaire avec ses propres objets.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de STI2D porte sur le nouvel accès piéton de la cité scolaire Sud d’Amiens. Des candélabres solaires doivent éclairer le chemin qui mène au nouvel arrêt de bus. Il faut vérifier l’autonomie des lampes, comprendre comment elles reçoivent leurs paramètres et examiner le choix de l’énergie solaire pour cet aménagement.

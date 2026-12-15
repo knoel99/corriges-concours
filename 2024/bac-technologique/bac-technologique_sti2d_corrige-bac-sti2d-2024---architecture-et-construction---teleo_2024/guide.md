@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Téléo relie l’université Paul Sabatier (UPS) à l’Oncopole (ONC) sur 3 km, avec un arrêt au CHU de Rangueil. Quel temps de trajet peut-on proposer aux voyageurs tout en réduisant la consommation électrique ? C’est l’un des arbitrages à justifier dans cette épreuve.
@@ -203,17 +205,17 @@ On peut le vérifier sur 100 kW absorbés par chaque chaîne. La première trans
 
 #### Solution
 
-Le trajet de référence en voiture dure $14\times60$ secondes, soit **840 s**. La lecture des deux graphes de DT7 donne les trois premières lignes du DR3.
+Le trajet de référence en voiture dure $14\times60$ secondes, soit **840 s**. Pour la vitesse 2, on lit sur DT7 la vitesse maximale et la durée du trajet. Les valeurs de la vitesse 1 sont déjà inscrites sur le DR3.
 
 | Grandeur | Vitesse 1, heures normales | Vitesse 2, heures de pointe |
 |---|---:|---:|
 | Vitesse maximale | 6,0 m·s⁻¹ | **6,8 m·s⁻¹** |
-| Durée lue jusqu’à ONC | Entre 550 et 560 s | **Entre 500 et 510 s** |
+| Durée jusqu’à ONC | 560 s | **Entre 500 et 510 s** |
 | Comparaison avec 840 s | Inférieure | **Inférieure** |
 
-Même en retenant 560 s pour la première plage, le trajet reste plus court qu’en voiture en circulation normale.
+Aux deux vitesses, le trajet reste plus court qu’en voiture en circulation normale.
 
-Les graduations principales de l’axe horizontal sont espacées de 100 s. L’arrivée de la seconde courbe est juste après la graduation 500 s. Un encadrement rend compte de l’épaisseur du tracé. La valeur de 560 s préremplie sur DR3 pour la vitesse 1 est une lecture arrondie.
+Les graduations principales de l’axe horizontal sont espacées de 100 s. L’arrivée de la seconde courbe est juste après la graduation 500 s. Un encadrement rend compte de l’épaisseur du tracé. La première courbe donne entre 550 et 560 s, en accord avec les 560 s préremplis sur le DR3.
 
 > [!PIEGE]
 > Le premier retour à zéro correspond au CHU. Le temps passé à l’arrêt figure déjà sur l’axe horizontal. Ajouter les 20 secondes de la question 1.3 compterait deux fois cette phase.
@@ -341,8 +343,8 @@ Avec le tarif TTC de 0,075 € par kWh, l’économie journalière vaut
 $$
 \begin{aligned}
 G &= \Delta E\times p_{\mathrm{kWh}} \\
-G &= 3\,631\times0{,}075\ \text{€} \\
-G &= 272{,}325\ \text{€}.
+G &= 3\,631\times0{,}075\ \text{euros} \\
+G &= 272{,}325\ \text{euros}.
 \end{aligned}
 $$
 
@@ -362,7 +364,7 @@ Pour exprimer l’économie en pourcentage, on divise les 3 631 kWh économisés
 
 **La prise directe réduit les pertes et la modulation de vitesse économise 3 631 kWh par jour** par rapport à la marche permanente à vitesse maximale. À couple constant, une baisse de vitesse réduit la puissance mécanique nécessaire.
 
-En heures normales, le trajet dure au plus environ 560 s, sous le seuil de 12 min (720 s). En pointe, il dure moins de 510 s, sous le seuil de 10 min (600 s). **Le service reste satisfaisant pour les temps de trajet**, même par comparaison avec les 14 min de la voiture en circulation normale.
+En heures normales, le trajet dure environ 560 s, sous le seuil de 12 min (720 s). En pointe, il dure moins de 510 s, sous le seuil de 10 min (600 s). **Le service reste satisfaisant pour les temps de trajet.** Le téléphérique est plus rapide que la voiture dans les deux cas, puisqu’il faut 14 min par la route en heures normales et 28 min en pointe.
 
 ## Partie 3 — Comment faciliter l’accès du Téléo aux personnes à mobilité réduite (P.M.R.) ?
 
@@ -420,12 +422,13 @@ L &= 32{,}070\ \mathrm{m}.
 \end{aligned}
 $$
 
-La **pente moyenne de la rampe** en pourcentage s’obtient par le calcul suivant.
+La **pente moyenne de la rampe** est le rapport de la dénivelée à la longueur horizontale.
 
 $$
 \begin{aligned}
-p &= 100\frac{H}{L} \\
-p &= 100\times\frac{1{,}235}{32{,}070} \\
+p &= \frac{H}{L} \\
+p &= \frac{1{,}235}{32{,}070} \\
+p &\approx 0{,}0385 \\
 p &\approx 3{,}85\,\%.
 \end{aligned}
 $$
@@ -757,7 +760,7 @@ Sur le diagramme de Kruithof, le point d’abscisse 4 000 K et d’ordonnée 500
 
 Les courbes cotées du plan utile à 0,80 m du sol vont de **500 lx en périphérie à 600 lx vers le centre**, avec un niveau intermédiaire de 550 lx. Ce sont les valeurs extrêmes lisibles sur le dessin. Les extrema ponctuels exacts ne sont pas chiffrés.
 
-Sur la majeure partie du plan, les niveaux repérés dépassent 500 lx. La répartition est donc compatible avec l’objectif de 500 lx en moyenne. Le tableau de DTS2 donne
+Les niveaux repérés dépassent 500 lx sur la majeure partie du plan. Cette lecture est favorable à l’objectif de 500 lx en moyenne. Le DTS2 ne donne pas de moyenne chiffrée. Son tableau indique
 
 $$
 \begin{aligned}
@@ -766,9 +769,9 @@ U &= 0{,}759.
 \end{aligned}
 $$
 
-Cet indice dépasse le minimum de 0,60. **La simulation est favorable pour l’éclairement et l’uniformité du plan utile.**
+Cet indice dépasse le minimum de 0,60. **Le critère d’uniformité est vérifié.**
 
-Un contrôle permet de comprendre le rôle de l’uniformité. À l’indice indiqué, une moyenne de 500 lx correspondrait à un minimum de $0{,}759\times500$, soit 379,5 lx. Les niveaux représentés sur la carte étayent donc la conclusion. Il faudrait le relevé numérique complet du logiciel pour donner les extrema au lux près.
+À l’indice indiqué, une moyenne d’au moins 500 lx correspondrait à un minimum d’au moins $0{,}759\times500$, soit 379,5 lx. Le relevé numérique du minimum permettrait de faire ce contrôle.
 
 > [!PIEGE]
 > Les indices 0,577 et 0,526 concernent le sol et le plafond. Pour vérifier le travail en vigie, il faut lire la première ligne. Une courbe de niveau ne fournit pas la valeur exacte au point le plus sombre ou au point le plus lumineux.
@@ -816,13 +819,13 @@ On compare la lampe SMD à la lampe LED classique de référence, donnée pour 1
 
 $$
 \begin{aligned}
-g &= 100\frac{\eta_{\mathrm{SMD}}-\eta_{\text{réf}}}{\eta_{\text{réf}}} \\
-g &\approx 100\frac{144{,}2-100}{100} \\
-g &\approx 44{,}2\,\%.
+g &= \frac{\eta_{\mathrm{SMD}}-\eta_{\text{réf}}}{\eta_{\text{réf}}} \\
+g &\approx \frac{144{,}2-100}{100} \\
+g &\approx 0{,}442.
 \end{aligned}
 $$
 
-**Le choix du bureau d’études est justifié.** La source procure 44,2 % de flux supplémentaire à puissance égale. Même après les pertes optiques, le luminaire délivre environ 111 lm·W⁻¹. L’installation satisfait les critères étudiés de rendu des couleurs, d’ambiance, d’éclairement et d’uniformité. À flux égal, une meilleure efficacité réduit la puissance nécessaire.
+**Le choix du bureau d’études est justifié.** La source procure 44,2 % de flux supplémentaire à puissance égale. Même après les pertes optiques, le luminaire délivre environ 111 lm·W⁻¹. Le rendu des couleurs, l’ambiance et l’uniformité conviennent. La carte d’éclairement donne une appréciation favorable du niveau moyen, comme en A.2. À flux égal, une meilleure efficacité réduit la puissance nécessaire.
 
 Par exemple, produire 5 190 lm avec la lampe de référence demanderait $5\,190/100$, soit 51,9 W. La SMD consomme 36 W pour ce même flux à la source. L’économie de puissance à flux identique est donc d’environ 30,6 %.
 
@@ -1154,7 +1157,7 @@ Pour reprendre le sujet sans aide, on peut reconstruire chaque décision à part
 | Accessibilité | Dix places adaptées et pente de 3,85 % | Les critères vérifiés sur les plans sont satisfaits. |
 | Vidéoprotection | 50 pixels pour un seuil de 40 | La résolution convient dans les conditions étudiées. |
 | Ventilation | Écart de 4,5 °C à l’arrêt avec les deux spoilers | Seul le quatrième essai satisfait les deux exigences. |
-| Éclairage | Uniformité de 0,759 et efficacité de 110,9 lm·W⁻¹ pour le luminaire | L’éclairage simulé convient au local vigie. |
+| Éclairage | Uniformité de 0,759 et efficacité de 110,9 lm·W⁻¹ pour le luminaire | L’uniformité est suffisante et la carte d’éclairement est favorable. |
 | Thermique du bâtiment | Bbio et Cep juste sous leurs plafonds | La toiture reste une piste d’amélioration malgré les résultats globaux. |
 | Structure | Taux de travail de 0,68, flèche de 15,53 mm, marge de 35,8 % | Résistance et service sont vérifiés. La marge usuelle de 50 % reste hors d’atteinte avec les charges du schéma. |
 

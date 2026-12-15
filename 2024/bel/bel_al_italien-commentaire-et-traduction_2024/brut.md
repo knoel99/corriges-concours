@@ -4,24 +4,38 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Le texte italien et les consignes manquent.** La notice de la session 2024 renvoie à la page 12 du fascicule commun de langues vivantes. Les repères Q1 et Q2 suivent l’ordre des exercices dans l’intitulé de l’épreuve.
+Le sujet porte sur un extrait de *La storia* d’Elsa Morante (1974). Il demande de commenter l’ensemble du passage en italien et de traduire en français son début, jusqu’à la fin de la phrase qui évoque Gunther descendant boire dans la cave.
 
 ## Commentaire en italien
 
 ### Q1
 #### Solution
 
-La notice indique que l’ENS de Lyon et l’ENS (Paris) figurent sur la couverture commune. Elle ne donne ni la référence de l’œuvre ni l’extrait. **Sans le passage, il est impossible de dégager une problématique et d’étayer le commentaire par des citations.**
+**Problematica.** Come riesce Morante a far convivere, nella stessa scena, la paura della guerra e l’allegria di chi si precipita al rifugio?
+
+Nel romanzo *La storia*, pubblicato nel 1974, Elsa Morante racconta la guerra attraverso la vita quotidiana di una famiglia romana. Nella primavera del 1943, quando Roma è ancora risparmiata dai bombardamenti, gli allarmi aerei scandiscono già la vita del quartiere di San Lorenzo e quella di Ida e dei suoi due figli, l’adolescente Nino, detto Ninnarieddu, e il piccolo Useppe. Con loro vive il cane Blitz. Vedremo dapprima come la minaccia collettiva entri nella vita di Ida, poi come la presenza di Nino cambi il senso dell’allarme per Useppe e Blitz, infine come la discesa nel rifugio diventi uno spettacolo in cui paura e riso coesistono.
+
+Il racconto si apre sulla moltiplicazione delle incursioni nelle città italiane. I bollettini militari recitano una parte ottimistica e lasciano ugualmente trapelare la gravità delle stragi. La paura cambia anche il modo di abitare la città. Le famiglie possidenti si sono trasferite in campagna, mentre quelli che sono rimasti si scrutano per strada, sui tram e negli uffici. La domanda che si legge negli occhi, perfino fra sconosciuti, rimane senza parole. La guerra ha già modificato i rapporti fra gli abitanti di una città ancora risparmiata.
+
+Da questa inquietudine collettiva il racconto passa a un angolo della mente di Ida che sfugge alla sua stessa comprensione. L’« estasi negativa » in cui prosegue il lavoro scolastico e domestico cede, al primo suono della sirena, al panico. Il paragone con un meccanismo che corre « in folle » rende insieme la rapidità della fuga e la perdita di controllo. Il corsetto con i risparmi e il peso di Useppe fra le braccia danno a quella paura un contenuto concreto. Il rifugio è ricavato proprio nella cantina dove un tempo era sceso a bere Gunther, il soldato tedesco da cui Ida ha avuto Useppe. Il luogo destinato a proteggerla conserva così la traccia di una violenza precedente.
+
+Prima che Nino accetti di scendere, Useppe piange in risposta al lamento di Blitz, rimasto dietro la porta. La narratrice dà un senso a quel lamento immaginando le parole del cane. La ripetizione di « tutti » fa della salvezza o della morte una sorte comune. Nino dapprima deride la madre e si rifiuta di seguirla, ma finisce per cedere all’insistenza di Blitz. È il cane, dunque, a riunire la famiglia nella cantina trasformata in rifugio. Da allora, quando Nino è in casa, la sirena è per Blitz e Useppe il segnale di una festa, soprattutto di notte. L’esclamazione infantile di Useppe e i movimenti del cane, impaziente di farsi mettere il guinzaglio, danno ritmo alla partenza. Nino porta il fratellino a cavalcioni sulle spalle e i tre corrono giù per le scale. Il loro bagaglio si riduce a volte a una pallina o a una noce. Ida viene dietro, sola, stringendo la borsa al petto. La disposizione dei corpi e il contrasto fra gli oggetti rendono visibile la distanza fra le loro reazioni.
+
+La corsa si allarga poi alle famiglie del vicinato. L’elenco di indumenti, bambini e valigie mostra la fretta con cui tutti abbandonano le case. Ai richiami delle famiglie si sovrappongono i boati degli aerei, mentre brevi frasi registrano un bambino che si perde, una caduta, le grida delle donne. Il paragone degli scoppi e dei lampi con un fuoco d’artificio prepara il riso di Nino, che trova in Useppe e Blitz il suo coro. Nel rifugio, davanti alle ragazze del quartiere, il ragazzo passa dalla parte dello spettatore a quella dell’attore. Si mette in posa, ostenta il proprio disgusto e sostiene che le bombe lo divertono più dei petardi. Nelle esclamazioni e nel tono colloquiale si riconosce la voce di Nino, ancora udibile nel discorso riferito. Il presunto patto di Churchill con il papa è la certezza che il ragazzo esibisce al suo pubblico. La formula « Chiariti questi punti » riprende ironicamente il tono di chi considera chiusa la discussione. Il lettore sa che Roma sarà presto bombardata.
+
+Seguendo le diverse reazioni alla stessa sirena, Morante dà alla minaccia della guerra una dimensione insieme intima e collettiva. Il riso di Nino, il gioco di Useppe e la gioia di Blitz fanno parte di quelle notti quanto l’affanno di Ida e il disordine del vicinato. Attraverso queste reazioni simultanee, la narratrice mostra come i personaggi continuino a vivere sotto la minaccia dei bombardamenti.
 
 ## Traduction en français
 
 ### Q2
 #### Solution
 
-La page 12 marque le début de la rubrique d’italien. Ce repère ne précise pas si la version porte sur la totalité du texte ou sur un passage. **La traduction française reste impossible à établir en l’absence de l’original et de la consigne de version.**
+À mesure qu’avançait la belle saison, les raids aériens sur les villes italiennes se multiplièrent cette année-là, toujours plus violents. Les communiqués militaires avaient beau jouer les optimistes, ils faisaient état chaque jour de destructions et de massacres. Rome, cependant, était épargnée. Mais les gens, désormais à bout de nerfs et effrayés par les étranges nouvelles qui couraient de toutes parts, commençaient à se sentir moins en sécurité. Les familles aisées s’étaient installées à la campagne. Quant à ceux qui étaient restés (la grande majorité), lorsqu’ils se croisaient dans la rue, dans les tramways ou dans les bureaux, ils se regardaient en face, même sans se connaître, tous avec la même question absurde dans les yeux.
 
-## Bilan
+Dans un recoin de l’esprit d’Ida qui échappait à sa raison, il se produisit à cette époque un petit bouleversement brutal. Il la rendit maladivement sensible aux alertes (auxquelles elle s’était accoutumée et qui jusque-là la laissaient indifférente), faisant soudain surgir en elle une réserve d’énergie presque inconcevable. Pour le reste, elle continuait comme avant son travail à l’école et à la maison, dans une sorte d’extase négative. Mais au premier retentissement de la sirène, une panique désordonnée s’emparait aussitôt d’elle, comme un mécanisme qui dévale une pente au point mort. Qu’elle soit éveillée ou endormie, à n’importe quel moment, elle agrafait en toute hâte son corset (où elle gardait toujours ses économies). Puis, après avoir pris Useppe dans ses bras, elle dévalait les escaliers avec ce fardeau, mue par une force nerveuse qui lui était étrangère, pour se mettre en sûreté dans l’abri.
 
-Les deux exercices restent à corriger. Les pièces nécessaires sont la garde commune et les pages 12 et 13 du fascicule, ou leur transcription fidèle avec les éventuelles marques de délimitation de la version.
+Cet abri, d’ailleurs, avait été aménagé pour elle et les autres locataires de sa cage d’escalier, de l’autre côté du pâté de maisons, précisément dans les locaux de cette même cave-bistrot où, trois hivers plus tôt, le jeune Allemand Gunther était descendu boire.

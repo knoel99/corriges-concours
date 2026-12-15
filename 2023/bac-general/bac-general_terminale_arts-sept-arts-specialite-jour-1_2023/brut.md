@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment le clown fait-il d’un échec de piste une réussite de spectacle, et jusqu’où cette transformation permet-elle de définir son art ?
 
 **Présentation du sujet**
@@ -12,7 +14,9 @@ L’épreuve d’arts du cirque du 20 mars 2023 dure 3 h 30. Les deux parties so
 
 * * *
 
-Au cirque, une balle qui tombe suffit à interrompre un numéro de jonglage. Si le jongleur salue pourtant avec une assurance triomphale, le public peut se mettre à rire de l’instant même où le numéro aurait dû s’arrêter. Dans *Le Corps poétique* (1997), Jacques Lecoq voit dans l’échec du clown un renversement qui place le spectateur en position de supériorité et lui fait éprouver, en même temps, la fragilité du personnage. Le ratage désigne ici l’écart entre le but que le clown donne à voir et le résultat qu’il obtient. Reste à comprendre comment cet écart peut faire la réussite du spectacle et jusqu’où il définit l’art clownesque. La piste rend d’abord l’échec sensible en promettant une prouesse. Le clown travaille ensuite cet échec jusqu’à en faire une action scénique. La relation qui se noue avec le public donne enfin au ratage sa portée et ses limites.
+**Partie 1 — Essai sur l’art du ratage**
+
+Au cirque, une balle qui échappe au jongleur peut interrompre une figure. Si le jongleur salue pourtant avec une assurance triomphale, le public peut se mettre à rire au moment même où il s’attendait à le voir recommencer. Dans *Le Corps poétique* (1997), Jacques Lecoq voit dans l’échec du clown un renversement qui place le spectateur en position de supériorité et lui fait éprouver, en même temps, la fragilité du personnage. Le ratage désigne ici l’écart entre le but que le clown donne à voir et le résultat qu’il obtient. Reste à comprendre comment cet écart peut faire la réussite du spectacle et jusqu’où il définit l’art clownesque. La piste rend d’abord l’échec sensible en promettant une prouesse. Le clown travaille ensuite cet échec jusqu’à en faire une action scénique. La relation qui se noue avec le public donne enfin au ratage sa portée et ses limites.
 
 * * *
 
@@ -38,6 +42,8 @@ Le cinéma de Chaplin permet aussi de déplacer la responsabilité du ratage. Da
 
 * * *
 
+**Partie 2 — Proposition de spectacle et processus de création**
+
 Je propose *La Cible*, un spectacle d’environ cinq minutes pour une jongleuse clownesque et un maître de piste. Sur une petite piste frontale, une table stable porte un gobelet large à hauteur de main. Deux balles souples de la même couleur servent au numéro. Un demi-cercle tracé au sol dessine le trajet d’entrée de la jongleuse et s’interrompt à un repère, à portée de bras de la table. Le maître de piste montre le gobelet vide, se place au repère et fait tomber une balle dans le gobelet d’un lancer à faible hauteur. Il la rend à la jongleuse, puis se tient sur le côté où son visage et ses mains restent visibles. La cible et le geste à accomplir sont ainsi compris dès le début.
 
 La jongleuse suit la courbe d’entrée et prend une pose de danseuse. Au-dessus du gobelet, elle lance la balle et, prise d’un réflexe de jonglage, la rattrape juste avant qu’elle y entre. Elle salue comme si de rien n’était. Le maître de piste incline le gobelet vers la salle. Elle suit d’abord son geste des yeux, découvre sa propre main fermée et l’ouvre après un silence. Chacun voit alors où se trouve la balle. Convaincue qu’il lui faut un numéro plus brillant, elle sort une seconde balle de sa poche. Les lancers alternés s’enchaînent à hauteur de poitrine. Lorsque la dernière balle redescend au-dessus du gobelet, elle la rattrape de nouveau. Le maître de piste se surprend à applaudir. La jongleuse se redresse pour le remercier, une balle dans chaque main. Du regard, elle revient au gobelet, toujours vide. La prouesse qu’elle vient de réussir l’a ramenée au même point.
@@ -46,7 +52,7 @@ Pour le dernier essai, elle tend au maître de piste la seconde balle, qu’il m
 
 J’emprunte à la lithographie de Toulouse-Lautrec les lignes courbes de la piste et l’inclinaison du buste. À chaque rattrapage, la jongleuse se penche vers la cible en gardant les pieds au sol. La photographie de Popov m’inspire la pose initiale, bras arrondi et pied pointé. La figure retrouve cette pose au moment de saluer trop tôt, si bien que son maintien soigneux devient une manière de faire bonne figure. À partir de la photographie de Grock et de Max van Emden, je différencie les allures par une tenue à carreaux et une veste sombre, puis je fais évoluer le rapport entre les deux interprètes. Celui qui vérifie la réussite découvre qu’il peut aussi y contribuer.
 
-Pour construire le numéro, je commencerais par répéter les lancers, les prises et le passage du gobelet de la table à la main. J’improviserais ensuite deux réactions au premier rattrapage. La jongleuse peut regarder tout de suite sa main ou maintenir son salut jusqu’à ce que le partenaire lui présente le gobelet vide. Je ferais jouer les deux versions devant quelques camarades et leur demanderais à quel instant ils ont compris que la balle avait été rattrapée. Le décalage entre leur découverte et celle de la figure m’aiderait à régler le silence. Je vérifierais de la même façon qu’on voit les deux balles à la fin du jonglage et que l’invitation finale du regard suffit à faire entrer le partenaire dans le jeu. Si une balle échappe réellement à un interprète, il la laisse s’immobiliser, la ramasse et reprend au repère. Le regard vers l’autre donne à cette reprise un sens dans l’action. **Le spectacle fait ainsi du réflexe qui contrarie la jongleuse le point de départ de son jeu avec le partenaire et avec la salle.**
+Pour construire le numéro, je commencerais par répéter les lancers, les prises et le passage du gobelet de la table à la main. J’improviserais ensuite deux réactions au premier rattrapage. La jongleuse peut regarder aussitôt sa main et l’ouvrir ou maintenir son salut jusqu’à ce que le partenaire lui présente le gobelet vide. Je ferais jouer les deux versions devant quelques camarades et leur demanderais à quel instant ils ont compris que la balle avait été rattrapée. Le décalage entre leur découverte et celle de la figure m’aiderait à régler le silence. Je vérifierais de la même façon qu’on voit les deux balles à la fin du jonglage et que l’invitation finale du regard suffit à faire entrer le partenaire dans le jeu. Si une balle échappe réellement à un interprète, il la laisse s’immobiliser, la ramasse et reprend au repère. Le regard vers l’autre donne à cette reprise un sens dans l’action. **Le spectacle fait ainsi du réflexe qui contrarie la jongleuse le point de départ de son jeu avec le partenaire et avec la salle.**
 
 * * *
 

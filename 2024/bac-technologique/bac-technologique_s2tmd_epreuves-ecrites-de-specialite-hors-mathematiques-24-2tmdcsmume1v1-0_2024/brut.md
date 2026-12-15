@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences musicales du 19 juin 2024 dure quatre heures, sans calculatrice ni document. Le relevé musical porte sur Mozart (3 points), le commentaire comparé sur Bessie Smith et Maurice Ravel (6 points), l’analyse de partition sur Camille Saint-Saëns (4 points) et les questions d’histoire de la musique et des arts sur un texte de Lionel Esparza (7 points).
@@ -14,9 +16,13 @@ L’épreuve de culture et sciences musicales du 19 juin 2024 dure quatre heures
 
 Le document de la page 3 présente le **Menuetto** de la *Sérénade no 13* KV 525 de Mozart, en **sol majeur à 3/4**. La première mesure complète suit l’anacrouse initiale. Le deuxième et le troisième système débutent aux mesures 6 et 12. Dans le tableau, do4 désigne le do central.
 
-| Case à compléter | Restitution à partir des passages correspondants |
+| Case à compléter | Restitution d’après la partition du menuet |
 |---|---|
-| Violon I, m. 5 | **Sol5, la5, si5 en trois noires**, par analogie avec les m. 1 et 14. Le violon II a le même dessin dans les trois passages et le violoncelle de la m. 5 reprend la basse de la m. 1. |
+| Violon II, m. 4 | **Sol4 en petite croche d’appoggiature devant fa♯4 en noire**, puis **mi4, ré4, mi4, fa♯4** en quatre croches, à l’octave inférieure du violon I. |
+| Violon I, m. 5 | **Sol5, la5, si5 en trois noires détachées**, par analogie avec les m. 1 et 14. Le violon II a le même dessin dans les trois passages et le violoncelle de la m. 5 reprend la basse de la m. 1. |
+| Violoncelle, m. 6 et 15 | **La3, ré3, sol3** en trois noires détachées. |
+| Violoncelle, m. 7 et 16 | **Mi3, do3, ré3** en trois noires détachées. |
+| Violoncelle, m. 8 et 17 | **Sol2 puis sol3** en deux noires détachées. La basse monte d’une octave pendant le soupir des autres instruments. |
 | Violons I et II, phrasé des m. 10–11 | Une liaison par groupe de six croches dans chaque mesure, suivant le modèle des m. 12–13, dont le violon II conserve les liaisons. |
 | Violon I, m. 12 | **Sol5, fa♯5, mi5, ré5, do♯5, mi5**, en six croches sous une liaison. Le sol est naturel. La ligne reprend celle du violon II à l’octave, comme aux m. 10–11. |
 | Violon I, m. 13 | **Ré5, mi5, fa♯5, sol5, la5, fa♯5**, en six croches sous une liaison, toujours à l’octave du violon II. |
@@ -24,9 +30,9 @@ Le document de la page 3 présente le **Menuetto** de la *Sérénade no 13* KV 5
 | Violon II, m. 16 | **Si4 en croche trillée, la4 et si4 en doubles croches, do5 en noire, la4 en noire**. La liaison va du si4 trillé jusqu’au do5, selon la m. 7. |
 | Violon II, m. 17 | **Si4 en noire**, puis le soupir imprimé, selon la m. 8. |
 
-Le **forte** initial et les points de détaché sur les trois noires du violoncelle à la m. 1 se proposent d’après la reprise imprimée à la m. 14. Le **piano** est indiqué aux deux violons à leur anacrouse au début du second volet, puis à l’alto et au violoncelle à leur entrée à la m. 10. La case de nuance commune avant le retour du forte à la m. 14 et le détail de l’accentuation du violoncelle se déterminent à l’écoute.
+Les deux violons jouent **forte** dès l’anacrouse, l’alto et le violoncelle dès leur entrée à la m. 1. Aux m. 1–5, placer un **point de détaché sur chacune des quinze noires du violoncelle**. Le **piano** est indiqué aux deux violons à leur anacrouse au début du second volet, puis à l’alto et au violoncelle à leur entrée à la m. 10. Les quatre instruments font un **crescendo dès le premier temps de la m. 13** jusqu’au forte de la m. 14.
 
-À la m. 4, le violon I donne une petite note sol devant le fa♯ en noire, puis les quatre croches mi, ré, mi, fa♯. Le violon II se relève en suivant ses attaques séparément dans ce passage sur dominante. Aux m. 6–8 et 15–17, la même phrase des trois parties supérieures se termine sur **l’accord de sol majeur**, précédé de sa dominante septième. Cette cadence donne le point d’arrivée harmonique de la basse. Les notes et durées du violon II à la m. 4 et du violoncelle dans ces deux cadences restent à relever à l’écoute.
+Aux m. 6–8 et 15–17, la même phrase des trois parties supérieures se termine sur **l’accord de sol majeur**, précédé de sa dominante septième. La basse passe de ré3 à sol2 à la résolution, puis joue seule le sol3.
 
 ## Deuxième partie — Commentaire comparé de deux extraits d’œuvres enregistrées
 
@@ -75,7 +81,7 @@ Le premier motif creuse le 3/4 par ses silences et répartit ses attaques entre 
 
 #### Solution
 
-Le **Presto à trois temps** prend un caractère enjoué dès l’introduction. Le piano attaque forte aux m. 1, 3, 4 et 5, avec une mesure entière de silence à la m. 2. À la m. 5, sa dernière attaque, piano, déplace l’attention vers le troisième temps. Aux m. 6–12, le pizzicato du violoncelle et les notes piquées du piano se répondent à distance et laissent le deuxième temps vide. Les silences et la brièveté de l’attaque rendent le jeu rythmique perceptible.
+Le **Presto à trois temps** prend un caractère enjoué dès l’introduction. Le piano attaque forte aux m. 1, 3, 4 et 5, avec une mesure entière de silence à la m. 2. À la m. 5, sa dernière attaque, piano, déplace l’attention vers le troisième temps. Aux m. 6–12, le pizzicato du violoncelle et les notes le plus souvent piquées du piano se répondent à distance et laissent le deuxième temps vide. Les silences et la brièveté de l’attaque rendent le jeu rythmique perceptible.
 
 Les changements de rôle et de timbre entretiennent cette mobilité. Le violon rejoint le violoncelle pizzicato à la m. 14. Aux m. 29–30, les cordes passent à l’archet et prennent en charge le motif que le piano avait lancé. Aux m. 46–51, les traits de croches du piano parcourent plusieurs registres. L’élan marqué forte à la m. 49 retombe au piano à la m. 52. Plus loin, aux m. 162–166, piano et cordes se relaient presque de mesure en mesure avec la cellule de noire, deux croches et noire. **Ces changements rapides d’accent, de nuance, de registre et de timbre donnent à l’écriture son esprit de scherzo.**
 

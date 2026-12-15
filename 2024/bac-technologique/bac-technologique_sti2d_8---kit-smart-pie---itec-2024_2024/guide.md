@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 8 - Kit Smart Pie - ITEC 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 8 - Kit Smart Pie - ITEC 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -17,7 +19,7 @@ Suivre d’abord le trajet de l’énergie dans le DTR2, du stockage à la roue 
 ### Q1
 
 > [!INDICATION]
-> Pour chaque numéro du DTR2, relever le verbe d’action au-dessus du bloc. Chercher dans le DTR1 quel composant accomplit cette action.
+> Pour chaque numéro du DTR2, relever le verbe d’action dans le bloc situé juste au-dessus. Chercher dans le DTR1 quel composant accomplit cette action.
 
 #### Solution
 

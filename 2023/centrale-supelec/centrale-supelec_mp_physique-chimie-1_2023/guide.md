@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **41 questions, 4 heures, calculatrice autorisée.** Les deux parties sont indépendantes. La première demande si une diminution de $1{,}8\,\%$ du rayonnement intercepté par la Terre pourrait être obtenue par des modules placés entre la Terre et le Soleil. Il faut successivement déterminer ce que ferait la lumière, où se placerait un module, s'il y resterait et quelle masse lancer. La seconde prend comme critère le confort des occupants d'une résidence : on ne peut compter comme économie de chauffage une économie obtenue en laissant certains appartements trop froids.
 
-**Parcours conseillé.** Dans la partie I, Q2–Q5, Q10–Q14 et Q18–Q20 s'appuient sur des outils de cours : symétrie sphérique, changement de référentiel, oscillateur, Euler, maille, électrolyse. La stabilité des points triangulaires en Q6 ne doit pas bloquer la suite. Dans la partie II, conserver le résultat de Q25, puis le profil obtenu en Q28 : ils resservent respectivement pour dimensionner l'isolation et la PAC, et pour étudier l'équilibrage. Avec moins de six minutes en moyenne par question, mieux vaut isoler une lecture graphique manquante par un symbole et poursuivre le bilan que deviner une valeur.
+**Parcours conseillé.** Dans la partie I, Q2–Q5, Q10–Q14 et Q18–Q20 s'appuient sur des outils de cours : symétrie sphérique, changement de référentiel, oscillateur, Euler, maille, électrolyse. La stabilité des points triangulaires en Q6 ne doit pas bloquer la suite. Dans la partie II, conserver le résultat de Q25, puis le profil obtenu en Q28 : ils resservent respectivement pour dimensionner l'isolation et la PAC, et pour étudier l'équilibrage. Avec moins de six minutes en moyenne par question, une lecture graphique gagne à être donnée avec la précision permise par les graduations.
 
-Les indications peuvent se lire avant d'ouvrir chaque solution. Certaines courbes et micrographies ne sont pas visibles dans le texte fourni : lorsqu'un calcul supplée au dessin, son résultat est présenté comme une **prévision du modèle**, non comme une mesure sur la figure.
+Les indications peuvent se lire avant d'ouvrir chaque solution.
 
 ## Partie I — Installer un écran solaire dans l'espace ?
 
@@ -52,9 +54,9 @@ Tout plan contenant $O$ et le point d'observation est un plan de symétrie de la
 
 Sur la sphère de rayon $r\ge R$, la normale sortante est $\vec e_r$. La loi de Gauss pour la gravitation donne
 
-$$\oint\vec{\mathcal G}\cdot\mathrm d\vec S=-4\pi G M_{\rm intérieur}.$$
+$$\oint\vec{\mathcal G}\cdot\mathrm d\vec S=-4\pi G M_{\text{intérieur}}.$$
 
-Ici $M_{\rm intérieur}=M$ et l'intégrale vaut $4\pi r^2\mathcal G_r$. Le signe négatif est celui d'une attraction. Pour le potentiel **par unité de masse**, on intègre la relation $\mathrm dV/\mathrm dr=-\mathcal G_r$, depuis l'infini. Finalement,
+Ici $M_{\text{intérieur}}=M$ et l'intégrale vaut $4\pi r^2\mathcal G_r$. Le signe négatif est celui d'une attraction. Pour le potentiel **par unité de masse**, on intègre la relation $\mathrm dV/\mathrm dr=-\mathcal G_r$, depuis l'infini. Finalement,
 
 $$\boxed{\vec{\mathcal G}=-\frac{GM}{r^2}\vec e_r,}$$
 
@@ -86,9 +88,11 @@ On obtient **$\omega=\sqrt{GM/r^3}$**. Dans la suite, c'est le mouvement relatif
 
 #### Solution
 
-Dans le repère en rotation uniforme, un point au repos ne subit pas de force de Coriolis. Il faut en revanche tenir compte de l'accélération d'inertie d'entraînement, dirigée depuis l'axe de rotation vers le point et égale à $\omega^2(x\vec e_x+y\vec e_y)$. Les deux attractions sont dirigées vers les astres, tous deux dans le plan $z=0$. Hors de ce plan, leurs composantes verticales s'ajoutent au lieu de se compenser. **Tout point de Lagrange appartient donc au plan orbital.**
+Dans le repère en rotation uniforme, un point au repos ne subit pas de force de Coriolis. Il faut en revanche tenir compte de la force d'inertie d'entraînement, dirigée vers l'extérieur de l'axe. Par unité de masse, elle vaut $\omega^2(x\vec e_x+y\vec e_y)$. Les deux attractions sont dirigées vers les astres, tous deux dans le plan $z=0$. Hors de ce plan, leurs composantes verticales s'ajoutent au lieu de se compenser. **Tout point de Lagrange appartient donc au plan orbital.**
 
-Les vecteurs reliant les astres au point $L$ ont pour composantes horizontales $(x-(1-a)D,y)$ depuis la Terre et $(x+aD,y)$ depuis le Soleil. Appelons $d_T$ et $d_S$ leurs normes. Le champ d'une masse $m_0$, à la position relative $\vec r$, est $-Gm_0\vec r/\|\vec r\|^3$. En projetant l'équilibre et en utilisant $\omega^2/(GM)=1/D^3$, on trouve
+Les vecteurs reliant les astres au point $L$ ont pour composantes horizontales $(x-(1-a)D,y)$ depuis la Terre et $(x+aD,y)$ depuis le Soleil.
+
+Appelons $d_T$ et $d_S$ leurs normes. Le champ d'une masse $m_0$, à la position relative $\vec r$, est $-Gm_0\vec r/\|\vec r\|^3$. En projetant l'équilibre et en utilisant $\omega^2/(GM)=1/D^3$, on trouve
 
 $$
 \begin{aligned}
@@ -122,7 +126,13 @@ Les points recherchés annulent le gradient de l'énergie potentielle effective.
 
 Hors de l'axe, soustraire de la première équation de Q4 la seconde multipliée par $x/y$ laisse un terme proportionnel à $d_T^{-3}-d_S^{-3}$. Les distances sont égales, puis la seconde équation donne leur valeur $D$. Les points forment des triangles équilatéraux de base $ST$. Leur abscisse est celle du milieu de $ST$, soit $(1/2-a)D$.
 
-**Placement sur A**, en unités de $D$, avec le Soleil à $-0{,}1$ et la Terre à $0{,}9$ : sur l'axe placer $L_3$ à $-1{,}04$, $L_1$ à $0{,}61$, $L_2$ à $1{,}26$ (zéros calculés avec $a=0{,}1$). Placer $L_4$ et $L_5$ à l'abscisse $0{,}40$, aux ordonnées respectives $+0{,}866$ et $-0{,}866$.
+**Placement sur A.** Les cols se situent sur l'axe, de part et d'autre des deux puits du Soleil et de la Terre et entre eux. Pour $a=0{,}1$, les zéros calculés donnent les abscisses $x/D$ suivantes :
+
+| Point | $L_3$ | $L_1$ | $L_2$ |
+|---|---:|---:|---:|
+| $x/D$ | $-1{,}04$ | $0{,}61$ | $1{,}26$ |
+
+Les deux maxima hors de l'axe sont à l'intérieur des courbes fermées de plus haut niveau. Placer $L_4$ et $L_5$ à l'abscisse $0{,}40$, aux ordonnées respectives $+0{,}866$ et $-0{,}866$, en unités de $D$.
 
 **Stabilité.** Les points colinéaires sont des cols du potentiel effectif. Les points triangulaires sont des maxima dans le plan. Pour préciser ce qu'implique cette géométrie en présence de Coriolis, notons $H$ la matrice des dérivées secondes de $-E_p/m$ par rapport à $x,y$. Les équations linéarisées pour un écart $(X,Y)$ sont
 
@@ -133,7 +143,9 @@ $$
 \end{aligned}
 $$
 
-En cherchant des écarts proportionnels à $e^{\lambda t}$, le déterminant donne le polynôme en $\lambda^2$ de terme constant $\det H$ et de coefficient de $\lambda^2$ égal à $4\omega^2-\operatorname{tr}H$. À un col, $\det H<0$ : une racine en $\lambda^2$ est positive, d'où **instabilité**.
+En cherchant des écarts proportionnels à $e^{\lambda t}$, le déterminant donne le polynôme en $\lambda^2$ de terme constant $\det H$ et de coefficient de $\lambda^2$ égal à $4\omega^2-\operatorname{tr}H$.
+
+À un col, $\det H<0$ : une racine en $\lambda^2$ est positive, d'où **instabilité**.
 
 Au sommet équilatéral, la différentiation des champs de Q4 donne $H_{xx}=3\omega^2/4$, $H_{yy}=9\omega^2/4$ et $H_{xy}=\pm3\sqrt3(1-2a)\omega^2/4$. L'équation devient
 
@@ -190,7 +202,7 @@ Sur la coupe axiale, la force effective s'annule là où la tangente à la courb
 
 $$\varepsilon_{\rm graphe}=D\left[\left(\frac{x}{D}\right)_T-\left(\frac{x}{D}\right)_{L_1}\right].$$
 
-Q8 prévoit un écart d'environ $0{,}010$ sur l'axe réduit. Dans le repère barycentrique, cela situe le maximum à $x/D\simeq0{,}990$. **C'est la valeur à confronter au zoom**, dont ni la courbe ni les graduations ne sont lisibles ici. Une distance se déduirait de la même soustraction si l'origine de la coupe était prise au Soleil.
+Sur la figure 2b, le maximum de gauche est à $x_{L_1}/D\simeq0{,}990$ et le puits terrestre à $x_T/D\simeq1{,}000$. La différence donne **$\varepsilon_{\text{graphe}}\simeq0{,}010D\simeq1{,}5\times10^9\ \mathrm m$**, en accord avec Q8.
 
 *I.C.2) Dynamique des flyers au voisinage de L1*
 
@@ -262,7 +274,7 @@ Le pas employé dans ces formules est sans dimension. Pour des échantillons sé
 
 #### Solution
 
-Pour $N$ points avec la convention de `np.arange(0, tau_f, h)` du document, le pas prévu est `tau_f / N`. Les instants vont de $0$ à $(N-1)h$. On peut les construire par multiplication d'indices entiers, ce qui évite une éventuelle différence de longueur liée aux arrondis flottants.
+Pour $N$ points avec la convention de `np.arange(0, tau_f, h)` du document, le pas à inscrire est `tau_f / N`. Les instants vont de $0$ à $(N-1)h$.
 
 ```python
 import numpy as np
@@ -270,14 +282,11 @@ import numpy as np
 def resol(init, tau_f, N):
     global A, B, C
     h = tau_f / N
-    tau = h * np.arange(N)
-    u = np.zeros(N)
-    v = np.zeros(N)
-    w = np.zeros(N)
-    up = np.zeros(N)
-    vp = np.zeros(N)
-    wp = np.zeros(N)
+    tau = np.arange(0, tau_f, h)
+    u = np.zeros(N); v = np.zeros(N); w = np.zeros(N)
+    up = np.zeros(N); vp = np.zeros(N); wp = np.zeros(N)
     u[0], v[0], w[0], up[0], vp[0], wp[0] = init
+    tau = tau[:N]
 
     p = 4 * np.pi
     k = 4 * np.pi**2
@@ -291,7 +300,7 @@ def resol(init, tau_f, N):
     return tau, u, v, w, up, vp, wp
 ```
 
-Les tableaux séparent les indices $i$ et $i+1$, ce qui impose naturellement une évaluation simultanée des pentes au sens de Q13. Si la borne finale doit figurer parmi les $N$ points, choisir `tau = np.linspace(0, tau_f, N)` et `h = tau_f / (N - 1)` pour $N\ge2$.
+Les tableaux séparent les indices $i$ et $i+1$, ce qui impose naturellement une évaluation simultanée des pentes au sens de Q13. Le découpage `tau[:N]` élimine un éventuel point de trop dû aux arrondis flottants. Si la borne finale doit figurer parmi les $N$ points, choisir `tau = np.linspace(0, tau_f, N)` et `h = tau_f / (N - 1)` pour $N\ge2$.
 
 > [!METHODE]
 > Un test simple consiste à partir de six zéros : l'état doit rester nul. Un départ purement vertical doit laisser $u$ et $v$ nuls. Pour contrôler l'amplitude verticale, comparer à Q11 : Euler explicite peut amplifier artificiellement un oscillateur si l'on intègre longtemps.
@@ -302,7 +311,9 @@ Les tableaux séparent les indices $i$ et $i+1$, ce qui impose naturellement une
 
 #### Solution
 
-Pour savoir si l'éloignement plan est physique, cherchons un mode $(u,v)=(U,V)e^{ks}$, où $s=\omega t=2\pi\tau$. Les deux équations planes deviennent un système homogène :
+La figure 4 montre un départ depuis $L_1$ avec une vitesse non nulle. La coordonnée verticale $\gamma/\varepsilon$ atteint environ $3\times10^{-4}$ puis change de signe. Le flyer s'éloigne surtout dans le plan orbital, vers les $\alpha>0$ et $\beta<0$. À la fin du tracé, $\alpha/\varepsilon\simeq0{,}09$.
+
+Pour expliquer l'éloignement dans le plan, cherchons un mode $(u,v)=(U,V)e^{ks}$, où $s=\omega t=2\pi\tau$. Les deux équations planes deviennent un système homogène :
 
 $$
 \begin{aligned}
@@ -311,24 +322,26 @@ $$
 \end{aligned}
 $$
 
-Une solution non nulle existe lorsque $(k^2-A)(k^2-B)+4k^2=0$. Ce polynôme du second degré en $k^2$ a pour terme constant $AB<0$, puisque $C\simeq4$, $A=1+2C$ et $B=1-C$. Une valeur de $k^2$ est donc positive, l'autre négative. On dispose d'une exponentielle croissante, d'une décroissante et d'une oscillation plane.
+Une solution non nulle existe lorsque $(k^2-A)(k^2-B)+4k^2=0$. Ce polynôme du second degré en $k^2$ a pour terme constant $AB<0$, puisque $C\simeq4$, $A=1+2C$ et $B=1-C$.
 
-**Interprétation de la figure attendue :** un départ générique à petite vitesse peut d'abord rester proche de $L_1$, puis s'en écarter nettement dans le plan, pendant que le mouvement vertical reste borné. Le système n'est pas stable. L'évolution très loin de $L_1$ n'est pas prédite par ces équations linéarisées. La légende de la figure 4 ne permet pas de préciser la direction ni l'amplitude du départ représenté.
+Une valeur de $k^2$ est donc positive, l'autre négative. On dispose d'une exponentielle croissante, d'une décroissante et d'une oscillation plane.
+
+Le départ dans le plan s'explique par l'excitation du mode croissant, alors que le mouvement vertical demeure borné dans le modèle de Q11. La linéarisation décrit le mouvement tant que l'écart à $L_1$ reste petit devant la distance à la Terre.
 
 ### Q16
 > [!INDICATION]
-> Identifier l'unité de l'axe temporel avant de convertir une durée. Une durée de résidence et un temps caractéristique de croissance ne sont pas la même grandeur.
+> La figure donne une trajectoire spatiale. Lequel des trois mouvements a une période connue grâce à Q11 ? Repérer son premier maximum et son retour à zéro.
 
 #### Solution
 
-On repère sur la courbe le moment où l'écart à $L_1$ quitte la petite zone retenue. Par exemple, en variables réduites, la condition de validité suppose $\sqrt{u^2+v^2+w^2}\ll\epsilon$. Si la sortie correspond à $\tau_s$, pour un départ à zéro, on trouve
+Le flyer part de $\gamma=0$ en montant. Selon Q11, $\gamma(t)=\gamma_{\max}\sin(2\pi t/T_z)$. Le maximum positif est atteint à $T_z/4$ et le retour à zéro à $T_z/2$. La trajectoire s'arrête avant le premier minimum vertical, à environ $0{,}8$ fois l'amplitude du côté négatif. On estime la durée au bout du tracé par
 
-$$t_s=\frac{2\pi}{\omega}\tau_s,\qquad \frac{2\pi}{\omega}\simeq3{,}17\times10^7\ \mathrm s.$$
+$$t\simeq\frac{\pi+\arcsin(0{,}8)}{2\pi}\,T_z\simeq0{,}65\,T_z.$$
 
-Faute de courbe et d'abscisse lisibles, **la durée demandée sur la figure ne peut pas être chiffrée directement**. On peut contrôler son échelle dynamique : avec $A\simeq9$ et $B\simeq-3$, l'équation de Q15 devient $k^4-2k^2-27\simeq0$, d'où $k_+\simeq2{,}5$. Un écart porté par ce mode est multiplié par $e$ en **environ 23 jours**.
+La période vaut environ six mois, ce qui donne **environ quatre mois**. Cette estimation correspond à un écart horizontal de l'ordre de $0{,}1\varepsilon$ à la fin de la portion représentée.
 
 > [!PIEGE]
-> Si l'amplitude instable est initialement $d_0$ et si la sortie est fixée à $d_s$, la durée de croissance est approximativement $\ln(d_s/d_0)/(k_+\omega)$. Sans le seuil ni l'amplitude, on ne peut remplacer cette durée par 23 jours.
+> Le temps pour quitter le voisinage dépend de l'écart choisi pour en marquer la sortie. Le temps de multiplication par $e$ du mode instable, $1/(k_+\omega)\simeq23$ jours, donne seulement son échelle de croissance.
 
 *I.C.3) Effet de la pression de radiation*
 
@@ -402,11 +415,17 @@ Supposons les tubes perpendiculaires au support, de hauteur uniforme $H$, avec d
 
 $$\boxed{\rho_{\rm nano}=\phi\,\rho.}$$
 
-Une façon d'obtenir $\phi$ consiste à compter $n$ tubes sur $S_v$, en pondérant les tubes coupés par le bord de l'image. Pour des diamètres à peu près uniformes, la section solide d'un tube est celle d'une couronne, $\pi(d_o^2-d_i^2)/4$. On multiplie par $n$ et on divise par $S_v$. Par exemple, pour un réseau triangulaire de pas $p_t$, l'aire par tube serait $\sqrt3\,p_t^2/2$ et
+Une façon d'obtenir $\phi$ consiste à compter $n$ tubes sur $S_v$, en pondérant les tubes coupés par le bord de l'image. Pour des diamètres à peu près uniformes, la section solide d'un tube est celle d'une couronne, $\pi(d_o^2-d_i^2)/4$. On multiplie par $n$ et on divise par $S_v$.
+
+Pour un réseau triangulaire de pas $p_t$, l'aire par tube serait $\sqrt3\,p_t^2/2$ et
 
 $$\phi=\frac{\pi(d_o^2-d_i^2)}{2\sqrt3\,p_t^2}.$$
 
-Ce dernier choix de réseau est une **hypothèse**, non une lecture de la micrographie. Une mesure directe de la fraction de surface de paroi éviterait cette hypothèse. Puisque la figure 7 n'est pas exploitable ici, le résultat numérique est limité à $\rho_{\rm nano}<\rho$ pour une couche effectivement poreuse.
+La figure 7 indique des diamètres intérieurs de $26$ à $36\ \mathrm{nm}$. On retient $d_i\simeq30\ \mathrm{nm}$. En comparant la largeur des tubes aux barres de $100\ \mathrm{nm}$, on estime $d_o\simeq150\ \mathrm{nm}$.
+
+Pour des tubes jointifs en réseau triangulaire, on prend $p_t\simeq d_o$. Le modèle donne $\phi\simeq0{,}87$ et donc **$\rho_{\rm nano}\simeq3{,}7\times10^3\ \mathrm{kg\,m^{-3}}$**.
+
+L'agencement et le contact des tubes sont des hypothèses de modélisation. Des interstices plus grands réduiraient la fraction solide et la masse volumique apparente.
 
 ### Q22
 > [!INDICATION]
@@ -422,7 +441,7 @@ En réalité, la masse intégrée aux tubes est $\rho_{\rm nano}SH$, où $H$ doi
 
 $$\boxed{\theta=\frac{\rho\phi SH}{m_{\max}}=\frac{\phi H}{m_{\max}/(\rho S)}\simeq\frac{\phi H}{3{,}50\ \mathrm{\mu m}}.}$$
 
-La quantité $\phi H$ est l'épaisseur **compacte équivalente** déposée : c'est elle, et non la hauteur des tubes vides, qu'il faut comparer à $3{,}50\ \mathrm{\mu m}$. On ne peut fixer $\theta$ sans les mesures de la figure 7. On attend au plus 1 ; un écart par défaut est compatible avec une partie du courant employée ailleurs ou avec de l'oxyde formé mais dissous.
+La figure 7 indique $H\simeq3{,}5\ \mathrm{\mu m}$. Avec la fraction solide de Q21, l'épaisseur **compacte équivalente** $\phi H$ vaut environ $3{,}0\ \mathrm{\mu m}$ et la masse déposée vaut environ $4{,}1\ \mathrm{mg}$. Le rapport donne **$\theta\simeq0{,}87$**, soit environ $90\,\%$ compte tenu de la géométrie supposée. Une efficacité inférieure à l'unité est compatible avec des réactions concurrentes ou la dissolution d'une partie de l'oxyde.
 
 **I.E – Coût de la mise en orbite des flyers**
 
@@ -445,15 +464,13 @@ En revanche, à surface donnée, la même force communique une accélération d'
 
 #### Solution
 
-Il faut retenir la courbe de réflexion $3{,}2\,\%$ et celle de masse surfacique $5\ \mathrm{g\,m^{-2}}$ : l'unité des courbes donnée par la légende est celle à utiliser, la ligne de texte du scénario étant incohérente en dimension. Au croisement, si on lit $m_9$, la masse réelle vaut $10^9 m_9\ \mathrm{kg}$. Le lancement à 100 dollars par kilogramme revient à
+On utilise l'unité de masse surfacique de la légende de la figure 8. L'axe des masses est logarithmique et gradué en milliards de kilogrammes.
 
-$$C_{\rm transport}=10^{11}m_9\ \text{dollars}.$$
+Les courbes $\rho_s=5\ \mathrm{g\,m^{-2}}$ et $R=3{,}2\,\%$ se croisent pour une distance à la Terre d'environ $1{,}7\times10^6\ \mathrm{km}$. On lit une ordonnée légèrement inférieure à 20, soit une masse d'environ $1{,}9\times10^{10}\ \mathrm{kg}$. Au tarif de 100 dollars par kilogramme,
 
-Le croisement lui-même a disparu de l'extraction. Pour obtenir malgré tout une **estimation d'échelle**, considérons un écran centré de petite taille apparente, devant un disque solaire de luminance uniforme. Vu du centre terrestre, l'écran soustrait une fraction d'angle solide de l'ordre de $(A/d^2)/[\pi(R_S/D)^2]$ s'il détourne efficacement la lumière rencontrée. Poser cette fraction égale à $\mu$ donne
+$$\boxed{C_{\rm transport}\simeq1{,}9\times10^{12}\ \text{dollars}.}$$
 
-$$M_{\rm estimée}\simeq\rho_s\mu\pi\left(\frac{dR_S}{D}\right)^2.$$
-
-Sur l'intervalle de distance affiché, $1{,}5$ à $3{,}0$ millions de kilomètres, ce calcul donne une échelle de $1{,}4$ à $5{,}5$ dizaines de milliards de kilogrammes. Le transport seul est donc **de l'ordre de quelques $10^{12}$ dollars**, à comparer aux $96\times10^{12}$ dollars d'une année de PIB mondial. Cet argument de taille apparente néglige les variations de masquage sur le disque terrestre ; il n'identifie pas la distance précise d'équilibre.
+Ce transport seul représente environ **$2\,\%$ du PIB mondial de 2021**. Il resterait à financer la fabrication et le maintien en position.
 
 > [!METHODE]
 > Un contrôle encore plus conservateur consiste à supposer que chaque watt intercepté par les flyers aurait atteint la Terre. Même ainsi, il faut une aire au moins égale à $\mu\pi R_T^2[(D-d)/D]^2$, soit environ $2{,}2\times10^{12}\ \mathrm{m^2}$. À la masse surfacique indiquée, le seul transport dépasse déjà mille milliards de dollars. Aucun prix de fabrication ou de maintien en position n'a été ajouté.
@@ -521,7 +538,12 @@ $$Q_mcT(x)=Q_mcT(x+\mathrm dx)+g[T(x)-T_e]\,\mathrm dx.$$
 
 Développer $T(x+\mathrm dx)$ au premier ordre donne le résultat :
 
-$$\boxed{\frac{\mathrm dT}{\mathrm dx}=-\frac{T-T_e}{\xi},\qquad \xi=Q_mcr.}$$
+$$
+\boxed{\begin{aligned}
+\frac{\mathrm dT}{\mathrm dx}&=-\frac{T-T_e}{\xi},\\
+\xi&=Q_mcr.
+\end{aligned}}
+$$
 
 Le signe est cohérent : de l'eau plus chaude que l'extérieur refroidit en avançant. L'unité de $Q_mc$ est $\mathrm{W\,K^{-1}}$, celle de $r$ est $\mathrm{K\,m\,W^{-1}}$ ; $\xi$ est donc une longueur, et non un temps de refroidissement.
 
@@ -563,7 +585,9 @@ Avec $\kappa=r_2/(r_1+r_2)$, Q28 et Q29 donnent $T_i(x)-T_e=\kappa(T_0-T_e)e^{-x
 
 $$T_0=T_e+\frac{T_{\min}-T_e}{\kappa}e^{L/\xi}.$$
 
-Les données donnent $r=1{,}37\ \mathrm{K\,m\,W^{-1}}$, $\kappa\simeq0{,}234$ et $\xi=1{,}0\times4\,180\times1{,}37\ \mathrm m\simeq5\,727\ \mathrm m$. L'exposant $L/\xi$ vaut environ $0{,}349$. Il faut donc chauffer l'eau à **$79{,}9\,^\circ\mathrm C$ à l'entrée**. Elle est encore à $58{,}4\,^\circ\mathrm C$ à la sortie, ce qui donne bien un dernier logement à $19\,^\circ\mathrm C$.
+Les données donnent $r=1{,}37\ \mathrm{K\,m\,W^{-1}}$, $\kappa\simeq0{,}234$ et $\xi=1{,}0\times4\,180\times1{,}37\ \mathrm m\simeq5\,727\ \mathrm m$. L'exposant $L/\xi$ vaut environ $0{,}349$.
+
+Il faut donc chauffer l'eau à **$79{,}85\,^\circ\mathrm C$ à l'entrée**. Elle est encore à $58{,}4\,^\circ\mathrm C$ à la sortie, ce qui donne bien un dernier logement à $19\,^\circ\mathrm C$.
 
 Ce réglage a un coût : le premier logement est à $T_e+(T_{\min}-T_e)e^{L/\xi}\simeq24{,}0\,^\circ\mathrm C$. C'est cette surchauffe des premiers logements que les questions suivantes cherchent à réduire.
 
@@ -579,12 +603,12 @@ $$P_{\rm eq}=\frac{L}{r_2}(T_{\min}-T_e)=75{,}0\ \mathrm{kW}.$$
 
 Dans le réseau en série, le dernier logement est à $T_{\min}$. On peut donc réécrire le profil de Q30 sous la forme $T_i(x)-T_e=(T_{\min}-T_e)e^{(L-x)/\xi}$. L'intégration de ce profil donne
 
-$$P_{\rm série}=\frac{\xi}{r_2}(T_{\min}-T_e)(e^{L/\xi}-1).$$
+$$P_{\text{série}}=\frac{\xi}{r_2}(T_{\min}-T_e)(e^{L/\xi}-1).$$
 
-On trouve $89{,}8\ \mathrm{kW}$. Le rapport $P_{\rm série}/P_{\rm eq}$ vaut $(e^{L/\xi}-1)/(L/\xi)\simeq1{,}197$ : **le surcoût vaut donc $19{,}7\,\%$ du besoin équilibré**. Le même rapport vaut pour les énergies à durée identique.
+On trouve $89{,}8\ \mathrm{kW}$. Le rapport $P_{\text{série}}/P_{\rm eq}$ vaut $(e^{L/\xi}-1)/(L/\xi)\simeq1{,}197$ : **le surcoût vaut donc $19{,}7\,\%$ du besoin équilibré**. Le même rapport vaut pour les énergies à durée identique.
 
 > [!PIEGE]
-> Si l'on demandait l'économie permise par un équilibrage parfait, rapportée cette fois à la consommation initiale, le dénominateur serait $P_{\rm série}$. Les deux pourcentages ne sont pas interchangeables.
+> Si l'on demandait l'économie permise par un équilibrage parfait, rapportée cette fois à la consommation initiale, le dénominateur serait $P_{\text{série}}$. Les deux pourcentages ne sont pas interchangeables.
 
 ### Q32
 > [!INDICATION]
@@ -615,6 +639,10 @@ Au-delà de $J$, le débit de la conduite principale est à nouveau $Q_m$ ; on a
 
 #### Solution
 
+La figure 14 compare les fractions de débit dérivé 0, 0,4, 0,5 et 0,6. Pour $q=0{,}6$, la température juste avant $J$ tombe à environ $18\,^\circ\mathrm C$.
+
+Avec $q=0{,}5$, elle atteint tout juste $19\,^\circ\mathrm C$ et le dernier logement reste à environ $19{,}2\,^\circ\mathrm C$. Avec $q=0{,}4$, le refroidissement de l'eau au retour est plus marqué, ce qui augmente les pertes totales à température d'entrée fixée. On retient **$Q_{m,2}=0{,}50\ \mathrm{kg\,s^{-1}}$**.
+
 Les températures décroissent sur chaque tronçon et remontent au mélangeur. Il suffit donc d'examiner le logement juste avant $J$ et celui en $L$. Posons $q=Q_{m,2}/Q_m$ et $b=L/(2\xi)\simeq0{,}175$. Notons $E_b=e^{-b}$. En unités de $\kappa(T_0-T_e)$, les deux écarts de température intérieure à l'extérieur sont respectivement
 
 $$
@@ -624,15 +652,17 @@ g(q)&=E_b[(1-q)p(q)+q] &&\text{à la fin du second}.
 \end{aligned}
 $$
 
-Lorsque $q$ augmente, $p$ diminue : le faible débit dans le premier tronçon laisse davantage refroidir l'eau. Au contraire, $g$ augmente. En effet, avec $z=b/(1-q)>0$, la dérivée du crochet de $g$ vaut $1-(1+z)e^{-z}>0$. À $T_0$ fixé, ce retour plus chaud correspond à moins de chaleur soutirée à la chaudière.
+Lorsque $q$ augmente, $p$ diminue : le faible débit dans le premier tronçon laisse davantage refroidir l'eau.
+
+Au contraire, $g$ augmente. En effet, avec $z=b/(1-q)>0$, la dérivée du crochet de $g$ vaut $1-(1+z)e^{-z}>0$. À $T_0$ fixé, ce retour plus chaud correspond à moins de chaleur soutirée à la chaudière.
 
 Conservons le réglage de Q30. Le seuil de confort en unités réduites est $E_b^2$ : c'était la valeur en $L$ sans dérivation. Le second tronçon satisfait toujours cette contrainte, tandis que $p(q)\ge E_b^2$ exige $q\le1/2$. Le choix économe limite est **$Q_{m,2}=0{,}50\ \mathrm{kg\,s^{-1}}$** ; parmi des essais discrets, on retiendrait le plus grand débit admissible.
 
-Si le but est de régler **aussi** la chaudière au plus bas, c'est le plus petit des deux écarts $p,g$ qu'il faut maximiser à $T_0$ donné. L'un décroît, l'autre croît : leur intersection réalise ce compromis. La résolution de $p(q)=g(q)$ donne **$q\simeq0{,}48$**. Les deux raisonnements préconisent une dérivation proche de la moitié du débit. Les valeurs testées dans la légende de la figure 14 ne sont pas récupérées : on ne peut attribuer une valeur précise à l'une de ses courbes.
+Si le but est de régler **aussi** la chaudière au plus bas, c'est le plus petit des deux écarts $p,g$ qu'il faut maximiser à $T_0$ donné. L'un décroît, l'autre croît : leur intersection réalise ce compromis. La résolution de $p(q)=g(q)$ donne **$q\simeq0{,}48$**. Les deux raisonnements préconisent une dérivation proche de la moitié du débit.
 
 ### Q34
 > [!INDICATION]
-> Comparer des puissances à confort prescrit. Si l'on dispose de la figure, l'aire pertinente est celle comprise entre $T_i(x)$ et $T_e$, pas celle comprise entre $T_i(x)$ et zéro degré Celsius.
+> Comparer des puissances à confort prescrit. Sur la figure 14, mesurer les aires à partir de la référence $T_e=7\,^\circ\mathrm C$. Traiter séparément les deux tronçons de part et d'autre de $J$.
 
 #### Solution
 
@@ -648,9 +678,13 @@ $$
 \end{aligned}
 $$
 
-Avec $E_b\simeq0{,}840$, **l'économie est d'environ $3{,}7\,\%$**. Les derniers logements ne sont pas sacrifiés pour l'obtenir.
+Avec $E_b\simeq0{,}840$, **l'économie pour l'essai retenu est d'environ $3{,}7\,\%$**.
 
-Si, pour chaque $q$, on réduit $T_0$ jusqu'à ce que le plus froid soit exactement à $19\,^\circ\mathrm C$, l'écart de départ est proportionnel à $1/\min(p,g)$. Il faut alors comparer $(1-g)/\min(p,g)$ à sa valeur pour $q=0$. Au réglage $q\simeq0{,}48$ qui égalise les minima, on obtient un gain d'environ **$4{,}7\,\%$**. Ces résultats calculés indiquent l'échelle du gain ; une estimation propre à l'essai retenu sur la figure 14 demanderait son débit ou le tracé de ses températures.
+Une estimation graphique le confirme. En approximant l'aire sur chaque tronçon par un trapèze, on obtient environ $2{,}9\times10^4\ \mathrm{K\,m}$ pour $q=0$ et $2{,}8\times10^4\ \mathrm{K\,m}$ pour $q=0{,}5$, soit un gain de l'ordre de $3$ à $4\,\%$.
+
+Si, pour chaque $q$, on réduit $T_0$ jusqu'à ce que le plus froid soit exactement à $19\,^\circ\mathrm C$, l'écart de départ est proportionnel à $1/\min(p,g)$. Il faut alors comparer $(1-g)/\min(p,g)$ à sa valeur pour $q=0$.
+
+Au réglage $q\simeq0{,}48$ qui égalise les minima, on obtient un gain d'environ **$4{,}7\,\%$**.
 
 **II.C – Actions à moyen terme**
 
@@ -692,7 +726,9 @@ Notons $Q_h>0$ la chaleur **livrée** à la source chaude et $Q_f>0$ la chaleur 
 
 $$\mathrm{COP}_{\rm rev}=\frac{Q_h}{W}=\frac{T_h}{T_h-T_f}.$$
 
-Ici $T_h=343{,}15\ \mathrm K$ et $T_f=280{,}15\ \mathrm K$. Le résultat est **$5{,}45$**. Cherchons maintenant la bonne ligne de la figure D : extérieur à $+7\,^\circ\mathrm C$, eau en sortie à $70\,^\circ\mathrm C$. On y trouve **$1{,}76$ en priorité COP et $1{,}80$ en priorité puissance**, bien en dessous de la limite réversible.
+Ici $T_h=343{,}15\ \mathrm K$ et $T_f=280{,}15\ \mathrm K$. Le résultat est **$5{,}45$**.
+
+Cherchons maintenant la bonne ligne de la figure D : extérieur à $+7\,^\circ\mathrm C$, eau en sortie à $70\,^\circ\mathrm C$. On y trouve **$1{,}76$ en priorité COP et $1{,}80$ en priorité puissance**, bien en dessous de la limite réversible.
 
 > [!PIEGE]
 > La différence de températures a la même valeur numérique en kelvins et en degrés Celsius ; ce n'est pas vrai du numérateur. Ne pas non plus comparer la borne à un COP de la fiche obtenu pour de l'eau à $35\,^\circ\mathrm C$.
@@ -714,18 +750,27 @@ Sur le diagramme $(p,h)$, l'enthalpie est en abscisse et la pression en ordonné
 4. **Détendeur $3\to4$.** Descendre verticalement jusqu'à l'isobare $6\ \mathrm{bar}$. Le point 4 a la même enthalpie que 3 ; il est dans le domaine liquide-vapeur du cycle.
 5. **Évaporateur $4\to1$.** Aller horizontalement vers la droite ; après vaporisation, poursuivre le long de l'isobare dans la zone de surchauffe jusqu'à 1.
 
-Repère de tracé, non à l'échelle :
+La figure C donne les coordonnées approchées suivantes.
+
+| Point | $p$ ($\mathrm{bar}$) | $h$ ($\mathrm{kJ\,kg^{-1}}$) |
+|---|---:|---:|
+| 1 | $6$ | $415$ |
+| 2 | $32$ | $455$ |
+| 3 | $32$ | $310$ |
+| 4 | $6$ | $310$ |
+
+Tracé fléché, hors échelle :
 
 ```text
 p
-^       3 <------------------ 2
-|       |                    /
-|       v                   /   compression de 1 vers 2
-|       4 ---------------> 1
-+---------------------------------> h
+^     3 <----------------------------- 2
+|     |                              /
+|     v                             /
+|     4 -------------------------> 1
++---------------------------------------> h
 ```
 
-Cette construction est utilisable sur le document réponse d'origine. Elle ne donne pas les valeurs d'enthalpie sans le réseau gradué de la figure C. Le R407C étant un mélange, une transformation diphasée à pression constante ne doit pas être tracée en supposant systématiquement la température constante.
+Le R407C étant un mélange, une transformation diphasée à pression constante ne doit pas être tracée en supposant systématiquement la température constante.
 
 ### Q38
 > [!INDICATION]
@@ -739,7 +784,9 @@ $$\boxed{\mathrm{COP}_{\rm cycle}=\frac{h_2-h_3}{h_2-h_1}.}$$
 
 Un contrôle équivalent est $\mathrm{COP}_{\rm cycle}=1+(h_1-h_4)/(h_2-h_1)$, car $h_4=h_3$. On peut prendre les enthalpies en $\mathrm{kJ\,kg^{-1}}$ sans conversion : seules des différences de même unité interviennent.
 
-La figure C ne donne ici aucune graduation lisible pour effectuer l'application numérique du **cycle**. En revanche, le COP **technique** vaut $58{,}70/32{,}60=1{,}80$ en priorité puissance et $45{,}00/25{,}60=1{,}76$ en priorité COP. Le modèle suppose notamment la compression isentropique ; une machine réelle comporte des irréversibilités, des auxiliaires et des pertes de pression. Même le cycle tracé n'est pas réversible dans son ensemble : une détente isenthalpique dans un détendeur n'est pas une détente isentropique fournissant du travail. Son COP n'est donc pas celui de Carnot de Q36.
+D'après les lectures de Q37, le condenseur livre environ $145\ \mathrm{kJ\,kg^{-1}}$ et le compresseur reçoit environ $40\ \mathrm{kJ\,kg^{-1}}$. Le rapport donne **$\mathrm{COP}_{\rm cycle}\simeq3{,}6$**. À $70\,^\circ\mathrm C$ en sortie d'eau, la fiche donne $1{,}80$ en priorité puissance et $1{,}76$ en priorité COP. La compression réelle est irréversible, les auxiliaires consomment de l'électricité et les pertes de charge affectent le cycle. La documentation concerne un écart de température entre l'air extérieur et la sortie d'eau. L'air, l'eau et le frigorigène suivent chacun leur propre évolution de température dans les échangeurs.
+
+Même le cycle tracé n'est pas réversible dans son ensemble : une détente isenthalpique dans un détendeur n'est pas une détente isentropique fournissant du travail. Son COP n'est donc pas celui de Carnot de Q36.
 
 ### Q39
 > [!INDICATION]
@@ -749,9 +796,11 @@ La figure C ne donne ici aucune graduation lisible pour effectuer l'application 
 
 À $70\,^\circ\mathrm C$ en priorité puissance, le condenseur délivre $58{,}70\ \mathrm{kW}$ selon la fiche. Chaque kilogramme de fluide qui le traverse apporte $h_2-h_3$ de chaleur. Si cette différence spécifique est représentative du fonctionnement considéré, le débit total demandé est donc
 
-$$\boxed{D_m=\frac{P_{\rm chaud}}{h_2-h_3}=\frac{58{,}70}{(h_2-h_3)\text{ en }\mathrm{kJ\,kg^{-1}}}\ \mathrm{kg\,s^{-1}}.}$$
+$$\boxed{D_m=\frac{P_{\rm chaud}}{h_2-h_3}.}$$
 
-Un kilowatt vaut un kilojoule par seconde, d'où l'unité obtenue. Pour chiffrer le résultat, il manque la largeur du segment $2\to3$ de la figure C. Le chiffre de $7\,900\ \mathrm{kg\,h^{-1}}$ de la figure D concerne la circulation de l'eau chauffée ; l'eau n'a pas la même variation d'enthalpie par kilogramme que le fluide qui se liquéfie. Enfin, $5{,}5\ \mathrm{kg}\times2$ indique la masse **présente** dans la machine : le frigorigène est recyclé, il n'est pas consommé à chaque passage.
+Un kilowatt vaut un kilojoule par seconde. Avec $h_2-h_3\simeq145\ \mathrm{kJ\,kg^{-1}}$, on trouve **$D_m\simeq0{,}40\ \mathrm{kg\,s^{-1}}$**, soit environ $1{,}5\times10^3\ \mathrm{kg\,h^{-1}}$.
+
+Le débit nominal d'eau chauffée de la fiche vaut $7\,900\ \mathrm{kg\,h^{-1}}$, environ cinq fois plus. L'eau subit une variation d'enthalpie par kilogramme plus faible que le fluide qui se liquéfie. Les $2\times5{,}5\ \mathrm{kg}$ indiquent la masse **présente** dans la machine, où le frigorigène circule en boucle.
 
 ### Q40
 > [!INDICATION]
@@ -776,7 +825,9 @@ Il s'agit d'un **dimensionnement indicatif**. Le besoin de Q25 concerne $-7\,^\c
 
 #### Solution
 
-**Coût.** Pour livrer un MWh thermique, une PAC consomme $1/\mathrm{COP}$ MWh électrique et une chaudière de rendement $\eta_g$ consomme $1/\eta_g$ MWh de gaz. Les coûts variables sont donc $200/\mathrm{COP}$ et $90/\eta_g$ euros. À $70\,^\circ\mathrm C$, en priorité puissance, on obtient environ **111 euros par MWh de chaleur** pour la PAC. Avec un rendement gaz pris égal à un, la chaudière revient à **90 euros**, soit un surcoût d'usage de la PAC d'environ $23\,\%$. Sur $1\,900\ \mathrm{MWh}$ utiles à ces performances constantes, l'écart serait de l'ordre de $40\,000$ euros.
+**Coût.** Pour livrer un MWh thermique, une PAC consomme $1/\mathrm{COP}$ MWh électrique et une chaudière de rendement $\eta_g$ consomme $1/\eta_g$ MWh de gaz. Les coûts variables sont donc $200/\mathrm{COP}$ et $90/\eta_g$ euros.
+
+À $70\,^\circ\mathrm C$, en priorité puissance, on obtient environ **111 euros par MWh de chaleur** pour la PAC. Avec un rendement gaz pris égal à un, la chaudière revient à **90 euros**, soit un surcoût d'usage de la PAC d'environ $23\,\%$. Sur $1\,900\ \mathrm{MWh}$ utiles à ces performances constantes, l'écart serait de l'ordre de $40\,000$ euros.
 
 La condition exacte d'économie est $\mathrm{COP}>(200/90)\eta_g$. Avec le COP nominal de $1{,}80$, cela ne favorise la PAC que pour une chaudière de rendement inférieur à environ $0{,}81$. En pratique, c'est le rapport annuel entre chaleur utile et énergie achetée qu'il faut comparer ; il faut encore financer l'installation.
 

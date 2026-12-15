@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le sujet pose deux questions distinctes : une solution peut-elle s’éloigner arbitrairement de l’origine ? Reste-t-elle à distance constante d’un point ? La première concerne la **bornitude**, la seconde la **géométrie** de la trajectoire. Un mouvement elliptique, par exemple, peut être borné sans être circulaire.
@@ -53,7 +55,9 @@ Ainsi tout point $M(t)$ appartient à **la courbe $kx^2+y^2=2h$**.
 > Former l’équation caractéristique. Pour fixer les coefficients de la solution réelle, évaluer la solution puis sa dérivée en zéro.
 
 #### Solution
-Ici $k=\omega^2$ avec $\omega>0$. Aux deux racines imaginaires pures $\pm i\omega$ de l’équation caractéristique correspondent les solutions réelles $t\mapsto\cos(\omega t)$ et $t\mapsto\sin(\omega t)$. Elles forment une base : leurs couples valeur-dérivée en zéro, $(1,0)$ et $(0,\omega)$, sont indépendants et permettent de réaliser toute condition initiale.
+Ici $k=\omega^2$ avec $\omega>0$. Aux deux racines imaginaires pures $\pm i\omega$ de l’équation caractéristique correspondent les solutions réelles $t\mapsto\cos(\omega t)$ et $t\mapsto\sin(\omega t)$.
+
+Leurs couples valeur-dérivée en zéro, $(1,0)$ et $(0,\omega)$, sont indépendants et permettent de réaliser toute condition initiale. Par unicité du problème de Cauchy, elles forment donc une base de l’espace des solutions.
 
 Écrivons $x(t)=C\cos(\omega t)+D\sin(\omega t)$. Le premier coefficient est $C=x(0)$. Pour le second, il faut dériver : $x'(0)=\omega D$. Par conséquent
 $$\boxed{x(t)=a\cos(\omega t)+\frac b\omega\sin(\omega t)}$$
@@ -133,7 +137,9 @@ On a maintenant $2h=b^2-\omega^2a^2$. La condition $h=0$ équivaut à $(b-\omega
 - Si $b=\omega a$, Q7 donne $x(t)=ae^{\omega t}$. Alors $x'(t)=\omega x(t)$.
 - Si $b=-\omega a$, Q7 donne $x(t)=ae^{-\omega t}$. Alors $x'(t)=-\omega x(t)$.
 
-Réciproquement, ces solutions annulent bien l’énergie. Lorsque $a\ne0$, la variable $x(t)$ parcourt tous les réels strictement du signe de $a$, car l’exponentielle parcourt $]0,+\infty[$. L’image est donc **une demi-droite ouverte** portée par la droite $y=\omega x$ ou la droite $y=-\omega x$. Lorsque $a=0$, la condition d’énergie nulle impose aussi $b=0$ et l’image est réduite à l’origine.
+Réciproquement, ces solutions annulent bien l’énergie. L’exponentielle parcourt $]0,+\infty[$. Ainsi, lorsque $a\ne0$, la variable $x(t)$ parcourt tous les réels strictement du signe de $a$.
+
+L’image est donc **une demi-droite ouverte** portée par la droite $y=\omega x$ ou la droite $y=-\omega x$. Lorsque $a=0$, la condition d’énergie nulle impose aussi $b=0$ et l’image est réduite à l’origine.
 
 > [!PIEGE]
 > Le niveau d’énergie nulle est la réunion de deux droites entières. Un mouvement non nul de ce niveau ne passe jamais par leur point d’intersection.
@@ -145,7 +151,9 @@ Réciproquement, ces solutions annulent bien l’énergie. Lorsque $a\ne0$, la v
 #### Solution
 Dans la solution générale, si $c_+\ne0$, on peut écrire
 $$x(t)=e^{\omega t}\bigl(c_++c_-e^{-2\omega t}\bigr).$$
-En $+\infty$, le facteur entre parenthèses tend vers un réel non nul ; $|x(t)|$ tend donc vers l’infini. Une trajectoire bornée impose $c_+=0$. Le terme restant $c_-e^{-\omega t}$ diverge à son tour en module en $-\infty$, sauf si $c_-=0$. Ces conditions sont suffisantes car elles donnent $x=x'=0$. **La seule trajectoire bornée est le point origine.**
+En $+\infty$, le facteur entre parenthèses tend vers un réel non nul ; $|x(t)|$ tend donc vers l’infini. Une trajectoire bornée impose $c_+=0$.
+
+Le terme restant $c_-e^{-\omega t}$ diverge à son tour en module en $-\infty$, sauf si $c_-=0$. Ces conditions sont suffisantes car elles donnent $x=x'=0$. **La seule trajectoire bornée est le point origine.**
 
 ## Partie II — Étude des trajectoires de systèmes linéaires
 
@@ -164,7 +172,7 @@ $$
 =\begin{pmatrix}0&1\\-\omega^2&-2\alpha\end{pmatrix}
 \begin{pmatrix}x\\y\end{pmatrix}.
 $$
-Inversement, si la colonne de coordonnées $x,y$ est solution, $x'=y$ est dérivable puisque $y$ l’est ; ainsi $x''=y'$. La seconde ligne est donc exactement l’équation du second ordre pour $x$. Cela établit **l’équivalence**, et non seulement le passage de l’équation au système.
+Inversement, si la colonne de coordonnées $x,y$ est solution, $x'=y$ est dérivable puisque $y$ l’est. Ainsi $x''=y'$. La seconde ligne est donc exactement l’équation du second ordre pour $x$. Cela établit **l’équivalence**, et non seulement le passage de l’équation au système.
 
 ### Q11
 > [!INDICATION]
@@ -193,7 +201,9 @@ Les fonctions $S_\pm:t\mapsto e^{\lambda_\pm t}V_\pm$ vérifient $S_\pm'=AS_\pm$
 
 Sur $\mathbb R_+$, chaque exponentielle est au plus égale à 1. Toute combinaison des deux solutions est bornée et tend vers zéro en $+\infty$. En particulier, $x$ et $x'$ ont ces propriétés. Sur $\mathbb R$, examinons déjà la première coordonnée :
 $$x(t)=e^{\lambda_-t}\bigl(c_-+c_+e^{(\lambda_+-\lambda_-)t}\bigr).$$
-En $-\infty$, le facteur entre parenthèses tend vers $c_-$ car $\lambda_+-\lambda_->0$. Si $c_-\ne0$, le module de $x$ diverge. Si $c_-=0$ mais $c_+\ne0$, il reste une exponentielle de taux $\lambda_+<0$, également non bornée en $-\infty$. **Seule la solution nulle reste bornée sur tout $\mathbb R$.**
+En $-\infty$, le facteur entre parenthèses tend vers $c_-$ car $\lambda_+-\lambda_->0$. Si $c_-\ne0$, le module de $x$ diverge.
+
+Si seul $c_+$ est non nul, il reste une exponentielle de taux $\lambda_+<0$, également non bornée en $-\infty$. **Seule la solution nulle reste bornée sur tout $\mathbb R$.**
 
 > [!METHODE]
 > Pour montrer que des fonctions solutions forment une base, il suffit ici de tester leurs valeurs à un instant fixé. L’unicité du problème de Cauchy permet de revenir des vecteurs aux fonctions.
@@ -207,7 +217,9 @@ En $-\infty$, le facteur entre parenthèses tend vers $c_-$ car $\lambda_+-\lamb
 > Chercher le plus petit sous-espace contenant $X_0$ et vérifier directement sa stabilité.
 
 #### Solution
-Comme $X_0$ est propre, il est non nul et vérifie $AX_0=\lambda X_0$. Pour tout multiple $cX_0$, son image par $A$ est encore un multiple de $X_0$. La droite $\operatorname{Vect}(X_0)$ est donc stable. Le résultat admis dans l’énoncé assure que la trajectoire issue de $X_0$ reste dans cette droite. Pour chaque temps $t$, il existe ainsi un unique réel $a(t)$ tel que **$X(t)=a(t)X_0$**.
+Comme $X_0$ est propre, il est non nul et vérifie $AX_0=\lambda X_0$. Pour tout multiple $cX_0$, son image par $A$ est encore un multiple de $X_0$. La droite $\operatorname{Vect}(X_0)$ est donc stable.
+
+Le résultat admis dans l’énoncé assure que la trajectoire issue de $X_0$ reste dans cette droite. Pour chaque temps $t$, il existe ainsi un unique réel $a(t)$ tel que **$X(t)=a(t)X_0$**.
 
 ### Q14
 > [!INDICATION]
@@ -224,7 +236,9 @@ $$\boxed{X(t)=e^{\lambda t}X_0}$$
 > L’hypothèse vaut pour toutes les conditions initiales : en choisir une qui isole la valeur propre réelle à tester.
 
 #### Solution
-Soit $\lambda$ une valeur propre réelle de la matrice réelle $A$. On peut prendre un vecteur propre réel $X_0\ne0$. Pour cette condition initiale, la norme vaut $e^{\lambda t}\|X_0\|$ par Q14. Elle n’est pas bornée si $\lambda>0$ (prendre $t\to+\infty$), ni si $\lambda<0$ (prendre $t\to-\infty$). Toute valeur propre réelle doit donc être nulle.
+Soit $\lambda$ une valeur propre réelle de la matrice réelle $A$. On peut prendre un vecteur propre réel $X_0\ne0$. Pour cette condition initiale, la norme vaut $e^{\lambda t}\|X_0\|$ par Q14.
+
+Si $\lambda>0$, elle diverge lorsque $t\to+\infty$. Si $\lambda<0$, elle diverge lorsque $t\to-\infty$. Toute valeur propre réelle doit donc être nulle.
 
 > [!PIEGE]
 > « La seule valeur propre réelle possible est $0$ » ne signifie pas que $0$ est valeur propre. La matrice peut ne pas avoir de valeur propre réelle.
@@ -254,10 +268,10 @@ AX&=aAX_0.
 $$
 L’égalité des premières coordonnées impose $a'=0$. Avec $a(0)=1$, on obtient $a(t)=1$. L’égalité des secondes coordonnées donne $b'=a$, donc $b(t)=t$ puisque $b(0)=0$. Finalement
 $$\boxed{X(t)=X_0+tAX_0}$$
-Le vecteur vitesse est constant et non nul. Lorsque $t$ parcourt $\mathbb R$, l’image est **la droite affine entière de point $X_0$ et de direction $AX_0$**. Elle ne passe pas par l’origine, d’après Q16, et elle n’est pas bornée.
+Le vecteur vitesse est constant et non nul. Sur $\mathbb R$, l’image est **la droite affine entière de point $X_0$ et de direction $AX_0$**. Elle ne passe pas par l’origine, d’après Q16, et elle n’est pas bornée.
 
 > [!METHODE]
-> L’absence de valeur propre réelle non nulle ne suffit pas à garantir la bornitude : dans le plan de cette question, l’action de $A$ envoie $X_0$ sur $AX_0$, puis $AX_0$ sur zéro. Le déplacement qui en résulte est linéaire en temps.
+> L’absence de valeur propre réelle non nulle ne suffit pas à garantir la bornitude. Dans le plan de cette question, la matrice envoie $X_0$ sur $AX_0$ et annule ce dernier vecteur. Le déplacement qui en résulte est linéaire en temps.
 
 ### II.C — Étude de certaines trajectoires pseudo-périodiques
 
@@ -308,7 +322,7 @@ a'&=-\mu^2 b,\\
 b'&=a+2\sigma b.
 \end{aligned}
 $$
-Comme $a$ et $b$ sont de classe $\mathcal C^1$, ces relations montrent que leurs deux dérivées sont elles-mêmes de classe $\mathcal C^1$. **Les fonctions sont donc de classe $\mathcal C^2$.**
+Comme les deux fonctions sont de classe $\mathcal C^1$, ces relations montrent que leurs deux dérivées sont elles-mêmes de classe $\mathcal C^1$. **Les fonctions sont donc de classe $\mathcal C^2$.**
 
 La décomposition de $X(0)=X_0$ donne $(a(0),b(0))=(1,0)$. La première équation entraîne alors $a'(0)=0$. On peut maintenant dériver :
 $$
@@ -347,7 +361,9 @@ Si $\sigma=0$, la quantité entre parenthèses est bornée par l’inégalité t
 
 Si $\sigma\ne0$, une croissance du facteur exponentiel doit encore être distinguée d’une éventuelle compensation par les autres termes. Prenons $t_m=2\pi m/|\nu|$ avec $m$ entier. Alors
 $$X(t_m)=e^{\sigma t_m}X_0.$$
-Si $\sigma>0$, on prend $m\to+\infty$ ; si $\sigma<0$, on prend $m\to-\infty$. Dans les deux cas, la norme tend vers l’infini car $X_0\ne0$. Puisque $\mu>0$, la condition $\sigma=0$ équivaut à $\cos\varphi=0$. **C’est la condition nécessaire et suffisante cherchée.**
+Si $\sigma>0$, on prend $m\to+\infty$. Si $\sigma<0$, on prend $m\to-\infty$. Dans les deux cas, la norme tend vers l’infini car $X_0\ne0$.
+
+Puisque $\mu>0$, la condition $\sigma=0$ équivaut à $\cos\varphi=0$. **C’est la condition nécessaire et suffisante cherchée.**
 
 ### Q23
 > [!INDICATION]
@@ -418,7 +434,7 @@ On appellera sphérique une trajectoire contenue dans une sphère, éventuelleme
 > Quelle est la taille du produit $X^\top AY$ ? Appliquer la règle de transposition d’un produit.
 
 #### Solution
-Le produit d’une ligne de longueur $n$, d’une matrice carrée d’ordre $n$ et d’une colonne de hauteur $n$ est une matrice de taille $1\times1$. Elle coïncide avec sa transposée. Or
+Les trois facteurs ont pour tailles $1\times n$, $n\times n$ et $n\times1$. Leur produit est une matrice de taille $1\times1$. Elle coïncide avec sa transposée. Or
 $$(X^\top AY)^\top=Y^\top A^\top X.$$
 On obtient donc **$X^\top AY=Y^\top A^\top X$**. Il n’y a aucune hypothèse de symétrie sur $A$ à ce stade.
 
@@ -486,7 +502,7 @@ On a exhibé un centre et un rayon. Il n’est pas nécessaire que la trajectoir
 > Pour appliquer la partie II, chercher un majorant de la distance à l’origine à partir du centre et du rayon de chaque trajectoire.
 
 #### Solution
-Pour une condition initiale donnée, l’hypothèse fournit $Z$ et $r$ tels que $\|X(t)-Z\|=r$ pour tout $t$. L’inégalité triangulaire appliquée à $X(t)=(X(t)-Z)+Z$ donne
+Pour une condition initiale donnée, l’hypothèse fournit un centre $Z$ et un rayon $r$. On a donc $\|X(t)-Z\|=r$ pour tout $t$. L’inégalité triangulaire appliquée à $X(t)=(X(t)-Z)+Z$ donne
 $$\|X(t)\|\le r+\|Z\|.$$
 Ce majorant ne dépend pas du temps. Comme l’argument vaut pour chaque condition initiale, on peut appliquer Q15 : **aucune valeur propre réelle non nulle n’est possible**. Le majorant, lui, n’a pas à être commun à toutes les conditions initiales.
 
@@ -517,7 +533,9 @@ Or $\ker(A^2)=\mathbb R^2$ puisque $A^2=0$. La matrice $A$ annulerait donc tout 
 > Calculer le carré dans une base propre complexe : quelle particularité a la matrice obtenue ?
 
 #### Solution
-Un polynôme réel de degré 2 non scindé sur $\mathbb R$ a deux racines non réelles conjuguées. Elles sont distinctes, donc la matrice $A$ possède une base propre sur $\mathbb C$. De plus toutes les trajectoires sont bornées sur $\mathbb R$. La proposition 1 de l’énoncé impose une partie réelle nulle à chacune des racines ; elles s’écrivent $i\mu$ et $-i\mu$, où l’on choisit $\mu>0$.
+Un polynôme réel de degré 2 non scindé sur $\mathbb R$ a deux racines non réelles conjuguées. Elles sont distinctes, donc la matrice $A$ possède une base propre sur $\mathbb C$.
+
+De plus toutes les trajectoires sont bornées sur $\mathbb R$. La proposition 1 de l’énoncé impose une partie réelle nulle à chacune des racines ; elles s’écrivent $i\mu$ et $-i\mu$, où l’on choisit $\mu>0$.
 
 La matrice diagonale dans la base propre est
 $$D=\begin{pmatrix}i\mu&0\\0&-i\mu\end{pmatrix}.$$
@@ -538,7 +556,9 @@ Une translation du temps de $\pi/\mu$ change simultanément le signe des deux co
 
 L’hypothèse de sphéricité donne un cercle de centre $Z$, **pas nécessairement supposé nul**. Les points $X(t)$ et $-X(t)$ ayant même distance à $Z$, on a
 $$\|X(t)-Z\|^2=\|X(t)+Z\|^2.$$
-En développant, on obtient $\langle X(t),Z\rangle=0$ pour tout $t$. À l’instant zéro, cela rend $Z$ orthogonal à $U$. À l’instant $\pi/(2\mu)$, cela rend $Z$ orthogonal à $V/\mu$. Ces deux directions engendrent $\mathbb R^2$ : le centre est donc l’origine. On peut appliquer le critère de Q26 (proposition 2), qui donne en particulier
+En développant, on obtient $\langle X(t),Z\rangle=0$ à tout instant. À l’instant zéro, cela rend $Z$ orthogonal à $U$. À l’instant $\pi/(2\mu)$, cela rend $Z$ orthogonal à $V/\mu$.
+
+Ces deux directions engendrent $\mathbb R^2$ : le centre est donc l’origine. On peut appliquer le critère de Q26 (proposition 2), qui donne en particulier
 $$\boxed{\langle X_0,AX_0\rangle=0}$$
 
 > [!METHODE]
@@ -580,7 +600,11 @@ Chaque coefficient est l’opposé de son symétrique par rapport à la diagonal
 #### Solution
 Si $y=0$, les deux membres sont nuls. Si $y\ne0$ et $z=\lambda y$, alors $y\wedge z=0$ et les deux termes du membre de droite se compensent. L’identité est donc vraie dans le cas lié.
 
-Dans le cas libre, choisissons $e_2$ unitaire porté par $y$, puis $e_3$ unitaire orthogonal à $e_2$ dans le plan de $y,z$. Avec $e_1=e_2\wedge e_3$, la base $(e_1,e_2,e_3)$ est orthonormée directe. Écrivons $y=y_2e_2$ et $z=z_2e_2+z_3e_3$. Il vient $y\wedge z=y_2z_3e_1$. En notant $x_j$ les coordonnées de $x$, on en déduit
+Dans le cas libre, choisissons $e_2$ unitaire porté par $y$. Dans le plan de $y,z$, choisissons $e_3$ unitaire et orthogonal à $e_2$.
+
+Avec $e_1=e_2\wedge e_3$, la base $(e_1,e_2,e_3)$ est orthonormée directe.
+
+Écrivons $y=y_2e_2$ et $z=z_2e_2+z_3e_3$. Il vient $y\wedge z=y_2z_3e_1$. En notant $x_j$ les coordonnées de $x$, on en déduit
 $$x\wedge(y\wedge z)=y_2z_3(x_3e_2-x_2e_3).$$
 De l’autre côté, le produit scalaire se lit en coordonnées orthonormées :
 $$
@@ -599,8 +623,8 @@ Les deux expressions coïncident, ce qui prouve **la formule du double produit v
 #### Solution
 Le vecteur $\omega$ ne dépendant pas du temps, la dérivée cherchée est $\langle X'(t),\omega\rangle$. D’après l’équation de $X$,
 $$\langle X',\omega\rangle=\langle\omega\wedge X,\omega\rangle+\langle X,\omega\rangle\langle v,\omega\rangle.$$
-Le produit vectoriel est orthogonal à son premier facteur, et $v\perp\omega$ par hypothèse. Les deux termes sont donc nuls. Il en résulte l’invariant
-$$\boxed{\langle X(t),\omega\rangle=K,\qquad K=\langle X(0),\omega\rangle}$$
+Le produit vectoriel est orthogonal à son premier facteur, et $v\perp\omega$ par hypothèse. Les deux termes sont donc nuls. En posant $K=\langle X(0),\omega\rangle$, on obtient l’invariant
+$$\boxed{\langle X(t),\omega\rangle=K}$$
 
 **Lecture géométrique.** La trajectoire est contenue dans le plan affine d’équation $\langle x,\omega\rangle=K$. Cette information seule ne la rend pas sphérique, mais elle permet de choisir un centre dans ce plan.
 
@@ -676,4 +700,4 @@ Or $\alpha\|\omega\|^2=K$. La distance au carré au point $a$ est donc constante
 - **Passer au plan de phase.** Une énergie constante fournit un niveau contenant la trajectoire ; la solution paramétrée permet de distinguer un niveau entier, une branche ou un point.
 - **Résoudre dans un sous-espace stable.** Écrire $X$ dans une base de cet espace, calculer $AX$, puis identifier les coefficients de $X'=AX$. La preuve de liberté de la famille est ce qui autorise cette identification.
 - **Tester la bornitude sur le bon domaine.** Un terme exponentiel décroissant en temps positif peut diverger en temps négatif. Avec une oscillation, choisir des instants de même phase isole le facteur de croissance.
-- **Distinguer centre imposé et centre à trouver.** L’antisymétrie garantit une distance constante à l’origine. En dimension 2, la symétrie du mouvement après une demi-période permet de revenir à ce cas. En dimension 3, le terme ajouté à $\omega\wedge X$ change le centre : pour $x=\omega+v$, on a $\langle x,g(x)\rangle=\|\omega\|^2\|v\|^2>0$, donc $g$ n’est pas antisymétrique, bien que toutes ses trajectoires soient sphériques.
+- **Distinguer centre imposé et centre à trouver.** L’antisymétrie garantit une distance constante à l’origine. En dimension 2, la symétrie du mouvement après une demi-période permet de revenir à ce cas. Dans l’exemple de dimension 3, le centre $a$ vaut zéro lorsque $K=0$ et s’en écarte lorsque $K\ne0$. Toutes les trajectoires de $g$ sont sphériques. Pour $x=\omega+v$, on a $\langle x,g(x)\rangle=\|\omega\|^2\|v\|^2>0$, ce qui exclut l’antisymétrie de cet endomorphisme.

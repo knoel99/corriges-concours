@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 dure 3 h 30, sans calculatrice. Les trois exercices sont obligatoires et indépendants. Le premier porte sur les bases de données relationnelles, le langage SQL et le chiffrement. Le deuxième traite d’une optimisation de chargement à l’aide d’un tri, d’une stratégie gloutonne et d’une recherche récursive. Le dernier étudie un domaine skiable à l’aide de classes Python et d’un graphe pondéré représenté par des dictionnaires.
@@ -200,6 +202,8 @@ def charge(tab: list, volume: int) -> list:
             volume -= tab[i].volume
     return chargement
 ```
+
+## Partie C — Rangement optimisé par récursivité
 
 ### Q10
 

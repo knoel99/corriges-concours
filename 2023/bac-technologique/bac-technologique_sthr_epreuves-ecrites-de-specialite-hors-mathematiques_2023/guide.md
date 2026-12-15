@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 20 mars 2023 (23-HREGHME1) dure quatre heures et compte pour un coefficient 16. Pauline Lafleur dirige « Ô Saveurs », restaurant gastronomique étoilé de Toulouse. Elle cherche à savoir si les deux concepts éphémères qu’elle a testés pendant l’été 2022, « Ô Cool » et « Ô Pato », méritent d’être reconduits.
@@ -171,7 +173,7 @@ Le total des charges variables correspond à $15\,318+21\,275$, soit **36 593 �
 ### Q3.2
 
 > [!INDICATION]
-> Suivre l’ordre du tableau pour trouver la marge, puis le résultat. Choisir une base commune pour comparer les pourcentages de toutes les lignes.
+> Suivre l’ordre du tableau pour trouver la marge, puis le résultat. Choisir une base commune pour calculer les pourcentages demandés dans les cases non barrées.
 
 #### Solution
 
@@ -182,10 +184,10 @@ Le total des charges variables correspond à $15\,318+21\,275$, soit **36 593 �
 | Chiffre d’affaires HT | 76 590 | 100,00 % |
 | Charges variables | 36 593 | 47,78 % |
 | Marge sur coûts variables | 39 997 | 52,22 % |
-| Charges fixes | 17 955 | 23,44 % |
+| Charges fixes | 17 955 | — |
 | **Résultat** | **22 042** | **28,78 %** |
 
-Le chiffre d’affaires HT provient du calcul $8\,510\times9$. Les 36 593 € de charges variables absorbent 47,78 % de ce montant. La différence $76\,590-36\,593$ laisse 39 997 € pour couvrir les charges fixes. La différence $39\,997-17\,955$ donne le résultat de 22 042 €. Chaque pourcentage se calcule sur la même base de 76 590 €. Par exemple, le calcul $100\times39\,997/76\,590$ donne 52,22 % pour la marge sur coûts variables.
+Le chiffre d’affaires HT provient du calcul $8\,510\times9$. Les 36 593 € de charges variables absorbent 47,78 % de ce montant. La différence $76\,590-36\,593$ laisse 39 997 € pour couvrir les charges fixes. La différence $39\,997-17\,955$ donne le résultat de 22 042 €. La case du pourcentage des charges fixes est barrée dans l’annexe B. Chaque pourcentage demandé se calcule sur la même base de 76 590 €. Par exemple, le calcul $100\times39\,997/76\,590$ donne 52,22 % pour la marge sur coûts variables.
 
 ### Q3.3
 
@@ -208,11 +210,11 @@ S = \frac{C_F}{t_{\mathrm{MCV}}}
 $$
 
 $$
-S = \frac{17\,955}{39\,997/76\,590}\,\text{€ HT}
+S = \frac{17\,955}{39\,997/76\,590}\,\text{euros HT}
 $$
 
 $$
-\boxed{S \simeq 34\,381{,}91\,\text{€ HT}}
+\boxed{S \simeq 34\,381{,}91\,\text{euros HT}}
 $$
 
 Avec $p$ le prix moyen HT et $D$ le nombre de jours d’ouverture, la moyenne quotidienne au seuil s’obtient ainsi.
@@ -243,7 +245,7 @@ Cette moyenne est d’environ **42,45 portions par jour**. En portions entières
 
 ## Dossier 4 – Gestion des ressources humaines
 
-L’attractivité facilite le recrutement. La fidélisation repose sur les conditions qui donnent aux salariés l’envie de rester. Les effets de ces pratiques s’apprécient sur les plans social, commercial et économique.
+L’attractivité facilite le recrutement. La fidélisation repose sur les conditions qui donnent aux salariés l’envie de rester. Les effets de ces pratiques s’apprécient sur les plans social, commercial, économique et environnemental.
 
 ### Q4.1
 
@@ -273,20 +275,21 @@ La **concurrence des autres secteurs** prolonge ces difficultés. La grande dist
 | **Organiser le temps de travail** | Le restaurant ouvre du mardi au vendredi et les salariés interrogés disposent de leurs week-ends. Louise et Sofiane soulignent l’intérêt de ce rythme pour leur vie personnelle. | Rendre les postes plus attractifs et faciliter le maintien de liens familiaux et sociaux, malgré les longues journées. |
 
 > [!METHODE]
-> Nommer le levier, puis donner le fait précis qui l’illustre. Une évolution de poste documente les perspectives professionnelles. Une participation au choix d’un fournisseur documente l’autonomie et l’association aux décisions.
+> Nommer le levier, puis donner le fait précis qui l’illustre. Une évolution de poste documente les perspectives professionnelles. Le fait que l’équipe demande à Louise son avis pour améliorer le service illustre la participation aux décisions.
 
 ### Q4.3
 
 > [!INDICATION]
-> Partir d’une équipe qui reste en poste plusieurs saisons. Qu’est-ce que cela change pour les salariés, pour le client et pour les dépenses de l’établissement ?
+> Partir d’une équipe qui reste en poste plusieurs saisons. Qu’est-ce que cela change pour les salariés, pour le client, pour les dépenses de l’établissement et pour les quantités de nourriture jetées ?
 
 #### Solution
 
 - **Performance sociale.** La stabilité permet aux salariés de mieux se connaître et renforce la coopération. Les plus expérimentés peuvent transmettre les méthodes de cuisine ou de service aux recrues. Les anciennetés évoquées dans les trois témoignages illustrent cette continuité chez « Ô Saveurs ».
 - **Performance commerciale.** En conservant des salariés qui connaissent les plats, les producteurs et les exigences de service de la maison, l’établissement assure un accueil plus régulier. La bonne coordination de la salle et de la cuisine favorise la satisfaction, les nouvelles visites et les recommandations.
 - **Performance économique et financière.** Moins de départs signifie moins de temps et de dépenses pour recruter et former des remplaçants. La maîtrise des postes peut réduire les erreurs, les reprises et les pertes de matières. En parallèle, la qualité régulière soutient les ventes. Ces effets contribuent ensemble au résultat.
+- **Performance environnementale.** Une équipe stable apprend à prévoir les quantités nécessaires selon la fréquentation de chaque service. En ajustant les préparations, elle peut réduire les surplus et donc le gaspillage alimentaire.
 
-Pour suivre ces effets, l’entreprise peut comparer au fil des saisons le taux de rotation des salariés, les retours des clients et les coûts de recrutement. Chaque indicateur renseigne une dimension différente de la performance.
+Pour suivre ces effets, l’entreprise peut comparer au fil des saisons le taux de rotation des salariés, les retours des clients, les coûts de recrutement et la quantité de nourriture jetée par couvert. Chaque indicateur renseigne une dimension différente de la performance.
 
 ## Bilan
 

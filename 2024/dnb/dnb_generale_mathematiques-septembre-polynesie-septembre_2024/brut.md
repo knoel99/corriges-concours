@@ -4,17 +4,17 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session de septembre 2024 — sujet de Polynésie (code 24GENMATPO3, durée 2 h 00, 100 points, 7 pages dont l'annexe page 7 à rendre avec la copie). L'utilisation de la calculatrice avec mode examen actif est autorisée ; la calculatrice sans mémoire « type collège » l'est également. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
 
 - **Exercice 1 (21 points)** — six questions indépendantes : divisibilité et décomposition en facteurs premiers, écriture scientifique, conversion de vitesse, équation produit nul, image par une fonction, théorème de Thalès ;
 - **Exercice 2 (20 points)** — statistiques sur les températures maximales atteintes à Strasbourg le 25 juin de chaque année de 2010 à 2018 (formule de tableur, moyenne, médiane, étendue, probabilités) ;
-- **Exercice 3 (17 points)** — trois triangles rectangles emboîtés de sommet commun O : théorème de Pythagore, triangles égaux, agrandissement et aires ;
-- **Exercice 4 (19 points)** — pentagone régulier et transformations du plan (angle, bloc de tracé, translation / symétrie centrale / rotation, homothétie) ; les questions 2.a à 2.c se répondent sur l'annexe à rendre ;
+- **Exercice 3 (17 points)** — trois triangles rectangles de sommet commun O : théorème de Pythagore, triangles égaux, agrandissement et aires ;
+- **Exercice 4 (19 points)** — pentagone régulier et transformations du plan (angle, bloc de tracé, translation / symétrie centrale / rotation, homothétie) ; les réponses aux questions 2.a à 2.c sont à reporter sur l'annexe à rendre ;
 - **Exercice 5 (23 points)** — vidange d'une piscine cylindrique par une pompe : volume d'un cylindre, débit, fonction affine du temps, lecture graphique.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR. La feuille de calcul de l'exercice 2 et les programmes, copies d'écran et tableaux de l'annexe de l'exercice 4 sont des images non lisibles : pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée, sans inventer aucune valeur (limite détaillée dans la revue). Les figures des exercices 1, 3 et 5, bien que sous forme d'images, fournissent dans le texte toutes les données utiles (exercice 5 : la fonction $V$ étant donnée, les lectures graphiques demandées se retrouvent par le calcul).
 
 ## Exercice 1 (21 points)
 
@@ -24,7 +24,7 @@ $21 = 3 \times 7$ : un nombre est divisible par 21 si et seulement si sa décomp
 
 $$21 = 3 \times 7$$
 
-- Nombre 1 : $2^2 \times 11 \times 2^3 = 2^5 \times 11$ — ni 3 ni 7 : **non divisible** ;
+- Nombre 1 : $2^2 \times 11 \times 23$ — ni 3 ni 7 : **non divisible** ;
 - Nombre 2 : $2^4 \times 3^4 \times 11$ — 3 présent, 7 absent : **non divisible** ;
 - Nombre 3 : $7^3 \times 13 \times 17$ — 7 présent, 3 absent : **non divisible** ;
 - Nombre 4 : $2 \times 3 \times 5 \times 7$ — 3 et 7 présents : **divisible** ;
@@ -34,10 +34,6 @@ $$\boxed{\text{Les nombres divisibles par 21 sont les nombres 4 et 5.}}$$
 
 ### Q2
 #### Solution
-On décale la virgule de 6 rangs vers la droite pour ne garder qu'un chiffre non nul avant la virgule :
-
-$$0{,}000\,002\,76 = 2{,}76 \times 10^{-6}$$
-
 $$\boxed{2{,}76 \times 10^{-6}}$$
 
 ### Q3
@@ -54,13 +50,8 @@ $$\boxed{v = 44\,000\ \text{m/s}}$$
 #### Solution
 Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul :
 
-$$2x - 7 = 0$$
-
-$$3x + 1 = 0$$
-
-$$x = \frac{7}{2}$$
-
-$$x = -\frac{1}{3}$$
+- Si $2x - 7 = 0$, alors $x = \dfrac{7}{2}$.
+- Si $3x + 1 = 0$, alors $x = -\dfrac{1}{3}$.
 
 $$\boxed{S = \left\{-\dfrac{1}{3}\,;\,\dfrac{7}{2}\right\}}$$
 
@@ -82,7 +73,7 @@ Les points A, E, C sont alignés, les points B, D, C sont alignés, et les droit
 
 $$\frac{CA}{CE} = \frac{CB}{CD} = \frac{AB}{ED}$$
 
-On a $CB = CD + DB = 3 + 1 = 4$ cm, donc :
+D est entre B et C, donc $CB = CD + DB = 3 + 1 = 4$ cm. On en déduit le rapport suivant.
 
 $$\frac{AB}{DE} = \frac{CB}{CD}$$
 
@@ -92,68 +83,50 @@ $$\boxed{DE = \frac{15}{4} = 3{,}75\ \text{cm}}$$
 
 ## Exercice 2 (20 points)
 
-**Donnée du sujet** : les températures maximales $T_{\max}$ (en °C) atteintes à Strasbourg le 25 juin de 2010 à 2018 figurent dans une feuille de calcul (capture d'écran du sujet). Les neuf valeurs se lisent sur cette capture ; le corrigé donne la méthode et les réponses déductibles du texte, sans inventer de valeur lisible seulement sur l'image.
+De 2010 à 2018, les températures maximales relevées à Strasbourg le 25 juin sont, dans l'ordre, 29 °C, 23,1 °C, 22,6 °C, 17,4 °C, 23,4 °C, 25,7 °C, 25,2 °C, 26 °C et 24 °C.
 
 ### Q1
 #### Solution
-La moyenne d'une série s'obtient dans un tableur avec la fonction `MOYENNE`, appliquée à la plage des neuf cellules contenant les températures. Dans la cellule B4, on saisit donc :
-
-`=MOYENNE(` suivi de la plage des 9 cellules des températures, `)`
-
-par exemple `=MOYENNE(B1:B9)` si les températures occupent les cellules B1 à B9 en colonne. L'essentiel est que la plage couvre exactement les neuf valeurs de la série.
-
-$$\boxed{\texttt{=MOYENNE(plage des 9 cellules des températures)}}$$
+Les neuf températures occupent les cellules B2 à J2. Dans la cellule B4, on saisit **`=MOYENNE(B2:J2)`**.
 
 ### Q2
 #### Solution
-La moyenne se calcule en additionnant les neuf températures du tableau et en divisant par l'effectif 9, puis on arrondit au degré Celsius près :
-
-$$\bar{T} = \frac{T_{2010} + T_{2011} + \dots + T_{2018}}{9}$$
-
-**Valeur approchée au degré Celsius près** : on lit les neuf valeurs sur la feuille de calcul, on effectue le calcul ci-dessus et on arrondit à l'entier le plus proche (les valeurs chiffrées figurent sur la capture d'écran du sujet, image non lisible en texte — voir revue).
+La moyenne des neuf températures, arrondie au degré près, est de **24 °C**.
 
 ### Q3
 #### Solution
 On trie les neuf températures par ordre croissant : la médiane est la 5e valeur de cette série triée.
 
-**Interprétation** : 4 des 9 années ont une température maximale inférieure ou égale à la médiane, et 4 ont une température maximale supérieure ou égale à la médiane. La médiane est donc la température maximale atteinte le 25 juin « une année sur deux » : c'est la valeur centrale de la série.
+La médiane indiquée en B5 est **24 °C**. Sur les neuf années, la température maximale du 25 juin a été strictement inférieure à 24 °C quatre fois, égale à 24 °C une fois et strictement supérieure à 24 °C quatre fois.
 
 ### Q4
 #### Solution
-L'étendue d'une série est : étendue = (valeur maximale) − (valeur minimale). Notons $m$ le minimum et $M$ le maximum des températures de 2010 à 2018 (lus sur le tableau). La série 2010-2019 a pour étendue 18,5 °C. Deux cas :
+De 2010 à 2018, le minimum est de 17,4 °C et le maximum de 29 °C. L'étendue passe de 11,6 °C à 18,5 °C avec la seule valeur de 2019. Celle-ci doit donc être un nouvel extrême.
 
-- si la température de 2019 est le nouveau maximum de la série : $T_{2019} = m + 18{,}5$ ;
-- si la température de 2019 est le nouveau minimum de la série : $T_{2019} = M - 18{,}5$.
+- Si 2019 donne le nouveau maximum, on ajoute l'étendue à l'ancien minimum. On obtient $17{,}4 + 18{,}5 = 35{,}9$ °C.
+- Si 2019 donne le nouveau minimum, on retranche l'étendue à l'ancien maximum. On obtient $29 - 18{,}5 = 10{,}5$ °C.
 
-$$\boxed{T_{2019} = m + 18{,}5\ \text{°C} \text{ (si 2019 est le nouveau max) ou } T_{2019} = M - 18{,}5\ \text{°C} \text{ (si 2019 est le nouveau min)}}$$
-
-(les valeurs de $m$ et $M$ se lisent sur la capture d'écran du tableau — voir revue).
+**Les deux valeurs, 35,9 °C et 10,5 °C, sont possibles.** L'énoncé ne permet pas de trancher.
 
 ### Q5a
 #### Solution
-Les 9 fiches ont la même probabilité d'être tirées. La probabilité que la température soit égale à 26 °C est le nombre de fiches où $T_{\max} = 26$ divisé par 9 :
+Les 9 fiches ont la même probabilité d'être tirées. On note $T$ la température en degrés Celsius inscrite sur la fiche tirée. Seule la fiche de 2017 indique 26 °C.
 
-$$P(T = 26) = \frac{n_{26}}{9}$$
-
-où $n_{26}$ est l'effectif des températures égales à 26 °C dans le tableau (lu sur la capture — voir revue).
+$$\boxed{P(T = 26) = \frac{1}{9}}$$
 
 ### Q5b
 #### Solution
-$$P(T \leq 24) = \frac{n_{\leq 24}}{9}$$
+Les fiches de 2011, 2012, 2013, 2014 et 2018 indiquent au plus 24 °C. On compte donc 5 fiches favorables sur 9.
 
-où $n_{\leq 24}$ est le nombre de fiches où la température est inférieure ou égale à 24 °C (effectif lu sur le tableau — voir revue).
+$$\boxed{P(T \le 24) = \frac{5}{9}}$$
 
 ### Q5c
 #### Solution
-$$P(T > 25) = \frac{n_{> 25}}{9}$$
+Les quatre fiches de 2010, 2015, 2016 et 2017 indiquent une température strictement supérieure à 25 °C.
 
-où $n_{> 25}$ est le nombre de fiches où la température est strictement supérieure à 25 °C. « Plus de 40 % de chance » signifie $P(T > 25) > 0{,}40$. Or :
+$$P(T > 25) = \frac{4}{9} \approx 44{,}4\,\%$$
 
-$$\frac{4}{9} \approx 0{,}444 > 0{,}40$$
-
-$$\frac{3}{9} \approx 0{,}333 < 0{,}40$$
-
-**On a raison de dire que l'on a plus de 40 % de chance de prendre une fiche où la température est supérieure à 25 °C si et seulement si au moins 4 des 9 fiches portent une température strictement supérieure à 25 °C** (critère déduit du texte ; l'effectif exact se lit sur le tableau — voir revue).
+**Oui, cette probabilité dépasse 40 %.**
 
 ## Exercice 3 (17 points)
 
@@ -183,9 +156,11 @@ $$\boxed{OP = 6\ \text{cm}}$$
 
 ### Q3
 #### Solution
-D'après Q1 et Q2 : $ON = OP = 6$ cm, mais $MN \approx 3{,}7$ cm et $PQ = 2{,}5$ cm, donc $MN \neq PQ$. Si les deux triangles rectangles étaient égaux (superposables), leurs côtés homologues seraient égaux, en particulier les côtés opposés à l'angle en O. Ce n'est pas le cas. On peut aussi comparer les hypoténuses :
+Les deux triangles sont rectangles et $ON = OP = 6$ cm. S'ils étaient superposables, le second côté de l'angle droit aurait aussi la même longueur dans les deux triangles. Or, d'après la question 1, $MN \approx 3{,}7$ cm, tandis que $PQ = 2{,}5$ cm. On peut aussi comparer les hypoténuses.
 
-$$OM = \frac{ON}{\cos(32°)} \approx 7{,}1\ \text{cm} \neq 6{,}5\ \text{cm} = OQ$$
+$$OM = \frac{ON}{\cos(32^\circ)} \approx 7{,}1\ \text{cm}$$
+
+Or $OQ = 6{,}5$ cm, donc $OM \neq OQ$.
 
 $$\boxed{\text{Les triangles ONM et OPQ ne sont pas des triangles égaux.}}$$
 
@@ -193,15 +168,33 @@ $$\boxed{\text{Les triangles ONM et OPQ ne sont pas des triangles égaux.}}$$
 #### Solution
 Le triangle OPQ est un agrandissement du triangle ORS : le rapport d'agrandissement est le quotient des longueurs homologues issues de O :
 
-$$k = \frac{OQ}{OS} = \frac{6{,}5}{3{,}25} = 2$$
+$$
+\begin{aligned}
+k &= \frac{OQ}{OS} \\
+  &= \frac{6{,}5}{3{,}25} \\
+  &= 2
+\end{aligned}
+$$
 
 L'aire du triangle OPQ (rectangle en P) est :
 
-$$\mathcal{A}_{OPQ} = \frac{OP \times PQ}{2} = \frac{6 \times 2{,}5}{2} = 7{,}5\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{OPQ} &= \frac{OP \times PQ}{2} \\
+  &= \frac{6 \times 2{,}5}{2} \\
+  &= 7{,}5\ \text{cm}^2
+\end{aligned}
+$$
 
 Lors d'un agrandissement de rapport $k$, les aires sont multipliées par $k^2$ :
 
-$$\mathcal{A}_{ORS} = \frac{\mathcal{A}_{OPQ}}{k^2} = \frac{7{,}5}{2^2} = \frac{7{,}5}{4}$$
+$$
+\begin{aligned}
+\mathcal{A}_{ORS} &= \frac{\mathcal{A}_{OPQ}}{k^2} \\
+  &= \frac{7{,}5}{2^2} \\
+  &= \frac{7{,}5}{4}
+\end{aligned}
+$$
 
 $$\boxed{\mathcal{A}_{ORS} = 1{,}875\ \text{cm}^2}$$
 
@@ -209,11 +202,7 @@ $$\boxed{\mathcal{A}_{ORS} = 1{,}875\ \text{cm}^2}$$
 
 ### Q1
 #### Solution
-Dans un pentagone régulier, chaque angle intérieur mesure :
-
-$$\frac{(5-2) \times 180°}{5} = 108°$$
-
-Donc l'angle $\widehat{DEF} = 108°$. Le point E appartient à la demi-droite $[Dy)$, donc les points D, E et la direction $y$ sont alignés : les angles $\widehat{FED}$ et $\widehat{FEy}$ sont supplémentaires.
+D'après l'énoncé, $\widehat{FED} = 108^\circ$. Comme E appartient à la demi-droite $[Dy)$, les demi-droites $[ED)$ et $[Ey)$ sont opposées. Les angles $\widehat{FED}$ et $\widehat{FEy}$ sont donc supplémentaires.
 
 $$\widehat{FEy} = 180° - \widehat{FED}$$
 
@@ -227,26 +216,35 @@ Un pentagone régulier a 5 côtés égaux et la somme de ses angles extérieurs 
 
 ```text
 définir pentagone
+  stylo en position d'écriture
   répéter 5 fois
     avancer de (longueur) pas
-    tourner à droite de 72 degrés
+    tourner à gauche de 72 degrés
+  relever le stylo
 ```
 
 La variable « longueur » règle la longueur des côtés.
 
 ### Q2b
 #### Solution
-**Méthode** (les trois programmes et les trois copies d'écran sont des images du sujet ; on associe chaque prénom à sa copie d'écran et à sa transformation en appliquant les critères suivants) :
-
-- **translation** : le pentagone image a la même orientation que le pentagone initial et est simplement déplacé d'un vecteur ;
-- **symétrie centrale** : le pentagone image est « retourné » par rapport à un centre (les deux pentagones sont symétriques l'un de l'autre par rapport à un point) ;
-- **rotation** : le pentagone image est tourné d'un angle autour d'un centre.
-
-Dans chaque programme, l'instruction de transformation se lit dans le code (translation de vecteur, rotation d'angle autour d'un point, symétrie par rapport à un point) ; sur chaque copie d'écran, on reconnaît la transformation à la position relative des deux pentagones. Le tableau de l'annexe se complète alors en associant Camille, Lou et Zoé aux copies d'écran 1, 2, 3 et aux trois transformations (limite de l'extraction texte signalée dans la revue).
+- **Camille — copie d'écran 3 — translation** de 120 pas vers la droite.
+- **Lou — copie d'écran 1 — rotation** de 60° dans le sens inverse des aiguilles d'une montre autour du point de départ.
+- **Zoé — copie d'écran 2 — symétrie centrale** dont le centre est le point de départ.
 
 ### Q2c
 #### Solution
-**Méthode** : une homothétie de centre O et de rapport $k$ transforme un point M en un point M' tel que O, M, M' soient alignés et $OM' = k \times OM$. Dans le programme de Sofia, le pentagone image s'obtient en multipliant par le rapport $k$ les coordonnées (ou les longueurs) du pentagone initial : on place l'instruction de multiplication par $k$ après la définition des sommets du pentagone et avant le tracé de l'image, en respectant l'ordre d'apparition imposé pour les deux instructions repérées (1re et 6e) dans le tableau de l'annexe (tableau en image — limite signalée dans la revue).
+Un ordre possible pour le programme de Sofia est le suivant.
+
+1. Quand le drapeau est cliqué
+2. Effacer tout
+3. Aller à $x = 0$, $y = 0$
+4. S'orienter à 90°
+5. Mettre « longueur » à 60
+6. Pentagone
+7. Mettre « longueur » à « longueur » × 1,5
+8. Pentagone
+
+De haut en bas, les rangs à inscrire dans le tableau de l'annexe sont **2, 4, 6, 1, 5, 3, 8, 7**.
 
 ## Exercice 5 (23 points)
 
@@ -266,11 +264,11 @@ La pompe débite $14{,}1\ \text{m}^3/\text{h}$. En 2 heures, le volume pompé es
 
 $$14{,}1 \times 2 = 28{,}2\ \text{m}^3$$
 
-Le volume restant à vider est :
+On reprend le volume initial arrondi au dixième de m³ pour évaluer le volume restant à vider.
 
-$$V_{\text{restant}} = 61{,}1 - 28{,}2$$
+$$V_{\text{restant}} \approx 61{,}1 - 28{,}2$$
 
-$$\boxed{V_{\text{restant}} = 32{,}9\ \text{m}^3}$$
+$$\boxed{V_{\text{restant}} \approx 32{,}9\ \text{m}^3}$$
 
 ### Q3a
 #### Solution
@@ -278,7 +276,7 @@ Le débit de la pompe, exprimé en m³/min, est :
 
 $$\frac{14{,}1}{60} = 0{,}235\ \text{m}^3/\text{min}$$
 
-Après $t$ minutes d'utilisation, la pompe a donc vidé $0{,}235\,t$ m³. Le volume restant à vider dans le bassin est le volume initial moins le volume pompé :
+Au bout de $t$ minutes de pompage, le volume d'eau évacué est de $0{,}235\,t$ m³. Jusqu'à la vidange complète, il suffit de soustraire ce volume au volume initial arrondi à 61,1 m³.
 
 $$V(t) = 61{,}1 - 0{,}235\,t$$
 
@@ -298,13 +296,7 @@ $$\boxed{t \approx 132\ \text{min}\ \text{(à la minute près)}}$$
 
 ### Q4a
 #### Solution
-L'antécédent de 40 par $V$ se lit graphiquement à l'intersection de la courbe avec la droite horizontale d'ordonnée 40 ; il se retrouve par le calcul :
-
-$$61{,}1 - 0{,}235\,t = 40$$
-
-$$0{,}235\,t = 21{,}1$$
-
-$$t = \frac{21{,}1}{0{,}235} \approx 89{,}8$$
+Chaque carreau représente 10 minutes en abscisse et 10 m³ en ordonnée. L'horizontale d'ordonnée 40 coupe la droite environ un carreau avant la graduation 100. L'abscisse lue est l'antécédent de 40.
 
 $$\boxed{t \approx 90\ \text{min}}$$
 
@@ -312,18 +304,12 @@ $$\boxed{t \approx 90\ \text{min}}$$
 
 ### Q4b
 #### Solution
-La pompe vide complètement le bassin lorsque $V(t) = 0$, c'est-à-dire à l'intersection de la courbe avec l'axe des abscisses. Par le calcul :
-
-$$61{,}1 - 0{,}235\,t = 0$$
-
-$$t = \frac{61{,}1}{0{,}235} = 260$$
-
-$$\boxed{t = 260\ \text{min} = 4\ \text{h}\ 20\ \text{min}}$$
+Le bassin est vide lorsque $V(t) = 0$. La droite coupe l'axe des abscisses un carreau après la graduation 250. On lit une durée d'environ **260 minutes**, soit **4 h 20 min**.
 
 ## Bilan
 
-- **Exercice 1** : $21 = 3 \times 7$ → divisibles par 21 : nombres 4 et 5 ; $0{,}000\,002\,76 = 2{,}76 \times 10^{-6}$ ; $2\,640\ \text{km/min} = 44\,000\ \text{m/s}$ ; solutions de $(2x-7)(3x+1)=0$ : $S = \{-1/3\,;\,7/2\}$ ; $f(-3) = 47$ ; Thalès : $DE = \dfrac{5 \times 3}{4} = 3{,}75$ cm.
-- **Exercice 2** : formule `=MOYENNE(` plage des 9 températures `)` ; moyenne = somme/9 arrondie au degré ; médiane = 5e valeur triée (valeur centrale, « une année sur deux ») ; étendue 2010-2019 = 18,5 °C → $T_{2019} = m + 18{,}5$ ou $M - 18{,}5$ ; probabilités = effectif/9, et « plus de 40 % » équivaut à un effectif favorable d'au moins 4 (car $4/9 \approx 44{,}4\,\% > 40\,\%$). Données du tableau sur image : méthode donnée, aucune valeur inventée (voir revue).
+- **Exercice 1** : les nombres 4 et 5 sont divisibles par 21 ; $0{,}000\,002\,76 = 2{,}76 \times 10^{-6}$ ; $2\,640\ \text{km/min} = 44\,000\ \text{m/s}$ ; solutions de $(2x-7)(3x+1)=0$ : $S = \{-1/3\,;\,7/2\}$ ; $f(-3) = 47$ ; Thalès : $DE = \dfrac{5 \times 3}{4} = 3{,}75$ cm.
+- **Exercice 2** — `=MOYENNE(B2:J2)` donne une moyenne de 24 °C au degré près. La médiane est de 24 °C. Les deux températures possibles en 2019 sont 35,9 °C et 10,5 °C. Les probabilités demandées sont respectivement $1/9$, $5/9$ et $4/9$ (environ 44,4 %, donc plus de 40 %).
 - **Exercice 3** : $MN = 6\tan 32° \approx 3{,}7$ cm ; Pythagore : $OP = \sqrt{6{,}5^2 - 2{,}5^2} = 6$ cm ; triangles non égaux car $MN \neq PQ$ (ou $OM \approx 7{,}1 \neq 6{,}5 = OQ$) ; agrandissement de rapport $k = 6{,}5/3{,}25 = 2$ → $\mathcal{A}_{ORS} = 7{,}5/4 = 1{,}875$ cm².
-- **Exercice 4** : angle intérieur du pentagone régulier = 108°, donc $\widehat{FEy} = 180° - 108° = 72°$ ; bloc « pentagone » : répéter 5 fois (avancer de « longueur », tourner de 72°) ; Q2b et Q2c : méthode de lecture des programmes/captures et de l'homothétie (images, voir revue).
-- **Exercice 5** : $V = \pi \times 3{,}6^2 \times 1{,}5 = 19{,}44\pi \approx 61{,}1$ m³ ; après 2 h il reste $61{,}1 - 28{,}2 = 32{,}9$ m³ ; $V(t) = 61{,}1 - 0{,}235\,t$ ; $V(t) = 30$ pour $t \approx 132$ min ; antécédent de 40 : $t \approx 90$ min ; vidange complète : $t = 260$ min = 4 h 20 min.
+- **Exercice 4** : angle intérieur du pentagone régulier = 108°, donc $\widehat{FEy} = 180° - 108° = 72°$ ; bloc « pentagone » : répéter 5 fois (avancer de « longueur », tourner à gauche de 72°). Camille obtient la copie 3, Lou la copie 1 et Zoé la copie 2. Pour Sofia, les rangs de haut en bas sont 2, 4, 6, 1, 5, 3, 8, 7.
+- **Exercice 5** : $V = \pi \times 3{,}6^2 \times 1{,}5 = 19{,}44\pi \approx 61{,}1$ m³ ; après 2 h il reste environ 32,9 m³ ; $V(t) = 61{,}1 - 0{,}235\,t$ ; $V(t) = 30$ pour $t \approx 132$ min ; antécédent de 40 : $t \approx 90$ min ; vidange complète : environ 260 min, soit 4 h 20 min.

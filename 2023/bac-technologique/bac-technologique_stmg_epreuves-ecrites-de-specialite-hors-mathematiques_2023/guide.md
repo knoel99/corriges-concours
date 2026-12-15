@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette étude de cas de management, sciences de gestion et numérique a été proposée le 20 mars 2023 (23-MGMSGNME1, 4 heures, coefficient 16, calculatrice autorisée dans les conditions indiquées sur le sujet). Elle demande si la diversité des activités et la culture d’Ankama peuvent soutenir sa performance. Le dossier 1 étudie les choix stratégiques et les moyens de les mettre en œuvre. Le dossier 2 suit le coût d’une BD jusqu’à la décision de commercialisation. Le dossier 3 relie la culture d’entreprise au style de direction et à la communication numérique.
@@ -49,13 +51,13 @@ Une **ressource** est un moyen mobilisable. Une **compétence** est une aptitude
 | --- | --- | --- |
 | Humaine | Entre 300 et 350 salariés, parmi lesquels des informaticiens, des graphistes et des animateurs. | La diversité des métiers permet de mener de front plusieurs types de projets. |
 | Matérielle | Locaux de travail et serveurs sur lesquels évoluent les joueurs de *Dofus* (documents 3 et 6). | Les locaux permettent le travail en équipe et les serveurs rendent possible le service de jeu en ligne. |
-| Financière | 9 000 € d’apports initiaux. En 2021, 38 millions d’euros de ventes, dont 70 % dans les jeux vidéo. | Les apports ont contribué au démarrage. Les ventes constituent une source de recettes pour l’activité et son développement. |
+| Financière | 9 000 € d’apports initiaux. Le dirigeant évoque la bonne santé financière d’Ankama (document 8). | Les apports ont contribué au démarrage. Les recettes qui restent disponibles après règlement des dépenses peuvent financer de nouveaux projets. |
 | Immatérielle | L’univers du Krosmoz, le catalogue d’œuvres, le Launcher, la notoriété des jeux et une communauté fidèle (documents 2, 4 et 6). | L’entreprise s’appuie sur des créations et un public existants lorsqu’elle ouvre un nouveau canal, comme le webtoon. |
 
 Les **compétences individuelles** comprennent la programmation de jeux, le dessin et l’animation. Ankama mobilise aussi des compétences de conception et d’édition. Le combat au tour par tour de *Dofus* illustre son aptitude à proposer un jeu en ligne distinctif (document 6). Les **compétences collectives** se manifestent dans la coordination de plusieurs filiales autour du Krosmoz. Pour le projet du comte Lance Durn, il faut organiser des sorties sur deux supports, assurer la complémentarité des épisodes et préserver la cohérence des personnages. Le groupe sait également adapter des BD papier à la lecture verticale sur téléphone (documents 5 et 7). **La combinaison de ces compétences rend possible la diversification transmédia.**
 
 > [!PIEGE]
-> Le chiffre d’affaires mesure les ventes. Pour chiffrer ce que l’entreprise peut consacrer à un investissement, il faudrait connaître ses charges et ses ressources de financement disponibles.
+> Les 38 millions d’euros de chiffre d’affaires en 2021, dont 70 % proviennent des jeux vidéo, mesurent les ventes réalisées. Pour chiffrer ce que l’entreprise peut consacrer à un investissement, il faudrait connaître ses charges et ses ressources de financement disponibles.
 
 ### Q1.3
 
@@ -190,7 +192,7 @@ $$
 
 #### Solution
 
-On compare les coûts de revient de 11,17 € pour un lot de 100 et de 10,34 € pour un lot de 3 000.
+On compare les coûts de revient unitaires de 11,17 € pour un lot de 100 et de 10,34 € pour un lot de 3 000.
 
 $$
 \Delta C_u = 11{,}17\ \text{€} - 10{,}34\ \text{€}
@@ -200,7 +202,7 @@ $$
 \boxed{\Delta C_u = 0{,}83\ \text{€ par BD}}
 $$
 
-Le coût de revient est environ 7,4 % plus faible dans le grand lot, en prenant comme base les 11,17 € du petit. Deux tarifs dégressifs l’expliquent. L’impression passe de 2,10 € à 1,80 € par BD, soit une économie de 0,30 €. La distribution directe passe de 15 % à 12 % du prix de vente (17,56 € HT). L’économie de distribution vaut environ 0,53 € par BD. Ces deux effets rendent compte de l’écart de 0,83 € à la précision du centime. Le document donne le coût du lot de 100. Il chiffre l’illustration pour le lot de 3 000 uniquement.
+Le coût de revient est environ 7,4 % plus faible dans le grand lot, en prenant comme base les 11,17 € du petit. Deux tarifs dégressifs l’expliquent. L’impression passe de 2,10 € à 1,80 € par BD, soit une économie de 0,30 €. La distribution directe passe de 15 % à 12 % du prix de vente (17,56 € HT). L’économie de distribution vaut environ 0,53 € par BD. Ces deux effets rendent compte de l’écart de 0,83 € à la précision du centime. Le document 10 donne le coût unitaire pour le lot de 100 BD. Il chiffre l’illustration pour le lot de 3 000 uniquement.
 
 **Le tirage de 3 000 procure un avantage de coût unitaire si les ventes justifient le volume.** Si des exemplaires restent en stock, la dépense engagée pour les fabriquer immobilise une partie de la trésorerie et le stockage peut entraîner des frais supplémentaires.
 
@@ -271,7 +273,7 @@ Les deux témoignages reproduits au document 13 éclairent la manière dont cett
 
 Anthony Roux fait confiance à ses équipes, privilégie des relations familières et leur accorde des avantages comme une crèche, des équipements de sport et l’absence de jour de carence. Il pratique un recrutement qui s’appuie en partie sur l’interconnaissance et entretient un esprit de famille par des activités partagées (documents 3 et 12).
 
-Il garde en même temps un rôle personnel important dans la conduite des projets. Il rend visite aux équipes pour suivre leur avancement, donne des conseils dans son domaine et teste lui-même une version de *Waven*. **Il exerce un style de direction à dominante paternaliste.** Il protège les salariés et recherche leur confiance tout en conservant une autorité forte sur le travail. Les documents établissent une direction proche et impliquée dans le suivi des projets.
+Il garde en même temps un rôle personnel important dans la conduite des projets. Il rend visite aux équipes pour suivre leur avancement, donne des conseils dans son domaine et teste lui-même une version de *Waven*. **L’association d’une attitude protectrice et d’un contrôle personnel des projets suggère un style de direction à dominante paternaliste.** Les documents 3 et 12 ne précisent pas dans quelle mesure les salariés participent aux décisions.
 
 > [!PIEGE]
 > Pour caractériser un style participatif, relever des décisions auxquelles les salariés prennent effectivement part. Les activités conviviales et les commentaires des fans sur le blog renseignent sur la proximité avec le dirigeant.

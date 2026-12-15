@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure quatre heures. La partie de sciences de l’ingénieur étudie le déplacement, l’autonomie et le levage d’un robot horticole. La partie de sciences physiques comprend deux exercices, l’un sur un radar anti-bruit, l’autre sur la détermination de la masse de Sagittarius A*. Les deux parties sont traitées sur des copies séparées. Les documents réponses DR1 à DR3 accompagnent la première copie.
@@ -68,11 +70,11 @@ Avec $p\simeq 2{,}019\ \mathrm{mm}$, le choix du nombre d’impulsions le plus p
 
 #### Solution
 
-On utilise le pas de $0{,}002\ \mathrm{m}$ donné pour le programme. Le compteur de départ sert de référence à chaque appel.
+On utilise le pas de $0{,}002\ \mathrm{m}$ donné pour le programme. Le compteur de départ sert de référence à chaque appel. L’arrondi à six décimales évite qu’une erreur de calcul en virgule flottante fasse attendre une impulsion de trop.
 
 ```python
 def avancer_ligne_droite(d):
-    N_impuls_d = d / 0.002
+    N_impuls_d = round(d / 0.002, 6)
     impulsions_depart = pulse_g
 
     while pulse_g < impulsions_depart + N_impuls_d:
@@ -146,15 +148,15 @@ $$
 L’accélération est constante pendant le freinage.
 
 $$
-d_{\mathrm{arrêt}}=V_{\mathrm{max}}\,t_{\mathrm{arrêt}}+\frac12 a_{Gx}\,t_{\mathrm{arrêt}}^2
+d_{\text{arrêt}}=V_{\mathrm{max}}\,t_{\text{arrêt}}+\frac12 a_{Gx}\,t_{\text{arrêt}}^2
 $$
 
 $$
-d_{\mathrm{arrêt}}\approx \left(1{,}4\times 0{,}16-\frac12\times 9\times 0{,}16^2\right)\ \mathrm{m}
+d_{\text{arrêt}}\approx \left(1{,}4\times 0{,}16-\frac12\times 9\times 0{,}16^2\right)\ \mathrm{m}
 $$
 
 $$
-\boxed{d_{\mathrm{arrêt}}\approx 0{,}11\ \mathrm{m}}
+\boxed{d_{\text{arrêt}}\approx 0{,}11\ \mathrm{m}}
 $$
 
 Cette distance est inférieure à 0,25 m. **L’exigence de sécurité Id 1.1.3 relative à l’arrêt est satisfaite dans les conditions étudiées.**
@@ -167,7 +169,7 @@ Cette distance est inférieure à 0,25 m. **L’exigence de sécurité Id 1.1.3 
 
 | Repère de la figure 6 | Constituant | Fonction |
 | --- | --- | --- |
-| 1 | Batterie | Stocker et fournir l’énergie électrique. |
+| 1 | Batterie | Stocker l’énergie sous forme chimique et alimenter le circuit en énergie électrique. |
 | 2 | Hacheur | Moduler la tension moyenne fournie au moteur selon le rapport cyclique. |
 | 3 | Moteur à courant continu | Convertir la puissance électrique en puissance mécanique de rotation. |
 | 4 | Réducteur | Transmettre la puissance mécanique à la roue en réduisant la vitesse de rotation et en augmentant le couple disponible. |
@@ -211,7 +213,7 @@ $$
 Les deux moteurs consomment chacun $I t_{\mathrm{AR}}$ sur cette durée.
 
 $$
-Q_{\mathrm{déplacement}}=2\,I\,t_{\mathrm{AR}}
+Q_{\text{déplacement}}=2\,I\,t_{\mathrm{AR}}
 $$
 
 $$
@@ -307,6 +309,24 @@ Les deux axes sont perpendiculaires au plan $(O,\vec{z},\vec{x})$ de la figure 8
 $$
 \overrightarrow{U'W'}=\overrightarrow{UW}
 $$
+
+Croquis sans échelle des deux trajectoires, représentées séparément, et de la pince en fin de levage.
+
+```text
+          · · · ● U'            · · · ● V'       W' ●─┬──● U'
+      · ·       │           · ·       │               │
+    ·           │         ·           │               ● V'
+   ·            │        ·            │
+  ·             │       ·             │
+ ·              │      ·              │
+ ·              │      ·              │
+·               │     ·               │
+↑               ● S   ↑               ● T
+·                     ·
+ ·                     ·
+ ·                     ·
+  ● U                   ● V
+```
 
 ### Q1.17
 
@@ -442,7 +462,7 @@ On repère le niveau de 85 dB sur l’axe vertical de la figure 3, puis on proje
 
 #### Solution
 
-Si $N$ motos contribuent chacune avec la même intensité au point de mesure, leurs intensités s’additionnent.
+Les bruits des $N$ motos étant indépendants, leurs intensités s’additionnent. On suppose que chaque moto contribue avec la même intensité au point de mesure et que le bruit ambiant est négligeable.
 
 $$
 I_N=N I_{\mathrm{m}}

@@ -4,15 +4,19 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment l’organisation des temps sociaux et les inégalités de conditions de vie façonnent-elles les horaires, la durée et la qualité du sommeil en France ?
 
 ## Présentation du sujet
 
-« Le sommeil des Français » est un dossier de huit pages et sept documents de l’oral commun de sociologie B/L. Les travaux de Capucine Rauch renseignent les durées, les couchers, la coordination du sommeil en couple et la sieste à la retraite. Un tableau du Baromètre Santé publique France porte sur l’insomnie chronique. L’extrait de Roger Ekirch replace les rythmes du sommeil dans l’histoire des sociétés occidentales.
+« Le sommeil des Français » est un dossier de huit pages et sept documents de l’oral commun de sociologie B/L.
 
 * * *
 
 Dans les familles préindustrielles décrites par Roger Ekirch, on pouvait converser ou accomplir des tâches ménagères entre deux périodes de sommeil au cours d’une même nuit. Cet usage ordinaire du temps nocturne donne la mesure du changement qui conduit à privilégier le sommeil d’une seule traite.
+
+Le dossier rapproche cette histoire du sommeil dans les sociétés occidentales de six documents statistiques sur la France. Les travaux de Capucine Rauch renseignent les durées, les couchers, la coordination du sommeil en couple et la sieste à la retraite. Un tableau du Baromètre Santé publique France porte sur l’insomnie chronique.
 
 Le sommeil répond à un besoin partagé. Son organisation dépend des heures auxquelles le travail, les activités domestiques et les autres occupations laissent la possibilité de dormir. Pour l’étudier, il faut distinguer le moment du coucher, la durée du sommeil, sa répartition dans la journée et les troubles qui l’affectent. Comment l’organisation des temps sociaux et les inégalités de conditions de vie façonnent-elles ces différentes dimensions en France ? On partira de la transformation des rythmes collectifs et du rôle du travail. On examinera ensuite les contraintes de la vie familiale, puis les inégalités de repos et d’insomnie au cours de la vie.
 
@@ -22,7 +26,7 @@ Ekirch décrit un sommeil nocturne couramment fractionné à l’époque préind
 
 Les données françaises de Capucine Rauch mettent en évidence une autre transformation des horaires (document 3). À 23 h, la proportion cumulée de personnes au lit est d’environ 60 % en 1985, 50 % en 1998 et 40 % en 2009. Le décalage des couchers vers une heure plus tardive se lit sur la fin de soirée. Pour en établir les conséquences sur la durée du sommeil, il faudrait aussi connaître les heures de lever. Le rapprochement avec Ekirch montre la plasticité des rythmes nocturnes à deux échelles historiques différentes.
 
-À une même époque, la place du travail dans la journée influe sur le temps disponible pour dormir. Dans le document 1, la durée estimée est supérieure en journée non travaillée pour chacune des catégories socioprofessionnelles. Chez les ouvriers, elle passe d’environ 7 h 55 en journée travaillée à 9 h 35 en journée non travaillée, soit un écart proche de 1 h 40. Chez les agriculteurs, artisans et commerçants, l’écart est de l’ordre de 45 minutes, entre environ 8 h 15 et 9 h. Le jour travaillé, le point le plus bas se trouve dans le groupe des cadres, professions intellectuelles supérieures et chefs d’entreprise. L’écart entre types de journées signale que le sommeil s’ajuste au calendrier professionnel. L’ampleur de cet ajustement peut dépendre des heures de prise de poste, de l’autonomie dans l’organisation du travail et des autres usages du temps libéré. Les durées présentées sont des estimations ajustées pour les caractéristiques prises en compte dans l’étude.
+À une même époque, la place du travail dans la journée influe sur le temps disponible pour dormir. Comme le précise Capucine Rauch dans l’article dont sont tirés les documents 1 et 2, le temps consacré au sommeil peut inclure des moments de repos éveillé. Dans le document 1, la durée estimée est supérieure en journée non travaillée pour chacune des catégories socioprofessionnelles. Chez les ouvriers, elle passe d’environ 7 h 55 en journée travaillée à 9 h 35 en journée non travaillée, soit un écart proche de 1 h 40. Chez les agriculteurs, artisans et commerçants, l’écart est de l’ordre de 45 minutes, entre environ 8 h 15 et 9 h. Le jour travaillé, le point le plus bas se trouve dans le groupe des cadres, professions intellectuelles supérieures et chefs d’entreprise. L’écart entre types de journées signale que le sommeil s’ajuste au calendrier professionnel. L’ampleur de cet ajustement peut dépendre des heures de prise de poste, de l’autonomie dans l’organisation du travail et des autres usages du temps libéré. Les durées présentées sont des estimations ajustées pour les caractéristiques prises en compte dans l’étude.
 
 Les disponibilités que laissent les horaires professionnels s’articulent aux obligations de la vie familiale.
 
@@ -44,7 +48,7 @@ Les maladies chroniques et les violences subies s’accompagnent elles aussi d�
 
 * * *
 
-Le sommeil des Français se transforme avec les rythmes collectifs et se différencie avec les conditions de vie. Le travail et les obligations familiales distribuent inégalement la possibilité de choisir ses horaires, de prolonger son sommeil ou de le coordonner avec celui d’un conjoint. La retraite peut déplacer une partie du repos vers la journée, tandis que les difficultés économiques, les problèmes de santé et les violences sont associés à une plus grande fréquence de l’insomnie. **Les inégalités de sommeil portent à la fois sur la maîtrise des horaires et sur la possibilité de se reposer pendant le temps disponible.**
+Le sommeil des Français se transforme avec les rythmes collectifs et se différencie avec les conditions de vie. Le travail et les obligations familiales distribuent inégalement la possibilité de choisir ses horaires, de prolonger son sommeil ou de le coordonner avec celui d’un conjoint. Chez les retraités, la fréquence de la sieste varie selon l’âge, la santé déclarée et l’ancienne profession. Chez les 18–75 ans, les difficultés économiques, les problèmes de santé et les violences sont associés à une plus grande fréquence de l’insomnie. **Les inégalités de sommeil portent à la fois sur la maîtrise des horaires et sur la possibilité de se reposer pendant le temps disponible.**
 
 ## Bilan
 

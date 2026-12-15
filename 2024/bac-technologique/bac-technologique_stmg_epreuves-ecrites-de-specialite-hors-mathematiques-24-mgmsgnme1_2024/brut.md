@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de management, sciences de gestion et numérique dure quatre heures et porte sur Topschuss, distributeur spécialisé dans les articles de sports en extérieur. Les trois dossiers examinent l’adaptation de sa stratégie au marché, les ressources humaines et financières de sa croissance, puis les effets du numérique sur sa relation client et sa logistique.
@@ -15,7 +17,7 @@ Cette épreuve de management, sciences de gestion et numérique dure quatre heur
 #### Solution
 
 - **La durabilité pèse davantage dans les achats.** Le rapport qualité-prix et la durée de vie sont des critères déterminants. Parmi les personnes interrogées, 56 % se déclarent prêtes à payer plus cher pour un produit respectueux de l’environnement. La seconde main, les produits recyclables et les pratiques d’économie circulaire progressent. En France, l’offre se renouvelle avec l’écoconception, la fabrication française et les circuits courts (documents 1 et 2).
-- **Les achats en ligne progressent en parallèle des achats en magasin.** Les enseignes spécialisées sont privilégiées par 73 % des répondants et 65 % préfèrent le magasin physique. Dans le même temps, 42 % déclarent que la part de leurs achats réalisés en ligne a augmenté en cinq ans. Le commerce en ligne et les plateformes de vente d’occasion entre particuliers multiplient les possibilités d’achat (documents 1 et 2).
+- **Les achats en ligne progressent, mais la majorité des répondants préfère acheter en magasin.** Les enseignes spécialisées sont privilégiées par 73 % des répondants et 65 % préfèrent le magasin physique. Dans le même temps, 42 % déclarent que la part de leurs achats réalisés en ligne a augmenté en cinq ans. Le commerce en ligne et les plateformes de vente d’occasion entre particuliers multiplient les possibilités d’achat (documents 1 et 2).
 - **Les usages se diversifient.** Environ un tiers des personnes interrogées utilisent du matériel spécifique à leur activité. Les objets connectés, les applications et les plateformes communautaires élargissent l’offre de produits et de services autour de la pratique sportive (documents 1 et 2).
 
 ### Q1.2
@@ -140,7 +142,7 @@ $$\boxed{t_{2022} \approx +22{,}85\,\%}$$
 
 #### Solution
 
-- **Informer et faciliter l’achat.** Le site marchand, disponible en quatre langues, donne accès au catalogue. Le moteur de recherche facilite le choix d’un produit et la FAQ répond aux questions courantes (document 11 et présentation du cas).
+- **Informer et faciliter l’achat.** Le site marchand, traduit dans quatre langues, donne accès au catalogue. Le moteur de recherche facilite le choix d’un produit et la FAQ répond aux questions courantes (document 11 et présentation du cas).
 - **Assister le client.** Le chat en direct permet un échange rapide. Le formulaire de contact permet de préciser la demande et de renseigner le numéro de commande. Le site indique aussi un numéro de téléphone pour joindre le service client (document 11).
 - **Entretenir la relation.** Les réseaux sociaux et le blog prolongent le contact avec la communauté. La newsletter informe les abonnés des promotions, événements et nouvelles marques. La réduction de 10 € dès 99 € d’achat, sous les conditions indiquées, encourage la première commande (documents 11 et 12).
 - **Gérer le compte et instaurer la confiance.** Le compte protégé par un mot de passe regroupe des données utiles au suivi de la relation. Le formulaire précise que le téléphone facilite les échanges lors de la livraison. La politique de confidentialité informe le client sur la collecte, l’utilisation et le partage de ses données (document 12).

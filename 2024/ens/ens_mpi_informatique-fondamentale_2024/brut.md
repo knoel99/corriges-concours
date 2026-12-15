@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Couverture minimale d’un graphe** est l’épreuve de quatre heures commune à MP et MPI. Les 37 questions sont numérotées en continu, avec le repère du sujet au début de chaque solution. On note $n$ le nombre de sommets de $G$ et $m$ son nombre d’arêtes. On écrit $uv$ pour l’arête $\{u,v\}$.
@@ -142,7 +144,7 @@ TailleArbre(T)
     renvoyer D[r]
 ```
 
-Pour une feuille sans enfant, les trois valeurs sont $1,0,0$ dans cet ordre. L’absence de cycle permet d’éviter les retours en excluant seulement le parent. Il y a un appel par sommet et chaque arête est lue dans deux voisinages, avec travail constant par lecture. On obtient **$\tau(T)=D(r)$ en temps $O(n)$**.
+Pour une feuille sans enfant, les trois valeurs sont $1,0,0$ dans cet ordre. L’absence de cycle permet d’éviter les retours en excluant seulement le parent. On suppose, comme en II.2, que l’énumération des voisins de $v$ coûte $O(1+|T[v]|)$. Il y a un appel par sommet et chaque arête est lue dans deux voisinages, avec travail constant par lecture. On obtient **$\tau(T)=D(r)$ en temps $O(n)$**.
 
 ## Partie III — Heuristiques et approximation
 
@@ -429,12 +431,10 @@ Pour obtenir la couverture minimale, on minimise $x_a+x_b+x_c+x_d+x_e$ sous ces 
 
 **VI.2.** Toutes les coordonnées proposées sont dans $[0,1]$. Il reste à vérifier les six contraintes d’arête.
 
-| Vecteur dans l’ordre du sujet | Verdict et justification |
-| --- | --- |
-| $(1/2,1/2,1/2,1/2,1/2)$ | **Admissible, taille $5/2$**. Chaque somme d’arête vaut un. |
-| $(1/3,1/3,2/3,2/3,1/3)$ | **Non admissible**. Les sommes sur $ab$ et $ae$ ne valent que $2/3$. |
-| $(1,1,0,1,0)$ | **Non admissible**. La somme sur $ce$ est nulle. |
-| $(1,0,1,1,0)$ | **Admissible, taille $3$**. Les deux seuls zéros sont en $b$ et $e$, non adjacents. |
+- $(1/2,1/2,1/2,1/2,1/2)$ est **admissible, de taille $5/2$**. Chaque somme d’arête vaut un.
+- $(1/3,1/3,2/3,2/3,1/3)$ est **non admissible**. Les sommes sur $ab$ et $ae$ ne valent que $2/3$.
+- $(1,1,0,1,0)$ est **non admissible**. La somme sur $ce$ est nulle.
+- $(1,0,1,1,0)$ est **admissible, de taille $3$**. Les deux seuls zéros sont en $b$ et $e$, non adjacents.
 
 ### Q30
 
@@ -497,7 +497,7 @@ Toute arête qui touche $V_1$ est couverte par $S$. D’après VI.4, une arête 
 
 **VI.7.** Écrivons $A=V_1\setminus S^\ast$ et $B=V_0\cap S^\ast$. Si $V_0\cup V_1$ est vide, le pas vaut zéro et $y=x$. Sinon, posons $U=V_0\cup V_1$. Le pas du sujet est la plus petite distance au seuil lorsque $v$ parcourt $U$.
 
-$$\varepsilon=\min_v\left|x_v-\tfrac12\right|$$
+$$\varepsilon=\min_{v\in U}\left|x_v-\tfrac12\right|$$
 
 Dans ce cas, le pas est strictement positif puisque les distances sont toutes non nulles et en nombre fini. En retranchant $\varepsilon$ sur $A$, on reste au moins à $1/2$. En l’ajoutant sur $B$, on reste au plus à $1/2$. Les autres coordonnées ne changent pas. Toutes restent ainsi dans $[0,1]$.
 

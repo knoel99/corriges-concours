@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve d’ingénierie, innovation et développement durable, spécialité systèmes d’information et numérique, dure 4 heures. La partie commune (12 points, 2 h 30 indicatives) étudie la récupération de chaleur, les performances thermiques et le choix du dissipateur. La partie spécifique SIN (8 points, 1 h 30 indicative) évalue les capacités de calcul et de communication du parc de 240 radiateurs, puis traite l’ajout d’une mesure de qualité de l’air. Les deux parties sont indépendantes.
@@ -127,7 +129,7 @@ Dans le DR1.4, compléter les deux losanges en testant successivement **$\vareps
 | Oui au troisième test | $F_u=0{,}60\,F_{\max}$ |
 | Non au troisième test | $F_u=0{,}40\,F_{\max}$ |
 
-La dernière branche couvre $\varepsilon\leq 0{,}5\,^\circ\mathrm{C}$ dans le DR1.4, y compris lorsque la température ambiante excède la consigne.
+Si l’on exigeait en plus que la température ambiante dépasse la consigne, comme le suggère la dernière ligne du tableau, les écarts de 0 à 0,5 °C resteraient sans fréquence attribuée. On suit donc le dernier « non » du DR1.4, qui couvre tout écart $\varepsilon\leq 0{,}5\,^\circ\mathrm{C}$, y compris lorsque la température ambiante excède la consigne.
 
 ### Q2.5
 
@@ -150,12 +152,12 @@ La consigne passe de 16,5 à 19,5 °C à 6 h 45 et revient à 16,5 °C à 9 h. L
 Pendant le palier haut de la consigne, les passages de l’ambiante par 17,5 °C, 18,5 °C puis 19,0 °C correspondent aux trois abaissements de fréquence. Le basculement à 40 % se situe à la précision du graphe autour de 8 h. Une lecture de l’ambiante juste sous 19 °C à 8 h donne encore 60 % jusqu’au franchissement.
 
 ```text
-100 %         ┌───────┐
- 80 %         │       └────┐
- 60 %         │            └────┐
- 40 % ────────┘                 └─────────────────────────
-      |       |       |    |    |                        |
-      t0      t1      t2   t3   t4                       t5
+100 %          ┌──────┐
+ 80 %          │      └────┐
+ 60 %          │           └──┐
+ 40 % ─────────┘              └────────────────────────────────────
+      |        |      |    |  |                                   |
+      t0       t1     t2   t3 t4                                  t5
 ```
 
 | Repère | t0 | t1 | t2 | t3 | t4 | t5 |
@@ -235,7 +237,7 @@ $$\boxed{g=37\,\%}$$
 
 #### Solution
 
-Sur le DT1.9, la zone de sélection est au-dessus du seuil de conductivité de 100 W·m⁻¹·°C⁻¹, seuil inclus, et à gauche de la limite de 10 €/kg. Les trois familles visées sont les **alliages d’aluminium, de magnésium et de cuivre**. Le cartouche du cuivre jouxte la limite de prix, ce qui conduit à une lecture à l’échelle des familles sur ce diagramme.
+Sur le DT1.9, la zone de sélection est au-dessus du seuil de conductivité de 100 W·m⁻¹·°C⁻¹, seuil inclus, et à gauche de la limite de 10 €/kg. Les trois familles visées sont les **alliages d’aluminium, de magnésium et de cuivre**. Le cartouche des alliages de cuivre chevauche la limite de 10 €/kg. Il faut donc vérifier que le prix de l’alliage retenu est strictement inférieur à cette limite.
 
 ### Q2.10
 
@@ -376,7 +378,13 @@ $$V_{\mathrm{retour}}=0{,}70\times 58{,}752\ \mathrm{To}$$
 
 $$V_{\mathrm{retour}}\approx 41{,}13\ \mathrm{To}\ \text{en 24 h}$$
 
-Ce volume sortant minimal reste sous le seuil de 55 To.
+Ce volume sortant minimal reste sous le seuil de 55 To. Pour calculer le maximum, on prend 100 % pendant 3 h et 40 % pendant les 21 h restantes. En 24 h, les 240 radiateurs peuvent alors renvoyer
+
+$$V_{\mathrm{retour,max}}=0{,}70\times 240\times(3\times 24+21\times 9{,}6)\ \mathrm{Go}$$
+
+$$\boxed{V_{\mathrm{retour,max}}=45{,}9648\ \mathrm{To}}$$
+
+**Si le seuil de 55 To porte sur les résultats renvoyés, le parc ne peut pas l’atteindre dans les conditions de la question A.2.**
 
 ## Partie B — Ajout d’une fonction supplémentaire au radiateur Q.RAD
 
@@ -388,7 +396,7 @@ Les compléments à porter sur le DRS2 suivent le trajet de l’information.
 
 | Fonction ou sortie | Éléments du système modifié |
 | --- | --- |
-| **Acquérir** | Ajouter la mesure de concentration de CO₂ et celle des COV aux entrées de l’écran tactile et de la thermistance. |
+| **Acquérir** | Ajouter un capteur de CO₂ et un capteur de COV aux côtés de l’écran tactile et de la thermistance. |
 | Traiter | Le microcontrôleur de la carte de commande exploite les deux mesures pour déterminer l’état de qualité de l’air. |
 | **Communiquer** | Ajouter le module de communication Bluetooth, qui transmet l’information au smartphone. |
 | **Affichages** | Ajouter l’affichage de la qualité de l’air dans l’application du smartphone, en complément des affichages de l’écran tactile. |
@@ -431,7 +439,7 @@ Sur le DRS3, tracer les liaisons suivantes selon les DTS6 et DTS7. Les deux modu
 
 Dans le programme de gauche du DRS4, les trois cases de COV valent **3, 2, 1** de haut en bas. Les trois cases de CO₂ valent également **3, 2, 1** de haut en bas.
 
-Pour respecter le DTS8 aux égalités, les seuils bas sont inclus dans le niveau 2. Pour obtenir la couleur globale, la carte envoie une seule valeur par paire de mesures, correspondant au niveau le plus défavorable. Une transcription Python de cette logique, avec `Serial` représentant le port série, est
+Remplir les six cases ne suffit pas. Pour inclure les seuils bas dans le niveau 2 comme le demande le DTS8, il faut remplacer `> 50` et `> 500` par `>= 50` et `>= 500`. Il faut aussi remplacer les deux envois successifs du DRS4 par un seul envoi par paire de mesures, en retenant le niveau le plus défavorable. Une transcription Python de cette logique, avec `Serial` représentant le port série, est
 
 ```python
 if sgp.TCOV > 750 or sgp.eCO2 > 1000:

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Téléphonie mobile » dure 4 heures, calculatrice autorisée. Ses 55 questions se répartissent en trois parties indépendantes : blindage électromagnétique par l’aluminium (Q1 à Q23), échantillonnage et filtrage d’une dictée (Q24 à Q41), rayonnement d’une antenne et interférences à la réception (Q42 à Q55).
@@ -133,7 +135,10 @@ $$\boxed{k_t^2=-i\omega\mu_0\gamma_0.}$$
 
 En identifiant les parties réelle et imaginaire du carré de $\alpha+i\beta$, on obtient $\alpha^2-\beta^2=0$ et $2\alpha\beta=-\omega\mu_0\gamma_0$. La racine de partie réelle positive est caractérisée par
 
-$$\boxed{\alpha=\sqrt{\frac{\omega\mu_0\gamma_0}{2}},\qquad \beta=-\alpha.}$$
+$$\boxed{\begin{aligned}
+\alpha&=\sqrt{\frac{\omega\mu_0\gamma_0}{2}},\\
+\beta&=-\alpha.
+\end{aligned}}$$
 
 ### Q14
 #### Solution
@@ -151,11 +156,35 @@ $$\boxed{\vec E_c(z,t)=E_{0,c}e^{-z/\delta}\cos\left(\omega t-\frac{z}{\delta}\r
 
 Choisissons $t=0$. En abscisse $z\geq0$, en ordonnée $E_{c,x}/E_{0,c}$, le tracé est celui du **cosinus amorti** suivant, entre les enveloppes $\pm e^{-z/\delta}$ :
 
+```text
+E_c,x / E_0,c
+     1 |*
+       | *
+       |  *
+       |   *.
+   0,5 |    *..
+       |     **...
+       |       ** ....
+       |         **   .........
+     0 +-----------******-----*******************> z/δ
+       |              ...*****.
+       |          ....
+       |       ...
+  -0,5 |     ..
+       |   ..
+       |  .
+       | .
+    -1 |.
+        0       1 (δ)   2       3       4       5
+```
+
+Les astérisques représentent le champ et les points indiquent les enveloppes.
+
 | $z$ | $0$ | $\boldsymbol{\delta}$ | $\pi\delta/2$ | $3\pi\delta/4$ | $3\pi\delta/2$ | $7\pi\delta/4$ |
 |---|---:|---:|---:|---:|---:|---:|
 | $e^{-z/\delta}\cos(z/\delta)$ | $1$ | $0{,}199$ | $0$ | $-0{,}067$ | $0$ | $0{,}0029$ |
 
-Relier par une courbe décroissante jusqu’au premier minimum en $3\pi\delta/4$, puis croissante jusqu’au maximum suivant ; poursuivre les oscillations vers zéro. À l’abscisse **$\delta$**, l’enveloppe supérieure vaut $1/e$.
+La courbe décroît jusqu’au premier minimum en $3\pi\delta/4$, puis oscille vers zéro. À l’abscisse **$\delta$**, l’enveloppe supérieure vaut $1/e$.
 
 ### Q16
 #### Solution
@@ -239,7 +268,25 @@ Seule cette fraction de la puissance incidente entre dans le demi-espace métall
 
 $$\boxed{s(t)=1{,}5[1+\sin(2\pi\,100t)]\ \mathrm V.}$$
 
-Tracé sur une période : relier sinusoïdalement les points ci-dessous et répéter tous les $10\ \mathrm{ms}$.
+Le motif se répète tous les $10\ \mathrm{ms}$.
+
+```text
+s (V)
+     3 |        *****
+       |      **     **
+       |    **         **
+       |   *             *
+       |  *               *
+       | *                 *
+   1,5 |*                   *                   *
+       |                     *                 *
+       |                      *               *
+       |                       *             *
+       |                        **         **
+       |                          **     **
+     0 +----------------------------*****--------> t (ms)
+        0         2,5       5         7,5       10
+```
 
 | $t$ (ms) | 0 | 2,5 | 5 | 7,5 | 10 |
 |---|---:|---:|---:|---:|---:|
@@ -262,7 +309,7 @@ $$\boxed{t_{\mathrm{haut}}=\frac{\alpha}{f_e}=20\ \mu\mathrm s.}$$
 ### Q27
 #### Solution
 
-La sortie doit suivre brièvement l’entrée pendant les $20\ \mu\mathrm s$ de fermeture, puis rester pratiquement constante pendant les $980\ \mu\mathrm s$ d’ouverture. On attend **une sinusoïde approchée en escalier**, à raison de $f_e/f=10$ acquisitions par période, et non des impulsions retombant à zéro.
+Sur la figure 4, $V_{\mathrm{ech}}(t)$ suit la sinusoïde $s(t)$ par paliers. La sortie suit brièvement l’entrée pendant les $20\ \mu\mathrm s$ de fermeture, puis reste pratiquement constante pendant les $980\ \mu\mathrm s$ d’ouverture. Il y a $f_e/f=10$ acquisitions par période. Près des extrema, des acquisitions successives donnent des tensions presque égales et les paliers paraissent plus larges.
 
 ### Q28
 #### Solution
@@ -286,7 +333,52 @@ $$s_3(t)=\frac S2+\frac{2S}{\pi}\left(\sin u+\frac{\sin 3u}{3}+\frac{\sin 5u}{5}
 
 C’est une approximation d’un **créneau de période $1/f\simeq9{,}09\ \mathrm{ms}$**, de niveau $S$ sur la première demi-période et 0 sur la seconde. La somme tronquée ondule sur les paliers et vaut $S/2$ aux transitions.
 
-Spectre d’amplitude unilatéral : tracer les bâtons suivants, sans harmonique pair.
+```text
+s_3 / S
+       |
+       |   **     **     **     **
+     1 |  *  **  *  ** **  *  **  *
+       |       **     *     **
+       |
+       |
+  0,75 | *                         *
+       |
+       |
+       |
+   0,5 |*                           *                           *
+       |
+       |
+       |
+  0,25 |                             *                         *
+       |
+       |
+       |                                   **     *     **
+     0 +------------------------------*--**--*--**-**--*--**--*--> t/T
+       |                               **     **     **     **
+       |
+        0             1/4           1/2           3/4           1
+```
+
+Le spectre d’amplitude unilatéral contient uniquement la composante continue et les quatre harmoniques impairs retenus.
+
+```text
+Amplitude / S
+  0,65 |      *
+       |      |
+       |      |
+       |*     |
+       ||     |
+       ||     |
+  0,35 ||     |
+       ||     |
+       ||     |
+       ||     |           *
+       ||     |           |           *
+       ||     |           |           |           *
+       ||     |           |           |           |
+     0 ++-----+-----------+-----------+-----------+--> f (Hz)
+        0     110         330         550         770
+```
 
 | Fréquence (Hz) | 0 | 110 | 330 | 550 | 770 |
 |---|---:|---:|---:|---:|---:|
@@ -295,7 +387,7 @@ Spectre d’amplitude unilatéral : tracer les bâtons suivants, sans harmonique
 ### Q30
 #### Solution
 
-Pour chacune des quatre raies alternatives de fréquence $\nu_k=(2k+1)f$, les abscisses positives sont les valeurs de $|mf_e\pm\nu_k|$, pour $m$ entier. Voici les raies d’origine et les premières images :
+Aux instants $nT_e$, un décalage de fréquence de $mf_e$ ajoute une phase $2\pi mn$, ce qui laisse les échantillons inchangés. Pour chacune des quatre raies alternatives de fréquence $\nu_k=(2k+1)f$, les abscisses positives sont donc les valeurs de $|mf_e\pm\nu_k|$, pour $m$ entier.
 
 | $\nu_k$ (Hz) | $f_e-\nu_k$ (Hz) | $f_e+\nu_k$ (Hz) |
 |---:|---:|---:|
@@ -304,7 +396,30 @@ Pour chacune des quatre raies alternatives de fréquence $\nu_k=(2k+1)f$, les ab
 | 550 | 450 | 1550 |
 | 770 | 230 | 1770 |
 
-On poursuit par translations de $f_e$. Pour un maintien idéal sur $T_e$, la hauteur de chaque image à la fréquence $\nu$ est celle de la raie d’origine avant maintien, multipliée par $\left|\sin(\pi\nu T_e)/(\pi\nu T_e)\right|$. La composante continue donne $S/2$ à zéro ; ses copies aux multiples non nuls de $f_e$ sont annulées par le maintien idéal. **Dans la bande de 0 à 500 Hz figurent donc 0, 110, 230, 330 et 450 Hz** pour le signal tronqué.
+On poursuit par translations de $f_e$. Le maintien idéal pondère chaque raie à la fréquence $\nu$ par la moyenne de $e^{-2i\pi\nu t}$ sur un palier de durée $T_e$. On multiplie donc la hauteur de la raie d’origine par $\left|\sin(\pi\nu T_e)/(\pi\nu T_e)\right|$.
+
+La composante continue donne $S/2$ à zéro, et ses copies aux multiples non nuls de $f_e$ sont annulées par le maintien idéal. **Dans la bande de 0 à 500 Hz figurent donc 0, 110, 230, 330 et 450 Hz** pour le signal tronqué.
+
+Le tracé montre les raies jusqu’à $2\ \mathrm{kHz}$. Les points isolés signalent les raies les plus faibles.
+
+```text
+Amplitude / S
+  0,65 |
+       |   *
+       |   |
+       |*  |
+       ||  |
+       ||  |
+  0,35 ||  |
+       ||  |
+       ||  |
+       ||  |      *
+       ||  |      |
+       ||  |   *  |   *     *      *
+       ||  |   |  |   | *   |  .   |     *   .  *   * *   *  .   *
+     0 ++--+---+--+---+-+---+--+---+-----+---+--+---+-+---+--+---+---> f (Hz)
+        0              500            1000           1500           2000
+```
 
 ### Q31
 #### Solution
@@ -372,15 +487,17 @@ Les coefficients étant connus, il manque **la condition initiale $S_s[0]$**. On
 ### Q40
 #### Solution
 
-Il faut atténuer **la bande haute où le spectre avec cris présente un excès par rapport au spectre au calme**, tout en conservant les fréquences utiles de la parole. Si $f_u$ est le haut de la bande utile et $f_b>f_u$ le début de la bande dominée par le bruit, un choix possible est $f_c=\sqrt{f_u f_b}$. **La figure 7 n’est pas lisible dans l’extrait : aucune coupure chiffrée en hertz ne peut être justifiée par cette source.**
+La figure 7 montre un excès dans le spectre avec cris au-delà de $2\ \mathrm{kHz}$, surtout entre $2{,}5$ et $3\ \mathrm{kHz}$, avec un maximum vers $2{,}8\ \mathrm{kHz}$. Les composantes principales de la dictée au calme se trouvent sous $1\ \mathrm{kHz}$.
+
+On choisit **$f_c=1{,}0\ \mathrm{kHz}$**. Le gain en amplitude du passe-bas vaut alors environ $0{,}89$ à $500\ \mathrm{Hz}$ et $0{,}34$ à $2{,}8\ \mathrm{kHz}$.
 
 ### Q41
 #### Solution
 
-À la suite de la lecture de la figure 8, on applique Q38 avec $T_e/\tau=2\pi f_c/f_e$. Le programme prend la coupure en paramètre. Pour un pas non petit, il intègre le même filtre RC en supposant l’entrée constante entre deux échantillons, ce qui remplace le coefficient $u=T_e/\tau$ par $1-e^{-u}$.
+À la suite du code de la figure 8, on applique Q38 avec $f_c=1{,}0\ \mathrm{kHz}$ et $T_e/\tau=2\pi f_c/f_e$. Pour un pas non petit, le programme intègre le même filtre RC en supposant l’entrée constante entre deux échantillons, ce qui remplace le coefficient $u=T_e/\tau$ par $1-e^{-u}$.
 
 ```python
-fc = float(input("Coupure retenue (Hz) : "))
+fc = 1000.0  # Hz, d’après la figure 7
 if not 0 < fc < fe / 2:
     raise ValueError("Coupure hors de la bande utilisable")
 

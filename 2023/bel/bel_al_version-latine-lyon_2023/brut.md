@@ -4,19 +4,22 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-**Corrigé incomplet.** Pour la version latine de l’ENS de Lyon, série Lettres et arts, la notice fournie renvoie à la [page 5 du fascicule de spécialité LC 363](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=5). Elle ne reproduit pas le passage à traduire.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 **Problématique** · Comment rendre en français les liens entre les propositions et les rapports de temps du texte latin ?
 
-## Version latine
+## Un hiver chez les barbares
 
-### Q1
-#### Solution
+Ovide, *Tristes*, III, 10, v. 5–32.
 
-**Aucune phrase latine ne figure dans le document fourni.** La mention « Épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. » indique la provenance du sujet. Elle ne permet d’identifier ni l’auteur ni les limites de l’extrait.
+Les Sauromates, peuple farouche, les Besses et les Gètes m’entourent. Comme ces noms sont indignes de mon talent ! Pourtant, tant que l’air reste tiède, le Danube s’interpose et nous protège. De ses eaux encore liquides, il repousse les assauts.
 
-## Bilan
+Mais quand le sombre hiver a montré son visage hérissé et que la terre a blanchi sous un gel dur comme le marbre, tant que Borée et la neige empêchent de vivre sous l’Ourse, on voit alors que ces peuples sont accablés par un ciel qui tremble.
 
-La traduction française intégrale reste à établir à partir de la page 5, avec sa consigne et ses éventuelles notes.
+La neige jonche le sol. Pour que ni le soleil ni les pluies ne la fassent fondre une fois tombée, Borée la durcit et la fait durer sans fin. Ainsi, avant même que la première couche ait fondu, une seconde vient la recouvrir et subsiste souvent deux ans en maints endroits. La force de l’Aquilon déchaîné est telle qu’il rase les hautes tours et emporte les toits qu’il a arrachés.
+
+Les habitants se protègent des froids rigoureux avec des peaux et des braies cousues. Le visage est la seule partie du corps qui reste à découvert. Souvent, les cheveux auxquels pendent des glaçons crissent quand ils remuent, et la barbe luit, toute blanche sous le givre qui la recouvre.
+
+Une fois hors de la jarre, le vin reste solide et en garde la forme. Ils boivent du vin pur, mais on le leur sert en morceaux au lieu de le puiser à l’état liquide. Pourquoi dirais-je comment les ruisseaux, enchaînés par le froid, se figent, et comment on taille dans le lac pour en extraire des eaux devenues cassantes ?
+
+Le Danube lui-même, qui, non moins large que le fleuve aux papyrus, se mêle à la vaste mer par de nombreuses embouchures, gèle quand les vents durcissent ses eaux bleues et se glisse jusque dans la mer sous une couverture de glace. Là où les barques avaient navigué, on passe maintenant à pied, et le sabot du cheval frappe les eaux durcies par le froid.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures et compte quatre exercices indépendants, tous obligatoires. La calculatrice est autorisée dans les conditions de l’énoncé.
@@ -86,16 +88,23 @@ $$
 
 #### Solution
 
-Comme le dénominateur $x$ est positif, le signe de $f''(x)$ est celui de $2x-1$. Ainsi $f'$ décroît strictement jusqu’à $\frac12$, puis croît strictement. À l’abscisse $\frac12$, les termes $2x$ et $-1$ se compensent. Comme $\ln(\frac12)=-\ln 2$, le minimum vaut
+Comme le dénominateur $x$ est positif, le signe de $f''(x)$ est celui de $2x-1$. Ainsi $f'$ décroît strictement jusqu’à $\frac12$, puis croît strictement.
+
+À l’abscisse $\frac12$, les termes $2x$ et $-1$ se compensent. Comme $\ln(\frac12)=-\ln 2$, le minimum vaut
 
 $$
 \boxed{f'\left(\tfrac12\right)=\ln 2}
 $$
 
-| $x$ | $0$ | | $\frac12$ | | $+\infty$ |
-| --- | --- | :---: | :---: | :---: | --- |
-| Signe de $f''(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f'$ | | $\searrow$ | $\ln 2$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \tfrac12 & & +\infty \\
+\hline
+\text{Signe de } f''(x) & & - & 0 & + & \\
+\hline
+\text{Variations de } f' & & \searrow & \ln 2 & \nearrow &
+\end{array}
+$$
 
 > [!PIEGE]
 > Le tableau porte sur $f'$. La ligne de signe est donc celle de $f''$ et l’extremum est une valeur de $f'$. Pour calculer cette valeur, utiliser $\ln(1/a)=-\ln a$ pour $a>0$.
@@ -128,10 +137,15 @@ $$
 
 Le signe de $g'(x)$ est celui de $x-1$. La fonction $g$ décroît strictement jusqu’à $1$, puis croît strictement. Son minimum est $g(1)=1$, car $\ln 1=0$.
 
-| $x$ | $0$ | | $1$ | | $+\infty$ |
-| --- | --- | :---: | :---: | :---: | --- |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | | $\searrow$ | $1$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & 1 & & +\infty \\
+\hline
+\text{Signe de } g'(x) & & - & 0 & + & \\
+\hline
+\text{Variations de } g & & \searrow & 1 & \nearrow &
+\end{array}
+$$
 
 ### Q2
 
@@ -161,13 +175,15 @@ Une récurrence comporte une initialisation et un passage d’un rang au suivant
 
 On prouve par récurrence les trois inégalités demandées.
 
-**Initialisation.** On a $u_0=\frac12$. Comme $g(\frac12)\ge 1$ (partie B, Q1), on obtient
+**Initialisation.** On a $u_0=\frac12$. D’après la factorisation $f(x)=xg(x)$ (partie B, Q2), on obtient
 
 $$
 u_1-u_0=u_0\bigl(g(u_0)-1\bigr)
 $$
 
-Ce produit est positif ou nul. De plus, $f$ est croissante et $u_0\le 1$, d’où $u_1\le f(1)$. Or $f(1)=1$. Les trois inégalités sont donc vérifiées au rang $0$.
+Ce produit est positif ou nul, car $u_0>0$ et $g(u_0)\ge 1$ (partie B, Q1).
+
+De plus, $f$ est croissante et $u_0\le 1$, d’où $u_1\le f(1)$. Or $f(1)=1$. Les trois inégalités sont donc vérifiées au rang $0$.
 
 **Hérédité.** Supposons les inégalités vraies au rang $n$. On a alors $\frac12\le u_{n+1}$ par transitivité. La croissance de $f$ appliquée à $u_n\le u_{n+1}$ donne
 
@@ -180,7 +196,7 @@ Appliquée à $u_{n+1}\le1$, elle donne $u_{n+2}\le f(1)$, donc $u_{n+2}\le 1$. 
 **Conclusion.** Les trois inégalités $\frac12\le u_n$, $u_n\le u_{n+1}$ et $u_{n+1}\le1$ sont vraies pour tout entier naturel.
 
 > [!METHODE]
-> Pour montrer qu’un intervalle est stable par une fonction croissante, encadrer l’image d’un point de l’intervalle par les images des extrémités. La comparaison des images de deux termes successifs donne ensuite la monotonie.
+> Pour montrer qu’un segment est stable par une fonction croissante, encadrer l’image d’un point du segment par les images de ses extrémités. La comparaison des images de deux termes successifs donne ensuite la monotonie.
 
 ### Q2
 
@@ -333,7 +349,9 @@ $$
 v_{n+1}=0{,}5(g_n-0{,}4)
 $$
 
-Donc $v_{n+1}=0{,}5v_n$. De plus, $v_1$ est la différence entre $0{,}5$ et $0{,}4$. **La suite $(v_n)$ est géométrique de premier terme $v_1=0{,}1$ et de raison $0{,}5$.**
+Donc $v_{n+1}=0{,}5v_n$. De plus, $v_1$ est la différence entre $0{,}5$ et $0{,}4$.
+
+**La suite $(v_n)$ est géométrique de premier terme $v_1=0{,}1$ et de raison $0{,}5$.**
 
 **b.** Le terme général de la suite géométrique est
 
@@ -348,7 +366,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour une récurrence affine $a_{n+1}=qa_n+b$, chercher une constante $L$ telle que $L=qL+b$. En soustrayant la relation vérifiée par $L$, l’écart $a_n-L$ suit une récurrence géométrique.
+> Pour une récurrence affine $a_{n+1}=qa_n+b$ avec $q\ne 1$, chercher le point fixe $L$. Il vérifie $L=qL+b$. En soustrayant cette égalité à la relation de récurrence, on obtient une suite géométrique de terme général $a_n-L$.
 
 ### Q6
 
@@ -433,7 +451,9 @@ def seuil(e):
     return n
 ```
 
-La variable `g` contient $g_n$ à chaque test. La boucle s’arrête puisque $g_n$ tend vers $0{,}4$ et que $e>0$. Elle s’arrête au premier rang où $g_n\le 0{,}4+e$. Par décroissance, tous les termes suivants satisfont aussi cette inégalité.
+En calcul exact, la variable `g` contient $g_n$ à chaque test. La boucle s’arrête puisque $g_n$ tend vers $0{,}4$ et que $e>0$. Elle s’arrête au premier rang où $g_n\le 0{,}4+e$. Par décroissance, tous les termes suivants satisfont aussi cette inégalité.
+
+En Python, les arrondis peuvent modifier le rang renvoyé pour de très petites valeurs de `e`.
 
 > [!PIEGE]
 > La condition de poursuite doit être stricte puisque l’égalité satisfait le seuil. Le test dès l’entrée dans la boucle permet aussi de renvoyer le rang $1$ si la probabilité initiale satisfait déjà la condition.
@@ -636,7 +656,9 @@ $$
 
 #### Solution
 
-Le point $H$ est le pied de la hauteur issue de $C$ sur $(AB)$. Les coordonnées de $\overrightarrow{AB}$ sont $(1\,;\,-1\,;\,0)$. La longueur $AB$ vaut donc $\sqrt{2}$. En prenant $[AB]$ comme base,
+Le point $H$ est le pied de la hauteur issue de $C$ sur $(AB)$.
+
+Les coordonnées de $\overrightarrow{AB}$ sont $(1\,;\,-1\,;\,0)$. La longueur $AB$ vaut donc $\sqrt{2}$. En prenant $[AB]$ comme base,
 
 $$
 S=\frac{AB\times HC}{2}
@@ -660,7 +682,9 @@ Dans un triangle rectangle, le cosinus d’un angle aigu est le quotient de la l
 
 #### Solution
 
-Comme $H$ et $C'$ appartiennent à $(P)$, la droite qui les relie est contenue dans ce plan. Elle est donc perpendiculaire à $(CC')$, la droite de projection. Le triangle $HCC'$ est rectangle en $C'$. Pour l’angle $\alpha=\widehat{CHC'}$, le côté adjacent est $[HC']$ et l’hypoténuse est $[HC]$. Il vient
+Comme $H$ et $C'$ appartiennent à $(P)$, la droite qui les relie est contenue dans ce plan. Elle est donc perpendiculaire à $(CC')$, la droite de projection. Le triangle $HCC'$ est rectangle en $C'$.
+
+Pour l’angle $\alpha=\widehat{CHC'}$, le côté adjacent est $[HC']$ et l’hypoténuse est $[HC]$. Il vient
 
 $$
 \cos(\alpha)=\frac{HC'}{HC}
@@ -717,6 +741,6 @@ $$
 ## Bilan
 
 - Pour une suite récurrente définie par une fonction croissante, s’entraîner à prouver simultanément la stabilité d’un intervalle et la monotonie. Le théorème de convergence monotone s’applique avant la recherche du point fixe.
-- Pour un modèle à deux issues, construire l’arbre au rang $n$ et au rang suivant, puis écrire les probabilités totales. Une récurrence affine se traite en regardant l’écart à son point fixe. Refaire le calcul du seuil et vérifier le premier rang avec deux termes consécutifs.
+- Pour un modèle à deux issues, construire l’arbre au rang $n$ et au rang suivant, puis écrire les probabilités totales. Ici, on étudie l’écart entre $g_n$ et le point fixe de la récurrence. Refaire le calcul du seuil et vérifier le premier rang avec deux termes consécutifs.
 - Pour exploiter une représentation de dérivée, distinguer ses variations, qui renseignent sur la convexité de la fonction, et son signe, qui renseigne sur la monotonie de la fonction.
 - En géométrie, revoir le lien entre vecteur normal, produit scalaire et projection. Les questions sur le pied d’une hauteur et sur le rapport d’aires se réutilisent avec d’autres coordonnées.

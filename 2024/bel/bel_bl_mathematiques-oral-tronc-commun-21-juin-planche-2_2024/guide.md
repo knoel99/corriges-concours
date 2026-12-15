@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette planche de l’oral de mathématiques du concours d’entrée à l’ENS Paris, voie B/L, comporte deux exercices indépendants à présenter dans l’ordre de son choix. La préparation dure 90 minutes et l’interrogation environ 30 minutes. L’énoncé recommande de consacrer 10 à 15 minutes à l’exposé initial, avec un maximum de 15 minutes.

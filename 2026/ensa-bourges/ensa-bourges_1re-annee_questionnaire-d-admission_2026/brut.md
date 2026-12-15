@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le *Questionnaire de motivation et de culture personnelle* se remplit en ligne lors de l’inscription. Les sept rubriques sont celles du formulaire. Les repères Q1 à Q12 suivent ses douze puces principales.
@@ -78,7 +80,7 @@ Je parle **français** au quotidien et je peux tenir une conversation courante e
 
 ### Q11
 #### Solution
-Oui. Ce qui m’attire dans le projet de Bourges 2028, c’est de voir **une ville moyenne devenir un lieu de rencontre à l’échelle européenne**. À l’ENSA, j’aimerais faire entendre Bourges à des étudiants d’une autre ville d’Europe en échangeant des cartes postales sonores.
+Oui. Ce qui m’attire dans le projet de Bourges 2028, c’est **La Matrice, un réseau qui fait coopérer des villes à taille humaine en France et ailleurs en Europe**. À l’ENSA, j’aimerais faire entendre Bourges à des étudiants d’une autre ville du réseau en échangeant des cartes postales sonores.
 
 Chaque groupe enverrait une minute de son sans nommer le lieu. L’autre en dessinerait le plan avant de découvrir une photo. Je me demande si la sonnerie qui me fait dessiner une cour d’école évoquerait ailleurs une gare.
 
@@ -87,7 +89,3 @@ Chaque groupe enverrait une minute de son sans nommer le lieu. L’autre en dess
 ### Q12
 #### Solution
 **Je nage deux soirs par semaine** avec une amie. On fait rarement le même nombre de longueurs, mais on s’attend toujours pour rentrer à pied. Quand je passe la soirée à reprendre un détail dans mon carnet, j’ai du mal à m’arrêter. Les jours de piscine, je sais à quelle heure je le ferme.
-
-## Bilan
-
-Pour mon premier essai de couloir, j’aimerais laisser quelqu’un le parcourir sans avoir vu mon carnet, puis lui prêter mon crayon. **Je garderais les deux plans, le sien et le mien.**

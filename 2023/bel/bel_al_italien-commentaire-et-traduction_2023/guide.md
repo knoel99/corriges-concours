@@ -4,60 +4,73 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le début du rapport de jury de l’écrit d’italien identifie *Caro Michele*, roman de Natalia Ginzburg publié en 1973. La notice renvoie à la page 14 du fascicule commun LCU 362. **Corrigé partiel.** Le dépôt ne fournit ni les lignes du roman ni les consignes propres à l’italien. Les repères Q1 et Q2 désignent ici le commentaire et la version.
+L’écrit d’italien porte sur une lettre de *Caro Michele*, roman de Natalia Ginzburg paru en 1973. Angelica écrit à Mara après la mort de son frère Michele. L’épreuve dure six heures. Un dictionnaire unilingue est autorisé.
 
-Le titre offre déjà un problème de lecture. Il faut distinguer ce que les deux mots donnent à entendre de ce que seule la suite permettrait d’affirmer. Pour travailler avec le sujet complet, commencer par lire tout l’extrait, délimiter la version et repérer les changements de voix. Garder une relecture pour comparer le français à l’italien phrase par phrase.
+Les repères Q1 et Q2 désignent le commentaire en italien de toute la lettre et la version française des lignes 14 à 34, de « Vorrei sapere… » à « … che mi piacevano. ».
+
+Lire toute la lettre avant de travailler la version. Repérer les changements de sujet dans les récits enchâssés et noter où la lettre passe du souvenir de Michele à la situation de Mara. Garder une relecture pour comparer le français à l’italien phrase par phrase.
 
 ## Commentaire en italien
 
-**Rappel de cours.** Le titre fait partie du *paratexte*, l’ensemble des éléments qui accompagnent le texte et orientent sa lecture. L’*incipit* désigne le début du texte lui-même. La ressemblance d’un titre avec un début de lettre peut créer une attente. Il faut lire les premières lignes du passage pour savoir si elles y répondent.
+**Rappel de cours.** Distinguer l’autrice, la personne qui écrit la lettre et sa destinataire. La formule d’appel et la signature identifient les deux interlocutrices. Les pronoms et les verbes indiquent ensuite comment la lettre parle de Michele et d’autres personnes.
 
 ### Q1
 > [!INDICATION]
-> Relire le titre en masquant l’adjectif, puis le rétablir. Quelle question le prénom seul n’incitait-il pas à poser ?
+> Qu’est-ce que Mara sait déjà quand Angelica prend la plume ? Comparer le nom qui figure dans le titre du roman et celui que porte la formule d’appel.
 
 > [!INDICATION]
-> Chercher dans quelles circonstances on écrirait ces deux mots ensemble. Combien de temps s’y arrêterait-on si l’on avait hâte de lire la suite du message ?
+> Relever les occupations des femmes dans la maison et les gestes d’Angelica avant l’appel. Quel effet produisent les concessions, les répétitions et la simultanéité des deux scènes ?
 
 > [!INDICATION]
-> Distinguer la personne qui tient le livre de celle qui pourrait se reconnaître dans le prénom. Que fait le titre de cette différence ?
+> Distinguer les faits que la lettre établit, les hypothèses qu’Angelica formule et les actions qu’elle propose. Comment passe-t-elle de l’enquête sur Michele à une décision sur l’enfant ?
 
 #### Solution
 
-**Passer de l’observation à la problématique.** *Michele* désigne un individu. *Caro* appelle un complément de sens, que fait apparaître en italien la question *a chi?* L’adjectif invite ainsi à chercher, à côté de la personne nommée, celle pour qui Michele est cher. Le groupe entier se lit aussi comme une apostrophe. Une voix semble s’adresser à lui.
+**Problématique** · In che modo la lettera di Angelica trasforma il racconto di una perdita in un tentativo di capire chi resta?
 
-La lecture peut alors se développer en deux temps. On fait d’abord entendre cette voix anonyme. On examine ensuite ce que devient une formule banale quand elle occupe à elle seule la place du titre. Le lecteur en vient à peser le sens d’un mot qu’il aurait pu parcourir distraitement en tête d’une lettre.
+La posizione di *caro* davanti al nome evoca la formula con cui si apre una lettera. Ma nella lettera del 12 giugno 1971, tratta da *Caro Michele* di Natalia Ginzburg, la formula d’apertura è «Cara Mara». Michele, il fratello morto di chi scrive, è l’assente attorno a cui si apre il dialogo. La firma in calce identifica Angelica, che sa già che Viola ha scritto a Mara. Può quindi parlare del lutto a qualcuno che è al corrente della perdita. La lettera mostra dapprima come il dolore alteri la vita quotidiana, poi fa emergere i limiti della ricerca su Michele e infine propone un aiuto alla destinataria.
 
-**Problématique limitée au titre** · Come fa Natalia Ginzburg a suggerire la presenza di due persone con un solo nome proprio?
+All’inizio Angelica si trova a casa della madre con la figlia (rr. 1–13). La ripetizione di «giornate immobili» contrasta con l’accumularsi delle occupazioni. Si scrivono lettere, si guardano fotografie e ci si prende cura dei vivi. Ci si rifugia nei ricordi più lontani o nei dettagli del presente. Le concessive mostrano che si può riempire la giornata senza spezzarne l’immobilità. Le due donne parlano e ridono forte per accertarsi di saperlo ancora fare. Appena tacciono, il silenzio torna a farsi sentire. Si capisce così il paradosso delle visite di Osvaldo, gradite proprio perché lasciano intatti il silenzio e l’immobilità della casa.
 
-Nel titolo *Caro Michele* l’aggettivo sembra dirci subito qualcosa del personaggio. Ma a chi è caro Michele? La domanda sposta l’attenzione dal nome che leggiamo alla voce che lo pronuncia. Ancora prima di sapere a chi appartenga quella voce, cogliamo la familiarità con cui si rivolge a Michele.
+La domanda sulle eventuali lettere ricevute da Mara (rr. 14–20) mostra che neppure i familiari sanno come Michele abbia trascorso gli ultimi tempi. Nel resoconto del delitto gli assassini sono designati con *quelli* e chi li ha cercati rimane senza nome, dietro un verbo alla terza persona plurale. Il riferimento ai gruppi politici di Bruges richiama le tensioni degli anni di piombo e dà alla vicenda una dimensione europea. Il condizionale iniziale esprime il desiderio di sapere. Il ripetersi di *credo*, invece, mantiene sul piano delle congetture sia i contatti con quei gruppi sia le ragioni dell’omicidio. I futuri annunciano che a una serie di ipotesi ne seguirà un’altra. La ricerca è destinata a continuare anche se Angelica non si aspetta una risposta chiara.
 
-La posizione di *caro* davanti al nome evoca la formula con cui si apre una lettera. La si può scrivere quasi senza pensarci. Per capire quanto affetto ci sia in quel *caro*, cercheremmo qualche indizio nel seguito della lettera. Facendo di quelle due parole un titolo, Ginzburg ci invita a soffermarci proprio su ciò che avremmo letto di corsa. **Sulla soglia di un libro aperto a tutti, ci troviamo a leggere parole che sembrano destinate a uno solo.**
+Le difficoltà del racconto stesso emergono quando Angelica ripensa alla telefonata (rr. 21–34). «Non posso pensare» ritorna proprio mentre la scrivente evoca quanto le è doloroso ricordare. Con *mentre* si sovrappongono due scene. Michele sta morendo per strada e, nello stesso momento, sua sorella lava i piatti e stende le calze di Flora, come ogni sera. La ripetizione di *tranquillamente* rende insopportabile, a posteriori, la normalità di quella sera. Il numero che Michele riesce a dare al giovane prima di morire è un ultimo legame tra fratello e sorella. Lo squillo raggiunge Angelica, che però non capisce il tedesco. La ripetizione del nome della lingua e l’elenco delle azioni di Oreste prendono il posto delle parole scambiate al telefono. A spingere Angelica a partire è il desiderio di rivedere i «riccioli rossi» del fratello, un particolare che gli restituisce la fisionomia familiare.
+
+A Bruges si possono vedere le cose che Michele ha lasciato e i luoghi che ha frequentato (rr. 35–46). La biancheria, i biscotti sbriciolati e l’orario dei treni evocano abitudini ordinarie, mentre gli abiti macchiati di sangue mostrano l’irruzione della violenza. La strada è ora piena di voci e di camion. Il giovane danese, che conosceva Michele da tre giorni, può indicare la birreria e il cinema. Angelica non riesce a sapere chi altri frequentasse Michele in città. La precisione dell’inventario rende più evidente la scarsità di quanto si sa.
+
+Con «Scrivimi» (r. 47) Angelica invita Mara a dare notizie di sé e del bambino. Michele poteva essere suo padre, ma la somiglianza che Angelica aveva cercato non le consente di stabilirlo. Il condizionale *dovremmo* introduce il dovere di occuparsene anche nell’incertezza. Il *noi* ora comprende esplicitamente Angelica, la madre e le sorelle. Angelica ammette di non saper spiegare quell’obbligo. Pensa comunque di mandare del denaro e riconosce i limiti di quell’aiuto. La chiusa riprende al maschile gli aggettivi duri con cui è stata descritta Mara e li estende a «ognuno di noi». Persino chi ha una casa e una famiglia può riconoscere in sé una parte disorientata, attratta dalla solitudine. L’espressione finale «per capirti» dà un senso a questo riconoscimento. È così che Angelica immagina di avvicinarsi a Mara.
+
+Il movente del delitto e la paternità del bambino rimangono incerti. La lettera, dalla descrizione del silenzio domestico all’invito a rispondere, fa tuttavia di quell’incertezza il punto di partenza di un legame. Angelica può offrire il proprio aiuto a Mara e provare a comprenderla.
 
 > [!METHODE]
-> Pour éprouver cette lecture, chercher si le nom de Michele ou un pronom qui renvoie à lui apparaît dans l’extrait. Vérifier si quelqu’un lui parle, parle de lui ou rapporte ses propos. En cas de changement, citer les mots qui marquent le passage d’une position à l’autre et expliquer ce que le lecteur apprend à cet endroit.
+> Pour suivre les voix dans une lettre, repérer qui parle à qui, qui parle de qui et de qui les propos sont rapportés. Citer le mot ou la construction qui marque chaque changement utile au commentaire et expliquer son effet.
 
 > [!PIEGE]
-> Une formule d’appel familière peut relever de l’usage. Elle ne suffit à établir ni la sincérité d’un sentiment, ni le lien de parenté entre deux personnes, ni la forme épistolaire du passage. Attribuer la voix à Natalia Ginzburg elle-même demanderait aussi une justification.
+> Dans la lettre, Angelica suppose des contacts politiques et un mobile. Appuyer l’évocation des années de plomb sur les groupes mentionnés et sur l’incertitude du récit.
 
 ## Traduction en français
 
-**Rappel de cours.** Une apostrophe, au sens grammatical, désigne la personne à qui l’on s’adresse. Elle peut se détacher du reste de la phrase. En italien, le sujet du verbe peut rester sous-entendu. Pour traduire, il faut donc identifier séparément la personne interpellée et celle qui accomplit l’action.
+**Rappel de cours.** En italien, le sujet du verbe peut rester sous-entendu. La troisième personne du pluriel peut aussi renvoyer à des agents indéterminés. Suivre les changements de sujet permet de savoir quand le français appelle « on » et quand il faut nommer la personne qui agit.
 
 ### Q2
 > [!INDICATION]
-> Délimiter le passage d’après la consigne de version. Si elle renvoie à des mots précis, les retrouver dans l’extrait avant de commencer. Le titre figure-t-il dans ces limites ?
+> Repérer les bornes de la version. Qui écrit, et de quels faits la personne qui écrit a-t-elle été témoin ?
 
 > [!INDICATION]
-> Pour la seule expression disponible, chercher la formule usuelle en tête d’une lettre française. Comparer le degré de familiarité obtenu avec et sans possessif.
+> Dans la phrase sur les meurtriers, suivre le rôle du pronom *li*. Identifier ensuite le sujet de chaque verbe dans le récit de l’appel et des actions qui suivent.
+
+> [!INDICATION]
+> Vérifier si *non* fait partie de la négation dans la subordonnée qui situe la sonnerie. Repérer aussi les répétitions de mots ou de structures que le français peut conserver.
 
 #### Solution
 
-**Pour la formule d’appel seule**, *Caro Michele* donne **« Cher Michele »**. En français, *cher* placé devant le prénom conserve la double valeur de l’italien. Il peut marquer l’affection tout en appartenant aux usages de la correspondance. La tournure sans possessif garde la sobriété de l’original. Conserver le prénom italien permet de retrouver le personnage sous le même nom. Lorsqu’on cite le roman dans le commentaire, on garde son titre *Caro Michele*.
+J’aimerais savoir si, ces derniers temps, tu avais reçu une lettre de Michele. Nous, il ne nous avait plus écrit. On n’a pas retrouvé ceux qui l’ont tué, et les indications données par le jeune homme qui les a vus sont confuses et incertaines. Je crois qu’à Bruges Michele avait de nouveau pris contact avec des groupes politiques, et je crois que ceux qui l’ont tué avaient des raisons précises de le tuer. Mais il n’y a là que des hypothèses. En réalité, nous ne savons rien, et ce que nous arriverons à savoir se résumera à d’autres hypothèses. Nous les garderons en nous et continuerons de les interroger, mais nous n’y lirons jamais de réponse claire.
 
-**Le passage à traduire manque.** L’intitulé commun envisage une traduction partielle ou intégrale. Seule la consigne propre à l’italien permettrait de délimiter la version et de savoir si la formule du titre y figure.
+Il y a des choses auxquelles je ne peux pas penser. Je ne peux pas penser, en particulier, à ces moments que Michele a passés seul dans cette rue. Je ne peux pas non plus penser que, pendant qu’il mourait, j’étais tranquillement chez moi à faire les gestes de tous les soirs. Je faisais la vaisselle, je lavais les chaussettes de Flora et je les suspendais au balcon avec deux pinces, jusqu’au moment où le téléphone a sonné. Je ne peux pas non plus penser à tout ce que j’ai fait la veille, parce que tout menait tranquillement à cette sonnerie du téléphone. C’est Michele qui, à un moment où il avait repris connaissance, a donné mon numéro de téléphone à ce jeune homme. Mais il est mort juste après. Et ce qui m’épouvante aussi, c’est que mon numéro de téléphone lui soit revenu en mémoire pendant qu’il mourait. Au téléphone, je ne comprenais rien parce qu’on parlait allemand. Je ne parle pas allemand, j’ai appelé Oreste, qui parle allemand. Ensuite, Oreste a tout fait lui-même. Il a emmené la petite chez nos amis les Bettoia, appelé Osvaldo, appelé Viola. C’est Viola qui est allée chez ma mère. Je voulais le lui dire moi-même, mais je voulais aussi partir. Et j’ai fini par décider de partir, parce que je voulais dire au revoir à Michele et voir une fois encore ses boucles rousses que j’aimais.
 
 > [!METHODE]
 > À la première lecture, entourer les verbes conjugués. Pour chaque verbe sans sujet exprimé, noter la personne grammaticale et chercher à qui elle renvoie. À la deuxième lecture, relier chaque pronom complément à son antécédent. En français, relire les phrases à la suite pour vérifier qu’un changement de sujet reste perceptible.
@@ -66,12 +79,12 @@ La posizione di *caro* davanti al nome evoca la formula con cui si apre una lett
 
 | Point à vérifier dans le passage | Décision de traduction |
 |---|---|
-| Présence ou absence du pronom sujet | La terminaison verbale italienne peut suffire à identifier la personne. Un *io* ou un *tu* exprimé peut porter un contraste. Vérifier que le contexte justifie une forme détachée comme « moi, je » ou « toi, tu ». |
-| Pronom *le* devant un verbe | Examiner la construction du verbe. Le complément indirect féminin singulier peut se rendre par « lui » et le complément direct féminin pluriel par « les ». Dans une adresse de politesse, *Le* peut correspondre à « vous ». |
-| Repères comme *qui* et *ora* | Situer la personne qui parle dans l’espace et dans le temps. Vérifier si le français peut garder « ici » et « maintenant » lorsque la voix change. |
-
-Ces formes illustrent des faits de langue. Leur présence dans le texte de 2023 reste inconnue.
+| Troisième personne du pluriel, l. 15 et 29–30 | Employer « on » lorsque le verbe désigne des personnes non identifiées. À la l. 15, *li* reprend les meurtriers, qui sont l’objet de la recherche. |
+| Futurs, l. 18–20 | Le futur présente comme certaine la poursuite des conjectures. Dans *leggervi*, traduire *vi* par « y », qui reprend les hypothèses. |
+| *Non* après *fino a quando*, l. 24–25 | La sonnerie a bien eu lieu et met fin aux gestes du soir. Le français peut rendre ce *non* explétif par une tournure affirmative. |
+| Mise en relief de Michele et de Viola, l. 26–32 | Un présentatif rend l’accent placé sur celui qui donne le numéro et sur celle qui se rend chez la mère. Dans *dirglielo*, conserver le renvoi à la mère et à la nouvelle. |
+| Participes passés français | Vérifier les compléments directs antéposés dans « qui les a vus » et « que Michele a passés ». |
 
 ## Bilan
 
-Le titre permet d’exercer deux gestes complémentaires. En commentaire, la question *a chi?* fait entendre une voix à côté du nom de Michele. En version, « Cher Michele » laisse ouverte la part de convention et d’affection dans cette adresse. Pour aller au-delà, il faut confronter cette lecture aux mots du texte et traduire dans les limites fixées par la consigne.
+Dans le commentaire, relier les faits de langue à la manière dont Angelica raconte le deuil. Dans la version, contrôler les sujets et les référents, puis relire les répétitions et les tournures de mise en relief pour retrouver la voix d’Angelica.

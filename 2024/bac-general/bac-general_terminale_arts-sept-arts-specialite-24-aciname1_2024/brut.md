@@ -4,33 +4,41 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de cinéma-audiovisuel du 19 juin 2024 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. La première partie, sur 10 points, porte sur un extrait d’*I Vitelloni* de Federico Fellini (1953), de 01:06:30 à 01:09:58. Pour la seconde partie, sur 10 points, le candidat choisit entre une réécriture de l’extrait (sujet A) et un essai sur la comédie (sujet B). Les deux options sont traitées ici.
 
-L’analyse s’appuie sur la situation que le sujet permet d’établir. Le visionnage de l’extrait est nécessaire pour préciser l’analyse des plans et de la bande-son. Les quatre photogrammes du PDF appartiennent au dossier de l’essai.
+Le sujet indique les bornes de l’extrait projeté en salle. Les quatre photogrammes du PDF appartiennent au dossier de l’essai.
 
 **Première partie — Analyse**
 
-**Problématique** : Comment le passage au monastère fait-il du sort d’une statue d’ange un révélateur de la conduite des personnages et un ressort comique ?
+**Problématique** : Comment Fellini fait-il passer le spectateur du comique des deux ventes manquées à l’émerveillement de Giudizio devant l’ange ?
 
-Dans *I Vitelloni*, les entreprises de Fausto tournent souvent autour d’un désir immédiat dont il sous-estime les suites. L’épisode de la statue prolonge son renvoi de la boutique d’articles religieux. Fausto et Moraldo se sont emparés d’une statue d’ange et le détour par le monastère relève d’une tentative de revente. Le départ des trois personnages, que situe la consigne de réécriture, fournit le point d’aboutissement de l’extrait. Le parcours de l’objet permet d’examiner l’ambition des personnages, leur dépendance les uns envers les autres et la modestie du résultat.
-
-* * *
-
-Ancien objet de commerce, la statue est devenue un butin dont il faut maintenant tirer parti. Le choix du monastère répond à un calcul de circonstance. L’image de l’ange peut y avoir un usage religieux, ce qui en fait, aux yeux de ceux qui la transportent, un lieu propice à la revente. Le même objet reçoit ainsi des valeurs différentes selon qu’on l’envisage depuis le projet des hommes ou depuis le lieu où ils l’apportent. Le comique de situation tient à cette rencontre. Une entreprise intéressée dépend de la crédibilité qu’elle peut acquérir dans un lieu de dévotion. Dans les plans de présentation de la statue, sa place dans le cadre et sa distance aux interlocuteurs permettraient de préciser comment Fellini fait percevoir ce décalage.
+Dans *I Vitelloni*, les entreprises de Fausto tournent souvent autour d’un désir immédiat dont il sous-estime les suites. L’épisode de la statue prolonge son renvoi de la boutique d’articles religieux. Fausto et Moraldo se sont emparés d’une statue d’ange qu’ils espèrent revendre. Giudizio tire la charrette qui la transporte. Après deux refus, au couvent puis au monastère, les deux amis lui confient l’ange pour la nuit. Sur la plage, celui qui avait la charge du transport devient le personnage dont nous partageons le regard.
 
 * * *
 
-L’objet donne une forme concrète aux rapports du trio. Fausto est à l’origine du projet. Moraldo participe à une affaire née des actes de son ami, et la présence d’un troisième homme donne à l’entreprise les moyens pratiques de se poursuivre. La différence entre décider, seconder et effectuer une tâche compte autant que le nombre de personnages. L’attention à la répartition des gestes et de la parole permettrait de voir si l’initiative de Fausto se traduit dans le jeu ou si ce sont les autres qui assurent la continuité de l’action. Le commerce imaginé à partir du vol devient une affaire collective, et l’assurance du meneur dépend du concours qu’il obtient.
+Ancien objet de commerce, la statue est devenue un butin dont il faut maintenant tirer parti. Sur la charrette, un bras de l’ange dépasse de la toile qui le dissimule. L’effet comique tient déjà à ce détail du cadrage. Le geste ample de la figure sacrée attire l’œil sur un chargement qu’il faudrait faire passer inaperçu. Le klaxon de Giudizio achève de ruiner la discrétion du convoi. Fausto et Moraldo ont besoin de son aide et voudraient le faire taire.
+
+À la porte du couvent, les rôles se précisent. Quand la religieuse annonce que la supérieure est à la chapelle, Moraldo voudrait repartir. Sur l’insistance de Fausto, c’est pourtant lui qui présente l’ange. Le champ-contrechamp fait alterner le visage sculpté et celui de la religieuse qui ôte ses lunettes. Un instant, le sourire de la sœur laisse croire que la démonstration va réussir. Mais quand Giudizio s’exclame devant la beauté de l’ange, la sœur prend peur. Fausto doit désormais rassurer celle qu’il voulait convaincre. La porte se referme sur un premier refus.
 
 * * *
 
-Le départ donne au détour sa mesure. La tentative de revente au monastère échoue, alors que le projet a mobilisé plusieurs personnes autour d’un seul objet. La disproportion entre les moyens engagés et le résultat rend l’entreprise dérisoire. Le raccord entre les derniers échanges et la sortie permettrait de préciser comment cette retombée est construite. Une durée laissée aux gestes ou à l’attente soulignerait l’embarras, tandis qu’une coupe rapide sur le départ ferait de la sortie une chute plus sèche. L’écoute des voix, des bruits du lieu et des éventuels silences permettrait d’établir lequel de ces effets domine. À l’échelle du récit, les personnages reprennent leur chemin avec une assurance amoindrie par l’épreuve des faits.
+Au monastère, le dialogue s’engage de bas en haut. Le frère Felice est perché dans un arbre. La contre-plongée sur le religieux alterne avec la plongée sur les visiteurs. Pour la seconde fois, Fausto invite quelqu’un à admirer ce qu’il apporte, mais c’est lui que l’on regarde de haut. Le vendeur qui entend mener l’affaire se trouve dans la position du solliciteur.
+
+La scène reprend ensuite le mécanisme de la première visite. On retrouve l’ordre de montrer l’ange, l’exclamation de Giudizio et l’invitation de Fausto à en admirer l’expression. À la religieuse, Fausto a expliqué que les siens étaient contraints de vendre cet ange de famille. Lorsque le frère lui demande d’où il vient, il prétend qu’on manque de place chez lui. Le spectateur, qui connaît l’origine de la statue, peut goûter à la fois la répétition du boniment et la facilité avec laquelle Fausto l’adapte. Le second refus rend toute cette ingéniosité dérisoire.
 
 * * *
 
-L’épisode fait donc passer une petite machination par une série d’épreuves très concrètes. Il faut disposer de l’objet, réunir des aides et lui trouver une valeur aux yeux d’un interlocuteur. Le départ mesure l’échec du calcul. En suivant la statue, on comprend ensemble le comique de l’entreprise et la tendance de Fausto à engager les autres dans les suites de ses propres décisions.
+La voix off résume en quelques mots l’échec de la journée et précise que les deux amis ont confié l’ange à Giudizio pour la nuit. L’affaire paraît close. Pourtant, sur la plage, Fellini prend le temps de montrer ce que fait le gardien une fois les deux amis partis. Les plans de Giudizio et de l’ange alternent comme ceux de deux interlocuteurs. La place occupée par la religieuse dans le premier échange revient à présent à celui dont les cris avaient interrompu ce face-à-face.
+
+Giudizio dresse la statue dans le sable, se découvre et en caresse le bras et les cheveux. Au klaxon et aux éclats de voix du trajet succèdent les sonorités de carillon puis les notes de harpe de la musique de Nino Rota. Le bras qui dépassait comiquement de la toile est maintenant l’objet d’un geste de tendresse. L’ange reste immobile, mais le retour à son visage après le regard de Giudizio lui donne la présence d’un partenaire silencieux.
+
+* * *
+
+L’épisode fait donc passer une petite machination par une série d’épreuves très concrètes. Il faut disposer de l’objet, réunir des aides et lui trouver une valeur aux yeux d’un interlocuteur. Par deux fois, Fausto invite à admirer l’expression de l’ange dans l’espoir de le vendre. C’est lorsque le vendeur s’est tu que le montage et la musique nous invitent à regarder ce visage avec Giudizio. Le même objet qui faisait rire de l’entreprise des deux amis suscite alors l’émotion.
 
 **Deuxième partie — Sujet A · Réécriture**
 
@@ -38,7 +46,7 @@ L’épisode fait donc passer une petite machination par une série d’épreuve
 
 **Note d’intention**
 
-Je conserve l’échec de la revente et la sortie à trois. Dans ma version, la statue est arrimée à une petite charrette, le visage tourné vers l’arrière. Fausto la tire, Moraldo marche à hauteur du visage et le troisième homme guide la charrette par l’arrière. L’échange au monastère s’achève sur un geste bref de Fausto qui invite ses compagnons à repartir. Le film passe du temps de la négociation au travail matériel du départ. Je voudrais que le doute surgisse de cette action ordinaire.
+Je conserve les deux refus et la charrette de Giudizio. Pour la sortie du monastère, je redistribue les rôles. La statue est arrimée à la charrette, le visage tourné vers l’arrière. Fausto tire la charrette, Moraldo marche à hauteur du visage et Giudizio tient la ridelle arrière. L’échange au monastère s’achève sur un geste bref de Fausto qui invite ses compagnons à repartir. Le film passe du temps de la négociation au travail matériel du départ. Je voudrais que le doute surgisse de cette action ordinaire.
 
 Au seuil, une roue accroche une dalle et le bois grince. Fausto a déjà franchi la porte quand la charrette s’arrête. Moraldo regarde la statue en se penchant pour vérifier l’arrimage. Le mouvement de son buste motive une légère variation d’angle sur le relief des yeux. Sous ce nouvel angle, un reflet se détache sur la joue sculptée. Il semble que le visage se tourne vers lui. Fausto se décale vers la charrette en voyant Moraldo se raidir et tressaille en découvrant la statue. Le troisième homme, qui tenait encore la ridelle, lâche prise quand il croit voir la paupière bouger. Le geste de chacun indique qu’il a perçu un mouvement.
 
@@ -66,7 +74,7 @@ Sur une route presque vide, Alberto tend la main après avoir provoqué des ouvr
 
 * * *
 
-Vincent Amiel et José Moure décrivent, dans *Histoire vagabonde du cinéma* (2020), un ressort récurrent des comédies italiennes. Les personnages déploient une énergie démesurée pour satisfaire des ambitions que leur situation sociale rend peu réalistes. Le vol de la statue d’ange illustre ce ressort. Fausto transforme l’affront de son renvoi en une entreprise de revanche qui exige l’aide de Moraldo et fait passer l’objet de la boutique au monastère. Là, le projet de revente échoue. La complication matérielle de l’affaire se révèle vaine et mesure la faiblesse du calcul initial. La dérision vise aussi la prétention du personnage à l’indépendance. Fausto a obtenu un emploi grâce à ses liens familiaux, puis a besoin d’alliés pour mettre en œuvre sa vengeance.
+Vincent Amiel et José Moure décrivent, dans *Histoire vagabonde du cinéma* (2020), un ressort récurrent des comédies italiennes. Les personnages déploient une énergie démesurée pour satisfaire des ambitions que leur situation sociale rend peu réalistes. Le vol de la statue d’ange illustre ce ressort. Fausto transforme l’affront de son renvoi en une entreprise de revanche qui exige l’aide de Moraldo et fait passer l’objet de la réserve de la boutique au couvent, puis au monastère. Les deux tentatives de revente échouent. La complication matérielle de l’affaire se révèle vaine et mesure la faiblesse du calcul initial. La dérision vise aussi la prétention du personnage à l’indépendance. Fausto a obtenu un emploi grâce à ses liens familiaux, puis a besoin d’alliés pour mettre en œuvre sa vengeance.
 
 Le plaisir comique est aussi affaire de corps et d’espace. Lorsqu’Alberto raille les ouvriers depuis la voiture, il compte sur sa mobilité pour échapper aux conséquences de son geste. La panne inverse cette situation. Dans le photogramme inférieur droit du document 4, la perspective dégagée de la route isole Alberto. Sa main ouverte accompagne une formule d’apaisement et rend manifeste son recul. Le photogramme supérieur droit montre ce qu’un cadre large peut donner à voir du jeu. Deux corps en pied se détachent sur la chaussée claire. Les bras rentrés resserrent la silhouette de gauche, tandis que le bras écarté élargit celle de droite. Le corps de l’acteur devient lisible dans ses rapports à l’espace, aux autres et à leurs réactions. L’éloge des acteurs comiques par Fellini, dans ses entretiens avec Giovanni Grazzini (document 2), éclaire cette attention à l’interprète. Alberto Sordi donne à la fois son élan à la fanfaronnade et sa précision au changement d’attitude qui la rend risible.
 
@@ -78,7 +86,7 @@ Le carnaval donne à cette coexistence des tons une forme sensible. Le photogram
 
 * * *
 
-Olivier Maillart, dans le document 3, situe la comédie par rapport aux habitudes de la production et du public et relève que Fellini en élargit les contours. Cet élargissement s’explique par la construction du film. Le récit revient aux flâneries et aux fêtes de la bande tout en passant d’un personnage à l’autre. Il accorde ainsi du temps à des moments d’attente aussi bien qu’aux péripéties de Fausto. Le photogramme supérieur gauche du document 4 donne une forme visuelle à cette attention au groupe. Les corps s’étagent au bord de la mer, dont l’étendue occupe une large part du cadre. Debout ou assis, proches ou éloignés, les hommes partagent un lieu et gardent chacun leur attitude. La chronique de la ville se construit dans ce va-et-vient entre le groupe et ses membres.
+Olivier Maillart, dans le document 3, situe la comédie par rapport aux habitudes de la production et du public et estime que Fellini ne réalise « pas exactement une comédie ». La construction du film permet de comprendre cette réserve. Le récit revient aux flâneries et aux fêtes de la bande tout en passant d’un personnage à l’autre. Il accorde ainsi du temps à des moments d’attente aussi bien qu’aux péripéties de Fausto. Le photogramme supérieur gauche du document 4 donne une forme visuelle à cette attention au groupe. Les corps s’étagent au bord de la mer, dont l’étendue occupe une large part du cadre. Debout ou assis, proches ou éloignés, les hommes partagent un lieu et gardent chacun leur attitude. La chronique de la ville se construit dans ce va-et-vient entre le groupe et ses membres.
 
 Le départ en train de Moraldo donne une issue singulière à cette vie commune. Son échange avec le jeune Guido sur le quai lie le départ à un adieu concret. Le montage associe ensuite le mouvement du train aux images des amis endormis. Il fait sentir la distance qui s’ouvre entre Moraldo et le groupe, tout en donnant aux absents une présence dans la scène. La résolution de la crise du couple et le choix de celui qui part ont des effets dramatiques différents. En portant le dernier mouvement du film vers Moraldo, Fellini fait de l’immobilité des autres une question qui subsiste après les gags. Le travail du cinéaste se lit dans cette distribution de l’attention entre les acteurs, les situations et les rythmes du récit.
 
@@ -88,4 +96,4 @@ Le départ en train de Moraldo donne une issue singulière à cette vie commune.
 
 ## Bilan
 
-L’analyse suit la statue depuis la tentative de revente jusqu’à l’échec qui donne son sens au départ. La réécriture fait de ce départ une expérience partagée par les trois personnages, perceptible dans les raccords de regard et dans le retour du grincement. L’essai relie les effets comiques du film au jeu des acteurs, aux conséquences des actes et à la construction d’un récit de groupe.
+L’analyse suit la statue des deux tentatives de revente à la contemplation de l’ange par Giudizio sur la plage. La réécriture fait de la sortie du monastère une expérience partagée par les trois personnages, perceptible dans les raccords de regard et dans le retour du grincement. L’essai relie les effets comiques du film au jeu des acteurs, aux conséquences des actes et à la construction d’un récit de groupe.

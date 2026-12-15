@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 22 mars 2023 dure trois heures. La calculatrice est autorisée dans les conditions indiquées sur le sujet. Le barème total attribue 14 points à la physique-chimie et 6 aux mathématiques.
@@ -25,14 +27,15 @@ Le supercondensateur se charge **plus rapidement**, en environ une seconde contr
 Le voltmètre se branche **en dérivation aux bornes du supercondensateur**. Sa borne V rejoint la borne positive et **sa borne COM rejoint la borne négative**.
 
 ```text
-                     K en position 2
-(+) ───┬──────────┬────o──o────┐
-       │          │            │
-      ─┴─      borne V         │
-      ─┬─ C      (V)          [R]
-       │         COM           │
-       │          │            │
-(−) ───┴──────────┴────────────┘
+                      K en position 2
+(+) ────┬──────────┬────o──o────┐
+        ↑ i(t)     │            │
+     ↑  │          │            │
+     │ ─┴─      borne V         │
+u(t) │ ─┬─ C      (V)          [R]
+     │  │         COM           │
+        │          │            │
+(−) ────┴──────────┴────────────┘
 ```
 
 ### Q3
@@ -111,7 +114,7 @@ $$
 C=\frac{\tau}{R}
 $$
 
-En utilisant $R=0{,}235\,\Omega$, on trouve
+Avec $R=0{,}235\,\Omega$ et la valeur non arrondie de $\tau$, on trouve $C\simeq379{,}94\,\mathrm F$, soit
 
 $$
 \boxed{C\simeq380\,\mathrm F}

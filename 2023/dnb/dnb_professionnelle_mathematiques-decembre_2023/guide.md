@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 2 heures est notée sur 100 points. Les réponses s’écrivent directement sur le sujet. La calculatrice avec mode examen actif ou de type collège sans mémoire est autorisée.
@@ -18,7 +20,7 @@ Les calculs de tarif, les fréquences et l’aire du panneau sont accessibles d�
 
 ## Exercice 1 — Devis d’une installation solaire
 
-**Rappel de cours.** Dans un tableau de proportionnalité, le coefficient est le quotient de la valeur d’arrivée par la valeur de départ d’une même colonne.
+**Rappel de cours.** Dans un tableau de proportionnalité, on choisit une colonne où la valeur de départ est non nulle. Le coefficient est le quotient de la valeur d’arrivée par la valeur de départ de cette colonne.
 
 ### Partie 1
 
@@ -72,6 +74,25 @@ Le premier point est à trois petites divisions à droite de l’origine (3 kW) 
 | --- | ---: | ---: | ---: | ---: |
 | Ordonnée, en francs CFP | 500 000 | 1 000 000 | 1 500 000 | 6 000 000 |
 
+```text
+Coût (francs CFP)
+6 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ●
+5 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+5 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+4 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+4 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+3 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+3 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+2 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+2 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+1 500 000 │  ·  ·  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·
+1 000 000 │  ·  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+  500 000 │  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+        0 └┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┤
+          0  3  6  9 12 15 18 21 24 27 30 33 36
+                                 Puissance (kW)
+```
+
 > [!METHODE]
 > La représentation d’un tableau de proportionnalité donne des points alignés avec l’origine.
 
@@ -116,10 +137,10 @@ $$
 ### Q6
 
 > [!INDICATION]
-> Dans chaque ligne du devis, le montant est le produit du prix unitaire par la quantité. Choisir par quelle donnée diviser pour compléter chacune des deux premières cases.
+> Pour les panneaux et les câbles, le montant est le produit du prix unitaire par la quantité. Choisir par quelle donnée diviser pour compléter chacune des deux premières cases.
 
 > [!INDICATION]
-> Additionner tous les montants de l’installation et de la main-d’œuvre avant de calculer le pourcentage de remise.
+> Additionner tous les montants de l’installation et de la main-d’œuvre avant d’appliquer le pourcentage de remise à ce total.
 
 #### Solution
 

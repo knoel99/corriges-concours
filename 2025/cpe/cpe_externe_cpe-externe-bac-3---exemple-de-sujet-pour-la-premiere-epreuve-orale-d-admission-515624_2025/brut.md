@@ -1,8 +1,10 @@
-# CPE Externe — CPE externe bac + 3 - Exemple de sujet pour la première épreuve orale d'admission-515624 2025 · Corrigé
+# CPE externe bac + 3 — Première épreuve orale d’admission, exemple de la session 2026 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -12,7 +14,7 @@ Au collège X, quand un élève franchit la porte de la vie scolaire pendant un 
 
 Dans ce collège situé en zone urbaine sensible, de nombreux élèves me confient un mal-être diffus, parfois profond. Les observations de l’infirmier, du psychologue de l’Éducation nationale et de l’assistante sociale convergent. Au cours des deux premiers trimestres, le taux d’absence augmente et nous accueillons de plus en plus d’élèves pendant les cours.
 
-**Comment le CPE peut-il contribuer à la mise en place d’une politique éducative favorable au bien-être des élèves ?** Je partirai de ce que ces signes nous apprennent sur les conditions de scolarité. Je présenterai ensuite les décisions que je proposerais à la direction et le travail que je conduirais avec les équipes, les élèves et leurs familles.
+**Comment faire de l’accueil en vie scolaire un point de départ pour protéger les élèves, préparer leur retour en classe et agir sur les conditions qui peuvent entretenir leur mal-être ?** Je partirai de ce que ces signes nous apprennent sur les conditions de scolarité. Je présenterai ensuite les décisions que je proposerais à la direction et le travail que je conduirais avec les équipes, les élèves et leurs familles.
 
 ## Bien-être des élèves à l’École
 
@@ -21,7 +23,7 @@ Dans ce collège situé en zone urbaine sensible, de nombreux élèves me confie
 
 Par bien-être à l’École, j’entends la possibilité, pour chaque élève, de se sentir en sécurité, reconnu par les autres et capable d’apprendre et de prendre des initiatives. Pour l’apprécier, il faut écouter ce que les élèves disent de leur expérience et observer les conditions dans lesquelles ils étudient.
 
-Le premier enjeu est de **reconnaître la souffrance, y compris celle qui passe inaperçue**. Le tableau interne du collège, dans le document 1, donne du recul. Après les années de pandémie et de reprise, la vie scolaire a enregistré 168 situations en 2021-2022, puis 245, 294 et enfin 357 en 2024-2025. Sur les deux dernières années du tableau, cela représente 63 situations supplémentaires, soit une hausse d’environ 21,4 % en un an.
+Le premier enjeu est de **reconnaître la souffrance, y compris celle qui passe inaperçue**. Le tableau interne du collège, dans le document 1, donne du recul. Après les années de pandémie et de reprise, la vie scolaire a enregistré 168 situations en 2021-2022, puis 245, 294 et enfin 357 en 2024-2025. Entre 2023-2024 et 2024-2025, cela représente 63 situations supplémentaires, soit une hausse d’environ 21,4 % en un an.
 
 Les exclusions ponctuelles de cours restent le premier motif, avec 85 passages, devant les 71 conflits entre élèves. Pourtant, la plus forte augmentation en nombre concerne les crises émotionnelles, qui passent de 19 à 33. On compte 50 situations où les élèves expriment un mal-être, contre 42 un an plus tôt, et 32 situations d’isolement ou d’errance, contre 23. Si nous n’intervenions qu’à la suite d’un incident de classe, qui irait vers l’élève qui reste seul dans un couloir ?
 
@@ -42,17 +44,17 @@ La circulaire du 10 août 2015 relative aux missions des CPE articule la politiq
 
 **Dès aujourd’hui, je veux que chaque alerte ait une suite.** Si un élève arrive en pleurs et refuse de retourner en classe, je veille à son accueil au calme, à l’abri des regards, sous la responsabilité d’un adulte. Je lui demande ce qui s’est passé, ce qui l’inquiète pour la suite et auprès de qui il se sent en confiance. Je lui explique avec qui je vais devoir échanger pour l’aider. En cas d’urgence, je reste auprès de lui ou le confie à un adulte, je fais appeler le 15 sans délai et j’informe la direction.
 
-La notice ministérielle de juin 2025, dans le document 2, précise le rôle de chacun. Tout adulte peut **repérer et alerter**. Je transmets rapidement les faits observés et les paroles utiles aux personnels sociaux et de santé, par le circuit prévu au collège, et je vérifie que l’alerte a été reçue. Il leur revient d’**évaluer la situation et d’adresser** l’élève au professionnel adapté, dans l’établissement ou à l’extérieur, par exemple à une maison des adolescents. Je sollicite aussi le psychologue de l’Éducation nationale pour comprendre avec l’élève ce qui fait obstacle à sa scolarité.
+La notice ministérielle de juin 2025, dans le document 2, précise le rôle de chacun. Tout adulte peut **repérer et alerter**. Je transmets rapidement les faits observés et les paroles utiles aux personnels sociaux et de santé, par le circuit prévu au collège, et je vérifie que l’alerte a été reçue. Ces professionnels, dont le psychologue de l’Éducation nationale, **évaluent** la situation selon leurs compétences et **adressent** si nécessaire l’élève à un professionnel adapté, dans l’établissement ou à l’extérieur, par exemple à une maison des adolescents.
 
-**Assurer le suivi** engage l’équipe éducative et pédagogique. J’associe les responsables légaux en veillant à l’intérêt et à la protection de l’élève. Avec lui et le professeur principal, nous convenons d’un adulte à retrouver le lendemain, du travail à reprendre en priorité et d’une date de bilan dans la semaine. Les enseignants reçoivent les seules informations nécessaires à l’accueil et aux aménagements convenus. Je garde les confidences de l’élève hors des outils de consultation collective.
+**Assurer le suivi** engage l’équipe éducative et pédagogique. J’associe les responsables légaux en veillant à l’intérêt et à la protection de l’élève. Avec lui et le professeur principal, nous convenons d’un adulte à retrouver le lendemain, du travail à reprendre en priorité et d’une date de bilan dans la semaine. Si un accompagnement extérieur est engagé, nous adaptons le suivi scolaire en lien avec les personnels sociaux et de santé. Les enseignants reçoivent les seules informations nécessaires à l’accueil et aux aménagements convenus. Je garde les confidences de l’élève hors des outils de consultation collective.
 
 Je porte une attention particulière aux 18 suspicions ou signalements de harcèlement relevés en 2024-2025. Si l’élève évoque des intimidations répétées, je le protège immédiatement, saisis la direction et mobilise avec elle l’équipe ressource du programme Phare. Nous organisons des entretiens séparés et vérifions dans la durée que les faits cessent, notamment aux moments où l’élève dit avoir peur. Une confrontation imposée risquerait de l’exposer davantage.
 
 **Mon premier chantier collectif concerne le temps de cours perdu.** Dès la semaine suivante, je réunis les assistants d’éducation avec l’appui de l’infirmier. Nous travaillons à partir d’une situation fictive pour nous accorder sur les signes à relever, l’adulte à joindre et le relais à prévoir en son absence. J’organise le service pour qu’un adulte puisse écouter discrètement un élève pendant qu’un autre assure la continuité de la surveillance. Les élèves et leurs parents doivent savoir où et à qui demander de l’aide.
 
-Avec les professeurs, je propose de revoir le parcours d’un élève exclu ponctuellement de cours. Cette mesure doit rester exceptionnelle. Nous prévoyons une prise en charge effective, un travail transmis par l’enseignant et un échange avec lui avant le cours suivant. L’élève peut expliquer ce qui a fait difficulté, entendre la règle et préciser comment il reprendra l’activité. Le professeur sait ce qui a été convenu. Je vérifie ensuite que le retour a bien eu lieu.
+Avec les professeurs, je propose de revoir le parcours d’un élève exclu ponctuellement de cours. Cette punition, décidée par l’enseignant, doit rester exceptionnelle. L’enseignant informe le CPE et la direction par écrit. Je veille à ce que les responsables légaux reçoivent eux aussi une information écrite. Nous prévoyons une prise en charge effective, un travail transmis par l’enseignant et un échange avec lui avant le cours suivant. L’élève peut expliquer ce qui a fait difficulté, entendre la règle et préciser comment il reprendra l’activité. Le professeur sait ce qui a été convenu. Je vérifie ensuite que le retour a bien eu lieu.
 
-Pour les absences inexpliquées, la vie scolaire contacte rapidement les responsables légaux. En cas de répétition, je reprends avec la famille, l’élève et le professeur principal la chronologie des absences, des passages et des reprises. Si la rupture s’installe, je propose au groupe de prévention du décrochage scolaire de coordonner le suivi autour d’un référent. L’assistante sociale peut aider la famille à lever un obstacle matériel. Avec les enseignants, nous fixons un objectif accessible de reprise du travail et une échéance pour le réexaminer.
+Pour les absences inexpliquées, la vie scolaire contacte immédiatement les responsables légaux. En cas de répétition, je reprends avec la famille, l’élève et le professeur principal la chronologie des absences, des passages et des reprises. Dès quatre demi-journées d’absence dans le mois sans motif légitime ni excuse valable, j’aide le chef d’établissement à préparer l’examen de la situation par les membres concernés de la commission éducative et la transmission du dossier à l’autorité académique. Si la rupture s’installe, le groupe de prévention du décrochage scolaire peut appuyer le référent désigné par la direction. L’assistante sociale peut aider la famille à lever un obstacle matériel. Avec les enseignants, nous fixons un objectif accessible de reprise du travail et une échéance pour le réexaminer.
 
 **Le second chantier vise à prévenir les difficultés dans la vie ordinaire du collège.** Je complète les données avec les assistants d’éducation en relevant les horaires, les lieux et la fréquence des retours d’un même élève. Je présente au chef d’établissement un bilan anonymisé par niveau et par moment de la journée.
 

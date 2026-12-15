@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 19 juin 2024 dure trois heures. La calculatrice en mode examen et la calculatrice « type collège » sans mémoire sont autorisées. L’épreuve vaut 20 points, dont 6 en mathématiques.
@@ -70,7 +72,7 @@ La première raie du spectre se situe à $110\,\mathrm{Hz}$. Les raies de 220, 3
 ### Q4
 
 > [!INDICATION]
-> Isoler le logarithme décimal dans la relation entre niveau sonore et intensité. Appliquer ensuite la fonction inverse du logarithme décimal.
+> Isoler le logarithme décimal dans la relation entre niveau sonore et intensité. Appliquer ensuite la fonction réciproque du logarithme décimal.
 
 #### Solution
 
@@ -126,7 +128,7 @@ $$2{,}5\ln(x)=12$$
 
 $$\ln(x)=4{,}8$$
 
-Sur $]0;+\infty[$, l’exponentielle est la réciproque de $\ln$. L’unique solution est
+Pour tout $x>0$, on a $\mathrm e^{\ln(x)}=x$. L’unique solution est
 
 $$x=\mathrm e^{4{,}8}$$
 
@@ -242,7 +244,7 @@ $$t_{\text{négligeable}}=10\,t_{1/2}$$
 
 $$\boxed{t_{\text{négligeable}}\approx 53\,\text{ans}}$$
 
-Cette durée est minime devant l’âge de la Terre. **Les noyaux de cobalt 60 primordiaux ont disparu depuis longtemps.** Le cobalt 60 des sources médicales est obtenu par production artificielle.
+Cette durée est minime devant l’âge de la Terre. **Les noyaux de cobalt 60 primordiaux ont disparu depuis longtemps.** Sans production récente, la présence de cobalt 60 dans la nature est donc négligeable. Le cobalt 60 des sources médicales est obtenu par production artificielle.
 
 ## Exercice 3 — Mathématiques (4 points)
 
@@ -430,10 +432,8 @@ On retrouve environ 28 % pour une diminution de vitesse d’environ 15 %.
 
 Les ordonnées de la courbe du cinquième rapport donnent directement le volume consommé pour un trajet de 100 km.
 
-| Vitesse | Volume pour 100 km |
-| --- | --- |
-| 110 km/h | Environ 6,0 L |
-| 130 km/h | Environ 7,2 L |
+- À 110 km/h, on lit environ 6,0 L.
+- À 130 km/h, on lit environ 7,2 L.
 
 $$\Delta V\approx (7{,}2-6{,}0)\,\mathrm L$$
 
@@ -448,7 +448,7 @@ $$\Delta V\approx (7{,}2-6{,}0)\,\mathrm L$$
 
 La consommation diminue d’environ 17 % et l’énergie consacrée à compenser la résistance de l’air baisse d’environ 28 %. **L’écart est d’environ 11 points de pourcentage.**
 
-Le carburant fournit aussi l’énergie nécessaire pour compenser la résistance au roulement. Le rendement du moteur intervient dans la conversion de l’énergie du carburant en travail transmis aux roues. Ces deux facteurs contribuent à l’écart entre les taux.
+Le carburant fournit aussi l’énergie nécessaire pour compenser la résistance au roulement. Si cette énergie varie peu sur un même trajet, la baisse relative de l’énergie totale est plus faible que celle de l’énergie consacrée à la résistance de l’air. Une variation du rendement du moteur avec la vitesse peut aussi contribuer à l’écart entre les taux.
 
 ### Combustion de carburant et émission de CO2
 
@@ -500,7 +500,7 @@ $$\boxed{n_{\mathrm{CO_2}}\approx 63{,}2\,\mathrm{mol}}$$
 ### Q10
 
 > [!INDICATION]
-> Convertir la quantité de matière de dioxyde de carbone en masse. Identifier la distance sur laquelle le volume de carburant économisé a été mesuré.
+> Convertir la quantité de matière de dioxyde de carbone en masse. Identifier la distance pour laquelle le volume de carburant économisé a été estimé.
 
 #### Solution
 

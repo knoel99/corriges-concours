@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Téléo relie l’université Paul-Sabatier (UPS) à l’Oncopole (ONC) en passant par le CHU de Rangueil. L’épreuve du 20 juin 2024 dure **4 h** et comporte **47 questions**.
@@ -106,12 +108,12 @@ $$
 ### Q2.4
 #### Solution
 
-Le temps normal en voiture est de 14 min, soit 840 s. La lecture du dernier retour à vitesse nulle sur le DT7 donne les durées suivantes pour le DR3.
+Le temps normal en voiture est de 14 min, soit 840 s. Le DR3 donne déjà la durée à la vitesse 1. Pour la vitesse 2, on lit dans le DT7 l’abscisse du dernier retour à vitesse nulle.
 
 ```text
 DR3                     Vitesse 1     Vitesse 2
 Vitesse maximale          6,0 m/s       6,8 m/s
-Durée UPS–ONC         550 à 560 s   500 à 510 s
+Durée UPS–ONC               560 s   500 à 510 s
 Comparaison à 840 s    Inférieure    Inférieure
 ```
 
@@ -495,7 +497,7 @@ Entre 442 s et 463 s, la cabine s’éloigne du pylône P3. Le signal reçu s’
 Sur le graphe des performances maximales entre UPS et ONC, on relève les valeurs approchées suivantes.
 
 - **Liaison montante (UPLINK)** — minimum de **22 Mbit/s**, maximum de **68 Mbit/s**.
-- **Liaison descendante (DOWNLINK)** — minimum de **2 Mbit/s**, maximum de **15 Mbit/s**.
+- **Liaison descendante (DOWNLINK)** — minimum de **2 Mbit/s**, maximum d’environ **17 Mbit/s** à l’arrivée à ONC. Sur le reste du trajet, les crêtes les plus hautes avoisinent 15 Mbit/s.
 
 ### QA.5
 #### Solution
@@ -527,7 +529,7 @@ Trois cabines demandent 21 Mbit/s en émission et 0,6 Mbit/s en réception. Quat
 ### QB.1
 #### Solution
 
-Les gares UPS et ONC sont distantes de **3 km**. Le DTS4 limite un segment Ethernet cuivre à environ 100 m, alors qu’une liaison Gigabit Ethernet sur fibre de portée 5 km couvre cette distance. **La fibre intégrée à un câble porteur permet donc la liaison directe entre les gares.**
+Les gares UPS et ONC sont distantes de **3 km**. Le DTS4 indique moins de 100 m par segment pour l’Ethernet cuivre. Une liaison Gigabit Ethernet sur fibre de type 1000BASE-LX couvre les 3 km, en deçà de la limite de 5 km du tableau. **La fibre intégrée à un câble porteur permet donc la liaison directe entre les gares.**
 
 ### QB.2
 #### Solution

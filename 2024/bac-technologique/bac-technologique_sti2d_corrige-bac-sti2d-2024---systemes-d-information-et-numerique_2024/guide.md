@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le téléphérique urbain **Téléo** parcourt 3 km de l’université Paul-Sabatier (UPS) à l’Oncopole (ONC), avec un arrêt au CHU de Rangueil. Comment offrir un trajet rapide et accessible, tout en limitant la dépense énergétique et en gardant le contact avec une cabine en mouvement ?
@@ -191,12 +193,12 @@ Avec 100 kW à l’entrée, il resterait environ 85,7 kW à la poulie du premier
 
 Le palier donne la vitesse maximale. Le premier retour à zéro après le départ marque l’arrivée au CHU. Le second, juste au-delà de la graduation 500 s pour la vitesse 2, marque l’arrivée à l’Oncopole. La lecture inclut les accélérations, les ralentissements et l’arrêt intermédiaire.
 
-La durée de référence en voiture est de 14 minutes, soit 840 secondes.
+La durée de référence en voiture est de 14 minutes, soit 840 secondes. Pour la vitesse 1, le DR3 indique déjà 560 s.
 
 ```text
 DR3                     Vitesse 1     Vitesse 2
 Vitesse maximale          6,0 m/s       6,8 m/s
-Durée UPS–ONC         550 à 560 s   500 à 510 s
+Durée UPS–ONC               560 s   500 à 510 s
 Comparaison à 840 s    Inférieure    Inférieure
 ```
 
@@ -765,7 +767,7 @@ La baisse du débit montant traduit l’éloignement de P3. **La remontée brusq
 La courbe supérieure représente les transmissions émises par la cabine et la courbe inférieure les données reçues. La graduation verticale est commune aux deux.
 
 - **Liaison montante (UPLINK)** — minimum de **22 Mbit/s**, maximum de **68 Mbit/s**.
-- **Liaison descendante (DOWNLINK)** — minimum de **2 Mbit/s**, maximum de **15 Mbit/s**.
+- **Liaison descendante (DOWNLINK)** — minimum de **2 Mbit/s**, maximum d’environ **17 Mbit/s** à l’arrivée à ONC. Sur le reste du trajet, les crêtes les plus hautes avoisinent 15 Mbit/s.
 
 Ce sont des lectures graphiques approchées. Pour vérifier la continuité de la communication, la valeur décisive dans chaque sens est le débit minimal disponible.
 

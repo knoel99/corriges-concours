@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La centrale de Saint-Élix-le-Château réunit 34 000 panneaux sur deux îlots du lac du Vignoble. L’étude porte sur la production d’électricité, l’usage du plan d’eau et la surveillance du parc.
@@ -143,14 +145,18 @@ $$\boxed{P_{c25}=13{,}294\ \mathrm{MWc}}$$
 Sur le DR4, **le jour, la centrale injecte de l’énergie dans le réseau**. Les flèches vont des panneaux jusqu’au réseau de distribution.
 
 ```text
-Soleil → Chaîne de panneaux → Onduleur → Transformateur 400 V / 20 kV
-                                             ↓
-                                      Poste de livraison
-                                             ↓
-                                  Réseau de distribution 20 kV
+Chaîne de panneaux
+        ↓
+     Onduleur
+        ↓
+Transformateur 400 V / 20 kV
+        ↓
+ Poste de livraison
+        ↓
+Réseau de distribution 20 kV
 ```
 
-Au niveau du poste de livraison, la branche alimentant les auxiliaires est orientée vers eux. La nuit, le réseau fournit l’énergie nécessaire aux auxiliaires via ce poste.
+Le trajet d’alimentation des auxiliaires indiqué sur le DR4 correspond au fonctionnement de nuit. Il va du réseau vers les auxiliaires via le poste de livraison.
 
 ### Q2.4
 
@@ -493,7 +499,7 @@ L’octet `C2` s’écrit `1100 0010` en binaire, poids fort à gauche. On trans
 
 **DRS4 — Niveaux successifs, du premier au dernier intervalle de bit**
 
-| Départ | $b_0$ | $b_1$ | $b_2$ | $b_3$ | $b_4$ | $b_5$ | $b_6$ | $b_7$ | Parité | Arrêt |
+| Départ | b₀ | b₁ | b₂ | b₃ | b₄ | b₅ | b₆ | b₇ | Parité | Arrêt |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
 
@@ -556,7 +562,7 @@ $$\boxed{T_B=22{,}42\ ^\circ\mathrm{C}}$$
 
 #### Solution
 
-Les maxima des courbes puissance-tension du DTS3 sont presque alignés avec l’origine lorsqu’on les reporte en fonction de l’irradiance. À la température de référence, le module étudié ici délivre 395 W pour 1 000 W/m². La puissance maximale attendue est **presque proportionnelle à l’irradiance**.
+On relève les maxima des cinq courbes puissance-tension du DTS3. Reportés en fonction de l’irradiance, ils sont proches d’une droite passant par l’origine. La puissance maximale attendue est **presque proportionnelle à l’irradiance**. À la température de référence, le module délivre 395 W pour 1 000 W/m².
 
 $$k=\frac{P_{\text{réf}}}{E_{\text{réf}}}$$
 
@@ -566,11 +572,12 @@ Le modèle donne, pour $E$ en W/m² et $P_a$ en watts,
 
 $$\boxed{P_a\approx0{,}395\,E}$$
 
-**DRS5 — Points du modèle linéaire pour le tracé**
+**DRS5 — Maxima lus sur le DTS3 et valeurs du modèle**
 
 | $E$ (W/m²) | 0 | 200 | 400 | 600 | 800 | 1 000 | 1 200 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| $P_a$ (W) | 0 | 79 | 158 | 237 | 316 | 395 | 474 |
+| Maximum lu (W) | — | ≈ 70 | ≈ 160 | ≈ 230 | ≈ 325 | ≈ 395 | — |
+| $P_a$ du modèle (W) | 0 | 79 | 158 | 237 | 316 | 395 | 474 |
 
 On trace le segment de l’origine au point correspondant à 1 000 W/m², puis son prolongement en pointillés jusqu’à 1 200 W/m².
 

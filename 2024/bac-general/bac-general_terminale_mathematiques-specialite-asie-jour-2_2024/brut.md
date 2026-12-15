@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures et comporte quatre exercices indépendants, tous obligatoires. La calculatrice est autorisée dans les conditions de l’énoncé.
@@ -61,16 +63,23 @@ $$
 
 #### Solution
 
-Comme le dénominateur $x$ est positif, le signe de $f''(x)$ est celui de $2x-1$. Ainsi $f'$ décroît strictement jusqu’à $\frac12$, puis croît strictement. À l’abscisse $\frac12$, les termes $2x$ et $-1$ se compensent. Comme $\ln(\frac12)=-\ln 2$, le minimum vaut
+Comme le dénominateur $x$ est positif, le signe de $f''(x)$ est celui de $2x-1$. Ainsi $f'$ décroît strictement jusqu’à $\frac12$, puis croît strictement.
+
+À l’abscisse $\frac12$, les termes $2x$ et $-1$ se compensent. Comme $\ln(\frac12)=-\ln 2$, le minimum vaut
 
 $$
 \boxed{f'\left(\tfrac12\right)=\ln 2}
 $$
 
-| $x$ | $0$ | | $\frac12$ | | $+\infty$ |
-| --- | --- | :---: | :---: | :---: | --- |
-| Signe de $f''(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $f'$ | | $\searrow$ | $\ln 2$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \tfrac12 & & +\infty \\
+\hline
+\text{Signe de } f''(x) & & - & 0 & + & \\
+\hline
+\text{Variations de } f' & & \searrow & \ln 2 & \nearrow &
+\end{array}
+$$
 
 ### Q5
 
@@ -92,10 +101,15 @@ $$
 
 Le signe de $g'(x)$ est celui de $x-1$. La fonction $g$ décroît strictement jusqu’à $1$, puis croît strictement. Son minimum est $g(1)=1$, car $\ln 1=0$.
 
-| $x$ | $0$ | | $1$ | | $+\infty$ |
-| --- | --- | :---: | :---: | :---: | --- |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | | $\searrow$ | $1$ | $\nearrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & 1 & & +\infty \\
+\hline
+\text{Signe de } g'(x) & & - & 0 & + & \\
+\hline
+\text{Variations de } g & & \searrow & 1 & \nearrow &
+\end{array}
+$$
 
 ### Q2
 
@@ -111,13 +125,15 @@ Pour $x>0$, on a $f(x)=xg(x)$. On peut donc diviser l’équation $f(x)=x$ par $
 
 On prouve par récurrence les trois inégalités demandées.
 
-**Initialisation.** On a $u_0=\frac12$. Comme $g(\frac12)\ge 1$ (partie B, Q1), on obtient
+**Initialisation.** On a $u_0=\frac12$. D’après la factorisation $f(x)=xg(x)$ (partie B, Q2), on obtient
 
 $$
 u_1-u_0=u_0\bigl(g(u_0)-1\bigr)
 $$
 
-Ce produit est positif ou nul. De plus, $f$ est croissante et $u_0\le 1$, d’où $u_1\le f(1)$. Or $f(1)=1$. Les trois inégalités sont donc vérifiées au rang $0$.
+Ce produit est positif ou nul, car $u_0>0$ et $g(u_0)\ge 1$ (partie B, Q1).
+
+De plus, $f$ est croissante et $u_0\le 1$, d’où $u_1\le f(1)$. Or $f(1)=1$. Les trois inégalités sont donc vérifiées au rang $0$.
 
 **Hérédité.** Supposons les inégalités vraies au rang $n$. On a alors $\frac12\le u_{n+1}$ par transitivité. La croissance de $f$ appliquée à $u_n\le u_{n+1}$ donne
 
@@ -237,7 +253,9 @@ $$
 v_{n+1}=0{,}5(g_n-0{,}4)
 $$
 
-Donc $v_{n+1}=0{,}5v_n$. De plus, $v_1$ est la différence entre $0{,}5$ et $0{,}4$. **La suite $(v_n)$ est géométrique de premier terme $v_1=0{,}1$ et de raison $0{,}5$.**
+Donc $v_{n+1}=0{,}5v_n$. De plus, $v_1$ est la différence entre $0{,}5$ et $0{,}4$.
+
+**La suite $(v_n)$ est géométrique de premier terme $v_1=0{,}1$ et de raison $0{,}5$.**
 
 **b.** Le terme général de la suite géométrique est
 
@@ -313,7 +331,9 @@ def seuil(e):
     return n
 ```
 
-La variable `g` contient $g_n$ à chaque test. La boucle s’arrête puisque $g_n$ tend vers $0{,}4$ et que $e>0$. Elle s’arrête au premier rang où $g_n\le 0{,}4+e$. Par décroissance, tous les termes suivants satisfont aussi cette inégalité.
+En calcul exact, la variable `g` contient $g_n$ à chaque test. La boucle s’arrête puisque $g_n$ tend vers $0{,}4$ et que $e>0$. Elle s’arrête au premier rang où $g_n\le 0{,}4+e$. Par décroissance, tous les termes suivants satisfont aussi cette inégalité.
+
+En Python, les arrondis peuvent modifier le rang renvoyé pour de très petites valeurs de `e`.
 
 ## Exercice 3
 
@@ -459,7 +479,9 @@ $$
 
 #### Solution
 
-Le point $H$ est le pied de la hauteur issue de $C$ sur $(AB)$. Les coordonnées de $\overrightarrow{AB}$ sont $(1\,;\,-1\,;\,0)$. La longueur $AB$ vaut donc $\sqrt{2}$. En prenant $[AB]$ comme base,
+Le point $H$ est le pied de la hauteur issue de $C$ sur $(AB)$.
+
+Les coordonnées de $\overrightarrow{AB}$ sont $(1\,;\,-1\,;\,0)$. La longueur $AB$ vaut donc $\sqrt{2}$. En prenant $[AB]$ comme base,
 
 $$
 S=\frac{AB\times HC}{2}
@@ -475,7 +497,9 @@ $$
 
 #### Solution
 
-Comme $H$ et $C'$ appartiennent à $(P)$, la droite qui les relie est contenue dans ce plan. Elle est donc perpendiculaire à $(CC')$, la droite de projection. Le triangle $HCC'$ est rectangle en $C'$. Pour l’angle $\alpha=\widehat{CHC'}$, le côté adjacent est $[HC']$ et l’hypoténuse est $[HC]$. Il vient
+Comme $H$ et $C'$ appartiennent à $(P)$, la droite qui les relie est contenue dans ce plan. Elle est donc perpendiculaire à $(CC')$, la droite de projection. Le triangle $HCC'$ est rectangle en $C'$.
+
+Pour l’angle $\alpha=\widehat{CHC'}$, le côté adjacent est $[HC']$ et l’hypoténuse est $[HC]$. Il vient
 
 $$
 \cos(\alpha)=\frac{HC'}{HC}

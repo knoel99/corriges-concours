@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve du 20 juin 2024 dure 3 h 30. La calculatrice en mode examen ou sans mémoire est autorisée. L’annexe de la page 11, consacrée à la pile lithium-soufre, est à rendre avec la copie.
@@ -147,7 +149,7 @@ Sous la racine, le quotient est homogène à une accélération multipliée par 
 
 Sur la figure 2-b, l’abscisse du minimum est **proche de $55^\circ$**. L’ordonnée est **voisine de $5{,}32\,\mathrm{m\,s^{-1}}$**. Le fond de la courbe est assez plat, ce qui limite la précision de la lecture de l’angle.
 
-Au lancer-franc, l’angle est de $49{,}5^\circ$ et la vitesse minimale d’environ $7{,}3\,\mathrm{m\,s^{-1}}$. Près du panier, la vitesse requise est plus faible et l’angle optimal est plus grand, car le même dénivelé de $0{,}75\,\mathrm m$ est franchi sur une distance horizontale réduite.
+Au lancer-franc, l’angle optimal est voisin de $49{,}5^\circ$ et la vitesse minimale vaut environ $7{,}3\,\mathrm{m\,s^{-1}}$. Près du panier, la vitesse requise est plus faible et l’angle optimal est plus grand, car le même dénivelé de $0{,}75\,\mathrm m$ est franchi sur une distance horizontale réduite.
 
 ### Q8
 
@@ -224,7 +226,7 @@ $$
 
 L’angle minimal admissible dans la simulation est voisin de $45^\circ$. Le site recommande une plage qui commence à $47^\circ$ et finit à $55^\circ$. Elle se situe entièrement au-dessus du seuil du modèle. **La recommandation est donc cohérente avec le résultat de la simulation.**
 
-Le seuil de $45^\circ$ vient des contraintes d’entrée et de dégagement de l’arceau. L’angle de $49{,}5^\circ$ identifié en Q6 correspond à un minimum de vitesse dans la première modélisation. Les deux valeurs répondent à des critères différents.
+Le seuil de $45^\circ$ vient des contraintes d’entrée et de dégagement de l’arceau. L’angle de $49{,}5^\circ$ donné en Q6 est une valeur approchée de l’angle qui minimise la vitesse dans la première modélisation. Les deux valeurs répondent à des critères différents.
 
 ### 2. Étude du dribble et du rebond du ballon
 
@@ -630,7 +632,7 @@ Le courant conventionnel va du pôle positif au pôle négatif dans le circuit e
 ### Q5
 
 > [!INDICATION]
-> Déterminer combien d’ions lithium rendent un ion sulfure électriquement neutre dans le solide. Additionner ensuite les demi-équations en équilibrant d’abord les électrons.
+> Déterminer combien d’ions lithium compensent la charge d’un ion sulfure pour assurer la neutralité du solide. Additionner ensuite les demi-équations en équilibrant d’abord les électrons.
 
 #### Solution
 

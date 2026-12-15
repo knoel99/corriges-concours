@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2023 - La Réunion - ITEC 2023 · Corrigé guidé
+# Bac technologique STI2D ITEC — La Réunion 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -10,16 +12,10 @@ Le Trambus peut-il remplacer une partie des déplacements en voiture tout en ass
 
 Les deux parties sont indépendantes. Sur les **4 heures** de l’épreuve, on peut répartir le travail ainsi.
 
-- **Partie commune, 2 h 30 pour 12 points.** Les parties 1 à 3 se traitent par lectures de cartes, pourcentages et conversions. Réserver du temps au bilan d’énergie de la partie 4, où l’instant de la dernière recharge compte. Terminer par l’équilibre de la borne, l’adressage et la synthèse.
+- **Partie commune, 2 h 30 pour 12 points.** Les parties 1 à 3 se traitent par lectures de cartes, pourcentages et conversions. Réserver du temps au bilan d’énergie de la partie 4, où l’instant de la dernière recharge compte. Terminer par l’équilibre de la borne et la synthèse.
 - **Partie ITEC, 1 h 30 pour 8 points.** Commencer par les mouvements et les liaisons. Garder le compas pour l’épure de la partie A, puis exploiter le tableau des forces et les courbes de simulation en B et C. La comparaison des deux bras en D peut se faire indépendamment si la construction bloque.
 
 Les documents techniques sont désignés par DT ou DTS et les documents réponses par DR ou DRS. Les tracés sont décrits par leurs points de départ, leurs directions et les longueurs à reporter.
-
-**Repères de lecture.** Les 50 questions suivent la correction fournie, dont la couverture porte « session 2022 ». Voici comment retrouver les questions de l’énoncé de La Réunion 2023 sur le même Trambus.
-
-- Les questions **1.1 à 5.1** et **A.1 à D.3** gardent les mêmes numéros.
-- Pour le poids, le bras de levier et la fixation de la borne, les questions **5.2, 5.3 et 5.4** de 2023 correspondent respectivement à **Q5.3, Q5.4 et Q5.5** ci-dessous.
-- La correction fournie ajoute quatre questions sur le réseau embarqué, **Q6.1 à Q6.4**. La synthèse, numérotée **6.1** dans l’énoncé 2023, figure donc en **Q7.1**.
 
 ## Partie commune — Le Trambus du Pays Basque
 
@@ -58,7 +54,7 @@ $$
 
 $$
 \begin{aligned}
-t &= \frac{\Delta N}{N_0}\times 100 \\
+t &= \frac{\Delta N}{N_0} \\
 &\approx 128{,}3\,\%
 \end{aligned}
 $$
@@ -169,8 +165,8 @@ En effet, les deux distances se simplifient dans le calcul du pourcentage.
 
 $$
 \begin{aligned}
-g &= \frac{f_{\mathrm{d}}-f_{\mathrm{e}}}{f_{\mathrm{d}}}\times100 \\
-&= \frac{1\,300}{1\,544}\times100 \\
+g &= \frac{f_{\mathrm{d}}-f_{\mathrm{e}}}{f_{\mathrm{d}}} \\
+&= \frac{1\,300}{1\,544} \\
 &\approx 84{,}2\,\%
 \end{aligned}
 $$
@@ -449,18 +445,14 @@ Chaque recharge restitue moins d’énergie que le trajet précédent n’en a c
 
 **Rappel de cours.** Un solide immobile doit être en équilibre à la fois en translation et en rotation. Le moment d’une force par rapport à un point s’obtient, en valeur absolue, en multipliant son intensité par la distance perpendiculaire de ce point au support de la force.
 
-Le repère 5.2 est absent de la correction fournie. Pour la question 5.2 de l’énoncé 2023, se reporter à Q5.3 ci-dessous.
-
 ### Q5.1
 > [!INDICATION]
 > Projeter chacun des trois points proposés sur l’axe horizontal. Vérifier ensuite la hauteur.
 
 #### Solution
-Le point d’abscisse $1\,830\ \mathrm{mm}$ situé à environ $2{,}1\ \mathrm{m}$ du sol est **$G_1$**. C’est le centre de gravité de la borne. Les deux autres points sont plus à gauche sur le DR3.
+Le point d’abscisse $1\,830\ \mathrm{mm}$ et d’ordonnée $2\,090\ \mathrm{mm}$ est **$G_1$**. C’est le centre de gravité de la borne. Les deux autres points sont plus à gauche sur le DR3.
 
-L’énoncé 2023 indique une ordonnée de 2 090 mm. Le dessin annoté de la correction porte 2 050 mm. Les deux lectures désignent le même point et le calcul du moment du poids ne dépendra que de l’abscisse.
-
-### Q5.3
+### Q5.2
 > [!INDICATION]
 > Additionner les masses de l’enveloppe et des éléments internes.
 
@@ -490,7 +482,7 @@ Sur le DR3, tracer en **$G_1$ une flèche verticale vers le bas de 5,2 cm**, not
 > [!PIEGE]
 > Le dessin de la borne est au 1/20. Cette échelle réduit les longueurs de la structure. La flèche du poids possède sa propre échelle. Lui appliquer de nouveau le facteur 1/20 la rendrait vingt fois trop courte.
 
-### Q5.4
+### Q5.3
 > [!INDICATION]
 > Chercher la distance entre les deux verticales, l’une passant par le centre de gravité et l’autre par la fixation.
 
@@ -509,7 +501,7 @@ Tracer sur le DR3 la cote **670 mm** entre $G_1$ et la verticale passant par $A$
 
 Au 1/20, la longueur graphique est de $33{,}5\ \mathrm{mm}$. La cote inscrite indique toujours la dimension réelle. La longueur oblique $AG_1$ serait plus grande et ne donnerait pas le bras de levier du poids.
 
-### Q5.5
+### Q5.4
 > [!INDICATION]
 > Une réaction verticale en A permet-elle à elle seule de compenser l’effet de rotation du poids ?
 
@@ -528,91 +520,18 @@ Le sol doit transmettre une force verticale ascendante et un moment opposé à c
 
 Dans le plan du DR3, le poids tend à faire tourner la borne dans le sens antihoraire. Une force appliquée en A a un moment nul en A, quelle que soit son intensité. La fixation doit donc aussi exercer un couple horaire.
 
-## Partie 6 — Réseau informatique du Trambus
+## Partie 6 — Le Trambus s’inscrit-il dans une démarche de développement durable ?
 
-Ces quatre questions de la correction fournie exploitent le DT7. **Rappel de cours.** Une adresse IPv4 contient 32 bits. Le nombre placé après la barre oblique indique combien de bits appartiennent au préfixe du réseau. Les autres bits distinguent les interfaces dans ce réseau.
+Les résultats des études précédentes permettent d’argumenter sur les trois dimensions du développement durable.
 
 ### Q6.1
-> [!INDICATION]
-> Délimiter le réseau à bord d’un seul véhicule et relever les adresses inscrites à côté des équipements.
-
-#### Solution
-Le DT7 identifie **quatre équipements dotés d’une adresse IP dans le bus**.
-
-```text
-Équipement            Adresse IPv4
-Modem Wi-Fi           192.168.16.1
-Ordinateur de bord    192.168.16.2
-Badgeuse              192.168.16.9
-Afficheur             192.168.16.10
-```
-
-Les antennes relais et le poste de supervision sont à l’extérieur du véhicule. Seuls les quatre équipements du tableau sont indiqués comme occupants du sous-réseau embarqué.
-
-### Q6.2
-> [!INDICATION]
-> Écrire le masque associé à la longueur du préfixe. Pour obtenir l’adresse du réseau, annuler les bits réservés aux hôtes.
-
-#### Solution
-Le préfixe `/24` fixe les trois premiers octets. Le masque est **`255.255.255.0`**. En mettant le dernier octet à zéro, on obtient l’adresse de réseau **`192.168.16.0`**.
-
-Chaque octet du masque situé entièrement dans le préfixe est formé de huit chiffres binaires égaux à 1. Sa valeur décimale est $2^8-1$, soit 255. Pour l’adresse du modem, le calcul bit à bit donne
-
-```text
-Adresse     192.168.16.1
-Masque      255.255.255.0
-ET logique  192.168.16.0
-```
-
-### Q6.3
-> [!INDICATION]
-> Compter les combinaisons des bits d’hôte. Écarter les deux adresses spéciales avant de déduire les équipements déjà présents.
-
-#### Solution
-Les huit bits d’hôte donnent 256 combinaisons. On réserve `192.168.16.0` au réseau et `192.168.16.255` à la diffusion. Parmi les 254 adresses d’hôte, quatre sont occupées.
-
-$$
-\begin{aligned}
-N_{\mathrm{libres}} &= 2^8-2-N_{\text{occupées}} \\
-&= 254-4 \\
-&= \boxed{250}
-\end{aligned}
-$$
-
-> [!PIEGE]
-> L’afficheur porte le numéro 10. Cela ne signifie pas que les dix premières adresses sont prises. Les numéros 3 à 8 restent disponibles d’après le plan.
-
-### Q6.4
-> [!INDICATION]
-> Comparer le nombre d’adresses disponibles à l’effectif maximal, en précisant le nombre d’appareils par personne.
-
-#### Solution
-Avec un appareil par voyageur, les 155 voyageurs demandent 155 adresses. Il en restera
-
-$$
-\begin{aligned}
-N_{\mathrm{restantes}} &= N_{\mathrm{libres}}-N_{\mathrm{voyageurs}} \\
-&= 250-155 \\
-&= \boxed{95}
-\end{aligned}
-$$
-
-**Tous les voyageurs peuvent donc recevoir une adresse IPv4 simultanément.**
-
-Ce calcul vérifie la capacité d’adressage. Le plan seul ne renseigne ni le débit disponible ni le nombre de connexions radio que le modem peut gérer.
-
-## Partie 7 — Le Trambus s’inscrit-il dans une démarche de développement durable ?
-
-Cette synthèse correspond à la question 6.1 de l’énoncé 2023. Les résultats des études précédentes permettent d’argumenter sur les trois dimensions du développement durable.
-
-### Q7.1
 > [!INDICATION]
 > Associer un résultat à chaque dimension du projet. Expliquer ensuite ce que la recharge au terminus change dans la conception du bus.
 
 #### Solution
 Les parcs relais et les deux lignes offrent une solution de remplacement à la voiture pour entrer dans l’agglomération. **La qualité de vie** bénéficie de la réduction du trafic et du bruit de motorisation. **Pour la collectivité**, le Trambus coûte environ 0,50 € de moins par voyageur que le tramway à la fréquentation prévue.
 
-**Sur le plan environnemental**, le bus ne rejette pas de CO₂ à l’échappement et évite environ 1 139 t d’équivalent CO₂ sur douze ans par rapport au diesel. Le biberonnage permet d’assurer le service avec **trois batteries au lieu des quinze qu’exigerait une autonomie journalière**. Cela limite la quantité de batteries à fabriquer pour équiper le bus et la masse à déplacer. Le service dépend en contrepartie de la disponibilité des bornes à chaque terminus.
+**Sur le plan environnemental**, le bus ne rejette pas de CO₂ à l’échappement et évite environ 1 139 t d’équivalent CO₂ sur douze ans par rapport au diesel. Le biberonnage permet d’assurer le service avec **trois batteries au lieu des quinze qu’exigerait une autonomie de 200 km** dans les conditions de la Q4.3. Cela limite la quantité de batteries à fabriquer pour équiper le bus et la masse à déplacer. Le service dépend en contrepartie de la disponibilité des bornes à chaque terminus.
 
 > [!METHODE]
 > Pour justifier une plus-value technique, relier une fonction à une conséquence mesurable. Ici, la recharge en ligne réduit la capacité à embarquer. L’allègement qui en découle tend aussi à réduire l’énergie nécessaire aux démarrages.
@@ -847,9 +766,9 @@ $$
 P_{\text{méc}}=F_{\text{vérin}}v_{\mathrm{tige}}
 $$
 
-La vitesse de tige étant constante dans le modèle, **la puissance augmente avec l’effort**.
+À vitesse de tige constante, **la puissance augmente avec l’effort**, comme sur les courbes. Ce rapprochement vaut pour la tendance. Avec 2 023 N et 22 mm/s au départ, la formule donne environ 44,5 W, alors que le graphe de puissance part d’environ 34 W.
 
-Pour calculer une puissance en watts, il faudrait exprimer la vitesse en mètres par seconde et la force en newtons. Ici, la tendance des courbes suffit. L’énergie que le vérin fournit sert notamment à étirer les ressorts.
+Pour calculer une puissance en watts, on exprime la vitesse en mètres par seconde et la force en newtons. L’énergie que le vérin fournit sert notamment à étirer les ressorts.
 
 ### QB.5
 > [!INDICATION]
@@ -865,10 +784,12 @@ Sans régulation, la détente des ressorts risquerait de produire une arrivée b
 > Examiner successivement la montée et le maintien en position haute. Sur le DRS3, identifier l’action mécanique au contacteur.
 
 #### Solution
-**Les ressorts assurent le déploiement puis le maintien du contact électrique.** Le DRS3 donne en $A$ une action verticale du contacteur sur le bras de 256 N vers le bas. Par action réciproque, le bras pousse le contacteur vers le haut avec 256 N. Dans le modèle, l’effort presseur satisfait l’exigence de 250 N avec **6 N de marge**.
+**Les ressorts assurent le déploiement puis le maintien du contact électrique.** Le DRS3 donne en $A$ une action verticale du contacteur sur le bras de 256 N vers le bas. Par action réciproque, le bras pousse le contacteur vers le haut avec 256 N.
+
+Dans le modèle plan, on néglige le poids du contacteur et on prend l’action du portique verticale, comme sur le schéma. Les deux tringles transmettent des efforts suivant leur direction commune, oblique dans cette vue. L’équilibre horizontal impose donc que leur résultante dans ce plan soit nulle. L’équilibre vertical donne ainsi **256 N au contact avec le portique**, soit **6 N de marge** dans ce modèle.
 
 > [!PIEGE]
-> La traction de 3 132 N est appliquée près du pivot du bras, en $E_2$. L’effort transmis en $A$ s’exerce beaucoup plus loin du pivot. Les bras de levier diffèrent. C’est la force transmise au contacteur qu’il faut comparer au seuil de 250 N.
+> La traction de 3 132 N est appliquée près du pivot du bras, en $E_2$. L’effort transmis en $A$ s’exerce beaucoup plus loin du pivot. Les bras de levier diffèrent. Pour passer de l’effort transmis en $A$ à l’effort au contact, isoler le contacteur à son tour.
 
 ## Partie C — Quel vérin choisir pour assurer la fermeture du pantographe ?
 
@@ -904,7 +825,7 @@ La valeur initiale est voisine de 2 023 N. Dimensionner le vérin sur cette seul
 > À ce stade, ne filtrer que sur l’effort maximal. Contrôler les deux colonnes annonçant la même charge.
 
 #### Solution
-La charge admissible doit atteindre au moins $4\,474\ \mathrm{N}$. La correction fournie retient **`DAxx-10B65` et `DAxx-21B65`**. Le tableau du DTS4 de 2023 permet aussi de retenir `DAxx-20B65` sur le seul critère d’effort.
+La charge admissible doit atteindre au moins $4\,474\ \mathrm{N}$. D’après le tableau du DTS4, trois familles à vis à billes satisfont ce critère.
 
 ```text
 Famille       Charge admissible     Marge
@@ -948,9 +869,11 @@ c_v &= v\Delta t \\
 \end{aligned}
 $$
 
-Dans les deux cas, la plus petite course standard suffisante est **100 mm**, soit le suffixe `M10`. Les familles 20B65 et 21B65 restent sous 16 mm/s. Parmi les modèles compatibles avec l’effort, seul le 10B65 atteint 22 mm/s sur une partie de la plage de charge. Sous 24 V, le choix proposé est donc **`DA24-10B65M10`**.
+Dans les deux cas, la plus petite course standard suffisante est **100 mm**, soit le suffixe `M10`. Les familles 20B65 et 21B65 ne dépassent pas 16 mm/s. Même pour 83,2 mm, elles demanderaient au moins 5,2 s.
 
-**Réserve sur la vitesse.** À 4 474 N, la courbe du 10B65 donne environ 19 à 20 mm/s. Le catalogue ne garantit donc pas 22 mm/s constants jusqu’à l’effort maximal.
+Entre 2 023 et 4 474 N, le DTS4 donne environ 19 à 26 mm/s pour le 10B65. En supposant que la vitesse suit cette courbe pendant le repliement, on estime la durée entre $83{,}2/26$ et $83{,}2/19$, soit **environ 3,2 à 4,4 s**. Avec les mêmes bornes de vitesse, les 94,16 mm donneraient environ 3,62 à 4,96 s. Le 10B65 est donc compatible avec la durée demandée d’après ces lectures. Sous 24 V, on retient **`DA24-10B65M10`**.
+
+À 4 474 N, la vitesse lue est de 19 à 20 mm/s. La valeur de 22 mm/s est celle de la consigne de simulation. La durée réelle dépend de l’évolution de la charge.
 
 Le contrôle par la pente du graphe de déplacement fournit une autre indication.
 
@@ -962,7 +885,7 @@ v_{\mathrm{moy}} &= \frac{c}{\Delta t} \\
 \end{aligned}
 $$
 
-Une telle vitesse moyenne est compatible avec la course lue et le temps de fermeture demandé. Pour vérifier la durée réelle avec le vérin choisi, il faudrait tenir compte de la variation de vitesse avec la charge tout au long du mouvement.
+Cette valeur moyenne relie les deux lectures sur le graphe de déplacement. Le calcul de durée ci-dessus utilise, lui, la courbe de vitesse sous charge du vérin retenu.
 
 > [!METHODE]
 > Lire la référence par groupes. Le groupe `24` indique la tension, `10B65` désigne la famille à vis à billes et `M10` code une course disponible de 100 mm. La tige n’a pas à parcourir toute cette course à chaque cycle.
@@ -1021,12 +944,9 @@ $$
 Grandeur                 Tôle pleine    Tôle ajourée
 Contrainte maximale        74,23 MPa       71,98 MPa
 Déplacement maximal        2,196 mm        1,794 mm
-Masse du DRS4 fourni          15 kg           14 kg
-Masse du DTS5 de 2023         23 kg           19 kg
+Masse                         23 kg           19 kg
 Coefficient de sécurité      3,8             3,9
 ```
-
-Les deux versions donnent les mêmes contraintes et déplacements. **Pour remplir le DRS4 de l’épreuve 2023, les masses à relever sur son DTS5 sont 23 kg et 19 kg.**
 
 Les cartes « von Mises » donnent les contraintes en mégapascals, celles marquées « URES » le déplacement résultant en millimètres. Les deux contraintes intervenant dans le quotient ont la même unité. Le coefficient de sécurité est donc sans dimension.
 
@@ -1035,7 +955,7 @@ Les cartes « von Mises » donnent les contraintes en mégapascals, celles marqu
 
 ### QD.3
 > [!INDICATION]
-> Comparer successivement les coefficients de sécurité, les déplacements à charge égale et les masses d’un même document.
+> Comparer successivement les coefficients de sécurité, les déplacements à charge égale et les masses données par le DTS5.
 
 #### Solution
 Les deux bras travaillent dans le domaine élastique, avec des coefficients de sécurité proches. Le bras ajouré est légèrement moins contraint. Sous le même chargement, son déplacement maximal diminue de
@@ -1048,14 +968,14 @@ $$
 \end{aligned}
 $$
 
-Cette baisse représente **18,3 %** du déplacement du bras plein. Le bras ajouré est donc plus rigide. Il est aussi plus léger de 1 kg selon le DRS4 fourni, ou de 4 kg selon le DTS5 de 2023. **Je retiens le bras en tôle ajourée de 2 mm**, plus léger et plus rigide à résistance comparable.
+Cette baisse représente **18,3 %** du déplacement du bras plein. Le bras ajouré est donc plus rigide. Il est aussi plus léger de 4 kg. **Je retiens le bras en tôle ajourée de 2 mm**, plus léger et plus rigide à résistance comparable.
 
 On calcule la réduction relative du déplacement en prenant le bras plein comme référence.
 
 $$
 \begin{aligned}
-r_u &= \frac{\Delta u}{u_{\mathrm{plein}}}\times100 \\
-&= \frac{0{,}402}{2{,}196}\times100 \\
+r_u &= \frac{\Delta u}{u_{\mathrm{plein}}} \\
+&= \frac{0{,}402}{2{,}196} \\
 &\approx 18{,}3\,\%
 \end{aligned}
 $$
@@ -1063,12 +983,87 @@ $$
 > [!PIEGE]
 > Ce pourcentage mesure la baisse du déplacement. La rigidité varie en sens inverse du déplacement à effort donné. Le gain observé concerne le bras ajouré de 2 mm dans son ensemble, car l’épaisseur et la forme ont changé simultanément.
 
+## Annexe — Adressage du réseau embarqué
+
+Ces quatre exercices complémentaires exploitent le DT7. Ils proviennent du document de correction portant la mention « session 2022 ».
+
+**Rappel de cours.** Une adresse IPv4 contient 32 bits. Le nombre placé après la barre oblique indique combien de bits appartiennent au préfixe du réseau. Les autres bits distinguent les interfaces dans ce réseau.
+
+### Complément 6.1
+> [!INDICATION]
+> Délimiter le réseau à bord d’un seul véhicule et relever les adresses inscrites à côté des équipements.
+
+#### Solution
+Le DT7 identifie **quatre équipements dotés d’une adresse IP dans le bus**.
+
+```text
+Équipement            Adresse IPv4
+Modem Wi-Fi           192.168.16.1
+Ordinateur de bord    192.168.16.2
+Badgeuse              192.168.16.9
+Afficheur             192.168.16.10
+```
+
+Les antennes relais et le poste de supervision sont à l’extérieur du véhicule. Seuls les quatre équipements du tableau sont indiqués comme occupants du sous-réseau embarqué.
+
+### Complément 6.2
+> [!INDICATION]
+> Écrire le masque associé à la longueur du préfixe. Pour obtenir l’adresse du réseau, annuler les bits réservés aux hôtes.
+
+#### Solution
+Le préfixe `/24` fixe les trois premiers octets. Le masque est **`255.255.255.0`**. En mettant le dernier octet à zéro, on obtient l’adresse de réseau **`192.168.16.0`**.
+
+Chaque octet du masque situé entièrement dans le préfixe est formé de huit chiffres binaires égaux à 1. Sa valeur décimale est $2^8-1$, soit 255. Pour l’adresse du modem, le calcul bit à bit donne
+
+```text
+Adresse     192.168.16.1
+Masque      255.255.255.0
+ET logique  192.168.16.0
+```
+
+### Complément 6.3
+> [!INDICATION]
+> Compter les combinaisons des bits d’hôte. Écarter les deux adresses spéciales avant de déduire les équipements déjà présents.
+
+#### Solution
+Les huit bits d’hôte donnent 256 combinaisons. On réserve `192.168.16.0` au réseau et `192.168.16.255` à la diffusion. Parmi les 254 adresses d’hôte, quatre sont occupées.
+
+$$
+\begin{aligned}
+N_{\mathrm{libres}} &= 2^8-2-N_{\text{occupées}} \\
+&= 254-4 \\
+&= \boxed{250}
+\end{aligned}
+$$
+
+> [!PIEGE]
+> L’afficheur porte le numéro 10. Cela ne signifie pas que les dix premières adresses sont prises. Les numéros 3 à 8 restent disponibles d’après le plan.
+
+### Complément 6.4
+> [!INDICATION]
+> Comparer le nombre d’adresses disponibles à l’effectif maximal, en précisant le nombre d’appareils par personne.
+
+#### Solution
+Avec un appareil par voyageur, les 155 voyageurs demandent 155 adresses. Il en restera
+
+$$
+\begin{aligned}
+N_{\mathrm{restantes}} &= N_{\mathrm{libres}}-N_{\mathrm{voyageurs}} \\
+&= 250-155 \\
+&= \boxed{95}
+\end{aligned}
+$$
+
+**Tous les voyageurs peuvent donc recevoir une adresse IPv4 simultanément.**
+
+Ce calcul vérifie la capacité d’adressage. Le plan seul ne renseigne ni le débit disponible ni le nombre de connexions radio que le modem peut gérer.
+
 ## Bilan
 
 **Pour juger le projet**, rapporter les données au bon service rendu. Le coût du Trambus se compare à celui du tramway pour une même fréquentation. Son empreinte se compare à celle du diesel pour le même kilométrage. Ces deux comparaisons sont favorables au Trambus.
 
 **Pour vérifier l’autonomie**, dresser la chronologie des trajets et des recharges. Les 23 kWh encore disponibles à la dernière arrivée valident le service dans le modèle. Cette méthode s’applique à tout véhicule dont on recharge la batterie en cours de journée.
 
-**Pour contrôler le mécanisme**, reporter les longueurs des solides avant de mesurer un angle, puis isoler le bras pour identifier la force à comparer au cahier des charges. Les 256 N transmis au contacteur assurent le maintien requis. Les 4,28 s simulées satisfont l’exigence de durée du repliement. Le choix du vérin demande encore de vérifier la vitesse sous charge.
+**Pour contrôler le mécanisme**, reporter les longueurs des solides avant de mesurer un angle, puis isoler le contacteur pour déduire l’effort au portique de celui transmis par le bras. Dans le modèle plan, les 256 N au contact dépassent le seuil de 250 N. Les 4,28 s simulées satisfont l’exigence de durée du repliement. La courbe de vitesse sous charge permet d’estimer la durée avec le vérin retenu.
 
 **Pour comparer deux conceptions**, examiner séparément la résistance, la rigidité et la masse. La tôle ajourée conserve une marge élastique proche de celle de la tôle pleine tout en réduisant le déplacement maximal et la masse.

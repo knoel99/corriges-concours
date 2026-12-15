@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de chimie, biologie et physiopathologie humaines du 19 juin 2024 dure quatre heures, pour un coefficient total de 16. Elle étudie la **maladie cœliaque**, une maladie auto-immune de l’intestin grêle déclenchée par le gluten chez des personnes prédisposées.
@@ -22,17 +24,13 @@ La réaction d’oxydoréduction fournit le rapport entre les quantités de mati
 ### Q1
 
 > [!INDICATION]
-> Repérer l’espèce produite à partir de l’acide ascorbique et écrire la demi-équation du couple correspondant.
+> Repérer l’acide ascorbique dans les couples fournis. Dans quel ordre l’énoncé présente-t-il les deux espèces d’un couple ?
 
 #### Solution
 
-Dans un couple oxydant/réducteur, l’oxydant capte des électrons et le réducteur en cède. Dans le dosage, la vitamine C, $\mathrm{C_6H_8O_6}$, se transforme en $\mathrm{C_6H_6O_6}$. On équilibre les hydrogènes et les charges.
+Dans un couple oxydant/réducteur, l’oxydant capte des électrons et le réducteur en cède. La vitamine C, $\mathrm{C_6H_8O_6}$, est la seconde espèce du couple $\mathrm{C_6H_6O_6/C_6H_8O_6}$ donné dans l’énoncé. **C’est le réducteur du dosage.**
 
-$$\mathrm{C_6H_8O_6} \longrightarrow \mathrm{C_6H_6O_6} + 2\,\mathrm{H^+} + 2\,\mathrm{e^-}$$
-
-La vitamine C cède deux électrons et subit donc une oxydation. **C’est le réducteur du dosage.** Le diiode capte les électrons pour donner les ions iodure.
-
-$$\mathrm{I_2} + 2\,\mathrm{e^-} \longrightarrow 2\,\mathrm{I^-}$$
+L’équation du dosage montre que la vitamine C se transforme en $\mathrm{C_6H_6O_6}$. Elle cède deux électrons au diiode, qui forme deux ions iodure $\mathrm{I^-}$.
 
 ### Q2
 
@@ -276,7 +274,9 @@ $$v_{\max} = \frac{c\,\Delta f}{2f_{\mathrm E}\cos(50^\circ)}$$
 
 $$v_{\max} \simeq 0{,}613\ \mathrm{m\cdot s^{-1}}$$
 
-La coronaire entre dans la catégorie « autre artère » du document 4. Sa vitesse de référence sans anomalie est au plus de 500 mm·s⁻¹, soit 0,500 m·s⁻¹. La borne basse calculée vaut environ 510 mm·s⁻¹. **Même à l’angle le plus défavorable, la vitesse dépasse la référence. Selon le critère du document 4, la mesure indique la présence de plaques d’athérome.**
+La coronaire entre dans la catégorie « autre artère » du document 4. Sa vitesse de référence sans anomalie est au plus de 500 mm·s⁻¹, soit 0,500 m·s⁻¹. La borne basse calculée vaut environ 510 mm·s⁻¹. **Même à l’angle le plus défavorable, la vitesse dépasse la référence.**
+
+D’après le document 4, les plaques d’athérome rétrécissent l’artère, ce qui accélère l’écoulement du sang. **La mesure est donc en faveur de la présence de plaques malgré l’incertitude sur l’angle.**
 
 > [!PIEGE]
 > Garder les chiffres intermédiaires jusqu’à la comparaison. Un arrondi au dixième de m·s⁻¹ ferait coïncider artificiellement la borne basse avec la vitesse limite du tableau.
@@ -352,7 +352,7 @@ Chaque site de fixation de l’antigène associe les régions variables d’une 
 
 On reprend les triangles de la légende pour les fragments de gliadine et les Y, bras vers le bas, pour les anticorps. Deux liaisons successives retiennent la peroxydase dans le puits.
 
-1. Un anticorps anti-gliadine du sérum de monsieur X se lie par un site de fixation à la gliadine immobilisée. Le premier lavage élimine les molécules du sérum restées libres.
+1. Dans l’exemple représenté, chacun des deux sites de fixation de l’anticorps anti-gliadine du sérum de monsieur X se lie à un fragment de gliadine immobilisé. Le premier lavage élimine les molécules du sérum restées libres.
 2. L’anticorps de lapin reconnaît l’anticorps humain déjà fixé et apporte la peroxydase. Le second lavage élimine les anticorps de lapin restés libres.
 
 ```text
@@ -463,7 +463,7 @@ L’hypoglycémie est **une concentration de glucose dans le sang inférieure à
 ### Q3.2
 
 > [!INDICATION]
-> Attribuer les courbes à l’aide de la légende. Pour chacune, comparer une valeur initiale et une valeur à la même abscisse après injection.
+> Attribuer les courbes à l’aide de la légende. Choisir une même abscisse après injection pour les deux courbes, puis comparer chaque valeur à la glycémie initiale.
 
 #### Solution
 
@@ -651,7 +651,7 @@ La **maladie cœliaque** est une maladie auto-immune déclenchée par la gliadin
 
 ## Bilan
 
-- **Dosage par titrage.** Revoir les demi-équations d’oxydoréduction, les proportions stœchiométriques à l’équivalence et les conversions entre masse, quantité de matière et volume. Pour comparer deux teneurs, ramener les mesures à un même volume.
+- **Dosage par titrage.** Revoir l’identification de l’oxydant et du réducteur dans un couple, les proportions stœchiométriques à l’équivalence et les conversions entre masse, quantité de matière et volume. Pour comparer deux teneurs, ramener les mesures à un même volume.
 - **Échographie Doppler.** Isoler la grandeur recherchée et convertir les fréquences avant l’application numérique. Avec un paramètre incertain, encadrer la valeur recherchée et comparer l’extrémité pertinente de l’intervalle au seuil.
 - **Lecture de résultats en BPH.** Nommer ce qui est mesuré, comparer les témoins ou les valeurs et tirer une conclusion précise. Les questions sur l’ELISA et les courbes hormonales se prêtent à cette démarche.
 - **Structure et fonction.** Revoir l’organisation d’une villosité, la spécificité des anticorps et le rôle du foie dans la régulation de la glycémie. Pour comparer deux allèles, écrire les codons de l’ARNm dans le même cadre et identifier l’effet sur le peptide avant de discuter la fonction de la protéine.

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve orale de mathématiques (tronc commun) du concours 2024 d'entrée à l'ENS Paris, voie B/L : planche 2 du 15 juin 2024. La planche comporte deux exercices indépendants, que le candidat présente tous deux dans l'ordre de son choix (préparation de 90 minutes, interrogation d'environ 30 minutes).
@@ -11,9 +13,7 @@
 - **Exercice 1 — probabilités.** Cent événements $B_1,\dots,B_{100}$ vérifient $\mathbb{P}(B_k)=\frac{1}{100}$ pour tout $k$ ; $X_k$ est l'indicatrice de $B_k$ et $S=\sum_{k=1}^{100}X_k$. Les cinq questions portent sur la loi de $S$ quand les $X_k$ sont indépendantes (Q1), quand les $B_k$ sont deux à deux disjoints (Q2), sur l'espérance de $S$ (Q3), sur un encadrement de $\mathrm{Cov}(X_i,X_j)$ (Q4), et sur la majoration de $\mathbb{E}[S^2]$ avec discussion du cas d'égalité (Q5).
 - **Exercice 2 — analyse.** Pour $n\ge 2$ entier, $f(t)=\prod_{k=0}^{n}|t-k|$ sur $[0,n]$. On localise le maximum de $f$ (continuité sur un segment, symétrie $f(n-t)=f(t)$, comparaison de $f(t-1)$ et $f(t)$), puis on l'identifie sur $]0,1[$ grâce à la dérivée logarithmique $g(t)=\sum_{k=0}^{n}\frac{1}{t-k}$ : décroissance stricte, limites, unicité du point $t_n$, relation $\frac{1}{t_n}=\sum_{k=1}^{n}\frac{1}{k-t_n}$.
 
-Notions mobilisées : loi binomiale, linéarité de l'espérance, covariance, variance d'une somme ; continuité sur un compact, dérivation, dérivée logarithmique, théorème des valeurs intermédiaires, stricte monotonie.
-
-**Remarque sur la source** : en exercice 2 (Q1c), l'extraction textuelle affiche l'intervalle « [1, 2] » ; on retient la lecture $[1, n/2]$, seule cohérente avec la conclusion demandée (limite signalée dans la revue).
+Notions mobilisées : loi binomiale, linéarité de l'espérance, covariance, variance d'une somme ; continuité sur un segment, dérivation, dérivée logarithmique, théorème des valeurs intermédiaires, stricte monotonie.
 
 ## Exercice 1
 
@@ -93,11 +93,22 @@ $$=100$$
 
 **Il suffit donc que tous les $B_k$ soient un même événement de probabilité $\frac{1}{100}$.**
 
+Si $\mathbb{E}[S^2]=100$, chacune des $4950$ probabilités d'intersection doit atteindre sa borne $1/100$. Pour tout $i<j$, on a donc
+
+$$
+\begin{aligned}
+\mathbb{P}(X_i\ne X_j)&=\mathbb{P}(B_i)+\mathbb{P}(B_j)-2\mathbb{P}(B_i\cap B_j)\\
+&=0.
+\end{aligned}
+$$
+
+Les couples étant en nombre fini, toutes les indicatrices coïncident presque sûrement. Réciproquement, dans ce cas $S=100X_1$ presque sûrement et le calcul précédent s'applique.
+
 ## Exercice 2
 
 ### Q1a
 #### Solution
-$f$ est la valeur absolue du polynôme $t\mapsto\prod_{k=0}^{n}(t-k)$ : elle est continue sur le segment $[0,n]$. Un segment est compact et toute fonction continue sur un compact y atteint son maximum :
+$f$ est la valeur absolue du polynôme $t\mapsto\prod_{k=0}^{n}(t-k)$ : elle est continue sur le segment $[0,n]$. Le théorème des bornes atteintes sur un segment donne donc
 
 $$\boxed{f \text{ atteint son maximum sur } [0,n]}$$
 
@@ -139,9 +150,11 @@ $$\boxed{f \text{ atteint son maximum sur } ]0,1[}$$
 
 ### Q2a
 #### Solution
-Sur $]0,1[$, le polynôme $P(t)=\prod_{k=0}^{n}(t-k)$ ne s'annule pas et garde le signe constant $(-1)^n$ : on a $f=(-1)^nP$ sur $]0,1[$. Ainsi $f$ y est dérivable (c'est un polynôme) et ne s'annule pas. Par dérivation logarithmique :
+Sur $]0,1[$, le polynôme $P(t)=\prod_{k=0}^{n}(t-k)$ ne s'annule pas et garde le signe constant $(-1)^n$ : on a $f=(-1)^nP$ sur $]0,1[$. Ainsi $f$ y est dérivable (c'est un polynôme) et ne s'annule pas. Les facteurs de $f(t)=t\prod_{k=1}^n(k-t)$ étant positifs, on obtient
 
-$$\frac{f'(t)}{f(t)}=\frac{P'(t)}{P(t)}$$
+$$\ln f(t)=\ln t+\sum_{k=1}^n\ln(k-t).$$
+
+Pour $1\le k\le n$, la dérivée de $\ln(k-t)$ vaut $-\frac{1}{k-t}=\frac{1}{t-k}$. On en déduit
 
 $$\frac{f'(t)}{f(t)}=\sum_{k=0}^{n}\frac{1}{t-k}$$
 
@@ -177,6 +190,6 @@ $$\boxed{\frac{1}{t_n}=\sum_{k=1}^{n}\frac{1}{k-t_n}}$$
 
 ## Bilan
 
-- **Exercice 1 (probabilités).** Somme d'indicatrices : loi binomiale $\mathcal{B}(100,1/100)$ sous indépendance (Q1) ; sous disjointude deux à deux, $S=1$ presque sûrement car $\sum_k\mathbb{P}(B_k)=1$ (Q2) ; linéarité de l'espérance sans hypothèse, $\mathbb{E}[S]=1$ (Q3) ; $\mathrm{Cov}(X_i,X_j)=\mathbb{P}(B_i\cap B_j)-\frac{1}{10000}$, encadrée par $-\frac{1}{10000}$ et $\frac{99}{10000}$ grâce à $B_i\cap B_j\subseteq B_i$ (Q4) ; $\mathbb{E}[S^2]=\mathbb{E}[S]+2\sum_{i<j}\mathbb{P}(B_i\cap B_j)\le 100$, avec égalité si et seulement si tous les $B_k$ sont confondus presque sûrement (Q5).
-- **Exercice 2 (analyse).** $f$ continue sur le compact $[0,n]$ atteint son maximum (Q1a) ; la symétrie $f(n-t)=f(t)$ ramène l'étude à $[0,n/2]$ (Q1b) ; le rapport $\frac{f(t-1)}{f(t)}=\frac{n+1-t}{t}$ montre que $f(t-1)>f(t)$ pour $t\in[1,n/2]$ non entier, donc le maximum est sur $]0,1[$ (Q1c) ; sur $]0,1[$, la dérivée logarithmique $f'/f=g=\sum_k\frac{1}{t-k}$ est strictement décroissante de $+\infty$ à $-\infty$, d'où un unique $t_n$ avec $g(t_n)=0$, maximum unique de $f$ sur $]0,1[$, et la relation $\frac{1}{t_n}=\sum_{k=1}^n\frac{1}{k-t_n}$ (Q2a–Q2b). Par symétrie, le maximum global sur $[0,n]$ est aussi atteint en $n-t_n$.
-- **Méthodes à retenir** : indicatrice et somme de Bernoulli (loi binomiale) ; $0\le\mathbb{P}(A\cap B)\le\min(\mathbb{P}(A),\mathbb{P}(B))$ ; $S^2=S+2\sum_{i<j}X_iX_j$ ; continuité sur un compact ; dérivée logarithmique d'un produit ; TVI + stricte monotonie pour l'existence et l'unicité d'un zéro.
+- **Exercice 1 (probabilités).** Somme d'indicatrices : loi binomiale $\mathcal{B}(100,1/100)$ sous indépendance (Q1) ; sous disjointude deux à deux, $S=1$ presque sûrement car $\sum_k\mathbb{P}(B_k)=1$ (Q2) ; linéarité de l'espérance sans hypothèse d'indépendance, $\mathbb{E}[S]=1$ (Q3) ; $\mathrm{Cov}(X_i,X_j)=\mathbb{P}(B_i\cap B_j)-\frac{1}{10000}$, encadrée par $-\frac{1}{10000}$ et $\frac{99}{10000}$ grâce à $B_i\cap B_j\subseteq B_i$ (Q4) ; $\mathbb{E}[S^2]=\mathbb{E}[S]+2\sum_{i<j}\mathbb{P}(B_i\cap B_j)\le 100$, avec égalité si et seulement si tous les $B_k$ sont confondus presque sûrement (Q5).
+- **Exercice 2 (analyse).** $f$ continue sur le segment $[0,n]$ atteint son maximum (Q1a) ; la symétrie $f(n-t)=f(t)$ ramène l'étude à $[0,n/2]$ (Q1b) ; le rapport $\frac{f(t-1)}{f(t)}=\frac{n+1-t}{t}$ montre que $f(t-1)>f(t)$ pour $t\in[1,n/2]$ non entier, donc le maximum est sur $]0,1[$ (Q1c) ; sur $]0,1[$, la dérivée logarithmique $f'/f=g=\sum_k\frac{1}{t-k}$ est strictement décroissante de $+\infty$ à $-\infty$, d'où un unique $t_n$ avec $g(t_n)=0$, unique point où $f$ atteint son maximum sur $]0,1[$, et la relation $\frac{1}{t_n}=\sum_{k=1}^n\frac{1}{k-t_n}$ (Q2a–Q2b). Par symétrie, le maximum global sur $[0,n]$ est aussi atteint en $n-t_n$.
+- **Méthodes à retenir** : indicatrice et somme de Bernoulli (loi binomiale) ; $0\le\mathbb{P}(A\cap B)\le\min(\mathbb{P}(A),\mathbb{P}(B))$ ; $S^2=S+2\sum_{i<j}X_iX_j$ ; continuité sur un segment ; dérivée logarithmique d'un produit ; TVI + stricte monotonie pour l'existence et l'unicité d'un zéro.

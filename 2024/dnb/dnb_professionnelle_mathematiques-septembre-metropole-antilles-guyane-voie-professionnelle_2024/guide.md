@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), **série professionnelle**, session de **septembre 2024**, groupement **Métropole — Antilles-Guyane voie professionnelle** (sujet 24PROMATMEAG3). Durée : **2 h 00**, sur **100 points**. Calculatrice avec mode examen actif autorisée, ou calculatrice « type collège » ; dictionnaire interdit. Les **annexes 1 (page 7/8) et 2 (page 8/8) sont à rendre avec la copie**. Consigne transversale : même si le travail n'est pas terminé, laisser une trace de recherche, elle est prise en compte dans la notation.
@@ -12,15 +14,15 @@
 
 - **Exercice 1 (20 points)** — QCM de 5 questions à 4 points (annexe 1) : probabilité (effectif favorable / effectif total), moyenne statistique, lecture de coordonnées dans un repère, équation du premier degré, effet d'un agrandissement (rapport k → volume × k³) ;
 - **Exercice 2 (22 points)** — tableau de répartition des émissions de CO₂ de Gabin : compléter une case par différence, pourcentage arrondi au dixième, réduction de 50 %, nouveau total, comparaison à un objectif ;
-- **Exercice 3 (20 points)** — coût du ramassage modélisé par f(x) = 5x + 115 : tableau de valeurs et droite (annexe 2), distinguer fonction affine et fonction linéaire, inéquation pour un budget de 195 € ;
+- **Exercice 3 (20 points)** — coût du ramassage modélisé par f(x) = 5x + 115 : tableau de valeurs et droite (annexe 2), distinguer fonction affine et fonction linéaire, nombre maximal de ramassages pour 195 € ;
 - **Exercice 4 (24 points)** — cuve (pavé droit ABCDIJGH) et toit incliné FKLE : reconnaître un prisme droit, théorème de Pythagore, théorème de Thalès, volume d'un pavé droit et conversion m³ → L ;
-- **Exercice 5 (14 points)** — programme Python d'aire d'un trapèze : formule de l'aire, application numérique, choix d'instructions pour l'aire d'un rectangle.
+- **Exercice 5 (14 points)** — programme par blocs calculant l'aire d'un trapèze : formule de l'aire, application numérique, choix d'instructions pour l'aire d'un rectangle.
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 20 minutes par exercice en moyenne. L'exercice 1 (QCM, 20 points) se traite vite et rapporte gros : ne pas s'y attarder. Les exercices 2 et 3 sont des calculs guidés ; l'exercice 4 enchaîne Pythagore puis Thalès (les résultats intermédiaires se réutilisent : garder les valeurs exactes, arrondir seulement à la fin quand demandé) ; l'exercice 5 demande de la lecture de programme, pas d'écriture. **Questions abordables à ne pas manquer** : tout le QCM, les questions 2 à 6 de l'exercice 2, la question 4 de l'exercice 3 (inéquation), Pythagore (Q2) et Thalès (Q4) de l'exercice 4.
-
-**Limite de la source** : extraction texte sans OCR des figures. Le repère du QCM (Exercice 1, Q3), le graphique de l'annexe 2 (Exercice 3, Q2), les figures 1 et 2 de l'exercice 4 et le programme/tableau de l'exercice 5 sont des images : pour ces questions, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit 24 minutes par exercice en moyenne. L'exercice 1 (QCM, 20 points) se traite vite et rapporte gros : ne pas s'y attarder. Les exercices 2 et 3 sont des calculs guidés ; l'exercice 4 enchaîne Pythagore puis Thalès (les résultats intermédiaires se réutilisent : garder les valeurs exactes, arrondir seulement à la fin quand demandé) ; l'exercice 5 demande de la lecture de programme, pas d'écriture. **Questions abordables à ne pas manquer** : tout le QCM, les questions 2 à 6 de l'exercice 2, la question 4 de l'exercice 3 (budget), Pythagore (Q2) et Thalès (Q4) de l'exercice 4.
 
 ## Exercice 1 — Questionnaire à choix multiple (20 points)
+
+Sur l'annexe 1, il suffit de **cocher une seule réponse par question, sans justification**. Les calculs ci-dessous permettent de vérifier les choix.
 
 **Rappel de cours** : probabilité d'un événement = effectif de l'événement / effectif total (équiprobabilité) ; moyenne = somme des valeurs / nombre de valeurs ; dans un repère, un point M a pour coordonnées (x ; y) avec x l'abscisse (horizontal) et y l'ordonnée (vertical) ; pour résoudre une équation, on isole l'inconnue en faisant passer les termes d'un côté ; si les dimensions d'un solide sont multipliées par k, les aires sont multipliées par k² et les volumes par k³.
 
@@ -29,19 +31,22 @@
 > Combien de boules l'urne contient-elle au total ? Combien sont jaunes ?
 
 > [!INDICATION]
-> La probabilité d'un événement est le quotient de l'effectif favorable par l'effectif total.
+> Lorsque toutes les boules ont la même chance d'être tirées, on divise le nombre de boules favorables par le nombre total de boules.
 
 #### Solution
 L'urne contient 8 + 8 + 8 + 8 = 32 boules, dont 8 jaunes :
 
 $$
-P(\text{jaune}) = \frac{8}{32} = \boxed{\frac{1}{4}}
+\begin{aligned}
+P(\text{jaune}) &= \frac{8}{32} \\
+  &= \boxed{\frac{1}{4}}
+\end{aligned}
 $$
 
 **Réponse : 1/4.**
 
 > [!PIEGE]
-> Ne pas répondre 1/8 (qui serait la probabilité d'une couleur si on ne comptait que 8 boules) : le total est 32 boules.
+> Les 8 boules jaunes sont les cas favorables. Pour le dénominateur, compter les 32 boules de l'urne, toutes couleurs confondues.
 
 ### Q2
 > [!INDICATION]
@@ -49,27 +54,33 @@ $$
 
 #### Solution
 $$
-\bar{x} = \frac{40 + 45 + 25 + 30 + 60}{5} = \frac{200}{5} = \boxed{40\ \text{€}}
+\begin{aligned}
+\bar{x} &= \frac{40 + 45 + 25 + 30 + 60}{5} \\
+  &= \frac{200}{5} \\
+  &= \boxed{40\ \text{euros}}
+\end{aligned}
 $$
 
 **Réponse : 40 €.**
 
 > [!PIEGE]
-> La moyenne n'est pas la valeur « au milieu » de la liste : il faut faire la somme (200) avant de diviser.
+> Dans la liste des prix rangés par ordre croissant, le prix du milieu est la médiane. Ici, elle vaut aussi 40 €, mais pour calculer la moyenne, on utilise les cinq prix.
 
 ### Q3
 > [!INDICATION]
 > Sur le repère, lire pour chaque point son abscisse (déplacement horizontal) puis son ordonnée (déplacement vertical), en partant de l'origine.
 
 #### Solution
-Méthode : les coordonnées de A et B se lisent directement sur le repère de l'annexe 1 — A(x_A ; y_A) et B(x_B ; y_B), abscisse d'abord, ordonnée ensuite — puis on compare aux quatre propositions. Le repère étant une image non transcrite dans le texte source, le choix parmi les quatre propositions ne peut pas être déduit du texte seul (limite signalée dans la revue).
+À partir de l'origine, on se déplace de 2 unités vers la droite et de 3 vers le haut pour atteindre A. Pour B, on se déplace de 3 unités vers la gauche et de 1 vers le haut.
+
+On lit donc $A(2\,;3)$ et $B(-3\,;1)$. **Cocher la deuxième proposition.**
 
 ### Q4
 > [!INDICATION]
 > Isoler x : passer les termes en x d'un côté, les nombres de l'autre, puis diviser par le coefficient de x.
 
 #### Solution
-On résout l'équation telle que transcrite :
+On résout l'équation de l'annexe 1.
 
 $$
 4x - 3 = x - 2
@@ -87,7 +98,7 @@ $$
 x = \boxed{\frac{1}{3}}
 $$
 
-Avec cette transcription, la solution est x = 1/3, qui ne figure pas parmi les propositions (−1 ; 0 ; 1 ; 3) : **aucune réponse proposée ne convient**. L'énoncé original peut différer par un signe ou une constante (limite signalée dans la revue).
+**Cocher la quatrième proposition** $\displaystyle x = \frac{1}{3}$.
 
 > [!METHODE]
 > Pour vérifier une proposition, on peut aussi remplacer x par chaque valeur proposée dans le membre de gauche et le membre de droite : la bonne réponse rend l'égalité vraie.
@@ -103,7 +114,10 @@ Avec cette transcription, la solution est x = 1/3, qui ne figure pas parmi les p
 Volume initial : V = 10 × 3 × 2 = 60 m³. Dimensions multipliées par 2 : V′ = 20 × 6 × 4 = 480 m³, donc :
 
 $$
-\frac{V'}{V} = 2 \times 2 \times 2 = \boxed{8}
+\begin{aligned}
+\frac{V'}{V} &= 2 \times 2 \times 2 \\
+  &= \boxed{8}
+\end{aligned}
 $$
 
 **Réponse : 8.**
@@ -127,7 +141,7 @@ $$
 > Le total est égal à la somme des masses des cinq domaines : la masse manquante s'obtient par une différence.
 
 > [!INDICATION]
-> Calculer d'abord la somme des quatre masses connues, puis soustraire du total 12,1.
+> Calculer d'abord la somme des quatre masses connues, puis soustraire cette somme du total de 12,1 t.
 
 #### Solution
 $$
@@ -135,7 +149,10 @@ m_{\text{alim}} = 12{,}1 - (3{,}6 + 2{,}2 + 1{,}4 + 2{,}9)
 $$
 
 $$
-m_{\text{alim}} = 12{,}1 - 10{,}1 = \boxed{2{,}0\ \text{t}}
+\begin{aligned}
+m_{\text{alim}} &= 12{,}1 - 10{,}1 \\
+  &= \boxed{2{,}0\ \text{t}}
+\end{aligned}
 $$
 
 ### Q3
@@ -144,7 +161,7 @@ $$
 
 #### Solution
 $$
-p = \frac{2{,}0}{12{,}1} \times 100 \approx 16{,}5289\ldots\ \%
+\frac{2{,}0}{12{,}1} \times 100 \approx 16{,}5289
 $$
 
 $$
@@ -157,7 +174,10 @@ $$
 
 #### Solution
 $$
-m_{\text{logement}} = 2{,}2 \times 0{,}50 = \boxed{1{,}1\ \text{t}}
+\begin{aligned}
+m_{\text{logement}} &= 2{,}2 \times 0{,}50 \\
+  &= \boxed{1{,}1\ \text{t}}
+\end{aligned}
 $$
 
 ### Q5
@@ -166,7 +186,11 @@ $$
 
 #### Solution
 $$
-m_{\text{totale}} = 12{,}1 - (2{,}2 - 1{,}1) = 12{,}1 - 1{,}1 = \boxed{11{,}0\ \text{t}}
+\begin{aligned}
+m_{\text{totale}} &= 12{,}1 - (2{,}2 - 1{,}1) \\
+  &= 12{,}1 - 1{,}1 \\
+  &= \boxed{11{,}0\ \text{t}}
+\end{aligned}
 $$
 
 (On peut aussi sommer les cinq domaines avec la nouvelle valeur du logement : 3,6 + 1,1 + 1,4 + 2,0 + 2,9 = 11,0.)
@@ -187,31 +211,68 @@ $$
 
 ## Exercice 3 — Coût du ramassage des bacs à ordures (20 points)
 
-**Rappel de cours** : le coût annuel est fixe (115 €) + variable (5 € par ramassage), d'où f(x) = 5x + 115. Une fonction **linéaire** est de la forme x ↦ ax (son image de 0 est 0, sa droite passe par l'origine) ; une fonction **affine** est de la forme x ↦ ax + b. Toute fonction affine non linéaire a une représentation graphique qui est une droite ne passant pas par l'origine, et ses valeurs forment un tableau de proportionnalité « à un détail près ».
+**Rappel de cours** : le coût annuel est fixe (115 €) + variable (5 € par ramassage), d'où f(x) = 5x + 115. Une fonction **linéaire** est de la forme x ↦ ax (son image de 0 est 0, sa droite passe par l'origine) ; une fonction **affine** est de la forme x ↦ ax + b. Toute fonction affine non linéaire a une représentation graphique qui est une droite ne passant pas par l'origine. Ici, seul le coût variable est proportionnel au nombre de ramassages. Le coût total inclut aussi les 115 € fixes.
 
 ### Q1
 > [!INDICATION]
 > Le coût pour x ramassages est 115 + 5x. Calculer cette expression pour x = 14.
 
 > [!INDICATION]
-> La case grisée du tableau correspond à x = 14 : y = 5 × 14 + 115.
+> Les deux cases grisées correspondent à x = 14. Quel nombre doit-on reporter comme coût puis comme ordonnée de C ?
 
 #### Solution
 $$
-f(14) = 115 + 5 \times 14 = 115 + 70 = \boxed{185\ \text{€}}
+\begin{aligned}
+f(14) &= 115 + 5 \times 14 \\
+  &= 115 + 70 \\
+  &= \boxed{185\ \text{euros}}
+\end{aligned}
 $$
 
-Gabin paie bien 185 € pour 14 ramassages ; la case grisée vaut **185** et le point est **C(14 ; 185)**.
+Gabin paie bien 185 € pour 14 ramassages. On inscrit **185** dans chacune des deux cases grisées, celle du coût et celle de l'ordonnée de **C(14 ; 185)**.
 
 ### Q2
 > [!INDICATION]
-> Graduer les axes (x en nombre de ramassages, y en euros), placer C(14 ; 185) et D(20 ; 215), puis relier A, B, C, D : sont-ils alignés ?
+> Repérer les graduations de l'annexe 2. Un carreau représente un ramassage horizontalement et 5 € verticalement. Utiliser les coordonnées du tableau pour placer les deux points manquants.
 
 #### Solution
-On place C(14 ; 185) et D(20 ; 215) sur le repère de l'annexe 2 et l'on trace la droite passant par A(4 ; 135), B(10 ; 165), C(14 ; 185) et D(20 ; 215) : les quatre points sont alignés car chacun vérifie y = 5x + 115. (Graphique de l'annexe 2 en image non transcrite : la méthode est graduer, placer, tracer.)
+On place C(14 ; 185) et D(20 ; 215) sur le repère de l'annexe 2 et l'on trace la droite passant par A(4 ; 135), B(10 ; 165), C(14 ; 185) et D(20 ; 215) : les quatre points sont alignés car chacun vérifie y = 5x + 115. La droite passe par (0 ; 115) et (24 ; 235), aux deux extrémités de la grille graduée.
+
+```text
+Coût annuel (€)
+235 |                       /
+230 |                      /
+225 |                     /
+220 |                    /
+215 |                   + D
+210 |                  /
+205 |                 /
+200 |                /
+195 |               /
+190 |              /
+185 |             + C
+180 |            /
+175 |           /
+170 |          /
+165 |         + B
+160 |        /
+155 |       /
+150 |      /
+145 |     /
+140 |    /
+135 |   + A
+130 |  /
+125 | /
+120 |/
+115 +
+110 |
+105 |
+    +---+-----+---+-----+---+--
+    0   4     10  14    20  24   Ramassages
+```
 
 > [!METHODE]
-> Pour vérifier l'alignement de points d'un tableau : chaque ordonnée doit être égale à 5 × abscisse + 115 (aux arrondis près).
+> Pour vérifier que les quatre points sont sur la droite du tarif, remplacer $x$ par chaque abscisse dans $5x + 115$ et comparer le résultat à l'ordonnée correspondante.
 
 ### Q3
 > [!INDICATION]
@@ -227,32 +288,22 @@ $$
 f(0) = 115 \neq 0
 $$
 
-une fonction linéaire vérifie toujours f(0) = 0 (autre justification : la droite représentative ne passe pas par l'origine).
+Or une fonction linéaire vérifie toujours $f(0) = 0$. La droite représentant la fonction de l'énoncé ne passe donc pas par l'origine.
 
 > [!PIEGE]
 > « La courbe est une droite » ne suffit pas : une fonction affine a aussi une droite comme représentation, mais une fonction linéaire, elle, passe par l'origine.
 
 ### Q4
 > [!INDICATION]
-> « Ne pas dépasser 195 € » se traduit par l'inéquation f(x) ≤ 195. Résoudre-la comme une équation.
+> Sur les 195 € disponibles, retirer d'abord la part fixe. Combien de ramassages à 5 € peut-on payer avec le reste ?
 
 > [!INDICATION]
 > Sur le graphique, lire l'abscisse du point de la droite d'ordonnée 195 (traits de lecture apparents).
 
 #### Solution
-$$
-5x + 115 \leq 195
-$$
+Après paiement de la part fixe, il reste au maximum $195 - 115 = 80$ € pour les ramassages. À 5 € par ramassage, cela permet de payer $80 \div 5 = 16$ ramassages.
 
-$$
-5x \leq 80
-$$
-
-$$
-x \leq 16
-$$
-
-**Nombre maximal de ramassages : 16** (pour 16 ramassages, le coût est exactement 5 × 16 + 115 = 195 €).
+**Nombre maximal de ramassages : 16** (pour 16 ramassages, le coût est exactement 5 × 16 + 115 = 195 €). Un ramassage de plus porterait le coût à 200 €.
 
 ## Exercice 4 — La cuve de récupération d'eau (24 points)
 
@@ -274,10 +325,10 @@ Le solide EDFKLI a 6 sommets, deux bases triangulaires parallèles et superposab
 > Le triangle EDF est rectangle en D : quel côté est l'hypoténuse ? Écrire Pythagore.
 
 > [!INDICATION]
-> Exprimer DF² en fonction de EF² et DE², puis calculer avec DE = 2,5 m et EF = 4,6 m, et conclure avec la racine carrée arrondie au dixième.
+> Exprimer DF² en fonction d'EF² et de DE², puis calculer avec DE = 2,5 m et EF = 4,6 m, et conclure avec la racine carrée arrondie au dixième.
 
 #### Solution
-L'hypoténuse est EF (opposé de l'angle droit en D), donc :
+Le triangle EDF est rectangle en D et son hypoténuse est EF. Le théorème de Pythagore donne
 
 $$
 EF^2 = DE^2 + DF^2
@@ -288,17 +339,24 @@ DF^2 = EF^2 - DE^2
 $$
 
 $$
-DF^2 = 4{,}6^2 - 2{,}5^2 = 21{,}16 - 6{,}25 = 14{,}91
+\begin{aligned}
+DF^2 &= 4{,}6^2 - 2{,}5^2 \\
+  &= 21{,}16 - 6{,}25 \\
+  &= 14{,}91
+\end{aligned}
 $$
 
 $$
-DF = \sqrt{14{,}91} \approx 3{,}861
+\begin{aligned}
+DF &= \sqrt{14{,}91} \\
+  &\approx 3{,}861
+\end{aligned}
 $$
 
 **DF ≈ 3,9 m** (arrondi au dixième), comme annoncé.
 
 > [!METHODE]
-> Dans un triangle rectangle, toujours commencer par repérer l'hypoténuse (seul côté dont le carré est la somme des deux autres), puis écrire Pythagore dans le bon sens.
+> Dans un triangle rectangle, toujours commencer par repérer l'hypoténuse, le côté opposé à l'angle droit, puis écrire le théorème de Pythagore.
 
 ### Q3
 > [!INDICATION]
@@ -310,7 +368,11 @@ AD = DF - AF
 $$
 
 $$
-AD = \sqrt{14{,}91} - 1{,}6 \approx 3{,}861 - 1{,}6 \approx \boxed{2{,}3\ \text{m}}
+\begin{aligned}
+AD &= \sqrt{14{,}91} - 1{,}6 \\
+  &\approx 2{,}261 \\
+  &\approx \boxed{2{,}3\ \text{m}}
+\end{aligned}
 $$
 
 ### Q4
@@ -328,7 +390,11 @@ $$
 $$
 
 $$
-AB = DE \times \frac{FA}{FD} = 2{,}5 \times \frac{1{,}6}{\sqrt{14{,}91}} \approx 2{,}5 \times \frac{1{,}6}{3{,}861} \approx 1{,}036
+\begin{aligned}
+AB &= DE \times \frac{FA}{FD} \\
+  &= 2{,}5 \times \frac{1{,}6}{\sqrt{14{,}91}} \\
+  &\approx 1{,}036
+\end{aligned}
 $$
 
 **AB ≈ 1 m** (arrondi à l'unité), comme annoncé.
@@ -341,14 +407,33 @@ $$
 > Le solide ABCDIJGH est un pavé droit : son volume est le produit de ses trois dimensions (L × l × h).
 
 > [!INDICATION]
-> Deux dimensions sont AB (Q4) et AD (Q3) ; la troisième est l'arête de la cuve perpendiculaire à la figure 2, lue sur la figure 1.
+> Deux dimensions sont AB (Q4) et AD (Q3). Sur la figure 1, quelle arête de même longueur que [DI] porte une mesure ?
 
 #### Solution
 $$
 V = L \times l \times h
 $$
 
-avec L = AB ≈ 1 m, l = AD ≈ 2,3 m et h la troisième arête de la cuve (profondeur), lue sur la figure 1. La figure 1 étant une image non transcrite, la valeur numérique de h n'est pas déductible du texte seul : on applique V = AB × AD × h avec h lu sur la figure 1 (limite signalée dans la revue).
+Sur la figure 1, $EL = 4{,}0\ \text{m}$. Comme $[DI]$ et $[EL]$ sont deux arêtes latérales du prisme droit EDFKLI, elles ont la même longueur. La profondeur de la cuve est donc $DI = 4{,}0\ \text{m}$.
+
+On reprend les longueurs arrondies des questions 3 et 4, soit $AD \approx 2{,}3\ \text{m}$ et $AB \approx 1\ \text{m}$.
+
+$$
+\begin{aligned}
+V &= DI \times AB \times AD \\
+  &\approx 4{,}0 \times 1 \times 2{,}3 \\
+  &\approx \boxed{9{,}2\ \text{m}^3}.
+\end{aligned}
+$$
+
+Si l'on conserve les longueurs exactes jusqu'au calcul du volume, on obtient une valeur plus précise.
+
+$$
+\begin{aligned}
+V &= 4{,}0 \times \frac{4}{\sqrt{14{,}91}} \times \left(\sqrt{14{,}91} - 1{,}6\right) \\
+  &\approx 9{,}37\ \text{m}^3.
+\end{aligned}
+$$
 
 ### Q6
 > [!INDICATION]
@@ -359,25 +444,29 @@ $$
 V_{\text{L}} = 1000 \times V_{\text{m}^3}
 $$
 
-Le volume en litres est le volume en m³ multiplié par 1000 (même limite que la Q5 pour la valeur numérique).
+Avec les longueurs arrondies, la capacité de la cuve est donc d'environ **9 200 L** car $9{,}2 \times 1\,000 = 9\,200$.
 
-## Exercice 5 — Programme Python et aires (14 points)
+Sans arrondi intermédiaire sur les longueurs, on trouve environ **9 370 L**.
 
-**Rappel de cours** : l'aire d'un trapèze est (somme des deux bases × hauteur) / 2, soit (B + b) × h / 2 ; l'aire d'un rectangle est L × l. Dans un programme Python, la dernière instruction (return ou print) donne le résultat affiché.
+## Exercice 5 — Programme par blocs et aires (14 points)
+
+**Rappel de cours** — Dans ce programme Scratch, le bloc « demander … et attendre » place la dernière saisie dans « réponse ». Le bloc « mettre … à réponse » la conserve dans la variable choisie. Le bloc « dire » affiche le résultat.
 
 ### Q1
 > [!INDICATION]
-> Rappeler la formule de l'aire d'un trapèze : somme des bases, fois la hauteur, divisée par 2.
+> Repérer le calcul le plus à l'intérieur du dernier bloc. Quelles longueurs sont additionnées en premier ?
 
 > [!INDICATION]
-> La dernière instruction du programme calcule et renvoie cette aire : laquelle des trois formules a la bonne structure ?
+> Suivre les opérations de l'intérieur vers l'extérieur. Quelle expression est multipliée par la hauteur avant la division par 2 ?
 
 #### Solution
+Le programme additionne les deux bases, multiplie leur somme par la hauteur puis divise le produit par 2.
+
 $$
 \boxed{\text{b) } \frac{(B + b) \times h}{2}}
 $$
 
-(La formule c) oublie les parenthèses et la formule a) ajoute B à b × h / 2.)
+Dans la formule c), seule la petite base est multipliée par la hauteur. Dans la formule a), la grande base est ajoutée après la division.
 
 ### Q2
 > [!INDICATION]
@@ -385,23 +474,34 @@ $$
 
 #### Solution
 $$
-A = \frac{(12 + 8) \times 6}{2} = \frac{20 \times 6}{2} = \boxed{60}
+\begin{aligned}
+A &= \frac{(12 + 8) \times 6}{2} \\
+  &= \frac{20 \times 6}{2} \\
+  &= \boxed{60}
+\end{aligned}
 $$
 
 **Réponse : c) 60.**
 
 > [!PIEGE]
-> 576 = 12 × 8 × 6 serait le volume d'un pavé, pas l'aire : la formule divise par 2.
+> Le produit 12 × 8 × 6 donne 576. Pour l'aire du trapèze, il faut d'abord additionner les deux bases, puis multiplier par la hauteur et diviser par 2.
 
 ### Q3
 > [!INDICATION]
 > L'aire d'un rectangle est L × l : quelles instructions servent à définir L et l, et laquelle calcule le produit ?
 
 > [!INDICATION]
-> Éliminer les instructions propres au trapèze (hauteur h, division par 2) et recopier les numéros utiles dans l'ordre d'exécution.
+> La longueur vient d'être saisie. Comment la conserver avant de demander la largeur ? Écarter les blocs qui utilisent une hauteur ou divisent le produit par 2.
 
 #### Solution
-Méthode : dans la liste des instructions proposées (N° 1 à 6), on recopie dans l'ordre uniquement les numéros des instructions utiles au calcul de l'aire d'un rectangle : celle qui définit (ou demande) la longueur L, celle qui définit (ou demande) la largeur l, puis celle qui calcule et affiche (ou renvoie) L × l. Le tableau des instructions et le programme commencé étant des images non transcrites, les numéros exacts ne sont pas déductibles du texte seul (limite signalée dans la revue).
+Le programme a déjà demandé la longueur. La prochaine question remplacera le contenu de « réponse ». Il faut donc enregistrer la longueur avant de demander la largeur.
+
+- Bloc 5 — mettre « longueur » à « réponse ».
+- Bloc 4 — demander la largeur et attendre.
+- Bloc 6 — mettre « largeur » à « réponse ».
+- Bloc 3 — afficher le produit longueur × largeur.
+
+**Ordre à recopier — 5 → 4 → 6 → 3.**
 
 > [!METHODE]
 > Pour choisir des instructions dans un programme : les lire dans l'ordre d'exécution, garder seulement celles qui mènent au résultat voulu, et vérifier que chaque variable utilisée a bien été définie avant.
@@ -410,14 +510,12 @@ Méthode : dans la liste des instructions proposées (N° 1 à 6), on recopie da
 
 **Méthodes à retenir** :
 
-- **Probabilités / statistiques (Exercice 1)** : probabilité = effectif favorable / effectif total ; moyenne = somme / effectif ; coordonnées = (abscisse ; ordonnée) ; équation : isoler x ; agrandissement de rapport k → volume × k³ (Q5 : ×8).
+- **Probabilités / statistiques (Exercice 1)** : en cas d'équiprobabilité, probabilité = effectif favorable / effectif total ; moyenne = somme / effectif ; coordonnées = (abscisse ; ordonnée) ; équation : isoler x ; agrandissement de rapport k → volume × k³ (Q5 : ×8).
 - **Tableau et pourcentages (Exercice 2)** : case manquante = total − somme des autres ; pourcentage = partie/total × 100 arrondi au dixième (16,5 %) ; réduction de 50 % → on garde 50 % (× 0,50) ; comparer le nouveau total (11,0 t) à l'objectif (10 t).
-- **Fonctions (Exercice 3)** : f(x) = 5x + 115 est **affine**, pas linéaire (f(0) = 115 ≠ 0, droite ne passant pas par l'origine) ; tableau de valeurs alignés sur y = 5x + 115 ; budget : inéquation 5x + 115 ≤ 195 → x ≤ 16.
-- **Géométrie dans l'espace (Exercice 4)** : prisme droit = deux bases triangulaires superposables + faces rectangulaires ; Pythagore (rectangle en D, hypoténuse EF) : DF² = EF² − DE² = 14,91 → DF ≈ 3,9 m ; points alignés D, A, F → AD = DF − AF ≈ 2,3 m ; Thalès dans FDE (A ∈ [FD], B ∈ [FE], (AB) ∥ (DE)) : AB = DE × FA/FD ≈ 1 m ; volume du pavé V = L × l × h ; 1 m³ = 1000 L.
+- **Fonctions (Exercice 3)** : f(x) = 5x + 115 est **affine**, pas linéaire (f(0) = 115 ≠ 0, droite ne passant pas par l'origine). Les points du tableau sont alignés sur la droite d'équation $y = 5x + 115$. Le budget de 195 € laisse 80 € après paiement de la part fixe, soit 16 ramassages au maximum.
+- **Géométrie dans l'espace (Exercice 4)** : prisme droit à base triangulaire = deux bases triangulaires parallèles et superposables + faces rectangulaires ; Pythagore (rectangle en D, hypoténuse EF) : DF² = EF² − DE² = 14,91 → DF ≈ 3,9 m ; A entre D et F → AD = DF − AF ≈ 2,3 m ; Thalès dans FDE (A ∈ [FD], B ∈ [FE], (AB) ∥ (DE)) : AB = DE × FA/FD ≈ 1 m ; volume du pavé V = L × l × h ; 1 m³ = 1000 L.
 - **Algorithmique (Exercice 5)** : aire du trapèze = (B + b) × h / 2 ; calcul avec B = 12, b = 8, h = 6 → 60 ; aire du rectangle = L × l ; ne garder que les instructions utiles, dans l'ordre.
 
-**Pré-requis à revoir** : probabilité et moyenne ; pourcentage et réduction en pourcentage ; fonction linéaire vs affine ; inéquation du premier degré ; théorème de Pythagore (repérage de l'hypoténuse) ; théorème de Thalès (configuration des deux sécantes) ; volumes et conversion m³/L ; lecture d'un programme Python simple.
+**Prérequis à revoir** : probabilité et moyenne ; pourcentage et réduction en pourcentage ; fonction linéaire vs affine ; théorème de Pythagore (repérage de l'hypoténuse) ; théorème de Thalès (configuration des deux sécantes) ; volumes et conversion m³/L ; lecture d'un programme par blocs.
 
-**Questions classiques transposables** : QCM probabilité/moyenne (Exercice 1, Q1–Q2) ; pourcentage d'une répartition (Exercice 2, Q3) ; réduction puis nouveau total (Exercice 2, Q4–Q6) ; affine vs linéaire (Exercice 3, Q3) ; budget par inéquation (Exercice 3, Q4) ; Pythagore dans un triangle rectangle d'une figure de côté (Exercice 4, Q2) ; Thalès avec points alignés (Exercice 4, Q4) ; volume et conversion (Exercice 4, Q5–Q6) ; aire d'un trapèze par programme (Exercice 5, Q1–Q2).
-
-**Limites de la source** : les questions appuyées sur des images non OCRisées (repère du QCM Exercice 1 Q3, équation transcrite Exercice 1 Q4 dont la solution x = 1/3 ne correspond à aucune proposition, graphique de l'annexe 2, figure 1 de l'exercice 4 pour la troisième dimension de la cuve, programme et tableau d'instructions de l'exercice 5) ont été traitées par la méthode, avec les réponses déductibles du texte ; les inférences de lecture de figures de l'exercice 4 (DE = 2,5 m, EF = 4,6 m, AF = 1,6 m) sont validées par les cibles annoncées du sujet (DF ≈ 3,9 m et AB ≈ 1 m) et détaillées dans la revue.
+**Questions classiques transposables** : QCM probabilité/moyenne (Exercice 1, Q1–Q2) ; pourcentage d'une répartition (Exercice 2, Q3) ; réduction puis nouveau total (Exercice 2, Q4–Q6) ; affine vs linéaire (Exercice 3, Q3) ; calcul du nombre maximal de ramassages (Exercice 3, Q4) ; Pythagore dans un triangle rectangle d'une figure de côté (Exercice 4, Q2) ; Thalès avec points alignés (Exercice 4, Q4) ; volume et conversion (Exercice 4, Q5–Q6) ; aire d'un trapèze par programme (Exercice 5, Q1–Q2).

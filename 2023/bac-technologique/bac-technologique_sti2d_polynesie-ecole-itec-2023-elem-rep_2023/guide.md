@@ -1,12 +1,16 @@
-# Bac technologique STI2D — Polynésie Ecole ITEC 2023 elem rep 2023 · Corrigé guidé
+# Bac technologique STI2D — Polynésie, ITEC, 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À Mons-en-Barœul, l’école maternelle Charles de Gaulle doit réduire ses dépenses d’énergie et rendre son réfectoire accessible en fauteuil. L’épreuve dure **4 h**. La calculatrice est autorisée en mode examen ou sans mémoire. Les deux parties sont obligatoires et indépendantes.
+
+Pour s’entraîner, on peut répartir le temps ainsi.
 
 - **Isolation (1 h 20, Q1.1 à Q1.9).** Lire les exigences, compléter les DR1 et DR2 et confronter deux modèles thermiques.
 - **Éclairage (1 h 10, Q1.10 à Q1.17).** Dimensionner l’installation, exploiter les courbes isolux et établir le coût d’usage.
@@ -285,7 +289,7 @@ $$\frac{\dot Q_{\text{après}}}{\dot Q_{\mathrm{avant}}}\approx0{,}165.$$
 
 La perte de chaleur à travers ce mur baisse de 83,5 % environ, d’où le refroidissement plus lent de la classe. Le panneau respecte la limite de masse et présente le plus faible impact climatique des deux solutions.
 
-**L’ITE proposée est cohérente avec le cahier des charges et la démarche de développement durable.** Elle améliore le confort et contribue à l’objectif de baisse de 30 à 50 % de la facture. La réduction de 60,81 % calculée par le DT4 concerne l’énergie primaire de l’ensemble du scénario 2. Pour chiffrer la rentabilité de l’ITE seule, il faudrait isoler son effet sur le bâtiment complet, puis disposer des tarifs et du coût des travaux.
+**L’ITE proposée est cohérente avec le cahier des charges et la démarche de développement durable.** Dans la simulation, la température de la classe reste dans la même plage de 18 à 20 °C après les travaux, avec moins de remises en chauffe. Les économies de chauffage contribuent à l’objectif de baisse de 30 à 50 % de la facture. La réduction de 60,81 % calculée par le DT4 concerne l’énergie primaire de l’ensemble du scénario 2. Pour chiffrer la rentabilité de l’ITE seule, il faudrait isoler son effet sur le bâtiment complet, puis disposer des tarifs et du coût des travaux.
 
 ## Partie 2 — L’investissement dans de nouveaux luminaires de technologie LED est-il nécessaire ?
 
@@ -522,7 +526,7 @@ Le FlexStep sert d’escalier ou de plateforme élévatrice. On vérifie sa cour
 
 Le taux global de 67 % du DTS1 masque une difficulté précise. À la ligne « Moteur », la case « Accéder aux étages » porte le niveau 1, « non accessible ». La fiche 35 le confirme pour le trajet du couloir à la salle à manger.
 
-**Il faut un ascenseur ou un élévateur pour personne à mobilité réduite.** Les marches du FlexStep s’alignent pour former un plateau qui accueille le fauteuil, puis reprennent leur position d’escalier.
+**Il faut un ascenseur ou un élévateur pour personne à mobilité réduite.** L’appareil doit respecter les prescriptions d’accessibilité indiquées dans la fiche 35 du DTS1. Les marches du FlexStep s’alignent pour former un plateau qui accueille le fauteuil, puis reprennent leur position d’escalier.
 
 ### QA.2
 
@@ -624,9 +628,9 @@ $$X_T=X_1+X_2+X_3$$
 
 $$X_T=(3{,}9375+39{,}375+3{,}93)\,\mathrm{cm}$$
 
-$$\boxed{X_T=47{,}2425\,\mathrm{cm}}.$$
+$$\boxed{X_T\approx47{,}24\,\mathrm{cm}}.$$
 
-Si l’on calcule directement l’aire du dernier triangle, sa base de 1,5 s et sa hauteur de 5,25 cm/s redonnent 3,9375 cm. **La lecture du profil symétrique conduit alors à 47,25 cm.**
+Avec les 3,94 cm du sujet candidat, la course vaut environ **47,25 cm**. Le profil symétrique donne le même arrondi. L’aire du dernier triangle de base 1,5 s et de hauteur 5,25 cm/s correspond à un déplacement de 3,9375 cm.
 
 > [!PIEGE]
 > Au début du freinage, la vitesse est celle du palier. L’aire du dernier triangle est positive malgré l’accélération négative.
@@ -646,9 +650,9 @@ $$\varepsilon=X_T-H$$
 
 $$\varepsilon=(472{,}425-470)\,\mathrm{mm}$$
 
-$$\boxed{\varepsilon=+2{,}425\,\mathrm{mm}}$$
+$$\boxed{\varepsilon\approx+2{,}4\,\mathrm{mm}}$$
 
-Le profil symétrique donnerait +2,5 mm. Les deux écarts sont inférieurs à 10 mm en valeur absolue. **Les deux critères du DTS2 sont respectés.**
+Avec le sujet candidat ou le profil symétrique, l’écart est d’environ +2,5 mm. Dans chaque cas, sa valeur absolue est inférieure à 10 mm. **Les deux critères du DTS2 sont respectés.**
 
 ## Partie B — Est-il possible d’améliorer les performances déjà attendues ?
 

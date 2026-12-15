@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 2024 · Corrigé
+# Gendarmerie Sous-officier — Culture générale (zone 4) — SOG1, septembre 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Problématique** : Comment protéger les populations des effets déjà présents du réchauffement tout en limitant l’aggravation des risques et en donnant à chacun les moyens de s’y adapter ?
 
@@ -24,7 +26,7 @@ Au moment d’investir, il faut examiner les effets d’une mesure de protection
 
 * * *
 
-L’accès aux protections dépend du revenu, du lieu de vie et de la possibilité de décider. Un locataire vivant sous les toits peut se préserver du soleil en tirant ses rideaux. La pose de volets extérieurs ou la rénovation de la toiture dépend de décisions qui dépassent son pouvoir d’action. Une aide à la rénovation peut donc viser en priorité les bailleurs dont les logements cumulent une forte exposition à la chaleur et l’occupation par des ménages modestes. En attendant les travaux, l’ouverture de lieux frais dans les quartiers les plus exposés offre un répit. Pour que le service soit effectif, ces lieux doivent être accessibles à pied ou par des transports adaptés, y compris pour les personnes les moins mobiles.
+L’accès aux protections dépend du revenu, du lieu de vie et de la possibilité de décider. Un locataire vivant sous les toits peut se préserver du soleil en tirant ses rideaux. La pose de volets extérieurs ou la rénovation de la toiture dépendent de décisions qui dépassent son pouvoir d’action. Une aide à la rénovation peut donc viser en priorité les bailleurs dont les logements cumulent une forte exposition à la chaleur et l’occupation par des ménages modestes. En attendant les travaux, l’ouverture de lieux frais dans les quartiers les plus exposés offre un répit. Pour que le service soit effectif, ces lieux doivent être accessibles à pied ou par des transports adaptés, y compris pour les personnes les moins mobiles.
 
 La solidarité suppose aussi de donner aux habitants voix au chapitre lorsque l’adaptation transforme leur cadre de vie. À Miquelon, village de l’archipel de Saint-Pierre-et-Miquelon exposé à la submersion, des ateliers avec les habitants ont commencé en 2022 pour préparer l’avenir du village. Le déplacement envisagé vers un site plus élevé engage l’avenir de l’école, des services et des activités économiques. Il faut aussi se demander comment un ménage pourra financer sa nouvelle habitation. Associer les habitants assez tôt permet de faire entrer ces conditions dans la décision. Le succès d’une relocalisation se mesure à la sécurité du nouvel emplacement et à la possibilité d’y poursuivre une vie collective.
 

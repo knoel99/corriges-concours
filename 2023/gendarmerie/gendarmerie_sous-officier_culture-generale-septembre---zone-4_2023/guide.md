@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe des sous-officiers de gendarmerie dure **3 heures**. Son coefficient est de **7** et une note inférieure à **6 sur 20** est éliminatoire. Le devoir, de longueur libre, doit comprendre une introduction, des parties et une conclusion. L’épreuve évalue la pertinence de l’argumentation, la culture générale et la maîtrise du français.
@@ -49,7 +51,7 @@ Une variante qui appelle une comparaison plus poussée entre sociétés est **«
 
 ## Plan détaillé
 
-Le plan part du renouvellement des actifs et des revenus, puis suit les besoins de soins et d’aide jusque dans les familles. Il examine enfin comment l’aménagement et la participation sociale modifient les effets étudiés. Cette progression relie les conséquences entre elles, alors qu’un récit chronologique décrirait surtout l’apparition du phénomène et la succession des réformes.
+Le plan part du renouvellement des actifs et du financement des retraites, puis suit les besoins de soins et d’aide jusque dans les familles. Il examine enfin comment l’aménagement et la participation sociale modifient les effets étudiés. Cette progression relie les conséquences entre elles, alors qu’un récit chronologique décrirait surtout l’apparition du phénomène et la succession des réformes.
 
 ### Partie I — Les équilibres du travail et des retraites se recomposent
 
@@ -61,7 +63,7 @@ Le plan part du renouvellement des actifs et des revenus, puis suit les besoins 
 
 #### Solution
 
-- **I.1 — Les employeurs doivent renouveler la main-d’œuvre et transmettre les compétences.** En France, les premières générations nées à partir de 1946 atteignent 60 ans à partir de 2006. Le repère situe une hausse possible des départs et le besoin de former des remplaçants. La relation générale passe par le nombre de personnes en emploi, la durée du travail et la productivité. Une population plus âgée peut ainsi conserver un volume de travail élevé si davantage de personnes trouvent un emploi ou si les salariés qui le souhaitent peuvent prolonger leur activité.
+- **I.1 — Les employeurs doivent renouveler la main-d’œuvre et transmettre les compétences.** En France, les premières générations nées à partir de 1946 atteignent 60 ans à partir de 2006. Le repère situe une hausse possible des départs et le besoin de former des remplaçants. À productivité horaire constante, la production varie avec le volume d’heures travaillées, qui dépend du nombre de personnes en emploi et de la durée moyenne du travail. Une population plus âgée peut ainsi conserver un volume de travail élevé si davantage de personnes trouvent un emploi ou si les salariés qui le souhaitent peuvent prolonger leur activité.
 - **I.2 — Le rapport entre cotisants et retraités pèse sur le financement des pensions.** Dans un régime par répartition, les recettes d’une période paient les pensions de cette période. À pensions moyennes et recettes moyennes par cotisant inchangées, le financement se tend si le nombre de retraités croît plus vite que celui des cotisants. La réforme française de 2023 a prévu de relever progressivement l’âge légal de droit commun de 62 à 64 ans. Le report peut allonger la période de cotisation pour les personnes en emploi et la période sans emploi pour d’autres.
 
 > [!METHODE]
@@ -80,11 +82,11 @@ Le plan part du renouvellement des actifs et des revenus, puis suit les besoins 
 #### Solution
 
 - **II.1 — Aux grands âges, le suivi médical et l’aide quotidienne prennent une place croissante.** La hausse du nombre de personnes très âgées peut accroître la fréquence des situations dans lesquelles plusieurs maladies ou limitations doivent être prises en charge simultanément. Le rapport de l’OMS de 2015 permet de relier ces besoins à l’environnement. La canicule d’août 2003 en France illustre ce lien. L’isolement peut retarder l’alerte lorsque la chaleur affecte une personne vulnérable. Le voisinage et les services de proximité peuvent donc faciliter l’intervention des soignants.
-- **II.2 — Une partie du travail d’aide se déplace des familles vers les services professionnels.** L’aidant qui réduit ses horaires supporte un coût en temps et en revenu, avec des effets possibles sur sa carrière. L’effet est aussi une question d’égalité entre femmes et hommes, car les femmes prennent en charge une part importante de l’aide familiale. L’assurance publique de soins de longue durée mise en place au Japon en 2000 et l’allocation personnalisée d’autonomie mise en œuvre en France à partir de 2002 illustrent deux façons de financer une partie de l’accompagnement. Leur effet dépend de l’offre de services effectivement disponible.
+- **II.2 — Les familles et la collectivité se partagent la charge de l’accompagnement.** L’aidant qui réduit ses horaires supporte un coût en temps et en revenu, avec des effets possibles sur sa carrière. L’effet est aussi une question d’égalité entre femmes et hommes, car les femmes prennent en charge une part importante de l’aide familiale. L’assurance publique de soins de longue durée mise en place au Japon en 2000 et l’allocation personnalisée d’autonomie mise en œuvre en France à partir de 2002 illustrent deux façons de financer une partie de l’accompagnement. Leur effet dépend de l’offre de services effectivement disponible.
 
 **Rappel sur la santé et l’autonomie.** L’espérance de vie indique un nombre moyen d’années restant à vivre selon les conditions de mortalité observées. L’espérance de vie sans incapacité renseigne sur les années que l’on peut espérer vivre sans limitation des activités, selon la définition retenue par l’enquête. Cette distinction explique pourquoi le nombre d’années gagnées fournit à lui seul peu d’informations sur les besoins d’aide à venir.
 
-*Transition vers la troisième partie* — Les dispositifs d’aide peuvent soulager certaines tâches quotidiennes. Les conditions de vie et l’aménagement déterminent plus largement quelles activités chacun peut continuer d’exercer.
+*Transition vers la troisième partie* — Les dispositifs d’aide peuvent décharger les proches de certaines tâches quotidiennes. Les conditions de vie et l’aménagement déterminent plus largement quelles activités chacun peut continuer d’exercer.
 
 ### Partie III — L’adaptation des territoires élargit les possibilités de participation
 
@@ -124,7 +126,7 @@ Le vieillissement d’une population désigne l’augmentation de la part des pe
 
 *Conclusion*
 
-Le vieillissement des populations modifie le renouvellement des actifs et le financement des retraites, accroît les besoins d’accompagnement et transforme les solidarités familiales et locales. L’ampleur de ces effets varie selon l’état de santé aux âges élevés, les conditions d’emploi et l’accès aux services. **Une vie plus longue profite à la collectivité lorsque l’effort de financement et d’accompagnement est partagé et que les personnes âgées peuvent continuer de prendre part à la vie sociale.** L’enjeu est de rendre cette participation possible jusque dans les territoires et les milieux où la santé, le revenu ou l’éloignement en limitent le plus les possibilités.
+Le vieillissement des populations modifie le renouvellement des actifs et le financement des retraites, peut accroître les besoins d’accompagnement et transforme les solidarités familiales et locales. L’ampleur de ces effets varie selon l’état de santé aux âges élevés, les conditions d’emploi et l’accès aux services. **Une vie plus longue profite à la collectivité lorsque l’effort de financement et d’accompagnement est partagé et que les personnes âgées peuvent continuer de prendre part à la vie sociale.** L’enjeu est de rendre cette participation possible jusque dans les territoires et les milieux où la santé, le revenu ou l’éloignement en limitent le plus les possibilités.
 
 ## Pièges à éviter
 

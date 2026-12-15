@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole SIN 2023 elem rep 2023 · Corrigé
+# Bac technologique STI2D — Ingénierie, innovation et développement durable (SIN), Polynésie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -36,9 +38,9 @@ Selon le DT1, le bâtiment existe déjà et a été construit après 1948. Sa su
 
 #### Solution
 
-Le besoin bioclimatique $B_{\mathrm{bio}}$ traduit les besoins de chauffage, de refroidissement et d’éclairage liés à la conception du bâti. Le coefficient de transmission $U_{\text{bât}}$ doit rester sous son maximum. La consommation d’énergie primaire $C_{\mathrm{ep}}$ doit baisser d’au moins 30 % par rapport à l’état initial et rester sous la référence du projet.
+Le besoin bioclimatique $B_{\mathrm{bio}}$ traduit les besoins de chauffage, de refroidissement et d’éclairage liés à la conception du bâti. En RT 2012, il ne doit pas dépasser sa valeur maximale. Pour la rénovation étudiée, le DT4 contrôle l’isolation à l’aide du coefficient de transmission global $U_{\text{bât}}$, qui ne doit pas dépasser son propre maximum.
 
-La température opérative maximale $T_{\mathrm{ic}}$ en occupation un jour chaud doit être inférieure à sa référence. Des performances minimales s’imposent aussi aux composants d’isolation, de ventilation et de chauffage.
+Selon le DT3, la consommation d’énergie primaire $C_{\mathrm{ep}}$ doit baisser d’au moins 30 % par rapport à l’état initial et rester sous la référence du projet. La température opérative maximale $T_{\mathrm{ic}}$ en occupation un jour chaud doit être inférieure à sa référence. Des performances minimales s’imposent aussi aux composants d’isolation, de ventilation et de chauffage.
 
 | Vérification du DT4 | Scénario 1 | Scénario 2 |
 |---|---:|---:|
@@ -247,15 +249,15 @@ L’énergie économisée est de 664,2 kWh par an. Avec un prix $p$ de 0,20 €/
 
 $$\Delta C=p\,(E_0-E_{\text{gérée}})$$
 
-$$\Delta C=0{,}20\times664{,}2\ \text{€}$$
+$$\Delta C=0{,}20\times664{,}2\ \text{euros}$$
 
-$$\boxed{\Delta C=132{,}84\ \text{€/an}}$$
+$$\boxed{\Delta C=132{,}84\ \text{euros/an}}$$
 
 ### Q1.17
 
 #### Solution
 
-**La solution LED avec gestion automatique répond aux deux exigences d’éclairage du DT1.** L’implantation 3 dépasse 300 lx au centre. La gradation DALI compense les variations de la lumière du jour provenant des trois puits de lumière. La détection de présence et les horaires limitent les allumages inutiles.
+**L’implantation 3 satisfait le seuil de 300 lx dans la zone centrale d’activité.** Le DT10 indique des éclairements inférieurs à 300 lx en bordure. L’interface DALI du luminaire (DT9) permet de moduler l’éclairage artificiel selon la lumière du jour provenant des trois puits de lumière. La détection de présence et les horaires limitent les allumages inutiles.
 
 La LED offre une efficacité et une longévité supérieures à celles des technologies comparées. Le gain de 60 % lié à la gestion est une hypothèse appliquée au parc de 30 appareils de Q1.16. Le coût de l’implantation à 41 luminaires doit être évalué sur son propre effectif.
 
@@ -356,7 +358,7 @@ Le bus DALI transmet l’ordre aux gradateurs adressés, qui règlent la puissan
 
 #### Solution
 
-Le DTS4 indique **Ethernet Gigabit, Wi-Fi 802.11ac à 2,4 et 5 GHz et Bluetooth 5.0 avec BLE** (Bluetooth basse consommation). La passerelle de l’école utilise la liaison Ethernet filaire.
+Le DTS4 indique **Ethernet Gigabit, Wi-Fi bibande à 2,4 et 5 GHz (802.11ac à 5 GHz) et Bluetooth 5.0 avec BLE** (Bluetooth basse consommation). La passerelle de l’école utilise la liaison Ethernet filaire.
 
 ### QB.2
 

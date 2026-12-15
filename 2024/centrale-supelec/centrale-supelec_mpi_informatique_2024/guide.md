@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 En 4 heures, calculatrice autorisée, on aborde trois questions différentes : *un coup est-il légal ?*, *semble-t-il bon ?*, *peut-on garantir la victoire ?* Un programme répondant à la première ne répond pas aux deux autres. Les 46 questions sont organisées en cinq parties :
@@ -15,8 +17,6 @@ En 4 heures, calculatrice autorisée, on aborde trois questions différentes : *
 - **V, Q37–Q46 :** complexité d'un problème de décision. Un chemin parcouru dans un circuit de pierres sert de mémoire ; les embranchements distribuent les choix entre les joueurs.
 
 Une répartition possible est 10 minutes pour I, 40 pour II, 60 pour III, 65 pour IV, 50 pour V et 15 de relecture. Les petites fonctions de IV sont accessibles même si l'on n'a pas achevé III. À la relecture, vérifier les bords du goban, le dernier maillon des listes et le dernier zoom : ce sont trois situations où une différence d'une unité change la réponse.
-
-Les dessins de pierres ne sont pas tous présents dans le texte fourni. Une méthode de lecture et les conséquences certaines sont alors données, sans attribuer une couleur ou un coup à un repère invisible.
 
 ## Partie I — Introduction au jeu de go
 
@@ -39,9 +39,9 @@ La grille peut être vue comme un graphe. Les sommets sont les intersections ; l
 
 #### Solution
 
-On ajoute D à une liste de visite. Pour chaque pierre visitée, on prolonge la visite vers les voisines de même couleur ; si un voisin est libre, on le place dans un **ensemble** $L$. Le nombre demandé est $|L|$. Une même case de $L$ peut être atteinte depuis des pierres différentes.
+On marque D, puis on visite et marque ses voisines noires encore non visitées. Lorsqu'un voisin est libre, on le place dans un **ensemble** $L$. Une même case de $L$ peut être atteinte depuis des pierres différentes. En numérotant les lignes et colonnes à partir de 0, on trouve $L=\{(1,0),(3,0)\}$. Le groupe de D a donc **deux libertés**.
 
-Sur une seconde copie du dessin, on attribue une intersection occupée au joueur qui l'occupe. Pour une intersection vide, on regarde les couleurs de **tous ses voisins existants**. S'ils sont noirs, le point est noir ; s'ils sont blancs, le point est blanc. La légende assure que le goban est final. La vérification du total est donc $S_N+S_B=5^2$. Le gagnant a au moins 13 points. Le repère D subsiste mais le placement des pierres du dessin de droite a disparu : il manque précisément l'information qui permettrait d'écrire $|L|$, $S_N$, $S_B$ et le nom du gagnant.
+Sur tout le plateau, on attribue une intersection occupée au joueur qui l'occupe. Pour une intersection vide, on regarde les couleurs de **tous ses voisins existants**. Les deux libertés trouvées sont entourées de pierres noires. Les quatre autres intersections libres, $(0,4)$, $(1,3)$, $(2,4)$ et $(4,3)$, sont entourées de pierres blanches. Le décompte des pierres donne 8 pour Noir et 11 pour Blanc. Noir marque **10 points** et Blanc **15 points**, avec un total de $5^2=25$. **Blanc gagne.**
 
 > [!PIEGE]
 > Une liberté d'un groupe n'est pas nécessairement un point contrôlé par ce groupe : le premier concept demande au moins une voisine du groupe, le second impose une condition à toutes les voisines d'une case vide.
@@ -62,22 +62,26 @@ Un `goban` passé par valeur contient un **pointeur** vers les cases. Copier la 
 
 ### Q3
 > [!INDICATION]
-> Le tableau doit survivre au retour de la fonction. Choisir une allocation dont l'état initial convient à la représentation de « libre ».
+> Le tableau doit survivre au retour de la fonction. Allouer ses cases, puis leur donner la valeur qui représente une intersection libre.
 
 #### Solution
 
 ```c
 goban initialisation(int d) {
     assert(d > 0);
+    size_t n = d;
+    n = n * d;
     goban g;
     g.d = d;
-    g.m = calloc((size_t)d * d, sizeof *g.m);
-    if (g.m == NULL) abort();
+    g.m = malloc(n * sizeof *g.m);
+    assert(g.m != NULL);
+    for (size_t i = 0; i < n; i = i + 1)
+        g.m[i] = 0;
     return g;
 }
 ```
 
-Il y a $d^2$ **entiers**, non $d^2$ octets. `sizeof *g.m` est la taille d'une case. La mise à zéro par `calloc` représente le goban vide. Le retour copie la dimension et le pointeur ; l'espace visé par ce pointeur reste alloué.
+`sizeof *g.m` donne en octets la taille d'une case et `n` est le nombre de cases. L'assertion vérifie que le tableau a bien été alloué avant la mise à zéro. Le retour copie la dimension et le pointeur. L'espace visé par ce pointeur reste alloué.
 
 > [!PIEGE]
 > Un tableau local `int m[d*d]` ne conviendrait pas, même si on l'initialisait correctement : sa durée de vie s'achèverait au retour.
@@ -112,11 +116,11 @@ Les cinq compléments sont :
 On fait un parcours en profondeur depuis `p`. La spécification de `copie_cc` est de poursuivre la copie depuis `u` si cette position contient une pierre de couleur `c` encore absente de `r`, en traitant ensuite chacun de ses voisins. Avant le premier appel, `r` est vide.
 
 ```c
-static void copie_cc(goban g, goban r, position u, int c) {
+void copie_cc(goban g, goban r, position u, int c) {
     if (lire(g, u) != c || lire(r, u) != 0) return;
     ecrire(r, u, c);
     voisins v = pos_voisins(g, u);
-    for (int k = 0; k < v.nb; ++k)
+    for (int k = 0; k < v.nb; k = k + 1)
         copie_cc(g, r, v.t[k], c);
 }
 
@@ -131,7 +135,9 @@ goban groupe(goban g, position p) {
 
 Le chemin des appels depuis `p` garantit que toute pierre copiée appartient au bon groupe. Pour l'inclusion inverse, supposons qu'une pierre du groupe manque à la fin. Sur un chemin de `p` à cette pierre, il y aurait une première pierre manquante juste après une pierre copiée. Mais tous les voisins de cette dernière ont été examinés : contradiction.
 
-Si le groupe compte $s$ pierres, on développe $s$ sommets, d'où au plus $4s$ appels issus de ces sommets. La visite proprement dite est en $\Theta(s)$. Il faut en plus produire un goban vide de $d^2$ entiers : **$\Theta(d^2)$ au total**, avec une pile pouvant atteindre $O(s)$.
+Si le groupe compte $s$ pierres, on développe $s$ sommets, d'où au plus $4s$ appels issus de ces sommets. La visite proprement dite est en $\Theta(s)$.
+
+Il faut en plus produire un goban vide de $d^2$ entiers. Le temps total est donc **$\Theta(d^2)$**, avec une pile pouvant atteindre $O(s)$.
 
 > [!METHODE]
 > Pour annoncer la complexité d'une fonction de parcours, distinguer son initialisation, l'exploration et la taille du résultat imposée par la signature.
@@ -170,15 +176,16 @@ Pour chaque case libre dans `g`, on cherche **s'il existe** un voisin occupé da
 int liberte(goban g, position p) {
     goban r = groupe(g, p);
     int total = 0;
-    for (int i = 0; i < g.d; ++i)
-        for (int j = 0; j < g.d; ++j) {
+    for (int i = 0; i < g.d; i = i + 1)
+        for (int j = 0; j < g.d; j = j + 1) {
             position u = pos(i, j);
-            if (lire(g, u) != 0) continue;
-            voisins v = pos_voisins(g, u);
-            for (int k = 0; k < v.nb; ++k) {
-                if (lire(r, v.t[k]) != 0) {
-                    ++total;
-                    break;
+            if (lire(g, u) == 0) {
+                voisins v = pos_voisins(g, u);
+                for (int k = 0; k < v.nb; k = k + 1) {
+                    if (lire(r, v.t[k]) != 0) {
+                        total = total + 1;
+                        break;
+                    }
                 }
             }
         }
@@ -201,11 +208,11 @@ Le coût reste $\Theta(d^2)$ car il y a au plus quatre voisins par case. `free(r
 On mémorise la couleur avant tout effacement. L'auxiliaire ne développe un sommet que s'il porte encore cette couleur.
 
 ```c
-static void efface_cc(goban g, position u, int c) {
+void efface_cc(goban g, position u, int c) {
     if (lire(g, u) != c) return;
     ecrire(g, u, 0);
     voisins v = pos_voisins(g, u);
-    for (int k = 0; k < v.nb; ++k)
+    for (int k = 0; k < v.nb; k = k + 1)
         efface_cc(g, v.t[k], c);
 }
 
@@ -234,7 +241,7 @@ void joue(goban g, position p, int couleur) {
     ecrire(g, p, couleur);
     voisins v = pos_voisins(g, p);
     int autre = 3 - couleur;
-    for (int k = 0; k < v.nb; ++k) {
+    for (int k = 0; k < v.nb; k = k + 1) {
         position u = v.t[k];
         if (lire(g, u) == autre && liberte(g, u) == 0)
             retire_groupe(g, u);
@@ -285,11 +292,12 @@ Le tri par sélection convient : un retournement d'ordre dans le suffixe n'a auc
 double* k_plus_petits(double* distances, int n, int k) {
     assert(0 <= k && k <= n);
     if (k == 0) return NULL;
-    double* r = malloc((size_t)k * sizeof *r);
-    if (r == NULL) abort();
-    for (int i = 0; i < k; ++i) {
+    size_t longueur = k;
+    double* r = malloc(longueur * sizeof *r);
+    assert(r != NULL);
+    for (int i = 0; i < k; i = i + 1) {
         int b = i;
-        for (int j = i + 1; j < n; ++j)
+        for (int j = i + 1; j < n; j = j + 1)
             if (distances[j] < distances[b]) b = j;
         double x = distances[b];
         distances[b] = distances[i];
@@ -302,7 +310,7 @@ double* k_plus_petits(double* distances, int n, int k) {
 
 **Initialisation.** Avant le passage d'indice 0, les préfixes de `distances` et de `r` de longueur zéro sont bien les préfixes recherchés et le suffixe contient toutes les données.
 
-**Conservation.** Supposons les `i` plus petites occurrences déjà inscrites dans les deux préfixes, en ordre croissant. Le minimum des occurrences restantes est `distances[b]` après la boucle intérieure. L'échange le met au rang `i` sans modifier le multiensemble total. L'affectation dans `r` prolonge le bon préfixe d'une case.
+**Conservation.** Supposons les `i` plus petites occurrences déjà inscrites dans les deux préfixes, en ordre croissant. À l'entrée de l'itération `j` de la boucle intérieure, `b` désigne un minimum parmi les cases d'indices `i` à `j - 1`. Initialement `b = i`. La comparaison avec la nouvelle case conserve cette propriété. Ainsi, à la fin de la boucle intérieure, le minimum des occurrences restantes est `distances[b]`. L'échange le met au rang `i` sans modifier le multiensemble total. L'affectation dans `r` prolonge le bon préfixe d'une case.
 
 **Sortie.** Les boucles portent sur des intervalles finis. Quand `i` atteint `k`, les `k` occurrences demandées sont dans `r`, même si certaines valeurs sont égales. Il y a $n-i-1$ comparaisons au passage `i`, donc au plus $nk$ comparaisons et un coût total **$O(nk)$** pour $k>0$. Le résultat est un tableau distinct dont l'appelant a la charge.
 
@@ -369,17 +377,35 @@ $$\#\{\text{motifs de zoom }i\}\leq 4^{2i(i+1)}.$$
 
 #### Solution
 
-Depuis `(7,6)`, la colonne `(0,+1)` correspond à `(7,7)` ; `(+1,0)` à `(8,6)` ; `(0,-1)` à `(7,5)` ; `(-1,0)` à `(6,6)`. Notons $c_E,c_S,c_O$ les trois premières couleurs, et $A_E,A_S,A_O$ les colonnes correspondantes. La quatrième couleur est vide avant la pose. Le hachage initial s'écrit
-$$h=A_E(c_E)\oplus A_S(c_S)\oplus A_O(c_O)\oplus \mathtt{01111011}.$$
+On lit les quatre voisins du centre `(7,6)` dans l'ordre des colonnes de la figure 4.
 
-La figure 4 contient bien les octets, mais l'extraction de la figure 3 droite ne donne pas les trois couleurs nécessaires pour y choisir les lignes. En revanche la différence est calculable : le terme en `(-1,0)` passe de `01111011` à `00110100`. Les deux XOR demandés sont donc :
+| Position relative | Intersection | État dans la figure 3 | Octet |
+|---|---|---|---|
+| `(0,+1)` | `(7,7)` | Libre | `00001111` |
+| `(+1,0)` | `(8,6)` | Blanche | `10001101` |
+| `(0,-1)` | `(7,5)` | Noire | `01101001` |
+| `(-1,0)` | `(6,6)` | Libre | `01111011` |
 
-```text
-h provisoire = h XOR 01111011
-h nouveau    = h provisoire XOR 00110100
-```
+On calcule
 
-XOR est associatif, commutatif et chaque terme est son propre inverse. En combinant les deux octets, **`h nouveau = h XOR 01001111`**. Ce calcul correspond au changement annoncé d'une seule case du motif ; si une capture en modifiait d'autres, elles auraient aussi des termes à mettre à jour.
+$$
+\begin{aligned}
+h &= \mathtt{00001111}\oplus\mathtt{10001101}\oplus\mathtt{01101001}\oplus\mathtt{01111011} \\
+  &= \mathtt{10010000}.
+\end{aligned}
+$$
+
+La pose blanche en `(6,6)` ne capture aucune pierre. La seule pierre noire adjacente à ce coup, en `(6,7)`, garde notamment la liberté `(7,7)`. Le terme en `(-1,0)` passe donc de `01111011` à `00110100`. Le premier XOR annule l'ancien terme puisque $x\oplus x=0$, le second ajoute le nouveau.
+
+$$
+\begin{aligned}
+h' &= (\mathtt{10010000}\oplus\mathtt{01111011})\oplus\mathtt{00110100} \\
+   &= \mathtt{11101011}\oplus\mathtt{00110100} \\
+   &= \mathtt{11011111}.
+\end{aligned}
+$$
+
+Le masque combiné de mise à jour est `01001111`.
 
 ### Q17
 > [!INDICATION]
@@ -390,16 +416,17 @@ XOR est associatif, commutatif et chaque terme est son propre inverse. En combin
 On crée un goban vide transitoire et un tableau d'entiers sur 64 bits, qui, lui, doit être rendu à l'appelant. On utilise la même linéarisation des coordonnées que dans la partie II.
 
 ```c
-static size_t indice(goban g, position p) {
-    return (size_t)p.i * g.d + p.j;
+size_t indice(goban g, position p) {
+    return p.i * g.d + p.j;
 }
 
 uint64_t* init_t_hash(int d, int zoom) {
     goban g = initialisation(d);
-    uint64_t* h = malloc((size_t)d * d * sizeof *h);
-    if (h == NULL) abort();
-    for (int i = 0; i < d; ++i)
-        for (int j = 0; j < d; ++j) {
+    size_t largeur = d;
+    uint64_t* h = malloc(largeur * largeur * sizeof *h);
+    assert(h != NULL);
+    for (int i = 0; i < d; i = i + 1)
+        for (int j = 0; j < d; j = j + 1) {
             position p = pos(i, j);
             h[indice(g, p)] = hachage(p, g, zoom);
         }
@@ -426,7 +453,8 @@ void maj_n(t_hachage table, uint64_t* tableau_hache,
            goban gN, position p) {
     if (lire(gN, p) == 0) {
         uint64_t cle = tableau_hache[indice(gN, p)];
-        ++table.t[cle % table.nt].n;
+        size_t k = cle % table.nt;
+        table.t[k].n = table.t[k].n + 1;
     }
 }
 
@@ -434,7 +462,8 @@ void maj_v(t_hachage table, uint64_t* tableau_hache,
            goban gN, goban gB, position p) {
     if (lire(gN, p) == 0 && lire(gB, p) == 1) {
         uint64_t cle = tableau_hache[indice(gN, p)];
-        ++table.t[cle % table.nt].v;
+        size_t k = cle % table.nt;
+        table.t[k].v = table.t[k].v + 1;
     }
 }
 
@@ -517,11 +546,12 @@ float evalue_zoom(position p, goban g, t_hachage table, int zoom) {
     uint64_t cle = hachage(p, g, zoom);
     observation o = table.t[cle % table.nt];
     assert(o.n > 0);
-    return (float)o.v / o.n;
+    double choix = o.v;
+    return choix / o.n;
 }
 ```
 
-Le texte qui définit la qualité avant Q21 fixe le sens de la division : **$v/n$**. Ainsi un motif choisi une fois sur quatre doit recevoir $0{,}25$. La conversion avant le `/` est nécessaire ; convertir le résultat d'une division de deux `int` donnerait ici zéro. La précondition `n > 0` sera assurée par le choix du zoom.
+Le libellé de Q22 inverse les termes de la définition donnée avant Q21. On suit cette définition et on calcule la fréquence **$v/n$**, qui vaut $0{,}25$ si le motif est choisi une fois sur quatre et $0$ s'il est observé sans être choisi. Placer le numérateur dans un `double` permet de faire une division en virgule flottante. La précondition `n > 0` sera assurée par le choix du zoom.
 
 ### Q23
 > [!INDICATION]
@@ -563,7 +593,8 @@ Il y a deux arbres à distinguer : l'arbre théorique de toutes les parties et l
 #### Solution
 
 ```ocaml
-let js = function
+let js j =
+  match j with
   | Noir -> Blanc
   | Blanc -> Noir
 ```
@@ -580,12 +611,15 @@ Ainsi `js (js j)` rend le joueur initial. On utilisera `js j` après un coup et 
 
 ```ocaml
 let rec sim_defaut g j =
-  match strategie_defaut g j with
-  | exception Pas_de_coup_valide -> gagnant g
-  | p -> sim_defaut (joue g p j) (js j)
+  let choix =
+    try Some (strategie_defaut g j) with Pas_de_coup_valide -> None
+  in
+  match choix with
+  | None -> gagnant g
+  | Some p -> sim_defaut (joue g p j) (js j)
 ```
 
-Si la stratégie propose `p`, on calcule le nouveau goban sans altérer `g` et on simule au trait adverse. Si elle lève l'exception, **c'est `g` qui est final**, et le joueur au trait n'est pas nécessairement le perdant : le verdict vient de `gagnant`. L'écriture `match ... with | exception ...` limite le traitement de cette exception à l'évaluation de `strategie_defaut g j`. La terminaison de la partie simulée est une hypothèse de la section.
+Si la stratégie propose `p`, on calcule le nouveau goban sans altérer `g` et on simule au trait adverse. Si elle lève l'exception, **c'est `g` qui est final**, et le joueur au trait n'est pas nécessairement le perdant : le verdict vient de `gagnant`. Le `try ... with` convertit le seul appel à `strategie_defaut g j` en une option, que l'on examine ensuite pour poursuivre la simulation ou renvoyer le gagnant. La terminaison de la partie simulée est une hypothèse de la section.
 
 ### IV.B — Valeur d'action
 
@@ -615,9 +649,13 @@ On isole la prise et la restitution du mutex dans `sous_verrou`. L'auxiliaire re
 ```ocaml
 let sous_verrou m f =
   Mutex.lock m;
-  match f () with
-  | x -> Mutex.unlock m; x
-  | exception ex -> Mutex.unlock m; raise ex
+  let x =
+    try f () with ex ->
+      Mutex.unlock m;
+      raise ex
+  in
+  Mutex.unlock m;
+  x
 
 let valeurActionNoir a =
   let e = etiq a in
@@ -637,10 +675,14 @@ Si une remontée publie une nouvelle visite noire gagnante, elle doit modifier �
 #### Solution
 
 Comme il n'y a pas de parties nulles, le nombre de victoires blanches est $n_a-v_a$. La prior blanche est le complément à 1 de la prior noire. On obtient
-$$V_a^B=\begin{cases}
+
+$$
+V_a^B=\begin{cases}
 (n_a-v_a)/n_a+(1-\mathrm{prior}_a)/(1+n_a) & \text{si }n_a>0,\\
 1-\mathrm{prior}_a & \text{si }n_a=0.
-\end{cases}$$
+\end{cases}
+$$
+
 L'implémentation supposée disponible doit prendre le même instantané protégé de `n` et `v` qu'en Q27.
 
 > [!PIEGE]
@@ -659,8 +701,9 @@ L'auxiliaire garde le meilleur élément **et sa valeur**, pour éviter de réé
 
 ```ocaml
 let popargmax l f =
-  let rec aux = function
-    | [] -> invalid_arg "popargmax"
+  let rec aux candidats =
+    match candidats with
+    | [] -> failwith "popargmax"
     | [x] -> (x, f x, [])
     | x :: xs ->
         let y, fy, reste = aux xs in
@@ -791,12 +834,12 @@ Attendre les fils un par un est correct : pendant l'attente du premier, les autr
 
 ```ocaml
 let etape_complete nt g j a =
-  if nt < 0 then invalid_arg "nt";
+  if nt < 0 then failwith "nt" else ();
   let rec lancer k acc =
     if k = 0 then acc
     else
       let t = Thread.create
-        (fun () -> ignore (descente_remontee_arbre g j a)) () in
+        (fun () -> descente_remontee_arbre g j a) () in
       lancer (k - 1) (t :: acc)
   in
   let fils_execution = lancer nt [] in
@@ -834,7 +877,7 @@ Sous l'hypothèse usuelle qu'un fil exécutable progresse, l'absence de cycle, l
 
 ```ocaml
 let recherche_arborescente ns nt g j a =
-  if ns < 0 then invalid_arg "ns";
+  if ns < 0 then failwith "ns" else ();
   let rec repeter k courant =
     if k = 0 then courant
     else
@@ -853,7 +896,7 @@ L'étape recommence toujours au **même goban de départ**, mais sur un arbre de
 
 ## Partie V — Complexité du problème de la stratégie gagnante au go
 
-Il s'agit maintenant de changer de problème, et non de perfectionner la recherche de Monte-Carlo. La difficulté est d'encoder dans les **stratégies** des deux joueurs les quantificateurs d'une formule. Les justifications locales qui dépendent d'une pierre absente du texte sont distinguées des justifications logiques sur les ports des gadgets.
+La difficulté est d'encoder dans les **stratégies** des deux joueurs les quantificateurs d'une formule. On analyse d'abord les libertés dans chaque gadget, puis on assemble les gadgets pour construire le circuit de vérification.
 
 ### Q37
 > [!INDICATION]
@@ -863,7 +906,11 @@ Il s'agit maintenant de changer de problème, et non de perfectionner la recherc
 
 Un langage $L$ est dans **NP** s'il existe un polynôme et un vérificateur déterministe polynomial tels que $x$ appartient à $L$ si et seulement s'il existe pour $x$ un certificat de longueur bornée par ce polynôme que le vérificateur accepte. Il n'est pas demandé de trouver ce certificat en temps polynomial.
 
-Pour des problèmes de décision $A,B$, une réduction polynomiale de $A$ à $B$ calcule en temps polynomial une instance $f(x)$ telle que $x$ soit positive pour $A$ exactement quand $f(x)$ est positive pour $B$. Un problème est **NP-dur** si tous les problèmes de NP se réduisent ainsi à lui. Il est **NP-complet** s'il est en outre dans NP. Un exemple, autre que les deux problèmes exclus par la question, est **CLIQUE** : étant donnés un graphe et un entier $k$, existe-t-il $k$ sommets deux à deux adjacents ?
+Une réduction polynomiale de $A$ à $B$ transforme en temps polynomial toute instance de $A$ en une instance de $B$ de même réponse.
+
+Un problème est **NP-dur** si tous les problèmes de NP se réduisent ainsi à lui. Il est **NP-complet** s'il est en outre dans NP.
+
+Dans le problème **CLIQUE**, on demande si un graphe donné contient $k$ sommets deux à deux adjacents.
 
 > [!METHODE]
 > Pour établir la dureté d'un nouveau problème, transformer des instances d'un problème déjà dur **en** instances du nouveau problème. Un algorithme pour ce dernier servirait alors à résoudre le premier.
@@ -890,19 +937,25 @@ Si Blanc rattache la réserve à ce groupe et ne comble pas lui-même ses yeux, 
 
 #### Solution
 
-La donnée textuelle est celle d'une bifurcation d'entrée haute à deux sorties, **choisies par Blanc**. L'arbre, réduit aux choix de trajet, est :
+La réserve a d'abord deux libertés, 1 et 2. Les deux chemins normaux sont **Blanc 1, Noir 2, Blanc 5, Noir 6** à droite, et **Blanc 2, Noir 1, Blanc 3, Noir 4** à gauche. Notons $D$ et $G$ les libertés en aval des tuyaux droit et gauche. Voici l'arbre local, en détaillant le départ vers la droite.
 
 ```text
-Blanc à l'entrée haute
-  choisit la continuation gauche
-    Noir poursuit ; Blanc prolonge la réserve vers le tuyau gauche
-  choisit la continuation droite
-    Noir poursuit ; Blanc prolonge la réserve vers le tuyau droit
+Blanc 1 → libertés {2, 5}
+  Noir 2 → liberté {5}
+    Blanc 5 → libertés {6, D}
+      Noir 6 → sortie droite, liberté {D}
+      Noir ailleurs → Blanc 6 relie la réserve aux yeux de droite
+    Blanc ailleurs → Noir 5 capture la réserve
+  Noir ailleurs → Blanc 2 capture les trois pierres noires centrales
+                  puis Blanc rejoint les yeux du bas au coup suivant
+Blanc 2 → branche symétrique, en échangeant 1 et 2, 3 et 5, 4 et 6, G et D
+Blanc ailleurs → Noir ferme la branche que Blanc a pu renforcer
+                  puis capture à l'entrée de l'autre tuyau
 ```
 
-Pour retrouver les séquences chiffrées, on part des libertés initiales et on barre, après chaque coup, la liberté consommée. On **ajoute** les libertés apportées par une jonction à un nouveau tronçon : il ne suffit pas de diminuer le nombre d'une unité à chaque pose. À chaque branche blanche non retenue, on cherche la capture noire sur la dernière liberté. À chaque branche noire non retenue, on cherche la réplique qui assure la survie de la réserve, directement ou au coup blanc suivant quelles que soient les réponses. Un arbre de vérification doit donner ces répliques, et non simplement déclarer les autres branches « mauvaises ».
+Les trois pierres noires juste sous la bifurcation ont initialement les mêmes libertés que la réserve, 1 et 2. Si, après Blanc 1, Noir laisse 2 vide, Blanc 2 les capture. Les trois cases libérées jouxtent à la fois la réserve et les pierres aux deux yeux du bas. Noir ne peut en occuper qu'une et Blanc se raccorde à ces yeux au coup suivant. Si Noir a joué 2, Blanc doit rejoindre le tuyau droit en 5 et Noir doit alors interdire l'accès aux yeux de droite en 6.
 
-Les seules inscriptions `1, 2, 3, 4, 5, 6` de l'extrait ne donnent ni les couleurs ni les voisinages occupés. On ne peut donc compléter honnêtement les deux lignes ci-dessus par des suites numérotées, ni certifier la borne locale de deux coups. Le texte fournit le **comportement visé**, différent de sa preuve sur le plateau.
+Si Blanc commence ailleurs, son coup peut préparer le bras gauche ou le bras droit, dont les tronçons sont séparés. S'il prépare le gauche, Noir joue 2, ferme ce bras et ne laisse que 1 à la réserve. Si Blanc joue alors 1, il se retrouve avec la seule liberté 5 et Noir 5 le capture. Si Blanc prépare le bras droit, Noir joue 1 puis peut capturer en 3. En l'absence de préparation d'un bras, Noir peut choisir l'une ou l'autre de ces deux sanctions. Les déviations se sanctionnent ainsi en au plus deux coups du joueur qui répond.
 
 ### Q40
 > [!INDICATION]
@@ -910,9 +963,11 @@ Les seules inscriptions `1, 2, 3, 4, 5, 6` de l'extrait ne donnent ni les couleu
 
 #### Solution
 
-On veut que la position à deux directions se présente **juste après** un coup blanc obligé, et non pas juste avant que Blanc choisisse. Une modification de principe consiste à couper la jonction d'arrivée par une case libre obligatoire. Tant qu'elle n'est pas jouée, elle est la seule liberté de la réserve. Une fois occupée par Blanc, elle met la réserve au contact de deux libertés, l'une au départ du tuyau gauche et l'autre au départ du tuyau droit.
+Retirer la pierre blanche **située entre 1 et 2** et placer d'avance des pierres blanches en **3 et 5**. La case libérée est la seule liberté de la réserve, que Blanc doit remplir. Les libertés deviennent 1 et 2 au tour de Noir.
 
-Noir ferme la liberté de droite s'il veut que Blanc continue à gauche, ou inversement. Après cette fermeture, Blanc doit suivre l'unique continuation, sous peine que Noir prenne la dernière liberté. Si Noir laisse les deux options, il ne peut imposer une direction supplémentaire à Blanc. Il faut garder les menaces de poursuite du montage pour qu'un coup à distance ne soit pas plus profitable que le jeu local. Ce dispositif explique **le décalage du choix** ; désigner les pierres précises à enlever ou à ajouter et vérifier toutes les déviations nécessiterait le dessin 7(a).
+Noir 1 force Blanc 2. Grâce à la pierre déjà posée en 3, la réserve rejoint aussitôt le tuyau gauche. Elle a alors deux libertés, 4 et la sortie $G$. Noir doit fermer 4, faute de quoi Blanc atteint les yeux de gauche. De même, Noir 2 impose Blanc 1 et Noir 6, puis la sortie droite. Préremplir 3 et 5 évite que Noir prenne la dernière liberté de la réserve juste après le raccord au bras imposé.
+
+Si Noir laisse 1 et 2 libres, Blanc prend un bras dont l'accès aux yeux latéraux est encore libre. Au moins une des cases 4 et 6 l'est, puisque Noir n'a joué qu'un coup. Par exemple, Blanc joue 1 si 6 est libre. Si Noir ferme alors 2, Blanc joue 6 et se raccorde aux yeux de droite. Si Noir laisse 2 libre, Blanc 2 libère les trois cases sous la bifurcation et peut atteindre les yeux du bas.
 
 ### Q41
 > [!INDICATION]
@@ -920,29 +975,29 @@ Noir ferme la liberté de droite s'il veut que Blanc continue à gauche, ou inve
 
 #### Solution
 
-On doit établir une table « entrée empruntée, sortie imposée, autre section éventuellement reliée ». La partie suivante a besoin d'une **reprise dirigée du parcours commun** : quand le trajet de la valeur vraie ou celui de la valeur fausse a été emprunté, la propagation doit pouvoir continuer vers la variable suivante **sans valider après coup la branche opposée**. C'est la fonction d'une confluence avec des entrées isolées en amont.
+Il s'agit d'une **confluence**. Les deux ports horizontaux sont des entrées qui mènent au tuyau du bas. Si la réserve arrive de gauche, sa seule liberté est 1. Blanc joue 1 et rejoint le tuyau inférieur. Les libertés sont alors 2 et la sortie du bas. Si Noir laisse 2 libre, Blanc 2 prend les trois pierres noires au-dessus de la jonction, dont c'est la dernière liberté. Sur les trois cases libérées, Noir n'a pas le temps d'empêcher Blanc de rejoindre les yeux du haut. Noir doit donc jouer 2, ce qui isole l'entrée droite et laisse la réserve poursuivre vers le bas.
 
-Sur 7(b), la justification locale consisterait à déterminer si Blanc doit jouer en 1 ou en 2 suivant le sens d'arrivée, à vérifier ce que Noir peut fermer et à exclure un retour qui relierait l'autre section. Dans la source disponible, on ne voit pas les tuyaux du gadget, même si les chiffres 1 et 2 sont imprimés. Le besoin du circuit suivant est identifiable ; la disposition, le sens exact des ports de 7(b) et la preuve par les libertés ne le sont pas.
+L'arrivée droite donne la séquence symétrique, Blanc 2 puis Noir 1. Cette fermeture de l'entrée inutilisée permet de réunir les deux trajets de la figure 8 tout en conservant le choix de la variable.
 
 ### Q42
 > [!INDICATION]
-> Comparer deux positions qui peuvent être localement de même couleur mais dans lesquelles les groupes blancs ne sont pas les mêmes.
+> Rejouer d'abord le passage horizontal en 4. Quelle case Noir doit-il occuper pour empêcher la connexion aux yeux ?
 
 > [!INDICATION]
 > Une lecture de bit n'est utile ici que si elle tranche la partie : déterminer ce qu'il faut prouver dans chacun des deux états.
 
 #### Solution
 
-La section supérieure sert de mémoire. Elle peut contenir des pierres blanches dans les deux cas ; la question décisive est : *ces pierres font-elles déjà partie du groupe qui contient la réserve ?* En arrivant par le bas, le test utilisé ensuite pour un littéral doit réaliser ceci :
+Lorsque la réserve parcourt le tuyau transversal, Blanc joue 4 pour relier ses deux tronçons. Cela lui donne la liberté 1, en plus de la sortie du tuyau. Noir doit jouer 1, car Blanc pourrait sinon jouer en cette case pour atteindre les yeux de gauche.
+
+Plus tard, en arrivant par le bas, Blanc doit occuper l'unique liberté 3. Le résultat dépend alors de la fermeture passée de 1.
 
 | État antérieur du tuyau transversal | Résultat au port de test |
 |---|---|
-| Relié à la réserve | Blanc assure la survie de la réserve et gagne |
-| Non relié à la réserve | Noir force la perte de la réserve et gagne |
+| Parcouru, 1 a été fermée | Noir 2 prend la dernière liberté de la réserve et gagne |
+| Jamais parcouru, 1 est libre | Blanc atteint les yeux et gagne |
 
-Pour prouver la première ligne, on joue l'entrée en conservant l'identité de la composante déjà reliée, et on cherche le coup de sauvegarde qui ne laisse plus à Noir de capture possible. Pour prouver la seconde, on repart du **même dessin local**, mais avec des composantes jusque-là distinctes. Il faut montrer que les réponses noires enlèvent la dernière liberté avant toute fuite vers une autre clause. Un simple énoncé « Blanc touche des pierres blanches » ne prouve aucune des deux lignes.
-
-Les repères extraits de 7(c) ne montrent pas les groupes qui bordent ces libertés ; la preuve tactique numérotée n'est donc pas accessible. La table est le contrat de lecture du témoin, qui permet en revanche de raisonner sur l'ensemble de la réduction.
+Dans le second cas, après Blanc 3, les libertés sont 1 et 2. Si Noir joue 1, Blanc 2 capture la pierre noire juste au-dessus de 2, dont c'est la dernière liberté, et rejoint le groupe aux deux yeux à gauche. Si Noir joue ailleurs, Blanc 1 se raccorde directement à ce groupe. Ces deux yeux garantissent la survie de la réserve. Ainsi, **un test réussi pour Blanc atteste que le tuyau transversal n'a pas été parcouru**.
 
 ### Q43
 > [!INDICATION]
@@ -950,9 +1005,9 @@ Les repères extraits de 7(c) ne montrent pas les groupes qui bordent ces libert
 
 #### Solution
 
-Au branchement marqué `B` de l'étage $i$, c'est Blanc qui choisit le bras. Le rôle de Noir n'est pas de choisir la valeur à sa place, mais de **faire respecter l'exclusivité**. Il répond par la poursuite imposée dans le bras choisi. Blanc ne dispose pas d'un tour libre pour aller connecter un autre tronçon alors que sa réserve est en danger ; le raccord de retour sur le trajet commun ne donne pas de second accès au bras abandonné.
+Au branchement marqué `B` de l'étage $i$, c'est Blanc qui choisit le bras. Noir fait respecter l'exclusivité en suivant les réponses de Q39, qui ferment le bras abandonné au départ. À la confluence, Noir ferme ce bras à son autre extrémité par Q41. Si Blanc joue ailleurs que sur les continuations imposées, Noir capture la réserve.
 
-Au premier étage, la défense laisse donc au plus un témoin actif. Si cette propriété vaut pour les étages traversés, la même défense au suivant ne modifie pas les connexions passées et ne laisse à nouveau activer qu'un témoin. Par récurrence, les sections reliées sont **compatibles avec une affectation des variables**. Cette vérification est au niveau du fonctionnement des branchements et raccords de la figure 8.
+Au premier étage, la défense laisse au plus un témoin actif. Si cette propriété vaut pour les étages traversés, la même défense au suivant conserve les connexions passées et ne laisse activer qu'un témoin du nouvel étage. Lorsque Blanc poursuit jusqu'à la sortie, chaque étage a été traversé et les sections reliées définissent une affectation des variables.
 
 ### Q44
 > [!INDICATION]
@@ -980,13 +1035,13 @@ Pour une clause extérieure $C$, ajouter un branchement `N` qui offre « rester 
 
 Il reste une difficulté géométrique : l'arbre des littéraux formait justement une barrière dans la figure 9. Voici un remplacement explicite possible, en utilisant les gadgets fonctionnels précédents, qui évite de supposer que deux tuyaux se croisent librement. On le place là où la dérivation intérieure doit traverser la vérification extérieure. Ces deux trajets sont **exclusifs pendant une partie**, puisqu'on choisit soit $C$, soit une clause en son intérieur.
 
-1. Donner les numéros 1 et 2 aux routes qui se croiseraient. Mettre une section témoin sur chaque entrée, avant leur confluence. La réserve marque l'entrée qu'elle emprunte, non l'autre. Faire converger les deux entrées vers un choix `N` des deux sorties.
-2. À chacune des sorties, intercaler un choix `B` : **continuer**, ou **contester** en testant la section d'entrée de l'autre route. Par exemple, à la sortie 2, le fil de contestation rejoint le test de l'entrée 1.
-3. Si la réserve est entrée par 1 et que Noir prend la sortie 2, Blanc peut tester 1 : cette entrée est marquée, donc il gagne. Si Noir prend la sortie 1, la contestation testerait 2, qui est non marquée : contester ferait perdre Blanc. Le même raisonnement, en échangeant 1 et 2, traite l'autre trajet. Ainsi Noir peut conserver la route et ne peut la changer au détriment de Blanc.
+1. Donner les numéros 1 et 2 aux routes qui se croiseraient. Mettre une section témoin sur chaque entrée, avant leur confluence. La réserve marque uniquement l'entrée empruntée. Faire converger les deux entrées vers un choix `B` des deux sorties.
+2. À chacune des sorties, intercaler un choix `N` entre **continuer** et **contester** en testant la section d'entrée de l'autre route. Par exemple, à la sortie 2, le fil de contestation rejoint le test de l'entrée 1.
+3. Si la réserve est entrée par 1 et que Blanc prend la sortie 2, Noir peut tester 1. Cette entrée est marquée, donc Noir gagne par Q42. Si Blanc prend la sortie 1, la contestation testerait 2, qui est vierge. Elle ferait gagner Blanc. Le même raisonnement, en échangeant 1 et 2, traite l'autre trajet. Le jeu se poursuit donc sur la route initiale, sauf si un joueur donne la victoire à l'autre.
 
 Pour vérifier la **planarité** de ce petit montage, disposer ses ports dans l'ordre circulaire entrée 1, sortie 2, sortie 1, entrée 2. Les deux entrées se rejoignent d'un côté du disque et les sorties se séparent de l'autre côté. Le test depuis la sortie 2 vers l'entrée 1 passe au bord du disque ; celui depuis la sortie 1 vers l'entrée 2 passe au bord opposé. Aucun de ces fils ne traverse la jonction centrale. On utilise des copies fraîches du montage, dont les témoins sont initialement non reliés.
 
-On obtient donc une dérivation effective, pas une superposition de traits. **Le choix noir de la clause précède et ne restreint pas le choix blanc du littéral dans la clause retenue.** Cette construction est une proposition au niveau des ports ; elle ne prétend pas reproduire des pierres invisibles de la figure 9.
+Chaque dérivation vers l'intervalle contenant une clause intérieure peut ainsi franchir une branche inutilisée de la vérification extérieure. **Le choix noir de la clause précède le choix blanc du littéral dans la clause retenue.**
 
 ### Q46
 > [!INDICATION]
@@ -997,15 +1052,15 @@ On obtient donc une dérivation effective, pas une superposition de traits. **Le
 
 #### Solution
 
-**Construction.** L'entrée fournit la formule et sa représentation rectiligne planaire. Installer sur la ligne des variables la chaîne de Q43–Q44, précédée de la réserve au trait blanc. Les deux tronçons pour une variable portent les tests des occurrences positives et négatives respectivement. Les clauses positives et négatives sont câblées du côté de leurs littéraux dans le dessin. Il n'est pas nécessaire de rechercher un plongement planaire.
+**Construction.** L'entrée fournit la formule et sa représentation rectiligne planaire. Installer sur la ligne des variables la chaîne de Q43–Q44, précédée de la réserve au trait blanc. Mettre les tests des occurrences positives sur les tronçons supérieurs et les tests des occurrences négatives sur les tronçons inférieurs. Par Q42, un tuyau vierge donne la victoire à Blanc. Pour coder une valeur vraie, Blanc prend donc le tronçon inférieur, ce qui laisse le tuyau des occurrences positives vierge. Pour coder une valeur fausse, il prend le tronçon supérieur.
 
-Après le dernier choix de variable, une distribution de branchements noirs donne accès aux entrées des clauses. Pour une clause enserrant d'autres clauses, utiliser les dérivations de Q45 : Noir décide de tester cette clause ou de poursuivre dans un intervalle intérieur. Par descente dans les intervalles emboîtés, chaque clause peut être désignée. Une fois dans la vérification propre d'une clause, Blanc choisit par des branchements binaires l'une de ses trois occurrences et arrive par le port de lecture de son test. La réserve est dimensionnée comme dans l'hypothèse du sujet pour que sa sauvegarde ou sa perte détermine le score.
+Après le dernier choix de variable, le tuyau contourne l'extrémité de la chaîne pour alimenter les branchements noirs des deux côtés. Pour une clause enserrant d'autres clauses, employer les dérivations de Q45. Noir décide de tester la clause courante ou de poursuivre dans un intervalle intérieur. Toute clause est accessible par cette descente. Une dérivation franchit seulement des branches de vérification inutilisées sur ce trajet. Une fois dans la vérification d'une clause, Blanc choisit par des branchements binaires l'une de ses trois occurrences et arrive par le port de lecture de son test, orienté vers la clause. La réserve est dimensionnée comme dans l'hypothèse du sujet pour que sa sauvegarde ou sa perte détermine le score. Si la formule ne contient aucune clause, on peut directement renvoyer un goban final gagné par Blanc.
 
 **Taille.** Le nombre de sélecteurs est linéaire dans le nombre de variables, de clauses et de leurs occurrences, avant les aménagements de routage. Il suffit de garder les ordres des abscisses et des ordonnées du dessin : on peut les comprimer par rang puis ouvrir des couloirs assez larges pour les gadgets. Cette précaution évite de recopier une distance éventuellement très grande codée par seulement quelques chiffres. Un routage par régions, avec des voies supplémentaires en nombre polynomial, donne un nombre polynomial de segments de longueur polynomiale. Même si des dérivations coupent plusieurs branches de vérification, il y a au plus polynomialement de rencontres de segments ; chacune utilise un remplacement de taille constante. Le nombre de points disputés hors réserve est polynomial. Rendre la réserve décisive comme prévu ne demande donc pas un nombre exponentiel de pierres. On peut écrire toutes les cases du goban de sortie en temps polynomial.
 
-**Correction, sens direct.** Si une valuation satisfait la formule, Blanc la réalise avec les choix de variables. Chaque clause contient à présent un littéral dont le témoin est relié. Noir peut choisir la clause qu'il veut, mais Blanc peut toujours atteindre ce littéral. Le test réussit et la réserve est sauvée. Les déviations noires qui livreraient la réserve à des yeux ou feraient une annonce de trajet réfutable ne donnent pas une défense.
+**Correction, sens direct.** Si une valuation satisfait la formule, Blanc la code en appliquant Q44 à la valuation complémentaire. Chaque clause contient alors un littéral dont le tuyau est vierge. Quelle que soit la clause désignée par Noir, Blanc peut atteindre ce littéral. Le test lui donne accès aux yeux et sauve la réserve. Les déviations noires qui livreraient déjà la réserve à des yeux donnent aussi la victoire à Blanc.
 
-**Correction, réciproque.** Si la formule est insatisfiable, Noir suit la défense qui n'autorise pas simultanément les deux signes d'une variable. Après la phase de choix, il connaît tous les témoins reliés. Ils prescrivent une valuation cohérente, éventuellement partielle, qu'il peut compléter. Puisqu'il n'existe pas de modèle, une clause est fausse dans cette complétion. Aucun des témoins de ses littéraux ne peut avoir été relié, car un littéral ainsi marqué est vrai dans la complétion. Noir désigne cette clause, y compris si elle est intérieure. Quel que soit le littéral que Blanc teste, le test échoue et la réserve est capturée. Le choix de la clause peut dépendre de ce que vient de faire Blanc : c'est ce que permet une **stratégie**, par opposition à une suite de coups fixée avant la partie.
+**Correction, réciproque.** Si la formule est insatisfiable, Noir applique la défense de Q43. Si Blanc se dévie avant le choix de clause, Noir capture sa réserve. Si Blanc poursuit, exactement un tuyau par variable est relié, ce qui définit la valuation selon le codage ci-dessus. Puisqu'il n'existe pas de modèle, Noir choisit une clause fausse dans cette valuation. Les trois tuyaux de ses littéraux ont été parcourus. Quel que soit le littéral que Blanc teste, Noir capture la réserve par Q42. Comme le choix appartient à Noir après la phase des variables, il peut dépendre des coups qu'il vient d'observer.
 
 L'instance construite admet donc une stratégie gagnante blanche **si et seulement si** la formule est satisfiable. La transformation est polynomiale depuis un problème NP-dur : **le go généralisé est NP-dur**.
 

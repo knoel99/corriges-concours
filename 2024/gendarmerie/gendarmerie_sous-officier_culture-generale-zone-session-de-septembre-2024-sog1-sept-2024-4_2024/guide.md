@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 4 2024 · Corrigé guidé
+# Gendarmerie Sous-officier — Culture générale (zone 1, session de septembre 2024) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -20,7 +22,7 @@ La difficulté tient à la portée du mot « développement ». Un plan possible
 
 #### Solution
 
-**Le tourisme** désigne ici les déplacements temporaires hors du cadre de vie habituel, dans le pays ou à l’étranger, et les activités qu’ils entraînent. En statistique touristique, la nuitée distingue le touriste de l’excursionniste. Les deux formes de fréquentation intéressent le sujet, car elles sollicitent différemment les commerces et les équipements.
+**Le tourisme** désigne ici les déplacements de moins d’un an hors du cadre de vie habituel, dans le pays ou à l’étranger, et les activités qu’ils entraînent. Une personne qui se déplace principalement pour travailler chez un employeur local, par exemple pour la saison, ne compte pas parmi les visiteurs. En statistique touristique, la nuitée distingue le touriste de l’excursionniste. Les deux formes de fréquentation intéressent le sujet, car elles sollicitent différemment les commerces et les équipements.
 
 **Un atout** est un avantage que l’on peut mettre à profit. La formulation « est-il » invite à juger dans quelle mesure cet avantage se réalise. Examinez qui perçoit les recettes, qui accède aux emplois et qui bénéficie des équipements.
 
@@ -107,7 +109,7 @@ La démonstration part des débouchés et des équipements liés à l’accueil.
 
 En 2012, le musée du Louvre-Lens a ouvert sur le site d’une ancienne fosse minière du Pas-de-Calais. Des visiteurs viennent y découvrir les collections, tandis que les habitants du bassin minier disposent d’un nouveau lieu culturel. Cette double fonction invite à se demander ce qui reste à un territoire de la venue des visiteurs.
 
-Le tourisme recouvre les déplacements temporaires hors du cadre de vie habituel, tels que les séjours de vacances ou les visites à la journée. Un atout est ici un avantage qu’un territoire peut mettre à profit. Le développement désigne une amélioration durable des conditions de vie, qui passe par les revenus, l’accès aux services et la préservation des ressources dont dépend la vie locale. À quelles conditions un territoire peut-il transformer la fréquentation touristique en une telle amélioration pour ses habitants ? Les dépenses des visiteurs et les équipements qui les accueillent ouvrent des possibilités de développement. Ces gains peuvent s’accompagner de dépendances et de coûts pour la population. Les choix d’aménagement et l’usage des revenus déterminent alors la contribution du tourisme au développement.
+Le tourisme recouvre les déplacements de moins d’un an hors du cadre de vie habituel, tels que les séjours de vacances ou les visites à la journée. Il exclut les voyages dont le but principal est de travailler pour un employeur local. Un atout est ici un avantage qu’un territoire peut mettre à profit. Le développement désigne une amélioration durable des conditions de vie, qui passe par les revenus, l’accès aux services et la préservation des ressources dont dépend la vie locale. À quelles conditions un territoire peut-il transformer la fréquentation touristique en une telle amélioration pour ses habitants ? Les dépenses des visiteurs et les équipements qui les accueillent ouvrent des possibilités de développement. Ces gains peuvent s’accompagner de dépendances et de coûts pour la population. Les choix d’aménagement et l’usage des revenus déterminent alors la contribution du tourisme au développement.
 
 * * *
 
@@ -116,7 +118,7 @@ Le tourisme est un atout pour le développement quand ses revenus diversifient l
 ## Pièges à éviter
 
 > [!PIEGE]
-> Le nombre d’arrivées ou le chiffre d’affaires renseignent sur la fréquentation et le volume d’activité. Pour en tirer un argument sur le développement, expliquez à qui profitent les recettes et ce qu’elles permettent dans la durée.
+> Le nombre d’arrivées renseigne sur la fréquentation. Le chiffre d’affaires mesure la valeur des ventes et peut augmenter sous le seul effet d’une hausse des prix. Pour en tirer un argument sur le développement, expliquez à qui profitent les recettes et ce qu’elles permettent dans la durée.
 
 > [!PIEGE]
 > L’objectif annoncé d’un dispositif et son effet mesuré sont deux informations distinctes. L’exemple vénitien montre qu’une contribution a été expérimentée. Pour établir une baisse de fréquentation, il faudrait des observations tenant compte des jours comparés et des reports de visites.

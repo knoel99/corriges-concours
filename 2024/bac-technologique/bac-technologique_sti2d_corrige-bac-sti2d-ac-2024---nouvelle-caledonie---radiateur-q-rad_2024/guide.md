@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Q.RAD installe dans les locaux à chauffer une partie des moyens de calcul d’un centre de données. Qui paie l’électricité ? Que devient la chaleur si le logement est mieux isolé ? La partie commune relie ces deux questions à la régulation des processeurs. La partie spécifique étudie un autre problème de confort dans le logement, la création d’un terrarium tropical séparé d’un bureau par une vitre.
@@ -72,6 +74,8 @@ On place « + » du côté favorable, « − » du côté défavorable et « = �
 | Surface moyenne annoncée | + (20,5 m²) | − (17 m²) |
 | Économies pour l’occupant | + Électricité remboursée | − Électricité à sa charge |
 | Prix d’achat | − (4 000 €) | + (400 à 2 000 €) |
+
+La ligne « Économies d’énergie » du DR1.1 est formulée « Économies pour le consommateur » dans le corrigé de référence. Les signes du tableau comparent le coût d’usage. Les données ne permettent pas de départager les appareils en kilowattheures pour les mêmes conditions de chauffe.
 
 **Le Q.RAD chauffe en moyenne 3,5 m² de plus d’après les plages annoncées.** Il coûte plus cher à l’achat, mais l’occupant récupère le montant de l’électricité consommée. Le surcoût peut donc être amorti dans le temps. Pour déterminer une durée d’amortissement, il faudrait connaître la dépense annuelle évitée.
 
@@ -180,7 +184,7 @@ La branche du double vitrage a deux blocs de conduction. Le premier représente 
 
 #### Solution
 
-**Suivi de la consigne.** Vers 6 h, la température extérieure descend aux environs de 3 à 4 °C. Vers 15 h à 17 h, elle approche 20 °C. L’intérieur reste entre 18 et 20 °C environ. Il est un peu plus frais que la consigne le matin et la dépasse légèrement l’après-midi. La régulation atténue donc fortement l’influence des variations extérieures. La courbe ne montre pas un maintien exact à 19,5 °C à toute heure.
+**Suivi de la consigne.** Vers 6 h, la température extérieure descend aux environs de 3 à 4 °C. Entre 15 h et 17 h, elle approche 20 °C. La consigne est annoncée à 19,5 °C dans l’énoncé et représentée vers 19 °C sur le DT1.7. L’intérieur reste entre 18 et 20 °C environ. Il est un peu plus frais que la consigne tracée le matin et la dépasse légèrement l’après-midi. La régulation atténue donc fortement l’influence des variations extérieures.
 
 **Réduction des déperditions.** La puissance thermique perdue par conduction, en watts, dépend de l’écart de température entre les faces.
 
@@ -220,7 +224,7 @@ Le test suivant n’est atteint que si la réponse au test précédent est « no
 | $\varepsilon>1\,^\circ\mathrm C$ | $F_u=0{,}8F_{\max}$ | Passer au troisième test |
 | $\varepsilon>0{,}5\,^\circ\mathrm C$ | $F_u=0{,}6F_{\max}$ | $F_u=0{,}4F_{\max}$ |
 
-Chaque branche qui fixe la fréquence rejoint la fin du cycle. Les quatre coefficients à inscrire de gauche à droite sont **1, 0,8, 0,6 et 0,4**.
+Chaque branche qui fixe la fréquence rejoint la fin du cycle. Le coefficient 1 est déjà fourni sur le DR1.4. Il reste à inscrire **0,8, 0,6 et 0,4** de gauche à droite.
 
 À exactement 2 °C d’écart, le premier test échoue et le deuxième réussit. On obtient 80 %. À 1 °C, on obtient 60 %. À 0,5 °C, les trois tests échouent et on obtient 40 %.
 
@@ -403,7 +407,7 @@ $$
 
 La conductivité figure en ordonnée. La condition « au moins 100 W/(m·K) » conserve les matériaux situés sur l’horizontale 100 ou au-dessus. Le prix figure en abscisse. La condition « moins de 10 €/kg » conserve la zone strictement à gauche de la verticale 10.
 
-La sélection donnée pour cette zone dans le dossier comprend **les alliages d’aluminium, de cuivre et de magnésium**. L’or et l’argent, très conducteurs, sont trop chers pour ce cahier des charges.
+Les domaines des familles sont peu lisibles sur le diagramme fourni. Le corrigé de référence retient des **alliages d’aluminium, de cuivre et de magnésium**. L’or et l’argent, très conducteurs, sont trop chers pour ce cahier des charges.
 
 > [!PIEGE]
 > Les axes sont logarithmiques. Une graduation principale correspond à une multiplication par dix. La position du texte d’une étiquette ne fournit pas à elle seule le prix exact d’un alliage.
@@ -514,11 +518,11 @@ La membrane passe sous le drainage et remonte contre les bords pour protéger l�
 
 ### QA.2
 > [!INDICATION]
-> Sur le plan du DTS2.1, suivre les lignes de cote jusqu’aux faces intérieures. Vérifier ce que comprend la cote de 2,80 m.
+> Sur le plan du DTS2.1, suivre les lignes de cote jusqu’aux faces intérieures. Comparer les deux cotes verticales de 2,80 m et 2,73 m.
 
 #### Solution
 
-La largeur intérieure vaut 2,30 m. La cote de 2,80 m comprend 7 cm de cloison. Il reste donc 2,73 m pour la longueur intérieure.
+Le plan cote directement les deux dimensions du sol à l’intérieur du terrarium, **2,30 m et 2,73 m**. La cote voisine de 2,80 m s’étend au-delà de la face intérieure.
 
 $$
 S=L\,l
@@ -600,7 +604,7 @@ $$
 f_{\mathrm{adm},y}=\frac{6\,000}{200}\ \mathrm{mm}
 $$
 
-Sur la grande portée, le déplacement vertical minimal passe de $-8{,}601\times10^{-3}\ \mathrm m$ à $-1{,}394\times10^{-2}\ \mathrm m$ avec le terrarium. Le signe indique une déformation vers le bas. Le DRS2.3 demande l’amplitude en millimètres.
+Sur la grande portée, le déplacement vertical minimal passe de $-8{,}601\times10^{-3}\ \mathrm m$ à $-1{,}394\times10^{-2}\ \mathrm m$ avec le terrarium. Le signe indique une déformation vers le bas. Le DRS2.3 demande l’amplitude en millimètres et fournit déjà les flèches de la petite portée.
 
 | Portée du DRS2.3 | Flèche sans terrarium (mm) | Flèche avec terrarium (mm) | Flèche admissible (mm) |
 |---|---:|---:|---:|
@@ -618,7 +622,7 @@ Sur la grande portée, la flèche maximale atteint **13,94 mm**, à environ 3,08
 
 #### Solution
 
-La flexion comprime une face et tend l’autre. Les signes des contraintes sont donc opposés. Les extrêmes sur la grande portée vont de −8,14 à +8,14 MPa sans terrarium et de −14,03 à +14,03 MPa avec terrarium.
+La flexion comprime une face et tend l’autre. Les signes des contraintes sont donc opposés. Sur les cartes du DTS2.3, les extrêmes de la grande portée vont de −8,14 à +8,14 MPa sans terrarium et de −14,03 à +14,03 MPa avec terrarium. Les contraintes maximales de la petite portée sont déjà données dans le DRS2.3.
 
 | Portée du DRS2.3 | Sans terrarium (MPa) | Avec terrarium (MPa) | Limite (MPa) |
 |---|---:|---:|---:|

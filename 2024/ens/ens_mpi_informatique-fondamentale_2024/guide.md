@@ -4,20 +4,20 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans **Couverture minimale d’un graphe**, on cherche à choisir aussi peu de sommets que possible tout en touchant chaque arête. Une étoile illustre l’enjeu. Choisir son centre suffit, mais on peut aussi prendre toutes les feuilles sans qu’aucune devienne superflue. Comment garantir la qualité d’un choix local ?
 
 L’épreuve commune à MP et MPI dure **quatre heures, sans calculatrice**. Les 37 questions sont repérées en continu et chaque solution porte aussi son numéro d’origine. On pose $n=|V(G)|$ et $m=|E(G)|$. On abrège l’arête $\{u,v\}$ en $uv$. Le nombre $\tau(G)$ est le plus petit cardinal d’un ensemble couvrant.
 
-| Partie | Questions | Travail à effectuer |
-| --- | --- | --- |
-| I | Q1 à Q5 | Prouver des valeurs exactes en donnant des bornes dans les deux sens. |
-| II | Q6 à Q8 | Tirer parti de l’absence de cycle et compter le coût des parcours. |
-| III | Q9 à Q15 | Construire de mauvaises exécutions puis garantir un facteur d’approximation. |
-| IV | Q16 à Q21 | Remplacer l’énumération des choix par des branchements sur un budget décroissant. |
-| V | Q22 à Q27 | Réduire le graphe par des choix forcés et borner la taille restante. |
-| VI | Q28 à Q37 | Arrondir une solution fractionnaire puis prouver qu’on peut fixer certains choix sans perdre l’optimum. |
+- **Partie I, Q1 à Q5.** Prouver des valeurs exactes en donnant des bornes dans les deux sens.
+- **Partie II, Q6 à Q8.** Tirer parti de l’absence de cycle et compter le coût des parcours.
+- **Partie III, Q9 à Q15.** Construire de mauvaises exécutions puis garantir un facteur d’approximation.
+- **Partie IV, Q16 à Q21.** Remplacer l’énumération des choix par des branchements sur un budget décroissant.
+- **Partie V, Q22 à Q27.** Réduire le graphe par des choix forcés et borner la taille restante.
+- **Partie VI, Q28 à Q37.** Arrondir une solution fractionnaire puis prouver qu’on peut fixer certains choix sans perdre l’optimum.
 
 **Gestion du temps.** On peut consacrer 50 minutes aux deux premières parties, 40 à la troisième, 45 à la quatrième, 30 à la cinquième et une heure à la dernière. Il reste un quart d’heure pour relire les preuves et les conditions d’arrêt. Les questions Q9, Q10, Q13 à Q15 et Q28 à Q31 permettent de reprendre le fil même si une construction précédente résiste. Les étapes les plus délicates sont le pire cas de Glouton, la récurrence de Q21 et la perturbation de Q34 à Q35.
 
@@ -229,15 +229,13 @@ TailleArbre(T)
     renvoyer D[r]
 ```
 
-Pour une feuille sans enfant, les trois valeurs sont $1,0,0$ dans cet ordre. L’absence de cycle permet d’éviter les retours en excluant seulement le parent. Il y a un appel par sommet et chaque arête est lue dans deux voisinages, avec travail constant par lecture. On obtient **$\tau(T)=D(r)$ en temps $O(n)$**.
+Pour une feuille sans enfant, les trois valeurs sont $1,0,0$ dans cet ordre. L’absence de cycle permet d’éviter les retours en excluant seulement le parent. On suppose, comme en II.2, que l’énumération des voisins de $v$ coûte $O(1+|T[v]|)$. Il y a un appel par sommet et chaque arête est lue dans deux voisinages, avec travail constant par lecture. On obtient **$\tau(T)=D(r)$ en temps $O(n)$**.
 
-**Exemple.** Enracinons en $1$ l’arbre de l’énoncé et calculons les lignes du bas de l’arbre vers le haut.
+**Exemple.** Enracinons en $1$ l’arbre de l’énoncé. Calculons de bas en haut le coût en prenant le sommet, le coût en l’excluant et le minimum.
 
-| Sommet | En le prenant | En l’excluant | Minimum |
-| --- | --- | --- | --- |
-| $2$, $4$ ou $5$ | 1 | 0 | 0 |
-| $3$ | 1 | 2 | 1 |
-| $1$ | 2 | 2 | 2 |
+- Pour chacun des sommets $2$, $4$ et $5$, on obtient $(1,0,0)$.
+- Pour le sommet $3$, on obtient $(1,2,1)$.
+- Pour le sommet $1$, on obtient $(2,2,2)$.
 
 Les deux dernières valeurs conditionnelles de la racine coïncident. Prendre $1$ permet de choisir librement dans les sous-arbres de $2$ et de $3$. L’exclure oblige à choisir ces deux enfants. Les deux options ont ici le même coût. Les tableaux et la pile récursive occupent $O(n)$ cases, y compris lorsque l’arbre est un chemin.
 
@@ -406,7 +404,7 @@ Ici, l’ordre des choix ne joue aucun rôle. Toutes les inégalités de III.6 d
 
 On demande désormais une réponse OUI ou NON. Le budget $k$ indique combien de sommets on peut encore choisir. À tout moment un budget négatif impose NON, et un budget au moins égal au nombre de sommets permet de tout prendre.
 
-**Rappel de cours.** Un temps $O(f(k)n^c)$ est dit FPT si l’exposant $c$ est une constante indépendante de $k$. L’enjeu est de placer la dépendance la plus coûteuse en $k$ dans le nombre des appels, tout en gardant un traitement polynomial de degré fixe à chaque appel.
+**Définition de l’énoncé.** Un temps $O(f(k)n^c)$ est dit FPT si l’exposant $c$ est une constante indépendante de $k$. L’enjeu est de placer la dépendance la plus coûteuse en $k$ dans le nombre des appels, tout en gardant un traitement polynomial de degré fixe à chaque appel.
 
 ### Q16
 
@@ -566,7 +564,7 @@ On a remplacé les deux pertes de budget unitaires de IV.3 par une perte d’une
 
 ## Partie V — Réduction à un noyau de taille quadratique
 
-**Rappel de cours.** Un noyau est ici une instance équivalente obtenue en temps polynomial, dont le budget ne croît pas. La définition du sujet ne borne le nombre de sommets de sortie en fonction de $k$ que pour les instances positives. Cette nuance permet d’utiliser une borne dépassée comme test de rejet.
+**Définition de l’énoncé.** Un noyau est ici une instance équivalente obtenue en temps polynomial, dont le budget ne croît pas. La définition du sujet ne borne le nombre de sommets de sortie en fonction de $k$ que pour les instances positives. Cette nuance permet d’utiliser une borne dépassée comme test de rejet.
 
 On note $(G',k')$ la sortie et $n'$ son nombre de sommets. Le budget courant change pendant les suppressions. La lettre $k$ désignera le budget initial lorsqu’on compare l’entrée à la sortie.
 
@@ -692,7 +690,7 @@ Pour voir l’intérêt du terme quadratique, prenons $k$ étoiles disjointes à
 
 ## Partie VI — Optimisation linéaire et noyau de taille linéaire
 
-**Rappel de cours.** Le vecteur indicateur d’un ensemble a pour coordonnée un sur cet ensemble et zéro ailleurs. La relaxation autorise des coordonnées réelles dans $[0,1]$. Elle agrandit l’ensemble admissible tout en conservant l’objectif à minimiser. L’optimum fractionnaire $\tau_f(G)$ est donc un minorant de $\tau(G)$.
+**Modèle de l’énoncé.** Le vecteur indicateur d’un ensemble a pour coordonnée un sur cet ensemble et zéro ailleurs. La relaxation autorise des coordonnées réelles dans $[0,1]$. Elle agrandit l’ensemble admissible tout en conservant l’objectif à minimiser. L’optimum fractionnaire $\tau_f(G)$ est donc un minorant de $\tau(G)$.
 
 La partie exploite deux propriétés différentes du seuil $1/2$. D’abord on arrondit pour produire rapidement une couverture. Puis on cherche quels sommets peuvent être fixés dans une solution entière optimale. Pour cette seconde étape, il faudra distinguer les coordonnées exactement au seuil.
 
@@ -733,12 +731,10 @@ Une contrainte d’arête ne fixe pas laquelle de ses deux extrémités sera ret
 
 **VI.2.** Toutes les coordonnées proposées sont dans $[0,1]$. Il reste à vérifier les six contraintes d’arête.
 
-| Vecteur dans l’ordre du sujet | Verdict et justification |
-| --- | --- |
-| $(1/2,1/2,1/2,1/2,1/2)$ | **Admissible, taille $5/2$**. Chaque somme d’arête vaut un. |
-| $(1/3,1/3,2/3,2/3,1/3)$ | **Non admissible**. Les sommes sur $ab$ et $ae$ ne valent que $2/3$. |
-| $(1,1,0,1,0)$ | **Non admissible**. La somme sur $ce$ est nulle. |
-| $(1,0,1,1,0)$ | **Admissible, taille $3$**. Les deux seuls zéros sont en $b$ et $e$, non adjacents. |
+- $(1/2,1/2,1/2,1/2,1/2)$ est **admissible, de taille $5/2$**. Chaque somme d’arête vaut un.
+- $(1/3,1/3,2/3,2/3,1/3)$ est **non admissible**. Les sommes sur $ab$ et $ae$ ne valent que $2/3$.
+- $(1,1,0,1,0)$ est **non admissible**. La somme sur $ce$ est nulle.
+- $(1,0,1,1,0)$ est **admissible, de taille $3$**. Les deux seuls zéros sont en $b$ et $e$, non adjacents.
 
 On peut vérifier les deux dernières lignes en comparant les zéros. Dans le troisième vecteur, ils occupent les deux extrémités du segment qui sépare le carré du triangle. Dans le quatrième, l’un des zéros est passé de $c$ à $b$. Aucune arête ne joint alors les deux positions nulles.
 
@@ -841,7 +837,7 @@ Par rapport à $S^\ast$, on ajoute tous les sommets de $V_1$ qui manquaient et o
 
 **VI.7.** Écrivons $A=V_1\setminus S^\ast$ et $B=V_0\cap S^\ast$. Si $V_0\cup V_1$ est vide, le pas vaut zéro et $y=x$. Sinon, posons $U=V_0\cup V_1$. Le pas du sujet est la plus petite distance au seuil lorsque $v$ parcourt $U$.
 
-$$\varepsilon=\min_v\left|x_v-\tfrac12\right|$$
+$$\varepsilon=\min_{v\in U}\left|x_v-\tfrac12\right|$$
 
 Dans ce cas, le pas est strictement positif puisque les distances sont toutes non nulles et en nombre fini. En retranchant $\varepsilon$ sur $A$, on reste au moins à $1/2$. En l’ajoutant sur $B$, on reste au plus à $1/2$. Les autres coordonnées ne changent pas. Toutes restent ainsi dans $[0,1]$.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Q.RAD exécute des calculs pour des entreprises et chauffe un logement avec la chaleur dégagée par ses processeurs. L’étude porte sur un parc de **240 radiateurs**.
@@ -39,7 +41,9 @@ Dans le DR1.1, le signe « + » indique l’appareil le plus avantageux pour le 
 
 Les surfaces moyennes correspondent aux milieux des plages de surfaces annoncées.
 
-$$S_{\mathrm{moy}}=\frac{S_{\min}+S_{\max}}{2}$$
+$$
+S_{\mathrm{moy}}=\frac{S_{\min}+S_{\max}}{2}
+$$
 
 $$
 \begin{aligned}
@@ -98,11 +102,13 @@ Le bloc modélise une vitre. Il faut donc inscrire **1,87 m²** dans `Area` et *
 ### Q2.3
 #### Solution
 
-Sur le DT1.7, la température extérieure passe d’un minimum voisin de 3,5 °C le matin à près de 20 °C l’après-midi. La température intérieure varie seulement d’environ 18 à 19,5 °C. **Elle reste proche de la consigne**, avec un léger dépassement de la ligne de consigne au plus chaud de la journée.
+Sur le DT1.7, la température extérieure passe d’un minimum voisin de 3,5 °C le matin à près de 20 °C l’après-midi. La température intérieure varie seulement d’environ 18 à 19,5 °C. **Elle reste proche de la consigne tracée, voisine de 19 °C**, avec un léger dépassement l’après-midi. Le besoin annoncé est de 19,5 °C.
 
 À écart de température fixé, la puissance thermique traversant une paroi plane vaut en valeur absolue
 
-$$\Phi=\frac{\lambda S}{e}\,\lvert\Delta T\rvert$$
+$$
+\Phi=\frac{\lambda S}{e}\,\lvert\Delta T\rvert
+$$
 
 | Paramètre du DR1.3 | Évolution | Justification |
 |---|:---:|---|
@@ -115,7 +121,9 @@ $$\Phi=\frac{\lambda S}{e}\,\lvert\Delta T\rvert$$
 
 Après lecture de la température ambiante et de la consigne, on calcule l’écart signé.
 
-$$\varepsilon=\theta_c-\theta_a$$
+$$
+\varepsilon=\theta_c-\theta_a
+$$
 
 Le DR1.4 se complète par les tests successifs suivants.
 
@@ -170,13 +178,13 @@ E &= P_{\mathrm{moy}}\,t \\
 \end{aligned}
 $$
 
-Avec la consommation journalière de 10 kWh donnée dans la question,
+Avec la consommation moyenne $D_E$ de 10 kWh par jour donnée dans la question, la durée estimée vaut
 
 $$
 \begin{aligned}
-N &= \frac{E}{E_{\mathrm{jour}}} \\
-  &= \frac{2\,125}{10} \\
-  &= \boxed{212{,}5\ \text{jours}}
+t_{\mathrm{est}} &= \frac{E}{D_E} \\
+                &= \frac{2\,125\ \mathrm{kWh}}{10\ \text{kWh par jour}} \\
+                &= \boxed{212{,}5\ \text{jours}}
 \end{aligned}
 $$
 
@@ -187,7 +195,9 @@ Le calcul se termine **au cours du 213ᵉ jour**. À 425 W en continu, 5 000 h r
 
 Le dernier octet fournit huit bits pour les hôtes. On réserve `192.168.23.0` pour identifier le réseau et `192.168.23.255` pour la diffusion.
 
-$$N_{\text{hôtes}}=2^8-2$$
+$$
+N_{\text{hôtes}}=2^8-2
+$$
 
 **Les 254 adresses utilisables suffisent pour les 240 radiateurs.** Il en reste 14 pour d’autres équipements.
 
@@ -196,7 +206,7 @@ $$N_{\text{hôtes}}=2^8-2$$
 | Calcul en base dix | $12\times16+0$ | $10\times16+8$ | $0\times16+0$ | $1\times16+6$ |
 | Valeur décimale | 192 | 168 | 0 | 22 |
 
-L’adresse source est **`192.168.0.22`**. Son troisième octet indique que la trame d’exemple provient d’un autre sous-réseau que `192.168.23.0/24`.
+L’adresse source est **`192.168.0.22`**. Son troisième octet la situe hors du réseau `192.168.23.0/24` du parc.
 
 ### Q2.8
 #### Solution
@@ -232,16 +242,20 @@ $$
 ### Q2.9
 #### Solution
 
-Sur le diagramme d’Ashby du DT1.9, on sélectionne la zone située sur ou au-dessus de l’horizontale à 100 W/(m·°C) et strictement à gauche de la verticale à 10 €/kg. Les trois familles retenues pour le dissipateur dans le dossier sont **les alliages d’aluminium, de cuivre et de magnésium**. Le tracé ne permet pas de préciser le prix d’une nuance de cuivre.
+Sur le diagramme d’Ashby du DT1.9, on sélectionne la zone située sur ou au-dessus de l’horizontale à 100 W/(m·°C) et strictement à gauche de la verticale à 10 €/kg. **Le corrigé officiel retient les alliages d’aluminium, de magnésium et de cuivre.** Le libellé du cuivre chevauche la limite de prix et le diagramme ne délimite pas le domaine de la famille. Le choix du cuivre pour la comparaison de Q2.10 s’appuie donc sur le corrigé officiel.
 
 ### Q2.10
 #### Solution
 
 Pour un volume de 2,5 dm³, on calcule la masse de chaque dissipateur avec la masse volumique $\rho$, puis son empreinte $B$ avec le facteur d’émission massique $f$ du DT1.10.
 
-$$m=\rho V$$
+$$
+m=\rho V
+$$
 
-$$B=mf$$
+$$
+B=mf
+$$
 
 | Alliage | Masse volumique (kg/dm³) | Masse (kg) | Facteur (kg de CO₂/kg) | Empreinte (kg de CO₂) |
 |---|---:|---:|---:|---:|
@@ -262,9 +276,9 @@ Les **piscines couvertes**, les **établissements scolaires** et les **ateliers 
 
 ## Partie spécifique (8 points) — Systèmes d’information et numérique
 
-## Partie A — Étude de la rentabilité de l’installation
+## Partie A — Étude de l’efficience de l’installation
 
-Pour être efficient, le parc doit pouvoir traiter au moins 55 To de données en 24 h et restituer les résultats correspondants.
+L’étude compare les volumes de données traitées et renvoyées en 24 h à l’objectif de 55 To.
 
 ### QA.1
 #### Solution
@@ -281,9 +295,13 @@ $$
 
 Pour une fraction $p$ de la fréquence maximale, le modèle proportionnel du DRS1 donne
 
-$$F_u=pF_{\max}$$
+$$
+F_u=pF_{\max}
+$$
 
-$$V_{\mathrm{1h}}=pV_{\max}$$
+$$
+V_{\mathrm{1h}}=pV_{\max}
+$$
 
 | Fraction de la fréquence maximale | 100 % | 80 % | 60 % | 40 % |
 |---|---:|---:|---:|---:|
@@ -382,9 +400,16 @@ $$
 ### QA.7
 #### Solution
 
-**Le parc est efficient selon le critère de l’étude.** En 24 h, il peut traiter au minimum 58,752 To de données reçues, au-delà des 55 To demandés, et renvoyer les résultats correspondants. Ces résultats occupent 70 % du volume traité, soit environ 41,13 To dans ce scénario.
+**Selon la lecture du corrigé officiel, le parc est efficient.** Il traite au minimum 58,752 To de données reçues en 24 h, au-delà des 55 To demandés en entrée, et peut renvoyer les résultats correspondants. Même à pleine charge, chaque radiateur échange au plus 40,8 Go en une heure pour une capacité de 43,2 Go. Cette conclusion suppose que chaque appareil dispose du débit étudié.
 
-Même à pleine charge, chaque radiateur échange au plus 40,8 Go en une heure pour une capacité de 43,2 Go. Cette conclusion suppose que chaque appareil dispose du débit étudié.
+Si le seuil de 55 To s’applique aussi au volume effectivement renvoyé, **le parc n’atteint pas l’objectif dans le scénario de QA.2**. Avec 21 h à 40 % et même en portant les 3 h restantes à 100 %, le volume renvoyé est au plus
+
+$$
+\begin{aligned}
+V_{\mathrm{retour,max}} &= 0{,}70\times240\times(21\times9{,}6+3\times24)\ \mathrm{Go} \\
+                        &= 45{,}9648\ \mathrm{To}
+\end{aligned}
+$$
 
 ## Partie B — Ajout d’une fonction supplémentaire au radiateur Q.RAD
 
@@ -405,7 +430,9 @@ Le DRS2 conserve la commande du chauffage et complète la chaîne d’informatio
 
 On calcule le volume d’encombrement des trois capteurs numériques du DTS5 à partir de leurs dimensions extérieures.
 
-$$V=L\,l\,h$$
+$$
+V=L\,l\,h
+$$
 
 | Capteur | Dimensions (mm) | Volume (mm³) | Plage de mesure (ppm) |
 |---|---|---:|---|
@@ -439,7 +466,7 @@ Le montage définitif emploie le **SGP30** pour les deux mesures et le **HC-05**
 
 Dans les six cases de `Serial.write` du DRS4, les codes sont, de haut en bas, **3, 2, 1 pour les COV puis 3, 2, 1 pour le CO₂**. Le DTS8 inclut 50 ppb et 500 ppm dans le niveau 2. Les deux tests extérieurs deviennent donc `sgp.TCOV >= 50` et `sgp.eCO2 >= 500`.
 
-Pour reproduire le codage du DTS9, il faut envoyer des octets numériques. Le caractère `'3'` aurait pour code ASCII 51. La transcription Python suivante respecte les seuils du DTS8 et l’ordre des deux envois.
+Le gabarit de la carte envoie deux codes successifs, alors que le programme en blocs attend une valeur déjà traitée. Pour que la couleur reflète les deux mesures, la carte envoie le plus grand des deux codes sous la forme d’un seul octet numérique. Le caractère `'3'` aurait pour code ASCII 51. En Python, pour une liaison série déjà initialisée, on obtient le programme suivant.
 
 ```python
 def niveau(mesure, seuil_bas, seuil_haut):
@@ -452,11 +479,11 @@ def niveau(mesure, seuil_bas, seuil_haut):
 def transmettre(sgp, liaison):
     code_cov = niveau(sgp.TCOV, 50, 750)
     code_co2 = niveau(sgp.eCO2, 500, 1000)
-    liaison.write(bytes([code_cov]))
-    liaison.write(bytes([code_co2]))
+    code = max(code_cov, code_co2)
+    liaison.write(bytes([code]))
 ```
 
-Pour deux codes valides du même relevé, la valeur traitée `valeur_recue` est **le plus grand des deux codes**. Un seul dépassement du seuil haut suffit ainsi à imposer le rouge. Les propriétés `Visible` du programme en blocs sont les suivantes.
+Le programme en blocs utilise l’octet ainsi reçu dans `valeur_recue`. Un seul dépassement du seuil haut suffit à imposer le rouge. Les propriétés `Visible` sont les suivantes.
 
 | `valeur_recue` | `emoji_rouge` | `emoji_jaune` | `emoji_vert` | `prob_de_connexion` |
 |---|---|---|---|---|
@@ -482,7 +509,7 @@ N &= 1\times2^0+1\times2^1 \\
 \end{aligned}
 $$
 
-**L’application affiche l’émoji rouge.** Le code 3 d’une seule des deux mesures suffit pour obtenir cette couleur.
+**L’application affiche l’émoji rouge.** Le code 3 indique qu’au moins une des deux mesures dépasse son seuil haut.
 
 ## Bilan
 

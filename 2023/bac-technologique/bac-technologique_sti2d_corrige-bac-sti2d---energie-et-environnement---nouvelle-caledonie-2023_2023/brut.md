@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D - Energie et environnement - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Énergies et environnement — Nouvelle-Calédonie 2023 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -70,7 +72,7 @@ $$
 r=\frac{1\,950\,000-400\,000}{1\,950\,000}
 $$
 
-La consommation liée au transport diminue donc d’environ **79,5 %**. Le biocarburant produit permet d’économiser plus d’énergie non renouvelable que le transport n’en consomme. **Le bilan énergétique de la collecte multiflux est donc positif sur le périmètre étudié.** Le crédit net atteint 850 000 jours équivalents, contre une consommation de 1 950 000 jours pour la collecte classique.
+La consommation liée au transport diminue donc d’environ **80 %**. Le biocarburant produit permet d’économiser plus d’énergie non renouvelable que le transport n’en consomme. **Le bilan est donc favorable au multiflux sur l’indicateur d’énergie non renouvelable.** Le crédit net atteint environ 850 000 jours équivalents, contre une consommation d’environ 1 950 000 jours pour la collecte classique.
 
 ## Partie 2 — L’exigence de cadence du centre de tri multiflux est-elle vérifiée ?
 
@@ -407,7 +409,7 @@ $$
 \boxed{\Delta P\simeq 494\ \mathrm{kW}}
 $$
 
-Rapportée aux 2 213 kW de référence, l’économie est de **22,3 %**. La valorisation de la chaleur du moteur réduit la consommation de combustible à durée égale. Le biogaz économisé peut remplacer des combustibles fossiles pour d’autres usages.
+Rapportée aux 2 213 kW de référence, l’économie est de **22,3 %**. À durée égale, la valorisation de la chaleur du moteur réduit l’énergie consommée sous forme de combustible. Elle peut réduire le recours aux énergies fossiles selon les sources remplacées.
 
 ### QA.5
 #### Solution
@@ -462,7 +464,7 @@ La marge $P_{\mathrm{serre}}-P_{\mathrm{besoin}}$ est d’environ **172 kW**. **
 ### QB.1
 #### Solution
 
-Sur le DRS4, la consigne est une **droite horizontale à 28 °C de janvier à décembre**. Sans chauffage, la température intérieure suit les variations extérieures en restant au-dessus de la température extérieure. En janvier, il fait 0 °C dans la serre pour −3,7 °C dehors. En juillet et en août, la serre atteint respectivement 32 °C et 30 °C.
+Sur le DRS4, la consigne est une **droite horizontale à 28 °C de janvier à décembre**. Sans chauffage, la température intérieure suit les variations extérieures en restant au-dessus de la température extérieure. En janvier, il fait 0 °C dans la serre pour −3,7 °C dehors. En juillet et en août, la serre atteint respectivement 32 °C et 30 °C. L’écart intérieur–extérieur se creuse en été, passant de 3,7 °C en janvier à 16,7 °C en juillet, où la température extérieure est de 15,3 °C.
 
 L’écart absolu maximal à la consigne se produit en janvier.
 
@@ -495,7 +497,7 @@ $$
 | Situation | Condition à inscrire | Température correspondante | Action attendue |
 |---|---|---|---|
 | Hiver, déperditions | $\varepsilon>+1\,^\circ\mathrm{C}$ | $T_i<27\,^\circ\mathrm{C}$ | Demander du chauffage |
-| Été, apports thermiques | $\varepsilon<-1\,^\circ\mathrm{C}$ | $T_i>29\,^\circ\mathrm{C}$ | Couper le chauffage et favoriser le refroidissement |
+| Été, apports thermiques | $\varepsilon<-1\,^\circ\mathrm{C}$ | $T_i>29\,^\circ\mathrm{C}$ | Couper le chauffage |
 
 ### QB.4
 #### Solution

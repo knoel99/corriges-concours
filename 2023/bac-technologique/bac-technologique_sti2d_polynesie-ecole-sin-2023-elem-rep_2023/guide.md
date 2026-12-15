@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole SIN 2023 elem rep 2023 · Corrigé guidé
+# Bac technologique STI2D — Ingénierie, innovation et développement durable (SIN), Polynésie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -72,9 +74,9 @@ Le dernier embranchement conduit à la **réglementation thermique globale des b
 
 #### Solution
 
-Le besoin bioclimatique $B_{\mathrm{bio}}$ dépend des besoins de chauffage, de refroidissement et d’éclairage liés au bâti. Le DT4 évalue l’isolation en comparant le coefficient de transmission global $U_{\text{bât}}$ à son maximum.
+Le besoin bioclimatique $B_{\mathrm{bio}}$ dépend des besoins de chauffage, de refroidissement et d’éclairage liés au bâti. En RT 2012, il ne doit pas dépasser sa valeur maximale. Pour la rénovation étudiée, le DT4 contrôle l’isolation en vérifiant que le coefficient de transmission global $U_{\text{bât}}$ ne dépasse pas son propre maximum.
 
-La consommation primaire $C_{\mathrm{ep}}$ regroupe chauffage, refroidissement, eau chaude sanitaire, ventilation, éclairage et auxiliaires. Elle doit respecter deux plafonds. Réduire la consommation d’au moins 30 % revient à en conserver au plus 70 %.
+La consommation primaire $C_{\mathrm{ep}}$ regroupe chauffage, refroidissement, eau chaude sanitaire, ventilation, éclairage et auxiliaires. Selon le DT3, elle doit respecter deux plafonds. Réduire la consommation d’au moins 30 % revient à en conserver au plus 70 %.
 
 $$C_{\mathrm{ep,projet}}\leq 0{,}70\,C_{\mathrm{ep,initiale}}$$
 
@@ -169,7 +171,7 @@ Le régulateur compare la température mesurée à la consigne. Les radiateurs a
 | Conductivité thermique | **Interne** | Propriété fixée dans le modèle de paroi |
 | Épaisseur de la paroi | **Interne** | Dimension fixée dans le même modèle |
 | Variation de la température extérieure | **Externe** | Signal climatique appliqué au modèle de paroi |
-| Variation de la température intérieure | **Externe** | Signal fourni par la sonde aux blocs de mesure et de commande |
+| Variation de la température intérieure | **Externe** | Signal envoyé par le thermomètre au comparateur du régulateur et à l’afficheur |
 
 La température intérieure est calculée par le modèle de la salle et communiquée à d’autres blocs. Le classement « externe » s’entend ici à l’échelle du composant.
 
@@ -378,7 +380,7 @@ $$N_{\mathrm{th}}\approx 29{,}48$$
 Vingt-neuf appareils restent en dessous du besoin. **Le minimum théorique est donc de 30 luminaires.**
 
 > [!PIEGE]
-> Le calcul suppose le flux réparti uniformément. Le DT10 simule quatre dispositions précises. Ils ne permettent pas d’exclure toutes les dispositions à moins de 41 appareils.
+> Le calcul suppose le flux réparti uniformément. Le DT10 simule quatre dispositions précises. Ces simulations ne permettent pas d’exclure toutes les dispositions à moins de 41 appareils.
 
 ### Q1.15
 
@@ -433,9 +435,9 @@ L’énergie évitée est la différence entre les deux consommations, soit 664,
 
 $$\Delta C=p\,(E_0-E_{\text{gérée}})$$
 
-$$\Delta C=0{,}20\times664{,}2\ \text{€}$$
+$$\Delta C=0{,}20\times664{,}2\ \text{euros}$$
 
-$$\boxed{\Delta C=132{,}84\ \text{€/an}}$$
+$$\boxed{\Delta C=132{,}84\ \text{euros/an}}$$
 
 > [!METHODE]
 > Vérifier le calcul à partir des coûts. La dépense annuelle passe de 221,40 € à 88,56 €. La différence doit redonner l’économie calculée.
@@ -447,7 +449,7 @@ $$\boxed{\Delta C=132{,}84\ \text{€/an}}$$
 
 #### Solution
 
-**Les deux exigences du DT1 sont satisfaites.** L’implantation 3 donne environ 350 lx au centre avec 41 appareils pour 300 lx demandés. La gradation DALI permet de moduler le flux.
+**L’implantation 3 satisfait le seuil de 300 lx dans la zone centrale d’activité.** Avec 41 appareils, le DT10 indique environ 350 lx au centre et des éclairements inférieurs à 300 lx en bordure. L’interface DALI du luminaire (DT9) permet de moduler le flux.
 
 La commande réduit l’apport des LED quand les trois puits de lumière éclairent la salle. Les horaires et la détection de présence limitent les allumages inutiles. La longévité des LED limite les remplacements.
 
@@ -625,7 +627,7 @@ La carte Raspberry Pi du DTS4 dispose des connexions suivantes.
 | Interface | Caractéristiques |
 |---|---|
 | **Ethernet** | Liaison filaire Gigabit |
-| **Wi-Fi** | Liaison radio 802.11ac sur les bandes 2,4 et 5 GHz |
+| **Wi-Fi** | Liaison radio bibande à 2,4 et 5 GHz, avec le 802.11ac à 5 GHz |
 | **Bluetooth** | Version 5.0 avec prise en charge de Bluetooth Low Energy (BLE) |
 
 L’école relie la passerelle au réseau par câble Ethernet. Il faut donc identifier cette interface dans la table DHCP.

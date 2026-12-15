@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité théâtre du 19 juin 2024 dure 3 h 30. La consultation des textes du programme limitatif est autorisée. La première partie, sur 8 points, analyse le jeu de Dominique Blanc dans un extrait d’*Angels in America*. La seconde, sur 12 points, demande de concevoir une scénographie de *Richard III* à partir de l’espace élisabéthain.
 
-Le dossier donne la notice d’*Angels-salle Escande*, réalisé par Arnaud Desplechin d’après sa mise en scène à la Comédie-Française en 2020, dans la traduction de Pierre Laville. Les détails du jeu et du cadrage demandent le visionnage de l’extrait.
+Le dossier donne la notice d’*Angels-salle Escande*, réalisé par Arnaud Desplechin d’après sa mise en scène à la Comédie-Française en 2020, dans la traduction de Pierre Laville. L’extrait filmé n’est pas joint au sujet écrit. L’analyse s’appuie sur les répliques et les didascalies de la scène. Les gestes, les inflexions et les cadrages propres au film restent à vérifier au visionnage.
 
 ## Partie I
 
@@ -20,13 +22,15 @@ Comment Dominique Blanc donne-t-elle vie au fantôme d’Ethel Rosenberg ?
 
 Dans la scène 8 de l’acte IV de *Perestroïka*, seconde partie d’*Angels in America* de Tony Kushner, l’apparition d’Ethel Rosenberg ramène une histoire politique au chevet d’un homme qui se meurt. Roy Cohn a participé à l’accusation au procès des époux Rosenberg, exécutés en 1953. Le fantôme que Dominique Blanc incarne dans *Angels-salle Escande* a donc un lien précis avec le malade joué par Michel Vuillermoz. Roy se trouve à la merci d’une femme sur le sort de laquelle il a pesé. Ce renversement donne à la rencontre son intensité, jusque dans les moments où l’échange paraît prendre un tour intime.
 
-La présence d’Ethel se joue d’abord dans l’adresse. Roy lui donne une place dans l’action en lui parlant et en attendant une réponse. L’infirmier Belize, interprété par Gaël Kamilindi, ancre l’action dans la réalité de la chambre et des soins. L’orientation des voix et des regards permet de préciser la place de la revenante dans cet espace. Un échange de regards entre Blanc et Vuillermoz, si l’extrait le montre, rend leur face-à-face perceptible même dans le silence. L’attention de Belize à l’état du malade offre un autre point de comparaison. Selon qu’il se tourne vers Ethel ou reste concentré sur Roy, l’apparition peut sembler relever d’une expérience partagée ou de la relation singulière du mourant à son ancienne adversaire.
+La présence d’Ethel se joue d’abord dans l’adresse. C’est elle qui ouvre le dialogue en interrogeant Roy sur son sourire. Alors qu’il s’imagine encore avocat à l’heure de sa mort, elle lui annonce sa radiation du barreau. À deux reprises, Roy commence une phrase sur ce qu’il est sans pouvoir l’achever. C’est la voix de Dominique Blanc qui lui dit ce qu’il n’est plus. La parole de la revenante a ainsi, pour celui qui l’écoute, la force d’un verdict.
 
-Lorsque Roy appelle sa mère, Ethel lui répond par un chant en yiddish qui tient lieu de berceuse. Le passage de la parole au chant transforme la relation. Une femme que Roy a contribué à faire condamner lui prête sa voix au moment où il se donne à voir dans la dépendance d’un enfant. Pour Dominique Blanc, le chant est une action adressée à son partenaire. La douceur que peut porter une berceuse prend son sens au contact de la violence de leur histoire. L’attaque du chant, son rythme et le temps laissé à la réponse de Roy permettent d’apprécier comment l’actrice rend audible ce changement de relation.
+Lorsque Roy l’appelle « maman », Ethel se nomme et lui rappelle qu’elle n’est pas sa mère. La seconde fois, elle s’interrompt avant la fin de la phrase. Aux supplications de Roy, elle finit par répondre en chantonnant *Tum Balalaïka*, un air yiddish qui tient ici lieu de berceuse. Le passage de la parole au chant transforme la relation. Une femme que Roy a contribué à faire condamner lui prête sa voix au moment où il se donne à voir dans la dépendance d’un enfant. Pour Dominique Blanc, le chant est une action adressée à son partenaire. La douceur que peut porter une berceuse prend son sens au contact de la violence de leur histoire. Ethel garde son nom tout en prêtant sa voix à la mère absente.
 
-Roy revendique ensuite d’avoir piégé Ethel en lui faisant chanter la berceuse. Son sursaut de provocation, au seuil de la mort, change rétrospectivement le sens du chant. Ce qui pouvait passer pour un geste d’apaisement devient aussi le lieu d’une dernière lutte pour avoir prise sur l’autre. La réaction de la comédienne à ce revirement est donc décisive pour l’interprétation. Une pause et une reprise immédiate de la parole n’auraient pas le même effet sur la perception de la blessure, de l’ironie ou de la pitié.
+Le chant s’interrompt. Ethel appelle Roy et, selon la didascalie, va jusqu’au lit avant de retourner s’asseoir. C’est la morte qui guette chez le vivant un signe de vie. L’infirmier Belize, interprété par Gaël Kamilindi, entre alors. Lui aussi croit Roy mort. Sa phrase reste en suspens, comme la question d’Ethel au malade. Leurs voix se font écho sans qu’ils échangent un mot. Seul Roy s’adresse à la revenante.
 
-La réalisation d’Arnaud Desplechin, d’après sa mise en scène à la Comédie-Française, détermine comment le spectateur accède à cet échange. Un plan rapproché peut rendre lisible un changement d’expression de Blanc, tandis qu’un plan qui rassemble les partenaires permet d’apprécier la distance entre leurs corps. Le choix du cadre et de la coupe appartient au film. **La scène donne à Dominique Blanc les moyens de faire vivre Ethel par l’adresse, par le passage au chant et par la réponse à la provocation de Roy. Le jeu de ces trois moments rend sensible l’histoire qui continue de les lier.**
+Roy revendique ensuite d’avoir piégé Ethel en lui faisant chanter la berceuse. Son sursaut de provocation, au seuil de la mort, change rétrospectivement le sens du chant. Ce qui pouvait passer pour un geste d’apaisement devient aussi le lieu d’une dernière lutte pour avoir prise sur l’autre. Le texte ne donne plus de réplique à Ethel jusqu’à la mort de Roy. Son silence laisse au spectateur le soin de juger de cette victoire dont Roy se vante.
+
+Arnaud Desplechin a recréé le spectacle pour la caméra dans une salle de répétition de la Comédie-Française. Au moment où Roy revendique sa victoire, sa voix seule suffit à révéler le piège. Ce que le spectateur peut alors lire sur le visage de Dominique Blanc dépend du cadrage et du montage. **La scène donne à Dominique Blanc les moyens de faire vivre Ethel par l’adresse, par le passage au chant et par le silence qui suit la provocation de Roy. Le jeu de ces trois moments rend sensible l’histoire qui continue de les lier.**
 
 ## Partie II
 

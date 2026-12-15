@@ -1,17 +1,17 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2I2D AC 2025 - Ferme éolienne 2025 · Corrigé guidé
+# Bac technologique STI2D — 2I2D Architecture et construction — Ferme éolienne 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D du 18 juin 2025 étudie une ferme éolienne de **12 MW**. Les **41 questions** se répartissent entre deux parties indépendantes à traiter sur des copies séparées en **4 h**.
 
-| Partie | Durée indicative | Points | Notions |
-|---|---|---:|---|
-| Commune, Q1.1 à Q6.4 | 2 h 30 | 12 | Implantation, production, rentabilité, chaîne de puissance, flexion et télésurveillance |
-| Architecture et construction, QA.1 à QC.6 | 1 h 30 | 8 | Poinçonnement, glissement et acoustique |
+- **Partie commune, Q1.1 à Q6.4** (2 h 30, 12 points) — Implantation, production, rentabilité, chaîne de puissance, flexion et télésurveillance.
+- **Architecture et construction, QA.1 à QC.6** (1 h 30, 8 points) — Poinçonnement, glissement et acoustique.
 
 **Organisation.** Placer les documents techniques (DT et DTS) à côté des documents réponses (DR et DRS). Les questions de lecture directe comme Q1.2, Q4.5 et QA.1 restent accessibles en cas de blocage. Prévoir quelques minutes pour vérifier les unités et les tracés sur les documents réponses, tous à rendre.
 
@@ -56,16 +56,15 @@ Aucun symbole d’habitation ne se trouve à moins de 500 m d’une machine. **L
 
 Dans le DR2, un effet favorable vaut $+1$, un effet défavorable $-1$.
 
-| Critère | Projet 1 | Projet 2 |
-|---|---:|---:|
-| Effet barrière pour les oiseaux | C1.1  −1 | C2.1  +1 |
-| Évitement des zones à enjeu écologique | C1.2  +1 | C2.2  +1 |
-| Emprise au sol comparée | C1.3  −1 | C2.3  +1 |
-| Éloignement des zones humides et des lisières | C1.4  −1 | C2.4  +1 |
-| Compatibilité avec les pratiques agricoles | C1.5  +1 | C2.5  +1 |
-| Impact visuel depuis le sud-est | C1.6  −1 | C2.6  +1 |
-| Éloignement de la vallée de la Mâtre | C1.7  −1 | C2.7  +1 |
-| **Total** | **−3** | **+7** |
+- **Effet barrière pour les oiseaux** — C1.1 vaut −1 et C2.1 vaut +1.
+- **Évitement des zones à enjeu écologique** — C1.2 et C2.2 valent +1.
+- **Emprise au sol comparée** — C1.3 vaut −1 et C2.3 vaut +1.
+- **Éloignement des zones humides et des lisières** — C1.4 vaut −1 et C2.4 vaut +1.
+- **Compatibilité avec les pratiques agricoles** — C1.5 et C2.5 valent +1.
+- **Impact visuel depuis le sud-est** — C1.6 vaut −1 et C2.6 vaut +1.
+- **Éloignement de la vallée de la Mâtre** — C1.7 vaut −1 et C2.7 vaut +1.
+
+**Totaux** — −3 pour le projet 1 et +7 pour le projet 2.
 
 Les deux projets évitent les zones à enjeu et empruntent les chemins existants. Les critères 2 et 5 sont donc favorables dans les deux cas. Le premier projet est pénalisé par sa machine supplémentaire, les deux positions proches de la zone humide et la longueur de l’alignement.
 
@@ -157,7 +156,7 @@ $$
 
 ### Q2.3
 > [!INDICATION]
-> Comparer le nombre de foyers équivalents au nombre de foyers voisins. Préciser les usages et la durée couverts par cette comparaison.
+> Comparer le nombre de foyers équivalents au nombre de foyers voisins. Préciser les usages et la durée couverts par cette comparaison. Quel effet sur les émissions peut avoir le remplacement d’une production fossile par cette électricité ?
 
 #### Solution
 
@@ -172,7 +171,7 @@ E_{\text{besoin}} &= 7\,000\times 3{,}2\ \mathrm{MWh} \\
 \end{aligned}
 $$
 
-**La production annuelle couvre l’équivalent des besoins des 7 000 foyers** hors chauffage et eau chaude sanitaire. La marge correspond à 227 foyers. Le parc contribue ainsi à l’augmentation de la part d’électricité renouvelable.
+**La production annuelle couvre l’équivalent des besoins des 7 000 foyers** hors chauffage et eau chaude sanitaire. La marge correspond à 227 foyers. Le parc contribue ainsi à l’augmentation de la part d’électricité renouvelable. L’éolien produit de l’électricité sans combustion. Lorsqu’il se substitue à une production fossile, il permet de réduire les émissions de gaz à effet de serre.
 
 > [!PIEGE]
 > Une année excédentaire peut comporter des soirées sans vent. Pour conclure à l’autonomie, il faudrait comparer la production et la consommation au fil du temps.
@@ -191,11 +190,9 @@ La partie 3 fixe la production vendue à **25 000 MWh par an**.
 
 La puissance installée est de 12 MW, soit 12 000 kW. Le DT3 fixe le coût d’installation à 1 500 € par kW, la maintenance annuelle à 3 % de l’investissement et le prix de vente à 100 € par MWh.
 
-| Grandeur du DR3 | Expression | Calcul en k€ | Résultat |
-|---|---|---:|---:|
-| Investissement $I$ | Puissance installée × coût unitaire | $12\,000\times 1\,500/1\,000$ | **18 000 k€** |
-| Maintenance $M$ | Taux annuel × investissement | $0{,}03\times 18\,000$ | **540 k€** |
-| Recettes $R$ | Énergie annuelle × tarif de vente | $25\,000\times 100/1\,000$ | **2 500 k€** |
+- **Investissement $I$** — Puissance installée multipliée par le coût unitaire. Le calcul $12\,000\times 1\,500/1\,000$ donne **18 000 k€**.
+- **Maintenance $M$** — Taux annuel multiplié par l’investissement. Le calcul $0{,}03\times 18\,000$ donne **540 k€**.
+- **Recettes $R$** — Énergie annuelle multipliée par le tarif de vente. Le calcul $25\,000\times 100/1\,000$ donne **2 500 k€**.
 
 Après la première année, les dépenses cumulées atteignent 18 540 k€ pour 2 500 k€ de recettes. Chaque année supplémentaire apporte 1 960 k€ après déduction des frais annuels.
 
@@ -222,12 +219,16 @@ C(n) &= nR \\
 \end{aligned}
 $$
 
-Sur le DR4, on porte les années en abscisse et les montants cumulés en ordonnée. Chaque ligne du tableau fournit les points d’une droite à tracer.
+Sur le DR4, on porte les années en abscisse et les montants cumulés en ordonnée. On place les points du tableau, puis on trace les recettes en **trait plein** et les dépenses en **tirets**.
 
-| Tracé sur le DR4 | Année 0 | Année 5 | Année 10 | Année 15 |
-|---|---:|---:|---:|---:|
-| **Recettes, trait plein** | 0 | 12 500 | 25 000 | 37 500 |
-| **Dépenses, tirets** | 18 000 | 20 700 | 23 400 | 26 100 |
+$$
+\begin{array}{l|rrrr}
+\text{Année} & 0 & 5 & 10 & 15 \\
+\hline
+\text{Recettes} & 0 & 12\,500 & 25\,000 & 37\,500 \\
+\text{Dépenses} & 18\,000 & 20\,700 & 23\,400 & 26\,100
+\end{array}
+$$
 
 Les recettes sont inférieures aux dépenses à l’année 5 et supérieures à l’année 10. L’intersection se situe entre ces deux dates.
 
@@ -282,11 +283,9 @@ Le DR5 représente les transferts au sein d’une machine. Le DT4 identifie les 
 
 Sur les deux premières liaisons du DR5, un arbre transmet un couple en tournant. Sur la troisième, un câble relie la génératrice au convertisseur.
 
-| Liaison | Forme d’énergie |
-|---|---|
-| Rotor à pales → arbre principal | **Mécanique** |
-| Multiplicateur → génératrice | **Mécanique** |
-| Génératrice → convertisseur | **Électrique** |
+- **Rotor à pales → arbre principal** — Énergie mécanique.
+- **Multiplicateur → génératrice** — Énergie mécanique.
+- **Génératrice → convertisseur** — Énergie électrique.
 
 Le multiplicateur modifie la vitesse de rotation. La génératrice assure la conversion de l’énergie mécanique en énergie électrique.
 
@@ -350,13 +349,11 @@ Le vent fournit donc environ 1 MW par machine avant les pertes de conversion.
 
 Les rendements à reporter dans les cases grisées du DR5 proviennent du DT4.
 
-| Bloc | Repère du DT4 | Rendement |
-|---|---:|---:|
-| Pales | 17 | **0,80** |
-| Multiplicateur de vitesse | 13 | **0,85** |
-| Génératrice asynchrone | 10 | **0,90** |
-| Convertisseur | 18 | **0,99** |
-| Transformateur | 21 | **0,95** |
+- **Pales** (repère 17) — 0,80.
+- **Multiplicateur de vitesse** (repère 13) — 0,85.
+- **Génératrice asynchrone** (repère 10) — 0,90.
+- **Convertisseur** (repère 18) — 0,99.
+- **Transformateur** (repère 21) — 0,95.
 
 Le multiplicateur restitue 85 kW pour 100 kW reçus. Le rendement indiqué couvre à lui seul les deux trains d’engrenages.
 
@@ -557,13 +554,11 @@ On étudie le réseau d’un site puis le codage d’une mesure.
 
 Le masque 255.255.255.0 du DR8 comporte 24 bits à 1. On garde les trois premiers octets de l’adresse du serveur. Dans le réseau 210.119.73.0/24, le routeur côté LAN utilise 210.119.73.1 et le serveur 210.119.73.5. Voici **cinq adresses distinctes disponibles**.
 
-| Éolienne | Adresse IPv4 proposée |
-|---|---|
-| E1 | 210.119.73.11 |
-| E2 | 210.119.73.12 |
-| E3 | 210.119.73.13 |
-| E4 | 210.119.73.14 |
-| E5 | 210.119.73.15 |
+- **E1** — 210.119.73.11
+- **E2** — 210.119.73.12
+- **E3** — 210.119.73.13
+- **E4** — 210.119.73.14
+- **E5** — 210.119.73.15
 
 Toute autre série de cinq adresses libres et distinctes dans ce réseau convient aussi.
 
@@ -578,13 +573,8 @@ Toute autre série de cinq adresses libres et distinctes dans ce réseau convien
 
 Les huit bits du dernier octet donnent 256 combinaisons, de 0 à 255. Deux valeurs ont un usage particulier.
 
-| Utilisation sur le LAN du DR8 | Nombre d’adresses |
-|---|---:|
-| Réseau 210.119.73.0 | 1 |
-| Diffusion 210.119.73.255 | 1 |
-| Éoliennes E1 à E5 | 5 |
-| Serveur | 1 |
-| Routeur, côté LAN | 1 |
+- **Adresses réservées** — Une pour le réseau (210.119.73.0) et une pour la diffusion (210.119.73.255).
+- **Adresses des équipements** — Cinq pour les éoliennes E1 à E5, une pour le serveur et une pour le routeur côté LAN.
 
 Le commutateur n’a pas d’adresse de gestion indiquée. L’interface WAN n’utilise pas d’adresse de ce sous-réseau.
 
@@ -608,10 +598,14 @@ Le site dispose de **247 adresses supplémentaires**.
 
 On associe à chaque bit son poids.
 
-| Rang | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Poids | 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1 |
-| Bit reçu | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 1 |
+$$
+\begin{array}{l|rrrrrrrr}
+\text{Rang} & 7 & 6 & 5 & 4 & 3 & 2 & 1 & 0 \\
+\hline
+\text{Poids} & 128 & 64 & 32 & 16 & 8 & 4 & 2 & 1 \\
+\text{Bit reçu} & 0 & 1 & 1 & 0 & 1 & 0 & 0 & 1
+\end{array}
+$$
 
 Dans l’octet 01101001, les bits de rangs 6, 5, 3 et 0 sont à 1.
 
@@ -675,11 +669,9 @@ On étudie **une seule éolienne et sa fondation**. Son poids détermine la pres
 
 Le DTS1 donne les masses en tonnes. On convertit aussi en kg en prévision du calcul du poids.
 
-| Composant | Masse unitaire | Quantité | Masse totale en kg |
-|---|---:|---:|---:|
-| Pale | 8,3 t | 3 | 24 900 |
-| Nacelle | 72 t | 1 | 72 000 |
-| Mât | 210 t | 1 | 210 000 |
+- **Pales** — Trois pales de 8,3 t chacune, soit 24 900 kg au total.
+- **Nacelle** — Une nacelle de 72 t, soit 72 000 kg.
+- **Mât** — Un mât de 210 t, soit 210 000 kg.
 
 Hors fondation, on obtient
 
@@ -704,11 +696,9 @@ On retient donc **306 900 kg** pour l’ensemble des composants indiqués.
 
 On lit la coupe du DTS2 de haut en bas.
 
-| Repère | Solide | Diamètre des bases | Hauteur |
-|---|---|---|---:|
-| $V_1$ | Cylindre supérieur | 4,50 m | 1,20 m |
-| $V_2$ | Tronc de cône | 4,50 m et 18,50 m | 0,80 m |
-| $V_3$ | Cylindre inférieur | 18,50 m | 1,20 m |
+- **Cylindre supérieur** ($V_1$) — Diamètre de 4,50 m et hauteur de 1,20 m.
+- **Tronc de cône** ($V_2$) — Diamètres des bases de 4,50 m et 18,50 m. Hauteur de 0,80 m.
+- **Cylindre inférieur** ($V_3$) — Diamètre de 18,50 m et hauteur de 1,20 m.
 
 Après division des diamètres par deux, le petit rayon $r$ vaut 2,25 m et le grand rayon $R$ vaut 9,25 m. On note $H$ la hauteur commune aux deux cylindres et $h$ celle du tronc de cône.
 
@@ -920,10 +910,8 @@ Au poinçonnement, la limite de 0,15 MPa obtenue en QA.6 est environ 2,7 fois la
 
 **Une piste consiste à conserver le diamètre de la base et à étudier une réduction de l’épaisseur de béton.**
 
-| Effet de l’allègement | Conséquence à surface d’appui inchangée |
-|---|---|
-| Charge verticale moindre | La pression au contact diminue, ce qui favorise la tenue au poinçonnement. |
-| Effort normal moindre | La résistance par frottement diminue aussi, ce qui réduit la marge au glissement. |
+- **Charge verticale moindre** — À surface d’appui inchangée, la pression au contact diminue, ce qui favorise la tenue au poinçonnement.
+- **Effort normal moindre** — La résistance par frottement diminue aussi, ce qui réduit la marge au glissement.
 
 On économise du béton et les ressources nécessaires à sa fabrication. Il faut recalculer le poids de la variante et refaire les deux vérifications. L’étude ne traite pas le basculement.
 
@@ -999,18 +987,22 @@ L_P(516) &= 102+10\log_{10}\!\left(\frac{1}{4\pi\times516^2}\right) \\
 \end{aligned}
 $$
 
-| Distance à la source (m) | Niveau d’une éolienne en dB(A) |
-|---:|---:|
-| 1 | 91 |
-| 2 | 85 |
-| 4 | 79 |
-| 8 | 73 |
-| 16 | 67 |
-| 32 | 61 |
-| 64 | 55 |
-| 128 | 49 |
-| 256 | 43 |
-| 516 | 37 |
+$$
+\begin{array}{r|r}
+\text{Distance (m)} & \text{Niveau (dB(A))} \\
+\hline
+1 & 91 \\
+2 & 85 \\
+4 & 79 \\
+8 & 73 \\
+16 & 67 \\
+32 & 61 \\
+64 & 55 \\
+128 & 49 \\
+256 & 43 \\
+516 & 37
+\end{array}
+$$
 
 **Pour une machine**, on passe sous le seuil de 45 dB(A) entre 128 et 256 m. Chaque habitation se trouve à 500 m du pied au minimum. La distance minimale à la source est donc d’environ 507,9 m. À cette distance, la formule de QC.2 donne environ **36,9 dB(A)**.
 
@@ -1052,12 +1044,10 @@ $$
 
 On complète les bilans du DRS2 en dB(A).
 
-| Vent (m/s) | Calcul de jour | Émergence de jour | Calcul de nuit | Émergence de nuit |
-|---:|---:|---:|---:|---:|
-| 3 | 44,3 − 43,4 | **0,9** | 43,2 − 42,4 | **0,8** |
-| 5 | 46,8 − 44,5 | **2,3** | 43,5 − 41,7 | **1,8** |
-| 7 | 49,1 − 47,9 | **1,2** | 46,8 − 45,7 | **1,1** |
-| 9 | 52,2 − 51,4 | **0,8** | 47,6 − 47,1 | **0,5** |
+- **3 m/s** — De jour, 44,3 − 43,4 donne **0,9**. De nuit, 43,2 − 42,4 donne **0,8**.
+- **5 m/s** — De jour, 46,8 − 44,5 donne **2,3**. De nuit, 43,5 − 41,7 donne **1,8**.
+- **7 m/s** — De jour, 49,1 − 47,9 donne **1,2**. De nuit, 46,8 − 45,7 donne **1,1**.
+- **9 m/s** — De jour, 52,2 − 51,4 donne **0,8**. De nuit, 47,6 − 47,1 donne **0,5**.
 
 Les cases à remplir sont celles de 5 et 7 m/s le jour, puis de 3 et 7 m/s la nuit.
 
@@ -1067,7 +1057,7 @@ Les cases à remplir sont celles de 5 et 7 m/s le jour, puis de 3 et 7 m/s la nu
 
 #### Solution
 
-Les deux émergences maximales sont mesurées à 5 m/s.
+Les deux émergences maximales sont obtenues pour un vent de 5 m/s. Elles sont calculées à partir des niveaux ambiants et résiduels mesurés.
 
 - **De jour, de 7 h à 22 h**, le maximum de 2,3 dB(A) est inférieur à la limite de 5 dB(A).
 - **De nuit, de 22 h à 7 h**, le maximum de 1,8 dB(A) est inférieur à la limite de 3 dB(A).

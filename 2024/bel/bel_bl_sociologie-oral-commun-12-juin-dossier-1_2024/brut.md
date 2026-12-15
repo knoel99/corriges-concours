@@ -4,12 +4,14 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**L’énoncé du dossier 1 manque.** Le calendrier de l’ENS recense quatre dossiers de sociologie le 12 juin 2024. L’entrée « Sociologie 1 » renvoie au fichier `bl_sujets_oraux_sociologie_1_12062024.pdf`. La notice disponible signale une erreur HTTP 404 pour ce fichier.
+**Agriculteurs et agricultrices.** Cet intitulé est identifié par recoupement du calendrier de l’ENS, des couvertures des dix autres dossiers et de la liste du rapport du jury. Le calendrier rattache le dossier 1 du 12 juin 2024 à un PDF signalé comme inaccessible dans la notice locale. [Calendrier de la session](https://www.ens.psl.eu/sujets-des-epreuves-orales-du-concours-bl-session-2024) · [Rapport du jury, p. 4–5](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf#page=4)
 
-La notice ne reproduit ni les consignes ni les documents d’enquête. Le numéro du dossier ne permet d’identifier ni le phénomène social à étudier ni les populations concernées.
+Le jury indique que chaque dossier réunit six documents statistiques et un extrait de recherche. Les consignes exactes, les pièces et les populations étudiées restent à vérifier sur le dossier original. [Rapport du jury, p. 2](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf#page=2)
 
 ## Bilan
 
-**Aucune conclusion sociologique ne peut être déduite de cette notice.** La rédaction de l’exposé nécessite l’intitulé original et l’ensemble des documents du dossier 1, avec leurs sources et leurs notes de lecture.
+**La rédaction de l’exposé reste suspendue à la consultation du dossier.** Elle nécessite les documents, leurs sources et leurs éventuelles notes de lecture pour établir les constats et construire une réponse étayée.

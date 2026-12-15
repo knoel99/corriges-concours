@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comporte 38 questions en quatre parties (4 heures, calculatrice autorisée). Une famille de séries entières permet d’exprimer les nombres de Fubini, qui dénombrent les partitions ordonnées. L’étude de ces nombres conduit à un équivalent par comparaison série-intégrale, puis à la construction d’une base orthonormée de polynômes. On note $L=\ln 2$.
@@ -80,7 +82,9 @@ Il y en a donc **$1+6+6=13$**.
 ### Q8
 #### Solution
 
-Posons $u_0=1$. Si le premier bloc contient $k$ éléments, on peut le choisir de $\binom nk$ façons, puis ordonner une partition des $n-k$ éléments restants de $u_{n-k}$ façons. Chaque partition ordonnée est obtenue une seule fois. Ainsi, pour $n\ge 1$,
+Posons $u_0=1$. Si le premier bloc contient $k$ éléments, on peut le choisir de $\binom nk$ façons.
+
+En renumérotant les éléments restants de $1$ à $n-k$, on voit qu’il y a $u_{n-k}$ partitions ordonnées du complémentaire. Chaque partition ordonnée est obtenue une seule fois. Ainsi, pour $n\ge 1$,
 
 $$\boxed{u_n=\sum_{k=1}^n\binom nk u_{n-k}}$$
 
@@ -136,7 +140,7 @@ Pour $n\ge 1$, le terme en $k=0$ est nul ; pour $n=0$, on lit $k^0=1$ aussi en $
 ### Q14
 #### Solution
 
-La loi géométrique est ici celle du rang du premier succès. On a **$X(\Omega)=\mathbb N^*$** et, pour $k\ge 1$, il faut $k-1$ échecs puis un succès, d’où
+Par définition de la loi géométrique de paramètre $p$, on a **$X(\Omega)=\mathbb N^*$** et $\mathbb P(X=k)=p(1-p)^{k-1}$ pour $k\ge 1$. En prenant $p=1/2$, on obtient
 
 $$\boxed{\mathbb P(X=k)=2^{-k}}$$
 
@@ -160,7 +164,16 @@ $$\boxed{\mathbb P(X\ge a)=2^{-\lfloor a\rfloor}}$$
 Pour $t>0$,
 $$g'_n(t)=t^{n-1}e^{-Lt}(n-Lt).$$
 
-La fonction, continue en $0$, est croissante jusqu’à $t_n=n/L$ puis décroissante sur $[t_n,+\infty[$. Son maximum est donc atteint en $t_n$ et vaut
+Posons $t_n=n/L$. Le signe de la dérivée est celui de $n-Lt$. La fonction est continue sur $[0,+\infty[$ et $g_n(0)=0$. Par croissance comparée, elle tend vers zéro en $+\infty$. On obtient le tableau de variations suivant.
+
+$$\begin{array}{c|ccccc}
+t & 0 && t_n && +\infty\\
+\hline
+g'_n(t) && + & 0 & - &\\
+g_n(t) & 0 & \nearrow & g_n(t_n) & \searrow & 0
+\end{array}$$
+
+Le maximum est atteint en $t_n$ et vaut
 
 $$\boxed{M_n=\left(\frac{n}{eL}\right)^n}$$
 
@@ -188,20 +201,29 @@ $$\boxed{F_n\ge \frac12\left(\frac{n}{e\ln 2}\right)^n}$$
 ### Q20
 #### Solution
 
-Posons $I_n=\int_0^\infty g_n(t)\,dt$. L’intégrande est continue en $0$ et, comme $t^ne^{-Lt/2}\to 0$ en $+\infty$, elle est majorée, pour $t$ assez grand, par $e^{-Lt/2}$. **L’intégrale converge** pour tout $n\ge 0$.
+La fonction $g_n$ est positive et continue sur $[0,+\infty[$. Par croissance comparée, $t^ne^{-Lt/2}\to 0$ en $+\infty$.
+
+Ainsi, pour $t$ assez grand, $g_n(t)\le e^{-Lt/2}$ et cette exponentielle est intégrable sur $[0,+\infty[$. **L’intégrale $I_n=\int_0^\infty g_n(t)\,dt$ converge** pour tout $n\ge 0$.
 
 Sur $[0,A]$, une intégration par parties donne
 $$\int_0^A t^{n+1}e^{-Lt}\,dt
 =\left[-\frac{t^{n+1}e^{-Lt}}{L}\right]_0^A+\frac{n+1}{L}\int_0^A t^ne^{-Lt}\,dt.$$
 
-Le terme de bord tend vers $0$ lorsque $A\to+\infty$. Par conséquent,
+Le crochet est nul à la borne $0$. À la borne $A$, il tend vers $0$ par croissance comparée. Par conséquent,
 
 $$\boxed{I_{n+1}=\frac{n+1}{L}I_n}$$
 
 ### Q21
 #### Solution
 
-L’intégration de $e^{-Lt}$ donne $I_0=1/L$. En itérant la relation de Q20, on obtient pour tout $n\in\mathbb N$,
+Pour $A>0$, on calcule
+$$\begin{aligned}
+\int_0^A e^{-Lt}\,dt
+&=\left[-\frac{e^{-Lt}}{L}\right]_0^A\\
+&=\frac{1-e^{-LA}}{L}.
+\end{aligned}$$
+
+En faisant tendre $A$ vers $+\infty$, on obtient $I_0=1/L$. En itérant la relation de Q20, on trouve pour tout $n\in\mathbb N$,
 
 $$\boxed{\int_0^\infty g_n(t)\,dt=\frac{n!}{L^{n+1}}}$$
 

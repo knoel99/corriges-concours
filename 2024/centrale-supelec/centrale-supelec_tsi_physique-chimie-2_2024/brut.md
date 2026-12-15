@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures, calculatrice autorisée. Ses 35 questions se répartissent en trois parties indépendantes : hydraulique de la vidange et du captage d’eau de mer (Q1–Q12), dosage du dioxygène dissous par la méthode de Winkler (Q13–Q23), diffusion thermique et puissance de chauffage d’un aquarium (Q24–Q35).
@@ -61,11 +63,9 @@ Cette valeur est très supérieure à $4\,000$ : **le régime est turbulent**.
 ### Q5
 #### Solution
 
-La rugosité relative vaut $\varepsilon=k/D=0{,}0060$. Sur le diagramme de Moody, on prend la verticale d’abscisse $\mathrm{Re}\simeq 7{,}1\times10^4$, on cherche son intersection avec la courbe de rugosité relative $0{,}006$, puis on reporte l’intersection sur l’axe de gauche. La valeur approchée du coefficient de Darcy correspondant à ce point est
+La rugosité relative vaut $\varepsilon=k/D=0{,}0060$. Sur le diagramme de Moody de la figure 7, on prend la verticale d’abscisse $\mathrm{Re}\simeq 7{,}1\times10^4$, on cherche son intersection avec la courbe de rugosité relative $0{,}006$, puis on reporte l’intersection sur l’axe de gauche. On lit pour le coefficient de Darcy
 
 $$\boxed{\lambda\simeq 0{,}033}.$$
-
-Les courbes elles-mêmes ne sont pas restituées dans l’extraction ; une lecture plus précise de la figure 7 n’est pas justifiée.
 
 ### Q6
 #### Solution
@@ -173,7 +173,7 @@ Dans l’hydroxyde neutre, chaque groupe hydroxyde porte la charge $-1$ ; le man
 ### Q16
 #### Solution
 
-On suit la frontière $\mathrm{O_2/H_2O}$, où eau et dioxygène peuvent coexister. Du côté suffisamment acide, elle passe dans le domaine C ; à pH plus élevé, elle passe dans le domaine B. Les formes thermodynamiquement stables dans l’eau oxygénée sont donc, **selon le pH, $\mathrm{Mn^{2+}(aq)}$ ou $\mathrm{Mn(OH)_3(s)}$**. En particulier, en milieu fortement basique, le dioxygène peut oxyder $\mathrm{Mn(OH)_2}$.
+On suit la frontière $\mathrm{O_2/H_2O}$, où eau et dioxygène peuvent coexister. Sur la figure 2, elle passe du domaine C au domaine B vers $\mathrm{pH}\simeq 6$. Les formes thermodynamiquement stables dans l’eau oxygénée sont donc **$\mathrm{Mn^{2+}(aq)}$ en dessous de ce pH et $\mathrm{Mn(OH)_3(s)}$ au-dessus**. En particulier, en milieu fortement basique, le dioxygène peut oxyder $\mathrm{Mn(OH)_2}$.
 
 ### II.B — Dosage du dioxygène dissous dans l’eau par la méthode de Winkler
 
@@ -236,7 +236,7 @@ $$\boxed{\frac{n(\mathrm{O_2})}{m_{\mathrm{eau}}}\simeq 2{,}1\times10^2\,\mu\mat
 ### Q23
 #### Solution
 
-La valeur obtenue, de l’ordre de quelques centaines de micromoles par kilogramme, est compatible avec une eau de surface oxygénée. Elle vaut environ **2,3 fois le seuil de $90\,\mu\mathrm{mol\,kg^{-1}}$** : l’échantillon ne se trouve pas en situation de manque de dioxygène au sens du critère donné. Pour une comparaison régionale, il faudrait repérer la teinte correspondant à environ $208\,\mu\mathrm{mol\,kg^{-1}}$ sur la figure 3 ; ni ses couleurs ni son échelle chiffrée ne sont restituées dans l’extrait.
+Sur la figure 3, la valeur obtenue, environ $208\,\mu\mathrm{mol\,kg^{-1}}$, correspond aux teintes vertes proches des contours de $200$ à $225\,\mu\mathrm{mol\,kg^{-1}}$, fréquentes dans les eaux de surface intertropicales. Elle vaut environ **2,3 fois le seuil de $90\,\mu\mathrm{mol\,kg^{-1}}$**. L’échantillon est suffisamment oxygéné au regard de ce critère.
 
 ## Partie III — Déperditions thermiques à travers les parois de l’aquarium
 
@@ -276,9 +276,9 @@ C’est un ordre de grandeur : le régime stationnaire est une limite asymptotiq
 ### Q27
 #### Solution
 
-En régime stationnaire, $\mathrm d^2T/\mathrm dx^2=0$. Le profil est affine ; les deux températures de surface imposées déterminent ses coefficients :
+En régime stationnaire, $\mathrm d^2T/\mathrm dx^2=0$. Le profil est affine. Les deux températures de surface imposées donnent, pour $0\leq x\leq e_v$,
 
-$$\boxed{T(x)=T_{e,i}+(T_a-T_{e,i})\frac{x}{e_v}\qquad (0\leq x\leq e_v)}.$$
+$$\boxed{T(x)=T_{e,i}+(T_a-T_{e,i})\frac{x}{e_v}}.$$
 
 Le gradient vaut $-6{,}0\times10^2\,\mathrm{K\,m^{-1}}$.
 

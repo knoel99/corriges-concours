@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve **Couverture minimale d’un graphe**, commune aux filières MP et MPI, dure quatre heures, sans calculatrice. Ses 37 questions portent sur la recherche d’un ensemble de sommets rencontrant chaque arête. Après les premières bornes et la résolution exacte sur les arbres, le sujet étudie les approximations, la décision à paramètre fixé et deux réductions de la taille de l’instance.
@@ -92,7 +94,7 @@ $$
 
 ## Partie II
 
-Dans cette partie, on parcourt un ensemble de voisins en temps proportionnel à son cardinal, à un coût fixe près. On peut représenter les ensembles du sujet avec une liste de leurs éléments pour permettre ce parcours.
+Dans cette partie, on parcourt un ensemble de voisins en temps proportionnel à son cardinal, à un coût fixe près. On peut chaîner les entrées d’une structure d’ensemble à accès constant. Chaque entrée donne directement accès à son maillon dans une liste doublement chaînée, ce qui permet de le retirer en temps constant.
 
 ### Q6
 
@@ -386,7 +388,11 @@ $$
 
 #### Solution
 
-**V.1.** Calculons le noyau $(G',k')$ et posons $n'=|V(G')|$. Lorsque le seuil $f(k)$ se calcule en temps polynomial, **rejeter dès que $n'>f(k)$** est licite par contraposition de la condition (ii). Si ce test ne rejette pas l’instance, appliquer IV.1 à la sortie, équivalente à l’entrée par (i). Après traitement direct des budgets négatifs et des graphes d’au plus un sommet, (iii) donne
+**V.1.** Répondons d’abord NON si $k<0$ et OUI si $k\ge n$. Il reste le cas $0\le k<n$.
+
+Calculons le noyau $(G',k')$ et posons $n'=|V(G')|$. Si le seuil $f(k)$ se calcule en temps polynomial en $k$, **rejeter dès que $n'>f(k)$** coûte alors un temps polynomial en $n$ et est licite par contraposition de la condition (ii).
+
+Si ce test ne rejette pas l’instance, appliquer IV.1 à la sortie, équivalente à l’entrée par (i). Après traitement direct des budgets résiduels négatifs et des graphes d’au plus un sommet, (iii) donne
 
 $$
 (n')^{k'+2}\le f(k)^{k+2}

@@ -4,14 +4,16 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Les deux exercices sont à présenter dans l’ordre de son choix. Après **90 minutes de préparation**, l’interrogation dure environ **30 minutes**. Pour l’exposé initial sans intervention du jury, la planche recommande 10 à 15 minutes. Un exposé plus court est possible. À 15 minutes, le jury reprend la parole.
 
 - **Exercice 1, Q1 à Q4.** Les deux premières questions s’appuient directement sur la loi exponentielle. La difficulté de Q3 tient à la consigne de majorer une probabilité sans la calculer. En Q4, il faut retrouver un événement portant sur $X$ à partir d’une inégalité de degré quatre.
-- **Exercice 2, Q5 à Q9.** Les questions (1a) et (1b) étudient le rôle du centrage dans la formule d’une pente. Les questions (2a) à (2c), indépendantes des précédentes, font intervenir les sommes géométriques complexes et les symétries du cercle.
+- **Exercice 2.** Les questions (1a) et (1b) étudient le rôle du centrage dans la formule d’une pente. Les questions (2a) à (2c), indépendantes des précédentes, font intervenir les sommes géométriques complexes et les symétries du cercle.
 
-On peut réserver 40 minutes par exercice et les 10 dernières minutes à la préparation de l’exposé. Si Q6 résiste, passer directement à Q7 et revenir ensuite à Q6.
+On peut réserver 40 minutes par exercice et les 10 dernières minutes à la préparation de l’exposé. Dans l’exercice 2, si la question (1b) résiste, passer directement à la question (2a) et revenir ensuite à la question (1b).
 
 ## Exercice 1 — Loi exponentielle
 
@@ -30,7 +32,9 @@ Son espérance vaut $1/\lambda$ et sa variance vaut $1/\lambda^2$.
 
 #### Solution
 
-Notons $A=\{5<X\le 7\}$ et $B=\{X>1\}$. Puisque $A$ est inclus dans $B$, leur intersection est $A$. La probabilité de $B$ vaut $e^{-\lambda}$ et elle est strictement positive. Par définition,
+Notons $A=\{5<X\le 7\}$ et $B=\{X>1\}$. Puisque $A$ est inclus dans $B$, leur intersection est $A$.
+
+La probabilité de $B$ vaut $e^{-\lambda}$ et elle est strictement positive. Par définition,
 
 $$\mathbb P(A\mid B)=\frac{\mathbb P(A)}{\mathbb P(B)}.$$
 
@@ -140,7 +144,7 @@ $$D=n\sum_k(x_k-\bar x)^2.$$
 
 Il est donc strictement positif dès que deux abscisses sont différentes. Le sujet exclut le cas où toutes les abscisses coïncident.
 
-### Q5
+### Q1a
 > [!INDICATION]
 > Repérer les deux termes qui disparaissent lorsque la somme des abscisses s’annule.
 
@@ -149,7 +153,7 @@ Il est donc strictement positif dès que deux abscisses sont différentes. Le su
 
 #### Solution
 
-**(1a)** L’hypothèse $\sum_k x_k=0$ simplifie à la fois le numérateur et le dénominateur. Après division par $n$, on a
+L’hypothèse $\sum_k x_k=0$ simplifie à la fois le numérateur et le dénominateur. Après division par $n$, on a
 
 $$a=\frac{\sum_k x_k y_k}{\sum_k x_k^2}.$$
 
@@ -174,7 +178,7 @@ $$\boxed{a\in[1,2]}.$$
 > [!METHODE]
 > Lorsque la somme des abscisses est nulle, la pente est une moyenne des rapports $y_k/x_k$ pondérée par les $x_k^2$. On ne retient que les indices d’abscisse non nulle, les autres ne contribuant à aucune des deux sommes.
 
-### Q6
+### Q1b
 > [!INDICATION]
 > Avec deux points d’abscisses distinctes, comparer la pente de la droite qui les joint aux pentes des droites qui les relient à l’origine.
 
@@ -183,7 +187,7 @@ $$\boxed{a\in[1,2]}.$$
 
 #### Solution
 
-**(1b)** Pour l’abscisse 1, les ordonnées permises forment l’intervalle $[1,2]$. Pour l’abscisse 2, elles forment $[2,4]$. On peut donc donner aux deux points la même ordonnée 2. La droite qui joint $(1,2)$ à $(2,2)$ est horizontale.
+Pour l’abscisse 1, les ordonnées permises forment l’intervalle $[1,2]$. Pour l’abscisse 2, elles forment $[2,4]$. On peut donc donner aux deux points la même ordonnée 2. La droite qui joint $(1,2)$ à $(2,2)$ est horizontale.
 
 Vérifions la construction dans la formule du sujet pour **tout** $n\ge 2$. Prenons $n-1$ fois le point $(1,2)$ et une fois le point $(2,2)$. La somme des abscisses vaut $n+1$, donc elles ne sont pas centrées. La somme de leurs carrés vaut $n+3$, ce qui donne
 
@@ -195,13 +199,13 @@ $$\boxed{a=0}.$$
 
 **La pente peut donc sortir de l’intervalle $[1,2]$ lorsque les abscisses ne sont plus centrées.**
 
-### Q7
+### Q2a
 > [!INDICATION]
 > Multiplier la somme par la raison, puis écrire les deux sommes l’une sous l’autre en faisant correspondre les mêmes puissances.
 
 #### Solution
 
-**(2a)** Soit $z$ un complexe différent de 1. La somme géométrique commence ici à la puissance 1. Posons
+Soit $z$ un complexe différent de 1. La somme géométrique commence ici à la puissance 1. Posons
 
 $$S=z+z^2+\cdots+z^n.$$
 
@@ -217,22 +221,24 @@ Puisque $z-1$ est non nul, on peut diviser et conclure
 
 $$\boxed{\sum_{k=1}^{n}z^k=\frac{z^{n+1}-z}{z-1}}.$$
 
-### Q8
+### Q2b
 > [!INDICATION]
 > Réunir le cosinus et le sinus d’un même angle dans un nombre complexe. Comment cet angle évolue-t-il quand l’indice augmente de 1 ?
 
 > [!INDICATION]
-> Avant d’appliquer Q7, vérifier que la raison choisie est différente de 1, puis calculer sa puissance $n$-ième.
+> Avant d’appliquer Q2a, vérifier que la raison choisie est différente de 1, puis calculer sa puissance $n$-ième.
 
 #### Solution
 
-**(2b)** Les coordonnées sont le cosinus et le sinus de l’angle $2k\pi/n$. La formule d’Euler donne
+Les coordonnées sont le cosinus et le sinus de l’angle $2k\pi/n$. La formule d’Euler donne
 
 $$x_k+i y_k=e^{2i k\pi/n}.$$
 
-Posons $\omega=e^{2i\pi/n}$. Le membre de droite est $\omega^k$. Comme $n\ge 2$, l’angle $2\pi/n$ est strictement compris entre 0 et $2\pi$. Ainsi $\omega\ne 1$. À la puissance $n$, on retrouve un tour complet, donc $\omega^n=1$.
+Posons $\omega=e^{2i\pi/n}$. Le membre de droite est $\omega^k$.
 
-La formule de Q7 donne alors
+Comme $n\ge 2$, l’angle $2\pi/n$ est strictement compris entre 0 et $2\pi$. Ainsi $\omega\ne 1$. À la puissance $n$, on retrouve un tour complet, donc $\omega^n=1$.
+
+La formule de Q2a donne alors
 
 $$\sum_k\omega^k=\frac{\omega(\omega^n-1)}{\omega-1}.$$
 
@@ -240,22 +246,22 @@ Cette somme est nulle. La partie réelle d’une somme est la somme des parties 
 
 $$\boxed{\sum_k x_k=0}.$$
 
-### Q9
+### Q2c
 > [!INDICATION]
-> Revenir à la formule de la pente et utiliser Q8. Quelle somme reste-t-il à étudier au numérateur ?
+> Revenir à la formule de la pente et utiliser Q2b. Quelle somme reste-t-il à étudier au numérateur ?
 
 > [!INDICATION]
 > Sur le cercle unité, chercher l’indice du symétrique d’un point par rapport à l’axe des abscisses. Examiner séparément les points qui se trouvent sur cet axe.
 
 #### Solution
 
-**(2c)** Par Q8, la pente s’écrit de nouveau
+Par Q2b, la pente s’écrit de nouveau
 
 $$a=\frac{\sum_k x_k y_k}{\sum_k x_k^2}.$$
 
 Le point d’indice $n$ a pour coordonnées $(1,0)$. Son abscisse garantit que le dénominateur est strictement positif. Son ordonnée annule sa contribution au numérateur.
 
-Pour chaque indice $k$ de 1 à $n-1$, les angles d’indices $k$ et $n-k$ ont pour somme $2\pi$. Ils ont le même cosinus et des sinus opposés. Par conséquent,
+Pour les indices de 1 à $n-1$, considérons les angles d’indices $k$ et $n-k$. Leur somme vaut $2\pi$. Ils ont le même cosinus et des sinus opposés. Par conséquent,
 
 $$x_{n-k}y_{n-k}=-x_k y_k.$$
 
@@ -266,10 +272,10 @@ Le numérateur est nul et le dénominateur strictement positif. Finalement,
 $$\boxed{a=0}.$$
 
 > [!PIEGE]
-> La formule de l’angle double permet aussi d’écrire $2x_k y_k=\sin(4k\pi/n)$. Pour sommer à l’aide de Q7, la raison serait alors $\omega^2$. Elle vaut 1 lorsque $n=2$, cas à traiter séparément avec cette méthode.
+> La formule de l’angle double permet aussi d’écrire $2x_k y_k=\sin(4k\pi/n)$. Pour sommer à l’aide de Q2a, la raison serait alors $\omega^2$. Elle vaut 1 lorsque $n=2$, cas à traiter séparément avec cette méthode.
 
 ## Bilan
 
 - **Probabilités.** Avant de calculer, chercher une inclusion d’événements comme en Q1 et Q3. Pour inverser une transformation comme en Q4, préciser sur quel intervalle la variable prend ses valeurs.
-- **Régression.** Le centrage simplifie la pente en Q5. Soustraire la moyenne des abscisses en Q6 modifierait les encadrements imposés aux ordonnées.
+- **Régression.** Le centrage simplifie la pente en Q1a. Soustraire la moyenne des abscisses en Q1b modifierait les encadrements imposés aux ordonnées.
 - **Trigonométrie.** Lorsque les angles sont régulièrement espacés, penser aux sommes géométriques complexes. Pour une somme de produits, chercher une symétrie qui change leur signe.

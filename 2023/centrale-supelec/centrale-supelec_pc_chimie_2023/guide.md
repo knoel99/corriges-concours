@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Synthèses chimiques au laboratoire et dans l’industrie » dure quatre heures, calculatrice autorisée. Ses **58 questions** se répartissent en deux parties indépendantes.
@@ -139,15 +141,17 @@ Sous la **courbe d’ébullition** (courbe inférieure), il existe une seule pha
 À 70 % d’eau en masse, la verticale de la figure 2 coupe la courbe de rosée vers **94 °C** puis celle d’ébullition vers **24 °C**. À puissance extraite constante, la condensation libère de la chaleur et ralentit le refroidissement entre les deux ruptures de pente.
 
 ```text
-T
-↑   \  vapeur
-│    \
-94 ── ●
-│       ╲___   liquide + vapeur
-│           ╲___
-24 ─────────────●
-│                \  liquide
-└──────────────────────→ temps
+T (°C)
+   ↑   ╲
+   │    ╲   vapeur
+94 ┤·····●
+   │       ╲
+   │         ╲   liquide + vapeur
+   │           ╲
+24 ┤·············●
+   │              ╲
+   │               ╲   liquide
+   └─────────────────────→ temps
 ```
 
 Pour deux constituants indépendants et deux phases, la variance vaut $2+2-2$ avant fixation de la pression. **Il reste un degré de liberté à pression imposée.** La température fixe alors les deux compositions. Le titre global détermine les proportions des phases. La condensation s’étend sur un intervalle de température, sans palier.
@@ -161,7 +165,7 @@ Pour deux constituants indépendants et deux phases, la variance vaut $2+2-2$ av
 > Ajouter progressivement de l’ammoniac à l’eau revient à se déplacer sur une horizontale. De quel côté part-on et quelle courbe rencontre-t-on en premier ?
 
 > [!INDICATION]
-> Écrire le titre en eau comme un rapport de masses. Refaire mentalement la lecture sur une horizontale de température plus élevée.
+> Écrire le titre en eau comme un rapport de masses. Sur une horizontale de température plus élevée, comparer la composition du liquide et celle de la vapeur.
 
 #### Solution
 
@@ -171,7 +175,7 @@ $$m_{\mathrm{NH_3,max}}=m_{\mathrm{eau}}\frac{1-w_\ell}{w_\ell}$$
 
 $$\boxed{m_{\mathrm{NH_3,max}}\simeq4{,}7\times10^2\ \mathrm{g}}$$
 
-Quand la température s’élève à pression fixée, la limite de saturation se déplace vers les titres en eau plus élevés. La solubilité de l’ammoniac diminue. Ce comportement traduit une **dissolution exothermique**.
+Sur la figure 2, entre 20 et 40 °C, la fraction massique d’ammoniac dans le liquide saturé passe d’environ 32 % à 21 %, alors que sa fraction molaire dans la vapeur varie peu, de 0,96 à 0,93 environ. Sa pression partielle reste donc proche de 1 bar. Dans un modèle de dissolution où l’activité de l’ammoniac dissous est proportionnelle à sa fraction molaire, la constante de dissolution est proportionnelle au rapport des fractions molaires liquide et vapeur à pression totale fixée. Ce rapport passe d’environ 0,35 à 0,24. Sa diminution confirme, dans ce modèle, le caractère **exothermique** de la dissolution.
 
 > [!METHODE]
 > Une vérification numérique consiste à reformer le titre avec la masse trouvée. Sur environ 1 470 g de solution, 1 000 g d’eau représentent bien 68 %. La lecture voisine de 32 % pour l’ammoniac se rapporte à la solution entière.
@@ -194,7 +198,13 @@ $$\ln\frac{P_{\mathrm{NH_3}}^\ast(T)}{P_0}=\frac{\Delta_{\mathrm{vap}}H^\circ}{R
 
 $$P_{\mathrm{NH_3}}^\ast(398\,\mathrm{K})\simeq58\ \mathrm{bar}$$
 
-En inversant cette relation, on estime que l’ammoniac pur bout vers 411 K sous 70 bar, au-dessus de 125 °C. Pour l’eau, $P_{\mathrm{H_2O}}^\ast(398\,\mathrm{K})<70\ \mathrm{bar}$ puisque, sous 70 bar, elle bout à 285 °C. En assimilant en outre le liquide à une solution idéale, sa pression de bulle est
+En inversant cette relation, on estime que l’ammoniac pur bout vers 411 K sous 70 bar, au-dessus de 125 °C. Pour l’eau, $P_{\mathrm{H_2O}}^\ast(398\,\mathrm{K})<70\ \mathrm{bar}$ puisque, sous 70 bar, elle bout à 285 °C.
+
+On suppose en outre le liquide idéal. Pour chaque constituant $i$, on prend pour référence le corps pur à l’équilibre liquide-vapeur à la température $T$. Par rapport à ce potentiel chimique commun, les écarts sont $RT\ln x_i$ dans le liquide et $RT\ln(p_i/P_i^\ast)$ dans la vapeur, en négligeant l’effet de la pression sur le liquide. L’équilibre à l’apparition de la première bulle donne
+
+$$p_i=x_iP_i^\ast$$
+
+La somme des deux pressions partielles est
 
 $$P_{\mathrm{bulle}}=x_{\mathrm{NH_3}}P_{\mathrm{NH_3}}^\ast+(1-x_{\mathrm{NH_3}})P_{\mathrm{H_2O}}^\ast$$
 
@@ -320,13 +330,21 @@ Le premier montage mesure la disparition de gaz à température fixée. Les titr
 
 #### Solution
 
-On note $\mathrm{R}$ le groupe $\mathrm{HOCH_2CH_2{-}}$. Le doublet libre de l’azote attaque le carbone électrophile du dioxyde de carbone. Un doublet $\pi$ se déplace vers un oxygène.
+On note $\mathrm{R}$ le groupe $\mathrm{HOCH_2CH_2{-}}$. Le doublet libre de l’azote attaque le carbone électrophile du dioxyde de carbone. Un doublet $\pi$ se déplace vers un oxygène, qui acquiert un troisième doublet libre. Les flèches courbes partent des doublets indiqués à gauche.
 
-$$\mathrm{RNH_2}+\mathrm{CO_2}\rightleftharpoons\mathrm{RNH_2^{+}{-}COO^{-}}$$
+```text
+R─NH₂:   ↷  C de :O:═C═:O:       π(C═O)  ↷  O de cette liaison
+```
+
+$$\mathrm{RNH_2}+\mathrm{CO_2}\rightleftharpoons\mathrm{RNH_2^{+}{-}C(=O){-}O^{-}}$$
 
 Une seconde molécule d’amine capte un proton de l’azote positif, le doublet de la liaison rompue revenant sur cet azote.
 
-$$\mathrm{RNH_2^{+}{-}COO^{-}}+\mathrm{RNH_2}\rightleftharpoons\mathrm{RNHCOO^-}+\mathrm{RNH_3^+}$$
+```text
+R─NH₂:   ↷  H de R─NH₂⁺─C(═O)─O⁻     σ(N⁺─H)  ↷  N⁺
+```
+
+$$\mathrm{RNH_2^{+}{-}C(=O){-}O^{-}}+\mathrm{RNH_2}\rightleftharpoons\mathrm{RNH{-}C(=O){-}O^-}+\mathrm{RNH_3^+}$$
 
 On obtient **un carbamate et un ammonium pour deux amines consommées**.
 
@@ -503,7 +521,7 @@ $$C_A V_b=h+c$$
 
 $$C_A V_f=h+2c$$
 
-On retrouve $c\simeq0{,}230\ \mathrm{mmol}$ et $h\simeq0{,}520\ \mathrm{mmol}$. La neutralisation de l’hydroxyde seul demanderait donc environ 5,2 mL. Cela explique le premier épaulement de la dérivée, distinct du point à 7,5 mL.
+On retrouve $c\simeq0{,}230\ \mathrm{mmol}$ et $h\simeq0{,}520\ \mathrm{mmol}$. Les 5,2 mL représentent le volume stœchiométrique formel associé à l’hydroxyde résiduel. Ils situent la zone du faible épaulement où coexistent les réactions de protonation. Les deux équivalences exploitables pour doser le carbone restent celles de 7,5 et 9,8 mL.
 
 > [!PIEGE]
 > Les 20 mL d’eau ajoutés au bécher diluent l’échantillon sans modifier les quantités titrées. Le facteur dix provient du rapport entre le volume de solution soumis au gaz et la prise d’essai.
@@ -528,19 +546,23 @@ Après reflux, **S3 reste voisine de S2** et éloignée de S1, notamment dans la
 > Suivre la forme majoritaire du carbone quand le pH devient très inférieur au premier pKa. Dans le cas du carbamate, envisager l’acide carbamique.
 
 > [!INDICATION]
-> Après le dégagement, dresser l’inventaire des espèces présentes afin de savoir si la solution peut être directement réutilisée.
+> Reprendre l’observation faite au reflux en Q20. Après le dégagement, dresser l’inventaire des espèces présentes afin de savoir si la solution peut être directement réutilisée.
 
 #### Solution
 
-**Oui, une acidification suffisante permet de dégager le gaz dans les deux cas.** Après neutralisation de la base libre, à un pH nettement inférieur à 6,2, le carbone minéral se retrouve principalement sous forme de dioxyde de carbone hydraté ou dissous.
+**Oui, une acidification suffisante permet de récupérer le dioxyde de carbone dans les deux cas.** Après neutralisation de la base libre, à un pH nettement inférieur à 6,2, le carbonate est protoné jusqu’à la forme acide. Le bilan en solution s’écrit
 
-$$\mathrm{CO_3^{2-}}+2\,\mathrm{H_3O^+}\longrightarrow\mathrm{CO_2}+3\,\mathrm{H_2O}$$
+$$\mathrm{CO_3^{2-}}+2\,\mathrm{H_3O^+}\longrightarrow\mathrm{CO_2(aq)}+3\,\mathrm{H_2O}$$
 
 Pour l’éthanolamine, la protonation du carbamate conduit à l’acide carbamique, qui se décarboxyle. En excès d’acide, le bilan est
 
-$$\mathrm{RNHCOO^-}+2\,\mathrm{H_3O^+}\longrightarrow\mathrm{RNH_3^+}+\mathrm{CO_2}+2\,\mathrm{H_2O}$$
+$$\mathrm{RNHCOO^-}+2\,\mathrm{H_3O^+}\longrightarrow\mathrm{RNH_3^+}+\mathrm{CO_2(aq)}+2\,\mathrm{H_2O}$$
 
-Cette récupération consomme de l’acide et laisse la base neutralisée. Sa réutilisation exige une régénération supplémentaire.
+Le dioxyde de carbone dissous peut ensuite passer dans la phase gazeuse.
+
+$$\mathrm{CO_2(aq)}\rightleftharpoons\mathrm{CO_2(g)}$$
+
+Le chauffage à reflux facilite ce dégazage tout en condensant la vapeur d’eau. Le gaz peut alors être recueilli. Cette récupération consomme de l’acide et laisse la base neutralisée. Sa réutilisation exige une régénération supplémentaire.
 
 ## I.B.3) Étude d’une unité de capture de dioxyde de carbone sur un site industriel
 
@@ -819,7 +841,7 @@ Dans A et A′, les deux protons font un angle de 60° en valeur absolue. L’é
 | **3** | 3,6 Hz | gauche | **A et A′**, $(1R,2S)$ et $(1S,2R)$ |
 | **4** | 12,4 Hz | anti | **B et B′**, $(1R,2R)$ et $(1S,2S)$ |
 
-La figure 10 est qualitative pour ces produits. Son maximum, voisin de 10 Hz, ne permet pas de lire directement la valeur expérimentale de 12,4 Hz.
+La figure 10 donne environ 2 Hz à 60° et 10 Hz à 180°. Les deux valeurs mesurées s’écartent de ces lectures, et 12,4 Hz dépasse même le maximum de la courbe. L’attribution repose donc sur le classement des couplages, plus faible pour la paire gauche et plus élevé pour la paire anti.
 
 ### Q34
 
@@ -868,14 +890,13 @@ Le THF est un **éther aprotique, donneur de doublet**. Son oxygène peut se coo
 Dans le 2-méthylbut-2-ène, le bore se fixe sur le carbone vinylique portant un hydrogène. On introduit 120 mmol d’alcène pour environ 60,0 mmol de borane. Deux additions donnent deux groupes 3-méthylbutan-2-yle sur le bore, qui conserve une liaison à H.
 
 ```text
-     Me  Me           Me  Me
-      |   |            |   |
- Me──CH──CH────B──────CH──CH──Me
-               |
-               H
+      ╲   ╲             ╱   ╱
+       ●───●─────B─────●───●
+      ╱          │          ╲
+                 H
 ```
 
-Le disiamylborane a pour formule condensée **$\mathrm{HB[CH(CH_3)CH(CH_3)_2]_2}$**. Les deux groupes volumineux gênent une troisième addition du même alcène.
+Les points et les extrémités des segments obliques représentent les carbones de la formule topologique. Le disiamylborane a pour formule condensée **$\mathrm{HB[CH(CH_3)CH(CH_3)_2]_2}$**. Les deux groupes volumineux gênent une troisième addition du même alcène.
 
 > [!METHODE]
 > Dans le groupe sia, partir de la liaison au bore et compter les carbones. On doit retrouver deux groupes de cinq carbones, sans perte d’atomes. Les deux atomes d’hydrogène déjà transférés se trouvent sur les deux carbones initialement les plus substitués.
@@ -889,7 +910,7 @@ Le disiamylborane a pour formule condensée **$\mathrm{HB[CH(CH_3)CH(CH_3)_2]_2}
 
 #### Solution
 
-Le 1-décène offre une double liaison terminale accessible au disiamylborane. Il sert de **piège pour le borane résiduel** dans le prélèvement. En concurrençant le cyclopentène, puis avec le refroidissement à −78 °C, il limite la poursuite de sa consommation entre prélèvement et analyse.
+Le 1-décène offre une double liaison terminale accessible au disiamylborane. Il réalise une **trempe chimique** en consommant le disiamylborane résiduel. L’hydroboration du cyclopentène s’arrête ainsi dans l’échantillon. Le stockage à −78 °C préserve sa composition jusqu’à l’analyse.
 
 > [!PIEGE]
 > La présence d’un composé ajouté en quantité fixe avant une chromatographie peut faire penser à un étalon interne. Le 1-décène est lui-même un substrat de l’hydroboration. Pour le traiter comme un étalon inerte, il faudrait démontrer que sa quantité reste constante.
@@ -912,7 +933,7 @@ $$n_{\mathrm{HB(sia)_2}}\simeq59{,}4\ \mathrm{mmol}$$
 
 On ajoute $3{,}00\times20{,}00$ mmol de cyclopentène, soit 60,0 mmol. Dans un volume total supposé additif de 149,8 mL, les concentrations initiales sont respectivement 0,397 et $0{,}401\ \mathrm{mol\,L^{-1}}$.
 
-Le bilan est 1 pour 1. **Les deux concentrations restent pratiquement égales** et leur différence reste voisine de $0{,}004\ \mathrm{mol\,L^{-1}}$. En notant $C$ la concentration en cyclopentène, la loi de vitesse à température fixée devient
+Le bilan est 1 pour 1. La différence des concentrations reste voisine de $0{,}004\ \mathrm{mol\,L^{-1}}$. Elle représente environ 6 % de la concentration en cyclopentène au dernier point, et moins aux points précédents. **Sur cet intervalle de mesure**, on peut donc assimiler les deux concentrations. En notant $C$ la concentration en cyclopentène, la loi de vitesse à température fixée devient
 
 $$-\frac{\mathrm{d}C}{\mathrm{d}t}\simeq kC^{\alpha+\beta}$$
 
@@ -944,6 +965,28 @@ Pour l’ordre 2, l’intégration donne
 
 $$\frac1{C(t)}=\frac1{C_0}+kt$$
 
+Les huit points du tracé de $1/C$ en fonction de $t$ sont presque alignés.
+
+```text
+ 1/C (L·mol⁻¹)
+ 16 │                                   ●
+ 15 │
+ 14 │
+ 13 │                            ●
+ 12 │
+ 11 │                       ●
+ 10 │
+  9 │                 ●
+  8 │
+  7 │          ●
+  6 │        ●
+  5 │     ●
+  4 │  ●
+  3 │
+  2 └───────┬───────┬───────┬───────┬──────→ t (s)
+    0     2 000   4 000   6 000   8 000
+```
+
 La droite ajustée, avec $t$ en secondes et $C$ en $\mathrm{mol\,L^{-1}}$, est
 
 $$\frac1{C(t)}\simeq2{,}681+1{,}476\times10^{-3}t$$
@@ -968,12 +1011,12 @@ La dernière liaison bore–hydrogène s’additionne sur le cyclopentène symé
 
 ```text
              B(sia)₂
-                |
-                CH
-              /    \
-            CH₂    CH₂
-             |      |
-            CH₂ ── CH₂
+                │
+                ●
+              ╱   ╲
+            ●       ●
+             ╲     ╱
+              ●───●
 ```
 
 ## c) Influence de la taille du cycle
@@ -1010,18 +1053,24 @@ Dans la demi-chaise du cyclohexène, deux parties du cycle font saillie de part 
 
 #### Solution
 
-Pour la première addition de $\mathrm{BH_3}$ sur le propène, on propose un **mécanisme concerté à quatre centres**. Le doublet $\pi$ va vers B en formant la liaison avec le carbone terminal. Simultanément, le doublet de la liaison B–H forme la liaison entre H et le carbone interne.
+On prend le $(E)$-1,2-dideutérohex-1-ène de Q34 pour suivre à la fois le site d’addition et la position relative des groupes apportés par $\mathrm{BH_3}$. Le doublet $\pi$ attaque le bore par le carbone terminal C₁. Simultanément, le doublet de la liaison B–H forme la liaison entre H et le carbone interne C₂. Les deux flèches appartiennent au même acte élémentaire, avec un **état de transition à quatre centres**.
 
 ```text
-        H ─── B H₂
-        ⋮      ⋮
-  Me ── CH ══ CH₂
-  état de transition schématique
+           (H₂)B───────┬───────H
+               ↑       ╰──────╮
+               ╰──────╮       ↓
+                C₁ ═══╧══════ C₂
+
+             D               D
+              ╲             ╱
+               C₁ ═══════ C₂
+              ╱             ╲
+             H               Bu
 ```
 
-$$\mathrm{C_3H_6}+\mathrm{BH_3}\longrightarrow\mathrm{CH_3CH_2CH_2BH_2}$$
+La deuxième vue situe les substituants dans le plan de l’alcène. C₁ porte H et D, tandis que C₂ porte D et Bu. La liaison B–H est polarisée vers H, qui possède un caractère hydrure. L’accès plus facile à C₁ et la stabilisation d’une charge positive partielle sur C₂ favorisent cette orientation.
 
-La liaison B–H est polarisée vers H, qui possède un caractère hydrure. L’approche du bore par le site le moins encombré et la stabilisation d’une charge positive partielle sur le carbone interne favorisent cette orientation. Le même état de transition impose la livraison des deux groupes sur une seule face. Cette description est compatible avec l’effet de taille des cycles, les résultats isotopiques et l’ordre global 2 mesuré avec le dialkylborane.
+Le premier produit est $\mathrm{H_2B{-}C_1HD{-}C_2HD{-}Bu}$. B en C₁ et H en C₂ arrivent ensemble vers l’avant ou ensemble vers l’arrière. Comme en Q34, on obtient par addition **syn** les configurations $(1R,2S)$ et $(1S,2R)$. Cette description est compatible avec l’effet de taille des cycles, les résultats isotopiques et l’ordre global 2 mesuré avec le dialkylborane.
 
 ```text
 Énergie
@@ -1032,7 +1081,7 @@ La liaison B–H est polarisée vers H, qui possède un caractère hydrure. L’
   └─────────────────────────────────→ coordonnée de réaction
 ```
 
-Le profil de cette addition exothermique présente **une seule barrière, sans minimum carbocationique**. Le chemin minoritaire passe par un état de transition plus haut. Le monoalkylborane peut encore subir deux additions si l’alcène est en excès.
+Le profil concerté présente **une seule barrière, sans minimum carbocationique**. Les niveaux relatifs des réactifs et du produit sont indicatifs. Le chemin minoritaire passe par un état de transition plus haut. Le monoalkylborane peut encore subir deux additions si l’alcène est en excès.
 
 **Rappel de cours.** Dans une addition concertée, les deux liaisons nouvelles se forment au cours du même acte élémentaire. Leurs degrés de formation au sommet de la barrière peuvent différer. Une liaison carbone–bore déjà bien engagée et un transfert d’hydrogène moins avancé rendent compte de la polarisation mise en évidence sur les styrènes.
 
@@ -1176,7 +1225,7 @@ Dans les deux structures, le méthyle de J est en arrière, H en L et Me en U so
 
 #### Solution
 
-L’iodure de tétrabutylammonium fournit de l’iodure soluble dans le milieu organique. Le cation tétrabutylammonium, lipophile, facilite le transfert des anions dans la phase organique. L’ion iodure peut déplacer le bromure par attaque du carbone benzylique.
+L’iodure de tétrabutylammonium peut jouer le rôle de **catalyseur par transfert de phase**. Le cation lipophile $\mathrm{Bu_4N^+}$ forme avec l’alcoolate une paire d’ions compatible avec la phase organique, où se trouve BnBr. L’ion iodure peut aussi déplacer le bromure par attaque du carbone benzylique.
 
 $$\mathrm{BnBr}+\mathrm{I^-}\rightleftharpoons\mathrm{BnI}+\mathrm{Br^-}$$
 
@@ -1199,18 +1248,22 @@ L’ion iodure est un très bon groupe partant. Sa régénération permet une **
 
 Dans **7**, la seule double liaison aliphatique restante unit A, porteur de Me, à K, porteur de H. Le bore se fixe en K et l’hydrogène en A. L’oxydation remplace le bore par OH avec rétention en K. **Le OH en K et le H ajouté en A sont syn.**
 
-On propose l’approche par l’avant, à l’opposé du méthyle angulaire en arrière de J. On obtient **8** en conservant tout le cycle droit de **7** et en remplaçant le côté gauche par le fragment suivant.
+On propose l’approche par l’avant, à l’opposé du méthyle angulaire en arrière de J. On obtient la représentation spatiale suivante de **8**.
 
 ```text
-            B
-          /   \
-        /       \
-Me⋮── A──▲H       J⋮Me
-      │           │
-HO▲── K           L▲H
-        \       /
-          \   /
-            D
+                  Me    CH₂──CH₂──OBn
+                  ⋮     ⋮
+            B     ⋮     P
+          /   \   ⋮   /   \
+        /       \ ⋮ /       \
+Me⋮── A──▲H       J           U──▲Me
+      │           │           │
+HO▲── K           L           V
+        \       / ▲ \       /
+          \   /   H   \   /
+            D           W
+                        ⋮
+                        OBn
 ```
 
 Le méthyle en A est donc en arrière, opposé au OH en K. La chaîne en P et OBn en W restent en arrière, Me en U en avant. L’énantiomère se déduit par inversion de tous les signes. **Le choix de face est une prévision stérique.** Pour le même énantiomère de **7**, l’attaque par l’autre face donnerait le diastéréoisomère avec H en A et OH en K en arrière, Me en A en avant. Les deux centres A et K deviennent trigonaux plans dans **9**, qui ne permet donc pas de confirmer cette face à lui seul.
@@ -1390,10 +1443,10 @@ On propose les étapes acido-catalysées suivantes, avec conservation des repèr
 
 1. **Déshydratation de l’aldol.** Le OH en Y est protoné. La perte d’eau et le départ du proton en Z donnent l’énone conjuguée de fragment $\mathrm{X{-}Y{=}Z{-}C(=O)Me}$, dont le carbone carbonylé est T.
 2. **Hémiacétalisation intramoléculaire.** On protone l’oxygène du carbonyle T. Le doublet de l’oxygène de l’alcool primaire de la chaîne issue de P attaque T. Le doublet $\pi$ se rabat sur l’oxygène protoné. Après déprotonation, T porte OH, Me, Z et l’oxygène du nouveau cycle à huit atomes **T–O–CH₂–CH₂–P–J–B–Z**.
-3. **Seconde déshydratation.** La protonation du OH en T puis la perte d’eau donnent un cation allylique stabilisé par l’oxygène du cycle, représenté par deux formes mésomères.
+3. **Seconde déshydratation.** La protonation du OH en T puis la perte d’eau donnent un cation allylique. Un doublet libre de l’oxygène du cycle se délocalise vers T, ce qui donne la forme mésomère oxonium.
 
 ```text
-X─Y═Z─T⁺(Me)─O   ↔   X─Y⁺─Z═T(Me)─O
+X─Y⁺─Z═T(Me)─O─…   ↔   X─Y═Z─T⁺(Me)─O─…   ↔   X─Y═Z─T(Me)═O⁺─…
 ```
 
 Une base du milieu enlève un proton en X. Le doublet de la liaison X–H forme la double liaison X–Y. Cette déprotonation régénère le catalyseur acide. On obtient le **diène conjugué de 13**, avec doubles liaisons X–Y et Z–T. Au total, deux molécules d’eau sont éliminées et le OH en W demeure libre.

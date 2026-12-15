@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le centre aquatique Balsan’éo, à Châteauroux, doit offrir de bonnes conditions de baignade tout en limitant ses consommations d’eau et d’énergie. Les **34 questions** suivent deux démarches d’ingénierie. Pour une exigence de haute qualité environnementale (HQE), il faut calculer un indicateur puis le comparer au seuil du dossier. Pour un dimensionnement, il faut aussi expliquer en quoi la solution installée convient à l’usage prévu.
@@ -61,9 +63,9 @@ Le profil du DT1 donne les niveaux suivants.
 
 La part des cibles atteignant au moins le niveau « performant » vaut
 
-$$p=\frac{n_{\mathrm{P}}+n_{\mathrm{TP}}}{n_{\mathrm{total}}}\times100$$
+$$p=\frac{n_{\mathrm{P}}+n_{\mathrm{TP}}}{n_{\mathrm{total}}}$$
 
-$$p=\frac{4+4}{14}\times100$$
+$$p=\frac{4+4}{14}$$
 
 **Huit cibles sur quatorze, soit 57,1 %, satisfont le critère.** L’exigence 1.1 du DT2 fixe un minimum de 50 %, soit sept cibles. Elle est respectée.
 
@@ -113,7 +115,7 @@ $$D_{\mathrm{totpar}}=\sum_i U_i S_i$$
 
 $$\boxed{D_{\mathrm{totpar}}\approx4\,094{,}3\ \mathrm{W/K}}$$
 
-En conservant $1/7{,}14$ pour la toiture B, on obtient **256,2 W/K** pour cette ligne et **4 094,4 W/K** en sommant les lignes arrondies du DR1 corrigé. On retient ce dernier total pour la suite.
+Les questions 2.2 et 2.3 utilisent la somme avant arrondi de **4 094,29 W/K**. Dans le DR1 corrigé, le calcul de la toiture B avec $1/7{,}14$ donne **256,2 W/K** et la somme des lignes arrondies donne **4 094,4 W/K**.
 
 **Vérification sur la ligne 1.** L’inverse de 7,69 est voisin de 0,13. Multiplié par 1 620 m², ce coefficient redonne 210,6 W/K. La ligne 10 couvre une surface nettement plus petite, mais chaque mètre carré laisse passer environ douze fois plus de chaleur pour le même écart de température.
 
@@ -129,9 +131,9 @@ En conservant $1/7{,}14$ pour la toiture B, on obtient **256,2 W/K** pour cette 
 
 Pour chaque famille de parois, on additionne ses déperditions puis on calcule sa part dans le total des parois.
 
-$$p_i=100\,\frac{D_i}{D_{\mathrm{totpar}}}$$
+$$p_i=\frac{D_i}{D_{\mathrm{totpar}}}$$
 
-Le tableau 2 du DR1 se complète avec les produits calculés à partir des $U$ affichés.
+Le tableau 2 du DR1 se complète avec les produits calculés à partir des $U$ affichés et le total de 4 094,29 W/K.
 
 | Famille | Repères | Déperdition (W/K) | Part (%) |
 |---|---|---:|---:|
@@ -160,7 +162,7 @@ $$D_{\mathrm{totfin}}=D_{\mathrm{totpar}}+0{,}33D_{\mathrm{totfin}}$$
 
 $$D_{\mathrm{totfin}}=\frac{D_{\mathrm{totpar}}}{1-0{,}33}$$
 
-$$D_{\mathrm{totfin}}=\frac{4\,094{,}4}{0{,}67}\ \mathrm{W/K}$$
+$$D_{\mathrm{totfin}}=\frac{4\,094{,}29}{0{,}67}\ \mathrm{W/K}$$
 
 $$\boxed{D_{\mathrm{totfin}}\approx6\,111\ \mathrm{W/K}}$$
 
@@ -223,9 +225,9 @@ Le DR2 du corrigé fourni emploie à l’ouest 37 W/m², valeur de l’est. Le p
 
 La part solaire de la puissance perdue en janvier est
 
-$$p_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sthtot}}}{P_{\mathrm{tp}}}$$
+$$p_{\mathrm{sol}}=\frac{A_{\mathrm{sthtot}}}{P_{\mathrm{tp}}}$$
 
-$$p_{\mathrm{sol}}=100\,\frac{59\,420{,}7}{146\,029}$$
+$$p_{\mathrm{sol}}=\frac{59\,420{,}7}{146\,029}$$
 
 $$\boxed{p_{\mathrm{sol}}\approx40{,}7\,\%}$$
 
@@ -689,7 +691,7 @@ La multiplication de la somme hebdomadaire non arrondie par 48 donne 174 981,744
 
 #### Solution
 
-Par temps clair en mars, le DTS6 donne 486 lx à 8 h, puis 1 738 lx à 9 h. L’éclairement naturel est encore de 712 lx à 18 h et tombe à 0 lx à 19 h. Pour assurer 500 lx sur toute la plage de 7 h à 20 h, on compte les créneaux entiers **de 7 h à 9 h et de 18 h à 20 h**, soit 4 h par jour.
+Par temps clair en mars, le DTS6 donne 486 lx à 8 h, puis 1 738 lx à 9 h. L’éclairement naturel est encore de 712 lx à 18 h et tombe à 0 lx à 19 h. Pour estimer la durée d’allumage sur la plage de 7 h à 20 h, on compte les créneaux horaires entiers qui peuvent passer sous 500 lx, **de 7 h à 9 h et de 18 h à 20 h**, soit 4 h par jour.
 
 Pour sept jours de ce type, la puissance de 41 kW de la halle conduit à la consommation suivante.
 
@@ -697,18 +699,15 @@ $$E_{\text{gérée}}=P_{\mathrm{halle}}\,t_{\mathrm{jour}}\,n_{\mathrm{jours}}$$
 
 $$E_{\text{gérée}}=41\times4\times7\ \mathrm{kWh}$$
 
-La consommation est de **1 148 kWh par semaine**, contre 2 952 kWh pour la semaine théorique du DRS2. Le gain relatif vaut
+La consommation estimée est de **1 148 kWh par semaine**, contre 2 952 kWh pour les 72 h de la semaine théorique du DRS2. L’écart relatif à cette référence vaut
 
-$$g=\frac{E_{\text{théorique}}-E_{\text{gérée}}}{E_{\text{théorique}}}\times100$$
+$$g=\frac{E_{\text{théorique}}-E_{\text{gérée}}}{E_{\text{théorique}}}$$
 
-$$g=\frac{2\,952-1\,148}{2\,952}\times100$$
+$$g=\frac{2\,952-1\,148}{2\,952}$$
 
-**L’économie atteint 1 804 kWh, soit 61,1 %** par rapport au DRS2. L’utilisation de la lumière naturelle divise ici la consommation par environ 2,57.
+La consommation estimée est **inférieure de 1 804 kWh, soit 61,1 %**, à la référence du DRS2. Sur la même plage étendue de 7 h à 20 h pendant sept jours, un éclairage permanent consommerait $41\times13\times7$, soit 3 731 kWh. Sur cette base commune, commander l’éclairage selon l’apport naturel économise **environ 69,2 %**.
 
 **Ce que permet la simulation.** Le DTS6 n’indique pas l’instant précis des franchissements du seuil. Les quatre heures correspondent à une commande par créneaux entiers. Une commande réglée à la minute nécessiterait des données plus fines.
-
-> [!METHODE]
-> Identifier la référence du pourcentage. Le DRS2 repose sur 72 h. Si l’on gardait l’éclairage allumé de 7 h à 20 h pendant sept jours, la référence serait de 91 h, soit 3 731 kWh. Sur cette même plage étendue, le gain dû à la gestion de l’éclairage serait de 69,2 %.
 
 ### QB.4
 
@@ -729,11 +728,11 @@ Le DTS2 fixe des minima d’éclairement moyen et d’uniformité, celle-ci éta
 
 Avec 24 luminaires, les minima de la classe III (200 lx et 0,50) sont aussi dépassés pour une activité de loisir comme l’aquagym. Le DTS2 demande en outre un indice de rendu des couleurs d’au moins 80 en classe I et 60 en classes II et III. Le DTS7 ne le précise pas pour le bassin sportif.
 
-Les deux circuits de 24 appareils se commandent séparément, par horloge ou manuellement. **Un seul circuit suffit pour les activités moins exigeantes et divise par deux la puissance appelée** à luminaires identiques. Les deux circuits sont utilisés pour la classe I.
+Les deux circuits de 24 appareils se commandent séparément, par horloge ou manuellement. **Un seul circuit atteint les seuils d’éclairement et d’uniformité des classes II et III** et divise par deux la puissance d’éclairage du bassin à luminaires identiques. Les deux circuits permettent d’atteindre les seuils d’éclairement et d’uniformité de la classe I.
 
 **Rappel de cours.** L’éclairement moyen renseigne sur le niveau global et l’uniformité sur les zones les moins éclairées. Un rapport proche de 1 traduit une faible différence entre le minimum et la moyenne. Ici, le mode à 24 appareils échoue aux deux critères de la classe I. Le rendu des couleurs indiqué dans le DTS4 concerne la salle polyvalente.
 
-## Partie C — Comment vérifier le dimensionnement énergétique de la pompe à chaleur ?
+## Partie C — Comment vérifier le dimensionnement énergétique du système de la géothermie ?
 
 Le système géothermique comprend un circuit de prélèvement dans la nappe et un circuit de chauffage. La pompe à chaleur transfère une partie de l’énergie de la nappe à l’eau du circuit de chauffage. Une chaudière à gaz assure l’appoint.
 
@@ -871,9 +870,9 @@ Pour l’air, la part de la chaudière est de 10 % du total, soit un neuvième d
 
 La couverture des besoins se calcule sur les trois usages du DRS3, en rapportant la chaleur fournie par la PAC à celle livrée par les deux systèmes.
 
-$$p_{\mathrm{PAC}}=100\,\frac{\sum E_{\mathrm{PAC,th}}}{\sum E_{\mathrm{total}}}$$
+$$p_{\mathrm{PAC}}=\frac{\sum E_{\mathrm{PAC,th}}}{\sum E_{\mathrm{total}}}$$
 
-$$p_{\mathrm{PAC}}=100\,\frac{2\,848+909{,}2+117{,}2}{3\,164+1\,010{,}2+234{,}4}$$
+$$p_{\mathrm{PAC}}=\frac{2\,848+909{,}2+117{,}2}{3\,164+1\,010{,}2+234{,}4}$$
 
 $$\boxed{p_{\mathrm{PAC}}\approx87{,}9\,\%}$$
 
@@ -890,4 +889,4 @@ $$\boxed{p_{\mathrm{PAC}}\approx87{,}9\,\%}$$
 
 **Pour dimensionner et contrôler**, distinguer la valeur calculée de l’estimation graphique. Le calcul impose 33 luminaires au minimum, l’abaque en suggère environ 37 et le plan en comporte 36. Pour un volume de rétention, vérifier séparément la capacité disponible et le temps nécessaire pour vider le volume effectivement reçu.
 
-**Pour dresser un bilan énergétique**, préciser la durée et les équipements étudiés. Les économies de 61 % concernent l’éclairage de la halle dans le scénario de mars. Les 88 % décrivent la part annuelle de chaleur fournie par la PAC pour trois usages réunis. On retrouve cette part en additionnant les énergies utiles avant de calculer le pourcentage.
+**Pour dresser un bilan énergétique**, préciser la durée et les équipements étudiés. L’écart de 61 % compare la consommation du scénario de mars à la référence du DRS2. Les 88 % décrivent la part annuelle de chaleur fournie par la PAC pour trois usages réunis. On retrouve cette part en additionnant les énergies utiles avant de calculer le pourcentage.

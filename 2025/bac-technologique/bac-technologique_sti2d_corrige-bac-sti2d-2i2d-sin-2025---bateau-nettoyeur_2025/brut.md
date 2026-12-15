@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le **Manta** est un projet de bateau-usine qui collecte des déchets en mer et valorise une partie des plastiques à bord. L’épreuve de 2I2D dure **4 h**. Ses deux parties indépendantes sont à traiter sur des copies séparées, avec les documents réponses.
@@ -42,7 +44,7 @@ $$\boxed{M_{\mathrm{rejets}}=8\,935\,200\ \mathrm{t}}$$
 
 La part de ces rejets que représente l’objectif annuel de 500 t est
 
-$$p=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}\times100$$
+$$p=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
 
 $$\boxed{p\approx0{,}0056\,\%}$$
 
@@ -58,7 +60,7 @@ Le DT2 demande de **naviguer en haute mer en consommant peu d’énergie**, de *
 
 Même si le Manta atteint son objectif, il retire l’équivalent d’environ **0,006 % des rejets mondiaux d’une année**. Son action directe peut être utile dans des zones très polluées. À l’échelle mondiale, son intérêt tient aussi à la prévention de nouveaux rejets, au repérage des zones d’intervention par les scientifiques et à la diffusion de techniques de gestion des déchets.
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 ### Q2.1
 
@@ -115,6 +117,16 @@ $$\boxed{M_j\approx1{,}345\ \mathrm{t}}$$
 
 Sur le DR1, on trace la verticale d’abscisse **22 h** jusqu’à la droite de traitement, puis l’horizontale de ce point jusqu’à l’axe des masses. Les deux traits de construction font apparaître une capacité d’environ **1,75 t par jour**.
 
+```text
+Déchets traités (t)
+     |                         /
+1,75 +----------------------o
+     |                   /  :
+     |                /     :
+     +----------------------+--> Durée de traitement (h)
+                            22
+```
+
 Les quatre moyens réunis permettent de collecter 1,70 t par jour. La marge est d’environ 0,05 t, soit **50 kg par jour**. L’unité peut donc traiter la récolte quotidienne.
 
 ### Q2.5
@@ -131,7 +143,7 @@ $$\boxed{M_{\mathrm{tot}}=510\ \mathrm{t}}$$
 
 Comme l’unité peut traiter chaque récolte journalière, **l’objectif annuel de 500 t est réalisable** dans ces conditions, avec une marge de 10 t.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 ### Q3.1
 
@@ -223,9 +235,9 @@ $$\boxed{C_0=23\,650\ \text{euros}}$$
 
 Pour cette comparaison, l’énoncé fixe l’énergie fournie à bord à **72 MWh**. Sa part dans le besoin global vaut
 
-$$p_{\mathrm{emb}}=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}\times100$$
+$$p_{\mathrm{emb}}=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
 
-$$p_{\mathrm{emb}}=\frac{72}{110}\times100$$
+$$p_{\mathrm{emb}}=\frac{72}{110}$$
 
 $$\boxed{p_{\mathrm{emb}}\approx65{,}5\,\%}$$
 
@@ -321,6 +333,16 @@ On repère les intersections de la température croissante avec les horizontales
 
 Les deux fronts montants se placent environ à la **3e** et à la **6e division** après l’origine. L’axe temporel ne donne pas la durée d’une division.
 
+```text
+Vitesse du ventilateur (%)
+100 |                        +--------
+    |                        |
+ 50 |            +-----------+
+    |            |
+  0 +------------+
+    0            3           6        divisions
+```
+
 ## Partie B — Comment valider la chaîne d’acquisition de la température des gaz de combustion afin de contrôler la turbine à air chaud ?
 
 ### QB.1
@@ -381,6 +403,16 @@ La température maximale de service de 800 °C correspond au code $10\times800$,
 
 Sur le DRS4, on trace la verticale à **1 638 °C** jusqu’au prolongement en pointillés de la caractéristique du thermocouple K, puis l’horizontale vers l’axe des tensions. On lit **environ 65 mV**.
 
+```text
+Vth (mV)
+     |                         ..
+  65 +----------------------o
+     |                   .  :
+     |                /     :
+     +----------------------+--> Température (°C)
+                          1 638
+```
+
 Avec $V_e=K V_{\mathrm{th}}$, on veut obtenir 10 V en pleine échelle.
 
 $$K=\frac{V_{e,\max}}{V_{\mathrm{th}}(T_{\max})}$$
@@ -388,6 +420,8 @@ $$K=\frac{V_{e,\max}}{V_{\mathrm{th}}(T_{\max})}$$
 $$K\approx\frac{10}{65\times10^{-3}}$$
 
 $$\boxed{K\approx154}$$
+
+En assimilant la caractéristique du DRS4 à une droite passant par l’origine, ce gain répartit les 1 638 °C de pleine échelle sur 16 383 intervalles de codage, soit environ **0,1 °C par pas**.
 
 ### QB.7
 

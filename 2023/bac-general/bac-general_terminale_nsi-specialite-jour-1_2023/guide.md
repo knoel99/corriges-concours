@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 23-NSIJ1ME1 du 20 mars 2023 comporte trois exercices obligatoires. L’épreuve dure **3 h 30** et se déroule sans calculatrice.
@@ -79,7 +81,7 @@ WHERE id = 98;
 ```
 
 > [!METHODE]
-> Dans une mise à jour ciblée, vérifier quelles lignes satisfont `WHERE`. En utilisant la clé primaire dans le filtre, on touche au plus une ligne.
+> Dans une mise à jour ciblée, vérifier quelles lignes satisfont `WHERE`. Un test d’égalité entre la clé primaire et une valeur donnée, comme `WHERE id = 98`, sélectionne au plus une ligne.
 
 ### Q5
 
@@ -230,11 +232,11 @@ $$
 
 ## Exercice 3 (6 points)
 
-Chaque région est un sommet du graphe. Une arête représente une frontière commune. L’objet `Region` donne accès aux voisines et aux couleurs de sa région.
+Chaque région est un sommet du graphe. Une arête représente une frontière commune. Chaque instance de la classe `Region` donne accès aux voisines et aux couleurs de sa région.
 
 ### Partie 1
 
-Dans une méthode, `self` désigne l’instance sur laquelle on agit. La syntaxe `self.nom` donne accès à son attribut `nom`.
+Dans une méthode, `self` désigne l’instance sur laquelle on agit.
 
 ### Q1
 
@@ -243,7 +245,7 @@ Dans une méthode, `self` désigne l’instance sur laquelle on agit. La syntaxe
 
 #### Solution
 
-`nom`, `tab_voisines`, `tab_couleurs_disponibles` et `couleur_attribuee` sont les quatre **attributs** initialisés dans `__init__`. Pour chacune des régions créées, le constructeur donne un nom et construit des listes propres à cette instance.
+`nom`, `tab_voisines`, `tab_couleurs_disponibles` et `couleur_attribuee` sont les quatre **attributs** initialisés dans `__init__`. La syntaxe `self.nom` donne accès à l’attribut `nom` de l’instance courante. Pour chacune des régions créées, le constructeur donne un nom et construit des listes propres à cette instance.
 
 ### Q2
 

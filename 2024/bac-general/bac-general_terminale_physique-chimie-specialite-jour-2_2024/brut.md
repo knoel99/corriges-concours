@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 dure 3 h 30. La calculatrice en mode examen ou sans mémoire est autorisée. L’annexe de la page 11 est à rendre avec la copie.
@@ -104,7 +106,7 @@ $$
 
 Sur l’agrandissement de la figure 2-b, on repère le point le plus bas de la courbe. L’abscisse donne **un angle d’environ $55^\circ$** et l’ordonnée **une vitesse d’environ $5{,}32\,\mathrm{m\,s^{-1}}$**.
 
-À $2\,\mathrm m$, l’angle optimal est donc plus grand qu’au lancer-franc ($49{,}5^\circ$) et la vitesse nécessaire plus faible ($7{,}3\,\mathrm{m\,s^{-1}}$ au lancer-franc). Le même dénivelé doit être franchi sur une distance horizontale plus courte.
+À $2\,\mathrm m$, l’angle optimal est donc plus grand qu’au lancer-franc (environ $49{,}5^\circ$) et la vitesse nécessaire plus faible ($7{,}3\,\mathrm{m\,s^{-1}}$ au lancer-franc). Le même dénivelé doit être franchi sur une distance horizontale plus courte.
 
 ### Q8
 
@@ -459,7 +461,7 @@ Avec $300\,\mathrm{mAh\,g^{-1}}$ et $550\,\mathrm{mA}$, on obtient **environ $0{
 
 #### Solution
 
-Une mole de soufre actif échange deux moles d’électrons. La charge correspondante est $2F$ pour une masse de soufre $M(\mathrm S)$ exprimée en grammes.
+Une mole de soufre actif échange deux moles d’électrons. La charge transférée par mole de soufre vaut donc $2F$ en $\mathrm{C\,mol^{-1}}$. On la divise par la masse molaire $M(\mathrm S)$ en $\mathrm{g\,mol^{-1}}$ pour obtenir la capacité massique.
 
 $$
 Q_{\mathrm{massique,S}}=\frac{2F}{M(\mathrm S)}
@@ -483,7 +485,7 @@ Avec $I=550\,\mathrm{mA}$, on obtient **environ $3{,}0\,\mathrm h$ par gramme de
 
 ## Bilan
 
-- Au lancer-franc, l’angle de $49{,}5^\circ$ minimise la vitesse initiale, qui vaut environ $7{,}3\,\mathrm{m\,s^{-1}}$. L’angle minimal du tir parfait est voisin de $45^\circ$ dans la seconde modélisation.
+- Au lancer-franc, l’angle qui minimise la vitesse initiale est voisin de $49{,}5^\circ$. Cette vitesse vaut environ $7{,}3\,\mathrm{m\,s^{-1}}$. L’angle minimal du tir parfait est voisin de $45^\circ$ dans la seconde modélisation.
 - Le rebond dissipe environ $2{,}5\,\mathrm J$. Pour rester audible à $20\,\mathrm m$, le sifflet atteint au moins $109\,\mathrm{dB}$ à $1\,\mathrm m$ dans le modèle.
 - Le méthanol est en excès. La synthèse conduit à un rendement d’environ $77\,\%$ et le lavage exige au moins $0{,}10\,\mathrm L$ de solution dans les conditions de Q7.
 - La décharge mobilise deux électrons par atome de soufre. La capacité théorique est d’environ $1{,}67\times10^3\,\mathrm{mAh\,g^{-1}}$ de soufre actif.

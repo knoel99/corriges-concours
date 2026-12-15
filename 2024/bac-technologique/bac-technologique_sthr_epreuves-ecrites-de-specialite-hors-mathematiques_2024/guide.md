@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Cette étude de cas d’économie et gestion hôtelière du 19 juin 2024 (24-HREGHME1) dure 4 heures et a un coefficient de 16. Le restaurant bordelais Jin Long envisage de quitter le quartier étudiant de la Victoire pour un local deux fois plus grand, à la frontière de Saint Genès et d’Ornano. Ses associés souhaitent monter en gamme pour améliorer leur rémunération.
+Cette étude de cas d’économie et gestion hôtelière du 19 juin 2024 (24-HREGHME1) dure 4 heures et a un coefficient de 16. Le restaurant bordelais Jin Long envisage de quitter le quartier étudiant de la Victoire pour un local de 50 places au lieu de 25, à la frontière de Saint Genès et d’Ornano. Ses associés souhaitent monter en gamme pour améliorer leur rémunération.
 
 - Le **dossier 1** (30 points) demande de passer du compte de résultat au tableau de gestion, puis d’expliquer l’évolution des ventes et de comparer les coûts à des repères sectoriels.
 - Le **dossier 2** (40 points) associe la segmentation de la clientèle, les méthodes de fixation du prix, la communication et l’analyse des conséquences d’un changement d’emplacement.
@@ -37,7 +39,7 @@ $$
 On obtient 10 043 couverts servis. Le ticket moyen est le chiffre d’affaires HT divisé par ce nombre de couverts.
 
 $$
-T_{\mathrm{HT}} = \frac{261\,118\,\text{€}}{10\,043}
+T_{\mathrm{HT}} = \frac{261\,118\,\text{euros}}{10\,043}
 $$
 
 Le ticket moyen 2023 est de **26,00 € HT par couvert**.
@@ -45,7 +47,7 @@ Le ticket moyen 2023 est de **26,00 € HT par couvert**.
 **Coût matières.** La variation de stocks, présentée avec un signe positif dans les charges, s’ajoute aux achats. Les achats corrigés de cette variation valent $78\,147 + 1\,458$, soit 79 605 €. Le tableau de gestion retranche ensuite les 1 142 € de production immobilisée et consommée inscrits au sous-total B.
 
 $$
-C_{\mathrm{matières}} = (78\,147 + 1\,458 - 1\,142)\,\text{€}
+C_{\text{matières}} = (78\,147 + 1\,458 - 1\,142)\,\text{euros}
 $$
 
 Le coût matières est de **78 463 €**.
@@ -55,7 +57,7 @@ Le coût matières est de **78 463 €**.
 **Coût d’occupation.** Il comprend le loyer, le crédit-bail, les amortissements et les intérêts d’emprunt. Le poste d’intérêts et charges assimilées inclut 4 200 € de commissions sur les moyens de paiement, qui relèvent ici des frais généraux. Les intérêts à intégrer au coût d’occupation valent donc $6\,932 - 4\,200$, soit 2 732 €.
 
 $$
-C_{\mathrm{occupation}} = (36\,000 + 2\,500 + 15\,457 + 2\,732)\,\text{€}
+C_{\mathrm{occupation}} = (36\,000 + 2\,500 + 15\,457 + 2\,732)\,\text{euros}
 $$
 
 Le coût d’occupation est de **56 689 €**.
@@ -101,6 +103,8 @@ Pour expliquer la hausse en euros, on peut d’abord maintenir le ticket moyen �
 #### Solution
 
 Le comparatif utilise la colonne « Restauration bistronomique » de l’annexe 3. Le cabinet précise que ses repères reposent sur un petit nombre d’établissements de ce type.
+
+Pour le Jin Long, on retient les taux affichés dans l’annexe 2. Si l’on recalcule les ratios à partir des montants et qu’on les arrondit au centième de point, on relève deux écarts de 0,01 point parmi les taux utilisés ici. Pour les frais généraux de 2022, $42\,149 / 242\,000 \approx 17{,}42\,\%$ et l’annexe affiche 17,41 %. Pour le résultat de 2023, $47\,197 / 261\,118 \approx 18{,}07\,\%$ et l’annexe affiche 18,08 %.
 
 | Ratio | Jin Long en 2022 | Jin Long en 2023 | Repère bistronomique | Écart au repère en 2023 |
 |---|---:|---:|---:|---|
@@ -227,7 +231,7 @@ Le restaurant compte 22 jours d’ouverture par mois pendant 11 mois, soit 242 j
 À 65 % de fréquentation prévue, le produit $24\,200 \times 0{,}65$ donne **15 730 couverts**. Le chiffre d’affaires est le produit de ce volume par l’addition moyenne HT fournie dans l’annexe 7, soit 43 € par couvert.
 
 $$
-CA_{\mathrm{HT}} = 15\,730 \times 43\,\text{€}
+CA_{\mathrm{HT}} = 15\,730 \times 43\,\text{euros}
 $$
 
 Le chiffre d’affaires prévisionnel est de **676 390 € HT**.
@@ -293,13 +297,13 @@ Le taux de coût variable se déduit des deux taux de l’énoncé, 31 % pour le
 Sur chaque euro de chiffre d’affaires HT, 0,59 € contribue à la couverture des charges fixes. On utilise le taux de MCV calculé à partir des taux de coût de l’énoncé, soit 59 %. Au seuil, la marge sur coût variable est exactement égale aux charges fixes.
 
 $$
-0{,}59 \times SR_{\mathrm{CA}} = 284\,692\,\text{€}
+0{,}59 \times SR_{\mathrm{CA}} = 284\,692\,\text{euros}
 $$
 
 On divise les charges fixes par le taux de marge sur coût variable.
 
 $$
-SR_{\mathrm{CA}} = \frac{284\,692\,\text{€}}{0{,}59}
+SR_{\mathrm{CA}} = \frac{284\,692\,\text{euros}}{0{,}59}
 $$
 
 Le seuil vaut environ 482 528,81 €, soit **482 529 € HT** à l’euro près.
@@ -319,11 +323,11 @@ On obtient environ 11 221,60. À 11 221 couverts, la marge de $11\,221 \times 25
 
 #### Solution
 
-**Gain attendu.** Le résultat courant avant impôt prévisionnel de 114 378 € est supérieur de 67 181 € aux 47 197 € de 2023. Il offre donc davantage de marge aux associés pour se rémunérer. La part du résultat dans le CA baisse toutefois de 18,08 % à 16,91 %, soit 1,17 point de moins.
+**Gain attendu.** Le résultat courant avant impôt prévisionnel de 114 378 € est supérieur de 67 181 € aux 47 197 € de 2023. Il offre donc davantage de marge aux associés pour se rémunérer. La part du résultat dans le CA baisse toutefois de 18,08 % (taux affiché dans l’annexe 2) à 16,91 % (question 3.2), soit 1,17 point de moins.
 
 **Marge de sécurité.** On retranche du CA prévisionnel le CA au seuil, ce qui donne environ **193 861 € HT**. Cette marge représente 28,66 % du CA prévu, d’après $\frac{193\,861}{676\,390} \times 100$. En volume, $15\,730 - 11\,222$ laisse une marge de **4 508 couverts** par rapport au minimum entier. Le taux de fréquentation correspondant à ce minimum, calculé par $11\,222 / 24\,200$, est d’environ **46,4 %**. La prévision de 65 % est donc au-dessus de ce point d’équilibre.
 
-**Risque commercial et financier.** Les 11 222 couverts nécessaires dépassent de 1 179 les 10 043 couverts servis en 2023. La clientèle actuelle doit être élargie pour absorber le coût du nouveau local et de l’équipe. À titre d’illustration, à 50 % de fréquentation et avec la même addition moyenne, 12 100 couverts produiraient un CA de 520 300 €. Avec les coûts du modèle, $0{,}59 \times 520\,300 - 284\,692$ donne 22 285 € de résultat. Le projet serait rentable à cette fréquentation, mais rapporterait moins qu’en 2023.
+**Risque commercial et financier.** Les 11 222 couverts nécessaires dépassent de 1 179 les 10 043 couverts servis en 2023. À 43 € HT par couvert, le restaurant peut atteindre ce volume en attirant de nouveaux clients ou en faisant revenir plus souvent ses habitués. À titre d’illustration, à 50 % de fréquentation et avec la même addition moyenne, 12 100 couverts produiraient un CA de 520 300 €. Avec les coûts du modèle, $0{,}59 \times 520\,300 - 284\,692$ donne 22 285 € de résultat. Le projet serait rentable à cette fréquentation, mais rapporterait moins qu’en 2023.
 
 **Avis favorable sous conditions.** La hausse prévue du résultat justifie le déménagement si la demande locale permet de tenir le volume et le ticket moyen prévus. Les associés doivent aussi vérifier que le financement couvre l’équipement et l’aménagement du local, puis suivre les réservations, le ticket moyen et les coûts après l’ouverture. Un démarrage lent réduit la marge sur coût variable disponible pour absorber les 284 692 € de charges fixes.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le *Questionnaire de motivation et de culture personnelle* se remplit en ligne lors de l’inscription. Les repères Q1 à Q12 suivent les douze puces des sept rubriques. Seule la première réponse a une longueur indicative, **une dizaine de lignes**. Le texte ne fixe pas de durée d’épreuve.
@@ -150,10 +152,10 @@ La question invite à imaginer ce que ce rendez-vous européen pourrait changer 
 
 ### Q11
 > [!INDICATION]
-> Que savez-vous de Bourges 2028 ? Dans votre travail, quelle question gagnerait à être posée à des personnes d’un autre territoire ?
+> Quel aspect précis du projet Bourges 2028 vous intéresse ? Dans votre travail, quelle question gagnerait à être posée à des personnes d’un autre territoire ?
 
 #### Solution
-Oui. Ce qui m’attire dans le projet de Bourges 2028, c’est de voir **une ville moyenne devenir un lieu de rencontre à l’échelle européenne**. À l’ENSA, j’aimerais faire entendre Bourges à des étudiants d’une autre ville d’Europe en échangeant des cartes postales sonores.
+Oui. Ce qui m’attire dans le projet de Bourges 2028, c’est **La Matrice, un réseau qui fait coopérer des villes à taille humaine en France et ailleurs en Europe**. À l’ENSA, j’aimerais faire entendre Bourges à des étudiants d’une autre ville du réseau en échangeant des cartes postales sonores.
 
 Chaque groupe enverrait une minute de son sans nommer le lieu. L’autre en dessinerait le plan avant de découvrir une photo. Je me demande si la sonnerie qui me fait dessiner une cour d’école évoquerait ailleurs une gare.
 

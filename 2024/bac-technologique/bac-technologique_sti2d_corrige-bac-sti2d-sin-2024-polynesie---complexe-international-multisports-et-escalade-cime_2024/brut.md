@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable porte sur le Complexe international multisports et escalade (CIME), dans l’Aube. Elle dure **4 heures** et comporte **39 questions** réparties en deux parties indépendantes.
@@ -342,7 +344,7 @@ La commande Stop est **active au niveau bas**.
 
 #### Solution
 
-Les deux algorigrammes du DR5 se complètent comme suit, dans l’ordre des tests du DT11.
+Dans le premier losange vide du DR5, inscrire `X = 0 ?`, puis reporter les tests des boutons dans les quatre losanges suivants. Sous chaque case préremplie d’allumage du voyant, inscrire l’allumage des rubans du sport choisi, puis `X ← 1`. Dans l’algorigramme d’interruption, les deux cases vides reçoivent l’extinction des rubans et `X ← 0`.
 
 ```text
 Programme principal
@@ -352,16 +354,20 @@ Programme principal
   Tant que vrai
     Tant que X = 0
       Si BP Foot appuyé
-        Allumer la DEL Foot et les rubans du foot fauteuil
+        Allumer la DEL Foot
+        Allumer les rubans DEL du foot fauteuil
         X ← 1
       Sinon si BP Basket appuyé
-        Allumer la DEL Basket et les rubans du basket fauteuil
+        Allumer la DEL Basket
+        Allumer les rubans DEL du basket fauteuil
         X ← 1
       Sinon si BP Hand appuyé
-        Allumer la DEL Hand et les rubans du hand fauteuil
+        Allumer la DEL Hand
+        Allumer les rubans DEL du hand fauteuil
         X ← 1
       Sinon si BP Tennis appuyé
-        Allumer la DEL Tennis et les rubans du tennis fauteuil
+        Allumer la DEL Tennis
+        Allumer les rubans DEL du tennis fauteuil
         X ← 1
       Fin si
     Fin tant que
@@ -660,7 +666,7 @@ Le microcontrôleur pilote le terminal par **commandes AT**. Les signaux TX3 et 
 
 - **État de la SIM et saisie du PIN.** La commande `AT+CPIN?` interroge la carte. Si elle réclame le PIN, `AT+CPIN="1234"` lui fournit le code d’exemple du DTS11.
 - **Format du SMS.** La commande `AT+CMGF=1` sélectionne le mode texte.
-- **Jeu de caractères.** Le DTS11 emploie `AT+CSCS=GSM` pour l’alphabet GSM.
+- **Jeu de caractères.** La commande `AT+CSCS="GSM"` sélectionne l’alphabet GSM. Le DTS11 omet les guillemets autour du paramètre chaîne `"GSM"`.
 - **Envoi du SMS.** La commande `AT+CMGS="+33XXXXXXXXX"` indique le destinataire. Elle est suivie du texte du message puis de la validation par Ctrl+Z.
 
 Les `X` représentent les chiffres du numéro du destinataire.
@@ -747,7 +753,7 @@ updateTC35iSerial();
 delay(4000);
 TC35iSerial.println("AT+CMGF=1");
 updateTC35iSerial();
-TC35iSerial.println("AT+CSCS=GSM");
+TC35iSerial.println("AT+CSCS=\"GSM\"");
 updateTC35iSerial();
 ```
 
@@ -762,7 +768,7 @@ TC35iSerial.write(26);
 updateTC35iSerial();
 ```
 
-Les guillemets échappés délimitent le PIN et le numéro dans les commandes transmises. **L’octet de valeur décimale 26 représente Ctrl+Z et valide l’envoi du SMS.**
+Les guillemets échappés délimitent le PIN, le jeu de caractères et le numéro dans les commandes transmises. **L’octet de valeur décimale 26 représente Ctrl+Z et valide l’envoi du SMS.**
 
 ### QB.6
 

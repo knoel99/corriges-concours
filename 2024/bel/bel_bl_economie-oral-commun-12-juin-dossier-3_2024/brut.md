@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Le texte de la question et l’intégralité du dossier documentaire manquent.** Le calendrier du concours B/L du 12 juin 2024 comporte une entrée « Economie 3 ». La notice disponible signale une erreur HTTP 404 pour le fichier correspondant, `bl_sujets_oraux_economie_3_12062024.pdf`. Elle ne donne aucun intitulé thématique.

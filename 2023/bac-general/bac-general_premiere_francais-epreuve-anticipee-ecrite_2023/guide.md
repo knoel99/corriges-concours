@@ -4,16 +4,18 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve anticipée écrite de français du baccalauréat général, session 2023 (jeudi 15 juin 2023, 23-FRGEME1), dure 4 heures, coefficient 5 ; la calculatrice et le dictionnaire ne sont pas autorisés. Le sujet de trois pages propose **deux sujets au choix**, notés chacun sur 20 points, et le candidat remet **un seul devoir** :
 
 - **Sujet 1 — commentaire composé** de l’extrait du *Salon de 1767* de Denis Diderot (objet d’étude « La littérature d’idées du XVIe siècle au XVIIIe siècle ») : Diderot y commente le tableau d’Hubert Robert, *Grande Galerie antique, éclairée du fond*, et dit les sentiments que lui inspire sa contemplation ;
-- **Sujet 2 — dissertation** sur « Le roman et le récit du Moyen Âge au XXIe siècle », avec **trois sujets au choix** : **A** — Abbé Prévost, *Manon Lescaut* (1731), parcours « personnages en marge, plaisirs du romanesque » ; **B** — Balzac, *La Peau de chagrin* (1831), parcours « les romans de l’énergie : création et destruction » ; **C** — Colette, *Sido* suivi de *Les Vrilles de la vigne* (1934), parcours « la célébration du monde ».
+- **Sujet 2 — dissertation** sur « Le roman et le récit du Moyen Âge au XXIe siècle », avec **trois sujets au choix** : **A** — Abbé Prévost, *Manon Lescaut* (1731), parcours « personnages en marge, plaisirs du romanesque » ; **B** — Balzac, *La Peau de chagrin* (1831), parcours « les romans de l’énergie : création et destruction » ; **C** — Colette, *Sido* (1930) suivi de *Les Vrilles de la vigne* (1908), parcours « la célébration du monde ».
 
-Chaque proposition ci-dessous est **un plan possible** : d’autres problématiques et d’autres plans sont recevables, pourvu qu’ils répondent à la question posée et s’appuient sur l’œuvre et le parcours indiqués. Gestion du temps indicative : 10 minutes pour lire le sujet et choisir, 40 minutes pour annoter le texte ou rassembler les exemples et construire le plan, 2 h 40 pour rédiger, 20 minutes pour relire. Mode d’emploi de ce guidé : chercher seul d’abord, lire une indication en cas de blocage, reprendre sa recherche, puis seulement lire la solution.
+Chaque proposition ci-dessous est **un plan possible** : d’autres problématiques et d’autres plans sont recevables, pourvu qu’ils répondent à la question posée et s’appuient sur l’œuvre et le parcours indiqués. Les rapprochements proposés pour les parcours associés sont des exemples à adapter aux textes étudiés en classe. Gestion du temps indicative : 10 minutes pour lire le sujet et choisir, 40 minutes pour annoter le texte ou rassembler les exemples et construire le plan, 2 h 50 pour rédiger, 20 minutes pour relire. Mode d’emploi de ce guidé : chercher seul d’abord, lire une indication en cas de blocage, reprendre sa recherche, puis seulement lire la solution.
 
-**Rappels de cours.** Pour le commentaire composé : introduction (amorce, présentation de l’extrait, problématique, annonce des axes), développement en deux ou trois parties suivant les mouvements du texte, chaque paragraphe appuyé sur une citation exacte du texte et analysé (nommer le procédé, expliquer l’effet produit sur le lecteur), transitions entre les parties, conclusion qui répond à la problématique et ouvre sur un élargissement. Pour la dissertation : définir les termes de la question et la forme de la question (« ne tient-il qu’à… ? », « peut-on lire… comme… ? » appellent une réponse nuancée), borner le sujet (œuvre, parcours), poser une problématique et annoncer un plan en deux ou trois parties ; chaque partie développe une idée, illustrée par des exemples précis tirés de l’œuvre et du parcours et réellement exploités ; transitions ; conclusion qui synthétise la réponse et propose une ouverture.
+**Rappels de cours.** Pour le commentaire composé : introduction (amorce, présentation de l’extrait, problématique, annonce des axes), développement en deux ou trois parties organisées autour d’axes de lecture qui peuvent suivre les mouvements du texte, chaque paragraphe appuyé sur une citation exacte et analysée (nommer le procédé, expliquer l’effet produit sur le lecteur), transitions entre les parties, conclusion qui répond à la problématique, avec une ouverture éventuelle. Pour la dissertation : définir les termes de la question et étudier sa forme (« ne tient-il qu’à… ? », « peut-on lire… comme… ? » appellent une réponse nuancée), borner le sujet (œuvre, parcours), poser une problématique et annoncer un plan en deux ou trois parties ; chaque partie développe une idée, illustrée par des exemples précis tirés de l’œuvre, des textes du parcours et de la culture personnelle et réellement exploités ; transitions ; conclusion qui synthétise la réponse et peut proposer une ouverture.
 
 ## Sujet 1 — Commentaire : Denis Diderot, *Salon de 1767* (Hubert Robert, *Grande Galerie antique, éclairée du fond*)
 
@@ -26,24 +28,21 @@ L’extrait proposé est tiré du *Salon de 1767* : Diderot, qui rend compte de 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Quels sont les trois mouvements du passage, et quels mots marquent les tournants (« Tout s’anéantit », « Si le lieu d’une ruine », « Dans cet asile ») ?
+> Quels mots signalent le passage de la pensée de la mort aux effets du lieu, puis aux états du cœur ?
 
 > [!INDICATION]
-> Quels procédés remarquez-vous dans la première phrase (anaphore de « tout », antithèse entre ce qui passe et ce qui reste) ? Quel effet de sentence produent-elles ?
+> Comparez la phrase d’ouverture aux trois phrases suivantes. Comment la reprise de « tout » et celle de « Il n’y a que » donnent-elles aux pensées du critique la force de vérités générales ?
 
 > [!INDICATION]
-> Quels mots disent le refus de la mort et la révolte individuelle (« je ne veux pas mourir », « moi, moi seul ») ? Quelle image du temps les soutient (« deux éternités », rocher, vallon, forêt) ?
-
-> [!INDICATION]
-> Comment le passage passe-t-il de la méditation sur la mort au refuge intime : quels mots opposent la ruine au monde social (« tumulte », « villes », liste des maux) ?
+> Comment le cri « je ne veux pas mourir ! » et l’image du torrent font-ils ressortir la fragilité du « moi » ?
 
 ##### Solution
 
 Le passage s’organise en trois temps. D’abord une méditation sur la mort : « Les idées que les ruines réveillent en moi sont grandes », puis la sentence « Tout s’anéantit, tout périt, tout passe », l’antithèse « Il n’y a que le monde qui reste. Il n’y a que le temps qui dure », la métaphore « Je marche entre deux éternités », la comparaison de « mon existence éphémère » au « rocher qui s’affaisse », au « vallon qui se creuse », à la « forêt qui chancelle », aux « masses suspendues » qui « s’ébranlent », et le cri « et je ne veux pas mourir ! » contre « une loi générale qui s’exécute sur le bronze », achevé par la révolte « moi, moi seul, je prétends m’arrêter sur le bord, et fendre le flot qui coule à mes côtés ! ».
 
-Ensuite le paradoxe du refuge : « Si le lieu d’une ruine est périlleux, je frémis. Si je m’y promets le secret et la sécurité, je suis plus libre, plus seul, plus à moi, plus près de moi », les souvenirs (« C’est là que j’appelle mon ami. C’est là que je regrette mon amie »), l’énumération négative « sans trouble, sans témoins, sans importuns, sans jaloux », et l’éloignement du monde : « De ce lien, jusqu’aux habitants des villes, jusqu’aux demeures du tumulte, au séjour de l’intérêt des passions, des vices, des crimes, des préjugés, des erreurs, il y a loin. »
+Ensuite le paradoxe du refuge : « Si le lieu d’une ruine est périlleux, je frémis. Si je m’y promets le secret et la sécurité, je suis plus libre, plus seul, plus à moi, plus près de moi », l’appel à l’ami, le regret de l’amie et la rencontre imaginée au futur (« nous jouirons de nous »), l’énumération négative « sans trouble, sans témoins, sans importuns, sans jaloux », et l’éloignement du monde : « De ce lien, jusqu’aux habitants des villes, jusqu’aux demeures du tumulte, au séjour de l’intérêt des passions, des vices, des crimes, des préjugés, des erreurs, il y a loin. »
 
-Enfin la liberté : « Si mon âme est prévenue d’un sentiment tendre, je m’y livrerai sans gêne. Si mon cœur est calme, je goûterai toute la douceur de son repos », l’« asile désert, solitaire et vaste » où « je n’entends rien », et la phrase finale « Personne ne me presse et ne m’écoute. Je puis me parler tout haut, m’affliger, verser des larmes sans contrainte. »
+Enfin la liberté : « Si mon âme est prévenue d’un sentiment tendre, je m’y livrerai sans gêne. Si mon cœur est calme, je goûterai toute la douceur de son repos », l’« asile désert, solitaire et vaste » où « je n’entends rien », et les deux dernières phrases « Personne ne me presse et ne m’écoute. Je puis me parler tout haut, m’affliger, verser des larmes sans contrainte. »
 
 ### Problématique
 
@@ -51,7 +50,7 @@ Enfin la liberté : « Si mon âme est prévenue d’un sentiment tendre, je m�
 > Quelle tension le passage organise-t-il entre la grandeur de la méditation (le temps, la mort, les « deux éternités ») et l’intimité du refuge ?
 
 > [!INDICATION]
-> La contemplation du tableau d’Hubert Robert déclenche-t-elle seulement une pensée, ou aussi un sentiment de liberté ? Quels mots le passage fait-il passer de l’une à l’autre ?
+> La contemplation du tableau d’Hubert Robert déclenche-t-elle seulement une pensée, ou aussi un sentiment de liberté ? Quels mots marquent le passage de l’une à l’autre ?
 
 ##### Solution
 
@@ -59,7 +58,7 @@ Enfin la liberté : « Si mon âme est prévenue d’un sentiment tendre, je m�
 
 La question joint le moyen (la vue des ruines, le « je » du critique) et l’enjeu (passer de la pensée de la mort à la liberté de vivre à l’écart du monde).
 
-Une variante possible : « En quoi la ruine est-elle chez Diderot à la fois memento mori et asile ? » Elle convient si l’analyse met l’accent sur le paradoxe du lieu « périlleux » et « sûr ».
+Une variante possible : « En quoi la ruine est-elle chez Diderot à la fois memento mori et asile ? » Elle convient si l’analyse met l’accent sur le contraste entre le lieu « périlleux » et la promesse de « sécurité ».
 
 ### Plan détaillé
 
@@ -68,55 +67,55 @@ Le plan suit les trois mouvements du texte : la méditation sur le temps et la m
 #### Partie I — Une méditation sur le temps et la mort
 
 > [!INDICATION]
-> Relevez la première phrase et la sentence qui suit : quels procédés (anaphore, antithèse) et quel effet de sentence ?
+> Où apparaît la première exclamation ? Comparez son ton à celui des affirmations qui la précèdent.
 
 > [!INDICATION]
 > Analysez la métaphore des « deux éternités » et la comparaison de l’« existence éphémère » aux éléments (rocher, vallon, forêt, masses). Que devient le spectateur dans cette comparaison ?
 
 > [!INDICATION]
-> Étudiez le cri « et je ne veux pas mourir ! » et la révolte « moi, moi seul » : quels registres (pathétique, héroïque) se mêlent dans la fin du premier mouvement ?
+> Étudiez le cri « et je ne veux pas mourir ! » et la révolte « moi, moi seul » : que suggère « je prétends » sur les chances de résister au torrent ?
 
 ##### Solution
 
-- **I.1 — L’exclamation initiale.** « Les idées que les ruines réveillent en moi sont grandes » : le sujet est posé, la ruine parle à l’âme du spectateur.
-- **I.2 — La sentence et l’antithèse.** « Tout s’anéantit, tout périt, tout passe. Il n’y a que le monde qui reste. Il n’y a que le temps qui dure. » L’anaphore de « tout » dit l’universalité de la destruction ; l’antithèse oppose ce qui périt à ce qui demeure. « Qu’il est vieux ce monde ! Je marche entre deux éternités. » : la métaphore des deux éternités écrase le présent de l’homme.
-- **I.3 — La comparaison et le cri.** « les objets qui m’entourent m’annoncent une fin, et me résignent à celle qui m’attend » ; « mon existence éphémère » comparée au « rocher qui s’affaisse », au « vallon qui se creuse », à la « forêt qui chancelle », aux « masses suspendues au-dessus de ma tête, et qui s’ébranlent » ; « Je vois le marbre des tombeaux tomber en poussière ; et je ne veux pas mourir ! » ; « j’envie un faible tissu de fibres et de chair à une loi générale qui s’exécute sur le bronze ! » ; enfin « moi, moi seul, je prétends m’arrêter sur le bord, et fendre le flot qui coule à mes côtés ! » : la révolte individuelle contre le « torrent » des nations.
+- **I.1 — La déclaration initiale.** Dans « Les idées que les ruines réveillent en moi sont grandes », le dernier mot souligne l’ampleur de la réflexion personnelle que suscite le tableau.
+- **I.2 — La sentence et l’antithèse.** « Tout s’anéantit, tout périt, tout passe. Il n’y a que le monde qui reste. Il n’y a que le temps qui dure. » L’anaphore de « tout » dit l’universalité de la destruction ; l’antithèse oppose ce qui périt à ce qui demeure. L’exclamation « Qu’il est vieux ce monde ! » traduit l’étonnement du spectateur. Dans « Je marche entre deux éternités », la métaphore écrase le présent de l’homme.
+- **I.3 — La comparaison et le cri.** La longue interrogation compare l’« existence éphémère » du spectateur aux éléments qui se dégradent eux aussi. Diderot semble d’abord accepter sa fin (« me résignent à celle qui m’attend »), mais le cri « et je ne veux pas mourir ! » dément cette résignation. Dans « j’envie un faible tissu de fibres et de chair à une loi générale qui s’exécute sur le bronze ! », *envier* signifie ici *refuser quelque chose à quelqu’un*. Le critique voudrait soustraire sa chair fragile à la destruction qui atteint même le bronze. La répétition « moi, moi seul » souligne la démesure de sa prétention à résister au « torrent » qui emporte les nations.
 - *Transition* — Mais la ruine n’est pas seulement un memento mori : elle devient un refuge.
 
 #### Partie II — La ruine comme asile contre le monde
 
 > [!INDICATION]
-> Quels mots marquent le paradoxe du lieu « périlleux » et « sûr » ? Analysez la série « plus libre, plus seul, plus à moi, plus près de moi ».
+> Comparez les deux hypothèses introduites par « Si ». Quel mouvement dessine la série « plus libre, plus seul, plus à moi, plus près de moi » ?
 
 > [!INDICATION]
 > Quel rôle jouent l’anaphore de « C’est là que » et l’énumération « sans trouble, sans témoins, sans importuns, sans jaloux » ?
 
 > [!INDICATION]
-> Comment la dernière phrase du mouvement oppose-t-elle le « lien » de la ruine au monde social : que désigne la liste « intérêt des passions, des vices, des crimes, des préjugés, des erreurs » ?
+> Comment la dernière phrase du mouvement oppose-t-elle le « lien » intime au monde social : que désigne la liste « intérêt des passions, des vices, des crimes, des préjugés, des erreurs » ?
 
 ##### Solution
 
-- **II.1 — Le paradoxe du lieu.** « Si le lieu d’une ruine est périlleux, je frémis. Si je m’y promets le secret et la sécurité, je suis plus libre, plus seul, plus à moi, plus près de moi. » Le danger et le secret coexistent dans la même ruine.
-- **II.2 — Les souvenirs et l’intimité.** « C’est là que j’appelle mon ami. C’est là que je regrette mon amie. C’est là que nous jouirons de nous sans trouble, sans témoins, sans importuns, sans jaloux. C’est là que je sonde mon cœur. » L’anaphore rythme un retour à soi.
-- **II.3 — L’éloignement du monde.** « De ce lien, jusqu’aux habitants des villes, jusqu’aux demeures du tumulte, au séjour de l’intérêt des passions, des vices, des crimes, des préjugés, des erreurs, il y a loin. » La phrase la plus longue du passage condense en une liste de sept noms tout ce que la ruine écarte.
+- **II.1 — Le paradoxe du lieu.** « Si le lieu d’une ruine est périlleux, je frémis. Si je m’y promets le secret et la sécurité, je suis plus libre, plus seul, plus à moi, plus près de moi. » Les deux hypothèses opposent le frisson du danger à l’assurance du secret. La répétition de « plus » fait de la solitude un moyen de se retrouver.
+- **II.2 — Une intimité choisie.** « C’est là que » ouvre cinq phrases. Après l’évocation de l’ami et de l’amie, le futur « nous jouirons de nous » fait imaginer une réunion à deux. La répétition de « sans » écarte les regards indiscrets. Le passage de « mon cœur » à « le sien » associe la connaissance de soi à celle de l’autre.
+- **II.3 — L’éloignement du monde.** « De ce lien, jusqu’aux habitants des villes, jusqu’aux demeures du tumulte, au séjour de l’intérêt des passions, des vices, des crimes, des préjugés, des erreurs, il y a loin. » La répétition de « jusqu’aux » et l’accumulation retardent « il y a loin ». La phrase fait ainsi sentir la distance qui sépare l’intimité des ruines du tumulte des villes.
 - *Transition* — Reste à dire quelle liberté naît de cette solitude.
 
 #### Partie III — La liberté retrouvée dans la solitude
 
 > [!INDICATION]
-> Analysez l’antithèse « sentiment tendre » / « repos » du cœur : quels deux états sans contrainte le passage ouvre-t-il ?
+> Observez les deux phrases qui commencent par « Si » et s’achèvent au futur. Quelle liberté le critique s’accorde-t-il dans chacun des deux cas ?
 
 > [!INDICATION]
-> Quels effets produisent le triple adjectif « désert, solitaire et vaste » et la phrase « j’ai rompu avec tous les embarras de la vie » ?
+> Quels effets produisent les trois adjectifs « désert, solitaire et vaste » et le passé composé dans « j’ai rompu avec tous les embarras de la vie » ?
 
 > [!INDICATION]
 > Comment la dernière phrase libère-t-elle la parole : que dit le rythme « me parler tout haut, m’affliger, verser des larmes sans contrainte » ?
 
 ##### Solution
 
-- **III.1 — Deux états sans gêne.** « Si mon âme est prévenue d’un sentiment tendre, je m’y livrerai sans gêne. Si mon cœur est calme, je goûterai toute la douceur de son repos. »
-- **III.2 — L’asile.** « Dans cet asile désert, solitaire et vaste, je n’entends rien, j’ai rompu avec tous les embarras de la vie. » L’espace vide devient un espace à soi.
-- **III.3 — La parole libérée.** « Personne ne me presse et ne m’écoute. Je puis me parler tout haut, m’affliger, verser des larmes sans contrainte. » Le rythme des trois verbes dit une liberté enfin retrouvée.
+- **III.1 — Deux états sans gêne.** « Si mon âme est prévenue d’un sentiment tendre, je m’y livrerai sans gêne. Si mon cœur est calme, je goûterai toute la douceur de son repos. » Le parallélisme place sur le même plan la liberté de s’abandonner à l’émotion et celle de savourer le calme.
+- **III.2 — L’asile.** « Dans cet asile désert, solitaire et vaste, je n’entends rien, j’ai rompu avec tous les embarras de la vie. » Les trois adjectifs font de l’espace vide un espace à soi. Le passé composé marque une rupture accomplie dont le silence présent est le signe.
+- **III.3 — La parole libérée.** « Personne ne me presse et ne m’écoute. Je puis me parler tout haut, m’affliger, verser des larmes sans contrainte. » Le rythme des trois infinitifs dit une liberté enfin retrouvée.
 - *Transition* — Ainsi la contemplation du tableau débouche sur un autoportrait de l’âme.
 
 > [!METHODE]
@@ -126,10 +125,10 @@ Le plan suit les trois mouvements du texte : la méditation sur le temps et la m
 
 | Référence | Apport précis | Place dans le plan |
 | --- | --- | --- |
-| « Les idées que les ruines réveillent en moi sont grandes » | L’exclamation initiale | I.1 |
+| « Les idées que les ruines réveillent en moi sont grandes » | La déclaration initiale | I.1 |
 | « Tout s’anéantit, tout périt, tout passe. Il n’y a que le monde qui reste. Il n’y a que le temps qui dure » | La sentence et l’antithèse | I.2 |
 | « Je marche entre deux éternités » | La métaphore du temps | I.2 |
-| « ce rocher qui s’affaisse, ce vallon qui se creuse, cette forêt qui chancelle » | La comparaison de l’existence éphémère | I.3 |
+| « ce rocher qui s’affaisse, de ce vallon qui se creuse, de cette forêt qui chancelle » | La comparaison de l’existence éphémère | I.3 |
 | « et je ne veux pas mourir ! » ; « moi, moi seul, je prétends m’arrêter sur le bord » | Le cri et la révolte individuelle | I.3 |
 | « Si le lieu d’une ruine est périlleux, je frémis. Si je m’y promets le secret et la sécurité, je suis plus libre, plus seul, plus à moi, plus près de moi » | Le paradoxe du refuge | II.1 |
 | « sans trouble, sans témoins, sans importuns, sans jaloux » | L’énumération négative | II.2 |
@@ -140,7 +139,7 @@ Le plan suit les trois mouvements du texte : la méditation sur le temps et la m
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Faites partir l’introduction d’un constat sur la ruine comme lieu de méditation, puis présentez l’extrait (Diderot, *Salon de 1767*, tableau d’Hubert Robert) et annoncez les axes. Dans la conclusion, répondez à la problématique et élargissez au thème de la liberté dans la solitude.
+> Faites partir l’introduction d’un constat sur la ruine comme lieu de méditation, puis présentez l’extrait (Diderot, *Salon de 1767*, tableau d’Hubert Robert) et annoncez les axes. Dans la conclusion, répondez à la problématique et envisagez un rapprochement avec la méditation romantique sur les ruines.
 
 ##### Solution
 
@@ -161,14 +160,14 @@ Ainsi, l’extrait du *Salon de 1767* fait des ruines le théâtre d’une doubl
 > Ne confondez pas le chapeau (Diderot critique d’art, tableau d’Hubert Robert) et le texte : on cite le texte dans le commentaire, on utilise le chapeau pour situer.
 
 > [!PIEGE]
-> Ne dites pas que la ruine « console » d’emblée : le texte passe d’abord par le cri « je ne veux pas mourir ! » avant de trouver le refuge ; l’ordre des mouvements compte.
+> Ne dites pas que la ruine console d’emblée : le texte passe d’abord par le cri « je ne veux pas mourir ! » avant de trouver le refuge ; l’ordre des mouvements compte.
 
 > [!JURY]
 > Dans un commentaire composé, on attend une problématique explicite, un plan annoncé et suivi, des citations exactes du texte analysées (procédé nommé, effet expliqué), et une conclusion qui répond à la problématique ; un résumé du passage ou une liste d’idées ne sauraient tenir lieu de commentaire.
 
 ### Bilan
 
-Sur ce passage, la méthode consiste à suivre les trois mouvements du discours et à rattacher chaque procédé à l’effet produit : la sentence et l’antithèse (I), le paradoxe et l’énumération (II), l’exclamation et le rythme final (III). Cette méthode vaut pour tout texte lyrique en « je » où un spectacle (ici un tableau) déclenche une méditation intime.
+Sur ce passage, la méthode consiste à suivre les trois mouvements du discours et à rattacher chaque procédé à l’effet produit : la sentence, l’antithèse et l’exclamation (I), le paradoxe et l’énumération (II), le parallélisme et le rythme final (III). Cette méthode vaut pour tout texte lyrique en « je » où un spectacle (ici un tableau) déclenche une méditation intime.
 
 ## Sujet A — Dissertation : Abbé Prévost, *Manon Lescaut* (1731), parcours « personnages en marge, plaisirs du romanesque »
 
@@ -181,7 +180,7 @@ Le sujet A relève du roman et du récit du Moyen Âge au XXIe siècle et porte 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Soulignez « plaisir de lire », « ne tient-il qu’à », « passion amoureuse » : que signifie « plaisir de lire » au-delà de l’émotion ?
+> Soulignez « plaisir de lire », « ne tient-il qu’au récit », « passion amoureuse » : que signifie « plaisir de lire » au-delà de l’émotion ?
 
 > [!INDICATION]
 > Quels autres plaisirs un roman peut-il procurer (suspense, aventures, morale, style) ? Lesquels le parcours « personnages en marge, plaisirs du romanesque » annonce-t-il déjà ?
@@ -199,7 +198,7 @@ Le sujet A relève du roman et du récit du Moyen Âge au XXIe siècle et porte 
 > Quelle tension peut-on dégager entre le cœur (la passion) et l’aventure (le romanesque) dans le plaisir de lire ?
 
 > [!INDICATION]
-> Le lecteur de *Manon Lescaut* est-il surtout ému par l’amour de des Grieux, ou surtout tenu en haleine par les péripéties ?
+> Le lecteur de *Manon Lescaut* est-il surtout ému par l’amour du chevalier, ou surtout tenu en haleine par les péripéties ?
 
 ##### Solution
 
@@ -214,46 +213,46 @@ Le plan pèse successivement les trois plaisirs du lecteur : la passion (mais m�
 #### Partie I — Le plaisir de la passion amoureuse, mêlé de souffrance
 
 > [!INDICATION]
-> Quels moments du roman font partager au lecteur l’amour de des Grieux (rencontre, élans, ruptures, jalousie) ?
+> Quels moments du roman font partager au lecteur l’amour du chevalier (rencontre, élans, ruptures, jalousie) ?
 
 > [!INDICATION]
 > Pourquoi ce plaisir n’est-il pas pur : quelles scènes mêlent l’amour à l’intérêt, à la tricherie, à la douleur ?
 
 ##### Solution
 
-- **I.1 — L’amour absolu.** Dès la rencontre à Amiens, des Grieux raconte un amour qui le pousse à tout quitter pour suivre Manon.
-- **I.2 — Les à-coups de la passion.** Ruptures, reprises, jalousie lorsque Manon le quitte pour le riche G.M. : le lecteur partage ces mouvements du cœur.
-- **I.3 — La souffrance et la fin.** La déportation en Louisiane et la mort de Manon dans les bras de des Grieux : le plaisir de la passion est traversé par la douleur, et naît aussi de cette ambiguïté.
+- **I.1 — L’amour absolu.** Dès la rencontre à Amiens, des Grieux raconte un amour qui le pousse à tout quitter pour suivre Manon. À Saint-Sulpice, le contraste entre sa réussite de théologien et son silence devant Manon au parloir rend sensible la force de la passion.
+- **I.2 — Les à-coups de la passion.** Dans sa lettre, Manon vante les présents du jeune G. M. et se dit fidèle au chevalier. Le lecteur peut sourire de la contradiction et partager la jalousie de celui qui raconte.
+- **I.3 — La souffrance et le récit.** Des Grieux choisit de suivre Manon déportée en Louisiane. Il évoque les mains de la jeune femme mourante qui serrent les siennes, puis renonce à rapporter ses dernières paroles. Sa retenue suscite la compassion.
 - *Transition* — Mais le lecteur n’est pas seulement ému : il est aussi entraîné.
 
 #### Partie II — Le plaisir du romanesque
 
 > [!INDICATION]
-> Quels épisodes relancent le récit (fuites à Paris, duels, ruses, emprisonnements, évasions, déportation) ?
+> Comment le souper avec le vieux G. M. et le projet de mariage en Louisiane font-ils basculer le sort du couple ?
 
 > [!INDICATION]
-> En quoi le récit enchâssé (des Grieux racontant ses mémoires) crée-t-il du suspense et du plaisir à lire ?
+> À quel moment découvre-t-on Manon enchaînée ? Que reste-t-il à comprendre quand le chevalier entreprend son récit à Calais ?
 
 ##### Solution
 
-- **II.1 — Les péripéties.** Fuites, duels, ruses, emprisonnements et évasions, changements de fortune : chaque épisode rebondit sur le précédent.
-- **II.2 — Le suspense.** Le lecteur avance de péripétie en péripétie, toujours surpris, jusqu’à la scène finale en Louisiane.
-- **II.3 — Le plaisir du récit.** On lit *Manon Lescaut* autant pour savoir ce qui va arriver que pour suivre le cœur de des Grieux : le plaisir vient de cette double attente.
+- **II.1 — Les péripéties.** Le chevalier se fait passer pour le petit frère de Manon devant le vieux G. M. L’arrestation des amants puis les évasions font succéder l’inquiétude au plaisir de la comédie.
+- **II.2 — Le suspense.** En Louisiane, le projet de mariage révèle que les amants ne sont pas mariés. Le gouverneur destine alors Manon à son neveu Synnelet. Le bonheur espéré fait place au duel et à la fuite.
+- **II.3 — Le plaisir du récit enchâssé.** Le narrateur voit d’abord Manon enchaînée. À Calais, le chevalier lui raconte de vive voix les événements qui ont conduit au convoi, puis la mort de Manon et son propre retour en France avec Tiberge. La curiosité du lecteur porte à la fois sur les causes du malheur et sur son issue.
 - *Transition* — Enfin, le roman fait vivre une vie en marge.
 
 #### Partie III — L’expérience des marges
 
 > [!INDICATION]
-> En quoi Manon et des Grieux vivent-ils en marge de la société (dettes, tricheries, prison, déportation) ?
+> Quelles transgressions éloignent Manon et des Grieux de la société ? Lequel des deux est condamné à la déportation ?
 
 > [!INDICATION]
-> Quels autres personnages (Tiberge, G.M.) éclairent cette vie aux marges ? Quel plaisir plus trouble le lecteur y éprouve-t-il ?
+> Comment Tiberge réagit-il aux fautes de son ami ? Le lecteur est-il obligé d’approuver le chevalier pour s’intéresser à lui ?
 
 ##### Solution
 
-- **III.1 — Des vies hors des lois.** Dettes, tricheries, prison, déportation : le roman fait passer ses héros de la vie galante aux bas-fonds.
-- **III.2 — Les figures de la marge.** Tiberge, l’ami fidèle ; G.M., le rival d’un jour : un monde où l’argent et le désir règlent les conduites.
-- **III.3 — Le plaisir de la liberté dangereuse.** Le lecteur éprouve par le récit une vie libre et aventureuse : un plaisir plus trouble, qui n’est pas celui de la seule passion.
+- **III.1 — Des vies hors des lois.** Le chevalier de bonne famille en vient à tricher au jeu pour entretenir Manon. En présentant la fraude comme une nécessité, il cherche à gagner la sympathie du lecteur.
+- **III.2 — Un contrepoint moral.** Tiberge secourt son ami sans approuver sa conduite. Dans *Les Misérables*, le don des chandeliers par l’évêque de Digne ouvre à Jean Valjean la possibilité d’une vie nouvelle. Chez Prévost, les secours répétés de Tiberge laissent planer la crainte d’une rechute.
+- **III.3 — Le plaisir de la liberté dangereuse.** Vivre par procuration l’aventure du chevalier, c’est aussi se surprendre à prendre son parti tout en désapprouvant ses actes.
 - *Transition* — Ainsi, le plaisir de lire est un mélange.
 
 > [!METHODE]
@@ -263,10 +262,11 @@ Le plan pèse successivement les trois plaisirs du lecteur : la passion (mais m�
 
 | Référence | Apport précis | Place dans le plan |
 | --- | --- | --- |
-| Abbé Prévost, *Manon Lescaut* (1731) : la rencontre à Amiens, l’amour de des Grieux | La passion amoureuse | I.1 et I.2 |
-| *Manon Lescaut* : les ruptures, la jalousie, G.M. | Le plaisir mêlé de souffrance | I.2 et I.3 |
-| *Manon Lescaut* : fuites, duels, emprisonnements, évasions, déportation en Louisiane | Le romanesque et le suspense | II.1 et II.2 |
-| *Manon Lescaut* : dettes, tricheries, prison, mort de Manon | Les personnages en marge | III.1 |
+| Abbé Prévost, *Manon Lescaut* (1731) — Amiens et les retrouvailles à Saint-Sulpice | La force de la passion | I.1 |
+| *Manon Lescaut* — La lettre au sujet du jeune G. M. et les adieux en Louisiane | De la jalousie à la compassion | I.2 et I.3 |
+| *Manon Lescaut* — Le souper avec le vieux G. M., le duel avec Synnelet et le récit du convoi | Les rebondissements et le suspense | II.1 à II.3 |
+| *Manon Lescaut* — La tricherie du chevalier et l’aide de Tiberge | La tentation d’excuser les fautes du héros | III.1 et III.2 |
+| Victor Hugo, *Les Misérables* (1862) — Le don des chandeliers | Exemple de texte du parcours sur le regard porté sur un exclu | III.2 |
 | Stendhal, *Le Rouge et le Noir* (1830) : la passion de Julien Sorel mêlée à l’ascension sociale | Le même mélange cœur/aventure | Conclusion |
 
 ### Introduction et conclusion rédigées
@@ -278,11 +278,11 @@ Le plan pèse successivement les trois plaisirs du lecteur : la passion (mais m�
 
 **Introduction**
 
-« Le plaisir de lire *Manon Lescaut* ne tient-il qu’au récit d’une passion amoureuse ? » Telle est la question posée sur le roman de l’abbé Prévost (1731), lu au parcours « personnages en marge, plaisirs du romanesque ». Le récit raconte les amours du chevalier des Grieux et de Manon, une jeune femme rencontrée à Amiens que des Grieux aime jusqu’à la ruine, la prison et la déportation en Louisiane, où elle meurt. Lire *Manon Lescaut*, c’est d’abord suivre une passion amoureuse, avec ses élans et ses déchirements ; mais c’est aussi goûter les péripéties d’un récit toujours relancé, et faire l’expérience de vies vécues en marge de la société. Nous verrons que le plaisir de la passion est réel, mais mêlé de souffrance ; que le romanesque y ajoute le plaisir de l’aventure ; que le lecteur trouve enfin dans les marges du récit un plaisir plus trouble.
+« Le plaisir de lire *Manon Lescaut* ne tient-il qu’au récit d’une passion amoureuse ? » Telle est la question posée sur le roman de l’abbé Prévost (1731), étudié dans le cadre du parcours « personnages en marge, plaisirs du romanesque ». Le récit retrace les amours du chevalier des Grieux et de Manon, rencontrée à Amiens. Quand Manon est déportée en Louisiane, le chevalier choisit de la suivre. C’est là qu’elle meurt. Lire *Manon Lescaut*, c’est d’abord suivre une passion amoureuse, avec ses élans et ses déchirements ; mais c’est aussi goûter les péripéties d’un récit toujours relancé, et faire l’expérience de vies vécues en marge de la société. Nous verrons que le plaisir de la passion est réel, mais mêlé de souffrance ; que le romanesque y ajoute le plaisir de l’aventure ; que le lecteur trouve enfin dans les marges du récit un plaisir plus trouble.
 
 **Conclusion**
 
-Ainsi, le plaisir de lire *Manon Lescaut* ne tient pas qu’au récit d’une passion amoureuse. Il tient au va-et-vient entre le cœur et l’aventure : la passion émeut, le romanesque entraîne, et la vie en marge fait éprouver au lecteur une liberté dangereuse. Le roman de Prévost est un livre où le plaisir de lire naît de ce mélange. On peut rapprocher cette mécanique du *Rouge et le Noir* de Stendhal (1830), où la passion de Julien Sorel pour Mme de Rênal se mêle elle aussi à l’ascension sociale et aux péripéties, pour le même plaisir du lecteur.
+Ainsi, le plaisir de lire *Manon Lescaut* ne tient pas qu’au récit d’une passion amoureuse. Il tient au va-et-vient entre le cœur et l’aventure : la passion émeut, le romanesque entraîne, et la vie en marge fait éprouver au lecteur une liberté dangereuse. Le roman de Prévost est un livre où le plaisir de lire naît de ce mélange. On peut rapprocher ce mélange de celui que l’on trouve dans *Le Rouge et le Noir* de Stendhal (1830). La passion de Julien Sorel pour Mme de Rênal s’y mêle à l’ambition sociale, jusqu’à compromettre l’ascension du héros.
 
 ### Pièges à éviter
 
@@ -335,13 +335,13 @@ Le sujet B relève du roman et du récit du Moyen Âge au XXIe siècle et porte 
 
 ##### Solution
 
-**Problématique retenue** — En quoi *La Peau de chagrin* peut-elle se lire comme le tableau d’un monde exténué, et quelle leçon le roman tire-t-il de cette exténuation ?
+**Problématique retenue** — En quoi *La Peau de chagrin* peut-elle se lire comme le tableau d’un monde exténué, et cette lecture rend-elle compte de toutes les formes d’énergie qui animent le roman ?
 
-La question demande de vérifier le « tableau » et d’en tirer une leçon. Une variante possible : « En quoi le roman montre-t-il que vouloir consume la vie, et que la sagesse consiste à renoncer à vouloir ? »
+La formule « Peut-on lire » invite à éprouver la portée et les limites de cette interprétation. On peut aussi se demander comment Balzac donne tant de vie au tableau d’une société qui s’épuise.
 
 ### Plan détaillé
 
-Le plan vérifie d’abord le tableau d’une société de jouissance, puis montre la vie du héros comme usure progressive, et enfin la leçon du roman. Plan notionnel, non résumé du récit.
+Le plan vérifie d’abord l’hypothèse à l’échelle de la société parisienne, puis à celle du héros. La dernière partie en examine les limites en interrogeant le prix du renoncement et la place de la création.
 
 #### Partie I — Le tableau d’une société de jouissance
 
@@ -349,13 +349,13 @@ Le plan vérifie d’abord le tableau d’une société de jouissance, puis mont
 > Quels lieux et quelles pratiques (salons, festins, jeux, dettes) montrent une société qui dépense son énergie sans mesure ?
 
 > [!INDICATION]
-> En quoi Raphaël dilapide-t-il sa fortune : que révèle ce comportement du monde parisien du roman ?
+> À quel moment Raphaël perd-il sa dernière pièce d’or ? Comparez le début du festin de Taillefer au réveil des convives.
 
 ##### Solution
 
-- **I.1 — Les lieux de la dépense.** Salons, festins, jeux : le roman peint un monde de bruit et d’excès.
-- **I.2 — La dilapidation.** Raphaël dépense sa fortune ; chaque plaisir en appelle un autre, plus fort.
-- **I.3 — Une société qui se consume.** La vie s’y brûle par petites journées : le monde lui-même est exténué par ses excès.
+- **I.1 — Les lieux de la dépense.** De la maison de jeu au festin de Taillefer, le roman peint un monde où l’argent et les forces vitales se dépensent ensemble.
+- **I.2 — La dilapidation.** Raphaël perd sa dernière pièce d’or avant de recevoir le talisman. Son récit à Émile explique après coup la dissipation de ses dernières ressources. L’immense héritage viendra plus tard.
+- **I.3 — Une société qui se consume.** Au matin, le silence et les visages défaits des convives contrastent avec le tumulte et le luxe de la veille. Le festin condense en une nuit l’usure d’une société.
 - *Transition* — Mais le cœur du roman est la vie comme usure.
 
 #### Partie II — La vie comme usure : le talisman
@@ -364,58 +364,59 @@ Le plan vérifie d’abord le tableau d’une société de jouissance, puis mont
 > Que se passe-t-il à chaque vœu exaucé par la peau de chagrin ? Que matérialise le rétrécissement de la peau ?
 
 > [!INDICATION]
-> En quoi « vouloir » use-t-il la vie de Raphaël : quels vœux le rapprochent de la mort ?
+> En quoi le désir use-t-il la vie de Raphaël : quels vœux le rapprochent de la mort ?
 
 ##### Solution
 
-- **II.1 — Le pacte du talisman.** La peau exauce tous les vœux, mais se rétrécit à chaque désir satisfait : la vie diminue à mesure qu’on obtient.
-- **II.2 — Vouloir consume.** Raphaël veut la richesse, l’amour, la gloire ; chaque conquête le rapproche de la mort.
-- **II.3 — La mort du héros.** Le roman s’achève sur la mort de Raphaël, usé d’avoir trop voulu : le tableau culmine dans le corps du héros.
-- *Transition* — Pourtant le roman tire une leçon de cette destruction.
+- **II.1 — Le pacte du talisman.** La peau exauce les vœux et rétrécit à chaque désir satisfait. Sa surface rend visible la durée de vie qui reste au héros.
+- **II.2 — Un gain qui se paie de vie.** À l’annonce de l’héritage, la peau est plus petite que le contour tracé par Émile sur une serviette. Raphaël mesure aussi au compas ce que lui a coûté une matinée avec Pauline.
+- **II.3 — La mort du héros.** À la fin de *L’Agonie*, Pauline sent la peau se contracter dans sa main à mesure que renaît le désir de Raphaël. L’épuisement prend une forme sensible jusque dans les derniers instants du héros.
+- *Transition* — Si le désir consume la vie, suffit-il d’y renoncer pour vivre ?
 
-#### Partie III — La leçon : une énergie mesurée
-
-> [!INDICATION]
-> Quelle sagesse Raphaël découvre-t-il vers la fin : que faut-il préférer au « vouloir » et au « pouvoir » ?
+#### Partie III — Les limites du tableau d’un monde exténué
 
 > [!INDICATION]
-> Quels rapprochements possibles avec le parcours « création et destruction » et avec la culture personnelle (Goethe, *Faust*, 1808) ?
+> Qui oppose le savoir au vouloir et au pouvoir ? Que devient cet idéal quand Raphaël retrouve l’antiquaire avec Euphrasie ? Quelle vie le héros mène-t-il lui-même sous la surveillance de Jonathas ?
+
+> [!INDICATION]
+> Que faisait Raphaël dans sa mansarde ? Comment la création peut-elle à la fois manifester et épuiser les forces de l’artiste ?
 
 ##### Solution
 
-- **III.1 — Savoir et voir plutôt que vouloir.** Vers la fin, Raphaël comprend qu’il faut cesser de vouloir pour vivre : aimer, contempler, renoncer.
-- **III.2 — Deux mondes opposés.** Celui de la dépense et de la destruction, et celui de la mesure et de la vie.
-- **III.3 — Ouverture.** Chez Goethe, *Faust* (1808) passe lui aussi un pacte qui consume sa vie, et la rédemption y passe par l’amour et le renoncement au désir tout-puissant.
-- *Transition* — Ainsi le roman est bien le tableau d’un monde exténué, mais par l’excès d’énergie.
+- **III.1 — Une sagesse mise à l’épreuve.** C’est l’antiquaire qui prône le calme du savoir dès le début. Son plaisir à s’afficher avec Euphrasie fragilise cette leçon. Raphaël, lui, fait tout prévoir par Jonathas et cherche refuge dans le sommeil. La survie se paie d’une perte de liberté.
+- **III.2 — L’énergie créatrice.** Le travail de Raphaël sur sa *Théorie de la volonté* témoigne d’une puissance intellectuelle que le seul constat d’épuisement laisse dans l’ombre. L’acharnement de Frenhofer dans *Le Chef-d’œuvre inconnu* montre que la création peut elle-même devenir destructrice.
+- **III.3 — La force de l’invention romanesque.** Balzac fait voir l’usure de la vie grâce à une trouvaille fantastique, le rétrécissement du talisman. L’invention du romancier donne vie au tableau de l’épuisement.
+- *Transition* — Le désir qui consume les forces du héros donne aussi son prix à la vie.
 
 > [!METHODE]
-> Pour une question en « peut-on lire… comme… ? », confrontez l’hypothèse (le « tableau d’un monde exténué ») aux éléments précis du roman : d’abord oui, mais en précisant de quelle exténuation il s’agit.
+> Pour une question en « peut-on lire… comme… ? », confrontez l’hypothèse à des scènes précises, puis cherchez ce que cette lecture laisse de côté.
 
 ### Références et exemples
 
 | Référence | Apport précis | Place dans le plan |
 | --- | --- | --- |
-| Balzac, *La Peau de chagrin* (1831) : les salons, festins, jeux, dettes de la société parisienne | Le monde de la dépense | I.1 et I.3 |
-| *La Peau de chagrin* : Raphaël dilapide sa fortune | Le héros entraîné par le monde | I.2 |
-| *La Peau de chagrin* : la peau de chagrin exauce les vœux et se rétrécit à chaque désir | Le talisman, matérialisation de l’usure | II.1 et II.2 |
-| *La Peau de chagrin* : la mort de Raphaël, usé d’avoir trop voulu | La culmination du tableau | II.3 |
-| *La Peau de chagrin* : la sagesse finale (aimer, contempler, renoncer plutôt que vouloir) | La leçon du roman | III.1 |
-| Goethe, *Faust* (1808) : le pacte et la rédemption par l’amour | Le même thème du désir qui consume | III.3 et conclusion |
+| Balzac, *La Peau de chagrin* (1831) — Le festin chez Taillefer et le réveil des convives | L’épuisement collectif | I.1 et I.3 |
+| *La Peau de chagrin* — La dernière pièce d’or perdue avant la rencontre de l’antiquaire | L’épuisement précède le pacte | I.2 |
+| *La Peau de chagrin* — La serviette et le compas | L’usure de la vie devient mesurable | II.1 et II.2 |
+| *La Peau de chagrin* — Pauline tient la peau qui se contracte | La mort de Raphaël au retour du désir | II.3 |
+| *La Peau de chagrin* — L’antiquaire avec Euphrasie et la vie réglée par Jonathas | Les limites du renoncement | III.1 |
+| Balzac, *Le Chef-d’œuvre inconnu* (1831) — La toile de Frenhofer | Exemple de texte du parcours sur la création qui tourne à la destruction | III.2 |
+| Goethe, *Faust* (1808) — Le pari avec Méphistophélès | Le prix d’un instant de bonheur | Conclusion |
 
 ### Introduction et conclusion rédigées
 
 > [!INDICATION]
-> Ouvrez sur la définition d’un « monde exténué », présentez le roman et le talisman, annoncez le plan. En conclusion, rapprochez de Goethe et dites ce que la leçon change pour le lecteur.
+> Ouvrez sur la définition d’un « monde exténué », présentez le roman et le talisman, annoncez le plan. En conclusion, comparez le coût du désir chez Balzac et les conditions du pari de Faust chez Goethe.
 
 ##### Solution
 
 **Introduction**
 
-« Peut-on lire *La Peau de chagrin* comme le tableau d’un monde exténué ? » Telle est la question posée sur le roman de Balzac (1831), lu au parcours « les romans de l’énergie : création et destruction ». Un monde exténué est un monde où la vie s’use, où l’énergie se dépense jusqu’à l’épuisement. Or le roman raconte l’histoire de Raphaël de Valentin, jeune homme qui reçoit d’un antiquaire une peau de chagrin magique : elle exauce tous ses vœux, mais se rétrécit à chaque désir satisfait, rongeant la vie de celui qui la porte. Nous verrons d’abord le tableau d’une société de jouissance qui dilapide l’énergie, puis la vie du héros comme usure progressive, enfin la leçon que le roman tire de cette destruction.
+« Peut-on lire *La Peau de chagrin* comme le tableau d’un monde exténué ? » Telle est la question posée sur le roman de Balzac (1831), étudié dans le cadre du parcours « les romans de l’énergie : création et destruction ». Un monde exténué est un monde où la vie s’use, où l’énergie se dépense jusqu’à l’épuisement. Or le roman raconte l’histoire de Raphaël de Valentin, jeune homme qui reçoit d’un antiquaire une peau de chagrin magique : elle exauce tous ses vœux, mais se rétrécit à chaque désir satisfait, rongeant la vie de celui qui la porte. Nous verrons d’abord le tableau d’une société de jouissance qui dilapide l’énergie, puis la vie du héros comme usure progressive, enfin ce qui, dans le roman, résiste à cette image de l’épuisement.
 
 **Conclusion**
 
-Ainsi, on peut lire *La Peau de chagrin* comme le tableau d’un monde exténué : la société parisienne y dépense son énergie en plaisirs, et le héros s’use à vouloir, jusqu’à la mort. Mais cette exténuation n’est pas une fatalité : le roman en fait une leçon, et invite à une énergie mesurée, créatrice sans être destructrice. On peut rapprocher cette leçon du *Faust* de Goethe (1808), où le héros lui aussi passe un pacte qui consume sa vie, et où la rédemption passe, comme chez Balzac, par l’amour et le renoncement à la toute-puissance du désir.
+Ainsi, on peut lire *La Peau de chagrin* comme le tableau d’un monde exténué : la société parisienne y dépense son énergie en plaisirs, et le héros s’use à vouloir, jusqu’à la mort. Pourtant, le roman fait aussi sentir la puissance du désir qui pousse à aimer et à créer. Renoncer à tout désir condamnerait le héros à une existence vide. Le rapprochement avec le *Faust* de Goethe (1808) éclaire ce dilemme. Faust perdra son pari avec Méphistophélès s’il souhaite retenir un instant de bonheur parfait. Raphaël, lui, paie de sa vie chaque instant de satisfaction.
 
 ### Pièges à éviter
 
@@ -433,13 +434,13 @@ Ainsi, on peut lire *La Peau de chagrin* comme le tableau d’un monde exténué
 
 ### Bilan
 
-Sur ce sujet, on retiendra la vérification de l’hypothèse par le roman : société de jouissance, talisman, mort du héros, leçon finale. La question « peut-on lire… comme… ? » se traite par des éléments précis du récit, jamais par des généralités sur le XIXe siècle.
+Sur ce sujet, on retiendra la vérification de l’hypothèse par le roman : société de jouissance, talisman, mort du héros, limites du renoncement et énergie créatrice. La question « peut-on lire… comme… ? » se traite par des éléments précis du récit, jamais par des généralités sur le XIXe siècle.
 
-## Sujet C — Dissertation : Colette, *Sido* suivi de *Les Vrilles de la vigne* (1934), parcours « la célébration du monde »
+## Sujet C — Dissertation : Colette, *Sido* (1930) suivi de *Les Vrilles de la vigne* (1908), parcours « la célébration du monde »
 
 ### Présentation du sujet
 
-Le sujet C relève du roman et du récit du Moyen Âge au XXIe siècle et porte sur *Sido* suivi de *Les Vrilles de la vigne* de Colette (*Les Vrilles de la vigne*, 1934), au parcours « la célébration du monde ». La question — « Peut-on considérer *Sido* et *Les Vrilles de la vigne* comme des œuvres de l’émerveillement ? » — invite à vérifier si les livres célèbrent le monde par l’émerveillement. Le devoir s’appuie sur les œuvres, sur les textes du parcours et sur la culture personnelle.
+Le sujet C relève du roman et du récit du Moyen Âge au XXIe siècle et porte sur *Sido* (1930) suivi de *Les Vrilles de la vigne* (1908) de Colette, au parcours « la célébration du monde ». La question — « Peut-on considérer *Sido* et *Les Vrilles de la vigne* comme des œuvres de l’émerveillement ? » — invite à vérifier si les livres célèbrent le monde par l’émerveillement. Le devoir s’appuie sur les œuvres, sur les textes du parcours et sur la culture personnelle.
 
 **Rappel de cours.** L’émerveillement est le mouvement par lequel le monde, même familier, paraît neuf. Chez Colette, il passe par la précision des souvenirs d’enfance, le regard posé sur la nature, la mère, les sens (odeurs, saveurs). On analyse ce regard avant de juger.
 
@@ -452,16 +453,16 @@ Le sujet C relève du roman et du récit du Moyen Âge au XXIe siècle et porte 
 > La forme « peut-on considérer… comme… ? » appelle-t-elle une réponse oui/non, ou nuancée ? Quels éléments des œuvres montrent un émerveillement, et lesquels le nuancent ?
 
 > [!INDICATION]
-> Quels thèmes des deux livres (enfance, mère, jardin, vigne, vendanges, maladie, mort) faut-il mobiliser ?
+> Comparez la scène du merle dans *Sido* au récit du rossignol qui ouvre *Les Vrilles de la vigne*. Qu’est-ce qui surprend dans le comportement des oiseaux et dans celui de leurs observatrices ?
 
 ##### Solution
 
-« Œuvres de l’émerveillement » : des livres où le monde paraît digne d’être célébré parce qu’il est regardé avec des yeux neufs. La forme « peut-on considérer… comme… ? » appelle une réponse nuancée : *Sido* émerveille devant l’enfance et la mère, mais *Les Vrilles de la vigne* mêlent à l’émerveillement la maladie et la mort de Sido. Le parcours « la célébration du monde » invite à lire les deux livres comme un même regard posé sur le monde natal — la maison, le jardin, la vigne, les vendanges — et sur la mère. Bornes du sujet : *Sido* et *Les Vrilles de la vigne* (1934), le parcours, et la culture personnelle (par exemple Proust, *Du côté de chez Swann*, 1913). Hors sujet : une dissertation sur Colette en général sans lien avec l’émerveillement.
+« Œuvres de l’émerveillement » : des livres où le monde paraît digne d’être célébré parce qu’il est regardé avec des yeux neufs. La forme « peut-on considérer… comme… ? » appelle une réponse nuancée : il faut examiner ce qui suscite l’émerveillement et ce qui le trouble. Dans *Sido* (1930), le regard de la mère éveille celui de l’enfant. Dans *Les Vrilles de la vigne* (1908), la narratrice célèbre aussi le pays absent et découvre dans le chant du rossignol l’écho de sa propre inquiétude. Le parcours « la célébration du monde » invite à étudier comment l’écriture fait partager ces expériences. On peut les rapprocher d’un texte du parcours et d’une lecture personnelle, par exemple *Du côté de chez Swann* de Proust (1913). Hors sujet : une dissertation sur Colette en général sans lien avec l’émerveillement.
 
 ### Problématique
 
 > [!INDICATION]
-> L’émerveillement de Colette est-il seulement joyeux, ou la perte (maladie, mort de Sido) en fait-elle aussi partie ?
+> L’émerveillement de Colette est-il seulement joyeux ? Rapprochez le souvenir des deux sources dans *Sido* et celui du pays natal dans *Jour gris*.
 
 > [!INDICATION]
 > Que gagne le lecteur à ce que la célébration du monde passe par l’acceptation de sa fragilité ?
@@ -486,39 +487,39 @@ Le plan distingue l’émerveillement devant le monde et la mère, l’émerveil
 
 ##### Solution
 
-- **I.1 — Le monde de l’enfance.** La maison familiale, le jardin, les animaux, les jours auprès de la mère : rien n’y est banal.
-- **I.2 — Le portrait de Sido.** La mère, peinte avec tendresse, idéalisée : le lecteur partage l’émerveillement de l’enfant pour sa mère.
-- **I.3 — La célébration du familier.** Chaque plante, chaque geste paraît unique : le monde familier est célébré comme un bien précieux.
+- **I.1 — Le jardin de l’enfance.** Sido a installé un épouvantail pour protéger ses cerises. L’arrivée du merle provoque pourtant son admiration. Ce retournement rend la scène à la fois drôle et surprenante.
+- **I.2 — Le portrait de Sido.** La mère attire l’attention de sa fille sur les gestes de l’oiseau. L’enfant s’inquiète des cerises, mais la précision avec laquelle l’adulte décrit les reflets du plumage montre ce qu’elle a appris de sa mère.
+- **I.3 — La célébration du familier.** Sido accorde le lever à l’aube en récompense. La phrase suit la montée de la brume des jambes au visage de l’enfant et fait éprouver au lecteur le bonheur d’entrer dans le paysage.
 - *Transition* — Mais ce monde est fragile.
 
 #### Partie II — L’émerveillement traversé par la perte
 
 > [!INDICATION]
-> Quels épisodes des *Vrilles de la vigne* mêlent à la joie la maladie de Sido, puis sa mort ?
+> À quel moment de sa vie la narratrice de *Sido* aimerait-elle retrouver le goût des deux sources ? Pourquoi celle de *Jour gris* donne-t-elle deux images si différentes du même pays ?
 
 > [!INDICATION]
 > En quoi la fragilité du monde donne-t-elle son prix à l’émerveillement : que devient la célébration quand le monde passe ?
 
 ##### Solution
 
-- **II.1 — La maladie et la mort de Sido.** Dans *Les Vrilles de la vigne*, la mère malade puis morte assombrit le récit.
-- **II.2 — Un émerveillement conscient de la perte.** Aimer le monde, chez Colette, c’est le savoir mortel : la joie prend son sens contre la douleur.
-- **II.3 — La mémoire et la tendresse.** L’émerveillement devient mémoire : la célébration du monde passe par l’acceptation de sa disparition.
+- **II.1 — La conscience de la fin.** Dans *Sido*, la narratrice distingue encore le goût de feuille de chêne d’une source et celui de fer et de tige de jacinthe de l’autre. Elle souhaite retrouver ces saveurs au moment de mourir.
+- **II.2 — L’éloignement.** Au bord du lac de Bienne, le bruit des vagues apaise Rousseau dans la cinquième promenade des *Rêveries du promeneur solitaire*. Dans *Jour gris*, la mer et le vent poussent au contraire la narratrice à chercher refuge dans le souvenir du pays natal.
+- **II.3 — La puissance de la mémoire.** Les bois de *Jour gris* sentent la fraise et la rose, mais la narratrice prévient la personne aimée qu’elle pourrait ne voir qu’une campagne triste. Les racines qui saignent figurent la douleur de l’arrachement. Le regard de celle qui a quitté son pays contribue à l’enchantement.
 - *Transition* — Reste la célébration sensuelle du monde vivant.
 
 #### Partie III — La célébration sensuelle du monde (*Les Vrilles de la vigne*)
 
 > [!INDICATION]
-> Quels éléments naturels et humains (vigne, vendanges, vin, odeurs, saveurs, corps au travail) éveillent les sens dans *Les Vrilles de la vigne* ?
+> Dans *Le Dernier Feu*, comparez la couleur et le parfum des violettes. Dans le récit qui donne son titre au recueil, comment évolue le chant du rossignol ?
 
 > [!INDICATION]
 > Quels rapprochements avec le parcours « la célébration du monde » et avec la culture personnelle (Proust, *Du côté de chez Swann*, 1913) ?
 
 ##### Solution
 
-- **III.1 — Les sens en éveil.** La vigne, les vendanges, le vin nouveau, les odeurs, les saveurs : le monde y est goûté, senti, touché.
-- **III.2 — Un monde vivant et généreux.** Cette poésie des choses simples fait du monde natal un bien matériel, vivant.
-- **III.3 — Ouverture.** Comme la madeleine de Proust dans *Du côté de chez Swann* (1913), les sensations y font revivre l’enfance : le monde est retrouvé par les sens et célébré contre le temps.
+- **III.1 — Les sens en éveil.** Dans *Le Dernier Feu*, la couleur des violettes prête à discussion, mais leur parfum identique fait revivre l’enfance. Les répétitions et l’accumulation des nuances multiplient les fleurs sous les yeux du lecteur.
+- **III.2 — De la crainte au chant.** Le rossignol délivré des vrilles chante pour ne plus s’endormir, puis pour le plaisir de varier sa mélodie. La narratrice qui a découvert sa voix dans une plainte se reconnaît en lui. L’émerveillement devant le chant garde la trace d’une peur.
+- **III.3 — Ouverture.** Le parfum des violettes rappelle le rôle du goût de la madeleine dans *Du côté de chez Swann* de Proust (1913). Dans les deux cas, une sensation présente fait resurgir le monde de l’enfance.
 - *Transition* — Ainsi, l’émerveillement de Colette est une célébration consciente de la fragilité.
 
 > [!METHODE]
@@ -528,10 +529,11 @@ Le plan distingue l’émerveillement devant le monde et la mère, l’émerveil
 
 | Référence | Apport précis | Place dans le plan |
 | --- | --- | --- |
-| Colette, *Sido* : la maison familiale, le jardin, les animaux, les jours auprès de la mère | L’émerveillement devant le monde de l’enfance | I.1 |
-| Colette, *Sido* : le portrait de la mère | La célébration de Sido | I.2 |
-| Colette, *Les Vrilles de la vigne* (1934) : la maladie et la mort de Sido | La perte au cœur de l’émerveillement | II.1 et II.2 |
-| Colette, *Les Vrilles de la vigne* : la vigne, les vendanges, le vin, les odeurs et saveurs | La célébration sensuelle du monde | III.1 et III.2 |
+| Colette, *Sido* (1930) — Le merle et les cerises | L’émerveillement transmis par la mère | I.1 et I.2 |
+| *Sido* — La promenade à l’aube et les deux sources | Du bonheur de l’enfant à la conscience de la fin | I.3 et II.1 |
+| Colette, *Les Vrilles de la vigne* (1908) — *Jour gris* | La nostalgie du pays natal | II.2 et II.3 |
+| Rousseau, *Les Rêveries du promeneur solitaire* (1782) — Cinquième promenade | Exemple de texte du parcours sur les effets du paysage | II.2 |
+| *Les Vrilles de la vigne* — *Le Dernier Feu* et le récit du rossignol | La mémoire des sensations et la découverte de la voix | III.1 et III.2 |
 | Proust, *Du côté de chez Swann* (1913) : la madeleine, la mémoire des sensations | Le monde retrouvé par les sens | III.3 et conclusion |
 
 ### Introduction et conclusion rédigées
@@ -543,19 +545,19 @@ Le plan distingue l’émerveillement devant le monde et la mère, l’émerveil
 
 **Introduction**
 
-« Peut-on considérer *Sido* et *Les Vrilles de la vigne* comme des œuvres de l’émerveillement ? » Telle est la question posée sur les livres de Colette consacrés à sa mère, lus au parcours « la célébration du monde ». *Sido* rassemble les souvenirs d’enfance de Colette et le portrait de sa mère ; *Les Vrilles de la vigne* (1934) poursuit ce regard sur le monde natal, entre la vigne, les vendanges et la maison. L’émerveillement est ce mouvement par lequel le monde, même le plus familier, paraît neuf et digne d’être célébré. Nous verrons d’abord l’émerveillement devant le monde et la mère dans *Sido*, puis un émerveillement traversé par la maladie et la mort de Sido, enfin la célébration sensuelle du monde dans *Les Vrilles de la vigne*.
+« Peut-on considérer *Sido* et *Les Vrilles de la vigne* comme des œuvres de l’émerveillement ? » Telle est la question posée sur les deux livres de Colette étudiés dans le cadre du parcours « la célébration du monde ». Dans *Sido* (1930), les souvenirs d’enfance de Colette s’organisent autour des portraits de sa mère, de son père et de ses frères. Publié dès 1908, le recueil *Les Vrilles de la vigne* mêle souvenirs, rêveries et récits animaliers. L’émerveillement est ce mouvement par lequel le monde, même le plus familier, paraît neuf et digne d’être célébré. Nous verrons d’abord l’émerveillement devant le monde et la mère dans *Sido*, puis la part de perte et d’inquiétude qui traverse les deux œuvres, enfin la façon dont l’écriture des sensations renouvelle l’émerveillement.
 
 **Conclusion**
 
-Ainsi, oui : *Sido* et *Les Vrilles de la vigne* peuvent être considérées comme des œuvres de l’émerveillement. Mais c’est un émerveillement conscient de la perte, qui mêle la joie et la douleur, et qui fonde la célébration du monde chez Colette. On peut rapprocher cette mémoire des sensations qui fait revivre l’enfance de la madeleine de Proust dans *Du côté de chez Swann* (1913) : comme chez Colette, le monde y est retrouvé par le goût et célébré contre le temps qui passe.
+Ainsi, oui : *Sido* et *Les Vrilles de la vigne* peuvent être considérées comme des œuvres de l’émerveillement. Mais c’est un émerveillement conscient de la perte, qui mêle la joie et la douleur, et qui fonde la célébration du monde chez Colette. Dans *Du côté de chez Swann* de Proust (1913), la saveur de la madeleine trempée dans le thé fait resurgir Combray. Comme le parfum des violettes chez Colette, une sensation familière permet de retrouver tout un monde.
 
 ### Pièges à éviter
 
 > [!PIEGE]
-> Ne faites pas une dissertation générale sur « la nature dans la littérature » : chaque exemple doit venir de *Sido* ou des *Vrilles de la vigne* et servir la question de l’émerveillement.
+> Partez des deux œuvres de Colette. Rattachez chaque comparaison avec les textes du parcours ou vos lectures personnelles à la question de l’émerveillement.
 
 > [!PIEGE]
-> Ne présentez pas les deux livres comme seulement joyeux : la maladie et la mort de Sido font partie de la célébration, ne les oubliez pas.
+> Ne réduisez pas l’émerveillement à la joie. Pensez à la nostalgie de *Jour gris* et à la peur qui donne naissance au chant du rossignol.
 
 > [!PIEGE]
 > Ne citez pas de mémoire des phrases de Colette : paraphrasez sans guillemets, ou ne citez que ce dont vous êtes sûr.
@@ -569,10 +571,10 @@ Sur ce sujet, on retiendra la définition préalable de l’émerveillement, pui
 
 ## Bilan
 
-**Méthodes à retenir.** Pour le commentaire composé : suivre les mouvements du texte, poser une problématique, annoncer deux ou trois axes, appuyer chaque paragraphe sur une citation exacte et analysée (procédé nommé, effet expliqué), conclure en répondant à la problématique. Pour la dissertation : analyser chaque terme de la question et la forme de la question elle-même (« ne tient-il qu’à… ? », « peut-on lire… comme… ? », « peut-on considérer… comme… ? » appellent une réponse nuancée), borner le sujet (œuvre, parcours), poser une problématique, annoncer un plan notionnel en deux ou trois parties, illustrer chaque partie par des exemples précis et exploités tirés de l’œuvre et du parcours, conclure en répondant et en ouvrant.
+**Méthodes à retenir.** Pour le commentaire composé : repérer les mouvements du texte, poser une problématique, annoncer deux ou trois axes, appuyer chaque paragraphe sur une citation exacte et analysée (procédé nommé, effet expliqué), conclure en répondant à la problématique. Pour la dissertation : analyser chaque terme de la question et la forme de la question elle-même (« ne tient-il qu’à… ? », « peut-on lire… comme… ? », « peut-on considérer… comme… ? » appellent une réponse nuancée), borner le sujet (œuvre, parcours), poser une problématique, annoncer un plan notionnel en deux ou trois parties, illustrer chaque partie par des exemples précis et exploités tirés de l’œuvre, des textes du parcours et de la culture personnelle, conclure en répondant à la question.
 
-**Notions et références à revoir.** La littérature d’idées du XVIe siècle au XVIIIe siècle (Diderot critique d’art, *Salon de 1767* ; la méditation sur les ruines, le memento mori, la sensibilité préromantique) ; le roman au XVIIIe siècle (*Manon Lescaut*, 1731 : passion, romanesque, personnages en marge) ; le roman du XIXe siècle (*La Peau de chagrin*, 1831 : l’énergie, le talisman, la leçon) ; le récit de soi au XXe siècle (Colette, *Sido* et *Les Vrilles de la vigne*, 1934 : l’enfance, la mère, la célébration du monde) ; les rapprochements sûrs : Chateaubriand, *René* (1802), Stendhal, *Le Rouge et le Noir* (1830), Goethe, *Faust* (1808), Proust, *Du côté de chez Swann* (1913).
+**Notions et références à revoir.** La littérature d’idées du XVIe siècle au XVIIIe siècle (Diderot critique d’art, *Salon de 1767* ; la méditation sur les ruines, le memento mori, la sensibilité préromantique) ; le roman au XVIIIe siècle (*Manon Lescaut*, 1731 : passion, romanesque, personnages en marge) ; le roman du XIXe siècle (*La Peau de chagrin*, 1831 : l’énergie, le talisman, les limites du renoncement) ; le récit de soi au XXe siècle (Colette, *Sido*, 1930, et *Les Vrilles de la vigne*, 1908 : l’enfance, la mère, la célébration du monde) ; les rapprochements sûrs : Chateaubriand, *René* (1802), Stendhal, *Le Rouge et le Noir* (1830), Goethe, *Faust* (1808), Proust, *Du côté de chez Swann* (1913).
 
 **Sujets voisins transposables.** Tout commentaire d’un texte lyrique en « je » où un spectacle déclenche une méditation (ruine, nuit, paysage) ; toute dissertation en « ne tient-il qu’à… ? », « peut-on lire… comme… ? », « peut-on considérer… comme… ? » (forme appelant une réponse nuancée) ; toute dissertation sur la célébration du monde et l’émerveillement.
 
-**Choix et limites.** Le candidat ne traitait qu’une seule option : ce guidé propose un plan possible pour chacune (commentaire, sujets A, B, C), sans laisser croire qu’il fallait toutes les traiter. Les citations entre guillemets sont reproduites mot pour mot depuis le sujet de l’épreuve (extrait de Diderot, intitulés des sujets et parcours) ; le contenu des œuvres au programme est paraphrasé sans guillemets.
+**Choix et limites.** Le candidat ne traitait qu’une seule option : ce guidé propose un plan possible pour chacune (commentaire, sujets A, B, C), sans laisser croire qu’il fallait toutes les traiter. Les citations de Diderot suivent le texte du sujet. Les épisodes des œuvres au programme sont paraphrasés.

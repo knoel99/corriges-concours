@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Dans *W ou le souvenir d’enfance* (1975), Georges Perec tente de retrouver le passé de sa mère. L’extrait mêle des repères précis, comme la date d’un mariage ou le nom d’une gare, et des hypothèses formulées des années plus tard. Le tableau *Locomotive* (1944) d’Edward Hopper permet de comparer la scène finale du récit avec une scène de gare peinte.
@@ -65,7 +67,7 @@ Le « je » désigne **Georges Perec adulte**, au moment où il écrit. Il cherc
 
 **a)** **Le départ pour Paris** est l’événement décisif. Le narrateur met en valeur le jour où sa mère apprend qu’elle va partir, puis raconte l’arrivée de la famille dans le vingtième arrondissement.
 
-**b)** La mère quitte une vie marquée par « la pauvreté, la peur, l’ignorance », où les « massacres » et les « ghettos » font partie des menaces. Dans la vie qu’elle imagine à Paris, elle espère « la tranquillité », « le bonheur » et « de l’argent pour tout le monde ». **La sécurité et l’aisance espérées s’opposent à la peur et à la pauvreté vécues.** Les expressions « Je crois » et « peut-être » rappellent que le narrateur tente de reconstituer les pensées de sa mère.
+**b)** La mère quitte une vie marquée par la pauvreté et la peur, où les « massacres » et les « ghettos » font partie des menaces. À l’idée de partir pour Paris, elle pense peut-être « à la tranquillité, au bonheur » et espère qu’il y aura « de l’argent pour tout le monde ». **La sécurité et l’aisance espérées s’opposent à la peur et à la pauvreté vécues.** Les expressions « Je crois » et « peut-être » rappellent que le narrateur tente de reconstituer les pensées de sa mère.
 
 > [!METHODE]
 > Pour expliquer une opposition, mettez les deux situations en relation sur un même point, par exemple la sécurité ou les conditions matérielles. Une citation de chaque côté permet de justifier le rapprochement.

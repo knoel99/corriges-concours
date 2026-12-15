@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment la hausse de la part des personnes âgées redéfinit-elle la répartition du travail, des ressources et des responsabilités entre générations, et à quelles conditions une vie plus longue profite-t-elle à la collectivité ?
 
 En 2021, le Japon comptait près de trois habitants sur dix âgés de 65 ans ou plus, d’après l’édition 2022 de *World Population Prospects*, publiée par les Nations unies. Au Niger, cette proportion était inférieure à 5 %. Cet écart montre à quel point les structures par âge diffèrent d’un pays à l’autre.
@@ -34,4 +36,4 @@ Une vie plus longue peut aussi accroître le temps consacré à l’entraide lor
 
 * * *
 
-Le vieillissement des populations modifie le renouvellement des actifs et le financement des retraites, accroît les besoins d’accompagnement et transforme les solidarités familiales et locales. L’ampleur de ces effets varie selon l’état de santé aux âges élevés, les conditions d’emploi et l’accès aux services. **Une vie plus longue profite à la collectivité lorsque l’effort de financement et d’accompagnement est partagé et que les personnes âgées peuvent continuer de prendre part à la vie sociale.** L’enjeu est de rendre cette participation possible jusque dans les territoires et les milieux où la santé, le revenu ou l’éloignement en limitent le plus les possibilités.
+Le vieillissement des populations modifie le renouvellement des actifs et le financement des retraites, peut accroître les besoins d’accompagnement et transforme les solidarités familiales et locales. L’ampleur de ces effets varie selon l’état de santé aux âges élevés, les conditions d’emploi et l’accès aux services. **Une vie plus longue profite à la collectivité lorsque l’effort de financement et d’accompagnement est partagé et que les personnes âgées peuvent continuer de prendre part à la vie sociale.** L’enjeu est de rendre cette participation possible jusque dans les territoires et les milieux où la santé, le revenu ou l’éloignement en limitent le plus les possibilités.

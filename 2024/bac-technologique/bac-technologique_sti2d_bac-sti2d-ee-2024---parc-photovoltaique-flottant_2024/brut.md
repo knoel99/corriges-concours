@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 12 septembre 2024 dure quatre heures et porte sur le parc photovoltaïque flottant de Saint-Élix-le-Château. La partie commune (2 h 30, 12 points) étudie son impact environnemental, la disposition des panneaux, la flottaison, l’ancrage et le réseau de communication. La partie spécifique Énergies et environnement (1 h 30, 8 points) étudie la production annuelle, le raccordement électrique, les pertes dans les câbles et la surveillance de la production.
@@ -171,11 +173,13 @@ La case « Total » de la colonne $E_m$ du DT8 donne la valeur à reporter en Q2
 
 $$\boxed{E_{\mathrm{an}}=10\,002{,}5\,\mathrm{kWh}}$$
 
+La somme des douze valeurs mensuelles du DT8 vaut 11 967,5 kWh. Pour le DR6 et la suite du calcul, on conserve le total imprimé puisque la question demande de le relever.
+
 ### Q2.7
 
 #### Solution
 
-La figure 4 cote $D_p$ en centimètres. On convertit donc les espacements du DR6 en mètres avant la division.
+Le DR6 indique « m » pour les valeurs 158, 205 et 251, alors que la figure 4 cote $D_p$ en centimètres. On retient les centimètres, cohérents avec la largeur de 1,046 m d’un panneau, puis on convertit les espacements en mètres avant la division.
 
 $$R_A=\frac{E_{\mathrm{an}}}{D_p}$$
 
@@ -184,6 +188,8 @@ $$R_A=\frac{E_{\mathrm{an}}}{D_p}$$
 | 11° | 1,58 | 10 002,5 | **6 331** |
 | 22° | 2,05 | 12 673 | **6 182** |
 | 35° | 2,51 | 13 053 | **5 200** |
+
+Avec les distances prises littéralement en mètres comme l’indique le DR6, les ratios seraient de 63,31, 61,82 et 52,00 kWh/m respectivement. Le classement resterait le même.
 
 ### Q2.8
 
@@ -489,6 +495,8 @@ $$P_{c,\mathrm{par\ onduleur}}=\frac{P_{c,\mathrm{poste}}}{20}$$
 
 La charge moyenne est d’environ 92,9 kWc par onduleur. Le DTS4 donne une puissance PV maximale d’entrée de 120 kW pour le **SUNSYS P100TL**, contre 80 kW pour le P66TL. Les **560 V** d’une ligne sont au-dessus du seuil de démarrage de 520 V et dans la plage de suivi du point de puissance maximale (MPPT) de **450 à 850 V**. Le P100TL délivre en sortie un courant alternatif triphasé à 50 Hz, avec une puissance nominale de 100 kW et une puissance maximale de 110 kW. Vingt appareils offrent ainsi une puissance AC maximale cumulée de 2,20 MW.
 
+Une répartition équilibrée des 546 ou 547 lignes d’un poste entre ses 20 onduleurs donne 27 ou 28 lignes par appareil. L’onduleur le plus chargé reçoit donc une puissance crête de $28\times8\times425\,\mathrm{Wc}=95{,}2\,\mathrm{kWc}$, inférieure aux 120 kW admissibles en entrée du P100TL.
+
 ## Partie C — Quelle est l’influence des câbles sur le bon fonctionnement des onduleurs ?
 
 ### QC.1
@@ -562,6 +570,8 @@ $$P_J=2R_{\text{câble}}I^2$$
 $$U_{\mathrm{ond}}=U_{\mathrm{ligne}}-\Delta U_{\mathrm{ligne}}$$
 
 L’onduleur reçoit environ 545 V, une valeur dans sa plage MPPT. La puissance dissipée par effet Joule dans la liaison réduit la puissance disponible à l’entrée de l’onduleur et donc la production injectable au réseau.
+
+Cette vérification de tension ne suffit pas à valider le raccordement direct. D’après le DTS4, les 97,12 A des 16 lignes dépassent les 80 A admis par un seul suiveur MPPT. De plus, les bornes côté continu acceptent des câbles de 25 à 120 mm². Le câble de 16 mm² retenu sur le critère thermique ne peut donc pas y être raccordé directement.
 
 ## Partie D — Comment identifier un défaut de production ?
 

@@ -4,39 +4,60 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’arabe. Pour la session 2024, la notice renvoie à la page 12 du fascicule *Épreuves de spécialité*. **Le texte français et la consigne manquent.** La longueur du passage, son registre et ses difficultés propres restent donc inconnus.
+Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’arabe. L’extrait du *Salon de 1846* de Baudelaire figure à la page 12 du fascicule *Épreuves de spécialité*. L’épreuve dure quatre heures et l’usage de tout dictionnaire est interdit.
+
+Baudelaire ouvre le passage sur une question polémique, passe en revue plusieurs façons de se réclamer du romantisme, puis propose sa propre définition. La difficulté tient au vocabulaire de la critique d’art et aux articulations du raisonnement.
 
 **Problématique** — Comment restituer en arabe le sens, le registre et le rythme du texte français ?
 
 ## Thème
 
-### Q1
+### Traduction du passage
 > [!INDICATION]
-> Sur la page du sujet, distinguer la consigne, le passage à traduire et son éventuelle référence. Repérer les limites exactes du passage avant de commencer.
+> Sur la page du sujet, distinguer la consigne, le passage à traduire et sa référence. Repérer les limites exactes du passage, puis rapprocher la question d’ouverture de la phrase finale. Que veut définir Baudelaire ?
 
 > [!INDICATION]
-> Lire le passage d’un bout à l’autre. À chaque changement de personne, retrouver qui parle, de qui il est question et à quel moment se situe l’action.
+> Suivre les groupes introduits par « quelques-uns », « d’autres » et « ceux-ci ». Pour chacun, repérer ce que Baudelaire lui reproche. Relever le rôle de « or » dans la phrase sur les Grecs et les Romains.
+
+> [!INDICATION]
+> Dans la phrase sur Raoul Rochette, identifier le sujet de « s’il est plus savant ». Dans la dernière phrase, repérer les deux critères écartés et la place du critère retenu.
 
 #### Solution
 
-**Aucune phrase du thème ne figure dans le fichier fourni.** La mention de l’ENS de Lyon décrit la couverture du fascicule. Pour établir la traduction, il faut le passage et la consigne de la page 12.
+**مَا الرُّومَانْسِيَّةُ؟**
+
+قَلِيلُونَ هُمُ الَّذِينَ سَيَرْغَبُونَ الْيَوْمَ فِي إِعْطَاءِ هَذِهِ الْكَلِمَةِ مَعْنًى حَقِيقِيًّا وَمُحَدَّدًا. أَفَيَجْرُؤُونَ مَعَ ذَلِكَ عَلَى أَنْ يُؤَكِّدُوا أَنَّ جِيلًا يَرْضَى بِأَنْ يَخُوضَ مَعْرَكَةً تَدُومُ سَنَوَاتٍ عِدَّةً مِنْ أَجْلِ رَايَةٍ لَيْسَتْ رَمْزًا؟ […]
+
+قَصَرَ بَعْضُهُمُ اهْتِمَامَهُمْ عَلَى اخْتِيَارِ الْمَوْضُوعَاتِ، وَلَمْ تَكُنْ طِبَاعُهُمْ تُلَائِمُ مَوْضُوعَاتِهِمْ. — وَسَعَى آخَرُونَ، وَهُمْ لَا يَزَالُونَ يُؤْمِنُونَ بِمُجْتَمَعٍ كَاثُولِيكِيٍّ، إِلَى أَنْ يَعْكِسُوا الْكَاثُولِيكِيَّةَ فِي أَعْمَالِهِمْ. — وَمَنْ سَمَّى نَفْسَهُ رُومَانْسِيًّا وَدَأَبَ عَلَى النَّظَرِ إِلَى الْمَاضِي فَقَدْ نَاقَضَ نَفْسَهُ. — وَمِنْهُمْ مَنْ جَدَّفَ عَلَى الْإِغْرِيقِ وَالرُّومَانِ بِاسْمِ الرُّومَانْسِيَّةِ، مَعَ أَنَّ الْمَرْءَ يَسْتَطِيعُ أَنْ يُصَوِّرَ الرُّومَانَ وَالْإِغْرِيقَ رُومَانْسِيِّينَ مَتَى كَانَ هُوَ نَفْسُهُ رُومَانْسِيًّا.
+
+— وَقَدْ أَضَلَّ الصِّدْقُ فِي الْفَنِّ وَالطَّابَعُ الْمَحَلِّيُّ كَثِيرِينَ غَيْرَهُمْ. فَالْوَاقِعِيَّةُ كَانَتْ قَائِمَةً قَبْلَ هَذِهِ الْمَعْرَكَةِ الْكُبْرَى بِزَمَنٍ طَوِيلٍ. ثُمَّ إِنَّ مَنْ يُؤَلِّفُ مَأْسَاةً أَوْ يَرْسُمُ لَوْحَةً لِلسَّيِّدِ رَاؤُولْ رُوشِيتْ يُعَرِّضُ نَفْسَهُ لِأَنْ يُخَطِّئَهُ أَوَّلُ مَنْ يَلْقَاهُ، إِنْ كَانَ ذَلِكَ الشَّخْصُ أَعْلَمَ مِنَ السَّيِّدِ رَاؤُولْ رُوشِيتْ.
+
+لَا تَكْمُنُ الرُّومَانْسِيَّةُ، عَلَى وَجْهِ التَّحْدِيدِ، فِي اخْتِيَارِ الْمَوْضُوعَاتِ وَلَا فِي الْمُطَابَقَةِ الدَّقِيقَةِ لِلْوَاقِعِ، بَلْ فِي طَرِيقَةِ الْإِحْسَاسِ.
+
+بُودْلِيرْ، «صَالُونُ سَنَةِ ١٨٤٦»، ضِمْنَ «كِتَابَاتٌ عَنِ الْفَنِّ»، ١٩٩٩.
 
 #### Rappels de cours
 
-Les formes suivantes illustrent des points de grammaire indépendants du sujet de 2024.
+**Situer les faits dans le passé.** L’accompli كَتَبَ (« il écrivit ») présente l’action dans son ensemble. Avec كَانَ يَكْتُبُ (« il écrivait »), le contexte permet de distinguer une action en cours d’une habitude. La tournure كَانَ قَدْ كَتَبَ (« il avait écrit ») situe l’action avant un autre moment du passé. Ici, le complément قَبْلَ هَذِهِ الْمَعْرَكَةِ الْكُبْرَى بِزَمَنٍ طَوِيلٍ suffit à marquer l’antériorité du réalisme dans la tournure كَانَتْ قَائِمَةً.
 
-**Situer les actions dans le passé.** L’accompli كَتَبَ (« il écrivit ») présente l’action dans son ensemble. Avec كَانَ يَكْتُبُ (« il écrivait »), le contexte permet de distinguer une action en cours d’une habitude. La tournure كَانَ قَدْ كَتَبَ (« il avait écrit ») situe l’action avant un autre moment du passé. Pour choisir entre ces formes, repérer d’abord le moment qui sert de point de référence au récit.
+**Construire une relative.** Comparer رِسَالَةٌ قَرَأْتُهَا (« une lettre que j’ai lue ») et الرِّسَالَةُ الَّتِي قَرَأْتُهَا (« la lettre que j’ai lue »). Avec l’antécédent défini, le relatif الَّتِي apparaît. Dans les deux groupes, le suffixe هَا reprend la lettre comme complément d’objet du verbe. Dans رَايَةٍ لَيْسَتْ رَمْزًا, la proposition qualifie directement le nom indéfini رَايَةٍ. Le sujet implicite de لَيْسَتْ reprend ce nom féminin.
 
-**Construire une relative.** Comparer رِسَالَةٌ قَرَأْتُهَا (« une lettre que j’ai lue ») et الرِّسَالَةُ الَّتِي قَرَأْتُهَا (« la lettre que j’ai lue »). Avec l’antécédent défini, le relatif الَّتِي apparaît. Dans les deux groupes, le suffixe هَا reprend la lettre comme complément d’objet du verbe.
+#### Choix de traduction
+
+- Dans « un sens réel et positif », « positif » signifie « déterminé ». La question qui suit met à l’épreuve l’idée que la bannière de ce combat puisse être dépourvue de valeur symbolique.
+- « Le tempérament de leurs sujets » désigne les dispositions qu’il faut pour traiter les sujets choisis. Le verbe يُصَوِّرَ indique que l’artiste peut représenter des Romains et des Grecs en romantiques. « Couleur locale » désigne les traits propres au lieu ou à l’époque représentés, d’où الطَّابَعُ الْمَحَلِّيُّ.
+- « Composer » se traduit par يُؤَلِّفُ pour la tragédie et par يَرْسُمُ pour le tableau. Dans la chute, لَا … وَلَا … بَلْ conserve les deux rejets et la définition par la manière de sentir.
 
 > [!PIEGE]
-> Dans قَرَأْتُهَا, la terminaison تُ marque la première personne du singulier. Le féminin de هَا renvoie à la lettre. On ignore donc si la personne qui dit « je » est un homme ou une femme.
+> Dans la phrase sur Raoul Rochette, le « premier venu » peut adresser un démenti à l’artiste à condition d’être plus savant que Rochette. La tournure ذَلِكَ الشَّخْصُ rend ce rattachement explicite.
 
 > [!METHODE]
-> Faire deux relectures. D’abord, rapprocher chaque proposition arabe du français pour contrôler les sujets, les négations et les rapports de temps. Puis lire l’arabe seul et vérifier qu’on retrouve sans hésiter le référent de chaque pronom.
+> Faire deux relectures. D’abord, rapprocher chaque proposition arabe du français pour contrôler les sujets, les négations et les rapports de temps. Puis lire l’arabe seul et vérifier qu’on retrouve sans hésiter le référent de chaque pronom. Contrôler le titre, la coupure après la question d’ouverture et la référence finale.
 
 ## Bilan
 
-Une fois le texte disponible, commencer par deux vérifications simples. Le lecteur de l’arabe peut-il retrouver l’ordre des événements ? Attribue-t-il chaque action à la même personne que le lecteur du français ?
+La dernière lecture doit faire entendre la progression de l’argument. Le titre pose la question de la définition du romantisme et la question sur la bannière en montre l’enjeu. L’examen des méprises prépare la dernière phrase, qui oppose les critères écartés à la manière de sentir.

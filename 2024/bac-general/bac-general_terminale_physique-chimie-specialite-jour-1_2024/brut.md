@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 dure 3 h 30. Elle comporte trois exercices indépendants, tous à traiter. L’exercice 1 étudie l’extraction et la synthèse du thymol, puis l’emploi du bleu de thymol comme indicateur de titrage (9 points). L’exercice 2 associe construction optique, pouvoir de résolution de l’œil et effet Doppler (5 points). L’exercice 3 confronte le modèle de la chute libre aux mesures obtenues avec un smartphone (6 points). L’annexe d’optique est à rendre avec la copie.
@@ -29,7 +31,7 @@ La formule semi-développée du thymol est représentée ci-dessous. Les crochet
                 \   //
                   C
                   |
-                  CH(CH3)2
+              H3C—CH—CH3
 ```
 
 **Le groupe caractéristique est le groupe hydroxyle –OH. Porté par un carbone du cycle aromatique, il caractérise ici la fonction phénol.**
@@ -260,7 +262,9 @@ $$\boxed{f_{\mathrm E}=f_0\frac{c}{c+v}}$$
 
 La proposition A donne des rapports sans dimension pour des fréquences. La proposition C donnerait une fréquence d’approche inférieure à celle d’éloignement, à l’inverse des mesures.
 
-Pour départager B et D, considérons deux fronts d’onde émis à une période $T_0$ d’intervalle. Le premier front parcourt $cT_0$ et la source avance de $vT_0$ vers l’observateur. À l’approche, leur écart est donc $(c-v)T_0$. Avec $f_{\mathrm A}=c/\lambda_{\mathrm A}$ et $T_0=1/f_0$, on retrouve le dénominateur $c-v$. Le terme $2v$ de D est injustifié.
+Pour départager B et D, considérons deux fronts d’onde émis à une période $T_0$ d’intervalle. Le premier front parcourt $cT_0$ et la source avance de $vT_0$ vers l’observateur. À l’approche, leur écart est donc $(c-v)T_0$.
+
+Avec $f_{\mathrm A}=c/\lambda_{\mathrm A}$ et $T_0=1/f_0$, on retrouve le dénominateur $c-v$. Le terme $2v$ de D est injustifié.
 
 ### Q9
 
@@ -332,7 +336,7 @@ La figure 2 montre une accélération verticale qui augmente, d’environ $-9{,}
 
 #### Solution
 
-**La courbe A représente l’énergie potentielle de pesanteur.** Cette énergie vaut $mgz$. Elle est proche de $mgh$ au début et diminue avec l’altitude.
+**La courbe A représente l’énergie potentielle de pesanteur.** Cette énergie vaut $mgz$. Elle est proche de $mgh$ au début et diminue lorsque l’altitude baisse.
 
 **La courbe B représente l’énergie cinétique.** Elle est quasi nulle au lâcher et augmente à mesure que le téléphone prend de la vitesse.
 
@@ -397,6 +401,8 @@ $$P\simeq 1{,}79\,\mathrm N$$
 $$\frac{f}{P}\simeq 0{,}14$$
 
 **En fin de relevé, le frottement atteint environ $14\,\%$ du poids.** Le poids reste prépondérant et le frottement explique l’écart observé avec la chute libre.
+
+Cette estimation en fin de chute correspond au dernier relevé, avant le contact avec le coussin, car l’énergie potentielle est encore positive sur la figure 3.
 
 ## Bilan
 

@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Les pages 17 et 18 du fascicule réunissent **seize paires de sujets**. Chaque intitulé appelle un exposé autonome. Les repères Q1 à Q32 suivent l’ordre de lecture, du premier sujet mondial au dernier sujet français. Ils sont ajoutés pour la consultation. Chaque exposé se lit indépendamment de celui qui l’accompagne.
+Les pages 17 et 18 du fascicule réunissent **seize paires de sujets**. À l’oral, chaque candidat choisit l’un des deux sujets proposés. Il dispose d’une heure de préparation et de trente minutes devant le jury, dont vingt minutes d’exposé suivies d’un entretien. Les repères Q1 à Q32 suivent l’ordre du fascicule. Chaque intitulé reçoit un exposé autonome.
 
 Lorsque l’intitulé laisse les dates ouvertes, les exposés prennent pour cadre la France depuis 1870 et le monde depuis la fin de la Première Guerre mondiale, jusqu’au début des années 1990. Les bornes explicites priment. Certains événements appellent une chronologie plus resserrée.
 
-Le fascicule donne les intitulés seuls, sans dossier documentaire ni durée sur ces pages. Chaque solution propose **un plan possible**. Pour s’entraîner, consacrer environ un quart de la préparation à délimiter le sujet et à formuler une question, la moitié à choisir des exemples qui permettent d’y répondre et le dernier quart à répéter l’ouverture, les transitions et la conclusion. Garder un exemple en réserve pour l’entretien.
+Le fascicule donne les intitulés seuls, sans dossier documentaire. Chaque solution propose **un plan possible**. Pour s’entraîner, consacrer environ un quart de la préparation à délimiter le sujet et à formuler une question, la moitié à choisir des exemples qui permettent d’y répondre et le dernier quart à répéter l’ouverture, les transitions et la conclusion. Garder un exemple en réserve pour l’entretien.
 
 La difficulté varie avec la forme du libellé. Pour **Paris**, il faut construire les échelles de l’enquête. Pour **La crise de 1929**, il faut expliquer comment une date en vient à désigner plusieurs années. Pour **Les femmes et le travail en France**, il faut aussi se demander ce que mesurent les sources. Tenter d’abord une réponse à voix haute, puis utiliser les deux indications l’une après l’autre. Les relances en fin de solution sont des exercices proposés pour cette préparation.
 
@@ -183,7 +185,7 @@ La condamnation injuste de Dreyfus pour trahison permet à une presse et à des 
 
 Dans les années 1930, l’arrivée de réfugiés fuyant le nazisme et l’accession de Léon Blum à la présidence du Conseil donnent de nouvelles cibles aux campagnes antisémites. Après la défaite, le régime de Vichy prend de sa propre initiative le statut du 3 octobre 1940. Il abroge aussi le décret Crémieux. Recensements, exclusions professionnelles et spoliations rendent les personnes identifiables et vulnérables.
 
-L’occupant allemand organise la déportation dans le cadre du génocide des Juifs d’Europe. Les 16 et 17 juillet 1942, la police française arrête à Paris et en banlieue des milliers de familles juives, en majorité étrangères ou apatrides. Des réseaux juifs comme ceux de l’Œuvre de secours aux enfants, avec l’appui de familles et d’institutions religieuses, soustraient des enfants aux arrestations. Au total, environ 76 000 Juifs sont déportés de France pendant la guerre. Seule une très faible minorité survit.
+L’occupant allemand organise la déportation dans le cadre du génocide des Juifs d’Europe. Les 16 et 17 juillet 1942, la police française arrête près de 13 000 Juifs à Paris et en proche banlieue lors de la rafle du Vél’ d’Hiv. Elle vise les Juifs étrangers et apatrides. Des réseaux juifs comme ceux de l’Œuvre de secours aux enfants, avec l’appui de familles et d’institutions religieuses, soustraient des enfants aux arrestations. Au total, environ 76 000 Juifs sont déportés de France pendant la guerre. Seule une très faible minorité survit.
 
 **III — Après la Libération, la restauration des droits laisse ouverte la question des responsabilités**
 
@@ -238,7 +240,7 @@ L’Allemagne nazie et l’Italie fasciste aident précocement les insurgés à 
 
 Après la perte du Nord industriel en 1937 puis la défaite de l’Èbre en 1938, la République perd la Catalogne. Au début de 1939, des centaines de milliers de personnes passent en France lors de la *Retirada*. Madrid tombe en mars.
 
-**L’insurrection a provoqué la guerre en échouant à conquérir les grandes villes.** La concentration du commandement franquiste, ses appuis extérieurs et ses conquêtes économiques lui ont donné un avantage cumulatif. La victoire débouche sur une dictature qui prolonge la répression des vaincus.
+**L’échec des insurgés à s’emparer de plusieurs des principales villes, dont Madrid et Barcelone, transforme le coup de force en guerre civile.** La concentration du commandement franquiste, ses appuis extérieurs et ses conquêtes économiques lui ont donné un avantage cumulatif. La victoire débouche sur une dictature qui prolonge la répression des vaincus.
 
 **Rappel de cours — Le Front populaire espagnol**
 
@@ -375,7 +377,9 @@ La dépression inverse les priorités. La loi de 1932 permet de limiter la part 
 
 **III — L’installation se poursuit après le tournant de 1974**
 
-Les ordonnances de 1945 encadrent le séjour et le recrutement. Pendant la croissance, les entreprises du bâtiment et de l’automobile embauchent aussi hors des circuits publics, notamment des Portugais et des Maghrébins. À Nanterre, la proximité des emplois industriels contraste avec la précarité des baraques où s’installent des familles algériennes privées d’accès au parc locatif. Les Algériens, longtemps pris dans les hiérarchies propres à la souveraineté française, voient les conditions de leur séjour redéfinies par l’indépendance puis par l’accord franco-algérien de 1968.
+Les ordonnances de 1945 encadrent le séjour et le recrutement. Pendant la croissance, les entreprises du bâtiment et de l’automobile embauchent aussi hors des circuits publics, notamment des Portugais et des Maghrébins. À Nanterre, la proximité des emplois industriels contraste avec la précarité des baraques où s’installent des familles algériennes qui peinent à accéder au parc locatif. Certaines sont relogées dans des cités de transit. Ce passage, censé préparer l’accès à un logement social durable, se prolonge parfois des années. Les Algériens, longtemps pris dans les hiérarchies propres à la souveraineté française, voient les conditions de leur séjour redéfinies par l’indépendance puis par l’accord franco-algérien de 1968.
+
+En 1972, les circulaires Marcellin-Fontanet subordonnent la délivrance d’un titre de séjour à la présentation d’un contrat de travail et d’un justificatif de logement décent. Un emploi précaire ou un logement insalubre peut ainsi faire obstacle à la régularisation du séjour. Des grèves de la faim rendent cette situation publique et portent la revendication de papiers.
 
 La suspension de l’immigration de travail décidée en 1974 connaît des exceptions. Les familles déjà présentes s’installent durablement et le regroupement familial est réglementé en 1976. La Marche pour l’égalité et contre le racisme de 1983 rassemble aussi des Français exposés aux discriminations associées à une origine supposée étrangère. En 1984, la création d’une carte de résident valable dix ans donne à ses titulaires une stabilité qui dépend moins des changements d’employeur.
 
@@ -383,7 +387,7 @@ La suspension de l’immigration de travail décidée en 1974 connaît des excep
 
 **Rappel de cours — Étranger, immigré, réfugié**
 
-Est immigrée, dans la définition statistique française, une personne née étrangère à l’étranger. Une naturalisation modifie sa nationalité et lui laisse cette qualité statistique. Le statut de réfugié dépend du besoin de protection reconnu à la personne. Ces catégories répondent à trois questions différentes.
+Est immigrée, dans la définition statistique française, une personne née étrangère à l’étranger et résidant en France. Une naturalisation modifie sa nationalité et lui laisse cette qualité statistique. Le statut de réfugié dépend du besoin de protection reconnu à la personne. Ces catégories répondent à trois questions différentes.
 
 **Pour l’entretien — Peut-on compter tous les Algériens arrivés avant 1962 comme étrangers ?**
 
@@ -404,19 +408,19 @@ La souveraineté française en Algérie impose de distinguer nationalité, statu
 
 #### Solution
 
-**Problématique** : D’où les intellectuels européens ont-ils tiré l’autorité de parler au nom de principes universels dans un siècle de guerres, de partis et de censures ?
+**Problématique** : D’où les intellectuels qui interviennent en Europe tirent-ils l’autorité de parler au nom de principes universels dans un siècle de guerres, de partis et de censures ?
 
 En 1919, Romain Rolland publie une *Déclaration de l’indépendance de l’esprit*. La nécessité même de cet appel rappelle combien d’écrivains et de savants ont mobilisé leur prestige au service des nations en guerre. L’intellectuel intervient dans la cité en faisant valoir une autorité acquise ailleurs. De 1918 aux années 1990, les engagements européens passent par des organisations concurrentes, par l’épreuve des dictatures puis par une redéfinition de la parole critique.
 
 **I — Entre les deux guerres, la défense de l’esprit prend des voies opposées**
 
-La guerre a ruiné la confiance de nombreux Européens dans le progrès. Les anciens combattants devenus écrivains peuvent invoquer leur expérience pour défendre la paix, comme le fait Henri Barbusse, qui se rapproche du communisme. Dans *La Trahison des clercs* en 1927, Julien Benda reproche au contraire aux hommes de pensée de mettre leur talent au service des passions politiques.
+La guerre a ruiné la confiance de nombreux Européens dans le progrès. Les écrivains qui ont combattu peuvent invoquer leur expérience pour défendre la paix, comme le fait Henri Barbusse, qui se rapproche du communisme. Dans *La Trahison des clercs* en 1927, Julien Benda reproche au contraire aux hommes de pensée de mettre leur talent au service des passions politiques.
 
 Les intellectuels se mobilisent aussi en faveur des dictatures. En Italie, le manifeste des intellectuels fascistes rédigé par Giovanni Gentile suscite en 1925 une réponse antifasciste de Benedetto Croce. Les deux interventions mettent en jeu le droit de définir la culture nationale. En 1935, le Congrès international des écrivains pour la défense de la culture à Paris cherche à constituer un front par-delà les frontières.
 
 **II — L’exil et la guerre contraignent à choisir les moyens de parler**
 
-En Allemagne, les exclusions universitaires et les autodafés de 1933 chassent auteurs juifs et opposants des institutions. Réfugié à l’étranger, Thomas Mann s’adresse aux Allemands par la BBC pendant la guerre. La radio permet à un écrivain privé de ses éditeurs nationaux de retrouver des auditeurs dans son pays.
+En Allemagne, les exclusions universitaires et les autodafés de 1933 chassent auteurs juifs et opposants des institutions. Réfugié à l’étranger, Thomas Mann s’adresse aux Allemands par la BBC pendant la guerre. La radio lui permet de s’adresser à des auditeurs en Allemagne alors que ses livres paraissent en exil.
 
 En France occupée, Robert Brasillach met sa plume au service de la collaboration. Les Éditions de Minuit clandestines publient en 1942 *Le Silence de la mer* de Vercors. À la Libération, les procès d’épuration posent la question de la responsabilité propre de ceux qui ont donné leur autorité aux persécutions.
 
@@ -426,7 +430,7 @@ La revue *Les Temps modernes*, lancée en 1945 autour de Sartre et de Simone de 
 
 À l’Est, la répression soviétique en Hongrie en 1956 puis en Tchécoslovaquie en 1968 fragilise les fidélités communistes. La Charte 77, dont Václav Havel est un porte-parole, oppose à l’État tchécoslovaque ses propres engagements en matière de droits. En 1989, le dramaturge devient président. Pendant les guerres de Yougoslavie, la mise en scène par l’écrivaine américaine Susan Sontag d’*En attendant Godot* de Beckett à Sarajevo en 1993 donne à la solidarité internationale une forme théâtrale au cœur du siège.
 
-**L’autorité des intellectuels européens tient autant aux réseaux qui rendent leur parole audible qu’au prestige de leurs œuvres.** Leur engagement a pu légitimer des pouvoirs, mais aussi rendre public ce que ces pouvoirs voulaient soustraire à la discussion.
+**L’autorité de ces intellectuels tient autant aux réseaux qui rendent leur parole audible qu’au prestige de leurs œuvres.** Leur engagement a pu légitimer des pouvoirs, mais aussi rendre public ce que ces pouvoirs voulaient soustraire à la discussion.
 
 **Rappel de cours — Le samizdat**
 
@@ -465,7 +469,7 @@ L’expansion en Tunisie à partir de 1881 et en Indochine donne à la Républiq
 
 Éprouvée par les pertes et les destructions, la France obtient à Versailles la restitution de l’Alsace-Lorraine et la démilitarisation de la Rhénanie. Le refus du Sénat américain de ratifier le traité compromet cependant les garanties espérées. Paris noue des alliances en Europe centrale et orientale. En 1923, Poincaré fait occuper la Ruhr avec la Belgique pour contraindre l’Allemagne à payer les réparations.
 
-Les accords de Locarno de 1925, négociés notamment par Briand et Stresemann, recherchent une sécurité concertée sur les frontières occidentales. La remilitarisation allemande de la Rhénanie en 1936, laissée sans réponse militaire, en révèle la fragilité. À Munich en 1938, Paris et Londres acceptent le démembrement de la Tchécoslovaquie, au prix du crédit des alliances françaises à l’Est. En 1940, la défaite pose jusqu’à la question de savoir qui représente la France à l’étranger.
+Les accords de Locarno de 1925, négociés notamment par Briand et Stresemann, recherchent une sécurité concertée sur les frontières occidentales. La remilitarisation allemande de la Rhénanie en 1936, laissée sans réponse militaire, en révèle la fragilité. À Munich en 1938, Paris et Londres acceptent la cession des Sudètes à l’Allemagne, première étape du démembrement de la Tchécoslovaquie. Ce choix affaiblit le crédit des alliances françaises à l’Est. En 1940, la défaite pose jusqu’à la question de savoir qui représente la France à l’étranger.
 
 **III — Reconstituer une capacité d’initiative au sein des alliances**
 
@@ -512,7 +516,7 @@ Les pertes soviétiques donnent à Staline de puissantes raisons de vouloir des 
 
 Après Potsdam, le prélèvement de réparations et la reconstruction de l’économie allemande opposent les occupants. Les Britanniques et les Américains unissent économiquement leurs zones au début de 1947. À l’Est, les communistes écartent progressivement leurs rivaux en s’appuyant sur les ministères de l’Intérieur et la présence soviétique.
 
-En mars 1947, Truman demande au Congrès d’aider la Grèce et la Turquie après le retrait financier britannique. Il donne à une crise régionale une signification universelle de défense des peuples menacés. En juin, le plan Marshall propose une coopération économique européenne. Moscou le refuse et entraîne ses voisins dans son refus. En septembre, lors de la création du Kominform, Jdanov présente le monde comme divisé en deux camps.
+Le 12 mars 1947, Truman demande au Congrès d’aider la Grèce et la Turquie après l’annonce par Londres de la fin de son aide. Il donne à une crise régionale une signification universelle de défense des peuples menacés. En juin, le plan Marshall propose une coopération économique européenne. Moscou le refuse et entraîne ses voisins dans son refus. En septembre, lors de la création du Kominform, Jdanov présente le monde comme divisé en deux camps.
 
 **III — Les crises donnent des institutions et une géographie à l’affrontement**
 
@@ -567,7 +571,9 @@ Après 1945, la crise du logement conduit à édifier des grands ensembles, comm
 
 Dans Paris même, la rénovation de quartiers populaires et la hausse des prix immobiliers sélectionnent les résidents. La population de la commune décline tandis que l’agglomération s’étend. En 1977, Jacques Chirac devient maire d’une ville qui retrouve une direction municipale élue alors que ses problèmes de transport et de logement dépassent ses frontières.
 
-**Paris a conservé sa prééminence en redistribuant ses fonctions dans l’espace régional.** Les limites communales isolent de moins en moins un bassin de vie, mais elles continuent à séparer les autorités et les ressources qui le gouvernent.
+Tandis que des sièges d’entreprise s’installent à La Défense, l’État investit dans le rayonnement culturel du centre parisien. Le Grand Louvre inaugure l’accueil sous la pyramide en 1989 et ouvre l’aile Richelieu en 1993, après le départ du ministère des Finances. Agrandi et réaménagé pour recevoir davantage de visiteurs, le musée renforce l’attractivité internationale du centre de la capitale.
+
+**Paris a conservé sa prééminence en redistribuant ses fonctions dans l’espace régional et en renforçant le rayonnement culturel de son centre.** Les limites communales isolent de moins en moins un bassin de vie, mais elles continuent à séparer les autorités et les ressources qui le gouvernent.
 
 **Rappel de cours — Trois espaces à distinguer**
 
@@ -614,7 +620,7 @@ En 1989, les départs par la Hongrie et les ambassades ouest-allemandes se multi
 
 Le 9 novembre, Günter Schabowski annonce confusément son application immédiate. Les Berlinois se présentent aux points de passage et les gardes débordés ouvrent la frontière, notamment au poste de la Bornholmer Straße. La démolition s’étale ensuite dans le temps. L’unification allemande exige des négociations distinctes et intervient le 3 octobre 1990.
 
-**Le Mur a assuré à la RDA un répit démographique et aux puissances un équilibre territorial.** En matérialisant l’impossibilité de retenir librement sa population, il a aussi rendu manifeste la crise de confiance qui emporte le régime.
+**Le Mur a assuré à la RDA un répit démographique et aux puissances un équilibre territorial.** En montrant que les dirigeants est-allemands devaient recourir à la contrainte pour freiner les départs, il a aussi rendu manifeste la crise de confiance qui emporte le régime.
 
 **Rappel de cours — Le statut de Berlin**
 
@@ -661,7 +667,7 @@ La Seconde Guerre mondiale fait des colonies des bases de la France libre et fra
 
 Au Vietnam, où Hô Chi Minh a proclamé l’indépendance en septembre 1945, les négociations sur les liens avec la France échouent et la guerre éclate à la fin de 1946. Après la défaite française de Diên Biên Phu en 1954, les accords de Genève mettent fin à la guerre d’Indochine. Maroc et Tunisie obtiennent leur indépendance en 1956, la majeure partie de l’Afrique française subsaharienne en 1960. En Algérie, le poids du peuplement européen et l’intégration administrative contribuent à prolonger la guerre jusqu’aux accords d’Évian et à l’indépendance de 1962.
 
-**La France a gouverné son empire en différenciant les droits et les territoires.** La mobilisation des colonisés a transformé la demande d’égalité en contestation de la souveraineté française, selon des trajectoires que la rupture algérienne ne résume pas toutes.
+**La France a gouverné son empire en différenciant les droits et les territoires.** Les revendications d’égalité et d’indépendance ont coexisté. Le refus ou l’échec des réformes a renforcé, selon des trajectoires diverses, la contestation de la souveraineté française.
 
 **Rappel de cours — Assimilation et association**
 
@@ -698,7 +704,7 @@ Le système des mandats place des territoires issus des empires vaincus sous la 
 
 **II — Les fondateurs de 1945 inscrivent la puissance dans les institutions**
 
-La Charte de San Francisco réserve cinq sièges permanents au Conseil de sécurité. Le veto doit maintenir les principales puissances à l’intérieur du système en protégeant leurs intérêts essentiels. La rivalité soviéto-américaine peut donc bloquer les décisions. En juin 1950, l’absence du représentant soviétique permet au Conseil de recommander une assistance militaire à la Corée du Sud.
+En 1945, la Charte de San Francisco fonde l’ONU avec la participation des États-Unis. Elle réserve cinq sièges permanents au Conseil de sécurité. Le veto doit maintenir les principales puissances à l’intérieur du système en protégeant leurs intérêts essentiels. La rivalité soviéto-américaine peut donc bloquer les décisions. En juin 1950, l’absence du représentant soviétique permet au Conseil de recommander une assistance militaire à la Corée du Sud.
 
 En 1956, pendant la crise de Suez, l’Assemblée générale contribue à créer une force d’urgence avec l’accord de l’Égypte. Le maintien de la paix se développe dans les interstices de la bipolarité. Dans le domaine économique, le Fonds monétaire international et la Banque mondiale, conçus à Bretton Woods en 1944, distribuent le pouvoir de vote en fonction des quotes-parts ou du capital, à l’avantage des pays les plus riches.
 
@@ -712,7 +718,7 @@ Après l’invasion du Koweït par l’Irak, le rapprochement entre Moscou et Wa
 
 **Rappel de cours — Sécurité collective et défense collective**
 
-La sécurité collective concerne la réaction commune à une rupture de la paix, quel qu’en soit l’auteur. Une alliance de défense collective, telle l’Alliance atlantique, garantit ses membres contre une attaque. L’adhésion à une alliance et l’appartenance à l’ONU peuvent se cumuler.
+La sécurité collective concerne la réaction commune à une rupture de la paix, quel qu’en soit l’auteur. Dans une alliance de défense collective comme l’Alliance atlantique, les membres s’engagent à assister l’allié visé par une attaque armée. Chacun choisit les mesures qu’il juge nécessaires. L’adhésion à une alliance et l’appartenance à l’ONU peuvent se cumuler.
 
 **Pour l’entretien — Une résolution de l’Assemblée générale peut-elle produire des effets sans être obligatoire ?**
 
@@ -878,11 +884,11 @@ Le mot a longtemps désigné ouvertement l’activité de diffusion des idées d
 
 **Problématique** : Comment un mouvement fondé sur la solidarité internationale des travailleurs en vient-il à opposer des partis et des États qui revendiquent tous l’héritage d’Octobre ?
 
-En 1919, les bolcheviks réunissent à Moscou une Internationale destinée à étendre la révolution. En 1969, des affrontements frontaliers opposent l’URSS et la Chine populaire. Le communisme international a entre-temps associé une doctrine, des réseaux militants et des États poursuivant leurs intérêts propres. Sa centralisation autour de Moscou prépare une expansion mondiale qui finit par multiplier les centres de décision.
+En 1919, les bolcheviks réunissent à Moscou une Internationale destinée à étendre la révolution. En 1969, des affrontements frontaliers opposent l’URSS et la Chine populaire. Le communisme international a entre-temps associé un projet de société sans classes fondé sur la propriété collective des moyens de production, des réseaux militants et des États poursuivant leurs intérêts propres. Sa centralisation autour de Moscou prépare une expansion mondiale qui finit par multiplier les centres de décision.
 
 **I — L’espoir révolutionnaire s’organise autour du premier État bolchevique**
 
-La révolution russe de 1917 et l’effondrement des empires européens suscitent une attente de transformation sociale immédiate. Mais les tentatives révolutionnaires en Allemagne et en Hongrie échouent en 1919. La Russie soviétique devient à la fois une référence et un territoire à défendre. Les vingt et une conditions d’admission à l’Internationale communiste, adoptées en 1920, exigent des partis disciplinés et une rupture avec les réformistes. Le congrès de Tours en France traduit cette exigence en scission.
+La révolution russe de 1917 et l’effondrement des empires européens suscitent une attente de transformation sociale immédiate. Mais les tentatives révolutionnaires en Allemagne et en Hongrie échouent en 1919. La Russie soviétique devient à la fois une référence et un territoire à défendre. En 1920, les vingt et une conditions d’admission à l’Internationale communiste exigent que les partis rompent avec les réformistes, se donnent une organisation disciplinée et préparent la conquête révolutionnaire du pouvoir au nom des travailleurs. Le congrès de Tours en France traduit cette exigence en scission.
 
 La formation de militants à Moscou et les directives de l’Internationale unifient des pratiques à travers les frontières. Sous Staline, la priorité à la construction du socialisme en URSS pèse sur les stratégies nationales. Le passage de la dénonciation des sociaux-démocrates aux fronts populaires antifascistes, consacré en 1935, illustre l’ampleur des changements de ligne.
 
@@ -988,11 +994,11 @@ La démocratisation de l’accès aux universités rassemble des jeunes disposan
 
 La rencontre a ses limites. Les militantes féministes dénoncent la reproduction des hiérarchies masculines au sein même des groupes contestataires. Des artistes du Black Arts Movement revendiquent des institutions culturelles autonomes. En 1969, la révolte de Stonewall à New York accélère l’organisation des mouvements de libération homosexuelle.
 
-**III — La diffusion commerciale transforme les ruptures et en suscite de nouvelles**
+**III — La diffusion commerciale amplifie et transforme des cultures contestataires qui se renouvellent**
 
 Presse alternative, radios et concerts font circuler les répertoires. Les maisons de disques et la publicité adoptent à leur tour les signes de la différence. À Woodstock, l’interprétation de l’hymne américain par Jimi Hendrix ouvre un débat sur la guerre et le patriotisme jusque parmi les spectateurs du film. Le marché amplifie ainsi une interrogation qu’il peut aussi rendre familière et inoffensive.
 
-Dans les années 1970, les fêtes de quartier du Bronx font du disque enregistré la matière d’une création collective. Le hip-hop donne une visibilité nationale à l’expérience urbaine noire et latino. Le succès de *The Message*, disque de Grandmaster Flash and the Furious Five sorti en 1982, fait entendre la dégradation des quartiers populaires bien au-delà de New York.
+Dans les années 1970, les fêtes de quartier du Bronx font du disque enregistré la matière d’une création collective. Le hip-hop donne une visibilité nationale à l’expérience urbaine noire et latino. Le succès de *The Message*, disque de Grandmaster Flash and the Furious Five sorti en 1982, fait entendre la dégradation des quartiers populaires bien au-delà de New York. En 1989, Spike Lee fait de *Fight the Power*, du groupe Public Enemy, un motif récurrent de son film *Do the Right Thing*. Le cinéma élargit ainsi l’audience d’un morceau qui porte les tensions raciales de la ville sur la scène nationale.
 
 **Les contre-cultures américaines ont changé les manières de produire, de vivre et de se représenter la différence.** Leur diffusion marchande a élargi leurs publics tout en dissociant souvent les styles de vie visibles des projets collectifs qui les avaient portés.
 
@@ -1039,9 +1045,9 @@ Le congrès de la Soummam, en août 1956, avait doté le FLN d’organes de dire
 
 En septembre 1959, de Gaulle reconnaît le principe de l’autodétermination. Les électeurs l’approuvent par référendum en janvier 1961, ouvrant la voie à la négociation avec le FLN. Le putsch d’avril 1961 échoue. L’Organisation armée secrète tente par la violence d’empêcher l’indépendance. En métropole, la répression policière de la manifestation algérienne du 17 octobre 1961 à Paris rappelle que la guerre se déroule aussi en France.
 
-Signés le 18 mars 1962, les accords d’Évian prévoient un cessez-le-feu le lendemain. Les violences continuent. L’indépendance de juillet s’accompagne du départ massif des Européens d’Algérie. Une partie des harkis et de leurs familles gagne la France, tandis que beaucoup de ceux qui restent subissent de sanglantes représailles.
+Signés le 18 mars 1962, les accords d’Évian prévoient un cessez-le-feu le lendemain entre les forces françaises et le FLN. Les violences continuent. Après le référendum d’autodétermination du 1er juillet, la France reconnaît l’indépendance de l’Algérie le 3 juillet. Celle-ci s’accompagne du départ massif des Européens d’Algérie. Une partie des harkis et de leurs familles gagne la France, tandis que beaucoup de ceux qui restent subissent de sanglantes représailles.
 
-**La maîtrise militaire ne pouvait rétablir la légitimité d’un ordre colonial contesté à l’intérieur comme à l’extérieur.** La reconnaissance d’une souveraineté algérienne met fin au conflit entre les deux parties signataires, sans garantir la sécurité de toutes les populations.
+**La maîtrise militaire ne pouvait rétablir la légitimité d’un ordre colonial contesté à l’intérieur comme à l’extérieur.** La négociation aboutit au cessez-le-feu de mars puis à la reconnaissance de la souveraineté algérienne en juillet. Les violences et les départs qui se poursuivent montrent les limites de ce règlement pour la sécurité des populations.
 
 **Rappel de cours — FLN, ALN et GPRA**
 
@@ -1068,7 +1074,7 @@ Le Front de libération nationale est l’organisation politique indépendantist
 
 **Problématique** : Comment des luttes menées au nom de peuples particuliers ont-elles fait de la contestation de l’ordre colonial une cause mondiale ?
 
-En 1919, à Paris, des délégués panafricains discutent des droits des populations colonisées tandis que les vainqueurs se partagent sous mandat les anciennes possessions des vaincus. En 1960, l’Assemblée générale des Nations unies proclame la nécessité de mettre fin au colonialisme. Entre ces dates et au-delà, la critique se constitue en réseaux, se transforme en mobilisations de masse puis devient une ressource diplomatique pour des États indépendants.
+En 1919, à Paris, des délégués panafricains discutent des droits des populations colonisées tandis que les vainqueurs élaborent le système des mandats destiné aux anciennes colonies allemandes et à certains territoires ottomans. En 1960, l’Assemblée générale des Nations unies proclame la nécessité de mettre fin au colonialisme. Entre ces dates et au-delà, la critique se constitue en réseaux, se transforme en mobilisations de masse puis devient une ressource diplomatique pour des États indépendants.
 
 **I — Les contradictions de 1919 rapprochent des critiques d’origines différentes**
 
@@ -1080,7 +1086,7 @@ Les puissances victorieuses invoquent le droit des peuples à disposer d’eux-m
 
 En Inde, la marche du sel en 1930 transforme la contestation d’un monopole fiscal en désobéissance accessible à des milliers de participants. La non-violence de Gandhi interroge publiquement la légitimité de la répression britannique. En Afrique-Occidentale française, la grève des cheminots de 1947-1948, notamment sur la ligne Dakar-Niger, associe travailleurs et familles autour de revendications d’égalité. Le conflit social dévoile la hiérarchie coloniale.
 
-Les défaites européennes en Asie pendant la Seconde Guerre mondiale ouvrent d’autres perspectives. En Indonésie, Sukarno et Hatta proclament l’indépendance en 1945. Une lutte armée et diplomatique contraint les Pays-Bas à transférer la souveraineté en 1949. Dans les métropoles, les soutiens aux indépendantistes affrontent l’attachement impérial d’une partie de l’opinion. En France, le procès du réseau Jeanson, qui apporte son aide au FLN algérien, fait en 1960 de cette solidarité un enjeu de débat public.
+Les défaites européennes en Asie pendant la Seconde Guerre mondiale ouvrent d’autres perspectives. En Indonésie, Sukarno et Hatta proclament l’indépendance en 1945. Une lutte armée et diplomatique contraint les Pays-Bas à transférer en 1949 la souveraineté sur les anciennes Indes néerlandaises, à l’exception de la Nouvelle-Guinée occidentale. Dans les métropoles, les soutiens aux indépendantistes affrontent l’attachement impérial d’une partie de l’opinion. En France, le procès du réseau Jeanson, qui apporte son aide au FLN algérien, fait en 1960 de cette solidarité un enjeu de débat public.
 
 **III — Des États indépendants portent la cause dans les institutions mondiales**
 
@@ -1146,7 +1152,7 @@ La massification désigne l’accroissement des effectifs ou des taux d’accès
 En 1882, l’instruction peut être dispensée dans une école publique, une école privée ou la famille. Les choix confessionnels et familiaux subsistent donc dans le cadre d’une obligation nationale.
 
 > [!PIEGE]
-> En 1989, les 80 % désignent un objectif d’accès au niveau du baccalauréat. Le taux de réussite rapporte les lauréats aux candidats qui se présentent. Le taux d’accès au niveau du baccalauréat porte sur une génération entière et compte les élèves qui atteignent la classe préparant au diplôme, y compris ceux qui échouent à l’examen.
+> En 1989, les 80 % désignent un objectif d’accès au niveau du baccalauréat. Le taux de réussite rapporte les lauréats aux candidats qui se présentent. Le taux d’accès au niveau du baccalauréat porte sur une génération entière et compte les élèves qui atteignent une classe de terminale préparant au diplôme, y compris ceux qui échouent à l’examen.
 
 ### Q25
 
@@ -1362,7 +1368,7 @@ En 1923, la convention de Lausanne prévoit un échange obligatoire de populatio
 
 Déportations, travail forcé, génocide et évacuations ont bouleversé l’Europe. En 1945, des millions de personnes déplacées sont rapatriées. Des survivants juifs dont les proches ont été assassinés et des Européens de l’Est qui redoutent le nouveau pouvoir refusent ou ne peuvent envisager le retour. Des camps subsistent en Allemagne. Dans le même temps, des millions d’Allemands fuient ou sont expulsés d’Europe centrale et orientale.
 
-La création du Haut-Commissariat des Nations unies pour les réfugiés en 1950 puis la convention de Genève de 1951 consolident une protection liée à une crainte fondée de persécution hors du pays d’origine. D’autres crises ont leurs propres cadres. La partition de l’Inde en 1947 provoque des migrations croisées massives. En Palestine, en 1948, la guerre provoque la fuite ou l’expulsion de centaines de milliers de Palestiniens, qui désignent cette rupture comme la *Nakba*. L’ONU crée en 1949 un organisme spécifique de secours, l’UNRWA. La durée de l’exil fait des camps, notamment au Liban et à Gaza, des lieux de transmission de la mémoire des villages quittés.
+La création du Haut-Commissariat des Nations unies pour les réfugiés en 1950 puis la convention de Genève de 1951 consolident une protection internationale. La convention vise les personnes qui se trouvent hors de leur pays de nationalité et qui ne peuvent ou ne veulent se réclamer de sa protection en raison d’une crainte fondée de persécution. Pour un apatride, le pays de référence est celui de son ancienne résidence habituelle, où il ne peut ou ne veut retourner. La convention énumère cinq motifs de persécution : la race, la religion, la nationalité, l’appartenance à un certain groupe social et les opinions politiques. D’autres crises ont leurs propres cadres. La partition de l’Inde en 1947 provoque des migrations croisées massives. En Palestine, en 1948, la guerre provoque la fuite ou l’expulsion de centaines de milliers de Palestiniens, qui désignent cette rupture comme la *Nakba*. L’ONU crée en 1949 un organisme spécifique de secours, l’UNRWA. La durée de l’exil fait des camps, notamment au Liban et à Gaza, des lieux de transmission de la mémoire des villages quittés.
 
 **III — Des conflits prolongés mondialisent les déplacements et l’attente**
 

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé Bac STI2D - Systèmes d'Information et Numérique - Nouvelle Calédonie 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Systèmes d’information et numérique — Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -33,24 +35,24 @@ On commence par quantifier ce qui arrive au centre chaque année. La comparaison
 
 #### Solution
 
-Le centre travaille 5 jours par semaine pendant 52 semaines. Sur les 260 jours de collecte, il reçoit en moyenne 760 tonnes par jour. Si $m_j$ est la masse journalière et $n$ le nombre de jours, la masse annuelle s’écrit
+La collecte est organisée 5 jours par semaine pendant 52 semaines. Sur les 260 jours de collecte, le centre reçoit en moyenne 760 tonnes par jour. Si $m_j$ est la masse journalière et $n$ le nombre de jours, la masse annuelle s’écrit
 
 $$M=n\,m_j$$
 
-$$260\times760=\boxed{197\,600\ \mathrm{t}}$$
+$$260\ \mathrm{j}\times760\ \mathrm{t/j}=\boxed{197\,600\ \mathrm{t}}$$
 
-On applique les trois fractions du DT2 à ce même total pour compléter le DR1.
+On applique à ce total les pourcentages de déchets recyclables et résiduels pour compléter le DR1.
 
 ```text
 Flux                   Taux  Calcul          Masse (t/an)
 ────────────────────  ─────  ──────────────  ────────────
 Total                 100 %  5 × 52 × 760         197 600
-Biodéchets (vert)      26 %  197 600 × 0,26        51 376
+Biodéchets (vert)      26 %  Donnée du DR1         51 376
 Recyclables (orange)   34 %  197 600 × 0,34        67 184
 Résiduels (bleu)       40 %  197 600 × 0,40        79 040
 ```
 
-Le résultat des sacs verts coïncide avec la valeur fournie. Un second contrôle consiste à reconstituer le total.
+On vérifie la valeur des biodéchets déjà inscrite sur le DR1 en prenant 26 % du total. Cela donne bien 51 376 tonnes. Un second contrôle consiste à reconstituer le total.
 
 $$51\,376+67\,184+79\,040=197\,600$$
 
@@ -73,7 +75,7 @@ La flèche part de l’usine de méthanisation et aboutit au camion de collecte.
 
 #### Solution
 
-Le graphique cumule 50 années de fonctionnement. Une unité représente l’énergie non renouvelable consommée en moyenne par un Européen en une journée. Les hauteurs des barres donnent des valeurs approximatives pour le DR1.
+Le graphique cumule 50 années de fonctionnement. Une unité représente l’énergie non renouvelable consommée en moyenne par un Européen en une journée. Les hauteurs des barres de transport donnent des valeurs approximatives. Le DR1 fournit déjà le crédit de production du multiflux de −1 250 000 équivalents jours.
 
 ```text
 Collecte      Transport  Production      Total
@@ -82,7 +84,7 @@ Collecte      Transport  Production      Total
 2. Multiflux    400 000  −1 250 000   −850 000
 ```
 
-Dans le scénario 2, la production se lit sous l’axe horizontal. Sa contribution se soustrait à celle du transport.
+Dans le scénario 2, la barre de production sous l’axe horizontal confirme le signe négatif du crédit. On additionne les deux contributions avec leurs signes.
 
 $$400\,000-1\,250\,000=\boxed{-850\,000}$$
 
@@ -121,7 +123,7 @@ La sphère a un diamètre de 0,50 m. Son rayon est donc de 0,25 m. La formule du
 
 $$V_{\mathrm{sac}}=\frac{4\pi R^3}{3}$$
 
-$$\frac{4\pi(0{,}25)^3}{3}\approx\boxed{0{,}0654\ \mathrm{m^3}}$$
+$$\frac{4\pi(0{,}25\ \mathrm{m})^3}{3}\approx\boxed{0{,}0654\ \mathrm{m^3}}$$
 
 Un mètre cube contenant 1 000 litres, le volume maximal est d’environ **65 L**.
 
@@ -175,7 +177,7 @@ Le convoyeur est équipé du **NORD SK 9052.1 AZBH 132 LH/4 TF**, modèle 1. Le 
 
 $$v=p\frac{N}{60}$$
 
-$$0{,}510\times\frac{37}{60}=\boxed{0{,}3145\ \mathrm{m\,s^{-1}}}$$
+$$0{,}510\ \mathrm{m}\times\frac{37}{60}\ \mathrm{s^{-1}}=\boxed{0{,}3145\ \mathrm{m\,s^{-1}}}$$
 
 On retrouve la vitesse du DT5. Elle dépasse le minimum de 0,30 m/s et correspond à un sac orange toutes les 4,77 s environ. **L’ensemble motoréducteur et vis satisfait à l’exigence de vitesse.** Avec le modèle 2, le même pas et seulement 27 tr/min donneraient 0,2295 m/s.
 
@@ -276,7 +278,7 @@ La durée lue est **104,16 µs**. Une microseconde vaut un millionième de secon
 
 $$D=\frac{1}{T_b}$$
 
-$$D=\frac{1}{104{,}16\times10^{-6}}\ \mathrm{bit\,s^{-1}}$$
+$$D=\frac{1\ \mathrm{bit}}{104{,}16\times10^{-6}\ \mathrm{s}}$$
 
 $$\boxed{D\approx9{,}60\times10^3\ \mathrm{bit\,s^{-1}}}$$
 
@@ -402,13 +404,13 @@ La ligne « Annual » de la colonne « AC Energy » donne **48 575 kWh par an**.
 
 $$G=p\,E_{\mathrm{an}}$$
 
-$$0{,}19\times48\,575=\boxed{9\,229{,}25\ \text{euros par an}}$$
+$$0{,}19\ \text{euro/kWh}\times48\,575\ \mathrm{kWh/an}=\boxed{9\,229{,}25\ \text{euros/an}}$$
 
 Le temps de retour simple se calcule en divisant l’investissement de départ par cette recette, sous l’hypothèse d’une production et d’un tarif constants, hors frais.
 
 $$t_{\mathrm{retour}}=\frac{C_0}{G}$$
 
-$$\frac{150\,000}{9\,229{,}25}\approx16{,}25\ \text{ans}$$
+$$\frac{150\,000\ \text{euros}}{9\,229{,}25\ \text{euros/an}}\approx16{,}25\ \text{ans}$$
 
 Un quart d’année correspond à trois mois. **L’investissement est récupéré en environ 16 ans et 3 mois.**
 
@@ -543,7 +545,7 @@ La caméra met **20 ms**, soit 0,020 s, à prendre une image. La fréquence d’
 
 $$f=\frac{1}{t_{\mathrm{vue}}}$$
 
-$$\frac{1}{0{,}020}=\boxed{50\ \text{images par seconde}}$$
+$$\frac{1\ \text{image}}{0{,}020\ \mathrm{s}}=\boxed{50\ \text{images par seconde}}$$
 
 Le DTS1 impose que la caméra soit capable de prendre 50 images en une seconde. **L’exigence de vitesse est satisfaite.**
 
@@ -593,7 +595,7 @@ Vert        0xBE  11 × 16 + 14      190
 Bleu        0x2D   2 × 16 + 13       45
 ```
 
-Le triplet moyen est **(26, 190, 45)**. Le deuxième niveau est le plus élevé. La couleur dominante du sac est donc **le vert**.
+Le triplet moyen est **(26, 190, 45)**. Sa composante verte est la plus élevée, ce qui indique une **dominante verte pour le code moyen**. La proportion de pixels verts reste à vérifier en QB.5.
 
 ### QB.4
 

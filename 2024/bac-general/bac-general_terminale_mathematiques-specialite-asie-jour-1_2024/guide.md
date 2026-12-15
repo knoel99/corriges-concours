@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, avec un coefficient de 16. Elle comporte quatre exercices indépendants et obligatoires, chacun sur cinq points. La calculatrice est autorisée en mode examen actif ou sans mémoire, de type collège.
@@ -28,9 +30,12 @@ La lecture graphique, les premiers calculs de vecteurs et la reconnaissance de l
 
 La courbe monte jusqu’à l’abscisse $\frac32$, puis descend. Les trois ordonnées du tableau sont lues sur le graphique.
 
-| $x$ | $0$ | | $\frac32$ | | $5$ |
-| --- | ---: | :---: | ---: | :---: | ---: |
-| $f(x)$ | $\approx-5{,}4$ | $\nearrow$ | $\approx2{,}4$ | $\searrow$ | $\approx0{,}3$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \frac32 & & 5 \\ \hline
+f(x) & \approx -5{,}4 & \nearrow & \approx 2{,}4 & \searrow & \approx 0{,}3
+\end{array}
+$$
 
 > [!METHODE]
 > Placer les abscisses en haut du tableau. Sur la seconde ligne, écrire les ordonnées aux bornes et aux changements de sens, reliées par les flèches de variation.
@@ -108,10 +113,13 @@ $$
 
 La limite en $+\infty$ vaut $0$ d’après l’énoncé. Le tableau complet est donc
 
-| $x$ | $0$ | | $\frac32$ | | $+\infty$ |
-| --- | ---: | :---: | ---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-2\mathrm e$ | $\nearrow$ | $4\mathrm e^{-1/2}$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \frac32 & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & -2\mathrm e & \nearrow & 4\mathrm e^{-1/2} & \searrow & 0
+\end{array}
+$$
 
 **c)** On applique encore la dérivation d’un produit, cette fois à $f'$.
 
@@ -551,6 +559,8 @@ $$
 P(\overline T\mid\overline I)=0{,}99
 $$
 
+La spécificité de $0{,}99$ implique que $1\,\%$ des personnes jamais infectées ont un test positif. On retient donc les données chiffrées du test, qui contredisent la phrase de l’énoncé selon laquelle un test positif prouve une infection passée.
+
 On complète à $1$ à chaque nœud. L’arbre pondéré est
 
 ```text
@@ -666,7 +676,7 @@ $$
 w_n=1+\left(\frac12\right)^n
 $$
 
-La puissance $(\frac12)^n$ est strictement décroissante et positive, donc $w_n$ est strictement décroissante et minorée par $1$. En particulier, $0$ est un minorant. Comme cette puissance tend vers $0$, on a
+La suite géométrique de terme général $(\frac12)^n$ est strictement décroissante et positive, donc $(w_n)$ est strictement décroissante et minorée par $1$. En particulier, $0$ est un minorant. Comme $(\frac12)^n$ tend vers $0$, on a
 
 $$
 \lim_{n\to+\infty}w_n=1
@@ -687,7 +697,7 @@ $$
 u_n\le-\left(\frac97\right)^n+\left(\frac37\right)^n
 $$
 
-Pour une raison strictement supérieure à $1$, la puissance tend vers $+\infty$. Pour une raison comprise strictement entre $0$ et $1$, elle tend vers $0$. Le signe moins devant la première puissance entraîne donc que le majorant tend vers $-\infty$.
+Comme $\frac97>1$, la puissance $\left(\frac97\right)^n$ tend vers $+\infty$. Comme $0<\frac37<1$, la puissance $\left(\frac37\right)^n$ tend vers $0$. Le signe moins devant la première puissance entraîne donc que le majorant tend vers $-\infty$.
 
 Pour tout réel fixé, le majorant est au-dessous de ce réel à partir d’un certain rang. Alors $u_n$ est lui aussi au-dessous, par l’inégalité de l’énoncé. Ainsi **l’affirmation 2 est vraie**.
 
@@ -714,9 +724,12 @@ def terme(N):
 
 Avec `N` valant $4$, `range(N)` fournit les quatre entiers de $0$ à $3$. La variable `U` démarre à $1$, puis elle est actualisée à chaque tour.
 
-| Indice `i` | $0$ | $1$ | $2$ | $3$ |
-| --- | ---: | ---: | ---: | ---: |
-| Valeur de `U` après l’ajout | $1$ | $2$ | $4$ | $7$ |
+$$
+\begin{array}{l|cccc}
+\text{Indice }\mathtt{i} & 0 & 1 & 2 & 3 \\ \hline
+\text{Valeur de }\mathtt{U}\text{ après l’ajout} & 1 & 2 & 4 & 7
+\end{array}
+$$
 
 L’instruction `return U` s’exécute après la boucle. **`terme(4)` renvoie $7$ et l’affirmation 3 est vraie.**
 
@@ -733,7 +746,7 @@ $$
 S_A=15\,000\ \text{euros}
 $$
 
-Pour le prix B, le premier versement est $2^0$ euros. Le quinzième est donc $2^{14}$ euros. On note $S$ la somme de ces puissances de $2$.
+Pour le prix B, le premier versement est $2^0$ euro. Le quinzième est donc $2^{14}$ euros. On note $S$ la somme de ces puissances de $2$.
 
 $$
 S=1+2+2^2+\cdots+2^{14}
@@ -776,11 +789,9 @@ Cette inégalité vaut pour tout $n\ge1$. **La suite $(v_n)$ est croissante et l
 
 ## Bilan
 
-| Type de question | Méthode à retenir | Repère dans le sujet |
-| --- | --- | --- |
-| Relier deux courbes successives de dérivées | Faire correspondre les variations de l’une au signe de l’autre. | Exercice 1, partie A, Q3 |
-| Exploiter un profil au-dessus de l’axe | Contrôler le signe de la fonction, intégrer, puis traduire l’aire en quantité de matériel. | Exercice 1, partie B, Q2 et Q3 |
-| Trouver une distance par projection | Vérifier l’appartenance du projeté au support et l’orthogonalité du segment qui y mène. | Exercice 2, Q3 et Q4 |
-| Déterminer un seuil binomial | Comparer les probabilités cumulées en deux entiers consécutifs. | Exercice 3, partie A, Q2 e |
-| Calculer une probabilité après un test | Pondérer les chemins de l’arbre et diviser l’intersection par la probabilité de l’événement qui conditionne. | Exercice 3, partie B, Q2 et Q3 |
-| Justifier la croissance d’une suite définie par une intégrale | Calculer la différence de deux termes voisins par la relation de Chasles, puis établir son signe. | Exercice 4, Q5 |
+- **Relier deux courbes successives de dérivées** (exercice 1, partie A, Q3) — Faire correspondre les variations de l’une au signe de l’autre.
+- **Exploiter un profil au-dessus de l’axe** (exercice 1, partie B, Q2 et Q3) — Contrôler le signe de la fonction, intégrer, puis traduire l’aire en quantité de matériel.
+- **Trouver une distance par projection** (exercice 2, Q3 et Q4) — Vérifier l’appartenance du projeté au support et l’orthogonalité du segment qui y mène.
+- **Déterminer un seuil binomial** (exercice 3, partie A, Q2 e) — Comparer les probabilités cumulées en deux entiers consécutifs.
+- **Calculer une probabilité après un test** (exercice 3, partie B, Q2 et Q3) — Pondérer les chemins de l’arbre et diviser la probabilité de l’intersection par celle de l’événement qui conditionne.
+- **Justifier la croissance d’une suite définie par une intégrale** (exercice 4, Q5) — Calculer la différence de deux termes voisins par la relation de Chasles, puis établir son signe.

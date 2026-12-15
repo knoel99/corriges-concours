@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d’ingénierie, innovation et développement durable comporte une heure de préparation et vingt minutes d’interrogation, dont dix pour présenter les conclusions. Les neuf questions étudient Ecojoko, une solution qui aide les occupants d’un logement à repérer et à réduire leurs consommations électriques inutiles. Les enseignements communs abordent le bilan énergétique, les exigences du système et le choix de matériau. La partie spécifique SIN suit une mesure de courant jusqu’à son exploitation pour estimer la consommation de deux appareils.

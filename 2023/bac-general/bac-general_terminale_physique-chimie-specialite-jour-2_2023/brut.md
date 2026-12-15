@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 (23-PYCJ2ME1) dure 3 h 30 et comporte trois exercices indépendants. La calculatrice est autorisée dans les conditions indiquées sur le sujet.
@@ -486,7 +488,9 @@ Sur la figure 2, on part de cette valeur sur l’axe vertical, puis on reporte l
 
 #### Solution
 
-Le programme relève la tension pendant la charge et repère le premier franchissement du seuil qui correspond au temps caractéristique. **Il mesure et affiche la durée $\tau$ écoulée depuis le début de la charge.**
+Le programme relève la tension pendant la charge et repère le premier franchissement du seuil qui correspond au temps caractéristique. **Il vise à estimer et à afficher la durée $\tau$ écoulée depuis le début de la charge.**
+
+En Python, il faut indenter la ligne 6 dans la boucle et supprimer le mot `float` devant `tension`. Comme `time.time()` donne un temps en secondes, l’affichage en millisecondes annoncé à la ligne 9 exige de multiplier la différence par $1\,000$.
 
 ### Q8
 

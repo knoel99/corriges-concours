@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La consigne demande une analyse et un commentaire en chinois des deux articles. Le dossier porte sur ce qui entretient la consultation du téléphone et, dans le cas du jeu, sur la place que l’activité peut prendre dans la vie d’un adolescent.
@@ -38,9 +40,9 @@ Le rapprochement demande de préciser qui parle et ce que son propos permet d’
 
 中国青年报社社会调查中心联合问卷网调查了1501人。第一篇报道指出，86.1%的受访者表示自己会漫无目的地刷手机。无节制地刷短视频在所列的不良习惯中排在首位，比例为54.9%，其后是过度关注热搜和过量浏览娱乐信息。这些数字反映了受访者对自身习惯的描述。要把比例推广到更大的人群，还需要知道样本是怎样选取的。除了标题中醒目的百分比，报道也借个人讲述说明“心累”如何在日常生活中产生。一名受访者本来只需二十分钟吃午饭，却一口气看完了一部时长一小时的纪录片，耽误了之后的学习。可见，即使内容本身有价值，观看也可能打乱原来的计划。另一名受访者早上拿起手机，一刷就是半个小时，为浪费时间感到内疚。难以集中注意力、陪伴家人的时间减少、频繁熬夜，也是受访者报告的影响。
 
-第二篇所说的游戏成瘾涉及持续或反复出现的失控。北京回龙观医院成瘾医学中心的心理治疗师刘艳举例说，有些孩子答应家长只玩半小时，却一再设法延长时间，甚至顾不上吃饭和睡觉。游戏渐渐成了生活中最重要的事，孩子明知学习、作息或交往受到明显影响，仍然难以停止。两篇报道都以原定安排被打乱为例。第一篇呈现受访者对自身习惯的认识，第二篇则通过失控的反复出现和生活功能的明显受损来说明成瘾的表现。
+第二篇指出，游戏成瘾的孩子会持续或反复地玩游戏，难以控制自己的游戏行为。北京回龙观医院成瘾医学中心的心理治疗师刘艳举例说，有些孩子答应家长只玩半小时，却想方设法延长游戏时间，甚至顾不上吃饭和睡觉。游戏渐渐成了生活中最重要的事，孩子明知学习、作息或交往受到明显影响，仍然难以停止。两篇报道都以原定安排被打乱为例。第一篇呈现受访者对自身习惯的认识，第二篇则把游戏行为失控和“明显的功能损害”列为成瘾的表现。
 
-那么，人为什么一再回到屏幕前？第一篇中，周葆华用“信息错失焦虑”来解释反复刷新的行为。浏览时虽然没有明确的阅读目标，下拉刷新却可能是因为害怕遗漏重要消息。为了避免错过消息，有些年轻人选择随时在线。越习惯随时查看消息，离线时就越容易担心有所遗漏。这个循环解释了为什么获取信息越来越方便，一些人却越来越疲惫。
+那么，人为什么一再回到屏幕前？第一篇中，周葆华用“信息错失焦虑”来解释反复刷新的行为。浏览时虽然没有明确的阅读目标，下拉刷新却可能是因为害怕遗漏重要消息。有些年轻人越怕错过消息，就越想保持在线，而越是在线，就越担心有所遗漏。这个循环解释了为什么获取信息越来越方便，一些人却越来越疲惫。
 
 第二篇标题里的“背后”，提示读者去看孩子在游戏里得到了什么。刘艳把游戏成瘾视为一种行为成瘾，指出游戏有时发挥着补偿作用。孩子可能在完成任务后获得成就感，在和同伴交流时感到快乐，也可能借游戏排解情绪、暂时躲开现实压力。文章末尾关于亲子沟通的观察给出了一个具体的情境。如果家长动辄指责孩子，或经常否定他的做法，孩子就可能更愿意同手机里的伙伴交谈。把两篇报道联系起来看，如果屏幕占去的正是面对面交往的时间，能够得到的现实支持就可能进一步减少，原来用来缓解不安的行为也就更难改变。
 
@@ -51,7 +53,7 @@ Le rapprochement demande de préciser qui parle et ce que son propos permet d’
 主动使用数字媒介，意味着能够为明确的目的上线，也能够在需要时离开屏幕。**主动筛选信息、安排使用时间，有助于恢复这种选择的能力。对借游戏缓解压力的青少年来说，在现实生活中获得成就感、同伴支持和家人的理解，同样重要。**
 
 > [!METHODE]
-> Comparez le déjeuner prévu pour vingt minutes et la demi-heure de jeu promise aux parents. Dans le premier article, le visionnage du documentaire empiète sur le temps de travail. Dans le second, le dépassement du temps promis se répète et s’accompagne de difficultés dans plusieurs domaines de la vie. Le rapprochement permet de passer d’un écart entre temps prévu et temps réel à la question de sa persistance et de ses effets.
+> Comparez le déjeuner prévu pour vingt minutes et la demi-heure de jeu promise aux parents. Dans le premier article, le visionnage du documentaire empiète sur le temps de travail. Dans le second, l’enfant peine à respecter la limite convenue. Le jeu se prolonge ou se répète et finit par perturber les repas, le sommeil ou la scolarité. Le rapprochement permet de passer de la durée d’une séance à la place que prend le jeu dans la vie de l’enfant.
 
 > [!METHODE]
 > Distinguez l’appui fourni par le dossier du prolongement que vous proposez. La demande de savoir sélectionner des sources figure dans le sondage. Faciliter la désactivation des notifications ou modifier les choix de lecture prolonge ce constat. En chinois, 根据调查 introduit un résultat rapporté, tandis que 由此可以考虑 introduit une piste tirée de l’analyse.
@@ -66,6 +68,6 @@ Pour construire un commentaire comparé, donnez à chacun des textes une fonctio
 | Besoin de rédaction | Formulation chinoise | Emploi |
 | --- | --- | --- |
 | Rapporter un résultat déclaré | 调查显示，……的受访者表示…… | Garder le groupe interrogé comme référence du pourcentage. |
-| Expliquer un mécanisme qui se renforce | 越……，就越…… | Décrire le lien réciproque entre la fréquence des vérifications et la peur de manquer une information. |
+| Expliquer un mécanisme qui se renforce | 越……，就越…… | Reprendre la structure en inversant les termes pour montrer comment la peur de manquer une information et le fait de rester en ligne se renforcent mutuellement. |
 | Introduire une inférence prudente | 这可能意味着…… | Signaler une interprétation, comme la diminution possible du soutien hors ligne. |
 | Passer à un cas concret | 如果……，就可以…… | Relier une action imaginable à la situation qui lui donnerait un sens. |

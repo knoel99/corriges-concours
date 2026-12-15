@@ -1,8 +1,10 @@
-# DNB Professionnelle — Mathématiques — Métropole — Antilles-Guyane voie professionnelle 1er juin 2024 · Corrigé guidé
+# DNB Professionnelle — Mathématiques — Métropole — Antilles-Guyane voie professionnelle 1er juillet 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -252,7 +254,7 @@ p &= \frac{35}{56} \\
 \end{aligned}
 $$
 
-En multipliant cette proportion par 100, on obtient un taux de réussite de **62,5 %**.
+Le taux de réussite est de **62,5 %** car $0{,}625=\dfrac{62{,}5}{100}$.
 
 **c.** Les 35 réussites se répartissent sur 9 matchs. La moyenne vaut
 

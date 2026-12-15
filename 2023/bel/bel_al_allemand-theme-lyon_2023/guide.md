@@ -4,9 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’allemand. La notice de la session 2023 renvoie à la page 10 du fascicule *Épreuve de spécialité* (LC 363). **Le passage et sa consigne manquent dans le dossier.** Q1 désigne ici l’ensemble du thème.
+Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’allemand. L’extrait d’*Une bête aux aguets* de Florence Seyvos (2020) figure à la page 10 du fascicule *Épreuve de spécialité* (LC 363). L’épreuve dure quatre heures et l’usage de tout dictionnaire est interdit. Q1 désigne ici l’ensemble du thème.
+
+Anna évoque sa rencontre avec Christine, puis la naissance de leur amitié à l’école. La scène du piano fait entendre leurs échanges et montre le réconfort qu’Anna trouve dans la répétition d’un passage musical.
 
 **Problématique** — Comment restituer en allemand le sens, le registre et le rythme du passage français ?
 
@@ -15,33 +19,38 @@ Le thème de spécialité de l’ENS de Lyon demande de traduire du français ve
 ### Q1
 
 > [!INDICATION]
-> À la première lecture, repérer les limites de l’extrait et les changements de voix. Pour chaque pronom, identifier qui parle, à qui et de qui. Ce repérage aide à garder le même point de vue d’une phrase à l’autre.
+> À la première lecture, repérer les changements de voix. Pour chaque pronom, identifier qui parle, à qui et de qui. Dans le dernier alinéa, distinguer les paroles de Christine et la réponse d’Anna du récit qui les entoure.
 
 > [!INDICATION]
-> Dans une phrase à plusieurs verbes, situer les actions les unes par rapport aux autres. Lesquelles se répètent ? Lesquelles sont déjà achevées au moment où se déroule la scène ? Choisir ensuite les temps allemands.
+> Dans une phrase à plusieurs verbes, situer les actions les unes par rapport aux autres. Lesquelles se répètent ? Lesquelles sont déjà achevées au moment où se déroule la scène ? Comparer la rencontre initiale, les scènes de classe qui se répètent et les paroles prononcées au piano.
 
 > [!INDICATION]
-> Délimiter le premier groupe de la phrase allemande. Si une subordonnée entière occupe cette place, vérifier quel mot doit suivre la virgule.
+> Délimiter le premier groupe de la phrase allemande. Si une subordonnée entière occupe cette place, vérifier quel mot doit suivre la virgule. Dans la scène du piano, repérer les deux actions que « quand » place sur le même plan.
 
 #### Solution
 
-**La notice ne permet pas de traduire le passage.** Sa seule phrase renseigne sur la page de garde. Les exemples de grammaire ci-dessous sont indépendants du sujet de 2023.
+Gegen Ende meiner Grundschulzeit hatte ich Christine kennengelernt. Sie war eine gute Schülerin, ruhig, fast unscheinbar. In den Pausen mochte sie es nicht, einer Gruppe anzugehören. Sie ging von einer zur anderen und hielt sich dabei immer ein wenig im Hintergrund.
 
-**Rappel de cours — Chronologie du récit.** Dans un récit au passé, le *Präteritum* peut rendre aussi bien un imparfait qu’un passé simple. Le *Plusquamperfekt* situe un fait accompli avant un autre moment du passé. La différence se voit en gardant le même repère temporel.
+Ich mochte sie auf Anhieb wegen dieser sanften, ganz unbeabsichtigten Frechheit. Sie sah den Erwachsenen immer direkt in die Augen und bekam manchmal Ärger, bloß weil sie ganz sie selbst war. Wenn man sie tadelte, senkte sie den Blick nicht. Ihre Wangen wurden ein wenig rot, und ihre Stirn blieb vor Unverständnis gerunzelt. Oft schickte man sie auf einen Platz ganz hinten im Klassenzimmer, obwohl sie niemanden störte. Ich sorgte dafür, dass ich neben ihr saß. Ich wollte ihr als Blitzableiter dienen. Wochenlang sprachen wir kaum miteinander, doch unsere Freundschaft wuchs. Nach und nach gewöhnten wir uns daran, unsere freien Nachmittage miteinander zu verbringen.
 
-| Exemple de grammaire | Ordre des événements |
-|---|---|
-| *Als sie ankam, fuhr der Zug gerade ab.* | Le train partait au moment où elle est arrivée. |
-| *Als sie ankam, war der Zug schon abgefahren.* | Le train était déjà parti quand elle est arrivée. |
+Ich mochte ihr etwas dreieckiges Gesicht, ihr sehr feines dunkelblondes Haar, ihre mandelförmigen Augen und ihre lange, gerade Nase. Ich liebte es, sie zu betrachten, besonders wenn sie Klavier spielte und mich dabei nicht ansah. Und ich liebte es, ihr zuzuhören. Sie sagte mir dann: „Ich muss Klavier üben“, und ich setzte mich so hin, dass ich sie gut im Blick hatte. Sie hatte Angst, ich könnte mich langweilen. Sie warnte mich: „Ich fange mit meinen Technikübungen an. Das wird dir lang vorkommen.“ Dann spielte sie Tonleitern und Übungen, eine nach der anderen. Mir wurde nie langweilig. Nichts mochte ich so sehr wie die Momente, in denen sie an einem Stück arbeitete und unermüdlich dieselbe schwierige Stelle wiederholte, bis zu zwanzig oder dreißig Mal. „Nervt dich das nicht?“, fragte sie mich. „Gar nicht“, antwortete ich. Weder ihr noch mir selbst konnte ich erklären, welch unendlichen Trost mir diese Wiederholung spendete. Und ich ging nach Hause, diese Stelle wie eingraviert im Kopf. Sie blieb mir für immer so vertraut wie die Sonne, der Regen oder die Stimme meiner Mutter.
 
-**Rappel de cours — Place du verbe.** Dans *als sie ankam*, le verbe conjugué clôt la subordonnée. Celle-ci compte pour un seul groupe en tête de phrase. Le verbe conjugué de la principale, *fuhr* ou *war*, vient en deuxième position, juste après la virgule. Avec *abfahren*, la particule *ab* se détache au prétérit dans la principale. Au plus-que-parfait, elle fait partie du participe *abgefahren*.
+Nach Florence Seyvos, *Ein Tier auf der Lauer*, 2020.
+
+**Chronologie du récit.** Le *Plusquamperfekt* situe la rencontre avant les souvenirs racontés ensuite. Le *Präteritum* rend ensuite aussi bien un état ou une habitude, comme *sie war*, qu’un événement exprimé en français au passé composé, comme *ich mochte sie auf Anhieb*. Dans les répliques, le présent et le futur se comprennent à partir du moment où Christine parle.
 
 > [!METHODE]
-> Pour vérifier la construction, déplacer la subordonnée à la fin. On obtient *Der Zug fuhr gerade ab, als sie ankam.* Le groupe *der Zug* occupe maintenant la première position. En remettant la subordonnée en tête, replacer le sujet après *fuhr*.
+> Pour vérifier la construction, déplacer la subordonnée à la fin. On obtient *Sie senkte den Blick nicht, wenn man sie tadelte.* Placée en tête, la subordonnée occupe à elle seule la première position. Le verbe *senkte* vient alors immédiatement après la virgule, puis le sujet *sie*.
 
 > [!PIEGE]
-> Pour traduire « quand » dans un récit au passé, distinguer l’occasion unique de l’habitude. *Als sie ankam* évoque une arrivée précise. *Immer wenn sie ankam* signifie « chaque fois qu’elle arrivait ». L’imparfait français à lui seul ne suffit pas à trancher.
+> Pour traduire « quand » dans un récit au passé, distinguer l’occasion unique de l’habitude. Les scènes de piano se répètent. Dans *wenn sie Klavier spielte und mich dabei nicht ansah*, *wenn* porte sur les deux groupes verbaux, chacun avec son verbe conjugué en dernière position.
+
+> [!PIEGE]
+> Vérifier le cas avec le verbe choisi. Pour regarder Christine, *sie betrachten* appelle l’accusatif. Pour l’écouter, *ihr zuhören* appelle le datif. Le datif de *neben ihr saß* indique quant à lui une position.
+
+> [!JURY]
+> Le jury souligne l’importance du discours direct et attire l’attention sur l’ordre des mots dans les incises. Dans la question finale de Christine, le point d’interrogation reste dans les guillemets, puis la virgule introduit l’incise, avec le verbe avant le sujet. Le jury retient aussi *müssen* pour la nécessité exprimée par Christine lorsqu’elle annonce qu’elle doit travailler son piano.
 
 ## Bilan
 
-Relire une première fois les deux textes en parallèle pour contrôler les référents, l’ordre des faits et les omissions. Relire ensuite l’allemand seul pour vérifier la position des verbes et entendre le rythme des phrases. L’application de ces contrôles au thème de 2023 exige le passage intégral de la page 10.
+Relire une première fois les deux textes en parallèle pour contrôler les référents, l’ordre des faits et les omissions. Relire ensuite l’allemand seul pour vérifier la position des verbes et entendre le rythme des phrases. Dans la dernière phrase, vérifier la durée du souvenir et les trois termes de la comparaison avec *so … wie*.

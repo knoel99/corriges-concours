@@ -4,11 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**L’énoncé de l’oral d’option manque.** La notice de la session 2024 renvoie au sommaire de l’ENS-PSL. Elle ne contient ni consigne, ni document à étudier, ni rapport du jury. Le nombre de tirages et les durées de préparation et de passage ne sont pas précisés.
+**L’énoncé de l’oral d’option manque.** La notice de la session 2024 renvoie au sommaire de l’ENS-PSL. Elle ne contient ni consigne, ni document à étudier, ni rapport du jury. Le nombre de tirages reste inconnu.
 
-Q1 sert de repère pour préparer un exposé en anglais. Cette numérotation est propre au guide et au corrigé brut. Le rappel de cours s’appuie sur une phrase de l’oral commun, identifiée séparément pour l’entraînement.
+L’oral d’option consiste en une explication de texte en anglais suivie d’un entretien avec le jury. L’épreuve est sans programme spécifique, de coefficient 3, avec 1 h 30 de préparation et 30 minutes de passage au total. [Arrêté du 3 novembre 2022, art. 4, II, 7.3](https://www.enseignementsup-recherche.gouv.fr/fr/bo/22/Hebdo44/ESRS2231918A.htm).
+
+Q1 sert de repère pour préparer l’explication de texte. Cette numérotation est propre au guide et au corrigé brut. Le rappel de cours s’appuie sur une phrase de l’oral commun, identifiée séparément pour l’entraînement.
 
 ## Exposé en anglais
 
@@ -27,7 +31,7 @@ Le registre rattache les fascicules des 10, 11, 12 et 13 juin 2024 à l’épreu
 **La problématique et l’exposé de l’option restent indéterminés.** La mention des sujets dans un sommaire ne renseigne ni sur leur thème ni sur le point de vue exprimé dans les documents. L’absence de lien ne permet pas non plus de conclure que l’épreuve n’a pas eu lieu.
 
 > [!METHODE]
-> Si la consigne demande de commenter un texte, commencer par identifier qui parle, à qui et dans quelles circonstances. Reformuler ensuite la position défendue en une phrase anglaise. Repérer un passage où le choix des mots infléchit cette position. La problématique doit permettre d’expliquer ce changement et la conclusion doit y répondre.
+> Pour expliquer le texte, commencer par identifier qui parle, à qui et dans quelles circonstances. Reformuler ensuite son idée directrice en anglais. Repérer les choix de mots qui éclairent l’enjeu du texte, puis formuler une problématique appuyée sur ces indices et y répondre en conclusion.
 
 ## Rappels de cours
 
@@ -37,7 +41,7 @@ Pour préparer une lecture à voix haute, marquer une pause à *but* et faire en
 
 - **Syntaxe.** Le sujet *that system* devient complément d’objet sous la forme *the system*. Inversement, le complément *us* devient sujet sous la forme *we*. La répétition du verbe rend ce renversement audible.
 - **Temps et aspect.** Avec le *present perfect* et *never*, le locuteur écarte toute défaillance du système jusqu’au moment où il parle. Le prétérit *failed* associé à *for a time* présente la défaillance collective comme un épisode révolu.
-- **Interprétation.** Le jeu sur les pronoms permet au président d’inclure son auditoire et lui-même dans l’aveu d’une faute. La différence de durée lui permet de préserver la confiance dans les institutions qu’il vient d’évoquer.
+- **Interprétation.** Le jeu sur les pronoms permet au président d’inclure son auditoire et lui-même dans l’aveu d’une faute. En présentant cette faute comme passagère, il défend le principe qu’il vient d’énoncer, celui d’un gouvernement qui tient son pouvoir du peuple.
 
 **Problématique de cet exercice sur le tronc commun** — *How does Reagan turn an admission of failure into a defence of the system?*
 

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D 2024 - Energies et Environnement 2024 · Corrigé
+# Bac technologique STI2D — Énergies et Environnement 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -117,7 +119,7 @@ Le dernier retour à une vitesse nulle sur le DT7 correspond à l’arrivée à 
 | DR3 | Vitesse 1, heures normales | Vitesse 2, heures de pointe |
 |---|---:|---:|
 | Vitesse maximale | 6 m/s | **6,8 m/s** |
-| Durée lue sur le DT7 | Entre 550 et 560 s | **Entre 500 et 510 s** |
+| Durée du trajet | 560 s (donnée du DR3) | **Entre 500 et 510 s** (lecture du DT7) |
 | Comparaison à 840 s | Inférieure | **Inférieure** |
 
 ### Q2.5
@@ -201,7 +203,7 @@ Le produit vaut 272,325 €. Au centime près, l’économie réalisée est donc
 
 #### Solution
 
-**La prise directe réduit les pertes de transmission et la modulation de vitesse réduit l’énergie consommée aux heures creuses.** L’économie liée à la modulation représente environ 18,9 % des 19 200 kWh de référence. Les parcours durent moins de 560 s en heures normales et de 510 s en pointe. Ils respectent les limites respectives de 12 et 10 min du DT1 et restent plus courts que les 14 min en voiture en circulation normale.
+**La prise directe réduit les pertes de transmission et la modulation de vitesse réduit l’énergie consommée aux heures creuses.** L’économie liée à la modulation représente environ 18,9 % des 19 200 kWh de référence. Les parcours durent 560 s en heures normales et entre 500 et 510 s en pointe. Ils respectent les limites respectives de 12 et 10 min du DT1 et restent plus courts que les 14 min en voiture en circulation normale.
 
 ## Partie 3 — Comment faciliter l’accès du Téléo aux personnes à mobilité réduite (P.M.R.) ?
 

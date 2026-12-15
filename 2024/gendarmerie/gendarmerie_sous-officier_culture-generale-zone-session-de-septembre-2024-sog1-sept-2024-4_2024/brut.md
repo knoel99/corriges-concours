@@ -1,14 +1,16 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 4 2024 · Corrigé
+# Gendarmerie Sous-officier — Culture générale (zone 1, session de septembre 2024) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : À quelles conditions un territoire peut-il transformer la fréquentation touristique en une amélioration durable des conditions de vie de ses habitants ?
 
 En 2012, le musée du Louvre-Lens a ouvert sur le site d’une ancienne fosse minière du Pas-de-Calais. Des visiteurs viennent y découvrir les collections, tandis que les habitants du bassin minier disposent d’un nouveau lieu culturel. Cette double fonction invite à se demander ce qui reste à un territoire de la venue des visiteurs.
 
-Le tourisme recouvre les déplacements temporaires hors du cadre de vie habituel, tels que les séjours de vacances ou les visites à la journée. Un atout est ici un avantage qu’un territoire peut mettre à profit. Le développement désigne une amélioration durable des conditions de vie, qui passe par les revenus, l’accès aux services et la préservation des ressources dont dépend la vie locale. À quelles conditions un territoire peut-il transformer la fréquentation touristique en une telle amélioration pour ses habitants ? Les dépenses des visiteurs et les équipements qui les accueillent ouvrent des possibilités de développement. Ces gains peuvent s’accompagner de dépendances et de coûts pour la population. Les choix d’aménagement et l’usage des revenus déterminent alors la contribution du tourisme au développement.
+Le tourisme recouvre les déplacements de moins d’un an hors du cadre de vie habituel, tels que les séjours de vacances ou les visites à la journée. Il exclut les voyages dont le but principal est de travailler pour un employeur local. Un atout est ici un avantage qu’un territoire peut mettre à profit. Le développement désigne une amélioration durable des conditions de vie, qui passe par les revenus, l’accès aux services et la préservation des ressources dont dépend la vie locale. À quelles conditions un territoire peut-il transformer la fréquentation touristique en une telle amélioration pour ses habitants ? Les dépenses des visiteurs et les équipements qui les accueillent ouvrent des possibilités de développement. Ces gains peuvent s’accompagner de dépendances et de coûts pour la population. Les choix d’aménagement et l’usage des revenus déterminent alors la contribution du tourisme au développement.
 
 * * *
 

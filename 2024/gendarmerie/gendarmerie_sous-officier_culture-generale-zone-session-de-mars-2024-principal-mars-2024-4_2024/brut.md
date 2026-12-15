@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 4 2024 · Corrigé
+# Gendarmerie Sous-officier — Culture générale (zone 1, sujet principal de mars 2024) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Problématique** : Comment les savoir-faire manuels peuvent-ils continuer à répondre à des besoins collectifs et à faire vivre celles et ceux qui les exercent, alors que l’automatisation prend en charge une partie des gestes de production ?
 

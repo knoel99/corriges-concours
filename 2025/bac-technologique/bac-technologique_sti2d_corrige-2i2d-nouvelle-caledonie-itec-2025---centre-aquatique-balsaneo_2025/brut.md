@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le centre aquatique Balsan’éo de Châteauroux Métropole doit concilier économies de ressources, confort des baigneurs et accès au bassin de compétition. Les 27 questions se répartissent en deux volets indépendants. La partie commune étudie la démarche HQE, les pertes thermiques, la gestion des eaux et le traitement de l’air. La partie spécifique ITEC porte sur le siège hydraulique de mise à l’eau, son ancrage et son piston.
@@ -33,7 +35,7 @@ Le profil du DT1 donne les niveaux suivants.
 | Performant | 7. Maintenance et pérennité des performances environnementales, 9. Confort acoustique, 12. Qualité sanitaire des espaces, 13. Qualité sanitaire de l’air | 4 |
 | Très performant | 4. Gestion de l’énergie, 5. Gestion de l’eau, 8. Confort hygrothermique, 14. Qualité sanitaire de l’eau | 4 |
 
-$$f=100\,\frac{4+4}{14}$$
+$$f=\frac{4+4}{14}$$
 
 $$\boxed{f\simeq 57{,}1\,\%}$$
 
@@ -74,16 +76,18 @@ $$\boxed{D_{\mathrm{totpar}}=4\,094{,}4\ \mathrm{W/K}}$$
 
 La part d’une famille de parois dans les pertes par transmission s’écrit
 
-$$f_{\mathrm{famille}}=100\,\frac{D_{\mathrm{famille}}}{D_{\mathrm{totpar}}}.$$
+$$f_{\mathrm{famille}}=\frac{D_{\mathrm{famille}}}{D_{\mathrm{totpar}}}.$$
 
-**DR1, tableau 2.** Avec les coefficients $U$ affichés, les deux toitures donnent $496{,}8+0{,}14\times1\,829$, soit $752{,}86\ \mathrm{W/K}$. L’écart d’un dixième avec la somme des deux lignes de Q2.1 provient de l’arrondi du coefficient de la toiture B.
+**DR1, tableau 2.** À partir des lignes complétées en Q2.1, les toitures totalisent $496{,}8+256{,}2$ et les planchers $1\,225+57{,}7$, en W/K. Pour les façades et les menuiseries, on conserve les valeurs données dans le tableau 2.
 
 | Famille | Repères | Déperdition (W/K) | Part (%) |
 |---|---|---:|---:|
 | Façades | 1 et 2 | 307,2 | 7,50 |
 | Menuiseries | 10, 11, 12 et 14 | 1 751,55 | 42,78 |
-| Toitures | A et B | 752,9 | 18,39 |
+| Toitures | A et B | 753,0 | 18,39 |
 | Planchers | C et D | 1 282,7 | 31,33 |
+
+Le corrigé fourni indique 752,9 W/K pour les toitures. On retrouve ce résultat avec le coefficient $U_B$ arrondi à 0,14 W/(m²·K). La part des toitures reste de 18,39 %.
 
 **Les menuiseries et les planchers concentrent 74,11 % des pertes par les parois.** Les menuiseries cumulent 1 132 m² de surface et des coefficients de transmission élevés, de 1,41 à 1,69 W/(m²·K). Pour les planchers, la seule surface de 4 375 m² du repère C entraîne une perte de 1 225 W/K.
 
@@ -118,33 +122,33 @@ Pour chaque orientation, l’apport est le produit de la puissance solaire reçu
 
 $$A_{\mathrm{sth}}=I_s S_{\text{vitrée}}$$
 
-**DR2, tableau 3.** Pour Châteauroux, en zone H2, le document réponse corrigé utilise les valeurs de janvier suivantes.
+**DR2, tableau 3.** Châteauroux se situe en zone H2. On utilise les valeurs de janvier du DT5.
 
 | Orientation | Produit en W | Apport (W) |
 |---|---:|---:|
 | Verticale sud | $84{,}5\times292$ | 24 674 |
 | Verticale est | $37\times208$ | 7 696 |
 | Verticale nord | $21{,}8\times274$ | 5 973,2 |
-| Verticale ouest | $37\times263$ | 9 731 |
+| Verticale ouest | $37{,}8\times263$ | 9 941,4 |
 | Horizontale | $57{,}7\times193$ | 11 136,1 |
-| **Total du DR2** | | **59 210,3** |
+| **Total** | | **59 420,7** |
 
-Pour l’ouest, le DT5 indique en zone H2 **37,8 W/m²**. En appliquant cette donnée, le produit $37{,}8\times263$ donne 9 941,4 W. Le total calculé avec le DT5 est alors **59 420,7 W**.
+Le DR2 corrigé utilise 37 W/m² à l’ouest. Cette valeur est celle de l’est dans le DT5. Elle donne 9 731 W pour l’ouest et 59 210,3 W au total.
 
 ### Q2.6
 #### Solution
 
-La fraction de la puissance perdue que couvrent les apports solaires vaut, en pourcentage,
+La fraction de la puissance perdue que couvrent les apports solaires vaut
 
-$$f_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}.$$
+$$f_{\mathrm{sol}}=\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}.$$
 
-Avec le total du DR2, le calcul donne
+Avec le total obtenu à partir du DT5, le calcul donne
 
-$$f_{\mathrm{sol}}=100\,\frac{59\,210{,}3}{146\,029}$$
+$$f_{\mathrm{sol}}=\frac{59\,420{,}7}{146\,029}$$
 
-$$\boxed{f_{\mathrm{sol}}\simeq 40{,}5\,\%}$$
+$$\boxed{f_{\mathrm{sol}}\simeq 40{,}7\,\%}$$
 
-Avec le rayonnement ouest du DT5, on obtient **40,7 %**. Les deux valeurs dépassent le tiers demandé. **L’exigence 1.2 du DT2 est satisfaite en janvier.**
+Ce taux dépasse le tiers demandé. **L’exigence 1.2 du DT2 est satisfaite en janvier.** Le total indiqué dans le DR2 corrigé donne 40,5 %, ce qui conduit à la même conclusion.
 
 ## Partie 3 — Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 
@@ -273,7 +277,7 @@ La consommation par litre traité, soit environ **0,24 mg/L**, dépasse 0,2 mg/L
 
 Le **siège ascenseur hydraulique** convient au bassin enterré. La personne à mobilité réduite (PMR) actionne seule une vanne pour descendre et remonter. La pression du réseau d’eau permet le levage sans batterie. On peut déplacer le siège d’un bassin à l’autre. Seuls les socles restent scellés. Il accepte 120 kg et pivote de 180°.
 
-Selon le DTS1, il coûte **5 399 € TTC** contre 15 149 € pour la plateforme hydraulique autonome. Le fauteuil mécanique à 5 159 € exige l’aide d’un tiers. Le siège satisfait donc les critères d’autonomie, d’énergie, de mobilité et de coût. Le prix de 5 339 € indiqué dans le corrigé fourni conduit au même choix.
+L’élévateur à vérin motorisé, le siège à treuil manuel et le fauteuil mécanique à 5 159 € exigent l’aide d’un tiers. Parmi les modèles à manœuvre autonome, le siège retenu coûte **5 399 € TTC** selon le DTS1. Le fauteuil électrique mobile coûte 9 935 € et la plateforme hydraulique déplaçable 15 149 €. Le siège satisfait donc les critères d’autonomie, d’énergie, de mobilité et de coût. Le prix de 5 339 € indiqué dans le corrigé fourni conduit au même choix.
 
 ### QA.2
 #### Solution

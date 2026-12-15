@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et a un coefficient de 16. Les quatre exercices sont indépendants, obligatoires et notés chacun sur cinq points. La calculatrice est autorisée en mode examen actif ou sans mémoire, de type collège.
@@ -18,9 +20,12 @@ L’exercice 1 étudie une fonction par lecture graphique, puis par le calcul, a
 
 Sur $[0\,;\,5]$, la courbe monte jusqu’à l’abscisse $\frac32$, puis descend. Les ordonnées lues sur le graphique donnent le tableau suivant.
 
-| $x$ | $0$ | | $\frac32$ | | $5$ |
-| --- | ---: | :---: | ---: | :---: | ---: |
-| $f(x)$ | $\approx -5{,}4$ | $\nearrow$ | $\approx 2{,}4$ | $\searrow$ | $\approx 0{,}3$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \frac32 & & 5 \\ \hline
+f(x) & \approx -5{,}4 & \nearrow & \approx 2{,}4 & \searrow & \approx 0{,}3
+\end{array}
+$$
 
 ### Q2
 
@@ -62,10 +67,13 @@ $$
 
 **b)** Le facteur exponentiel est strictement positif. Ainsi, $f'$ a le signe de $6-4x$, qui s’annule en $\frac32$. Les valeurs aux abscisses $0$ et $\frac32$, ainsi que la limite donnée, conduisent au tableau suivant.
 
-| $x$ | $0$ | | $\frac32$ | | $+\infty$ |
-| --- | ---: | :---: | ---: | :---: | ---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $-2\mathrm e$ | $\nearrow$ | $4\mathrm e^{-1/2}$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & \frac32 & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & -2\mathrm e & \nearrow & 4\mathrm e^{-1/2} & \searrow & 0
+\end{array}
+$$
 
 **c)** Une nouvelle dérivation du produit donne
 
@@ -335,6 +343,8 @@ Le premier cumul est inférieur à $0{,}9$ et le second est supérieur à $0{,}9
 
 La première bifurcation utilise la proportion d’adultes déjà infectés et son complément. La sensibilité pondère la branche de $I$ vers $T$ et la spécificité celle de $\overline I$ vers $\overline T$. Les deux autres poids complètent chaque paire à $1$.
 
+La spécificité de $0{,}99$ implique que $1\,\%$ des personnes jamais infectées ont un test positif. On retient donc les données chiffrées du test, qui contredisent la phrase de l’énoncé selon laquelle un test positif prouve une infection passée.
+
 ```text
 Racine
 |-- 0,057 --> I
@@ -423,7 +433,7 @@ $$
 u_n\le-\left(\frac97\right)^n+\left(\frac37\right)^n
 $$
 
-La puissance de raison $\frac97>1$ tend vers $+\infty$, tandis que celle de raison $\frac37\in]0\,;\,1[$ tend vers $0$. Le majorant tend donc vers $-\infty$. Par comparaison,
+Comme $\frac97>1$, la suite géométrique de terme général $\left(\frac97\right)^n$ tend vers $+\infty$. Comme $0<\frac37<1$, celle de terme général $\left(\frac37\right)^n$ tend vers $0$. Le majorant tend donc vers $-\infty$. Par comparaison,
 
 $$
 \boxed{\lim_{n\to+\infty}u_n=-\infty}
@@ -467,5 +477,5 @@ Comme $\ln x$ est positif ou nul pour $x\ge1$, cette intégrale est positive ou 
 
 - Les signes de $f'$ et de $f''$ donnent les variations et la convexité. La primitive évaluée aux bornes donne l’aire sous une courbe positive.
 - En géométrie, la colinéarité établit le parallélisme et le produit scalaire établit l’orthogonalité. Les projections fournissent les deux hauteurs utilisées dans les calculs d’aire et de volume.
-- La loi binomiale compte les succès de tirages indépendants. Les probabilités totales combinent les branches d’un arbre et le conditionnement fixe la population de référence.
+- La loi binomiale décrit le nombre de succès dans une série de $n$ épreuves de Bernoulli indépendantes de même paramètre. Les probabilités totales combinent les branches d’un arbre et le conditionnement fixe la population de référence.
 - Un contre-exemple suffit à réfuter une affirmation générale. La comparaison, la trace d’une boucle, la somme géométrique et la différence de deux termes consécutifs justifient les autres réponses.

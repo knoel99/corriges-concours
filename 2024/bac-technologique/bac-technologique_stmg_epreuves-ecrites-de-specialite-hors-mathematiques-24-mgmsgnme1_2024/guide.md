@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de management, sciences de gestion et numérique est une étude de cas de quatre heures, de coefficient 16. Elle suit Topschuss, distributeur spécialisé dans les articles de sports en extérieur, qui vise un chiffre d’affaires de 100 millions d’euros en 2025. Les douze questions sont réparties entre trois dossiers. Le premier porte sur le marché, les choix stratégiques et la RSE. Le deuxième étudie l’attractivité de l’employeur et le financement. Le troisième relie les technologies numériques à la relation client et à l’organisation de l’entrepôt.
@@ -24,7 +26,7 @@ L’enquête du document 1 renseigne sur les critères d’achat déclarés. Le 
 
 #### Solution
 
-**Les critères d’achat accordent une place croissante à la durabilité.** Les personnes interrogées privilégient le rapport qualité-prix et la durée de vie. Dans l’étude, 56 % seraient prêtes à payer davantage pour un produit respectueux de l’environnement. Le recyclage, l’économie circulaire et la seconde main progressent. Sur le marché français, des jeunes entreprises répondent à ces attentes par des produits écoconçus, la fabrication en France et la promotion des circuits courts (documents 1 et 2).
+**Les critères d’achat accordent une place croissante à la durabilité.** Les personnes interrogées privilégient le rapport qualité-prix et la durée de vie. Dans l’étude, 56 % seraient prêtes à payer davantage pour un produit respectueux de l’environnement. Les produits recyclables, l’économie circulaire et la seconde main progressent. Sur le marché français, des jeunes entreprises répondent à ces attentes par des produits écoconçus, la fabrication en France et la promotion des circuits courts (documents 1 et 2).
 
 **Les canaux de distribution se diversifient.** Les enseignes spécialisées restent privilégiées par 73 % des répondants et 65 % disent préférer le magasin physique. En parallèle, 42 % indiquent que la part de leurs achats en ligne a augmenté au cours des cinq années précédentes. À côté des sites marchands, les plateformes de vente d’occasion entre particuliers offrent de nouveaux moyens d’acheter et de revendre les équipements (documents 1 et 2).
 
@@ -43,8 +45,8 @@ L’enquête du document 1 renseigne sur les critères d’achat déclarés. Le 
 
 #### Solution
 
-- **Spécialisation dans la distribution d’articles de sports en extérieur.** Ce choix fixe le périmètre d’activité de Topschuss. L’entreprise propose plus de 35 000 références de 450 marques partenaires, des skis aux accessoires de randonnée. Elle élargit la gamme à l’intérieur de son métier.
-- **Différenciation de l’offre.** La différenciation consiste à donner à l’offre des caractéristiques que le client valorise face à celles des concurrents. Chez Topschuss, le choix de produits, l’expertise des équipes et l’identité savoyarde contribuent à cette distinction. L’entreprise combine un site marchand et trois boutiques, ce qui répond à la diversité des comportements d’achat. Le service de réparation en boutique, réalisé avec Goodloop, répond aussi à la recherche de durabilité (document 4).
+- **Spécialisation dans la distribution d’articles de sports en extérieur.** Ce choix fixe le périmètre d’activité de Topschuss. L’entreprise propose plus de 35 000 références de 450 marques partenaires, des skis aux accessoires de randonnée. Cette diversité de produits relève d’un seul métier.
+- **Différenciation de l’offre.** La différenciation consiste à donner à l’offre des caractéristiques que le client valorise face à celles des concurrents. Chez Topschuss, le choix de produits, l’expertise des équipes et l’identité savoyarde contribuent à cette distinction. L’entreprise combine un site marchand et trois boutiques, ce qui répond à la diversité des comportements d’achat. La boutique de Lyon sert de point de dépôt et de retrait pour les articles que Goodloop répare en atelier local. Ce service répond aussi à la recherche de durabilité (document 4).
 - **Internationalisation.** L’entreprise réalise 52 % de ses ventes hors de France. Elle est déjà présente dans sept pays étrangers mentionnés dans le document 3, dont l’Allemagne et l’Espagne. Elle envisage de s’étendre aux Pays-Bas, en Scandinavie et en Pologne. Elle cherche ainsi de nouveaux débouchés face à une concurrence européenne forte.
 - **Croissance interne et coopération.** Topschuss développe ses propres moyens avec le nouveau siège et l’entrepôt de 25 000 m², qui quadruple sa capacité de stockage. Elle s’appuie sur Goodloop pour créer un service de réparation grâce aux savoir-faire complémentaires des deux entreprises (documents 3 à 5).
 - **Perspective de croissance externe.** Le dirigeant envisage la reprise éventuelle d’un autre distributeur pour accélérer son entrée sur un marché ou la réalisation d’un projet. Le document 3 présente cette reprise comme une possibilité.
@@ -239,7 +241,7 @@ $$\boxed{t_{2022} \approx +22{,}85\,\%}$$
 
 #### Solution
 
-- **Découverte du catalogue et aide au choix.** Le site en quatre langues présente l’offre et permet l’achat à distance. La recherche dans le catalogue aide le visiteur à trouver le produit adapté. La FAQ lui donne une réponse autonome aux questions fréquentes (document 11 et présentation du cas).
+- **Découverte du catalogue et aide au choix.** Le site, traduit dans quatre langues, présente l’offre et permet l’achat à distance. La recherche dans le catalogue aide le visiteur à trouver le produit adapté. La FAQ lui donne une réponse autonome aux questions fréquentes (document 11 et présentation du cas).
 - **Assistance et traitement des demandes.** Le chat en direct permet de dialoguer avec le service client. Le formulaire transmet une demande structurée, avec la possibilité de préciser un numéro de commande et d’ajouter une pièce jointe. Le numéro de téléphone affiché sur le site complète ces moyens de contact. Le client peut ainsi obtenir un conseil avant l’achat ou faire traiter une difficulté après la commande (document 11).
 - **Animation et fidélisation.** Facebook, Instagram, Twitter, YouTube et le blog entretiennent le lien avec la communauté. La newsletter informe sur les offres, les événements et les nouvelles marques du catalogue. Le bon de 10 € proposé dès 99 € d’achat sous les conditions de l’offre incite l’abonné à passer une première commande. Les communications suivantes peuvent l’inciter à revenir (documents 11 et 12).
 - **Gestion de compte et confiance.** Le compte permet d’identifier le client. Les coordonnées recueillies facilitent les échanges, notamment le téléphone pour la livraison. Le formulaire prévoit un mot de passe et indique l’existence d’une politique de confidentialité sur la collecte, l’utilisation et le partage des données. Un choix distinct pour la newsletter aide le client à décider des communications qu’il souhaite recevoir (document 12).
@@ -267,7 +269,7 @@ $$\boxed{t_{2022} \approx +22{,}85\,\%}$$
 | Prestataire de livraison | Externe | Reçoit le colis en sortie du processus de préparation et se charge de le livrer. |
 | Client | Externe | Est à l’origine de la commande. Le schéma indique qu’il reçoit la date prévue de livraison. Il est le destinataire final du colis. |
 
-**Le service client et la logistique réalisent la préparation en interne.** Le colis et l’information de livraison sortent du processus vers deux acteurs externes, respectivement le prestataire de livraison et le client.
+**Le service client déclenche la préparation de la commande, que le service logistique réalise en interne.** Le colis et l’information de livraison sortent du processus vers deux acteurs externes, respectivement le prestataire de livraison et le client.
 
 > [!METHODE]
 > Dans un schéma de processus, la colonne indique qui agit et la flèche indique qui reçoit le flux. Identifiez séparément le flux physique, ici le colis, et le flux d’information, ici la date prévue. La présentation en tableau peut restituer les rôles même si le schéma est difficile à lire.

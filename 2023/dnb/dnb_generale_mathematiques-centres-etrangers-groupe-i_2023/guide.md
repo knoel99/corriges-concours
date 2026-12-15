@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2023 — centres étrangers groupe I (code 23GENMATG11) : 8 pages, durée 2 h 00, barème sur 100 points, une annexe en page 8 à rendre avec la copie. L'usage de la calculatrice avec mode examen actif est autorisé (la calculatrice sans mémoire « type collège » l'est aussi). Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix. Toutes les réponses doivent être justifiées, sauf mention contraire (les QCM de l'exercice 1 exceptés), et toute trace de recherche compte.
@@ -13,23 +15,24 @@
 - **Exercice 1** (18 points) — QCM en deux parties : algorithmique visuelle type Scratch (bloc personnalisé, boucle « répéter », angle extérieur d'un polygone régulier), calcul fractionnaire (priorités, division par une fraction), écriture scientifique d'un nombre, médiane d'une série statistique de 8 valeurs ;
 - **Exercice 2** (24 points) — géométrie plane autour d'une cabane : trigonométrie dans un triangle rectangle (tangente), théorème de Pythagore, droites perpendiculaires/parallèles, théorème de Thalès, volume d'un pavé droit, partage proportionnel (ratio 3:2), division avec arrondi à l'entier supérieur (sacs entiers) ;
 - **Exercice 3** (15 points) — programmes de calcul : traduction en expression littérale, formule de tableur (références relatives, étirement), lecture d'une feuille de calcul, équation produit nul ;
-- **Exercice 4** (22 points) — probabilités à un puis deux tirages avec remise (équiprobabilité, indépendance), puis arithmétique : divisibilité, décomposition en produit de facteurs premiers, PGCD, partage en lots identiques ;
+- **Exercice 4** (22 points) — probabilités à un puis deux tirages avec remise (équiprobabilité, dénombrement des couples), puis arithmétique : divisibilité, décomposition en produit de facteurs premiers, PGCD, partage en lots identiques ;
 - **Exercice 5** (21 points) — fonctions et proportionnalité : lecture graphique d'une droite passant par l'origine (société A), fonction affine $f(x) = 15x + 60$ (société B), tracé de courbe, comparaison de tarifs et équation du premier degré.
 
-**Difficulté et gestion du temps** : 2 h pour 5 exercices, soit environ 20 à 24 minutes par exercice. Aucun exercice n'est bloquant ; l'exercice 1 (QCM, sans justification) et les premières questions de chaque exercice rapportent des points rapidement. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, l'exercice 2 Q1–Q4, l'exercice 3 Q1 et Q3, l'exercice 4 en entier, l'exercice 5 Q1a–Q1d et Q2a. L'exercice 5 s'appuie sur le graphique de l'annexe (page 8, à rendre avec la copie) : le tracer de la question 2b se prépare sur cette annexe.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures sont des images non lisibles (bloc et script Scratch de l'exercice 1 partie A, figures proposées aux QCM, schéma de la cabane, graphique de l'annexe de l'exercice 5). Pour ces questions, la méthode est donnée et les réponses déductibles du texte sont indiquées ; aucune valeur lisible seulement sur une image n'est inventée (détail dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 5 exercices, soit environ 20 à 24 minutes par exercice. Aucun exercice n'est bloquant ; l'exercice 1 (QCM, sans justification) et les premières questions de chaque exercice rapportent des points rapidement. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, l'exercice 2 Q1–Q4, l'exercice 3 Q1 et Q3, l'exercice 4 en entier, l'exercice 5 Q1a–Q1d et Q2a. L'exercice 5 s'appuie sur le graphique de l'annexe (page 8, à rendre avec la copie) : le tracé de la question 2b se fait sur cette annexe.
 
 ## Exercice 1 (18 points) — Questionnaire à choix multiples
 
-**Rappel de cours.** Dans un bloc de type Scratch, « s'orienter à 90 » dirige le stylo vers la droite ; « tourner à droite de a degrés » fait tourner le stylo de $a$ degrés dans le sens des aiguilles d'une montre ; « répéter n fois » exécute n fois les instructions placées à l'intérieur. Pour tracer un polygone régulier à $n$ côtés, on avance d'une longueur fixe puis on tourne de l'angle extérieur $\frac{360°}{n}$ ; la somme des angles extérieurs d'un polygone est toujours 360°. En calcul, la multiplication est prioritaire sur l'addition et la soustraction, et diviser par une fraction, c'est multiplier par son inverse. L'écriture scientifique d'un nombre est $a \times 10^p$ avec $1 \leq a < 10$. La médiane d'une série de 8 valeurs ordonnées est la moyenne des 4e et 5e valeurs.
+**Rappel de cours.** Dans un bloc de type Scratch, « s'orienter à 90 » dirige le stylo vers la droite ; « tourner à gauche de $a$ degrés » fait tourner le stylo de $a$ degrés dans le sens inverse des aiguilles d'une montre ; « répéter n fois » exécute n fois les instructions placées à l'intérieur.
+Pour tracer un polygone régulier à $n$ côtés, on avance d'une longueur fixe puis on tourne de l'angle extérieur $\frac{360°}{n}$ ; ces $n$ rotations forment un tour complet de 360°.
+
+En calcul, la multiplication est prioritaire sur l'addition et la soustraction, et diviser par une fraction non nulle, c'est multiplier par son inverse. L'écriture scientifique d'un nombre strictement positif est $a \times 10^p$ avec $1 \leq a < 10$ et $p$ entier. La médiane d'une série de 8 valeurs ordonnées est la moyenne des 4e et 5e valeurs.
 
 ### Q1 — Partie A, question 1 : valeur à compléter dans le bloc « triangle équilatéral »
 > [!INDICATION]
 > Un triangle équilatéral a trois angles intérieurs de 60°. Quel est l'angle entre deux côtés consécutifs « au tracé », c'est-à-dire l'angle dont le stylo doit tourner à chaque sommet ?
 
 > [!INDICATION]
-> La somme des angles extérieurs d'un polygone est 360° : répartissez-la entre les 3 sommets.
+> La somme des angles extérieurs d'un triangle est 360° : répartissez-la entre les 3 sommets.
 
 #### Solution
 L'angle extérieur vaut $\frac{360°}{3}$ :
@@ -39,7 +42,7 @@ $$\frac{360°}{3} = 120°$$
 $$\boxed{\text{Réponse C : } 120°}$$
 
 > [!METHODE]
-> Pour tracer un polygone régulier à $n$ côtés avec un stylo : avancer d'un côté, puis tourner de $\frac{360°}{n}$ degrés, et répéter $n$ fois.
+> Pour tracer un polygone régulier à $n$ côtés avec un stylo : avancer d'un côté, puis tourner de $\frac{360°}{n}$, et répéter $n$ fois.
 
 > [!PIEGE]
 > 60° est la valeur de chaque angle **intérieur** du triangle équilatéral, pas l'angle de rotation du stylo : à chaque sommet, le stylo tourne de 180° − 60° = 120°.
@@ -49,25 +52,27 @@ $$\boxed{\text{Réponse C : } 120°}$$
 > Exécutez le script principal instruction par instruction : que trace le bloc « triangle équilatéral » ? Combien de fois le script principal le répète-t-il ?
 
 > [!INDICATION]
-> Après le bloc, de combien le stylo a-t-il tourné au total, et avec quelle orientation repart-il ? Combien de triangles le script trace-t-il au total ?
+> Après le premier triangle, où se trouve le stylo et dans quelle direction pointe-t-il ? Après le virage de 60°, sur quel segment va-t-il repasser ?
 
 #### Solution
-Le bloc « triangle équilatéral » répète 3 fois « avancer de 100 pas ; tourner à droite de 120° » : il trace un triangle équilatéral, le stylo tourne au total de $3 \times 120° = 360°$ et revient au point de départ avec l'orientation 90°. Le script principal répète ce bloc **2 fois** en tournant de 60° entre les deux : il trace **deux triangles équilatéraux** partageant le point de départ, écartés de 60°.
+Le bloc « triangle équilatéral » répète 3 fois les instructions « avancer de 50 pas » et « tourner à gauche de 120° ». Le triangle se ferme au point de départ. Les trois rotations totalisent $3 \times 120° = 360°$, donc le stylo est de nouveau orienté vers la droite.
 
-$$\boxed{\text{La figure formée de deux triangles équilatéraux (celle qui comporte exactement 2 triangles)}}$$
+Entre les deux tracés, le script principal fait tourner le stylo de 60° vers la gauche. Le premier côté du deuxième triangle retrace en sens inverse le dernier côté du premier. Les deux triangles ont donc un côté commun.
+
+$$\boxed{\text{Réponse C : un losange avec une diagonale}}$$
 
 > [!METHODE]
-> Pour prévoir la figure d'un script de tracé : compter le nombre de répétitions du bloc de base, et vérifier la rotation totale du stylo ($n$ tours complets reviennent au point de départ).
+> Pour prévoir le tracé, suivez séparément la position et l'orientation du stylo. Un tour complet rétablit la direction initiale. Pour vérifier que le stylo revient au point de départ, suivez aussi ses déplacements.
 
 ### Q3 — Partie A, question 3 : polygone obtenu avec « répéter 6 fois »
 > [!INDICATION]
 > Si la boucle passe à 6 répétitions, combien de triangles sont tracés, et de quel angle total le stylo tourne-t-il entre deux blocs successifs ?
 
 > [!INDICATION]
-> 6 vrages de 60° font un tour complet : comment s'assemblent les 6 triangles autour du point de départ, et quel est leur contour extérieur ?
+> 6 virages de 60° font un tour complet : comment s'assemblent les 6 triangles autour du point de départ, et quel est leur contour extérieur ?
 
 #### Solution
-Avec « répéter 6 fois », le script trace 6 triangles équilatéraux, avec un virage de 60° entre chaque : $6 \times 60° = 360°$. Les six triangles se juxtaposent autour du point de départ et leur contour extérieur est un hexagone régulier.
+Avec « répéter 6 fois », le script trace 6 triangles équilatéraux, avec un virage de 60° après chaque triangle : $6 \times 60° = 360°$. Les six triangles se juxtaposent autour du point de départ et leur contour extérieur est un hexagone régulier.
 
 $$\boxed{\text{Réponse B : un hexagone}}$$
 
@@ -88,9 +93,20 @@ $$\frac{2}{3} = \frac{10}{15}$$
 
 $$\frac{1}{3} \times \frac{7}{5} = \frac{7}{15}$$
 
-$$\frac{2}{3} - \frac{1}{3} \times \frac{7}{5} = \frac{10}{15} - \frac{7}{15} = \frac{3}{15}$$
+$$
+\begin{aligned}
+\frac{2}{3} - \frac{1}{3} \times \frac{7}{5} &= \frac{10}{15} - \frac{7}{15} \\
+&= \frac{3}{15}
+\end{aligned}
+$$
 
-$$\frac{3}{15} \div \frac{4}{3} = \frac{3}{15} \times \frac{3}{4} = \frac{9}{60} = \frac{3}{20}$$
+$$
+\begin{aligned}
+\frac{3}{15} \div \frac{4}{3} &= \frac{3}{15} \times \frac{3}{4} \\
+&= \frac{9}{60} \\
+&= \frac{3}{20}
+\end{aligned}
+$$
 
 $$\boxed{\text{Réponse C : la proposition } \frac{3}{15} \times \frac{3}{4} = \frac{3}{20}}$$
 
@@ -107,7 +123,12 @@ $$\boxed{\text{Réponse C : la proposition } \frac{3}{15} \times \frac{3}{4} = \
 #### Solution
 $$302{,}4 = 3{,}024 \times 10^{2}$$
 
-$$302{,}4 \times 10^{18} = 3{,}024 \times 10^{2} \times 10^{18} = 3{,}024 \times 10^{20}$$
+$$
+\begin{aligned}
+302{,}4 \times 10^{18} &= 3{,}024 \times 10^{2} \times 10^{18} \\
+&= 3{,}024 \times 10^{20}
+\end{aligned}
+$$
 
 $$\boxed{\text{Réponse B : } 3{,}024 \times 10^{20}}$$
 
@@ -137,9 +158,21 @@ $$\boxed{\text{Réponse B : la médiane est la même (12 g)}}$$
 
 ## Exercice 2 (24 points) — Cabane de jardin : toboggan, échelle, bac à sable
 
-**Rappel de cours.** Dans un triangle rectangle, le théorème de Pythagore s'écrit (hypoténuse)² = somme des carrés des deux autres côtés ; pour un angle aigu $\theta$, $\tan \theta = \frac{\text{côté opposé}}{\text{côté adjacent}}$. Deux droites perpendiculaires à une même droite sont parallèles. Théorème de Thalès : si $M \in [AB]$, $N \in [BC]$ et $(MN) \parallel (AC)$, alors $\frac{MN}{AC} = \frac{BN}{BC} = \frac{BM}{BA}$. Volume d'un pavé droit : $V = L \times l \times h$. Un ratio $3:2$ partage une quantité en 5 parts égales. Pour un nombre entier d'objets (sacs), on arrondit le quotient à l'entier supérieur.
+**Rappel de cours.** Dans un triangle rectangle, le théorème de Pythagore s'écrit (hypoténuse)² = somme des carrés des deux autres côtés ; pour un angle aigu $\theta$, $\tan \theta = \frac{\text{côté opposé}}{\text{côté adjacent}}$.
 
-Données : $AB = 1{,}3$ m ; $AC = 0{,}5$ m ; $BC = DF = 1{,}2$ m ; $DE = 2{,}04$ m ; triangles $ABC$, $BMN$, $FDE$ rectangles — $ABC$ en $C$ (vérification : $0{,}5^2 + 1{,}2^2 = 1{,}69 = 1{,}3^2$), $FDE$ en $D$, $BMN$ en $N$ avec $M$ sur $[AB]$ et $N$ sur $[BC]$. $(BC)$ est donc vertical et $(AC)$, $(DE)$ horizontales.
+Deux droites perpendiculaires à une même droite sont parallèles.
+Théorème de Thalès : si $M \in [AB]$, $N \in [BC]$ et $(MN) \parallel (AC)$, alors $\frac{MN}{AC} = \frac{BN}{BC} = \frac{BM}{BA}$.
+
+Volume d'un pavé droit : $V = L \times l \times h$. Un ratio $3:2$ partage une quantité en 5 parts égales. Pour acheter assez de sable en sacs entiers, on arrondit le quotient à l'entier supérieur si nécessaire.
+
+Données : $AB = 1{,}3$ m ; $AC = 0{,}5$ m ; $BC = DF = 1{,}2$ m.
+La longueur $DE$ est de $2{,}04$ m.
+
+Sur le schéma, les angles droits de $ABC$, $FDE$ et $BMN$ sont marqués respectivement en C, D et N.
+Les points $M$ et $N$ appartiennent respectivement aux segments $[AB]$ et $[BC]$.
+On vérifie que $0{,}5^2 + 1{,}2^2 = 1{,}69 = 1{,}3^2$.
+
+Sur le schéma, $(BC)$ est verticale et les droites $(AC)$ et $(DE)$ sont horizontales.
 
 ### Q1 — Partie A, question 1 : le toboggan est-il sécurisé ?
 > [!INDICATION]
@@ -149,9 +182,15 @@ Données : $AB = 1{,}3$ m ; $AC = 0{,}5$ m ; $BC = DF = 1{,}2$ m ; $DE = 2{,}04$
 > Calculez l'angle au degré près (calculatrice en mode degré) et comparez à 30°.
 
 #### Solution
-$$\tan\left(\widehat{DEF}\right) = \frac{DF}{DE} = \frac{1{,}2}{2{,}04} \approx 0{,}588$$
+$$
+\begin{aligned}
+\tan\left(\widehat{DEF}\right) &= \frac{DF}{DE} \\
+&= \frac{1{,}2}{2{,}04} \\
+&\approx 0{,}588
+\end{aligned}
+$$
 
-$$\widehat{DEF} \approx 30{,}46° \approx 30° \text{ au degré près}$$
+Avec le quotient non arrondi et la calculatrice en mode degré, on obtient $\widehat{DEF} \approx 30{,}47°$.
 
 Au degré près, l'angle mesure 30° : la condition de sécurité est remplie.
 
@@ -162,14 +201,21 @@ $$\boxed{\text{Oui, le toboggan est sécurisé.}}$$
 
 ### Q2 — Partie A, question 2 : longueur de la rampe EF
 > [!INDICATION]
-> Le triangle $FDE$ est rectangle en $D$ et on connaît $DE$ et $DF$ : quel théorème relie $EF$, $DE$ et $DF$ ?
+> Le triangle $FDE$ est rectangle en $D$ et on connaît $DE$ et $DF$.
+> Quel théorème relie $EF$, $DE$ et $DF$ ?
 
 #### Solution
 D'après le théorème de Pythagore dans $FDE$ rectangle en $D$ :
 
-$$EF^2 = DE^2 + DF^2 = 2{,}04^2 + 1{,}2^2 = 5{,}6016$$
+$$
+\begin{aligned}
+EF^2 &= DE^2 + DF^2 \\
+&= 2{,}04^2 + 1{,}2^2 \\
+&= 5{,}6016
+\end{aligned}
+$$
 
-$$EF = \sqrt{5{,}6016} \approx 2{,}3667$$
+$$EF = \sqrt{5{,}6016} \approx 2{,}3668\ \text{m}$$
 
 $$\boxed{EF \approx 2{,}37\ \text{m}}$$
 
@@ -181,7 +227,11 @@ $$\boxed{EF \approx 2{,}37\ \text{m}}$$
 > Que peut-on dire de deux droites perpendiculaires à une même troisième droite ?
 
 #### Solution
-$ABC$ rectangle en $C$ donne $(AC) \perp (BC)$ ; $BMN$ rectangle en $N$ avec $N \in [BC]$ donne $(MN) \perp (BC)$. Deux droites perpendiculaires à une même droite sont parallèles :
+$ABC$ rectangle en $C$ donne $(AC) \perp (BC)$.
+
+$BMN$ rectangle en $N$ avec $N \in [BC]$ donne $(MN) \perp (BC)$.
+
+Deux droites perpendiculaires à une même droite sont parallèles :
 
 $$\boxed{(AC) \parallel (MN)}$$
 
@@ -193,11 +243,17 @@ $$\boxed{(AC) \parallel (MN)}$$
 > Écrivez le rapport des longueurs faisant intervenir $MN$, $AC$, $BN$ et $BC$, puis isolez $MN$.
 
 #### Solution
-Théorème de Thalès dans le triangle $ABC$ :
+Dans le triangle $ABC$, on a $M \in [AB]$ et $N \in [BC]$. D'après la question B1, $(MN) \parallel (AC)$. On peut donc appliquer le théorème de Thalès.
 
 $$\frac{MN}{AC} = \frac{BN}{BC}$$
 
-$$MN = 0{,}5 \times \frac{0{,}84}{1{,}2} = 0{,}5 \times 0{,}7$$
+$$
+\begin{aligned}
+MN &= AC \times \frac{BN}{BC} \\
+&= 0{,}5 \times \frac{0{,}84}{1{,}2} \\
+&= 0{,}5 \times 0{,}7
+\end{aligned}
+$$
 
 $$\boxed{MN = 0{,}35\ \text{m}}$$
 
@@ -250,26 +306,26 @@ Sable à maçonner ($0{,}022\ \text{m}^3$ par sac à 2,95 €) :
 
 $$\frac{0{,}432}{0{,}022} \approx 19{,}64 \Rightarrow 20\ \text{sacs (arrondi à l'entier supérieur)}$$
 
-$$20 \times 2{,}95 = 59{,}00\ €$$
+$$20 \times 2{,}95 = 59{,}00\,\text{euros}$$
 
 Sable fin ($0{,}016\ \text{m}^3$ par sac à 5,95 €) :
 
 $$\frac{0{,}288}{0{,}016} = 18\ \text{sacs}$$
 
-$$18 \times 5{,}95 = 107{,}10\ €$$
+$$18 \times 5{,}95 = 107{,}10\,\text{euros}$$
 
 Coût total :
 
 $$59{,}00 + 107{,}10$$
 
-$$\boxed{\text{Coût total } = 166{,}10\ €}$$
+$$\boxed{\text{Coût total } = 166{,}10\,\text{euros}}$$
 
 > [!PIEGE]
 > 19,64 sacs → on ne peut pas acheter 19,64 sacs ni tronquer à 19 sacs (il manquerait du sable) : il faut **20 sacs**, soit l'arrondi à l'entier supérieur (plafond) du quotient.
 
 ## Exercice 3 (15 points) — Deux programmes de calcul
 
-**Rappel de cours.** Un programme de calcul se traduit en une expression littérale en appelant $x$ le nombre de départ et en appliquant les instructions dans l'ordre. Dans un tableur, une formule entrée dans une cellule puis « étirée » doit utiliser des références relatives (B1, pas une valeur fixe) ; la priorité des opérations s'applique aussi dans les formules. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.
+**Rappel de cours.** Un programme de calcul se traduit en une expression littérale en appelant $x$ le nombre de départ et en appliquant les instructions dans l'ordre. Dans un tableur, une référence relative comme B1 s'adapte quand on étire la formule vers la droite ; la priorité des opérations s'applique aussi dans les formules. Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul.
 
 ### Q1 — Question 1 : résultats obtenus en partant de 6
 > [!INDICATION]
@@ -278,19 +334,26 @@ $$\boxed{\text{Coût total } = 166{,}10\ €}$$
 #### Solution
 Programme d'Amir :
 
-$$(6 - 5) \times 2 = 1 \times 2$$
-
-$$\boxed{= 2}$$
+$$
+\begin{aligned}
+(6 - 5) \times 2 &= 1 \times 2 \\
+&= \boxed{2}
+\end{aligned}
+$$
 
 Programme de Sonia :
 
-$$((6 + 3) \times 6) - 16 = 9 \times 6 - 16 = 54 - 16$$
-
-$$\boxed{= 38}$$
+$$
+\begin{aligned}
+(6 + 3) \times 6 - 16 &= 9 \times 6 - 16 \\
+&= 54 - 16 \\
+&= \boxed{38}
+\end{aligned}
+$$
 
 ### Q2a — Question 2a : formule saisie dans la cellule B2
 > [!INDICATION]
-> La formule sera étirée vers la droite : quelles références doivent rester relatives (et lesquelles ne contiendraient aucune valeur fixe) ?
+> Quand on étire la formule de B2 vers C2, quelle cellule doit fournir le nouveau nombre de départ ?
 
 > [!INDICATION]
 > Traduisez le programme d'Amir en formule de tableur appliquée à la cellule située au-dessus de B2.
@@ -303,10 +366,12 @@ $$\boxed{\texttt{=(B1-5)*2}}$$
 
 ### Q2b — Question 2b : nombre donnant des résultats égaux (lecture du tableur)
 > [!INDICATION]
-> Lisez la feuille de calcul ligne par ligne : pour quelle valeur de $x$ les deux colonnes affichent-elles la même valeur ?
+> Comparez les lignes 2 et 3 dans chaque colonne. Dans quelle colonne les deux résultats sont-ils égaux ? Quel nombre figure alors sur la première ligne ?
 
 #### Solution
-Pour $x = 2$ : Amir donne $(2-5)\times 2 = -6$ et Sonia donne $((2+3)\times 2) - 16 = -6$. Les deux programmes donnent le même résultat.
+Dans la colonne F, les cellules F2 et F3 affichent toutes deux $-6$. Le nombre choisi en F1 est $2$.
+
+Pour $x = 2$, Amir donne $(2-5)\times 2 = -6$ et Sonia donne $((2+3)\times 2) - 16 = -6$. Les deux programmes donnent le même résultat.
 
 $$\boxed{x = 2}$$
 
@@ -340,7 +405,7 @@ Vérification pour $x = -3$ : Amir donne $(-3-5)\times 2 = -16$ ; Sonia donne $(
 
 ## Exercice 4 (22 points) — Jeu de lots et constitution des lots
 
-**Rappel de cours.** Dans une situation d'équiprobabilité, $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$. Avec remise, deux tirages successifs sont indépendants : on multiplie les probabilités. Pour constituer $n$ lots identiques utilisant tous les objets, $n$ doit diviser chaque effectif ; le nombre maximal de lots est le PGCD des effectifs, que l'on calcule à partir des décompositions en produit de facteurs premiers (produit des facteurs communs, chacun avec le plus petit exposant).
+**Rappel de cours.** Dans une situation d'équiprobabilité, $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$. Pour deux tirages au hasard avec remise, on peut compter les couples de boules en tenant compte de l'ordre des tirages. Pour constituer $n$ lots identiques utilisant tous les objets, $n$ doit diviser chaque effectif ; le nombre maximal de lots est le plus grand diviseur commun (PGCD) des effectifs, que l'on calcule à partir des décompositions en produit de facteurs premiers (produit des facteurs communs, chacun avec le plus petit exposant).
 
 ### Q1a — Partie A, question 1a : probabilité de tirer une boule rouge
 > [!INDICATION]
@@ -365,27 +430,32 @@ $$\boxed{P(\text{numéro pair}) = \frac{3}{7}}$$
 
 ### Q2 — Partie A, question 2 : probabilité de gagner un lot
 > [!INDICATION]
-> La première boule est remise dans l'urne avant le second tirage : les deux tirages sont-ils indépendants, et quelle est la probabilité de chaque boule à chaque tirage ?
+> Après la remise de la première boule, combien de choix reste-t-il pour le second tirage ? Combien de couples de boules peut-on obtenir en tenant compte de l'ordre ?
 
 > [!INDICATION]
 > Gagner, c'est tirer la rouge n°1 et une noire : dénombrez les ordres possibles (rouge n°1 puis noire, ou noire puis rouge n°1).
 
 #### Solution
-Chaque tirage a une probabilité $\frac{1}{7}$ pour une boule donnée (remise), et il y a 3 boules noires. Les deux ordres favorables :
+La première boule est remise dans l'urne. Pour chacune des 7 boules possibles au premier tirage, on peut donc tirer chacune des 7 boules au second. Les $7 \times 7 = 49$ couples sont équiprobables.
 
-$$P = \frac{1}{7} \times \frac{3}{7} + \frac{3}{7} \times \frac{1}{7} = \frac{3}{49} + \frac{3}{49}$$
+Il y a 3 couples gagnants avec la rouge n°1 suivie d'une noire, et 3 autres avec une noire suivie de la rouge n°1. On compte donc $3 + 3 = 6$ couples favorables.
 
 $$\boxed{P = \frac{6}{49}}$$
 
 > [!METHODE]
-> Tirage avec remise = indépendance des tirages (mêmes probabilités à chaque tirage) ; « A et B » dans un ordre quelconque = somme des probabilités des deux ordres favorables.
+> Pour compter les cas favorables dans les deux ordres, vérifiez qu'aucun couple n'est compté deux fois. Ici, les deux ordres correspondent à des couleurs différentes au premier tirage.
 
 ### Q3 — Partie B, question 1 : peut-on faire 3 lots ?
 > [!INDICATION]
 > Faire 3 lots identiques qui utilisent toutes les figurines et tous les autocollants : quelles conditions de divisibilité sur 195 et 234 ?
 
 #### Solution
-$$195 = 3 \times 65 \quad\text{et}\quad 234 = 3 \times 78$$
+$$
+\begin{aligned}
+195 &= 3 \times 65 \\
+234 &= 3 \times 78
+\end{aligned}
+$$
 
 3 divise 195 et 234 : chaque lot contiendrait 65 figurines et 78 autocollants.
 
@@ -393,7 +463,7 @@ $$\boxed{\text{Oui, on peut faire 3 lots}}$$
 
 ### Q4 — Partie B, question 2 : décomposition de 195 en produit de facteurs premiers
 > [!INDICATION]
-> Divisez 195 par les nombres premiers successifs (3, puis 5, puis 13) jusqu'à obtenir 1.
+> Cherchez le plus petit nombre premier qui divise 195. Répétez l'opération sur chaque quotient jusqu'à atteindre 1.
 
 #### Solution
 $$195 = 3 \times 65$$
@@ -438,7 +508,7 @@ $$\boxed{\text{Chaque lot comporte 5 figurines et 6 autocollants}}$$
 #### Solution
 La droite de la société A passe par le point (2 h ; 60 €) :
 
-$$\boxed{\text{Prix } = 60\ €}$$
+$$\boxed{\text{Prix } = 60\,\text{euros}}$$
 
 ### Q1b — Question 1b : nombre d'heures entières avec un budget de 100 €
 > [!INDICATION]
@@ -450,7 +520,7 @@ $$\boxed{\text{Prix } = 60\ €}$$
 #### Solution
 $$100 \div 30 \approx 3{,}33$$
 
-3 heures coûtent $3 \times 30 = 90\ € \leq 100\ €$, mais 4 heures coûteraient 120 €.
+3 heures coûtent $3 \times 30 = 90\,\text{euros} \leq 100\,\text{euros}$, mais 4 heures coûteraient 120 €.
 
 $$\boxed{\text{On peut louer 3 heures entières}}$$
 
@@ -467,7 +537,7 @@ Le graphique de la société A est une droite passant par l'origine : le prix es
 $$\boxed{\text{Le prix est proportionnel à la durée (droite passant par l'origine)}}$$
 
 > [!METHODE]
-> Proportionnalité graphique : droite passant par l'origine ⇔ $y = kx$ ⇔ les grandeurs sont proportionnelles (le rapport $\frac{y}{x}$ est constant).
+> Proportionnalité graphique : droite passant par l'origine ⇔ $y = kx$ ⇔ les grandeurs sont proportionnelles (le rapport $\frac{y}{x}$ est constant pour $x \ne 0$).
 
 ### Q1d — Question 1d : prix de la société A pour 10 heures
 > [!INDICATION]
@@ -476,16 +546,21 @@ $$\boxed{\text{Le prix est proportionnel à la durée (droite passant par l'orig
 #### Solution
 $$10 \times 30$$
 
-$$\boxed{\text{Prix } = 300\ €}$$
+$$\boxed{\text{Prix } = 300\,\text{euros}}$$
 
 ### Q2a — Question 2a : prix de la société B pour 2 heures
 > [!INDICATION]
 > La société B facture 60 € de frais de dossier plus 15 € par heure : calculez $f(2)$ avec $f(x) = 15x + 60$.
 
 #### Solution
-$$f(2) = 15 \times 2 + 60 = 30 + 60$$
+$$
+\begin{aligned}
+f(2) &= 15 \times 2 + 60 \\
+&= 30 + 60
+\end{aligned}
+$$
 
-$$\boxed{f(2) = 90\ €}$$
+$$\boxed{f(2) = 90\,\text{euros}}$$
 
 ### Q2b — Question 2b : tracer la courbe de f sur l'annexe
 > [!INDICATION]
@@ -494,9 +569,13 @@ $$\boxed{f(2) = 90\ €}$$
 #### Solution
 La courbe est la droite passant par $(0 ; 60)$ et $(4 ; 120)$ (et $(2 ; 90)$) :
 
-| $x$ (heures) | 0 | 2 | 4 |
-|---|---|---|---|
-| $f(x)$ (€) | 60 | 90 | 120 |
+$$
+\begin{array}{c|ccc}
+x\ \text{(heures)} & 0 & 2 & 4 \\
+\hline
+f(x)\ \text{(euros)} & 60 & 90 & 120
+\end{array}
+$$
 
 **Sur l'annexe, tracer la droite passant par (0 ; 60) et (4 ; 120).**
 
@@ -505,7 +584,7 @@ La courbe est la droite passant par $(0 ; 60)$ et $(4 ; 120)$ (et $(2 ; 90)$) :
 > Le prix est-il de la forme $ax$ ? Que vaut le prix pour une durée de 0 heure (frais de dossier seuls) ?
 
 #### Solution
-Non : $f(0) = 60 \neq 0$. Les 60 € de frais de dossier sont payés même pour 0 h ; le prix n'est pas de la forme $ax$.
+Non : $f(0) = 60 \neq 0$. Avec les 60 € de frais fixes, le prix n'est pas de la forme $ax$.
 
 $$\boxed{\text{Non, le prix n'est pas proportionnel à la durée}}$$
 
@@ -519,11 +598,16 @@ $$\boxed{\text{Non, le prix n'est pas proportionnel à la durée}}$$
 #### Solution
 Société A : $3 \times 30 = 90$ €.
 
-$$f(3) = 15 \times 3 + 60 = 105\ €$$
+$$
+\begin{aligned}
+f(3) &= 15 \times 3 + 60 \\
+&= 105\,\text{euros}
+\end{aligned}
+$$
 
-$$90\ € < 105\ €$$
+$$90\,\text{euros} < 105\,\text{euros}$$
 
-$$\boxed{\text{Société A, pour } 90\ €}$$
+$$\boxed{\text{Société A, pour } 90\,\text{euros}}$$
 
 ### Q3b — Question 3b : durée pour laquelle les prix sont identiques
 > [!INDICATION]
@@ -536,27 +620,25 @@ $$15x = 60$$
 
 $$x = 4$$
 
-Pour 4 heures, chaque société demande $30 \times 4 = 120\ € = f(4)$.
+Pour 4 heures, chaque société demande $30 \times 4 = 120\,\text{euros} = f(4)$.
 
-$$\boxed{\text{Prix identiques pour 4 heures (120 €)}}$$
+$$\boxed{\text{Prix identiques pour 4 heures (120 euros)}}$$
 
 > [!METHODE]
-> Comparer deux tarifs = résoudre « prix A = prix B » ; graphiquement, c'est l'abscisse du point d'intersection des deux courbes (sur l'annexe, la droite de la société B coupe celle de la société A en (4 ; 120)).
+> Pour déterminer la durée à laquelle les tarifs sont égaux, on résout l'équation « prix A = prix B ». Graphiquement, cette durée est l'abscisse du point d'intersection des deux droites (sur l'annexe, la droite de la société B coupe celle de la société A en (4 ; 120)).
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Algorithmique visuelle (Scratch)** : un bloc « répéter n fois (avancer ; tourner de a°) » trace un polygone régulier à n côtés si $n \times a = 360°$ ; l'angle de rotation est l'angle **extérieur** $\frac{360°}{n}$ (triangle équilatéral : 120°). Compter les répétitions du script principal donne le nombre de figures tracées (2 triangles ici, hexagone pour 6 répétitions à 60°).
-- **Calcul fractionnaire et notations** : priorités opératoires, diviser par une fraction = multiplier par l'inverse ; écriture scientifique $a \times 10^p$ avec $1 \leq a < 10$ ; médiane = moyenne des deux valeurs centrales d'une série ordonnée de rang pair (Q4–Q6).
+- **Algorithmique visuelle (Scratch)** : un bloc « répéter n fois (avancer ; tourner de a°) » trace un polygone régulier à n côtés si $n \times a = 360°$ ; l'angle de rotation est l'angle **extérieur** $\frac{360°}{n}$ (triangle équilatéral : 120°). Compter les répétitions du script principal donne le nombre de figures tracées (2 triangles ayant un côté commun ici, réponse C, hexagone pour 6 répétitions à 60°).
+- **Calcul fractionnaire et notations** : priorités opératoires, diviser par une fraction non nulle = multiplier par l'inverse ; écriture scientifique d'un nombre strictement positif $a \times 10^p$ avec $1 \leq a < 10$ et $p$ entier ; médiane = moyenne des deux valeurs centrales d'une série ordonnée d'effectif pair (Q4–Q6).
 - **Géométrie** : dans un triangle rectangle, $\tan$ (angle) = opposé/adjacent et Pythagore pour la longueur manquante ($\widehat{DEF} \approx 30°$, $EF \approx 2{,}37$ m) ; deux perpendiculaires à une même droite sont parallèles, puis Thalès pour la réduction ($MN = 0{,}35$ m = 0,7 × 0,5 m).
-- **Volumes et proportions** : pavé droit ($720\,000\ \text{cm}^3$), partage 3:2 en 5 parts ; sacs entiers = arrondi du quotient à l'entier **supérieur** (20 sacs de maçonner, 18 sacs de sable fin → 166,10 €).
+- **Volumes et proportions** : pavé droit ($720\,000\ \text{cm}^3$), partage 3:2 en 5 parts ; sacs entiers = arrondi du quotient à l'entier **supérieur** (20 sacs de sable à maçonner, 18 sacs de sable fin → 166,10 €).
 - **Programmes de calcul et tableur** : traduire un programme en expression ($2(x-5)$ ; $x^2+3x-16$), formule relative `=(B1-5)*2` pour l'étirement, égalité des programmes résolue par produit nul ($x = 2$ ou $x = -3$).
-- **Probabilités et arithmétique** : équiréquiprobabilité ($\frac{4}{7}$, $\frac{3}{7}$), indépendance avec remise ($\frac{6}{49}$, deux ordres favorables), PGCD par facteurs premiers (39 lots de 5 figurines + 6 autocollants).
+- **Probabilités et arithmétique** : équiprobabilité ($\frac{4}{7}$, $\frac{3}{7}$), dénombrement des couples avec remise ($\frac{6}{49}$, deux ordres favorables), PGCD par facteurs premiers (39 lots de 5 figurines + 6 autocollants).
 - **Fonctions et tarifs** : droite passant par l'origine ⇔ proportionnalité (société A : 30 €/h → 60 € pour 2 h, 3 h max pour 100 €, 300 € pour 10 h) ; fonction affine $f(x) = 15x+60$ non proportionnelle (frais fixes $f(0)=60$) ; comparaison par le calcul (3 h : société A à 90 €) ou par l'équation $30x = 15x+60$ (égalité à 4 h, 120 €), lisible aussi au point d'intersection des deux courbes sur l'annexe.
 
-**Pré-requis à revoir** : angle extérieur d'un polygone régulier et boucles de tracé ; priorités opératoires et écriture scientifique ; médiane ; Pythagore et trigonométrie du triangle rectangle ; théorème de Thalès ; volume du pavé droit et partage proportionnel ; expressions littérales, formules de tableur et produit nul ; probabilités avec remise et PGCD ; lecture graphique, proportionnalité et fonction affine.
+**Prérequis à revoir** : angle extérieur d'un polygone régulier et boucles de tracé ; priorités opératoires et écriture scientifique ; médiane ; Pythagore et trigonométrie du triangle rectangle ; théorème de Thalès ; volume du pavé droit et partage proportionnel ; expressions littérales, formules de tableur et produit nul ; probabilités avec remise et PGCD ; lecture graphique, proportionnalité et fonction affine.
 
-**Questions classiques transposables à d'autres sujets** : exercice 1 (polygone régulier tracé par un script, QCM de calcul) ; exercice 2 Q1–Q2 (angle et longueur dans un triangle rectangle) et Q3–Q4 (parallèles et Thalès) ; exercice 2 Q5–Q7 (volume, ratio, achat en lots entiers) ; exercice 3 (programmes de calcul et équation produit nul) ; exercice 4 (probabilités à deux tirages, PGCD et lots) ; exercice 5 (comparaison de deux tarifs, proportionnelle ou affine).
-
-**Limites** : les questions appuyées sur des images non OCRisées (blocs/figures Scratch de l'exercice 1 partie A, graphique de l'annexe de l'exercice 5) ont été traitées par la méthode, avec les seules réponses déductibles du texte ; les lectures graphiques retenues (figure à 2 triangles pour la question 2 de la partie A ; droite passant par (2 h ; 60 €) pour la société A) sont signalées dans la revue et à confirmer sur le PDF du sujet.
+**Questions classiques transposables à d'autres sujets** : exercice 1 (polygone régulier tracé par un script, QCM de calcul) ; exercice 2 Q1–Q2 (angle et longueur dans un triangle rectangle) et Q3–Q4 (parallèles et Thalès) ; exercice 2 Q5–Q7 (volume, ratio, achat en lots entiers) ; exercice 3 (programmes de calcul et équation produit nul) ; exercice 4 (probabilités à deux tirages, PGCD et lots) ; exercice 5 (comparaison d'un tarif proportionnel et d'un tarif avec frais fixes).

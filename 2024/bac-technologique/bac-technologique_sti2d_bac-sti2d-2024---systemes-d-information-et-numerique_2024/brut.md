@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 étudie Téléo, le téléphérique urbain de Toulouse qui relie l’Université Paul Sabatier (UPS) à l’Oncopole (ONC) via le CHU de Rangueil. Elle dure quatre heures. Les deux parties, indépendantes, se traitent sur des copies séparées.
@@ -89,7 +91,7 @@ Les quatre cartouches du DR1, de gauche à droite, sont à compléter ainsi.
 
 Les rendements des éléments en série se multiplient. D’après les valeurs du DR1,
 
-$$r_1=\eta_{\mathrm{variateur}}\eta_{\mathrm{asynchrone}}\eta_{\mathrm{réducteur}}$$
+$$r_1=\eta_{\mathrm{variateur}}\eta_{\mathrm{asynchrone}}\eta_{\text{réducteur}}$$
 
 $$r_1=0{,}97\times0{,}96\times0{,}92$$
 
@@ -171,7 +173,7 @@ On multiplie l’écart entre les deux consommations journalières données par 
 
 $$G=(E_{\text{vitesse maximale}}-E_{\text{deux vitesses}})\,p$$
 
-$$G=(19\,200-15\,569)\times0{,}075\ \text{€}$$
+$$G=(19\,200-15\,569)\times0{,}075\ \text{euros}$$
 
 **L’économie est de 272,33 € par jour**, arrondie au centime, pour 3 631 kWh économisés.
 
@@ -249,9 +251,9 @@ Les quatre caméras du CHU doivent avoir des adresses d’hôte distinctes dans 
 
 Le préfixe /16 laisse 16 bits pour les hôtes. Les adresses 172.20.0.0 et 172.20.255.255 sont réservées au réseau et à la diffusion.
 
-$$N_{\mathrm{hôtes}}=2^{16}-2$$
+$$N_{\text{hôtes}}=2^{16}-2$$
 
-$$\boxed{N_{\mathrm{hôtes}}=65\,534}$$
+$$\boxed{N_{\text{hôtes}}=65\,534}$$
 
 **Le masque /16 permet d’adresser les 280 caméras**, avec une marge pour les autres équipements indiqués.
 
@@ -460,6 +462,8 @@ $$(38)_{16}=3\times16+8$$
 
 L’adresse physique de l’émetteur est **1.5.56**.
 
+Chaque octet de l’adresse contient trois bits à 1. La parité paire du DTS5 exige donc `P = 1` pour chacun. Sur le DRS2, on lit bien `P = 1` pour l’octet 2, mais l’impulsion à la position de `P` pour l’octet 3 indique `0`. Le schéma de la page 26 confirme l’adresse lue pour le module à huit sorties.
+
 ### QB.3
 
 #### Solution
@@ -499,7 +503,7 @@ Les quatre blocs à renseigner sur le DRS3, après le capteur, sont **Adaptation
 | $U_T$ | Tension issue du pont diviseur | Analogique |
 | $N$ | Entier fourni par le convertisseur | Numérique |
 | CMD_VENT | Ordre marche ou arrêt, 1 ou 0 | Logique |
-| $U_{\mathrm{VENT}}$ | Tension d’alimentation du ventilateur | Grandeur analogique commutée en tout ou rien |
+| $U_{\mathrm{VENT}}$ | Tension d’alimentation du ventilateur | Logique (tout ou rien) pour l’information marche/arrêt. Selon l’état du relais, la tension vaut 0 V ou $U_{\mathrm{BAT}}$. |
 
 ### QC.3
 

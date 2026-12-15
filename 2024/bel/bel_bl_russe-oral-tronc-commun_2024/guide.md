@@ -1,28 +1,30 @@
-# BEL BL — Russe (oral, tronc commun) 2024 · Corrigé guidé
+# ENS Ulm B/L — Russe (oral, tronc commun) 2024 · Corrigé guidé, sujet indisponible
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Le support de l’oral de russe B/L de 2024 manque.** La notice identifie l’épreuve de tronc commun, sans en reproduire les documents ni les consignes. Q1 désigne ici la vérification du support. Aucune question du jury n’est transcrite.
+**Le dossier contient seulement une notice sur l’oral de russe B/L de 2024.** Elle identifie l’épreuve de tronc commun, sans en reproduire les documents ni les consignes. Aucune question du jury n’est transcrite.
 
 > La rubrique du rapport n’a pas d’hyperlien. Les tirages effectifs restent à établir.
 
-### Q1
+### Vérification du support
 
 > [!INDICATION]
-> Relire séparément les deux phrases. Dans la première, sur quel nom porte la négation ?
+> Relire séparément les deux phrases. Dans la première, quel élément manque dans la rubrique ?
 
 > [!INDICATION]
 > Dans la seconde, observer le temps et le sens du verbe « rester ». Quelle vérification faudrait-il encore faire pour identifier un tirage précis ?
 
 #### Solution
 
-D’après la notice, le sommaire ne donne pas de lien vers le rapport. On ignore si ce rapport est disponible ailleurs. Pour identifier un tirage, il faudrait pouvoir relier un document précis à l’oral de tronc commun de 2024. La notice ne donne ni titre, ni extrait, ni même le nombre de documents proposés.
+D’après la notice, le sommaire ne donne pas de lien vers le rapport. On ignore si ce rapport est disponible ailleurs. Dans « restent à établir », le présent indique que l’identification des tirages est encore à faire. Pour identifier un tirage, il faudrait pouvoir relier son support à l’oral de tronc commun de 2024. La notice ne donne ni titre, ni extrait, ni nombre de tirages.
 
-Les deux rappels de langue qui suivent prennent pour seul exemple la notice.
+Les deux rappels de langue s’appuient sur la notice. Le second suppose, pour l’exercice, que des candidats ont passé l’oral.
 
 **Rappel de cours — Exprimer une absence en russe**
 
@@ -32,7 +34,7 @@ Dans cette construction, *нет* commande le génitif. Le nominatif *ссылк
 
 **Rappel de cours — Rapporter une question encore ouverte**
 
-*Ещё предстоит выяснить, какие именно задания достались участникам экзамена.* Il reste à déterminer quels sujets exactement les candidats ont tirés.
+*Ещё предстоит выяснить, какие именно задания достались участникам экзамена.* Il reste à déterminer avec précision quels sujets ont été attribués aux candidats.
 
 La tournure impersonnelle *предстоит* suivie de l’infinitif perfectif *выяснить* indique qu’il reste à obtenir une réponse précise. À l’oral, accentuer *предстои́т* sur la dernière syllabe et *вы́яснить* sur la première. Une légère pause après *выяснить* détache l’interrogative indirecte introduite par *какие именно* (« lesquels au juste »).
 
@@ -44,4 +46,4 @@ La tournure impersonnelle *предстоит* suivie de l’infinitif perfectif
 
 ## Bilan
 
-Les deux formulations russes illustrent la portée de la négation et l’expression de l’incertitude à partir de la seule notice. **Le compte rendu de l’oral de 2024 reste impossible à rédiger sans les documents effectivement tirés et leurs consignes.**
+Les deux formulations russes illustrent la portée de la négation et l’expression de l’incertitude à partir de la seule notice. **Pour traiter un tirage de la session 2024, il faudrait disposer des documents et des consignes correspondantes.**

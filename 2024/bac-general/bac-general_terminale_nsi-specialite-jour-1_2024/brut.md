@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30 sans calculatrice. Les trois exercices indépendants sont obligatoires.
@@ -205,7 +207,7 @@ WHERE c.nom = 'Barc'
 
 #### Solution
 
-Une fois la Croisière Puerto créée, on modifie la référence à la croisière pour la réservation 20456. La colonne `nom_croisiere` doit pouvoir stocker ce nom textuel.
+Une fois la Croisière Puerto créée, on modifie la référence à la croisière pour la réservation 20456. La colonne `nom_croisiere` doit pouvoir stocker ce nom textuel. Le schéma de la page 6 indique pourtant `INT` pour `reservations.nom_croisiere`. En typage strict, il faut déclarer cette colonne en `TEXT`, comme `croisieres.nom`, pour les requêtes de Q9 et Q10.
 
 ```sql
 UPDATE reservations

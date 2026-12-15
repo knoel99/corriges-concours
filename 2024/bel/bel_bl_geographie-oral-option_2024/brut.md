@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le dossier rassemble dix sujets indépendants de commentaire oral de documents géographiques. Les repères Q1 à Q10 suivent l’ordre des planches. Chaque solution propose un exposé pour un sujet. Les planches reproduisent les documents d’accompagnement et donnent les références des feuilles topographiques remises à l’oral. Les observations sur les annexes s’appuient sur le PDF du sujet. Les relevés qui demandent la feuille IGN sont indiqués dans les solutions.
@@ -13,7 +15,7 @@ Le dossier rassemble dix sujets indépendants de commentaire oral de documents g
 
 **Tourisme vert sur la carte de Lons-le-Saunier**
 
-Feuille 3326ET, *Lons-le-Saunier*, édition 2018, au 1/25 000.
+La planche indique *Lons-le-Saunier*, 2018, au 1/25 000, sous le numéro 3326ET. Le catalogue de l’IGN attribue la référence **3226ET** à *Lons-le-Saunier – Poligny* et la référence 3326ET à *Champagnole*.
 
 Sur la bordure occidentale du Jura, Lons-le-Saunier se situe au contact de la plaine de Bresse et du Revermont, au pied des premiers plateaux. Le tourisme vert désigne ici des séjours et des loisirs de plein air liés aux campagnes, à leurs paysages et à leurs activités. Comment la mise en réseau de ressources dispersées structure-t-elle cette offre touristique ?
 
@@ -34,7 +36,7 @@ Toulon occupe le rivage septentrional de la petite rade, dominé au nord par le 
 
 L’abri offert par la rade a favorisé l’installation durable de l’arsenal et le développement de la ville. La rade concentre un port militaire, des terminaux civils et des bassins de plaisance dont les aménagements et les usages diffèrent. Les grandes emprises de l’arsenal organisent l’interface entre ville et mer et limitent certains accès publics au rivage. Près du centre, les quais civils relient aussi la ville aux voyageurs. À La Seyne, le parc de la Navale illustre la réouverture d’une partie du front d’eau après la fermeture des chantiers navals. Sur la feuille, le dessin des bassins, des quais et des accès permet de rapporter ces usages aux axes qui desservent les rives de la rade.
 
-La carte publiée avec l’article d’Élise Martin dans *Géoconfluences* en février 2024 superpose la part des ménages pauvres, représentée par carreaux, aux périmètres des quartiers de la politique de la ville, tracés en noir. Elle fait apparaître des concentrations dans le centre-ville de Toulon proche du port, à Pont du Las–Rodeilhac, à Berthe sur la rive seynoise et à Sainte-Musse plus à l’est. Des secteurs proches appartiennent à des classes très différentes. Cette géographie discontinue invite à tenir compte de la localisation des logements, de l’histoire des quartiers et de leur desserte. Établir un effet du port sur les revenus exigerait des données sur l’emploi et l’habitat.
+La carte publiée avec l’article d’Élise Martin dans *Géoconfluences* en février 2024 superpose la part des ménages pauvres, représentée par carreaux, aux périmètres des quartiers de la politique de la ville, tracés en noir. Elle fait apparaître des concentrations dans le centre-ville de Toulon proche du port, à Pont du Las–Rodeilhac, à Berthe, en retrait du littoral au nord-ouest du centre de La Seyne-sur-Mer, et à Sainte-Musse, à l’est de Toulon. Des secteurs proches appartiennent à des classes très différentes. Cette géographie discontinue invite à tenir compte de la localisation des logements, de l’histoire des quartiers et de leur desserte. Établir un effet du port sur les revenus exigerait des données sur l’emploi et l’habitat.
 
 **La rade structure un territoire portuaire à plusieurs rives. Le lien avec la ville varie selon la fonction des quais, la possibilité d’accéder au front de mer et la situation des quartiers qui le bordent.**
 
@@ -45,15 +47,15 @@ La carte publiée avec l’article d’Élise Martin dans *Géoconfluences* en f
 
 Feuille 1723ET, *Chinon*, au 1/25 000.
 
-La Vienne rejoint la Loire à Candes-Saint-Martin, en aval de Chinon. Le paysage de la confluence associe des ensembles ouverts et des espaces plus cloisonnés. Quels aménagements et usages expliquent leur juxtaposition et leurs transformations ?
+La forêt de Chinon occupe une partie du plateau entre la vallée de la Vienne et le val de Loire. Les deux cours d’eau se rejoignent plus à l’ouest, à Candes-Saint-Martin. Les paysages associent des ensembles ouverts et des espaces plus cloisonnés. Quels aménagements et usages expliquent leur juxtaposition et leurs transformations ?
 
-Le bloc-diagramme de l’unité paysagère de la confluence Loire–Vienne oppose le bocage du Véron, figuré par des haies et des parcelles étroites, aux rangs réguliers des vignes du Chinonais et aux terrasses viticoles du Bourgueillois. Dans la plaine alluviale du Lane, le document représente un bocage et un habitat rural dispersé. Les photographies de prairies, de bétail et de vignes aident à identifier les pratiques qui entretiennent ces formes. La feuille permettrait de rapporter ces unités au réseau hydrographique, aux fonds plats, aux ruptures de pente et à l’habitat.
+Le bloc-diagramme de l’unité paysagère de la confluence Loire–Vienne oppose le bocage du Véron, figuré par des haies et des parcelles étroites, aux rangs réguliers des vignes du Chinonais et aux terrasses viticoles du Bourgueillois. Dans la plaine alluviale du Lane, le document représente un bocage et un habitat rural dispersé. Les photographies de prairies, de bétail et de vignes aident à identifier les pratiques qui entretiennent ces formes. La confluence elle-même relève de la feuille voisine de Saumur. Sur la 1723ET, on peut rapprocher le schéma du paysage de la rive droite de la Loire, de la plaine de La Chapelle-sur-Loire aux vignes de Restigné.
 
 Le bloc-diagramme montre une ripisylve sur la rive, une levée de Loire et, en contrebas, un habitat linéaire. La levée est un aménagement de protection qui oriente la localisation et la disposition du bâti. Les variations du débit et les îlots végétalisés rappellent la dynamique du fleuve, que l’endiguement encadre. La coupe de la levée et les vues du bâti en tuffeau et ardoise rendent visibles des héritages différents, hydrauliques et architecturaux.
 
-L’annexe évoque également la pression urbaine autour de Chinon et de la centrale nucléaire. Au voisinage d’Avoine, le site nucléaire introduit une grande emprise et un repère visible à distance, figuré dans le bloc-diagramme par son panache. Les différents usages se superposent à une organisation agricole et fluviale plus ancienne. Mesurer une extension du bâti ou la disparition de haies demanderait des cartes datées sur un même secteur.
+L’annexe évoque également la pression urbaine autour de Chinon et de la centrale nucléaire. À Chinon, le centre ancien s’étire sur la rive droite de la Vienne, au pied de la forteresse. Au nord-est, l’urbanisation du rebord du plateau Saint-Jean modifie la silhouette du coteau viticole vue depuis la vallée. Plus à l’ouest, le panache de la centrale d’Avoine figure dans le bloc-diagramme comme un repère visible à distance. Les différents usages se superposent à une organisation agricole et fluviale plus ancienne. Mesurer une extension du bâti ou la disparition de haies demanderait des cartes datées sur un même secteur.
 
-**Le paysage de la confluence associe les formes héritées de l’agriculture et de la maîtrise des crues à des transformations liées à l’urbanisation et à la production d’énergie.**
+**Les paysages du Chinonais associent les formes héritées de l’agriculture et de la maîtrise des crues à des transformations liées à l’urbanisation et à la production d’énergie.**
 
 ### Q4
 #### Solution
@@ -68,7 +70,7 @@ La photographie du moulin de Verzenay montre les rangs serrés de vigne sur un v
 
 La vigne est intégrée à la filière du champagne. Les exploitations, les installations de pressurage, les coopératives et les maisons de Reims assurent des étapes différentes de la transformation et de la commercialisation. La localisation du vignoble s’explique aussi par la délimitation de l’appellation, qui encadre la valorisation commerciale des conditions locales de production. Les grandes cultures de la plaine s’inscrivent dans d’autres réseaux de collecte et de transformation, comme ceux des silos céréaliers et des sucreries. La lecture des villages, des chemins d’exploitation et des axes vers les lieux de collecte et de vente complète celle du relief.
 
-L’annexe du Parc naturel régional de la Montagne de Reims indique que le moulin, construit en 1818, moulait notamment le blé, l’orge et le seigle, puis a cessé cette activité au début du XXe siècle. Le parc présente aujourd’hui l’édifice et le point de vue comme un patrimoine paysager. La trajectoire du moulin illustre une reconversion d’un équipement agricole et la possibilité de valoriser le paysage viticole par la visite.
+L’annexe du Parc naturel régional de la Montagne de Reims indique que le moulin, construit en 1818, moulait notamment le blé, l’orge et le seigle, puis a cessé cette activité au début du XXe siècle. Le moulin est privé et fermé à la visite. Le parc invite à admirer le panorama depuis son pied. L’ancien équipement agricole sert ainsi de repère pour découvrir le paysage viticole.
 
 **La feuille permet d’articuler la répartition des productions, les filières qui les valorisent et les usages patrimoniaux de leurs paysages.**
 
@@ -83,7 +85,7 @@ Au sud de Paris, la vallée de l’Yvette et les plateaux voisins portent des fo
 
 L’extrait IGN des années 1950, diffusé par le Géoportail et référencé en 2024, montre à Longjumeau un noyau dense disposé autour de rues convergentes et du passage de l’Yvette. À Chilly-Mazarin, le noyau resserré se distingue du quadrillage de rues et de petites maisons du secteur voisin du Parc. Des terrains ouverts séparent encore plusieurs ensembles bâtis. La coexistence du bourg et du lotissement ancien montre que la diversification des formes résidentielles est déjà engagée sur l’extrait historique.
 
-Le développement de la banlieue sud francilienne a étendu et rapproché les tissus bâtis. Les formes à distinguer sur la feuille récente sont les prolongements en petits îlots ou lotissements, les ensembles de grands bâtiments séparés par des espaces ouverts et les zones d’activités composées d’emprises de grande taille. Reprendre l’Yvette, les centres anciens et les voies comme points de recalage permet de déterminer quels tissus ont progressé, quels alignements ont persisté et où subsistent des coupures. Les différences de légende et d’emprise doivent être vérifiées avant d’interpréter les différences de figurés.
+Le développement de la banlieue sud francilienne a étendu et rapproché les tissus bâtis. À Chilly-Mazarin, l’urbanisation a gagné les pentes vers l’Yvette. La voie ferrée, déjà visible sur l’extrait ancien entre les bourgs de Chilly et de Longjumeau, et l’autoroute A6, aménagée ensuite, limitent les passages entre les quartiers. Les formes à distinguer sur la feuille récente sont les prolongements en petits îlots ou lotissements, les ensembles de grands bâtiments séparés par des espaces ouverts et les zones d’activités composées d’emprises de grande taille. Reprendre l’Yvette, les centres anciens et les voies comme points de recalage permet de déterminer quels tissus ont progressé, quels alignements ont persisté et où subsistent des coupures. Les différences de légende et d’emprise doivent être vérifiées avant d’interpréter les différences de figurés.
 
 Le pôle de transports de Massy et le développement du plateau de Saclay donnent deux échelles à la réorganisation du sud francilien. Le premier polarise des déplacements et des activités autour des réseaux de transport. Sur le plateau, la présence d’établissements d’enseignement et de recherche introduit des emprises spécialisées au contact d’espaces encore ouverts. À ces polarités s’ajoutent les continuités ou coupures produites par les grandes voies. Leur relation avec le bâti se démontre en repérant ensemble ces infrastructures, leurs points d’accès et la taille des îlots voisins.
 
@@ -100,9 +102,9 @@ Mulhouse se situe entre l’axe du Rhin supérieur et les passages vers la vall�
 
 Le cliché de Raymond Woessner pris en 2016 en amont de Mulhouse juxtapose un TGV Rhin-Rhône sur voie classique, l’EuroVelo 6 Nantes–mer Noire, un pêcheur et le canal du Rhône au Rhin à petit gabarit décrit comme en attente de trafic. Un même couloir combine ici déplacement ferroviaire à longue distance, itinéraire cyclable et loisirs liés à l’eau. Le cliché atteste le passage du train. Les arrêts desservis et la fréquentation de l’itinéraire cyclable se vérifient avec d’autres sources.
 
-À l’échelle urbaine, les faisceaux ferroviaires et les axes routiers organisent l’accès à Mulhouse et les traversées de l’agglomération. Le secteur de la gare permet d’aborder les correspondances entre le train et les transports urbains. Le tram-train en direction de la vallée de la Thur donne un exemple de desserte entre centre et périphérie. Sur la feuille, on peut relier les grandes infrastructures à leurs points d’accès, puis repérer les secteurs où elles forment des coupures plutôt que des liaisons locales.
+À l’échelle urbaine, les faisceaux ferroviaires et les axes routiers organisent l’accès à Mulhouse et les traversées de l’agglomération. Le secteur de la gare permet d’aborder les correspondances entre le train et les transports urbains. Le tram-train en direction de la vallée de la Thur donne un exemple de desserte entre centre et périphérie. Au sud-est de Mulhouse, l’emprise de l’aéroport de Bâle-Mulhouse, près de Saint-Louis, apparaît en bordure de la feuille. L’accès routier par l’A35 relie l’agglomération à cet équipement qui dessert aussi la Suisse et l’Allemagne. Sur la feuille, on peut relier les grandes infrastructures à leurs points d’accès, puis repérer les secteurs où elles forment des coupures plutôt que des liaisons locales.
 
-La carte de Woessner publiée en 2019 change d’échelle. Elle représente les corridors européens et distingue les voies fluviales en service, les travaux et les maillons manquants, dont Rhin–Saône. Le corridor indiqué par les projets européens et le petit canal visible sur la photo relèvent ainsi d’infrastructures de capacité et de statut différents. La continuité d’un itinéraire de fret dépend des gabarits et du traitement des goulets d’étranglement. La présence d’un canal ancien permet aussi des usages récréatifs indépendamment d’une mise à grand gabarit.
+La carte de Woessner publiée en 2019 change d’échelle. Elle représente les corridors européens et distingue les voies fluviales en service, les travaux et les maillons manquants, dont Rhin–Saône. Sur la carte, les travaux de la liaison Rhin–Saône à grand gabarit sont indiqués comme repoussés. Les grands bateaux de fret peuvent rejoindre Mulhouse depuis le Rhin par Niffer, mais le petit gabarit du canal photographié en amont les empêche de poursuivre vers la Saône. La présence d’un canal ancien permet aussi des usages récréatifs indépendamment d’une mise à grand gabarit.
 
 **Mulhouse est un carrefour à plusieurs échelles. La comparaison des documents distingue les infrastructures disponibles, les mobilités observables et les liaisons encore projetées dans la source.**
 
@@ -134,7 +136,7 @@ Entre les premières hauteurs à l’ouest et la plaine de la Limagne à l’est
 
 L’industrie du pneumatique liée à Michelin a durablement marqué l’agglomération. Le site de Cataroux et le centre de recherche de Ladoux, au nord, illustrent la répartition de fonctions industrielles et de recherche entre plusieurs lieux. Les grandes emprises et leur rapport aux voies de circulation sont les premières vérifications à faire sur la feuille. L’agglomération concentre aussi des services et des fonctions de formation qui fournissent du personnel qualifié et des débouchés aux entreprises.
 
-Le dossier de Clermont Métropole montre des liaisons comparables dans l’agriculture. Limagrain et des partenaires locaux y associent les grandes cultures à un laboratoire d’innovation territoriale. VetAgro Sup représente la formation et la recherche, tandis que l’appel à projets agritech et l’exemple du tracteur électrique conçu à Gerzat mettent en avant l’innovation technique. La rubrique d’exportation présente le vignoble de Châteaugay, réparti sur Châteaugay, Cébazat et Ménétrol, et souligne l’ancrage auvergnat de Limagrain. Elle relie ainsi des espaces agricoles proches de la ville à des filières de valorisation qui dépassent l’échelle locale.
+Le dossier de Clermont Métropole montre des liaisons comparables dans l’agriculture. Limagrain et des partenaires locaux y associent les grandes cultures à un laboratoire d’innovation territoriale. VetAgro Sup représente la formation et la recherche. L’appel à projets agritech de Clermont Auvergne Métropole et du Bivouac a permis de sélectionner cinq jeunes entreprises. Le tracteur électrique conçu à Gerzat illustre l’innovation technique. La rubrique d’exportation présente le vignoble de Châteaugay, réparti sur Châteaugay, Cébazat et Ménétrol, et souligne l’ancrage auvergnat de Limagrain. Elle relie ainsi des espaces agricoles proches de la ville à des filières de valorisation qui dépassent l’échelle locale.
 
 Au contact de la ville et de la plaine agricole, la croissance urbaine pose la question du maintien de terres continues et accessibles pour les exploitations. La collectivité présente une agriculture diversifiée et innovante. Il faudrait confronter cette sélection d’exemples aux surfaces cultivées et à des données d’emploi pour mesurer le poids de chaque activité et suivre la transformation du foncier.
 
@@ -151,11 +153,11 @@ Mayotte est un département français de l’archipel des Comores, dans le nord 
 
 Mamoudzou concentre des fonctions administratives et des services sur Grande-Terre. L’aéroport de Dzaoudzi-Pamandzi est sur Petite-Terre. La liaison maritime entre les deux îles relie donc le principal pôle urbain à la porte aérienne. Le port de Longoni sur Grande-Terre constitue un autre point d’entrée, notamment pour les marchandises. La feuille doit servir à repérer les sites de débarquement, les voies qui les relient aux secteurs habités et l’effet des versants sur la place disponible au bord du lagon.
 
-La carte publiée par Marie-Annick Lamy-Giner en février 2015 représente des liaisons directes vers des destinations régionales, dont Moroni, Nosy Be et Sainte-Marie à La Réunion. Elle figure les liaisons vers la France métropolitaine avec escale technique ou changement d’appareil. Le réseau combine donc des proximités de l’océan Indien et des relations plus lointaines souvent dépendantes d’une correspondance dans l’état représenté. Pour apprécier l’accessibilité, il faudrait encore connaître la fréquence des trajets et leurs coûts. Le tracé des liaisons renseigne sur leur existence à la date du document.
+La carte publiée par Marie-Annick Lamy-Giner en février 2015 représente des liaisons directes vers des destinations régionales, dont Moroni, Nosy Be et Sainte-Marie à La Réunion. Elle figure les liaisons vers la France métropolitaine avec escale technique ou changement d’appareil. Ainsi, le trajet figuré vers Paris via Nairobi comporte une escale. La légende ne permet pas de dire si les passagers y changent d’avion. Pour apprécier l’accessibilité, il faudrait encore connaître la fréquence des trajets et leurs coûts. Le tracé des liaisons renseigne sur leur existence à la date du document.
 
 La brochure de 2014 associe Mayotte et La Réunion dans un séjour commun. Le commentaire de l’autrice souligne la complémentarité recherchée entre le lagon mahorais et les montagnes réunionnaises. La mer devient une ressource de mise en tourisme, et la liaison entre îles permet de commercialiser cette complémentarité. La brochure donne à voir cette stratégie et la carte les liaisons qui la rendent concevable.
 
-**Mayotte est reliée à plusieurs réseaux, mais l’accès dépend de quelques portes et de correspondances. L’insularité structure à la fois les contraintes de déplacement et la valorisation touristique du lagon.**
+**Mayotte est reliée à plusieurs réseaux, mais l’accès dépend de quelques points d’entrée et, pour les trajets vers la métropole figurés en 2015, d’une escale. L’insularité structure à la fois les contraintes de déplacement et la valorisation touristique du lagon.**
 
 ### Q10
 #### Solution
@@ -172,7 +174,7 @@ Dans la commune, les tableaux Insee dénombrent 4 123 habitants en 1968 et 2 222
 
 Le parc de logements passe de 3 062 à 5 325 entre 1968 et 2020. Les 3 673 résidences secondaires et logements occasionnels représentent environ 69 % du parc en 2020. L’occupation temporaire compte donc beaucoup dans le parc communal, alors même que la commune a perdu des habitants. Cette structure est cohérente avec la fonction de séjour du territoire. Les tableaux portent sur la commune et l’organisation des activités touristiques se lit à l’échelle, plus large, des vallées et versants de la feuille.
 
-**Luchon demeure un pôle de séjour dont l’aire d’activités s’étend en montagne. Le poids des logements d’occupation occasionnelle témoigne de cette fonction de séjour, tandis que le déficit naturel explique l’essentiel du recul démographique récent.**
+**Luchon demeure un pôle de séjour dont l’aire d’activités s’étend en montagne. La part élevée des résidences secondaires et des logements occasionnels est cohérente avec cette fonction de séjour, tandis que le déficit naturel explique l’essentiel du recul démographique récent.**
 
 ## Bilan
 

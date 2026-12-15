@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 dure quatre heures. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées. Les quatre exercices indépendants sont obligatoires.
@@ -19,7 +21,7 @@ Les affirmations de l’exercice 1, l’arbre et les dérivées de l’exercice 
 
 Pour établir qu’une affirmation générale est vraie, il faut la démontrer à partir des hypothèses. Pour établir qu’elle est fausse, il suffit d’un contre-exemple qui respecte ces hypothèses.
 
-### Q1
+### Q1 — Affirmation 1
 
 > [!INDICATION]
 > Réécrire l’exponentielle d’exposant négatif sous forme de quotient, puis utiliser les croissances comparées.
@@ -39,7 +41,7 @@ $$\lim_{x\to+\infty}f(x)=0$$
 > [!METHODE]
 > Une limite finie $\ell$ dans l’une des directions de l’infini suffit à obtenir une asymptote horizontale d’équation $y=\ell$ dans cette direction.
 
-### Q2
+### Q1 — Affirmation 2
 
 > [!INDICATION]
 > Calculer la dérivée de $f$ avec la règle du produit, puis remplacer $y'$ et $y$ par les expressions correspondantes dans l’équation.
@@ -56,7 +58,7 @@ $$f'(x)+f(x)=5\mathrm e^{-x}$$
 
 **Affirmation 2 vraie.** L’égalité est vérifiée pour tout $x$ dans le domaine indiqué.
 
-### Q3
+### Q2 — Affirmation 3
 
 > [!INDICATION]
 > Vérifier si les hypothèses du théorème des gendarmes sont réunies.
@@ -73,7 +75,7 @@ Pour tout $n$, fixons $u_n=-1$, $w_n=1$ et $v_n=(-1)^n$. Les deux bornes ont les
 > [!METHODE]
 > Dans le théorème des gendarmes, les deux suites qui encadrent la troisième doivent converger vers une même limite. Vérifier cette égalité avant d’appliquer le théorème.
 
-### Q4
+### Q2 — Affirmation 4
 
 > [!INDICATION]
 > Comparer chaque terme de $(u_n)$ et de $(w_n)$ au premier terme de sa suite, puis utiliser l’encadrement de $(v_n)$.
@@ -258,7 +260,7 @@ $$\boxed{V(T)=3\ \mathrm{j}^2}$$
 
 Soit $A$ l’événement « le délai est de 5 à 9 jours, bornes incluses ». Le délai est entier et sa moyenne vaut $7$ jours. L’écart à la moyenne est donc au plus $2$ dans $A$ et au moins $3$ dans $\overline A$.
 
-L’inégalité de Bienaymé–Tchebychev majore la probabilité d’un écart d’au moins $a$ à l’espérance par la variance divisée par $a^2$. En choisissant $a=3$,
+Pour tout $a>0$, l’inégalité de Bienaymé–Tchebychev majore la probabilité d’un écart d’au moins $a$ à l’espérance par la variance divisée par $a^2$. En choisissant $a=3$,
 
 $$P(\overline A)\le\frac{V(T)}{3^2}$$
 
@@ -490,7 +492,7 @@ $$f(1)=-1$$
 
 $$f(2)=\frac12\ln 2$$
 
-Le signe change entre $1$ et $2$. Le théorème des valeurs intermédiaires donne un zéro dans $]1\,;2[$ et la stricte croissance établie en Q1.c assure son unicité sur le domaine.
+Le signe change entre $1$ et $2$. Le théorème des valeurs intermédiaires donne un zéro $\alpha$ dans $]1\,;2[$ et la stricte croissance établie en Q1.c assure son unicité sur le domaine.
 
 **L’équation $f(x)=0$ a une unique solution sur $]0\,;+\infty[$, et celle-ci appartient à $]1\,;2[$.**
 
@@ -503,9 +505,13 @@ Le signe change entre $1$ et $2$. Le théorème des valeurs intermédiaires donn
 
 À gauche de $\alpha$, la stricte croissance donne $f(x)<f(\alpha)$. À droite de $\alpha$, elle donne $f(x)>f(\alpha)$. La valeur de référence $f(\alpha)$ est nulle.
 
-| $x$ | $]0\,;\alpha[$ | $\alpha$ | $]\alpha\,;+\infty[$ |
-| --- | --- | --- | --- |
-| **Signe de $f(x)$** | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|ccc}
+x & ]0\,;\alpha[ & \alpha & ]\alpha\,;+\infty[ \\
+\hline
+\text{Signe de } f(x) & - & 0 & +
+\end{array}
+$$
 
 ### Q2.c
 
@@ -580,10 +586,15 @@ $$\boxed{f(1/x)>0}$$
 
 Le facteur $x$ est strictement positif sur $]0\,;1]$. D’après la formule de Q1, $g'$ a le signe de $f(1/x)$, donné par l’énoncé. On en déduit le sens des flèches.
 
-| $x$ | $0$ (exclu) | | $1/\alpha$ | | $1$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ | | $+$ | $0$ | $-$ | |
-| **Variations de $g$** | | $\nearrow$ | | $\searrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0\ \text{(exclu)} & & 1/\alpha & & 1 \\
+\hline
+\text{Signe de } g'(x) & & + & 0 & - & \\
+\hline
+\text{Variations de } g & & \nearrow & & \searrow &
+\end{array}
+$$
 
 ## Exercice 4 — Partie C — Un calcul d’aire
 
@@ -642,7 +653,7 @@ $$\boxed{J=\frac{-\alpha^3-6\alpha+13}{9\alpha^3}}$$
 ### Q2
 
 > [!INDICATION]
-> Intégrer sur le domaine hachuré la différence entre la courbe supérieure et la courbe inférieure, puis réutiliser l’intégrale de Q1.b.
+> Soustraire l’ordonnée de la courbe inférieure à celle de la courbe supérieure. Intégrer cette différence entre les abscisses qui délimitent le domaine hachuré, puis réutiliser l’intégrale de Q1.b.
 
 #### Solution
 

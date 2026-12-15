@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 1 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -208,9 +210,13 @@ $$
 
 On obtient la loi suivante.
 
-| $k$ | $0$ | $1$ | $2$ | $3$ |
-| --- | --- | --- | --- | --- |
-| $P(X=k)$ | $\frac18$ | $\frac38$ | $\frac38$ | $\frac18$ |
+$$
+\begin{array}{c|cccc}
+k & 0 & 1 & 2 & 3 \\
+\hline
+P(X=k) & \frac18 & \frac38 & \frac38 & \frac18
+\end{array}
+$$
 
 ## Partie B
 
@@ -323,7 +329,7 @@ def suite(n):
     return u
 ```
 
-La variable `u` est initialisée à $u_0$. Chaque passage dans la boucle remplace le terme courant par le suivant. Après $n$ passages, la fonction renvoie donc $u_n$.
+La variable `u` est initialisée à $u_0$. Chaque passage dans la boucle remplace le terme courant par le suivant. Après $n$ passages, la fonction renvoie donc $u_n$ aux erreurs d’arrondi près.
 
 ### Q2
 

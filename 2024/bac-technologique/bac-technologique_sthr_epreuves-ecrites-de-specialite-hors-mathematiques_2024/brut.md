@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’étude de cas d’économie et gestion hôtelière du 19 juin 2024 (24-HREGHME1, 4 heures, coefficient 16) porte sur le Jin Long, restaurant bistronomique singapourien à Bordeaux. Trois dossiers indépendants examinent sa performance avant le déménagement (30 points), sa nouvelle offre (40 points) et la rentabilité du projet (30 points). L’annexe A est à rendre avec la copie.
@@ -41,6 +43,8 @@ Au ticket moyen de 2022, les couverts supplémentaires représentent $363 \times
 #### Solution
 
 Les ratios de l’annexe 2 rapportent chaque coût au chiffre d’affaires HT. Le cabinet Biot fournit des repères indicatifs pour la restauration bistronomique.
+
+Les comparaisons reprennent les taux affichés dans l’annexe 2. Le calcul direct à partir des montants donne $42\,149 / 242\,000 \approx 17{,}42\,\%$ pour les frais généraux de 2022 et $47\,197 / 261\,118 \approx 18{,}07\,\%$ pour le résultat de 2023. L’annexe indique respectivement 17,41 % et 18,08 %.
 
 | Ratio | 2022 | 2023 | Repère bistronomique | Commentaire |
 |---|---:|---:|---:|---|
@@ -107,7 +111,7 @@ La capacité annuelle correspond au produit du nombre de places, du nombre de se
 Le chiffre d’affaires HT est le produit du nombre de couverts prévus et de l’addition moyenne HT de 43 €.
 
 $$
-CA_{\mathrm{HT}} = 15\,730 \times 43\,\text{€}
+CA_{\mathrm{HT}} = 15\,730 \times 43\,\text{euros}
 $$
 
 **Le chiffre d’affaires prévisionnel est de 676 390 € HT.**
@@ -151,7 +155,7 @@ SR_{\mathrm{CA}} = \frac{\text{charges fixes}}{t_{\mathrm{MCV}}}
 $$
 
 $$
-SR_{\mathrm{CA}} = \frac{284\,692\,\text{€}}{0{,}59}
+SR_{\mathrm{CA}} = \frac{284\,692\,\text{euros}}{0{,}59}
 $$
 
 Le seuil vaut environ 482 528,81 €, soit **482 529 € HT** à l’euro près. En divisant le seuil non arrondi par l’addition moyenne HT de 43 €, on obtient environ 11 221,60 couverts. Le seuil à atteindre est donc de **11 222 couverts**, après arrondi à l’entier supérieur.
@@ -160,7 +164,7 @@ Le seuil vaut environ 482 528,81 €, soit **482 529 € HT** à l’euro près.
 
 #### Solution
 
-Le projet dégage un résultat courant avant impôt de 114 378 €, soit **67 181 € de plus qu’en 2023** d’après $114\,378 - 47\,197$. Le résultat représente 16,91 % du chiffre d’affaires prévisionnel, contre 18,08 % en 2023.
+Le projet dégage un résultat courant avant impôt de 114 378 €, soit **67 181 € de plus qu’en 2023** d’après $114\,378 - 47\,197$. Le résultat représente 16,91 % du chiffre d’affaires prévisionnel, contre 18,08 % en 2023 d’après l’annexe 2.
 
 La marge de sécurité, écart entre le chiffre d’affaires prévu et le seuil, est d’environ **193 861 € HT** d’après $676\,390 - 482\,529$. Les 15 730 couverts prévus dépassent de 4 508 le minimum de 11 222. Rapporté aux 24 200 couverts possibles, ce minimum correspond à environ 46,4 % de fréquentation, contre une prévision de 65 %.
 

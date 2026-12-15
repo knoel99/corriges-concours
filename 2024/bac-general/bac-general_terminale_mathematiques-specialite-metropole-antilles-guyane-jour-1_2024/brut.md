@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 dure quatre heures. Les quatre exercices sont obligatoires. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées. Le barème se répartit ainsi.
@@ -15,7 +17,7 @@ L’épreuve du 19 juin 2024 dure quatre heures. Les quatre exercices sont oblig
 
 ## Exercice 1
 
-### Q1
+### Q1 — Affirmation 1
 
 #### Solution
 
@@ -25,7 +27,7 @@ $$\lim_{x\to+\infty} f(x)=0$$
 
 **Affirmation 1 vraie.** L’axe des abscisses, d’équation $y=0$, est une asymptote horizontale en $+\infty$.
 
-### Q2
+### Q1 — Affirmation 2
 
 #### Solution
 
@@ -39,17 +41,17 @@ $$f'(x)+f(x)=5\mathrm e^{-x}$$
 
 **Affirmation 2 vraie.** La fonction $f$ vérifie l’équation différentielle sur $\mathbb R$.
 
-### Q3
+### Q2 — Affirmation 3
 
 #### Solution
 
 On choisit les suites constantes $u_n=-1$ et $w_n=1$, qui ont les limites prescrites. Elles encadrent la suite de terme général $v_n=(-1)^n$.
 
-Or $v_{2n}=1$ et $v_{2n+1}=-1$. Les termes pairs et impairs ont des limites distinctes.
+Or $v_{2n}=1$ et $v_{2n+1}=-1$. Les termes de rang pair et ceux de rang impair ont des limites distinctes, donc $(v_n)$ ne converge pas.
 
 **Affirmation 3 fausse.**
 
-### Q4
+### Q2 — Affirmation 4
 
 #### Solution
 
@@ -326,9 +328,13 @@ La stricte croissance de $f$ sur $]0\,;+\infty[$ assure l’unicité sur cet int
 
 La fonction $f$ étant strictement croissante et s’annulant en $\alpha$, on obtient
 
-| $x$ | $]0\,;\alpha[$ | $\alpha$ | $]\alpha\,;+\infty[$ |
-| --- | --- | --- | --- |
-| **Signe de $f(x)$** | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|ccc}
+x & ]0\,;\alpha[ & \alpha & ]\alpha\,;+\infty[ \\
+\hline
+\text{Signe de } f(x) & - & 0 & +
+\end{array}
+$$
 
 ### Q2.c
 
@@ -376,10 +382,15 @@ $$\boxed{f(1/x)>0}$$
 
 Comme $x>0$ sur le domaine de $g$, la dérivée $g'(x)$ a le signe de $f(1/x)$. Le tableau de signes fourni donne le tableau de variations suivant.
 
-| $x$ | $0$ (exclu) | | $1/\alpha$ | | $1$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ | | $+$ | $0$ | $-$ | |
-| **Variations de $g$** | | $\nearrow$ | | $\searrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & 0\ \text{(exclu)} & & 1/\alpha & & 1 \\
+\hline
+\text{Signe de } g'(x) & & + & 0 & - & \\
+\hline
+\text{Variations de } g & & \nearrow & & \searrow &
+\end{array}
+$$
 
 ## Exercice 4 — Partie C — Un calcul d’aire
 

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 1, jour 1 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 1 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -110,7 +112,7 @@ Le succès d’une épreuve de Bernoulli est l’issue qu’on a choisi de compt
 ### Q1
 
 > [!INDICATION]
-> Pour chaque tirage, précisez le succès, sa probabilité et le nombre de répétitions. Rappelez ensuite la formule de l’espérance d’un nombre binomial de succès.
+> Précisez le succès, sa probabilité et le nombre de tirages indépendants. Quelle loi décrit le nombre de succès et comment calcule-t-on son espérance ?
 
 #### Solution
 
@@ -219,7 +221,7 @@ $$
 
 ## Exercice 2
 
-Pour chaque item, la lettre choisie suffit sur la copie. Les solutions expliquent comment reconnaître la proposition exacte.
+Sur la copie, indiquez le numéro de chaque question et la lettre choisie. Aucune justification n’est demandée. Les solutions expliquent comment reconnaître la proposition exacte.
 
 ### Q1
 
@@ -452,9 +454,13 @@ $$
 
 **a.** Le dénominateur $x^3$ et le facteur $x+1$ sont strictement positifs sur le domaine. Le signe de $f''(x)$ est celui de $x-1$.
 
-| Valeurs de $x$ | $]0\,;1[$ | $1$ | $]1\,;+\infty[$ |
-| --- | --- | --- | --- |
-| Signe de $f''(x)$ | Négatif | Nul | Positif |
+$$
+\begin{array}{c|ccc}
+x & ]0\,;1[ & 1 & ]1\,;+\infty[ \\
+\hline
+\text{Signe de } f''(x) & - & 0 & +
+\end{array}
+$$
 
 La fonction **$f$ est concave sur $]0\,;1]$ et convexe sur $[1\,;+\infty[$**. Comme $f''$ change de signe en 1, le point $A(1\,;-1)$ est un point d’inflexion.
 
@@ -698,7 +704,6 @@ La variable `I` contient le terme de rang `n`. Cela vaut à l’initialisation c
 
 ```python
 from math import *
-
 def seuil():
     n = 0
     I = 2

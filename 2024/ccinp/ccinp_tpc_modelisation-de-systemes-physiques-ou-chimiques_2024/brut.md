@@ -4,21 +4,33 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
-## Présentation du sujet
-
-Épreuve de Modélisation de systèmes physiques ou chimiques du concours CCINP, filière TPC, session 2024 (TPC7MO, durée 4 h, calculatrices autorisées, bibliothèques Python numpy et matplotlib supposées chargées). Sujet de 16 pages : **trois parties indépendantes** et une annexe (rappels des commandes numpy/matplotlib), **59 questions**, titré « En voiture ! ».
-
-- **Partie I — Principe des capteurs pneumatiques (Q1–Q17)** : propagation des ondes acoustiques dans un tube souple (bilan de masse, équation d'Euler, distensibilité et compressibilité isentropique, équation de d'Alembert), puis traitement Python de données de comptage (algorithme 1) ;
-- **Partie II — Modélisation microscopique d'un embouteillage routier (Q18–Q37)** : modèle de poursuite $f(X) = V_{max}(1-e^{-(X-X_{min})/20})$, trafic stationnaire, schéma d'Euler (algorithme 2), puis équation de transport du ralentissement en milieu continu ;
-- **Partie III — Étude de la batterie d'une voiture électrique (Q38–Q59)** : électrochimie d'une cellule Li-ion NMC (demi-équations, capacité massique), cristallographie de LiNiO₂ (maille cfc), dispositif de charge à deux ALI, intégration numérique de la charge par la méthode des trapèzes et programme Python.
-
-**Limite de la source** : le fichier `sujet.txt` de la filière TPC ne contient que la page de garde (PDF scanné, non OCRisé) ; le texte intégral retenu est celui de la même épreuve côté PC (PC7MO 2024, épreuve identique — constaté sur la session 2019 où PCMS006 et TPCMO06 ont le même contenu page pour page). Les figures 1 à 13 sont des images sans texte : pour les questions qui s'y appuient (Q31, Q17), la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée dans la revue.
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Partie I — Principe des capteurs pneumatiques
 
-**I.1 — Propagation des ondes acoustiques dans un tube souple**
-
 ### Q1
+#### Solution
+Chaque passage de véhicule écrase le tube. Le caoutchouc subit des cycles de compression répétés qui le fatiguent (perte d'élasticité, fissuration). Une fuite ou une déformation permanente peut atténuer la surpression transmise au compteur et fausser le comptage. Le remplacement tous les quinze jours est donc **préventif**.
+
+**I.1 — Propagation des ondes acoustiques dans un tuyau souple**
+
+### Q2
+#### Solution
+À entropie constante, le développement au premier ordre autour de $P_0$ donne
+
+$$\mu_1=\mu(P_0+p_1)-\mu_0\simeq \left(\frac{\partial\mu}{\partial P}\right)_{S,0}p_1.$$
+
+Par définition, cette dérivée vaut $\mu_0\chi_S$, avec $\chi_S$ évalué au repos. À l'ordre 1, on obtient
+
+$$\boxed{\mu_1=\mu_0\chi_S p_1}\qquad (1)$$
+
+### Q3
+#### Solution
+À l'équilibre, $\left(\frac{\partial A}{\partial P}\right)_{S,0}=A_0 D_S$. En développant $A(P_0+p_1)$ à l'ordre 1 et en retranchant $A_0$, il vient
+
+$$\boxed{a_1=A_0 D_S p_1}\qquad (2)$$
+
+### Q4
 #### Solution
 La tranche d'air entre $x$ et $x+\mathrm{d}x$ a pour volume $A(x,t)\,\mathrm{d}x$, donc :
 
@@ -26,7 +38,7 @@ $$\mathrm{d}m(t) = \mu(x,t)\,A(x,t)\,\mathrm{d}x$$
 
 $$\mathrm{d}m(t+\mathrm{d}t) = \mu(x,t+\mathrm{d}t)\,A(x,t+\mathrm{d}t)\,\mathrm{d}x$$
 
-### Q2
+### Q5
 #### Solution
 Pendant $\mathrm{d}t$, le fluide entrant en $x$ (vitesse $v(x,t)$) apporte la masse contenue dans le volume $A(x,t)\,v(x,t)\,\mathrm{d}t$ :
 
@@ -36,332 +48,330 @@ De même, en $x+\mathrm{d}x$ :
 
 $$\delta m_s = \mu(x+\mathrm{d}x,t)\,v(x+\mathrm{d}x,t)\,A(x+\mathrm{d}x,t)\,\mathrm{d}t$$
 
-### Q3
+### Q6
 #### Solution
-Bilan de masse sur la tranche entre $t$ et $t+\mathrm{d}t$ : $\mathrm{d}m(t+\mathrm{d}t) - \mathrm{d}m(t) = \delta m_e - \delta m_s$. En divisant par $\mathrm{d}x\,\mathrm{d}t$ et à la limite $\mathrm{d}x \to 0$ :
+La paroi est étanche. Le bilan de masse sur la tranche entre $t$ et $t+\mathrm{d}t$ s'écrit
+
+$$\mathrm{d}m(t+\mathrm{d}t)-\mathrm{d}m(t)=\delta m_e-\delta m_s.$$
+
+Posons $g=\mu A$ et $J=\mu A v$. Au premier ordre en chacun des accroissements, les expressions de Q4 et Q5 donnent, après division par $\mathrm{d}x\,\mathrm{d}t$,
+
+$$
+\frac{g(x,t+\mathrm{d}t)-g(x,t)}{\mathrm{d}t}
+\simeq-\frac{J(x+\mathrm{d}x,t)-J(x,t)}{\mathrm{d}x}.
+$$
+
+En faisant tendre $\mathrm{d}t$ et $\mathrm{d}x$ vers zéro, on trouve
 
 $$\boxed{\frac{\partial}{\partial t}\bigl[\mu(x,t)A(x,t)\bigr] + \frac{\partial}{\partial x}\bigl[\mu(x,t)A(x,t)v(x,t)\bigr] = 0}$$
 
-### Q4
-#### Solution
-À l'ordre 1 : $\mu A = \mu_0 A_0 + \mu_0 a_1 + \mu_1 A_0$ et $\mu A v = \mu_0 A_0 v$ (les produits de petites perturbations avec $v$ sont d'ordre 2). L'équation de Q3 donne :
-
-$$A_0\frac{\partial \mu_1}{\partial t} + \mu_0\frac{\partial a_1}{\partial t} + \mu_0 A_0\frac{\partial v}{\partial x} = 0$$
-
-soit, après division par $\mu_0 A_0$, la relation (1) :
-
-$$\boxed{\frac{1}{\mu_0}\frac{\partial \mu_1}{\partial t} + \frac{1}{A_0}\frac{\partial a_1}{\partial t} + \frac{\partial v}{\partial x} = 0 \quad (1)}$$
-
-### Q5
-#### Solution
-Équation d'Euler pour un fluide parfait, sans pesanteur, en écoulement unidirectionnel selon $x$ :
-
-$$\mu\left(\frac{\partial v}{\partial t} + v\frac{\partial v}{\partial x}\right) = -\frac{\partial P}{\partial x}$$
-
-La dérivée particulaire $\frac{Dv}{Dt} = \frac{\partial v}{\partial t} + v\frac{\partial v}{\partial x}$ comporte le **terme local** $\frac{\partial v}{\partial t}$ (variation temporelle en un point fixe) et le **terme convectif** $v\frac{\partial v}{\partial x}$ (variation spatiale le long de la trajectoire).
-
-### Q6
-#### Solution
-À l'ordre 1 ($P = P_0 + p_1$, $v$ petit, $\mu \simeq \mu_0$) : le terme convectif $v\partial v/\partial x$ est d'ordre 2, $\partial P_0/\partial x = 0$, d'où la relation (2) :
-
-$$\boxed{\mu_0\frac{\partial v}{\partial t} = -\frac{\partial p_1}{\partial x} \quad (2)}$$
-
 ### Q7
 #### Solution
-Par définition $D = \frac{1}{A}\left(\frac{\partial A}{\partial P}\right)_S$, constante. Donc $\partial A = A\,D\,\partial P$ ; à l'ordre 1, avec $A = A_0 + a_1$ et $P = P_0 + p_1$ :
+À l'ordre 1 : $\mu A = \mu_0 A_0 + \mu_0 a_1 + \mu_1 A_0$ et $\mu A v = \mu_0 A_0 v$ (les produits de petites perturbations avec $v$ sont d'ordre 2). L'équation de Q6 donne :
 
-$$\boxed{a_1 = A_0\,D\,p_1 \quad (3)}$$
-
-$a_1$ est bien proportionnel à $p_1$.
+$$\boxed{A_0\frac{\partial \mu_1}{\partial t} + \mu_0\frac{\partial a_1}{\partial t} + \mu_0 A_0\frac{\partial v}{\partial x} = 0}\qquad (3)$$
 
 ### Q8
 #### Solution
-Par définition $\chi_s = \frac{1}{\mu}\left(\frac{\partial \mu}{\partial P}\right)_S$, constante. À l'ordre 1, avec $\mu = \mu_0 + \mu_1$ :
+Les coefficients au repos sont constants. D'après (1) et (2),
 
-$$\boxed{\mu_1 = \mu_0\,\chi_s\,p_1 \quad (4)}$$
+$$
+\begin{aligned}
+\frac{1}{\mu_0}\frac{\partial\mu_1}{\partial t}&=\chi_S\frac{\partial p_1}{\partial t},\\
+\frac{1}{A_0}\frac{\partial a_1}{\partial t}&=D_S\frac{\partial p_1}{\partial t}.
+\end{aligned}
+$$
 
-$\mu_1$ est bien proportionnel à $p_1$.
+En reportant dans (3) divisée par $\mu_0 A_0$, on obtient
+
+$$\boxed{(\chi_S+D_S)\frac{\partial p_1}{\partial t}+\frac{\partial v}{\partial x}=0}\qquad (4)$$
 
 ### Q9
 #### Solution
-En reportant (3) et (4) dans (1) : $\frac{1}{A_0}\frac{\partial a_1}{\partial t} = D\frac{\partial p_1}{\partial t}$ et $\frac{1}{\mu_0}\frac{\partial \mu_1}{\partial t} = \chi_s\frac{\partial p_1}{\partial t}$, d'où la relation (5) :
+En dérivant (4) par rapport à $t$ et l'équation du mouvement (5) par rapport à $x$, on obtient pour des champs suffisamment réguliers
 
-$$\boxed{(\chi_s + D)\frac{\partial p_1}{\partial t} + \frac{\partial v}{\partial x} = 0 \quad (5)}$$
+$$
+\begin{aligned}
+\frac{\partial^2 v}{\partial t\,\partial x}&=-(\chi_S+D_S)\frac{\partial^2 p_1}{\partial t^2},\\
+\frac{\partial^2 v}{\partial x\,\partial t}&=-\frac{1}{\mu_0}\frac{\partial^2 p_1}{\partial x^2}.
+\end{aligned}
+$$
+
+Les dérivées mixtes sont égales. Il vient l'**équation de d'Alembert**
+
+$$\boxed{\frac{\partial^2 p_1}{\partial x^2}=\frac{1}{c^2}\frac{\partial^2 p_1}{\partial t^2}}\qquad (6)$$
+
+avec $\frac{1}{c^2}=\mu_0(\chi_S+D_S)$, d'où
+
+$$\boxed{c=\frac{1}{\sqrt{\mu_0(\chi_S+D_S)}}}$$
 
 ### Q10
 #### Solution
-En dérivant (5) par rapport à $t$ et en utilisant (2) dérivée par rapport à $x$ ($\frac{\partial^2 v}{\partial x\partial t} = -\frac{1}{\mu_0}\frac{\partial^2 p_1}{\partial x^2}$) :
+Les coefficients $\chi_S$ et $D_S$ s'expriment tous deux en $\mathrm{Pa^{-1}}$. Comme $\mathrm{Pa}=\mathrm{kg\cdot m^{-1}\cdot s^{-2}}$, on a
 
-$$(\chi_s+D)\frac{\partial^2 p_1}{\partial t^2} = \frac{1}{\mu_0}\frac{\partial^2 p_1}{\partial x^2}$$
+$$[\mu_0(\chi_S+D_S)] = \mathrm{kg\cdot m^{-3}\cdot Pa^{-1}} = \mathrm{s^2\cdot m^{-2}}.$$
 
-soit l'équation de d'Alembert :
+Ainsi $[c]=\mathrm{m\cdot s^{-1}}$, ce qui correspond bien à une vitesse. Numériquement, en unités SI,
 
-$$\boxed{\frac{\partial^2 p_1}{\partial t^2} = c^2\,\frac{\partial^2 p_1}{\partial x^2}}$$
+$$
+c=\frac{1}{\sqrt{1{,}2\times(6{,}9+5{,}0)\times10^{-6}}}
+\approx \boxed{265\ \mathrm{m\cdot s^{-1}}}.
+$$
 
-$$\boxed{c = \frac{1}{\sqrt{\mu_0(\chi_s+D)}}}$$
-
-Vérification de l'unité : $[\mu_0][\chi_s] = \mathrm{kg\cdot m^{-3}\cdot Pa^{-1}} = \mathrm{kg\cdot m^{-3}\cdot m\cdot s^2\cdot kg^{-1}} = \mathrm{s^2\cdot m^{-2}}$, donc $[c] = \mathrm{m\cdot s^{-1}}$. ✓
-
-### Q11
-#### Solution
-$$c = \frac{1}{\sqrt{1{,}3 \times (6{,}6+5{,}1)\times 10^{-6}}} = \frac{1}{\sqrt{1{,}521\times 10^{-5}}} = \frac{1}{3{,}90\times 10^{-3}}$$
-
-$$\boxed{c \approx 2{,}6\times 10^{2}\ \mathrm{m\cdot s^{-1}} \; (256\ \mathrm{m/s})}$$
-
-La célérité est inférieure à celle du son dans l'air libre ($\approx 340$ m/s) : la souplesse du tube (distensibilité $D$) augmente la compressibilité effective du milieu.
+Dans l'air libre, seule la compressibilité de l'air intervient. Avec les mêmes données, $c_{\mathrm{air}}=1/\sqrt{\mu_0\chi_S}\approx348\ \mathrm{m\cdot s^{-1}}$, proche de la valeur usuelle de $340\ \mathrm{m\cdot s^{-1}}$. La souplesse du tube augmente la compressibilité effective du milieu et **diminue la célérité**.
 
 **I.2 — Traitement des données numériques**
 
+### Q11
+#### Solution
+Le cinquième jour est la ligne d'indice 4 et le créneau 13 h–14 h est la colonne d'indice 13 (les tableaux Python sont indicés à partir de 0). Dans la console, on saisit
+
+```python
+mesures[4, 13]
+```
+
 ### Q12
 #### Solution
-Chaque passage de véhicule écrase le tube : le caoutchouc subit des cycles de compression répétés qui le fatiguent (perte d'élasticité, fissuration). Avec 24 créneaux horaires par jour et plusieurs centaines de véhicules par heure aux pics (tableau `mesures`), 15 jours représentent 360 heures de comptage, soit de l'ordre de $5\times 10^4$ écrasements cumulés ; au-delà, la surpression transmise au compteur n'est plus fidèle et le comptage devient défectueux. D'où la recommandation de changer le tube après 15 jours d'utilisation.
+Chaque ligne représente une journée de comptage. La ligne 5 donne le nombre de lignes du tableau.
+
+```python
+Nbj = len(mesures)
+```
 
 ### Q13
 #### Solution
-Chaque ligne du tableau représente 24 heures de comptage : 10 lignes correspondent à
+La longueur de la première ligne donne le nombre d'heures par jour, ici 24 (ligne 6).
 
-$$\boxed{10\ \text{jours d'enregistrement}}$$
+```python
+Nbh = len(mesures[0])
+```
 
 ### Q14
 #### Solution
-Le cinquième jour est la ligne d'indice 4 et le créneau 13 h–14 h est la colonne d'indice 13 (les tableaux Python sont indicés à partir de 0) :
+À la ligne 9, `j` doit parcourir les indices de 0 à `Nbj - 1`.
 
 ```python
-print(mesures[4][13])
+for j in range(Nbj):
 ```
 
 ### Q15
 #### Solution
-```python
-for i in range(10):
-    print('nombre de véhicules détectés le', i, 'ème jour :', np.sum(mesures[i]))
-```
+À la ligne 10, on ajoute à `Vpj` la somme des comptages de la ligne `j`.
 
-Instruction 2.1 : `range(10)` (ou `range(len(mesures))`) ; instruction 2.2 : `np.sum(mesures[i])`.
+```python
+Vpj.append(sum(mesures[j, :]))
+```
 
 ### Q16
 #### Solution
+Aux lignes 12 et 13, on compare le comptage courant au premier élément du triplet.
+
 ```python
-max = 0
-for i in range(10):
-    for j in range(24):
-        if mesures[i][j] > max:
-            max = mesures[i][j]
-            jour, heure = i+1, j
-print('le pic vaut', max, 'véhicules/heure')
-print('pic atteint le', jour, 'ème jour entre', heure, 'et', heure+1, 'heures')
+if mesures[j, h] > Max[0]:
+    Max = (mesures[j, h], j, h)
 ```
 
-Instructions 3 : 3.1 `range(10)`, 3.2 `range(24)`, 3.3 `mesures[i][j] > max`, 3.4 `mesures[i][j]`, 3.5 `i+1, j`, 3.6 `jour`, 3.7 `heure`, 3.8 `heure+1`.
+On stocke les indices du tableau. Le jour a pour rang `j + 1` et le créneau va de $h$ à $h+1$ heures. Le test strict conserve la première occurrence du maximum en cas d'égalité.
 
 ### Q17
 #### Solution
-Figure 4 : diagramme à bâtons du premier jour. Instructions 4 :
+On prend `jour` égal à l'indice de ligne, comme en Q16. La ligne 18 sélectionne les 24 comptages de cette journée.
 
 ```python
-heure = [k for k in range(1,25)]
-plt.bar(heure, mesures[0])          # 4.1 : bar ; 4.2 : mesures[0]
-plt.grid()                          # 4.3
-plt.xlabel('Heures')                # 4.4
-plt.ylabel('Nombre de véhicules')   # 4.5
-plt.title('Véhicules détectés par heure le premier jour')  # 4.6
+plt.bar(heure, mesures[jour, :])
 ```
 
-- 4.1 : `bar` (diagramme à bâtons) ;
-- 4.2 : `mesures[0]` (premier jour, 24 valeurs, heures 1 à 24) ;
-- 4.3 : `grid()` ;
-- 4.4 : `xlabel(...)` ;
-- 4.5 : `ylabel(...)` ;
-- 4.6 : `title(...)`.
+### Q18
+#### Solution
+À la ligne 27, la première journée correspond à l'indice 0.
+
+```python
+trace(mesures, 0)
+```
 
 ## Partie II — Modélisation microscopique d'un embouteillage routier
 
 **II.1 — Description du modèle**
 
-### Q18
-#### Solution
-Pour $X \ge X_{min} = 7$ m : $f(X) = 30\,(1 - e^{-(X-7)/20})$ ; pour $X \le 7$ m : $f(X) = 0$. Allure :
-
-```text
-f (m/s)
- 30 | - - - - - - - - - - - - -  asymptote Vmax = 30
-    |              _______-----...
-    |        ___--
-    |     _-
-  0 |____|______________________ X (m)
-         7
-```
-
-$f$ est nulle sur $[0, X_{min}]$, strictement croissante et concave sur $[X_{min}, +\infty[$, avec $f(X_{min}) = 0$ et $f(X) \to V_{max}$ quand $X \to +\infty$. **C'est conforme au modèle** : vitesse nulle en dessous de la distance de sécurité $X_{min}$, puis croissance progressive vers la vitesse maximale autorisée, atteinte seulement asymptotiquement.
-
 ### Q19
 #### Solution
-En trafic stationnaire, $\dot{x}_n = V$ pour tout $n$, donc $f(X_n) = V$ pour tout $n$ : comme $f$ est strictement croissante (bijection de $[X_{min},+\infty[$ sur $[0, V_{max}[$), tous les $X_n$ sont égaux à la même valeur $X$ : **la distance intervéhiculaire est constante**.
+La fonction $f$ est sans dimension. Elle est nulle jusqu'à $d_{\min}=7\ \mathrm{m}$ inclus. Au-delà, l'exponentielle décroît de 1 vers 0. On a donc
 
-L'inverse de $f$ donne $X = X_{min} - 20\ln\!\left(1 - \frac{V}{V_{max}}\right)$ : **$X$ augmente quand $V$ augmente**. On a $V < V_{max}$ strictement (car $f(X) < V_{max}$ pour $X$ fini) : **$V$ ne peut pas dépasser $V_{max}$**.
+$$\boxed{f(0)=f(d_{\min})=0}$$
+
+$$\boxed{\lim_{d\to+\infty} f(d)=1}$$
+
+Pour $d>d_{\min}$, la pente $f'(d)=\exp(-(d-d_{\min})/d_0)/d_0$ est positive et décroissante. La courbe monte en restant concave et s'approche de l'asymptote horizontale $f=1$ par valeurs inférieures.
+
+```text
+f(d)
+  1 | - - - - - - - - - - - - - - - - -
+    |                         _________
+    |                  ______/
+    |             ____/
+    |          __/
+    |        _/
+  0 |_______/__________________________ d (m)
+    0       7
+```
 
 ### Q20
 #### Solution
-Si $X \le X_{min}$, alors $f(X) = 0$ : la vitesse de chaque véhicule est nulle. Le trafic est **bloqué** (embouteillage, « bouchon »).
+$v_{\max}=30\ \mathrm{m\cdot s^{-1}}$ est la vitesse limite du modèle en circulation libre, lorsque le véhicule précédent est très loin. La distance $d_{\min}$ est le seuil en dessous duquel le conducteur reste à l'arrêt. Pour $d\leq d_{\min}$, la vitesse est nulle et le trafic est **bloqué**.
+
+**Trafic stationnaire**
 
 ### Q21
 #### Solution
-$V = f(d)$ avec $V = 20$ m/s :
+En trafic stationnaire, les deux véhicules roulent à la même vitesse $v$. Pour chaque suiveur,
 
-$$20 = 30\left(1 - e^{-(d-7)/20}\right)$$
+$$\dot d_n(t)=v_{n-1}(t)-v_n(t)=0.$$
 
-$$e^{-(d-7)/20} = \frac{1}{3}$$
-
-$$\boxed{d = 7 + 20\ln 3 \approx 29\ \mathrm{m}}$$
+Chaque distance est donc **constante dans le temps**. Comme $v>0$ et que $f$ est strictement croissante au-delà de $d_{\min}$, la relation $f(d_n)=v/v_{\max}$ impose aussi la même distance $d$ à tous les suiveurs.
 
 ### Q22
 #### Solution
-La distance de sécurité conseillée vaut deux secondes de trajet à 20 m/s, soit $2 \times 20 = 40$ m. La distance du modèle ($d \approx 29$ m, soit environ 1,45 s à 20 m/s) est **inférieure** à 40 m : le modèle de poursuite est plus « serré » que la règle des deux secondes ; la règle du code de la route apporte une marge de sécurité supplémentaire.
+Puisque $0<v<v_{\max}$, la distance est supérieure à $d_{\min}$. La loi $v=v_{\max}f(d)$ donne
 
-**II.2 — Résolution numérique : étude de l'effet d'un ralentissement**
+$$\exp\!\left(-\frac{d-d_{\min}}{d_0}\right)=1-\frac{v}{v_{\max}}>0.$$
+
+En prenant le logarithme et en isolant $d$, on obtient
+
+$$\boxed{d=d_{\min}-d_0\ln\!\left(1-\frac{v}{v_{\max}}\right)}.$$
+
+Pour $v=20\ \mathrm{m\cdot s^{-1}}$, l'argument du logarithme vaut $1-20/30=1/3$. Ainsi,
+
+$$\boxed{d = (7 + 20\ln 3)\ \mathrm{m} \approx 29\ \mathrm{m}}$$
 
 ### Q23
 #### Solution
-La première sous-liste de `resultat` regroupe les $M$ positions du véhicule de tête :
+La distance imposée par la règle des deux secondes à $20\ \mathrm{m\cdot s^{-1}}$ vaut $2\times20=40\ \mathrm{m}$. Or $d\approx29\ \mathrm{m}$, soit un intervalle de temps de $1{,}45\ \mathrm{s}$ seulement. **Les paramètres du modèle sont incompatibles avec cette règle** dans le régime étudié.
 
-```python
-M = len(resultat[0])
-```
+**II.2 — Résolution numérique : étude de l'effet d'un ralentissement**
 
 ### Q24
 #### Solution
-Matrice $L$ de taille $N \times M$ initialisée à 0 :
+Les lignes 5 à 9 calculent le facteur $f(d)$ de la loi de vitesse.
+
+```python
+def f(d, dmin=7.0, d0=20):
+    if d <= dmin:
+        return 0
+    else:
+        return 1 - np.exp(-(d - dmin) / d0)
+```
+
+### Q25
+#### Solution
+Le tableau `positions` contient une valeur par date. La ligne 13 donne donc
+
+```python
+M = len(positions)
+```
+
+Ici, $M=21$.
+
+### Q26
+#### Solution
+La ligne 14 crée la matrice nulle de $N$ lignes et $M$ colonnes.
 
 ```python
 L = np.zeros((N, M))
 ```
 
-### Q25
-#### Solution
-À $t = 0$, le véhicule $n$ est en $x_n(0) = -n\,d$ :
-
-```python
-for n in range(N):
-    L[n,0] = -d*n
-```
-
-Instructions 5.3 : `range(N)` ; 5.4 : `L[n,0]`.
-
-### Q26
-#### Solution
-La première ligne de $L$ reçoit les positions successives du véhicule de tête :
-
-```python
-L[0,:] = resultat[0]
-```
-
 ### Q27
 #### Solution
-```python
-def f(X):
-    if X > Xmin:
-        return Vmax*(1 - np.exp(-(X-Xmin)/20))
-    else:
-        return 0
-```
-
-Instructions 6.1 : `X > Xmin` ; 6.2 : `Vmax*(1-np.exp(-(X-Xmin)/20))` ; 6.3 : `return 0`.
+La ligne 15, `L[0, :] = positions`, copie dans la première ligne de $L$ les positions successives du véhicule de tête. Ainsi `L[0, m]` contient $x_0^m$ à chaque date $t_m$.
 
 ### Q28
 #### Solution
-Schéma d'Euler explicite sur la relation (6) $\dot{x}_n(t) = f(x_{n-1}(t) - x_n(t))$ :
+À $t=0$, le véhicule $n$ est en $x_n(0)=-n\,d$. La boucle de la ligne 16 parcourt déjà les suiveurs, d'où, à la ligne 17,
 
-$$\boxed{x_n^{m+1} = x_n^{m} + (t_{m+1}-t_m)\, f\!\left(x_{n-1}^{m} - x_n^{m}\right)}$$
+```python
+L[n, 0] = -n * d
+```
 
 ### Q29
 #### Solution
-La seconde sous-liste de `resultat` contient les instants correspondants :
+Pour un suiveur, le schéma d'Euler explicite, de pas $\Delta t$ noté `Dt` dans le code, s'écrit
 
-```python
-T = resultat[1]
-```
+$$\frac{x_n^{m+1}-x_n^m}{\Delta t}=v_{\max} f\!\left(x_{n-1}^m-x_n^m\right).$$
+
+En isolant la position suivante, on trouve
+
+$$\boxed{x_n^{m+1}=x_n^m+\Delta t\,v_{\max} f\!\left(x_{n-1}^m-x_n^m\right)}.$$
 
 ### Q30
 #### Solution
-```python
-for m in range(1, M):
-    for n in range(1, N):
-        L[n,m] = L[n,m-1] + (T[m]-T[m-1])*f(L[n-1,m-1]-L[n,m-1])
-```
+L'indice `m + 1` ne doit pas dépasser `M - 1`. À la ligne 24, `m` va donc de 0 à `M - 2` inclus.
 
-(la position du véhicule 0 est déjà remplie ; on itère sur les instants $m \ge 1$ et les véhicules $n \ge 1$). Instructions 7.2 : `1, M` ; 7.3 : `1, N` ; 7.4 : `L[n,m] = L[n,m-1] + (T[m]-T[m-1])*f(L[n-1,m-1]-L[n,m-1])`.
+```python
+for m in range(M - 1):
+```
 
 ### Q31
 #### Solution
-Sur la figure 7 (image non OCRisée ; méthode donnée ici), le front de ralentissement — zone où $X$ varie fortement — **remonte la file vers les $x$ décroissants** (depuis le véhicule de tête vers les derniers véhicules de la file). La vitesse de propagation se mesure à la pente du front dans le plan $(x,t)$ (distance parcourue par le front entre deux instants). Valeur déductible du modèle (Q35) : $c = d\,f'(d) \approx 14$ m/s $\approx 50$ km/h. La limite de lecture sur la figure est signalée dans la revue.
+La trajectoire du véhicule 0 est imposée. La ligne 25 parcourt les véhicules d'indices 1 à `N - 1`.
 
-**II.3 — Étude de la propagation d'un ralentissement**
+```python
+for n in range(1, N):
+```
 
 ### Q32
 #### Solution
-Par définition $\dot{y}_n(t) = \dot{x}_n(t) - V$ et $V = f(d)$ (état uniforme), donc d'après (6) :
-
-$$\boxed{\dot{y}_n(t) = f(X_n(t)) - f(d)}$$
+La ligne 26, `d = L[n - 1, m] - L[n, m]`, calcule la distance intervéhiculaire $d_n(t_m)=x_{n-1}^m-x_n^m$ entre le véhicule $n$ et celui qui le précède, à la date $t_m$.
 
 ### Q33
 #### Solution
-Développement limité de (7) à l'ordre 1 en $X_n$ autour de $d$ : $f(X_n) \simeq f(d) + f'(d)(X_n - d)$, d'où la relation (8) :
+On ajoute à la position actuelle le déplacement sur un pas de temps. La ligne 27 devient
 
-$$\boxed{\dot{y}_n(t) = f'(d)\,(X_n(t) - d) \quad (8)}$$
+```python
+L[n, m + 1] = L[n, m] + Dt * vmax * f(d)
+```
 
 ### Q34
 #### Solution
-$\dot{X}_n = \dot{x}_{n-1} - \dot{x}_n = (V + \dot{y}_{n-1}) - (V + \dot{y}_n) = \dot{y}_{n-1} - \dot{y}_n$. Avec (8) appliqué à $n-1$ et à $n$ :
+La voiture de tête avance de 20 m par seconde jusqu'à $t=4\ \mathrm{s}$, puis de 10 m en une seconde et de 5 m par seconde jusqu'à $t=9\ \mathrm{s}$. Elle retrouve alors sa vitesse initiale. Le ralentissement s'étend donc **de 4 à 9 s**.
 
-$$\boxed{\dot{X}_n(t) = f'(d)\,\bigl(X_{n-1}(t) - X_n(t)\bigr)}$$
+Sur la figure 7, le début de la baisse de pente se décale vers les véhicules suivants et vers des positions plus petites. En tête, il se situe à $t=4\ \mathrm{s}$ et $x=80\ \mathrm{m}$. Pour le dernier véhicule, on le lit vers $t=15\ \mathrm{s}$ et $x\simeq 40\ \mathrm{m}$.
 
-### Q35
-#### Solution
-En posant $x = x_n = -n d$, on a $X_{n-1}(t) = X(x+d, t)$. Développement limité à l'ordre 1 en espace : $X(x+d,t) \simeq X(x,t) + d\,\frac{\partial X}{\partial x}$. Avec Q34, $\frac{\partial X}{\partial t} = f'(d)\,d\,\frac{\partial X}{\partial x}$, soit l'équation de transport (9) :
+La vitesse moyenne du front de ralentissement dans le référentiel de la route est de l'ordre de
 
-$$\boxed{\frac{\partial X}{\partial t} - c\,\frac{\partial X}{\partial x} = 0 \quad (9)}$$
+$$v_{\mathrm{front}}\simeq\frac{40-80}{15-4}\ \mathrm{m\cdot s^{-1}}\simeq -4\ \mathrm{m\cdot s^{-1}}.$$
 
-$$\boxed{c = d\,f'(d)}$$
-
-### Q36
-#### Solution
-L'équation (9) n'est **pas réversible en temps** : le changement $t \to -t$ change le signe de $\frac{\partial X}{\partial t}$ et transforme l'équation en $\frac{\partial X}{\partial t} + c\frac{\partial X}{\partial x} = 0$. Elle n'est **pas réversible en $x$** non plus : $x \to -x$ change le signe de $\frac{\partial X}{\partial x}$. C'est une équation de transport **unidirectionnelle**.
-
-### Q37
-#### Solution
-Vérification directe : pour $X(x,t) = X_0(x+ct)$, $\frac{\partial X}{\partial t} = c\,X_0'(x+ct)$ et $\frac{\partial X}{\partial x} = X_0'(x+ct)$, donc $\frac{\partial X}{\partial t} - c\frac{\partial X}{\partial x} = 0$. ✓
-
-C'est une **onde progressive** (profil $X_0$ translaté sans déformation) se propageant vers les **$x$ décroissants** à la vitesse $c$. Interprétation physique : $c = d\,f'(d)$ est la **célérité de remontée du ralentissement vers l'amont** du trafic (produit de la distance intervéhiculaire par la pente de la loi de poursuite). C'est conforme à la figure 7 (front qui remonte la file), figure en image non lue directement.
+Le ralentissement remonte donc la file **vers les $x$ décroissants**, à environ **4 m/s**.
 
 ## Partie III — Étude de la batterie d'une voiture électrique
 
-**III.1 — Étude d'une cellule électrochimique d'une batterie de type lithium ion**
+**III.1 — Étude d'une cellule électrochimique d'une batterie lithium-ion**
 
-### Q38
+### Q35
 #### Solution
-$Z = 3$ : le lithium appartient à la **2ᵉ ligne (période 2)** et à la **1ʳᵉ colonne** de la classification périodique (groupe 1, métaux alcalins).
+Avec $Z = 3$, le lithium a pour configuration $1s^2 2s^1$. Il appartient à la **2ᵉ ligne (période 2)** et à la **1ʳᵉ colonne** de la classification périodique (groupe 1, métaux alcalins).
 
-### Q39
+### Q36
 #### Solution
 Li : $1s^2 2s^1$. En perdant son électron de valence, il forme Li⁺ : $1s^2$, configuration à couche saturée (duet) identique à celle du gaz noble hélium : structure très stable, d'où l'ion Li⁺ le plus stable.
 
-### Q40
+### Q37
 #### Solution
-Réduction des ions lithium :
+Le lithium est un **très fort réducteur**. Le potentiel standard du couple $\mathrm{Li^+/Li}$ est très négatif, ce qui permet d'obtenir une tension élevée en l'associant à un couple de potentiel plus élevé. Sa faible masse molaire favorise aussi une grande capacité massique.
 
-$$\mathrm{Li^+ + e^- \rightarrow Li}$$
+**Charge de la batterie**
 
-Insertion dans le graphite :
-
-$$\mathrm{Li + C_6 \rightarrow LiC_6}$$
-
-### Q41
+### Q38
 #### Solution
-En combinant : la demi-équation à l'électrode carbonée (décharge) est
+La réduction d'un ion lithium en atome de lithium s'écrit
+
+$$\boxed{\mathrm{Li^+ + e^- \rightarrow Li}}$$
+
+### Q39
+#### Solution
+En ajoutant $\mathrm{Li + C_6 \rightarrow LiC_6}$ à la demi-équation de Q38, on élimine l'atome de lithium intermédiaire. Au graphite, cathode pendant la charge, on obtient
 
 $$\boxed{\mathrm{Li^+ + e^- + C_6 \rightarrow LiC_6}}$$
 
-### Q42
+### Q40
 #### Solution
 Dans LiNiO₂ : Li à +I, O à −II, donc $1 + x_{\mathrm{Ni}} + 2(-2) = 0$ :
 
@@ -371,120 +381,147 @@ Dans NiO₂ : $x_{\mathrm{Ni}} + 2(-2) = 0$ :
 
 $$\boxed{x_{\mathrm{Ni}}(\mathrm{NiO_2}) = +\mathrm{IV}}$$
 
-Désinsertion du lithium (oxydation du nickel) à l'électrode LiNiO₂ :
+Le nickel s'oxyde lors de la désinsertion du lithium. À l'anode pendant la charge, on a
 
 $$\boxed{\mathrm{LiNiO_2 \rightarrow NiO_2 + Li^+ + e^-}}$$
 
+### Q41
+#### Solution
+L'ion lithium et l'électron s'éliminent lorsqu'on ajoute les deux demi-équations. Le bilan de la **charge** est
+
+$$\boxed{\mathrm{LiNiO_2+C_6\rightarrow NiO_2+LiC_6}}.$$
+
+En décharge, la réaction se déroule dans le sens inverse.
+
+### Q42
+#### Solution
+Une mole de LiNiO₂ échange une mole d'électrons. Pour une masse $m$, la charge maximale en coulombs vaut $Q=F\,m/M$. Par gramme, on obtient
+
+$$\frac{F}{M}=\frac{96\times10^3}{98}\ \mathrm{C\cdot g^{-1}}\simeq 980\ \mathrm{C\cdot g^{-1}}.$$
+
+Comme $1\ \mathrm{A\cdot h}=3\,600\ \mathrm{C}$, la capacité massique en $\mathrm{A\cdot h\cdot g^{-1}}$ vaut
+
+$$\boxed{q_m=\frac{F}{3\,600\,M}\simeq 0{,}272\ \mathrm{A\cdot h\cdot g^{-1}}}.$$
+
 ### Q43
 #### Solution
-En décharge : à l'électrode de graphite (anode) $\mathrm{LiC_6 \rightarrow C_6 + Li^+ + e^-}$ ; à l'électrode LiNiO₂ (cathode) $\mathrm{NiO_2 + Li^+ + e^- \rightarrow LiNiO_2}$. Bilan :
+La relation $Q_{\max}=q_m m$ donne, en conservant la valeur non arrondie de $q_m$,
 
-$$\boxed{\mathrm{LiC_6 + NiO_2 \rightarrow C_6 + LiNiO_2}}$$
+$$
+\begin{aligned}
+m&=\frac{Q_{\max}}{q_m}\\
+&=\frac{3{,}9\times3\,600\times98}{96\times10^3}\ \mathrm{g}\\
+&\simeq\boxed{14{,}3\ \mathrm{g}\ \text{de }\mathrm{LiNiO_2}}.
+\end{aligned}
+$$
 
 ### Q44
 #### Solution
-Une mole de LiNiO₂ libère une mole d'électrons ($z = 1$) : pour une masse $m$, $Q = F\,\frac{m}{M}$. Par gramme :
+Les 46 cellules en parallèle d'un module ont la même tension de $3{,}7\ \mathrm{V}$. Les 96 modules sont en série, leurs forces électromotrices s'ajoutent.
 
-$$q = \frac{F}{M} = \frac{96\,500}{98} \approx 985\ \mathrm{C\cdot g^{-1}}$$
+$$\boxed{U_{\mathrm{bat}}=96\times3{,}7\ \mathrm{V}=355{,}2\ \mathrm{V}}$$
 
-$$\boxed{q = \frac{985}{3600} \approx 0{,}27\ \mathrm{A\cdot h\cdot g^{-1}} \; (\approx 273\ \mathrm{mA\cdot h\cdot g^{-1}})}$$
+**Structure cristalline de l'électrode de LiNiO₂**
 
 ### Q45
 #### Solution
-Les 196 modules sont en série : les f.é.m. s'ajoutent. Les 46 cellules en parallèle d'un module ne changent pas la tension (elles augmentent la capacité et le courant maximal). Donc :
+Les ions $\mathrm{O^{2-}}$ occupent les **sommets et les centres des faces** de la maille cubique à faces centrées.
 
-$$\boxed{U_{bat} = 196 \times 3{,}7 = 725{,}2\ \mathrm{V} \approx 7{,}3\times 10^{2}\ \mathrm{V}}$$
-
-**Étude cristalline de l'électrode LiNiO₂**
+- Les sites **octaédriques** se situent au centre de la maille et aux milieux des douze arêtes.
+- Les sites **tétraédriques** sont les centres des huit petits cubes de côté $a/2$ obtenus en coupant la maille en deux dans les trois directions.
 
 ### Q46
 #### Solution
-Les ions O²⁻ occupent les **nœuds et les centres des faces** de la maille cubique (positions 4a d'une maille cfc). Les **sites octaédriques** sont le **centre de la maille** et les **milieux des arêtes** (positions 4b) ; les **sites tétraédriques** sont les 8 positions de coordonnées $(\pm\frac14, \pm\frac14, \pm\frac14)$ (positions 8c).
+Un sommet est partagé par huit mailles et une face par deux. La population en ions oxyde vaut donc
+
+$$N_{\mathrm{O^{2-}}} = 8\times\frac18 + 6\times\frac12 = \boxed{4}.$$
 
 ### Q47
 #### Solution
-$$N_{\mathrm{O^{2-}}} = 8\times\frac18 + 6\times\frac12 = 1 + 3$$
+Une unité de formule LiNiO₂ contient deux ions oxyde. Avec quatre ions oxyde, la maille contient donc deux unités de formule, soit **deux ions nickel et deux ions lithium**.
 
-$$\boxed{N_{\mathrm{O^{2-}}} = 4 \text{ ions par maille}}$$
+La mention $\mathrm{Ni^+}$ du sujet est incompatible avec l'électroneutralité de LiNiO₂. Avec $\mathrm{Li^+}$ et $\mathrm{O^{2-}}$, le nickel est au degré $+\mathrm{III}$, comme en Q40.
+
+Il y a $1+12/4=4$ sites octaédriques par maille, car chaque arête est commune à quatre mailles. Les huit sites tétraédriques sont intérieurs à la maille. Les taux d'occupation sont donc
+
+$$
+\begin{aligned}
+\text{Nickel en sites octaédriques}&:\ \frac{2}{4}=\boxed{50\,\%},\\
+\text{Lithium en sites tétraédriques}&:\ \frac{2}{8}=\boxed{25\,\%}.
+\end{aligned}
+$$
 
 ### Q48
 #### Solution
-La maille contient $Z = 4$ formules LiNiO₂ (4 O²⁻), donc 4 Ni et 4 Li⁺ par maille, en proportion égale 1:1.
-
-- Ions Ni dans les sites octaédriques : $\frac{4}{4}$ :
-
-$$\boxed{\text{taux d'occupation des sites octaédriques} = 100\ \%}$$
-
-- Ions Li⁺ dans les sites tétraédriques : $\frac{4}{8}$ :
-
-$$\boxed{\text{taux d'occupation des sites tétraédriques} = 50\ \%}$$
-
-### Q49
-#### Solution
-Dans l'hypothèse de tangence cation–anion, la distance centre du site octaédrique–anion vaut $\frac{a}{2}$ le long d'une arête :
+Dans l'hypothèse de tangence cation–anion, la distance entre le centre du site octaédrique et celui de l'anion voisin vaut $\frac{a}{2}$ le long d'une arête. On a donc
 
 $$\frac{a}{2} = r(\mathrm{Ni}) + r(\mathrm{O^{2-}})$$
 
-$$\boxed{a = 2\,(64 + 140)\ \mathrm{pm} = 408\ \mathrm{pm} = 4{,}08\ \text{\AA}}$$
+$$\boxed{a = 2\,(64{,}0 + 140)\ \mathrm{pm} = 408\ \mathrm{pm}}$$
+
+### Q49
+#### Solution
+La distance du centre d'un site tétraédrique au sommet le plus proche vaut la moitié de la diagonale d'un petit cube de côté $a/2$, soit $a\sqrt{3}/4$. Le plus gros cation insérable sans déformer la maille est tangent aux quatre anions voisins, donc
+
+$$\frac{a\sqrt{3}}{4}=r_{\max}+R.$$
+
+On en déduit
+
+$$\boxed{r_{\max}=\frac{a\sqrt{3}}{4}-R}\simeq 36{,}7\ \mathrm{pm}.$$
+
+Or $r(\mathrm{Li^+})=60{,}0\ \mathrm{pm}>r_{\max}$. **Le cristal est déformé** par la présence de l'ion lithium dans le site tétraédrique.
+
+**III.2 — Charge maximale d'une cellule**
+
+**Dispositif de charge**
 
 ### Q50
 #### Solution
-Dans un site tétraédrique, la distance centre du site–sommet (anion) vaut $\frac{a\sqrt{3}}{4}$. Le plus gros cation insérable sans déformer vérifie :
-
-$$
-\frac{a\sqrt{3}}{4} = r_{max} + r(\mathrm{O^{2-}})$$
-
-$$r_{max} = \frac{408\times\sqrt{3}}{4} - 140 = 176{,}7 - 140$$
-
-$$\boxed{r_{max} \approx 37\ \mathrm{pm}}$$
-
-Or $r(\mathrm{Li^+}) = 60$ pm $> 37$ pm : **oui, le cristal est déformé** (dilatation locale de la maille) par la présence de l'ion lithium dans le site tétraédrique.
-
-**III.2 — Détermination de la charge maximale d'une cellule**
-
-### Q51
-#### Solution
-Aucun courant ne rentre dans l'entrée − de l'ALI1 (ALI idéal) : le nœud A est relié à $V_1$ et à $V_C$ par deux résistances $R$ identiques. Millman :
+Aucun courant ne dérive en A. Les deux résistances $R$ sont parcourues par la même intensité. Leurs chutes de tension sont égales, donc $V_1-V_A=V_A-V_C$. Il vient
 
 $$\boxed{V_A = \frac{V_1 + V_C}{2}}$$
 
+### Q51
+#### Solution
+Le courant $I$ traverse $R_0$ de C vers la borne de potentiel $U$. La loi d'Ohm donne $V_C-U=R_0 I$, soit
+
+$$\boxed{V_C=U+R_0 I}.$$
+
 ### Q52
 #### Solution
-ALI2 idéal en régime linéaire : $V_+ = V_-$. Son entrée $+$ est au potentiel $V_D$ et son entrée − est reliée à sa sortie, au potentiel $U$ (tension aux bornes de la cellule) :
-
-$$\boxed{V_D = U}$$
-
-### Q53
-#### Solution
-Millman au nœud B (deux résistances $R$ vers $V_2$ et vers D) :
-
-$$V_B = \frac{V_2 + V_D}{2}$$
+Comme en Q50, les deux résistances sont identiques et aucun courant ne dérive en B. On a $V_2-V_B=V_B-U$, d'où
 
 $$\boxed{V_B = \frac{V_2 + U}{2}}$$
 
+### Q53
+#### Solution
+D'après Q50 et Q52, $V_A=V_B$ implique $V_1+V_C=V_2+U$. Avec Q51, on trouve
+
+$$V_1+U+R_0 I=V_2+U,$$
+
+d'où
+
+$$\boxed{I=\frac{V_2-V_1}{R_0}}.$$
+
+Pour charger à courant constant, il faut maintenir **la différence $V_2-V_1$ constante et positive**, ici égale à $R_0\times 2{,}8\ \mathrm{A}$.
+
+La figure 10 est partielle. Si le même courant $I$ traversait toutes les résistances des deux montages, on aurait $V_A=U+(R+R_0)I$ et $V_B=U+RI$. L'égalité des potentiels imposerait alors $I=0$. Pour décrire la charge, on s'en tient donc aux relations locales de Q50 à Q52 et à la condition $V_A=V_B$ imposée par la régulation.
+
+**Exploitation expérimentale**
+
 ### Q54
 #### Solution
-ALI1 idéal en régime linéaire : $V_A = V_- = V_+ = V_B$, donc $\frac{V_1+V_C}{2} = \frac{V_2+U}{2}$, soit $V_C = V_2 + U - V_1$. Par ailleurs la cellule, parcourue par $I$, est reliée à C par la résistance $R_1$ : $U = V_C - R_1 I$, donc $V_C = U + R_1 I$. En égalant :
+En comptant positivement le courant de charge, l'intensité est le débit de charge.
 
-$$U + R_1 I = V_2 + U - V_1$$
-
-$$\boxed{I = \frac{V_1 - V_2}{R_1}}$$
-
-**L'intensité $I$ est constante si $V_1$ et $V_2$ sont constantes** (générateurs de tension fixes, ALI non saturés donc en régime linéaire).
+$$\boxed{I(t)=\frac{\mathrm{d}Q}{\mathrm{d}t}}$$
 
 ### Q55
-#### Solution
-L'intensité est le débit de charge : $I(t) = \frac{\mathrm{d}Q}{\mathrm{d}t}$. Avec $Q(0) = 0$ :
-
-$$\boxed{Q(t) = \int_{0}^{t} I(t')\,\mathrm{d}t'}$$
-
-### Q56
 #### Solution
 En intégrant entre $t_k$ et $t_{k+1}$ :
 
 $$\boxed{Q_{k+1} = Q_k + \int_{t_k}^{t_{k+1}} I(t)\,\mathrm{d}t}$$
 
-### Q57
+### Q56
 #### Solution
 Méthode des trapèzes sur $[t_k, t_{k+1}]$ :
 
@@ -494,32 +531,16 @@ d'où :
 
 $$\boxed{Q_{k+1} \approx Q_k + (t_{k+1}-t_k)\,\frac{I_k + I_{k+1}}{2}}$$
 
-### Q58
+### Q57
 #### Solution
+La cellule est supposée initialement déchargée. On additionne les charges reçues pendant les intervalles successifs. Avec les intensités en ampères et les dates en heures, le résultat est directement en ampères-heures.
+
 ```python
-charge = []                                  # liste des charges successives
-Q = 0                                        # cellule initialement déchargée
-for k in range(len(temps)-1):
-    Q = Q + (temps[k+1]-temps[k]) * (intensite[k]+intensite[k+1]) / 2
-    charge.append(Q)
-Qmax = charge[-1]                            # dernière valeur = charge maximale
-print(Qmax)                                  # en A·h, temps exprimés en heures
+def chargeMax(intensite: list, date: list) -> float:
+    Q = 0.0
+    for k in range(len(date) - 1):
+        Q += (date[k + 1] - date[k]) * (intensite[k] + intensite[k + 1]) / 2
+    return Q
 ```
 
-On retrouve $Q_{max} = 3{,}9$ A·h.
-
-### Q59
-#### Solution
-D'après Q44, $Q_{max} = \frac{F}{M}\,m$, donc :
-
-$$m = \frac{Q_{max}\,M}{F} = \frac{3{,}9 \times 3600 \times 98}{96\,500} = \frac{14\,040 \times 98}{96\,500}$$
-
-$$\boxed{m \approx 14{,}3\ \mathrm{g}\ \text{de LiNiO}_2}$$
-
-## Bilan
-
-- **Partie I (capteur pneumatique)** : bilan de masse sur une tranche de fluide $\partial(\mu A)/\partial t + \partial(\mu A v)/\partial x = 0$, linéarisé à l'ordre 1 (Q3–Q4) ; équation d'Euler linéarisée $\mu_0\partial v/\partial t = -\partial p_1/\partial x$ (Q6) ; lois d'état linéarisées $a_1 = A_0 D p_1$ et $\mu_1 = \mu_0\chi_s p_1$ (Q7–Q8) ; combinaison donnant l'équation de d'Alembert $\partial_t^2 p_1 = c^2\partial_x^2 p_1$ avec $c = 1/\sqrt{\mu_0(\chi_s+D)} \approx 256$ m/s (Q9–Q11). Traitement Python : indexation à partir de 0 (`mesures[4][13]`), sommes par ligne (`np.sum`), recherche de maximum à deux boucles, diagramme à bâtons `plt.bar` (Q12–Q17).
-- **Partie II (embouteillage)** : loi de poursuite $f$ croissante, nulle sous $X_{min}$, majorée par $V_{max}$ ; trafic stationnaire $X = f^{-1}(V) = X_{min} - 20\ln(1-V/V_{max})$, à $V = 20$ m/s : $d = 7 + 20\ln 3 \approx 29$ m < 40 m (règle des 2 s) (Q18–Q22) ; schéma d'Euler $x_n^{m+1} = x_n^m + (t_{m+1}-t_m)f(x_{n-1}^m - x_n^m)$ et remplissage de la matrice $L$ (Q23–Q30) ; linéarisation de la poursuite et milieu continu : équation de transport $\partial_t X - c\partial_x X = 0$, $c = d\,f'(d) \approx 14$ m/s, onde progressive vers les $x$ décroissants (Q31–Q37).
-- **Partie III (batterie Li-ion)** : demi-équations $\mathrm{Li^+ + e^- + C_6 \rightleftharpoons LiC_6}$ et $\mathrm{LiNiO_2 \rightleftharpoons NiO_2 + Li^+ + e^-}$, bilan $\mathrm{LiC_6 + NiO_2 \rightleftharpoons C_6 + LiNiO_2}$ ; capacité massique $q = F/M \approx 0{,}27$ A·h/g (Q38–Q44) ; tension batterie $196 \times 3{,}7 \approx 725$ V (Q45) ; maille cfc de LiNiO₂ : 4 O²⁻, 4 Ni (100 % des sites octaédriques), 4 Li⁺ (50 % des sites tétraédriques), $a = 2(r_{\mathrm{Ni}} + r_{\mathrm{O^{2-}}}) = 408$ pm, $r_{max,t\acute{e}tra} \approx 37$ pm $< r(\mathrm{Li^+})$ : maille déformée (Q46–Q50) ; charge à courant constant $I = (V_1-V_2)/R_1$ par le montage à deux ALI (Q51–Q54) ; intégration par trapèzes $Q_{k+1} = Q_k + (t_{k+1}-t_k)(I_k+I_{k+1})/2$, $Q_{max} = 3{,}9$ A·h, masse de LiNiO₂ $m = Q_{max}M/F \approx 14{,}3$ g (Q55–Q59).
-- **Pré-requis à revoir** : mécanique des fluides (équation d'Euler, dérivée particulaire, ondes acoustiques), ondes (équation de d'Alembert), équations de transport, électrochimie (demi-équations, loi de Faraday), cristallographie (maille cfc, sites interstitiels), électronique (ALI idéal, millman), intégration numérique (Euler explicite, méthode des trapèzes), Python (numpy, matplotlib).
-- **Limites** : le `sujet.txt` TPC ne contient que la page de garde (PDF scanné) — texte PC7MO 2024 retenu (épreuve identique, cf. revue) ; les figures 1 à 13 sont des images non OCRisées (notamment figure 7 pour Q31) : méthodes données, valeurs déduites du texte ou du modèle, rien d'inventé (voir revue).
+La valeur expérimentale $Q_{\max}=3{,}9\ \mathrm{A\cdot h}$ est utilisée en Q43. Le renvoi à Q42 en fin d'énoncé est une coquille.

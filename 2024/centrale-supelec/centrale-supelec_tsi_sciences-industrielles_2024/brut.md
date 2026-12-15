@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 4 h avec calculatrice autorisée, porte sur le robot de pharmacie SINTESI. La partie I établit le modèle du bras et de sa motorisation. La partie II vérifie le dimensionnement du freinage, règle l'asservissement de position et compare les têtes SLIM et EUCLID3D. La partie III étudie la perturbation de la rotation de la tête par la translation du chariot.
 
-Le texte fourni conserve les tableaux, mais pas les figures A à F du document réponse ni plusieurs tracés de courbes. On distingue ci-dessous les valeurs calculées, les valeurs imposées pour la suite et les lectures graphiques qui restent impossibles.
+Les figures numérotées se trouvent dans le sujet. Les figures A à F figurent dans le document réponse publié séparément.
 
 ## Partie I — Modélisation du robot SINTESI
 
@@ -32,7 +34,7 @@ Les trois mobilités indépendantes sont paramétrées par $x$, $z$ et $\theta$.
 ### Q2
 #### Solution
 
-Les raccordements à porter sur l'épure sont les suivants :
+Placer les symboles dans les ellipses de l'épure en perspective de la figure A. La direction $\vec X$, horizontale sur le robot, est oblique sur le dessin.
 
 | Pièces à raccorder | Symbole et orientation | Implantation sur l'épure |
 |---|---|---|
@@ -45,15 +47,15 @@ Il n'y a **pas de liaison directe entre 30 et 0**.
 ### Q3
 #### Solution
 
-Notons $Z_m$ et $Z_r$ les nombres de dents des poulies motrice et réceptrice du réducteur, et $R_t$ le rayon primitif de la poulie de translation solidaire de 12. L'égalité des vitesses de courroie donne, pour une courroie non croisée et des axes orientés de même sens,
+Sur la figure A, les rayons primitifs du réducteur sont $R_{11}=16\ \mathrm{mm}$ et $R_{12a}=37\ \mathrm{mm}$. La courroie non croisée impose $R_{11}\omega_{11}=R_{12a}\omega_{12}$.
 
-$$\boxed{\rho_1=\frac{Z_m}{Z_r}}$$
+$$\boxed{\rho_1=\frac{R_{11}}{R_{12a}}=\frac{16}{37}\simeq0{,}432}$$
 
-Au contact sans glissement avec le brin fixe, la vitesse du centre de la poulie compense sa vitesse périphérique. Ainsi,
+Au contact avec le brin fixe, la composante du rayon suivant $\vec Y$ vaut $+R_{12b}=24\ \mathrm{mm}$. La rotation de 12 y donne une vitesse $-R_{12b}\omega_{12}\vec X$ par rapport au chariot. Le non-glissement impose $v_x-R_{12b}\omega_{12}=0$.
 
-$$\boxed{|\rho_x|=R_t\,|\rho_1|}$$
+$$\boxed{\rho_x=R_{12b}\rho_1\simeq0{,}0104\ \mathrm{m\,rad^{-1}}}$$
 
-Le signe de $\rho_x$ dépend du brin en prise et des orientations de l'épure. $\rho_1$ est sans dimension ; $\rho_x$ s'exprime en **mètre par radian**. Les dentures et le rayon de la figure A manquent. La valeur **$\rho_x=0{,}01\ \mathrm{m\,rad^{-1}}$** est celle retenue ultérieurement par l'énoncé, non un calcul des cotes de A.
+$\rho_1$ est sans dimension. La valeur de $\rho_x$ est cohérente avec l'arrondi à $0{,}01\ \mathrm{m\,rad^{-1}}$ imposé pour la suite.
 
 **I.B – Analyse des déplacements mesurés**
 
@@ -100,7 +102,9 @@ Si l'acquisition commence en mouvement, il faut affecter la vitesse initiale con
 
 Sur la figure 7, on relève le maximum de $|a_{xf}|$ et la **pente maximale en valeur absolue** de $x(t)$. Avec les échantillons, les estimations correspondantes sont `np.max(np.abs(axf))` et `np.max(np.abs(vxf))`. On les compare respectivement à $2\ \mathrm{m\,s^{-2}}$ et $2{,}5\ \mathrm{m\,s^{-1}}$.
 
-Les tracés ne subsistent pas dans l'extrait : **les maxima mesurés ne sont pas chiffrables**. Une vitesse de pointe inférieure à $2{,}5\ \mathrm{m\,s^{-1}}$ serait cohérente avec une course de $2{,}7\ \mathrm m$ : le modèle de Q9 prévoit $2{,}32\ \mathrm{m\,s^{-1}}$, sans palier à la vitesse limite. Cette prévision ne constitue pas une mesure.
+Sur le trait plein du graphe de gauche, l'accélération atteint environ **$2{,}4\ \mathrm{m\,s^{-2}}$ en module**, avec de brèves pointes autour de plateaux proches de $\pm2\ \mathrm{m\,s^{-2}}$. Ces pointes dépassent la limite spécifiée.
+
+Vers $4{,}2\ \mathrm s$, la tangente à $x(t)$ donne une vitesse maximale d'environ **$2{,}3\ \mathrm{m\,s^{-1}}$**, inférieure à la limite de $2{,}5\ \mathrm{m\,s^{-1}}$. Le profil triangulaire de Q9 explique cet écart sur la course étudiée.
 
 **I.C – Modélisations de l'axe X**
 
@@ -190,29 +194,25 @@ $$\boxed{U_N=K\omega_N+rI_N\simeq318\ \mathrm V}$$
 ### Q16
 #### Solution
 
-Au démarrage, la f.é.m. $K\omega_m$ est nulle. L'échelon de $320\ \mathrm V$ donne l'échelle du courant d'appel **$U/r=40\ \mathrm A$**. C'est la valeur initiale du modèle sans inductance ni limitation. Avec une inductance non nulle et un courant initial nul, le courant part de zéro, et non instantanément de $40\ \mathrm A$.
+Au démarrage, la f.é.m. $K\omega_m$ est nulle. Dans le modèle causal de la figure 12, le bloc électrique est $1/r$ et donne **$U/r=320/8=40\ \mathrm A$**. Cela explique l'ordre de grandeur du pic, d'environ $35\ \mathrm A$ sur la figure 13. Le courant diminue ensuite à mesure que la f.é.m. augmente.
 
 ### Q17
 #### Solution
 
-À vide, sans pertes mécaniques et à conditions initiales nulles, $Jp\Omega_m=KI$. Si la dynamique électrique est négligée, $U=rI+K\Omega_m$, d'où la forme canonique simplifiée :
+À vide et à conditions initiales nulles, la figure 12 donne $Jp\Omega_m=KI$ et $rI=U-K\Omega_m$. Après élimination de $I$, la forme canonique est
 
-$$\boxed{\left.\frac{\Omega_m(p)}{U(p)}\right|_{C_r=0}=\frac{1/K}{1+\tau_m p}},\qquad \tau_m=\frac{rJ}{K^2}.$$
+$$\boxed{\left.\frac{\Omega_m(p)}{U(p)}\right|_{C_r=0}=\frac{1/K}{1+\tau_m p}}$$
 
-Si la branche électrique conserve l'inductance $l$ de la figure 11, il faut utiliser $U=(r+lp)I+K\Omega_m$. La forme correspondante est
-
-$$\boxed{\left.\frac{\Omega_m(p)}{U(p)}\right|_{C_r=0}=\frac{1/K}{1+\dfrac{rJ}{K^2}p+\dfrac{lJ}{K^2}p^2}}$$
-
-Les inscriptions des blocs de la figure 12 ne sont pas lisibles dans l'extrait.
+La constante de temps vaut $\tau_m=rJ/K^2$.
 
 ### Q18
 #### Solution
 
-Sur la réponse du premier ordre, on repère la date $t_0$ de l'échelon puis $t_{63}$ au passage à $63{,}2\,\%$ de $320/K$, soit environ $225\ \mathrm{rad\,s^{-1}}$. On en déduit
+Sur le zoom de la figure 13, l'échelon est appliqué à $t_0=20\ \mathrm{ms}$. La vitesse atteint $63{,}2\,\%$ de son plateau à environ $355\ \mathrm{rad\,s^{-1}}$, soit $224\ \mathrm{rad\,s^{-1}}$, vers $t_{63}=22\ \mathrm{ms}$. La constante de temps est donc d'environ $2\ \mathrm{ms}$.
 
-$$\boxed{J=\frac{K^2}{r}(t_{63}-t_0)}$$
+$$\boxed{J=\frac{K^2}{r}(t_{63}-t_0)\simeq2{,}0\times10^{-4}\ \mathrm{kg\,m^2}}$$
 
-Le constructeur indique $I_{11}=2{,}0\times10^{-4}\ \mathrm{kg\,m^2}$, ce qui correspondrait à **$\tau_m=1{,}98\ \mathrm{ms}$**. Les courbes de la figure 13 manquent : cet accord est un critère de comparaison, pas une identification effectuée. Même si $l$ est conservée, on peut identifier $J$ par $Ki/\dot\omega_m$ à un instant de la montée à vide.
+Cette estimation concorde avec $I_{11}=2{,}0\times10^{-4}\ \mathrm{kg\,m^2}$ au tableau 2.
 
 ### Q19
 #### Solution
@@ -228,7 +228,7 @@ $$\boxed{J_{1eq}=I_{11}+\rho_1^2 I_{12}+M\rho_x^2}$$
 ### Q20
 #### Solution
 
-Sans pertes ni effort résistant, la puissance du moteur est la dérivée de l'énergie cinétique. Ainsi $C_m=J_{1eq}\dot\omega_{11}$. Avec les valeurs imposées :
+La pesanteur ne travaille pas dans le déplacement horizontal, les actions des guidages idéaux ont une puissance nulle et les efforts résistants sont négligés. Le théorème de l'énergie cinétique donne $\mathrm dE_c/\mathrm dt=C_m\omega_{11}$, puis $C_m=J_{1eq}\dot\omega_{11}$ pendant le mouvement. Avec les valeurs imposées,
 
 $$\boxed{|C_m|=J_{1eq}\frac{a_{\max}}{\rho_x}=1{,}6\ \mathrm{N\,m}}$$
 
@@ -241,29 +241,29 @@ Ce besoin est inférieur au couple rotor bloqué ($3{,}28\ \mathrm{N\,m}$), au c
 ### Q21
 #### Solution
 
-La puissance mécanique est **$P_m=C_m\omega_m$**. Avec un couple approché constant sur chaque demi-trajet d'accélération ou de freinage, le tracé est le suivant :
+La puissance mécanique est **$P_m=C_m\omega_m$**. Sur la figure B, la vitesse atteint environ $\pm220\ \mathrm{rad\,s^{-1}}$. Les créneaux du couple approché valent $\pm1{,}6\ \mathrm{N\,m}$ en traction et $\pm1{,}0\ \mathrm{N\,m}$ au freinage.
 
-| Phase | Signe de $\omega_m$ | Signe de $C_m$ | Évolution de $P_m$ |
-|---|---:|---:|---|
-| Accélération aller | $+$ | $+$ | Croît linéairement de 0 à $P_c$ |
-| Freinage aller | $+$ | $-$ | Part de $-P_c$ et remonte à 0 |
-| Accélération retour | $-$ | $-$ | Croît de 0 à $P_c$ |
-| Freinage retour | $-$ | $+$ | Part de $-P_c$ et remonte à 0 |
+| Phase | Intervalle approximatif (s) | Signe de $\omega_m$ | Signe de $C_m$ | Segment de puissance (W) |
+|---|---:|---:|---:|---|
+| Accélération aller | 3 à 4,2 | $+$ | $+$ | De 0 à +350 |
+| Freinage aller | 4,2 à 5,4 | $+$ | $-$ | De −220 à 0 |
+| Accélération retour | 11,4 à 12,6 | $-$ | $-$ | De 0 à +350 |
+| Freinage retour | 12,6 à 13,8 | $-$ | $+$ | De −220 à 0 |
 
 Les arrêts intercalés sont à puissance mécanique nulle. Au freinage, l'énergie rendue par la machine peut charger le condensateur $C_f$. Le pont de diodes ne la renvoie pas au réseau : **$K_f$ et $R_f$ permettent de la dissiper pour éviter une surtension du bus continu**.
 
 ### Q22
 #### Solution
 
-On estime les ordres de grandeur avec le profil de $2{,}7\ \mathrm m$ et le couple de Q20, en attribuant à la résistance toute l'énergie mécanique de freinage. La vitesse moteur de pointe est $v_1/\rho_x\simeq232\ \mathrm{rad\,s^{-1}}$. D'où
+En attribuant à la résistance toute la puissance mécanique récupérée, la crête à dissiper correspond au minimum de $P_m$.
 
-$$\boxed{P_c\simeq |C_m|\,\frac{v_1}{\rho_x}\simeq 0{,}37\ \mathrm{kW}}$$
+$$\boxed{P_{\text{crête}}\simeq1{,}0\times220\ \mathrm W\simeq0{,}22\ \mathrm{kW}}$$
 
-Les deux triangles de freinage de base $t_1$ donnent au total $E_f=2(P_ct_1/2)\simeq432\ \mathrm J$. Pour la répétition de l'aller-retour sur la fenêtre de $15\ \mathrm s$ de la figure 15 :
+Les deux triangles de freinage, de base environ $1{,}2\ \mathrm s$, donnent au total $E_f\simeq2\times1{,}2\times220/2\simeq260\ \mathrm J$. Le cycle complet dure environ $15\ \mathrm s$.
 
-$$\boxed{\overline P_f=\frac{E_f}{T_{\rm cycle}}\simeq29\ \mathrm W}$$
+$$\boxed{\overline P_f=\frac{E_f}{T_{\rm cycle}}\simeq18\ \mathrm W}$$
 
-**La référence de $39\ \Omega$ convient en puissance pour ce cycle** : $0{,}37<3$ en kW et $29<90$ en W. Ces valeurs sont reconstruites par le modèle, non lues sur B. Pour une autre cadence, la condition sur la moyenne est $T_{\rm cycle}\geq E_f/(90\ \mathrm W)\simeq4{,}8\ \mathrm s$.
+La résistance préconisée de $39\ \Omega$ convient en puissance pour ce cycle. Elle admet $3\ \mathrm{kW}$ en crête et $90\ \mathrm W$ en moyenne.
 
 **II.B – Réglage des asservissements de position**
 
@@ -280,11 +280,12 @@ Pour le petit échelon, la boucle de vitesse peut répondre en régime linéaire
 ### Q25
 #### Solution
 
-Sur l'essai non saturé à $300\ \mathrm{tr\,min^{-1}}$, $K$ est le rapport de la variation finale de vitesse à celle de la consigne. $\tau$ est le temps écoulé depuis l'échelon pour atteindre $63{,}2\,\%$ de la variation finale, soit environ $190\ \mathrm{tr\,min^{-1}}$ pour un départ au repos et un gain unité. Le modèle retenu dans l'énoncé est
+Sur l'essai non saturé de la figure 17, la vitesse passe de 0 à environ $300\ \mathrm{tr\,min^{-1}}$ sous un échelon de même amplitude, d'où $K\simeq1$.
+
+L'échelon commence à $20\ \mathrm{ms}$. Le seuil de $190\ \mathrm{tr\,min^{-1}}$, à $63{,}2\,\%$ du plateau, est franchi vers $40\ \mathrm{ms}$. On identifie donc $\tau\simeq20\ \mathrm{ms}$ et
 
 $$\boxed{H(p)=\frac{1}{1+0{,}020p}}$$
 
-Soit **$K=1$ et $\tau=20\ \mathrm{ms}$** ; la lecture indépendante des courbes de la figure 17 n'est pas possible sur l'extrait.
 
 ### Q26
 #### Solution
@@ -329,7 +330,7 @@ Dans la boucle à retour unitaire en mètres, la transformée de l'erreur est
 
 $$\mu(p)=\frac{V_x}{p^2}\frac{p(1+\tau p)}{p(1+\tau p)+K_1}.$$
 
-La boucle fermée étant stable, le théorème de la valeur finale donne
+Le dénominateur de la boucle fermée est $\tau p^2+p+K_1$. Ses coefficients strictement positifs placent ses deux racines dans le demi-plan de partie réelle négative. Le théorème de la valeur finale donne
 
 $$\boxed{\Delta x_v=\lim_{p\to0}p\mu(p)=\frac{V_x}{K_1}}$$
 
@@ -349,34 +350,44 @@ $$\boxed{|\Delta x_v|_{\max}=\frac{2{,}5}{70}\ \mathrm m\simeq35{,}7\ \mathrm{mm
 ### Q32
 #### Solution
 
-La durée d'un état est la somme des durées des actions successives ; pour des branches simultanées avec synchronisation, on retient la durée de la branche la plus longue. Par exemple, la succession « sortir pince, rapprocher mors, rentrer pince » dure $1{,}5+0{,}5+1=3{,}0\ \mathrm s$.
+Dans E2, les six actions sont successives. Dans E3, les sous-états « Positionnement boîtes » et « Alignement boîtes sur rangée » se suivent. La durée de chacun est le maximum des durées de ses deux branches parallèles. Dans E4, le tapis fonctionne pendant $2\ \mathrm s$ entre l'ouverture et la fermeture de la trappe.
 
-**E3 est exécuté une seule fois**, pour la boîte 1, de rang 2. Le tableau 6 ne précise pas quelles actions constituent E2, E3 et E4 ni leurs simultanéités. **Leurs trois durées ne sont pas déterminables sans le graphe D.**
+$$
+\begin{aligned}
+T_{\rm E2}&=(1{,}5+0{,}5+1+0{,}5+0{,}5+0{,}5)\ \mathrm s\\
+&=4{,}5\ \mathrm s,\\
+T_{\rm E3}&=\bigl[\max(2;1{,}5)+\max(0{,}5;0{,}5+0{,}5+1)\bigr]\ \mathrm s\\
+&=4\ \mathrm s,\\
+T_{\rm E4}&=(0{,}5+2+0{,}5)\ \mathrm s\\
+&=3\ \mathrm s.
+\end{aligned}
+$$
 
 ### Q33
 #### Solution
 
-Notons $h_i$ le temps passé sur le site $i$ entre l'arrivée et le départ suivant. Avec pour origine le départ vers la première boîte, le tableau de marche déductible est :
+Le rang est différent de 1 en première position seulement. Le passage par E3 s'insère donc après la première prise, avant le passage à $i=2$.
 
-| Trajet EUCLID3D | $x$ à l'arrivée (m) | Durée du trajet (s) | Instant d'arrivée (s) | Garde de E3 sur le site |
-|---|---:|---:|---|---|
-| Délivrance → pos1 | $2$ | $2$ | $2$ | Vraie |
-| pos1 → pos2 | $1$ | $1{,}4$ | $3{,}4+h_1$ | Fausse |
-| pos2 → pos3 | $-2$ | $2{,}5$ | $5{,}9+h_1+h_2$ | Fausse |
-| pos3 → délivrance | $0$ | $2$ | $7{,}9+h_1+h_2+h_3$ | Sans objet |
-
-**Total en déplacement : $7{,}9\ \mathrm s$.** Les colonnes propres au document réponse et le détail chronométré des états ne sont pas restituables.
+| État | Position ou trajet | $i$ | Durée (s) |
+|---|---|---:|---:|
+| E1 | Délivrance → pos1 | 1 | 2 |
+| E2 | pos1 | 1 | 4,5 |
+| E3 | pos1 | 1 | 4 |
+| E1 | pos1 → pos2 | 2 | 1,4 |
+| E2 | pos2 | 2 | 4,5 |
+| E1 | pos2 → pos3 | 3 | 2,5 |
+| E2 | pos3 | 3 | 4,5 |
+| E1 | pos3 → délivrance | 4 | 2 |
+| E4 | Délivrance | 4 | 3 |
 
 ### Q34
 #### Solution
 
-Soit $H$ le temps total du cycle EUCLID3D hors trajets, déchargement compris. Le temps de délivrance et le gain sur SLIM valent
+Les quatre trajets durent au total $7{,}9\ \mathrm s$. Il faut y ajouter trois prises E2, un retour de boîte E3 et la délivrance E4.
 
-$$\boxed{T_E=7{,}9\ \mathrm s+H}$$
+$$\boxed{T_E=(7{,}9+3\times4{,}5+4+3)\ \mathrm s=28{,}4\ \mathrm s}$$
 
-$$\boxed{\Delta T=34{,}8\ \mathrm s-T_E=26{,}9\ \mathrm s-H}$$
-
-Le gain relatif est $100\,\Delta T/(34{,}8\ \mathrm s)$ en pourcentage. SLIM consacre $2(2+1{,}4+2)=10{,}8\ \mathrm s$ aux trajets, donc **le gain sur les déplacements seuls est de $2{,}9\ \mathrm s$**. Le gain global dépend de $H$, inconnu sans D.
+Le gain par rapport aux $34{,}8\ \mathrm s$ de SLIM est de **$6{,}4\ \mathrm s$**, soit environ **$18\,\%$**. Sur les trajets seuls, le gain est de $10{,}8-7{,}9=2{,}9\ \mathrm s$.
 
 **II.C.3) Validation du gain énergétique**
 
@@ -385,20 +396,22 @@ Le gain relatif est $100\,\Delta T/(34{,}8\ \mathrm s)$ en pourcentage. SLIM con
 
 L'énergie tracée est l'énergie **prélevée**, non l'énergie cinétique du bras :
 
-$$E(t)=E(0)+\int_0^t P_{\rm prélevée}(u)\,\mathrm du.$$
+$$E(t)=E(0)+\int_0^t P_{\text{prélevée}}(u)\,\mathrm du.$$
 
-Le pont de diodes ne permet pas de restitution au réseau. La puissance prélevée est positive ou nulle : l'énergie est **non décroissante**. Entre 1 et 14 s, il faut tracer des verticales à l'entrée et à la sortie de tout intervalle sans prélèvement, relier par un palier horizontal sur cet intervalle et reprendre la croissance dès qu'un entraînement consomme. Un freinage dissipatif peut appartenir à un palier, si aucun autre axe ne consomme. Les dates exactes nécessitent la figure E.
+Le pont de diodes ne permet pas de restitution au réseau. La puissance prélevée est positive ou nulle : l'énergie est **non décroissante**.
+
+Dans la zone à compléter de la figure E, la croissance initiale se raccorde vers $2\ \mathrm s$ au palier voisin de $220\ \mathrm J$. La fin du premier déplacement est freinée. Le palier se prolonge jusqu'au départ vers pos2, vers $11{,}5\ \mathrm s$.
+
+L'énergie augmente de nouveau pendant le trajet vers pos2 et atteint un palier voisin de $680\ \mathrm J$ vers $13\ \mathrm s$. Ce palier se prolonge au-delà de $14\ \mathrm s$. Placer les verticales de changement d'allure aux trois dates indiquées.
 
 ### Q36
 #### Solution
 
-Avec $W_S$ et $W_E$ les différences entre énergie finale et énergie initiale sur les deux cycles :
+Les cumuls partent de zéro. Les paliers finaux donnent environ $W_S=1\,930\ \mathrm J$ pour SLIM (figure 24) et $W_E=1\,220\ \mathrm J$ pour EUCLID3D (figure E).
 
-$$\boxed{\Delta W=W_S-W_E}$$
+$$\boxed{\Delta W=W_S-W_E\simeq710\ \mathrm J}$$
 
-$$\boxed{g_W=100\left(1-\frac{W_E}{W_S}\right)\ \%}$$
-
-Les ordonnées finales des courbes de la figure 24 et de la figure E manquent ; **aucun pourcentage énergétique ne peut être lu ni déduit des seuls temps de trajet**.
+$$\boxed{\frac{\Delta W}{W_S}\simeq37\,\%}$$
 
 ## Partie III — Validation de la structure de correction de l'axe Thêta
 
@@ -407,13 +420,11 @@ Les ordonnées finales des courbes de la figure 24 et de la figure E manquent ; 
 ### Q37
 #### Solution
 
-Le passage d'un magasin au magasin opposé demande un **demi-tour**, soit $|\Delta\theta|=\pi\ \mathrm{rad}=180^\circ$. Sur la courbe $\omega(t)$ de la figure 25, il faut vérifier :
+Le passage au magasin opposé demande un **demi-tour**. La variation lue sur la figure 25, environ $3{,}15\ \mathrm{rad}$, est proche de $\pi\ \mathrm{rad}$.
 
-$$\max|\omega|\leq100^\circ\,\mathrm{s^{-1}}\simeq1{,}745\ \mathrm{rad\,s^{-1}},$$
+Le palier de vitesse est proche de $1{,}75\ \mathrm{rad\,s^{-1}}$ et le pic atteint environ $1{,}78\ \mathrm{rad\,s^{-1}}$, soit $102^\circ\,\mathrm{s^{-1}}$ pour une limite à $100^\circ\,\mathrm{s^{-1}}$.
 
-$$\max|\dot\omega|\leq400^\circ\,\mathrm{s^{-2}}\simeq6{,}98\ \mathrm{rad\,s^{-2}}.$$
-
-Le second maximum est la pente extrême de $\omega(t)$, non l'ordonnée de $a_x(t)$. Les tracés manquent pour prononcer la conformité de l'essai.
+Entre $9{,}69$ et $9{,}79\ \mathrm s$, la vitesse croît d'environ $0{,}49$ à $1{,}38\ \mathrm{rad\,s^{-1}}$. La pente moyenne sur cet intervalle vaut déjà $8{,}9\ \mathrm{rad\,s^{-2}}$, au-dessus de la limite de $6{,}98\ \mathrm{rad\,s^{-2}}$. L'essai montre donc un léger dépassement en vitesse et un dépassement net en accélération.
 
 **III.B – Modèle causal couplé des axes X et Thêta**
 
@@ -426,7 +437,7 @@ $$\frac{C_{m\theta}}{\rho_3}
 =(I_{30}+m_{30}R_{30}^2)\ddot\theta
 +(\overrightarrow{FG_{30}}\mathbin{\times}m_{30}\vec a_F)\cdot\vec Z.$$
 
-Avec $\vec a_F=\ddot x\,\vec X$ pour le déplacement étudié, le dernier terme vaut $-m_{30}R_{30}\ddot x\cos\theta$. On retrouve (III.1).
+Seule la composante $\ddot x\,\vec X$ de $\vec a_F$ contribue à la projection sur $\vec Z$. Avec $\overrightarrow{FG_{30}}=R_{30}\vec Y_{30}$ et $\vec Y_{30}\cdot\vec Y=\cos\theta$, le dernier terme vaut $-m_{30}R_{30}\ddot x\cos\theta$. On retrouve (III.1).
 
 ### Q39
 #### Solution
@@ -435,17 +446,21 @@ L'équation (III.1) résolue en accélération donne
 
 $$\boxed{\ddot\theta=\frac{1}{J_3}\left(\frac{C_{m\theta}}{\rho_3}+m_{30}R_{30}\ddot x\cos\theta\right)}$$
 
-La branche à compléter **multiplie $\ddot x=\rho_x\dot\omega_{11}$ par $\cos\theta$ et par $m_{30}R_{30}$**. Elle entre avec le signe **plus** au sommateur des couples côté tête, en amont de $1/J_3$. À un sommateur côté moteur, le terme à ajouter est $\rho_3 m_{30}R_{30}\ddot x\cos\theta$.
+Dans la figure F, utiliser $\dot\omega_{11}$ disponible en sortie de $1/J_{1eq}$ ou dériver le signal $\omega_{11}$ à l'entrée de la zone. Multiplier par $\cos\theta$ puis appliquer le gain $\rho_xm_{30}R_{30}$.
+
+Le résultat entre avec le signe **plus** au sommateur « Pert », entre $1/\rho_3$ et $1/J_3$.
 
 **III.C – Synthèse**
 
 ### Q40
 #### Solution
 
-À accélération de translation et orientation données, le couple perturbateur a une amplitude proportionnelle à $R_{30}$ ; il s'annule si $G_{30}$ est sur l'axe du pivot. Pour **$R_{30}=15\ \mathrm{cm}$**, l'énoncé signale une réponse quasi confondue avec la consigne : le suivi est peu affecté dans cet essai. Pour statuer sur le dépassement, il faut comparer l'excursion au-delà de la cible à **$1^\circ\simeq0{,}01745\ \mathrm{rad}$**, sur chacune des réponses. Les extrêmes de la figure 26 ne sont pas lisibles.
+À accélération de translation et orientation données, le couple perturbateur a une amplitude proportionnelle à $R_{30}$. Il s'annule si $G_{30}$ est sur l'axe du pivot.
+
+Dans le zoom de la figure 26, la réponse à **$R_{30}=20\ \mathrm{cm}$** dépasse la consigne finale d'environ $2{,}3^\circ$, au-dessus de la limite de $1^\circ$. À **$R_{30}=15\ \mathrm{cm}$**, la réponse est quasi confondue avec la consigne et le dépassement reste inférieur à $1^\circ$ sur cette simulation.
 
 **Solution de conception : placer l'axe de rotation près du centre de masse de la tête chargée**, en répartissant symétriquement actionneurs et zone de stockage autour du pivot. Cela réduit le bras de levier de l'effort d'inertie sans exiger une hausse du gain de correction.
 
 ## Bilan
 
-Le modèle de translation conduit à un besoin de $1{,}6\ \mathrm{N\,m}$ à l'accélération et à un freinage que la résistance proposée peut absorber sur le cycle étudié. La boucle de position réglée à environ $45^\circ$ de marge laisse une erreur de traînage de $35{,}7\ \mathrm{mm}$ à pleine vitesse, compatible avec l'exigence. EUCLID3D réduit le temps de déplacement de $10{,}8$ à $7{,}9\ \mathrm s$ pour l'ordonnance considérée ; les gains sur le **cycle complet** en temps et en énergie exigent les documents réponse. Le centrage de la tête chargée est le levier de conception mis en évidence pour limiter le couplage X–Thêta.
+Le modèle de translation conduit à un besoin de $1{,}6\ \mathrm{N\,m}$ à l'accélération et à un freinage que la résistance proposée peut absorber sur le cycle étudié. La boucle de position réglée à environ $45^\circ$ de marge laisse une erreur de traînage de $35{,}7\ \mathrm{mm}$ à pleine vitesse, compatible avec l'exigence. Pour l'ordonnance considérée, EUCLID3D réduit le cycle complet de $6{,}4\ \mathrm s$ et l'énergie prélevée d'environ $710\ \mathrm J$. Le centrage de la tête chargée est le levier de conception mis en évidence pour limiter le couplage X–Thêta.

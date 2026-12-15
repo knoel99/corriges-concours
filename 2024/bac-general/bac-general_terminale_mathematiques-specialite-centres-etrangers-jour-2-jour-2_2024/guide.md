@@ -1,15 +1,17 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comporte quatre exercices indépendants. La calculatrice en mode examen actif ou sans mémoire de type collège est autorisée.
 
 - **Exercice 1 (5 points)** — Les tirages ordonnés avec remise conduisent d’abord à des calculs d’effectifs et d’espérances. Le dénombrement des tirages gagnants demande ensuite de trouver un classement exhaustif.
-- **Exercice 2 (6 points)** — L’étude d’un quotient contenant l’exponentielle mobilise les limites, la dérivation et la convexité. Le tableau de variations sert ensuite à résoudre une équation à la calculatrice après en avoir établi l’unicité.
+- **Exercice 2 (6 points)** — L’étude d’un quotient contenant l’exponentielle mobilise les limites, la dérivation et la convexité. On s’appuie ensuite sur les variations et la continuité de la fonction pour établir qu’une équation admet une unique solution, puis on encadre celle-ci à la calculatrice.
 - **Exercice 3 (5 points)** — On repère des points d’un cube, puis on combine produit scalaire et équations pour calculer un projeté orthogonal. La fin de l’exercice consiste à exprimer le volume d’une même pyramide à partir de deux bases.
 - **Exercice 4 (4 points)** — La partie A étudie une fonction à radical et son point fixe. La partie B s’appuie sur ce travail pour déterminer la limite d’une suite récurrente et interpréter un programme de recherche de seuil.
 
@@ -17,7 +19,7 @@ Les cinq premières questions de l’exercice 1, les limites de l’exercice 2 e
 
 ## Exercice 1
 
-**Rappel de cours.** Pour dénombrer des listes ordonnées, on multiplie le nombre de choix possibles à chaque position, en tenant compte des choix déjà faits. Quand toutes les issues ont la même probabilité, on peut diviser le nombre d’issues favorables par le nombre total d’issues. L’espérance d’une somme se calcule en additionnant les espérances des termes.
+**Rappel de cours.** Si, à chaque position, le nombre de choix possibles est le même quels que soient les choix précédents, on multiplie ces nombres pour obtenir le nombre de listes ordonnées. Quand toutes les issues ont la même probabilité, on peut diviser le nombre d’issues favorables par le nombre total d’issues. L’espérance d’une somme se calcule en additionnant les espérances des termes.
 
 ### Q1
 
@@ -143,12 +145,16 @@ Les trois écarts à $8$ sont des entiers positifs ou nuls. Leur somme vaut $24-
 - Un déficit total de $1$ est concentré sur un seul numéro.
 - Un déficit total de $2$ peut être concentré sur un seul numéro ou réparti en deux écarts de $1$.
 
-| Somme $S$ | Numéros regroupés à l’ordre près | Nombre de tirages |
-| --- | --- | --- |
-| $24$ | $(8;8;8)$ | $1$ |
-| $23$ | $(7;8;8)$ | $3$ |
-| $22$ | $(6;8;8)$ | $3$ |
-| $22$ | $(7;7;8)$ | $3$ |
+$$
+\begin{array}{c|c|c}
+\text{Somme } S & \text{Triplet à l’ordre près} & \text{Effectif} \\
+\hline
+24 & (8;8;8) & 1 \\
+23 & (7;8;8) & 3 \\
+22 & (6;8;8) & 3 \\
+22 & (7;7;8) & 3
+\end{array}
+$$
 
 Dans les trois dernières lignes, chaque tirage est déterminé par la position du numéro qui apparaît une seule fois. En additionnant les quatre effectifs, on obtient **$10$ tirages gagnants**.
 
@@ -238,10 +244,15 @@ Sur $]-\infty;1[$, le carré $(x-1)^2$ et l’exponentielle $e^x$ sont stricteme
 
 On en déduit que **$f$ est strictement décroissante sur $]-\infty;1[$**. Les limites obtenues en Q1a et Q2 complètent le tableau.
 
-| $x$ | $-\infty$ | | $1^-$ |
-| --- | --- | :---: | --- |
-| Signe de $f'(x)$ | | $-$ | |
-| Variations de $f$ | $0$ | $\searrow$ | $-\infty$ |
+$$
+\begin{array}{c|ccc}
+x & -\infty & & 1^- \\
+\hline
+\text{Signe de } f'(x) & & - & \\
+\hline
+\text{Variations de } f & 0 & \searrow & -\infty
+\end{array}
+$$
 
 ### Q4a
 
@@ -369,11 +380,15 @@ Le milieu de chaque segment a pour coordonnées les moyennes des coordonnées de
 
 Les sommets utiles sont $E(0;0;1)$, $F(1;0;1)$ et $H(0;1;1)$. Pour les coordonnées d’un vecteur, on soustrait celles de son origine à celles de son extrémité.
 
-| Vecteur | Coordonnées |
-| --- | --- |
-| $\overrightarrow{EJ}$ | $\left(1;1;-\frac12\right)$ |
-| $\overrightarrow{FH}$ | $(-1;1;0)$ |
-| $\overrightarrow{FI}$ | $\left(-\frac12;0;-1\right)$ |
+$$
+\begin{array}{c|c}
+\text{Vecteur} & \text{Coordonnées} \\
+\hline
+\overrightarrow{EJ} & \left(1;1;-\frac12\right) \\
+\overrightarrow{FH} & (-1;1;0) \\
+\overrightarrow{FI} & \left(-\frac12;0;-1\right)
+\end{array}
+$$
 
 Le vecteur $\overrightarrow{FH}$ est non nul et sa troisième coordonnée vaut $0$. Celle de $\overrightarrow{FI}$ vaut $-1$, ce qui établit leur non-colinéarité. Le calcul des produits scalaires donne
 
@@ -645,21 +660,25 @@ Au départ, `i` vaut $0$ et `u` contient $u_0$. À chaque tour, le calcul de la 
 
 Pour `seuil(2)`, la boucle se poursuit tant que cet écart est supérieur ou égal à $0{,}01$. Voici les écarts arrondis à $10^{-5}$.
 
-| Rang $i$ | $\lvert u_i-\ell\rvert$ |
-| --- | --- |
-| $0$ | $3{,}38197$ |
-| $1$ | $0{,}83146$ |
-| $2$ | $0{,}23925$ |
-| $3$ | $0{,}07232$ |
-| $4$ | $0{,}02219$ |
-| $5$ | $0{,}00684$ |
+$$
+\begin{array}{c|c}
+\text{Rang } i & \lvert u_i-\ell\rvert \\
+\hline
+0 & 3{,}38197 \\
+1 & 0{,}83146 \\
+2 & 0{,}23925 \\
+3 & 0{,}07232 \\
+4 & 0{,}02219 \\
+5 & 0{,}00684
+\end{array}
+$$
 
 Le test est vrai aux rangs $0$ à $4$. Il devient faux au rang $5$, donc **`seuil(2)` renvoie $5$**.
 
 ### Q4b
 
 > [!INDICATION]
-> Traduire le test du `while` au moment de l’arrêt et aux rangs précédents. Distinguer le rang renvoyé de la précision passée en argument.
+> Traduire le test du `while` au moment de l’arrêt et aux rangs précédents. Distinguer l’argument $n$, le seuil $10^{-n}$ et le rang renvoyé.
 
 #### Solution
 

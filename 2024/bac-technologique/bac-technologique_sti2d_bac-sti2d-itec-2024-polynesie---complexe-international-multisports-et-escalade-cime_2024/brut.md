@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures porte sur le Complexe International Multisports et Escalade de Troyes. La partie commune (12 points, 2 h 30 indicatives) traite du transport des athlètes, du choix d’un matériau de structure, du renouvellement d’air, du marquage lumineux et du réseau informatique. La partie spécifique ITEC (8 points, 1 h 30 indicative) étudie le corps d’un mousqueton et la caméra motorisée de l’esplanade. Les deux parties sont indépendantes.
@@ -48,7 +50,7 @@ Le coût énergétique est le produit du nombre de véhicules, de la consommatio
 
 #### Solution
 
-Le car consomme $c=0{,}305\ \mathrm{L\,km^{-1}}$. Le produit par l’énergie fournie par litre $e_{\mathrm{gazole}}$ donne l’énergie finale. Il faut diviser par le rendement de raffinage $\eta$ pour remonter à l’énergie primaire.
+Le car consomme $c=0{,}305\ \mathrm{L\,km^{-1}}$. Le produit par l’énergie fournie par litre $e_{\mathrm{gazole}}$ donne l’énergie finale par kilomètre. Il faut diviser par le rendement de raffinage $\eta$ pour remonter à l’énergie primaire.
 
 $$
 e_{\mathrm{p,car}}=\frac{c\,e_{\mathrm{gazole}}}{\eta}
@@ -200,7 +202,9 @@ Cette vitesse est inférieure à la limite de **4 m/s** du DT5 pour une salle de
 
 #### Solution
 
-**Le filtre A7** est de classe PM2,5. Dans le classement du DT6, il capte la fraction de poussières comprise entre 2,5 et 10 µm. Ses dimensions de passage sont de 2 550 mm × 935 mm, son débit nominal de 22 500 m³/h couvre les 20 000 m³/h d’un caisson et sa perte de charge initiale de 85 Pa respecte le plafond de 100 Pa. L’A5 est classé PM10, le B7 est trop étroit et limité à 11 000 m³/h, et les filtres PM1 du tableau atteignent 120 Pa.
+**Le filtre A7** est de classe PM2,5. D’après le DT6, il retient la fraction de magnésie de diamètre $2{,}5\ \mathrm{\mu m}<d<10\ \mathrm{\mu m}$. La capture des particules de diamètre inférieur ou égal à 2,5 µm n’est pas garantie.
+
+Ses dimensions de passage sont de 2 550 mm × 935 mm, son débit nominal de 22 500 m³/h couvre les 20 000 m³/h d’un caisson et sa perte de charge initiale de 85 Pa respecte le plafond de 100 Pa. L’A5 est classé PM10, le B7 est trop étroit et limité à 11 000 m³/h, et les filtres PM1 du tableau atteignent 120 Pa.
 
 ### Q3.5
 
@@ -220,7 +224,9 @@ Le marquage lumineux permet **d’afficher uniquement le tracé de la discipline
 
 #### Solution
 
-Pour une longueur $L$ exprimée en mètres, on compte 320 DEL par mètre et un ruban commercial par tranche de 5 m, arrondi à l’entier supérieur. La puissance des rubans installés est de $8L$ watts. Le nombre de blocs vaut le quotient de cette puissance par 400 W, arrondi à l’entier supérieur.
+Pour une longueur $L$ exprimée en mètres, on compte 320 DEL par mètre et un ruban commercial par tranche de 5 m, arrondi à l’entier supérieur. La puissance des rubans installés est de $8L$ watts. On divise cette puissance par les 400 W nominaux d’un bloc et on arrondit à l’entier supérieur.
+
+Le DT8 limite aussi le courant à 16,5 A sous 24 V, soit $24\times16{,}5=396\ \mathrm W$ par bloc. À charge répartie uniformément, le cas le plus exigeant est le tennis avec $1\,176/3=392\ \mathrm W$ par bloc. Les nombres obtenus respectent donc cette limite.
 
 | Sport (DR4) | Longueur (m) | Nombre de DEL | Rubans de 5 m | Puissance (W) | Blocs 24 V / 400 W |
 |---|---:|---:|---:|---:|---:|
@@ -288,7 +294,7 @@ Le masque /24 réserve 8 bits pour les hôtes. Sur les $2^8$ adresses, on réser
 
 #### Solution
 
-Le DT12 indique notamment `172.16.2.1/24` pour la caméra d’accueil. Dans le préfixe commun `172.16.2`, on met les bits d’hôte à 0 pour le réseau, et tous à 1 pour la diffusion.
+Le DT12 indique notamment `172.16.2.1/24` pour la caméra d’accueil. On conserve le préfixe commun `172.16.2` et on met les huit bits du dernier octet à 0 pour le réseau et à 1 pour la diffusion.
 
 - **Adresse du sous-réseau sécurité** · `172.16.2.0`.
 - **Adresse de diffusion** · `172.16.2.255`.
@@ -402,7 +408,7 @@ En sortie du réducteur, l’énergie reste mécanique de rotation et la vitesse
 
 #### Solution
 
-**Un guidage par bagues de frottement** offre un compromis adapté à la rotation lente de la coque. Le DT7 lui attribue une précision supérieure au contact direct et une bonne aptitude à transmettre les efforts. Son coût est plus favorable que celui d’un guidage par éléments roulants.
+**Un guidage par bagues de frottement** offre un bon compromis si l’on suppose une vitesse de rotation modérée et que l’on cherche à limiter le coût. Le DTS7 lui attribue une précision supérieure à celle du contact direct et une bonne aptitude à transmettre les efforts. Son coût est plus favorable que celui d’un guidage par éléments roulants.
 
 ### QB.4
 
@@ -474,7 +480,7 @@ $$
 
 #### Solution
 
-L’angle requis de **57,85° autour de $Z$** est inférieur aux **60°** disponibles. L’angle requis de **77,59° autour de $Y$** est inférieur aux **85,96°** fournis par la course de 1,3 tour du pignon 2, qui restent dans la plage constructeur de $\pm90^\circ$. Atteindre exactement 90° demanderait environ 1,36 tour du pignon 2.
+L’angle requis de **57,85° autour de $Z$** est inférieur aux **60°** disponibles. L’angle requis de **77,59° autour de $Y$** est inférieur aux **85,96°** fournis par la course de 1,3 tour du pignon 2. Cette course suffit au balayage, mais ne permet pas de valider la totalité du débattement annoncé de $\pm90^\circ$. Atteindre exactement 90° demanderait environ 1,36 tour du pignon 2.
 
 Pour un point de l’esplanade, la rotation de la coque autour de $Y$ dépend de sa distance parcourue dans la longueur. Elle est maximale au bout des 100 m. Le capteur pivote ensuite autour de l’axe $Z$ porté par la coque. Son angle d’inclinaison est maximal pour le bord à 35 m dans le plan de la Q B.6, où sa projection dans le plan $XZ$ se réduit à la hauteur de 22 m. **Les excursions disponibles permettent de balayer toute l’esplanade dans le modèle géométrique du sujet.**
 

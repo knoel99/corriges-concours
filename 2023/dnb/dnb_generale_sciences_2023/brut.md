@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure une heure et vaut 50 points. Les deux disciplines sont à traiter sur la même copie, à raison de 30 minutes et 25 points chacune. La physique-chimie porte sur la montée du niveau marin, la composition du noyau du sodium, la dilatation de l’eau et l’altimétrie radar. Les sciences de la vie et de la Terre étudient la reproduction de la gracilaire et le rôle de l’idotée.
@@ -13,7 +15,7 @@ L’épreuve dure une heure et vaut 50 points. Les deux disciplines sont à trai
 ### Q1
 #### Solution
 
-L’augmentation du niveau marin rend **les inondations côtières plus fréquentes**. Elle peut aussi entraîner **l’infiltration d’eau de mer dans les eaux souterraines**, ce qui en détériore la qualité.
+En l’absence de mesures d’adaptation, l’augmentation du niveau marin rend **les inondations côtières plus fréquentes**. Elle peut aussi entraîner **l’infiltration d’eau de mer dans les eaux souterraines**, ce qui en détériore la qualité.
 
 ### Q2
 #### Solution
@@ -62,7 +64,7 @@ Le **schéma A** est correct. La cellule sexuelle mâle libérée dans l’eau a
 ### Q2
 #### Solution
 
-**Proposition 1. L’idotée transporte les cellules sexuelles mâles vers les cellules sexuelles femelles.** Le document 1 indique que les ovules restent fixés au pied femelle. Le document 2 rapporte que des cellules sexuelles mâles adhèrent au corps de l’idotée, qui se déplace d’une algue à l’autre.
+**Proposition 1. L’idotée joue un rôle dans la reproduction de l’algue rouge, en transportant les cellules sexuelles mâles vers les cellules sexuelles femelles.** Le document 1 indique que les ovules restent fixés au pied femelle. Le document 2 rapporte que des cellules sexuelles mâles adhèrent au corps de l’idotée, qui se déplace d’une algue à l’autre.
 
 ### Q3
 #### Solution

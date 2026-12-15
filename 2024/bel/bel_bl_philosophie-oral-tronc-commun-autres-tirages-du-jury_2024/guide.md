@@ -4,120 +4,178 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Oral de philosophie du tronc commun du concours BEL BL, session 2024. Le document source (« autres tirages du jury ») est la liste de quinze tirages, composés chacun d'une question et d'une notion séparées par « / » : le candidat tire l'un de ces couples et prépare un exposé qui articule la question et la notion, le présente au jury, puis répond à ses questions lors d'un entretien.
+Le rapport de l'oral commun de philosophie B/L 2024 précise dès la première page que le candidat tire un billet et **choisit un seul des deux sujets** séparés par « / ». Il annonce son choix au jury au moment du passage. Il dispose de 1 h 30 de préparation sans ouvrage, puis de 20 minutes d'exposé et de 10 minutes de questions.
 
-**Déroulement et enjeux.** L'épreuve évalue la capacité à problématiser un sujet classique en articulant deux notions (une question et un concept), à conduire une argumentation philosophique à l'oral, et à défendre sa lecture devant le jury. La prestation attendue comporte une introduction (définir les termes du tirage, poser une problématique qui les articule, annoncer le plan), un développement en deux ou trois axes appuyés sur des références précises (auteur, œuvre, date) et des exemples, et une conclusion qui répond à la problématique. Le jury poursuit par des questions sur les notions mobilisées ou sur des objections classiques : il faut répondre par des repères exacts, sans inventer de citation.
+Les seize billets de la page 7 sont repris dans l'ordre, y compris la dernière ligne sans puce. Q1 à Q6 figurent aussi sur le feuillet du 17 juin. Q7 à Q16 constituent les dix autres tirages du jury. Les repères Q1 à Q16, A et B sont ajoutés pour la lecture. Le gras dans le rapport indique le choix du candidat. Les deux propositions de chaque billet se lisent indépendamment.
 
-**Les quinze tirages.** Ils couvrent les grandes notions du programme de philosophie morale, politique, épistémologique et métaphysique : révolte et norme (Q1), évidence et désenchantement (Q2), tyrannie et attente (Q3), expérience de pensée et coutumes (Q4), neutralité et indépendance (Q5), musée et pardon (Q6), propriété de soi et don (Q7), voyage et réalité (Q8), doute de soi et révolution (Q9), sagesse et repas (Q10), cas de conscience et aliénation (Q11), amour comme devoir et herméneutique (Q12), droits et attention (Q13), scepticisme et suicide (Q14), plaisir et indignation (Q15). Ce corrigé traite les quinze tirages dans l'ordre exact du sujet (Q1 à Q15) : aucun n'est omis.
+**Méthode de travail recommandée.** Choisir un sujet et chercher seul des définitions, une problématique et un plan. Lire l'indication A ou B correspondante en cas de blocage, réessayer, puis seulement lire la solution. Les développements sont des trames argumentées à déployer à l'oral. Pour tenir les vingt minutes, approfondir les exemples, examiner une objection et reprendre les distinctions de l'introduction dans le raisonnement.
 
-**Méthode de travail recommandée.** Pour le tirage tiré, chercher seul les définitions, une problématique et un plan ; lire les indications ci-dessous en cas de blocage, réessayer, puis seulement lire la solution. Pour chaque tirage, retenir : la définition de la question et de la notion, la tension entre les deux, deux ou trois axes avec références, et la conclusion.
-
-**Limite de la source** : le fichier source ne contient que la liste des quinze tirages — aucune consigne détaillée de durée, aucun texte à expliquer, aucune figure, aucun rapport de jury n'y figurent. Les modalités de l'épreuve sont donc rappelées au niveau général, et les solutions ci-dessous sont des modèles d'exposé construits sur les seuls intitulés des tirages.
+Le jury invite notamment à confronter les sens courants des mots à leurs usages philosophiques. Il accepte aussi les apports des sciences humaines, par exemple pour traiter « Le repas ». Les rappels et les références sont des appuis possibles pour le sujet choisi.
 
 ### Q1 — A-t-on le droit de se révolter ? / Le normal et le pathologique
 
 > [!INDICATION]
-> Interroger le présupposé de la question : qu'est-ce qu'un « droit » — une permission morale, une prérogative juridique, un droit naturel ? Contre qui et au nom de quoi se révolte-t-on ?
+> **A.** Interroger le présupposé de la question : qu'est-ce qu'un « droit » — une permission morale, une prérogative juridique, un droit naturel ? Contre qui et au nom de quoi se révolte-t-on ?
 
 > [!INDICATION]
-> Articuler les deux termes du tirage : en quoi la réflexion sur le « normal » peut-elle déplacer la question de la révolte ? Penser à un ordre « normal » qui rend la vie indigne.
+> **B.** Une caractéristique rare est-elle nécessairement une maladie ? Examiner aussi le cas d'un trouble très répandu.
 
-Rappel de cours : droit naturel et droit positif — Locke (*Deuxième traité du gouvernement civil*, 1689) fonde un droit de résistance du peuple lorsque le pouvoir attente aux biens essentiels ; Kant (*Métaphysique des mœurs*, 1797, Doctrine du droit) refuse tout droit de révolte au nom du contrat originaire. Canguilhem (*Le Normal et le pathologique*, 1943) : la norme n'est pas une moyenne statistique ; le pathologique est une norme de vie dévalorisée, et une société peut rendre « normale » une norme morbide.
+Rappel de cours : Locke (*Deuxième traité du gouvernement civil*, 1689) et Kant (*Métaphysique des mœurs*, 1797, Doctrine du droit) abordent la résistance à partir de deux conceptions de l'autorité. Pour le second sujet, examiner le rapport entre santé et normativité chez Canguilhem (*Le Normal et le pathologique*, 1966).
 
 #### Solution
 
-**Problématique** : la révolte contre l'ordre établi est-elle un droit que la raison peut fonder, ou une faute que la société doit réprimer — et que devient ce débat lorsque la norme elle-même, le « normal », est soupçonnée d'être pathologique ?
+**A — A-t-on le droit de se révolter ?**
 
-On oppose classiquement deux réponses. Locke, dans le *Deuxième traité du gouvernement civil* (1689), fonde un droit de résistance : lorsque le pouvoir attente à la vie, à la liberté ou aux biens des citoyens, le peuple rentre en possession de son pouvoir suprême et peut se révolter. Kant, au contraire, dans la Doctrine du droit de la *Métaphysique des mœurs* (1797), refuse tout droit de révolte : l'état civil repose sur un contrat originaire, et nul ne peut s'y soustraire par la force ; la contestation passe par la liberté de la plume, non par les armes. Sophocle fait entendre les deux thèses dans *Antigone* (441 av. J.-C.) : Créon défend l'ordre de la cité, Antigone invoque des lois éternelles et non écrites contre son édit.
+**Problématique** : La révolte contre l'ordre établi est-elle un droit que la raison peut fonder, même quand la loi l'interdit ?
 
-La seconde notion déplace le débat. Pour Canguilhem, dans *Le Normal et le pathologique* (1943), la norme n'est pas une moyenne statistique : être normal, ce n'est pas être majoritaire, c'est vivre selon une norme dans laquelle on peut, en cas d'accident, revenir à la norme antérieure. Inversement, une société peut ériger en « normal » ce qui est morbide : la normalité est une valeur, non un constat. Le pathologique, ce n'est donc pas l'anormal en soi, c'est une norme de vie dévalorisée, vécue comme un obstacle.
+Dans *Antigone* de Sophocle (vers 441 av. J.-C.), Créon défend l'ordre de la cité, Antigone invoque des lois éternelles et non écrites contre son édit. Désobéir à un ordre pour ensevelir son frère peut se justifier sans que soit encore reconnu le droit de renverser le gouvernement. La révolte met en cause l'autorité même qui commande.
 
-Conclusion : on a le droit de se révolter non pas contre toute norme, mais contre un ordre qui rend la vie impossible ou indigne — la révolte ne nie pas la loi, elle vise à restaurer une normativité vivante. Le « normal » n'est pas le critère : une majorité peut être pathologique. Le droit de révolte se fonde ainsi moins sur une nature que sur la possibilité même de vivre selon des normes que l'on peut assumer.
+Peut-on tirer de l'injustice de certains ordres un droit de se soulever contre cette autorité ? On oppose classiquement deux réponses. Locke, dans le *Deuxième traité du gouvernement civil* (1689), fonde un droit de résistance : lorsque le pouvoir trahit durablement la confiance du peuple en portant atteinte à la vie, à la liberté ou aux biens des citoyens, le peuple rentre en possession de son pouvoir suprême et peut se révolter. Kant, au contraire, dans la Doctrine du droit de la *Métaphysique des mœurs* (1797), refuse tout droit de révolte. Qui pourrait trancher en dernier ressort entre le souverain et les insurgés si chacun pouvait se déclarer juge de la validité des lois ? La critique publique demeure possible.
+
+Mais si l'autorité supprime tout recours contre ses propres abus, exiger son autorisation pour résister revient à livrer les gouvernés à son arbitraire. L'article 2 de la Déclaration de 1789 inscrit la résistance à l'oppression parmi les droits naturels. Reste à distinguer une oppression d'une décision qui nous déplaît.
+
+**On peut alors justifier la révolte au nom des droits qu'un pouvoir devait garantir. Cela exige de montrer la gravité de l'oppression et l'insuffisance des recours ordinaires. Le seul mécontentement ne suffit pas.**
+
+**B — Le normal et le pathologique**
+
+**Problématique** : À partir de quel critère une différence devient-elle pathologique ?
+
+« Normal » désigne tantôt ce qui se rencontre le plus souvent, tantôt ce qui est estimé souhaitable. Être gaucher est peu fréquent sans être pathologique. Inversement, un trouble peut devenir fréquent sans cesser d'entraver la vie. Le constat statistique n'établit donc pas à lui seul la valeur d'une différence.
+
+Pour Canguilhem, dans *Le Normal et le pathologique* (1966, à partir de sa thèse de 1943), la norme n'est pas une moyenne statistique. Un organisme malade peut encore vivre selon une norme, mais dans des conditions plus étroites. Si la moindre variation du milieu rompt un équilibre jusque-là stable, la régularité de cet équilibre ne suffit pas à définir la santé.
+
+Guérir peut ainsi signifier apprendre à vivre autrement. La santé se manifeste dans la capacité d'instituer de nouvelles normes face aux changements du milieu.
+
+**Le pathologique se reconnaît à une réduction des possibilités de vie. Il faut rapporter l'écart mesuré à l'activité du vivant dans son milieu.**
 
 > [!METHODE]
-> Pour un tirage « question / notion », chercher d'abord ce que la notion change à la question (ici : le critère de la révolte n'est pas la majorité, mais la possibilité de vivre selon des normes assumées).
+> Distinguer le droit reconnu par un ordre juridique et les raisons qui peuvent justifier la contestation de cet ordre.
 
 > [!PIEGE]
-> Ne pas réduire la révolte à une désobéissance individuelle : la question porte sur le droit, donc sur la légitimité politique, pas sur le tempérament du révolté.
+> Une moyenne décrit une population. Pour juger de la santé, demander aussi ce que le vivant peut faire quand le milieu change.
 
 ### Q2 — Peut-on nier l'évidence ? / Le désenchantement
 
 > [!INDICATION]
-> Que signifie « évidence » en philosophie — ce qui s'impose à l'esprit, ou ce qui se constate statistiquement ? Interroger la forme de la question : « peut-on » vise la possibilité logique, pas seulement pratique.
+> **A.** Est-ce la même chose de dire le contraire de ce qu'on voit, de suspendre son jugement et de se convaincre du contraire ?
 
 > [!INDICATION]
-> Relier les deux termes : que reste-t-il des « évidences » quand le monde est désenchanté ? Penser à ce que la rationalisation moderne a éliminé, puis à ce qu'elle a laissé.
+> **B.** Comparer la déception d'un spectateur qui découvre un trucage et la rationalisation des explications du monde. Que perd-on dans chacun des cas ?
 
-Rappel de cours : chez Descartes (*Méditations métaphysiques*, 1641), l'évidence est claire et distincte, et le doute hyperbolique bute sur le cogito. Weber (conférences de 1919, *Le Savant et le Politique*) : le « désenchantement du monde » (*Entzauberung der Welt*) désigne l'élimination des explications magiques ; Horkheimer et Adorno (*Dialectique de la raison*, 1947) : la raison devient instrumentale.
+Rappel de cours : Chez Descartes (*Méditations métaphysiques*, 1641), le doute hyperbolique bute sur le cogito. Chez Weber, le « désenchantement du monde » désigne le recul du recours à la magie. Horkheimer et Adorno (*Dialectique de la raison*, 1947) examinent la raison instrumentale.
 
 #### Solution
 
-**Problématique** : que signifie « nier l'évidence », cette négation est-elle seulement possible, et que change le fait que le monde moderne soit, selon Weber, « désenchanté » ?
+**A — Peut-on nier l'évidence ?**
 
-L'évidence, au sens cartésien, est ce qui s'impose à l'esprit avec une clarté et une distinction telles qu'on ne peut en douter sans le supposer. Dans les *Méditations métaphysiques* (1641), Descartes pousse le doute jusqu'à l'hyperbole, mais le doute lui-même révèle une évidence irréfutable : le cogito — « je pense, donc je suis ». Nier l'évidence, c'est donc encore produire de l'évidence : le scepticisme se détruit lui-même au moment où il s'énonce.
+**Problématique** : Peut-on réellement refuser son assentiment à ce qui s'impose à l'esprit ?
 
-Le désenchantement désigne, chez Max Weber (conférences de 1919 reprises dans *Le Savant et le Politique*), l'élimination progressive des explications magiques et religieuses du monde : la rationalisation laisse un monde « désenchanté », où ne restent que des moyens calculables pour des fins que chacun doit se choisir lui-même — d'où la « guerre des dieux », le pluralisme inconciliable des valeurs ultimes. Horkheimer et Adorno, dans la *Dialectique de la raison* (1947), complètent le diagnostic : la raison est devenue instrumentale, elle calcule des moyens sans pouvoir se donner des fins.
+On peut nier en paroles un fait qu'on sait vrai. Le mensonge atteste alors la force de l'évidence pour le menteur. On peut aussi rectifier une impression. Le bâton à demi plongé dans l'eau paraît brisé. Le retirer permet de récuser le jugement porté sur lui, bien que l'apparence demeure lorsqu'on le replonge.
 
-Peut-on nier l'évidence ? Comme méthode, oui : le doute est fécond, il empêche d'affirmer sans preuve. Comme position définitive, non : vivre suppose des évidences (la causalité, la confiance dans la parole d'autrui). Dans un monde désenchanté, les seules évidences sont celles de la science mesurable et du droit ; les nier, c'est refuser ce qui se démontre ou ce qui oblige — possible intellectuellement, ruineux politiquement. La question se déplace : non pas « nier l'évidence », mais choisir quelles évidences on juge dignes de créance.
+L'évidence, au sens cartésien, suppose une perception claire et distincte. Dans les *Méditations métaphysiques* (1641), Descartes pousse le doute jusqu'à l'hyperbole. Suspendre son assentiment ne revient pas à établir le contraire. Or, dans la deuxième méditation, même si je me trompe, j'existe au moment où je pense. Dire intérieurement que je n'existe pas accomplit l'acte qui dément ma négation. C'est le sens du « je pense, donc je suis » du *Discours de la méthode* (1637, IV).
+
+**On peut contester ce qui passe pour évident. Certaines évidences résistent pourtant à la négation jusque dans l'acte par lequel on tente de les récuser.**
+
+**B — Le désenchantement**
+
+**Problématique** : Perdre une illusion, est-ce nécessairement perdre le pouvoir de s'émerveiller ?
+
+Le désenchantement est d'abord une déception. Découvrir le trucage d'un spectacle peut dissiper le charme qu'il exerçait. Mais la déception suppose une attente déçue, tandis qu'un monde peut être dit désenchanté même par ceux qui se réjouissent de mieux le comprendre.
+
+Dans sa conférence sur la vocation de savant (1917, publiée en 1919), Max Weber décrit la conviction que les événements peuvent, en principe, être maîtrisés par le calcul. L'usager d'un tramway peut tout ignorer du moteur et compter sur une explication technique. Le recours à des puissances magiques recule sans que chacun devienne savant ni que toute religion disparaisse.
+
+Cette rationalisation ne tranche pas les conflits de valeurs. Savoir rendre un trajet plus rapide laisse ouverte la question de savoir à quelles fins consacrer le temps gagné. Horkheimer et Adorno, dans la *Dialectique de la raison* (1947), interrogent à leur tour la réduction de la raison au calcul des moyens.
+
+**Le désenchantement modifie le genre d'explications que nous attendons du monde. Il laisse ouverte la question de son sens et rend possible une admiration instruite de ses mécanismes.**
 
 > [!METHODE]
-> Distinguer trois registres : la possibilité logique de nier (le doute comme méthode), la possibilité existentielle (vivre en niant tout), et la valeur politique de l'évidence.
+> Tester la négation sur deux cas distincts, une apparence sensible et la certitude d'exister au moment où l'on doute.
 
 > [!PIEGE]
-> Ne pas confondre « évidence » au sens cartésien (clarté intellectuelle) et « évidence » au sens courant (ce qui saute aux yeux) : le désenchantement porte sur les croyances, pas sur la méthode.
+> Distinguer la possibilité d'expliquer un mécanisme et la capacité de justifier une fin.
 
 ### Q3 — Qu'est-ce qu'un tyran ? / L'attente
 
 > [!INDICATION]
-> Interroger la définition : le tyran se définit-il par sa personne (ses passions), par sa fonction (gouverner seul), ou par le consentement de ceux qu'il gouverne ?
+> **A.** Interroger la définition : le tyran se définit-il par sa personne (ses passions), par sa fonction (gouverner seul), ou par le consentement de ceux qu'il gouverne ?
 
 > [!INDICATION]
-> Quel rôle joue le temps dans la domination ? Penser à ce que fait le pouvoir quand il fait attendre — promesses, procès, décisions différées.
+> **B.** Quel rôle joue le temps dans la domination ? Comparer celui qu'on fait attendre indéfiniment et celui qui guette le moment d'agir.
 
-Rappel de cours : Platon (*La République*, livres VIII-IX) : le tyran est l'homme aux désirs désordonnés, vivant dans la crainte. Aristote (*Politique*) : le tyran gouverne contre l'intérêt commun. La Boétie (*Discours de la servitude volontaire*, 1576) : le pouvoir du tyran ne tient que au consentement. Arendt (*Les Origines du totalitarisme*, 1951) : terreur et atomisation. Kafka (*Le Procès*, 1925) : l'attente indéfinie comme ressort du pouvoir.
+Rappel de cours : Platon (*La République*, livres VIII-IX) décrit l'homme aux désirs désordonnés, vivant dans la crainte. Aristote (*Politique*) et La Boétie (*Discours de la servitude volontaire*, 1576) permettent d'interroger l'intérêt servi et les soutiens du pouvoir. Arendt (*Les Origines du totalitarisme*, 1951) distingue la tyrannie de la domination totalitaire, qui vise à détruire jusqu'à la spontanéité des individus. Pour l'attente, Kafka (*Le Procès*, 1925) met en scène la dépendance à l'égard d'une décision.
 
 #### Solution
 
-**Problématique** : qu'est-ce qui fait le tyran — une nature, un régime, le consentement des sujets ? et en quoi l'attente est-elle l'instrument de sa domination ?
+**A — Qu'est-ce qu'un tyran ?**
 
-Platon décrit le tyran dans *La République* (livres VIII-IX, env. 375 av. J.-C.) : né de la démocratie débridée, l'homme tyrannique est livré aux désirs les plus sauvages, il vit dans la crainte permanente, ne connaît ni ami ni maître, et ne gouverne que par la force. Aristote, dans la *Politique*, ajoute que le tyran gouverne contre l'intérêt commun et se maintient par la crainte et la division des sujets.
+**Problématique** : Qu'est-ce qui fait le tyran — une nature, un régime, le consentement des sujets ?
 
-La Boétie renverse la question dans le *Discours de la servitude volontaire* (1576) : le tyran n'a de pouvoir que celui que le peuple lui cède volontairement ; la tyrannie repose sur l'habitude et le consentement. Arendt, dans *Les Origines du totalitarisme* (1951), montre que la tyrannie moderne ajoute à cette violence l'atomisation des individus et la terreur idéologique.
+Un chef peut décider seul dans une urgence et rendre compte ensuite de ses décisions. Un pouvoir personnel peut, à l'inverse, garder une apparence de légalité tout en éliminant ceux qui le contestent. Dans la *Politique* (III, 7), Aristote distingue la royauté, orientée vers l'intérêt commun, de sa déviation, la tyrannie, qui sert l'intérêt du gouvernant.
 
-L'attente en est le ressort ordinaire. Le pouvoir tyrannique fait attendre : promesses jamais tenues, procès interminables, décisions arbitraires différées — comme dans *Le Procès* de Kafka (1925), où l'accusé attend en vain une sentence qui ne vient jamais. Qui attend ne se révolte pas : l'attente immobilise, maintient dans la dépendance. Le tyran est donc celui qui concentre le pouvoir et fait attendre ; ni la seule nature ni le seul consentement ne suffisent à le définir, c'est la structure même de la domination — faire attendre — qui le constitue.
+Platon décrit le tyran dans *La République* (livres VIII-IX, env. 375 av. J.-C.). Issu d'une démocratie débridée, l'homme tyrannique est livré aux désirs les plus sauvages et vit dans la crainte permanente. Celui qui commande à tous se montre ainsi incapable de se gouverner lui-même.
+
+La Boétie renverse la question dans le *Discours de la servitude volontaire* (1576). L'habitude d'obéir et les avantages distribués aux serviteurs du pouvoir expliquent comment un seul en domine tant d'autres. Cette coopération peut être intéressée ou résignée. Elle ne vaut pas approbation libre.
+
+**Le tyran est le gouvernant qui subordonne la communauté à ses fins propres et soustrait sa volonté au contrôle des gouvernés. La peur et les dépendances qu'il entretient expliquent la durée de sa domination.**
+
+**B — L'attente**
+
+**Problématique** : Comment l'attente d'un événement qui ne dépend pas de nous peut-elle devenir une manière d'agir ?
+
+Attendre, c'est vivre le présent en fonction d'un avenir qui tarde. Celui qui attend une décision peut renoncer à tout projet tant qu'il ignore la réponse. Le pouvoir de faire attendre entretient alors une dépendance. Dans *Le Procès* de Kafka (1925), Josef K. multiplie les démarches sans obtenir d'éclaircissement décisif sur l'accusation, jusqu'à son exécution.
+
+Pourtant, la personne qui attend un enfant à la sortie de l'école observe la foule pour le reconnaître. Le délai n'est plus un vide. L'événement à venir sélectionne ce qui mérite attention. Même l'activité fébrile de Josef K. reste captive du tribunal, tandis que la personne immobile devant l'école se tient prête à intervenir. L'agitation ne mesure donc pas la part active de l'attente.
+
+**L'attente tourne à l'attentisme quand l'avenir suspend toute initiative. Elle devient attentive quand elle organise ce qu'on peut déjà percevoir ou préparer, sans prétendre hâter l'événement.**
 
 > [!METHODE]
-> Pour définir un régime politique, croiser trois points de vue : l'anthropologie (quels désirs gouvernent le tyran ?), la sociologie (qui consent ?), la phénoménologie du pouvoir (comment le temps est-il utilisé ?).
+> Comparer le pouvoir d'un seul exercé pour tous et le pouvoir qu'un seul exerce à son profit.
 
 > [!PIEGE]
-> Ne pas définir le tyran seulement par la cruauté : la tyrannie ordinaire passe par l'attente, l'arbitraire et l'isolement, pas seulement par la violence spectaculaire.
+> Le jury relève qu'une distinction entre attente passive et attente active doit servir à construire le problème et le plan. Une définition liminaire ne suffit pas.
 
 ### Q4 — Qu'est-ce qu'une expérience de pensée ? / Les coutumes
 
 > [!INDICATION]
-> Qu'est-ce qui distingue une « expérience de pensée » d'une simple hypothèse ou d'une fiction littéraire ? Quel rôle joue l'imagination dans la connaissance ?
+> **A.** Qu'est-ce qui distingue une « expérience de pensée » d'une simple hypothèse ou d'une fiction littéraire ? Quel rôle joue l'imagination dans la connaissance ?
 
 > [!INDICATION]
-> En quoi les coutumes ressemblent-elles à des expériences accumulées ? Et pourquoi faut-il s'en méfier — qu'est-ce qu'une coutume fonde exactement ?
+> **B.** Qu'est-ce qui distingue une coutume d'une habitude personnelle et d'une loi écrite ? Pourquoi un usage oblige-t-il même sans sanction officielle ?
 
-Rappel de cours : Galilée (*Dialogue sur les deux grands systèmes du monde*, 1632) : le navire en mouvement. Einstein (relativité, 1905/1916) : le train et l'éclair. Descartes (*Méditations*, 1641) : le malin génie. Condillac (*Traité des sensations*, 1754) : la statue. Montaigne (*Essais*, 1580, « De la coutume »), Pascal (*Pensées*, 1670), Hume (*Enquête sur l'entendement humain*, 1748) : la coutume (*custom*) fonde la croyance en la causalité.
+Rappel de cours : Galilée (*Dialogue sur les deux grands systèmes du monde*, 1632) imagine les conditions de navigation. Einstein compare le train et la voie. Descartes (*Méditations*, 1641) suppose un malin génie. Condillac (*Traité des sensations*, 1754) imagine une statue. Pour les coutumes, confronter Montaigne (*Essais*, 1580) et Pascal (*Pensées*, 1670) au sens de l'habitude chez Hume (*Enquête sur l'entendement humain*, 1748).
 
 #### Solution
 
-**Problématique** : qu'est-ce qu'une « expérience de pensée », et en quoi les coutumes sont-elles, elles aussi, des expériences — collectives et accumulées — qu'il faut savoir interroger ?
+**A — Qu'est-ce qu'une expérience de pensée ?**
 
-Une expérience de pensée (*Gedankenexperiment*) est une situation imaginée, que l'on construit pour en tirer des conséquences que l'expérience réelle ne permettrait pas d'atteindre. Galilée, dans le *Dialogue sur les deux grands systèmes du monde* (1632), imagine un navire en mouvement : les phénomènes observés au fond de la cale sont identiques à ceux d'un navire au port, ce qui fonde le principe de relativité du mouvement. Einstein généralise la démarche dans sa théorie de la relativité (article de 1905, vulgarisé en 1916) avec l'image du train et de l'éclair.
+**Problématique** : Comment un scénario imaginé peut-il nous apprendre quelque chose que nous n'avons pas simplement mis dans ses prémisses ?
 
-Les sciences de l'esprit en usent aussi : Descartes, dans les *Méditations métaphysiques* (1641), imagine un « malin génie » trompeur pour tester la solidité de nos connaissances ; Condillac, dans le *Traité des sensations* (1754), imagine une statue à qui l'on rendrait un à un les sens pour voir naître l'esprit. L'expérience de pensée isole des possibles que le réel mélange.
+Une expérience de pensée (*Gedankenexperiment*) est une situation imaginée, que l'on construit pour mettre à l'épreuve une hypothèse. Galilée, dans le *Dialogue sur les deux grands systèmes du monde* (1632), imagine un navire en mouvement. Dans la cabine close, les gouttes tombent dans le même récipient au repos et en translation rectiligne uniforme, puisqu'elles participent déjà au mouvement du navire. L'expérience mécanique interne ne distingue pas ces deux états. Une secousse changerait les conditions du raisonnement. Ce qu'on découvre, c'est qu'une goutte qui tombe droit dans le récipient ne prouve pas, comme on pourrait le croire, que le navire est immobile.
 
-Les coutumes sont comme des expériences de pensée collectives, accumulées par les générations : Montaigne, dans les *Essais* (1580, « De la coutume »), remarque que nous ne jugeons bien que selon les coutumes de notre pays, et qu'il ne faut pas changer aisément les lois reçues. Pascal, dans les *Pensées* (1670), en fait une « seconde nature ». Hume, dans l'*Enquête sur l'entendement humain* (1748), va plus loin : c'est la coutume (*custom*), l'habitude, qui fonde notre croyance en la causalité et en l'uniformité de la nature — non une évidence rationnelle.
+Le dispositif peut être réalisable. Ce qui importe est d'isoler ce dont dépend la conclusion. Einstein, dans son exposé de la relativité restreinte et générale (§ 9), imagine deux éclairs qui frappent la voie en deux points distincts, simultanément pour l'observateur du quai. Leur simultanéité ne vaut plus dans le référentiel du train qui se déplace de l'un de ces points vers l'autre.
 
-Conclusion : l'expérience de pensée permet de sortir des coutumes pour tester les principes ; les coutumes, inversement, sont le sol à partir duquel toute expérience de pensée doit être comprise. Toutes deux rappellent que ce qui va de soi mérite d'être interrogé.
+Descartes recourt à cette démarche en philosophie. Dans les *Méditations métaphysiques* (1641), il imagine un « malin génie » trompeur pour tester la solidité de nos connaissances. Le doute reste instructif même si aucun trompeur n'existe. Condillac, dans le *Traité des sensations* (1754), imagine une statue à qui l'on donnerait un à un les sens pour voir naître l'esprit. L'expérience de pensée isole des possibles que le réel mélange.
+
+**À la différence d'une simple fiction, l'expérience de pensée oblige à tirer les conséquences d'hypothèses explicites. Sa portée dépend des raisons qui justifient ces hypothèses et le passage à la conclusion.**
+
+**B — Les coutumes**
+
+**Problématique** : Comment des manières de faire contingentes en viennent-elles à nous obliger ?
+
+S'asseoir toujours à la même place peut être une habitude personnelle. Réserver une place d'honneur à un invité devient une coutume quand le groupe transmet cet usage et comprend son omission comme un affront. L'attente partagée donne alors à la régularité la force d'une règle.
+
+Montaigne, dans les *Essais* (1580, I, « De la coutume et de ne changer aisément une loi reçue »), montre que nous prenons volontiers les usages de notre pays pour la raison elle-même. Pascal, dans les *Pensées* (1670), en fait une « seconde nature ». Chez Hume, dans l'*Enquête sur l'entendement humain* (1748), la coutume désigne plus largement l'habitude qui nous fait attendre d'une cause familière son effet habituel. Ce mécanisme explique une attente, sans justifier une obligation sociale.
+
+Rompre un usage peut troubler une entente utile. Pourtant, si la place d'honneur revient toujours aux mêmes et marque l'infériorité des autres, la durée de la pratique ne la justifie pas.
+
+**Les coutumes coordonnent les conduites en rendant les attentes prévisibles. Leur autorité peut être jugée à partir de leurs effets sur ceux qui les suivent et ceux qu'elles excluent.**
 
 > [!METHODE]
-> Une expérience de pensée se reconnaît à sa structure : on imagine une situation, on en déduit des conséquences, on teste ainsi un principe sans toucher au réel.
+> Préciser ce que l'on fait varier par la pensée et ce que l'on maintient constant. Chercher ensuite ce qui invaliderait la conclusion.
 
 > [!PIEGE]
 > Ne pas croire que la coutume prouve quoi que ce soit : pour Hume, elle fonde la croyance, non la connaissance démonstrative.
@@ -125,78 +183,122 @@ Conclusion : l'expérience de pensée permet de sortir des coutumes pour tester 
 ### Q5 — Les sciences doivent-elles être neutres ? / L'indépendance
 
 > [!INDICATION]
-> Interroger le verbe « devoir » : s'agit-il d'une exigence morale, d'une condition de scientificité, ou d'une illusion ? Que veut dire « neutre » — sans valeurs, ou sans parti pris dans la méthode ?
+> **A.** Interroger le verbe « devoir » : s'agit-il d'une exigence morale, d'une condition de scientificité, ou d'une illusion ? Que veut dire « neutre » — sans valeurs, ou sans parti pris dans la méthode ?
 
 > [!INDICATION]
-> À quoi sert l'indépendance du savant ? Contre quels pouvoirs la science doit-elle se défendre pour rester crédible ?
+> **B.** Peut-on être indépendant tout en ayant besoin d'autrui ? Comparer une personne, un État et un chercheur.
 
-Rappel de cours : Weber, « Le Savant et le Politique » (1919) : « neutralité axiologique » (*Wertfreiheit*) — séparer jugements de fait et jugements de valeur, sans nier que le choix des objets engage des valeurs. Bacon (*Novum Organum*, 1620) : la connaissance vise à soumettre la nature au bénéfice des hommes. Montesquieu (*De l'esprit des lois*, 1748, livre XI, chapitre 6) : séparation des pouvoirs et liberté politique. Kant, « Qu'est-ce que les Lumières ? » (1784) : l'usage public de la raison doit être libre.
+Rappel de cours : Weber distingue jugements de fait et jugements de valeur, sans nier que le choix des objets engage des valeurs. Bacon (*Novum Organum*, 1620) : la connaissance vise à soumettre la nature au bénéfice des hommes. Montesquieu (*De l'esprit des lois*, 1748, livre XI, chapitre 6) : séparation des pouvoirs et liberté politique. Kant, « Qu'est-ce que les Lumières ? » (1784) : l'usage public de la raison doit être libre.
 
 #### Solution
 
-**Problématique** : les sciences doivent-elles être « neutres » par rapport aux valeurs — et que signifie l'indépendance du savant dans une société démocratique ?
+**A — Les sciences doivent-elles être neutres ?**
 
-Weber, dans « Le Savant et le Politique » (1919), distingue les jugements de fait et les jugements de valeur : le savant doit pratiquer la « neutralité axiologique » (*Wertfreiheit*) dans sa recherche et son enseignement — non parce que la science serait sans valeurs (le choix des objets d'étude engage toujours des valeurs), mais parce que la méthode doit rester indifférente aux fins poursuivies : elle établit ce qui est, non ce qui doit être.
+**Problématique** : Les sciences doivent-elles être neutres par rapport aux valeurs pour produire des connaissances objectives ?
 
-Cette neutralité a ses limites. Bacon, dans le *Novum Organum* (1620), assigne à la science le but de soumettre la nature au bénéfice des hommes — la connaissance n'est pas désintéressée. Adorno et Horkheimer montrent que la neutralité peut aussi servir le pouvoir établi. La science doit donc être neutre dans ses procédures — vérification, réfutation possible, discussion collégiale — mais engagée dans le choix de ses questions.
+Mesurer la pollution d'un quartier plutôt que d'un autre engage des priorités. Une fois l'enquête entreprise, choisir les seules données favorables au financeur ruinerait pourtant sa valeur. Weber, dans sa conférence sur la vocation de savant (publiée en 1919), distingue les jugements de fait et les jugements de valeur. La « neutralité axiologique » (*Wertfreiheit*) interdit de présenter un choix de fins comme une vérité établie par la science.
 
-L'indépendance du savant en est la condition. Montesquieu, dans *De l'esprit des lois* (1748, livre XI, chapitre 6), fonde la liberté politique sur la séparation des pouvoirs ; l'indépendance de la connaissance en est le prolongement moderne : Kant, dans « Qu'est-ce que les Lumières ? » (1784), exige que l'usage public de la raison soit libre en toutes choses. L'indépendance se garantit par des institutions — universités, revues à comité de lecture, protection contre les pressions politiques et économiques.
+Cette neutralité a ses limites. Bacon, dans le *Novum Organum* (1620), assigne à la science le but de soumettre la nature au bénéfice des hommes — la connaissance n'est pas désintéressée. L'enquête sur la pollution peut établir qui est le plus exposé et quels moyens réduiraient l'exposition. À elle seule, elle ne décide pas de la répartition équitable des coûts.
 
-Conclusion : les sciences doivent être neutres dans leur méthode, non dans leurs fins ; l'indépendance du savant n'est pas un privilège, c'est la condition pour que la neutralité de méthode soit réelle.
+Enfin, traiter à égalité une hypothèse réfutée et une hypothèse corroborée serait un parti pris contre les preuves. L'impartialité oblige à les apprécier selon les mêmes critères et peut conduire à trancher.
+
+**Les sciences doivent être neutres dans leurs procédures — vérification, réfutation possible, discussion collégiale — sans éluder la responsabilité qui accompagne le choix de leurs questions et de leurs usages.**
+
+**B — L'indépendance**
+
+**Problématique** : L'indépendance suppose-t-elle qu'on puisse se passer d'autrui ou qu'on puisse lui résister ?
+
+Un jeune adulte qui gagne sa vie acquiert une indépendance matérielle. Il dépend pourtant de clients ou d'un employeur. Ce qu'il a gagné se mesure à la possibilité de refuser une exigence sans perdre tous ses moyens d'existence. De même, un État indépendant peut passer des accords avec d'autres sans leur abandonner le pouvoir de déterminer sa politique.
+
+Montesquieu, dans *De l'esprit des lois* (1748, livre XI, chapitre 6), fonde la liberté politique sur la séparation des pouvoirs. Que des pouvoirs se limitent mutuellement peut protéger les citoyens d'une volonté arbitraire. L'indépendance de jugement requiert elle aussi des appuis. Kant, dans « Qu'est-ce que les Lumières ? » (1784), exige que l'usage public de la raison soit libre en toutes choses.
+
+Un savant dépend du travail de ses pairs pour éprouver ses résultats. Des institutions — universités, revues à comité de lecture, protections contre les pressions politiques et économiques — peuvent lui permettre de publier une conclusion qui déplaît à son financeur.
+
+**L'indépendance est la capacité effective de décider et de juger sans être à la merci d'une volonté étrangère. Des dépendances réciproques et réglées peuvent la soutenir.**
 
 > [!METHODE]
 > Toujours distinguer deux niveaux : la méthode (où la neutralité s'impose) et le choix des questions (où des valeurs s'engagent nécessairement).
 
 > [!PIEGE]
-> Ne pas croire que la neutralité signifie l'absence de valeurs : Weber la exige précisément parce que le savant a des valeurs — il doit seulement ne pas les imposer comme des vérités scientifiques.
+> Ne pas croire que la neutralité signifie l'absence de valeurs. Weber l'exige précisément parce que le savant a des valeurs qu'il pourrait imposer comme des vérités scientifiques.
 
 ### Q6 — Qu'est-ce qu'un musée ? / Le pardon
 
 > [!INDICATION]
-> Interroger l'institution : que fait un musée à l'œuvre — la conserve, la transmet, ou la déplace de son monde d'origine ? D'où vient le mot ?
+> **A.** Interroger l'institution : que fait un musée à l'œuvre — la conserve, la transmet, ou la déplace de son monde d'origine ? D'où vient le mot ?
 
 > [!INDICATION]
-> Que signifie « pardonner » — effacer, oublier, ou autre chose ? Penser à ce que le pardon change pour celui qui pardonne et pour l'avenir.
+> **B.** Que signifie « pardonner » — effacer, oublier, ou autre chose ? Penser à ce que le pardon change pour celui qui pardonne et pour l'avenir.
 
-Rappel de cours : le *mouseîon* grec, le Musée d'Alexandrie (IIIe s. av. J.-C.), le Louvre ouvert au public en 1793, Malraux et « le musée imaginaire » (1947), Heidegger (« L'Origine de l'œuvre d'art », 1935-1936). Le pardon : Arendt (*Condition de l'homme moderne*, 1958), Jankélévitch (*Le Pardon*, 1967), Ricoeur (*La Mémoire, l'Histoire, l'Oubli*, 2000).
+Rappel de cours : le *mouseîon* grec, le Musée d'Alexandrie (IIIe s. av. J.-C.), le Louvre ouvert au public en 1793, Malraux et « le musée imaginaire » (1947), Heidegger (« L'Origine de l'œuvre d'art », 1935-1936). Le pardon : Arendt (*Condition de l'homme moderne*, 1958), Jankélévitch (*Le Pardon*, 1967), Ricœur (*La Mémoire, l'Histoire, l'Oubli*, 2000).
 
 #### Solution
 
-**Problématique** : qu'est-ce qu'un musée — un lieu qui conserve les œuvres et les transmet, ou qui les soustrait au monde ? et que signifie pardonner : effacer une faute ou en libérer l'avenir ?
+**A — Qu'est-ce qu'un musée ?**
 
-Le mot vient du *mouseîon* grec, temple des Muses : le Musée d'Alexandrie (IIIe siècle av. J.-C.) rassemblait les livres et les savants. Le musée moderne naît avec la Révolution française (ouverture du Louvre au public en 1793) : l'œuvre, arrachée au palais et à l'Église, devient patrimoine commun. Malraux invente en 1947 « le musée imaginaire » : la reproduction rapproche les œuvres de tous, partout. Pour Heidegger (« L'Origine de l'œuvre d'art », 1935-1936), l'œuvre a besoin d'être « recueillie » pour exister comme œuvre — mais le musée la coupe aussi de son monde originaire (l'autel, le palais, le rituel).
+**Problématique** : Qu'est-ce qu'un musée — un lieu qui conserve les œuvres et les transmet, ou qui les soustrait au monde ?
 
-Le pardon a une tout autre structure. Arendt, dans *Condition de l'homme moderne* (1958), en fait l'acte par lequel les hommes se libèrent du caractère irréversible des actes : sans pardon, toute faute enfermerait à jamais dans le passé. Jankélévitch, dans *Le Pardon* (1967), en fait quelque chose de presque indicible, qui excède la justice et l'économie du châtiment. Ricoeur, dans *La Mémoire, l'Histoire, l'Oubli* (2000), précise : pardonner n'est pas oublier — la mémoire demeure, mais la dette est remise, l'offense n'est plus exigée.
+Le mot vient du *mouseîon* grec, lieu consacré aux Muses. Le Musée d'Alexandrie (IIIe siècle av. J.-C.) réunissait des savants. L'ouverture du Louvre au public en 1793 marque une étape du musée moderne. Une collection jusque-là royale devient un patrimoine à partager. Mais les fossiles d'un musée d'histoire naturelle suffisent à montrer qu'un musée n'est pas défini par la seule présence d'œuvres d'art.
 
-Lien : le musée « pardonne » lui aussi au passé en le conservant vivant au lieu de le laisser mourir ; pardonner, c'est accueillir ce qui a été sans le réduire à une faute à expier. Musée et pardon sont deux façons de faire droit au passé sans s'y asservir.
+Sélectionner, conserver, étudier et présenter un objet transforme son statut. Un retable, déplacé de l'église à la galerie, permet la comparaison de plusieurs techniques de peinture. En revanche, sa fonction dans une cérémonie devient difficile à saisir. Heidegger, dans « L'Origine de l'œuvre d'art » (1935-1936), interroge cette perte du monde auquel appartenait l'œuvre.
+
+Le *Musée imaginaire* de Malraux (1947) étend par la reproduction les rapprochements possibles entre des œuvres éloignées. Mais une photographie qui ramène deux tableaux à la même taille peut en masquer les dimensions réelles.
+
+**Le musée est une institution de conservation et de transmission qui rend des objets accessibles à un regard nouveau. Son travail d'interprétation doit aussi rendre perceptible ce que leur déplacement a changé.**
+
+**B — Le pardon**
+
+**Problématique** : Que peut changer le pardon si la faute est irréversible ?
+
+Excuser une absence en apprenant qu'elle était inévitable, c'est lever le reproche. Pardonner une promesse délibérément trahie suppose au contraire que l'on puisse encore en imputer la faute. L'oubli ferait disparaître le souvenir de ce qu'il y aurait à pardonner.
+
+Arendt, dans *Condition de l'homme moderne* (1958), fait du pardon l'acte par lequel les hommes se libèrent des conséquences de l'irréversibilité de l'action. Sans pardon, toute faute risque d'enfermer son auteur dans le passé. Jankélévitch, dans *Le Pardon* (1967), souligne que le pardon excède le calcul des compensations. On ne peut donc le réclamer comme le prix d'une réparation.
+
+Chez Ricœur, dans *La Mémoire, l'Histoire, l'Oubli* (2000), pardonner permet de dissocier l'agent de son acte. Je peux renoncer à réduire un ami à sa trahison tout en lui demandant de réparer le tort causé et sans lui accorder aussitôt la même confiance.
+
+**Le pardon transforme la relation à l'auteur d'une faute reconnue. Il ouvre un avenir sans effacer le passé ni imposer la réconciliation.**
 
 > [!METHODE]
-> Pour un tirage qui rapproche deux notions en apparence étrangères (ici le musée et le pardon), chercher le point commun abstrait : faire droit au passé sans s'y soumettre.
+> Comparer la fonction d'un même objet dans son milieu d'origine, dans une réserve et dans une exposition.
 
 > [!PIEGE]
-> Ne pas confondre pardon et oubli : chez Ricoeur comme chez Jankélévitch, la mémoire reste ; c'est la dette qui est remise.
+> Ne pas confondre pardon et oubli. Distinguer aussi le pardon de la victime, l'excuse qui atténue la responsabilité et la décision de justice.
 
 ### Q7 — Suis-je propriétaire de mon corps ? / Donner
 
 > [!INDICATION]
-> Que signifie « propriétaire » — disposer librement, vendre, aliéner ? Y a-t-il des choses que je possède mais que je ne puis vendre ? Pourquoi ?
+> **A.** Que signifie « propriétaire » — disposer librement, vendre, aliéner ? Y a-t-il des choses que je possède mais que je ne puis vendre ? Pourquoi ?
 
 > [!INDICATION]
-> Que se passe-t-il quand je donne ? Le don transfère-t-il seulement un bien, ou crée-t-il autre chose entre le donneur et le receveur ?
+> **B.** Que se passe-t-il quand je donne ? Le don transfère-t-il seulement un bien, ou crée-t-il autre chose entre le donneur et le receveur ?
 
-Rappel de cours : Locke (*Deuxième traité*, 1689, chapitre V) : chacun est « propriétaire de sa personne », l'aliénation totale est nulle. Kant (*Métaphysique des mœurs*, 1797) : devoirs envers soi, dignité et non prix. Hegel (*Phénoménologie de l'esprit*, 1807) : la lutte de reconnaissance. Marx (*Manuscrits de 1844*) : l'aliénation du travail. Mauss (*Essai sur le don*, 1925) : donner, recevoir, rendre. Derrida (*Donner le temps*, 1991).
+Rappel de cours : Locke (*Deuxième traité*, 1689, chapitres IV et V) reconnaît à chacun la propriété de sa personne et exclut l'aliénation totale de sa liberté. Kant (*Métaphysique des mœurs*, 1797) : devoirs envers soi, dignité et non prix. Hegel (*Phénoménologie de l'esprit*, 1807) : la lutte de reconnaissance. Marx (*Manuscrits de 1844*) : l'aliénation du travail. Mauss (*Essai sur le don*, 1925) : donner, recevoir, rendre. Derrida (*Donner le temps*, 1991).
 
 #### Solution
 
-**Problématique** : suis-je « propriétaire » de mon corps, au sens où j'en disposerais comme d'une chose ? et que signifie « donner » : transférer une propriété ou nouer un lien qui oblige ?
+**A — Suis-je propriétaire de mon corps ?**
 
-Locke fonde la propriété moderne sur la propriété de soi : dans le *Deuxième traité du gouvernement civil* (1689, chapitre V), chacun est « propriétaire de sa personne », et nul ne peut s'aliéner entièrement — l'esclavage volontaire est nul. Kant, dans la *Métaphysique des mœurs* (1797), renforce l'idée par les devoirs envers soi-même : on ne peut ni se tuer ni se vendre, car l'homme a une dignité, non un prix — il n'est pas une chose.
+**Problématique** : Suis-je « propriétaire » de mon corps, au sens où j'en disposerais comme d'une chose ?
 
-Pourtant, le corps peut devenir étranger à soi : Hegel, dans la *Phénoménologie de l'esprit* (1807), décrit la lutte de reconnaissance où le sujet risque sa vie — le corps est le lieu où se joue la reconnaissance. Marx, dans les *Manuscrits de 1844*, analyse l'aliénation du travail : dans le travail salarié, le produit et l'activité même deviennent étrangers au travailleur, qui ne s'appartient plus dans son travail.
+Dire que mon corps est à moi signifie d'abord qu'un autre ne peut en disposer à ma place. Locke fonde la propriété des fruits du travail sur la propriété de soi. Dans le *Deuxième traité du gouvernement civil* (1689, V, § 27), chacun a la propriété de sa personne. Pourtant, le chapitre IV (§ 23) exclut qu'on puisse volontairement se livrer au pouvoir absolu d'un maître.
 
-Donner éclaire la question. Pour Mauss, dans l'*Essai sur le don* (1925), le don est un « fait social total » : donner, recevoir, rendre — comme dans le potlatch — il crée une dette et un lien, ce n'est pas un simple transfert de propriété. Derrida, dans *Donner le temps* (1991), pousse plus loin : on donne toujours ce qu'on n'a pas, à qui l'on ne connaît pas, sans attendre de retour.
+Ce que je possède peut généralement être cédé. Or, si je prête un livre, je continue à agir sans lui. Si je cédais à autrui le pouvoir de disposer entièrement de mon corps, qui pourrait encore en réclamer la restitution ? Kant, dans la *Métaphysique des mœurs* (1797), invoque les devoirs envers soi-même. La personne a une dignité et ne peut se vendre comme une chose.
 
-Conclusion : je ne suis pas propriétaire de mon corps au sens d'une chose aliénable ; j'en suis responsable (devoirs envers moi-même). Donner, c'est précisément ce qui n'est pas aliénable : un lien qui oblige, et qui fait de l'autre un autre, non une chose.
+Pourtant, le corps peut devenir étranger à soi : Hegel, dans la *Phénoménologie de l'esprit* (1807), décrit la lutte de reconnaissance où le sujet risque sa vie — le corps est le lieu où se joue la reconnaissance. Marx, dans les *Manuscrits de 1844*, analyse l'aliénation du travail : dans le travail salarié, le produit et l'activité même deviennent étrangers au travailleur, qui ne s'appartient plus dans son travail. Louer sa force de travail pour une durée déterminée donne ainsi un sens concret à la différence entre l'usage d'une capacité et la disposition de la personne entière.
+
+**Je ne suis pas propriétaire de mon corps comme je le serais d'une chose entièrement aliénable. Revendiquer qu'il est mien protège mon pouvoir de consentir ou de refuser, précisément parce que je suis engagé en personne dans ce qui lui arrive.**
+
+**B — Donner**
+
+**Problématique** : Donner, est-ce transférer une propriété ou nouer un lien qui oblige ?
+
+Qui donne un livre renonce à le reprendre, à la différence de celui qui le prête. Mais on peut aussi donner du temps ou la parole sans transférer la propriété d'un objet. Dans chaque cas, le destinataire reçoit une possibilité dont il peut faire usage.
+
+Pour Mauss, dans l'*Essai sur le don* (1925), le don est un « fait social total ». Les obligations de donner, recevoir et rendre, notamment lors des grandes distributions cérémonielles de biens du potlatch, engagent l'honneur et les rapports entre groupes. Refuser le présent peut signifier refuser l'alliance. La dette créée par le don paraît alors contredire sa gratuité.
+
+Derrida, dans *Donner le temps* (1991), pousse plus loin la difficulté. Si la gratitude du bénéficiaire ou la bonne conscience du donateur valent déjà retour symbolique, comment penser un don absolument pur ? Même un don anonyme peut flatter celui qui donne.
+
+**La gratuité absolue est problématique. On peut néanmoins distinguer le don de la vente en ce que le donateur ne fixe pas un équivalent exigible comme prix de son geste. La réciprocité peut naître du don sans en être la condition convenue.**
 
 > [!METHODE]
 > Distinguer « posséder » (disposer d'un bien) et « être » (sa propre personne) : la dignité kantienne interdit de traiter une personne comme un bien.
@@ -207,51 +309,83 @@ Conclusion : je ne suis pas propriétaire de mon corps au sens d'une chose alié
 ### Q8 — Pourquoi voyager ? / La réalité
 
 > [!INDICATION]
-> Pourquoi quitter son lieu — qu'espère-t-on trouver ailleurs que chez soi ? Interroger le verbe « voyager » : se déplacer, ou changer de regard ?
+> **A.** Pourquoi quitter son lieu — qu'espère-t-on trouver ailleurs que chez soi ? Interroger le verbe « voyager » : se déplacer, ou changer de regard ?
 
 > [!INDICATION]
-> Qu'est-ce que la « réalité » — ce que l'on voit, ou ce qui résiste à ce que l'on croit ? Le voyage nous apprend-il quelque chose sur la réalité elle-même ?
+> **B.** Qu'est-ce que la « réalité » — ce que l'on voit, ou ce qui résiste à ce que l'on croit ? Que révèle une illusion que l'on parvient à corriger ?
 
-Rappel de cours : Montaigne (*Essais*, 1580) : le voyage déprend des coutumes. Kant (« Idée d'une histoire universelle au point de vue cosmopolitique », 1784) : le cosmopolitisme. Platon (*La République*, livre VII, 514a-521b) : l'allégorie de la Caverne. Lacan : le réel est « ce qui résiste » à la symbolisation.
+Rappel de cours : Montaigne (*Essais*, 1580) s'interroge sur la vertu éducative des voyages. Kant (*Projet de paix perpétuelle*, 1795) examine l'hospitalité. Pour « La réalité », reprendre les étapes de l'allégorie de la caverne de Platon (*La République*, livre VII, 514a-521b).
 
 #### Solution
 
-**Problématique** : pourquoi voyager — pour découvrir d'autres réalités, ou pour mesurer la sienne ? et qu'est-ce que la « réalité » que le voyage fait toucher ?
+**A — Pourquoi voyager ?**
 
-Montaigne, dans les *Essais* (1580), conseille le voyage pour se frotter aux autres coutumes et se déprendre des siennes : ce que nous prenons pour « la raison » n'est souvent que l'habitude de notre pays. Kant, dans l'« Idée d'une histoire universelle au point de vue cosmopolitique » (1784), voit dans le commerce et les voyages l'antagonisme où l'humanité développe ses dispositions, en vue d'une société cosmopolitique.
+**Problématique** : Pourquoi quitter son lieu de vie si l'on risque d'emporter partout avec soi ses habitudes de jugement ?
 
-La réalité, elle, ne se laisse pas réduire à nos représentations. Platon, dans l'allégorie de la Caverne (*La République*, livre VII, 514a-521b), montre des prisonniers qui prennent pour réel le mur des ombres : la vraie réalité est ailleurs, intelligible. Au XXe siècle, Lacan définit le réel comme « ce qui résiste » à la symbolisation : il fait retour là où on ne l'attend pas.
+On voyage pour commercer, rejoindre des proches, fuir un danger ou découvrir ce qu'on ne connaît pas. Dans certains cas le trajet n'est qu'un moyen d'atteindre sa destination. Que recherche-t-on, en revanche, quand on prend le chemin le plus long pour le plaisir de voyager ?
 
-Le voyage confronte précisément à ce réel qui résiste : d'autres paysages, d'autres lois, d'autres façons de manger — la réalité déborde toujours nos habitudes. Voyager, ce n'est pas accumuler des images, c'est vérifier que le monde existe autrement que dans nos représentations, et que notre « réalité » n'est qu'une version parmi d'autres.
+Montaigne, dans les *Essais* (1580), conseille le voyage pour se frotter aux autres coutumes et se déprendre des siennes : ce que nous prenons pour « la raison » n'est souvent que l'habitude de notre pays. Un repas pris à une heure inhabituelle peut d'abord nous sembler mal réglé. Comprendre comment il s'insère dans une journée de travail oblige à interroger nos propres horaires.
+
+La distance parcourue ne garantit pourtant aucune ouverture. Celui qui exige de retrouver partout ses usages risque de ne rencontrer que ses préjugés. Dans le *Projet de paix perpétuelle* (1795, troisième article définitif), Kant distingue la possibilité de se présenter en visiteur et la prétention à s'installer de son propre chef. La rencontre a pour limite l'indépendance de ceux qui accueillent.
+
+**Voyager répond à des nécessités diverses. Sa valeur formatrice tient à la possibilité de mettre nos façons de vivre à l'épreuve d'autres pratiques, pour peu que nous acceptions de les comprendre.**
+
+**B — La réalité**
+
+**Problématique** : Comment distinguer ce qui est de ce qui nous paraît être, si nous n'accédons au monde qu'à travers des représentations ?
+
+La réalité ne se laisse pas réduire à nos représentations. Platon, dans l'allégorie de la Caverne (*La République*, livre VII, 514a-521b), montre des prisonniers qui prennent les ombres pour les choses elles-mêmes. Les ombres existent pourtant. L'erreur consiste à les tenir pour toute la réalité, faute d'apercevoir les objets et la lumière dont elles dépendent.
+
+On peut croire que seul est réel ce qui résiste matériellement. Or une promesse aussi change ce que deux personnes peuvent attendre l'une de l'autre. Elle dépend d'un usage partagé de la parole, mais mon seul désir de n'avoir rien promis ne suffit pas à l'annuler.
+
+Il faut alors distinguer la réalité de l'expérience et celle de son objet. La peur éprouvée en rêve était réelle comme affect, même si le péril rêvé n'existait pas. La confrontation des témoignages, des traces et des conséquences permet de rectifier le jugement.
+
+**La réalité comprend ce dont l'existence et les effets contraignent nos jugements. En préciser le mode d'existence permet de reconnaître la réalité d'une apparence sans prendre pour réel tout ce qu'elle représente.**
 
 > [!METHODE]
-> Sur « pourquoi voyager ? », distinguer le motif subjectif (curiosité, fuite) et le motif philosophique (vérifier que le réel déborde nos représentations).
+> Sur « Pourquoi voyager ? », distinguer le motif du départ (curiosité, fuite, nécessité) et ce qui donne sa valeur au voyage.
 
 > [!PIEGE]
-> Ne pas croire que le voyage rend « objectif » : le voyageur rapporte toujours le monde à ses propres catégories — c'est Montaigne qui le premier le note.
+> Ne pas croire que le voyage rend « objectif ». Le voyageur peut reconnaître partout ce que ses propres catégories lui ont appris à voir.
 
 ### Q9 — Peut-on douter de soi ? / L'idée de révolution
 
 > [!INDICATION]
-> Douter de soi, est-ce manquer de soi, ou se prendre soi-même pour objet de pensée ? Que reste-t-il quand on doute de tout, y compris de soi ?
+> **A.** Douter de soi, est-ce manquer de confiance en soi, ou se prendre soi-même pour objet de pensée ? Que reste-t-il quand on doute de tout, y compris de soi ?
 
 > [!INDICATION]
-> Qu'est-ce qu'une « révolution » — un changement de gouvernement, ou un changement de l'ordre même du possible ? Penser à ce que « nouveau commencement » veut dire.
+> **B.** Qu'est-ce qu'une « révolution » — un changement de gouvernement, ou un changement de l'ordre même du possible ? Penser à ce que « nouveau commencement » veut dire.
 
-Rappel de cours : Descartes (*Discours de la méthode*, 1637 ; *Méditations*, 1641) : le cogito. Hume (*Traité de la nature humaine*, 1739, I, IV, 6) : le soi comme « faisceau de perceptions ». Nietzsche (*Généalogie de la morale*, 1887, I, 13) : le « sujet » comme fiction grammaticale. Arendt (*Sur la révolution*, 1963) : *novus ordo seclorum*. Marx (*Le 18 Brumaire de Louis Bonaparte*, 1852) : les révolutions empruntent leurs mots au passé.
+Rappel de cours : Descartes (*Discours de la méthode*, 1637 ; *Méditations*, 1641) : le cogito. Hume (*Traité de la nature humaine*, 1739, I, IV, 6) : le soi comme « faisceau de perceptions ». Nietzsche (*Généalogie de la morale*, 1887, I, 13) : la critique de la séparation entre l’action et son auteur. Arendt (*Sur la révolution*, 1963) : libération et fondation de la liberté. Marx (*Le 18 Brumaire de Louis Bonaparte*, 1852) : les révolutions empruntent leurs mots au passé.
 
 #### Solution
 
-**Problématique** : douter de soi, est-ce se perdre ou se trouver ? et qu'est-ce que l'« idée de révolution » : un simple changement de régime, ou la fondation d'un commencement nouveau ?
+**A — Peut-on douter de soi ?**
 
-Douter de soi, pour Descartes (*Discours de la méthode*, 1637 ; *Méditations métaphysiques*, 1641), c'est la voie même de la certitude : en doutant de tout, y compris de moi, je trouve le cogito, « je pense, donc je suis » — le doute de soi fonde le sujet. À l'inverse, Hume, dans le *Traité de la nature humaine* (1739, I, IV, 6), montre que le soi n'est qu'un « faisceau de perceptions » en perpétuel changement : douter de soi, c'est découvrir qu'il n'y a pas de substance qui doute. Nietzsche, dans la *Généalogie de la morale* (1887, I, 13), parlera du « sujet » comme d'une fiction grammaticale.
+**Problématique** : Douter de soi, est-ce se perdre ou se donner les moyens de mieux se connaître ?
 
-L'idée de révolution a changé de sens avec la modernité. Arendt, dans *Sur la révolution* (1963), oppose la révolution moderne (la Révolution française de 1789) aux révolutions antiques : elle fonde un « nouveau commencement », elle instaure la liberté dans l'espace public (*novus ordo seclorum*). Marx, dans *Le 18 Brumaire de Louis Bonaparte* (1852), montre l'envers : chaque révolution emprunte ses mots, ses drapeaux et ses souvenirs au passé, et se rejoue comme farce après la tragédie.
+Avant de parler en public, je peux douter de mes capacités. Ce doute a un objet précis et je peux le soumettre à l'épreuve d'une répétition. Si je conclus de ma nervosité que je suis incapable de parler, le doute se transforme paradoxalement en certitude injustifiée.
 
-Conclusion : douter de soi mène soit au fondement du sujet (Descartes), soit à sa dissolution (Hume, Nietzsche) — dans les deux cas, c'est se constituer comme question. La révolution, elle, n'est une « idée » que si elle ouvre un commencement nouveau, et non si elle ne fait que changer de maître.
+Peut-il s'étendre jusqu'à mon existence ? Pour Descartes (*Discours de la méthode*, 1637, IV, puis *Méditations métaphysiques*, 1641, II), en doutant de tout, y compris de moi, je trouve le cogito. Il faut que j'existe pour que ce doute ait lieu.
+
+Cela suffit-il à savoir qui je suis ? Hume, dans le *Traité de la nature humaine* (1739, I, IV, 6), ne trouve en lui qu'un « faisceau de perceptions » en perpétuel changement. Aucune impression constante ne lui livre un moi substantiel. Nietzsche, dans la *Généalogie de la morale* (1887, I, 13), critique de même l'habitude de supposer derrière chaque action un agent distinct d'elle.
+
+**Je peux douter de mes capacités, de mes motifs et de la permanence de mon identité. Ce doute n'annule pas le fait présent de penser. Il invite à vérifier ce que je m'attribue.**
+
+**B — L'idée de révolution**
+
+**Problématique** : Qu'est-ce que l'idée de révolution ajoute à celle d'un changement de régime ?
+
+L'idée de révolution a changé de sens avec la modernité. La révolution d'un astre le ramène au point de départ. Dans l'usage politique moderne, le mot évoque au contraire la possibilité d'interrompre le cours des choses. En 1789, lorsque les députés du tiers état se proclament Assemblée nationale, c'est le principe même de l'autorité qui est en jeu. Qui peut parler au nom de la nation ?
+
+Arendt, dans *Sur la révolution* (1963), distingue la libération à l'égard d'un pouvoir oppressif de la fondation d'institutions où la liberté publique peut s'exercer. Renverser un maître ne garantit pas cette fondation. L'idée de révolution fournit ainsi un critère pour juger les résultats du bouleversement.
+
+Marx, dans *Le 18 Brumaire de Louis Bonaparte* (1852), montre que les acteurs d'une rupture empruntent leurs mots et leurs symboles au passé. Les révolutionnaires français se drapent dans les habits de la Rome antique. L'opposition entre tragédie et farce vise notamment les deux Bonaparte.
+
+**L'idée de révolution est celle d'une transformation des principes de l'ordre commun. Elle oriente l'action vers un commencement dont il reste à juger la nouveauté et la durée.**
 
 > [!METHODE]
-> Sur le doute de soi, suivre le mouvement dialectique : le doute semble nier le sujet, mais il l'institue (Descartes) ou le dissout (Hume, Nietzsche) — dans les deux cas il produit de la pensée.
+> Sur le doute de soi, préciser chaque fois ce qui est mis en question. Est-ce une aptitude, l'existence actuelle du sujet ou son identité dans le temps ?
 
 > [!PIEGE]
 > Ne pas confondre révolution et coup d'État : Arendt distingue la fondation d'un espace de liberté (révolution) du simple renversement d'un gouvernement.
@@ -259,79 +393,125 @@ Conclusion : douter de soi mène soit au fondement du sujet (Descartes), soit à
 ### Q10 — Le sage a-t-il besoin d'autrui ? / Le repas
 
 > [!INDICATION]
-> La sagesse consiste-t-elle à ne manquer de rien — alors pourquoi le sage aurait-il besoin de quelqu'un ? Interroger le présupposé : « se suffire à soi » est-il le signe de la sagesse, ou un défaut ?
+> **A.** La sagesse consiste-t-elle à ne manquer de rien — alors pourquoi le sage aurait-il besoin de quelqu'un ? Interroger le présupposé : « se suffire à soi » est-il le signe de la sagesse, ou un défaut ?
 
 > [!INDICATION]
-> En quoi manger ensemble crée-t-il un lien que le simple échange ne crée pas ? Qu'est-ce que le repas ajoute à la coexistence ?
+> **B.** En quoi manger ensemble crée-t-il un lien que le simple échange ne crée pas ? Qu'est-ce que le repas ajoute à la coexistence ?
 
-Rappel de cours : Aristote (*Éthique à Nicomaque*, livres VIII-IX : l'amitié ; *Politique* : « l'homme est par nature un animal politique » ; l'*autarkeia* du sage). Épicure (*Lettre à Ménécée*) : vivre caché, entouré d'amis. Montaigne (*Essais*, I, 28) : « parce que c'était lui, parce que c'était moi ». Platon (*Le Banquet*) : le repas et les discours sur l'amour. Simmel (« Sociologie du repas », 1908) : le repas comme forme élémentaire de la sociabilité.
+Rappel de cours : Aristote (*Éthique à Nicomaque*, IX, 9 et X, 7) examine l'amitié et l'autonomie de la contemplation. Épicure traite de l'amitié dans les *Maximes capitales* XXVII-XXVIII. Montaigne (*Essais*, I, 28) : « parce que c'était lui, parce que c'était moi ». Platon (*Le Banquet*) : le repas et les discours sur l'amour. Simmel (« Sociologie du repas », 1910) : le repas comme forme élémentaire de la sociabilité.
 
 #### Solution
 
-**Problématique** : le sage a-t-il besoin d'autrui — ou la sagesse consiste-t-elle précisément à se suffire à soi ? et en quoi le repas est-il le modèle de toute vie commune ?
+**A — Le sage a-t-il besoin d'autrui ?**
 
-Aristote articule les deux exigences : dans l'*Éthique à Nicomaque* (livres VIII-IX), l'amitié (*philia*) est indispensable à la vie heureuse, et le sage lui-même a besoin d'amis pour exercer la vertu et contempler en commun ; mais il affirme aussi que le sage se suffit à lui-même (*autarkeia*) sans avoir besoin des autres pour être heureux. Dans la *Politique*, il ajoute que « l'homme est par nature un animal politique ». Le sage a donc besoin d'autrui, non par manque, mais pour accomplir ce que seul on ne peut faire.
+**Problématique** : Le sage a-t-il besoin d'autrui ou la sagesse consiste-t-elle précisément à se suffire à soi ?
 
-Épicure, dans la *Lettre à Ménécée* (IIIe siècle av. J.-C.), fonde la communauté des amis (le « Jardin ») sur la sécurité et la tranquillité (*ataraxie*) : vivre caché, entouré d'amis. Montaigne, dans les *Essais* (I, 28, « De l'amitié »), dit de son ami : « parce que c'était lui, parce que c'était moi ».
+Si mon bonheur dépend du jugement qu'on porte sur moi, il est à la merci d'un revirement. Le sage semble donc devoir apprendre à se passer de l'approbation des autres. Mais l'ami qui me fait apercevoir mon erreur ne m'est-il pas d'autant plus précieux que je ne recherche pas ses flatteries ?
 
-Le repas en est le symbole vivant. Platon, dans *Le Banquet* (env. 385-370 av. J.-C.), réunit les convives autour de discours sur l'amour : manger ensemble, c'est se reconnaître les uns les autres. Simmel, dans sa « Sociologie du repas » (1908), en fait la forme élémentaire de la sociabilité : le repas exige d'être ensemble, à heure fixe, et de se soumettre à une règle commune.
+Aristote articule les deux exigences. Dans l'*Éthique à Nicomaque* (livres VIII-IX, notamment IX, 9), l'amitié (*philia*) est indispensable à la vie heureuse. L'homme heureux désire exercer la bienveillance et partager avec ses amis des activités qui valent par elles-mêmes. Au livre X, chapitre 7, la contemplation apparaît comme l'activité la plus autonome, car le sage peut s'y livrer seul, même si la compagnie d'autres penseurs peut l'aider.
 
-Conclusion : le sage a besoin d'autrui comme d'un alter ego, non comme d'un maître ; le repas en donne l'image : on ne se nourrit pas seul, et la table est la première cité.
+Épicure, dans les *Maximes capitales* (XXVII-XXVIII), lie l'amitié à la sécurité de l'existence. Montaigne, dans les *Essais* (I, 28, « De l'amitié »), dit de son ami : « parce que c'était lui, parce que c'était moi ». La singularité de l'ami rend pourtant insuffisante toute explication de l'amitié par les services qu'il procure.
+
+**L'autonomie du sage le dispense de chercher en autrui un maître de son jugement. Elle lui permet d'avoir besoin d'amis pour la vie bonne sans les réduire à des moyens de satisfaire ses besoins.**
+
+**B — Le repas**
+
+**Problématique** : Comment un acte aussi individuel que manger prend-il la forme d'une institution commune ?
+
+La faim peut être apaisée par quelques bouchées prises au passage. Pour qu'on parle d'un repas, on reconnaît généralement un moment délimité, une certaine composition des aliments et des manières de les prendre. Même celui qui déjeune seul peut préparer une table et respecter cet ordre.
+
+Dans sa « Sociologie du repas » (1910), Georg Simmel part d'un paradoxe. Tous doivent manger, mais la portion que je consomme ne peut être consommée par un autre. Le repas commun accorde ces actes exclusifs par une heure convenue, une règle de partage et des manières de table. Platon, dans *Le Banquet*, fait succéder au dîner une série de discours sur l'amour. La réunion rend possible un échange qui excède la satisfaction de la faim.
+
+Pourtant, distribuer les places, décider qui sert et qui est servi ou exclure un convive peuvent aussi manifester une hiérarchie. La table ne garantit donc pas l'égalité.
+
+**Le repas est la forme temporelle, matérielle et sociale que l'on donne au besoin de se nourrir. Il rend visibles les règles de la vie commune, jusque dans la façon de manger seul.**
 
 > [!METHODE]
-> Sur la tension « se suffire à soi / avoir besoin des autres », ne pas choisir unilatéralement : montrer que les deux thèses sont vraies à des niveaux différents (bonheur / accomplissement de la vertu).
+> Comparer ce que le sage peut faire seul et ce qui suppose un partenaire. Préciser le sens du besoin dans chaque cas.
 
 > [!PIEGE]
-> Ne pas faire de l'autarcie du sage un isolement : même le sage a besoin d'amis, dit Aristote — la sufficiency porte sur le bonheur, non sur l'amitié.
+> Ne pas confondre l'autonomie du sage avec l'isolement, ni réduire le repas à la réunion de plusieurs personnes.
 
 ### Q11 — Qu'est-ce qu'un cas de conscience ? / L'aliénation
 
 > [!INDICATION]
-> Qu'est-ce qui caractérise un « cas de conscience » — un doute, un conflit de devoirs, une ignorance ? Peut-on en sortir par la réflexion seule ?
+> **A.** Qu'est-ce qui caractérise un « cas de conscience » — un doute, un conflit de devoirs, une ignorance ? Peut-on en sortir par la réflexion seule ?
 
 > [!INDICATION]
-> En quoi « s'aliéner », c'est se perdre dans quelque chose de plus grand que soi — et pourquoi est-ce pathologique quand c'est subi ?
+> **B.** À quelles conditions le produit de mon activité peut-il se retourner contre moi ? Comparer fabriquer, céder et subir.
 
-Rappel de cours : Sophocle (*Antigone*, 441 av. J.-C.) : conflit entre la loi de la famille et la loi de la cité. Pascal (*Lettres provinciales*, 1656-1657) : la casuistique et ses dérives. Hegel (*Phénoménologie de l'esprit*, 1807) : l'*Entäusserung* comme moment dialectique. Marx (*Manuscrits de 1844*) : l'aliénation du travail. Feuerbach (*L'Essence du christianisme*, 1841) : la religion comme projection de l'essence humaine.
+Rappel de cours : Sophocle (*Antigone*, vers 441 av. J.-C.) : conflit entre la loi de la famille et la loi de la cité. Pascal (*Lettres provinciales*, 1656-1657) : la casuistique et ses dérives. Hegel (*Phénoménologie de l'esprit*, 1807) : la conscience se forme par le travail. Marx (*Manuscrits de 1844*) : l'aliénation du travail. Feuerbach (*L'Essence du christianisme*, 1841) : la religion comme projection de l'essence humaine.
 
 #### Solution
 
-**Problématique** : qu'est-ce qu'un « cas de conscience », et en quoi l'aliénation en est-elle la forme pathologique — se perdre dans ce que l'on sert ?
+**A — Qu'est-ce qu'un cas de conscience ?**
 
-Un cas de conscience est une situation où la conscience est déchirée entre deux devoirs également impérieux, sans critère décisif. Sophocle en donne la figure tragique dans *Antigone* (441 av. J.-C.) : Antigone enterrera son frère au nom de la loi non écrite de la famille, Créon interdira cette sépulture au nom de la loi de la cité — aucun des deux ne cède. Pascal, dans les *Lettres provinciales* (1656-1657), dénonce la casuistique qui trop souvent « résout » ces cas par des subtilités commodes : il faut des règles sûres pour ne pas se mentir à soi-même.
+**Problématique** : Quand une difficulté de décision devient-elle un cas de conscience ?
 
-L'aliénation désigne, elle, la perte de soi dans une puissance étrangère. Hegel, dans la *Phénoménologie de l'esprit* (1807), décrit l'« aliénation » (*Entäusserung*) de l'Esprit qui se perd dans la nature et dans l'histoire avant de se ressaisir — c'est un moment dialectique. Marx radicalise le concept dans les *Manuscrits de 1844* : dans le travail aliéné, le produit du travail, l'activité elle-même et l'« espèce-être » de l'homme deviennent étrangers au travailleur. Feuerbach, dans *L'Essence du christianisme* (1841), avait décrit la religion comme projection : l'homme s'aliène en Dieu, adorant sa propre essence.
+Hésiter entre deux itinéraires faute de connaître les horaires relève de l'incertitude pratique. Hésiter à révéler un secret dont la divulgation protégerait un tiers engage le jugement que je porterai sur mon propre acte. La parole donnée et la protection d'autrui semblent toutes deux m'obliger.
 
-Conclusion : le cas de conscience est l'épreuve où la conscience se mesure à des devoirs contradictoires sans pouvoir se soustraire ; l'aliénation en est la version pathologique — se perdre dans l'État, le travail ou Dieu au lieu de se ressaisir. Penser les deux, c'est penser la liberté comme fidélité à soi au milieu des puissances qui nous dépossèdent.
+Sophocle en montre les enjeux dans *Antigone* (vers 441 av. J.-C.). Antigone revendique le devoir d'ensevelir son frère, Créon invoque la loi de la cité avant de céder trop tard. Leur conflit ne devient un cas de conscience pour un même agent que si celui-ci reconnaît la force des deux exigences.
+
+Discerner ce que je dois faire suppose de préciser la portée de la promesse et la gravité du danger. Puis-je protéger le tiers en ne révélant que le strict nécessaire ? Pascal, dans les *Lettres provinciales* (1656-1657), dénonce les subtilités par lesquelles certains casuistes justifient à bon compte une décision déjà prise.
+
+**Un cas de conscience naît d'une incertitude sur ce que je peux moralement faire dans une situation singulière. Il exige un jugement dont j'assume les raisons, même si l'examen permet de dénouer le conflit.**
+
+**B — L'aliénation**
+
+**Problématique** : Comment peut-on devenir étranger à ce qui procède pourtant de soi ?
+
+Aliéner un bien, c'est en transférer la propriété. L'aliénation prend un sens plus troublant quand c'est l'agent lui-même qui ne se reconnaît plus dans son activité. Produire un objet distinct de moi ne suffit pourtant pas à me déposséder. Dans la *Phénoménologie de l'esprit* (1807), Hegel montre comment la conscience qui travaille peut reconnaître sa propre puissance dans la forme donnée à la chose.
+
+Feuerbach, dans *L’Essence du christianisme* (1841), décrit la religion comme projection. L’homme s’aliène en Dieu, adorant sa propre essence. Ce qu'il attribue à une puissance extérieure lui apparaît comme inaccessible en lui-même.
+
+Chez Marx, dans les *Manuscrits de 1844*, le produit du travail, l'activité elle-même, l'être générique de l'homme et son rapport à autrui sont touchés par l'aliénation. Par « être générique », on entend ici la capacité proprement humaine de produire consciemment au-delà du besoin immédiat. Si d'autres imposent les fins et le rythme de mon travail et disposent de son produit, ma capacité de créer librement avec d'autres devient un simple moyen de subsistance.
+
+**Il y a aliénation quand ce que nous produisons acquiert à notre égard une puissance étrangère qui nous assujettit. En sortir suppose de pouvoir reprendre part à la détermination des fins de l'activité.**
 
 > [!METHODE]
-> Le cas de conscience se reconnaît à l'impasse pratique (deux devoirs, aucune issue) ; l'aliénation, à la dépossession de soi — deux figures de la liberté en difficulté.
+> Pour reconnaître un cas de conscience, se placer du point de vue de la personne qui doit juger son propre acte.
 
 > [!PIEGE]
-> Ne pas confondre aliénation hégélienne (moment nécessaire de la dialectique) et aliénation marxienne (exploitation subie) : chez Hegel, l'Esprit se ressaisit ; chez Marx, le travailleur ne se ressaisit pas seul.
+> Distinguer l'extériorisation de soi dans une œuvre, la dépossession dans le travail et l'exploitation économique. Ces concepts ne sont pas interchangeables.
 
 ### Q12 — Aimer peut-il être un devoir ? / Le conflit des interprétations
 
 > [!INDICATION]
-> Un devoir se commande ; un sentiment se subit. Peut-on commander un sentiment — et si non, que peut-on commander à propos de l'amour ?
+> **A.** Peut-on commander un sentiment ? Si l'affection échappe à la volonté, que peut-on exiger au nom de l'amour ?
 
 > [!INDICATION]
-> Dans un conflit d'interprétations, qui a raison — celui qui a écrit, celui qui lit, ou le texte lui-même ? Que gagne-t-on à changer de point de vue ?
+> **B.** Dans un conflit d'interprétations, qui a raison — celui qui a écrit, celui qui lit, ou le texte lui-même ? Que gagne-t-on à changer de point de vue ?
 
-Rappel de cours : Kant (*Métaphysique des mœurs*, 1797) : on ne commande pas les inclinations, mais on commande les actes. Spinoza (*Éthique*, 1677) : l'amour est un affect, joie avec cause extérieure. Herméneutique : Schleiermacher (1819), Dilthey (*Introduction aux sciences de l'esprit*, 1883), Gadamer (*Vérité et méthode*, 1960, « fusion des horizons »), Ricoeur (*Le Conflit des interprétations*, 1969).
+Rappel de cours : Kant (*Métaphysique des mœurs*, 1797) : on ne commande pas les inclinations, mais on commande les actes. Spinoza (*Éthique*, 1677) : l'amour est un affect, joie accompagnée de l'idée d'une cause extérieure. Herméneutique : Schleiermacher, Gadamer (*Vérité et méthode*, 1960, « fusion des horizons »), Ricœur (*Le Conflit des interprétations*, 1969).
 
 #### Solution
 
-**Problématique** : aimer peut-il être un devoir — alors qu'un devoir se commande et que l'amour est un sentiment ? et dans le « conflit des interprétations », qui tranche : l'auteur, le texte ou le lecteur ?
+**A — Aimer peut-il être un devoir ?**
 
-Kant, dans la *Métaphysique des mœurs* (1797), distingue les devoirs (qui se commandent) des inclinations (qui ne se commandent pas) : on ne peut ordonner d'aimer, mais on peut ordonner des actes de bienfaisance envers autrui. Spinoza, dans l'*Éthique* (1677), décrit l'amour comme un affect — une joie accompagnée de l'idée d'une cause extérieure — qui se produit en nous plutôt qu'il ne se décide. Aimer ne peut donc être un devoir au sens strict ; aimer son prochain le peut, comme devoir de justice.
+**Problématique** : Aimer peut-il être un devoir alors qu'un devoir se commande et que l'amour est un sentiment ?
 
-Le conflit des interprétations oppose des lectures rivales d'un même texte. Pour Schleiermacher (1819) et Dilthey (*Introduction aux sciences de l'esprit*, 1883), comprendre, c'est reconstruire l'horizon de l'auteur et, mieux que lui, comprendre son œuvre. Gadamer, dans *Vérité et méthode* (1960), récuse ce psychologisme : comprendre, c'est laisser le texte nous parler depuis son propre horizon, dans une « fusion des horizons » avec le nôtre. Ricoeur, dans *Le Conflit des interprétations* (1969), dialectise le débat : il oppose l'explication (les structures du texte) à la compréhension (le sens visé) et montre qu'il faut les articuler.
+Il serait contradictoire d'exiger qu'une affection naisse sur ordre si elle suppose un élan spontané. Spinoza, dans l'*Éthique* (1677), décrit l'amour comme un affect — une joie accompagnée de l'idée d'une cause extérieure — qui se produit en nous plutôt qu'il ne se décide. Celui qui feint l'affection pour obéir satisfait tout au plus à une convention.
 
-Conclusion : aimer n'est pas un devoir d'inclination, mais la justice envers autrui peut l'exiger ; interpréter n'est ni purement objectif ni purement subjectif — le sens naît de la rencontre entre le texte et le lecteur, et c'est ce conflit même qui fait vivre la lecture.
+Kant, dans la *Métaphysique des mœurs* (1797), distingue les inclinations des maximes que la volonté peut adopter. On peut secourir une personne pour laquelle on n'éprouve aucune sympathie, en faisant de son bien une fin de notre action. Cet amour pratique est un devoir de vertu. La bienfaisance laisse une latitude quant aux personnes et aux circonstances où l'on intervient.
+
+Mais une aide humiliante peut satisfaire le désir de paraître généreux. Pour qu'il s'agisse d'amour pratique, il faut prendre en considération les fins de celui qu'on aide et respecter sa liberté de les définir.
+
+**On ne peut exiger le sentiment d'amour. Aimer son prochain peut être un devoir au sens pratique de vouloir son bien et d'agir en conséquence.**
+
+**B — Le conflit des interprétations**
+
+**Problématique** : Comment départager des interprétations rivales sans supposer qu'un texte ne peut avoir qu'un sens ?
+
+Un même geste, un événement ou un texte peuvent recevoir des sens différents. Il n'y a conflit que si les interprétations se contestent ou revendiquent chacune le privilège de rendre compte de l'ensemble. Quand Créon défend son édit dans *Antigone*, parle-t-il par souci de la cité ou par orgueil ? La première lecture s'appuie sur les raisons qu'il donne, la seconde interroge ce que ses paroles pourraient masquer.
+
+Reconstituer le contexte et l'intention de l'auteur, comme y invite l'herméneutique de Schleiermacher, limite les contresens. Cependant, Gadamer, dans *Vérité et méthode* (1960), montre que les questions du lecteur interviennent dans la compréhension. C'est ce qu'éclaire la « fusion des horizons ».
+
+Ricœur, dans *Le Conflit des interprétations* (1969), confronte notamment le soupçon qui déchiffre des motifs cachés à une écoute qui cherche à recueillir le sens manifeste. Le refus de Créon d'écouter son fils affaiblit une lecture exclusivement civique de sa conduite. Il ne suffit pas à établir qu'il n'a jamais eu souci de la cité.
+
+**Le conflit est fécond lorsqu'il oblige chaque lecture à répondre des passages qui lui résistent. On peut préférer l'interprétation qui en rend le mieux compte sans exclure la coexistence de plusieurs motifs.**
 
 > [!METHODE]
-> Structure classique du tirage « verbe + notion » : distinguer le sens strict (impossible) et le sens dérivé (possible) — ici, le devoir d'aimer se comprend comme devoir de bienfaisance.
+> Examiner sur le même exemple ce que l'on peut demander à quelqu'un de ressentir, de vouloir et de faire.
 
 > [!PIEGE]
 > Ne pas faire de l'herméneutique un relativisme : Gadamer ne dit pas que tout se vaut, mais que le sens naît d'une rencontre réglée (la « fusion des horizons »).
@@ -339,91 +519,173 @@ Conclusion : aimer n'est pas un devoir d'inclination, mais la justice envers aut
 ### Q13 — Peut-on avoir des droits sans avoir des devoirs ? / L'attention
 
 > [!INDICATION]
-> Un droit sans devoir correspondant chez les autres est-il effectif, ou seulement proclamé ? Interroger le lien entre droit et devoir dans une société politique.
+> **A.** Un droit sans devoir correspondant chez les autres est-il effectif, ou seulement proclamé ? Interroger le lien entre droit et devoir dans une société politique.
 
 > [!INDICATION]
-> Qu'est-ce que « prêter attention » à quelqu'un — et pourquoi serait-ce la manière morale de reconnaître en lui un sujet de droit ?
+> **B.** Comparer l'attention captée par un bruit, l'effort de concentration et l'écoute d'autrui. La volonté intervient-elle de la même façon ?
 
-Rappel de cours : Déclaration de 1789 (droits naturels et imprescriptibles). Hegel (*Principes de la philosophie du droit*, 1821) : le droit comme relation de devoirs réciproques. Marx (« Sur la question juive », 1843) : la critique des droits formels. Levinas (*Totalité et Infini*, 1961) : le visage d'autrui m'ordonne. Simone Weil (*La Pesanteur et la Grâce*, 1947) : l'attention comme forme pure de la générosité. Malebranche (*De la recherche de la vérité*, 1674-1675) : l'attention, « prière naturelle ».
+Rappel de cours : Déclaration de 1789 (droits naturels et imprescriptibles). Hegel (*Principes de la philosophie du droit*, 1821) : le droit comme relation de devoirs réciproques. Marx (« Sur la question juive », publié en 1844) : la critique des droits formels. Levinas (*Totalité et Infini*, 1961) : la responsabilité devant le visage d'autrui. Simone Weil (lettre à Joë Bousquet, 1942) : l'attention comme forme pure de la générosité. Malebranche (*De la recherche de la vérité*, 1674-1675) : l'attention, « prière naturelle ».
 
 #### Solution
 
-**Problématique** : un droit sans devoir est-il pensable — et l'attention n'est-elle pas la forme même du respect dû à autrui ?
+**A — Peut-on avoir des droits sans avoir des devoirs ?**
 
-La Déclaration des droits de l'homme et du citoyen de 1789 proclame les droits « naturels et imprescriptibles » de l'homme — liberté, propriété, sûreté, résistance à l'oppression. Mais Hegel, dans les *Principes de la philosophie du droit* (1821), rappelle que le droit n'existe que comme relation : le droit de chacun suppose le devoir des autres de le respecter, dans la famille, la société civile et l'État. Marx, dans « Sur la question juive » (1843), critique les droits formels de l'« homme égoïste », séparé du citoyen : un droit sans devoir effectif reste abstrait.
+**Problématique** : Si un droit impose un devoir, ce devoir incombe-t-il nécessairement à celui qui bénéficie du droit ?
 
-Levinas, dans *Totalité et Infini* (1961), renverse la perspective : c'est le visage d'autrui qui m'assigne et me rend responsable avant toute liberté — le droit de l'autre fonde mon devoir, et non l'inverse. On ne peut donc avoir de droit sans devoir : même le droit de résistance suppose le devoir de ne pas attenter à la vie d'autrui.
+La Déclaration des droits de l'homme et du citoyen de 1789 proclame les droits « naturels et imprescriptibles » de l'homme — liberté, propriété, sûreté, résistance à l'oppression. Le titulaire de ces droits n'a pas à les gagner par ses services. Un nourrisson peut ainsi avoir droit à la protection alors qu'on ne peut encore exiger de lui l'accomplissement d'un devoir. C'est à ceux qui en ont la charge qu'incombe le devoir de le protéger.
 
-L'attention est cette présence à l'autre qui rend le droit réel. Simone Weil, dans *La Pesanteur et la Grâce* (1947), en fait la forme la plus rare et la plus pure de la générosité : attendre, disponible, sans rien remplir de soi. Malebranche, dans *De la recherche de la vérité* (1674-1675), appelait déjà l'attention une « prière naturelle » de l'âme.
+Pourtant, aucun système de droits ne peut durer si chacun revendique ses libertés en refusant de respecter celles des autres. Dans les *Principes de la philosophie du droit* (1821), Hegel pense ensemble droits et devoirs dans les institutions de la vie éthique. Deux citoyens qui revendiquent la liberté de parole ont chacun à respecter celle de l'autre. Leur réciprocité n'implique pas que le droit de l'un soit la récompense de sa bonne conduite.
 
-Conclusion : pas de droit sans devoir — le droit d'autrui est mon devoir ; et l'attention est la forme concrète de ce respect : regarder l'autre comme un sujet de droit, jamais comme un moyen.
+Marx, dans « Sur la question juive » (rédigé en 1843, publié en 1844), critique la figure de l'individu isolé des autres dans certaines déclarations de droits. Faire abstraction des relations sociales risque de masquer les conditions d'exercice des libertés proclamées.
+
+**On peut avoir des droits sans être soi-même en mesure d'assumer des devoirs. En revanche, garantir un droit à une prestation ou à une protection suppose que quelqu'un ait le devoir correspondant.**
+
+**B — L'attention**
+
+**Problématique** : Être attentif, est-ce diriger son esprit vers un objet ou se rendre disponible à ce qui peut le surprendre ?
+
+Un bruit soudain capte mon attention sans décision de ma part. Pour reprendre ma lecture, je dois au contraire sélectionner ce qui importe et écarter les distractions. Cette orientation de l'esprit a un coût. Absorbé par ma recherche d'une faute d'orthographe, je peux laisser passer une contradiction.
+
+L'effort peut même devenir un obstacle si je cherche seulement la confirmation de mon idée. Malebranche, dans *De la recherche de la vérité* (1674-1675), appelait déjà l'attention une « prière naturelle » de l'âme. L'image suggère qu'il faut se disposer à recevoir une vérité qu'on ne produit pas à volonté.
+
+L'écoute d'autrui rend sensible cette exigence. Chez Levinas, dans *Totalité et Infini* (1961), le visage d'autrui met en question ma liberté et m'appelle à répondre de lui. Simone Weil, dans sa lettre à Joë Bousquet du 13 avril 1942, rapproche attention et générosité. Laisser une personne raconter ce qui lui arrive exige que je suspende l'explication toute faite que je voulais lui proposer.
+
+**L'attention soutenue associe une sélection active et une disponibilité à l'imprévu. Elle prend une valeur éthique quand elle laisse autrui démentir ce que nous pensions savoir de lui.**
 
 > [!METHODE]
-> Sur « peut-on avoir X sans Y ? », la réponse philosophique classique est non quand X et Y sont les deux faces d'une même relation (ici : droit et devoir).
+> Dans chaque exemple, identifier le titulaire du droit et celui à qui incombe le devoir. Vérifier ensuite si ces deux personnes doivent coïncider.
 
 > [!PIEGE]
-> Ne pas réduire l'attention à une politesse : pour Simone Weil, c'est une forme de justice — ne pas remplir l'autre de soi, c'est lui laisser d'être un sujet.
+> Ne pas réduire l'attention à une politesse. Peut-on vraiment écouter ce que l'autre essaie de dire si l'on prépare déjà sa réponse ?
 
 ### Q14 — Peut-on rester sceptique ? / Le suicide
 
 > [!INDICATION]
-> « Rester » sceptique : le scepticisme est-il soutenable comme position définitive, ou seulement comme méthode provisoire ? Que se passe-t-il quand le doute se retourne contre lui-même ?
+> **A.** « Rester » sceptique : le scepticisme est-il soutenable comme position définitive, ou seulement comme méthode provisoire ? Que se passe-t-il quand le doute se retourne contre lui-même ?
 
 > [!INDICATION]
-> Pourquoi le suicide serait-il « le » problème philosophique sérieux — et non un choix parmi d'autres ? Que juge-t-on quand on juge que la vie ne vaut pas la peine d'être vécue ?
+> **B.** Que cherche à comprendre un sociologue qui compare des taux et quelle question un philosophe pose-t-il lorsqu'il s'interroge sur le sens de la vie ?
 
-Rappel de cours : Sextus Empiricus (*Esquisses pyrrhoniennes*, IIIe s. ap. J.-C.) : l'*épochè*, puis vivre selon les apparences. Descartes (*Méditations*, 1641) : le cogito. Hume (*Enquête sur l'entendement humain*, 1748) : on ne peut vivre en sceptiques. Camus (*Le Mythe de Sisyphe*, 1942) : « Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. » Durkheim (*Le Suicide*, 1897) : fait social. Kant (*Métaphysique des mœurs*) : devoir envers soi. Aristote (*Éthique à Nicomaque*) : injustice envers la cité.
+Rappel de cours : Sextus Empiricus (*Esquisses pyrrhoniennes*, I) décrit la suspension du jugement. Descartes (*Méditations*, 1641) recherche la certitude. Hume (*Enquête sur l'entendement humain*, XII) défend un scepticisme modéré. Camus (*Le Mythe de Sisyphe*, 1942) examine la réponse à l'absurde. Durkheim (*Le Suicide*, 1897) étudie les variations des taux. Kant et Aristote posent la question du devoir et de la justice.
 
 #### Solution
 
-**Problématique** : le scepticisme peut-il être une position définitive, ou se détruit-il lui-même — et le suicide est-il un acte de liberté ou l'abolition de toute liberté ?
+**A — Peut-on rester sceptique ?**
 
-Le scepticisme antique, exposé par Sextus Empiricus dans les *Esquisses pyrrhoniennes* (IIIe siècle ap. J.-C.), suspend le jugement (*épochè*) pour atteindre la tranquillité de l'âme — mais le sceptique continue de vivre selon les apparences et les coutumes, faute de pouvoir suspendre la vie elle-même. Descartes (*Méditations métaphysiques*, 1641) montre que le doute hyperbolique bute sur le cogito. Hume, dans l'*Enquête sur l'entendement humain* (1748), conclut que nous ne pouvons vivre en sceptiques, seulement penser en sceptiques : la nature nous porte à croire à la causalité.
+**Problématique** : Le scepticisme peut-il être une position durable si agir exige de se décider ?
 
-Camus ouvre *Le Mythe de Sisyphe* (1942) par la phrase célèbre : « Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. » Juger que la vie ne vaut pas la peine d'être vécue, c'est en effet répondre à la question fondamentale de la philosophie. Durkheim, dans *Le Suicide* (1897), en fait un fait social, mesurable selon le degré d'intégration des individus. Kant, dans la *Métaphysique des mœurs*, y voit une violation du devoir envers soi-même : se tuer, c'est se traiter comme un moyen, et non comme une fin. Aristote, dans l'*Éthique à Nicomaque*, ajoute que le suicide est injuste envers la cité, qui a des droits sur notre vie.
+Celui qui prétend savoir que rien n'est certain s'expose à la question de savoir comment il en est certain. Mais l'objection manque celui qui suspend son jugement devant des raisons opposées de force égale. Sextus Empiricus, dans les *Esquisses pyrrhoniennes* (I), décrit cette suspension (*épochè*) et la tranquillité qui peut la suivre.
 
-Conclusion : on ne peut « rester » sceptique que comme méthode, jamais comme vie — le doute qui se retourne contre lui-même produit de la certitude, et la vie exige des croyances. Le suicide, loin d'être un acte de liberté, abolit la liberté en supprimant le sujet : c'est pourquoi il est le problème philosophique sérieux par excellence.
+Le sceptique continue de vivre selon les apparences et les coutumes. Il peut s'abriter parce qu'il lui semble pleuvoir sans prétendre avoir établi un critère infaillible de la réalité. L'action a besoin d'une orientation, pas toujours d'une certitude.
+
+Descartes (*Méditations métaphysiques*, 1641) montre que le doute hyperbolique bute sur le cogito. Son projet de trouver un fondement certain diffère de celui du pyrrhonien. Hume, dans l'*Enquête sur l'entendement humain* (1748, XII), oppose au doute excessif, que la vie courante dissipe, un scepticisme modéré qui limite nos prétentions à connaître.
+
+**On peut rester sceptique en poursuivant l'examen et en acceptant de réviser ses jugements. Exiger de s'interdire toute confiance pratique ferait du scepticisme une règle invivable que la suspension du jugement n'implique pas.**
+
+**B — Le suicide**
+
+**Problématique** : Comment penser le suicide en tenant ensemble la singularité d'une souffrance, les liens sociaux et la question du sens de la vie ?
+
+Le suicide désigne le fait de mettre intentionnellement fin à ses jours. Le caractère intentionnel de l'acte ne suffit pas à établir que la décision a été pleinement libre. Dans *Le Suicide* (1897), Durkheim étudie les variations des taux de suicide selon l'intégration aux groupes et la régulation sociale. Une régularité collective invite à examiner les conditions de vie sans prétendre donner la raison de chaque situation.
+
+Le jugement moral pose une autre question. Kant, dans la *Métaphysique des mœurs* (1797), invoque un devoir envers soi-même, tandis qu'Aristote, dans l'*Éthique à Nicomaque* (V), examine le tort fait à la cité. Ces arguments portent sur ce que l'on doit, sans mesurer la liberté effective d'une personne en détresse.
+
+Camus ouvre *Le Mythe de Sisyphe* (1942) par la phrase célèbre : « Il n'y a qu'un problème philosophique vraiment sérieux : c'est le suicide. » Camus se demande si l'absurde, né du décalage entre l'exigence humaine de sens et le silence du monde, impose de renoncer à vivre. Il rejette cette conclusion. La révolte consiste à poursuivre lucidement la vie malgré l'absence de réponse définitive.
+
+**Les conditions sociales, la responsabilité et le sens de l'existence appellent des analyses distinctes. Aucune ne permet de faire de la souffrance d'une personne un verdict sur la valeur de sa vie.**
 
 > [!METHODE]
-> Le scepticisme est une méthode, non une fin : partout où il se prend pour une fin, il produit son contraire (certitude du cogito, croyances de la vie courante).
+> Distinguer la suspension du jugement, le doute méthodique et la conviction dogmatique que rien ne peut être connu.
 
 > [!PIEGE]
-> Ne pas confondre le suicide et la liberté : pour Kant et Aristote, se tuer, c'est attenter à un devoir (envers soi, envers la cité), donc ce n'est pas un acte libre.
+> Un jugement moral sur un acte ne permet pas à lui seul de conclure à la liberté ou à l'absence de liberté de la personne. Un taux collectif n'explique pas non plus une histoire singulière.
 
 ### Q15 — Le plaisir est-il la fin du désir ? / S'indigner
 
 > [!INDICATION]
-> « Fin » a deux sens : le but visé, et la cessation. Le plaisir met-il fin au désir, ou le relance-t-il ? Interroger la expérience : après le plaisir, que reste-t-il ?
+> **A.** « Fin » a deux sens, le but visé et la cessation. Le plaisir met-il fin au désir, ou le relance-t-il ? Interroger l'expérience de la satiété.
 
 > [!INDICATION]
-> Que signifie « s'indigner » — se mettre en colère, ou refuser quelque chose au nom d'une exigence ? Faut-il régler cette passion ou la cultiver ?
+> **B.** Que signifie « s'indigner » — se mettre en colère, ou refuser quelque chose au nom d'une exigence ? Faut-il régler cette passion ou la cultiver ?
 
-Rappel de cours : Épicure (*Lettre à Ménécée*, IIIe s. av. J.-C.) : le plaisir souverain bien, mais *ataraxie* et *aponie* comme plaisirs négatifs. Platon (*Gorgias*, env. 380 av. J.-C.) : Socrate contre Calliclès, la vie de plaisir sans frein s'épuise. Schopenhauer (*Le Monde comme volonté et comme représentation*, 1818) : le désir est souffrance, le plaisir cessation négative. Hessel (*Indignez-vous !*, 2010). Aristote (*Éthique à Nicomaque*, livre II) : la colère à régler. Sénèque (*De la colère*, env. 40 ap. J.-C.).
+Rappel de cours : Épicure (*Lettre à Ménécée*) classe les désirs. Platon (*Gorgias*, 493d-494a) oppose Socrate à Calliclès. Schopenhauer (*Le Monde comme volonté et comme représentation*, 1818) pense la satisfaction comme cessation d'un manque. Pour l'indignation, rapprocher Hessel (*Indignez-vous !*, 2010), Aristote (*Éthique à Nicomaque*, II, 7) et la critique de la colère chez Sénèque.
 
 #### Solution
 
-**Problématique** : le plaisir est-il la fin du désir — ou sa suspension, puisque le désir renaît aussitôt le plaisir atteint ? et que signifie s'indigner : une passion à régler ou un devoir politique ?
+**A — Le plaisir est-il la fin du désir ?**
 
-Pour Épicure, dans la *Lettre à Ménécée* (IIIe siècle av. J.-C.), le plaisir est le souverain bien, ce qui commence et achève la vie heureuse. Mais le désir, lui, n'a pas de fin : le plaisir véritable est négatif — *ataraxie* (absence de trouble) et *aponie* (absence de douleur) ; il consiste dans le repos, non dans le remplissage.
+**Problématique** : Le plaisir est-il ce que tout désir vise et ce qui le fait cesser ?
 
-Platon, dans le *Gorgias* (env. 380 av. J.-C.), fait répondre Socrate à Calliclès : une vie vouée au plaisir sans frein s'épuise, car le désir renaît aussitôt le plaisir comblé — comme on ne rassasie pas un affamé en lui donnant à manger, on ne le contente pas. Schopenhauer, dans *Le Monde comme volonté et comme représentation* (1818), généralise : le désir est souffrance, et le plaisir n'est que la cessation négative d'un manque ; la « fin » du désir serait donc la fin de la souffrance, mais aussi l'extinction du vouloir-vivre.
+Pour Épicure, dans la *Lettre à Ménécée* (IIIe siècle av. J.-C.), le plaisir est le souverain bien, ce qui commence et achève la vie heureuse. Il distingue les désirs naturels des désirs vains. Parmi les premiers, apaiser sa faim est nécessaire, rechercher un mets raffiné ne l'est pas. Du pain peut donc me rassasier et me procurer du plaisir. La quête d'un prestige toujours supérieur n'a pas de limite comparable. L'absence de trouble de l'âme (*ataraxie*) et de douleur du corps (*aponie*) montre qu'un plaisir peut durer une fois le manque apaisé.
 
-S'indigner, c'est refuser que le monde soit tel qu'il est. Stéphane Hessel, dans *Indignez-vous !* (2010), en a fait le ressort de la Résistance : créer, c'est résister, et résister, c'est s'indigner. Mais Aristote, dans l'*Éthique à Nicomaque* (livre II), règle la colère comme une passion à modérer — ni trop, ni trop peu ; Sénèque, dans *De la colère* (env. 40 ap. J.-C.), y voit une folie momentanée que la raison doit dissiper.
+Platon, dans le *Gorgias* (493d-494a), oppose par la voix de Socrate les tonneaux intacts aux tonneaux percés qu'il faut remplir sans cesse. Pour Calliclès, le plaisir pris à les remplir justifie qu'on entretienne ses désirs. Schopenhauer, dans *Le Monde comme volonté et comme représentation* (1818), décrit pour sa part le plaisir de la satisfaction comme la cessation provisoire d'un manque, bientôt suivie de l'ennui ou d'un autre désir.
 
-Conclusion : le plaisir n'est pas la fin du désir, mais sa pause — le désir vise toujours au-delà de lui-même, et c'est pourquoi il fait la souffrance comme la grandeur de l'homme. S'indigner en est la preuve : refuser l'ordre établi au nom d'une exigence qui le dépasse.
+Mais je peux désirer connaître la vérité même si j'en attends une déception. Le soulagement d'avoir enfin appris ce qu'il en est ne prouve pas que ce soulagement était mon but. Sinon une illusion rassurante aurait pu tout aussi bien me satisfaire.
+
+**Le plaisir peut être la fin visée par certains désirs. La satisfaction peut mettre un terme à un désir déterminé sans épuiser la faculté de désirer, et le plaisir peut lui survivre.**
+
+**B — S'indigner**
+
+**Problématique** : Que vaut l'indignation si elle nous fait percevoir l'injuste tout en risquant de fausser notre jugement ?
+
+S'indigner, c'est juger qu'une situation est indigne ou injuste et s'en trouver affecté, même lorsqu'on n'en est pas victime. Si un prix revient à un rival, suis-je blessé de son succès ou du favoritisme qui l'a rendu possible ? Aristote, dans l'*Éthique à Nicomaque* (II, 7), distingue l'indignation devant une réussite imméritée de l'envie que tout succès d'autrui peut attrister.
+
+La conviction d'avoir raison peut pourtant précéder l'enquête. Apprendre que le jury disposait d'éléments que j'ignorais peut modifier mon jugement. Sénèque, dans *De la colère*, veut écarter une passion qui risque de faire préférer la vengeance à la justice.
+
+Faut-il alors rester impassible ? Stéphane Hessel, dans *Indignez-vous !* (2010), rappelle le rôle de l'indignation dans l'engagement résistant. Contester un favoritisme établi, c'est demander des critères de décision publics et applicables aussi à ses amis.
+
+**S'indigner peut rompre l'indifférence. Cette émotion devient une force de justice lorsqu'on vérifie les faits, qu'on applique à tous le même critère et qu'on cherche une réponse proportionnée.**
 
 > [!METHODE]
-> Sur « le plaisir est-il la fin du désir ? », distinguer le sens téléologique (le but) et le sens logique (la cessation) — la réponse philosophique tient dans la différence des deux.
+> Sur « Le plaisir est-il la fin du désir ? », distinguer le sens téléologique (le but) et le sens temporel (la cessation). Reprendre le même exemple pour les éprouver.
 
 > [!PIEGE]
-> Ne pas confondre indignation et colère : Hessel en fait un acte de création civique, qu'Aristote et Sénèque cherchent à régler comme passion.
+> Ne pas confondre indignation et colère. Distinguer le jugement porté sur une injustice et la manière dont on réagit.
+
+### Q16 — Qu'est-ce qu'être moderne ? / Nier la vérité
+
+> [!INDICATION]
+> **A.** Qui est le plus moderne, celui qui adopte la dernière mode ou celui qui en fait un objet de réflexion ? Distinguer une date, un jugement de valeur et une attitude.
+
+> [!INDICATION]
+> **B.** Comparer l'erreur de bonne foi, le mensonge et l'affirmation selon laquelle aucune proposition n'est vraie. Que présuppose chaque position ?
+
+Rappel de cours : Pour la modernité, confronter l'usage de la raison chez Kant (« Qu'est-ce que les Lumières ? », 1784) et le regard de l'artiste chez Baudelaire (*Le Peintre de la vie moderne*, IV, 1863). Pour la négation du vrai, examiner la différence entre fait et opinion chez Arendt (« Vérité et politique », 1967).
+
+#### Solution
+
+**A — Qu'est-ce qu'être moderne ?**
+
+**Problématique** : Suffit-il d'appartenir à son époque pour être moderne, ou faut-il entretenir un certain rapport au présent ?
+
+Est moderne, par opposition à ancien, ce qui appartient à une époque récente. Ce sens est relatif à celui qui parle. Pourtant, nous pouvons juger un contemporain démodé et reconnaître la modernité d'une œuvre du passé. Dans ce jugement, le seul calendrier ne décide plus.
+
+Suffirait-il alors de rompre avec la tradition ? Suivre la dernière mode par peur de déplaire serait une dépendance de plus. Dans « Qu'est-ce que les Lumières ? » (1784), Kant invite chacun à faire usage de son propre entendement. Cette exigence vaut aussi contre les autorités du jour. Conserver une pratique après examen peut demander davantage d'indépendance que l'abandonner par conformisme.
+
+Dans *Le Peintre de la vie moderne* (1863, IV), Baudelaire demande à l'artiste de saisir dans la mode passagère ce qui mérite de durer. Peindre les vêtements et les gestes de son époque au lieu d'habiller chacun à l'antique fait apparaître une beauté que l'imitation des modèles empêchait de voir.
+
+**Être moderne peut désigner une situation historique. Comme attitude, c'est examiner ce qui nous est propre aujourd'hui et en dégager des possibilités que la seule recherche de nouveauté laisserait échapper.**
+
+**B — Nier la vérité**
+
+**Problématique** : Nier une vérité, est-ce toujours récuser la distinction même du vrai et du faux ?
+
+Si je nie avoir reçu une lettre qui m'a bien été remise, je peux me tromper ou chercher à tromper. Dans le premier cas, j'ignore un fait. Dans le second, je le connais et je veux qu'autrui tienne pour vraie une affirmation contraire. Le mensonge suppose donc la distinction dont il abuse.
+
+Dans « Vérité et politique » (1967), Hannah Arendt souligne la fragilité des vérités de fait. On peut débattre des raisons d'une décision collective. Contester qu'elle ait été prise en écartant les procès-verbaux et les témoignages concordants retire au débat son objet commun. Le déni a des effets sur ce que nous pouvons établir publiquement, même s'il ne change pas ce qui s'est passé.
+
+Peut-on aller jusqu'à soutenir que rien n'est vrai ? Si cette proposition se donne pour vraie, elle se contredit. Si l'on se contente de suspendre son jugement, on a cessé de nier. Enfin, récuser un témoignage en produisant une preuve contraire reste une manière de chercher le vrai.
+
+**On peut nier une vérité et même compromettre sa reconnaissance collective. On ne peut ériger la négation de toute vérité en thèse vraie sans se contredire.**
+
+> [!METHODE]
+> Pour interroger une notion historique, faire varier le point de vue dans le temps. Se demander en quel sens on peut encore reconnaître la modernité d'une œuvre ancienne.
+
+> [!PIEGE]
+> Contester un énoncé présenté comme vrai peut servir la recherche de la vérité. Examiner ce que la négation vise et les raisons qu'elle avance.
 
 ## Bilan
 
-Méthode à retenir pour l'oral de philosophie sur un tirage « question / notion » : définir séparément la question et la notion, puis poser une problématique qui les articule (souvent en déplaçant l'une par l'autre — voir Q1, Q6, Q11) ; conduire deux ou trois axes appuyés sur des références précises (auteur, œuvre, date) et des exemples concrets ; conclure en répondant à la problématique. À l'entretien, le jury teste la solidité des références et la capacité à répondre aux objections : ne jamais inventer de citation, distinguer ce qu'on sait de ce qu'on reconstruit, et assumer les limites de sa lecture.
+Reprendre le sujet choisi sans les notes. Pour chaque étape, préciser ce qu'elle apporte à la réponse. Si l'on distingue l'attentisme et l'attention dans l'introduction sur « L'attente », montrer ensuite comment cette différence transforme l'expérience du temps. Si l'on évoque la table commune pour « Le repas », expliquer aussi ce que devient l'analyse lorsqu'on mange seul.
 
-Notions transversales à revoir : droit naturel et révolte (Locke, Kant, Canguilhem) ; évidence, doute et désenchantement (Descartes, Hume, Weber) ; tyrannie, consentement et attente (Platon, La Boétie, Arendt, Kafka) ; expérience de pensée et coutume (Galilée, Einstein, Montaigne, Pascal, Hume) ; neutralité axiologique et indépendance (Weber, Montesquieu, Kant) ; musée, mémoire et pardon (Heidegger, Malraux, Arendt, Jankélévitch, Ricoeur) ; propriété de soi, aliénation et don (Locke, Kant, Hegel, Marx, Mauss, Derrida) ; réalité (Platon, Lacan) ; sujet et révolution (Descartes, Hume, Nietzsche, Arendt, Marx) ; amitié et repas (Aristote, Épicure, Platon, Simmel) ; cas de conscience et aliénation (Sophocle, Pascal, Hegel, Marx, Feuerbach) ; devoir d'aimer et herméneutique (Kant, Spinoza, Gadamer, Ricoeur) ; droit et attention (Hegel, Marx, Levinas, Simone Weil) ; scepticisme et suicide (Sextus Empiricus, Camus, Durkheim, Kant) ; plaisir et indignation (Épicure, Platon, Schopenhauer, Hessel, Aristote).
-
-Pièges fréquents à l'oral : confondre « normal » et « majoritaire » (Canguilhem) ; croire que la neutralité scientifique signifie l'absence de valeurs (Weber) ; réduire la tyrannie à la cruauté (oublier l'attente et le consentement) ; prendre le pardon pour un oubli (Ricoeur) ; confondre révolution et coup d'État (Arendt) ; croire que le scepticisme peut être une vie (Sextus, Hume) ; confondre plaisir et remplissage du désir (Épicure, Platon).
-
-**Limite de la source** : le sujet ne donnant que la liste des quinze tirages, les modalités exactes de l'épreuve (durées, règlement) n'y figurent pas ; les solutions ci-dessus sont des modèles d'exposé construits sur les seuls intitulés, et les lectures proposées sont des interprétations vraisemblables, non des citations du jury.
+À l'entretien, le jury invite à clarifier, approfondir ou compléter l'exposé. Prendre le temps d'examiner l'objection, distinguer ce qu'on sait de ce qu'on reconstruit et accepter de nuancer une thèse. Un exemple contraire peut faire apparaître une limite utile à la réponse.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Téléo est un téléphérique urbain reliant l’Université Paul Sabatier (UPS) à l’Oncopole via le CHU de Rangueil. Les 54 questions examinent la qualité du service rendu, puis les choix de conception qui permettent à l’installation de fonctionner.

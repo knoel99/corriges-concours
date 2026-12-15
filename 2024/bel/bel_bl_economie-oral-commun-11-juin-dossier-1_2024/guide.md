@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Le dossier 1 du 11 juin 2024 manque.** La notice signale une erreur HTTP 404 lors de la collecte du sujet. Ce guide précise ce qu’on peut établir et propose une méthode de préparation à l’oral commun. Le thème du dossier reste inconnu.
+**Le dossier 1 du 11 juin 2024 manque.** La notice signale une erreur HTTP 404 lors de la collecte du sujet. Ce guide précise ce qu’on peut établir et propose une méthode de préparation à l’oral commun.
 
-D’après l’extrait disponible du rapport de l’épreuve commune d’économie B/L 2024, le candidat prépare en **1 h 30** une question à partir d’un ensemble de documents. Le passage comporte **15 minutes d’exposé et 15 minutes d’entretien**. Q1 sert ici de repère pour l’exposé.
+D’après le rapport de l’épreuve commune d’économie B/L 2024, le candidat prépare en **1 h 30** une question à partir d’un ensemble de documents. Le passage comporte **15 minutes d’exposé et 15 minutes d’entretien**. Le jury relève que certains candidats ont exploité trop peu de documents et rappelle que l’entretien compte autant que l’exposé dans la note. Q1 sert ici de repère pour l’exposé. [Rapport du jury, p. 1–2](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_economie_epreuve_commune.pdf)
 
 ### Q1
 
@@ -20,7 +22,9 @@ D’après l’extrait disponible du rapport de l’épreuve commune d’économ
 
 #### Solution
 
-Le calendrier associe « Economie 1 » au fichier `bl_sujets_oraux_economie_tc_1_11062024.pdf`. La notice en conserve le nom, sans reproduire l’intitulé ni les documents. Le sujet disponible pour le 11 juin relève de l’entrée « Economie 3 ». **La question du premier dossier reste indéterminée.** Il est donc impossible de proposer un plan qui y réponde ou d’attribuer un résultat à l’un de ses documents.
+Le calendrier associe « Economie 1 » au fichier `bl_sujets_oraux_economie_tc_1_11062024.pdf`. La notice en conserve le nom, sans reproduire l’intitulé ni les documents. Le dépôt contient le dossier 3 du 11 juin, « La souveraineté alimentaire européenne », qui arrive au cinquième rang dans le calendrier et dans le rapport.
+
+Neuf couvertures concordent avec l’ordre des onze dossiers dans ces deux sources. Le dossier 1 du 11 juin arrive au troisième rang. **Son intitulé probable est « Inflation : canaux de transmission et implications »**, troisième sujet de la liste du jury. Il faut la couverture pour confirmer ce rapprochement et les documents pour construire une réponse. [Rapport du jury, p. 2–3](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_economie_epreuve_commune.pdf) · [Calendrier de l’ENS](https://www.ens.psl.eu/sujets-des-epreuves-orales-du-concours-bl-session-2024)
 
 **Méthode de préparation à l’oral sur dossier.** Une fois les pièces réunies, on peut répartir ainsi les 90 minutes de préparation.
 
