@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Extrait B O N°24 du 12 juin 2025 2025 · Corrigé
+# Bac technologique STI2D — Extrait du Bulletin officiel n° 24 du 12 juin 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -16,15 +18,15 @@ La note remplace la note de service modifiée n° 2020-016 du 11 février 2020 e
 
 L’écrit dure **3 h**. Il porte sur le programme de terminale. Les notions de première qui n’ont pas été approfondies en terminale peuvent intervenir à titre secondaire.
 
-Les **trois à cinq exercices indépendants** couvrent différents domaines du programme. Au moins un exercice fait intervenir les deux disciplines. Au moins un exercice évalue à l’écrit les compétences expérimentales, l’instrumentation et les mesures.
+Les **trois à cinq exercices indépendants** couvrent différents domaines du programme. Au moins un exercice fait intervenir les deux disciplines. Les autres exercices évaluent les connaissances et les compétences propres à chaque discipline. Au moins un exercice évalue à l’écrit les compétences expérimentales, l’instrumentation et les mesures.
 
-En physique-chimie, les situations s’appuient sur des applications scientifiques et technologiques contemporaines. Les exercices de mathématiques peuvent aussi se situer dans le seul cadre de la discipline. Le candidat doit exposer son raisonnement, exploiter les résultats expérimentaux et en faire une analyse critique. Le sujet précise si la calculatrice est autorisée.
+En physique-chimie, les situations s’appuient sur des applications scientifiques et technologiques contemporaines. Elles peuvent s’accompagner d’un nombre limité de documents à analyser ou de données expérimentales à exploiter. Les exercices de mathématiques peuvent aussi se situer dans le seul cadre de la discipline. Le candidat doit exposer son raisonnement, exploiter les résultats expérimentaux et en faire une analyse critique. Le sujet précise si la calculatrice est autorisée.
 
 Deux professeurs, un de chaque discipline, corrigent l’épreuve. Les **20 points** se répartissent entre la **physique-chimie (14 points)** et les **mathématiques (6 points)**.
 
 ### Épreuve orale de contrôle
 
-Après **30 min de préparation**, le candidat s’entretient pendant **30 min** avec un professeur de chaque discipline. Le programme est celui de l’écrit. Le sujet tiré au sort comporte deux questions de physique-chimie et une de mathématiques.
+Après **30 min de préparation**, le candidat s’entretient pendant **30 min** avec un professeur de chaque discipline. Le programme est celui de l’écrit. Le sujet tiré au sort comporte deux questions de physique-chimie et une de mathématiques, toutes trois sur le programme de terminale.
 
 L’entretien évalue notamment la capacité à raisonner, à démontrer, à calculer et à discuter des résultats expérimentaux. Le candidat peut être interrogé sur le matériel présent dans la salle et son utilisation, sans avoir à le manipuler. Une calculatrice ou un ordinateur lui est fourni si nécessaire.
 
@@ -37,7 +39,7 @@ L’entretien évalue notamment la capacité à raisonner, à démontrer, à cal
 
 ### Partie écrite
 
-L’écrit porte principalement sur le programme de terminale et peut mobiliser les acquis de première. Il comprend **deux parties indépendantes**.
+L’écrit porte sur le programme de terminale. Les acquis de première en innovation technologique et en ingénierie et développement durable doivent être maîtrisés et peuvent être mobilisés à titre secondaire. L’écrit comprend **deux parties indépendantes**.
 
 - L’analyse d’un produit pluritechnologique porte sur la matière, l’énergie et l’information. Ces trois domaines sont communs aux quatre enseignements spécifiques.
 - La résolution d’un problème technologique relève de l’enseignement spécifique choisi à l’inscription. Les quatre choix sont « architecture et construction », « énergies et environnement », « innovation technologique et écoconception » et « systèmes d’information et numérique ».
@@ -48,7 +50,7 @@ Les deux parties peuvent porter sur un même produit ou sur des supports complé
 
 En laboratoire, le candidat mobilise ses compétences de **conception, de simulation et d’expérimentation** dans l’enseignement spécifique choisi. Il propose des solutions, interprète des résultats ou valide un choix technique sur tout ou partie d’un produit.
 
-L’établissement sélectionne des situations dans la banque nationale de la session en fonction du matériel disponible et en accord avec l’inspection pédagogique régionale. Le jury attribue le sujet. Dans la mesure du possible, le candidat passe l’épreuve dans son établissement de formation. Une note de service distincte en détaille l’organisation.
+L’établissement sélectionne des situations dans la banque nationale de la session en fonction du matériel disponible et en accord avec l’inspection pédagogique régionale. Le jury attribue au candidat un sujet parmi les situations retenues. L’épreuve suit le calendrier de la session et se déroule, dans la mesure du possible, dans l’établissement de formation du candidat. Une note de service distincte en détaille l’organisation.
 
 L’examinateur est un professeur de l’enseignement spécifique évalué. Il ne peut évaluer un élève qu’il a eu en classe pendant l’année en cours, ni plus de trois candidats à la fois.
 
@@ -58,13 +60,13 @@ Les candidats scolarisés dans un établissement privé hors contrat et ceux qui
 
 ### Candidats en situation de handicap
 
-Le recteur peut accorder des adaptations portant sur la situation retenue, le poste de travail ou la présentation du sujet. Le candidat doit mettre lui-même en œuvre les compétences expérimentales évaluées.
+Le recteur peut accorder des adaptations portant notamment sur le choix de la situation par le jury parmi celles retenues par le centre d’examen, sur le poste de travail ou sur la présentation du sujet. Le jury veille à ce que le candidat mette lui-même en œuvre les compétences expérimentales évaluées et à ce que leur nature soit préservée.
 
 ### Épreuve orale de contrôle
 
 Le programme est celui de l’écrit. Le candidat dispose **d’une heure de préparation** pour étudier un dossier et un questionnaire sur un produit pluritechnologique. La résolution mobilise les enseignements communs et l’enseignement spécifique choisi, sans calculs mathématiques importants.
 
-L’oral dure **20 min**, dont **10 min d’exposé** des conclusions. Le candidat répond ensuite aux questions de l’examinateur sur sa démarche. L’examinateur est un professeur chargé d’innovation technologique ou d’ingénierie et développement durable en première, ou d’ingénierie, innovation et développement durable en terminale.
+L’oral dure **20 min**. Le candidat dispose de **10 min** pour exposer ses conclusions, puis répond aux questions de l’examinateur sur la résolution du problème. L’examinateur est un professeur chargé d’innovation technologique ou d’ingénierie et développement durable en première, ou d’ingénierie, innovation et développement durable en terminale.
 
 ### Épreuve de remplacement
 

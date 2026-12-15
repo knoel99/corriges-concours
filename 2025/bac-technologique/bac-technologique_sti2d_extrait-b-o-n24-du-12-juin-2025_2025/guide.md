@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Extrait B O N°24 du 12 juin 2025 2025 · Corrigé guidé
+# Bac technologique STI2D — Extrait du Bulletin officiel n° 24 du 12 juin 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -22,16 +24,16 @@ La rubrique « Épreuve orale de contrôle » apparaît deux fois. Les durées e
 > [!INDICATION]
 > Dans la rubrique « Structure » de la page 2, repérer séparément le nombre d’exercices et les deux passages qui commencent par « L’un au moins ». Vérifier si le texte impose deux exercices distincts.
 
-L’écrit dure **3 h**. Les **trois à cinq exercices indépendants** abordent des domaines différents du programme de terminale. Une notion de première qui n’a pas été approfondie en terminale peut servir à une étape de la résolution. Elle ne peut constituer l’enjeu principal du sujet.
+L’écrit dure **3 h**. Les **trois à cinq exercices indépendants** abordent des domaines différents du programme de terminale. Les notions de première qui n’ont pas été approfondies en terminale peuvent intervenir à titre secondaire.
 
 La note impose deux caractéristiques à l’ensemble du sujet.
 
-- Au moins un exercice étudie une situation dans laquelle physique-chimie et mathématiques se complètent.
+- Au moins un exercice étudie une situation dans laquelle physique-chimie et mathématiques se complètent. Les autres exercices évaluent les connaissances et les compétences propres à chaque discipline.
 - Au moins un exercice comporte une partie consacrée aux compétences expérimentales, à l’instrumentation et aux mesures, sous une forme adaptée à l’écrit.
 
 **Un même exercice peut remplir les deux conditions.** La note ne fixe pas le nombre exact d’exercices d’un sujet particulier.
 
-Les situations de physique-chimie s’appuient sur des applications scientifiques et technologiques contemporaines. Des documents ou des résultats de mesures peuvent accompagner les exercices. Les mathématiques peuvent s’inscrire dans un contexte ou donner lieu à un problème purement mathématique. L’autorisation de la calculatrice se vérifie sur le sujet distribué.
+Les situations de physique-chimie s’appuient sur des applications scientifiques et technologiques contemporaines. Elles peuvent s’accompagner d’un nombre limité de documents à analyser ou de données expérimentales à exploiter. Les mathématiques peuvent s’inscrire dans un contexte ou donner lieu à un problème purement mathématique. L’autorisation de la calculatrice se vérifie sur le sujet distribué.
 
 > [!METHODE]
 > **Rappel de cours sur les mesures.** Pour exploiter un résultat expérimental, identifier la grandeur mesurée et son unité. Avant de comparer le résultat à une prévision, exprimer les deux valeurs dans la même unité. Si une incertitude est fournie, en tenir compte pour interpréter l’écart. C’est une manière de justifier le regard critique demandé à l’écrit.
@@ -48,7 +50,7 @@ Les situations de physique-chimie s’appuient sur des applications scientifique
 
 Le candidat prépare pendant **30 min** un sujet tiré au sort, puis s’entretient pendant **30 min** avec deux examinateurs, un professeur de physique-chimie et un professeur de mathématiques. Le programme est celui de l’écrit.
 
-Le texte annonce **deux questions de physique-chimie et une de mathématiques**. Il en précise la répartition sans en donner les énoncés. Le candidat doit pouvoir expliquer un raisonnement, démontrer, calculer, argumenter et analyser des résultats expérimentaux.
+Le texte annonce **deux questions de physique-chimie et une de mathématiques**, toutes trois sur le programme de terminale. Il en précise la répartition sans en donner les énoncés. Le candidat doit pouvoir expliquer un raisonnement, démontrer, calculer, argumenter et analyser des résultats expérimentaux.
 
 L’entretien peut porter sur la fonction ou l’utilisation d’un instrument. **Le candidat n’a pas à manipuler.** Si un moyen de calcul est nécessaire, une calculatrice ou un ordinateur lui est fourni.
 
@@ -80,7 +82,7 @@ Pour vérifier le dénominateur, imaginer que les deux notes sont identiques. La
 > [!INDICATION]
 > Pour chaque partie de l’écrit, relever ce que tous les candidats ont en commun et ce qui dépend du choix fait à l’inscription. Vérifier ensuite si le nombre de produits étudiés est imposé.
 
-Le programme de terminale est au cœur de l’écrit. Les acquis de première en innovation technologique et en ingénierie et développement durable restent mobilisables.
+Le programme de terminale est au cœur de l’écrit. Les acquis de première en innovation technologique et en ingénierie et développement durable doivent être maîtrisés et peuvent être mobilisés à titre secondaire.
 
 **L’étude commune** porte sur un produit pluritechnologique. On l’analyse sous les trois angles de la matière, de l’énergie et de l’information.
 
@@ -120,7 +122,7 @@ Le candidat individuel passe **l’écrit et la pratique**, qu’il soit scolari
 > [!INDICATION]
 > Poursuivre la lecture du dernier paragraphe de la page 3 en haut de la page 4. La fin de la phrase précise ce que l’adaptation doit préserver.
 
-Le recteur peut accorder des aménagements portant notamment sur le choix de la situation par le jury, sur le poste de travail ou sur la présentation du sujet. Le jury veille à ce que **le candidat mette lui-même en œuvre les compétences expérimentales** et à ce que leur nature soit préservée.
+Le recteur peut accorder des aménagements portant notamment sur le choix de la situation par le jury parmi celles retenues par le centre d’examen, sur le poste de travail ou sur la présentation du sujet. Le jury veille à ce que **le candidat mette lui-même en œuvre les compétences expérimentales** et à ce que leur nature soit préservée.
 
 ### Épreuve orale de contrôle
 
@@ -129,7 +131,7 @@ Le recteur peut accorder des aménagements portant notamment sur le choix de la 
 
 Le programme est celui de l’écrit. Dès le début de **l’heure de préparation**, l’examinateur remet au candidat un dossier sur un produit pluritechnologique et un questionnaire. L’étude de cas mobilise les enseignements communs et l’enseignement spécifique choisi. Elle ne requiert pas de longs calculs mathématiques.
 
-L’interrogation dure **20 min au total**. Le candidat dispose des **10 premières minutes** pour exposer ses conclusions. Il reste donc **10 min** pour les questions sur la résolution du problème. L’examinateur enseigne l’innovation technologique ou l’ingénierie et le développement durable en première, ou l’ingénierie, l’innovation et le développement durable en terminale.
+L’interrogation dure **20 min au total**. Le candidat dispose de **10 min** pour exposer ses conclusions, puis répond aux questions sur la résolution du problème. S’il utilise les dix minutes prévues pour l’exposé, il reste **10 min** pour les questions. L’examinateur enseigne l’innovation technologique ou l’ingénierie et le développement durable en première, ou l’ingénierie, l’innovation et le développement durable en terminale.
 
 > [!METHODE]
 > Pour préparer l’exposé, relever dans le dossier l’exigence à satisfaire et la donnée qui permet de la vérifier. Présenter la conclusion en expliquant comment cette donnée appuie le choix technique. Cette démarche aide à sélectionner les éléments utiles pendant le temps de préparation.
