@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 14 juin 2023 dure quatre heures et a un coefficient de 4. La calculatrice et le dictionnaire sont interdits. Le candidat choisit un seul des trois sujets. Les deux premiers sont des dissertations. Pour le troisième, l’explication du texte d’Adam Smith, le candidat indique au début de sa copie s’il répond aux questions dans l’ordre (option n°1) ou s’il suit son propre développement (option n°2). Les deux rédactions sont proposées ci-dessous.
@@ -34,7 +36,7 @@ Une œuvre sélectionne ce qu’elle nous présente et donne une certaine force 
 
 Dans sa série de la gare Saint-Lazare, peinte à Paris en 1877, Claude Monet reprend un même lieu en faisant varier la place de la vapeur et les contrastes qui font apparaître ou disparaître des éléments sous la verrière. Si nous cherchons seulement à identifier une gare, le sujet est reconnaissable d’un tableau à l’autre. En comparant les toiles, nous pouvons apprendre à voir comment la lumière et la vapeur modifient la perception des distances et des volumes. Ce que l’on acquiert alors se vérifie dans l’expérience. On devient capable de discerner, dans d’autres lieux, des variations que l’on rapportait jusque-là aux seules propriétés des objets.
 
-Cet apprentissage concerne aussi des œuvres qui ne racontent aucune histoire. Dans le *Boléro* de Maurice Ravel, créé à Paris en 1928, des mélodies reviennent sur un rythme obstiné, tandis que leur instrumentation et l’intensité de l’ensemble se modifient. Prêter attention à ces transformations permet de distinguer ce qui se répète de ce qui change. On peut ensuite faire écouter un passage à quelqu’un et justifier cette distinction en lui indiquant ce qu’il faut suivre. Une impression devient ainsi l’occasion d’un jugement discutable et transmissible. De même, une lecture de *Guernica* comme mise en évidence de la vulnérabilité des civils peut s’appuyer sur le traitement des corps et sur le contexte de l’œuvre. Le spectateur apprend à donner des raisons de ce qu’il perçoit et à les éprouver en revenant à l’œuvre.
+L’écoute peut aussi s’exercer sans que l’auditeur ait à suivre un récit. Dans le *Boléro* de Maurice Ravel, ballet créé à Paris en 1928, des mélodies reviennent sur un rythme obstiné, tandis que leur instrumentation et l’intensité de l’ensemble se modifient. Prêter attention à ces transformations permet de distinguer ce qui se répète de ce qui change. On peut ensuite faire écouter un passage à quelqu’un et justifier cette distinction en lui indiquant ce qu’il faut suivre. Une impression devient ainsi l’occasion d’un jugement discutable et transmissible. De même, une lecture de *Guernica* comme mise en évidence de la vulnérabilité des civils peut s’appuyer sur le traitement des corps et sur le contexte de l’œuvre. Le spectateur apprend à donner des raisons de ce qu’il perçoit et à les éprouver en revenant à l’œuvre.
 
 * * *
 
@@ -158,7 +160,7 @@ Peut-on rendre la justice sans faire intervenir les sentiments ?
 
 Un jugement juste doit se fonder sur des faits établis et des critères qui valent également pour des cas semblables. La sympathie spontanée peut varier selon la proximité d’une victime ou la visibilité de sa souffrance. Si l’on réglait la peine sur l’intensité de l’émotion, des cas comparables pourraient recevoir des réponses très différentes.
 
-Smith montre cependant que les sentiments peuvent rendre perceptibles des aspects importants de l’action. L’indignation nous fait saisir la gravité du mépris envers les passants. La sympathie attire l’attention sur la situation de celui qui a réellement souffert. Le sentiment d’équité fait éprouver la disproportion d’une peine. On peut rendre une décision juste sans la faire dépendre de l’émotion que l’on éprouve personnellement. La compréhension du tort, que les sentiments peuvent éclairer, doit alors se traduire en raisons dont chacun puisse examiner la portée.
+Smith montre cependant que les sentiments peuvent rendre perceptibles des aspects importants de l’action. L’indignation nous fait saisir la gravité du mépris envers les passants. La sympathie attire l’attention sur la situation de celui qui a réellement souffert. Le sentiment d’équité fait éprouver la disproportion d’une peine. Même sans éprouver d’indignation ni de sympathie, un juge peut établir à partir des témoignages quelles précautions ont été omises et quel dommage en a résulté. En comparant ces faits à ceux d’affaires semblables, il peut justifier la mesure de la peine sans faire intervenir ses propres sentiments. La compréhension du tort, que les sentiments peuvent éclairer, doit alors se traduire en raisons dont chacun puisse examiner la portée.
 
 ### Option n°2
 
