@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le billet n° 1 demande d’analyser un texte et de présenter cette analyse au jury. Intitulé « Clima,
