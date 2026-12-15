@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 2, session 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -41,7 +43,7 @@ $$
 ### Q2.a
 
 > [!INDICATION]
-> Parmi les personnes qui déclarent pratiquer un sport régulièrement, séparer celles qui ont l’intention de regarder les JOP et celles qui ont l’intention contraire.
+> Parmi les personnes qui déclarent pratiquer un sport régulièrement, séparer celles qui ont l’intention de regarder les JOP et celles qui n’en ont pas l’intention.
 
 #### Solution
 
@@ -66,7 +68,7 @@ $$
 
 #### Solution
 
-Le groupe de référence est celui des personnes réalisant $\overline{J}$. Sa proportion vaut $1-\frac35$, soit $\frac25$. La proportion de personnes sportives au sein de ce groupe est le rapport
+Le groupe de référence est celui des personnes réalisant $\overline{J}$. Sa proportion vaut $1-\frac35$, soit $\frac25$. Dans ce groupe, la proportion de personnes qui déclarent pratiquer une activité sportive régulière est le rapport
 
 $$
 P_{\overline{J}}(S)=\frac{P(\overline{J}\cap S)}{P(\overline{J})}
