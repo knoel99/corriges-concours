@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Les vingt questions de cette épreuve de 1 h 30, sans calculatrice, portent sur trois systèmes indépendants. Dans chaque partie, le calcul décisif consiste à choisir **ce que l’on compte** :
@@ -24,7 +26,9 @@ La production par hydrolyse demande un bilan en moles. Pour le stockage dans l�
 
 #### Solution
 
-L’atome neutre de bore possède $Z=5$ électrons. Les sous-couches $1s$ puis $2s$ en accueillent deux chacune ; il reste un électron dans $2p$. On obtient **$1s^2\,2s^2\,2p^1$**. Les électrons $1s$ sont des électrons de cœur ; les **trois électrons de valence** ont $n=2$.
+L’atome neutre de bore possède $Z=5$ électrons. Les sous-couches $1s$ puis $2s$ en accueillent deux chacune. Il reste un électron dans $2p$. On obtient **$1s^2\,2s^2\,2p^1$**.
+
+Les électrons $1s$ sont des électrons de cœur. Les **trois électrons de valence** ont $n=2$.
 
 | Électron de valence | $n$ | $\ell$ | $m_\ell$ | $m_s$ possible |
 |---|---:|---:|---:|---:|
@@ -227,7 +231,7 @@ $$
 \longrightarrow 4\,\mathrm{HO^-}.
 $$
 
-Une réduction a lieu à la **cathode** : **l’électrode à air est positive**. Pour repérer les bornes sur une coupe, il faut suivre le contact de chaque revêtement métallique jusqu’au zinc ou jusqu’à l’électrode alimentée en air par l’orifice C.
+Une réduction a lieu à la **cathode**. L’électrode à air est donc **positive**. Sur la figure 1, le revêtement $\mathrm{A_1}$ touche la poudre de zinc H et constitue la borne négative. Le revêtement $\mathrm{A_2}$ est relié à l’électrode alimentée en air par l’orifice C et constitue la borne positive.
 
 > [!METHODE]
 > « Anode » désigne toujours le siège d’une oxydation. Pour attribuer ensuite le signe, préciser le mode de fonctionnement : ici la pile débite spontanément, ce n’est pas un électrolyseur.
@@ -243,7 +247,7 @@ Le potentiel de la cathode est celui du couple du dioxygène, celui de l’anode
 $$
 \begin{aligned}
 e^\circ&=E^\circ_{\mathrm{cathode}}-E^\circ_{\mathrm{anode}}\\
-&=1{,}23-(-0{,}43)\ \mathrm V.
+&=\bigl(1{,}23-(-0{,}43)\bigr)\ \mathrm V.
 \end{aligned}
 $$
 
@@ -277,7 +281,7 @@ Les enthalpies standard de formation des corps simples dans leur état de réfé
 $$
 \begin{aligned}
 \Delta_{\mathrm r}S^\circ&=2S^\circ(\mathrm{ZnO})-2S^\circ(\mathrm{Zn})-S^\circ(\mathrm{O_2})\\
-&=2(40)-2(40)-200\\
+&=\bigl[2(40)-2(40)-200\bigr]\ \mathrm{J\,K^{-1}\,mol^{-1}}\\
 &=-200\ \mathrm{J\,K^{-1}\,mol^{-1}}.
 \end{aligned}
 $$
@@ -287,7 +291,7 @@ Le signe négatif est cohérent avec la consommation du dioxygène gazeux. La co
 $$
 \begin{aligned}
 \Delta_{\mathrm r}G^\circ&=\Delta_{\mathrm r}H^\circ-T\Delta_{\mathrm r}S^\circ\\
-&=-700-298(-0{,}200)\ \mathrm{kJ\,mol^{-1}}\\
+&=\bigl[-700-298(-0{,}200)\bigr]\ \mathrm{kJ\,mol^{-1}}\\
 &=-640{,}4\ \mathrm{kJ\,mol^{-1}}.
 \end{aligned}
 $$
@@ -475,7 +479,7 @@ Avant l’équivalence, il reste du diiode et sa coloration est encore visible. 
 > Imaginer d’abord le même protocole sans glucose : après dismutation puis médiamutation, que retrouverait-on ? En présence de glucose, la burette mesure seulement ce qui peut être reformé.
 
 > [!INDICATION]
-> Introduire deux inconnues, la quantité initiale de diiode et la quantité de glucose dans la prise d’essai. Exprimer l’iodate restant juste avant l’acidification, sans calculer de concentration dans le mélange réactionnel.
+> Noter la quantité initiale de diiode et la quantité de glucose dans la prise d’essai. Exprimer la quantité d’iodate restante juste avant l’acidification, sans calculer de concentration dans le mélange réactionnel.
 
 #### Solution
 
@@ -490,10 +494,10 @@ $$
 
 En écrivant le produit sous forme gluconate en milieu basique, on ajouterait trois $\mathrm{HO^-}$ à gauche et obtiendrait trois $\mathrm{C_6H_{11}O_7^-}$ et trois eaux à droite, en plus de l’iodure. Le rapport de trois glucoses pour un iodate ne change pas.
 
-La quantité d’iodate restante est donc $(n_0-n_G)/3$. À l’acidification, chaque iodate restant régénère trois diiodes en présence de l’iodure. Ainsi :
+La quantité d’iodate restante est donc $(n_0-n_G)/3$. La dismutation a déjà fourni $5n_0/3$ d’iodure. La médiamutation en consomme cinq par iodate restant, soit au plus $5n_0/3$. À l’acidification, chaque iodate restant régénère donc trois diiodes.
 
 $$
-n_{\mathrm{rég}}(\mathrm{I_2})=n_0-n_G.
+n_{\text{rég}}(\mathrm{I_2})=n_0-n_G.
 $$
 
 **2. Mesurer l’excès par le thiosulfate.** La stœchiométrie de Q19 donne deux thiosulfates par diiode régénéré. On peut faire le bilan en millimoles, car une concentration en $\mathrm{mol\,L^{-1}}$ multipliée par un volume en $\mathrm{mL}$ donne une quantité en $\mathrm{mmol}$.
