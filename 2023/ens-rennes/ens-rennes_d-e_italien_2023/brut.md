@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comprend une version française sur l’accession des jeunes Italiens à la propriété, d’après Flaminia Giurato (*la Repubblica*, 12 octobre 2021), puis un thème italien sur une action de protestation au Centre d’art contemporain de Casoria, d’après Erica Jozsef (*Libération*, 22 avril 2012). Les deux questions d’expression écrite portent sur un article d’Alessandro Leogrande (*Internazionale*, 3 août 2015). Chaque réponse est rédigée en italien et doit compter entre 225 et 275 mots.
@@ -30,7 +32,7 @@ La performance environnementale du bien compte beaucoup. C’est pourquoi les je
 
 «Non posso più fermarmi. Lunedì darò alle fiamme l’opera di un artista tedesco. Martedì toccherà a quella di un’artista italiana». Antonio Manfredi interrompe per un istante il suo elenco incendiario, poi prosegue: «Mercoledì, l’opera di un artista cinese».
 
-Il Centro d’arte contemporanea di Casoria, in provincia di Napoli, conta circa mille opere. A questo ritmo potrebbero volerci quasi tre anni per distruggerle tutte. Il direttore, però, insiste: «Se l’Italia vuole che la cultura muoia, allora è meglio che si suicidi». Per protestare contro i tagli al bilancio e l’indifferenza delle istituzioni nei confronti del mondo della cultura, Antonio Manfredi ha scelto, con il consenso degli artisti coinvolti, questa iniziativa radicale.
+Il Centro d’arte contemporanea di Casoria, in provincia di Napoli, conta circa mille opere. A questo ritmo potrebbero volerci quasi tre anni per distruggerlo completamente. Il direttore, però, insiste: «Se l’Italia vuole che la cultura muoia, allora è meglio che si suicidi». Per protestare contro i tagli al bilancio e l’indifferenza delle istituzioni nei confronti del mondo della cultura, Antonio Manfredi ha scelto, con il consenso degli artisti coinvolti, questa iniziativa radicale.
 
 La storia di questo museo si inserisce nel tentativo di creare uno spazio culturale nel cuore del territorio campano controllato dalla camorra. Fondato nel 2005 con il sostegno del Comune, il museo va avanti da sette anni senza sovvenzioni. «Dopo sei mesi l’amministrazione comunale è stata sciolta per infiltrazioni mafiose», racconta Manfredi. «Da allora non ricevo sovvenzioni pubbliche e preferisco non rivolgermi agli unici privati che qui avrebbero abbastanza denaro per fare da mecenati».
 
