@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve du 14 avril 2021 dure quatre heures, sans dictionnaire ni outil de traduction. Les deux textes sont à rédiger en anglais. La synthèse des documents 1 à 4 (Q1) exige un titre et 600 à 675 mots, sans commentaire personnel. Le texte d’opinion (Q2) répond en 500 à 600 mots à l’éditorial du *Guardian* du 1er janvier 2019.
+L’épreuve du 14 avril 2021 dure quatre heures, sans dictionnaire ni outil de traduction. Les deux textes sont à rédiger en anglais. La synthèse des documents 1 à 4 (Q1) exige un titre et 600 à 675 mots, sans commentaire personnel. Elle situe les enjeux dans le contexte anglophone. Le texte d’opinion (Q2) répond en 500 à 600 mots à l’éditorial du *Guardian* du 1er janvier 2019.
 
 **Problématique de la synthèse** — Dans quelles conditions l’intelligence artificielle peut-elle contribuer à réduire les émissions alors que son développement et son utilisation consomment de l’électricité ?
 
@@ -19,13 +21,13 @@ L’épreuve du 14 avril 2021 dure quatre heures, sans dictionnaire ni outil de 
 
 **Can more computing mean lower emissions?**
 
-In August 2020, Thomas Griffin explained in *Forbes* how the spread of machine learning was making it harder to keep data centres cool. Yet in June 2019, Angeli Mehta had reported for *Reuters Events* that a Californian company planned to tackle that very problem with machine learning. How far can artificial intelligence (AI) help curb emissions when its development and use require so much electricity?
+In *Forbes*, Thomas Griffin (August 2020) examines the growing cost of cooling data centres, a problem that Angeli Mehta (*Reuters Events*, June 2019) suggests artificial intelligence (AI) could help solve. Yet Donna Lu (*New Scientist*, June 2019) and the August 2020 *Forbes* chart *Environmental Sustainability and AI* show how large the emissions from training a model can be. How far can AI help curb emissions when its development and use require so much electricity?
 
-An August 2020 chart in *Forbes* puts the cost of training a model into perspective. The robot towering over the other figures represents 626,200 pounds of carbon dioxide for training an AI model, almost five times the 126,000 pounds attributed to the manufacture and lifetime fuel consumption of an average US car. Both the chart and a June 2019 article by Donna Lu in *New Scientist* draw on research at the University of Massachusetts Amherst. What appears as a single figure in the chart emerges in Lu’s account as an upper estimate of 284 tonnes of carbon dioxide equivalent.
+The chart puts the cost of training a model into perspective. The bar beneath the robot represents 626,200 pounds of carbon dioxide equivalent, almost five times the 126,000 pounds attributed to manufacturing and fuelling an average US car over its lifetime. The chart and Lu’s article draw on the same study from the University of Massachusetts Amherst. Lu’s account makes clear that the figure of about 284 tonnes is an upper estimate.
 
-Much depends on how a model is developed. To learn how words fit together, language models process vast quantities of text. The researchers monitored four such models for a day each and used published training times to estimate total electricity consumption. In the case of Transformer, automating the search for the best network design meant trying out so many alternatives that energy use rose by a factor of 3,000. Lu explains that the researchers then based their emissions estimates on the average US electricity mix. Yet as both she and Griffin report, cloud providers such as Amazon are investing in wind and solar power, which can change the footprint of a given computation.
+Much depends on how a model is developed. To learn how words fit together, language models process vast quantities of text. The researchers monitored four such models for a day each and used published training times to estimate total electricity consumption. In the case of Transformer, automating the search for the best network design meant trying out so many alternatives that energy use rose by a factor of 3,000. More efficient algorithms could reduce electricity use. The emissions from that electricity depend on how it is generated. The researchers used the US average. Lu reports that Amazon was investing in wind and solar power, while Griffin notes its cloud division’s commitment to renewables.
 
-AI also shares data centres with other digital services whose energy needs are rising. Mehta reports that the energy consumed indirectly through Netflix viewing almost doubled between 2016 and 2018. Griffin expects the volume of data stored worldwide to exceed 175 zettabytes by 2025. As demand for processing power grows, the concentration of heat in data centres is rising again despite improvements in equipment.
+AI also shares data centres with other digital services whose energy needs are rising. Mehta reports that the energy consumed indirectly through Netflix viewing almost doubled between 2016 and 2018. Griffin expects the volume of data stored worldwide to exceed 175 zettabytes by 2025. As demand for processing power grows, some analysts have seen heat density rise again despite improvements in equipment.
 
 Pressure from customers to account for emissions gives operators a further incentive to rethink cooling. Griffin describes how they can save electricity by circulating liquid close to processors or locating facilities in colder climates. Vigilent, the Californian firm profiled by Mehta, plans to use AI to identify where cooling is excessive. The company and its partners aim to cut annual carbon emissions from data centres and telecoms facilities by 50 million tonnes.
 
@@ -33,9 +35,11 @@ The link between computing and renewable energy also runs both ways. While Lu de
 
 In Britain, which is aiming for net zero carbon emissions by 2050, matching demand to supply could further reduce reliance on fossil fuels. Mehta describes how the British firm Verv can already distinguish individual appliances from their electrical signatures. The firm believes such detailed feedback could help households cut their electricity consumption by about a tenth. With smart plugs, briefly switching off fridges across a neighbourhood could ease demand at peak times, sparing grid operators the expense of bringing reserve fossil fuel plants online. Such coordination would depend on consumers having a reason to share their data.
 
-Mehta cites a study by PwC and Microsoft on the use of AI in energy, transport, agriculture and water management. It puts the potential reduction in global greenhouse gas emissions by 2030 at between 1.5% and 4%. Those gains depend on advances in energy storage and local generation. For all the precision of the *Forbes* chart, the net effect of AI on emissions remains uncertain.
+Mehta cites a PwC and Microsoft study of AI in energy, transport, agriculture and water management. Its projected global greenhouse gas emissions reduction of 1.5% to 4% by 2030 assumes advances such as distributed generation, energy storage and networked industrial equipment.
 
-*(651 mots)*
+Taken together, the documents show how cleaner electricity and more efficient computing can limit AI’s footprint, while AI can help avoid waste and integrate renewable power. The overall effect on emissions depends on how the models are trained and powered, and on whether the necessary infrastructure and incentives are in place.
+
+*(658 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
