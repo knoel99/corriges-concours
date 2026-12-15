@@ -4,20 +4,34 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
+**Révision** · GPT-6.2 Sol Ultra standard
 
-L’explication de documents historiques est un écrit de spécialité de l’ENS de Lyon, série Sciences humaines. Pour la session 2024, la notice renvoie à la [page 8 du fascicule des épreuves de spécialité](https://www.ens-lyon.fr/sites/default/files/2024-11/Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=8). **La consigne et les documents à expliquer manquent dans la version disponible.**
+## Noblesse et commerce de mer (1669)
 
-## Explication de documents historiques
+**Problématique** — Comment Louis XIV entend-il mobiliser les capitaux de la noblesse au service du commerce maritime tout en préservant les privilèges qui définissent le second ordre ?
 
-### Q1
+Louis XIV cherche à développer le commerce maritime à un moment où les Provinces-Unies et l’Angleterre disposent de réseaux commerciaux et de moyens navals supérieurs à ceux du royaume de France. Le document est un extrait de l’édit donné à Saint-Germain-en-Laye en août 1669, dans la vingt-septième année du règne commencé en 1643. Louis XIV gouverne personnellement depuis la mort de Mazarin en 1661. Jean-Baptiste Colbert, contrôleur général des finances depuis 1665 et secrétaire d’État chargé de la Marine depuis 1669, inspire la politique économique dont cet acte relève. La formule finale mentionne la signature du roi, le contreseing de Colbert, le visa du chancelier Pierre Séguier et le grand sceau. La cire verte signale la portée perpétuelle de ces lettres patentes en forme d’édit. L’imprimé de Frédéric Léonard, publié à Paris en 1669 et conservé à la Bibliothèque nationale de France sous la cote F-12195, participe à la diffusion de la décision royale. L’extrait proposé en modernise l’orthographe et comporte une coupe signalée après la clause sur le détail.
 
-#### Solution
+Comment Louis XIV entend-il mobiliser les capitaux de la noblesse au service du commerce maritime tout en préservant les privilèges qui définissent le second ordre ? Le préambule présente le négoce maritime comme une source de prospérité. L’exposé des motifs fait apparaître l’obstacle de la dérogeance et rappelle plusieurs précédents. Le dispositif donne à l’autorisation une portée générale tout en fixant ses limites.
 
-La mention « Épreuve de spécialité de l’ENS de Lyon, série Sciences humaines. » identifie l’établissement et la série du concours. Le nom de la ville appartient à celui de l’École et le millésime 2024 date la session. Aucun de ces repères ne permet de situer les faits étudiés dans l’espace ou dans le temps.
+* * *
 
-Le pluriel de l’intitulé ne suffit pas à établir le nombre de pièces proposées. On ne dispose ni de leurs références ni d’un passage dont on pourrait expliquer les termes, identifier le point de vue ou apprécier la portée historique.
+L’adresse initiale présente l’édit comme un acte public destiné aussi aux générations à venir. Le dispositif concerne les gentilshommes. Le préambule présente le commerce, surtout maritime, comme un moyen d’enrichir à la fois le royaume et les particuliers. Le mot « industrie » désigne ici l’habileté et le savoir-faire des sujets, associés à leur travail. L’édit fait du profit commercial le fruit légitime de cet effort. Il invoque aussi les pays où le négoce passe pour une occupation honorable. On peut penser aux Provinces-Unies et à l’Angleterre, rivales maritimes de la France.
 
-## Bilan
+Selon la conception mercantiliste qui guide Colbert, un excédent des exportations sur les importations doit attirer dans le royaume les métaux précieux dont dépendent sa richesse et sa puissance. Le développement de la marine marchande doit aussi permettre d’acheminer des produits recherchés sous pavillon français. Le soutien aux manufactures et les tarifs douaniers, notamment celui de 1667, relèvent de cette politique. L’édit évoque plus directement deux de ses instruments maritimes. La Compagnie des Indes occidentales, créée en mai 1664, reçoit un monopole qui couvre notamment les échanges avec les Amériques et l’Afrique atlantique. Celle des Indes orientales, créée en août 1664, reçoit le monopole du commerce français vers l’Asie. Ces sociétés privilégiées permettent de réunir des fonds pour des entreprises coûteuses. L’armement des navires, l’achat des cargaisons et les longs délais avant la revente expliquent l’intérêt de la Couronne pour les capitaux que détient une partie de la noblesse.
 
-**L’explication historique reste à établir.** Il manque le contenu de la page 8 et toute suite éventuelle, y compris les références, notes et légendes qui accompagnent les documents.
+* * *
+
+Dans la société d’ordres, le service du roi par les armes et le conseil fonde la dignité du second ordre. La tenue d’une boutique, les « arts mécaniques », c’est-à-dire les métiers manuels, et l’exploitation à ferme du bien ou des revenus d’autrui étaient réputés incompatibles avec cette dignité. La dérogeance sanctionne l’exercice de telles activités. L’édit distingue la privation des privilèges de l’extinction complète de la qualité nobiliaire. Cette privation pouvait avoir un coût concret, notamment l’assujettissement à la taille là où elle était personnelle. Le texte rappelle que la Couronne pouvait accorder des lettres de relief, qui rétablissaient le noble dans la jouissance de ses droits.
+
+L’acte réunit plusieurs précédents de nature différente. En Bretagne, la coutume permettait au noble de retrouver la jouissance de ses privilèges une fois la cessation de son activité marchande déclarée au juge royal. C’est le régime de la noblesse dormante. À Lyon, le privilège accordé en 1495 autorisait l’anoblissement par l’exercice de certaines charges municipales même pour leurs titulaires négociants. En 1664, les édits de création des deux compagnies avaient expressément protégé les nobles qui y prenaient des parts contre la dérogeance. La monarchie se présente ainsi comme favorable de longue date à l’association de la noblesse et du négoce. Elle minimise ce faisant sa part dans la constitution de l’obstacle. L’ordonnance d’Orléans de 1561 avait formulé une interdiction générale du trafic de marchandises pour les gentilshommes. À l’inverse, l’article 452 de l’ordonnance de 1629, dite Code Michau, avait déjà prévu une autorisation comparable à celle de 1669 pour le commerce de mer.
+
+* * *
+
+L’édit de 1669 donne une portée générale à cette garantie. Tout gentilhomme du royaume peut entrer en société et prendre des parts dans les navires marchands et leurs cargaisons, directement ou « par personnes interposées ». La référence aux intermédiaires fait apparaître des formes de participation compatibles avec la discrétion recherchée par certains nobles. La garantie protège un état et des privilèges déjà acquis. Elle reste cantonnée au négoce maritime et soumise à une condition explicite, l’exclusion de la vente au détail. La hiérarchie entre le grand négoce et la boutique subsiste ainsi dans le dispositif.
+
+Le roi entend rendre la loi publique dans tout le royaume. La formule « Car tel est notre plaisir » exprime sa volonté de légiférer et le sceau atteste la validation de l’acte. Les recherches de noblesse conduites à la fin des années 1660 éclairent cet usage de l’autorité royale. Au moment même où les commissaires vérifient les titres des familles qui se disent nobles, le roi fixe aussi les activités que le second ordre peut exercer tout en gardant ses privilèges. Le pouvoir royal intervient donc à la fois sur la reconnaissance du statut et sur les conditions de son maintien.
+
+* * *
+
+**L’édit vise à financer le développement du grand commerce maritime en préservant les privilèges des nobles qui y participent.** La Couronne aménage ainsi la société d’ordres pour servir sa politique économique. Des négociants nobles demandent encore des lettres de confirmation après 1669. Ces démarches attestent que la crainte de déroger demeure malgré la garantie royale. En décembre 1701, un nouvel édit étend la permission au commerce de gros terrestre, avec une exception pour les magistrats en exercice. Cet élargissement indique que la question soulevée en 1669 demeure d’actualité.
