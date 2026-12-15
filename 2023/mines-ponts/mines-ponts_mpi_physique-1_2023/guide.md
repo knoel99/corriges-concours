@@ -4,17 +4,17 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Fonctions spéciales** ne signifie pas qu’il faille connaître trois formulaires. Chaque partie commence par une loi physique du programme. La difficulté est de conduire le calcul jusqu’à une forme que la fonction donnée permet d’inverser ou d’intégrer.
 
-| Partie | Point de départ | Étape décisive |
-|---|---|---|
-| I, Q1–Q15 | Loi de Newton, sans puis avec frottement linéaire | Distinguer les deux solutions de l’équation de retour au sol |
-| II, Q16–Q22 | Pendule lâché sans vitesse | Calculer une durée par l’énergie, puis approcher une intégrale |
-| III, Q23–Q34 | Bilan d’énergie sur une tranche de matière | Passer à la variable de similarité, puis imposer un bilan à la frontière mobile |
+- **Partie I, Q1–Q15.** Appliquer la loi de Newton, sans puis avec frottement linéaire, et distinguer les deux solutions de l’équation de retour au sol.
+- **Partie II, Q16–Q22.** Calculer la période d’un pendule par l’énergie, puis approcher une intégrale.
+- **Partie III, Q23–Q34.** Partir d’un bilan d’énergie sur une tranche de matière, introduire la variable de similarité, puis établir un bilan à la frontière mobile.
 
-**Organisation possible des 3 h, sans calculatrice :** 65 min pour I, 40 min pour II, 65 min pour III et 10 min de vérifications. Q1–Q6, Q16–Q18 et Q24–Q26 reposent sur des méthodes classiques. Si l’inversion de Q13 bloque, Q15 reste accessible avec la formule fournie ; de même, on peut aborder le bilan de solidification sans avoir terminé la résolution du problème de diffusion. Les valeurs normalement lues sur des graphes sont ci-dessous retrouvées par le calcul lorsque le graphe manque.
+**Organisation possible des 3 h, sans calculatrice :** 65 min pour I, 40 min pour II, 65 min pour III et 10 min de vérifications. Q1–Q6, Q16–Q18 et Q24–Q26 reposent sur des méthodes classiques. Si l’inversion de Q13 bloque, Q15 reste accessible avec la formule fournie ; de même, on peut aborder le bilan de solidification sans avoir terminé la résolution du problème de diffusion.
 
 ## Partie I — La fonction de W de Lambert
 
@@ -41,14 +41,18 @@ Un repère lié au sol tourne avec la Terre et accompagne son mouvement orbital 
 
 #### Solution
 
-On choisit $Oy$ dans la direction horizontale du mouvement, $Oz$ vertical ascendant, et $Ox$ perpendiculaire aux deux. Notons $V_h=v_0\cos\theta_0$ et $V_z=v_0\sin\theta_0$. Le projectile, au départ en $O$, subit seulement son poids. Son accélération est $-g\vec u_z$.
+On choisit $Oy$ dans la direction horizontale du mouvement, $Oz$ vertical ascendant, et $Ox$ perpendiculaire aux deux. Notons $V_h=v_0\cos\theta_0$ et $V_z=v_0\sin\theta_0$.
+
+Le projectile, au départ en $O$, subit seulement son poids. Son accélération est $-g\vec u_z$.
 
 Les deux composantes horizontales de la vitesse sont donc constantes : $v_x=0$ et $v_y=V_h$. La composante verticale est $v_z=V_z-gt$. Une intégration avec la position initiale donne
-$$\begin{aligned}
+$$
+\begin{aligned}
 x(t)&=0,\\
 y(t)&=V_h t,\\
 z(t)&=V_z t-\tfrac12gt^2.
-\end{aligned}$$
+\end{aligned}
+$$
 La première de ces équations prouve que **le mouvement a lieu dans le plan vertical $Oyz$**. Une accélération nulle selon $x$ ne suffirait pas seule à le prouver : on a aussi utilisé $v_x(0)=0$.
 
 ### Q3
@@ -71,11 +75,13 @@ Le coefficient du carré est négatif : la trajectoire est un arc de parabole ou
 #### Solution
 
 Au sommet, $v_z=0$ donne $t_S=V_z/g$. En substituant dans les équations horaires,
-$$\begin{aligned}
+$$
+\begin{aligned}
 x_S&=0,\\
 y_S&=\frac{v_0^2\sin\theta_0\cos\theta_0}{g},\\
 z_S&=\frac{v_0^2\sin^2\theta_0}{2g}.
-\end{aligned}$$
+\end{aligned}
+$$
 La portée est la distance horizontale parcourue jusqu’au retour à l’altitude de départ. L’équation $t(V_z-gt/2)=0$ donne, outre le départ, l’instant de retour $2V_z/g$. Ainsi,
 $$\boxed{\ell=V_h\frac{2V_z}{g}=\frac{v_0^2}{g}\sin(2\theta_0).}$$
 À $v_0$ fixé, il faut maximiser le sinus pour $0<\theta_0<\pi/2$. Il vaut $1$ pour **$\theta_0=45^\circ$**, d’où $\ell_{\max}=v_0^2/g$. On retrouve $y_S=\ell/2$, comme le demandait la symétrie.
@@ -104,15 +110,19 @@ Normalement au plan initial, la loi de Newton devient $\dot v_x=-v_x/\tau$. Sa s
 La loi de Newton se met sous la forme
 $$\frac{d\vec v}{dt}+\frac{\vec v}{\tau}=-g\vec u_z.$$
 Une solution particulière est $\vec v_p=-g\tau\vec u_z$. L’écart $\vec v-\vec v_p$ décroît exponentiellement avec la constante de temps $\tau$. Les deux composantes utiles sont donc
-$$\begin{aligned}
+$$
+\begin{aligned}
 v_y(t)&=V_h e^{-t/\tau},\\
 v_z(t)&=-g\tau+(V_z+g\tau)e^{-t/\tau}.
-\end{aligned}$$
+\end{aligned}
+$$
 Pour passer à la position, l’intégrale de $e^{-t/\tau}$ entre $0$ et $t$ vaut $\tau(1-e^{-t/\tau})$. Le résultat est $x(t)=0$ et
-$$\begin{aligned}
+$$
+\begin{aligned}
 y(t)&=\tau V_h(1-e^{-t/\tau}),\\
 z(t)&=\tau(V_z+g\tau)(1-e^{-t/\tau})-g\tau t.
-\end{aligned}$$
+\end{aligned}
+$$
 
 > [!METHODE]
 > Pour contrôler une solution horaire, vérifier sa valeur **et sa dérivée** à $t=0$. Ici le terme $g\tau$ dans le coefficient de l’exponentielle verticale est indispensable pour retrouver exactement $V_z$.
@@ -124,10 +134,12 @@ z(t)&=\tau(V_z+g\tau)(1-e^{-t/\tau})-g\tau t.
 #### Solution
 
 Dans la limite initiale, $1-e^{-t/\tau}=t/\tau-t^2/(2\tau^2)+O((t/\tau)^3)$. Les termes verticaux $g\tau t$ se compensent. Il reste
-$$\begin{aligned}
+$$
+\begin{aligned}
 y(t)&=V_h t-\frac{V_h}{2\tau}t^2+O(t^3),\\
 z(t)&=V_z t-\frac12\left(g+\frac{V_z}{\tau}\right)t^2+O(t^3).
-\end{aligned}$$
+\end{aligned}
+$$
 Au premier ordre, $\overrightarrow{OM}\simeq t\vec v_0$ : on observe un départ presque rectiligne, à vitesse voisine de la vitesse initiale. Au second ordre en temps, la pesanteur **et** le frottement interviennent.
 
 On peut préciser l’allure géométrique. Dans la combinaison $z-(V_z/V_h)y$, les termes en $t^2/\tau$ se compensent aussi. Comme $t=y/V_h+O(y^2)$, il vient
@@ -141,10 +153,12 @@ La tangente et la courbure initiales sont ainsi celles de la parabole sans frott
 #### Solution
 
 Une fois l’exponentielle négligeable, $v_y$ est voisin de zéro et $v_z$ de $-g\tau$. Le poids et la force de frottement se compensent à la limite. La vitesse limite a pour **norme $v_\infty=g\tau$** et pour direction la verticale descendante. Les équations horaires simplifiées sont
-$$\begin{aligned}
+$$
+\begin{aligned}
 y(t)&\simeq y_\infty=\tau V_h,\\
 z(t)&\simeq \tau(V_z+g\tau)-g\tau t.
-\end{aligned}$$
+\end{aligned}
+$$
 Si le retour au sol se produit dans ce régime, il a lieu près du point $(0,y_\infty,0)$. Plus précisément, la distance horizontale qui sépare le point de chute de cette verticale est $y_\infty e^{-t_*/\tau}$. Cela fixe le sens et la taille de l’approximation.
 
 > [!PIEGE]
@@ -197,15 +211,32 @@ On s’arrête au **premier retour à $z=0$**, et non à la singularité du loga
 
 La fonction à inverser est $T(s)=se^s$. Dans $T'(s)=(1+s)e^s$, seul le premier facteur peut changer de signe. Le produit $s e^s$ tend vers zéro par valeurs négatives à gauche et vers $+\infty$ à droite.
 
-| $s$ | $-\infty$ | | $-1$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| $T'(s)$ | | $-$ | $0$ | $+$ | |
-| $T(s)$ | $0^-$ | $\searrow$ | $-1/e$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+s & -\infty & & -1 & & +\infty \\
+\hline
+T'(s) & & - & 0 & + & \\
+T(s) & 0^- & \searrow & -1/e & \nearrow & +\infty
+\end{array}
+$$
 
-Le graphe de $T$ quitte l’asymptote d’ordonnée zéro, atteint son **minimum global $-1/e$ en $s=-1$**, puis remonte et traverse l’origine. Pour tracer $W$, on garde **seulement** la partie à droite du minimum et on échange les deux coordonnées de chacun de ses points. Le point $(-1,-1/e)$ devient $(-1/e,-1)$, l’origine est inchangée, et $(1,e)$ devient $(e,1)$. La tangente horizontale au minimum devient verticale au début de la courbe de $W$.
+Le graphe de $T$ quitte l’asymptote d’ordonnée zéro, atteint son **minimum global $\beta=-1/e$ en $s=-1$**, puis remonte et traverse l’origine.
+
+```text
+                         T(s)
+                           ↑               ╱
+                           │             ╱
+                           │          _╱
+                           │     _.-´
+───────────────────────────O─────────────────→ s
+········\_______●_____.-´  │
+               −1          0
+```
+
+Pour tracer $W$, on garde **seulement** la partie à droite du minimum et on échange les deux coordonnées de chacun de ses points. Le point $(-1,-1/e)$ devient $(-1/e,-1)$ et l’origine est inchangée. Le point $(1,e)$ devient $(e,1)$. La tangente horizontale au minimum devient verticale au début de la courbe de $W$.
 
 > [!METHODE]
-> Avant d’inverser une fonction, préciser intervalle de départ et image. Ici $T:[-1,+\infty[\ \to[-1/e,+\infty[$ est bijective ; la restriction explique le choix de solution en Q13.
+> Avant d’inverser une fonction, préciser l’intervalle de départ et l’image. Ici la restriction $T:[-1,+\infty[\ \to[\beta,+\infty[$ est bijective. Elle explique le choix de solution en Q13.
 
 ### Q12
 > [!INDICATION]
@@ -246,9 +277,11 @@ Au départ, la pente vaut $1$, ce qui est aussi l’inverse de $T'(0)$. Ce contr
 
 #### Solution
 
-Posons $s=t/\tau$ et $a=1+V_z/(g\tau)>1$. En divisant $z(t)=0$ par $g\tau^2$, on trouve
-$$s=a(1-e^{-s}).$$
-Avec la notation signée $u=-a$, cette équation devient $s+u=u e^{-s}$. On multiplie par $e^{s+u}$ :
+Posons $s=t/\tau$ et $u=-(1+V_z/(g\tau))<-1$, comme dans l’énoncé. En divisant $z(t)=0$ par $g\tau^2$, on trouve
+$$s+u-u e^{-s}=0.$$
+On reconnaît la forme de la formule fournie avec $a=1$, $b=u$, $c=-u$ et $d=-1$. Elle donne $s=-u+W(ue^u)$.
+
+Pour justifier que cet instant est le retour, on écrit $s+u=u e^{-s}$ et on multiplie par $e^{s+u}$.
 $$(s+u)e^{s+u}=ue^u.$$
 Le membre de droite appartient à $]-1/e,0[$. Il possède deux antécédents par la fonction de Q11 :
 
@@ -257,7 +290,6 @@ Le membre de droite appartient à $]-1/e,0[$. Il possède deux antécédents par
 
 Ainsi
 $$\boxed{t_*=\tau\bigl[W(ue^u)-u\bigr].}$$
-De façon équivalente, avec le paramètre positif $a$, on a $t_*=\tau[a+W(-ae^{-a})]$.
 
 > [!PIEGE]
 > Écrire $W(ue^u)=u$ pour tout réel $u$ ferait disparaître le vol ! Cette simplification vaut pour $u\geq-1$, pas pour le $u$ de cette question.
@@ -280,10 +312,11 @@ Les deux nombres $w$ et $u$ sont négatifs, mais $|w|<1<|u|$. Ainsi le rapport r
 
 #### Solution
 
-La norme de la vitesse terminale est $g\tau=3{,}92\ \mathrm{m\,s^{-1}}$. Ainsi $\beta=v_0/(g\tau)\simeq2{,}55$ ; c’est la ligne $\beta\ne1$ de la formule qu’il faut employer. Avec $w=W((\beta^2-1)/e)$, cette ligne devient
-$$\sin\theta_{\max}=\frac{\beta w}{\beta^2-1-w}.$$
-L’abscisse pour la lecture de $W$ vaut environ $2{,}03$. Sans la figure, on retrouve l’ordonnée en cherchant un nombre $w$ tel que $we^w\simeq2{,}03$ : $w\simeq0{,}86$. En remplaçant,
-$$\sin\theta_{\max}\simeq\frac{2{,}55\times0{,}86}{2{,}55^2-1-0{,}86}\simeq0{,}47.$$
+La norme de la vitesse terminale est $g\tau=3{,}92\ \mathrm{m\,s^{-1}}$. Ainsi $\gamma=v_0/(g\tau)\simeq2{,}55$. Avec $w=W((\gamma^2-1)/e)$, la ligne $\gamma\ne1$ de la formule devient
+$$\sin\theta_{\max}=\frac{\gamma w}{\gamma^2-1-w}.$$
+L’abscisse calculée vaut environ $2{,}03$. Le graphe de droite de la figure 2 se termine à $2$, où l’on lit $W(2)\simeq0{,}85$. Cette lecture suffit pour estimer $w$, car les deux abscisses sont très proches.
+
+$$\sin\theta_{\max}\simeq\frac{2{,}55\times0{,}85}{2{,}55^2-1-0{,}85}\simeq0{,}47.$$
 Il faut encore prendre l’arc sinus : **$\theta_{\max}\simeq28^\circ$**. L’angle n’est donc pas celui de la parabole sans frottement ; accroître le temps passé en l’air ne se traduit plus par un déplacement horizontal proportionnel à ce temps.
 
 ## Partie II — L’intégrale elliptique de première espèce
@@ -342,18 +375,30 @@ $$\boxed{T=\frac{2T_0}{\pi}\int_0^{\theta_0}\frac{d\theta}{\sqrt{2(\cos\theta-\c
 
 #### Solution
 
-On trace $f(x)=1+\sqrt{x}$ de $(0,1)$ à $(9,4)$, en passant par $(1,2)$ et $(4,3)$. La fonction croît avec une pente décroissante. Le pas est $h=9/9=1$. Pour $j=0,\ldots,8$, le rectangle de base $[j,j+1]$ a pour hauteur $f(j+1/2)$. Voici un tracé reproductible de la construction :
+On trace $f(x)=1+\sqrt{x}$ de $(0,1)$ à $(9,4)$, en passant par $(1,2)$ et $(4,3)$. La fonction croît avec une pente décroissante.
 
-```python
-import numpy as np
-import matplotlib.pyplot as plt
+Le pas est $h=1$. Pour $j=0,\ldots,8$, le rectangle de base $[j,j+1]$ a pour hauteur $f(j+1/2)$. La courbe pointillée passe par le milieu marqué de chaque bord supérieur.
 
-x = np.linspace(0, 9, 400)
-milieux = np.arange(9) + 0.5
-plt.bar(milieux, 1 + np.sqrt(milieux), width=1,
-        facecolor="none", edgecolor="gray")
-plt.plot(x, 1 + np.sqrt(x))
-plt.show()
+```text
+  f(x)
+4                                         ├─●──┐
+                                     ├─●──│·   │
+                               ·├─●──│    │    │
+                         ··├─●──│    │    │    │
+3                   ··├─●──│    │    │    │    │
+                ·├─●──│    │    │    │    │    │
+            ├─●──│    │    │    │    │    │    │
+       ├─●──│    │    │    │    │    │    │    │
+2     ·│·   │    │    │    │    │    │    │    │
+  ┌─●──│    │    │    │    │    │    │    │    │
+  │·   │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+1 ·    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+0 └────┴────┴────┴────┴────┴────┴────┴────┴────┴→ x
+  0    1    2    3    4    5    6    7    8    9
 ```
 
 Pour $n$ rectangles et $h=9/n$, la somme approchée est
@@ -361,8 +406,10 @@ $$I_n=h\sum_{j=0}^{n-1}\left(1+\sqrt{(j+1/2)h}\right).$$
 L’intégrale exacte vaut $I=9+(2/3)9^{3/2}=27$. Par concavité, la hauteur au milieu est supérieure à la hauteur moyenne sur la maille. De plus, les milieux des deux demi-mailles sont symétriques par rapport à l’ancien milieu ; la moyenne de leurs hauteurs est inférieure à l’ancienne hauteur. On a donc **$I<I_{2n}<I_n$**.
 
 Numériquement $I_9-I\simeq0{,}05395$ et $I_{18}-I\simeq0{,}01979$. Le doublement réduit bien l’écart, mais pas d’un facteur quatre. On peut en voir la raison dès la première maille : pour la partie en racine, l’erreur sur $[0,h]$ est
-$$h\sqrt{h/2}-\int_0^h\sqrt{x}\,dx
-=\left(\frac{1}{\sqrt2}-\frac23\right)h^{3/2}.$$
+$$
+h\sqrt{h/2}-\int_0^h\sqrt{x}\,dx
+=\left(\frac{1}{\sqrt2}-\frac23\right)h^{3/2}.
+$$
 Ce terme positif excède, pour $h$ assez petit, toute borne de la forme $C h^2$ à constante fixée ; les autres erreurs, de même signe, ne le compensent pas.
 
 > [!PIEGE]
@@ -376,27 +423,31 @@ Ce terme positif excède, pour $h$ assez petit, toute borne de la forme $C h^2$ 
 
 Le changement de variable $\sin(\theta/2)=\sin(\theta_0/2)\sin\phi$ conduit à l’intégrale fournie :
 $$K(p)=\int_0^{\pi/2}\frac{d\phi}{\sqrt{1-p\sin^2\phi}}.$$
-Pour $\theta_0=\pi/3$, on a $\sin(\theta_0/2)=1/2$ ; **le paramètre $p$ est son carré, $1/4$**. Sur $n$ intervalles de largeur $h=\pi/(2n)$, le milieu du premier est $h/2$ et celui du dernier est $\pi/2-h/2$.
+Pour $\theta_0=\pi/3$, on a $\sin(\theta_0/2)=1/2$. **Le paramètre $p$ est son carré, $1/4$.**
 
-Le squelette imprimé n’étant pas visible, voici une implémentation complète du calcul demandé :
+Le code de l’énoncé nomme ce paramètre $x$. Sa ligne 11 donne $\sin^2(\theta_0)=3/4$ car il manque la division de l’angle par deux. Voici le squelette complété avec la ligne corrigée.
 
 ```python
-from math import pi, sin, sqrt
+import math as m
 
-def K(p, n):
-    h = (pi/2)/n
-    total = 0.0
-    for j in range(n):
-        phi = (j + 0.5)*h
-        hauteur = 1.0/sqrt(1.0 - p*sin(phi)**2)
-        total += hauteur
-    return h*total
+def f(x, phi):
+    return 1 / m.sqrt(1 - x * m.sin(phi)**2)
 
-def K_pi_sur_trois(n):
-    return K(sin(pi/6)**2, n)
+S = 0.
+N = 100
+a = 0.
+b = m.pi / 2.
+pas = (b - a) / N
+theta_0 = m.pi / 3.
+x = m.sin(theta_0 / 2)**2
+for i in range(N):
+    phi = a + (i + 0.5) * pas
+    S = S + f(x, phi)
+
+print(pas * S)
 ```
 
-Pour un pas assez petit, on trouve $K(1/4)\simeq1{,}686$. Un test simple du code est $p=0$ : tous les rectangles ont alors la hauteur $1$, et leur aire totale doit être $\pi/2$ quel que soit $n>0$.
+Avec 100 rectangles, on trouve $K(1/4)\simeq1{,}686$. Dans la boucle, le milieu du premier intervalle est à un demi-pas de $a$ et le dernier est à un demi-pas de $b$. Si l’on fixe $x=0$ pour tester le calcul, tous les rectangles ont la hauteur $1$ et leur aire totale doit être $\pi/2$.
 
 ### Q21
 > [!INDICATION]
@@ -404,8 +455,8 @@ Pour un pas assez petit, on trouve $K(1/4)\simeq1{,}686$. Un test simple du code
 
 #### Solution
 
-La figure 4 représente $T/T_0$, et non la différence $T-T_0$. À l’abscisse $50^\circ$, l’ordonnée peut être recalculée par Q20 en prenant $p=\sin^2(25^\circ)\simeq0{,}179$. Elle vaut
-$$r=\frac{T}{T_0}=\frac{2}{\pi}K(p)\simeq1{,}0498.$$
+Sur la figure 4, l’abscisse $50^\circ$ est à mi-chemin entre $40^\circ$ et $60^\circ$. On y lit $r=T/T_0\simeq1{,}05$. On retrouve cette valeur par le calcul de Q20 avec $p=\sin^2(25^\circ)$, qui donne $r\simeq1{,}0498$.
+
 Avec $T_0=1\ \mathrm{s}$, **un cycle réel dure environ $1{,}05\ \mathrm{s}$**. Si chaque cycle est compté comme une seconde, l’horloge retarde. Deux comparaisons temporelles proches sont possibles :
 
 - **Pour une heure indiquée**, l’horloge a compté 3 600 cycles. Le temps réel est $3600r$ secondes et l’écart est environ $179\ \mathrm{s}$, soit **3 min** à la précision d’une lecture graphique.
@@ -434,9 +485,9 @@ La première situation est une diffusion dans un solide sans changement d’éta
 
 #### Solution
 
-Le modèle de Kelvin fait provenir le flux observé de la perte progressive du stock de chaleur initial, par conduction. Or des désintégrations radioactives produisent de la chaleur dans la Terre. En outre, le manteau transporte de la chaleur par convection : la région située sous la couche superficielle conductrice n’évolue pas comme une masse immobile qui se refroidirait partout par conduction seule.
+Le modèle de Kelvin fait provenir le flux observé de la perte progressive du stock de chaleur initial, par conduction. Dans ce modèle, la couche refroidie s’épaissit et le gradient de température près de la surface diminue rapidement.
 
-Ainsi, **un flux de surface encore important ne signifie pas que la Terre se refroidit depuis peu**. C’est l’interprétation du flux à l’aide de ce modèle qui sous-estime l’âge, non la loi de Fourier appliquée localement là où il y a conduction.
+En réalité, **la convection du manteau apporte de la chaleur à la couche superficielle conductrice**, ce qui maintient un gradient et un flux de surface importants sur une durée bien plus longue. Les désintégrations radioactives contribuent également au budget thermique interne. C’est l’hypothèse d’un transport partout conductif qui fait principalement sous-estimer l’âge dans le modèle de Kelvin.
 
 ### Q24
 > [!INDICATION]
@@ -468,13 +519,17 @@ $$\delta Q=[j_Q(y,t)-j_Q(y+dy,t)]S\,dt.$$
 Au premier ordre, elle vaut $-\partial_y j_Q\,S\,dy\,dt$. La tranche est **mésoscopique** : assez grande à l’échelle moléculaire pour qu’une capacité thermique et une température y soient définies, assez petite à l’échelle du profil pour utiliser les champs locaux et leurs dérivées.
 
 Il n’y a ici ni travail mécanique ni source volumique de chaleur. Le premier principe donne $dU=\delta Q$. D’autre part, pour la masse $\rho S\,dy$ sans changement de phase, $dU$ est le produit de la capacité thermique par l’élévation locale de température. D’où les deux expressions demandées :
-$$\begin{aligned}
+$$
+\begin{aligned}
 dU&=-\partial_y j_Q\,S\,dy\,dt,\\
 dU&=\rho c S\,dy\,\partial_tT\,dt.
-\end{aligned}$$
+\end{aligned}
+$$
 En égalant puis en substituant $j_Q=-\kappa\partial_yT$ pour des coefficients constants, on trouve
-$$\boxed{\partial_t T=D\,\partial_{yy}T,\qquad D=\frac{\kappa}{\rho c}.}$$
-$D$ est une diffusivité, de dimension $\mathsf{L^2\,T^{-1}}$, en $\mathrm{m^2\,s^{-1}}$. Si $L$ est la profondeur caractéristique de variation du profil après une durée $t$, les deux membres de l’équation sont respectivement de l’ordre de $\Delta T/t$ et $D\Delta T/L^2$. Donc **$L\sim\sqrt{Dt}$**, à un facteur numérique près.
+$$\boxed{\partial_t T=D\,\partial_{yy}T.}$$
+La diffusivité $D=\kappa/(\rho c)$ a pour dimension $\mathsf{L^2\,T^{-1}}$ et s’exprime en $\mathrm{m^2\,s^{-1}}$.
+
+Si $L$ est la profondeur caractéristique de variation du profil après une durée $t$, les deux membres de l’équation sont respectivement de l’ordre de $\Delta T/t$ et $D\Delta T/L^2$. Donc **$L\sim\sqrt{Dt}$**, à un facteur numérique près.
 
 > [!METHODE]
 > Un bilan de conservation porte sur la différence des flux, pas sur le flux lui-même. Un flux spatialement uniforme peut traverser la tranche sans y changer l’énergie stockée.
@@ -488,11 +543,13 @@ $D$ est une diffusivité, de dimension $\mathsf{L^2\,T^{-1}}$, en $\mathrm{m^2\,
 On suppose $T_0\ne T_1$ et l’on écrit $T=T_1+(T_0-T_1)\theta$. Dans l’équation de la chaleur, les dérivées éliminent la constante $T_1$ et le facteur $T_0-T_1$ se simplifie. L’équation reste donc
 $$\partial_t\theta=D\,\partial_{yy}\theta.$$
 Initialement, tout point intérieur est à $T_1$. Pour $t>0$, la surface est à $T_0$ ; infiniment loin de la surface, la température reste asymptotiquement $T_1$. Cela donne
-$$\begin{aligned}
+$$
+\begin{aligned}
 \theta(y,0)&=0 &&(y>0),\\
 \theta(0,t)&=1 &&(t>0),\\
 \lim_{y\to+\infty}\theta(y,t)&=0 &&(t>0).
-\end{aligned}$$
+\end{aligned}
+$$
 Il n’est pas nécessaire de faire coïncider les deux premières valeurs au point $(0,0)$ : le problème impose précisément un changement instantané de température à la surface.
 
 ### Q27
@@ -501,13 +558,19 @@ Il n’est pas nécessaire de faire coïncider les deux premières valeurs au po
 
 #### Solution
 
-Écrivons $\theta(y,t)=f(\eta)$ pour distinguer le champ de son profil, avec $\eta=y/(2\sqrt{Dt})$. À $y$ fixé, $\eta$ varie comme $t^{-1/2}$ ; à $t$ fixé, elle est linéaire en $y$. Ainsi
-$$\begin{aligned}
+Écrivons $\theta(y,t)=f(\eta)$ pour distinguer le champ de son profil, avec $\eta=y/(2\sqrt{Dt})$.
+
+À $y$ fixé, $\eta$ varie comme $t^{-1/2}$. À $t$ fixé, elle est linéaire en $y$. On en déduit
+$$
+\begin{aligned}
 \partial_t\eta&=-\frac{\eta}{2t},\\
 \partial_y\eta&=\frac{1}{2\sqrt{Dt}},\\
 \partial_{yy}\eta&=0.
-\end{aligned}$$
-La dérivation composée donne $\partial_t\theta=-\eta f'/(2t)$. Pour la dérivée spatiale seconde, il ne reste que le terme $f''(\partial_y\eta)^2$, d’où $D\partial_{yy}\theta=f''/(4t)$. En multipliant l’équation de la chaleur par $4t$,
+\end{aligned}
+$$
+La dérivation composée donne $\partial_t\theta=-\eta f'/(2t)$. Pour la dérivée spatiale seconde, il ne reste que le terme $f''(\partial_y\eta)^2$, d’où $D\partial_{yy}\theta=f''/(4t)$.
+
+En multipliant l’équation de la chaleur par $4t$, on obtient
 $$\boxed{f''(\eta)+2\eta f'(\eta)=0.}$$
 C’est l’équation demandée avec $f$ noté $\theta$. La variable de similarité ramène donc une équation aux dérivées partielles à une équation différentielle ordinaire.
 
@@ -533,7 +596,9 @@ $$\boxed{T(y,t)=T_0+(T_1-T_0)\frac{2}{\sqrt{\pi}}\int_0^{y/(2\sqrt{Dt})}e^{-z^2}
 
 #### Solution
 
-Dans le solide, la nouvelle normalisation est $\theta=(T-T_0)/(T_f-T_0)$. Le profil général trouvé en intégrant Q27 est $A+B\operatorname{erf}(\eta)$. À la surface, $\eta=0$ et $\theta=0$, d’où $A=0$. À l’interface $y=y_s(t)$, la valeur de la coordonnée de similarité est constante ; notons-la $\lambda>0$. On y impose $\theta=1$, d’où $B=1/\operatorname{erf}(\lambda)$. Ainsi,
+Dans le solide, la nouvelle normalisation est $\theta=(T-T_0)/(T_f-T_0)$. Le profil général trouvé en intégrant Q27 est $A+B\operatorname{erf}(\eta)$. À la surface, $\eta=0$ et $\theta=0$, d’où $A=0$.
+
+À l’interface $y=y_s(t)$, la valeur de la coordonnée de similarité est constante. Notons-la $\lambda>0$. On y impose $\theta=1$, d’où $B=1/\operatorname{erf}(\lambda)$. Ainsi,
 $$\boxed{\theta(\eta)=\frac{\operatorname{erf}(\eta)}{\operatorname{erf}(\lambda)}.}$$
 Ce profil ne concerne que $0\leq\eta\leq\lambda$. Au-delà, le liquide est supposé à $T_f$ ; on ne prolonge pas la formule du solide jusqu’à l’infini.
 
@@ -589,7 +654,9 @@ On peut inverser l’équation de Q32 et soustraire son membre constant :
 $$G(x)=x e^{x^2}\operatorname{erf}(x)-\frac{c(T_f-T_0)}{\sqrt{\pi}\,h_f}.$$
 Cette fonction est continue en $0$, où elle est négative. Pour $x>0$, les trois facteurs du produit sont positifs et croissants, et le produit tend vers l’infini. Il existe donc une **unique racine positive**.
 
-Une **dichotomie** suffit. On choisit $a=0$ et un $b>0$ assez grand pour que $G(b)>0$ ; si nécessaire, on double $b$ jusqu’au changement de signe. On calcule $G$ au milieu de $[a,b]$. S’il est négatif, on remplace $a$ par le milieu ; s’il est positif, on remplace $b$ ; s’il est nul, on a terminé. Au bout de $n$ divisions, la largeur de l’encadrement initial a été divisée par $2^n$.
+Une **dichotomie** suffit. On choisit $a=0$ et un $b>0$ assez grand pour que $G(b)>0$. Si nécessaire, on double $b$ jusqu’au changement de signe.
+
+On calcule $G$ au milieu de $[a,b]$. Si cette valeur est négative, on remplace $a$ par le milieu. Si elle est positive, on remplace $b$. Si elle est nulle, on a terminé. Au bout de $n$ divisions, la largeur de l’encadrement initial a été divisée par $2^n$.
 
 > [!METHODE]
 > La recherche de zéro demande deux justifications différentes : le changement de signe et la continuité assurent l’existence ; la stricte croissance assure qu’on ne choisit pas entre plusieurs fronts possibles.
@@ -605,12 +672,14 @@ Une **dichotomie** suffit. On choisit $a=0$ et un $b>0$ assez grand pour que $G(
 
 Posons $F(x)=e^{-x^2}/(x\operatorname{erf}(x))$. Le niveau à atteindre sur le graphe de $F$ est le rapport
 $$F(\lambda)=\frac{\sqrt{\pi}\,h_f}{c(T_f-T_0)}\simeq\frac{1{,}77\times400}{1\times1000}\simeq0{,}71.$$
-L’enthalpie de fusion et $c(T_f-T_0)$ ont toutes deux été exprimées en $\mathrm{kJ\,kg^{-1}}$. On cherche l’abscisse de l’intersection de la courbe avec cette horizontale. On peut vérifier l’estimation sans l’image : $F(0{,}86)\simeq0{,}72$ et $F(0{,}87)\simeq0{,}69$. Comme $F$ est décroissante, **$\lambda\simeq0{,}86$**.
+L’enthalpie de fusion et $c(T_f-T_0)$ ont toutes deux été exprimées en $\mathrm{kJ\,kg^{-1}}$. Sur la figure 7, l’horizontale d’ordonnée $0{,}71$ coupe la courbe entre les abscisses $0{,}8$ et $0{,}9$, vers **$\lambda\simeq0{,}86$**.
 
 Six mois représentent environ $1{,}57\times10^7\ \mathrm{s}$. Avec la diffusivité en unités SI, on trouve $Dt\simeq11\ \mathrm{m^2}$. L’épaisseur n’est pas simplement $\sqrt{Dt}$ ; le bilan à l’interface en a fixé le facteur multiplicatif :
 $$\boxed{y_s(t)=2\lambda\sqrt{Dt}\simeq2\times0{,}86\times\sqrt{11}\ \mathrm{m}\simeq5{,}7\ \mathrm{m}.}$$
 
-**Comparaison à effectuer en figure 8.** Pour chaque lac de lave, relever l’épaisseur à six mois, ou l’encadrer à partir des observations voisines. La comparer à **environ six mètres**, puis vérifier sur plusieurs dates si une multiplication du temps par quatre s’accompagne d’un doublement de l’épaisseur. L’extraction ne fournit que la légende de cette figure : elle ne permet pas de dire de combien le modèle surestime ou sous-estime les observations, ni de conclure à un accord expérimental.
+**Comparaison avec la figure 8.** L’épaisseur croît vers le bas sur l’axe vertical. Au voisinage de six mois, on lit environ $6\ \mathrm{m}$ pour Kilauea Iki et $5\ \mathrm{m}$ pour Makaopuhi. Pour Alae, les mesures encadrant cette date donnent environ $5{,}5\ \mathrm{m}$ vers $0{,}43$ an et $7{,}7\ \mathrm{m}$ vers $0{,}8$ an.
+
+La valeur calculée est proche de la courbe théorique de la figure, voisine de $6\ \mathrm{m}$ à six mois, et du même ordre que les mesures. La dispersion est visible, notamment pour Makaopuhi.
 
 ## Bilan
 

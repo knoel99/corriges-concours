@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h, sans calculatrice. Ses 34 questions illustrent trois fonctions spéciales : la fonction de Lambert pour déterminer un temps de vol, l’intégrale elliptique complète de première espèce pour calculer la période d’un pendule, et la fonction d’erreur pour décrire la diffusion thermique et la solidification d’une coulée de lave. Les trois parties sont indépendantes.
@@ -23,11 +25,13 @@ Un référentiel est **galiléen** si tout point matériel isolé y est au repos
 #### Solution
 
 Seul le poids agit : $m\ddot{\vec r}=-mg\vec u_z$. En intégrant avec $\vec r(0)=\vec 0$ et $\vec v(0)=V_h\vec u_y+V_z\vec u_z$, on obtient
-$$\begin{aligned}
+$$
+\begin{aligned}
 x(t)&=0,\\
 y(t)&=V_h t,\\
 z(t)&=V_z t-\tfrac12gt^2.
-\end{aligned}$$
+\end{aligned}
+$$
 **Le mouvement est plan** : le point reste dans le plan vertical $x=0$.
 
 ### Q3
@@ -59,24 +63,30 @@ La composante normale au plan initial vérifie $\dot v_x=-v_x/\tau$ avec $v_x(0)
 #### Solution
 
 La loi de Newton donne $\dot{\vec v}+\vec v/\tau=-g\vec u_z$. Avec les conditions initiales de Q2,
-$$\begin{aligned}
+$$
+\begin{aligned}
 v_y(t)&=V_h e^{-t/\tau},\\
 v_z(t)&=(V_z+g\tau)e^{-t/\tau}-g\tau.
-\end{aligned}$$
+\end{aligned}
+$$
 Une seconde intégration donne $x(t)=0$ et
-$$\begin{aligned}
+$$
+\begin{aligned}
 \boxed{y(t)=\tau V_h(1-e^{-t/\tau})},\\
 \boxed{z(t)=\tau(V_z+g\tau)(1-e^{-t/\tau})-g\tau t}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q7
 #### Solution
 
 Pour $t\ll\tau$, le développement de l’exponentielle donne
-$$\begin{aligned}
+$$
+\begin{aligned}
 y(t)&=V_h t-\frac{V_h}{2\tau}t^2+O(t^3),\\
 z(t)&=V_z t-\frac12\left(g+\frac{V_z}{\tau}\right)t^2+O(t^3).
-\end{aligned}$$
+\end{aligned}
+$$
 Au premier ordre, le mouvement est **rectiligne uniforme suivant la tangente initiale**. La courbure apparaît à l’ordre suivant : par élimination de $t$ au voisinage du départ,
 $$z(y)=y\tan\theta_0-\frac{g}{2V_h^2}y^2+O(y^3).$$
 
@@ -84,10 +94,12 @@ $$z(y)=y\tan\theta_0-\frac{g}{2V_h^2}y^2+O(y^3).$$
 #### Solution
 
 Après extinction du transitoire, pour $t\gg\tau$,
-$$\begin{aligned}
+$$
+\begin{aligned}
 y(t)&\simeq \tau V_h,\\
 z(t)&\simeq \tau(V_z+g\tau)-g\tau t.
-\end{aligned}$$
+\end{aligned}
+$$
 La descente devient verticale et uniforme, de vitesse limite
 $$\boxed{\vec v_\infty=-g\tau\vec u_z.}$$
 Si le temps de vol $t_*$ est grand devant $\tau$, le projectile retombe **au voisinage de $y=\tau V_h$**, en $z=0$. À temps de vol fini, il retombe toujours un peu avant cette verticale, car $1-e^{-t_*/\tau}<1$.
@@ -126,14 +138,33 @@ O------------------------A---------|----> y
 ### Q11
 #### Solution
 
-Pour $T(s)=s e^s$, la dérivée est $T'(s)=(1+s)e^s$. D’où le tableau :
+Pour $T(s)=s e^s$, la dérivée est $T'(s)=(1+s)e^s$. On en déduit le tableau de variation.
 
-| $s$ | $-\infty$ | | $-1$ | | $+\infty$ |
-|---|---|---|---|---|---|
-| $T'(s)$ | | $-$ | $0$ | $+$ | |
-| $T(s)$ | $0^-$ | $\searrow$ | $-1/e$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+s & -\infty & & -1 & & +\infty \\
+\hline
+T'(s) & & - & 0 & + & \\
+T(s) & 0^- & \searrow & -1/e & \nearrow & +\infty
+\end{array}
+$$
 
-Le **minimum global est $-1/e$**. Pour tracer $T$, on part de l’asymptote horizontale à gauche, on passe par le minimum à tangente horizontale, puis par l’origine. On ne conserve que la branche $s\geq-1$ pour l’inversion. Sa symétrique par rapport à la droite d’équation $Y=X$ est le graphe de **$W$**, croissant de $-1$ à $+\infty$ sur $[-1/e,+\infty[$, avec une tangente verticale en $(-1/e,-1)$.
+Le **minimum global est $\beta=-1/e$**. Le croquis montre l’asymptote horizontale à gauche, le minimum à tangente horizontale et le passage par l’origine.
+
+```text
+                         T(s)
+                           ↑               ╱
+                           │             ╱
+                           │          _╱
+                           │     _.-´
+───────────────────────────O─────────────────→ s
+········\_______●_____.-´  │
+               −1          0
+```
+
+On inverse la branche $s\geq-1$, dont l’image est $[\beta,+\infty[$. Sa symétrique par rapport à la droite $Y=X$ est le graphe de **$W$**.
+
+La fonction $W$ croît de $-1$ à $+\infty$. Son graphe a une tangente verticale en $(\beta,-1)$.
 
 ### Q12
 #### Solution
@@ -161,8 +192,10 @@ plt.show()
 #### Solution
 
 Posons $s=t/\tau$ et $u=-(1+V_z/(g\tau))$. L’équation $z(t)=0$ de Q6 se réécrit
-$$s+u=u e^{-s}.$$
-Ainsi $(s+u)e^{s+u}=u e^u$. Comme $u<-1$, l’antécédent $u$ lui-même correspond au départ $s=0$, tandis que $W(ue^u)\in]-1,0[$ correspond au retour :
+$$s+u-u e^{-s}=0.$$
+Dans la formule fournie, appliquée à $s$, on prend $a=1$, $b=u$, $c=-u$ et $d=-1$. On obtient $s=-u+W(ue^u)$.
+
+En effet, l’équation équivaut à $(s+u)e^{s+u}=ue^u$. Comme $u<-1$, l’antécédent $u$ lui-même correspond au départ $s=0$, tandis que $W(ue^u)\in]-1,0[$ correspond au retour.
 $$\boxed{t_*=\tau\bigl[W(ue^u)-u\bigr]>0.}$$
 
 ### Q14
@@ -174,9 +207,11 @@ $$\boxed{\ell=\tau v_0\cos\theta_0\left(1-\frac{W(ue^u)}{u}\right).}$$
 ### Q15
 #### Solution
 
-Posons $\beta=v_0/(g\tau)$ et $w=W((\beta^2-1)/e)$. Pour $\beta\ne1$, la formule fournie s’écrit
-$$\sin\theta_{\max}=\frac{\beta w}{\beta^2-1-w}.$$
-Ici $v_\infty=3{,}92\ \mathrm{m\,s^{-1}}$ et $\beta\simeq2{,}55$. À l’abscisse $(\beta^2-1)/e\simeq2{,}03$, l’ordonnée cherchée sur le graphe de $W$ est voisine de $0{,}86$, ce que vérifie $0{,}86e^{0{,}86}\simeq2{,}03$. Il vient $\sin\theta_{\max}\simeq0{,}47$, soit
+Posons $\gamma=v_0/(g\tau)$ et $w=W((\gamma^2-1)/e)$. Pour $\gamma\ne1$, la formule fournie s’écrit
+$$\sin\theta_{\max}=\frac{\gamma w}{\gamma^2-1-w}.$$
+Ici $v_\infty=3{,}92\ \mathrm{m\,s^{-1}}$ et $\gamma\simeq2{,}55$, d’où $(\gamma^2-1)/e\simeq2{,}03$.
+
+Sur la figure 2, à l’extrémité droite du graphe, on lit $W(2)\simeq0{,}85$. L’abscisse calculée est très proche de $2$, ce qui donne $w\simeq0{,}85$ à la précision graphique. On en tire $\sin\theta_{\max}\simeq0{,}47$, soit
 $$\boxed{\theta_{\max}\simeq28^\circ.}$$
 
 ## Partie II — L’intégrale elliptique de première espèce
@@ -207,37 +242,68 @@ $$\boxed{T=\frac{2T_0}{\pi}\int_0^{\theta_0}\frac{d\theta}{\sqrt{2(\cos\theta-\c
 ### Q19
 #### Solution
 
-La courbe de $f(x)=1+\sqrt{x}$ est croissante, concave, et passe par $(0,1)$, $(1,2)$, $(4,3)$ et $(9,4)$. Sur chacune des neuf bases $[j,j+1]$, pour $j=0,\ldots,8$, on trace un rectangle de hauteur $1+\sqrt{j+1/2}$ : le milieu du bord supérieur appartient à la courbe. La somme des aires est
+La courbe de $f(x)=1+\sqrt{x}$ est croissante et concave. Elle passe par $(0,1)$, $(1,2)$, $(4,3)$ et $(9,4)$.
+
+Sur chacune des neuf bases $[j,j+1]$, pour $j=0,\ldots,8$, le rectangle a pour hauteur $1+\sqrt{j+1/2}$. La courbe pointillée passe par le milieu marqué de chaque bord supérieur.
+
+```text
+  f(x)
+4                                         ├─●──┐
+                                     ├─●──│·   │
+                               ·├─●──│    │    │
+                         ··├─●──│    │    │    │
+3                   ··├─●──│    │    │    │    │
+                ·├─●──│    │    │    │    │    │
+            ├─●──│    │    │    │    │    │    │
+       ├─●──│    │    │    │    │    │    │    │
+2     ·│·   │    │    │    │    │    │    │    │
+  ┌─●──│    │    │    │    │    │    │    │    │
+  │·   │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+1 ·    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+  │    │    │    │    │    │    │    │    │    │
+0 └────┴────┴────┴────┴────┴────┴────┴────┴────┴→ x
+  0    1    2    3    4    5    6    7    8    9
+```
+
+La somme des aires est
 $$I_9=\sum_{j=0}^{8}(1+\sqrt{j+1/2})\simeq27{,}054.$$
 La valeur exacte est $I=[x+\tfrac23x^{3/2}]_0^9=27$. Par stricte concavité, le rectangle médian surestime l’intégrale sur chaque intervalle ; le découper en deux réduit cette surestimation. Avec dix-huit rectangles, $I_{18}\simeq27{,}020$. **L’erreur diminue, d’environ $0{,}054$ à $0{,}020$** ; la division par quatre n’est pas une règle applicable ici, la dérivée seconde n’étant pas bornée près de $0$.
 
 ### Q20
 #### Solution
 
-Le paramètre est $p=\sin^2(\theta_0/2)$, soit $p=1/4$ pour $\theta_0=\pi/3$. Voici un code équivalent au code à compléter ; $n$ est le nombre de rectangles choisi.
+Le paramètre est $x=\sin^2(\theta_0/2)$, soit $x=1/4$ pour $\theta_0=\pi/3$. La ligne 11 du sujet omet la division de l’angle par deux. Avec cette correction, le code complété est le suivant.
 
 ```python
-from math import pi, sin, sqrt
+import math as m
 
-def K(p, n):
-    h = (pi/2)/n
-    somme = 0.0
-    for j in range(n):
-        phi = (j + 0.5)*h
-        somme += 1/sqrt(1 - p*sin(phi)**2)
-    return h*somme
+def f(x, phi):
+    return 1 / m.sqrt(1 - x * m.sin(phi)**2)
 
-def K_pi_sur_trois(n):
-    return K(0.25, n)
+S = 0.
+N = 100
+a = 0.
+b = m.pi / 2.
+pas = (b - a) / N
+theta_0 = m.pi / 3.
+x = m.sin(theta_0 / 2)**2
+for i in range(N):
+    phi = a + (i + 0.5) * pas
+    S = S + f(x, phi)
+
+print(pas * S)
 ```
 
-On obtient **$K(1/4)\simeq1{,}686$** pour un découpage suffisamment fin.
+On obtient **$K(1/4)\simeq1{,}686$** avec 100 rectangles.
 
 ### Q21
 #### Solution
 
-L’ordonnée à déterminer à $50^\circ$ est $r=T/T_0$. On peut la retrouver sans la figure par
-$$r=\frac{2}{\pi}K(\sin^2 25^\circ)\simeq1{,}050.$$
+Sur la figure 4, à $50^\circ$, on lit $r=T/T_0\simeq1{,}05$, à mi-chemin entre $1{,}0$ et $1{,}1$.
+
 Ainsi **$T\simeq1{,}05\ \mathrm{s}$**. Une horloge qui attribue $1\ \mathrm{s}$ à chaque période indique une heure après 3 600 périodes. Le temps réel écoulé dépasse alors une heure de $3600(r-1)\ \mathrm{s}$, soit **environ 3 min de retard**. Si l’on fixe plutôt une heure de temps réel, le retard de l’indication vaut $3600(1-1/r)\ \mathrm{s}$, soit environ $2\ \mathrm{min}\ 51\ \mathrm{s}$.
 
 ### Q22
@@ -252,7 +318,7 @@ Une marque sur la circonférence d’une roue, par exemple sur la bande de roule
 ### Q23
 #### Solution
 
-Kelvin interprétait le flux de surface comme celui du refroidissement par conduction d’une Terre initialement chaude. **La chaleur produite par la radioactivité interne et le transport de chaleur par convection dans le manteau** ne sont pas pris en compte dans ce modèle. Le flux actuel ne permet donc pas de dater la Terre par ce seul calcul de refroidissement.
+Kelvin interprétait le flux de surface comme celui du refroidissement par conduction d’une Terre initialement chaude. **La convection du manteau** continue d’alimenter en chaleur la couche superficielle conductrice et permet de maintenir un flux de surface élevé sur une durée bien plus longue. Les désintégrations radioactives fournissent aussi une source de chaleur interne.
 
 ### Q24
 #### Solution
@@ -267,18 +333,22 @@ Avec $\kappa>0$, le transfert s’effectue vers les basses températures. La con
 #### Solution
 
 En notant $j_Q$ la composante selon $+\vec u_y$, l’énergie nette reçue est, au premier ordre en $dy$ et $dt$,
-$$\begin{aligned}
+$$
+\begin{aligned}
 \delta Q&=[j_Q(y,t)-j_Q(y+dy,t)]S\,dt,\\
 &=-\partial_y j_Q\,S\,dy\,dt.
-\end{aligned}$$
+\end{aligned}
+$$
 La tranche mésoscopique contient assez de particules pour définir une température locale, tout en étant petite devant l’échelle des variations de température. Sans travail ni source interne,
-$$\begin{aligned}
+$$
+\begin{aligned}
 dU&=-\partial_y j_Q\,S\,dy\,dt,\\
 dU&=\rho c S\,dy\,\partial_t T\,dt.
-\end{aligned}$$
+\end{aligned}
+$$
 Dans un milieu homogène à coefficients constants, la loi de Fourier conduit à
-$$\boxed{\partial_t T=D\,\partial_{yy}T,\qquad D=\frac{\kappa}{\rho c}.}$$
-La diffusivité a la dimension $\mathsf{L^2\,T^{-1}}$ et se mesure en $\mathrm{m^2\,s^{-1}}$. La longueur affectée par la diffusion est de l’ordre de **$L=\sqrt{Dt}$**.
+$$\boxed{\partial_t T=D\,\partial_{yy}T.}$$
+La diffusivité $D=\kappa/(\rho c)$ a la dimension $\mathsf{L^2\,T^{-1}}$ et se mesure en $\mathrm{m^2\,s^{-1}}$. Le produit $Dt$ a la dimension du carré d’une longueur. La longueur affectée par la diffusion est donc de l’ordre de **$\sqrt{Dt}$**.
 
 ### Q26
 #### Solution
@@ -286,20 +356,24 @@ La diffusivité a la dimension $\mathsf{L^2\,T^{-1}}$ et se mesure en $\mathrm{m
 La transformation $\theta=(T-T_1)/(T_0-T_1)$ étant affine à coefficients constants,
 $$\boxed{\partial_t\theta=D\,\partial_{yy}\theta.}$$
 Les conditions sont
-$$\begin{aligned}
+$$
+\begin{aligned}
 \theta(y,0)&=0 &&(y>0),\\
 \theta(0,t)&=1 &&(t>0),\\
 \lim_{y\to+\infty}\theta(y,t)&=0 &&(t>0).
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q27
 #### Solution
 
 Pour $\eta=y/(2\sqrt{Dt})$, on a $\partial_t\eta=-\eta/(2t)$ à $y$ fixé, et $\partial_y\eta=1/(2\sqrt{Dt})$ à $t$ fixé. En notant les dérivées du profil par des primes,
-$$\begin{aligned}
+$$
+\begin{aligned}
 \partial_t\theta&=-\frac{\eta}{2t}\theta',\\
 D\,\partial_{yy}\theta&=\frac{1}{4t}\theta''.
-\end{aligned}$$
+\end{aligned}
+$$
 L’équation de la chaleur se réduit à
 $$\boxed{\theta''+2\eta\theta'=0.}$$
 
@@ -317,7 +391,8 @@ $$\boxed{T(y,t)=T_0+(T_1-T_0)\frac{2}{\sqrt{\pi}}\int_0^{y/(2\sqrt{Dt})}e^{-z^2}
 #### Solution
 
 Cette fois, $\theta=(T-T_0)/(T_f-T_0)$ vérifie $\theta(0)=0$ et $\theta(\lambda)=1$, où $\lambda=y_s/(2\sqrt{Dt})$. Toute solution de Q27 est de la forme $A+B\operatorname{erf}(\eta)$. Les deux conditions donnent
-$$\boxed{\theta(\eta)=\frac{\operatorname{erf}(\eta)}{\operatorname{erf}(\lambda)},\qquad 0\leq\eta\leq\lambda.}$$
+$$\boxed{\theta(\eta)=\frac{\operatorname{erf}(\eta)}{\operatorname{erf}(\lambda)}.}$$
+Ce profil vaut dans le solide, pour $0\leq\eta\leq\lambda$.
 
 ### Q30
 #### Solution
@@ -335,11 +410,13 @@ $$\boxed{\rho h_f\frac{dy_s}{dt}=\kappa\left.\frac{\partial T}{\partial y}\right
 #### Solution
 
 La dérivée de la fonction d’erreur et la position $y_s=2\lambda\sqrt{Dt}$ donnent
-$$\begin{aligned}
+$$
+\begin{aligned}
 \left.\partial_y T\right|_{y_s^-}
 &=\frac{(T_f-T_0)e^{-\lambda^2}}{\sqrt{\pi Dt}\operatorname{erf}(\lambda)},\\
 \frac{dy_s}{dt}&=\lambda\sqrt{\frac{D}{t}}.
-\end{aligned}$$
+\end{aligned}
+$$
 En reportant dans Q31, le facteur $t^{-1/2}$ s’élimine. Avec $\kappa=\rho cD$, il reste
 $$\boxed{\frac{e^{-\lambda^2}}{\lambda\operatorname{erf}(\lambda)}=\frac{\sqrt{\pi}\,h_f}{c(T_f-T_0)}.}$$
 
@@ -355,9 +432,9 @@ Sur $[0,+\infty[$, $G$ est continue, strictement croissante, négative en $0$ et
 
 En notant $F(x)=e^{-x^2}/(x\operatorname{erf}(x))$, l’ordonnée à inverser est
 $$\frac{\sqrt{\pi}\,h_f}{c(T_f-T_0)}\simeq\frac{1{,}77\times400}{1000}\simeq0{,}71.$$
-L’intersection avec $F$ donne **$\lambda\simeq0{,}86$** (la racine est entre $0{,}86$ et $0{,}87$). Pour six mois, soit environ $1{,}57\times10^7\ \mathrm{s}$, et $D=7\times10^{-7}\ \mathrm{m^2\,s^{-1}}$,
+Sur la figure 7, l’horizontale d’ordonnée $0{,}71$ coupe la courbe vers **$\lambda\simeq0{,}86$**. Pour six mois, soit environ $1{,}57\times10^7\ \mathrm{s}$, et $D=7\times10^{-7}\ \mathrm{m^2\,s^{-1}}$,
 $$\boxed{y_s=2\lambda\sqrt{Dt}\simeq5{,}7\ \mathrm{m},\ \text{soit environ six mètres}.}$$
-Pour la comparaison expérimentale, il faut confronter cette épaisseur aux points des trois cratères à la même date, et la croissance en $\sqrt t$ à la tendance des séries. **Les points et les graduations de la figure 8 ne sont pas présents dans l’extraction** : on ne peut chiffrer l’écart ni conclure à un accord mesuré.
+Sur la figure 8, vers $0{,}5$ an, on lit environ $6\ \mathrm{m}$ pour Kilauea Iki et $5\ \mathrm{m}$ pour Makaopuhi. Le point d’Alae le plus proche précède cette date et donne environ $5{,}5\ \mathrm{m}$ vers $0{,}43$ an. **La prévision est compatible avec ces mesures à l’échelle du graphique** et proche de la courbe théorique tracée, qui donne environ $6\ \mathrm{m}$ à six mois.
 
 ## Bilan
 
