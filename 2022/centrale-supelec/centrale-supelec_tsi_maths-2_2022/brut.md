@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 heures, calculatrice autorisée. Les 43 questions relient les coefficients de Fourier d'un signal continu, la diagonalisation des matrices circulantes et la transformée de Fourier discrète (TFD). Les deux dernières parties établissent un algorithme rapide pour les tailles puissances de deux, puis l'appliquent à la convolution circulaire. On note $\omega=e^{2i\pi/N}$.
@@ -29,7 +31,10 @@ Pour $j\in\mathbb Z$, l'égalité $e^{2i\pi j/N}=1$ équivaut à $j/N\in\mathbb 
 
 Le produit de $\omega^k$ par son conjugué vaut $|\omega^k|^2=1$. Ainsi, pour tout $k\in\mathbb N$,
 
-$$\boxed{\frac{1}{\omega^k}=\overline{\omega^k}=\bar\omega^{\,k}}$$
+$$\boxed{\begin{aligned}
+\frac{1}{\omega^k}&=\overline{\omega^k}\\
+&=\bar\omega^{\,k}
+\end{aligned}}$$
 
 ### Q4
 #### Solution
@@ -77,7 +82,7 @@ En dérivant $f(t+2\pi)=f(t)$, on obtient la $2\pi$-périodicité de $f'$. De pl
 ### Q10
 #### Solution
 
-Pour $k\geq1$, les intégrations par parties donnent
+Fixons $k\geq1$. La fonction $f$ ainsi que le cosinus et le sinus de $kt$ sont de classe $C^1$. Les intégrations par parties donnent
 
 $$\begin{aligned}
 \pi a_k(f')&=[f(t)\cos(kt)]_0^{2\pi}+k\int_0^{2\pi}f(t)\sin(kt)\,dt,\\
@@ -102,7 +107,7 @@ $$\boxed{|c_{\pm k}(f)|=o(1/k)\quad(k\to+\infty)}$$
 ### Q12
 #### Solution
 
-Les colonnes de $G_3$ forment une permutation cyclique de la base canonique orthonormée. Ainsi $G_3^{\mathsf T}G_3=I_3$ et $\det G_3=1$. L'application $(x,y,z)\mapsto(y,z,x)$ fixe exactement la droite $D=\mathbb R(1,1,1)$ : c'est une rotation d'axe $D$.
+Les colonnes de $G_3$ forment une permutation cyclique de la base canonique orthonormée. Ainsi $G_3^{\mathsf T}G_3=I_3$. En faisant passer la première colonne en dernière position par deux échanges, on obtient $I_3$, d'où $\det G_3=1$. L'application $(x,y,z)\mapsto(y,z,x)$ fixe exactement la droite $D=\mathbb R(1,1,1)$ : c'est une rotation d'axe $D$.
 
 Orientons $D$ par $(1,1,1)$ et prenons $v=(1,-1,0)$, orthogonal à $D$. Son image est $G_3v=(-1,0,1)$. Le produit scalaire $v\cdot G_3v=-1$ et $\|v\|^2=2$ donnent $\cos\theta=-1/2$. Le produit vectoriel $v\times G_3v=(-1,-1,-1)$ est opposé à l'orientation de l'axe. **La rotation a donc pour angle $-2\pi/3$ modulo $2\pi$ autour de l'axe orienté par $(1,1,1)$.**
 
@@ -135,7 +140,11 @@ La multiplication par $G_3^2$ effectue deux décalages cycliques. En identifiant
 
 $$\boxed{C(a_0,a_1,a_2)=a_0I_3+a_1G_3+a_2G_3^2}$$
 
-Dans la base de Q14, cette matrice s'écrit $a_0I_3+a_1D_3+a_2D_3^2$, qui est diagonale. **Toute circulante d'ordre trois est donc diagonalisable sur $\mathbb C$.**
+En utilisant Q14, on obtient
+
+$$P_3^{-1}C(a_0,a_1,a_2)P_3=a_0I_3+a_1D_3+a_2D_3^2.$$
+
+Le membre de droite est diagonal. **Toute circulante d'ordre trois est donc diagonalisable sur $\mathbb C$.**
 
 ### II.B — Étude du cas général
 
@@ -216,7 +225,14 @@ Cette écriture donne bien $I_N$ pour $k=0$.
 ### Q24
 #### Solution
 
-Posons $p(X)=\sum_{m=0}^{N-1}a_mX^m$. Par Q23, $C(a_0,\ldots,a_{N-1})=p(G_N)$. Par Q18, appliquer $p(G_N)$ à $C_k$ le multiplie par $p(\omega^{k-1})$. La réduite diagonale est donc
+Posons $p(X)=\sum_{m=0}^{N-1}a_mX^m$. Par Q23, $C(a_0,\ldots,a_{N-1})=p(G_N)$. D'après Q18 et Q19, $D=P_N^{-1}G_NP_N$ est la matrice diagonale d'éléments $1,\omega,\ldots,\omega^{N-1}$. Pour $m\geq0$, on a
+
+$$\begin{aligned}
+P_N^{-1}G_N^mP_N&=D^m\\
+&=\operatorname{diag}\bigl(1,\omega^{m},\ldots,\omega^{(N-1)m}\bigr).
+\end{aligned}$$
+
+La combinaison de ces puissances dans $p(D)$ donne la réduite diagonale
 
 $$\boxed{D_C=\operatorname{diag}\bigl(p(1),p(\omega),\ldots,p(\omega^{N-1})\bigr)}$$
 
@@ -254,7 +270,11 @@ $$\boxed{\lim_{N\to\infty}c'_k(N)=c_k\qquad(k\in\mathbb Z\text{ fixé})}$$
 ### Q28
 #### Solution
 
-L'évaluation directe des $N$ sommes de $N$ termes demande **$N(N-1)$ additions**. À la ligne $k$, le facteur $\omega^{-kn}$ vaut $1$ si et seulement si $N\mid kn$. En posant $d_k=\operatorname{pgcd}(k,N)$, avec $d_0=N$, cela équivaut à $N/d_k\mid n$. Il y a donc $d_k$ facteurs égaux à $1$ sur cette ligne.
+L'évaluation directe des $N$ sommes de $N$ termes demande **$N(N-1)$ additions**. À la ligne $k$, par Q2, le facteur $\omega^{-kn}$ vaut $1$ si et seulement si $N\mid kn$.
+
+Soit $p_k$ le plus petit entier positif tel que $N\mid kp_k$ (l'entier $N$ convient). Si $N\mid kn$, le reste $r$ de la division de $n$ par $p_k$ vérifie aussi $N\mid kr$. Il est donc nul par minimalité de $p_k$. Réciproquement, tout multiple de $p_k$ convient. En particulier, $p_k$ divise $N$ et il y a $d_k=N/p_k$ multiples de $p_k$ entre $0$ et $N-1$.
+
+Comme $N\mid kp_k$, l'entier $d_k$ divise $k$. Tout diviseur commun positif $d$ de $k$ et $N$ vérifie $N\mid k(N/d)$. Ainsi $p_k$ divise $N/d$, puis $d$ divise $d_k$. On a donc $d_k=\operatorname{pgcd}(k,N)$, avec $d_0=N$.
 
 Pour des données génériques, le nombre de multiplications comptées et le coût total sont respectivement
 
@@ -301,7 +321,11 @@ C'est un coût suffisant indépendamment des données. En particulier, comme $d_
 
 Si $\tau(N)$ désigne le nombre de diviseurs positifs de $N$, on a
 
-$$\sum_{k=1}^{m} d_k\leq \sum_{d\mid N}d\left\lfloor\frac{m}{d}\right\rfloor\leq m\tau(N).$$
+$$\begin{aligned}
+\sum_{k=1}^{m}d_k
+&\leq \sum_{d\mid N}d\left\lfloor\frac{m}{d}\right\rfloor\\
+&\leq m\tau(N).
+\end{aligned}$$
 
 En effet, les indices ayant pour pgcd $d$ avec $N$ sont des multiples de $d$. En associant $d$ à $N/d$, on obtient $\tau(N)\leq2\sqrt N$. La somme retranchée en Q31 est donc $O(N^{3/2})$, d'où, pour $N$ pair,
 
@@ -314,7 +338,10 @@ $$\boxed{B_N\sim N^2\quad(N\to+\infty)}$$
 
 Posons $m=N/2$. Le facteur $\omega^{-mn}$ vaut $(-1)^n$. En séparant les indices pairs et impairs,
 
-$$\boxed{\widehat u_m=\sum_{r=0}^{m-1}u_{2r}-\sum_{r=0}^{m-1}u_{2r+1}=\widehat y_0-\widehat z_0}$$
+$$\begin{aligned}
+\widehat u_m&=\sum_{r=0}^{m-1}u_{2r}-\sum_{r=0}^{m-1}u_{2r+1}\\
+&=\boxed{\widehat y_0-\widehat z_0}.
+\end{aligned}$$
 
 ### Q34
 #### Solution
@@ -372,9 +399,9 @@ Pour tout $n\in\mathbb Z$, on a $v_{n+N-k}=v_{n-k}$ pour chaque $k$. Les sommes 
 En réduisant les indices de $s$ modulo $3$, on obtient
 
 $$\begin{aligned}
-(r*s)_0&=1\cdot6+2\cdot4+3\cdot5=29,\\
-(r*s)_1&=1\cdot5+2\cdot6+3\cdot4=29,\\
-(r*s)_2&=1\cdot4+2\cdot5+3\cdot6=32.
+(r*s)_0&=1\cdot6+2\cdot4+3\cdot5,\\
+(r*s)_1&=1\cdot5+2\cdot6+3\cdot4,\\
+(r*s)_2&=1\cdot4+2\cdot5+3\cdot6.
 \end{aligned}$$
 
 **Le germe est $(29,29,32)$.**
