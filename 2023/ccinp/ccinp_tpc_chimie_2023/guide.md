@@ -4,22 +4,22 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Chimie du concours CCINP, filière TPC, session 2023 (épreuve TPC3C, durée 4 h, **calculatrices autorisées**). Le sujet comporte **deux problèmes indépendants** et **55 questions** :
 
-- **Problème 1 — Synthèse de l'épothilone A (Q1 à Q31)** : chimie organique. Stéréochimie et spectroscopies (Q1–Q4, Q13), synthèse du fragment I thiazolé (Q5–Q16 : réduction, oxydation contrôlée, sel de phosphonium, organomagnésien allylique, dérivatisation de Mosher, pouvoir rotatoire), fragment II par ozonolyse (Q17–Q19), fragment III par hydrazone chirale de Corey–Enders et CCM (Q20–Q24), greffage sur résine et assemblage final (Q25–Q31) ;
-- **Problème 2 — Le cyanure de potassium (Q32 à Q55)** : cristallographie et dissolution (Q32–Q33), solutions tampons (Q36–Q38), diagramme E–pH et cinétique (Q39–Q48 : titrage par Ag⁺, ordre 1, loi d'Arrhenius), procédé de cyanuration de l'or (Q49–Q55 : adsorption, Van't Hoff, électrolyse).
+- **Problème 1 — Synthèse de l'épothilone A (Q1 à Q31)** : chimie organique. Stéréochimie et spectroscopies (Q1–Q4, Q13), synthèse du fragment I thiazolé (Q5–Q16 : réduction, oxydation contrôlée, sel de phosphonium, organomagnésien allylique, dérivatisation de Mosher, pouvoir rotatoire), fragment II par coupure oxydante (Q17–Q19), fragment III par hydrazone chirale de Corey–Enders et greffage sur résine (Q20–Q27), assemblage final (Q28–Q31) ;
+- **Problème 2 — Le cyanure de potassium (Q32 à Q55)** : cristallographie et dissolution (Q32–Q33), orbitales moléculaires (Q34–Q35), solutions tampons (Q36–Q38), diagramme E–pH et cinétique (Q39–Q48 : titrage par Ag⁺, ordre 1, loi d'Arrhenius), procédé de cyanuration de l'or (Q49–Q55 : adsorption, Van't Hoff, électrolyse).
 
 **Difficulté et gestion du temps** : 4 h pour 55 questions, soit environ 4 minutes par question en moyenne. Le problème 2 est très calculatoire et largement déductible du texte (Q33, Q37, Q38, Q40, Q45, Q46, Q48, Q55 rapportent vite des points) ; le problème 1 est plus proche de la culture de mécanismes (Q1–Q4, Q9, Q13, Q16, Q19, Q24 sont abordables rapidement). **Questions abordables à ne pas laisser passer** : Q1–Q4 (stéréochimie), Q7, Q9, Q13, Q16, Q17, Q19, Q24, Q32, Q33, Q36, Q38, Q40, Q45, Q46, Q49, Q51, Q55. Ne pas rester bloqué sur une question de mécanisme appuyée sur un schéma : passer à la suivante.
-
-**Limite de la source** : extraction texte sans OCR ; figures 1 à 10, schémas 1 à 8, figure 4 (composés A–E) et document 1 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte (énoncés, données numériques, structure publiée de l'épothilone A) est indiquée, la limite étant signalée dans la revue. Aucune valeur non déductible n'est inventée.
 
 ## Problème 1 — Synthèse de l'épothilone A
 
 #### Rappel de cours — stéréochimie et spectroscopies (Partie I)
 
-**Règles CIP** : on classe les quatre substituants d'un carbone asymétrique par numéro atomique décroissant du premier atome ; en cas d'égalité, on progresse vers l'extérieur (une double liaison compte double). Le descripteur est R si 1 → 2 → 3 tourne dans le sens horaire (4e substituant en arrière), S sinon. Pour une double liaison C=C, on compare les deux substituants de chaque carbone : E si les prioritaires sont de part et d'autre, Z sinon. **Stéréoisomères de configuration** : $2^n$ pour $n$ carbones asymétriques, sauf forme méso (symétrie interne). **IR** : C=O aldéhyde conjugué ≈ 1 660–1 705 cm⁻¹ (fort), C=C conjugué ≈ 1 620–1 650 cm⁻¹ (faible). **RMN ¹H** : CHO ≈ 9,1–10,3 ppm (singulet) ; C=C–H ≈ 4,6–7,0 ppm ; ³J trans = 12–18 Hz, ³J cis = 5–12 Hz.
+**Règles CIP** : on classe les quatre substituants d'un carbone asymétrique par numéro atomique décroissant du premier atome ; en cas d'égalité, on progresse vers l'extérieur (une double liaison compte double). Le descripteur est R si 1 → 2 → 3 tourne dans le sens horaire (4e substituant en arrière), S sinon. Pour une double liaison C=C, on compare les deux substituants de chaque carbone : E si les prioritaires sont de part et d'autre, Z sinon. **Stéréoisomères de configuration.** Compter deux possibilités par centre R/S et par double liaison présentant une isomérie E/Z. Vérifier leur indépendance et les éventuelles symétries. **IR** : C=O aldéhyde conjugué ≈ 1 660–1 705 cm⁻¹ (fort), C=C conjugué ≈ 1 620–1 650 cm⁻¹ (faible). **RMN ¹H** : CHO ≈ 9,1–10,3 ppm (singulet pour 7) ; C=C–H ≈ 4,6–7,0 ppm ; ³J trans = 12–18 Hz, ³J cis = 5–12 Hz.
 
 ## Partie I — L'épothilone A
 
@@ -28,10 +28,16 @@
 > Lire la structure de la figure 2 et repérer chaque groupe fonctionnel entouré : chercher les hétéroatomes (O, N, S) et les insaturations.
 
 > [!INDICATION]
-> Compter les occurrences : la molécule macrocyclique contient une lactone, une cétone, des alcools, un oxirane et une double liaison latérale (et un hétérocycle soufré/azoté).
+> Pour chaque groupe C=O, examiner les deux autres atomes liés à son carbone. Repérer aussi la taille du petit cycle oxygéné.
 
 #### Solution
-D'après la structure publiée de l'épothilone A (figure 2), les cinq familles fonctionnelles entourées sont : **ester** (lactone macrocyclique –C(=O)–O–), **cétone**, **alcool secondaire** (deux –OH), **époxyde** (oxirane) et **alcène** (double liaison C=C de la chaîne latérale) ; la molécule comporte en outre un hétérocycle **thiazole** (selon le cerclage exact de la figure 2 — image non OCRisée).
+Dans l'ordre des numéros de la figure 2, on reconnaît les familles suivantes.
+
+1. **Époxyde** (éther cyclique à trois atomes, entre C12 et C13).
+2. **Alcool secondaire** (–OH entouré en C7).
+3. **Cétone** (carbonyle en C5).
+4. **Ester** (lactone macrocyclique, C1 et O16).
+5. **Alcène** (double liaison C=C de la chaîne latérale).
 
 ### Q2
 > [!INDICATION]
@@ -41,24 +47,26 @@ D'après la structure publiée de l'épothilone A (figure 2), les cinq familles 
 > Pour départager C6 et C8, examiner ce qui est lié à chacun (C6 est du côté de la cétone C5=O ; une double liaison C=O compte (O,O,C)).
 
 #### Solution
-Priorités : $1 = \mathrm{OH}$ (O, Z = 8) ; entre C6 et C8, C6 est lié à C5 de la cétone (compté (O,O,C)) tandis que C8 est lié à (C,C,C) (deux CH₃ et C9), donc $2 = \mathrm{C6} \;>\; 3 = \mathrm{C8} \;>\; 4 = \mathrm{H}$. Avec H en arrière (figure 2), 1 → 2 → 3 tourne dans le sens trigonométrique :
+L'oxygène de –OH est prioritaire et H vient en dernier. En excluant C7, C6 et C8 sont chacun liés à deux carbones et un hydrogène. Pour départager ces deux branches, on compare C5, lié à (O, O, C) en comptant deux fois l'oxygène du carbonyle, à C9, lié à (C, H, H). Les deux méthyles sont équivalents à ce rang.
+
+$$\mathrm{OH} > \mathrm{C6} > \mathrm{C8} > \mathrm{H}$$
+
+Avec H en arrière (figure 2), la séquence 1 → 2 → 3 tourne dans le sens trigonométrique.
 
 $$\boxed{\text{descripteur du C7 : } S}$$
-
-(configuration publiée de l'épothilone A naturelle : 7S).
 
 > [!METHODE]
 > CIP : en cas d'égalité sur le premier atome, on « dédouble » les liaisons multiples et on compare les atomes suivants ; jamais de comparaison au-delà du premier point de différence.
 
 ### Q3
 > [!INDICATION]
-> Identifier d'abord quelle double liaison C=C de la molécule est concernée (macrocycle saturé, chaîne latérale insaturée).
+> Repérer les deux carbones de l'alcène latéral et rétablir l'hydrogène implicite.
 
 > [!INDICATION]
-> Sur chaque carbone de la double liaison, classer les deux substituants (thiazolyle vs CH₃ ; macrocycle vs CH₃) et regarder de quel côté sont les prioritaires.
+> Classer les substituants à chaque extrémité de la double liaison, puis comparer les positions des deux groupes prioritaires.
 
 #### Solution
-La double liaison C=C est celle de la chaîne latérale (vinyle–thiazole). CIP : d'un côté, le carbone du thiazole est prioritaire sur CH₃ (C lié à S et N) ; de l'autre, le carbone C3 du macrocycle est prioritaire sur CH₃. Les deux groupes prioritaires étant de part et d'autre :
+Sur le carbone supérieur de l'alcène latéral de la figure 2, le groupe thiazolyle est prioritaire sur H. Sur le carbone inférieur, C15, lié à (O, C, H), est prioritaire sur le méthyle, lié à (H, H, H). Les deux groupes prioritaires se trouvent de part et d'autre de la double liaison.
 
 $$\boxed{\text{descripteur : } E}$$
 
@@ -67,21 +75,21 @@ $$\boxed{\text{descripteur : } E}$$
 > Compter les carbones asymétriques sur la structure de la figure 2 (carbone tétraédrique avec 4 substituants distincts).
 
 > [!INDICATION]
-> Pour le nombre de stéréoisomères : chaque C* donne 2 configurations ; se demander si une forme méso existe (symétrie de la molécule).
+> En plus des centres asymétriques, chercher un autre élément stéréogène. Vérifier si une symétrie peut rendre deux configurations identiques.
 
 #### Solution
-**a.** L'épothilone A possède **7 atomes de carbone asymétriques** (structure publiée).
+**a.** Les **7 carbones asymétriques** sont C3, C6, C7, C8, C12, C13 et C15. C4 porte deux méthyles identiques.
 
-**b.** $$\boxed{2^{7} = 128 \text{ stéréoisomères de configuration}}$$
+**b.** Chacun de ces sept centres admet deux configurations. La double liaison latérale admet indépendamment les configurations E et Z. Aucune symétrie du squelette ne rend deux de ces combinaisons identiques. Il y a donc
 
-Justification : chaque C* est indépendamment R ou S ; la molécule n'ayant aucun élément de symétrie (chaîne latérale, méthyles), il n'y a pas de forme méso → les 128 configurations sont distinctes.
+$$\boxed{2^7 \times 2 = 256\ \text{stéréoisomères de configuration}}$$
 
 > [!PIEGE]
-> Ne pas compter la double liaison E/Z dans les $2^n$ (elle est fixée ici) et ne pas oublier de discuter l'existence d'une forme méso.
+> La figure montre un seul stéréoisomère. Pour les dénombrer tous, il faut aussi faire varier le descripteur attribué en Q3.
 
 #### Compléments de cours — stéréochimie et spectroscopies
 
-**Règles CIP.** Pour classer les substituants d'un carbone asymétrique, on compare les atomes directement liés par numéro atomique décroissant ; en cas d'égalité, on avance d'un rang (les liaisons multiples sont « dédoublées » : C=O équivaut à C lié à (O,O)). Le descripteur est **R** si, le 4e substituant placé en arrière, la séquence 1 → 2 → 3 tourne dans le sens horaire, **S** sinon (Q2). Pour une double liaison C=C, on applique CIP de chaque côté : **E** si les deux substituants prioritaires sont de part et d'autre, **Z** sinon (Q3). Le nombre de stéréoisomères de configuration vaut $2^n$ ($n$ = nombre de C*) **sauf forme méso** lorsqu'un élément de symétrie rend deux configurations identiques (Q4).
+**Règles CIP.** Pour classer les substituants d'un carbone asymétrique, on compare les atomes directement liés par numéro atomique décroissant ; en cas d'égalité, on avance d'un rang (les liaisons multiples sont « dédoublées » : C=O équivaut à C lié à (O,O)). Le descripteur est **R** si, le 4e substituant placé en arrière, la séquence 1 → 2 → 3 tourne dans le sens horaire, **S** sinon (Q2). Pour une double liaison C=C, on applique CIP de chaque côté : **E** si les deux substituants prioritaires sont de part et d'autre, **Z** sinon (Q3). Pour $n$ éléments stéréogènes indépendants à deux configurations chacun, on obtient $2^n$ possibilités avant prise en compte des symétries (Q4).
 
 **Spectroscopie IR (tables du sujet).** O–H alcool : 3 200 – 3 650 cm⁻¹ (large, intense) ; C=O aldéhyde : 1 720 – 1 740 cm⁻¹ ; C=O aldéhyde conjugué : 1 660 – 1 705 cm⁻¹ (intense) ; C=C alcène : 1 645 – 1 675 cm⁻¹ (faible) ; C=C conjugué : 1 620 – 1 650 cm⁻¹ (faible) (Q7).
 
@@ -89,7 +97,7 @@ Justification : chaque C* est indépendamment R ou S ; la molécule n'ayant aucu
 
 ## Partie II — Synthèse du fragment I
 
-**Rappel de cours** : réduction d'un ester par LiAlH₄ (excès) → alcool primaire ; oxydation ménagée d'un alcool primaire → aldéhyde (MnO₂, PCC, Swern, Dess-Martin) — l'aldéhyde peut être sur-oxydé en acide, d'où l'intérêt d'un oxydant « contrôlé ». Triphénylphosphine : nucléophile (doublet non liant sur P, VSEPR AX₃E₁, pyramide trigonale) qui attaque les halogénures (SN2) pour donner des sels de phosphonium [R–PPh₃]⁺X⁻. Organomagnésien allylique : attaque le carbonyle par son carbone γ, donnant un alcool homoallylique (vinyle terminal). Dérivatisation de Mosher : un alcool chiral + chlorure d'acyle chiral (MTPA-Cl) → esters diastéréoisomères, quantifiables en RMN.
+**Rappel de cours** : réduction d'un ester par LiAlH₄ (excès) → alcool primaire ; oxydation ménagée d'un alcool primaire → aldéhyde — l'aldéhyde peut être sur-oxydé en acide, d'où l'intérêt d'un oxydant « contrôlé ». Triphénylphosphine : nucléophile (doublet non liant sur P, VSEPR AX₃E₁, pyramide trigonale) qui attaque les halogénures (SN2) pour donner des sels de phosphonium [R–PPh₃]⁺X⁻. Organomagnésien allylique : apporte un groupe allyle sur le carbone du carbonyle, donnant un alcool homoallylique (vinyle terminal). Dérivatisation de Mosher : les deux énantiomères d'un alcool réagissent avec le même chlorure d'acyle chiral (MTPA-Cl) pour donner deux esters diastéréoisomères, quantifiables en RMN.
 
 ### Q5
 > [!INDICATION]
@@ -100,89 +108,105 @@ Réactif : **LiAlH₄** dans l'éther anhydre, puis hydrolyse → alcool primair
 
 ### Q6
 > [!INDICATION]
-> 2 → 3 est une oxydation d'alcool primaire. Pourquoi « contrôlée » : que se passerait-il avec un oxydant fort (acide carboxylique) ?
+> Comparer les niveaux d'oxydation successifs du carbone portant le groupe –OH dans 2. À quel stade faut-il arrêter la réaction ?
 
 #### Solution
-Il faut s'arrêter à l'**aldéhyde** : un oxydant fort ou en excès poursuivrait jusqu'à l'**acide carboxylique** (l'aldéhyde est plus oxordable que l'alcool). On choisit un oxydant doux et sélectif : **MnO₂** (CH₂OH hétéroarylique activé), PCC, Swern ou Dess-Martin.
+La transformation 2 → 3 est l'**oxydation d'un alcool primaire en aldéhyde**. Elle doit être **contrôlée** car l'aldéhyde 3 est lui-même oxydable. Une oxydation plus poussée donnerait l'**acide carboxylique** correspondant.
 
 ### Q7
 > [!INDICATION]
-> Utiliser la table IR fournie : chercher la plage du C=O d'aldéhyde conjugué (forte) et celle du C=C conjugué (faible).
+> Croiser les intensités avec les intervalles de la table IR. Tenir compte de la conjugaison avec le cycle.
 
 #### Solution
 - **1 675 cm⁻¹, forte** : $\nu(\mathrm{C{=}O})$ de l'aldéhyde conjugué au thiazole (1 660 – 1 705 cm⁻¹, intense) ;
-- **1 624 cm⁻¹, faible** : $\nu(\mathrm{C{=}C})/\nu(\mathrm{C{=}N})$ conjuguée du cycle thiazole (1 620 – 1 650 cm⁻¹, faible).
+- **1 624 cm⁻¹, faible** : $\nu(\mathrm{C{=}C})$ conjuguée du cycle thiazole (1 620 – 1 650 cm⁻¹, faible).
 
 ### Q8
 > [!INDICATION]
-> Quelle fonction de 4 réagit avec PPh₃ (Q10) ? En déduire la nature de 4 et utiliser les électronégativités de Pauling du tableau.
+> Repérer les liaisons polarisées de 4 à l'aide des électronégativités. Distinguer les sites susceptibles de subir une addition ou une substitution.
 
 #### Solution
-4 est un **halogénure** : le site électrophile est le **carbone porteur de X**, polarisé ($\chi(\mathrm{Cl}) = 3{,}16 > \chi(\mathrm{C}) = 2{,}55$), donc porteur d'un $\delta+$, site de la SN2 par PPh₃.
+Dans le 2-chloropropanal $\mathrm{CH_3{-}CH(Cl){-}CHO}$ (4), **deux carbones sont électrophiles**. Les électronégativités de O (3,44) et de Cl (3,16) dépassent celle de C (2,55). Le carbone du carbonyle et celui qui porte Cl portent donc chacun une charge partielle positive. C'est le second qui subit la substitution nucléophile du schéma 2.
 
 ### Q9
 > [!INDICATION]
-> Lewis : compter les électrons de valence de P (5) et écrire les trois liaisons P–C plus le doublet restant.
+> Combien d'électrons de valence reste-t-il sur P une fois les trois liaisons P–C formées ?
 
 > [!INDICATION]
-> VSEPR : compter les doublets autour de P (3 liants + 1 non liant) → type AX₃E₁.
+> Pour la géométrie VSEPR, distinguer la disposition de tous les doublets de celle des seuls atomes.
 
 #### Solution
-**a.** P central, trois liaisons σ P–C(Ph) et **un doublet non liant**, pas de charge formelle (octet). **b.** AX₃E₁ → **pyramide trigonale**, angles ≈ 109° (légèrement inférieurs). **c.** Nucléophile : doublet non liant disponible (HOMO haute), P peu électronégatif ($\chi = 2{,}19$) et polarisable → attaque les C δ+.
+**a.** En notant Ph un phényle, le schéma de Lewis s'écrit
+
+$$\mathrm{Ph{-}\overset{\cdot\,\cdot}{P}(Ph){-}Ph}$$
+
+Le phosphore central porte trois liaisons simples P–C et **un doublet non liant**. Son octet est complet et sa charge formelle est nulle.
+
+**b.** AX₃E₁ donne une **pyramide trigonale** (angles légèrement inférieurs à 109,5°).
+
+**c.** Le doublet non liant disponible sur P, peu électronégatif et polarisable, peut former une liaison avec un carbone électrophile. La phosphine est donc **nucléophile**.
 
 ### Q10
 > [!INDICATION]
 > PPh₃ attaque l'halogénure 4 par SN2 : quel groupe part, et quelle est la structure du sel obtenu ?
 
 #### Solution
-$$\boxed{[\mathrm{R{-}PPh_3}]^+\;\mathrm{X^-}}$$
+$$\boxed{\mathrm{[CH_3{-}CH(P^{+}Ph_3){-}CHO]\,Cl^-}}$$
 
-R = groupement de 4, X⁻ = halogénure déplacé.
+Le phosphore remplace Cl sur le carbone voisin du carbonyle. Il porte désormais quatre liaisons et une charge positive.
 
 ### Q11
 > [!INDICATION]
-> Les signaux RMN de Q13 (vinyle terminal) trahissent la nature de l'organomagnésien : lequel ? Écrire sa structure (halogénure d'allyle + Mg).
+> Comparer 7 et le fragment I du schéma 2. Quelle chaîne s'est ajoutée au carbone de l'aldéhyde ?
 
 #### Solution
 $$\boxed{\mathrm{CH_2{=}CH{-}CH_2{-}MgX}}$$
 
-(halogénure d'allylmagnésium, préparé dans l'éther anhydre).
+C'est un halogénure d'allylmagnésium, par exemple le bromure (X = Br). La chaîne –CH₂–CH=CH₂ correspond aux trois carbones supplémentaires du fragment I.
 
 ### Q12
 > [!INDICATION]
-> Mécanisme : quel carbone de l'allyl attaque le C δ+ de l'aldéhyde 7 ? Écrire l'alcoolate puis l'hydrolyse.
+> Repérer le pôle nucléophile de la liaison C–Mg, puis suivre le doublet π du carbonyle lors de l'addition. Quelle espèce est protonée à l'hydrolyse ?
 
 > [!INDICATION]
-> Le mélange est-il optiquement actif : quels réactifs (chiraux ou non) interviennent ?
+> Les deux faces du carbonyle sont-elles équivalentes dans les conditions du schéma 2 ?
 
 #### Solution
-Le carbone γ de l'allyle attaque le carbonyle de 7 → alcoolate → hydrolyse → **alcool homoallylique** (fragment I, porteur de –CH₂–CH=CH₂). 7 et 8 étant achiraux, le produit est un mélange **racémique** :
+**Mécanisme.** On écrit 7 sous la forme R–CHO. Dans le modèle de l'addition nucléophile 1,2, le doublet de la liaison C–Mg forme une liaison avec le carbone du carbonyle et le doublet π de C=O se reporte sur O. L'hydrolyse protone ensuite l'alcoolate.
 
-$$\boxed{\text{mélange non optiquement actif } (\alpha = 0)}$$
+$$\mathrm{R{-}CHO \xrightarrow{8} R{-}CH(O^-){-}CH_2{-}CH{=}CH_2 \xrightarrow{H_2O} R{-}CH(OH){-}CH_2{-}CH{=}CH_2}$$
+
+**Activité optique.** Les réactifs 7 et 8 et le milieu sont achiraux. Les deux faces du carbonyle plan sont donc attaquées avec la même probabilité. Les deux énantiomères de l'alcool homoallylique se forment en proportions égales et leurs rotations se compensent. Le mélange **racémique est optiquement inactif** ($\alpha = 0$).
 
 > [!PIEGE]
-> Ne pas croire que l'addition d'un allylmétal sur un aldéhyde donne un alcool « actif » : sans auxiliaire chiral, on obtient toujours le racémique.
+> La présence d'un centre asymétrique dans le produit ne suffit pas pour conclure à l'activité optique du mélange. Il faut connaître les proportions des énantiomères.
 
 ### Q13
 > [!INDICATION]
-> Attribuer le signal à 9,57 ppm avec la table RMN (CHO) ; les trois signaux apparus (multiplet + deux doublets J = 17,1 et 10,3 Hz) correspondent à quel groupe vinyle ?
+> Utiliser les déplacements chimiques puis distinguer les deux protons du méthylène terminal grâce aux constantes de couplage avec leur voisin vinylique.
 
 #### Solution
-- **9,57 ppm (s, 1H)** = proton **CHO** de 7 (9,1 – 10,3 ppm), qui disparaît ;
-- **5,58 – 5,79 ppm (m, 1H)** = CH= (4,6 – 7,0 ppm) ; **5,02 ppm (d, J = 17,1 Hz)** = =CH₂ **trans** (³J = 12 – 18 Hz) ; **4,97 ppm (d, J = 10,3 Hz)** = =CH₂ **cis** (³J = 5 – 12 Hz).
+On reprend les indices de la figure 3. La liaison entre le carbone portant $\mathrm{H^i}$ et celui portant $\mathrm{H^j}$ et $\mathrm{H^k}$ est la double liaison terminale des schémas 2 et 3, mal représentée sur la figure 3.
 
-L'apparition du vinyle terminal et la disparition de l'aldéhyde valident le suivi de l'avancement.
+- **9,57 ppm** correspond à $\mathrm{H^e}$ de l'aldéhyde 7 (9,1–10,3 ppm). Le carbone voisin ne porte aucun hydrogène, d'où le singulet.
+- **5,58–5,79 ppm** correspond à $\mathrm{H^i}$ du fragment I. Ce proton éthylénique est couplé aux deux protons du CH₂ terminal et à $\mathrm{H^g}$ et $\mathrm{H^h}$ du CH₂ voisin, d'où le multiplet.
+- **5,02 ppm** correspond à $\mathrm{H^j}$, **trans** à $\mathrm{H^i}$ (17,1 Hz dans l'intervalle 12–18 Hz).
+- **4,97 ppm** correspond à $\mathrm{H^k}$, **cis** à $\mathrm{H^i}$ (10,3 Hz dans l'intervalle 5–12 Hz).
+
+Les trois derniers signaux se situent dans la zone éthylénique (4,6–7,0 ppm). Le couplage géminé entre les deux protons terminaux est négligeable, d'où les deux doublets. Les deux énantiomères donnent les mêmes signaux dans le solvant achiral. Les intégrales du singulet de 7 et du multiplet du produit, correspondant chacune à un proton, permettent de suivre la conversion par le rapport $I_i/(I_i+I_{e,7})$.
 
 ### Q14
 > [!INDICATION]
-> 9 est le chlorure d'acide de Mosher (MTPA-Cl) : écrire l'addition nucléophile de l'alcool du fragment I sur le carbonyle, puis le départ de Cl⁻ (rôle de la pyridine).
+> Identifier l'oxygène du fragment I qui se lie au groupe acyle. Quels centres stéréogènes sont conservés et quel est le rôle de la pyridine ?
 
 #### Solution
-10a = **ester de Mosher** :
+On note Th le groupe 2-méthylthiazol-4-yle. L'**ester de Mosher 10a** a pour structure
 
-$$\boxed{\mathrm{R{-}O{-}CO{-}C(CF_3)(Ph)(OCH_3)}}$$
+$$\boxed{\mathrm{Th{-}CH{=}C(CH_3){-}CH[O{-}CO{-}C(OMe)(CF_3)Ph]{-}CH_2{-}CH{=}CH_2}}$$
 
-Mécanisme : addition de R–OH sur C=O de 9 (intermédiaire tétraédrique) → départ de Cl⁻ → ester ; la pyridine piège HCl.
+La double liaison conjuguée reste E. Les deux centres stéréogènes gardent les dispositions spatiales du schéma 3. Sur le fragment I, la liaison au carbone vinylique substitué reste en avant et H en arrière. Sur la partie issue de 9, OMe reste en avant et CF₃ en arrière.
+
+On écrit le fragment I R–OH et 9 A–COCl. Le doublet de l'oxygène alcoolique attaque le carbone du carbonyle dont le doublet π se reporte sur l'oxygène. On obtient l'intermédiaire tétraédrique $\mathrm{A{-}C(O^-)(Cl){-}O^+(H)R}$. Le carbonyle se reforme avec départ de Cl⁻. La pyridine déprotone l'ester protoné, ce qui donne 10a et du chlorure de pyridinium.
 
 ### Q15
 > [!INDICATION]
@@ -194,28 +218,28 @@ Mécanisme : addition de R–OH sur C=O de 9 (intermédiaire tétraédrique) →
 #### Solution
 $$\boxed{10a \text{ et } 10b \text{ : diastéréoisomères}}$$
 
-La réaction étant quantitative, les proportions de 10a/10b = celles des énantiomères du fragment I ; deux diastéréoisomères ont des spectres RMN ¹H distincts → l'intégration de leurs signaux donne le rapport.
+Seul le centre provenant de l'alcool est inversé, celui de 9 est commun aux deux esters. La réaction étant quantitative, les proportions de 10a et 10b sont celles des énantiomères de départ. Les deux diastéréoisomères peuvent donner des signaux RMN ¹H distincts. Il suffit de comparer les intégrales de deux signaux résolus représentant le même nombre de protons.
 
 ### Q16
 > [!INDICATION]
 > Le pouvoir rotatoire d'un mélange d'énantiomères est proportionnel à l'excès énantiomérique : calculer e.e. = 0,985 − 0,015, puis [α] du mélange (α = [α]·l·c) et diviser.
 
 #### Solution
-e.e. = 0,970. Avec $l = 1$ dm, $c = 1{,}0$ g·mL⁻¹ :
+L'excès énantiomérique vaut $0{,}985-0{,}015=0{,}970$. D'après la loi de Biot, les contributions des deux énantiomères sont de signes opposés et s'ajoutent. Le pouvoir rotatoire spécifique du mélange vaut donc 0,970 fois celui du fragment I pur. Avec $l = 1$ dm et $c = 1{,}0$ g·mL⁻¹, on obtient
 
-$$[\alpha]_{D}^{22}(\text{mélange}) = \frac{-20{,}2}{1\times 1{,}0} = -20{,}2\ \mathrm{\degree\cdot mL\cdot g^{-1}\cdot dm^{-1}}$$
+$$[\alpha]_{D}^{22}(\text{mélange}) = \frac{-20{,}2}{1\times 1{,}0} = -20{,}2\ {}^\circ\mathrm{\cdot mL\cdot g^{-1}\cdot dm^{-1}}$$
 
-$$\boxed{[\alpha]_{D}^{22}(\text{fragment I}) = \frac{-20{,}2}{0{,}970} \approx -20{,}8\ \mathrm{\degree\cdot mL\cdot g^{-1}\cdot dm^{-1}}}$$
+$$\boxed{[\alpha]_{D}^{22}(\text{fragment I}) = \frac{-20{,}2}{0{,}970} \approx -20{,}8\ {}^\circ\mathrm{\cdot mL\cdot g^{-1}\cdot dm^{-1}}}$$
 
 #### Compléments de cours — réductions, oxydations, réactifs organométalliques, Mosher
 
-**Réduction des esters.** LiAlH₄ (excès) réduit les esters jusqu'à l'alcool primaire (Q5) ; DIBAL-H à basse température peut s'arrêter à l'aldéhyde. **Oxydation ménagée des alcools.** MnO₂ (alcools benzyliques/hétéroaryliques), PCC, Swern, Dess-Martin s'arrêtent à l'aldéhyde ; les oxydants forts (Cr(VI) en excès, KMnO₄) mènent à l'acide carboxylique — d'où l'oxydation « contrôlée » de Q6.
+**Réduction des esters.** LiAlH₄ en excès réduit les esters jusqu'à l'alcool primaire après hydrolyse (Q5). **Oxydation ménagée des alcools.** Pour passer d'un alcool primaire à un aldéhyde, il faut éviter l'oxydation ultérieure de l'aldéhyde en acide carboxylique (Q6).
 
-**Sels de phosphonium et Wittig.** PPh₃ (nucléophile, AX₃E₁, pyramide trigonale) attaque un halogénure par SN2 → sel de phosphonium [R–PPh₃]⁺X⁻ (Q9–Q10) ; déprotoné par une base forte, il donne l'ylure de Wittig. **Organomagnésiens.** L'allylmagnésium attaque un aldéhyde par son carbone γ et fournit un alcool homoallylique (Q11–Q12) ; sans auxiliaire chiral, le produit est racémique (Q12). **Dérivatisation de Mosher.** Un alcool énantiomériquement enrichi + MTPA-Cl (chlorure d'acyle chiral, pyridine) → esters diastéréoisomères (Q14–Q15), quantifiables par intégration de leurs signaux RMN distincts. **Pouvoir rotatoire.** $\alpha = [\alpha]\,l\,c$ ; pour un mélange d'énantiomères, $\alpha$ est proportionnel à l'excès énantiomérique e.e. = |x₁ − x₂|, d'où $[\alpha]$ de l'énantiomère majoritaire = $[\alpha]_{mix}$/e.e. (Q16).
+**Sels de phosphonium et Wittig.** PPh₃ (nucléophile, AX₃E₁, pyramide trigonale) attaque un halogénure par SN2 → sel de phosphonium [R–PPh₃]⁺X⁻ (Q9–Q10) ; dans le schéma 2, le proton du carbone entre le phosphonium et le carbonyle est assez acide pour être arraché par Et₃N, ce qui donne l'ylure 6. **Organomagnésiens.** L'allylmagnésien s'additionne sur 7 et fournit après hydrolyse un alcool homoallylique, racémique dans ces conditions achirales (Q11–Q12). **Dérivatisation de Mosher.** Un alcool énantiomériquement enrichi + MTPA-Cl (chlorure d'acyle chiral, pyridine) → esters diastéréoisomères (Q14–Q15), quantifiables par intégration de leurs signaux RMN distincts. **Pouvoir rotatoire.** $\alpha = [\alpha]\,l\,c$ ; pour un mélange d'énantiomères, $\alpha$ est proportionnel à l'excès énantiomérique e.e. = |x₁ − x₂|, d'où $[\alpha]$ de l'énantiomère majoritaire = $[\alpha]_{\text{mélange}}$/e.e. (Q16).
 
 ## Partie III — Synthèse du fragment II
 
-**Rappel de cours** : chimiosélectivité — un réactif nucléophile attaque préférentiellement le carbonyle le plus électrophile (aldéhyde > cétone, à encombrement égal). Ozonolyse (O₃ puis Me₂S) = coupure oxydante de C=C en deux carbonyles. Protection d'un alcool par un éther de silyle (TBSCl/imidazole) pour le rendre inerte vis-à-vis des oxydants.
+**Rappel de cours** : chimiosélectivité — un réactif nucléophile attaque préférentiellement le carbonyle le plus électrophile (aldéhyde > cétone, à encombrement égal). Lors de la coupure oxydante du schéma 4, les deux carbones de l'alcène deviennent des carbones de groupes carbonyle.
 
 ### Q17
 > [!INDICATION]
@@ -226,57 +250,70 @@ L'**aldéhyde** est plus électrophile que la cétone (un seul alkyle donneur, m
 
 ### Q18
 > [!INDICATION]
-> Quel groupe de 12 risquerait d'être attaqué lors de l'ozonolyse 14 → 15 + 16 ? Que fait la silylation ?
+> Suivre le groupe –OH de 12 jusqu'au fragment II. Quelles transformations ultérieures pourraient le faire réagir ?
 
 #### Solution
-La silylation **protège l'alcool** de 12 (éther de silyle, ex. TBS) pour que l'ozonolyse ne touche que la double liaison : étape de **protection**.
+La silylation **protège l'alcool secondaire** de 12 sous forme d'éther de silyle (–O–SiMe₂tBu, noté –OTBS). On évite ainsi son oxydation lors des étapes suivantes et sa déprotonation par la base en Q28.
 
 ### Q19
 > [!INDICATION]
-> Écrire la demi-équation d'oxydation d'une double liaison en deux carbonyles (bilan en e⁻, H⁺, H₂O) ; identifier les deux produits (dont le terminal =CH₂).
+> Repérer où se retrouvent les deux carbones de la double liaison terminale de 14. Équilibrer la demi-équation avec H₂O, H⁺ et des électrons.
 
 #### Solution
-Ozonolyse de la C=C terminale : 15 (aldéhyde) + 16 (**formaldéhyde** HCHO). Demi-équation (chaque C de la double liaison est oxydé) :
+Dans le schéma 4, la rupture de la liaison entre les deux carbones de l'alcène terminal donne l'aldéhyde R–CHO (15) et le méthanal HCHO (16).
 
-$$\mathrm{R_2C{=}CR_2 + 2\,H_2O \rightarrow 2\,R_2C{=}O + 4\,H^+ + 4\,e^-}$$
+$$\mathrm{R{-}CH{=}CH_2 + 2\,H_2O \rightarrow R{-}CHO + HCHO + 4\,H^+ + 4\,e^-}$$
 
-d'où le qualificatif « coupure **oxydante** ».
+Chacun des deux carbones augmente son nombre d'oxydation de deux unités. La libération de quatre électrons justifie le terme **coupure oxydante**.
 
-#### Compléments de cours — chimiosélectivité, ozonolyse, protection
+#### Compléments de cours — chimiosélectivité, coupure oxydante, protection
 
-**Chimiosélectivité carbonyle.** Un nucléophile (organomagnésien, allylborane) attaque préférentiellement le carbonyle le plus électrophile : aldéhyde > cétone (un seul groupe alkyle donneur, encombrement moindre, δ+ plus fort) — d'où l'addition sélective sur l'aldéhyde du β-cétoaldéhyde (Q17). **Ozonolyse.** O₃ puis traitement réducteur (Me₂S) coupe la double liaison C=C en deux carbonyles ; chaque carbone de la double liaison est oxydé (perte de 4 e⁻ au total pour C=C + 2 H₂O → 2 C=O + 4 H⁺ + 4 e⁻), d'où la « coupure oxydante » (Q19). **Protection d'un alcool.** Éther de silyle (TBSCl/imidazole → Si–O) : inerte vis-à-vis des oxydants et des nucléophiles, clivé sélectivement par F⁻ (Q18).
+**Chimiosélectivité carbonyle.** Un nucléophile (organomagnésien, allylborane) attaque préférentiellement le carbonyle le plus électrophile : aldéhyde > cétone (un seul groupe alkyle donneur, encombrement moindre, δ+ plus fort) — d'où l'addition sélective sur l'aldéhyde du β-cétoaldéhyde (Q17). **Coupure oxydante.** La transformation de C=C en deux groupes carbonyle correspond à une perte totale de quatre électrons (Q19). **Protection d'un alcool.** L'éther de silyle protège l'alcool pendant les oxydations du schéma 4. On peut le cliver par les ions fluorure en présence d'eau (document 2).
 
 ## Partie IV — Synthèse du fragment III
 
-**Rappel de cours** : méthode de Corey–Enders — hydrazone chirale (SAMP) d'un carbonyle, déprotonation par LDA → azaénolate E, alkylation par R–X (SN2, face protégée par l'auxiliaire), ozonolyse régénérant le carbonyle. Réduction d'une cétone par NaBH₄ (H⁻ attaque le C δ+, protonation par MeOH). CCM : SiO₂ polaire, l'alcool est plus retenu que la cétone (liaisons H). Protections orthogonales : éther de benzyle (coupé par H₂/métal) et éther de silyle (coupé par F⁻/H₂O).
+**Rappel de cours** : méthode de Corey–Enders — hydrazone chirale (SAMP) d'un carbonyle, déprotonation par LDA, alkylation de l'azaénolate E puis ozonolyse régénérant le carbonyle. NaBH₄ réduit un aldéhyde en alcool primaire. En CCM sur silice, l'alcool est plus retenu que l'aldéhyde (liaisons hydrogène). Protections orthogonales : éther de benzyle (coupé par H₂/métal) et éther de silyle (coupé par F⁻/H₂O).
 
 ### Q20
 > [!INDICATION]
-> Lire le document 1 : quelles sont les quatre étapes de la séquence SAMP (condensation, déprotonation, piégeage, ozonolyse) ? Quels composés de la figure 4 jouent quel rôle (carbonyle de départ, SAMP, électrophile) ?
+> Distinguer, au carbone α de 17, le groupe déjà présent dans l'aldéhyde et celui qu'apporte l'électrophile. Dans le document 1, lequel des deux groupes $\mathrm{R^1}$ et $\mathrm{R^3}$ pointe vers l'observateur ?
 
 #### Solution
-Séquence : (1) condensation du carbonyle de départ (parmi A–E) avec la (2S)-SAMP → hydrazone chirale ; (2) LDA → azaénolate de configuration **E** ; (3) piégeage par R₃X (SN2 sur la face opposée à SAMP) → hydrazone α-alkylée ; (4) ozonolyse → carbonyle régénéré + SAMP libérée → **17** énantiomériquement enrichi. (Rôles exacts de A–E : figure 4, image non OCRisée.)
+Il faut associer **A, E et C**. On note Bn le benzyle et R le groupe $\mathrm{{-}(CH_2)_4{-}OBn}$. On écrit la SAMP **E** sous la forme $\mathrm{H_2N{-}N^*}$, où $\mathrm{N^*}$ représente l'azote du cycle avec le reste de l'auxiliaire chiral.
+
+1. À 60 °C, le propanal **A** se condense avec **E** en éliminant de l'eau. L'hydrazone est $\mathrm{CH_3{-}CH_2{-}CH{=}N{-}N^*}$.
+2. Le diisopropylamidure de lithium (LDA) arrache un proton en α dans le THF à 0 °C. On obtient l'azaénolate $(E)\text{-}\mathrm{CH_3{-}CH{=}CH{-}N^-{-}N^*}$ associé à Li⁺.
+3. Entre −100 et 0 °C, le carbone α de l'azaénolate attaque le carbone lié à l'iode dans **C** (I–R) par substitution nucléophile. On obtient l'hydrazone alkylée $\mathrm{CH_3{-}CH(R){-}CH{=}N{-}N^*}$.
+4. L'ozonolyse (O₃ dans CH₂Cl₂ à −78 °C) régénère la SAMP et l'aldéhyde **17**, $\mathrm{OHC{-}CH(CH_3){-}(CH_2)_4{-}OBn}$.
+
+Dans le document 1, on a $\mathrm{R^2=H}$, $\mathrm{R^1=Me}$ et $\mathrm{R^3=R}$. Dans les deux hydrazones, la chaîne carbonée et l'auxiliaire sont de part et d'autre de la liaison C=N. Sur le dessin de l'hydrazone alkylée, la chaîne R vient vers l'observateur. En tournant autour de la liaison entre le carbone α et le carbone du groupe CHO, on place R dans le plan à droite et Me en arrière, comme sur le schéma 5. Le choix B et D intervertirait les rôles de Me et R et donnerait la configuration opposée.
 
 ### Q21
 > [!INDICATION]
-> NaBH₄ fournit des hydrures H⁻ : écrire l'attaque sur le C δ+ de la cétone, l'alcoolate, puis la protonation par MeOH. Quelle face est attaquée (stéréosélectivité) ?
+> Suivre le doublet de la liaison B–H puis celui de la liaison π du carbonyle. Combien d'hydrogènes le carbone réduit porte-t-il dans 18 ?
 
 #### Solution
-H⁻ de BH₄⁻ attaque le carbone de la cétone → alcoolate tétraédrique → protonation par MeOH → **alcool 18**. Attaque par la face la moins encombrée → diastéréoisomère majoritaire.
+Dans le modèle du transfert d'hydrure, le doublet d'une liaison B–H de BH₄⁻ forme une liaison C–H avec le carbone de l'**aldéhyde** 17. Le doublet π du carbonyle se reporte sur O. L'alcoolate capte ensuite un proton du méthanol.
+
+$$\mathrm{R'{-}CHO \xrightarrow{BH_4^-} R'{-}CH_2O^- \xrightarrow{MeOH} R'{-}CH_2OH}$$
+
+On obtient l'**alcool primaire 18**. Le carbone réduit porte deux H, donc aucun centre asymétrique n'est créé. La configuration du carbone voisin est conservée.
 
 ### Q22
 > [!INDICATION]
-> Comparer la polarité de 17 (cétone) et de 18 (alcool) : qui forme des liaisons H avec la silice ? Où est chaque tache (haut/bas) ? Pourquoi les voit-on en UV 254 nm ?
+> Repérer la hauteur du témoin pur, puis comparer la rétention de l'aldéhyde et de l'alcool sur la silice polaire.
 
 #### Solution
-Tache **haute** (Rf élevé) = **17** (moins polaire) ; tache **basse** = **18** (alcool, liaisons H avec SiO₂, plus retenu dans hexane/Et₂O 3:2). Révélation UV 254 nm : indicateur fluorescent, les taches apparaissent sombres (quenching). Au cours du temps, 17 diminue et 18 augmente.
+La **tache haute** ($R_f \approx 0{,}55$) correspond à l'aldéhyde **17**, seul composé du dépôt 1. La **tache basse** ($R_f \approx 0{,}24$) correspond à l'alcool **18**. Son groupe –OH forme des liaisons hydrogène avec la silice polaire, qui le retient davantage dans l'éluant hexane/éther (3:2).
+
+Le dépôt 2 superpose le témoin 17 et le prélèvement. La tache haute y reste donc visible à tous les instants. Dans le dépôt 3, qui ne contient que le prélèvement, la tache haute s'atténue tandis que la tache basse s'intensifie.
 
 ### Q23
 > [!INDICATION]
-> La réaction est totale quand la tache de 17 a disparu : lire ce moment sur les plaques de la figure 5.
+> Comparer le dépôt 3 aux quatre instants. À partir de quand n'observe-t-on plus d'évolution notable ?
 
 #### Solution
-D'après la figure 5 (lecture graphique, image), la tache de 17 disparaît à **t ≈ 20 min** (entre 15 et 20 min) → transformation considérée comme totale en environ **20 min**.
+À 10 min, la tache de 17 est encore nette dans le dépôt 3. À 15 min, il n'en reste qu'un point infime, identique à celui observé à 20 min (figure 5). La transformation peut donc être considérée comme **pratiquement totale dès 15 min**, dans la limite de détection de la CCM.
 
 ### Q24
 > [!INDICATION]
@@ -287,131 +324,173 @@ Ordre : **d'abord silylation** de l'OH libre de 18 (TBSCl/imidazole), **puis dé
 
 #### Compléments de cours — Corey–Enders, réduction, CCM, protections orthogonales
 
-**Hydrazones chirales de Corey–Enders (document 1).** Condensation carbonyle + (S)-SAMP → hydrazone chirale ; LDA → azaénolate de configuration E ; alkylation par R–X (SN2 sur la face opposée à l'auxiliaire) ; ozonolyse régénérant le carbonyle et la SAMP : introduction stéréosélective d'un substituant en α d'un carbonyle (Q20). **Réduction par NaBH₄.** H⁻ attaque le C δ+ de la cétone, l'alcoolate est protoné par le solvant (MeOH) ; attaque par la face la moins encombrée (Q21). **CCM.** Phase stationnaire polaire (SiO₂) ; l'alcool, qui forme des liaisons H avec les silanols, est plus retenu (Rf plus faible) que la cétone ; éluant hexane/Et₂O ; révélation UV 254 nm par quenching de l'indicateur fluorescent (Q22–Q23). **Protections orthogonales (document 2).** Éther de benzyle : coupé par H₂/métal de transition ; éther de silyle : coupé par F⁻/H₂O. Chaque déprotection laisse l'autre intacte — mais l'ordre compte pour la sélectivité (Q24 : silyler d'abord l'OH libre, puis débenzyler).
-
-## Partie V — Accès à l'épothilone A
-
-**Rappel de cours** : LDA (pKa ≈ 36) déprotonne quantitativement les alcools (pKa ≈ 16–18) puis les C–H α des carbonyles (pKa ≈ 22–25) : compter les équivalents. Aldolisation : l'énolate attaque l'aldéhyde (C δ+) → β-hydroxy-carbonyle. Cyclisations intramoléculaires : haute dilution. Déprotection des éthers de silyle par les ions fluorure (TBAF).
+**Hydrazones chirales de Corey–Enders (document 1).** L'auxiliaire chiral contrôle la face de l'azaénolate qui réagit. Il faut choisir l'électrophile en tenant compte de la configuration visée (Q20). **Réduction par NaBH₄.** La réduction de –CHO en –CH₂OH conserve le centre asymétrique voisin (Q21). **CCM.** Sur silice, l'alcool migre moins que l'aldéhyde. Les deux composés portent le même groupe benzyle et absorbent à 254 nm. Les taches apparaissent sombres sur le fond fluorescent (Q22–Q23). **Protections orthogonales (document 2).** Éther de benzyle : coupé par H₂/métal de transition. Éther de silyle : coupé par F⁻/H₂O. Chaque déprotection laisse l'autre intacte, mais l'ordre compte pour la sélectivité (Q24).
 
 ### Q25
 > [!INDICATION]
-> Sur le schéma 6, [22] est l'intermédiaire entre l'acide 20 et le greffage : quelle activation de l'acide carboxylique produit un dégagement gazeux ?
+> Repérer les deux fonctions identiques de 21. Comparer les pKa des couples ROH/RO⁻ et H₂/H⁻ et tenir compte de la quantité de NaH.
 
 #### Solution
-[22] = **dérivé activé de l'acide 20** (chlorure d'acyle ou acylimidazole selon l'activateur, ex. SOCl₂ ou CDI) permettant le greffage sur le linker de la résine ; le **gaz** libéré (lu sur le schéma 6, image non OCRisée) est classiquement **CO₂** lors de l'activation par le CDI. Méthode : identifier la fonction transformée et le gaz associé.
+Le butane-1,4-diol 21 est symétrique. Avec un équivalent de NaH, l'ion hydrure prélève le proton de l'un des deux groupes –OH. L'acide formé, H₂ (pKa 35), est beaucoup plus faible que l'alcool (pKa 16 à 18).
+
+$$\mathrm{HO{-}(CH_2)_4{-}OH + NaH \longrightarrow HO{-}(CH_2)_4{-}O^-\,Na^+ + H_2(g)}$$
+
+**[22]** est le **monoalcoolate de sodium** et le gaz dégagé est le **dihydrogène**.
 
 ### Q26
 > [!INDICATION]
-> 23 est le fragment fixé sur la résine : par quelle attaque nucléophile le linker (alcool) se lie-t-il à [22] ? Quel est le rôle exact de la résine (inertie chimique) ?
+> Repérer le carbone lié au chlore sur le support et le doublet nucléophile de [22]. S'inspirer de la formation d'un éther de benzyle dans le document 2.
 
 #### Solution
-23 = fragment III **greffé sur la résine** par une liaison ester (attaque du linker alcool sur le carbone activé de [22], départ du groupe partant). La résine de polystyrène réticulé est **chimiquement inerte** : support solide uniquement (lavages/filtrations faciles).
+On note P le support de polystyrène. Le doublet de l'oxygène chargé négativement de [22] attaque le carbone du groupe P–CH₂–Cl, à l'opposé du chlore. Simultanément, le doublet de la liaison C–Cl part sur Cl. Cette **substitution nucléophile bimoléculaire** forme un éther.
+
+$$\mathrm{P{-}CH_2Cl + {}^-O{-}(CH_2)_4{-}OH \longrightarrow P{-}CH_2{-}O{-}(CH_2)_4{-}OH + Cl^-}$$
+
+Après hydrolyse, **23** porte un groupe –OH libre à l'extrémité de la chaîne. La résine reste intacte.
 
 ### Q27
 > [!INDICATION]
-> 23 → 24 libère le fragment de la résine : quel type de clivage (hydrolyse de l'ester linker, F⁻ si linker silylé) ? Pourquoi travailler sur support solide ?
+> Comparer les groupes partants HO⁻ et tosylate. Sur quel atome l'ion iodure peut-il ensuite attaquer ?
 
 #### Solution
-Clivage de la liaison linker (hydrolyse/méthanolyse de l'ester, ou F⁻ si linker silylé) → **fragment III 24**. Intérêt du support solide : après chaque étape, lavages éliminant excès de réactifs et sous-produits sans perte de produit (fixé sur la résine), puis clivage final.
+Le départ de HO⁻, base forte, est défavorable. TsCl transforme l'alcool de 23 en **tosylate** $\mathrm{P{-}CH_2{-}O{-}(CH_2)_4{-}OTs}$. La triéthylamine capte le proton libéré. L'ion tosylate est un bon groupe partant car sa charge est délocalisée sur les oxygènes.
+
+L'ion iodure de NaI attaque alors le carbone primaire portant –OTs par un mécanisme $\mathrm{S_N2}$. On obtient **24**, $\mathrm{P{-}CH_2{-}O{-}(CH_2)_4{-}I}$, toujours fixé à la résine.
+
+## Partie V — Accès à l'épothilone A
+
+**Rappel de cours.** Avant une aldolisation, repérer les sites susceptibles de réagir avec la base. Pour la suite, comparer les groupes caractéristiques présents de part et d'autre de chaque flèche et suivre l'origine des atomes de la nouvelle liaison.
 
 ### Q28
 > [!INDICATION]
-> Compter les protons acides de 24 : l'alcool (pKa ≈ 16–18) et le C–H α du carbonyle (pKa ≈ 22–25) sont tous deux déprotonés par LDA (pKa ≈ 36). Combien d'équivalents au total ?
+> Identifier le fragment traité par le LDA. Quel proton est le plus acide ? Lequel des deux carbones en α de la cétone porte des hydrogènes ?
 
 #### Solution
-[25] = **dianion** (alcoolate + énolate) de 24. **2 équivalents de LDA** : 1 pour l'OH (acide-base totale, pKa 16–18 ≪ 36), 1 pour le C–H α (pKa ≈ 22–25) → énolate.
+Le **fragment II** contient un acide carboxylique (pKa de 3 à 5) et une cétone. Le premier équivalent de LDA forme le carboxylate. Le second arrache un proton du CH₂ du groupe éthyle, en α de la cétone (pKa voisin de 22). De l'autre côté, le carbone quaternaire ne porte aucun H. Ces deux déprotonations sont favorables car le pKa de l'acide conjugué du LDA, la diisopropylamine, vaut 36.
+
+L'énolate **[25]** est donc un dianion associé à deux ions lithium. La configuration du carbone portant –OTBS est conservée.
+
+$$\boxed{\mathrm{CH_3{-}CH{=}C(O^-){-}C(CH_3)_2{-}CH(OTBS){-}CH_2{-}CO_2^-}\quad+\quad 2\,\mathrm{Li^+}}$$
 
 ### Q29
 > [!INDICATION]
-> [25] + aldéhyde (fragment II, 15) : quel carbone de l'énolate attaque quel carbone de l'aldéhyde ? Écrire l'alcoolate puis la protonation.
+> Écrire la forme mésomère carbonée de l'énolate [25]. Repérer l'électrophile du fragment III et les deux sites à protoner lors de l'hydrolyse acide.
 
 #### Solution
-**Aldolisation** : le C α de l'énolate [25] attaque le C δ+ de l'aldéhyde 15 → alcoolate → protonation (NH₄Cl) → **β-hydroxy-carbonyle 26**.
+On écrit le fragment III R–CHO et on note A le groupe $\mathrm{{-}C(CH_3)_2{-}CH(OTBS){-}CH_2{-}CO_2^-}$. La forme mésomère $\mathrm{CH_3{-}CH^-{-}C({=}O){-}A}$ de [25] fait apparaître le carbone nucléophile.
+
+Lors de l'**aldolisation croisée**, son doublet attaque le carbone du groupe –CHO du fragment III. Le doublet π de C=O se déplace sur O. On obtient l'alcoolate $\mathrm{R{-}CH(O^-){-}CH(CH_3){-}C({=}O){-}A}$. L'hydrolyse acide protone l'alcoolate et le carboxylate, donnant la β-hydroxycétone **26**.
+
+$$\mathrm{R{-}CH(OH){-}CH(CH_3){-}C({=}O){-}C(CH_3)_2{-}CH(OTBS){-}CH_2{-}CO_2H}$$
 
 ### Q30
 > [!INDICATION]
-> Pour 26 → 27 : l'OH encombré de 26 ne réagit pas ; quel nucléophile interne attaque quelle fonction (ester/acide activé) pour cycliser ?
+> Retrouver dans 27 les deux partenaires de la nouvelle liaison C–O. D'où vient l'oxygène lié au carbone du fragment I ?
 
 > [!INDICATION]
-> Pour améliorer le rendement d'une cyclisation : quelle condition opératoire favorise l'intramoléculaire devant l'intermoléculaire ?
+> Écrire le quotient de réaction de l'estérification. Sur quelles quantités peut-on agir pour déplacer l'équilibre ?
 
 #### Solution
-**a.** Cyclisation intramoléculaire (macrocyclisation) : attaque du nucléophile interne (alcoolate de l'OH libre) sur la fonction activée de l'autre extrémité → **27** (schéma 7, image). **b.** **Haute dilution** + ajout lent du réactif, température modérée → rendement amélioré.
+**a.** Le groupe carboxyle de 26 (R–COOH) réagit avec le groupe alcool du **fragment I** (R′–OH). L'alcool encombré de 26 reste intact. On peut proposer une **estérification intermoléculaire** sous catalyse acide douce, compatible avec l'éther de silyle.
+
+1. La protonation de l'oxygène du carbonyle rend son carbone plus électrophile.
+2. L'oxygène de R′–OH attaque ce carbone et les électrons π se reportent sur O. L'intermédiaire est $\mathrm{R{-}C(OH)_2{-}O^+(H)R'}$.
+3. Des transferts de proton donnent $\mathrm{R{-}C(OH)(OH_2^+){-}OR'}$. Le carbonyle se reforme avec départ d'eau.
+4. La déprotonation de l'ester protoné régénère le catalyseur et donne **27**, $\mathrm{R{-}C({=}O){-}OR'}$.
+
+**b.** Cette estérification est réversible. Un **excès de fragment I** ou l'**élimination de l'eau** au fur et à mesure de sa formation, par exemple sur tamis moléculaire, déplace l'équilibre vers 27.
 
 ### Q31
 > [!INDICATION]
-> Dernière étape 28 → épothilone A : quelle protection reste-t-il à cliver sur 28 (éthers de silyle des étapes précédentes) ? Quel réactif classique coupe les Si–O ?
+> Comparer C12 et C13 dans les deux structures du schéma 8. Quel type de réactif transfère un atome d'oxygène à un alcène ?
 
 #### Solution
-Réactif : une source d'**ions fluorure**, **TBAF** (ou HF·pyridine), qui clive les éthers de silyle sans toucher le reste de la molécule → épothilone A. (Si le schéma 8 correspond à l'époxydation de la C=C, le réactif est un peroxyde DMDO/mCPBA — lecture du schéma 8, image non OCRisée.)
+On peut utiliser un **peroxyacide**, par exemple l'**acide méta-chloroperbenzoïque** (mCPBA). La transformation recherchée est l'**époxydation de la liaison C12=C13** du macrocycle de 28. Le peroxyacide transfère un atome d'oxygène à l'alcène pour former le cycle à trois atomes. La double liaison latérale conjuguée au thiazole doit être préservée.
 
 > [!METHODE]
-> Déprotection finale d'une synthèse : repérer les groupes protecteurs introduits (ici éthers de silyle) et choisir le réactif sélectif (F⁻ pour Si–O).
+> Pour identifier une transformation sur un polyène, comparer chaque double liaison du substrat à la liaison correspondante du produit.
 
-#### Compléments de cours — LDA, aldolisation, cyclisation, synthèse sur support solide
+#### Compléments de cours — synthèse sur résine, aldolisation, estérification et époxydation
 
-**Acidité et LDA.** LDA (diisopropylamidure de lithium, pKa ≈ 36) déprotonne quantitativement les alcools (pKa ≈ 16–18) et les C–H en α des carbonyles (pKa ≈ 22–25) : pour un hydroxy-carbonyle, il faut **2 équivalents** (alcoolate + énolate) (Q28). **Aldolisation.** L'énolate attaque l'aldéhyde (C δ+) → alcoolate → β-hydroxy-carbonyle après protonation (Q29). **Cyclisation intramoléculaire.** Favorisée par la **haute dilution** et l'ajout lent (l'intramoléculaire l'emporte sur l'intermoléculaire) (Q30). **Support solide.** Greffage du substrat sur une résine chimiquement inerte (polystyrène réticulé) : lavages faciles des excès de réactifs, puis clivage final du linker (Q25–Q27). **Déprotection finale.** Les éthers de silyle sont clivés par les ions fluorure (TBAF) (Q31).
+**Support solide.** La formation d'un éther fixe le diol à la résine par une extrémité. L'autre reste accessible pour la suite (Q25–Q27). **Acidité et LDA.** Le premier équivalent neutralise l'acide carboxylique. Le second permet l'énolisation de la cétone (Q28). **Aldolisation.** Le carbone nucléophile de l'énolate réagit avec le carbone de l'aldéhyde du fragment III (Q29). **Estérification.** Le catalyseur accélère la réaction sans changer sa constante d'équilibre. Retirer l'eau favorise la formation de l'ester (Q30). **Époxydation.** Un peroxyacide transforme une double liaison en cycle oxygéné à trois atomes (Q31).
 
 ## Problème 2 — Le cyanure de potassium
 
-### Rappel de cours — cristallographie, solutions, thermochimie (Partie I)
+#### Rappel de cours — cristallographie, solutions, thermochimie (Partie I)
 
-**Maille CFC (type NaCl)** : motif aux nœuds d'un réseau CFC + cations dans tous les sites octaédriques (centre + milieux d'arêtes) ; Z = 4. **Produit de solubilité** : $K_s = s^2$ pour un sel 1:1. **Tampon** : couple acide/base conjugué, pH = pKa + log([A⁻]/[HA]), capacité maximale à pH = pKa. **Diagramme E–pH** : à la frontière entre deux espèces dissoutes, leurs concentrations sont égales ; droite de Nernst $E = E^{\circ} + \frac{0{,}06}{n}\log(\dots)$. **Cinétique** : loi de vitesse $v = k[C]^a$, lois intégrées (ordre 1 : $\ln C = \ln C_0 - kt$), Arrhenius $\ln k = \ln A - E_a/(RT)$.
+**Maille CFC (type NaCl)** : anions aux nœuds d'un réseau CFC + cations dans tous les sites octaédriques (centre + milieux d'arêtes) ; Z = 4. **Produit de solubilité** : $K_s = (s/c^\circ)^2$ pour un sel 1:1 dans le modèle idéal sans réaction secondaire ni ion commun. **Tampon** : couple acide/base conjugué, pH = pKa + log([A⁻]/[HA]), capacité maximale à pH = pKa. **Diagramme E–pH** : à la frontière entre deux espèces dissoutes, leurs concentrations sont égales ; droite de Nernst $E = E^{\circ} + \frac{0{,}06}{n}\log(\dots)$. **Cinétique** : loi de vitesse $v = kC^a$, lois intégrées (ordre 1 : $\ln C = \ln C_0 - kt$), Arrhenius $\ln k = \ln A - E_a/(RT)$.
 
 ## Partie I — Structure et synthèse du cyanure de potassium
 
 ### Q32
 > [!INDICATION]
-> Placer CN– aux nœuds du CFC (sommets + faces) et K+ dans tous les sites octaédriques (centre + milieux d'arêtes) ; compter les entités par maille (8×1/8, 6×1/2, 12×1/4, 1).
+> Représenter les trois plans parallèles à une face aux cotes 0, 1/2 et 1 en unités du paramètre de maille. Quelle fraction de chaque ion appartient à la maille ?
 
 #### Solution
+**Maille de type NaCl.** Coupes parallèles à une face, en coordonnées réduites. La ligne et la colonne centrales correspondent à la coordonnée 1/2.
+
 ```text
-- CN– aux 8 sommets et au centre des 6 faces  →  8×1/8 + 6×1/2 = 4 CN– par maille
-- K+ au centre du cube et au milieu des 12 arêtes (sites octaédriques)  →  1 + 12×1/4 = 4 K+
+   z = 0          z = 1/2          z = 1
+  A──B──A         B──A──B         A──B──A
+  │  │  │         │  │  │         │  │  │
+  B──A──B         A──B──A         B──A──B
+  │  │  │         │  │  │         │  │  │
+  A──B──A         B──A──B         A──B──A
+
+  A = CN⁻         B = K⁺
 ```
+
+- Les ions CN⁻ occupent les huit sommets et les six centres des faces, soit $8\times 1/8+6\times 1/2=4$ anions par maille.
+- Les ions K⁺ occupent les douze milieux des arêtes et le centre du cube, soit $12\times 1/4+1=4$ cations par maille.
 
 La maille contient 4 motifs : stœchiométrie **KCN** (Z = 4).
 
 ### Q33
 > [!INDICATION]
-> Écrire KCN(s) ⇌ K⁺ + CN⁻, $K_s = s^2$ avec $K_s = 10^{-pK_s}$ (pKs négatif !). Commenter l'ordre de grandeur.
+> Écrire l'équilibre de dissolution et exprimer le produit de solubilité en fonction de la solubilité molaire. Vérifier le signe de pKs.
 
 > [!INDICATION]
 > Pour b : CN⁻ est la base conjuguée de HCN (pKa ≈ 9,2) ; écrire CN⁻ + H₂O ⇌ HCN + HO⁻ et conclure sur le déplacement de l'équilibre de dissolution.
 
 #### Solution
-**a.** $K_s = 10^{2{,}08} \approx 1{,}2\times10^{2}$ ; $s = \sqrt{K_s} = 10^{1{,}04}$ :
+**a.** KCN(s) ⇌ K⁺(aq) + CN⁻(aq). En négligeant la basicité de CN⁻, les deux concentrations valent $s$. Dans le modèle idéal, $K_s=(s/c^\circ)^2$ avec $c^\circ=1\ \mathrm{mol\cdot L^{-1}}$.
 
-$$\boxed{s \approx 11\ \mathrm{mol\cdot L^{-1}}}$$
+$$K_s=10^{-pK_s}=10^{2{,}08}$$
 
-(K_s ≫ 1 : KCN est **très soluble**, ≈ 715 g·L⁻¹.) **b.** La basicité de CN⁻ consomme des ions CN⁻ (formation de HCN) → l'équilibre de dissolution est déplacé dans le sens direct → **solubilité réelle supérieure** à 11 mol·L⁻¹.
+$$\boxed{s=c^\circ\sqrt{K_s}\approx 11\ \mathrm{mol\cdot L^{-1}}}$$
+
+Cela correspond à environ 714 g·L⁻¹. KCN est **très soluble**, comme l'indique l'énoncé. À cette concentration, l'assimilation des activités aux concentrations réduites est une approximation grossière.
+
+**b.** La réaction CN⁻ + H₂O ⇌ HCN + HO⁻ diminue la concentration en CN⁻ libre à quantité dissoute donnée. Pour rétablir le produit de solubilité, davantage de solide se dissout. **La basicité augmente donc la solubilité** à modèle d'activités inchangé.
 
 ### Q34
 > [!INDICATION]
 > Distinguer O.M. σ (densité sur l'axe C–N) et π (plan nodal contenant l'axe) ; liant = pas de nœud entre C et N, antiliant = nœud entre C et N. Relier chaque surface de la figure 7 aux niveaux ϕ1–ϕ8 de la figure 6.
 
 #### Solution
-| Surface (fig. 7) | Niveau (fig. 6) | Type | Caractère |
-|---|---|---|---|
-| a | ϕ1 | σ (2s) | liant |
-| b | ϕ3 | π | liant |
-| c | ϕ4 | π | liant |
-| d | ϕ6 | π* | antiliant |
-| e | ϕ7 | π* | antiliant |
-| f | ϕ8 | σ* (2pz) | antiliant |
+Les orbitales σ ont une symétrie de révolution autour de C–N (axe z). Les orbitales π ont un plan nodal contenant cet axe. Un nœud supplémentaire entre les noyaux caractérise les combinaisons antiliantes. Les surfaces a et f font apparaître les lobes suivant x. Dans d et b, les lobes suivant y se superposent partiellement en projection.
 
-(ϕ2 = σ*2s antiliant et ϕ5 = σ2p liant sont déjà légendées sur la figure 7 ; appariement lettres/surfaces lu sur la figure — images non OCRisées.)
+| Surface (figure 7) | Niveau (figure 6) | Type | Caractère |
+|---|---|---|---|
+| a | $\phi_6$ | $\pi_x^*$ | antiliant |
+| b | $\phi_4$ | $\pi_y$ | liant |
+| c | $\phi_1$ | $\sigma$ | liant |
+| d | $\phi_7$ | $\pi_y^*$ | antiliant |
+| e | $\phi_8$ | $\sigma^*$ | antiliant |
+| f | $\phi_3$ | $\pi_x$ | liant |
+
+La surface c entoure les deux noyaux sans nœud intermédiaire. Dans e, les lobes axiaux qui se font face sont de signes opposés. Les niveaux $\phi_3,\phi_4$ d'une part, $\phi_6,\phi_7$ d'autre part, sont dégénérés. La numérotation peut être permutée au sein de chaque paire.
 
 ### Q35
 > [!INDICATION]
-> Compter les électrons de valence de CN⁻ (C 4e⁻ + N 5e⁻ + 1e⁻ de la charge) et remplir les niveaux de la figure 6 dans l'ordre croissant.
+> Retrouver les configurations électroniques de valence des deux atomes. Tenir compte de la charge de l'ion avant de remplir les niveaux de la figure 6.
 
 #### Solution
-10 électrons de valence :
+Le carbone apporte 4 électrons de valence, l'azote 5 et la charge négative 1, soit 10 au total. Par ordre d'énergie croissante, on place deux électrons de spins opposés dans chacune des cinq orbitales les plus basses de la figure 6.
 
 $$(\phi_1)^2\,(\phi_2)^2\,(\phi_3)^2\,(\phi_4)^2\,(\phi_5)^2$$
 
-8 électrons liants, 2 antiliants → ordre de liaison $(8-2)/2 = 3$ ; ion **diamagnétique** (ϕ6–ϕ8 vides).
+8 électrons liants, 2 antiliants → ordre de liaison $(8-2)/2 = 3$ ; ion **diamagnétique** (tous les électrons sont appariés).
 
 ### Q36
 > [!INDICATION]
@@ -422,25 +501,37 @@ Solution dont le **pH varie peu** par ajout modéré d'acide/base ou dilution ; 
 
 ### Q37
 > [!INDICATION]
-> Parmi les trois pKa du phosphate (2,1 ; 7,2 ; 12,3), lequel choisir pour pH = 12,0 ? Appliquer Henderson–Hasselbalch pour trouver le ratio [PO₄³⁻]/[HPO₄²⁻], puis les concentrations (total 1,0 mol·L⁻¹) et les masses de solides (M calculables avec la table des masses molaires).
+> Choisir le couple dont le pKa est le plus proche du pH recherché, puis calculer le rapport base/acide. Préciser les espèces prises en compte dans la concentration totale avant de calculer les masses.
 
 #### Solution
 Couple **HPO₄²⁻/PO₄³⁻** (pKa₃ = 12,3, le plus proche) :
 
 $$\frac{[\mathrm{PO_4^{3-}}]}{[\mathrm{HPO_4^{2-}}]} = 10^{12{,}0-12{,}3} = 10^{-0{,}3} \approx 0{,}50$$
 
-$$[\mathrm{HPO_4^{2-}}] \approx 0{,}67\ \mathrm{mol\cdot L^{-1}}$$
+**Convention usuelle du tampon.** On prend pour concentration totale celle des espèces phosphatées. À ce pH, les deux formes plus protonées sont négligeables (pKa₂ = 7,2). En posant $r=10^{-0{,}3}$, on obtient, en mol·L⁻¹,
 
-$$[\mathrm{PO_4^{3-}}] \approx 0{,}33\ \mathrm{mol\cdot L^{-1}}$$
+$$a=[\mathrm{HPO_4^{2-}}]=\frac{1{,}0}{1+r}\approx 0{,}666$$
 
-**Protocole** : $m(\mathrm{Na_2HPO_4}) = 0{,}67 \times 142 \approx 95$ g ; $m(\mathrm{Na_3PO_4}) = 0{,}33 \times 164 \approx 55$ g ; dissolution dans ~800 mL d'eau distillée, fiole jaugée de 1,0 L, compléter au trait de jauge.
+$$b=[\mathrm{PO_4^{3-}}]=ra\approx 0{,}334$$
+
+En assimilant les concentrations introduites aux concentrations d'équilibre, on trouve pour 1,0 L de tampon environ **95 g de Na₂HPO₄** et **55 g de Na₃PO₄** (masses molaires respectives 142 et 164 g·mol⁻¹).
+
+Pour affiner ce calcul dans le modèle idéal, on tient compte de l'hydrolyse de PO₄³⁻ en HPO₄²⁻ et HO⁻. À pH 12,0, $h=[\mathrm{HO^-}]=0{,}010\ \mathrm{mol\cdot L^{-1}}$. Il faut donc introduire les deux sels aux concentrations respectives $a-h$ et $b+h$, soit **93,2 g et 56,4 g** pour 1,0 L.
+
+**Si l'on compte tous les ions dissous**, l'électroneutralité donne $[\mathrm{Na^+}]=2a+3b+h$. La somme des concentrations devient alors
+
+$$1{,}0=(3+4r)a+2h$$
+
+On obtient $a\simeq 0{,}196$ et $b\simeq 0{,}098$ en mol·L⁻¹. Les mêmes bilans donnent dans cette convention **26,4 g de Na₂HPO₄ et 17,7 g de Na₃PO₄**.
+
+**Protocole.** Peser les deux sels anhydres pour la convention retenue, les dissoudre dans environ 800 mL d'eau distillée et transvaser quantitativement dans une fiole jaugée de 1,0 L. Y ajouter les eaux de rinçage, compléter au trait et homogénéiser. Vérifier le pH au pH-mètre étalonné, car les activités peuvent s'écarter des concentrations réduites.
 
 ### Q38
 > [!INDICATION]
-> Calculer M(KCN) avec la table des masses molaires (K 39,1 ; C 12,0 ; N 14,0), puis n pour 1,00 kg, puis V_a = n/C_a (réaction quantitative 1:1).
+> Calculer M(KCN) avec la table des masses molaires (K 39,1 ; C 12,0 ; N 14,0), puis n pour 1,00 kg, puis $V_a = n/C_a$ (réaction quantitative 1:1).
 
 #### Solution
-$M = 65{,}1$ g·mol⁻¹ ;
+La masse molaire de KCN est $M = 65{,}1$ g·mol⁻¹. La stœchiométrie est de un pour un, donc la quantité d'acide requise vaut celle du sel.
 
 $$n(\mathrm{KCN}) = \frac{1000}{65{,}1} \approx 15{,}4\ \mathrm{mol}$$
 
@@ -448,10 +539,10 @@ $$\boxed{V_a = \frac{15{,}4}{1{,}75} \approx 8{,}8\ \mathrm{L}}$$
 
 ### Q39
 > [!INDICATION]
-> Sur la figure 8, repérer les frontières verticales entre domaines d'espèces dissoutes (HOCN/OCN⁻ et HCN/CN⁻) : à la frontière, concentrations égales donc pH = pKa.
+> Repérer les frontières verticales de la figure 8. Que devient la relation entre pH et pKa lorsque les concentrations des deux formes sont égales ?
 
 #### Solution
-Lecture figure 8 (valeurs usuelles, lecture graphique) : couple **HOCN/OCN⁻** : pKa₁ ≈ 3,5 ; couple **HCN/CN⁻** : pKa₂ ≈ 9,2.
+Aux frontières verticales, les concentrations des deux formes conjuguées sont égales, donc pH = pKa. On lit sur la figure 8 **pKa ≈ 3,7 pour HOCN/OCN⁻** et **pKa ≈ 9,2 pour HCN/CN⁻**.
 
 ### Q40
 > [!INDICATION]
@@ -464,14 +555,16 @@ Plus de 99,8 % de HCN est en CN⁻ → transformation **quantitative** à pH 12,
 
 ### Q41
 > [!INDICATION]
-> Écrire la demi-équation CNO⁻ + 2 H⁺ + 2 e⁻ ⇌ CN⁻ + H₂O et la droite de Nernst à la frontière ([CNO⁻] = [CN⁻]) : E = E° − 0,06 pH. Lire l'ordonnée à l'origine sur la figure 8.
+> Écrire la demi-équation puis la relation de Nernst. À quel pH peut-on lire un point du segment séparant directement les deux anions ?
 
 #### Solution
-$$E = E^{\circ} - 0{,}06\ \mathrm{pH}\ \text{(à la frontière)}$$
+Le couple CNO⁻/CN⁻ correspond à la demi-équation CNO⁻ + 2 H⁺ + 2 e⁻ ⇌ CN⁻ + H₂O. À la frontière, les deux anions ont des concentrations égales. La relation de Nernst se réduit donc, en volts, à
 
-Lecture graphique (figure 8) : pente –0,06 V/pH, ordonnée à l'origine :
+$$E = E^{\circ} - 0{,}06\,\mathrm{pH}$$
 
-$$\boxed{E^{\circ}(\mathrm{CNO^-/CN^-}) \approx -0{,}1\ \mathrm{V}}$$
+Sur le segment séparant les deux anions, on lit $E \simeq -0{,}72\ \mathrm{V}$ à pH 10. Il faut extrapoler ce segment jusqu'à pH 0, car à ce pH les espèces prédominantes sont protonées.
+
+$$\boxed{E^\circ(\mathrm{CNO^-}/\mathrm{CN^-}) \simeq (-0{,}72+0{,}06\times 10)\ \mathrm{V} = -0{,}12\ \mathrm{V}}$$
 
 ### Q42
 > [!INDICATION]
@@ -481,7 +574,9 @@ $$\boxed{E^{\circ}(\mathrm{CNO^-/CN^-}) \approx -0{,}1\ \mathrm{V}}$$
 > Écrire les deux demi-équations (oxydation de CN⁻ en milieu basique ; réduction de l'eau) puis la constante d'équilibre à partir de la f.e.m. (2 e⁻, 0,06 V).
 
 #### Solution
-**a.** À pH ≈ 14, E(H₂O/H₂) ≈ –0,83 V est **au-dessus** de E(CNO⁻/CN⁻) ≈ –0,98 V → l'eau oxyde CN⁻ en CNO⁻ (f.e.m. positive). **b.**
+**a.** En milieu basique désaéré, on compare la frontière CNO⁻/CN⁻ à celle du couple H₂O/H₂. À pH 10, cette dernière se situe à −0,60 V, au-dessus de la première (−0,72 V). Les deux droites sont parallèles. Les domaines de stabilité de l'eau et de CN⁻ sont donc disjoints dans cette zone et **l'eau peut oxyder CN⁻** même en l'absence de dioxygène.
+
+**b.** En milieu basique, les demi-équations sont
 
 $$\mathrm{CN^- + 2\,HO^- \rightarrow CNO^- + H_2O + 2\,e^-}$$
 
@@ -489,27 +584,35 @@ $$\mathrm{2\,H_2O + 2\,e^- \rightarrow H_2 + 2\,HO^-}$$
 
 $$\boxed{\mathrm{CN^- + H_2O \rightarrow CNO^- + H_2}}$$
 
-$$K^{\circ} = 10^{2 E_{cell}/0{,}06} \approx 10^{5} \gg 1\ \text{(E}_{cell} \approx +0{,}15\ \mathrm{V)}$$
+Le pH disparaît du bilan. Pour la réaction écrite, la différence des potentiels standard vaut $0-(-0{,}12)=+0{,}12\ \mathrm{V}$ (Q41). Avec deux électrons échangés, on obtient à 298 K
+
+$$\log_{10} K^\circ \simeq \frac{2\times 0{,}12}{0{,}06}=4$$
+
+$$\boxed{K^\circ \simeq 10^4}$$
+
+La lecture graphique ne permet de donner qu'un ordre de grandeur.
 
 **Conclusion** : très favorable thermodynamiquement (K° ≫ 1) mais **lente** cinétiquement.
 
 ### Q43
 > [!INDICATION]
-> Relire l'énoncé (« milieu aqueux basique désaéré ») et Q42 : que ferait O₂ dissous ? Que ferait CO₂ dissous ? Quelles précautions (atmosphère inerte, eau bouillie, flacons bouchés, thermostat) ?
+> Comment conserver la composition du prélèvement entre l'instant choisi et le titrage ? Quel ion de l'électrode de référence pourrait aussi réagir avec le titrant ?
 
 #### Solution
-Précautions (hors sécurité) : atmosphère **inerte** (N₂/Ar) et eau fraîchement bouillie désaérée (éviter O₂ qui oxyde CN⁻ en CNO⁻, Q42) ; protection contre le **CO₂ de l'air** (flacons bouchés : CO₂ acidifie et volatilise HCN) ; **thermostatation** (cinétique dépend de T) ; prélèvements/titrages rapides à l'abri de l'air.
+Le prélèvement doit représenter le milieu à l'instant choisi. On maintient le milieu réactionnel homogène, thermostaté et à l'abri de l'air. On effectue rapidement le prélèvement, puis une **trempe** par refroidissement immédiat pour ralentir la réaction de Q42 pendant le titrage. Une dilution éventuelle du prélèvement ne change pas la quantité de matière à titrer si l'on dose la totalité.
+
+On maintient le milieu basique et désaéré. On isole l'électrode au calomel saturé par une allonge contenant un électrolyte inerte, par exemple du nitrate de potassium. Cela évite l'apport d'ions chlorure susceptibles de précipiter avec Ag⁺ et de perturber le titrage.
 
 ### Q44
 > [!INDICATION]
-> Dans un montage potentiométrique à deux électrodes, quel rôle joue l'électrode de référence (potentiel fixe, aucun courant) ?
+> Quelle grandeur doit rester constante pour que les variations de la tension mesurée traduisent uniquement celles du potentiel de l'électrode d'argent ?
 
 #### Solution
 L'ECS est l'**électrode de référence** : potentiel **fixe et reproductible** (≈ +0,24 V/ESH) ; elle ferme le circuit et sert de référence de potentiel pour l'électrode d'argent indicatrice, sans être polarisée (voltmètre à haute impédance, courant nul).
 
 ### Q45
 > [!INDICATION]
-> Première réaction : complexation Ag⁺ + 2 CN⁻ → [Ag(CN)₂]⁻ (K = β₂). Seconde (après l'équivalence) : précipitation [Ag(CN)₂]⁻ + Ag⁺ → 2 AgCN(s) ; combiner β₂ et Ks(AgCN) pour K₂.
+> Identifier le complexe formé en excès de ligand. Pour la seconde réaction, combiner sa dissociation et la précipitation du sel d'argent en tenant compte des coefficients stœchiométriques.
 
 #### Solution
 $$\mathrm{Ag^+ + 2\,CN^- \rightarrow [Ag(CN)_2]^-}$$
@@ -518,57 +621,77 @@ $$K_1 = \beta_2 = 10^{21{,}1}$$
 
 $$\mathrm{[Ag(CN)_2]^- + Ag^+ \rightarrow 2\,AgCN_{(s)}}$$
 
-$$K_2 = \beta_2 K_s^2 = 10^{21{,}1}\times10^{-31{,}6} = 10^{10{,}5}$$
+On additionne la dissociation d'un ion complexe (constante $1/\beta_2$) et deux fois la précipitation d'AgCN (constante $1/K_s$ pour la formation d'une mole). On obtient
 
-$K_1, K_2 \gg 1$ : réactions **quantitatives**, titrage possible avec saut de potentiel net (AgCN au point anguleux).
+$$K_2=\frac{1}{\beta_2 K_s^2}$$
+
+$$\boxed{K_2=10^{2\times 15{,}8-21{,}1}=10^{10{,}5}}$$
+
+$K_1, K_2 \gg 1$ : réactions **quantitatives**, titrage possible avec saut de potentiel net (début de la précipitation d'AgCN au point anguleux).
 
 ### Q46
 > [!INDICATION]
-> À l'équivalence (précipitation totale), n(Ag⁺) versé = n(CN⁻) de l'échantillon : C = C_Ag·V_Ag,éq/V′. Incertitudes : u = a/√3 pour chaque précision (1 % sur C_Ag, ±0,01 mL, ±0,02 mL), puis composition des incertitudes (formule produit/quotient).
+> Quelle réaction vient de s'achever au point anguleux ? Utiliser ses coefficients stœchiométriques, puis composer les incertitudes relatives sur la concentration du titrant et les deux volumes.
 
 #### Solution
-**a.**
+**a.** Au point anguleux, la complexation est achevée et la précipitation commence. D'après la première réaction de Q45, **un ion Ag⁺ complexe deux ions CN⁻**. Pour le prélèvement de volume $V'$, on a donc
 
-$$C(t_i) = \frac{1{,}0\times10^{-2}\times4{,}81\times10^{-3}}{10{,}0\times10^{-3}} = 4{,}81\times10^{-3}\ \mathrm{mol\cdot L^{-1}}$$
+$$C(t_i)=\frac{2C_{\mathrm{Ag}}V_{\text{éq}}}{V'}$$
 
-u_rel ≈ 6,0×10⁻³ (dominée par la précision de 1 % sur C_Ag) →
+$$C(t_i)=2\times 1{,}0\times 10^{-2}\times \frac{4{,}81}{10{,}0}=9{,}62\times10^{-3}\ \mathrm{mol\cdot L^{-1}}$$
 
-$$\boxed{C(t_i) = (4{,}81 \pm 0{,}03)\times10^{-3}\ \mathrm{mol\cdot L^{-1}}}$$
+Le facteur 2 est exact. Pour les trois grandeurs indépendantes, on divise chaque tolérance par $\sqrt{3}$ avant de composer les incertitudes relatives.
 
-**b.** Point de la figure 10 d'ordonnée 4,81×10⁻³ mol·L⁻¹ ($\ln(C_0/C) \approx 0{,}73$) ; $t_i$ lu en abscisse (lecture graphique ; $t_i = \ln(C_0/C)/k_1$).
+$$\frac{u(C)}{C}=\frac{1}{\sqrt{3}}\sqrt{0{,}01^2+\left(\frac{0{,}01}{4{,}81}\right)^2+\left(\frac{0{,}02}{10{,}0}\right)^2}\simeq 6{,}01\times10^{-3}$$
+
+L'incertitude-type est donc $u(C)\simeq 5{,}8\times10^{-5}\ \mathrm{mol\cdot L^{-1}}$.
+
+$$\boxed{C(t_i)=(9{,}62\pm 0{,}06)\times10^{-3}\ \mathrm{mol\cdot L^{-1}}}$$
+
+**b.** L'ordonnée de la figure 10 est le logarithme de la valeur numérique de la concentration en mol·L⁻¹. On trouve $\ln(0{,}00962)\simeq -4{,}644$, ce qui correspond, compte tenu de l'incertitude, au **dernier point**, d'abscisse **$t_i\simeq 48\ \mathrm{h}$**.
 
 > [!PIEGE]
-> Ne pas oublier le facteur 2 de la complexation : au point anguleux (précipitation complète), c'est bien n(Ag⁺) = n(CN⁻) (1:1), pas 2:1.
+> La stœchiométrie globale de précipitation d'AgCN donnerait un rapport 1 pour 1. Le volume mesuré ici correspond à la fin de la complexation, avant cette précipitation.
 
 ### Q47
 > [!INDICATION]
-> Tester les lois intégrées : la figure 10 donne une régression linéaire de ln C vs t → quel ordre ? La pente donne quelle constante ?
+> Quelle loi intégrée prévoit une droite lorsque l'on porte le logarithme de la concentration en fonction du temps ? Vérifier le signe et l'unité de la pente.
 
 #### Solution
-Régression linéaire de $\ln C$ en fonction de t → **ordre 1**, $\ln(C/C_0) = -k_1 t$ :
+Les points de la figure 10 sont sensiblement alignés compte tenu des barres d'incertitude. Pour un **ordre $a=1$**, la loi $-\mathrm{d}C/\mathrm{d}t=k_1 C$ donne par séparation des variables et intégration
 
-$$\boxed{a = 1\ ;\quad k_1(50\ \degree\mathrm{C}) \approx 1\times10^{-3}\ \mathrm{h^{-1}}}\ \text{(pente, figure 10)}$$
+$$\ln C(t)=\ln C_0-k_1 t$$
 
-(cohérent avec l'extrapolation d'Arrhenius du tableau 1.)
+La régression imprimée sur la figure 10 est $\ln C(t)=-0{,}0008\,t-4{,}6046$, avec $t$ en heures et $C$ en mol·L⁻¹. L'ordonnée à l'origine est proche de $\ln(10^{-2})\simeq -4{,}6052$, ce qui conforte l'hypothèse. La pente est l'opposé de la constante de vitesse.
+
+$$\boxed{k_1(50\,{}^\circ\mathrm{C})\simeq 8\times10^{-4}\ \mathrm{h^{-1}}}$$
 
 ### Q48
 > [!INDICATION]
-> Loi d'Arrhenius : porter ln k₁ en fonction de 1/T (T = θ + 273) avec les trois points du tableau 1 ; la pente vaut −E_a/R.
+> Compléter la ligne à 50 °C à l'aide de Q47. Quelle représentation de la loi d'Arrhenius permet de déduire l'énergie d'activation de la pente d'une droite ?
 
 #### Solution
-Régression sur (345 K, 1,03×10⁻²), (354 K, 1,85×10⁻²), (368 K, 7,90×10⁻²) : pente ≈ –1,14×10⁴ K.
+La loi d'Arrhenius $k_1=A\exp[-E_a/(RT)]$ conduit à
 
-$$E_a = -R\times\text{pente} \approx 8{,}31 \times 1{,}14\times10^{4}$$
+$$\ln k_1=\ln A-\frac{E_a}{R}\frac{1}{T}$$
 
-$$\boxed{E_a \approx 9{,}4\times10^{4}\ \mathrm{J\cdot mol^{-1}} \approx 94\ \mathrm{kJ\cdot mol^{-1}}}$$
+On complète le tableau 1 par la valeur de Q47. Avec $T=\theta+273$ et $k_1$ exprimée en h⁻¹, les valeurs à porter en ordonnée sont les suivantes.
+
+| $T$ (K) | 323 | 345 | 354 | 368 |
+|---|---:|---:|---:|---:|
+| $\ln k_1$ | −7,131 | −4,576 | −3,990 | −2,538 |
+
+La régression linéaire de $\ln k_1$ en fonction de $1/T$ donne une pente $p\simeq -1{,}199\times 10^4\ \mathrm{K}$. On en déduit
+
+$$\boxed{E_a=-Rp\simeq 9{,}96\times 10^4\ \mathrm{J\cdot mol^{-1}}\simeq 100\ \mathrm{kJ\cdot mol^{-1}}}$$
 
 #### Compléments de cours — cristallographie, solutions aqueuses, E–pH, cinétique
 
-**Maille CFC (type NaCl).** Motif aux nœuds d'un CFC (8 sommets × 1/8 + 6 faces × 1/2 = 4) ; cations dans tous les sites octaédriques (1 centre + 12 arêtes × 1/4 = 4) → Z = 4, stœchiométrie 1:1 (Q32). **Dissolution.** $K_s = s^2$ pour un sel 1:1 ; un pKs négatif signifie $K_s > 1$ (très soluble) (Q33). Une base conjuguée (CN⁻, pKa HCN ≈ 9,2) réagit avec l'eau et déplace l'équilibre de dissolution : la solubilité réelle est supérieure à $\sqrt{K_s}$ (Q33). **Tampons.** pH = pKa + log([A⁻]/[HA]) ; on choisit le couple de pKa le plus proche du pH visé et on fixe les masses des deux solides conjugués (Q36–Q37). **Diagramme E–pH.** Frontière verticale acide-base à pH = pKa ; droite de Nernst pour un couple redox (pente –0,06 V/pH pour 2 H⁺/2 e⁻) (Q39–Q41). Une réaction avec l'eau est possible si la droite de l'eau est au-dessus de celle du couple (Q42). **Cinétique.** Lois intégrées : ordre 1 → ln C linéaire en t (pente –k) (Q47) ; Arrhenius : ln k = ln A − E_a/(RT), pente de ln k vs 1/T = –E_a/R (Q48). **Incertitudes.** u = a/√3 pour une précision a ; composition par les formules du sujet pour un produit/quotient (Q46).
+**Maille CFC (type NaCl).** Anions aux nœuds d'un CFC (8 sommets × 1/8 + 6 faces × 1/2 = 4) ; cations dans tous les sites octaédriques (1 centre + 12 arêtes × 1/4 = 4) → Z = 4, stœchiométrie 1:1 (Q32). **Dissolution.** $K_s=(s/c^\circ)^2$ pour un sel 1:1 dans le modèle idéal, sans ion commun ni réaction secondaire ; un pKs négatif signifie $K_s > 1$ (très soluble) (Q33). Une base conjuguée (CN⁻, pKa HCN ≈ 9,2) réagit avec l'eau et déplace l'équilibre de dissolution : la solubilité augmente dans ce modèle (Q33). **Tampons.** pH = pKa + log([A⁻]/[HA]) ; on choisit le couple de pKa le plus proche du pH visé et on fixe les masses des deux solides conjugués (Q36–Q37). **Diagramme E–pH.** Frontière verticale acide-base à pH = pKa ; droite de Nernst pour un couple redox (pente –0,06 V/pH pour 2 H⁺/2 e⁻) (Q39–Q41). Une réaction avec l'eau est possible si la droite de l'eau est au-dessus de celle du couple (Q42). **Cinétique.** Lois intégrées : ordre 1 → ln C linéaire en t (pente –k) (Q47) ; Arrhenius : $\ln k=\ln A-E_a/(RT)$, pente de $\ln k$ en fonction de $1/T$ égale à $-E_a/R$ (Q48). **Incertitudes.** u = a/√3 pour une précision a ; composition par les formules du sujet pour un produit/quotient (Q46).
 
 ## Partie II — Extraction de l'or par cyanuration
 
-**Rappel de cours** : nombres d'oxydation (Au 0 → +I ; O₂ 0 → –II). Interactions de Van der Waals : London (toujours) et Debye (dipôle permanent–dipôle induit), quelques kJ·mol⁻¹. Van't Hoff : $d\ln K/dT = \Delta_rH^{\circ}/(RT^2)$ (K décroît avec T si exothermique). Électrolyse : E = E_cathode − E_anode, surtensions ; Nernst à pH 14 ; quantité d'électricité Q = nF, rendement faradique.
+**Rappel de cours** : nombres d'oxydation (Au 0 → +I ; O₂ 0 → –II). Interactions de Van der Waals : London (toujours) et Debye (dipôle permanent–dipôle induit), quelques kJ·mol⁻¹. Van't Hoff : $d\ln K/dT = \Delta_rH^{\circ}/(RT^2)$ (K décroît avec T si exothermique). Électrolyse : $U=E_{\rm anode}-E_{\rm cathode}$ hors chute ohmique, surpotentiels ; Nernst à pH 14 ; quantité d'électricité Q = nF, rendement faradique.
 
 **II.1 — Cyanuration de l'or**
 
@@ -583,10 +706,10 @@ Au : 0 → **+I** (oxydé) → **réducteur** ; O₂ : 0 → **–II** (réduit)
 
 ### Q50
 > [!INDICATION]
-> Le charbon (graphite) est polarisable ; le complexe est un dipôle permanent : quelles interactions de Van der Waals (London, Debye) ? Ordre de grandeur d'énergie ?
+> Le graphite est polarisable. Distinguer l'effet du dipôle supposé permanent du complexe de celui des fluctuations instantanées de la distribution électronique.
 
 #### Solution
-Interactions de **London** (dipôle instantané–induit) et de **Debye** (dipôle permanent–induit) entre le complexe Au(CN)₂⁻ (dipôle permanent) et le carbone polarisable :
+Interactions de **London** (dipôle instantané–induit) et de **Debye** (dipôle permanent–induit) entre le complexe Au(CN)₂⁻ (assimilé à un dipôle permanent selon l'énoncé) et le carbone polarisable :
 
 $$\boxed{E \sim \text{quelques kJ·mol}^{-1}\ \text{à quelques dizaines de kJ·mol}^{-1}}$$
 
@@ -594,73 +717,121 @@ $$\boxed{E \sim \text{quelques kJ·mol}^{-1}\ \text{à quelques dizaines de kJ·
 
 ### Q51
 > [!INDICATION]
-> Van't Hoff avec Δ_adsH° < 0 : comment varie K avec T ? En déduire pourquoi on refroidit pour adsorber et on chauffe pour récupérer.
+> Quel est le signe de la dérivée de $\ln K$ par rapport à la température pour une adsorption exothermique ?
 
 #### Solution
-$\dfrac{d\ln K}{dT} = \dfrac{\Delta_{ads}H^{\circ}}{RT^2} < 0$ → **K diminue quand T augmente**. Refroidissement → K grand → adsorption favorisée ; eau chaude → K petit → désorption, le complexe passe dans le filtrat chaud.
+$\dfrac{d\ln K}{dT} = \dfrac{\Delta_{ads}H^{\circ}}{RT^2} < 0$ → **K diminue quand T augmente**. Refroidissement → K plus grand → adsorption favorisée ; eau chaude → K plus petit → désorption, le complexe passe dans le filtrat chaud.
 
 **II.3 — Électrolyse permettant d'obtenir l'or métallique**
 
 ### Q52
 > [!INDICATION]
-> Schéma : générateur, anode (+) en plomb, cathode (–) en laine d'acier, électrolyte basique pH 14. Écrire les réactions possibles à chaque électrode à pH 14 avec les potentiels et surtensions donnés (E°(Au(CN)₂⁻/Au) = −0,60 V ; O₂/H₂O à pH 14 = +0,40 V ; H₂O/H₂ à pH 14 = −0,83 V).
+> Une électrode reçoit les électrons du générateur et l'autre lui en cède. Identifier chacune à partir des réactions possibles dans le filtrat basique.
 
 #### Solution
 ```text
-   + ──► ANODE Pb (+) :  4 HO– → O2 + 2 H2O + 4 e–   (E = +0,40 V, η = +0,6 V → +1,0 V)
-   │        électrolyte : filtrat basique pH = 14
-   − ──► CATHODE laine d'acier (–) :  Au(CN)2– + e– → Au(s) + 2 CN–   (E = −0,60 V)
-                                     (possible : 2 H2O + 2 e– → H2 + 2 HO–, −1,23 V sur acier)
-   électrons : anode → cathode dans le circuit extérieur
+                Générateur (1,7 V, 20 mA)
+          ┌────── (+)           (−) ───────┐
+       e⁻ ↑                                ↓ e⁻
+          │                                │
+     Anode (+)                       Cathode (−)
+       plomb                         laine d'acier
+    │     │                                │     │
+    │~~~~~│~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~│~~~~~│
+    │     │     Filtrat basique, pH 14     │     │
+    └────────────────────────────────────────────┘
 ```
+
+Les électrons vont de l'anode à la borne positive et de la borne négative à la cathode. Dans la solution, les ions transportent le courant.
+
+**À l'anode**, l'oxydation de l'eau en milieu basique libère du dioxygène.
+
+$$\mathrm{4\,HO^- \longrightarrow O_2 + 2\,H_2O + 4\,e^-}$$
+
+**À la cathode**, le complexe d'or et l'eau peuvent être réduits.
+
+$$\mathrm{[Au(CN)_2]^- + e^- \longrightarrow Au(s) + 2\,CN^-}$$
+
+$$\mathrm{2\,H_2O + 2\,e^- \longrightarrow H_2 + 2\,HO^-}$$
+
+Si du dioxygène dissous atteint la cathode, il peut aussi y être réduit selon la réaction inverse de celle de l'anode. On néglige cette éventuelle contribution dans le tracé du dépôt d'or.
 
 ### Q53
 > [!INDICATION]
-> Tracer les courbes i–E à pH 14 : à la cathode, quelle vague est la plus haute (Au(CN)₂⁻/Au ou H₂O/H₂ sur acier) ? À l'anode, comparer O₂ sur Pb et sur acier. En déduire U_min = E_anode − E_cathode et comparer à 1,7 V.
+> Calculer les potentiels d'équilibre à pH 14, puis leur ajouter les surpotentiels avec leur signe. Comparer la tension appliquée aux deux écarts de potentiel possibles avec l'anode de plomb.
 
 #### Solution
-Cathode : Au(CN)₂⁻/Au (–0,60 V) au-dessus de H₂O/H₂ sur acier (–1,23 V) → **dépôt d'or**. Anode : O₂ sur Pb (+1,0 V) avant O₂ sur acier (+1,4 V).
+On prend des pressions de gaz standard et, faute de concentrations, des activités unitaires pour le complexe et CN⁻. On estime ainsi le potentiel de dépôt de l'or à −0,60 V. Pour l'eau, la correction de pH vaut $-0{,}06\times14=-0{,}84$ V. En ajoutant les surpotentiels fournis, on obtient les seuils suivants.
 
-$$U_{min} = 1{,}0 - (-0{,}60) = 1{,}6\ \mathrm{V} < 1{,}7\ \mathrm{V}\ \text{appliqués}$$
+| Réaction | Potentiel d'équilibre (V) | Surpotentiel (V) | Seuil (V) |
+|---|---:|---:|---:|
+| Formation de H₂ sur acier | −0,84 | −0,40 | −1,24 |
+| Dépôt de Au sur acier | −0,60 | 0 | −0,60 |
+| Formation de O₂ sur plomb | +0,39 | +0,60 | +0,99 |
+| Formation de O₂ sur acier | +0,39 | +1,00 | +1,39 |
 
-(la tension appliquée couvre la chute ohmique).
+Sur ce tracé qualitatif, les courants d'oxydation sont positifs. La réduction du complexe d'or présente un palier de diffusion.
+
+```text
+                             i
+                             ↑             O₂ (Pb)   O₂ (acier)
+                             │                ╱         ╱
+                             │               ╱         ╱
+                             │             _╱        _╱
+ ──────┬────────────┬────────┼────────────┬─────────┬──────→ E (V)
+      ╱            ╱         │          +0,99     +1,39
+     ╱   _________╱ Au       │
+    ╱ H₂                     │
+    −1,24         −0,60      0
+```
+
+Le **dépôt d'or à la cathode** et le **dégagement de dioxygène à l'anode de plomb** sont possibles dès que la tension atteint approximativement
+
+$$U_{\min} = [0{,}99-(-0{,}60)]\ \mathrm{V}=1{,}59\ \mathrm{V}$$
+
+Le dégagement de H₂ demanderait environ $0{,}99-(-1{,}24)=2{,}23$ V. La tension de **1,7 V** permet donc le dépôt sélectif dans ce modèle et laisse environ 0,11 V pour la chute ohmique et la polarisation supplémentaire à courant non nul.
 
 ### Q54
 > [!INDICATION]
-> Comparer les surtensions de O₂ sur Pb (+0,6 V) et sur acier (+1,0 V) ; comparer la corrosion du plomb (passivation PbO₂) et de l'acier. Pour la cathode : quel avantage d'une grande surface (laine) ?
+> Relier la surface de la cathode à la densité de courant. Quelle tension faudrait-il pour le dépôt d'or avec une anode en acier ?
 
 #### Solution
-**Laine d'acier** : grande surface développée → faible densité de courant (moins de polarisation), dépôt d'or finement divisé et récupérable. **Plomb** : surtension O₂ plus faible (+0,6 vs +1,0 V) → tension de cellule plus basse ; Pb se passive (PbO₂) et ne se corrode pas, contrairement à l'acier (Fe → Fe²⁺).
+La **laine d'acier** offre une plus grande surface développée qu'une plaque de même encombrement. À intensité égale, elle diminue la densité de courant et la polarisation. Elle augmente aussi la valeur absolue du courant limite de diffusion du complexe.
+
+Le surpotentiel de dégagement de O₂ est plus faible sur le **plomb** (+0,6 V) que sur l'acier (+1,0 V). Une anode d'acier porterait le seuil estimé à $1{,}39-(-0{,}60)=1{,}99$ V, au-delà de la tension disponible.
 
 ### Q55
 > [!INDICATION]
-> n(Au) = m/M ; Q = n(Au)×F (1 e⁻ par Au) ; rendement 90 % → Q réelle = Q/0,90 ; t = Q/I avec I = 20 mA.
+> Combien de moles d'électrons faut-il par mole d'or ? Relier la charge utile à la fraction du courant qui sert au dépôt.
 
 #### Solution
+D'après Q52, la réduction du complexe demande un électron par atome d'or déposé. La quantité d'or visée est
+
 $$n(\mathrm{Au}) = \frac{1{,}0}{197{,}0} = 5{,}08\times10^{-3}\ \mathrm{mol}$$
 
 $$Q = nF = 5{,}08\times10^{-3}\times9{,}65\times10^{4} \approx 4{,}9\times10^{2}\ \mathrm{C}$$
 
+Le rendement faradique vérifie $Q=0{,}90\,It$, où $Q$ désigne la charge utile.
+
 $$t = \frac{Q}{0{,}90\times0{,}020} \approx 2{,}7\times10^{4}\ \mathrm{s}$$
 
-$$\boxed{t \approx 7{,}6\ \mathrm{h}\ \text{(environ 7 h 30 min)}}$$
+$$\boxed{t \approx 7{,}6\ \mathrm{h}\ \text{(environ 7 h 34 min)}}$$
 
 #### Compléments de cours — oxydoréduction, adsorption, électrolyse
 
-**Oxydoréduction.** Le n.o. de Au passe de 0 à +I dans Au(CN)₂⁻ (Au = réducteur) ; celui de O de 0 à –II (O₂ = oxydant) (Q49). **Interactions intermoléculaires.** London (dipôle instantané–induit, toujours) et Debye (dipôle permanent–induit) entre le complexe polaire Au(CN)₂⁻ et le graphite polarisable : quelques kJ·mol⁻¹ (Q50). **Van't Hoff.** $d\ln K/dT = \Delta_rH^{\circ}/(RT^2)$ : adsorption exothermique → K diminue quand T croît, d'où refroidissement (adsorption) puis eau chaude (désorption) (Q51). **Électrolyse.** À pH 14 : E(H₂O/H₂) = –0,83 V, E(O₂/H₂O) = +0,40 V ; avec les surtensions (O₂ sur Pb +0,6 V, sur acier +1,0 V ; H₂ sur acier –0,4 V), la réduction de Au(CN)₂⁻ (–0,60 V) a lieu à la cathode et le dégagement de O₂ (+1,0 V) à l'anode de plomb ; U_min ≈ 1,6 V (Q52–Q54). **Loi de Faraday.** Q = n(e⁻)F ; avec un rendement faradique η, t = nF/(ηI) (Q55).
+**Oxydoréduction.** Le n.o. de Au passe de 0 à +I dans Au(CN)₂⁻ (Au = réducteur) ; celui de O de 0 à –II (O₂ = oxydant) (Q49). **Interactions intermoléculaires.** London (dipôle instantané–induit, toujours) et Debye (dipôle permanent–induit) entre le complexe Au(CN)₂⁻ supposé polaire et le graphite polarisable : quelques kJ·mol⁻¹ (Q50). **Van't Hoff.** $d\ln K/dT = \Delta_rH^{\circ}/(RT^2)$ : adsorption exothermique → K diminue quand T croît, d'où refroidissement (adsorption) puis eau chaude (désorption) (Q51). **Électrolyse.** À pH 14 : E(H₂O/H₂) = –0,84 V, E(O₂/H₂O) = +0,39 V ; avec les surtensions (O₂ sur Pb +0,6 V, sur acier +1,0 V ; H₂ sur acier –0,4 V), la réduction de Au(CN)₂⁻ (–0,60 V) a lieu à la cathode et le dégagement de O₂ (+1,0 V) à l'anode de plomb ; $U_{\min}$ ≈ 1,6 V (Q52–Q54). **Loi de Faraday.** Q = n(e⁻)F ; avec un rendement faradique η, t = nF/(ηI) (Q55).
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Stéréochimie** : règles CIP (dédpondre les doubles liaisons pour le classement), R/S (sens 1→2→3, 4e en arrière), E/Z (côtés des prioritaires), $2^n$ stéréoisomères sauf forme méso (Q1–Q4) ;
+- **Stéréochimie** : règles CIP (dédoubler les doubles liaisons pour le classement), R/S (sens 1→2→3, 4e en arrière), E/Z (côtés des prioritaires), dénombrement des configurations des centres asymétriques et de la double liaison en tenant compte des symétries (Q1–Q4) ;
 - **Spectroscopies** : IR (C=O conjugué fort ≈ 1 675 cm⁻¹, C=C conjugué faible ≈ 1 624 cm⁻¹), RMN ¹H (CHO ≈ 9,6 ppm ; vinyle terminal avec ³J trans ≈ 17 Hz, cis ≈ 10 Hz) (Q7, Q13) ;
-- **Chimie organique de synthèse** : réduction LiAlH₄, oxydation ménagée (MnO₂/PCC), SN2 de PPh₃ → phosphonium, addition d'allylmagnésien (racémique sans auxiliaire chiral), Mosher (diastéréoisomères quantifiables en RMN), pouvoir rotatoire et e.e. (Q5–Q16) ; chimiosélectivité aldéhyde > cétone, ozonolyse = coupure oxydante, protections orthogonales silyle/benzyle, CCM (polarité, Rf), Corey–Enders (SAMP/LDA/ozonolyse) (Q17–Q24) ; 2 eq LDA = alcoolate + énolate, aldolisation, cyclisation en haute dilution, déprotection finale par F⁻ (Q25–Q31) ;
-- **Chimie générale** : maille CFC (Z = 4), $s = \sqrt{K_s}$, basicité de CN⁻ augmente la solubilité, tampon (Henderson–Hasselbalch, pKa le plus proche), E–pH (pH = pKa à la frontière ; E = E° − 0,06 pH ; réaction CN⁻ + H₂O → CNO⁻ + H₂, K° ≈ 10⁵ lente), titrage Ag⁺ (β₂, K₂ = β₂Ks², point anguleux 1:1), incertitudes (u = a/√3, composition), ordre 1 (ln C linéaire), Arrhenius (pente de ln k vs 1/T, Ea ≈ 94 kJ/mol) (Q32–Q48) ;
-- **Procédé de l'or** : O₂ oxydant / Au réducteur, Van der Waals (London/Debye) et Van't Hoff (adsorption exothermique : froid adsorbe, chaud désorbe), électrolyse (dépôt d'Au à la cathode, O₂ au plomb, U_min ≈ 1,6 V < 1,7 V, rendement faradique 90 %, t ≈ 7,6 h pour 1 g) (Q49–Q55).
+- **Chimie organique de synthèse** : réduction LiAlH₄, oxydation ménagée, SN2 de PPh₃ → phosphonium, addition d'allylmagnésien (mélange racémique en Q12), Mosher (diastéréoisomères quantifiables en RMN), pouvoir rotatoire et e.e. (Q5–Q16) ; chimiosélectivité aldéhyde > cétone, coupure oxydante, protections orthogonales silyle/benzyle, CCM (polarité, Rf), Corey–Enders (SAMP/LDA/ozonolyse) (Q17–Q24) ; greffage par formation d’un éther, tosylation puis substitution, deux équivalents de LDA pour former le carboxylate et l’énolate, aldolisation, estérification, époxydation (Q25–Q31) ;
+- **Chimie générale** : maille CFC (Z = 4), $s = c^\circ\sqrt{K_s}$ dans le modèle idéal sans hydrolyse, la basicité de CN⁻ augmente la solubilité, tampon (Henderson–Hasselbalch, pKa le plus proche), E–pH (pH = pKa à la frontière acide-base, E = E° − 0,06 pH pour CNO⁻/CN⁻, réaction lente CN⁻ + H₂O → CNO⁻ + H₂ avec K° ≈ 10⁴), titrage Ag⁺ (β₂, $K_2 = 1/(\beta_2 K_s^2)$, deux CN⁻ par Ag⁺ à l'équivalence), incertitudes (u = a/√3, composition), ordre 1 (ln C linéaire), Arrhenius (pente de ln k en fonction de 1/T, Ea ≈ 100 kJ/mol) (Q32–Q48) ;
+- **Procédé de l'or** : O₂ oxydant / Au réducteur, Van der Waals (London/Debye) et Van't Hoff (adsorption exothermique : froid adsorbe, chaud désorbe), électrolyse (dépôt d'Au à la cathode, O₂ au plomb, $U_{\min}$ ≈ 1,6 V < 1,7 V, rendement faradique 90 %, t ≈ 7,6 h pour 1 g) (Q49–Q55).
 
 **Pré-requis à revoir** : règles CIP et stéréoisomérie ; spectroscopies IR/RMN (tables de déplacements) ; mécanismes d'addition nucléophile sur les carbonyles et de SN2 ; protections de fonctions ; méthode E–pH (Nernst, frontières) ; cinétique formelle (ordres, Arrhenius, incertitudes) ; électrochimie (surtensions, électrolyse, rendement faradique).
 
-**Questions classiques transposables** : Q2–Q4 (CIP, dénombrement), Q13 (attribution RMN), Q16 (e.e. et [α]), Q19 (ozonolyse), Q24 (orthogonalité des protections), Q33 (Ks négatif, solubilité), Q37 (protocole de tampon), Q42 (réaction redox avec l'eau, K°), Q45 (β₂ et Ks combinés), Q46 (incertitudes composées), Q48 (Arrhenius graphique), Q51 (Van't Hoff), Q55 (loi de Faraday et rendement).
+**Questions classiques transposables** : Q2–Q4 (CIP, dénombrement), Q13 (attribution RMN), Q16 (e.e. et [α]), Q19 (coupure oxydante), Q24 (orthogonalité des protections), Q33 (pKs négatif, solubilité), Q37 (protocole de tampon), Q42 (réaction redox avec l'eau, K°), Q45 (β₂ et Ks combinés), Q46 (incertitudes composées), Q48 (Arrhenius graphique), Q51 (Van't Hoff), Q55 (loi de Faraday et rendement).
 
-**Limites** : les questions appuyées sur des figures/schémas non OCRisés (figures 1–10, schémas 1–8, document 1, figure 4) ont été traitées par la méthode et les réponses déductibles du texte ou de la structure publiée de l'épothilone A ; les lectures graphiques (figures 5, 8, 10) sont signalées et détaillées dans la revue.
