@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La version, tirée du *New York Times*, présente les décisions que la Cour suprême des États-Unis pourrait prendre au sujet d’une loi du Mississippi. La précision dépend du vocabulaire juridique et de l’attribution des arguments à leurs auteurs. Dans le thème, adapté du *Monde*, il faut restituer la chronologie d’un accord lié à AUKUS et traduire avec précision le lexique de la défense et les titres diplomatiques.
@@ -24,7 +26,7 @@ Réserver un créneau distinct à chaque réponse et garder le temps de vérifie
 
 En 1973, dans l’arrêt *Roe v. Wade*, la Cour suprême a fixé un seuil. Selon elle, la Constitution ne permettait pas aux États d’interdire l’avortement avant que le fœtus soit en mesure de survivre hors de l’utérus.
 
-Mercredi, lorsque la Cour examinera l’affaire la plus importante en matière d’avortement depuis une génération, l’une des principales questions sera de savoir si sa majorité conservatrice est prête à supprimer ce seuil. L’affaire porte sur une loi du Mississippi qui interdit la plupart des avortements au-delà de quinze semaines de grossesse, bien avant que le fœtus soit viable.
+Mercredi, lorsque la Cour examinera l’affaire la plus importante en matière d’avortement depuis une génération, l’une des principales questions sera de savoir si sa majorité conservatrice est prête à supprimer ce seuil. L’affaire porte sur une loi du Mississippi qui interdit la plupart des avortements au-delà de quinze semaines, bien avant que le fœtus soit viable.
 
 La Cour pourrait abandonner entièrement la jurisprudence issue de l’arrêt *Roe*, ce qui permettrait aux États d’interdire l’avortement à tout stade de la grossesse. Mais certains juges au moins pourraient chercher un moyen de valider la loi du Mississippi sans revenir expressément sur l’arrêt *Roe*. Il leur faudrait alors abandonner le seuil de viabilité et lui substituer un autre critère qui permettrait de fixer la limite à quinze semaines.
 
@@ -55,11 +57,11 @@ Ces deux arguments manquaient de sérieux, ont répliqué les avocats de la seul
 
 The AUKUS alliance drew considerable attention when it was announced in September. It became a reality on Monday 22 November, when Australia formally committed to acquiring nuclear-powered submarines under the joint defence programme with Britain and the United States.
 
-Australia’s defence minister, Peter Dutton, signed an agreement with the British and American diplomats authorising their countries to exchange ‘information on naval nuclear propulsion’. It is the first agreement to be signed and made public since the three countries announced that they were joining forces to address mounting strategic tensions between the United States and China in the Pacific.
+Australia’s defence minister, Peter Dutton, joined the British and American diplomats in signing an agreement authorising their countries to exchange ‘information on naval nuclear propulsion’. It is the first agreement to be signed and made public since the three countries announced that they were joining forces to address mounting strategic tensions between the United States and China in the Pacific.
 
 The announcement of the alliance had been accompanied by Australia’s cancellation of a huge contract worth 90 billion Australian dollars (55 billion euros) for the purchase of twelve conventionally powered French submarines. The cancellation caused a lasting rift between Paris and Canberra.
 
-The agreement would help Australia complete an eighteen-month study into the acquisition of submarines, Mr Dutton said in Canberra after signing it at a ceremony with Michael Goldman, the US chargé d’affaires, and Victoria Treadell, the British high commissioner to Australia.
+The agreement would help Australia complete an eighteen-month study into the acquisition of submarines, Mr Dutton said in Canberra at the close of the signing ceremony with Michael Goldman, the US chargé d’affaires, and Victoria Treadell, the British high commissioner to Australia.
 
 *Adapted from Le Monde.*
 
@@ -116,7 +118,7 @@ The way investors enter a market also matters. Buying existing homes leaves the 
 > Pour *to what extent*, cherchez ce qui devrait déclencher une intervention et ce qui devrait en limiter la portée. Pour *why*, reliez chaque mesure envisagée au problème précis qu’elle traiterait.
 
 > [!INDICATION]
-> Sélectionnez une intervention publique évoquée dans le texte et un exemple d’investissement dans des logements. Demandez-vous quels effets la même règle pourrait avoir sur chacun.
+> Choisissez une mesure évoquée dans l’éditorial. Quels effets pourrait-elle avoir sur le rachat de logements existants et sur le financement de logements neufs ?
 
 #### Solution
 
