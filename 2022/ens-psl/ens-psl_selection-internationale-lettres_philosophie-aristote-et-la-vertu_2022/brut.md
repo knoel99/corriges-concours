@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite du 7 février 2022 dure deux heures. Elle porte sur un extrait de l’*Éthique à Nicomaque* (livre II, chapitre 1, traduction de J. Tricot). Les quatre questions conduisent de la présentation d’Aristote à la distinction entre deux sortes de vertus, puis à la définition de la vertu morale et à l’explication de l’habitude, du juste milieu et de la prudence.
@@ -40,7 +42,7 @@ Le chapitre 4 du même livre précise les conditions de l’action accomplie ver
 
 **a. Habitude.** L’habituation est l’exercice répété des actes par lequel se forme une disposition. Le débutant peut accomplir un acte conforme à la justice en suivant les indications d’un éducateur ou les prescriptions des lois. Il apprend progressivement à discerner ce qui rend l’acte juste et à le choisir pour lui-même. Le cercle apparent se résout ainsi, car les actions conformes à la vertu précèdent la capacité d’agir pleinement à partir de la disposition acquise (II, 1 et II, 4). Cette éducation touche les plaisirs et les peines. Le plaisir qu’un agent trouve à maîtriser ses appétits témoigne par exemple de la formation de la modération (II, 3). La répétition d’actes injustes peut aussi fixer une disposition à l’injustice.
 
-**b. Juste milieu.** Le juste milieu est la mesure appropriée de l’affect ou de l’action entre un excès et un défaut. Le courage règle la crainte et l’assurance entre la lâcheté et la témérité (II, 7). Ce milieu est relatif à nous. Au chapitre 6, la ration appropriée pour le lutteur Milon diffère de celle qui convient à un débutant. De même, dans l’action, la mesure se juge d’après les circonstances, le motif et les personnes concernées. Elle peut exiger beaucoup de fermeté. Le milieu, en ce sens, est un sommet du point de vue de l’excellence. Aristote exclut du domaine du milieu certains actes, comme le vol, qu’il juge blâmables en eux-mêmes (II, 6).
+**b. Juste milieu.** Le juste milieu est la mesure appropriée de l’affect ou de l’action entre un excès et un défaut. Le courage règle la crainte et l’assurance entre la lâcheté et la témérité. Le lâche éprouve trop de crainte et manque d’assurance, tandis que le téméraire a trop d’assurance (II, 7). Ce milieu est relatif à nous. Au chapitre 6, la ration appropriée pour le lutteur Milon diffère de celle qui convient à un débutant. De même, dans l’action, la mesure se juge d’après les circonstances, le motif et les personnes concernées. Elle peut exiger beaucoup de fermeté. Le milieu, en ce sens, est un sommet du point de vue de l’excellence. Aristote exclut du domaine du milieu certains actes, comme le vol, qu’il juge blâmables en eux-mêmes (II, 6).
 
 **c. Prudence (*phronesis*).** La prudence est la vertu intellectuelle pratique qui permet de bien délibérer au sujet des biens humains et de juger ce qu’il convient de faire (VI, 5). Elle exige à la fois des repères généraux et l’expérience des situations particulières (VI, 7–8). Dans une situation de danger, elle permet d’estimer s’il convient de s’exposer, à quel moment et dans quel but. L’habileté à trouver des moyens efficaces peut servir des fins diverses. La prudence suppose que la fin visée soit bonne. La vertu morale rend droite cette fin, et la prudence détermine comment bien agir pour l’atteindre. La vertu morale au sens plein et la prudence se requièrent ainsi mutuellement (VI, 12–13).
 
