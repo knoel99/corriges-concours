@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon consiste à traduire un passage du français vers l’allemand. La notice de la session 2023 situe l’épreuve à la page 10 du fascicule *Épreuve de spécialité* (LC 363).
+Le thème de spécialité de l’ENS de Lyon consiste à traduire un passage du français vers l’allemand. L’extrait d’*Une bête aux aguets* de Florence Seyvos (2020) figure à la page 10 du fascicule *Épreuve de spécialité* (LC 363). L’épreuve dure quatre heures et l’usage de tout dictionnaire est interdit.
 
 **Problématique** — Comment restituer en allemand le sens, le registre et le rythme du passage français ?
 
@@ -16,8 +18,10 @@ Le thème de spécialité de l’ENS de Lyon consiste à traduire un passage du 
 
 #### Solution
 
-**Le passage français manque.** La mention « La garde de l’épreuve de spécialité nomme l’ENS de Lyon » décrit la couverture du fascicule. La notice ne fournit aucune phrase du thème.
+Gegen Ende meiner Grundschulzeit hatte ich Christine kennengelernt. Sie war eine gute Schülerin, ruhig, fast unscheinbar. In den Pausen mochte sie es nicht, einer Gruppe anzugehören. Sie ging von einer zur anderen und hielt sich dabei immer ein wenig im Hintergrund.
 
-## Bilan
+Ich mochte sie auf Anhieb wegen dieser sanften, ganz unbeabsichtigten Frechheit. Sie sah den Erwachsenen immer direkt in die Augen und bekam manchmal Ärger, bloß weil sie ganz sie selbst war. Wenn man sie tadelte, senkte sie den Blick nicht. Ihre Wangen wurden ein wenig rot, und ihre Stirn blieb vor Unverständnis gerunzelt. Oft schickte man sie auf einen Platz ganz hinten im Klassenzimmer, obwohl sie niemanden störte. Ich sorgte dafür, dass ich neben ihr saß. Ich wollte ihr als Blitzableiter dienen. Wochenlang sprachen wir kaum miteinander, doch unsere Freundschaft wuchs. Nach und nach gewöhnten wir uns daran, unsere freien Nachmittage miteinander zu verbringen.
 
-La traduction allemande reste à établir à partir de la page 10, avec la consigne et les éventuelles notes qui accompagnent le passage.
+Ich mochte ihr etwas dreieckiges Gesicht, ihr sehr feines dunkelblondes Haar, ihre mandelförmigen Augen und ihre lange, gerade Nase. Ich liebte es, sie zu betrachten, besonders wenn sie Klavier spielte und mich dabei nicht ansah. Und ich liebte es, ihr zuzuhören. Sie sagte mir dann: „Ich muss Klavier üben“, und ich setzte mich so hin, dass ich sie gut im Blick hatte. Sie hatte Angst, ich könnte mich langweilen. Sie warnte mich: „Ich fange mit meinen Technikübungen an. Das wird dir lang vorkommen.“ Dann spielte sie Tonleitern und Übungen, eine nach der anderen. Mir wurde nie langweilig. Nichts mochte ich so sehr wie die Momente, in denen sie an einem Stück arbeitete und unermüdlich dieselbe schwierige Stelle wiederholte, bis zu zwanzig oder dreißig Mal. „Nervt dich das nicht?“, fragte sie mich. „Gar nicht“, antwortete ich. Weder ihr noch mir selbst konnte ich erklären, welch unendlichen Trost mir diese Wiederholung spendete. Und ich ging nach Hause, diese Stelle wie eingraviert im Kopf. Sie blieb mir für immer so vertraut wie die Sonne, der Regen oder die Stimme meiner Mutter.
+
+Nach Florence Seyvos, *Ein Tier auf der Lauer*, 2020.
