@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures porte sur le Trambus du Pays basque. Le terminus de Garròs sert d’application à l’enseignement spécifique Architecture et construction. Les deux copies sont indépendantes et tous les documents réponses sont à rendre, même vierges. Le sujet autorise la calculatrice en mode examen ou la calculatrice sans mémoire de type collège.
@@ -43,7 +45,7 @@ Sans action, l’étude du DT1 prévoit **30 % de voitures supplémentaires en d
 
 Le DT1 indique 365 274 personnes au début du mois d’août et 160 000 hors saison. L’augmentation est la différence des deux effectifs.
 
-$$\Delta P = P_{\mathrm{août}} - P_{\mathrm{hors\ saison}}$$
+$$\Delta P = P_{\text{août}} - P_{\mathrm{hors\ saison}}$$
 
 $$\boxed{\Delta P = 205\,274\ \text{personnes}}$$
 
@@ -145,9 +147,9 @@ Cela représente **environ 84 % des émissions du diesel** sur le cycle de vie �
 
 Pour expliciter le calcul relatif, on rapporte la masse évitée à celle du diesel.
 
-$$t_{\mathrm{évité}} = \frac{\Delta m}{m_{\mathrm{diesel}}}$$
+$$t_{\text{évité}} = \frac{\Delta m}{m_{\mathrm{diesel}}}$$
 
-$$t_{\mathrm{évité}} \simeq 84{,}2\ \%$$
+$$t_{\text{évité}} \simeq 84{,}2\ \%$$
 
 > [!METHODE]
 > On peut contrôler le résultat par deux chemins. Soustraire les deux masses revient à multiplier l’écart entre les facteurs d’émission par la distance commune et à effectuer la conversion.
@@ -159,7 +161,7 @@ $$t_{\mathrm{évité}} \simeq 84{,}2\ \%$$
 
 #### Solution
 
-La motorisation électrique évite en circulation les émissions de CO₂ et de polluants à l’échappement d’un moteur diesel. Elle réduit le bruit et améliore le confort. Sur l’ensemble du cycle de vie, le DT2 donne une empreinte carbone bien plus faible pour le VEB. **Le choix est pertinent sur le plan écologique au vu de ce bilan et de la réduction des nuisances locales.**
+La motorisation électrique évite en circulation les émissions de CO₂ et de polluants à l’échappement d’un moteur diesel. Elle réduit le bruit et améliore le confort. D’après le DT2, le VEB est aussi plus économique pour la collectivité si l’on tient compte des coûts sanitaires des pollutions atmosphérique et sonore ainsi que de l’impact sur le climat. Sur l’ensemble du cycle de vie, le DT2 donne une empreinte carbone bien plus faible pour le VEB. **Le choix est pertinent sur le plan écologique au vu de ce bilan et de la réduction des nuisances locales.**
 
 > [!PIEGE]
 > Le roulage sans émissions à l’échappement coexiste avec une empreinte sur le cycle de vie. Le chiffre du DT2 comprend notamment la fabrication et la fourniture d’énergie.
@@ -217,7 +219,7 @@ Une puissance en kW indique le rythme auquel l’énergie est fournie. La capaci
 
 #### Solution
 
-Dans un sens de circulation, le DT4 prévoit les départs suivants le vendredi, chaque limite horaire étant comptée une seule fois.
+Pour le vendredi, on compte dans un sens les départs du DT4 en incluant le début de chaque plage et en excluant sa fin. Le dernier départ compté est donc celui de 23 h 30.
 
 | Plage horaire | Intervalle entre départs | Départs dans un sens |
 | --- | ---: | ---: |
@@ -348,7 +350,7 @@ La recharge vaut exactement $\frac{125}{3}\ \mathrm{kWh}$ dans le modèle. On pe
 
 Le niveau au départ perd environ 5,33 kWh à chaque couple trajet–recharge. Le départ le plus défavorable est donc le seizième, après 15 couples.
 
-$$E_{\mathrm{départ,16}} = E_0 - 15\bigl(E_{\mathrm{trajet}} - E_{\mathrm{charge}}\bigr)$$
+$$E_{\text{départ},16} = E_0 - 15\bigl(E_{\mathrm{trajet}} - E_{\mathrm{charge}}\bigr)$$
 
 Il reste alors **70 kWh**, ce qui permet de consommer les 47 kWh du dernier trajet. **Le bus peut assurer les huit allers-retours dans les conditions du bilan, avec biberonnage aux terminus.**
 
@@ -375,7 +377,7 @@ Au 1/20, l’abscisse de 1 830 mm donne 91,5 mm à partir de l’origine et l’
 
 #### Solution
 
-$$P = (m_{\mathrm{enveloppe}} + m_{\mathrm{éléments\ internes}})\,g$$
+$$P = (m_{\mathrm{enveloppe}} + m_{\text{éléments internes}})\,g$$
 
 $$P = (144 + 120)\times 9{,}81\ \mathrm{N}$$
 
@@ -476,7 +478,7 @@ Pour la solution 1, le quotient $30/2{,}48$ vaut environ 12,1. Les éléments co
 
 #### Solution
 
-$$m_{\mathrm{bloc}} = \rho_{\mathrm{béton}}\,V_{\mathrm{bloc}}$$
+$$m_{\mathrm{bloc}} = \rho_{\text{béton}}\,V_{\mathrm{bloc}}$$
 
 $$m_{\mathrm{bloc}} = 2\,700 \times 0{,}77\ \mathrm{kg}$$
 
@@ -525,6 +527,8 @@ On retient **2 jours de fond de forme** et **6 jours de pose**. Sur le DRS2, la 
 
 La solution 2 s’achève au jour 31. **La solution 1 est la plus rapide d’après le planning fourni**, avec un repliement achevé au jour 30.
 
+Cette comparaison conserve les dates préremplies du DRS2. Du jour 15 au jour 18, à raison de trois éléments par jour (DTS4), la pose de la solution 1 ne couvre que 12 éléments. Les 13 éléments prévus en QA.1 sans jeu entre eux demanderaient un temps de pose supplémentaire.
+
 Le jour 12 constitue le chevauchement entre le fond de forme et la pose. Après les jours 13 et 14 grisés, il reste cinq jours de pose, du 15 au 19. Cinq des six jours de remblaiement occupent la semaine suivante et le dernier tombe le 29.
 
 > [!METHODE]
@@ -562,7 +566,7 @@ $$V_0 = h\,b\,L$$
 
 $$\boxed{V_0 = 2{,}376\ \mathrm{m^3}}$$
 
-Reporter 2,376 m³ pour le volume de calcul, soit 2 m³ à l’unité. Les quantités de matériaux s’obtiennent avec $V_0$ avant arrondi. Les 680 L de gravillons par m³ donnent 1 088 kg/m³ avec la masse volumique de 1,6 kg/L. Le rapport massique eau/ciment de 0,5 donne 175 kg d’eau par m³, soit 175 L/m³.
+Dans la case « Volume » du DRS3, inscrire **2 m³** après arrondi à l’unité. Les quantités de matériaux s’obtiennent avec $V_0$ avant arrondi. Les 680 L de gravillons par m³ donnent 1 088 kg/m³ avec la masse volumique de 1,6 kg/L. Le rapport massique eau/ciment de 0,5 donne 175 kg d’eau par m³, soit 175 L/m³.
 
 | Constituant | Quantité pour 1 m³ de béton | Quantité pour la longrine, à l’unité |
 | --- | ---: | ---: |
@@ -596,7 +600,7 @@ $$V = 1{,}03\,V_0$$
 
 $$\boxed{V = 2{,}44728\ \mathrm{m^3}}$$
 
-On multiplie la surface ou le volume par le prix unitaire correspondant. Avec le temps unitaire $u$ de 1,3 h/m³, la durée du préparateur est $t = uV$ et son coût est $C_{\mathrm{préparation}} = 25t$ en euros.
+On multiplie la surface ou le volume par le prix unitaire correspondant. Avec le temps unitaire $u$ de 1,3 h/m³, la durée du préparateur est $t = uV$ et son coût est $C_{\text{préparation}} = 25t$ en euros.
 
 | Poste du DRS4 | Quantité | Coût |
 | --- | ---: | ---: |
@@ -718,14 +722,14 @@ Le rayon sur le DRS5 est $r_\mathrm{plan} = 7\ \mathrm{m}/500$, soit **14 mm**. 
 
 | Zone du plan | Centres $(x,y)$ en mm sur le DRS5 |
 | --- | --- |
-| Lisière haute et dégagement du haut | (21, 13), (34, 12), (58, 12), (78, 18), (94, 24), (53, 25), (108, 44) |
+| Lisière haute et dégagement du haut | (9, 0), (21, 13), (34, 12), (58, 12), (78, 18), (94, 24), (53, 25), (108, 44) |
 | Travée haute | (37, 34), (70, 34), (36, 45), (57, 45), (89, 45), (56, 56), (76, 56), (91, 56) |
-| Travée médiane | (41, 68), (97, 68), (31, 69), (77, 69), (112, 69), (60, 80), (86, 80), (112, 81), (112, 89), (31, 91), (41, 91), (82, 91), (99, 91), (112, 91) |
+| Travée médiane | (41, 68), (97, 68), (31, 69), (77, 69), (112, 69), (60, 80), (86, 80), (112, 81), (31, 91), (41, 91), (82, 91), (99, 91), (112, 91) |
 | Travée basse | (60, 103), (71, 103), (112, 105), (30, 113), (46, 114), (74, 114), (92, 114), (56, 125), (107, 125) |
 | Places isolées du bas | (36, 138), (43, 148), (60, 148) |
 | Rive et dégagements à droite | (0, 24), (0, 46), (−1, 70), (−1, 92), (−1, 116), (11, 120), (17, 35), (17, 59), (16, 81), (16, 97) |
-| Rive gauche | (128, 58), (137, 76), (138, 83), (139, 90), (138, 96), (136, 103), (129, 121), (116, 134) |
-| Bordure basse et accès | (78, 136), (95, 136), (84, 153), (110, 153), (6, 161), (21, 138), (21, 151) |
+| Rive gauche | (128, 58), (137, 76), (138, 83), (138, 96), (136, 103), (129, 121), (116, 134) |
+| Bordure basse et accès | (78, 136), (95, 136), (84, 153), (110, 153), (41, 159), (6, 161), (21, 138), (21, 151) |
 
 Les disques se recouvrent sur les places, les allées et l’accès dans le modèle de l’épreuve. Les centres dans les dégagements indiquent des emplacements d’îlots ponctuels.
 

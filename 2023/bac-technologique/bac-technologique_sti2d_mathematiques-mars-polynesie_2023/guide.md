@@ -4,16 +4,16 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité Physique-Chimie et Mathématiques dure 3 h. Une calculatrice en mode examen ou une calculatrice sans mémoire de type collège est autorisée.
 
-| Exercice | Points | Notions mobilisées |
-| --- | --- | --- |
-| 1 — Sécurité d’un four à pyrolyse | 4 | Effet Joule, capacité thermique massique, limite et seuil de température. |
-| 2 — Une mesure originale de température | 6 | Mesure d’un temps de propagation, vitesse du son, température absolue et précision des mesures. |
-| 3 — Mathématiques | 4 | Croissance comparée, dérivation et variations, écriture exponentielle de nombres complexes. |
-| 4 — Traitement de milieux biologiques naturels | 6 | Dose surfacique, réactions acide-base, pH, concentration et quantité de matière. |
+- **Exercice 1 — Sécurité d’un four à pyrolyse (4 points)** · Effet Joule, capacité thermique massique, limite et seuil de température.
+- **Exercice 2 — Une mesure originale de température (6 points)** · Mesure d’un temps de propagation, vitesse du son, température absolue et précision des mesures.
+- **Exercice 3 — Mathématiques (4 points)** · Croissance comparée, dérivation et variations, écriture exponentielle de nombres complexes.
+- **Exercice 4 — Traitement de milieux biologiques naturels (6 points)** · Dose surfacique, réactions acide-base, pH, concentration et quantité de matière.
 
 Les définitions, conversions et applications directes sont accessibles dès la première lecture. Le choix de l’argument du nombre complexe et les conclusions sur la précision de la mesure ou la pertinence du traitement demandent une justification. Une répartition possible est de consacrer environ 35 minutes à chacun des exercices à 4 points et 45 minutes à chacun des exercices à 6 points. Il reste alors 20 minutes pour relire les unités, les calculs et les conclusions.
 
@@ -202,13 +202,11 @@ P (réception) <--------- onde sonore --------- R (émission)
 
 #### Solution
 
-| Matériel | Rôle dans l’expérience |
-| --- | --- |
-| Générateur et émetteur à ultrasons | Déclencher une salve sonore à un instant identifiable. |
-| Récepteur à ultrasons | Détecter l’arrivée de la salve. |
-| Oscilloscope à deux voies ou interface d’acquisition | Visualiser le signal de départ et celui de réception pour relever leur décalage. |
-| Mètre et thermomètre | Mesurer la distance entre l’émetteur et le récepteur et relever la température de l’air. |
-| Enceinte à température réglable ou plusieurs locaux à des températures différentes | Répéter la mesure à plusieurs températures. |
+- **Générateur et émetteur à ultrasons** pour déclencher une salve sonore à un instant identifiable.
+- **Récepteur à ultrasons** pour détecter l’arrivée de la salve.
+- **Oscilloscope à deux voies ou interface d’acquisition** pour visualiser le signal de départ et celui de réception et relever leur décalage.
+- **Mètre et thermomètre** pour mesurer la distance entre l’émetteur et le récepteur et relever la température de l’air.
+- **Enceinte à température réglable ou plusieurs locaux à des températures différentes** pour répéter la mesure à plusieurs températures.
 
 On fixe l’écartement des appareils pour la série de mesures. La première voie de l’oscilloscope reçoit le signal de départ du générateur et la seconde le signal du récepteur. Le décalage entre les deux signaux fournit la durée utilisée pour calculer chaque vitesse.
 
@@ -379,10 +377,13 @@ $$
 
 On reporte aussi la limite obtenue en a).
 
-| $x$ | $0$ | | $1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | $0$ | $\nearrow$ | $1/\mathrm e$ | $\searrow$ | $0$ |
+$$
+\begin{array}{c|ccccc}
+x & 0 & & 1 & & +\infty \\ \hline
+\text{Signe de } f'(x) & & + & 0 & - & \\ \hline
+\text{Variations de } f & 0 & \nearrow & \dfrac{1}{\mathrm e} & \searrow & 0
+\end{array}
+$$
 
 Ainsi, $f$ croît sur $[0\,;\,1]$ puis décroît sur $[1\,;\,+\infty[$. **La valeur maximale est $1/\mathrm e$, atteinte en $1$.**
 
@@ -530,7 +531,7 @@ $$
 ### Q7
 
 > [!INDICATION]
-> Isoler le logarithme dans la relation de Q6 et appliquer la fonction puissance de base 10 aux deux membres.
+> Isoler le logarithme dans la relation de Q6 et appliquer la fonction exponentielle de base 10 aux deux membres.
 
 #### Solution
 

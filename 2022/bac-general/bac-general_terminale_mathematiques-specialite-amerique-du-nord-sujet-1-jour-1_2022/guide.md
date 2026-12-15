@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. La calculatrice avec mode examen actif ou la calculatrice sans mémoire de type collège est autorisée. Les quatre exercices sont indépendants et valent chacun 7 points. Le candidat en choisit trois, puis le total est ramené sur 20. Les quatre sont traités ici.
@@ -101,7 +103,7 @@ $$
 
 #### Solution
 
-Le choix du vélo est un succès de probabilité $\frac23$ chaque jour. Les 20 journées forment donc 20 épreuves de Bernoulli indépendantes de même paramètre. Puisque $X$ compte les succès, **$X$ suit la loi binomiale de paramètres $20$ et $\frac23$.**
+Le choix du vélo est un succès de probabilité $\frac23$ chaque jour. Les 20 journées forment donc 20 épreuves de Bernoulli de même paramètre. Leur indépendance est donnée par l’énoncé. Puisque $X$ compte les succès, **$X$ suit la loi binomiale de paramètres $20$ et $\frac23$.**
 
 ### Q2.b
 

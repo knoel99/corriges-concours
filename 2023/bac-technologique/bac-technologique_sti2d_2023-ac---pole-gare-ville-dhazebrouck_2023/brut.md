@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 2023-AC - Pôle Gare ville dHazebrouck 2023 · Corrigé
+# Bac technologique STI2D — 2023-AC - Pôle Gare de la ville d’Hazebrouck 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 

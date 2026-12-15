@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences physiques et chimiques en laboratoire dure trois heures. Elle suit la transformation du jus de raisin, de l’étude de la maturité jusqu’aux contrôles liés à la fermentation et à la qualité du vin. Les quatre exercices sont obligatoires et indépendants. Le document réponse de la page 13 est à rendre avec la copie.
@@ -360,15 +362,14 @@ Pour un code de 400, la première condition échoue et la deuxième est vraie, c
 
 #### Solution
 
-On divise la tension par le quantum de Q4. Avec le quantum arrondi à $4{,}9\,\mathrm{mV}$,
+On divise la tension par le quantum de Q4 sans arrondi intermédiaire.
 
-$$\frac{2{,}09\,\mathrm{V}}{4{,}9\,\mathrm{mV}}\simeq426{,}53$$
+$$\frac{2{,}09\,\mathrm{V}}{5{,}0\,\mathrm{V}/1\,023}=427{,}614$$
 
-L’entier le plus proche est **427**, le seuil bas de la plage verte dans le programme. En conservant le quotient $5{,}0\,\mathrm{V}/1023$ comme pas de conversion, on trouve
+L’arrondi à l’entier le plus proche donne **428**. Si le convertisseur conserve seulement la partie entière du quotient, on obtient **427**, le seuil bas de la plage verte dans le programme. L’énoncé ne précise pas la convention de conversion en entier. Les deux codes se trouvent dans la branche qui allume la DEL verte.
 
-$$\frac{2{,}09\,\mathrm{V}}{5{,}0\,\mathrm{V}/1023}\simeq427{,}614$$
-
-L’arrondi au plus proche donne alors **428**. Le pas d’affichage d’un centième de volt est du même ordre que le pas de conversion d’environ cinq millivolts. Les deux codes se trouvent dans la branche qui allume la DEL verte.
+> [!PIEGE]
+> Arrondir dès le départ le quantum à $4{,}9\,\mathrm{mV}$ donne un quotient voisin de $426{,}53$. L’arrondi au plus proche donne alors 427, soit un code de moins qu’avec le quantum conservé jusqu’au bout.
 
 ### Q9
 
@@ -378,7 +379,7 @@ L’arrondi au plus proche donne alors **428**. Le pas d’affichage d’un cent
 #### Solution
 
 - **Stabilité.** Après une perturbation, la température évolue vers un régime établi.
-- **Rapidité.** Le temps de réponse mesure le délai nécessaire pour atteindre la zone de tolérance autour de la valeur finale.
+- **Rapidité.** Le temps de réponse mesure le délai nécessaire pour que la température entre dans la zone de tolérance autour de sa valeur finale et y reste.
 - **Précision.** L’écart restant entre la température régulée et la consigne en régime permanent mesure la précision.
 
 ### Q10
@@ -497,7 +498,7 @@ $$\boxed{c_{\text{référence}}=123{,}25\,\mu\mathrm{m}}$$
 > Dans la formule de l’énoncé, identifier la mesure à tester, la valeur de référence et l’incertitude placée au dénominateur.
 
 > [!INDICATION]
-> Prendre la valeur absolue de l’écart entre les deux résultats. Le numérateur et le dénominateur doivent être exprimés tous deux en micromètres.
+> Prendre la valeur absolue de l’écart entre les deux résultats. Exprimer le numérateur et le dénominateur dans la même unité, par exemple en micromètres.
 
 #### Solution
 

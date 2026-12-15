@@ -4,19 +4,21 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’histoire des arts du lundi 20 mars 2023, code 23AHDAME1, dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Le candidat traite **un seul sujet** et inscrit son choix sur sa copie. Les sujets 1 et 2 sont des compositions argumentées sur cinq documents. Le sujet 3 est une dissertation qui demande de construire ses exemples. Pour chacun, le guide propose un plan possible.
 
 Sur les 210 minutes, prévoir environ 15 minutes pour prendre connaissance des sujets et choisir, 40 minutes pour établir le plan, 140 minutes pour rédiger et 15 minutes pour relire. Pour le sujet 1, réserver une place au brouillon aux observations faites pendant les auditions.
 
-## Sujet 1 — Le voyage des artistes en Italie, XVIIe-XIXe siècles
+## Sujet 1 — Les ruines et le voyage des artistes en Italie, XVIIe-XIXe siècles
 
 ### Présentation du sujet
 
 « Le voyage des artistes en Italie XVIIe-XIXe siècles : comment les artistes abordent-ils les ruines ? » Le dossier associe un récit, un dessin, une photographie, une peinture et un extrait musical. La difficulté tient au rapprochement de ces médiums, dont chacun offre une autre manière de saisir un vestige ou de transmettre un motif antique.
 
-Les auditions sont prévues après la prise de connaissance des sujets, puis 45 minutes et 1 h 30 après le début de l’épreuve. La première sert à identifier les grands moments de l’extrait. Lors de la deuxième, relever un changement perceptible et son emplacement approximatif. La troisième permet de confirmer ce qu’on a entendu et de choisir l’observation à intégrer à la copie. L’extrait est annoncé dans le dossier conservé, qui en fournit la notice.
+Les auditions sont prévues après la prise de connaissance des sujets, puis 45 minutes et 1 h 30 après le début de l’épreuve. La première sert à identifier les grands moments de l’extrait. Lors de la deuxième, relever un changement perceptible et son emplacement approximatif. La troisième permet de confirmer ce qu’on a entendu et de choisir l’observation à intégrer à la copie. Le dossier conservé contient la notice de l’extrait, sans la piste sonore.
 
 ### Analyse du sujet
 
@@ -59,10 +61,10 @@ Le raisonnement suit trois opérations. Le relevé donne des formes à étudier,
 
 ##### Solution
 
-- **I.1 — Le dessin comme exercice d’observation.** Chez Hubert Robert (doc. 2, p. 4), le vase s’élève sur son socle au premier plan. La sanguine distingue le relief figuré de la panse et les cannelures. Les arcades du Colisée, à droite et au fond, sont tracées avec des contrastes plus faibles. Le personnage assis, tourné vers le vase avec un carton sur les genoux, rend visible une pratique du voyage d’étude. La variété des traces du crayon traduit des degrés d’attention et de distance.
+- **I.1 — Le dessin comme exercice d’observation.** Chez Hubert Robert (doc. 2, p. 4), le vase s’élève sur son socle au premier plan. La sanguine distingue le relief figuré de la panse et les godrons, motifs allongés à bout arrondi qui ornent le bas de la vasque. Les arcades du Colisée, à droite et au fond, sont tracées avec des contrastes plus faibles. Le personnage assis, tourné vers le vase avec un carton sur les genoux, rend visible une pratique du voyage d’étude. La variété des traces du crayon traduit des degrés d’attention et de distance.
 - **I.2 — Le cadrage photographique comme choix de documentation.** Chez Zola (doc. 3, p. 5), les blocs qui arrivent jusqu’au bord inférieur de la photographie se détachent par leurs faces claires et leurs creux sombres. La proximité de l’appareil met en valeur le relief visible sur le bloc incliné près du centre. Les colonnes et la ville à l’arrière-plan situent ces fragments. Le négatif sur verre conserve un état visible du site, choisi par un point de vue et un cadrage.
 
-*Transition.* À la dispersion des blocs répond la ville qui entoure le Forum. La disposition actuelle du site devient un moyen de percevoir le temps écoulé.
+*Transition.* À la dispersion des blocs répond la ville qui entoure le Forum. La disposition du site en 1894 devient un moyen de percevoir le temps écoulé.
 
 #### Partie II — Éprouver la durée et la fragilité
 
@@ -72,7 +74,7 @@ Le raisonnement suit trois opérations. Le relevé donne des formes à étudier,
 ##### Solution
 
 - **II.1 — Du fragment qui tombe à la méditation.** Chez Chateaubriand (doc. 1, p. 3), le trajet des salles ouvertes jusqu’à l’emplacement de la Bibliothèque prépare une rencontre fortuite. Le bruit et la poussière se dissipent à l’instant, les plantes repousseront le lendemain et la pierre demeurera pendant des siècles. Ce changement d’échelle transforme une observation concrète en réflexion sur les empires et sur la mortalité. La beauté du paysage et l’attrait pour les restes antiques s’accompagnent de la tristesse de les voir disparaître.
-- **II.2 — Voir ensemble des temps différents.** Dans le dessin de Robert, les plantes entourent le socle antique et dépassent du rebord du vase. On peut rapprocher cette intégration de la végétation du dédale de Tivoli. La photographie de Zola met des blocs sculptés au voisinage de façades de son temps. Le rapprochement des trois œuvres fait apparaître des situations différentes de survivance. La nature repousse dans le récit et le dessin, tandis que le cadrage de Zola situe les fragments au sein d’une ville qui continue de se construire autour d’eux.
+- **II.2 — Voir ensemble des temps différents.** Dans le dessin de Robert, les plantes entourent le socle antique et dépassent du rebord du vase. On peut rapprocher cette intégration de la végétation du dédale de Tivoli. La photographie de Zola met des blocs sculptés au voisinage des façades de la ville à l’arrière-plan. Le rapprochement des trois œuvres fait apparaître des situations différentes de survivance. La nature repousse dans le récit et le dessin, tandis que le cadrage de Zola situe les fragments au sein d’une ville qui continue de se construire autour d’eux.
 
 *Transition.* Plusieurs temps sont déjà présents sur les sites visités. L’artiste peut aller plus loin en rapprochant dans l’œuvre des formes recueillies en des lieux différents.
 
@@ -86,8 +88,8 @@ Le raisonnement suit trois opérations. Le relevé donne des formes à étudier,
 
 ##### Solution
 
-- **III.1 — Le voyage fournit un répertoire pour le caprice.** Dans *Ruines fantastiques avec Saint Augustin et un enfant* (doc. 4, p. 6), des colonnes, arcs et statues peuplent des façades disloquées. L’édifice de droite, éclairé sous un ciel sombre, domine de petites figures et une embarcation. Le tableau donne à un épisode chrétien un décor recomposé où les traces du passé participent à la mise en scène. Robert utilise aussi la liberté du montage lorsqu’il réunit le Vase Borghèse et le Colisée dix ans environ après la fin de son séjour à Rome.
-- **III.2 — Le même héritage circule entre arts.** Le titre *Le Triomphe de Bacchus* de Debussy (doc. 5, notice p. 2) renvoie au dieu antique que rappelle le cortège dionysiaque représenté sur le Vase Borghèse. La notice identifie le début du *Divertissement*, premier mouvement d’une composition de 1882 pour piano à quatre mains. Une figure mythologique devient le sujet d’une composition instrumentale du XIXe siècle. Cette reprise complète les usages du vestige matériel par un exemple de réinvention d’un motif antique.
+- **III.1 — Le voyage fournit un répertoire pour le caprice.** Dans *Ruines fantastiques avec Saint Augustin et un enfant* (doc. 4, p. 6), des colonnes, arcs et statues peuplent des façades disloquées. L’édifice de droite, éclairé sous un ciel sombre, domine de petites figures et une embarcation. Le tableau donne à un épisode chrétien un décor recomposé où les traces du passé participent à la mise en scène. Robert utilise aussi la liberté du montage lorsqu’il réunit le Vase Borghèse et le Colisée dix ans environ après la fin de son séjour à Rome. À l’époque du voyage, le vase était conservé à la villa Borghèse, loin du Colisée.
+- **III.2 — Le même héritage circule entre arts.** Le titre *Le Triomphe de Bacchus* de Debussy (doc. 5, notice p. 2) renvoie au dieu antique que rappelle le cortège dionysiaque représenté sur le Vase Borghèse. La notice identifie le début du *Divertissement*, premier mouvement d’une composition de 1882 pour piano à quatre mains. Le catalogue de l’enregistrement précise l’indication de tempo *Allegro* (vif), absente de la notice du sujet. On peut rapprocher cet élan des attitudes des danseurs et du musicien qui souffle dans les deux tuyaux d’un aulos sur la frise dessinée par Robert. Cette analogie ne suppose pas que le vase ait inspiré Debussy. Avec la musique, ce qui survit de l’Antiquité est un motif mythologique qui peut se transmettre indépendamment du vestige matériel.
 
 > [!METHODE]
 > À l’écoute, noter le paramètre que l’on perçoit, son évolution et l’effet produit. Par exemple, repérer si deux registres du piano dialoguent, si un motif se répète ou si une variation d’intensité change le caractère. Lier ensuite une observation vérifiée au sens que l’on donne au titre et au dossier.
@@ -96,7 +98,7 @@ Le raisonnement suit trois opérations. Le relevé donne des formes à étudier,
 
 | Document | Repère exploitable | Place dans le plan |
 | --- | --- | --- |
-| 1. François-René de Chateaubriand, « Tivoli et la villa Adriana », *Voyage en Italie*, extrait du 12 décembre, édition de 2015 | Chute de la pierre, retour des plantes, image de la disparition des empires | II |
+| 1. François-René de Chateaubriand, « Tivoli et la villa Adriana », *Voyage en Italie*, extrait du 12 décembre 1803, édition de 2015 | Chute de la pierre, retour des plantes, image de la disparition des empires | II |
 | 2. Hubert Robert, *Le Dessinateur du Vase Borghèse*, vers 1775, sanguine | Le dessin dans le dessin, la construction de la profondeur, l’association du vase et du Colisée | I, II et III |
 | 3. Émile Zola, *Ruines : blocs sculptés du Forum à Rome*, 1894, négatif sur verre | Blocs proches du bord inférieur et profondeur urbaine | I et II |
 | 4. François de Nomé, *Ruines fantastiques avec Saint Augustin et un enfant*, 1623, huile sur toile | Édifice éclairé et changement d’échelle entre façades et figures | III |
@@ -174,7 +176,7 @@ Le raisonnement part de la reconnaissance du métier, poursuit par la maîtrise 
 ##### Solution
 
 - **I.1 — Leyster démontre qu’elle peint.** Dans l’*Autoportrait* vers 1630 (doc. 2, p. 9), la peintre se retourne vers le spectateur. Ses pinceaux, la palette et la toile du violoniste relient le regard au geste de travail. La pose instantanée et l’étoffe peinte avec soin joignent à la présentation sociale de l’artiste une démonstration de son aisance. La guilde de Saint-Luc de Haarlem, à laquelle Leyster est admise en 1633, donne un cadre à la reconnaissance du métier.
-- **I.2 — Labille-Guiard rend publique la transmission.** L’*Autoportrait avec deux élèves* de 1785 (doc. 4, p. 11) rassemble la maîtresse et deux élèves, en un format de plus de deux mètres de haut. La robe et la lumière hiérarchisent les figures. L’une des élèves s’incline vers la toile, dont le revers occupe une grande place. La scène donne à voir une peintre qui assure une formation. Exposé au Salon, deux ans après sa réception à l’Académie royale, le tableau présente cette activité à un public et l’inscrit dans la vie artistique parisienne.
+- **I.2 — Labille-Guiard rend publique la transmission.** L’*Autoportrait avec deux élèves* de 1785 (doc. 4, p. 11) rassemble la maîtresse et deux élèves, en un format de plus de deux mètres de haut. La robe et la lumière hiérarchisent les figures. L’une des élèves s’incline vers la toile, dont le revers occupe une grande place. La scène donne à voir une peintre qui assure une formation. Exposé au Salon deux ans après la réception de Labille-Guiard à l’Académie royale, le tableau présente cette activité à un public et l’inscrit dans la vie artistique parisienne.
 
 *Transition.* Le pinceau désigne une compétence visible. L’appareil de Krull permet de prolonger cette affirmation tout en réglant la manière dont le public accède à son visage.
 
@@ -186,7 +188,7 @@ Le raisonnement part de la reconnaissance du métier, poursuit par la maîtrise 
 ##### Solution
 
 - **II.1 — Krull met l’appareil au centre.** Dans l’*Autoportrait à l’icarette* (doc. 1, p. 8), le cadrage laisse peu de place au décor. Les mains et les poignets clairs se détachent du vêtement sombre. La silhouette de l’appareil, devant les yeux et tournée vers l’avant, occulte une grande partie de la physionomie. Krull organise la manière dont elle se laisse voir. La cigarette participe à l’allure qu’elle se donne et l’appareil atteste la pratique qu’elle revendique.
-- **II.2 — ORLAN fait du visage une forme transformable.** Dans *Refiguration. Self Hybridation n°2* (doc. 3, p. 10), l’agrandissement, le profil doré, le volume de la tête et le fond bleu imposent une figure recomposée. Le visage associe des traits reconnaissables comme humains à un aspect sculptural. La transformation ouvre un espace d’invention à partir de l’image du corps. On peut rapprocher les deux photographies. Chez Krull, l’instrument intervient dans la scène même. Chez ORLAN, la recomposition se lit dans le visage produit.
+- **II.2 — ORLAN fait du visage une forme transformable.** Dans *Refiguration. Self Hybridation n°2* (doc. 3, p. 10), l’agrandissement, le profil doré, le volume de la tête et le fond bleu imposent une figure recomposée. ORLAN combine par ordinateur sa photographie avec l’image d’une sculpture précolombienne. L’allongement du crâne emprunté à cette sculpture invite à interroger ce qui passe pour beau d’une culture à l’autre. La transformation ouvre un espace d’invention à partir de l’image du corps. On peut rapprocher les deux photographies. Chez Krull, l’instrument intervient dans la scène même. Chez ORLAN, la recomposition se lit dans le visage produit.
 
 > [!METHODE]
 > Sur une image, relever un détail du dispositif, dire à quel endroit il agit sur le regard et formuler un effet. L’analyse du cadrage et de la surface permet ensuite de justifier, au lieu de la présupposer, une interprétation en termes d’autonomie.
@@ -303,7 +305,7 @@ Le plan change d’échelle, du corps au cadre de vie, puis aux programmes desti
 ##### Solution
 
 - **II.1 — Une forme peut être réinventée en fonction d’un savoir-faire.** Conseillère en arts appliqués au Japon à partir de 1940, Perriand travaille avec les praticiens de techniques locales. La chaise longue en bambou présentée en 1941 conserve l’attention à la position du corps. Sa structure et ses lames courbes exploitent les possibilités d’un matériau et d’un assemblage différents de ceux de la version métallique. La comparaison montre que la fonction est un point de départ pour des choix esthétiques et techniques situés.
-- **II.2 — Les arts concourent à un cadre de vie.** Avec *Proposition d’une synthèse des arts* en 1955 à Tokyo, Perriand fait dialoguer ses meubles et des œuvres de Fernand Léger et de Le Corbusier. On peut étudier le changement de point de vue que cette mise en relation propose. À mesure que l’on se déplace, les volumes du mobilier, les surfaces des œuvres et la couleur sont saisis ensemble. L’exposition transpose à l’échelle d’un lieu la question de l’accord formel déjà soulevée par un objet d’usage.
+- **II.2 — Les arts concourent à un cadre de vie.** Avec *Proposition d’une synthèse des arts* en 1955 à Tokyo, Perriand fait dialoguer ses meubles et des œuvres de Fernand Léger et de Le Corbusier. Les chaises *Ombre* disposées autour d’une grande table en bois massif invitent à imaginer le regard d’un convive sur les céramiques de Léger et les tapisseries de Le Corbusier. À mesure que l’on se déplace, les volumes du mobilier, les surfaces des œuvres et la couleur sont saisis ensemble. L’exposition transpose à l’échelle d’un lieu la question de l’accord formel déjà soulevée par un objet d’usage.
 
 *Transition.* Associer plusieurs arts dans un espace habité engage les conditions de la commande et de la fabrication. L’organisation du logement est aussi une question sociale.
 
@@ -359,6 +361,8 @@ Charlotte Perriand accorde à l’art une place constitutive dans la vie quotidi
 
 Retenir, pour un exemple de design ou d’architecture, la chaîne qui va du matériau et de la forme au geste de l’usager. Les comparer à plusieurs échelles permet de traiter aussi des sujets sur les rapports entre industrie et artisanat, sur l’intérieur domestique ou sur la conception d’équipements collectifs.
 
-## Bilan
+---
+
+**Bilan général**
 
 Organiser le brouillon par arguments. Dans les compositions, inscrire sous chacun les documents à comparer et relever le détail qui justifie le rapprochement. Dans la dissertation, lier chaque référence à l’étape du raisonnement qu’elle éclaire. À la relecture, vérifier la continuité des transitions et la précision des noms, dates et attributions.

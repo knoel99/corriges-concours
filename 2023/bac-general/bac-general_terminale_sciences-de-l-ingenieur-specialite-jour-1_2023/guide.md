@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 mars 2023 dure 4 heures et comprend deux parties obligatoires, rédigées sur des copies séparées.
@@ -63,7 +65,7 @@ Dans les deux configurations, la verticale du poids passe du côté de la surfac
 
 #### Solution
 
-Sur la plage de mesure, $U_S$ est une fonction affine de l’angle numérique $\theta$ exprimé en degrés. Entre $-45^\circ$ et $+45^\circ$, la tension augmente de $5\ \mathrm V$ pour un écart de $90^\circ$. La pente vaut
+Sur la plage de mesure, $U_S$ est une fonction affine de l’angle $\theta$ exprimé en degrés. Entre $-45^\circ$ et $+45^\circ$, la tension augmente de $5\ \mathrm V$ pour un écart de $90^\circ$. La pente vaut
 
 $$
 a=\frac{5\ \mathrm V}{90^\circ}.
@@ -203,7 +205,7 @@ Fin
 
 ## Sous-partie 2 — Comment assurer l’élévation de la turbine ?
 
-Les positions du bras inférieur se déduisent de sa liaison au châssis. La course obtenue sur le DR2 et la puissance lue sur la simulation permettent de vérifier le dimensionnement des vérins.
+Les positions du bras inférieur se déduisent de sa liaison au châssis. La course obtenue sur le DR2 et la puissance calculée à partir de l’effort et de la vitesse simulés permettent de vérifier le dimensionnement des vérins.
 
 ### Q1.8
 
@@ -353,7 +355,7 @@ La pression et le débit renseignent une liaison hydraulique. En mécanique, une
 | Vérins d’inclinaison vers le mécanisme de la turbine | **Force $F$ en N** | **Vitesse linéaire $v$ en $\mathrm{m\,s^{-1}}$** |
 | Moteur hydraulique vers la turbine | **Couple $C$ en $\mathrm{N\,m}$** | **Vitesse angulaire $\omega$ en $\mathrm{rad\,s^{-1}}$** |
 | Chaque moteur de propulsion vers sa chenille | Couple $C$ en $\mathrm{N\,m}$ | Vitesse angulaire $\omega$ en $\mathrm{rad\,s^{-1}}$ |
-| Sortie de chaque chenille | **Force tangentielle de propulsion $T$ en N** | **Vitesse d’avance $V$ en $\mathrm{m\,s^{-1}}$** |
+| Sortie de chaque chenille | **Force tangentielle de propulsion $T_{\mathrm{g}}$ ou $T_{\mathrm{d}}$ en N** | **Vitesse d’avance $V$ en $\mathrm{m\,s^{-1}}$** |
 
 Les paires en gras correspondent aux cadres à remplir sur le DR3.
 
@@ -367,7 +369,7 @@ Les paires en gras correspondent aux cadres à remplir sur le DR3.
 
 #### Solution
 
-Le véhicule se déplace à vitesse constante en ligne droite. Son accélération est nulle. Dans la figure 13, l’axe $\vec{x}_1$ est orienté vers le haut de la pente. La composante normale est perpendiculaire à cet axe. La projection de l’effort de propulsion y est positive et le poids contribue par $-mg\sin\alpha$.
+Le véhicule se déplace à vitesse constante en ligne droite. Son accélération est nulle. Dans la figure 13, l’axe $\vec{x}_1$ est orienté vers le haut de la pente. La composante normale est perpendiculaire à cet axe. Les efforts des chenilles gauche et droite s’additionnent sur cet axe, ce qui donne $T=T_{\mathrm{g}}+T_{\mathrm{d}}$. Le poids contribue par $-mg\sin\alpha$.
 
 $$
 T-mg\sin\alpha=0

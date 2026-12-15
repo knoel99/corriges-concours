@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de la session 2023, en architecture et construction, porte sur le siège de Hérault habitat à Montpellier. L’épreuve dure 20 minutes, après une heure de préparation, avec 10 minutes pour exposer les conclusions. Les questions 1 à 5 étudient l’installation photovoltaïque en toiture du bâtiment R+5. Les questions 6 à 10 vérifient les performances énergétiques du bâtiment et de sa façade.
@@ -51,7 +53,7 @@ L’affichage en kWh·m⁻² cumulés permet de lire l’irradiation annuelle gl
 
 #### Solution
 
-Le DTR3 donne une irradiation annuelle globale dans le plan des modules $H_{\mathrm{IGP}}$ de 1 524 kWh·m⁻²·an⁻¹. La surface captante $S$ vaut 252,84 m². Le DTR2 donne un rendement de 17,74 % pour les modules de 290 Wc. Le rendement de l’onduleur est de 98,2 %. La fraction de pertes $p$ due au câblage et à la température vaut 0,10, d’où un facteur de conservation de 0,90.
+Le DTR3 donne une irradiation annuelle globale dans le plan des modules $H_{\mathrm{IGP}}$ de 1 524 kWh·m⁻²·an⁻¹. Dans le modèle simplifié du sujet, on assimile la surface des modules $S$ aux 252,84 m² de cellules indiqués sur la figure 3. Le DTR2 donne un rendement de 17,74 % pour les modules de 290 Wc. Le rendement de l’onduleur est de 98,2 %. La fraction de pertes $p$ due au câblage et à la température vaut 0,10, d’où un facteur de conservation de 0,90.
 
 $$
 E_F = H_{\mathrm{IGP}}\,S\,\eta_{\mathrm{PV}}\,\eta_{\mathrm{ond}}\,(1-p)
@@ -163,7 +165,7 @@ $$
 L’isolant seul dépasse déjà les 5,40 m²·K·W⁻¹ demandés. Les couches et les résistances superficielles s’additionnent pour la façade.
 
 $$
-R_{\text{façade}} = R_{\mathrm{si}} + R_{\mathrm{se}} + R_{\mathrm{plâtre}} + R_{\mathrm{béton}} + R_{\mathrm{isolant}} + R_{\mathrm{air}}
+R_{\text{façade}} = R_{\mathrm{si}} + R_{\mathrm{se}} + R_{\text{plâtre}} + R_{\text{béton}} + R_{\mathrm{isolant}} + R_{\mathrm{air}}
 $$
 
 $$

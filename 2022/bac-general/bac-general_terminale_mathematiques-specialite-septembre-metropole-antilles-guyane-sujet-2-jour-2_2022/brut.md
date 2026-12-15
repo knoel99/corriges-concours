@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures propose quatre exercices de sept points. Le candidat en choisit trois et le total est ramené sur vingt. Une calculatrice en mode examen actif ou une calculatrice sans mémoire de type collège est autorisée.
@@ -179,7 +181,7 @@ $$
 
 ## Exercice 2 — Suites, fonctions
 
-Le QCM demande uniquement la lettre de chaque réponse. Les calculs ci-dessous justifient les choix.
+Le QCM demande le numéro de chaque question et la lettre choisie. Les justifications ci-dessous ne sont pas exigées à l’examen.
 
 ### Q11
 

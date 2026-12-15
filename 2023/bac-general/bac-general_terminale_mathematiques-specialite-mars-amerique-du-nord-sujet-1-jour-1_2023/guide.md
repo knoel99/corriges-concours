@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les quatre exercices valent chacun cinq points et peuvent être traités dans l’ordre de son choix. La calculatrice est autorisée avec le mode examen actif, ainsi que la calculatrice sans mémoire de type collège.
@@ -37,13 +39,28 @@ $$
 
 L’application numérique donne $P(D)=0{,}03$. Les probabilités du deuxième niveau sont conditionnées par la catégorie choisie. Par exemple, au nœud $M$, le poids de la branche vers $\overline R$ vaut $1-P_M(R)$. On procède de la même façon pour les deux autres catégories.
 
-Le tableau donne toutes les branches de l’**arbre pondéré**.
+On obtient l’**arbre pondéré** suivant.
 
-| Branche issue du point de départ | Poids | Branche vers $R$ | Branche vers $\overline R$ |
-| :---: | :---: | :---: | :---: |
-| $M$ | $0{,}69$ | $0{,}73$ | $0{,}27$ |
-| $N$ | $0{,}28$ | $0{,}49$ | $0{,}51$ |
-| $D$ | $0{,}03$ | $0{,}35$ | $0{,}65$ |
+$$
+\bullet
+\begin{cases}
+\xrightarrow{0{,}69} M
+\begin{cases}
+\xrightarrow{0{,}73} R \\
+\xrightarrow{0{,}27} \overline R
+\end{cases} \\[6pt]
+\xrightarrow{0{,}28} N
+\begin{cases}
+\xrightarrow{0{,}49} R \\
+\xrightarrow{0{,}51} \overline R
+\end{cases} \\[6pt]
+\xrightarrow{0{,}03} D
+\begin{cases}
+\xrightarrow{0{,}35} R \\
+\xrightarrow{0{,}65} \overline R
+\end{cases}
+\end{cases}
+$$
 
 ### Q2
 
@@ -187,7 +204,7 @@ $$
 
 #### Solution
 
-**a)** Chaque déchet doit être non recyclable, avec une probabilité égale à $1-0{,}6514$. Comme les tirages sont indépendants, on multiplie cette probabilité par elle-même autant de fois qu’il y a de tirages.
+**a)** Chaque déchet doit être non recyclable, avec une probabilité égale à $1-0{,}6514$. Comme les tirages sont indépendants, on calcule le produit de $n$ facteurs égaux à $0{,}3486$, un par tirage.
 
 $$
 \boxed{p_n=(0{,}3486)^n}
@@ -293,10 +310,15 @@ $$
 \boxed{g(c)=\ln(3)-2}
 $$
 
-| $x$ | $-\infty$ | | $c$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | $+\infty$ | ↘ | $\ln(3)-2$ | ↗ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & c & & +\infty \\
+\hline
+g'(x) & & - & 0 & + & \\
+\hline
+g(x) & +\infty & \searrow & \ln(3)-2 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q3
 
@@ -342,9 +364,13 @@ L’intervalle a bien une amplitude de $0{,}1$. Comme $\alpha$ et $0$ appartienn
 
 La branche décroissante est au-dessus de l’axe des abscisses avant le zéro $\alpha$, puis en dessous. La branche croissante est en dessous de l’axe avant son zéro $0$, puis au-dessus. Au point de raccord $c$, la valeur de $g$ est strictement négative.
 
-| $x$ | $]-\infty\,;\,\alpha[$ | $\alpha$ | $]\alpha\,;\,0[$ | $0$ | $]0\,;\,+\infty[$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $g(x)$ | $+$ | $0$ | $-$ | $0$ | $+$ |
+$$
+\begin{array}{c|ccccc}
+x & ]-\infty\,;\,\alpha[ & \alpha & ]\alpha\,;\,0[ & 0 & ]0\,;\,+\infty[ \\
+\hline
+\text{Signe de }g(x) & + & 0 & - & 0 & +
+\end{array}
+$$
 
 ## Exercice 2 · Partie B — Étude de la fonction $f$
 
@@ -402,10 +428,15 @@ $$
 \lim_{x\to+\infty}f(x)=+\infty
 $$
 
-| $x$ | $-\infty$ | | $\alpha$ | | $0$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $0$ | ↗ | $f(\alpha)$ | ↘ | $0$ | ↗ | $+\infty$ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & \alpha & & 0 & & +\infty \\
+\hline
+f'(x) & & + & 0 & - & 0 & + & \\
+\hline
+f(x) & 0 & \nearrow & f(\alpha) & \searrow & 0 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q3
 
@@ -466,11 +497,15 @@ On a $\overrightarrow{BC}=(0\,;\,-6\,;\,6)$ et $\overrightarrow{BD}=(5\,;\,-9\,;
 
 Dans le membre de gauche de la proposition c, la substitution donne les valeurs suivantes.
 
-| Point | Valeur de $4x+y+z-21$ |
-| :---: | :---: |
-| $B$ | $12+6+3-21$ |
-| $C$ | $12+9-21$ |
-| $D$ | $32-3-8-21$ |
+$$
+\begin{array}{c|c}
+\text{Point} & \text{Valeur de }4x+y+z-21 \\
+\hline
+B & 12+6+3-21 \\
+C & 12+9-21 \\
+D & 32-3-8-21
+\end{array}
+$$
 
 Les trois valeurs sont nulles. Le plan de la proposition c contient les trois points, donc c’est bien $(BCD)$. **Réponse c.**
 
@@ -759,12 +794,16 @@ La largeur et la longueur tendent chacune vers $\sqrt{11}$. Leur différence ten
 
 **a)** Avant la boucle, `L` et `ℓ` contiennent les dimensions de $R_0$. Un tour calcule d’abord la nouvelle longueur en faisant la moyenne des deux anciennes dimensions. La largeur est ensuite calculée en divisant $11$ par cette nouvelle longueur. On peut suivre les calculs avec des fractions exactes.
 
-| Tours effectués | Longueur | Largeur |
-| :---: | :---: | :---: |
-| $0$ | $5$ | $\dfrac{11}{5}$ |
-| $1$ | $\dfrac{18}{5}$ | $\dfrac{55}{18}$ |
-| $2$ | $\dfrac{599}{180}$ | $\dfrac{1980}{599}$ |
-| $3$ | $\dfrac{715201}{215640}$ | $\dfrac{2372040}{715201}$ |
+$$
+\begin{array}{c|c|c}
+\text{Tours effectués} & \text{Longueur} & \text{Largeur} \\
+\hline
+\rule{0pt}{1.65em}0 & 5 & \dfrac{11}{5} \\[10pt]
+1 & \dfrac{18}{5} & \dfrac{55}{18} \\[10pt]
+2 & \dfrac{599}{180} & \dfrac{1980}{599} \\[10pt]
+3 & \dfrac{715201}{215640} & \dfrac{2372040}{715201}
+\end{array}
+$$
 
 La ligne `return` arrondit les deux résultats à six décimales et place la largeur avant la longueur. **L’appel `heron(3)` renvoie**
 

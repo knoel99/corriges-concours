@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de mathématiques de la filière TSI, durée 4 heures, calculatrices interdites. Le sujet comporte **trois problèmes indépendants**, pour **46 questions** au total.
@@ -26,12 +28,14 @@ $$\chi_A(x) = \det(x I_3 - A) = \det\begin{pmatrix} x-2 & 1 & -1 \\ 0 & x-1 & -1
 
 En développant selon la première colonne :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \chi_A(x) &= (x-2)\big[(x-1)^2 - 1\big] + \big[(-1) + (x-1)\big] \\
 &= (x-2)\,x(x-2) + (x-2) \\
 &= (x-2)\big[x(x-2) + 1\big] \\
 &= (x-2)(x-1)^2.
-\end{aligned}$$
+\end{aligned}
+$$
 
 $$\boxed{\chi_A(x) = (x-2)(x-1)^2.}$$
 
@@ -109,7 +113,7 @@ Par la formule de changement de base (la matrice dans la base canonique s'obtien
 
 $$\boxed{A = P T P^{-1}.}$$
 
-### Partie III — Calcul des puissances de T et expression de un, vn, wn
+### Partie III — Calcul des puissances de $T$ et expression de $u_n$, $v_n$, $w_n$
 
 ### Q9
 
@@ -137,13 +141,15 @@ $$\boxed{N^n = 0 \text{ pour tout entier } n \geq 2.}$$
 
 #### Solution
 
-$D$ et $N$ commutent, donc la formule du binôme s'applique ; comme $N^k = 0$ pour $k \geq 2$ :
+Pour $n \geq 1$, la commutation de $D$ et $N$ (Q9) permet d'appliquer la formule du binôme. Comme $N^k = 0$ pour $k \geq 2$ (Q10), on obtient
 
 $$T^n = (D + N)^n = D^n + n D^{n-1} N.$$
 
 Or $D^n = \operatorname{diag}(2^n, 1, 1)$ et $D^{n-1} N = N$ (l'entrée $(2,3)$ de $N$ est multipliée par $d_2^{\,n-1} = 1$), d'où
 
 $$\boxed{T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}.}$$
+
+Pour $n=0$, la matrice obtenue est bien $I_3=T^0$.
 
 ### Q12
 
@@ -328,20 +334,51 @@ $$\boxed{\lim_{x \to 0^+} f(x) = +\infty.}$$
 
 #### Solution
 
-D'après Q24-Q26, $f$ est décroissante sur $]0;+\infty[$, tend vers $+\infty$ en $0^+$ et vers $0$ en $+\infty$ (asymptote horizontale d'équation $y = 0$). De plus $f$ est convexe : en dérivant deux fois sous le signe somme (licite sur tout $[a,b] \subset \,]0;+\infty[$ par domination),
+D'après Q24-Q26, $f$ est décroissante sur $]0;+\infty[$, tend vers $+\infty$ en $0^+$ et vers $0$ en $+\infty$. Les deux axes sont donc asymptotes à la courbe.
 
-$$f''(x) = \int_0^1 \frac{t^{x-1}(\ln t)^2}{1+t}\,\mathrm{d}t > 0.$$
+Pour $0<x\leq y$, la différence $t^{x-1}-t^{y-1}$ est positive ou nulle sur $]0,1]$ (Q24). Comme $1+t\geq 1$, on obtient par Q16
 
-On place les points d'abscisses $1$ et $2$ : $f(1) = \ln 2 \simeq 0{,}7$ et $f(2) = 1 - \ln 2 \simeq 0{,}3$ (Q19). Allure de la courbe (représentation graphique non reproduite en texte dans ce format ; on en donne l'allure et les éléments caractéristiques) :
+$$
+\begin{aligned}
+0\leq f(x)-f(y) &\leq \int_0^1 (t^{x-1}-t^{y-1})\,\mathrm{d}t \\
+&= \frac{1}{x}-\frac{1}{y}.
+\end{aligned}
+$$
+
+Cet encadrement assure la continuité de $f$ sur $]0;+\infty[$. De plus, pour $0<h<x$,
+
+$$f(x-h)+f(x+h)-2f(x)=\int_0^1 \frac{t^{x-h-1}(1-t^h)^2}{1+t}\,\mathrm{d}t>0.$$
+
+À pas $h$ fixé, la baisse de $f$ est donc moins forte entre $x$ et $x+h$ qu'entre $x-h$ et $x$.
+
+Dans un repère orthonormé, on place $A(1\,;\ln 2)$ et $B(2\,;1-\ln 2)$ (Q19), d'ordonnées respectives proches de $0{,}7$ et $0{,}3$.
 
 ```text
-f(x)
- +∞ |*
-    |  *
-    |    *  (1 ; 0,7)
-    |       *  (2 ; 0,3)
-   0 +-------------------------> x
-    0      1     2
+    ↑ y
+    │       ↑
+    │       │
+  2 ┤       │
+    │       ╲
+    │        │
+    │        ╲
+    │         │
+    │         ╲
+    │          ╲
+    │           ╲
+    │            ╲
+    │             ╲
+  1 ┤              ╲
+    │               ╲
+    │                ╲_
+0,7 ┤··················╲A╲
+    │                   · ╲__
+    │                   ·    ╲___
+    │                   ·        ╲______
+0,3 ┤···································╲───B──────___
+    │                   ·                   ·         ────────────…
+    │                   ·                   ·
+  0 └───────────────────┬───────────────────┬───────────────────┬────→ x
+                        1                   2                   3
 ```
 
 ### Partie IV — Équivalent de f en +∞
@@ -382,7 +419,7 @@ $$\boxed{f(x) \sim \frac{1}{2x} \quad (x \to +\infty).}$$
 
 #### Solution
 
-La série géométrique $\sum_{n \geq 0} x^n$ a pour rayon de convergence $R = 1$ (règle de d'Alembert : $\left|\frac{x^{n+1}}{x^n}\right| = |x|$), et pour $|x| < 1$ :
+La série géométrique $\sum_{n \geq 0} x^n$ a pour rayon de convergence $R = 1$ (règle de d'Alembert avec $\left|\frac{x^{n+1}}{x^n}\right| = |x|$ pour $x \neq 0$), et pour $|x| < 1$ :
 
 $$\boxed{\sum_{n=0}^{+\infty} x^n = \frac{1}{1-x}.}$$
 
@@ -398,7 +435,7 @@ $$\boxed{\sum_{n=1}^{+\infty} n x^{n-1} = \frac{1}{(1-x)^2}.}$$
 
 #### Solution
 
-Pour $|x| < 1$, $\frac{1}{1-t} = \sum_{n \geq 0} t^n$ ; en intégrant terme à terme entre $0$ et $x$ :
+Pour $|x| < 1$, tout $t$ entre $0$ et $x$ vérifie $|t| < 1$. On peut donc intégrer terme à terme la série géométrique de Q31 sur ce segment. On obtient
 
 $$-\ln(1-x) = \int_0^x \frac{\mathrm{d}t}{1-t} = \sum_{n=0}^{+\infty} \frac{x^{n+1}}{n+1} = \sum_{n=1}^{+\infty} \frac{x^n}{n}.$$
 
@@ -410,7 +447,7 @@ $$\boxed{\ln(1-x) = -\sum_{n=1}^{+\infty} \frac{x^n}{n}, \quad \text{rayon de co
 
 #### Solution
 
-L'événement $[X = n]$ signifie « $n-1$ Faces suivis d'un Pile », donc, par indépendance des lancers :
+L'événement $[X = n]$ se réalise si et seulement si les $n-1$ premiers lancers donnent Face et le $n$-ième donne Pile. Par indépendance des lancers,
 
 $$X(\Omega) = \mathbb{N}^* \quad \text{et} \quad \boxed{\mathbb{P}(X = n) = (1-p)^{n-1} p \quad (n \geq 1).}$$
 
@@ -512,15 +549,13 @@ $$\boxed{\mathbb{P}(N = k) \leq (1-p)^{k-1}.}$$
 
 #### Solution
 
-$N$ est à valeurs dans $\mathbb{N}^*$, donc $\mathbb{E}(N) = \sum_{k \geq 1} k\,\mathbb{P}(N=k)$ existe dans $\mathbb{R}_+ \cup \{+\infty\}$. D'après Q43 :
+Comme $N$ est à valeurs dans $\mathbb{N}^*$, il suffit de prouver la convergence de la série de terme général $k\,\mathbb{P}(N=k)$. D'après Q43, pour tout $k\geq 1$,
 
-$$\sum_{k=1}^{+\infty} k\,\mathbb{P}(N=k) \leq \sum_{k=1}^{+\infty} k(1-p)^{k-1} < +\infty$$
+$$0\leq k\,\mathbb{P}(N=k) \leq k(1-p)^{k-1}.$$
 
-(car $0 < 1-p < 1$, série dérivée géométrique convergente, Q32). Donc $N$ admet une espérance finie, et par la formule des probabilités totales (Q38) :
+La série majorante converge d'après Q32 car $0<1-p<1$. Par comparaison, $N$ admet une espérance finie. En remplaçant $\mathbb{P}(N=k)$ par son expression de Q38, on obtient
 
 $$\mathbb{E}(N) = \sum_{k=1}^{+\infty} k \sum_{n=k}^{+\infty} \frac{p(1-p)^{n-1}}{n} = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\, p(1-p)^{n-1}.$$
-
-(Tous les termes sont positifs : la double somme est licite.)
 
 $$\boxed{\mathbb{E}(N) = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\, p(1-p)^{n-1}.}$$
 
@@ -528,7 +563,7 @@ $$\boxed{\mathbb{E}(N) = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\,
 
 #### Solution
 
-En intervertissant l'ordre de sommation (termes positifs) :
+On utilise l'interversion des sommes admise par l'énoncé, puis l'identité $\sum_{k=1}^n k = \frac{n(n+1)}{2}$.
 
 $$\mathbb{E}(N) = \sum_{n=1}^{+\infty} \sum_{k=1}^{n} \frac{k}{n}\, p(1-p)^{n-1} = \sum_{n=1}^{+\infty} \frac{p(1-p)^{n-1}}{n} \times \frac{n(n+1)}{2}.$$
 
@@ -552,8 +587,8 @@ C'était prévisible : si $X = n$, la boule piochée porte un numéro $k \in \{1
 
 ## Bilan
 
-- **Problème 1** : $\chi_A(x) = (x-2)(x-1)^2$ ; $A$ trigonalisable (polynôme caractéristique scindé), inversible ($\det A = 2$), non diagonalisable ($\dim\ker(A-I_3) = 1 < 2$) ; dans la base $B$, $A = P T P^{-1}$ avec $T = D + N$, $N^2 = 0$, donc $T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}$ et $A^n = P T^n P^{-1}$ ; finalement $u_n = n+1$, $v_n = n+1-2^n$, $w_n = 1-2^n$.
+- **Problème 1** : $\chi_A(x) = (x-2)(x-1)^2$ ; $A$ trigonalisable (polynôme caractéristique scindé), inversible ($\det A = 2$), non diagonalisable ($\dim\ker(A-I_3) = 1 < 2$) ; $T$ représente $f$ dans la base $B$, d'où $A = P T P^{-1}$ avec $T = D + N$, $N^2 = 0$, donc $T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}$ et $A^n = P T^n P^{-1}$ ; finalement $u_n = n+1$, $v_n = n+1-2^n$, $w_n = 1-2^n$.
 - **Problème 2** : $f(x) = \int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t$ est définie sur $]0;+\infty[$, décroissante, encadrée par $\frac{1}{2x} \leq f(x) \leq \frac{1}{x}$, avec $f(1) = \ln 2$, $f(2) = 1-\ln 2$, $f(n) = (-1)^{n-1}\ln 2 + (-1)^n \sum_{k=0}^{n-2} \frac{(-1)^k}{k+1}$ pour $n \geq 2$, $\lim_{0^+} f = +\infty$, $\lim_{+\infty} f = 0$ et $f(x) \sim \frac{1}{2x}$ en $+\infty$ (via $f(x)+f(x+1) = \frac{1}{x}$ et la monotonie).
 - **Problème 3** : $X$ suit la loi géométrique de paramètre $p$ et $\mathbb{E}(X) = \frac{1}{p}$ ; $\mathbb{P}(N=k) = \sum_{n \geq k} \frac{p(1-p)^{n-1}}{n} \leq (1-p)^{k-1}$ ; $\mathbb{P}(N=1) = -\frac{p\ln p}{1-p}$ ; $X$ et $N$ ne sont pas indépendantes ($[X=1] \cap [N=2] = \varnothing$) ; $\mathbb{E}(N) = \frac{1}{2}\left(1 + \frac{1}{p}\right) \leq \mathbb{E}(X)$, prévisible car $N \leq X$.
 
-Méthodes à retenir : développer un déterminant selon une ligne/colonne judicieusement choisie (Q1) ; critère de diagonalisabilité via la dimension des sous-espaces propres (Q4) ; changement de base $A = P T P^{-1}$ et récurrence pour les puissances (Q7-Q8, Q14) ; décomposition $D + N$ avec $N$ nilpotente et binôme (Q9-Q11) ; critère de Riemann et équivalents pour les intégrales (Q16-Q18) ; factorisation de $a^n - b^n$ pour sommer (Q20-Q21) ; comparaison de fonctions positives sous l'intégrale pour la monotonie et les encadrements (Q24-Q25, Q29-Q30) ; séries géométrique et dérivée, $\ln(1-x) = -\sum x^n/n$ (Q31-Q33, Q39) ; formule des probabilités totales et positivité pour intervertir des sommes (Q38, Q44-Q45).
+Méthodes à retenir : développer un déterminant selon une ligne/colonne judicieusement choisie (Q1) ; critère de diagonalisabilité via la dimension des sous-espaces propres (Q4) ; changement de base $A = P T P^{-1}$ et récurrence pour les puissances (Q7-Q8, Q14) ; décomposition $D + N$ avec $N$ nilpotente et binôme (Q9-Q11) ; critère de Riemann et équivalents pour les intégrales (Q16-Q18) ; factorisation de $a^n - b^n$ pour sommer (Q20-Q21) ; comparaison de fonctions positives sous l'intégrale pour la monotonie et les encadrements (Q24-Q25, Q29-Q30) ; séries géométrique et dérivée, $\ln(1-x) = -\sum x^n/n$ (Q31-Q33, Q39) ; formule des probabilités totales (Q38), comparaison de séries (Q44) et interversion admise en Q45.

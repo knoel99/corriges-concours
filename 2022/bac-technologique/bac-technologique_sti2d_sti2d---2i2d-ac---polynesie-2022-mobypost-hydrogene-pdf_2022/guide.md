@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D - 2I2D AC - polynesie-2022 MobyPost Hydrogène pdf 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D AC, Polynésie 2022 — MobyPost et l’hydrogène · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -62,7 +64,7 @@ $$
 $$
 
 > [!METHODE]
-> Dans une colonne empilée, chaque nombre correspond à la hauteur d’un segment exprimée dans l’unité de l’axe. Pour calculer la part d’un secteur, diviser sa demande par la somme des demandes de l’année. Le résultat est un nombre sans unité, que l’on écrit en pourcentage.
+> Dans le DT1.2, chacun des six nombres inscrits dans la colonne de 2050 donne la demande d’un secteur. Pour les années précédentes, le nombre au-dessus de chaque colonne indique le total annuel. Pour calculer la part d’un secteur, diviser sa demande par la somme des demandes de l’année. Le résultat est un nombre sans unité, que l’on écrit en pourcentage.
 
 ### Q1.3
 
@@ -92,7 +94,7 @@ L’utilisation d’une ressource fossile peut entraîner des **émissions de CO
 
 #### Solution
 
-MAHYTEC propose le **stockage d’hydrogène gazeux comprimé** en réservoir composite et le **stockage à basse pression sous forme d’hydrures métalliques**, dit stockage solide.
+D’après le DT1.4, MAHYTEC propose le **stockage d’hydrogène gazeux comprimé à haute pression** en réservoir composite et le **stockage à basse pression sous forme d’hydrures métalliques**, dit stockage solide.
 
 > [!METHODE]
 > Dans un hydrure métallique, l’hydrogène est absorbé par un matériau solide. La formulation « stockage solide » décrit donc le support de stockage.
@@ -307,7 +309,7 @@ $$
 E_u = (19{,}2 \times 0{,}65 + 0{,}82 \times 0{,}012 \times 685 + 0{,}011 \times 685)\,\mathrm{MJ}
 $$
 
-Il faut **26,8 MJ pour 100 km**. Comme 1 kWh vaut 3,6 MJ, cela donne
+On obtient 26,7554 MJ, soit environ **26,8 MJ pour 100 km**. Comme 1 kWh vaut 3,6 MJ, on divise la valeur non arrondie par 3,6.
 
 $$
 \boxed{E_u \simeq 7{,}43\,\mathrm{kWh}\ \text{pour }100\,\mathrm{km}}
@@ -627,7 +629,7 @@ Sur le DR2.1, compléter les cadres comme suit.
 
 #### Solution
 
-La carte du DT2.1 associe Kamsar au code **Am**, soit un **climat tropical de mousson**. Toutes les températures mensuelles moyennes dépassent 18 °C. Les précipitations annuelles dépassent 1 500 mm et le mois le plus sec reçoit moins de 60 mm. Le DT2.2 confirme ces critères avec 2 049 mm par an et des mois secs à 0 mm.
+La carte du DT2.1 associe Kamsar au code **Am**, soit un **climat tropical de mousson**. Selon ce document, le climat tropical (A) se caractérise par des températures mensuelles moyennes supérieures à 18 °C, l’absence de saison hivernale et des précipitations annuelles supérieures à l’évaporation annuelle. Pour le régime de mousson (m), les précipitations annuelles dépassent 1 500 mm et le mois le plus sec reçoit moins de 60 mm. Le DT2.2 confirme ces deux seuils avec 2 049 mm par an et des mois secs à 0 mm.
 
 La somme des douze précipitations mensuelles donne le cumul auquel s’applique le seuil de 1 500 mm. Le cumul et la forte concentration des pluies, au-delà de 400 mm par mois de juillet à septembre, sont cohérents avec le régime de mousson.
 
@@ -766,9 +768,12 @@ $$
 \boxed{L_{\text{nord}} \simeq 1{,}10\,\mathrm{m}}
 $$
 
+Sur la coupe du DR2.2 au 1/100, on mesure environ 2,4 cm au sud et 1,5 cm au nord. Les débords correspondants de **2,4 m au sud et 1,5 m au nord** dépassent les deux minima. La position représentée protège donc les deux façades à 13 h aux quatre dates étudiées, comme le montrent les simulations.
+
 La protection des façades est et ouest se vérifie avec les rayons plus bas du matin et de l’après-midi.
 
-Sur le DR2.3, la rive basse correspond au côté sud. Les pieds des poteaux servent de repères de projection pour lire le déplacement de l’ombre. Avec une même hauteur et une même orientation, une élévation plus basse allonge le débord nécessaire. Au sud, l’élévation de 80° aux équinoxes conduit à un recul d’environ 0,53 m.
+> [!METHODE]
+> Sur le DR2.3, la rive basse correspond au côté sud. Les pieds des poteaux servent de repères de projection pour lire le déplacement de l’ombre. Avec une même hauteur et une même orientation, une élévation plus basse allonge le débord nécessaire. Au sud, l’élévation de 80° aux équinoxes conduit à un recul d’environ 0,53 m.
 
 **Partie B — Détermination de la descente de charges de l’ombrière dans le but de dimensionner les fondations**
 
@@ -1039,7 +1044,7 @@ On peut **dimensionner les semelles selon la charge de chaque poteau**. Les pote
 
 ## Bilan
 
-- Suivre la même base de calcul d’un bout à l’autre d’une chaîne énergétique. En partie 3, tous les flux sont rapportés à 1 kg d’hydrogène. En partie 4, l’autonomie se déduit d’énergies utiles rapportées à 100 km. Pour le refuge, le calcul combine un stock en kWh et un besoin en kWh par jour.
+- Suivre la même base de calcul d’un bout à l’autre d’une chaîne énergétique. En partie 3, tous les flux sont rapportés à 1 kg d’hydrogène. En partie 4, on compare les 9,6 kWh utiles embarqués aux 7,5 kWh nécessaires pour parcourir 100 km. Pour le refuge, le calcul combine un stock en kWh et un besoin en kWh par jour.
 - S’entraîner à retrouver les conversions par les unités. Le quotient d’une puissance par un débit massique donne des kWh/kg, l’inverse d’une consommation en kg/kWh donne des kWh/kg, et l’intégration d’une puissance dans le temps donne une énergie.
 - Pour une ombrière, déterminer d’abord de quel côté arrive le Soleil, puis son élévation. La construction graphique repère la limite d’ombre, le triangle rectangle fournit la cote et la simulation vérifie sa cohérence avec l’orientation des façades étudiées.
 - Pour une descente de charges, tracer la surface d’influence avant de la coter. Multiplier chaque charge par la grandeur correspondant à son unité, appliquer la combinaison de l’énoncé, puis convertir la force dans l’unité compatible avec la pression du sol.

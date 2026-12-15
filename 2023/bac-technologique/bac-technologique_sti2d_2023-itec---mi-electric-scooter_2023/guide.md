@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de la session 2023 porte sur l’usage quotidien du Mi Electric Scooter 3. Le candidat dispose d’une heure de préparation, puis de vingt minutes d’interrogation, dont dix pour exposer ses conclusions. La calculatrice est autorisée.
@@ -134,12 +136,12 @@ $$
 | Modèle | Capacité (A·h) | Tension (V) | Masse totale (kg) | Durée (cycles) | Résultat |
 | --- | ---: | ---: | ---: | ---: | --- |
 | AML9162 | 7,8 | 36 | 13,15 | 800 | Capacité insuffisante |
-| AML9182 | 12,8 | 36 | 14,1 | 600 | Quatre critères satisfaits |
+| AML9182 | 12,8 | 36 | 14,1 | 600 | Maintien de la puissance à vérifier |
 | AMP9038 | 12 | 12 | 14,84 | 1 000 | Tension incompatible |
 | AMP9192 | 12 | 36 | 16,6 | 1 000 | Masse excessive |
 | AMP9202 | 12 | 36 | 13,6 | 400 | Durée de vie insuffisante |
 
-**L’AML9182 est le seul modèle qui satisfait simultanément les quatre critères.** Ses 2,5 kg portent la masse totale à 14,1 kg.
+**L’AML9182 est le seul modèle à retenir d’après le tableau.** Ses 2,5 kg portent la masse totale à 14,1 kg. Les 600 cycles annoncés dépassent les 500 cycles exigés. Le DTR2 ne précise toutefois pas si la puissance reste au-dessus de 70 % pendant ces 500 cycles. Ce point reste à vérifier pour valider la durée de vie.
 
 > [!METHODE]
 > Pour comparer des solutions techniques, appliquer d’abord les exigences éliminatoires. Un modèle peut atteindre la capacité recherchée et présenter une durée de vie élevée tout en étant écarté sur un autre critère.
@@ -299,7 +301,7 @@ L’énoncé fixe pour le choix du matériau un module minimal de 18 GPa et une 
 
 La trottinette est pertinente pour les trajets urbains quotidiens dont la distance totale est compatible avec l’autonomie réelle. Les 50 min effectives à 25 km/h donnent environ 20,8 km avec une charge. Pour la distance moyenne de 22 km, il faut organiser une recharge intermédiaire ou augmenter l’autonomie. Le relief, les conditions de conduite et le vieillissement de la batterie influencent l’autonomie disponible. Le produit est limité à 25 km/h et dimensionné, dans le dossier, pour un usager jusqu’à 100 kg.
 
-Sur 30 km, environ 13 g de CO₂ sont associés à la production de l’électricité de recharge dans le scénario étudié. La voiture thermique émet 2 910 g sur la même distance. Les choix de conception élargissent le bilan à la fabrication, à la durée d’utilisation et à la fin de vie. La batterie AML9182 répond au besoin de capacité sous les contraintes de tension, de masse et de durée de vie. Le choix du bambou réduit l’empreinte par tonne de matière produite parmi les options qui satisfont les critères mécaniques.
+Sur 30 km, environ 13 g de CO₂ sont associés à la production de l’électricité de recharge dans le scénario étudié. La voiture thermique émet 2 910 g sur la même distance. Les choix de conception élargissent le bilan à la fabrication, à la durée d’utilisation et à la fin de vie. La batterie AML9182 répond au besoin de capacité sous les contraintes de tension et de masse. Le maintien de sa puissance au-dessus de 70 % pendant 500 cycles reste à confirmer. Le choix du bambou réduit l’empreinte par tonne de matière produite parmi les options qui satisfont les critères mécaniques.
 
 ## Bilan
 

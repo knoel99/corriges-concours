@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d'ingénierie, innovation et développement durable (2023-20-EE) dure 20 minutes, après une heure de préparation. Les dix premières minutes d'interrogation sont consacrées à l'exposé des conclusions. La calculatrice est autorisée. Le cas étudié est celui d'une tour de l'île d'Or, à Saint-Raphaël, isolée du réseau électrique et occupée pendant trois mois, de juin à août. Le projet prévoit une production locale d'électricité et d'eau chaude sanitaire.
@@ -115,7 +117,13 @@ $$
 \boxed{N_{\mathrm{bat}} = (\mathtt{100011101001})_2}
 $$
 
-Ce mot vaut 2 281 en décimal. Il provient du chronogramme de simulation, dont la tension d'entrée reste indéterminée.
+Ce mot vaut 2 281 en décimal. En inversant la formule de Q3 avec la référence de 5 V du DTR2, on estime la tension à l'entrée du CAN.
+
+$$
+V_{\mathrm{in}} \approx \frac{2\,281}{4\,096}\times 5\ \mathrm{V}
+$$
+
+On trouve environ 2,784 V à l'entrée du CAN. Avant le diviseur par dix, la tension des batteries est donc d'environ **27,84 V**. La trame simulée du DTR4 ne correspond pas aux 47,25 V de Q3.
 
 > [!METHODE]
 > Pour lire une trame SPI, compter les fronts d'horloge échantillonnés et annoter les positions des bits. Une ligne peut rester haute ou basse pendant plusieurs coups d'horloge et représenter plusieurs bits identiques.

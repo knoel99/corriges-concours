@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d 2i2d sin mayotte 2022 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D SIN, Mayotte 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -85,7 +87,7 @@ La centrale fournit l’équivalent de la consommation annuelle d’**environ 2 
 > Repérez dans le DR1 les paiements liés à la construction et les charges qui reviennent chaque année.
 
 > [!INDICATION]
-> Pour la vente, multipliez la production annuelle en kWh par le prix du kWh. Reportez le montant dans les colonnes à un an et à vingt ans.
+> Pour la vente, multipliez la production annuelle en kWh par le prix du kWh. Reportez la recette annuelle dans le DR1, puis multipliez-la par 20 pour remplir la dernière colonne.
 
 #### Solution
 
@@ -204,9 +206,14 @@ Sur le DR3, pour chaque inclinaison testée, joindre le repère « 9 h » au bor
 > [!INDICATION]
 > Appuyez-vous sur l’heure à laquelle l’ombre disparaît pour l’inclinaison étudiée. Avant cette transition, demandez-vous à quoi sert de réduire l’inclinaison.
 
+> [!INDICATION]
+> Tracez la perpendiculaire au panneau 1 en son bord supérieur lorsqu’il est en butée. À quelle heure le rayon du Soleil suit-il cette direction ?
+
 #### Solution
 
-En début de matinée et **jusque vers 10 h**, le **backtracking** réduit l’inclinaison afin d’éviter l’ombre sur la rangée voisine. **À partir de 10 h environ et jusqu’à la fin de la matinée**, le critère d’ombrage permet le **tracking**, c’est-à-dire le suivi du Soleil dans la plage d’inclinaison du tracker.
+Le **backtracking** réduit l’inclinaison pour éviter l’ombre sur la rangée voisine **du début de la matinée jusqu’à 10 h environ** (Q2.3). Sur la journée de septembre représentée page 24, il commence vers 8 h.
+
+Sur le DR3, tracer la perpendiculaire au panneau 1 incliné à $-45^\circ$ en son bord supérieur (point A du DR2). Elle coupe la trajectoire du Soleil vers 11 h. Les panneaux restent donc **en butée à $-45^\circ$ entre 10 h et 11 h environ**. Le **tracking**, qui maintient les panneaux perpendiculaires aux rayons du Soleil, commence **vers 11 h et se poursuit jusqu’à la fin de la matinée**.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -250,7 +257,7 @@ $$N_{\mathrm{th}} = \frac{S_{\mathrm{terrain}}}{S_{\mathrm{bloc}}}$$
 > Sur le DR4, repérez le contour intérieur à la zone de circulation et le sens d’implantation donné par le bloc 001.
 
 > [!INDICATION]
-> Dans chaque bande, mesurez la longueur du côté le plus court du rectangle inscriptible. Tenez compte de la pente du bord gauche et de la découpe à droite de la dernière bande.
+> Comparez les longueurs horizontales disponibles en haut et en bas de chaque bande. Tenez compte de la pente du bord gauche et de la découpe à droite de la dernière bande.
 
 #### Solution
 
@@ -268,7 +275,7 @@ Sur le DR4, placer les blocs suivant l’orientation du bloc 001, en partant du 
 Par exemple, pour la bande 3, l’oblique a réduit la longueur disponible de deux fois 55 m. Le quotient $400/15$ vaut environ 26,67. En plaçant 26 blocs, on occupe 390 m, avec 10 m libres dans la longueur utile de la bande.
 
 > [!METHODE]
-> Pour loger des rectangles dans une bande bordée par une oblique, le côté le plus court gouverne la capacité. Prenez la partie entière inférieure du quotient pour que tous les blocs tiennent.
+> Les blocs occupent toute la largeur de la bande. Divisez donc la plus petite des deux longueurs horizontales par les 15 m qu’occupe chaque bloc, puis gardez la partie entière du quotient.
 
 ### Q3.4
 
@@ -538,7 +545,7 @@ $$101 = 6\times 16+5$$
 ### Q6.7
 
 > [!INDICATION]
-> Sur le DR7, suivez le câblage des blocs jusqu’à l’entrée d’un onduleur. Utilisez la ligne la plus chargée du tableau précédent.
+> Sur le DR7, suivez le câblage des blocs jusqu’à l’entrée d’un onduleur. Repérez les lignes qui comportent le plus de blocs.
 
 > [!INDICATION]
 > Combinez la tension et le courant à l’entrée pour obtenir la puissance que doit accepter cet onduleur.
@@ -826,7 +833,7 @@ Le synoptique superpose trois types de liaisons, le réseau radio des trackers, 
 
 #### Solution
 
-Le DTS6 situe les trackers les plus éloignés à **environ 470 m** du Main Controller d’après l’échelle du plan. La portée de 10 m du Bluetooth du DTS5 est insuffisante. Le Wi-Fi en étoile y est donné pour une portée maximale de 300 m et une consommation de 0,2 W. **ZigBee permet de relayer les messages entre trackers en réseau maillé**, avec une portée de 300 m par liaison selon le tableau et une consommation de 90 µW. Son débit de 20 à 250 kbit/s convient à l’échange de mesures et de consignes.
+Le DTS6 situe les trackers les plus éloignés à **environ 470 m** du Main Controller d’après l’échelle du plan. La portée de 10 m du Bluetooth du DTS5 est insuffisante. Le Wi-Fi en étoile y est donné pour une portée maximale de 300 m et une consommation de 0,2 W. **ZigBee permet de relayer les messages entre trackers en réseau maillé**, avec une portée de 300 m par liaison selon le tableau et une consommation de 90 µW. Sur le DTS6, le Tracker Controller de la colonne centrale situé à hauteur du Main Controller peut servir de relais. Il se trouve à environ 260 m de ce dernier et à moins de 220 m des trackers de la colonne la plus à droite. Le débit de ZigBee, de 20 à 250 kbit/s, convient à l’échange de mesures et de consignes.
 
 > [!METHODE]
 > Vérifiez d’abord la portée d’un lien direct. En réseau maillé, chaque relais raccourcit le trajet radio élémentaire, à condition qu’il existe une suite de liaisons à portée.

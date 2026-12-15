@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 h 30 comporte trois exercices indépendants. Le premier étudie l’observation des anneaux de Saturne avec une lunette et la révolution de Titan. Le deuxième compare trois protocoles de synthèse de l’arôme de banane. Le troisième vérifie par spectrophotométrie la masse d’aspirine annoncée sur la notice d’un médicament. L’annexe de l’exercice 1 est à rendre avec la copie.
@@ -30,7 +32,9 @@ Pour que l’oculaire donne une image à l’infini, l’image formée par l’o
 
 Prolonger tout droit le rayon incident qui passe par $O_1$. Son intersection avec la perpendiculaire à l’axe menée par $F'_1$ donne $B_1$. Placer $A_1$ sur l’axe en $F'_1$, puis tracer le segment $A_1B_1$.
 
-À partir de son point d’incidence sur $L_1$, diriger le second rayon vers $B_1$. Prolonger les deux rayons au-delà de $B_1$ jusqu’à $L_2$. Le rayon auxiliaire issu de $B_1$ et passant par $O_2$ traverse l’oculaire sans déviation. De chacun des deux points d’incidence sur $L_2$, tracer vers la sortie un rayon **parallèle à la droite $(B_1O_2)$**.
+À partir de son point d’incidence sur $L_1$, diriger le second rayon vers $B_1$. Prolonger les deux rayons au-delà de $B_1$ jusqu’à $L_2$.
+
+Le rayon auxiliaire issu de $B_1$ et passant par $O_2$ traverse l’oculaire sans déviation. De chacun des deux points d’incidence sur $L_2$, tracer vers la sortie un rayon **parallèle à la droite $(B_1O_2)$**.
 
 ### Q4
 
@@ -74,7 +78,7 @@ $$
 
 #### Solution
 
-Dans les triangles rectangles $O_1A_1B_1$ et $O_2A_1B_1$, la hauteur commune est $A_1B_1$. Les longueurs $O_1A_1$ et $O_2A_1$ valent respectivement $f'_1$ et $f'_2$.
+Dans les triangles rectangles $O_1A_1B_1$ et $O_2A_1B_1$, la hauteur commune est $A_1B_1$. On a $O_1A_1=f'_1$ et $O_2A_1=f'_2$.
 
 $$
 \tan\theta=\frac{A_1B_1}{f'_1}
@@ -281,7 +285,11 @@ $$
 
 #### Solution
 
-Les deux spectres présentent une bande intense et fine dans la zone de la liaison $\mathrm{C{=}O}$, vers $1\,700\,\mathrm{cm^{-1}}$. La large bande d’absorption autour de $3\,000\,\mathrm{cm^{-1}}$ dans le spectre A est caractéristique de la liaison $\mathrm{O-H}$ de l’acide carboxylique. Le spectre B présente dans cette région les bandes plus étroites des liaisons $\mathrm{C-H}$.
+Les deux spectres présentent une bande intense et fine dans la zone de la liaison $\mathrm{C{=}O}$, vers $1\,700\,\mathrm{cm^{-1}}$.
+
+Dans le spectre A, la large bande autour de $3\,000\,\mathrm{cm^{-1}}$ s’étend jusqu’à environ $3\,500\,\mathrm{cm^{-1}}$. Elle recouvre donc une partie du domaine indiqué pour la liaison $\mathrm{O-H}$ de l’acide, de $3\,200$ à $3\,700\,\mathrm{cm^{-1}}$.
+
+Dans le spectre B, on ne voit près de $3\,000\,\mathrm{cm^{-1}}$ que les bandes plus étroites des liaisons $\mathrm{C-H}$.
 
 **Le spectre A est celui de l’acide éthanoïque. Le spectre B est celui de l’éthanoate de 3-méthylbutyle.**
 
@@ -413,7 +421,7 @@ Pour la DL-lysine, le pH se situe entre $2{,}2$ et $9{,}2$. **La forme majoritai
 
 #### Solution
 
-Les ions $\mathrm{H_3O^+}$ apportés par l’acide fort protonent l’ion acétylsalicylate. Ils peuvent aussi protoner le carboxylate $\mathrm{-COO^-}$ de la forme majoritaire de la DL-lysine. **Le volume de titrant dépend des deux espèces basiques**, ce qui empêche une détermination directe de la quantité d’ions acétylsalicylate.
+Les ions $\mathrm{H_3O^+}$ apportés par l’acide fort protonent l’ion acétylsalicylate. Ils peuvent aussi protoner le carboxylate $\mathrm{-COO^-}$ de la forme majoritaire de la DL-lysine. Les deux $\mathrm{p}K_{\mathrm a}$ sont proches ($3{,}5$ et $2{,}2$), si bien que les deux protonations se chevauchent. **Le volume de titrant dépend des deux espèces basiques**, ce qui empêche une détermination directe de la quantité d’ions acétylsalicylate.
 
 ### Q5
 

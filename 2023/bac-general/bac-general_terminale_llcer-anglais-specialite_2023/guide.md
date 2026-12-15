@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure 3 h 30. Le candidat choisit l’un des deux sujets et inscrit son numéro sur la copie. Chaque option demande une synthèse de trois documents en anglais, en **environ 500 mots** (16 points), suivie d’une traduction en français du passage indiqué du document A (4 points). Le dictionnaire unilingue non encyclopédique est autorisé.
@@ -55,7 +57,7 @@ Dans la photographie de l’installation, plusieurs figures debout occupent des 
 
 #### Solution
 
-Holly retrouve au réveil l’urgence d’écrire qu’elle avait connue en composant des poèmes. Le souvenir de devoir extraire les mots de son corps éclaire l’abandon de cette pratique. Les questions décousues disent son hésitation entre rêve et souvenir, puis la recherche d’un stylo ramène l’urgence aux conditions d’un travail possible. L’image du cygne qu’elle s’imagine expulser réunit la douleur et le soulagement attendu.
+Holly retrouve au réveil l’urgence d’écrire qu’elle avait connue en composant des poèmes. Le souvenir de devoir extraire les mots de son corps éclaire l’abandon de cette pratique. Les questions décousues disent son hésitation entre rêve et souvenir, puis la question du stylo ramène l’urgence aux conditions d’un travail possible. L’image du cygne qu’elle s’imagine expulser réunit la douleur et le soulagement attendu.
 
 > [!METHODE]
 > **Rappel de cours.** La focalisation interne donne accès à la scène par l’expérience d’un personnage. Dans un récit à la troisième personne, le discours indirect libre conserve des marques de sa voix, par exemple ses questions ou ses exclamations. Une question comme *What time was it?* restitue ici la désorientation de Holly au réveil.
@@ -152,9 +154,9 @@ Le premier plan part de la reconnaissance sociale pour aboutir au partage des fo
 
 | Question | A · Kasischke | B · Oates | C · Theisen |
 | --- | --- | --- | --- |
-| Qu’est-ce qui met l’écrivain au travail ? | L’urgence de saisir une pensée. | La carrière envisagée par ses résultats. | L’attention portée à la page. |
+| Qu’est-ce qui met l’écrivain au travail ? | L’urgence de saisir une pensée. | Rush décrit les résultats de son travail sans préciser ses motivations. | La photographie montre Hemingway déjà concentré sur sa page, sans révéler ce qui le pousse à écrire. |
 | Quelles sont les conditions du travail ? | Un stylo et un moment de disponibilité. | Vingt-cinq ans d’efforts. | Une table et du papier en plein air. |
-| Qu’est-ce qui rend l’écrivain public ? | La genèse intime d’un projet. | Le surnom, les chiffres et le modèle de King. | Le Nobel mentionné sous le portrait. |
+| Comment l’écrivain devient-il une figure publique ? | La scène se limite à la genèse intime d’un projet, sans évoquer la notoriété de Holly. | Le surnom, les chiffres et le modèle de King. | Le Nobel mentionné sous le portrait. |
 
 ### Partie I — Sujet 2 · D’où vient l’impulsion d’écrire ?
 
@@ -175,7 +177,7 @@ Le premier plan part de la reconnaissance sociale pour aboutir au partage des fo
 
 #### Solution
 
-- **II.1 — Écrire suppose un outil et du temps disponible.** Holly cherche un stylo avant le réveil des autres. Chez Theisen, la page et la table en plein air rendent visible cette dimension matérielle.
+- **II.1 — Écrire suppose un outil et du temps disponible.** Si elle trouve un stylo avant le réveil des autres, Holly pourra-t-elle se mettre à écrire ? Chez Theisen, la page et la table en plein air rendent visible cette dimension matérielle.
 - **II.2 — Le travail se mesure à plusieurs échelles.** Holly doit renouer avec une habitude interrompue. Theisen isole un instant de cette pratique. Rush évoque un quart de siècle d’efforts, dont il mesure les résultats par les ventes.
 
 *Transition.* L’effort peut ainsi se prolonger en une carrière. Les documents B et C permettent de rapprocher cette durée des formes de reconnaissance publique.
@@ -202,7 +204,7 @@ Le premier plan part de la reconnaissance sociale pour aboutir au partage des fo
 C’était bien elle. C’était avec cette voix qu’elle parlerait si on la tirait d’un profond sommeil en plein tremblement de terre. Elle se promit toutefois que, si l’employée d’Amtrak réagissait à son accent en lui parlant trop lentement, comme à une idiote, elle adopterait sa « voix de M. Agbo », cette diction affectée et soignée à l’excès qu’elle avait acquise lors des séances de débat dans le secondaire, quand M. Agbo, qui portait la barbe, passait des enregistrements de la BBC sur son lecteur de cassettes en tirant sur sa cravate effilochée […].
 
 > [!METHODE]
-> **Rappel de cours.** Une hypothèse introduite par *if* et suivie de *would* se rend ici par *si* avec l’imparfait et un conditionnel dans la principale. Le groupe en *-ing*, *tugging at his frayed tie*, exprime la simultanéité avec l’action de passer les enregistrements. Dans ce passage, *put on* évoque une voix adoptée pour la circonstance.
+> **Rappel de cours.** Dans les deux cas, la proposition en *if* se traduit par *si* suivi de l’imparfait. La conséquence se traduit au conditionnel. Elle précède l’hypothèse dans le premier cas (*she would speak*) et la suit dans le second (*she would put on*). Le groupe en *-ing*, *tugging at his frayed tie*, exprime la simultanéité avec l’action de passer les enregistrements. Dans ce passage, *put on* évoque une voix adoptée pour la circonstance.
 
 ### Sujet 2 — *Mind of Winter*, lignes 14 à 19
 

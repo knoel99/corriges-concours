@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 mars 2023, consacrée au suivi médical en périnatalité, dure quatre heures et se traite sur deux copies. La chimie (une heure indicative, coefficient 3) porte sur l’échographie, le dosage des ions calcium et la vitamine D₃. La biologie et physiopathologie humaines (trois heures indicatives, coefficient 13) aborde le diagnostic et le suivi de la grossesse, puis le dépistage néonatal de la phénylcétonurie.
@@ -148,7 +150,7 @@ $$V_{\mathrm{huile}}=110\times\frac{50\,000}{10\,000}\,\mathrm{mL}$$
 
 $$V_{\mathrm{huile}}=550\,\mathrm{mL}$$
 
-En divisant ce volume par les 2 mL d’une cuillère à café selon l’énoncé, on obtient **275 cuillères à café**. Ce demi-litre d’huile apporterait aussi **500 000 UI de vitamine A**. L’huile est donc inadaptée comme substitut à l’ampoule prescrite.
+En divisant ce volume par les 2 mL d’une cuillère à café selon l’énoncé, on obtient **275 cuillères à café**. Ce volume d’huile apporterait aussi **500 000 UI de vitamine A**. L’huile est donc inadaptée comme substitut à l’ampoule prescrite.
 
 ## Partie Biologie et physiopathologie humaines — Diagnostic, suivi de grossesse et dépistage néonatal
 
@@ -264,7 +266,7 @@ Chaque gaz diffuse vers le compartiment où sa pression partielle est la plus fa
 
 #### Solution
 
-Le monoxyde de carbone (CO) de la fumée se fixe sur l’hémoglobine et réduit la quantité de dioxygène transportée par le sang maternel (**hypoxémie maternelle**, au sens de baisse de son oxygénation). Le CO franchit aussi le placenta et réduit le transport d’O₂ dans le sang fœtal (**hypoxémie fœtale**). Les tissus du fœtus reçoivent alors moins de dioxygène. Cette **hypoxie fœtale** peut ralentir la croissance et perturber le développement.
+Le monoxyde de carbone (CO) de la fumée se fixe sur l’hémoglobine et réduit la quantité de dioxygène transportée par le sang maternel (**hypoxémie maternelle**, au sens de baisse de son oxygénation). Le sang maternel peut alors céder moins d’O₂ au sang fœtal à travers le placenta. Le CO franchit aussi le placenta et réduit le transport d’O₂ dans le sang fœtal (**hypoxémie fœtale**). Les tissus du fœtus reçoivent alors moins de dioxygène. Cette **hypoxie fœtale** peut ralentir la croissance et perturber le développement.
 
 ### Q2.5
 
@@ -390,8 +392,8 @@ Le caryotype montre le nombre et la structure d’ensemble des chromosomes. La p
 |---|---|
 | Début de la grossesse | Le test urinaire détecte l’hCG. Le dosage plasmatique confirme la grossesse. Une échographie peut en préciser la datation. |
 | Suivi de la grossesse | L’arrêt du tabac, l’abstention d’alcool et l’avis médical avant toute automédication limitent l’exposition du fœtus aux substances qui franchissent le placenta. Le bilan biologique met en évidence une hyperglycémie à jeun, une glycosurie et une hypercholestérolémie. Le test HGPO confirme le diabète gestationnel. Le dosage de l’insuline oriente vers une insulinorésistance. |
-| Après la naissance | Le test de Guthrie est réalisé à trois jours sur du sang prélevé au talon et déposé sur buvard. Il révèle une phénylcétonurie. Un régime pauvre en phénylalanine vise à limiter son accumulation et à protéger le développement du système nerveux. |
+| Après la naissance | Le test de Guthrie est réalisé à trois jours sur du sang prélevé au talon et déposé sur buvard. Il détecte un excès de phénylalanine dans le sang. Chez cet enfant, le diagnostic retenu est la phénylcétonurie. Un régime pauvre en phénylalanine vise à limiter son accumulation et à protéger le développement du système nerveux. |
 
 ## Bilan
 
-Le Doppler mesure la vitesse d’écoulement sanguin et le délai entre deux échos donne le diamètre bipariétal. Le titrage quantifie les ions calcium et l’étude de la structure de la vitamine D₃ explique sa liposolubilité. Le suivi associe la détection de l’hCG, la prévention des expositions fœtales et le diagnostic du diabète gestationnel. Le dépistage néonatal révèle une phénylcétonurie à transmission autosomique récessive.
+Le Doppler mesure la vitesse d’écoulement sanguin et le délai entre deux échos donne le diamètre bipariétal. Le titrage quantifie les ions calcium et l’étude de la structure de la vitamine D₃ explique sa liposolubilité. Le suivi associe la détection de l’hCG, la prévention des expositions fœtales et le diagnostic du diabète gestationnel. Le dépistage néonatal oriente vers une phénylcétonurie. L’arbre généalogique montre que sa transmission est autosomique récessive.

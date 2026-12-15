@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 (22-NSIJ1ME1) dure 3 h 30 et se déroule sans calculatrice. Le candidat choisit trois des cinq exercices, chacun noté sur 4 points. Les cinq exercices sont corrigés ci-dessous. Ils portent sur les structures de données, les bases relationnelles, l’adressage et le routage, les arbres binaires et la programmation orientée objet.

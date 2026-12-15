@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole AC 2023 elem rep 2023 · Corrigé guidé
+# Bac technologique STI2D — Polynésie 2023 — Architecture et construction · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -58,7 +60,7 @@ On arrive à la **RT globale de l’existant, arrêté du 13 juin 2008**, selon 
 
 #### Solution
 
-**Rappel de cours.** Le besoin bioclimatique $B_{\mathrm{bio}}$ traduit l’effet de la conception sur les besoins de chauffage, de rafraîchissement et d’éclairage artificiel. Le coefficient $U_{\text{bât}}$ caractérise les déperditions à travers l’enveloppe. Plus il est faible, plus l’enveloppe est isolante. Le DT4 le compare à un maximum.
+**Rappel de cours.** Le besoin bioclimatique $B_{\mathrm{bio}}$ traduit l’effet de la conception sur les besoins de chauffage, de rafraîchissement et d’éclairage artificiel. Le DT2 indique qu’il doit rester sous sa valeur de référence. Le coefficient $U_{\text{bât}}$ caractérise les déperditions à travers l’enveloppe. Plus il est faible, plus l’enveloppe est isolante. Le DT4 vérifie qu’il ne dépasse pas sa valeur maximale.
 
 La consommation primaire $C_{\mathrm{ep}}$ rassemble les usages énergétiques du bâtiment. Le DT3 exige un gain d’au moins 30 % par rapport à l’état initial et le respect de la consommation de référence. Pour un état initial de 253,69 kWh d’énergie primaire par m², le premier test fixe la limite suivante.
 

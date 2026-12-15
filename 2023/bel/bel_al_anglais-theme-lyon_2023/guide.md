@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème d’anglais de la BEL A/L demande de traduire un texte français en anglais. Pour la session 2023, le registre situe cette épreuve à la page 11 du fascicule *Épreuve de spécialité* (LC 363). La notice disponible renvoie à cette page sans en reproduire le texte. **La traduction manque donc à ce corrigé.**
+Le thème d’anglais de la BEL A/L demande de traduire un texte français en anglais. L’épreuve dure quatre heures, sans dictionnaire. Dans cet extrait de *Suite française* (2004) d’Irène Némirovsky, le retour provisoire au calme précède l’arrivée des troupes allemandes dans le village. Le rythme change avec le grondement des camions, puis avec l’accumulation des gestes et des bruits à la fin du passage. [Sujet officiel, p. 11 du fascicule de spécialité](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=11)
 
 **Problématique** — Comment rendre en anglais le sens du passage tout en préservant son registre et son rythme ?
 
@@ -14,18 +16,29 @@ Le thème d’anglais de la BEL A/L demande de traduire un texte français en an
 
 ### Q1
 > [!INDICATION]
-> Délimiter le passage à partir de la consigne. Qui parle et à quel moment ? Si la voix change, vérifier si les repères de temps changent aussi.
+> Relever ce qu’on entend dans chaque paragraphe. À quel moment les bruits familiers cèdent-ils la place au grondement des véhicules, puis aux voix des soldats ?
 
 > [!INDICATION]
 > Pour chaque forme verbale, chercher ce que le contexte permet de trancher. L’action est-elle saisie en cours, présentée dans son ensemble ou répétée à intervalles réguliers ?
 
+> [!INDICATION]
+> Dans la phrase où les hommes descendent des camions, repérer le sujet de « descendirent » et déterminer où s’arrête le groupe qui indique le lieu.
+
 #### Solution
 
-**Aucune phrase de l’extrait n’est disponible.** Les champs `provenance` et `message` de la notice répètent la même observation sur les écoles mentionnées en couverture. Traduire cette observation reviendrait à prendre la description du fascicule pour le début du texte. Sans la page 11, on ne peut établir ni les limites du passage ni les choix de traduction qu’il appelle.
+La proposition de traduction anglaise des trois paragraphes figure à la page 24 du rapport du jury. [Lire la traduction intégrale](https://www.ens-lyon.fr/sites/default/files/2023-11/Anglais-2023.pdf#page=24)
+
+#### Choix de traduction
+
+**Premier paragraphe.** La baisse du trafic appelle *fewer* devant un pluriel dénombrable. Les voitures qui reviennent vers Paris sont présentes en petit nombre, ce que rend *a few*. Le vent soufflait déjà depuis une semaine au moment décrit. Le passé parfait progressif (*had been blowing*) rend l’antériorité et la continuité. Dans l’expression française « depuis huit jours », la durée est idiomatique. On peut la rendre par *for the past week*. Dans la phrase sur le retour des bruits familiers, le passif permet de placer les trois perceptions sous le même verbe sans introduire un observateur.
+
+**Deuxième paragraphe.** Les détails du crépuscule installent le décor. On peut alléger la ponctuation en détachant la description, puis en faisant du bruit le sujet de sa propre proposition. Le grondement est étouffé et régulier, d’où une possibilité comme *a low, steady rumble*. Les hommes sont le sujet du verbe de mouvement quand ils descendent des camions. La répétition des camions et des termes qui les désignent fait sentir que la place se remplit par vagues. Le trajet du regard de l’église à la mairie appelle *from … to …*.
+
+**Troisième paragraphe.** Garder l’exclamation et la coupure `[…]`. Les premiers imparfaits montrent la foule en train d’envahir l’espace. Le prétérit simple convient à la suite d’actions observées dans les maisons et les commerces. Le village reste personnifié, jusque dans son étourdissement. Dans l’énumération des sons familiers, *young voices* limite aux voix l’indication d’âge exprimée par l’adjectif français. La rumeur désigne ici un bruit de foule, que peut rendre *hubbub*. Les carreaux sont ceux du sol. Pour les derniers gestes, on peut garder un sujet commun aux trois verbes et placer *and* devant le dernier. Une tournure comme *grinned at the women* rend le sourire adressé aux femmes sans présumer de leur réaction.
 
 #### Rappels de cours
 
-Les exemples grammaticaux suivants sont indépendants du sujet de 2023.
+Les trois phrases d’exemple ci-dessous transposent la difficulté des temps dans un contexte plus simple.
 
 **Traduire l’imparfait.** La terminaison française ne suffit pas à choisir la forme anglaise. On peut le vérifier en gardant le même verbe et en changeant seulement le repère temporel.
 
@@ -37,12 +50,17 @@ Les exemples grammaticaux suivants sont indépendants du sujet de 2023.
 
 **Distinguer durée et point de départ.** Dans la dernière phrase, *for an hour* mesure une durée. Avec un point de départ tel que « depuis huit heures du matin », on écrirait *since eight that morning*. Si l’on déplace le repère au présent en conservant la même durée, « elle écrit depuis une heure » devient *she has been writing for an hour*. Le temps change, la préposition reste la même.
 
+Dans le thème, la durée du vent appelle *for a week*, tandis que le mois qui marque le début du changement dans le village appelle *since September*.
+
 > [!PIEGE]
 > *She had written for an hour* peut présenter l’heure d’écriture comme une période achevée. Si le contexte montre que l’activité se poursuit à l’arrivée du personnage, la forme *had been writing* rend cette continuité plus nette.
 
 > [!METHODE]
 > Relire d’abord l’anglais seul pour vérifier le rythme et la cohérence des temps. Reprendre ensuite le français proposition par proposition. Pour chaque négation, pronom et marque de durée, retrouver dans la traduction ce qui en restitue la valeur.
 
+> [!JURY]
+> Le rapport demande de réserver du temps à la relecture pour éviter les omissions. Il insiste sur la cohérence des usages britanniques ou américains, la conservation des répétitions voulues et le maintien du registre littéraire, notamment par des formes verbales non contractées. [Rapport du jury, p. 23–29](https://www.ens-lyon.fr/sites/default/files/2023-11/Anglais-2023.pdf#page=23)
+
 ## Bilan
 
-Pour justifier un temps anglais, relever le repère temporel et préciser comment le texte présente l’action. Cette vérification exige le contexte de chaque phrase. La page 11 reste indispensable pour l’appliquer au thème de 2023 et donner la traduction suivie.
+Pour justifier un temps anglais, relever le repère temporel et préciser comment le texte présente l’action. Dans ce thème, la relecture doit aussi vérifier que les trois bruits du premier paragraphe, les répétitions de l’arrivée des camions et la dernière série de gestes ont été conservés.

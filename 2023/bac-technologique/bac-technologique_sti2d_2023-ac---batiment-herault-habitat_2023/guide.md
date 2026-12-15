@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de STI2D, en architecture et construction, étudie le nouveau siège de Hérault habitat à Montpellier. Le bâtiment compte six niveaux et sa toiture du R+5 est équipée de panneaux photovoltaïques. Le dossier demande de dimensionner cette installation, d’estimer sa production annuelle, puis de vérifier le bilan énergétique et la résistance thermique de la façade.
@@ -110,7 +112,7 @@ L’option d’affichage en **kWh·m⁻² cumulés** permet de relever le cumul 
 
 #### Solution
 
-Le tableau 2 donne **1 524 kWh·m⁻²·an⁻¹** pour l’irradiation globale dans le plan des modules, notée $H_{\mathrm{IGP}}$. La figure 3 donne la surface captante totale $S$ de 252,84 m². Leur produit donne l’énergie solaire que cette surface reçoit sur un an.
+Le tableau 2 donne **1 524 kWh·m⁻²·an⁻¹** pour l’irradiation globale dans le plan des modules, notée $H_{\mathrm{IGP}}$. La figure 3 donne une surface totale de cellules $S$ de 252,84 m². Leur produit donne l’énergie solaire que cette surface reçoit sur un an.
 
 $$
 E_{\mathrm{solaire}} = H_{\mathrm{IGP}}\,S
@@ -120,7 +122,7 @@ $$
 E_{\mathrm{solaire}} \approx 385\,328\ \mathrm{kWh}
 $$
 
-Le tableau 1 indique un rendement de **17,74 %** pour le module JAM6(K)-60-290/PR. À ce rendement nominal, l’énergie électrique en courant continu avant déduction des pertes supplémentaires est
+Le tableau 1 indique un rendement de **17,74 %** pour le module JAM6(K)-60-290/PR. Ce rendement se rapporte au module entier. Le calcul simplifié assimile la surface des modules à celle de leurs cellules. À ce rendement nominal, l’énergie électrique en courant continu avant déduction des pertes supplémentaires est
 
 $$
 E_{\mathrm{CC}} = \eta_{\mathrm{PV}}\,E_{\mathrm{solaire}}
@@ -305,7 +307,7 @@ Cette résistance, également déclarée sur l’étiquette, dépasse à elle se
 | Lame d’air | 0,15 |
 
 $$
-R_{\text{façade}} = R_{\mathrm{si}} + R_{\mathrm{se}} + R_{\mathrm{plâtre}} + R_{\mathrm{béton}} + R_{\mathrm{isolant}} + R_{\mathrm{air}}
+R_{\text{façade}} = R_{\mathrm{si}} + R_{\mathrm{se}} + R_{\text{plâtre}} + R_{\text{béton}} + R_{\mathrm{isolant}} + R_{\mathrm{air}}
 $$
 
 $$

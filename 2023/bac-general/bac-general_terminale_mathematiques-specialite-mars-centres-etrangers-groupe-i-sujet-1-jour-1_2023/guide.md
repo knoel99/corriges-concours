@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. La calculatrice est autorisée en mode examen ou sans mémoire. Le QCM (5 points) porte sur les suites, la dérivation, les primitives, la dichotomie et le schéma de Bernoulli. L’exercice 2 (6 points) mobilise les probabilités conditionnelles, les suites et la loi binomiale. L’exercice 3 (6 points) combine produit scalaire, équations de plans et de droites, distance et volume. L’exercice 4 (3 points) demande de vérifier trois affirmations par une étude de fonction.
 
-Au premier passage, traiter les questions directes, comme la dérivée du QCM et les coordonnées des milieux. Garder du temps pour rédiger la récurrence, calculer le projeté orthogonal et justifier les deux passages par le seuil. Sur la copie, le numéro et la lettre suffisent pour chaque item du QCM.
+Au premier passage, traiter les questions directes, comme la dérivée du QCM et les coordonnées des milieux. Garder du temps pour rédiger la récurrence, calculer le projeté orthogonal et justifier le nombre de passages par le seuil. Sur la copie, le numéro et la lettre suffisent pour chaque item du QCM.
 
 ## Exercice 1 — QCM
 
@@ -125,7 +127,7 @@ On suit la même trottinette pendant plusieurs semaines. Dans l’arbre, les poi
 ### Q1
 
 > [!INDICATION]
-> Au premier lundi qui suit la mise en service, quel est le seul état de départ possible ? Pour le lundi suivant, considérer les deux états possibles après une semaine.
+> Dans quel état la trottinette est-elle à sa mise en service ? Pour calculer $p_2$, considérer les deux états possibles après une semaine.
 
 #### Solution
 
@@ -229,7 +231,7 @@ $$u_0=1-0{,}8$$
 **La suite $(u_n)$ est géométrique de premier terme $0{,}2$ et de raison $0{,}5$.**
 
 > [!METHODE]
-> Dans une relation de la forme $p_{n+1}=ap_n+b$, chercher le nombre $\ell$ qui vérifie $\ell=a\ell+b$. Soustraire $\ell$ fait disparaître le terme constant de la relation entre les écarts successifs.
+> Si $p_{n+1}=ap_n+b$ avec $a\ne 1$, résoudre l’équation $\ell=a\ell+b$. Soustraire $\ell$ fait disparaître le terme constant de la relation entre les écarts successifs.
 
 ### Q5.b
 
@@ -369,7 +371,7 @@ $$\vec n\cdot\overrightarrow{IJ}=2-2$$
 Les deux produits scalaires valent zéro. **Le vecteur non nul $\vec n$ est normal au plan $(IGJ)$.**
 
 > [!METHODE]
-> Pour tester si un vecteur est normal à un plan, vérifier son orthogonalité à deux directions non colinéaires de ce plan.
+> Pour tester si un vecteur non nul est normal à un plan, vérifier son orthogonalité à deux directions non colinéaires de ce plan.
 
 ### Q2.b
 
@@ -569,5 +571,5 @@ Sur $[1\,;\,2]$, le même théorème donne une solution dans $]1\,;\,2[$. La str
 
 - Dans un arbre pondéré, multiplier le long d’un chemin et additionner les chemins incompatibles qui mènent à l’événement recherché. L’expression obtenue peut conduire à une suite géométrique après soustraction de la valeur d’équilibre.
 - Avec une loi binomiale, préciser l’épreuve, le succès et l’indépendance. Traduire les mots « au moins » par une inégalité avant d’utiliser un cumul.
-- En géométrie dans l’espace, distinguer la direction d’une droite et la normale à un plan, puis utiliser leur intersection pour obtenir la hauteur d’un tétraèdre.
+- Pour obtenir la hauteur d’un tétraèdre, tracer la perpendiculaire au plan de la base passant par le sommet opposé. Son intersection avec ce plan est le pied de la hauteur.
 - Dans une étude de fonction, vérifier l’unité du seuil, déterminer les variations et séparer les arguments qui justifient l’existence et l’unicité d’une solution.

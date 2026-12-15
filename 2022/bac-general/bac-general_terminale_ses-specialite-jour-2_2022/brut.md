@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 12 mai 2022 dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit un seul sujet parmi les trois et l’indique sur sa copie. La dissertation sur le commerce international s’appuie sur quatre documents. L’épreuve composée A comporte une question de cours, une étude de document et un raisonnement. L’épreuve composée B comporte trois questions de cours et le même raisonnement que le sujet A, consacré aux classes sociales en France.
@@ -82,7 +84,7 @@ Dans la société française, les inégalités de ressources et de conditions de
 
 * * *
 
-La diffusion de la consommation de masse a rapproché certaines conditions de vie. En France métropolitaine, en 2019, 99,5 % des ménages dont la personne de référence est cadre ou exerce une profession intellectuelle supérieure possèdent un téléphone portable, contre 99,3 % de ceux dont la personne de référence est ouvrière (document 3, Insee). L’écart de 0,2 point illustre la faiblesse de certaines distances interclasses, c’est-à-dire des écarts entre groupes sociaux. Le rapprochement dépend toutefois du bien observé. Pour le micro-ordinateur, les taux d’équipement sont de 98,6 % chez les premiers ménages et de 86,4 % chez les seconds, soit un écart de 12,2 points. La moyennisation des modes de vie est donc partielle.
+La diffusion de la consommation de masse a rapproché certaines conditions de vie. En 2019, l’Insee étudie les ménages de France métropolitaine dont la personne de référence a 16 ans ou plus (document 3). Parmi eux, 99,5 % des ménages dont la personne de référence est cadre ou exerce une profession intellectuelle supérieure possèdent un téléphone portable, contre 99,3 % de ceux dont la personne de référence est ouvrière. L’écart de 0,2 point illustre la faiblesse de certaines distances interclasses, c’est-à-dire des écarts entre groupes sociaux. Le rapprochement dépend toutefois du bien observé. Pour le micro-ordinateur, les taux d’équipement sont de 98,6 % chez les premiers ménages et de 86,4 % chez les seconds, soit un écart de 12,2 points. La moyennisation des modes de vie est donc partielle.
 
 * * *
 

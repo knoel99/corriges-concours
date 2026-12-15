@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure trois heures. La physique-chimie représente 14 points et les mathématiques 6 points. La calculatrice en mode examen ou sans mémoire est autorisée. Les exercices 1 et 2 associent des lectures de documents à des calculs. L’exercice 3 rassemble quatre questions indépendantes sur le logarithme, les nombres complexes, l’exponentielle et les variations d’une fonction. L’exercice 4 aborde la remontée d’un chargement et des notions de chimie dans le contexte d’une mine de sel.
@@ -441,7 +443,7 @@ Les quatre questions se traitent indépendamment. La Q3 relie le test d’une bo
 
 #### Solution
 
-Le logarithme népérien est défini sur les réels strictement positifs. Il faut $3x>0$, donc $x>0$. Pour deux nombres positifs $a$ et $b$, la formule du produit donne $\ln(ab)=\ln a+\ln b$. Ici,
+Le logarithme népérien est défini sur les réels strictement positifs. Il faut $3x>0$, donc $x>0$. Pour deux nombres strictement positifs $a$ et $b$, la formule du produit donne $\ln(ab)=\ln a+\ln b$. Ici,
 
 $$
 \ln(3x)=\ln 3+\ln x
@@ -506,10 +508,8 @@ $$
 
 ```python
 from math import exp
-
 def seuil():
-    n = 0
-    y = -1
+    n = 0; y = -1
     while y <= 98:
         n = n + 1
         y = exp(0.01 * n) - 2
@@ -524,7 +524,7 @@ $$
 \mathrm e^{0{,}01x}>100
 $$
 
-Comme la fonction $\ln$ est croissante, l’inégalité est équivalente à
+Comme la fonction $\ln$ est strictement croissante sur $]0\,;\,+\infty[$, l’inégalité est équivalente à
 
 $$
 0{,}01x>\ln(100)
@@ -558,7 +558,14 @@ $$
 t_*=\frac83
 $$
 
-La dérivée est positive avant ce point sur $]0\,;\,\frac83[$, puis négative. La concentration initiale vaut 0.
+La dérivée est positive avant ce point sur $]0\,;\,\frac83[$, puis négative. La concentration initiale vaut 0. Pour compléter le tableau, on calcule la concentration à l’instant où la dérivée change de signe. Comme $-0{,}75\times\frac83=-2$, on obtient
+
+$$
+\begin{aligned}
+f\left(\frac83\right)&=7{,}88\left(\frac83\right)^2\mathrm e^{-2}\\
+&\approx7{,}58\ \mu\mathrm{g}\cdot\mathrm{mL}^{-1}
+\end{aligned}
+$$
 
 | $t$ | $0$ | $]0\,;\,\frac83[$ | $\frac83$ | $]\frac83\,;\,+\infty[$ |
 | :-- | :--: | :--: | :--: | :--: |
@@ -572,7 +579,9 @@ La dérivée est positive avant ce point sur $]0\,;\,\frac83[$, puis négative. 
 
 ## Exercice 4 (6 points) — Mine de sel
 
-Le trajet de remontée est supposé vertical. L’altitude et le sens des forces suffisent à établir le signe du travail du poids, puis à estimer la puissance liée à la remontée.
+Le trajet de remontée est supposé vertical. Le sens du déplacement et celui du poids déterminent le signe du travail du poids. Pour estimer la puissance moyenne, on a aussi besoin de la masse du chargement, de la hauteur de remontée et de la durée du trajet.
+
+**Réponses partielles.** Les Q6, Q7 et Q9 à Q11 présentent les méthodes sans donner les résultats propres au tir de mine. L’exemple des Q7 et Q9 à Q11 porte sur la précipitation du carbonate de calcium.
 
 ### Q1
 

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole SIN 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Polynésie 2023 · École (SIN) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -51,7 +53,7 @@ La rénovation concerne le bâtiment **existant**. Le DT1 précise qu’il a ét
 
 #### Solution
 
-- **Besoin bioclimatique.** $B_{\mathrm{bio}}$ traduit les besoins de chauffage, de rafraîchissement et d’éclairage liés à la conception du bâti. Le DT2 prévoit une comparaison à une valeur de référence. Le DT4 présente le contrôle de l’isolation globale par $U_{\mathrm{bât}}$, qui doit être au plus égal à son plafond.
+- **Besoin bioclimatique.** $B_{\mathrm{bio}}$ traduit les besoins de chauffage, de rafraîchissement et d’éclairage liés à la conception du bâti. Selon le DT2, ce besoin doit être inférieur à sa valeur de référence. Le DT4 présente le contrôle de l’isolation globale par $U_{\text{bât}}$, qui doit être au plus égal à son plafond.
 - **Consommation d’énergie primaire.** $C_{\mathrm{ep}}$ regroupe le chauffage, le refroidissement, la ventilation, l’éclairage, l’eau chaude sanitaire et les auxiliaires. La réduction doit être d’au moins 30 % par rapport à l’état initial et la valeur du projet doit rester sous la référence.
 - **Confort d’été.** La température opérative maximale $T_{\mathrm{ic}}$ calculée pendant l’occupation, pour un jour chaud, doit être inférieure à sa valeur de référence.
 
@@ -66,7 +68,7 @@ Le DT4 donne les résultats suivants.
 | 1 | 32,58 % | 171,04 | 144,26 | Dépassement de la référence |
 | 2 | 60,81 % | 99,43 | 133,47 | Conforme pour l’ensemble des critères |
 
-Les deux scénarios satisfont le test de réduction de 30 %. Le scénario 2 satisfait aussi le test de la référence, le plafond de $U_{\mathrm{bât}}$, les garde-fous et la limite de $T_{\mathrm{ic}}$. **Le scénario 2 est retenu.** Il associe isolation des murs et de la toiture, remplacement des menuiseries, VMC double flux et renouvellement de l’éclairage.
+Les deux scénarios satisfont le test de réduction de 30 %. Le scénario 2 satisfait aussi le test de la référence, le plafond de $U_{\text{bât}}$, les garde-fous et la limite de $T_{\mathrm{ic}}$. **Le scénario 2 est retenu.** Il associe isolation des murs et de la toiture, remplacement des menuiseries, VMC double flux et renouvellement de l’éclairage.
 
 ### Q1.4
 
@@ -101,7 +103,7 @@ La faible conductivité de la mousse lui donne la plus grande résistance des tr
 
 La chaleur traverse successivement les couches prises en compte. Leurs résistances s’ajoutent à celles des échanges superficiels intérieur et extérieur. Le DR1 exclut la lame d’air et la vêture de brique de la résistance d’isolation par convention, du fait de la non-étanchéité à l’air de l’ensemble.
 
-$$R_{\mathrm{therm}}=R_i+R_{\mathrm{béton}}+R_{\mathrm{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
+$$R_{\mathrm{therm}}=R_i+R_{\text{béton}}+R_{\text{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
 
 $$R_{\mathrm{therm}}=\left(0{,}13+\frac{0{,}20}{2{,}3}+\frac{0{,}05}{0{,}05}+\frac{0{,}14}{0{,}022}+0{,}04\right)\ \mathrm{m^2\cdot K\cdot W^{-1}}$$
 
@@ -148,7 +150,7 @@ $$t=n\bar{\tau}$$
 
 $$t_{\mathrm{avant}}=7\,015\ \mathrm{s}$$
 
-$$t_{\mathrm{après}}=1\,525\ \mathrm{s}$$
+$$t_{\text{après}}=1\,525\ \mathrm{s}$$
 
 $$R_t=\frac{23\times 305}{5\times 305}$$
 
@@ -156,7 +158,7 @@ $$\boxed{R_t\approx 4{,}6}$$
 
 Le DT4, scénario 2, donne 188,176 kWh d’énergie primaire par m² avant rénovation pour le poste chauffage et 53,841 après. La surface d’étude étant identique dans les deux états, elle se simplifie dans le rapport d’énergies.
 
-$$R_c=\frac{E_{\mathrm{avant}}}{E_{\mathrm{après}}}$$
+$$R_c=\frac{E_{\mathrm{avant}}}{E_{\text{après}}}$$
 
 $$R_c=\frac{188{,}176}{53{,}841}$$
 
@@ -166,7 +168,7 @@ Le temps de marche diminue d’environ 78 % dans la simulation de la classe. L�
 
 $$\text{part économisée}=1-\frac{1}{R}$$
 
-Dans le modèle du DR2, la puissance de chauffe en marche est constante. Le temps de marche représente donc l’énergie délivrée par les radiateurs. Les hypothèses sont une capacité thermique ramenée à l’air de la pièce, un échange avec l’extérieur par la paroi modélisée, une commande tout ou rien et un profil extérieur de 12 heures. Le calcul du DT4 porte sur toute l’école et tient compte, entre autres, de la toiture, des menuiseries, de la ventilation double flux et de l’occupation.
+Dans le modèle du DR2, la puissance de chauffe en marche est constante. L’énergie délivrée par les radiateurs est donc proportionnelle au temps de marche ($E=Pt$). Les hypothèses sont une capacité thermique ramenée à l’air de la pièce, un échange avec l’extérieur par la paroi modélisée, une commande tout ou rien et un profil extérieur de 12 heures. Le calcul du DT4 porte sur toute l’école et tient compte, entre autres, de la toiture, des menuiseries, de la ventilation double flux et de l’occupation.
 
 > [!PIEGE]
 > Dans le DT4, lire la colonne « Chauffage » pour $R_c$. La colonne « Total » regroupe les usages et sert à vérifier la consommation primaire du projet à la Q1.3.
@@ -267,7 +269,7 @@ La répartition des lux sur le plan d’activité est étudiée sur les cartes d
 
 L’exigence est **300 lx sur les plans d’activité**. La valeur obtenue pour un seul luminaire, autour de 140 lx, est insuffisante. Des zones éclairées par plusieurs luminaires doivent se recouvrir.
 
-$$f=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$f=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$f=\frac{300\times 2{,}8^2}{2\,200\cos(60^\circ)}$$
 
@@ -526,11 +528,11 @@ Le Raspberry Pi 4 possède un port **Ethernet Gigabit**. Il dispose aussi du **W
 
 Une adresse IPv4 a 32 bits. Dans l’adressage de classe B du sujet, le masque réseau réserve les 16 premiers bits au réseau. Parmi ces bits, les deux premiers sont imposés et valent `10`. Il reste donc 14 bits libres pour numéroter les réseaux.
 
-$$N_{\mathrm{réseaux}}=2^{14}$$
+$$N_{\text{réseaux}}=2^{14}$$
 
 Cela donne **16 384 réseaux**. Les 16 derniers bits codent la partie hôte. La combinaison où ils sont tous à zéro identifie le réseau et celle où ils sont tous à un identifie la diffusion. Les autres combinaisons servent aux équipements.
 
-$$N_{\mathrm{hôtes}}=2^{16}-2$$
+$$N_{\text{hôtes}}=2^{16}-2$$
 
 Il y a **65 534 hôtes adressables par réseau**, conformément au tableau du DTS5.
 
@@ -559,7 +561,7 @@ La plage utilisable est comprise entre le premier et le dernier hôte, bornes in
 
 #### Solution
 
-Le DTS7 donne `<form method="get" action="save_seuil.php">`. L’attribut `method` indique que le navigateur utilise **GET** lorsque le formulaire est soumis. L’attribut `action` indique le script destinataire.
+Dans le formulaire du DTS7, l’attribut `method="get"` indique que le navigateur utilise **GET** lorsque le formulaire est soumis. L’attribut `action="save_seuil.php"` indique le script destinataire.
 
 ### QB.5
 
@@ -594,4 +596,4 @@ Le formulaire Web sert à **régler à distance le seuil de chaque zone**. Les v
 - **Isolation et régulation.** Calculer les résistances d’une paroi couche par couche, puis comparer leur somme au seuil du bon composant. Pour une commande tout ou rien, utiliser le temps de marche comme indicateur de l’énergie fournie à puissance constante. Les Q1.4 à Q1.7 reprennent ces deux méthodes et montrent l’intérêt de préciser la durée et le périmètre de la simulation.
 - **Éclairage.** Revoir la différence entre flux en lumens, éclairement en lux, efficacité en lumens par watt et puissance en watts. La Q1.13 vérifie la distribution de l’éclairement sur un plan. La Q1.16 passe de la puissance totale et des heures d’usage aux kilowattheures, puis à la dépense annuelle.
 - **Acquisition.** Les QA.3 à QA.5 font successivement appliquer la loi d’un capteur, dimensionner son conditionnement, calculer un quantum, convertir un code et lire une loi de commande. Écrire l’unité de l’entrée à chaque étape aide à suivre ce que représente le nombre obtenu.
-- **Pilotage à distance.** Le nombre de bits d’hôte donne les bornes du réseau. Le tableau DHCP relie la MAC à l’IP. Dans un formulaire GET, `method`, `action`, `name` et la valeur du bouton actionné suffisent à construire la chaîne de requête pour les valeurs saisies.
+- **Pilotage à distance.** L’adresse du réseau et le masque permettent de déterminer la plage d’adresses utilisables par les hôtes. Le tableau DHCP relie la MAC à l’IP. Dans un formulaire GET, `method`, `action`, `name` et la valeur du bouton actionné suffisent à construire la chaîne de requête pour les valeurs saisies.

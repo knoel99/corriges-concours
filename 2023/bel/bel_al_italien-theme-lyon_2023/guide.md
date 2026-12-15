@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon demande une traduction du français vers l’italien. Pour la session 2023, la notice renvoie à la page 14 du fascicule *Épreuve de spécialité* (LC 363). **Le passage à traduire manque dans la notice.**
+Le thème de spécialité de l’ENS de Lyon demande une traduction du français vers l’italien en quatre heures, sans dictionnaire. Dans cet extrait de *Corinne ou l’Italie* (1807), Germaine de Staël passe d’une réflexion générale sur la solitude du voyageur au récit du trajet d’Oswald vers l’Italie, puis aux pensées du personnage sur la patrie. [Sujet officiel, p. 14](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=14)
 
 **Problématique** — Comment restituer en italien le sens, le registre et le rythme du passage français ?
 
@@ -14,26 +16,29 @@ Le thème de spécialité de l’ENS de Lyon demande une traduction du français
 
 ### Q1
 > [!INDICATION]
-> Vérifier le titre du fascicule avant de délimiter le passage. En 2023, deux épreuves d’italien de la BEL A/L renvoient à une page 14.
+> Dans le premier alinéa, repérer les trois infinitifs qui décrivent le voyage en pays inconnu et les trois groupes qui expriment l’impatience du voyageur. À qui renvoie le « vous » dans ces phrases ?
 
 > [!INDICATION]
-> À la première lecture du passage, repérer qui parle et de qui il est question. Pour chaque verbe, situer le fait par rapport au moment où le locuteur prend la parole.
+> Dans le second alinéa, distinguer la traversée d’Oswald des contraintes qui pèsent sur lui. Relire ensuite « lorsqu’il eût voulu » en mettant en regard ce qu’il fait et ce qu’il voudrait faire. Dans le discours intérieur, chercher qui demande au soleil de quoi lutter contre ses maux.
 
 #### Solution
 
-La page 14 du fascicule commun concerne le commentaire et la traduction. Celle du fascicule de spécialité contient le thème recherché. La seule phrase disponible décrit la couverture de ce second fascicule. **Sans le texte français de la page 14, aucune traduction de la session 2023 ne peut être établie.**
+Viaggiare è, qualunque cosa se ne dica, uno dei più tristi piaceri della vita. Quando ti senti a tuo agio in una città straniera, vuol dire che cominci a fartene una patria. Ma percorrere paesi ignoti, udire parlare una lingua che comprendi a stento, vedere volti umani estranei tanto al tuo passato quanto al tuo avvenire equivale a vivere nella solitudine e nell’isolamento, senza riposo e senza dignità. Infatti quella smania, quella fretta di arrivare dove nessuno ti attende, quell’agitazione che ha come unica causa la curiosità ti inducono a stimarti ben poco, finché le cose nuove non diventano un po’ familiari e non intessono intorno a te qualche dolce legame d’affetto e di consuetudine.
 
-#### Rappels de cours
+Oswald sentì dunque raddoppiare la sua tristezza mentre attraversava la Germania per recarsi in Italia. Bisognava allora, a causa della guerra, evitare la Francia e le regioni vicine. Bisognava anche tenersi lontani dagli eserciti che rendevano impraticabili le strade. La necessità di occuparsi dei particolari materiali del viaggio e di prendere ogni giorno, quasi a ogni istante, una nuova decisione era del tutto insopportabile per Lord Nelvil. Le sue condizioni di salute, lungi dal migliorare, lo costringevano spesso a fermarsi, quando invece avrebbe voluto affrettare l’arrivo, o almeno la partenza. Sputava sangue e si curava il meno che poteva, perché si credeva colpevole e accusava se stesso con troppa severità. Non voleva restare in vita se non per difendere il proprio paese. «La patria», si diceva, «non ha forse su di noi qualche diritto paterno? Ma bisogna poterla servire utilmente. Non bisogna offrirle la fragile esistenza che mi trascino dietro, io che vado a chiedere al sole un po’ di forza vitale per combattere i miei mali. Soltanto un padre ti accoglierebbe in quello stato e ti amerebbe tanto più quanto più fossi abbandonato dalla natura o dalla sorte».
 
-Les exemples suivants illustrent deux choix de traduction qui dépendent du contexte. Ils sont indépendants du sujet de 2023.
+#### Choix de traduction
 
-**Le futur dans le passé.** Dans « Elle dit qu’elle partira », le départ est postérieur à la déclaration. On traduit *Dice che partirà*. Si l’on situe la déclaration dans le passé, « Elle disait qu’elle partirait » devient *Diceva che sarebbe partita*. Le conditionnel passé italien conserve le même ordre des événements. Il n’indique pas à lui seul si le départ a eu lieu.
+**Du voyage en général à l’isolement.** Dans *qualunque cosa se ne dica*, le subjonctif *dica* marque la concession. La deuxième personne du singulier interpelle le lecteur et garde cette valeur générale jusque dans la dernière phrase. *Vuol dire* présente le bien-être comme le signe d’un attachement naissant. Les trois infinitifs *percorrere*, *udire* et *vedere* forment ensemble le sujet de *equivale*. Dans la relative sur l’agitation, la curiosité est la cause. Le sujet de *inducono* regroupe les trois termes de l’énumération.
 
-**L’accord du participe passé.** Avec *avere*, le participe s’accorde avec le pronom complément direct *lo*, *la*, *li* ou *le* placé avant le verbe. Dans « Je l’ai vue », si « l’ » reprend « la lune » (*la luna*), on écrit *L’ho vista*. S’il reprend « la mer » (*il mare*), on écrit *L’ho visto*. L’élision masque le genre du pronom italien, que la terminaison du participe révèle.
+**Du récit au discours intérieur.** Le passé simple *sentì* marque le moment où la tristesse d’Oswald redouble. Les imparfaits décrivent les contraintes du voyage et l’état du personnage. *Quando invece* rend l’opposition entre les arrêts imposés et ce qu’Oswald aurait voulu faire, que traduit le conditionnel passé. Dans le monologue, *bisogna poterla servire* conserve à la fois la nécessité et la capacité de servir la patrie. *Io che vado a chiedere* rattache la demande au personnage qui parle.
+
+> [!PIEGE]
+> Employer *sputare sangue* sans article. Ici, l’adjectif « débile » qualifie une existence affaiblie par la maladie. La dernière phrase lie le degré d’affection du père au degré d’abandon par la nature ou le sort. Garder cette progression avec *tanto più … quanto più*.
 
 > [!METHODE]
 > À la relecture, cacher le français et retrouver, à partir de l’italien seul, qui accomplit chaque action et dans quel ordre. Comparer ensuite les deux textes proposition par proposition pour repérer une omission ou un changement de point de vue.
 
 ## Bilan
 
-Deux vérifications se font à l’échelle du passage entier. La chronologie commande le choix des temps et le nom repris en italien détermine l’accord avec le pronom direct. L’application de ces vérifications au thème de 2023 exige la page de spécialité complète.
+Vérifier que les deux énumérations du premier alinéa restent lisibles et que le passage du récit aux pensées d’Oswald se retrouve dans les temps italiens. Le jury insiste sur la précision des constructions et sur un registre littéraire qui reste naturel. [Rapport du jury, p. 7–9](https://www.ens-lyon.fr/sites/default/files/2023-11/Italien-2023.pdf#page=7)

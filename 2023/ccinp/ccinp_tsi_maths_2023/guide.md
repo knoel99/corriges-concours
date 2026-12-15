@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de mathématiques de la filière TSI, durée 4 heures, calculatrices interdites. Le sujet comporte **trois problèmes indépendants**, pour **46 questions** au total.
@@ -12,13 +14,13 @@
 - **Problème 2 (Q16 à Q30)** — Une fonction définie par une intégrale, $f(x) = \int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t$ sur $]0;+\infty[$ : convergence, calcul de $f(n)$ pour $n \in \mathbb{N}^*$ (dont une fonction Python), décroissance, encadrement, limites, allure de la courbe, puis un équivalent de $f$ en $+\infty$.
 - **Problème 3 (Q31 à Q46)** — Étude d'un couple de variables aléatoires. Rappels de séries entières (géométrique, sa dérivée, $\ln(1-x)$), puis probabilités : loi géométrique de $X$ (rang du premier Pile) et espérance, loi de $N$ (numéro de la boule piochée dans l'urne), indépendance de $X$ et $N$, espérance de $N$.
 
-Notions du programme mobilisées : réduction des matrices (polynôme caractéristique, trigonalisabilité, diagonalisabilité, changement de base, nilpotence, formule du binôme) ; convergence et comparaisons d'intégrales, équivalents, critère de Riemann ; séries entières ; probabilités (loi géométrique, probabilités conditionnelles, formule des probabilités totales, indépendance, espérance, interversion de sommes de termes positifs).
+Notions du programme mobilisées : réduction des matrices (polynôme caractéristique, trigonalisabilité, diagonalisabilité, changement de base, formule du binôme) ; convergence et comparaisons d'intégrales, équivalents, critère de Riemann ; séries entières ; probabilités (loi géométrique, probabilités conditionnelles, formule des probabilités totales, indépendance, espérance).
 
 Questions abordables à ne pas laisser passer : Q2, Q3, Q5, Q9, Q10, Q12, Q16, Q17, Q19, Q20, Q22, Q23, Q26, Q28, Q31, Q32, Q33, Q34, Q36, Q40, Q42. Questions plus techniques : Q1 (développement de déterminant), Q4 (dimension du sous-espace propre), Q11 (binôme matriciel), Q15 (produit de trois matrices), Q21 (signe et somme), Q25/Q30 (encadrements), Q38-Q39 (probabilités totales + série entière), Q44-Q45 (double somme). Gestion du temps : compter environ 1 h 20 par problème.
 
 ## Problème 1 — Suites et calcul matriciel
 
-Rappel de cours : pour $A \in \mathcal{M}_n(\mathbb{R})$, $\chi_A(x) = \det(xI_n - A)$ ; $A$ est inversible ssi $0$ n'est pas valeur propre ; $A$ est trigonalisable sur $\mathbb{R}$ ssi $\chi_A$ est scindé sur $\mathbb{R}$ ; $A$ est diagonalisable ssi pour chaque valeur propre $\lambda$, $\dim\ker(A - \lambda I_n)$ égale la multiplicité de $\lambda$ dans $\chi_A$.
+Rappel de cours : pour $A \in \mathcal{M}_n(\mathbb{R})$, $\chi_A(x) = \det(xI_n - A)$ ; $A$ est inversible ssi $0$ n'est pas valeur propre ; $A$ est trigonalisable sur $\mathbb{R}$ ssi $\chi_A$ est scindé sur $\mathbb{R}$ ; $A$ est diagonalisable sur $\mathbb{R}$ si et seulement si $\chi_A$ est scindé sur $\mathbb{R}$ et si, pour chaque valeur propre $\lambda$, $\dim\ker(A - \lambda I_n)$ égale la multiplicité de $\lambda$ dans $\chi_A$.
 
 ### Partie I — Éléments propres d'une matrice
 
@@ -36,12 +38,14 @@ $$\chi_A(x) = \det(x I_3 - A) = \det\begin{pmatrix} x-2 & 1 & -1 \\ 0 & x-1 & -1
 
 En développant selon la première colonne (qui contient un zéro) :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \chi_A(x) &= (x-2)\big[(x-1)^2 - 1\big] + \big[(-1) + (x-1)\big] \\
 &= (x-2)\,x(x-2) + (x-2) \\
 &= (x-2)\big[x(x-2) + 1\big] \\
 &= (x-2)(x-1)^2.
-\end{aligned}$$
+\end{aligned}
+$$
 
 $$\boxed{\chi_A(x) = (x-2)(x-1)^2.}$$
 
@@ -147,9 +151,9 @@ $$P P^{-1} = \begin{pmatrix} 0 & 1 & 0 \\ 1 & 1 & 0 \\ 1 & 0 & 1 \end{pmatrix} \
 
 $$\boxed{A = P T P^{-1}.}$$
 
-### Partie III — Calcul des puissances de T et expression de un, vn, wn
+### Partie III — Calcul des puissances de $T$ et expression de $u_n$, $v_n$, $w_n$
 
-Rappel de cours : si $D$ et $N$ commutent, la formule du binôme $(D+N)^n = \sum_{k=0}^n \binom{n}{k} D^{n-k} N^k$ est valable ; si de plus $N$ est nilpotente d'indice 2 ($N^2 = 0$), seuls les termes $k = 0$ et $k = 1$ subsistent.
+Rappel de cours : si $D$ et $N$ commutent, la formule du binôme $(D+N)^n = \sum_{k=0}^n \binom{n}{k} D^{n-k} N^k$ est valable ; si de plus $N$ est nilpotente d'indice 2 ($N^2 = 0$), les termes d'indice $k \geq 2$ sont nuls.
 
 ### Q9
 
@@ -180,7 +184,7 @@ $N_{ik} \neq 0$ seulement pour $i = 2$ et $k = 3$, mais $N_{3j} = 0$ pour tout $
 $$\boxed{N^n = 0 \text{ pour tout entier } n \geq 2.}$$
 
 > [!METHODE]
-> Une matrice nilpotente d'indice 2 vérifie $N^2 = 0$ ; c'est le cas typique de la matrice avec un seul 1 au-dessus de la diagonale.
+> Une matrice $N$ est nilpotente d'indice 2 si $N \neq 0$ et $N^2 = 0$. C'est le cas lorsque son seul coefficient non nul est un $1$ au-dessus de la diagonale.
 
 ### Q11
 
@@ -188,15 +192,19 @@ $$\boxed{N^n = 0 \text{ pour tout entier } n \geq 2.}$$
 > Appliquer la formule du binôme à $(D+N)^n$ (ils commutent, Q9) en remarquant que les puissances $N^k$, $k \geq 2$, sont nulles (Q10).
 
 > [!INDICATION]
-> Il reste $D^n + n D^{n-1} N$ : calculer chaque coefficient, en particulier celui de la matrice $D^{n-1}N$.
+> Pour $n \geq 1$, repérer le seul coefficient non nul de $D^{n-1}N$. Vérifier séparément le cas $n=0$.
 
 #### Solution
+
+Pour $n \geq 1$, la commutation de $D$ et $N$ (Q9) permet d'appliquer la formule du binôme. Comme $N^k = 0$ pour $k \geq 2$ (Q10), on obtient
 
 $$T^n = (D + N)^n = D^n + n D^{n-1} N.$$
 
 Or $D^n = \operatorname{diag}(2^n, 1, 1)$ et $D^{n-1} N = N$ (l'entrée $(2,3)$ de $N$ est multipliée par $d_2^{\,n-1} = 1$), d'où
 
 $$\boxed{T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}.}$$
+
+Pour $n=0$, la matrice obtenue est bien $I_3=T^0$.
 
 ### Q12
 
@@ -237,7 +245,7 @@ $$A^{n+1} = A A^n = (P T P^{-1})(P T^n P^{-1}) = P T^{n+1} P^{-1}.$$
 $$\boxed{A^n = P T^n P^{-1} \text{ pour tout } n \in \mathbb{N}.}$$
 
 > [!METHODE]
-> Les produits $P^{-1}P = I_n$ « s'écrasent » au milieu : c'est le mécanisme qui fait fonctionner la récurrence sur les puissances.
+> Les produits $P^{-1}P = I_3$ « s'écrasent » au milieu : c'est le mécanisme qui fait fonctionner la récurrence sur les puissances.
 
 ### Q15
 
@@ -267,7 +275,7 @@ $$\boxed{u_n = n+1, \qquad v_n = n+1-2^n, \qquad w_n = 1-2^n.}$$
 
 ## Problème 2 — Une fonction définie à partir d'une intégrale
 
-Rappel de cours : critère de Riemann — pour $\alpha \in \mathbb{R}$, $\int_0^1 t^{\alpha}\,\mathrm{d}t$ converge ssi $\alpha > -1$ ; deux fonctions positives équivalentes en $0^+$ ont des intégrales de même nature. Rappel : $u \sim v$ en $0^+$ signifie $\frac{u}{v} \to 1$.
+Rappel de cours : critère de Riemann — pour $\alpha \in \mathbb{R}$, $\int_0^1 t^{\alpha}\,\mathrm{d}t$ converge ssi $\alpha > -1$ ; deux fonctions continues et positives sur $]0,1]$ équivalentes en $0^+$ ont des intégrales de même nature. Rappel : $u \sim v$ en $0^+$ signifie $\frac{u}{v} \to 1$.
 
 ### Partie I — Définition de la fonction
 
@@ -339,7 +347,7 @@ $$1 - (-t)^n = (1+t)\sum_{k=0}^{n-1} (-1)^k t^k.$$
 ### Q21
 
 > [!INDICATION]
-> Utiliser l'indication de l'énoncé pour écrire $t^{n-1}$ à l'aide de $(-t)^{n-1}$, puis appliquer l'identité de Q20 à l'exposant $n-1$ pour faire apparaître le facteur $(1+t)$ au dénominateur.
+> Utiliser l'indication de l'énoncé pour écrire $t^{n-1}$ à l'aide de $(-t)^{n-1}$, puis appliquer l'identité de Q20 à l'exposant $n-1$ pour faire apparaître le facteur $1+t$ devant la somme.
 
 > [!INDICATION]
 > Après division par $(1+t)$ et intégration terme à terme entre 0 et 1, utiliser Q19 pour l'intégrale de $\frac{1}{1+t}$ ; faire attention au signe $(-1)^{n-1}$.
@@ -378,9 +386,9 @@ def fEntier(n):
     return (-1)**(n - 1) * log(2) + (-1)**n * somme
 ```
 
-Rappel de cours (Parties III et IV) : $g$ décroissante sur $I$ signifie $x \leq y \Rightarrow g(y) \leq g(x)$ ; pour comparer des intégrales de fonctions positives, comparer les intégrandes ; un encadrement dont les deux bornes ont la même limite/équivalent donne la limite ou l'équivalent de la fonction encadrée.
-
 ### Partie III — Variations de f
+
+Rappel de cours (Parties III et IV) : $g$ décroissante sur $I$ signifie $x \leq y \Rightarrow g(y) \leq g(x)$ ; pour comparer des intégrales de fonctions positives, comparer les intégrandes ; un encadrement dont les deux bornes ont la même limite/équivalent donne la limite ou l'équivalent de la fonction encadrée.
 
 ### Q23
 
@@ -444,24 +452,55 @@ $$\boxed{\lim_{x \to 0^+} f(x) = +\infty.}$$
 > Rassembler Q24-Q26 : sens de variation, limites aux bornes, asymptote horizontale en $+\infty$. Placer les deux points demandés avec les valeurs de Q19.
 
 > [!INDICATION]
-> Pour l'allure, on peut aussi justifier la convexité en dérivant deux fois sous le signe somme (licite par domination sur tout segment $[a,b] \subset \,]0;+\infty[$).
+> Pour préciser l'allure de la courbe, regrouper sous une même intégrale les termes de $f(x-h)+f(x+h)-2f(x)$ pour $0<h<x$. Chercher un carré au numérateur.
 
 #### Solution
 
-D'après Q24-Q26, $f$ est décroissante sur $]0;+\infty[$, tend vers $+\infty$ en $0^+$ et vers $0$ en $+\infty$ (asymptote horizontale $y = 0$). De plus $f$ est convexe :
+D'après Q24-Q26, $f$ est décroissante sur $]0;+\infty[$, tend vers $+\infty$ en $0^+$ et vers $0$ en $+\infty$. Les deux axes sont donc asymptotes à la courbe.
 
-$$f''(x) = \int_0^1 \frac{t^{x-1}(\ln t)^2}{1+t}\,\mathrm{d}t > 0.$$
+Pour $0<x\leq y$, la différence $t^{x-1}-t^{y-1}$ est positive ou nulle sur $]0,1]$ (Q24). Comme $1+t\geq 1$, on obtient par Q16
 
-On place les points d'abscisses $1$ et $2$ : $f(1) = \ln 2 \simeq 0{,}7$ et $f(2) = 1 - \ln 2 \simeq 0{,}3$ (Q19). Allure de la courbe (représentation graphique non reproduite en texte dans ce format ; on en donne l'allure et les éléments caractéristiques) :
+$$
+\begin{aligned}
+0\leq f(x)-f(y) &\leq \int_0^1 (t^{x-1}-t^{y-1})\,\mathrm{d}t \\
+&= \frac{1}{x}-\frac{1}{y}.
+\end{aligned}
+$$
+
+Cet encadrement assure la continuité de $f$ sur $]0;+\infty[$. De plus, pour $0<h<x$,
+
+$$f(x-h)+f(x+h)-2f(x)=\int_0^1 \frac{t^{x-h-1}(1-t^h)^2}{1+t}\,\mathrm{d}t>0.$$
+
+À pas $h$ fixé, la baisse de $f$ est donc moins forte entre $x$ et $x+h$ qu'entre $x-h$ et $x$.
+
+Dans un repère orthonormé, on place $A(1\,;\ln 2)$ et $B(2\,;1-\ln 2)$ (Q19), d'ordonnées respectives proches de $0{,}7$ et $0{,}3$.
 
 ```text
-f(x)
- +∞ |*
-    |  *
-    |    *  (1 ; 0,7)
-    |       *  (2 ; 0,3)
-   0 +-------------------------> x
-    0      1     2
+    ↑ y
+    │       ↑
+    │       │
+  2 ┤       │
+    │       ╲
+    │        │
+    │        ╲
+    │         │
+    │         ╲
+    │          ╲
+    │           ╲
+    │            ╲
+    │             ╲
+  1 ┤              ╲
+    │               ╲
+    │                ╲_
+0,7 ┤··················╲A╲
+    │                   · ╲__
+    │                   ·    ╲___
+    │                   ·        ╲______
+0,3 ┤···································╲───B──────___
+    │                   ·                   ·         ────────────…
+    │                   ·                   ·
+  0 └───────────────────┬───────────────────┬───────────────────┬────→ x
+                        1                   2                   3
 ```
 
 ### Partie IV — Équivalent de f en +∞
@@ -480,7 +519,7 @@ $$\boxed{f(x) + f(x+1) = \frac{1}{x}.}$$
 ### Q29
 
 > [!INDICATION]
-> Pour $x > 1$, on a $x-1 < x < x+1$ ; appliquer la décroissance de $f$ (Q24) à ces trois réels, puis sommer les inégalités deux à deux.
+> Pour $x > 1$, on a $x-1 < x < x+1$ ; appliquer la décroissance de $f$ (Q24) à ces trois réels, puis ajouter $f(x)$ aux trois membres de l'encadrement.
 
 #### Solution
 
@@ -519,7 +558,7 @@ Rappel de cours : série géométrique $\sum_{n \geq 0} x^n = \frac{1}{1-x}$ pou
 
 #### Solution
 
-La série $\sum_{n \geq 0} x^n$ a pour rayon de convergence $R = 1$ (règle de d'Alembert : $\left|\frac{x^{n+1}}{x^n}\right| = |x|$), et pour $|x| < 1$ :
+La série $\sum_{n \geq 0} x^n$ a pour rayon de convergence $R = 1$ (règle de d'Alembert avec $\left|\frac{x^{n+1}}{x^n}\right| = |x|$ pour $x \neq 0$), et pour $|x| < 1$ :
 
 $$\boxed{\sum_{n=0}^{+\infty} x^n = \frac{1}{1-x}.}$$
 
@@ -541,7 +580,7 @@ $$\boxed{\sum_{n=1}^{+\infty} n x^{n-1} = \frac{1}{(1-x)^2}.}$$
 
 #### Solution
 
-Pour $|x| < 1$, $\frac{1}{1-t} = \sum_{n \geq 0} t^n$ ; en intégrant terme à terme entre $0$ et $x$ :
+Pour $|x| < 1$, tout $t$ entre $0$ et $x$ vérifie $|t| < 1$. On peut donc intégrer terme à terme la série géométrique de Q31 sur ce segment. On obtient
 
 $$-\ln(1-x) = \int_0^x \frac{\mathrm{d}t}{1-t} = \sum_{n=0}^{+\infty} \frac{x^{n+1}}{n+1} = \sum_{n=1}^{+\infty} \frac{x^n}{n}.$$
 
@@ -558,7 +597,7 @@ Rappel de cours : loi géométrique de paramètre $p$ : $\mathbb{P}(X = n) = (1-
 
 #### Solution
 
-L'événement $[X = n]$ signifie « $n-1$ Faces suivis d'un Pile », donc, par indépendance des lancers :
+L'événement $[X = n]$ se réalise si et seulement si les $n-1$ premiers lancers donnent Face et le $n$-ième donne Pile. Par indépendance des lancers,
 
 $$X(\Omega) = \mathbb{N}^* \quad \text{et} \quad \boxed{\mathbb{P}(X = n) = (1-p)^{n-1} p \quad (n \geq 1).}$$
 
@@ -635,7 +674,7 @@ $$\boxed{\mathbb{P}(N = 1) = -\frac{p\ln p}{1-p} = \frac{p\ln(1/p)}{1-p}.}$$
 
 ### Partie IV — Étude de l'indépendance de X et N
 
-Rappel de cours : deux variables aléatoires $Y_1$, $Y_2$ sont indépendantes ssi pour tous les couples de valeurs $(a,b)$, $\mathbb{P}([Y_1=a] \cap [Y_2=b]) = \mathbb{P}(Y_1=a)\mathbb{P}(Y_2=b)$.
+Rappel de cours : deux variables aléatoires discrètes $Y_1$, $Y_2$ sont indépendantes ssi pour tous les couples de valeurs $(a,b)$, $\mathbb{P}([Y_1=a] \cap [Y_2=b]) = \mathbb{P}(Y_1=a)\mathbb{P}(Y_2=b)$.
 
 ### Q40
 
@@ -680,7 +719,7 @@ Mais $\mathbb{P}(X=1)\,\mathbb{P}(N=2) = p\,\mathbb{P}(N=2) > 0$ (Q41). Les deux
 
 ### Partie V — Espérance de N
 
-Rappel de cours : pour $N$ à valeurs dans $\mathbb{N}^*$, $\mathbb{E}(N) = \sum_{k \geq 1} k\,\mathbb{P}(N=k)$ (existe dans $\mathbb{R}_+ \cup \{+\infty\}$) ; une double somme de termes positifs peut être sommée dans n'importe quel ordre (Tonelli).
+Pour $N$ à valeurs dans $\mathbb{N}^*$, l'existence d'une espérance finie équivaut à la convergence de la série $\sum_{k\geq 1} k\,\mathbb{P}(N=k)$. Sa somme vaut alors $\mathbb{E}(N)$.
 
 ### Q43
 
@@ -701,15 +740,15 @@ $$\boxed{\mathbb{P}(N = k) \leq (1-p)^{k-1}.}$$
 > Pour l'existence de $\mathbb{E}(N)$, majorer $k\,\mathbb{P}(N=k)$ grâce à Q43 et reconnaître une série convergente (série dérivée géométrique, Q32).
 
 > [!INDICATION]
-> Pour la formule, injecter Q38 dans $\sum k\,\mathbb{P}(N=k)$ : tous les termes sont positifs, donc la double somme s'écrit telle quelle.
+> Remplacer $\mathbb{P}(N=k)$ par la somme de Q38. Pour chaque $k$, introduire le facteur $k$ dans la somme sur $n$.
 
 #### Solution
 
-$N$ est à valeurs dans $\mathbb{N}^*$, donc $\mathbb{E}(N) = \sum_{k \geq 1} k\,\mathbb{P}(N=k)$ existe dans $\mathbb{R}_+ \cup \{+\infty\}$. D'après Q43 :
+Comme $N$ est à valeurs dans $\mathbb{N}^*$, il suffit de prouver la convergence de la série de terme général $k\,\mathbb{P}(N=k)$. D'après Q43, pour tout $k\geq 1$,
 
-$$\sum_{k=1}^{+\infty} k\,\mathbb{P}(N=k) \leq \sum_{k=1}^{+\infty} k(1-p)^{k-1} < +\infty$$
+$$0\leq k\,\mathbb{P}(N=k) \leq k(1-p)^{k-1}.$$
 
-(car $0 < 1-p < 1$, série dérivée géométrique convergente, Q32). Donc $N$ admet une espérance finie, et par la formule des probabilités totales (Q38) :
+La série majorante converge d'après Q32 car $0<1-p<1$. Par comparaison, $N$ admet une espérance finie. En remplaçant $\mathbb{P}(N=k)$ par son expression de Q38, on obtient
 
 $$\mathbb{E}(N) = \sum_{k=1}^{+\infty} k \sum_{n=k}^{+\infty} \frac{p(1-p)^{n-1}}{n} = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\, p(1-p)^{n-1}.$$
 
@@ -718,14 +757,14 @@ $$\boxed{\mathbb{E}(N) = \sum_{k=1}^{+\infty} \sum_{n=k}^{+\infty} \frac{k}{n}\,
 ### Q45
 
 > [!INDICATION]
-> Intervertir l'ordre de sommation (termes positifs) : sommer d'abord sur $k$ de 1 à $n$ en reconnaissant $\sum_{k=1}^n k = \frac{n(n+1)}{2}$.
+> Partir de la somme donnée dans l'énoncé après interversion. Pour $n$ fixé, repérer les facteurs indépendants de $k$ et reconnaître la somme des $n$ premiers entiers positifs.
 
 > [!INDICATION]
 > Il reste une combinaison de $\sum n p q^{n-1}$ et de $\sum p q^{n-1}$ (Q32 et Q31).
 
 #### Solution
 
-En intervertissant l'ordre de sommation (termes positifs) :
+On utilise l'interversion des sommes admise par l'énoncé, puis l'identité $\sum_{k=1}^n k = \frac{n(n+1)}{2}$.
 
 $$\mathbb{E}(N) = \sum_{n=1}^{+\infty} \sum_{k=1}^{n} \frac{k}{n}\, p(1-p)^{n-1} = \sum_{n=1}^{+\infty} \frac{p(1-p)^{n-1}}{n} \times \frac{n(n+1)}{2}.$$
 
@@ -753,10 +792,10 @@ C'était prévisible : si $X = n$, la boule piochée porte un numéro $k \in \{1
 
 ## Bilan
 
-- **Problème 1** : $\chi_A(x) = (x-2)(x-1)^2$ ; $A$ trigonalisable (polynôme caractéristique scindé), inversible ($\det A = 2$), non diagonalisable ($\dim\ker(A-I_3) = 1 < 2$) ; dans la base $B$, $A = P T P^{-1}$ avec $T = D + N$, $N^2 = 0$, donc $T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}$ et $A^n = P T^n P^{-1}$ ; finalement $u_n = n+1$, $v_n = n+1-2^n$, $w_n = 1-2^n$.
+- **Problème 1** : $\chi_A(x) = (x-2)(x-1)^2$ ; $A$ trigonalisable (polynôme caractéristique scindé), inversible ($\det A = 2$), non diagonalisable ($\dim\ker(A-I_3) = 1 < 2$) ; $T$ représente $f$ dans la base $B$, d'où $A = P T P^{-1}$ avec $T = D + N$, $N^2 = 0$, donc $T^n = \begin{pmatrix} 2^n & 0 & 0 \\ 0 & 1 & n \\ 0 & 0 & 1 \end{pmatrix}$ et $A^n = P T^n P^{-1}$ ; finalement $u_n = n+1$, $v_n = n+1-2^n$, $w_n = 1-2^n$.
 - **Problème 2** : $f(x) = \int_0^1 \frac{t^{x-1}}{1+t}\,\mathrm{d}t$ est définie sur $]0;+\infty[$, décroissante, encadrée par $\frac{1}{2x} \leq f(x) \leq \frac{1}{x}$, avec $f(1) = \ln 2$, $f(2) = 1-\ln 2$, $f(n) = (-1)^{n-1}\ln 2 + (-1)^n \sum_{k=0}^{n-2} \frac{(-1)^k}{k+1}$ pour $n \geq 2$, $\lim_{0^+} f = +\infty$, $\lim_{+\infty} f = 0$ et $f(x) \sim \frac{1}{2x}$ en $+\infty$.
 - **Problème 3** : $X$ suit la loi géométrique de paramètre $p$ et $\mathbb{E}(X) = \frac{1}{p}$ ; $\mathbb{P}(N=k) = \sum_{n \geq k} \frac{p(1-p)^{n-1}}{n} \leq (1-p)^{k-1}$ ; $\mathbb{P}(N=1) = -\frac{p\ln p}{1-p}$ ; $X$ et $N$ ne sont pas indépendantes ; $\mathbb{E}(N) = \frac{1}{2}\left(1 + \frac{1}{p}\right) \leq \mathbb{E}(X)$, prévisible car $N \leq X$.
 
-Méthodes à retenir : développement de déterminant selon la ligne/colonne la plus pauvre (Q1) ; rang de $A - \lambda I$ pour la diagonalisabilité (Q4) ; changement de base $A = PTP^{-1}$ et récurrence sur les puissances (Q8, Q14) ; décomposition $D + N$ nilpotente + binôme (Q9-Q11) ; critère de Riemann et équivalents en $0^+$ (Q16-Q18) ; factorisation de $a^n - b^n$ (Q20-Q21) ; comparaison d'intégrandes positives pour monotonie et encadrements (Q24-Q25, Q29-Q30) ; séries géométrique, dérivée et logarithme (Q31-Q33, Q39) ; probabilités totales, positivité pour intervertir les sommes (Q38, Q44-Q45) ; pour l'indépendance, chercher un couple d'événements dont la probabilité conjointe contredit le produit (Q42).
+Méthodes à retenir : développement de déterminant selon la ligne/colonne la plus pauvre (Q1) ; rang de $A - \lambda I$ pour la diagonalisabilité (Q4) ; changement de base $A = PTP^{-1}$ et récurrence sur les puissances (Q8, Q14) ; décomposition $D + N$ avec $N$ nilpotente et binôme (Q9-Q11) ; critère de Riemann et équivalents en $0^+$ (Q16-Q18) ; factorisation de $a^n - b^n$ (Q20-Q21) ; comparaison d'intégrandes positives pour monotonie et encadrements (Q24-Q25, Q29-Q30) ; séries géométrique, dérivée et logarithme (Q31-Q33, Q39) ; probabilités totales (Q38), comparaison de séries (Q44) et interversion admise en Q45 ; pour l'indépendance, chercher un couple d'événements dont la probabilité conjointe contredit le produit (Q42).
 
 Prérequis à revoir si besoin : réduction des endomorphismes en dimension finie (polynôme caractéristique, sous-espaces propres, trigonalisabilité) ; changement de base et formule du binôme matriciel ; intégrales dépendant d'un paramètre et comparaisons ; séries entières usuelles ; loi géométrique et espérance d'une variable aléatoire discrète.

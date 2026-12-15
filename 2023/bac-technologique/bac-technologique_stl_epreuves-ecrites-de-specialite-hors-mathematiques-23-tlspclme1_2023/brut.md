@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de trois heures de sciences physiques et chimiques en laboratoire est consacrée à la transformation du jus de raisin. Les quatre exercices sont obligatoires et indépendants. Le candidat choisit leur ordre et rend le document réponse de la page 13.
@@ -215,11 +217,11 @@ L’état 400 est inférieur à 427. Les lignes 21 à 23 mettent la broche 4 seu
 
 #### Solution
 
-On rapporte la tension au quantum. Avec le quantum arrondi à $4{,}9\,\mathrm{mV}$, on trouve
+On rapporte la tension au quantum de Q4 sans arrondi intermédiaire.
 
-$$\frac{2{,}09\,\mathrm{V}}{4{,}9\,\mathrm{mV}}\simeq426{,}5$$
+$$\frac{2{,}09\,\mathrm{V}}{5{,}0\,\mathrm{V}/1\,023}=427{,}614$$
 
-L’entier le plus proche est **427**, qui est aussi le seuil bas utilisé dans le programme. Avec le quantum gardé sous la forme $5{,}0\,\mathrm{V}/1023$, le quotient est $427{,}614$. L’arrondi à l’entier le plus proche donne alors **428** à partir de la même tension affichée.
+L’arrondi à l’entier le plus proche donne **428**. Une troncature donne **427**, le seuil bas utilisé dans le programme. L’énoncé ne précise pas la convention de conversion en entier.
 
 ### Q9
 

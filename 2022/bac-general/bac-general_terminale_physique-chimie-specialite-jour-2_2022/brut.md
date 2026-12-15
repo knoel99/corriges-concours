@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve du 12 mai 2022 dure 3 h 30. L'exercice I, obligatoire et noté sur 10 points, étudie Mars par l'optique puis la mécanique. Le candidat choisit deux des trois exercices à 5 points sur la vanilline, l'effaceur d'encre et les piles historiques. Ce corrigé traite également les trois exercices au choix.
@@ -208,11 +210,11 @@ La formule brute de la vanilline est $\mathrm{C_8H_8O_3}$ et celle de l'éthylva
                           O──
                           │
                 ╭─────────╮
-               ╱           ╲
-    O         ╱      ○      ╲
-    ║        ╱               ╲
-    ╰───────<                 >───OH
-             ╲               ╱
+  ╭┄┄┄╮        ╱           ╲
+  ┊ O ┊       ╱             ╲
+  ┊ ║ ┊      ╱               ╲  ╭┄┄┄┄╮
+  ┊ ╰───────<        ○        >───OH ┊
+  ╰┄┄┄╯      ╲               ╱  ╰┄┄┄┄╯
               ╲             ╱
                ╲           ╱
                 ╰─────────╯
@@ -224,7 +226,7 @@ La formule brute de la vanilline est $\mathrm{C_8H_8O_3}$ et celle de l'éthylva
 
 #### Solution
 
-Entourer le groupe terminal $-\mathrm{C(=O)H}$ à gauche du cycle, caractéristique des **aldéhydes**. Entourer le groupe hydroxyle $-\mathrm{OH}$ à droite. Lié directement au cycle aromatique, il caractérise ici la famille des **phénols**.
+Sur la formule de Q2, le cadre en pointillés à gauche du cycle entoure le groupe terminal $-\mathrm{C(=O)H}$, caractéristique des **aldéhydes**. Celui de droite entoure le groupe hydroxyle $-\mathrm{OH}$. Lié directement au cycle aromatique, il caractérise ici la famille des **phénols**.
 
 ### Q4
 
@@ -287,7 +289,7 @@ n_{\mathrm{essai}}=C_{\mathrm a}\Delta V
 $$
 
 $$
-n_{\mathrm{essai}}\simeq 4{,}2\times10^{-5}\,\mathrm{mol}
+n_{\mathrm{essai}}\simeq 4{,}18\times10^{-5}\,\mathrm{mol}
 $$
 
 Le volume total $V_{\mathrm S}$ de solution S est de $100{,}0\,\mathrm{mL}$. La masse de vanilline de l'échantillon initial est ainsi donnée par
@@ -297,7 +299,7 @@ m_{\mathrm{van}}=M n_{\mathrm{essai}}\frac{V_{\mathrm S}}{V_{\mathrm{essai}}}.
 $$
 
 $$
-m_{\mathrm{van}}\simeq 1{,}3\times10^{-2}\,\mathrm g
+m_{\mathrm{van}}\simeq 1{,}27\times10^{-2}\,\mathrm g
 $$
 
 Pour une masse d'échantillon $m_{\mathrm{prod}}$ de $0{,}31\,\mathrm g$, la fraction massique vaut
@@ -372,7 +374,7 @@ $$
 w_{\mathrm{bleu}}=\frac{n_{\mathrm{cart}}M_{\mathrm{bleu}}}{\rho_{\mathrm{encre}}V_{\mathrm{cartouche}}}
 $$
 
-Avec une masse de colorant d'environ $0{,}022\,\mathrm g$ et une masse d'encre de $0{,}66\,\mathrm g$, on obtient
+Avec une masse de colorant de $0{,}022131\,\mathrm g$ avant arrondi et une masse d'encre de $0{,}66\,\mathrm g$, on obtient
 
 $$
 \boxed{w_{\mathrm{bleu}}\simeq 3{,}4\,\%}.
@@ -489,12 +491,15 @@ La cathode est le siège de la réduction. Les ions $\mathrm{H^+}$ captent les �
 **Le zinc est le pôle négatif, le cuivre le pôle positif.** Dans le circuit extérieur, les électrons vont du zinc au cuivre et le courant conventionnel va du cuivre au zinc. Dans le feutre, les cations se déplacent vers le cuivre et les anions vers le zinc.
 
 ```text
-    Zinc (−) ──────────────────┐
-       │                       │ ↓ électrons
-       │  Feutre               R
-       │  ↑ anions             │ ↑ courant I
-       │  ↓ cations            │
-    Cuivre (+) ────────────────┘
+    ┌─────────────────┐
+    │ Zinc (−)        ├────────┐
+    ├─────────────────┤        │ ↓ électrons
+    │ Feutre          │        R
+    │ ↑ anions        │        │ ↑ courant I
+    │ ↓ cations       │        │
+    ├─────────────────┤        │
+    │ Cuivre (+)      ├────────┘
+    └─────────────────┘
 ```
 
 ### Q4

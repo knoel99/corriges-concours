@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 304 du 3 mai 2023 donne **4 heures** pour confronter trois textes en **300 mots**, avec une tolérance de **10 %** en plus ou en moins, soit **270 à 330 mots**. Il faut éviter autant que possible les citations, exclure toute appréciation personnelle, marquer chaque tranche de 50 mots et indiquer le total en fin de copie.
 
-Deux articles sur la colère suivent un texte sur l’éducation à la pitié. La difficulté consiste à donner toute sa place à Rousseau sans lui prêter les préoccupations politiques des deux autres auteurs. Le guide propose **un plan possible** pour confronter les trois lectures du rôle des émotions. On peut réserver 1 h 15 à la lecture, 45 minutes à la confrontation, 1 h 30 à la rédaction et 30 minutes au décompte et à la relecture.
+Deux articles sur la colère suivent un texte sur l’éducation à la pitié. La difficulté consiste à donner toute sa place à Rousseau sans lui prêter les préoccupations politiques des deux autres auteurs. Le guide propose **un plan possible** pour confronter les trois lectures du rôle des émotions dans la vie collective. On peut réserver 1 h 15 à la lecture, 45 minutes à la confrontation, 1 h 30 à la rédaction et 30 minutes au décompte et à la relecture.
 
 ## Analyse du dossier
 
@@ -38,9 +40,9 @@ Aux leçons abstraites, le précepteur préférera des exemples de revers de for
 
 #### Solution
 
-Dans cet essai de philosophie politique (p. 3 et 4), Fœssel retourne le reproche de théâtralité adressé au coléreux. Celui-ci cherche un témoin devant qui justifier son emportement. Même une colère froide entretient un discours intérieur. **La question de la justice porte sur les raisons avancées.**
+Dans cet essai de philosophie politique (p. 3 et 4), Fœssel retourne le reproche de théâtralité adressé au coléreux. Celui-ci cherche un témoin devant qui justifier son emportement. Même une colère froide entretient un discours intérieur. **Le jugement de légitimité porte sur les raisons avancées.**
 
-Dès que le cri devient parole, l’offense, subie personnellement ou par autrui, peut devenir un litige public. La colère met alors en cause les règles qui organisent la société. L’attachement passionné à la justice donne aux citoyens une raison de les discuter.
+Dès que le cri devient parole, l’offense, subie personnellement ou par autrui, peut devenir un litige public. En cherchant les raisons de sa colère, l’offensé en vient à mettre en cause les règles qui organisent la société. L’attachement passionné à la justice donne aux citoyens une raison de les discuter.
 
 Le ton devient polémique quand Fœssel examine les indignations unanimes. Une aversion privée érigée en scandale suffit à désigner un ennemi. Le spectacle médiatique peut ainsi rétablir le silence que la colère avait rompu. Il importe de faire entendre le désir de changement qui animait la protestation.
 
@@ -57,7 +59,7 @@ Le ton devient polémique quand Fœssel examine les indignations unanimes. Une a
 
 #### Solution
 
-Knops part des slogans des jeunes mobilisés pour le climat (p. 4 et 5). Dans cet article d’analyse politique, elle conteste la séparation entre raison et émotion. L’urgence établie par les scientifiques rend l’attentisme des aînés d’autant plus révoltant. Les travaux sur le cerveau qu’elle évoque confortent cette imbrication du jugement et de l’affect.
+Knops part des slogans des jeunes mobilisés pour le climat (p. 4 et 5). Dans cet article d’analyse politique, elle conteste la séparation entre raison et émotion. L’urgence établie par les scientifiques rend l’inaction des responsables politiques et des aînés d’autant plus révoltante. En retour, les émotions exprimées par les jeunes invitent à repenser notre place sur Terre. Les travaux sur le cerveau qu’elle évoque confortent cette imbrication du jugement et de l’affect.
 
 Sous la joie des marches de 2019 domine **l’indignation**. Les jeunes se sentent trahis. Ils subiront une part disproportionnée des conséquences de choix auxquels beaucoup, trop jeunes pour voter, n’ont pu prendre part. La dénonciation publique élargit le refus de cette injustice.
 
@@ -73,9 +75,9 @@ La mobilisation risque pourtant de déboucher sur le désenchantement. Aux répo
 
 #### Solution
 
-**À quelles conditions la pitié et la colère nous font-elles sortir de nous-mêmes ?**
+**Les émotions peuvent-elles renouveler nos rapports sociaux ?**
 
-La formule *sortir de nous-mêmes* a deux sens. On peut perdre son calme tout en restant prisonnier de ses préférences, comme le montre Fœssel. Inversement, la crainte très personnelle de connaître le malheur peut ouvrir à autrui chez Rousseau. Knops explique comment le sentiment de trahison éprouvé par les jeunes devient une protestation collective. La question laisse donc ouverte la possibilité que l’émotion échoue à nous rapprocher.
+Chez Rousseau, la pitié fait reconnaître une vulnérabilité commune à partir de la crainte très personnelle de connaître le malheur. Chez Fœssel, la colère peut ouvrir une discussion publique sur la justice ou réduire au silence ceux qui demandent des raisons. Knops explique comment le sentiment de trahison éprouvé par les jeunes devient une indignation collective qui conteste l’inaction. La question invite à comparer ces trois effets des émotions sur nos relations avec les autres.
 
 ## Plan détaillé
 
@@ -83,8 +85,8 @@ On part de ce qui se passe chez celui qui éprouve une émotion. On examine ensu
 
 | Question | Rousseau | Fœssel | Knops | Confrontation |
 |---|---|---|---|---|
-| Quel rôle le jugement joue-t-il dans l’émotion ? | Souffrance attribuée à autrui | Raisons invoquées pour se justifier | Urgence établie par les sciences | Le jugement peut susciter l’émotion ou en examiner les motifs. |
-| Comment le sort des uns devient-il l’affaire des autres ? | Vulnérabilité commune | Grief soumis à la discussion publique | Injustice entre générations | L’identification rapproche les individus. Un désaccord peut aussi les réunir. |
+| Quel rôle le jugement joue-t-il dans l’émotion ? | Souffrance imaginée chez autrui | Raisons invoquées pour se justifier | Urgence scientifique et regard renouvelé sur notre place sur Terre | Le jugement peut susciter l’émotion, qui à son tour suscite un questionnement. |
+| Comment le sort des uns devient-il l’affaire des autres ? | Vulnérabilité commune | Grief qui conduit à interroger les normes sociales | Injustice entre générations | L’identification à autrui peut créer un lien. La dénonciation publique peut faire d’un tort particulier une question commune. |
 | Comment entretenir cet élan ? | Éducation de la sensibilité | Temps laissé à la parole | Nouvelles aspirations | Le désir relie les deux articles, la crainte rapproche Knops de Rousseau. |
 
 ### Partie I — Quel rôle le jugement joue-t-il dans l’émotion ?
@@ -95,7 +97,7 @@ On part de ce qui se passe chez celui qui éprouve une émotion. On examine ensu
 #### Solution
 
 - **I.1 — Ce qui nous émeut** — Rousseau distingue le mal subi et l’idée que nous nous faisons de ses effets. Knops part, elle, de faits tenus pour établis. Dans les deux cas, modifier ce que l’on comprend de la situation change la manière de la ressentir.
-- **I.2 — Ce que l’émotion donne à penser** — Inverser le sens de la relation avec Fœssel. Une fois emporté, le sujet cherche encore à rendre son sentiment intelligible. Le cas de la colère muette suffit à montrer que cette recherche commence avant la prise de parole.
+- **I.2 — Ce que l’émotion donne à penser** — Même si sa colère reste muette, le sujet cherche encore, chez Fœssel, à rendre son sentiment intelligible. Chez Knops, les émotions exprimées par les jeunes conduisent à repenser notre manière d’habiter le monde.
 
 ### Partie II — Comment le sort des uns devient-il l’affaire des autres ?
 
@@ -105,7 +107,7 @@ On part de ce qui se passe chez celui qui éprouve une émotion. On examine ensu
 #### Solution
 
 - **II.1 — Deux places pour le témoin** — Chez Rousseau, le témoin imagine ce qui pourrait lui arriver. Chez Fœssel, l’offensé prend les autres à témoin. La reprise du mot *témoin* fait apparaître le changement de perspective.
-- **II.2 — Du grief à la règle commune** — Knops permet de préciser la critique sociale décrite par Fœssel. Comparer ceux qui ont pu décider et ceux qui supporteront les conséquences des décisions fait apparaître une injustice. Sa dénonciation étend le refus de l’inaction au-delà des premiers intéressés.
+- **II.2 — Du grief à la règle commune** — Chez Fœssel, formuler publiquement son grief amène l’offensé à élargir sa critique aux normes sociales. Knops décrit une dénonciation publique qui part d’une injustice entre générations. Comparer ceux qui ont pu décider et ceux qui supporteront les conséquences des décisions fait apparaître ce déséquilibre. Sa dénonciation étend le refus de l’inaction au-delà des premiers intéressés.
 
 ### Partie III — Comment entretenir cet élan ?
 
@@ -114,13 +116,13 @@ On part de ce qui se passe chez celui qui éprouve une émotion. On examine ensu
 
 #### Solution
 
-- **III.1 — Rendre le désir perceptible** — Fœssel réclame le temps nécessaire au récit ou à l’argumentation. Une indignation réduite à la désignation d’un coupable laisse l’ordre social intact. Knops prolonge la réflexion sur le désir en demandant ce que les militants pourront encore espérer après la mobilisation.
-- **III.2 — Faire une place à la crainte** — La peur figure parmi les émotions que Knops juge utiles pour penser l’avenir. Revenir alors au précepteur de Rousseau. En faisant sentir à l’élève la précarité du sort des puissants, il l’aide à les plaindre au lieu de les envier.
+- **III.1 — Rendre le désir perceptible** — Fœssel réclame le temps nécessaire au récit ou à l’argumentation. Une indignation réduite à la désignation d’un coupable laisse l’ordre social intact. L’indignation des jeunes étudiée par Knops peut mobiliser contre l’inaction. Pour que la contestation débouche sur une action durable, il faut aussi inventer de nouveaux objets de désir et d’espoir.
+- **III.2 — Faire une place à la crainte** — La peur figure parmi les émotions que Knops juge utiles pour penser l’avenir. Chez Rousseau, le précepteur cultive la pitié en montrant à l’élève les peines cachées derrière des sorts enviables. Il lui fait également sentir qu’il pourrait connaître lui-même le sort des malheureux.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Confondre sentiment partagé et unanimité imposée.** Chez Knops, une protestation gagne du terrain. Chez Fœssel, la pression du groupe peut rendre suspect celui qui demande des raisons. La différence tient à la possibilité de discuter le grief.
+> **Confondre sentiment partagé et unanimité imposée.** Chez Knops, l’indignation des jeunes étend le refus de l’inaction. Chez Fœssel, une indignation qui impose l’unanimité rend suspect celui qui demande des raisons et étouffe la critique des normes.
 
 > [!PIEGE]
 > **Transformer une condition en certitude.** Chez Rousseau, se croire à l’abri d’un mal empêche de plaindre ceux qui le subissent. Rien ne garantit que toute personne exposée à ce mal sera compatissante.
@@ -132,4 +134,4 @@ On part de ce qui se passe chez celui qui éprouve une émotion. On examine ensu
 
 À la relecture, suivre d’abord chaque auteur d’un paragraphe à l’autre pour contrôler les attributions. Relire ensuite chaque paragraphe en vérifiant qu’il répond à sa question et qu’un lien précis unit les trois positions.
 
-La copie compte **300 mots**. La question initiale en prend 13, puis les trois paragraphes 87, 100 et 100, questions comprises. L’apostrophe sépare deux mots, le trait d’union les maintient ensemble. Ainsi, *l’émotion* compte pour deux mots et *nous-mêmes* pour un. Chaque nom d’auteur compte pour un mot. Les repères de 50 en 50 et le total annoncé restent hors décompte.
+La copie compte **328 mots**. La question initiale en prend 8, puis les trois paragraphes 92, 106 et 122, questions comprises. L’apostrophe et le trait d’union séparent les unités. *L’émotion* et *nous-mêmes* comptent chacun pour deux mots, tout comme *joue-t-il*, dont le *t* euphonique est omis. Chaque nom d’auteur compte pour un mot. Les repères de 50 en 50 et le total annoncé restent hors décompte.

@@ -4,62 +4,68 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de cinéma-audiovisuel du 20 mars 2023 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. La première partie, obligatoire et notée sur 10 points, demande une analyse de l’extrait de *Secret Beyond the Door* (*Le Secret derrière la porte*, Fritz Lang, 1947) compris entre 01:12:29 et 01:15:53. La seconde partie, sur 10 points, demande de choisir le sujet A, une réécriture parodique, ou le sujet B, un essai sur les références culturelles européennes dans le film. Les deux options sont traitées ici.
 
-La copie d’analyse s’appuie sur les éléments du film documentés par le sujet. Les quatre images fixes du document 4 appartiennent au dossier de l’essai. La vérification du découpage, de la bande-son et des bornes de l’action demande l’extrait projeté.
+Les quatre images fixes du document 4 appartiennent au dossier de l’essai. L’analyse et la réécriture portent sur la fuite de Celia après sa découverte de la chambre VII.
 
 **Première partie — Analyse**
 
-**Problématique** : Comment Lang fait-il du passage d’un seuil une épreuve du regard qui met en jeu la sécurité de Celia ?
+**Problématique** : Comment Lang fait-il de la fuite de Celia une épreuve du regard pour l’héroïne et pour le spectateur ?
 
-Dans *Le Secret derrière la porte*, Celia découvre que la demeure de son mari, Mark Lamphere, abrite une collection de pièces liées à des meurtres. La chambre qu’il tient fermée concentre les questions que pose cette collection. Pourquoi recueillir de pareils décors ? Quel rapport cette pièce entretient-elle avec la vie du couple ? Cet enjeu donne un axe de lecture au passage proposé. Il invite à examiner comment le décor organise l’attente, comment la lumière règle l’accès à ce que voit Celia et comment l’espace peut devenir l’expression d’une peur.
-
-* * *
-
-Le seuil organise d’abord un partage de l’information. Le maître des lieux peut ouvrir des pièces et les donner à voir comme une collection. L’existence d’une porte fermée soustrait au spectacle une partie du parcours. L’interdit oriente ainsi le regard vers l’endroit même dont l’accès est refusé. Le gros plan de la clé sur une paume, dans le dossier, rend ce rapport très concret. Les doigts qui bordent l’objet donnent à voir la possibilité d’un geste. Reste à savoir ce que l’ouverture fera découvrir et à qui elle donnera l’avantage. Pour mesurer l’effet du seuil dans l’extrait, le repère décisif est le moment où un nouvel espace, ou un détail de cet espace, devient visible par rapport au geste ou au regard qui l’annonce.
+Dans *Le Secret derrière la porte*, Celia découvre que la demeure de son mari, Mark Lamphere, abrite une collection de pièces liées à des meurtres. Dans la chambre VII, elle vient de reconnaître la copie de sa propre chambre. Elle se croit la prochaine victime. Or la porte qui retient maintenant son attention est ouverte. De la lumière qui s’en échappe au noir qui accompagne le cri final, Lang nous fait partager la peur de Celia en jouant sur ce que nous croyons voir.
 
 * * *
 
-Le couloir peut à lui seul faire éprouver cette visibilité partielle. Sur l’un des photogrammes du dossier, une silhouette féminine se découpe au fond, en haut de marches. Entre elle et nous s’emboîtent plusieurs ouvertures sombres. Les bandes claires au sol et sur le mur rendent perceptible la profondeur que les masses noires nous empêchent d’embrasser d’un coup. Moussaoui décrit aussi les cercles de la lampe de poche de Celia dans les couloirs du film. Le faisceau rend momentanément lisible un détail et maintient l’environnement dans l’incertitude. L’extrait se prête ainsi à une étude du partage du regard. Un cadre qui montre Celia au milieu du décor permet de mesurer son isolement. Une image qui épouse la direction de son regard restreint l’enquête à ce qu’elle peut distinguer. L’ordre de ces deux types de vues, lorsqu’ils se succèdent, détermine si nous découvrons un indice avant elle, avec elle ou après elle.
+Dans le couloir obscur, la porte ouverte de la chambre de Don Ignacio dessine un rectangle de lumière. Cette trouée attire le regard de Celia, mais elle risque aussi de la rendre visible. Elle se plaque contre le mur, cherche refuge dans l’ombre, puis se précipite vers la grille. Celle qui épiait craint à présent d’être surprise. Le bruit des pas rend sensible une présence jusque dans les plans où Celia est seule à l’image. Lorsque Celia bute contre la grille, nous redoutons que Mark ne la rejoigne. Le plan qui isole ensuite ses chaussures et le pan d’écharpe qui traîne nous permet de suivre son avancée sans lire ses intentions sur son visage.
 
 * * *
 
-L’incertitude concerne enfin le sens des lieux. À l’échelle du récit, la pièce interdite reproduit la chambre de Celia. Ce qui lui est familier devient inquiétant parce que le double se trouve parmi les pièces de la collection. La répétition du décor donne alors à l’hypothèse d’un danger une forme visible. La durée laissée à une découverte, le temps écoulé avant l’apparition d’une réaction et la provenance des sons sont autant de moyens d’en préciser l’effet. Un bruit entendu avant que sa source soit identifiée peut prolonger la menace au-delà des limites du cadre. L’intervalle entre la perception d’un détail et sa compréhension importe ici autant que le détail lui-même.
+La caméra suit Celia dans sa montée précipitée de l’escalier. Sur le palier, une silhouette se dresse et l’élan se brise. Le recul de Celia précède le soulagement que procurent la lumière et la voix de Miss Robey. Après la course presque sans paroles, le dialogue donne à la fuite un but précis. Miss Robey tend à Celia la clé de la voiture pour qu’elle puisse gagner la gare. À la clé qui a permis d’entrer dans la chambre VII répond ainsi celle qui doit lui permettre de partir.
+
+Il faut pourtant redescendre. Du haut de l’escalier, un bref panoramique parcourt les marches et s’arrête, comme si le regard de Celia hésitait à s’y engager. Au bas de l’escalier, elle retrouve l’écharpe. Elle prononce un à un les prénoms de Constancia, Maria et Isabella. Sa voix fait resurgir les trois victimes de Don Ignacio dont Mark a raconté l’histoire à ses invités. La menace tient au déplacement de l’objet. Ce qui appartenait au décor d’un crime passé se trouve à présent sur le chemin de Celia. Un quatrième prénom vient à l’esprit sans qu’elle ait à le dire.
 
 * * *
 
-**La puissance du lieu tient à la relation que Lang établit entre le droit d’entrer, la possibilité de voir et le risque de se reconnaître concernée par ce que l’on découvre.** La maison fournit les obstacles matériels de l’enquête et donne une forme à l’inquiétude de Celia. Le franchissement du seuil engage ainsi la place de l’héroïne dans la mise en scène préparée par Mark.
+Franchir la porte de la maison devrait mettre fin à cette inquiétude. Or une plongée à travers la fenêtre, entre les rideaux, nous fait regarder Celia courir dans le jardin comme si quelqu’un la guettait depuis la maison. Au début, nous partagions son désir de voir par une porte ouverte. C’est elle désormais que l’ouverture encadre à son insu.
+
+Revenue à sa hauteur, la caméra nous fait éprouver sa désorientation. Les troncs sombres se détachent sur la brume claire, mais la profondeur se dérobe. Celia a la clé mais ne parvient pas à trouver la voiture. Lorsqu’une silhouette masculine se dessine dans la brume, la musique de Miklós Rózsa, qui soutenait la course, s’interrompt. Le cri de Celia et le fondu au noir nous laissent imaginer une agression. Sur le palier, la lumière avait permis de reconnaître Miss Robey. Cette fois, le noir nous prive de la possibilité d’identifier l’homme.
+
+* * *
+
+**À mesure que Celia s’éloigne de la chambre interdite, le spectateur est de plus en plus tenté de voir le crime qu’elle y a imaginé.** Les pas, l’écharpe et la silhouette semblent former une suite de preuves. En nous laissant sur un cri, Lang révèle combien notre attente suffit à donner à une forme indistincte le visage du mari.
 
 * * *
 
 **Deuxième partie — Sujet A · Réécriture**
 
-**Problématique** : Comment garder la tension de la chambre interdite jusqu’au moment où elle prend la forme d’une absurde visite guidée ?
+**Problématique** : Comment transformer la fuite de Celia en une absurde visite guidée et faire renaître la peur au moment où une silhouette surgit de la brume ?
 
-**Note d’intention — La Chambre témoin**
+**Note d’intention — La Fin de la visite**
 
-Je reprends Celia, le trajet dans l’ombre et l’interdit qui donne sa force à la découverte. Dans ma version, la chambre fermée contient toujours un double de la sienne. Mark l’a cependant aménagé en chambre témoin et lui a consacré un commentaire enregistré, débité avec le sérieux d’un conservateur. Celia passe de l’inquiétude à l’agacement en découvrant que quelqu’un a reproduit sa vie jusqu’au plus petit détail et prescrit la manière de la regarder.
+Je reprends la fuite de Celia, de la porte éclairée de la chambre de Don Ignacio jusqu’à la silhouette dans la brume. Dans ma version, Mark a poussé si loin le soin de présenter sa collection qu’il a même prévu la réaction de sa femme. Il en a fait la dernière étape d’une visite guidée dont il a enregistré le commentaire avec le sérieux d’un conservateur.
 
-J’ouvre sur Celia dans sa chambre. Elle redresse l’abat-jour penché de sa lampe de chevet avant de sortir. Une prise de vue basse, depuis le fond du couloir, la fait ensuite apparaître dans des ouvertures emboîtées. Son faisceau découvre le chiffre VII. Les pas résonnent, puis cessent devant la porte. Je maintiens une note grave jusqu’au déclic de la serrure. Celia prend le temps d’écouter. Son sérieux maintient la tension jusque dans le geste de pousser le battant.
+Je garde le noir et blanc contrasté et le cadrage qui réduit le poursuivant à ses chaussures. Je donne à ses pas un rythme assez particulier pour qu’on les reconnaisse à la seconde écoute. Sur le palier, Miss Robey apporte à Celia son manteau et la clé de la voiture. Avec le plus grand naturel, elle lui remet aussi un audioguide. La voix de Mark y présente les pas que nous venons d’entendre. Cette fois, le petit haut-parleur leur donne un son de jouet.
 
-Derrière la porte, un éclairage uniforme s’allume sur un lit intact et un petit cordon qui en interdit l’approche. Celia reconnaît surtout le même abat-jour penché. La voix de Mark invite le visiteur à apprécier cette inclinaison, reproduite avec soin. Elle vient d’un haut-parleur près du lit. L’image de l’abat-jour reprend le cadrage du début. Le premier geste de Celia avait rectifié un détail banal, alors que Mark en a fait une pièce à admirer. La salle froide et la voix appliquée donnent au décor familier l’allure d’une exposition.
+Au bas de l’escalier, je tends l’écharpe de Don Ignacio entre deux potelets comme un cordon de musée. Celia l’enjambe au moment même où l’enregistrement lui défend de le faire. Dehors, je laisse la musique et la brume reprendre le dessus. Il faut que le spectateur ait presque oublié l’appareil quand une main se tend vers Celia.
 
-Pour finir, Celia s’avance jusqu’à la lampe, redresse une seconde fois l’abat-jour et s’assied dans un fauteuil. C’est alors que l’enregistrement demande de laisser la pièce en l’état. Elle ouvre un livre et tourne la page. Le plan dure assez pour que le froissement du papier succède à la voix. Le renversement se joue dans cette occupation tranquille de l’espace que Mark avait mis en scène pour le regard.
+Je passe au noir juste à temps pour qu’on puisse lui attribuer le cri qui retentit. Puis je reprends le gros plan de l’audioguide. Celia fait rejouer le cri, rend l’appareil et critique tranquillement l’imitation. En lui laissant le dernier mot, je veux qu’elle échappe au rôle de victime que Mark lui avait écrit jusque dans ses moindres inflexions.
 
-**Fragment de découpage — Du couloir à la chambre témoin**
+**Fragment de découpage — Du couloir au jardin**
 
 | Plan | Image et jeu | Son |
 | --- | --- | --- |
-| 1 · 6 s | Plan rapproché du chevet de Celia. De biais, l’abat-jour penche vers la droite. Sa main le redresse avant qu’elle sorte du cadre. | Froissement des vêtements, début des pas. |
-| 2 · 9 s | Plan d’ensemble en profondeur, caméra basse. Celia traverse deux ouvertures emboîtées et avance vers la porte VII. Sa lampe balaie les boiseries. | Pas espacés, puis entrée d’une note grave. |
-| 3 · 7 s | Gros plan de la clé qui entre dans la serrure. Le geste s’arrête au déclic. | Déclic net, coupure de la note, silence tenu. |
-| 4 · 6 s | Plan rapproché sur Celia qui écoute, puis pousse. Le battant s’ouvre et la lumière diffuse de la pièce gagne son visage. | Grincement bref du battant. |
-| 5 · 8 s | Plan d’ensemble depuis l’entrée. Le lit et le chevet sont disposés derrière un cordon bas. Celia demeure sur le seuil. | Petit claquement du haut-parleur, puis voix de Mark, mesurée. « Bienvenue dans la chambre de Madame. » |
-| 6 · 8 s | Gros plan orienté comme au premier plan. L’abat-jour du double penche encore vers la droite. Un bref déplacement de caméra découvre le haut-parleur. | La même voix poursuit. « Remarquez l’inclinaison de l’abat-jour. » |
-| 7 · 9 s | Plan moyen latéral. Celia enjambe le cordon, redresse l’abat-jour, s’assied et prend un livre sur le chevet. | Pas, puis léger grincement du fauteuil. |
-| 8 · 7 s | Plan rapproché fixe. Celia ouvre son livre. Elle laisse passer la fin de l’annonce et tourne calmement une page. | « Prière de laisser la pièce en l’état. » La voix s’éteint. Froissement de la page. |
+| 1 · 6 s | Plan d’ensemble fixe. La lumière de la chambre de Don Ignacio découpe une bande claire dans le couloir. Celia se plaque au mur, puis fuit vers la grille. | Le souffle de Celia, puis le grincement de la grille. |
+| 2 · 9 s | Au ras du sol, des chaussures vernies avancent, une écharpe traîne à côté. Les chaussures s’arrêtent devant la grille qui vient de se refermer. | Au claquement de la grille répondent trois pas très nets, deux rapprochés, le dernier après un temps. La course de Celia se poursuit hors champ. |
+| 3 · 7 s | Travelling arrière devant Celia qui monte l’escalier. Arrêt sur le palier. Miss Robey surgit, lui passe un manteau et lui tend une clé et un audioguide. | Souffle court de Celia. Miss Robey, très calme, lui dit « La voiture est dans le jardin. » |
+| 4 · 6 s | Gros plan en plongée sur l’audioguide dans la paume de Celia. Elle presse le bouton de lecture. | Déclic, puis voix enregistrée de Mark. « Les pas du maître de maison. » Les trois pas du début reviennent, plus grêles. |
+| 5 · 8 s | Plan moyen latéral. Au bas de l’escalier, l’écharpe est tendue entre deux potelets. Celia l’enjambe sans ralentir et ouvre la porte. | « Prière de ne pas franchir le cordon. » La musique de poursuite démarre. |
+| 6 · 8 s | Plongée à travers la fenêtre. Celia court entre les arbres. Le brouillard l’engloutit. | Les cordes accélèrent. Les pas s’éloignent. |
+| 7 · 9 s | À hauteur de Celia. Elle se retourne. Une silhouette surgit de la brume, la main tendue. Fondu au noir avant que l’on puisse voir la réaction de Celia. | Coupure de la musique. Un cri aigu éclate sur le noir, suivi d’un déclic. |
+| 8 · 7 s | Même gros plan en plongée qu’au plan 4. Celia appuie sur la touche « Réécouter », puis dépose l’audioguide dans la main tendue. | Reprise à l’identique du cri et du déclic. Celia, hors champ, d’une voix égale, dit « Je ne crie pas du tout comme ça. » |
 
 * * *
 
@@ -93,4 +99,4 @@ Le rapprochement entre Marteau et Eisenschitz éclaire l’adaptation de ce moti
 
 ## Bilan
 
-L’analyse fait du seuil, du cadre et de la visibilité les ressorts de l’enquête de Celia. La réécriture conserve cette attente jusqu’à la découverte et transforme l’interdit en règlement de visite. L’essai explique comment le conte, l’expressionnisme et la psychanalyse changent de fonction en passant dans les genres hollywoodiens.
+L’analyse suit la fuite de Celia et montre comment le spectateur en vient à redouter une agression que l’image laisse en suspens. La réécriture détourne les pas et le cri pour transformer la poursuite en visite guidée. L’essai explique comment le conte, l’expressionnisme et la psychanalyse changent de fonction en passant dans les genres hollywoodiens.

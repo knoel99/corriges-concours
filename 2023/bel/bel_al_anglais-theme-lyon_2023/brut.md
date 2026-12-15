@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème d’anglais de la BEL A/L consiste à traduire un passage du français vers l’anglais. Le registre de la session 2023 situe le sujet à la page 11 du fascicule *Épreuve de spécialité* (LC 363).
+Le thème d’anglais de la BEL A/L consiste à traduire un passage du français vers l’anglais. Le passage est tiré de *Suite française* (2004) d’Irène Némirovsky. L’épreuve dure quatre heures, sans dictionnaire. [Sujet officiel, p. 11 du fascicule de spécialité](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=11)
 
 **Problématique** — Comment rendre en anglais le sens du passage tout en préservant son registre et son rythme ?
 
@@ -15,8 +17,4 @@ Le thème d’anglais de la BEL A/L consiste à traduire un passage du français
 ### Q1
 #### Solution
 
-**Le passage à traduire manque.** Les deux phrases françaises de la notice décrivent les mentions de l’ENS de Lyon et de l’ENS Paris-Saclay sur la couverture. Elles ne font pas partie du thème. La notice ne reproduit ni la consigne ni l’extrait.
-
-## Bilan
-
-**Corrigé incomplet.** La traduction intégrale nécessite la page 11 du fascicule ou une transcription fidèle de son contenu.
+La proposition de traduction anglaise des trois paragraphes figure à la page 24 du rapport du jury. [Lire la traduction intégrale](https://www.ens-lyon.fr/sites/default/files/2023-11/Anglais-2023.pdf#page=24)

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À La Broque, dans le Bas-Rhin, la communauté de communes de la vallée de la Bruche (CCVB) veut faciliter l’apprentissage de la natation. Le centre Boiséo doit accueillir des publics variés, chauffer de grands volumes d’eau et éclairer un bassin en toute sécurité. Le sujet demande de tirer de chaque document technique une donnée ou une règle, puis de justifier une décision.
@@ -13,7 +15,7 @@ L’épreuve du 12 mai 2022 dure **4 h**. Les deux options figurent dans ce corr
 - **Partie commune, 2 h 30 pour 12 points.** Les parties 1, 2, 5 et 6 mobilisent la lecture d’un diagramme d’exigences, les échelles, les pentes et les bilans d’énergie. Il faut aussi traiter **soit la partie 3**, sur la résistance du poteau, **soit la partie 4**, sur le réseau et la logique des tourniquets.
 - **Partie spécifique, 1 h 30 pour 8 points.** Les parties A, B et C sont obligatoires. On étudie le solaire thermique, les performances des pompes à chaleur et l’éclairage immergé.
 
-**Gestion du temps.** Parcourir d’abord le DT4 et le DR1 pour choisir l’option. Les relevés directs de Q1.2, Q1.3, Q5.2 et QB3 sont rapides si l’on repère la bonne ligne. Réserver du temps aux justifications de Q2.5 et QC4, puis vérifier les documents réponses à rendre. La difficulté principale est de suivre les changements d’hypothèses, en particulier de Q5.1 à Q5.4.
+**Gestion du temps.** Parcourir d’abord le DT4 et le DR1 pour choisir l’option. Les relevés directs de Q1.2, Q1.3, Q5.2 et QB.3 sont rapides si l’on repère la bonne ligne. Réserver du temps aux justifications de Q2.5 et QC.4, puis vérifier les documents réponses à rendre. La difficulté principale est de suivre les changements d’hypothèses, en particulier de Q5.1 à Q5.4.
 
 ## Partie 1 — Pourquoi le savoir-nager est-il un enjeu sociétal préoccupant ?
 
@@ -406,7 +408,7 @@ Cette surface maximale disponible est une borne pour le projet. Une partie de la
 
 #### Solution
 
-Les terrasses sont horizontales. On lit la colonne « Rayonnement solaire quotidien – horizontal ». La ligne « Annuel » fournit la valeur quotidienne moyenne sur l’année à La Broque.
+Les terrasses sont horizontales. On lit la colonne « Rayonnement solaire quotidien – horizontal ». La ligne « Annuel » fournit la moyenne quotidienne pour le site de La Broque, à partir des données climatiques de référence de Strasbourg-Entzheim.
 
 $$\boxed{I=3{,}05\,\mathrm{kWh\,m^{-2}\,jour^{-1}}}$$
 
@@ -595,7 +597,7 @@ L’enseignement spécifique commence par la solution effectivement retenue. De 
 
 **Rappel de cours.** Un capteur solaire thermique chauffe un fluide. Une cellule photovoltaïque produit de l’électricité. Pour comparer deux solutions, il faut regarder la forme d’énergie utile recherchée et les conversions à effectuer pour l’obtenir.
 
-### QA1
+### QA.1
 > [!INDICATION]
 > Dans le DTS1, choisir trois arguments qui correspondent au volume d’eau à chauffer, à la période d’utilisation ou au coût d’exploitation. Relier ensuite les rendements à la forme d’énergie produite.
 
@@ -609,7 +611,7 @@ Trois caractéristiques du DTS1 répondent aux besoins de la piscine.
 
 Sur 100 kWh de rayonnement reçus, les nattes peuvent fournir jusqu’à 87 kWh de chaleur. Les panneaux photovoltaïques du comparatif fourniraient environ 20 kWh d’électricité. Pour un chauffage électrique direct par résistance, ces 20 kWh donneraient au mieux 20 kWh de chaleur. **Les nattes assurent directement la conversion recherchée avec un rendement thermique annoncé pouvant atteindre 87 %.**
 
-### QA2
+### QA.2
 > [!INDICATION]
 > Utiliser la surface réellement posée donnée dans la partie A. Partir de la puissance reçue par mètre carré, puis appliquer le rendement du DTS1.
 
@@ -634,7 +636,7 @@ $$\boxed{P_{\mathrm{th}}=261\,\mathrm{kW}}$$
 > [!PIEGE]
 > Les 261 kW correspondent à l’ensoleillement imposé ici et au rendement annoncé du DTS1. Pour le bilan de puissance de Q6.3, la donnée solaire du sujet était de 45 kW. Une puissance de pointe ne permet pas à elle seule de prévoir l’énergie d’une journée.
 
-### QA3
+### QA.3
 > [!INDICATION]
 > Comparer deux moments où la piscine a le même besoin de chauffage alors que les conditions d’ensoleillement diffèrent.
 
@@ -650,7 +652,7 @@ On passe de la performance d’une machine à un point d’essai à celle de tro
 
 **Rappel de cours.** Une pompe à chaleur (PAC) consomme de l’électricité pour transférer de la chaleur d’une source froide vers l’eau à chauffer. Dans un bilan simplifié, l’énergie fournie à l’eau est la somme de l’énergie électrique reçue et de la chaleur prélevée à l’extérieur.
 
-### QB1
+### QB.1
 > [!INDICATION]
 > Pour chaque indicateur, identifier ce que l’utilisateur obtient pour une unité d’électricité consommée. Distinguer la mesure à un instant donné du bilan d’une saison.
 
@@ -671,7 +673,7 @@ La PAC apporte de la chaleur puisée dans l’environnement en plus de l’éner
 > [!METHODE]
 > Pour retrouver le sens du quotient, lire un COP de 3 comme une puissance de chauffage de 3 kW pour 1 kW électrique absorbé. Les 2 kW supplémentaires correspondent au transfert de chaleur depuis la source froide.
 
-### QB2
+### QB.2
 > [!INDICATION]
 > Écarter d’abord les machines qui ne remplissent pas la fonction demandée. Comparer ensuite les températures d’eau associées aux performances saisonnières du DTS2.
 
@@ -685,7 +687,7 @@ L’eau du bassin doit être maintenue à 28 °C. Il faut donc une machine capab
 
 **On retient la 30WG.** Elle couvre le besoin et présente le meilleur SCOP annoncé pour les régimes indiqués. Les maxima des deux gammes sont donnés à des températures différentes.
 
-### QB3
+### QB.3
 > [!INDICATION]
 > Dans le DTS4, croiser la colonne du modèle installé et les deux lignes HW1 de la rubrique chauffage. L’une concerne la pleine charge, l’autre la saison.
 
@@ -702,7 +704,7 @@ $$\boxed{\mathrm{SCOP}=5{,}45}$$
 > [!PIEGE]
 > Le maximum commercial de la gamme et la valeur du modèle 025 ont des portées différentes. Pour le bilan annuel suivant, seule la ligne saisonnière de la machine installée convient.
 
-### QB4
+### QB.4
 > [!INDICATION]
 > La donnée porte sur une machine et sur une année entière. Isoler l’énergie électrique dans le rapport saisonnier, puis calculer la part de chaleur qui reste à expliquer.
 
@@ -716,7 +718,7 @@ $$W_e=\frac{90\,000}{5{,}45}\,\mathrm{kWh}$$
 
 $$\boxed{W_e\simeq16\,514\,\mathrm{kWh}}$$
 
-Le bilan énergétique permet de retrouver la chaleur prélevée dans le milieu extérieur. L’étude prend l’air extérieur comme source de chaleur renouvelable.
+Dans ce bilan simplifié, la part renouvelable correspond à la chaleur prélevée par la PAC dans l’environnement.
 
 $$W_{\mathrm{ext}}=W_{\mathrm{chauffage}}-W_e$$
 
@@ -728,9 +730,9 @@ $$f_{\mathrm{ext}}=\frac{W_{\mathrm{ext}}}{W_{\mathrm{chauffage}}}$$
 
 $$\boxed{f_{\mathrm{ext}}\simeq81{,}7\,\%}$$
 
-**Pour 1 kWh électrique consommé, 4,45 kWh sont puisés dans l’environnement, soit au total 5,45 kWh transmis à l’eau.** Cet apport renouvelable couvre ainsi plus des quatre cinquièmes du besoin dans le bilan simplifié.
+**Pour 1 kWh électrique consommé, 4,45 kWh sont puisés dans l’environnement, soit au total 5,45 kWh transmis à l’eau.** Cet apport renouvelable représente ainsi plus des quatre cinquièmes de la chaleur fournie par cette PAC.
 
-### QB5
+### QB.5
 > [!INDICATION]
 > Prendre les deux relevés de compteurs portant sur le même ensemble de machines. Choisir ensuite la valeur constructeur qui correspond à une comparaison sur l’année.
 
@@ -750,7 +752,7 @@ $$d=\frac{\mathrm{SCOP}_{\mathrm{HW1}}-\mathrm{SCOP}_{2020}}{\mathrm{SCOP}_{\mat
 
 $$\boxed{d\simeq19{,}2\,\%}$$
 
-**La performance saisonnière réelle est inférieure à la valeur annoncée de 5,45.** La température de la source froide, la température de départ de l’eau ou la répartition des heures à charge partielle peuvent différer des conditions de référence. Les compteurs annuels seuls ne permettent pas d’attribuer l’écart à l’une de ces causes.
+**La performance saisonnière réelle est inférieure à la valeur HW1 de 5,45.** Elle est légèrement supérieure au SCOP de 4,37 annoncé par le DTS4 pour le même modèle en HW3. La température de la source froide, la température de départ de l’eau ou la répartition des heures à charge partielle peuvent différer des conditions de référence. Les compteurs annuels seuls ne permettent pas d’attribuer l’écart à l’une de ces causes.
 
 > [!METHODE]
 > La mesure annuelle de 4,40 est supérieure au COP ponctuel de 3,63. Ce constat est compatible avec un SCOP inférieur au SCOP de référence. Seuls deux indicateurs portant sur la même durée permettent ici de chiffrer l’écart saisonnier.
@@ -761,7 +763,7 @@ Le schéma de l’épreuve distingue le côté réseau à 230 V et le côté imm
 
 **Rappel de cours.** En alternatif monophasé, la puissance apparente $S=UI$ s’exprime en voltampères (VA) avec les valeurs efficaces de tension et de courant. La puissance active $P$ s’exprime en watts. Le facteur de puissance est le rapport $P/S$.
 
-### QC1
+### QC.1
 > [!INDICATION]
 > Placer mentalement le projecteur sur la coupe du DTS5. Lire ensuite le paragraphe consacré à la zone qu’il occupe et relever séparément les deux modes d’alimentation.
 
@@ -773,7 +775,7 @@ Dans ce volume, le DTS5 limite la tension d’alimentation à **12 V en alternat
 
 **TBTS signifie très basse tension de sécurité.** La source de sécurité qui sépare le circuit des projecteurs du réseau doit se trouver à l’extérieur des volumes 0, 1 et 2 selon le DTS5.
 
-### QC2
+### QC.2
 > [!INDICATION]
 > Dans le DTS6, vérifier la nature de la tension et lire la puissance d’un seul spot. Dans le DTS7, chercher quel chiffre de l’indice IP renseigne sur l’immersion.
 
@@ -792,7 +794,7 @@ $$\boxed{I=1\,\mathrm{A}}$$
 > [!PIEGE]
 > Le DTS6 ne précise pas le facteur de puissance du spot. S’il était inférieur à 1, le courant efficace nécessaire pour fournir les mêmes 12 W serait plus élevé. La valeur trouvée repose sur la simplification de l’exercice.
 
-### QC3
+### QC.3
 > [!INDICATION]
 > Sur le schéma, suivre les conducteurs N, L1, L2 et L3 à travers Q10, puis le seul départ de T1. Repérer l’élément commun aux quatre conducteurs et distinguer les deux indications d’intensité.
 
@@ -808,7 +810,7 @@ $$\boxed{I=1\,\mathrm{A}}$$
 > [!METHODE]
 > Un courant de charge circule normalement dans la phase et revient par le neutre sur un départ monophasé. La sensibilité différentielle concerne l’écart entre les courants aller et retour. Elle peut donc être très inférieure au courant assigné du départ.
 
-### QC4
+### QC.4
 > [!INDICATION]
 > Compter les projecteurs reliés au seul transformateur T1. Identifier de quel côté du transformateur se trouve Q100.
 
@@ -846,7 +848,7 @@ $$\boxed{I_p\simeq1{,}09\,\mathrm{A}}$$
 > [!PIEGE]
 > Les 9 A circulent du côté 12 V. Q100 se trouve du côté 230 V. Utiliser les 9 A pour choisir Q100 reviendrait à confondre les deux enroulements.
 
-### QC5
+### QC.5
 > [!INDICATION]
 > Repartir du projecteur immergé et remonter jusqu’à l’arrivée du réseau. Pour chaque dispositif, préciser le risque traité et la partie de l’installation concernée.
 
@@ -863,8 +865,8 @@ $$\boxed{I_p\simeq1{,}09\,\mathrm{A}}$$
 
 Trois vérifications permettent de retrouver les principaux résultats du sujet.
 
-- **Comparer au bon seuil.** Une pente de 4,8 % respecte la limite de 5 % et impose des paliers à partir de 4 %. Dans le DR2, l’égalité au seuil de température maintient la pompe en marche.
-- **Fixer le périmètre du bilan.** Les 75 kW de la partie commune concernent trois PAC. Les 90 000 kWh de QB4 concernent une seule machine. Le SCOP de 4,40 mesuré en 2020 s’obtient avec les deux compteurs du groupe.
+- **Comparer au bon seuil.** Une pente de 4,8 % respecte la limite de 5 % et dépasse le seuil de 4 % qui impose un palier tous les 10 m. Dans le DR2, l’égalité au seuil de température maintient la pompe en marche.
+- **Fixer le périmètre du bilan.** Les 75 kW de la partie commune concernent trois PAC. Les 90 000 kWh de QB.4 concernent une seule machine. Le SCOP de 4,40 mesuré en 2020 s’obtient avec les deux compteurs du groupe.
 - **Suivre les unités.** Diviser 12 276 kWh par 500 kW donne un peu plus de 24 h. Diviser 250 VA par 230 V donne le courant nominal du primaire, celui qui sert au choix de Q100.
 
 Pour s’entraîner, reprendre le DR1 en changeant uniquement l’acquittement, puis le DR2 en plaçant la température du fluide juste de part et d’autre du seuil. Ces deux essais permettent de vérifier le sens d’une négation logique et celui d’une inégalité stricte.

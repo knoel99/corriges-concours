@@ -1,8 +1,10 @@
-# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — s2tmd culture et sciences chor graphiques 2022 · Corrigé guidé
+# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — Culture et sciences chorégraphiques 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -43,7 +45,7 @@ Le deuxième relevé décrit la **scénographie** et l’**environnement visuel*
 
 Décrivez d’abord ce qui est audible et son évolution. La **pulsation** est le battement régulier que l’on peut marquer, le **tempo** sa vitesse et le **rythme** l’organisation des durées et des accents. Le timbre, les variations de volume, les changements de texture et les silences donnent aussi des repères. Quand la musique s’interrompt, une voix, un souffle ou les bruits d’appui peuvent prendre le premier plan.
 
-Reliez ensuite la chronologie sonore à celle du mouvement. Une coïncidence répétée des attaques ou des arrêts peut établir une synchronisation. Un événement sonore suivi d’une réponse gestuelle peut signaler un décalage organisé. Une phrase dansée peut également déployer ses propres accents et ses propres durées en contrepoint de la musique. Pour justifier l’analyse, décrivez au moins deux moments identifiables et précisez la portée de la relation observée. Elle peut évoluer entre deux séquences.
+Reliez ensuite la chronologie sonore à celle du mouvement. Une coïncidence répétée des attaques ou des arrêts peut établir une synchronisation. Un événement sonore suivi d’une réponse gestuelle peut signaler un décalage organisé. Une phrase dansée peut également déployer ses propres accents et ses propres durées en contrepoint de la musique. Pour justifier l’analyse, vous pouvez par exemple comparer deux moments identifiables et préciser la portée de la relation observée. Elle peut évoluer entre deux séquences.
 
 > [!PIEGE]
 > La présence de musique renseigne sur l’environnement sonore. Pour répondre sur le rapport à la danse, mettez en regard un événement audible et une action corporelle précise.
@@ -60,7 +62,7 @@ Reliez ensuite la chronologie sonore à celle du mouvement. Une coïncidence ré
 
 La **structure** est l’agencement des séquences dans le temps. Donnez l’ordre des moments et précisez leurs limites à l’aide de changements observables, par exemple une nouvelle formation ou un retour de motif. Si le passage revient à une configuration initiale, précisez ce qui revient et les paramètres qui ont changé. Décrivez les frontières du fragment comme celles de l’extrait visionné.
 
-Un **procédé de composition** désigne une opération sur le matériau. La répétition fait revenir un motif. La variation reprend un matériau reconnaissable en modifiant un paramètre, comme le niveau, la durée ou le nombre d’interprètes. L’accumulation ajoute de nouveaux éléments à ceux qui sont conservés. L’unisson repose sur une exécution commune simultanée. Le canon repose sur des départs décalés d’un même motif avec recouvrement. Retenez les procédés dont vous pouvez préciser la manifestation et le rôle dans l’organisation du passage.
+Un **procédé de composition** désigne une opération sur le matériau. La répétition fait revenir un motif. La variation reprend un matériau reconnaissable en modifiant un paramètre, comme le niveau, la durée ou le nombre d’interprètes. L’accumulation ajoute de nouveaux éléments à ceux qui sont conservés. L’unisson repose sur une exécution commune simultanée. Dans un canon, les interprètes commencent la même phrase à tour de rôle, chacun avant que le précédent ait terminé. Leurs mouvements se chevauchent. Retenez les procédés dont vous pouvez préciser la manifestation et le rôle dans l’organisation du passage.
 
 ### Q4
 
@@ -161,7 +163,7 @@ Le plan part des opérations de création observables dans les œuvres. Il suit 
 
 ##### Solution
 
-- **III.1 — Donner une forme publique à une mémoire collective.** Dans *Revelations*, Alvin Ailey met en relation danse moderne et traditions musicales afro-américaines. Au son de *Wade in the Water*, la procession évoque le baptême. Les gestes de groupe rendent cette expérience sensible aux spectateurs, qui peuvent y reconnaître une partie de leur histoire ou découvrir une mémoire portée par d’autres.
+- **III.1 — Donner une forme publique à une mémoire collective.** Dans *Revelations*, Alvin Ailey met en relation danse moderne et traditions musicales afro-américaines. Dans *Take Me to the Water*, la procession en blanc précède le trio sur *Wade in the Water*. Les gestes de la danseuse à l’ombrelle évoquent le baptême des deux autres interprètes. Le passage du cortège au trio rend cette expérience sensible aux spectateurs, qui peuvent y reconnaître une partie de leur histoire ou découvrir une mémoire portée par d’autres.
 - **III.2 — Distribuer la possibilité de proposer un mouvement.** Dans *Gala*, Jérôme Bel réunit des professionnels et des amateurs, dont des interprètes en situation de handicap. Les réponses individuelles à une tâche commune rendent perceptibles différentes manières de danser. Dans les passages où un participant propose une danse au groupe, il détermine à son tour ce que les autres reprennent. La durée de cette ouverture dépend aussi de l’accès à la formation, aux lieux de travail et aux décisions.
 
 ### Références et exemples
@@ -172,7 +174,7 @@ Le plan part des opérations de création observables dans les œuvres. Il suit 
 | Germaine Acogny, technique transmise à l’École des Sables de Toubab Dialaw, au Sénégal | Travail des appuis et de la colonne. Réélaboration et transmission de pratiques dansées | I.1 |
 | Mats Ek, *Giselle*, Ballet Cullberg, 1982 | La musique d’Adolphe Adam conservée, le cadre du deuxième acte et les appuis transformés | I.2 |
 | Pina Bausch, *Le Sacre du printemps*, Wuppertal, 1975 | La terre, l’effort de l’Élue, la disposition du groupe | II.2 |
-| Alvin Ailey, *Revelations*, New York, 1960 | La procession et le spiritual *Wade in the Water* | III.1 |
+| Alvin Ailey, *Revelations*, New York, 1960 | La procession, puis le trio du baptême sur le spiritual *Wade in the Water* | III.1 |
 | Jérôme Bel, *Gala*, Bruxelles, 2015 | Une tâche commune interprétée de plusieurs manières. Un participant peut lancer une danse reprise par le groupe | III.2 |
 
 ### Introduction et conclusion rédigées
@@ -216,7 +218,7 @@ Pour réutiliser cette démarche, comparez deux versions d’un même ballet. Pr
 
 Le ballet de cour se développe en France à la fin du XVIᵉ siècle et au XVIIᵉ siècle. Les fêtes princières de la Renaissance italienne constituent un des modèles de la réunion des arts du spectacle. Dans la France des Valois, des réjouissances liées à des mariages ou à des réceptions servent à manifester le prestige du souverain et de son entourage. Sous les Bourbons, en particulier Louis XIII puis le jeune Louis XIV, le genre devient un moyen de réunir la cour autour d’une représentation à laquelle le roi peut lui-même prendre part.
 
-Le ballet de cour est un **spectacle composite**. Il associe danse, musique, chant, vers déclamés, costumes, masques, décors et parfois machines. Une **entrée** est une unité qui fait paraître des interprètes sous certains rôles et qui possède son action ou son thème. Les entrées peuvent être intégrées à une intrigue commune ou s’enchaîner suivant le principe d’une fête à tableaux. Le **grand ballet** rassemble souvent des danseurs à la fin et rend visible l’ordre du groupe. Les protagonistes prêtés à la mythologie ou à l’allégorie donnent une portée symbolique aux placements et aux actions.
+Le ballet de cour est un **spectacle composite**. Il associe danse, musique, chant, vers déclamés, costumes, masques, décors et parfois machines. Une **entrée** est une unité qui fait paraître des interprètes sous certains rôles et qui possède son action ou son thème. Les entrées peuvent être intégrées à une intrigue commune ou s’enchaîner suivant le principe d’une fête à tableaux. Le **grand ballet** rassemble souvent des danseurs à la fin et rend visible l’ordre du groupe. Les personnages mythologiques ou allégoriques donnent une portée symbolique aux placements et aux actions.
 
 Sur le plan technique, les déplacements mesurés, la tenue du corps et la coordination construisent des figures lisibles. Les pas peuvent s’appuyer sur les danses en usage à la cour, comme la courante au XVIIᵉ siècle. Lignes, cercles et symétries structurent l’espace et la présentation des groupes. Des positions de spectateurs en hauteur permettent, dans certains dispositifs, de mieux lire les dessins au sol. Courtisans et interprètes professionnels peuvent se produire dans un même ballet. La place centrale ou finale donnée au souverain rend la hiérarchie sensible à travers la composition même. En 1661, la fondation de l’Académie royale de danse inscrit la pratique et sa transmission dans un cadre institutionnel.
 
@@ -235,7 +237,7 @@ Sur le plan technique, les déplacements mesurés, la tenue du corps et la coord
 
 **Le *Ballet comique de la reine*, Paris, 1581.** Sous Henri III, Balthasar de Beaujoyeulx organise le spectacle au Petit-Bourbon pour les noces du duc de Joyeuse et de Marguerite de Vaudémont. La fable de Circé relie danse, vers et musique à une même action, depuis le désordre provoqué par ses enchantements jusqu’au rétablissement de l’harmonie. Dans le ballet final, les figures collectives rendent cet ordre perceptible. L’unité de l’action se prolonge ainsi dans la géométrie de la danse d’ensemble.
 
-**Le *Ballet de la délivrance de Renaud*, Paris, 1617.** L’œuvre est donnée sous Louis XIII. Elle emprunte au Tasse un épisode de *La Jérusalem délivrée* et le transforme en spectacle de cour. Armide retient Renaud par enchantement et sa libération fournit l’issue de l’action. Les épisodes merveilleux donnent matière aux décors, aux costumes et aux apparitions. Cette adaptation d’un récit épique montre comment une fable déjà connue fournit un principe d’enchaînement aux entrées.
+**Le *Ballet de la délivrance de Renaud*, Paris, 1617.** L’œuvre est donnée sous Louis XIII. Elle emprunte au Tasse un épisode de *La Jérusalem délivrée* et le transforme en spectacle de cour. Renaud échappe aux enchantements d’Armide. Le jardin de la magicienne se transforme ensuite en caverne. Dans le tableau final, Godefroy de Bouillon, incarné par Louis XIII, et ses compagnons célèbrent le retour du héros. Les épisodes merveilleux donnent matière aux décors, aux costumes et aux apparitions. Cette adaptation d’un récit épique montre comment une fable déjà connue fournit un principe d’enchaînement aux entrées.
 
 **Le *Ballet royal de la Nuit*, Paris, 1653.** Le spectacle est donné au Petit-Bourbon. Les quatre veilles organisent les entrées suivant la progression des heures, depuis le soir jusqu’à l’aube. Le cadre nocturne accueille des scènes ordinaires et des apparitions merveilleuses. Le Soleil levant, interprété à la fin par Louis XIV, alors âgé de quatorze ans, donne un sens à la succession des figures. Le retour de la lumière peut évoquer le retour de l’ordre sous l’autorité du roi à la sortie de la Fronde. La fonction politique s’appuie ainsi sur la place de l’entrée du roi dans la structure du spectacle.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comprend quatre exercices de cinq points. Elle porte sur les probabilités conditionnelles et la loi binomiale, l’étude d’une fonction à l’aide d’une fonction auxiliaire, la géométrie dans l’espace sous forme de QCM et la convergence d’une suite définie par récurrence, appliquée à des rectangles.
@@ -18,11 +20,26 @@ Les trois catégories forment une partition. La probabilité $P(D)$ vaut donc $1
 
 À partir de chaque catégorie, le poids de la branche vers $\overline R$ est le complément à $1$ du poids de la branche vers $R$. On obtient l’**arbre pondéré** suivant, donné par ses branches.
 
-| Branche issue du point de départ | Poids | Branche vers $R$ | Branche vers $\overline R$ |
-| :---: | :---: | :---: | :---: |
-| $M$ | $0{,}69$ | $0{,}73$ | $0{,}27$ |
-| $N$ | $0{,}28$ | $0{,}49$ | $0{,}51$ |
-| $D$ | $0{,}03$ | $0{,}35$ | $0{,}65$ |
+$$
+\bullet
+\begin{cases}
+\xrightarrow{0{,}69} M
+\begin{cases}
+\xrightarrow{0{,}73} R \\
+\xrightarrow{0{,}27} \overline R
+\end{cases} \\[6pt]
+\xrightarrow{0{,}28} N
+\begin{cases}
+\xrightarrow{0{,}49} R \\
+\xrightarrow{0{,}51} \overline R
+\end{cases} \\[6pt]
+\xrightarrow{0{,}03} D
+\begin{cases}
+\xrightarrow{0{,}35} R \\
+\xrightarrow{0{,}65} \overline R
+\end{cases}
+\end{cases}
+$$
 
 ### Q2
 
@@ -190,10 +207,15 @@ $$
 \boxed{g(c)=\ln(3)-2}
 $$
 
-| $x$ | $-\infty$ | | $c$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | $+\infty$ | ↘ | $\ln(3)-2$ | ↗ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & c & & +\infty \\
+\hline
+g'(x) & & - & 0 & + & \\
+\hline
+g(x) & +\infty & \searrow & \ln(3)-2 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q3
 
@@ -267,10 +289,15 @@ $$
 
 La parenthèse tend vers $1$ par croissance comparée, donc $f$ tend vers $+\infty$. De plus, $f(0)=0$.
 
-| $x$ | $-\infty$ | | $\alpha$ | | $0$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |
-| Variations de $f$ | $0$ | ↗ | $f(\alpha)$ | ↘ | $0$ | ↗ | $+\infty$ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & \alpha & & 0 & & +\infty \\
+\hline
+f'(x) & & + & 0 & - & 0 & + & \\
+\hline
+f(x) & 0 & \nearrow & f(\alpha) & \searrow & 0 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q3
 

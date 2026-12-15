@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 12 mai 2022 dure quatre heures. Le candidat traite trois des quatre exercices proposés. Chaque exercice vaut 7 points et le total est ramené sur 20. Les quatre exercices sont corrigés ci-dessous.

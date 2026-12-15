@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les quatre exercices sont indépendants et obligatoires. La calculatrice est autorisée en mode examen, ou sans mémoire.
@@ -76,11 +78,15 @@ Pour établir qu’un vecteur non nul est normal à un plan, il suffit de montre
 
 Le repère donne $B(1\,;0\,;0)$ et $D(0\,;1\,;0)$. On en déduit les coordonnées suivantes.
 
-| Vecteur | Coordonnées |
-| --- | --- |
-| $\overrightarrow{DJ}$ | $(2\,;-1\,;1)$ |
-| $\overrightarrow{BI}$ | $\left(-\frac12\,;0\,;1\right)$ |
-| $\overrightarrow{BG}$ | $(0\,;1\,;1)$ |
+$$
+\begin{array}{c|c}
+\text{Vecteur} & \text{Coordonnées} \\
+\hline
+\overrightarrow{DJ} & (2\,;-1\,;1) \\
+\overrightarrow{BI} & \left(-\frac12\,;0\,;1\right) \\
+\overrightarrow{BG} & (0\,;1\,;1)
+\end{array}
+$$
 
 Les vecteurs $\overrightarrow{BI}$ et $\overrightarrow{BG}$ sont non colinéaires. Seul le premier a une abscisse non nulle et le second est non nul.
 
@@ -279,10 +285,15 @@ $$
 g(-\ln 2)=\frac14-\frac12+1
 $$
 
-| $x$ | $-\infty$ | | $-\ln 2$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | $1$ | $\searrow$ | $\frac34$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & -\ln 2 & & +\infty \\
+\hline
+\text{Signe de }g'(x) & & - & 0 & + & \\
+\hline
+\text{Variations de }g & 1 & \searrow & \frac34 & \nearrow & +\infty
+\end{array}
+$$
 
 **Le minimum de $g$ est $\frac34$, atteint en $-\ln 2$.**
 

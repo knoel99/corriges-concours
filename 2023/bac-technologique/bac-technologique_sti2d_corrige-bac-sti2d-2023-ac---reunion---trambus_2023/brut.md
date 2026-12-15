@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable dure 4 h. La partie commune (2 h 30, 12 points) étudie la mobilité entre Bayonne, Anglet et Biarritz, l’empreinte carbone, le coût du service, les recharges et les équipements du Trambus. La partie architecture et construction (1 h 30, 8 points) porte sur le mur de soutènement et l’éclairage du parc relais de Garròs.
 
-**Repères de lecture.** Le document de correction fourni porte le millésime 2022. Ses 43 repères sont conservés. Dans l’énoncé Réunion 2023, les questions 5.2, 5.3 et 5.4 correspondent ici aux Q5.3, Q5.4 et Q5.5. Les Q6.1 à Q6.4 sur le réseau figurent dans la correction fournie. La synthèse de la question 6.1 de 2023 se trouve ici en Q7.1.
+**Repères de lecture.** Le PDF fourni est la correction de la session 2022 (22-2D2IDACME2C). Ce corrigé en conserve les 43 repères et indique les écarts avec l’énoncé Réunion 2023 (23-2D2IDACLR1, 39 questions). Pour cet énoncé, lire les 5.2, 5.3 et 5.4 aux repères Q5.3, Q5.4 et Q5.5 ci-dessous. La synthèse 6.1 se trouve en Q7.1. Les quatre questions sur le réseau portent sur la correction de 2022.
 
 ## Partie commune — Le Trambus du Pays Basque
 
@@ -40,8 +42,8 @@ $$
 
 $$
 \begin{aligned}
-t &= \frac{\Delta N}{N_{\text{hors saison}}}\times 100 \\
-&= \frac{205\,274}{160\,000}\times 100 \\
+t &= \frac{\Delta N}{N_{\text{hors saison}}} \\
+&= \frac{205\,274}{160\,000} \\
 &\approx 128{,}3\,\%
 \end{aligned}
 $$
@@ -126,7 +128,7 @@ Le VEB évite donc **environ 1 139 tonnes de CO₂e** par rapport au diesel.
 
 #### Solution
 
-En circulation, le moteur électrique ne rejette **aucun CO₂ à l’échappement** et réduit le bruit de motorisation. Les voyageurs gagnent en confort. En tenant compte des coûts sanitaires du bruit et de la pollution, le DT2 relève aussi un avantage économique pour la collectivité.
+En circulation, le moteur électrique ne rejette **aucun CO₂ à l’échappement** et réduit le bruit de motorisation. Les voyageurs gagnent en confort. Le DT2 relève aussi un avantage économique pour la collectivité quand on tient compte des coûts sanitaires du bruit et de la pollution ainsi que de l’impact climatique de l’exploitation.
 
 La fabrication des batteries et la production d’électricité contribuent au bilan. Sur les 876 000 km étudiés, le VEB réduit néanmoins l’empreinte d’environ **84 %** par rapport au diesel. **Le choix est donc écologiquement pertinent** dans les conditions du DT2.
 
@@ -258,7 +260,7 @@ Il faut **15 batteries** pour disposer d’au moins 740 kWh.
 
 #### Solution
 
-La grande dimension d’une batterie occupe la largeur de la zone 5. Dans le sens de la longueur du bus, on peut juxtaposer trois gabarits, sans place pour un quatrième. Le toit reçoit donc **au maximum trois batteries**.
+La grande dimension d’une batterie occupe la largeur de la zone 5. Dans le sens de la longueur du bus, on peut juxtaposer trois gabarits. Une mesure sur le DT6, à taille d’origine, donne environ 29 mm sur 19 mm pour la zone et 9 mm sur 19 mm pour un gabarit. Quatre gabarits occuperaient donc une aire supérieure à celle de la zone, même en les faisant pivoter. Le toit reçoit donc **au maximum trois batteries**.
 
 $$
 \begin{aligned}
@@ -386,7 +388,7 @@ $$
 
 Le sol doit exercer une réaction verticale ascendante et un couple de sens opposé à ce moment. **Un encastrement du pied dans une fondation** peut transmettre ces deux actions. La forme de la borne seule ne garantit donc pas son équilibre.
 
-## Partie 6 — Réseau informatique du Trambus
+## Partie 6 de la correction 2022 — Réseau informatique du Trambus
 
 ### Q6.1
 
@@ -483,7 +485,7 @@ $$
 
 Douze éléments couvrent 29,76 m. Pour atteindre 30 m sans compter de joints, prévoir **13 éléments**, avec une adaptation en extrémité. Le DRS1 corrigé admet aussi 12 éléments pour la longueur approchée.
 
-**Solution 2.** Le DTS3 donne des blocs de 1,20 m de long et 0,80 m de haut. Il faut 25 blocs par rang et 5 rangs.
+**Solution 2.** Le DTS3 donne des blocs de 1,20 m de long et 0,80 m de haut. La valeur de 80 mm imprimée dans le DRS1 de 2023 doit donc se lire 800 mm. Il faut 25 blocs par rang et 5 rangs.
 
 $$
 \begin{aligned}
@@ -565,7 +567,7 @@ t_{\text{pose}} &= \frac{n_2}{r_{\text{pose}}} \\
 \end{aligned}
 $$
 
-Le fond de forme commence à J11 et la pose à J12. Après les deux tâches communes déjà placées, les cases du DRS2 à remplir sont les suivantes.
+Le fond de forme commence à J11 et la pose à J12. Le DTS4 prévoit ensuite six jours pour le drain, les remblais et le compactage, puis deux jours pour le repliement. Après les deux tâches communes déjà placées, les cases du DRS2 à remplir sont les suivantes.
 
 | Tâche de la solution 2 | Jours travaillés | Durée |
 |---|---|---:|
@@ -645,20 +647,20 @@ $$
 
 Chaque coût est le produit de la quantité facturée par le prix unitaire. Le tableau reprend les heures de levage et de manœuvres déjà chiffrées sur le DRS4.
 
-| Poste de la solution 1 | Calcul du coût en euros | Coût à l’euro près |
-|---|---|---:|
-| Panneaux préfabriqués | $120\times400$ | 48 000 € |
-| Béton de longrine | $2{,}44728\times90$ | 220 € |
-| Location du matériel de levage | $32\times300$ | 9 600 € |
-| Manœuvres | $32\times22$ | 704 € |
-| Préparateur béton | $2{,}44728\times1{,}3\times25$ | 80 € |
-| **Déboursé sec** | **Somme des cinq postes** | **58 604 €** |
+| Poste de la solution 1 | Quantité du DRS4 | Calcul du coût en euros | Coût à l’euro près |
+|---|---:|---:|---:|
+| Panneaux préfabriqués | 120 m² | $120\times400$ | 48 000 € |
+| Béton de longrine | 2,44728 m³ | $2{,}44728\times90$ | 220 € |
+| Location du matériel de levage | 32 h | $32\times300$ | 9 600 € |
+| Manœuvres | 32 h | $32\times22$ | 704 € |
+| Préparateur béton | 2,44728 m³ | $2{,}44728\times1{,}3\times25$ | 80 € |
+| **Déboursé sec** | | **Somme des cinq postes** | **58 604 €** |
 
 ### QB.4
 
 #### Solution
 
-En reprenant les totaux imprimés dans le DRS4 et le DTS5, on obtient la comparaison suivante.
+On compare le déboursé calculé en QB.3 pour les panneaux au déboursé donné par le DTS5 pour les blocs.
 
 | Poste | Solution 1, panneaux | Solution 2, blocs |
 |---|---:|---:|
@@ -791,7 +793,11 @@ R_{\text{plan}} &= \frac{R_{\text{réel en cm}}}{500} \\
 \end{aligned}
 $$
 
-Sur la vue d’ensemble du DRS5 corrigé, le rayon représente les sept dixièmes de l’intervalle entre 0 et 10 m sur l’échelle graphique. La proposition comporte **10 lampadaires**. Chaque croix ci-dessous représente le centre d’un disque de rayon 7 m. Le schéma restitue la disposition, sans échelle.
+**Implantation sur le DRS5 de 2023.** Prendre comme origine l’angle inférieur droit du parking, à l’intersection du bord droit et de la limite du bas. Tracer à partir de ce point un quadrillage de mailles carrées de 1,9 cm, parallèles aux bords de la feuille, vers le haut et la gauche. Dans chaque maille qui empiète sur une place, une allée ou le cheminement vers le terminus, placer une croix au centre et tracer un cercle de 1,4 cm de rayon autour de cette croix. Les voies extérieures et les espaces verts peuvent rester hors du quadrillage utile.
+
+La distance du centre au coin d’une maille vaut $0{,}95\sqrt 2\ \mathrm{cm}$, soit environ 1,34 cm. Le disque de rayon 1,4 cm couvre donc toute la maille. Si un mât doit être décalé vers une bordure, vérifier sur le tracé que les places et les cheminements restent couverts. Cette vérification porte sur la couverture géométrique dans le modèle de l’exercice. L’éclairement ponctuel dépend aussi de la répartition réelle du flux.
+
+**Repère pour le DRS5 de la correction 2022.** Sur sa vue d’ensemble, le rayon représente les sept dixièmes de l’intervalle entre 0 et 10 m sur l’échelle graphique. La proposition de 2022 comporte **10 lampadaires**. Le schéma ci-dessous restitue leur disposition sans échelle. Sur le plan de 2023, les axes des îlots sont espacés d’environ 3,4 cm, davantage que les 2,8 cm du diamètre d’une zone de diffusion. Des croix sur ces seuls axes laissent des intervalles non couverts.
 
 ```text
 Haut du plan                           Voie du Trambus
@@ -807,7 +813,7 @@ Haut du plan                           Voie du Trambus
 Bas du plan
 ```
 
-Répartir les deux premières croix sur la bande centrale de l’îlot court et les deux séries de trois sur les bandes des îlots longs. En bas, placer une croix près des dernières places horizontales et l’autre à droite vers le passage d’accès au terminus. **Tracer autour de chaque croix un cercle de 1,4 cm de rayon** sur le plan au 1/500.
+Dans la proposition de 2022, les deux premières croix sont sur la bande centrale de l’îlot court et les deux séries de trois sur les bandes des îlots longs. En bas, une croix est près des dernières places horizontales et l’autre, à droite, vers le passage d’accès au terminus.
 
 ### QC.5
 
@@ -821,4 +827,4 @@ Les luminaires à LED de 45 W dirigent le flux utile vers le sol. Un espacement 
 
 Le Trambus réduit l’empreinte carbone par rapport au diesel et le coût par voyage par rapport au tramway à la fréquentation prévue. Les trois batteries et les recharges aux terminus assurent les huit allers-retours. La borne doit être encastrée dans sa fondation.
 
-Au terminus, **le mur en blocs est le plus économique** et **le mur en panneaux gagne un jour**. L’éclairage direct extensif donne une moyenne théorique de **33,8 lx** par disque. La répartition des dix luminaires doit aussi permettre de voir les piétons et les obstacles dans les allées.
+Au terminus, **le mur en blocs est le plus économique** et **le mur en panneaux gagne un jour**. L’éclairage direct extensif donne une moyenne théorique de **33,8 lx** par disque. Les zones de diffusion doivent couvrir les places et les cheminements, où les piétons et les obstacles doivent rester visibles.

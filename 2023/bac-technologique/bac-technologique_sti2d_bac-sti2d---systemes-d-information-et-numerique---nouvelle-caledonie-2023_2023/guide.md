@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Systèmes d'Information et Numérique - Nouvelle Calédonie 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Systèmes d’information et numérique — Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -230,7 +232,7 @@ $$D = \frac{1}{T_b}$$
 
 $$D \approx 9\,600{,}6\ \mathrm{bit\,s^{-1}}$$
 
-Compte tenu de la précision de la durée lue, **le débit est conforme aux 9 600 bauds** configurés, puisqu’il y a ici un bit par baud.
+Compte tenu de la précision de la durée lue, **le débit est conforme aux 9 600 bauds** configurés, puisque chaque symbole transporte ici un bit.
 
 L’application numérique s’écrit en exprimant la durée en secondes.
 
@@ -351,7 +353,7 @@ Le tableau DT8 donne, à la ligne « Annual » de la colonne « AC Energy », **
 
 $$G_{\text{an}} = E_{\text{an}}\,p$$
 
-$$\boxed{G_{\text{an}} = 9\,229{,}25\ \text{€/an}}$$
+$$\boxed{G_{\text{an}} = 9\,229{,}25\ \text{euros/an}}$$
 
 Le retour simple sur l’investissement initial $C_0$ de 150 000 € vaut
 
@@ -502,7 +504,7 @@ Le critère de taille porte sur l’image fournie en sortie de caméra. Un éven
 
 #### Solution
 
-En base 16, le chiffre de gauche est pondéré par 16. Les chiffres A, B et E valent respectivement 10, 11 et 14.
+En base 16, le chiffre de gauche est pondéré par 16. Les chiffres A, B, D et E valent respectivement 10, 11, 13 et 14.
 
 $$R = 1 \times 16 + 10$$
 
@@ -532,7 +534,7 @@ $$0{,}30\,V = 57$$
 **Le triplet RVB moyen satisfait les trois critères de la nuance verte.**
 
 > [!PIEGE]
-> Les 30 % s’appliquent au niveau vert effectivement mesuré. La valeur 255 est le maximum du codage de chaque canal et intervient dans une autre comparaison.
+> Les 30 % s’appliquent au niveau vert effectivement mesuré. La valeur 255 est le maximum du codage de chaque canal.
 
 ### QB.5
 
@@ -627,7 +629,7 @@ Le DRS4 se complète en activant Imax uniquement au-dessus du seuil.
 ### QC.5
 
 > [!INDICATION]
-> Lire l’équation sur la page 23 du PDF du sujet. Repérer précisément la portée des barres au-dessus des variables.
+> Lire l’équation à la page numérotée 23/28 du sujet (page 27 du fichier PDF). Repérer précisément la portée des barres au-dessus des variables.
 
 > [!INDICATION]
 > Pour chaque ligne du DRS5, inverser les entrées concernées, puis évaluer le OU dans la parenthèse et enfin le ET avec Imax.

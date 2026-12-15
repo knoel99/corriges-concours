@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 12 mai 2022 dure 3 h 30. Le candidat indique laquelle des deux propositions de l’exercice 1 il a choisie (7 points), puis traite l’exercice 2 (8 points). Le corrigé donne une réponse à chacune des trois consignes. Les deux premières mobilisent les connaissances sur les paléoclimats ou la reproduction sexuée des Angiospermes. La troisième s’appuie sur cinq documents pour expliquer le maintien de la glycémie pendant un jeûne prolongé.
@@ -36,15 +38,15 @@ La fleur assure la reproduction sexuée des Angiospermes. Ses pièces fertiles p
 
 Les étamines portent des anthères où se forment les grains de pollen. Le pistil, formé d’un ou de plusieurs carpelles, porte le stigmate qui reçoit le pollen et comprend un ovaire qui renferme les ovules. Les sépales protègent le bouton floral. Chez les espèces pollinisées par les insectes, les pétales peuvent attirer les visiteurs qui transportent le pollen.
 
-Dans les anthères, des cellules diploïdes subissent une méiose qui produit des spores haploïdes, à l’origine des grains de pollen. Dans un ovule, une spore haploïde issue de la méiose donne le sac embryonnaire qui contient l’oosphère. À la première division de méiose, les chromosomes homologues de chaque paire se séparent. Leur répartition indépendante d’une paire à l’autre réalise un brassage interchromosomique. En prophase I, des échanges de fragments entre chromatides non sœurs de chromosomes homologues peuvent associer autrement des allèles portés par le même chromosome. C’est le brassage intrachromosomique. Les gamètes formés par mitoses dans les structures haploïdes héritent de ces différentes combinaisons d’allèles.
+Dans les anthères et dans les ovules, des cellules diploïdes subissent une méiose avant la formation des gamètes. À la première division de méiose, les chromosomes homologues de chaque paire se séparent. Leur répartition indépendante d’une paire à l’autre réalise un brassage interchromosomique. En prophase I, des échanges de fragments entre chromatides non sœurs de chromosomes homologues peuvent associer autrement des allèles portés par le même chromosome. C’est le brassage intrachromosomique. Les gamètes haploïdes formés ensuite héritent de ces différentes combinaisons d’allèles.
 
 Le pollen peut passer d’un pied à un autre de la même espèce grâce au vent ou à des animaux. Chez la primevère, les fleurs à style long ont leurs anthères placées plus bas, tandis que les fleurs à style court les ont placées plus haut. Un insecte qui visite successivement les deux types de fleurs peut déposer sur le stigmate le pollen recueilli à la même hauteur sur les anthères de l’autre type. Cette disposition favorise la pollinisation croisée et permet de réunir des gamètes issus de parents de génotypes différents.
 
-Sur un stigmate compatible, le pollen germe et émet un tube pollinique qui atteint un ovule à travers le pistil. Un gamète mâle fusionne avec l’oosphère. La cellule-œuf diploïde réunit une combinaison d’allèles de chaque gamète et donne l’embryon de la graine. Chez les Angiospermes, le second gamète mâle participe à la formation de l’albumen, qui nourrit l’embryon. Des fécondations successives peuvent réunir des combinaisons différentes de gamètes et produire des graines de génotypes variés.
+Sur un stigmate compatible, le pollen germe et émet un tube pollinique qui atteint un ovule à travers le pistil. L’un des gamètes mâles acheminés par le tube fusionne avec le gamète femelle, l’oosphère. La cellule-œuf diploïde réunit une combinaison d’allèles de chaque gamète et donne l’embryon de la graine. Des fécondations successives peuvent réunir des combinaisons différentes de gamètes et produire des graines dont les embryons ont des génotypes variés.
 
-Les croisements de pois de Mendel mettent en évidence cette diversité. Pour contrôler le croisement, on peut retirer les étamines d’une fleur avant qu’elles libèrent leur pollen et déposer sur son stigmate celui d’une autre lignée. Le croisement de lignées pures à graines lisses et à graines ridées donne des hybrides à graines lisses. Après autofécondation de ces hybrides, une graine sur quatre environ est ridée. Les hybrides possèdent l’allèle donnant le caractère ridé et peuvent le transmettre par chacun de leurs deux types de gamètes. Le caractère ridé réapparaît quand la fécondation réunit deux exemplaires de cet allèle récessif.
+Les croisements de pois de Mendel mettent en évidence cette diversité. Pour contrôler le croisement, on peut retirer les étamines d’une fleur avant qu’elles libèrent leur pollen et déposer sur son stigmate celui d’une autre lignée. Le croisement de lignées pures à graines lisses et à graines ridées donne des hybrides à graines lisses. Après autofécondation de ces hybrides, une graine sur quatre environ est ridée. Chez ces hybrides hétérozygotes, un gamète mâle sur deux et une oosphère sur deux portent l’allèle récessif du caractère ridé. Si les gamètes se rencontrent au hasard, la probabilité que l’embryon reçoive deux exemplaires de cet allèle est donc de $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.
 
-**Les pièces florales rendent possibles la production de gamètes génétiquement différents, leur transport entre fleurs et leur rencontre. La méiose et la fécondation produisent ainsi une descendance génétiquement variée, même à partir d’un parent unique hétérozygote en cas d’autofécondation.**
+**Les pièces florales rendent possibles la production de gamètes génétiquement différents, le transport du pollen entre fleurs et la rencontre des gamètes. La méiose et la fécondation produisent ainsi une descendance génétiquement variée, même à partir d’un parent unique hétérozygote en cas d’autofécondation.**
 
 ## Exercice 2 — Régulation de la glycémie lors d’un jeûne
 
@@ -75,5 +77,5 @@ Dans le document 5, la fluorescence du récepteur marqué par la GFP est surtout
 ## Bilan
 
 - **Géologie et climat**. La tectonique et le volcanisme modifient les échanges de carbone et la circulation océanique. Les aérosols d’éruption et les variations d’albédo modifient l’énergie solaire absorbée.
-- **Fleur et diversité génétique**. La méiose forme des combinaisons d’allèles variées. La pollinisation rapproche les gamètes et la fécondation réunit leurs génomes haploïdes.
+- **Fleur et diversité génétique**. La méiose forme des combinaisons d’allèles variées. La pollinisation amène le pollen sur le stigmate et la fécondation réunit les génomes haploïdes des gamètes.
 - **Glycémie**. Le foie mobilise le glycogène et synthétise du glucose. Le dossier relie le jeûne prolongé au cortisol, à son récepteur et à l’expression d’une enzyme de la néoglucogenèse.

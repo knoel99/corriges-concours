@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 15 juin 2022 (22-PHGEME1) dure quatre heures. Le candidat traite un seul sujet parmi les trois proposés. L’usage de la calculatrice et du dictionnaire est interdit. Les deux premiers sujets sont des dissertations. Le troisième demande d’expliquer un extrait de l’*Essai sur les fondements de nos connaissances et sur les caractères de la critique philosophique* de Cournot (1851).
@@ -68,7 +70,7 @@ Remettre la décision à chaque conscience individuelle laisserait cependant int
 
 Pour décider légitimement, l’État doit d’abord motiver ses choix d’une manière que tous puissent examiner. La distinction proposée par Rousseau, au livre II de *Du contrat social*, entre la règle générale et la décision prise pour un cas particulier permet de comprendre l’intérêt de lois qui portent sur des situations définies en termes communs. Le citoyen peut y demander au législateur pourquoi un traitement est appliqué à telle catégorie de situations. La généralité de la règle constitue une première garantie. Une loi formulée en termes généraux peut encore retenir un critère discriminatoire. La justification doit alors porter sur le critère lui-même et sur le rapport qu’il entretient avec le but poursuivi.
 
-Le contrôle des décisions publiques donne un effet pratique à cette exigence. Dans sa décision du 16 juillet 1971 sur la liberté d’association, le Conseil constitutionnel français s’appuie sur un principe fondamental reconnu par les lois de la République pour censurer des dispositions qui subordonnaient à un contrôle préalable l’acquisition de la capacité juridique des associations déclarées. Une institution publique juge ainsi certains choix du législateur à l’aune d’une norme de rang supérieur. La légitimité de la décision publique dépend ici de la possibilité de donner effet à un droit contre un acte de l’État lui-même. Le désaccord prend une forme réglée et peut conduire à une décision obligatoire.
+Le contrôle des décisions publiques donne un effet pratique à cette exigence. Dans sa décision du 16 juillet 1971 sur la liberté d’association, le Conseil constitutionnel français s’appuie sur un principe fondamental reconnu par les lois de la République pour censurer des dispositions qui permettaient de subordonner l’acquisition de la capacité juridique des associations déclarées à un contrôle judiciaire préalable de leur conformité à la loi. Une institution publique juge ainsi certains choix du législateur à l’aune d’une norme de rang supérieur. La légitimité de la décision publique dépend ici de la possibilité de donner effet à un droit contre un acte de l’État lui-même. Le désaccord prend une forme réglée et peut conduire à une décision obligatoire.
 
 Enfin, les raisons sur lesquelles repose le droit peuvent être discutées par les citoyens, notamment quand ils contestent les conséquences d’une règle pour certains d’entre eux. Cette participation importe même lorsque les procédures fonctionnent régulièrement. Elle met en lumière des effets que l’auteur de la règle avait ignorés et peut conduire à la réviser. Une décision a besoin d’une autorité pour s’appliquer à tous. Elle gagne en légitimité lorsque ceux auxquels elle s’applique peuvent en interroger les motifs, saisir un juge dans le cadre des recours prévus ou demander une modification de la loi.
 
@@ -104,7 +106,7 @@ Cournot en tire les conséquences dans deux questions adressées au lecteur. La 
 
 La seconde question demande si ce cas se compare à celui de l’astronome, du physicien ou du naturaliste, qui étudie la nature et notamment les êtres vivants. L’invitation à « voir ce qu’il a vu » ou à « palper ce qu’il a palpé » indique comment sortir du simple récit d’une découverte. L’observateur met autrui en mesure d’accéder à ce qui a été constaté. La vue ou le toucher du destinataire peuvent être insuffisants. Il reste alors possible d’en appeler à d’autres, « mieux douées » pour cette observation, dont les constats convergeront. Le « tact » désigne ici la finesse du toucher, comme le fait de palper l’indique, et la qualité requise varie selon le type d’observation.
 
-La force de ce témoignage vient de la convergence d’observations que les témoins ont faites eux-mêmes dans des conditions qui permettent de les comparer. Leur accord donne des raisons de reconnaître la vérité du fait parce qu’il peut être obtenu par des observateurs distincts qui ont les « qualités du témoin ». Le dernier argument reprend ainsi les critères du début sous la forme d’une épreuve que l’on peut proposer à ses interlocuteurs. La pluralité des témoins vaut par la possibilité offerte à chacun de constater le fait.
+La force de ce témoignage vient de la convergence d’observations que les témoins ont faites eux-mêmes dans des conditions qui permettent de les comparer. Leur accord donne des raisons de reconnaître la vérité du fait parce qu’il peut être obtenu par des observateurs distincts qui ont les « qualités du témoin ». Le dernier argument reprend ainsi les critères du début sous la forme d’une épreuve que l’on peut proposer à ses interlocuteurs. Même si mes propres sens ne me permettent pas de constater le fait, je dois alors en reconnaître la vérité.
 
 * * *
 

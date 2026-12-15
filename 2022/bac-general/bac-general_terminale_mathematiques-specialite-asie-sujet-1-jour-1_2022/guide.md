@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi quatre. Chaque exercice vaut 7 points et le total obtenu est ramené sur 20. Le sujet autorise les calculatrices en mode examen actif et les calculatrices sans mémoire de type collège. L’annexe de la page 9 est à rendre avec la copie. L’énoncé valorise les traces de recherche, même incomplètes.
@@ -105,7 +107,9 @@ $$\boxed{P_G(B)=\frac12}$$
 
 #### Solution
 
-Si $B$ et $G$ étaient indépendants, apprendre que $B$ a eu lieu laisserait inchangée la probabilité de gain. Comme $P(B)>0$, cela se traduirait par $P_B(G)=P(G)$. Or $P_B(G)=0{,}6$ et $P(G)=0{,}4$. **Les événements $B$ et $G$ sont dépendants.**
+Si $B$ et $G$ étaient indépendants, apprendre que $B$ a eu lieu laisserait inchangée la probabilité de gain. Comme $P(B)>0$, cela se traduirait par $P_B(G)=P(G)$.
+
+Or $P_B(G)=0{,}6$ et $P(G)=0{,}4$. **Les événements $B$ et $G$ sont dépendants.**
 
 ### Q4a
 
@@ -209,7 +213,7 @@ Le rang $n$ compte des périodes de trente minutes. La suite est définie par un
 
 #### Solution
 
-Il reste $1-0{,}10$ du milligramme initial, soit 90 %. À cette quantité conservée s’ajoutent $0{,}25$ mg.
+Il reste $1-0{,}10$ du milligramme initial, soit 90 %. À cette quantité conservée s’ajoute une dose de $0{,}25$ mg.
 
 $$u_1=0{,}9\times1+0{,}25$$
 
@@ -294,11 +298,14 @@ Chaque passage conserve le lien entre la valeur `u` et son rang `n`. Le test ét
 
 En itérant la relation à partir de $u_0=1$, les derniers termes utiles sont les suivants.
 
-| Rang $n$ | Quantité $u_n$ au millième, en mg |
-| --- | --- |
-| 6 | $1{,}703$ |
-| 7 | $1{,}783$ |
-| 8 | $1{,}854$ |
+$$
+\begin{array}{c|c}
+\text{Rang } n & u_n \text{ en mg, au millième} \\ \hline
+6 & 1{,}703 \\
+7 & 1{,}783 \\
+8 & 1{,}854
+\end{array}
+$$
 
 Comme $u_7<1{,}8$ et que la suite est croissante, tous les rangs jusqu’à 7 laissent la quantité sous le seuil. Au rang 8, la quantité dépasse $1{,}8$ mg. **La fonction renvoie 8. Le médicament devient efficace au bout de huit demi-heures, soit 4 heures.**
 
@@ -359,7 +366,7 @@ Le nombre $1{,}5\times0{,}9^n$ est strictement positif pour tout $n\in\mathbb N$
 
 Le temps $t$ est exprimé en heures et peut prendre toute valeur réelle positive ou nulle.
 
-**Rappel de cours.** Le logarithme est strictement croissant sur $]0;+\infty[$ et $\ln(\mathrm e^a)=a$ pour tout réel $a$. Pour résoudre une inégalité avec une exponentielle, on isole d’abord celle-ci, puis on utilise le logarithme sur deux quantités positives.
+**Rappel de cours.** Le logarithme est strictement croissant sur $]0;+\infty[$ et $\ln(\mathrm e^a)=a$ pour tout réel $a$. Pour résoudre une inégalité avec une exponentielle, on isole d’abord celle-ci, puis on applique le logarithme aux deux membres s’ils sont strictement positifs.
 
 ### Q1
 
@@ -436,7 +443,7 @@ Les coordonnées du cube permettent de relier un dessin en perspective à des ca
 
 #### Solution
 
-Les axes sont dirigés selon $\overrightarrow{AB}$, $\overrightarrow{AD}$ et $\overrightarrow{AE}$. La longueur d’une arête vaut 3. On peut lire les positions aussi bien sur l’annexe qu’à partir des coordonnées.
+Les axes sont dirigés selon $\overrightarrow{AB}$, $\overrightarrow{AD}$ et $\overrightarrow{AE}$. La longueur d’une arête vaut 3.
 
 - **$P$ se place sur $[AE]$, au tiers de l’arête depuis $A$.** Les deux coordonnées horizontales sont nulles et la cote vaut 1.
 - **$Q$ se place sur $[EH]$, aux deux tiers de l’arête depuis $E$.** Sa cote vaut 3 et son abscisse est nulle. Sur $[EH]$, l’ordonnée varie de 0 à 3 en partant de $E$.
@@ -566,7 +573,9 @@ $$\boxed{EL=\frac{\sqrt6}{3}\ \text{unité de longueur}}$$
 
 #### Solution
 
-Comme $E$, $Q$ et $R$ ont pour cote 3, le plan de la base est le plan horizontal d’équation $z=3$. Les côtés $EQ$ et $ER$ sont portés par les directions des ordonnées et des abscisses. Ils sont donc perpendiculaires et mesurent respectivement 2 et 1. L’aire du triangle rectangle en $E$ est
+Comme $E$, $Q$ et $R$ ont pour cote 3, le plan de la base est le plan horizontal d’équation $z=3$.
+
+Les côtés $EQ$ et $ER$ sont portés par les directions des ordonnées et des abscisses. Ils sont donc perpendiculaires et mesurent respectivement 2 et 1. L’aire du triangle rectangle en $E$ est
 
 $$\mathcal A(EQR)=\frac{2\times1}{2}$$
 
@@ -678,7 +687,11 @@ Le carré de $-x$ vaut $x^2$, donc $f(-x)=f(x)$. **La fonction $f$ est paire.** 
 
 #### Solution
 
-Le carré $x^2$ tend vers $+\infty$ que $x$ tende vers $+\infty$ ou vers $-\infty$. Dans les deux cas, $x^2+1$ tend vers $+\infty$. Comme $\ln(s)$ tend vers $+\infty$ lorsque $s$ tend vers $+\infty$, on obtient par composition et addition de la constante
+Le carré $x^2$ tend vers $+\infty$ que $x$ tende vers $+\infty$ ou vers $-\infty$.
+
+Dans les deux cas, $x^2+1$ tend vers $+\infty$.
+
+Comme $\ln(s)$ tend vers $+\infty$ lorsque $s$ tend vers $+\infty$, on obtient par composition et addition de la constante
 
 $$\boxed{\lim_{x\to-\infty}f(x)=+\infty}$$
 
@@ -700,10 +713,13 @@ $$\boxed{f'(x)=\frac{2x}{x^2+1}}$$
 
 Le dénominateur reste strictement positif. Le numérateur est négatif sur $]-\infty;0[$, nul en 0 et positif sur $]0;+\infty[$. La fonction décroît donc strictement jusqu’à 0 puis croît strictement après 0. Comme $\ln(1)=0$, elle admet le minimum exact $3-\ln(2)$ atteint en 0.
 
-| $x$ | $-\infty$ | | $0$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| $f'(x)$ | | $-$ | $0$ | $+$ | |
-| $f(x)$ | $+\infty$ | $\searrow$ | $3-\ln(2)$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & 0 & & +\infty \\ \hline
+f'(x) & & - & 0 & + & \\ \hline
+f(x) & +\infty & \searrow & 3-\ln(2) & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q4
 

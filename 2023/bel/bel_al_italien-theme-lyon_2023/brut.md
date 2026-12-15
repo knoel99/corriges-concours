@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème d’italien de l’ENS de Lyon consiste à traduire un texte français en italien. La notice de 2023 situe l’exercice à la page 14 du fascicule *Épreuve de spécialité* (LC 363).
+Le thème d’italien de l’ENS de Lyon consiste à traduire un texte français en italien. Le passage est extrait de *Corinne ou l’Italie* (1807), de Germaine de Staël. [Sujet officiel, p. 14](https://www.ens-lyon.fr/sites/default/files/2023-09/Epreuve-de-specialite.pdf#page=14)
 
 **Problématique** — Comment restituer en italien le sens, le registre et le rythme du passage français ?
 
@@ -15,8 +17,6 @@ Le thème d’italien de l’ENS de Lyon consiste à traduire un texte français
 ### Q1
 #### Solution
 
-**Le passage français manque en totalité.** L’unique phrase de la notice indique que l’ENS de Lyon figure sur la page de garde. Elle renseigne la provenance du sujet. La notice ne reproduit ni la consigne ni l’extrait à traduire.
+Viaggiare è, qualunque cosa se ne dica, uno dei più tristi piaceri della vita. Quando ti senti a tuo agio in una città straniera, vuol dire che cominci a fartene una patria. Ma percorrere paesi ignoti, udire parlare una lingua che comprendi a stento, vedere volti umani estranei tanto al tuo passato quanto al tuo avvenire equivale a vivere nella solitudine e nell’isolamento, senza riposo e senza dignità. Infatti quella smania, quella fretta di arrivare dove nessuno ti attende, quell’agitazione che ha come unica causa la curiosità ti inducono a stimarti ben poco, finché le cose nuove non diventano un po’ familiari e non intessono intorno a te qualche dolce legame d’affetto e di consuetudine.
 
-## Bilan
-
-La traduction reste à établir à partir de la page 14 du fascicule de spécialité ou de sa transcription intégrale.
+Oswald sentì dunque raddoppiare la sua tristezza mentre attraversava la Germania per recarsi in Italia. Bisognava allora, a causa della guerra, evitare la Francia e le regioni vicine. Bisognava anche tenersi lontani dagli eserciti che rendevano impraticabili le strade. La necessità di occuparsi dei particolari materiali del viaggio e di prendere ogni giorno, quasi a ogni istante, una nuova decisione era del tutto insopportabile per Lord Nelvil. Le sue condizioni di salute, lungi dal migliorare, lo costringevano spesso a fermarsi, quando invece avrebbe voluto affrettare l’arrivo, o almeno la partenza. Sputava sangue e si curava il meno che poteva, perché si credeva colpevole e accusava se stesso con troppa severità. Non voleva restare in vita se non per difendere il proprio paese. «La patria», si diceva, «non ha forse su di noi qualche diritto paterno? Ma bisogna poterla servire utilmente. Non bisogna offrirle la fragile esistenza che mi trascino dietro, io che vado a chiedere al sole un po’ di forza vitale per combattere i miei mali. Soltanto un padre ti accoglierebbe in quello stato e ti amerebbe tanto più quanto più fossi abbandonato dalla natura o dalla sorte».

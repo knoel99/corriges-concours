@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D - 2I2D ITEC - mayotte-2022 Photovoltaique 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D ITEC, Mayotte 2022 — Centrale photovoltaïque de Porette de Nérone · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -10,7 +12,7 @@ La centrale de Porette de Nérone, en Corse, sert de fil conducteur à cette ép
 
 Les 8 points de la partie spécifique ITEC se répartissent entre la chaîne de puissance du tracker (A), le contrôle du poteau sous charge (B) et le choix du matériau (C). Compter 1 h 30 pour cette partie. Tous les documents réponses sont à joindre à la copie, comme le précise la page de garde.
 
-Les premiers dénombrements et les lectures directes de caractéristiques donnent des points d’appui. Prévoir du temps pour les tracés des DR2 à DR4 et pour les deux vérifications distinctes de la motorisation. Les valeurs de relais données dans l’énoncé permettent de continuer la partie A après une difficulté dans les lectures du DTS1. Pour s’entraîner, chercher chaque question avec son document, ouvrir une indication en cas de blocage et reprendre le raisonnement avant de consulter la solution.
+Les premiers dénombrements et les lectures directes de caractéristiques donnent des points d’appui. Prévoir du temps pour les tracés des DR2 à DR4 et pour les deux vérifications distinctes de la motorisation. Les valeurs de couple et de puissance imposées par l’énoncé permettent de continuer la partie A après une difficulté dans les lectures du DTS1. Pour s’entraîner, chercher chaque question avec son document, ouvrir une indication en cas de blocage et reprendre le raisonnement avant de consulter la solution.
 
 ## Partie 1 — Pourquoi implanter la centrale à Porette de Nérone ?
 
@@ -97,7 +99,7 @@ Le prix de rachat $p$ s’applique à l’énergie moyenne annuelle de 5 680 000
 
 $$R_{\mathrm{an}}=p\,E_{\mathrm{ann}}$$
 
-$$R_{\mathrm{an}}=0{,}15\times 5\,680\,000\ \text{€}$$
+$$R_{\mathrm{an}}=0{,}15\times 5\,680\,000\ \text{euros}$$
 
 Chaque dépense récurrente et chaque recette annuelle est multipliée par vingt pour remplir les colonnes correspondantes du DR1.
 
@@ -125,9 +127,9 @@ Le gain est la différence entre les recettes et l’ensemble des coûts sur vin
 
 $$G_{20}=R_{20}-D_{20}-I_0$$
 
-$$G_{20}=(17\,040\,000-3\,800\,000-12\,300\,000)\ \text{€}$$
+$$G_{20}=(17\,040\,000-3\,800\,000-12\,300\,000)\ \text{euros}$$
 
-$$\boxed{G_{20}=940\,000\ \text{€}}$$
+$$\boxed{G_{20}=940\,000\ \text{euros}}$$
 
 Au rythme annuel moyen de l’étude, le délai de remboursement de l’investissement est
 
@@ -205,7 +207,7 @@ Un essai avec une inclinaison plus forte, par exemple $-30^\circ$, laisse encore
 
 #### Solution
 
-Sur le créneau matinal représenté, le **backtracking** réduit l’inclinaison pour supprimer l’ombre portée **de 9 h à environ 10 h**. **À partir d’environ 10 h et jusqu’à la fin de la matinée**, le **tracking** peut reprendre le suivi du Soleil dans la plage de rotation du mécanisme.
+Sur le créneau matinal représenté, le **backtracking** réduit l’inclinaison pour supprimer l’ombre portée **de 9 h à environ 10 h**. À cette heure, l’ombre disparaît même à $-45^\circ$ (Q2.3). Le **tracking** peut donc reprendre **vers 10 h** pour le reste de la matinée et se poursuivre jusqu’au dernier repère du DR3, **14 h**. Le système oriente les panneaux aussi perpendiculairement que possible aux rayons, dans la limite de $\pm45^\circ$.
 
 Sur le schéma, 9 h est la première heure matinale repérée. Avant la disparition de l’ombre, un angle plus proche de l’horizontale libère la rangée voisine. Le suivi reprend ensuite en cherchant à orienter au mieux les panneaux face au rayonnement.
 
@@ -352,17 +354,13 @@ Pour un vent de face, la composante verticale est dirigée **vers le bas** et co
 
 #### Solution
 
-La force horizontale est appliquée en O, à 1,5 m au-dessus de E. Le moment en E est donné par
-
-$$\vec M_{F_t/E}=\overrightarrow{EO}\wedge\vec F_t$$
-
-Avec le sens trigonométrique positif, la projection selon l’axe normal au plan vaut
+La droite d’action de $\vec F_t$ est horizontale et passe par O. Sa distance à E, le bras de levier, vaut donc $OE=1{,}5\ \mathrm{m}$. En poussant le sommet du poteau vers la droite, la force tend à le faire tourner autour de E dans le sens horaire, compté négativement.
 
 $$M_{E,z}=-OE\,F_t$$
 
 $$\boxed{M_{E,z}\approx-6{,}9\ \mathrm{kN\cdot m}}$$
 
-Le moment a une intensité de **6,9 kN·m** et tend à faire basculer le poteau dans le sens horaire. Le sol doit exercer un moment opposé sur la partie enterrée.
+Le moment a une intensité de **6,9 kN·m**. Le sol doit exercer un moment opposé sur la partie enterrée.
 
 > [!PIEGE]
 > Le bras de levier est la hauteur de O au-dessus de E. La projection du moment peut être négative alors que son intensité est positive.
@@ -428,7 +426,7 @@ $$\boxed{\Delta v\approx0{,}71\ \mathrm{km\cdot h^{-1}}}$$
 
 Même avec une erreur de conversion d’un pas entier, l’écart reste inférieur à 3 km·h⁻¹. **La résolution du convertisseur est suffisante.**
 
-Un arrondi au code le plus proche donnerait une erreur de quantification d’environ un demi-pas, soit 0,35 km·h⁻¹. Le test avec un pas entier suffit déjà à valider le convertisseur. L’erreur globale de la chaîne dépendrait aussi du capteur.
+Avec un arrondi au code le plus proche, l’erreur absolue de quantification varie de zéro à un demi-pas, soit au maximum environ 0,35 km·h⁻¹. Le test avec un pas entier suffit déjà à valider le convertisseur. L’erreur globale de la chaîne dépendrait aussi du capteur.
 
 ### Q5.4
 
@@ -716,7 +714,7 @@ On peut aussi convertir d’abord l’angle en radians. Un angle de 45° vaut $\
 ### QA.2.2
 
 > [!INDICATION]
-> Utiliser le couple de relais fourni par l’énoncé et la vitesse en radians par seconde dans le produit couple-vitesse.
+> Utiliser le couple imposé par l’énoncé et la vitesse en radians par seconde dans le produit couple-vitesse.
 
 #### Solution
 
@@ -755,16 +753,16 @@ Une rotation de la vis à deux filets fait avancer le secteur de deux dents. Un 
 
 Un système réversible permettrait au couple exercé par le vent sur les panneaux d’entraîner le secteur denté, puis la vis et l’arbre de commande. **Les panneaux pourraient ainsi quitter leur position commandée** sous une rafale, en sollicitant la transmission et le motoréducteur.
 
-L’irréversibilité indiquée dans le DTS2 contribue au maintien de la position atteinte lorsque la vis n’entraîne plus le secteur. La maquette de transmission étudiée applique ce principe sur chaque ligne.
+L’irréversibilité indiquée dans le DTS2 contribue au maintien de la position atteinte lorsque la vis n’entraîne plus le secteur. Chaque ligne possède son propre réducteur irréversible.
 
 ### QA.2.5
 
 > [!INDICATION]
-> Placer les 140 W du côté utile de la roue et vis. Écrire le rendement comme le quotient de la puissance utile par la puissance qui entre dans ce réducteur.
+> Placer les 140 W à la sortie du réducteur. Écrire le rendement comme le quotient de la puissance utile par la puissance qui entre dans ce réducteur.
 
 #### Solution
 
-La puissance amont $P_m$ doit compenser les pertes de la roue et vis sans fin. Avec $P_u$ fixé à 140 W et le rendement de 0,64, on obtient
+La puissance amont $P_m$ doit compenser les pertes du réducteur à roue et vis sans fin. Avec $P_u$ fixé à 140 W et le rendement de 0,64, on obtient
 
 $$P_m=\frac{P_u}{\eta}$$
 
@@ -790,11 +788,11 @@ Treize lignes demanderaient environ 2,84 kW à ce point de calcul. Quatorze en d
 ### QA.2.7
 
 > [!INDICATION]
-> Calculer la vitesse à la sortie de la roue et vis. Avec une vitesse en tours par minute, exprimer le déplacement de retour en tours pour déterminer un temps en minutes.
+> Calculer la vitesse à la sortie du réducteur. Avec une vitesse en tours par minute, exprimer le déplacement de retour en tours pour déterminer un temps en minutes.
 
 #### Solution
 
-La roue et vis sans fin applique le rapport $R$ à la vitesse de sortie du motoréducteur, soit 65 tr·min⁻¹.
+Le réducteur à roue et vis sans fin applique le rapport $R$ à la vitesse de sortie du motoréducteur, soit 65 tr·min⁻¹.
 
 $$N_{\mathrm{structure}}=R\,N_N$$
 
@@ -937,8 +935,8 @@ Les deux axes du DRS2 et les deux axes du DTS3 fournissent les quatre critères.
 
 | Document | Critères |
 | --- | --- |
-| DRS2 | **Prix** par kilogramme et **limite élastique** en MPa |
-| DTS3 | **Empreinte de CO₂ du recyclage** par kilogramme et **tenue en atmosphère marine** |
+| DRS2 | **Prix** en €/kg et **limite élastique** en MPa |
+| DTS3 | **Empreinte carbone du recyclage** en kg de CO₂ par kg de matériau et **tenue en atmosphère marine** |
 
 Le prix et la limite élastique situent le compromis économique et mécanique. Les deux autres critères décrivent le comportement en milieu marin et un impact associé à la fin de vie.
 

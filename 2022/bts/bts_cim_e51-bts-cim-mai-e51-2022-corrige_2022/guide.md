@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim mai — e51 2022 corrige 2022 · Corrigé guidé
+# BTS CIM — E51 · Session 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -190,20 +192,34 @@ Le troisième étage garde son porte-satellites en plastique. La contrainte sur 
 Sur le DR1 à l’échelle 6, le pignon en inox 304 fritté et le porte-satellites ont le même axe. La partie dentée, de 9 dents au module 0,6, dépasse de la pièce injectée. Le trou axial reste borgne et libre. Le pied A s’inscrit dans le diamètre $7\pm0{,}2$ mm, sur une hauteur $2{,}5\pm0{,}1$ mm. La hauteur totale reste $5{,}7^{+0{,}2}_{0}$ mm.
 
 ```text
-Coupe axiale du surmoulage         Pignon vu de dessous
+Coupe A–A du surmoulage                     Coupe A–A du pignon seul
 
-       MMMM   MMMM                       ╭───────╮
-       MMMM   MMMM                    ╭──┤       ├──╮
-       MMMMMMMMMMM                    │  │       │  │
-     PPMMMMMMMMMMMPP                  │  │   +   │  │
-     PPPPMMMMMMMPPPP                  │  │       │  │
-  PPPPPPMMMMMMMMMPPPPPP               ╰──┤       ├──╯
-                                         ╰───────╯
- M = inox    P = plastique             deux méplats
+             MMMMM    MMMMM                       MMMMM    MMMMM
+             MMMMM    MMMMM                       MMMMM    MMMMM
+             MMMMMMMMMMMMMM                       MMMMMMMMMMMMMM
+          PPPMMMMMMMMMMMMMMPPP                    MMMMMMMMMMMMMM ← épaulement
+PPPPPPPPPPPPPPPMMMMMMMMMMPPPPPPPPPPPPPPP            MMMMMMMMMM   ← gorge
+PPPPPPPPPPPPPPMMMMMMMMMMMMPPPPPPPPPPPPPP           MMMMMMMMMMMM  ← talon
+PPP·········PP············PP·········PPP
+PPP·········PP············PP·········PPP
+PPPPPPPPPPPPPP············PPPPPPPPPPPPPP
+
+M = inox    P = plastique    · = évidement
+
+Vue de dessous du talon
+
+         ╭───────╮
+      ╭──╯       ╰──╮
+      │      +      │
+      │             │
+      ╰──╮       ╭──╯
+         ╰───────╯
+      ↑             ↑
+   méplat        méplat
 ```
 
 1. **Coupe du pignon seul.** Réduire localement la section du pied pour former une gorge périphérique. Conserver un talon sous la gorge et un épaulement au-dessus. Les deux flancs de la gorge s’opposent à l’arrachement et à l’enfoncement.
-2. **Vue de dessous.** Tracer sur le talon deux cordes parallèles situées de part et d’autre du centre. Elles représentent deux méplats opposés. Sous l’effet du couple, le plastique exerce un effort sur ces faces et empêche la rotation.
+2. **Vue de dessous.** Tronquer le contour circulaire du talon le long de deux cordes parallèles situées de part et d’autre du centre. Ces deux segments du contour représentent les méplats opposés. Sous l’effet du couple, le plastique exerce un effort sur ces faces et empêche la rotation.
 3. **Coupe d’ensemble.** Prolonger la matière du porte-satellites jusque dans la gorge et contre les méplats. Hachurer en sens différents le métal et le plastique, en conservant les évidements et les logements de satellites du DR1.
 
 **La gorge assure la retenue axiale et les deux méplats transmettent le couple.**
@@ -277,9 +293,9 @@ Les autres domaines, dont ceux du PA66 sans renfort et du PA66 ignifugé à 20�
 
 Le DT9 impose une tenue en fatigue strictement supérieure à 70 MPa, une empreinte inférieure à 6 kg de CO₂ par kg et le prix le plus faible compatible avec ces contraintes.
 
-- Pour le **PA66 à 30–33 % de fibres de verre**, le domaine de fatigue reste sous 70 MPa. Le second diagramme montre aussi une empreinte proche de 7 kg de CO₂ par kg.
+- Pour le **PA66 à 30–33 % de fibres de verre**, le domaine de fatigue reste sous 70 MPa. Son prix, d’environ 3,74 à 4,07 €/kg, est inférieur à celui du TPU. Son empreinte, proche de 7 kg de CO₂ par kg, dépasse le plafond.
 - Le **PARA à 30 % de fibres de verre** arrive au voisinage de 70 MPa. Le tracé ne garantit pas le franchissement du seuil. Son domaine de prix se situe entièrement à droite de celui du TPU et son empreinte chevauche le plafond.
-- Pour le **TPU à 30 % de fibres de verre longues**, le haut du domaine de fatigue dépasse le seuil. Son prix est le plus bas des trois et même la valeur haute de son empreinte reste admissible.
+- Pour le **TPU à 30 % de fibres de verre longues**, le haut du domaine de fatigue dépasse le seuil. Le TPU est moins cher que le PARA et même la valeur haute de son empreinte reste admissible.
 
 On peut renseigner les quatre critères du DR2 pour le TPU.
 
@@ -288,7 +304,7 @@ On peut renseigner les quatre critères du DR2 pour le TPU.
 3. **Prix.** Il varie d’environ 4,28 à 4,58 €/kg.
 4. **Empreinte carbone.** Elle varie d’environ 4,3 à 4,6 kg de CO₂ par kg de matière.
 
-**On propose un TPU renforcé de 30 % de fibres de verre longues.** La fiche de la nuance retenue doit confirmer simultanément la limite élastique demandée et une résistance en fatigue supérieure à 70 MPa à $10^7$ cycles. Aucune des trois familles ne satisfait ce dernier critère sur toute sa plage.
+**On propose un TPU renforcé de 30 % de fibres de verre longues.** Sur le premier diagramme, la partie du domaine qui respecte les deux critères mécaniques contient par exemple le point lu à environ **135 MPa en limite élastique et 74 MPa en fatigue**. La fiche de la nuance retenue doit confirmer simultanément les deux propriétés. Aucune des trois familles ne satisfait ce dernier critère sur toute sa plage.
 
 > [!PIEGE]
 > La borne haute d’une zone indique une propriété atteignable dans cette famille. Elle ne constitue pas une valeur minimale garantie pour la matière qui sera livrée.
@@ -309,17 +325,22 @@ La bague injectée doit réunir le moteur et le réducteur en une liaison compl�
 
 **Rappel de cours.** La mise en position détermine la place d’une pièce dans l’assemblage. Un appui plan fixe sa position axiale et empêche deux basculements. Un centrage court fixe les deux translations dans le plan. Le serrage maintient les surfaces en contact et immobilise l’ensemble.
 
-**Coupe d’ensemble du DR3, détail A, échelle 6.** La lettre B matérialise la bague. Les bords verticaux extérieurs figurent le logement du corps. Les emplacements des vis sont laissés vides.
+**Coupe d’ensemble du DR3, détail A, échelle 6.** Le croquis situe les deux portées autour du même axe et laisse les passages des vis vides.
 
 ```text
-           Moteur        ┃ arbre
-       ──────────────┐   ┃   ┌─────────────────
-    │BBBBBBBBBBBBBBBB│   ┃   │BBBBBBBBB   BBBB│
-    │BBBBBBBBBBBBB   └───┃───┘  BBBBBBB   BBBB│
- 2 →          BBBB       ┃  ↕ J BBBBB       BB│
-    │BBBBBBBBBBBBB  ┌────┸────┐ BBBBB       BB│
-    └─────────────  │ pignon  │ ──────────────┘
-                    │         │         ↑ 5
+                             Arbre
+                               │
+       MMMMMMMMMMMMMMMMMMMMMMMM│MMMMMMMMMMMMMMMMMMMMMMMM
+       ───────────────────┐mmmm│mmmm┌───────────────────
+     C│BBBBBBBBBBBBBBBBBBB│mmmm│mmmm│BBBBBBB   BBBBBBBB│C
+2 →  ·┆·············BBBBB│mmmm│mmmm│BBBBBBB   BBBBBBBB│C
+     C│BBBBBBBBBBBBBBBBB┌─┘    │    └─┐BBBBB       BBBB│C
+     C│BBBBBBBBBBBBBBBBB│   ↕J │      │BBBBB       BBBB│C
+     C└─────────────────┘  PPPP│PPPP  └────────────────┘C
+                           PPPP│PPPP          ↑ 5
+                           PPPP│PPPP
+
+M moteur   m bossage   B bague   C corps   P pignon
 ```
 
 - **Centrage sur le moteur.** L’alésage Ø6 H10 de la bague entoure le bossage Ø6 h8 du moteur. La face supérieure de la bague porte sur le flasque moteur.
@@ -369,29 +390,90 @@ $$
 **Coupe B-B à l’échelle 4, sans cotation.** On retire le moteur, l’arbre, le pignon et le corps. Le profil creux au centre correspond au passage étagé. À gauche le trou 2 s’arrête avant d’atteindre le moyeu. À droite le trou 5 traverse la bague et s’élargit au débouché inférieur.
 
 ```text
-                 Face moteur
-   ┌────────────────┐       ┌────────┐   ┌──────┐
-   └─────────┐      │       │        │   │      │
-2 →          │   ┌──┘       └──┐   ┌─┘   └─┐    │
-   ┌─────────┘   │             │   │       │    │
-   └─────────────┘             └───┘       └────┘
-                Face réducteur         ↑ 5
+                    Face moteur                Axe 5
+    ┌──────────────────┐   ┆   ┌──────────┐    ┆    ┌──────┐
+    │//////////////////│   ┆   │//////////│    ┆    │//////│
+    ├───────────┐//////│   ┆   │//////////│    ┆    │//////│
+2 →             │////┌─┘   ┆   └─┐/////┌──┘    ┆    └──┐///│
+    ├───────────┘////│     ┆     │/////│       ┆       │///│
+    └────────────────┘     ┆     └─────┘       ┆       └───┘
+                  Face réducteur             Lamage
 ```
 
 On rabat le second demi-plan de coupe autour de l’axe central. Le trou 5 apparaît ainsi en vraie grandeur dans la coupe. Seule la matière traversée par les deux plans est hachurée.
 
-**Vues circulaires.** Sur la feuille du DR4, la vue de dessous est placée au-dessus de la coupe. Les doubles cercles des trous 4 et 5 indiquent les lamages visibles.
+**Vues circulaires.** Sur la feuille du DR4, la vue de dessous est placée au-dessus de la coupe. Les repères horaires situent les éléments à reporter sur chaque face.
 
 ```text
-    Vue de dessous                     Vue de dessus
-    côté réducteur                     côté moteur
+Dessous (face réducteur)
+                      ───────────────
+                 ╱╱────             ────╲╲ 1
+              ╱╱╱╱        ·······        ╲··╲
+           ╱╱╱╱     ······       ··      ·· ╲╲╲╲
+         ╱╱╱    ····             ·      ··     ╲╲╲
+        ╱╱       ··              ·     ·         ╲╲
+      ╱╱          ··            ·    ··     ···    ╲╲
+     ╱╱  ╱╱╱────╲╲ ··  ··········   ··    ··· ··    ╲╲
+    ╱╱  │╱ ╱╱──╲╲╲╲  ···           ··   ···     ··   ╲╲
+   ││   │  │ 4  │  │     ╱──────── ·   ··        ··   ╲│
+   │    ╲  ╲╲  ╱│ ││  ╱╱╱╱╱──────╲╲╲╲   ··        ·    │
+  ││    ╲╲╲ ──╱╱ ╱╱  ╱╱╱╱╱╱     ╲╲╲╲╲╲   ··       ··   ││
+  │       ╲────╱╱╱  │╱╱╱           ╲╲╲╲   ··       ·    │
+  │                 │ │             │ │    ·       ·    │
+2 ················  ││       +       ││    ·····   ·    │
+  │                 │ │             │ │         ····    │
+  │           ···   ╲╲╲╲           ╱╱╱│  ╱╱╱────╲       │
+  ││    ······· ··   ╲╲╲╲╲╲     ╱╱╱╱╱╱  ╱╱ ╱╱── ╲╲╲    ││
+   │    ·        ··   ╲╲╲╲──────╱╱╱╱╱  ││ │╱  ╲╲  ╲    │
+   │╲   ··        ···    ────────╱ ·   │  ╲  5 │  │   ││
+    ╲╲   ··         ····           ··   ╲╲╲╲──╱╱ ╱│  ╱╱
+     ╲╲    ··          ··········   ··   ╲╲────╱╱╱  ╱╱
+      ╲╲    ···                 ·    ··            ╱╱
+        ╲╲    ···               ··     ·         ╱╱
+         ╲╲╲    ····             ·      ··     ╱╱╱
+           ╲╲╲╲     ······       ·       ·· ╱╱╱╱
+              ╲╲╲╲        ·······        ╱··╱
+                 ╲╲────             ────╱╱ 3
+                      ───────────────
 
-          1                                  3
-  4 ◎    ╱                                  ╱   ○ 5
-2 ────  ◎                            2 ────  ◎
-         ╲    ◎ 5                       4 ○ ╲
-          3                                  1
+Dessus (face moteur)
+                      ───────────────
+                 ╱╱────             ────╲╲ 3
+              ╱╱╱╱        ───────        ╲··╲
+           ╱╱╱╱     ╱─────       │       ·· ╲╲╲╲
+         ╱╱╱    ╱╱╱╱             │      ··     ╲╲╲
+        ╱╱    ╱╱╱               ││     ·         ╲╲
+      ╱╱    ╱╱╱                 │    ··            ╲╲
+     ╱╱    ╱╱          ╱╱───────│   ··              ╲╲
+    ╱╱   ╱╱         ╱╱╱╱           ··     ╱╱╱──╲     ╲╲
+   ││   ╱╱        ╱╱╱              ·      │  5 │      ╲│
+   │    ─        ╱╱       ╱──────         ╲╲  ╱│       │
+  ││    ─────── │╱     ╱╱╱╱     ╲╲╲╲       ╲──╱        ││
+  │           ───     ╱╱           ╲╲                   │
+  │                   │             │           ────    │
+2 ················   │       +       │     ─────   │    │
+  │                   │             │      │       │    │
+  │                   ╲╲           ╱╱     ││       │    │
+  ││        ╱──╲       ╲╲╲╲     ╱╱╱╱     ╱│       ││   ││
+   │       │╱  ╲╲         ──────╱       ╱╱        │    │
+   │╲      ╲ 4  │                  ·   ╲╲        ╱╱   ││
+    ╲╲     ╲──╱╱╱    ╱╲╲           ··   ╲╲╲     ╱╱   ╱╱
+     ╲╲            ╱╱  ╲────────│   ··    ╲╲╲ ╱╱    ╱╱
+      ╲╲          ╱╱            │    ··     ╲╲╱    ╱╱
+        ╲╲       ╱╱              │     ·         ╱╱
+         ╲╲╲    ╱╱╲╲             │      ··     ╱╱╱
+           ╲╲╲╲     ╲─────       ││      ·· ╱╱╱╱
+              ╲╲╲╲        ───────        ╱··╱
+                 ╲╲────             ────╱╱ 1
+                      ───────────────
 ```
+
+| À reporter sur le contour circulaire | Dessous, face réducteur | Dessus, face moteur |
+| --- | --- | --- |
+| Directions des avant-trous 1, 2 et 3 | 1 h, 9 h, 5 h | 5 h, 9 h, 1 h |
+| Centres des passages 4 et 5 | 10 h et 4 h. Deux cercles par passage pour le trou et le lamage. | 8 h et 2 h. Un cercle par passage. |
+| Alésage étagé | Deux cercles concentriques | Un cercle visible |
+| Poches en secteurs de couronne | En haut, à droite et en bas à gauche. Contours en traits interrompus. | En haut à gauche, à droite et en bas. Contours en traits continus. |
 
 - **Repères 1 à 3.** Les trois avant-trous rayonnent à 120° dans l’épaisseur de la bague. Leur entrée est sur le chant. Ils reçoivent les vis Ø1,6 × 6 qui traversent d’abord les passages du corps. Les contours cachés des avant-trous sont en traits interrompus.
 - **Repères 4 et 5.** Les deux axes sont diamétralement opposés à l’entraxe de 14 mm du moteur. Les vis M2,5 × 4 passent librement à travers la bague. Le lamage côté réducteur contient toute la tête. Une fraisure conviendrait avec une tête conique adaptée.
@@ -429,7 +511,7 @@ Orange   En haut à droite, vers 1 h     À droite, 3 h
 Rouge    En bas à droite, vers 5 h      En bas à gauche, 7 h
 ```
 
-Il faut colorier les faces en regard des flasques dans ces zones, les flancs des ponts et les fonds des petites encoches. En A-A, le logement de gauche est jaune et l’encoche de droite orange. Sur la vue de face du DR5, les trois ouvertures visibles sont, de gauche à droite, rouge, orange et orange. Les deux dernières relèvent donc du même tiroir.
+Il faut colorier les faces en regard des flasques dans ces zones, les flancs des ponts et les fonds des petites encoches. En A-A, le logement de gauche est jaune. La petite paroi visible au milieu de la fenêtre et l’encoche de droite sont orange. Sur la vue de face du DR5, les trois ouvertures visibles sont, de gauche à droite, rouge, orange et orange. Les deux dernières relèvent donc du même tiroir.
 
 **Trois couleurs suffisent** pour les six évidements latéraux. Les sections hachurées des ponts, les faces externes, la denture et les alésages d’axes restent en dehors du coloriage.
 
@@ -446,26 +528,53 @@ Il faut colorier les faces en regard des flasques dans ces zones, les flancs des
 
 #### Solution
 
-On prend le tiroir du groupe jaune. Dans le croquis, T représente le tiroir, F les flasques et N le noyau central. La hauteur et la largeur concernent l’enveloppe de la partie à usiner. La course concerne le déplacement de cette partie.
+On prend le tiroir du groupe jaune. Les flasques et le noyau occupent les mêmes positions en A-A et B-B quand on passe du moule fermé au moule ouvert. La hauteur et la largeur concernent l’enveloppe de la partie à usiner. La course concerne le déplacement de cette partie.
 
 ```text
-          Moule fermé                     Moule ouvert
+A–A fermé
+                      PP│PP
+                      PP│PP
+         TTTTTTTFFFFFFFFNFFFFFFFFFFF
+         TTTTTTTTTTTTTTTN
+         TTTTTTTFFFFFFFFNFFFFFFFFFFF
 
-A-A    TTTTFFFFFFFFFN            TTTT         FFFFFFFFFN  ↑
-       TTTTTTTTTTTTTN            TTTTTTTTTTTTT         N  H
-       TTTTFFFFFFFFFN            TTTT         FFFFFFFFFN  ↓
+A–A ouvert
+                      PP│PP
+                      PP│PP
+ TTTTTTT        FFFFFFFFNFFFFFFFFFFF    ↑
+ TTTTTTTTTTTTTTT        N               H
+ TTTTTTT        FFFFFFFFNFFFFFFFFFFF    ↓
 
-B-B    ┌────────────╮            ┌────────────╮           ↑
-       │            │            │            │           │
-       │     ┌──────╯            │     ┌──────╯           │
-       │     └─────╮             │     └─────╮            L
-       │          ╭╯NN           │          ╭╯         NN │
-       │          ╰╮NN           │          ╰╮         NN │
-       └───────────╯             └───────────╯            ↓
-                                              ←── C ──→
+B–B fermé
+         TTTTTTTTTTTTTTT──────╮
+         TTTTTTTTTTTTTTT      ╰─╮
+         TTTTTTTTTT     ╭────╮   ╲
+         TTTTTTTTTTTTTT╭╯ N  ╰╮  │
+         TTTTTTTTTTTTTT│  N   │  │
+         TTTTTTTTTTTTTT╰╮ N  ╭╯  │
+         TTTTTTTTTTTTTTT╰────╯   ╱
+         TTTTTTTTTTTTT        ╭─╯
+                   ╰──────────╯
+
+B–B ouvert
+ TTTTTTTTTTTTTTT   ╭──────────╮         ↑
+ TTTTTTTTTTTTTTT ╭─╯          ╰─╮
+ TTTTTTTTTT     ╱       ╭────╮   ╲
+ TTTTTTTTTTTTTT │      ╭╯ N  ╰╮  │
+ TTTTTTTTTTTTTT │      │  N   │  │      L
+ TTTTTTTTTTTTTT │      ╰╮ N  ╭╯  │
+ TTTTTTTTTTTTTTT╲       ╰────╯   ╱
+ TTTTTTTTTTTTT   ╰─╮          ╭─╯       ↓
+                   ╰──────────╯
+              ╎       ╎
+              ←── C ──→
+
+T tiroir   F flasque   P pignon   N noyau
+B–B montre le contour projeté des flasques.
+Les pointillés repèrent les deux positions du nez.
 ```
 
-1. **Position fermée.** En A-A, réduire l’épaisseur du nez pour passer entre les deux flasques. En B-B, son grand lobe épouse le logement du satellite et se termine par un arc concave contre le noyau. Une seconde saillie forme l’encoche voisine. Le décrochement entre les deux libère le pont de plastique.
+1. **Position fermée.** En A-A, le corps du tiroir couvre la hauteur des deux flasques et son nez aminci passe dans l’espace qui les sépare. En B-B, son grand lobe épouse le logement du satellite et se termine par un arc concave contre le noyau. Une seconde saillie forme l’encoche voisine. Le décrochement entre les deux libère le pont de plastique.
 2. **Position ouverte.** Recopier le profil par translation vers la gauche dans les deux vues. À la limite du dégagement, toute la partie active se trouve hors du volume balayé par la pièce lors de l’éjection.
 3. **Mesures.** À l’échelle 2 du DR6, la longueur réelle est la moitié de la longueur du tracé. Si le document a été redimensionné, la cote témoin de 10,35 mm permet de retrouver le rapport entre longueur réelle et longueur mesurée.
 
@@ -551,27 +660,33 @@ Les deux trous qui portent un même axe doivent être coaxiaux. Entre les flasqu
 
 **Rappel de cours.** L’empreinte délimite les surfaces de la pièce, le noyau réserve une cavité intérieure et une broche forme un trou. Le plan de joint est la surface de séparation des deux parties du moule. Le canal d’alimentation se termine par une section réduite, le seuil, où la pièce peut se séparer de la grappe.
 
-Dans la coupe C-C du DR8, la partie fixe est en haut, la partie mobile en bas. P figure le volume du polymère, N le noyau étagé, B une broche, E un éjecteur et A l’arrache-carotte. Le trait oblique représente la fin du canal d’alimentation.
+Dans la coupe C-C du DR8, la partie fixe est en haut et la partie mobile en bas. Le trait oblique représente l’attaque en tunnel. L’éjecteur de grappe est représenté à côté de l’arrache-carotte.
 
 ```text
-          Empreinte fixe                        Buse
-                B       PNP                       │
-                B      PPNPP                      │ carotte
-Joint ────────PPBPPPPPPNNNPPP ·╭────────canal─────┤
-Tiroir ━━━━━━━━━━━━━━━┫NNNPPP ╱                   A
-              PPBPPPPPPNNNPPP╱                    A
-                B      NNN E
-          Empreinte mobile E
-              Plaque d’éjection
+     Demi-moule fixe                                              Buse
+     Came fixe            f           P│P                          │
+             ╲            f          PP│PP                         │ carotte
+Joint ─────────╲────────PPfPPPPPPPPPPPP│PPPPP      ╭───── canal ───┤
+       ← retrait ╲                  NNN│NNPPP     ╱        G       A
+Tiroir ━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓NNN│NNPPP   ╱          │       A
+       ━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛NNN│NNPPP◄╱   seuil    │
+                       PPPmPPPPPPPPPNNN│NNPPP              │
+                          m         NNN│NNE                ⋮ course morte
+                          m         NNN│NNE                │
+     Demi-moule mobile                    E                │
+     Plaque d’éjection  ══════════════════╧════════════════╧══
+
+f et m broches coaxiales    P pièce    N noyau étagé
+E éjecteur de pièce    G éjecteur de grappe    A arrache-carotte
 ```
 
 - **Broches des satellites.** De part et d’autre du nez du tiroir, chacune s’arrête à la face interne du flasque qu’elle traverse. Les trois paires réalisent les portées Ø1,45 H10 à 120° sur le cercle Ø12,6.
 - **Noyau.** Porté par l’empreinte mobile et centré sur l’axe du pignon, il forme le creux du porte-satellites. Son extrémité étagée se poursuit dans la denture par la broche du trou central. L’empreinte fixe forme l’extérieur du pignon.
 - **Tiroir.** Prolonger le bloc standard de gauche par le nez de la Q5.2. Il ferme le logement latéral jusqu’au noyau et reste libre de coulisser entre les extrémités des broches. Les deux autres tiroirs se répartissent à 120°.
-- **Éjection.** Un ou plusieurs éjecteurs coulissent dans la partie mobile. Leur tête est retenue dans le bloc d’éjection. Au repos, leur extrémité affleure sous une zone pleine du flasque inférieur, à l’écart des broches.
+- **Éjection.** Un ou plusieurs éjecteurs coulissent dans la partie mobile. Leur tête est retenue dans le bloc d’éjection. Au repos, leur extrémité affleure sous une zone pleine du flasque inférieur, à l’écart des broches. Un éjecteur distinct agit sur la grappe avec une course morte au départ.
 - **Alimentation.** De la buse, à droite, la carotte rejoint le canal au plan de joint. Une attaque oblique en tunnel traverse l’acier mobile et débouche sur le flanc de la pièce sous le plan de joint. L’arrache-carotte est en regard de la buse.
 
-**Contrôle de la cinématique.** À la séparation des empreintes, la commande inclinée des unités provoque le recul radial des tiroirs. La pièce reste sur le noyau mobile et l’arrache-carotte entraîne la grappe. Après dégagement complet des tiroirs, la plaque avance et les éjecteurs dégagent la pièce du noyau et des broches mobiles. Le seuil mince de l’attaque en tunnel se cisaille, ce qui assure le **dégrappage automatique**. Les éjecteurs reviennent avant la fermeture suivante.
+**Contrôle de la cinématique.** À la séparation des empreintes, la commande inclinée des unités provoque le recul radial des tiroirs. La pièce reste sur le noyau mobile et l’arrache-carotte entraîne la grappe. Après dégagement complet des tiroirs, la plaque avance et les éjecteurs dégagent la pièce du noyau et des broches mobiles. La grappe est encore maintenue par l’arrache-carotte pendant ce premier déplacement. Le mouvement relatif cisaille le seuil mince et assure le **dégrappage automatique**. L’éjecteur de grappe prend ensuite appui et libère la grappe. Les éjecteurs reviennent avant la fermeture suivante.
 
 > [!PIEGE]
 > Un canal qui rejoint directement la pièce sur toute sa section laisse une grappe solidaire. Sur la coupe, montrer le passage sous le plan de joint et la petite section de rupture au débouché.
@@ -789,20 +904,40 @@ $$
 Sur le DT22, le poste précédent a déjà relevé les deux pattes. Au dernier poste, les deux grands plis transforment le milieu du flan en U renversé. La coupe du DR9 impose la position de la tôle.
 
 ```text
-     PMH · avant cambrage              PMB · après cambrage
+PMH — avant cambrage
+       ┌─────────────────────────────────┐
+       │                                 │
+       │           ╭─────────╮           │
+       │        ╭──╯         ╰──╮        │
+       │       ╭╯               ╰╮       │
+       │       │                 │       │
+       │       │                 │       │
+       │       │                 │       │
+    ║  ╰───────╯    ╔═══════╗    ╰───────╯  ║
+    ╚═══════════════╝       ╚═══════════════╝
+                   ╭─────────╮
+                 ╭─╯         ╰─╮
+                 │             │
+                 │             │
+                 │             │
+                 └─────────────┘
 
-      ┌─────────────────────┐
-      │       ╭─────╮       │
-      │   ╭───╯     ╰───╮   │            ┌─────────────────────┐
-      │   │             │   │            │       ╭─────╮       │
-   ║  ╰───╯             ╰───╯  ║         │   ╭───╯     ╰───╮   │
-   ╚══════════╱═════╲══════════╝         │   │╔══╱═════╲══╗│   │
-            ╭─────────╮                  ╰───╯║╭─────────╮║╰───╯
-            │         │                   ════╝│         │╚════
-            │         │                        │         │
+PMB — après cambrage
+       ┌─────────────────────────────────┐
+       │                                 │
+       │           ╭─────────╮           │
+       │        ╭──╯         ╰──╮        │
+       │       ╭╯   ╔═══════╗   ╰╮       │
+       │       │  ╔═╝       ╚═╗  │       │
+       │       │╔═╝╭─────────╮╚═╗│       │
+       │       │║╭─╯         ╰─╮║│       │
+       ╰───────╯║│             │║╰───────╯
+                ║│             │║
+          ══════╝│             │╚══════
+                 └─────────────┘
 ```
 
-La ligne double représente la tôle. On désigne ici les outils par leur géométrie. Le bloc mâle du bas est le **poinçon intérieur**. L’outil haut est la **matrice en creux** dont les deux joues mobiles descendent à l’extérieur du bloc.
+La ligne double représente la tôle. Le **poinçon de cambrage** est l’outil mobile du haut, de profil femelle. Ses deux joues descendent de part et d’autre de la **matrice d’appui fixe**, de profil mâle. Cette désignation suit la fonction des outils dans le poste de cambrage du DT22.
 
 **Construction au point mort bas.** La largeur intérieure du U est de 27 mm. On trace le bloc inférieur à cette largeur, avec deux arrondis supérieurs de rayon 3 mm. Le profil extérieur de la bride se situe à une épaisseur de tôle de ce profil intérieur. Le rayon extérieur s’en déduit.
 
@@ -814,7 +949,7 @@ $$
 R_{\mathrm{ext}}=(3+0{,}8)\ \text{mm}
 $$
 
-Le creux de l’outil supérieur épouse donc les arrondis de **3,8 mm**. L’espacement nominal des flancs de ce creux vaut
+Le creux du poinçon épouse donc les arrondis de **3,8 mm**. L’espacement nominal des flancs de ce creux vaut
 
 $$
 b_{\mathrm{creux}}=b_{\mathrm{int}}+2e.
@@ -824,7 +959,7 @@ $$
 b_{\mathrm{creux}}=28{,}6\ \text{mm}
 $$
 
-On réserve un dégagement au-dessus de l’embouti central. Les joues s’arrêtent avant les pattes extérieures horizontales afin de conserver les petits plis déjà formés.
+On réserve un dégagement au-dessus de l’embouti central. Les joues s’arrêtent au-dessus des deux petits plis déjà formés. Les pattes extérieures restent libres et horizontales.
 
 **Retour au point mort haut.** Le bloc inférieur reste en place. La zone médiane du flan est posée dessus et les deux extrémités sont relevées. On remonte verticalement le même profil supérieur. Ses joues arrondies se placent au-dessus des parties encore à plat, à l’intérieur des deux pattes relevées. Pendant la descente, elles rabattent les montants le long du bloc inférieur.
 

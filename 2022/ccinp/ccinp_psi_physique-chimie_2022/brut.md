@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique-Chimie de la filière PSI (PSI2PC, session 2022), durée 4 h, calculatrices interdites. Le sujet comporte **six parties indépendantes** et **42 questions**, avec des données en fin d'énoncé (potentiels standard à 298 K, pouvoirs calorifiques du méthane et du fuel, $\mu_0$, $1\ \mathrm{ha} = 10^4\ \mathrm{m^2}$) :
@@ -14,8 +16,6 @@
 - **Partie IV — Séparateur à courants de Foucault** (Q23–Q27) : induction électromagnétique, force de Laplace moyenne, tri des déchets conducteurs/inertes/aimantables ;
 - **Partie V — Turbine à gaz** (Q28–Q31) : comparaison des émissions de CO₂ méthane/fuel, cycle de Hirn de l'eau sur le diagramme $\log P$–$h$, rendement, débit massique ;
 - **Partie VI — Machine synchrone** (Q32–Q42) : théorème d'Ampère dans le circuit magnétique, champ tournant diphasé, énergie magnétique de l'entrefer, couple électromagnétique et condition de synchronisme.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR fiable des figures (diagrammes E–pH des figures 1 et 2, courbe $J(E)$ de la figure 3, schémas des figures 4 à 6, diagramme $\log P$–$h$ de l'eau). Lorsqu'une valeur ne figure pas dans le texte, la méthode est donnée et la réponse déductible du texte ou des données est indiquée ; les limites sont signalées dans la revue.
 
 ## Partie I — Traitement des effluents et récupération de métaux précieux
 
@@ -32,29 +32,44 @@ Nombres d'oxydation du chrome (O à −II, H à +I) :
 - $\mathrm{Cr^{2+}}$ : $+\mathrm{II}$ ;
 - $\mathrm{Cr(s)}$ : $0$.
 
-Les deux espèces $\mathrm{Cr_2O_7^{2-}}$ et $\mathrm{CrO_4^{2-}}$ ont le même nombre d'oxydation et ne diffèrent que par des protons :
+Le chrome garde le même nombre d'oxydation lors de la transformation du dichromate en chromate. En équilibrant avec l'eau, on obtient
 
 $$\mathrm{Cr_2O_7^{2-} + H_2O = 2\,CrO_4^{2-} + 2\,H^+}$$
 
-C'est un **couple acido-basique** : l'**acide** est $\mathrm{Cr_2O_7^{2-}}$ (donneur de $2\ \mathrm{H^+}$), la **base** est $\mathrm{CrO_4^{2-}}$.
+Le dichromate est la **forme acide** de ce système. Sa réaction avec l'eau libère deux protons sans échange d'électrons. Le chromate est la **forme basique** favorisée quand le pH augmente.
 
 Allure du diagramme E–pH (tracé pour $C = 10^{-1}\ \mathrm{mol\cdot L^{-1}}$, frontière verticale entre dichromate et chromate à pH = 6,7) :
 
 ```text
- E (V)
-  1,5 ┤ Cr2O7²⁻ │ CrO4²⁻
-      │ pH<6,7  │ pH>6,7
-    0 ┤ Cr3+    │ Cr(OH)3(s)
-      │ Cr2+    │
- -1,5 ┤ Cr(s) : E très bas, tous pH
-      └─────────┴──────────────  pH
-        2   4  6,7   8   10   12
+ E (V/ESH)
+  1,5 │       Cr₂O₇²⁻           │           CrO₄²⁻
+      │╲                        │
+      │   ╲                     │
+  1,0 │       ╲                 │
+      │           ╲             │
+  0,8 │               ●         │
+      │               │    ╲    │
+  0,5 │               │         ●
+      │    Cr³⁺       │               ╲
+      │               │                     ╲
+    0 │               │                           ╲
+      │               │                                  ╲
+ −0,2 │               │      Cr(OH)₃(s)                        ╲
+ −0,4 │───────────────●
+      │                   ╲
+      │     Cr²⁺            ╲
+ −0,9 │───────────────────────────●
+      │                                  ╲
+      │             Cr(s)                       ╲
+      │                                                ╲     ╲
+ −1,5 └───────────────┬─────────┬────────────┬───────────────┬─→ pH
+      0               4        6,7          10              14
 ```
 
 - $\mathrm{Cr_2O_7^{2-}}$ : pH < 6,7 et E élevé (haut, à gauche) ;
 - $\mathrm{CrO_4^{2-}}$ : pH > 6,7 et E élevé (haut, à droite) ;
-- $\mathrm{Cr^{3+}}$ : pH acide, E intermédiaire ; $\mathrm{Cr^{2+}}$ : pH acide, E très bas ;
-- $\mathrm{Cr(OH)_3(s)}$ : pH intermédiaire (frontière avec $\mathrm{Cr^{3+}}$ vers pH ≈ 4,3), E intermédiaire ;
+- $\mathrm{Cr^{3+}}$ : pH acide, E intermédiaire ; $\mathrm{Cr^{2+}}$ : entre le métal et le chrome(III), jusqu’à pH voisin de 7 ;
+- $\mathrm{Cr(OH)_3(s)}$ : pH supérieur à 4 (frontière avec $\mathrm{Cr^{3+}}$ vers pH ≈ 4), E intermédiaire ;
 - $\mathrm{Cr(s)}$ : E très bas, quel que soit le pH.
 
 ### Q2
@@ -62,13 +77,13 @@ Allure du diagramme E–pH (tracé pour $C = 10^{-1}\ \mathrm{mol\cdot L^{-1}}$,
 
 La frontière $\mathrm{Cr^{3+}/Cr(OH)_3(s)}$ se lit sur la figure 1 pour $C = 10^{-1}\ \mathrm{mol\cdot L^{-1}}$ :
 
-$$\boxed{\mathrm{pH_{deb}} \approx 4{,}3}$$
+$$\boxed{\mathrm{pH}_{\text{début}} \approx 4{,}0}$$
 
-À la frontière, $K_s = [\mathrm{Cr^{3+}}][\mathrm{OH^-}]^3$ avec $[\mathrm{Cr^{3+}}] = 10^{-1}\ \mathrm{mol\cdot L^{-1}}$ et $[\mathrm{OH^-}] = 10^{-(14 - 4{,}3)} = 10^{-9{,}7}\ \mathrm{mol\cdot L^{-1}}$ :
+Au seuil de précipitation, $[\mathrm{Cr^{3+}}] \simeq 10^{-1}\ \mathrm{mol\cdot L^{-1}}$ et $[\mathrm{OH^-}] \simeq 10^{4-14}\ \mathrm{mol\cdot L^{-1}}$. En rapportant les concentrations à $1\ \mathrm{mol\cdot L^{-1}}$, on obtient
 
-$$K_s = 10^{-1} \times \left(10^{-9{,}7}\right)^3 \approx 8 \times 10^{-31}$$
+$$K_s = [\mathrm{Cr^{3+}}][\mathrm{OH^-}]^3 \simeq 10^{-1}\times(10^{-10})^3$$
 
-$$\boxed{K_s \approx 10^{-30}\ \text{(soit } \mathrm{p}K_s \approx 30\text{)}}$$
+$$\boxed{K_s \simeq 10^{-31}\quad (\mathrm{p}K_s \simeq 31)}$$
 
 ### Q3
 #### Solution
@@ -77,7 +92,11 @@ Sur la frontière verticale qui sépare les deux espèces dissoutes (pH = 6,7), 
 
 $$K_1 = \frac{[\mathrm{CrO_4^{2-}}]^2\,[\mathrm{H^+}]^2}{[\mathrm{Cr_2O_7^{2-}}]} = C\,[\mathrm{H^+}]^2$$
 
-$$\mathrm{p}K_1 = -\log\left(C\,[\mathrm{H^+}]^2\right) = 2\,\mathrm{pH_{frontiere}} - \log C = 2 \times 6{,}7 + 1$$
+$$\begin{aligned}
+\mathrm{p}K_1 &= -\log\left(C\,[\mathrm{H^+}]^2\right) \\
+&= 2\,\mathrm{pH}_{\text{frontière}} - \log C \\
+&= 2 \times 6{,}7 + 1
+\end{aligned}$$
 
 $$\boxed{\mathrm{p}K_1 \approx 14{,}4}$$
 
@@ -107,7 +126,15 @@ $$\boxed{K_2 \approx 10^{118}}$$
 ### Q5
 #### Solution
 
-En milieu fortement basique (pH ≈ 12), la figure 2 donne pour le couple $\mathrm{ClO^-/Cl^-}$ un potentiel d'environ $+1{,}0\ \mathrm{V}$ (ligne horizontale), très supérieur à $E^\circ(\mathrm{CNO^-/CN^-}) = -0{,}13\ \mathrm{V}$. Sur les diagrammes E–pH, le domaine de prédominance de $\mathrm{ClO^-}$ (au-dessus de $\mathrm{Cl^-}$) domine largement, en potentiel, le couple $\mathrm{CNO^-/CN^-}$ : $\mathrm{ClO^-}$ est un oxydant fort vis-à-vis de $\mathrm{CN^-}$ (écart de potentiels ≈ 1,1 V). La réaction
+À pH 12, la frontière oblique $\mathrm{ClO^-/Cl^-}$ de la figure 2 se situe vers $+1{,}0\ \mathrm{V}$. Pour comparer les deux couples **au même pH**, on écrit
+
+$$\mathrm{CNO^- + 2\,H^+ + 2\,e^- = CN^- + H_2O}$$
+
+À concentrations égales en cyanate et en cyanure, la loi de Nernst à 298 K donne, en volts,
+
+$$E_{\mathrm{CNO^-/CN^-}} = -0{,}13 - 0{,}059\,\mathrm{pH} \simeq -0{,}84.$$
+
+Les domaines de $\mathrm{CN^-}$ (au-dessous de cette frontière) et de $\mathrm{ClO^-}$ (au-dessus de la sienne) sont disjoints, avec un écart d'environ $1{,}8\ \mathrm{V}$. La réaction
 
 $$\mathrm{CN^- + ClO^- = CNO^- + Cl^-}$$
 
@@ -116,7 +143,7 @@ est donc fortement déplacée vers la droite : elle est **quasi totale**.
 ### Q6
 #### Solution
 
-Sur la figure 2, le domaine du dichlore $\mathrm{Cl_2}$ n'existe qu'en milieu acide (pH < 7,5, frontière de disparition de $\mathrm{Cl_2}$). Acidifier fortement une eau de javel (solution équimolaire en $\mathrm{ClO^-}$ et $\mathrm{Cl^-}$) provoque la comproportionation en dichlore, gaz très toxique :
+Le petit domaine de $\mathrm{Cl_2}$ de la figure 2 s'arrête vers pH 2. La verticale à pH 7,5 sépare $\mathrm{HClO}$ et $\mathrm{ClO^-}$. En milieu très acide, les ions hypochlorite et chlorure de l'eau de Javel réagissent en formant du dichlore, gaz très toxique.
 
 $$\boxed{\mathrm{ClO^- + Cl^- + 2\,H^+ = Cl_2 + H_2O}}$$
 
@@ -128,16 +155,19 @@ C'est pourquoi il est déconseillé d'utiliser l'eau de javel en milieu trop aci
 Montage à trois électrodes dans le même bain (solution d'ions aurocyanure) : le générateur réglable $e$ débite dans la boucle E.T.–C.E. avec le milliampèremètre en série ; le millivoltmètre est branché entre E.T. et l'électrode de référence (aucun courant ne doit la traverser) :
 
 ```text
-        ┌────────── mA ──────────┐
-        │                        │
-       (+)                      C.E.  (métal inerte)
-     générateur e                 │
-       (−)                       │
-        │                        │
-       E.T.  (Pt recouvert d'Au)  │
-        │                        │
-        └─────── mV ────── E.réf.┘
+                  générateur réglable e
+          ┌──←── mA ─── (+)   (−) ───←──────┐
+          │                                 │
+          │                ┌── (−) mV (+)───┤
+          │                │                │
+       │  │                │                │  │
+       │ C.E.           E.réf.            E.T. │
+       │  └················→················┘  │
+       │               solution                │
+       └───────────────────────────────────────┘
 ```
+
+Les flèches donnent le sens du courant en mode cathodique (Q10). Les pointillés figurent le trajet du courant dans la solution. La référence est reliée uniquement à la borne négative du millivoltmètre.
 
 ### Q8
 #### Solution
@@ -163,16 +193,18 @@ Cohérent avec la figure 3, où $J < 0$ pour $E < -0{,}6\ \mathrm{V}$.
 ### Q11
 #### Solution
 
-Sur la figure 3, la densité de courant est quasi nulle au voisinage de $E^\circ = -0{,}6\ \mathrm{V}$ et ne devient significative que pour $E < -0{,}6\ \mathrm{V}$ : il faut une surtension pour déposer l'or, le couple $\mathrm{Au(CN)_2^-/Au(s)}$ est donc un couple **lent** (faible densité de courant d'échange).
+Sur la figure 3, le courant cathodique apparaît dès que le potentiel passe au-dessous du potentiel d'équilibre lu vers $-0{,}6\ \mathrm{V}$. L'absence de plage à courant nul discernable caractérise un système **rapide à l'échelle du tracé**.
 
-**Non**, il n'est pas préférable de fortement baisser le potentiel en dessous de −0,6 V : au-delà d'une certaine surtension, c'est la **réduction de l'eau** qui intervient ($2\,\mathrm{H_2O} + 2\,e^- = \mathrm{H_2} + 2\,\mathrm{OH^-}$), avec dégagement de dihydrogène et chute du rendement faradique. On se contente d'une surtension modérée.
+**Du seul point de vue cinétique, oui.** Quand le potentiel diminue, $|J|$ augmente sans palier visible sur la courbe. Le dépôt d'or s'accélère. À potentiel trop négatif, la réduction concurrente de l'eau peut toutefois dégager du dihydrogène et abaisser le rendement faradique du dépôt.
+
+$$\mathrm{2\,H_2O + 2\,e^- = H_2 + 2\,OH^-}$$
 
 ### Q12
 #### Solution
 
-Lecture de la figure 3 à $E = -1{,}4\ \mathrm{V}$ : $J \approx -10\ \mathrm{mA\cdot cm^{-2}}$, soit
+À $E = -1{,}4\ \mathrm{V}$, la figure 3 donne $J \approx -7{,}5\ \mathrm{mA\cdot cm^{-2}}$. Comme $1\ \mathrm{mA\cdot cm^{-2}} = 10\ \mathrm{A\cdot m^{-2}}$, on a
 
-$$\boxed{|J| = 10 \times 10^{-3}\ \mathrm{A} / 10^{-4}\ \mathrm{m^2} = 100\ \mathrm{A\cdot m^{-2}}}$$
+$$\boxed{J \approx -75\ \mathrm{A\cdot m^{-2}}}$$
 
 Rendement faradique de 100 % : un électron par atome d'or, donc $n(\mathrm{Au}) = Q/F = |J|\,S\,\Delta t / F$, d'où :
 
@@ -181,11 +213,13 @@ $$\boxed{m(\mathrm{Au(s)}) = \frac{|J|\,S\,\Delta t\,M(\mathrm{Au})}{F} = -\frac
 ### Q13
 #### Solution
 
-L'énergie électrique consommée vaut $W = U\,I\,\Delta t = U\,|J|\,S\,\Delta t$ ($U$ = tension appliquée). Pour une masse $m$ d'or fixée, la charge $Q = F\,m/M(\mathrm{Au})$ est fixée, et comme $m = |J|\,S\,\Delta t\,M(\mathrm{Au})/F$ :
+L'énergie électrique consommée vaut $W = U\,|I|\,\Delta t = U\,|J|\,S\,\Delta t$ ($U$ est la tension positive aux bornes de la cellule). Pour une masse $m$ d'or fixée, la charge $Q = F\,m/M(\mathrm{Au})$ est fixée d'après Q12. Ainsi,
 
 $$W = U\,Q = \frac{U\,F\,m}{M(\mathrm{Au})}$$
 
-**L'énergie totale ne dépend pas de $S$** : augmenter la surface $S$ ne fait que diminuer la durée $\Delta t = mF/(|J|\,S\,M(\mathrm{Au}))$ (et augmenter la puissance $P = U|J|S$). Le coût énergétique par masse d'or récupérée ne dépend, à potentiel fixé, que de la tension appliquée $U$.
+**À tension de cellule et rendement fixés**, l'énergie est indépendante de $S$. Pour une même densité de courant, augmenter la surface réduit la durée d'électrolyse.
+
+**À masse et durée imposées**, le courant total est fixé. Augmenter $S$ réduit alors $|J|=|I|/S$. D'après la figure 3, la cathode peut fonctionner à un potentiel moins négatif. À potentiel d'anode et chute ohmique inchangés, la tension nécessaire diminue, donc aussi le coût énergétique.
 
 ## Partie II — Décantation dans le traitement des eaux
 
@@ -224,7 +258,9 @@ Unité de $j$ : des particules par mètre carré et par seconde, soit $\mathrm{m
 
 $$\vec{j_D} = -D\,\frac{dn}{dz}\,\vec{e_z}$$
 
-Unités : $D$ en $\mathrm{m^2\cdot s^{-1}}$, $n$ en $\mathrm{m^{-3}}$, $j_D$ en $\mathrm{m^{-2}\cdot s^{-1}}$.
+Les unités sont $\mathrm{m^2\cdot s^{-1}}$ pour $D$ et $\mathrm{m^{-3}}$ pour $n$. Le gradient s'exprime en $\mathrm{m^{-4}}$.
+
+La densité de courant $j_D$ s'exprime en $\mathrm{m^{-2}\cdot s^{-1}}$.
 
 La sédimentation concentre les particules vers le fond ($z = d_b$) : il existe un gradient de concentration, d'où un courant de diffusion des zones concentrées (fond) vers les zones diluées (surface). Ce courant est donc **ascendant** (selon $-\vec{e_z}$, puisque $dn/dz > 0$ entraîne $j_D < 0$).
 
@@ -239,7 +275,21 @@ $$\frac{dn}{n} = \frac{v_l}{D}\,dz$$
 
 $$\boxed{n(z) = n_0 \exp\left(\frac{v_l\,z}{D}\right)}$$
 
-Graphe : exponentielle croissante de $n_0$ (en $z = 0$) jusqu'à $n(d_b) = n_0 e^{v_l d_b/D}$ (en $z = d_b$).
+Le profil est croissant et convexe, de $n_0$ à $n(d_b)=n_0 e^{v_l d_b/D}$. Sa pente initiale vaut $n_0v_l/D$.
+
+```text
+ n(z)
+   ↑
+   │                         ● n(d_b)
+   │                        ╱┊
+   │                       ╱ ┊
+   │                     ╱   ┊
+   │                  ╱      ┊
+   │             _.-´        ┊
+n₀ ●__..--''´                ┊
+   └─────────────────────────┴──→ z
+   0                        d_b
+```
 
 ### Q18
 #### Solution
@@ -262,13 +312,13 @@ $$\boxed{\tau_D = \frac{d_b^2}{D}} \quad \text{(temps de diffusion sur la hauteu
 ### Q20
 #### Solution
 
-Avec $x = \tau_S/\tau_D = v_l d_b/D$, l'expression de Q18 se réécrit :
+Avec $x = \tau_D/\tau_S = v_l d_b/D$, l'expression de Q18 se réécrit :
 
-$$\boxed{n_0 = N_0\,\frac{\tau_S/\tau_D}{e^{\tau_S/\tau_D} - 1}}$$
+$$\boxed{n_0 = N_0\,\frac{\tau_D/\tau_S}{e^{\tau_D/\tau_S} - 1}}$$
 
 La clarification statique est efficace lorsque $n_0 \ll N_0$, c'est-à-dire lorsque $x \gg 1$ ($x/(e^x - 1) \sim x e^{-x}$) :
 
-$$\boxed{\text{condition : } \tau_S \gg \tau_D}$$
+$$\boxed{\text{condition : } \tau_S \ll \tau_D}$$
 
 (la sédimentation doit être beaucoup plus rapide que la diffusion sur la hauteur du bassin).
 
@@ -281,16 +331,18 @@ $$\boxed{\tau_T = \frac{L_b}{u}}$$
 
 La clarification dynamique est efficace si les particules ont le temps de tomber au fond ($\tau_S = d_b/v_l$) avant que l'eau n'atteigne la sortie ($\tau_T$) :
 
-$$\boxed{\text{condition : } \tau_S \leq \tau_T}$$
+$$\boxed{\text{condition : } \tau_S < \tau_T}$$
 
-$$\text{i.e.}\quad \frac{d_b}{v_l} \leq \frac{L_b}{u}$$
+$$\frac{d_b}{v_l}<\frac{L_b}{u}$$
+
+En cas d'égalité, une particule entrée en surface atteint le fond juste à la sortie du bassin.
 
 ## Partie III — Ferme solaire
 
 ### Q22
 #### Solution
 
-L'onde lumineuse est une onde électromagnétique plane progressive ; dans le vide (air), la valeur moyenne du vecteur de Poynting vaut $\langle \Pi \rangle = \dfrac{E_0^2}{2\mu_0 c}$ (avec $\mu_0 c \approx 377\ \Omega$) :
+On modélise le rayonnement par une onde plane progressive sinusoïdale en incidence normale. Dans l'air assimilé au vide, la norme du vecteur de Poynting moyen vaut $\langle \Pi \rangle = \dfrac{E_0^2}{2\mu_0 c}$ (avec $\mu_0 c \approx 377\ \Omega$) :
 
 $$\langle \Pi \rangle = \frac{600^2}{2 \times 4\pi\times10^{-7} \times 3\times10^8} \approx 477\ \mathrm{W\cdot m^{-2}}$$
 
@@ -310,17 +362,19 @@ Nombre de foyers (5 000 kWh par foyer et par an) :
 
 $$\boxed{N = \frac{E_{elec}}{5\,000\ \mathrm{kWh}} \approx 6{,}9\times10^3 \ \text{foyers} \ \approx 7\,000\ \text{foyers}}$$
 
+Ce résultat est un **bilan annuel**. Une alimentation continue sans autre apport demanderait de stocker l'énergie produite en excès pour les périodes sans soleil.
+
 ## Partie IV — Séparateur à courants de Foucault
 
 ### Q23
 #### Solution
 
-On observe des phénomènes d'induction électromagnétique dans deux cadres : (i) un **champ magnétique variable au cours du temps** (régime variable, ARQS — effet « transformateur ») ; (ii) un **circuit en mouvement (translation ou déformation) dans un champ magnétique statique non uniforme** (effet « moteur »). Ici, la particule se déplace à la vitesse $V(t)$ dans un champ $\vec{B}(x,t)$ non uniforme : le flux magnétique à travers un circuit lié à la particule varie, d'où le champ électrique induit.
+D'après la loi de Faraday, une variation du flux magnétique à travers un circuit induit une force électromotrice $\mathcal{E}=-d\Phi/dt$. Elle peut provenir d'un **champ variable dans le temps** à circuit fixe ou du **mouvement ou de la déformation du circuit** dans un champ permanent. Par exemple, une rotation peut faire varier le flux même en champ uniforme. Ici, la particule se déplace dans un champ qui varie aussi avec le temps.
 
 ### Q24
 #### Solution
 
-Loi d'Ohm locale $\vec{j} = \gamma \vec{E}$ ; la force de Laplace volumique $\vec{j} \wedge \vec{B}$ s'intègre sur le volume $\tau$ :
+Les dimensions de la particule étant petites devant $1/k$, les champs sont pratiquement uniformes dans son volume. D'après la loi d'Ohm locale $\vec{j}=\gamma\vec{E}$. La force volumique de Laplace $\vec{j}\wedge\vec{B}$ s'intègre donc sur le volume $\tau$ selon
 
 $$\vec{F} = \gamma\,\tau\,\vec{E} \wedge \vec{B}$$
 
@@ -332,14 +386,14 @@ Si $\omega/k \gg V(t)$ :
 
 $$\vec{F} \approx \gamma\,\tau\,B_0^2\,\frac{\omega}{k}\cos^2(\omega t - kx)\,\vec{e_x}$$
 
-Moyenne temporelle ($\langle \cos^2 \rangle = 1/2$) :
+Le long de la trajectoire, la phase varie à la vitesse $\omega-kV(t)\simeq\omega$. En assimilant la durée de traversée à un temps long devant la période, comme le suggère $\omega\gg V_0/a$, on peut remplacer $\cos^2$ par sa moyenne $1/2$.
 
 $$\boxed{\langle \vec{F} \rangle = \frac{\gamma\,\tau\,B_0^2\,\omega}{2k}\,\vec{e_x}}$$
 
 ### Q25
 #### Solution
 
-Travail de la force moyenne pendant la traversée de la zone de longueur $a$ (selon $\vec{e_x}$) :
+Le déplacement est horizontal. Le poids et la réaction normale ne travaillent pas. En négligeant les frottements, l'augmentation d'énergie cinétique est égale au travail de la force moyenne sur la longueur $a$.
 
 $$\Delta E_c = \langle F \rangle\,a = \frac{\gamma\,\tau\,B_0^2\,\omega\,a}{2k}$$
 
@@ -356,133 +410,183 @@ $$\boxed{V_3 = V_0}$$
 ### Q26
 #### Solution
 
-Après le convoyeur, chaque particule décrit une parabole ; la portée augmente avec la vitesse de sortie. Comme $V_1 > V_3 = V_0$, les particules de type 1 (conductrices) sont éjectées **plus loin** que les particules de type 3 :
+En négligeant les frottements de l'air, les particules quittant le tapis horizontalement de la même hauteur ont le même temps de chute. Leur trajectoire est parabolique et la portée est proportionnelle à la vitesse de sortie.
 
-```text
-   convoyeur →  fin du tapis (x = Lb)
-                  │
-   trajectoire    │   parabole "type 1" (V1 > V0)  → bac 1, en aval (à droite, loin)
-   courte (V3=V0)│   parabole "type 3"              → bac 3, sous l'extrémité du tapis
-                  ▼
-```
-
-**Position des bacs** : bac des type 3 juste en dessous de l'extrémité du convoyeur (portée minimale), bac des type 1 décalé vers l'aval (à droite), là où aboutissent les trajectoires les plus rapides.
+Comme $V_1>V_3=V_0$, les deux bacs se placent **en bas à droite** du convoyeur, celui des particules de **type 3 au plus près** de l'extrémité et celui des particules de **type 1 plus loin** vers l'aval.
 
 ### Q27
 #### Solution
 
-Les particules de type 2 (aimantables) acquièrent un moment dipolaire magnétique dans le champ $\vec{B}$ et sont **attirées vers les zones de fort champ magnétique**, c'est-à-dire vers le rotor aimanté : elles sont attirées contre le rotor, y restent accrochées pendant sa rotation, puis tombent au voisinage immédiat du rotor. On les recueille dans un **bac placé sous le rotor**, séparément des bacs des type 1 et 3.
+Les particules aimantables de type 2 sont attirées vers la zone de fort champ, près du rotor aimanté situé **à l'intérieur** du convoyeur. Si l'attraction magnétique domine, elles restent plaquées contre le tapis, suivent son enroulement et se détachent lorsque le champ faiblit sur le brin de retour. On les recueille dans un **bac sous le convoyeur**, en retrait de son extrémité.
 
 ## Partie V — Turbine à gaz
 
 ### Q28
 #### Solution
 
-Combustions complètes (PCI = énergie thermique par mole de carburant) :
+On utilise les pouvoirs calorifiques molaires des deux carburants pour une combustion complète.
 
 $$\mathrm{CH_4 + 2\,O_2 = CO_2 + 2\,H_2O}$$
 
-$$\Delta H = -803\ \mathrm{kJ\cdot mol^{-1}} \ \Rightarrow\ 803\ \mathrm{kJ}\ \text{pour } 1\ \mathrm{mol\ CO_2}$$
+Une mole de méthane libère $803\ \mathrm{kJ}$ et produit une mole de $\mathrm{CO_2}$.
 
 $$\mathrm{C_{16}H_{34} + \frac{49}{2}\,O_2 = 16\,CO_2 + 17\,H_2O}$$
 
-$$\Delta H = -7\,600\ \mathrm{kJ\cdot mol^{-1}} \ \Rightarrow\ \frac{7\,600}{16} = 475\ \mathrm{kJ}\ \text{pour } 1\ \mathrm{mol\ CO_2}$$
+Une mole de fuel libère $7\,600\ \mathrm{kJ}$ et produit $16$ moles de $\mathrm{CO_2}$, soit $7\,600/16=475\ \mathrm{kJ}$ par mole de $\mathrm{CO_2}$.
 
 Pour produire 1 kJ, le méthane rejette $\frac{1}{803}\ \mathrm{mol\ CO_2}$ et le fuel $\frac{16}{7\,600} = \frac{1}{475}\ \mathrm{mol\ CO_2}$. Or $\frac{1}{475} \approx 1{,}7 \times \frac{1}{803}$ : **à énergie produite égale, la combustion du fuel libère environ 1,7 fois plus de CO₂ que celle du méthane**.
 
 ### Q29
 #### Solution
 
-Cycle de Hirn sur le diagramme $\log P$–$h$ : 1→2 isobare à 10 bar (vaporisation puis surchauffe), 2→3 détente adiabatique réversible (isentropique) jusqu'à 1 bar, 3→4 condensation isobare à 1 bar ($x_v$ passe de 1 à 0), 4→1 compression isenthalpique (pompe) jusqu'à 10 bar.
+Cycle de Hirn sur le diagramme $\log P$–$h$ : 1→2 isobare à 10 bar (chauffage, vaporisation puis surchauffe), 2→3 détente adiabatique réversible (isentropique) jusqu'à 1 bar, 3→4 condensation isobare à 1 bar ($x_v$ passe de 1 à 0), 4→1 compression isenthalpique (pompe) jusqu'à 10 bar.
 
-| Point | $T$ (°C) | $P$ (bar) | $h$ (kJ·kg⁻¹) | État |
-|---|---|---|---|---|
-| 1 | ≈ 100 | 10 | ≈ 417 ($h_1 = h_4$) | liquide |
-| 2 | ≈ 370 (lu) | 10 | ≈ 3 200 ($s_2 = s_3$) | vapeur surchauffée |
-| 3 | ≈ 100 (99,6) | 1 | ≈ 2 675 | vapeur saturante ($x_v = 1$) |
-| 4 | ≈ 100 (99,6) | 1 | ≈ 417 | liquide saturé ($x_v = 0$) |
+```text
+ P (bar, échelle logarithmique)
+      ↑
+      │                        ..─────────..
+  100 │                     ╱                ╲
+      │                 ╱                      ╲
+      │              ╱                          │
+      │     1      ╱                            │     2
+   10 │     ●─────┼──────────────→──────────────┼─────●
+      │     │   ╱                              │    ╱
+      │     ↑  ╱                               │  ↙
+      │     │╱                                │ ╱
+    1 │     ●────────────────←────────────────●
+      │    ╱ 4                               │ 3
+      │   ╱                                  │
+      │  ╱                                  ╱
+  0,1 │ ╱                                   │
+      └──────────────────────────────────────────────────→ h (kJ/kg)
+      0    417                             2 675    3 200
+```
 
-Valeurs de vapeur saturante à 1 bar : $h_f \approx 417$ et $h_g \approx 2\,675\ \mathrm{kJ\cdot kg^{-1}}$ ; pompe isenthalpique donc $h_1 = h_4$ ; turbine isentropique donc $s_2 = s_3 = s_g(1\ \mathrm{bar}) \approx 7{,}36\ \mathrm{kJ\cdot kg^{-1}\cdot K^{-1}}$, ce qui donne à 10 bar $T_2 \approx 370\ °C$ et $h_2 \approx 3\,200\ \mathrm{kJ\cdot kg^{-1}}$ (lecture sur le diagramme $\log P$–$h$, document image ; valeurs issues des tables de vapeur d'eau — limite signalée dans la revue).
+Les valeurs de température et d'enthalpie sont approchées.
+
+$$\begin{array}{c|cccc}
+\text{Point} & 1 & 2 & 3 & 4\\ \hline
+T\ ({}^\circ\mathrm{C}) & 100 & 370 & 100 & 100\\
+P\ (\mathrm{bar}) & 10 & 10 & 1 & 1\\
+h\ (\mathrm{kJ\cdot kg^{-1}}) & 417 & 3\,200 & 2\,675 & 417\\
+\text{État} & \text{liquide} & \text{vapeur} & \text{vapeur} & \text{liquide}\\
+ & & \text{surchauffée} & \text{saturante} & \text{saturé}\\
+ & & & x_v=1 & x_v=0
+\end{array}$$
+
+La cloche représente la courbe de saturation. Les points 3 et 4 en sont les intersections avec l'isobare à 1 bar, respectivement du côté vapeur et du côté liquide. La pompe impose $h_1=h_4$.
+
+Pour situer le point 2, on remonte de 3 jusqu'à 10 bar à entropie constante. En interpolant entre les isentropes 7 et 7,5, on estime $s_2=s_3\simeq 7{,}4\ \mathrm{kJ\cdot kg^{-1}\cdot K^{-1}}$.
+
+À 10 bar, on lit alors $h_2\approx 3\,200\ \mathrm{kJ\cdot kg^{-1}}$ et, entre les isothermes à 350 et 400 °C, $T_2\approx 370\,{}^\circ\mathrm{C}$.
 
 ### Q30
 #### Solution
 
-Premier principe en régime permanent (variations d'énergie cinétique et potentielle négligées) :
+En régime permanent, les variations d'énergie cinétique et potentielle sont négligeables. Le premier principe s'écrit $\Delta h=w+q$ pour les échanges **reçus par l'eau du circuit primaire**.
 
-- Turbine adiabatique : travail utile massique fourni par le fluide :
-$$\boxed{w_{iT} = h_2 - h_3 \approx 3\,200 - 2\,675 \approx 5{,}2\times10^2\ \mathrm{kJ\cdot kg^{-1}}}$$
-- Générateur de vapeur (isobare) : transfert thermique massique reçu par le fluide :
-$$\boxed{q_{GV} = h_2 - h_1 \approx 3\,200 - 417 \approx 2{,}8\times10^3\ \mathrm{kJ\cdot kg^{-1}}}$$
-- Condenseur (isobare) : pour le fluide $q_{Cond} = h_4 - h_3 \approx -2\,258\ \mathrm{kJ\cdot kg^{-1}}$ ; le circuit secondaire récupère :
-$$\boxed{|q_{Cond}| = h_3 - h_4 \approx 2{,}3\times10^3\ \mathrm{kJ\cdot kg^{-1}}}$$
-- Rendement :
-$$\boxed{\eta = \frac{w_{iT}}{q_{GV}} = \frac{h_2 - h_3}{h_2 - h_1} \approx \frac{520}{2\,780} \approx 0{,}19\ \text{(19 \%)}}$$
+La turbine est adiabatique. L'eau reçoit un travail $h_3-h_2\simeq -525\ \mathrm{kJ\cdot kg^{-1}}$. En comptant positivement le travail utile **fourni par la turbine**, on obtient
 
-Vérification : $q_{GV} + q_{Cond} = w_{iT}$ ($2\,780 - 2\,258 \approx 522$ ✓).
+$$\boxed{w_{iT}=h_2-h_3\simeq 525\ \mathrm{kJ\cdot kg^{-1}}}$$
+
+Les échangeurs n'échangent aucun travail utile. L'eau du circuit primaire reçoit du générateur de vapeur
+
+$$\boxed{q_{GV}=h_2-h_1\simeq 2\,783\ \mathrm{kJ\cdot kg^{-1}}}$$
+
+Dans le condenseur, elle cède de l'énergie. Le transfert **récupéré par le circuit secondaire**, rapporté à un kilogramme d'eau du primaire, est donc
+
+$$\boxed{q_{Cond}=h_3-h_4\simeq 2\,258\ \mathrm{kJ\cdot kg^{-1}}}$$
+
+Comme $h_1=h_4$, le bilan donne bien $q_{GV}-q_{Cond}=w_{iT}$. Le rendement de l'installation est
+
+$$\boxed{\eta = \frac{w_{iT}}{q_{GV}} = \frac{h_2-h_3}{h_2-h_1}\simeq 0{,}19}$$
 
 ### Q31
 #### Solution
 
 Bilan de puissance : $P_{elec} = D_{m1}\,w_{iT}$ (rendement alternateur 100 %), donc
 
-$$\boxed{D_{m1} = \frac{P_{elec}}{w_{iT}} \approx \frac{250\ \mathrm{kJ\cdot s^{-1}}}{520\ \mathrm{kJ\cdot kg^{-1}}} \approx 0{,}48\ \mathrm{kg\cdot s^{-1}}\ \approx 1{,}7\ \mathrm{t\cdot h^{-1}}}$$
+$$\boxed{D_{m1} = \frac{P_{elec}}{w_{iT}} \approx \frac{250\ \mathrm{kJ\cdot s^{-1}}}{525\ \mathrm{kJ\cdot kg^{-1}}} \approx 0{,}48\ \mathrm{kg\cdot s^{-1}}\ \approx 1{,}7\ \mathrm{t\cdot h^{-1}}}$$
 
 ## Partie VI — Machine synchrone
 
 ### Q32
 #### Solution
 
-**Non**, la norme de $\vec{B}$ n'est pas uniforme dans le circuit magnétique : les lignes de champ sont resserrées dans **l'entrefer** (et au voisinage immédiat des conducteurs de la spire), où le champ est **le plus intense** ; il est **le moins intense** dans l'air, à l'extérieur du circuit magnétique (loin du fer), où les lignes sont très écartées.
+**Non**, la norme de $\vec B$ varie dans le circuit magnétique. Sur la figure 7, le champ est **le plus intense près des conducteurs**, en haut et en bas, où les lignes de champ se resserrent. Il est **le plus faible dans les parties latérales du stator**, près de l'axe horizontal porté par $\vec n_1$, où elles sont les plus espacées.
 
 ### Q33
 #### Solution
 
-Théorème d'Ampère appliqué à la ligne de champ moyenne (longueur $L_{fer}$ dans le fer, $2e$ dans l'entrefer — la ligne traverse l'entrefer deux fois ; une seule spire, donc courant enlacé $i_1(t)$) :
+Théorème d'Ampère appliqué à la ligne de champ moyenne (longueur $L_{fer}$ dans le fer, $2e$ dans l'entrefer — la ligne traverse l'entrefer deux fois ; le parcours orienté dans le sens du champ enlace un conducteur de la spire, soit un courant $|i_1(t)|$) :
 
-$$\boxed{2e\,H_{air} + L_{fer}\,H_{fer} = i_1(t)}$$
+$$\boxed{2e\,H_{air} + L_{fer}\,H_{fer} = |i_1(t)|}$$
 
 ### Q34
 #### Solution
 
 $\vec{B} = \mu_0 \vec{H}$ dans l'air et $\vec{B} = \mu_0 \mu_r \vec{H}$ dans le fer, avec $B_{air} \approx B_{fer} = B$ (conservation du flux) : $H_{air} = B/\mu_0$ et $H_{fer} = B/(\mu_0\mu_r)$. En reportant dans Q33 :
 
-$$\frac{2e\,B}{\mu_0} + \frac{L_{fer}\,B}{\mu_0\mu_r} = i_1(t)$$
+$$\frac{2e\,B}{\mu_0} + \frac{L_{fer}\,B}{\mu_0\mu_r} = |i_1(t)|$$
 
-$$B = \frac{\mu_0\,i_1(t)}{2e + L_{fer}/\mu_r}$$
+$$B = \frac{\mu_0\,|i_1(t)|}{2e + L_{fer}/\mu_r}$$
 
 Comme $\mu_r e \gg L_{fer}$, le terme $L_{fer}/\mu_r$ est négligeable devant $2e$ :
 
-$$\boxed{B \approx \frac{\mu_0\,i_1(t)}{2e}}$$
+$$\boxed{B \approx \frac{\mu_0\,|i_1(t)|}{2e}}$$
 
 ### Q35
 #### Solution
 
-Pour $i_1(t) > 0$, le champ radial créé par la spire change de signe de part et d'autre des conducteurs : c'est une fonction **carrée (créneau)** de $\theta$, de période $2\pi$, impaire, d'amplitude $B$ :
+Pour $i_1(t)>0$, la règle de la main droite appliquée à la figure 7 donne un champ dirigé selon $\vec n_1$ au centre. Dans l'entrefer, le champ sort du rotor à droite et y entre à gauche. L'angle étant mesuré depuis $\vec n_1$, la composante radiale est un **créneau pair** de période $2\pi$. Les changements de signe ont lieu au droit des conducteurs.
 
-$$B_{spire}(\theta,t) = B\ \text{pour } \theta \in \left]0,\pi\right[$$
-
-$$B_{spire}(\theta,t) = -B\ \text{pour } \theta \in \left]-\pi,0\right[$$
+$$B_{\mathrm{spire}}(\theta,t)=
+\begin{cases}
++B & \text{si } |\theta|<\pi/2,\\
+-B & \text{si } \pi/2<|\theta|\leq\pi.
+\end{cases}$$
 
 ```text
-Bspire
-  +B ────┐      ┌────
-         │      │
-  −B     └──────┘
-       −π      0      π
+     ↑ Bspire
+  +B │             ┌───────────────────────┐
+   0 ┼─┬───────────┼───────────┬───────────┼───────────┬─→ θ
+  −B │ ────────────┘                       └────────────
+     │
+      −π        −π/2           0          π/2          π
 ```
 
 ### Q36
 #### Solution
 
-L'enroulement à trois spires décalées d'un angle $\alpha \approx \pi/6$ crée la somme de trois créneaux décalés : $B_1(\theta,t) = B_{spire}(\theta) + B_{spire}(\theta-\alpha) + B_{spire}(\theta-2\alpha)$. L'allure est un **« escalier » à six paliers** de largeur $\pi/6$, de valeurs $3B,\ B,\ -B,\ -3B$ sur $[0,\pi[$, symétrique (impaire) sur $[\pi,2\pi[$ — une approximation en marches d'escalier du cosinus, ce qui justifie l'admission $B_1 = K i_1(t)\cos\theta$ :
+Les axes des spires de la figure 9 sont décalés de $-\alpha$, $0$ et $+\alpha$ par rapport à $\vec n_1$. Par superposition,
+
+$$B_1(\theta,t) = B_{\mathrm{spire}}(\theta+\alpha,t)+B_{\mathrm{spire}}(\theta,t)+B_{\mathrm{spire}}(\theta-\alpha,t).$$
+
+La somme est **paire** et de période $2\pi$. À $\theta=0$, les trois contributions valent $+B$.
+
+Quand $\theta$ parcourt $[0,\pi]$, une contribution change de signe à chacun des angles $\pi/2-\alpha$, $\pi/2$ et $\pi/2+\alpha$. Avec $\alpha=\pi/6$, on obtient
+
+$$B_1(\theta,t)=
+\begin{cases}
+ 3B & \text{si } |\theta|<\pi/3,\\
+ B & \text{si } \pi/3<|\theta|<\pi/2,\\
+ -B & \text{si } \pi/2<|\theta|<2\pi/3,\\
+ -3B & \text{si } 2\pi/3<|\theta|\leq\pi.
+\end{cases}$$
+
+Sur le tracé, les abscisses sont graduées en unités de $\pi/6$.
 
 ```text
-B1
- 3B ───┐
-  B   ─┼──┐
- −B   ─┼──┼──┐
-−3B   ─┘  └──┴── ...
-     0  α 2α  π ...  θ
+     ↑ B₁
+ +3B │                 ┌───────────────┐
+     │                 │               │
+  +B │             ┌───┘               └───┐
+   0 ┼─┬───────┬───┼───┬───────┬───────┬───┼───┬───────┬─→ θ (π/6)
+  −B │         ┌───┘                       └───┐
+     │         │                               │
+ −3B │ ────────┘                               └────────
+     │
+      −6      −4  −3  −2       0       2   3   4       6
 ```
 
 ### Q37
@@ -510,7 +614,7 @@ $$\boxed{W_m = \int_{V_{entrefer}} \frac{(\vec{B_s} + \vec{B_R})^2}{2\mu_0}\,dV 
 ### Q39
 #### Solution
 
-$R_e L_e e$ est homogène à un **volume** : unité $\mathrm{m^3}$. C'est le **volume de l'entrefer** : $R_e$ = rayon (moyen) de l'entrefer, $L_e$ = longueur axiale de la machine (longueur des tôles), $e$ = largeur de l'entrefer.
+Le produit $R_eL_e e$ a pour unité le **mètre cube** ($\mathrm{m^3}$). Ici, $R_e$ est le rayon moyen de l'entrefer, $L_e$ sa longueur axiale et $e$ sa largeur radiale. L'intégration sur un tour donne le volume total $V_{\text{entrefer}}=2\pi R_eL_e e$.
 
 ### Q40
 #### Solution
@@ -524,26 +628,46 @@ $$\boxed{\Gamma_z(t) = \frac{\pi R_e L_e e\,B_{r0}\,B_{s0}}{\mu_0}\,\sin\left((\
 ### Q41
 #### Solution
 
-Le couple moyen $\langle \Gamma_z \rangle$ est non nul si et seulement si la sinusoïde ne oscille pas, c'est-à-dire si $\omega_s = \Omega$ : c'est la **condition de synchronisme** (accrochage entre la vitesse de rotation du rotor et la pulsation du champ tournant statorique).
+Si $\Omega\ne\omega_s$, le couple sinusoïdal a une moyenne nulle sur une période $2\pi/|\omega_s-\Omega|$. Un couple moyen non nul exige donc la **condition de synchronisme** $\boxed{\Omega=\omega_s}$.
 
 Alors $\omega_s t - \theta_R(t) = -\theta_0$ et :
 
 $$\boxed{\langle \Gamma_z \rangle = -\frac{\pi R_e L_e e\,B_{r0}\,B_{s0}}{\mu_0}\,\sin\theta_0}$$
 
+Pour des champs d'amplitudes non nulles, il faut en outre $\sin\theta_0\ne 0$ pour que cette moyenne soit non nulle.
+
 ### Q42
 #### Solution
 
-- **Fonctionnement alternateur** (la machine fournit de l'énergie électrique) : le couple électromagnétique est résistant, $\langle \Gamma_z \rangle < 0$, donc $\sin\theta_0 > 0$ :
-$$\boxed{\theta_0 \in \left]0,\pi\right[}$$
-- **Fonctionnement moteur stable** : le couple est moteur, $\langle \Gamma_z \rangle > 0$, donc $\sin\theta_0 < 0$ :
-$$\boxed{\theta_0 \in \left]-\pi,0\right[\ \text{(stable autour de } \theta_0 = -\pi/2\text{)}}$$
+À synchronisme avec $\Omega=\omega_s>0$, la puissance mécanique du couple électromagnétique a le signe de $\Gamma_z=-C\sin\theta_0$, où $C=\pi R_eL_e e\,B_{r0}B_{s0}/\mu_0>0$.
+
+**Alternateur.** Le couple est résistant, donc $\sin\theta_0>0$, soit
+
+$$\boxed{0<\theta_0<\pi\pmod{2\pi}}$$
+
+**Moteur stable.** Le couple doit être positif, donc $\sin\theta_0<0$. À couple de charge constant, une petite avance du rotor doit diminuer le couple moteur pour le ramener à l'équilibre. Pour un décalage $\delta\theta$,
+
+$$\delta\Gamma_z\simeq -C\cos\theta_0\,\delta\theta.$$
+
+Un couple de rappel exige $\cos\theta_0>0$. En combinant les deux conditions, on obtient
+
+$$\boxed{-\frac{\pi}{2}<\theta_0<0\pmod{2\pi}}$$
+
+À $\theta_0=-\pi/2$, le couple moteur est maximal et sa dérivée s'annule. C'est la limite de décrochage.
 
 ## Bilan
 
-- **Partie I (chimie)** : couples acido-basiques et redox sur diagrammes E–pH ; $K_s(\mathrm{Cr(OH)_3}) \approx 10^{-30}$ (pH de début de précipitation ≈ 4,3 à 0,1 mol/L) ; $\mathrm{p}K_1(\mathrm{Cr_2O_7^{2-}/CrO_4^{2-}}) \approx 14{,}4$ à $C = 0{,}1$ mol/L ; déchromatation quasi totale ($K_2 \approx 10^{118}$) ; décyanuration quasi totale en milieu basique ($E(\mathrm{ClO^-/Cl^-}) \approx 1\ \mathrm{V} \gg E^\circ(\mathrm{CNO^-/CN^-})$), danger du $\mathrm{Cl_2}$ en milieu acide ; électrolyse de l'or à −1,4 V, $|J| \approx 100\ \mathrm{A\cdot m^{-2}}$, $m(\mathrm{Au}) = |J|S\Delta t M/F$, énergie indépendante de $S$.
-- **Partie II (décantation)** : $v_l = 2r^2(\rho_0-\rho_e)g/(9\eta)$, $\tau_c = 2\rho_0 r^2/(9\eta)$ ; profil $n(z) = n_0 e^{v_l z/D}$ ; $n_0 = N_0 x/(e^x-1)$ avec $x = \tau_S/\tau_D$ ; clarification statique si $\tau_S \gg \tau_D$, dynamique si $\tau_S \leq \tau_T = L_b/u$.
-- **Partie III (solaire)** : $\langle\Pi\rangle = E_0^2/(2\mu_0 c) \approx 477\ \mathrm{W/m^2}$ ; la ferme de 20 ha alimente ≈ $6{,}9\times10^3$ foyers.
-- **Partie IV (courants de Foucault)** : $\langle\vec{F}\rangle = \gamma\tau B_0^2\omega/(2k)\,\vec{e_x}$ ; $\Delta E_c = \gamma\tau B_0^2\omega a/(2k)$ ; $V_1 = \sqrt{V_0^2 + \gamma B_0^2\omega a/(k\rho)} > V_3 = V_0$ ; tri par la portée des trajectoires, les aimantables restent sur le rotor.
-- **Partie V (turbine)** : le fuel émet ≈ 1,7 fois plus de CO₂ que le méthane par kJ produit ; cycle de Hirn : $h_1 \approx h_4 \approx 417$, $h_3 \approx 2\,675$, $h_2 \approx 3\,200\ \mathrm{kJ/kg}$ ; $w_{iT} \approx 520$, $q_{GV} \approx 2\,780$, $|q_{Cond}| \approx 2\,258\ \mathrm{kJ/kg}$ ; $\eta \approx 19\ \%$, $D_{m1} \approx 0{,}48\ \mathrm{kg/s}$.
-- **Partie VI (synchrone)** : $B \approx \mu_0 i_1/(2e)$ ; champ tournant $\vec{B_s} = B_{s0}\cos(\theta-\omega_s t)\vec{e_r}$ ; $\Gamma_z = (\pi R_e L_e e B_{r0}B_{s0}/\mu_0)\sin((\omega_s-\Omega)t-\theta_0)$ ; synchronisme $\Omega = \omega_s$, $\langle\Gamma_z\rangle = -(\pi R_e L_e e B_{r0}B_{s0}/\mu_0)\sin\theta_0$ ; alternateur si $\theta_0 \in \left]0,\pi\right[$, moteur stable si $\theta_0 \in \left]-\pi,0\right[$.
-- **Limites** : diagrammes E–pH, courbe $J(E)$, schémas et diagramme $\log P$–$h$ extraits en images non OCRisées — méthodes données, valeurs déductibles du texte (pH = 6,7, pH 7,5, 12, E° = −0,6 V, J ≈ −10 mA/cm² à −1,4 V) ou des tables de vapeur d'eau ; détails dans la revue.
+- **Partie I (chimie)** : couples acido-basiques et redox sur diagrammes E–pH ; $K_s(\mathrm{Cr(OH)_3}) \approx 10^{-31}$ (pH de début de précipitation ≈ 4,0 à 0,1 mol/L) ; $\mathrm{p}K_1(\mathrm{Cr_2O_7^{2-}/CrO_4^{2-}}) \approx 14{,}4$ à $C = 0{,}1$ mol/L ; déchromatation quasi totale ($K_2 \approx 10^{118}$) ; décyanuration quasi totale en milieu basique (écart de $1{,}8\ \mathrm{V}$ à pH 12), danger du $\mathrm{Cl_2}$ en milieu acide.
+
+  Électrolyse de l'or à −1,4 V, $J \approx -75\ \mathrm{A\cdot m^{-2}}$, $m(\mathrm{Au}) = |J|S\Delta t M/F$, énergie indépendante de $S$ à tension et rendement fixés.
+- **Partie II (décantation)** : $v_l = 2r^2(\rho_0-\rho_e)g/(9\eta)$, $\tau_c = 2\rho_0 r^2/(9\eta)$ ; profil $n(z) = n_0 e^{v_l z/D}$ ; $n_0 = N_0 x/(e^x-1)$ avec $x = \tau_D/\tau_S$.
+
+  Clarification statique si $\tau_S \ll \tau_D$, dynamique si $\tau_S < \tau_T = L_b/u$.
+- **Partie III (solaire)** : $\langle\Pi\rangle = E_0^2/(2\mu_0 c) \approx 477\ \mathrm{W/m^2}$ ; le bilan annuel de la ferme de 20 ha correspond à la consommation d’environ $6{,}9\times10^3$ foyers.
+- **Partie IV (courants de Foucault)** : $\langle\vec{F}\rangle = \gamma\tau B_0^2\omega/(2k)\,\vec{e_x}$ ; $\Delta E_c = \gamma\tau B_0^2\omega a/(2k)$ ; $V_1 = \sqrt{V_0^2 + \gamma B_0^2\omega a/(k\rho)} > V_3 = V_0$ ; tri par la portée des trajectoires, les aimantables suivent le tapis jusqu'à ce que le champ faiblisse.
+- **Partie V (turbine)** : le fuel émet ≈ 1,7 fois plus de CO₂ que le méthane par kJ produit ; cycle de Hirn : $h_1 \approx h_4 \approx 417$, $h_3 \approx 2\,675$, $h_2 \approx 3\,200\ \mathrm{kJ/kg}$.
+
+  $w_{iT} \approx 525$, $q_{GV} \approx 2\,783$, $q_{Cond} \approx 2\,258\ \mathrm{kJ/kg}$ ; $\eta \approx 19\ \%$, $D_{m1} \approx 0{,}48\ \mathrm{kg/s}$.
+- **Partie VI (synchrone)** : $B \approx \mu_0 |i_1|/(2e)$ ; champ tournant $\vec{B_s} = B_{s0}\cos(\theta-\omega_s t)\vec{e_r}$ ; $\Gamma_z = (\pi R_e L_e e B_{r0}B_{s0}/\mu_0)\sin((\omega_s-\Omega)t-\theta_0)$.
+
+  Synchronisme $\Omega = \omega_s$, $\langle\Gamma_z\rangle = -(\pi R_e L_e e B_{r0}B_{s0}/\mu_0)\sin\theta_0$ ; alternateur si $\theta_0 \in \left]0,\pi\right[$, moteur stable si $\theta_0 \in \left]-\pi/2,0\right[$, modulo $2\pi$.

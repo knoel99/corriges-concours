@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de philosophie du 14 juin 2023 dure quatre heures et a un coefficient de 4. Le sujet compte trois pages. La calculatrice et le dictionnaire sont interdits. Le candidat choisit un seul sujet parmi les deux dissertations et l’explication de texte. Pour cette dernière, il indique dès le début de la copie s’il rédige les réponses dans l’ordre proposé (option n°1) ou s’il suit son propre développement (option n°2). L’énoncé fixe une durée et laisse la longueur de la copie à l’appréciation du candidat.
@@ -30,7 +32,7 @@ La difficulté tient à l’ampleur de « quelque chose ». Un fait appris grâc
 
 **L’art.** Il s’agit ici des pratiques qui organisent une matière sensible ou symbolique en œuvres. Il peut s’agir des couleurs d’une toile, de gestes et de paroles au théâtre, de rythmes et de timbres en musique. Le sujet porte sur ce que ces formes permettent au public d’acquérir. On peut évoquer le travail de l’artiste si un de ses choix de composition explique ce que le spectateur découvre.
 
-**Apprendre.** Au sens le plus familier, apprendre revient à tenir pour vrai, à l’issue d’une recherche ou d’un enseignement, un fait précédemment ignoré. On peut aussi apprendre à reconnaître un rapport entre deux actions, à distinguer deux sons ou à justifier un jugement. Dans chaque cas, il faut pouvoir dire ce qui a été acquis et à quel signe on reconnaît l’acquisition. Une émotion oubliée dès la sortie de la salle et un changement durable de la façon de regarder correspondent à des effets différents.
+**Apprendre.** Au sens le plus familier, apprendre, c’est prendre connaissance d’un fait qu’on ignorait. On peut tenir pour vraie la date indiquée dans un film historique. Pour dire qu’on l’a apprise, encore faut-il avoir des raisons de se fier à cette indication. On peut aussi apprendre à reconnaître un rapport entre deux actions, à distinguer deux sons ou à justifier un jugement. Dans chaque cas, il faut pouvoir dire ce qui a été acquis et à quel signe on reconnaît l’acquisition. Une émotion oubliée dès la sortie de la salle et un changement durable de la façon de regarder correspondent à des effets différents.
 
 **Nous.** Le pronom désigne ceux qui rencontrent les œuvres. L’apprentissage dépend de ce qu’ils savent déjà et de l’attention qu’ils prêtent à la forme. Une personne connaîtra déjà l’événement auquel renvoie un titre, tandis qu’une autre le découvrira grâce à lui. Les deux peuvent encore apprendre à regarder la composition. Le sujet interroge donc une puissance des œuvres que les spectateurs peuvent exercer à des degrés divers.
 
@@ -143,7 +145,7 @@ La formulation « est-ce » invite à examiner le lien entre deux notions. Un ga
 ### Analyse du sujet
 
 > [!INDICATION]
-> Choisissez une transformation concrète. Écrivez ce que les personnes concernées peuvent faire avant et après son réalisation.
+> Choisissez une transformation concrète. Écrivez ce que les personnes concernées peuvent faire avant et après sa réalisation.
 
 > [!INDICATION]
 > Demandez-vous qui peut utiliser l’aménagement, qui décide de son usage et de quoi il dépend pour continuer à fonctionner.
@@ -203,7 +205,7 @@ Le plan part des possibilités que procure une transformation et suit ses effets
 ##### Solution
 
 - **II.1 — Une protection technique s’appuie sur des moyens et des décisions durables.** Une digue dépend de sa surveillance, de son entretien, du financement et de décisions sur les usages des terrains protégés. Les habitants sont en mesure de s’installer. Leur marge de manœuvre dépend aussi de la possibilité collective de continuer à gérer les ouvrages. Une défaillance aura davantage d’effets si beaucoup d’activités se sont concentrées derrière la digue. Pour argumenter, distinguez la réduction d’un risque à un moment donné et la capacité de répondre à de nouveaux risques dans le temps.
-- **II.2 — Une transformation peut redistribuer les possibilités d’action.** À partir des années 1960, les dérivations des eaux de l’Amou-Daria et du Syr-Daria pour l’irrigation soviétique, notamment du coton, ont contribué au recul de la mer d’Aral. Le lien causal est déterminant. L’eau utilisée pour développer les cultures en amont arrive en moindre quantité dans la mer. Le recul et la salinisation de celle-ci ont affecté la pêche. Il faut donc distinguer l’augmentation des possibilités des producteurs irrigués et la contraction de celles des communautés tributaires de la mer. L’emploi d’un sujet collectif comme « nous » doit rendre cette répartition explicite.
+- **II.2 — Une transformation peut redistribuer les possibilités d’action.** À partir des années 1960, les dérivations des eaux de l’Amou-Daria et du Syr-Daria pour l’irrigation soviétique, notamment du coton, ont contribué au recul de la mer d’Aral. Le lien causal est déterminant. L’eau utilisée pour développer les cultures en amont arrive en moindre quantité dans la mer. Le recul et la salinisation de celle-ci ont affecté la pêche. Il faut donc distinguer l’augmentation des possibilités des agriculteurs qui bénéficient de l’irrigation et la contraction de celles des communautés tributaires de la mer. L’emploi d’un sujet collectif comme « nous » doit rendre cette répartition explicite.
 - *Transition.* Dépendre de moyens partagés est compatible avec une certaine liberté si les personnes concernées peuvent en organiser les usages. Cette possibilité conduit à distinguer la maîtrise d’un procédé et le pouvoir politique de décider de ses fins.
 
 #### Partie III — Gouverner la transformation rend le gain de liberté durable
@@ -281,7 +283,7 @@ L’option n°1 permet de construire l’explication par les réponses aux quest
 
 #### Solution
 
-L’énoncé pose un seuil en parlant d’« un degré de négligence ». Le jet d’une grosse pierre depuis un mur sur la voie publique permet de comprendre pourquoi le seuil est atteint. Il est raisonnable de s’attendre à ce que des personnes passent en ce lieu. Regarder où la pierre pourrait tomber et avertir les passants sont des précautions élémentaires, dont l’omission rend l’exposition au danger évitable et blâmable.
+L’énoncé pose un seuil en parlant d’« un degré de négligence ». Le jet d’une grosse pierre depuis un mur sur la voie publique permet de comprendre pourquoi le seuil est atteint. Il est raisonnable de s’attendre à ce que des personnes passent en ce lieu. Regarder où la pierre pourrait tomber et avertir les passants sont des précautions élémentaires qui permettraient d’éviter de les exposer au danger. C’est pourquoi leur omission est blâmable.
 
 L’absence de blessure est compatible avec une « injustice réelle ». Smith rapporte celle-ci au « sens de ce qui est dû à ses semblables ». L’agent jette la pierre comme s’il pouvait décider à la place des passants du danger qu’ils doivent courir. L’insouciance porte donc sur la sécurité de personnes auprès desquelles il a un devoir de prudence. Avec la phrase qui commence par « Une police vraiment exacte », Smith affirme que cette conduite mérite d’être sanctionnée, même en l’absence de victime.
 
@@ -375,7 +377,7 @@ En vous appuyant sur les éléments précédents, dégagez l’idée principale 
 
 #### Solution
 
-**La négligence grave constitue une injustice punissable par l’exposition d’autrui à un risque évitable. Le dommage qui en résulte éventuellement peut aggraver la réponse, car la sympathie pour la victime renforce l’indignation, dont l’équité permet de discuter la traduction en peine.**
+**La négligence grave constitue une injustice punissable parce qu’elle expose autrui à un risque évitable. Le dommage qui en résulte éventuellement peut aggraver la réponse, car la sympathie pour la victime renforce l’indignation, dont l’équité permet de discuter la traduction en peine.**
 
 L’apport du texte tient à la réunion de ces propositions. Le risque imposé suffit à fonder un reproche. Lorsque le risque se réalise, la mort et la sympathie qu’elle appelle expliquent une sévérité accrue. L’auteur qualifie de sévère à l’excès la peine suprême encourue dans le cas mortel et affirme combien elle choquerait notre sens de l’équité dans le cas où personne n’est atteint. La peine reste donc à apprécier même après avoir reconnu les ressorts naturels de l’indignation.
 
@@ -394,7 +396,7 @@ L’intention compte parce que nous pouvons juger ce que quelqu’un cherche à 
 
 Smith donne une raison d’élargir cette analyse. Dans le cas de l’imprudence, on connaît la nature grave du danger et les précautions que la personne pouvait prendre. L’absence d’une volonté de faire mal laisse subsister la faute. L’agent avait le devoir de tenir compte de la sécurité des passants dans la manière de faire ce qu’il avait choisi.
 
-Le troisième cas montre qu’il faut examiner le rapport du dommage à la conduite. Une perte causée par un événement imprévisible, malgré les précautions disponibles, peut appeler un secours ou une réparation. Pour la qualifier de faute, il faudrait établir ce que l’agent devait pouvoir prévoir et ce qui était en son pouvoir. Les conséquences comptent là où elles précisent le tort subi et l’ampleur de la réponse nécessaire. L’injustice imputable à l’agent s’apprécie par son intention, les risques qu’il impose et le respect des précautions qu’il devait à autrui.
+Le troisième cas montre qu’il faut examiner le rapport du dommage à la conduite. Une perte causée par un événement imprévisible, malgré les précautions disponibles, peut appeler un secours ou une réparation. Pour imputer une faute à l’agent, il faudrait établir ce qu’il pouvait raisonnablement prévoir et quelle précaution il aurait dû prendre. Les conséquences comptent là où elles précisent le tort subi et l’ampleur de la réponse nécessaire. L’injustice imputable à l’agent s’apprécie par son intention, les risques qu’il impose et le respect des précautions qu’il devait à autrui.
 
 > [!METHODE]
 > Pour isoler le rôle des conséquences, comparez les deux issues du jet de pierre à précautions égales. Pour isoler le rôle de la prudence, comparez deux dommages identiques, suivant que le risque était raisonnablement prévisible et évitable, ou imprévisible malgré une conduite attentive.
@@ -415,7 +417,7 @@ Pour rendre la justice, il faut établir des faits et expliquer pourquoi une dé
 
 Toutefois, rendre la justice suppose aussi de prêter attention à ce que les autres ont subi et aux exigences du respect mutuel. Chez Smith, l’indignation rend sensible le mépris de la sécurité des passants. La sympathie élargit le jugement au point de vue de celui qui subit le dommage. Le sentiment d’équité fait reconnaître une disproportion, y compris quand la réprobation de l’acte est justifiée.
 
-Une décision juste peut donc se fonder sur des raisons communes, même si celui qui juge n’éprouve personnellement aucune sympathie pour la victime. Dans la perspective de Smith, la sensibilité au tort aide à reconnaître ce que la décision doit prendre en compte. Il revient ensuite au jugement de vérifier les faits, de traiter des situations semblables selon les mêmes critères et de donner des raisons de la peine choisie. Chacun peut alors apprécier la décision à partir de ces raisons, quelle que soit sa proximité avec les personnes en cause.
+Dans l’exemple de la pierre, les témoignages peuvent établir les précautions omises et les conséquences du geste. Un juge peut apprécier la faute sans faire intervenir ses propres sentiments en confrontant ces faits à l’obligation de prudence qui vaut pour tous. Dans la perspective de Smith, la sensibilité au tort aide à reconnaître ce que la décision doit prendre en compte. Il revient ensuite au jugement de vérifier les faits, de traiter des situations semblables selon les mêmes critères et de donner des raisons de la peine choisie. Chacun peut alors apprécier la décision à partir de ces raisons, quelle que soit sa proximité avec les personnes en cause.
 
 > [!METHODE]
 > Distinguez l’attention au tort et la justification d’une décision. Revenez à la concession de Smith. Une réaction affective peut se comprendre et laisser ouverte la question de la proportion de la peine.

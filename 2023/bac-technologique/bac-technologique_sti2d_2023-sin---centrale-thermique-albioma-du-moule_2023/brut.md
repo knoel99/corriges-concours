@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle d’ingénierie, innovation et développement durable comprend une heure de préparation et vingt minutes d’interrogation, dont dix minutes d’exposé. Les questions 1 à 5 portent sur la cogénération et le bilan énergétique de la centrale du Moule. Les questions 6 à 10 étudient la transmission des mesures, de la boucle 4–20 mA au bus RS485.
@@ -77,7 +79,7 @@ $$\boxed{\eta \approx 34{,}4\;\%}$$
 
 #### Solution
 
-La bagasse est disponible surtout pendant la campagne sucrière. La centrale risquerait de manquer de combustible hors campagne ou après une faible récolte. À énergie primaire égale, il faut de plus **quatre fois la masse de bagasse** que de charbon, ce qui accroît les besoins de stockage et de manutention.
+La bagasse est disponible surtout pendant la campagne sucrière. La centrale risquerait de manquer de combustible hors campagne ou après une faible récolte. À énergie primaire égale, il faut **quatre tonnes de bagasse pour remplacer une tonne de charbon**, ce qui accroît les besoins de stockage et de manutention.
 
 Pour assurer l’approvisionnement toute l’année, la centrale peut stocker une partie de la bagasse dans des conditions adaptées et **compléter avec d’autres biomasses**, comme le bois et les résidus forestiers cités dans le DTR1. La diversification des sources renouvelables à l’échelle du réseau réduit aussi la dépendance à la récolte de canne.
 
@@ -113,11 +115,11 @@ $$L_{\mathrm{boucle}} = 100\times 2\times 500\;\mathrm{m}$$
 
 $$\boxed{L_{\mathrm{boucle}} = 100\,000\;\mathrm{m}}$$
 
-Cela correspond à 50 000 m de câble à deux conducteurs. Le tarif $p$ de 0,25 € s’applique à chaque mètre de fil de cuivre.
+Cela correspond à 50 000 m de câble à deux conducteurs. On suppose que le tarif $p$ de 0,25 € s’applique à un mètre de fil de cuivre.
 
 $$C_{\mathrm{boucle}} = p\,L_{\mathrm{boucle}}$$
 
-Pour 100 000 m de fil, le coût est de **25 000 €**.
+Pour 100 000 m de fil, le coût est de **25 000 €**. Si le tarif porte sur le mètre de câble à deux conducteurs, les 50 000 m coûtent 12 500 €.
 
 ### Q8
 
@@ -131,11 +133,13 @@ $$L_{\mathrm{bus}} = 2d$$
 
 $$L_{\mathrm{bus}} = 1\,000\;\mathrm{m}$$
 
-Les conducteurs du bus coûtent **250 €** au tarif de la Q7. L’économie de fil se traduit par une économie de coût $\Delta C$.
+Les conducteurs du bus coûtent **250 €** à 0,25 € par mètre de fil. L’économie de fil se traduit par une économie de coût $\Delta C$.
 
 $$\Delta C = C_{\mathrm{boucle}} - C_{\mathrm{bus}}$$
 
 Sur le cuivre de transmission, l’économie vaut **24 750 €**. Le DTR4 donne une capacité de 32 émetteurs et 32 récepteurs pour la configuration décrite. Avec ces interfaces, il faut segmenter le bus pour raccorder les 100 capteurs. Le calcul porte sur la paire commune le long du parcours de 500 m.
+
+Si le tarif porte sur le mètre de câble à deux conducteurs, les 500 m du bus coûtent 125 € et l’économie est de 12 375 €.
 
 ### Q9
 
@@ -167,7 +171,7 @@ $$\boxed{t = 70\;\mu\mathrm{s}}$$
 
 #### Solution
 
-**Le RS485 convient à la modernisation** si le bus est dimensionné pour la distance, le débit et le nombre de capteurs. Il mutualise les fils entre capteurs, permet d’identifier la source de chaque mesure par son adresse et transmet les données sous forme numérique avec un contrôle d’erreurs par CRC. La réduction du métrage de fil diminue les besoins en cuivre et le coût de câblage. Le suivi des mesures aide à repérer les dérives de fonctionnement de la centrale.
+**Le RS485 convient à la modernisation** si le bus est dimensionné pour la distance, le débit et le nombre de capteurs. Il mutualise les fils entre capteurs et transmet les mesures sous forme numérique. Le protocole décrit dans les DTR7 et DTR8 permet d’identifier le capteur par son adresse et de détecter des erreurs de transmission grâce au CRC. La réduction du métrage de fil diminue les besoins en cuivre et le coût de câblage. Le suivi des mesures aide à repérer les dérives de fonctionnement de la centrale.
 
 ## Bilan
 

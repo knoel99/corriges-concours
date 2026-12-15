@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 22-MATJ2AN1 dure quatre heures. Le candidat choisit trois des quatre exercices, chacun sur 7 points. Le total est ramené sur 20. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées.
@@ -68,7 +70,7 @@ $$
 
 #### Solution
 
-Parmi les vélos présents en A le deuxième matin, on cherche la proportion qui se trouvait en B la veille. Au numérateur, on prend le chemin qui réalise à la fois $B_1$ et $A_2$. Au dénominateur, on prend la probabilité de tous les chemins qui aboutissent à $A_2$.
+Parmi les vélos présents en A le deuxième matin, on cherche la proportion qui se trouvait en B la veille. Au numérateur, on prend la probabilité du chemin passant par $B_1$ puis $A_2$. Au dénominateur, on additionne les probabilités des deux chemins qui aboutissent à $A_2$.
 
 $$
 \begin{aligned}
@@ -714,7 +716,7 @@ Sur un grand nombre de séries indépendantes, le nombre moyen de jaunes par sé
 
 ## Bilan
 
-- **Probabilités et suites.** Dans un arbre, distinguez le poids d’une branche, la probabilité d’un chemin et la somme des chemins vers un même événement. Pour un seuil portant sur une puissance, contrôlez le signe du logarithme avant de diviser et comparez les valeurs avant arrondi.
+- **Probabilités et suites.** Dans un arbre, distinguez le poids d’une branche, la probabilité d’un chemin et la somme des probabilités des chemins menant à un même événement. Pour un seuil portant sur une puissance, contrôlez le signe du logarithme avant de diviser et comparez les valeurs avant arrondi.
 - **Étude de fonction.** Pour une équation $p(x)=0$, associez le théorème des valeurs intermédiaires à la stricte monotonie. Pour une inflexion, examinez les signes de la dérivée seconde de part et d’autre de chaque zéro.
 - **Géométrie dans l’espace.** Un même vecteur normal donne les coefficients de l’équation d’un plan et une direction de droite orthogonale. Pour une intersection, reportez la représentation paramétrique dans l’équation cartésienne. Pour un segment, contrôlez les bornes du paramètre.
 - **Logarithmes et loi binomiale.** Commencez une équation logarithmique par l’étude du domaine. Avec des tirages indépendants, reliez le nombre de succès demandé à une probabilité ponctuelle, à l’événement complémentaire ou à l’espérance selon la question.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le vélodrome Raymond Poulidor, à Bonnac-la-Côte près de Limoges, possède une piste en béton de 250 m. La couverture gonflable permet de l’utiliser toute l’année, à condition de maintenir la toile en place et la piste sèche.
@@ -81,6 +83,14 @@ $$
 $$
 
 Le vecteur $\vec V_{\mathrm{cycliste/piste}}$ a **pour origine $M$, pour direction la tangente au cercle en $M$ et pour sens le haut de la feuille**. La flèche de **4,25 cm** est perpendiculaire au rayon $OM$, horizontal sur le DR2.
+
+Schéma de report sur le DR2
+
+```text
+        ^  V (4,25 cm)
+        |
+O ------M
+```
 
 ### Q1.5
 
@@ -233,7 +243,7 @@ Sur le DR3, un signe $+$ représente la pression extérieure et trois signes $++
 
 #### Solution
 
-L’ouverture décalée des portes empêche une communication directe entre le dôme et l’extérieur. Seul le volume du sas doit être remis en pression à chaque entrée. **Les sas limitent les pertes d’air et donc le débit que les générateurs doivent compenser** pour éviter l’affaissement de la toile.
+L’ouverture décalée des portes empêche une communication directe entre le dôme et l’extérieur. Seul le volume du sas doit être remis en pression à chaque entrée. **Les sas limitent les pertes d’air et donc le débit que les générateurs doivent fournir** pour éviter l’affaissement de la toile. Cette réduction peut permettre de choisir des générateurs de débit nominal plus faible.
 
 ## Partie 4 — Comment évaluer le risque de condensation sur la piste ?
 
@@ -323,7 +333,7 @@ Dans tous les autres cas, la roue est activée.
 
 #### Solution
 
-Il faut environ 4 h pour renouveler l’air du vélodrome. Si la roue démarrait à l’apparition des premières gouttes, la piste resterait humide pendant une partie de ce délai. **La marge de 5 °C permet d’engager le séchage avant d’atteindre le point de rosée.**
+Il faut environ 4 h pour renouveler l’air du vélodrome. **La marge de 5 °C relève le seuil de déclenchement de la roue pour laisser à l’air sec le temps de se diffuser.** Le DR6 commande la roue à partir de deux minima qui peuvent provenir de zones différentes. Le risque de condensation s’évalue dans chaque zone, comme en Q4.2.
 
 ## Partie spécifique — Énergie et environnement
 
@@ -430,7 +440,7 @@ $$
 
 #### Solution
 
-Pour la référence **699.B13214**, le DTS3 indique trois calibres de pleine échelle, 100, 300 et 500 Pa. Le préréglage médian B et la plage de 0 à 100 % donnent **une mesure de 0 à 300 Pa**. Elle couvre les pressions de 240 à 280 Pa et atteint la consigne de 300 Pa. Le dernier chiffre 4 désigne **un signal analogique en courant de 4 à 20 mA**, ici linéaire.
+Pour la référence **699.B13214**, le DTS3 indique trois calibres de pleine échelle, 100, 300 et 500 Pa. Le préréglage médian B et la plage de 0 à 100 % donnent **une mesure de 0 à 300 Pa** de surpression par rapport à l’extérieur. La consigne de 300 Pa correspond à la fin d’échelle de ce calibre. Pour mesurer au-delà de 300 Pa et jusqu’à 500 Pa, il faut sélectionner le calibre supérieur. Le dernier chiffre 4 désigne **un signal analogique en courant de 4 à 20 mA**, ici linéaire.
 
 ### QA.8
 
@@ -716,10 +726,10 @@ $$
 
 Les LED indirectes produisent 143,3 lm/W, mais une partie de leur flux se perd à la réflexion sur la toile. La forme du dôme limite les positions possibles des luminaires. Le plein éclairage artificiel reste légèrement insuffisant pour la compétition, alors que la lumière du jour peut suffire à elle seule pendant les heures ensoleillées.
 
-**Des capteurs d’éclairement répartis sur la piste permettraient de choisir le palier le plus économique compatible avec l’activité.** Parmi les modes 0, 300, 700 et 1 000 lx, la commande retiendrait celui qui, avec la lumière du jour, permet d’atteindre la consigne. Pour l’entraînement sans spectateurs, les lampes resteraient éteintes dès que l’apport naturel atteint à lui seul 300 lx.
+**Des capteurs d’éclairement répartis sur la piste permettraient de choisir le palier le plus économique compatible avec l’activité.** Parmi les modes 0, 300, 700 et 1 000 lx, la commande retiendrait celui qui, avec la lumière du jour, permet d’atteindre les critères de l’activité. Pour l’entraînement sans spectateurs, les lampes resteraient éteintes dès que l’apport naturel atteint à lui seul 300 lx. En compétition, il faut vérifier que l’éclairement total obtenu atteint une moyenne d’au moins 1 000 lx et une uniformité d’au moins 0,70.
 
 Pour les compétitions sans apport solaire, il faudrait aussi ajuster la répartition des faisceaux et vérifier à nouveau les deux critères de la catégorie 2.
 
 ## Bilan
 
-La piste sur remblai respecte les contraintes de longueur et d’inclinaison. Les trois PKE420K assurent le gonflage étudié, les sas limitent les pertes et la roue déshydratante intervient avant la formation de rosée. Portes fermées, le groupe de secours tient plus de cinq jours. Le vérin permet l’accès aux tribunes et le retour par gravité. Pour l’éclairage, l’économie réalisable dépend des heures de pratique en plein jour et de l’éclairement effectivement mesuré sur la piste.
+La piste sur remblai respecte les contraintes de longueur et d’inclinaison. Les trois PKE420K assurent le gonflage étudié, les sas limitent les pertes et la marge de commande de la roue déshydratante sert à anticiper le risque de rosée. Portes fermées, le groupe de secours tient plus de cinq jours. Le vérin permet l’accès aux tribunes et le retour par gravité. Pour l’éclairage, l’économie réalisable dépend des heures de pratique en plein jour et de l’éclairement effectivement mesuré sur la piste.
