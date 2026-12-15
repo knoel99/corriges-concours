@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — centre Asie (code 24GENMATAA1) : durée 2 h 00, 100 points, sujet de 8 pages. L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; l'utilisation du dictionnaire est interdite. Le sujet est constitué de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -15,8 +17,6 @@
 - **Exercice 5 (16 points)** — programmation par blocs avec un lutin : position initiale, tracé d'une figure en vraie grandeur, association scripts/figures, exécution d'un bloc « motif » avec une variable « côté » (aucune justification attendue).
 
 **25 questions** sont traitées ci-dessous, dans la numérotation de chaque exercice.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (les dessins de l'exercice 2 — assemblage de cubes, vue de droite proposée et schéma de l'affirmation n°2 —, le graphique de la question 6 de l'exercice 4, et l'ensemble des scripts, blocs, rappels et figures de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue). L'énoncé de l'exercice 2 annonce quatre affirmations, mais l'extraction textuelle n'en contient que trois.
 
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
@@ -85,41 +85,49 @@ $$\boxed{\text{médiane} = 4{,}1}$$
 
 ## Exercice 2 (18 points) — affirmations
 
-L'énoncé annonce quatre affirmations ; l'extraction textuelle du sujet n'en contient que trois (affirmations n°1 à n°3 traitées ci-dessous). Si une quatrième affirmation figure sur le sujet original, elle n'est pas lisible dans le texte extrait (limite signalée dans la revue).
+Le sujet annonce quatre affirmations, mais la page 3 n'en présente que trois.
 
 ### Q1 (affirmation n°1)
 #### Solution
-**Limite de la source** : l'assemblage de quatre cubes en perspective cavalière et le dessin proposé comme « vue de droite » sont des images non lisibles dans l'extraction textuelle ; le verdict (affirmation vraie ou fausse) ne se déduit pas du texte seul et n'est pas inventé ici.
-
-**Méthode** : la vue de droite s'obtient en regardant l'assemblage depuis la droite, perpendiculairement à la « face avant » indiquée sur le dessin. Chaque position vue de droite donne une colonne de carrés dont la hauteur est le nombre maximal de cubes empilés à cette position. On compare le dessin proposé case par case avec cette vue de droite attendue : l'affirmation est vraie si et seulement si les carrés coïncident exactement (mêmes positions, mêmes hauteurs).
+L'affirmation est **fausse**. Vue de droite, la rangée avant montre deux carrés superposés, car le cube du haut reste visible. À l'arrière, on ne voit qu'un carré au sol. La vue forme donc un L de trois carrés, alors que le dessin proposé ne montre que deux carrés côte à côte.
 
 ### Q2 (affirmation n°2)
 #### Solution
-Données lisibles dans le texte : $ON = 6$ cm, $SU = 5$ cm, $UD = 6$ cm. La position des points S, N, U, E, O, D sur le schéma est une image non lisible.
+Dans le triangle SOD, N appartient à $[SO]$ et U à $[SD]$. Le codage indique que $SN = ON = 6$ cm. Ainsi, $SO = 12$ cm et $SD = 5 + 6 = 11$ cm.
 
-**Méthode** : dans la configuration de Thalès de sommet S (points S, N, O alignés d'une part, S, U, D alignés d'autre part), la réciproque du théorème de Thalès s'écrit :
+Si $(NU)$ et $(OD)$ étaient parallèles, le théorème de Thalès donnerait $\frac{SN}{SO} = \frac{SU}{SD}$. Or les deux rapports sont différents.
 
-$$(NU) \parallel (OD) \iff \frac{SN}{SO} = \frac{SU}{SD}$$
+$$
+\begin{aligned}
+\frac{SN}{SO} &= \frac{6}{12} \\
+&= \frac{1}{2} \\
+\frac{SU}{SD} &= \frac{5}{11}
+\end{aligned}
+$$
 
-On calcule d'abord, d'après le texte :
-
-$$SD = SU + UD = 5 + 6 = 11 \text{ cm}$$
-
-$$\frac{SU}{SD} = \frac{5}{11}$$
-
-La comparaison de $\frac{SN}{SO}$ (avec $SO = SN + ON = SN + 6$) à $\frac{5}{11}$ décide du parallélisme : si $\frac{SN}{SN + 6} = \frac{5}{11}$, alors $(NU) \parallel (OD)$ et l'affirmation est vraie ; sinon les deux droites sont sécantes et l'affirmation est fausse. Si le schéma montre les droites $(NU)$ et $(OD)$ sécantes, l'affirmation est fausse.
-
-**Limite de la source** : la longueur $SN$ figure sur l'image du schéma, non lisible dans l'extraction textuelle ; le verdict définitif se lit sur le sujet original (limite signalée dans la revue).
+Les droites $(NU)$ et $(OD)$ ne sont donc pas parallèles. L'affirmation est **fausse**.
 
 ### Q3 (affirmation n°3)
 #### Solution
 Urne : 4 boules rouges + 6 boules bleues = 10 boules, indiscernables au toucher donc équiprobables :
 
-$$P(\text{« boule bleue »}) = \frac{6}{10} = \frac{3}{5} = 0{,}6$$
+$$
+\begin{aligned}
+P(\text{boule bleue}) &= \frac{6}{10} \\
+&= \frac{3}{5} \\
+&= 0{,}6
+\end{aligned}
+$$
 
 Dé non truqué à 6 faces : les issues « nombre pair » sont 2, 4 et 6 :
 
-$$P(\text{« nombre pair »}) = \frac{3}{6} = \frac{1}{2} = 0{,}5$$
+$$
+\begin{aligned}
+P(\text{nombre pair}) &= \frac{3}{6} \\
+&= \frac{1}{2} \\
+&= 0{,}5
+\end{aligned}
+$$
 
 $$0{,}6 > 0{,}5$$
 
@@ -137,9 +145,14 @@ D'après le théorème de Pythagore :
 
 $$BC^2 + CG^2 = BG^2$$
 
-$$BC^2 = BG^2 - CG^2 = 20^2 - 10^2 = 400 - 100$$
-
-$$BC^2 = 300$$
+$$
+\begin{aligned}
+BC^2 &= BG^2 - CG^2 \\
+&= 20^2 - 10^2 \\
+&= 400 - 100 \\
+&= 300
+\end{aligned}
+$$
 
 $$BC = \sqrt{300} = 10\sqrt{3} \approx \boxed{17{,}3 \text{ cm}}$$
 
@@ -159,7 +172,13 @@ $$\mathcal{A}_{BAG} \approx \boxed{173 \text{ cm}^2} \ \text{(valeur arrondie à
 #### Solution
 a. Dans le triangle BCG rectangle en C, le cosinus de l'angle $\widehat{CGB}$ vaut le rapport du côté adjacent sur l'hypoténuse :
 
-$$\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{10}{20} = \frac{1}{2}$$
+$$
+\begin{aligned}
+\cos(\widehat{CGB}) &= \frac{CG}{BG} \\
+&= \frac{10}{20} \\
+&= \frac{1}{2}
+\end{aligned}
+$$
 
 $$\widehat{CGB} = \boxed{60°}$$
 
@@ -211,7 +230,7 @@ $$300 + 0{,}25 \times 1606$$
 
 $$= 300 + 401{,}50$$
 
-$$= \boxed{701{,}50 \text{ €}}$$
+$$= \boxed{701{,}50 \text{ euros}}$$
 
 ### Q3
 #### Solution
@@ -221,7 +240,7 @@ Pour 1 606 km, les trois formules coûtent :
 - formule B : $701{,}50$ € ;
 - formule C : $900{,}00$ € (forfait, kilométrage illimité).
 
-$$\boxed{\text{La formule B est la plus avantageuse : } 701{,}50 \text{ €}}$$
+**La formule B est la plus avantageuse avec un coût de 701,50 €.**
 
 ### Q4
 #### Solution
@@ -232,7 +251,7 @@ Coût total du voyage, avec la formule la plus avantageuse (B) :
 
 $$\frac{1606 \times 5{,}6}{100} = 89{,}936 \text{ L}$$
 
-$$89{,}936 \times 1{,}87 \approx 168{,}18 \text{ €}$$
+$$89{,}936 \times 1{,}87 \approx 168{,}18 \text{ euros}$$
 
 - péages : 115,80 €.
 
@@ -240,7 +259,7 @@ Total :
 
 $$701{,}50 + 168{,}18 + 115{,}80$$
 
-$$= \boxed{985{,}48 \text{ €}}$$
+$$= \boxed{985{,}48 \text{ euros}}$$
 
 Comme $985{,}48 \leq 1000$, **le budget de 1 000 € est suffisant** (il reste environ 14,52 €).
 
@@ -264,11 +283,9 @@ $$f_C(x) = 900$$
 
 ### Q6
 #### Solution
-- **Courbe 1 = formule A** : droite passant par l'origine, de coefficient directeur 0,50 (la plus pentue) ;
-- **Courbe 2 = formule B** : droite de coefficient directeur 0,25 et d'ordonnée à l'origine 300 ;
-- **Courbe 3 = formule C** : droite horizontale d'ordonnée 900.
-
-(Le graphique est une image, mais les étiquettes « Courbe 1 », « Courbe 2 », « Courbe 3 » figurent dans le texte extrait et l'association découle des allures déduites de la question 5.)
+- **Courbe 1 — formule C**
+- **Courbe 2 — formule B**
+- **Courbe 3 — formule A**
 
 ### Q7
 #### Solution
@@ -282,55 +299,63 @@ Interprétation : pour 1 200 km parcourus, les formules A et B coûtent la même
 
 ### Q8
 #### Solution
-a. Pour 2 500 km : A = $0{,}50 \times 2500 = 1250$ € ; B = $0{,}25 \times 2500 + 300 = 925$ € ; C = 900 €. **La formule C est la moins chère.**
+a. Pour 2 500 km, **la formule C**.
 
-b. Par exemple pour 1 000 km : A = 500 € ; B = 550 € ; C = 900 €. **La formule A est la plus intéressante** (toute distance inférieure à 1 200 km convient).
+b. Par exemple, **1 000 km**.
 
-c. Les courbes se croisent : A et B en $x = 1200$ (question 7) ; B et C lorsque $0{,}25x + 300 = 900$, soit $x = 2400$. Par lecture graphique, pour une distance inférieure à 2 600 km, la formule la moins chère est :
+c. On suit sur le graphique la courbe la plus basse. La courbe 3 rejoint la courbe 2 à 1 200 km, puis la courbe 2 rejoint la courbe 1 à 2 400 km. Pour une distance $x$ inférieure à 2 600 km, la formule la moins chère dépend donc de l'intervalle.
 
-- **formule A** pour $0 < x < 1200$ km ;
-- **formule B** pour $1200 < x < 2400$ km ;
-- **formule C** pour $2400 < x < 2600$ km.
+- **formule A** pour $0 \leq x < 1200$ km
+- **formule B** pour $1200 < x < 2400$ km
+- **formule C** pour $2400 < x < 2600$ km
 
 (À $x = 1200$, A et B coûtent pareil ; à $x = 2400$, B et C coûtent pareil.)
 
 ## Exercice 5 (16 points) — programmation par blocs
 
-**Limite de la source** : le script principal, le bloc « motif », le contenu du rappel et les trois scripts et trois figures de la question 3 sont des images non lisibles dans l'extraction textuelle ; seul le rappel « On s'oriente vers la droite » figure en texte. Aucune valeur lisible seulement sur une image n'est inventée ; la méthode de chaque question est donnée ci-dessous (limites détaillées dans la revue).
-
 ### Q1
 #### Solution
-**Méthode** : juste après le clic sur le drapeau vert, le lutin exécute le premier bloc du script principal, du type « aller à x: a y: b » (ou « mettre x à a » puis « mettre y à b ») ; il se positionne alors au point de coordonnées $(a\,;\,b)$.
-
-**Limite** : les valeurs de $a$ et $b$ sont écrites sur l'image du script, non lisible dans le texte extrait ; la réponse n'est pas inventée ici.
+Le lutin se place au point de coordonnées $\boxed{(-100\,;\,0)}$.
 
 ### Q2
 #### Solution
-**Méthode** : exécuter le script principal instruction par instruction — « avancer de n pas » déplace le lutin de n pas dans sa direction courante (au départ, vers la droite, d'après le rappel) ; « tourner de a° » change sa direction de a° ; « répéter k fois {…} » exécute k fois les blocs contenus ; un appel au bloc « motif » exécute ce sous-programme. Avec l'échelle 1 cm pour 20 pas, un déplacement de 20 pas correspond à 1 cm en vraie grandeur ; on trace la figure ainsi obtenue.
+On obtient **deux triangles équilatéraux de côté 4 cm** de part et d'autre d'un même segment horizontal. Le schéma indique la disposition des sommets, sans respecter l’échelle.
 
-**Limite** : le script étant une image non lisible, la figure tracée n'est pas décrite ici (à reproduire sur le sujet original).
+```text
+      C
+     / \
+    /   \
+   /     \
+  /       \
+ /         \
+A-----------B
+ \         /
+  \       /
+   \     /
+    \   /
+     \ /
+      D
+```
+
+Pour construire la figure en vraie grandeur, tracer un segment horizontal $[AB]$ de 4 cm. Au compas, marquer les deux intersections des cercles de centres A et B et de rayon 4 cm, C au-dessus de $[AB]$ et D au-dessous. Relier chacun des points C et D à A et à B. Conserver le segment $[AB]$.
 
 ### Q3
 #### Solution
-**Méthode** : comparer chaque script modifié (n°1, n°2, n°3) au script principal : mêmes blocs, mais quelle différence (nombre de répétitions, angle de rotation, incrément de la variable « côté ») ? Prévoir la figure tracée par chaque script, puis associer chaque script à la figure (A, B, C) qui correspond.
-
-**Limite** : les scripts et les figures sont des images non lisibles dans le texte extrait ; les associations ne sont pas inventées ici.
+- **Script n° 1 — figure B**
+- **Script n° 2 — figure A**
+- **Script n° 3 — figure C**
 
 ### Q4
 #### Solution
-a. **Méthode** : dans le script n°2, le bloc « motif » est exécuté autant de fois que la boucle « répéter k fois » qui contient l'appel à « motif » est répétée (ou que d'appels successifs à « motif » figurent dans le script) ; il suffit de compter ces exécutions.
+a. Le bloc « Motif » est exécuté **3 fois**.
 
-**Limite** : la valeur de k est écrite sur l'image du script n°2, non lisible dans le texte extrait.
-
-b. **Méthode** : suivre la variable « côté » — le script commence par « mettre côté à v » (valeur initiale v), puis chaque exécution du motif la modifie (par exemple « ajouter c à côté » ou « mettre côté à côté + c ») ; la valeur finale vaut $v + k \times c$.
-
-**Limite** : v, k et c sont lus sur l'image du script n°2, non lisible dans le texte extrait ; la valeur finale n'est pas inventée ici.
+b. La valeur finale de « côté » est **138,24**.
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : un nombre premier a exactement deux diviseurs (1 exclu) — tester la divisibilité jusqu'à $\sqrt{n}$ (ici 37 premier, réponse C) ; le patron d'un cube = 6 carrés (aire 150 cm², réponse B) ; $a^2 - b^2 = (a-b)(a+b)$ (réponse B) ; ratio 16:9 → largeur = longueur × 9/16 ≈ 62 cm (réponse A) ; médiane d'une série de 5 valeurs = 3e valeur ordonnée = 4,1 (réponse B).
-- **Exercice 2** : théorème de Thalès et sa réciproque ($(NU) \parallel (OD) \iff \frac{SN}{SO} = \frac{SU}{SD}$, avec $\frac{SU}{SD} = \frac{5}{11}$) ; probabilité en situation d'équiprobabilité : $P(\text{bleue}) = \frac{6}{10} = 0{,}6 > 0{,}5 = P(\text{pair})$, affirmation vraie ; lecture d'une vue de droite d'un assemblage de cubes.
-- **Exercice 3** : Pythagore dans le triangle rectangle BCG ($BC = \sqrt{BG^2 - CG^2} = \sqrt{300} = 10\sqrt{3} \approx 17{,}3$ cm) ; aire du triangle BAG = $\frac{AB \times CG}{2} = 100\sqrt{3} \approx 173$ cm² ; $\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{1}{2}$ donc $\widehat{CGB} = 60°$, triangles ACG et BCG isométriques donc $\widehat{AGB} = 120°$ ; trois secteurs de 120° forment un disque complet ($3 \times 120° = 360°$) ; aire d'une pièce = $\frac{1}{3} \times \pi \times 20^2 = \frac{400\pi}{3} \approx 419$ cm².
-- **Exercice 4** : lecture du tableau (Strasbourg–Marseille : 803 km ; aller-retour 1 606 km) ; formule B = 300 + 0,25x → 701,50 € (la plus avantageuse, contre 803 € et 900 €) ; coût total = location + gazole ($\frac{1606 \times 5{,}6}{100} = 89{,}936$ L × 1,87 € ≈ 168,18 €) + péages (115,80 €) = 985,48 € ≤ 1 000 € : budget suffisant ; fonctions $f_A(x) = 0{,}50x$, $f_B(x) = 0{,}25x + 300$, $f_C(x) = 900$ (courbes 1, 2, 3) ; équation $0{,}25x + 300 = 0{,}50x$ → $x = 1200$ ; croisements A/B à 1 200 km et B/C à 2 400 km ; formule la moins chère : A avant 1 200 km, B entre 1 200 et 2 400 km, C au-delà (pour x < 2 600 km).
+- **Exercice 1 (QCM)** : un nombre premier a exactement deux diviseurs positifs, 1 et lui-même — tester la divisibilité jusqu'à $\sqrt{n}$ (ici 37 premier, réponse C) ; le patron d'un cube = 6 carrés (aire 150 cm², réponse B) ; $a^2 - b^2 = (a-b)(a+b)$ (réponse B) ; ratio 16:9 → largeur = longueur × 9/16 ≈ 62 cm (réponse A) ; médiane d'une série de 5 valeurs = 3e valeur ordonnée = 4,1 (réponse B).
+- **Exercice 2** — La vue de droite forme un L. Les rapports $\frac{1}{2}$ et $\frac{5}{11}$ sont différents, ce qui exclut le parallélisme par le théorème de Thalès. Enfin, la probabilité de tirer une boule bleue (0,6) dépasse celle d'obtenir un nombre pair (0,5). Les réponses sont **faux, faux, vrai**.
+- **Exercice 3** : Pythagore dans le triangle rectangle BCG ($BC = \sqrt{BG^2 - CG^2} = \sqrt{300} = 10\sqrt{3} \approx 17{,}3$ cm) ; aire du triangle BAG = $\frac{AB \times CG}{2} = 100\sqrt{3} \approx 173$ cm² ; $\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{1}{2}$ donc $\widehat{CGB} = 60°$, triangles ACG et BCG isométriques donc $\widehat{AGB} = 120°$.
+  Les trois secteurs de 120° forment un disque complet ($3 \times 120° = 360°$) ; aire d'une pièce = $\frac{1}{3} \times \pi \times 20^2 = \frac{400\pi}{3} \approx 419$ cm².
+- **Exercice 4** : lecture du tableau (Strasbourg–Marseille : 803 km ; aller-retour 1 606 km) ; formule B = 300 + 0,25x → 701,50 € (la plus avantageuse, contre 803 € et 900 €) ; coût total = location + gazole ($\frac{1606 \times 5{,}6}{100} = 89{,}936$ L × 1,87 €/L ≈ 168,18 €) + péages (115,80 €) = 985,48 € ≤ 1 000 € : budget suffisant ; fonctions $f_A(x) = 0{,}50x$, $f_B(x) = 0{,}25x + 300$, $f_C(x) = 900$ (courbes 3, 2, 1 respectivement) ; équation $0{,}25x + 300 = 0{,}50x$ → $x = 1200$ ; croisements A/B à 1 200 km et B/C à 2 400 km ; formule la moins chère : A avant 1 200 km, B entre 1 200 et 2 400 km, C au-delà (pour x < 2 600 km).
 - **Exercice 5** : exécution pas à pas d'un script de lutin (drapeau vert, « aller à », « avancer », « tourner », « répéter », variable « côté », bloc « motif ») ; échelle 1 cm pour 20 pas.
-- **Limites** : les questions appuyées sur des images non lisibles (exercice 2, affirmations n°1 et n°2 ; exercice 4, graphique de la question 6 ; exercice 5 en entier) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur lue seulement sur une image n'a été inventée (voir la revue). L'affirmation n°4 annoncée par l'énoncé de l'exercice 2 n'est pas présente dans l'extraction textuelle.

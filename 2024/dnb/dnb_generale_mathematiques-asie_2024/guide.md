@@ -4,32 +4,32 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — centre Asie (code 24GENMATAA1) : durée 2 h 00, 100 points, 8 pages, **cinq exercices indépendants** que le candidat peut traiter dans l'ordre de son choix (20 + 18 + 20 + 26 + 16 points). L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice « type collège » l'est aussi) ; le dictionnaire est interdit. Toutes les réponses doivent être justifiées, sauf indication contraire — c'est le cas de tout le QCM de l'exercice 1 et de tout l'exercice 5 (programmation).
+Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — centre Asie (code 24GENMATAA1) : durée 2 h 00, 100 points, 8 pages, **cinq exercices indépendants** que le candidat peut traiter dans l'ordre de son choix (20 + 18 + 20 + 26 + 16 points). L'usage de la calculatrice avec le mode examen activé est autorisé (la calculatrice sans mémoire « type collège » l'est aussi) ; le dictionnaire est interdit. Toutes les réponses doivent être justifiées, sauf indication contraire — c'est le cas du QCM de l'exercice 1, des questions 6, 8 a et 8 b de l'exercice 4 et de tout l'exercice 5 (programmation).
 
 **Thèmes et notions mobilisées**, exercice par exercice :
 
 - **Exercice 1 (20 points, QCM, 5 questions)** : arithmétique (nombre premier), géométrie dans l'espace (patron et aire totale d'un cube), calcul littéral (identité remarquable $a^2 - b^2$), proportionnalité (format d'écran 16:9), statistiques (médiane d'une série de 5 valeurs) ;
-- **Exercice 2 (18 points, 3 affirmations lisibles)** : géométrie dans le plan (théorème de Thalès et sa réciproque), probabilités (équiprobabilité, comparaison de deux probabilités), lecture de vues d'un assemblage de cubes ;
+- **Exercice 2 (18 points, 3 affirmations)** : géométrie dans le plan (théorème de Thalès et sa contraposée), probabilités (équiprobabilité, comparaison de deux probabilités), lecture de vues d'un assemblage de cubes ;
 - **Exercice 3 (20 points, 5 questions)** : théorème de Pythagore, aire d'un triangle, cosinus dans le triangle rectangle, triangles isométriques, angle au centre et secteur circulaire, pavage d'un disque par trois secteurs identiques ;
 - **Exercice 4 (26 points, 8 questions en deux parties)** : lecture d'un tableau de distances, calcul de coûts (part fixe + part proportionnelle), budget (consommation de carburant, péages), fonctions affine et constante, équation du premier degré, lecture graphique et comparaison de courbes ;
 - **Exercice 5 (16 points, 4 questions)** : programmation par blocs avec un lutin (position initiale, tracé d'une figure, variantes de script, boucle et variable « côté »).
 
 **Difficulté et gestion du temps** : 2 h pour 5 exercices et 25 questions, soit environ 4 à 5 minutes par question en moyenne. Commencer par l'exercice 1 (QCM rapide, 20 points sans justification) et par l'exercice 4 partie A (calculs directs) ; garder l'exercice 3 (géométrie) pour le milieu de l'épreuve, il rapporte 20 points bien balisés (Pythagore, puis angles, puis disque). L'exercice 5 se traite vite si l'on exécute les scripts posément. **Questions à ne pas manquer** : tout le QCM de l'exercice 1, l'affirmation n°3 de l'exercice 2 (probabilités), les questions 1 à 3 de l'exercice 3 (Pythagore, aire, 60°), les questions 1 à 4 de l'exercice 4 partie A.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (les dessins de l'exercice 2 — assemblage de cubes, vue de droite proposée, schéma de l'affirmation n°2 —, le graphique de la question 6 de l'exercice 4, et l'ensemble des scripts, blocs, rappels et figures de l'exercice 5). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (voir la revue). L'énoncé de l'exercice 2 annonce quatre affirmations ; l'extraction textuelle n'en contient que trois.
-
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
-**Rappel de cours.** Un entier naturel est premier s'il admet exactement deux diviseurs positifs distincts (1 et lui-même) ; pour savoir si $n$ est premier, il suffit de tester les diviseurs premiers inférieurs ou égaux à $\sqrt{n}$. Le patron d'un cube d'arête $a$ est formé de 6 carrés de côté $a$. L'identité remarquable $a^2 - b^2 = (a-b)(a+b)$ factorise une différence de deux carrés. Un ratio 16:9 signifie $\frac{\text{longueur}}{\text{largeur}} = \frac{16}{9}$. Pour une série de 5 valeurs, la médiane est la 3e valeur de la série ordonnée par ordre croissant.
+**Rappel de cours.** Un entier naturel est premier s'il admet exactement deux diviseurs positifs distincts (1 et lui-même) ; pour savoir si un entier $n \geq 2$ est premier, il suffit de tester les diviseurs premiers inférieurs ou égaux à $\sqrt{n}$. Le patron d'un cube d'arête $a$ est formé de 6 carrés de côté $a$. L'identité remarquable $a^2 - b^2 = (a-b)(a+b)$ factorise une différence de deux carrés. Un ratio 16:9 signifie $\frac{\text{longueur}}{\text{largeur}} = \frac{16}{9}$. Pour une série de 5 valeurs, la médiane est la 3e valeur de la série ordonnée par ordre croissant.
 
 ### Q1
 > [!INDICATION]
-> Combien de diviseurs positifs distincts admet un nombre premier ? Lequel des quatre nombres proposés en a moins (ou plus) ?
+> Combien de diviseurs positifs distincts admet un nombre premier ? Quels nombres peut-on éliminer d'emblée ?
 
 > [!INDICATION]
-> Pour chaque candidat restant, tester la divisibilité par 2, 3, 5 — cela suffit car $\sqrt{37} < 7$.
+> Pour chaque entier $n$ restant, tester les diviseurs premiers jusqu'à $\sqrt{n}$ inclus.
 
 #### Solution
 Un nombre premier est un entier naturel supérieur ou égal à 2 qui admet exactement deux diviseurs positifs distincts (1 et lui-même).
@@ -44,7 +44,7 @@ $$\boxed{37 \text{ est le seul nombre premier proposé}}$$
 **Réponse C.**
 
 > [!METHODE]
-> Pour tester si $n$ est premier : chercher un diviseur premier de $n$ inférieur ou égal à $\sqrt{n}$ ; s'il n'y en a pas, $n$ est premier. Ne jamais oublier que 1 n'est pas premier.
+> Pour un entier $n \geq 2$, on cherche un diviseur premier inférieur ou égal à $\sqrt{n}$. S'il n'y en a aucun, $n$ est premier. En effet, si $n$ était le produit de deux entiers supérieurs à 1, l'un des deux au moins serait inférieur ou égal à $\sqrt{n}$ et aurait un diviseur premier.
 
 ### Q2
 > [!INDICATION]
@@ -65,7 +65,7 @@ $$= \boxed{150 \text{ cm}^2}$$
 **Réponse B.**
 
 > [!PIEGE]
-> 125 cm² (proposition A) est le **volume** du cube ($5^3$), pas l'aire du patron : ne pas confondre aire et volume. 100 cm² oublierait une face.
+> Le volume du cube est de $5^3 = 125$ cm³. Pour le patron, 125 cm² correspond à cinq faces et 100 cm² à quatre faces. Il en faut six.
 
 ### Q3
 > [!INDICATION]
@@ -84,7 +84,9 @@ $$4x^2 - 9 = \boxed{(2x - 3)(2x + 3)}$$
 **Réponse B.**
 
 > [!PIEGE]
-> La proposition A, $(4x-3)(4x+3)$, développerait en $16x^2 - 9$ : c'est $4x^2$ qu'il faut écrire comme un carré, soit $(2x)^2$, pas $(4x)^2$. La proposition C, $(2x-3)^2$, développerait en $4x^2 - 12x + 9$.
+> La proposition A, $(4x-3)(4x+3)$, se développe en $16x^2 - 9$. Le carré à reconnaître est $4x^2 = (2x)^2$.
+>
+> La proposition C, $(2x-3)^2$, se développe en $4x^2 - 12x + 9$.
 
 ### Q4
 > [!INDICATION]
@@ -132,9 +134,9 @@ $$\boxed{\text{médiane} = 4{,}1}$$
 
 ## Exercice 2 (18 points) — affirmations
 
-**Rappel de cours.** Théorème de Thalès (configuration « triangle » de sommet S, avec N sur [SO] et U sur [SD]) : si $(NU) \parallel (OD)$, alors $\frac{SN}{SO} = \frac{SU}{SD} = \frac{NU}{OD}$ ; réciproquement, si $\frac{SN}{SO} = \frac{SU}{SD}$, alors $(NU) \parallel (OD)$. En situation d'équiprobabilité (boules indiscernables au toucher, dé non truqué), la probabilité d'un événement vaut $\frac{\text{effectif favorable}}{\text{effectif total}}$. La vue de droite d'un assemblage de cubes s'obtient en regardant l'assemblage depuis la droite, perpendiculairement à la face avant.
+**Rappel de cours.** Théorème de Thalès (configuration « triangle » de sommet S, avec N sur [SO] et U sur [SD]) : si $(NU) \parallel (OD)$, alors $\frac{SN}{SO} = \frac{SU}{SD} = \frac{NU}{OD}$ ; réciproquement, si $\frac{SN}{SO} = \frac{SU}{SD}$, alors $(NU) \parallel (OD)$. En situation d'équiprobabilité (boules indiscernables au toucher, dé non truqué), la probabilité d'un événement vaut $\frac{\text{effectif favorable}}{\text{effectif total}}$. La vue de droite d'un assemblage de cubes s'obtient en regardant l'assemblage depuis la droite, dans une direction parallèle à la face avant.
 
-L'énoncé annonce quatre affirmations ; l'extraction textuelle du sujet n'en contient que trois (affirmations n°1 à n°3 ci-dessous). Si une quatrième affirmation figure sur le sujet original, elle n'est pas lisible dans le texte extrait (limite signalée dans la revue).
+Le sujet annonce quatre affirmations, mais la page 3 n'en présente que trois.
 
 ### Q1 (affirmation n°1)
 > [!INDICATION]
@@ -144,36 +146,32 @@ L'énoncé annonce quatre affirmations ; l'extraction textuelle du sujet n'en co
 > Comparer case par case le dessin proposé avec la vue de droite attendue : hauteur de chaque colonne = nombre maximal de cubes empilés à cette position.
 
 #### Solution
-**Limite de la source** : l'assemblage de quatre cubes en perspective cavalière et le dessin proposé comme « vue de droite » sont des images non lisibles dans l'extraction textuelle ; le verdict (affirmation vraie ou fausse) ne se déduit pas du texte seul et n'est pas inventé ici.
-
-**Méthode** : la vue de droite s'obtient en regardant l'assemblage depuis la droite, perpendiculairement à la « face avant » indiquée sur le dessin. Chaque position vue de droite donne une colonne de carrés dont la hauteur est le nombre maximal de cubes empilés à cette position. On compare le dessin proposé case par case avec cette vue de droite attendue : l'affirmation est vraie si et seulement si les carrés coïncident exactement (mêmes positions, mêmes hauteurs).
+L'affirmation est **fausse**. Vue de droite, la rangée avant montre deux carrés superposés, car le cube du haut reste visible. À l'arrière, on ne voit qu'un carré au sol. La vue forme donc un L de trois carrés, alors que le dessin proposé ne montre que deux carrés côte à côte.
 
 ### Q2 (affirmation n°2)
 > [!INDICATION]
-> Sur le schéma, quels points sont alignés avec S de chaque côté ? La réciproque de Thalès ramène le parallélisme de (NU) et (OD) à une égalité de deux rapports : lesquels ?
+> Quels points sont alignés avec S sur chacun des deux côtés du triangle SOD ? Que signifierait le parallélisme de $(NU)$ et $(OD)$ pour les rapports de longueurs ?
 
 > [!INDICATION]
-> Calculer $\frac{SU}{SD}$ à partir de $SU = 5$ cm et $UD = 6$ cm ($SD = SU + UD = 11$ cm), puis comparer à $\frac{SN}{SO}$ avec $ON = 6$ cm.
+> Que signifient les deux marques identiques sur $[SN]$ et $[NO]$ ? Calculer $\frac{SN}{SO}$ et $\frac{SU}{SD}$, puis les comparer.
 
 #### Solution
-Données lisibles dans le texte : $ON = 6$ cm, $SU = 5$ cm, $UD = 6$ cm. La position des points S, N, U, E, O, D sur le schéma est une image non lisible.
+Dans le triangle SOD, N appartient à $[SO]$ et U à $[SD]$. Le codage indique que $SN = ON = 6$ cm. Ainsi, $SO = 12$ cm et $SD = 5 + 6 = 11$ cm.
 
-**Méthode** : dans la configuration de Thalès de sommet S (points S, N, O alignés d'une part, S, U, D alignés d'autre part), la réciproque du théorème de Thalès s'écrit :
+Si $(NU)$ et $(OD)$ étaient parallèles, le théorème de Thalès donnerait $\frac{SN}{SO} = \frac{SU}{SD}$. Or les deux rapports sont différents.
 
-$$(NU) \parallel (OD) \iff \frac{SN}{SO} = \frac{SU}{SD}$$
+$$
+\begin{aligned}
+\frac{SN}{SO} &= \frac{6}{12} \\
+&= \frac{1}{2} \\
+\frac{SU}{SD} &= \frac{5}{11}
+\end{aligned}
+$$
 
-On calcule d'abord, d'après le texte :
-
-$$SD = SU + UD = 5 + 6 = 11 \text{ cm}$$
-
-$$\frac{SU}{SD} = \frac{5}{11}$$
-
-La comparaison de $\frac{SN}{SO}$ (avec $SO = SN + ON = SN + 6$) à $\frac{5}{11}$ décide du parallélisme : si $\frac{SN}{SN + 6} = \frac{5}{11}$, alors $(NU) \parallel (OD)$ et l'affirmation est vraie ; sinon les deux droites sont sécantes et l'affirmation est fausse. Si le schéma montre les droites $(NU)$ et $(OD)$ sécantes, l'affirmation est fausse.
-
-**Limite de la source** : la longueur $SN$ figure sur l'image du schéma, non lisible dans l'extraction textuelle ; le verdict définitif se lit sur le sujet original (limite signalée dans la revue).
+Les droites $(NU)$ et $(OD)$ ne sont donc pas parallèles. L'affirmation est **fausse**.
 
 > [!METHODE]
-> Dès qu'une figure comporte deux droites sécantes en S portant des points alignés de part et d'autre (S, N, O et S, U, D), penser Thalès — et réciproquement pour démontrer un parallélisme : on montre l'égalité des rapports, pas l'inverse.
+> Pour exclure un parallélisme, il suffit de montrer qu'une égalité imposée par le théorème de Thalès est fausse. C'est la contraposée du théorème.
 
 ### Q3 (affirmation n°3)
 > [!INDICATION]
@@ -185,22 +183,34 @@ La comparaison de $\frac{SN}{SO}$ (avec $SO = SN + ON = SN + 6$) à $\frac{5}{11
 #### Solution
 Urne : 4 boules rouges + 6 boules bleues = 10 boules, indiscernables au toucher donc équiprobables :
 
-$$P(\text{« boule bleue »}) = \frac{6}{10} = \frac{3}{5} = 0{,}6$$
+$$
+\begin{aligned}
+P(\text{boule bleue}) &= \frac{6}{10} \\
+&= \frac{3}{5} \\
+&= 0{,}6
+\end{aligned}
+$$
 
 Dé non truqué à 6 faces : les issues « nombre pair » sont 2, 4 et 6 :
 
-$$P(\text{« nombre pair »}) = \frac{3}{6} = \frac{1}{2} = 0{,}5$$
+$$
+\begin{aligned}
+P(\text{nombre pair}) &= \frac{3}{6} \\
+&= \frac{1}{2} \\
+&= 0{,}5
+\end{aligned}
+$$
 
 $$0{,}6 > 0{,}5$$
 
 L'affirmation est **vraie**.
 
 > [!PIEGE]
-> Ne pas comparer $\frac{6}{10}$ à $\frac{3}{6}$ « en croix » sans rapporter au même dénominateur : $\frac{3}{6} = \frac{5}{10}$, et $\frac{6}{10} > \frac{5}{10}$. Comparer les effectifs (6 contre 3) sans rapporter aux totaux (10 et 6) serait l'erreur classique.
+> Comparer seulement les effectifs favorables (6 contre 3) ferait oublier que les totaux diffèrent. On peut mettre les fractions au même dénominateur, car $\frac{3}{6} = \frac{5}{10}$, ou comparer les produits en croix puisque les dénominateurs sont positifs. Ici, $6 \times 6 > 3 \times 10$.
 
 ## Exercice 3 (20 points) — géométrie
 
-**Rappel de cours.** Théorème de Pythagore : dans un triangle rectangle, le carré de l'hypoténuse égale la somme des carrés des deux autres côtés. Aire d'un triangle = $\frac{\text{base} \times \text{hauteur}}{2}$. Dans un triangle rectangle, $\cos(\text{angle}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$, et $\cos 60° = \frac{1}{2}$. Deux triangles sont isométriques si deux côtés et l'angle compris sont respectivement égaux (critère SAS). Un secteur de disque de rayon $R$ et d'angle au centre $\theta$ (en degrés) a pour aire $\frac{\theta}{360} \times \pi R^2$. Autour d'un point, la somme des angles vaut 360°.
+**Rappel de cours.** Théorème de Pythagore : dans un triangle rectangle, le carré de l'hypoténuse égale la somme des carrés des deux autres côtés. Aire d'un triangle = $\frac{\text{base} \times \text{hauteur}}{2}$. Dans un triangle rectangle, $\cos(\text{angle}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$, et $\cos 60° = \frac{1}{2}$. Deux triangles sont isométriques si deux côtés et l'angle compris sont respectivement égaux (critère côté-angle-côté). Un secteur de disque de rayon $R$ et d'angle au centre $\theta$ (en degrés) a pour aire $\frac{\theta}{360} \times \pi R^2$. Autour d'un point, la somme des angles vaut 360°.
 
 ### Q1
 > [!INDICATION]
@@ -216,9 +226,14 @@ D'après le théorème de Pythagore :
 
 $$BC^2 + CG^2 = BG^2$$
 
-$$BC^2 = BG^2 - CG^2 = 20^2 - 10^2 = 400 - 100$$
-
-$$BC^2 = 300$$
+$$
+\begin{aligned}
+BC^2 &= BG^2 - CG^2 \\
+&= 20^2 - 10^2 \\
+&= 400 - 100 \\
+&= 300
+\end{aligned}
+$$
 
 $$BC = \sqrt{300} = 10\sqrt{3} \approx \boxed{17{,}3 \text{ cm}}$$
 
@@ -256,11 +271,17 @@ $$\mathcal{A}_{BAG} \approx \boxed{173 \text{ cm}^2} \ \text{(valeur arrondie à
 #### Solution
 a. Dans le triangle BCG rectangle en C, le cosinus de l'angle $\widehat{CGB}$ vaut le rapport du côté adjacent sur l'hypoténuse :
 
-$$\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{10}{20} = \frac{1}{2}$$
+$$
+\begin{aligned}
+\cos(\widehat{CGB}) &= \frac{CG}{BG} \\
+&= \frac{10}{20} \\
+&= \frac{1}{2}
+\end{aligned}
+$$
 
 $$\widehat{CGB} = \boxed{60°}$$
 
-b. Les triangles ACG et BCG ont $AC = CB$, le côté $CG$ en commun et un angle droit en C : ils sont isométriques (critère SAS), donc $\widehat{AGC} = \widehat{CGB} = 60°$. Les points A, C, B étant alignés avec C entre A et B, la demi-droite [GC) est intérieure à l'angle $\widehat{AGB}$ :
+b. Les triangles ACG et BCG ont $AC = CB$, le côté $CG$ en commun et un angle droit en C : ils sont isométriques (critère côté-angle-côté), donc $\widehat{AGC} = \widehat{CGB} = 60°$. Les points A, C, B étant alignés avec C entre A et B, la demi-droite [GC) est intérieure à l'angle $\widehat{AGB}$ :
 
 $$\widehat{AGB} = \widehat{AGC} + \widehat{CGB} = 60° + 60°$$
 
@@ -271,7 +292,7 @@ $$\widehat{AGB} = \boxed{120°}$$
 
 ### Q4
 > [!INDICATION]
-> Quelle est la forme d'une pièce : un secteur de disque de centre G. Quel est son rayon ? Son angle au centre ?
+> Quelle est la forme d'une pièce ? Repérer le centre de l'arc, le rayon et l'angle au centre.
 
 > [!INDICATION]
 > Que vaut $3 \times \widehat{AGB}$ ? Que peut-on reconstituer avec trois secteurs identiques de même centre et de même rayon ?
@@ -311,7 +332,7 @@ $$\mathcal{A}_{\text{pièce}} \approx \boxed{419 \text{ cm}^2} \ \text{(valeur a
 
 ## Exercice 4 (26 points) — location de voiture
 
-**Rappel de cours.** Lecture d'un tableau à double entrée : la distance entre deux villes se lit à l'intersection de la ligne et de la colonne correspondantes (tableau symétrique). Coût d'une formule = part fixe + part proportionnelle au kilométrage. Volume de carburant consommé = distance $\times \frac{\text{consommation (L/100 km)}}{100}$ ; prix du carburant = volume $\times$ prix au litre. Une fonction affine $f(x) = ax + b$ a pour courbe une droite de pente $a$ et d'ordonnée à l'origine $b$ ; une fonction constante a une courbe horizontale. Sur un graphique de coûts, la courbe la plus basse est la moins chère ; les changements de formule la moins chère se lisent aux points de croisement des courbes.
+**Rappel de cours.** Lecture d'un tableau à double entrée : le tableau ne donne chaque distance qu'une fois. Repérer la ville située le plus bas sur la diagonale, puis suivre sa ligne jusqu'à la colonne de l'autre ville. Coût d'une formule = part fixe + part proportionnelle au kilométrage. Volume de carburant consommé = distance $\times \frac{\text{consommation (L/100 km)}}{100}$ ; prix du carburant = volume $\times$ prix au litre. Une fonction affine $f(x) = ax + b$ a pour courbe une droite de pente $a$ et d'ordonnée à l'origine $b$ ; une fonction constante a une courbe horizontale. Sur un graphique de coûts, la courbe la plus basse est la moins chère ; les changements de formule la moins chère se lisent aux points de croisement des courbes.
 
 D'après le tableau des distances, la distance entre Strasbourg et Marseille est de 803 km.
 
@@ -337,7 +358,7 @@ $$300 + 0{,}25 \times 1606$$
 
 $$= 300 + 401{,}50$$
 
-$$= \boxed{701{,}50 \text{ €}}$$
+$$= \boxed{701{,}50 \text{ euros}}$$
 
 ### Q3
 > [!INDICATION]
@@ -350,7 +371,7 @@ Pour 1 606 km, les trois formules coûtent :
 - formule B : $701{,}50$ € ;
 - formule C : $900{,}00$ € (forfait, kilométrage illimité).
 
-$$\boxed{\text{La formule B est la plus avantageuse : } 701{,}50 \text{ €}}$$
+**La formule B est la plus avantageuse avec un coût de 701,50 €.**
 
 ### Q4
 > [!INDICATION]
@@ -367,7 +388,7 @@ Coût total du voyage, avec la formule la plus avantageuse (B) :
 
 $$\frac{1606 \times 5{,}6}{100} = 89{,}936 \text{ L}$$
 
-$$89{,}936 \times 1{,}87 \approx 168{,}18 \text{ €}$$
+$$89{,}936 \times 1{,}87 \approx 168{,}18 \text{ euros}$$
 
 - péages : 115,80 €.
 
@@ -375,12 +396,12 @@ Total :
 
 $$701{,}50 + 168{,}18 + 115{,}80$$
 
-$$= \boxed{985{,}48 \text{ €}}$$
+$$= \boxed{985{,}48 \text{ euros}}$$
 
 Comme $985{,}48 \leq 1000$, **le budget de 1 000 € est suffisant** (il reste environ 14,52 €).
 
 > [!PIEGE]
-> Ne pas oublier un poste de dépense : le budget concerne le **voyage entier** (location + carburant + péages), pas seulement la location. Ne pas confondre consommation (5,6 L pour 100 km) et volume total : il faut multiplier par la distance parcourue (aller-retour, 1 606 km).
+> Ne pas oublier un poste de dépense : le budget concerne le **voyage entier** (location + carburant + péages), pas seulement la location. Ne pas confondre consommation (5,6 L pour 100 km) et volume total : on multiplie 5,6 L par le nombre de centaines de kilomètres parcourues, soit $\frac{1606}{100}$.
 
 **Partie B — Étude des formules**
 
@@ -405,17 +426,15 @@ $$f_C(x) = 900$$
 
 ### Q6
 > [!INDICATION]
-> Quelle courbe passe par l'origine ? Laquelle a une ordonnée à l'origine non nulle ? Laquelle est horizontale ?
+> Quelle courbe passe par l'origine ? Laquelle coupe l'axe des ordonnées à 300 € ? Laquelle est horizontale ?
 
 > [!INDICATION]
 > Associer : pente 0,50 (la plus forte, droite passant par l'origine) → formule A ; pente 0,25 avec ordonnée à l'origine 300 → formule B ; constante 900 → formule C.
 
 #### Solution
-- **Courbe 1 = formule A** : droite passant par l'origine, de coefficient directeur 0,50 (la plus pentue) ;
-- **Courbe 2 = formule B** : droite de coefficient directeur 0,25 et d'ordonnée à l'origine 300 ;
-- **Courbe 3 = formule C** : droite horizontale d'ordonnée 900.
-
-(Le graphique est une image, mais les étiquettes « Courbe 1 », « Courbe 2 », « Courbe 3 » figurent dans le texte extrait et l'association découle des allures déduites de la question 5.)
+- **Courbe 1 — formule C**
+- **Courbe 2 — formule B**
+- **Courbe 3 — formule A**
 
 ### Q7
 > [!INDICATION]
@@ -441,21 +460,21 @@ Interprétation : pour 1 200 km parcourus, les formules A et B coûtent la même
 > a. Calculer les trois coûts pour $x = 2500$ km (A : 0,50x ; B : 0,25x + 300 ; C : 900) et conclure.
 
 > [!INDICATION]
-> b. Toute distance inférieure à 1 200 km rend A la moins chère : en choisir une et vérifier que A < B et A < C.
+> b. Choisir une distance située à gauche du point de croisement des courbes de A et B, puis vérifier que la courbe de A est aussi sous celle de C.
 
 > [!INDICATION]
-> c. Repérer les croisements : A = B en $x = 1200$ (question 7) ; B = C lorsque $0{,}25x + 300 = 900$. Sur chaque intervalle entre croisements, quelle courbe est la plus basse ?
+> c. Suivre de gauche à droite la courbe la plus basse et lire l'abscisse de chaque point où une autre courbe prend le relais.
 
 #### Solution
-a. Pour 2 500 km : A = $0{,}50 \times 2500 = 1250$ € ; B = $0{,}25 \times 2500 + 300 = 925$ € ; C = 900 €. **La formule C est la moins chère.**
+a. Pour 2 500 km, **la formule C**.
 
-b. Par exemple pour 1 000 km : A = 500 € ; B = 550 € ; C = 900 €. **La formule A est la plus intéressante** (toute distance inférieure à 1 200 km convient).
+b. Par exemple, **1 000 km**.
 
-c. Les courbes se croisent : A et B en $x = 1200$ (question 7) ; B et C lorsque $0{,}25x + 300 = 900$, soit $x = 2400$. Par lecture graphique, pour une distance inférieure à 2 600 km, la formule la moins chère est :
+c. On suit sur le graphique la courbe la plus basse. La courbe 3 rejoint la courbe 2 à 1 200 km, puis la courbe 2 rejoint la courbe 1 à 2 400 km. Pour une distance $x$ inférieure à 2 600 km, la formule la moins chère dépend donc de l'intervalle.
 
-- **formule A** pour $0 < x < 1200$ km ;
-- **formule B** pour $1200 < x < 2400$ km ;
-- **formule C** pour $2400 < x < 2600$ km.
+- **formule A** pour $0 \leq x < 1200$ km
+- **formule B** pour $1200 < x < 2400$ km
+- **formule C** pour $2400 < x < 2600$ km
 
 (À $x = 1200$, A et B coûtent pareil ; à $x = 2400$, B et C coûtent pareil.)
 
@@ -464,18 +483,14 @@ c. Les courbes se croisent : A et B en $x = 1200$ (question 7) ; B et C lorsque 
 
 ## Exercice 5 (16 points) — programmation par blocs
 
-**Rappel de cours.** Au clic sur le drapeau vert, le script principal s'exécute de haut en bas. « aller à x: a y: b » place le lutin au point de coordonnées $(a\,;\,b)$ ; « avancer de n pas » le déplace de n pas dans sa direction courante (au départ, vers la droite) ; « tourner de a° » change sa direction de a° ; « répéter k fois {…} » exécute k fois les blocs contenus ; « mettre côté à v » initialise la variable « côté », « ajouter c à côté » l'incrémente de c ; un bloc défini « motif » est un sous-programme exécuté à chaque appel. Échelle de l'énoncé : 1 cm pour 20 pas.
-
-**Limite de la source** : le script principal, le bloc « motif », le contenu du rappel et les trois scripts et trois figures de la question 3 sont des images non lisibles dans l'extraction textuelle ; seul le rappel « On s'oriente vers la droite » figure en texte. Aucune valeur lisible seulement sur une image n'est inventée ; la méthode de chaque question est donnée ci-dessous (limites détaillées dans la revue).
+**Rappel de cours.** Au clic sur le drapeau vert, le script principal s'exécute de haut en bas. « aller à x: a y: b » place le lutin au point de coordonnées $(a\,;\,b)$ ; « avancer de n pas » le déplace de n pas dans sa direction courante (au départ, vers la droite) ; « tourner de a° » change sa direction de a° ; « répéter k fois {…} » exécute k fois les blocs contenus ; « mettre côté à v » initialise la variable « côté », « mettre côté à côté × 1,2 » multiplie sa valeur par 1,2 ; un bloc défini « motif » est un sous-programme exécuté à chaque appel. Échelle de l'énoncé : 1 cm pour 20 pas.
 
 ### Q1
 > [!INDICATION]
 > Quel est le premier bloc exécuté juste après le clic sur le drapeau vert ? Quelles coordonnées donne-t-il au lutin ?
 
 #### Solution
-**Méthode** : juste après le clic sur le drapeau vert, le lutin exécute le premier bloc du script principal, du type « aller à x: a y: b » (ou « mettre x à a » puis « mettre y à b ») ; il se positionne alors au point de coordonnées $(a\,;\,b)$.
-
-**Limite** : les valeurs de $a$ et $b$ sont écrites sur l'image du script, non lisible dans le texte extrait ; la réponse n'est pas inventée ici.
+Le lutin se place au point de coordonnées $\boxed{(-100\,;\,0)}$.
 
 ### Q2
 > [!INDICATION]
@@ -485,56 +500,82 @@ c. Les courbes se croisent : A et B en $x = 1200$ (question 7) ; B et C lorsque 
 > Convertir en vraie grandeur : 20 pas = 1 cm. Tracer la figure obtenue.
 
 #### Solution
-**Méthode** : exécuter le script principal instruction par instruction — « avancer de n pas » déplace le lutin de n pas dans sa direction courante (au départ, vers la droite, d'après le rappel) ; « tourner de a° » change sa direction de a° ; « répéter k fois {…} » exécute k fois les blocs contenus ; un appel au bloc « motif » exécute ce sous-programme. Avec l'échelle 1 cm pour 20 pas, un déplacement de 20 pas correspond à 1 cm en vraie grandeur ; on trace la figure ainsi obtenue.
+Chaque déplacement de 80 pas correspond à $80 \div 20 = 4$ cm. Après les trois premiers déplacements et les trois rotations de 120° vers la gauche, le lutin retrouve son point de départ et sa direction initiale. La seconde boucle le fait tourner vers la droite.
 
-**Limite** : le script étant une image non lisible, la figure tracée n'est pas décrite ici (à reproduire sur le sujet original).
+On obtient **deux triangles équilatéraux de côté 4 cm** de part et d'autre d'un même segment horizontal. Le schéma indique la disposition des sommets, sans respecter l’échelle.
+
+```text
+      C
+     / \
+    /   \
+   /     \
+  /       \
+ /         \
+A-----------B
+ \         /
+  \       /
+   \     /
+    \   /
+     \ /
+      D
+```
+
+Pour construire la figure en vraie grandeur, tracer un segment horizontal $[AB]$ de 4 cm. Au compas, marquer les deux intersections des cercles de centres A et B et de rayon 4 cm, C au-dessus de $[AB]$ et D au-dessous. Relier chacun des points C et D à A et à B. Conserver le segment $[AB]$.
 
 > [!METHODE]
 > Pour exécuter un script sans erreur : maintenir à jour la position (x ; y) et la direction du lutin après chaque bloc, et dérouler les boucles « répéter » une à une.
 
 ### Q3
 > [!INDICATION]
-> Pour chaque script modifié (n°1, n°2, n°3), repérer la différence avec le script principal : nombre de répétitions, angle de rotation, incrément de la variable « côté ».
+> Dans chacun des trois scripts, quelle instruction suit l'appel au bloc « Motif » ? Modifie-t-elle la position du lutin, la longueur du côté ou la direction du lutin ?
 
 > [!INDICATION]
 > Prévoir la figure tracée par chaque script (exécution pas à pas comme en question 2), puis associer chaque script à la figure (A, B, C) correspondante.
 
 #### Solution
-**Méthode** : comparer chaque script modifié (n°1, n°2, n°3) au script principal : mêmes blocs, mais quelle différence (nombre de répétitions, angle de rotation, incrément de la variable « côté ») ? Prévoir la figure tracée par chaque script, puis associer chaque script à la figure (A, B, C) qui correspond.
+- **Script n° 1 — figure B**
+- **Script n° 2 — figure A**
+- **Script n° 3 — figure C**
 
-**Limite** : les scripts et les figures sont des images non lisibles dans le texte extrait ; les associations ne sont pas inventées ici.
+> [!METHODE]
+> Le motif se termine au point de départ, dans la direction initiale, stylo levé. Dans le script n° 1, le lutin avance de 100 pas sans tracer de trait entre les motifs. Dans le script n° 2, les côtés grandissent à chaque tour et le point de départ reste fixe. Dans le script n° 3, les rotations de 120° répartissent les six triangles autour d'un même sommet et forment un hexagone régulier.
 
 ### Q4
 > [!INDICATION]
-> a. Dans le script n°2, combien de fois la boucle « répéter k fois » contenant l'appel au bloc « motif » est-elle exécutée ?
+> a. Combien d'appels au bloc « Motif » y a-t-il dans un tour de la boucle du script n° 2 ? Combien de tours sont prévus ?
 
 > [!INDICATION]
-> b. Quelles sont la valeur initiale de « côté » (bloc « mettre côté à v ») et son incrément à chaque exécution du motif ? La valeur finale vaut $v + k \times c$.
+> b. Relever la valeur initiale de « côté » et appliquer la multiplication après chaque appel au bloc « Motif », y compris le dernier.
 
 #### Solution
-a. **Méthode** : dans le script n°2, le bloc « motif » est exécuté autant de fois que la boucle « répéter k fois » qui contient l'appel à « motif » est répétée (ou que d'appels successifs à « motif » figurent dans le script) ; il suffit de compter ces exécutions.
+a. Le bloc « Motif » est exécuté **3 fois**.
 
-**Limite** : la valeur de k est écrite sur l'image du script n°2, non lisible dans le texte extrait.
+b. Après chaque tracé, le script multiplie « côté » par 1,2.
 
-b. **Méthode** : suivre la variable « côté » — le script commence par « mettre côté à v » (valeur initiale v), puis chaque exécution du motif la modifie (par exemple « ajouter c à côté » ou « mettre côté à côté + c ») ; la valeur finale vaut $v + k \times c$.
+$$
+\begin{aligned}
+80 \times 1{,}2 &= 96 \\
+96 \times 1{,}2 &= 115{,}2 \\
+115{,}2 \times 1{,}2 &= 138{,}24
+\end{aligned}
+$$
 
-**Limite** : v, k et c sont lus sur l'image du script n°2, non lisible dans le texte extrait ; la valeur finale n'est pas inventée ici.
+Le troisième motif est donc tracé avec un côté de 115,2 pas. La valeur finale de « côté » est **138,24**.
 
 > [!METHODE]
-> Pour suivre une variable dans un script : faire un tableau d'avancement (valeur initiale, modification à chaque tour de boucle, valeur après chaque exécution du bloc « motif »).
+> Pour suivre une variable dans une boucle, noter sa valeur avant chaque tracé puis après chaque mise à jour.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **QCM (exercice 1)** : un nombre premier a exactement deux diviseurs (1 exclu), on teste jusqu'à $\sqrt{n}$ ; patron d'un cube = 6 carrés ; $a^2 - b^2 = (a-b)(a+b)$ ; ratio 16:9 → largeur = longueur $\times \frac{9}{16}$ ; médiane de 5 valeurs = 3e valeur ordonnée.
-- **Vrai/faux (exercice 2)** : Thalès et sa réciproque ($(NU) \parallel (OD) \iff \frac{SN}{SO} = \frac{SU}{SD}$) ; probabilité = effectif favorable / effectif total en équiprobabilité, comparer en réduisant au même dénominateur ; vue de droite d'un assemblage de cubes (colonnes de carrés).
-- **Géométrie (exercice 3)** : repérer le triangle rectangle (ici BCG, rectangle en C) et appliquer Pythagore ($BC = \sqrt{BG^2 - CG^2} = \sqrt{300} \approx 17{,}3$ cm) ; aire d'un triangle = $\frac{\text{base} \times \text{hauteur}}{2}$ avec la bonne hauteur (ici CG) ; $\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{1}{2}$ donc $\widehat{CGB} = 60°$ ; isométrie (SAS) des triangles ACG et BCG donc $\widehat{AGB} = 120°$ ; trois secteurs de 120° pavent un disque ($3 \times 120° = 360°$) ; aire d'une pièce = $\frac{1}{3} \times \pi \times 20^2 = \frac{400\pi}{3} \approx 419$ cm².
-- **Problème concret (exercice 4)** : lire un tableau de distances (Strasbourg–Marseille : 803 km, aller-retour 1 606 km) ; formules de coût $f_A(x) = 0{,}50x$, $f_B(x) = 0{,}25x + 300$, $f_C(x) = 900$ ; budget = location (B : 701,50 €) + gazole (89,936 L × 1,87 € ≈ 168,18 €) + péages (115,80 €) = 985,48 € ≤ 1 000 € ; équation A = B → $x = 1200$ ; B = C → $x = 2400$ ; moins chère : A avant 1 200 km, B entre 1 200 et 2 400 km, C au-delà (pour x < 2 600 km).
+- **QCM (exercice 1)** : un nombre premier a exactement deux diviseurs positifs, 1 et lui-même. On teste jusqu'à $\sqrt{n}$ ; patron d'un cube = 6 carrés ; $a^2 - b^2 = (a-b)(a+b)$ ; ratio 16:9 → largeur = longueur $\times \frac{9}{16}$ ; médiane de 5 valeurs = 3e valeur ordonnée.
+- **Exercice 2** — La vue de droite forme un L. Les rapports $\frac{1}{2}$ et $\frac{5}{11}$ sont différents, ce qui exclut le parallélisme par le théorème de Thalès. Enfin, la probabilité de tirer une boule bleue (0,6) dépasse celle d'obtenir un nombre pair (0,5). Les réponses sont **faux, faux, vrai**.
+- **Géométrie (exercice 3)** : repérer le triangle rectangle (ici BCG, rectangle en C) et appliquer Pythagore ($BC = \sqrt{BG^2 - CG^2} = \sqrt{300} \approx 17{,}3$ cm) ; aire d'un triangle = $\frac{\text{base} \times \text{hauteur}}{2}$ avec la bonne hauteur (ici CG) ; $\cos(\widehat{CGB}) = \frac{CG}{BG} = \frac{1}{2}$ donc $\widehat{CGB} = 60°$ ; égalité des triangles ACG et BCG donc $\widehat{AGB} = 120°$.
+  Les trois secteurs de 120° pavent un disque ($3 \times 120° = 360°$) ; aire d'une pièce = $\frac{1}{3} \times \pi \times 20^2 = \frac{400\pi}{3} \approx 419$ cm².
+- **Problème concret (exercice 4)** : lire un tableau de distances (Strasbourg–Marseille : 803 km, aller-retour 1 606 km) ; formules de coût $f_A(x) = 0{,}50x$, $f_B(x) = 0{,}25x + 300$, $f_C(x) = 900$ ; budget = location (B : 701,50 €) + gazole (89,936 L × 1,87 €/L ≈ 168,18 €) + péages (115,80 €) = 985,48 € ≤ 1 000 € ; équation A = B → $x = 1200$ ; B = C → $x = 2400$ ; moins chère : A avant 1 200 km, B entre 1 200 et 2 400 km, C au-delà (pour x < 2 600 km).
 - **Programmation (exercice 5)** : exécution pas à pas d'un script (position, direction, boucles, variables, sous-programme « motif ») ; échelle 1 cm pour 20 pas.
 
 **Pré-requis à revoir** : diviseurs et nombres premiers ; aires (carré, cube, triangle) ; calcul littéral et identités remarquables ; proportionnalité ; médiane ; théorème de Thalès ; probabilités ; Pythagore et cosinus ; isométrie de triangles ; secteur circulaire ; fonctions affine et constante, équations du premier degré, lecture graphique ; algorithmique par blocs (lutin).
 
-**Questions classiques transposables à d'autres sujets** : QCM entier de l'exercice 1 (premier, patron de cube, $a^2-b^2$, ratio 16:9, médiane) ; comparaison de probabilités (affirmation n°3) ; Thalès réciproque (affirmation n°2) ; Pythagore + aire + angles + secteur (exercice 3, très classique au DNB) ; formules de location, budget, croisements de courbes (exercice 4) ; exécution de script avec boucle et variable (exercice 5).
-
-**Limites** : les questions appuyées sur des images non lisibles (exercice 2, affirmations n°1 et n°2 — dessins et schéma ; exercice 4, graphique de la question 6 ; exercice 5 en entier — scripts, blocs et figures) ont été traitées par la méthode, avec les réponses déductibles du texte ; aucune valeur lue seulement sur une image n'a été inventée, et l'affirmation n°4 annoncée par l'énoncé de l'exercice 2 n'est pas présente dans l'extraction textuelle. La revue détaille ces limites.
+**Questions classiques transposables à d'autres sujets** : QCM entier de l'exercice 1 (premier, patron de cube, $a^2-b^2$, ratio 16:9, médiane) ; comparaison de probabilités (affirmation n°3) ; contraposée du théorème de Thalès (affirmation n°2) ; Pythagore + aire + angles + secteur (exercice 3, très classique au DNB) ; formules de location, budget, croisements de courbes (exercice 4) ; exécution de script avec boucle et variable (exercice 5).
