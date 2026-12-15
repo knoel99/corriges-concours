@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure une heure et vaut 50 points. Comptez 30 minutes et 25 points pour chaque discipline, sur la même copie.
@@ -21,7 +23,7 @@ La physique-chimie aborde la montée des eaux, la composition d’un noyau, la d
 
 #### Solution
 
-- **Les inondations côtières deviennent plus fréquentes** lorsque le niveau marin moyen augmente.
+- En l’absence de mesures d’adaptation, **les inondations côtières deviennent plus fréquentes** lorsque le niveau marin moyen augmente.
 - **L’eau de mer peut s’infiltrer dans les eaux souterraines** et en dégrader la qualité.
 
 > [!METHODE]
@@ -118,7 +120,7 @@ Le **schéma A** correspond au document 1. Le pied mâle libère ses cellules se
 
 #### Solution
 
-**Proposition 1. L’idotée joue un rôle dans la reproduction de l’algue rouge en transportant les cellules sexuelles mâles vers les cellules sexuelles femelles.**
+**Proposition 1. L’idotée joue un rôle dans la reproduction de l’algue rouge, en transportant les cellules sexuelles mâles vers les cellules sexuelles femelles.**
 
 **Les ovules sont fixés** au pied femelle (document 1). **Des cellules sexuelles mâles adhèrent au corps** de l’idotée (document 2). Elle pourrait donc les amener jusqu’aux ovules en se déplaçant entre les algues.
 
