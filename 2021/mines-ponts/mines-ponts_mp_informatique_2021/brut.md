@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve de 3 heures comporte 30 questions en deux parties indépendantes. Sur le tablier européen, on code les motifs par des entiers et on cherche un plus court chemin dans un graphe de motifs. Sur le tablier en bande, on montre que les motifs résolubles forment un langage rationnel en construisant un automate qui vérifie les traces de parties.
@@ -45,7 +47,7 @@ let numeros_europeens : int list =
 ### Q4
 #### Solution
 
-Les numéros sont **$z-1$ à gauche, $z+1$ à droite, $z+8$ en haut, $z-8$ en bas**, lorsque les voisins correspondants existent.
+Lorsque les voisins existent, leurs numéros sont **$z-1$ à gauche et $z+1$ à droite**. Verticalement, on obtient **$z+8$ en haut et $z-8$ en bas**.
 
 ### 1.2 — Motifs
 
@@ -64,7 +66,9 @@ let numero_vers_ponctuel (z:int) : ponctuel =
 
 ```ocaml
 let numeros_vers_motif (l:int list) : motif =
-  List.fold_left (fun m z -> m lor (numero_vers_ponctuel z)) 0 l
+  List.fold_left
+    (fun m z -> if numero_interieur z then m lor (numero_vers_ponctuel z) else m)
+    0 l
 ```
 
 ### Q7
@@ -78,7 +82,9 @@ let motif_europeen : motif =
 ### Q8
 #### Solution
 
-Pour $m>0$, soit $r$ le rang du bit à 1 de plus faible poids. Dans $m-1$, les bits de rang strictement supérieur à $r$ sont inchangés, le bit $r$ vaut 0 et les bits de rang inférieur valent 1. Ainsi `m land (m-1)` est $m$ privé de son seul bit de rang $r$. Le résultat est nul exactement quand ce bit était l'unique bit à 1. Le test `m > 0` exclut le motif vide. **La fonction caractérise donc les motifs ponctuels.**
+Pour $m>0$, soit $r$ le rang du bit à 1 de plus faible poids. Dans $m-1$, les bits de rang strictement supérieur à $r$ sont inchangés, le bit $r$ vaut 0 et les bits de rang inférieur valent 1.
+
+Ainsi `m land (m-1)` est $m$ privé de son seul bit de rang $r$. Le résultat est nul exactement quand ce bit était l'unique bit à 1. Le test `m > 0` exclut le motif vide. **La fonction caractérise donc les motifs ponctuels.**
 
 ### Q9
 #### Solution
@@ -194,7 +200,7 @@ La strate initiale est à distance 0, ce qui traite aussi `mi = mf`. L'accessibi
 ### Q17
 #### Solution
 
-**Oui.** Les sommets du graphe orienté sont les motifs et il y a un arc de $m$ à $m'$ lorsque $m'$ résulte d'un coup composé depuis $m$. Chaque arc compte pour un coup.
+**Oui.** Les sommets du graphe orienté sont les motifs. Il y a un arc de $m$ à $m'$ si un coup composé permet ce passage. Chaque arc compte pour un coup.
 
 Supposons qu'à l'entrée de `parcours s l`, `l` soit la liste des sommets de distance $s$ et que `d` contienne exactement ceux de distance au plus $s$, avec leurs distances. Tout voisin nouvellement inséré est à distance au plus $s+1$ et n'est pas à distance au plus $s$. Réciproquement, tout sommet à distance $s+1$ a sur un plus court chemin un prédécesseur à distance $s$. `strate` construit donc exactement la couche suivante. L'invariant étant vrai pour la couche de `mi`, il s'agit d'un **parcours en largeur par strates**.
 
@@ -238,7 +244,9 @@ La majoration fournie donne **$S=5$**, indépendamment de $n$ et $k$.
 ### Q22
 #### Solution
 
-Posons $g_j=\varphi^{|j-k|}$. Un saut de $a$ à $c$ par-dessus $b$ supprime les poids $g_a,g_b$ et ajoute $g_c$. Pour $d=|c-k|$, la distance de $a$ à $k$ est au plus $d+2$ et celle de $b$ au plus $d+1$. Comme $0<\varphi<1$,
+Posons $g_j=\varphi^{|j-k|}$. Un saut supprime les poids du départ $a$ et de la case sautée $b$, puis ajoute celui de l'arrivée $c$.
+
+Posons $d=|c-k|$. Par l'inégalité triangulaire, $|a-k|\le d+2$ et $|b-k|\le d+1$. Comme $0<\varphi<1$,
 
 $$g_a+g_b\ge \varphi^d(\varphi^2+\varphi).$$
 
@@ -301,14 +309,18 @@ Pour $C,D\in\Delta$, on forme, en lisant du bas vers le haut et sans la ligne 0 
 
 En effet, dans une trace ces listes décrivent les mêmes coups franchissant la coupure entre les deux colonnes, dans le même ordre chronologique. Cela prouve la nécessité.
 
-Réciproquement, prenons une partie témoin de $C$ dont on garde le tablier jusqu'à $C$ inclus, et une partie témoin de $D$ dont on garde le tablier à partir de $D$ inclus. Juxtaposons ces deux morceaux. Dans chaque chronologie, écartons les coups entièrement extérieurs au morceau gardé. Les coups traversant la coupure se correspondent dans l'ordre : on réunit leurs deux portions en un seul saut, de même sens sur trois cases consécutives. Entre deux tels sauts, ainsi qu'avant le premier et après le dernier, on exécute les coups internes de chaque morceau dans leur ordre. Ils n'agissent pas sur l'autre morceau. Chaque moitié conserve donc ses états successifs aux coups qui la touchent, et les sauts réunis sont légaux. Les ordres en colonne sont conservés ; les pointeurs à la coupure sont corrects par la condition 3. **La partie ainsi recollée a les colonnes consécutives $C,D$.**
+Réciproquement, dans une partie témoin de $C$, gardons le tablier jusqu'à $C$ inclus. Dans une partie témoin de $D$, gardons le tablier à partir de $D$ inclus. Juxtaposons ces deux morceaux. Dans chaque chronologie, écartons les coups entièrement extérieurs au morceau gardé. Les coups traversant la coupure se correspondent dans l'ordre : on réunit leurs deux portions en un seul saut, de même sens sur trois cases consécutives. Entre deux tels sauts, ainsi qu'avant le premier et après le dernier, on exécute les coups internes de chaque morceau dans leur ordre. Ils n'agissent pas sur l'autre morceau. Chaque moitié conserve donc ses états successifs aux coups qui la touchent, et les sauts réunis sont légaux. Les ordres en colonne sont conservés ; les pointeurs à la coupure sont corrects par la condition 3. **La partie ainsi recollée a les colonnes consécutives $C,D$.**
 
 ### Q28
 #### Solution
 
-Notons $I$ l'ensemble des colonnes de $\Delta$ dont toutes les entrées marquées sont de rang $\mathrm{i}$, et $F$ celui des colonnes dont toutes les entrées marquées sont de rang $\mathrm{iii}$. Ce sont les conditions pour qu'aucun coup ne dépasse, respectivement, le bord gauche et le bord droit. Une colonne sans entrée marquée satisfait les deux conditions.
+Notons $I$ l'ensemble des colonnes de $\Delta$ dont toutes les entrées marquées sont de rang $\mathrm{i}$. Notons $F$ celui des colonnes dont toutes les entrées marquées sont de rang $\mathrm{iii}$. Ce sont les conditions pour qu'aucun coup ne dépasse, respectivement, le bord gauche et le bord droit. Une colonne sans entrée marquée satisfait les deux conditions.
 
-Un mot non vide $C_1\cdots C_n$ est une trace **si et seulement si** $C_1\in I$, $C_n\in F$ et chaque paire consécutive satisfait Q27. La nécessité résulte de la construction des traces. Pour la réciproque, on peut commencer une trace par $C_1$ : on tronque à gauche un témoin de cette colonne, puisque aucun coup ne franchit la coupure. À partir d'une trace commençant par $C_1\cdots C_j$, le recollement de Q27, après $C_j$ et avant une occurrence témoin de $C_{j+1}$, prolonge ce préfixe d'une colonne. Enfin, on tronque après $C_n$ sans couper de coup, car $C_n\in F$.
+Un mot non vide $C_1\cdots C_n$ est une trace **si et seulement si** $C_1\in I$, $C_n\in F$ et chaque paire consécutive satisfait Q27. La nécessité résulte de la construction des traces.
+
+Pour la réciproque, on tronque à gauche un témoin de $C_1$, puisqu'aucun coup ne franchit la coupure. À partir d'une trace commençant par $C_1\cdots C_j$, le recollement de Q27 après $C_j$ et avant une occurrence témoin de $C_{j+1}$ prolonge ce préfixe d'une colonne.
+
+Enfin, on tronque après $C_n$ sans couper de coup, car $C_n\in F$.
 
 L'automate a un état initial non final $s$ et un état par colonne de $\Delta$. On met :
 
