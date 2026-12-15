@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de STI2D étudie l’éclairage d’un nouvel accès piéton à la cité scolaire Sud d’Amiens. La partie commune vérifie l’autonomie énergétique des candélabres solaires. La partie SIN étudie leur programmation par liaison série, leur adressage IPv4 et les conséquences du choix d’une alimentation autonome. Le sujet prévoit une heure de préparation et vingt minutes d’interrogation, dont dix minutes d’exposé.
