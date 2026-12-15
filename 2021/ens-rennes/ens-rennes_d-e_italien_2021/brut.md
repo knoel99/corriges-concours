@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La version (Q1) porte sur le télétravail et la disparition des temps de transition, d’après Simona Mirano (*Il Sole 24 Ore*, 2 octobre 2020). Le thème (Q2) traite des revendications des enfants d’immigrés pour le droit du sol en Italie, d’après Alberto Pizzoli (*L’Obs*, 25 août 2020). L’expression écrite s’appuie sur un article de Martina Santamaria consacré à l’enquête *Covid Generation* (*L’Espresso*, 4 décembre 2020). Q3 et Q4 correspondent aux questions 1 et 2 de la partie III, qui demandent chacune une réponse de 225 à 275 mots en italien.
@@ -47,7 +49,7 @@ Dei 5,3 milioni di stranieri residenti in Italia nel 2019, circa 1,3 milioni han
 
 L’indagine Covid Generation, condotta da 201 studenti dell’Università dell’Insubria, raccoglie le risposte di giovani di 109 province italiane. Ne emerge l’immagine di una generazione inquieta che cerca di reagire.
 
-Il 57% degli intervistati ha provato angoscia e preoccupazione. Il 23% riferisce un peggioramento dei rapporti familiari o di coppia. Il rimpianto per le occasioni perdute può convivere con lo spirito di adattamento. L’82% guarda al futuro con pessimismo e teme ripercussioni sull’occupazione. Il 13,2% vorrebbe trasferirsi all’estero. Per Karin Mecca, sarebbe un fallimento per l’Italia vedere partire i giovani che ha formato. Nel suo corso molti studenti non riuscivano nemmeno a trovare un tirocinio.
+Il 57% degli intervistati ha provato angoscia e preoccupazione. Il 23% riferisce un peggioramento dei rapporti familiari e di coppia. Il rimpianto per le occasioni perdute può convivere con lo spirito di adattamento. L’82% guarda al futuro con pessimismo e teme ripercussioni sull’occupazione. Il 13,2% vorrebbe trasferirsi all’estero. Per Karin Mecca, sarebbe un fallimento per l’Italia vedere partire i giovani che ha formato. Nel suo corso molti studenti non riuscivano nemmeno a trovare un tirocinio.
 
 La maggioranza apprezza l’operato del personale sanitario e delle forze politiche e considera in genere adeguate le misure contro il contagio. Secondo Chiara Gorla e Karin Mecca, i giovani hanno osservato con scrupolo le regole, a dispetto dell’immagine di irresponsabilità diffusa dai media. Karin ritiene che, nella seconda ondata, alcuni abbiano avvertito il bisogno di oltrepassare limiti prima accettati. Le due studentesse affermano anche che la loro generazione non si è sentita rappresentata dallo Stato. Senza indicazioni precise, molte università hanno dovuto improvvisare. Il 65% dei partecipanti considera allarmistica l’informazione. Chiara deplora in particolare che i dati vengano talvolta diffusi senza spiegazioni.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve réunit trois textes de presse de 2020. Dans la **version**, Simona Mirano étudie les effets du télétravail sur notre rapport au temps (*Il Sole 24 Ore*, 2 octobre). Dans le **thème**, Alberto Pizzoli présente la revendication du droit du sol par des enfants d’immigrés en Italie (*L’Obs*, 25 août). Pour l’**expression écrite**, Martina Santamaria rapporte les résultats d’une enquête sur l’expérience des jeunes Italiens pendant la pandémie et donne la parole à deux de ses organisatrices (*L’Espresso*, 4 décembre).
@@ -44,7 +46,7 @@ La leçon à en tirer est que nous devons nous réapproprier de petits moments d
 > [!PIEGE]
 > « Senza soluzione di continuità » signifie ici « sans interruption ». « Sede di lavoro » désigne le lieu de travail où l’on se rend habituellement. « Percezione della fatica » porte sur le ressenti et se rend naturellement par « la fatigue s’est fait davantage sentir ». Le participe « fait » suivi d’un infinitif est invariable.
 
-Le féminin « tra queste » se comprend à partir du sens. La numérisation et le télétravail sont deux exemples des transformations annoncées. « Notamment » permet de rattacher ces exemples à leur antécédent sans alourdir la phrase française. À la fin, « déplacement virtuel » prolonge l’image du trajet en désignant le créneau qu’on réserverait entre deux activités.
+Le sujet porte « tra queste », mais la reprise de « alcuni processi », masculin pluriel, appellerait « tra questi ». La numérisation et le télétravail sont deux exemples des transformations annoncées. « Notamment » permet de rattacher ces exemples à leur antécédent sans alourdir la phrase française. À la fin, « déplacement virtuel » prolonge l’image du trajet en désignant le créneau qu’on réserverait entre deux activités.
 
 ## Partie II — Thème
 
@@ -100,7 +102,7 @@ Dans la première réponse, distinguez les résultats du questionnaire des propo
 
 L’indagine Covid Generation, condotta da 201 studenti dell’Università dell’Insubria, raccoglie le risposte di giovani di 109 province italiane. Ne emerge l’immagine di una generazione inquieta che cerca di reagire.
 
-Il 57% degli intervistati ha provato angoscia e preoccupazione. Il 23% riferisce un peggioramento dei rapporti familiari o di coppia. Il rimpianto per le occasioni perdute può convivere con lo spirito di adattamento. L’82% guarda al futuro con pessimismo e teme ripercussioni sull’occupazione. Il 13,2% vorrebbe trasferirsi all’estero. Per Karin Mecca, sarebbe un fallimento per l’Italia vedere partire i giovani che ha formato. Nel suo corso molti studenti non riuscivano nemmeno a trovare un tirocinio.
+Il 57% degli intervistati ha provato angoscia e preoccupazione. Il 23% riferisce un peggioramento dei rapporti familiari e di coppia. Il rimpianto per le occasioni perdute può convivere con lo spirito di adattamento. L’82% guarda al futuro con pessimismo e teme ripercussioni sull’occupazione. Il 13,2% vorrebbe trasferirsi all’estero. Per Karin Mecca, sarebbe un fallimento per l’Italia vedere partire i giovani che ha formato. Nel suo corso molti studenti non riuscivano nemmeno a trovare un tirocinio.
 
 La maggioranza apprezza l’operato del personale sanitario e delle forze politiche e considera in genere adeguate le misure contro il contagio. Secondo Chiara Gorla e Karin Mecca, i giovani hanno osservato con scrupolo le regole, a dispetto dell’immagine di irresponsabilità diffusa dai media. Karin ritiene che, nella seconda ondata, alcuni abbiano avvertito il bisogno di oltrepassare limiti prima accettati. Le due studentesse affermano anche che la loro generazione non si è sentita rappresentata dallo Stato. Senza indicazioni precise, molte università hanno dovuto improvvisare. Il 65% dei partecipanti considera allarmistica l’informazione. Chiara deplora in particolare che i dati vengano talvolta diffusi senza spiegazioni.
 
