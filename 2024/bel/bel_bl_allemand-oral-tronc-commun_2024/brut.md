@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’oral commun d’allemand est un **compte rendu de documents** de coefficient 2. La préparation dure 1 h 30 et le passage devant le jury 30 minutes. La notice de la session 2024 mentionne quatre candidats et deux textes de presse.
+L’oral commun d’allemand est un **compte rendu de documents** de coefficient 2. La préparation dure 1 h 30 et le passage devant le jury 30 minutes, dont 20 minutes d’exposé et 10 minutes de questions. Le jury recense quatre personnes présentes et deux articles pour l’ensemble de la session. [Rapport du jury de l’ENS, session 2024](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_allemand_epreuve_commune.pdf)
 
-**Les deux articles et la consigne donnée aux candidats manquent.** Les repères Q1 à Q3 désignent des étapes de travail. Les formulations allemandes portent uniquement sur les informations de la notice.
+**Les versions distribuées et le libellé exact de la consigne restent indisponibles.** Les repères Q1 à Q3 désignent des étapes de travail à partir du rapport du jury.
 
 **Problématique de méthode** — Wo endet die Wiedergabe einer Aussage und wo beginnt ihre Deutung?
 
@@ -17,30 +19,39 @@ L’oral commun d’allemand est un **compte rendu de documents** de coefficient
 ### Q1
 #### Solution
 
-**Identifier les supports.** On sait seulement que les deux textes sont des articles de presse. L’année 2024 est celle de l’épreuve. Les dates de publication restent inconnues.
+**Identifier les supports.** Le rapport indique les titres, les journaux et le mois de publication des deux articles.
 
-Für die gemeinsame mündliche Deutschprüfung 2024 werden zwei Pressetexte genannt. Wer die Beiträge verfasst hat, wo und wann sie erschienen sind und wovon sie handeln, geht aus der Übersicht nicht hervor.
+- *Frankfurter Allgemeine Zeitung* (FAZ), « Macron entdeckt den Osten Deutschlands ». L’édition en ligne est datée du 26 mai 2024 et signée Eckart Lohse, Michaela Wiegel et Matthias Wyssuwa. [Article de la FAZ](https://www.faz.net/aktuell/politik/inland/emmanuel-macron-in-dresden-er-will-die-freundschaft-zum-osten-staerken-19741659.html)
+- *Süddeutsche Zeitung*, « AfD verliert gegen Verfassungsschutz », mai 2024, sous le titre relevé par le jury. Un article de Christoph Koopmann sur le même arrêt, au titre légèrement différent, est paru le 13 mai. [Article de la Süddeutsche Zeitung](https://www.sueddeutsche.de/politik/afd-urteil-muenster-verfassungsschutz-ovg-rechtsextremismus-1.7210770)
 
 ### Q2
 #### Solution
 
-**Restituer l’information en précisant sa source.** La notice attribue le décompte au jury dans la phrase « Le jury dénombre quatre candidats et deux textes de presse. »
+**Restituer l’information en précisant sa source.** Le rapport fait état de quatre personnes présentes et de deux articles proposés.
 
-In der Übersicht heißt es, die Prüfungskommission nenne vier Prüflinge und zwei Pressetexte.
+Im Jurybericht heißt es, es habe vier Prüflinge und zwei Pressetexte gegeben.
 
-Ces chiffres concernent le déroulement de l’épreuve. Ils ne renseignent sur le propos d’aucun des deux articles.
+**Restitution des thèmes d’après le jury.**
+
+- **FAZ** — Der Artikel befasst sich mit Emmanuel Macrons Deutschlandreise und der symbolischen Bedeutung seines Besuchs in den neuen Bundesländern. Dabei geht es um seine Rede in Dresden und um die Frage, welchen Platz Ostdeutschland in den deutsch-französischen Beziehungen einnimmt.
+- **Süddeutsche Zeitung** — Der Artikel behandelt die Niederlage der AfD vor Gericht und die Folgen des Urteils. Der Verfassungsschutz durfte die Partei weiter beobachten. Der Fall wirft die Frage auf, mit welchen Mitteln sich die Demokratie schützen lässt.
 
 ### Q3
 #### Solution
 
-**Délimiter la portée de l’énoncé.**
+**Préciser le tirage et proposer un angle de commentaire.**
 
-Die Zahl der Texte bezieht sich auf die Prüfung insgesamt. Wie viele Texte die einzelnen Prüflinge bearbeiten sollten, bleibt offen. Selbst wenn allen beide Texte vorgelegen hätten, wäre damit noch nicht gesagt, dass ein Vergleich verlangt war.
+Die Zahl der Texte bezieht sich auf die Prüfung insgesamt. Jede Person zog einen Artikel per Los. Dem Bericht zufolge wurden zu jedem der beiden Artikel zwei Kandidatinnen geprüft.
 
-**Relance d’entraînement** — *Schließen Sie also aus, dass die Prüflinge die beiden Beiträge vergleichen sollten?*
+Le jury admet un commentaire composé ou linéaire. Les pistes suivantes s’appuient sur les thèmes relevés dans son rapport.
 
-Nein, das schließe ich nicht aus. Ein Vergleich käme durchaus infrage. Um zu wissen, ob er verlangt wurde, müsste ich den genauen Wortlaut der Aufgabe kennen.
+- **FAZ** — *Inwiefern lenkt Macrons Rede in Dresden den Blick auf einen oft übersehenen Teil der deutsch-französischen Beziehungen?* Die Beziehungen zwischen Frankreich und der DDR sind ein historischer Bezugspunkt, um die symbolische Bedeutung von Macrons Auftritt in Dresden zu erklären.
+- **Süddeutsche Zeitung** — *Welche Möglichkeiten und Grenzen des Demokratieschutzes zeigt das Urteil?* Am Beispiel der Überwachung einer Partei lässt sich erläutern, wie der Staat einen Verdacht auf verfassungsfeindliche Bestrebungen prüft und welche Rolle dabei die gerichtliche Kontrolle spielt. [Arrêt du 13 mai 2024, OVG de Rhénanie-du-Nord–Westphalie](https://nrwe.justiz.nrw.de/ovgs/ovg_nrw/j2024/5_A_1218_22_Urteil_20240513.html)
+
+**Relance d’entraînement sur le second article** — *Was lässt sich aus dem Urteil über ein mögliches Parteiverbot schließen?*
+
+Das Urteil betrifft die Beobachtung der Partei. Selbst wenn sich der Verdacht erhärten würde, wäre die Frage eines Parteiverbots damit noch nicht entschieden.
 
 ## Bilan
 
-**La notice atteste deux textes de presse pour la session.** Elle ne précise ni leur répartition entre les quatre candidats ni le travail demandé à chacun. Le résumé, la problématique et le commentaire propres à chaque article restent indéterminables sans les supports.
+Le rapport permet d’identifier les deux articles et d’esquisser un commentaire pour chacun. **Le compte rendu détaillé de chaque sujet exige la version effectivement distribuée.**
