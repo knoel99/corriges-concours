@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 8 - Kit Smart Pie - ITEC 2024 2024 · Corrigé
+# Bac technologique STI2D — 8 - Kit Smart Pie - ITEC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -144,4 +146,4 @@ Selon les critères du DTR7, la conversion **prolonge l’usage d’un vélo exi
 
 ## Bilan
 
-Le kit permet de réemployer un vélo avec une transmission compacte et une couronne dimensionnée pour le cas simulé. Pour valider l’usage domicile-travail, il reste à établir que l’énergie disponible couvre le trajet dans les conditions d’assistance retenues.
+Le kit permet de réemployer un vélo avec une transmission compacte et une couronne dimensionnée pour le cas simulé. À 20 km/h avec 200 W fournis en continu à la roue, les 14,7 km d’autonomie ne suffisent pas pour l’aller-retour de 24 km. Pour évaluer l’autonomie en conditions réelles, il reste à déterminer la puissance moyenne demandée au moteur sur ce trajet.
