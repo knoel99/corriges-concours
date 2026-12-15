@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Concision et ambiguïté** est une composition de quatre heures, commune aux filières MP et MPI, sans calculatrice. Les 34 questions portent sur les calculs acceptants des automates finis. Le miroir et un produit d’automates permettent d’étudier puis de détecter l’ambiguïté. Deux familles de langages servent ensuite à comparer les nombres d’états nécessaires selon les contraintes imposées à l’automate.
@@ -352,7 +354,19 @@ On suppose désormais $n\ge 2$ et $A$ non ambigu reconnaissant $K_n$. Soit $q$ l
 
 #### Solution
 
-La première moitié de la suite reprend les mots de l’étape précédente et la seconde leur ajoute $\alpha_n$. Dans les trois blocs où au moins un des deux mots appartient à la première moitié, seuls les anciens symboles peuvent être communs. Dans le dernier bloc, les deux mots partagent toujours $\alpha_n$. Ainsi, en notant $\mathbf 1_{n-1}$ la matrice de uns du sujet,
+Posons $m=2^{n-1}$ et notons $t_0,\ldots,t_{m-1}$ les mots de l’étape précédente. Pour $0\le i<m$, on a $s_i=t_i$ et $s_{m+i}=t_i\alpha_n$.
+
+Fixons $i,j$ entre $0$ et $m-1$. Dans les trois blocs où au moins un des deux mots est dans la première moitié, les lettres communes sont exactement celles de $t_i$ et $t_j$. On obtient donc
+
+$$
+\begin{aligned}
+M_n[i,j]&=M_{n-1}[i,j]\\
+M_n[i,m+j]&=M_{n-1}[i,j]\\
+M_n[m+i,j]&=M_{n-1}[i,j]
+\end{aligned}
+$$
+
+À la position $(m+i,m+j)$, les deux mots contiennent $\alpha_n$ et le coefficient vaut $1$. En notant $\mathbf 1_{n-1}$ la matrice de uns du sujet, on obtient
 
 $$
 \boxed{M_n=\begin{pmatrix}
