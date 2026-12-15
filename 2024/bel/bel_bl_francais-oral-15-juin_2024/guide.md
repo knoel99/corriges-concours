@@ -4,24 +4,28 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Le feuillet du 15 juin manque.** Le calendrier de l’ENS annonce l’oral de français ce jour-là. La notice locale signale une erreur HTTP 404 lors de la collecte de `bl_sujets_oraux_francais_15062024.pdf`. Elle ne contient aucun extrait. On ignore combien de textes ont été proposés, lesquels et avec quelles limites.
 
-D’après l’extrait du rapport de 2024 d’Olivier Bertrand et Marine Le Bail, l’épreuve commune consiste à **expliquer un texte français**. Le candidat dispose de **1 h 30 de préparation**, puis de **30 minutes de passage**, dont **20 minutes de présentation** et **10 minutes d’entretien**.
+D’après le rapport de 2024 d’Olivier Bertrand et Marine Le Bail, l’épreuve commune consiste à **expliquer un texte français**. Le candidat dispose de **1 h 30 de préparation**, puis de **30 minutes de passage**, dont **20 minutes de présentation** et **10 minutes d’entretien**.
 
 Q1 à Q3 sont des repères de méthode pour ces trois temps. Aucune question numérotée ne figure dans la notice. Le seul exemple littéraire du guide provient d’une fiche datée du **11 juin 2024**. Il sert à travailler sur la portée d’un adjectif.
 
 ### Q1
 > [!INDICATION]
-> Sur une fiche de tirage, quels renseignements permettent de retrouver la première et la dernière phrase du passage dans le livre ?
+> Sur une fiche de tirage, quels renseignements permettent de retrouver les premiers et les derniers mots du passage dans le livre ?
 
 > [!INDICATION]
 > Lire les deux extrémités du passage. Qui parle à chacune d’elles ? Qu’a appris, compris ou commencé à soupçonner le lecteur entre les deux ?
 
 #### Solution
 
-**Préparer l’explication en 1 h 30.** Les fiches conservées des 10 au 14 juin comportent des rubriques « TEXTE 1 », « TEXTE 2 » et « Choix du texte ». Quand le choix est chiffré, il renvoie à une proposition sur la même fiche. La référence peut désigner un poème entier ou délimiter un extrait par ses premiers et ses derniers mots. La pagination dépend de l’édition. En changeant d’édition, on vérifie donc les deux bornes dans le texte.
+**Préparer l’explication en 1 h 30.** Chaque fiche de tirage propose deux textes de genres différents, l’un d’avant 1800 et l’autre d’après. Le candidat indique son choix au jury lors du passage.
+
+Les fiches conservées des 10 au 14 juin comportent des rubriques « TEXTE 1 », « TEXTE 2 » et « Choix du texte ». Quand le choix est chiffré, il renvoie à une proposition sur la même fiche. La référence peut désigner un poème entier ou délimiter un extrait par ses premiers et ses derniers mots. La pagination dépend de l’édition. En changeant d’édition, on vérifie donc les deux bornes dans le texte.
 
 Une fois le passage retrouvé, voici une répartition possible du temps de préparation.
 
@@ -47,16 +51,16 @@ Une fois le passage retrouvé, voici une répartition possible du temps de prép
 
 #### Solution
 
-**Construire les 20 minutes de présentation.** L’introduction situe brièvement le passage, en précise la situation de parole et prépare sa lecture à voix haute. Pour faire entendre une phrase longue, retrouver le sujet et le verbe principal avant de marquer les pauses. Dans un dialogue, faire percevoir à qui s’adresse chaque réplique. La question de lecture peut alors partir d’une difficulté que l’auditeur vient d’entendre.
+**Construire les 20 minutes de présentation.** L’introduction situe brièvement le passage dans l’œuvre, en précise la situation de parole et comprend sa lecture intégrale à voix haute, sauf interruption par le jury. Pour faire entendre une phrase longue, retrouver le sujet et le verbe principal avant de marquer les pauses. Dans un dialogue, faire percevoir à qui s’adresse chaque réplique. Après la lecture, présenter les mouvements du passage et formuler la question de lecture. Elle peut partir d’une difficulté que l’auditeur vient d’entendre.
 
 **Rappel de cours.** Un mouvement est une étape dans la progression du texte. Un alinéa ou une nouvelle strophe donne un indice de découpage. Sa valeur se vérifie en expliquant ce qui change de part et d’autre de la coupure. Une même voix peut, par exemple, passer du récit d’un événement au jugement qu’elle porte sur lui.
 
 Dans le développement, situer chaque citation, en expliquer d’abord le sens littéral, puis faire entendre ce que sa forme ajoute. Si une tournure revient, préciser ce qui a changé depuis sa première apparition. Une transition réussie indique pourquoi l’explication doit désormais tenir compte d’un fait nouveau.
 
 > [!METHODE]
-> **Exercice sur la fiche du 11 juin 2024, page 2, en haut, texte 2.** La fiche donne les premiers mots d’un passage des *Misérables* de Victor Hugo, « Le Thénardier était un homme petit ». À l’oral, faire entendre *un homme petit*, puis essayer *un petit homme*. Cette seconde formulation sert uniquement à la comparaison. Dans l’ordre retenu par Hugo, on entend d’abord le groupe complet *un homme*. L’adjectif vient ensuite préciser un trait physique. Placé avant le nom, il pourrait plus facilement suggérer un jugement de valeur. Pour établir si la petitesse physique prend aussi une portée morale, il faudrait examiner la suite du portrait.
+> **Exercice sur la fiche du 11 juin 2024, page 2, en haut, texte 2.** La fiche donne les premiers mots d’un passage des *Misérables* de Victor Hugo, « Le Thénardier était un homme petit ». À l’oral, faire entendre *un homme petit*, puis essayer *un petit homme*. Cette seconde formulation sert uniquement à la comparaison. Dans l’ordre retenu par Hugo, l’épithète *petit* suit le nom *homme* et précise un trait physique. Placé avant le nom, cet adjectif pourrait plus facilement suggérer un jugement de valeur. Pour établir si la petitesse physique prend aussi une portée morale, il faudrait examiner la suite du portrait.
 
-La conclusion reprend la question de lecture en tenant compte des derniers mots du passage. Un bon contrôle consiste à se demander ce qu’il aurait été impossible d’affirmer à la seule lecture de la première ligne.
+La conclusion reprend la question de lecture en tenant compte des derniers mots du passage. Un bon contrôle consiste à se demander ce qu’il aurait été impossible d’affirmer à la seule lecture de la première ligne. Pour finir, montrer ce que l’interprétation du passage éclaire dans l’œuvre.
 
 ### Q3
 > [!INDICATION]
