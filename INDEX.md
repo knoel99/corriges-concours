@@ -779,15 +779,25 @@
 | 2022 | Bac technologique | STI2D | Corrigé — Boiséo 2022 STI2D ITEC | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-boiseo-2022-sti2d-itec_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-boiseo-2022-sti2d-itec_2022/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — boiseo 2022 sti2d sin | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-boiseo-2022-sti2d-sin_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-boiseo-2022-sti2d-sin_2022/guide.md) |
 | 2018 | Bac technologique | STI2D | Corrigé — Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/guide.md) |
+| 2018 | Bac technologique | STI2D | Corrigé — Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/guide.md) |
+| 2016 | Bac technologique | STI2D | Corrigé — Le sujet au format pdf | [md](2016/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-au-format-pdf_2016/brut.md) | [md](2016/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-au-format-pdf_2016/guide.md) |
 | 2019 | Bac technologique | STI2D | Corrigé — Le sujet Bac STI2D ETT Métropole Septembre 2019 | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-bac-sti2d-ett-metropole-septembre-2019_2019/brut.md) | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-bac-sti2d-ett-metropole-septembre-2019_2019/guide.md) |
+| 2016 | Bac technologique | STI2D | Corrigé — Le sujet de l'épreuve au format Pdf | [md](2016/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2016/brut.md) | [md](2016/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2016/guide.md) |
+| 2017 | Bac technologique | STI2D | Corrigé — Le sujet de l'épreuve au format Pdf | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2017/brut.md) | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-de-l-epreuve-au-format-pdf_2017/guide.md) |
+| 2015 | Bac technologique | STI2D | Corrigé — Le sujet STI2D de Sept 2015 au format Pdf | [md](2015/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-sti2d-de-sept-2015-au-format-pdf_2015/brut.md) | [md](2015/bac-technologique/bac-technologique_sti2d_corrige-le-sujet-sti2d-de-sept-2015-au-format-pdf_2015/guide.md) |
+| 2017 | Bac technologique | STI2D | Corrigé — sti 2d polynesie remplacement 2017 | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-sti-2d-polynesie-remplacement-2017_2017/brut.md) | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-sti-2d-polynesie-remplacement-2017_2017/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — STI2D - 2I2D ITEC - mayotte-2022 Photovoltaique | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d---2i2d-itec---mayotte-2022-photovoltaique_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d---2i2d-itec---mayotte-2022-photovoltaique_2022/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — sti2d 2i2d ee mayotte 2022 photovoltaique | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-ee-mayotte-2022-photovoltaique_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-ee-mayotte-2022-photovoltaique_2022/guide.md) |
 | 2022 | Bac technologique | STI2D | Corrigé — sti2d 2i2d sin mayotte 2022 | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-sin-mayotte-2022_2022/brut.md) | [md](2022/bac-technologique/bac-technologique_sti2d_corrige-sti2d-2i2d-sin-mayotte-2022_2022/guide.md) |
+| 2017 | Bac technologique | STI2D | Corrigé — sti2d nc nov2017 | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc-nov2017_2017/brut.md) | [md](2017/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc-nov2017_2017/guide.md) |
+| 2018 | Bac technologique | STI2D | Corrigé — sti2d nc2018 | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-sti2d-nc2018_2018/guide.md) |
+| 2018 | Bac technologique | STI2D | Corrigé — sti2d polynesie septembre 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-sti2d-polynesie-septembre-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_corrige-sti2d-polynesie-septembre-2018_2018/guide.md) |
 | 2021 | Bac technologique | STI2D | Corrigé — STI2D sept-2021-sujet -ITEC (septembre) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--itec-septembre_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--itec-septembre_2021/guide.md) |
 | 2021 | Bac technologique | STI2D | Corrigé — STI2D sept-2021-sujet -SIN (septembre) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_corrige-sti2d-sept-2021-sujet--sin-septembre_2021/guide.md) |
 | 2019 | Bac technologique | STI2D | corrige sujet bac sti2d polynesie 2019 | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-sujet-bac-sti2d-polynesie-2019_2019/brut.md) | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-sujet-bac-sti2d-polynesie-2019_2019/guide.md) |
 | 2019 | Bac technologique | STI2D | corrige sujet sti2d nouvelle caledonie 2019 | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-sujet-sti2d-nouvelle-caledonie-2019_2019/brut.md) | [md](2019/bac-technologique/bac-technologique_sti2d_corrige-sujet-sti2d-nouvelle-caledonie-2019_2019/guide.md) |
 | 2021 | Bac technologique | STI2D | EDS 2I2D et EE 2021 (mars) | [md](2021/bac-technologique/bac-technologique_sti2d_eds-2i2d-et-ee-2021-mars_2021/brut.md) | [md](2021/bac-technologique/bac-technologique_sti2d_eds-2i2d-et-ee-2021-mars_2021/guide.md) |
+| 2016 | Bac technologique | STI2D | Éléments de correction au format PDF | [md](2016/bac-technologique/bac-technologique_sti2d_elements-de-correction-au-format-pdf_2016/brut.md) | [md](2016/bac-technologique/bac-technologique_sti2d_elements-de-correction-au-format-pdf_2016/guide.md) |
 | 2018 | Bac technologique | STI2D | Enseignements technologiques transversaux - Bac STI2D - Métropole septembre 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---metropole-septembre-2018_2018/guide.md) |
 | 2018 | Bac technologique | STI2D | Enseignements technologiques transversaux - Bac STI2D - Polynésie - Juin 2018 | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/brut.md) | [md](2018/bac-technologique/bac-technologique_sti2d_enseignements-technologiques-transversaux---bac-sti2d---polynesie---juin-2018_2018/guide.md) |
 | 2025 | Bac technologique | STI2D | Extrait B O N°24 du 12 juin 2025 | [md](2025/bac-technologique/bac-technologique_sti2d_extrait-b-o-n24-du-12-juin-2025_2025/brut.md) | [md](2025/bac-technologique/bac-technologique_sti2d_extrait-b-o-n24-du-12-juin-2025_2025/guide.md) |
@@ -1074,6 +1084,7 @@
 | 2025 | BCE | ECT | Synthèse de textes (ESCP-HEC) | [md](2025/bce/bce_ect_synthese-de-textes-escp-hec_2025/brut.md) | [md](2025/bce/bce_ect_synthese-de-textes-escp-hec_2025/guide.md) |
 | 2026 | BCE | ECT | Synthèse de textes (ESCP-HEC) | [md](2026/bce/bce_ect_synthese-de-textes-escp-hec_2026/brut.md) | [md](2026/bce/bce_ect_synthese-de-textes-escp-hec_2026/guide.md) |
 | 2017 | BEL | AL | Allemand (commentaire et traduction) | [md](2017/bel/bel_al_allemand-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_allemand-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Allemand (commentaire et traduction) | [md](2018/bel/bel_al_allemand-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_allemand-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Allemand (commentaire et traduction) | [md](2019/bel/bel_al_allemand-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_allemand-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Allemand (commentaire et traduction) | [md](2020/bel/bel_al_allemand-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_allemand-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Allemand (commentaire et traduction) | [md](2021/bel/bel_al_allemand-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_allemand-commentaire-et-traduction_2021/guide.md) |
@@ -1083,6 +1094,7 @@
 | 2025 | BEL | AL | Allemand (commentaire et traduction) | [md](2025/bel/bel_al_allemand-commentaire-et-traduction_2025/brut.md) | [md](2025/bel/bel_al_allemand-commentaire-et-traduction_2025/guide.md) |
 | 2026 | BEL | AL | Allemand (commentaire et traduction) | [md](2026/bel/bel_al_allemand-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_allemand-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Allemand (thème Lyon) | [md](2017/bel/bel_al_allemand-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_allemand-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Allemand (thème Lyon) | [md](2018/bel/bel_al_allemand-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_allemand-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Allemand (thème Lyon) | [md](2019/bel/bel_al_allemand-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_allemand-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Allemand (thème Lyon) | [md](2020/bel/bel_al_allemand-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_allemand-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Allemand (thème Lyon) | [md](2021/bel/bel_al_allemand-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_allemand-theme-lyon_2021/guide.md) |
@@ -1093,6 +1105,7 @@
 | 2026 | BEL | AL | Allemand (thème Lyon) | [md](2026/bel/bel_al_allemand-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_allemand-theme-lyon_2026/guide.md) |
 | 2026 | BEL | AL | Allemand (version et thème Ulm) | [md](2026/bel/bel_al_allemand-version-et-theme-ulm_2026/brut.md) | [md](2026/bel/bel_al_allemand-version-et-theme-ulm_2026/guide.md) |
 | 2017 | BEL | AL | Anglais (commentaire et traduction) | [md](2017/bel/bel_al_anglais-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_anglais-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Anglais (commentaire et traduction) | [md](2018/bel/bel_al_anglais-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_anglais-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Anglais (commentaire et traduction) | [md](2019/bel/bel_al_anglais-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_anglais-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Anglais (commentaire et traduction) | [md](2020/bel/bel_al_anglais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_anglais-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Anglais (commentaire et traduction) | [md](2021/bel/bel_al_anglais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_anglais-commentaire-et-traduction_2021/guide.md) |
@@ -1109,6 +1122,7 @@
 | 2026 | BEL | AL | Anglais (oral tronc commun 22 juin) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-22-juin_2026/brut.md) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-22-juin_2026/guide.md) |
 | 2026 | BEL | AL | Anglais (oral tronc commun 23 juin) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-23-juin_2026/brut.md) | [md](2026/bel/bel_al_anglais-oral-tronc-commun-23-juin_2026/guide.md) |
 | 2017 | BEL | AL | Anglais (thème Lyon) | [md](2017/bel/bel_al_anglais-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_anglais-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Anglais (thème Lyon) | [md](2018/bel/bel_al_anglais-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_anglais-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Anglais (thème Lyon) | [md](2019/bel/bel_al_anglais-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_anglais-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Anglais (thème Lyon) | [md](2020/bel/bel_al_anglais-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_anglais-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Anglais (thème Lyon) | [md](2021/bel/bel_al_anglais-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_anglais-theme-lyon_2021/guide.md) |
@@ -1118,6 +1132,8 @@
 | 2025 | BEL | AL | Anglais (thème Lyon) | [md](2025/bel/bel_al_anglais-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_anglais-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Anglais (thème Lyon) | [md](2026/bel/bel_al_anglais-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_anglais-theme-lyon_2026/guide.md) |
 | 2026 | BEL | AL | Anglais (version et thème Ulm) | [md](2026/bel/bel_al_anglais-version-et-theme-ulm_2026/brut.md) | [md](2026/bel/bel_al_anglais-version-et-theme-ulm_2026/guide.md) |
+| 2017 | BEL | AL | Arabe (commentaire et traduction) | [md](2017/bel/bel_al_arabe-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_arabe-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Arabe (commentaire et traduction) | [md](2018/bel/bel_al_arabe-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_arabe-commentaire-et-traduction_2018/guide.md) |
 | 2020 | BEL | AL | Arabe (commentaire et traduction) | [md](2020/bel/bel_al_arabe-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_arabe-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Arabe (commentaire et traduction) | [md](2021/bel/bel_al_arabe-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_arabe-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Arabe (commentaire et traduction) | [md](2022/bel/bel_al_arabe-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_arabe-commentaire-et-traduction_2022/guide.md) |
@@ -1129,6 +1145,8 @@
 | 2024 | BEL | AL | Arabe (thème Lyon) | [md](2024/bel/bel_al_arabe-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_arabe-theme-lyon_2024/guide.md) |
 | 2025 | BEL | AL | Arabe (thème Lyon) | [md](2025/bel/bel_al_arabe-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_arabe-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Arabe (thème Lyon) | [md](2026/bel/bel_al_arabe-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_arabe-theme-lyon_2026/guide.md) |
+| 2017 | BEL | AL | Chinois (commentaire et traduction) | [md](2017/bel/bel_al_chinois-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_chinois-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Chinois (commentaire et traduction) | [md](2018/bel/bel_al_chinois-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_chinois-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Chinois (commentaire et traduction) | [md](2019/bel/bel_al_chinois-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_chinois-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Chinois (commentaire et traduction) | [md](2020/bel/bel_al_chinois-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_chinois-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Chinois (commentaire et traduction) | [md](2021/bel/bel_al_chinois-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_chinois-commentaire-et-traduction_2021/guide.md) |
@@ -1138,6 +1156,7 @@
 | 2025 | BEL | AL | Chinois (commentaire et traduction) | [md](2025/bel/bel_al_chinois-commentaire-et-traduction_2025/brut.md) | [md](2025/bel/bel_al_chinois-commentaire-et-traduction_2025/guide.md) |
 | 2026 | BEL | AL | Chinois (commentaire et traduction) | [md](2026/bel/bel_al_chinois-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_chinois-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Chinois (thème Lyon) | [md](2017/bel/bel_al_chinois-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_chinois-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Chinois (thème Lyon) | [md](2018/bel/bel_al_chinois-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_chinois-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Chinois (thème Lyon) | [md](2019/bel/bel_al_chinois-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_chinois-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Chinois (thème Lyon) | [md](2020/bel/bel_al_chinois-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_chinois-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Chinois (thème Lyon) | [md](2021/bel/bel_al_chinois-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_chinois-theme-lyon_2021/guide.md) |
@@ -1165,6 +1184,8 @@
 | 2024 | BEL | AL | Deuxième composition de philosophie (Lyon) | [md](2024/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2024/brut.md) | [md](2024/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2024/guide.md) |
 | 2025 | BEL | AL | Deuxième composition de philosophie (Lyon) | [md](2025/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2025/brut.md) | [md](2025/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Deuxième composition de philosophie (Lyon) | [md](2026/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2026/brut.md) | [md](2026/bel/bel_al_deuxieme-composition-de-philosophie-lyon_2026/guide.md) |
+| 2017 | BEL | AL | Espagnol (commentaire et traduction) | [md](2017/bel/bel_al_espagnol-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_espagnol-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Espagnol (commentaire et traduction) | [md](2018/bel/bel_al_espagnol-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_espagnol-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Espagnol (commentaire et traduction) | [md](2019/bel/bel_al_espagnol-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_espagnol-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Espagnol (commentaire et traduction) | [md](2020/bel/bel_al_espagnol-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_espagnol-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Espagnol (commentaire et traduction) | [md](2021/bel/bel_al_espagnol-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_espagnol-commentaire-et-traduction_2021/guide.md) |
@@ -1180,6 +1201,7 @@
 | 2026 | BEL | AL | Espagnol (oral option Saer, pages 71 à 74) | [md](2026/bel/bel_al_espagnol-oral-option-saer-pages-71-a-74_2026/brut.md) | [md](2026/bel/bel_al_espagnol-oral-option-saer-pages-71-a-74_2026/guide.md) |
 | 2026 | BEL | AL | Espagnol (oral tronc commun) | [md](2026/bel/bel_al_espagnol-oral-tronc-commun_2026/brut.md) | [md](2026/bel/bel_al_espagnol-oral-tronc-commun_2026/guide.md) |
 | 2017 | BEL | AL | Espagnol (thème Lyon) | [md](2017/bel/bel_al_espagnol-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_espagnol-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Espagnol (thème Lyon) | [md](2018/bel/bel_al_espagnol-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_espagnol-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Espagnol (thème Lyon) | [md](2019/bel/bel_al_espagnol-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_espagnol-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Espagnol (thème Lyon) | [md](2020/bel/bel_al_espagnol-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_espagnol-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Espagnol (thème Lyon) | [md](2021/bel/bel_al_espagnol-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_espagnol-theme-lyon_2021/guide.md) |
@@ -1232,6 +1254,8 @@
 | 2024 | BEL | AL | Géographie | [md](2024/bel/bel_al_geographie_2024/brut.md) | [md](2024/bel/bel_al_geographie_2024/guide.md) |
 | 2025 | BEL | AL | Géographie | [md](2025/bel/bel_al_geographie_2025/brut.md) | [md](2025/bel/bel_al_geographie_2025/guide.md) |
 | 2026 | BEL | AL | Géographie | [md](2026/bel/bel_al_geographie_2026/brut.md) | [md](2026/bel/bel_al_geographie_2026/guide.md) |
+| 2017 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2017/bel/bel_al_grec-moderne-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_grec-moderne-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2018/bel/bel_al_grec-moderne-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_grec-moderne-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2019/bel/bel_al_grec-moderne-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_grec-moderne-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2020/bel/bel_al_grec-moderne-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_grec-moderne-commentaire-et-traduction_2020/guide.md) |
 | 2023 | BEL | AL | Grec moderne (commentaire et traduction) | [md](2023/bel/bel_al_grec-moderne-commentaire-et-traduction_2023/brut.md) | [md](2023/bel/bel_al_grec-moderne-commentaire-et-traduction_2023/guide.md) |
@@ -1245,6 +1269,7 @@
 | 2026 | BEL | AL | Grec (oral tronc commun 25 juin) | [md](2026/bel/bel_al_grec-oral-tronc-commun-25-juin_2026/brut.md) | [md](2026/bel/bel_al_grec-oral-tronc-commun-25-juin_2026/guide.md) |
 | 2026 | BEL | AL | Grec (oral tronc commun 30 juin) | [md](2026/bel/bel_al_grec-oral-tronc-commun-30-juin_2026/brut.md) | [md](2026/bel/bel_al_grec-oral-tronc-commun-30-juin_2026/guide.md) |
 | 2026 | BEL | AL | Grec (oral tronc commun, exemple du jury Les noces de la veuve) | [md](2026/bel/bel_al_grec-oral-tronc-commun-exemple-du-jury-les-noces-de-la-veuve_2026/brut.md) | [md](2026/bel/bel_al_grec-oral-tronc-commun-exemple-du-jury-les-noces-de-la-veuve_2026/guide.md) |
+| 2018 | BEL | AL | Hébreu (commentaire et traduction) | [md](2018/bel/bel_al_hebreu-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_hebreu-commentaire-et-traduction_2018/guide.md) |
 | 2026 | BEL | AL | Histoire ancienne (oral option 16 juin) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-16-juin_2026/brut.md) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-16-juin_2026/guide.md) |
 | 2026 | BEL | AL | Histoire ancienne (oral option 17 juin) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-17-juin_2026/brut.md) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-17-juin_2026/guide.md) |
 | 2026 | BEL | AL | Histoire ancienne (oral option 19 juin) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-19-juin_2026/brut.md) | [md](2026/bel/bel_al_histoire-ancienne-oral-option-19-juin_2026/guide.md) |
@@ -1267,6 +1292,7 @@
 | 2017 | BEL | AL | Histoire et théorie des arts | [md](2017/bel/bel_al_histoire-et-theorie-des-arts_2017/brut.md) | [md](2017/bel/bel_al_histoire-et-theorie-des-arts_2017/guide.md) |
 | 2026 | BEL | AL | Histoire et théorie des arts | [md](2026/bel/bel_al_histoire-et-theorie-des-arts_2026/brut.md) | [md](2026/bel/bel_al_histoire-et-theorie-des-arts_2026/guide.md) |
 | 2017 | BEL | AL | Italien (commentaire et traduction) | [md](2017/bel/bel_al_italien-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_italien-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Italien (commentaire et traduction) | [md](2018/bel/bel_al_italien-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_italien-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Italien (commentaire et traduction) | [md](2019/bel/bel_al_italien-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_italien-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Italien (commentaire et traduction) | [md](2020/bel/bel_al_italien-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_italien-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Italien (commentaire et traduction) | [md](2021/bel/bel_al_italien-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_italien-commentaire-et-traduction_2021/guide.md) |
@@ -1276,6 +1302,7 @@
 | 2025 | BEL | AL | Italien (commentaire et traduction) | [md](2025/bel/bel_al_italien-commentaire-et-traduction_2025/brut.md) | [md](2025/bel/bel_al_italien-commentaire-et-traduction_2025/guide.md) |
 | 2026 | BEL | AL | Italien (commentaire et traduction) | [md](2026/bel/bel_al_italien-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_italien-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Italien (thème Lyon) | [md](2017/bel/bel_al_italien-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_italien-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Italien (thème Lyon) | [md](2018/bel/bel_al_italien-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_italien-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Italien (thème Lyon) | [md](2019/bel/bel_al_italien-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_italien-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Italien (thème Lyon) | [md](2020/bel/bel_al_italien-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_italien-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Italien (thème Lyon) | [md](2021/bel/bel_al_italien-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_italien-theme-lyon_2021/guide.md) |
@@ -1318,6 +1345,7 @@
 | 2024 | BEL | AL | Philosophie | [md](2024/bel/bel_al_philosophie_2024/brut.md) | [md](2024/bel/bel_al_philosophie_2024/guide.md) |
 | 2025 | BEL | AL | Philosophie | [md](2025/bel/bel_al_philosophie_2025/brut.md) | [md](2025/bel/bel_al_philosophie_2025/guide.md) |
 | 2026 | BEL | AL | Philosophie | [md](2026/bel/bel_al_philosophie_2026/brut.md) | [md](2026/bel/bel_al_philosophie_2026/guide.md) |
+| 2017 | BEL | AL | Polonais (commentaire et traduction) | [md](2017/bel/bel_al_polonais-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_polonais-commentaire-et-traduction_2017/guide.md) |
 | 2020 | BEL | AL | Polonais (commentaire et traduction) | [md](2020/bel/bel_al_polonais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_polonais-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Polonais (commentaire et traduction) | [md](2021/bel/bel_al_polonais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_polonais-commentaire-et-traduction_2021/guide.md) |
 | 2022 | BEL | AL | Polonais (commentaire et traduction) | [md](2022/bel/bel_al_polonais-commentaire-et-traduction_2022/brut.md) | [md](2022/bel/bel_al_polonais-commentaire-et-traduction_2022/guide.md) |
@@ -1329,6 +1357,8 @@
 | 2024 | BEL | AL | Polonais (thème Lyon) | [md](2024/bel/bel_al_polonais-theme-lyon_2024/brut.md) | [md](2024/bel/bel_al_polonais-theme-lyon_2024/guide.md) |
 | 2025 | BEL | AL | Polonais (thème Lyon) | [md](2025/bel/bel_al_polonais-theme-lyon_2025/brut.md) | [md](2025/bel/bel_al_polonais-theme-lyon_2025/guide.md) |
 | 2026 | BEL | AL | Polonais (thème Lyon) | [md](2026/bel/bel_al_polonais-theme-lyon_2026/brut.md) | [md](2026/bel/bel_al_polonais-theme-lyon_2026/guide.md) |
+| 2017 | BEL | AL | Portugais (commentaire et traduction) | [md](2017/bel/bel_al_portugais-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_portugais-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Portugais (commentaire et traduction) | [md](2018/bel/bel_al_portugais-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_portugais-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Portugais (commentaire et traduction) | [md](2019/bel/bel_al_portugais-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_portugais-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Portugais (commentaire et traduction) | [md](2020/bel/bel_al_portugais-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_portugais-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Portugais (commentaire et traduction) | [md](2021/bel/bel_al_portugais-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_portugais-commentaire-et-traduction_2021/guide.md) |
@@ -1340,6 +1370,8 @@
 | 2017 | BEL | AL | Portugais (thème Lyon) | [md](2017/bel/bel_al_portugais-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_portugais-theme-lyon_2017/guide.md) |
 | 2022 | BEL | AL | Portugais (thème Lyon) | [md](2022/bel/bel_al_portugais-theme-lyon_2022/brut.md) | [md](2022/bel/bel_al_portugais-theme-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Portugais (thème Lyon) | [md](2023/bel/bel_al_portugais-theme-lyon_2023/brut.md) | [md](2023/bel/bel_al_portugais-theme-lyon_2023/guide.md) |
+| 2017 | BEL | AL | Russe (commentaire et traduction) | [md](2017/bel/bel_al_russe-commentaire-et-traduction_2017/brut.md) | [md](2017/bel/bel_al_russe-commentaire-et-traduction_2017/guide.md) |
+| 2018 | BEL | AL | Russe (commentaire et traduction) | [md](2018/bel/bel_al_russe-commentaire-et-traduction_2018/brut.md) | [md](2018/bel/bel_al_russe-commentaire-et-traduction_2018/guide.md) |
 | 2019 | BEL | AL | Russe (commentaire et traduction) | [md](2019/bel/bel_al_russe-commentaire-et-traduction_2019/brut.md) | [md](2019/bel/bel_al_russe-commentaire-et-traduction_2019/guide.md) |
 | 2020 | BEL | AL | Russe (commentaire et traduction) | [md](2020/bel/bel_al_russe-commentaire-et-traduction_2020/brut.md) | [md](2020/bel/bel_al_russe-commentaire-et-traduction_2020/guide.md) |
 | 2021 | BEL | AL | Russe (commentaire et traduction) | [md](2021/bel/bel_al_russe-commentaire-et-traduction_2021/brut.md) | [md](2021/bel/bel_al_russe-commentaire-et-traduction_2021/guide.md) |
@@ -1349,6 +1381,7 @@
 | 2025 | BEL | AL | Russe (commentaire et traduction) | [md](2025/bel/bel_al_russe-commentaire-et-traduction_2025/brut.md) | [md](2025/bel/bel_al_russe-commentaire-et-traduction_2025/guide.md) |
 | 2026 | BEL | AL | Russe (commentaire et traduction) | [md](2026/bel/bel_al_russe-commentaire-et-traduction_2026/brut.md) | [md](2026/bel/bel_al_russe-commentaire-et-traduction_2026/guide.md) |
 | 2017 | BEL | AL | Russe (thème Lyon) | [md](2017/bel/bel_al_russe-theme-lyon_2017/brut.md) | [md](2017/bel/bel_al_russe-theme-lyon_2017/guide.md) |
+| 2018 | BEL | AL | Russe (thème Lyon) | [md](2018/bel/bel_al_russe-theme-lyon_2018/brut.md) | [md](2018/bel/bel_al_russe-theme-lyon_2018/guide.md) |
 | 2019 | BEL | AL | Russe (thème Lyon) | [md](2019/bel/bel_al_russe-theme-lyon_2019/brut.md) | [md](2019/bel/bel_al_russe-theme-lyon_2019/guide.md) |
 | 2020 | BEL | AL | Russe (thème Lyon) | [md](2020/bel/bel_al_russe-theme-lyon_2020/brut.md) | [md](2020/bel/bel_al_russe-theme-lyon_2020/guide.md) |
 | 2021 | BEL | AL | Russe (thème Lyon) | [md](2021/bel/bel_al_russe-theme-lyon_2021/brut.md) | [md](2021/bel/bel_al_russe-theme-lyon_2021/guide.md) |
@@ -1366,6 +1399,7 @@
 | 2026 | BEL | AL | Version grecque (Lyon) | [md](2026/bel/bel_al_version-grecque-lyon_2026/brut.md) | [md](2026/bel/bel_al_version-grecque-lyon_2026/guide.md) |
 | 2026 | BEL | AL | Version grecque (Ulm) | [md](2026/bel/bel_al_version-grecque-ulm_2026/brut.md) | [md](2026/bel/bel_al_version-grecque-ulm_2026/guide.md) |
 | 2026 | BEL | AL | Version latine et court thème (Ulm) | [md](2026/bel/bel_al_version-latine-et-court-theme-ulm_2026/brut.md) | [md](2026/bel/bel_al_version-latine-et-court-theme-ulm_2026/guide.md) |
+| 2017 | BEL | AL | Version latine (Lyon) | [md](2017/bel/bel_al_version-latine-lyon_2017/brut.md) | [md](2017/bel/bel_al_version-latine-lyon_2017/guide.md) |
 | 2019 | BEL | AL | Version latine (Lyon) | [md](2019/bel/bel_al_version-latine-lyon_2019/brut.md) | [md](2019/bel/bel_al_version-latine-lyon_2019/guide.md) |
 | 2022 | BEL | AL | Version latine (Lyon) | [md](2022/bel/bel_al_version-latine-lyon_2022/brut.md) | [md](2022/bel/bel_al_version-latine-lyon_2022/guide.md) |
 | 2023 | BEL | AL | Version latine (Lyon) | [md](2023/bel/bel_al_version-latine-lyon_2023/brut.md) | [md](2023/bel/bel_al_version-latine-lyon_2023/guide.md) |
@@ -1377,6 +1411,7 @@
 | 2026 | BEL | BL | Allemand (oral, tronc commun) — 23 juin | [md](2026/bel/bel_bl_allemand-oral-tronc-commun-23-juin_2026/brut.md) | [md](2026/bel/bel_bl_allemand-oral-tronc-commun-23-juin_2026/guide.md) |
 | 2024 | BEL | BL | Allemand (oral, tronc commun) | [md](2024/bel/bel_bl_allemand-oral-tronc-commun_2024/brut.md) | [md](2024/bel/bel_bl_allemand-oral-tronc-commun_2024/guide.md) |
 | 2025 | BEL | BL | Allemand (oral, tronc commun) | [md](2025/bel/bel_bl_allemand-oral-tronc-commun_2025/brut.md) | [md](2025/bel/bel_bl_allemand-oral-tronc-commun_2025/guide.md) |
+| 2017 | BEL | BL | Allemand | [md](2017/bel/bel_bl_allemand_2017/brut.md) | [md](2017/bel/bel_bl_allemand_2017/guide.md) |
 | 2024 | BEL | BL | Allemand | [md](2024/bel/bel_bl_allemand_2024/brut.md) | [md](2024/bel/bel_bl_allemand_2024/guide.md) |
 | 2025 | BEL | BL | Allemand | [md](2025/bel/bel_bl_allemand_2025/brut.md) | [md](2025/bel/bel_bl_allemand_2025/guide.md) |
 | 2026 | BEL | BL | Allemand | [md](2026/bel/bel_bl_allemand_2026/brut.md) | [md](2026/bel/bel_bl_allemand_2026/guide.md) |
@@ -1387,9 +1422,11 @@
 | 2026 | BEL | BL | Anglais (oral à option) — Bamford et Peterloo | [md](2026/bel/bel_bl_anglais-oral-a-option-bamford-et-peterloo_2026/brut.md) | [md](2026/bel/bel_bl_anglais-oral-a-option-bamford-et-peterloo_2026/guide.md) |
 | 2024 | BEL | BL | Anglais (oral, option) | [md](2024/bel/bel_bl_anglais-oral-option_2024/brut.md) | [md](2024/bel/bel_bl_anglais-oral-option_2024/guide.md) |
 | 2026 | BEL | BL | Anglais (oral tronc commun) | [md](2026/bel/bel_bl_anglais-oral-tronc-commun_2026/brut.md) | [md](2026/bel/bel_bl_anglais-oral-tronc-commun_2026/guide.md) |
+| 2017 | BEL | BL | Anglais | [md](2017/bel/bel_bl_anglais_2017/brut.md) | [md](2017/bel/bel_bl_anglais_2017/guide.md) |
 | 2024 | BEL | BL | Anglais | [md](2024/bel/bel_bl_anglais_2024/brut.md) | [md](2024/bel/bel_bl_anglais_2024/guide.md) |
 | 2025 | BEL | BL | Anglais | [md](2025/bel/bel_bl_anglais_2025/brut.md) | [md](2025/bel/bel_bl_anglais_2025/guide.md) |
 | 2026 | BEL | BL | Anglais | [md](2026/bel/bel_bl_anglais_2026/brut.md) | [md](2026/bel/bel_bl_anglais_2026/guide.md) |
+| 2017 | BEL | BL | Arabe | [md](2017/bel/bel_bl_arabe_2017/brut.md) | [md](2017/bel/bel_bl_arabe_2017/guide.md) |
 | 2024 | BEL | BL | Arabe | [md](2024/bel/bel_bl_arabe_2024/brut.md) | [md](2024/bel/bel_bl_arabe_2024/guide.md) |
 | 2025 | BEL | BL | Arabe | [md](2025/bel/bel_bl_arabe_2025/brut.md) | [md](2025/bel/bel_bl_arabe_2025/guide.md) |
 | 2024 | BEL | BL | Chinois (oral, tronc commun) | [md](2024/bel/bel_bl_chinois-oral-tronc-commun_2024/brut.md) | [md](2024/bel/bel_bl_chinois-oral-tronc-commun_2024/guide.md) |
@@ -1423,6 +1460,7 @@
 | 2024 | BEL | BL | Espagnol (oral) — 17 juin, sujet 1 | [md](2024/bel/bel_bl_espagnol-oral-17-juin-sujet-1_2024/brut.md) | [md](2024/bel/bel_bl_espagnol-oral-17-juin-sujet-1_2024/guide.md) |
 | 2024 | BEL | BL | Espagnol (oral) — 17 juin, sujet 2 | [md](2024/bel/bel_bl_espagnol-oral-17-juin-sujet-2_2024/brut.md) | [md](2024/bel/bel_bl_espagnol-oral-17-juin-sujet-2_2024/guide.md) |
 | 2024 | BEL | BL | Espagnol (oral) — 20 juin | [md](2024/bel/bel_bl_espagnol-oral-20-juin_2024/brut.md) | [md](2024/bel/bel_bl_espagnol-oral-20-juin_2024/guide.md) |
+| 2017 | BEL | BL | Espagnol | [md](2017/bel/bel_bl_espagnol_2017/brut.md) | [md](2017/bel/bel_bl_espagnol_2017/guide.md) |
 | 2024 | BEL | BL | Espagnol | [md](2024/bel/bel_bl_espagnol_2024/brut.md) | [md](2024/bel/bel_bl_espagnol_2024/guide.md) |
 | 2025 | BEL | BL | Espagnol | [md](2025/bel/bel_bl_espagnol_2025/brut.md) | [md](2025/bel/bel_bl_espagnol_2025/guide.md) |
 | 2026 | BEL | BL | Espagnol | [md](2026/bel/bel_bl_espagnol_2026/brut.md) | [md](2026/bel/bel_bl_espagnol_2026/guide.md) |
@@ -1457,6 +1495,7 @@
 | 2025 | BEL | BL | Histoire contemporaine | [md](2025/bel/bel_bl_histoire-contemporaine_2025/brut.md) | [md](2025/bel/bel_bl_histoire-contemporaine_2025/guide.md) |
 | 2026 | BEL | BL | Histoire contemporaine | [md](2026/bel/bel_bl_histoire-contemporaine_2026/brut.md) | [md](2026/bel/bel_bl_histoire-contemporaine_2026/guide.md) |
 | 2024 | BEL | BL | Italien (oral, tronc commun) — 18 juin | [md](2024/bel/bel_bl_italien-oral-tronc-commun-18-juin_2024/brut.md) | [md](2024/bel/bel_bl_italien-oral-tronc-commun-18-juin_2024/guide.md) |
+| 2017 | BEL | BL | Italien | [md](2017/bel/bel_bl_italien_2017/brut.md) | [md](2017/bel/bel_bl_italien_2017/guide.md) |
 | 2024 | BEL | BL | Italien | [md](2024/bel/bel_bl_italien_2024/brut.md) | [md](2024/bel/bel_bl_italien_2024/guide.md) |
 | 2025 | BEL | BL | Italien | [md](2025/bel/bel_bl_italien_2025/brut.md) | [md](2025/bel/bel_bl_italien_2025/guide.md) |
 | 2026 | BEL | BL | Italien | [md](2026/bel/bel_bl_italien_2026/brut.md) | [md](2026/bel/bel_bl_italien_2026/guide.md) |
@@ -1511,9 +1550,11 @@
 | 2026 | BEL | BL | Philosophie | [md](2026/bel/bel_bl_philosophie_2026/brut.md) | [md](2026/bel/bel_bl_philosophie_2026/guide.md) |
 | 2026 | BEL | BL | Portugais | [md](2026/bel/bel_bl_portugais_2026/brut.md) | [md](2026/bel/bel_bl_portugais_2026/guide.md) |
 | 2024 | BEL | BL | Russe (oral, tronc commun) | [md](2024/bel/bel_bl_russe-oral-tronc-commun_2024/brut.md) | [md](2024/bel/bel_bl_russe-oral-tronc-commun_2024/guide.md) |
+| 2017 | BEL | BL | Russe | [md](2017/bel/bel_bl_russe_2017/brut.md) | [md](2017/bel/bel_bl_russe_2017/guide.md) |
 | 2024 | BEL | BL | Russe | [md](2024/bel/bel_bl_russe_2024/brut.md) | [md](2024/bel/bel_bl_russe_2024/guide.md) |
 | 2025 | BEL | BL | Russe | [md](2025/bel/bel_bl_russe_2025/brut.md) | [md](2025/bel/bel_bl_russe_2025/guide.md) |
 | 2026 | BEL | BL | Russe | [md](2026/bel/bel_bl_russe_2026/brut.md) | [md](2026/bel/bel_bl_russe_2026/guide.md) |
+| 2017 | BEL | BL | Sciences sociales | [md](2017/bel/bel_bl_sciences-sociales_2017/brut.md) | [md](2017/bel/bel_bl_sciences-sociales_2017/guide.md) |
 | 2024 | BEL | BL | Sciences sociales | [md](2024/bel/bel_bl_sciences-sociales_2024/brut.md) | [md](2024/bel/bel_bl_sciences-sociales_2024/guide.md) |
 | 2025 | BEL | BL | Sciences sociales | [md](2025/bel/bel_bl_sciences-sociales_2025/brut.md) | [md](2025/bel/bel_bl_sciences-sociales_2025/guide.md) |
 | 2026 | BEL | BL | Sciences sociales | [md](2026/bel/bel_bl_sciences-sociales_2026/brut.md) | [md](2026/bel/bel_bl_sciences-sociales_2026/guide.md) |
@@ -1567,9 +1608,14 @@
 | 2026 | BT | Métiers de la musique | Français | [md](2026/bt/bt_metiers-de-la-musique_francais_2026/brut.md) | [md](2026/bt/bt_metiers-de-la-musique_francais_2026/guide.md) |
 | 2026 | BTS maritime | Toutes spécialités | Culture maritime et expression française | [md](2026/bts-maritime/bts-maritime_toutes-specialites_culture-maritime-et-expression-francaise_2026/brut.md) | [md](2026/bts-maritime/bts-maritime_toutes-specialites_culture-maritime-et-expression-francaise_2026/guide.md) |
 | 2017 | BTS | Audiovisuel | domaine litteraire et artistique culture audiovisuelle et artistique | [md](2017/bts/bts_audiovisuel_domaine-litteraire-et-artistique-culture-audiovisuelle-et-artistique_2017/brut.md) | [md](2017/bts/bts_audiovisuel_domaine-litteraire-et-artistique-culture-audiovisuelle-et-artistique_2017/guide.md) |
+| 2017 | BTS | Audiovisuel | e3 bts mav gestion de la production — production corrige 2017 | [md](2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-production-corrige-2017_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-production-corrige-2017_2017/guide.md) |
+| 2017 | BTS | Audiovisuel | e3 bts mav gestion de la production — tes sujet 2017 | [md](2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-tes-sujet-2017_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-gestion-de-la-production-tes-sujet-2017_2017/guide.md) |
 | 2018 | BTS | Audiovisuel | e3 bts mav metier du montage et de la postproduction | [md](2018/bts/bts_audiovisuel_e3-bts-mav-metier-du-montage-et-de-la-postproduction_2018/brut.md) | [md](2018/bts/bts_audiovisuel_e3-bts-mav-metier-du-montage-et-de-la-postproduction_2018/guide.md) |
+| 2017 | BTS | Audiovisuel | e3 bts mav metiers de limage — image 2017 corrige | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-corrige_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-corrige_2017/guide.md) |
 | 2017 | BTS | Audiovisuel | e3 bts mav metiers de limage — image 2017 suj | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-suj_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-de-limage-image-2017-suj_2017/guide.md) |
+| 2017 | BTS | Audiovisuel | e3 bts mav metiers du montage et de la postproduction — 2017 montage corrige | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-2017-montage-corrige_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-2017-montage-corrige_2017/guide.md) |
 | 2017 | BTS | Audiovisuel | e3 bts mav metiers du montage et de la postproduction — montage 2017 sujet | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-montage-2017-sujet_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-montage-et-de-la-postproduction-montage-2017-sujet_2017/guide.md) |
+| 2017 | BTS | Audiovisuel | e3 bts mav metiers du son — son corrige 2017 | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-son-son-corrige-2017_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-son-son-corrige-2017_2017/guide.md) |
 | 2017 | BTS | Audiovisuel | e3 bts mav metiers du son — son sujet 2017 | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-son-son-sujet-2017_2017/brut.md) | [md](2017/bts/bts_audiovisuel_e3-bts-mav-metiers-du-son-son-sujet-2017_2017/guide.md) |
 | 2025 | BTS | CIM | e4 bts cim — gant bionique 2025 2 | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025-2_2025/brut.md) | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025-2_2025/guide.md) |
 | 2025 | BTS | CIM | e4 bts cim — gant bionique 2025 3 | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025-3_2025/brut.md) | [md](2025/bts/bts_cim_e4-bts-cim-gant-bionique-2025-3_2025/guide.md) |
@@ -1587,9 +1633,14 @@
 | 2025 | BTS | CIM | e51 bts cim — gant bionique 2025 | [md](2025/bts/bts_cim_e51-bts-cim-gant-bionique-2025_2025/brut.md) | [md](2025/bts/bts_cim_e51-bts-cim-gant-bionique-2025_2025/guide.md) |
 | 2015 | BTS | CIM | e51 bts cim juin — complet e51 2015 | [md](2015/bts/bts_cim_e51-bts-cim-juin-complet-e51-2015_2015/brut.md) | [md](2015/bts/bts_cim_e51-bts-cim-juin-complet-e51-2015_2015/guide.md) |
 | 2021 | BTS | CIM | e51 bts cim juin — corrige e51 2021 | [md](2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/brut.md) | [md](2021/bts/bts_cim_e51-bts-cim-juin-corrige-e51-2021_2021/guide.md) |
+| 2018 | BTS | CIM | e51 bts cim juin — dossier reponses 2018 | [md](2018/bts/bts_cim_e51-bts-cim-juin-dossier-reponses-2018_2018/brut.md) | [md](2018/bts/bts_cim_e51-bts-cim-juin-dossier-reponses-2018_2018/guide.md) |
+| 2018 | BTS | CIM | e51 bts cim juin — dossier technique 2018 | [md](2018/bts/bts_cim_e51-bts-cim-juin-dossier-technique-2018_2018/brut.md) | [md](2018/bts/bts_cim_e51-bts-cim-juin-dossier-technique-2018_2018/guide.md) |
 | 2019 | BTS | CIM | e51 bts cim juin — e51 corrige 2019 | [md](2019/bts/bts_cim_e51-bts-cim-juin-e51-corrige-2019_2019/brut.md) | [md](2019/bts/bts_cim_e51-bts-cim-juin-e51-corrige-2019_2019/guide.md) |
 | 2019 | BTS | CIM | e51 bts cim juin — e51 dt 2019 | [md](2019/bts/bts_cim_e51-bts-cim-juin-e51-dt-2019_2019/brut.md) | [md](2019/bts/bts_cim_e51-bts-cim-juin-e51-dt-2019_2019/guide.md) |
+| 2018 | BTS | CIM | e51 bts cim juin — garde u51 2018 | [md](2018/bts/bts_cim_e51-bts-cim-juin-garde-u51-2018_2018/brut.md) | [md](2018/bts/bts_cim_e51-bts-cim-juin-garde-u51-2018_2018/guide.md) |
 | 2021 | BTS | CIM | e51 bts cim juin — sujet e51 2021 | [md](2021/bts/bts_cim_e51-bts-cim-juin-sujet-e51-2021_2021/brut.md) | [md](2021/bts/bts_cim_e51-bts-cim-juin-sujet-e51-2021_2021/guide.md) |
+| 2018 | BTS | CIM | e51 bts cim juin — travail demande 2018 | [md](2018/bts/bts_cim_e51-bts-cim-juin-travail-demande-2018_2018/brut.md) | [md](2018/bts/bts_cim_e51-bts-cim-juin-travail-demande-2018_2018/guide.md) |
+| 2018 | BTS | CIM | e51 bts cim juin — u51 corrige 2018 | [md](2018/bts/bts_cim_e51-bts-cim-juin-u51-corrige-2018_2018/brut.md) | [md](2018/bts/bts_cim_e51-bts-cim-juin-u51-corrige-2018_2018/guide.md) |
 | 2022 | BTS | CIM | e51 bts cim mai — e51 2022 corrige | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-corrige_2022/brut.md) | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-corrige_2022/guide.md) |
 | 2022 | BTS | CIM | e51 bts cim mai — e51 2022 sujet | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-sujet_2022/brut.md) | [md](2022/bts/bts_cim_e51-bts-cim-mai-e51-2022-sujet_2022/guide.md) |
 | 2021 | BTS | CRSA | e4 bts crsa juin sujet 1 | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-1_2021/brut.md) | [md](2021/bts/bts_crsa_e4-bts-crsa-juin-sujet-1_2021/guide.md) |
@@ -1602,7 +1653,9 @@
 | 2020 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin 0 — ene4mod u41 corrige | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4mod-u41-corrige_2020/brut.md) | [md](2020/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin-0-ene4mod-u41-corrige_2020/guide.md) |
 | 2015 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin | [md](2015/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2015/brut.md) | [md](2015/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2015/guide.md) |
 | 2019 | BTS | Environnement nucléaire | sous e42 bts environnement nucleaire juin | [md](2019/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2019/brut.md) | [md](2019/bts/bts_environnement-nucleaire_sous-e42-bts-environnement-nucleaire-juin_2019/guide.md) |
+| 2015 | BTS | STI | sous e41 etudes techniques et economiques — u41 2015 corrige | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-corrige_2015/brut.md) | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-corrige_2015/guide.md) |
 | 2015 | BTS | STI | sous e41 etudes techniques et economiques — u41 2015 sujet | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-sujet_2015/brut.md) | [md](2015/bts/bts_sti_sous-e41-etudes-techniques-et-economiques-u41-2015-sujet_2015/guide.md) |
+| 2015 | BTS | STI | sous e51 notice de calculs sujet 2 — u51 2015 corrige | [md](2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-corrige_2015/brut.md) | [md](2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-corrige_2015/guide.md) |
 | 2015 | BTS | STI | sous e51 notice de calculs sujet 2 — u51 2015 sujet | [md](2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-sujet_2015/brut.md) | [md](2015/bts/bts_sti_sous-e51-notice-de-calculs-sujet-2-u51-2015-sujet_2015/guide.md) |
 | 2015 | BTS | STI | sous e52 recherche de solutions constructives sujet 1 | [md](2015/bts/bts_sti_sous-e52-recherche-de-solutions-constructives-sujet-1_2015/brut.md) | [md](2015/bts/bts_sti_sous-e52-recherche-de-solutions-constructives-sujet-1_2015/guide.md) |
 | 2025 | BTS | Toutes spécialités | Culture générale et expression | [md](2025/bts/bts_toutes-specialites_culture-generale-et-expression_2025/brut.md) | [md](2025/bts/bts_toutes-specialites_culture-generale-et-expression_2025/guide.md) |
@@ -1974,6 +2027,7 @@
 | 2017 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2017/guide.md) |
 | 2018 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2018/brut.md) | [md](2018/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2018/guide.md) |
 | 2019 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2019/brut.md) | [md](2019/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2019/guide.md) |
+| 2020 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2020/brut.md) | [md](2020/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2020/guide.md) |
 | 2021 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2021/brut.md) | [md](2021/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2021/guide.md) |
 | 2022 | Centrale-Supélec | MP-PC-PSI-TSI | Informatique commune | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2022/brut.md) | [md](2022/centrale-supelec/centrale-supelec_mp-pc-psi-tsi_informatique-commune_2022/guide.md) |
 | 2017 | Centrale-Supélec | MP-PC-PSI | Anglais | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2017/brut.md) | [md](2017/centrale-supelec/centrale-supelec_mp-pc-psi_anglais_2017/guide.md) |
@@ -2223,6 +2277,7 @@
 | 2015 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de Cpe de 2015-266601 | [md](2015/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2015-266601_2015/brut.md) | [md](2015/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2015-266601_2015/guide.md) |
 | 2016 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de Cpe de 2016-266592 | [md](2016/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2016-266592_2016/brut.md) | [md](2016/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2016-266592_2016/guide.md) |
 | 2017 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de Cpe de 2017-266580 | [md](2017/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2017-266580_2017/brut.md) | [md](2017/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2017-266580_2017/guide.md) |
+| 2018 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de Cpe de 2018-266574 | [md](2018/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2018-266574_2018/brut.md) | [md](2018/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2018-266574_2018/guide.md) |
 | 2019 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de Cpe de 2019-266568 | [md](2019/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2019-266568_2019/brut.md) | [md](2019/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2019-266568_2019/guide.md) |
 | 2020 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de CPE de 2020-287457 | [md](2020/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2020-287457_2020/brut.md) | [md](2020/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2020-287457_2020/guide.md) |
 | 2021 | CPE | Externe | Sujet de la deuxième épreuve écrite du concours externe de CPE de 2021-307335 | [md](2021/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2021-307335_2021/brut.md) | [md](2021/cpe/cpe_externe_sujet-de-la-deuxieme-epreuve-ecrite-du-concours-externe-de-cpe-de-2021-307335_2021/guide.md) |
@@ -2232,6 +2287,8 @@
 | 2026 | CPE | Externe | Sujet de la première épreuve écrite du concours externe bac + 3 de CPE de 2026-480983 | [md](2026/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-bac-3-de-cpe-de-2026-480983_2026/brut.md) | [md](2026/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-bac-3-de-cpe-de-2026-480983_2026/guide.md) |
 | 2015 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de Cpe de 2015-266598 | [md](2015/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2015-266598_2015/brut.md) | [md](2015/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2015-266598_2015/guide.md) |
 | 2016 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de Cpe de 2016-266583 | [md](2016/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2016-266583_2016/brut.md) | [md](2016/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2016-266583_2016/guide.md) |
+| 2017 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de Cpe de 2017-266577 | [md](2017/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2017-266577_2017/brut.md) | [md](2017/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2017-266577_2017/guide.md) |
+| 2018 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de Cpe de 2018-266571 | [md](2018/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2018-266571_2018/brut.md) | [md](2018/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2018-266571_2018/guide.md) |
 | 2019 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de Cpe de 2019-266565 | [md](2019/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2019-266565_2019/brut.md) | [md](2019/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2019-266565_2019/guide.md) |
 | 2020 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de CPE de 2020-287454 | [md](2020/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2020-287454_2020/brut.md) | [md](2020/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2020-287454_2020/guide.md) |
 | 2021 | CPE | Externe | Sujet de la première épreuve écrite du concours externe de CPE de 2021-307332 | [md](2021/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2021-307332_2021/brut.md) | [md](2021/cpe/cpe_externe_sujet-de-la-premiere-epreuve-ecrite-du-concours-externe-de-cpe-de-2021-307332_2021/guide.md) |
@@ -2246,6 +2303,9 @@
 | 2022 | DELF | A1 tout public | Production écrite | [md](2022/delf/delf_a1-tout-public_production-ecrite_2022/brut.md) | [md](2022/delf/delf_a1-tout-public_production-ecrite_2022/guide.md) |
 | 2026 | DGFiP | Contrôleur externe | Analyse de dossier | [md](2026/dgfip/dgfip_controleur-externe_analyse-de-dossier_2026/brut.md) | [md](2026/dgfip/dgfip_controleur-externe_analyse-de-dossier_2026/guide.md) |
 | 2026 | DGFiP | Inspecteur externe | QRC - Mathématiques, statistiques et probabilités | [md](2026/dgfip/dgfip_inspecteur-externe_qrc---mathematiques-statistiques-et-probabilites_2026/brut.md) | [md](2026/dgfip/dgfip_inspecteur-externe_qrc---mathematiques-statistiques-et-probabilites_2026/guide.md) |
+| 2018 | DNB | Générale | Français — 18-GENFRDAME1 | [md](2018/dnb/dnb_generale_francais-18-genfrdame1_2018/brut.md) | [md](2018/dnb/dnb_generale_francais-18-genfrdame1_2018/guide.md) |
+| 2018 | DNB | Générale | Français — 18-GENFRDME1 | [md](2018/dnb/dnb_generale_francais-18-genfrdme1_2018/brut.md) | [md](2018/dnb/dnb_generale_francais-18-genfrdme1_2018/guide.md) |
+| 2018 | DNB | Générale | Français — 18-GENFRQGCME1 | [md](2018/dnb/dnb_generale_francais-18-genfrqgcme1_2018/brut.md) | [md](2018/dnb/dnb_generale_francais-18-genfrqgcme1_2018/guide.md) |
 | 2018 | DNB | Générale | Français — 18-GENFRRME1 | [md](2018/dnb/dnb_generale_francais-18-genfrrme1_2018/brut.md) | [md](2018/dnb/dnb_generale_francais-18-genfrrme1_2018/guide.md) |
 | 2019 | DNB | Générale | Français — 19-GENFRDAME1 | [md](2019/dnb/dnb_generale_francais-19-genfrdame1_2019/brut.md) | [md](2019/dnb/dnb_generale_francais-19-genfrdame1_2019/guide.md) |
 | 2019 | DNB | Générale | Français — 19-GENFRDME1 | [md](2019/dnb/dnb_generale_francais-19-genfrdme1_2019/brut.md) | [md](2019/dnb/dnb_generale_francais-19-genfrdme1_2019/guide.md) |
@@ -2303,6 +2363,7 @@
 | 2024 | DNB | Générale | Mathématiques — Centres étrangers | [md](2024/dnb/dnb_generale_mathematiques-centres-etrangers_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-centres-etrangers_2024/guide.md) |
 | 2026 | DNB | Générale | Mathématiques — Centres étrangers | [md](2026/dnb/dnb_generale_mathematiques-centres-etrangers_2026/brut.md) | [md](2026/dnb/dnb_generale_mathematiques-centres-etrangers_2026/guide.md) |
 | 2021 | DNB | Générale | Mathématiques (décembre) | [md](2021/dnb/dnb_generale_mathematiques-decembre_2021/brut.md) | [md](2021/dnb/dnb_generale_mathematiques-decembre_2021/guide.md) |
+| 2023 | DNB | Générale | Mathématiques (décembre) | [md](2023/dnb/dnb_generale_mathematiques-decembre_2023/brut.md) | [md](2023/dnb/dnb_generale_mathematiques-decembre_2023/guide.md) |
 | 2024 | DNB | Générale | Mathématiques (décembre) | [md](2024/dnb/dnb_generale_mathematiques-decembre_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-decembre_2024/guide.md) |
 | 2025 | DNB | Générale | Mathématiques (décembre) | [md](2025/dnb/dnb_generale_mathematiques-decembre_2025/brut.md) | [md](2025/dnb/dnb_generale_mathematiques-decembre_2025/guide.md) |
 | 2024 | DNB | Générale | Mathématiques — Métropole — Antilles-Guyane 1 er juillet | [md](2024/dnb/dnb_generale_mathematiques-metropole-antilles-guyane-1-er-juillet_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-metropole-antilles-guyane-1-er-juillet_2024/guide.md) |
@@ -2315,6 +2376,7 @@
 | 2022 | DNB | Générale | Mathématiques — Nouvelle-Calédonie février | [md](2022/dnb/dnb_generale_mathematiques-nouvelle-caledonie-fevrier_2022/brut.md) | [md](2022/dnb/dnb_generale_mathematiques-nouvelle-caledonie-fevrier_2022/guide.md) |
 | 2022 | DNB | Générale | Mathématiques (novembre) | [md](2022/dnb/dnb_generale_mathematiques-novembre_2022/brut.md) | [md](2022/dnb/dnb_generale_mathematiques-novembre_2022/guide.md) |
 | 2022 | DNB | Générale | Mathématiques — Polynésie | [md](2022/dnb/dnb_generale_mathematiques-polynesie_2022/brut.md) | [md](2022/dnb/dnb_generale_mathematiques-polynesie_2022/guide.md) |
+| 2023 | DNB | Générale | Mathématiques — Polynésie | [md](2023/dnb/dnb_generale_mathematiques-polynesie_2023/brut.md) | [md](2023/dnb/dnb_generale_mathematiques-polynesie_2023/guide.md) |
 | 2024 | DNB | Générale | Mathématiques — Polynésie | [md](2024/dnb/dnb_generale_mathematiques-polynesie_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-polynesie_2024/guide.md) |
 | 2025 | DNB | Générale | Mathématiques — Polynésie | [md](2025/dnb/dnb_generale_mathematiques-polynesie_2025/brut.md) | [md](2025/dnb/dnb_generale_mathematiques-polynesie_2025/guide.md) |
 | 2018 | DNB | Générale | Mathématiques — Pondichéry | [md](2018/dnb/dnb_generale_mathematiques-pondichery_2018/brut.md) | [md](2018/dnb/dnb_generale_mathematiques-pondichery_2018/guide.md) |
@@ -2323,6 +2385,7 @@
 | 2024 | DNB | Générale | Mathématiques (septembre) — Métropole — Antilles-Guyane | [md](2024/dnb/dnb_generale_mathematiques-septembre-metropole-antilles-guyane_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-septembre-metropole-antilles-guyane_2024/guide.md) |
 | 2020 | DNB | Générale | Mathématiques (septembre) — Métropole — La Réunion | [md](2020/dnb/dnb_generale_mathematiques-septembre-metropole-la-reunion_2020/brut.md) | [md](2020/dnb/dnb_generale_mathematiques-septembre-metropole-la-reunion_2020/guide.md) |
 | 2024 | DNB | Générale | Mathématiques (septembre) — Polynésie septembre | [md](2024/dnb/dnb_generale_mathematiques-septembre-polynesie-septembre_2024/brut.md) | [md](2024/dnb/dnb_generale_mathematiques-septembre-polynesie-septembre_2024/guide.md) |
+| 2023 | DNB | Générale | Mathématiques (septembre) | [md](2023/dnb/dnb_generale_mathematiques-septembre_2023/brut.md) | [md](2023/dnb/dnb_generale_mathematiques-septembre_2023/guide.md) |
 | 2025 | DNB | Générale | Mathématiques (septembre) | [md](2025/dnb/dnb_generale_mathematiques-septembre_2025/brut.md) | [md](2025/dnb/dnb_generale_mathematiques-septembre_2025/guide.md) |
 | 2020 | DNB | Générale | Mathématiques | [md](2020/dnb/dnb_generale_mathematiques_2020/brut.md) | [md](2020/dnb/dnb_generale_mathematiques_2020/guide.md) |
 | 2026 | DNB | Générale | Mathématiques | [md](2026/dnb/dnb_generale_mathematiques_2026/brut.md) | [md](2026/dnb/dnb_generale_mathematiques_2026/guide.md) |
@@ -2330,6 +2393,7 @@
 | 2019 | DNB | Générale | Sciences | [md](2019/dnb/dnb_generale_sciences_2019/brut.md) | [md](2019/dnb/dnb_generale_sciences_2019/guide.md) |
 | 2021 | DNB | Générale | Sciences | [md](2021/dnb/dnb_generale_sciences_2021/brut.md) | [md](2021/dnb/dnb_generale_sciences_2021/guide.md) |
 | 2022 | DNB | Générale | Sciences | [md](2022/dnb/dnb_generale_sciences_2022/brut.md) | [md](2022/dnb/dnb_generale_sciences_2022/guide.md) |
+| 2023 | DNB | Générale | Sciences | [md](2023/dnb/dnb_generale_sciences_2023/brut.md) | [md](2023/dnb/dnb_generale_sciences_2023/guide.md) |
 | 2024 | DNB | Générale | Sciences | [md](2024/dnb/dnb_generale_sciences_2024/brut.md) | [md](2024/dnb/dnb_generale_sciences_2024/guide.md) |
 | 2025 | DNB | Générale | Sciences | [md](2025/dnb/dnb_generale_sciences_2025/brut.md) | [md](2025/dnb/dnb_generale_sciences_2025/guide.md) |
 | 2026 | DNB | Générale | Sciences | [md](2026/dnb/dnb_generale_sciences_2026/brut.md) | [md](2026/dnb/dnb_generale_sciences_2026/guide.md) |
@@ -2350,6 +2414,8 @@
 | 2022 | DNB | Professionnelle | Français — 22-PROFRRME1 | [md](2022/dnb/dnb_professionnelle_francais-22-profrrme1_2022/brut.md) | [md](2022/dnb/dnb_professionnelle_francais-22-profrrme1_2022/guide.md) |
 | 2023 | DNB | Professionnelle | Français — 23-PROFRDAME1 | [md](2023/dnb/dnb_professionnelle_francais-23-profrdame1_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_francais-23-profrdame1_2023/guide.md) |
 | 2023 | DNB | Professionnelle | Français — 23-PROFRDME1 | [md](2023/dnb/dnb_professionnelle_francais-23-profrdme1_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_francais-23-profrdme1_2023/guide.md) |
+| 2023 | DNB | Professionnelle | Français — 23-PROFRQGCME1 | [md](2023/dnb/dnb_professionnelle_francais-23-profrqgcme1_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_francais-23-profrqgcme1_2023/guide.md) |
+| 2023 | DNB | Professionnelle | Français — 23-PROFRRME1 | [md](2023/dnb/dnb_professionnelle_francais-23-profrrme1_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_francais-23-profrrme1_2023/guide.md) |
 | 2024 | DNB | Professionnelle | Français — 24-GENFRDAAG1 | [md](2024/dnb/dnb_professionnelle_francais-24-genfrdaag1_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_francais-24-genfrdaag1_2024/guide.md) |
 | 2024 | DNB | Professionnelle | Français — 24-PROFRDME1 | [md](2024/dnb/dnb_professionnelle_francais-24-profrdme1_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_francais-24-profrdme1_2024/guide.md) |
 | 2024 | DNB | Professionnelle | Français — 24-PROFRQGCME1 | [md](2024/dnb/dnb_professionnelle_francais-24-profrqgcme1_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_francais-24-profrqgcme1_2024/guide.md) |
@@ -2365,18 +2431,22 @@
 | 2019 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2019/dnb/dnb_professionnelle_histoire-geographie-emc_2019/brut.md) | [md](2019/dnb/dnb_professionnelle_histoire-geographie-emc_2019/guide.md) |
 | 2021 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2021/dnb/dnb_professionnelle_histoire-geographie-emc_2021/brut.md) | [md](2021/dnb/dnb_professionnelle_histoire-geographie-emc_2021/guide.md) |
 | 2022 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2022/dnb/dnb_professionnelle_histoire-geographie-emc_2022/brut.md) | [md](2022/dnb/dnb_professionnelle_histoire-geographie-emc_2022/guide.md) |
+| 2023 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2023/dnb/dnb_professionnelle_histoire-geographie-emc_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_histoire-geographie-emc_2023/guide.md) |
 | 2024 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2024/dnb/dnb_professionnelle_histoire-geographie-emc_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_histoire-geographie-emc_2024/guide.md) |
 | 2025 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2025/dnb/dnb_professionnelle_histoire-geographie-emc_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_histoire-geographie-emc_2025/guide.md) |
 | 2026 | DNB | Professionnelle | Histoire-géographie-EMC | [md](2026/dnb/dnb_professionnelle_histoire-geographie-emc_2026/brut.md) | [md](2026/dnb/dnb_professionnelle_histoire-geographie-emc_2026/guide.md) |
 | 2026 | DNB | Professionnelle | Mathématiques — Antilles, Guyane | [md](2026/dnb/dnb_professionnelle_mathematiques-antilles-guyane_2026/brut.md) | [md](2026/dnb/dnb_professionnelle_mathematiques-antilles-guyane_2026/guide.md) |
 | 2020 | DNB | Professionnelle | Mathématiques (décembre) | [md](2020/dnb/dnb_professionnelle_mathematiques-decembre_2020/brut.md) | [md](2020/dnb/dnb_professionnelle_mathematiques-decembre_2020/guide.md) |
 | 2022 | DNB | Professionnelle | Mathématiques (décembre) | [md](2022/dnb/dnb_professionnelle_mathematiques-decembre_2022/brut.md) | [md](2022/dnb/dnb_professionnelle_mathematiques-decembre_2022/guide.md) |
+| 2023 | DNB | Professionnelle | Mathématiques (décembre) | [md](2023/dnb/dnb_professionnelle_mathematiques-decembre_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_mathematiques-decembre_2023/guide.md) |
 | 2025 | DNB | Professionnelle | Mathématiques (décembre) | [md](2025/dnb/dnb_professionnelle_mathematiques-decembre_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_mathematiques-decembre_2025/guide.md) |
 | 2022 | DNB | Professionnelle | Mathématiques — Métropole — Antilles-Guyane série professionnelle | [md](2022/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane-serie-professionnelle_2022/brut.md) | [md](2022/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane-serie-professionnelle_2022/guide.md) |
 | 2024 | DNB | Professionnelle | Mathématiques — Métropole — Antilles-Guyane voie professionnelle 1er juin | [md](2024/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane-voie-professionnelle-1er-juin_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane-voie-professionnelle-1er-juin_2024/guide.md) |
+| 2023 | DNB | Professionnelle | Mathématiques — Métropole Antilles-Guyane | [md](2023/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane_2023/guide.md) |
 | 2025 | DNB | Professionnelle | Mathématiques — Métropole — Antilles-Guyane | [md](2025/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_mathematiques-metropole-antilles-guyane_2025/guide.md) |
 | 2022 | DNB | Professionnelle | Mathématiques — Polynésie série professionnelle juin | [md](2022/dnb/dnb_professionnelle_mathematiques-polynesie-serie-professionnelle-juin_2022/brut.md) | [md](2022/dnb/dnb_professionnelle_mathematiques-polynesie-serie-professionnelle-juin_2022/guide.md) |
 | 2024 | DNB | Professionnelle | Mathématiques — Polynésie voie professionnelle | [md](2024/dnb/dnb_professionnelle_mathematiques-polynesie-voie-professionnelle_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_mathematiques-polynesie-voie-professionnelle_2024/guide.md) |
+| 2023 | DNB | Professionnelle | Mathématiques — Polynésie | [md](2023/dnb/dnb_professionnelle_mathematiques-polynesie_2023/brut.md) | [md](2023/dnb/dnb_professionnelle_mathematiques-polynesie_2023/guide.md) |
 | 2025 | DNB | Professionnelle | Mathématiques — Polynésie | [md](2025/dnb/dnb_professionnelle_mathematiques-polynesie_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_mathematiques-polynesie_2025/guide.md) |
 | 2024 | DNB | Professionnelle | Mathématiques (septembre) — Métropole — Antilles-Guyane voie professionnelle | [md](2024/dnb/dnb_professionnelle_mathematiques-septembre-metropole-antilles-guyane-voie-professionnelle_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_mathematiques-septembre-metropole-antilles-guyane-voie-professionnelle_2024/guide.md) |
 | 2024 | DNB | Professionnelle | Mathématiques (septembre) — Polynésie voie professionnelle | [md](2024/dnb/dnb_professionnelle_mathematiques-septembre-polynesie-voie-professionnelle_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_mathematiques-septembre-polynesie-voie-professionnelle_2024/guide.md) |
@@ -2678,18 +2748,25 @@
 | 2024 | ENS de Lyon | Second concours | Physique | [md](2024/ens-de-lyon/ens-de-lyon_second-concours_physique_2024/brut.md) | [md](2024/ens-de-lyon/ens-de-lyon_second-concours_physique_2024/guide.md) |
 | 2025 | ENS de Lyon | Second concours | Physique | [md](2025/ens-de-lyon/ens-de-lyon_second-concours_physique_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_second-concours_physique_2025/guide.md) |
 | 2026 | ENS de Lyon | Second concours | Physique | [md](2026/ens-de-lyon/ens-de-lyon_second-concours_physique_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_second-concours_physique_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Allemand (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Allemand (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Allemand (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_allemand-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Anglais (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Anglais (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Anglais (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_anglais-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Économie (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Économie (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Économie (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_economie-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Épreuves communes (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-communes-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-communes-ecrit_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Épreuves optionnelles (écrit) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-optionnelles-ecrit_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-optionnelles-ecrit_2025/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Épreuves orales (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-orales-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-orales-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Épreuves orales (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-orales-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_epreuves-orales-oral_2025/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Espagnol (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_espagnol-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_espagnol-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Espagnol (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_espagnol-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_espagnol-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Géographie (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Géographie (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Géographie (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_geographie-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Histoire contemporaine (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Histoire contemporaine (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Histoire contemporaine (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_histoire-contemporaine-oral_2026/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Italien (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_italien-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_italien-oral_2025/guide.md) |
@@ -2697,6 +2774,7 @@
 | 2026 | ENS de Lyon | Série SES (B/L) | Mathématiques (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_mathematiques-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_mathematiques-oral_2026/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Russe (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_russe-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_russe-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Russe (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_russe-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_russe-oral_2026/guide.md) |
+| 2017 | ENS de Lyon | Série SES (B/L) | Sociologie (oral) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2017/guide.md) |
 | 2025 | ENS de Lyon | Série SES (B/L) | Sociologie (oral) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2025/brut.md) | [md](2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2025/guide.md) |
 | 2026 | ENS de Lyon | Série SES (B/L) | Sociologie (oral) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_serie-ses-b-l_sociologie-oral_2026/guide.md) |
 | 2026 | ENS de Lyon | Séries A/L | Allemand (oral) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_allemand-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_allemand-oral_2026/guide.md) |
@@ -2725,28 +2803,49 @@
 | 2026 | ENS de Lyon | Séries A/L | Portugais (oral) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_portugais-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_portugais-oral_2026/guide.md) |
 | 2026 | ENS de Lyon | Séries A/L | Russe (oral) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_russe-oral_2026/brut.md) | [md](2026/ens-de-lyon/ens-de-lyon_series-a-l_russe-oral_2026/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Allemand (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_allemand-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_allemand-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Anglais (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_anglais-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_anglais-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Anglais (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_anglais-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_anglais-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Arts (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_arts-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_arts-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Arts (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_arts-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_arts-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Chinois (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_chinois-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_chinois-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Chinois (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_chinois-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_chinois-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Commentaire d'un texte en LVE et traduction (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Commentaire d'un texte en LVE et traduction (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2019/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Commentaire d'un texte en LVE et traduction (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_commentaire-d-un-texte-en-lve-et-traduction-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition d'histoire (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition d'histoire (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2019/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition d'histoire (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-d-histoire-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de géographie (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de géographie (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2019/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de géographie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-geographie-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de philosophie (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de philosophie (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2019/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition de philosophie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-de-philosophie-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition française (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition française (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2019/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Composition française (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_composition-francaise-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuve de spécialité (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuve de spécialité (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-ecrit_2019/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuve de spécialité géographie (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-geographie-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-geographie-ecrit_2017/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuve de spécialité version grecque (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-version-grecque-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-version-grecque-ecrit_2017/guide.md) |
 | 2019 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuve de spécialité version grecque (écrit) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-version-grecque-ecrit_2019/brut.md) | [md](2019/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuve-de-specialite-version-grecque-ecrit_2019/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves d'options artistiques (écrit) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-d-options-artistiques-ecrit_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-d-options-artistiques-ecrit_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-ecrit_2022/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité géographie (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-geographie-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-geographie-ecrit_2022/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Épreuves de spécialité version grecque (écrit) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-version-grecque-ecrit_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_epreuves-de-specialite-version-grecque-ecrit_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Espagnol (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Espagnol (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_espagnol-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Géographie (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Géographie (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_geographie-oral_2022/guide.md) |
+| 2015 | ENS de Lyon | Séries LA/LV/SH (A/L) | Grec (oral) | [md](2015/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_grec-oral_2015/brut.md) | [md](2015/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_grec-oral_2015/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Grec (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_grec-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_grec-oral_2017/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Histoire (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_histoire-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_histoire-oral_2017/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Italien (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Italien (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_italien-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Latin (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_latin-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_latin-oral_2017/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Philosophie (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2017/guide.md) |
 | 2022 | ENS de Lyon | Séries LA/LV/SH (A/L) | Philosophie (oral) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2022/brut.md) | [md](2022/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_philosophie-oral_2022/guide.md) |
+| 2017 | ENS de Lyon | Séries LA/LV/SH (A/L) | Polonais (oral) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_polonais-oral_2017/brut.md) | [md](2017/ens-de-lyon/ens-de-lyon_series-la-lv-sh-a-l_polonais-oral_2017/guide.md) |
 | 2026 | ENS Louis-Lumière | Master Photographie | Sciences | [md](2026/ens-louis-lumiere/ens-louis-lumiere_master-photographie_sciences_2026/brut.md) | [md](2026/ens-louis-lumiere/ens-louis-lumiere_master-photographie_sciences_2026/guide.md) |
 | 2019 | ENS Paris-Saclay | BEL anglais | Espagnol LV2 (oral, sujet 1) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-1_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-1_2019/guide.md) |
 | 2019 | ENS Paris-Saclay | BEL anglais | Espagnol LV2 (oral, sujet 2) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-2_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_bel-anglais_espagnol-lv2-oral-sujet-2_2019/guide.md) |
@@ -3037,8 +3136,10 @@
 | 2018 | ENS-PSL | Sélection internationale Lettres | Littérature — Cendrars et La Guerre au Luxembourg (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_litterature-cendrars-et-la-guerre-au-luxembourg-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_litterature-cendrars-et-la-guerre-au-luxembourg-oral_2018/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Littérature — Christa Wolf | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-christa-wolf_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-christa-wolf_2022/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Littérature — Dora Bruder de Patrick Modiano (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-dora-bruder-de-patrick-modiano-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-dora-bruder-de-patrick-modiano-oral_2022/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Littérature — Du Bellay et le retour d’Ulysse (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-du-bellay-et-le-retour-dulysse-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-du-bellay-et-le-retour-dulysse-oral_2016/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Littérature — Erich Auerbach | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-erich-auerbach_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-erich-auerbach_2022/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Littérature — Frédérique Leichter-Flack | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_litterature-frederique-leichter-flack_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_litterature-frederique-leichter-flack_2023/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Littérature — Giono et L’Homme qui plantait des arbres (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-giono-et-lhomme-qui-plantait-des-arbres-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-giono-et-lhomme-qui-plantait-des-arbres-oral_2016/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Littérature — Hélène Merlin-Kajman et la lecture | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_litterature-helene-merlin-kajman-et-la-lecture_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_litterature-helene-merlin-kajman-et-la-lecture_2017/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Littérature — Jean-Michel Maulpoix | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-jean-michel-maulpoix_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_litterature-jean-michel-maulpoix_2022/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Littérature — Lucía De Leone | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_litterature-lucia-de-leone_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_litterature-lucia-de-leone_2023/guide.md) |
@@ -3049,13 +3150,16 @@
 | 2016 | ENS-PSL | Sélection internationale Lettres | Littérature — Romain Rolland et Tolstoï (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-romain-rolland-et-tolstoi-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-romain-rolland-et-tolstoi-oral_2016/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Littérature — Rousseau et Les Confessions (oral) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_litterature-rousseau-et-les-confessions-oral_2019/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Littérature — Todorov et le pouvoir de la littérature | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_litterature-todorov-et-le-pouvoir-de-la-litterature_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_litterature-todorov-et-le-pouvoir-de-la-litterature_2018/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Littérature — Villon et la Ballade des pendus (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-villon-et-la-ballade-des-pendus-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_litterature-villon-et-la-ballade-des-pendus-oral_2016/guide.md) |
 | 2026 | ENS-PSL | Sélection internationale Lettres | Littérature | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_litterature_2026/brut.md) | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_litterature_2026/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — Aristote et la vertu | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-aristote-et-la-vertu_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-aristote-et-la-vertu_2022/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — Comment se passe-t-on de la notion de race (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-comment-se-passe-t-on-de-la-notion-de-race-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-comment-se-passe-t-on-de-la-notion-de-race-oral_2017/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — Comment une communauté trouve-t-elle son identité (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-comment-une-communaute-trouve-t-elle-son-identite-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-comment-une-communaute-trouve-t-elle-son-identite-oral_2017/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Foucault et l’archéologie du savoir (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-larcheologie-du-savoir-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-larcheologie-du-savoir-oral_2016/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — Foucault et le pouvoir | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-le-pouvoir_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-le-pouvoir_2022/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Foucault et les rapports de pouvoir (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-les-rapports-de-pouvoir-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-foucault-et-les-rapports-de-pouvoir-oral_2016/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — histoire, nécessité et hasard | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-histoire-necessite-et-hasard_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-histoire-necessite-et-hasard_2016/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Kant et le jugement de goût (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-kant-et-le-jugement-de-gout-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-kant-et-le-jugement-de-gout-oral_2016/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — la différence ontologique chez Heidegger (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-difference-ontologique-chez-heidegger-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-difference-ontologique-chez-heidegger-oral_2022/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — la natalité chez Hannah Arendt (oral) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-natalite-chez-hannah-arendt-oral_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-natalite-chez-hannah-arendt-oral_2022/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — La reconnaissance (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-reconnaissance-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-la-reconnaissance-oral_2018/guide.md) |
@@ -3069,6 +3173,7 @@
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — Levinas et l’insomnie | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-levinas-et-linsomnie_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-levinas-et-linsomnie_2022/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — liberté et fers | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-liberte-et-fers_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-liberte-et-fers_2017/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — Littérature et philosophie (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-litterature-et-philosophie-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-litterature-et-philosophie-oral_2018/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Merleau-Ponty et la science (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-merleau-ponty-et-la-science-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-merleau-ponty-et-la-science-oral_2016/guide.md) |
 | 2022 | ENS-PSL | Sélection internationale Lettres | Philosophie — Nietzsche et l’éternel retour | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-nietzsche-et-leternel-retour_2022/brut.md) | [md](2022/ens-psl/ens-psl_selection-internationale-lettres_philosophie-nietzsche-et-leternel-retour_2022/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Philosophie — Peut-on dire de l’histoire qu’elle est dépourvue de sens (oral) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_philosophie-peut-on-dire-de-lhistoire-quelle-est-depourvue-de-sens-oral_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_philosophie-peut-on-dire-de-lhistoire-quelle-est-depourvue-de-sens-oral_2019/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — Pourquoi doute-t-on (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-pourquoi-doute-t-on-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-pourquoi-doute-t-on-oral_2017/guide.md) |
@@ -3077,20 +3182,26 @@
 | 2017 | ENS-PSL | Sélection internationale Lettres | Philosophie — Qu’est-ce qui fait le monde (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-quest-ce-qui-fait-le-monde-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_philosophie-quest-ce-qui-fait-le-monde-oral_2017/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — Qu’est-ce qu’une analyse (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-quest-ce-quune-analyse-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-quest-ce-quune-analyse-oral_2018/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Philosophie — Science et idéologie (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-science-et-ideologie-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_philosophie-science-et-ideologie-oral_2018/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Philosophie — Simone Weil et le passé (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-simone-weil-et-le-passe-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_philosophie-simone-weil-et-le-passe-oral_2016/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Philosophie | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_philosophie_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_philosophie_2023/guide.md) |
 | 2026 | ENS-PSL | Sélection internationale Lettres | Philosophie | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_philosophie_2026/brut.md) | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_philosophie_2026/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Sciences sociales | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sciences-sociales_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sciences-sociales_2023/guide.md) |
 | 2026 | ENS-PSL | Sélection internationale Lettres | Sciences sociales | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_sciences-sociales_2026/brut.md) | [md](2026/ens-psl/ens-psl_selection-internationale-lettres_sciences-sociales_2026/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Biland et les cadres territoriaux (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-biland-et-les-cadres-territoriaux-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-biland-et-les-cadres-territoriaux-oral_2016/guide.md) |
+| 2017 | ENS-PSL | Sélection internationale Lettres | Sociologie — Casella Colombeau et le contrôle des frontières (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-casella-colombeau-et-le-controle-des-frontieres-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-casella-colombeau-et-le-controle-des-frontieres-oral_2017/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Sociologie — classe, race, genre | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sociologie-classe-race-genre_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sociologie-classe-race-genre_2023/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Sociologie — Fresia et les fonctionnaires du HCR (oral) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-fresia-et-les-fonctionnaires-du-hcr-oral_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-fresia-et-les-fonctionnaires-du-hcr-oral_2017/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Sociologie — Grignon et Passeron (oral) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-grignon-et-passeron-oral_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-grignon-et-passeron-oral_2019/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Inda et la communauté villageoise (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-inda-et-la-communaute-villageoise-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-inda-et-la-communaute-villageoise-oral_2016/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Jouanneau et les vocations d’imams (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-jouanneau-et-les-vocations-dimams-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-jouanneau-et-les-vocations-dimams-oral_2016/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Sociologie — la division du travail contrainte | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-la-division-du-travail-contrainte_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-la-division-du-travail-contrainte_2018/guide.md) |
 | 2017 | ENS-PSL | Sélection internationale Lettres | Sociologie — la mondialisation des sociétés | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-la-mondialisation-des-societes_2017/brut.md) | [md](2017/ens-psl/ens-psl_selection-internationale-lettres_sociologie-la-mondialisation-des-societes_2017/guide.md) |
 | 2023 | ENS-PSL | Sélection internationale Lettres | Sociologie — le conseil et les dispositifs de jugement (oral) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sociologie-le-conseil-et-les-dispositifs-de-jugement-oral_2023/brut.md) | [md](2023/ens-psl/ens-psl_selection-internationale-lettres_sociologie-le-conseil-et-les-dispositifs-de-jugement-oral_2023/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Sociologie — les inégalités scolaires | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-les-inegalites-scolaires_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-les-inegalites-scolaires_2019/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Mainsant et les pratiques policières (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-mainsant-et-les-pratiques-policieres-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-mainsant-et-les-pratiques-policieres-oral_2016/guide.md) |
 | 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Marcel Mauss et les relations économiques | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-marcel-mauss-et-les-relations-economiques_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-marcel-mauss-et-les-relations-economiques_2016/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Sociologie — Matonti et les intellectuels communistes (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-matonti-et-les-intellectuels-communistes-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-matonti-et-les-intellectuels-communistes-oral_2018/guide.md) |
+| 2016 | ENS-PSL | Sélection internationale Lettres | Sociologie — Schotté et les excellences corporelles (oral) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-schotte-et-les-excellences-corporelles-oral_2016/brut.md) | [md](2016/ens-psl/ens-psl_selection-internationale-lettres_sociologie-schotte-et-les-excellences-corporelles-oral_2016/guide.md) |
 | 2019 | ENS-PSL | Sélection internationale Lettres | Sociologie — Tocqueville et ses Souvenirs (oral) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-tocqueville-et-ses-souvenirs-oral_2019/brut.md) | [md](2019/ens-psl/ens-psl_selection-internationale-lettres_sociologie-tocqueville-et-ses-souvenirs-oral_2019/guide.md) |
 | 2018 | ENS-PSL | Sélection internationale Lettres | Sociologie — Wagner et les élites de la mondialisation (oral) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-wagner-et-les-elites-de-la-mondialisation-oral_2018/brut.md) | [md](2018/ens-psl/ens-psl_selection-internationale-lettres_sociologie-wagner-et-les-elites-de-la-mondialisation-oral_2018/guide.md) |
 | 2026 | ENS Rennes | 2SEP | Anglais | [md](2026/ens-rennes/ens-rennes_2sep_anglais_2026/brut.md) | [md](2026/ens-rennes/ens-rennes_2sep_anglais_2026/guide.md) |
@@ -3517,6 +3628,63 @@
 | 2008 | ENS | MP-PC | Russe (LV1) | [md](2008/ens/ens_mp-pc_russe-lv1_2008/brut.md) | [md](2008/ens/ens_mp-pc_russe-lv1_2008/guide.md) |
 | 2009 | ENS | MP-PC | Russe (LV1) | [md](2009/ens/ens_mp-pc_russe-lv1_2009/brut.md) | [md](2009/ens/ens_mp-pc_russe-lv1_2009/guide.md) |
 | 2010 | ENS | MP-PC | Russe (LV1) | [md](2010/ens/ens_mp-pc_russe-lv1_2010/brut.md) | [md](2010/ens/ens_mp-pc_russe-lv1_2010/guide.md) |
+| 2011 | ENS | MP | Allemand (langue étrangère B) | [md](2011/ens/ens_mp_allemand-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_allemand-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Allemand (LE2) | [md](2005/ens/ens_mp_allemand-le2_2005/brut.md) | [md](2005/ens/ens_mp_allemand-le2_2005/guide.md) |
+| 2006 | ENS | MP | Allemand (LE2) | [md](2006/ens/ens_mp_allemand-le2_2006/brut.md) | [md](2006/ens/ens_mp_allemand-le2_2006/guide.md) |
+| 2007 | ENS | MP | Allemand (LE2) | [md](2007/ens/ens_mp_allemand-le2_2007/brut.md) | [md](2007/ens/ens_mp_allemand-le2_2007/guide.md) |
+| 2008 | ENS | MP | Allemand (LE2) | [md](2008/ens/ens_mp_allemand-le2_2008/brut.md) | [md](2008/ens/ens_mp_allemand-le2_2008/guide.md) |
+| 2009 | ENS | MP | Allemand (LE2) | [md](2009/ens/ens_mp_allemand-le2_2009/brut.md) | [md](2009/ens/ens_mp_allemand-le2_2009/guide.md) |
+| 2010 | ENS | MP | Allemand (LE2) | [md](2010/ens/ens_mp_allemand-le2_2010/brut.md) | [md](2010/ens/ens_mp_allemand-le2_2010/guide.md) |
+| 2006 | ENS | MP | Allemand (LV1) | [md](2006/ens/ens_mp_allemand-lv1_2006/brut.md) | [md](2006/ens/ens_mp_allemand-lv1_2006/guide.md) |
+| 2007 | ENS | MP | Allemand (LV1) | [md](2007/ens/ens_mp_allemand-lv1_2007/brut.md) | [md](2007/ens/ens_mp_allemand-lv1_2007/guide.md) |
+| 2008 | ENS | MP | Allemand (LV1) | [md](2008/ens/ens_mp_allemand-lv1_2008/brut.md) | [md](2008/ens/ens_mp_allemand-lv1_2008/guide.md) |
+| 2009 | ENS | MP | Allemand (LV1) | [md](2009/ens/ens_mp_allemand-lv1_2009/brut.md) | [md](2009/ens/ens_mp_allemand-lv1_2009/guide.md) |
+| 2010 | ENS | MP | Allemand (LV1) | [md](2010/ens/ens_mp_allemand-lv1_2010/brut.md) | [md](2010/ens/ens_mp_allemand-lv1_2010/guide.md) |
+| 2011 | ENS | MP | Anglais (langue étrangère B) | [md](2011/ens/ens_mp_anglais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_anglais-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Anglais (LE2) | [md](2006/ens/ens_mp_anglais-le2_2006/brut.md) | [md](2006/ens/ens_mp_anglais-le2_2006/guide.md) |
+| 2007 | ENS | MP | Anglais (LE2) | [md](2007/ens/ens_mp_anglais-le2_2007/brut.md) | [md](2007/ens/ens_mp_anglais-le2_2007/guide.md) |
+| 2008 | ENS | MP | Anglais (LE2) | [md](2008/ens/ens_mp_anglais-le2_2008/brut.md) | [md](2008/ens/ens_mp_anglais-le2_2008/guide.md) |
+| 2009 | ENS | MP | Anglais (LE2) | [md](2009/ens/ens_mp_anglais-le2_2009/brut.md) | [md](2009/ens/ens_mp_anglais-le2_2009/guide.md) |
+| 2010 | ENS | MP | Anglais (LE2) | [md](2010/ens/ens_mp_anglais-le2_2010/brut.md) | [md](2010/ens/ens_mp_anglais-le2_2010/guide.md) |
+| 2006 | ENS | MP | Anglais (LV1) | [md](2006/ens/ens_mp_anglais-lv1_2006/brut.md) | [md](2006/ens/ens_mp_anglais-lv1_2006/guide.md) |
+| 2007 | ENS | MP | Anglais (LV1) | [md](2007/ens/ens_mp_anglais-lv1_2007/brut.md) | [md](2007/ens/ens_mp_anglais-lv1_2007/guide.md) |
+| 2008 | ENS | MP | Anglais (LV1) | [md](2008/ens/ens_mp_anglais-lv1_2008/brut.md) | [md](2008/ens/ens_mp_anglais-lv1_2008/guide.md) |
+| 2009 | ENS | MP | Anglais (LV1) | [md](2009/ens/ens_mp_anglais-lv1_2009/brut.md) | [md](2009/ens/ens_mp_anglais-lv1_2009/guide.md) |
+| 2010 | ENS | MP | Anglais (LV1) | [md](2010/ens/ens_mp_anglais-lv1_2010/brut.md) | [md](2010/ens/ens_mp_anglais-lv1_2010/guide.md) |
+| 2011 | ENS | MP | Arabe (langue étrangère B) | [md](2011/ens/ens_mp_arabe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_arabe-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Arabe (LE2) | [md](2006/ens/ens_mp_arabe-le2_2006/brut.md) | [md](2006/ens/ens_mp_arabe-le2_2006/guide.md) |
+| 2007 | ENS | MP | Arabe (LE2) | [md](2007/ens/ens_mp_arabe-le2_2007/brut.md) | [md](2007/ens/ens_mp_arabe-le2_2007/guide.md) |
+| 2008 | ENS | MP | Arabe (LE2) | [md](2008/ens/ens_mp_arabe-le2_2008/brut.md) | [md](2008/ens/ens_mp_arabe-le2_2008/guide.md) |
+| 2009 | ENS | MP | Arabe (LE2) | [md](2009/ens/ens_mp_arabe-le2_2009/brut.md) | [md](2009/ens/ens_mp_arabe-le2_2009/guide.md) |
+| 2010 | ENS | MP | Arabe (LE2) | [md](2010/ens/ens_mp_arabe-le2_2010/brut.md) | [md](2010/ens/ens_mp_arabe-le2_2010/guide.md) |
+| 2011 | ENS | MP | Chinois (langue étrangère B) | [md](2011/ens/ens_mp_chinois-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_chinois-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Chinois (LE2) | [md](2006/ens/ens_mp_chinois-le2_2006/brut.md) | [md](2006/ens/ens_mp_chinois-le2_2006/guide.md) |
+| 2007 | ENS | MP | Chinois (LE2) | [md](2007/ens/ens_mp_chinois-le2_2007/brut.md) | [md](2007/ens/ens_mp_chinois-le2_2007/guide.md) |
+| 2008 | ENS | MP | Chinois (LE2) | [md](2008/ens/ens_mp_chinois-le2_2008/brut.md) | [md](2008/ens/ens_mp_chinois-le2_2008/guide.md) |
+| 2009 | ENS | MP | Chinois (LE2) | [md](2009/ens/ens_mp_chinois-le2_2009/brut.md) | [md](2009/ens/ens_mp_chinois-le2_2009/guide.md) |
+| 2010 | ENS | MP | Chinois (LE2) | [md](2010/ens/ens_mp_chinois-le2_2010/brut.md) | [md](2010/ens/ens_mp_chinois-le2_2010/guide.md) |
+| 2011 | ENS | MP | Espagnol (langue étrangère B) | [md](2011/ens/ens_mp_espagnol-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_espagnol-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Espagnol (LE2) | [md](2006/ens/ens_mp_espagnol-le2_2006/brut.md) | [md](2006/ens/ens_mp_espagnol-le2_2006/guide.md) |
+| 2007 | ENS | MP | Espagnol (LE2) | [md](2007/ens/ens_mp_espagnol-le2_2007/brut.md) | [md](2007/ens/ens_mp_espagnol-le2_2007/guide.md) |
+| 2008 | ENS | MP | Espagnol (LE2) | [md](2008/ens/ens_mp_espagnol-le2_2008/brut.md) | [md](2008/ens/ens_mp_espagnol-le2_2008/guide.md) |
+| 2009 | ENS | MP | Espagnol (LE2) | [md](2009/ens/ens_mp_espagnol-le2_2009/brut.md) | [md](2009/ens/ens_mp_espagnol-le2_2009/guide.md) |
+| 2010 | ENS | MP | Espagnol (LE2) | [md](2010/ens/ens_mp_espagnol-le2_2010/brut.md) | [md](2010/ens/ens_mp_espagnol-le2_2010/guide.md) |
+| 2006 | ENS | MP | Espagnol (LV1) | [md](2006/ens/ens_mp_espagnol-lv1_2006/brut.md) | [md](2006/ens/ens_mp_espagnol-lv1_2006/guide.md) |
+| 2007 | ENS | MP | Espagnol (LV1) | [md](2007/ens/ens_mp_espagnol-lv1_2007/brut.md) | [md](2007/ens/ens_mp_espagnol-lv1_2007/guide.md) |
+| 2008 | ENS | MP | Espagnol (LV1) | [md](2008/ens/ens_mp_espagnol-lv1_2008/brut.md) | [md](2008/ens/ens_mp_espagnol-lv1_2008/guide.md) |
+| 2009 | ENS | MP | Espagnol (LV1) | [md](2009/ens/ens_mp_espagnol-lv1_2009/brut.md) | [md](2009/ens/ens_mp_espagnol-lv1_2009/guide.md) |
+| 2010 | ENS | MP | Espagnol (LV1) | [md](2010/ens/ens_mp_espagnol-lv1_2010/brut.md) | [md](2010/ens/ens_mp_espagnol-lv1_2010/guide.md) |
+| 2006 | ENS | MP | Français | [md](2006/ens/ens_mp_francais_2006/brut.md) | [md](2006/ens/ens_mp_francais_2006/guide.md) |
+| 2007 | ENS | MP | Français | [md](2007/ens/ens_mp_francais_2007/brut.md) | [md](2007/ens/ens_mp_francais_2007/guide.md) |
+| 2008 | ENS | MP | Français | [md](2008/ens/ens_mp_francais_2008/brut.md) | [md](2008/ens/ens_mp_francais_2008/guide.md) |
+| 2009 | ENS | MP | Français | [md](2009/ens/ens_mp_francais_2009/brut.md) | [md](2009/ens/ens_mp_francais_2009/guide.md) |
+| 2010 | ENS | MP | Français | [md](2010/ens/ens_mp_francais_2010/brut.md) | [md](2010/ens/ens_mp_francais_2010/guide.md) |
+| 2006 | ENS | MP | Grec ancien (LE2) | [md](2006/ens/ens_mp_grec-ancien-le2_2006/brut.md) | [md](2006/ens/ens_mp_grec-ancien-le2_2006/guide.md) |
+| 2007 | ENS | MP | Grec ancien (LE2) | [md](2007/ens/ens_mp_grec-ancien-le2_2007/brut.md) | [md](2007/ens/ens_mp_grec-ancien-le2_2007/guide.md) |
+| 2008 | ENS | MP | Grec ancien (LE2) | [md](2008/ens/ens_mp_grec-ancien-le2_2008/brut.md) | [md](2008/ens/ens_mp_grec-ancien-le2_2008/guide.md) |
+| 2009 | ENS | MP | Grec ancien (LE2) | [md](2009/ens/ens_mp_grec-ancien-le2_2009/brut.md) | [md](2009/ens/ens_mp_grec-ancien-le2_2009/guide.md) |
+| 2010 | ENS | MP | Grec ancien (LE2) | [md](2010/ens/ens_mp_grec-ancien-le2_2010/brut.md) | [md](2010/ens/ens_mp_grec-ancien-le2_2010/guide.md) |
+| 2011 | ENS | MP | Grec (langue étrangère B) | [md](2011/ens/ens_mp_grec-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_grec-langue-etrangere-b_2011/guide.md) |
 | 2023 | ENS | MP | Informatique fondamentale | [md](2023/ens/ens_mp_informatique-fondamentale_2023/brut.md) | [md](2023/ens/ens_mp_informatique-fondamentale_2023/guide.md) |
 | 2024 | ENS | MP | Informatique fondamentale | [md](2024/ens/ens_mp_informatique-fondamentale_2024/brut.md) | [md](2024/ens/ens_mp_informatique-fondamentale_2024/guide.md) |
 | 2025 | ENS | MP | Informatique fondamentale | [md](2025/ens/ens_mp_informatique-fondamentale_2025/brut.md) | [md](2025/ens/ens_mp_informatique-fondamentale_2025/guide.md) |
@@ -3543,6 +3711,29 @@
 | 2008 | ENS | MP | Informatique | [md](2008/ens/ens_mp_informatique_2008/brut.md) | [md](2008/ens/ens_mp_informatique_2008/guide.md) |
 | 2009 | ENS | MP | Informatique | [md](2009/ens/ens_mp_informatique_2009/brut.md) | [md](2009/ens/ens_mp_informatique_2009/guide.md) |
 | 2010 | ENS | MP | Informatique | [md](2010/ens/ens_mp_informatique_2010/brut.md) | [md](2010/ens/ens_mp_informatique_2010/guide.md) |
+| 2011 | ENS | MP | Italien (langue étrangère B) | [md](2011/ens/ens_mp_italien-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_italien-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Italien (LE2) | [md](2006/ens/ens_mp_italien-le2_2006/brut.md) | [md](2006/ens/ens_mp_italien-le2_2006/guide.md) |
+| 2007 | ENS | MP | Italien (LE2) | [md](2007/ens/ens_mp_italien-le2_2007/brut.md) | [md](2007/ens/ens_mp_italien-le2_2007/guide.md) |
+| 2008 | ENS | MP | Italien (LE2) | [md](2008/ens/ens_mp_italien-le2_2008/brut.md) | [md](2008/ens/ens_mp_italien-le2_2008/guide.md) |
+| 2009 | ENS | MP | Italien (LE2) | [md](2009/ens/ens_mp_italien-le2_2009/brut.md) | [md](2009/ens/ens_mp_italien-le2_2009/guide.md) |
+| 2010 | ENS | MP | Italien (LE2) | [md](2010/ens/ens_mp_italien-le2_2010/brut.md) | [md](2010/ens/ens_mp_italien-le2_2010/guide.md) |
+| 2006 | ENS | MP | Italien (LV1) | [md](2006/ens/ens_mp_italien-lv1_2006/brut.md) | [md](2006/ens/ens_mp_italien-lv1_2006/guide.md) |
+| 2007 | ENS | MP | Italien (LV1) | [md](2007/ens/ens_mp_italien-lv1_2007/brut.md) | [md](2007/ens/ens_mp_italien-lv1_2007/guide.md) |
+| 2008 | ENS | MP | Italien (LV1) | [md](2008/ens/ens_mp_italien-lv1_2008/brut.md) | [md](2008/ens/ens_mp_italien-lv1_2008/guide.md) |
+| 2009 | ENS | MP | Italien (LV1) | [md](2009/ens/ens_mp_italien-lv1_2009/brut.md) | [md](2009/ens/ens_mp_italien-lv1_2009/guide.md) |
+| 2010 | ENS | MP | Italien (LV1) | [md](2010/ens/ens_mp_italien-lv1_2010/brut.md) | [md](2010/ens/ens_mp_italien-lv1_2010/guide.md) |
+| 2011 | ENS | MP | Japonais (langue étrangère B) | [md](2011/ens/ens_mp_japonais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_japonais-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Japonais (LE2) | [md](2006/ens/ens_mp_japonais-le2_2006/brut.md) | [md](2006/ens/ens_mp_japonais-le2_2006/guide.md) |
+| 2007 | ENS | MP | Japonais (LE2) | [md](2007/ens/ens_mp_japonais-le2_2007/brut.md) | [md](2007/ens/ens_mp_japonais-le2_2007/guide.md) |
+| 2008 | ENS | MP | Japonais (LE2) | [md](2008/ens/ens_mp_japonais-le2_2008/brut.md) | [md](2008/ens/ens_mp_japonais-le2_2008/guide.md) |
+| 2009 | ENS | MP | Japonais (LE2) | [md](2009/ens/ens_mp_japonais-le2_2009/brut.md) | [md](2009/ens/ens_mp_japonais-le2_2009/guide.md) |
+| 2010 | ENS | MP | Japonais (LE2) | [md](2010/ens/ens_mp_japonais-le2_2010/brut.md) | [md](2010/ens/ens_mp_japonais-le2_2010/guide.md) |
+| 2011 | ENS | MP | Latin (langue étrangère B) | [md](2011/ens/ens_mp_latin-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_latin-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Latin (LE2) | [md](2006/ens/ens_mp_latin-le2_2006/brut.md) | [md](2006/ens/ens_mp_latin-le2_2006/guide.md) |
+| 2007 | ENS | MP | Latin (LE2) | [md](2007/ens/ens_mp_latin-le2_2007/brut.md) | [md](2007/ens/ens_mp_latin-le2_2007/guide.md) |
+| 2008 | ENS | MP | Latin (LE2) | [md](2008/ens/ens_mp_latin-le2_2008/brut.md) | [md](2008/ens/ens_mp_latin-le2_2008/guide.md) |
+| 2009 | ENS | MP | Latin (LE2) | [md](2009/ens/ens_mp_latin-le2_2009/brut.md) | [md](2009/ens/ens_mp_latin-le2_2009/guide.md) |
+| 2010 | ENS | MP | Latin (LE2) | [md](2010/ens/ens_mp_latin-le2_2010/brut.md) | [md](2010/ens/ens_mp_latin-le2_2010/guide.md) |
 | 2002 | ENS | MP | Mathématiques-informatique | [md](2002/ens/ens_mp_mathematiques-informatique_2002/brut.md) | [md](2002/ens/ens_mp_mathematiques-informatique_2002/guide.md) |
 | 2003 | ENS | MP | Mathématiques-informatique | [md](2003/ens/ens_mp_mathematiques-informatique_2003/brut.md) | [md](2003/ens/ens_mp_mathematiques-informatique_2003/guide.md) |
 | 2004 | ENS | MP | Mathématiques-informatique | [md](2004/ens/ens_mp_mathematiques-informatique_2004/brut.md) | [md](2004/ens/ens_mp_mathematiques-informatique_2004/guide.md) |
@@ -3594,9 +3785,54 @@
 | 2026 | ENS | MP | Maths D | [md](2026/ens/ens_mp_maths-d_2026/brut.md) | [md](2026/ens/ens_mp_maths-d_2026/guide.md) |
 | 2009 | ENS | MP | Physique MPI | [md](2009/ens/ens_mp_physique-mpi_2009/brut.md) | [md](2009/ens/ens_mp_physique-mpi_2009/guide.md) |
 | 2010 | ENS | MP | Physique MPI | [md](2010/ens/ens_mp_physique-mpi_2010/brut.md) | [md](2010/ens/ens_mp_physique-mpi_2010/guide.md) |
+| 2011 | ENS | MP | Portugais (langue étrangère B) | [md](2011/ens/ens_mp_portugais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_portugais-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Portugais (LE2) | [md](2006/ens/ens_mp_portugais-le2_2006/brut.md) | [md](2006/ens/ens_mp_portugais-le2_2006/guide.md) |
+| 2007 | ENS | MP | Portugais (LE2) | [md](2007/ens/ens_mp_portugais-le2_2007/brut.md) | [md](2007/ens/ens_mp_portugais-le2_2007/guide.md) |
+| 2008 | ENS | MP | Portugais (LE2) | [md](2008/ens/ens_mp_portugais-le2_2008/brut.md) | [md](2008/ens/ens_mp_portugais-le2_2008/guide.md) |
+| 2009 | ENS | MP | Portugais (LE2) | [md](2009/ens/ens_mp_portugais-le2_2009/brut.md) | [md](2009/ens/ens_mp_portugais-le2_2009/guide.md) |
+| 2010 | ENS | MP | Portugais (LE2) | [md](2010/ens/ens_mp_portugais-le2_2010/brut.md) | [md](2010/ens/ens_mp_portugais-le2_2010/guide.md) |
+| 2011 | ENS | MP | Russe (langue étrangère B) | [md](2011/ens/ens_mp_russe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_russe-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | MP | Russe (LE2) | [md](2006/ens/ens_mp_russe-le2_2006/brut.md) | [md](2006/ens/ens_mp_russe-le2_2006/guide.md) |
+| 2007 | ENS | MP | Russe (LE2) | [md](2007/ens/ens_mp_russe-le2_2007/brut.md) | [md](2007/ens/ens_mp_russe-le2_2007/guide.md) |
+| 2008 | ENS | MP | Russe (LE2) | [md](2008/ens/ens_mp_russe-le2_2008/brut.md) | [md](2008/ens/ens_mp_russe-le2_2008/guide.md) |
+| 2009 | ENS | MP | Russe (LE2) | [md](2009/ens/ens_mp_russe-le2_2009/brut.md) | [md](2009/ens/ens_mp_russe-le2_2009/guide.md) |
+| 2010 | ENS | MP | Russe (LE2) | [md](2010/ens/ens_mp_russe-le2_2010/brut.md) | [md](2010/ens/ens_mp_russe-le2_2010/guide.md) |
+| 2006 | ENS | MP | Russe (LV1) | [md](2006/ens/ens_mp_russe-lv1_2006/brut.md) | [md](2006/ens/ens_mp_russe-lv1_2006/guide.md) |
+| 2007 | ENS | MP | Russe (LV1) | [md](2007/ens/ens_mp_russe-lv1_2007/brut.md) | [md](2007/ens/ens_mp_russe-lv1_2007/guide.md) |
+| 2008 | ENS | MP | Russe (LV1) | [md](2008/ens/ens_mp_russe-lv1_2008/brut.md) | [md](2008/ens/ens_mp_russe-lv1_2008/guide.md) |
+| 2009 | ENS | MP | Russe (LV1) | [md](2009/ens/ens_mp_russe-lv1_2009/brut.md) | [md](2009/ens/ens_mp_russe-lv1_2009/guide.md) |
+| 2010 | ENS | MP | Russe (LV1) | [md](2010/ens/ens_mp_russe-lv1_2010/brut.md) | [md](2010/ens/ens_mp_russe-lv1_2010/guide.md) |
 | 2023 | ENS | MPI | Informatique fondamentale | [md](2023/ens/ens_mpi_informatique-fondamentale_2023/brut.md) | [md](2023/ens/ens_mpi_informatique-fondamentale_2023/guide.md) |
 | 2024 | ENS | MPI | Informatique fondamentale | [md](2024/ens/ens_mpi_informatique-fondamentale_2024/brut.md) | [md](2024/ens/ens_mpi_informatique-fondamentale_2024/guide.md) |
 | 2025 | ENS | MPI | Informatique fondamentale | [md](2025/ens/ens_mpi_informatique-fondamentale_2025/brut.md) | [md](2025/ens/ens_mpi_informatique-fondamentale_2025/guide.md) |
+| 2011 | ENS | PC | Allemand (langue étrangère B) | [md](2011/ens/ens_pc_allemand-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_allemand-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Allemand (LE2) | [md](2006/ens/ens_pc_allemand-le2_2006/brut.md) | [md](2006/ens/ens_pc_allemand-le2_2006/guide.md) |
+| 2007 | ENS | PC | Allemand (LE2) | [md](2007/ens/ens_pc_allemand-le2_2007/brut.md) | [md](2007/ens/ens_pc_allemand-le2_2007/guide.md) |
+| 2008 | ENS | PC | Allemand (LE2) | [md](2008/ens/ens_pc_allemand-le2_2008/brut.md) | [md](2008/ens/ens_pc_allemand-le2_2008/guide.md) |
+| 2009 | ENS | PC | Allemand (LE2) | [md](2009/ens/ens_pc_allemand-le2_2009/brut.md) | [md](2009/ens/ens_pc_allemand-le2_2009/guide.md) |
+| 2010 | ENS | PC | Allemand (LE2) | [md](2010/ens/ens_pc_allemand-le2_2010/brut.md) | [md](2010/ens/ens_pc_allemand-le2_2010/guide.md) |
+| 2006 | ENS | PC | Allemand (LV1) | [md](2006/ens/ens_pc_allemand-lv1_2006/brut.md) | [md](2006/ens/ens_pc_allemand-lv1_2006/guide.md) |
+| 2007 | ENS | PC | Allemand (LV1) | [md](2007/ens/ens_pc_allemand-lv1_2007/brut.md) | [md](2007/ens/ens_pc_allemand-lv1_2007/guide.md) |
+| 2008 | ENS | PC | Allemand (LV1) | [md](2008/ens/ens_pc_allemand-lv1_2008/brut.md) | [md](2008/ens/ens_pc_allemand-lv1_2008/guide.md) |
+| 2009 | ENS | PC | Allemand (LV1) | [md](2009/ens/ens_pc_allemand-lv1_2009/brut.md) | [md](2009/ens/ens_pc_allemand-lv1_2009/guide.md) |
+| 2010 | ENS | PC | Allemand (LV1) | [md](2010/ens/ens_pc_allemand-lv1_2010/brut.md) | [md](2010/ens/ens_pc_allemand-lv1_2010/guide.md) |
+| 2011 | ENS | PC | Anglais (langue étrangère B) | [md](2011/ens/ens_pc_anglais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_anglais-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Anglais (LE2) | [md](2006/ens/ens_pc_anglais-le2_2006/brut.md) | [md](2006/ens/ens_pc_anglais-le2_2006/guide.md) |
+| 2007 | ENS | PC | Anglais (LE2) | [md](2007/ens/ens_pc_anglais-le2_2007/brut.md) | [md](2007/ens/ens_pc_anglais-le2_2007/guide.md) |
+| 2008 | ENS | PC | Anglais (LE2) | [md](2008/ens/ens_pc_anglais-le2_2008/brut.md) | [md](2008/ens/ens_pc_anglais-le2_2008/guide.md) |
+| 2009 | ENS | PC | Anglais (LE2) | [md](2009/ens/ens_pc_anglais-le2_2009/brut.md) | [md](2009/ens/ens_pc_anglais-le2_2009/guide.md) |
+| 2010 | ENS | PC | Anglais (LE2) | [md](2010/ens/ens_pc_anglais-le2_2010/brut.md) | [md](2010/ens/ens_pc_anglais-le2_2010/guide.md) |
+| 2006 | ENS | PC | Anglais (LV1) | [md](2006/ens/ens_pc_anglais-lv1_2006/brut.md) | [md](2006/ens/ens_pc_anglais-lv1_2006/guide.md) |
+| 2007 | ENS | PC | Anglais (LV1) | [md](2007/ens/ens_pc_anglais-lv1_2007/brut.md) | [md](2007/ens/ens_pc_anglais-lv1_2007/guide.md) |
+| 2008 | ENS | PC | Anglais (LV1) | [md](2008/ens/ens_pc_anglais-lv1_2008/brut.md) | [md](2008/ens/ens_pc_anglais-lv1_2008/guide.md) |
+| 2009 | ENS | PC | Anglais (LV1) | [md](2009/ens/ens_pc_anglais-lv1_2009/brut.md) | [md](2009/ens/ens_pc_anglais-lv1_2009/guide.md) |
+| 2010 | ENS | PC | Anglais (LV1) | [md](2010/ens/ens_pc_anglais-lv1_2010/brut.md) | [md](2010/ens/ens_pc_anglais-lv1_2010/guide.md) |
+| 2011 | ENS | PC | Arabe (langue étrangère B) | [md](2011/ens/ens_pc_arabe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_arabe-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Arabe (LE2) | [md](2006/ens/ens_pc_arabe-le2_2006/brut.md) | [md](2006/ens/ens_pc_arabe-le2_2006/guide.md) |
+| 2007 | ENS | PC | Arabe (LE2) | [md](2007/ens/ens_pc_arabe-le2_2007/brut.md) | [md](2007/ens/ens_pc_arabe-le2_2007/guide.md) |
+| 2008 | ENS | PC | Arabe (LE2) | [md](2008/ens/ens_pc_arabe-le2_2008/brut.md) | [md](2008/ens/ens_pc_arabe-le2_2008/guide.md) |
+| 2009 | ENS | PC | Arabe (LE2) | [md](2009/ens/ens_pc_arabe-le2_2009/brut.md) | [md](2009/ens/ens_pc_arabe-le2_2009/guide.md) |
+| 2010 | ENS | PC | Arabe (LE2) | [md](2010/ens/ens_pc_arabe-le2_2010/brut.md) | [md](2010/ens/ens_pc_arabe-le2_2010/guide.md) |
 | 2015 | ENS | PC | Chimie B | [md](2015/ens/ens_pc_chimie-b_2015/brut.md) | [md](2015/ens/ens_pc_chimie-b_2015/guide.md) |
 | 2016 | ENS | PC | Chimie B | [md](2016/ens/ens_pc_chimie-b_2016/brut.md) | [md](2016/ens/ens_pc_chimie-b_2016/guide.md) |
 | 2017 | ENS | PC | Chimie B | [md](2017/ens/ens_pc_chimie-b_2017/brut.md) | [md](2017/ens/ens_pc_chimie-b_2017/guide.md) |
@@ -3611,6 +3847,33 @@
 | 2026 | ENS | PC | Chimie B | [md](2026/ens/ens_pc_chimie-b_2026/brut.md) | [md](2026/ens/ens_pc_chimie-b_2026/guide.md) |
 | 2009 | ENS | PC | Chimie | [md](2009/ens/ens_pc_chimie_2009/brut.md) | [md](2009/ens/ens_pc_chimie_2009/guide.md) |
 | 2010 | ENS | PC | Chimie | [md](2010/ens/ens_pc_chimie_2010/brut.md) | [md](2010/ens/ens_pc_chimie_2010/guide.md) |
+| 2011 | ENS | PC | Chinois (langue étrangère B) | [md](2011/ens/ens_pc_chinois-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_chinois-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Chinois (LE2) | [md](2006/ens/ens_pc_chinois-le2_2006/brut.md) | [md](2006/ens/ens_pc_chinois-le2_2006/guide.md) |
+| 2007 | ENS | PC | Chinois (LE2) | [md](2007/ens/ens_pc_chinois-le2_2007/brut.md) | [md](2007/ens/ens_pc_chinois-le2_2007/guide.md) |
+| 2008 | ENS | PC | Chinois (LE2) | [md](2008/ens/ens_pc_chinois-le2_2008/brut.md) | [md](2008/ens/ens_pc_chinois-le2_2008/guide.md) |
+| 2009 | ENS | PC | Chinois (LE2) | [md](2009/ens/ens_pc_chinois-le2_2009/brut.md) | [md](2009/ens/ens_pc_chinois-le2_2009/guide.md) |
+| 2010 | ENS | PC | Chinois (LE2) | [md](2010/ens/ens_pc_chinois-le2_2010/brut.md) | [md](2010/ens/ens_pc_chinois-le2_2010/guide.md) |
+| 2011 | ENS | PC | Espagnol (langue étrangère B) | [md](2011/ens/ens_pc_espagnol-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_espagnol-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Espagnol (LE2) | [md](2006/ens/ens_pc_espagnol-le2_2006/brut.md) | [md](2006/ens/ens_pc_espagnol-le2_2006/guide.md) |
+| 2007 | ENS | PC | Espagnol (LE2) | [md](2007/ens/ens_pc_espagnol-le2_2007/brut.md) | [md](2007/ens/ens_pc_espagnol-le2_2007/guide.md) |
+| 2008 | ENS | PC | Espagnol (LE2) | [md](2008/ens/ens_pc_espagnol-le2_2008/brut.md) | [md](2008/ens/ens_pc_espagnol-le2_2008/guide.md) |
+| 2009 | ENS | PC | Espagnol (LE2) | [md](2009/ens/ens_pc_espagnol-le2_2009/brut.md) | [md](2009/ens/ens_pc_espagnol-le2_2009/guide.md) |
+| 2010 | ENS | PC | Espagnol (LE2) | [md](2010/ens/ens_pc_espagnol-le2_2010/brut.md) | [md](2010/ens/ens_pc_espagnol-le2_2010/guide.md) |
+| 2006 | ENS | PC | Espagnol (LV1) | [md](2006/ens/ens_pc_espagnol-lv1_2006/brut.md) | [md](2006/ens/ens_pc_espagnol-lv1_2006/guide.md) |
+| 2007 | ENS | PC | Espagnol (LV1) | [md](2007/ens/ens_pc_espagnol-lv1_2007/brut.md) | [md](2007/ens/ens_pc_espagnol-lv1_2007/guide.md) |
+| 2008 | ENS | PC | Espagnol (LV1) | [md](2008/ens/ens_pc_espagnol-lv1_2008/brut.md) | [md](2008/ens/ens_pc_espagnol-lv1_2008/guide.md) |
+| 2009 | ENS | PC | Espagnol (LV1) | [md](2009/ens/ens_pc_espagnol-lv1_2009/brut.md) | [md](2009/ens/ens_pc_espagnol-lv1_2009/guide.md) |
+| 2010 | ENS | PC | Espagnol (LV1) | [md](2010/ens/ens_pc_espagnol-lv1_2010/brut.md) | [md](2010/ens/ens_pc_espagnol-lv1_2010/guide.md) |
+| 2007 | ENS | PC | Français | [md](2007/ens/ens_pc_francais_2007/brut.md) | [md](2007/ens/ens_pc_francais_2007/guide.md) |
+| 2008 | ENS | PC | Français | [md](2008/ens/ens_pc_francais_2008/brut.md) | [md](2008/ens/ens_pc_francais_2008/guide.md) |
+| 2009 | ENS | PC | Français | [md](2009/ens/ens_pc_francais_2009/brut.md) | [md](2009/ens/ens_pc_francais_2009/guide.md) |
+| 2010 | ENS | PC | Français | [md](2010/ens/ens_pc_francais_2010/brut.md) | [md](2010/ens/ens_pc_francais_2010/guide.md) |
+| 2006 | ENS | PC | Grec ancien (LE2) | [md](2006/ens/ens_pc_grec-ancien-le2_2006/brut.md) | [md](2006/ens/ens_pc_grec-ancien-le2_2006/guide.md) |
+| 2007 | ENS | PC | Grec ancien (LE2) | [md](2007/ens/ens_pc_grec-ancien-le2_2007/brut.md) | [md](2007/ens/ens_pc_grec-ancien-le2_2007/guide.md) |
+| 2008 | ENS | PC | Grec ancien (LE2) | [md](2008/ens/ens_pc_grec-ancien-le2_2008/brut.md) | [md](2008/ens/ens_pc_grec-ancien-le2_2008/guide.md) |
+| 2009 | ENS | PC | Grec ancien (LE2) | [md](2009/ens/ens_pc_grec-ancien-le2_2009/brut.md) | [md](2009/ens/ens_pc_grec-ancien-le2_2009/guide.md) |
+| 2010 | ENS | PC | Grec ancien (LE2) | [md](2010/ens/ens_pc_grec-ancien-le2_2010/brut.md) | [md](2010/ens/ens_pc_grec-ancien-le2_2010/guide.md) |
+| 2011 | ENS | PC | Grec (langue étrangère B) | [md](2011/ens/ens_pc_grec-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_grec-langue-etrangere-b_2011/guide.md) |
 | 2002 | ENS | PC | Informatique | [md](2002/ens/ens_pc_informatique_2002/brut.md) | [md](2002/ens/ens_pc_informatique_2002/guide.md) |
 | 2003 | ENS | PC | Informatique | [md](2003/ens/ens_pc_informatique_2003/brut.md) | [md](2003/ens/ens_pc_informatique_2003/guide.md) |
 | 2004 | ENS | PC | Informatique | [md](2004/ens/ens_pc_informatique_2004/brut.md) | [md](2004/ens/ens_pc_informatique_2004/guide.md) |
@@ -3618,6 +3881,23 @@
 | 2006 | ENS | PC | Informatique | [md](2006/ens/ens_pc_informatique_2006/brut.md) | [md](2006/ens/ens_pc_informatique_2006/guide.md) |
 | 2007 | ENS | PC | Informatique | [md](2007/ens/ens_pc_informatique_2007/brut.md) | [md](2007/ens/ens_pc_informatique_2007/guide.md) |
 | 2008 | ENS | PC | Informatique | [md](2008/ens/ens_pc_informatique_2008/brut.md) | [md](2008/ens/ens_pc_informatique_2008/guide.md) |
+| 2011 | ENS | PC | Italien (langue étrangère B) | [md](2011/ens/ens_pc_italien-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_italien-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Italien (LE2) | [md](2006/ens/ens_pc_italien-le2_2006/brut.md) | [md](2006/ens/ens_pc_italien-le2_2006/guide.md) |
+| 2007 | ENS | PC | Italien (LE2) | [md](2007/ens/ens_pc_italien-le2_2007/brut.md) | [md](2007/ens/ens_pc_italien-le2_2007/guide.md) |
+| 2008 | ENS | PC | Italien (LE2) | [md](2008/ens/ens_pc_italien-le2_2008/brut.md) | [md](2008/ens/ens_pc_italien-le2_2008/guide.md) |
+| 2009 | ENS | PC | Italien (LE2) | [md](2009/ens/ens_pc_italien-le2_2009/brut.md) | [md](2009/ens/ens_pc_italien-le2_2009/guide.md) |
+| 2010 | ENS | PC | Italien (LE2) | [md](2010/ens/ens_pc_italien-le2_2010/brut.md) | [md](2010/ens/ens_pc_italien-le2_2010/guide.md) |
+| 2006 | ENS | PC | Italien (LV1) | [md](2006/ens/ens_pc_italien-lv1_2006/brut.md) | [md](2006/ens/ens_pc_italien-lv1_2006/guide.md) |
+| 2007 | ENS | PC | Italien (LV1) | [md](2007/ens/ens_pc_italien-lv1_2007/brut.md) | [md](2007/ens/ens_pc_italien-lv1_2007/guide.md) |
+| 2008 | ENS | PC | Italien (LV1) | [md](2008/ens/ens_pc_italien-lv1_2008/brut.md) | [md](2008/ens/ens_pc_italien-lv1_2008/guide.md) |
+| 2009 | ENS | PC | Italien (LV1) | [md](2009/ens/ens_pc_italien-lv1_2009/brut.md) | [md](2009/ens/ens_pc_italien-lv1_2009/guide.md) |
+| 2010 | ENS | PC | Italien (LV1) | [md](2010/ens/ens_pc_italien-lv1_2010/brut.md) | [md](2010/ens/ens_pc_italien-lv1_2010/guide.md) |
+| 2011 | ENS | PC | Japonais (langue étrangère B) | [md](2011/ens/ens_pc_japonais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_japonais-langue-etrangere-b_2011/guide.md) |
+| 2006 | ENS | PC | Japonais (LE2) | [md](2006/ens/ens_pc_japonais-le2_2006/brut.md) | [md](2006/ens/ens_pc_japonais-le2_2006/guide.md) |
+| 2007 | ENS | PC | Japonais (LE2) | [md](2007/ens/ens_pc_japonais-le2_2007/brut.md) | [md](2007/ens/ens_pc_japonais-le2_2007/guide.md) |
+| 2008 | ENS | PC | Japonais (LE2) | [md](2008/ens/ens_pc_japonais-le2_2008/brut.md) | [md](2008/ens/ens_pc_japonais-le2_2008/guide.md) |
+| 2009 | ENS | PC | Japonais (LE2) | [md](2009/ens/ens_pc_japonais-le2_2009/brut.md) | [md](2009/ens/ens_pc_japonais-le2_2009/guide.md) |
+| 2010 | ENS | PC | Japonais (LE2) | [md](2010/ens/ens_pc_japonais-le2_2010/brut.md) | [md](2010/ens/ens_pc_japonais-le2_2010/guide.md) |
 | 2002 | ENS | PC | Mathématiques-informatique | [md](2002/ens/ens_pc_mathematiques-informatique_2002/brut.md) | [md](2002/ens/ens_pc_mathematiques-informatique_2002/guide.md) |
 | 2003 | ENS | PC | Mathématiques-informatique | [md](2003/ens/ens_pc_mathematiques-informatique_2003/brut.md) | [md](2003/ens/ens_pc_mathematiques-informatique_2003/guide.md) |
 | 2004 | ENS | PC | Mathématiques-informatique | [md](2004/ens/ens_pc_mathematiques-informatique_2004/brut.md) | [md](2004/ens/ens_pc_mathematiques-informatique_2004/guide.md) |
