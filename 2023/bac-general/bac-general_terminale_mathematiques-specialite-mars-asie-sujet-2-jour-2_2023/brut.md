@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comporte quatre exercices indépendants, tous obligatoires. La calculatrice est autorisée en mode examen, ou sans mémoire. Le sujet porte sur la géométrie dans l’espace, l’étude d’une fonction logarithmique, une suite modélisant l’évolution d’un nombre de noyaux de polonium, puis un QCM de dénombrement et de probabilités.
@@ -176,10 +178,15 @@ $$
 g(-\ln 2)=\frac14-\frac12+1
 $$
 
-| $x$ | $-\infty$ | | $-\ln 2$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $g'(x)$ | | $-$ | $0$ | $+$ | |
-| Variations de $g$ | $1$ | $\searrow$ | $\frac34$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & -\ln 2 & & +\infty \\
+\hline
+\text{Signe de }g'(x) & & - & 0 & + & \\
+\hline
+\text{Variations de }g & 1 & \searrow & \frac34 & \nearrow & +\infty
+\end{array}
+$$
 
 **Le minimum de $g$ vaut $\frac34$.**
 
