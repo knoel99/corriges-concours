@@ -19,12 +19,12 @@ PANDOC = pytest.mark.skipif(shutil.which("pandoc") is None, reason="pandoc absen
 @pytest.mark.parametrize(
     ("nature", "sha256"),
     [
-        ("brut", "7f83cbb59f24138a7246c72ff29ae69d01297cdfa4a8afa3923020ac66b86b4f"),
-        ("guide", "3b4069f30def5b371052369affc4ac60cf8a929762d539b6e2d3044512e4d9fa"),
+        ("brut", "5531e69ca351c39d2f10928692bc53c3869c2c84f507c7f8ccd376889140fc99"),
+        ("guide", "e576ab0efa929ac891e6fc35754d1b7a9d324c8173c4a68b086988a62db1040d"),
     ],
 )
 def test_tex_historique_octet_pour_octet(tmp_path, nature, sha256):
-    # Témoins générés par 54fe93cd avec ce Markdown, ces métadonnées et sans date.
+    # Témoins régénérés (2026-12) après l’ajout du nom du site au pied de page ; ancien gabarit : 54fe93cd.
     for option in ({}, {"version_gabarit_pdf": 1}):
         fichier = generer_tex(MARKDOWN, {"epreuve": EPREUVE, **option}, nature, tmp_path / "test.tex")
         assert hashlib.sha256(fichier.read_bytes()).hexdigest() == sha256
