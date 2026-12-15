@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Innovation Technologique et Eco-Conception - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Innovation technologique et éco-conception — Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -72,9 +74,9 @@ $$\boxed{V_{\mathrm{sac}}\approx 0{,}06545\,\mathrm{m^3}}$$
 
 L’énoncé retient 1 384 sacs dans la remorque de $90\,\mathrm{m^3}$. Une majoration de 25 % donne un facteur multiplicatif de 1,25.
 
-$$N_{\mathrm{estimé}}=1\,384\times1{,}25$$
+$$N_{\text{estimé}}=1\,384\times1{,}25$$
 
-$$\boxed{N_{\mathrm{estimé}}=1\,730\ \text{sacs}}$$
+$$\boxed{N_{\text{estimé}}=1\,730\ \text{sacs}}$$
 
 L’énoncé fixe ensuite la capacité de calcul à **1 800 sacs par remorque** pour l’étude de cadence.
 
@@ -221,7 +223,7 @@ La colonne « AC Energy » du DT8 donne **48 575 kWh par an**. La recette annuel
 
 $$G=E_{\mathrm{annuelle}}\,t$$
 
-$$\boxed{G=9\,229{,}25\,\text{€ par an}}$$
+$$\boxed{G=9\,229{,}25\,\text{euros par an}}$$
 
 En rapportant l’investissement initial $I_0$ de 150 000 € à la recette annuelle, on obtient le temps de retour simple.
 
@@ -270,23 +272,25 @@ La surface de poussée de la vis forme une **spirale hélicoïdale**. Sa rotatio
 
 #### Solution
 
-Le carter est solidaire de l’auge, qui forme le bâti. L’arbre de sortie du motoréducteur tourne dans son carter et entraîne la vis par l’accouplement. Le schéma cinématique en vue longitudinale se ramène au graphe suivant.
+Le carter est solidaire de l’auge, qui forme le bâti. L’arbre de sortie du motoréducteur tourne dans son carter et entraîne la vis par l’accouplement. Le schéma cinématique en vue longitudinale montre le **pivot motorisé d’axe $x$** à l’extrémité entraînée (DTS8).
 
 ```text
-0  Auge et carter du motoréducteur
-                   │
-        Pivot motorisé d’axe x
-                   │
-1  Arbre de sortie accouplé à la vis d’Archimède
+            0 (auge et carter du motoréducteur)
+            │
+       ─────┴─────
+     │             │   1 (arbre de sortie et vis)
+─────┼─────────────┼───────────────────────────────     x →
+     │             │                              ↑
+       ───────────                        Extrémité libre
 ```
 
-Sur le dessin, placer le symbole de **pivot** du DTS8 entre 0 et 1, à l’extrémité entraînée et sur l’axe $x$ de la vis. Son autre extrémité est libre.
+Les deux traits verticaux de part et d’autre du carter indiquent que la translation axiale de l’arbre est bloquée. L’autre extrémité de la vis est libre.
 
 ### QA.3
 
 #### Solution
 
-**Un acier inoxydable est un choix justifié pour une auge exposée aux déchets humides.** Il résiste à la corrosion et les familles représentées au DTS1 atteignent plusieurs centaines de HV. Sa masse volumique est du même ordre que celle des autres aciers, autour de $7{,}8\times10^3\,\mathrm{kg\,m^{-3}}$. Son coût d’environ 5 €/kg d’après le DTS2 reste inférieur à celui des superalliages à base de nickel.
+**Un acier inoxydable est un choix justifié pour une auge exposée aux déchets humides.** Il résiste à la corrosion et certaines nuances d’inox dépassent 500 HV d’après le DTS1, ce qui favorise la résistance à l’usure. Sa masse volumique est du même ordre que celle des autres aciers, autour de $7{,}8\times10^3\,\mathrm{kg\,m^{-3}}$. Son coût d’environ 5 €/kg d’après le DTS2 reste inférieur à celui des superalliages à base de nickel.
 
 Pour les trois seuls critères portés sur les diagrammes, l’acier faiblement allié offre une dureté élevée pour un prix nettement plus faible et une masse volumique voisine. Son emploi demanderait de justifier en plus la tenue à la corrosion. La nuance exacte dépend des exigences d’usage.
 
@@ -358,13 +362,15 @@ Le calcul avec le pas nominal de $0{,}510\,\mathrm{m}$ et la relation $v=p\omega
 
 #### Solution
 
-Le modèle du DTS6 relie le couple à la force axiale par le facteur de transformation en valeur absolue $|\lambda|=p/(2\pi)$. On applique la relation à la force calculée à la Q B.2 et au pas nominal.
+Le DTS6 donne $C=|\lambda|\,F_{\mathrm{axiale}}$ en valeur absolue. On utilise la force axiale calculée en Q B.2 et on déduit des deux vitesses de la Q B.3 le facteur $|\lambda|=v_{\mathrm{lue}}/\omega$.
 
-$$C=F_{\mathrm{axiale}}\,\frac{p}{2\pi}$$
+$$C=F_{\mathrm{axiale}}\,\frac{v_{\mathrm{lue}}}{\omega}$$
 
-$$\boxed{C\approx 1{,}80\times10^3\,\mathrm{N\,m}}$$
+$$\boxed{C\approx 1{,}66\times10^3\,\mathrm{N\,m}}$$
 
-C’est la valeur de calcul à reporter dans le DRS3. En partant de la vitesse lue en Q B.3 et de $|\lambda|=v/\omega$, on obtient environ $1{,}66\times10^3\,\mathrm{N\,m}$. L’écart provient des deux valeurs de vitesse d’avance.
+On reporte ce couple dans le DRS3 avec la vitesse lue sur le DRS2. Avec le pas nominal du DTS9, le facteur de transformation vaut $p/(2\pi)$. On obtient alors un couple nécessaire légèrement supérieur.
+
+$$C_p=F_{\mathrm{axiale}}\,\frac{p}{2\pi}\approx 1\,801\,\mathrm{N\,m}$$
 
 ### QB.5
 
@@ -372,10 +378,12 @@ C’est la valeur de calcul à reporter dans le DRS3. En partant de la vitesse l
 
 | Grandeur | A — Valeur lue ou calculée | B | C — Valeur constructeur (modèle 1) | D — Conforme ? |
 | --- | ---: | :---: | ---: | --- |
-| Vitesse d’avance | $\approx 0{,}29\,\mathrm{m\,s^{-1}}$ (DRS2) | $\approx$ | $0{,}3145\,\mathrm{m\,s^{-1}}$ | **Oui**, vérifié par le calcul au pas nominal. |
-| Couple sur la vis | $\approx 1\,800\,\mathrm{N\,m}$ | $<$ | $2\,407\,\mathrm{N\,m}$ | **Oui**, le couple disponible dépasse le couple calculé. |
+| Vitesse d’avance | $\approx 0{,}29\,\mathrm{m\,s^{-1}}$ (DRS2) | $<$ | $0{,}3145\,\mathrm{m\,s^{-1}}$ | **Oui** au pas nominal du DTS9. |
+| Couple sur la vis | $\approx 1\,660\,\mathrm{N\,m}$ (d’après le DRS2) | $<$ | $2\,407\,\mathrm{N\,m}$ | **Oui**, le couple disponible dépasse les deux estimations. |
 
-Les vitesses sont voisines au dixième de $\mathrm{m\,s^{-1}}$. À la précision des valeurs affichées dans le tableau, la lecture du graphe est légèrement inférieure. Le calcul nominal retrouve la vitesse du constructeur et les deux estimations du couple sont inférieures aux $2\,407\,\mathrm{N\,m}$ disponibles. **Le modèle 1 convient dans les conditions de l’étude.**
+**Le modèle 1 convient d’après les caractéristiques nominales du DTS9.** Le calcul au pas de $0{,}510\,\mathrm{m}$ retrouve la vitesse du constructeur. À la même vitesse de rotation, la droite du DRS2 donne une avance plus lente. Seule la valeur nominale dépasse le minimum calculé en Q2.3 et permet donc de valider la cadence.
+
+$$0{,}29\,\mathrm{m\,s^{-1}} < 0{,}30\,\mathrm{m\,s^{-1}} < 0{,}3145\,\mathrm{m\,s^{-1}}$$
 
 ### QB.6
 
