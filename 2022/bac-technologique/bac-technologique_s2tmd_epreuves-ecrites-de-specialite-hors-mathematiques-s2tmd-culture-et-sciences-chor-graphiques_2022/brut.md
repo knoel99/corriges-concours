@@ -1,8 +1,10 @@
-# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — s2tmd culture et sciences chor graphiques 2022 · Corrigé
+# Bac technologique S2TMD — Épreuves écrites de spécialité hors mathématiques — Culture et sciences chorégraphiques 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -34,7 +36,7 @@ Deux moments repérés permettent de comparer le déroulement sonore à celui de
 
 On délimite les séquences du passage et on justifie les transitions par des changements observables de motif, d’effectif, de formation, de trajet ou de dynamique. On indique dans quel ordre les séquences se succèdent et quels motifs reviennent. La structure ainsi dégagée est celle de l’extrait.
 
-On identifie ensuite les **procédés de composition** en décrivant leurs occurrences. Un même motif qui revient relève de la répétition. S’il revient modifié, on précise la variation. Si plusieurs interprètes exécutent la même phrase avec des départs échelonnés qui se recouvrent, on peut parler de canon. La formulation retenue doit correspondre à ce que montre le passage.
+On identifie ensuite les **procédés de composition** en décrivant leurs occurrences. Un même motif qui revient relève de la répétition. S’il revient modifié, on précise la variation. Si plusieurs interprètes commencent la même phrase à des moments décalés et que leurs exécutions se chevauchent, on peut parler de canon. La formulation retenue doit correspondre à ce que montre le passage.
 
 ### Q4
 
@@ -70,7 +72,7 @@ La danse peut également rendre perceptible une contrainte. Dans *Le Sacre du pr
 
 * * *
 
-Ce pouvoir de rendre visible une expérience s’étend à d’autres histoires collectives. Dans *Revelations*, créé à New York en 1960, Alvin Ailey associe le vocabulaire de la danse moderne à des musiques de la tradition afro-américaine. Le passage dansé sur le spiritual *Wade in the Water* évoque un baptême par la procession et par le mouvement du groupe. La compagnie donne une place dans l’espace public à cette mémoire religieuse et culturelle. Des spectateurs peuvent ainsi reconnaître leur histoire dans une œuvre présentée à un public plus large.
+Ce pouvoir de rendre visible une expérience s’étend à d’autres histoires collectives. Dans *Revelations*, créé à New York en 1960, Alvin Ailey associe le vocabulaire de la danse moderne à des musiques de la tradition afro-américaine. Dans la deuxième partie, *Take Me to the Water*, la procession des danseurs vêtus de blanc précède le trio sur le spiritual *Wade in the Water*. Les gestes de la danseuse à l’ombrelle évoquent le baptême des deux autres interprètes. La compagnie donne une place dans l’espace public à cette mémoire religieuse et culturelle. Des spectateurs peuvent ainsi reconnaître leur histoire dans une œuvre présentée à un public plus large.
 
 La question se pose aussi pour les personnes qui peuvent accéder au plateau et y proposer un geste. Dans *Gala* de Jérôme Bel, présenté à Bruxelles en 2015, des interprètes professionnels et amateurs, dont certains en situation de handicap, partagent la scène. Lorsqu’un exercice commun donne lieu à plusieurs exécutions, chacune devient visible avec ses particularités. Lorsque le groupe reprend la danse proposée par une personne, celle-ci fixe temporairement le mouvement commun. Cette redistribution de l’initiative élargit les manières d’être reconnu comme danseur. La possibilité de se former, de travailler et de prendre part aux décisions artistiques contribue à prolonger cette liberté au-delà d’une représentation.
 
