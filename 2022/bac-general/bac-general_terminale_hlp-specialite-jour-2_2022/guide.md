@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 12 mai 2022 dure quatre heures. La calculatrice et le dictionnaire sont interdits. Choisissez le sujet 1 ou le sujet 2, puis traitez les deux parties de l’option retenue sur des copies séparées. L’interprétation et l’essai valent chacun 10 points. Les solutions ci-dessous proposent une démarche possible pour chacune des deux options.
@@ -30,13 +32,13 @@ Vous pouvez consacrer quinze minutes à comparer les deux sujets, environ une he
 > Comparez ce qui arrive selon que l’on touche un fil, qu’on laisse la toile tranquille ou qu’on la déchire. Puis demandez-vous ce qui permet à une figure dessinée de prendre forme.
 
 > [!INDICATION]
-> Relevez les gestes du regard et les impératifs dans le dernier mouvement de la lettre. À quelle condition l’activité évoquée dans la dernière phrase devient-elle possible ?
+> Relevez les gestes du regard et les impératifs dans le dernier mouvement de l’extrait. À quelle condition l’activité évoquée dans la dernière phrase devient-elle possible ?
 
 #### Solution
 
 **Problématique** — Comment recouvrer la faculté de se connaître quand on a pris l’habitude de se juger et de se sentir vivre d’après l’opinion des autres ?
 
-Dans la lettre VI des *Lettres morales* (1758), Rousseau prend pour point de départ une attention presque entièrement absorbée par l’opinion publique. L’individu en vient à faire dépendre le sentiment de son existence de ce qui se passe autour de lui. L’invitation à « redevenir nous » demande alors de comprendre comment s’est nouée cette dépendance et sur quoi nous pouvons agir pour nous en dégager.
+Dans cet extrait de la lettre VI des *Lettres morales* (1758), Rousseau prend pour point de départ une attention presque entièrement absorbée par l’opinion publique. L’individu en vient à faire dépendre le sentiment de son existence de ce qui se passe autour de lui. L’invitation à « redevenir nous » demande alors de comprendre comment s’est nouée cette dépendance et sur quoi nous pouvons agir pour nous en dégager.
 
 L’image de l’araignée montre que l’individu contribue à fabriquer le milieu dont il dépend. L’insecte tire la toile « de sa substance », de même que l’homme vain s’attache personnellement à l’image qu’il présente aux autres. Il suffit qu’on touche « le moindre fil » pour que l’insecte se mette en mouvement. De même, l’homme vain réagit à ce qui atteint sa réputation comme à une atteinte directe à sa personne. L’indifférence menace autant que l’offense, puisque l’insecte « mourrait de langueur » si la toile demeurait tranquille. Quant à la toile déchirée, il s’épuise à la refaire aussitôt. Le besoin d’être remarqué entretient ainsi la fragilité dont il cherche à se protéger.
 
@@ -44,7 +46,7 @@ Rousseau invite en conséquence à « nous rassembler où nous sommes ». La for
 
 Reste à savoir si nous disposons des moyens de l’accomplir. Selon Rousseau, cet art « dépend plus de la volonté que des lumières ». Le jour est déjà là et le miroir est à portée du regard. La difficulté est de regarder et surtout de fixer les yeux, car les objets extérieurs leur offrent sans cesse de nouvelles distractions. La solitude et le recueillement ménagent les conditions de cette attention. À son amie, Rousseau indique ainsi un premier « secret », celui de la démarche par laquelle elle pourra découvrir les siens. La connaissance recherchée exige que chacun exerce lui-même son regard.
 
-La fin de la lettre étend le diagnostic à la philosophie. Le prestige de passer pour philosophe peut flatter l’orgueil et rétablir la dépendance à l’opinion. Rousseau inverse donc l’ordre attendu. Il faut commencer par « rentrer en soi » pour apprendre à philosopher, car cet effort nous rend capables d’examiner les jugements et l’intérêt personnel que nous y prenons. Rousseau donne lui-même ce conseil dans une lettre adressée à une amie. L’aide d’autrui peut susciter ce mouvement, dont l’exécution appartient à celui qui se recueille.
+La fin de l’extrait étend le diagnostic à la philosophie. Le prestige de passer pour philosophe peut flatter l’orgueil et rétablir la dépendance à l’opinion. Rousseau inverse donc l’ordre attendu. Il faut commencer par « rentrer en soi » pour apprendre à philosopher, car cet effort nous rend capables d’examiner les jugements et l’intérêt personnel que nous y prenons. Rousseau donne lui-même ce conseil dans une lettre adressée à une amie. L’aide d’autrui peut susciter ce mouvement, dont l’exécution appartient à celui qui se recueille.
 
 **Nous pouvons donc redevenir nous-mêmes dans la mesure où nous reprenons la direction de notre attention et distinguons notre être de l’image à laquelle nous l’avions attaché.** Rousseau présente le discernement du moi comme ce qui nous rapproche de la sagesse. La possibilité du retour tient à un exercice que la volonté peut commencer et que l’habitude de la vanité rend difficile à poursuivre.
 
@@ -127,7 +129,7 @@ Au milieu de ces signes, la voix de l’enfant surgit d’abord par des notation
 **Oui, le texte donne l’impression d’une guerre qui commence à s’imposer à la vie civile.** L’alarme et les corps arrêtés font sentir le bouleversement. Les souvenirs de 1914 lui donnent un passé, tandis que le regard de l’enfant laisse au lecteur le soin de comprendre pourquoi cet après-midi ordinaire prend, pour les adultes, un caractère si grave.
 
 > [!METHODE]
-> Reliez l’impression à un choix d’écriture. Le tocsin est un détail de la situation. Sa place dans une phrase brève immédiatement suivie de l’arrêt du jeu fait entendre la rupture. À la fin du récit, répétez l’opération avec « encore une fois ». Ces mots changent l’échelle du temps et font peser sur une annonce nouvelle le souvenir de la guerre précédente.
+> Reliez l’impression à un choix d’écriture. Le tocsin est un détail de la situation. Sa place dans une phrase brève immédiatement suivie de l’arrêt du jeu fait entendre la rupture. À la fin de l’extrait, répétez l’opération avec « encore une fois ». Ces mots changent l’échelle du temps et font peser sur une annonce nouvelle le souvenir de la guerre précédente.
 
 > [!PIEGE]
 > Attribuez l’ignorance et le contentement au narrateur de onze ans. Pour comprendre comment le récit guide le lecteur, mettez cette voix en regard des pleurs, du rapprochement avec les enterrements et des paroles des adultes.
@@ -138,7 +140,7 @@ Au milieu de ces signes, la voix de l’enfant surgit d’abord par des notation
 
 *Qu’est-ce qu’être en guerre ?*
 
-**Rappel de cours.** Pour définir une notion, énoncez des critères puis soumettez-les à un cas qui les met à l’épreuve. Le mot *mobilisation* désigne la mise en disponibilité de personnes et de moyens pour les besoins de l’armée. Son annonce est un événement datable. Pour l’essai, il faut aussi interroger ce que signifie la durée d’un état et ce qui, dans une situation collective, relève de l’expérience de chacun.
+**Rappel de cours.** Pour définir une notion, énoncez des critères puis soumettez-les à un cas qui les met à l’épreuve. La *mobilisation* désigne ici le passage de l’armée sur le pied de guerre, notamment par le rappel des réservistes. Son annonce est un événement datable. Pour l’essai, il faut aussi interroger ce que signifie la durée d’un état et ce qui, dans une situation collective, relève de l’expérience de chacun.
 
 > [!INDICATION]
 > Comparez les expressions *un pays est en guerre* et *un homme part à la guerre*. Qui en est le sujet et que dit chacune de sa situation ?
@@ -157,7 +159,7 @@ Dans la scène de Calaferte, un enfant se réjouit d’apprendre que c’est la 
 
 La guerre, au sens propre, met en présence des collectivités organisées engagées dans une relation d’hostilité armée. Dans *De la guerre* (1832, livre I, chapitre 1), Clausewitz la définit par l’usage de la force en vue de contraindre l’adversaire et la rapporte aux fins politiques qui lui donnent son objet. La force s’inscrit donc dans une action collective, qu’il s’agisse d’imposer une domination ou de résister à celle qu’on veut nous imposer. Une querelle privée peut donner lieu à des violences graves. Pour parler de guerre au sens propre, il faut pouvoir identifier une hostilité organisée et des enjeux qui concernent les collectivités engagées.
 
-Cette relation permet aussi de comprendre la durée de la guerre. Dans le chapitre XIII du *Léviathan* (1651), Hobbes distingue la bataille du temps où la disposition à combattre est connue et où manque une assurance de paix. Cette analyse éclaire ce qui se passe entre les combats. Une interruption des affrontements peut laisser intacte la perspective de leur reprise, qui continue de déterminer les décisions des adversaires. En septembre 1939, dans le village de Calaferte, l’annonce de la mobilisation fait entrer cette perspective dans la vie des civils. Les hommes que l’État appelle peuvent devoir partir, leurs proches anticipent une séparation et les plus âgés se rappellent la guerre précédente. Cette transformation commence avec l’annonce publique, tandis que l’enfant appréhende encore sa journée à l’échelle du prochain goûter.
+Cette relation permet aussi de comprendre la durée de la guerre. Dans le chapitre XIII du *Léviathan* (1651), Hobbes distingue la bataille du temps où la disposition à combattre est connue et où manque une assurance de paix. Cette analyse éclaire ce qui se passe entre les combats. Une interruption des affrontements peut laisser intacte la perspective de leur reprise, qui continue de déterminer les décisions des adversaires. En septembre 1939, dans le village de Calaferte, l’annonce de la mobilisation fait entrer la perspective d’une nouvelle guerre dans la vie des civils. Les hommes que l’État appelle peuvent devoir partir, leurs proches anticipent une séparation et les plus âgés se rappellent la guerre précédente. Cette transformation commence avec l’annonce publique, tandis que l’enfant appréhende encore sa journée à l’échelle du prochain goûter.
 
 Il importe donc de distinguer les façons dont on est pris dans une guerre. Une famille civile peut être contrainte de quitter son lieu de vie. Pour les combattants, le conflit impose en outre des décisions qui engagent directement l’usage de la force dans une organisation militaire. Dire qu’une population est en guerre décrit une situation collective dont chaque membre hérite selon sa place. Les appartenances communes laissent subsister des jugements et des responsabilités individuels. Quand le vieux de Calaferte invoque la guerre pour rappeler qu’il faut épargner les enfants, il reconnaît la gravité du moment et en tire une raison de faire preuve de retenue. Cette réaction rappelle qu’au sein d’un conflit qui restreint les choix, chacun doit encore répondre de ce qu’il fait lorsqu’une décision lui appartient.
 
