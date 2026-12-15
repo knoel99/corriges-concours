@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et compte pour 100 points. Les cinq exercices portent sur les tarifs d’installations solaires, la lecture d’une courbe de production, une loterie, la géométrie d’un support de panneaux et le tracé de motifs dans Scratch. La calculatrice est autorisée dans les conditions indiquées en première page du sujet.
@@ -39,6 +41,25 @@ Placer les quatre points suivants dans le repère, avec la puissance en abscisse
 | Abscisse (kW) | 3 | 6 | 9 | 36 |
 | --- | ---: | ---: | ---: | ---: |
 | Ordonnée (francs CFP) | 500 000 | 1 000 000 | 1 500 000 | 6 000 000 |
+
+```text
+Coût (francs CFP)
+6 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ●
+5 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+5 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+4 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+4 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+3 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+3 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+2 500 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+2 000 000 │  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+1 500 000 │  ·  ·  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·
+1 000 000 │  ·  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+  500 000 │  ●  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
+        0 └┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┼┬┬┤
+          0  3  6  9 12 15 18 21 24 27 30 33 36
+                                 Puissance (kW)
+```
 
 ### Partie 2
 
