@@ -4,161 +4,190 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve écrite de la Banque commune d'épreuves (BCE), filière B/L, session 2021 : **dissertation philosophique**, conception HEC Paris (code sujet 260, sujet officiel `2021-05/260.pdf` sur concours-bce.com, d'après le registre du corpus `src/bellecopie/corpus/banques_donnees/bce_archives_2021.py`). **Consignes** (format attesté par les sessions de la même épreuve dont le corrigé est publié dans ce dépôt, codes 260 de 2018, « La répétition », et 2019, « La reconnaissance ») : un **sujet unique**, présenté sous la forme d'une notion entre guillemets ; durée **4 heures** (épreuves écrites d'avril 2021, de 8 h à 12 h — date déduite du calendrier des écrits BCE 2021, à confirmer sur le PDF) ; **aucun document** autorisé, calculatrice et matériel électronique interdits, erreur d'énoncé éventuelle signalée sur la copie ; il est tenu compte des **qualités de plan et d'exposition** et de la **correction de la langue** ; aucune limite de mots. La réflexion s'appuie sur le **programme de philosophie de la filière B/L (programme ENS B/L)** et sur d'autres œuvres au choix.
+**Vivre**
 
-**Limite de la source** : le fichier texte du sujet, lu en entier, ne contient que l'en-tête administratif (`Code sujet : 260` ; « IMPRIMERIE NATIONALE – 21 1212 – D'après documents fournis ») ; le corps du sujet (titre, date, consignes, libellé) est en image dans `sujet.pdf`, illisible en lecture de texte dans cette session (aucun OCR exécuté). **Le libellé exact du sujet 2021 n'a pas pu être relu** : à vérifier impérativement contre 260.pdf (concours-bce.com) avant publication. Ce corrigé guidé développe la notion de travail **« La justice »**, retenue à titre d'exemple de traitement complet : **libellé non confirmé par la source lisible**. Le plan proposé est **un plan possible**, pas un corrigé type : plusieurs problématiques et plusieurs plans mènent à une très bonne note si la démonstration est cohérente et effectivement menée.
+C’est tout l’énoncé de la dissertation philosophique conçue par HEC Paris pour la filière littéraire, programme ENS B/L (BCE, code 260). L’épreuve a eu lieu le vendredi 30 avril 2021, de 14 h à 18 h. Aucun document n’est autorisé. L’utilisation d’une calculatrice ou de tout autre matériel électronique est interdite. L’énoncé précise que le plan, l’exposition et la correction de la langue comptent dans l’évaluation. Il ne fixe aucune limite de mots.
 
-**Difficulté et gestion du temps** : le risque principal est le catalogue (un chapitre de droit constitutionnel, une galerie de procès célèbres, Antigone raconté sans problématisation) ou le moralisme (dénoncer l'injustice sans la penser). Sur 4 heures : compter 30 à 40 minutes d'analyse au brouillon (définitions, présupposés, deux lectures de l'énoncé, problématique, plan, transitions), 2 h 15 à 2 h 30 de rédaction, 10 à 15 minutes de relecture (orthographe, titres d'œuvres en italique, dates des références, plan annoncé respecté, pas de numérotation apparente). Au brouillon, mieux vaut disposer de deux transitions convaincantes que d'une longue liste d'auteurs.
+La difficulté tient à la brièveté du sujet. On peut écrire longuement sur le bonheur, la mort ou la biologie sans jamais expliquer ce que signifie le verbe proposé. Le parcours retenu ici relie le vivant, la conscience du temps et l’action. C’est **un plan possible**. Les œuvres mobilisées sont des choix pour cette dissertation.
+
+Sur les **quatre heures**, on peut réserver 45 minutes au brouillon, 3 heures à la rédaction et 15 minutes à la relecture. Au brouillon, mieux vaut disposer de deux transitions convaincantes que d’une longue liste d’auteurs. Pour chaque transition, cherchez un cas que la partie précédente laisse encore inexpliqué.
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Le sujet est une notion entre guillemets, au singulier. Quels sens le mot recouvre-t-il — vertu individuelle, répartition des biens et des droits, institution judiciaire, conformité à la loi ? Lequel de ces sens le libellé privilégie-t-il, et lequel faudra-t-il interroger ?
+> Remplacez *vivre* d’abord par *la vie*, puis par *vivre heureux*. Qu’est-ce que chaque substitution change à la question que vous seriez tenté de poser ?
 
 > [!INDICATION]
-> Faites varier la phrase : « la justice exige de… », « la justice interdit de… », « une loi juste est… ». Quel présupposé caché contient l'énoncé — que la justice serait la même chose que la loi ?
+> Comparez les phrases « cet arbre vit », « elle vit de ses leçons » et « elle a mal vécu cette leçon ». Dans laquelle le verbe admet-il un complément d’objet direct ? Qu’apprend-on alors sur le sujet du verbe ?
 
 > [!INDICATION]
-> Quelles bornes donner au sujet : toutes les époques et toutes les sociétés, de l'Antiquité aux institutions internationales d'aujourd'hui ? La philosophie seule, ou aussi le droit, l'histoire, la littérature ?
+> Cherchez une situation où la personne qui affirme n’avoir plus le temps de vivre consacre pourtant toute sa journée à gagner sa vie. Que faudrait-il changer à cette journée pour qu’elle porte un autre jugement sur elle ?
 
 #### Solution
 
-- **La justice comme vertu.** Le mot désigne d'abord une disposition de la volonté : rendre à chacun ce qui lui revient, selon la formule du droit romain *suum cuique tribuere*. C'est le sens d'une accusation comme « ce n'est pas juste ».
-- **La justice comme légalité.** On dit aussi d'une action qu'elle est juste quand elle est conforme à la loi en vigueur ; la justice devient alors l'obéissance à la règle établie.
-- **La justice comme institution.** Le mot désigne enfin les tribunaux, le procès, la répartition des droits et des devoirs dans la cité : juger, c'est appliquer une règle à un cas.
-- **Le présupposé à interroger.** Dire « la justice » suppose souvent que justice et loi coïncident. Interroger ce présupposé est déjà une manière de problématiser : la justice pourrait bien consister à juger la loi elle-même.
-- **Bornes.** Le sujet vaut pour toute l'expérience humaine, à toutes les époques et dans toutes les sociétés ; la réflexion mobilise la philosophie, le droit, l'histoire et la littérature. **Hors sujet** : un exposé de droit constitutionnel comparé, une galerie de procès célèbres sans questionnement, un pamphlet pour ou contre telle loi actuelle.
+- **Un infinitif.** *Vivre* ne précise ni la personne qui vit ni la manière dont elle vit. Il invite à chercher ce qu’un être fait en vivant. Rien dans le libellé ne permet d’y lire d’emblée l’ordre de profiter de la vie.
+- **Vivre, au sens le plus étendu.** Un arbre vit. On peut lui attribuer une activité propre sans lui prêter un projet conscient. Une définition qui ferait de la réflexion ou du choix une condition de toute vie exclurait cet exemple sans raison.
+- **Vivre de quelque chose.** Le complément introduit par *de* indique ici une ressource. Prenons le cas d’une pianiste qui donne des leçons pour se procurer de quoi vivre. La formule *gagner sa vie* fait alors apparaître une difficulté. Les heures qui procurent les moyens de vivre sont aussi des heures de la vie de celle qui les donne.
+- **Vivre quelque chose.** Dans *vivre une leçon*, la leçon devient l’objet du verbe. Deux personnes peuvent assister au même événement et le vivre différemment. Il faut donc faire place à l’expérience que quelqu’un fait de ce qui lui arrive.
+- **Avoir le temps de vivre.** Ici, la personne porte un jugement sur l’usage de son temps. Elle peut reconnaître que ces heures ont été nécessaires et regretter ce qu’elle n’a pu en faire. C’est à ce point que la question du *bien vivre* se pose. Il reste à établir ce qui autorise le passage du constat au jugement.
+
+> [!METHODE]
+> Gardez le même exemple et changez un seul élément. Supposons que ce soit la musique qui pèse à la pianiste. Pourquoi choisirait-elle alors d’en faire avec un élève pendant ses premières heures libres ? Cette variation oblige à chercher ce qui change dans le rapport qu’elle entretient avec son activité.
 
 ## Problématique
 
 > [!INDICATION]
-> Mettez à l'épreuve deux thèses extrêmes : la justice n'est que l'obéissance à la loi ; la justice est une exigence morale qui juge la loi de l'extérieur. Quel risque chacune fait-elle courir — la tyrannie de la majorité, ou l'arbitraire de la conscience privée ?
+> Peut-on se préparer à vivre comme on se prépare à passer une épreuve ? Dans quel cas les préparatifs appartiennent-ils déjà à ce qu’ils préparent ?
 
 > [!INDICATION]
-> La question retenue doit engager à la fois une définition de la justice (vertu, légalité, institution ?) et une réflexion sur ce que nous devons faire face à une loi injuste.
+> Pourquoi serait-il insuffisant de répondre à la pianiste qu’elle est bien vivante ? Que perdrait-on, inversement, à commencer par lui proposer une recette du bonheur ?
 
 #### Solution
 
-**Problématique retenue** : « La justice consiste-t-elle à obéir à la loi, ou existe-t-il un critère du juste indépendant de la loi, qui permette de juger la loi elle-même — et que devons-nous faire lorsqu'elle est injuste ? »
+**Problématique retenue** : Comment pouvons-nous remettre à plus tard le moment de vivre, alors que nous vivons déjà en nous y préparant ?
 
-Elle met en tension la thèse de la légalité (la loi garantit l'égalité et la paix civile) et celle d'une justice naturelle supérieure au droit positif, et elle ouvre sur la question pratique de la conduite à tenir devant la loi injuste. **Variante acceptable** : « Faut-il obéir aux lois pour être juste, ou la justice exige-t-elle parfois de leur désobéir ? » — à condition que le développement montre ce qui fonde le critère du juste au-delà de la loi.
+La contradiction apparente vient de ce que *vivre* désigne aussi bien l’activité à l’œuvre dans les préparatifs que ce que nous en attendons. Distinguer les deux sens lève une équivoque, mais laisse intact le problème philosophique. Pourquoi les heures consacrées à assurer notre avenir peuvent-elles en venir à compter pour rien à nos yeux ? La réponse devra expliquer comment rendre leur prix à ces heures sans condamner toute prévoyance.
+
+On pourrait aussi se demander ce qu’il faut ajouter au fait d’être vivant pour pouvoir dire qu’on a vécu. Il faudrait alors examiner le présupposé de cet ajout. Se pourrait-il que l’on découvre la valeur de vivre dans une activité que l’on exerce déjà ?
 
 ## Plan détaillé
 
-Le plan retenu est **dialectique** (thèse, antithèse, dépassement) : la justice se confond d'abord avec la légalité, puis apparaît comme une exigence qui peut condamner la loi, enfin se comprend comme une pratique instituée du jugement tournée vers l'équité. Un plan purement thématique (la vertu, la loi, les tribunaux) ou un plan « pour/contre » sans dépassement serait moins efficace ici, parce qu'il ne ferait pas apparaître la tension propre au sujet.
+Une partie sur les plantes, une autre sur les hommes et une dernière sur le bonheur laisseraient au lecteur le soin de trouver le rapport entre elles. Ici, chaque étape met à l’épreuve une réponse à la même difficulté. Les sous-titres servent à repérer les arguments. Dans la copie, les transitions suffisent à faire apparaître la progression.
 
-### Partie I — La justice comme obéissance à la loi
-
-> [!INDICATION]
-> Quels auteurs définissent le juste par la loi elle-même — le contrat social, la souveraineté, le positivisme juridique ? Cherchez du côté de Hobbes, de Platon (le *Criton*) et de Kelsen.
+### Partie I — Vivre est déjà une activité, même en l’absence de projet
 
 > [!INDICATION]
-> Quels exemples datés montrent ce que la légalité apporte : égalité devant la loi, sécurité juridique, État de droit ? Pensez à 1789 et à ses conséquences (Déclaration des droits, Code civil).
+> Comparez l’arbre sur pied et le bois dont on a fait un instrument. La durée suffit-elle à les distinguer ? Et la capacité de changer sous l’effet de leur milieu ?
+
+> [!INDICATION]
+> Que devient le savoir de la pianiste pendant son sommeil ? Que faudrait-il observer pour établir qu’elle a perdu le pouvoir de jouer ?
+
+> [!INDICATION]
+> Imaginez deux personnes aussi à l’aise l’une que l’autre dans une journée réglée à la minute. Qu’apprendrait-on sur leur santé si l’horaire était bouleversé ?
 
 #### Solution
 
-- **I.1 — Hobbes, *Léviathan* (1651) : le contrat et la loi.** Tant qu'il n'existe pas de pouvoir commun, chacun juge en sa propre cause : il n'y a ni propriété ni justice. C'est le souverain qui institue par la loi le juste et l'injuste ; la justice est conformité à la loi établie.
-- **I.2 — Platon, *Criton* (vers 399 av. J.-C.) : Socrate obéissant.** Condamné à mort à tort, Socrate refuse de s'évader : les lois d'Athènes l'ont fait vivre et instruire, et l'on ne répond pas à l'injuste par l'injuste. La cité est une patrie à qui l'on doit obéissance.
-- **I.3 — Le droit positif moderne.** La Déclaration des droits de l'homme et du citoyen (26 août 1789, article 6) fait de la loi, expression de la volonté générale, une règle la même pour tous ; le Code civil des Français (21 mars 1804) organise la vie commune par des règles générales ; Kelsen (*Théorie pure du droit*, 1934) fonde la validité du droit sur l'ordre juridique lui-même. Exemple fondateur : l'abolition des privilèges dans la nuit du 4 août 1789.
-- *Transition* : cette légalité garantit la paix et l'égalité — mais l'histoire montre des lois parfaitement légales et profondément injustes. Que vaut alors l'obéissance ?
+- **I.1 — Distinguer vivre, durer et changer.** Le bois dont on fait un piano peut durer plus longtemps que l’arbre dont il provient. Si vivre consistait à persister dans le temps, le bois aurait tout autant de titres à être dit vivant que l’arbre. Dira-t-on que l’arbre change, tandis que le bois reste identique ? Le bois de l’instrument se dilate lui aussi sous l’effet de l’humidité. Or l’arbre fait bien davantage. Il tire de son milieu de quoi produire de nouvelles racines, qui puiseront à leur tour de l’eau dans le sol. Il renouvelle ainsi les organes mêmes par lesquels il se maintient en vie.
 
-### Partie II — Pourtant la loi peut être injuste
+- **I.2 — Distinguer la possession d’une faculté et son exercice.** Au livre II du traité *De l’âme*, Aristote distingue plusieurs manières de vivre. À la nutrition et à la croissance observables chez la plante s’ajoute, chez l’animal, la faculté de sentir. L’être humain peut en outre penser. Il suffit que la première de ces puissances s’exerce pour qu’on puisse déjà parler de vie. Encore faut-il distinguer la possession d’une puissance et son exercice actuel. La pianiste endormie conserve son savoir sans en faire usage. De même, le sommeil suspend certaines des activités du vivant sans lui ôter la vie. Aristote appelle âme le principe en vertu duquel un corps organisé possède ses pouvoirs de vivant. Nous pouvons donc vivre sans y penser et même sans rien faire de ce que nous nous étions proposé de faire.
+
+- **I.3 — Examiner ce qu’un vivant peut supporter et modifier.** Même là où elle s’exerce sans délibération, l’activité du vivant a une orientation. La même terre, gorgée d’eau, favorise la croissance de telle plante et compromet celle de telle autre. Il y a, pour chacune, des conditions favorables et des conditions hostiles. Georges Canguilhem appelle *normativité*, dans *Le Normal et le Pathologique*, le pouvoir qu’a le vivant d’instituer des normes dans ses rapports avec son milieu. La maladie éclaire ce qu’il entend par là. Une personne peut avoir retrouvé un équilibre au prix d’un régime de vie si strict que le moindre changement d’horaire l’épuise. Qu’elle puisse à nouveau changer de rythme, voilà qui témoigne d’un regain de santé. Ce qui compte pour un vivant, ce sont aussi les variations qu’il peut supporter et les nouvelles manières de vivre dont il est capable.
+
+*Transition.* On comprend ainsi qu’un travail puisse nous assurer les moyens de vivre et, par la fatigue qu’il accumule, restreindre peu à peu nos possibilités de vie. Mais la pianiste pourrait se dire en pleine santé, libre de modifier ses horaires, et maintenir sa plainte. Qu’est-ce donc qui lui aurait échappé au cours même de sa journée ?
+
+> [!METHODE]
+> La transition repose sur une hypothèse précise. Accordez à la pianiste une santé excellente et des horaires souples. Si sa plainte garde un sens, vous avez établi ce que la première explication laisse échapper.
+
+### Partie II — Nous pouvons employer tout notre temps à nous préparer à vivre
 
 > [!INDICATION]
-> Quelle œuvre tragique met en scène le conflit entre un édit du souverain et une exigence supérieure ? Quel personnage choisit la mort plutôt que de trahir les morts ?
+> Que manque-t-il au récit de la leçon si l’on se borne à indiquer sa durée et le nombre de reprises effectuées par l’élève ?
 
 > [!INDICATION]
-> Quels faits historiques montrent des lois « en règle » mais criminelles, et quelles conduites inventent la résistance à la loi injuste (désobéissance civile, procès au nom d'une justice supérieure) ?
+> Supposez que la pianiste ait enfin obtenu ce qu’elle attendait. Qu’est-ce qui l’empêcherait de traiter cette journée comme les précédentes ?
+
+> [!INDICATION]
+> Dans le *Criton*, quelle question Socrate et son ami doivent-ils résoudre avant d’envisager les moyens de quitter la prison ?
 
 #### Solution
 
-- **II.1 — Sophocle, *Antigone* (vers 441 av. J.-C.).** Créon interdit d'ensevelir Polynice sous peine de mort ; Antigone désobéit au nom de lois non écrites, celles des dieux et des morts, supérieures aux décrets d'un seul homme.
-- **II.2 — Aristote, *Éthique à Nicomaque*, livre V (vers 350 av. J.-C.).** Distinction entre la justice selon la loi — qui peut être bonne ou mauvaise — et la justice naturelle, qui a partout la même force et ne dépend pas de l'opinion.
-- **II.3 — Faits datés et désobéissance civile.** Lois de Nuremberg (15 septembre 1935) ; ségrégation légale aux États-Unis jusqu'au Civil Rights Act (2 juillet 1964) ; arrestation de Rosa Parks (1er décembre 1955, Montgomery) ; Thoreau, *De la désobéissance civile* (1849), refuse l'impôt qui finance la guerre contre le Mexique et l'esclavage ; Martin Luther King, *Lettre de la prison de Birmingham* (16 avril 1963), appelle à la désobéissance ouverte et pacifique ; procès de Nuremberg (20 novembre 1945 – 1er octobre 1946), qui juge au nom d'une justice supérieure au droit positif nazi.
-- *Transition* : faut-il alors choisir entre obéir et se révolter ? Ne peut-on pas penser autrement la justice, comme une manière de juger ?
+- **II.1 — Passer du temps mesuré au temps vécu.** Il y a une différence entre dire à quelle heure a eu lieu la leçon et raconter comment on l’a vécue. Durant les dix minutes où l’élève s’est repris vingt fois, la pianiste peut avoir attendu avec impatience la fin de l’heure ou entendu, d’une reprise à l’autre, une phrase musicale se dessiner. Ce qui s’est passé se laisse dater du dehors. Pour dire ce que quelqu’un a vécu, il faut encore savoir ce qui, à ses yeux, était en train d’arriver. La différence tient ici à ce qu’il attendait. Selon que j’attends le terme de la leçon ou que je guette une inflexion dans le jeu de l’élève, les mêmes minutes sont à franchir ou à écouter. On objectera que l’impatience est, elle aussi, une manière de vivre la leçon. C’est précisément ce qui rend la plainte de la pianiste si juste. Ce qu’elle a vécu pendant cette heure, c’est le désir qu’elle soit déjà passée.
 
-### Partie III — La justice comme pratique instituée du jugement
+- **II.2 — Comprendre comment la préparation peut devenir indéfinie.** Or nous avons de bonnes raisons de regarder au-delà de ce que nous faisons. Pour pouvoir jouer en public, il faut étudier. Pour se ménager le temps d’étudier, il faut gagner de quoi vivre. La difficulté commence quand on demande à chaque moment de se justifier par le suivant. Dans le fragment des *Pensées* consacré à notre fuite hors du présent, Pascal nous invite à examiner à quels temps se rapportent nos pensées. Même lorsque nous nous arrêtons au présent, nous y cherchons souvent de quoi régler l’avenir. Nous pouvons ainsi faire preuve d’une grande prévoyance et manquer systématiquement le temps où nous pourrions être heureux. Car l’avenir que nous désirions, une fois atteint, devient à son tour un présent dont nous ferons le moyen d’autre chose. Rien, dans cette manière de disposer de notre temps, ne donne de raison de s’arrêter.
+
+- **II.3 — Mettre à l’épreuve le conseil de vivre dans l’instant.** Suffirait-il alors, pour vivre, de se laisser absorber par ce que l’on éprouve ? On peut être tout entier à une action et regretter ensuite de l’avoir accomplie. Dans le *Criton* de Platon, Socrate, condamné à mort à tort, refuse de s’évader de prison. Criton lui offre la possibilité de prolonger sa vie. Socrate ramène la discussion à ce que tous deux ont admis de longue date, à savoir que l’essentiel est de bien vivre et que bien vivre implique de vivre justement. Or, à ses yeux, s’évader serait faire tort aux lois de la cité qui l’a élevé. En répondant à une injustice par une injustice, il sacrifierait, pour gagner quelques années, ce à quoi il tient en vivant. On peut discuter son jugement sur l’évasion. Reste que la valeur de l’action présente engage ici la conduite d’une vie entière.
+
+*Transition.* Une difficulté subsiste. Socrate peut rapporter son choix à ce qu’il a voulu faire de sa vie. L’élève qui commence à jouer ignore encore quelle place la musique tiendra dans la sienne. Faudra-t-il attendre de le savoir pour décider si ses heures d’étude auront valu la peine d’être vécues ?
+
+> [!METHODE]
+> Pour que le détour par Socrate serve le sujet, revenez à la différence entre *vivre plus longtemps* et *bien vivre*. On peut contester que l’évasion soit injuste tout en admettant que le temps gagné ne suffit pas à la justifier.
+
+### Partie III — Une activité tournée vers l’avenir peut trouver sa fin dans son exercice même
 
 > [!INDICATION]
-> Quand la loi, universelle, ne prévoit pas le cas singulier, que doit faire le juge ? Cherchez chez Aristote la notion d'équité.
+> Faites passer les verbes *construire* et *voir* du présent au passé composé. Quand l’emploi du passé composé suppose-t-il qu’on ait fini ?
 
 > [!INDICATION]
-> Quels auteurs font de la justice une affaire de vertu de l'âme ou d'institutions choisies librement (Platon, Rawls) ? Quelles institutions concrètes font aujourd'hui juger la loi au nom de droits supérieurs ?
+> Supposez que l’élève renonce un jour à la musique. Qu’est-ce que cette décision changerait à la valeur d’une leçon prise des années auparavant ?
+
+> [!INDICATION]
+> Comparez la liberté de Montaigne dans son verger et celle de la pianiste à la fin d’une journée de travail. Quelle objection la pianiste pourrait-elle adresser à qui lui conseillerait d’imiter Montaigne ?
 
 #### Solution
 
-- **III.1 — L'équité selon Aristote (*Éthique à Nicomaque*, livre V).** La loi ne peut tout régler ; l'homme équitable corrige sa rigueur dans le cas particulier, en visant ce que le législateur aurait voulu s'il avait vu le cas.
-- **III.2 — Vertu de l'âme et justice choisie.** Platon, *La République* (vers 380 av. J.-C.) : la justice est harmonie de l'âme et de la cité sous la raison. Rawls, *Théorie de la justice* (1971) : derrière un voile d'ignorance, des citoyens libres choisiraient l'égalité des libertés et des institutions protégeant les plus défavorisés — une loi n'est légitime que si elle aurait pu être choisie ainsi.
-- **III.3 — Des institutions vivantes.** Convention européenne des droits de l'homme (4 novembre 1950) ; Cour pénale internationale (Statut de Rome, 17 juillet 1998, en vigueur 1er juillet 2002) ; procès Eichmann à Jérusalem (1961) et *Eichmann à Jérusalem* d'Arendt (1963) : la banalité du mal, c'est obéir sans juger.
-- *Transition* : il reste à répondre nettement à la problématique.
+- **III.1 — Distinguer deux façons d’accomplir une activité.** À quel moment peut-on dire qu’on a vécu ? Au livre IX de la *Métaphysique*, Aristote propose une singulière épreuve de grammaire. Tant que je construis cette maison, je ne peux pas dire que je l’ai construite. En revanche, à l’instant où je vois, j’ai déjà vu, et je peux continuer de voir. Dans le premier cas, le terme que je vise mettra fin à mon activité. Dans le second, ce que je cherche s’accomplit dans l’exercice même de l’activité. Or Aristote va jusqu’à dire qu’on peut à la fois bien vivre et avoir bien vécu. Si je traite ma vie comme une maison à bâtir, je me condamne à attendre, pour l’habiter, le moment où elle sera finie.
+
+- **III.2 — Éprouver la distinction sur le cas de l’apprentissage.** Cette distinction passe à l’intérieur d’une même occupation. L’élève apprend un morceau qu’il ne sait pas encore jouer. Pourtant, dès qu’il entend ce que change à la phrase le léger retard d’une note, il exerce déjà ce discernement musical qu’il cherche à acquérir. Que l’élève abandonne un jour le piano n’ôtera rien à la justesse de ce qu’il a entendu. Cette distinction donne aussi à la pianiste un moyen de juger son enseignement. Si elle presse l’élève de jouer sans faute pour la seule échéance du concours, elle risque d’étouffer chez lui le goût d’écouter qu’elle voulait former. Si la leçon vise à former une oreille, elle doit déjà laisser à l’élève le temps d’écouter.
+
+- **III.3 — Montrer comment l’attention peut revenir au présent.** Une telle présence à ce que l’on fait s’apprend. Dans le dernier chapitre des *Essais*, « De l’expérience », Montaigne raconte que, se promenant seul dans un verger, il laisse un temps ses pensées s’occuper d’affaires étrangères à la promenade, puis les ramène au verger, à la douceur de la solitude et à lui-même. Le détail décisif est ce retour. Montaigne n’a pas perdu sa promenade pour en avoir été distrait. La même réflexion qui l’emportait au loin lui permet de s’aviser qu’il est en train de passer, sans le voir, à côté de ce qu’il était venu chercher.
+
+- **III.4 — Préciser les conditions matérielles de cette liberté.** Encore faut-il pouvoir se promener. Le conseil de mieux prêter l’oreille à son élève aurait quelque chose de dérisoire si la pianiste devait enchaîner les leçons jusqu’à l’épuisement pour payer son loyer. Ce qu’une personne peut faire de ses heures dépend aussi de la manière dont nous organisons le travail. En France, la loi du 20 juin 1936 généralise le droit à un congé annuel payé. La rémunération fait toute la différence. Celui qui ne pouvait s’arrêter de travailler sans perdre ses moyens d’existence dispose désormais d’un temps dont l’emploi lui appartient. La loi laisse ouverte la question de ce qu’il en fera. Il a fallu une décision collective pour que davantage de personnes aient réellement le choix de leur réponse.
+
+> [!METHODE]
+> Distinguez deux effets possibles d’une leçon. Savoir jouer le morceau en entier est un résultat encore à venir. Entendre une nuance est un acte que l’élève accomplit déjà. Cette différence explique comment la pianiste et son élève peuvent préparer un concours sans attendre le jour de l’épreuve pour faire de la musique.
 
 ## Références et exemples
 
-| Référence ou exemple | Ce qu'il apporte | Où il sert |
+| Référence ou exemple | Ce qu’il apporte | Où il sert |
 |---|---|---|
-| Hobbes, *Léviathan*, 1651 | Le juste institué par la loi souveraine | I.1 |
-| Platon, *Criton*, vers 399 av. J.-C. | L'obéissance aux lois malgré une condamnation injuste | I.2 |
-| DDHC, 26 août 1789, art. 6 ; nuit du 4 août 1789 ; Code civil, 21 mars 1804 | La loi égale pour tous, l'État de droit | I.3 |
-| Kelsen, *Théorie pure du droit*, 1934 | Le positivisme juridique | I.3 |
-| Sophocle, *Antigone*, vers 441 av. J.-C. | Le conflit entre l'édit du souverain et les lois non écrites | II.1 |
-| Aristote, *Éthique à Nicomaque*, livre V, vers 350 av. J.-C. | Justice légale / justice naturelle ; l'équité | II.2, III.1 |
-| Lois de Nuremberg, 15 septembre 1935 ; Civil Rights Act, 2 juillet 1964 ; Rosa Parks, 1er décembre 1955, Montgomery | Des lois légales mais injustes ; des faits de résistance | II.3 |
-| Thoreau, *De la désobéissance civile*, 1849 ; MLK, *Lettre de la prison de Birmingham*, 16 avril 1963 | La désobéissance civile théorisée | II.3 |
-| Procès de Nuremberg, 20 novembre 1945 – 1er octobre 1946 | Une justice supérieure au droit positif | II.3 |
-| Platon, *La République*, vers 380 av. J.-C. | La justice comme vertu et harmonie | III.2 |
-| Rawls, *Théorie de la justice*, 1971 | La justice comme équité, le voile d'ignorance | III.2 |
-| CEDH, 4 novembre 1950 ; Statut de Rome, 17 juillet 1998 (CPI en vigueur 1er juillet 2002) | Des institutions qui font juger la loi | III.3 |
-| Procès Eichmann, Jérusalem, 1961 ; Arendt, *Eichmann à Jérusalem*, 1963 | Obéir sans juger : la banalité du mal | III.3 |
-
-**Note.** La liste officielle des œuvres au programme ENS B/L 2021 n'accompagne pas le texte lisible du sujet : rapporter ces références canoniques au programme officiel de la session.
+| L’arbre et le bois du piano | La durée et le changement se rencontrent aussi dans la matière inerte. L’arbre produit les organes qui lui permettent de continuer à vivre. | I.1 |
+| Aristote, *De l’âme*, II, 1 et 2 (IVe siècle av. J.-C.) | La distinction entre posséder un savoir et l’exercer éclaire le sommeil. La nutrition permet d’attribuer la vie aux plantes. | I.2 |
+| Georges Canguilhem, *Le Normal et le Pathologique* (1966) | Le maintien d’un équilibre peut masquer une réduction des possibilités de vie. L’exemple des horaires illustre cette idée. | I.3 |
+| La leçon de piano, exemple construit | La même heure peut procurer un revenu, sembler interminable ou valoir par l’écoute qu’elle rend possible. | Introduction, II.1, III.2 et conclusion |
+| Blaise Pascal, *Pensées*, fragment 47 dans l’édition Lafuma (80 dans l’édition Sellier) | Si seul l’avenir vaut comme fin, chaque présent devient un moyen. | II.2 |
+| Platon, *Criton*, 48b et 49a-54d (IVe siècle av. J.-C.) | Le critère du bien vivre permet de juger les moyens auxquels on pourrait recourir pour vivre plus longtemps. | II.3 |
+| Aristote, *Métaphysique*, IX, 6, 1048b (IVe siècle av. J.-C.) | La différence entre construire et voir permet de comprendre comment on peut avoir vécu tout en continuant à vivre. | III.1 |
+| Michel de Montaigne, *Essais*, III, 13, « De l’expérience » (livre III paru en 1588) | La promenade au verger montre qu’on peut revenir à ce qu’on est en train de faire après en avoir été distrait. | III.3 |
+| France, loi du 20 juin 1936 sur les congés payés | La rémunération du congé donne une portée effective à la liberté de disposer d’une partie de son temps. | III.4 |
 
 ## Introduction et conclusion rédigées
 
 > [!INDICATION]
-> L'amorce part d'un fait daté (l'arrestation de Rosa Parks, 1er décembre 1955) qui montre le divorce entre le légal et le juste ; les termes sont définis en exhibant le présupposé (justice = loi ?) ; la problématique est posée en une phrase ; le plan est annoncé — sans titre ni numérotation apparente dans le corps de la copie.
+> Cherchez une amorce où le même verbe apparaisse avec deux sens différents. Avant d’annoncer le plan, vérifiez que la question que vous en tirez peut se poser au-delà du cas envisagé.
 
 > [!INDICATION]
-> Pour la conclusion, rappelez d'abord la réponse à la problématique, puis ouvrez sur la question de ceux qui instituent la loi et de ceux qui l'appliquent.
+> Revenez à la pianiste en conclusion. Que lui répondriez-vous si elle demandait une heure de liberté de plus ? Et si, cette heure obtenue, elle la consacrait encore à la musique ?
 
 #### Solution
 
-**Introduction** : « Le 1er décembre 1955, à Montgomery, dans l'Alabama, Rosa Parks refuse de céder sa place à un passager blanc dans un bus soumis à la ségrégation raciale ; arrêtée le soir même, elle est condamnée en application des lois locales. Pourtant, personne ne tient cette condamnation pour juste : l'illégalité du geste de Rosa Parks n'a pas empêché qu'on la juge profondément injuste. Cette expérience commune dit l'essentiel du sujet : la justice ne se confond pas nécessairement avec la loi. Le mot désigne d'abord une vertu, la volonté constante de donner à chacun ce qui lui revient — *suum cuique tribuere*, selon la formule du droit romain —, et, dans un second sens, l'ensemble des institutions qui répartissent les droits, les biens et les devoirs dans la cité. Dire qu'une loi est injuste suppose précisément qu'il existe un critère du juste qui ne se réduit pas à la loi en vigueur. Faut-il alors concevoir la justice comme l'obéissance à la loi, qui seule garantirait l'égalité de tous et la paix civile, ou comme une exigence supérieure à la loi, capable de la juger et d'appeler à lui désobéir ? Nous verrons d'abord en quel sens la justice se confond avec la légalité, lorsque la loi est générale, égale pour tous et protectrice ; nous montrerons ensuite qu'une loi peut être injuste, et que la justice exige alors de lui résister au nom d'une justice naturelle ; nous nous demanderons enfin si la justice ne se comprend pas mieux, au-delà de cette alternative, comme une pratique instituée du jugement, tournée vers l'équité. »
+**Introduction**
 
-**Conclusion** : « Ainsi, la justice n'est ni la simple obéissance à la loi, ni la révolte d'une conscience privée contre elle : c'est une pratique instituée du jugement. Obéir à la loi lorsqu'elle est juste, lui résister lorsqu'elle viole l'humanité, la corriger par l'équité lorsqu'elle se trompe de cas : telle est la tâche du citoyen comme du juge. Pourtant, dans des sociétés où les conceptions du bien divergent, une question demeure ouverte : qui institue la loi, et comment garantir que ceux qui la font et ceux qui l'appliquent restent eux-mêmes soumis à une règle commune ? Peut-être la justice commence-t-elle précisément là : non dans une définition que l'on posséderait une fois pour toutes, mais dans l'institution, toujours à reprendre, d'un débat public où chacun peut dire, comme Antigone, que telle loi ne mérite pas d'être obéie. »
+Une pianiste dit qu’elle vit des leçons qu’elle donne. Au terme d’une semaine où elle en a donné du matin au soir, elle se plaint de n’avoir pas eu le temps de vivre. À quelle vie, sinon à la sienne, appartiennent pourtant les heures qu’elle a passées à la gagner ? On dira qu’elle aurait voulu disposer de quelques heures pour elle. Mais supposons qu’elle en profite pour faire de la musique avec un élève qu’elle affectionne. Comment se fait-il qu’une leçon puisse tantôt lui prendre son temps de vivre, tantôt le lui rendre ?
+
+*Vivre*. L’infinitif laisse en suspens la question de savoir qui vit et comment. Il convient aussi bien à l’arbre qui pousse qu’à celui qui se demande ce qu’il va faire de sa journée. Chez l’un comme chez l’autre, l’activité vitale précède tout choix. Pourtant, celui qui se demande à quoi employer sa journée peut juger qu’elle sera perdue pour lui. Comment pouvons-nous remettre à plus tard le moment de vivre, alors que nous vivons déjà en nous y préparant ? Il faut d’abord comprendre en quel sens vivre est déjà une activité jusque chez les êtres qui ne se proposent aucune fin consciente. Nous verrons ensuite comment la faculté de conduire sa vie peut nous en éloigner. Nous chercherons enfin à quelles conditions une activité tournée vers l’avenir peut déjà valoir par elle-même.
+
+**Conclusion**
+
+Nous vivons déjà en nous donnant les moyens de vivre. Nous pouvons pourtant différer indéfiniment le moment de vivre si le présent n’a jamais d’autre prix que celui de l’avenir qu’il prépare. Ce qui rompt cet enchaînement, c’est de pouvoir exercer, jusque dans nos préparatifs, une activité qui vaut à nos yeux par elle-même. Cette liberté dépend aussi des conditions d’existence que nous nous donnons en commun. La pianiste peut avoir besoin qu’on lui rende des heures libres. Elle peut aussi, en reprenant avec son élève les premières mesures d’un morceau, faire déjà ce pour quoi elle désirait avoir du temps.
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> **Le catalogue juridique ou historique.** Un développement qui énumère lois, procès et réformes sans les soumettre à une question philosophique est hors sujet. Chaque exemple doit servir un argument (légalité, injustice de la loi, équité), pas illustrer un chapitre de cours.
+> **Réduire d’emblée le sujet à la vie heureuse.** Si votre définition de *vivre* oblige à dire de quelqu’un qui souffre qu’il ne vit pas, vérifiez où vous avez introduit un jugement de valeur. La distinction de Socrate entre vivre et bien vivre suppose précisément qu’on sépare ces deux questions.
 
 > [!PIEGE]
-> **Confondre justice et loi — ou faire l'inverse.** Tenir la loi pour nécessairement juste (l'obéissance aveugle) ou réduire la justice à une morale purement privée qui n'aurait aucun rapport à la loi sont deux écueils symétriques ; le sujet invite à penser leur rapport, non à choisir un camp.
+> **Passer sans justification du vivant à la morale.** L’idée qu’une plante trouve dans son milieu des conditions favorables à sa croissance ne dit rien de ce que Socrate doit faire. Entre les deux intervient la capacité d’examiner les raisons d’agir et d’en discuter avec autrui.
 
 > [!PIEGE]
-> **Le plan « pour/contre » mou.** Une partie « la loi est nécessaire » suivie d'une partie « la loi peut être injuste », sans dépassement, reste descriptive. La dissertation est une démonstration : chaque partie doit répondre à une insuffisance de la précédente.
+> **Faire dire à Pascal qu’il faut profiter de l’instant.** Le fragment analyse la manière dont nous reportons le bonheur à plus tard. La réponse proposée à partir d’Aristote et de Montaigne relève du raisonnement de cette dissertation.
 
 > [!PIEGE]
-> **La numérotation apparente du plan** (I., 1), 2)) dans le corps de la copie est proscrite et sanctionnée par les jurys des épreuves de dissertation BCE : le plan se lit dans l'annonce de l'introduction et dans les transitions.
-
-> [!JURY]
-> Aucun rapport de jury de cette épreuve BCE B/L 2021 n'a été consulté ici (aucun rapport associé dans le registre du corpus). De façon générale, les rapports BCE des dissertations (rapports 2025, cf. `docs/BAREME-DISSERTATION.md`) attendent : des définitions qui servent la réflexion, une problématique distincte de l'intitulé et effectivement traitée (« Problématiser le sujet est le défi majeur de l’épreuve de dissertation pour les candidats », rapport ESH 2025), un plan cohérent justifié par la problématique — le jury ne corrige pas d'après un « corrigé type » — des références exactes (auteur, titre, date) et des exemples précis, datés, exploités. Le rapport 2025 de culture générale rapporte à ce titre que « les précédents rapports de jury, qui font loi, stipulent que cette pratique est proscrite et qu’elle entraînera des sanctions » au sujet de la numérotation apparente.
+> **Reprocher à la pianiste son manque d’attention.** Distinguez le cas où elle pourrait disposer autrement de sa journée et celui où la nécessité de gagner sa vie l’en empêche. C’est ce qui justifie l’exemple des congés payés.
 
 ## Rappels de cours
 
-- **Justice légale et justice naturelle.** Aristote, *Éthique à Nicomaque*, livre V (vers 350 av. J.-C.) : la justice selon la loi (légale) peut être bonne ou mauvaise ; la justice naturelle a partout la même force. L'équité (grec *épIeikès*) corrige la loi quand son universalité la rend injuste dans un cas particulier : le juge équitable vise ce que le législateur aurait voulu.
-- **Le contrat et la loi.** Hobbes, *Léviathan* (1651) : hors du pouvoir commun, pas de propriété ni de justice ; le souverain institue le juste et l'injuste par la loi. Platon, *Criton* (vers 399 av. J.-C.) : Socrate, condamné à mort à tort, obéit aux lois d'Athènes plutôt que de s'évader.
-- **La tragédie du conflit des lois.** Sophocle, *Antigone* (vers 441 av. J.-C.) : Antigone désobéit à l'édit de Créon au nom de lois non écrites, celles des dieux et des morts, supérieures aux décrets humains.
-- **Le positivisme juridique.** Kelsen, *Théorie pure du droit* (1934) : la validité d'une norme ne dépend que de l'ordre juridique auquel elle appartient ; la justice juridique est conformité à la loi. Fondements modernes de la légalité : Déclaration des droits de l'homme et du citoyen (26 août 1789, art. 6), Code civil des Français (21 mars 1804), abolition des privilèges (nuit du 4 août 1789).
-- **La désobéissance civile.** Thoreau, *De la désobéissance civile* (1849) : refuser de payer l'impôt qui finance une guerre injuste et l'esclavage. Martin Luther King Jr., *Lettre de la prison de Birmingham* (16 avril 1963) : désobéir ouvertement et pacifiquement à une loi ségrégationniste. Fait daté : Rosa Parks, 1er décembre 1955, Montgomery (Alabama) ; Civil Rights Act du 2 juillet 1964.
-- **Justice comme équité.** Rawls, *Théorie de la justice* (1971) : position originelle et voile d'ignorance ; principes d'égale liberté et de différence ; une loi est légitime si elle aurait pu être choisie derrière le voile d'ignorance. Platon, *La République* (vers 380 av. J.-C.) : la justice est harmonie de l'âme et de la cité sous la raison.
-- **Les institutions de la justice.** Procès de Nuremberg (20 novembre 1945 – 1er octobre 1946) : juger au nom d'une justice supérieure au droit positif (lois de Nuremberg, 15 septembre 1935). Convention européenne des droits de l'homme (4 novembre 1950). Statut de Rome (17 juillet 1998) instituant la Cour pénale internationale (en vigueur 1er juillet 2002). Procès Eichmann (Jérusalem, 1961) et Arendt, *Eichmann à Jérusalem* (1963) : la banalité du mal, c'est obéir sans juger.
+- **Puissance et exercice.** Posséder un savoir permet d’en faire usage à l’occasion. La pianiste qui dort et la débutante qui n’a jamais touché un clavier sont également silencieuses. Elles n’ont pourtant pas les mêmes capacités. Cette distinction explique pourquoi l’observation d’un seul instant peut être trompeuse.
+- **Normativité vitale.** Une norme de vie se reconnaît à ce qu’un organisme peut faire dans un milieu donné. Une vie très réglée peut rester possible alors que la latitude d’instituer d’autres normes s’est réduite. Il faut distinguer cette notion d’une règle de conduite que l’on pourrait justifier devant autrui.
+- **Fin et terme.** La fin est ce en vue de quoi on agit. Le terme est le moment où l’activité s’arrête. Le but du constructeur est atteint quand la construction s’achève. En revanche, pour voir le verger, il est inutile d’attendre la fin de la promenade.
 
 ## Bilan
 
-- **Méthode à retenir** : pour une notion entre guillemets, définir chaque sens du terme en exhibant le présupposé du sujet, borner (époques, disciplines), construire une problématique qui met ce présupposé en tension, choisir un plan dialectique quand la notion est conflictuelle, illustrer chaque argument par une référence exacte (auteur, titre, date) et un exemple précis et daté, conclure en répondant à la problématique puis en ouvrant.
-- **Forme** : introduction (amorce, définitions, problématique, annonce du plan), développement sans numérotation apparente, transitions entre les parties, conclusion (réponse puis ouverture) ; titres d'œuvres en italique, dates exactes, correction de la langue soignée.
-- **Notions et références à revoir** : justice légale / justice naturelle et équité (Aristote, *Éthique à Nicomaque*, vers 350 av. J.-C.) ; le contrat et la loi (Hobbes, *Léviathan*, 1651 ; Platon, *Criton*, vers 399 av. J.-C.) ; Antigone (Sophocle, vers 441 av. J.-C.) ; le positivisme juridique (Kelsen, 1934) ; la désobéissance civile (Thoreau, 1849 ; King, 1963 ; Rosa Parks, 1955) ; la justice comme équité (Rawls, 1971) ; les institutions (DDHC 1789, Code civil 1804, CEDH 1950, CPI 2002, procès de Nuremberg 1945-1946, Eichmann 1961).
-- **Sujets voisins** : « La répétition » (BCE B/L, dissertation philosophique HEC, session 2018, corrigé publié dans ce dépôt) ; « La reconnaissance » (session 2019) ; « La vérité » (session 2020) ; « Le langage » (session 2022) ; « La technique » (session 2023) ; « L'imagination » (session 2024).
-- **Limite** : le libellé exact du sujet 2021 n'est pas relisable dans l'extraction texte locale (en-tête seul, code 260) — la notion « La justice » est un libellé de travail non confirmé ; voir la revue avant toute publication.
+Pour traiter un infinitif isolé, donnez-lui plusieurs sujets et plusieurs compléments. Cherchez ensuite deux usages qui semblent se contredire à propos d’une même situation. Ici, gagner sa vie semble priver la pianiste du temps de vivre. La distinction entre les moyens d’une activité et la valeur qu’elle peut avoir en elle-même permet d’expliquer comment les deux usages se rejoignent parfois dans une seule leçon.
+
+Pour vérifier le rôle de chaque partie, essayez de supprimer la troisième. On saurait que vivre est déjà une activité et que nous risquons pourtant de passer notre vie à attendre. Il manquerait encore ce que la dissertation doit établir, à savoir comment une action dirigée vers l’avenir peut déjà valoir au présent.
+
+Pour prolonger l’exercice, reprenez l’exemple du piano avec le sujet *Apprendre à vivre*. Il faudrait alors expliquer ce qui peut s’apprendre en vivant et se demander qui pourrait l’enseigner.
