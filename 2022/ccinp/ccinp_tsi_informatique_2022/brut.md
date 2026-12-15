@@ -4,9 +4,11 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve d'informatique de la filière TSI (durée 3 heures, calculatrices interdites), composée de sept parties indépendantes et de 26 questions (Q1 à Q16, puis Q18 à Q27 — la partie V porte dans l'énoncé les numéros Q18, Q19, Q20). Le thème est la géolocalisation de photos : lecture des données exif (date, coordonnées GPS), placement des noms de photos sur une carte numérique avec le module `folium`, parcours de dossiers avec `os`, tri par insertion, puis interrogation d'une base SQLite.
+Épreuve d'informatique de la filière TSI (durée 3 heures, calculatrices interdites), composée de sept parties indépendantes et de 27 questions (Q1 à Q27). Le thème est la géolocalisation de photos : lecture des données exif (date, coordonnées GPS), placement des noms de photos sur une carte numérique avec le module `folium`, parcours de dossiers avec `os`, tri par insertion, puis interrogation d'une base SQLite.
 
 - **Partie I — Géolocalisation de photos** : comparaison de chaînes et manipulation des extensions de fichiers (Q1–Q4).
 - **Partie II — Lecture de données exif** : conversion des coordonnées GPS et filtrage horaire (Q5–Q7).
@@ -16,7 +18,7 @@
 - **Partie VI — Une fonction mystère et son application** : tri par insertion et script complet (Q21–Q22).
 - **Partie VII — Interrogation de bases de données SQL** : requêtes sur les tables `Photos` et `Dir` (Q23–Q27).
 
-Notions mobilisées : comparaison lexicographique des chaînes, slicing, tuples, listes, récursivité, modules `os` et `folium`, tri par insertion et sa complexité, SQL (`SELECT`, `WHERE`, `BETWEEN`, `COUNT`, jointures, `ORDER BY`).
+Notions mobilisées : comparaison lexicographique des chaînes, slicing, tuples, listes, récursivité, modules `os` et `folium`, tri par insertion et sa complexité, SQL (`SELECT`, `WHERE`, `BETWEEN`, `COUNT`, jointure sur le nom des photos).
 
 ## Partie I — Géolocalisation de photos
 
@@ -78,7 +80,7 @@ def convertTodecimale(t):
     return d + m / 60 + s / 3600
 ```
 
-D'après l'annexe 2 : 1 minute vaut $\frac{1}{60}$ degré et 1 seconde $\frac{1}{3600}$ degré. Le tuple `(36, 10, 11.78)` de l'exemple donne $36 + \frac{10}{60} + \frac{11.78}{3600} = 36{,}169939$.
+D'après l'annexe 2 : 1 minute vaut $\frac{1}{60}$ degré et 1 seconde $\frac{1}{3600}$ degré. Le tuple `(36, 10, 11.78)` de l'exemple donne $36 + \frac{10}{60} + \frac{11{,}78}{3600} \approx 36{,}169939$.
 
 ### Q6
 
@@ -95,7 +97,7 @@ def imageToGpsPoint(my_image):
     return (lat, long)
 ```
 
-Chaque coordonnée exif (degrés, minutes, secondes) est convertie en décimal (Q5), puis on applique le signe : négatif si la référence est `'S'` pour la latitude ou `'W'` pour la longitude, positif sinon (`'N'` ou `'E'`). La fonction retourne un `Point`, c'est-à-dire le tuple `(latitude, longitude)`. Exemple de l'annexe 2 : `(36,10,11.78)`, `(115,8,23.38)`, `'N'`, `'W'` donnent `(36.169939, -115.13983)`.
+Chaque coordonnée exif (degrés, minutes, secondes) est convertie en décimal (Q5), puis on applique le signe : négatif si la référence est `'S'` pour la latitude ou `'W'` pour la longitude, positif sinon (`'N'` ou `'E'`). La fonction retourne un `Point`, c'est-à-dire le tuple `(latitude, longitude)`. Exemple de l'annexe 2 : `(36,10,11.78)`, `(115,8,23.38)`, `'N'`, `'W'` donnent, après arrondi, `(36.169939, -115.13983)`.
 
 ### Q7
 
@@ -131,13 +133,13 @@ def carteVide(centre):
 #### Solution
 
 ```python
-def transfertTocarte(carte, my_image, popupPasse):
+def transfertTocarte(carte, my_image, popupPassé):
     point = imageToGpsPoint(my_image)
-    folium.Marker(point, popup=popupPasse).add_to(carte)
+    folium.Marker(point, popup=popupPassé).add_to(carte)
     return carte
 ```
 
-On récupère le `Point` GPS de l'image (Q6), on ajoute à la carte un marker placé en ce point et nommé par la chaîne `popupPasse` via l'option `popup`, puis on retourne la carte modifiée.
+On récupère le `Point` GPS de l'image (Q6), on ajoute à la carte un marker placé en ce point et nommé par la chaîne `popupPassé` via l'option `popup`, puis on retourne la carte modifiée.
 
 ### Q10
 
@@ -158,7 +160,7 @@ La carte est créée centrée sur `centre` (Q8) ; pour chaque photo de la liste,
 #### Solution
 
 ```python
-listePhotos = ['Venitian.jpeg', 'Bellagio.jpeg', 'Palazzo.png']
+# Exemple de liste non vide : listePhotos = ['Venitian.jpeg', 'Bellagio.jpeg', 'Palazzo.png']
 centre = imageToGpsPoint(openImage(listePhotos[0]))
 carte = transfertListeTocarte(centre, listePhotos)
 carte.save('Las Vegas.html')
@@ -237,26 +239,31 @@ def listeTomapLine(listePhotos, inf, sup, titre):
             coordinates.append(point)
     if len(coordinates) == 0:
         return False
-    ligne = folium.PolyLine(locations=coordinates, weight=1, color='red')
-    ligne.add_to(carte)
+    if len(coordinates) >= 2:
+        ligne = folium.PolyLine(locations=coordinates, weight=1, color='red')
+        ligne.add_to(carte)
     carte.save(titre + '.html')
     return carte
 ```
 
-Même sélection que `listeTomap` (Q15), mais on mémorise dans `coordinates` les `Point` des photos ajoutées, dans l'ordre de la liste ; si au moins une photo a été ajoutée, on trace une ligne polygonale **rouge, de largeur 1**, reliant chaque élément consécutif ajouté (`folium.PolyLine(locations=coordinates, weight=1, color='red')`), puis on sauvegarde la carte et on la retourne ; sinon on retourne `False`.
+Même sélection que `listeTomap` (Q15), mais on mémorise dans `coordinates` les `Point` des photos ajoutées, dans l'ordre de la liste ; si la liste est vide, on retourne `False`. Dès deux points, on les relie dans cet ordre par une ligne polygonale **rouge, de largeur 1**. On sauvegarde et retourne la carte même avec un seul marker.
 
 ### Q17
 
 #### Solution
 
 ```python
-coordinates = [inf, inf2, sup, sup2, inf]
-ligne = folium.PolyLine(locations=coordinates, weight=1, color='blue')
-ligne.add_to(carte)
-carte.save('monRectangle.html')
+carte = listeTomapLine(listePhotos, inf, sup, titre)
+if carte is not False:
+    inf2 = (inf[0], sup[1])
+    sup2 = (sup[0], inf[1])
+    coordinates = [inf, inf2, sup, sup2, inf]
+    ligne = folium.PolyLine(locations=coordinates, weight=1, color='blue')
+    ligne.add_to(carte)
+    carte.save('monRectangle.html')
 ```
 
-En supposant `carte` la carte construite à la question précédente : on y trace la ligne polygonale passant par les quatre sommets du rectangle donnés dans l'ordre `inf, inf2, sup, sup2`, refermée sur `inf` (le cinquième point), en **bleu** et d'épaisseur 1, puis on sauvegarde la carte sous le nom `monRectangle.html` (l'extension `.html` rend la page lisible par un navigateur).
+Si Q16 a produit une carte, on y trace la ligne polygonale passant par les quatre sommets du rectangle donnés dans l'ordre `inf, inf2, sup, sup2`, refermée sur `inf` (le cinquième point), en **bleu** et d'épaisseur 1, puis on sauvegarde la carte sous le nom `monRectangle.html` (l'extension `.html` rend la page lisible par un navigateur).
 
 ## Partie V — Recherche de photos dans un dossier
 
@@ -279,9 +286,16 @@ Un nom de fichier contient le caractère `.`, un nom de dossier non : le test `'
 
 #### Solution
 
-Si `mot` ne contient pas de `.` (c'est un nom de dossier), le bloc s'exécute : `monDir` devient `'rep\\mot'` et `liste` reçoit le résultat de `os.listdir('rep\\mot')`, c'est-à-dire **la liste des noms des fichiers et des sous-dossiers contenus dans le dossier `mot`, lui-même situé dans `rep`**. Si `mot` contient un `.` (c'est un nom de fichier), le bloc est sauté : `liste` n'est pas modifiée par ce code (elle conserve sa valeur antérieure, si elle en avait une).
+Tel qu'imprimé, le script ne s'exécute pas. Dans `'\'`, la barre oblique inverse échappe l'apostrophe finale, ce qui provoque une `SyntaxError`. Même après correction de cette chaîne, `os.listedir` provoquerait une `AttributeError` si le bloc était exécuté. On corrige donc le bloc comme suit.
 
-(Remarque : l'énoncé écrit `os.listedir`, faute de frappe pour `os.listdir`.)
+```python
+monDir = 'rep'
+if '.' not in mot:
+    monDir = monDir + '\\' + mot
+    liste = os.listdir(monDir)
+```
+
+Si `mot` est un dossier, par exemple `'vacances'`, `monDir` devient `'rep\\vacances'`. `liste` contient **les noms des fichiers et des sous-dossiers directement contenus dans ce dossier**. Si `mot` est un fichier, le bloc est sauté et `liste` garde sa valeur antérieure ou reste indéfinie.
 
 ### Q20
 
@@ -306,11 +320,11 @@ Parcours **récursif** de l'arborescence : chaque élément de `os.listdir(dossi
 
 #### Solution
 
-1. **Type attendu** : une liste de chaînes de caractères, chaque chaîne étant le nom d'un fichier photo ouvrable par `openImage` — la boucle interne appelle `openImage(nom).datetime` et `openImage(liste[i-1]).datetime`. Concrètement : la liste des noms des photos d'un dossier, par exemple produite par `listerFichiers` (Q20).
-2. **Boucle `# Question 2`** : tant que l'élément `nom = liste[x]` a une date exif strictement antérieure à celle de l'élément qui le précède dans la liste (`liste[i-1]`), on décale ce précédent d'une position vers la droite (`liste[i] = liste[i-1]` puis `i = i-1`) : on fait « remonter » `nom` pas à pas dans la partie de liste située avant lui.
-3. **Test `# Question 3`** : lorsque `i` atteint 0, l'expression `liste[i-1]` désignerait `liste[-1]`, c'est-à-dire en Python le **dernier** élément de la liste (adressage d'indice négatif), ce qui fausserait la comparaison ; le `break` interrompt alors la boucle, et l'instruction suivante `liste[i] = nom` place `nom` en tête de liste, à sa place définitive.
+1. **Type attendu** : une liste de chaînes de caractères, chaque chaîne étant le nom ou le chemin d'un fichier photo ouvrable par `openImage` et doté d'une date exif au format `AAAA:MM:JJ HH:MM:SS` — la boucle interne appelle `openImage(nom).datetime` et `openImage(liste[i-1]).datetime`. Concrètement : la liste des noms des photos d'un dossier, par exemple produite par `listerFichiers` (Q20).
+2. **Boucle `# Question 2`** — On a mémorisé `liste[x]` dans `nom`. Le préfixe `liste[:x]` est trié au début du tour, ce qui est vrai initialement pour un seul élément. Tant que `liste[i-1]` est plus récent que `nom`, on le décale d'une case vers la droite et on décrémente `i`. À la sortie, `liste[i] = nom` rend le préfixe `liste[:x+1]` trié.
+3. **Test `# Question 3`** : lorsque `i` atteint 0, l'expression `liste[i-1]` désignerait `liste[-1]`, c'est-à-dire en Python le **dernier** élément de la liste (adressage d'indice négatif), ce qui fausserait la comparaison ; le `break` interrompt alors la boucle, et l'instruction suivante `liste[i] = nom` place `nom` en tête du préfixe trié. Une insertion ultérieure peut encore le décaler.
 4. **Algorithme** : le **tri par insertion** — on insère successivement chaque élément, du deuxième au dernier, à sa place dans la partie de liste déjà triée.
-5. **Complexité** : dans le pire cas (liste triée par dates décroissantes), la $k$-ième insertion parcourt $k-1$ éléments, soit au total $1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}$ comparaisons et décalages : complexité en $O(n^2)$. Dans le meilleur cas (liste déjà triée par dates croissantes), chaque élément n'est comparé qu'à son prédécesseur : $O(n)$.
+5. **Complexité** — Pour $n$ photos, on compte les comparaisons de dates en supposant chaque lecture exif de coût constant. Dans le pire cas (dates strictement décroissantes), l'élément d'indice $x$ est comparé à ses $x$ prédécesseurs, tous décalés. Le total est $1 + 2 + \dots + (n-1) = \frac{n(n-1)}{2}$ comparaisons, soit $O(n^2)$. Dans le meilleur cas (liste déjà triée), une comparaison par tour suffit, soit $O(n)$.
 6. **Effet** : la fonction trie la liste **en place** par dates de prise de vue croissantes (ordre chronologique) et retourne la liste triée.
 
 ### Q22
@@ -332,17 +346,17 @@ liste = listerFichiers(nom)
 ```python
 liste = mysteryMachine(liste)
 ```
-la liste est triée par date de prise de vue croissante (Q21) : `liste[0]` est la photo la plus ancienne du dossier.
+la liste est triée par date de prise de vue croissante (Q21). Si elle est vide, l'accès à `liste[0]` à la ligne suivante provoque une `IndexError`.
 
 ```python
 titre = jpgTohtml(liste[0])
 ```
-le nom de la carte sera le nom de la plus ancienne photo, avec l'extension `.html` (Q4) — par exemple `Photo10.html`.
+le chemin de la plus ancienne photo prend l'extension `.html` (Q4), par exemple `Photos\Photo10.html`. Cette photo peut se trouver hors du rectangle.
 
 ```python
 carte = listeTomap(liste, inf, sup, titre)
 ```
-crée la carte centrée sur le milieu du rectangle `inf`–`sup`, y ajoute (avec leur nom en popup) uniquement les photos dont le point GPS est strictement à l'intérieur du rectangle, et sauvegarde la carte sous `titre + '.html'` ; si aucune photo n'est dans le rectangle, `listeTomap` retourne `False`.
+`listeTomap` centre la carte sur le milieu du rectangle `inf`–`sup` et ajoute les seules photos strictement à l'intérieur, avec leur chemin en popup. Dès qu'au moins une photo est retenue, la fonction sauvegarde une première carte sans le contour sous `titre + '.html'`, ici `Photos\Photo10.html.html`. Si aucune photo n'est retenue, `listeTomap` retourne `False` sans sauvegarder.
 
 ```python
 coordinates = [inf, inf2, sup, sup2, inf]
@@ -350,9 +364,9 @@ aline = folium.PolyLine(locations=coordinates, weight=1, color='blue')
 aline.add_to(carte)
 carte.save(titre)
 ```
-ajoute à la carte le rectangle bleu d'épaisseur 1 de diagonale `inf`–`sup`, puis sauvegarde la carte sous le nom `titre` (qui se termine déjà par `.html` grâce à Q4).
+sur la carte obtenue, ces lignes ajoutent le rectangle bleu d'épaisseur 1 de diagonale `inf`–`sup`, puis enregistrent cette seconde version sous `titre`, ici `Photos\Photo10.html`.
 
-**En résumé** : le script produit une carte numérique nommée d'après la plus ancienne photo du dossier, centrée sur le rectangle `inf`–`sup`, sur laquelle figurent les noms des seules photos du dossier situées strictement à l'intérieur de ce rectangle, ce rectangle étant tracé en bleu. Limite du script : si aucune photo n'est dans le rectangle, `carte` vaut `False` et l'instruction `aline.add_to(carte)` échoue.
+**En résumé**, si la sélection est non vide, les deux cartes portent les mêmes marqueurs. Seule la seconde montre le contour bleu du rectangle. Si la liste est non vide mais qu'aucune photo n'est dans le rectangle, `carte` vaut `False` et l'instruction `aline.add_to(carte)` échoue.
 
 ## Partie VII — Interrogation de bases de données SQL
 
@@ -361,10 +375,12 @@ ajoute à la carte le rectangle bleu d'épaisseur 1 de diagonale `inf`–`sup`, 
 #### Solution
 
 ```sql
-SELECT Nom, Latitude, Longitude
+SELECT Nom, Latitude / 10000.0 AS Latitude, Longitude / 10000.0 AS Longitude
 FROM Photos
 WHERE Date = '2020/06/16';
 ```
+
+On divise par `10000.0` pour obtenir les coordonnées en degrés et éviter la division entière dans SQLite. Pour les valeurs brutes de l'annexe 3, la première ligne devient `SELECT Nom, Latitude, Longitude`.
 
 ### Q24
 
@@ -383,13 +399,15 @@ WHERE Date = '2020/06/16'
 
 #### Solution
 
+Les Q25 à Q27 écrivent `Las Vegas`, tandis que l'annexe 3 indique `LasVegas`. On retient la graphie de l'annexe et on interprète `C :` comme `C:`. L'égalité SQL exige la chaîne exacte stockée dans `Dir.Dossier`. Si elle contient l'espace entre `Las` et `Vegas`, il faut le conserver dans les trois questions.
+
 ```sql
 SELECT COUNT(*)
 FROM Dir
-WHERE Dossier = 'C:\Images\Las Vegas\Bellagio';
+WHERE Dossier = 'C:\Images\LasVegas\Bellagio';
 ```
 
-La table `Dir` associe à chaque dossier les noms des photos qu'il contient : compter les lignes du dossier demandé donne le nombre de photos qui y sont situées. (Si l'on ne veut compter que les photos effectivement présentes dans la table `Photos`, on remplace le `FROM` par `FROM Dir JOIN Photos ON Dir.NomPhoto = Photos.Nom`.) Dans SQLite, le caractère `\` n'a pas de rôle particulier dans une chaîne littérale : `'C:\Images\Las Vegas\Bellagio'` est compris tel quel.
+La table `Dir` associe à chaque dossier les noms des photos qu'il contient : compter les lignes du dossier demandé donne le nombre de photos qui y sont situées. (Si l'on ne veut compter que les photos effectivement présentes dans la table `Photos`, on remplace le `FROM` par `FROM Dir JOIN Photos ON Dir.NomPhoto = Photos.Nom`.) Dans SQLite, le caractère `\` n'a pas de rôle particulier dans une chaîne littérale. `'C:\Images\LasVegas\Bellagio'` est compris tel quel.
 
 ### Q26
 
@@ -400,7 +418,7 @@ SELECT Photos.Nom
 FROM Photos
 JOIN Dir ON Photos.Nom = Dir.NomPhoto
 WHERE Photos.Date = '2020/06/17'
-  AND Dir.Dossier = 'C:\Images\Las Vegas\Bellagio';
+  AND Dir.Dossier = 'C:\Images\LasVegas\Bellagio';
 ```
 
 La date de prise de vue est dans `Photos`, le dossier dans `Dir` : la jointure sur les noms de photos (`Photos.Nom = Dir.NomPhoto`) permet de filtrer simultanément sur les deux tables.
@@ -409,35 +427,31 @@ La date de prise de vue est dans `Photos`, le dossier dans `Dir` : la jointure s
 
 #### Solution
 
-Principe : parmi les photos enregistrées dans le dossier `Bellagio` (table `Dir`), repérer celles qui n'ont **aucune correspondance dans la table `Photos`**, en se restreignant aux photos dont la date est comprise entre le 2020/06/15 et le 2020/06/21, et afficher ces photos absentes ordonnées par date. La jointure externe `LEFT JOIN` conserve justement les photos du dossier absentes de `Photos` (leur colonne `Date` vaut alors `NULL`) :
+`Dir` ne donne aucune date et une photo absente de `Photos` n'y a pas de ligne. **Les seules tables ne permettent donc ni de filtrer ni de trier les photos manquantes par date.** On suppose que les fichiers du dossier sont accessibles et que leur date exif est renseignée.
+
+On reprend la graphie du chemin retenue en Q25. Comme dans l'annexe 3, on suppose que les deux tables identifient chaque photo par son nom sans extension, par exemple `Photo10` pour `Photo10.jpg`.
 
 ```python
-dossier = 'C:\\Images\\Las Vegas\\Bellagio'
-
-sql = ("SELECT Dir.NomPhoto, Photos.Date "
-       "FROM Dir LEFT JOIN Photos ON Dir.NomPhoto = Photos.Nom "
-       "WHERE Dir.Dossier = '" + dossier + "' "
-       "AND (Photos.Date IS NULL "
-       "OR (Photos.Date >= '2020/06/15' AND Photos.Date <= '2020/06/21')) "
-       "ORDER BY Photos.Date")
-lignes = requete_to_liste(sql)
-
-manquantes = [ligne[0] for ligne in lignes if ligne[1] is None]
-print(manquantes)
-```
-
-`requete_to_liste` (fonction donnée, définie précédemment dans le sujet) exécute la requête SQL passée en chaîne et retourne la liste des lignes `(NomPhoto, Date)` ; la clause `ORDER BY Photos.Date` ordonne le résultat par date croissante. On affiche enfin les noms des photos du dossier absentes de la base `Photos` (celles dont la date est `NULL` dans la jointure) : ce sont les photos « qui ne sont pas dans la base Photos ». Les photos absentes de `Photos` n'ayant pas de date dans la base, elles apparaissent sans date dans le résultat ordonné.
-
-Variante en deux requêtes avec `requete_to_liste` :
-
-```python
+dossier = 'C:\\Images\\LasVegas\\Bellagio'
 noms_dossier = requete_to_liste(
     "SELECT NomPhoto FROM Dir WHERE Dossier = '" + dossier + "'")
-noms_base = requete_to_liste(
-    "SELECT Nom FROM Photos WHERE Date >= '2020/06/15' AND Date <= '2020/06/21'")
-manquantes = [n for n in noms_dossier if n not in noms_base]
-print(manquantes)
+noms_base = requete_to_liste("SELECT Nom FROM Photos")
+
+prefixe = dossier + '\\'
+manquantes = []
+for fichier in os.listdir(dossier):
+    nom = coupeExtension(fichier)
+    if nom in noms_dossier and nom not in noms_base:
+        chemin = prefixe + fichier
+        jour = openImage(chemin).datetime[:10]
+        if '2020:06:15' <= jour <= '2020:06:21':
+            manquantes.append(chemin)
+
+chemins_tries = mysteryMachine(manquantes)
+print([coupeExtension(chemin[len(prefixe):]) for chemin in chemins_tries])
 ```
+
+Les dix premiers caractères de la date exif donnent le jour au format `AAAA:MM:JJ`. Le test inclut donc toute la journée du 21 juin. Le tri de Q21 utilise ensuite la date et l'heure complètes. L'affichage de `[]` signifie que toutes les photos du dossier prises pendant la période figurent dans `Photos`. Si les deux tables conservent les extensions, il suffit de retirer les deux appels à `coupeExtension` en gardant leurs arguments.
 
 ## Bilan
 
@@ -446,6 +460,6 @@ print(manquantes)
 - **folium** (Q8–Q17) : `folium.Map` centrée sur un `Point`, `folium.Marker` avec `popup`, `folium.PolyLine` pour les lignes ; rectangle GPS défini par sa diagonale `inf`–`sup`, appartenance stricte (bord exclu) ; sauvegarde en `.html`.
 - **Parcours de dossiers** (Q18–Q20) : `os.listdir`, distinction fichier/dossier par la présence de `.`, récursivité pour lister tous les fichiers d'une arborescence.
 - **Tri par insertion** (Q21) : insertion de chaque élément à sa place dans la partie triée, arrêt en tête de liste (`i == 0`) pour éviter l'indice `-1` ; complexité $O(n^2)$ au pire, $O(n)$ au mieux ; tri en place par date croissante.
-- **SQL** (Q23–Q27) : `SELECT ... WHERE ...`, `BETWEEN` inclusif, `COUNT(*)`, jointure interne (`JOIN`) et jointure externe (`LEFT JOIN` ... `IS NULL` pour les absents), `ORDER BY` pour le tri par date.
+- **SQL** (Q23–Q27) : `SELECT ... WHERE ...`, `BETWEEN` inclusif, `COUNT(*)`, jointure interne (`JOIN`) sur le nom, puis comparaison des listes de noms en Python pour identifier les photos manquantes.
 
-Méthodes à retenir : comparer des dates exif comme des chaînes grâce au format fixe ; tester le type d'un élément de dossier par `'.' in nom` ; penser récursif pour parcourir une arborescence ; pour trouver les éléments d'une table absents d'une autre, penser à la jointure externe `LEFT JOIN` et au test `IS NULL`.
+Méthodes à retenir : comparer des dates exif comme des chaînes grâce au format fixe ; tester le type d'un élément de dossier par `'.' in nom` ; penser récursif pour parcourir une arborescence ; pour dater les photos absentes de `Photos`, lire les données exif des fichiers.
