@@ -4,11 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite d’arts du cirque du mercredi 19 juin 2024 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Les deux parties sont obligatoires et valent chacune 10 points. La partie 1 articule un propos de Johann Le Guillerm, tout ou partie des cinq documents, l’expérience pratique et le parcours de spectatrice ou de spectateur. La partie 2 demande de composer un numéro court. Il faut que sa lecture permette de se représenter ce que le public verrait, entendrait et attendrait à chaque étape.
 
-On peut prendre 20 minutes pour lire, choisir ses exemples et esquisser le numéro, 1 h 25 pour la réponse argumentée, 1 h 25 pour la composition et 20 minutes pour relire. Le plan de la réponse et la partition proposés ici sont des possibilités. La page 3 du PDF local de *Linéa* donne une notice et un renvoi vidéo. Les documents 2 à 5 comportent des photographies consultables dans ce même PDF.
+On peut prendre 20 minutes pour lire, choisir ses exemples et esquisser le numéro, 1 h 25 pour la réponse argumentée, 1 h 25 pour la composition et 20 minutes pour relire. Le plan de la réponse et la partition proposés ici sont des possibilités. Dans cette proposition, les souvenirs d’atelier et de spectateur sont ceux d’un candidat fictif. Adaptez-les à ce que vous avez réellement pratiqué et vu.
+
+La page 3 du sujet présente la notice de *Linéa* et annonce un extrait vidéo. Le PDF ne contient pas cet extrait. La légende indique « Kim Huyn » et « 2012 ». La compagnie orthographie le nom de l’artiste « Kim Huynh » et situe la création de la pièce en 2011. Les documents 2 à 5 comportent des photographies consultables dans ce même PDF.
 
 ## Partie 1 — Réponse argumentée
 
@@ -20,7 +24,7 @@ On peut prendre 20 minutes pour lire, choisir ses exemples et esquisser le numé
 > Cherchez ce que la formule « magique ! » désigne pour celui qui regarde. Qu’attend-on d’un objet ordinaire et à quel moment cette attente pourrait-elle être déjouée ?
 
 > [!INDICATION]
-> Choisissez d’abord une image avec un corps et un objet, puis une image où l’espace ou une matière souple attire le regard. Relevez un détail différent dans chacune. Dans votre pratique, cherchez aussi un essai où un changement de geste a modifié ce que quelqu’un voyait.
+> Choisissez d’abord une image avec un corps et un objet, puis une image où l’espace ou une matière souple attire le regard. Relevez un détail différent dans chacune. Dans votre pratique, cherchez aussi un essai où un changement de geste a modifié ce que quelqu’un voyait. Quel moment d’un spectacle vu en salle, en plein air ou en captation vous a fait prêter une intention à un objet ?
 
 #### Solution
 
@@ -36,22 +40,24 @@ Dans *Obludarium* de Petr et Matej Forman, présenté au Théâtre du Rond-Point
 
 L’image du *Cirque invisible* de Victoria Chaplin et Jean-Baptiste Thierrée, présenté au Théâtre du Rond-Point en 2021 (document 3), propose un autre travail du regard. Dans le bleu du plateau, le long cou et le bec orientent la lecture vers un oiseau. L’étoffe rouge change l’ampleur de la silhouette, tandis que les appuis au sol laissent place à une autre lecture de la figure. Devant la photographie, je passe de la reconnaissance de l’animal à la recherche des indices qui produisent cette apparence. Le cheval de bois éveillait une attente de mouvement chez un objet identifié. Le bec et l’étoffe font ici hésiter sur l’identité de la présence. Ces deux manières de regarder donnent un contenu précis au mot « magique ».
 
+J’ai retrouvé cette hésitation devant le film de Simon Cramar sur *La Transumante* de Johann Le Guillerm, place du Parlement à Rennes. J’ai d’abord cherché comment les pièces de bois entrecroisées tenaient ensemble. À mesure que les manipulateurs défaisaient et recomposaient l’assemblage, je me suis mis à guetter le prochain pas de la bête. Dans *Obludarium*, il y avait déjà une tête et une crinière. Ici, une démarche a suffi pour que je prête vie au bois.
+
 **II. Les matériaux et les forces orientent l’action.**
 
-Dans la notice de *Linéa* (document 1), la pièce de Jive Faury et Kim Huyn (2012) est définie par la rencontre entre deux jongleurs-danseurs et cent mètres de corde. La longueur permet de poser une question concrète. Que se passe-t-il entre la traction exercée à un endroit et la courbe que le public regarde ailleurs ? Une corde peut se tendre, se relâcher et transmettre une impulsion. La difficulté de faire circuler l’action dans l’espace devient une ressource de composition. La notice permet de formuler cet enjeu. Les figures de l’extrait restent indéterminées à sa lecture.
+Dans la notice de *Linéa* (document 1), la pièce de Jive Faury et Kim Huynh est définie par la rencontre entre deux jongleurs-danseurs et cent mètres de corde. La longueur permet de poser une question concrète. Que se passe-t-il entre la traction exercée à un endroit et la courbe que le public regarde ailleurs ? Une corde peut se tendre, se relâcher et transmettre une impulsion. La difficulté de faire circuler l’action dans l’espace devient une ressource de composition. La notice permet de formuler cet enjeu. Les figures de l’extrait restent indéterminées à sa lecture.
 
 La photographie de *Vortex* de Phia Ménard (2011, document 5) associe un corps proche du sol, une forme souple rouge qui occupe une grande partie de l’image et des ventilateurs au fond. Ces éléments autorisent une lecture de la matière comme trace de l’air. L’image attire d’abord l’attention vers l’ampleur de la forme, puis permet d’envisager la force qui la travaille. La photographie de *XYZT. Les Paysages abstraits* de la compagnie Adrien M & Claire B (2011–2015, document 4) fait apparaître une autre échelle de jeu. Les signes lumineux occupent les parois et le sol autour de silhouettes humaines. Le regard circule sur des surfaces diverses et peut percevoir l’espace comme ce qui prend forme. Le rapprochement des deux images élargit le sens de l’animation. Un volume formé par une matière souple et un environnement dessiné par la lumière peuvent tous deux prendre une présence sensible.
 
 **III. La durée et le regard font d’une réaction une initiative perceptible.**
 
-Un exercice de corde à deux permettrait d’éprouver ce passage. Face à un observateur, nous tiendrions chacun un bout d’une corde souple avec un peu de mou. Dans un premier essai, la main qui lance le mouvement continue d’agiter la corde. Dans un second, elle donne une impulsion transversale brève puis s’immobilise, tandis que le partenaire maintient l’autre extrémité. Je regarderais alors la déformation se déplacer et lui laisserais le temps de finir avant de reprendre. L’observateur peut comparer le moment où son regard suit la main à celui où il suit la corde. Dans les deux essais, le mouvement part d’une action humaine. Le second fait davantage place à ce que le matériau continue de faire après le geste.
+En atelier, j’ai comparé deux essais avec un partenaire. Nous tenions chacun une extrémité d’une corde souple avec un peu de mou. Au premier essai, j’agitais continûment la main. Au second, j’ai donné une seule impulsion transversale, puis j’ai immobilisé ma main tandis que mon partenaire maintenait son extrémité. Nous avons suivi des yeux l’onde qui courait encore le long de la corde. Un camarade placé de face nous a expliqué qu’au premier essai il regardait mon bras et qu’au second il attendait de voir si la vague allait revenir. Dans les deux essais, le mouvement part d’une action humaine. Le second fait davantage place à ce que le matériau continue de faire après le geste.
 
 Une pause et une reprise peuvent ensuite transformer le mouvement en événement dramatique. Après un geste d’invitation, un délai suscite l’attente. Un mouvement repris en sens inverse peut passer pour une résistance si le corps paraît le découvrir à son tour. L’artiste dispose ainsi de plusieurs degrés de visibilité. Les ventilateurs de *Vortex* donnent un indice de la présence de l’air et la forme spectaculaire garde son pouvoir d’étonnement. Dans un autre dispositif, une impulsion discrète peut déplacer l’attention vers la réaction de l’objet. Chaque choix doit servir ce que l’objet semble faire et ce que le public peut éprouver.
 
 **Conclusion.** L’impression magique correspond au projet de Le Guillerm quand le spectateur prête à la matière une initiative et peut en suivre la manifestation. Le geste circassien crée des conditions de rencontre. Le temps, l’espace et le regard rendent sensibles la résistance, la déformation ou le déplacement qui en résultent.
 
 > [!METHODE]
-> Pour tirer un argument d’une photographie, partez d’un élément précis, comme les rênes ou l’écart d’échelle entre le corps et la matière dans *Vortex*. Décrivez l’effet de ce détail sur votre regard, puis rattachez-le à un mot de la consigne. Avec une vidéo, relevez en plus un état initial, un changement et la réaction corporelle qui suit. Pour *Linéa*, cette démarche permettrait, avec l’extrait, de repérer comment l’attention passe de la main d’un artiste à une portion de corde éloignée.
+> Pour tirer un argument d’une photographie, partez d’un élément précis, comme les rênes ou l’écart d’échelle entre le corps et la matière dans *Vortex*. Décrivez l’effet de ce détail sur votre regard, puis rattachez-le à un mot de la consigne. Avec une vidéo, relevez en plus un état initial, un changement et la réaction corporelle qui suit. Si vous disposez de l’extrait de *Linéa*, observez si votre attention passe de la main d’un artiste à une portion de corde éloignée et, si oui, à quel moment.
 
 > [!METHODE]
 > Appuyez le passage d’atelier sur un essai réellement mené et votre parcours de spectateur sur une scène ou une captation que vous pouvez situer. Pour la pratique, indiquez ce que vous avez modifié, puis ce qui a changé dans la perception du mouvement. Pour la scène vue, précisez où votre regard s’est porté à deux moments successifs. L’expérience devient alors un argument sur l’effet produit.
@@ -74,6 +80,8 @@ Une pause et une reprise peuvent ensuite transformer le mouvement en événement
 #### Solution
 
 **Intention.** *La Balle têtue* est un solo d’environ 2 min 20 s. Le trajet reste simple, entre les extrémités d’un plateau, ce qui permet au public de se concentrer sur la relation qui change. Au début, ma main dirige la balle. La première traversée en mains ouvertes suggère qu’elle répond, le retour précipité lui donne une allure de refus et la dernière traversée me fait réagir à son départ.
+
+La forme rouge de *Vortex* (document 5) m’a donné l’idée de rendre une force visible par ses effets. Je choisis la pesanteur pour faire rouler la balle et je reprends l’arrêt des mains expérimenté avec la corde pour laisser croire que la balle choisit son départ.
 
 **Espace et matériel.** Le support est fixé dans sa position de jeu, au centre d’un espace frontal. À hauteur de taille, son plateau mat forme une voie lisible de jardin à cour. Deux butées basses retiennent une balle de jonglage ronde, légère et claire. La façade masque la commande au pied. Une faible inclinaison vers cour ou vers jardin suffit à faire rouler la balle d’une butée à l’autre. Au départ, la pente va vers jardin. Toute la manipulation se déroule dans une lumière fixe, mains et visage visibles. Le son volontaire vient de deux frappes sèches sur la partie fixe du support. Elles gardent le même rythme à chaque appel.
 
