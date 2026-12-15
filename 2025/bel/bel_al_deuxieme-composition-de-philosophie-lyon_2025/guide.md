@@ -4,69 +4,91 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** La notice de la session 2025 renvoie à la page 3 du fascicule de spécialité LC 563 de l’ENS de Lyon. Elle indique la série Sciences humaines. Le libellé de la deuxième composition, la durée et les consignes propres à l’épreuve manquent dans les fichiers disponibles.
+**Sujet** — « Dire la vérité »
 
-Les indications qui suivent portent sur la méthode de la dissertation philosophique. L’analyse du sujet de 2025 et la rédaction du devoir restent en attente de l’énoncé.
+Cette dissertation de spécialité de l’ENS de Lyon, série Sciences humaines, dure six heures. L’usage de la calculatrice est interdit. L’énoncé tient en une ligne. [Sujet officiel, p. 3](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=3)
+
+Le sujet relève de la notion de vérité, au programme en 2025 avec la société. Le parcours proposé prend le témoignage judiciaire comme fil conducteur. [Rapport du jury, p. 11](https://www.ens-lyon.fr/sites/default/files/2025-11/Philosophie%202025%20OK%20Lyon%20RELU.pdf#page=11)
 
 ## Analyse du sujet
 
 > [!INDICATION]
-> Repérer ce que désignent les mots « Sciences humaines » dans la notice. Quelle information donne le mot qui les précède ?
+> Imaginer un témoin qui rapporte de bonne foi un souvenir inexact. Qu’a-t-il pu promettre et qu’attend-on de sa déposition ?
 
 #### Solution
 
-La mention « série Sciences humaines » situe l’épreuve dans le concours. Elle ne permet de déduire ni le thème de la composition ni la question à traiter. Le champ `lien_source` désigne la page où vérifier les mots proposés aux candidats.
+Au tribunal, la demande de dire la vérité engage à rapporter fidèlement ce qu’on sait des faits en cause. L’article défini désigne ici la vérité sur une affaire déterminée. L’infinitif invite à examiner l’acte dans son ensemble, depuis ce qui autorise le témoin à affirmer jusqu’à ce que sa parole permet à d’autres de connaître. Demander la couleur du feu, par exemple, ouvre une enquête. Affirmer que le feu était rouge à l’instant de l’accident, c’est prendre position sur ce qui s’est passé et donner à son interlocuteur une information sur laquelle il pourra s’appuyer.
+
+Pour un énoncé de fait, l’exactitude tient à ce qui s’est passé. La sincérité concerne la fidélité de la parole à la conviction du locuteur. Un témoin de bonne foi peut se tromper et une supposition sans fondement peut tomber juste. L’expression courante lie donc la vérité de ce qu’on dit à la manière dont on en répond devant quelqu’un. Le témoignage donne à cette difficulté une forme nette, tandis que les moyens d’établir ce qu’on avance varient avec les types de vérité.
 
 ## Problématique
 
 > [!INDICATION]
-> Une fois le libellé rétabli, essayer de reformuler la question en changeant un seul terme. Quelle difficulté disparaît dans la reformulation ?
+> Mettre en regard ce qui dépend du témoin et ce qui dépend des faits. Où placer les raisons qu’il a de croire ce qu’il avance ?
 
 #### Solution
 
-**Rappel de cours.** Un thème délimite un domaine de réflexion. Un problème apparaît lorsque deux exigences, chacune justifiée, semblent incompatibles. Pour le construire, formuler une première réponse, expliciter ce qui la rend convaincante, puis chercher ce qu’elle empêche de comprendre dans les termes mêmes du sujet. La problématique doit conserver cette difficulté. Ici, aucun terme de l’énoncé ne permet encore de la formuler.
+**Comment répondre de ce que l’on affirme quand la vérité de ce qu’on dit ne dépend pas de nous et que nul ne peut se garantir contre l’erreur ?**
+
+La difficulté apparaît dès qu’on demande à quelqu’un de dire la vérité. On attend que sa parole informe sur les faits, alors même que son engagement porte sur une affirmation qu’il peut avoir des raisons de tenir pour vraie et qui peut pourtant se révéler fausse. Une parole responsable doit faire droit à ces deux exigences.
 
 ## Plan détaillé
 
-Faute de libellé, aucun plan particulier ne peut être retenu pour 2025. Les deux étapes suivantes permettent de vérifier au brouillon la solidité d’un argument et de sa reprise.
+Le plan part de la différence entre tomber juste et rapporter des faits en connaissance de cause. Il examine ensuite l’engagement du locuteur envers son interlocuteur, puis les conditions dans lesquelles celui-ci peut éprouver la vérité de ce qui lui est dit.
 
-### Partie I — Préciser la portée d’une première réponse
+### Partie I — De l’énoncé vrai à la connaissance de ce qu’on affirme
 
 > [!INDICATION]
-> Chercher ce qu’il suffirait de montrer pour donner tort à la première réponse envisagée. Un seul cas suffirait-il ?
+> Comparer un souvenir inexact rapporté de bonne foi et une supposition qui se révèle exacte. Dans chacun des cas, qu’est-ce qui manque à celui qui parle ?
 
 #### Solution
 
-- **I.1 — Énoncer la thèse.** Préciser si elle affirme une possibilité, une nécessité ou une règle générale. Un seul cas avéré établit une possibilité. La fréquence d’un fait laisse ouverte la question de sa nécessité.
-- **I.2 — Examiner la preuve.** Distinguer la condition nécessaire, sans laquelle le phénomène ne peut se produire, de la condition suffisante, qui en garantit la réalisation. Pour éprouver la seconde, chercher un cas où la condition est remplie et où le phénomène manque.
-- *Transition.* Si ce cas existe, il réfute la suffisance de la condition. Celle-ci pourrait encore être nécessaire. Pour le savoir, il faudrait cette fois chercher si le phénomène peut se produire en son absence.
+- **I.1 — Distinguer exactitude, sincérité et hasard.** La bonne foi du témoin renseigne sur son intention. Pour évaluer ce qu’il affirme, il faut aussi demander où il se trouvait, ce qu’il a observé et ce qu’il en a seulement déduit. Une supposition exacte par hasard satisfait à la condition d’exactitude, mais les raisons de l’avancer comme un fait établi font défaut.
+- **I.2 — Distinguer persuasion et savoir.** Dans le *Théétète* (201a–c), des juges peuvent être persuadés par un orateur et avoir une opinion vraie sans acquérir le savoir correspondant. La justesse d’une conviction et la force du discours qui l’a suscitée laissent ouverte la question de ce qui permet de la justifier. Une démonstration géométrique permet de comprendre pourquoi une conclusion suit de ses prémisses. Pour justifier un énoncé de fait, tel que la couleur du feu lors d’un accident, il faut des indices de ce qui s’est produit. [Platon, *Théétète*, début du passage](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/156) · [Fin de l’argument](https://fr.wikisource.org/wiki/Page:Platon_-_Th%C3%A9%C3%A9t%C3%A8te._Parm%C3%A9nide,_trad._Chambry.djvu/157)
+- *Transition.* Même bien informé, un témoin peut choisir de déformer ce qu’il sait. Il faut examiner ce qu’il doit à ceux auxquels sa parole est adressée.
 
-### Partie II — Tirer de l’objection une réponse plus précise
+### Partie II — Assumer la portée de la parole adressée
 
 > [!INDICATION]
-> Revenir au premier exemple et au cas qui semblait le contredire. Quelle différence entre les deux situations compte pour l’argument ?
+> Chercher une différence entre garder une information confidentielle et sélectionner des faits de façon à induire quelqu’un en erreur. Quelle attente du destinataire faut-il prendre en compte ?
 
 #### Solution
 
-- **II.1 — Localiser le désaccord.** Vérifier que le même concept garde le même sens dans les deux cas. Si le sens change, expliquer l’équivoque avant de conclure à une contradiction.
-- **II.2 — Justifier la distinction.** Reformuler la thèse de façon à rendre compte des deux cas. Expliquer pourquoi la distinction introduite modifie le jugement que l’on porte sur chacun. La conclusion doit ensuite répondre aux termes exacts de la question initiale.
+- **II.1 — Comprendre ce que la véracité rend possible.** Dans *D’un prétendu droit de mentir par humanité* (1797), Kant défend la véracité dans les déclarations qu’on ne peut éluder. Autoriser le mensonge selon l’effet qu’on espère compromet la confiance dont les déclarations et les engagements ont besoin. Le cas du meurtrier qui exige de savoir où se cache la personne qu’il poursuit met l’exigence à l’épreuve. Pour Kant, même l’intention de protéger quelqu’un ne suffit pas à justifier le mensonge. Le serment du témoin engage sa véracité, laquelle reste compatible avec une erreur de bonne foi. [Kant, *D’un prétendu droit de mentir par humanité*, traduction de Jules Barni](https://fr.wikisource.org/wiki/D%E2%80%99un_pr%C3%A9tendu_droit_de_mentir_par_humanit%C3%A9)
+- **II.2 — Examiner la portée de ce qu’on tait.** Le devoir de véracité dans une déclaration porte sur ce qu’on affirme. La question de ce qu’il convient de communiquer demande un examen distinct, selon ce que le destinataire est légitimement en droit d’attendre. Un témoin peut induire le tribunal en erreur en ne rapportant que les faits qui servent une version, même si chacune de ses phrases est exacte.
+- *Transition.* La confiance rend le témoignage utilisable. Pour établir ce qu’il permet de tenir pour vrai, il faut encore examiner les raisons de le croire.
+
+### Partie III — Soumettre ce qu’on avance à la vérification
+
+> [!INDICATION]
+> Reprendre le cas d’un témoin de bonne foi. Si un autre témoin conteste sa version, que peut-on comparer pour trancher ?
+
+#### Solution
+
+- **III.1 — Rendre les raisons accessibles à l’examen.** La déposition gagne en précision si le témoin distingue perception, souvenir et déduction. D’autres peuvent comparer les conditions d’observation et confronter son récit à des témoignages indépendants ou à des traces. On peut faire appel à une expertise sur les traces d’un freinage, puis interroger la portée de ses conclusions. Une pièce nouvelle peut justifier une rectification même quand la première déclaration était raisonnable au vu des éléments alors disponibles.
+- **III.2 — Préserver les conditions publiques du débat.** Dans « Vérité et politique » (1967), Arendt distingue les vérités de fait des opinions qui portent sur leur signification. Les témoignages et les archives permettent d’établir et de transmettre les faits, dont la connaissance publique reste vulnérable à la disparition des traces et au mensonge organisé. On peut débattre des responsabilités dans le déclenchement de la Première Guerre mondiale à partir du fait établi que les troupes allemandes ont envahi la Belgique en 1914. La vérité de ce qu’on affirme tient aux faits eux-mêmes, indépendamment de l’accord qui se forme à leur sujet. [Hannah Arendt, *Truth and Politics*](https://www.newyorker.com/magazine/1967/02/25/truth-and-politics)
 
 ## Références et exemples
 
-Le choix des œuvres et des exemples philosophiques dépend du libellé manquant. Les repères documentaires disponibles permettent d’écarter une confusion entre deux écrits de la même session.
-
-| Document | Épreuve identifiée | Portée du renseignement |
+| Référence ou exemple | Ce qu’il permet d’établir | Place dans le plan |
 |---|---|---|
-| LC 563, `251113.pdf`, p. 3 | Deuxième composition de philosophie, spécialité de Lyon | Page à consulter pour établir le sujet. |
-| LCU 572, `2025_al_tronc_commun_philosophie.pdf` | Composition de philosophie du tronc commun A/L | Le libellé « Tu dois » appartient à cet autre écrit. |
+| Déposition sous serment | L’engagement de bonne foi, l’accès aux faits et le recoupement répondent à des exigences différentes. | Fil conducteur |
+| Platon, *Théétète*, 201a–c | Un jugement vrai peut avoir été acquis par persuasion sans constituer un savoir. | I.2 |
+| Kant, *D’un prétendu droit de mentir par humanité* (1797) | La véracité protège la confiance qu’exigent les déclarations. | II.1 |
+| Arendt, « Vérité et politique » (1967) | Témoignages et documents permettent d’établir et de transmettre les faits à partir desquels on peut débattre. | III.2 |
 
 ## Pièges à éviter
 
 > [!PIEGE]
-> La même session comporte plusieurs écrits de philosophie. Reprendre le libellé ou la durée du tronc commun conduirait à traiter la mauvaise épreuve. La page 11 signalée dans le registre concerne le rapport de philosophie. Le sujet de spécialité est repéré page 3 du fascicule.
+> La seule question du mensonge laisse de côté la parole sincère et inexacte. À chaque étape, examiner aussi les raisons de tenir le propos pour vrai et les moyens dont dispose le destinataire pour l’évaluer.
+
+> [!JURY]
+> Le jury invite à partir de l’expression entière dans un usage concret. Il apprécie le témoignage judiciaire quand l’analyse du serment et des conditions d’observation nourrit le problème tout au long de la copie. [Rapport du jury, p. 11–13](https://www.ens-lyon.fr/sites/default/files/2025-11/Philosophie%202025%20OK%20Lyon%20RELU.pdf#page=11)
 
 ## Bilan
 
-Pour vérifier un raisonnement, préciser ce qu’établit chaque exemple et quelle affirmation une objection oblige à modifier. Pour appliquer cette méthode à la deuxième composition de 2025, il manque la page 3 de `251113.pdf` ou sa transcription fidèle, avec les consignes.
+Pour vérifier un raisonnement, préciser ce qu’établit chaque exemple et quelle affirmation une objection oblige à modifier. Ici, répondre de sa parole engage à viser l’exactitude, à déclarer fidèlement ce que l’on tient pour vrai et à donner des raisons que d’autres peuvent éprouver. Rectifier une affirmation à la lumière de faits mieux établis fait partie de cet engagement.
