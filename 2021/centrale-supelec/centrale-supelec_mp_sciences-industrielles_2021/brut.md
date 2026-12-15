@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve (4 h, calculatrice autorisée, 33 questions) porte sur l'insertion automatique d'une voiture dans une place en créneau. On établit d'abord les conditions de détection et la trajectoire du centre du train arrière. On étudie ensuite, sur une voiture radiocommandée à l'échelle $1/10$, la capacité de la direction à réaliser le braquage demandé. Les valeurs théoriques calculables sont distinguées des relevés expérimentaux dont les tracés manquent dans l'extraction.
+L'épreuve (4 h, calculatrice autorisée, 33 questions) porte sur l'insertion automatique d'une voiture dans une place en créneau. On établit d'abord les conditions de détection et la trajectoire du centre du train arrière. On étudie ensuite, sur une voiture radiocommandée à l'échelle $1/10$, la capacité de la direction à réaliser le braquage demandé.
 
 ## Partie I — Introduction
 
@@ -35,7 +37,9 @@ $$\boxed{\Delta T_p\geq \frac{L_v+1{,}00\,\mathrm m}{V_d}}$$
 ### Q3
 #### Solution
 
-La portée correspondant à l'écho est $V_sT_e/2$. Devant le véhicule déjà garé, elle vaut $D$ ; au fond de la place, elle vaut $D+e$. En notant $T_{e,\max}$ le maximum utile entre $T_a$ et $T_b$, on obtient $e=V_sT_{e,\max}/2-D$. Ainsi, $e\geq e_v+0{,}15\,\mathrm m$ équivaut à :
+La portée correspondant à l'écho est $V_sT_e/2$. Elle vaut $D$ devant le véhicule déjà garé et $D+e$ au fond de la place.
+
+En notant $T_{e,\max}$ le maximum utile entre $T_a$ et $T_b$, on obtient $e=V_sT_{e,\max}/2-D$. On traduit le critère $e\geq e_v+0{,}15\,\mathrm m$ par
 
 $$\boxed{T_{e,\max}\geq \frac{2(D+e_v+0{,}15\,\mathrm m)}{V_s}}$$
 
@@ -59,7 +63,11 @@ $O$ est sur la droite de recul initiale, à la hauteur de $B$. Pour définir les
 
 Dans $R_0$, l'abscisse finale du centre du train arrière est $x_f=L-L_a-L_F$. Le bord de la place côté trottoir est à l'ordonnée $e_v/2+D+e$ ; le centre du train arrière en est finalement distant de $d_r+e_v/2$. Il en résulte $y_f=D+e-d_r$.
 
-La symétrie centrale de centre $P$ échange $O_1$ et $O_2$, ainsi que $O$ et $F_f$. Donc $P$ est le milieu de $[OF_f]$ :
+La symétrie centrale de centre $P$ échange les deux centres. Comme les rayons $\overrightarrow{O_1O}$ et $\overrightarrow{O_2F_f}$ sont opposés, elle échange également $O$ et $F_f$. On obtient la fermeture vectorielle
+
+$$2\overrightarrow{OP}=\overrightarrow{OF_f}=x_f\vec x_0+y_f\vec y_0$$
+
+En projetant sur les deux axes, on trouve
 
 $$\boxed{x_p=\frac{L-L_a-L_F}{2}}$$
 
@@ -79,7 +87,9 @@ La même construction impose $y_f=(2-\sqrt{2})R$. Les deux jeux finaux ne peuven
 ### Q7
 #### Solution
 
-$O_1$ a pour coordonnées $(0,R)$. Le vecteur $\overrightarrow{O_1O_2}$, de longueur $2R$, est incliné de $-45^\circ$. Ainsi $O_2$ a pour coordonnées $(\sqrt{2}R,(1-\sqrt{2})R)$. En prenant $\theta_2$ depuis $\vec x_0$ jusqu'au rayon $\overrightarrow{O_2F}$ :
+$O_1$ a pour coordonnées $(0,R)$. Le vecteur $\overrightarrow{O_1O_2}$ est incliné de $-45^\circ$ et de longueur $2R$. Ainsi le second centre a pour coordonnées $(\sqrt{2}R,(1-\sqrt{2})R)$.
+
+On projette $\overrightarrow{OF}=\overrightarrow{OO_2}+\overrightarrow{O_2F}$, avec $\theta_2$ mesuré depuis $\vec x_0$ jusqu'au rayon $\overrightarrow{O_2F}$.
 
 $$\boxed{x=\sqrt{2}R+R\cos\theta_2}$$
 
@@ -90,12 +100,10 @@ De $P$ à $F_f$, **$\theta_2$ décroît de $3\pi/4$ à $\pi/2$**.
 ### Q8
 #### Solution
 
-L'exigence **1.4** est une condition d'entrée de la simulation : la place est choisie compatible en longueur et en largeur. La validation porte sur la **carrosserie**, pas seulement sur $F$ :
-
-- **1.5 :** en position finale, le véhicule est contenu dans la place. On compare le jeu derrière le pare-chocs à $0{,}20\,\mathrm m$ et celui du flanc côté trottoir à $0{,}15\,\mathrm m$. Pour le véhicule final parallèle, ces jeux sont respectivement $L-x_f-L_F$ et $D+e-y_f$.
-- **1.6.3 :** pendant l'insertion, l'enveloppe balayée par le véhicule ne doit couper aucun obstacle, notamment au passage du coin du véhicule garé en $B$.
-
-Le sujet indique que cette simulation valide la trajectoire pour le cas choisi. L'extrait ne permet pas de relever des jeux numériques sur les contours de la figure 8.
+- **1.4 (place libre).** La figure 8 donne une place de $6{,}0\,\mathrm m$ sur environ $2{,}1\,\mathrm m$, pour un véhicule d'environ $4{,}0\,\mathrm m$ sur $1{,}75\,\mathrm m$.
+  Les réserves en longueur et en largeur sont d'environ $2{,}0\,\mathrm m$ et $0{,}35\,\mathrm m$, au-dessus des minima de $1{,}00\,\mathrm m$ et $0{,}15\,\mathrm m$.
+- **1.5 (position finale).** La silhouette 4 est entièrement dans la place. Le pare-chocs arrière se trouve vers $x=5{,}7\,\mathrm m$ pour une limite à $6{,}0\,\mathrm m$, et le flanc côté trottoir vers $y=1{,}8\,\mathrm m$ pour une limite à $2{,}1\,\mathrm m$. On lit donc $L_a\simeq0{,}3\,\mathrm m>0{,}20\,\mathrm m$ et $d_r\simeq0{,}3\,\mathrm m>0{,}15\,\mathrm m$.
+- **1.6.3 (absence de collision).** Les silhouettes représentées franchissent l'ouverture de la place sans couper les limites des obstacles, notamment au voisinage du coin $B$. Elles illustrent la validation de la manœuvre dans le cas simulé.
 
 **II.C — Direction du véhicule**
 
@@ -118,7 +126,9 @@ Pour $R>e_t$, **$\alpha_{c1}=-\arctan[L_t/(R-e_t)]$** dans la convention de la f
 ### Q11
 #### Solution
 
-Posons $\beta=|\alpha_{c1}|$, $t_1=t_0+\Delta T_0$, $t_2=t_1+\Delta T_1$ et $t_3=t_2+\Delta T_1$. La consigne idéale est nulle en recul rectiligne, vaut $-\beta$ sur $C_1$, puis $+\beta$ sur $C_2$ par symétrie. On peut remettre les roues droites à la fin :
+Posons $\beta=|\alpha_{c1}|$, $t_1=t_0+\Delta T_0$, $t_2=t_1+\Delta T_1$ et $t_3=t_2+\Delta T_1$.
+
+La consigne idéale est nulle en recul rectiligne, vaut $-\beta$ sur $C_1$, puis $+\beta$ sur $C_2$ par symétrie, en considérant dans chaque virage sa roue intérieure. On peut remettre les roues droites à la fin.
 
 ```text
 αc
@@ -169,11 +179,9 @@ $$\boxed{k=-\frac{l_1}{a-l_1}}$$
 ### Q14
 #### Solution
 
-Sur le domaine utile $-45^\circ\leq\alpha_3\leq0$, l'approximation proposée est une droite passant par la position neutre. **$K_{31}$ est sa pente négative**, sans dimension :
+Sur le domaine utile $-45^\circ\leq\alpha_3\leq0$, la figure 15 montre une branche presque rectiligne qui passe par l'origine. On lit $\alpha_1\simeq33^\circ$ pour $\alpha_3=-45^\circ$. La pente de la sécante donne le gain sans dimension de l'approximation $\alpha_3\simeq K_{31}\alpha_1$.
 
-$$K_{31}\simeq\frac{\Delta\alpha_3}{\Delta\alpha_1}$$
-
-Si $\alpha_1^*$ est l'abscisse du point de la courbe d'ordonnée $-45^\circ$, l'estimation par les extrémités vaut $-45^\circ/\alpha_1^*$. La pente à l'origine du modèle de Q13 vaut $k$. Le trait de la figure 15 n'est pas reproduit : les graduations seules ne déterminent pas la valeur numérique de la pente ajustée.
+$$\boxed{K_{31}\simeq\frac{-45^\circ}{33^\circ}\simeq-1{,}36}$$
 
 **b) Comportement dynamique de la direction et modélisation du servomoteur**
 
@@ -232,18 +240,24 @@ $$\boxed{K_m=\frac{s}{K_cK_ru_0}}$$
 
 $$\boxed{\tau_s=-\frac{b_0}{s}}$$
 
-La valeur de $K_m$ donnée ultérieurement est **$256\,\mathrm{rad\,s^{-1}\,V^{-1}}$**, soit une pente attendue de $6{,}72\,\mathrm{V\,s^{-1}}$ pour $u_0=3\,\mathrm V$. Le tracé de la figure 17 manque : l'intersection de l'asymptote avec l'axe des temps, donc la valeur numérique de $\tau_s$, ne se lit pas dans l'extrait.
+Sur la partie quasi rectiligne de la figure 17, on lit environ $0{,}28\,\mathrm V$ à $0{,}055\,\mathrm s$ et $0{,}48\,\mathrm V$ à $0{,}085\,\mathrm s$.
+
+On obtient $s\simeq6{,}7\,\mathrm{V\,s^{-1}}$. Avec les valeurs de $K_c$, $K_r$ et $u_0$, on en déduit
+
+$$\boxed{K_m\simeq2{,}5\times10^2\,\mathrm{rad\,s^{-1}\,V^{-1}}}$$
+
+La droite prolongée coupe l'axe des temps à l'instant
+
+$$\boxed{\tau_s\simeq0{,}055\,\mathrm s-\frac{0{,}28\,\mathrm V}{6{,}7\,\mathrm{V\,s^{-1}}}\simeq0{,}013\,\mathrm s}$$
 
 ### Q20
 #### Solution
 
 D'après les relations d'identification fournies :
 
-$$\boxed{k_e=\frac{1}{K_m}\simeq3{,}91\times10^{-3}\,\mathrm{V\,s\,rad^{-1}}}$$
+$$\boxed{k_e=\frac{1}{K_m}\simeq3{,}9\times10^{-3}\,\mathrm{V\,s\,rad^{-1}}}$$
 
-$$\boxed{RJ_m=\tau_s k_e^2=\frac{\tau_s}{K_m^2}}$$
-
-En unités SI, $RJ_m$ en $\Omega\,\mathrm{kg\,m^2}$ vaut $1{,}53\times10^{-5}$ fois la valeur de $\tau_s$ en secondes. L'application numérique complète dépend de Q19.
+$$\boxed{RJ_m=\tau_s k_e^2\simeq2{,}0\times10^{-7}\,\Omega\,\mathrm{kg\,m^2}}$$
 
 ### Q21
 #### Solution
@@ -263,7 +277,13 @@ L&=R\tau_e,\\
 J_m&=\frac{\tau_s}{RK_m^2}.
 \end{aligned}$$
 
-Les unités sont respectivement $\Omega$, $\mathrm H$ et $\mathrm{kg\,m^2}$ ; l'abscisse de la figure 18 est en **millisecondes**. Ni le palier ni le passage à $63{,}2\ \%$ ne sont transcrits. Les graduations ne suffisent donc pas à chiffrer $R$, $L$ et $J_m$.
+Sur la figure 18, on lit $i_\infty\simeq1{,}35\,\mathrm A$. Le courant atteint $0{,}632\,i_\infty\simeq0{,}85\,\mathrm A$ vers $0{,}020\,\mathrm{ms}$, soit $\tau_e\simeq2{,}0\times10^{-5}\,\mathrm s$. Avec le produit $RJ_m$ obtenu en Q20, on trouve
+
+$$\boxed{R\simeq2{,}2\,\Omega}$$
+
+$$\boxed{L\simeq4{,}4\times10^{-5}\,\mathrm H}$$
+
+$$\boxed{J_m\simeq9\times10^{-8}\,\mathrm{kg\,m^2}}$$
 
 **III.A.3 — Modèle global et performances de la commande sans correction**
 
@@ -302,9 +322,7 @@ Le système est stable et son gain statique vaut 1 : **l'erreur permanente pour 
 ### Q26
 #### Solution
 
-Les pôles théoriques valent environ $-2{,}41\,\mathrm{s^{-1}}$ et $-30{,}9\,\mathrm{s^{-1}}$. La réponse à l'échelon atteint $95\ \%$ de sa valeur finale vers **$1{,}27\,\mathrm s$** : la limite de $0{,}4\,\mathrm s$ n'est pas tenue.
-
-La confrontation visée par la figure 19 conduit à retenir le modèle comme représentation du comportement hors sol pour la synthèse, **avec une réponse non corrigée trop lente**. Le contrôle expérimental consiste à comparer allure, palier et instant de passage à $0{,}95\,\pi/4$ si l'essai est précis. Le degré de superposition des courbes et le temps expérimental ne sont pas mesurables dans l'extrait.
+Sur la figure 19, les réponses théorique et expérimentale sont presque superposées et convergent vers le même palier $\pi/4$. Le modèle représente donc correctement l'essai hors sol. Les deux courbes atteignent $0{,}95\,\pi/4\simeq0{,}746\,\mathrm{rad}$ et restent dans la bande à $5\ \%$ à partir d'environ $1{,}3$ à $1{,}4\,\mathrm s$. Les deux temps de réponse dépassent la limite de $0{,}4\,\mathrm s$ du tableau 2.
 
 ## Partie IV — Amélioration des performances – choix d'une correction de la commande
 
@@ -324,14 +342,18 @@ $$\boxed{K_p=\frac{1}{4K\tau}\simeq7{,}58\,\mathrm{V\,rad^{-1}}}$$
 ### Q28
 #### Solution
 
-Au réglage critique, $H(p)=1/(1+2\tau p)^2$. L'erreur relative à l'échelon vaut $(1+u)e^{-u}$, avec $u=t/(2\tau)$. Elle décroît jusqu'à 0 et atteint $0{,}05$ pour $u\simeq4{,}74$, soit **$t_{r5\%}\simeq0{,}142\,\mathrm s<0{,}4\,\mathrm s$**. Le palier est $\pi/4$, sans dépassement. **Les trois performances sont satisfaites par le modèle corrigé hors sol.**
+Sur la figure 21, la réponse tend vers la consigne $\pi/4$ sans dépassement visible et entre dans la bande à $5\ \%$ au franchissement de $0{,}95\,\pi/4\simeq0{,}746\,\mathrm{rad}$, vers $0{,}28\,\mathrm s$. La correction proportionnelle ramène donc le temps de réponse sous la limite de $0{,}4\,\mathrm s$, tout en respectant les critères de précision et de dépassement du tableau 2 pour la réponse représentée.
+
+Le calcul avec le modèle chiffré de Q27 donne un temps de réponse plus court, $0{,}142\,\mathrm s$, également inférieur à la limite.
 
 **IV.B — Performances dans le domaine réel et amélioration de la correction**
 
 ### Q29
 #### Solution
 
-Hors sol, on attend un palier voisin de la consigne. Au sol, le braquage à l'arrêt impose de vaincre le couple résistant des contacts pneus-chaussée ; un palier inférieur à la consigne correspond à **une erreur statique de braquage**. Avec le correcteur proportionnel, maintenir une commande moteur non nulle pour équilibrer ce couple nécessite un écart non nul. La précision n'est donc pas assurée en charge. La figure extraite ne donne pas l'amplitude lisible de l'écart.
+La figure 22 donne un palier voisin de la consigne $\pi/4\simeq0{,}785\,\mathrm{rad}$ hors sol et un palier d'environ $0{,}765\,\mathrm{rad}$ au sol. L'erreur statique au sol est donc d'environ $0{,}02\,\mathrm{rad}$, soit environ $1^\circ$.
+
+Au sol, le braquage à l'arrêt impose de vaincre le couple résistant des contacts pneus-chaussée. Avec le correcteur proportionnel, maintenir une commande moteur non nulle pour équilibrer ce couple nécessite un écart non nul. Le critère de précision est donc en défaut au sol.
 
 ### Q30
 #### Solution
@@ -342,34 +364,39 @@ Avec le PI, la FTBO devient $KK_p(1+T_ip)/[T_ip^2(1+\tau p)]$. À la coupure, la
 
 $$M_\varphi=\arctan(T_i\omega_c)-\arctan(\tau\omega_c)>0$$
 
-En effet, $T_i=0{,}8\,\mathrm s>\tau$, et le module ne traverse l'unité qu'une fois. **On choisit le correcteur proportionnel-intégral** : la boucle fermée est stable, et l'intégration permet de maintenir une commande non nulle à erreur permanente nulle.
+En effet, $T_i=0{,}8\,\mathrm s>\tau$, et le module ne traverse l'unité qu'une fois. La figure 23 confirme le choix. À leurs coupures à $0\,\mathrm{dB}$, la phase de la courbe en trait plein (I) est au voisinage de $-180^\circ$ et celle de la courbe en pointillés (PI) est voisine de $-155^\circ$. **On choisit le correcteur proportionnel-intégral** pour sa marge de phase positive. L'intégration permet de maintenir une commande non nulle à erreur permanente nulle.
 
 ## Partie V — Conclusion et synthèse
 
 ### Q31
 #### Solution
 
-Pour l'essai au sol, les trois vérifications sont distinctes :
+La figure 24 donne les résultats suivants pour le véhicule au sol.
 
-| Critère | Test sur la mesure |
+| Critère | Résultat de la mesure |
 |---|---|
-| Précision | Palier à $\pi/4\simeq0{,}785\,\mathrm{rad}$. |
-| Stabilité et niveau de dépassement imposé | Convergence, sans maximum au-dessus de $\pi/4$ pour cet échelon positif. |
-| Rapidité | Pour ce palier, entrée définitive dans $[0{,}746\,;\,0{,}825]\,\mathrm{rad}$ au plus tard à $0{,}4\,\mathrm s$. |
+| Précision | Palier à $\pi/4\simeq0{,}785\,\mathrm{rad}$, à la précision de lecture. |
+| Stabilité, critère de dépassement du tableau 2 | Convergence sans dépassement visible de $\pi/4$. |
+| Rapidité | Entrée définitive dans la bande de $0{,}746$ à $0{,}825\,\mathrm{rad}$ vers $0{,}3\,\mathrm s$, avant la limite de $0{,}4\,\mathrm s$. |
 
-La partie IV annonce un correcteur satisfaisant les performances ; la stabilité du modèle et le rejet statique d'un couple constant sont justifiés. **Le non-dépassement et le temps de réponse réels ne se déduisent pas de la stabilité du PI.** Le trait de mesure de la figure 24 manque pour certifier séparément les trois constats expérimentaux.
+L'essai avec le PI satisfait les trois critères du tableau 2, à la précision du tracé.
 
 ### Q32
 #### Solution
 
-La trajectoire théorique suppose des changements instantanés d'angle entre les trois paliers. La direction réelle met un temps fini à braquer et à contre-braquer. Pendant ce transitoire le véhicule continue à reculer : la courbure réelle n'est pas la courbure prescrite, en particulier au raccord $P$. **L'écart de cap puis de position ainsi accumulé subsiste même lorsque l'angle atteint son palier.** L'essai ne comporte pas de recalage par capteurs de proximité.
+La trajectoire théorique suppose des changements instantanés d'angle entre les trois paliers. Sur la figure 25, la direction réelle rejoint $-45^\circ$ en environ $0{,}4\,\mathrm s$ après le premier saut et $+45^\circ$ en environ $0{,}6\,\mathrm s$ après le contre-braquage. Pendant ces transitoires, le véhicule continue à reculer avec une courbure différente de la courbure prescrite, notamment au raccord $P$. **L'écart de cap puis de position ainsi accumulé subsiste même lorsque l'angle atteint son palier.** L'essai ne comporte pas de recalage par capteurs de proximité.
 
 ### Q33
 #### Solution
 
-**a)** L'essai établit qu'une insertion de la RC est possible. Il ne garantit pas, par changement d'échelle, une insertion réelle **en une fois avec toutes les marges prescrites**. À similitude géométrique exacte, il faudrait notamment constater sur la RC $L_{a,\rm RC}\geq20\,\mathrm{mm}$ et $d_{r,\rm RC}\geq15\,\mathrm{mm}$, une carrosserie contenue dans la place à la fin et aucun contact pendant le mouvement. Les distances effectives ne se lisent pas sur la figure 25 extraite. Une insertion conforme est possible si les marges absorbent l'écart de trajectoire ; elle n'est pas acquise pour une place juste suffisante.
+**a)** La figure 25 montre la voiture RC entièrement contenue dans la place à l'issue de l'insertion. La place mesure environ $0{,}60\,\mathrm m$ sur $0{,}40\,\mathrm m$, pour une silhouette d'environ $0{,}36\,\mathrm m$ sur $0{,}33\,\mathrm m$. Les réserves dépassent les minima de $0{,}10\,\mathrm m$ et $0{,}015\,\mathrm m$ ramenés à l'échelle RC.
 
-**b)** **Le stationnement n'est pas compromis pour autant.** On peut mesurer les distances réelles aux obstacles, recaler la trajectoire et adapter l'instant du contre-braquage. Si l'insertion unique ne convient plus, on peut arrêter le recul en sécurité puis effectuer une reprise en marche avant, éventuellement suivie d'un nouveau recul guidé.
+- **Jeu arrière.** La limite arrière est à $x\simeq0{,}60\,\mathrm m$, le pare-chocs vers $x=0{,}59\,\mathrm m$. Le jeu d'environ $0{,}01\,\mathrm m$ donne environ $0{,}10\,\mathrm m$ à l'échelle réelle, sous le minimum de $0{,}20\,\mathrm m$.
+- **Jeu côté trottoir.** La limite est à $y\simeq0{,}40\,\mathrm m$, le flanc vers $y=0{,}34\,\mathrm m$. Le jeu d'environ $0{,}06\,\mathrm m$ donne environ $0{,}60\,\mathrm m$ à l'échelle réelle, au-dessus du minimum de $0{,}15\,\mathrm m$.
+
+La transposition de cette insertion en une fois laisse donc un jeu arrière insuffisant au regard de l'exigence 1.5.
+
+**b)** Le stationnement reste possible. Une légère marche avant de recentrage augmente le jeu arrière. Les capteurs de proximité permettent de contrôler les distances disponibles à l'avant et à l'arrière pendant cette reprise.
 
 ## Bilan
 
