@@ -4,19 +4,19 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Deux graphes très différents occupent ces 4 heures. Dans la partie I (Q1–Q30), **un sommet est une ville** : on veut visiter toutes les villes, une fois chacune, à moindre coût. Les réductions comparent des problèmes de décision ; l'algorithme de Christofides construit au contraire une solution et en majore le coût. Il faut passer facilement du raisonnement sur les arêtes aux matrices du code C.
 
 Dans la partie II (Q31–Q52), **un sommet est un arbre entier** et une arête représente une modification locale. On compte les arbres, puis leurs voisins, avant d'explorer leur graphe en OCaml. La dernière récurrence construit un circuit dans cet espace : elle ne construit pas un circuit dans un arbre.
 
-**Organisation possible.** Réserver environ deux heures à la première partie, puis aborder la seconde sans attendre d'avoir résolu toutes les réductions. Les certificats de Q3–Q6, les degrés de Q18–Q21 et les petites fonctions de Q41–Q44 sont accessibles indépendamment des preuves les plus longues. Garder un temps de relecture pour trois vérifications : fermeture des circuits, correspondance des indices après restriction à un sous-graphe, et statut réel ou fictif d'une branche dans le code OCaml. La calculatrice est autorisée mais n'est pas nécessaire.
-
-Les figures sont exploitées dans la mesure permise par l'extraction. Les flèches de la figure 2, en particulier, ne sont pas présentes : on distinguera ce qu'il faut y vérifier et ce que l'on peut prouver sans elle.
+**Organisation possible.** Réserver environ deux heures à la première partie, puis aborder la seconde sans attendre d'avoir résolu toutes les réductions. Le calcul du poids, le certificat et les premières réductions (Q3–Q6), les degrés (Q18–Q21) et les petites fonctions de Q41–Q44 sont accessibles indépendamment des preuves les plus longues. Garder un temps de relecture pour trois vérifications : fermeture des circuits, correspondance des indices après restriction à un sous-graphe, et statut réel ou fictif d'une branche dans le code OCaml. La calculatrice est autorisée mais n'est pas nécessaire.
 
 ## Partie I — Problème du voyageur de commerce
 
-Un circuit est représenté en C avec répétition du départ à la fin. Sauf cas dégénérés, on raisonne sur $n\geq 3$ villes. Pour le code, on suppose les structures et primitives du sujet disponibles, `<stdlib.h>` inclus, les tailles et sommes représentables et les allocations réussies.
+Un circuit est représenté en C avec répétition du départ à la fin. Sauf cas dégénérés, on raisonne sur $n\geq 3$ villes. Pour le code, on suppose les structures et primitives du sujet disponibles, `<stdlib.h>` et `<stdbool.h>` inclus, les tailles et sommes représentables et les allocations réussies.
 
 ## I.A — Prise en main du problème et appartenance à NP
 
@@ -48,6 +48,8 @@ $$\boxed{N_n=\frac{(n-1)!}{2}.}$$
 
 Si l'on demandait les suites de sommets à départ fixé **et à sens distingué**, la réponse serait $(n-1)!$. Pour rendre tous les circuits minimaux, il suffit que **toutes les arêtes pèsent 1** : tout tour a alors exactement le même poids $n$.
 
+Pour $n=1$, il y a un seul circuit, la suite réduite à l'unique sommet, de poids 0. Pour $n=2$, il y a aussi un seul circuit : l'aller-retour sur l'unique arête, de poids 2 avec la pondération unitaire. Dans ce dernier cas, inverser le sens donne la même suite à départ fixé.
+
 ### Q3
 > [!INDICATION]
 > L'attribut `longueur` compte des sommets. Quels indices faut-il coupler pour lire des poids dans la matrice ?
@@ -63,10 +65,10 @@ typedef struct Arete Arete;
 
 int poids_chemin(Graphe g, Chemin c) {
     int total = 0;
-    for (int k = 1; k < c.longueur; ++k) {
+    for (int k = 1; k < c.longueur; k = k + 1) {
         int u = c.l_sommets[k-1];
         int v = c.l_sommets[k];
-        total += g.adj[u*g.V + v];
+        total = total + g.adj[u*g.V + v];
     }
     return total;
 }
@@ -132,22 +134,20 @@ Dans le sens direct, remplacer chaque sommet d'une solution orientée par son tr
 
 ### Q8
 > [!INDICATION]
-> Le mot important est « chaque sommet » : même près d'un port non activé, les sommets intérieurs doivent être couverts.
+> Il faut visiter les six sommets, y compris ceux dont le port extérieur est inactif.
 
 > [!INDICATION]
 > Marquer les arcs choisis plutôt que les sommets ; un contrôle local des degrés, puis un suivi depuis les entrées, permet de valider un dessin.
 
 #### Solution
 
-Pour un ensemble $P$ de positions actives, le dessin à fournir est une partition des sommets du gadget en chemins $e_p\leadsto s_p$, pour $p\in P$. Pour la première demande il faut un seul chemin couvrant ; pour la deuxième, deux chemins disjoints dont **l'union** couvre le gadget ; pour la troisième, trois tels chemins.
+La figure 2 contient deux triangles de sens opposés et les trois arcs $e_p\to s_p$. Pour couvrir tous les sommets en partant de $e_1$, on suit le triangle des entrées jusqu'à $e_3$, on bascule en $s_3$, puis on suit le triangle des sorties jusqu'à $s_1$. Les trois configurations sont les suivantes.
 
-Une recherche exhaustive locale permet de construire les témoins, sans intuition sur leur forme. Fixer les arcs de frontière actifs, puis essayer les sous-ensembles d'arcs internes. Pour chaque essai :
+- **Une entrée active :** $e_1\to e_2\to e_3\to s_3\to s_2\to s_1$.
+- **Deux entrées actives :** $e_1\to s_1$ et $e_2\to e_3\to s_3\to s_2$.
+- **Trois entrées actives :** $e_1\to s_1$, $e_2\to s_2$ et $e_3\to s_3$.
 
-1. compter, pour chaque sommet intérieur, arcs entrants et sortants choisis, frontière comprise ; exiger exactement un de chaque ;
-2. partir de chaque entrée active et suivre le successeur imposé jusqu'à la frontière ; vérifier que c'est la sortie de même indice ;
-3. vérifier que ces parcours épuisent tous les sommets. Un reste serait un cycle interne, non rattaché aux chemins.
-
-Faire le test pour $P=\{1\}$, puis $\{1,2\}$, puis $\{1,2,3\}$. La taille de $A$ est constante, indépendante du nombre de clauses. **Limite de lecture :** la figure 2 transmise nomme les ports sans restituer les arcs. Il n'est pas possible d'en tirer les trois tracés effectifs, ni de contrôler les symétries en permutant les indices.
+Chaque famille couvre exactement une fois les six sommets et chaque chemin ressort à l'indice par lequel il est entré. La figure reste identique lorsqu'on fait tourner simultanément les indices des deux triangles. Cette rotation donne les configurations où l'unique entrée active est $e_2$ ou $e_3$, ou bien où la paire active diffère de $\{e_1,e_2\}$.
 
 ### Q9
 > [!INDICATION]
@@ -157,7 +157,7 @@ Faire le test pour $P=\{1\}$, puis $\{1,2\}$, puis $\{1,2,3\}$. La taille de $A$
 
 Le qualificatif **satisfaisante** est indispensable pour la valuation utilisée dans la construction. Choisir, à partir de $v_k$, la chaîne des occurrences positives si $y_k$ est vraie, celle des négatives si elle est fausse. Pour un signe sans occurrence, la chaîne vide relie directement $v_k$ à $v_{k+1}$. S'il y a plusieurs occurrences dans une même clause on raisonne sur leurs positions, qui ont des ports distincts.
 
-Considérons une clause à part. Les ports actifs correspondent exactement à ses littéraux vrais. Ils sont donc au nombre de un, deux ou trois, **jamais zéro**. Appliquons la propriété de couverture visée par Q8 aux positions actives, en les permutant au besoin. Les parcours locaux sont disjoints et chacun va à la sortie qui poursuit la bonne chaîne de variable.
+Considérons une clause à part. Les ports actifs correspondent exactement à ses littéraux vrais. Ils sont donc au nombre de un, deux ou trois, **jamais zéro**. Appliquons la couverture de Q8, en faisant tourner les indices pour obtenir l'ensemble de positions actives voulu. Les parcours locaux sont disjoints et chacun va à la sortie qui poursuit la bonne chaîne de variable.
 
 Il reste à concaténer : une fois lancé de $v_k$, on suit les occurrences de son signe et on aboutit à $v_{k+1}$. Ainsi les morceaux forment un seul chemin de $v_1$ à $v_{m+1}$. Les sommets de variable sont vus dans cet ordre et les sommets de chaque clause sont couverts une fois par la couverture locale choisie. Si la valuation laisse une clause fausse, rien dans ce raisonnement ne visite la copie correspondante.
 
@@ -167,10 +167,14 @@ Il reste à concaténer : une fois lancé de $v_k$, on suit les occurrences de s
 
 #### Solution
 
-La vérification locale requise est la conservation des ports : dans la restriction du chemin à $A_i$, les indices d'entrée utilisés sont aussi les indices de sortie utilisés, et réciproquement. Alors le choix d'une chaîne à la sortie de $v_k$ se propage d'occurrence en occurrence ; l'autre chaîne n'est pas activée. Attribuons à $y_k$ le signe choisi (valeur libre si les deux voies sont vides). Chaque $A_i$ doit recevoir une entrée car le chemin le couvre, avec ses deux extrémités hors de $A_i$. Cette entrée correspond à un littéral rendu vrai : toute clause est satisfaite. La conservation des ports doit se contrôler sur les arcs de la figure 2, non lisibles ici ; Q8 seule ne démontre pas cette nécessité.
+Dans chaque copie, lisons les indices modulo 3. Quand $e_p\to s_p$ est pris, ni $e_p\to e_{p+1}$ ni $s_{p+1}\to s_p$ ne l'est. Quand il ne l'est pas, ces deux arcs sont les seules possibilités pour sortir de $e_p$ et arriver en $s_p$.
+
+L'entrée extérieure de $e_p$ est prise exactement quand $e_{p-1}\to e_p$ est inutilisé. Il en va de même pour la sortie extérieure de $s_p$ et l'arc $s_p\to s_{p-1}$. Or ces deux arcs intérieurs sont utilisés ensemble. Les mêmes positions sont donc actives en entrée et en sortie.
+
+L'activation se propage ainsi le long de chaque chaîne. À la sortie de $v_k$, le chemin choisit un signe, ce qui fixe $y_k$ (valeur libre si les deux chaînes sont vides). Chaque copie doit recevoir une entrée puisque le chemin la couvre et que ses extrémités sont extérieures à la copie. Cette entrée correspond à un littéral vrai, donc toutes les clauses sont satisfaites.
 
 > [!PIEGE]
-> Pour le sens direct, il suffit qu'un bon aiguillage *existe*. Pour la réciproque, il faut exclure les aiguillages qui permettraient d'activer des fragments de chaînes incohérents. On peut tester la condition locale en reprenant Q8 avec des ensembles d'entrée et de sortie différents et en cherchant à exclure toute couverture.
+> Q8 exhibe des couvertures particulières. Pour la réciproque, la propagation demande une propriété valable pour tout parcours hamiltonien. Ici, elle découle des seuls choix de prédécesseur et de successeur dans la figure.
 
 ### Q11
 > [!INDICATION]
@@ -182,19 +186,7 @@ La chaîne recherchée est
 
 $$3\text{-SAT}\ \longrightarrow\ \text{chemin orienté}\ \longrightarrow\ \text{chemin non orienté}\ \longrightarrow\ \text{circuit non orienté}\ \longrightarrow\ \text{voyageur (décision)}.$$
 
-Dans la construction du sujet, le premier maillon utilise un gadget fixe par clause et un nombre d'arcs de raccordement linéaire en variables et occurrences. Les maillons suivants sont Q7, Q5 et Q6. Par composition, on obtient la **NP-difficulté**. Pour la **NP-complétude**, il reste l'appartenance à NP : l'ordre des sommets permet de vérifier un circuit hamiltonien par tests d'adjacence, et Q4 vérifie en plus son poids dans le problème du voyageur.
-
-**Complément : preuve du premier maillon sans aucune donnée graphique.** Pour ne pas faire dépendre le résultat final d'une vérification manquante sur $A$, voici une réduction de remplacement. Elle ne prétend pas décrire la figure 2. Pour chaque variable $y_k$, former une ligne de sommets, avec des arcs dans les deux sens entre sommets consécutifs :
-
-```text
-L -- g0 -- a1 -- b1 -- g1 -- ... -- ad -- bd -- gd -- R
-```
-
-Il y a une paire $a_h,b_h$ par occurrence de la variable et une garde entre deux paires. Avec zéro occurrence la ligne est $L,g_0,R$. Depuis $v_k$ on peut entrer en $L$ ou $R$ ; de l'un ou l'autre bout on peut sortir vers $v_{k+1}$. Pour chaque clause, ajouter un unique sommet $c$. Si la paire $a_h,b_h$ code une occurrence de cette clause, créer le détour $a_h\to c\to b_h$ pour le signe positif, ou $b_h\to c\to a_h$ pour le signe négatif.
-
-Une valuation satisfaisante fait parcourir la ligne vers la droite pour vrai, vers la gauche pour faux. Choisir **une seule occurrence vraie par clause** et prendre à sa paire le détour par $c$. On visite ainsi toute ligne en entier et chaque clause exactement une fois.
-
-Pour la réciproque, le risque serait d'entrer en $c$ par une occurrence et d'en sortir vers une autre. Chaque garde a seulement deux voisins et n'est pas une extrémité du chemin : elle doit être adjacente à ses deux voisins dans le parcours. Supposons que l'on entre en $c$ depuis $p$, d'une paire $\{p,q\}$. Les deux voisins de $p$ sur le parcours sont désormais sa garde et $c$. En particulier $q$ ne peut plus utiliser $p$. Or les seuls voisins possibles de $q$ sont sa garde, $p$ et $c$. Il faut donc que $c$ soit suivi de **ce** $q$. En remplaçant chaque détour forcé par la liaison directe de sa paire, on retrouve des lignes traversées d'un seul tenant et dans un seul sens. Lire les valeurs dans ces sens satisfait chaque clause visitée. La construction est polynomiale, ce qui achève aussi par cette voie la preuve que **les deux problèmes demandés sont NP-complets**.
+Q9 et Q10 donnent le premier maillon. Il utilise un gadget fixe par clause et un nombre d'arcs de raccordement linéaire en variables et occurrences. Les maillons suivants sont Q7, Q5 et Q6. Par composition, on obtient la **NP-difficulté** du circuit hamiltonien et du problème de décision du voyageur de commerce. Tous deux sont dans NP : l'ordre cyclique des sommets est un certificat que l'on vérifie par tests d'adjacence pour le circuit, et par comparaison du poids au seuil pour le voyageur (Q4). **Les deux problèmes sont NP-complets.**
 
 ### I.B.2 — Approximation
 
@@ -247,11 +239,16 @@ Une arête non orientée se note de façon unique $(i,j)$ avec $i<j$. Il faut do
 Arete *liste_aretes(Graphe g) {
     int n = g.V;
     int k = n*(n-1)/2;
-    Arete *a = malloc((size_t)k * sizeof *a);
+    Arete *a = malloc(k * sizeof(Arete));
     int h = 0;
-    for (int i = 0; i < n; ++i)
-        for (int j = i+1; j < n; ++j)
-            a[h++] = (Arete){i, j, g.adj[i*n+j]};
+    for (int i = 0; i < n; i = i + 1) {
+        for (int j = i+1; j < n; j = j + 1) {
+            a[h].s1 = i;
+            a[h].s2 = j;
+            a[h].p = g.adj[i*n+j];
+            h = h + 1;
+        }
+    }
     return a;
 }
 ```
@@ -267,12 +264,12 @@ La complétude garantit que chaque case lue est bien une arête. Le tableau renv
 
 #### Solution
 
-Initialement, chaque sommet est une composante. Une arête de poids minimal parmi celles restant à examiner crée un cycle exactement si ses deux extrémités ont déjà la même couleur. Sinon, on la matérialise dans l'arbre et on fusionne les deux classes.
+Supposons le graphe connexe. Initialement, chaque sommet est une composante. Une arête de poids minimal parmi celles restant à examiner crée un cycle exactement si ses deux extrémités ont déjà la même couleur. Sinon, on l'ajoute à l'arbre et on fusionne les deux classes. Si le graphe est incomplet, le tableau de Q15 contient aussi les paires de poids 0, que la boucle ignore puisqu'elles représentent des arêtes absentes.
 
 ```c
-static Graphe graphe_nul(int n) {
+Graphe graphe_nul(int n) {
     Graphe t = alloue_graphe(n);
-    for (int i = 0; i < n*n; ++i) t.adj[i] = 0;
+    for (int i = 0; i < n*n; i = i + 1) t.adj[i] = 0;
     return t;
 }
 
@@ -282,17 +279,18 @@ Graphe kruskal(Graphe g) {
     Graphe t = graphe_nul(n);
     Arete *a = liste_aretes(g);
     tri_aretes(a, k);
-    int *classe = malloc((size_t)n * sizeof *classe);
-    for (int i = 0; i < n; ++i) classe[i] = i;
+    int *classe = malloc(n * sizeof(int));
+    for (int i = 0; i < n; i = i + 1) classe[i] = i;
     int nb = 0;
-    for (int h = 0; h < k && nb < n-1; ++h) {
+    for (int h = 0; h < k && nb < n-1; h = h + 1) {
         int u = a[h].s1, v = a[h].s2;
         int x = classe[u], y = classe[v];
-        if (x == y) continue;
-        t.adj[u*n+v] = t.adj[v*n+u] = 1;
-        ++nb;
-        for (int j = 0; j < n; ++j)
-            if (classe[j] == y) classe[j] = x;
+        if (a[h].p != 0 && x != y) {
+            t.adj[u*n+v] = t.adj[v*n+u] = 1;
+            nb = nb + 1;
+            for (int j = 0; j < n; j = j + 1)
+                if (classe[j] == y) classe[j] = x;
+        }
     }
     free(classe);
     free(a);
@@ -311,7 +309,7 @@ Le tableau des classes permet de tester l'appartenance en temps constant. Une fu
 
 #### Solution
 
-Soit $F$ l'ensemble des arêtes déjà prises. L'invariant est : **il existe un arbre couvrant de poids minimal qui contient $F$**. Initialement, $F$ est vide et le graphe complet admet un arbre couvrant.
+Soit $F$ l'ensemble des arêtes déjà prises. L'invariant est : **il existe un arbre couvrant de poids minimal qui contient $F$**. Initialement, $F$ est vide et le graphe connexe admet un arbre couvrant.
 
 Prenons un tel optimum $T_*$. Si la nouvelle arête $e$ appartient à $T_*$, rien à changer. Sinon, notons $D$ la composante de $F$ d'une extrémité de $e$. L'autre extrémité est hors de $D$. Le chemin unique qui les relie dans $T_*$ doit donc traverser la coupure de $D$ par une arête $f$. Cette arête n'est pas déjà retenue. Si elle était strictement plus légère que $e$, elle aurait été examinée plus tôt, alors que ses sommets étaient déjà dans des composantes différentes : les composantes ne font que fusionner. Elle aurait donc été acceptée, contradiction.
 
@@ -330,8 +328,8 @@ Une entrée non nulle signale un voisin. Il suffit de parcourir la ligne $i$ de 
 ```c
 int degre(Graphe g, int i) {
     int d = 0;
-    for (int j = 0; j < g.V; ++j)
-        if (g.adj[i*g.V+j] != 0) ++d;
+    for (int j = 0; j < g.V; j = j + 1)
+        if (g.adj[i*g.V+j] != 0) d = d + 1;
     return d;
 }
 ```
@@ -348,11 +346,13 @@ Réservons la capacité $n$, majorant certain du nombre d'indices à écrire. L'
 
 ```c
 int *sommets_impairs(Graphe g, int *nb_sommets) {
-    int *s = malloc((size_t)g.V * sizeof *s);
+    int *s = malloc(g.V * sizeof(int));
     int k = 0;
-    for (int i = 0; i < g.V; ++i)
-        if (degre(g, i) % 2 == 1)
-            s[k++] = i;
+    for (int i = 0; i < g.V; i = i + 1)
+        if (degre(g, i) % 2 == 1) {
+            s[k] = i;
+            k = k + 1;
+        }
     *nb_sommets = k;
     return s;
 }
@@ -394,18 +394,20 @@ Les indices sont tous les entiers de 0 à $n-1$. Le plus grand indice du circuit
 ```c
 Chemin euler_to_hamilton(Chemin c) {
     int n = 0;
-    for (int k = 0; k < c.longueur; ++k) {
+    for (int k = 0; k < c.longueur; k = k + 1) {
         int v = c.l_sommets[k];
         if (v >= n) n = v+1;
     }
-    unsigned char *vu = calloc((size_t)n, sizeof *vu);
+    bool *vu = malloc(n * sizeof(bool));
+    for (int v = 0; v < n; v = v + 1) vu[v] = false;
     Chemin r = alloue_chemin(n+1);
     int j = 0;
-    for (int k = 0; k < c.longueur; ++k) {
+    for (int k = 0; k < c.longueur; k = k + 1) {
         int v = c.l_sommets[k];
         if (!vu[v]) {
-            r.l_sommets[j++] = v;
-            vu[v] = 1;
+            r.l_sommets[j] = v;
+            j = j + 1;
+            vu[v] = true;
         }
     }
     r.l_sommets[j] = r.l_sommets[0];
@@ -424,9 +426,9 @@ Après la boucle, `j` vaut $n$. Le dernier ajout est volontaire : on veut une **
 
 #### Solution
 
-Les côtés $AD$ et $BC$ ont poids 1, tout comme l'une des diagonales. Ces trois arêtes forment un chemin sur quatre sommets. Kruskal les accepte donc toutes : l'arbre couvrant coûte **3**. Ses deux sommets internes ont degré 2 et ses deux extrémités degré 1.
+Les côtés $AD$ et $BC$ ainsi que la diagonale $AC$ ont poids 1. Ils forment le chemin $D,A,C,B$. Kruskal les accepte donc tous : l'arbre couvrant coûte **3**. Ses deux sommets internes, $A$ et $C$, ont degré 2, tandis que $D$ et $B$ ont degré 1.
 
-Si la diagonale légère est $AC$, les extrémités sont $D,B$ ; si c'est $BD$, elles sont $A,C$. Dans les deux lectures, le couplage est imposé et consiste en la diagonale de poids **2**. Les arêtes de l'arbre et du couplage forment alors exactement le tour $A,C,B,D,A$. Tous les degrés valent 2 et le parcours eulérien est déjà hamiltonien. On rend le poids **5**, ici optimal d'après Q1.
+Le couplage des deux sommets impairs est imposé : c'est l'arête $BD$, de poids **2**. Les arêtes de l'arbre et du couplage forment alors exactement le tour $A,C,B,D,A$. Tous les degrés valent 2 et le parcours eulérien est déjà hamiltonien. On rend le poids **5**, ici optimal d'après Q1.
 
 ### Q24
 > [!INDICATION]
@@ -448,8 +450,8 @@ Chemin christofides(Graphe g) {
     Graphe m = couplage(gi);
 
     Graphe grand = graphe_nul(g.V);
-    for (int i = 0; i < k; ++i) {
-        for (int j = 0; j < k; ++j)
+    for (int i = 0; i < k; i = i + 1) {
+        for (int j = 0; j < k; j = j + 1)
             grand.adj[s[i]*g.V+s[j]] = m.adj[i*k+j];
     }
     struct Multigraphe h = multigraphe(t, grand);
@@ -556,7 +558,7 @@ Un arbre est considéré à isomorphisme près en respectant les numéros des fe
 
 ### Q31
 > [!INDICATION]
-> Pour cinq feuilles, noter les deux paires de feuilles qui ont le même voisin interne. La représentation OCaml de l'arbre 1 permet de les retrouver sans lire les traits de la figure.
+> Pour cinq feuilles, noter les deux paires de feuilles qui ont le même voisin interne. Repérer aussi la feuille attachée au nœud du milieu.
 
 > [!INDICATION]
 > Comparer le résultat du SPR et celui du NNI par les paires terminales obtenues, et non en cherchant à déplacer physiquement la même branche.
@@ -582,7 +584,7 @@ Sur la branche interne de gauche, l'échange peut mettre la feuille 4 en cerise 
 | 1 | 2 | 5 | 3 | 4 |
 | 1 | 2 | 3 | 4 | 5 |
 
-Pour relier les arbres 1 et 2, la légende de l'arbre 5 donne une information supplémentaire : $5$ et le sous-arbre $12$ sont de part et d'autre de la branche interne $e$ et incidents à elle. C'est donc la branche qui isole la cerise $35$. Pour que le SPR sur $e$ change l'arbre, la partie mobile est cette cerise : si on gardait seulement le côté $35$ comme support, il n'y aurait, après suppression du nœud de degré 2, qu'une branche entre 3 et 5 pour recoller. Sur le support à trois feuilles $1,2,4$, l'ancienne attache de $35$ est du côté de 4. La nouvelle est donc du côté d'une feuille $x$ égale à 1 ou 2. **Le NNI échangeant $x$ et 4 sur l'autre branche interne** rend $x$ centrale et groupe 4 avec la feuille restante : c'est l'arbre 2. Si $f$ porte 2, c'est la première ligne du tableau ; si $f$ porte 1, c'est la deuxième. Le trait précis de $f$ n'est pas conservé dans l'extraction.
+Le SPR de la figure coupe $e$ pour déplacer la cerise $35$ et la greffe sur la branche $f$ qui porte la feuille 2. La feuille 2 devient centrale et les feuilles 1 et 4 forment une cerise. On retrouve ainsi la première ligne du tableau, $14|2|35$. Pour obtenir ce même arbre par NNI, partir de la branche interne qui sépare la cerise $12$ du reste et **échanger les feuilles 2 et 4**. L'échange conserve la cerise $35$ et donne les deux autres positions voulues.
 
 ### Q32
 > [!INDICATION]
@@ -757,8 +759,13 @@ Pour un nœud, on prépare la liste du côté droit suivie de `suite`, puis on l
 Dans le graphe simple représenté, chaque voisin figure une fois dans la liste d'adjacence. Le degré est donc la longueur de cette liste ; on garde l'ordre des sommets du graphe.
 
 ```ocaml
+let rec applique f liste =
+  match liste with
+  | [] -> []
+  | x :: reste -> f x :: applique f reste
+
 let degres (g : graphe) =
-  List.map (fun (_,voisins) -> List.length voisins) g
+  applique (fun (_,voisins) -> List.length voisins) g
 ```
 
 Il s'agit des degrés des **sommets du graphe d'arbres**, pas des degrés 1 ou 3 des nœuds à l'intérieur de ces arbres.
@@ -772,11 +779,15 @@ Il s'agit des degrés des **sommets du graphe d'arbres**, pas des degrés 1 ou 3
 Deux arbres non racinés identiques au sens étiqueté ont la feuille $n$ à des emplacements correspondants. Les racines fictives correspondent donc. En dessous, la répartition des feuilles entre les deux côtés est la même, à permutation des côtés près. Mais le maximum appartient à un seul côté et impose que ce soit le fils droit. Le même raisonnement s'applique récursivement à chaque nœud. Les représentations sont donc terme à terme identiques. L'implication inverse est immédiate par suppression de la racine fictive.
 
 ```ocaml
-let egaux (a : arbre) (b : arbre) = a = b
+let rec egaux a b =
+  match a, b with
+  | Feuille i, Feuille j -> i = j
+  | Noeud (g1,d1), Noeud (g2,d2) -> egaux g1 g2 && egaux d1 d2
+  | _ -> false
 ```
 
 > [!PIEGE]
-> `=` est l'égalité structurelle ; `==` teste l'identité physique et n'est pas approprié. Inversement, `=` sans normalisation ne résoudrait pas en général l'égalité de deux arbres non ordonnés.
+> Cette comparaison récursive dépend de l'ordre canonique des fils. Elle compare les entiers aux feuilles et les sous-arbres correspondants aux nœuds.
 
 ### Q44
 > [!INDICATION]
@@ -784,13 +795,16 @@ let egaux (a : arbre) (b : arbre) = a = b
 
 #### Solution
 
-Avec l'ordre d'arguments « liste, puis arbre », il suffit de fixer le premier argument de `egaux` et de tester les éléments jusqu'au premier succès :
+Avec l'ordre d'arguments « liste, puis arbre », on compare l'arbre à la tête de liste et on poursuit sur la queue si nécessaire.
 
 ```ocaml
-let appartient liste a = List.exists (egaux a) liste
+let rec appartient liste a =
+  match liste with
+  | [] -> false
+  | b :: reste -> egaux a b || appartient reste a
 ```
 
-Sur une liste vide `List.exists` renvoie `false`, comme le demande l'appartenance.
+La liste vide donne `false` et le premier succès arrête la recherche.
 
 ### Q45
 > [!INDICATION]
@@ -804,14 +818,16 @@ Sur une liste vide `List.exists` renvoie `false`, comme le demande l'appartenanc
 Dans la partie réellement arborescente située du côté opposé à la feuille $n$, toute branche interne va d'un parent à un enfant interne. Supposons l'enfant composé de $a,b$ et appelons $r$ son frère. Du point de vue du parent, on voit le groupe $(a,b)$ à côté de $r$. Gardons fixe le côté extérieur. Les deux nouvelles configurations ont pour groupe $(a,r)$ à côté de $b$, ou $(b,r)$ à côté de $a$. Il n'est donc pas nécessaire de transporter explicitement le quatrième sous-arbre dans la récursion.
 
 ```ocaml
-let rec maximum = function
+let rec maximum t =
+  match t with
   | Feuille i -> i
   | Noeud (_,d) -> maximum d
 
 let joint a b =
   if maximum a < maximum b then Noeud (a,b) else Noeud (b,a)
 
-let rec changements = function
+let rec changements t =
+  match t with
   | Feuille _ -> []
   | Noeud (l,r) ->
       let tourne enfant frere =
@@ -821,13 +837,14 @@ let rec changements = function
             [joint a (joint b frere); joint b (joint a frere)]
       in
       let ici = tourne l r @ tourne r l in
-      let gauche = List.map (fun l' -> joint l' r) (changements l) in
-      let droite = List.map (fun r' -> joint l r') (changements r) in
+      let gauche = applique (fun l' -> joint l' r) (changements l) in
+      let droite = applique (fun r' -> joint l r') (changements r) in
       ici @ gauche @ droite
 
-let voisinsNNI = function
+let voisinsNNI t =
+  match t with
   | Feuille _ -> []
-  | Noeud (u,f) -> List.map (fun v -> joint v f) (changements u)
+  | Noeud (u,f) -> applique (fun v -> joint v f) (changements u)
 ```
 
 `maximum` peut toujours suivre le fils droit puisque les arguments sont canoniques ; `joint` préserve cette propriété. Dans `changements`, `ici` traite les branches vers les enfants internes, et les deux autres listes traitent exactement les branches plus profondes. Les cas sont exhaustifs et disjoints par position de la branche, et Q35 garantit que les arbres produits sont distincts.
@@ -844,10 +861,13 @@ let voisinsNNI = function
 La feuille $n$ doit être le fils droit de la racine fictive. Pour obtenir l'ordre croissant sur l'axe, on peut emboîter successivement une feuille nouvelle et toute l'expression déjà construite.
 
 ```ocaml
-let rec chenille n =
-  if n < 1 then invalid_arg "chenille"
-  else if n = 1 then Feuille 1
-  else Noeud (chenille (n-1), Feuille n)
+let chenille n =
+  let rec construit k =
+    if k = 1 then Feuille 1
+    else Noeud (construit (k-1), Feuille k)
+  in
+  if n < 2 then failwith "Il faut au moins deux feuilles"
+  else construit n
 ```
 
 Tous les nœuds construits sont disposés en chaîne dans l'expression, et le dernier est supprimé comme racine fictive lors du passage à l'arbre non raciné. L'axe porte donc bien les feuilles dans l'ordre annoncé, à l'ordre indifférent dans les cerises près.
@@ -885,7 +905,7 @@ let relie g a b =
   in
   if egaux a b then g
   else
-    List.map (fun (s,l) ->
+    applique (fun (s,l) ->
       if egaux s a then (s, ajoute b l)
       else if egaux s b then (s, ajoute a l)
       else (s,l)) g
@@ -907,18 +927,21 @@ La chenille fournit un sommet de départ. Le graphe en construction joue en mêm
 ```ocaml
 let grapheNNI n =
   let s = chenille n in
-  let rec explore g = function
+  let rec traite a g pile voisins =
+    match voisins with
+    | [] -> (g, pile)
+    | b :: reste ->
+        if present b g then
+          traite a (relie g a b) pile reste
+        else
+          let g' = insere b g in
+          traite a (relie g' a b) (b :: pile) reste
+  in
+  let rec explore g pile =
+    match pile with
     | [] -> g
     | a :: reste ->
-        let traite (h,pile) b =
-          if present b h then (relie h a b, pile)
-          else
-            let h' = insere b h in
-            (relie h' a b, b :: pile)
-        in
-        let g',pile' =
-          List.fold_left traite (g,reste) (voisinsNNI a)
-        in
+        let g', pile' = traite a g reste (voisinsNNI a) in
         explore g' pile'
   in
   explore (insere s []) [s]
@@ -974,7 +997,7 @@ On obtient mieux qu'une arête : **une liaison de référence pour chaque étiqu
 
 **Parcours à l'intérieur d'une clique.** On sait par quel sommet y entrer et par quel sommet en sortir : ils sont distincts par le choix des couleurs. Entre ces deux sommets, plaçons tous les autres sommets de la clique dans un ordre quelconque. Deux sommets successifs sont reliés par Q50 : c'est un chemin hamiltonien local aux extrémités prescrites. On enchaîne ces chemins le long du cycle puis on emprunte la liaison de retour. Aucune répétition n'est possible hors du retour au départ, car les cliques partitionnent l'espace.
 
-Cela prouve **l'existence d'un circuit hamiltonien pour tout $n\geq 4$**. Pour $n=2,3$, il y a un unique arbre : la conclusion dépend seulement de la convention qui autorise, ou non, le circuit de longueur zéro sur un sommet.
+Cela prouve l'existence d'un circuit hamiltonien pour tout $n\geq 4$. Pour $n=2,3$, il y a un unique arbre d'après Q33. La suite formée de ce seul sommet est un chemin fermé et le visite une fois. C'est un circuit hamiltonien selon la définition du sujet. **La conclusion vaut donc pour tout $n\geq 2$.**
 
 > [!PIEGE]
 > Une arête quelconque entre chaque paire de cliques consécutives ne suffit pas à la preuve : elle pourrait imposer de sortir d'une clique par le sommet même où l'on vient d'entrer. Les liaisons indexées par les feuilles lèvent précisément cet obstacle.
