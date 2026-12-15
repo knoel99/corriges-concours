@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D - Energie et environnement - Nouvelle Calédonie 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Énergies et environnement — Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -70,7 +72,7 @@ La flèche part de l’usine de méthanisation et précise que le camion est ali
 
 ### Q1.3
 > [!INDICATION]
-> Repérer le zéro sur l’axe vertical du DT3. Pour chaque collecte, distinguer la barre de transport de celle de production.
+> Repérer le zéro et les phases de transport et de production sur le DT3. Qu’indique l’absence de barre pour une phase donnée ?
 
 > [!INDICATION]
 > Pour remplir la dernière colonne du DR1, conserver le signe de chaque contribution. La valeur déjà fournie pour la production permet de contrôler l’échelle.
@@ -114,7 +116,7 @@ r=\frac{1\,950\,000-400\,000}{1\,950\,000}
 $$
 
 $$
-\boxed{r\simeq 79{,}5\,\%}
+\boxed{r\simeq 80\,\%}
 $$
 
 La production de biocarburant compense ensuite toute la consommation du transport multiflux. L’écart entre les bilans sur le cycle de vie vaut, en jours équivalents,
@@ -127,7 +129,7 @@ $$
 \Delta C\simeq 1\,950\,000-(-850\,000)
 $$
 
-**Le multiflux économise environ 2 800 000 jours équivalents sur 50 ans** par rapport à la collecte classique. Sur le périmètre étudié, le bilan énergétique est positif pour le multiflux. C’est précisément ce gain qui se traduit par une consommation nette négative dans le DR1.
+**Le multiflux économise environ 2 800 000 jours équivalents sur 50 ans** par rapport à la collecte classique. Le crédit net propre au multiflux, calculé en Q1.3 sur l’indicateur d’énergie non renouvelable, est d’environ 850 000 jours équivalents.
 
 ## Partie 2 — L’exigence de cadence du centre de tri multiflux est-elle vérifiée ?
 
@@ -664,7 +666,7 @@ $$
 \boxed{r\simeq22{,}3\,\%}
 $$
 
-**La cogénération utilise environ 22 % de combustible en moins à service égal.** Elle tire parti de la chaleur dégagée lors de la production électrique. Le biogaz ainsi économisé peut remplacer de l’énergie fossile dans d’autres usages.
+**La cogénération réduit d’environ 22 % l’énergie consommée sous forme de combustible à service égal.** Elle tire parti de la chaleur dégagée lors de la production électrique. Elle peut ainsi réduire le recours aux énergies fossiles selon les sources remplacées.
 
 > [!METHODE]
 > Contrôler le bilan par les pertes. Les filières séparées perdent environ 780 kW sur les 2 213 kW reçus. En retranchant les 286 kW perdus en cogénération, on retrouve les 494 kW économisés.
@@ -823,7 +825,7 @@ En hiver, si la température tombe sous 27 °C, l’écart dépasse un degré da
 | Boucle du DRS5 | Perturbation | Inscription au comparateur | Effet recherché |
 |---|---|---|---|
 | Hiver | Déperditions thermiques | $\boxed{\varepsilon>+1\,^\circ\mathrm{C}}$ | Déclencher le chauffage |
-| Été | Apports thermiques | $\boxed{\varepsilon<-1\,^\circ\mathrm{C}}$ | Arrêter le chauffage et favoriser le refroidissement |
+| Été | Apports thermiques | $\boxed{\varepsilon<-1\,^\circ\mathrm{C}}$ | Arrêter le chauffage |
 
 > [!METHODE]
 > À 26 °C, l’écart vaut +2 °C. À 30 °C, il vaut −2 °C. Ces deux essais permettent de contrôler les signes des inégalités avant de les reporter sur le schéma.
