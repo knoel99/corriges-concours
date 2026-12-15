@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du lundi 7 juin 2021 (21-HLPJ1ME2) dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit le sujet 1 ou le sujet 2 et traite les deux parties du sujet choisi sur des copies séparées. Chaque partie vaut 10 points.
@@ -120,7 +122,7 @@ Cette prise de conscience suppose cependant un jugement sur l’événement. La 
 
 * * *
 
-La reconnaissance de cette humanité s’apprend dans des actes qui font place à autrui. Dans *Si c’est un homme*, publié en italien en 1947, Primo Levi raconte dans le chapitre sur le chant d’Ulysse comment, à Auschwitz, il cherche à retrouver des vers de Dante et à les traduire pour Jean, qui l’accompagne chercher la soupe. Les deux hommes disposent du temps d’un trajet pour cet échange. Ce qu’ils éprouvent ensemble tient à l’effort de se comprendre et à l’attention prêtée à une parole. La transmission du récit donne ensuite au lecteur accès à la portée de ce geste sans qu’il ait à subir l’épreuve de la déportation. Dans une situation ordinaire aussi, aider un camarade à prendre la parole dans une langue qu’il apprend, puis entendre ce qu’il a à dire, fait éprouver une égalité jusque dans la différence des expériences et des capacités.
+La reconnaissance de cette humanité s’apprend dans des actes qui font place à autrui. Dans *Si c’est un homme*, publié en italien en 1947, Primo Levi raconte dans le chapitre sur le chant d’Ulysse comment, à Auschwitz, il cherche à retrouver des vers de Dante et à les traduire pour Jean, qu’il accompagne à la corvée de soupe. Les deux hommes disposent du temps d’un trajet pour cet échange. Ce qu’ils éprouvent ensemble tient à l’effort de se comprendre et à l’attention prêtée à une parole. La transmission du récit donne ensuite au lecteur accès à la portée de ce geste sans qu’il ait à subir l’épreuve de la déportation. Dans une situation ordinaire aussi, aider un camarade à prendre la parole dans une langue qu’il apprend, puis entendre ce qu’il a à dire, fait éprouver une égalité jusque dans la différence des expériences et des capacités.
 
 * * *
 

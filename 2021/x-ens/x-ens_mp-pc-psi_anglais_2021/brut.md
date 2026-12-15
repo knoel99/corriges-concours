@@ -4,13 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
-**Problématique** : Under what conditions can artificial intelligence help cut emissions given the energy required to train models and run the infrastructure they rely on?
-
-## Présentation du sujet
-
-L’épreuve d’anglais du 14 avril 2021 dure quatre heures. La partie A demande une synthèse titrée de 600 à 675 mots sur l’empreinte environnementale de l’intelligence artificielle et ses usages dans la transition énergétique, à partir de trois articles et d’un graphique. La partie B demande un texte d’opinion de 500 à 600 mots en réaction à un éditorial du *Guardian* sur le pouvoir des systèmes d’apprentissage automatique et les responsabilités qu’il engage.
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Première partie (A) — Synthèse de documents**
+
+**Problématique** : Under what conditions can artificial intelligence help cut emissions given the energy required to train models and run the infrastructure they rely on?
 
 **Artificial Intelligence and the Cost of Saving Energy**
 
@@ -28,7 +26,7 @@ The emissions associated with this activity depend on how the power is generated
 
 * * *
 
-Mehta also shows what the same ability to detect patterns can do for electricity grids and consumers. DeepMind used weather and turbine data to forecast wind output 36 hours ahead, giving Google a firmer basis for telling the grid what it could supply. The team reported a 20 per cent increase in the value of its wind power. In Britain, Verv uses machine learning to distinguish the electricity drawn by individual appliances, giving households information they can act on. With local storage and flexible demand, similar tools might help grid operators handle surges while relying less on fossil fuel backup. Such applications are relevant to Britain's aim of reaching net zero emissions by 2050. A PwC and Microsoft study cited by Mehta suggests that applying AI in energy, transport, agriculture and water management could cut global greenhouse gas emissions by 1.5 to 4 per cent by 2030. Gains on this scale depend on complementary technologies, including storage. Verv's proposals also depend on giving consumers a reason to share their data.
+Mehta also shows what the same ability to detect patterns can do for electricity grids and consumers. DeepMind used weather and turbine data to forecast wind output 36 hours ahead, giving Google a firmer basis for telling the grid what it could supply. The team reported that Google's wind power rose in value by 20 per cent. In Britain, Verv uses machine learning to distinguish the electricity drawn by individual appliances, giving households information they can act on. With local storage and flexible demand, similar tools might help grid operators handle surges while relying less on fossil fuel backup. Such applications are relevant to Britain's aim of reaching net zero emissions by 2050. A PwC and Microsoft study cited by Mehta suggests that applying AI in energy, transport, agriculture and water management could cut global greenhouse gas emissions by 1.5 to 4 per cent by 2030. Gains on this scale depend on complementary technologies, including storage. Verv's proposals also depend on giving consumers a reason to share their data.
 
 * * *
 
@@ -48,11 +46,11 @@ When a computer wins a chess match, the score settles the matter. When it recomm
 
 * * *
 
-AlphaZero's success is impressive because it can develop strategies through practice in a world whose rules are fixed and whose results are unambiguous. The analogy with a living intelligence stretches that achievement too far. A hospital has to decide which kinds of error it can afford and who bears the cost when a diagnosis is missed. The editorial's example of a program that spots signs of cancer shows how valuable pattern recognition can be. Its warning that a plausible list of clues may give a false impression of how the program reached its decision also deserves attention. I would judge a diagnostic system by how well it performs with the patients the hospital actually serves, including groups for whom the original evidence was sparse. The clinician who reviews a doubtful result needs both the information and the authority to challenge it.
+AlphaZero's success is impressive because it can develop strategies through practice in a world whose rules are fixed and whose results are unambiguous. The analogy with a living intelligence stretches that achievement too far. Even a move its designers could never have predicted serves a goal they set. A hospital has to decide which kinds of error it can afford and who bears the cost when a diagnosis is missed. The editorial's example of a program that spots signs of cancer shows how valuable pattern recognition can be. Its warning that a plausible list of clues may give a false impression of how the program reached its decision also deserves attention. I would judge a diagnostic system by how well it performs with the patients the hospital actually serves, including groups for whom the original evidence was sparse. The clinician who reviews a doubtful result needs both the information and the authority to challenge it.
 
 * * *
 
-Oversight becomes harder to secure once systems are cheap to run. The editorial calls the spread of these tools a form of anarchy, pointing to criminal abuse and to uses of surveillance in China. I share its concern that such surveillance can deter people from voicing criticism in the first place. Yet cheaper access also allows a small hospital or research group to benefit from a system it could never afford to train. Some dangers stem from who can run the technology, and others stem from the purposes for which even a well-funded public authority chooses to use it. For instance, a perfectly accurate recognition system could still make it easier to punish peaceful protesters. An accuracy test would tell us little about whether the system should be used for that purpose.
+Oversight becomes harder to secure once systems are cheap to run. The editorial calls the spread of these tools a form of anarchy, pointing to the risks of criminal and authoritarian abuse. The Chinese report it quotes praises the use of software to steer public opinion online. I worry that such intervention could deter people from voicing criticism in the first place. Yet cheaper access also allows a small hospital or research group to benefit from a system it could never afford to train. Some dangers stem from who can run the technology, and others stem from the purposes for which even a well-funded public authority chooses to use it. For instance, a perfectly accurate recognition system could still make it easier to punish peaceful protesters. An accuracy test would tell us little about whether the system should be used for that purpose.
 
 * * *
 
@@ -62,8 +60,4 @@ For these reasons I would require the organisation deploying a consequential sys
 
 Machine learning will distribute power unevenly through systems that are at once useful and fallible. In a democracy, any institution that delegates part of a consequential decision to a machine should be able to tell the people affected who can put that decision right.
 
-*(542 mots)*
-
-## Bilan
-
-Le dossier fait du refroidissement des centres de données à la fois un poste de consommation et un terrain d’application des économies permises par l’IA. Le texte d’opinion s’appuie sur le cas des décisions médicales pour préciser ce qu’une institution doit pouvoir vérifier avant de se servir d’un modèle et la responsabilité qu’elle exerce une fois le modèle en service.
+*(567 mots)*

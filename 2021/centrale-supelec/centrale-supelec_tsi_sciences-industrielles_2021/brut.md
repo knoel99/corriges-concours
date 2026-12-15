@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve (4 h, calculatrice autorisée) étudie la base mobile TC200 qui transporte un robot visseur dans une carlingue. Les 34 questions relient quatre études : structure à roues mecanum, motorisation brushless et commande en courant, dynamique de translation, puis asservissement de vitesse et précision de positionnement. Il faut distinguer la précision demandée **à un poste de vissage** de l'écart de trajectoire **pendant le déplacement**.
@@ -62,7 +64,9 @@ Les deux équations données sont les projections tangentielles de cette égalit
 ### Q4
 #### Solution
 
-Posons $R_t=r+R$ et $\ell=a+b$. Pour la roue 10, l'équation suivant $\vec x_1$ donne $r\dot\beta_{11}/\sqrt 2=-V_x+b\omega$. En reportant dans l'équation suivant $\vec y_1$, on obtient $R_t\omega_{10}=V_x-V_y-\ell\omega$. La même élimination dans chaque paire d'équations donne, **dans l'ordre de colonnes $(\omega,V_x,V_y)$** :
+Posons $R_t=r+R$ et $\ell=a+b$. Pour la roue 10, l'équation suivant $\vec x_1$ donne $r\dot\beta_{11}/\sqrt 2=-V_x+b\omega$.
+
+En reportant dans l'équation suivant $\vec y_1$, on obtient $R_t\omega_{10}=V_x-V_y-\ell\omega$. La même élimination dans chaque paire d'équations donne la matrice ci-dessous, **dans l'ordre de colonnes $(\omega,V_x,V_y)$**.
 
 $$
 M=\frac{1}{R_t}
@@ -125,7 +129,9 @@ Après « marche », les passages par l'état 1 utilisent successivement les gar
 ### Q7
 #### Solution
 
-Prenons $x$ depuis $A$ vers $D$ et $L=2L_1+L_2$. L'équilibre en moment en $A$ donne $L Y_D+F L_1+F(L_1+L_2)=0$. L'équilibre des forces donne alors $Y_A=Y_D=-F$. **Chaque appui exerce $-500\,\vec y\ \mathrm N$, sans couple.**
+Prenons $x$ depuis $A$ vers $D$. L'appui articulé en $A$ peut transmettre deux composantes de force. L'appui à rouleaux en $D$ n'exerce qu'une réaction verticale. L'équilibre horizontal impose donc $X_A=0$.
+
+Pour $L=2L_1+L_2$, l'équilibre en moment en $A$ donne $L Y_D+F L_1+F(L_1+L_2)=0$. L'équilibre vertical donne alors $Y_A=Y_D=-F$. **Chaque appui exerce $-500\,\vec y\ \mathrm N$, sans couple.**
 
 Le torseur de cohésion est celui de la partie droite sur la partie gauche. Réduit en $G(x)$, il a pour résultante $T_y\vec y$ et pour moment $M_{fz}\vec z$ ; toutes les autres composantes sont nulles. L'équilibre de la partie gauche donne :
 
@@ -189,11 +195,14 @@ $$\boxed{f_{\max}=p\,\frac{N_{\max}}{60}=200\ \mathrm{Hz}}$$
 Pour $\Psi=0$, on prend $\underline I$ pour référence horizontale. Le diagramme de Fresnel se construit ainsi :
 
 ```text
-                         C
-                         ↑  j X I
-                         |
-O ─────────→ A ─────────→ B
-       E           R I
+                              C
+                          ↗   ↑
+                     ↗        │ j X I
+                ↗  V          │
+           ↗                  │
+      ↗                       │
+O ─────────────→ A ─────────→ B
+        E              R I
 ```
 
 Le vecteur tension est $\overrightarrow{OC}$, faisant l'angle $\varphi$ avec le courant. Ses composantes sont $E+RI$ et $XI$, d'où :
@@ -224,16 +233,18 @@ $$\boxed{V=\sqrt{(E+RI)^2+(XI)^2}\simeq12{,}6\ \mathrm V}$$
 ### Q14
 #### Solution
 
-La figure 25 représente le courant **instantané** $i_a$. Sur le palier sinusoïdal après l'accélération, il faut relever la crête $\widehat I_a$ et calculer $I=\widehat I_a/\sqrt 2$. Le calcul de Q13 **prévoit** $I\simeq6{,}67\ \mathrm A$, soit une crête d'environ $9{,}43\ \mathrm A$ ; ce n'est pas une lecture du tracé.
+Sur le palier qui suit l'accélération, avant $t=1\ \mathrm s$, la figure 25 donne une crête du courant sinusoïdal d'environ $9{,}5\ \mathrm A$. On en déduit **$I\simeq 9{,}5/\sqrt 2\simeq6{,}7\ \mathrm A$ efficaces**, en accord avec les $6{,}67\ \mathrm A$ de Q13.
 
-À consigne fixe, une augmentation temporaire du couple résistant expliquerait un creux de vitesse suivi d'une compensation par augmentation du courant moteur ; une décharge produirait l'effet inverse. Le bloc à rechercher pour ce phénomène est **la source de couple de charge appliqué à l'arbre**, avec sa loi de commande temporelle. Les traces de la figure 25 et les blocs de la figure 11 ne sont pas visibles dans l'extraction : la valeur lue, le sens de la variation entre $1$ et $1{,}2\ \mathrm s$ et le bloc effectivement utilisé ne peuvent pas y être vérifiés.
+À $1\ \mathrm s$, le couple résistant augmente brusquement. La vitesse chute vers $2030\ \mathrm{tr\,min^{-1}}$ avant de revenir au palier d'environ $2095\ \mathrm{tr\,min^{-1}}$, tandis que l'asservissement augmente la crête du courant vers $14\ \mathrm A$ pour compenser la surcharge. À $1{,}2\ \mathrm s$, le retrait de la surcharge provoque une pointe de vitesse vers $2155\ \mathrm{tr\,min^{-1}}$, puis la vitesse et le courant retrouvent leur palier initial.
+
+Le bloc **« couple résistant »** de la figure 11 impose cette perturbation à l'entrée mécanique Tm du moteur.
 
 ### Q15
 #### Solution
 
 À $3000\ \mathrm{tr\,min^{-1}}$, l'arbre effectue $50$ tours par seconde. La fréquence sur une voie vaut $512\times50=25{,}6\ \mathrm{kHz}$. Même en comptant les quatre fronts par période :
 
-$$\boxed{f_{\rm événements}=2048\,\frac{N_{\max}}{60}=102{,}4\ \mathrm{kHz}<500\ \mathrm{kHz}}$$
+$$\boxed{f_{\text{événements}}=2048\,\frac{N_{\max}}{60}=102{,}4\ \mathrm{kHz}<500\ \mathrm{kHz}}$$
 
 **Le contrôleur est suffisamment rapide** pour le codeur. Deux contrôleurs à deux voies moteur suffisent pour quatre moteurs ; le courant du point de fonctionnement de Q13 reste également en deçà de la limite indiquée.
 
@@ -256,6 +267,15 @@ Pour $C_f=0$, on remplace $\Omega_m$ par $K_t I_q/(J_{\rm eq}p)$ dans l'équatio
 $$\boxed{T(p)=\frac{\dfrac{J_{\rm eq}}{K_eK_t}\,p}{1+\dfrac{R_{\rm eq}J_{\rm eq}}{K_eK_t}\,p+\dfrac{L_{\rm eq}J_{\rm eq}}{K_eK_t}\,p^2}}$$
 
 Le numérateur comporte **un zéro à l'origine**.
+
+En écrivant le dénominateur sous la forme $1+2\xi(p/\omega_0)+(p/\omega_0)^2$, on identifie la pulsation propre et le coefficient d'amortissement.
+
+$$
+\begin{aligned}
+\omega_0&=\sqrt{\frac{K_eK_t}{L_{\rm eq}J_{\rm eq}}},\\
+\xi&=\frac{R_{\rm eq}}{2L_{\rm eq}\omega_0}.
+\end{aligned}
+$$
 
 ### Q18
 #### Solution
@@ -317,7 +337,9 @@ $$\boxed{T'=\frac{M}{2\sqrt 2}(\dot V_x+\dot V_y)}$$
 ### Q22
 #### Solution
 
-Appliquer le **théorème du moment dynamique** à la roue $i0$ avec son rouleau d'inertie négligeable, en son centre de masse $A_i$, en projection sur **l'axe de roue $\vec x_1$**, dans le référentiel du sol supposé galiléen. Le moment du contact est transporté de $I_i$ en $A_i$ avec $\overrightarrow{A_iI_i}=-R_t\vec z_1$. Sa projection vaut $R_t T_i\sin\alpha_{i1}$ ; la normale ne contribue pas. Ainsi :
+Appliquer le **théorème du moment dynamique** à la roue $i0$ avec son rouleau d'inertie négligeable, en son centre de masse $A_i$, en projection sur **l'axe de roue $\vec x_1$**, dans le référentiel du sol supposé galiléen.
+
+Le moment du contact est transporté de $I_i$ en $A_i$ avec $\overrightarrow{A_iI_i}=-R_t\vec z_1$. Sa projection vaut $R_t T_i\sin\alpha_{i1}$. La normale ne contribue pas.
 
 $$\boxed{\rho_i=(r+R)\sin\alpha_{i1}}$$
 
@@ -386,11 +408,14 @@ Le gain statique fermé est égal à 1. En régime permanent non perturbé, pour
 ### Q29
 #### Solution
 
-Il faut lire la pulsation $\omega_c$ au croisement de la courbe de gain avec $0\ \mathrm{dB}$. Puisque $|H_{\rm BO}(j\omega)|=g/\omega$ :
+Sur la figure 20, la droite de gain coupe le niveau $0\ \mathrm{dB}$ vers $\omega_c\simeq40\ \mathrm{rad\,s^{-1}}$. Le module de la boucle ouverte vaut $g/\omega$, donc $g=\omega_c$ à la coupure. On en déduit le gain choisi.
 
-$$\boxed{K_2=\frac{J_{\rm eq}\omega_c}{K_{\rm cod}K_t}=\frac{\omega_c}{12}\quad\text{en }\mathrm{A\,V^{-1}}}$$
-
-Les **graduations seules** de la figure 20, sans la droite de gain, ne déterminent pas le réglage numérique du constructeur.
+$$
+\begin{aligned}
+K_2&=\frac{J_{\rm eq}\omega_c}{K_{\rm cod}K_t}\\
+&\simeq\boxed{3{,}3\ \mathrm{A\,V^{-1}}}.
+\end{aligned}
+$$
 
 ### Q30
 #### Solution
@@ -399,7 +424,7 @@ Pour une consigne $a/p^2$, l'écart de vitesse a pour transformée $a/[p(p+g)]$.
 
 $$\boxed{\Delta\omega_\infty=\frac{a}{g}=\frac{a}{\omega_c}}$$
 
-À la pente imposée, l'écart vaut $150/K_2$ en $\mathrm{rad\,s^{-1}}$ pour $K_2$ en $\mathrm{A\,V^{-1}}$. Le seuil de $100\ \mathrm{rad\,s^{-1}}$ est donc respecté **si et seulement si $\omega_c\ge18\ \mathrm{rad\,s^{-1}}$, soit $K_2\ge1{,}50\ \mathrm{A\,V^{-1}}$**. La suite du sujet annonce la boucle validée ; la vérification numérique au gain effectivement choisi requiert la lecture manquante de Q29.
+Avec $a=1800\ \mathrm{rad\,s^{-2}}$ et la pulsation relevée en Q29, on obtient $\Delta\omega_\infty\simeq45\ \mathrm{rad\,s^{-1}}$. **Le critère de précision en rampe est satisfait**, car le seuil est de $100\ \mathrm{rad\,s^{-1}}$.
 
 ### IV.B — Validation des performances du suivi de trajectoire
 
@@ -413,16 +438,18 @@ $$\boxed{e(t)=\sqrt{[x_c(t)-x(t)]^2+[y_c(t)-y(t)]^2}}$$
 ### Q32
 #### Solution
 
-L'exigence 1.1.1 impose $e\le0{,}01\ \mathrm m$ **à l'arrivée au poste**, non à tout instant. Pour quatre boucles identiques non perturbées, partant de la bonne pose et du repos, les composantes de translation suivent le même premier ordre : $\tau_v\dot{\vec V}+\vec V=\vec V_c$. En intégrant :
+L'exigence 1.1.1 impose $e\le0{,}01\ \mathrm m$ **à l'arrivée au poste**. La figure 21 situe la fin du déplacement vers $9\ \mathrm s$. La figure 22 donne alors un écart d'environ $0{,}5\ \mathrm{cm}$, qui devient rapidement quasi nul. **L'exigence est satisfaite sans perturbation**, malgré un écart qui atteint environ $2{,}75\ \mathrm{cm}$ en cours de déplacement.
+
+Pour quatre boucles identiques, partant de la bonne pose et du repos, les composantes de translation suivent le même premier ordre $\tau_v\dot{\vec V}+\vec V=\vec V_c$. Son intégration explique la disparition de l'écart à l'arrêt.
 
 $$\vec r_c(t)-\vec r(t)=\tau_v\vec V(t).$$
-
-**Au poste, après stabilisation à l'arrêt, l'erreur tend vers zéro : le modèle non perturbé satisfait l'exigence de positionnement stabilisé.** À un instant d'arrivée imposé avant stabilisation, il faut comparer l'ordonnée de la figure 22 à $1\ \mathrm{cm}$. La trace n'est pas lisible dans l'extrait.
 
 ### Q33
 #### Solution
 
-Avec un correcteur proportionnel, un couple résistant constant à vitesse établie nécessite un écart de vitesse $C_{fi}/(K_{\rm cod}K_2K_t)$. Des perturbations différentes sur les quatre roues peuvent donc produire une erreur de translation et une rotation parasite. Les erreurs de vitesse s'intègrent en erreurs de pose. **La précision de $1\ \mathrm{cm}$ n'est plus garantie** ; pour constater le dépassement sur cette simulation particulière, il faudrait lire $e$ au poste sur la figure 23, dont les courbes sont absentes du texte.
+La figure 23 donne un écart d'environ $3\ \mathrm{cm}$ à l'arrivée vers $9\ \mathrm s$, puis environ $7\ \mathrm{cm}$ à $10\ \mathrm s$. L'angle de lacet atteint encore environ $5^\circ$ à la fin de l'essai. **L'exigence de $1\ \mathrm{cm}$ est donc enfreinte dans cette simulation.**
+
+Avec un correcteur proportionnel, un couple résistant constant à vitesse établie nécessite un écart de vitesse $C_{fi}/(K_{\rm cod}K_2K_t)$. Des perturbations différentes sur les quatre roues peuvent donc produire une erreur de translation et une rotation parasite. Les erreurs de vitesse s'intègrent en erreurs de pose.
 
 **Solution technologique : fermer une boucle sur la pose réelle $(x,y,\theta)$** mesurée par rapport à la carlingue, par exemple avec un lidar recalé sur des repères fixes ou une caméra lisant des repères de poste. L'écart de pose corrige les consignes de déplacement jusqu'au positionnement voulu. Une action intégrale en vitesse peut en complément rejeter la composante constante du couple perturbateur.
 
@@ -431,7 +458,7 @@ Avec un correcteur proportionnel, un couple résistant constant à vitesse étab
 ### Q34
 #### Solution
 
-Les roues mecanum permettent d'aborder un poste par translation dans toute direction, sans manœuvre préalable d'orientation. L'essieu articulé donne un modèle d'appui isostatique, son axe résiste au chargement étudié et les motorisations peuvent être commandées en courant puis en vitesse. **Pour assurer le positionnement malgré des perturbations dissymétriques, il faut aussi maîtriser la pose de la base par rapport au poste.**
+Les roues mecanum permettent d'aborder un poste par translation dans toute direction, sans manœuvre préalable d'orientation. L'essieu articulé donne un modèle d'appui isostatique, son axe résiste au chargement étudié et les motorisations peuvent être commandées en courant puis en vitesse. La simulation valide le positionnement au poste sans perturbation et met en évidence un dépassement de la tolérance avec les charges étudiées. **La boucle de pose proposée en Q33 permet de corriger cet écart par rapport au poste.**
 
 Le centimètre spécifié concerne **le transport du bras vers sa zone de travail**, pas le centrage final de l'outil. Le bras dispose de sa propre commande et d'une caméra qui identifie l'emplacement réel du vissage. Tant que celui-ci est visible et accessible, le bras corrige localement le décalage : il peut viser une vis de diamètre $0{,}4\ \mathrm{cm}$ même si la base n'est positionnée qu'à $1\ \mathrm{cm}$ près.
 

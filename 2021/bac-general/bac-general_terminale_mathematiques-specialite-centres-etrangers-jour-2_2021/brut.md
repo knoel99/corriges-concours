@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les exercices 1, 2 et 3 sont communs à tous les candidats. Le candidat indique sur sa copie lequel des exercices A et B il a choisi. Chaque exercice vaut cinq points. Les deux options sont corrigées ci-dessous.
@@ -24,7 +26,7 @@ Le sujet demande de recopier la réponse exacte à chaque question.
 
 #### Solution
 
-**Réponse b.** $displaystylelim_{n\to+\infty}v_n=3$.
+**Réponse b.** $\displaystyle\lim_{n\to+\infty}v_n=3$.
 
 ### Q3
 
@@ -36,7 +38,7 @@ Le sujet demande de recopier la réponse exacte à chaque question.
 
 #### Solution
 
-**Réponse b.** $displaystyle\lim_{x\to+\infty}f(x)=+\infty$.
+**Réponse b.** $\displaystyle\lim_{x\to+\infty}f(x)=+\infty$.
 
 ### Q5
 
@@ -494,4 +496,4 @@ Sur $[1\,;\,+\infty[$, les facteurs $\mathrm{e}^{-x}$ et $\mathrm{e}^{x}+1$ sont
 
 ## Bilan
 
-Les deux modèles de l’exercice 2 ont pour limite $12\,500$ panneaux. Ils donnent des seuils différents, à 68 ans dans le modèle discret et au-delà de 70 ans dans le modèle continu. Dans l’exercice 3, le parallélogramme est un losange pour $a=\frac23$ et aucun choix de $a$ ne donne un carré. L’option A établit un gain moyen jusqu’à 87 personnes. L’option B conduit à une famille de solutions obtenue en ajoutant une solution de l’équation homogène à une solution particulière.
+Les deux modèles de l’exercice 2 ont pour limite $12\,500$ panneaux. Le seuil de $12\,000$ panneaux est dépassé au bout de 68 ans dans le modèle discret et au-delà de 70 ans dans le modèle continu. Dans l’exercice 3, le parallélogramme est un losange pour $a=\frac23$ et aucun choix de $a$ ne donne un carré. L’option A établit un gain moyen jusqu’à 87 personnes. L’option B conduit à une famille de solutions obtenue en ajoutant une solution de l’équation homogène à une solution particulière.

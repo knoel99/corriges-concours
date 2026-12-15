@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 3 heures, calculatrice autorisée, comporte 30 questions. On programme en Python le rendu d’une scène composée de sphères : géométrie des intersections (I), visibilité et optique (II), stockage en SQL (III), construction de l’image et complexité (IV), réflexions successives et optimisation (V).
@@ -84,7 +86,7 @@ Chaque racine réelle donne un point commun, et réciproquement. Le trinôme a d
 On calcule le discriminant réduit du trinôme de Q7 et on examine ses racines dans l’ordre croissant. La première racine positive ou nulle est aussi la distance cherchée, car $\vec u$ est unitaire.
 
 ```python
-def intersection(r, s):
+def premiere_intersection(r, s, inclure_origine):
     A, u = r
     C, rayon = s
     v = vec(C, A)
@@ -95,12 +97,15 @@ def intersection(r, s):
         return None
     h = math.sqrt(d)
     for t in (-b - h, -b + h):
-        if t >= 0:
+        if t > 0 or (inclure_origine and t == 0):
             return pt(r, t), t
     return None
+
+def intersection(r, s):
+    return premiere_intersection(r, s, True)
 ```
 
-La tangence est admise, ainsi que le contact à $t=0$ lorsque l’origine est sur la sphère.
+La tangence est admise, ainsi que le contact à $t=0$ lorsque l’origine est sur la sphère. L’auxiliaire permet aussi de chercher le premier contact strictement après le départ en Q11 et en Q25.
 
 ## Partie II — Optique
 
@@ -127,7 +132,7 @@ def au_dessus(s, P, src):
 ### Q11
 #### Solution
 
-Après le test de l’horizon, on parcourt le rayon **de la source vers $P$**. Seule une intersection avec une autre sphère située strictement avant $P$ masque la source.
+Après le test de l’horizon, on parcourt le rayon **de la source vers $P$**. La surface d’une autre sphère masque la source si elle rencontre le segment ouvert entre la source et $P$. Le calcul des racines reste valable si la source est à l’intérieur d’une autre sphère. La seule racine positive donne alors le point de sortie.
 
 ```python
 def visible(obj, j, P, src):
@@ -137,7 +142,7 @@ def visible(obj, j, P, src):
     distance = norme(vec(src, P))
     for k, sphere in enumerate(obj):
         if k != j:
-            hit = intersection(r, sphere)
+            hit = premiere_intersection(r, sphere, False)
             if hit is not None and hit[1] < distance:
                 return False
     return True
@@ -189,13 +194,14 @@ WHERE EXTRACT(YEAR FROM sc_creation) = 2021;
 #### Solution
 
 ```sql
-SELECT sc.sc_id, COUNT(lum.so_id) AS nb_sources
-FROM Scene AS sc
-LEFT JOIN Source AS lum ON lum.sc_id = sc.sc_id
-GROUP BY sc.sc_id;
+SELECT sc_id, 0 AS nb_sources FROM Scene
+EXCEPT
+SELECT sc_id, 0 FROM Source
+UNION
+SELECT sc_id, COUNT(*) FROM Source GROUP BY sc_id;
 ```
 
-La jointure externe conserve les scènes sans source ; `COUNT(lum.so_id)` vaut alors zéro.
+La différence conserve les scènes sans source avec un compte nul. L’union ajoute les comptes des scènes présentes dans `Source`.
 
 ### Q16
 #### Solution
@@ -253,7 +259,7 @@ def rayon_écran(omega, i, j):
 ### Q20
 #### Solution
 
-On conserve le point et l’indice associés à la plus petite distance rencontrée. L’auxiliaire permet aussi d’ignorer une sphère ; cette possibilité servira en Q25. En Q20, aucune sphère n’est exclue.
+On conserve le point et l’indice associés à la plus petite distance rencontrée. En Q20, aucune sphère n’est exclue. En Q25, l’auxiliaire écarte la sphère qui vient d’être frappée et cherche uniquement des points à distance strictement positive.
 
 ```python
 def premiere_interception(r, exclu=None):
@@ -262,7 +268,7 @@ def premiere_interception(r, exclu=None):
     for k, sphere in enumerate(Objet):
         if k == exclu:
             continue
-        hit = intersection(r, sphere)
+        hit = premiere_intersection(r, sphere, inclure_origine=(exclu is None))
         if hit is not None and hit[1] < tmin:
             P, tmin = hit
             meilleur = (P, k)
@@ -280,11 +286,11 @@ Si aucune intersection n’existe, `meilleur` reste égal à `None`.
 ```python
 def couleur_diffusion(P, j):
     normale = dir(Objet[j][0], P)
-    total = np.zeros(3)
+    total = noir
     for k, src in enumerate(Source):
         if visible(Objet, j, P, src):
             r = ra(src, P)
-            total += couleur_diffusée(r, ColSrc[k], normale, KdObj[j])
+            total = total + couleur_diffusée(r, ColSrc[k], normale, KdObj[j])
     return total
 ```
 
@@ -337,7 +343,7 @@ Soit **$\Theta(N^2 n_o n_s)$** pour des nombres d’objets et de sources non nul
 ### Q25
 #### Solution
 
-Après un impact, la nouvelle origine est sur la sphère frappée. Il faut exclure cette sphère de la recherche immédiatement suivante : Q8 retrouverait sinon le contact à distance nulle. Le rayon réfléchi est sortant et ne peut recouper cette sphère convexe à distance strictement positive.
+Après un impact, la recherche suivante retient uniquement les intersections à distance strictement positive. Cela écarte aussi le point de départ lorsque plusieurs sphères s’y touchent. On ignore la sphère frappée au rebond précédent. Le rayon réfléchi est sortant et ne peut recouper cette sphère convexe à distance strictement positive.
 
 ```python
 def réflexions(r, rmax):
@@ -359,11 +365,11 @@ Seule la dernière sphère est exclue : on peut revenir sur une sphère après a
 ### Q26
 #### Solution
 
-On remonte la liste des impacts du dernier au premier, en initialisant à **noir** la contribution au-delà du dernier point.
+On remonte la liste des impacts du dernier au premier, en initialisant à **noir** la contribution au-delà du dernier point. À profondeur nulle, on cherche tout de même le premier point pour calculer sa diffusion directe.
 
 ```python
 def couleur_perçue(r, rmax, fond):
-    impacts = réflexions(r, rmax)
+    impacts = réflexions(r, max(1, rmax))
     if not impacts:
         return fond
     couleur = noir
@@ -372,7 +378,7 @@ def couleur_perçue(r, rmax, fond):
     return couleur
 ```
 
-Pour `rmax` strictement positif, une liste vide signifie que le rayon initial manque la scène. Dans le cas limite `rmax == 0`, on adopte la convention « aucun point retenu », de couleur `fond`.
+La liste est vide exactement quand le rayon initial manque la scène.
 
 ### Q27
 #### Solution
@@ -390,11 +396,11 @@ def lancer_complet(omega, fond, rmax):
 ### Q28
 #### Solution
 
-Posons $R=\texttt{rmax}$. Par pixel, il y a au plus $R$ recherches d’impact, de coût $O(1+n_o)$ chacune, puis au plus $R$ diffusions avec tests de visibilité. La borne est donc
+Posons $R=\max(1,\texttt{rmax})$. Par pixel, il y a au plus $R$ recherches d’impact, de coût $O(1+n_o)$ chacune, puis au plus $R$ diffusions, chacune de coût $O(1+n_s(1+n_o))$. La borne est donc
 
 $$\boxed{T_{\max}=O\!\left(N^2\bigl[1+R(1+n_o)(1+n_s)\bigr]\right).}$$
 
-Dans le scénario de pire cas où les trajets atteignent $R$ impacts et où chaque source nécessite le parcours des objets, le coût est **$\Theta(N^2 R n_o n_s)$** pour des paramètres positifs.
+Avec au moins deux objets, si chaque trajet atteint $R$ impacts et si chaque source nécessite le parcours des objets, on atteint **$\Theta(N^2 R n_o(1+n_s))$**. Sans objet, le pire cas coûte $\Theta(N^2)$. Avec un seul objet, il y a au plus un impact par rayon et le pire cas coûte $\Theta(N^2(1+n_s))$.
 
 ### V.B — Une optimisation
 
@@ -425,7 +431,7 @@ def visible_opt(j, k, P):
     r = ra(src, P)
     distance = norme(vec(src, P))
     for i in TableRisque[k][j]:
-        hit = intersection(r, Objet[i])
+        hit = premiere_intersection(r, Objet[i], False)
         if hit is not None and hit[1] < distance:
             return False
     return True

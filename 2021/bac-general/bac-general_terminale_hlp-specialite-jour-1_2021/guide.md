@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du lundi 7 juin 2021 (21-HLPJ1ME2) dure quatre heures. La calculatrice et le dictionnaire sont interdits. Le candidat choisit le sujet 1 ou le sujet 2 et traite les deux parties du sujet choisi sur des copies séparées. Chaque partie vaut 10 points.
@@ -64,10 +66,10 @@ C’est ainsi que le rêve donne accès à « son monde ». L’adjectif « radi
 | Les deux premières phrases | « le rêve tout entier » et la reprise de « même » | Le mot « sujet » change de portée. L’attribution de la première personne à un espace vide est le cas le plus frappant, car une présence humaine pourrait y faire entièrement défaut. |
 | La série qui va du désert aux « filets de la mort » | La suite des participes, dont le sujet demeure « l’existence » | Les images correspondent à des manières d’éprouver une situation. La bête prise au filet fait passer de l’espace et du bruit à un corps dont le souffle s’amenuise. |
 | De « l’aube de son premier éclatement » à « l’aurore de l’éveil » | Les marqueurs « encore », « déjà » et « aussitôt » | Les deux images de l’aube font penser un seuil. Dans le rêve, le monde coïncide encore avec une façon d’exister. À l’éveil, le monde peut apparaître séparément comme un ensemble d’objets. |
-| La dernière phrase | Le lien de conséquence « C’est pourquoi » | La possibilité d’analyser le rêve découle de son rapport à l’existence. L’analyse tâche d’expliciter une signification d’abord vécue. |
+| La dernière phrase | Le lien de conséquence « C’est pourquoi » | Le rapport du rêve à l’existence explique pourquoi son analyse est « décisive ». L’analyse tâche d’expliciter une signification d’abord vécue. |
 
 > [!METHODE]
-> Pour éclairer une formule abstraite, relisez la phrase concrète qui la précède. L’expression « son monde » se comprend à partir des formes passées en revue juste avant elle. Le désert, le vacarme et le filet concernent la manière dont l’existence se déploie dans le rêve. Vous pouvez ensuite expliquer ce que « radicale » ajoute à « expérience ». Le rêve rend sensible la relation au monde à sa racine, avant la distance que permet l’objectivation.
+> Pour éclairer une formule abstraite, relisez la phrase concrète qui la précède. L’expression « son monde » se comprend à partir des formes passées en revue juste avant elle. Le désert, le vacarme et le filet concernent la manière dont l’existence se déploie dans le rêve. Vous pouvez ensuite expliquer pourquoi Foucault qualifie de « radicale » la manière dont le rêveur fait l’expérience de son monde. Le rêve rend sensible la relation au monde à sa racine, avant la distance que permet l’objectivation.
 
 > [!PIEGE]
 > La lecture par symboles isolés risque d’effacer le trajet de l’argument. Si vous avez interprété l’image des filets, revenez à la phrase entière et expliquez pourquoi elle commence par « Le rêve, c’est l’existence ». Faites ensuite apparaître le rôle du réveil avant de tirer la conséquence sur l’analyse du rêve.
@@ -78,7 +80,7 @@ C’est ainsi que le rêve donne accès à « son monde ». L’adjectif « radi
 
 Qu’est-ce que la littérature partage avec le chaos des rêves ?
 
-**Rappel de cours.** Dans un récit, l’ordre des événements et leur durée telle que le texte les fait sentir peuvent diverger. Une chute peut occuper un long passage, tandis qu’une nuit peut tenir en une phrase. En poésie, la régularité des strophes et la place d’une coupure orientent la lecture, y compris lorsque les images semblent impossibles à concilier.
+**Rappel de cours.** La place qu’un récit accorde à un événement peut être sans rapport avec sa durée. Une chute peut occuper un long passage, tandis qu’une nuit peut tenir en une phrase. En poésie, la régularité des strophes et la place d’une coupure orientent la lecture, y compris lorsque les images semblent impossibles à concilier.
 
 > [!INDICATION]
 > Choisissez une règle du monde de la veille qui se dérègle dans les rêves. Demandez-vous où le lecteur d’une œuvre pourrait rencontrer une expérience analogue.
@@ -120,7 +122,7 @@ L’écriture peut enfin régler minutieusement l’apparition et la disparition
 | Charles Baudelaire, « Rêve parisien », *Les Fleurs du mal*, deuxième édition (1861) | À l’éclat du paysage silencieux succèdent la pénombre et le bruit de la pendule. | La division du poème en deux parties permet de situer exactement le passage au réveil et de l’éprouver par un changement de sensations. |
 
 > [!METHODE]
-> Construisez le paragraphe de l’essai autour d’un effet que l’on peut démontrer. Chez Baudelaire, le changement associe deux sens. La clarté intérieure au paysage rendait tout visible et le silence supprimait l’arrière-plan sonore. Dans la chambre, l’obscurité persiste alors que le bruit de la pendule s’impose. L’organisation des sensations suffit à expliquer la violence du réveil avant même de commenter ce que ressent le locuteur.
+> Construisez le paragraphe de l’essai autour d’un effet que l’on peut démontrer. Chez Baudelaire, le changement associe deux sens. La clarté intérieure au paysage rendait tout visible et le silence supprimait l’arrière-plan sonore. Au réveil, la pendule sonne midi tandis que le ciel répand les ténèbres sur le monde. L’organisation des sensations suffit à expliquer la violence du réveil avant même de commenter ce que ressent le locuteur.
 
 > [!PIEGE]
 > Une liste d’œuvres qui racontent des rêves laisse la question entière. Pour chacune, précisez ce que vous appelez *chaos*, par exemple une durée déréglée, une identité instable ou le bouleversement des sensations. Examinez ensuite ce que l’œuvre en fait. Le titre d’une œuvre ou la présence d’un rêveur peut guider votre recherche d’un exemple.
@@ -172,8 +174,8 @@ Cette ressemblance extrême prépare la déclaration « nous restons des hommes 
 | --- | --- | --- |
 | De la vallée noire aux questions sur la caresse | Des propositions brèves animent le dehors. L’image du « pelage » rend presque palpable un paysage qu’on distingue mal dans la nuit. | L’attention à des sensations élémentaires fait éprouver ce que les détenus désirent retrouver. La douceur est recherchée à travers le contact du corps avec le monde. |
 | De « Jamais on n'aura été » à la « maladie extraordinaire » | Le passé composé d’« On a oublié » introduit une rectification. Le complément « par nous » désigne l’origine du regard qui éloigne la mort de la nature. | Le récit explique pourquoi la santé du dehors paraît absolue aux prisonniers. Cette perception révèle leur état et la conscience d’une persécution qui leur est propre. |
-| De « Si ressemblants aux bêtes » à « nous conduire ici » | Les débuts de phrase parallèles associent les détenus aux bêtes et aux plantes. Le lexique du luxe s’applique à ce qui paraissait le plus commun. | Le rapprochement porte sur des besoins et des conditions de vie. La comparaison met en relief la singularité d’une violence organisée par des êtres humains contre d’autres. |
-| De « nous restons des hommes » aux deux dernières phrases | L’affirmation au présent précède les conséquences en « d'abord » et « Ensuite ». La double reprise de « C'est parce que » rattache l’avenir des SS à leur attaque contre l’unité humaine. | Les déportés éprouvent la permanence de leur appartenance à l’espèce humaine. La diversité des couleurs, des coutumes et des classes relève de l’histoire. Elle peut cacher ce que chacun partage, y compris avec ses persécuteurs. |
+| De « Si ressemblants aux bêtes » à « nous conduire ici » | Le parallélisme entre « Si ressemblants » et « si semblables » associe les détenus aux bêtes et aux plantes dans une même phrase. Le lexique du luxe s’applique à ce qui paraissait le plus commun. | Le rapprochement porte sur des besoins et des conditions de vie. La comparaison met en relief la singularité d’une violence organisée par des êtres humains contre d’autres. |
+| De « nous restons des hommes » aux deux dernières phrases | L’affirmation au présent précède les conséquences en « d'abord » et « Ensuite ». La double reprise de « C'est parce que » rattache l’avenir des SS à leur attaque contre l’unité humaine. | Les déportés éprouvent la permanence de leur appartenance à l’espèce humaine. Les différences de couleur, de coutumes et de classe peuvent masquer ce que les déportés ont en commun avec leurs persécuteurs. |
 
 > [!METHODE]
 > Relevez les sujets grammaticaux des verbes. Au début, les chiens, les arbres, les insectes et les feuilles occupent tour à tour la première place. Puis « on » porte les questions sur la caresse et « nous » rassemble les détenus autour d’une perception et d’un jugement. Cette progression donne une façon de passer de la description à la réflexion dans votre copie.
@@ -214,7 +216,7 @@ Cette prise de conscience suppose cependant un jugement sur l’événement. La 
 
 * * *
 
-La reconnaissance de cette humanité s’apprend dans des actes qui font place à autrui. Dans *Si c’est un homme*, publié en italien en 1947, Primo Levi raconte dans le chapitre sur le chant d’Ulysse comment, à Auschwitz, il cherche à retrouver des vers de Dante et à les traduire pour Jean, qui l’accompagne chercher la soupe. Les deux hommes disposent du temps d’un trajet pour cet échange. Ce qu’ils éprouvent ensemble tient à l’effort de se comprendre et à l’attention prêtée à une parole. La transmission du récit donne ensuite au lecteur accès à la portée de ce geste sans qu’il ait à subir l’épreuve de la déportation. Dans une situation ordinaire aussi, aider un camarade à prendre la parole dans une langue qu’il apprend, puis entendre ce qu’il a à dire, fait éprouver une égalité jusque dans la différence des expériences et des capacités.
+La reconnaissance de cette humanité s’apprend dans des actes qui font place à autrui. Dans *Si c’est un homme*, publié en italien en 1947, Primo Levi raconte dans le chapitre sur le chant d’Ulysse comment, à Auschwitz, il cherche à retrouver des vers de Dante et à les traduire pour Jean, qu’il accompagne à la corvée de soupe. Les deux hommes disposent du temps d’un trajet pour cet échange. Ce qu’ils éprouvent ensemble tient à l’effort de se comprendre et à l’attention prêtée à une parole. La transmission du récit donne ensuite au lecteur accès à la portée de ce geste sans qu’il ait à subir l’épreuve de la déportation. Dans une situation ordinaire aussi, aider un camarade à prendre la parole dans une langue qu’il apprend, puis entendre ce qu’il a à dire, fait éprouver une égalité jusque dans la différence des expériences et des capacités.
 
 * * *
 
@@ -233,7 +235,7 @@ La reconnaissance de cette humanité s’apprend dans des actes qui font place �
 > Testez la portée de votre exemple en distinguant deux énoncés. La déclaration de 1948 répond à une histoire de violences. L’égalité qu’elle proclame s’applique à tous, quelle que soit leur expérience personnelle de la guerre. Le premier énoncé porte sur les circonstances d’une prise de conscience politique. Le second porte sur le principe qui lui donne sa portée.
 
 > [!PIEGE]
-> Le fait que les victimes et les bourreaux appartiennent à la même humanité laisse entière la question de leur responsabilité. L’égalité en dignité se distingue du jugement porté sur les actes et suppose qu’on puisse les imputer à leurs auteurs. Dans votre conclusion, revenez à la nécessité posée par le mot « besoin ». Une épreuve peut révéler une unité déjà présente et des gestes ordinaires peuvent aussi la faire éprouver.
+> Le fait que les victimes et les bourreaux appartiennent à la même humanité laisse entière la question de leur responsabilité. Reconnaître l’égale dignité des personnes n’empêche pas de tenir les persécuteurs pour responsables de leurs actes. Dans votre conclusion, revenez à la nécessité posée par le mot « besoin ». Une épreuve peut révéler une unité déjà présente et des gestes ordinaires peuvent aussi la faire éprouver.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment mesurer une énergie microscopique avec un microscope et une horloge ? Perrin compte d'abord des grains à différentes hauteurs, puis il suit les déplacements de grains individuels. La première expérience donne une **longueur**, la seconde une **longueur au carré par unité de temps**. L'enjeu du problème est de relier chacune à $k_BT_0$, par deux raisonnements différents.
@@ -16,8 +18,6 @@ Comment mesurer une énergie microscopique avec un microscope et une horloge ? P
 | IV | Q21–Q24 | Conjugaison, construction de rayons et puissance du microscope réglé pour l'œil au repos. |
 
 **Organisation possible des 3 h, sans calculatrice :** 30 min pour I, 50 min pour II, 50 min pour III et 35 min pour IV, ce qui laisse 15 min pour la lecture initiale et les vérifications. Les bilans de forces et les Q16–Q17 sont abordables indépendamment des mesures graphiques. Le passage le plus délicat est la moyenne en Q18 : préciser *quel produit* a une moyenne nulle évite de faire disparaître l'agitation que le modèle cherche à expliquer.
-
-Les points des figures 1 et 2 manquent dans l'extrait. On donne la procédure de lecture que l'on appliquerait à l'original et des contrôles théoriques d'ordre de grandeur, sans présenter ces derniers comme des mesures.
 
 ## Partie I — Équilibre vertical d'un gaz à la température ambiante
 
@@ -35,7 +35,7 @@ $$V_m=\frac{RT_0}{P_0}\simeq2\times10^{-2}\,\mathrm{m^3\,mol^{-1}}$$
 
 Une centaine de picomètres correspond à $R_m\simeq10^{-10}\,\mathrm m$. Il y a $N_A$ sphères par mole ; leur volume cumulé est donc de l'ordre de $3\times10^{-6}\,\mathrm{m^3}$ pour une mole. Pour $n$ moles, les deux volumes sont multipliés par $n$ : la fraction cherchée ne dépend pas de la taille du récipient.
 
-$$\boxed{\frac{V_{\rm sphères}}{V}=\frac{4\pi N_A R_m^3 P_0}{3RT_0}\simeq10^{-4}}$$
+$$\boxed{\frac{V_{\text{sphères}}}{V}=\frac{4\pi N_A R_m^3 P_0}{3RT_0}\simeq10^{-4}}$$
 
 > [!METHODE]
 > Dans un calcul d'ordre de grandeur comportant un cube, convertir d'abord le rayon en mètres. Garder les valeurs non arrondies dans le quotient et n'arrondir que le résultat.
@@ -106,9 +106,9 @@ Avec une masse molaire de $30\times10^{-3}\,\mathrm{kg\,mol^{-1}}$, la hauteur c
 
 $$\frac{P_0-P(h)}{h}\simeq\frac{P_0}{H}\simeq10\,\mathrm{Pa\,m^{-1}}$$
 
-Une différence de quelques dizaines de pascals, sur un fond de $10^5\,\mathrm{Pa}$, est en général trop petite pour un manomètre ordinaire gradué pour des mesures de l'ordre du bar. Ce n'est pas une impossibilité de principe : un manomètre différentiel adéquat la détecterait.
+Sur $3\,\mathrm m$, la variation est d'environ $40\,\mathrm{Pa}$. Un manomètre de résolution $1\,\mathrm{mbar}$, soit $100\,\mathrm{Pa}$, ne peut pas détecter cet écart. Un capteur différentiel plus sensible pourrait le mesurer.
 
-Pour de l'eau liquide, assimilée à un fluide de masse volumique constante, on obtient $\mu_e g\simeq10^4\,\mathrm{Pa\,m^{-1}}$. Sur la même hauteur, la différence est environ mille fois plus grande et devient **facilement mesurable**.
+Pour de l'eau liquide, assimilée à un fluide de masse volumique constante, on obtient $\mu_e g\simeq10^4\,\mathrm{Pa\,m^{-1}}$. Sur la même hauteur, l'écart est d'environ $3\times10^4\,\mathrm{Pa}$, **facilement mesurable** avec la même résolution.
 
 ### Q6
 > [!INDICATION]
@@ -243,10 +243,10 @@ Le produit $S H_b$ est un volume. La formule revient à dire qu'une colonne unif
 
 ### Q13
 > [!INDICATION]
-> Les tranches ont le même volume observé. Chercher une combinaison de deux comptages qui élimine ce volume, ainsi que la concentration inconnue au fond.
+> Les tranches ont le même volume observé. Relier l'ordonnée de la figure 1 au profil trouvé en Q10.
 
 > [!INDICATION]
-> Pour tester la borne infinie, revenir au terme précisément négligé en Q12. Si les comptages sont absents, distinguer le test fait avec la valeur théorique de celui qui utiliserait la valeur mesurée.
+> Pour tester la borne infinie, évaluer avec la hauteur mesurée le terme négligé en Q12.
 
 #### Solution
 
@@ -254,17 +254,11 @@ Soit $S_{\rm obs}$ l'aire observée dans chaque tranche, égale à $S$ si la sec
 
 $$n(z)=S_{\rm obs}c_0H_b(1-e^{-e/H_b})e^{-z/H_b}$$
 
-Le facteur dépendant de l'épaisseur est le même pour toutes les tranches. On peut donc ajuster une droite à $\ln[n(z)/n(0)]$ en fonction de $z$ : sa pente est $-1/H_b$. Avec deux points seulement :
+Le facteur qui dépend de l'épaisseur est le même pour toutes les tranches. Le logarithme $\ln n(z)$ est donc affine en $z$, de pente $-1/H_b$. La figure 1 donne l'ajustement $\ln n(z)=-(24/1000)z+4{,}7$, avec $z$ exprimé en micromètres. On identifie la pente :
 
-$$\boxed{H_b^{\rm mes}=\frac{z_2-z_1}{\ln[n(z_1)/n(z_2)]}}$$
+$$\boxed{H_b^{\mathrm{mes}}=\frac{1000}{24}\,\mu\mathrm m\simeq4\times10^{-5}\,\mathrm m}$$
 
-Le logarithme au dénominateur doit être **positif** si $z_2>z_1$. La figure 1 de l'extrait ne permet pas cette lecture numérique.
-
-On peut toutefois évaluer la pertinence de la hauteur du récipient **d'après les constantes fournies** :
-
-$$H_b^{\rm th}=\frac{k_BT_0}{(\mu_b-\mu_e)V_b g}\simeq6\times10^{-5}\,\mathrm m$$
-
-Cent micromètres ne représentent même pas deux de ces hauteurs caractéristiques. Le terme négligé en Q12 vaut alors environ $0{,}2$ : dans le profil prolongé à l'infini, environ un cinquième des grains serait au-dessus de $h_1$. **La troncature importe pour le calcul de $c_0$.** En revanche, le rapport des comptages de deux tranches intérieures reste exponentiel : la mesure par la pente ne requiert pas que la colonne soit infinie.
+Avec cette hauteur mesurée, $h_1/H_b=2{,}4$. Dans le profil prolongé à l'infini, la fraction des grains au-dessus de $h_1$ serait donc $e^{-2{,}4}\simeq0{,}09$. **La borne infinie convient pour estimer la normalisation à environ 10 % près.** Le rapport des comptages de deux tranches intérieures permet de mesurer la pente même pour un récipient de hauteur finie.
 
 ### Q14
 > [!INDICATION]
@@ -274,9 +268,11 @@ Cent micromètres ne représentent même pas deux de ces hauteurs caractéristiq
 
 La valeur à utiliser est la hauteur déduite **des comptages**. En kelvins, la température de l'expérience est $T_0=293\,\mathrm K$. L'estimateur est :
 
-$$\boxed{k_B^{\rm séd}=\frac{(\mu_b-\mu_e)V_b g H_b^{\rm mes}}{T_0}}$$
+$$k_B^{\text{séd}}=\frac{(\mu_b-\mu_e)V_b g H_b^{\mathrm{mes}}}{T_0}$$
 
-Pour exploiter directement une lecture en micromètres, chaque micromètre de hauteur mesurée apporte environ $2\times10^{-25}\,\mathrm{J\,K^{-1}}$ à cette expression. Sans les comptages, on ne peut pas annoncer la valeur trouvée par Perrin.
+Avec $m^\ast=(\mu_b-\mu_e)V_b=6{,}8\times10^{-18}\,\mathrm{kg}$ avant arrondi, on utilise directement $H_b^{\mathrm{mes}}=(1000/24)\,\mu\mathrm m$ :
+
+$$\boxed{k_B^{\text{séd}}\simeq9\times10^{-24}\,\mathrm{J\,K^{-1}}}$$
 
 Plusieurs erreurs ont des effets distincts :
 
@@ -285,7 +281,7 @@ Plusieurs erreurs ont des effets distincts :
 - **Milieu :** les masses volumiques sont proches, si bien que leur différence est relativement difficile à connaître. Une température non uniforme peut aussi créer des courants et fausser le profil d'équilibre.
 
 > [!PIEGE]
-> Réinjecter $H_b^{\rm th}$ de Q13 redonnerait le $k_B$ fourni par construction. Ce calcul ne constituerait pas une mesure de la constante.
+> Garder la pente de la figure 1 jusqu'au calcul final. Une hauteur calculée avec le $k_B$ donné dans l'énoncé redonnerait cette même constante par construction.
 
 ## Partie III — Le modèle de Langevin
 
@@ -386,23 +382,23 @@ Deux vérifications sont utiles. D'abord, $D_x$ a bien l'unité d'une aire par u
 > Identifier l'ordonnée de la figure : un carré de déplacement, et non une distance. Quelle grandeur faut-il extraire de plusieurs relevés ?
 
 > [!INDICATION]
-> Comparer les deux estimations de $k_B$ par un rapport sans dimension. Cela permet de formuler le test même sans les valeurs graphiques.
+> Former un rapport entre les deux estimations de $k_B$ avant de les arrondir.
 
 #### Solution
 
-Sur le graphique de $\langle x^2\rangle$ en fonction de $t$, on ajusterait une droite aux points expérimentaux. Avec deux points éloignés sur cette droite, sa pente est :
+Sur la figure 2, la droite ajustée passe près de l'origine et atteint environ $190\,\mu\mathrm{m}^2$ à $120\,\mathrm s$. La pente mesure $D_x$, soit deux fois le coefficient $D$ de la loi de Fick. La conversion $1\,\mu\mathrm{m}^2=10^{-12}\,\mathrm{m}^2$ donne :
 
-$$p=\frac{\langle x^2\rangle(t_2)-\langle x^2\rangle(t_1)}{t_2-t_1}$$
+$$D_x\simeq\frac{190}{120}\times10^{-12}\,\mathrm{m^2\,s^{-1}}$$
 
-Il faut exprimer le temps en secondes et l'ordonnée en mètres carrés ; en particulier, $1\,\mu\mathrm{m}^2=10^{-12}\,\mathrm{m^2}$. La pente mesure $D_x$, non $D$. L'estimation à $T_0=293\,\mathrm K$ devient :
+Avec la relation de la Q19 et $T_0=293\,\mathrm K$, l'estimation devient :
 
-$$\boxed{k_B^{\rm diff}=\frac{\alpha p}{2T_0}}$$
+$$\boxed{k_B^{\mathrm{diff}}=\frac{\alpha D_x}{2T_0}\simeq1\times10^{-23}\,\mathrm{J\,K^{-1}}}$$
 
-Le contrôle d'ordre de grandeur à partir du $k_B$ *donné* est une pente voisine de $2\,\mu\mathrm{m^2\,s^{-1}}$, où l'aire est exprimée en micromètres carrés. Pour comparer les **mesures**, on formerait plutôt :
+Pour comparer les mesures, on reprend les résultats avant l'arrondi final. La température se simplifie dans leur rapport :
 
-$$\frac{k_B^{\rm diff}}{k_B^{\rm séd}}=\frac{p}{2v_\ell H_b^{\rm mes}}$$
+$$\frac{k_B^{\mathrm{diff}}}{k_B^{\text{séd}}}=\frac{D_x}{2v_\ell H_b^{\mathrm{mes}}}\simeq1{,}3$$
 
-Un rapport compatible avec 1 dans les incertitudes montrerait qu'une mesure dynamique d'étalement et une mesure statique de population donnent la même échelle d'énergie thermique. Les figures 1 et 2 n'étant pas chiffrables ici, on ne peut ni donner la valeur expérimentale de diffusion de Perrin, ni affirmer un degré précis d'accord.
+La diffusion donne une valeur environ $30\,\%$ plus élevée. Une mesure dynamique d'étalement et une mesure statique de population donnent ainsi le même ordre de grandeur pour la constante de Boltzmann. Pour conclure sur la compatibilité des valeurs, il faudrait connaître les incertitudes des deux mesures.
 
 ## Partie IV — Observations optiques
 
@@ -428,27 +424,34 @@ Les rayons paraxiaux passent **près de l'axe** et font avec lui de **petits ang
 
 #### Solution
 
-Le pied $A_1$ de l'image intermédiaire doit coïncider avec $F_2$. Le point $B_1$ est donc hors de l'axe, dans le **plan** focal objet de l'oculaire. Voici la construction pour une flèche initiale dirigée vers le haut, les distances étant volontairement hors d'échelle :
+Le pied $A_1$ de l'image intermédiaire doit coïncider avec $F_2$. Le point $B_1$ est donc hors de l'axe, dans le **plan** focal objet de l'oculaire. Le schéma, hors échelle, montre deux rayons du faisceau issu de $B$. Le signe `>` indique le sens de propagation de gauche à droite.
 
 ```text
-             L₁                                  L₂
- B           │                                   │
- ↑╲  ╲       │                                   │
- │  ╲    ╲   │                                   │             ↗     ↗
-─A───F₁──────O₁──────F′₁─────────────F₂──────────O₂──────────F′₂──────→
-      ╲      │   ╲                   │           │         ╱     ╱
-        ╲    │       ╲               │           │       ╱     ╱
-         ╲   │           ╲           │           │     ╱     ╱
-          ╲  │               ╲       │           │   ╱     ╱
-            ╲│                   ╲   ↓           │ ╱     ╱
-             I────────────→──────────B₁──────────J     ╱
-                                         ╲       │   ╱
-                                             ╲   │ ╱
-                                                 K
+             L1                      L2
+B *           |                       |
+  |\-         |                       |
+  | \\-       |                       |
+  |  \ \>     |                       |                 >
+  |   \  \-   |                       |               /-
+  |    \   \- |   F'1   A1=F2         |             /-
+--+-----+----\+-----+-----+-----------+-----------+---------->
+ A    F1 \ O1 |\-         :         O2|         /- F'2
+          \   |  \-       :           |       /-
+           >  |    \-     :           |     /-          >
+            \ |      >-   :           |   /-          /-
+             \|        \- :           | /-          /-
+              *-----------*----->-----*-          /-
+            I |         B1 \-       J |         /-
+              |              \-       |       /-
+              |                \-     |     /-
+              |                  >-   |   /-
+              |                    \- | /-
+              |                      \*-
+              |                     K |
 ```
 
 - **À travers $L_1$ :** le rayon issu de $B$ passant par $F_1$ est réfracté en $I$ parallèlement à l'axe. Le rayon $BO_1$ n'est pas dévié. Leur intersection donne $B_1$, image réelle sous l'axe.
-- **À travers $L_2$ :** le rayon horizontal atteint l'oculaire en $J$ et en ressort en passant par $F'_2$. Le rayon de $BO_1$ passe par $B_1$, arrive en $K$ et ressort parallèlement à $JF'_2$.
+- **À travers $L_2$ :** le rayon horizontal atteint l'oculaire en $J$ et en ressort en passant par $F'_2$. L'autre atteint l'oculaire en $K$ et ressort parallèlement au premier.
 - **Vérification :** le rayon auxiliaire $B_1O_2$ ne serait pas dévié par l'oculaire. Sa pente est celle qu'il faut retrouver pour les deux rayons sortants.
 
 > [!PIEGE]

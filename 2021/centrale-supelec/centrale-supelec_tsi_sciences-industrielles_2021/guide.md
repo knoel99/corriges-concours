@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La TC200 ne visse pas elle-même : elle transporte et positionne le robot qui visse. Cette répartition des fonctions donne le fil directeur des 34 questions. Comment passer d'une trajectoire exprimée dans la carlingue à quatre consignes moteur ? Et que reste-t-il de la précision prévue lorsque les quatre roues ne rencontrent pas la même résistance ?
@@ -17,7 +19,7 @@ La TC200 ne visse pas elle-même : elle transporte et positionne le robot qui vi
 
 **Gestion des 4 h, calculatrice autorisée.** Une répartition possible est de consacrer 60 min à I, 55 min à II, 50 min à III, 55 min à IV–V et 20 min à la relecture. Les questions de dimensionnement Q8–Q13 et l'étude du premier ordre Q25–Q28 sont abordables indépendamment d'une grande partie des calculs précédents. Les difficultés se concentrent sur le comptage de Q2, les signes de Q4 et le changement d'arbre de Q22–Q24.
 
-Pour travailler sur l'extrait fourni, on peut reconstruire un diagramme avec ses équations ou ses sommets. En revanche, des axes gradués dont la courbe a disparu ne fournissent pas un point de mesure : dans ce cas la lecture à faire et le résultat théorique sont distingués.
+Pour les lectures graphiques, repérer sur le PDF le palier de courant de la figure 25, la coupure à $0\ \mathrm{dB}$ de la figure 20 et l'instant d'arrivée commun aux figures 21 à 23.
 
 ## Partie I — Structure de la base TC200
 
@@ -223,7 +225,11 @@ On change de modèle et de repère : les abscisses sont maintenant celles des se
 
 #### Solution
 
-Choisissons $x=0$ en $A$, $x$ croissant vers $D$, et $L=2L_1+L_2$. Les efforts donnés en $B$ et $C$ sont **$+F\vec y$** dans le repère de la figure. Les réactions verticales des appuis simples satisfont :
+Choisissons $x=0$ en $A$, avec $x$ croissant vers $D$ et $L=2L_1+L_2$.
+
+L'appui articulé en $A$ peut transmettre deux composantes de force. L'appui à rouleaux en $D$ ne transmet qu'un effort vertical. L'équilibre horizontal impose $X_A=0$.
+
+Les efforts donnés en $B$ et $C$ sont **$+F\vec y$**. Les équilibres de la résultante verticale et du moment en $A$ donnent les deux relations suivantes.
 
 $$
 \begin{aligned}
@@ -236,7 +242,9 @@ La deuxième équation donne $Y_D=-F$ et la première $Y_A=-F$. Il n'y a ni char
 
 À une coupure en $G$, on cherche l'action de la partie droite sur la partie gauche. Elle est l'opposée du torseur des autres actions extérieures sur cette partie gauche, **réduit en $G$**.
 
-- Dans $AB$, la seule force extérieure à gauche est $-F\vec y$ en $A$. Son moment en $G$ est $+Fx\vec z$, d'où $T_y=F$ et $M_{fz}=-Fx$.
+- Dans $AB$, la seule force extérieure à gauche est $-F\vec y$ en $A$. Son moment à la coupure vaut $+Fx\vec z$.
+
+  $$\begin{aligned}T_y&=F,\\M_{fz}&=-Fx.\end{aligned}$$
 - Dans $BC$, la charge en $B$ annule la résultante de la réaction en $A$, mais ces forces forment un couple : $T_y=0$ et $M_{fz}=-FL_1$.
 - Dans $CD$, on peut équilibrer directement la partie droite avec la réaction en $D$, en tenant compte de l'action réciproque à la coupure : $T_y=-F$ et $M_{fz}=-F(L-x)$.
 
@@ -317,14 +325,17 @@ Avec huit pôles, $p=4$. À $3000\ \mathrm{tr\,min^{-1}}$, la fréquence mécani
 À $\Psi=0$, la fém et le courant sont en phase. Sur l'axe réel orienté comme $\underline I$, tracer d'abord $\overrightarrow{OA}=\underline E$, puis $\overrightarrow{AB}=R\underline I$. À l'extrémité $B$, porter $\overrightarrow{BC}=jX\underline I$ perpendiculairement, vers les imaginaires positifs :
 
 ```text
-                         C
-                         ↑
-                         |  X I
-O ─────────→ A ─────────→ B
-       E           R I
+                              C
+                          ↗   ↑
+                     ↗        │ j X I
+                ↗  V          │
+           ↗                  │
+      ↗                       │
+O ─────────────→ A ─────────→ B
+        E              R I
 ```
 
-La tension totale $\underline V$ va de $O$ à $C$. Le triangle $OBC$ donne :
+La tension totale $\underline V$ va de $O$ à $C$. L'angle $\varphi$ est l'angle $\widehat{BOC}$ entre le courant et la tension. On lit les relations suivantes dans le triangle.
 
 $$
 \begin{aligned}
@@ -386,15 +397,21 @@ Il s'agit de la tension efficace **d'une phase**, et non de la tension continue 
 
 #### Solution
 
-Sur le palier, on mesurerait par exemple $I_{\rm pp}$, l'écart entre maximum et minimum d'une sinusoïde de courant. Si elle est centrée sur zéro :
+Sur la figure 25, après l'accélération et avant $t=1\ \mathrm s$, le courant de phase oscille entre environ $-9{,}5$ et $+9{,}5\ \mathrm A$. Pour cette sinusoïde centrée sur zéro, on divise l'amplitude crête à crête par $2\sqrt 2$.
 
-$$I_{\rm eff}=\frac{I_{\rm pp}}{2\sqrt 2}.$$
+$$
+\begin{aligned}
+I&=\frac{I_{\rm pp}}{2\sqrt 2}\\
+&\simeq \frac{19}{2\sqrt 2}\ \mathrm A\\
+&\simeq 6{,}7\ \mathrm A.
+\end{aligned}
+$$
 
-La comparaison à effectuer est avec **$6{,}67\ \mathrm A$ efficaces**. En sens inverse, le courant calculé en Q13 correspond à une crête de $\sqrt 2\times6{,}67\simeq9{,}43\ \mathrm A$. Les seules graduations à $-10$, $0$ et $10\ \mathrm A$ ne prouvent pas que la crête mesurée vaut l'une de ces valeurs.
+Cette lecture concorde avec les **$6{,}67\ \mathrm A$ efficaces** calculés en Q13.
 
-Pour le zoom entre $1$ et $1{,}2\ \mathrm s$, le diagnostic mécanique repose sur $J_{\rm eq}\dot\omega_m=C_{\rm em}-C_{\rm résistant}$. À consigne fixe, **si la charge augmente**, la vitesse commence par diminuer ; l'écart de vitesse appelle davantage de courant et donc de couple. Si la charge est retirée, la tendance immédiate est opposée. Pour reproduire une perturbation de charge en simulation, on utilise une **source de couple mécanique** sur l'arbre, pilotée par le signal temporel de charge. La boucle de vitesse explique la correction de l'écart, pas son déclenchement par la charge.
+Le zoom de vitesse montre un creux vers $2030\ \mathrm{tr\,min^{-1}}$ juste après $1\ \mathrm s$, suivi d'un retour vers $2095\ \mathrm{tr\,min^{-1}}$. La crête de courant augmente vers $14\ \mathrm A$ pendant la surcharge. Le bilan $J_{\rm eq}\dot\omega_m=C_{\rm em}-C_{\text{résistant}}$ explique l'ordre des événements. La hausse du couple résistant ralentit d'abord le moteur. Le correcteur augmente ensuite le courant et le couple moteur pour rétablir la vitesse.
 
-Dans cet extrait, ni les courbes ni l'intérieur de la figure 11 ne sont restitués. Cette interprétation fournit le diagnostic à tester sur l'original ; elle ne permet pas d'attester le sens du transitoire, la valeur de courant effectivement lue ou le nom du bloc dessiné.
+À $1{,}2\ \mathrm s$, le retrait de la surcharge laisse brièvement un excès de couple moteur. La vitesse monte vers $2155\ \mathrm{tr\,min^{-1}}$ avant que la vitesse et le courant retrouvent leur palier initial. Le bloc **« couple résistant »** de la figure 11 applique ce créneau de charge à l'entrée mécanique Tm du moteur.
 
 ### Q15
 > [!INDICATION]
@@ -406,7 +423,7 @@ Le codeur est monté sur le moteur. À sa vitesse maximale, il effectue $3000/60
 
 $$f_{\rm evt}=2048\times50=102\,400\ \mathrm{s^{-1}}.$$
 
-Même cette dernière valeur, équivalente à **$102{,}4\ \mathrm{kHz}$**, est inférieure aux $500\ \mathrm{kHz}$ admissibles. La capacité de traitement est suffisante avec un facteur d'environ $4{,}9$. Les deux contrôleurs permettent bien de desservir quatre moteurs. Au point de fonctionnement étudié, même la crête de courant calculée en Q14 est inférieure à $60\ \mathrm A$ ; cela ne constitue pas une validation de tous les couples de pointe possibles.
+Même cette dernière valeur, équivalente à **$102{,}4\ \mathrm{kHz}$**, est inférieure aux $500\ \mathrm{kHz}$ admissibles. La capacité de traitement est suffisante avec un facteur d'environ $4{,}9$. Les deux contrôleurs permettent bien de desservir quatre moteurs. Les crêtes de courant relevées en Q14 restent sous la limite de $60\ \mathrm A$ pendant l'essai simulé.
 
 ### II.B — Étude de la boucle de courant
 
@@ -448,7 +465,16 @@ La fonction de transfert canonique est :
 
 $$\boxed{T(p)=\frac{\dfrac{J_{\rm eq}}{K_eK_t}\,p}{1+\dfrac{R_{\rm eq}J_{\rm eq}}{K_eK_t}\,p+\dfrac{L_{\rm eq}J_{\rm eq}}{K_eK_t}\,p^2}}$$
 
-Dans la forme factorisée adoptée ensuite par le sujet, le coefficient de $p$ au dénominateur correspond à $\tau_e+\tau_m$, et celui de $p^2$ à $\tau_e\tau_m$. Le zéro au numérateur est physiquement cohérent : à tension constante, sans frottement ni charge, le moteur peut tourner à vitesse constante sans courant de couple en régime établi.
+Dans l'écriture usuelle du dénominateur $1+2\xi(p/\omega_0)+(p/\omega_0)^2$, l'identification des coefficients donne la pulsation propre $\omega_0$ et le coefficient d'amortissement $\xi$.
+
+$$
+\begin{aligned}
+\omega_0&=\sqrt{\frac{K_eK_t}{L_{\rm eq}J_{\rm eq}}},\\
+\xi&=\frac{R_{\rm eq}}{2L_{\rm eq}\omega_0}.
+\end{aligned}
+$$
+
+Dans la forme factorisée adoptée indépendamment par le sujet, le coefficient de $p$ au dénominateur vaut $\tau_e+\tau_m$ et celui de $p^2$ vaut $\tau_e\tau_m$. Le zéro au numérateur traduit le régime à vide. Sous tension constante, le moteur peut tourner à vitesse constante sans courant de couple en l'absence de frottement et de charge.
 
 ### Q18
 > [!INDICATION]
@@ -503,7 +529,9 @@ $$
 \left[(-r\vec z_1)\mathbin{\times}(X_i\vec x_{i1}+Y_i\vec y_{i1}+Z_i\vec z_1)\right]\cdot\vec x_{i1}=rY_i.
 $$
 
-Le bilan exige $rY_i=0$. Comme $r\ne0$, **la composante $Y_i$ disparaît**. L'action du sol réduite en $I_i$ est donc une force $T_i\vec x_{i1}+N_i\vec z_1$, de moment nul en $I_i$, avec $T_i=X_i$ et $N_i=Z_i$.
+Le bilan exige $rY_i=0$. Comme $r\ne0$, **la composante $Y_i$ disparaît**.
+
+L'action du sol se réduit en $I_i$ à la force $T_i\vec x_{i1}+N_i\vec z_1$, avec $T_i=X_i$ et $N_i=Z_i$. Le moment est nul au contact.
 
 > [!PIEGE]
 > C'est la composante perpendiculaire à l'axe du rouleau **dans le plan du sol** qui ferait tourner le rouleau autour de son pivot. L'effort tangentiel restant est parallèle à l'axe ; il n'est pas nécessairement nul.
@@ -516,7 +544,7 @@ Le bilan exige $rY_i=0$. Comme $r\ne0$, **la composante $Y_i$ disparaît**. L'ac
 
 Le théorème de la résultante dynamique s'écrit pour le centre de masse de $S$. En translation, sa vitesse et son accélération sont celles du point $O$. L'orientation ne varie pas : la dérivée de la vitesse a pour composantes $\dot V_x,\dot V_y$ dans les directions $\vec x_1,\vec y_1$.
 
-Une force de module algébrique $T_i$ a pour projections $T_i\cos\alpha_{i1}$ et $T_i\sin\alpha_{i1}$. Le cosinus a même signe sur les deux diagonales, mais pas le sinus. Le poids et les composantes normales sont perpendiculaires au plan. Avec deux rouleaux par diagonale :
+La force $T_i\vec x_{i1}$ a pour projections $T_i\cos\alpha_{i1}$ et $T_i\sin\alpha_{i1}$. Le cosinus a même signe sur les deux diagonales, mais pas le sinus. Le poids et les composantes normales sont perpendiculaires au plan. Avec deux rouleaux par diagonale :
 
 $$
 \begin{aligned}
@@ -707,11 +735,16 @@ Le module de la boucle ouverte de Q25 est $g/\omega$. Un point de la droite de g
 
 $$g=\omega_*\,10^{G_*/20}.$$
 
-La lecture la plus simple est celle de $\omega_c$ pour $G_*=0\ \mathrm{dB}$. On remonte alors immédiatement au réglage :
+Sur la figure 20, la droite de gain coupe le niveau $0\ \mathrm{dB}$ vers $\omega_c\simeq40\ \mathrm{rad\,s^{-1}}$. À cette pulsation, le module vaut 1, donc $g=\omega_c$. Le réglage du constructeur est alors donné par
 
-$$\boxed{K_2=\frac{J_{\rm eq}\omega_c}{K_{\rm cod}K_t}=\frac{\omega_c}{12}\quad\text{en }\mathrm{A\,V^{-1}}}$$
+$$
+\begin{aligned}
+K_2&=\frac{J_{\rm eq}\omega_c}{K_{\rm cod}K_t}\\
+&\simeq\boxed{3{,}3\ \mathrm{A\,V^{-1}}}.
+\end{aligned}
+$$
 
-La figure 20 extraite conserve les graduations, mais pas la droite permettant de placer le croisement. **Aucune valeur numérique unique de $K_2$ ne s'en déduit.** La phase $-90^\circ$ serait la même pour tous les gains positifs ; elle ne remplace pas la lecture manquante.
+On retrouve la même valeur à partir du gain d'environ $32\ \mathrm{dB}$ à $1\ \mathrm{rad\,s^{-1}}$. La phase reste à $-90^\circ$ pour tous les gains positifs.
 
 ### Q30
 > [!INDICATION]
@@ -729,11 +762,16 @@ $$
 \end{aligned}
 $$
 
-On peut interpréter ce résultat comme le produit de la pente par la constante de temps : l'écart est permanent, mais la vitesse réelle finit par croître avec la même pente que la consigne. Pour $a=1800\ \mathrm{rad\,s^{-2}}$ :
+La vitesse réelle finit par croître avec la même pente que la consigne et garde un retard en vitesse égal au produit de la pente par la constante de temps. Avec $a=1800\ \mathrm{rad\,s^{-2}}$ et la coupure relevée en Q29, on obtient
 
-$$\boxed{\Delta\omega_\infty=\frac{1800}{\omega_c}\ \mathrm{rad\,s^{-1}}\quad\text{pour }\omega_c\text{ exprimée en }\mathrm{rad\,s^{-1}}}$$
+$$
+\begin{aligned}
+\Delta\omega_\infty&=\frac{a}{\omega_c}\\
+&\simeq\boxed{45\ \mathrm{rad\,s^{-1}}}.
+\end{aligned}
+$$
 
-Le critère est respecté si $\omega_c\ge18\ \mathrm{rad\,s^{-1}}$, soit **$K_2\ge1{,}50\ \mathrm{A\,V^{-1}}$**. C'est un peu plus exigeant que la rapidité de Q27 : satisfaire la seule condition sur $t_{5\%}$ ne prouve pas la précision en rampe. Le texte de transition annonce la validation, mais pour **chiffrer l'écart du constructeur**, il manque le point de Bode de Q29.
+**Le réglage satisfait le critère de précision en rampe**, dont le seuil vaut $100\ \mathrm{rad\,s^{-1}}$. Ce critère impose $\omega_c\ge18\ \mathrm{rad\,s^{-1}}$, soit $K_2\ge1{,}50\ \mathrm{A\,V^{-1}}$, une borne légèrement supérieure à celle de Q27 pour la rapidité.
 
 ### IV.B — Validation des performances du suivi de trajectoire
 
@@ -763,9 +801,11 @@ Si les positions sont en mètres, il faut multiplier cette valeur par 100 avant 
 > Relire les mots qui précisent **quand** le centimètre est exigé. Un écart de poursuite pendant une phase à vitesse non nulle a-t-il la même signification ?
 
 > [!INDICATION]
-> En translation sans perturbation, les quatre vitesses subissent le même premier ordre. Intégrer l'équation de ce premier ordre entre le départ au repos et l'arrêt au poste.
+> Repérer la fin du mouvement sur les courbes de consigne de la figure 21, puis reporter cet instant sur la figure 22.
 
 #### Solution
+
+Sur la figure 21, les deux composantes de la vitesse de consigne s'annulent à la fin du mouvement, vers $9\ \mathrm s$. La figure 22 indique à cet instant un écart d'environ $0{,}5\ \mathrm{cm}$, qui devient rapidement quasi nul. **L'exigence 1.1.1 est satisfaite à l'arrivée au poste dans la simulation sans perturbation.** Le maximum d'environ $2{,}75\ \mathrm{cm}$ est atteint pendant le déplacement.
 
 Les consignes des roues d'une même paire sont égales. Avec quatre boucles identiques, sans frottement ni autre perturbation et avec les bonnes conditions initiales, elles le restent en sortie. Le mouvement reste une translation. Les composantes de vitesse étant des combinaisons linéaires des vitesses de roue, elles suivent elles aussi le premier ordre de constante $\tau_v$. Dans le repère fixe, en notant $\vec r$ la position de $O$ :
 
@@ -776,9 +816,7 @@ $$
 \end{aligned}
 $$
 
-pour une position initiale exacte. Le départ ayant lieu au repos, **$e(t)=\tau_v\|\vec V(t)\|$** dans ce modèle. Il peut donc exister un écart sensible pendant le mouvement, mais celui-ci s'annule à l'arrêt stabilisé.
-
-**Le modèle non perturbé satisfait la précision de $1\ \mathrm{cm}$ au poste stabilisé.** Si le vissage doit être déclenché à un instant précis, il faut en revanche relever $e(t_{\rm poste})$ sur la figure 22 et le comparer à $1\ \mathrm{cm}$ à cet instant. L'extrait ne conserve pas la trace pour une telle lecture ; il ne justifie pas d'annoncer une valeur de crête ou un temps d'entrée dans la tolérance.
+pour une position initiale exacte. Le départ ayant lieu au repos, **$e(t)=\tau_v\|\vec V(t)\|$** dans ce modèle. Cela explique l'écart observé en mouvement et sa disparition à l'arrêt stabilisé.
 
 ### Q33
 > [!INDICATION]
@@ -789,13 +827,13 @@ pour une position initiale exacte. Le départ ayant lieu au repos, **$e(t)=\tau_
 
 #### Solution
 
+À l'arrivée vers $9\ \mathrm s$, la figure 23 indique un écart d'environ $3\ \mathrm{cm}$. Il atteint environ $7\ \mathrm{cm}$ à $10\ \mathrm s$, avec un angle de lacet d'environ $5^\circ$. **La simulation perturbée enfreint l'exigence de $1\ \mathrm{cm}$ au poste.**
+
 À une vitesse établie non nulle, pour une charge constante, le couple moteur doit équilibrer le couple résistant. Or ce couple moteur est proportionnel à l'écart de vitesse. Dans le modèle de la figure 19 :
 
 $$\omega_{mic}-\omega_{mi}=\frac{C_{fi}}{K_{\rm cod}K_2K_t}.$$
 
 Le frottement diffère d'une motorisation à l'autre et le sujet ajoute des couples aléatoires. Les vitesses des deux roues d'une même diagonale peuvent donc se séparer. La base peut non seulement prendre du retard, mais changer d'orientation : une vitesse exprimée dans ses axes propres ne pointe alors plus dans la direction prévue dans la carlingue. Rien dans une boucle mesurant seulement la vitesse du moteur ne ramène la base vers la **position** perdue.
-
-**Le centimètre au poste n'est plus garanti.** Sur la figure 23 complète, la décision pour l'essai particulier se prend sur l'écart à l'arrivée : s'il est supérieur à $1\ \mathrm{cm}$, l'essai n'est pas conforme, même si les trajectoires semblent proches sur un dessin gradué en mètres. Les axes seuls ne donnent pas cet écart.
 
 Une solution est de **mesurer la pose par rapport à des références fixes** : par exemple, une caméra embarquée localise des repères étalonnés aux postes. On compare la pose obtenue à $(x_c,y_c,\theta_c)$, on convertit l'écart en consignes de translation et de lacet, puis en consignes de roue. Cette boucle externe de position permet d'effectuer un recalage jusqu'à l'entrée dans la tolérance, sous réserve d'une précision suffisante de la mesure. Une intégrale dans les boucles de vitesse améliore le rejet d'une charge constante, mais ne mesure ni un glissement au sol ni une erreur de position déjà accumulée.
 
@@ -809,7 +847,7 @@ Une solution est de **mesurer la pose par rapport à des références fixes** : 
 
 La base remplace des déplacements manuels répétés du robot visseur dans un espace partagé. Ses roues mecanum permettent les translations latérales aussi bien que longitudinales, ce qui facilite l'approche des postes dans une carlingue. Les roues peuvent également commander un lacet. L'essieu articulé évite la contrainte d'appui redondante et le calcul de flexion valide l'axe sous le chargement donné.
 
-Du côté commande, la boucle de courant maîtrise le couple ; l'étude de vitesse précise à quelles conditions le suivi est assez rapide et précis. **La limite du pilotage par les seules vitesses de roue apparaît avec des charges dissymétriques** : un recalage sur la carlingue permet de traiter l'erreur de pose qui en résulte. L'évitement des personnes fait partie de la mission, mais ses performances ne sont pas validées par ces calculs.
+La boucle de courant maîtrise le couple et le réglage de la boucle de vitesse satisfait les critères étudiés sans perturbation. La simulation valide alors le positionnement au poste. **Les charges dissymétriques de l'autre simulation portent l'écart au-delà du centimètre.** Un recalage sur la carlingue permet de corriger cette erreur de pose. L'évitement des personnes fait partie de la mission et reste hors du périmètre de ces calculs.
 
 Enfin, il ne faut pas comparer directement le centimètre de la base au diamètre minimal de $0{,}4\ \mathrm{cm}$ d'une vis. La base doit amener le site de vissage **dans le champ de la caméra et dans l'espace accessible au bras**. Le bras identifie ensuite la position réelle à partir de l'image et utilise sa propre commande pour aligner l'outil. Une erreur d'approche de $1\ \mathrm{cm}$ n'est donc pas une erreur de centrage de $1\ \mathrm{cm}$ au moment du vissage. C'est cette localisation fine qui rend compatible le positionnement de la base avec toute la plage de diamètres indiquée.
 

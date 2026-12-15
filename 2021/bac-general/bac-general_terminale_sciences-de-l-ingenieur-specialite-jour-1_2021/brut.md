@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures comprend une partie de sciences de l’ingénieur (durée indicative de trois heures, coefficient 12) et une partie de sciences physiques (une heure, coefficient 4), à traiter sur des copies séparées.
@@ -98,7 +100,7 @@ $$E_i=P_i\Delta t_i$$
 | 4 | −30 % | **−70 500** | 10 | −705 |
 | 5 | 0 % | 0 | 5 | 0 |
 
-La phase 4 correspond à une récupération d’énergie. La somme algébrique sur les cinq phases donne l’énergie nette de propulsion du modèle DR2.
+La phase 4 correspond à une récupération d’énergie. Avec la puissance nominale de l’arbre comme référence, la somme algébrique sur les cinq phases donne l’énergie mécanique nette de propulsion.
 
 $$E_{\text{prop},100}=E_1+E_2+E_3+E_4+E_5$$
 
@@ -106,13 +108,19 @@ $$E_{\text{prop},100}=7{,}285\,\mathrm{MJ}$$
 
 $$\boxed{E_{\text{prop},100}\simeq 2{,}024\,\mathrm{kWh}}$$
 
+Pour obtenir la puissance électrique absorbée par le moteur en traction, on divise la puissance à l’arbre par son rendement de $0{,}90$. On trouve environ $208\,900\,\mathrm W$ en phase 2 et $104\,400\,\mathrm W$ en phase 3. Aux arrêts, la puissance de propulsion est nulle. Au freinage, la puissance électrique signée vaut $-70\,500\,\eta_{\text{g}}\,\mathrm W$, où $\eta_{\text{g}}$ est le rendement de la machine en génératrice. L’énergie électrique nette au niveau du moteur vaut donc
+
+$$E_{\text{moteur, élec}}=\frac{(1\,880+6\,110)/0{,}90-705\,\eta_{\text{g}}}{3\,600}\,\mathrm{kWh}$$
+
+La figure 6 ne précise pas le rendement de cette machine au freinage. Si on l’assimile à l’alternateur du tableau, on prend $\eta_{\text{g}}=0{,}95$. La puissance en phase 4 vaut alors $-66\,975\,\mathrm W$ et le moteur consomme au total **$2{,}28\,\mathrm{kWh}$ nets**.
+
 Si les taux du DR2 désignent une puissance électrique signée à la sortie de la batterie, la base est celle de la Q1.4. Les puissances de ces cinq phases valent alors, en kilowatts, environ 0, 213, 107, −79,9 et 0 dans cet ordre. Avec les valeurs avant arrondi, la même somme pondérée par les durées donne $2{,}294\,\mathrm{kWh}$ par cycle avec cette lecture.
 
 ### Q1.7
 
 #### Solution
 
-On utilise l’énergie signée du DR2 comme contribution de la propulsion au bilan simplifié. Un aller de 24 min représente $14{,}4$ trajets types de 100 s en durée équivalente. Les équipements consomment $26{,}0\,\mathrm{kWh}$ pendant les $0{,}400\,\mathrm{h}$ de l’aller.
+Le bilan simplifié assimile l’énergie électrique de propulsion à l’énergie mécanique nette du DR2. Il néglige donc les pertes du moteur et de l’onduleur dans les deux sens. Un aller de 24 min représente $14{,}4$ trajets types de 100 s en durée équivalente. Les équipements consomment $26{,}0\,\mathrm{kWh}$ pendant les $0{,}400\,\mathrm{h}$ de l’aller.
 
 $$E_{\text{aller}}=\frac{t_{\text{aller}}}{\Delta t_{\text{type}}}E_{\text{prop},100}+P_{\text{équipements}}t_{\text{aller}}$$
 
@@ -126,7 +134,7 @@ Avec les taux rapportés à la puissance électrique nominale de la Q1.4, la mê
 
 #### Solution
 
-On compte 40 allers simples et 39 recharges rapides. À chaque recharge, la puissance annoncée de $650\,\mathrm{kW}$ est appliquée pendant $5/60$ d’heure. Dans ce bilan, l’énergie fournie en charge rapide est comptée comme stockée.
+Sur la ligne N2, on compte 40 allers simples et 39 recharges rapides. On suppose que toute la capacité installée est utilisable et que la batterie additionnelle dispose à chaque terminus de la place nécessaire pour la recharge. À chaque recharge, la puissance annoncée de $650\,\mathrm{kW}$ est appliquée pendant $5/60$ d’heure. Dans ce bilan, l’énergie fournie en charge rapide est comptée comme stockée.
 
 $$E_{\text{rapide}}=P_{\text{rapide}}t_{\text{rapide}}$$
 
@@ -140,7 +148,7 @@ $$\boxed{E_{\text{fin}}\simeq 582\,\mathrm{kWh}}$$
 
 Chaque aller dépense davantage d’énergie qu’une recharge rapide n’en apporte. La réserve à chaque arrivée avant recharge diminue donc tout en restant positive. Le déficit de fin de service vaut environ $93\,\mathrm{kWh}$. Le chargeur du dépôt fournit jusqu’à $150\,\mathrm{kW}$ pendant 4 h, ce qui donne une marge pour reconstituer cette réserve dans le modèle.
 
-L’exigence 1.2 de la figure 3 fixe également une autonomie de 60 km sans recharge. Avec la distance annoncée de 850 m pour le trajet type et avec $E_{\text{éq},100}$ l’énergie de ses équipements, on obtient l’estimation suivante.
+L’exigence 1.2 de la figure 3 fixe également une autonomie de 60 km sans recharge. L’aire sous la courbe de vitesse du DR2 donnerait $(65+10/2+10/2)\times 50/3{,}6\simeq 1\,042\,\mathrm m$. Pour la consommation par kilomètre, on retient les 850 m indiqués par le sujet. On note $E_{\text{éq},100}$ l’énergie consommée par les équipements en 100 s.
 
 $$E_{60\,\mathrm{km}}=\frac{60\,\mathrm{km}}{0{,}850\,\mathrm{km}}\left(E_{\text{prop},100}+E_{\text{éq},100}\right)$$
 
@@ -149,6 +157,8 @@ $$E_{60\,\mathrm{km}}\simeq 270\,\mathrm{kWh}$$
 **Les recharges prévues permettent le service de la journée dans le bilan simplifié. La capacité de $675\,\mathrm{kWh}$ couvre aussi les 60 km sans recharge sur la base de ce trajet type.**
 
 La variante fondée sur la puissance électrique nominale de Q1.4 conduit à une réserve d’environ $426\,\mathrm{kWh}$ et à un besoin d’environ $289\,\mathrm{kWh}$ pour les 60 km. Les deux vérifications restent satisfaites.
+
+Ces réserves sont calculées au dernier terminus en supposant les batteries pleines au premier départ de La Paix. La figure 7 situe le dépôt à 7 km de ce terminus. Si le bus part à pleine charge du dépôt le matin et y revient le soir, les deux liaisons ajoutent 14 km. Leur consommation n’est pas précisée. En prenant celle du trajet type par kilomètre, on retranche encore $(14/60)E_{60\,\mathrm{km}}$. **Au dépôt, juste avant la charge lente, il resterait alors environ 519 kWh dans le bilan simplifié ou 358 kWh avec les taux électriques.**
 
 ## Sous-partie 2 — Choix 1
 
@@ -176,7 +186,7 @@ Les cinq forces sont verticales dans le modèle de la figure 9. Seules la projec
 
 #### Solution
 
-Sur la partie arrière, le schéma de la figure 10 représente la réaction du sol $\vec C$, le poids $\vec P_2$ et l’action $\vec R_{\text{av/ar}}$ de l’avant dirigée vers le haut en $R$. L’action en $R$ est modélisée par une force appliquée en ce point.
+Sur la partie arrière, le schéma de la figure 10 représente la réaction du sol $\vec C$, le poids $\vec P_2$ et l’action $\vec R_{\text{av/ar}}$ de l’avant dirigée vers le haut en $R$. Une rotule effectivement bloquée, comme le suppose l’énoncé pour le bus entier, pourrait aussi transmettre un couple inconnu. Les réactions resteraient alors indéterminées. Pour la suite, on suit les figures 10 et 11 en supposant que la liaison transmet seulement une force, de moment nul en $R$.
 
 $$\boxed{\vec C+\vec P_2+\vec R_{\text{av/ar}}=\vec 0}$$
 
@@ -232,7 +242,7 @@ $$F_{\text{lim}}=m_{\text{lim}}g$$
 
 $$F_{\text{lim}}=130\,\mathrm{kN}$$
 
-Avec $124{,}4\,\mathrm{kN}$, l’essieu $C$ supporte l’équivalent d’environ $12{,}44\,\mathrm t$, en dessous de la limite. **Le critère 1.3.3 est respecté et le bus peut franchir le pont dans les conditions de l’étude.**
+Avec $124{,}4\,\mathrm{kN}$, l’essieu $C$ supporte l’équivalent d’environ $12{,}44\,\mathrm t$, en dessous de la limite. **Le critère 1.3.3 est respecté et le bus peut franchir le pont avec le modèle de liaison sans couple des figures 10 et 11.**
 
 ## Sous-partie 3 — Choix 2
 
@@ -266,12 +276,12 @@ $$\boxed{\varepsilon_{\text{stat}}\simeq 0\,\mathrm{km\cdot h^{-1}}}$$
 
 #### Solution
 
-Le test « Présence bus ? » du DR4 commande les opérations suivantes.
+Sur le DR4, la branche descendante du test « Présence bus ? » correspond à « Oui » et celle de droite à « Non ».
 
 | Résultat du test | Suite des opérations |
 | --- | --- |
 | **Non** | Mettre ou maintenir le feu du bus au rouge, éteindre les feux « piéton interdit » et laisser les feux des voitures suivre leur cycle normal, puis revenir au test. |
-| **Oui** | Allumer les feux « piéton interdit », passer les feux des voitures à l’orange, attendre 2 s, passer les feux des voitures au rouge, attendre 2 s, passer le feu du bus au vert, attendre les 20 s prévues pour le passage, puis revenir au test. En l’absence de bus, le feu du bus repasse alors au rouge avant la reprise de la circulation normale. |
+| **Oui** | Allumer les feux « piéton interdit », passer les feux des voitures à l’orange, attendre 2 s, passer les feux des voitures au rouge, attendre 2 s, passer le feu du bus au vert, attendre les 20 s de traversée à compter de l’entrée du bus (voir Q1.18), puis revenir au test. La reprise du cycle normal suppose que le bus a quitté le carrefour. |
 
 L’interdiction pour les piétons est activée au début de la séquence. Les deux temporisations de $2\,\mathrm s$ précèdent le vert du bus.
 
@@ -305,7 +315,9 @@ $$t_{\text{arrivée}}=\frac{d}{v}$$
 
 $$t_{\text{arrivée}}=7{,}2\,\mathrm s$$
 
-**Les feux interdisent le passage aux piétons et aux voitures, et le feu du bus passe au vert environ $3{,}2\,\mathrm s$ avant son arrivée. Le critère 1.3.1 est respecté dans le scénario étudié.**
+**Le passage est prêt à temps.** Les feux « piéton interdit » sont allumés et les voitures ont le feu rouge. Le feu du bus passe au vert environ $3{,}2\,\mathrm s$ avant son arrivée.
+
+Si les 20 s du DR4 sont comptées dès le vert, il ne reste qu’environ $16{,}8\,\mathrm s$ à l’entrée du bus. Pour couvrir 20 s de traversée effective, il faut compter ces 20 s à partir de l’entrée ou maintenir les interdictions pendant au moins $23{,}2\,\mathrm s$ à partir du vert dans ce scénario. **Le critère 1.3.1 est respecté si la protection est maintenue jusqu’à la sortie du bus.**
 
 ## Partie 2 — Sciences physiques
 
@@ -509,7 +521,7 @@ La lecture directe des premiers points donne une durée un peu plus courte que l
 
 #### Solution
 
-- **S’éloigner du haut-parleur.** L’onde se répartit sur une surface de plus en plus grande. L’intensité reçue par unité de surface baisse par atténuation géométrique.
+- **S’éloigner du haut-parleur.** L’onde se répartit sur une surface de plus en plus grande. La puissance reçue par unité de surface baisse par atténuation géométrique.
 - **Interposer une protection absorbante**, par exemple des bouchons. L’atténuation se fait par absorption d’une partie de l’énergie transportée par l’onde avant qu’elle n’atteigne l’oreille.
 
 ### Q2
@@ -582,7 +594,7 @@ Les haut-parleurs émettent en phase à la même fréquence. Au milieu, le music
 
 #### Solution
 
-Les haut-parleurs émettant en phase, le premier minimum d’interférences est obtenu pour une différence de marche égale à une demi-longueur d’onde.
+Pour localiser le premier minimum, on néglige la variation des amplitudes reçues au voisinage du milieu. Les haut-parleurs émettant en phase, ce minimum est obtenu pour une différence de marche égale à une demi-longueur d’onde.
 
 $$\lambda=\frac{c}{f}$$
 
@@ -600,5 +612,5 @@ Le musicien se déplace de cette distance vers l’un ou l’autre haut-parleur,
 
 ## Bilan
 
-- Le bilan énergétique simplifié du bus donne environ $55\,\mathrm{kWh}$ par aller et $582\,\mathrm{kWh}$ restants en fin de service. L’essieu le plus chargé reste sous la limite du pont. Au carrefour, la préparation dure environ $4{,}0\,\mathrm s$ pour un temps d’approche de $7{,}2\,\mathrm s$.
+- Le bilan énergétique simplifié du bus donne environ $55\,\mathrm{kWh}$ par aller et $582\,\mathrm{kWh}$ restants pour les seuls trajets sur la ligne, ou $519\,\mathrm{kWh}$ en incluant les liaisons avec le dépôt à consommation kilométrique identique. L’essieu le plus chargé reste sous la limite du pont. Au carrefour, la préparation dure environ $4{,}0\,\mathrm s$ pour un temps d’approche de $7{,}2\,\mathrm s$.
 - En sciences physiques, la pente du graphe vitesse-temps donne une accélération de l’ordre de $3{,}4\,\mathrm{m\cdot s^{-2}}$. La constante de temps du refroidissement est d’environ $110\,\mathrm{min}$. Sur l’axe des deux haut-parleurs, le premier minimum d’interférences se situe à $8{,}5\,\mathrm{cm}$ du milieu.

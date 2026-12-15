@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 7 juin 2021 dure quatre heures. L’énoncé autorise les calculatrices avec mode examen actif et les modèles de type collège sans mémoire. Le candidat traite les exercices 1, 2 et 3 et indique sur sa copie lequel des exercices A ou B il a choisi. Le corrigé traite les deux options.
@@ -373,7 +375,7 @@ $$\boxed{\lim_{n\to+\infty}T_n=25}$$
 **La température des gâteaux s’approche par valeurs inférieures des $25\,{}^\circ\mathrm{C}$ de la terrasse.**
 
 > [!METHODE]
-> Pour une récurrence affine $v_{n+1}=av_n+b$, chercher une valeur fixe $L$ qui vérifie $L=aL+b$. En retranchant cette égalité à la relation de récurrence, on obtient une relation géométrique pour les écarts $v_n-L$.
+> Pour une récurrence affine $v_{n+1}=av_n+b$ avec $a\ne1$, résoudre $L=aL+b$. En retranchant cette égalité à la relation de récurrence, on obtient une relation géométrique pour les écarts $v_n-L$.
 
 ### Q7
 
@@ -410,7 +412,7 @@ $$T_{17}\approx9{,}63\,{}^\circ\mathrm{C}.$$
 
 $$T_{18}\approx10{,}55\,{}^\circ\mathrm{C}.$$
 
-**Le seuil de $10\,{}^\circ\mathrm{C}$ se situe entre 17 et 18 minutes après la sortie du congélateur.** La première minute entière où la température atteint ou dépasse le seuil est la 18e.
+Si l’on suppose que la température augmente de façon continue entre les relevés, **le seuil de $10\,{}^\circ\mathrm{C}$ se situe entre 17 et 18 minutes après la sortie du congélateur.** La première minute entière où la température atteint ou dépasse le seuil est la 18e.
 
 **c.** On initialise les variables au rang 0. Chaque tour calcule la température suivante puis augmente le rang d’une unité.
 
@@ -468,7 +470,7 @@ $$
 
 $$AM^2=(t-1)^2+(t-3)^2+(-2)^2.$$
 
-Les deux carrés en $t$ donnent ensemble $2t^2-8t$. Les trois termes constants ont pour somme 14.
+Les deux carrés en $t$ donnent ensemble $2t^2-8t+10$. Les trois termes constants ont pour somme 14.
 
 $$\boxed{AM^2=2t^2-8t+14}$$
 
@@ -627,10 +629,15 @@ $$u(0)=0.$$
 
 Le signe de $u'$ donne alors le tableau de variations.
 
-| $x$ | $]-\infty;-2[$ | $-2$ | $]-2;0[$ | $0$ | $]0;+\infty[$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| Signe de $u'$ | $+$ | $0$ | $-$ | $0$ | $+$ |
-| Variations de $u$ | $\nearrow$ | $4\mathrm{e}^{-2}$ | $\searrow$ | $0$ | $\nearrow$ |
+$$
+\begin{array}{c|ccccccc}
+x & -\infty & & -2 & & 0 & & +\infty \\
+\hline
+u'(x) & & + & 0 & - & 0 & + & \\
+\hline
+u(x) & & \nearrow & 4\mathrm{e}^{-2} & \searrow & 0 & \nearrow &
+\end{array}
+$$
 
 **c.** La dérivée de $x(x+2)$ est $2x+2$. En dérivant le produit de ce trinôme et de l’exponentielle dans l’expression de $u'$, on obtient
 

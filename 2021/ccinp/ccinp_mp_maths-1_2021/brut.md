@@ -4,15 +4,17 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques 1 du concours CCINP, filière MP, session 2021 (durée 4 h, calculatrices interdites). Le sujet comporte deux exercices et un problème, soit 20 questions :
 
-- **Exercice I (Q1–Q2)** : calcul de $I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t$ par intégration par parties, puis de $\int_0^1 f(t)\,\mathrm{d}t$ avec $f(t)=\frac{\ln t}{t^2-1}$, par série géométrique et convergence monotone, sachant que $\sum_{n=1}^{+\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$ ;
+- **Exercice I (Q1–Q2)** : calcul de $I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t$ par intégration par parties, puis de $\int_0^1 f(t)\,\mathrm{d}t$ avec $f(t)=\frac{\ln t}{t^2-1}$, par série géométrique et convergence dominée, sachant que $\sum_{n=1}^{+\infty}\frac{1}{n^2}=\frac{\pi^2}{6}$ ;
 - **Exercice II (Q3–Q4)** : concavité de $\ln$ et inégalité arithmético-géométrique, puis extremum global de $f(x,y)=x+y+\frac{1}{xy}$ sur $]0,+\infty[^2$ ;
 - **Problème (Q5–Q20) — « Un peu d'arithmétique avec la fonction $\zeta$ de Riemann »** : Partie I, calcul en Python des nombres de Bernoulli ; Partie II, classe $C^1$, monotonie, limite en $+\infty$ et équivalent en $1^+$ de $\zeta$, lien avec la fonction « nombre de diviseurs » ; Partie III, produit eulérien obtenu par une variable aléatoire à valeurs dans $\mathbb{N}^*$, et divergence de la série $\sum 1/p$ des inverses des nombres premiers.
 
-**Notions mobilisées** : intégration par parties et théorème de convergence monotone ; concavité, inégalité de Jensen ; dérivées partielles, points critiques, extremums globaux ; séries de Riemann, comparaison, comparaison logarithme/puissance ; convergence normale et dérivation terme à terme des séries de fonctions ; familles sommables (Tonelli discret, regroupement par paquets) ; probabilités discrètes, indépendance mutuelle, continuité décroissante ; récurrence et lemme de Gauss.
+**Notions mobilisées** : intégration par parties et théorème de convergence dominée ; concavité, inégalité de Jensen ; dérivées partielles, points critiques, extremums globaux ; séries de Riemann, comparaison, comparaison logarithme/puissance ; convergence normale et dérivation terme à terme des séries de fonctions ; familles sommables (Tonelli discret, regroupement par paquets) ; probabilités discrètes, indépendance mutuelle, continuité décroissante ; récurrence et lemme de Gauss.
 
 **Gestion du temps** : 4 h pour 20 questions ; les questions courtes et classiques (Q1, Q3, Q5, Q6, Q9, Q12, Q15) doivent être enchaînées sans s'arrêter.
 
@@ -50,15 +52,22 @@ et $-\ln t$ est intégrable sur $]0,1]$ (Q1 avec $k=0$) : $f$ est intégrable au
 
 $$f(t)=\frac{\ln t}{t-1}\cdot\frac{1}{t+1}\xrightarrow[t\to 1^-]{}\frac{1}{2}$$
 
-: $f$ est prolongeable par continuité en $1$ (par $\frac12$), donc intégrable sur $]0,1[$.
+Ainsi, $f$ est prolongeable par continuité en $1$ (par $\frac12$), donc intégrable sur $]0,1[$.
 
 **Calcul.** Pour $t\in\,]0,1[$ : $\frac{1}{t^2-1}=-\frac{1}{1-t^2}=-\sum_{k=0}^{+\infty}t^{2k}$ (série géométrique), donc
 
 $$f(t)=\sum_{k=0}^{+\infty}(-\ln t)\,t^{2k}$$
 
-avec des termes tous positifs sur $]0,1[$. Par le théorème de convergence monotone :
+avec des termes tous positifs sur $]0,1[$. Les sommes partielles $S_N(t)=\sum_{k=0}^N(-\ln t)\,t^{2k}$ sont continues et convergent simplement vers $f$. Comme $0\le S_N\le f$ et que $f$ est continue et intégrable, le théorème de convergence dominée donne
 
-$$\int_0^1 f(t)\,\mathrm{d}t=\sum_{k=0}^{+\infty}\int_0^1(-\ln t)\,t^{2k}\,\mathrm{d}t=\sum_{k=0}^{+\infty}\frac{1}{(2k+1)^2}$$
+$$
+\begin{aligned}
+\int_0^1 f(t)\,\mathrm{d}t
+&=\lim_{N\to+\infty}\int_0^1 S_N(t)\,\mathrm{d}t\\
+&=\sum_{k=0}^{+\infty}\int_0^1(-\ln t)\,t^{2k}\,\mathrm{d}t\\
+&=\sum_{k=0}^{+\infty}\frac{1}{(2k+1)^2}
+\end{aligned}
+$$
 
 d'après Q1. Enfin
 
@@ -92,7 +101,7 @@ D'après Q3 (AM-GM) appliquée aux trois réels strictement positifs $x$, $y$ et
 
 $$f(x,y)=x+y+\frac{1}{xy}\ge 3\sqrt[3]{x\cdot y\cdot\frac{1}{xy}}=3=f(1,1)$$
 
-avec égalité si et seulement si $x=y=\frac{1}{xy}$, c'est-à-dire $x=y=1$. Ainsi $f$ admet un **minimum global** en $(1,1)$ :
+Ainsi $f$ admet un **minimum global** en $(1,1)$. Tout point où ce minimum est atteint est critique puisque $f$ est différentiable sur un ouvert. Le minimum est donc atteint uniquement en $(1,1)$.
 
 $$\boxed{\min_{]0,+\infty[^2}f=f(1,1)=3}$$
 
@@ -126,15 +135,22 @@ $$\boxed{\text{61 multiplications}}$$
 
 Pour réduire à $20$ : utiliser $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ (car $\frac{n!}{(n-p)!}=\prod_{k=0}^{p-1}(n-k)$). Le produit décroissant au numérateur se calcule en $p$ multiplications (boucle de $p$ tours à partir de $1$) et $p!$ en $p$ multiplications, soit $2p$ multiplications au total, la division finale `//` étant exacte : pour $(n,p)=(30,10)$, on obtient $2\times 10=20$ multiplications. (On peut de plus remplacer $p$ par $n-p$ grâce à $\binom{n}{p}=\binom{n}{n-p}$, ce qui ramène à $2\min(p,n-p)$.)
 
-Si la dernière ligne est remplacée par `return factorielle(n)/(factorielle(p)*factorielle(n-p))`, l'opérateur `/` appliqué à deux `int` renvoie un **`float`** en Python 3 : le résultat serait une valeur approchée (flottante) de $\binom{n}{p}$, et non l'entier exact — avec un risque d'arrondi dès que $\binom{n}{p}>2^{53}$.
+Si la dernière ligne est remplacée par `return factorielle(n)/(factorielle(p)*factorielle(n-p))`, l'opérateur `/` appliqué à deux `int` renvoie un **`float`** en Python 3. Ici, `30045015.0` représente exactement $\binom{30}{10}$. Pour des coefficients supérieurs à $2^{53}$, un arrondi est possible.
 
 ### Q7
 #### Solution
-Pour $n\ge p\ge 1$ :
+Pour $n\ge p\ge 1$, la définition factorielle donne
 
-$$\binom{n}{p-1}\cdot\frac{n-p+1}{p}=\frac{n!}{(p-1)!\,(n-p+1)!}\cdot\frac{n-p+1}{p}=\frac{n!}{p!\,(n-p)!}=\binom{n}{p}$$
+$$
+\begin{aligned}
+\frac{n}{p}\binom{n-1}{p-1}
+&=\frac{n}{p}\frac{(n-1)!}{(p-1)!\,(n-p)!}\\
+&=\frac{n!}{p!\,(n-p)!}\\
+&=\binom{n}{p}.
+\end{aligned}
+$$
 
-$$\boxed{\binom{n}{p}=\binom{n}{p-1}\cdot\frac{n-p+1}{p}}$$
+$$\boxed{\binom{n}{p}=\frac{n}{p}\binom{n-1}{p-1}}$$
 
 Fonction récursive :
 
@@ -144,10 +160,10 @@ def binom_rec(n, p):
         return 0
     if p == 0:
         return 1
-    return binom_rec(n, p - 1) * (n - p + 1) // p
+    return n * binom_rec(n - 1, p - 1) // p
 ```
 
-La division `//` est exacte car $\binom{n}{p-1}(n-p+1)=p\binom{n}{p}$ est un multiple de $p$.
+La division `//` est exacte car $n\binom{n-1}{p-1}=p\binom{n}{p}$. À chaque appel récursif, $p$ diminue d'une unité jusqu'au cas de base $\binom{n-p}{0}=1$.
 
 ### Q8
 #### Solution
@@ -168,7 +184,7 @@ def bernoulli(n):
     return b[n]
 ```
 
-Exemple : `bernoulli(10)` renvoie `0.0757575757575758`, valeur approchée de $b_{10}=\frac{5}{66}$ (les $b_m$ étant stockés en `float`, le résultat est une valeur approchée du rationnel $b_n$).
+Avec la fonction `binomial` de l'énoncé, ce code renvoie `0.07575757575757645` pour `bernoulli(10)`. Les arrondis intermédiaires expliquent l'écart avec `0.07575757575757576`, valeur flottante de $b_{10}=\frac{5}{66}$ donnée dans l'énoncé.
 
 ## Problème — Partie II : généralités sur la fonction ζ
 
@@ -196,7 +212,7 @@ Ceci valant pour tout $a>1$, $\zeta$ est $C^1$ sur $]1,+\infty[$. De plus, pour 
 
 $$\zeta'(x)<0$$
 
-: $\zeta$ est strictement décroissante (donc décroissante) sur $]1,+\infty[$.
+Ainsi, $\zeta$ est strictement décroissante (donc décroissante) sur $]1,+\infty[$.
 
 ### Q11
 #### Solution
@@ -230,7 +246,7 @@ En sommant sur $n\ge 2$ (séries et intégrales convergent) :
 
 $$\int_2^{+\infty}\frac{\mathrm{d}t}{t^x}\le\sum_{n=2}^{+\infty}\frac{1}{n^x}\le\int_1^{+\infty}\frac{\mathrm{d}t}{t^x}$$
 
-c'est-à-dire $I(x)-1\le\zeta(x)-1\le I(x)$, d'où
+Comme $t^{-x}\le 1$ sur $[1,2]$, on a $\int_1^2 t^{-x}\,\mathrm{d}t\le 1$. Ainsi, $\int_2^{+\infty}t^{-x}\,\mathrm{d}t\ge I(x)-1$, d'où, en ajoutant $1$ à l'encadrement de la somme,
 
 $$I(x)\le\zeta(x)\le I(x)+1$$
 
@@ -303,7 +319,7 @@ $$P(B_n)=\prod_{k=1}^{n}\Bigl(1-P(X\in p_k\mathbb{N}^*)\Bigr)=\prod_{k=1}^{n}\Bi
 
 ### Q19
 #### Solution
-Si $\omega\in\bigcap_{n\ge 1}B_n$, alors $X(\omega)$ n'est divisible par aucun nombre premier ; or tout entier $m\ge 2$ admet un diviseur premier, donc $X(\omega)=1$. Ainsi
+Si $\omega\in\bigcap_{n\ge 1}B_n$, alors $X(\omega)$ n'est divisible par aucun nombre premier ; or tout entier $m\ge 2$ admet un diviseur premier, donc $X(\omega)=1$. Réciproquement, comme aucun nombre premier ne divise $1$, tout $\omega$ tel que $X(\omega)=1$ appartient à chaque $B_n$. Ainsi
 
 $$\bigcap_{n\ge 1}B_n=[X=1]$$
 
@@ -321,7 +337,11 @@ $$\boxed{\zeta(s)=\lim_{n\to+\infty}\prod_{k=1}^{n}\frac{1}{1-\frac{1}{p_k^s}}}$
 
 ### Q20
 #### Solution
-Raisonnons par l'absurde en supposant la série $\sum_p\frac{1}{p}$ convergente. Alors $\frac{1}{p_k}\to 0$ et, comme $-\ln(1-x)\le 2x$ pour $0\le x\le\frac{1}{2}$ (avec $-\ln(1-x)\sim x$), la série à termes positifs $\sum_k\ln\frac{1}{1-1/p_k}=-\sum_k\ln\bigl(1-\frac{1}{p_k}\bigr)$ converge par comparaison avec $\sum_k\frac{1}{p_k}$. Donc $\ln u_n=\sum_{k=1}^{n}\ln\frac{1}{1-1/p_k}$ admet une limite finie $L\in\mathbb{R}$, et
+Raisonnons par l'absurde en supposant la série $\sum_p\frac{1}{p}$ convergente. Comme $\frac{1}{p_k}\to 0$, on a
+
+$$-\ln\left(1-\frac{1}{p_k}\right)\underset{k\to+\infty}{\sim}\frac{1}{p_k}.$$
+
+Par équivalence de termes positifs, la série $\sum_k\bigl[-\ln(1-1/p_k)\bigr]$ converge. Donc $\ln u_n=\sum_{k=1}^{n}\ln\frac{1}{1-1/p_k}$ admet une limite finie $L\in\mathbb{R}$, et
 
 $$u_n=\prod_{k=1}^{n}\frac{1}{1-\frac{1}{p_k}}\xrightarrow[n\to+\infty]{}\ell:=e^{L}>0$$
 
@@ -335,10 +355,10 @@ $$\boxed{\text{La série }\sum_{p\text{ premier}}\frac{1}{p}\text{ diverge.}}$$
 
 ## Bilan
 
-- **Exercice I** : $I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t=-\frac{1}{(2k+1)^2}$ (intégration par parties, terme de bord nul car $\varepsilon^{2k+1}\ln\varepsilon\to 0$) ; $f(t)=\frac{\ln t}{t^2-1}$ est intégrable sur $]0,1[$ (prolongeable en $1$ par $\frac12$, dominée par $-\ln t$ au voisinage de $0$) et $\int_0^1 f(t)\,\mathrm{d}t=\sum_{k\ge 0}\frac{1}{(2k+1)^2}=\frac{\pi^2}{8}$ (convergence monotone + $\sum 1/n^2=\pi^2/6$).
+- **Exercice I** : $I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t=-\frac{1}{(2k+1)^2}$ (intégration par parties, terme de bord nul car $\varepsilon^{2k+1}\ln\varepsilon\to 0$) ; $f(t)=\frac{\ln t}{t^2-1}$ est intégrable sur $]0,1[$ (prolongeable en $1$ par $\frac12$, majorée par $\frac43(-\ln t)$ au voisinage de $0$) et $\int_0^1 f(t)\,\mathrm{d}t=\sum_{k\ge 0}\frac{1}{(2k+1)^2}=\frac{\pi^2}{8}$ (convergence dominée + $\sum 1/n^2=\pi^2/6$).
 - **Exercice II** : $\ln''<0$ donc $\ln$ concave, d'où AM-GM $\sqrt[3]{abc}\le\frac{a+b+c}{3}$ ; $f(x,y)=x+y+\frac{1}{xy}$ a pour unique point critique $(1,1)$ et y atteint son **minimum global** $3$ (AM-GM sur $x$, $y$, $\frac{1}{xy}$, égalité si et seulement si $x=y=1$) ; pas de maximum.
-- **Partie I (Python)** : `factorielle` itérative ($n$ multiplications) ; `binom(30,10)` coûte $61$ multiplications, réductible à $20$ via $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ ($2p$ multiplications) ; `/` entre deux `int` renvoie un `float`, `//` un `int` exact ; relation de Pascal $\binom{n}{p}=\binom{n}{p-1}\frac{n-p+1}{p}$ et `binom_rec` récursive ; `bernoulli(n)` par la relation $\sum_{k=0}^{m}\binom{m+1}{k}b_k=0$ en flottants (`bernoulli(10)` $\approx\frac{5}{66}$).
+- **Partie I (Python)** : `factorielle` itérative ($n$ multiplications) ; `binom(30,10)` coûte $61$ multiplications, réductible à $20$ via $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ ($2p$ multiplications) ; `/` entre deux `int` renvoie un `float`, `//` un `int` exact ; relation $\binom{n}{p}=\frac{n}{p}\binom{n-1}{p-1}$ et `binom_rec` récursive ; `bernoulli(n)` par la relation $\sum_{k=0}^{m}\binom{m+1}{k}b_k=0$ en flottants (`bernoulli(10)` $\approx\frac{5}{66}$).
 - **Partie II (fonction $\zeta$)** : $\sum\frac{\ln n}{n^a}$ converge pour $a>1$ ($\ln n=o\bigl(n^{(a-1)/2}\bigr)$) ; $\zeta$ est $C^1$ sur $]1,+\infty[$, $\zeta'(x)=-\sum\frac{\ln n}{n^x}<0$ (convergence normale sur tout $[a,+\infty[$) ; **pas** de convergence uniforme sur $]1,+\infty[$ ; $\zeta(x)\to 1$ en $+\infty$ ; $\frac{1}{x-1}\le\zeta(x)\le\frac{1}{x-1}+1$ donc $\zeta(x)\sim\frac{1}{x-1}$ en $1^+$ ; $\zeta(x)^2=\sum\frac{d_n}{n^x}$ (Tonelli discret + partition $A=\bigcup_n A_n$).
 - **Partie III (produit eulérien)** : $P(X\in a\mathbb{N}^*)=a^{-s}$ ; divisibilité par un produit $\Longleftrightarrow$ par chaque facteur pour des entiers deux à deux premiers entre eux (lemme de Gauss + récurrence ; faux si seul le pgcd global vaut $1$ : $6,10,15\mid 30$ mais $900\nmid 30$) ; indépendance mutuelle des $[X\in a_i\mathbb{N}^*]$ ; $P(B_n)=\prod_{k=1}^{n}(1-p_k^{-s})$ et $\bigcap_n B_n=[X=1]$, d'où $\zeta(s)=\prod_p(1-p^{-s})^{-1}$ ; divergence de $\sum\frac{1}{p}$ : si elle convergeait, $u_n\to\ell\ge\zeta(s)$ pour tout $s>1$, contredisant $\zeta(s)\ge\frac{1}{s-1}\to+\infty$ en $1^+$.
-- **Méthodes à retenir** : intégration par parties avec passage à la limite sur le bord en $0^+$ ; convergence monotone pour sommer sous l'intégrale ; AM-GM par concavité de $\ln$ ; convergence normale sur les $[a,+\infty[$ mais pas sur $]1,+\infty[$ ; comparaison série/intégrale pour encadrer $\zeta$ ; Tonelli discret et regroupement par paquets ; indépendance via les produits de facteurs premiers et continuité décroissante d'une probabilité.
+- **Méthodes à retenir** : intégration par parties avec passage à la limite sur le bord en $0^+$ ; convergence dominée pour sommer sous l'intégrale ; AM-GM par concavité de $\ln$ ; convergence normale sur les $[a,+\infty[$ mais pas sur $]1,+\infty[$ ; comparaison série/intégrale pour encadrer $\zeta$ ; Tonelli discret et regroupement par paquets ; indépendance via les produits de facteurs premiers et continuité décroissante d'une probabilité.
 - **Limites** : aucune question ne dépend d'une figure (l'énoncé n'en comporte pas) ; quelques notations de la source extraite ont été restituées par le contexte (voir la revue) ; aucun résultat numérique non donné par l'énoncé n'a été inventé.

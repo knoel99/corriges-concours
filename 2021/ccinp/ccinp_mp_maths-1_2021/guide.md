@@ -4,17 +4,19 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques 1 du concours CCINP, filière MP, session 2021 (durée 4 h, **calculatrices interdites**). Le sujet comporte deux exercices et un problème, soit **20 questions** :
 
-- **Exercice I (Q1–Q2)** : analyse « classique » — une intégrale avec logarithme par intégration par parties ($I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t$), puis $\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t=\frac{\pi^2}{8}$ par série géométrique et convergence monotone, sachant que $\sum_{n\ge1}\frac{1}{n^2}=\frac{\pi^2}{6}$ ;
+- **Exercice I (Q1–Q2)** : analyse « classique » — une intégrale avec logarithme par intégration par parties ($I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t$), puis $\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t=\frac{\pi^2}{8}$ par série géométrique et convergence dominée, sachant que $\sum_{n\ge1}\frac{1}{n^2}=\frac{\pi^2}{6}$ ;
 - **Exercice II (Q3–Q4)** : concavité de $\ln$, inégalité arithmético-géométrique, puis extremum global de $f(x,y)=x+y+\frac{1}{xy}$ sur $]0,+\infty[^2$ ;
 - **Problème (Q5–Q20) — « Un peu d'arithmétique avec la fonction $\zeta$ de Riemann »**, en trois parties largement indépendantes : **Partie I** calcul en Python des nombres de Bernoulli (Q5–Q8) ; **Partie II** étude de $\zeta$ sur $]1,+\infty[$ : régularité $C^1$, monotonie, non-uniformité, limite en $+\infty$, équivalent en $1^+$, lien avec le nombre de diviseurs (Q9–Q14) ; **Partie III** produit eulérien via une variable aléatoire sur $\mathbb{N}^*$, puis divergence de $\sum 1/p$ (Q15–Q20).
 
-**Notions mobilisées** : intégration par parties et convergence monotone ; concavité et Jensen ; dérivées partielles, points critiques, extremums ; séries de Riemann, comparaison, comparaison logarithme/puissance ; convergence normale, dérivation terme à terme ; familles sommables (Tonelli discret, regroupement) ; probabilités discrètes, indépendance mutuelle, continuité décroissante ; récurrence, lemme de Gauss ; bases de Python (boucles, récursivité, `int`/`float`, `//` vs `/`).
+**Notions mobilisées** : intégration par parties et convergence dominée ; concavité et Jensen ; dérivées partielles, points critiques, extremums ; séries de Riemann, comparaison, comparaison logarithme/puissance ; convergence normale, dérivation terme à terme ; familles sommables (Tonelli discret, regroupement) ; probabilités discrètes, indépendance mutuelle, continuité décroissante ; récurrence, lemme de Gauss ; bases de Python (boucles, récursivité, `int`/`float`, `//` vs `/`).
 
-**Difficulté et gestion du temps** : 4 h pour 20 questions, donc environ 12 min par question en moyenne, mais le barème implicite récompense les questions courtes bien rédigées. **Questions abordables à ne pas manquer** : Q1, Q3, Q5, Q6 (décompte), Q9, Q12, Q15. **Questions de réflexion** : Q2 (justifier proprement la sommation terme à terme), Q11 (convergence uniforme ou non), Q13 (encadrement série/intégrale), Q16 (récurrence + contre-exemple), Q19–Q20 (produit eulérien et argument de divergence). Le code Python (Q5–Q8) se rédige au brouillon avec une attention particulière à l'indentation.
+**Difficulté et gestion du temps** : 4 h pour 20 questions, donc environ 12 min par question en moyenne. **Questions abordables à ne pas manquer** : Q1, Q3, Q5, Q6 (décompte), Q9, Q12, Q15. **Questions de réflexion** : Q2 (justifier proprement la sommation terme à terme), Q11 (convergence uniforme ou non), Q13 (encadrement série/intégrale), Q16 (récurrence + contre-exemple), Q19–Q20 (produit eulérien et argument de divergence). Le code Python (Q5–Q8) se rédige au brouillon avec une attention particulière à l'indentation.
 
 **Mode d'emploi de ce corrigé guidé** : chercher chaque question seul, lire l'indication en cas de blocage, réessayer, puis seulement ensuite lire la solution.
 
@@ -22,9 +24,13 @@
 
 ## Exercice I
 
-Deux questions d'analyse : l'une manipule une intégrale impropre avec un $\ln$ (intégration par parties), l'autre évalue une intégrale dont le dénominateur s'annule en $1$ (série géométrique + théorème de convergence monotone).
+Deux questions d'analyse : l'une manipule une intégrale impropre avec un $\ln$ (intégration par parties), l'autre évalue une intégrale dont le dénominateur s'annule en $1$ (série géométrique + théorème de convergence dominée).
 
-**Rappel de cours** : intégration par parties $\int u\,\mathrm{d}v=[uv]-\int v\,\mathrm{d}u$, ici sur $[\varepsilon,1]$ puis passage à la limite ; pour une fonction $g\ge 0$ décroissante, $\sum_{n\ge 2}g(n)\le\int_1^{+\infty}g\le\sum_{n\ge 1}g(n)$ ; série géométrique $\sum_{k\ge0}q^k=\frac{1}{1-q}$ pour $|q|<1$ ; théorème de convergence monotone : si $u_k\ge 0$ alors $\int\sum u_k=\sum\int u_k$ (même si la somme vaut $+\infty$) ; croissances comparées : $x^{\alpha}\ln x\to 0$ en $0^+$ pour tout $\alpha>0$.
+**Rappel de cours** : intégration par parties $\int u\,\mathrm{d}v=[uv]-\int v\,\mathrm{d}u$, ici sur $[\varepsilon,1]$ puis passage à la limite ; pour une fonction $g\ge 0$ décroissante, $\sum_{n\ge 2}g(n)\le\int_1^{+\infty}g\le\sum_{n\ge 1}g(n)$ ; série géométrique $\sum_{k\ge0}q^k=\frac{1}{1-q}$ pour $|q|<1$.
+
+Le théorème de convergence dominée permet de passer à la limite sous l'intégrale si les fonctions sont continues par morceaux, convergent simplement vers une fonction continue par morceaux et admettent en valeur absolue un majorant intégrable commun.
+
+Croissances comparées : $x^{\alpha}\ln x\to 0$ en $0^+$ pour tout $\alpha>0$.
 
 ### Q1
 > [!INDICATION]
@@ -58,7 +64,7 @@ $$\boxed{I_k=\int_0^1 t^{2k}\ln t\,\mathrm{d}t=-\frac{1}{(2k+1)^2}}$$
 > Intégrabilité : traiter séparément le voisinage de $0$ (comparer $|f|$ à $-\ln t$) et celui de $1$ (donner un équivalent simple de $\frac{\ln t}{t^2-1}$).
 
 > [!INDICATION]
-> Calcul : écrire $\frac{1}{t^2-1}$ comme série géométrique en $t^2$, faire apparaître une série de fonctions positives, appliquer la convergence monotone, utiliser Q1 puis la valeur de $\sum 1/n^2$ fournie par l'énoncé.
+> Calcul : écrire $\frac{1}{t^2-1}$ comme série géométrique en $t^2$, majorer les sommes partielles de la série obtenue pour $f$ et appliquer la convergence dominée. Utiliser Q1 puis la valeur de $\sum 1/n^2$ fournie par l'énoncé.
 
 #### Solution
 **Intégrabilité.** Au voisinage de $0$ : pour $t\in\,]0,\frac12]$, $1-t^2\ge\frac34$, donc
@@ -69,15 +75,22 @@ et $-\ln t$ est intégrable sur $]0,1]$ (Q1 avec $k=0$) : $f$ est intégrable au
 
 $$f(t)=\frac{\ln t}{t-1}\cdot\frac{1}{t+1}\xrightarrow[t\to 1^-]{}\frac{1}{2}$$
 
-: $f$ est prolongeable par continuité en $1$ (par $\frac12$), donc intégrable sur $]0,1[$.
+Ainsi, $f$ est prolongeable par continuité en $1$ (par $\frac12$), donc intégrable sur $]0,1[$.
 
 **Calcul.** Pour $t\in\,]0,1[$ : $\frac{1}{t^2-1}=-\frac{1}{1-t^2}=-\sum_{k=0}^{+\infty}t^{2k}$ (série géométrique), donc
 
 $$f(t)=\sum_{k=0}^{+\infty}(-\ln t)\,t^{2k}$$
 
-avec des termes tous positifs sur $]0,1[$. Par le théorème de convergence monotone :
+avec des termes tous positifs sur $]0,1[$. Les sommes partielles $S_N(t)=\sum_{k=0}^N(-\ln t)\,t^{2k}$ sont continues et convergent simplement vers $f$. Comme $0\le S_N\le f$ et que $f$ est continue et intégrable, le théorème de convergence dominée donne
 
-$$\int_0^1 f(t)\,\mathrm{d}t=\sum_{k=0}^{+\infty}\int_0^1(-\ln t)\,t^{2k}\,\mathrm{d}t=\sum_{k=0}^{+\infty}\frac{1}{(2k+1)^2}$$
+$$
+\begin{aligned}
+\int_0^1 f(t)\,\mathrm{d}t
+&=\lim_{N\to+\infty}\int_0^1 S_N(t)\,\mathrm{d}t\\
+&=\sum_{k=0}^{+\infty}\int_0^1(-\ln t)\,t^{2k}\,\mathrm{d}t\\
+&=\sum_{k=0}^{+\infty}\frac{1}{(2k+1)^2}
+\end{aligned}
+$$
 
 d'après Q1. Enfin
 
@@ -86,27 +99,27 @@ $$\sum_{k=0}^{+\infty}\frac{1}{(2k+1)^2}=\sum_{n=1}^{+\infty}\frac{1}{n^2}-\sum_
 $$\boxed{\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t=\frac{\pi^2}{8}}$$
 
 > [!METHODE]
-> Pour sommer sous une intégrale une série de fonctions : vérifier que les termes sont de signe constant, puis appliquer la convergence monotone — aucune hypothèse d'uniformité n'est requise.
+> Pour une série de fonctions positives, chaque somme partielle est majorée par la somme de la série. Une fois l'intégrabilité de cette somme établie, on dispose du majorant nécessaire à la convergence dominée.
 
 > [!PIEGE]
-> Ne pas écrire « la série converge normalement donc on peut intégrer terme à terme sur $]0,1[$ » : la convergence normale échoue au voisinage de $1$ ; c'est la positivité des termes qui sauve ici.
+> La convergence normale échoue même au voisinage de $1$. En effet, pour $k\ge 1$, le terme d'indice $k$ vaut $\frac{1}{2ek}$ en $t_k=e^{-1/(2k)}$. Comme $t_k\to1^-$, la série des normes uniformes diverge par comparaison avec la série harmonique.
 
 #### Compléments de cours — Exercice I (intégrales impropres, séries)
 
-**Intégrales de la forme $\int_0^1 t^{\alpha}\ln t\,\mathrm{d}t$.** Pour $\alpha>-1$, l'intégration par parties donne $\int_0^1 t^{\alpha}\ln t\,\mathrm{d}t=-\frac{1}{(\alpha+1)^2}$ (Q1, $\alpha=2k$). L'existence vient de ce que $t^{\alpha+1}\ln t\to 0$ en $0^+$ (et de la comparaison avec $-\ln t$ si $\alpha\ge 0$).
+**Intégrales de la forme $\int_0^1 t^{\alpha}\ln t\,\mathrm{d}t$.** Pour $\alpha>-1$, l'intégration par parties donne $\int_0^1 t^{\alpha}\ln t\,\mathrm{d}t=-\frac{1}{(\alpha+1)^2}$ (Q1, $\alpha=2k$). En effet, le terme de bord $t^{\alpha+1}\ln t$ tend vers $0$ en $0^+$ et l'intégrale restante $\int_0^1 t^\alpha\,\mathrm{d}t$ converge pour $\alpha>-1$.
 
-**Série géométrique et positivité.** Sur $]0,1[$, $\frac{1}{1-t^2}=\sum_{k\ge0}t^{2k}$ ; multipliée par $-\ln t\ge 0$, chaque terme est positif, ce qui autorise la sommation sous l'intégrale par convergence monotone (Q2). On aboutit aux sommes « sommes sur les impairs » : $\sum_{k\ge0}\frac{1}{(2k+1)^2}=\frac{\pi^2}{8}$, cohérent avec $\sum\frac{1}{n^2}=\frac{\pi^2}{6}$ puisque $\sum_{k\ge1}\frac{1}{(2k)^2}=\frac14\cdot\frac{\pi^2}{6}$.
+**Série géométrique et positivité.** Sur $]0,1[$, $\frac{1}{1-t^2}=\sum_{k\ge0}t^{2k}$ ; après multiplication par $-\ln t$, les sommes partielles sont comprises entre $0$ et la fonction intégrable $f$ (Q2). La convergence dominée ramène le calcul à la somme sur les impairs $\sum_{k\ge0}\frac{1}{(2k+1)^2}=\frac{\pi^2}{8}$, en accord avec $\sum\frac{1}{n^2}=\frac{\pi^2}{6}$ puisque $\sum_{k\ge1}\frac{1}{(2k)^2}=\frac14\cdot\frac{\pi^2}{6}$.
 
 ## Exercice II
 
-Deux questions qui se répondent avec le même outil : la concavité de $\ln$. **Rappel de cours** : $f$ concave sur un intervalle $I$ signifie $f''\le 0$ (si $f$ est $C^2$), et équivaut à l'inégalité de Jensen $f\bigl(\frac{x+y}{2}\bigr)\ge\frac{f(x)+f(y)}{2}$, généralisable à $n$ points ; pour une fonction $C^1$ sur un ouvert de $\mathbb{R}^2$, les points critiques annulent les deux dérivées partielles.
+Deux questions qui se répondent avec le même outil : la concavité de $\ln$. **Rappel de cours** : $f$ concave sur un intervalle $I$ signifie $f''\le 0$ (si $f$ est $C^2$), et se traduit pour tous $x,y\in I$ et $\lambda\in[0,1]$ par $f(\lambda x+(1-\lambda)y)\ge\lambda f(x)+(1-\lambda)f(y)$ ; pour une fonction $C^1$ sur un ouvert de $\mathbb{R}^2$, les points critiques annulent les deux dérivées partielles.
 
 ### Q3
 > [!INDICATION]
 > Justifier la concavité de $\ln$ par le signe de sa dérivée seconde.
 
 > [!INDICATION]
-> Appliquer la définition de la concavité (Jensen à trois points) à $\ln(a)$, $\ln(b)$, $\ln(c)$, puis passer à l'exponentielle.
+> Appliquer l'inégalité de Jensen à la fonction $\ln$ aux points $a,b,c$ avec des poids égaux, puis passer à l'exponentielle.
 
 #### Solution
 $\ln$ est de classe $C^2$ sur $]0,+\infty[$ et $\ln''(x)=-\frac{1}{x^2}<0$ : $\ln$ est **concave** sur $]0,+\infty[$. Par concavité (Jensen à trois points de même poids), pour $a,b,c>0$ :
@@ -118,7 +131,7 @@ Comme $\exp$ est croissante :
 $$\boxed{\sqrt[3]{abc}\le\frac{a+b+c}{3}}$$
 
 > [!METHODE]
-> Inégalité arithmético-géométrique : la démontrer en une ligne par concavité de $\ln$, c'est plus rapide et plus général que toute récurrence.
+> La concavité de $\ln$ permet d'obtenir de la même façon l'inégalité arithmético-géométrique pour $n$ réels strictement positifs, avec les poids $1/n$.
 
 ### Q4
 > [!INDICATION]
@@ -140,7 +153,7 @@ D'après Q3 (AM-GM) appliquée aux trois réels strictement positifs $x$, $y$ et
 
 $$f(x,y)=x+y+\frac{1}{xy}\ge 3\sqrt[3]{x\cdot y\cdot\frac{1}{xy}}=3=f(1,1)$$
 
-avec égalité si et seulement si $x=y=\frac{1}{xy}$, c'est-à-dire $x=y=1$. Ainsi $f$ admet un **minimum global** en $(1,1)$ :
+Ainsi $f$ admet un **minimum global** en $(1,1)$. Tout point où ce minimum est atteint est critique puisque $f$ est différentiable sur un ouvert. Le minimum est donc atteint uniquement en $(1,1)$.
 
 $$\boxed{\min_{]0,+\infty[^2}f=f(1,1)=3}$$
 
@@ -153,11 +166,13 @@ Il n'y a pas de maximum : $f(x,1)=x+1+\frac{1}{x}\to+\infty$ quand $x\to+\infty$
 
 **Concavité et Jensen.** $f$ concave sur $I$ équivaut, pour $C^2$, à $f''\le 0$ ; Jensen : $f\bigl(\sum\lambda_i x_i\bigr)\ge\sum\lambda_i f(x_i)$ pour des poids $\lambda_i\ge 0$ de somme $1$. Avec $f=\ln$, on retrouve AM-GM : $\ln\frac{a+b+c}{3}\ge\frac{\ln a+\ln b+\ln c}{3}$ (Q3).
 
-**Extremums d'une fonction de deux variables.** Sur un ouvert, les extremums locaux sont à chercher parmi les points critiques (gradient nul). Pour un extremum **global**, une inégalité valable partout (ici AM-GM) est plus sûre que l'étude locale : $f(x,y)\ge 3$ sur tout l'ouvert, avec égalité en $(1,1)$ (Q4). L'absence de maximum se voit sur une direction tendant vers l'infini.
+**Extremums d'une fonction de deux variables.** Sur un ouvert, les extremums locaux d'une fonction différentiable sont à chercher parmi les points critiques (gradient nul). Pour un extremum **global**, une inégalité valable partout (ici AM-GM) est plus sûre que l'étude locale : $f(x,y)\ge 3$ sur tout l'ouvert, avec égalité en $(1,1)$ (Q4). L'absence de maximum se voit sur une direction tendant vers l'infini.
 
 ## Problème — Partie I : algorithmique (nombres de Bernoulli, calcul de ζ aux entiers pairs)
 
-Cette partie est « informatique pour tous » : on programme le calcul exact approché des nombres de Bernoulli $b_n$ définis par $b_0=1$ et, pour $n\ge1$, $b_n=-\frac{1}{n+1}\sum_{k=0}^{n-1}\binom{n+1}{k}b_k$, sachant la formule d'Euler $\zeta(2k)=\frac{(-1)^{k+1}2^{2k-1}\pi^{2k}b_{2k}}{(2k)!}$ ($k\ge1$). **Rappel de cours Python** : `range(1, n+1)` itère sur $1,\dots,n$ ; `//` est la division entière (exacte ici), `/` renvoie un `float` ; une boucle de $n$ tours effectue $n$ multiplications si le corps contient une multiplication ; récursivité avec cas de base.
+Cette partie est « informatique pour tous » : on programme le calcul approché des nombres de Bernoulli $b_n$ définis par $b_0=1$ et, pour $n\ge1$, $b_n=-\frac{1}{n+1}\sum_{k=0}^{n-1}\binom{n+1}{k}b_k$, sachant la formule d'Euler $\zeta(2k)=\frac{(-1)^{k+1}2^{2k-1}\pi^{2k}b_{2k}}{(2k)!}$ ($k\ge1$).
+
+**Rappel de cours Python** : `range(1, n+1)` itère sur $1,\dots,n$ ; `//` est la division entière (exacte ici), `/` renvoie un `float` ; une boucle de $n$ tours effectue $n$ multiplications si le corps contient une multiplication ; récursivité avec cas de base.
 
 ### Q5
 > [!INDICATION]
@@ -179,7 +194,7 @@ La boucle étant vide pour $n=0$, on a bien `factorielle(0) == 1`. La fonction r
 > Compter : combien de multiplications fait un appel `factorielle(m)` ? Appliquer à m = 30, 10, 20, sans oublier la multiplication du dénominateur.
 
 > [!INDICATION]
-> Pour diviser par deux ce coût, écrire C(n,p) comme produit de p termes divisé par p! (penser que n!/(n−p)! est un produit de p facteurs) ; compter alors les multiplications. Quel type renvoie `/` entre deux `int` en Python 3, au contraire de `//` ?
+> Pour réduire ce coût, écrire $\binom{n}{p}$ comme un produit de $p$ termes divisé par $p!$. Combien de facteurs reste-t-il dans $n!/(n-p)!$ après simplification ? Quel type renvoie `/` entre deux `int` en Python 3, au contraire de `//` ?
 
 #### Solution
 `factorielle(m)` effectue $m$ multiplications (une par tour de boucle). L'appel `binom(30, 10)` exécute `factorielle(30)`, `factorielle(10)` et `factorielle(20)`, soit $30+10+20=60$ multiplications, plus une multiplication pour `factorielle(p)*factorielle(n-p)` dans la dernière ligne (la division `//` n'est pas une multiplication) :
@@ -188,24 +203,31 @@ $$\boxed{\text{61 multiplications}}$$
 
 Pour réduire à $20$ : utiliser $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ (car $\frac{n!}{(n-p)!}=\prod_{k=0}^{p-1}(n-k)$). Le produit décroissant au numérateur se calcule en $p$ multiplications (boucle de $p$ tours à partir de $1$) et $p!$ en $p$ multiplications, soit $2p$ multiplications au total, la division finale `//` étant exacte : pour $(n,p)=(30,10)$, on obtient $2\times 10=20$ multiplications. (On peut de plus remplacer $p$ par $n-p$ grâce à $\binom{n}{p}=\binom{n}{n-p}$, ce qui ramène à $2\min(p,n-p)$.)
 
-Si la dernière ligne est remplacée par `return factorielle(n)/(factorielle(p)*factorielle(n-p))`, l'opérateur `/` appliqué à deux `int` renvoie un **`float`** en Python 3 : le résultat serait une valeur approchée (flottante) de $\binom{n}{p}$, et non l'entier exact — avec un risque d'arrondi dès que $\binom{n}{p}>2^{53}$.
+Si la dernière ligne est remplacée par `return factorielle(n)/(factorielle(p)*factorielle(n-p))`, l'opérateur `/` appliqué à deux `int` renvoie un **`float`** en Python 3. Ici, `30045015.0` représente exactement $\binom{30}{10}$. Pour des coefficients supérieurs à $2^{53}$, un arrondi est possible.
 
 > [!PIEGE]
 > Ne pas confondre `//` (division entière, renvoie un `int` exact) et `/` (division flottante, renvoie un `float` même entre deux entiers) : c'est la question-piège classique de Python 3.
 
 ### Q7
 > [!INDICATION]
-> Écrire le quotient $\binom{n}{p}/\binom{n}{p-1}$ avec les factorielles et simplifier (penser que $(n-p+1)!=(n-p+1)(n-p)!$ et $p!=p(p-1)!$).
+> Écrire le quotient $\binom{n}{p}/\binom{n-1}{p-1}$ avec les factorielles. Quels facteurs restent après simplification ?
 
 > [!INDICATION]
 > Pour `binom_rec`, écrire un cas de base (p = 0, et le cas hors bornes), puis l'appel récursif ; justifier que le `//` final tombe juste.
 
 #### Solution
-Pour $n\ge p\ge 1$ :
+Pour $n\ge p\ge 1$, la définition factorielle donne
 
-$$\binom{n}{p-1}\cdot\frac{n-p+1}{p}=\frac{n!}{(p-1)!\,(n-p+1)!}\cdot\frac{n-p+1}{p}=\frac{n!}{p!\,(n-p)!}=\binom{n}{p}$$
+$$
+\begin{aligned}
+\frac{n}{p}\binom{n-1}{p-1}
+&=\frac{n}{p}\frac{(n-1)!}{(p-1)!\,(n-p)!}\\
+&=\frac{n!}{p!\,(n-p)!}\\
+&=\binom{n}{p}.
+\end{aligned}
+$$
 
-$$\boxed{\binom{n}{p}=\binom{n}{p-1}\cdot\frac{n-p+1}{p}}$$
+$$\boxed{\binom{n}{p}=\frac{n}{p}\binom{n-1}{p-1}}$$
 
 Fonction récursive :
 
@@ -215,13 +237,13 @@ def binom_rec(n, p):
         return 0
     if p == 0:
         return 1
-    return binom_rec(n, p - 1) * (n - p + 1) // p
+    return n * binom_rec(n - 1, p - 1) // p
 ```
 
-La division `//` est exacte car $\binom{n}{p-1}(n-p+1)=p\binom{n}{p}$ est un multiple de $p$.
+La division `//` est exacte car $n\binom{n-1}{p-1}=p\binom{n}{p}$. À chaque appel récursif, $p$ diminue d'une unité jusqu'au cas de base $\binom{n-p}{0}=1$.
 
 > [!METHODE]
-> Relation de Pascal multiplicative $\binom{n}{p}=\binom{n}{p-1}\frac{n-p+1}{p}$ : à préférer à la formule avec trois factorielles dès que l'on veut éviter les grands calculs intermédiaires.
+> Multiplier le résultat de l'appel récursif par `n` avant de diviser par `p`. Le quotient `n // p` calculé seul peut perdre le reste de la division.
 
 ### Q8
 > [!INDICATION]
@@ -248,22 +270,28 @@ def bernoulli(n):
     return b[n]
 ```
 
-Exemple : `bernoulli(10)` renvoie `0.0757575757575758`, valeur approchée de $b_{10}=\frac{5}{66}$ (les $b_m$ étant stockés en `float`, le résultat est une valeur approchée du rationnel $b_n$).
+Avec la fonction `binomial` de l'énoncé, ce code renvoie `0.07575757575757645` pour `bernoulli(10)`. Les arrondis intermédiaires expliquent l'écart avec `0.07575757575757576`, valeur flottante de $b_{10}=\frac{5}{66}$ donnée dans l'énoncé.
 
 > [!PIEGE]
-> Avec la définition de l'énoncé, $b_1=-\frac{1}{2}$ (et non $+\frac{1}{2}$) : c'est la convention cohérente avec la formule d'Euler de l'énoncé, $\zeta(2)=\frac{\pi^2}{6}$ redemandant $b_2=\frac{1}{6}$.
+> Au rang $m=1$, la récurrence de l'énoncé donne $1+2b_1=0$, donc $b_1=-\frac12$. La formule d'Euler ne fait intervenir que les indices pairs et ne permet pas à elle seule de fixer le signe de $b_1$.
 
 #### Compléments de cours — Partie I (Python et nombres de Bernoulli)
 
 **Coût d'un algorithme naïf.** `factorielle(n)` par boucle coûte $n$ multiplications ; `binom(n,p)` par trois factorielles coûte $n+p+(n-p)+1=2n+1$ multiplications (Q6 : 61 pour (30,10)). En écrivant $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$, on tombe à $2p$ multiplications (20 pour (30,10)), et même $2\min(p,n-p)$ par symétrie (Q6).
 
-**`int` exact contre `float` approché.** En Python 3, `//` renvoie un `int` (exact, taille arbitraire), `/` renvoie un `float` (53 bits de mantisse, donc approché au-delà de $2^{53}$) : d'où `//` dans `binom` et le type `float` du résultat de `bernoulli` (Q6, Q8).
+**Division de deux entiers.** En Python 3, entre deux `int`, `//` renvoie un `int` (exact, taille arbitraire), `/` renvoie un `float` (53 bits de précision, donc certains entiers au-delà de $2^{53}$ sont arrondis) : d'où `//` dans `binom` et le type `float` du résultat de `bernoulli` (Q6, Q8).
 
 **Nombres de Bernoulli.** Définis par $\sum_{k=0}^{m}\binom{m+1}{k}b_k=0$ pour $m\ge1$ avec $b_0=1$ : $b_1=-\frac12$, $b_2=\frac16$, $b_4=-\frac{1}{30}$, $b_6=\frac{1}{42}$, $b_8=-\frac{1}{30}$, $b_{10}=\frac{5}{66}$ ; les $b_{2k+1}$ sont nuls pour $k\ge1$. La formule d'Euler de l'énoncé donne alors les valeurs exactes de $\zeta(2k)$, par exemple $\zeta(2)=\frac{\pi^2}{6}$, $\zeta(4)=\frac{\pi^4}{90}$.
 
 ## Problème — Partie II : généralités sur la fonction ζ
 
-On étudie $\zeta(x)=\sum_{n=1}^{+\infty}\frac{1}{n^x}=\sum f_n(x)$ sur $]1,+\infty[$, avec $f_n(x)=n^{-x}$. **Rappel de cours** : convergence normale de $\sum u_n$ sur $I$ = convergence de $\sum\sup_I|u_n|$ (entraîne la convergence uniforme et la continuité de la somme si les $u_n$ sont continues) ; théorème de dérivation terme à terme : si $\sum u_n$ converge simplement, $\sum u_n'$ converge normalement, alors la somme est $C^1$ et $(\sum u_n)'=\sum u_n'$ ; série de Riemann $\sum n^{-a}$ converge ssi $a>1$ ; comparaison : $\ln n=o(n^{\alpha})$ pour tout $\alpha>0$ ; pour $g\ge0$ décroissante, $\sum_{n\ge2}g(n)\le\int_1^{+\infty}g(t)\,\mathrm{d}t\le\sum_{n\ge1}g(n)$.
+On étudie $\zeta(x)=\sum_{n=1}^{+\infty}\frac{1}{n^x}=\sum f_n(x)$ sur $]1,+\infty[$, avec $f_n(x)=n^{-x}$.
+
+**Rappel de cours** : convergence normale de $\sum u_n$ sur $I$ = convergence de $\sum\sup_I|u_n|$ (entraîne la convergence uniforme et la continuité de la somme si les $u_n$ sont continues).
+
+Pour appliquer le théorème de dérivation terme à terme, il suffit que les $u_n$ soient de classe $C^1$ sur un intervalle, que $\sum u_n$ y converge simplement et que $\sum u_n'$ y converge normalement. La somme est alors $C^1$ et $(\sum u_n)'=\sum u_n'$.
+
+La série de Riemann $\sum n^{-a}$ converge ssi $a>1$ ; comparaison : $\ln n=o(n^{\alpha})$ pour tout $\alpha>0$ ; pour $g\ge0$ décroissante, $\sum_{n\ge2}g(n)\le\int_1^{+\infty}g(t)\,\mathrm{d}t\le\sum_{n\ge1}g(n)$.
 
 ### Q9
 > [!INDICATION]
@@ -278,7 +306,7 @@ Comme $\alpha>1$, la série de Riemann $\sum\frac{1}{n^{\alpha}}$ converge : par
 
 ### Q10
 > [!INDICATION]
-> Se placer sur un segment $[a,+\infty[$ avec a > 1 : y a-t-il convergence normale de $\sum f_n$ ? de $\sum f_n'$ (utiliser Q9) ?
+> Se placer sur une demi-droite $[a,+\infty[$ avec $a>1$. Les séries $\sum f_n$ et $\sum f_n'$ y convergent-elles normalement ? Utiliser Q9.
 
 > [!INDICATION]
 > Conclure par le théorème de dérivation terme à terme sur chaque $[a,+\infty[$, puis sur $]1,+\infty[$ ; le signe de $\zeta'$ donne la monotonie.
@@ -296,14 +324,14 @@ Ceci valant pour tout $a>1$, $\zeta$ est $C^1$ sur $]1,+\infty[$. De plus, pour 
 
 $$\zeta'(x)<0$$
 
-: $\zeta$ est strictement décroissante (donc décroissante) sur $]1,+\infty[$.
+Ainsi, $\zeta$ est strictement décroissante (donc décroissante) sur $]1,+\infty[$.
 
 > [!METHODE]
-> Pour la régularité d'une série de fonctions sur un ouvert non compact $]1,+\infty[$ : montrer la convergence normale sur chaque $[a,+\infty[$ ($a>1$) suffit, car tout point de l'ouvert est intérieur à un tel segment.
+> Pour établir que $\zeta$ est de classe $C^1$, on applique le théorème de dérivation terme à terme sur chaque demi-droite $[a,+\infty[$ avec $a>1$. Tout $x>1$ est intérieur à l'une d'elles, car on peut choisir $1<a<x$.
 
 ### Q11
 > [!INDICATION]
-> Penser au critère de Cauchy uniforme, ou à la contraposée « limite uniforme de fonctions bornées est bornée » : $\zeta$ est-elle bornée au voisinage de $1^+$ ?
+> Chaque somme partielle est bornée sur $]1,+\infty[$. Si la convergence était uniforme, que pourrait-on en déduire pour $\zeta$ ?
 
 > [!INDICATION]
 > Minorer $\zeta(x)$ par une intégrale (comparer la série à $\int_1^{+\infty}t^{-x}\,\mathrm{d}t$) pour voir que $\zeta(x)\to+\infty$ quand $x\to1^+$.
@@ -354,7 +382,7 @@ En sommant sur $n\ge 2$ (séries et intégrales convergent) :
 
 $$\int_2^{+\infty}\frac{\mathrm{d}t}{t^x}\le\sum_{n=2}^{+\infty}\frac{1}{n^x}\le\int_1^{+\infty}\frac{\mathrm{d}t}{t^x}$$
 
-c'est-à-dire $I(x)-1\le\zeta(x)-1\le I(x)$, d'où
+Comme $t^{-x}\le 1$ sur $[1,2]$, on a $\int_1^2 t^{-x}\,\mathrm{d}t\le 1$. Ainsi, $\int_2^{+\infty}t^{-x}\,\mathrm{d}t\ge I(x)-1$, d'où, en ajoutant $1$ à l'encadrement de la somme,
 
 $$I(x)\le\zeta(x)\le I(x)+1$$
 
@@ -372,7 +400,7 @@ $$\boxed{\zeta(x)\underset{x\to 1^+}{\sim}\frac{1}{x-1}}$$
 > Montrer d'abord la sommabilité de la famille double par le théorème de Tonelli pour les séries à termes positifs (la sommer « par lignes puis par colonnes »).
 
 > [!INDICATION]
-> Pour la somme, utiliser la partition $A=\bigcup_{n\ge1}A_n$ avec $A_n=\{ab=n\}$ (regroupement licite car la famille est sommable) et compter $\mathrm{Card}(A_n)$.
+> Pour la somme, utiliser la partition $A=\bigcup_{n\ge1}A_n$ avec $A_n=\{(a,b)\in A:ab=n\}$ (regroupement licite car la famille est sommable) et compter $\mathrm{Card}(A_n)$.
 
 #### Solution
 Soit $x>1$. La famille $\bigl((ab)^{-x}\bigr)_{(a,b)\in A}$ est à termes positifs ; par le théorème de Tonelli pour les séries :
@@ -386,11 +414,13 @@ $$\zeta(x)^2=\sum_{n=1}^{+\infty}\sum_{(a,b)\in A_n}\frac{1}{n^x}=\sum_{n=1}^{+\
 $$\boxed{\zeta(x)^2=\sum_{n=1}^{+\infty}\frac{d_n}{n^x}}$$
 
 > [!METHODE]
-> Pour sommer une famille indexée par $\mathbb{N}^*\times\mathbb{N}^*$ : Tonelli (positif) d'abord pour la sommabilité, puis regroupement par paquets $ab=n$ — exactement comme un produit de Cauchy de séries.
+> Pour cette famille positive, établir d'abord la sommabilité en sommant par lignes, puis regrouper les termes par paquets $ab=n$. Dans le produit de Cauchy, les paquets sont définis par $a+b=n$.
 
 #### Compléments de cours — Partie II (séries de fonctions, familles sommables)
 
-**Convergence normale et uniforme.** $\sum u_n$ converge normalement sur $I$ si $\sum\|u_n\|_{\infty,I}$ converge ; cela entraîne convergence uniforme, continuité de la somme, et — avec la convergence simple + normale des dérivées — la dérivabilité terme à terme (Q10). Sur $]1,+\infty[$, la normale échoue en $1^+$ (Q11) : le reste $\sum_{n>N}n^{-x}$ n'est pas uniformément petit car $\zeta(x)\ge\frac{1}{x-1}\to+\infty$.
+**Convergence normale et uniforme.** $\sum u_n$ converge normalement sur $I$ si $\sum\|u_n\|_{\infty,I}$ converge ; cela entraîne la convergence uniforme. Si les $u_n$ sont continues, la somme est alors continue. Si les $u_n$ sont de classe $C^1$ sur l'intervalle $I$ et que la série des dérivées converge aussi normalement, on peut dériver terme à terme (Q10).
+
+En Q11, la convergence sur $]1,+\infty[$ n'est même pas uniforme. Pour tout $N$ fixé, le reste $\sum_{n>N}n^{-x}$ est minoré par $\frac{1}{x-1}-N$, qui tend vers $+\infty$ en $1^+$.
 
 **Comportement de $\zeta$.** Décroissante, $C^1$, $\zeta'(x)=-\sum\frac{\ln n}{n^x}$ (Q10) ; $\zeta(x)\to 1$ en $+\infty$ (Q12) ; $\zeta(x)\sim\frac{1}{x-1}$ en $1^+$ (Q13), par l'encadrement série/intégrale $\frac{1}{x-1}\le\zeta(x)\le\frac{1}{x-1}+1$.
 
@@ -421,7 +451,7 @@ $$\boxed{P(X\in a\mathbb{N}^*)=\frac{1}{a^s}}$$
 > Commencer par le lemme : si $u\mid N$, $v\mid N$ et $\gcd(u,v)=1$, alors $uv\mid N$ (utiliser le lemme de Gauss).
 
 > [!INDICATION]
-> Récurrence sur n : au rang n, poser P = a₁⋯aₙ₋₁, appliquer l'hypothèse de récurrence à P, vérifier que pgcd(P, aₙ) = 1 grâce à la coprimalité deux à deux, conclure avec le lemme. Pour la réciproque, tester un contre-exemple avec seulement pgcd global égal à 1 (penser à 6, 10, 15).
+> Appliquer l'hypothèse de récurrence à $a_1,\dots,a_{n-1}$. Vérifier que $P=a_1\cdots a_{n-1}$ est premier avec $a_n$, puis conclure avec le lemme. Pour tester si un PGCD global égal à $1$ suffit, chercher un multiple commun de $6$, $10$ et $15$ inférieur à leur produit.
 
 #### Solution
 **Lemme.** Si $u\mid N$, $v\mid N$ et $\gcd(u,v)=1$, alors $uv\mid N$ : en effet $N=uk$ avec $v\mid uk$ et $\gcd(v,u)=1$, donc $v\mid k$ (lemme de Gauss), d'où $N=uv\ell$.
@@ -476,7 +506,7 @@ $$P(B_n)=\prod_{k=1}^{n}\Bigl(1-P(X\in p_k\mathbb{N}^*)\Bigr)=\prod_{k=1}^{n}\Bi
 > $(B_n)$ est décroissante : appliquer la continuité décroissante de $P$, puis Q18 et $P(X=1)=\frac{1}{\zeta(s)}$ ; inverser pour obtenir le produit eulérien.
 
 #### Solution
-Si $\omega\in\bigcap_{n\ge 1}B_n$, alors $X(\omega)$ n'est divisible par aucun nombre premier ; or tout entier $m\ge 2$ admet un diviseur premier, donc $X(\omega)=1$. Ainsi
+Si $\omega\in\bigcap_{n\ge 1}B_n$, alors $X(\omega)$ n'est divisible par aucun nombre premier ; or tout entier $m\ge 2$ admet un diviseur premier, donc $X(\omega)=1$. Réciproquement, comme aucun nombre premier ne divise $1$, tout $\omega$ tel que $X(\omega)=1$ appartient à chaque $B_n$. Ainsi
 
 $$\bigcap_{n\ge 1}B_n=[X=1]$$
 
@@ -494,13 +524,17 @@ $$\boxed{\zeta(s)=\lim_{n\to+\infty}\prod_{k=1}^{n}\frac{1}{1-\frac{1}{p_k^s}}}$
 
 ### Q20
 > [!INDICATION]
-> Pour la convergence de $(u_n)$ : passer au logarithme, utiliser $-\ln(1-x)\sim x$ (et $-\ln(1-x)\le 2x$ près de 0) et l'hypothèse de convergence de $\sum 1/p_k$.
+> Pour étudier la convergence de $(u_n)$, passer au logarithme et utiliser $-\ln(1-x)\sim x$ quand $x\to 0^+$ avec l'hypothèse de convergence de $\sum 1/p_k$.
 
 > [!INDICATION]
 > Comparer, pour $s>1$, chaque facteur $\frac{1}{1-p_k^{-s}}$ à $\frac{1}{1-1/p_k}$ (penser que $p_k^{-s}\le p_k^{-1}$) : on obtient $\zeta(s)\le\ell$ pour tout $s>1$ grâce à Q19. Conclure par l'absurde avec l'équivalent de Q13 en $1^+$.
 
 #### Solution
-Raisonnons par l'absurde en supposant la série $\sum_p\frac{1}{p}$ convergente. Alors $\frac{1}{p_k}\to 0$ et, comme $-\ln(1-x)\le 2x$ pour $0\le x\le\frac{1}{2}$ (avec $-\ln(1-x)\sim x$), la série à termes positifs $\sum_k\ln\frac{1}{1-1/p_k}=-\sum_k\ln\bigl(1-\frac{1}{p_k}\bigr)$ converge par comparaison avec $\sum_k\frac{1}{p_k}$. Donc $\ln u_n=\sum_{k=1}^{n}\ln\frac{1}{1-1/p_k}$ admet une limite finie $L\in\mathbb{R}$, et
+Raisonnons par l'absurde en supposant la série $\sum_p\frac{1}{p}$ convergente. Comme $\frac{1}{p_k}\to 0$, on a
+
+$$-\ln\left(1-\frac{1}{p_k}\right)\underset{k\to+\infty}{\sim}\frac{1}{p_k}.$$
+
+Par équivalence de termes positifs, la série $\sum_k\bigl[-\ln(1-1/p_k)\bigr]$ converge. Donc $\ln u_n=\sum_{k=1}^{n}\ln\frac{1}{1-1/p_k}$ admet une limite finie $L\in\mathbb{R}$, et
 
 $$u_n=\prod_{k=1}^{n}\frac{1}{1-\frac{1}{p_k}}\xrightarrow[n\to+\infty]{}\ell:=e^{L}>0$$
 
@@ -521,20 +555,20 @@ $$\boxed{\text{La série }\sum_{p\text{ premier}}\frac{1}{p}\text{ diverge.}}$$
 
 **Divisibilité et indépendance.** Pour des entiers deux à deux premiers entre eux, « divisible par chacun » équivaut à « divisible par le produit » (lemme de Gauss + récurrence, Q16) ; appliqué à $N=X(\omega)$, cela transforme une intersection d'événements de divisibilité en un seul, et donne l'indépendance mutuelle des $[X\in a_i\mathbb{N}^*]$ (Q17). D'où $P(B_n)=\prod_{k=1}^n(1-p_k^{-s})$ (Q18) et, par continuité décroissante sur $\bigcap_n B_n=[X=1]$, le produit eulérien $\zeta(s)=\prod_p(1-p^{-s})^{-1}$ (Q19).
 
-**Divergence de $\sum 1/p$.** Par l'absurde (Q20) : convergence de $\sum 1/p$ $\Rightarrow$ $u_n=\prod_{k\le n}(1-1/p_k)^{-1}\to\ell\in\mathbb{R}$ (via $-\ln(1-x)\le 2x$) et $\zeta(s)\le\ell$ pour tout $s>1$ ; contredit par $\zeta(s)\ge\frac{1}{s-1}\to+\infty$ en $1^+$.
+**Divergence de $\sum 1/p$.** Par l'absurde (Q20) : convergence de $\sum 1/p$ $\Rightarrow$ $u_n=\prod_{k\le n}(1-1/p_k)^{-1}\to\ell\in\mathbb{R}$ (car $-\ln(1-1/p_k)\sim 1/p_k$) et $\zeta(s)\le\ell$ pour tout $s>1$ ; contredit par $\zeta(s)\ge\frac{1}{s-1}\to+\infty$ en $1^+$.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Intégrales impropres** : intégration par parties sur $[\varepsilon,1]$ puis limite (bord $\varepsilon^{m}\ln\varepsilon\to0$) ; sommation sous l'intégrale par **convergence monotone** quand les termes sont positifs (Q1–Q2) ; $I_k=-\frac{1}{(2k+1)^2}$ et $\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t=\frac{\pi^2}{8}$.
+- **Intégrales impropres** : intégration par parties sur $[\varepsilon,1]$ puis limite (bord $\varepsilon^{m}\ln\varepsilon\to0$ pour $m>0$) ; sommation sous l'intégrale par **convergence dominée** en majorant les sommes partielles positives par la somme intégrable (Q1–Q2) ; $I_k=-\frac{1}{(2k+1)^2}$ et $\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t=\frac{\pi^2}{8}$.
 - **Concavité et AM-GM** : $\ln''<0$ puis Jensen ; extremum global de $f(x,y)=x+y+\frac{1}{xy}$ : point critique unique $(1,1)$, minimum global $3$ par AM-GM, pas de maximum (Q3–Q4).
-- **Python** : coût en multiplications d'une boucle ; `//` entier exact contre `/` flottant ; $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ (coût $2p$) et relation de Pascal pour `binom_rec` ; calcul des $b_m$ par $\sum_{k=0}^{m}\binom{m+1}{k}b_k=0$ en flottants (Q5–Q8).
+- **Python** : coût en multiplications d'une boucle ; `//` entier exact contre `/` flottant ; $\binom{n}{p}=\frac{n(n-1)\cdots(n-p+1)}{p!}$ (coût $2p$) et relation $\binom{n}{p}=\frac{n}{p}\binom{n-1}{p-1}$ pour `binom_rec` ; calcul des $b_m$ par $\sum_{k=0}^{m}\binom{m+1}{k}b_k=0$ en flottants (Q5–Q8).
 - **Séries de fonctions** : convergence normale sur chaque $[a,+\infty[$, $C^1$ de $\zeta$ avec $\zeta'(x)=-\sum\frac{\ln n}{n^x}<0$ ; **pas** de convergence uniforme sur $]1,+\infty[$ ; $\zeta(x)\to1$ en $+\infty$ ; encadrement série/intégrale $\frac{1}{x-1}\le\zeta(x)\le\frac{1}{x-1}+1$ d'où $\zeta(x)\sim\frac{1}{x-1}$ en $1^+$ (Q9–Q13) ; $\zeta(x)^2=\sum\frac{d_n}{n^x}$ par Tonelli discret et paquets $ab=n$ (Q14).
 - **Probabilités et arithmétique** : $P(X\in a\mathbb{N}^*)=a^{-s}$ ; lemme de Gauss + récurrence pour la divisibilité par un produit (contre-exemple 6, 10, 15 si pgcd global seul = 1) ; indépendance mutuelle ; $P(B_n)=\prod_{k=1}^n(1-p_k^{-s})$ ; continuité décroissante sur $\bigcap B_n=[X=1]$ donnant le produit eulérien ; divergence de $\sum 1/p$ par l'absurde avec $\zeta(s)\ge\frac{1}{s-1}$ (Q15–Q20).
 
-**Pré-requis à revoir** : intégration par parties et convergence monotone ; Jensen et extremums de fonctions de deux variables ; convergence normale et théorèmes de régularité des séries de fonctions ; comparaison série/intégrale ; familles sommables et Tonelli discret ; indépendance d'événements, continuité de la probabilité ; lemme de Gauss ; bases de Python (`int`/`float`, récursivité).
+**Pré-requis à revoir** : intégration par parties et convergence dominée ; Jensen et extremums de fonctions de deux variables ; convergence normale et théorèmes de régularité des séries de fonctions ; comparaison série/intégrale ; familles sommables et Tonelli discret ; indépendance d'événements, continuité de la probabilité ; lemme de Gauss ; bases de Python (`int`/`float`, récursivité).
 
-**Questions classiques transposables** : Q1 (intégrales $I_k$, base de Wallis généralisée), Q2 ($\int_0^1\frac{\ln t}{t^2-1}$), Q3–Q4 (AM-GM et extremum de $x+y+1/(xy)$), Q6–Q8 (coût d'algorithmes, `//` vs `/`, Bernoulli en Python), Q10–Q13 (régularité et équivalents de $\zeta$ — grands classiques), Q14 ($\zeta^2$ et les diviseurs), Q16 (lemme de Gauss), Q19–Q20 (produit eulérien et divergence de $\sum 1/p$).
+**Questions classiques transposables** : Q1 (intégrales de la forme $\int_0^1 t^\alpha\ln t\,\mathrm{d}t$ pour $\alpha>-1$), Q2 ($\int_0^1\frac{\ln t}{t^2-1}\,\mathrm{d}t$), Q3–Q4 (AM-GM et extremum de $x+y+1/(xy)$), Q6–Q8 (coût d'algorithmes, `//` vs `/`, Bernoulli en Python), Q10–Q13 (régularité et équivalents de $\zeta$ — grands classiques), Q14 ($\zeta^2$ et les diviseurs), Q16 (lemme de Gauss), Q19–Q20 (produit eulérien et divergence de $\sum 1/p$).
 
 **Limites** : l'énoncé ne comporte aucune figure, donc aucune question ne dépend d'une image illisible ; quelques notations de la source extraite ont été restituées par le contexte (voir la revue) ; aucun résultat numérique non donné par l'énoncé n'a été inventé.

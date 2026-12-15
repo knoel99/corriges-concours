@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-L’épreuve du 14 avril 2021 dure quatre heures. Les deux travaux sont rédigés en anglais. La partie A demande une synthèse titrée de 600 à 675 mots, sans avis personnel, à partir des documents 1 à 4. La partie B demande de prendre position en 500 à 600 mots en réponse à l’éditorial du *Guardian* du 1er janvier 2019, document 5.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Première partie (A) — Synthèse de documents
 
@@ -17,31 +15,33 @@ L’épreuve du 14 avril 2021 dure quatre heures. Les deux travaux sont rédigé
 
 **The power it takes to save power**
 
-Even a computer that works out how to keep a data centre cool gives off heat. Yet the Californian firm Vigilent sees considerable scope for using artificial intelligence to cut waste in cooling systems, as Angeli Mehta reported in *Reuters Events* in June 2019. What shapes the carbon footprint of AI, and under what conditions could the technology help bring emissions down?
+The energy needed to cool data centres is both an environmental cost and an opportunity for savings. Thomas Griffin’s August 2020 article in *Forbes* explains why cooling is costly, while Angeli Mehta’s June 2019 report for *Reuters Events* shows how artificial intelligence could help. An August 2020 *Forbes* chart on emissions benchmarks puts the training footprint discussed by Donna Lu in *New Scientist* in June 2019 into perspective. What shapes AI’s carbon footprint, and when might AI help reduce emissions?
 
 * * *
 
-The tallest bar in an August 2020 *Forbes* chart represents the emissions attributed to training a single model. At 626,200 pounds of carbon dioxide, the figure is nearly five times that for manufacturing and fuelling an American car over its lifetime. It also represents about seventeen years of emissions at the US average per person, or nearly fifty-seven at the world average.
+The tallest bar in the *Forbes* chart represents the emissions attributed to training a single model. At 626,200 pounds on the chart’s CO₂ scale, the figure is nearly five times that for manufacturing and fuelling an American car over its lifetime. It also represents about seventeen years of emissions at the US average per person, or nearly fifty-seven at the world average.
 
-The training figure corresponds closely to the upper estimate of 284 tonnes of carbon dioxide equivalent reported by Donna Lu in *New Scientist* in June 2019. Both accounts draw on work at the University of Massachusetts Amherst. As Lu explains, training the Transformer language model took 84 hours when the network design was fixed in advance. Automating the search for a suitable design meant trying out one configuration after another, multiplying energy use by a factor of 3,000.
+The chart and Lu’s article draw on the same University of Massachusetts Amherst study. The chart’s figure converts to about 284 tonnes, matching Lu’s upper estimate in carbon dioxide equivalent. As Lu explains, training the Transformer language model took 84 hours when the network design was fixed in advance. Automating the search for a suitable design meant trying out one configuration after another, multiplying energy use by a factor of 3,000.
 
 * * *
 
-How much carbon is released in the process depends in turn on how the electricity is generated. Emma Strubell and her team sampled power consumption over a day for each of four models. They used published training times to estimate total consumption and the average US electricity mix to calculate emissions. As Lu notes, that average obscures differences between cloud providers. Google has long-term contracts with renewable energy suppliers. Writing in *Forbes* in August 2020, Thomas Griffin reports that customers increasingly press providers to account for their environmental impact. In Las Vegas, the data centre operator Switch has built its own solar plant.
+How much carbon is released in the process depends in turn on how the electricity is generated. Emma Strubell and her team sampled power consumption over a day for each of four models. They used published training times to estimate total consumption and the average US electricity mix to calculate emissions. As Lu notes, that average obscures differences between cloud providers. Google has long-term contracts with renewable energy suppliers. Griffin reports that customers increasingly press providers to account for their environmental impact. In Las Vegas, the data centre operator Switch has built its own solar plant.
 
-Meanwhile, demand for processing power keeps growing. Mehta reports that indirect energy use associated with Netflix almost doubled between 2016 and 2018. Griffin explains how the volume of data being processed can cancel out gains in equipment efficiency as more heat builds up in server rooms. For Chris Preist of the University of Bristol, quoted by Lu, savings start with more efficient algorithms. Griffin looks at the hardware. Operators can circulate liquid close to hot components or take advantage of the cold climate in Iceland. By identifying when cooling is unnecessary, Vigilent and its partners aim to cut annual carbon emissions by 50 million tonnes.
+Meanwhile, demand for processing power keeps growing. Mehta reports that indirect energy use associated with Netflix almost doubled between 2016 and 2018. Griffin explains how rising volumes can cancel out gains in equipment efficiency as more heat builds up. For Chris Preist of the University of Bristol, quoted by Lu, savings start with more efficient algorithms. Griffin also points to liquid cooling and Iceland’s geothermal cooling. Vigilent and its partners aim to cut annual carbon emissions by 50 million tonnes by using AI to reduce wasteful cooling in data centres and telecommunications facilities.
 
 * * *
 
 The appetite for data that concerns Griffin also underpins the prospect of savings in British homes. Whereas an ordinary smart meter gives one reading for the whole household roughly every ten seconds, the British firm Verv samples the electrical signal a million times a second. Mehta explains how this allows the company to distinguish individual appliances and show residents what each costs to run. Verv estimates that households could save about a tenth of their electricity.
 
-Beyond the home, such information could help Britain reach its goal of net zero carbon emissions by 2050. Given incentives to share data, households could help grid operators anticipate peaks in demand. Briefly switching off fridges across a neighbourhood could then avoid the need to call on fossil fuel plants. On the supply side, Google has gone beyond the renewable energy purchases described by Lu. According to Mehta, forecasting wind output 36 hours ahead has enabled the company to tell grid operators how much to expect and when, raising the value of its wind power by a fifth.
+Beyond the home, Verv envisages giving households an incentive to share data so grid operators can anticipate peaks in demand. With local batteries and smart plugs, briefly switching off fridges across a neighbourhood could reduce reliance on fossil fuel backup. Such tools could help the UK reach net zero carbon emissions by 2050. On the supply side, Mehta reports that Google uses forecasts to tell grid operators how much wind power to expect 36 hours ahead. Google says the forecasts raised the value of that power by a fifth.
+
+Across energy, transport, agriculture and water, a PwC and Microsoft study cited by Mehta suggests that AI could cut global greenhouse gas emissions by 1.5 to 4 per cent by 2030. The projection depends on developments such as distributed generation, storage and connected equipment.
 
 * * *
 
-Across energy, transport, agriculture and water, a study by PwC and Microsoft cited by Mehta suggests that AI could cut global emissions by 1.5 to 4 per cent by 2030. The balance depends both on limiting the energy costs identified by Lu and Griffin and on having the local generation, storage and connected devices needed to act on forecasts.
+The training figures show how costly intensive computing can be, especially when its electricity comes from carbon-intensive sources. The potential savings depend on whether operators can act on the predictions AI provides. Its climate impact therefore depends on how it is trained, powered and used.
 
-*(650 mots)*
+*(656 mots)*
 
 ## Seconde partie (B) — Texte d’opinion
 
@@ -60,7 +60,7 @@ In its editorial of 1 January 2019, *The Guardian* warns that the machines we fi
 
 Consider AlphaZero, the remarkable chess player the editorial describes. Every piece is visible to both players. More importantly, there is no dispute over what counts as winning. What would count as a win for my university? It could raise its graduation rate by turning away anyone likely to struggle. It could equally well use the very same prediction to offer me a tutor. I would like to hear the admissions committee defend its choice between those two policies in public. Even the cleverest move in chess leaves the rules of the game intact. Here the rules themselves are at issue.
 
-The paper cautiously welcomes the prospect of a right to an explanation under European data protection rules. Its own example from medicine shows why I would want more. A checklist may help a doctor understand why a scan looks suspicious even if the program that singled it out picked up quite different clues. I would like a way of testing the explanation I was given. Would an otherwise identical application bearing a different postcode have succeeded?
+The paper cites a right to an explanation in certain cases under European data protection rules, while noting that it had yet to be tested in practice. Its own example from medicine shows why I would want more. A checklist may help a doctor understand why a scan looks suspicious even if the program that singled it out picked up quite different clues. I would like a way of testing the explanation I was given. Would an otherwise identical application bearing a different postcode have succeeded?
 
 * * *
 
@@ -74,10 +74,4 @@ In Britain, I would start by making independent testing a condition of public fu
 
 I would be delighted to win my place on appeal. I would be considerably more impressed if the students who took up my case could get the rule changed for the next applicant from my street.
 
-*(564 mots)*
-
-## Bilan
-
-**Synthèse.** L’électricité requise par le calcul, son origine et les usages des prévisions déterminent ensemble le bilan climatique de l’IA.
-
-**Opinion.** Un candidat peut comprendre les motifs d’un refus et les juger injustes. Le recours prend tout son sens si la décision peut encore changer et si la règle qui la motive peut être revue pour tous.
+*(565 mots)*

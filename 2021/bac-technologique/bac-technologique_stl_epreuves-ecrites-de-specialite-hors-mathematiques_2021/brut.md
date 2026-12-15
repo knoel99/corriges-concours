@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet « La maison écologique » relève de la spécialité sciences physiques et chimiques en laboratoire (21-TLSPCLME2, session 2021, durée de 3 h). Le candidat traite la partie 1 sur 8 points et indique les deux parties qu’il choisit parmi A, B et C, chacune sur 6 points. La correction couvre les quatre parties indépendantes.
@@ -353,6 +355,15 @@ Le carbone chargé positivement est lié à $\mathrm{H}$, $\mathrm{CH_3}$ et $\m
 #### Solution
 
 Sur le document-réponse, les deux flèches courbes se tracent sur les réactifs.
+
+Le schéma reprend le réactif de l’annexe avec la liaison $\mathrm{C{-}Br}$ à l’horizontale. Seul le doublet libre qui participe à la réaction est représenté.
+
+$$
+\begin{array}{l}
+\mathrm{H{-}}\overset{-}{\mathrm{O}}\overset{\displaystyle\curvearrowright}{\mathord{:}\;\underset{\displaystyle\vert}{\mathrm{C}}}\mathrm{H_2}\overset{\displaystyle\curvearrowright}{\mathrm{{-}Br}}\\
+\phantom{\mathrm{H{-}O}\mathord{:}\;}\mathrm{CH(OH)CH_3}
+\end{array}
+$$
 
 1. Du **doublet libre de l’oxygène** de l’ion hydroxyde $\mathrm{HO^-}$ vers le **carbone terminal de droite**, porteur du brome.
 2. Du **trait de la liaison $\mathrm{C{-}Br}$** vers **l’atome de brome**, qui part sous forme de $\mathrm{Br^-}$.

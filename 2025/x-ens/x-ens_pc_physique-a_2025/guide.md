@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Un locuteur prononce « HELLO ». Que doit faire un dispositif éloigné pour que le son revienne se concentrer au niveau de sa bouche, en commençant par la fin du mot ? Ce problème sur les **miroirs à retournement temporel** relie la réversibilité des équations au traitement concret d’un enregistrement.
@@ -220,7 +222,7 @@ On repère les amplitudes algébriques du schéma direct dans les deux milieux. 
 
 #### Solution
 
-On suit les mêmes fronts en sens inverse, en conservant leurs amplitudes au passage de l’interface.
+Avec une interface réversible, on inverse le sens de propagation de chaque onde du schéma direct en conservant son amplitude algébrique.
 
 ```text
       milieu 1          │        milieu 2
@@ -273,7 +275,7 @@ Si $t_{12}=0$, cette expérience n’éclaire plus l’interface depuis la droit
 
 #### Solution
 
-**Rappel de cours.** À incidence normale, les deux champs de l’onde plane sont tangents au dioptre. Sans courant de surface et à perméabilité identique de part et d’autre, leurs composantes tangentielles sont continues. Dans la suite, $c$ désigne la célérité de la lumière dans le vide.
+**Rappel de cours.** À incidence normale, les deux champs de l’onde plane sont tangents au dioptre. On admet la continuité de ces champs dans la configuration étudiée. Dans la suite, $c$ désigne la célérité de la lumière dans le vide.
 
 Considérons une incidence normale sur deux diélectriques transparents non magnétiques. On projette le champ électrique sur un même axe tangent pour les trois ondes. La continuité des champs tangentiels électrique et magnétique donne
 
@@ -433,7 +435,7 @@ Prenons pour nouvelle origine des temps $2T$ et posons $\theta=t-2T$. Avec $F(\t
 
 $$u_{\mathrm{RT2}}(x,2T+\theta)=F(\theta+b)+F(\theta-b).$$
 
-Le premier terme, $s(-\theta-b)$, est la solution **anti-causale** de Q8. Le second est la solution **divergente** de Q7 pour le profil $F$. Pour une impulsion très brève assimilée à un pic en zéro, on retrouve successivement les branches anti-causale et causale du même pic.
+Le premier terme, $s(-\theta-b)$, est la solution **anti-causale** de Q8. Le second, $F(\theta-b)$, est **divergent**. Pour une impulsion très brève assimilée à un pic en zéro, on retrouve successivement les branches anti-causale et causale du même pic.
 
 Voici les profils spatiaux à cinq dates, avec $2c_0\varepsilon<x_0$ et une durée d’impulsion négligeable devant $\varepsilon$. Les flèches indiquent les sens de propagation, le trait vertical repère la source et la hauteur du pic central traduit le doublement de l’amplitude.
 
@@ -447,7 +449,9 @@ Voici les profils spatiaux à cinq dates, avec $2c_0\varepsilon<x_0$ et une dur�
  +2ε           ───←╱╲─────────│─────────╱╲→───  → x
 ```
 
-Les centres sont en $x=\pm c_0|\theta|$. **Les deux paquets convergent, se superposent et se séparent.** Pour une impulsion causale de durée finie $\delta$, le passage à l’origine s’étale de $2T-\delta$ à $2T$. Le profil sortant est alors celui de l’impulsion lue à rebours.
+Les centres sont en $x=\pm c_0|\theta|$. **Les deux paquets convergent, se superposent et se séparent.** Pour une impulsion causale de durée finie $\delta$, le passage à l’origine s’étale de $2T-\delta$ à $2T$.
+
+Avec l’origine des temps au début de cet intervalle, $\eta=t-(2T-\delta)$ et le profil sortant s’écrit $G(\eta-b)$. La fonction $G(\eta)=s(\delta-\eta)$ est nulle pour $\eta<0$. On retrouve ainsi la forme causale de Q7.
 
 > [!METHODE]
 > Pour distinguer convergence et divergence, suivre la distance du pic au foyer. Une onde qui se propage continûment vers la gauche est convergente tant qu’elle est à droite de la source, puis divergente après l’avoir franchie.
@@ -562,19 +566,24 @@ La superposition donne $\underline u(r,\omega)=-2iU_0\sin(kr)/r$. Sa limite à l
 
 $$\boxed{|\underline u(r,\omega)|=2k|U_0|\left|\frac{\sin(kr)}{kr}\right|}.$$
 
-Le maximum central vaut $2k|U_0|$. Avec $\lambda=2\pi/k$, les zéros ont pour rayons $r_p=p\lambda/2$ pour tout entier strictement positif $p$. Les lobes secondaires sont contenus sous l’enveloppe $2|U_0|/r$.
+Le maximum central vaut $2k|U_0|$. Avec la longueur d’onde acoustique $\lambda=2\pi/k$, les zéros ont pour rayons $r_p=p\lambda/2$ pour tout entier strictement positif $p$. Les lobes secondaires sont contenus sous l’enveloppe $2|U_0|/r$.
 
 ```text
 module rapporté au maximum
-  1 ┤──╮
-    │  ╰╮
-    │   ╰╮
-    │    ╰╮
-    │     ╰╮
-    │      │  ╭──╮
-    │      ╰╮╭╯  ╰─╮ ╭────╮  ╭────╮
-  0 ┼───────┴───────┴───────┴───────┴──→ r
-    0      λ/2      λ      3λ/2     2λ
+  1 │••
+    │  •
+    │   •
+    │    •
+    │     •
+    │
+    │      •
+    │
+    │       •
+    │        •     ••
+    │            ••  ••      ••
+    │         • •      •• •••  •••   •••••••
+  0 └┴─────────┴─────────┴─────────┴─────────┴─→ r
+     0        λ/2        λ       3λ/2       2λ
 ```
 
 **Le premier zéro est à une demi-longueur d’onde du centre.** Sur un diamètre, la largeur du lobe central entre ses deux premiers zéros est donc $\lambda$.
@@ -671,7 +680,7 @@ Pour l’impulsion gaussienne proposée,
 
 $$\boxed{R(t)=A\sum_{j\in\mathbb N}\rho^j\exp\left[-\frac{(t-D-j\Delta)^2}{2\tau^2}\right]}.$$
 
-Comme $\tau\ll\Delta$, on distingue des **pics de largeur caractéristique $\tau$, espacés de $\Delta$**. Leurs hauteurs successives sont pratiquement celles des gaussiennes isolées, soit $A\rho^j$ pour le pic centré en $D+j\Delta$.
+Comme $\tau\ll\Delta$, les contributions sont des **gaussiennes de largeur caractéristique $\tau$, espacées de $\Delta$**. Lorsque le recouvrement est négligeable devant l’amplitude des échos, on observe des pics dont la hauteur est proche de $A\rho^j$ à la date $D+j\Delta$. Pour $\rho=0$, seul le pic direct est présent.
 
 ```text
 R
@@ -839,7 +848,7 @@ Chaque écho porte désormais un poids aléatoire. Le désordre est celui de la 
 
 Posons $N=N_t+1$ et $d_j=t_0+j\tau$ pour les indices de 0 à $N-1$.
 
-Par réciprocité et linéarité, le canal de retour applique les mêmes retards et les mêmes poids au signal retourné. Les deux indices $j$ et $k$ décrivent respectivement l’aller et le retour.
+Comme en Q30, on néglige la troncature des échos retenus par la fenêtre d’enregistrement. Par réciprocité et linéarité, le canal de retour applique les mêmes retards et les mêmes poids au signal retourné. Les deux indices $j$ et $k$ décrivent respectivement l’aller et le retour.
 
 $$s_{\mathrm{RT}}(t)=\sum_k a_k R(2T-t+d_k).$$
 
@@ -925,7 +934,7 @@ La distinction se voit dès le premier voisin. Pour la gaussienne, la moyenne à
 
 #### Solution
 
-Une moyenne nulle hors du pic ne renseigne pas sur le niveau du signal parasite lors d’une expérience. Pour un coefficient de moyenne nulle, sa valeur efficace, racine carrée de son moment d’ordre deux, donne une mesure de cette fluctuation.
+Les coefficients de décalage non nul sont de moyenne nulle. Pour mesurer leur contribution au signal parasite dans une réalisation, on calcule leur valeur efficace, égale à la racine carrée de leur moment d’ordre deux.
 
 Pour $0<m<N$, les produits issus de deux paires distinctes de même décalage sont de covariance nulle. Même si les paires partagent un indice, un autre indice apparaît une seule fois et son amplitude est centrée et indépendante des autres. Par développement du carré,
 
@@ -939,7 +948,7 @@ $$\frac{\mathbb E(C_0)}{\sqrt{\mathbb E(C_m^2)}}=\frac{N}{\sqrt{N-m}}.$$
 
 Les coefficients $C_m$ de décalages distincts positifs ou nuls sont aussi de covariance nulle par le même raisonnement. Par indépendance et puisque $|a_j|\leq 1$, la variance de $C_0$ est au plus $N$.
 
-Pour la gaussienne, les poids des décalages opposés se regroupent et la somme des carrés de ces poids reste bornée grâce à la décroissance exponentielle. L’écart type du champ est donc au plus d’ordre $\sqrt N$, face à un lobe moyen de hauteur proportionnelle à $N$ et de durée caractéristique $\tau$.
+Pour la gaussienne, les poids des décalages opposés se regroupent et la somme des carrés de ces poids reste bornée grâce à la décroissance exponentielle. L’écart type du champ est donc au plus d’ordre $\sqrt N$. Le lobe moyen a une durée caractéristique $\tau$ et une hauteur $\sum_j v_j$, proportionnelle à $N$ si les échos ont une variance commune non nulle.
 
 Le désordre des signes limite les additions systématiques hors foyer, contrairement aux réflexions régulières du Fabry-Pérot. Un seul capteur peut ainsi exploiter de multiples trajets pour refocaliser temporellement le signal. La restitution garde un fond résiduel et le modèle au seul point source ne fixe pas la largeur spatiale de la tache.
 
