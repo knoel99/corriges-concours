@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2I2D AC 2025 - Ferme éolienne 2025 · Corrigé
+# Bac technologique STI2D — 2I2D Architecture et construction — Ferme éolienne 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -37,16 +39,15 @@ On centre un cercle de ce rayon sur chacune des six éoliennes E1 à E6 du premi
 
 On attribue $+1$ à un effet favorable et $-1$ à un effet défavorable. Le DR2 complété à partir du DT1 donne les pondérations suivantes.
 
-| Critère | Projet 1 | Projet 2 |
-|---|---:|---:|
-| Effet barrière pour les oiseaux | C1.1  −1 | C2.1  +1 |
-| Évitement des zones à enjeu écologique | C1.2  +1 | C2.2  +1 |
-| Emprise au sol comparée | C1.3  −1 | C2.3  +1 |
-| Éloignement des zones humides et des lisières | C1.4  −1 | C2.4  +1 |
-| Compatibilité avec les pratiques agricoles | C1.5  +1 | C2.5  +1 |
-| Impact visuel depuis le sud-est | C1.6  −1 | C2.6  +1 |
-| Éloignement de la vallée de la Mâtre | C1.7  −1 | C2.7  +1 |
-| **Total** | **−3** | **+7** |
+- **Effet barrière pour les oiseaux** — C1.1 vaut −1 et C2.1 vaut +1.
+- **Évitement des zones à enjeu écologique** — C1.2 et C2.2 valent +1.
+- **Emprise au sol comparée** — C1.3 vaut −1 et C2.3 vaut +1.
+- **Éloignement des zones humides et des lisières** — C1.4 vaut −1 et C2.4 vaut +1.
+- **Compatibilité avec les pratiques agricoles** — C1.5 et C2.5 valent +1.
+- **Impact visuel depuis le sud-est** — C1.6 vaut −1 et C2.6 vaut +1.
+- **Éloignement de la vallée de la Mâtre** — C1.7 vaut −1 et C2.7 vaut +1.
+
+**Totaux** — −3 pour le projet 1 et +7 pour le projet 2.
 
 Le projet 1 réunit deux critères favorables et cinq défavorables. Les sept critères sont favorables au projet 2.
 
@@ -88,7 +89,7 @@ $$
 
 Les 7 000 foyers voisins consomment ensemble $7\,000\times 3{,}2$ MWh, soit 22 400 MWh par an pour les usages considérés. La production estimée dépasse ce besoin de 726,4 MWh, soit l’équivalent de 227 foyers.
 
-**Le bilan annuel couvre les besoins considérés et le projet contribue au développement de l’électricité renouvelable.** La production dépendant du vent, cette comparaison annuelle ne garantit pas l’autonomie à chaque instant.
+**Le bilan annuel couvre les besoins considérés et le projet contribue au développement de l’électricité renouvelable.** Le vent permet de produire de l’électricité sans brûler de combustible. Lorsque cette électricité remplace une production fossile, les émissions de gaz à effet de serre diminuent. La production dépendant du vent, cette comparaison annuelle ne garantit pas l’autonomie à chaque instant.
 
 ## Partie 3 — Ce projet est-il économiquement viable ?
 
@@ -97,11 +98,9 @@ Les 7 000 foyers voisins consomment ensemble $7\,000\times 3{,}2$ MWh, soit 22 4
 
 Le DT3 donne un investissement de 1 500 € par kW, des frais annuels de 3 % de l’investissement et un tarif de vente de 100 € par MWh. On utilise ici la production imposée de 25 000 MWh par an. Les 12 MW installés représentent 12 000 kW.
 
-| Poste du DR3 | Calcul en k€ | Montant |
-|---|---:|---:|
-| Investissement initial $I$ | $1\,500\times 12\,000/1\,000$ | **18 000 k€** |
-| Exploitation, entretien et maintenance annuels $M$ | $0{,}03\times 18\,000$ | **540 k€** |
-| Recettes annuelles $R$ | $100\times 25\,000/1\,000$ | **2 500 k€** |
+- **Investissement initial $I$** — $1\,500\times 12\,000/1\,000$ donne **18 000 k€**.
+- **Exploitation, entretien et maintenance annuels $M$** — $0{,}03\times 18\,000$ donne **540 k€**.
+- **Recettes annuelles $R$** — $100\times 25\,000/1\,000$ donne **2 500 k€**.
 
 La première année, les dépenses cumulées atteignent **18 540 k€**, investissement compris.
 
@@ -119,12 +118,16 @@ C(n) &= nR \\
 \end{aligned}
 $$
 
-Sur le DR4, on porte les années en abscisse et les montants cumulés en ordonnée. Chaque ligne du tableau fournit les points d’une droite à tracer.
+Sur le DR4, on porte les années en abscisse et les montants cumulés en ordonnée. On place les points du tableau, puis on trace les recettes en **trait plein** et les dépenses en **tirets**.
 
-| Tracé sur le DR4 | Année 0 | Année 5 | Année 10 | Année 15 |
-|---|---:|---:|---:|---:|
-| **Recettes, trait plein** | 0 | 12 500 | 25 000 | 37 500 |
-| **Dépenses, tirets** | 18 000 | 20 700 | 23 400 | 26 100 |
+$$
+\begin{array}{l|rrrr}
+\text{Année} & 0 & 5 & 10 & 15 \\
+\hline
+\text{Recettes} & 0 & 12\,500 & 25\,000 & 37\,500 \\
+\text{Dépenses} & 18\,000 & 20\,700 & 23\,400 & 26\,100
+\end{array}
+$$
 
 ### Q3.3
 #### Solution
@@ -158,11 +161,9 @@ $$
 
 On complète les trois étiquettes en trait plein du DR5 dans le sens du transfert de puissance.
 
-| Liaison | Forme d’énergie |
-|---|---|
-| Rotor à pales → arbre principal | **Mécanique** |
-| Multiplicateur → génératrice | **Mécanique** |
-| Génératrice → convertisseur | **Électrique** |
+- **Rotor à pales → arbre principal** — Énergie mécanique.
+- **Multiplicateur → génératrice** — Énergie mécanique.
+- **Génératrice → convertisseur** — Énergie électrique.
 
 Le multiplicateur modifie la vitesse de rotation. La génératrice assure la conversion de l’énergie mécanique en énergie électrique.
 
@@ -198,13 +199,11 @@ $$
 
 Les rendements à reporter dans les cases grisées du DR5 proviennent du DT4.
 
-| Bloc | Repère du DT4 | Rendement |
-|---|---:|---:|
-| Pales | 17 | **0,80** |
-| Multiplicateur de vitesse | 13 | **0,85** |
-| Génératrice asynchrone | 10 | **0,90** |
-| Convertisseur | 18 | **0,99** |
-| Transformateur | 21 | **0,95** |
+- **Pales** (repère 17) — 0,80.
+- **Multiplicateur de vitesse** (repère 13) — 0,85.
+- **Génératrice asynchrone** (repère 10) — 0,90.
+- **Convertisseur** (repère 18) — 0,99.
+- **Transformateur** (repère 21) — 0,95.
 
 ### Q4.6
 #### Solution
@@ -321,13 +320,11 @@ La forme conique économise **environ 20 % d’acier**. Le pilier **environnemen
 
 Le masque 255.255.255.0 du DR8 impose de conserver les trois premiers octets de l’adresse du serveur. Dans le réseau 210.119.73.0/24, le routeur côté LAN utilise 210.119.73.1 et le serveur 210.119.73.5. Voici **cinq adresses distinctes disponibles**.
 
-| Éolienne | Adresse IPv4 proposée |
-|---|---|
-| E1 | 210.119.73.11 |
-| E2 | 210.119.73.12 |
-| E3 | 210.119.73.13 |
-| E4 | 210.119.73.14 |
-| E5 | 210.119.73.15 |
+- **E1** — 210.119.73.11
+- **E2** — 210.119.73.12
+- **E3** — 210.119.73.13
+- **E4** — 210.119.73.14
+- **E5** — 210.119.73.15
 
 ### Q6.2
 #### Solution
@@ -368,7 +365,7 @@ $$
 ### Q6.4
 #### Solution
 
-Les vingt sites regroupent $20\times 5$ machines, soit **100 éoliennes**. Chaque site peut adresser ses cinq machines et centraliser les mesures sur son serveur local. Le routeur relie le site au réseau distant. **L’adressage permet la surveillance des vingt parcs** avec des sites identifiables à distance.
+Les vingt sites regroupent $20\times 5$ machines, soit **100 éoliennes**. Chaque site peut adresser ses cinq machines et centraliser les mesures sur son serveur local. Les **247 adresses libres par site** permettent aussi d’étendre un parc. Le routeur relie le site au réseau distant. **La surveillance des vingt parcs est possible** si le poste central peut identifier et joindre chaque site.
 
 Un octet non signé prend les valeurs de 0 à 255. La fréquence maximale de 13,2 tr/min correspond au code 132. Deux codes consécutifs sont séparés de 0,1 tr/min. **La plage et la résolution du codage conviennent.**
 
@@ -571,18 +568,22 @@ $$
 
 À chaque doublement de distance, on retranche environ 6 dB(A). Pour la dernière ligne du DRS1, à 516 m, la formule de propagation donne 36,75 dB(A).
 
-| Distance à la source (m) | Niveau d’une éolienne en dB(A) |
-|---:|---:|
-| 1 | 91 |
-| 2 | 85 |
-| 4 | 79 |
-| 8 | 73 |
-| 16 | 67 |
-| 32 | 61 |
-| 64 | 55 |
-| 128 | 49 |
-| 256 | 43 |
-| 516 | 37 |
+$$
+\begin{array}{r|r}
+\text{Distance (m)} & \text{Niveau (dB(A))} \\
+\hline
+1 & 91 \\
+2 & 85 \\
+4 & 79 \\
+8 & 73 \\
+16 & 67 \\
+32 & 61 \\
+64 & 55 \\
+128 & 49 \\
+256 & 43 \\
+516 & 37
+\end{array}
+$$
 
 Dès 256 m, le niveau d’une éolienne est inférieur à 45 dB(A). À la distance minimale de 507,9 m de la source, il est d’environ **36,9 dB(A)**.
 
@@ -609,17 +610,15 @@ $$
 
 Le DRS2 donne alors les résultats suivants, en dB(A).
 
-| Vent (m/s) | Calcul de jour | Émergence de jour | Calcul de nuit | Émergence de nuit |
-|---:|---:|---:|---:|---:|
-| 3 | 44,3 − 43,4 | **0,9** | 43,2 − 42,4 | **0,8** |
-| 5 | 46,8 − 44,5 | **2,3** | 43,5 − 41,7 | **1,8** |
-| 7 | 49,1 − 47,9 | **1,2** | 46,8 − 45,7 | **1,1** |
-| 9 | 52,2 − 51,4 | **0,8** | 47,6 − 47,1 | **0,5** |
+- **3 m/s** — De jour, 44,3 − 43,4 donne **0,9**. De nuit, 43,2 − 42,4 donne **0,8**.
+- **5 m/s** — De jour, 46,8 − 44,5 donne **2,3**. De nuit, 43,5 − 41,7 donne **1,8**.
+- **7 m/s** — De jour, 49,1 − 47,9 donne **1,2**. De nuit, 46,8 − 45,7 donne **1,1**.
+- **9 m/s** — De jour, 52,2 − 51,4 donne **0,8**. De nuit, 47,6 − 47,1 donne **0,5**.
 
 ### QC.5
 #### Solution
 
-Les deux émergences maximales sont mesurées à 5 m/s.
+Les deux émergences maximales sont obtenues pour un vent de 5 m/s. Elles sont calculées à partir des niveaux ambiants et résiduels mesurés.
 
 - **De jour, de 7 h à 22 h**, le maximum de 2,3 dB(A) est inférieur à la limite de 5 dB(A).
 - **De nuit, de 22 h à 7 h**, le maximum de 1,8 dB(A) est inférieur à la limite de 3 dB(A).
