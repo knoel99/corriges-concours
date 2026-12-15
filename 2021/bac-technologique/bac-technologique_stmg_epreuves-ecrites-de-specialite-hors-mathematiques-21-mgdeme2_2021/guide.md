@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de **Droit et Économie** du 8 juin 2021 dure quatre heures et a un coefficient de 16. La partie juridique et la partie économique valent chacune 10 points. Sur la copie, il faut traiter un sujet dans chaque partie et indiquer les deux numéros choisis. Les quatre sujets sont corrigés pour permettre de s’entraîner sur chacun.
@@ -32,7 +34,7 @@ Energymax est une société anonyme, donc une **personne morale de droit privé*
 
 La dégradation des installations constitue un **dommage matériel** pour l’exploitante. La pollution du littoral et du milieu marin par des milliers de litres de pétrole atteint la faune et la flore. L’ampleur du rejet et l’atteinte constatée aux écosystèmes permettent de qualifier cette atteinte de non négligeable. Il s’agit donc d’un **préjudice écologique** au sens de l’article 1247 du Code civil, comme le précise le cadre de l’annexe 2.
 
-SLP est une association de protection des animaux. Elle agit en demande de réparation pour l’atteinte à l’environnement. Le coût des travaux ou des autres mesures nécessaires est encore à évaluer, la somme de 1 500 000 € ayant été avancée avant expertise.
+SLP, association de protection des animaux et personne morale de droit privé, demande à Energymax de réparer l’atteinte à l’environnement. L’entreprise refuse en invoquant le sabotage. Le coût des travaux ou des autres mesures nécessaires est encore à évaluer, la somme de 1 500 000 € ayant été avancée avant expertise.
 
 > [!METHODE]
 > Dans la qualification, partez de l’objet atteint. La règle applicable à un équipement détérioré pour son exploitant diffère de celle qui gouverne l’atteinte au fonctionnement d’un écosystème. Un même événement peut entraîner plusieurs dommages juridiquement distincts.
@@ -54,7 +56,7 @@ SLP est une association de protection des animaux. Elle agit en demande de répa
 
 **SLP peut mettre en cause la responsabilité d’Energymax comme gardienne.** Les articles 1246 et 1247 imposent la réparation d’une atteinte non négligeable aux écosystèmes par la personne responsable. SLP peut s’appuyer sur l’article 1242 pour désigner cette personne. Energymax exploite la cuve et en assure l’usage, la direction et le contrôle. La rupture de cette cuve a libéré le pétrole en mer et sur le littoral, ce qui établit le rôle de la chose dans la pollution constatée. Sur ce fondement, la preuve concerne la garde et le rôle causal de la cuve. Si des éléments d’enquête établissent par ailleurs une négligence de l’exploitante ayant contribué au déversement, SLP peut aussi invoquer les articles 1240 et 1241.
 
-**La remise en état du milieu est prioritaire.** Selon l’article 1249, SLP peut demander la dépollution et la restauration des milieux touchés dans la mesure du possible. En cas d’impossibilité juridique ou matérielle, ou s’il reste une atteinte insuffisamment réparée, le juge peut ordonner le versement de dommages et intérêts. Ces sommes sont affectées à la réparation de l’environnement. Elles sont versées à l’association si elle peut prendre les mesures utiles, à l’État autrement. L’expertise servirait à préciser l’étendue de l’atteinte, les travaux possibles et leur coût.
+**La remise en état du milieu est prioritaire.** Selon l’article 1249, SLP peut demander la dépollution et la restauration des milieux touchés dans la mesure du possible. En cas d’impossibilité juridique ou matérielle, ou s’il reste une atteinte insuffisamment réparée, le juge condamne le responsable à verser des dommages et intérêts. Ces sommes sont affectées à la réparation de l’environnement. Elles sont versées à l’association si elle peut prendre les mesures utiles, à l’État autrement. L’expertise servirait à préciser l’étendue de l’atteinte, les travaux possibles et leur coût.
 
 > [!PIEGE]
 > L’ancienneté s’apprécie à l’introduction de l’instance. Pour une association qui remplit la condition des cinq ans, l’article 1248 permet d’argumenter sans établir un agrément, à condition de vérifier aussi son objet.
@@ -107,9 +109,9 @@ Un contrat de travail place le salarié sous la subordination de l’employeur p
 
 #### Solution
 
-La SARL Berthou Luxe a la qualité d’**employeur**. Mme Berthou, gérante, la représente. M. Servolin est **salarié en qualité de vendeur** et assure depuis douze ans le conseil à la clientèle. L’énoncé distingue son comportement récent au travail, marqué par des retards, une moindre patience avec la clientèle et une baisse de ses ventes, et des faits survenus dans le centre-ville en dehors de son service. Ces derniers relèvent en principe de sa **vie personnelle**, même lorsque la presse locale en rend compte.
+La SARL Berthou Luxe a la qualité d’**employeur**. Mme Berthou, gérante, la représente. M. Servolin est **salarié en qualité de vendeur** et assure depuis douze ans le conseil à la clientèle. L’énoncé distingue son comportement récent au travail, marqué par des retards, une moindre patience avec la clientèle et une baisse de ses ventes, et les faits reprochés en dehors de son service. Selon la gérante, il a été vu ivre dans le centre-ville et aurait provoqué des bagarres sur la voie publique. Ces faits relèvent en principe de sa **vie personnelle**, même si la presse locale le cite à propos d’une bagarre.
 
-La gérante convoque le salarié pour lui signifier la décision de rompre le contrat à l’initiative de la société. Il s’agit d’un **licenciement pour motif personnel**. Sa qualification disciplinaire résulte de la volonté de sanctionner les faits reprochés comme fautifs.
+Craignant pour l’image du magasin et la fidélité de sa clientèle, la gérante convoque le salarié pour lui signifier la décision de rompre le contrat à l’initiative de la société. Il s’agit d’un **licenciement pour motif personnel**. Il est disciplinaire si la gérante entend sanctionner les faits reprochés comme fautifs.
 
 > [!METHODE]
 > L’objet d’un résumé juridique est de fournir les faits utiles à la décision. Indiquez la nature du lien entre les parties, les agissements invoqués, le contexte dans lequel ils ont eu lieu et la décision contestée.
@@ -131,6 +133,8 @@ Dans un licenciement disciplinaire, un fait de la vie personnelle doit révéler
 Sur le terrain non disciplinaire, le salarié peut soutenir qu’un trouble objectif et suffisamment sérieux doit être démontré dans le fonctionnement de l’entreprise. L’énoncé rapporte surtout la crainte de Mme Berthou de perdre de la clientèle. La baisse récente des ventes doit être appréciée avec des éléments concrets et rapportée au comportement invoqué. Son ancienneté de douze ans et la qualité de ses services jusque-là peuvent peser dans l’appréciation de la gravité de griefs établis.
 
 **Le salarié peut contester le licenciement devant le conseil de prud’hommes.** Si la rupture est prononcée sur le fondement des seuls faits personnels relatés, il dispose d’arguments pour en contester la cause réelle et sérieuse.
+
+M. Servolin peut aussi contester la **régularité de la procédure**. Les articles L. 1232-2 et L. 1232-3 du Code du travail imposent à l’employeur de convoquer le salarié à un entretien préalable avant toute décision de licenciement. Le salarié doit pouvoir répondre aux griefs qui lui sont exposés. Or Mme Berthou semble avoir déjà décidé de la rupture au moment de la convocation. Si l’entretien sert uniquement à annoncer cette décision, la procédure est irrégulière. Cette question est distincte de celle du bien-fondé du motif.
 
 ### Q3
 
@@ -241,6 +245,8 @@ Les 6 960 € de prestations, dont 3 180 € au titre de la prime d’activité 
 
 Pour les 10 % les plus aisés, le revenu passe de 73 130 € à 56 490 €, soit une baisse de 16 640 € et de 22,8 %. Les prélèvements s’élèvent à 16 810 €, dont 11 370 € d’impôts directs, et les prestations à 170 €. Pour l’ensemble de la population couverte, le revenu moyen passe de 26 240 € à 24 390 €, soit une baisse de 7,1 %. Sur le périmètre du tableau, les prélèvements moyens excèdent les prestations moyennes comptabilisées.
 
+Les arrondis peuvent expliquer deux écarts de 10 €. Pour les plus modestes, les prestations moins les prélèvements donnent 6 830 €, alors que la différence entre les lignes B et A est de 6 820 €. Pour l’ensemble, on obtient respectivement −1 860 € et −1 850 €. On retient les lignes B et A pour calculer les variations.
+
 Le rapport entre les revenus moyens des groupes extrêmes se calcule à chaque étape sur les montants publiés pour ces groupes.
 
 $$R_{\text{avant}} = \frac{73\,130}{3\,290}$$
@@ -270,7 +276,7 @@ La politique sociale regroupe des interventions publiques qui protègent les mé
 
 La redistribution monétaire réduit sensiblement l’écart entre les ménages. L’impôt progressif sur le revenu prélève une part plus élevée du revenu imposable chez les contribuables disposant des ressources les plus importantes. Les aides au logement, le RSA et le minimum vieillesse soutiennent les ressources des ménages modestes. Les prestations familiales jouent aussi un rôle, puisque certaines dépendent des ressources des bénéficiaires. L’effet combiné apparaît dans les données de 2018. Le revenu moyen des 10 % les plus modestes est plus que triplé après redistribution, tandis que celui des 10 % les plus aisés diminue de près de 23 %. Le rapport entre leurs revenus passe d’environ 22,2 à 5,6 (annexe 4). Les services publics renforcent l’aide apportée aux ménages modestes. Une scolarité gratuite ou un meilleur remboursement des soins réduit les dépenses à leur charge et facilite leur accès à ces services.
 
-La redistribution agit sur des revenus inégalement répartis au départ. Les ménages les plus aisés disposent d’une part importante des revenus du patrimoine, qui entretiennent les différences de niveau de vie. D’après l’annexe 6, une forte hausse des dividendes, concentrés dans le haut de la distribution, a probablement contribué au creusement des écarts en 2018. La même annexe rapporte que le taux de pauvreté aurait augmenté de 0,6 point pour atteindre 14,7 %, soit environ 9,3 millions de personnes. Une réduction des écarts entre revenus initiaux et revenus disponibles pour une année peut donc coexister avec une hausse des inégalités ou de la pauvreté entre deux années. L’effet global dépend également du financement de la redistribution. La TVA peut peser davantage rapportée au revenu des ménages modestes et des prestations ciblées plus élevées augmentent la dépense publique toutes choses égales par ailleurs (annexes 3 et 5).
+La redistribution agit sur des revenus inégalement répartis au départ. Les ménages les plus aisés disposent d’une part importante des revenus du patrimoine, qui entretiennent les différences de niveau de vie. D’après l’annexe 6, une forte hausse des dividendes, concentrés dans le haut de la distribution, a probablement contribué au creusement des écarts en 2018. La même annexe rapporte que le taux de pauvreté aurait augmenté de 0,6 point pour atteindre 14,7 %, soit environ 9,3 millions de personnes. La redistribution peut donc réduire les écarts de revenus entre ménages une année donnée, même si les inégalités ou la pauvreté augmentent par rapport à l’année précédente. L’effet global dépend également du financement de la redistribution. La TVA peut peser davantage rapportée au revenu des ménages modestes et des prestations ciblées plus élevées augmentent la dépense publique toutes choses égales par ailleurs (annexes 3 et 5).
 
 **La politique sociale française réduit les inégalités de revenus au moyen des transferts et améliore les conditions de vie grâce aux services publics.** Le niveau des inégalités après redistribution dépend à la fois de la répartition des revenus initiaux, du montant et du ciblage des prestations et de la structure des prélèvements.
 
@@ -288,7 +294,7 @@ L’internationalisation concerne les échanges de biens et services, les invest
 
 #### Solution
 
-L’annexe 1 présente les échanges de **biens** de la France en milliards d’euros courants. Entre 2012 et 2019, les exportations progressent de 442 à 508 milliards, soit 14,9 %. Les importations passent de 509,6 à 566,9 milliards, soit 11,2 %. Les flux progressent sur l’ensemble de la période, avec des replis ponctuels. Les exportations diminuent en 2013 et en 2016. Les importations baissent jusqu’en 2014, repartent en 2015 et progressent fortement à partir de 2017.
+L’annexe 1 présente les échanges de **biens** de la France en milliards d’euros courants. Entre 2012 et 2019, les exportations progressent de 442 à 508 milliards, soit 14,9 %. Les importations passent de 509,6 à 566,9 milliards, soit 11,2 %. Les flux progressent sur l’ensemble de la période, avec des replis ponctuels. Les exportations diminuent en 2013 et en 2016. Les importations baissent jusqu’en 2014, repartent en 2015, reculent légèrement en 2016 puis progressent à partir de 2017.
 
 Le solde commercial $S$ est la différence entre les exportations $X$ et les importations $M$ de biens.
 
@@ -300,7 +306,7 @@ $$S_{2019} = 508 - 566{,}9$$
 
 $$S_{2019} = -58{,}9$$
 
-Le solde reste **négatif chaque année**. Le déficit se réduit de 67,6 milliards d’euros en 2012 à 43 milliards en 2015. Il se creuse ensuite jusqu’à 62,9 milliards en 2018 avec la reprise des importations. En 2019, les exportations de biens augmentent de 16 milliards et les importations de 12 milliards. Le déficit diminue donc de 4 milliards sur l’année. En comparant les deux extrémités de la période, le solde s’améliore de 8,7 milliards et le montant du déficit recule d’environ 12,9 %.
+Le solde reste **négatif chaque année**. Le déficit se réduit de 67,6 milliards d’euros en 2012 à 43 milliards en 2015. En 2016, il se creuse parce que les exportations diminuent davantage que les importations (−2,6 milliards contre −0,8 milliard). En 2017 et 2018, les importations augmentent davantage en valeur que les exportations, ce qui porte le déficit à 62,9 milliards en 2018. En 2019, les exportations de biens augmentent de 16 milliards et les importations de 12 milliards. Le déficit diminue donc de 4 milliards sur l’année. En comparant les deux extrémités de la période, le solde s’améliore de 8,7 milliards et le montant du déficit recule d’environ 12,9 %.
 
 > [!PIEGE]
 > Pour interpréter une variation de solde négatif, nommez la grandeur comparée. Un passage de −67,6 à −58,9 est une hausse du solde de 8,7 milliards d’euros et une réduction de l’ampleur du déficit du même montant.
@@ -339,7 +345,7 @@ Plusieurs facteurs améliorent l’**attractivité du territoire**. Les infrastr
 
 La main-d’œuvre formée facilite le recrutement. L’annexe 4 souligne en particulier la qualité de la formation des ingénieurs, qui rend la France attractive pour les centres de **recherche et développement**. Cet atout répond au besoin de compétences des entreprises qui souhaitent innover et développer des activités techniques.
 
-Enfin, la baisse des cotisations sociales des entreprises en 2019 réduit le coût du travail et peut améliorer la rentabilité attendue d’une implantation. L’article du Monde de janvier 2020 indique que la France se place alors devant l’Allemagne **en nombre de projets d’investissement étrangers**. Cette donnée donne un éclairage sur le nombre d’implantations ou d’extensions envisagées à la période étudiée. Le graphique de l’annexe 2, qui exprime des montants financiers, mesure une autre dimension de ces investissements.
+Enfin, la baisse des cotisations sociales des entreprises en 2019 réduit le coût du travail et peut améliorer la rentabilité attendue d’une implantation. D’après l’annexe 4, produire en France coûte alors moins cher qu’en Allemagne, ce qui peut inciter les investisseurs à choisir la France. L’article du Monde de janvier 2020 indique que la France se place alors devant l’Allemagne **en nombre de projets d’investissement étrangers**. Cette donnée donne un éclairage sur le nombre d’implantations ou d’extensions envisagées à la période étudiée. Le graphique de l’annexe 2, qui exprime des montants financiers, mesure une autre dimension de ces investissements.
 
 > [!METHODE]
 > Après avoir relevé un facteur d’attractivité, expliquez la décision qu’il facilite. Une infrastructure agit sur la logistique, une compétence sur la faisabilité d’une activité, un coût sur la rentabilité attendue.
