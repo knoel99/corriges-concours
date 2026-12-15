@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Pour cet oral d’espagnol LV2 de la filière D2, chaque candidat travaille sur un extrait radiophonique. Deux supports issus d’émissions différentes de Radio Nacional de España (RNE), d’une durée comprise entre 4 min 30 s et 5 min, ont été utilisés pour les quatre candidats de la session. L’épreuve prévoit 30 minutes de préparation, puis un exposé d’environ 15 minutes qui comprend une restitution précise et un commentaire argumenté. L’entretien dure 15 minutes au maximum.
 
-Le dossier local contient le rapport du jury. Les deux supports y figurent sous forme de titres ou de mots clés, et les enregistrements et leurs transcriptions manquent. La restitution se limite donc au cadrage attesté pour chaque extrait. Les repères Q1 à Q6 désignent les étapes du corrigé. Pour chacun des deux supports, le commentaire et l’entretien d’entraînement sont des propositions en espagnol.
+Le rapport du jury situe les deux thèmes dans l’actualité latino-américaine de 2022. Il donne les titres ou mots clés des documents, sans préciser les passages retenus. Les enregistrements du concours et leurs transcriptions manquent au dossier. Les restitutions partielles de Q1 et Q4 s’appuient sur les notices des émissions de RNE correspondantes. Les repères Q1 à Q6 désignent les étapes du corrigé. Pour chacun des deux supports, le commentaire et l’entretien d’entraînement sont des propositions en espagnol.
 
 ## Document 1 — El reggaetón toma una dimensión de género
 
@@ -16,9 +18,11 @@ Le dossier local contient le rapport du jury. Les deux supports y figurent sous 
 
 #### Solution
 
-**Restitución · encuadre del documento**
+**Restitución parcial · según la ficha de RNE**
 
 El documento es un fragmento de una emisión radiofónica de Radio Nacional de España. El tema indicado es la dimensión de género en el reguetón.
+
+En un reportaje de *Cinco continentes* del 28 de marzo de 2022, Tomás O’Reilly conversa con la cantante dominicana Cristabel Acevedo. Desde que el reguetón se popularizó en todo el mundo a principios de siglo, se ha criticado el machismo de muchas de sus letras. El reportaje invita a distinguir entre el ritmo del reguetón y los mensajes de sus letras. A medida que las mujeres ganan protagonismo en la música, las letras reflejan una mayor diversidad y relaciones más igualitarias.
 
 ### Q2
 
@@ -32,7 +36,7 @@ Empecemos por la letra. Si el personaje masculino toma todas las decisiones y la
 
 También importa cómo recibe el público esas representaciones. Una misma canción puede servir para bailar, para burlarse de un estereotipo o para reconocerse en una experiencia. En la recepción influyen el contexto, la edad y las conversaciones con otras personas. La popularidad de una letra indica que circula mucho. Para saber si cambia las actitudes, haría falta observar cómo la interpreta el público y qué lugar ocupa esa música entre otras influencias.
 
-La propia historia del género ofrece un ejemplo de cómo puede cambiar el punto de vista. En *Quiero bailar*, del álbum *Diva* de 2003, la artista puertorriqueña Ivy Queen adopta la voz de una mujer que decide qué cercanía acepta en el baile. El baile sigue siendo el centro de la canción. Su manera de narrarlo hace audible la voluntad de quien baila y permite discutir cómo se expresa el consentimiento en ese contexto.
+La propia historia del género ofrece un ejemplo de cómo puede cambiar el punto de vista. En *Quiero bailar*, incluida en la edición de 2004 de *Diva*, la artista puertorriqueña Ivy Queen adopta la voz de una mujer que decide qué cercanía acepta en el baile. Aceptar una invitación a bailar no la compromete a nada más. El baile sigue siendo el centro de la canción. Su manera de narrarlo hace audible la voluntad de quien baila y permite discutir cómo se expresa el consentimiento en ese contexto.
 
 La cuestión de quién toma la palabra enlaza con los movimientos feministas latinoamericanos. En Argentina, la movilización Ni Una Menos de junio de 2015 llevó al espacio público denuncias de feminicidios y otras formas de violencia machista. Una protesta colectiva y una canción tienen alcances distintos. El vínculo entre ambas está en la posibilidad de formular desde la propia experiencia qué se entiende por violencia, por autonomía o por consentimiento. Con este ejemplo se entiende por qué una disputa sobre las voces que se oyen en la música puede tener un significado más amplio.
 
@@ -60,7 +64,7 @@ El movimiento ayuda a situar la cuestión de la voz en la actualidad latinoameri
 
 **¿Cómo comprobaría si una canción refuerza un estereotipo?**
 
-Distinguiría dos preguntas. Para analizar la representación en la obra, señalaría quién toma las decisiones y cómo se presenta a cada personaje. Para estudiar sus efectos, preguntaría a distintos oyentes qué interpretación hacen y tendría en cuenta el contexto de escucha. La primera pregunta se responde con la obra. La segunda requiere investigar la recepción.
+Distinguiría dos preguntas. Para analizar la representación en la obra, señalaría quién toma las decisiones y cómo se presenta a cada personaje. Para estudiar sus efectos, preguntaría a distintos oyentes qué interpretación hacen y tendría en cuenta el contexto de escucha. La primera pregunta se responde con la obra. La segunda requiere investigar la recepción. Mediría el grado de acuerdo con el estereotipo antes y después de escuchar la canción. Para saber si aumentó más entre quienes la escucharon, compararía la evolución de sus respuestas con la de un grupo similar que no la hubiera oído.
 
 **¿Puede una persona disfrutar de un videoclip y criticar lo que muestra?**
 
@@ -72,9 +76,11 @@ Sí. Puede gustarle el ritmo y advertir al mismo tiempo que la cámara encuadra 
 
 #### Solution
 
-**Restitución · encuadre del documento**
+**Restitución parcial · según la ficha de RNE**
 
 El documento es un fragmento de una emisión radiofónica de Radio Nacional de España. El tema indicado es la falta de control sobre las armas de fuego.
+
+El 25 de mayo de 2022, la sección *Mesa del mundo* del informativo *24 horas* toma como punto de partida el debate en Estados Unidos para comparar dos situaciones. Desde Ciudad de México, Íñigo Herráiz aborda el tráfico de armas. El Gobierno mexicano estimaba entonces que cada año entraba ilegalmente en el país medio millón de armas. La mayoría procedía de Estados Unidos. Desde Jerusalén, María Gámez describe la situación en Israel, donde, pese a las restricciones legales, es habitual ver a personas armadas en la calle.
 
 ### Q5
 
@@ -83,6 +89,8 @@ El documento es un fragmento de una emisión radiofónica de Radio Nacional de E
 **Problématique** · ¿Qué condiciones debe reunir el control de las armas de fuego para reducir los daños y proteger a la población de manera efectiva?
 
 Hablar de falta de control plantea, ante todo, una cuestión de diagnóstico. El acceso a un arma, su tenencia y su porte en espacios públicos presentan problemas distintos. También importa saber si las autoridades pueden aplicar las reglas aprobadas. Voy a examinar qué pretende prevenir el control, qué exige su aplicación y cómo se pueden evaluar sus resultados.
+
+El contraste entre México e Israel ilustra la importancia de ese diagnóstico. En México, regular la tenencia dentro del país tiene un alcance limitado si persiste el tráfico transfronterizo. De ahí la importancia de la cooperación con Estados Unidos. En Israel, la visibilidad de las armas en la calle plantea otra pregunta. ¿Basta con ver a una persona armada para concluir que se ha incumplido una norma? Para responder habría que conocer la legislación y las circunstancias del caso.
 
 En primer lugar, la regulación busca reducir el riesgo de daños. Cuando hay un arma de fuego al alcance de alguien durante una agresión, aumenta la posibilidad de que la violencia tenga consecuencias mortales. En el ámbito doméstico, por ejemplo, si una persona denuncia amenazas, su protección exige valorar el riesgo del caso y coordinar la respuesta institucional. Una restricción de acceso puede formar parte de esa protección. También hacen falta servicios que atiendan la denuncia y medidas que respondan a la situación de la persona amenazada.
 
@@ -118,7 +126,7 @@ Me preguntaría qué se está registrando y cómo se recoge la información. Pod
 
 **¿Qué garantías propondría para que los controles sean proporcionales?**
 
-Los criterios deben ser públicos y responder a riesgos concretos. Las decisiones individuales han de poder revisarse. También es importante que las autoridades justifiquen el uso de los datos y que publiquen resultados que permitan examinar cómo se aplica la política.
+Los criterios deben ser públicos y responder a riesgos concretos. La autoridad debe explicar por qué una medida menos restrictiva no bastaría. La persona afectada ha de poder recurrir la decisión para que se corrijan posibles errores. También es importante que las autoridades justifiquen el uso de los datos y que publiquen resultados que permitan examinar cómo se aplica la política.
 
 ## Bilan
 
