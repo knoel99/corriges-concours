@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer de la décroissance des solutions de $y'=a(y)$ à celle des solutions de $y'=\varphi(y)$, lorsque $a=d\varphi(0)$ ? Remplacer $\varphi(y)$ par $a(y)$ ne suffit pas : l’erreur est petite près de $0$, mais il faut aussi prouver que la trajectoire reste près de $0$. C’est cette difficulté que résout la forme quadratique de la partie C.
@@ -45,7 +47,9 @@ $$\boxed{\sup_{x\in E\setminus\{0\}}\frac{\|u(x)\|}{\|x\|}=\max_{z\in S_E}\|u(z)
 
 #### Solution
 
-Notons $N(u)$ la quantité obtenue en Q1. Elle est finie et positive ou nulle. Sa définition donne l’inégalité fondamentale
+Si $E=\{0\}$, les trois propriétés d’une norme sont immédiates avec la convention de Q1.
+
+Supposons désormais $E\ne\{0\}$ et notons $N(u)$ la quantité obtenue en Q1. Elle est finie et positive ou nulle. Sa définition donne l’inégalité fondamentale
 
 $$\|u(x)\|\le N(u)\|x\|.$$
 
@@ -55,10 +59,10 @@ Elle vaut également pour $x=0$, puisque les deux membres sont alors nuls.
 - **Homogénéité.** Pour un scalaire $c$, le facteur $|c|$ dans $\|cu(x)\|$ est indépendant de $x$. Le passage au maximum donne $N(cu)=|c|N(u)$.
 - **Inégalité triangulaire.** Pour tout $x$ unitaire, $\|(u+v)(x)\|$ est majoré par $\|u(x)\|+\|v(x)\|$, donc par $N(u)+N(v)$. Ce dernier majorant vaut encore pour le maximum sur $x$.
 
-**$N$ est donc une norme sur $\mathcal L(E)$.** Les trois propriétés sont immédiates sur l’espace nul avec la convention de Q1.
+**$N$ est donc une norme sur $\mathcal L(E)$.**
 
 > [!METHODE]
-> $N(u)$ est la plus petite constante positive ou nulle $L$ telle que $\|u(x)\|\le L\|x\|$ pour tout $x$. En effet, une telle inégalité testée sur la sphère unité donne $N(u)\le L$.
+> $N(u)$ est la plus petite constante positive ou nulle $L$ vérifiant $\|u(x)\|\le L\|x\|$ sur $E$. Si $E\ne\{0\}$, on teste l’inégalité sur la sphère unité pour obtenir $N(u)\le L$. Si $E=\{0\}$, la constante $0$ convient.
 
 ### Q3
 > [!INDICATION]
@@ -195,7 +199,7 @@ $$\boxed{a=\sum_{i=1}^r q_i a_i p_i}$$
 
 #### Solution
 
-La décomposition de l’identité en Q7 s’écrit $a^0=\sum_i q_i a_i^0 p_i$. Si l’on a décomposé $a^k$ de cette manière, la composition à gauche par $a$ transforme $q_i a_i^k$ en $q_i a_i^{k+1}$ puisque $a q_i=q_i a_i$. Par récurrence,
+Q7 donne la décomposition pour $k=0$ et Q8 pour $k=1$. Pour passer de $k\ge1$ à $k+1$, on compose à gauche par $a$. Cela transforme $q_i a_i^k$ en $q_i a_i^{k+1}$ puisque $a q_i=q_i a_i$. Par récurrence,
 
 $$a^k=\sum_{i=1}^r q_i a_i^k p_i\qquad(k\ge0).$$
 
@@ -298,7 +302,7 @@ $$\boxed{\left(\forall x_0\in\mathbb R^n,\ \|g_{x_0}(t)\|\xrightarrow[t\to+\inft
 
 ### Q14
 > [!INDICATION]
-> Le polynôme empêche de garder directement le taux de l’exponentielle de Q13. Réserver une partie de la décroissance exponentielle pour absorber ce polynôme.
+> Un facteur polynomial de degré positif peut empêcher de conserver le taux exponentiel de Q13. Réserver une partie de la décroissance exponentielle pour absorber ce polynôme.
 
 #### Solution
 
@@ -337,9 +341,9 @@ $$\begin{aligned}
 &\le C_2^2e^{-2\alpha_{\mathrm L}t}\|x\|\|y\|.
 \end{aligned}$$
 
-Le majorant est intégrable sur $\mathbb R_+$ puisque $\alpha_{\mathrm L}>0$. Ainsi $b(x,y)$ est bien défini par une intégrale absolument convergente. En intégrant la majoration, on obtient en outre
+Le majorant est intégrable sur $\mathbb R_+$ puisque $\alpha_{\mathrm L}>0$. Ainsi $b(x,y)$ est bien défini par une intégrale absolument convergente. Posons $K=\frac{C_2^2}{2\alpha_{\mathrm L}}$. En intégrant la majoration, on obtient
 
-$$|b(x,y)|\le K\|x\|\|y\|,\qquad K=\frac{C_2^2}{2\alpha_{\mathrm L}}.$$
+$$|b(x,y)|\le K\|x\|\|y\|.$$
 
 La symétrie est celle du produit scalaire réel. La linéarité de $e^{ta}$ et celle de l’intégrale assurent la bilinéarité de $b$. Il reste à examiner
 
