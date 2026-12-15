@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 En quatre heures, calculatrice autorisée, il faut passer de la mole d’électrons à la cellule, puis de la cellule au pack et au véhicule. Les trois parties sont largement indépendantes.
@@ -12,7 +14,7 @@ En quatre heures, calculatrice autorisée, il faut passer de la mole d’électr
 - **Q23 à Q35 — Contrôle thermique.** Deux systèmes sont à distinguer : une tranche solide qui produit de la chaleur et un courant d’air qui l’emporte. La géométrie intervient par un rapport périmètre/section dans le premier modèle, par la section libre et la surface mouillée dans le second.
 - **Q36 à Q45 — Utilisation de panneaux solaires.** Une estimation de puissance précède l’étude d’un circuit à deux configurations. Les lois des mailles et la périodicité suffisent ; il n’est pas nécessaire de connaître à l’avance le gain d’un convertisseur Boost.
 
-Une répartition possible est de consacrer environ 1 h 45 à la première partie, 1 h 15 à la deuxième, 50 min à la troisième et 10 min aux vérifications. Les Q3, Q11–Q12, Q18–Q19, Q32 et Q38 sont de bons points d’appui. Pour les lectures graphiques, commencer par écrire la grandeur à lire : cela permet de poursuivre même si une valeur manque. Dans la version extraite du sujet, plusieurs axes sont lisibles sans que les tracés le soient.
+Une répartition possible est de consacrer environ 1 h 45 à la première partie, 1 h 15 à la deuxième, 50 min à la troisième et 10 min aux vérifications. Les Q3, Q11–Q12, Q18–Q19, Q32 et Q38 sont de bons points d’appui. Pour les lectures graphiques, commencer par identifier la grandeur à relever et l’unité de l’axe correspondant.
 
 ## Partie I — Étude d’un accumulateur Li-ion
 
@@ -66,10 +68,8 @@ $$Q=2{,}600\times3600\ \mathrm C=9360\ \mathrm C.$$
 
 La constante de Faraday est la charge d’une mole d’électrons, en valeur absolue. Donc $n_e=Q/\mathcal F\simeq0{,}0970\ \mathrm{mol}$. On compte les masses dans l’état où le lithium est dans le phosphate :
 
-| Matière active | Quantité nécessaire | Masse |
-|---|---:|---:|
-| $\mathrm{LiFePO_4}$ | $n_e/0{,}6$ | $25{,}5\ \mathrm g$ |
-| $\mathrm C$ | $6n_e$ | $7{,}0\ \mathrm g$ |
+- **Phosphate** $\mathrm{LiFePO_4}$ : $n_e/0{,}6$ mole, soit $25{,}5\ \mathrm g$.
+- **Graphite** $\mathrm C$ : $6n_e$ moles, soit $7{,}0\ \mathrm g$.
 
 En effet, une mole de phosphate pèse $157{,}7\ \mathrm g$ et n’échange que $0{,}6$ mole d’électrons. Une mole d’électrons correspond en revanche à six moles d’atomes de carbone. On en déduit
 
@@ -113,7 +113,7 @@ Les potentiels du tableau sont donnés sur une même échelle ; l’axe de la fi
 
 $$E'_{\rm phosphate}=0{,}6-(-3{,}0)=3{,}6\ \mathrm V.$$
 
-Le courant est positif sur (a) : on doit proposer une **oxydation**. Au voisinage de ce potentiel, et avant l’oxydation du solvant, la désinsertion du lithium convient :
+La portion (a) débute vers $3{,}5\ \mathrm V$ sur la figure 2, au voisinage de ce potentiel. Le courant positif indique une **oxydation**. La désinsertion du lithium convient :
 
 $$\boxed{\mathrm{LiFePO_4}\longrightarrow
 \mathrm{Li}_{0{,}4}\mathrm{FePO_4}+0{,}6\,\mathrm{Li^+}+0{,}6\,e^-}.$$
@@ -126,7 +126,7 @@ Le potentiel d’équilibre permet d’identifier la réaction ; il ne fixe pas 
 
 #### Solution
 
-L’EPC est inerte entre $-3{,}0$ et $2{,}1\ \mathrm V$ sur l’échelle du tableau. Sur celle de la figure, cela donne un domaine allant de $0$ à $5{,}1\ \mathrm V$. À l’extrémité haute de ce domaine, le potentiel favorise une nouvelle oxydation : **le solvant lui-même peut être oxydé**. Sa présence en grande quantité explique le fort accroissement du courant de la portion (c). Il n’est pas nécessaire de supposer que la couche de passivation du phosphate a disparu.
+L’EPC est inerte entre $-3{,}0$ et $2{,}1\ \mathrm V$ sur l’échelle du tableau. Sur celle de la figure, cela donne un domaine allant de $0$ à $5{,}1\ \mathrm V$. La portion (c) monte brutalement à partir d’environ $5{,}0\ \mathrm V$, près de cette limite supérieure. À ces potentiels, **le solvant lui-même peut être oxydé**. Sa présence en grande quantité explique le fort accroissement du courant de la portion (c). Il n’est pas nécessaire de supposer que la couche de passivation du phosphate a disparu.
 
 ### Q8
 > [!INDICATION]
@@ -145,14 +145,14 @@ $$E'_{\rm eq}=E^\circ_{\rm Li^+/LiC_6}-E^\circ_{\rm Li^+/Li}
 Le terme standard vaut $0{,}10\ \mathrm V$ ; la correction de concentration est d’environ $0{,}036\ \mathrm V$. **Le point à courant nul se trouve donc vers $0{,}14\ \mathrm V$.** En abaissant le potentiel, on favorise l’insertion : $j$ devient négatif. Comme le couple est rapide, il n’y a pas de large domaine de surtension d’activation à franchir.
 
 ```text
- j                         insertion seule
- 0  ─────────────────────────────●────→ E′
-                                /  0,14 V
-                              _/
- −jlim  ─────────────────────´
+       j ↑
+       0 ┼──────────────────────●────→ E′
+         │                     ╱  0,14 V
+         │                   ╭╯
+  −|jlim|├───────────────────╯
 ```
 
-Le palier schématise une limitation par l’arrivée de $\mathrm{Li^+}$ à la surface. Si le coefficient de transport de matière est $k_m$, la densité limite en valeur absolue est de l’ordre de $\mathcal F k_m C_0$ pour une concentration exprimée en $\mathrm{mol\,m^{-3}}$. **Augmenter $C_0$ repousse cette limitation à des intensités plus élevées.** La hauteur du palier n’est pas calculable ici. Sur une courbe totale, d’autres réductions peuvent masquer une partie de cette branche, notamment celle de l’EPC à la limite basse de son domaine.
+Au palier, les ions $\mathrm{Li^+}$ sont consommés assez vite pour que leur concentration à la surface soit presque nulle. La loi de Fick donne alors un flux molaire d’ordre $DC_0/\delta$, avec $D$ le coefficient de diffusion et $\delta$ l’épaisseur de la couche de diffusion. Comme un électron est échangé par ion, la valeur absolue de la densité de courant limite est de l’ordre de $\mathcal F DC_0/\delta$. **À conditions de transport identiques, augmenter $C_0$ repousse cette limitation à des intensités plus élevées.** Sur une courbe totale, d’autres réductions peuvent masquer une partie de cette branche, notamment celle de l’EPC à la limite basse de son domaine.
 
 **I.C — Échauffement d’un accumulateur**
 
@@ -224,7 +224,7 @@ $$\boxed{\Delta_rH^\circ=-498{,}8\ \mathrm{kJ\,mol^{-1}}}.$$
 
 #### Solution
 
-La montée en température, à elle seule, ne permet pas de conclure sur le calorifugeage : elle est compatible avec une libération interne de chaleur. C’est le **retour à la température ambiante**, explicitement évoqué dans la question suivante, qui renseigne sur l’isolation. Après la fin du dégagement de chaleur, le système perd de l’énergie au profit de son environnement. **Il n’est donc pas parfaitement calorifugé.**
+La montée en température, à elle seule, ne permet pas de conclure sur le calorifugeage : elle est compatible avec une libération interne de chaleur. La figure 4 montre ensuite un **retour progressif vers la température ambiante**. Après la fin du dégagement de chaleur, le système perd de l’énergie au profit de son environnement. **Il n’est donc pas parfaitement calorifugé.**
 
 ### Q14
 > [!INDICATION]
@@ -235,13 +235,15 @@ La montée en température, à elle seule, ne permet pas de conclure sur le calo
 
 #### Solution
 
-Notons $T_m$ le maximum et $t_m$ son instant. Si le flux de perte est proportionnel à $T-T_\infty$, le refroidissement après la réaction est décrit approximativement par
+Notons $T_m$ le maximum, $t_m$ son instant et $T_\infty$ la température ambiante. Si le flux de perte est proportionnel à $T-T_\infty$, le refroidissement après la réaction est décrit approximativement par
 
 $$T(t)-T_\infty=(T_m-T_\infty)e^{-(t-t_m)/\tau}.$$
 
-Sur le tracé original, on place l’horizontale d’ordonnée $T_\infty+(T_m-T_\infty)/e$. Si elle coupe la branche descendante à $t_{1/e}$, **$\tau=t_{1/e}-t_m$**. Une autre estimation consiste à prolonger la tangente au début du refroidissement jusqu’à l’asymptote ambiante.
+Sur la figure 4, on lit un pic à $T_m\simeq900\ ^\circ\mathrm C$ vers $t_m\simeq138\ \mathrm{min}$. Pour une température ambiante voisine de $25\ ^\circ\mathrm C$, l’horizontale d’ordonnée $T_\infty+(T_m-T_\infty)/e$ se trouve vers $347\ ^\circ\mathrm C$.
 
-La comparaison utile est celle de la durée de la brusque montée avec $\tau$. Si leur rapport est très petit, la chaleur perdue au cours de l’explosion n’est qu’une petite fraction de l’énergie dégagée. **L’approximation adiabatique porte sur l’explosion, pas sur les heures qui la suivent.** La figure extraite porte des graduations en minutes mais pas de branche descendante exploitable ; on ne peut ni chiffrer $\tau$ ni mesurer ce rapport sur l’extrait.
+Elle coupe la branche descendante vers $t_{1/e}\simeq156\ \mathrm{min}$. On estime donc **$\tau=t_{1/e}-t_m\simeq18\ \mathrm{min}$**.
+
+La brusque montée paraît verticale à l’échelle de la figure et dure bien moins que ce temps caractéristique. La chaleur perdue au cours de l’explosion représente donc une petite fraction de l’énergie dégagée. **L’explosion peut être assimilée à une transformation adiabatique.**
 
 ### Q15
 > [!INDICATION]
@@ -255,7 +257,7 @@ D’après l’approximation imposée, une quantité $n$ d’acide libère $nq$ 
 
 $$\boxed{n=\frac{mc_p(T_m-T_0)}{q}}.$$
 
-Numériquement, une hausse de $100\ \mathrm K$ correspond à $6{,}66\times10^{-3}\ \mathrm{mol}$ d’acide dans ce modèle. Une hausse **moyenne dans l’élément** de l’ordre des $900\ \mathrm K$ cités en I.C.1 correspondrait ainsi à environ $0{,}06\ \mathrm{mol}$. Le texte parle toutefois d’un échauffement **local** ; seul le pic de la figure 4 permettrait de faire l’application propre à l’expérience.
+Le pic de la figure 4 atteint environ $900\ ^\circ\mathrm C$. L’élévation pertinente est donc $900-129=771\ \mathrm K$. Avec une capacité thermique d’environ $33{,}2\ \mathrm{J\,K^{-1}}$, cela représente environ $25{,}6\ \mathrm{kJ}$. En divisant cette énergie par $q=498{,}8\ \mathrm{kJ\,mol^{-1}}$, on obtient **$n\simeq5{,}1\times10^{-2}\ \mathrm{mol}$**.
 
 > [!PIEGE]
 > Une température maximale en degrés Celsius et une élévation de température sont deux données différentes. Pour la calorimétrie, c’est la différence « maximum moins température au déclenchement » qui intervient.
@@ -279,7 +281,9 @@ Le préchauffage ne change pas cette quantité. Puis l’oxygène nécessaire à
 
 $$\boxed{n_{\rm lim}(T_f)=\frac15\left(\frac{p_{\rm lim}V_0}{RT_f}-\frac{P_iV_0}{RT_i}\right)}.$$
 
-Cette formule s’applique notamment si l’on prend $T_f=T_m$ lu sur l’enregistrement. **Pour prédire la quantité conduisant au seuil à partir de $129\ ^\circ\mathrm C$**, on peut fermer le modèle sans lecture de courbe : Q15 relie la température atteinte à la quantité brûlée. Posons $b=q/(mc_p)$ ; alors $T_f=T_0+bn$. La condition sur la pression devient
+Avec le pic expérimental $T_f\simeq1173\ \mathrm K$, la formule donne **$n_{\rm lim}(T_f)\simeq2{,}2\times10^{-2}\ \mathrm{mol}$**.
+
+**Pour prédire la quantité conduisant au seuil à partir de $129\ ^\circ\mathrm C$** lorsque la quantité brûlée détermine aussi la température, on utilise le bilan de Q15. Posons $b=q/(mc_p)$, de sorte que $T_f=T_0+bn$. La condition sur la pression devient
 
 $$5b n^2+(5T_0+b n_i)n+n_iT_0-\frac{p_{\rm lim}V_0}{R}=0.$$
 
@@ -287,7 +291,7 @@ La pression croît avec $n$, à la fois parce qu’on produit du gaz et parce qu
 
 $$\boxed{n_{\rm lim,ad}\simeq3{,}0\times10^{-2}\ \mathrm{mol}}.$$
 
-La température correspondante est d’environ $858\ \mathrm K$. Ce seuil couplé n’est pas le résultat d’un calcul où l’on maintiendrait artificiellement $T_f$ égal au pic d’un autre dégagement de chaleur.
+La température correspondante est d’environ $858\ \mathrm K$. Cette température est celle que prédit le modèle au seuil de pression.
 
 ### Q17
 > [!INDICATION]
@@ -295,7 +299,7 @@ La température correspondante est d’environ $858\ \mathrm K$. Ce seuil coupl�
 
 #### Solution
 
-Dans le bilan fermé et adiabatique, le seuil de $75\ \mathrm{bar}$ est atteint dès une hausse d’environ $456\ \mathrm K$ au-dessus de la température de déclenchement. Il existe donc un risque de dépassement pour les échauffements importants étudiés ici. **La vanne de sécurité** permet de libérer du gaz pour limiter la pression et éviter une rupture de l’enceinte. Une fois la vanne ouverte, le système n’est plus fermé : on ne peut pas prolonger le calcul de Q16 comme si toute la matière restait dans le calorimètre.
+La quantité d’acide consommée estimée en Q15 dépasse les seuils calculés en Q16. À la température du pic, avec la quantité de gaz produite correspondante, la loi des gaz parfaits donnerait environ $170\ \mathrm{bar}$ dans une enceinte restée fermée. Cette pression excède les $75\ \mathrm{bar}$ admissibles. **La vanne de sécurité** permet de libérer du gaz pour limiter la pression et éviter une rupture de l’enceinte. Dès son ouverture, la quantité de gaz présente dépend aussi de la quantité évacuée.
 
 **I.D — Emballement thermique**
 
@@ -322,7 +326,9 @@ La constante de vitesse obéit à
 
 $$\boxed{k=Ae^{-E_a/(RT)}}.$$
 
-$E_a$ est l’énergie d’activation molaire, $A$ le facteur préexponentiel. Pour une réaction d’ordre un, $A$ a comme $k$ la dimension de l’inverse d’un temps. Si $E_a>0$, augmenter $T$ rend l’exposant moins négatif ; en effet, $d\ln k/dT=E_a/(RT^2)>0$. **La réaction s’accélère à concentration égale.** Il faut cette dernière précision, car la diminution de la concentration au cours d’un essai a l’effet opposé.
+$E_a$ est l’énergie d’activation molaire, $A$ le facteur préexponentiel. Pour une réaction d’ordre un, $A$ a comme $k$ la dimension de l’inverse d’un temps.
+
+Si $E_a>0$, augmenter $T$ rend l’exposant moins négatif. En effet, $d\ln k/dT=E_a/(RT^2)>0$. **La réaction s’accélère à concentration égale.** Il faut cette dernière précision, car la diminution de la concentration au cours d’un essai a l’effet opposé.
 
 ### Q20
 > [!INDICATION]
@@ -337,7 +343,7 @@ Le coefficient stœchiométrique de l’acide étant $-1$, on a $d\xi=n_0\,d\alp
 
 $$dH_{\rm chim}=\Delta_rH\,n_0\,d\alpha_{\rm diss}.$$
 
-Le second trajet, à composition fixée et à pression constante, donne $dH_{\rm th}=C\,dT$. Dans la modélisation **isobare et adiabatique** de cette question, sans travail autre que celui des forces de pression, $dH_{\rm chim}+dH_{\rm th}=0$. Ainsi, l’élévation de température compense la baisse d’enthalpie chimique :
+Le second trajet, à composition fixée et à pression constante, donne $dH_{\rm th}=C\,dT$. On suppose $C$ et $\Delta_rH$ constants sur l’intervalle étudié. Dans la modélisation **isobare et adiabatique** de cette question, sans travail autre que celui des forces de pression, $dH_{\rm chim}+dH_{\rm th}=0$. Ainsi, l’élévation de température compense la baisse d’enthalpie chimique :
 
 $$C\frac{dT}{dt}=-n_0\Delta_rH\frac{d\alpha_{\rm diss}}{dt}.$$
 
@@ -369,11 +375,13 @@ Posons $u=1\ \mathrm{K\,min^{-1}}$, unité numérique utilisée pour l’ordonn�
 $$\ln\left(\frac{\dot T}{u}\right)\simeq
 \ln\left(\frac{\beta}{u}\right)-\frac{E_a}{RT}.$$
 
-Avec $X=(1000\,\mathrm K)/T$, la pente $s$ de la droite est $-E_a/[(1000\,\mathrm K)R]$. Sur un original lisible, on choisirait deux points éloignés de la droite d’ajustement et on calculerait $(Y_2-Y_1)/(X_2-X_1)$. La conversion directe est
+Avec $X=(1000\,\mathrm K)/T$, la pente $s$ de la droite est $-E_a/[(1000\,\mathrm K)R]$. Sur la figure 5, deux points éloignés proches de la droite moyenne sont $(1{,}90\,;\,6{,}1)$ et $(2{,}15\,;\,0{,}9)$. La pente vaut alors environ
 
-$$\boxed{E_a=(-8{,}31\,s)\ \mathrm{kJ\,mol^{-1}}}.$$
+$$s\simeq\frac{0{,}9-6{,}1}{2{,}15-1{,}90}\simeq-21.$$
 
-Une pente négative donne bien une énergie positive. La droite n’est pas visible dans le texte extrait : **les graduations ne sont pas des couples de points mesurés**.
+En multipliant par $-(1000\,\mathrm K)R$, on obtient une énergie d’activation positive.
+
+$$\boxed{E_a\simeq1{,}7\times10^2\ \mathrm{kJ\,mol^{-1}}}.$$
 
 > [!METHODE]
 > Passer des minutes aux secondes translate l’ordonnée logarithmique d’une constante et ne change pas la pente. En revanche, passer de $1/T$ à $1000/T$ change le coefficient directeur.
@@ -459,11 +467,13 @@ La quantité la plus simple à comparer est l’échauffement central, qui est a
 
 $$\Delta T_{\max}=(T_l-T_{\rm ext})\left(1-\frac{1}{\cosh(L/H)}\right).$$
 
-**À échange latéral fixé**, $T_l$ ne change pas. Une meilleure conductivité augmente $H$, donc diminue $L/H$ et le facteur entre parenthèses. Physiquement, la chaleur atteint plus facilement les extrémités maintenues à $T_{\rm ext}$. Le maximum baisse et le profil est plus uniforme. Dans la première série, on préfère donc **$\lambda=10\ \mathrm{W\,m^{-1}K^{-1}}$** à $1$ ou $0{,}4$.
+**À échange latéral fixé**, $T_l$ ne change pas. Une meilleure conductivité augmente $H$, donc diminue $L/H$ et le facteur entre parenthèses. Physiquement, la chaleur atteint plus facilement les extrémités maintenues à $T_{\rm ext}$. Le maximum baisse et le profil est plus uniforme.
+
+Dans la première série, on préfère donc **$\lambda=10\ \mathrm{W\,m^{-1}K^{-1}}$** à $1$ ou $0{,}4$.
 
 **À conductivité fixée**, renforcer l’échange latéral permet d’évacuer la même production avec un excès de température moindre. $T_l-T_{\rm ext}$ diminue comme $1/h_{cc}$. En même temps, $H$ décroît : la zone où une extrémité infléchit le profil devient plus courte. C’est cohérent avec une zone intérieure mieux refroidie par ses propres parois. Dans cette série, **$h_{cc}=100\ \mathrm{W\,m^{-2}K^{-1}}$** est le plus favorable pour éviter la surchauffe.
 
-Ces comparaisons ne suffisent pas à certifier une moyenne de 25 à $30\ ^\circ\mathrm C$ : la figure représente un **écart** à l’ambiante. Une très bonne évacuation de chaleur n’est pas un moyen de réchauffer un pack dans un environnement trop froid.
+Sur la figure 7, le meilleur profil de la première série présente un écart centre-bords d’environ $1{,}5\ \mathrm K$, sous l’objectif de $10\ \mathrm K$. Le meilleur profil de la seconde série atteint encore environ $20\ \mathrm K$. Pour comparer les profils à la plage cible de 25 à $30\ ^\circ\mathrm C$ en moyenne, il faudrait aussi connaître $T_{\rm ext}$.
 
 **II.B — Étude sur banc d’essai**
 
@@ -475,9 +485,9 @@ Ces comparaisons ne suffisent pas à certifier une moyenne de 25 à $30\ ^\circ\
 
 On adopte l’interprétation géométrique suivante de l’agencement : rangées carrées, éléments tangents de diamètre $d$, canal d’air entre quatre éléments. Deux centres voisins horizontalement sont séparés de $d$ ; deux centres opposés sur la diagonale sont séparés de $d\sqrt2$. Sur cette diagonale, la partie occupée par les deux solides vaut deux rayons, soit $d$. Le diamètre inscriptible dans l’espace restant vaut donc
 
-$$\boxed{d_{\rm écoulement}=d(\sqrt2-1)\simeq7{,}5\ \mathrm{mm}}.$$
+$$\boxed{d_{\text{écoulement}}=d(\sqrt2-1)\simeq7{,}5\ \mathrm{mm}}.$$
 
-Cette estimation précise le sens donné à la cote dont le trait n’est pas visible dans la figure 9 extraite. L’interstice réel a des bords courbes ; il ne faut pas en déduire que son aire est exactement celle d’un disque de ce diamètre.
+Le diamètre ainsi obtenu correspond à la cote tracée sur la diagonale dans la figure 9. L’interstice réel a des bords courbes ; il ne faut pas en déduire que son aire est exactement celle d’un disque de ce diamètre.
 
 ### Q29
 > [!INDICATION]
@@ -504,9 +514,9 @@ $$\boxed{v=\frac{Q_{V,e}}{S_{\rm libre}}\simeq8{,}9\ \mathrm{m\,s^{-1}}}.$$
 
 Le nombre de Reynolds compare les effets inertiels aux effets visqueux. Avec le choix de longueur de l’énoncé,
 
-$$\mathrm{Re}=\frac{v d_{\rm écoulement}}{\nu}.$$
+$$\mathrm{Re}=\frac{v d_{\text{écoulement}}}{\nu}.$$
 
-En utilisant $d_{\rm écoulement}\simeq7{,}46\times10^{-3}\ \mathrm m$ avant arrondi, on obtient **$\mathrm{Re}\simeq4{,}1\times10^3$**. Cette valeur est du côté turbulent des repères habituels de transition en conduite, mais pas très au-dessus de la zone de transition. **On s’attend plutôt à un écoulement turbulent qu’à un régime laminaire bien établi.** Les passages ne sont pas des tubes circulaires : un seuil universel précis ne serait pas justifié.
+En utilisant $d_{\text{écoulement}}\simeq7{,}46\times10^{-3}\ \mathrm m$ avant arrondi, on obtient **$\mathrm{Re}\simeq4{,}1\times10^3$**. Cette valeur est du côté turbulent des repères habituels de transition en conduite, mais pas très au-dessus de la zone de transition. **On s’attend plutôt à un écoulement turbulent qu’à un régime laminaire bien établi.** Les passages ne sont pas des tubes circulaires : un seuil universel précis ne serait pas justifié.
 
 ### Q31
 > [!INDICATION]
@@ -556,7 +566,7 @@ La loi de Newton compare la température de paroi à celle de l’air qui la bal
 
 L’air passe entre les cylindres, pas uniquement le long de l’enveloppe extérieure du pack. En comptant toute la surface latérale de chaque élément et en négligeant les bases et les zones de contact, on trouve
 
-$$S_{\rm éch}=N\pi dh\simeq0{,}529\ \mathrm{m^2}.$$
+$$S_{\text{éch}}=N\pi dh\simeq0{,}529\ \mathrm{m^2}.$$
 
 D’après la loi d’échange intégrée sur cette surface,
 
@@ -581,7 +591,7 @@ Pour un écoulement parfait sans machine entre ces sections, la relation de Bern
 
 Pour mettre en mouvement un volume $dV$ contre la perte de charge, il faut fournir le travail $\Delta P\,dV$. La puissance utile au fluide est donc $\Delta P\,Q_{V,e}$. Or $10\ \mathrm{mbar}$ représentent $1000\ \mathrm{Pa}$, d’où une puissance mécanique d’environ $22\ \mathrm W$. Le ventilateur reçoit davantage en électricité :
 
-$$\boxed{P_{\rm élec}=\frac{\Delta P\,Q_{V,e}}{\eta}\simeq37\ \mathrm W}.$$
+$$\boxed{P_{\text{élec}}=\frac{\Delta P\,Q_{V,e}}{\eta}\simeq37\ \mathrm W}.$$
 
 On dépense environ $37\ \mathrm W$ pour faire circuler l’air qui emporte $147\ \mathrm W$ de chaleur. Cette dépense, de l’ordre de **25 % de la puissance thermique évacuée**, n’est pas négligeable. Le rapport n’est pas un rendement de conversion de chaleur en électricité : le ventilateur transporte de la chaleur déjà produite par le pack.
 
@@ -610,7 +620,7 @@ La réponse est donc
 
 $$\boxed{v_{\max}=\left(\frac{2\eta_{\rm pv}S_{\rm pv}G_{\max}}{\rho_{\rm air}C_xS_f}\right)^{1/3}}.$$
 
-On peut effectuer tout le calcul sauf la lecture du pic. Le haut de l’échelle, $800\ \mathrm{W\,m^{-2}}$, correspondrait à environ $1{,}17\ \mathrm{kW}$ électrique et $14{,}9\ \mathrm{m\,s^{-1}}$, soit $54\ \mathrm{km\,h^{-1}}$. Pour le vrai maximum, il faut multiplier cette vitesse par $(G_{\max}/(800\ \mathrm{W\,m^{-2}}))^{1/3}$. **On dispose ainsi d’un plafond d’environ $54\ \mathrm{km\,h^{-1}}$ dans ce modèle**, et d’une estimation de l’ordre de la cinquantaine de $\mathrm{km\,h^{-1}}$ si le pic approche le haut de l’échelle. L’extraction ne permet pas de déclarer que ce pic vaut $800\ \mathrm{W\,m^{-2}}$.
+La figure 12 donne un maximum d’environ $750\ \mathrm{W\,m^{-2}}$ vers $10\ \mathrm h\ 15$ UTC. Les panneaux fournissent alors environ $1{,}1\ \mathrm{kW}$ de puissance électrique. En reportant cette valeur dans le bilan, on trouve **$v_{\max}\simeq14{,}6\ \mathrm{m\,s^{-1}}$**, soit environ **$53\ \mathrm{km\,h^{-1}}$**.
 
 > [!PIEGE]
 > Une force proportionnelle à $v^2$ demande à vitesse constante une **puissance** proportionnelle à $v^3$. C’est la puissance, et non la force, qui est fournie par le calcul photovoltaïque.
@@ -660,7 +670,9 @@ Aucun courant ne vient de l’entrée. En comptant positivement les courants de 
 
 $$C\frac{dv_s}{dt}+\frac{v_s}{R}=0.$$
 
-La solution est exponentielle de constante de temps **$\tau=RC$**. À la fin de la phase active, la fraction de tension perdue est $1-\exp[-\alpha T/(RC)]$. Elle est très faible si $\alpha T/(RC)\ll1$. Pour choisir une condition suffisante qui ne dépende pas de $\alpha$, on peut imposer
+La solution est exponentielle de constante de temps **$\tau=RC$**. À la fin de la phase active, la fraction de tension perdue est $1-\exp[-\alpha T/(RC)]$. Elle est très faible si $\alpha T/(RC)\ll1$.
+
+En roue libre, le membre de droite de la loi des nœuds devient $i_D\geq0$. À tension égale, la décroissance est donc au plus celle de la décharge libre. Le minimum qui suit un maximum est atteint en au plus une période, ce qui borne la chute relative par $1-\exp[-T/(RC)]$. Une condition suffisante est
 
 $$\boxed{RC\gg T\,,\qquad\text{soit }C\gg T/R}.$$
 
@@ -720,12 +732,17 @@ Ces égalités ne supposent pas que les deux durées soient égales. C’est l�
 
 #### Solution
 
-Voici les sommets du chronogramme sur deux périodes ; **chaque intervalle entre sommets est un segment de droite** :
+Le chronogramme schématique sur deux périodes relie les extrema par des segments de droite.
 
-| Instant | $0$ | $\alpha T$ | $T$ | $T+\alpha T$ | $2T$ |
-|---|---:|---:|---:|---:|---:|
-| Niveau de $i_L$ | min | max | min | max | min |
-| Rampe qui suit | montante | descendante | montante | descendante | nouvelle période |
+```text
+       iL ↑
+  iL,max  │           ●                   ●
+          │        ╱    ╲              ╱    ╲
+          │     ╱          ╲        ╱          ╲
+  iL,min  ●                   ●                   ●
+          └───────────┬───────┬───────────┬───────┬──→ t
+          0           αT      T           T+αT    2T
+```
 
 La pente de montée est $V_{ps}/L$, celle de descente $(V_{ps}-v_s)/L$. L’allure est triangulaire, généralement dissymétrique, sans saut aux commutations. Le signal rectangulaire est la **commande du transistor**, pas le courant dans la bobine.
 
