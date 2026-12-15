@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D ITEC 2024 Polynésie - Complexe International Multisports et Escalade CIME 2024 · Corrigé guidé
+# Bac technologique STI2D ITEC — Polynésie 2024 — Complexe international multisports et escalade (CIME) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -99,7 +101,7 @@ $$
 
 Le coût de l’énergie est donc de **215,57 € pour 2 cars** ou **103,71 € pour 13 vans**.
 
-Les cars offrent 122 places, dont 31 restent vides. Les vans offrent exactement 91 places. En arrondissant ou en tronquant trop tôt, on obtient les montants du document fourni, 215,46 € et 103,68 €.
+Les cars offrent 122 places, dont 31 restent vides. Les vans offrent exactement 91 places. Le corrigé officiel obtient 215,46 € en prenant 56,7 L par car. Pour les vans, il utilise 38,68 kWh par véhicule. Le montant affiché de 103,68 € correspond à la troncature du total de 103,685608 €.
 
 > [!METHODE]
 > Un nombre de véhicules se calcule par excès. Un prix total se calcule avec les valeurs non arrondies, puis s’arrondit au centime.
@@ -163,7 +165,7 @@ E_{\mathrm{p,vans}} &= 13\times186\times0{,}71 \\
 \end{aligned}
 $$
 
-On trouve donc **environ 1 185 kWh d’énergie primaire en car et 1 717 kWh en van**. En repartant des valeurs par place arrondies à 0,052 et 0,101, on retrouve respectivement environ 1 180 et 1 710 kWh d’énergie primaire.
+On trouve donc **environ 1 185 kWh d’énergie primaire en car et 1 717 kWh en van**. En multipliant les valeurs par place arrondies à 0,052 et 0,101 par les 186 km et par les nombres de places offertes, 122 et 91, on retrouve respectivement environ 1 180 et 1 710 kWh d’énergie primaire.
 
 Par passager **effectivement transporté**, les deux cars donnent
 
@@ -576,7 +578,7 @@ $$
 
 Trois blocs ne fourniraient que 1 200 W. Il en faut donc quatre. Pour le basket, le hand et le tennis, les quotients de puissance valent respectivement 5,16, 4,34 et 2,94.
 
-Le tennis impose la plus forte puissance moyenne par bloc. En répartissant ses 147 m sur les trois blocs, on alimente 49 m par bloc. Le courant reste inférieur aux 16,5 A du DT8.
+Il faut aussi respecter le courant maximal de 16,5 A du DT8, qui limite la puissance à 396 W par bloc sous 24 V. En répartissant également les longueurs, on alimente 39 m par bloc pour le foot, 43 m pour le basket, 43,4 m pour le hand et 49 m pour le tennis. Les quatre longueurs sont des multiples du pas de coupe de 5 cm. Le tennis impose la plus forte puissance par bloc, soit 392 W. Son courant reste inférieur à la limite.
 
 $$
 \begin{aligned}
@@ -902,9 +904,9 @@ $$
 \end{aligned}
 $$
 
-Sur le DTS4, la zone située au-dessus de 138,6 MPa et à gauche de 4 €/kg recoupe la famille **métaux et alliages**, à entourer sur le DRS2.
+Sur le DTS4, on retient les résistances au moins égales au seuil calculé, soit environ 138,6 MPa, et les prix inférieurs à 4 €/kg. Cette zone recoupe la famille **métaux et alliages**, à entourer sur le DRS2.
 
-Le seuil horizontal est situé entre les graduations 100 et 1 000 MPa, près de 100. Le seuil de prix est entre 1 et 10 €/kg. Le diagramme sert à sélectionner une famille qui comporte des solutions possibles. La nuance précise est à rechercher ensuite.
+Le seuil de résistance est situé entre les graduations 100 et 1 000 MPa, près de 100. Le seuil de prix est entre 1 et 10 €/kg. Le diagramme sert à sélectionner une famille qui comporte des solutions possibles. La nuance précise est à rechercher ensuite.
 
 > [!METHODE]
 > En Q2.4, la résistance du matériau était connue et l’on cherchait la contrainte admissible. Ici, on connaît la contrainte et on cherche la résistance requise. Les deux démarches partent du même critère de sécurité.
