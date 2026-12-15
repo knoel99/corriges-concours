@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 20 mars 2023 dure trois heures. Le barème répartit les 20 points entre physique-chimie (14 points) et mathématiques (6 points). Les quatre exercices portent sur un viscosimètre à chute de bille, l’aide au stationnement par ultrasons, des calculs d’analyse et de nombres complexes, puis les échanges thermiques d’une bouteille isotherme et la teneur en chlore libre de l’eau traitée.
@@ -348,7 +350,7 @@ $$
 
 #### Solution
 
-L’écart de température avec l’extérieur est maximal à l’instant initial, puis diminue. Le flux initial est donc supérieur au flux moyen sur les six premières heures. **La proposition a est la seule qui convienne.**
+L’écart de température avec l’extérieur est maximal à l’instant initial, puis diminue. Le flux initial est donc supérieur au flux moyen sur les six premières heures. **Seule la proposition a vérifie cette inégalité.**
 
 Avec $\Phi_i=3{,}6\ \mathrm{W}$, on obtient
 
@@ -363,6 +365,8 @@ $$
 $$
 \boxed{R_{\mathrm{th}}\simeq19\ \mathrm{K}\cdot\mathrm{W}^{-1}}
 $$
+
+Avec cette résistance constante, le flux après six heures vaudrait encore $\frac{82-25}{95-25}\times3{,}6\ \mathrm{W}$, soit environ $2{,}9\ \mathrm{W}$. Cette valeur dépasse la moyenne de $2{,}5\ \mathrm{W}$ obtenue en Q2, ce qui est impossible pour un flux décroissant. Les données de l’énoncé ne sont donc pas toutes compatibles avec ce modèle.
 
 ### Q4
 
