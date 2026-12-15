@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures comprend un QCM (5 points), un exercice de probabilités sur l’état de trottinettes (6 points), un exercice de géométrie dans l’espace (6 points) et une étude de fonction exponentielle (3 points).
@@ -56,7 +58,7 @@ Si l’intervalle initial a déjà une largeur inférieure à $0{,}001$, le code
 
 #### Solution
 
-**Réponse d).** Les tirages sont indépendants. Parmi les trois positions, on en choisit deux pour les boules vertes, chacune de probabilité $3/10$. La probabilité d’une boule bleue à la position restante est $7/10$. La probabilité cherchée est
+**Réponse d).** Les tirages sont indépendants. À chaque tirage, la probabilité d’obtenir une boule verte est $3/10$. Parmi les trois positions, on en choisit deux pour les boules vertes. La probabilité d’une boule bleue à la position restante est $7/10$. La probabilité cherchée est
 
 $$p=\binom{3}{2}\left(\frac{3}{10}\right)^2\frac{7}{10}$$
 
