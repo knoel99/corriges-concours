@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 1 - Rénovation énergétique d’un habitat - AC 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 1 - Rénovation énergétique d’un habitat - AC 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -120,7 +122,7 @@ F_{B,\mathrm{lu}} = (10{,}6 \times 12)\ \mathrm{N}
 $$
 
 $$
-\boxed{F_{B,\mathrm{lu}} = 127{,}2\ \mathrm{N}}
+F_{B,\mathrm{lu}} = 127{,}2\ \mathrm{N}
 $$
 
 Pour fermer le triangle, l’effort en B doit fournir une composante verticale égale en norme au poids, indiqué à **120 daN**, soit **1 200 N**. Sa norme doit donc être au moins de 1 200 N. La lecture à 127,2 N est incompatible avec cet équilibre.
@@ -154,9 +156,9 @@ La valeur avant arrondi est de 127,2 daN avec cette échelle, en accord avec la 
 
 #### Solution
 
-L’axe des chevilles est perpendiculaire au mur. L’effort en A est porté par cet axe. En B, la droite oblique implique une composante perpendiculaire au mur et une composante parallèle au mur. La classification par direction du DTR6 donne **traction axiale en A** et **sollicitation oblique en B**, cas nommé « traction oblique » dans le DTR6.
+L’axe des chevilles est perpendiculaire au mur. L’effort en A est porté par cet axe. En B, la droite oblique implique une composante perpendiculaire au mur et une composante parallèle au mur. Pour distinguer traction et appui, il faut déterminer le sens de la composante axiale.
 
-Le sens des forces se précise à partir de l’équilibre. Le mur est à gauche et l’effort du mur sur la VMC en B est dirigé vers le haut et vers la droite. Sa composante horizontale est équilibrée par l’effort du mur en A, dirigé vers la gauche. Par action réciproque, la VMC tire l’ancrage A hors du mur et exerce en B un effort dirigé vers le béton et vers le bas. Cela donne, en B, une composante axiale d’appui et une composante de cisaillement.
+Le sens des forces se précise à partir de l’équilibre. Le mur est à gauche et l’effort du mur sur la VMC en B est dirigé vers le haut et vers la droite. Sa composante horizontale est équilibrée par l’effort du mur en A, dirigé vers la gauche. Par action réciproque, la VMC tire l’ancrage A hors du mur (**traction axiale en A**) et exerce en B un effort dirigé vers le béton et vers le bas. Cela donne, **en B, une composante axiale d’appui et une composante de cisaillement**. Dans le cas de la « traction oblique » du DTR6, la composante axiale tirerait la cheville hors du mur.
 
 La charge de référence est 130 daN. Pour le béton de classe au moins C20/25, la **DUOPOWER 10 × 50** est le premier modèle du tableau dont la charge recommandée atteint ce niveau.
 
@@ -303,7 +305,7 @@ $$
 $$
 
 $$
-\boxed{\Delta E_{\text{élec}} \simeq 509{,}8\ \mathrm{kWh\cdot an^{-1}}}
+\boxed{\Delta E_{\text{élec}} \simeq 509{,}8\ \mathrm{kWh}}
 $$
 
 > [!PIEGE]
