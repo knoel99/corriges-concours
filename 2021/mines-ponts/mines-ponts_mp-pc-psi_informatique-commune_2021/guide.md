@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le mot « marche » désigne trois objets différents : une suite de positions **mesurées**, une suite d’états **calculés** et un chemin **construit sous contrainte**. Dans chaque partie, il faut identifier ce qu’est un point, ce qu’est un pas et quelle information garder d’un pas au suivant.
@@ -390,7 +392,7 @@ $$\sum_{k=1}^{n} k=\frac{n(n+1)}{2}$$
 
 ### Q17
 > [!INDICATION]
-> Pour fixer les axes sans la figure, suivre ce qui est ajouté à `L` et à `P`. En particulier, quel événement fait augmenter `nb` ?
+> Pour identifier les axes du graphique, suivre ce qui est ajouté à `L` et à `P`. Quel événement fait augmenter `nb` ?
 
 > [!INDICATION]
 > Imaginer une même marche qu’on laisse se développer : peut-elle réussir à atteindre une longueur donnée après avoir échoué à une longueur moindre ?
@@ -399,9 +401,11 @@ $$\sum_{k=1}^{n} k=\frac{n(n+1)}{2}$$
 
 `range(1, 351)` fait varier la **longueur demandée de 1 à 350** : c’est l’abscisse. Pour chaque longueur, `nb` est remis à zéro, puis compte les `None` sur 10 000 essais. L’ordonnée `nb / N` est donc la **fréquence des échecs** pour cette longueur, entre 0 et 1, et non le nombre moyen de pas avant blocage.
 
+Sur le graphique, la fréquence d’échec augmente globalement. Elle atteint environ $0{,}8$ vers 100 pas et est proche de 1 vers 250 pas.
+
 Soit $p_n$ la probabilité qu’une marche ne puisse pas atteindre $n$ pas. Sur une même marche, l’événement « atteindre $n+1$ pas » implique « atteindre $n$ pas ». Ainsi $p_n$ est non décroissante. Elle vaut zéro jusqu’à 7 inclus ; le piège de Q14 devient possible pour la demande suivante. Les fréquences empiriques, issues de nouvelles séries de tirages pour chaque abscisse, ne sont pas obligées d’être parfaitement monotones.
 
-**Interprétation pratique** : plus le chemin demandé est long, plus la construction s’expose à un blocage sans retour en arrière. Lorsque la fréquence d’échec approche 1, les longues marches réussies sont rares. Avec des relances indépendantes, la probabilité de succès par essai est $1-p_n$ et le nombre moyen d’essais pour un succès est $1/(1-p_n)$. Le programme permet cette interprétation sans qu’on attribue à la courbe illisible un seuil numérique particulier.
+**Interprétation pratique** : plus le chemin demandé est long, plus la construction s’expose à un blocage sans retour en arrière. Lorsque la fréquence d’échec approche 1, les longues marches réussies sont rares. Avec des relances indépendantes, la probabilité de succès par essai est $1-p_n$ et le nombre moyen d’essais pour un succès est $1/(1-p_n)$.
 
 ### Q18
 > [!INDICATION]
@@ -514,7 +518,7 @@ def genere_chemin_pivot(n, n_rot):
     return chemin
 ```
 
-La liste initiale a pour indices 0 à $n$ : les pivots autorisés vont de 1 à $n-1$. Il en faut au moins un si une rotation est demandée, d’où la précondition sur $n$. La boucle intérieure retire **le pivot et l’angle** après chaque rejet. La boucle extérieure, elle, compte exactement les acceptations.
+La liste initiale a pour indices 0 à $n$ : les pivots autorisés vont de 1 à $n-1$. Il en faut au moins un si une rotation est demandée, d’où la précondition sur $n$. Après chaque rejet, la boucle intérieure tire de nouveau **un pivot et un angle**. La boucle extérieure, elle, compte exactement les acceptations.
 
 Il n’y a pas de borne déterministe sur le nombre de tirages. En revanche, pour les chemins atteints par ce code, il existe une proposition valide : sur le chemin droit, on peut faire un quart de tour, et après une acceptation on peut au moins effectuer la rotation inverse autour du même pivot. L’existence d’un tel choix ne garantit pas qu’il sera tiré du premier coup.
 
