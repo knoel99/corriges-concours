@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 1 h 30, sans calculatrice, suit l’uranium à travers plusieurs transformations. Les **cinq parties indépendantes** ne demandent pas de connaître l’industrie nucléaire : il faut choisir, pour chaque question, le modèle de chimie approprié.
@@ -82,6 +84,8 @@ $$a=\frac{4}{\sqrt 3}(r_++r_-).$$
 On peut faire le calcul de tête : le facteur géométrique est voisin de $2{,}3$ et la somme des rayons vaut $230\ \mathrm{pm}$. D’où :
 
 $$\boxed{a\simeq530\ \mathrm{pm}}$$
+
+Vérifions l’absence de recouvrement entre ions de même charge. La distance minimale entre deux ions oxyde est $a/2\simeq265\ \mathrm{pm}$, supérieure à $2r_-=240\ \mathrm{pm}$. Entre deux ions uranium, c’est $a/\sqrt 2\simeq375\ \mathrm{pm}$, supérieure à $2r_+=220\ \mathrm{pm}$. Le contact uranium–oxygène est donc compatible avec le modèle.
 
 > [!PIEGE]
 > La présence d’un réseau cubique à faces centrées d’ions uranium n’implique pas que deux ions uranium soient tangents le long d’une diagonale de face. C’est le contact uranium–oxygène qui fixe ici la distance.
@@ -369,10 +373,12 @@ $$\Delta_\mathrm r G_1^\circ(900\ \mathrm K)=-614\ \mathrm{kJ\,mol^{-1}}.$$
 
 La relation $\Delta_\mathrm r G_1^\circ=-RT\ln K_1^\circ$ demande des unités cohérentes. Avec $R\simeq8\ \mathrm{J\,mol^{-1}\,K^{-1}}$, on calcule :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \ln K_1^\circ&\simeq\frac{614\,000}{8\times900}\simeq85,\\
 \log_{10}K_1^\circ&\simeq\frac{85}{2{,}3}\simeq37.
-\end{aligned}$$
+\end{aligned}
+$$
 
 $$\boxed{K_1^\circ(900\ \mathrm K)\simeq10^{37}}$$
 
@@ -401,12 +407,12 @@ Il faut d’abord **identifier le bon événement** :
 | 440 °C | Formation de l’intermédiaire $\mathrm{U_3O_8}$ à partir du trioxyde | 2,3 % |
 | 590 °C | Formation de $\mathrm{UO_2}$ à partir de $\mathrm{U_3O_8}$ | 4,7 % |
 
-C’est donc l’événement vers **590 °C** qui répond à la question. Lors de cette étape, une mole de $\mathrm{CO_2}$ quitte l’échantillon pour trois moles de $\mathrm{UO_2}$ formées. À programme de chauffe comparable, un pic de vitesse plus intense en valeur absolue indique une réduction plus rapide ; une marche plus grande sur la courbe de masse indique une quantité plus importante de dioxyde formée, rapportée à la masse initiale.
+C’est donc l’événement vers **590 °C** qui répond à la question. Lors de cette étape, une mole de $\mathrm{CO_2}$ quitte l’échantillon pour trois moles de $\mathrm{UO_2}$ formées. Sur la figure 3, le pic de vitesse de perte de masse à cette température atteint environ $-0{,}3\,\%/\mathrm{min}$ pour le mélange broyé, contre environ $-0{,}1\,\%/\mathrm{min}$ pour le mélange non broyé. La courbe de masse du mélange broyé se stabilise peu après la marche de 4,7 %, tandis que le mélange non broyé continue de perdre progressivement de la masse.
 
-**L’effet du broyage est de favoriser la formation du dioxyde sur la durée de l’essai.** En fragmentant et en mélangeant les grains, on multiplie les interfaces oxyde–carbone où la réaction peut se produire et on raccourcit les distances de diffusion. On explique ainsi une accélération sans invoquer de modification de la constante d’équilibre.
+La perte de masse est proportionnelle à la quantité de dioxyde formée au cours de cette étape. Le pic plus marqué en valeur absolue montre que **le broyage accélère la formation du dioxyde**. En fragmentant et en mélangeant les grains, on multiplie les interfaces oxyde–carbone où la réaction peut se produire et on raccourcit les distances de diffusion.
 
 > [!PIEGE]
-> Le rapport $4{,}7/2{,}3$ ne mesure pas un gain dû au broyage : les deux nombres concernent **le même échantillon broyé**, à deux étapes différentes. Pour chiffrer un gain de conversion, il faudrait la marche à 590 °C du non-broyé, non chiffrée dans l’extrait.
+> Le rapport $4{,}7/2{,}3$ compare deux étapes du **même échantillon broyé**. Sur la courbe du mélange non broyé, le pic voisin à 550 °C et la baisse progressive de la masse rendent difficile la mesure de la seule perte de masse associée à l’étape de 590 °C.
 
 ## Partie V — Obtention du tétrafluorure d’uranium
 
@@ -427,10 +433,12 @@ $$K_2^\circ=\frac{(p_{\mathrm{H_2O}}/p^\circ)^2}{(p_{\mathrm{HF}}/p^\circ)^4}.$$
 
 Aucun gaz diluant n’étant indiqué, le mélange gazeux sortant est binaire. Sa pression totale est $P=p_{\mathrm{H_2O}}+p_{\mathrm{HF}}$. La mesure donne $p_{\mathrm{HF}}=x\,p_{\mathrm{H_2O}}$. Il s’ensuit :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 p_{\mathrm{H_2O}}&=\frac{P}{1+x},\\
 p_{\mathrm{HF}}&=\frac{xP}{1+x}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 En reportant dans le quotient :
 
