@@ -4,26 +4,28 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Seconde épreuve d'informatique du concours Mines-Télécom 2023, réservée à la filière MPI (École des Ponts ParisTech, ISAE-SUPAERO, ENSTA Paris, Télécom Paris, Mines Paris, Mines Saint-Étienne, Mines Nancy, IMT Atlantique, ENSAE Paris, Chimie ParisTech - PSL). Durée 4 h ; calculatrice et tout dispositif électronique interdits. L'énoncé (12 pages) comporte un problème unique de **38 questions** en quatre sections, déclarées traitables séparément à condition d'avoir lu la section 1 :
+Seconde épreuve d'informatique du concours commun Mines-Ponts 2023, également proposée au concours Mines-Télécom, réservée à la filière MPI (École des Ponts ParisTech, ISAE-SUPAERO, ENSTA Paris, Télécom Paris, Mines Paris, Mines Saint-Étienne, Mines Nancy, IMT Atlantique, ENSAE Paris, Chimie ParisTech - PSL). Durée 4 h ; calculatrice et tout dispositif électronique interdits. L'énoncé (12 pages) comporte un problème unique de **38 questions** en quatre sections, déclarées traitables séparément à condition d'avoir lu la section 1 :
 
-- **Section 1 — Complexité de Kolmogoroff** (Q1–Q8) : définition de $K(y)$ via une machine universelle OCaml `eval : string -> string` ; majorations de $K(y_0)$ pour $y_0$ = « 1 » suivi de $10^{10}$ zéros (l'entier $10^{10^{10}}$ écrit en décimal) ; non-calculabilité de $K$ ; décompresseurs et théorème d'invariance ;
+- **Section 1 — Complexité de Kolmogoroff** (Q1–Q8) : définition de $K(y)$ via une machine universelle OCaml `eval : string -> string` ; majorations de $K(y_0)$ pour $y_0$ = « 1 » suivi de $10^{10}$ zéros (l'entier $10^{10^{10}}$ écrit en décimal) ; non-calculabilité de $K$ ; décompresseurs et coût de la simulation ;
 - **Section 2 — Huffman** (Q9–Q14) : type et valeur d'un code OCaml obscur, comptage des caractères, arbre de Huffman, longueur 239 bits ;
 - **Section 3 — Interlude** (Q15–Q17) : portée des variables, cellules `ref` et closures à travers trois propositions de `new_string` ;
 - **Section 4 — De Bruijn** (Q18–Q38) : grammaires $G_0$, $G_1$, $G_2$, $G$, automate de Glushkov, analyse syntaxique en OCaml, termes de De Bruijn et codage binaire, substitution sans capture, réduction, et décompresseur $B$ ($K_B(y_0) \le 70$).
 
 Le codage demandé est en **OCaml exclusivement**. Les questions de dessin (arbre de Huffman Q13, automate de Glushkov Q19, terme de De Bruijn Q30) sont décrites en texte structuré dans ce corrigé.
 
-**Limite de la source** : le sujet a été extrait en texte à partir du PDF ; le résultat admis de la question 38 (interprétation de $\pi$) comporte une formule dont l'exposant a été partiellement perdu dans l'extraction ; l'interprétation retenue, $n^{n^n}$, est cohérente avec la borne annoncée $K_B(y_0) \le 70$ (longueur calculée : exactement 70). Aucun schéma n'étant lisible en texte, les questions de dessin sont traitées par description textuelle précise.
-
 ## Section 1 — Complexité de Kolmogoroff
 
 ### Q1
 #### Solution
-La chaîne $x_0 = y_0$ décrit $y_0$ (par hypothèse de l'énoncé, `eval x0` termine et renvoie $y_0$), donc :
+La chaîne $y_0$ contient un chiffre 1 et $10^{10}$ zéros. L'identification $x_0=y_0$ proposée par le sujet suggère donc la borne $10^{10}+1$ si l'on ne compte que les chiffres.
 
-$$K(y_0) \le |x_0| = 1 + 10^{10}$$
+Au sens strict de la définition de `eval`, les chiffres seuls forment un entier. Pour décrire $y_0$, on les entoure de deux guillemets doubles, qui font partie du code source. Cette description donne
+
+$$\boxed{K(y_0) \le |y_0|+2 = 10^{10}+3}$$
 
 ### Q2
 #### Solution
@@ -41,23 +43,25 @@ let rec exp10 n =
     if n mod 2 = 0 then m * m else 10 * m * m
 ```
 
-Alors `string_of_int (exp10 (exp10 10))` vaut `string_of_int (10^(10^10)) = y0` : la chaîne
+Sur la machine idéale, `exp10 (exp10 10)` calcule $10^{10^{10}}$. Après conversion, la chaîne obtenue est $y_0$. Le code source suivant
 
 ```ocaml
 let rec exp10 n = if n = 0 then 1 else let m = exp10 (n / 2) in if n mod 2 = 0 then m * m else 10 * m * m in string_of_int (exp10 (exp10 10))
 ```
 
-est une description de $y_0$, de longueur environ $1{,}2 \times 10^2$ caractères (constante, « à $10^2$ près »), d'où :
+compte 141 caractères, espaces compris, sans saut de ligne final. On obtient donc
 
-$$K(y_0) \le |x| \approx 1{,}2 \times 10^{2}$$
+$$\boxed{K(y_0) \le 141}$$
 
 ### Q3
 #### Solution
-Sur une machine réelle : (i) les entiers OCaml sont codés sur 63 bits, et $10^{10^{10}}$ dépasse de loin $2^{62}$ → débordement immédiat ; (ii) même avec des entiers de taille arbitraire, $10^{10^{10}}$ comporte $10^{10}+1$ chiffres, soit environ $3{,}3 \times 10^{10}$ bits $\approx 4{,}1$ Go, et `string_of_int` produirait en outre une chaîne de $10^{10}$ caractères ($\approx 10$ Go) ; (iii) le temps de calcul (une trentaine d'élévations au carré de nombres de plus en plus grands) serait prohibitif. C'est la machine idéale de l'énoncé (mémoire infinie, types natifs de taille quelconque) qui rend le calcul possible en théorie.
+Sur une machine 64 bits usuelle, le type `int` d'OCaml est signé sur 63 bits. Le premier calcul donne bien $10^{10}$, mais les multiplications du second dépassent la limite $2^{62}-1$. La conversion finale donnerait donc un résultat erroné.
+
+Même avec des entiers de taille arbitraire, il faudrait environ $10^{10}\log_2 10 \simeq 3{,}3 \times 10^{10}$ bits, soit $4{,}15$ Go, pour le seul entier, puis $10^{10}+1$ caractères (environ 10 Go) pour la chaîne. Les multiplications et la conversion décimale de si grands entiers sont coûteuses.
 
 ### Q4
 #### Solution
-Bijection $\varphi : \mathbb{N} \to \Sigma^*$ : $\varphi(0) = $ « » (chaîne vide) ; pour $n \ge 1$, on écrit $n$ en base 256 en **numération bijective** (chiffres $1..256$) et on remplace le chiffre $k$ par `Char.chr (k-1)` :
+On pose $\varphi(0)=\varepsilon$. Pour $n\ge 1$, on écrit $n$ en base 256 en **numération bijective** (chiffres de 1 à 256), en commençant par le chiffre de poids faible. On remplace chaque chiffre $k$ par `Char.chr (k-1)`.
 
 ```ocaml
 let phi (n : int) : string =
@@ -76,13 +80,13 @@ let phi (n : int) : string =
   end
 ```
 
-Toute chaîne non vide correspond à exactement un entier $n \ge 1$ (numération bijective), et 0 à la chaîne vide : $\varphi$ est bijective.
+La division euclidienne de $n-1$ par 256 détermine le premier caractère et un quotient strictement inférieur à $n$. L'inverse est donné par $N(\varepsilon)=0$ et $N(cw)=1+\operatorname{code}(c)+256N(w)$, ce qui prouve la bijectivité.
 
 ### Q5
 #### Solution
 
 ```ocaml
-let rec psi (m : int) : int =
+let psi (m : int) : int =
   let n = ref 0 in
   while kolmogoroff (phi !n) < m do incr n done;
   !n
@@ -90,13 +94,15 @@ let rec psi (m : int) : int =
 
 ### Q6
 #### Solution
-Par définition de $\psi(m)$ comme minimum, on a $K(\varphi(\psi(m))) \ge m$.
+Il existe au plus $\sum_{i=0}^{m-1}256^i$ descriptions de longueur strictement inférieure à $m$. Elles ne peuvent décrire toutes les chaînes. Comme $\varphi$ est surjective, la recherche de Q5 aboutit si `kolmogoroff` existe. Le premier indice retenu vérifie
 
-Réciproquement, l'application $m \mapsto \varphi(\psi(m))$ est calculée par le programme fixe `psi` de la question 5 à partir de $m$ seul : il existe donc un programme enveloppe $W$ de longueur constante tel que `eval (W ^ lit(m)) = phi (psi m)`, d'où :
+$$K(\varphi(\psi(m))) \ge m.$$
 
-$$K(\varphi(\psi(m))) \le K(m) + c \le \lceil \log_2 m \rceil + c' = O(\log m)$$
+Sous cette même hypothèse, on écrit les définitions fixes de `kolmogoroff`, `phi` et `psi` dans des `let … in`, puis `phi (psi …)` en remplaçant les points par l'écriture décimale de $m$. Cette expression renvoie la chaîne cherchée. Seuls les chiffres de $m$ varient. Pour $m\ge 1$ et une constante $C$ indépendante de $m$,
 
-(car $K(m)$ est majorée par la longueur de l'écriture binaire de $m$ plus une constante). Pour $m$ assez grand, l'encadrement $m \le K(\varphi(\psi(m))) \le c \log m$ est absurde. **Conclusion : la fonction `kolmogoroff` ne peut pas exister — $K$ n'est pas calculable** (indécidable, au même titre que le problème de l'arrêt).
+$$K(\varphi(\psi(m))) \le C+1+\lfloor\log_{10}m\rfloor.$$
+
+Cette borne en $O(\log m)$ est strictement inférieure à $m$ pour $m$ assez grand. La contradiction montre que **$K$ n'est pas calculable**.
 
 ### Q7
 #### Solution
@@ -104,28 +110,34 @@ Un tel programme s'appelle un **compilateur** (compiler) : il transforme un code
 
 ### Q8
 #### Solution
-Soit $z$ une description de $y$ par rapport à $D$ de longueur minimale $|z| = K_D(y)$, et soit $\mathrm{src}_d$ le code source de `d`. La chaîne $x$ formée du code enveloppe « `(fun z -> eval (d z))` », suivi du littéral de $\mathrm{src}_d$ et du littéral de $z$, est un code OCaml valide et `eval x = eval (d z) = y` : c'est une description de $y$ au sens universel. Donc :
+Si $D$ ne décrit pas $y$, on pose $K_D(y)=+\infty$ et l'inégalité est immédiate. Sinon, soit $z$ une description minimale de $y$ pour $D$.
 
-$$K(y) \le |x| = K_D(y) + |\mathrm{src}_d| + O(1) = K_D(y) + c_D$$
+On inclut la définition de `d` dans un programme fixe qui se termine par `eval (d …)`, en insérant à la place des points une expression de valeur $z$. L'exécution renvoie bien $y$ par définition de $D$.
 
-C'est le **théorème d'invariance** : changer de décompresseur ne change la complexité de Kolmogoroff qu'à une constante additive près, constante qui ne dépend que de $D$.
+La borne demandée suppose qu'on puisse insérer $z$ pour un coût d'au plus $|z|+c$ caractères, avec $c$ indépendant de $z$. C'est le cas pour une chaîne de bits, qu'il suffit d'entourer de guillemets. En ajoutant à $c$ la longueur de la partie fixe, on obtient sous cette convention
+
+$$\boxed{K(y)\le K_D(y)+c_D}.$$
+
+Pour $z\in\Sigma^*$ quelconque, l'énoncé ne précise pas cette convention. Dans un littéral OCaml ordinaire, le nombre de guillemets ou de barres obliques inverses à échapper peut être arbitrairement grand. En codant chaque caractère par une barre oblique inverse et trois chiffres décimaux, cet argument garantit seulement $K(y)\le 4K_D(y)+O(1)$.
 
 ## Section 2 — Estimation par le décompresseur de Huffman
 
 ### Q9
 #### Solution
-`t : int -> int` (avec `t e = 10^e`), puis `n = t 10 : int`, et l'expression complète vaut `t n` :
-
-$$\boxed{\text{le type de } x_0 \text{ est } \texttt{int}}$$
+Le test `e=0` impose `e : int`. Les branches `1` et `10*t n` sont de type `int`, donc `t : int -> int`. Comme `n = t 10` est un entier, l'application finale `t n` est de type `int`. **L'expression dénotée par $x_0$ est donc de type `int`.**
 
 ### Q10
 #### Solution
 
-$$t\,10 = 10^{10} \quad \text{donc} \quad eval\,x_0 = t\,(t\,10) = 10^{10^{10}}$$
+Pour $e\ge 0$, la définition donne $t(0)=1$ et $t(e+1)=10\,t(e)$. Par récurrence, $t(e)=10^e$. Le code calcule d'abord $t(10)=10^{10}$, puis
+
+$$\boxed{t(t(10))=10^{10^{10}}}.$$
+
+C'est la valeur entière de l'expression OCaml. L'appel `eval x0`, lui, ne termine pas puisque `eval` exige une expression de type `string`.
 
 ### Q11
 #### Solution
-Ce qui rend $x_0$ impénétrable : identificateurs d'une seule lettre (`t`, `e`, `n`), absence totale d'espaces, d'indentation et de commentaires, réutilisation/masquage de la variable `n` (le `let n = e-1` interne masque le `n` externe), `if-then-else` tassé sur une ligne, et valeur finale cachée dans la dernière expression `t n` après le `in`.
+Les identificateurs d'une seule lettre (`t`, `e`, `n`), l'absence d'indentation et de commentaires et le `if-then-else` tassé sur une seule ligne gênent la lecture. Les 19 espaces séparent à peine les éléments du code. Le nom `n` est réutilisé pour deux valeurs de rôles différents dans des portées disjointes.
 
 ### Q12
 #### Solution
@@ -176,7 +188,7 @@ La longueur du codage de Huffman vaut la somme des poids de tous les nœuds inte
 
 $$|z_0| = 2+2+2+3+4+6+8+8+10+16+16+20+32+39+71 = 239$$
 
-Le décompresseur $H$ transforme $z_0$ en $x_0$ et renvoie la chaîne « `string_of_int (x0)` » ; donc `eval (h z0) = string_of_int (eval x0) = string_of_int (10^(10^10)) = y0`, d'où :
+Le décompresseur $H$ insère le texte décompressé $x_0$ entre `string_of_int (` et `)`. L'expression complète a donc le type `string` et convertit l'entier de Q10 en $y_0$. Ainsi `eval (h z0)` renvoie $y_0$, d'où
 
 $$\boxed{K_H(y_0) \le |z_0| = 239 \text{ bits}}$$
 
@@ -184,8 +196,8 @@ $$\boxed{K_H(y_0) \le |z_0| = 239 \text{ bits}}$$
 
 ### Q15
 #### Solution
-- `new_string1` : `seed1` est déclarée dans le `let` englobant ; sa portée couvre toute la définition de la fonction, et la fermeture `fun () -> inc seed1` la capture : la cellule est créée **une seule fois** et partagée par tous les appels → chaînes toutes distinctes (« a# », « aa# », « aaa# », …). **Conforme.**
-- `new_string2` : `seed2` est déclarée **dans le corps de la fonction** ; sa portée est un seul appel : la cellule est recréée à chaque appel, qui retourne donc toujours « a# ». **Non conforme.**
+- `new_string1` lie `seed1` dans l'expression `fun () -> inc seed1`. La fermeture capture la cellule créée **une seule fois** et partagée par tous les appels. Les chaînes « a# », « aa# », « aaa# », … sont toutes distinctes. **Conforme.**
+- `new_string2` lie `seed2` dans l'expression `inc seed2`. La création de la cellule se trouve dans le corps de la fonction et se répète à chaque appel, qui retourne donc toujours « a# ». **Non conforme.**
 - `new_string3` : `seed3` est déclarée au **niveau supérieur** : portée globale ; `new_string3` incrémente la cellule globale à chaque appel → chaînes distinctes. **Conforme.**
 
 ### Q16
@@ -200,7 +212,7 @@ alors que pour `new_string1` et `new_string3`, deux appels successifs renvoient 
 
 ### Q17
 #### Solution
-C'est **new_string3** qui est plus propice aux erreurs : l'état (`seed3`) est une cellule **globale**, visible de tout le programme — n'importe quel autre code peut la modifier (`inc seed3`, `seed3 := ...`), ce qui fait perdre la garantie d'unicité sans aucun contrôle ; l'état n'est pas encapsulé (et la fonction n'est pas sûre en cas d'accès concurrents). Avec `new_string1`, l'état est privé, enfermé dans la closure.
+C'est **new_string3** qui est plus propice aux erreurs. La cellule globale `seed3` est accessible au reste du programme. Par exemple, après un premier appel, l'affectation `seed3 := "#"` fait produire une seconde fois « a# » à l'appel suivant. Avec `new_string1`, l'état reste privé dans la fermeture.
 
 ## Section 4 — Estimation par le décompresseur de De Bruijn
 
@@ -212,18 +224,35 @@ $$\boxed{L(G_0) = (a \mid b)^* \#}$$
 
 ### Q19
 #### Solution
-Automate de Glushkov de $(a \mid b)^* \#$ : positions $1 = a$, $2 = b$, $3 = \#$ ; état initial 0, unique état final 3 ; $\mathrm{First} = \{1,2,3\}$, $\mathrm{Last} = \{3\}$, $\mathrm{Follow}(1) = \mathrm{Follow}(2) = \{1,2,3\}$, $\mathrm{Follow}(3) = \varnothing$. Transitions :
+Automate de Glushkov de $(a \mid b)^* \#$ : positions $1 = a$, $2 = b$, $3 = \#$ ; état initial 0, unique état final 3.
+
+On obtient $\mathrm{First} = \{1,2,3\}$, $\mathrm{Last} = \{3\}$, $\mathrm{Follow}(1) = \mathrm{Follow}(2) = \{1,2,3\}$, $\mathrm{Follow}(3) = \varnothing$. Transitions :
 
 | depuis | `a` | `b` | `#` |
 |---|---|---|---|
 | 0 (initial) | 1 | 2 | 3 (final) |
 | 1 | 1 | 2 | 3 |
 | 2 | 1 | 2 | 3 |
+| 3 (final) | — | — | — |
+
+```text
+             a ↺
+             (1) ───────#──────┐
+            ↗ │ ▲              │
+           a  b a              ▼
+    → (0) ────┼─┼───────#───▶ ((3))
+           b  │ │              ▲
+            ↘ ▼ │              │
+             (2) ───────#──────┘
+             b ↻
+```
 
 ### Q20
 #### Solution
 
 ```ocaml
+exception SyntaxError
+
 let rec parseV (w : char list) : string * char list =
   match w with
   | 'a' :: r -> let (v, s) = parseV r in ("a" ^ v, s)
@@ -234,15 +263,25 @@ let rec parseV (w : char list) : string * char list =
 
 ### Q21
 #### Solution
-Pour $w \in L(G_1)$, posons $f(w) = \#( - \#)$. Par induction structurelle : $f(\_) = 0$ et $f((w_1 w_2)) = f(w_1) + f(w_2) = 0$. De plus, tout préfixe strict $p$ de $w$ vérifie $f(p) > 0$ : les préfixes stricts de $(w_1 w_2)$ sont « ( », « ( »$p_1$ avec $p_1$ préfixe de $w_1$, « $(w_1$ », et « $(w_1 p_2$ » avec $p_2$ préfixe strict de $w_2$, tous de balance $\ge 1$ par hypothèse de récurrence. Si $w$ était préfixe strict d'un $w' \in L(G_1)$, on aurait $f(w) > 0$, contredisant $f(w) = 0$. Donc $L(G_1)$ est **sans préfixe**.
+Notons $f(p)$ le nombre de parenthèses ouvrantes de $p$ moins le nombre de fermantes. Montrons par induction structurelle que $f(w)=0$ pour tout $w\in L(G_1)$ et que $f(p)>0$ pour tout préfixe strict **non vide** de $w$.
+
+Le mot `_` a une balance nulle et aucun préfixe strict non vide. Pour $w=(w_1w_2)$, les deux fils ont une balance nulle par hypothèse, donc le mot entier aussi. Un préfixe strict non vide contient la parenthèse ouvrante, puis un préfixe de $w_1$ ou bien tout $w_1$ et un préfixe de $w_2$. Ces préfixes, éventuellement vides ou complets, ont une balance positive ou nulle. La balance totale vaut donc au moins 1.
+
+Si un mot du langage était préfixe strict d'un autre, sa balance serait à la fois nulle et strictement positive, car aucun mot du langage n'est vide. Ainsi $L(G_1)$ est **sans préfixe**.
 
 ### Q22
 #### Solution
-Soit $w \in L(G_1)$, $w \neq \_$. Alors $w$ commence par « ( » (sinon, par sans-préfixe, $w = \_$). Le découpage $w = (w_1 w_2)$ est unique : $w_1$ est l'unique segment après la parenthèse ouvrante dont la balance retombe à 0 pour la première fois (il existe, à la fin de $w$, et la première retombée est unique). Par récurrence structurelle, $w_1$ et $w_2$ ont chacun un unique arbre d'analyse, et la seule règle applicable est $T \to (T\,T)$. La grammaire $G_1$ **n'est pas ambiguë**.
+Le mot `_` a pour seule production possible $T\to\_$. Tout autre mot est de la forme $(w_1w_2)$. Dans deux découpages, les deux premiers fils seraient des préfixes du même mot après la parenthèse ouvrante. L'un serait donc préfixe de l'autre. Par Q21, ils sont égaux, ce qui détermine aussi le second fils. Par récurrence sur la longueur, chaque fils a un unique arbre d'analyse. Ainsi $G_1$ **n'est pas ambiguë**.
 
 ### Q23
 #### Solution
-Soit $w \in L(G_2)$. Si $w$ commence par « ( », seule la règle $T \to (T\,T)$ convient, et le découpage est unique (même argument de balance que Q21–Q22, avec `var` à la place de `_`). Si $w$ commence par `var` : ou bien $w = var$ (règle $T \to var$, seule possible car $T \to var \to T$ exige « -> » après le `var`), ou bien $w = var \to u$ avec $u \in L(G_2)$ (règle $T \to var \to T$, seule possible) ; le suffixe $u$ est alors déterminé et possède, par récurrence sur la longueur, un unique arbre d'analyse. La grammaire $G_2$ **n'est pas ambiguë**.
+Dans $L(G_2)$, `var` est préfixe strict de `var->var`. Montrons que si un mot du langage en prolonge strictement un autre, le prolongement commence toujours par `->`. On raisonne par induction sur le mot court.
+
+- Pour `var`, seule la règle de fonction permet de le prolonger.
+- Pour `var->` suivi d'un corps, le mot long a le même début et prolonge strictement le corps. On applique l'hypothèse d'induction à celui-ci.
+- Pour une application, la parenthèse fermante qui correspond à la première est nécessairement le dernier symbole. En effet, chaque sous-terme a une balance nulle et ses préfixes ont une balance positive ou nulle, par induction sur les trois règles. Aucun prolongement n'est donc possible dans ce cas.
+
+La règle à la racine est imposée par le premier symbole et, pour `var`, par la présence éventuelle d'une suite. Dans une application, si deux premiers fils différaient, le plus long prolongerait le plus court par un suffixe commençant par `->`. Dans l'autre découpage, ce symbole devrait commencer le second fils, ce qui est impossible. Le découpage est donc unique. Par récurrence sur la longueur des mots, l'analyse des fils l'est aussi. Ainsi $G_2$ **n'est pas ambiguë**.
 
 ### Q24
 #### Solution
@@ -279,7 +318,9 @@ let parse (w : string) : ada =
 
 ### Q26
 #### Solution
-**Non.** On a $\lceil n \rceil = $ « b#->a#-> » suivi de $(« (b# ») ^n \, « a# » \, ( « ) » )^n$. Si un automate fini à $p$ états reconnaissait $\{\lceil n \rceil\}$, le lemme de pompage appliqué à $\lceil p \rceil$ (le segment pompé, situé dans les $p$ premiers caractères, est contenu dans le bloc $(« (b# »)^n$) modifierait le nombre de « (b# » sans modifier le nombre de « ) », produisant un mot hors du langage. Le langage n'est pas rationnel : **aucun automate fini ne le reconnaît**.
+**Non.** Le mot $\lceil n\rceil$ se compose de l'en-tête `b#->a#->`, de $n$ blocs `(b#`, de `a#` et de $n$ parenthèses fermantes.
+
+Supposons qu'un automate à $p$ états reconnaisse ce langage. Sur un chemin acceptant $\lceil p\rceil$, relevons les $p+1$ états atteints après l'en-tête puis après chacun des $p$ blocs. Deux de ces états coïncident. En supprimant la boucle qui les sépare, on obtient un chemin acceptant avec strictement moins de blocs et toujours $p$ parenthèses fermantes. Le mot ainsi accepté n'appartient pas au langage, d'où la contradiction.
 
 ### Q27
 #### Solution
@@ -316,7 +357,9 @@ let rec free_vars (a : ada) : StringSet.t =
 
 ### Q30
 #### Solution
-Dans $\lceil n \rceil = b\# \to a\# \to (b\# (b\# \dots (b\#\, a\#) \dots))$, la feuille $a\#$ a pour lieur le $F$ le plus proche, avec **aucun** $F$ d'une autre variable entre les deux → indice 1. Chaque feuille $b\#$ a exactement **un** $F$ d'une autre variable (le $F$ de $a\#$) entre elle et son lieur → indice 2. Le terme de De Bruijn est donc (n occurrences de `Vdb 2`) :
+Dans $\lceil n \rceil = b\# \to a\# \to (b\# (b\# \dots (b\#\, a\#) \dots))$, la feuille $a\#$ a pour lieur le $F$ le plus proche, avec **aucun** $F$ d'une autre variable entre les deux → indice 1.
+
+Chaque feuille $b\#$ a exactement **un** $F$ d'une autre variable (le $F$ de $a\#$) entre elle et son lieur → indice 2. Le terme de De Bruijn est donc (n occurrences de `Vdb 2`) :
 
 ```text
 Fdb
@@ -333,9 +376,11 @@ Fdb
                         └── Vdb 1
 ```
 
+Pour $n=0$, le corps se réduit à `Vdb 1` et le terme est `Fdb (Fdb (Vdb 1))`.
+
 ### Q31
 #### Solution
-On propage la liste des variables liées (la plus interne en tête) ; chaque `Fdb` introduit une variable fraîche engendrée par `new_string` :
+On propage la liste des variables liées (la plus interne en tête). Chaque `Fdb` introduit une variable fraîche engendrée par `new_string`, fournie en section 4.3.
 
 ```ocaml
 let ada_of_tdb (t : tdb) : ada =
@@ -354,24 +399,34 @@ let ada_of_tdb (t : tdb) : ada =
 
 ### Q32
 #### Solution
-Posons $X_n$ le sous-terme `Adb (Vdb 2, Adb (Vdb 2, ..., Adb (Vdb 2, Vdb 1)))` avec $n$ feuilles `Vdb 2`. Les tailles vérifient $|\overline{Vdb\ u}| = u+1$, $|\overline{Adb(t_1,t_2)}| = 2 + |\overline{t_1}| + |\overline{t_2}|$, $|\overline{Fdb\ t}| = 2 + |\overline{t}|$. Donc $|X_1| = 2 + 3 + 2 = 7$ et $|X_n| = |X_{n-1}| + 5$ :
+Notons $X_n$ le corps situé sous les deux `Fdb` et $L_n$ la longueur de son codage. Pour $n=0$, `Vdb 1` a pour code `10`, donc $L_0=2$.
 
-$$|X_n| = 5n + 2$$
+Pour passer de $X_n$ à $X_{n+1}$, on ajoute une application (préfixe `01`) et son fils gauche `Vdb 2` (code `110`). Ainsi $L_{n+1}=L_n+5$, d'où
+
+$$L_n=5n+2.$$
 
 Le terme de $\lceil n \rceil$ est `Fdb (Fdb (X_n))`, d'où :
 
-$$\boxed{|\overline{t}| = 2 + 2 + (5n + 2) = 5n + 6}$$
+$$\boxed{|\widehat{t}| = 2 + 2 + (5n + 2) = 5n + 6}$$
 
 ### Q33
 #### Solution
-Le codage est décodable de façon unique : à chaque nœud, le premier bit vaut 1 → forme `Vdb u` avec $u$ = nombre de 1 consécutifs avant le premier 0 ; sinon le deuxième bit vaut 1 → `Adb`, ou 0 → `Fdb`. Les trois préfixes possibles sont disjoints, donc la racine de $t$ est déterminée de façon unique par $\overline{t}$ ; on conclut par récurrence structurelle sur les sous-termes (les restes étant des chaînes identiques). Si $\overline{t} = \overline{t'}$ avec $t \ne t'$, les racines diffèrent, donc les préfixes diffèrent : contradiction. **L'encodage est injectif.**
+Définissons un lecteur qui reconnaît un terme au début d'un mot binaire. Montrons par induction structurelle que, pour tout arbre $t$ à indices positifs et tout suffixe $s$, la lecture de $\widehat t\,s$ rend exactement le couple $(t,s)$.
+
+- Si le mot commence par `1`, on compte les $u$ bits `1` consécutifs et on consomme le premier `0`. On retrouve `Vdb u` et il reste $s$.
+- Après `00`, on lit l'unique fils. Par hypothèse d'induction, on le retrouve en laissant $s$, puis on applique `Fdb`.
+- Après `01`, on lit le fils gauche dans $\widehat{t_1}\widehat{t_2}s$. Par hypothèse d'induction, il reste exactement $\widehat{t_2}s$. Une seconde lecture restitue le fils droit et laisse $s$. On reconstitue alors `Adb (t1, t2)`.
+
+Ces choix sont déterministes. Avec le suffixe vide, deux codes égaux redonnent donc le même arbre. **Le codage est injectif.**
 
 ### Q34
 #### Solution
 
+Dans la définition de la page 9, chaque feuille doit avoir un lieur. On transmet donc le nombre de `Fdb` rencontrés sur le chemin courant. Le code `10` seul, par exemple, désignerait une variable sans lieur.
+
 ```ocaml
 let decode (z : string) : tdb =
-  let rec aux (w : char list) : tdb * char list =
+  let rec aux profondeur (w : char list) : tdb * char list =
     match w with
     | '1' :: r ->
         let rec ones r u =
@@ -381,25 +436,28 @@ let decode (z : string) : tdb =
           | _ -> raise SyntaxError
         in
         let (u, r') = ones r 1 in
+        if u > profondeur then raise SyntaxError;
         (Vdb u, r')
     | '0' :: '1' :: r ->
-        let (t1, r1) = aux r in
-        let (t2, r2) = aux r1 in
+        let (t1, r1) = aux profondeur r in
+        let (t2, r2) = aux profondeur r1 in
         (Adb (t1, t2), r2)
     | '0' :: '0' :: r ->
-        let (t1, r1) = aux r in
+        let (t1, r1) = aux (profondeur + 1) r in
         (Fdb t1, r1)
     | _ -> raise SyntaxError
   in
-  let (t, r) = aux (charlist_of_string z) in
+  let (t, r) = aux 0 (charlist_of_string z) in
   if r = [] then t else raise SyntaxError
 ```
+
+Si l'on autorise aussi les termes ouverts, il suffit d'omettre le test `u > profondeur`.
 
 ### Q35
 #### Solution
 
 ```ocaml
-let rec substitute v by_a in_b =
+let rec substitute (v : string) (by_a : ada) (in_b : ada) : ada =
   match in_b with
   | V v1 -> if v = v1 then by_a else in_b
   | A (b1, b2) -> A (substitute v by_a b1, substitute v by_a b2)
@@ -417,6 +475,8 @@ let rec substitute v by_a in_b =
 #### Solution
 
 ```ocaml
+exception NoReduction
+
 let rec reduce_one_step (a : ada) : ada =
   match a with
   | V _ -> raise NoReduction
@@ -441,19 +501,39 @@ let rec interpret (a : ada) : ada =
 
 ### Q38
 #### Solution
-D'après le résultat admis dans l'énoncé, $\pi = (a\# \to ((a\#\,a\#)\,a\#)\,\lceil n \rceil)$ s'interprète (`interpret (parse pi)`) en une incarnation de $n^{n^n}$. Avec **$n = 10$**, on obtient une incarnation de $10^{10^{10}}$, dont la chaîne décimale est $y_0$. Soit $z_0$ le codage binaire du terme de De Bruijn de $\pi_{10} = (a\# \to ((a\#\,a\#)\,a\#)\,\lceil 10 \rceil)$ : sa structure est `Adb (Fdb B, T)` avec $B = Adb(Adb(Vdb 1, Vdb 1), Vdb 1)$ (taille 10) et $T$ = terme de $\lceil 10 \rceil$ (taille $5 \times 10 + 6 = 56$), donc :
+D'après le résultat admis dans l'énoncé, $\pi = (a\# \to ((a\#\,a\#)\,a\#)\,\lceil n \rceil)$ s'interprète (`interpret (parse pi)`) en une incarnation de $n^{n^n}$. Avec **$n = 10$**, on obtient une incarnation de $10^{10^{10}}$, dont la chaîne décimale est $y_0$.
+
+Soit $z_0$ le codage binaire du terme de De Bruijn de $\pi_{10}$. Ce terme a la forme `Adb (Fdb B, T)`.
+
+- Le corps `B` vaut `Adb (Adb (Vdb 1, Vdb 1), Vdb 1)`. Ses deux applications et ses trois feuilles coûtent $2\times 2+3\times 2=10$ bits.
+- Le terme `T` de $\lceil 10\rceil$ coûte $5\times 10+6=56$ bits d'après Q32.
+
+Avec l'application extérieure et le `Fdb` de gauche, on obtient
 
 $$|z_0| = 2 + (2 + 10) + 56 = 70$$
 
-Alors `decompB z0` vaut « `string_of_int (int_of_ada (interpret (ada_of_tdb (decode z0))))` », et `eval (decompB z0) = string_of_int (10^(10^10)) = y0` :
+Explicitement, $z_0$ est la concaténation de `010001011010100000`, de dix copies de `01110` et de `10`. Le premier bloc code l'application extérieure, la fonction de gauche et les deux `Fdb` de droite. Chaque bloc répété code une application suivie de `Vdb 2`.
 
-$$\boxed{K_B(y_0) \le |z_0| = 70 \text{ bits}}$$
+**Deux précisions sur l'énoncé.** Par définition, `decompB` renvoie du code source, qui commence toujours par `string_of_int`. Il ne peut donc pas renvoyer directement $y_0$. De plus, le code imprimé insère les chiffres sans guillemets après `decode`, qui attend une chaîne. Aucune entrée binaire ne convient à la lettre.
+
+Pour la lecture attendue, on remplace `^ z ^` par `^ (Printf.sprintf "%S" z) ^` afin d'insérer un littéral OCaml. Notons $B'$ ce décompresseur corrigé. Dans le code produit, `decode` puis `ada_of_tdb` reconstruisent l'arbre de $\pi_{10}$ à un renommage des variables liées près. La substitution sans capture préserve ces liaisons. Par le résultat admis, `interpret` puis `int_of_ada` donnent l'entier voulu. Après conversion décimale, `eval (decompB' z0)` renvoie donc $y_0$ et $K_{B'}(y_0)\le 70$.
+
+Pour le décompresseur $B$ **tel qu'imprimé**, la définition précédant Q7 autorise toute description dans $\Sigma^*$. Prenons pour description $z$ le texte suivant, sans saut de ligne final.
+
+```ocaml
+(let w="0111001110" in "010001011010100000"^w^w^w^w^w^"10")
+```
+
+Cette expression parenthésée vaut $z_0$, car `w` contient deux blocs `01110`. Insérée telle quelle après `decode`, elle fournit bien les 70 bits sous forme de chaîne. Ainsi `eval (decompB z)` renvoie $y_0$ et les 59 caractères du texte donnent
+
+$$\boxed{K_B(y_0)\le 59\le 70}.$$
 
 ## Bilan
 
-- **Section 1** : $K(y_0) \le 10^{10} + 1$ (description triviale $x_0 = y_0$), puis $K(y_0) \approx 10^2$ par diviser-pour-régner (`exp10`) ; $K$ n'est pas calculable (argument $m \le K(\varphi(\psi(m))) = O(\log m)$) ; invariance $K(y) \le K_D(y) + c_D$ ; un programme qui traduit un code source d'un langage vers un autre est un **compilateur**.
-- **Section 2** : type de $x_0$ = `int`, valeur $10^{10^{10}}$ ; `count` par `Hashtbl` ; arbre de Huffman, $|z_0| = 239$ = somme des poids des nœuds internes ; $K_H(y_0) \le 239$.
-- **Section 3** : portée de `seed1` (closure, conforme), `seed2` (par appel, non conforme), `seed3` (globale, conforme mais dangereuse) ; test discriminant `a <> b`.
-- **Section 4** : $L(G_0) = (a \mid b)^* \#$ et son automate de Glushkov ; $G_1$ sans préfixe et non ambiguë (balance $\#( - \#)$), $G_2$ non ambiguë ; `parseV`, `parseT`, `parse` ; $\{\lceil n \rceil\}$ non rationnel (lemme de pompage) ; `int_of_ada` ; `free_vars` ; terme de De Bruijn de $\lceil n \rceil$ (`Fdb (Fdb (... Vdb 2 ... Vdb 1))`), codage de longueur $5n+6$, injectif ; `decode` ; substitution sans capture (renommage par `new_string`) ; `reduce_one_step`, `interpret` ; $K_B(y_0) \le 70$ avec $n = 10$.
-- **Méthodes à retenir** : diviser pour régner sur les exposants ; invariance de la complexité de Kolmogoroff ; somme des poids des nœuds internes pour la longueur d'un codage de Huffman ; balance $\#( - \#)$ pour les langages de parenthèses ; lemme de pompage ; indices de De Bruijn (1 = lieur le plus proche) et codage binaire `1…10` / `01` / `00` ; bêta-réduction avec substitution sans capture.
-- **Limites** : les questions de dessin (Q13, Q19, Q30) sont traitées par description textuelle, aucun schéma SVG n'étant produit dans ce lot ; le résultat admis de Q38 (exposant partiellement perdu dans l'extraction texte) est interprété comme $n^{n^n}$, cohérent avec la borne 70.
+- **Section 1**. Le littéral donne $K(y_0)\le 10^{10}+3$ en comptant les guillemets, puis `exp10` donne $K(y_0)\le 141$. La contradiction de Q6 établit que $K$ n'est pas calculable. La comparaison $K(y)\le K_D(y)+c_D$ suppose l'insertion des données à coût additif constant. Un programme qui traduit un code source d'un langage vers un autre est un **compilateur**.
+- **Section 2** : type de l'expression codée par $x_0$ = `int`, valeur $10^{10^{10}}$ ; `count` par `Hashtbl` ; arbre de Huffman, $|z_0| = 239$ = somme des poids des nœuds internes ; $K_H(y_0) \le 239$.
+- **Section 3**. La cellule `seed1` est capturée par une fermeture, `seed2` est recréée à chaque appel et `seed3` est globale. Le test `a <> b` échoue pour `new_string2`.
+- **Section 4**. L'expression $(a \mid b)^* \#$ décrit $L(G_0)$. Le langage $L(G_1)$ est sans préfixe et les grammaires $G_1$ et $G_2$ sont non ambiguës. L'analyse se fait par `parseV`, `parseT` et `parse`. Le langage des $\lceil n\rceil$ est non rationnel.
+
+  Le codage de De Bruijn est injectif et utilise $5n+6$ bits pour $\lceil n\rceil$. Avec la substitution sans capture et l'interpréteur, on obtient la borne $K_B(y_0)\le 70$ pour $n=10$ dans les conditions précisées en Q38.
+- **Méthodes à retenir** : diviser pour régner sur les exposants ; simulation d'un décompresseur sous l'hypothèse de Q8 ; somme des poids des nœuds internes pour la longueur d'un codage de Huffman ; balance $\#( - \#)$ pour les langages de parenthèses ; lemme de pompage ; indices de De Bruijn (1 = lieur le plus proche) et codage binaire `1…10` / `01` / `00` ; bêta-réduction avec substitution sans capture.
