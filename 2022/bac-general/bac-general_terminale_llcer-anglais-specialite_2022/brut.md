@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Présentation du sujet**
 
 L’épreuve dure 3 h 30. Le candidat choisit l’un des deux sujets et indique son numéro sur la copie. Pour chacun, la synthèse en anglais d’environ 500 mots vaut 16 points et la traduction en français vaut 4 points.
@@ -36,7 +38,7 @@ Taken together, the documents show how a startling new sound and look become par
 
 **2e partie — Traduction en français**
 
-Le week-end précédent, je feuilletais les magazines chez le coiffeur du quartier en attendant qu’on me coupe les cheveux, quand je suis tombé sur une photo de l’homme le plus bizarre que j’aie jamais vu. Ses vêtements, ses cheveux, jusqu’à sa façon de se tenir, tout chez lui avait l’air extraordinaire. À côté des gens qu’on pouvait voir à travers la vitrine du salon, à Pinner, dans la banlieue nord-ouest de Londres, il aurait tout aussi bien pu être vert vif, avec des antennes qui lui sortaient du front.
+Le week-end précédent, je feuilletais les magazines chez le coiffeur du quartier en attendant qu’on me coupe les cheveux, quand je suis tombé sur une photo d’un homme qui avait l’allure la plus bizarre que j’aie jamais vue. Ses vêtements, ses cheveux, jusqu’à sa façon de se tenir, tout chez lui avait l’air extraordinaire. À côté des gens qu’on pouvait voir à travers la vitrine du salon, à Pinner, dans la banlieue nord-ouest de Londres, il aurait tout aussi bien pu être vert vif, avec des antennes qui lui sortaient du front.
 
 * * *
 
