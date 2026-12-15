@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — STI2D - 2I2D ITEC - mayotte-2022 Photovoltaique 2022 · Corrigé
+# Bac technologique STI2D — 2I2D ITEC — Centrale photovoltaïque, Mayotte 2022 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -250,7 +252,7 @@ $$
 
 **Le total coïncide avec la multiplicité du bloc « Module solaire » du DT2.**
 
-## Partie 4 — Comment assurer le non-renversement des portiques en cas de rafale de vent inattendue ?
+## Partie 4 — Comment assurer l’ancrage des portiques en cas de vent extrême ?
 
 ### Q4.1
 
@@ -320,7 +322,7 @@ Ce moment **fléchit le poteau et tend à le renverser** autour de son pied.
 
 L’**ancrage de 1,5 m dans le sol** mobilise les réactions du terrain le long de la partie enterrée. Il s’oppose à l’enfoncement, à l’arrachement et, grâce aux réactions latérales, au basculement sous l’effet du moment de renversement.
 
-## Partie 5 — Comment obtenir la vitesse du vent pour piloter le tracker ?
+## Partie 5 — Comment mesurer la vitesse du vent pour piloter le tracker ?
 
 ### Q5.1
 
@@ -407,7 +409,7 @@ Le **DR6** reprend les nombres de composants du DT2. Les sigles DC et AC désign
 ```text
 Composant                Nombre  Entrée   Sortie
 -----------------------  ------  -------  ------
-Modules photovoltaïques  11 817  Lumière  DC
+Modules photovoltaïques  11 817  —        DC
 Onduleurs                     6  DC       AC
 Transformateurs               3  AC       AC
 ```
@@ -508,7 +510,7 @@ P_{\text{entrée}} &= U_{\mathrm{bloc}}\,I_{\text{entrée}}\\
 \end{aligned}
 $$
 
-Pour accepter toute la production dans ces conditions, **chaque onduleur doit supporter environ 897 A et avoir une puissance nominale admissible en entrée d’au moins 638 kW**, en arrondissant au kilowatt supérieur.
+Les cinq onduleurs reliés à dix-sept blocs doivent accepter **environ 897 A et au moins 638 kW en entrée**, en arrondissant la puissance au kilowatt supérieur. Si les six onduleurs sont identiques, cette charge maximale dimensionne le modèle commun.
 
 ## Partie A — La chaîne de puissance permet-elle de manœuvrer l’ensemble des panneaux par grand vent ?
 
@@ -644,7 +646,7 @@ Le **rendement vaut 0,64**, soit 64 %. Le mécanisme est **irréversible**. La v
 
 #### Solution
 
-Avec une transmission réversible, le vent pourrait faire pivoter les panneaux, entraîner la vis et agir sur l’arbre commun. **La position commandée ne serait plus maintenue à moteur arrêté.** Une erreur d’orientation diminuerait la production et imposerait des corrections consommatrices d’énergie. Une inclinaison accrue augmenterait aussi l’effort aérodynamique et le couple à vaincre.
+Avec une transmission réversible, le vent pourrait faire pivoter les panneaux, entraîner la vis et agir sur l’arbre commun. **Le maintien de la position commandée ne serait plus garanti à moteur arrêté.** Une erreur d’orientation diminuerait la production et imposerait des corrections consommatrices d’énergie. Une inclinaison accrue augmenterait aussi l’effort aérodynamique et le couple à vaincre.
 
 ### QA.2.5
 
@@ -679,7 +681,7 @@ $$
 
 #### Solution
 
-Le moteur entraîne la vis à 65 tr/min. La vitesse de la structure mobile est
+L’arbre de sortie du motoréducteur entraîne la vis à 65 tr/min. La vitesse de la structure mobile est
 
 $$
 \begin{aligned}
@@ -713,7 +715,17 @@ P_9 &= 9\,P_m\\
 \end{aligned}
 $$
 
-Le motoréducteur de 3 kW peut entraîner jusqu’à treize lignes à la vitesse minimale. Il peut donc en manœuvrer neuf. À sa vitesse nominale, le retour prend 28,85 s, pour un maximum autorisé de 30 s. **La motorisation satisfait les deux exigences pour un vent de 90 km/h.**
+Quand la structure mobile tourne à 0,26 tr/min, on vérifie la puissance pour neuf lignes en conservant le couple maximal de 5 330 N·m par ligne sur la plage de manœuvre.
+
+$$
+\begin{aligned}
+P_{9,\text{nom}} &= \frac{9C_u}{\eta}\,\frac{2\pi N_s}{60}\\
+&= \frac{9\times 5\,330}{0{,}64}\,\frac{2\pi\times 0{,}26}{60}\ \mathrm{W}\\
+&\approx 2{,}04\ \mathrm{kW}.
+\end{aligned}
+$$
+
+**La motorisation peut manœuvrer les neuf lignes par un vent de 90 km/h.** Au régime nominal, les 2,04 kW nécessaires restent inférieurs aux 3 kW disponibles et le retour prend 28,85 s, sous la limite de 30 s.
 
 ## Partie B — La structure porteuse peut-elle résister aux conditions météorologiques extrêmes ?
 

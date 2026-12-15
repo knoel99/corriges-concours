@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — STI2D - 2I2D ITEC - mayotte-2022 Photovoltaique 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D ITEC — Centrale photovoltaïque, Mayotte 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -399,7 +401,7 @@ $$
 
 Un second contrôle utilise la puissance nominale de 320 W par module. La centrale totalise ainsi 3 781 440 W, soit 3 781,44 kW, valeur inscrite au centre du DT2.
 
-## Partie 4 — Comment assurer le non-renversement des portiques en cas de rafale de vent inattendue ?
+## Partie 4 — Comment assurer l’ancrage des portiques en cas de vent extrême ?
 
 **Option au choix avec la partie 5.** On passe de l’action sur un panneau à celle que le sol doit équilibrer au pied du poteau central.
 
@@ -514,7 +516,7 @@ L’**ancrage de 1,5 m dans le sol** mobilise les réactions du terrain le long 
 
 Plus les réactions latérales sont écartées en profondeur, plus elles peuvent créer un moment résistant pour une même intensité. Cela justifie le principe de l’ancrage profond. Un calcul de profondeur minimale demanderait aussi les caractéristiques du sol.
 
-## Partie 5 — Comment obtenir la vitesse du vent pour piloter le tracker ?
+## Partie 5 — Comment mesurer la vitesse du vent pour piloter le tracker ?
 
 **Option au choix avec la partie 4.** L’anémomètre transforme la vitesse du vent en tension. Un convertisseur transforme cette tension en un nombre entier que la station transmet au contrôleur.
 
@@ -646,7 +648,7 @@ Le **DR6** reprend les nombres de composants du DT2. Les sigles DC et AC désign
 ```text
 Composant                Nombre  Entrée   Sortie
 -----------------------  ------  -------  ------
-Modules photovoltaïques  11 817  Lumière  DC
+Modules photovoltaïques  11 817  —        DC
 Onduleurs                     6  DC       AC
 Transformateurs               3  AC       AC
 ```
@@ -796,7 +798,7 @@ P_{\text{entrée}} &= U_{\mathrm{bloc}}\,I_{\text{entrée}}\\
 \end{aligned}
 $$
 
-Pour accepter toute la production dans ces conditions, **chaque onduleur doit supporter environ 897 A et avoir une puissance nominale admissible en entrée d’au moins 638 kW**, en arrondissant au kilowatt supérieur.
+Les cinq onduleurs reliés à dix-sept blocs doivent accepter **environ 897 A et au moins 638 kW en entrée**, en arrondissant la puissance au kilowatt supérieur. Si les six onduleurs sont identiques, cette charge maximale dimensionne le modèle commun.
 
 **Vérification par les modules.** Un onduleur chargé au maximum reçoit la production de 1 989 modules. Avec la valeur nominale de 320 W par module, cela représente 636,48 kW. La légère différence provient de l’arrondi des données du DT3. Le produit de 54,7 V par 5,86 A vaut 320,542 W.
 
@@ -1014,7 +1016,7 @@ En un tour de vis, la roue avance de deux dents sur les cinq cents que compterai
 
 #### Solution
 
-Avec une transmission réversible, le vent pourrait faire pivoter les panneaux, entraîner la vis et agir sur l’arbre commun. **La position commandée ne serait plus maintenue à moteur arrêté.** Une erreur d’orientation diminuerait la production et imposerait des corrections consommatrices d’énergie. Une inclinaison accrue augmenterait aussi l’effort aérodynamique et le couple à vaincre.
+Avec une transmission réversible, le vent pourrait faire pivoter les panneaux, entraîner la vis et agir sur l’arbre commun. **Le maintien de la position commandée ne serait plus garanti à moteur arrêté.** Une erreur d’orientation diminuerait la production et imposerait des corrections consommatrices d’énergie. Une inclinaison accrue augmenterait aussi l’effort aérodynamique et le couple à vaincre.
 
 Deux fonctions sont en jeu. En production, le système doit conserver l’angle choisi pour capter la lumière. En position de sécurité, il doit maintenir la ligne à l’horizontale. L’irréversibilité indiquée par le DTS2 répond à ces deux besoins sans correction motrice permanente.
 
@@ -1070,7 +1072,7 @@ Le quotient vaut environ 13,7. Treize lignes demandent 2 843,75 W, tandis que qu
 
 #### Solution
 
-Le moteur entraîne la vis à 65 tr/min. La vitesse de la structure mobile est
+L’arbre de sortie du motoréducteur entraîne la vis à 65 tr/min. La vitesse de la structure mobile est
 
 $$
 \begin{aligned}
@@ -1109,8 +1111,6 @@ P_9 &= 9\,P_m\\
 \end{aligned}
 $$
 
-Le motoréducteur de 3 kW peut entraîner jusqu’à treize lignes à la vitesse minimale. Il peut donc en manœuvrer neuf. À sa vitesse nominale, le retour prend 28,85 s, pour un maximum autorisé de 30 s. **La motorisation satisfait les deux exigences pour un vent de 90 km/h.**
-
 **Vérification à la vitesse réellement obtenue.** La sortie tourne un peu plus vite que le minimum imposé. En conservant le couple résistant maximal de la plage de manœuvre, on peut recalculer la puissance nécessaire à cette vitesse.
 
 $$
@@ -1122,6 +1122,8 @@ P_{9,\text{réel}} &= \frac{9C_u}{\eta}\,\frac{2\pi N_s}{60}\\
 $$
 
 Il reste donc environ 0,96 kW de marge au régime nominal, dans le modèle de transmission du sujet.
+
+**La motorisation peut manœuvrer les neuf lignes par un vent de 90 km/h.** Au régime nominal, les 2,04 kW nécessaires restent inférieurs aux 3 kW disponibles et le retour prend 28,85 s, sous la limite de 30 s.
 
 ## Partie B — La structure porteuse peut-elle résister aux conditions météorologiques extrêmes ?
 
