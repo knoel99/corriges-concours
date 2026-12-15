@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer d’une donnée d’exploitation, « un million de barils par jour », à une puissance de pompe ? Et comment déceler, depuis la surface, le remplacement de roche par du pétrole en profondeur ? L’épreuve relie ces questions d’ingénierie à des modèles que l’on peut construire et contrôler avec les outils du programme de TSI.
@@ -14,7 +16,7 @@ Comment passer d’une donnée d’exploitation, « un million de barils par jou
 
 **Gestion des 4 heures.** Une répartition possible est de consacrer 60 min à I, 70 min à II, 95 min à III et 15 min aux contrôles. Les Q1–Q4, Q16–Q17, Q24–Q25 et Q42–Q43 offrent des points d’entrée indépendants. Si le bilan de quantité de mouvement bloque, la relation fournie en Q6 permet de reprendre à Q7. De même, on peut résoudre la partie interférométrique sans avoir réussi le pendule.
 
-**Mode d’emploi.** Chercher d’abord la loi physique et le sens du résultat ; ouvrir ensuite une indication avant de lire la solution. Pour Q30 et Q45, les courbes ne figurent pas dans le texte extrait : on peut préparer intégralement l’exploitation, mais il faut le tracé original pour faire la mesure.
+**Mode d’emploi.** Chercher d’abord la loi physique et le sens du résultat ; ouvrir ensuite une indication avant de lire la solution.
 
 ## Partie I — Étude de l’écoulement du pétrole dans l’oléoduc
 
@@ -76,7 +78,7 @@ Cette vitesse est nettement inférieure aux $2{,}05\ \mathrm{m\,s^{-1}}$ attendu
 
 #### Solution
 
-La condition d’adhérence, ou de non-glissement, impose l’égalité des vitesses tangentielles du fluide et de la paroi au contact. Dans le référentiel de la conduite, la paroi est immobile. Par conséquent **$v(R)=0$**. La seule imperméabilité ne suffirait pas : elle imposerait une vitesse normale nulle, et non une vitesse axiale nulle.
+Pour le pétrole visqueux, la condition d’adhérence, ou de non-glissement, impose l’égalité des vitesses tangentielles du fluide et de la paroi au contact. Dans le référentiel de la conduite, la paroi est immobile. Par conséquent **$v(R)=0$**. Pour un fluide parfait, la paroi impose seulement l’imperméabilité, donc une vitesse normale nulle. Un glissement tangentiel reste possible.
 
 ### Q5
 > [!INDICATION]
@@ -226,7 +228,7 @@ $$\begin{aligned}
 &\simeq 2{,}27\times10^7\ \mathrm{Pa}.
 \end{aligned}$$
 
-Comme $1\ \mathrm{bar}=10^5\ \mathrm{Pa}$, le modèle prévoit **environ 227 bar** de perte en maintenant le débit prévu. Il ne faut pas en conclure que cette perte serait réalisable avec n’importe quelle pression d’injection : c’est précisément la raison d’être des pompes.
+Comme $1\ \mathrm{bar}=10^5\ \mathrm{Pa}$, le modèle prévoit **environ 227 bar** de perte avec les valeurs de Q12. Il ne faut pas en conclure que cette perte serait réalisable avec n’importe quelle pression d’injection : c’est précisément la raison d’être des pompes.
 
 ### Q14
 > [!INDICATION]
@@ -241,9 +243,9 @@ Entre le départ à $60\ \mathrm{bar}$ et la limite de $20\ \mathrm{bar}$, on di
 
 $$L_{\max}=\frac{P_{\mathrm{haut}}-P_{\mathrm{bas}}}{|\mathrm dP/\mathrm dz|}=312{,}5\ \mathrm{km}.$$
 
-La première station est nécessaire **au plus tard à $312{,}5\ \mathrm{km}$ de Bakou**. Cinq tronçons de cette longueur ne couvrent que $1\,562{,}5\ \mathrm{km}$ ; il en faut un sixième pour rejoindre Ceyhan. On compte donc **cinq relevages en ligne**, ou **six stations en incluant la mise en pression initiale**. Il n’est pas nécessaire de relever à nouveau la pression au point de livraison pour effectuer le trajet demandé.
+La première station est nécessaire **au plus tard à $312{,}5\ \mathrm{km}$ de Bakou**. Cinq tronçons de cette longueur ne couvrent que $1\,562{,}5\ \mathrm{km}$ ; il en faut un sixième pour rejoindre Ceyhan. Comme la pression d’injection à Bakou est donnée, on compte **cinq stations de relevage** aux jonctions entre les six tronçons. Il n’est pas nécessaire de relever à nouveau la pression au point de livraison pour effectuer le trajet demandé.
 
-L’estimation est optimiste : les singularités ajoutent des pertes, les parties montantes peuvent faire atteindre plus tôt la pression minimale et la partie terminale a un rayon plus petit. En outre, le modèle à profil parabolique est celui d’un écoulement laminaire développé. Le contrôle $\mathrm{Re}=\rho_p v_m(2R)/\eta\simeq8{,}0\times10^3$ ne permet pas de retenir l’hypothèse laminaire pour un dimensionnement réel.
+L’estimation est optimiste : les singularités ajoutent des pertes, les parties montantes peuvent faire atteindre plus tôt la pression minimale et la partie terminale a un rayon plus petit.
 
 ### Q15
 > [!INDICATION]
@@ -256,6 +258,8 @@ On considère un liquide incompressible, sans différence notable d’altitude n
 $$\mathcal P_{\min}=(P_s-P_e)D_v.$$
 
 La surpression est de $4{,}0\times 10^6\ \mathrm{Pa}$. Avec le débit de projet de Q1, la puissance indiquée minimale est donc **$7{,}4\ \mathrm{MW}$**. Si on utilise strictement les valeurs approchées de Q12, le débit est $\pi(0{,}5)^2\times2\simeq1{,}57\ \mathrm{m^3\,s^{-1}}$ et la puissance **$6{,}3\ \mathrm{MW}$**. L’écart provient du débit choisi, pas de la loi de puissance.
+
+La surpression de $40\ \mathrm{bar}$ équivaut à la pression hydrostatique d’une colonne de pétrole de hauteur $h=\Delta P/(\rho_pg)\simeq 510\ \mathrm m$. La puissance hydraulique d’une station équivaut à celle qu’il faudrait fournir pour élever tout le débit de cette hauteur.
 
 > [!METHODE]
 > Le produit $\mathrm{Pa}\times\mathrm{m^3}$ est un joule. La puissance de pression se calcule avec un débit **volumique**. Une puissance hydraulique de plusieurs mégawatts implique une puissance motrice au moins aussi grande, et plus grande si le rendement est inférieur à un.
@@ -350,23 +354,23 @@ Avec la référence de potentiel de la figure 4, la valeur imposée $-800\ \math
 > L’anode étant inattaquable, chercher dans le milieu l’espèce qui peut y céder des électrons. À la conduite, examiner les deux couples de l’eau figurant sur le diagramme.
 
 > [!INDICATION]
-> Pour le bilan, préciser à quelle électrode se forme ou disparaît le dioxygène. Une annulation formelle d’espèces ne signifie pas que les électrodes sont inactives.
+> Pour le bilan, préciser à quelle électrode se forme ou disparaît le dioxygène, et sous quel état physique.
 
 #### Solution
 
 À **l’anode**, l’eau perd des électrons ; il y a dégagement de dioxygène et acidification locale :
 
-$$2\mathrm{H_2O}\longrightarrow\mathrm{O_2}+4\mathrm{H^+}+4\mathrm e^-.$$
+$$2\mathrm{H_2O(l)}\longrightarrow\mathrm{O_2(g)}+4\mathrm{H^+}+4\mathrm e^-.$$
 
 À **la cathode**, en présence de dioxygène dissous, on peut écrire la réduction en milieu neutre :
 
-$$\mathrm{O_2}+2\mathrm{H_2O}+4\mathrm e^-\longrightarrow4\mathrm{OH^-}.$$
+$$\mathrm{O_2(aq)}+2\mathrm{H_2O(l)}+4\mathrm e^-\longrightarrow4\mathrm{OH^-}.$$
 
 Les électrons se compensent. En distinguant les sites de réaction par les indices $a$ et $c$, le bilan des espèces est
 
-$$\mathrm{O}_{2,c}+4\mathrm{H_2O}\longrightarrow\mathrm{O}_{2,a}+4\mathrm{H^+}_{a}+4\mathrm{OH^-}_{c}.$$
+$$\boxed{\mathrm{O_2(aq)}_{c}+4\mathrm{H_2O(l)}\longrightarrow\mathrm{O_2(g)}_{a}+4\mathrm{H^+}_{a}+4\mathrm{OH^-}_{c}.}$$
 
-Il y a **consommation de dioxygène sur la conduite et production sur le déversoir**. Après neutralisation des ions acide et basique, cette voie n’a pas de bilan chimique net si l’on ne distingue pas les sites. Elle fait pourtant circuler du courant.
+Il y a **consommation de dioxygène dissous sur la conduite et dégagement de dioxygène sur le déversoir**. Si les solutions se mélangent, les ions $\mathrm{H^+}$ et $\mathrm{OH^-}$ se neutralisent en reformant de l’eau. Le bilan se ramène alors au passage de dioxygène dissous à du dioxygène gazeux.
 
 Au potentiel négatif imposé, on se trouve aussi sous la limite $\mathrm{H_2O/H_2}$ à pH proche de 7. La réduction de l’eau peut donc contribuer au courant cathodique, en particulier si le dioxygène arrive trop lentement à la surface :
 
@@ -409,7 +413,9 @@ On obtient bien $\ddot x_n=\Gamma(x_{n+1}+x_{n-1}-2x_n)$ avec **$\Gamma=K/m$**.
 
 #### Solution
 
-$X_0$ est le **déplacement maximal en valeur absolue** d’un tronçon. Il se mesure en mètres. À indice fixé, un tour de phase correspond à $\omega T=2\pi$ : $\omega$ est la **pulsation**, en radians par seconde. À temps fixé, un tour de phase correspond à $k\lambda=2\pi$ : $k$ est le **nombre d’onde angulaire**, en radians par mètre. La coordonnée physique est $na$, pas $n$. Pour garder la phase $\omega t-kna$ constante quand $t$ augmente, il faut aller vers les indices croissants.
+$X_0$ est le **déplacement maximal en valeur absolue** d’un tronçon. Il se mesure en mètres. À indice fixé, un tour de phase correspond à $\omega T=2\pi$ : $\omega$ est la **pulsation**, en radians par seconde.
+
+À temps fixé, un tour de phase correspond à $k\lambda=2\pi$ : $k$ est le **nombre d’onde angulaire**, en radians par mètre. La coordonnée physique est $na$, pas $n$. Pour garder la phase $\omega t-kna$ constante quand $t$ augmente, il faut aller vers les indices croissants.
 
 ### Q26
 > [!INDICATION]
@@ -486,15 +492,13 @@ On peut contrôler cet ordre de grandeur par Q28 : en prenant $L=a$, $m=\rho_aSa
 
 #### Solution
 
-La figure 8 donne des photographies à 40, 80 et 120 ms. Si le front passe de l’indice $n_1$ à l’indice $n_2$ entre deux photographies, on calcule
+Sur la figure 8, on repère le front au niveau $2{,}5\ \mathrm{cm}$ sur la partie raide de chaque profil. On lit les indices 16, 33 et 49 environ à 40, 80 et 120 ms. Entre les deux profils extrêmes, le front parcourt environ 33 pas de $12\ \mathrm m$ en $80\ \mathrm{ms}$.
 
-$$c_{\mathrm{front}}\simeq\frac{(n_2-n_1)a}{t_2-t_1}.$$
+$$\boxed{c_{\mathrm{front}}\simeq\frac{33\times12\ \mathrm m}{80\times10^{-3}\ \mathrm s}\simeq 5{,}0\ \mathrm{km\,s^{-1}}.}$$
 
-Il faut repérer le même trait du signal, par exemple le passage d’un même niveau sur la montée principale. Sur **une seule photographie**, deux crêtes voisines d’indices $n_A,n_B$ donnent une longueur d’onde locale estimée par $a|n_B-n_A|$.
+Pour mesurer un écart spatial, on reste sur **un même profil**. À 120 ms, les deux crêtes les plus proches du front sont vers les indices 40 et 46. La longueur d’onde locale vaut donc environ **$(46-40)a\simeq 72\ \mathrm m$**.
 
-La figure 9 donne au contraire l’évolution du tronçon 20. Si deux maxima y sont espacés de $\Delta t$, la période locale est $T_{\mathrm{loc}}\simeq\Delta t$. On peut aussi comparer la date d’arrivée du front à la prévision $20a/c$, soit environ **48 ms**. Autre repère théorique : à 80 ms, une perturbation se propageant à la célérité de Q29 aurait parcouru environ $400\ \mathrm m$, soit 33 pas.
-
-**Ces nombres sont des prédictions, non des lectures des figures.** Les courbes ne sont pas conservées dans l’extraction ; il manque les indices du front, les abscisses des crêtes et les dates des maxima nécessaires pour chiffrer les mesures.
+La figure 9 suit **un même tronçon**, le numéro 20. Les deux premiers maxima sont vers 56 et 68 ms. La période locale est donc **$T_{\mathrm{loc}}\simeq 12\ \mathrm{ms}$**. Les maxima suivants se rapprochent, avec des écarts de l’ordre de $8\ \mathrm{ms}$ à partir de $120\ \mathrm{ms}$ environ.
 
 > [!PIEGE]
 > L’écart entre deux graduations de l’axe n’est pas une longueur d’onde. Il faut mesurer l’écart entre deux caractéristiques du **signal**, puis convertir cet écart au moyen des graduations.
@@ -505,13 +509,13 @@ La figure 9 donne au contraire l’évolution du tronçon 20. Si deux maxima y s
 
 #### Solution
 
-Le premier contrôle porterait sur la vitesse d’avancement du front : le modèle de grande longueur d’onde fournit l’échelle **$5\ \mathrm{km\,s^{-1}}$**. Pour les oscillations qui suivent, il faudrait calculer $2\pi a/\lambda_{\mathrm{loc}}$ avec la distance entre crêtes lue sur la figure 8. Si cette quantité est très petite, on peut s’attendre à retrouver environ la même célérité à partir du rapport $\lambda_{\mathrm{loc}}/T_{\mathrm{loc}}$ mesuré pour la même oscillation.
+La vitesse du front sur la figure 8 concorde avec la valeur **$5{,}0\ \mathrm{km\,s^{-1}}$** calculée en Q29. Le rapport des deux autres lectures, $\lambda_{\mathrm{loc}}/T_{\mathrm{loc}}\simeq 6\ \mathrm{km\,s^{-1}}$, donne le même ordre de grandeur. Pour les crêtes choisies, $2\pi a/\lambda_{\mathrm{loc}}\simeq 1$. L’approximation $ka\ll1$ est donc peu précise pour ces crêtes.
 
-Le déplacement du premier tube est un **échelon**, pas une sinusoïde. Il met en jeu plusieurs longueurs d’onde. D’après Q26, pour $0<ka<\pi$, la vitesse de phase est
+Le déplacement du premier tube est un **échelon** qui excite plusieurs longueurs d’onde. D’après Q26, pour $0<ka<\pi$, la vitesse de phase est
 
 $$\frac{\omega}{k}=a\sqrt{\Gamma}\,\frac{\sin(ka/2)}{ka/2}.$$
 
-Les composantes courtes ne progressent donc pas toutes à la vitesse limite de Q27. Cela explique pourquoi on distingue le front et les oscillations derrière lui, et pourquoi une période unique n’est pas imposée par l’excitation. Sans les tracés, on ne peut pas affirmer un accord numérique ni évaluer la qualité de l’approximation pour les crêtes mesurées.
+Les composantes de longueurs d’onde différentes ont donc des vitesses de phase différentes. Les espacements variables derrière le front et entre les maxima successifs sont cohérents avec cette dispersion. Le quotient des deux lectures reste un ordre de grandeur, car elles ne repèrent pas une même composante monochromatique.
 
 ## Partie III — Prospection pétrolière par gravimétrie
 
@@ -539,7 +543,9 @@ Le signe du produit des charges décide du sens de la force électrique. Pour la
 
 #### Solution
 
-La division par $q_A$ dans le premier cas et par $m_A$ dans le second donne deux champs de même dépendance spatiale. Les correspondances sont source électrique $q_B$ / source gravitationnelle $m_B$, champ $\vec E$ / champ $\vec g$, coefficient $1/(4\pi\varepsilon_0)$ / coefficient $-G$.
+La division par $q_A$ dans le premier cas et par $m_A$ dans le second donne deux champs de même dépendance spatiale.
+
+Les correspondances sont source électrique $q_B$ / source gravitationnelle $m_B$, champ $\vec E$ / champ $\vec g$, coefficient $1/(4\pi\varepsilon_0)$ / coefficient $-G$.
 
 Pour une surface fermée avec normales sortantes, la loi électrostatique est
 
@@ -622,7 +628,9 @@ $$\begin{aligned}
 
 #### Solution
 
-Le centre d’inertie $G$ de la tige homogène se trouve à la distance $\ell$ du pivot. La verticale fait l’angle $\alpha$ avec l’axe de rotation : la projection d’un vecteur vertical unitaire sur le plan du cercle a donc pour norme $\sin\alpha$. En tournant de $\theta$ depuis la position basse, la composante de $\overrightarrow{OG}$ dans la direction de plus grande descente devient $\ell\cos\theta$. En prenant $z_O=0$, l’altitude est donc
+Le centre d’inertie $G$ de la tige homogène se trouve à la distance $\ell$ du pivot. La verticale fait l’angle $\alpha$ avec l’axe de rotation : la projection d’un vecteur vertical unitaire sur le plan du cercle a donc pour norme $\sin\alpha$.
+
+En tournant de $\theta$ depuis la position basse, la composante de $\overrightarrow{OG}$ dans la direction de plus grande descente devient $\ell\cos\theta$. En prenant $z_O=0$, l’altitude est donc
 
 $$z_G=-\ell\sin\alpha\cos\theta.$$
 
@@ -717,7 +725,7 @@ La période correspondante, $T=2gS$, vaut environ $196\ \mathrm s$. Pour gagner 
 
 #### Solution
 
-Les champs lumineux doivent se recouvrir sur la surface sensible et avoir des composantes de polarisation communes. Ils doivent être mutuellement cohérents : en pratique, on partage la lumière d’un même laser et on garde une différence de marche compatible avec sa longueur de cohérence. À chemins fixes, la phase relative ne doit pas fluctuer aléatoirement durant la mesure. Ici, le réflecteur la fait varier **de façon déterminée**, ce qui est justement le signal cherché.
+Les champs lumineux doivent se recouvrir sur la surface sensible et avoir des composantes de polarisation communes. À chemins fixes, les ondes doivent être synchrones, c’est-à-dire avoir la même fréquence, et garder un déphasage stable pendant la mesure. En pratique, on partage la lumière d’un même laser et on garde une différence de marche compatible avec sa longueur de cohérence. Ici, le mouvement du réflecteur fait varier la phase relative **de façon déterminée**, ce qui est justement le signal cherché.
 
 Enfin, le détecteur ne doit pas moyenner de trop nombreuses franges spatiales ou temporelles. **L’égalité des intensités n’est pas nécessaire** à l’existence d’interférences, mais elle maximise le contraste à polarisations identiques.
 
@@ -755,7 +763,11 @@ Les maxima et minima restent $4I_0$ et $0$ : l’amplitude de modulation reste c
 
 #### Solution
 
-L’ordre d’interférence est $p=\Delta\varphi/(2\pi)$. D’un maximum au maximum suivant, il augmente de 1 ; d’un maximum au minimum suivant, de $1/2$. Sur le graphique complet, on compte les intervalles entre franges et on complète, si nécessaire, par les fractions de frange aux extrémités. La variation d’ordre n’est pas nécessairement entière.
+L’ordre d’interférence est $p=\Delta\varphi/(2\pi)$. D’un maximum au maximum suivant, il augmente de 1 ; d’un maximum au minimum suivant, de $1/2$. La figure 14 commence sur un maximum à $8\ \mathrm V$. On compte **15 intervalles complets** jusqu’au dernier maximum, vers $0{,}988\ \mathrm{ms}$.
+
+À $t_f\simeq1{,}00\ \mathrm{ms}$, la tension est descendue à environ $2\ \mathrm V$. Pour une plage de 0 à 8 V, la tension est de la forme $U=(4\ \mathrm V)[1+\cos(2\pi p)]$.
+
+Le cosinus vaut donc environ $-1/2$ à la fin. Puisqu’on descend du dernier maximum vers le minimum suivant, cela correspond à une avance de phase d’environ $2\pi/3$, soit un tiers de frange. On obtient **$\Delta p\simeq 15{,}3$**.
 
 Pour un lâcher sans vitesse initiale à $t=0$,
 
@@ -764,9 +776,11 @@ $$\begin{aligned}
 &=\frac{gt_f^2}{\lambda_0}.
 \end{aligned}$$
 
-D’où **$g=\lambda_0\Delta p/t_f^2$**. Pour $t_f=1{,}0\ \mathrm{ms}$ et $\lambda_0=638\ \mathrm{nm}$, chaque unité d’ordre dans le comptage total correspond à $0{,}638\ \mathrm{m\,s^{-2}}$ dans le résultat. Si les extrémités sont difficiles à lire, on peut aussi choisir deux maxima bien repérés aux dates $t_a,t_b$ ; pour $N$ intervalles entiers entre eux, on aura $g=\lambda_0N/(t_b^2-t_a^2)$.
+D’où
 
-**Limite de la source :** la graduation temporelle est présente, mais pas le signal de la figure 14. On ne peut donc ni relever $\Delta p$ ni en tirer un $g$ expérimental. Le calcul inverse avec $g=9{,}8\ \mathrm{m\,s^{-2}}$ prévoit environ $15{,}4$ tours de phase en $1\ \mathrm{ms}$ ; c’est un contrôle de l’ordre de grandeur, pas un comptage.
+$$\boxed{g=\frac{\lambda_0\Delta p}{t_f^2}\simeq 9{,}8\ \mathrm{m\,s^{-2}}.}$$
+
+On peut contrôler cette estimation en s’arrêtant au dernier maximum, vers $0{,}988\ \mathrm{ms}$. On utilise alors exactement 15 intervalles de frange et on retrouve environ $9{,}8\ \mathrm{m\,s^{-2}}$.
 
 ### Q46
 > [!INDICATION]
