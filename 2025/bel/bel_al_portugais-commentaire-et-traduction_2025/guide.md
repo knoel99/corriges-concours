@@ -4,58 +4,81 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** La notice de la BEL 2025 renvoie à la page 18 du fascicule LCU 562. Le passage portugais et ses consignes manquent. Les repères Q1 et Q2 suivent l’ordre de l’intitulé. Les formes portugaises étudiées ci-dessous servent de rappels de cours et ne sont pas des citations du sujet.
+Le sujet porte sur un extrait d’*Esteiros* (1941), de Soeiro Pereira Gomes. Le commentaire en portugais porte sur l’ensemble des lignes 1 à 100. La version française couvre les lignes 7 à 23 incluses. Q1 et Q2 désignent ici les deux exercices dans l’ordre de la consigne. L’épreuve dure six heures et autorise le dictionnaire unilingue.
 
 Une première lecture peut servir aux deux exercices. Relever qui parle, à qui et à quel moment. Ces repères permettent d’expliquer un changement de voix dans le commentaire et de choisir les pronoms et les temps de la version. Réserver une relecture distincte à chaque exercice.
 
 ## Commentaire
 
 ### Q1
-> [!INDICATION]
-> Comparer le début et la fin du passage. Quel mot, quelle construction ou quelle façon de s’adresser au lecteur a changé en cours de route ?
 
 > [!INDICATION]
-> Si un pronom sujet apparaît après plusieurs verbes sans sujet exprimé, retrouver d’abord le sujet de chacun de ces verbes. Essayer ensuite de supprimer le pronom. Que perdrait le lecteur ?
+> Comparer la dédicace et le portrait de Gineto à la dernière ligne. Quel lien le texte établit-il entre l’enfance et le travail ? À quel moment la narration se resserre-t-elle sur Gineto ?
+
+> [!INDICATION]
+> Rapprocher le souvenir du 7 septembre (l. 18–23) et la scène de la paie avant la Feira (l. 32–43). Qui parle, chante ou se tait dans chaque scène ? Que représente la fête pour les différents groupes ?
+
+> [!INDICATION]
+> Examiner les images des mains au début (l. 3–4), puis le rôle des bras et la comparaison avec l’homme (l. 88–89). Que permettent de comprendre ces reprises sur le prix de la liberté que Gineto imagine ?
 
 #### Solution
 
-**L’absence de l’extrait empêche de rédiger le commentaire en portugais.** Une piste pour construire la problématique consiste à rapprocher deux emplois d’une même forme et à chercher pourquoi son effet change d’un passage à l’autre.
+**Problemática** — Como encena o excerto a conquista de um tempo de liberdade por rapazes a quem o trabalho rouba a infância?
 
-**Rappel de cours — Le sujet en portugais.** Le pronom sujet peut rester implicite. La forme *sei* identifie à elle seule la première personne du singulier. À l’imparfait, *sabia* peut correspondre à *eu*, à *ele*, à *ela* ou à une personne à qui l’on s’adresse par *você*. La présence de *eu* peut donc lever une ambiguïté. Si la personne est déjà clairement identifiée, il faut examiner la possibilité d’une insistance ou d’une opposition entre plusieurs voix.
+No início da secção de outono de *Esteiros*, romance de Soeiro Pereira Gomes publicado em 1941, o encerramento sazonal dos telhais da margem do Tejo anuncia meses de privação. O pagamento abre, contudo, a perspetiva de cinco dias de Feira, vividos de forma diferente por cada rapaz. O excerto apresenta primeiro o ritmo do trabalho à escala da comunidade, passa depois à cena da paga e aproxima-se por fim de Gineto, para quem a Feira é a promessa de dispor de si próprio.
+
+A dedicatória dirige o livro aos filhos dos homens que «nunca foram meninos» (ll. 1–2). Esta fórmula dá à ausência de infância uma dimensão que atravessa gerações. A comparação dos pequenos canais com os dedos de uma mão aberta prolonga-se na personificação dos telhais. Às suas mãos avaras corresponde o verbo «roubam» (l. 4), que rege ao mesmo tempo o limo tirado à água e as forças tiradas aos trabalhadores. A imagem inscreve a exploração dos corpos na própria paisagem. O arrepio comum à água e aos rapazes (l. 8) retoma essa ligação. O vento que, segundo os mestres, serve para secar o barro é também o que rasga os farrapos dos garotos. A mesma frase aproxima o tijolo e as carnes jovens, expostos ambos à ação do sol (ll. 10–12).
+
+O narrador dá à quebra das vendas maior peso na decisão dos patrões do que à falta de sol (ll. 13–15). A queixa anual dos patrões e a de Zé Vicente, ao pagar a renda do terreno, exprimem a precariedade do negócio. Ao confirmar a pobreza da indústria, o narrador mostra quem suporta o seu custo, dos garotos maltrapilhos aos valadores que percorrem sete horas de comboio (ll. 16–18). A recordação da antiga festa de setembro deixa a desigualdade ouvir-se nas vozes. Os patrões e os mestres sorriem, seguros da conciliação, enquanto os moços e os valadores cantam na esperança de uma vida melhor (ll. 18–23). A exclamação «Bons tempos, aqueles!» (l. 24) adquire um valor ambíguo quando voltam os berros dos mestres e se anunciam sete meses de privações. As pilhas de tijolos, bem cobertas de telha e mais volumosas do que as moradias da malta, dão uma medida concreta da desigualdade. A fórmula dos mestres sobre o vento e o sol regressa no fecho do primeiro movimento, agora acompanhada pela fadiga e pelo suor (ll. 27–30).
+
+Depois do asterisco, a escassez de moedas nas algibeiras contrasta com a abundância de projetos nas cabeças das crianças (ll. 32–34). A cena da paga põe em jogo o poder do mestre, que pode cortar o acesso à Feira suspendendo o pagamento. O silêncio que se segue à ameaça cede lugar às chamadas e às réplicas breves. A sucessão dos nomes distingue situações que a descrição coletiva mantinha juntas. Malesso pensa no fato, Sagui faz rir os companheiros com a ideia de comer todos os bolos e o aparte «Só fama…» (l. 53) deixa entrever a fome por trás da piada. Os companheiros de Guedelhas, por sua vez, abstêm-se de gracejar, pois sabem que o pai desempregado e os irmãos esperam a sua paga (ll. 44–57). Nesse segundo silêncio, a atenção à sorte de um companheiro toma o lugar da obediência forçada.
+
+A troca de insultos com o mestre conduz à história de Gineto (ll. 58–74). Aos sete anos, o pai levava-o pelas orelhas ao telhal. A repetição desse gesto no fim do episódio fecha o círculo da fuga e da punição. Entre os dois momentos, a enumeração dos pássaros, dos touros e dos valados faz da outra margem um espaço de descoberta. Na paisagem junto de casa, a imaginação infantil transforma os canais em florestas e acha brinquedos no lixo. A floresta, afinal, só lhe chega à cintura, e a repetição da palavra «lixo» (l. 79) assinala o fim do encanto. As fugas para a rua e os assaltos aos pomares alargam o seu terreno de ação, ao mesmo tempo que o rapaz se torna temido e tem amigos ocasionais, que o procuram pela sua destreza (ll. 75–84).
+
+Na parte final, as formas do condicional dão corpo à Feira que Gineto antecipa, desde o circo até ao momento em que se imagina «livre, como um homem» (l. 88). A comparação repete-se quando o narrador diz que o rapaz «vendeu os braços» (l. 89). O mesmo estatuto de adulto designa assim a liberdade desejada e a necessidade de trabalhar para a comprar. A narração acompanha a euforia de Gineto, que ouve o dinheiro tilintar, chama suas às quintas e decide passar sem ir às uvas (ll. 89–98). O verbo que descrevia a carícia do rio na abertura reaparece quando o pensamento do rapaz é acariciado pela Feira que antecipa (l. 97). Ao mencionar as lágrimas da mãe, de que Gineto nem se lembra, o narrador mostra o que escapa à atenção do rapaz. A última imagem, com os pés sem botas e as calças remendadas, devolve ao primeiro plano as marcas visíveis da pobreza (ll. 99–100).
+
+Da paisagem dos telhais aos passos de Gineto, o excerto dá uma forma concreta ao paradoxo anunciado pela dedicatória. A Feira abre ao rapaz uma margem de escolha, visível quando renuncia às uvas. A paga que lhe permite essa escolha vem do trabalho que lhe encurta a infância, e a figura do festeiro, já na estrada, traz consigo os sinais desse preço.
 
 > [!METHODE]
-> Pour étudier un pronom sujet, poser trois questions au brouillon. *Quem fala aqui? Como se identifica essa voz? Que efeito teria a omissão do pronome?* Choisir deux citations courtes, analyser leur différence puis montrer comment elle modifie la lecture de l’ensemble.
+> Pour construire un paragraphe d’analyse, relever un détail de forme, préciser son effet dans la scène, puis le relier à la problématique. À la paie, comparer le silence imposé par la menace (l. 40–41) au silence volontaire devant Guedelhas (l. 56–57) pour dégager deux formes de relation entre les personnages.
 
 > [!PIEGE]
-> Un *eu* à l’intérieur d’une réplique désigne la personne qui prend la parole. Avant de l’attribuer au narrateur ou à l’auteur, vérifier les limites de la réplique et les verbes qui l’introduisent.
+> Dater les deux scènes festives. La fête du 7 septembre est évoquée au passé, tandis que la Feira, qui ouvre le lendemain de la paie, est encore à venir pour les garçons dans le récit.
 
 ## Traduction
 
-### Q2
+### Q2 — Lignes 7 à 23
+
 > [!INDICATION]
 > Chercher dans la consigne les premiers et les derniers mots demandés. Relire aussi les phrases voisines pour retrouver les personnes ou les événements auxquels le début de la version renvoie.
 
 > [!INDICATION]
-> Souligner les verbes conjugués, puis relier chacun à son sujet. Entourer les petits mots qui modifient la chronologie ou la portée d’une négation.
+> Souligner les verbes conjugués, puis relier chacun à son sujet. Entourer les petits mots qui modifient la chronologie ou la portée d’une négation. À la ligne 13, déterminer quelle cause pèse le plus dans la décision des patrons. Aux lignes 18 à 23, relever les imparfaits qui marquent les habitudes.
 
 #### Solution
 
-**L’original et les limites de la version manquent.** L’intitulé commun ne précise pas si la consigne de portugais porte sur une partie du texte ou sur sa totalité. La page 18 indique le début de la rubrique de portugais. Il reste à identifier le premier et le dernier mot à traduire.
+Les tuileries fermèrent. Aux premiers signes de l’automne, les premières pluies firent frémir la boue noire des chenaux, et le vent âpre troua les guenilles des gamins, dans un même frisson des eaux et des corps. Une rafale lugubre passa aussi sur les fours et les machines, empêchant la fumée de monter. Une industrie comme celle-là avait besoin de vent, c’est vrai, mais de soleil aussi. Du vent pour sécher, du soleil pour cuire, tranchaient les contremaîtres. Mais le soleil restait bas. Il ne cuisait ni la brique ni la jeune chair des gars.
 
-**Rappel de cours — Les choix imposés par le français.** Pour traduire *sabia*, il faut souvent choisir entre « je savais », « il savait », « elle savait » et, en cas d’adresse directe, « tu savais » ou « vous saviez ». Revenir à la dernière personne identifiée avec certitude, puis contrôler si une incise ou un changement de paragraphe signale une prise de parole.
+Moins pour cette raison qu’à cause de la faiblesse des ventes, les patrons refusèrent de risquer davantage d’argent dans les fournées. « Mauvaise année… » Tous les ans, on disait la même chose. Depuis l’apparition de la tuile de Marseille. Et le parpaing avait fait aller les choses de mal en pis.
+
+— Une industrie de misère, monsieur Castro, se lamentait Zé Vicente en payant le loyer du terrain. Une industrie de misère…
+
+Et elle l’était, des gamins en haillons aux terrassiers qui venaient de très loin, sept heures de train, en rêvant de salaires journaliers hors d’atteinte. Aussi le 7 septembre passait-il désormais inaperçu, sans fête. Autrefois, c’était sacré. On touchait sa paie, on réglait trois mois d’achats à crédit et on fêtait le départ. Les garçons brûlaient leurs dernières forces à décorer la tuilerie. Ils improvisaient un orchestre de boîtes de conserve et de crécelles. Ils défilaient en cortège. Et tandis que les roseaux verts des chenaux ondulaient au sommet des fours, les baguettes de roseau sec des fusées montaient dans le ciel. Patrons et contremaîtres souriaient, convaincus que l’entente régnait. Garçons et terrassiers chantaient, avides d’une vie meilleure.
 
 | Forme portugaise | Sens à préserver en français | Vérification |
 |---|---|---|
-| *ainda não* | « pas encore » | Le fait attendu reste en suspens au moment considéré. |
-| *já não* | « ne… plus » | Une situation antérieure a cessé. |
-| *tinha dito* | Plus-que-parfait de « dire » | Les paroles précèdent un autre moment du passé. |
-| *seu*, *sua* | Choisir le possessif français en fonction du possesseur et du nom qui suit. | Le genre du possessif portugais dépend du nom qu’il détermine. À lui seul, il ne permet pas d’identifier le possesseur. |
+| *telhais*, *mestres* | Tuileries, contremaîtres | Le contexte associe fours et fournées à des ateliers qui produisent aussi des briques. Les contremaîtres dirigent les ouvriers et se distinguent des patrons. |
+| *valadores*, *jornas* | Terrassiers, salaires journaliers | Ces ouvriers creusent des fossés. Ils rêvent d’une paie à la journée qui reste hors de leur portée. |
+| *féria*, *fiados* | Paie, achats à crédit | Les ouvriers touchent leur salaire et règlent les sommes dues. La scène de distribution qui suit confirme le sens de *féria*. |
+| *cegarregas* | Crécelles | Le contexte de musique et de cortège désigne des instruments imitant le bruit des cigales. |
 
 > [!METHODE]
-> Relire la version française seule en notant dans la marge qui accomplit chaque action. Refaire ce relevé sur l’original. En cas d’écart, vérifier en priorité les sujets implicites, les possessifs et les changements de locuteur.
+> Relire la version française seule en notant dans la marge qui accomplit chaque action. Refaire ce relevé sur l’original. En cas d’écart, vérifier en priorité les sujets implicites, les possessifs et les changements de locuteur. Aux lignes 19 et 20, le « on » rend la série de tournures en *-se*, puis le texte nomme les garçons qui décorent la tuilerie.
 
 ## Bilan
 
-Dans le commentaire, justifier l’effet d’une forme en la comparant à une autre occurrence. Dans la version, vérifier ce que le français oblige à préciser. Les deux lectures doivent rester compatibles, en particulier sur l’identité des personnes qui parlent. Leur application au sujet de 2025 exige le texte portugais et la consigne de traduction.
+Dans le commentaire, justifier l’effet d’une forme en la comparant à une autre occurrence. Dans la version, vérifier ce que le français oblige à préciser. Les deux lectures se rejoignent aux lignes 18 à 23, où le récit d’une fête collective préserve la différence entre ce qu’en attendent les patrons et ce qu’espèrent les ouvriers.

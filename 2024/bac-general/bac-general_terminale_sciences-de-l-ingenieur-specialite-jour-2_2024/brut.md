@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 20 juin 2024 dure quatre heures. Les deux parties sont obligatoires et se traitent sur des copies séparées. Les sciences de l’ingénieur (3 h indicatives, coefficient 12) portent sur une attelle motorisée de rééducation de l’épaule. Les sciences physiques (1 h indicative, coefficient 4) comportent deux exercices, sur un accélérateur de protons et sur un chargeur solaire. Les documents-réponses DR1 et DR2 accompagnent la copie de sciences de l’ingénieur.
@@ -360,14 +362,14 @@ $$
 
 #### Solution
 
-La force électrique accélère le proton initialement au repos de O vers A. **Les deux vecteurs sont horizontaux et dirigés vers A, suivant le sens positif de l’axe $x$.** On les trace au même point entre les deux armatures.
+La force électrique accélère le proton initialement au repos de O vers A. **Les deux vecteurs sont horizontaux et dirigés vers A, suivant le sens positif de l’axe $x$.** Les deux flèches partent de M et se superposent. On choisit des échelles indépendantes pour le champ $\vec E$ et la force $\vec F_{\mathrm e}$.
 
 ```text
           y
           ↑
-          │       E et Fe      │
-source ── O ──────•───→─────── A ──→ x
-          │                    │
+          │           E        │
+source ── O · · · •───→────→ · A ──→ x
+          │       M        Fₑ  │
       armature O           armature A
 ```
 

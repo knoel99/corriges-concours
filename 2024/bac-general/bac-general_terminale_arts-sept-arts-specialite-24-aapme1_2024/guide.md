@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’arts plastiques du 19 juin 2024 dure 3 h 30. Sur les sept pages, la deuxième donne les consignes, les pages 3 à 6 forment le corpus d’œuvres et la dernière fournit l’extrait de presse pour le sujet A. La première partie obligatoire vaut 12 points. Elle demande l’analyse d’au moins deux œuvres du corpus et une réflexion personnelle élargie par d’autres œuvres. En deuxième partie, sur 8 points, il faut choisir et indiquer **A**, commentaire critique d’un document sur l’art, ou **B**, note d’intention pour une exposition intitulée **dessins d’artistes**.
 
 La première partie mobilise les étapes du projet, le passage du dessin au volume, le rapport entre œuvre et lieu, et la présentation au public. Le sujet A demande de discuter des relations entre des pratiques à partir d’un court extrait. Le sujet B mobilise les choix d’accrochage, de circulation et de médiation. Chaque plan ci-dessous est une proposition. Une autre sélection d’œuvres ou une autre exposition est possible en respectant les consignes.
 
-**Gestion du temps.** On peut réserver 15 minutes à la lecture du dossier et au choix de l’option, 1 h 50 à la première partie, 1 h 15 à la deuxième et 10 minutes à la relecture. Les couples esquisse–maquette–sculpture et étude–marionnette offrent des entrées immédiates dans la première partie. Pour choisir l’option, vérifier que l’on peut soit préciser des exemples de relations entre artistes et scientifiques, soit justifier un parcours d’exposition par des caractéristiques de l’œuvre. Les trois feuilles blanches A4 et le matériel graphique autorisé permettent d’ajouter un croquis légendé si celui-ci précise le projet.
+**Gestion du temps.** On peut réserver 15 minutes à la lecture du dossier et au choix de l’option, 1 h 50 à la première partie, 1 h 15 à la deuxième et 10 minutes à la relecture. Les séquences esquisse–maquette–sculpture et étude–marionnette offrent des entrées immédiates dans la première partie. Pour choisir l’option, vérifier que l’on peut soit préciser des exemples de relations entre artistes et scientifiques, soit justifier un parcours d’exposition par des caractéristiques de l’œuvre. Pour la deuxième partie, prévoir une à deux pages de rédaction. Les croquis sont facultatifs en première partie. Pour le sujet B, quelques schémas et croquis doivent obligatoirement accompagner la note. On dispose de trois feuilles blanches A4 et du matériel graphique autorisé.
 
 ## Première partie — L’idée, la réalisation et le travail de l’œuvre
 
@@ -70,7 +72,7 @@ Suivre le passage des études aux objets ou aux installations, puis changer de p
 
 #### Solution
 
-- **II.1 — Passer du trait au geste avec Sophie Taeuber-Arp.** L’étude de 1918 organise plusieurs formes arrondies en étages sur un axe, au-dessus de longues jambes. La marionnette de *Le Roi-Cerf* reprend ces rapports en bois tourné et en pièces assemblées. Le rouge-orangé, le clair et les détails sombres distribuent les accents du personnage. La segmentation des bras et la suspension par des fils permettent d’envisager un jeu de postures. La construction géométrique est ainsi solidaire d’un usage scénique. La photographie donne des indices de cette possibilité de mouvement.
+- **II.1 — Passer du trait au geste avec Sophie Taeuber-Arp.** L’étude de 1918 organise plusieurs formes arrondies en étages sur un axe, au-dessus de deux jambes courtes et étroites. La marionnette du spectacle *Le Roi-Cerf* reprend ces rapports en bois tourné et en pièces assemblées. Le rouge-orangé, le clair et les détails sombres distribuent les accents du personnage. La segmentation des bras et la suspension par des fils permettent d’envisager un jeu de postures. La construction géométrique est ainsi solidaire d’un usage scénique. La photographie donne des indices de cette possibilité de mouvement.
 - **II.2 — Mettre le volume à l’épreuve du lieu.** À la pointe de Mindin, les 128 mètres d’aluminium de *Serpent d’océan* se lisent dans le développement de la courbe et la répétition des côtes. La vue crée un rapport entre l’ouverture de l’estuaire et la structure à fleur d’eau. La mobilité de l’eau peut modifier la portion de sculpture offerte au regard. À Paris, en 2021, l’enveloppe textile de *L’Arc de Triomphe, Wrapped* de Christo et Jeanne-Claude intéresse aussi la forme d’un site précis. Elle prend appui sur les lignes d’un monument existant et renouvelle leur lecture par ses plis. Le rapprochement permet d’expliquer comment un matériau acquiert une fonction plastique au contact d’un lieu.
 - *Transition.* Pour comprendre ce que la réalisation rend sensible, on peut désormais passer de ce que l’artiste construit à ce que le public peut examiner.
 
@@ -162,7 +164,7 @@ Partir du partage d’un procédé, examiner une conception à plusieurs, puis a
 #### Solution
 
 - **II.1 — Nommer le travail partagé.** À New York en 1966, les ingénieurs qui travaillent avec Robert Rauschenberg rendent la frappe de balle détectable puis exploitable pour la commande de l’éclairage. La décision de prendre l’échange de tennis comme action scénique donne une fonction particulière à ce signal. Chacun a donc à traiter une partie du même problème.
-- **II.2 — Relier la commande à un effet plastique.** La suite réelle des frappes règle la disparition progressive de la lumière. L’obscurité qui gagne la scène dépend du jeu, du dispositif technique et de la relation choisie entre les deux. Le fonctionnement de l’ensemble est constitutif de ce que le spectateur perçoit. C’est à cette condition que l’exemple éclaire l’hybridation.
+- **II.2 — Relier la commande à un effet plastique.** Le rythme des frappes règle l’extinction progressive des lumières pendant la première séquence. L’obscurité qui gagne la scène dépend du jeu, du dispositif technique et de la relation choisie entre les deux. Une fois la salle plongée dans le noir, le public découvre sur des écrans les interprètes filmés en infrarouge. Le dispositif transforme ainsi la façon même de voir la scène. C’est à cette condition que l’exemple éclaire l’hybridation.
 - *Transition.* Même lorsque la coopération est étroite, il faut encore préciser le statut de ce qu’elle fait voir.
 
 ### Partie III — Un projet commun donne une expérience dont il faut préciser la portée
@@ -172,8 +174,8 @@ Partir du partage d’un procédé, examiner une conception à plusieurs, puis a
 
 #### Solution
 
-- **III.1 — Relier la connaissance d’un milieu à une expérience publique.** Olafur Eliasson et Minik Rosing apportent à Paris des blocs provenant du Groenland. La proximité matérielle des blocs et la possibilité d’assister à leur fonte donnent une forme concrète et publique à la question du climat pendant la COP21. La collaboration associe ici un artiste et un géologue autour d’un choix de matière, de lieu et de moment.
-- **III.2 — Préciser le bénéfice de la rencontre.** Le passant peut observer les changements d’état de la matière et s’interroger sur leur rapport à la situation du Groenland. Une affirmation sur l’évolution de la calotte demande, de son côté, des mesures et des comparaisons dans la durée. Expliquer l’origine des blocs et donner le rôle de chaque partenaire permet de situer la force de l’expérience et les connaissances dont elle dépend. On peut alors revenir au mot « symbiose » et évaluer la complémentarité qu’il désigne dans ce cas.
+- **III.1 — Relier la connaissance d’un milieu à une expérience publique.** Olafur Eliasson et Minik Rosing apportent à Paris douze blocs de glace provenant du Groenland et les disposent comme les heures d’un cadran. La proximité matérielle des blocs et la possibilité d’assister à leur fonte donnent une forme concrète et publique à la question du climat pendant la COP21. La collaboration associe ici un artiste et un géologue autour d’un choix de matière, de lieu et de moment.
+- **III.2 — Préciser le bénéfice de la rencontre.** Le passant peut observer les changements d’état de la matière et s’interroger sur leur rapport à la situation du Groenland. Une affirmation sur l’évolution de la calotte demande, de son côté, des mesures et des comparaisons dans la durée. La glace venue du Groenland donne à l’artiste la matière d’un cadran qui fond et rend sensible l’urgence climatique. En retour, cette image offre au géologue une autre façon de communiquer ses connaissances au public. C’est dans ce double apport que le mot « symbiose » prend ici son sens.
 
 ### Références et exemples
 
@@ -198,7 +200,7 @@ Partir du partage d’un procédé, examiner une conception à plusieurs, puis a
 ### Pièges à éviter
 
 > [!PIEGE]
-> La présence d’un instrument suffit à constater un emprunt technique. Pour établir une hybridation, montrer où une contribution extérieure modifie la forme de l’œuvre, les décisions d’un partenaire ou les propriétés de l’expérience.
+> La présence d’un instrument ne suffit pas à établir un emprunt technique. Préciser de quelle pratique il vient et comment il est réemployé. Pour établir une hybridation, montrer où une contribution extérieure modifie la forme de l’œuvre, les décisions d’un partenaire ou les propriétés de l’expérience.
 
 > [!PIEGE]
 > Le titre et le premier paragraphe sont les éléments à commenter. Toute affirmation sur la suite de l’article demanderait de disposer du texte correspondant.
@@ -225,6 +227,26 @@ Le titre imposé est **dessins d’artistes**. L’œuvre de départ est la feui
 
 **Comment faire découvrir dans une étude au graphite les décisions qui rendent possible une marionnette en volume et en mouvement ?** La question conduit à prévoir simultanément les conditions d’observation de la feuille et les moyens de mettre en évidence le passage de l’étude à l’objet.
 
+*Plan du parcours, vu de dessus. Les flèches indiquent le trajet et le retour à l’original.*
+
+```text
+┌──────[1]──────────┬─────────────┐
+│       ↑           │   Atelier   │
+│       ├──────→ [2]║             │
+│       │         ↓ │  ┌───────┐  │
+│       │        [3]║  │ Table │  │
+│       │         ↓ │  └───────┘  │
+│       │         └────────→┐     │
+│       ├←──────────────────┘     │
+│       ↑           │             │
+└─────     ─────────┴─────────────┘
+      Entrée
+
+[1] Dessin original sous verre
+[2] Étude reproduite, détail et photo
+[3] Esquisse de Huang Yong Ping reproduite
+```
+
 ### Plan détaillé
 
 La salle suit l’ordre d’expérience du visiteur, de l’original aux images comparatives, puis à un essai dans un espace attenant. À chaque étape, rattacher la modalité matérielle à un détail de l’œuvre ou à un effet précis sur l’attention du public.
@@ -250,6 +272,22 @@ La salle suit l’ordre d’expérience du visiteur, de l’original aux images 
 - **II.1 — Donner des points de comparaison.** Présenter sur le mur latéral une photographie légendée de *Freud Analyticus (Freud)*. La placer auprès d’une reproduction intégrale et d’un agrandissement signalé de la zone des bras sur l’étude. Le visiteur suit ainsi les maillons entre le contour, les pièces et l’articulation. Les cartels mentionnent les institutions de conservation et les dimensions réelles, car l’échelle apparente des photographies dépend du format d’impression.
 - **II.2 — Élargir la lecture du dessin d’artiste.** Introduire la reproduction légendée de l’esquisse de Huang Yong Ping pour confronter l’étude d’un personnage à un dessin d’implantation dans le paysage. Le rôle de cette pièce est comparatif. Les reproductions sont installées sur un support autonome et soumises aux droits d’utilisation.
 - *Transition.* Une comparaison par le regard prépare un essai simple sur la relation entre assemblage et mouvement.
+
+*Croquis de face du mur latéral, zone 2. Entre la reproduction de l’étude et la photographie, le détail agrandi du dessin permet de repérer le coude qui se plie dans la marionnette.*
+
+```text
+   Étude      Bras agrandi      Photo
+ ┌───────┐    ┌──────────┐   ┌───────┐
+ │   Y   │    │     ╱╱   │   │ │ Y │ │
+ │   o   │    │    ╱╱    │   │ │ o │ │
+ │  ╱O╲  │    │   ╱╱     │   │  ╱O│  │
+ │ ╱ O ╲ │    │  o─coude │   │ o O│  │
+ │ ╲ O ╱ │    │  ╲╲      │   │  ╲╱│  │
+ │  ╲O╱  │    │   ╲╲     │   │   O ╲ │
+ │  ───  │    │    ╲╲    │   │  ───  │
+ │  │ │  │    │     ╲╲   │   │  │ │  │
+ └───────┘    └──────────┘   └───────┘
+```
 
 ### Partie III — Faire éprouver une décision puis revenir au dessin
 
@@ -295,4 +333,4 @@ La salle suit l’ordre d’expérience du visiteur, de l’original aux images 
 
 Pour l’analyse de corpus, s’entraîner à suivre un même problème plastique, par exemple l’articulation, la répétition ou l’échelle, dans plusieurs états d’une œuvre et d’une œuvre à l’autre. Passer du détail observé à l’opération qu’il indique, puis à l’effet qu’il produit. Revoir le vocabulaire de l’étude préparatoire, du modelé, de la mise en volume et de la présentation.
 
-Pour le commentaire, prélever une formulation précise du document et la soumettre à un cas dont les intervenants et leurs opérations sont identifiables. Pour la note d’intention, articuler l’œuvre, l’objectif de visite, l’accrochage et la conservation. Une courte description du parcours ou un croquis légendé peut servir à vérifier que chaque décision a une place dans l’espace.
+Pour le commentaire, prélever une formulation précise du document et la soumettre à un cas dont les intervenants et leurs opérations sont identifiables. Pour la note d’intention, articuler l’œuvre, l’objectif de visite, l’accrochage et la conservation. Vérifier sur les schémas et croquis qui accompagnent la note que le parcours décrit est possible et que l’original se distingue des reproductions.

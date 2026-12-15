@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À Châteauroux, le centre aquatique Balsan’éo doit offrir de bonnes conditions de baignade tout en maîtrisant ses consommations. Les 30 questions de cette épreuve de 4 h demandent tour à tour de vérifier des exigences, de décoder des mesures et de prévoir la réaction d’une commande de chauffage.
@@ -260,7 +262,13 @@ $$A_{\mathrm{sth}}=I_s S$$
 
 La ligne sud permet de vérifier le choix de la zone. Pour 292 m² de vitrage et 84,5 W/m², on retrouve les 24 674 W déjà inscrits. La surface horizontale vitrée mesure 193 m² sur les 3 105 m² de toiture.
 
-Le **tableau 3 du DR2**, avec la valeur ouest utilisée dans le corrigé fourni, est le suivant.
+En zone H2, la ligne ouest indique **37,8 W/m²** en janvier et le vitrage correspondant mesure 263 m².
+
+$$A_{\mathrm{ouest}}=37{,}8\times 263\ \mathrm{W}$$
+
+$$A_{\mathrm{ouest}}=9\,941{,}4\ \mathrm{W}$$
+
+On reporte cette valeur et l’apport horizontal dans le **tableau 3 du DR2**, puis on additionne les cinq apports.
 
 ```text
 Orientation      Calcul (W/m² × m²)  Apport (W)
@@ -268,20 +276,10 @@ Orientation      Calcul (W/m² × m²)  Apport (W)
 Verticale sud            84,5 × 292      24 674
 Verticale est              37 × 208       7 696
 Verticale nord           21,8 × 274     5 973,2
-Verticale ouest            37 × 263       9 731
+Verticale ouest           37,8 × 263     9 941,4
 Horizontale              57,7 × 193    11 136,1
-Total                                  59 210,3
+Total                                  59 420,7
 ```
-
-Le DR2 corrigé donne donc **9 731 W à l’ouest**, **11 136,1 W à l’horizontale** et un **total de 59 210,3 W**.
-
-**Lecture du DT5 de l’énoncé.** En janvier, le DT5 indique 37 W/m² à l’est et **37,8 W/m² à l’ouest**. En prenant la valeur propre à l’ouest, le calcul devient
-
-$$A_{\mathrm{ouest}}=37{,}8\times 263\ \mathrm{W}$$
-
-$$A_{\mathrm{ouest}}=9\,941{,}4\ \mathrm{W}$$
-
-La différence de $0{,}8\ \mathrm{W/m^2}$ porte sur 263 m². Elle ajoute 210,4 W au total du DR2 corrigé.
 
 $$\boxed{A_{\mathrm{sth,tot}}=59\,420{,}7\ \mathrm{W}}$$
 
@@ -295,13 +293,14 @@ Le soleil couvre une partie des pertes calculées en 2.4. La puissance perdue av
 
 $$p_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
 
-- Avec le **DR2 corrigé**, le calcul $100\times 59\,210{,}3/146\,029$ donne **40,5 %**.
-- Avec le **DT5 de l’énoncé**, le calcul $100\times 59\,420{,}7/146\,029$ donne **40,7 %**.
+$$p_{\mathrm{sol}}=100\,\frac{59\,420{,}7}{146\,029}$$
 
-L’exigence 1.2 impose au moins un tiers, soit environ 33,3 %. **La proportion est suffisante dans les deux calculs.**
+$$\boxed{p_{\mathrm{sol}}\simeq 40{,}7\,\%}$$
+
+L’exigence 1.2 impose au moins un tiers, soit environ 33,3 %. **La proportion est suffisante en janvier.**
 
 > [!METHODE]
-> On peut aussi calculer directement la puissance minimale requise. Le tiers de 146 029 W vaut environ 48,7 kW. Chacun des deux totaux dépasse 59 kW, ce qui confirme la conclusion.
+> On peut aussi calculer directement la puissance minimale requise. Le tiers de 146 029 W vaut environ 48,7 kW. L’apport solaire atteint 59,4 kW et dépasse donc ce minimum.
 
 ## Partie 3 – Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 

@@ -1,8 +1,10 @@
-# BTS CIM — e4 bts cim — gant bionique 2025 2 2025 · Corrigé guidé
+# BTS CIM — Épreuve E4 — Gant bionique, session 2025 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -128,6 +130,8 @@ $$c_{\min}\simeq 1{,}5(84+0{,}92)\ \mathrm{mm}$$
 $$\boxed{c_{\min}\simeq 127{,}4\ \mathrm{mm}}$$
 
 Pour cette lecture du dessin, on prévoit **128 mm** en arrondissant au millimètre supérieur. La course de 150 mm retenue ensuite convient.
+
+Les éléments de correction donnent des estimations de 135 mm et 45 mm en Q4, soit 90 mm de déplacement. Avec cette lecture et un allongement arrondi à 1 mm, la course minimale est de 136,5 mm.
 
 ### Q6
 
@@ -494,36 +498,63 @@ La force contre-électromotrice est proportionnelle à la vitesse. Elle dispara�
 **Proposition pour le DR3.** Reporter les détails sur la coupe C-C à l'échelle 2/1, avec le support avant à droite, côté poulies. Les croquis de principe ci-dessous sont sans échelle.
 
 ```text
-                        crochet guidé dans la fente
-                                │
-          support AR       chape mobile           support AV
-              │                 │                     │
-            [libre]────vis───[écrou]──────vis──────[fixe]──(40 dents)
-              └────────── tube profilé ───────────────┤       ║
-                                                      │    courroie
-                           codeur ── moteur 12 V ─────┤────(21 dents)
+Coupe C-C schématique, côté poulies à droite
+
+                      crochet guidé dans la fente
+                              ┌─┴─┐
+                              │○ ○│  axes crochet/chape
+                              └─┬─┘
+           support AR           │ chape           support AV
+             ┌┤┌───── tube ─────┴────────── tube ─────┐├┐
+    vis ───[palier libre]═════[écrou]═══════════[palier fixe]─(40 d.)
+             └┤└──────────────────────────────────────┘├┘        ║
+                                                       │         ║
+                       codeur──moteur──bride──platine──┤─────(21 d.)
+                                                courroie dans le plan
+                                                des deux dentures
 ```
 
-- **Guidage de la vis.** Conserver les deux roulements et les portées serrées de diamètre 5 mm, ajustement H7/p6 indiqué. À l'avant, immobiliser la bague intérieure entre deux anneaux d'arrêt minces logés dans des gorges à prévoir sur l'arbre et la bague extérieure entre un épaulement du support et un couvercle vissé. À l'arrière, laisser la bague extérieure coulisser axialement dans un alésage H7 avec une réserve de jeu. Les arrêts de chaque bague dégagent l'autre bague.
+- **Guidage de la vis.** Conserver les deux roulements et les portées serrées de diamètre 5 mm, ajustement H7/p6 indiqué pour les bagues intérieures. À l'avant, retenir la bague intérieure entre l'anneau d'arrêt côté filets et une entretoise appuyée par le moyeu de la poulie. Retenir la bague extérieure entre un épaulement du support et un couvercle vissé. À l'arrière, immobiliser la bague intérieure par le serrage sur la portée et prévoir un ajustement glissant pour la bague extérieure, avec du jeu axial en bout de logement. Les arrêts de chaque bague dégagent l'autre bague.
 - **Supports sur le corps.** Mettre chaque support en appui plan sur le bout du tube et le centrer par un emboîtement court épousant le profil intérieur. Placer quatre vis autotaraudeuses par support dans les quatre alvéoles d'angle du DR3. Prévoir des trous de passage avec jeu et des logements de tête. Les filets prennent dans le profilé (DT12). Pour un profilé en métal tendre, choisir un bout plat de type F.
-- **Moteur.** Sur la partie basse du support avant, rapporter une platine réglable. Positionner le moteur sur cette platine par appui plan de la bride et centrage court du bossage de diamètre 6 mm. Fixer la bride par trois vis M1,6 à 120° sur le cercle de diamètre 10 mm du DT14, sans dépasser la profondeur taraudée de 3,5 mm. Noyer les têtes côté poulie.
-- **Transmission.** Sur l'arbre moteur de 2 mm, placer la poulie de 21 dents à alésage 2 mm. Sur le bout de vis réduit à environ 3 mm d'après le DR3, placer celle de 40 dents à alésage 3 mm. Immobiliser les moyeux par vis de pression sur méplats. Aligner les dentures, dégager les faces des supports et monter entre les flasques la courroie non croisée de **72 dents, pas 1 mm, largeur 3 mm** (DT11). Régler l'entraxe en déplaçant la platine porte-moteur, puis la bloquer sur le support par deux vis traversant des lumières parallèles à la ligne des centres.
-- **Écrou et crochet.** Loger l'écrou cylindrique de la vis $5\times 2$ (diamètre 10 g6, longueur 14 mm, DT9) dans une douille de chape alésée à 10 H7. Le retenir entre épaulement et anneau d'arrêt et empêcher sa rotation par une languette dans sa rainure de largeur 2 mm. Prolonger la chape par deux joues qui encadrent le crochet, fixé par deux axes retenus dans ses perçages. Décaler la douille le long de la vis pour dégager le pied du crochet. Les flancs du coulisseau guidés avec jeu dans la fente du tube interdisent sa rotation tout en laissant libres les **150 mm de course**.
+- **Moteur.** Sur la partie basse du support avant, rapporter une platine réglable. Positionner le moteur sur cette platine par appui plan de la bride et centrage court du bossage de diamètre 6 mm. Fixer la bride par trois vis M1,6 à 120°, en utilisant un taraudage sur deux sur le cercle de diamètre 10 mm du DT14. Limiter la longueur engagée à 3,5 mm et loger les têtes dans la platine pour dégager la poulie.
+- **Transmission.** Sur l'arbre moteur de 2 mm, placer la poulie de 21 dents à alésage 2 mm. Sur le bout de vis réduit à environ 3 mm d'après le DR3, placer celle de 40 dents à alésage 3 mm. Immobiliser la poulie menée par emmanchement serré H7/p6 sur le diamètre 3 mm. Centrer la poulie motrice sur le diamètre 2 mm et l'immobiliser par une vis de pression radiale prenant sur la partie cylindrique effectivement engagée dans son moyeu. Aligner les dentures, dégager les faces des supports et monter entre les flasques la courroie non croisée de **72 dents, pas 1 mm, largeur 3 mm** (DT11). Régler l'entraxe en déplaçant la platine porte-moteur, puis la bloquer sur le support par deux vis traversant des lumières parallèles à la ligne des centres.
+- **Écrou et crochet.** Loger l'écrou cylindrique de la vis $5\times 2$ (diamètre 10 g6, longueur 14 mm, DT9) dans une douille de chape alésée à 10 H7. Le retenir entre épaulement et anneau d'arrêt et empêcher sa rotation par une languette dans sa rainure de largeur 2 mm. Prolonger la chape par deux joues qui encadrent le crochet. Engager deux axes transversaux dans ses perçages et les retenir axialement dans les joues. Dégager le pied du crochet pour laisser passer la vis et l'écrou. Les flancs du coulisseau guidés avec jeu dans la fente du tube interdisent sa rotation tout en laissant libres les **150 mm de course**.
 
 ```text
-Vue de bout du profilé              Détail du palier avant
-           crochet                  côté filets       côté poulie
-              │
-     ┌──────  │  ──────┐            épaulement ┃ BE ┃ couvercle
-     │ ●      │      ● │                         ○
-     │        ◎        │            anneau     ┃ BI ┃ anneau
-     │ ●             ● │            ───────── arbre ────────────
-     └─────────────────┘
-  ● fixation    ◎ axe de vis        BE et BI sont les bagues
-                                    extérieure et intérieure.
+Coupes locales des paliers, en haut de la vis
+La bague extérieure est notée BE, la bague intérieure BI.
+
+Arrière, de l'extérieur du tube vers les filets
+  fond du support │ jeu axial │ BE coulissante │ jeu axial │
+                                 ○
+                     portée Ø5 ─ BI serrée ──────────── filets
+  L'alésage guide radialement la BE sur toute sa largeur.
+
+Avant, des filets vers la poulie
+     épaulement du support │ BE fixe  │ couvercle vissé
+                               ○
+  anneau d'arrêt sur la vis │ BI serrée│ entretoise │ moyeu
+            filets ────────── portée Ø5 ───────────── bout Ø3
+  L'entretoise et le couvercle portent sur des bagues distinctes.
+
+Fixation des supports, coupe passant par une des quatre alvéoles
+  extérieur → [tête]─[passage avec jeu dans le support]─[filet dans le tube]
+  Sur la vue de bout, les quatre alvéoles se placent aux coins du profilé.
+
+Liaison écrou/crochet, vue suivant l'axe de la vis
+                │ crochet │
+     ┌── tube ─┐│         │┌── tube ─┐  jeu dans la fente
+     │         └┤ joue  joue├┘         │
+     │          ├── axe ──┤          │  deux axes alignés dans la longueur
+     │          │   ◉ ├───┤          │  écrou ◉ et languette dans sa rainure
+     └──────────┴─────────┴──────────┘
+  Dans l'axe de la vis, l'épaulement et l'anneau d'arrêt
+  de la douille encadrent l'écrou.
 ```
 
-**Vues complémentaires.** La coupe C-C passe entre les vis de fixation du profilé. Ajouter une coupe locale par une alvéole pour montrer la prise du filet. En bout de moteur, utiliser un taraudage sur deux. Sur la coupe du chariot, dégager le passage de la vis sous la chape.
+Pour disposer les poulies sur le dessin, viser environ **20,5 mm d'entraxe** avec la courroie de 72 mm. La platine doit pouvoir rapprocher les axes jusqu'à la position de montage, puis les écarter pour tendre la courroie.
+
+**Vues complémentaires.** La coupe C-C passe entre les vis de fixation du profilé. Ajouter une coupe locale par une alvéole pour montrer la prise du filet. Sur la coupe du chariot, dégager le passage de la vis sous la chape.
 
 Le DT9 donne une longueur utile de rainure de 8 mm et une profondeur de 1 mm. La languette doit tenir dans ce volume et laisser l'écrou porter sur ses appuis. Le diamètre des vis de fixation des supports dépend de celui des alvéoles du profilé.
 
@@ -720,13 +751,13 @@ En utilisant la ligne « Freinage lent ou arrêt » du DT16 pour le deuxième in
 ```text
 Entrée    1. Retour     2. Freinage lent     3. Serrage
 ──────    ─────────     ────────────────     ──────────
-PHASE         0           X (1 retenu)            1
+PHASE         0                 1                 1
 ENABLE        1                 0                 1
 MODE          X                 1                 X
 nSLEEP        1                 1                 1
 ```
 
-En phase 2, la ligne de freinage lent autorise X sur PHASE. **Choisir 1** lève l'ambiguïté avec la dernière ligne du DT16. Les bornes du moteur sont alors mises en court-circuit, avec une tension nulle. On peut laisser MODE à 1 pendant les trois intervalles.
+En phase 2, la ligne de freinage lent indique X sur PHASE. **On choisit 1** car la dernière ligne du DT16 associe aussi la valeur 0 au freinage rapide dans cette configuration. Les bornes du moteur sont alors mises en court-circuit, avec une tension nulle. On peut laisser MODE à 1 pendant les trois intervalles.
 
 Pendant la marche, ENABLE autorise l'alimentation et PHASE sélectionne le signe de la tension. Lors du freinage lent, le pont offre un chemin au courant résiduel dans l'induit. Avec nSLEEP à 0, les sorties seraient en haute impédance et le mode demandé ne serait pas obtenu.
 
@@ -773,24 +804,26 @@ La télécommande affiche un niveau de batterie et permet de régler une consign
 
 #### Solution
 
-Le DR4 impose des tests stricts, par seuils décroissants. Les trois losanges à compléter reçoivent, de gauche à droite, **796, 767 et 736**. On reprend les codes de PORTB tels qu'ils sont imprimés sur le TD7.
+Le DR4 impose des tests stricts, par seuils décroissants. Les trois losanges à compléter reçoivent, de gauche à droite, **796, 767 et 735**. Le code entier 736 correspond à 20 % et doit allumer une LED blanche. Ainsi, le test `NCAN > 735` réserve la branche rouge aux codes inférieurs à 736.
+
+Les valeurs de PORTB ci-dessous sont décimales. Elles mettent à 1 jusqu'à quatre bits de poids faible pour les LED blanches, ou le cinquième bit seul pour la LED rouge. Les libellés `$15` et `$16` du sujet donnent donc les masques hexadécimaux `0x0F` et `0x10`.
 
 ```text
 Lire NCAN
 Si NCAN > 828 alors
-    PORTB ← $15
+    PORTB ← 15
 Sinon si NCAN > 796 alors
-    PORTB ← $7
+    PORTB ← 7
 Sinon si NCAN > 767 alors
-    PORTB ← $3
-Sinon si NCAN > 736 alors
-    PORTB ← $1
+    PORTB ← 3
+Sinon si NCAN > 735 alors
+    PORTB ← 1
 Sinon
-    PORTB ← $16
+    PORTB ← 16
 Fin si
 ```
 
-De la charge la plus élevée à la plus faible, le nombre de LED blanches allumées passe de quatre à une, puis seule la LED rouge s'allume. Les égalités, laissées ouvertes dans le tableau, passent dans la branche « non » du test concerné. Avec cette convention, le code 736 déclenche l'alerte.
+Les codes 828, 796 et 767 restent dans la plage immédiatement inférieure, conformément à la convention du premier test prérempli sur le DR4.
 
 Pour vérifier le cheminement, on peut prendre une valeur intérieure à chacune des cinq plages et relever les sorties rencontrées.
 
@@ -800,12 +833,12 @@ Code CAN  Premier seuil dépassé    Affichage
 859                         828   4 blanches
 810                         796   3 blanches
 780                         767   2 blanches
-750                         736    1 blanche
+750                         735    1 blanche
 720                       Aucun  Rouge seule
 ```
 
 > [!METHODE]
-> Tester aussi les valeurs de part et d'autre d'une frontière. Ici, le code 828 passe au deuxième test alors que 829 valide le premier. Si l'on voulait réserver strictement le rouge aux codes inférieurs à 736, le dernier test devrait inclure l'égalité dans la branche blanche.
+> Tester aussi les valeurs autour d'une frontière. Le code 828 passe au deuxième test et 829 valide le premier. Au dernier test, 735 allume la LED rouge et 736 allume une LED blanche.
 
 ## 5.2 — Acquisition de la force de serrage
 
@@ -814,7 +847,7 @@ Code CAN  Premier seuil dépassé    Affichage
 ### Q32
 
 > [!INDICATION]
-> Identifier la décennie qui contient la force demandée. Sur une échelle logarithmique, la première graduation secondaire après 10 correspond au double de 10.
+> Repérer l'intervalle entre deux puissances de dix qui contient la force demandée. Sur cette échelle logarithmique, la première graduation secondaire après 10 correspond au double de 10.
 
 #### Solution
 

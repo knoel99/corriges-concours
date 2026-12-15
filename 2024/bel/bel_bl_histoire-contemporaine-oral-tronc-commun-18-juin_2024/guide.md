@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Le relevé du 18 juin 2024 contient huit paires d’intitulés, avec un sujet d’histoire de France et un sujet d’histoire internationale ou européenne par paire. Chaque intitulé reçoit un plan possible, dans l’ordre du relevé et de gauche à droite. Les repères de 1 à 16 permettent de retrouver les exposés correspondants dans le brut.
+Le relevé du 18 juin 2024 contient huit paires d’intitulés, avec un sujet d’histoire de France et un sujet d’histoire internationale ou européenne par paire. Le candidat choisit un des deux sujets avant les 90 minutes de préparation. Il dispose ensuite de 20 minutes d’exposé et de 10 minutes d’entretien. Chaque intitulé reçoit un plan possible, dans l’ordre du relevé et de gauche à droite. Les repères de 1 à 16 permettent de retrouver les exposés correspondants dans le brut.
 
-En préparation, réserver un premier temps à la définition des termes et des bornes. Mettre ensuite une idée et un exemple précis en regard dans chaque sous-partie. Garder les dernières minutes pour les transitions, l’introduction et la conclusion. La principale difficulté varie selon les sujets. Une période longue appelle des changements bien datés, tandis qu’un intitulé sans bornes explicites demande de justifier le cadrage dès l’introduction.
+Les exposés du brut sont condensés. À l’oral, développer les exemples en équilibrant le temps consacré aux trois parties. En préparation, réserver un premier temps à la définition des termes et des bornes. Mettre ensuite une idée et un exemple précis en regard dans chaque sous-partie. Garder les dernières minutes pour les transitions, l’introduction et la conclusion. La principale difficulté varie selon les sujets. Une période longue appelle des changements bien datés, tandis qu’un intitulé sans bornes explicites demande de justifier le cadrage dès l’introduction.
 
 ## Sujet 1 — Être résistant en France 1940-1945
 
@@ -34,7 +36,7 @@ Cet exposé relève de l’histoire sociale et politique de l’Occupation. Sa d
 
 ##### Solution
 
-Comment une décision de désobéir, d’abord prise dans l’isolement, conduit-elle à des formes collectives d’action qui pèsent sur la Libération et la reconstruction politique de la France ?
+Comment une décision de désobéir, parfois prise dans l’isolement, conduit-elle à des formes collectives d’action qui pèsent sur la Libération et la reconstruction politique de la France ?
 
 La question relie le choix initial, les moyens de durer et l’efficacité de l’engagement. On pourrait aussi centrer l’exposé sur la formation d’un ensemble politique à partir de formes d’action et de milieux hétérogènes, en préservant la place du parcours individuel.
 
@@ -72,7 +74,7 @@ La progression suit les changements d’échelle de l’engagement. Les premiers
 ##### Solution
 
 - **III.1 — Agir dans le cadre d’une guerre qui s’achève.** Les Forces françaises de l’intérieur réunissent des formations armées sous un cadre commun. L’insurrection parisienne et l’attaque allemande contre le Vercors éclairent deux rapports différents entre implantation locale, capacité d’action et proximité des armées alliées.
-- **III.2 — Convertir l’engagement en action publique.** Le programme du CNR de mars 1944 prévoit le rétablissement des libertés et des réformes sociales. Suivre ensuite l’intégration de résistants à l’armée, l’exercice de responsabilités civiles et le retour des déportés rend visible la diversité des suites de l’engagement. La visibilité publique de ces parcours varie avec le rôle exercé et la place qu’il occupe dans les récits de la Libération.
+- **III.2 — Convertir l’engagement en action publique.** Le programme du CNR de mars 1944 prévoit le rétablissement des libertés et des réformes sociales. Suivre ensuite l’intégration de résistants à l’armée, l’exercice de responsabilités civiles et le retour des déportés rend visible la diversité des suites de l’engagement. Le parcours de Marie-Claude Vaillant-Couturier, déportée puis élue à l’Assemblée constituante en octobre 1945, relie expérience de la répression et participation à la refondation politique. La visibilité publique de ces parcours varie avec le rôle exercé et la place qu’il occupe dans les récits de la Libération.
 
 ### Références et exemples
 
@@ -122,7 +124,7 @@ L’intitulé invite à expliquer une fondation institutionnelle et à examiner 
 
 L’expression renvoie aux personnalités auxquelles la mémoire communautaire attribue une impulsion déterminante. Elle conduit à comparer les fonctions de Monnet, qui prépare une solution institutionnelle, de Schuman, qui engage le gouvernement français, d’Adenauer et de De Gasperi, qui inscrivent des États dans le projet, et de Spaak, qui conduit une négociation décisive. Les comparer suppose de préciser ce qu’ils apportent à des moments différents.
 
-L’« Europe » est principalement celle des premières Communautés d’Europe occidentale. L’Organisation européenne de coopération économique et le Conseil de l’Europe éclairent les formes de coopération concurrentes ou parallèles. Les années 1945-1957 forment le cœur du sujet. Le manifeste de Ventotene permet de repérer une autre idée de la fédération, tandis que le Parlement de 1979 montre comment la mémoire civique rapporte les étapes ultérieures aux débuts du projet.
+L’« Europe » est principalement celle des premières Communautés d’Europe occidentale. L’Organisation européenne de coopération économique et le Conseil de l’Europe éclairent les formes de coopération concurrentes ou parallèles. Les années 1945-1957 forment le cœur du sujet. Le manifeste de Ventotene permet de repérer une autre idée de la fédération, tandis que le choix du 9 mai comme Journée de l’Europe en 1985 éclaire la construction d’une mémoire commune.
 
 ### Problématique
 
@@ -169,7 +171,7 @@ Le cheminement part de la rencontre des projets, puis explique la réussite de l
 ##### Solution
 
 - **III.1 — Relancer le projet par le marché commun.** À partir de Messine en 1955, les propositions du Benelux et le comité présidé par Paul-Henri Spaak contribuent à élargir le projet. Les traités de Rome de 1957 instituent la CEE et Euratom. Le passage d’un marché sectoriel à un marché commun tient à une recomposition des priorités et des acteurs.
-- **III.2 — Interroger la place des figures consacrées.** La réconciliation franco-allemande rend intelligible la mise en avant de Schuman et d’Adenauer. Le rôle des parlementaires, des administrations et des militants fédéralistes élargit ce récit. En 1979, la présence de Louise Weiss à l’ouverture du Parlement élu rappelle la durée et la diversité de ces engagements.
+- **III.2 — Interroger la place des figures consacrées.** La réconciliation franco-allemande rend intelligible la mise en avant de Schuman et d’Adenauer. En choisissant en 1985 de célébrer l’Europe le 9 mai, le Conseil européen associe la fondation des Communautés à la déclaration de Schuman. Le rôle des parlementaires, des administrations et des militants fédéralistes élargit ce récit. En 1979, la présence de Louise Weiss à l’ouverture du Parlement élu rappelle la durée et la diversité de ces engagements.
 
 ### Références et exemples
 
@@ -244,7 +246,7 @@ Les trois moments donnent à voir le fonctionnement de la ferme familiale, son a
 ##### Solution
 
 - **I.1 — Faire apparaître la division du travail.** Les femmes contribuent aux travaux des champs, aux soins du bétail, aux tâches domestiques et à l’éducation des enfants. Dans des régions de polyculture et d’élevage de l’Ouest, la vente des produits de la basse-cour ou du lait transformé permet d’étudier à la fois une production et un usage du revenu. Les journées agricoles rémunérées relèvent d’un autre rapport de travail.
-- **I.2 — Mesurer les effets d’un droit selon le statut.** La scolarisation primaire ouvre des voies à la mobilité, dans un contexte où les familles continuent de compter sur le travail des filles. La loi de 1907 donne aux femmes mariées la libre disposition du produit de leur travail personnel. En expliquer les effets suppose de comparer un salaire identifiable au travail d’une conjointe qui se traduit par le revenu global de la ferme.
+- **I.2 — Mesurer les effets d’un droit selon le statut.** La scolarisation primaire ouvre des voies à la mobilité, dans un contexte où les familles continuent de compter sur le travail des filles. La loi de 1907 permet à une femme mariée de disposer du salaire qu’elle gagne dans une profession distincte de celle de son mari. Elle exclut expressément les gains du travail commun des époux. Une femme qui cultive la ferme avec son mari ne peut donc invoquer cette loi pour disposer d’une part des recettes.
 - *Transition.* L’absence des hommes pendant la guerre rend parfois visible la responsabilité que plusieurs femmes exerçaient déjà en partie.
 
 #### Partie II — Assumer des responsabilités nouvelles dans les crises
@@ -272,10 +274,10 @@ Les trois moments donnent à voir le fonctionnement de la ferme familiale, son a
 
 | Repère | Apport à l’argumentation | Place |
 |---|---|---|
-| Loi du 13 juillet 1907 sur le libre salaire de la femme mariée | Permet de comparer les effets d’un même droit selon que l’activité donne lieu à un revenu propre. | I.2 |
+| Loi du 13 juillet 1907 sur le libre salaire de la femme mariée | Distingue le produit du travail personnel des gains du travail commun des époux, exclus du dispositif. | I.2 |
 | Appel de René Viviani aux femmes françaises, août 1914 | Rend visible le rôle économique attendu des paysannes pendant la mobilisation. | II.1 |
 | Ordonnance du 21 avril 1944 | Établit l’élargissement de la citoyenneté politique, visible aux municipales de 1945. | II.2 |
-| Lois d’orientation agricole de 1960 et 1962 | Situe l’intervention de l’État dans les transformations de l’exploitation familiale. | III |
+| Lois d’orientation agricole de 1960 et 1962 | Situent l’intervention de l’État dans les transformations de l’exploitation familiale. | III |
 
 ### Introduction et conclusion rédigées
 
@@ -437,7 +439,7 @@ Les réformes institutionnelles bornent les grandes étapes. La société étudi
 
 ##### Solution
 
-- **I.1 — Situer les institutions et les recrutements.** La loi de 1896 donne le statut d’université à des ensembles de facultés, dans un paysage qui comprend également les grandes écoles. L’obtention du doctorat de médecine par Madeleine Brès en 1875 permet de dater l’accès de femmes à certains cursus et d’apprécier les obstacles que révèle une trajectoire longtemps exceptionnelle.
+- **I.1 — Situer les institutions et les recrutements.** La loi de 1896 donne le statut d’université à des ensembles de facultés, dans un paysage qui comprend également les grandes écoles. Inscrite à la faculté de médecine de Paris en 1868, Madeleine Brès devient en 1875 la première Française à y obtenir le doctorat en médecine. Son parcours permet de distinguer l’admission dans le cursus et l’obtention du diplôme.
 - **I.2 — Identifier les formes d’existence collective.** Les associations générales se dotent d’un cadre national en 1907. La manifestation d’étudiants et de lycéens du 11 novembre 1940 à Paris montre la possibilité d’une mobilisation en temps d’occupation. Le numerus clausus imposé aux étudiants juifs en 1941 rappelle que l’État peut aussi restreindre l’accès au supérieur selon des critères de persécution.
 - *Transition.* Le rétablissement des libertés ouvre un moment où les associations défendent des droits matériels liés aux études.
 
@@ -460,7 +462,7 @@ Les réformes institutionnelles bornent les grandes étapes. La société étudi
 ##### Solution
 
 - **III.1 — Faire évoluer le gouvernement des établissements.** La mobilisation de 1968, partie notamment de Nanterre, change de portée avec les occupations, les manifestations et les grèves de salariés. La loi Faure de novembre donne davantage d’autonomie aux universités et introduit des formes de participation. La réponse institutionnelle éclaire certains griefs étudiants, tandis que la crise sociale a ses dynamiques propres.
-- **III.2 — Défendre l’accès au supérieur en période de diversification.** En 1986, le projet Devaquet cristallise les craintes relatives à la sélection et aux conditions d’inscription. La mobilisation obtient son retrait. La diversité des ressources, du travail salarié pendant les études et des perspectives d’insertion aide à comprendre pourquoi l’ouverture des places n’épuise pas la question de l’égalité.
+- **III.2 — Défendre l’accès au supérieur en période de diversification.** Les effectifs du supérieur passent de 310 000 en 1960 à près de 1,72 million en 1990. Pour comparer les débouchés à durée d’études égale, rapprocher le diplôme universitaire de technologie (DUT), qui prépare aux emplois de technicien supérieur, et le diplôme d’études universitaires générales (DEUG), qui donne accès à la licence. En 1986, le projet Devaquet cristallise les craintes relatives à la sélection et aux conditions d’inscription. La mobilisation obtient son retrait. La diversité des ressources, du travail salarié pendant les études et des perspectives d’insertion aide à comprendre pourquoi l’ouverture des places n’épuise pas la question de l’égalité.
 
 ### Références et exemples
 
@@ -499,7 +501,7 @@ La massification se lit dans la croissance des effectifs ou du taux d’accès. 
 
 ### Présentation du sujet
 
-Le sujet couvre le siècle dans son ensemble. Les changements de régime structurent la chronologie, tandis que la transformation des quartiers, des mobilités et du travail donne au récit son échelle urbaine. Préparer un exemple situé dans la ville pour chacun des grands tournants.
+Le programme d’histoire du monde va de 1918 au début des années 1990. Pour situer Berlin à l’échelle du siècle, partir brièvement de la capitale impériale et suivre jusqu’en 1999 les effets du vote de 1991 sur le transfert des institutions fédérales. Les changements de régime structurent la chronologie, tandis que la transformation des quartiers, des mobilités et du travail donne au récit son échelle urbaine. Préparer un exemple situé dans la ville pour chacun des grands tournants.
 
 ### Analyse du sujet
 
@@ -549,7 +551,7 @@ Le plan distingue les formes prises par la fonction de capitale avant 1945, les 
 - **II.2 — Saisir les effets de la séparation et ses contestations.** La révolte de juin 1953 part notamment de revendications d’ouvriers du bâtiment à l’Est. À partir d’août 1961, le Mur modifie les choix de résidence, les trajets de travail et les liens familiaux. L’accord quadripartite de 1971 améliore certains accès sans abolir la séparation urbaine.
 - *Transition.* La capacité des Allemands de l’Est à partir ou à manifester déstabilise finalement le cadre qui maintient cette séparation.
 
-#### Partie III — Réunir la ville et y réinstaller les institutions fédérales
+#### Partie III — Réunir la ville et y installer les institutions fédérales
 
 > [!INDICATION]
 > Distinguer les effets d’une ouverture de passages, d’une décision internationale et d’un vote du Parlement allemand.
@@ -564,7 +566,7 @@ Le plan distingue les formes prises par la fonction de capitale avant 1945, les 
 | Repère | Apport à l’argumentation | Place |
 |---|---|---|
 | Grand Berlin, 1920 | Situe l’adaptation des limites administratives à l’agglomération. | I.1 |
-| Blocus et pont aérien, 1948-1949 | Explique les effets du statut de Berlin sur son ravitaillement. | II.1 |
+| Blocus et pont aérien, 1948-1949 | Expliquent les effets du statut de Berlin sur son ravitaillement. | II.1 |
 | Édification du Mur à partir du 13 août 1961 | Mesure l’effet de la frontière sur les mobilités locales. | II.2 |
 | Traité Deux plus Quatre, 12 septembre 1990 | Inscrit l’unité allemande dans un règlement international. | III.1 |
 | Bundestag au Reichstag, 1999 | Distingue capitale juridique et transfert effectif des institutions. | III.2 |
@@ -597,7 +599,7 @@ Un secteur d’occupation est administré par une puissance alliée dans le cadr
 
 ### Présentation du sujet
 
-Un siècle sépare l’identification statistique du chômage et le développement des politiques d’insertion. Pour tenir la période, faire dialoguer à chaque étape une situation concrète de privation de travail, une manière de la compter et un instrument d’intervention publique ou syndicale.
+Près d’un siècle sépare l’identification statistique du chômage et le développement des politiques d’insertion. Pour tenir la période, faire dialoguer à chaque étape une situation concrète de privation de travail, une manière de la compter et un instrument d’intervention publique ou syndicale.
 
 ### Analyse du sujet
 
@@ -644,7 +646,7 @@ L’ordre chronologique relie l’émergence de la catégorie, la mise en place 
 ##### Solution
 
 - **II.1 — Mettre en place une assurance en période de croissance.** La convention de 1958 institue le régime interprofessionnel et les organismes qui le font fonctionner. La protection est liée au parcours salarié. L’existence de reconversions locales pendant les années de croissance permet de comprendre l’utilité d’une assurance même lorsque l’emploi progresse nationalement.
-- **II.2 — Organiser le placement et l’observation.** La création de l’ANPE en 1967 donne au placement un cadre public national. Comparer la fonction de l’Agence à celle des organismes d’assurance permet d’expliquer pourquoi l’inscription et le versement d’une allocation concernent des populations différentes. Les enquêtes ajoutent une mesure qui dépend de critères statistiques.
+- **II.2 — Organiser le placement et l’observation.** L’ordonnance de 1945 pose le principe du monopole public du placement. La création de l’ANPE en 1967 réorganise ce service. Comparer la fonction de l’Agence à celle des organismes d’assurance permet d’expliquer pourquoi l’inscription et le versement d’une allocation concernent des populations différentes. Les enquêtes ajoutent une mesure qui dépend de critères statistiques.
 - *Transition.* Le ralentissement et les restructurations à partir des années 1970 multiplient les parcours que ces instruments traitent difficilement.
 
 #### Partie III — Répondre à la durée du chômage et à la précarité
@@ -654,8 +656,8 @@ L’ordre chronologique relie l’émergence de la catégorie, la mise en place 
 
 ##### Solution
 
-- **III.1 — Expliquer les différences de parcours.** Les suppressions d’emplois dans la sidérurgie lorraine montrent que la perte d’un poste peut rendre difficile le retour à l’emploi dans le même bassin. L’entrée retardée sur le marché du travail des jeunes et la succession de contrats courts appellent une autre explication, liée notamment à l’accès à l’expérience professionnelle.
-- **III.2 — Relier les instruments aux besoins qu’ils couvrent.** Les travaux d’utilité collective créés en 1984 ciblent l’insertion de jeunes. Le RMI de 1988 introduit une garantie de ressources sous conditions pour des personnes qui peuvent être peu couvertes par l’assurance. Le choix de ces exemples fait apparaître l’élargissement des politiques du revenu d’assurance vers l’insertion et l’assistance.
+- **III.1 — Expliquer les différences de parcours.** Mesuré selon les critères du Bureau international du travail, le taux de chômage en France passe de 3,6 % en 1975 à 9,1 % en 1985. Les suppressions d’emplois dans la sidérurgie lorraine montrent que la perte d’un poste peut rendre difficile le retour à l’emploi dans le même bassin. L’entrée retardée sur le marché du travail des jeunes et la succession de contrats courts appellent une autre explication, liée notamment à l’accès à l’expérience professionnelle.
+- **III.2 — Relier les instruments aux besoins qu’ils couvrent.** La réforme de 1984 distingue deux régimes. Les cotisations des employeurs et des salariés financent l’assurance chômage et l’État finance le régime de solidarité. Les travaux d’utilité collective créés la même année ciblent l’insertion de jeunes. Le RMI de 1988 introduit une garantie de ressources sous conditions pour des personnes qui peuvent être peu couvertes par l’assurance. Le choix de ces exemples fait apparaître l’élargissement des politiques du revenu d’assurance vers l’insertion et l’assistance.
 
 ### Références et exemples
 
@@ -752,7 +754,7 @@ Le plan va de la rencontre des initiatives à leurs productions collectives, pui
 ##### Solution
 
 - **III.1 — Rendre compte des choix stratégiques.** Le traité indo-soviétique de 1971 s’insère dans la crise qui conduit à l’indépendance du Bangladesh. Le désaccord entre Cuba et la Yougoslavie à La Havane en 1979 rend publique une discussion sur les rapports à l’URSS. L’existence de positions différentes peut aider à préserver la diversité des membres, tout en limitant les prises de position communes.
-- **III.2 — Apprécier les effets des interdépendances.** La guerre Iran-Irak oppose deux membres et met à l’épreuve leur capacité de médiation. La crise de la dette amoindrit la marge d’initiative de plusieurs gouvernements. La fin de la guerre froide oblige à chercher des bases de coopération dans un environnement où les alliances de blocs perdent leur ancienne fonction.
+- **III.2 — Apprécier les effets des interdépendances.** La guerre Iran-Irak oppose deux membres et met à l’épreuve la capacité de médiation du mouvement. La crise de la dette amoindrit la marge d’initiative de plusieurs gouvernements. La fin de la guerre froide oblige à chercher des bases de coopération dans un environnement où les alliances de blocs perdent leur ancienne fonction.
 
 ### Références et exemples
 
@@ -849,7 +851,7 @@ Chaque période articule le risque de mourir et les moyens d’agir sur ses cond
 ##### Solution
 
 - **III.1 — Transformer les calendriers familiaux.** La loi Neuwirth de 1967 et la loi Veil de 1975 rendent possibles des décisions nouvelles concernant la contraception et l’IVG. La poursuite des études des femmes, leur activité salariée et l’évolution des projets familiaux aident à expliquer la baisse des naissances après le baby-boom. L’application concrète des lois s’observe sur la durée.
-- **III.2 — Étudier ensemble vieillissement, maladie et action collective.** L’allongement de la durée de vie augmente les besoins de soins liés au grand âge. Les écarts de mortalité entre milieux sociaux invitent à revenir sur les risques professionnels et les conditions matérielles. La création d’AIDES en 1984 montre la capacité de réponse associative devant un risque sanitaire et une stigmatisation nouveaux.
+- **III.2 — Étudier ensemble vieillissement, maladie et action collective.** L’allongement de la durée de vie augmente les besoins de soins liés au grand âge. Les écarts de mortalité entre milieux sociaux invitent à revenir sur les risques professionnels et les conditions matérielles. En France métropolitaine, en 1976-1984, l’espérance de vie à 35 ans des hommes cadres dépasse de six ans celle des ouvriers (41,7 ans contre 35,7 ans). La création d’AIDES en 1984 montre la capacité de réponse associative devant un risque sanitaire et une stigmatisation nouveaux.
 
 ### Références et exemples
 
@@ -924,7 +926,7 @@ La progression suit d’abord la formation des relations de dissuasion, puis les
 ##### Solution
 
 - **I.1 — Passer du monopole à la vulnérabilité réciproque.** Les bombardements d’Hiroshima et de Nagasaki en août 1945 ont lieu à la fin de la guerre du Pacifique. L’essai soviétique de 1949 puis le développement de capacités de riposte modifient les attentes. Expliquer la dissuasion demande de relier la décision d’agir au dommage anticipé par le gouvernement.
-- **I.2 — Interroger la crédibilité des garanties.** Les essais du Royaume-Uni en 1952, de la France en 1960 et de la Chine en 1964 élargissent le cercle des puissances nucléaires. La décision française de 1966 sur le commandement intégré de l’OTAN illustre une recherche d’autonomie dans une alliance maintenue. Pour d’autres États de l’Alliance, la protection dépend de la crédibilité de l’engagement américain.
+- **I.2 — Interroger la crédibilité des garanties.** Les essais du Royaume-Uni en 1952, de la France en 1960 et de la Chine en 1964 élargissent le cercle des puissances nucléaires. La Chine s’affirme alors en pleine rupture avec l’URSS. La décision française de 1966 sur le commandement intégré de l’OTAN illustre une recherche d’autonomie dans une alliance maintenue. Pour d’autres États de l’Alliance, la protection dépend de la crédibilité de l’engagement américain.
 - *Transition.* Cuba montre que les risques subsistent lorsqu’une crise locale engage simultanément des garanties et des menaces de portée mondiale.
 
 #### Partie II — Tirer des crises des règles de maîtrise des armements
@@ -935,7 +937,7 @@ La progression suit d’abord la formation des relations de dissuasion, puis les
 ##### Solution
 
 - **II.1 — Réduire les risques immédiats de malentendu.** À Cuba en 1962, les concessions publiques et l’engagement privé sur les Jupiter en Turquie permettent le retrait des missiles soviétiques. Le lien direct entre Moscou et Washington, établi en 1963, facilite les échanges en cas de crise. La même année, l’interdiction partielle des essais fait apparaître un domaine d’accord sur les conséquences des politiques nucléaires.
-- **II.2 — Organiser des obligations distinctes.** Le TNP de 1968 vise la non-prolifération, prévoit une coopération pour les usages pacifiques et comporte un engagement à négocier le désarmement. L’Inde, extérieure au traité, procède à un essai en 1974. En 1972, SALT I et le traité ABM organisent des limitations entre les deux grandes puissances, qui ont un objet distinct de la diffusion de l’arme à de nouveaux États.
+- **II.2 — Organiser des obligations distinctes.** Le TNP de 1968 vise la non-prolifération, prévoit une coopération pour les usages pacifiques et comporte un engagement à négocier le désarmement. L’Inde, extérieure au traité, procède à un essai en 1974. En 1972, les négociations SALT I aboutissent à deux textes, l’accord intérimaire et le traité ABM. Ils limitent certains armements des deux grandes puissances.
 - *Transition.* Les limites négociées ne ferment pas le débat sur les armes qui restent en dehors de leur champ et sur l’exposition particulière de l’Europe.
 
 #### Partie III — Négocier sous la pression de nouvelles tensions
@@ -954,7 +956,7 @@ La progression suit d’abord la formation des relations de dissuasion, puis les
 |---|---|---|
 | Crise de Cuba, octobre 1962 | Identifie les risques d’escalade et les conditions d’une sortie négociée. | II.1 |
 | Traité sur la non-prolifération des armes nucléaires, 1968 | Permet de préciser les obligations et le champ des États parties. | II.2 |
-| Accord intérimaire SALT I et traité ABM, 1972 | Distinguent limitation d’armements offensifs et encadrement de défenses antimissiles. | II.2 |
+| Accords SALT I de 1972 (accord intérimaire et traité ABM) | Distinguent limitation d’armements offensifs et encadrement de défenses antimissiles. | II.2 |
 | Traité sur les forces nucléaires à portée intermédiaire, 8 décembre 1987 | Donne un exemple de démantèlement négocié et vérifié. | III.2 |
 
 ### Introduction et conclusion rédigées
@@ -996,7 +998,7 @@ L’intitulé couvre un espace politique pluriel. Repérer des organisations et 
 
 « Extrême gauche » est une appellation relative à un champ politique qu’elle contribue à contester. Pour le sujet, on retient des courants qui recherchent une rupture révolutionnaire avec le capitalisme et agissent en dehors des cadres dominants de la gauche. Trotskistes, maoïstes, libertaires et autres groupes ont des références, des stratégies et des formes d’organisation différentes. Leur critique du PCF varie selon les moments et relève aussi de désaccords sur le syndicalisme et la démocratie dans le mouvement ouvrier.
 
-La France est le lieu d’observation des organisations, de leurs recrutements et de leurs causes. Les guerres d’Algérie et du Vietnam, la révolution cubaine et la chute de l’URSS comptent par leurs effets sur la vie militante. La borne finale impose d’examiner les recompositions sociales et électorales de la décennie 1990.
+La France est le lieu d’observation des organisations, de leurs recrutements et de leurs causes. Les guerres d’Algérie et du Vietnam, la révolution cubaine et la chute de l’URSS comptent par leurs effets sur la vie militante. Le programme s’arrête au début des années 1990. Les exemples de la seconde moitié de la décennie peuvent servir d’ouverture.
 
 ### Problématique
 
@@ -1020,7 +1022,7 @@ La chronologie est construite autour des changements d’arène militante. La so
 
 ##### Solution
 
-- **I.1 — Formuler des critiques minoritaires.** Le prestige de la Résistance, la participation gouvernementale jusqu’en 1947 et les liens avec la CGT donnent au PCF une position forte. Les organisations trotskistes défendent une autre lecture de la révolution et de l’URSS. La revue *Socialisme ou Barbarie*, qui paraît à partir de 1949, fait de la critique de la bureaucratie et de l’autonomie ouvrière des enjeux distincts.
+- **I.1 — Formuler des critiques minoritaires.** Le prestige de la Résistance, la participation gouvernementale jusqu’en 1947 et les liens avec la CGT donnent au PCF une position forte. Les organisations trotskistes défendent une autre lecture de la révolution et de l’URSS. La revue *Socialisme ou Barbarie*, qui paraît à partir de 1949, associe la critique de la bureaucratie soviétique à la défense de l’autonomie ouvrière.
 - **I.2 — Situer les effets des crises internationales et coloniales.** Le rapport de Khrouchtchev et la répression soviétique en Hongrie en 1956 ébranlent des fidélités. La guerre d’Algérie fait se rencontrer des militants et des intellectuels aux affiliations différentes. Le Manifeste des 121 en 1960 permet de situer un engagement autour de l’insoumission, distinct d’une adhésion à une organisation précise.
 - *Transition.* Le recrutement étudiant et les causes internationales élargissent ensuite les lieux où les critiques révolutionnaires sont entendues.
 
@@ -1043,7 +1045,7 @@ La chronologie est construite autour des changements d’arène militante. La so
 ##### Solution
 
 - **III.1 — Réagir à la transformation de la gauche et du travail.** L’élection de François Mitterrand en 1981 et la désindustrialisation changent la concurrence politique et les milieux d’implantation. La clandestinité violente d’Action directe est un itinéraire minoritaire. Elle peut être située brièvement dans une période où beaucoup de militants privilégient encore l’activité légale, syndicale ou associative.
-- **III.2 — Réinvestir des mobilisations et les élections.** La disparition de l’URSS reconfigure les débats sur le communisme. Les grèves de 1995 et les mobilisations de sans-papiers de 1996 rendent visibles des engagements de terrain qui associent plusieurs traditions. Les élus de la liste LO-LCR aux européennes de 1999 donnent un indicateur distinct de la persistance de certaines organisations.
+- **III.2 — Réinvestir des mobilisations et les élections.** En 1988, Lutte ouvrière présente Arlette Laguiller à la présidentielle et la LCR soutient Pierre Juquin, dissident communiste. La disparition de l’URSS en 1991 reconfigure les débats sur le communisme. En prolongement, les grèves de 1995 et les mobilisations de sans-papiers de 1996 rendent visibles des engagements de terrain qui associent plusieurs traditions. Les élus de la liste LO-LCR aux européennes de 1999 donnent un indicateur distinct de la persistance de certaines organisations.
 
 ### Références et exemples
 
@@ -1052,7 +1054,7 @@ La chronologie est construite autour des changements d’arène militante. La so
 | *Socialisme ou Barbarie*, premier numéro en 1949 | Donne une forme identifiable à une critique de la bureaucratie soviétique. | I.1 |
 | Manifeste des 121, septembre 1960 | Montre la convergence de plusieurs milieux autour de la guerre d’Algérie. | I.2 |
 | Candidature d’Arlette Laguiller, présidentielle de 1974 | Donne un exemple d’usage de la tribune électorale par une organisation révolutionnaire. | II.2 |
-| Liste commune LO-LCR, européennes de 1999 | Permet d’évaluer une forme de continuité organisationnelle après 1989. | III.2 |
+| Liste commune LO-LCR, européennes de 1999 | Permet d’évaluer une forme de continuité organisationnelle après 1989. | Prolongement de III.2 |
 
 ### Introduction et conclusion rédigées
 
@@ -1139,8 +1141,8 @@ Les premiers conflits testent les principes de 1945. L’adhésion de nouveaux �
 
 ##### Solution
 
-- **III.1 — Accompagner des règlements négociés.** Les observateurs déployés en 1988 après le cessez-le-feu Iran-Irak assurent un suivi de l’accord. En Namibie, l’organisation supervise des étapes de la transition et du processus électoral jusqu’à l’indépendance en 1990. La comparaison permet de définir les conditions d’un engagement qui va de l’observation au soutien au processus politique.
-- **III.2 — Autoriser une action menée par des États.** En 1990, les résolutions sur le Koweït passent de la condamnation aux sanctions puis à l’autorisation conditionnelle d’employer la force. Le Conseil donne un cadre à cette action, exécutée par les États qui apportent des moyens militaires. La chronologie jusqu’à la résolution 678 suffit à montrer ce que permet le nouvel accord entre puissances.
+- **III.1 — Accompagner des règlements négociés.** Les équipes d’avant-garde de la mission d’observation de l’ONU arrivent en Iran et en Irak le 10 août 1988. Les observateurs surveillent le respect du cessez-le-feu dès son entrée en vigueur le 20 août. En Namibie, l’organisation supervise des étapes de la transition et du processus électoral jusqu’à l’indépendance en 1990. La comparaison permet de définir les conditions d’un engagement qui va de l’observation au soutien au processus politique.
+- **III.2 — Autoriser une action menée par des États.** En 1990, les résolutions sur le Koweït passent de la condamnation aux sanctions puis à l’autorisation conditionnelle d’employer la force. Le Conseil donne un cadre à cette action, exécutée par les États qui apportent des moyens militaires. La Chine s’abstient lors du vote de la résolution 678. Un veto de sa part aurait empêché l’adoption du texte.
 
 ### Références et exemples
 
@@ -1165,7 +1167,7 @@ En 1956, la crise de Suez donne lieu à l’envoi d’une force des Nations unie
 
 **Conclusion**
 
-Entre 1945 et 1990, l’ONU devient une enceinte où se négocient les règles de la coexistence et un cadre d’action pour des missions concrètes. Son efficacité varie avec le consentement des États, les pouvoirs de ses organes et les moyens de mise en œuvre disponibles. L’élargissement de ses missions atteste sa capacité d’adaptation, tandis que la nécessité d’un accord entre grandes puissances continue de déterminer ses possibilités en matière de sécurité.
+Entre 1945 et 1990, l’ONU devient une enceinte où se négocient les règles de la coexistence et un cadre d’action pour des missions concrètes. Son efficacité varie avec le consentement des États, les pouvoirs de ses organes et les moyens de mise en œuvre disponibles. L’élargissement de ses missions atteste sa capacité d’adaptation, tandis que les décisions de fond du Conseil de sécurité exigent une majorité suffisante et l’absence de veto d’un membre permanent.
 
 ### Pièges à éviter
 
@@ -1238,7 +1240,7 @@ Partir du rapport à la République permet de situer la loi de 1905 et les diff�
 ##### Solution
 
 - **III.1 — Transformer les relations entre Églises et l’accès aux responsabilités.** La fondation du Conseil œcuménique des Églises en 1948 donne un lieu de coopération interconfessionnelle. Vatican II rend le dialogue avec les catholiques plus ouvert dans les années 1960. À l’intérieur de l’Église réformée de France, l’accès accru des femmes au pastorat modifie la répartition des responsabilités.
-- **III.2 — Décrire des trajectoires de pratique différentes.** La transmission familiale et la fréquentation régulière s’affaiblissent dans une partie des Églises historiques. Les communautés évangéliques et pentecôtistes connaissent des implantations nouvelles. Le mouvement pentecôtiste qui se développe parmi des populations tsiganes à partir des années 1950 permet de situer cette recomposition dans un milieu précis et de faire place aux conversions.
+- **III.2 — Décrire des trajectoires de pratique différentes.** La transmission familiale et la fréquentation régulière s’affaiblissent dans une partie des Églises historiques. Les communautés évangéliques et pentecôtistes connaissent des implantations nouvelles. Le mouvement pentecôtiste qui se développe parmi des populations tsiganes à partir des années 1950 permet de situer cette recomposition dans un milieu précis et de faire place aux conversions. L’adhésion de la Mission évangélique des Tziganes de France à la Fédération protestante de France en 1975, puis sa participation à l’aumônerie des prisons dès 1983, montrent comment ce mouvement s’insère dans les institutions communes.
 
 ### Références et exemples
 
@@ -1262,7 +1264,7 @@ En 1905, année de la loi de séparation des Églises et de l’État, la Fédé
 
 **Conclusion**
 
-De 1870 à 1990, les protestantismes français réorganisent leur présence publique et diversifient leurs modes de transmission. La consolidation d’institutions communes, la coopération avec d’autres confessions et l’essor de nouvelles communautés se produisent à des rythmes différents. La sécularisation prend dès lors des effets variables suivant les territoires, les générations et les traditions religieuses.
+De 1870 à 1990, les protestantismes français réorganisent leur présence publique et diversifient leurs modes de transmission. La consolidation d’institutions communes, la coopération avec d’autres confessions et l’essor de nouvelles communautés se produisent à des rythmes différents. La sécularisation produit dès lors des effets variables suivant les territoires, les générations et les traditions religieuses.
 
 ### Pièges à éviter
 
@@ -1288,7 +1290,7 @@ Pour traiter un espace aussi vaste, comparer les déclenchements, les conditions
 
 Une guerre de décolonisation vise à mettre fin à une domination impériale en obtenant la souveraineté. La définition prend en compte les forces des métropoles, les organisations indépendantistes et leurs appuis, ainsi que les populations civiles exposées à la contrainte. La question des résultats se pose à plusieurs niveaux. Un mouvement peut tenir malgré un rapport militaire défavorable, obtenir des soutiens extérieurs ou devenir un interlocuteur politique.
 
-L’expression « dans le monde » demande de comparer les situations asiatiques et africaines et les rôles des puissances extérieures. La partition de l’Inde en 1947 relève d’un transfert négocié accompagné de violences massives. Elle peut servir de point de comparaison pour comprendre les formes prises par la sortie d’empire. Les bornes permettent de traiter l’après-guerre en Asie et les indépendances des colonies portugaises en Afrique en 1974-1975.
+L’expression « dans le monde » demande de comparer les situations asiatiques et africaines et les rôles des puissances extérieures. La partition de l’Inde en 1947 relève d’un transfert négocié accompagné de violences massives. Elle peut servir de point de comparaison pour comprendre les formes prises par la sortie d’empire. Les bornes permettent de traiter l’après-guerre en Asie et le retrait portugais d’Afrique en 1974-1975.
 
 ### Problématique
 
@@ -1312,7 +1314,7 @@ L’ordre choisi suit les premières ruptures en Asie, la diversité des dénoue
 
 ##### Solution
 
-- **I.1 — Relier l’insurrection et la pression diplomatique.** La proclamation indonésienne d’août 1945 précède les tentatives néerlandaises de rétablir le contrôle impérial. Après les offensives de 1947 et 1948, la capacité des républicains à maintenir leur représentation et les pressions extérieures rendent possible le transfert de souveraineté de décembre 1949. La Nouvelle-Guinée occidentale demeure alors sous contrôle néerlandais.
+- **I.1 — Relier l’insurrection et la pression diplomatique.** La proclamation indonésienne d’août 1945 précède les tentatives néerlandaises de rétablir le contrôle impérial. Après les offensives de 1947 et 1948, la capacité des républicains à maintenir leur représentation et les pressions extérieures permettent aux républicains de négocier à La Haye le transfert de souveraineté réalisé en décembre 1949. La Nouvelle-Guinée occidentale demeure alors sous contrôle néerlandais.
 - **I.2 — Inscrire l’Indochine dans deux rapports de force.** Le conflit commencé à la fin de 1946 oppose un pouvoir colonial qui cherche des relais locaux au Việt Minh. En 1949-1950, la victoire des communistes en Chine et l’aide américaine à la France modifient l’échelle du conflit. Diên Biên Phu et Genève en 1954 montrent comment une défaite accélère une négociation et laisse ouverte la question politique vietnamienne.
 - *Transition.* Dans les conflits africains, la forme du gouvernement colonial et la place des populations européennes donnent des trajectoires différentes.
 
@@ -1334,8 +1336,8 @@ L’ordre choisi suit les premières ruptures en Asie, la diversité des dénoue
 
 ##### Solution
 
-- **III.1 — Relier les fronts africains à la crise du régime portugais.** L’ouverture des guerres en Angola, en Guinée portugaise et au Mozambique à partir de 1961 étend les coûts de la domination. Le renversement du régime à Lisbonne en avril 1974 ouvre les négociations d’indépendance et accélère le retrait. Les calendriers varient selon les situations locales.
-- **III.2 — Qualifier les conflits qui changent d’objet.** Au Vietnam, le conflit transformé après le départ français se poursuit jusqu’à la prise de Saïgon en 1975, deux ans après les accords sur le retrait américain. En Angola, la rivalité entre mouvements vise le gouvernement de l’État indépendant et attire des interventions extérieures dès 1975. Ces deux dénouements montrent comment se redéfinit l’enjeu des combats après la tutelle impériale.
+- **III.1 — Relier les fronts africains à la crise du régime portugais.** L’ouverture des guerres en Angola, en Guinée portugaise et au Mozambique à partir de 1961 étend les coûts de la domination. Le renversement du régime à Lisbonne en avril 1974 ouvre les négociations d’indépendance et accélère le retrait. La Guinée-Bissau proclame son indépendance en 1973 et obtient sa reconnaissance par Lisbonne en 1974. Le Mozambique et l’Angola accèdent à l’indépendance en 1975.
+- **III.2 — Qualifier les conflits qui changent d’objet.** Au Vietnam, le conflit transformé après le départ français se poursuit jusqu’à la prise de Saïgon en 1975, deux ans après les accords sur le retrait américain. En Angola, les mouvements indépendantistes s’affrontent pour le pouvoir avant même l’indépendance du 11 novembre 1975. La guerre civile, déjà internationalisée, se poursuit après cette date. L’année 1975 marque donc la fin de la guerre au Vietnam et celle de la domination portugaise en Angola.
 
 ### Références et exemples
 
@@ -1343,7 +1345,7 @@ L’ordre choisi suit les premières ruptures en Asie, la diversité des dénoue
 |---|---|---|
 | Transfert de souveraineté néerlandais, décembre 1949 | Mesure l’effet conjoint de la résistance et des pressions internationales. | I.1 |
 | Accords de Genève, juillet 1954 | Permettent de qualifier la ligne provisoire de regroupement au Vietnam. | I.2 |
-| État d’urgence au Kenya, 1952, et indépendance, 1963 | Distinguent la fin d’une insurrection et la fin du gouvernement colonial. | II.1 |
+| État d’urgence au Kenya, 1952-1960, et indépendance, 1963 | L’insurrection est en grande partie vaincue dès 1956. La levée de l’état d’urgence et l’indépendance interviennent plus tard. | II.1 |
 | Accords d’Évian, mars 1962 | Situent la négociation avant l’indépendance de l’Algérie. | II.2 |
 | Révolution des Œillets, 25 avril 1974 | Donne un exemple où la guerre coloniale pèse sur la rupture politique en métropole. | III.1 |
 
@@ -1410,7 +1412,7 @@ Suivre les conditions de reconnaissance des organisations, puis leur accès dura
 
 ##### Solution
 
-- **I.1 — Transformer la légalité en force d’organisation.** La loi de 1884 donne un cadre aux syndicats professionnels. Les Bourses du travail, qui proposent notamment placement et formation, relient des activités utiles au quotidien à une organisation collective. La CGT créée en 1895 associe progressivement des niveaux professionnels et territoriaux.
+- **I.1 — Transformer la légalité en force d’organisation.** La loi de 1884 donne un cadre aux syndicats professionnels de salariés et d’employeurs. Les Bourses du travail, qui proposent notamment placement et formation, relient des activités utiles au quotidien à une organisation collective. La CGT créée en 1895 associe progressivement des niveaux professionnels et territoriaux.
 - **I.2 — Comparer les orientations et les divisions.** La charte d’Amiens de 1906 associe indépendance politique et transformation sociale. La fondation de la CFTC en 1919 manifeste une autre tradition de pensée et d’action. La scission CGT-CGTU en 1921-1922 permet de montrer comment les rapports au communisme et à la révolution divisent des organisations du monde du travail.
 - *Transition.* La division ou le rapprochement des syndicats modifient la capacité de leurs représentants à négocier lors d’une grève d’ampleur nationale.
 
@@ -1421,8 +1423,8 @@ Suivre les conditions de reconnaissance des organisations, puis leur accès dura
 
 ##### Solution
 
-- **II.1 — Suivre les effets d’un rapport de force.** En 1936, la réunification de la CGT et la vague de grèves donnent aux accords Matignon une portée nationale. Ces accords réglementent des questions salariales et de représentation. Des lois distinctes donnent aux salariés les congés payés et la semaine de quarante heures. Le passage par Vichy et l’action clandestine donne la mesure de ce qu’implique la suppression du pluralisme syndical.
-- **II.2 — Instituer des droits dans un paysage pluraliste.** À la Libération, les comités d’entreprise et le préambule constitutionnel de 1946 donnent de nouveaux appuis à la représentation. La création de la CGT-FO en 1948 et celle de la CFDT par la majorité de la CFTC en 1964 montrent que la reconnaissance des syndicats s’accompagne de divisions qui ont des causes distinctes.
+- **II.1 — Suivre les effets d’un rapport de force.** En 1936, la réunification de la CGT et la vague de grèves donnent aux accords Matignon une portée nationale. Ces accords réglementent des questions salariales et de représentation. Des lois distinctes donnent aux salariés les congés payés et la semaine de quarante heures. La dissolution des confédérations sous Vichy et l’action clandestine des syndicalistes donnent la mesure de ce qu’implique la suppression du pluralisme syndical.
+- **II.2 — Instituer des droits dans un paysage pluraliste.** À la Libération, les comités d’entreprise et le préambule constitutionnel de 1946 donnent de nouveaux appuis à la représentation. Dans l’agriculture, la Fédération nationale des syndicats d’exploitants agricoles (FNSEA), née en 1946, défend les intérêts des exploitants auprès des pouvoirs publics, notamment sur les prix. La comparaison avec les confédérations de salariés fait apparaître la diversité des groupes représentés et des interlocuteurs. La création de la CGT-FO en 1948 et celle de la CFDT par la majorité de la CFTC en 1964 montrent que la reconnaissance des syndicats s’accompagne de divisions qui ont des causes distinctes.
 - *Transition.* La présence reconnue des syndicats leur donne de nouvelles ressources lorsqu’ils cherchent à intervenir dans l’entreprise.
 
 #### Partie III — Exercer des droits dans des collectifs en transformation
@@ -1433,7 +1435,7 @@ Suivre les conditions de reconnaissance des organisations, puis leur accès dura
 ##### Solution
 
 - **III.1 — Installer la négociation au plus près des lieux de travail.** En 1968, les discussions de Grenelle interviennent pendant une grève très étendue. La reconnaissance de la section syndicale dans l’entreprise en décembre donne aux organisations un moyen institutionnel d’y agir. Les lois Auroux de 1982 renforcent les droits d’expression et la négociation au niveau de l’entreprise.
-- **III.2 — Expliquer les atteintes à l’implantation.** Les restructurations réduisent certains bastions ouvriers, tandis que la précarité et la diversification des statuts rendent difficiles des adhésions durables. Les coordinations pendant la grève des cheminots de 1986 donnent un cas où les salariés construisent leur propre mandat collectif et négocient leur rapport aux syndicats.
+- **III.2 — Expliquer les atteintes à l’implantation.** Les restructurations réduisent certains bastions ouvriers, tandis que la précarité et la diversification des statuts rendent difficiles des adhésions durables. Dans la métallurgie, les effectifs de la fédération CGT, estimés à 345 000 syndiqués en 1972 et à 180 000 en 1983, permettent de mesurer ce recul. Les coordinations pendant la grève des cheminots de 1986 donnent un cas où les salariés construisent leur propre mandat collectif et négocient leur rapport aux syndicats.
 
 ### Références et exemples
 
@@ -1454,7 +1456,7 @@ Suivre les conditions de reconnaissance des organisations, puis leur accès dura
 
 **Introduction**
 
-En juin 1936, les négociations de Matignon réunissent le patronat et la CGT sous l’arbitrage du gouvernement pendant une vague de grèves. Cette scène montre le double ressort du syndicalisme, l’organisation collective des travailleurs et la capacité à négocier en leur nom. Un syndicat défend des intérêts professionnels. Le syndicalisme désigne les pratiques de mobilisation, les formes d’organisation et les projets qui accompagnent cette défense. Du cadre ouvert par la loi des années 1880 à la crise des années 1980, on étudiera la formation des organisations, leur reconnaissance comme partenaires et l’épreuve des transformations du salariat.
+En juin 1936, les négociations de Matignon réunissent la Confédération générale de la production française, qui représente le patronat, et la CGT sous l’arbitrage du gouvernement pendant une vague de grèves. Cette scène montre le double ressort du syndicalisme, l’organisation collective des travailleurs et la capacité à négocier en leur nom. Un syndicat défend des intérêts professionnels. Le syndicalisme désigne les pratiques de mobilisation, les formes d’organisation et les projets qui accompagnent cette défense. Du cadre ouvert par la loi des années 1880 à la crise des années 1980, on étudiera la formation des organisations, leur reconnaissance comme partenaires et l’épreuve des transformations du salariat.
 
 **Conclusion**
 

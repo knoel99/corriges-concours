@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette planche de l’oral de mathématiques de l’ENS Paris en voie B/L comporte deux exercices indépendants. Le premier étudie une variable à densité, une variable entière qui en dépend et le minimum d’un échantillon indépendant. Le second classe les limites d’une suite récurrente positive selon sa valeur initiale. Le sujet prévoit 90 minutes de préparation et environ 30 minutes d’interrogation.

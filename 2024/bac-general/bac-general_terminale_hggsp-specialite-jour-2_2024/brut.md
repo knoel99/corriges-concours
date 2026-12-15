@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 dure quatre heures. Le candidat compose sur **une seule des deux dissertations**, indique le numéro choisi sur sa copie et traite **l’étude critique de document**, obligatoire. Chaque exercice vaut 10 points. Les deux options de dissertation sont corrigées ci-dessous.
@@ -30,7 +32,7 @@ L’interdépendance pousse également les États à coopérer pour préserver l
 
 Dans l’espace, une puissance peut rechercher des partenaires pour faire adopter ses pratiques et renforcer sa place dans les futurs projets. Les accords Artemis, lancés en 2020 à l’initiative des États-Unis, énoncent des principes pour l’exploration civile, comme la compatibilité des équipements et le partage des données scientifiques. La Chine et la Russie portent depuis 2021 un autre projet, celui d’une station internationale de recherche lunaire. L’organisation de partenariats autour de projets distincts montre comment la coopération prolonge la compétition pour orienter les futures activités sur la Lune.
 
-En mer, les États reconnaissent l’intérêt d’un droit commun, mais ils divergent sur la façon de l’appliquer. En 2016, un tribunal arbitral saisi par les Philippines juge sans fondement juridique les droits historiques revendiqués par la Chine sur des ressources de mer de Chine méridionale dans la mesure où ils excèdent les droits prévus par la Convention. Pékin rejette la sentence, ce qui limite ses effets sur le terrain. Des compromis ciblés restent possibles. En 2000, la Chine et le Vietnam concluent des accords de délimitation et de coopération en matière de pêche dans le golfe du Tonkin. Le rapprochement de ces cas montre qu’un État peut s’engager dans une coopération là où il juge le compromis acceptable et contester ailleurs l’application des règles communes.
+En mer, les États reconnaissent l’intérêt d’un droit commun, mais ils divergent sur la façon de l’appliquer. En 2016, un tribunal arbitral saisi par les Philippines juge sans fondement juridique les droits historiques revendiqués par la Chine sur des ressources de la mer de Chine méridionale dans la mesure où ils excèdent les droits prévus par la Convention. Pékin rejette la sentence, ce qui limite ses effets sur le terrain. Des compromis ciblés restent possibles. En 2000, la Chine et le Vietnam concluent des accords de délimitation et de coopération en matière de pêche dans le golfe du Tonkin. Le rapprochement de ces cas montre qu’un État peut s’engager dans une coopération là où il juge le compromis acceptable et contester ailleurs l’application des règles communes.
 
 * * *
 
@@ -74,7 +76,7 @@ Le 18 janvier 2023, peu après la COP27 de Charm el-Cheikh, António Guterres, s
 
 Guterres construit son appel à l’action autour d’un écart entre les objectifs climatiques et la trajectoire des émissions. Il oppose la limite de 1,5 °C à une hausse de 2,8 °C si les efforts restent insuffisants (l. 1–8). La première valeur renvoie à l’accord de Paris, adopté en 2015, qui vise à maintenir le réchauffement bien en dessous de 2 °C par rapport à l’époque préindustrielle et à poursuivre les efforts pour le limiter à 1,5 °C. La seconde est une projection conditionnelle avancée dans le discours. L’expression « horreurs climatiques » traduit le registre d’alerte choisi par l’orateur. Celui-ci invoque des connaissances établies depuis des décennies (l. 9–11). Des experts réunis au sein du Groupe d’experts intergouvernemental sur l’évolution du climat, créé en 1988, évaluent les travaux scientifiques et éclairent les décisions. L’extrait donne à voir un usage politique de cette expertise en présentant l’action comme urgente devant les décideurs.
 
-L’ONU offre aux États un cadre pour définir des objectifs communs. L’accord de Paris repose sur des contributions déterminées au niveau national, que les gouvernements doivent renouveler périodiquement. Guterres donne un contenu à l’atténuation lorsqu’il demande la sortie progressive du charbon, l’accélération du développement des énergies renouvelables et la réduction de la dépendance aux combustibles fossiles (l. 22–25). La mise en œuvre dépend ensuite des politiques publiques et des investissements de chaque pays. Les États disposent de moyens inégaux pour les financer et pour protéger leurs populations des effets du réchauffement.
+L’ONU offre aux États un cadre pour définir des objectifs communs. L’accord de Paris repose sur des contributions déterminées au niveau national, que les gouvernements doivent renouveler périodiquement. Guterres donne un contenu à l’atténuation lorsqu’il demande la sortie progressive du charbon, l’accélération du développement des énergies renouvelables et la fin de la dépendance aux combustibles fossiles (l. 22–25). La mise en œuvre dépend ensuite des politiques publiques et des investissements de chaque pays. Les États disposent de moyens inégaux pour les financer et pour protéger leurs populations des effets du réchauffement.
 
 * * *
 

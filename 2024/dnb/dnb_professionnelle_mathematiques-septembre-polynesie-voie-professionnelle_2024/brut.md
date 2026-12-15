@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Diplôme national du brevet (DNB), série professionnelle, épreuve de mathématiques, session de septembre 2024, Polynésie (code 24PROMATPO3). Durée 2 h 00, barème sur 100 points, sujet de 8 pages composé de **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix. L'usage de la calculatrice avec mode examen actif est autorisé (calculatrice sans mémoire « type collège » également). Dans tout le sujet, le symbole F désigne le franc CFP. Thème général : le surf à Teahupo’o.
@@ -13,8 +15,6 @@ Diplôme national du brevet (DNB), série professionnelle, épreuve de mathémat
 - **Exercice 3 (18 points)** — statistiques : moyenne de notes après élimination des deux extrêmes, somme des deux meilleurs scores.
 - **Exercice 4 (26 points)** — conversions d'unités (pieds, pouces, cm, litres), calcul d'un volume, lecture d'un tableau à double entrée.
 - **Exercice 5 (18 points)** — programmation Scratch : tracé d'un triangle équilatéral, association de programmes à des motifs géométriques.
-
-**Limite de la source** : le sujet a été extrait en texte brut, sans OCR des figures (graphiques du QCM de l'exercice 1, schéma du surfboard de l'exercice 4, programmes Scratch et motifs de l'exercice 5). Toutes les données chiffrées utiles figurent dans le texte ; pour les questions appuyées sur une image, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée dans la revue.
 
 ## Exercice 1 — Questionnaire à choix multiples (18 points)
 
@@ -26,9 +26,7 @@ $f$ est la fonction affine définie par $f(x) = -3x - 4$. Sa représentation gra
 - ordonnée à l'origine $b = -4$ : la droite coupe l'axe des ordonnées au point $(0\,;\,-4)$ ;
 - abscisse à l'origine : $f(x) = 0$ équivaut à $x = -\frac{4}{3}$, soit environ $-1{,}33$.
 
-$$\boxed{\text{La bonne réponse est la droite décroissante passant par } (0\,;\,-4)}$$
-
-(La lettre A, B ou C correspondante se lit sur la figure du sujet ; les trois graphiques sont des images non OCRisées dans la transcription textuelle.)
+$$\boxed{\text{Réponse C}}$$
 
 ### Q2
 #### Solution
@@ -128,9 +126,21 @@ Cohérence : $AD^2 = 15{,}6^2 = 243{,}36$ et $AE^2 + DE^2 = 6^2 + 14{,}4^2 = 36 
 #### Solution
 Le parcours EBCDE a pour longueur EB + BC + CD + DE. Comme A appartient aux segments [EB] et [CD] :
 
-$$EB = EA + AB = 6 + 10 = 16 \text{ m}$$
+$$
+\begin{aligned}
+EB &= EA + AB \\
+   &= 6 + 10 \\
+   &= 16 \text{ m}
+\end{aligned}
+$$
 
-$$CD = CA + AD = 26 + 15{,}6 = 41{,}6 \text{ m}$$
+$$
+\begin{aligned}
+CD &= CA + AD \\
+   &= 26 + 15{,}6 \\
+   &= 41{,}6 \text{ m}
+\end{aligned}
+$$
 
 $$DE = 14{,}4 \text{ m} \quad \text{(Q2)}$$
 
@@ -230,11 +240,11 @@ $$V = 29{,}3995 \text{ L}$$
 
 Valeur arrondie au dixième :
 
-$$\boxed{V = 29{,}4 \text{ L}}$$
+$$\boxed{V \approx 29{,}4 \text{ L}}$$
 
 ### Q7
 #### Solution
-Mathis pèse 70 kg et est de niveau intermédiaire. Dans le tableau, à l'intersection de la ligne « 70 kg » et de la colonne « Intermédiaire », le volume conseillé est 29,40 L. Or le volume du surfboard de Mathis est 29,40 L (Q6).
+Mathis pèse 70 kg et est de niveau intermédiaire. Dans le tableau, à l'intersection de la ligne « 70 kg » et de la colonne « Intermédiaire », le volume conseillé est 29,40 L. L'énoncé donne 29,40 L pour le surfboard de Mathis, ce qui correspond aux 29,4 L obtenus au dixième en Q6.
 
 $$\boxed{\text{Oui, le surfboard est adapté à Mathis : } 70 \text{ kg, niveau intermédiaire} \Rightarrow 29{,}40 \text{ L}}$$
 
@@ -242,35 +252,29 @@ $$\boxed{\text{Oui, le surfboard est adapté à Mathis : } 70 \text{ kg, niveau 
 
 ### Q1
 #### Solution
-Pour que la figure tracée soit un triangle équilatéral, le lutin doit tourner à chaque sommet de l'angle **extérieur** du triangle. Un triangle équilatéral a trois angles intérieurs égaux à 60°, donc chaque angle extérieur vaut :
+Chaque répétition trace un côté de 100 pas, puis fait tourner le lutin de $120^\circ$. Il faut trois répétitions pour tracer les trois côtés de même longueur. À chaque sommet, l'angle intérieur vaut $180^\circ - 120^\circ = 60^\circ$.
 
-$$180° - 60° = 120°$$
-
-(et l'on vérifie que $3 \times 120° = 360°$, somme des angles extérieurs d'un polygone). La longueur d'avance peut être quelconque : c'est l'angle de rotation qui fait le triangle équilatéral.
-
-$$\boxed{\text{Il faut mettre } 120 \text{ (degrés) sur les pointillés}}$$
-
-(Le programme est une image non OCRisée dans la transcription textuelle ; la valeur 120° est la seule déductible de l'énoncé « triangle équilatéral ».)
+$$\boxed{\text{Répéter } 3 \text{ fois}}$$
 
 ### Q2
 #### Solution
-Méthode : dans un programme Scratch, un motif de triangles se trace par une séquence « avancer de … ; tourner de …° », répétée autant de fois qu'il y a de triangles ; l'angle de rotation caractérise la forme du triangle (120° pour un triangle équilatéral) et le nombre de répétitions donne le nombre de triangles (le motif 2 comporte deux triangles, d'après l'énoncé de la Q3).
+Après le premier triangle, le lutin retrouve son point de départ et sa direction initiale. La base mesure 100 pas.
 
-L'association exacte des programmes 1, 2 et 3 aux motifs 1, 2 et 3 nécessite de lire les trois programmes et les trois motifs, qui sont des **images non OCRisées** dans la transcription textuelle : la réponse (les numéros) n'est pas déductible du texte. Limite signalée dans la revue ; aucune association n'est inventée ici.
+- **Motif 1 → programme 3**. Le lutin relève le stylo et avance de 140 pas. Les deux triangles sont séparés par un espace de 40 pas.
+- **Motif 2 → programme 1**. Le lutin avance de 100 pas sur la base déjà tracée. Les deux triangles ont un sommet commun.
+- **Motif 3 → programme 2**. Le lutin avance de 40 pas sur la base. Les deux bases se superposent sur 60 pas.
 
 ### Q3
 #### Solution
-Le motif choisi par Mathis comporte **cinq triangles** : c'est le programme qui répète cinq fois le tracé du triangle du motif 2 (même angle de rotation, cinq répétitions — par exemple une boucle « répéter 5 fois » ou cinq blocs identiques).
-
-Le numéro exact du programme parmi les trois proposés est une lecture de figure (programmes en images non OCRisées dans la transcription textuelle) : il n'est pas déductible du texte. Limite signalée dans la revue ; aucun numéro n'est inventé ici.
+Le **programme 2** convient. La boucle intérieure trace un triangle en trois répétitions. Le lutin avance ensuite de 100 pas sur la base qu'il vient de tracer. La boucle extérieure répète ces deux actions cinq fois, ce qui donne cinq triangles qui se touchent par leurs sommets.
 
 ## Bilan
 
-- **Fonctions** : l'image de $a$ par $f$ se calcule en remplaçant $x$ par $a$ dans $f(x)$ ; la représentation graphique d'une fonction affine $f(x) = ax + b$ est une droite de coefficient directeur $a$ (décroissante si $a < 0$) et d'ordonnée à l'origine $b$.
-- **Probabilité** : $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$ (ici $\frac{13}{52} = \frac{1}{4}$).
+- **Fonctions** — Pour calculer l'image d'un nombre, on remplace $x$ par ce nombre dans $f(x)$. La représentation graphique d'une fonction affine $f(x) = ax + b$ est une droite de coefficient directeur $a$ (décroissante si $a < 0$) et d'ordonnée à l'origine $b$.
+- **Probabilité** — Si toutes les issues sont équiprobables, $P(\text{événement}) = \frac{\text{effectif favorable}}{\text{effectif total}}$ (ici $\frac{13}{52} = \frac{1}{4}$).
 - **Pourcentage** : 20 % de 3 000 F = $\frac{20}{100} \times 3\,000 = 600$ F (montant de la réduction) ; le prix après réduction serait $3\,000 - 600 = 2\,400$ F (multiplier par 0,80).
 - **Équation et vitesse** : $2x + 6 = 0 \Rightarrow x = -3$ ; vitesse moyenne $v = \frac{d}{t} = \frac{71}{2} = 35{,}5$ km/h.
 - **Géométrie** : Pythagore dans ABC rectangle en B : $AC = \sqrt{AB^2 + BC^2} = \sqrt{676} = 26$ m ; Thalès avec (BC) // (DE) : $\frac{AE}{AB} = \frac{AD}{AC} = \frac{DE}{BC}$ donc $DE = 14{,}4$ m ; longueur du parcours EBCDE = 16 + 24 + 41,6 + 14,4 = 96 m.
 - **Statistiques** : score d'une vague = moyenne des trois notes restantes après élimination du minimum et du maximum, arrondie au dixième (7,3) ; résultat final = somme des deux meilleurs scores (surfeuse 1 : 8,8 + 8,5 = 17,3 > 14,6, elle gagne).
 - **Conversions et volume** : 1 pied = 30,5 cm, 1 pouce = 2,5 cm → largeur 19 × 2,5 = 47,5 cm, longueur 5 × 30,5 + 11 × 2,5 = 180 cm ; volume = 4 523 × 6,5 = 29 399,5 cm³ = 29,3995 L, soit 29,4 L au dixième ; lecture du tableau : 70 kg et niveau intermédiaire → 29,40 L, donc surfboard adapté.
-- **Scratch** : triangle équilatéral → rotation de 120° à chaque sommet (3 × 120° = 360°) ; un motif de n triangles s'obtient en répétant n fois le tracé d'un triangle.
+- **Scratch** — Trois répétitions de « avancer de 100 pas » et « tourner de 120° » tracent un triangle équilatéral. Pour aligner cinq triangles comme dans le motif 2, on répète cinq fois le tracé suivi d'une avance de 100 pas sur la base.

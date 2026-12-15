@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du jeudi 20 juin 2024 propose deux parties obligatoires sur des copies séparées. Le temps indicatif est de 3 h pour les sciences de l’ingénieur (coefficient 12) et de 1 h pour les sciences physiques (coefficient 4). La calculatrice avec mode examen actif ou la calculatrice sans mémoire est autorisée. Les DR1 et DR2 sont à joindre à la copie de sciences de l’ingénieur.
@@ -20,7 +22,7 @@ L’attelle de rééducation d’épaule mobilise passivement le bras du patient
 
 Le bras et l’avant-bras du patient chargent l’attelle. On examine d’abord la position la plus défavorable du modèle, puis on remonte de la sortie du réducteur vers l’arbre du moteur.
 
-**Rappel de cours.** Le moment en O d’une force appliquée en X est le produit vectoriel de $\overrightarrow{OX}$ par la force. On s’intéresse ici à la projection de ce moment sur l’axe de rotation. Dans le plan perpendiculaire à cet axe, le bras de levier est la distance de O à la droite d’action de la force. En rotation, la puissance mécanique est le produit du couple par la vitesse angulaire. Le rendement rapporte la puissance utile à la puissance absorbée.
+**Rappel de cours.** Pour les forces de la figure 4, le moment autour de l’axe $(O,\vec z)$ vaut, en valeur absolue, le produit de la norme de la force par son bras de levier. Dans le plan perpendiculaire à cet axe, le bras de levier est la distance de O à la droite d’action de la force. En rotation, la puissance mécanique est le produit du couple par la vitesse angulaire. Le rendement rapporte la puissance utile à la puissance absorbée.
 
 ### Q1.1
 
@@ -65,7 +67,7 @@ $$
 $$
 
 > [!METHODE]
-> Si X désigne A, B ou G, la projection du moment de la force $\vec F_X$ est $(\overrightarrow{OX}\times\vec F_X)\cdot\vec z$. Une composante selon $+\vec x$ et une force selon $-\vec y$ donnent un moment selon $-\vec z$. Convertir les bras de levier en mètres pour obtenir des newtons-mètres.
+> Sur la figure 4, les points A, B et G sont à droite de O. Les forces verticales dirigées vers le bas en ces points tendent donc à faire tourner S1 dans le sens horaire. Pour chacune de ces forces de norme $F_X$ appliquée en X, le moment en O projeté sur $\vec z$ vaut $-d_X F_X$. Convertir les bras de levier en mètres pour obtenir des newtons-mètres.
 
 ### Q1.3
 
@@ -326,7 +328,7 @@ La tolérance est de $\pm5\,\%$ autour de $175\,^\circ\mathrm{\cdot min^{-1}}$. 
 
 ## Sous-partie 3 — Gestion et suivi des mouvements
 
-L’opérateur règle les limites de l’exercice sur la télécommande. Le bloc-moteur fournit une mesure angulaire que le microcontrôleur numérise. L’enregistrement CSV permet de retrouver les données d’une séance à l’autre.
+L’opérateur règle les limites de l’exercice sur la télécommande. Le potentiomètre lié à l’arbre de sortie de M1 fournit une tension proportionnelle à l’angle. Après filtrage et adaptation, le microcontrôleur numérise cette tension. L’enregistrement CSV permet de retrouver les données d’une séance à l’autre.
 
 **Rappel de cours.** Un convertisseur analogique-numérique associe à une plage de tensions un ensemble fini de codes entiers. La transmission série envoie chaque octet de données dans une trame qui comprend aussi des bits de service. La capacité du support s’exprime ici en octets et le débit de transmission en bits par seconde.
 
@@ -518,14 +520,14 @@ $$
 
 #### Solution
 
-La force électrique accélère le proton initialement au repos de O vers A. **Les deux vecteurs sont horizontaux et dirigés vers A, suivant le sens positif de l’axe $x$.** On les trace au même point entre les deux armatures.
+La force électrique accélère le proton initialement au repos de O vers A. **Les deux vecteurs sont horizontaux et dirigés vers A, suivant le sens positif de l’axe $x$.** Les deux flèches partent de M et se superposent. On choisit des échelles indépendantes pour le champ $\vec E$ et la force $\vec F_{\mathrm e}$.
 
 ```text
           y
           ↑
-          │       E et Fe      │
-source ── O ──────•───→─────── A ──→ x
-          │                    │
+          │           E        │
+source ── O · · · •───→────→ · A ──→ x
+          │       M        Fₑ  │
       armature O           armature A
 ```
 

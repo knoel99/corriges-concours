@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment vérifier que les choix de construction du centre aquatique Balsan’éo, à Châteauroux, répondent aux exigences annoncées ? L’épreuve de 2I2D demande de retrouver une donnée sur un document technique, de l’utiliser dans un calcul puis de prendre position sur un critère précis. Les **28 questions** se répartissent entre deux parties indépendantes, à traiter sur des copies séparées en **4 h**. La calculatrice est autorisée en mode examen ou sans mémoire.
@@ -74,7 +76,7 @@ On évalue les pertes de chaleur par les parois, puis celles liées au renouvell
 
 ### Q2.1
 > [!INDICATION]
-> Repérer les quatre cases vides du tableau 1 du DR1. Deux concernent une propriété par mètre carré, les deux autres l’ensemble d’une paroi.
+> Repérer les quatre cases vides des colonnes $U$ et $D$ du tableau 1 du DR1. Deux concernent une propriété par mètre carré, les deux autres l’ensemble d’une paroi. Le total des déperditions est à compléter au bas du tableau.
 
 > [!INDICATION]
 > Partir de la résistance pour trouver un coefficient. Pour trouver une déperdition, examiner quelle opération sur les unités fait disparaître le mètre carré du dénominateur.
@@ -128,13 +130,13 @@ $$\boxed{D_{\mathrm{totpar}}=4\,094{,}4\ \mathrm{W/K}}$$
 
 #### Solution
 
-Avec les coefficients du DR1 affichés à deux décimales, on obtient pour la toiture et les planchers, en W/K,
+On reprend les déperditions calculées ou fournies au tableau 1. Les sous-totaux de la toiture et des planchers s’écrivent, en W/K,
 
-$$D_{\mathrm{toiture}}=496{,}8+0{,}14\times1\,829$$
+$$D_{\mathrm{toiture}}=496{,}8+256{,}2$$
 
-$$D_{\mathrm{planchers}}=1\,225+0{,}14\times412$$
+$$D_{\mathrm{planchers}}=1\,225+57{,}7$$
 
-Ces sommes donnent respectivement 752,86 et 1 282,68 W/K. Le premier calcul explique pourquoi le tableau 2 diffère d’un dixième de la somme des deux lignes de toiture arrondies en Q2.1. Pour chaque famille $j$, on calcule ensuite
+Ces sommes donnent respectivement 753,0 et 1 282,7 W/K. Pour chaque famille $j$, on calcule ensuite
 
 $$p_j=100\,\frac{D_j}{D_{\mathrm{totpar}}}$$
 
@@ -142,7 +144,7 @@ $$p_j=100\,\frac{D_j}{D_{\mathrm{totpar}}}$$
 |---|---|---:|---:|
 | Façades | 1 et 2 | 307,2 | 7,50 % |
 | Menuiseries | 10, 11, 12 et 14 | 1 751,55 | **42,78 %** |
-| Toiture | A et B | 752,9 | 18,39 % |
+| Toiture | A et B | 753,0 | 18,39 % |
 | Planchers | C et D | 1 282,7 | **31,33 %** |
 
 **Les menuiseries arrivent en tête.** Les vitrages verticaux et horizontaux totalisent 1 132 m². Chaque mètre carré transmet beaucoup de chaleur, avec des coefficients de 1,41 à 1,69 W/(m²·K), contre 0,13 à 0,23 pour les façades opaques.
@@ -151,6 +153,8 @@ $$p_j=100\,\frac{D_j}{D_{\mathrm{totpar}}}$$
 
 > [!METHODE]
 > La somme des quatre parts doit retrouver 100 % aux arrondis près. Le classement porte ici sur les parois, avant prise en compte de la ventilation.
+>
+> Le DR1 corrigé obtient 752,9 W/K pour la toiture en utilisant le coefficient $U_B$ arrondi à 0,14 W/(m²·K). Ce dixième de différence laisse la part de la toiture à 18,39 %.
 
 ### Q2.3
 > [!INDICATION]
@@ -215,26 +219,20 @@ L’Indre, département 36, est en zone H2. Pour une orientation donnée, le flu
 
 $$A_{\mathrm{sth}}=I_s S_{\text{vitrée}}$$
 
-La surface ouest est de 263 m², obtenue en retranchant 959 m² opaques aux 1 222 m² de façade. Pour la toiture, la différence entre 3 105 et 2 912 m² donne 193 m². Sur la ligne horizontale du mois de janvier, le DT5 indique 57,7 W/m².
+La surface ouest est de 263 m², obtenue en retranchant 959 m² opaques aux 1 222 m² de façade. Pour la toiture, la différence entre 3 105 et 2 912 m² donne 193 m². En janvier, le DT5 indique 37,8 W/m² à l’ouest et 57,7 W/m² à l’horizontale.
 
-Le **DR2 corrigé** retient 37 W/m² à l’ouest. Avec cette donnée, les cinq lignes du tableau 3 sont les suivantes.
+Avec les valeurs du DT5, on complète le tableau 3 du DR2.
 
-| Orientation | Calcul du DR2 corrigé | Apport (W) |
+| Orientation | Calcul avec le DT5 | Apport (W) |
 |---|---:|---:|
 | Verticale sud | $84{,}5\times292$ | 24 674 |
 | Verticale est | $37\times208$ | 7 696 |
 | Verticale nord | $21{,}8\times274$ | 5 973,2 |
-| Verticale ouest | $37\times263$ | **9 731** |
+| Verticale ouest | $37{,}8\times263$ | **9 941,4** |
 | Horizontale | $57{,}7\times193$ | **11 136,1** |
-| **Total du DR2 corrigé** | | **59 210,3** |
+| **Total** | | **59 420,7** |
 
-Il existe un écart avec la ligne « ouest » du **DT5**, qui indique 37,8 W/m² en janvier. Le nombre 37 se lit sur la ligne « est ». Avec la donnée propre à l’ouest, le calcul devient
-
-$$A_{\mathrm{ouest}}=37{,}8\times263\ \mathrm W$$
-
-$$A_{\mathrm{ouest}}=9\,941{,}4\ \mathrm W$$
-
-Le supplément est de 210,4 W. On obtient ainsi **59 420,7 W d’après le DT5**, contre **59 210,3 W sur le DR2 corrigé**.
+Le DR2 corrigé utilise 37 W/m² pour l’ouest, valeur figurant sur la ligne est du DT5. Cette lecture donne 9 731 W à l’ouest et 59 210,3 W au total.
 
 ### Q2.6
 > [!INDICATION]
@@ -246,13 +244,13 @@ Le besoin retenu est la puissance perdue en Q2.4. La proportion couverte par le 
 
 $$p_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
 
-Pour les valeurs du DR2 corrigé,
+Avec les apports calculés en Q2.5 à partir du DT5,
 
-$$p_{\mathrm{sol}}=100\,\frac{59\,210{,}3}{146\,029}$$
+$$p_{\mathrm{sol}}=100\,\frac{59\,420{,}7}{146\,029}$$
 
-On trouve **40,5 %** à un chiffre après la virgule. En reprenant le DT5 pour l’ouest, le numérateur passe à 59 420,7 W et la part à **40,7 %**.
+On trouve **40,7 %** à un chiffre après la virgule. Le tiers de 146 029 W vaut environ 48,7 kW. L’apport de 59,4 kW dépasse cette puissance. **L’exigence 1.2 est donc satisfaite en janvier.**
 
-Le tiers de 146 029 W vaut environ 48,7 kW. Même le plus petit des deux apports dépasse cette puissance. **L’exigence 1.2 est donc satisfaite dans les deux calculs.**
+Avec le total du DR2 corrigé, on obtient 40,5 % et la même conclusion.
 
 ## Partie 3 — Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 
@@ -541,7 +539,7 @@ La salle nue dépasse largement l’objectif de 1 s. Ses grandes surfaces peu ab
 > Séparer les effets des travaux sur le volume de la pièce et sur les matériaux visibles depuis l’intérieur. Quelle surface reste identique au sol ?
 
 > [!INDICATION]
-> Repérer les surfaces qui se substituent au verre et au béton. Utiliser les aires de plâtre et de pin déjà renseignées dans le DRS2, puis reprendre le calcul de la salle nue.
+> Repérer les surfaces qui se substituent au verre et au béton. Lire dans le DTS3 la longueur de tissu à compter pour le rideau plissé. Utiliser les aires de plâtre et de pin déjà renseignées dans le DRS2.
 
 #### Solution
 
@@ -553,31 +551,31 @@ $$V_2=247{,}387\times2{,}80\ \mathrm{m^3}$$
 
 $$\boxed{V_2\simeq 692{,}7\ \mathrm{m^3}}$$
 
-**Nouvelles surfaces.** Le rideau de velours tiré masque les 30 m² de vitrage. Le calcul du DRS2 utilise la surface de baie couverte. On y associe le coefficient de 0,50 lu à 500 Hz. Le faux plafond remplace le plafond en béton et les panneaux de pin couvrent 85,7 m² des murs.
+**Nouvelles surfaces.** Le rideau de velours tiré masque les 30 m² de vitrage. Le DTS3 précise que les plis demandent environ deux fois la longueur de la baie. Le rideau a donc environ 24 m de longueur développée sur 2,50 m de hauteur, soit 60 m². On lui associe le coefficient de 0,50 lu à 500 Hz. Le faux plafond remplace le plafond en béton et les panneaux de pin couvrent 85,7 m² des murs.
 
 | Surface du DRS2 | $\alpha_i$ à 500 Hz | $A_i$ (m²) | $\alpha_i A_i$ (m²) |
 |---|---:|---:|---:|
-| Rideaux devant la baie | 0,50 | 30,0 | 15,0 |
+| Rideaux devant la baie | 0,50 | 60,0 | 30,0 |
 | Plâtre peint | 0,02 | 67,1 | 1,3 |
 | Panneaux en pin maritime | 0,60 | 85,7 | 51,4 |
 | Plancher bois | 0,07 | 247,4 | 17,3 |
 | Faux plafond acoustique | 0,30 | 247,4 | 74,2 |
-| **Somme des contributions arrondies** | | | **159,2** |
+| **Total calculé avant arrondi des contributions** | | | **174,3** |
 
 Le plafond apporte désormais 74,2 m² d’absorption équivalente, contre 4,9 m² initialement. Les panneaux en apportent 51,4 m². Ces deux aménagements expliquent l’essentiel du gain.
 
-**Temps final.** Avec la somme des valeurs affichées dans la dernière colonne,
+**Temps final.** Avec l’aire d’absorption équivalente obtenue en additionnant les produits avant leur arrondi,
 
 $$T_{r,2}=0{,}161\,\frac{V_2}{A_{\mathrm{eq},2}}$$
 
-$$T_{r,2}\simeq 0{,}161\,\frac{692{,}7}{159{,}2}\ \mathrm s$$
+$$T_{r,2}\simeq 0{,}161\,\frac{692{,}7}{174{,}3}\ \mathrm s$$
 
-$$\boxed{T_{r,2}\simeq 0{,}70\ \mathrm s}$$
+$$\boxed{T_{r,2}\simeq 0{,}64\ \mathrm s}$$
 
-Le volume de 692 m³ porté sur le DRS2 corrigé donne également 0,70 s au centième. **La durée maximale de 1 s imposée par le DTS3 est respectée à 500 Hz**, avec une marge d’environ 0,30 s.
+**La durée maximale de 1 s imposée par le DTS3 est respectée à 500 Hz**, avec une marge d’environ 0,36 s.
 
 > [!METHODE]
-> La somme des produits avant arrondi des lignes du DRS2 vaut 159,3 m². Les deux façons d’arrondir donnent le même temps au centième. Pour vérifier le sens de variation, observer que les travaux diminuent le numérateur de la formule de Sabine et augmentent son dénominateur.
+> Le DRS2 corrigé utilise la surface projetée de 30 m². Elle donne 15 m² d’absorption pour le rideau, environ 159,3 m² au total avant arrondi des contributions et 0,70 s de réverbération. Pour vérifier le sens de variation, observer que les travaux diminuent le numérateur de la formule de Sabine et augmentent son dénominateur.
 
 ### QA.3
 > [!INDICATION]
@@ -638,7 +636,7 @@ Le poids de l’eau, du bassin et de la dalle est transmis aux voiles enterrés.
 
 ### QB.1
 > [!INDICATION]
-> Lire les dimensions de la coupe du bassin extérieur du DTS4. Prendre la même emprise horizontale pour les trois couches du modèle du DRS3.
+> Lire les dimensions de la coupe du bassin extérieur du DTS4. Dans le modèle de calcul, prendre la même emprise horizontale pour l’eau, le fond en acier et la dalle.
 
 > [!INDICATION]
 > Distinguer la profondeur d’eau des épaisseurs d’acier et de béton. Une fois les volumes en mètres cubes, utiliser la colonne des masses volumiques.
@@ -658,7 +656,7 @@ $$V_i=S e_i$$
 $$m_i=\rho_i V_i$$
 
 - **Eau.** La profondeur moyenne est de 1,80 m. Le produit $625\times1{,}80$ donne 1 125 m³. Chaque mètre cube a une masse de 1 000 kg.
-- **Acier.** Le modèle du DRS3 retient la tôle du fond horizontal. Son épaisseur de 1 cm correspond à 0,010 m. Le volume est donc de 6,25 m³.
+- **Acier.** Le DRS3 corrigé retient la tôle du fond horizontal. Son épaisseur de 1 cm correspond à 0,010 m. Le volume est donc de 6,25 m³.
 - **Béton armé.** La dalle a une épaisseur de 0,35 m. On obtient 218,75 m³ de béton.
 
 | Élément du DRS3 | $\rho$ (kg/m³) | Hauteur ou épaisseur (m) | $V$ (m³) | $m$ (kg) |
@@ -837,6 +835,6 @@ Pour refaire l’épreuve, trois vérifications permettent de retrouver les prin
 
 - **Identifier le total de référence.** En Q2.3, les 33 % concernent toutes les pertes. En Q2.6, le besoin avant apport solaire sert de dénominateur. Une mauvaise base de calcul peut fausser la conclusion même si les unités sont correctes.
 - **Suivre les unités d’une étape à l’autre.** La crue apporte 302,58 m³, la vidange demande environ 21 h. Les 80 000 m³/h de la CTA conduisent à 5,53 m/s dans une gaine. Chaque passage d’un débit à une durée ou à une vitesse fait intervenir une grandeur différente.
-- **Comparer chaque grandeur à son propre seuil.** La salle traitée satisfait au critère de réverbération avec 0,70 s. Les 63 dB concernent la paroi. Pour la semelle, les deux comparaisons équivalentes portent sur la largeur minimale ou la pression maximale.
+- **Comparer chaque grandeur à son propre seuil.** La salle traitée satisfait au critère de réverbération avec 0,64 s en comptant la surface développée du rideau. Les 63 dB concernent la paroi. Pour la semelle, les deux comparaisons équivalentes portent sur la largeur minimale ou la pression maximale.
 
 Pour s’entraîner sans les tableaux, reprendre QA.1 et QA.2 en justifiant pourquoi chaque surface intervient une seule fois, puis QB.4 à QB.7 en suivant les efforts de la dalle jusqu’au sol. Ces deux enchaînements mobilisent la lecture de plan, les changements d’unités et la vérification d’une exigence.

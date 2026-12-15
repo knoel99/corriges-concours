@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2I2D ITEC 2025 - Bateau nettoyeur 2025 · Corrigé guidé
+# Bac technologique STI2D — 2I2D ITEC 2025 · Le bateau nettoyeur des mers · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -79,7 +81,7 @@ $$\boxed{p\approx 0{,}0056\,\%}$$
 
 #### Solution
 
-Le DT2 précise que le navire doit **informer et sensibiliser les populations**. Il reçoit du public à quai pour des conférences et des activités pédagogiques. Il doit également pouvoir naviguer en haute mer en consommant peu d’énergie et limiter son empreinte carbone, en particulier en utilisant le vent.
+Le DT2 précise que le navire doit **informer et sensibiliser les populations**. Il reçoit du public à quai pour des conférences et des activités pédagogiques. Il doit également pouvoir **naviguer en haute mer** en consommant peu d’énergie et **limiter son empreinte carbone** en utilisant le vent pour sa propulsion et en produisant l’électricité de ses équipements.
 
 La mise en situation mentionne aussi l’**accueil de scientifiques**. Le laboratoire représenté dans le DT3 leur permet d’étudier les déchets. Leurs missions consistent à localiser les nappes, à quantifier les déchets et à en déterminer la composition.
 
@@ -97,7 +99,7 @@ La mise en situation mentionne aussi l’**accueil de scientifiques**. Le labora
 
 **Les autres missions élargissent la portée du projet.** Les scientifiques peuvent repérer les zones à traiter en priorité. Les actions pédagogiques et la diffusion de solutions de gestion des déchets peuvent contribuer à réduire les rejets futurs.
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 Les deux premiers calculs concernent uniquement les filets de surface. On examine ensuite la collecte de tout le navire pour vérifier que l’unité de conversion peut traiter les déchets au fur et à mesure.
 
@@ -213,7 +215,7 @@ Le navire peut donc dépasser de 10 t l’objectif annuel de 500 t. **L’object
 > [!PIEGE]
 > En multipliant la capacité de 1,75 t par 300, on obtiendrait la masse maximale que l’unité pourrait traiter si elle était alimentée à pleine capacité. Le bateau lui apporte moins de déchets.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 Le DR2 sert à additionner les énergies produites pendant un transit de 21 jours. On calcule ensuite la quantité de fioul que l’on peut éviter d’acheter et le délai nécessaire pour récupérer l’investissement.
 
@@ -356,7 +358,7 @@ L’énoncé fixe pour cette nouvelle comparaison **une production embarquée de
 
 $$p=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
 
-$$\boxed{\frac{72}{110}\approx 65{,}5\,\%}$$
+$$\boxed{p=\frac{72}{110}\times 100\,\%\approx 65{,}5\,\%}$$
 
 La part fournie par les équipements embarqués est supérieure à 40 % et inférieure à 75 %. **Le transit étudié est compatible avec l’annonce initiale.** Le complément à fournir représente 38 MWh.
 
@@ -555,16 +557,16 @@ $$\vec P_{\mathrm{charge}\to 1}+\vec A_{0\to 1}+\vec C_{(2+3)\to 1}=\vec 0.$$
 Pour construire le triangle, on procède en trois étapes.
 
 1. Par F, extrémité du vecteur poids, suivre la parallèle à $(AI)$ vers le bas et la droite.
-2. Par E, tracer la parallèle à $(BC)$. Nommer G le point où cette droite coupe la précédente.
+2. Par E, suivre la parallèle à $(BC)$. Nommer G le point où cette droite coupe la précédente.
 3. Orienter le segment de F vers G pour la réaction du socle, puis de G vers E pour l’action du vérin. On revient bien au point de départ.
 
-Avec le facteur d’échelle $k$, chaque force a pour norme $k\ell$ pour une longueur $\ell$ en centimètres. Les longueurs indiquées sur le DRS2 donnent le bilan suivant.
+Avec le facteur d’échelle $k$, chaque force a pour norme $k\ell$ pour une longueur $\ell$ en centimètres. On mesure les longueurs sur le triangle du DRS3, puis on reporte les normes dans le DRS2.
 
-| Parcours | Force | Longueur | Calcul en N | Norme |
+| Parcours | Force | Longueur sur le DRS3 | Calcul en N | Norme à reporter dans le DRS2 |
 |---|---|---:|---:|---:|
 | E vers F | Charge | 4 cm | $4\times25\,000$ | 100 000 N |
-| F vers G | Socle en A | 14,1 cm | $14{,}1\times25\,000$ | **352 500 N** |
-| G vers E | Vérin en C | 17,5 cm | $17{,}5\times25\,000$ | **437 500 N** |
+| F vers G | Socle en A | ≈ 14,1 cm | $14{,}1\times25\,000$ | **≈ 352 500 N** |
+| G vers E | Vérin en C | ≈ 17,5 cm | $17{,}5\times25\,000$ | **≈ 437 500 N** |
 
 La valeur en C concorde avec le DRS1. Le vérin agit près de l’articulation A, alors que la charge est suspendue loin de cette articulation. Son bras de levier plus court explique pourquoi l’effort à fournir est supérieur au poids de la charge.
 
@@ -633,7 +635,11 @@ $$F_{\mathrm{levage}}=p S_{\mathrm{catalogue}}$$
 
 $$21{,}14\times 20\,106\ \mathrm{N}\approx 425\,041\ \mathrm{N}$$
 
-La section convient pour les 425 000 N sous 21,14 MPa. La force de catalogue de 503 kN couvre également les 437,5 kN du bilan statique. **Le choix est donc le ZGJ321B.**
+La section convient pour les 425 000 N sous 21,14 MPa. Le maintien du bras sous les 437,5 kN du bilan statique correspond, avec cette même section, à une autre pression.
+
+$$p_{\mathrm{maintien}}=\frac{437\,500}{20\,106}\ \mathrm{MPa}\approx21{,}76\ \mathrm{MPa}$$
+
+Cet effort de maintien est inférieur à la force de catalogue de 503 kN. **Le choix est donc le ZGJ321B.**
 
 > [!METHODE]
 > Séparer la force indiquée par le fabricant de la poussée obtenue à la pression de l’exercice. Pour une même section, la poussée varie avec la pression.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment décider si un facteur d'un mot appartient à un langage régulier sans relire ses lettres à chaque requête ? Le sujet **Forêts de factorisation**, commun à MP et MPI, construit d'abord une représentation algébrique des mots. Il étudie ensuite des arbres où un même produit peut représenter un nombre arbitraire de morceaux consécutifs.
@@ -35,7 +37,9 @@ Ici $u\mathbin{\#}v$ signifie que l'on applique d'abord $u$, puis $v$. Ce choix 
 
 #### Solution
 
-Soient $e$ et $e'$ deux éléments neutres. Par neutralité à gauche de $e$, le produit $ee'$ vaut $e'$. Par neutralité à droite de $e'$, le même produit vaut $e$. Ainsi **le neutre est unique** lorsqu'il existe.
+Soient $e$ et $e'$ deux éléments neutres. Par neutralité à gauche de $e$, le produit $ee'$ vaut $e'$.
+
+Par neutralité à droite de $e'$, le même produit vaut $e$. Ainsi **le neutre est unique** lorsqu'il existe.
 
 ### Q2
 
@@ -130,7 +134,9 @@ Le mot vide agit par ailleurs comme l'identité sur chaque état. L'égalité pr
 
 **Rappel de cours.** Soient $u$ une application et $D$ une partie de son ensemble d'arrivée. Appartenir à $u^{-1}(D)$ signifie avoir son image dans $D$. Cette notation a un sens même si $u$ n'est pas bijective.
 
-Soit $w\in\psi^{-1}(F')$. Alors $\psi(w)$ appartient à $F'$, donc $\psi(w)(q_0)$ est final. C'est précisément l'état atteint en lisant $w$ depuis $q_0$. L'automate accepte $w$, d'où
+Soit $w\in\psi^{-1}(F')$. Alors $\psi(w)$ appartient à $F'$, donc $\psi(w)(q_0)$ est final.
+
+C'est précisément l'état atteint en lisant $w$ depuis $q_0$. L'automate accepte $w$, d'où
 
 $$
 \boxed{\psi^{-1}(F')\subseteq L}.
@@ -143,7 +149,9 @@ $$
 
 #### Solution
 
-Pour $w\in L$, l'état $\delta^*(q_0,w)$ appartient à $F$. Ainsi $\psi(w)$ envoie $q_0$ dans $F$. Cette fonction appartient donc à $F'$. On a donc $L\subseteq\psi^{-1}(F')$. Avec Q6,
+Pour $w\in L$, l'état $\delta^*(q_0,w)$ appartient à $F$. Ainsi $\psi(w)$ envoie $q_0$ dans $F$.
+
+Cette fonction appartient donc à $F'$. On a donc $L\subseteq\psi^{-1}(F')$. Avec Q6,
 
 $$
 \boxed{L=\psi^{-1}(F')}.
@@ -330,7 +338,9 @@ Dans l'exemple de Q14, $x$ est réduit au premier $b$. Son ensemble de valeurs d
 
 #### Solution
 
-Soit $z$ un préfixe strict non vide de $v_i$. Le mot $U_{j_i}z$ est un préfixe de $w$. Sa longueur est strictement comprise entre $j_i$ et $j_{i+1}$. Son image est $t+\varphi(z)$ et ne peut être $t$, car les deux indices sont consécutifs dans la liste. Par conséquent,
+Soit $z$ un préfixe strict non vide de $v_i$. Le mot $U_{j_i}z$ est un préfixe de $w$. Sa longueur est strictement comprise entre $j_i$ et $j_{i+1}$.
+
+Son image est $t+\varphi(z)$ et ne peut être $t$, car les deux indices sont consécutifs dans la liste. Par conséquent,
 
 $$
 t+P(v_i)\subseteq P(w)\setminus\{t\}.
@@ -345,7 +355,9 @@ $$
 L'argument pour $y$ est identique. Si $z$ en est un préfixe strict non vide, alors $U_{j_\ell}z$ est encore un préfixe strict de $w$ et il finit après la dernière coupure. Son image diffère de $t$. La même translation donne $|P(y)|<|P(w)|$.
 
 > [!PIEGE]
-> On ne peut pas en général inclure directement $P(v_i)$ dans $P(w)$. Prenons $\varphi(a)=1$ et $\varphi(b)=2$ modulo 3. Pour $w=abab$, les trois valeurs de préfixes stricts sont 1, 0 et 1. Entre les deux retours à 1, le bloc $ba$ a un unique préfixe strict non vide, $b$. Son image 2 est absente de $P(w)$. La translation par 1 la transforme en 0.
+> On ne peut pas en général inclure directement $P(v_i)$ dans $P(w)$. Prenons $\varphi(a)=1$ et $\varphi(b)=2$ modulo 3. Pour $w=abab$, les trois valeurs de préfixes stricts sont 1, 0 et 1.
+>
+> Entre les deux retours à 1, le bloc $ba$ a un unique préfixe strict non vide, $b$. Son image 2 est absente de $P(w)$. La translation par 1 la transforme en 0.
 
 ### Q17
 
@@ -357,7 +369,9 @@ L'argument pour $y$ est identique. Si $z$ en est un préfixe strict non vide, al
 
 #### Solution
 
-Fixons un entier $p$ de 1 à $k$ et supposons $H(p-1)$. Prenons $w$ tel que $|P(w)|\le p$. Si $|P(w)|<p$, l'hypothèse suffit. Sinon on choisit $t\in P(w)$ et on effectue la décomposition
+Fixons un entier $p$ de 1 à $k$ et supposons $H(p-1)$. Prenons $w$ tel que $|P(w)|\le p$.
+
+Si $|P(w)|<p$, l'hypothèse suffit. Sinon on choisit $t\in P(w)$ et on effectue la décomposition
 
 $$
 w=xv_1\cdots v_{\ell-1}y.
@@ -368,7 +382,9 @@ Les coupures sont distinctes et intérieures au mot, donc tous les morceaux sont
 - Si $\ell=1$, on réunit $x$ et $y$ sous une racine binaire. La hauteur est au plus $d+1$.
 - Sinon, posons $m=\ell-1$. Pour $m=1$, on garde l'arbre de $v_1$. Pour $m=2$, on réunit les deux arbres sous une racine binaire. Pour $m\ge 3$, on les réunit sous une seule racine par Q14, car toutes leurs images valent l'idempotent 0.
 
-Dans le second cas, l'arbre de $v_1\cdots v_m$ a hauteur au plus $d+1$. On lui adjoint $x$ à gauche, puis $y$ à droite, par deux nœuds binaires successifs. La hauteur est au plus $d+3$, soit $3p$. **On a prouvé $H(p)$.**
+Dans le second cas, l'arbre de $v_1\cdots v_m$ a hauteur au plus $d+1$. On lui adjoint $x$ à gauche, puis $y$ à droite, par deux nœuds binaires successifs.
+
+La hauteur est au plus $d+3$, soit $3p$. **On a prouvé $H(p)$.**
 
 Sur l'exemple de Q14, les trois sous-arbres de $aa$ ont hauteur 1. La règle d'idempotence les réunit à la hauteur 2, comme en Q10. En ajoutant les deux $b$ par les raccords indiqués, on obtient la hauteur 4 pour un mot où $p=2$. La borne de 6 est donc respectée sans que l'arbre ait besoin d'être optimal.
 
@@ -403,7 +419,9 @@ Les éléments non nuls de $B_n$ sont des matrices qui possèdent un unique coef
 
 #### Solution
 
-La matrice nulle est absorbante, donc idempotente. Par (2), le carré de $M_{i,j}$ vaut $M_{i,i}$ si $i=j$. Sinon il vaut $0_n$ et diffère de la matrice initiale. **Les idempotents de $B_n$ sont exactement $0_n$ et les $M_{i,i}$.**
+La matrice nulle est absorbante, donc idempotente. Par (2), le carré de $M_{i,j}$ vaut $M_{i,i}$ si $i=j$. Sinon il vaut $0_n$ et diffère de la matrice initiale.
+
+**Les idempotents de $B_n$ sont exactement $0_n$ et les $M_{i,i}$.**
 
 > [!PIEGE]
 > Une matrice dont le carré est nul n'est idempotente que si elle est elle-même nulle. Il faut comparer le carré à la matrice initiale.
@@ -463,11 +481,15 @@ $$
 \boxed{M_{A,B}=M_{i,\ell}}.
 $$
 
-Par (2), $AB$ vaut cette matrice si $j=k$ et vaut zéro sinon. Pour $x=0_n$, le produit $AxB$ est nul. Si $x=M_{p,q}$, un produit non nul exige à la fois $j=p$ et $q=k$. Ces deux conditions réunies donnent précisément $M_{i,\ell}$. Les deux produits appartiennent bien à $\{0_n,M_{A,B}\}$.
+Par (2), $AB$ vaut cette matrice si $j=k$ et vaut zéro sinon. Pour $x=0_n$, le produit $AxB$ est nul.
+
+Si $x=M_{p,q}$, un produit non nul exige à la fois $j=p$ et $q=k$. Ces deux conditions réunies donnent précisément $M_{i,\ell}$. Les deux produits appartiennent bien à $\{0_n,M_{A,B}\}$.
 
 Enfin, $BA\ne 0_n$ impose $\ell=i$. La matrice choisie est alors $M_{i,i}$, **idempotente** par Q19.
 
-Dans $B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut pourtant intercaler $M_{2,3}$ et obtenir $M_{1,1}$. Le produit $BA$ vaut $M_{3,2}$, ce qui est compatible avec l'idempotence de la matrice choisie.
+Dans $B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut pourtant intercaler $M_{2,3}$ et obtenir $M_{1,1}$.
+
+Le produit $BA$ vaut $M_{3,2}$, ce qui est compatible avec l'idempotence de la matrice choisie.
 
 > [!PIEGE]
 > Choisir systématiquement $AB$ pour matrice $M_{A,B}$ ferait échouer l'exemple précédent. Un élément intermédiaire peut rendre le produit non nul.
@@ -475,7 +497,7 @@ Dans $B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut
 ### Q23
 
 > [!INDICATION]
-> Repérer le morceau $bu_i a$ entre deux occurrences successives de $ab$. Pourquoi son image ne peut-elle pas être nulle ?
+> Repérer le morceau $bu_i a$ entre deux occurrences consécutives de $ab$ dans la décomposition (3). Pourquoi son image ne peut-elle pas être nulle ?
 
 > [!INDICATION]
 > Choisir l'ordre des deux matrices de Q22 pour que le produit inverse corresponde à un facteur déjà présent dans $w$.
@@ -484,7 +506,9 @@ Dans $B_3$, prenons $A=M_{1,2}$ et $B=M_{3,1}$. Le produit $AB$ est nul. On peut
 
 Tout facteur non vide de $w$ a une image non nulle, car un facteur d'image nulle annulerait le produit entier. En particulier, $\varphi(ab)\ne 0_n$. Il existe donc des indices $s,t,u$ tels que $\varphi(a)=M_{s,t}$ et $\varphi(b)=M_{t,u}$.
 
-Appliquons Q22 avec $A=\varphi(b)$ et $B=\varphi(a)$. Chacun des $k$ facteurs $bu_i a$ va de la seconde lettre d'une occurrence choisie de $ab$ à la première de la suivante. Son image est $AB$ si $u_i$ est vide, et $A\varphi(u_i)B$ sinon. Comme elle est non nulle, Q22 donne
+Appliquons Q22 avec $A=\varphi(b)$ et $B=\varphi(a)$. Chacun des $k$ facteurs $bu_i a$ va de la seconde lettre d'une occurrence choisie de $ab$ à la première de la suivante.
+
+Son image est $AB$ si $u_i$ est vide, et $A\varphi(u_i)B$ sinon. Comme elle est non nulle, Q22 donne
 
 $$
 \boxed{\varphi(bu_i a)=M_{t,t}}.
@@ -513,7 +537,9 @@ $$
 
 Pour chacun des $k$ blocs intérieurs, prenons $D_i=((b,A_i),a)$, de hauteur $h_i+2$. Le dernier morceau a pour arbre $E=(b,A_{k+1})$, de hauteur $h_{k+1}+1$.
 
-Posons $H=\max(h_1,\ldots,h_{k+1})$. Si $k=1$, prenons $D=D_1$. Si $k=2$, prenons $D=(D_1,D_2)$. Si $k\ge 3$, réunissons dans l'ordre les $D_i$ sous une même racine, ce qui est permis par Q23. Dans tous les cas $D$ a hauteur au plus $H+3$.
+Posons $H=\max(h_1,\ldots,h_{k+1})$. Si $k=1$, prenons $D=D_1$. Si $k=2$, prenons $D=(D_1,D_2)$.
+
+Si $k\ge 3$, réunissons dans l'ordre les $D_i$ sous une même racine, ce qui est permis par Q23. Dans tous les cas $D$ a hauteur au plus $H+3$.
 
 **L'arbre $(a,(D,E))$ convient.** À chaque nœud interne, on inscrit la concaténation des mots de ses enfants. La lecture des feuilles redonne $w$ et les deux derniers raccords sont binaires. Sa hauteur vérifie
 
@@ -548,13 +574,17 @@ Le dernier bloc est construit séparément. Sa hauteur est au plus $H+1$, donc i
 
 Soit $D(z)$ l'ensemble des facteurs distincts de longueur deux de $z$. Posons $d(z)=|D(z)|$. Montrons par récurrence forte sur $d(w)$ que tout mot non vide d'image non nulle admet un arbre de hauteur au plus $5d(w)$.
 
-Si $d(w)=0$, le mot est une lettre et la hauteur zéro convient. Sinon, prenons pour $ab$ les deux premières lettres de $w$. Après cette première occurrence, retenons à chaque fois la première occurrence de $ab$ dans le suffixe restant, puis reprenons après elle. On obtient (3), y compris si $a=b$. Aucun des $u_i$ ne contient $ab$ et chacun est facteur de $w$ s'il est non vide. Donc
+Si $d(w)=0$, le mot est une lettre et la hauteur zéro convient. Sinon, prenons pour $ab$ les deux premières lettres de $w$. Après cette première occurrence, retenons à chaque fois la première occurrence de $ab$ dans le suffixe restant, puis reprenons après elle.
+
+On obtient (3), y compris si $a=b$. Aucun des $u_i$ ne contient $ab$ et chacun est facteur de $w$ s'il est non vide. Donc
 
 $$
 D(u_i)\subseteq D(w)\setminus\{ab\}.
 $$
 
-Tout $u_i$ non vide a une image non nulle et vérifie $d(u_i)\le d(w)-1$. La récurrence donne un arbre de hauteur au plus $5(d(w)-1)$ pour chacun. Pour les $u_i$ vides, la hauteur conventionnelle zéro vérifie aussi cette borne. Par Q24 et son extension admise, y compris pour $k=0$, l'assemblage ajoute au plus cinq niveaux. La hauteur obtenue est donc au plus $5+5(d(w)-1)$, soit $5d(w)$.
+Tout $u_i$ non vide a une image non nulle et vérifie $d(u_i)\le d(w)-1$. La récurrence donne un arbre de hauteur au plus $5(d(w)-1)$ pour chacun. Pour les $u_i$ vides, la hauteur conventionnelle zéro vérifie aussi cette borne.
+
+Par Q24 et son extension admise, y compris pour $k=0$, l'assemblage ajoute au plus cinq niveaux. La hauteur obtenue est donc au plus $5+5(d(w)-1)$, soit $5d(w)$.
 
 Enfin $D(w)\subseteq\Sigma^2$. On peut donc choisir, indépendamment de $n$, de $\varphi$ et de $w$,
 
@@ -660,7 +690,9 @@ Sur l'exemple 11, les deux premiers facteurs $aa$ et $bab$ contiennent respectiv
 
 **Nouvelle représentation.** Pour la suite, $F$ est une partie du semi-groupe $S$. La valeur d'un nœud est l'image par $\varphi$ du facteur qu'il représente. Les intervalles des enfants forment, dans l'ordre, une partition de celui de leur parent.
 
-Le nœud $e$ représente le préfixe $ab$. Le nœud $f$ représente le dernier $a$ de $aba$. Chacun contient un seul $a$. Les enfants $g$ et $h$ de $e$ sont respectivement les feuilles des positions 1 et 2. On obtient les six résultats suivants.
+Le nœud $e$ représente le préfixe $ab$. Le nœud $f$ représente le dernier $a$ de $aba$. Chacun contient un seul $a$.
+
+Les enfants $g$ et $h$ de $e$ sont respectivement les feuilles des positions 1 et 2. On obtient les six résultats suivants.
 
 | Appel | Résultat |
 |---|---|
@@ -693,7 +725,9 @@ Une feuille $n$ correspond à une seule lettre, à la position $I$. Le seul inte
 
 #### Solution
 
-À la ligne 13, le test de la ligne 7 a échoué. Les enfants couvrant des intervalles consécutifs et ordonnés, on a $\ell<r$. L'intervalle de l'enfant $f$ contient $i$ et se termine en $p$. L'intervalle $[i,p]$ est donc non vide et inclus dans celui de $f$. L'hypothèse $HR_w(f)$ appliquée à l'appel de la ligne 13 donne, à son retour,
+À la ligne 13, le test de la ligne 7 a échoué. Les enfants couvrant des intervalles consécutifs et ordonnés, on a $\ell<r$. L'intervalle de l'enfant $f$ contient $i$ et se termine en $p$.
+
+L'intervalle $[i,p]$ est donc non vide et inclus dans celui de $f$. L'hypothèse $HR_w(f)$ appliquée à l'appel de la ligne 13 donne, à son retour,
 
 $$
 \boxed{v_f=\varphi(w[i..p])}.
@@ -731,7 +765,7 @@ $$
 
 Or $\Psi_a(ba)=1$. Ce contre-exemple satisfait bien les hypothèses sur les enfants, car toute requête dans $ab$ porte sur le nœud entier ou sur une feuille.
 
-**On corrige la ligne 15 en testant $r=\ell+1$**, conformément à son commentaire. Pour deux enfants adjacents, la ligne 16 renvoie alors le produit des deux morceaux contigus.
+**On corrige la ligne 15 en testant $r=\ell+1$**, conformément à son commentaire. Pour deux enfants adjacents, la ligne 16 renvoie alors le produit des images des deux morceaux contigus. Par Q30 et la propriété de morphisme, ce produit est l’image du facteur demandé.
 
 À la ligne 18 ainsi atteinte, $r\ge\ell+2$. Le nœud a au moins trois enfants. Leurs images sont donc toutes égales à un même idempotent $e$. Le morceau central $w[p+1..q-1]$ est constitué des $r-\ell-1$ enfants entiers intermédiaires. Ce nombre est au moins 1. Comme chaque multiplication par une nouvelle copie de $e$ conserve $e$, on a
 
@@ -769,7 +803,9 @@ def CalculePhi(n, i, j):
     return produit(produit(vf, milieu), vg)
 ```
 
-**Exemple avec deux enfants intermédiaires.** Pour $a^8$, prenons quatre blocs $aa$ sous la racine et demandons les positions 2 à 7. La requête lit un $a$ dans le premier enfant, deux enfants $aa$ en entier et un $a$ dans le dernier. Le milieu a pour image $0\oplus 0$, donc 0. Le calcul donne $1\oplus 0\oplus 1$, soit 0, comme attendu pour six lettres $a$.
+**Exemple avec deux enfants intermédiaires.** Pour $a^8$, prenons quatre blocs $aa$ sous la racine et demandons les positions 2 à 7. La requête lit un $a$ dans le premier enfant, deux enfants $aa$ en entier et un $a$ dans le dernier.
+
+Le milieu a pour image $0\oplus 0$, donc 0. Le calcul donne $1\oplus 0\oplus 1$, soit 0, comme attendu pour six lettres $a$.
 
 > [!PIEGE]
 > L'idempotence concerne les images des enfants entiers. Le suffixe et le préfixe aux extrémités peuvent avoir d'autres images. Il faut garder les deux appels récursifs. À l'inverse, parcourir les enfants du milieu un par un ferait dépendre le temps du nombre d'enfants du nœud.

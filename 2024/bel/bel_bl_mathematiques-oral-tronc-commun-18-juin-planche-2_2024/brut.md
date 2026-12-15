@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La planche comporte deux exercices indépendants à présenter dans l’ordre de son choix, après 90 minutes de préparation. Le premier étudie la croissance et le comportement asymptotique d’une suite récurrente. Le second établit la diagonalisabilité d’un endomorphisme à partir d’une équation polynomiale.

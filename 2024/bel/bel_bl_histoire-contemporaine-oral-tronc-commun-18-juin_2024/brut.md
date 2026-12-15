@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le relevé de l’oral du 18 juin 2024 réunit huit paires de sujets, chacune associant un intitulé sur la France et un intitulé d’histoire internationale ou européenne. Les seize exposés suivent l’ordre du relevé, de gauche à droite pour chaque paire. Chaque exposé répond à un seul intitulé.
 
 ## Sujet 1 — Être résistant en France 1940-1945
 
-**Problématique** : Comment une décision de désobéir, d’abord prise dans l’isolement, conduit-elle à des formes collectives d’action qui pèsent sur la Libération et la reconstruction politique de la France ?
+**Problématique** : Comment une décision de désobéir, parfois prise dans l’isolement, conduit-elle à des formes collectives d’action qui pèsent sur la Libération et la reconstruction politique de la France ?
 
 Le 27 mai 1943, des représentants de mouvements clandestins, de partis et de syndicats se réunissent à Paris autour de Jean Moulin. La composition du Conseil national de la Résistance, fondé ce jour-là, donne la mesure du chemin parcouru depuis la défaite de 1940. Être résistant, dans la France métropolitaine occupée, signifie s’engager sciemment dans des actions qui contrarient l’occupant ou le régime de Vichy. Cet engagement revêt des formes civiles et militaires et s’appuie aussi sur des liens avec la France libre. Il faut partir des décisions prises dans la défaite, puis montrer comment elles s’organisent dans la clandestinité et débouchent sur une participation à la Libération.
 
@@ -30,7 +32,7 @@ Les trajectoires restent diverses. Au sein du réseau Alliance, Marie-Madeleine 
 
 En 1944, l’engagement change à nouveau de forme. Le regroupement des formations armées dans les Forces françaises de l’intérieur facilite leur participation aux opérations de Libération. À Paris, en août, l’insurrection précède l’entrée de la 2e division blindée. À l’inverse, l’offensive allemande contre le maquis du Vercors, en juillet, montre le danger d’une concentration de forces clandestines en l’absence de soutien suffisant. La contribution des résistants dépend ainsi de l’implantation locale et de l’avancée des armées alliées.
 
-Le programme adopté par le Conseil national de la Résistance en mars 1944 lie la libération du territoire au rétablissement des libertés et à des réformes sociales. Des résistants rejoignent l’armée régulière ou assument des responsabilités à la Libération, tandis que les déportés survivants commencent à rentrer en 1945. L’accès aux responsabilités et à la reconnaissance publique varie selon les parcours et les fonctions exercées dans la clandestinité.
+Le programme adopté par le Conseil national de la Résistance en mars 1944 lie la libération du territoire au rétablissement des libertés et à des réformes sociales. Des résistants rejoignent l’armée régulière ou assument des responsabilités à la Libération, tandis que les déportés survivants commencent à rentrer en 1945. La résistante communiste Marie-Claude Vaillant-Couturier, rescapée d’Auschwitz et de Ravensbrück, est élue à l’Assemblée constituante en octobre 1945. L’accès aux responsabilités et à la reconnaissance publique varie selon les parcours et les fonctions exercées dans la clandestinité.
 
 * * *
 
@@ -58,7 +60,7 @@ Un même procédé s’avère plus difficile à appliquer à la défense. Le pro
 
 Après la conférence de Messine de 1955, le comité présidé par le Belge Paul-Henri Spaak prépare le travail qui aboutit aux traités de Rome de 1957. La Communauté économique européenne élargit l’intégration à la formation d’un marché commun et Euratom l’étend à la coopération nucléaire civile. L’initiative des États du Benelux et le rôle du comité Spaak montrent que la relance exigeait des promoteurs différents de ceux de mai 1950.
 
-La mémoire a privilégié des personnalités capables d’incarner ces décisions. La mise en avant de la réconciliation franco-allemande éclaire l’importance de Schuman et d’Adenauer. Elle laisse moins de place aux fédéralistes, aux administrations et aux débats de ratification. En 1979, l’ouverture de la première session du Parlement européen élu au suffrage universel direct par sa doyenne Louise Weiss, engagée depuis l’entre-deux-guerres en faveur de la coopération européenne, rappelle que d’autres trajectoires ont contribué à l’Europe politique.
+La mémoire a privilégié des personnalités capables d’incarner ces décisions. La mise en avant de la réconciliation franco-allemande éclaire l’importance de Schuman et d’Adenauer. En 1985, le Conseil européen de Milan choisit pour Journée de l’Europe le 9 mai, anniversaire de la déclaration Schuman. Cette commémoration laisse moins de place aux fédéralistes, aux administrations et aux débats de ratification. En 1979, l’ouverture de la première session du Parlement européen élu au suffrage universel direct par sa doyenne Louise Weiss, engagée depuis l’entre-deux-guerres en faveur de la coopération européenne, rappelle que d’autres trajectoires ont contribué à l’Europe politique.
 
 * * *
 
@@ -74,7 +76,7 @@ En août 1914, le président du Conseil René Viviani demande aux femmes de pour
 
 À la fin du XIXe siècle, la ferme familiale articule production, consommation et transmission du patrimoine. Dans des régions d’élevage et de polyculture de l’Ouest, la traite et le soin de la basse-cour occupent une partie des femmes. La vente de beurre, d’œufs ou de volailles sur les marchés peut leur donner prise sur des recettes régulières. Le travail saisonnier des champs s’ajoute à l’entretien du foyer et au soin des enfants. Des femmes travaillent aussi à gages ou à la journée. Le salariat, la participation au travail familial et la direction d’une ferme donnent ainsi des accès très différents au revenu et aux décisions.
 
-L’instruction primaire obligatoire à partir de 1882 élargit les possibilités offertes aux jeunes filles, mais la division du travail dans les familles continue de peser sur les parcours. La loi de 1907 autorise les femmes mariées à disposer des produits de leur travail personnel. Sa portée immédiate est plus grande pour une salariée que pour une épouse dont l’activité agricole se fond dans le revenu commun de l’exploitation.
+L’instruction primaire obligatoire à partir de 1882 élargit les possibilités offertes aux jeunes filles, mais la division du travail dans les familles continue de peser sur les parcours. La loi de 1907 permet à une femme mariée de disposer du salaire qu’elle gagne dans une profession distincte de celle de son mari. Elle exclut les gains du travail commun des époux, cas fréquent dans les exploitations familiales.
 
 * * *
 
@@ -142,7 +144,7 @@ Les effets de cette ouverture sont inégaux. En 1964, Pierre Bourdieu et Jean-Cl
 
 La croissance rapide des effectifs donne une autre ampleur à l’action collective. Au printemps 1968, les mobilisations de Nanterre et de la Sorbonne débordent les revendications propres à l’université. Leur rencontre avec les grèves de salariés produit une crise nationale. La loi Faure de novembre 1968 développe ensuite l’autonomie des universités et la participation des étudiants à leurs instances. Elle apporte une réponse institutionnelle aux critiques du fonctionnement universitaire.
 
-Dans les années 1980, la diversité des trajectoires s’accentue avec la poursuite de l’ouverture du supérieur. Certains étudiants prolongent leurs études ou travaillent pour financer leur formation. Les perspectives professionnelles varient avec le diplôme obtenu et le secteur où il est reconnu. Le mouvement de 1986 contre la sélection et la différenciation des droits d’inscription témoigne de l’importance acquise par l’accès à l’université. Il montre aussi qu’une cause commune peut fédérer des conditions d’étude hétérogènes.
+Dans les années 1980, la diversité des trajectoires s’accentue avec la poursuite de l’ouverture du supérieur. De 1960 à 1990, les effectifs de l’enseignement supérieur passent de 310 000 à près de 1,72 million. Certains étudiants prolongent leurs études ou travaillent pour financer leur formation. Les perspectives professionnelles varient avec le diplôme obtenu et le secteur où il est reconnu. Après deux ans d’études, le diplôme universitaire de technologie prépare à exercer un métier de technicien supérieur, tandis que le diplôme d’études universitaires générales ouvre notamment la voie à la licence. Le mouvement de 1986 contre la sélection et la différenciation des droits d’inscription témoigne de l’importance acquise par l’accès à l’université. Il montre aussi qu’une cause commune peut fédérer des conditions d’étude hétérogènes.
 
 * * *
 
@@ -170,7 +172,7 @@ La construction du Mur à partir du 13 août 1961 freine le départ de la popula
 
 En 1989, l’émigration par d’autres pays d’Europe centrale et les manifestations en RDA mettent en difficulté le régime. L’ouverture des passages à Berlin le 9 novembre précède le règlement international de la question allemande. Le traité signé par les deux États allemands et les quatre puissances en septembre 1990 prépare le rétablissement de la pleine souveraineté allemande. La réunification du 3 octobre 1990 rend à Berlin son unité administrative et son statut de capitale.
 
-La décision de transférer le siège du Parlement et du gouvernement, votée en 1991, se concrétise à la fin des années 1990. Le retour du Bundestag au Reichstag en 1999 inscrit la République fédérale dans une histoire urbaine longue. Dans le même temps, les restructurations économiques dans l’Est de la ville et la recomposition du centre montrent que le rétablissement de l’unité politique précède l’atténuation des différences sociales héritées de la division.
+La décision de transférer le siège du Parlement et du gouvernement, votée en 1991, se concrétise à la fin des années 1990. L’installation durable du Bundestag au palais du Reichstag en 1999 inscrit la République fédérale dans une histoire urbaine longue. Dans le même temps, les restructurations économiques dans l’Est de la ville et la recomposition du centre montrent que le rétablissement de l’unité politique précède l’atténuation des différences sociales héritées de la division.
 
 * * *
 
@@ -192,13 +194,13 @@ La crise des années 1930 élargit le phénomène tout en révélant ses formes 
 
 Après la Libération, l’essor de la production et le développement du salariat stabilisent l’emploi de nombreux actifs. Des pertes d’emploi subsistent, notamment dans les bassins industriels en reconversion. En 1958, les partenaires sociaux concluent une convention qui met en place l’assurance chômage interprofessionnelle, gérée par l’Unédic et les Assédic. La prise en charge repose dès lors, pour les salariés couverts, sur un droit lié à leur parcours professionnel. Les personnes qui arrivent sur le marché du travail et celles dont le parcours est discontinu disposent de droits plus restreints.
 
-La création de l’Agence nationale pour l’emploi en 1967 traduit la volonté d’organiser le placement et de rapprocher offres et demandes. Les organismes assument des fonctions différentes. L’inscription comme demandeur d’emploi enregistre une démarche auprès de l’administration, tandis que le versement d’une allocation dépend des règles d’assurance. Les enquêtes sur l’emploi permettent à leur tour de compter certaines personnes sans emploi qui n’ont pas engagé de démarche d’inscription.
+En 1967, la création de l’Agence nationale pour l’emploi réorganise le service public du placement, dont l’État détient en principe le monopole depuis 1945. L’Agence rapproche offres et demandes d’emploi. Les organismes assument des fonctions différentes. L’inscription comme demandeur d’emploi enregistre une démarche auprès de l’administration, tandis que le versement d’une allocation d’assurance dépend des droits acquis par le salarié. Les enquêtes sur l’emploi permettent à leur tour de compter certaines personnes sans emploi qui n’ont pas engagé de démarche d’inscription.
 
 * * *
 
-À partir du milieu des années 1970, le ralentissement économique et les restructurations industrielles font du chômage une expérience durable dans de nombreux territoires. Les suppressions d’emplois dans la sidérurgie lorraine illustrent la difficulté de retrouver sur place un travail correspondant à une qualification industrielle. L’accès au premier emploi devient aussi plus incertain. La durée de la privation d’emploi et la succession d’activités courtes transforment les effets du chômage sur les ménages.
+À partir du milieu des années 1970, le ralentissement économique et les restructurations industrielles font du chômage une expérience durable dans de nombreux territoires. Au sens du Bureau international du travail, le taux de chômage passe en France de 3,6 % de la population active en 1975 à 9,1 % en 1985. Les suppressions d’emplois dans la sidérurgie lorraine illustrent la difficulté de retrouver sur place un travail correspondant à une qualification industrielle. L’accès au premier emploi devient aussi plus incertain. La durée de la privation d’emploi et la succession d’activités courtes transforment les effets du chômage sur les ménages.
 
-Les politiques combinent alors indemnisation, formation et mesures ciblées. Les travaux d’utilité collective, lancés en 1984, s’adressent à des jeunes dont l’entrée dans l’emploi est difficile. Le revenu minimum d’insertion, institué en 1988, répond à la précarité des ressources sous condition et associe une allocation à un objectif d’insertion. Sa création révèle que la protection liée à l’emploi passé laisse hors de son champ une part du problème social.
+Les politiques combinent alors indemnisation, formation et mesures ciblées. En 1984, la réforme de l’indemnisation distingue deux régimes. Les cotisations des employeurs et des salariés financent l’assurance chômage et l’État finance le régime de solidarité. Les travaux d’utilité collective, lancés la même année, s’adressent à des jeunes dont l’entrée dans l’emploi est difficile. Le revenu minimum d’insertion, institué en 1988, associe une allocation sous condition de ressources à un objectif d’insertion. Sa création révèle que la protection liée à l’emploi passé laisse hors de son champ une part du problème social.
 
 * * *
 
@@ -226,7 +228,7 @@ Dans les années 1960 et 1970, l’indépendance économique devient un enjeu ce
 
 Chaque État conserve ses priorités de sécurité. L’Inde signe un traité d’amitié et de coopération avec l’URSS en 1971, alors que s’aggrave la crise qui débouche sur l’indépendance du Bangladesh. Ce rapprochement n’empêche pas l’Inde de demeurer un acteur central du mouvement. Au sommet de La Havane en 1979, les dirigeants cubains et yougoslaves s’opposent sur les rapports à entretenir avec le bloc soviétique. Les intérêts communs créent donc des occasions de coopération, tandis que les choix stratégiques continuent de diviser.
 
-La guerre opposant l’Iran et l’Irak de 1980 à 1988, tous deux membres du mouvement, montre la difficulté à contenir les conflits régionaux. La crise de la dette accentue la vulnérabilité financière de nombreux pays. Au tournant des années 1990, la disparition prochaine des deux blocs retire au mouvement une référence structurante. Les revendications d’autonomie politique et économique conservent cependant leur portée.
+La guerre opposant l’Iran et l’Irak de 1980 à 1988, tous deux membres du mouvement, montre la difficulté à contenir les conflits régionaux. La crise de la dette accentue la vulnérabilité financière de nombreux pays. Au tournant des années 1990, la fin de la bipolarité retire au mouvement une référence structurante. Les revendications d’autonomie politique et économique conservent cependant leur portée.
 
 * * *
 
@@ -254,7 +256,7 @@ Le regain des naissances de l’après-guerre et la réduction de la mortalité 
 
 À partir du milieu des années 1960, la fécondité baisse à nouveau. La diffusion de la contraception et l’évolution des projets familiaux modifient les calendriers de naissance. La loi Neuwirth de 1967 autorise la contraception et celle de 1975, portée par Simone Veil, ouvre l’accès à l’interruption volontaire de grossesse sous conditions. Ces réformes élargissent la capacité de décision des femmes dans un contexte où leur scolarisation et leur activité salariée progressent.
 
-L’allongement de la vie accroît le nombre d’années vécues après le travail. Les maladies chroniques prennent une place importante et les inégalités de mortalité demeurent fortes selon le sexe, la profession et les conditions de vie. Dans les années 1980, le sida confronte les malades et leurs proches aux limites des traitements et à la stigmatisation. La création de l’association AIDES en 1984 manifeste la capacité d’action collective des personnes concernées devant un risque nouveau.
+L’allongement de la vie accroît le nombre d’années vécues après le travail. Les maladies chroniques prennent une place importante et les inégalités de mortalité demeurent fortes selon le sexe, la profession et les conditions de vie. En France métropolitaine, sur la période 1976-1984, un homme de 35 ans peut espérer vivre encore 41,7 ans s’il est cadre et 35,7 ans s’il est ouvrier. Dans les années 1980, le sida confronte les malades et leurs proches aux limites des traitements et à la stigmatisation. La création de l’association AIDES en 1984 manifeste la capacité d’action collective des personnes concernées devant un risque nouveau.
 
 * * *
 
@@ -270,7 +272,7 @@ En octobre 1962, la crise de Cuba conduit les gouvernements américain et sovié
 
 En août 1945, les États-Unis emploient la bombe atomique à Hiroshima et à Nagasaki. Le Japon capitule dans un contexte où l’URSS est également entrée en guerre contre lui. L’essai soviétique de 1949 met fin au monopole américain. Lorsque les deux puissances acquièrent la capacité de riposter même après avoir subi une attaque, le risque d’une destruction en retour pèse sur la décision d’employer l’arme. La dissuasion repose sur ce calcul et sur la crédibilité que chaque camp attribue aux engagements de l’autre.
 
-La possession de l’arme donne aussi une marge de manœuvre à des alliés des superpuissances. Le Royaume-Uni procède à un premier essai en 1952, la France en 1960 et la Chine en 1964. La France veut conserver une décision autonome en matière de défense, comme le montre son retrait du commandement militaire intégré de l’OTAN en 1966, alors qu’elle demeure dans l’Alliance. Les alliés européens qui s’en remettent aux garanties américaines doivent, de leur côté, évaluer dans quelle mesure Washington prendrait pour eux le risque d’une riposte sur son propre territoire.
+La possession de l’arme donne aussi une marge de manœuvre à d’autres États. Le Royaume-Uni procède à un premier essai en 1952, la France en 1960 et la Chine en 1964, en pleine rupture sino-soviétique. La France veut conserver une décision autonome en matière de défense, comme le montre son retrait du commandement militaire intégré de l’OTAN en 1966, alors qu’elle demeure dans l’Alliance. Les alliés européens qui s’en remettent aux garanties américaines doivent, de leur côté, évaluer dans quelle mesure Washington prendrait pour eux le risque d’une riposte sur son propre territoire.
 
 * * *
 
@@ -310,7 +312,7 @@ Dans les années suivantes, des maoïstes cherchent à s’implanter dans les us
 
 Au tournant des années 1980, les restructurations économiques et le recul des grandes concentrations ouvrières fragilisent certains lieux d’implantation. La victoire de François Mitterrand en 1981 attire une partie de l’électorat de gauche, tandis que les organisations révolutionnaires poursuivent leur activité dans des syndicats et des collectifs. La violence clandestine d’Action directe relève d’une trajectoire minoritaire qui se distingue des stratégies syndicales et électorales de la plupart de ces organisations.
 
-La disparition de l’URSS en 1991 transforme les références disponibles, y compris pour les courants qui en avaient dénoncé le régime. Les conflits sociaux de 1995 et les mobilisations de sans-papiers en 1996 offrent des possibilités nouvelles d’intervention à des militants aux appartenances diverses. Aux élections européennes de 1999, la liste commune de Lutte ouvrière et de la Ligue communiste révolutionnaire obtient des élus. Une part de ces courants a donc trouvé des débouchés électoraux et associatifs bien après la séquence de 1968.
+À la présidentielle de 1988, Lutte ouvrière présente Arlette Laguiller, tandis que la Ligue communiste révolutionnaire soutient Pierre Juquin, dissident communiste. La disparition de l’URSS en 1991 transforme les références disponibles, y compris pour les courants qui en avaient dénoncé le régime. Plus tard dans la décennie, les conflits sociaux de 1995 et les mobilisations de sans-papiers en 1996 offrent des possibilités nouvelles d’intervention à des militants aux appartenances diverses. Aux élections européennes de 1999, la liste commune de Lutte ouvrière et de la Ligue communiste révolutionnaire obtient des élus. Une part de ces courants a donc trouvé des débouchés électoraux et associatifs bien après la séquence de 1968.
 
 * * *
 
@@ -338,11 +340,11 @@ Le développement économique et la lutte contre le racisme prennent aussi une i
 
 L’amélioration des rapports entre les États-Unis et l’URSS à la fin des années 1980 élargit les possibilités d’accord. Des observateurs des Nations unies surveillent à partir de 1988 le cessez-le-feu entre l’Iran et l’Irak. En Namibie, l’organisation accompagne la transition, contrôle la régularité du processus électoral de 1989 et contribue à l’accession à l’indépendance en 1990. L’accompagnement d’un règlement politique prolonge alors les fonctions plus classiques d’observation.
 
-Lorsque l’Irak envahit le Koweït en août 1990, le Conseil de sécurité condamne l’agression puis impose des sanctions. En novembre, la résolution 678 autorise les États qui coopèrent avec le Koweït à employer la force si l’Irak ne se retire pas avant l’échéance fixée. Cette décision démultiplie la capacité d’action du Conseil par l’intermédiaire des États, dont il dépend toujours pour l’exécution.
+Lorsque l’Irak envahit le Koweït en août 1990, le Conseil de sécurité condamne l’agression puis impose des sanctions. En novembre, la résolution 678, adoptée malgré l’abstention de la Chine, autorise les États qui coopèrent avec le Koweït à employer la force si l’Irak ne se retire pas avant l’échéance fixée. Cette décision démultiplie la capacité d’action du Conseil par l’intermédiaire des États, dont il dépend toujours pour l’exécution.
 
 * * *
 
-Entre 1945 et 1990, l’ONU devient une enceinte où se négocient les règles de la coexistence et un cadre d’action pour des missions concrètes. Son efficacité varie avec le consentement des États, les pouvoirs de ses organes et les moyens de mise en œuvre disponibles. L’élargissement de ses missions atteste sa capacité d’adaptation, tandis que la nécessité d’un accord entre grandes puissances continue de déterminer ses possibilités en matière de sécurité.
+Entre 1945 et 1990, l’ONU devient une enceinte où se négocient les règles de la coexistence et un cadre d’action pour des missions concrètes. Son efficacité varie avec le consentement des États, les pouvoirs de ses organes et les moyens de mise en œuvre disponibles. L’élargissement de ses missions atteste sa capacité d’adaptation, tandis que les décisions de fond du Conseil de sécurité exigent une majorité suffisante et l’absence de veto d’un membre permanent.
 
 ## Sujet 13 — Les mutations du protestantisme en France 1870-1990
 
@@ -366,11 +368,11 @@ Les engagements sociaux évoluent eux aussi. À la fin du XIXe siècle, le chris
 
 Après 1945, les rapprochements entre les confessions chrétiennes changent la place des Églises. Des protestants français participent au Conseil œcuménique des Églises, fondé en 1948. Dans les années 1960, le concile Vatican II accroît les possibilités de dialogue avec des catholiques. Dans l’Église réformée de France, l’accès des femmes au ministère pastoral s’élargit durant la même décennie. La recomposition touche ainsi à la fois les relations interconfessionnelles et la répartition des responsabilités à l’intérieur des Églises.
 
-La sécularisation fragilise certaines formes de transmission familiale et la fréquentation régulière dans une partie des Églises historiques. Parallèlement, des communautés évangéliques et pentecôtistes se développent par des conversions et de nouvelles implantations. Dans les années 1950 et 1960, l’essor d’un mouvement pentecôtiste parmi des populations tsiganes montre que des formes nouvelles d’engagement peuvent se développer dans des milieux jusque-là peu représentés dans les Églises établies.
+La sécularisation fragilise certaines formes de transmission familiale et la fréquentation régulière dans une partie des Églises historiques. Parallèlement, des communautés évangéliques et pentecôtistes se développent par des conversions et de nouvelles implantations. Dans les années 1950 et 1960, l’essor d’un mouvement pentecôtiste parmi des populations tsiganes montre que des formes nouvelles d’engagement peuvent se développer dans des milieux jusque-là peu représentés dans les Églises établies. En 1975, la Mission évangélique des Tziganes de France entre dans la Fédération protestante de France. À partir de 1983, elle y développe une aumônerie auprès des détenus tsiganes.
 
 * * *
 
-De 1870 à 1990, les protestantismes français réorganisent leur présence publique et diversifient leurs modes de transmission. La consolidation d’institutions communes, la coopération avec d’autres confessions et l’essor de nouvelles communautés se produisent à des rythmes différents. La sécularisation prend dès lors des effets variables suivant les territoires, les générations et les traditions religieuses.
+De 1870 à 1990, les protestantismes français réorganisent leur présence publique et diversifient leurs modes de transmission. La consolidation d’institutions communes, la coopération avec d’autres confessions et l’essor de nouvelles communautés se produisent à des rythmes différents. La sécularisation produit dès lors des effets variables suivant les territoires, les générations et les traditions religieuses.
 
 ## Sujet 14 — Les guerres de décolonisation dans le monde 1945-1975
 
@@ -380,7 +382,7 @@ En 1954, la défaite française de Diên Biên Phu accélère le règlement nég
 
 * * *
 
-En 1945, la défaite du Japon ouvre un vide de pouvoir dans plusieurs territoires asiatiques, alors que les empires européens cherchent à revenir. Sukarno et Mohammad Hatta proclament l’indépendance indonésienne en août. Les offensives néerlandaises de 1947 et 1948 se heurtent à la résistance des républicains et sont suivies de pressions diplomatiques croissantes, notamment américaines. En décembre 1949, les Pays-Bas transfèrent la souveraineté à un État fédéral indonésien, à l’exception de la Nouvelle-Guinée occidentale. Les indépendantistes ont obtenu un interlocuteur et une reconnaissance qu’une victoire locale de l’armée néerlandaise ne suffisait plus à empêcher.
+En 1945, la défaite du Japon ouvre un vide de pouvoir dans plusieurs territoires asiatiques, alors que les empires européens cherchent à revenir. Sukarno et Mohammad Hatta proclament l’indépendance indonésienne en août. Les offensives néerlandaises de 1947 et 1948 se heurtent à la résistance des républicains et sont suivies de pressions diplomatiques croissantes, notamment américaines. En décembre 1949, les Pays-Bas transfèrent la souveraineté à un État fédéral indonésien, à l’exception de la Nouvelle-Guinée occidentale. Malgré les succès militaires néerlandais, les républicains se sont imposés comme interlocuteurs des Pays-Bas à la conférence de La Haye en 1949.
 
 En Indochine, Hô Chi Minh proclame la République démocratique du Vietnam en septembre 1945. La guerre avec la France éclate à la fin de 1946. Après 1949, le soutien de la Chine populaire au Việt Minh et l’aide américaine croissante à la France donnent au conflit une dimension de guerre froide. Après Diên Biên Phu, les accords de Genève de 1954 mettent fin à la guerre avec la France et fixent une ligne provisoire de regroupement militaire au Vietnam. Le conflit se prolonge ensuite dans un autre cadre, fait d’affrontements entre pouvoirs vietnamiens et d’une intervention croissante des États-Unis.
 
@@ -392,9 +394,9 @@ En Algérie, l’insurrection du FLN commence en 1954 sur un territoire dont une
 
 * * *
 
-Dans les colonies portugaises, les guerres commencent en Angola en 1961, en Guinée portugaise en 1963 et au Mozambique en 1964. La durée et le coût des fronts africains fragilisent le régime portugais et pèsent sur la mobilisation des officiers qui le renversent en avril 1974. Lisbonne reconnaît l’indépendance de la Guinée-Bissau en 1974, puis le Mozambique et l’Angola accèdent à la souveraineté en 1975.
+Dans les colonies portugaises, les guerres commencent en Angola en 1961, en Guinée portugaise en 1963 et au Mozambique en 1964. La durée et le coût des fronts africains fragilisent le régime portugais et pèsent sur la mobilisation des officiers qui le renversent en avril 1974. En septembre 1974, Lisbonne reconnaît l’indépendance de la Guinée-Bissau, proclamée en 1973. Le Mozambique et l’Angola accèdent à la souveraineté en 1975.
 
-En Angola, les mouvements rivaux entrent en guerre pour le contrôle de l’État. L’intervention de forces sud-africaines et cubaines dès 1975 montre comment un conflit issu de la décolonisation se recompose autour d’intérêts régionaux et des alliances de guerre froide. Au Vietnam, la prise de Saïgon par les forces nord-vietnamiennes en avril 1975 intervient après le retrait américain prévu par les accords de Paris de 1973. L’issue de ces affrontements postérieurs à la tutelle coloniale décide aussi de la forme du pouvoir indépendant.
+En Angola, les mouvements rivaux se disputent le contrôle de l’État dès avant l’indépendance du 11 novembre 1975. L’intervention de forces sud-africaines et cubaines dès 1975 montre comment un conflit issu de la décolonisation se recompose autour d’intérêts régionaux et des alliances de guerre froide. Au Vietnam, la prise de Saïgon par les forces nord-vietnamiennes en avril 1975 intervient après le retrait américain prévu par les accords de Paris de 1973. La guerre s’achève alors au Vietnam, tandis qu’en Angola la guerre civile se poursuit après le transfert de souveraineté.
 
 * * *
 
@@ -404,11 +406,11 @@ Les guerres de décolonisation ont pour enjeu commun le transfert de la souverai
 
 **Problématique** : Comment des organisations fondées pour défendre des intérêts professionnels sont-elles devenues des acteurs reconnus de la régulation du travail, et qu’est-ce qui a limité leur capacité à représenter les salariés ?
 
-En juin 1936, les négociations de Matignon réunissent le patronat et la CGT sous l’arbitrage du gouvernement pendant une vague de grèves. Cette scène montre le double ressort du syndicalisme, l’organisation collective des travailleurs et la capacité à négocier en leur nom. Un syndicat défend des intérêts professionnels. Le syndicalisme désigne les pratiques de mobilisation, les formes d’organisation et les projets qui accompagnent cette défense. Du cadre ouvert par la loi des années 1880 à la crise des années 1980, on étudiera la formation des organisations, leur reconnaissance comme partenaires et l’épreuve des transformations du salariat.
+En juin 1936, les négociations de Matignon réunissent la Confédération générale de la production française, qui représente le patronat, et la CGT sous l’arbitrage du gouvernement pendant une vague de grèves. Cette scène montre le double ressort du syndicalisme, l’organisation collective des travailleurs et la capacité à négocier en leur nom. Un syndicat défend des intérêts professionnels. Le syndicalisme désigne les pratiques de mobilisation, les formes d’organisation et les projets qui accompagnent cette défense. Du cadre ouvert par la loi des années 1880 à la crise des années 1980, on étudiera la formation des organisations, leur reconnaissance comme partenaires et l’épreuve des transformations du salariat.
 
 * * *
 
-La loi Waldeck-Rousseau de 1884 légalise les syndicats professionnels. Les syndicats locaux et les Bourses du travail, qui assurent notamment le placement et la formation, favorisent les relations entre métiers. Fondée en 1895, la CGT met progressivement en commun l’action de fédérations professionnelles et de structures territoriales. La charte d’Amiens de 1906 affirme l’indépendance à l’égard des partis et associe l’obtention de meilleures conditions de travail à une perspective de transformation sociale. Elle rend possible le rassemblement de militants aux affiliations politiques différentes.
+La loi Waldeck-Rousseau de 1884 légalise les syndicats professionnels de salariés comme d’employeurs. Les syndicats locaux et les Bourses du travail, qui assurent notamment le placement et la formation, favorisent les relations entre métiers. Fondée en 1895, la CGT met progressivement en commun l’action de fédérations professionnelles et de structures territoriales. La charte d’Amiens de 1906 affirme l’indépendance à l’égard des partis et associe l’obtention de meilleures conditions de travail à une perspective de transformation sociale. Elle rend possible le rassemblement de militants aux affiliations politiques différentes.
 
 Les organisations se diversifient. La CFTC, fondée en 1919, s’inspire du christianisme social. La scission de 1921-1922 entre CGT et CGTU manifeste les conflits d’orientation ravivés par la révolution russe. Les trajectoires divergent aussi selon les secteurs et les statuts. La représentation syndicale se développe dans un espace où l’action des ouvriers qualifiés, celle des employés et celle des agents publics se heurtent à des obstacles différents.
 
@@ -416,13 +418,13 @@ Les organisations se diversifient. La CFTC, fondée en 1919, s’inspire du chri
 
 En 1936, la CGT se réunifie avant les grèves du Front populaire. Les accords Matignon entraînent des hausses salariales et reconnaissent des délégués dans les entreprises selon les conditions prévues par les accords. Les lois sur les congés payés et la durée du travail complètent cette avancée. Sous Vichy, la dissolution des confédérations et la Charte du travail de 1941 visent à remplacer le pluralisme syndical par un encadrement corporatif. Des syndicalistes poursuivent une activité clandestine et participent au Conseil national de la Résistance.
 
-À la Libération, la création des comités d’entreprise et le préambule de la Constitution de 1946 consolident l’intervention des salariés et le droit syndical. Les divisions réapparaissent cependant avec la guerre froide. La rupture au sein de la CGT débouche en 1948 sur la constitution de la CGT-Force ouvrière. En 1964, la majorité de la CFTC constitue la CFDT, tandis qu’une minorité maintient la CFTC. La reconnaissance publique des syndicats coexiste ainsi avec une représentation partagée entre des organisations concurrentes.
+À la Libération, la création des comités d’entreprise et le préambule de la Constitution de 1946 consolident l’intervention des salariés et le droit syndical. La représentation professionnelle dépasse le cadre du salariat. Fondée en 1946, la Fédération nationale des syndicats d’exploitants agricoles (FNSEA) défend notamment auprès de l’État des prix agricoles élevés. Les divisions réapparaissent cependant avec la guerre froide. La rupture au sein de la CGT débouche en 1948 sur la constitution de la CGT-Force ouvrière. En 1964, la majorité de la CFTC constitue la CFDT, tandis qu’une minorité maintient la CFTC. La reconnaissance publique des syndicats coexiste ainsi avec une représentation partagée entre des organisations concurrentes.
 
 * * *
 
 En mai et juin 1968, les grèves généralisent des revendications portées dans les lieux de travail et conduisent aux négociations de Grenelle. La loi de décembre 1968 reconnaît la section syndicale d’entreprise et renforce la présence des organisations dans la vie quotidienne du travail. Les lois Auroux de 1982 élargissent ensuite les droits d’expression des salariés et développent la négociation d’entreprise. Les syndicats disposent ainsi de moyens durables d’intervention.
 
-À partir du milieu des années 1970, le chômage, les fermetures industrielles et la diversification des contrats affaiblissent des formes d’implantation fondées sur des collectifs stables. Dans les services, les situations varient selon la taille de l’établissement et le statut des travailleurs. Les coordinations de grévistes apparues lors du mouvement des cheminots de 1986 montrent que des salariés peuvent aussi se donner des formes de représentation directe, en lien ou en concurrence avec les organisations existantes.
+À partir du milieu des années 1970, le chômage, les fermetures industrielles et la diversification des contrats affaiblissent des formes d’implantation fondées sur des collectifs stables. Les effectifs de la fédération CGT de la métallurgie sont estimés à 345 000 syndiqués en 1972 et à 180 000 en 1983. Dans les services, les situations varient selon la taille de l’établissement et le statut des travailleurs. Les coordinations de grévistes apparues lors du mouvement des cheminots de 1986 montrent que des salariés peuvent aussi se donner des formes de représentation directe, en lien ou en concurrence avec les organisations existantes.
 
 * * *
 

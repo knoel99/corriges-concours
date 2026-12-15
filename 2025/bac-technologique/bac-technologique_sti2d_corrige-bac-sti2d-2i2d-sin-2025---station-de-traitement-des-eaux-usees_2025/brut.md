@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La station de traitement des eaux usées (STEU) de la Feyssine déleste celle de Saint-Fons et valorise les boues par méthanisation. L’épreuve du 10 septembre 2025 dure **4 heures** et comporte **35 questions** réparties en deux parties indépendantes, toutes deux obligatoires.
@@ -33,7 +35,7 @@ De 2006 à 2010, la charge entrante en DBO₅ dépasse chaque année la charge n
 |---|---|
 | Accès des semi-remorques | Le boulevard périphérique à deux fois deux voies passe à proximité. |
 | Rejet des eaux traitées | Le Rhône borde le site et sert de milieu récepteur. |
-| Collecte des effluents | Le collecteur d’égout passe près du terrain. La situation en point bas favorise l’écoulement gravitaire. |
+| Collecte des effluents | Le collecteur d’égout passe près du terrain. Le point bas mentionné dans le barème favorise l’écoulement gravitaire. |
 | Limitation des nuisances | Les parcs de la Feyssine et de Crépieux-Charmilles entourent le site, à l’écart des habitations. |
 
 ### Q1.3
@@ -165,7 +167,7 @@ $$
 \Delta B &= B_{\text{sans}}-B_{\text{avec}} \\
 &= (1\,280\,605-889\,267)\ \text{kg éq. CO}_2/\text{an} \\
 &= \boxed{391\,338\ \text{kg éq. CO}_2/\text{an}} \\
-p &= \frac{\Delta B}{B_{\text{sans}}}\times 100 \\
+p &= \frac{\Delta B}{B_{\text{sans}}} \\
 &\approx \boxed{30{,}6\ \%}
 \end{aligned}
 $$
@@ -528,9 +530,11 @@ La chaîne `036,14°C` indique une température de **36,14 °C**.
 | Ligne | Instruction Python | Messages | Rôle |
 |---|---|---|---|
 | 12 | `alarmes = [0, 0, 0, 0]` | 1 | Initialisation des quatre états |
-| 134 | `read_data_digesteur()` | 2 et 3 | Requête de lecture et retour des relevés de la dernière heure |
-| 135 | `check_alarms()` | 4, 5, 6, 7 et 8 | Calcul des variations et tests des quatre alarmes |
+| 134 | `read_data_digesteur()` | 2, 3 et 4 | Lecture des relevés de la dernière heure et calcul des variations de température |
+| 135 | `check_alarms()` | 5, 6, 7 et 8 | Tests et mise à jour des quatre alarmes |
 | 136 | `write_data_alarmes_digesteur()` | 9 | Écriture des états dans la table `alarmes_digesteur` |
+
+Le barème attribue le message 4 à la ligne 135. Le commentaire du script imprimé sur le DRS6 attribue le calcul des variations à la ligne 134.
 
 ### QC.2
 

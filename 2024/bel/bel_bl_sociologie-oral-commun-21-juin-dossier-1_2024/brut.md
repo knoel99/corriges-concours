@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment les classements et les institutions donnent-ils une réalité collective à la vieillesse, alors que les trajectoires sociales et les générations différencient les manières de vieillir ?
 
 ## Présentation du sujet
@@ -12,7 +14,7 @@ L’oral commun de sociologie de l’ENS, concours B/L, propose la question « L
 
 * * *
 
-Madame Paton entre en maison de retraite à quatre-vingts ans, à l’âge qu’elle s’était fixé. À soixante-cinq ans, Monsieur Bergerot exprime sa résignation au moment de passer au fauteuil roulant. Ces deux situations, rapportées par Isabelle Mallon, donnent à voir des façons très différentes de rencontrer les limites liées à l’âge et de décider de sa vie quotidienne.
+Madame Paton entre en maison de retraite à quatre-vingts ans, à l’âge qu’elle s’était fixé. Monsieur Bergerot, ancien ouvrier de soixante-cinq ans, évoque avec résignation son passage au fauteuil roulant. Ces deux situations, rapportées par Isabelle Mallon, donnent à voir des façons très différentes de rencontrer les limites liées à l’âge et de décider de sa vie quotidienne. Le dossier rapproche ces récits recueillis en maison de retraite de six documents statistiques sur la population française, les niveaux de vie, la santé et la participation politique. Le tableau sur la santé, par exemple, classerait les deux résidents parmi les 65 ans et plus.
 
 Dans « La jeunesse n’est qu’un mot », repris dans *Questions de sociologie* en 1980, Pierre Bourdieu invite à examiner ce que les frontières entre âges doivent à l’organisation sociale. La vieillesse désigne à la fois une période du parcours de vie et une position à laquelle sont associés des statuts, des ressources et des attentes. L’âge chronologique se compte en années. Il reste à déterminer à partir de quels seuils et dans quelles relations il acquiert un sens social. À partir du cas français, on peut alors se demander comment les classements et les institutions donnent une réalité collective à la vieillesse, alors que les trajectoires sociales et les générations différencient les manières de vieillir. On examinera la constitution de la vieillesse comme catégorie de population et comme position dans le parcours de vie, puis les inégalités de santé derrière cette catégorie, et enfin la diversité des manières de participer à la vie collective et de garder la maîtrise de son quotidien.
 
@@ -26,7 +28,7 @@ Anne-Marie Guillemard étudie dans *La Retraite, une mort sociale* (1972) la div
 
 * * *
 
-Le document 3 compare à trente-cinq ans, pour l’année 2003, le nombre d’années restant à vivre avec ou sans différents types d’incapacité. Chez les hommes, les cadres peuvent espérer vivre encore 47 ans, contre 41 pour les ouvriers. Pour les difficultés de type I, qui touchent la vue, l’ouïe ou la marche, les cadres comptent 34 années sans incapacité et 13 avec, contre 24 sans et 17 avec chez les ouvriers. Une espérance de vie plus courte se conjugue ainsi avec une durée attendue plus longue en présence de ces difficultés. Les expositions au travail, les conditions de logement ou les ressources pour se soigner contribuent à éclairer cette accumulation d’inégalités. La comparaison des catégories professionnelles donne le résultat cumulé de trajectoires dont le document ne mesure pas séparément les composantes.
+Le document 3 compare à trente-cinq ans, pour l’année 2003, le nombre d’années restant à vivre avec ou sans différents types d’incapacité. Chez les hommes, les cadres peuvent espérer vivre encore 47 ans, contre 41 pour les ouvriers. Pour les difficultés de type I, qui touchent la vue, l’ouïe ou la marche, les cadres comptent 34 années sans incapacité et 13 avec, contre 24 sans et 17 avec chez les ouvriers. Une espérance de vie plus courte se conjugue ainsi avec une durée attendue plus longue en présence de ces difficultés. Les expositions au travail, les conditions de logement ou les ressources pour se soigner contribuent à éclairer cette accumulation d’inégalités. Ces durées sont estimées en supposant que les conditions de mortalité et d’incapacité observées à chaque âge se maintiennent. Le graphique ne permet pas d’isoler la contribution de chaque facteur.
 
 La comparaison selon le sexe précise ce constat. Les ouvrières ont une espérance de vie à trente-cinq ans de 49 ans, dont 27 sans difficulté de type I, contre 51 ans dont 35 sans difficulté chez les femmes cadres. L’écart entre catégories professionnelles est plus marqué pour les années sans cette incapacité que pour la durée de vie totale. Parmi les cadres, les femmes vivent en moyenne plus longtemps que les hommes et connaissent aussi davantage d’années avec une difficulté de type III, qui touche les soins personnels, soit 4 ans contre 2. Le nombre d’années de vie, celui des années avec une difficulté et la nature de cette difficulté renseignent donc sur des aspects distincts du vieillissement.
 

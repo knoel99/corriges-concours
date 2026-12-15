@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette planche de l’oral de mathématiques de l’ENS Paris en voie B/L comporte deux exercices indépendants à présenter dans l’ordre de son choix. Le temps de préparation est de 90 minutes et l’interrogation dure environ 30 minutes. Le sujet conseille de consacrer 10 à 15 minutes à la présentation initiale des deux exercices et indique que le jury reprend la parole au bout de 15 minutes au plus tard.
@@ -148,7 +150,7 @@ Les deux cas donnent la fonction de queue d’une loi exponentielle de paramètr
 
 ## Exercice 2
 
-**Rappel de cours.** Une suite décroissante et minorée converge. Dans une récurrence positive, le quotient de deux termes consécutifs permet de comparer leur taille en le comparant à $1$. Une propriété établie à un rang se propage si la relation de récurrence permet de la retrouver au rang suivant.
+**Rappel de cours.** Une suite décroissante et minorée converge. Pour une suite à termes strictement positifs, on étudie le sens de variation en comparant $u_{n+1}/u_n$ à $1$. Une propriété établie à un rang se propage si la relation de récurrence permet de la retrouver au rang suivant.
 
 ### Q1
 

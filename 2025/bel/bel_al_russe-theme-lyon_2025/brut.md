@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon consiste à traduire un texte français en russe. Pour la session 2025, la notice renvoie à la page 17 du fascicule LC 563.
+Le thème de spécialité de l’ENS de Lyon consiste à traduire un texte français en russe. En 2025, l’épreuve dure quatre heures, sans dictionnaire. L’extrait est tiré de *Sang famille*, de Michel Bussi (2019). [Sujet officiel, p. 17](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=17)
 
 **Problématique** — Comment restituer en russe les rapports de temps, le point de vue et le registre du texte français ?
 
@@ -16,8 +18,26 @@ Le thème de spécialité de l’ENS de Lyon consiste à traduire un texte fran�
 
 #### Solution
 
-**Le passage à traduire manque.** La seule phrase française de la notice indique que le nom de l’ENS de Lyon figure sur la couverture du fascicule. Cette mention de provenance ne fournit ni la consigne ni l’extrait du thème.
+Я приближался к лагерю. Дождь лил всё сильнее. Я промок до нитки. Неважно. Паника понемногу отступала, а последние слова напавшего на меня звучали у меня в голове всё громче.
 
-## Bilan
+*Я знаю, где твой отец.*
 
-La traduction intégrale reste à établir à partir de la page 17 de `251113.pdf` ou de sa transcription complète, avec les éventuelles notes.
+Меня грызло сомнение: а вдруг это вовсе не ловушка? Да и какая ловушка? Этот тип казался почти беспомощным. Разве я не повёл себя как последний идиот, сбежав без раздумий? Этот сумасшедший первым дал мне реальную возможность выйти на след отца. *Я знаю, где твой отец.* А я взял и удрал! Я заметил, что, даже проклиная себя, продолжаю идти к лагерю: я чувствовал, что мне не хватит духу повернуть назад и вернуться на кладбище.
+
+Страх был сильнее меня. Я взглянул на мокрые наручные часы: 15:52. Вот и удобный предлог: времени уже нет, надо возвращаться в лагерь. Мне важно вернуться вовремя, если я хочу завтра сбежать. Я прибавил шагу, но время от времени всё-таки бросал взгляд назад сквозь дождь.
+
+Никого!
+
+На перекрёстке я свернул налево. Я был на диком полуострове.
+
+А это что такое?
+
+Я заметил маленькие ленточки из красной креповой бумаги, прикреплённые к мокрым кустам вдоль всей тропы. Маршрут нашей команды! Я машинально снял их и убрал в карман. Если меня спросят, я смогу достать их и доказать, что действительно участвовал в игре.
+
+В лагерь я вошёл ровно в 16:07.
+
+Стефани ждала меня между двумя каменными столбами у входа на ферму. Дождь её ничуть не беспокоил. Она сняла одеяние монаха и надела облегающие велосипедные шорты и свободную футболку, прилипшую к груди. Мокрые волосы падали ей на глаза. Это её очень красило. Должно быть, она из тех, кто любит бросать вызов стихии — например, грозе в горах.
+
+— Ты где пропадал? Все уже вернулись. Мы же договорились держаться всей командой. Ты погоду-то видел?
+
+Мишель Бюсси, «Безумство Мазарини» (*Sang famille*, 2019).

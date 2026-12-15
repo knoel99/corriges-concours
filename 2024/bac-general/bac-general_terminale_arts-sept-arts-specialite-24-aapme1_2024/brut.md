@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve écrite d’arts plastiques du 19 juin 2024 dure 3 h 30. La première partie, obligatoire et notée sur 12, demande d’analyser au moins deux œuvres du corpus et d’élargir la réflexion à d’autres œuvres. Pour la deuxième partie, notée sur 8, le candidat indique l’option qu’il traite, commentaire critique (A) ou note d’intention (B). Les deux options sont rédigées ici pour l’entraînement.
+L’épreuve écrite d’arts plastiques du 19 juin 2024 dure 3 h 30. La première partie, obligatoire et notée sur 12, demande d’analyser au moins deux œuvres du corpus et d’élargir la réflexion à d’autres œuvres. Pour la deuxième partie, notée sur 8, le candidat indique l’option qu’il traite, commentaire critique (A) ou note d’intention (B). La rédaction tient en une à deux pages pour l’option choisie. Pour le sujet B, quelques schémas et croquis doivent l’accompagner. Les deux options sont rédigées ici pour l’entraînement.
 
 **Première partie — L’idée, la réalisation et le travail de l’œuvre**
 
@@ -18,11 +20,11 @@ Le serpent que Huang Yong Ping dessine sur une feuille prend, sur le rivage de l
 
 L’esquisse de *Serpent d’océan*, datée de 2010, place l’ondulation du serpent dans une vue du rivage où figure un pont à l’arrière-plan. Les flèches et les annotations associent le dessin de l’animal à une recherche d’implantation. Sur la photographie de la maquette de 2011, la courbe se déploie sur plusieurs tables et le squelette se construit en volume par répétition des côtes. On peut alors apprécier l’écartement des éléments et leurs rapports dans les courbes. Ces deux étapes donnent prise sur des questions différentes. Le trait permet d’essayer un tracé dans le site. La maquette permet de voir comment une suite d’éléments distincts peut former un corps continu.
 
-Chez Léonard de Vinci, le dessin préparatoire sert à éprouver les relations entre les figures. Dans *Sainte Anne, la Vierge, l’Enfant Jésus et saint Jean-Baptiste enfant*, les têtes rapprochées des femmes et le geste de Jésus vers le second enfant resserrent la composition. Les passages de l’ombre à la lumière modèlent les visages et les drapés. Le fusain, la sanguine et la craie ocre, avec des rehauts de blanc, permettent de construire ces volumes sur un carton de 141,5 × 106,5 cm. Le cartel rattache ce carton au tableau de *Sainte Anne, la Vierge et l’Enfant Jésus jouant avec un agneau*. Le changement de motif entre les titres signale une recomposition possible du groupe. La préparation a produit une proposition qui mérite déjà d’être regardée pour l’équilibre qu’elle trouve entre les corps et les regards.
+Chez Léonard de Vinci, le dessin préparatoire sert à éprouver les relations entre les figures. Dans *Sainte Anne, la Vierge, l’Enfant Jésus et saint Jean-Baptiste enfant*, les têtes rapprochées des femmes et le geste de Jésus vers le second enfant resserrent la composition. Les passages de l’ombre à la lumière modèlent les visages et les drapés. D’après la légende, le fusain, la sanguine et la craie ocre, avec des rehauts de blanc, permettent de construire ces volumes sur le papier teinté de ce carton de 141,5 × 106,5 cm. Le cartel rattache ce carton au tableau de *Sainte Anne, la Vierge et l’Enfant Jésus jouant avec un agneau*. Le changement de motif entre les titres signale une recomposition possible du groupe. La préparation a produit une proposition qui mérite déjà d’être regardée pour l’équilibre qu’elle trouve entre les corps et les regards.
 
 * * *
 
-La réalisation ouvre à son tour des possibilités que le dessin permettait d’imaginer. Dans le *Study for a Marionette* de Sophie Taeuber-Arp, en 1918, le graphite distribue des formes simples sur un axe vertical. Plusieurs volumes arrondis s’empilent et les jambes prolongent une base évasée. Dans la marionnette *Freud Analyticus (Freud)* pour *Le Roi-Cerf*, le bois tourné donne corps à ces formes et les couleurs distinguent les pièces. Les bras segmentés, les assemblages et les fils visibles font de cette figure un objet manipulable. La répétition géométrique, que l’on suivait sur le papier, peut alors devenir une succession de postures devant un public.
+La réalisation ouvre à son tour des possibilités que le dessin permettait d’imaginer. Dans *Study for a Marionette* de Sophie Taeuber-Arp, en 1918, le graphite distribue des formes simples sur un axe vertical. Plusieurs volumes arrondis s’empilent et les jambes prolongent une base évasée. Dans la marionnette *Freud Analyticus (Freud)* pour *Le Roi-Cerf*, le bois tourné donne corps à ces formes et les couleurs distinguent les pièces. Les bras segmentés, les assemblages et les fils visibles font de cette figure un objet manipulable. La répétition géométrique, que l’on suivait sur le papier, peut alors devenir une succession de postures devant un public.
 
 Dans la réalisation de *Serpent d’océan* en 2012, le choix de l’aluminium, la longueur de 128 mètres et la mise en place à la pointe de Mindin donnent à l’ondulation une présence liée au rivage. La photographie montre la suite des côtes à fleur d’eau, sur le fond dégagé de l’estuaire. Selon le niveau de l’eau et le point de vue adopté, le spectateur peut percevoir le squelette par fragments ou dans une courbe plus continue. À Paris, *L’Arc de Triomphe, Wrapped*, projet de Christo et Jeanne-Claude conçu en 1961 et réalisé en 2021, fait jouer un autre rapport entre matériau et site. L’enveloppe textile suit la masse de l’édifice, et ses plis donnent au monument familier de nouveaux reliefs à regarder. Le tissu prend son sens en épousant cette architecture, comme l’ondulation de Huang Yong Ping prend le sien au contact de l’estuaire.
 
@@ -48,11 +50,11 @@ Une recherche scientifique vise à construire des connaissances dont la méthode
 
 * * *
 
-Le dialogue devient une part de la réalisation quand chacun doit résoudre un problème posé par l’autre. Dans *Open Score*, présenté à New York en 1966 lors de *9 Evenings: Theatre & Engineering*, Robert Rauschenberg travaille avec des ingénieurs. Les frappes d’un échange de tennis, captées par le dispositif des raquettes, commandent l’extinction progressive des lumières. Il faut transformer le choc de chaque balle en signal. En retour, le fonctionnement du dispositif détermine le rythme auquel la scène disparaît aux yeux du public. Voilà un cas d’hybridation artistique et technologique. La transmission du signal produit la durée et la visibilité du spectacle, tandis que la situation scénique impose aux ingénieurs un usage inédit dans ce contexte.
+Le dialogue devient une part de la réalisation quand chacun doit résoudre un problème posé par l’autre. Dans *Open Score*, présenté à New York en 1966 lors de *9 Evenings: Theatre & Engineering*, Robert Rauschenberg travaille avec des ingénieurs. Les frappes d’un échange de tennis, captées par le dispositif des raquettes, commandent l’extinction progressive des lumières. Il faut transformer le choc de chaque balle en signal. En retour, le fonctionnement du dispositif détermine le rythme auquel la scène disparaît aux yeux du public. Voilà un cas d’hybridation artistique et technologique. Le rythme du jeu fixe ainsi la durée de la première séquence. Dans le noir, des écrans révèlent ensuite les interprètes filmés en infrarouge.
 
 * * *
 
-Le mot « symbiose » invite enfin à se demander ce que le public peut tirer de la rencontre. Avec *Ice Watch*, l’artiste Olafur Eliasson et le géologue Minik Rosing disposent, pendant la COP21 en 2015, des blocs de glace du Groenland sur la place du Panthéon à Paris. La présence des blocs et leur fonte rapprochent du passant une matière et un phénomène dont il entend souvent parler à distance. L’expérience pose une question de climat par une situation sensible et située. L’établissement de l’évolution de la calotte au Groenland relève, lui, de mesures et de comparaisons sur la durée. Nommer les rôles des partenaires, préciser l’origine de la glace et distinguer l’expérience de visite de ces mesures permettent de comprendre ce que l’installation apporte à la discussion publique.
+Le mot « symbiose » invite enfin à se demander ce que le public peut tirer de la rencontre. Avec *Ice Watch*, l’artiste Olafur Eliasson et le géologue Minik Rosing disposent, pendant la COP21 en 2015, douze blocs de glace du Groenland comme les heures d’un cadran sur la place du Panthéon à Paris. La présence des blocs et leur fonte rapprochent du passant une matière et un phénomène dont il entend souvent parler à distance. L’expérience pose une question de climat par une situation sensible et située. L’établissement de l’évolution de la calotte au Groenland relève, lui, de mesures et de comparaisons sur la durée. C’est dans ce cadran qui fond que je vois la « symbiose » évoquée par Ackermann. La glace fournit à l’artiste de quoi rendre sensible l’urgence climatique. Le géologue trouve dans cette image un moyen de partager avec les passants ce que les chiffres seuls peinent à transmettre.
 
 * * *
 
@@ -66,6 +68,26 @@ Le document a raison d’attirer l’attention sur la différence des démarches
 
 Je souhaite prendre pour point de départ *Study for a Marionette (Étude pour une marionnette)* de Sophie Taeuber-Arp, un dessin au graphite de 1918 conservé au Metropolitan Museum of Art à New York. Sur cette feuille de 30,2 × 18,1 cm, des formes arrondies superposées et deux jambes étroites donnent une structure au personnage. Dans une salle municipale à éclairage réglable, je propose aux visiteurs de suivre ce que le trait permet d’imaginer, puis de chercher dans une photographie de la marionnette comment cette structure a pris corps. Un espace attenant accueille la pratique.
 
+*Plan du parcours, vu de dessus. Les flèches indiquent le trajet et le retour à l’original.*
+
+```text
+┌──────[1]──────────┬─────────────┐
+│       ↑           │   Atelier   │
+│       ├──────→ [2]║             │
+│       │         ↓ │  ┌───────┐  │
+│       │        [3]║  │ Table │  │
+│       │         ↓ │  └───────┘  │
+│       │         └────────→┐     │
+│       ├←──────────────────┘     │
+│       ↑           │             │
+└─────     ─────────┴─────────────┘
+      Entrée
+
+[1] Dessin original sous verre
+[2] Étude reproduite, détail et photo
+[3] Esquisse de Huang Yong Ping reproduite
+```
+
 * * *
 
 Dès l’entrée, un court texte mural présente le titre et invite à repérer les formes qui se répètent du haut au bas du dessin. Je disposerais la feuille entière, sous réserve du prêt, sur le premier mur, dans un encadrement vitré avec un montage réversible approuvé par le prêteur. Le montage maintient le papier à distance du vitrage. Le dessin est à l’abri de la lumière directe et l’éclairement ainsi que les conditions de température et d’humidité suivent les prescriptions du musée. Un dégagement devant le cadre permet de s’approcher, debout ou en fauteuil. Le cartel, décalé sur le côté, donne le titre, la date, la technique, les dimensions et le lieu de conservation.
@@ -73,6 +95,22 @@ Dès l’entrée, un court texte mural présente le titre et invite à repérer 
 * * *
 
 Sur le mur latéral, une photographie légendée de *Freud Analyticus (Freud)*, la marionnette de 1918 conservée au Museum für Gestaltung à Zurich, donne à voir le bois tourné, les bras assemblés et les fils. J’y placerais un détail agrandi, signalé comme tel, de la zone des bras de l’étude, à côté d’une reproduction de la feuille entière. Le visiteur peut donc relier le contour tracé aux segments mobiles et revenir à l’original. Une reproduction de l’esquisse de *Serpent d’océan* (2010) de Huang Yong Ping fait ensuite observer un autre usage du trait, lorsqu’il sert à situer un projet dans un paysage. Chaque reproduction est identifiée et présentée sous réserve des droits nécessaires. Ce rapprochement fait varier l’échelle et la destination du dessin, de la silhouette manipulée dans un spectacle à la sculpture installée sur un rivage.
+
+*Croquis de face du mur latéral, zone 2. Entre la reproduction de l’étude et la photographie, le détail agrandi du dessin permet de repérer le coude qui se plie dans la marionnette.*
+
+```text
+   Étude      Bras agrandi      Photo
+ ┌───────┐    ┌──────────┐   ┌───────┐
+ │   Y   │    │     ╱╱   │   │ │ Y │ │
+ │   o   │    │    ╱╱    │   │ │ o │ │
+ │  ╱O╲  │    │   ╱╱     │   │  ╱O│  │
+ │ ╱ O ╲ │    │  o─coude │   │ o O│  │
+ │ ╲ O ╱ │    │  ╲╲      │   │  ╲╱│  │
+ │  ╲O╱  │    │   ╲╲     │   │   O ╲ │
+ │  ───  │    │    ╲╲    │   │  ───  │
+ │  │ │  │    │     ╲╲   │   │  │ │  │
+ └───────┘    └──────────┘   └───────┘
+```
 
 * * *
 

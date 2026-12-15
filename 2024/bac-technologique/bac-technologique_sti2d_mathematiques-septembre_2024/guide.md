@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité du 11 septembre 2024 (24-2DPCMAME3) associe physique-chimie (14 points) et mathématiques (6 points). Elle dure trois heures. Une calculatrice en mode examen ou une calculatrice sans mémoire est autorisée.
@@ -17,7 +19,7 @@ Les formules du cours suffisent aux calculs. Les lectures graphiques et les chan
 
 ## Exercice 1 — Isolation phonique et réverbération
 
-La première expérience met en jeu un modèle de décroissance dans la mousse de mélamine. La seconde mesure l’atténuation due à une plaque de feutrine de polyester.
+Après avoir modélisé la décroissance de l’intensité acoustique dans la mousse de mélamine, on compare les signaux reçus dans deux expériences, d’abord dans l’air sans plaque, puis avec une plaque de feutrine de polyester.
 
 **Rappel de cours.** Le logarithme décimal s’inverse avec une puissance de 10, tandis que $\ln$ s’inverse avec l’exponentielle de base $\mathrm e$. Leurs arguments sont strictement positifs.
 

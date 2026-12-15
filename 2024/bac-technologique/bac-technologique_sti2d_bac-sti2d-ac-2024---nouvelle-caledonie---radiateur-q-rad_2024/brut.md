@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. La partie commune (12 points, 2 h 30 indicatives) étudie le radiateur numérique Q.RAD, sa commande et l’intérêt énergétique et économique de la récupération de chaleur. La partie spécifique Architecture et Construction (8 points, 1 h 30 indicative) étudie l’aménagement d’un terrarium dans un logement. Les deux parties sont indépendantes et se traitent sur des copies séparées, avec les documents réponses.
@@ -79,9 +81,9 @@ Les réglages du bloc « Conduction 1 » de « Mur 2 » dans le DT1.5 sont les s
 
 Pour le bloc « Conduction 1 » de la fenêtre, la surface est le produit de la hauteur par la largeur.
 
-$$S_{\mathrm{fenêtre}}=h_{\mathrm{fenêtre}}\,l_{\mathrm{fenêtre}}$$
+$$S_{\text{fenêtre}}=h_{\text{fenêtre}}\,l_{\text{fenêtre}}$$
 
-$$\boxed{S_{\mathrm{fenêtre}}=1{,}87\ \mathrm{m^2}}$$
+$$\boxed{S_{\text{fenêtre}}=1{,}87\ \mathrm{m^2}}$$
 
 Reporter **1,87 m²** dans « Surface » et **0,04 m** dans « Épaisseur ». Le champ de conductivité porte le paramètre `coef_cond`.
 
@@ -91,9 +93,9 @@ Reporter **1,87 m²** dans « Surface » et **0,04 m** dans « Épaisseur ». Le
 
 D’après le DT1.7, la température extérieure varie d’environ 3,5 à 20 °C. La température intérieure varie bien moins, entre environ 18 et 20 °C. Elle est généralement supérieure à la température extérieure. Les deux courbes se rapprochent vers 15 à 17 h. La température intérieure reste proche de la consigne du graphe, lue vers 19 °C. Elle est en dessous en début et en fin de journée et la dépasse légèrement l’après-midi. Elle n’approche la cible de **19,5 °C** annoncée dans le texte que durant la période la plus douce.
 
-À écart de température donné, le flux thermique par conduction à travers la vitre dépend de la conductivité $\lambda$, de la surface $S$ et de l’épaisseur $e$.
+En régime permanent, on note $T_1$ et $T_2$ les températures des deux faces d’une même vitre du double vitrage (DT1.5). À écart de température donné entre ces faces, le flux thermique par conduction dépend de la conductivité $\lambda$, de la surface $S$ et de l’épaisseur $e$.
 
-$$|\Phi|=\frac{\lambda S}{e}\,|T_{\mathrm{int}}-T_{\mathrm{ext}}|$$
+$$|\Phi|=\frac{\lambda S}{e}\,|T_1-T_2|$$
 
 | Paramètre du DR1.3 | Sens | Justification |
 |---|:---:|---|
@@ -207,7 +209,7 @@ $$\boxed{g_E=37\,\%}$$
 
 #### Solution
 
-Dans le DT1.9, il faut regarder la zone située au-dessus du seuil de conductivité de $100\ \mathrm{W\,m^{-1}\,°C^{-1}}$ (seuil inclus) et à gauche du prix de 10 €/kg. Les trois familles visées sont **les alliages d’aluminium, de magnésium et de cuivre**. L’étiquette du cuivre chevauche la limite de prix sur le diagramme, qui donne une sélection de familles à recouper avec le DT1.10.
+Dans le DT1.9, il faut regarder la zone située au-dessus du seuil de conductivité de $100\ \mathrm{W\,m^{-1}\,°C^{-1}}$ (seuil inclus) et à gauche du prix de 10 €/kg. Les trois familles visées sont **les alliages d’aluminium, de magnésium et de cuivre**. L’étiquette du cuivre chevauche la limite de prix et le DT1.10 ne fournit aucun tarif. On retient donc le cuivre sous réserve de choisir un alliage à moins de 10 €/kg.
 
 ### Q2.10
 
@@ -243,7 +245,7 @@ $$I=am$$
 
 Le DTS2.2 donne une épaisseur de substrat de 12 à 18 cm pour les vivaces sauvages. On retient **18 cm**, valeur reprise au DRS2.2. Le muret offre une hauteur disponible de 50 cm. La membrane a une épaisseur négligée.
 
-$$e_{\mathrm{végétale}}=50-(18+5+10)\ \mathrm{cm}$$
+$$e_{\text{végétale}}=\bigl[50-(18+5+10)\bigr]\,\mathrm{cm}$$
 
 La couche végétale a **17 cm** d’épaisseur. Le détail du DRS2.1 se complète avec l’ordre suivant, du dessus vers le plancher porteur.
 
@@ -274,7 +276,7 @@ Reporter **6,279 m²**, soit **6,28 m²** à deux décimales, dans la cinquième
 
 Pour la couche végétale, de masse surfacique $\mu$, puis pour les couches de masse volumique $\rho$ et d’épaisseur $e$, on utilise les expressions suivantes.
 
-$$m_{\mathrm{végétale}}=\mu S$$
+$$m_{\text{végétale}}=\mu S$$
 
 $$m_{\mathrm{couche}}=\rho e S$$
 
@@ -349,7 +351,7 @@ Il faut donc **au moins trois lampes** d’après ce modèle.
 
 Pour obtenir 27 °C, le DTS2.4 indique une distance lampe–animal de **1,35 m**. Le point froid est pris au niveau du sol du terrarium, à 0,50 m du plancher du logement. La hauteur sous plafond lue sur la coupe A-A est de **2,50 m**.
 
-$$d_{\mathrm{suspension}}=H_{\mathrm{pièce}}-h_{\mathrm{sol}}-d_{\mathrm{lampe,animal}}$$
+$$d_{\mathrm{suspension}}=H_{\text{pièce}}-h_{\mathrm{sol}}-d_{\mathrm{lampe,animal}}$$
 
 $$\boxed{d_{\mathrm{suspension}}=0{,}65\ \mathrm m}$$
 
@@ -365,9 +367,9 @@ $$\boxed{E_{\mathrm{annuelle}}=1\,681\,920\ \mathrm{Wh}}$$
 
 Cette énergie vaut **1 681,92 kWh**. Au tarif de 0,1765 € par kWh, le coût de l’éclairage s’obtient par le produit suivant.
 
-$$C=1\,681{,}92\times0{,}1765\ \text{€}$$
+$$C=1\,681{,}92\times0{,}1765\ \text{euros}$$
 
-$$\boxed{C\approx 296{,}86\ \text{€ par an}}$$
+$$\boxed{C\approx 296{,}86\ \text{euros par an}}$$
 
 ## Partie C — Comment déterminer s’il y a de la condensation sur les parois du logement ?
 
@@ -377,7 +379,7 @@ $$\boxed{C\approx 296{,}86\ \text{€ par an}}$$
 
 L’air du terrarium est à **30 °C**, avec **80 % d’humidité relative**. Sur le DRS2.4, on croise l’isotherme de 30 °C avec la courbe à 80 %. On descend à teneur en vapeur d’eau constante jusqu’à la courbe de saturation à 100 %, puis on lit l’isotherme correspondante.
 
-$$\boxed{T_{\mathrm{rosée}}\approx 26\,°\mathrm C}$$
+$$\boxed{T_{\text{rosée}}\approx 26\,°\mathrm C}$$
 
 ### QC.2
 
@@ -406,7 +408,7 @@ $$\boxed{\varphi\approx 36{,}0\ \mathrm{W\,m^{-2}}}$$
 
 #### Solution
 
-$$T_{\mathrm{surface,\,terrarium}}<T_{\mathrm{rosée}}$$
+$$T_{\mathrm{surface,\,terrarium}}<T_{\text{rosée}}$$
 
 La face du verre côté terrarium est à environ 25,3 °C et l’air humide y atteint la saturation vers 26 °C. **Il y a donc un risque de condensation sur la face côté terrarium.**
 
@@ -416,7 +418,7 @@ La face du verre côté terrarium est à environ 25,3 °C et l’air humide y at
 
 #### Solution
 
-Le plancher respecte les deux critères mécaniques avec le terrarium. Le DTS2.4 permet de choisir le nombre et la hauteur des lampes. Les cinq lampes retenues par le propriétaire coûtent **environ 297 € d’électricité par an**. La face intérieure du verre se trouve sous le point de rosée.
+Le plancher respecte les deux critères mécaniques avec le terrarium. Les cinq lampes retenues par le propriétaire dépassent le minimum de trois calculé en B.1. Suspendues à 65 cm sous le plafond, elles respectent la distance requise au point froid (B.2). Leur fonctionnement continu coûte **environ 297 € d’électricité par an**. La face intérieure du verre se trouve sous le point de rosée.
 
 **L’aménagement est techniquement envisageable à condition de traiter la condensation**, par exemple en augmentant la résistance thermique de la cloison vitrée pour relever la température de sa face côté terrarium. Le coût calculé correspond à l’éclairage annuel.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La planche de l’ENS Paris, voie B/L, réunit deux exercices à présenter dans l’ordre de son choix. Le premier relie la loi binomiale à la loi faible des grands nombres. Le second combine un modèle de populations et la diagonalisation de matrices.
@@ -311,6 +313,8 @@ $$
 $$
 
 Leurs valeurs propres sont $(2,5,\tfrac12,4)$, dans cet ordre. Elles sont distinctes, donc ces quatre colonnes forment une base de $\mathbb R^4$.
+
+Cette base montre que $3$ n’est pas une valeur propre de $A$. La matrice de la question (4) ne peut donc vérifier $Av=3v$ pour un vecteur non nul $v$. On traite ainsi la question (4) indépendamment des hypothèses initiales sur les populations.
 
 Dans $A'$, le bloc $B$ agit sur les coordonnées 1 et 3, et le bloc $C$ sur les coordonnées 2 et 4. Soit $T$ la matrice qui échange les coordonnées 2 et 3. L’échange des lignes puis des colonnes 2 et 3 de $A$ donne
 
