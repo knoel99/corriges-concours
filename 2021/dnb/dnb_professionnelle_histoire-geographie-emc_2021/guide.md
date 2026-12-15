@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et vaut 50 points. En géographie, un article et une affiche montrent comment la Nièvre cherche à attirer des habitants. En histoire, un développement d’une quinzaine de lignes sur les génocides de la Deuxième Guerre mondiale est suivi d’une annexe à compléter. En enseignement moral et civique, des articles de la Déclaration de 1789 et une affiche de 2018 permettent de réfléchir à l’égalité des droits entre les femmes et les hommes.
@@ -61,7 +63,7 @@ Le séjour a **des retombées économiques immédiates** grâce aux dépenses de
 
 #### Solution
 
-Pour promouvoir la Nièvre, l’affiche montre **deux adultes et deux jeunes enfants au bord de l’eau, dans un cadre boisé**. La femme se tient les pieds dans l’eau et porte le plus petit. L’homme est accroupi et tient l’autre enfant près de lui. Deux petits bateaux en papier flottent devant eux. Ce jeu en famille illustre le cadre de vie que le slogan associe à l’installation dans le département.
+Pour promouvoir la Nièvre, l’affiche montre **deux adultes et deux jeunes enfants au bord de l’eau, dans un cadre boisé**. La femme se tient les pieds dans l’eau et porte le plus petit. L’homme est accroupi et tient l’autre enfant près de lui. De petits bateaux en papier flottent devant eux. Ce jeu en famille illustre le cadre de vie que le slogan associe à l’installation dans le département.
 
 ### Q5
 
@@ -108,7 +110,7 @@ Environ six millions de Juifs et plusieurs centaines de milliers de Tziganes son
 > [!METHODE]
 > Place des dates aux changements d’étape. Relie chaque date à une action pour faire comprendre comment le processus d’extermination s’étend et s’organise au fil de la guerre.
 
-**Rappels de cours.** Dans les territoires occupés, les ghettos sont des quartiers fermés où les autorités nazies enferment les Juifs. Les camps de concentration servent à l’internement dans des conditions extrêmes, souvent avec du travail forcé. Les centres de mise à mort sont destinés à l’assassinat de masse. Auschwitz-Birkenau réunit ces deux dernières fonctions.
+**Rappels de cours.** Dans les territoires occupés, les ghettos sont des quartiers, souvent clos, où les autorités nazies obligent les Juifs à vivre à l’écart du reste de la population. Les camps de concentration servent à l’internement dans des conditions extrêmes, souvent avec du travail forcé. Les centres de mise à mort sont destinés à l’assassinat de masse. Auschwitz-Birkenau réunit ces deux dernières fonctions.
 
 Le mot **génocide** désigne des actes commis avec l’intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux. La Shoah désigne le génocide des Juifs. Le terme « Tziganes », repris de l’énoncé, désigne ici notamment les Roms et les Sintés persécutés par le régime nazi.
 
@@ -148,7 +150,7 @@ La Déclaration énonce des principes communs. L’affiche de sensibilisation ch
 ### Q1
 
 > [!INDICATION]
-> Lis le titre et la source du document. Relève la nature du texte, sa date et le contexte historique dans lequel il a été adopté.
+> Lis le titre et la source du document. Relève la nature du texte et sa date, puis fais appel à tes connaissances pour situer son adoption dans son contexte historique.
 
 #### Solution
 
