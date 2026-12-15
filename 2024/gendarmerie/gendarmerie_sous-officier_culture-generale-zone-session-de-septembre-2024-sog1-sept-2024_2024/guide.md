@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 2024 · Corrigé guidé
+# Gendarmerie Sous-officier — Culture générale (zone 4) — SOG1, septembre 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
