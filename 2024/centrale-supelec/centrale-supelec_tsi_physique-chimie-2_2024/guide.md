@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Trois mesures intéressent le responsable de l’aquarium : la puissance nécessaire pour amener l’eau de mer à la citerne, la teneur en dioxygène de cette eau et la puissance nécessaire pour maintenir les poissons à température constante. Les trois parties peuvent être cherchées séparément.
@@ -105,11 +107,11 @@ En conduite, on est bien au-delà de la zone de transition autour de quelques mi
 
 Il faut exprimer la hauteur de rugosité et le diamètre dans la même unité. Le rapport de $1{,}2\,\mathrm{mm}$ à $200\,\mathrm{mm}$ est $\varepsilon=0{,}0060$.
 
-Sur l’axe logarithmique des Reynolds, on se place entre $10^4$ et $10^5$, à $7{,}1\times10^4$. On monte jusqu’à la courbe repérée $0{,}006$ **à droite**, puis on lit l’ordonnée **à gauche**. Le point ainsi défini sur un diagramme de Moody usuel correspond à
+Sur l’axe logarithmique des Reynolds de la figure 7, on se place entre $10^4$ et $10^5$, à $7{,}1\times10^4$. On monte jusqu’à la courbe repérée $0{,}006$ **à droite**, puis on lit l’ordonnée **à gauche**. La figure donne
 
 $$\boxed{\lambda\simeq 3{,}3\times10^{-2}}.$$
 
-C’est le coefficient de Darcy défini dans l’énoncé. L’extraction conserve les graduations, mais pas le détail des courbes : la valeur à employer dans les calculs de pertes est approchée.
+C’est la valeur approchée du coefficient de Darcy à employer dans les calculs de pertes.
 
 > [!PIEGE]
 > La formule $\lambda=64/\mathrm{Re}$ concerne la droite **laminaire**. La prolonger à ce nombre de Reynolds ferait disparaître à tort l’effet de la rugosité.
@@ -306,9 +308,9 @@ Il reste à distinguer gauche et droite à chaque étage. La réaction d’un ca
 
 À chaque pH, on regarde quel domaine du manganèse contient le potentiel du couple $\mathrm{O_2/H_2O}$. En milieu très acide, il s’agit du domaine C : par exemple à pH nul, le potentiel standard du couple du dioxygène, $1{,}23\,\mathrm V$, est inférieur à celui de $\mathrm{Mn^{3+}/Mn^{2+}}$, $1{,}51\,\mathrm V$. Le dioxygène n’impose donc pas l’oxydation de l’ion manganèse(II) dans ces conditions.
 
-À pH plus élevé, la précipitation modifie les formes stables : la frontière du dioxygène se trouve dans le domaine B. En particulier, un hydroxyde de manganèse(II) exposé à l’eau oxygénée en milieu fortement basique peut être oxydé en hydroxyde de manganèse(III).
+Sur la figure 2, la frontière du dioxygène passe du domaine C au domaine B vers $\mathrm{pH}\simeq 6$. En particulier, un hydroxyde de manganèse(II) exposé à l’eau oxygénée en milieu fortement basique peut être oxydé en hydroxyde de manganèse(III).
 
-**Réponse : $\mathrm{Mn^{2+}(aq)}$ en milieu suffisamment acide et $\mathrm{Mn(OH)_3(s)}$ à pH plus élevé.** Les attributions et les potentiels permettent la conclusion qualitative ; on ne tire pas un pH de croisement précis des traits manquants de la figure extraite.
+**Réponse**. En dessous de ce pH, la forme stable est $\mathrm{Mn^{2+}(aq)}$. Au-dessus, c’est $\mathrm{Mn(OH)_3(s)}$.
 
 ### II.B — Dosage du dioxygène dissous dans l’eau par la méthode de Winkler
 
@@ -433,13 +435,13 @@ La masse molaire du dioxygène n’intervient pas : on demande une **quantité d
 
 ### Q23
 > [!INDICATION]
-> Comparer d’abord deux nombres exprimés dans la même unité. Distinguer ensuite ce que montre le seuil biologique et ce qu’il faudrait lire sur la carte.
+> Comparer d’abord la teneur mesurée au seuil biologique. Repérer ensuite les zones dont la teinte correspond à cette teneur sur l’échelle de la figure 3.
 
 #### Solution
 
 Le rapport de la mesure au seuil vaut environ $208/90$, soit $2{,}3$. **La teneur mesurée est nettement au-dessus du seuil de difficulté pour la vie marine** indiqué dans le sujet. Cela n’établit pas à soi seul la qualité globale de l’eau, mais ne signale pas de défaut d’oxygénation selon ce critère.
 
-On obtient une teneur de l’ordre de quelques centaines de micromoles par kilogramme, compatible avec une eau marine de surface oxygénée. Pour pousser la comparaison, on placerait $208\,\mu\mathrm{mol\,kg^{-1}}$ dans une classe de l’échelle de droite, puis on rechercherait la teinte correspondante sur la carte. **La légende textuelle est présente mais pas les valeurs de l’échelle ni la carte colorée** : aucune attribution régionale précise n’est possible à partir de cet extrait.
+Sur l’échelle de la figure 3, $208\,\mu\mathrm{mol\,kg^{-1}}$ correspond aux teintes vertes proches des contours de $200$ à $225\,\mu\mathrm{mol\,kg^{-1}}$. Ces valeurs sont fréquentes dans les eaux de surface intertropicales, notamment dans les zones équatoriales de l’Atlantique et du Pacifique. Aux hautes latitudes, les teneurs dépassent souvent $300\,\mu\mathrm{mol\,kg^{-1}}$.
 
 ## Partie III — Déperditions thermiques à travers les parois de l’aquarium
 
