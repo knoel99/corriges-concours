@@ -4,11 +4,7 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-L’épreuve dure 4 heures, calculatrice autorisée. L’espace $E$ est constitué des fonctions continues $f:\mathbb R_+\to\mathbb C$ telles que $t\mapsto |f(t)|e^{-pt}$ soit intégrable sur $\mathbb R_+$ pour tout $p>0$.
-
-La partie I établit une intégration par parties sur $\mathbb R_+$. La partie II construit la transformation de Laplace sur $E$. La partie III démontre un résultat d’approximation polynomiale à l’aide de la loi binomiale. La partie IV utilise cette approximation pour prouver l’injectivité de la transformation, puis résout deux problèmes de Cauchy.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie I — Question préliminaire
 
@@ -28,6 +24,8 @@ où $[uv]_0^\infty=\lim_{R\to\infty}u(R)v(R)-u(0)v(0)$.
 ## Partie II — Transformée de Laplace, généralités
 
 ### II.A — Définition et linéarité
+
+L’espace $E$ est constitué des fonctions continues $f:\mathbb R_+\to\mathbb C$ telles que $t\mapsto |f(t)|e^{-pt}$ soit intégrable sur $\mathbb R_+$ pour tout $p>0$.
 
 ### Q2
 #### Solution
@@ -70,7 +68,9 @@ $$
 ### Q6
 #### Solution
 
-Soient $n\ge1$ et $p>0$. On intègre $e^{-pt}$ et on dérive $t^n$. Le produit $-t^ne^{-pt}/p$ est nul en $0$ et tend vers $0$ en $+\infty$. D’après Q1,
+Soient $n\ge1$ et $p>0$. On intègre $e^{-pt}$ et on dérive $t^n$.
+
+Le produit $-t^ne^{-pt}/p$ est nul en $0$ et tend vers $0$ en $+\infty$. D’après Q1,
 $$
 F_n(p)=\frac np\int_0^\infty t^{n-1}e^{-pt}\,dt.
 $$
@@ -84,7 +84,10 @@ $$
 
 Fixons $p>0$. La formule est vraie au rang $0$ d’après Q5, car $0!=1$. Si $F_n(p)=n!/p^{n+1}$, alors Q6 au rang $n+1$ donne
 $$
-F_{n+1}(p)=\frac{n+1}{p}\frac{n!}{p^{n+1}}=\frac{(n+1)!}{p^{n+2}}.
+\begin{aligned}
+F_{n+1}(p)&=\frac{n+1}{p}\frac{n!}{p^{n+1}}\\
+&=\frac{(n+1)!}{p^{n+2}}.
+\end{aligned}
 $$
 Par récurrence, pour tout $n\in\mathbb N$ et tout $p>0$,
 $$
@@ -96,7 +99,9 @@ $$
 ### Q8
 #### Solution
 
-La fonction $f_{a,b}$ est continue. Pour $a\ge0$ et $p>0$, le module de l’intégrande est $e^{-(p+a)t}$, intégrable puisque $p+a>0$. Ainsi $f_{a,b}\in E$. Posons $z=p+a-ib$. Comme $\Re z>0$, l’exponentielle $e^{-zt}$ tend vers $0$ à l’infini. En utilisant sa primitive $-e^{-zt}/z$, on obtient
+La fonction $f_{a,b}$ est continue. Pour $a\ge0$ et $p>0$, le module de l’intégrande est $e^{-(p+a)t}$, intégrable puisque $p+a>0$. Ainsi $f_{a,b}\in E$.
+
+Posons $z=p+a-ib$. Comme $\Re z>0$, l’exponentielle $e^{-zt}$ tend vers $0$ à l’infini. En utilisant sa primitive $-e^{-zt}/z$, on obtient
 $$
 \boxed{F_{a,b}(p)=\frac1{p+a-ib}}.
 $$
@@ -104,7 +109,9 @@ $$
 ### Q9
 #### Solution
 
-Les fonctions $g_{a,b}$ et $h_{a,b}$ sont les parties réelle et imaginaire de $f_{a,b}$. Elles sont continues et leur module est majoré par $|f_{a,b}|$, donc elles appartiennent à $E$. Le poids $e^{-pt}$ étant réel, leurs transformées sont les parties réelle et imaginaire de $F_{a,b}(p)$. En multipliant par le conjugué du dénominateur, il vient
+Les fonctions $g_{a,b}$ et $h_{a,b}$ sont les parties réelle et imaginaire de $f_{a,b}$. Elles sont continues et leur module est majoré par $|f_{a,b}|$, donc elles appartiennent à $E$.
+
+Le poids $e^{-pt}$ étant réel, leurs transformées sont les parties réelle et imaginaire de $F_{a,b}(p)$. En multipliant par le conjugué du dénominateur, il vient
 $$
 \boxed{G_{a,b}(p)=\frac{p+a}{(p+a)^2+b^2}}
 $$
@@ -118,7 +125,7 @@ $$
 ### Q10
 #### Solution
 
-Soit $f$ continue sur $\mathbb R_+$, avec $|f|\le M$. Pour tout $p>0$,
+Soit $f$ continue sur $\mathbb R_+$, avec $|f|\le M$. Pour tout $p>0$, l’intégrande $|f(t)|e^{-pt}$ est positif et majoré par $Me^{-pt}$. Par comparaison avec cette fonction intégrable,
 $$
 \int_0^\infty |f(t)|e^{-pt}\,dt\le\frac Mp.
 $$
@@ -175,9 +182,9 @@ $$
 
 Pour une variable aléatoire finie $Z$ à valeurs positives ou nulles,
 $$
-\mathbb E(Z)=\sum_{z\in Z(\Omega)}z\,\mathbb P(Z=z)\ge0
+\mathbb E(Z)=\sum_{z\in Z(\Omega)}z\,\mathbb P(Z=z).
 $$
-car chaque terme est positif ou nul. Si $X\le Y$, la variable $Y-X$ est positive ou nulle. Par linéarité, $\mathbb E(Y)-\mathbb E(X)=\mathbb E(Y-X)\ge0$. Ainsi **l’espérance est croissante**.
+Chaque terme est positif ou nul, donc $\mathbb E(Z)\ge0$. Si $X\le Y$, la variable $Y-X$ est positive ou nulle. Par linéarité, $\mathbb E(Y)-\mathbb E(X)=\mathbb E(Y-X)$ est donc positif ou nul. Ainsi **l’espérance est croissante**.
 
 ### Q17
 #### Solution
@@ -212,7 +219,7 @@ $$
 ### Q20
 #### Solution
 
-Posons $D_n=S_n/n-t$. Par linéarité et Q19, $\mathbb E(D_n)=nt/n-t=0$. Sa variance est $\mathbb V(S_n)/n^2$. Comme $D_n$ est centrée, son moment d’ordre deux est sa variance, d’où
+Posons $D_n=S_n/n-t$. Par linéarité et Q19, $\mathbb E(D_n)=nt/n-t$. La variable $D_n$ est donc centrée. Son moment d’ordre deux est sa variance, qui vaut $\mathbb V(S_n)/n^2$, d’où
 $$
 \boxed{\mathbb E(D_n)=0}
 $$
@@ -224,7 +231,9 @@ $$
 ### Q21
 #### Solution
 
-La dérivée de $\varphi$ est continue sur $[0,1]$. Par le **théorème des bornes atteintes**, $|\varphi'|$ y admet un maximum $M_\varphi$. Si $a<b$, le **théorème des accroissements finis** donne $c\in(a,b)$ tel que $\varphi(b)-\varphi(a)=\varphi'(c)(b-a)$. Le cas $a>b$ suit par symétrie et le cas $a=b$ est immédiat. Ainsi
+La dérivée de $\varphi$ est continue sur $[0,1]$. Par le **théorème des bornes atteintes**, $|\varphi'|$ y admet un maximum $M_\varphi$.
+
+Si $a<b$, le **théorème des accroissements finis** donne $c\in(a,b)$ tel que $\varphi(b)-\varphi(a)=\varphi'(c)(b-a)$. Le cas $a>b$ suit par symétrie et le cas $a=b$ est immédiat. Ainsi
 $$
 \boxed{|\varphi(b)-\varphi(a)|\le M_\varphi|b-a|}.
 $$
@@ -304,7 +313,11 @@ Le membre de droite est fini par définition de $E$ avec $p=1$. **La fonction $g
 ### Q28
 #### Solution
 
-Par Q10, $g$, continue et bornée, appartient à $E$. Pour $p>0$, $g(t)e^{-pt}\to0$ à l’infini. De plus $g'\in E$, car l’intégrale du module de $g'(t)e^{-pt}$ est celle de $|f(t)|e^{-(p+1)t}$. Q12, avec $g(0)=0$, donne $p\mathcal L(g)(p)=\mathcal L(g')(p)$. Par Q26,
+Par Q10, $g$, continue et bornée, appartient à $E$. Pour $p>0$, $g(t)e^{-pt}\to0$ à l’infini.
+
+De plus $g'\in E$, car l’intégrale du module de $g'(t)e^{-pt}$ est celle de $|f(t)|e^{-(p+1)t}$.
+
+Q12, avec $g(0)=0$, donne $p\mathcal L(g)(p)=\mathcal L(g')(p)$. Par Q26,
 $$
 \boxed{\mathcal L(g)(p)=\frac1p\mathcal L(f)(p+1)}.
 $$
@@ -347,7 +360,9 @@ $$
 ### Q32
 #### Solution
 
-Les parties réelle et imaginaire de $\varphi$ sont continues sur $[0,1]$. Par le résultat admis après Q25, elles sont limites uniformes de polynômes réels $A_n$ et $B_n$, respectivement. Les polynômes $P_n=A_n+iB_n$ convergent donc uniformément vers $\varphi$. En notant $\|\cdot\|_\infty$ la norme uniforme sur $[0,1]$, on a
+Les parties réelle et imaginaire de $\varphi$ sont continues sur $[0,1]$. Par le résultat admis après Q25, elles sont limites uniformes de polynômes réels $A_n$ et $B_n$, respectivement.
+
+Les polynômes $P_n=A_n+iB_n$ convergent donc uniformément vers $\varphi$. En notant $\|\cdot\|_\infty$ la norme uniforme sur $[0,1]$, on a
 $$
 \left|\int_0^1 P_n(t)\varphi(t)\,dt-\int_0^1\varphi(t)^2\,dt\right|
 \le\|\varphi\|_\infty\|P_n-\varphi\|_\infty.
@@ -357,7 +372,9 @@ Le majorant tend vers zéro, ce qui établit **la limite demandée**.
 ### Q33
 #### Solution
 
-Comme $\varphi$ peut être complexe, la nullité de l’intégrale de $\varphi^2$ ne suffit pas à conclure. Sur l’axe réel, $t\mapsto\overline{P_n(t)}$ est le polynôme dont les coefficients sont les conjugués de ceux de $P_n$. Son intégrale contre $\varphi$ est donc nulle par Q31. Puisque $\overline{P_n}$ converge uniformément vers $\overline\varphi$, le même majorant qu’en Q32 donne
+Comme $\varphi$ peut être complexe, la nullité de l’intégrale de $\varphi^2$ ne suffit pas à conclure. Sur l’axe réel, $t\mapsto\overline{P_n(t)}$ est le polynôme dont les coefficients sont les conjugués de ceux de $P_n$. Son intégrale contre $\varphi$ est donc nulle par Q31.
+
+Puisque $\overline{P_n}$ converge uniformément vers $\overline\varphi$, le même majorant qu’en Q32 donne
 $$
 \int_0^1|\varphi(t)|^2\,dt=0.
 $$
@@ -401,7 +418,9 @@ $$
 ### Q37
 #### Solution
 
-Notons $Y(p)=\mathcal L(y)(p)$. Par Q12 et Q13, les conditions initiales donnent comme transformées de $y'$ et de $y''$ respectivement $pY(p)$ et $p^2Y(p)-1$. Le second membre $t+1$ a pour transformée $1/p^2+1/p$ par Q7. En regroupant les termes,
+Notons $Y(p)=\mathcal L(y)(p)$. Par Q12 et Q13, les conditions initiales donnent comme transformées de $y'$ et de $y''$ respectivement $pY(p)$ et $p^2Y(p)-1$.
+
+Le second membre $t+1$ a pour transformée $1/p^2+1/p$ par Q7. En regroupant les termes,
 $$
 \boxed{(p^2+2p+2)Y(p)=\frac{1+p+p^2}{p^2}}.
 $$
@@ -449,7 +468,9 @@ On lit $y(0)=0$ et $y'(0)=1$. Dans $y''+2y'+2y$, les termes exponentiels se comp
 ### Q41
 #### Solution
 
-Le polynôme caractéristique de $A$ est $(\lambda+1)(\lambda+4)$, car sa trace vaut $-5$ et son déterminant vaut $4$. Pour $\lambda=-1$, l’équation propre impose $y=x$ ; pour $\lambda=-4$, elle impose $y=2x$. Prenons les vecteurs propres correspondants pour colonnes de
+Le polynôme caractéristique de $A$ est $(\lambda+1)(\lambda+4)$, car sa trace vaut $-5$ et son déterminant vaut $4$.
+
+Pour $\lambda=-1$, l’équation propre impose $y=x$. Pour $\lambda=-4$, elle impose $y=2x$. Prenons les vecteurs propres correspondants pour colonnes de
 $$
 P=\begin{pmatrix}1&1\\1&2\end{pmatrix}.
 $$
@@ -485,7 +506,11 @@ $$
 \begin{pmatrix}L_x\\L_y\end{pmatrix}
 =\begin{pmatrix}0\\1\end{pmatrix}.
 $$
-Son déterminant est $(p-2)(p+7)+18=(p+1)(p+4)>0$. Les déterminants obtenus en remplaçant la première, puis la seconde colonne par le second membre valent $-3$ et $p-2$. Ainsi
+En remplaçant $3L_y$ par $-(p-2)L_x$ dans la seconde équation multipliée par $3$, on obtient
+$$
+\big((p-2)(p+7)+18\big)L_x=-3.
+$$
+Le coefficient de $L_x$ vaut $(p+1)(p+4)$, strictement positif pour $p>0$. On en déduit $L_x$, puis $L_y$ par la première équation. Ainsi
 $$
 \boxed{\mathcal L(x)(p)=\frac{-3}{(p+1)(p+4)}}
 $$
@@ -520,12 +545,10 @@ $$
 Les fonctions trouvées sont de classe $\mathcal C^\infty$ et valent respectivement $0$ et $1$ en $0$. Par dérivation et substitution,
 $$
 \begin{aligned}
-x'(t)&=e^{-t}-4e^{-4t}=2x(t)-3y(t),\\
-y'(t)&=e^{-t}-8e^{-4t}=6x(t)-7y(t).
+x'(t)&=e^{-t}-4e^{-4t}\\
+&=2x(t)-3y(t),\\
+y'(t)&=e^{-t}-8e^{-4t}\\
+&=6x(t)-7y(t).
 \end{aligned}
 $$
 Elles satisfont aussi aux conditions de II.C car elles sont, comme leurs dérivées, des combinaisons d’exponentielles décroissantes. **C’est l’unique couple solution du problème de Cauchy**, l’unicité parmi les couples de classe $\mathcal C^1$ résultant de Q42.
-
-## Bilan
-
-Sur $E$, la transformation de Laplace est linéaire et injective. Sous les hypothèses de II.C, elle traduit la dérivation en multiplication par $p$ avec un terme correctif dépendant des données initiales. L’injectivité repose ici sur la nullité de tous les moments d’une fonction continue sur $[0,1]$ et sur l’approximation uniforme par des polynômes. Les deux résolutions par transformation redonnent les solutions obtenues par l’équation caractéristique et par diagonalisation.
