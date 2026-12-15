@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 4 2024 · Corrigé guidé
+# Gendarmerie Sous-officier — Culture générale (zone 1, sujet principal de mars 2024) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -26,7 +28,7 @@ La difficulté tient à l’ampleur de la question. Une copie peut partir d’ex
 - **Bornes.** Le devoir se place en mars 2024, avec la France contemporaine comme cadre principal. Un détour historique par l’industrie américaine éclaire la standardisation des tâches. Les exemples récents portent sur les usages des techniques et sur les débouchés. Une histoire générale des machines donnerait peu de place aux conditions dans lesquelles des personnes pourront demain vivre de leur travail.
 
 > [!METHODE]
-> Après chaque exemple, revenez au nom que vous pouvez qualifier avec précision. Une soudure est une tâche, le soudage est une compétence et un emploi en usine rassemble plusieurs tâches. Une preuve relative à l’un de ces niveaux demande un argument supplémentaire pour valoir aux deux autres.
+> Après chaque exemple, revenez au nom que vous pouvez qualifier avec précision. Réaliser une soudure est une tâche. Maîtriser un procédé de soudage est une compétence. Un emploi en usine rassemble plusieurs tâches. Une preuve relative à l’un de ces niveaux demande un argument supplémentaire pour valoir aux deux autres.
 
 ## Problématique
 
@@ -77,7 +79,7 @@ Le plan part de ce qui fragilise les métiers manuels, identifie les interventio
 - *Transition.* Ces situations identifient des débouchés possibles. Reste à expliquer comment des travailleurs apprennent à y répondre et dans quelles conditions ils peuvent en faire leur métier.
 
 > [!METHODE]
-> Un **besoin** correspond à une utilité reconnue. Il devient une **demande solvable** lorsqu’un ménage, une entreprise ou une collectivité peut financer la prestation au prix proposé. Cette distinction permet d’expliquer pourquoi l’utilité de réparer des appareils ou d’isoler des logements peut coexister avec des commandes insuffisantes dans un atelier ou une entreprise.
+> Le **besoin** d’une réparation se traduit par une **demande solvable** lorsqu’un ménage, une entreprise ou une collectivité souhaite faire appel à un professionnel et peut payer le prix demandé. Cette distinction permet d’expliquer pourquoi l’utilité de réparer des appareils ou d’isoler des logements peut coexister avec des commandes insuffisantes dans un atelier ou une entreprise.
 
 ### Partie III — L’avenir des métiers se joue dans la transmission et les conditions de travail
 
@@ -90,7 +92,7 @@ Le plan part de ce qui fragilise les métiers manuels, identifie les interventio
 #### Solution
 
 - **III.1 — Rendre les savoir-faire transmissibles et évolutifs.** L’apprenti charpentier acquiert des repères en atelier ou sur le chantier et mobilise au centre de formation les notions qui permettent de les comprendre. Lorsque le tuteur lui fait comparer un ajustage correct et un autre où subsiste un jeu, l’apprenti apprend à reconnaître le défaut, à en expliquer l’origine puis à vérifier le résultat de la reprise. Cette capacité de contrôle devient réutilisable sur d’autres pièces. L’argument vaut aussi pour la formation continue. Un salarié expérimenté qui apprend à travailler avec un nouveau matériau ou une machine différente peut élargir son champ d’intervention.
-- **III.2 — Permettre aux professionnels de rester dans le métier.** Un monte-matériaux soulage l’effort de manutention sur un chantier, et l’organisation de la journée détermine l’usage du temps dégagé. La possibilité de contrôler son ouvrage, un salaire qui reconnaît la qualification et des perspectives telles que le tutorat rendent une carrière plus envisageable. L’intérêt économique de l’entreprise tient aussi à la qualité du travail et à la stabilité des équipes. Dans un atelier de réparation, une conception qui facilite le démontage peut réduire le temps de travail nécessaire et rendre la prestation accessible à davantage de clients. Ce mécanisme relie le soin accordé à la qualification à la possibilité de vendre la prestation.
+- **III.2 — Permettre aux professionnels de rester dans le métier.** Un monte-matériaux soulage l’effort de manutention sur un chantier, et l’organisation de la journée détermine l’usage du temps dégagé. La possibilité de contrôler son ouvrage, un salaire qui reconnaît la qualification et des perspectives telles que le tutorat rendent une carrière plus envisageable. L’intérêt économique de l’entreprise tient aussi à la qualité du travail et à la stabilité des équipes. Dans un atelier de réparation, une conception qui facilite le démontage peut réduire le temps de travail nécessaire et rendre la prestation accessible à davantage de clients. L’atelier peut ainsi facturer moins d’heures au client tout en maintenant le tarif horaire correspondant à la qualification du réparateur.
 
 ## Références et exemples
 
