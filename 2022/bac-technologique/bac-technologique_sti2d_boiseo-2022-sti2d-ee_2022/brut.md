@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Ingénierie, innovation et développement durable du 12 mai 2022 dure quatre heures. Elle étudie le complexe aquatique Boiséo, à La Broque. La partie commune (12 points, 2 h 30 indicatives) porte sur le besoin social, l’accessibilité, l’auvent, le contrôle d’accès et le chauffage. Les parties 1, 2, 5 et 6 sont obligatoires. Le candidat traite **une seule des parties 3 et 4**, toutes deux corrigées ici.
@@ -16,7 +18,7 @@ La partie spécifique Énergies et Environnement (8 points, 1 h 30 indicative) c
 
 #### Solution
 
-Sur la courbe des noyades accidentelles totales du DT1, les pics repérés se situent lors des **trois premiers week-ends de juillet** et des **deuxième et troisième week-ends d’août**. L’été 2018 a connu une **période de canicule**, de la fin juillet au début août, durant laquelle on observe aussi un pic important.
+Sur la courbe des noyades accidentelles totales du DT1, les pics repérés se situent lors des **trois premiers week-ends de juillet** et des **deuxième et troisième week-ends d’août**. L’été 2018 a connu une **période de canicule**, de la fin juillet au début août, avec un pic d’environ 60 noyades le **premier week-end d’août**. Seul le premier week-end de juillet présente un pic plus élevé (environ 67 noyades).
 
 ### Q1.2
 
@@ -54,19 +56,19 @@ Les pics pendant les week-ends et la canicule coïncident avec des périodes pro
 
 #### Solution
 
-Le DT3 montre un **pictogramme de fauteuil roulant marqué au sol** sur chaque place adaptée et un **panneau vertical portant le pictogramme** à côté des places réservées.
+Le DT3 montre un **pictogramme de fauteuil roulant marqué au sol** sur chaque place adaptée et une **signalisation verticale** composée d’un panneau circulaire barré d’une croix et d’un panonceau portant le même pictogramme à côté des places réservées.
 
 ### Q2.2
 
 #### Solution
 
-Les places adaptées aux voitures représentent au moins 2 % des 120 places pour véhicules légers. On arrondit le produit à l’entier supérieur.
+Le DT3 exige au moins 2 % de places adaptées parmi les places prévues pour le public. Pour les voitures, on compte 120 places. On arrondit le produit à l’entier supérieur.
 
 $$
 N_{\min}=\left\lceil 0{,}02\,N_{\mathrm{VL}}\right\rceil
 $$
 
-Le produit $0{,}02\times120$ vaut $2{,}4$. Il faut donc **3 places adaptées au minimum**.
+Le produit $0{,}02\times120$ vaut $2{,}4$. Il faut donc **3 places adaptées au minimum**. Même en comptant les 3 places de bus et les 8 emplacements de motos, on obtient $0{,}02\times131=2{,}62$, soit toujours 3 places.
 
 ### Q2.3
 
@@ -182,7 +184,7 @@ Avec le rapport $235/13{,}7$, on obtient **$s\approx17{,}2$**. La contrainte est
 
 #### Solution
 
-Le masque du DR1 (255.255.255.0) fixe le préfixe commun à 200.128.10. Les adresses des hôtes sont distinctes. Le routeur, le serveur et le poste caisse 2 occupent déjà les adresses dont le dernier octet vaut respectivement 1, 2 et 20. Une affectation possible est la suivante.
+Le masque 255.255.255.0 indique que les trois premiers octets forment le préfixe du réseau. Les adresses déjà inscrites sur le DR1 donnent sa valeur, 200.128.10. Les adresses des hôtes sont distinctes. Le routeur, le serveur et le poste caisse 2 occupent déjà les adresses dont le dernier octet vaut respectivement 1, 2 et 20. Une affectation possible est la suivante.
 
 | Client | Adresse IP proposée |
 |---|---|
@@ -305,7 +307,7 @@ Le seuil de 50 °C porte sur la différence $T_{\mathrm{cps}}-T_b$. Le losange d
 | Source identifiée dans le DT2 | Primaire ou secondaire | Caractère renouvelable |
 |---|---|---|
 | **Rayonnement solaire** | Primaire | Renouvelable. |
-| **Gaz naturel** | Primaire | Non renouvelable, car fossile. |
+| **Gaz** (supposé naturel) | Primaire | Non renouvelable, car fossile. |
 | **Électricité** | Secondaire | Dépend des sources utilisées pour la produire. Le DT2 laisse cette origine indéterminée. |
 
 ### Q6.2
@@ -426,6 +428,8 @@ $$
 \mathrm{COP}=\frac{P_{\text{th. fournie}}}{P_{\text{élec. absorbée}}}
 $$
 
+Le paragraphe de droite du DTS3 inverse ce rapport. Le calcul du SCOP dans le même document confirme que l’énergie utile figure au numérateur.
+
 Le **SCOP** est le coefficient de performance saisonnier. Il tient compte des conditions de fonctionnement sur l’ensemble d’une saison de chauffe.
 
 $$
@@ -492,7 +496,7 @@ Les projecteurs immergés se trouvent à l’intérieur du bassin, dans le **vol
 
 Le DTS6 spécifie un projecteur **12 V alternatif**, à la limite autorisée par le DTS5. Son indice **IP68** correspond à une protection totale contre la poussière (6) et à une aptitude à l’immersion selon les conditions spécifiées par le constructeur (8, voir DTS7). Ces caractéristiques conviennent à l’usage immergé prévu par la fiche du projecteur.
 
-La puissance électrique est de **12 W par projecteur**. Dans le modèle de calcul de l’épreuve, on prend un facteur de puissance égal à 1.
+La puissance électrique est de **12 W par projecteur**. En alternatif, le facteur de puissance $k$ intervient dans la relation $P=kUI$. Le DTS6 ne précise pas sa valeur. On suppose $k=1$ pour estimer le courant.
 
 $$
 I_{\mathrm{proj}}=\frac{P_{\mathrm{proj}}}{U_{\mathrm{proj}}}
@@ -518,7 +522,7 @@ $$
 I_{\mathrm{T1}}=9I_{\mathrm{proj}}
 $$
 
-On obtient **9 A**. La puissance apparente demandée vaut $U_{\mathrm{s}}I_{\mathrm{T1}}$. Le produit $12\times9$ donne **108 VA**, une valeur inférieure aux **250 VA** disponibles.
+Avec le facteur de puissance supposé égal à 1 en QC.2, on obtient **9 A**. La puissance apparente demandée vaut $U_{\mathrm{s}}I_{\mathrm{T1}}$. Le produit $12\times9$ donne **108 VA**, une valeur inférieure aux **250 VA** disponibles.
 
 Au primaire, le courant nominal est calculé à partir de la puissance apparente assignée.
 
@@ -533,7 +537,7 @@ Le quotient $250/230$ donne **1,09 A**. Le DTS8 propose au plus petit calibre su
 #### Solution
 
 - **Protection des personnes** — alimentation immergée en TBTS 12 V alternatif, avec séparation par un transformateur de sécurité à placer hors des volumes 0, 1 et 2 selon le DTS5. Le différentiel 30 mA de Q10 assure une coupure en cas de défaut d’isolement détecté en amont des transformateurs.
-- **Protection des biens** — protections magnétothermiques Q100, Q101 et Q102 des départs de transformateurs contre les surcharges et courts-circuits. Les enveloppes IP68 des projecteurs protègent le matériel contre la pénétration de poussières et d’eau dans les conditions d’immersion spécifiées.
+- **Protection des biens** — Q10 assure la protection générale contre les surintensités. Les disjoncteurs magnétothermiques Q100, Q101 et Q102 protègent chaque départ de transformateur contre les surcharges et les courts-circuits. Les enveloppes IP68 des projecteurs protègent le matériel contre la pénétration de poussières et d’eau dans les conditions d’immersion spécifiées.
 
 ## Bilan
 

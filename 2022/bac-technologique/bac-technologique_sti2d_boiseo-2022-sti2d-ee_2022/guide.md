@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures, passée le 12 mai 2022, étudie le complexe aquatique Boiséo à La Broque. Elle demande de justifier des choix d’aménagement, de chauffage et de protection à partir de plans, de documents techniques et de données d’exploitation. La calculatrice est autorisée dans les conditions indiquées par le sujet.
@@ -26,7 +28,7 @@ Le DT1 est un graphique statistique, le DT2 un diagramme d’exigences. Dans le 
 
 #### Solution
 
-Les annotations de la courbe des **noyades accidentelles totales** désignent les trois premiers week-ends de juillet et les deuxième et troisième week-ends d’août. Les premiers pics de juillet sont particulièrement élevés. La zone grisée du DT1 correspond à **une canicule, de la fin juillet au début août**, avec un autre pic marqué. Telle est la particularité de l’été 2018 retenue par le document.
+Les annotations de la courbe des **noyades accidentelles totales** désignent les trois premiers week-ends de juillet et les deuxième et troisième week-ends d’août. Le maximum atteint environ 67 noyades le premier week-end de juillet. L’été 2018 se distingue par **une canicule, de la fin juillet au début août**. Dans la zone grisée du DT1, le deuxième pic le plus élevé atteint environ 60 noyades le **premier week-end d’août**, vers le 5 août.
 
 > [!METHODE]
 > Les dates portées sous l’axe sont les repères des vendredis. Pour nommer un week-end, lisez d’abord les annotations attachées aux sommets.
@@ -76,7 +78,7 @@ Certains objectifs intéressent deux catégories. Pour 1.6, le contrôle de la q
 
 #### Solution
 
-Les week-ends et la canicule favorisent la pratique de la baignade et peuvent augmenter le nombre de personnes exposées. Une aptitude insuffisante à nager accroît la vulnérabilité dans l’eau. Le DT1 date les événements à l’échelle de la population, tandis que la mise en situation présente le besoin d’apprentissage des scolaires. **Boiséo rapproche cet apprentissage des élèves de la vallée** en leur donnant accès à un équipement local. L’exigence de sécurité prévoit en plus un dispositif anti-noyade.
+Les week-ends et la canicule favorisent la pratique de la baignade et peuvent augmenter le nombre de personnes exposées. Une aptitude insuffisante à nager accroît la vulnérabilité dans l’eau. Le DT1 date les événements à l’échelle de la population, tandis que la mise en situation présente le besoin d’apprentissage des scolaires. **Boiséo fait de l’apprentissage de la natation par les scolaires sa mission prioritaire** et offre aux élèves de la vallée un équipement de proximité. L’exigence de sécurité prévoit en plus un dispositif anti-noyade.
 
 ## Partie 2 — Comment faciliter l’accès des bassins aux personnes à mobilité réduite (P.M.R.) ?
 
@@ -89,12 +91,12 @@ Suivez le trajet d’un usager depuis sa place de stationnement jusqu’aux bass
 
 #### Solution
 
-Le **marquage au sol** est le pictogramme d’un fauteuil roulant visible sur chacune des places adaptées. La **signalisation verticale** prend la forme d’un panneau portant le pictogramme, placé à côté des emplacements. Ces deux indices aident à repérer les places réservées depuis l’accès au parking.
+Le **marquage au sol** est le pictogramme d’un fauteuil roulant visible sur chacune des places adaptées. La **signalisation verticale** prend la forme d’un panneau circulaire barré d’une croix et d’un panonceau portant le pictogramme du fauteuil roulant, à côté des emplacements. Ces deux indices aident à repérer les places réservées depuis l’accès au parking.
 
 ### Q2.2
 
 > [!INDICATION]
-> Retenez l’effectif des places pour véhicules légers, puis appliquez le pourcentage et la règle d’arrondi prescrits par le DT3.
+> Identifiez les places destinées au public, puis appliquez le pourcentage et la règle d’arrondi prescrits par le DT3.
 
 #### Solution
 
@@ -104,7 +106,7 @@ $$
 0{,}02\times120=2{,}4
 $$
 
-Deux places resteraient sous le minimum demandé. On prend l’entier supérieur, soit **3 places adaptées**.
+Deux places resteraient sous le minimum demandé. On prend l’entier supérieur, soit **3 places adaptées**. Si l’on inclut aussi les 3 places de bus et les 8 emplacements de motos, on compte 131 places hors parc à vélos. Le produit $0{,}02\times131=2{,}62$ donne le même minimum après arrondi.
 
 ### Q2.3
 
@@ -203,7 +205,7 @@ La charge s’exerce vers le bas au sommet du poteau et la réaction d’appui v
 
 #### Solution
 
-Le poids des éléments correspond à $g$ et la charge de neige à $s_n$. On utilise la même aire reprise $S$ pour les deux actions.
+Les charges par mètre carré sont $g$ pour le poids des éléments et $s_n$ pour la neige. Toutes deux s’expriment en kN·m⁻². On utilise la même aire reprise $S$ pour les deux actions.
 
 $$
 G=gS
@@ -306,7 +308,7 @@ $$
 \mathrm{ALARME}=((\mathrm{SD}\land\mathrm{SED})\lor(\mathrm{ED}\land\mathrm{SSD}))\land\lnot\mathrm{AA}
 $$
 
-La table du DR1 complétée est la suivante. Les quatre entrées à reporter sont en gras.
+La table du DR1 complétée est la suivante. Les quatre valeurs de la sortie ALARME à reporter sont en gras.
 
 | SD | SED | ED | SSD | AA | ALARME |
 |---|---|---|---|---|---|
@@ -382,7 +384,7 @@ Le DT6 indique, à l’intersection de « Annuel » et de « Rayonnement solaire
 
 #### Solution
 
-On applique les valeurs arrondies imposées par cette question, soit 3 kWh·m⁻²·jour⁻¹ et 350 m².
+On applique les valeurs imposées par cette question, soit 3 kWh·m⁻²·jour⁻¹ et 350 m².
 
 $$
 W_{tq}=I\,S_t
@@ -458,7 +460,7 @@ Une énergie primaire est disponible dans une ressource naturelle. Une énergie 
 | Apport du DT2 | Classification | Justification |
 |---|---|---|
 | **Rayonnement solaire** | **Primaire et renouvelable** | Le rayonnement est capté directement et sa disponibilité se renouvelle. |
-| **Gaz naturel** | **Primaire et non renouvelable** | C’est une ressource fossile. |
+| **Gaz** (supposé naturel) | **Primaire et non renouvelable** | C’est une ressource fossile. |
 | **Électricité** | **Secondaire** | Elle provient d’une conversion. Sa part d’origine renouvelable dépend des sources primaires utilisées, que le DT2 ne précise pas. |
 
 Le diagramme identifie l’électricité pour des usages tels que le chauffage et l’éclairage. Une PAC utilise cette électricité pour transférer de la chaleur du milieu source vers l’eau.
@@ -642,6 +644,8 @@ $$
 \mathrm{COP}=\frac{P_{\text{th. fournie}}}{P_{\text{élec. absorbée}}}
 $$
 
+Le paragraphe de droite du DTS3 inverse les termes du rapport. Pour retrouver leur ordre, on peut s’appuyer sur la formule du SCOP à gauche du document, qui place le besoin de chauffage au numérateur et la consommation au dénominateur.
+
 Le **SCOP** est le coefficient de performance saisonnier. On cumule les énergies produites et consommées sur toute la saison de chauffe puis on calcule leur rapport.
 
 $$
@@ -731,13 +735,13 @@ Les projecteurs immergés appartiennent au **volume 0**, défini par l’intéri
 > Comparez la tension des spots à la valeur maximale. Décodez séparément les deux chiffres de l’indice IP.
 
 > [!INDICATION]
-> Relevez la puissance et utilisez la relation entre puissance, tension et courant du modèle de l’exercice.
+> Relevez la puissance active et la tension. Quelle hypothèse permet d’assimiler la puissance active à la puissance apparente ?
 
 #### Solution
 
 Le DTS6 indique **12 V alternatif**. Cette tension est à la limite autorisée en volume 0. Dans l’indice **IP68**, le 6 qualifie l’étanchéité aux poussières et le 8 l’aptitude à l’immersion suivant les conditions précisées par le constructeur. L’indice convient à un projecteur immergé dont le DTS6 indique l’usage en piscine.
 
-La puissance électrique annoncée est de **12 W**. En alternatif, le modèle simplifié du sujet prend le facteur de puissance égal à 1, ce qui donne
+La puissance électrique annoncée est de **12 W**. En alternatif, la puissance apparente vaut $S=UI$ et le facteur de puissance vaut $k=P/S$. Le DTS6 ne donne pas $k$, donc le courant exact reste inconnu. Pour le calcul, on suppose $k=1$, ce qui donne
 
 $$
 I_{\mathrm{proj}}=\frac{P_{\mathrm{proj}}}{U_{\mathrm{proj}}}
@@ -752,7 +756,7 @@ Avec 12 W et 12 V, on obtient **1 A par projecteur** dans ce modèle.
 
 #### Solution
 
-**Q10 est un disjoncteur différentiel tétrapolaire** placé en tête des trois départs. Le tore entoure les conducteurs actifs pour détecter un courant résiduel. Un défaut d’isolement peut créer un courant de fuite, ce qui déclenche la coupure par la fonction différentielle. La fonction disjoncteur protège aussi contre les surintensités.
+**Q10 est un disjoncteur différentiel tétrapolaire** placé en tête des trois départs. Le tore entoure les conducteurs actifs pour détecter un courant résiduel. Un défaut d’isolement peut créer un courant de fuite. La fonction différentielle coupe l’alimentation si le courant résiduel atteint le seuil de déclenchement. La fonction disjoncteur protège aussi contre les surintensités.
 
 - **$I_n=10\ \mathrm{A}$** désigne le courant nominal du disjoncteur.
 - **$I_{\Delta n}=30\ \mathrm{mA}$** désigne le courant différentiel résiduel assigné de déclenchement.
@@ -781,7 +785,7 @@ $$
 S_{\mathrm{dem}}=U_{\mathrm{s}}I_{\mathrm{T1}}
 $$
 
-Le produit $12\times9$ donne **108 VA**, ce qui est inférieur à la puissance assignée de 250 VA. **Le transformateur est suffisant** dans le modèle de l’épreuve.
+Le produit $12\times9$ donne **108 VA**, ce qui est inférieur à la puissance assignée de 250 VA. **Le transformateur est suffisant** si le facteur de puissance vaut 1 comme on l’a supposé en QC.2.
 
 Pour le courant au primaire à puissance nominale, on utilise la tension de 230 V.
 
@@ -805,9 +809,9 @@ Il vaut **environ 1,09 A**. Le premier calibre qui dépasse ce courant dans le D
 
 #### Solution
 
-Pour la **protection des personnes**, les projecteurs immergés reçoivent une TBTS de 12 V alternatif. Le DTS5 demande une source de sécurité avec séparation électrique, à placer hors des volumes 0, 1 et 2. Le différentiel 30 mA de Q10 ajoute une coupure sur détection d’un courant de fuite dans les circuits qu’il surveille en amont des transformateurs.
+Pour la **protection des personnes**, les projecteurs immergés reçoivent une TBTS de 12 V alternatif. Le DTS5 demande une source de sécurité avec séparation électrique, à placer hors des volumes 0, 1 et 2. La fonction différentielle de Q10, de sensibilité 30 mA, coupe les circuits primaires si le courant résiduel atteint son seuil de déclenchement.
 
-Pour la **protection des biens**, Q100, Q101 et Q102 protègent les départs des transformateurs contre les surcharges et les courts-circuits. L’enveloppe **IP68** protège les projecteurs de la pénétration des poussières et de l’eau dans les conditions d’immersion spécifiées. L’étanchéité limite aussi les défauts susceptibles de compromettre la sécurité électrique.
+Pour la **protection des biens**, Q10 assure une protection générale contre les surintensités. Q100, Q101 et Q102 protègent les départs des transformateurs contre les surcharges et les courts-circuits. L’enveloppe **IP68** protège les projecteurs de la pénétration des poussières et de l’eau dans les conditions d’immersion spécifiées. L’étanchéité limite aussi les défauts susceptibles de compromettre la sécurité électrique.
 
 ## Bilan
 
