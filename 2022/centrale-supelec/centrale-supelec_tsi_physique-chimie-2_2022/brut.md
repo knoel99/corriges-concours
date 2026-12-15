@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures, calculatrice autorisée. Elle comporte 56 questions réparties en deux parties indépendantes. La première étudie le blanchiment dentaire, la stérilisation et la transmission wifi de ses données, puis la dynamique d’une fraise. La seconde porte sur le modèle électrique du cœur, le travail fourni au sang et la mesure d’une viscosité par un dispositif de Couette.
@@ -33,7 +35,7 @@ $$\boxed{2\,\mathrm{H_2O_2(aq)}\longrightarrow 2\,\mathrm{H_2O(l)}+\mathrm{O_2(g
 ### Q3
 #### Solution
 
-Dans l’interprétation simplifiée qui suit la dismutation, le blanchiment est associé à **l’oxygène libéré**, qui apparaît sous forme de **dioxygène $\mathrm{O_2}$** au bilan. Le réactif blanchissant est **le peroxyde d’hydrogène** : lui-même ou des espèces oxygénées réactives qui en dérivent oxydent les pigments. Le bilan de Q2, où aucun pigment n’intervient, ne démontre pas une action directe de $\mathrm{O_2}$ moléculaire.
+L’agent blanchissant est **le peroxyde d’hydrogène $\mathrm{H_2O_2}$**. Les espèces oxygénées réactives qu’il peut former oxydent les pigments. La dismutation de Q2 libère du **dioxygène $\mathrm{O_2}$**. Elle décrit la décomposition du peroxyde, qui est distincte de l’oxydation des pigments.
 
 ### Q4
 #### Solution
@@ -119,7 +121,7 @@ On obtient **$t\simeq114\,^\circ\mathrm C$**, dans le domaine de validité indiq
 ### Q11
 #### Solution
 
-Une pression de réglage supérieure augmenterait la température d’ébullition, mais aussi la force de pression $\Delta P\,S$ sur un couvercle de surface $S$. **La résistance de la cuve et de sa fermeture limite la surpression admissible** ; une rupture ou une ouverture intempestive exposerait à des projections brûlantes.
+Une pression de réglage supérieure augmenterait la température d’ébullition, mais aussi la force de pression $\Delta P\,S$ sur un couvercle de surface $S$. **Le réglage permet d’atteindre la température utile à la cuisson tout en conservant une marge de sécurité pour la cuve et sa fermeture.**
 
 ### Q12
 #### Solution
@@ -134,7 +136,7 @@ La loi de Duperray donne $P_{\mathrm{sat}}=P_0(134/100)^4$, soit **$3{,}22\,\mat
 ### Q14
 #### Solution
 
-**Test réussi** : toute la zone indicatrice a viré uniformément au noir, signe que la vapeur a pénétré jusqu’à la feuille sur toute sa surface. **Test échoué** : une zone reste grise ou le virage est hétérogène. L’image **a** sert de témoin de comparaison, normalement de l’état initial. Les teintes de **b** et **c** ne sont pas reproduites dans le texte : on ne peut pas attribuer les lettres aux deux résultats.
+Le motif de la feuille vire du gris au noir lorsque la vapeur d’eau saturée pénètre le pack et atteint la feuille dans les conditions du test. **Le test b est réussi**, car tout le motif est noir, y compris le carré central. **Le test c a échoué**, car la périphérie a noirci et le centre est resté gris. **L’image a** montre le motif gris avant exposition et sert de témoin pour apprécier le virage.
 
 ### Q15
 #### Solution
@@ -246,7 +248,7 @@ $$\boxed{\dot\varepsilon+\frac{\alpha}{J}\varepsilon=\frac{\alpha\gamma}{J}\cos\
 ### Q27
 #### Solution
 
-Pour $t\gg\tau$, avec $\tau=J/\alpha$, le terme homogène en $e^{-t/\tau}$ est négligeable. Cherchons la réponse forcée sous la forme $\varepsilon(t)=\operatorname{Re}(\underline{\varepsilon}e^{i\Omega t})$. Son amplitude complexe vérifie
+Pour $t\gg\tau$, avec $\tau=J/\alpha$, le terme homogène en $e^{-t/\tau}$ est négligeable. Cherchons la réponse forcée sous la forme $\varepsilon(t)=\operatorname{Re}(\underline{\varepsilon}e^{i\Omega t})$. En remplaçant la dérivation par $i\Omega$ dans l’équation de Q26, on obtient
 
 $$\underline{\varepsilon}=\frac{\gamma}{1+i\Omega J/\alpha}.$$
 
@@ -255,6 +257,8 @@ Pour une intensité $\gamma\geq0$, le module et l’opposé de l’argument donn
 $$\boxed{a=\frac{\gamma}{\sqrt{1+(\Omega J/\alpha)^2}}}$$
 
 $$\boxed{\phi=\arctan(\Omega J/\alpha)}.$$
+
+Pour $\gamma<0$, on remplace $\gamma$ par $|\gamma|$ dans l’amplitude et on ajoute $\pi$ à la phase $\phi$.
 
 ### Q28
 #### Solution
@@ -315,7 +319,9 @@ Une **ligne de champ** est une courbe tangente en chacun de ses points au champ 
 ### Q34
 #### Solution
 
-Les potentiels des deux charges en $O$ sont opposés, donc **$V(O)=0$**. Le champ de $+q$ en $O$ s’éloigne de $B$ et celui de $-q$ se dirige vers $A$ : ils sont tous deux dirigés vers les $x$ décroissants. Par superposition,
+Les potentiels des deux charges en $O$ sont opposés, donc **$V(O)=0$**.
+
+Le champ de $+q$ en $O$ s’éloigne de $B$. Celui de $-q$ se dirige vers $A$. Les deux sont dirigés vers les $x$ décroissants. Par superposition,
 
 $$\boxed{\vec E(O)=-\frac{2q}{4\pi\varepsilon_0a^2}\vec u_x}.$$
 
@@ -350,7 +356,7 @@ $$\boxed{\vec E_{\mathrm{axial}}=\frac{2p}{4\pi\varepsilon_0 r^3}\vec u_x}.$$
 
 Pour $\theta=\pi/2$, le champ est selon $\vec u_\theta$, qui vaut alors $-\vec u_x$ :
 
-$$\boxed{\vec E_{\mathrm{équatorial}}=-\frac{p}{4\pi\varepsilon_0 r^3}\vec u_x}.$$
+$$\boxed{\vec E_{\text{équatorial}}=-\frac{p}{4\pi\varepsilon_0 r^3}\vec u_x}.$$
 
 ```text
           E ← ● M équatorial
@@ -363,7 +369,9 @@ $$\boxed{\vec E_{\mathrm{équatorial}}=-\frac{p}{4\pi\varepsilon_0 r^3}\vec u_x}
 ### Q38
 #### Solution
 
-Il y a **trois dérivations unipolaires** : $R$, $L$ ou $F$ par rapport à $W$. Il y a **trois dérivations bipolaires**, associées aux paires $RL$, $RF$ et $LF$. Permuter les bornes ne fait que changer le signe du signal.
+Il y a **trois dérivations unipolaires**. On choisit l’une des électrodes $R$, $L$ ou $F$. L’autre borne est la référence $W$.
+
+Il y a **trois dérivations bipolaires**, associées aux paires $RL$, $RF$ et $LF$. Permuter les bornes ne fait que changer le signe du signal.
 
 ### Q39
 #### Solution
@@ -409,7 +417,7 @@ Le débit est le produit de la fréquence par le volume éjecté à chaque batte
 ### Q44
 #### Solution
 
-Éjecter le volume $V$ à la pression $P_1$ demande le travail $P_1V$, tandis que le sang entrant à la pression $P_2$ apporte le travail de pression $P_2V$. Le travail mécanique net fourni au sang est
+Éjecter le volume $V$ à la pression $P_1$ demande le travail $P_1V$. À l’admission, le travail de pression reçu par le sang est $P_2V$. En négligeant les variations d’énergie cinétique et de pesanteur du sang entre l’entrée et la sortie, on déduit du bilan d’énergie mécanique le travail utile par battement.
 
 $$W_{\mathrm u}=(P_1-P_2)V.$$
 
@@ -434,7 +442,7 @@ $$\boxed{[\eta]=\mathsf{M\,L^{-1}\,T^{-1}}}.$$
 ### Q47
 #### Solution
 
-La viscosité apparente diminue lorsque le taux de cisaillement augmente : le sang est **rhéofluidifiant**. Aux forts cisaillements, dans le domaine repéré « aorte », la viscosité devient presque constante, de l’ordre de $4\times10^{-3}\,\mathrm{Pa\,s}$. **L’approximation newtonienne convient dans l’aorte** sur ce palier, mais pas dans la plage de viscosité variable associée aux capillaires sur la figure.
+Après une légère remontée aux taux de cisaillement les plus faibles, la viscosité apparente diminue sur l’essentiel de la courbe. Le sang est **rhéofluidifiant** dans cette plage. À température fixée, pour un fluide newtonien, la contrainte de cisaillement est proportionnelle au taux de cisaillement, avec une viscosité constante comme coefficient. Aux forts cisaillements, le plateau autour de $4\times10^{-3}\,\mathrm{Pa\,s}$ justifie donc **l’approximation newtonienne dans l’aorte**. Dans la zone des capillaires, la viscosité varie sensiblement.
 
 **II.B.2) Viscosimètre de Couette**
 
