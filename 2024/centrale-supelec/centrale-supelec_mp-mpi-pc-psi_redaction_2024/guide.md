@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Les deux exercices portent sur le thème « Faire croire », mais n’appellent pas la même opération. Le résumé restitue, **sans la discuter**, la différence que Vladimir Jankélévitch établit entre mentir et parler ironiquement. La dissertation en éprouve la pertinence à partir de quatre œuvres : un roman par lettres, un drame et deux essais politiques. La difficulté commune est de changer de point de vue sans les confondre : ce que veut celui qui parle n’est pas toujours ce que peut comprendre celui qui l’écoute.
+Les deux exercices portent sur le thème « Faire croire », mais n’appellent pas la même opération. Le résumé restitue, **sans la discuter**, l’analyse par Vladimir Jankélévitch de la fragilité du mensonge, puis sa comparaison du mensonge et de l’ironie. La dissertation en éprouve la pertinence à partir de quatre œuvres : un roman par lettres, un drame et deux essais politiques. La difficulté commune est de changer de point de vue sans les confondre : ce que veut celui qui parle n’est pas toujours ce que peut comprendre celui qui l’écoute.
 
 **Contraintes.** En quatre heures, sans calculatrice ni système électronique, il faut présenter d’abord le résumé, puis la dissertation, en écrivant une ligne sur deux. Les deux exercices ont le même poids. Le résumé doit compter de **180 à 220 mots**, avec repères de cinquante en cinquante et total exact. La dissertation comporte **deux ou trois parties**, confronte les quatre œuvres et ne dépasse pas **1 800 mots**.
 
@@ -14,9 +16,9 @@ Les deux exercices portent sur le thème « Faire croire », mais n’appellent 
 
 ## I Résumé de texte
 
-## Analyse du dossier
+### Analyse du dossier
 
-### Document 1 — Vladimir Jankélévitch, *Les Vertus et l’amour*, *Traité des vertus* II, volume 1, édition de 1986
+Vladimir Jankélévitch, *Les Vertus et l’amour*, *Traité des vertus* II, volume 1, édition de 1986
 
 > [!INDICATION]
 > Repérer de qui il est question avant et après « Pourtant ». Garderait-on le même sujet grammatical si l’on réduisait chacune de ces deux séquences à une phrase ?
@@ -44,7 +46,7 @@ La première comparaison oppose **le vrai à la fabrication mensongère**, consi
 
 Mentir est facile **au moment de choisir**, parce que l’on esquive la difficulté ; il est pénible **dans la durée**, parce que les faits ne confirment pas d’eux-mêmes l’invention. Le vrai, lui, n’a pas à être fabriqué pour se vérifier. Attention au sens de l’implication : que le vrai finisse par paraître vraisemblable ne signifie pas que ce qui paraît vraisemblable soit vrai. L’exemple de l’innocent accablé par les apparences sert cette distinction.
 
-La pression des témoins transforme ensuite une invention locale en contrainte sur toute une existence. Les signes guettés par le juge sont l’envers de cette tension : le naturel risque de reparaître. La liste des mimiques se contracte en une proposition ; l’opposition entre empressement et hésitation mérite d’être gardée, car elle interdit de transformer un comportement isolé en preuve infaillible.
+La pression des témoins transforme ensuite une invention locale en contrainte sur toute une existence. Cette tension rend le mensonge fragile jusque dans la conduite de celui qui ment. Retenir le risque de se trahir par des réactions involontaires suffit. La scène du juge et le détail des attitudes servent à repérer cette idée au brouillon.
 
 ### Second mouvement — De la lecture des signes au rapport entre les personnes
 
@@ -64,20 +66,20 @@ La conclusion ne porte donc pas seulement sur deux usages du langage. L’ironis
 
 #### Solution
 
-Mentir nous soulage un instant sans résoudre la difficulté. Le vrai se manifeste sans notre secours et finit par paraître vraisemblable, alors que le vraisemblable peut être faux. Pour maintenir notre invention contre les démentis des faits, il faut au contraire une vigilance incessante : chaque fiction en appelle une autre. // Sous le regard des témoins, une fable improvisée peut ainsi nous imposer une double vie. Dire vrai dès le début nous épargne cette tension. Même le menteur le plus effronté peut se trahir : empressement ou hésitation le rendent suspect, et le juge guette sur son visage le retour du naturel. //
+Mentir nous soulage un instant sans résoudre la difficulté. Le vrai se manifeste sans notre secours et finit par paraître vraisemblable, alors que le vraisemblable peut être faux. Pour maintenir notre invention contre les démentis des faits, il faut au contraire une vigilance incessante : chaque fiction en appelle une autre. // Sous le regard des témoins, une fable improvisée peut ainsi nous imposer une double vie. Dire vrai dès le début permet de rester cohérent. Même le menteur le plus effronté risque de perdre le contrôle de son récit. Son trouble peut se lire dans des réactions qui échappent au calcul. //
 
-Pourtant la dupe est plus démunie encore. Un propos ironique ne nous égare que pour nous mettre sur la voie du vrai ; ses signes invitent au déchiffrement. Qui se croit subtil oublie que la solution lui a été soufflée ; feindre de tout prendre au mot déroute au contraire le railleur. // Le menteur, lui, veut nous égarer sans retour : ses paroles dissimulent sa pensée et réclament une adhésion littérale. Il détourne à son profit notre disposition à croire sans réserve. Là où le jeu ironique fait de nous des égaux, le mensonge nous traite en inférieurs et rend toute communauté impossible. //
+Pourtant la dupe est plus démunie encore. Un propos ironique ne nous égare que pour nous mettre sur la voie du vrai ; ses signes invitent au déchiffrement. Qui se croit subtil oublie que la solution lui a été soufflée ; feindre de tout prendre au mot déroute au contraire le railleur. // Le menteur, lui, veut nous égarer sans retour : ses paroles dissimulent sa pensée et réclament une adhésion littérale. Il détourne à son profit notre disposition à croire sans réserve. Là où le jeu ironique fait appel à des égaux, le mensonge nous traite en inférieurs et rend toute communauté impossible. //
 
 *(200 mots)*
 
 > [!METHODE]
-> Distinguer la mise en paragraphes du décompte. Ici, l’alinéa marque le changement de point de vue ; les quatre barres doubles suivent les mots *autre*, *naturel*, *railleur* et *impossible*. Une correction de dernière minute impose de recompter à partir du premier repère affecté.
+> Distinguer la mise en paragraphes du décompte. Ici, l’alinéa marque le changement de point de vue ; les quatre barres doubles suivent les mots *autre*, *calcul*, *railleur* et *impossible*. Une correction de dernière minute impose de recompter à partir du premier repère affecté.
 
 ## II Dissertation
 
 Il faut **évaluer** la formule, et non développer séparément un exposé sur le mensonge et un autre sur l’ironie. Le cas le plus fécond est celui d’une dupe qui se trompe précisément parce qu’elle a raisonné.
 
-## Analyse du sujet
+### Analyse du sujet
 
 > [!INDICATION]
 > Rétablir le terme auquel répond « lui ». Puis remplacer mentalement « ne veut pas » par « ne peut pas » : discuterait-on encore la même affirmation ?
@@ -90,9 +92,9 @@ Il faut **évaluer** la formule, et non développer séparément un exposé sur 
 - **« Le mensonge, lui »** : la formule distingue deux écarts entre ce que l’on dit et ce que l’on pense. L’ironiste veut que son interlocuteur franchisse l’écart ; le menteur veut que la dupe s’arrête à ce qu’il lui présente. Une erreur sincère n’est donc pas, à elle seule, un mensonge.
 - **« Ne veut pas »** : il s’agit d’une intention. Découvrir qu’un menteur a été démasqué ne suffit pas à réfuter Jankélévitch : la découverte peut avoir eu lieu contre le gré du menteur.
 - **« Être interprété »** : il faut distinguer *dégager un sens des signes* et *découvrir à quelles fins les signes ont été choisis*. Tourvel peut accomplir la première opération et manquer la seconde. Le mensonge n’exige pas toujours un énoncé dont chaque mot serait faux : un événement véritable peut avoir été arrangé pour suggérer une conclusion trompeuse.
-- **« Il n’est pas fait pour cela »** : la seconde proposition porte sur la construction du mensonge. C’est ici que l’objection peut être forte. Que se passe-t-il si le dispositif est calculé pour produire deux lectures, l’une chez la victime, l’autre chez le confident ?
+- **« Il n’est pas fait pour cela »** : la seconde proposition porte sur la construction du mensonge. C’est ici que l’objection peut être forte. Que se passe-t-il si le dispositif est calculé pour que la victime tire elle-même une conclusion trompeuse ? La lecture du confident, à qui l’intention a été révélée, éclaire la manœuvre.
 
-## Problématique
+### Problématique
 
 > [!INDICATION]
 > Chercher une question qui reste pertinente même si la dupe ne découvre jamais la tromperie. Examiner non seulement ce qu’elle ignore, mais le travail qu’on attend d’elle.
@@ -103,22 +105,22 @@ Il faut **évaluer** la formule, et non développer séparément un exposé sur 
 
 Cette formulation conserve la force de la citation : le menteur ne donne pas loyalement accès à son intention. Mais elle permet d’étudier des mensonges qui seraient inefficaces si personne ne tirait de conclusion à partir des apparences. Variante : **à quelles conditions interpréter un mensonge cesse-t-il d’être une manière de le servir ?**
 
-## Plan détaillé
+### Plan détaillé
 
 La progression va de l’intention du menteur au travail du destinataire, puis aux conditions auxquelles ce dernier peut juger sans dépendre des seuls éléments que le menteur lui fournit.
 
-### Partie I — Ce que la dupe ne doit pas avoir l’idée de demander
+#### Partie I — Ce que la dupe ne doit pas avoir l’idée de demander
 
 > [!INDICATION]
 > Dans les scènes de l’épée et de la charité, distinguer ce qu’un témoin pourrait rapporter exactement et ce qu’il croirait, à tort, avoir ainsi prouvé.
 
-#### Solution
+##### Solution
 
-- **I.1 — Donner à une interprétation la force d’un constat.** Alexandre voit tomber Lorenzo et se croit à l’abri. Le domestique voit Valmont secourir une famille et peut faire de bonne foi le récit espéré. La présence d’un témoin véridique ne garantit pas la vérité de la conclusion : le spectacle a été préparé pour lui.
-- **I.2 — Retirer au jugement une partie de son objet.** Dans « Vérité et politique », effacer du récit le rôle de Trotski empêche de juger cette action. Dans « Du mensonge en politique », l’écart entre déclarations publiques et documents internes place les citoyens dans l’impossibilité de confronter les pièces. Rien de comparable au signe que l’ironiste adresse à un partenaire.
+- **I.1 — Donner à une interprétation la force d’un constat.** Alexandre voit tomber Lorenzo et se croit à l’abri. Le domestique voit Valmont secourir une famille et peut faire de bonne foi le récit espéré. Un témoin peut rapporter fidèlement la scène et se tromper sur sa signification. Valmont organise le spectacle de charité. Lorenzo exploite l’épreuve que lui impose Alexandre.
+- **I.2 — Retirer au jugement une partie de son objet.** Dans « Vérité et politique », effacer du récit le rôle de Trotski empêche de juger cette action. Dans « Du mensonge en politique », la mise au secret des rapports internes prive le public de pièces qui permettraient de vérifier les déclarations officielles. Rien de comparable au signe que l’ironiste adresse à un partenaire.
 - *Transition* : une fois écartée la question gênante, il reste à faire adopter la conclusion voulue. Qui va la tirer ?
 
-### Partie II — Ce que le trompeur demande à ses interprètes
+#### Partie II — Ce que le trompeur demande à ses interprètes
 
 > [!INDICATION]
 > Lire les lettres XLVII et XLVIII ensemble, puis imaginer ce qu’il en resterait pour quelqu’un qui ne disposerait que de la seconde.
@@ -126,34 +128,34 @@ La progression va de l’intention du menteur au travail du destinataire, puis a
 > [!INDICATION]
 > Comparer la position de Merteuil, celle de Philippe Strozzi et celle d’un responsable qui finit par raisonner à partir de l’image que son administration veut accréditer.
 
-#### Solution
+##### Solution
 
-- **II.1 — Laisser à la dupe le bénéfice apparent du raisonnement.** Tourvel se fait l’avocate de Valmont auprès de Mme de Volanges. Lorsqu’il lui écrit chez Émilie, elle doit encore prêter elle-même à son trouble une cause flatteuse. Valmont sollicite donc une interprétation, non une simple répétition de ses paroles.
+- **II.1 — Laisser à la dupe le bénéfice apparent du raisonnement.** Tourvel se fait l’avocate de Valmont auprès de Mme de Volanges. Lorsqu’il lui écrit auprès d’Émilie, il veut qu’elle interprète le trouble décrit comme un effet de l’amour qu’elle lui inspire. Valmont sollicite donc une interprétation, non une simple répétition de ses paroles.
 - **II.2 — Distribuer les lectures.** La connaissance des circonstances permet à Merteuil de savourer les équivoques de la lettre destinée à Tourvel. De même, dans le drame, la confidence à Philippe permet de relire la conduite de Lorenzo. Distinguer les plans : Lorenzo ne demande pas à Alexandre de le percer à jour ; Musset, lui, donne au spectateur l’occasion d’une seconde lecture.
-- **II.3 — Risquer de devenir l’interprète de sa propre fiction.** Chez Arendt, le souci de l’image américaine infléchit la définition même du succès au Vietnam. Une politique destinée à préserver une réputation peut conduire ses promoteurs à écarter des renseignements dont ils disposent pourtant. La duperie de soi est ici un **effet** de la construction mensongère ; elle ne signifie pas que toute croyance fausse soit de la mauvaise foi.
+- **II.3 — Risquer de devenir l’interprète de sa propre fiction.** Chez Arendt, le souci de l’image américaine infléchit la définition même du succès au Vietnam. Une politique destinée à préserver une réputation peut conduire ses promoteurs à écarter des renseignements dont ils disposent pourtant. Dans le cas étudié par Arendt, la duperie de soi précède la tentative de tromper le public. Les responsables misaient sur leur capacité à commander l’opinion et ont négligé les informations qui démentaient leurs scénarios.
 - *Transition* : la finesse et la puissance de raisonnement ne mettent donc pas à elles seules à l’abri de la tromperie. Qu’apporte une lecture indépendante ?
 
-### Partie III — Sur quelles pièces interpréter contre le mensonge ?
+#### Partie III — Sur quelles pièces interpréter contre le mensonge ?
 
 > [!INDICATION]
 > Quel avantage le lecteur de Laclos possède-t-il sur Tourvel avant même d’avoir fait preuve de la moindre perspicacité ? Chercher son équivalent dans l’enquête sur la guerre du Vietnam.
 
-#### Solution
+##### Solution
 
-- **III.1 — Rendre comparables des pièces séparées.** Le lecteur rapproche deux correspondances ; le citoyen peut confronter les documents rendus publics et les justifications officielles. Ce travail ne consiste pas à déchiffrer un aveu caché dans chaque mot. Il établit un écart à partir de sources différentes.
+- **III.1 — Rendre comparables des pièces séparées.** Le roman rapproche les lettres et rend possible l’examen que Valmont cherchait à empêcher. Dans le cas du Vietnam, le public pouvait déjà s’informer par la presse. Il peut ensuite confronter les rapports internes rendus publics aux justifications officielles. Ce travail ne consiste pas à déchiffrer un aveu caché dans chaque mot. Il établit un écart à partir de sources différentes.
 - **III.2 — Distinguer l’établissement du fait et la discussion de son sens.** L’exemple de la Belgique en 1914, dans « Vérité et politique », fixe une borne aux interprétations recevables. Inversement, connaître le fait du meurtre d’Alexandre et son issue politique ne suffit pas à épuiser les mobiles de Lorenzo. Sa confidence à Philippe montre que le rôle joué a transformé celui qui le jouait.
 - *Aboutissement* : le contraire de la crédulité n’est pas le soupçon universel. C’est la capacité de réviser son jugement sur des preuves que personne n’a le privilège de choisir seul.
 
-## Références et exemples
+### Références et exemples
 
 | Œuvre | Repère vérifiable | Usage dans la confrontation |
 |---|---|---|
-| Choderlos de Laclos, *Les Liaisons dangereuses* (1782) | Lettres XXI et XXII : Valmont à Merteuil, puis Tourvel à Mme de Volanges. Lettres XLVII et XLVIII : circonstances de la rédaction chez Émilie, puis lettre à Tourvel. | Comparer non seulement deux versions, mais les informations dont dispose chaque destinataire. |
+| Choderlos de Laclos, *Les Liaisons dangereuses* (1782) | Lettres XXI et XXII : Valmont à Merteuil, puis Tourvel à Mme de Volanges. Lettres XLVII et XLVIII : circonstances de la rédaction au cours de la nuit avec Émilie, puis lettre à Tourvel. | Comparer non seulement deux versions, mais les informations dont dispose chaque destinataire. |
 | Alfred de Musset, *Lorenzaccio* (publié en 1834) | I, 4 : défaillance de Lorenzo devant l’épée. III, 3 : entretien avec Philippe Strozzi. Acte V : avènement de Côme. | Relire le premier spectacle à la lumière de la confidence, sans confondre divulgation du projet et transparence des mobiles. |
 | Hannah Arendt, « Vérité et politique » (texte anglais paru en 1967), dans *La Crise de la culture* | Place de Trotski dans l’histoire de la révolution russe ; propos de Clemenceau sur l’invasion de la Belgique. | Distinguer la diversité légitime des interprétations et la suppression des vérités de fait. |
 | Hannah Arendt, « Du mensonge en politique » (texte anglais paru en 1971), dans *Du mensonge à la violence* | Documents du Pentagone ; note de McNaughton sur les objectifs américains au Vietnam. | Montrer, sur un cas documenté, la différence entre servir une image et juger une situation ; puis l’intérêt de la confrontation des pièces. |
 
-## Dissertation rédigée
+### Dissertation rédigée
 
 > [!INDICATION]
 > Dans l’introduction, partir d’une différence de situation entre deux interlocuteurs, plutôt que d’une généralité sur la nature humaine. Pour la conclusion, préciser à quel destinataire et à quel sens du mot « interpréter » s’applique la formule.
@@ -170,15 +172,15 @@ Le mensonge s’efforce moins de nous interdire une question que de nous faire c
 
 * * *
 
-Cacher comment on a fabriqué une preuve ne dispense pourtant pas d’avoir besoin d’un interprète. La lettre XXII des *Liaisons dangereuses* est écrite non par Valmont, mais par Tourvel : c’est elle qui oppose le trait de charité aux avertissements de Mme de Volanges. Sa capacité de juger, loin d’avoir été mise en sommeil, lui a dicté un plaidoyer que le libertin n’aurait pu prononcer pour lui-même avec autant de crédit. Celui-ci pousse le jeu plus loin quand, le dos de la courtisane Émilie lui servant de pupitre, il écrit à la présidente après une nuit agitée (lettres XLVII et XLVIII). L’agitation est véritable ; c’est sa cause que Tourvel doit restituer de travers, en se croyant seule à émouvoir celui qui écrit. À Merteuil, informée des circonstances, Valmont réserve une tout autre lecture des mêmes transports. Il serait déçu si elle ne les interprétait pas. Ce qui est mensonge à l’adresse de l’une fait le prix d’une plaisanterie pour l’autre, sans qu’il y ait le moindre partage du secret avec celle qui en fait les frais.
+Cacher comment on a fabriqué une preuve ne dispense pourtant pas d’avoir besoin d’un interprète. La lettre XXII des *Liaisons dangereuses* est écrite non par Valmont, mais par Tourvel : c’est elle qui oppose le trait de charité aux avertissements de Mme de Volanges. Sa capacité de juger, loin d’avoir été mise en sommeil, lui a dicté un plaidoyer que le libertin n’aurait pu prononcer pour lui-même avec autant de crédit. Celui-ci pousse le jeu plus loin quand il écrit à la présidente pendant une nuit passée avec la courtisane Émilie, dont le dos lui sert de pupitre (lettres XLVII et XLVIII). Valmont veut que Tourvel lise dans ce trouble une preuve de l’amour qu’il lui déclare. À Merteuil, informée des circonstances, Valmont réserve une tout autre lecture des mêmes transports. Il serait déçu si elle ne les interprétait pas. Ce qui est mensonge à l’adresse de l’une fait le prix d’une plaisanterie pour l’autre, sans qu’il y ait le moindre partage du secret avec celle qui en fait les frais. C’est le raisonnement sollicité chez Tourvel qui limite la portée de la formule de Jankélévitch. Valmont compte sur elle pour donner un sens à ses paroles à partir des seuls indices qu’il a choisis.
 
 Cette distinction des publics éclaire aussi la confidence de Lorenzo à Philippe Strozzi (III, 3). Le rôle que le duc doit prendre pour la personne, Philippe est invité à le comprendre comme un rôle. Le spectateur peut, lui aussi, revenir en pensée à l’évanouissement du premier acte. Le piège destiné à Alexandre ne lui donnait pas cette clef ; c’est le drame de Musset qui nous la donne.
 
-Encore le trompeur ne garde-t-il pas toujours, comme Valmont racontant ses exploits à Merteuil, le privilège d’une lecture lucide. Dans « Du mensonge en politique », une note de John McNaughton citée par Arendt place le souci d’éviter aux États-Unis l’humiliation d’une défaite très au-dessus de celui d’offrir une vie meilleure aux Sud-Vietnamiens. Si c’est avant tout une image de puissance qu’il faut sauver, une difficulté militaire risque de se lire comme une raison supplémentaire d’afficher sa résolution. Arendt montre comment des décideurs ont pu écarter les appréciations gênantes de leurs propres services sans les avoir réfutées. Ce n’est pas que toute erreur d’appréciation soit un mensonge : c’est que la volonté de soutenir une image peut finir par régler jusqu’à l’interprétation de ceux qui l’ont fabriquée.
+Encore le trompeur ne garde-t-il pas toujours, comme Valmont racontant ses exploits à Merteuil, le privilège d’une lecture lucide. Dans « Du mensonge en politique », une note de John McNaughton citée par Arendt place le souci d’éviter aux États-Unis l’humiliation d’une défaite très au-dessus de celui d’offrir une vie meilleure aux Sud-Vietnamiens. Si c’est avant tout une image de puissance qu’il faut sauver, une difficulté militaire risque de se lire comme une raison supplémentaire d’afficher sa résolution. Arendt montre comment des décideurs ont pu écarter les appréciations gênantes de leurs propres services sans les avoir réfutées. Ces responsables, observe-t-elle, ont commencé par se tromper eux-mêmes sur leur pouvoir de façonner l’opinion. Cette assurance les a conduits à négliger aussi bien les informations qui contredisaient leur scénario que les réactions d’un public qu’ils croyaient pouvoir convaincre.
 
 * * *
 
-Comment, dès lors, interpréter sans travailler encore pour le menteur ? Ce n’est pas une finesse particulière qui permet au lecteur de Laclos de comprendre la visite aux pauvres : il dispose à la fois du récit où Valmont explique sa manœuvre et de la lettre où Tourvel lui fait crédit de son humanité. La publication des documents du Pentagone opère un déplacement comparable. Là où le citoyen pouvait soupçonner qu’on lui cachait quelque chose, il peut confronter les justifications avancées et les priorités consignées, les certitudes affichées et les réserves formulées au sein même de l’administration. Il ne découvre pas seulement après coup qu’une prévision s’est révélée fausse ; il peut établir quelles objections existaient déjà au moment de la décision. La condition de cette lecture n’est pas un indice laissé à dessein par le trompeur, mais la réunion de pièces qu’il avait intérêt à séparer.
+Comment, dès lors, interpréter sans travailler encore pour le menteur ? Ce n’est pas une finesse particulière qui permet au lecteur de Laclos de comprendre la visite aux pauvres : il dispose à la fois du récit où Valmont explique sa manœuvre et de la lettre où Tourvel lui fait crédit de son humanité. En réunissant ces lettres, le roman donne au lecteur les moyens d’un examen que Valmont cherchait à empêcher. La publication des documents du Pentagone rend possible une confrontation comparable. La presse donnait déjà au public de quoi contester les déclarations officielles. Les archives publiées lui permettent aussi de confronter les justifications avancées et les priorités consignées, les certitudes affichées et les réserves formulées au sein même de l’administration. Il ne découvre pas seulement après coup qu’une prévision s’est révélée fausse ; il peut établir quelles objections existaient déjà au moment de la décision. La condition de cette lecture n’est pas un indice laissé à dessein par le trompeur, mais la réunion de pièces qu’il avait intérêt à séparer.
 
 Cette reconquête ne donne pas licence de traiter les faits eux-mêmes en interprétations. Dans « Vérité et politique », Arendt rapporte le mot de Clemenceau : on pourra longtemps discuter les responsabilités de la guerre de 1914, mais on ne pourra pas, à titre d’interprétation nouvelle, soutenir que la Belgique a envahi l’Allemagne. La distinction importe jusque dans le drame de Musset. Lorenzo tue Alexandre ; Florence, au dernier acte, a pour maître Côme : voilà ce qui arrive, indépendamment de l’idée que Lorenzo ou Philippe se font de la liberté. En revanche, avoir percé le dessein de Lorenzo n’épuise pas le sens de son acte. Il explique à Philippe, par l’image du vêtement désormais collé à sa peau, que la débauche qui lui servait de masque est aussi devenue la sienne. On ne retrouvera pas, en retournant terme à terme la fiction du courtisan, la vérité intacte du républicain. Il faut donc établir ce qui ne dépend pas de nos lectures pour pouvoir débattre de ce qui demeure ouvert. Croire que tout se récrit à volonté ne serait pas avoir vaincu les faussaires : ce serait avoir perdu le moyen de leur opposer un démenti.
 
@@ -186,10 +188,10 @@ Cette reconquête ne donne pas licence de traiter les faits eux-mêmes en interp
 
 La formule de Jankélévitch vaut donc pour le rapport que le menteur voudrait entretenir avec sa dupe : il ne lui tend pas, comme l’ironiste, la clef de ses intentions. Elle cesse d’être juste si elle signifie que le mensonge s’adresse à des esprits inertes. Il peut avoir besoin d’un témoin qui conclut, d’un complice qui sourit ; il peut même persuader son auteur. **Ce qu’il refuse à sa dupe, ce n’est pas de donner un sens aux signes ; c’est la liberté d’éprouver ce sens sur des faits et des témoignages qu’il n’a pas choisis.**
 
-## Pièges à éviter
+### Pièges à éviter
 
 > [!PIEGE]
-> **Réfuter une impossibilité que Jankélévitch n’affirme pas.** Un mensonge découvert malgré son auteur illustre sa fragilité ; il ne prouve pas qu’il était *fait* pour être découvert. Le double destinataire chez Laclos constitue une objection plus précise : une seconde interprétation est bien voulue, mais non de la part de la victime.
+> **Réfuter une impossibilité que Jankélévitch n’affirme pas.** Un mensonge découvert malgré son auteur illustre sa fragilité ; il ne prouve pas qu’il était *fait* pour être découvert. L’objection chez Laclos tient à l’interprétation que Valmont attend de Tourvel elle-même. Sa lettre lui fournit des signes à partir desquels elle est censée tirer une conclusion trompeuse. Merteuil, à qui Valmont a communiqué les circonstances de la rédaction, est sa complice.
 
 > [!PIEGE]
 > **Mettre sur le même plan le personnage et l’auteur.** Ce n’est pas parce que le spectateur comprend Lorenzo que Lorenzo aurait voulu détromper Alexandre. De même, la juxtaposition des lettres est un choix de Laclos ; Tourvel ne lit pas le roman que nous lisons.
