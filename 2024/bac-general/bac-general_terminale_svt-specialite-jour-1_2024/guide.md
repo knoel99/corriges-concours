@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 19 juin 2024 comporte deux exercices obligatoires à traiter en 3 h 30, sans calculatrice
@@ -40,20 +42,20 @@ fixée. Elle intervient dans la production de matière organique et facilite cer
 qui rendent possible le déplacement du pollen ou des graines.
 
 **Capture de la lumière dans les feuilles.** Les chloroplastes des cellules chlorophylliennes
-contiennent des membranes internes appelées thylakoïdes. Les chlorophylles et les caroténoïdes
-qu’elles portent peuvent être séparés par chromatographie d’un extrait de feuille verte. Les bandes
+contiennent des sacs aplatis appelés thylakoïdes. Les chlorophylles et les caroténoïdes de leur
+membrane peuvent être séparés par chromatographie d’un extrait de feuille verte. Les bandes
 vertes correspondent aux chlorophylles et les bandes jaunes ou orangées aux caroténoïdes. Ces
 pigments absorbent certaines longueurs d’onde de la lumière. Les chlorophylles absorbent
 particulièrement dans le bleu et le rouge, et les caroténoïdes captent une partie de la lumière
 dans des domaines complémentaires.
 
 Une mesure d’absorption indique quelles longueurs d’onde les pigments captent le mieux. Pour
-mesurer l’effet sur la photosynthèse, on peut éclairer des rameaux d’élodée avec des lumières de
-différentes longueurs d’onde, en gardant comparables le flux de photons, la température et la
-disponibilité en dioxyde de carbone. On suit la production nette de dioxygène par unité de temps.
-L’activité photosynthétique est élevée dans le bleu et le rouge, deux domaines où les chlorophylles
-absorbent fortement. La correspondance entre le spectre d’absorption et le spectre d’action relie
-la capture de la lumière par les pigments à la photosynthèse.
+mesurer l’effet sur la photosynthèse, on peut éclairer des rameaux d’élodée à différentes longueurs
+d’onde en gardant le même faible flux de photons incidents. On maintient constantes
+la température et la disponibilité en dioxyde de carbone. On suit la production nette de dioxygène
+par unité de temps. Dans ces conditions, l’activité photosynthétique est généralement plus élevée
+dans le bleu et le rouge que dans le vert. La correspondance entre le spectre d’absorption et le
+spectre d’action relie la capture de la lumière par les pigments à la photosynthèse.
 
 **Production et utilisation de matière organique.** Dans les chloroplastes, l’énergie lumineuse
 captée est convertie en énergie chimique. L’oxydation de l’eau, ou photolyse, s’accompagne d’une
@@ -78,9 +80,12 @@ ainsi au développement des organes reproducteurs.
 
 **Signaux visuels et transport du pollen.** Les anthocyanes sont des pigments que l’on trouve dans
 les vacuoles de cellules de nombreux pétales. Elles donnent notamment des teintes roses ou pourpres
-à certaines fleurs de muflier. La couleur et les contrastes participent au repérage de la corolle
-par les pollinisateurs. Les motifs de certaines fleurs peuvent aussi guider l’animal vers le
-nectar. Chez le muflier, un bourdon venu se nourrir frotte les anthères et se charge de pollen. En
+à certaines fleurs de muflier. Dans une parcelle expérimentale, des chercheurs ont réparti au
+hasard 24 mufliers à fleurs rouges, riches en anthocyanes, et 24 mufliers à fleurs ivoire,
+dépourvues de ces pigments. Les bourdons ont visité plus souvent les mufliers à fleurs rouges.
+La couleur et les contrastes participent au repérage de la corolle par les pollinisateurs.
+Les motifs de certaines fleurs peuvent aussi guider l’animal vers le nectar.
+Chez le muflier, un bourdon venu se nourrir frotte les anthères et se charge de pollen. En
 visitant une autre fleur de la même espèce, il peut déposer des grains de pollen sur son stigmate.
 
 Le dépôt constitue la pollinisation. Si le pollen est compatible, un grain germe sur le stigmate
@@ -196,12 +201,18 @@ boulettes est moins marquée dans la condition avec blocage des récepteurs à l
 comptage est un indice de l’évacuation du contenu colique. Il complète l’expérience sur les bandes
 d’intestin en reliant la réponse musculaire aux effets observés chez l’animal entier.
 
-Mis ensemble, les résultats étayent le mécanisme suivant chez les rongeurs étudiés.
+L’arrivée de potentiels d’action aux terminaisons des neurones cholinergiques déclenche la
+libération d’acétylcholine. L’activité accrue du plexus (doc. 2b) et la hausse de sa teneur en
+acétylcholine (doc. 2c) suggèrent que les neurones pourraient en libérer davantage au voisinage
+des muscles lisses lors du stress. On peut donc proposer le mécanisme suivant.
 
 ```text
 Stress aigu → hausse de la corticostérone circulante
             → activation des récepteurs à la corticostérone
             → hausse de l’acétylcholine dans le plexus myentérique
+
+Activité accrue du plexus et teneur plus élevée en acétylcholine
+            → libération accrue d’acétylcholine près des muscles (hypothèse)
             → activation des récepteurs musculaires à l’acétylcholine
             → contractions propulsives favorisées
             → accélération du transit colique
