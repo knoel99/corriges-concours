@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Présentation du sujet**
 
 L’épreuve écrite d’histoire des arts du 20 mars 2023 dure 3 h 30. Le candidat choisit un seul des trois sujets et l’indique sur sa copie. Les deux compositions s’appuient chacune sur cinq documents. La première porte sur les ruines et le voyage des artistes en Italie, la deuxième sur l’autoportrait et l’émancipation des artistes femmes. La dissertation invite à étudier la place de l’art dans la vie quotidienne chez Charlotte Perriand.
 
-**Sujet 1 — Composition sur documents. Le voyage des artistes en Italie, XVIIe-XIXe siècles**
+## Sujet 1 — Les ruines et le voyage des artistes en Italie, XVIIe-XIXe siècles
 
 **Problématique** : Comment la rencontre avec les vestiges italiens fait-elle de la ruine un objet d’étude, une expérience du temps et une source d’invention ?
 
@@ -16,21 +18,21 @@ L’épreuve écrite d’histoire des arts du 20 mars 2023 dure 3 h 30. Le candi
 
 * * *
 
-Le voyage permet d’abord un contact direct avec des œuvres et des sites que le dessin aide à étudier. À Rome, le séjour des artistes dans les ateliers et les académies, puis le développement du Grand Tour au XVIIIe siècle, entretiennent le goût de l’étude des vestiges. Dans *Le Dessinateur du Vase Borghèse*, vers 1775 (doc. 2), Hubert Robert représente un homme assis à droite, muni d’un carton à dessin et tourné vers le vase. La sanguine détaille le relief de la panse et les cannelures, tandis que les étages d’arcades du Colisée se lisent au fond, plus légèrement tracés. L’artiste place ainsi sous nos yeux à la fois un modèle antique et le travail qu’il suscite. Le vase et la dalle inscrite au premier plan offrent des formes à relever, des motifs à comparer et des traces à déchiffrer.
+Le voyage permet d’abord un contact direct avec des œuvres et des sites que le dessin aide à étudier. À Rome, le séjour des artistes dans les ateliers et les académies, puis le développement du Grand Tour au XVIIIe siècle, entretiennent le goût de l’étude des vestiges. Dans *Le Dessinateur du Vase Borghèse*, vers 1775 (doc. 2), Hubert Robert représente un homme assis à droite, muni d’un carton à dessin et tourné vers le vase. La sanguine détaille la frise de la panse et les godrons qui rythment le bas de la vasque, tandis que les étages d’arcades du Colisée se lisent au fond, plus légèrement tracés. L’artiste place ainsi sous nos yeux à la fois un modèle antique et le travail qu’il suscite. Le vase et la dalle inscrite au premier plan offrent des formes à relever, des motifs à comparer et des traces à déchiffrer.
 
 À la fin du XIXe siècle, la photographie ajoute un moyen de fixer l’aspect d’un lieu. Dans *Ruines : blocs sculptés du Forum à Rome* (1894, doc. 3), Zola utilise un négatif sur verre pour enregistrer la forme et l’état de fragments dispersés. Le point de vue donne aux blocs une présence monumentale. Ils occupent le bas de l’image, très près de l’appareil, tandis que des colonnes isolées et des bâtiments de la ville se détachent à l’arrière-plan. Le cadrage fait percevoir les vestiges à la fois comme un ensemble de détails matériels et comme une part de la Rome contemporaine. Chez Robert comme chez Zola, le choix de ce qui entre dans le cadre dirige déjà la lecture du site.
 
 * * *
 
-Le vestige rend aussi sensible le passage du temps. Dans « Tivoli et la villa Adriana » (doc. 1), Chateaubriand parcourt un dédale où les pins et les oliviers poussent entre les ruines. Le paysage suscite un plaisir et une tristesse simultanés. Les plantations « charment les yeux et attristent le cœur ». Le récit met ensuite en regard la chute soudaine d’une pierre, la repousse prochaine des plantes et les siècles pendant lesquels le nouveau débris demeurera au sol. L’ordre de ces durées conduit du détail observé à une méditation sur la disparition des empires et celle des hommes. Le promeneur devient le témoin d’une destruction qui se poursuit sous ses yeux.
+Le vestige rend aussi sensible le passage du temps. Dans « Tivoli et la villa Adriana » (12 décembre 1803, doc. 1), Chateaubriand parcourt un dédale où les pins et les oliviers poussent entre les ruines. Le paysage suscite un plaisir et une tristesse simultanés. Les plantations « charment les yeux et attristent le cœur ». Le récit met ensuite en regard la chute soudaine d’une pierre, la repousse prochaine des plantes et les siècles pendant lesquels le nouveau débris demeurera au sol. L’ordre de ces durées conduit du détail observé à une méditation sur la disparition des empires et celle des hommes. Le promeneur devient le témoin d’une destruction qui se poursuit sous ses yeux.
 
 La sanguine de Robert met également en présence la pierre et ce qui pousse parmi elle. La végétation entoure le socle et déborde de la vasque. L’objet d’étude appartient aussi à un paysage que le temps a transformé. Chez Zola, la proximité des fragments et des bâtiments de la ville fait ressortir une autre forme de continuité. La ville a grandi autour de ces restes, et la photographie rassemble dans le même espace des constructions d’époques différentes. La ruine est ainsi une expérience du présent. On la visite au moment où sa matière se défait, où son environnement change et où, pour un temps, une image en fixe l’état.
 
 * * *
 
-L’Italie fournit enfin aux artistes des formes qu’ils associent librement. La sanguine de Robert date d’après son séjour à Rome, de 1754 à 1765. Le rapprochement du Vase Borghèse et du Colisée rassemble dans un même dessin des motifs mémorisés au cours du voyage. François de Nomé, peintre venu de Lorraine et actif à Naples, pousse plus loin cette invention dans *Ruines fantastiques avec Saint Augustin et un enfant* (1623, doc. 4). Des façades disloquées, peuplées de statues, bordent un espace où les figures humaines paraissent minuscules. La lumière frappe l’édifice au premier plan à droite et laisse dans la pénombre une partie de la ville. Ce caprice architectural, construit par l’association libre de formes d’édifices, donne à l’épisode chrétien annoncé par le titre un cadre spectaculaire. L’étude des formes rencontrées en Italie peut ainsi nourrir un monde pictural imaginaire.
+L’Italie fournit enfin aux artistes des formes qu’ils associent librement. La sanguine de Robert date d’après son séjour à Rome, de 1754 à 1765. Le rapprochement du Vase Borghèse et du Colisée rassemble dans un même dessin des motifs mémorisés au cours du voyage. Le vase se trouvait alors à la villa Borghèse, loin de l’amphithéâtre. François de Nomé, peintre venu de Lorraine et actif à Naples, pousse plus loin cette invention dans *Ruines fantastiques avec Saint Augustin et un enfant* (1623, doc. 4). Des façades disloquées, peuplées de statues, bordent un espace où les figures humaines paraissent minuscules. La lumière frappe l’édifice au premier plan à droite et laisse dans la pénombre une partie de la ville. Ce caprice architectural, construit par l’association libre de formes d’édifices, donne à l’épisode chrétien annoncé par le titre un cadre spectaculaire. L’étude des formes rencontrées en Italie peut ainsi nourrir un monde pictural imaginaire.
 
-Le *Triomphe de Bacchus* de Debussy (1882, doc. 5) élargit cette réinvention à la musique. L’extrait correspond au début du *Divertissement*, premier mouvement d’une composition pour piano à quatre mains. Le titre fait écho au cortège dionysiaque sculpté sur le Vase Borghèse. Le dessin fixe la représentation d’un relief antique dans un paysage réinventé. La composition de Debussy reprend un motif mythologique dans le langage instrumental de son époque. Dans les deux cas, l’Antiquité demeure disponible pour un art nouveau.
+Le *Triomphe de Bacchus* de Debussy (1882, doc. 5) élargit cette réinvention à la musique. L’extrait correspond au début du *Divertissement*, premier mouvement d’une composition pour piano à quatre mains. Le titre fait écho au cortège dionysiaque sculpté sur le Vase Borghèse. Le dessin fixe la représentation d’un relief antique dans un paysage réinventé. Sur la frise, un musicien souffle dans les deux tuyaux d’un aulos. Le tempo vif indiqué par *Allegro* au début du *Divertissement* peut évoquer l’élan des danseurs que la pierre immobilise. La composition de Debussy reprend un motif mythologique dans le langage instrumental de son époque. Dans les deux cas, l’Antiquité demeure disponible pour un art nouveau.
 
 * * *
 
@@ -38,7 +40,7 @@ Les artistes abordent donc les ruines italiennes en choisissant les traces digne
 
 ---
 
-**Sujet 2 — Composition sur documents. L’autoportrait et l’émancipation des artistes femmes**
+## Sujet 2 — L’autoportrait et l’émancipation des artistes femmes
 
 **Problématique** : De quelles manières la maîtrise de leur représentation permet-elle aux artistes femmes de faire reconnaître leur autorité et d’interroger les normes qui règlent leur image ?
 
@@ -54,7 +56,7 @@ En France, Adélaïde Labille-Guiard prolonge cette affirmation en se présentan
 
 La maîtrise de l’autoportrait tient aussi au choix de ce que l’on montre. Dans son *Autoportrait à l’icarette*, vers 1925 (doc. 1), Germaine Krull présente l’appareil dans un cadrage serré. L’objet et les mains, mis en valeur par le contraste du noir et blanc, masquent une grande partie du visage. La cigarette et les manchettes claires participent à l’allure que la photographe choisit d’afficher. Comme le pinceau de Leyster, l’appareil désigne un métier. Sa place au centre de la photographie rappelle que Krull règle aussi la distance et le degré de visibilité de celle qu’elle représente. Le spectateur est confronté à l’instrument qui rend son regard possible.
 
-Dans *Refiguration. Self Hybridation n°2* (1998, doc. 3), ORLAN prend pour matériau les traits mêmes du portrait. Le profil levé, le volume accentué du crâne et l’aspect doré de la figure ressortent sur un fond bleu uniforme. Le tirage de grand format impose cette figure composite à l’échelle du regard du spectateur. Le rapprochement entre une physionomie et des formes qui évoquent un visage sculpté rend manifeste le travail de transformation. En produisant une image nouvelle à partir de son propre visage, ORLAN élargit la liberté de représentation à la possibilité de modifier les critères selon lesquels un visage paraît familier, étrange ou beau.
+Dans *Refiguration. Self Hybridation n°2* (1998, doc. 3), ORLAN prend pour matériau les traits mêmes du portrait. Le profil levé, le volume accentué du crâne et l’aspect doré de la figure ressortent sur un fond bleu uniforme. Le tirage de grand format impose cette figure composite à l’échelle du regard du spectateur. ORLAN combine par ordinateur sa photographie avec l’image d’une sculpture précolombienne. La forme allongée du crâne, empruntée à la sculpture, invite le spectateur à confronter ses critères de beauté à ceux d’une autre culture. En produisant une image nouvelle à partir de son propre visage, ORLAN élargit la liberté de représentation à la possibilité de modifier les critères selon lesquels un visage paraît familier, étrange ou beau.
 
 * * *
 
@@ -68,7 +70,7 @@ L’autoportrait contribue à l’émancipation des artistes femmes en leur donn
 
 ---
 
-**Sujet 3 — Dissertation. Charlotte Perriand et la place de l’art dans la vie quotidienne**
+## Sujet 3 — Charlotte Perriand et la place de l’art dans la vie quotidienne
 
 **Problématique** : Comment Charlotte Perriand fait-elle de l’art une dimension des usages ordinaires, et par quels moyens cherche-t-elle à en élargir l’accès ?
 
@@ -84,7 +86,7 @@ La *Chaise longue à réglage continu*, conçue en 1928 avec Le Corbusier et Pie
 
 La recherche s’étend du meuble au milieu dans lequel il prend place. Lorsque Perriand se rend au Japon en 1940 comme conseillère en arts appliqués, elle étudie les savoir-faire locaux et les ressources qu’ils exploitent. La chaise longue en bambou qu’elle présente au Japon en 1941 reprend le principe d’une assise définie par le corps et en renouvelle la construction. Les lames courbes et leur assemblage font intervenir les qualités du bambou. Un usage comparable trouve ainsi une autre expression, liée aux techniques artisanales et aux matières disponibles. L’invention moderne s’enrichit du travail avec des artisans et de l’attention à un lieu.
 
-Perriand donne également une place aux œuvres d’art dans un environnement où l’on se déplace et où l’on vit. Dans l’exposition *Proposition d’une synthèse des arts*, présentée à Tokyo en 1955, elle met en relation ses meubles avec des œuvres de Fernand Léger et de Le Corbusier. La présence conjointe des meubles et des œuvres engage la perception de l’ensemble. Les couleurs, les lignes et les volumes se répondent selon la position du visiteur. Cette démarche éclaire sa conception de l’intérieur. Les usages du lieu donnent un cadre aux expériences sensibles que procurent la peinture, les objets et l’espace habité.
+Perriand donne également une place aux œuvres d’art dans un environnement où l’on se déplace et où l’on vit. Dans l’exposition *Proposition d’une synthèse des arts*, présentée à Tokyo en 1955, elle met en relation ses meubles avec des œuvres de Fernand Léger et de Le Corbusier. Elle dispose les chaises *Ombre* en contreplaqué cintré autour d’une grande table en bois massif, à proximité des céramiques de Léger et des tapisseries de Le Corbusier. Les couleurs, les lignes et les volumes se répondent selon la position du visiteur. Cette démarche éclaire sa conception de l’intérieur. Les usages du lieu donnent un cadre aux expériences sensibles que procurent la peinture, les objets et l’espace habité.
 
 * * *
 
