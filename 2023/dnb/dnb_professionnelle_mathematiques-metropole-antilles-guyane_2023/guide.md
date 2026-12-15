@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure deux heures et comporte cinq exercices de 20 points. Le QCM de l’annexe 1 demande seulement de cocher une réponse par question. Les exercices 2 à 5 demandent de calculer et de justifier, de compléter l’annexe 2 et de proposer un plan d’implantation. Les deux annexes sont à rendre avec la copie.
@@ -40,7 +42,7 @@ $$
 28n = 7 \times 100
 $$
 
-Il faut diviser le membre de droite par 28. Ce calcul donne 25.
+Pour isoler $n$, on divise les deux membres de l’égalité par 28. Ce calcul donne 25.
 
 **Deuxième case** ($7 \times 100 \div 28$).
 
@@ -237,7 +239,7 @@ La barre de l’objectif 5 regroupe la moitié des adhérents, ce qui permet de 
 ### Q3
 
 > [!INDICATION]
-> Pour a et b, repérer la cellule du total et les deux cellules d’effectifs déjà remplis. Exprimer l’effectif manquant à partir de ces trois cellules.
+> Pour a et b, repérer la cellule du total et les deux cellules d’effectifs déjà remplies. Exprimer l’effectif manquant à partir de ces trois cellules.
 
 > [!INDICATION]
 > Pour c, classer les effectifs du plus petit au plus grand et faire le même classement pour les secteurs.
@@ -470,7 +472,7 @@ Pour cette saisie, **les deux programmes affichent 39**.
 Chaque transformation de l’égalité est réversible. Comme la dernière équation donne une seule valeur de $x$, la saisie trouvée est unique.
 
 > [!METHODE]
-> Dans une égalité issue de deux programmes, vérifier la solution en la remplaçant dans les deux expressions d’origine.
+> Dans une égalité issue de deux programmes, vérifier la solution en remplaçant $x$ par la valeur trouvée dans les deux expressions d’origine.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de deux heures est notée sur 100 points. Le QCM de l’annexe 1 mobilise les fractions, le volume du cube, les fréquences et la trigonométrie. Les quatre autres exercices portent sur l’agrandissement de cylindres, les statistiques d’une association, la géométrie d’un poulailler et les programmes de calcul dans Scratch. Les deux annexes sont à rendre avec la copie.
