@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 4 - Culture de végétaux et élevage en aquaponie - EE 2024 2024 · Corrigé
+# Bac technologique STI2D — 4 - Culture de végétaux et élevage en aquaponie - EE 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -158,7 +160,9 @@ $$\boxed{P_{\mathrm{am}}\approx721\,\mathrm{W}}$$
 
 Pour chaque station, les 4 m³ retenus pour le calcul correspondent à 17,5 kg de truites par mètre cube, sous la limite de 20 kg/m³. Le bassin doit encore contenir au moins 3,5 m³ lorsque le niveau d’eau est au plus bas. La flèche simulée des poutres respecte la limite de 16 mm. Les capteurs permettent la commande aux deux seuils et le réseau local permet la supervision de la station.
 
-**Le groupe TOP5 satisfait le besoin de circulation** au point étudié, avec environ 9 m³/h pour un minimum de 8 m³/h sous une hauteur manométrique d’environ 10 mCE. La puissance électrique absorbée est d’environ 0,72 kW par groupe en fonctionnement.
+**Le groupe TOP5 fournit un débit suffisant en marche** au point étudié, avec environ 9 m³/h pour un minimum de 8 m³/h sous une hauteur manométrique d’environ 10 mCE. La puissance électrique absorbée est d’environ 0,72 kW par groupe en fonctionnement.
+
+Pour pomper les 8 m³ exigés en une heure à 9 m³/h, la pompe doit fonctionner au moins $8/9$ d’heure, soit **53 min 20 s par heure**. Le dossier ne précise pas la durée des arrêts commandés par les flotteurs. Le volume effectivement pompé en une heure reste donc à vérifier.
 
 ## Bilan
 
