@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Seule la série **Langues vivantes** présente des sujets en 2022. La mention « Aucun candidat. » figure en **Lettres et arts** et en **Sciences humaines**. Les neuf propositions se travaillent séparément. Les repères Q1 à Q9 suivent l’ordre du recueil, qui recommence sa numérotation à chaque rubrique.
@@ -14,15 +16,18 @@ Seule la série **Langues vivantes** présente des sujets en 2022. La mention «
 | Analyse hors programme LV1 | 1 à 4 (Q5 à Q8) | Un mot d’Internet, le calendrier scolaire, une promesse climatique et le travail derrière une marque |
 | Analyse hors programme LV2 | 1 (Q9) | La différence entre les dates d’un événement et le temps vécu à Wuhan |
 
-Le recueil cite les deux extrémités des passages littéraires et donne les références des autres textes. La quatrième référence littéraire est lisible dans l’image de la page 2. On peut expliquer ces mots et défendre une lecture en chinois. Pour établir le déroulement d’une scène, résumer un article ou commenter une entrée précise du journal, il faudrait le passage distribué.
+Le recueil cite les deux extrémités des passages littéraires et donne les références des autres textes. La quatrième référence littéraire est lisible dans l’image de la page 2. Les commentaires s’appuient sur les passages littéraires retrouvés ou sur les bornes données. Pour les analyses hors programme, les articles retrouvés et les entrées du journal servent de repères. Les limites des extraits distribués restent indéterminées.
 
-Pour préparer l’exposé, commencer par lire les mots chinois à voix haute. Repérer celui dont la suppression changerait le plus la phrase, puis formuler une question à son propos. Garder du temps pour essayer sans notes la première et la dernière phrase de l’exposé. Le recueil ne fixe aucune durée. Les relances qui suivent sont des exercices d’entretien.
+Pour préparer l’exposé, commencer par lire les mots chinois à voix haute. Repérer celui dont la suppression changerait le plus la phrase, puis formuler une question à son propos. Garder du temps pour essayer sans notes la première et la dernière phrase de l’exposé. La session prévoit une heure de préparation et trente minutes devant le jury. Les relances qui suivent servent à préparer l’entretien. [Plaquette officielle 2022, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2021-12/plaquette_concours%20entree%20ENS%202022_web.pdf#page=2)
 
 ## Explication d’un texte d’auteur étranger (LV1)
 
 **Rappel de cours sur le point de vue**
 
 Une phrase peut situer un regard sans nommer celui qui regarde. Elle peut aussi donner à voir un geste sans livrer la pensée du personnage. Pour chaque borne, distinguer ce que l’on voit, ce que l’on entend et ce que l’on en conclut. La coupure d’un extrait ne constitue pas en elle-même une pause voulue par l’écrivain.
+
+> [!JURY]
+> Situer la scène au moment précis où commence l’extrait. Pendant l’explication, répartir les remarques sur l’ensemble du passage et articuler les tons. En conclusion, rappeler la progression de la lecture. [Rapport du jury 2022, p. 7](https://www.ens-lyon.fr/sites/default/files/2022-11/Chinois%202022.pdf#page=7)
 
 ### Q1
 
@@ -34,32 +39,32 @@ De « 迎面而來的是 » à « 杨婉芳怎么忘记？ ».
 > S’arrêter juste après 是. Quelle sorte de mot attend-on alors ? Relire ensuite la fin en appuyant sur 怎么.
 
 > [!INDICATION]
-> Comparer le nom donné dans le titre avec celui de la question. Chercher aussi ce que le verbe 忘记 laisse inexprimé.
+> Relever les personnages introduits au fil de la scène. Chercher l’antécédent de l’objet laissé inexprimé par 忘记.
 
 #### Solution
 
 **Problématique** · Pourquoi les premiers mots font-ils attendre une réponse tandis que la question finale semble déjà en contenir une ?
 
-Dans 迎面而來的是 (*yíngmiàn ér lái de shì*), 來 est la graphie traditionnelle de 来. Le groupe verbal suivi de 的 peut occuper la place d’un nom. 是 introduit l’identification attendue. En français, *Ce qui venait à sa rencontre, c’était…* laisse en suspens le même renseignement. La tournure ne permet pas de nommer la personne qui voit arriver quelque chose.
+Dans 迎面而來的是 (*yíngmiàn ér lái de shì*), 來 est la graphie traditionnelle de 来. Le groupe verbal suivi de 的 peut occuper la place d’un nom. 是 introduit l’identification attendue. En français, *Ce qui venait à sa rencontre, c’était…* laisse en suspens le même renseignement. Le récit lève aussitôt cette attente. Zhao Yonghai (赵勇海), venu chez sa fiancée Yang Wanfang, découvre sa cadette Yang Fenfang (杨芬芳). Les comparaisons successives, renforcées par 得多, font suivre au lecteur le regard du visiteur. [Aperçu de l’édition 時報](https://www.sanmin.com.tw/product/index/004929785)
 
-Le titre 《杨氏女》 désigne une femme par son patronyme 杨. La question finale donne le nom complet 杨婉芳 (*Yáng Wǎnfāng*). Le sujet de 忘记 est explicite et son objet reste à chercher dans le contexte. Avec la valeur de **question rhétorique** (反问, *fǎnwèn*), on traduira *Comment Yang Wanfang pourrait-elle oublier ?* La forme interrogative invite alors l’auditeur à partager la conviction qu’elle s’en souvient. Une véritable demande d’explication resterait possible avec une autre intonation et un autre contexte.
+L’invitation à déjeuner conduit Yang Fenfang à proposer d’emprunter un vélo à He Wuji (何无极), un voisin que les sœurs connaissent depuis l’enfance. La question finale nomme Yang Wanfang (*Yáng Wǎnfāng*) et porte sur ce voisin, objet sous-entendu de 忘记. Avec la valeur de **question rhétorique** (反问, *fǎnwèn*), on traduira *Comment Yang Wanfang pourrait-elle l’oublier ?* L’édition consultée emploie 怎能 là où le sujet donne 怎么. Les deux formulations ont cette valeur rhétorique dans la scène.
 
 **Proposition à l’oral**
 
-我想把章诒和《杨氏女》里的这两处文字放在一起读。开头读到“迎面而來的是”，还没听见一句问话，我们就已经在等答案了。末尾明明有个问号，读起来却像是已经有了答案。为什么呢？
+杨婉芳希望未婚夫赵勇海帮忙把自己的妹妹调到公社。赵勇海跟她回家，第一次见到杨芬芳。开头读到“迎面而來的是”，还没听见一句问话，读者就已经在等答案了。结尾说到另一位人物，明明有个问号，读起来却像是已经有了答案。
 
-先看“迎面”两个字。要是说从远处来，我们会去看远方。说迎面而来，我们就仿佛站到了来者的正对面。加上一个“的”字，“迎面而來的”就可以指人，也可以指事物。读到“是”，我们急着想知道，迎面而来的究竟是谁，或者是什么。
+先看“迎面”两个字。它把读者放在赵勇海的位置上。“迎面而來的”用“的”组成一个可以指人的短语，“是”后面才写出杨芬芳的模样。叙述接连把她的身材、体态和容貌跟姐姐相比。两姐妹第一次同时出现在赵勇海眼前，他的注意力就被妹妹吸引了。
 
-再读“杨婉芳怎么忘记？”书名《杨氏女》只点出了一个姓，到了这句问话，连名也叫出来了。从语法上看，“忘记”有了明确的主语。至于宾语，也就是她忘不了的事，还得从上下文去找。
+接下来，赵勇海请杨芬芳到公社食堂吃饭。为了三个人能一起去，杨芬芳提出找何无极借自行车。话题就从赵勇海眼中的杨芬芳转到了杨婉芳熟悉的老邻居。末尾的“忘记”没有带宾语，上文已经告诉我们，杨婉芳忘不了的是何无极。
 
-我倾向于把这句话读成反问，重音放在“怎么”上。这样一读，问句里就有了肯定的力量。**开头的“是”让人等着往下听，末尾的“怎么”却让人回头想。对杨婉芳来说，有些事恐怕想忘也忘不了。**
+末尾的重音可以放在“怎么”上，读出反问的语气。**开头的“是”让人等着看赵勇海遇见谁，末尾的反问则把眼前的一次初见转向杨婉芳对旧相识的记忆。**
 
-**Relance d’entraînement** · 为什么把重音放在“怎么”上？
+**Relance d’entraînement** · 杨婉芳忘不了的是谁？文章怎么引出这个人？
 
-这样读，听的人很容易在心里回答，她当然忘不了。要是重读“杨婉芳”，倒可能让人去想，还有谁也经历过这件事。
+她忘不了的是从小就认识的邻居何无极。杨芬芳为了跟姐姐和赵勇海一起去公社吃饭，要向何无极借自行车。这一借，话题就转到了旧相识身上。
 
 > [!METHODE]
-> Pour tester une lecture rhétorique, essayer une reformulation déclarative, ici 她忘不了. Chercher ensuite dans le passage ce qui justifierait une telle assurance.
+> Pour tester une lecture rhétorique, reformuler la question à l’aide d’une phrase déclarative qui rétablit l’objet, ici 她忘不了何无极. Vérifier ensuite comment le dialogue a introduit cet objet.
 
 ### Q2
 
@@ -79,24 +84,26 @@ De « 劳改中队都 » à « 章雨荷又愣了 ».
 
 劳改 (*láogǎi*) abrège 劳动改造, la réforme par le travail. 中队 (*zhōngduì*) désigne ici une unité. Si 都 (*dōu*) a une valeur distributive, on peut traduire le début par *Toutes les unités du laogai…* Il faudrait la suite pour fixer la portée de cet adverbe. Un prédicat qui s’applique à des personnes pourrait, par exemple, orienter vers *Tout le monde dans l’unité…*
 
-Dans 章雨荷又愣了 (*Zhāng Yǔhé yòu lèng le*), 愣 décrit la réaction observable d’une personne saisie, momentanément interdite. 又 inscrit dans le passé du récit un autre moment comparable. On obtient *Zhang Yuhe resta de nouveau interdite*. La répétition du geste peut ainsi faire percevoir une histoire individuelle en quelques syllabes.
+Dans 章雨荷又愣了 (*Zhāng Yǔhé yòu lèng le*), 愣 décrit la réaction observable d’une personne saisie, momentanément interdite. 又 inscrit dans le passé du récit un autre moment comparable. On obtient *Zhang Yuhe resta de nouveau interdite*. La répétition du geste peut ainsi faire percevoir une histoire individuelle en quelques syllabes. Le rapprochement des deux bornes reste une piste de lecture, puisque le passage complet n’a pas pu être vérifié.
 
 **Proposition à l’oral**
 
 这两处最值得放在一起读的，是两个很短的副词，一个是“都”，一个是“又”。
 
+《杨氏女》先写杨芬芳入狱前的经历，后写她入狱后的生活。章雨荷是带有作者自身经历的小说人物。题目给出的两个片段让我们看到，作品既写劳改队的集体生活，也写个人的反应。
+
 “劳改”是“劳动改造”的简称。问一个人被编进了哪个中队，我们首先关心的是这个人在组织里的位置。读到“劳改中队都”，要是把“都”理解为“全都”，就得问一句，都包括谁呢？是各个中队，还是中队里的人？这要看下文。眼下我们能认出来的，首先是一个集体。
 
 再看“章雨荷又愣了”。这一次，句子里有了一个人的全名。我们看得见她愣了一下，却说不出那一瞬间她心里转过了多少念头。一个很短的动作，给读者留下了揣摩的余地。
 
-如果拿掉“又”，这句话照样能写出眼前的一愣。加上“又”，读者就会想起先前还有过这样的时刻。每次发愣的原因也许并不相同。**从“中队”到“章雨荷”，我们从集体中认出了一个人。一个“又”字，把她此刻的反应和过去的经历联系了起来。**
+如果拿掉“又”，这句话照样能写出眼前的一愣。加上“又”，读者可以推知先前还有过这样的时刻。每次发愣的原因也许并不相同。**从“中队”到“章雨荷”，我们从集体中认出了一个人。一个“又”字，把她此刻的反应和过去的经历联系了起来。**
 
 **Relance d’entraînement** · “愣了”能说明章雨荷当时很害怕吗？
 
 她可能是害怕，也可能是听到一件出乎意料的事，一时没反应过来。要说她怕什么，还得看她发愣前后发生了什么。
 
 > [!PIEGE]
-> L’autrice est 章诒和 (*Zhāng Yíhé*). La phrase nomme 章雨荷 (*Zhāng Yǔhé*). Le patronyme 章 commun aux deux noms ne suffit pas à établir leur identité.
+> Identifier 章雨荷 (*Zhāng Yǔhé*) comme un double romanesque de l’autrice, 章诒和 (*Zhāng Yíhé*). Garder dans la citation la graphie du sujet. Certaines éditions écrivent 張雨荷. [Présentation de l’édition 時報](https://www.taaze.tw/usedList.html?oid=11100590093)
 
 ### Q3
 
@@ -114,19 +121,19 @@ De « 这次进门 » à « 不敢往下想了 ».
 
 **Problématique** · Comment les mots du mouvement donnent-ils à sentir la limite que rencontre la pensée ?
 
-这次 (*zhè cì*, « cette fois-ci ») isole une occasion parmi d’autres possibles. 进门 se rend par *entrer* ou *franchir le seuil*. D’où *Cette fois-ci, en entrant…* Le chinois laisse ici le sujet implicite. Une traduction à la première personne ou au féminin imposerait déjà un choix.
+这次 (*zhè cì*, « cette fois-ci ») détache une visite de la série des précédentes. 进门 se rend par *entrer* ou *franchir le seuil*. C’est Zhao Yonghai (赵勇海) qui entre dans le bureau où il a l’habitude de faire une pause. Il rencontre ce jour-là le capitaine Liu Qingsheng (刘庆生) et voit dans son projet de mariage un moyen de faciliter la mutation de Yang Fenfang à la commune. [Aperçu de l’édition 時報](https://www.sanmin.com.tw/product/index/004929785)
 
-Dans 往下想 (*wǎng xià xiǎng*), 往下 indique que l’on poursuit une activité mentale. 不敢 (*bù gǎn*) signifie « ne pas oser ». Le 了 final peut signaler qu’une situation nouvelle s’installe. Avec *… n’osait plus suivre le fil de cette pensée*, **plus** rend sensible l’instant où la pensée s’arrête. Le second seuil appartient à l’interprétation que suggère le rapprochement des verbes.
+Sur le chemin du retour, les questions de Zhao passent des avantages du mariage au bonheur de Yang Fenfang et à sa propre responsabilité. Dans 往下想 (*wǎng xià xiǎng*), 往下 indique que l’on poursuit une activité mentale. 不敢 (*bù gǎn*) signifie « ne pas oser ». Le 了 final marque ici un changement. L’édition consultée donne aussi 似乎 (« semblait ») avant la borne. *Il semblait ne plus oser suivre le fil de cette pensée* restitue cette nuance. L’arrêt devient le second seuil de la scène.
 
 **Proposition à l’oral**
 
-我想从“进门”和“往下想”谈起。这两个说法都有方向感。人进门，从外面走到里面。一个人往下想，是顺着已经有的念头，再想一步。
+赵勇海平时到县里开会，得空就到县人民武装部老金的办公室喝茶。这次进门，他见到了回乡探亲的刘庆生。“这次”让一趟平常的拜访有了变化。“进门”和末尾的“往下想”都有方向感。一处写脚步，另一处写念头。
 
-开头值得注意的还有“这次”。进门是个再平常不过的动作。加上“这次”，我们就会想，难道这次进门跟以往有什么不同吗？一个日常动作也就有了悬念。
+刘庆生想在家乡找个结婚对象，赵勇海马上想到了杨芬芳。他盘算，如果她成了现役军官的家属，要把她调到公社就比较容易。他相信杨婉芳会赞成，也很有把握地替杨芬芳想好了答案。这时，他考虑的是两个人的条件和婚事办成后的好处。
 
-读到末尾，最要紧的是“敢”。一个人想不下去，也许是找不到头绪。说“不敢往下想了”，我们就会觉得，顺着这个念头想下去，可能会碰到让人害怕的事。句末的“了”让人听出变化，刚才还在想，到这里却得停住了。
+回公社的路上，他的兴奋变成了不安。他开始问自己，两个人能不能相爱，杨芬芳会不会过得幸福，她若后悔，自己又该负什么责任。读到末尾，最要紧的是“敢”。赵勇海已经想到了自己的责任，却不大敢继续想下去。句末的“了”让人听出这个变化。
 
-**脚步跨过了门槛，思绪也有一道难以跨过的门槛。** 人物停下来的地方，恰恰是读者开始猜想的地方。
+**脚步跨过了门槛，思绪也有一道难以跨过的门槛。** 进门给赵勇海带来一个撮合婚事的机会，回程中的疑问让他开始意识到，这桩婚事的后果并不由他说了算。
 
 **Relance d’entraînement** · 把“不敢”换成“不想”，语气有什么变化？
 
@@ -151,26 +158,26 @@ De « 我不忍心看它 » à « 我看它年纪比你爹还大。 »
 
 **Problématique** · Comment deux emplois de 看 rapprochent-ils la vieillesse de l’animal de celle des hommes ?
 
-Dans 我不忍心看它, 看 (*kàn*) est un verbe de perception. 不忍心 (*bù rěnxīn*) exprime la difficulté affective qu’il y a à soutenir ce regard. *Je n’avais pas le cœur de le regarder…* conserve le mot « cœur » et laisse la phrase ouverte. Le contexte du roman 《活着》 (*Huózhe*) éclaire le pronom 它. Le vieux bœuf qui accompagne le paysan porte, comme lui, le nom de 福贵 (*Fúguì*).
+Dans 我不忍心看它, 看 (*kàn*) est un verbe de perception. 不忍心 (*bù rěnxīn*) exprime ce qui rend la scène insupportable à Fugui (福贵, *Fúguì*). La phrase se poursuit avec 被宰掉, « se faire abattre ». La compassion du narrateur explique son changement de décision. Parti vers le marché, il revient acheter puis détacher le vieux bœuf.
 
-Dans la seconde phrase, une pause orale après 我看 fait entendre le jugement du locuteur. La construction A 比 B 还 + adjectif renchérit sur la comparaison. Avec 爹 (*diē*), terme familier pour le père, et 还 (*hái*), on obtient *À mon avis, il est encore plus vieux que ton père.* Le père de l’interlocuteur sert d’unité de mesure. C’est ce qui donne à l’exagération sa couleur à la fois drôle et intime.
+Dans la dernière phrase, un villageois s’adresse à Fugui et se moque de son achat. Une pause orale après 我看 fait entendre le jugement du locuteur. La construction A 比 B 还 + adjectif renchérit sur la comparaison. Avec 爹 (*diē*), terme familier pour le père, et 还 (*hái*), on obtient *À mon avis, il est encore plus vieux que ton père.* C’est l’écho ironique à la plaisanterie de Fugui lui-même lorsqu’il explique au bœuf qu’il l’a acheté pour travailler et qu’il ne le traitera pas comme son père. Après l’extrait, le nom de 福贵 donné à l’animal prolonge le rapprochement.
 
 **Proposition à l’oral**
 
-余华的《活着》里，福贵给陪他干活的老牛起了个名字，也叫福贵。人和牛共用一个名字。说起这头牛的年纪，人的年纪也跟着成了话题。
+小说快结束时，福贵的亲人已经相继去世。他攒够了钱，要去牛市买一头牛，既能帮他干活，也能给他做伴。半路上，他看见一头老牛掉着眼泪，旁边有人正要宰它。
 
-先听“我不忍心看它”。“看”是眼睛的动作，前面却有一个“心”字。眼睛看得见，心里受不了。哪怕说话的人把目光移开，牛的处境也已经牵动了他的心。
+先听福贵说“我不忍心看它”。这里的“看”是眼睛的动作，接下去写的正是他不忍看见的事：这头牛要被宰了。他先离开，走了一段路又放不下，便回去买了牛，解开绑住牛脚的绳子。开头的“不忍心”解释了他为什么改变主意。
 
-再听“我看它年纪比你爹还大。”这里的“我看”可以换成“我觉得”。要说牛老，报个岁数就行了。说话的人偏偏拿对方的父亲来比，用的是家常话里的“你爹”。再加上一个“还”字，话就说得有点夸张，甚至有点好笑。
+牵牛回家的路上，福贵一面感到牛跟自己亲近，一面拿父子关系打趣，说拉它回去是要它干活。到了村里，村民笑他买了一头这么老的牛。其中一个人对福贵说：“我看它年纪比你爹还大。”这里的“我看”可以换成“我觉得”。“还”把比较往上推了一层，也让这句玩笑呼应了福贵刚才对牛说的话。
 
-可仔细一想，要估量这头牛究竟有多老，听的人得先在心里想一想自己父亲的模样。**前一个“看”写出了不忍，后一个“看”借一句家常话，让人从一头牛身上看到了人的晚年。**
+**同一头老牛，福贵看见的是一个干了一辈子活、老来要被宰的生命，村民看到的却是一笔不划算的买卖。** 故事随后让人和牛共用福贵这个名字，进一步写出了福贵为什么会在老牛身上看到自己。
 
-**Relance d’entraînement** · 为什么用“你爹”来比会让人觉得亲切？
+**Relance d’entraînement** · 最后一句是谁说的？这个比方有什么作用？
 
-“你”把听话的人也拉进来了。说起父亲的年纪，听的人会想起一个自己熟悉的人。这样，牛老到了什么程度，就好像能看见了。
+是一个村民对福贵说的。他拿福贵的父亲来比，用一句玩笑话说这牛太老了。这个比方也让人想起，福贵在路上刚跟牛说过，买它回来是要它干活。
 
 > [!PIEGE]
-> La répétition de 我 et de 看 crée un écho. Pour attribuer les deux propos à un même locuteur, il faudrait aussi vérifier les changements de voix et les marques du dialogue entre les deux bornes.
+> Repérer les changements de voix. Le premier 我 appartient au récit de Fugui. Le second appartient au dialogue cité, comme le montre l’interpellation de Fugui par son nom.
 
 ## Analyse d’un texte hors programme (LV1)
 
@@ -178,9 +185,12 @@ Dans la seconde phrase, une pause orale après 我看 fait entendre le jugement 
 
 Un titre peut citer un mot, évoquer un moment, poser une question ou attirer l’attention sur un contraste. Décrire ce geste donne un premier axe d’analyse. Pour distinguer le titre de son interprétation en chinois, on peut enchaîner 题目里有一个词值得注意 (*un mot du titre mérite attention*) et 这让我想到 (*cela me fait penser à*). Une fois l’article en main, il reste à confronter cette première lecture à l’argument des auteurs.
 
+> [!JURY]
+> Le rapport indique que les textes hors programme comptent en moyenne environ 800 caractères. Préparer le commentaire jusqu’aux derniers paragraphes. Le passage de cinq ou six lignes désigné par le jury est à lire à voix haute puis à traduire. [Rapport du jury 2022, p. 8](https://www.ens-lyon.fr/sites/default/files/2022-11/Chinois%202022.pdf#page=8)
+
 ### Q5
 
-**Sujet 1 · “润”RUN** · La notice indique 华西都市报 et porte la date du 8 juin 2021 à 3 h 19.
+**Sujet 1 · “润”RUN** · La référence de la notice 2022 (华西都市报, 8 juin 2021 à 3 h 19, même URL) est attribuée à un article sur le *gaokao* dans le [recueil 2024, p. 3](https://www.ens-lyon.fr/sites/default/files/2024-11/Chinois%202024.pdf#page=3).
 
 > [!INDICATION]
 > Masquer RUN. Chercher un mot courant qui contienne 润. Faire ensuite l’essai inverse en masquant le caractère.
@@ -194,7 +204,7 @@ Un titre peut citer un mot, évoquer un moment, poser une question ou attirer l�
 
 湿润 (*shīrùn*) signifie « humide ». Pris dans ce mot, 润 se lit *rùn*. Les guillemets isolent le caractère et le donnent à examiner. En retirant la marque du ton et en passant aux capitales, on obtient RUN. La ressemblance graphique est exacte, malgré la différence de prononciation entre le mandarin et l’anglais.
 
-Le verbe anglais *run* permet de passer de « courir » à « prendre la fuite ». Dans certains usages d’Internet, 润 peut ainsi évoquer une envie de quitter son environnement, parfois de s’expatrier. **Le ton de plaisanterie et le sérieux du projet sont deux questions distinctes.** Une glose possible du jeu de mots serait *« Rùn » ou l’envie de partir*. Il faudrait le texte pour préciser l’emploi retenu dans l’article référencé sur 163.com.
+Le verbe anglais *run* permet de passer de « courir » à « prendre la fuite ». Dans certains usages d’Internet, 润 peut ainsi évoquer une envie de quitter son environnement, parfois de s’expatrier. **Le ton de plaisanterie et le sérieux du projet sont deux questions distinctes.** Une glose possible du jeu de mots serait *« Rùn » ou l’envie de partir*. Le lien de la notice n’a pas permis d’identifier l’article correspondant au titre. [Sur l’usage de 润 en 2022](https://www.sbs.com.au/language/chinese/zh-hant/article/as-covid-19-lockdowns-continue-more-young-people-are-looking-for-ways-out-of-china/zle3lp3vv)
 
 **Proposition à l’oral**
 
@@ -215,7 +225,7 @@ Le verbe anglais *run* permet de passer de « courir » à « prendre la fuite �
 
 ### Q6
 
-**Sujet 2 · 金陵未醉人, 《又是一年高考时》** (*Voici de nouveau le temps du gaokao*). Billet du blog Sina consulté le 8 juin 2021.
+**Sujet 2 · 金陵未醉人, 《又是一年高考时》** (*Voici de nouveau le temps du gaokao*). La notice donne le 8 juin 2021 comme date de consultation du billet Sina. Faute d’avoir retrouvé le billet signé, l’exposé propose une lecture du titre.
 
 > [!INDICATION]
 > Isoler 高考 au milieu du titre. Que reste-t-il du titre quand on retire le nom de l’examen ?
@@ -250,7 +260,7 @@ Le rapprochement avec Q2 permet de préciser l’effet de 又. Chez Zhang Yihe, 
 
 ### Q7
 
-**Sujet 3 · 中国承诺“碳中和”对全球气候行动意味着什么？** · *China Dialogue*
+**Sujet 3 · 中国承诺“碳中和”对全球气候行动意味着什么？** · [*China Dialogue*, 23 septembre 2020](https://dialogue.earth/zh/3/67248/)
 
 > [!INDICATION]
 > Repérer le groupe qui précède 对, puis celui qui sépare 对 de 意味着. À quelle échelle se trouve chacun ?
@@ -264,7 +274,9 @@ Le rapprochement avec Q2 permet de préciser l’effet de 又. Chez Zhang Yihe, 
 
 L’appel de note 1 renvoie à la traduction de 碳中和 (*tàn zhōnghé*), « neutralité carbone ». Dans la construction A 对 B 意味着什么, on demande *ce que A signifie pour B*. A est ici une proposition entière, 中国承诺“碳中和”. B est 全球气候行动. D’où *Que signifie pour l’action climatique mondiale l’engagement de la Chine en faveur de la neutralité carbone ?*
 
-Atteindre le pic d’émissions, 达峰 (*dáfēng*), signifie que le flux annuel atteint son maximum. La neutralité suppose que les émissions résiduelles soient équilibrées par les retraits sur la période considérée. Le cumul des émissions nettes, 累计净排放量, additionne les flux nets successifs. Une réduction précoce limite la quantité de dioxyde de carbone ajoutée à l’atmosphère. L’annonce chinoise de 2020 fournit le contexte des deux horizons évoqués à l’oral. L’exemple de la centrale permet ensuite de passer de la réduction des émissions aux décisions de coopération.
+Atteindre le pic d’émissions, 达峰 (*dáfēng*), signifie que le flux annuel atteint son maximum. Dans l’article, la neutralité carbone concerne le CO₂. Les éventuelles émissions résiduelles sont équilibrées par les retraits sur la période considérée. Le cumul des émissions nettes, 累计净排放量, additionne les flux nets successifs. Deux trajectoires de même échéance peuvent donc aboutir à des cumuls différents.
+
+Le dossier de 2020 réunit des réactions d’experts. Il présente le signal envoyé aux autres pays dans le cadre de l’accord de Paris et les conditions concrètes de sa mise en œuvre en Chine, dont la réduction du recours au charbon. L’estimation de 0,2 à 0,3 °C donnée par le *Climate Action Tracker* compare le réchauffement en cas de réalisation de l’objectif à une projection de référence. Le texte de concours ne précise pas quels avis figuraient dans l’extrait.
 
 **Proposition à l’oral**
 
@@ -272,9 +284,9 @@ Atteindre le pic d’émissions, 达峰 (*dáfēng*), signifie que le flux annue
 
 过了峰值，即使年排放量开始下降，每年排入大气的二氧化碳仍然可能很多。要实现碳中和，就得大幅减排。剩下的那部分排放，要靠同期从大气中移除等量的二氧化碳来抵消，这样净排放量才能降到零。
 
-这对全球有什么意义？我们可以设想两种方案。起点一样，实现碳中和的年份也一样。第一种方案从一开始就减排，第二种把大部分工作留到最后几年。如果第二种方案在此期间每年的净排放量都更高，那么到实现碳中和的时候，累计净排放量也就更大。全球气候变化跟这笔总账密切相关。
+这对全球有什么意义？报道援引了一项估算：如果中国实现这一目标，与原先的预测相比，全球升温幅度可少约零点二到零点三摄氏度。我们可以设想两种方案。起点一样，实现碳中和的年份也一样。第一种方案从一开始就减排，第二种把大部分工作留到最后几年。如果在达到净零之前，第二种方案每年的净排放量都不低于第一种，而且至少有一年更高，那么它的累计净排放量也就更大。
 
-承诺还可能影响投资。比如，今天要建一座能用几十年的电厂，投资者就得把将来的减排要求考虑进去。如果因此有更多资金投向风电、太阳能发电，其他国家的企业也可能参与设备的研发和生产。
+报道把这项承诺放在《巴黎协定》的背景下，也请多位专家说明承诺怎样才能变成行动。有的专家强调，发出这一信号可以带动其他主要排放国提高目标。也有人追问，中国怎样减少对煤炭的依赖。比如，一座电厂建成后可以用几十年，今天决定建什么样的电厂，就会影响未来几十年的排放。
 
 **一个远期目标的国际意义，既取决于它从今天起能减少多少排放，也取决于它能让别国看到哪些可以共同采取的行动。**
 
@@ -287,13 +299,13 @@ Atteindre le pic d’émissions, 达峰 (*dáfēng*), signifie que le flux annue
 
 ### Q8
 
-**Sujet 4 · 苹果背后的生与死** (*La vie et la mort dans les coulisses d’Apple*). Jenny Chan, Ngai Pun et Mark Selden, *China Dialogue*, 15 avril 2016.
+**Sujet 4 · 苹果背后的生与死** (*La vie et la mort dans les coulisses d’Apple*). Jenny Chan, Ngai Pun et Mark Selden, [*China Dialogue*, 15 avril 2016](https://dialogue.earth/zh/1/43148/).
 
 > [!INDICATION]
 > Repérer le nom connu du lecteur et le groupe qui occupe la fin du titre. Quel mot les relie ?
 
 > [!INDICATION]
-> Imaginer le trajet d’une commande jusqu’à l’atelier. Quelles traces permettraient d’examiner ses effets sur la journée de travail ?
+> Suivre le trajet d’une commande jusqu’à l’atelier. Quel exemple de l’enquête permet de relier les contraintes de production à l’organisation du travail ?
 
 #### Solution
 
@@ -301,17 +313,17 @@ Atteindre le pic d’émissions, 达峰 (*dáfēng*), signifie que le flux annue
 
 Dans 苹果背后的生与死 (*Píngguǒ bèihòu de shēng yǔ sǐ*), le groupe 苹果背后 détermine 生与死 au moyen de 的. Le noyau du titre, « la vie et la mort », arrive en dernier. À l’oral, ménager une légère suspension après 的 fait entendre ce déplacement. 背后 (*bèihòu*, « derrière ») suggère que la marque, immédiatement reconnaissable, laisse dans l’ombre une partie de la fabrication.
 
-En contexte, 富士康 (*Fùshìkāng*, Foxconn) donne un exemple de sous-traitant. L’association de 生 avec 谋生, gagner sa vie, puis 生活, vivre au quotidien, ouvre deux questions sur le travail. Que procure le salaire ? Que reste-t-il de la journée après le travail ? L’exemple hypothétique d’une livraison avancée invite à chercher quelles décisions pèsent sur l’emploi du temps des ouvriers.
+L’enquête passe de la défense de la vie privée par Apple aux conditions de travail chez ses fournisseurs, dont 富士康 (*Fùshìkāng*, Foxconn). Les auteurs relient la pression sur les prix et les cadences aux pratiques de l’atelier. Ils décrivent notamment des élèves placés sur les chaînes de production sans recevoir de formation liée à leur spécialité, puis rendent compte de mobilisations ouvrières. Ces exemples sont tirés de l’article publié, dont le recueil ne délimite pas la sélection utilisée à l’oral.
 
 **Proposition à l’oral**
 
 拿起一部手机，看一眼屏幕，就知道电池还剩多少电。可是，光看这部手机，谁知道装配它的工人昨天工作了几个小时？我觉得，这就是“背后”两个字提出的问题。
 
-“苹果”放在最前面，读者先认出一个品牌。顺着生产过程往回找，就会遇到代工企业，比如为苹果组装手机的富士康。再往里走，就到了工人干活的车间。这让我想起2010年富士康员工自杀事件。当时，工厂里的劳动条件引起了社会的关注。
+文章开头把两件事放在一起。苹果公开维护手机用户的隐私，受到广泛关注。与此同时，为苹果生产手机的工人怎样工作和生活，却很少出现在公众视野里。作者回顾了2010年富士康员工自杀事件，又根据对工厂的实地调查，追问品牌对价格和生产速度的要求怎样传到车间。
 
-我想在“生”字上多停一会儿。进厂可以谋生，可是下班以后还有没有时间休息、跟家人说话，也是生活的一部分。把“生”和“死”放在一起，就得问平常的日子是怎样过的。
+我想在“生”字上多停一会儿。进厂可以谋生，可是下班以后还有没有时间休息、跟家人说话，也是生活的一部分。文章提到，有的职业学校学生本来应该通过实习学习本专业的技能，到了工厂却和其他工人一样在生产线上干活。这个例子让人看到，工厂怎样在生产旺季补充人手，也让人问，学生用这段时间学到了什么。
 
-拿交货期限来说，如果交货日期提前了，订单数量没变，工厂会增加人手，还是让原来的人加班？要回答这个问题，可以对照订单、排班记录和工人的讲述。具体到一个人的遭遇，还得了解他自己的经历。
+文章最后也写到工人怎样集体争取自己的权益，并请消费者关心供应商的用工条件。开头是公众对苹果公司的关注，结尾把这种关注引向了生产手机的人。
 
 **“背后”把一件商品和许多人的生活连在一起。沿着一张订单追问下去，才能看清谁有权决定时间，又是谁在付出时间。**
 
@@ -320,7 +332,7 @@ En contexte, 富士康 (*Fùshìkāng*, Foxconn) donne un exemple de sous-traita
 还得知道工人每个月要干多少个小时才能拿到这份工资。两个人一个月拿到的钱一样，其中一个人可能经常加班，能自己安排的时间就少得多。
 
 > [!PIEGE]
-> Une enquête sur les conditions de travail demande de croiser des témoignages et des données. Les événements de 2010 éclairent le contexte. Le titre seul ne permet d’attribuer aux auteurs ni une explication des décès ni les exemples de l’exposé.
+> Distinguer les pratiques décrites par l’enquête, l’interprétation que les auteurs en proposent et les circonstances propres à chaque décès.
 
 ## Analyse d’un texte hors programme (LV2)
 
@@ -344,13 +356,13 @@ La date d’écriture détermine ce que la personne qui écrit peut savoir. Pour
 
 武汉 (*Wǔhàn*) situe le récit. 封城 (*fēngchéng*) évoque le bouclage de la ville. 日记 (*rìjì*) désigne un journal tenu au fil des jours. Le rapprochement de 城 et de 日 permet de parler en phrases courtes de deux choses différentes, l’étendue de la ville et la durée de l’attente.
 
-Le 23 janvier et le 8 avril 2020 situent la fermeture puis la réouverture des voies de sortie de Wuhan. Ces deux repères historiques aident à expliquer la différence entre un calendrier reconstitué après coup et l’incertitude du quotidien. La notice ne date aucune entrée. La diffusion du journal sur Internet permet de prolonger l’analyse. Que pouvait savoir, ce jour-là, une personne qui lisait Fang Fang depuis une autre ville ?
+Le 23 janvier et le 8 avril 2020 situent la fermeture puis la réouverture des voies de sortie de Wuhan. La notice ne date pas l’extrait distribué. Dans son premier billet, daté du 25 janvier, Fang Fang demande aux internautes qui peuvent lire le message de lui laisser un commentaire. Son appel fait sentir l’incertitude de la publication au moment où elle écrit. [Première entrée, archive 民间档案馆](https://omeka.minjian-danganguan.org/files/original/605f3f6ee15b34f5755b833a76dec6e027e91744.pdf#page=2)
 
 **Proposition à l’oral**
 
-我想从题目里的两个字说起，一个是“城”，一个是“日”。“城”指武汉。2020年1月23日，武汉暂时关闭了机场、火车站等离汉通道。4月8日，离汉通道重新开放。今天，我们很容易在日历上找到这两个日子。
+我想从题目里的两个字说起，一个是“城”，一个是“日”。“城”指武汉。2020年1月23日，武汉机场和火车站的离汉通道暂时关闭。4月8日，离汉通道重新开放。今天，我们很容易在日历上找到这两个日子。
 
-可是，在1月23日那天，人们还不知道要等多久。方方把日记一篇一篇地发到网上。她今天记下自己知道的事，明天有了新的消息，也许就会改变看法。当时，城外的读者读完一篇，也得等下一篇。这样一来，住在很远的地方的人也能体会到一点等待的心情。
+可是，在1月23日那天，人们还不知道要等多久。方方从1月25日开始把日记一篇一篇地发到网上。她今天记下自己知道的事，过几天有了新的消息，也许就会改变看法。她在第一篇里还请能看到这条微博的读者给她留言。这样一来，住在很远的地方的人也能体会到一点等待消息的心情。
 
 一个人能看到的地方有限。读方方的日记，我会留心哪些事是她亲眼看到的，哪些是听别人说的，哪些是她自己的想法。别人的生活可能跟她的很不一样。
 

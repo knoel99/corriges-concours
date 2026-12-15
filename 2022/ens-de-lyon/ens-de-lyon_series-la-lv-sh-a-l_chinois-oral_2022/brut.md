@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La série **Langues vivantes** comporte neuf sujets d’oral indépendants. Les quatre explications littéraires de LV1 (Q1 à Q4) portent sur des œuvres de Zhang Yihe et de Yu Hua. Les analyses hors programme abordent en LV1 un jeu de mots, le *gaokao*, la neutralité carbone et le travail industriel (Q5 à Q8), puis en LV2 le journal de Fang Fang (Q9). Les séries **Lettres et arts** et **Sciences humaines** portent toutes deux la mention « Aucun candidat. »
 
-Le recueil donne les premiers et les derniers mots des extraits littéraires, puis les titres et références des autres textes. Les propositions en chinois s’appuient sur ces éléments et sur des repères de contexte. L’absence des passages complets empêche une explication ligne à ligne ou un résumé fidèle des articles. Les repères Q1 à Q9 suivent l’ordre du recueil. Chaque sujet garde aussi son numéro d’origine dans sa rubrique.
+Le recueil donne les premiers et les derniers mots des extraits littéraires, puis les titres et références des autres textes. Les propositions en chinois s’appuient sur les passages retrouvés, les articles référencés ou, lorsque le texte reste indisponible, les éléments de la notice. Pour les analyses hors programme, le recueil laisse indéterminées les limites des passages distribués. Les repères Q1 à Q9 suivent l’ordre du recueil. Chaque sujet garde aussi son numéro d’origine dans sa rubrique.
 
 ## Explication d’un texte d’auteur étranger (LV1)
 
@@ -17,17 +19,19 @@ Le recueil donne les premiers et les derniers mots des extraits littéraires, pu
 
 **Sujet 1 · Zhang Yihe 章诒和, 《杨氏女》, p. 12–13**
 
-De « 迎面而來的是 » (*Ce qui venait à sa rencontre, c’était…*) à « 杨婉芳怎么忘记？ » (*Comment Yang Wanfang pourrait-elle oublier ?*).
+De « 迎面而來的是 » (*Ce qui venait à sa rencontre, c’était…*) à « 杨婉芳怎么忘记？ » (*Comment Yang Wanfang pourrait-elle l’oublier ?*).
+
+Le [passage publié chez 時報](https://www.sanmin.com.tw/product/index/004929785) donne la variante 怎能 à la place de 怎么 dans la question finale.
 
 **Problématique** · Pourquoi les premiers mots font-ils attendre une réponse tandis que la question finale semble déjà en contenir une ?
 
-我想把章诒和《杨氏女》里的这两处文字放在一起读。开头读到“迎面而來的是”，还没听见一句问话，我们就已经在等答案了。末尾明明有个问号，读起来却像是已经有了答案。为什么呢？
+杨婉芳希望未婚夫赵勇海帮忙把自己的妹妹调到公社。赵勇海跟她回家，第一次见到杨芬芳。开头读到“迎面而來的是”，还没听见一句问话，读者就已经在等答案了。结尾说到另一位人物，明明有个问号，读起来却像是已经有了答案。
 
-先看“迎面”两个字。要是说从远处来，我们会去看远方。说迎面而来，我们就仿佛站到了来者的正对面。加上一个“的”字，“迎面而來的”就可以指人，也可以指事物。读到“是”，我们急着想知道，迎面而来的究竟是谁，或者是什么。
+先看“迎面”两个字。它把读者放在赵勇海的位置上。“迎面而來的”用“的”组成一个可以指人的短语，“是”后面才写出杨芬芳的模样。叙述接连把她的身材、体态和容貌跟姐姐相比。两姐妹第一次同时出现在赵勇海眼前，他的注意力就被妹妹吸引了。
 
-再读“杨婉芳怎么忘记？”书名《杨氏女》只点出了一个姓，到了这句问话，连名也叫出来了。从语法上看，“忘记”有了明确的主语。至于宾语，也就是她忘不了的事，还得从上下文去找。
+接下来，赵勇海请杨芬芳到公社食堂吃饭。为了三个人能一起去，杨芬芳提出找何无极借自行车。话题就从赵勇海眼中的杨芬芳转到了杨婉芳熟悉的老邻居。末尾的“忘记”没有带宾语，上文已经告诉我们，杨婉芳忘不了的是何无极。
 
-我倾向于把这句话读成反问，重音放在“怎么”上。这样一读，问句里就有了肯定的力量。**开头的“是”让人等着往下听，末尾的“怎么”却让人回头想。对杨婉芳来说，有些事恐怕想忘也忘不了。**
+末尾的重音可以放在“怎么”上，读出反问的语气。**开头的“是”让人等着看赵勇海遇见谁，末尾的反问则把眼前的一次初见转向杨婉芳对旧相识的记忆。**
 
 ### Q2
 #### Solution
@@ -40,11 +44,13 @@ De « 劳改中队都 » (*Toutes les unités du laogai…*, lecture possible) �
 
 这两处最值得放在一起读的，是两个很短的副词，一个是“都”，一个是“又”。
 
+《杨氏女》先写杨芬芳入狱前的经历，后写她入狱后的生活。章雨荷是带有作者自身经历的小说人物。题目给出的两个片段让我们看到，作品既写劳改队的集体生活，也写个人的反应。
+
 “劳改”是“劳动改造”的简称。问一个人被编进了哪个中队，我们首先关心的是这个人在组织里的位置。读到“劳改中队都”，要是把“都”理解为“全都”，就得问一句，都包括谁呢？是各个中队，还是中队里的人？这要看下文。眼下我们能认出来的，首先是一个集体。
 
 再看“章雨荷又愣了”。这一次，句子里有了一个人的全名。我们看得见她愣了一下，却说不出那一瞬间她心里转过了多少念头。一个很短的动作，给读者留下了揣摩的余地。
 
-如果拿掉“又”，这句话照样能写出眼前的一愣。加上“又”，读者就会想起先前还有过这样的时刻。每次发愣的原因也许并不相同。**从“中队”到“章雨荷”，我们从集体中认出了一个人。一个“又”字，把她此刻的反应和过去的经历联系了起来。**
+如果拿掉“又”，这句话照样能写出眼前的一愣。加上“又”，读者可以推知先前还有过这样的时刻。每次发愣的原因也许并不相同。**从“中队”到“章雨荷”，我们从集体中认出了一个人。一个“又”字，把她此刻的反应和过去的经历联系了起来。**
 
 ### Q3
 #### Solution
@@ -53,39 +59,41 @@ De « 劳改中队都 » (*Toutes les unités du laogai…*, lecture possible) �
 
 De « 这次进门 » (*Cette fois-ci, en entrant…*) à « 不敢往下想了 » (*… n’osait plus suivre le fil de cette pensée*).
 
+Le passage figure dans l’[aperçu de l’édition 時報](https://www.sanmin.com.tw/product/index/004929785).
+
 **Problématique** · Comment les mots du mouvement donnent-ils à sentir la limite que rencontre la pensée ?
 
-我想从“进门”和“往下想”谈起。这两个说法都有方向感。人进门，从外面走到里面。一个人往下想，是顺着已经有的念头，再想一步。
+赵勇海平时到县里开会，得空就到县人民武装部老金的办公室喝茶。这次进门，他见到了回乡探亲的刘庆生。“这次”让一趟平常的拜访有了变化。“进门”和末尾的“往下想”都有方向感。一处写脚步，另一处写念头。
 
-开头值得注意的还有“这次”。进门是个再平常不过的动作。加上“这次”，我们就会想，难道这次进门跟以往有什么不同吗？一个日常动作也就有了悬念。
+刘庆生想在家乡找个结婚对象，赵勇海马上想到了杨芬芳。他盘算，如果她成了现役军官的家属，要把她调到公社就比较容易。他相信杨婉芳会赞成，也很有把握地替杨芬芳想好了答案。这时，他考虑的是两个人的条件和婚事办成后的好处。
 
-读到末尾，最要紧的是“敢”。一个人想不下去，也许是找不到头绪。说“不敢往下想了”，我们就会觉得，顺着这个念头想下去，可能会碰到让人害怕的事。句末的“了”让人听出变化，刚才还在想，到这里却得停住了。
+回公社的路上，他的兴奋变成了不安。他开始问自己，两个人能不能相爱，杨芬芳会不会过得幸福，她若后悔，自己又该负什么责任。读到末尾，最要紧的是“敢”。赵勇海已经想到了自己的责任，却不大敢继续想下去。句末的“了”让人听出这个变化。
 
-**脚步跨过了门槛，思绪也有一道难以跨过的门槛。** 人物停下来的地方，恰恰是读者开始猜想的地方。
+**脚步跨过了门槛，思绪也有一道难以跨过的门槛。** 进门给赵勇海带来一个撮合婚事的机会，回程中的疑问让他开始意识到，这桩婚事的后果并不由他说了算。
 
 ### Q4
 #### Solution
 
 **Sujet 4 · Yu Hua 余华, 《活着》 (*Vivre !*), p. 181–182**
 
-De « 我不忍心看它 » (*Je n’avais pas le cœur de le regarder…*) à « 我看它年纪比你爹还大。 » (*À mon avis, il est encore plus vieux que ton père.*).
+De « 我不忍心看它 » (*Je n’avais pas le cœur de le voir…*, complété dans la phrase par *se faire abattre*) à « 我看它年纪比你爹还大。 » (*À mon avis, il est encore plus vieux que ton père.*).
 
 **Problématique** · Comment deux emplois de 看 rapprochent-ils la vieillesse de l’animal de celle des hommes ?
 
-余华的《活着》里，福贵给陪他干活的老牛起了个名字，也叫福贵。人和牛共用一个名字。说起这头牛的年纪，人的年纪也跟着成了话题。
+小说快结束时，福贵的亲人已经相继去世。他攒够了钱，要去牛市买一头牛，既能帮他干活，也能给他做伴。半路上，他看见一头老牛掉着眼泪，旁边有人正要宰它。
 
-先听“我不忍心看它”。“看”是眼睛的动作，前面却有一个“心”字。眼睛看得见，心里受不了。哪怕说话的人把目光移开，牛的处境也已经牵动了他的心。
+先听福贵说“我不忍心看它”。这里的“看”是眼睛的动作，接下去写的正是他不忍看见的事：这头牛要被宰了。他先离开，走了一段路又放不下，便回去买了牛，解开绑住牛脚的绳子。开头的“不忍心”解释了他为什么改变主意。
 
-再听“我看它年纪比你爹还大。”这里的“我看”可以换成“我觉得”。要说牛老，报个岁数就行了。说话的人偏偏拿对方的父亲来比，用的是家常话里的“你爹”。再加上一个“还”字，话就说得有点夸张，甚至有点好笑。
+牵牛回家的路上，福贵一面感到牛跟自己亲近，一面拿父子关系打趣，说拉它回去是要它干活。到了村里，村民笑他买了一头这么老的牛。其中一个人对福贵说：“我看它年纪比你爹还大。”这里的“我看”可以换成“我觉得”。“还”把比较往上推了一层，也让这句玩笑呼应了福贵刚才对牛说的话。
 
-可仔细一想，要估量这头牛究竟有多老，听的人得先在心里想一想自己父亲的模样。**前一个“看”写出了不忍，后一个“看”借一句家常话，让人从一头牛身上看到了人的晚年。**
+**同一头老牛，福贵看见的是一个干了一辈子活、老来要被宰的生命，村民看到的却是一笔不划算的买卖。** 故事随后让人和牛共用福贵这个名字，进一步写出了福贵为什么会在老牛身上看到自己。
 
 ## Analyse d’un texte hors programme (LV1)
 
 ### Q5
 #### Solution
 
-**Sujet 1 · “润”RUN** (*« Rùn » ou l’envie de partir*, lecture possible). La notice indique 华西都市报 et porte la date du 8 juin 2021 à 3 h 19.
+**Sujet 1 · “润”RUN** (*« Rùn » ou l’envie de partir*, lecture possible). La référence de la notice 2022 (华西都市报, 8 juin 2021 à 3 h 19, même URL) est attribuée à un article sur le *gaokao* dans le [recueil 2024, p. 3](https://www.ens-lyon.fr/sites/default/files/2024-11/Chinois%202024.pdf#page=3). L’exposé s’appuie sur le titre donné en 2022.
 
 **Problématique** · Par quel détour le caractère 润 peut-il évoquer un départ ?
 
@@ -100,7 +108,7 @@ De « 我不忍心看它 » (*Je n’avais pas le cœur de le regarder…*) à �
 ### Q6
 #### Solution
 
-**Sujet 2 · 金陵未醉人, 《又是一年高考时》** (*Voici de nouveau le temps du gaokao*). Billet du blog Sina consulté le 8 juin 2021.
+**Sujet 2 · 金陵未醉人, 《又是一年高考时》** (*Voici de nouveau le temps du gaokao*). La notice donne le 8 juin 2021 comme date de consultation du billet Sina. Faute d’avoir retrouvé le billet signé, l’exposé propose une lecture du titre.
 
 **Problématique** · Pour qui le concours d’entrée dans l’enseignement supérieur est-il un retour, et pour qui est-il un événement inédit ?
 
@@ -115,7 +123,7 @@ De « 我不忍心看它 » (*Je n’avais pas le cœur de le regarder…*) à �
 ### Q7
 #### Solution
 
-**Sujet 3 · 中国承诺“碳中和”对全球气候行动意味着什么？** · *China Dialogue*
+**Sujet 3 · 中国承诺“碳中和”对全球气候行动意味着什么？** · [*China Dialogue*, 23 septembre 2020](https://dialogue.earth/zh/3/67248/)
 
 *Que signifie pour l’action climatique mondiale l’engagement de la Chine en faveur de la neutralité carbone ?*
 
@@ -125,26 +133,26 @@ De « 我不忍心看它 » (*Je n’avais pas le cœur de le regarder…*) à �
 
 过了峰值，即使年排放量开始下降，每年排入大气的二氧化碳仍然可能很多。要实现碳中和，就得大幅减排。剩下的那部分排放，要靠同期从大气中移除等量的二氧化碳来抵消，这样净排放量才能降到零。
 
-这对全球有什么意义？我们可以设想两种方案。起点一样，实现碳中和的年份也一样。第一种方案从一开始就减排，第二种把大部分工作留到最后几年。如果第二种方案在此期间每年的净排放量都更高，那么到实现碳中和的时候，累计净排放量也就更大。全球气候变化跟这笔总账密切相关。
+这对全球有什么意义？报道援引了一项估算：如果中国实现这一目标，与原先的预测相比，全球升温幅度可少约零点二到零点三摄氏度。我们可以设想两种方案。起点一样，实现碳中和的年份也一样。第一种方案从一开始就减排，第二种把大部分工作留到最后几年。如果在达到净零之前，第二种方案每年的净排放量都不低于第一种，而且至少有一年更高，那么它的累计净排放量也就更大。
 
-承诺还可能影响投资。比如，今天要建一座能用几十年的电厂，投资者就得把将来的减排要求考虑进去。如果因此有更多资金投向风电、太阳能发电，其他国家的企业也可能参与设备的研发和生产。
+报道把这项承诺放在《巴黎协定》的背景下，也请多位专家说明承诺怎样才能变成行动。有的专家强调，发出这一信号可以带动其他主要排放国提高目标。也有人追问，中国怎样减少对煤炭的依赖。比如，一座电厂建成后可以用几十年，今天决定建什么样的电厂，就会影响未来几十年的排放。
 
 **一个远期目标的国际意义，既取决于它从今天起能减少多少排放，也取决于它能让别国看到哪些可以共同采取的行动。**
 
 ### Q8
 #### Solution
 
-**Sujet 4 · 苹果背后的生与死** (*La vie et la mort dans les coulisses d’Apple*). Jenny Chan, Ngai Pun et Mark Selden, *China Dialogue*, 15 avril 2016.
+**Sujet 4 · 苹果背后的生与死** (*La vie et la mort dans les coulisses d’Apple*). Jenny Chan, Ngai Pun et Mark Selden, [*China Dialogue*, 15 avril 2016](https://dialogue.earth/zh/1/43148/).
 
 **Problématique** · Comment le titre conduit-il du produit visible aux conditions de vie de celles et ceux qui le fabriquent ?
 
 拿起一部手机，看一眼屏幕，就知道电池还剩多少电。可是，光看这部手机，谁知道装配它的工人昨天工作了几个小时？我觉得，这就是“背后”两个字提出的问题。
 
-“苹果”放在最前面，读者先认出一个品牌。顺着生产过程往回找，就会遇到代工企业，比如为苹果组装手机的富士康。再往里走，就到了工人干活的车间。这让我想起2010年富士康员工自杀事件。当时，工厂里的劳动条件引起了社会的关注。
+文章开头把两件事放在一起。苹果公开维护手机用户的隐私，受到广泛关注。与此同时，为苹果生产手机的工人怎样工作和生活，却很少出现在公众视野里。作者回顾了2010年富士康员工自杀事件，又根据对工厂的实地调查，追问品牌对价格和生产速度的要求怎样传到车间。
 
-我想在“生”字上多停一会儿。进厂可以谋生，可是下班以后还有没有时间休息、跟家人说话，也是生活的一部分。把“生”和“死”放在一起，就得问平常的日子是怎样过的。
+我想在“生”字上多停一会儿。进厂可以谋生，可是下班以后还有没有时间休息、跟家人说话，也是生活的一部分。文章提到，有的职业学校学生本来应该通过实习学习本专业的技能，到了工厂却和其他工人一样在生产线上干活。这个例子让人看到，工厂怎样在生产旺季补充人手，也让人问，学生用这段时间学到了什么。
 
-拿交货期限来说，如果交货日期提前了，订单数量没变，工厂会增加人手，还是让原来的人加班？要回答这个问题，可以对照订单、排班记录和工人的讲述。具体到一个人的遭遇，还得了解他自己的经历。
+文章最后也写到工人怎样集体争取自己的权益，并请消费者关心供应商的用工条件。开头是公众对苹果公司的关注，结尾把这种关注引向了生产手机的人。
 
 **“背后”把一件商品和许多人的生活连在一起。沿着一张订单追问下去，才能看清谁有权决定时间，又是谁在付出时间。**
 
@@ -157,9 +165,9 @@ De « 我不忍心看它 » (*Je n’avais pas le cœur de le regarder…*) à �
 
 **Problématique** · Qu’apprend-on sur une ville en lisant le journal d’une seule personne, jour après jour ?
 
-我想从题目里的两个字说起，一个是“城”，一个是“日”。“城”指武汉。2020年1月23日，武汉暂时关闭了机场、火车站等离汉通道。4月8日，离汉通道重新开放。今天，我们很容易在日历上找到这两个日子。
+我想从题目里的两个字说起，一个是“城”，一个是“日”。“城”指武汉。2020年1月23日，武汉机场和火车站的离汉通道暂时关闭。4月8日，离汉通道重新开放。今天，我们很容易在日历上找到这两个日子。
 
-可是，在1月23日那天，人们还不知道要等多久。方方把日记一篇一篇地发到网上。她今天记下自己知道的事，明天有了新的消息，也许就会改变看法。当时，城外的读者读完一篇，也得等下一篇。这样一来，住在很远的地方的人也能体会到一点等待的心情。
+可是，在1月23日那天，人们还不知道要等多久。方方从1月25日开始把日记一篇一篇地发到网上。她今天记下自己知道的事，过几天有了新的消息，也许就会改变看法。她在第一篇里还请能看到这条微博的读者给她留言。这样一来，住在很远的地方的人也能体会到一点等待消息的心情。
 
 一个人能看到的地方有限。读方方的日记，我会留心哪些事是她亲眼看到的，哪些是听别人说的，哪些是她自己的想法。别人的生活可能跟她的很不一样。
 
