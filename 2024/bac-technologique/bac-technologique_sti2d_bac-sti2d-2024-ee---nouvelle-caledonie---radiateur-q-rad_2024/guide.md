@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’Ingénierie, innovation et développement durable dure **4 heures**. Elle comporte 29 questions réparties en deux ensembles indépendants, à traiter sur des copies séparées.
@@ -44,7 +46,7 @@ L’étude relie le service de calcul vendu aux entreprises, le confort des occu
 
 #### Solution
 
-Dans le DR1.1, on évalue la réserve de chauffe pour la puissance maximale et l’économie sur la facture pour le critère d’usage. Les surfaces moyennes indiquées sont les milieux des plages annoncées.
+Dans le DR1.1, on évalue la réserve de chauffe pour la puissance maximale. Pour comparer les consommations, on suppose que les deux appareils fonctionnent une heure à pleine puissance et que la puissance électrique absorbée est égale à la puissance de chauffe. Les surfaces moyennes indiquées sont les milieux des plages annoncées.
 
 | Critère | Radiateur numérique Q.RAD | Radiateur basse consommation |
 | --- | --- | --- |
@@ -52,10 +54,10 @@ Dans le DR1.1, on évalue la réserve de chauffe pour la puissance maximale et l
 | Chaleur douce | = | = |
 | Pilotage à distance | = (application dédiée) | = (possible selon le modèle) |
 | Surface de chauffage moyenne | + (20,5 m²) | − (17 m²) |
-| Économies d’énergie, du point de vue de la facture | + (consommation remboursée) | − (consommation payée par l’occupant) |
+| Économies d’énergie sur cette heure ($E=Pt$) | + (0,5 kWh) | − (1,5 kWh) |
 | Prix d’achat | − (4 000 € d’investissement par machine) | + (400 à 2 000 €) |
 
-**Le Q.RAD chauffe une surface annoncée plus grande en moyenne et la chaleur est gratuite à l’usage pour l’occupant.** Il faudrait comparer les consommations à besoins thermiques égaux pour chiffrer un écart en kWh.
+**Le Q.RAD chauffe une surface annoncée plus grande en moyenne et la chaleur est gratuite à l’usage pour l’occupant.** Le remboursement de l’électricité explique cette gratuité. Pour chiffrer l’économie réelle en kWh, il faudrait comparer les consommations à besoins thermiques égaux.
 
 > [!METHODE]
 > Une puissance nominale s’exprime en watts. Les kWh dépendent de la durée réelle de fonctionnement et de la puissance pendant cette durée. Pour un chauffage régulé, la température extérieure et les réglages modifient cette durée.
@@ -67,7 +69,7 @@ Dans le DR1.1, on évalue la réserve de chauffe pour la puissance maximale et l
 
 #### Solution
 
-Sur le DR1.2, la fonction **Convertir** est assurée par les **processeurs** de la carte mère. Ils reçoivent de la puissance électrique et dégagent de la chaleur en exécutant les calculs. La fonction **Transmettre** est assurée par le **dissipateur thermique**, qui transmet cette chaleur au local.
+Sur le DR1.2, la fonction **Convertir** est assurée par les **quatre processeurs**, un par carte mère (DT1.4). Ils reçoivent de la puissance électrique et dégagent de la chaleur en exécutant les calculs. La fonction **Transmettre** est assurée par le **dissipateur thermique**, qui transmet cette chaleur au local.
 
 ### Q1.4
 
@@ -151,7 +153,7 @@ Cette valeur provient des dimensions 1,1 m et 1,7 m du DT1.6. Dans le champ « �
 
 #### Solution
 
-Dans le DT1.7, la consigne est constante à 19,5 °C. L’extérieur varie fortement, d’environ 3 à 20 °C, tandis que l’intérieur reste voisin de 18 à 20 °C. La température intérieure est légèrement inférieure à la consigne pendant une grande partie de la journée. Elle s’en rapproche et la dépasse brièvement l’après-midi.
+Le DT1.7 montre une consigne constante d’environ **19 °C**, alors que l’utilisateur souhaite **19,5 °C**. L’extérieur varie d’environ 3 à 20 °C. À l’intérieur, les variations sont bien plus faibles. La température passe d’environ 18 °C à 19,6 °C vers 17 h, puis redescend vers 18 °C. Elle dépasse la consigne simulée entre 14 h et 18 h environ et n’atteint les 19,5 °C souhaités que brièvement.
 
 À écart de température fixé, la puissance thermique traversant un vitrage de conductivité $\lambda$, de surface $S$ et d’épaisseur $e$ s’écrit, dans le modèle de conduction plane,
 
@@ -215,14 +217,15 @@ On lit les deux températures sur le DR1.5, on soustrait la température ambiant
 | 9 h 30 | 16,5 | ≈ 19,3 | ≈ −2,8 | 40 % |
 | 10 h 30 | 16,5 | ≈ 17,4 | ≈ −0,9 | 40 % |
 
-Entre 6 h 45 et 9 h, la consigne de 19,5 °C donne des basculements lorsque l’ambiance atteint 17,5 °C, 18,5 °C puis 19 °C. Le tracé à reporter sur le DR1.5 est le suivant, avec des heures de croisement approchées.
+À 6 h 45, le changement de consigne fait passer la commande de 40 % à 100 %. L’ambiance atteint ensuite 17,5 °C vers 7 h 20, 18,5 °C vers 7 h 43 et 19 °C vers 8 h. La fréquence passe alors successivement à 80 %, 60 % et 40 %. À 9 h, la baisse de consigne laisse la commande à 40 %.
 
 ```text
-100 %            ┌────────────┐
- 80 %            │            └────────────┐
- 60 %            │                         └────────────┐
- 40 %  ──────────┘                                      └─────────────
-       6 h    6 h 45       ≈ 7 h 20     ≈ 7 h 43      ≈ 8 h       11 h
+100 %           ┌──────┐
+ 80 %           │      └────┐
+ 60 %           │           └──┐
+ 40 %  ─────────┘              └────────────────────────────────────
+       ┬───────────┬───────────┬───────────┬───────────┬───────────┬
+      6 h         7 h         8 h         9 h        10 h        11 h
 ```
 
 **Le palier de 40 % est le plus utilisé**, pendant environ 3 h 45 au total.
@@ -506,7 +509,7 @@ $$
 P_{\mathrm{dim}}=1{,}10\,P_{\mathrm{nom}}
 $$
 
-La puissance nominale est de 6 452 W et la puissance requise avec marge est de **7 097,2 W**. Sur le critère de puissance active, le premier calibre suffisant est **8 kVA / 8 kW**, de référence **SRT8KXLI** ou **SRT8KRMXLI**. Sa limite de 8 kVA impose aussi un facteur de puissance global d’au moins 0,887 à cette charge.
+La puissance nominale est de 6 452 W et la puissance requise avec marge est de **7 097,2 W**. Sur le critère de puissance active, le premier calibre suffisant est **8 kVA / 8 kW**, de référence **SRT8KXLI** ou **SRT8KRMXLI**. Pour respecter aussi la limite de 8 kVA, le facteur de puissance global doit vérifier $F_p \geq 7\,097{,}2/8\,000 = 0{,}88715$.
 
 > [!METHODE]
 > Avec le facteur de puissance de la charge, on vérifie le calibre apparent de sortie à l’aide de $S_{\mathrm{sortie}}=P_{\mathrm{charge}}/F_p$. Le calibre en watts reste lui aussi une limite à respecter.
@@ -543,14 +546,14 @@ La puissance utile affinée dépasse également les 8 kW du modèle retenu à la
 ### QB.4
 
 > [!INDICATION]
-> Dans le diagramme de Ragone, situer la durée de décharge demandée entre deux lignes de même durée.
+> Dans le diagramme de Ragone, repérer les deux droites de durée de décharge constante qui encadrent la durée demandée.
 
 > [!INDICATION]
 > Pour un secours fixe et peu sollicité, examiner le poids respectif du coût, de la masse et de la durée de décharge dans la décision.
 
 #### Solution
 
-Dans le diagramme de Ragone, 15 min se place entre les repères de durée de décharge de 6 min et 1 h. La courbe du plomb-acide couvre cette zone. La plage de durées du DTS2.4, de 10 min à quelques dizaines d’heures, confirme la compatibilité. Le coût par unité de capacité énergétique est faible, ce qui convient à un secours stationnaire et occasionnel. La masse élevée et le cyclage moins favorable sont acceptables dans cet usage. **Le stockage au plomb satisfait le besoin de secours de 15 min.**
+Dans le diagramme de Ragone, une durée de 15 min se situe entre les repères de durée de décharge de 6 min et 1 h. La courbe du plomb-acide couvre cette zone. La plage de durées du DTS2.4, de 10 min à quelques dizaines d’heures, confirme la compatibilité. Le coût par unité de capacité énergétique est faible, ce qui convient à un secours stationnaire et occasionnel. La masse élevée et le cyclage moins favorable sont acceptables dans cet usage. **Le stockage au plomb satisfait le besoin de secours de 15 min.**
 
 > [!METHODE]
 > Sur le diagramme de Ragone, le quotient de l’énergie spécifique en Wh/kg par la puissance spécifique en W/kg donne le temps de décharge en heures. On compare les technologies le long d’une même ligne de durée.
@@ -682,7 +685,7 @@ La consigne est de 22 °C. On compare les réponses à partir de la mise en marc
 
 En régime normal, les commutateurs acheminent vers le serveur les relevés des Q.RAD, dont la consommation et l’état des cartes mères. Le serveur sauvegarde ces informations utiles à Carnot Computing pour suivre le parc. L’API et le modem GSM permettent le suivi thermique à distance. La régulation avec le réglage n° 3 ramène le local à 22 °C dans le scénario simulé, sous la limite de 40 °C des composants les plus sensibles.
 
-Lors d’une coupure, l’ASI dimensionnée en partie B peut soutenir la charge considérée pendant 15 min dans le modèle du sujet. **La continuité de la transmission et de la sauvegarde exige que l’ASI alimente aussi le serveur et les équipements de communication nécessaires**, en plus des commutateurs. Le câblage décrit au début de la partie spécifique secourt uniquement les commutateurs.
+Lors d’une coupure, l’ASI dimensionnée en partie B peut soutenir la charge considérée pendant 15 min dans le modèle du sujet. **La continuité de la transmission et de la sauvegarde exige que l’ASI alimente aussi le serveur et les équipements de communication nécessaires**, en plus des commutateurs. Le schéma de la page 18 place bien le serveur, le modem et le pare-feu en sortie de l’onduleur. En revanche, le texte de la page 19 prévoit de secourir uniquement les commutateurs. Dans ce dernier cas, les Q.RAD restent partiellement alimentés par PoE, mais la sauvegarde sur le serveur n’est pas garantie.
 
 ## Bilan
 
