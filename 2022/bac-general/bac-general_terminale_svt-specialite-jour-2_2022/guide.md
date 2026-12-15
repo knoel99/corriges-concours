@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 h 30 comporte un exercice de connaissances à choisir entre deux propositions (7 points) et un exercice obligatoire sur documents (8 points). La calculatrice et le dictionnaire sont interdits. Le candidat précise sur sa copie la proposition choisie. Les deux propositions sont corrigées ici pour permettre de s’entraîner sur chacune.
@@ -75,7 +77,7 @@ Une fleur contient des structures où se forment les cellules de la reproduction
 | Étamines | Leurs anthères produisent puis libèrent les grains de pollen. |
 | Pistil, formé d’un ou de plusieurs carpelles | Le stigmate recueille le pollen. Le style est traversé par le tube pollinique et l’ovaire contient les ovules. |
 
-La **méiose** se déroule dans les anthères et dans les ovules. Dans une anthère, elle produit, à partir d’une cellule diploïde, des spores haploïdes. Ces spores se développent par mitose en grains de pollen. Dans le cas courant, une des spores issues de la méiose dans un ovule se développe par mitoses en sac embryonnaire, qui contient l’oosphère. Les gamètes mâles se forment par division d’une cellule du grain de pollen. Ils portent les combinaisons d’allèles constituées pendant la méiose.
+La **méiose** se déroule dans les anthères et dans les ovules. Elle produit des cellules haploïdes à partir de cellules diploïdes. Les gamètes qui se forment ensuite héritent des combinaisons d’allèles constituées pendant la méiose. Les grains de pollen transportent les gamètes mâles. Le gamète femelle, appelé oosphère, se trouve dans l’ovule.
 
 En première division, les paires de chromosomes homologues s’orientent indépendamment les unes des autres puis leurs homologues se séparent. C’est le **brassage interchromosomique**. Prenons un parent hétérozygote $A/a$ et $B/b$ pour deux gènes portés par des paires différentes. Au cours de plusieurs méioses, les combinaisons $AB$ et $Ab$ peuvent être produites. Les combinaisons $aB$ et $ab$ sont également possibles.
 
@@ -83,9 +85,9 @@ En prophase I, des chromatides non sœurs de deux chromosomes homologues peuvent
 
 La **pollinisation** correspond au transfert du pollen de l’anthère à un stigmate. Elle peut être assurée par le vent ou, selon la fleur, par des animaux. Chez la primevère, les deux formes de fleur présentent une position réciproque des organes. Les stigmates hauts d’une forme se trouvent à la hauteur des anthères de l’autre forme, et il en va de même pour les organes placés plus bas. Un insecte peut donc recueillir le pollen sur une partie de son corps puis le déposer à la hauteur correspondante en visitant une fleur de l’autre forme. Ce transfert croisé permet de réunir des gamètes produits par des pieds différents. La séparation des périodes de maturité des étamines et des stigmates ou l’incapacité du pollen d’un individu à féconder ses propres ovules favorisent aussi la fécondation croisée chez certaines espèces.
 
-Après dépôt sur un stigmate compatible, le pollen germe. Le tube pollinique progresse jusqu’à un ovule et y conduit les deux gamètes mâles. Le premier s’unit à l’oosphère et forme la **cellule-œuf diploïde** qui se développe en embryon. Le second fusionne avec la cellule centrale du sac embryonnaire et contribue à former l’albumen, tissu nourricier. L’ovule devient une graine et l’ovaire participe à la formation du fruit. Le génotype de chaque embryon dépend de la combinaison des deux gamètes qui se sont rencontrés. Plusieurs ovules fécondés dans un même ovaire peuvent ainsi donner des graines dont les embryons ont des génotypes différents.
+Après dépôt sur un stigmate compatible, le pollen germe. Le tube pollinique progresse jusqu’à un ovule, où l’un des gamètes mâles qu’il transporte fusionne avec l’oosphère. La **cellule-œuf diploïde** ainsi formée se développe en embryon. L’ovule devient une graine et l’ovaire participe à la formation du fruit. Le génotype de chaque embryon dépend de la combinaison des deux gamètes qui se sont rencontrés. Plusieurs ovules fécondés dans un même ovaire peuvent ainsi donner des graines dont les embryons ont des génotypes différents.
 
-Les croisements contrôlés de Mendel sur le pois permettent de tester cette explication. Pour que la fleur d’une lignée reçoive un pollen choisi, on retire ses étamines avant la libération du pollen, puis on dépose sur le stigmate le pollen de l’autre lignée. Le croisement d’une lignée pure à graines lisses avec une lignée pure à graines ridées donne une première génération à graines lisses. Si $L$ est l’allèle dominant donnant le caractère lisse et $l$ l’allèle récessif donnant le caractère ridé, ces hybrides sont $Ll$. Chacun peut produire des gamètes porteurs de $L$ et des gamètes porteurs de $l$ en proportions équivalentes. Lors de l’autofécondation d’un de ces hybrides, on prévoit les combinaisons suivantes.
+Les croisements contrôlés de Mendel sur le pois permettent de tester cette explication. Pour que la fleur d’une lignée reçoive un pollen choisi, on retire ses étamines avant la libération du pollen, puis on dépose sur le stigmate le pollen de l’autre lignée. Le croisement d’une lignée pure à graines lisses avec une lignée pure à graines ridées donne une première génération à graines lisses. Si $L$ est l’allèle dominant donnant le caractère lisse et $l$ l’allèle récessif donnant le caractère ridé, ces hybrides sont $Ll$. Chacun peut produire des gamètes porteurs de $L$ et des gamètes porteurs de $l$ en proportions équivalentes. Si les gamètes s’unissent au hasard lors de l’autofécondation d’un de ces hybrides, les quatre cases du tableau sont équiprobables.
 
 | Gamète femelle / gamète mâle | $L$ | $l$ |
 | --- | --- | --- |
@@ -100,14 +102,14 @@ Le modèle prévoit trois quarts de graines lisses et un quart de graines ridée
 > Si vous faites un schéma, légendez l’anthère, le stigmate, le style, l’ovaire et l’ovule. Distinguez par deux tracés le transport du grain de pollen jusqu’au stigmate et la croissance du tube du stigmate jusqu’à l’ovule. Vous pouvez ensuite utiliser un tableau de croisement pour expliquer la diversité des graines qui en résultent.
 
 > [!PIEGE]
-> Situez chaque étape dans le cycle des Angiospermes. La méiose fournit les spores haploïdes. Le pollen et le sac embryonnaire se développent ensuite et contiennent les cellules de la fécondation. Le brassage décrit la formation de combinaisons d’allèles déjà présents chez les parents.
+> Distinguez le grain de pollen des gamètes mâles qu’il transporte et l’ovule du gamète femelle qu’il contient. Le brassage décrit la formation de combinaisons d’allèles déjà présents chez les parents.
 
 ## Exercice 2 — Régulation de la glycémie lors d’un jeûne
 
 ### Q3
 
 > [!INDICATION]
-> Estimez combien de temps durerait le stock présenté dans le document 3 au rythme d’utilisation indiqué. Comparez cette durée à celle des jeûnes étudiés.
+> Estimez combien de temps durerait le stock présenté dans le document 3 au rythme d’utilisation indiqué. Comparez cette durée à celle du jeûne étudié chez l’homme dans le document 1.
 
 > [!INDICATION]
 > Repérez la grandeur mesurée et le témoin pertinent dans les documents 1 et 2. Dans le document 4, comparez d’abord l’état nourri à l’état à jeun pour chaque génotype, puis les deux génotypes pour une même durée de jeûne.
@@ -129,7 +131,7 @@ Chez un homme de 70 kg, le document donne environ 100 g de glycogène et une uti
 
 $$t = \frac{100\,\mathrm{g}}{5\,\mathrm{g\cdot h^{-1}}}$$
 
-Le quotient donne **environ 20 h**. Les expériences de jeûne durent de deux à cinq jours, bien au-delà de cet ordre de grandeur. La glycogénolyse et la néoglucogenèse peuvent coexister dès les premières heures. À mesure que le stock baisse, la part du glucose fournie par **néoglucogenèse** augmente.
+Le quotient donne **environ 20 h**. Chez l’homme, les cinq jours de jeûne du document 1 représentent 120 h, soit six fois cette durée. La glycogénolyse et la néoglucogenèse peuvent coexister dès les premières heures. À mesure que le stock baisse, la part du glucose fournie par **néoglucogenèse** augmente.
 
 Le document 3 montre le trajet du carbone de certains acides aminés jusqu’au glucose. Ils peuvent être convertis en pyruvate ou en oxaloacétate. La pyruvate carboxylase permet de former de l’oxaloacétate à partir du pyruvate. La **PEPCK**, ou phosphoénolpyruvate carboxykinase, catalyse ensuite le passage de l’oxaloacétate au phosphoénolpyruvate avec libération de CO₂. Les étapes suivantes conduisent au glucose-6-phosphate. La glucose-6-phosphatase hépatique permet d’obtenir du glucose libre, que le foie peut libérer dans le sang. La PEPCK est ainsi une enzyme de la voie qui assure la production de glucose à partir de ces précurseurs, en complément du glucose tiré du glycogène.
 
@@ -153,7 +155,7 @@ On peut donc proposer le mécanisme suivant pour le foie. Un glucocorticoïde p�
 **Lors d’un jeûne de plusieurs jours, la néoglucogenèse hépatique fournit une part croissante du glucose libéré dans le sang. L’augmentation du cortisol et l’action nucléaire de son récepteur peuvent soutenir ce mécanisme en favorisant l’expression de la PEPCK. La production hépatique compense ainsi en partie la consommation de glucose par les tissus et contribue au maintien de la glycémie autour de sa valeur de consigne.**
 
 > [!METHODE]
-> Pour exploiter un document, commencez par une comparaison explicite entre deux conditions, avec l’unité si une valeur est lue. Tirez ensuite une conclusion portant sur la variable testée. Le PBS contrôle l’injection, S26 contrôle la mesure d’ARNm et les souris mutantes testent le rôle du récepteur. Chacun de ces témoins répond à une question différente.
+> Pour exploiter un document, commencez par une comparaison explicite entre deux conditions, avec l’unité si une valeur est lue. Tirez ensuite une conclusion portant sur la variable testée. Le PBS sert de témoin pour l’injection et S26 de contrôle technique pour la mesure des ARNm. Pour tester le rôle du récepteur, comparez les souris mutantes aux souris sauvages de même état nutritionnel, qui servent de témoins.
 
 > [!PIEGE]
 > Faites correspondre chaque affirmation à la grandeur observée. Le document 1 dose le cortisol. Le Northern blot renseigne sur l’ARNm et la GFP sur la localisation du récepteur. La quantité de protéine, l’activité enzymatique et le débit de production du glucose sont des grandeurs distinctes. Leur évolution est proposée à partir de la fonction de la PEPCK et du rapprochement des documents.
