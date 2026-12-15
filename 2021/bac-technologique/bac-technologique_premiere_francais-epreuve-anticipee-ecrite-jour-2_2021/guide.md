@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, son coefficient est de 5 et l’usage de la calculatrice et du dictionnaire est interdit. Le candidat choisit le commentaire de texte (20 points) ou le sujet de contraction (10 points) et d’essai (10 points) qui correspond à l’œuvre et au parcours étudiés pendant l’année. Dans ce second cas, les deux exercices sont à rédiger. Les plans proposés ici sont des plans possibles.
@@ -66,7 +68,7 @@ Le plan passe de l’aveu de Blanche au jeu visible pour le public. L’or et le
 
 ##### Solution
 
-- **I.1 — Une confidence qui se libère.** Le regret d’avoir tu la poursuite du jeune homme et les exclamations initiales marquent l’attachement de Blanche à son père. Le tutoiement de dame Bérarde (« Tu sais ») installe une proximité. La question de la domestique sur la haine provoque la réaction heurtée « Moi le haïr ! oh ! non ! ». L’aveu naît de cette protestation et de l’élan qu’elle donne à la parole.
+- **I.1 — Une confidence qui se libère.** Le regret d’avoir tu la poursuite du jeune homme et les exclamations initiales marquent l’attachement de Blanche à son père. En tutoyant dame Bérarde (« Tu sais »), Blanche marque sa familiarité avec la domestique, qui la vouvoie. La question de la domestique sur la haine provoque la réaction heurtée « Moi le haïr ! oh ! non ! ». L’aveu naît de cette protestation et de l’élan qu’elle donne à la parole.
 - **I.2 — Le portrait imaginé à partir d’un regard.** La formule « son regard à mon regard parla » attribue une parole aux yeux. Puis « Le reste n’est plus rien » et « Je suis à lui ! » expriment une adhésion entière. Les adjectifs en série et les reprises de « comme » opposent et associent douceur, bravoure, noblesse et fierté. « je m’en fais une idée » et « Il me semble » laissent percevoir la projection. Le songe d’un cavalier à cheval prolonge ces qualités supposées par une image.
 - **I.3 — La sincérité d’un idéal mis à l’épreuve.** « Il me plaît ! », après le soupir marqué par la didascalie, dit directement l’émotion que le reste de la scène développe. Plus tard, le souhait d’aimer « un pauvre écolier qui vient de sa province » lie la valeur du sentiment à une vie simple. La fortune du cavalier suscite une réserve chez Blanche. Le spectateur sait quelle ironie prend cette réserve puisque le cavalier est le roi et que, dans le même temps, son argent encourage la confidence.
 
@@ -84,7 +86,7 @@ Le plan passe de l’aveu de Blanche au jeu visible pour le public. L’or et le
 
 - **II.1 — Deux échanges sur le même plateau.** La première poignée d’or fixe la règle du jeu. La répétition des mains tendues et remplies rend visible l’intérêt de dame Bérarde. Répliques très courtes et vers partagés font alterner rapidement aveu et surenchère. Le geste revient avec des mots différents. « Je t’aime d’en parler aussi bien. » Blanche prend cette mécanique d’éloge pour de la connivence.
 - **II.2 — Un roi pris dans le jeu qu’il entretient.** L’aparté « De l’huile sur le feu ! » suggère que le roi encourage la passion en faisant parler la confidente. La fragmentation du portrait (« Ses yeux ! — son front ! — son nez ! — ») lui fait mesurer le coût du procédé. Son exclamation sur les compliments payés « en détail » réunit le sens ordinaire de l’expression et celui qu’elle prend dans un marché. Hugo donne ainsi un effet comique à la plainte très matérielle d’un souverain qui se dit « dévalisé ».
-- **II.3 — La fin du paiement et la fin de la complaisance.** Le souhait de Blanche de préférer un écolier déclenche le « Drôle de goût ! » de dame Bérarde, que la didascalie réserve à l’aparté. L’ultime tentative de prendre de l’argent échoue. Le parallélisme de « Plus un sou, plus un mot. » clôt la scène par une formule qui résume ce qu’elle a fait. Le public a ri du marchandage et voit aussi qu’une protectrice a livré l’intimité de Blanche à l’intérêt du cavalier.
+- **II.3 — La complaisance de dame Bérarde a un prix.** La préférence de Blanche pour un écolier déclenche le « Drôle de goût ! » de dame Bérarde, que la didascalie réserve à l’aparté. La domestique tend encore la main, mais le roi ne donne rien. Le parallélisme de « Plus un sou, plus un mot. » clôt l’extrait par une formule qui résume ce qu’elle a fait. Le public a ri du marchandage et voit aussi qu’une protectrice a livré l’intimité de Blanche à l’intérêt du cavalier.
 
 ### Références et exemples
 
@@ -160,7 +162,7 @@ Le texte suit les effets du changement d’échelle, des pionniers aux voyageurs
 #### Partie I — De l’exploration aux circuits standardisés
 
 > [!INDICATION]
-> Retrouvez les trois noms qui suivent la reprise de « standardisation ». Pour chacun, essayez de résumer l’enjeu par un verbe.
+> Repérez les trois aspects du tourisme que l’auteur distingue en répétant « standardisation ». Pour chacun, essayez de résumer l’enjeu par un verbe.
 
 ##### Solution
 
@@ -197,9 +199,9 @@ Le texte suit les effets du changement d’échelle, des pionniers aux voyageurs
 
 ##### Solution
 
-Les premiers explorateurs ont souvent ouvert sans le prévoir des voies inédites pour la vie et la pensée. Peu à peu, le tourisme a changé ces chemins en circuits ordinaires. Malgré les efforts de diversification, les territoires sont aménagés et sécurisés sur le même modèle. Les sociétés locales abandonnent progressivement // (50) leurs activités polyvalentes pour des emplois spécialisés, parfois saisonniers, et deviennent dépendantes du tourisme. Les visiteurs réclament partout des équipements, divers niveaux de confort et des services professionnels.
+Les premiers explorateurs ont parfois ouvert des voies inédites pour la vie et la pensée. Sans toujours le prévoir, ils ont ainsi tracé les futurs circuits du tourisme de masse. Malgré les efforts de diversification, les territoires sont aménagés et sécurisés sur le même modèle. Les sociétés locales abandonnent progressivement // (50) leurs activités polyvalentes pour des emplois spécialisés, parfois saisonniers, et deviennent dépendantes du tourisme. Les visiteurs réclament partout des équipements, divers niveaux de confort et des services professionnels.
 
-Pour fuir cette uniformité, nous cherchons des lieux prétendument intacts, en oubliant que ces paysages font partie du monde de ceux qui // (100) y vivent. Notre nombre les altère, perturbe la faune et la flore et bouscule les cultures locales. Plus nous cherchons à échapper à notre monde, plus nous reproduisons ses marques. La publicité entretient cette impasse en promettant sans cesse des terres inédites et des peuples encore authentiques.
+Pour fuir cette uniformité, nous cherchons des lieux prétendument intacts. Nous oublions que la vie et la culture des habitants dépendent de // (100) ces milieux. Notre nombre les altère, perturbe la faune et la flore et bouscule les cultures locales. Plus nous cherchons à échapper à notre monde, plus nous reproduisons ses marques. La publicité entretient cette impasse en promettant sans cesse des terres inédites et des peuples encore authentiques.
 
 Même le voyageur // (150) indépendant peine désormais à éviter les itinéraires balisés et les services prévus pour lui. Derrière les promesses de progrès et de lutte contre la pauvreté, cette organisation affaiblit les identités locales. Le tourisme répand ainsi le modèle occidental en soumettant les sociétés au marché au nom de la croissance.
 
@@ -338,7 +340,7 @@ Dans cet extrait adapté de *Contre-Jour*, n° 13 (automne 2007), le **zoomorphi
 | --- | --- | ---: |
 | Du début à « l’animal humanisé » (l. 1 à 8) | Distinguer les deux procédés et expliquer leur réception différente | 42 |
 | De « Quand l’homme est complètement animalisé » à « il s’animalise » (l. 9 à 29) | Présenter les usages et la valeur généralement dépréciative du zoomorphisme | 66 |
-| D’« L’anthropomorphisme est plus inoffensif » à la fin (l. 30 à 56) | Montrer les pouvoirs de l’animal humanisé et la limite de ces fictions | 84 |
+| De « L’anthropomorphisme est plus inoffensif » à la fin (l. 30 à 56) | Montrer les pouvoirs de l’animal humanisé et la limite de ces fictions | 84 |
 
 #### Partie I — Deux procédés inégalement acceptés
 
@@ -379,9 +381,9 @@ Dans cet extrait adapté de *Contre-Jour*, n° 13 (automne 2007), le **zoomorphi
 
 La fiction prête à l’être humain des traits animaux ou donne à l’animal des conduites humaines. Cette seconde opération est familière depuis l’Antiquité. La première dérange en Occident, où religion et philosophie nous ont appris à refuser notre animalité.
 
-Dans les mythes, les dieux punissent souvent les // (50) humains en les métamorphosant. Ce détour révèle leurs penchants sans éclairer davantage la nature animale. Dans certains contes, le héros retrouve sa forme humaine après avoir gagné l’amour malgré son apparence. Même quand les poètes se reconnaissent dans des bêtes, le rapprochement demeure ambigu. Suivre ses seules passions reste // (100) le signe le plus sûr de cette déchéance.
+Dans les mythes, les dieux punissent souvent les // (50) humains en les métamorphosant. Ce détour révèle leurs penchants sans éclairer davantage la nature animale. Dans certains contes, le héros retrouve sa forme humaine après avoir gagné l’amour malgré son apparence. Devenir animal marque généralement une déchéance. Même quand les poètes se reconnaissent dans des bêtes, le rapprochement demeure // (100) ambigu. Se soumettre entièrement aux passions nous animalise.
 
-Les bêtes qui parlent, en revanche, rendent les idées morales plus concrètes. Le récit médiéval comme la fable de La Fontaine visent d’abord les adultes et font rire en critiquant la société. Leur qualité de bêtes permet aux personnages de dépasser // (150) les limites que respecteraient des humains. Le décalage allège la satire. Les artistes disposent librement des animaux pour jouer, instruire ou créer de la beauté. Cette liberté semble toutefois avoir laissé intacte notre manière de concevoir les rapports entre humains et animaux.
+Les bêtes qui parlent, en revanche, rendent les idées morales plus concrètes. Les récits animaliers médiévaux et les fables du XVIIe siècle, initialement destinés aux adultes, font rire tout en critiquant la société. Leur qualité de bêtes permet aux personnages de dépasser // (150) les limites que respecteraient des humains. Le décalage allège la satire. Les artistes disposent librement des animaux pour jouer, instruire ou créer de la beauté. Cette liberté semble toutefois avoir laissé intacte notre manière de concevoir les rapports entre humains et animaux.
 
 *(192 mots)*
 
@@ -454,10 +456,10 @@ Les fables permettent d’examiner d’abord ce que la fiction animale dévoile 
 
 | Référence | Usage dans le plan |
 | --- | --- |
-| La Fontaine, *Fables*, livres VII à IX (second recueil, 1678–1679) | L’injustice de cour dans « Les Animaux malades de la peste » (VII), la corruption dans « Le Chien qui porte à son cou le dîner de son maître » (VIII), les dangers éprouvés par « Les Deux Pigeons » (IX). |
+| La Fontaine, *Fables*, livres VII à IX (second recueil, 1678–1679) | L’injustice de cour dans « Les Animaux malades de la peste » (VII), la corruption dans « Le Chien qui porte à son cou le dîner de son maître » (VIII), les dangers que court le pigeon voyageur dans « Les Deux Pigeons » (IX). |
 | Janick Auberger, article dans *Contre-Jour* (2007) | La légèreté de la fiction animale et ses effets limités sur la représentation de notre relation aux bêtes (I.2 et II.2). |
 | Buffon, *Histoire naturelle, générale et particulière* (à partir de 1749) | Les ouvrages des castors comme exemple d’une description qui cherche à comprendre un mode de vie (II.1). |
-| Montaigne, *Essais*, II, 12, « Apologie de Raymond Sebond » (1580) | L’épisode de la chatte déplace le point de vue au sein d’une interaction familière (III.2). |
+| Montaigne, *Essais*, II, 12, « Apologie de Raymond Sebond » (édition de 1595) | L’épisode de la chatte déplace le point de vue au sein d’une interaction familière (III.2). |
 
 ### Introduction et conclusion rédigées
 
@@ -554,7 +556,7 @@ Dans cet extrait adapté des *Grands dossiers des Sciences humaines*, n° 56 (se
 
 ##### Solution
 
-Réunir les philosophes du dix-huitième siècle sous le nom de Lumières, c’est se réclamer de fondateurs. La Révolution a réuni au Panthéon Voltaire et Rousseau malgré leurs différends. Les crises présentes, du retour du religieux aux inquiétudes écologiques, nous conduisent à invoquer cet héritage, dont le sens reste disputé. // (50)
+Réunir les philosophes du XVIIIe siècle sous le nom de Lumières, c’est se réclamer de fondateurs. La Révolution a réuni au Panthéon Voltaire et Rousseau malgré leurs différends. Les crises présentes, du retour du religieux aux inquiétudes écologiques, nous conduisent à invoquer cet héritage, dont le sens reste disputé. // (50)
 
 On le réduit souvent à une doctrine de la raison, du progrès, des libertés et du rejet de la religion. Ses adversaires lui opposent les usages oppressifs de la raison, l’impérialisme nourri par le commerce et les dégâts écologiques de l’industrialisation. Nous devons dépasser ce choix entre adhésion // (100) et rejet.
 
@@ -600,7 +602,7 @@ On part de problèmes reconnaissables aujourd’hui et on regarde comment ils ch
 
 ##### Solution
 
-- **I.1 — Exiger des raisons d’un pouvoir.** Le héros de Voltaire attend que ses services soient reconnus. Défendre les protestants de Saumur le rend suspect, et la prison interrompt sa démarche sans qu’il ait été entendu. On retrouve dans l’épisode la question des justifications qu’une autorité doit donner lorsqu’elle prive quelqu’un de sa liberté.
+- **I.1 — Exiger des raisons d’un pouvoir.** Le héros de Voltaire attend que ses services soient reconnus. Il expose ses demandes à un commis. Son soutien aux protestants de Saumur lui vaut une dénonciation. Il est emprisonné sans avoir pu répondre aux accusations portées contre lui. On retrouve dans l’épisode la question des justifications qu’une autorité doit donner lorsqu’elle prive quelqu’un de sa liberté.
 - **I.2 — Examiner l’accusation.** Dans le *Traité sur la tolérance*, Voltaire conteste que l’on déduise la culpabilité de Calas de son appartenance au protestantisme. L’affaire éclaire la question, toujours actuelle, de savoir comment un jugement se forme quand une accusation rencontre une idée reçue.
 
 *Transition.* Reconnaître ces préoccupations communes conduit à comparer les conditions dans lesquelles on cherche à leur répondre.
@@ -663,5 +665,5 @@ Reconstruisez le changement de point de vue de Lilti dans la contraction. Dans l
 ## Bilan
 
 - **Commentaire.** Passez d’une observation vérifiable à son effet sur le lecteur ou le spectateur. Au théâtre, cherchez les rapports entre gestes, paroles et destinataires.
-- **Contraction.** Formulez en une phrase la fonction de chaque mouvement, puis établissez votre décompte sur le texte révisé. Dans les modèles, l’apostrophe sépare les mots, le trait d’union les relie, et les repères restent hors du total.
+- **Contraction.** Formulez en une phrase la fonction de chaque mouvement, puis établissez votre décompte sur le texte révisé. Comptez un mot par unité typographique ayant un sens propre. Ainsi, « l’animal » compte pour deux mots et « c’est-à-dire » pour quatre. « Aujourd’hui » et un nom propre comme « La Fontaine » comptent chacun pour un seul mot. Les repères restent hors du total.
 - **Essai.** Relisez le mot qui détermine la portée de la question. L’« occasion » appelle des conditions, « forcément » met une nécessité à l’épreuve et « mêmes » impose une comparaison. Faites dire à chaque épisode cité ce qu’il apporte à votre réponse.
