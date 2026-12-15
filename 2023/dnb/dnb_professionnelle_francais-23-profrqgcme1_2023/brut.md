@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Dans cet extrait de *W ou le souvenir d’enfance* (1975), Georges Perec retrace le parcours de sa mère à partir de souvenirs et de faits familiaux parfois incertains. Le tableau *Locomotive* (1944) d’Edward Hopper accompagne l’extrait. L’épreuve dure 1 h 10 et vaut 50 points, dont 32 pour la compréhension et l’interprétation et 18 pour la grammaire et les compétences linguistiques.
@@ -38,7 +40,7 @@ Le pronom « je » désigne **le narrateur adulte**. Il revient sur la jeunesse 
 
 **a)** L’événement marquant est **le départ pour Paris**, plus précisément le jour où la mère apprend qu’elle va y partir.
 
-**b)** La vie qu’elle quitte est marquée par « la pauvreté, la peur, l’ignorance » et par la menace des « massacres » et des « ghettos ». Elle imagine à Paris une vie plus sûre et plus aisée, associée « à la tranquillité, au bonheur ». L’espoir qu’il n’y ait « plus de massacres » et qu’il y ait « de l’argent pour tout le monde » oppose la sécurité et l’aisance attendues aux dangers et au manque d’argent de sa vie passée.
+**b)** La vie qu’elle quitte est marquée par la pauvreté et par la menace des « massacres » et des « ghettos ». Elle imagine à Paris une vie plus sûre et plus aisée, associée « à la tranquillité, au bonheur ». L’espoir qu’il n’y ait « plus de massacres » et qu’il y ait « de l’argent pour tout le monde » oppose la sécurité et l’aisance attendues aux dangers et au manque d’argent de sa vie passée.
 
 ### Q5
 
@@ -78,7 +80,7 @@ Ce passage renvoie à **la Seconde Guerre mondiale et à l’Occupation**. Le p�
 
 #### Solution
 
-« Transpercée » est le participe passé du verbe « transpercer », employé comme un adjectif. Il qualifie **« la main »**, un nom **féminin singulier**. Le « e » ajouté à « transpercé » marque le féminin singulier.
+« Transpercée » est le participe passé du verbe « transpercer », employé comme un adjectif. Il s’accorde avec le nom **« main »**, au **féminin singulier**. Le « e » ajouté à « transpercé » marque le féminin.
 
 ### Q10
 
