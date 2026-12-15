@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Interpoler fixe les valeurs d’un polynôme en des points prescrits. Que peut-on alors garantir **entre** ces points, ou entre le dernier point et le bord du segment ? C’est la question qui relie les trois parties de cette épreuve de quatre heures, calculatrice autorisée.
@@ -258,20 +260,22 @@ Le quotient du terme majorant au rang $n+1$ par celui au rang $n$ tend vers zér
 > Chercher une approximation polynomiale de l’exponentielle qui ne provienne pas d’une interpolation en des points distincts.
 
 > [!INDICATION]
-> Choisir une formule de reste qui permette à la fois d’exclure son annulation hors de zéro et de le majorer sur le segment.
+> S’inspirer de Q17 pour fabriquer un zéro en $x$ tout en conservant les dérivées nulles en zéro. Appliquer ensuite Rolle successivement.
 
 #### Solution
 
 Utilisons les polynômes de Taylor en zéro, de même degré maximal que les interpolateurs précédents :
 $$Q_n(X)=\sum_{k=0}^{n-1}\frac{X^k}{k!}.$$
-Pour $x\ne 0$, le reste de Taylor-Lagrange fait intervenir un point $\xi$ entre $0$ et $x$ :
+Fixons $x\ne 0$ et posons $K=(e^x-Q_n(x))/x^n$. La fonction auxiliaire $r(t)=e^t-Q_n(t)-Kt^n$ s’annule en $x$. Ses dérivées d’ordre $j$ pour $0\le j<n$ s’annulent aussi en zéro, puisque $Q_n^{(j)}(0)=1$ et que le terme $Kt^n$ n’y contribue pas à ces ordres.
+
+Entre $0$ et $x$, Rolle donne un zéro de $r'$. On répète l’argument entre zéro et le zéro nouvellement trouvé, en utilisant à chaque étape l’annulation de la dérivée correspondante en zéro. Après $n$ applications, on obtient $r^{(n)}(\xi)=0$ pour un $\xi$ entre $0$ et $x$. En remplaçant $r^{(n)}(\xi)$ par $e^\xi-n!K$, on trouve
 $$e^x-Q_n(x)=\frac{e^\xi x^n}{n!}.$$
 Le facteur $e^\xi$ est strictement positif et $x^n$ ne s’annule pas. Hors de zéro, $Q_n$ ne prend donc jamais la valeur de l’exponentielle au même point. En zéro, les deux valeurs sont $1$. Enfin, avec $A=\max(|a|,|b|)$, on a $|\xi|\le A$ pour tout $x\in I$, même si $0\notin I$. Par suite,
 $$\|e^{(\cdot)}-Q_n\|_\infty\le e^A\frac{A^n}{n!}\longrightarrow 0.$$
 **Ces polynômes donnent la suite cherchée.**
 
 > [!PIEGE]
-> Pour $x<0$, les termes de la série de l’exponentielle ne sont pas tous positifs. C’est la forme de Taylor-Lagrange du reste qui garantit directement sa non-nullité des deux côtés de zéro.
+> Pour $x<0$, les termes de la série de l’exponentielle ne sont pas tous positifs. La formule obtenue par Rolle donne directement le signe du reste, qui est celui de $x^n$.
 
 ### II.B.2 — Convergence uniforme vers une fonction rationnelle
 
@@ -383,7 +387,7 @@ $$\boxed{\|W_n^*\|_\infty=2(a/2)^n}.$$
 
 ### Q28
 > [!INDICATION]
-> Reprendre Q22 au stade où la géométrie des nœuds n’a pas encore été remplacée par la seule longueur du segment.
+> Reprendre la borne de Q22 sur les dérivées et utiliser la première estimation de Q18 pour conserver le facteur nodal.
 
 #### Solution
 
@@ -474,7 +478,7 @@ Cette limite étant strictement positive, il existe $\gamma>0$ tel que $|J_\alph
 
 Écrivons $u_k=a_{k,n}$ et $h_k=h_\alpha(u_k)$. L’intervalle entre $u_k$ et $u_{k+1}$ a pour longueur $1/n$. La décroissance place $h_\alpha(t)$ entre $h_{k+1}$ et $h_k$ sur cet intervalle, quel que soit leur signe. Par intégration,
 $$\frac{h_{k+1}}{n}\le\int_{u_k}^{u_{k+1}}h_\alpha(t)\,dt\le\frac{h_k}{n}.$$
-En sommant pour $0\le k\le n-2$, on encadre l’intégrale $I_n$ entre le premier et le dernier milieu. La somme des valeurs de droite omet $h_0$, celle des valeurs de gauche omet $h_{n-1}$. Ainsi
+Notons $I_n$ l’intégrale de $h_\alpha$ sur $[u_0,u_{n-1}]$. Pour l’encadrer, sommons les inégalités pour $0\le k\le n-2$. La somme des valeurs de droite omet $h_0$, celle des valeurs de gauche omet $h_{n-1}$. Ainsi
 $$S_n(h_\alpha)-\frac{h_0}{n}\le I_n\le S_n(h_\alpha)-\frac{h_{n-1}}{n}.$$
 En isolant la somme de Riemann, on trouve bien
 $$\boxed{I_n+\frac{h_{n-1}}{n}\le S_n(h_\alpha)\le I_n+\frac{h_0}{n}},$$
@@ -502,7 +506,7 @@ $$\boxed{\lim_{n\to\infty} S_n(h_\alpha)=J_\alpha}.$$
 
 #### Solution
 
-Tous les nœuds sont strictement entre $0$ et $1$ : les facteurs du produit $D_n$ de la question sont donc positifs. Son logarithme vérifie
+Notons $D_n$ le produit de la question. Tous les nœuds sont strictement entre $0$ et $1$, donc ses facteurs sont positifs. Son logarithme vérifie
 $$\ln D_n=\sum_{k=0}^{n-1}h_\alpha(a_{k,n}).$$
 Ainsi $\ln D_n/n=S_n(h_\alpha)$. Pour $0<\alpha<\gamma$, la moyenne tend vers $J_\alpha>0$. À partir d’un certain rang, elle dépasse $J_\alpha/2$, si bien que $D_n\ge\exp(nJ_\alpha/2)$. **Le produit, égal à sa valeur absolue, tend vers $+\infty$.**
 
