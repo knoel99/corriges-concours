@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le fil conducteur est l’énergie, mais les trois parties sont indépendantes. Chacune demande de choisir **ce que l’on compte** : des atomes ou des molécules pour l’hydrogène, des électrons pour la pile, des quantités d’oxydant introduit et restant pour le dosage.
@@ -84,7 +86,7 @@ n_0(\mathrm{BH_4^-})&=CV\\
 &=1{,}0\,\mathrm{mol}.
 \end{aligned}$$
 
-Le coefficient de $\mathrm{H_2}$ est quatre pour un ion hydrure $\mathrm{BH_4^-}$ consommé. L’hydrolyse complète donne donc $4{,}0\,\mathrm{mol}$ de gaz. Aux température et pression demandées :
+Le coefficient de $\mathrm{H_2}$ est quatre pour un ion tétrahydruroborate $\mathrm{BH_4^-}$ consommé. L’hydrolyse complète donne donc $4{,}0\,\mathrm{mol}$ de gaz. Aux température et pression demandées :
 
 $$\begin{aligned}
 V(\mathrm{H_2})&=4CVV_m\\
@@ -227,13 +229,13 @@ Le zinc métallique passe du nombre d’oxydation $0$ à $+2$ dans $\mathrm{ZnO}
 
 $$\mathrm{Zn}+2\,\mathrm{OH^-}\longrightarrow\mathrm{ZnO}+\mathrm{H_2O}+2\,\mathrm{e^-}.$$
 
-L’oxydation définit **l’anode**. Pendant la décharge, cette électrode envoie des électrons dans le circuit extérieur : **le collecteur au contact du zinc H constitue la borne négative**.
+L’oxydation définit **l’anode**. Pendant la décharge, cette électrode envoie des électrons dans le circuit extérieur. Le revêtement $A_1$, au contact de la poudre de zinc dans la zone H, constitue la **borne négative**.
 
 Le dioxygène capte les électrons à l’électrode à air :
 
 $$\mathrm{O_2}+2\,\mathrm{H_2O}+4\,\mathrm{e^-}\longrightarrow4\,\mathrm{OH^-}.$$
 
-La réduction définit **la cathode**. **Son collecteur, du côté alimenté en dioxygène par l’orifice C, constitue la borne positive.** L’identification ne nécessite pas de distinguer les deux revêtements métalliques par leur forme : il suffit de savoir avec quelle électrode chacun est en contact.
+La réduction définit **la cathode**. Le revêtement $A_2$, du côté alimenté en dioxygène par l’orifice C, constitue la **borne positive**.
 
 > [!METHODE]
 > « Anode » et « cathode » se déduisent des réactions. Pour en déduire les signes, préciser ensuite qu’il s’agit d’une pile qui débite, et non d’une électrolyse imposée par un générateur.
@@ -456,7 +458,7 @@ Les électrons s’éliminent directement :
 
 $$\boxed{\mathrm{I_2}+2\,\mathrm{S_2O_3^{2-}}\longrightarrow2\,\mathrm{I^-}+\mathrm{S_4O_6^{2-}}}$$
 
-Tant qu’il reste du diiode à doser, sa coloration est perceptible, plus nettement encore avec de l’amidon. On peut ajouter l’amidon lorsque la couleur de l’iode est devenue pâle, puis poursuivre goutte à goutte. **La disparition durable du bleu après agitation repère l’équivalence.** C’est la couleur de l’indicateur qui disparaît ; on n’exige pas que le jus lui-même soit parfaitement incolore.
+La coloration due au diiode s’atténue au cours du titrage. L’amidon rend le repérage plus net. On peut ajouter l’amidon lorsque la couleur de l’iode est devenue pâle, puis poursuivre goutte à goutte. **La disparition durable du bleu après agitation repère l’équivalence.** Le jus peut conserver sa propre coloration.
 
 ### Q20
 > [!INDICATION]
@@ -474,7 +476,7 @@ La dismutation produit une mole d’iodate pour trois moles de diiode : on forme
 $$3\,\mathrm{C_6H_{12}O_6}+\mathrm{IO_3^-}+3\,\mathrm{OH^-}
 \longrightarrow3\,\mathrm{C_6H_{11}O_7^-}+\mathrm{I^-}+3\,\mathrm{H_2O}.$$
 
-Dans les deux écritures, le glucose consomme $n_G/3$ moles d’iodate. La réacidification transforme chaque mole d’iodate restante en trois moles de diiode, grâce aux iodures présents. Ainsi :
+Dans les deux écritures, le glucose consomme $n_G/3$ moles d’iodate. La dismutation a déjà fourni les cinq moles d’iodure nécessaires à la médiamutation pour chaque mole d’iodate formée, et l’oxydation du glucose produit encore de l’iodure. À la réacidification, chaque mole d’iodate restante permet donc de régénérer trois moles de diiode. Ainsi :
 
 $$\begin{aligned}
 n(\mathrm{IO_3^-})_{\text{restant}}&=\frac{n_0-n_G}{3},\\
