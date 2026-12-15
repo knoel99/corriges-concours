@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Il faut choisir trois exercices sur les quatre. Ils sont chacun notés sur 7 points, puis le total est ramené sur 20. La calculatrice en mode examen actif ou sans mémoire est autorisée.
@@ -229,10 +231,15 @@ $$\boxed{f'(x)=\frac{2x-1}{x^2-x-6}}$$
 
 **b.** Pour $x>3$, le numérateur $2x-1$ est strictement positif. Le dénominateur est lui aussi strictement positif d’après Q1. Le signe positif de $f'$ donne **la stricte croissance de $f$** sur $I$. On reporte les deux limites au bord du tableau.
 
-| $x$ | $3$ | | $+\infty$ |
-| :---: | :---: | :---: | :---: |
-| $f'(x)$ | | $+$ | |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|cccc}
+x & 3 & & & +\infty \\
+\hline
+f'(x) & \Vert & & + & \\
+\hline
+f(x) & \Vert & -\infty & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q4
 
@@ -461,15 +468,19 @@ $$\boxed{C=51\,500-850Y}$$
 
 **c.** Quand $Y$ augmente d’une unité, la recette diminue de $850$ euros. Les sept valeurs de $C$ sont distinctes et chacune a la probabilité de la valeur de $Y$ dont elle provient.
 
-| Valeur de $C$ (euros) | Probabilité |
-| ---: | ---: |
-| 51 500 | 0,94775 |
-| 50 650 | 0,03063 |
-| 49 800 | 0,01441 |
-| 48 950 | 0,00539 |
-| 48 100 | 0,00151 |
-| 47 250 | 0,00028 |
-| 46 400 | 0,00003 |
+$$
+\begin{array}{r|c}
+\text{Valeur de }C\text{ (euros)} & \text{Probabilité} \\
+\hline
+51\,500 & 0{,}94775 \\
+50\,650 & 0{,}03063 \\
+49\,800 & 0{,}01441 \\
+48\,950 & 0{,}00539 \\
+48\,100 & 0{,}00151 \\
+47\,250 & 0{,}00028 \\
+46\,400 & 0{,}00003
+\end{array}
+$$
 
 On calcule $E(Y)$ en pondérant chaque nombre de passagers lésés par sa probabilité. Les premiers produits sont $0\times0{,}94775$, $1\times0{,}03063$ et $2\times0{,}01441$. En additionnant les sept produits,
 
@@ -491,7 +502,7 @@ Dans le modèle, **vendre 206 billets augmente le chiffre d’affaires moyen d�
 
 ## Exercice 4
 
-Pour une suite définie par $p_{n+1}=g(p_n)$, le calcul des premiers termes consiste à réutiliser le résultat précédent à chaque étape. La monotonie et un majorant permettent de justifier la convergence. Une fois la convergence établie, la continuité de $g$ permet de passer à la limite dans la relation.
+Pour une suite définie par $p_{n+1}=g(p_n)$, le calcul des premiers termes consiste à réutiliser le résultat précédent à chaque étape. Une suite croissante et majorée converge. Une fois la convergence établie, la continuité de $g$ permet de passer à la limite dans la relation.
 
 ### Q1
 
@@ -618,7 +629,7 @@ Pour $n=1$, la boucle n’a aucune itération et la liste contient $p_0$. Pour $
 
 ## Bilan
 
-- En géométrie de l’espace, entraînez-vous à passer d’un produit scalaire nul à une direction normale, puis à calculer l’intersection d’une droite paramétrée avec un plan.
+- En géométrie de l’espace, un vecteur non nul est normal à un plan si ses produits scalaires avec deux vecteurs non colinéaires du plan sont nuls. Entraînez-vous ensuite à calculer l’intersection d’une droite paramétrée avec un plan.
 - Pour une fonction composée avec un logarithme, étudiez d’abord le signe de l’argument et ses limites. Vérifiez ensuite que les signes de $f'$ et $f''$ rendent compte des variations et de la concavité observées.
 - Dans un arbre, distinguez le poids d’une branche et la probabilité du chemin complet. Pour une loi discrète dont les valeurs sont transformées, retrouvez les valeurs d’arrivée et leurs probabilités avant de calculer une espérance.
 - Pour une suite récurrente, vérifiez que la fonction de récurrence conserve l’ordre et permet de rester sous le majorant choisi. Réutilisez cet encadrement au moment de résoudre l’équation de la limite.
