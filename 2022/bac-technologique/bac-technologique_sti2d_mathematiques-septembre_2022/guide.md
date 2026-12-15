@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de physique-chimie et mathématiques dure 3 heures. La calculatrice est autorisée avec le mode examen actif ou, pour un modèle de type collège, sans mémoire. L’épreuve compte pour 14 points en physique-chimie et 6 points en mathématiques.
@@ -36,7 +38,7 @@ Le magnésium cède des électrons à l’anode, siège de l’oxydation. Les io
          |                                            |
     Mg (-), anode                               Cu (+), cathode
          |                                            |
-   |~~~~~|~~~~~~~~~~ surface du jus d'orange ~~~~~~~~~~|~~~~~|
+   |~~~~~|~~~~~~~~~~ surface du jus d'orange ~~~~~~~~~|~~~~~|
    |     |                                            |     |
    |                     jus d'orange                       |
    +--------------------------------------------------------+
@@ -750,7 +752,7 @@ Le poids est orienté vers les altitudes décroissantes et la composante vertica
 ### Q3.1
 
 > [!INDICATION]
-> Le tableau donne la puissance fournie par le cycliste et un pourcentage ajouté par le moteur. Additionner ces contributions et convertir la puissance totale en énergie.
+> Relever dans le tableau le pourcentage d’assistance du mode standard et l’appliquer à la puissance musculaire indiquée dans la question. Additionner les deux puissances et en déduire l’énergie apportée.
 
 #### Solution
 
@@ -881,7 +883,7 @@ $$
 $$
 
 1. En laboratoire sous hotte, avec les protections de la question précédente, préparer une **fiole jaugée de 100,0 mL** contenant déjà de l’eau distillée.
-2. Prélever **20,0 mL** de solution mère avec la pipette jaugée correspondante et une propipette. Introduire le prélèvement dans l’eau de la fiole.
+2. Prélever **20,0 mL** de solution mère avec la pipette jaugée correspondante et une propipette. Introduire lentement le prélèvement dans l’eau de la fiole en agitant doucement pour limiter l’échauffement local.
 3. Après retour à température ambiante, compléter avec de l’eau distillée. Ajuster le bas du ménisque au trait de jauge, à hauteur des yeux, puis boucher et homogénéiser.
 
 ### Q1.3
@@ -936,7 +938,7 @@ L’ensemble $\mathrm{-COOH}$ forme le **groupe carboxyle**. Il caractérise la 
 > Comparer les quantités de matière d’acide disponibles dans deux verres de volume identique.
 
 > [!INDICATION]
-> Utiliser la donnée du sujet sur la quantité d’acide nécessaire pour une mole de carbonate, puis la masse de référence de l’acide chlorhydrique.
+> Utiliser la donnée du sujet sur la quantité d’acide nécessaire pour une mole de carbonate, puis la masse de tartre dissoute par l’acide chlorhydrique dilué.
 
 #### Solution
 
@@ -967,6 +969,20 @@ m_{\mathrm{vinaigre}}\simeq10{,}8\,\mathrm{g}
 $$
 
 **En prenant les 25 g du sujet comme référence, 120 mL de vinaigre dissolvent environ 11 g de carbonate de calcium.**
+
+**Vérification de la référence.** Si le carbonate de calcium pur réagit entièrement pour former du dioxyde de carbone, le bilan s’écrit
+
+$$
+\mathrm{CaCO_3(s)}+2\,\mathrm{H^+(aq)}\longrightarrow\mathrm{Ca^{2+}(aq)}+\mathrm{CO_2(g)}+\mathrm{H_2O(l)}
+$$
+
+Chaque molécule de l’un ou l’autre acide peut céder un proton. Il faut donc deux moles d’acide par mole de carbonate. Avec $M(\mathrm{CaCO_3})\simeq100\,\mathrm{g\,mol^{-1}}$ (valeur non fournie), les $0{,}244\,\mathrm{mol}$ d’acide chlorhydrique permettent de dissoudre environ $12{,}2\,\mathrm g$ de carbonate pur, ce qui est incompatible avec les 25 g du sujet. Pour le vinaigre, ce même bilan donne
+
+$$
+m(\mathrm{CaCO_3})\simeq\frac{0{,}105\,\mathrm{mol}}{2}\times100\,\mathrm{g\,mol^{-1}}
+$$
+
+On obtient ainsi **5,25 g de carbonate pur** si tout le carbonate dissous est transformé en dioxyde de carbone.
 
 ## Exercice 4 – B · 2. Combiner des produits ménagers
 
@@ -1034,8 +1050,8 @@ L’énergie dégagée est **de l’ordre de $10^3\,\mathrm J$**.
 
 ## Bilan
 
-- **Modèles exponentiels.** Repérer la valeur initiale, le niveau visé et la limite. La valeur initiale s’obtient par substitution, un seuil par inversion avec $\ln$, et la limite par le signe de l’exposant.
+- **Modèles exponentiels.** Repérer la valeur initiale, le niveau visé et la limite. La valeur initiale s’obtient par substitution, un seuil par inversion avec $\ln$, et la limite en étudiant vers quoi tend l’exposant.
 - **Signaux.** S’entraîner à passer de la période à la fréquence en surveillant les millisecondes et les kilohertz. Dans le spectre, lire le fondamental pour identifier la note et la dernière raie pour dimensionner la bande passante.
-- **Équations et complexes.** Revoir les solutions de $y'=ay$, la condition initiale et le passage du module et de l’argument à la forme exponentielle. Vérifier un argument par ses deux signes avant de faire un quotient.
+- **Équations et complexes.** Revoir les solutions de $y'=ay$, la condition initiale et le passage du module et de l’argument à la forme exponentielle. Avant de faire un quotient, vérifier que le cosinus et le sinus de l’argument choisi sont respectivement les parties réelle et imaginaire du nombre divisées par son module.
 - **Bilans d’énergie.** Définir le système et la durée, puis distinguer énergie gagnée et énergie dissipée. Les questions sur le VTT et l’échauffement utilisent des données différentes pour convertir des mesures en joules.
 - **Solutions aqueuses.** Refaire les conversions entre concentration massique et molaire et justifier la verrerie par la conservation de la quantité de soluté. Pour une réaction acido-basique, vérifier séparément les atomes et les charges.

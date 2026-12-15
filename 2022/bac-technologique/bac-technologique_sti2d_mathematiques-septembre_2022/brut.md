@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de physique-chimie et mathématiques dure 3 heures et autorise la calculatrice dans les conditions indiquées sur la couverture. Elle est notée sur 20, dont 14 points en physique-chimie et 6 en mathématiques.
@@ -29,7 +31,7 @@ Les deux électrodes plongent dans le même jus d’orange et sont reliées aux 
          |                                            |
     Mg (-), anode                               Cu (+), cathode
          |                                            |
-   |~~~~~|~~~~~~~~~~ surface du jus d'orange ~~~~~~~~~~|~~~~~|
+   |~~~~~|~~~~~~~~~~ surface du jus d'orange ~~~~~~~~~|~~~~~|
    |     |                                            |     |
    |                     jus d'orange                       |
    +--------------------------------------------------------+
@@ -235,7 +237,7 @@ $$
 2f_m\simeq 10{,}6\,\mathrm{kHz}
 $$
 
-Puisque $B>2f_m$, **le canal 3 peut transmettre intégralement la mélodie dans les conditions du sujet**.
+Le sujet prend la note la plus aiguë pour estimer la fréquence maximale de toute mélodie de l’instrument. Puisque $B>2f_m$, **la bande passante du canal 3 suffit à transmettre sans déformation toute mélodie de cet instrument dans ce modèle**.
 
 ## Exercice 2 · 3. Sonnerie du talkie-walkie
 
@@ -585,7 +587,7 @@ $$
 \boxed{V_{\text{prélevé}}=20{,}0\,\mathrm{mL}}
 $$
 
-Sous hotte, avec les protections indiquées, prélever la solution commerciale avec une **pipette jaugée de 20,0 mL équipée d’une propipette**. Verser le prélèvement dans une **fiole jaugée de 100,0 mL** contenant déjà de l’eau distillée. Laisser revenir à température ambiante, compléter avec de l’eau distillée jusqu’au trait de jauge, boucher et homogénéiser.
+Sous hotte, avec les protections indiquées, prélever la solution commerciale avec une **pipette jaugée de 20,0 mL équipée d’une propipette**. Verser lentement le prélèvement, en agitant doucement, dans une **fiole jaugée de 100,0 mL** contenant déjà de l’eau distillée. Laisser revenir à température ambiante, compléter avec de l’eau distillée jusqu’au trait de jauge, boucher et homogénéiser.
 
 ### Q1.3
 
@@ -632,6 +634,20 @@ m_{\mathrm{vinaigre}}\simeq 10{,}8\,\mathrm{g}
 $$
 
 **Avec la référence de l’énoncé, 120 mL de vinaigre dissolvent environ 11 g de carbonate de calcium.**
+
+Cette référence de 25 g est incompatible avec la transformation complète du carbonate pur en dioxyde de carbone. Chaque mole de carbonate consomme alors deux moles de protons.
+
+$$
+\mathrm{CaCO_3(s)}+2\,\mathrm{H^+(aq)}\longrightarrow\mathrm{Ca^{2+}(aq)}+\mathrm{CO_2(g)}+\mathrm{H_2O(l)}
+$$
+
+Chacun des deux acides cède un proton par molécule. Pour un volume $V=0{,}120\,\mathrm L$ de solution de concentration molaire $C$ en acide, on a donc
+
+$$
+m(\mathrm{CaCO_3})=\frac{CV}{2}\,M(\mathrm{CaCO_3})
+$$
+
+Avec $M(\mathrm{CaCO_3})\simeq100\,\mathrm{g\,mol^{-1}}$ (valeur non fournie), on trouve environ $12{,}2\,\mathrm g$ de carbonate pur pour l’acide chlorhydrique dilué et **5,25 g pour le vinaigre**.
 
 ## Exercice 4 – B · 2. Combiner des produits ménagers
 
