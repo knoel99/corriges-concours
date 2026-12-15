@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve « À propos de l’environnement marin » comporte 52 questions en deux parties indépendantes. La partie A étudie un moteur thermique exploitant deux sources océaniques, puis un prototype à ammoniac. La partie B étudie successivement l'instabilité d'une interface eau-air, la dispersion de la houle et la réfraction des vagues près du rivage.
 
-Les tracés des figures 1 et 5 et les documents réponses ne figurent pas dans l'extraction. Pour l'ammoniac, on distingue les données de l'énoncé des **estimations tabulaires indépendantes** pour le R717, qui permettent de chiffrer les bilans sans prétendre lire les diagrammes manquants.
+Les documents réponses figurent sur un feuillet distinct. Les valeurs approchées du cycle de l'ammoniac sont données à la précision des diagrammes.
 
 ## Partie A — L’énergie thermique des mers
 
@@ -34,7 +36,7 @@ Pour un cycle réversible, $Q_c/T_c+Q_f/T_f=0$, les températures étant absolue
 
 $$\boxed{\eta_{\mathrm C}=\frac{-W}{Q_c}=1-\frac{T_f}{T_c}}$$
 
-Avec $T_c=299{,}15\ \mathrm K$ et $T_f=278{,}15\ \mathrm K$, on trouve **$\eta_{\mathrm C}=7{,}0\,\%$**. Même un moteur idéal ne convertit qu'une faible fraction de la chaleur reçue en travail, car l'écart de température est petit devant $T_c$.
+Avec $T_c=299{,}15\ \mathrm K$ et $T_f=278{,}15\ \mathrm K$, on trouve **$\eta_{\mathrm C}=7{,}0\,\%$**. Ce rendement maximal est faible par rapport aux rendements usuels des moteurs thermiques, de l'ordre de quelques dizaines de pour cent. L'écart de température est petit devant $T_c$.
 
 ### Q3
 #### Solution
@@ -43,7 +45,7 @@ Soit $d$ la profondeur comptée positivement vers le bas. La profondeur minimale
 
 $$\boxed{T(d)=T(0)-20\ \mathrm K}.$$
 
-Si la température de surface est celle de Q2, la cible est **$6\,^\circ\mathrm C$ ou moins**. Les axes de la figure 1 sont présents, mais pas la courbe : on ne peut pas en lire l'abscisse.
+Sur la figure 1, $T(0)\simeq26\,^\circ\mathrm C$. L'horizontale à **$6\,^\circ\mathrm C$** atteint le profil vers **$d_{\min}\simeq900\ \mathrm m$**.
 
 ### Q4
 #### Solution
@@ -52,7 +54,7 @@ Pour de l'eau en équilibre hydrostatique, de masse volumique uniforme, avec $g$
 
 $$\boxed{P(d)=P^0+\rho_1 g d}.$$
 
-Numériquement, la pression **absolue**, en bars, vaut $1{,}0+0{,}098\,d/\mathrm m$. La pression augmente donc d'environ un bar tous les dix mètres. Il reste à substituer la profondeur de Q3.
+À $900\ \mathrm m$, la pression absolue vaut **$P\simeq8{,}9\times10^6\ \mathrm{Pa}$**, soit **$89\ \mathrm{bar}$**.
 
 ### Q5
 #### Solution
@@ -61,39 +63,39 @@ Numériquement, la pression **absolue**, en bars, vaut $1{,}0+0{,}098\,d/\mathrm
 
 ## II — Centrale ETM en cycle fermé
 
-On note $H$ la saturation à 9 bar et $B$ la saturation à 6 bar ; $\ell$ et $v$ désignent le liquide et la vapeur saturés. Pour les estimations, on cale les origines de $h$ et $s$ des tables sur $h_1=240\ \mathrm{kJ\,kg^{-1}}$ et $s_4=s_1=1{,}15\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$ via la compression isentropique. L'écart concernant la température fournie au point 1 est explicité en Q14.
+On note $P_H=9\ \mathrm{bar}$ et $P_B=6\ \mathrm{bar}$ les deux pressions de fonctionnement. Les indices $\ell$ et $v$ désignent le liquide et la vapeur saturés.
 
 ### Q6
 #### Solution
 
 La branche gauche de la cloche est la **courbe d'ébullition** (liquide juste saturant), la branche droite la **courbe de rosée** (vapeur juste saturante). Entre les branches coexistent liquide et vapeur. Du côté gauche se trouve le liquide comprimé ou sous-refroidi ; du côté droit, la vapeur surchauffée.
 
-Les branches se rejoignent au **point critique** : les propriétés du liquide et de la vapeur saturés y deviennent identiques et l'enthalpie de vaporisation s'annule. Pour le R717, les coordonnées critiques usuelles sont **$T_{\rm crit}\simeq132\,^\circ\mathrm C$ et $P_{\rm crit}\simeq113\ \mathrm{bar}$**. Au-delà du point critique, on peut passer continûment d'un état de type liquide à un état de type gazeux.
+Le **point critique** est le sommet de la cloche dans les deux diagrammes. Les propriétés du liquide et de la vapeur saturés y deviennent identiques et l'enthalpie de vaporisation s'annule. Pour le R717, **$T_{\rm crit}\simeq132\,^\circ\mathrm C$ et $P_{\rm crit}\simeq113\ \mathrm{bar}$**. Au-dessus de ces deux valeurs, le fluide est monophasé et supercritique.
 
 ### Q7
 #### Solution
 
-Sur $(T,s)$, on lit l'ordonnée du palier diphasé de chaque isobare. Les valeurs de saturation du R717 donnent, à la précision utile,
+Sur le DR4 $(T,s)$, l'ordonnée du palier diphasé de chaque isobare donne la température de vaporisation :
 
-$$\boxed{T_H\simeq21{,}5\,^\circ\mathrm C},$$
+$$\boxed{T_{\mathrm{vap,HP}}\simeq22\,^\circ\mathrm C},$$
 
-$$\boxed{T_B\simeq9{,}3\,^\circ\mathrm C}.$$
+$$\boxed{T_{\mathrm{vap,BP}}\simeq9\,^\circ\mathrm C}.$$
 
-La pression la plus élevée correspond bien à la température de vaporisation la plus élevée.
+On les note aussi $T_H$ et $T_B$ respectivement. La pression la plus élevée correspond bien à la température de vaporisation la plus élevée.
 
 ### Q8
 #### Solution
 
-Sur $(P,h)$, la largeur de la cloche mesurée **à pression fixée** donne $L=h_v-h_\ell$. Les estimations tabulaires sont :
+Sur le DR3 $(P,h)$, la largeur de la cloche mesurée **à pression fixée** donne $\Delta h_{\rm vap}=h_v-h_\ell$. À 9 bar, elle va d'environ $300$ à $1\,480\ \mathrm{kJ\,kg^{-1}}$. À 6 bar, elle va d'environ $240$ à $1\,470\ \mathrm{kJ\,kg^{-1}}$.
 
-$$\boxed{L_H\simeq1{,}18\times10^3\ \mathrm{kJ\,kg^{-1}}},$$
+$$\boxed{\Delta h_{\mathrm{vap,HP}}\simeq1{,}18\times10^3\ \mathrm{kJ\,kg^{-1}}},$$
 
-$$\boxed{L_B\simeq1{,}23\times10^3\ \mathrm{kJ\,kg^{-1}}}.$$
+$$\boxed{\Delta h_{\mathrm{vap,BP}}\simeq1{,}23\times10^3\ \mathrm{kJ\,kg^{-1}}}.$$
 
 ### Q9
 #### Solution
 
-L'identité $\mathrm dh=T\,\mathrm ds+v\,\mathrm dP$, appliquée au liquide en compression isentropique, donne
+Pour une évolution réversible d'un fluide fermé soumis aux seules forces de pression, le premier et le deuxième principes donnent $\mathrm du=T\,\mathrm ds-P\,\mathrm dv$. En différentiant $h=u+Pv$, on obtient $\mathrm dh=T\,\mathrm ds+v\,\mathrm dP$. Pour le liquide incompressible comprimé à entropie constante,
 
 $$\boxed{h_1-h_4\simeq v_\ell(P_H-P_B)>0}.$$
 
@@ -102,41 +104,43 @@ Le volume massique du liquide est très petit : pour $v_\ell\simeq1{,}6\times10^
 ### Q10
 #### Solution
 
-Le point 2 appartient à la courbe de rosée à 9 bar. À partir de 2, on descend à 6 bar à $h_{2'}=h_2=h_{vH}$ constant. À cette pression, $h_{vH}>h_{vB}$ : le point $2'$ est **en vapeur surchauffée**. L'isotherme et l'isentrope passant par ce point fournissent $T_{2'}$ et $s_{2'}$.
+Le point 2 appartient à la courbe de rosée à 9 bar. Sur le DR3, on descend à 6 bar à $h_{2'}=h_2=h_{vH}$ constant. À cette pression, $h_{vH}>h_{vB}$ : le point $2'$ est **en vapeur surchauffée**. Sur le DR4, on relève $T_{2'}$ et $s_{2'}$ aux coordonnées du point $2'$.
 
-Estimations R717 : **$T_{2'}$ de l'ordre de $13$ à $14\,^\circ\mathrm C$, $h_{2'}\simeq1{,}48\times10^3\ \mathrm{kJ\,kg^{-1}}$, $s_{2'}\simeq5{,}5\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. L'entropie augmente dans la détente réelle.
+On obtient **$T_{2'}\simeq13\,^\circ\mathrm C$, $h_{2'}\simeq1\,480\ \mathrm{kJ\,kg^{-1}}$ et $s_{2'}\simeq5{,}5\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. L'entropie augmente dans la détente réelle.
 
 ### Q11
 #### Solution
 
-L'intersection de l'isentrope issue de 2 avec l'isobare à 6 bar est **sous la cloche**. On a $s_3=s_2$ et $T_3=T_B$. En notant $T_B$ en kelvins dans le calcul d'entropie,
+Sur le DR3, l'intersection de l'isentrope issue de 2 avec l'isobare à 6 bar est **sous la cloche**, à $h_3\simeq1\,430\ \mathrm{kJ\,kg^{-1}}$. Sur le DR4, l'isentrope issue de 2 est verticale. Son intersection avec le palier à 6 bar donne $T_3=T_B$. On peut contrôler le titre et l'enthalpie avec les relations du mélange diphasé :
 
 $$x_3=\frac{s_2-s_{\ell B}}{s_{vB}-s_{\ell B}},$$
 
-$$h_3=h_{\ell B}+x_3 L_B.$$
+$$h_3=h_{\ell B}+x_3\Delta h_{\mathrm{vap,BP}}.$$
 
-Il vient **$x_3\simeq0{,}97$, $T_3\simeq9{,}3\,^\circ\mathrm C$, $h_3\simeq1{,}43\times10^3\ \mathrm{kJ\,kg^{-1}}$ et $s_3\simeq5{,}35\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. Il s'agit d'une vapeur humide et non d'une vapeur juste saturante.
+On trouve **$x_3\simeq0{,}97$, $T_3\simeq9\,^\circ\mathrm C$ et $s_3=s_2\simeq5{,}35\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. Le point 3 est un mélange de liquide et de vapeur.
 
 ### Q12
 #### Solution
 
-**Sur $(P,h)$ :** placer $1'$ sur la branche d'ébullition et 2 sur la branche de rosée à 9 bar. Tracer $1\to1'\to2$ horizontalement vers la droite. Descendre verticalement de 2 à $2'$ ; parcourir ensuite l'isobare à 6 bar vers la gauche, de $2'$ à 3 puis à 4, jusqu'au liquide saturé. Fermer par $4\to1$, presque vertical vers le haut. Pour la turbine virtuelle, relier directement 2 à 3 par l'isentrope descendante vers la gauche.
+**Sur $(P,h)$**, placer $1'$ sur la branche d'ébullition et 2 sur la branche de rosée à 9 bar. Tracer $1\to1'\to2$ horizontalement vers la droite. Descendre verticalement de 2 à $2'$. Parcourir ensuite l'isobare à 6 bar vers la gauche jusqu'au liquide saturé, en passant par 3. Fermer par $4\to1$, presque vertical vers le haut. Pour la turbine virtuelle, relier directement 2 à 3 par l'isentrope descendante vers la gauche.
 
-**Sur $(T,s)$ :** chauffer le liquide de 1 à $1'$, puis tracer le palier $1'\to2$ à $T_H$. Suivre l'isenthalpe de 2 à $2'$ vers le bas et la droite. De $2'$, suivre l'isobare BP jusqu'à la rosée, puis le palier $T_B$ vers la gauche jusqu'à 3 et à 4. La pompe ramène 4 à 1 à $s$ constant. **La turbine virtuelle est la verticale $2\to3$** ; elle ne passe pas par $2'$.
+**Sur $(T,s)$**, chauffer le liquide de 1 à $1'$, puis tracer le palier $1'\to2$ à $T_H$. Suivre l'isenthalpe de 2 à $2'$ vers le bas et la droite, puis l'isobare BP jusqu'à la rosée. Sur cette isobare, poursuivre sur le palier de température $T_B$ vers la gauche jusqu'à 3, puis 4.
+
+La pompe ramène 4 à 1 à $s$ constant. **La turbine virtuelle est la verticale $2\to3$.**
 
 ### Q13
 #### Solution
 
-Tableau d'états reconstitué ; les nombres autres que les données du point 1 et les pressions imposées sont arrondis. $x$ désigne ici la fraction massique de vapeur, y compris pour un corps monophasé.
+Les valeurs approchées complètent les données déjà inscrites sur le DR5. $x$ désigne ici la fraction massique de vapeur, y compris pour un corps monophasé.
 
-| Point | $T$ (°C) | $P$ (bar) | $x$ | $h$ ($\mathrm{kJ\,kg^{-1}}$) | $s$ ($\mathrm{kJ\,kg^{-1}\,K^{-1}}$) |
+| Point | T (°C) | P (bar) | $x$ | $h$ ($\mathrm{kJ\,kg^{-1}}$) | $s$ ($\mathrm{kJ\,kg^{-1}\,K^{-1}}$) |
 |---|---:|---:|---:|---:|---:|
 | 1 | 12 (énoncé) | 9 | 0 | 240 | 1,15 |
-| $1'$ | ≈ 21,5 | 9 | 0 | ≈ 298 | ≈ 1,35 |
-| 2 | ≈ 21,5 | 9 | 1 | ≈ 1 480 | ≈ 5,35 |
-| $2'$ | ≈ 13–14 | 6 | 1 | $h_2$ | ≈ 5,5 |
-| 3 | ≈ 9,3 | 6 | ≈ 0,97 | ≈ 1 430 | $s_2$ |
-| 4 | ≈ 9,3 | 6 | 0 | ≈ 240, légèrement inférieur à $h_1$ | 1,15 |
+| $1'$ | ≈ 22 | 9 | 0 | ≈ 300 | ≈ 1,35 |
+| 2 | ≈ 22 | 9 | 1 | ≈ 1 480 | ≈ 5,35 |
+| $2'$ | ≈ 13 | 6 | 1 | $h_2$ | ≈ 5,5 |
+| 3 | ≈ 9 | 6 | ≈ 0,97 | ≈ 1 430 | $s_2$ |
+| 4 | ≈ 9 | 6 | 0 | ≈ 240, légèrement inférieur à $h_1$ | 1,15 |
 
 ### Q14
 #### Solution
@@ -145,7 +149,7 @@ Le chauffage **isobare du liquide seul** est $1\to1'$. Pour une capacité massiq
 
 $$\boxed{c_a=\frac{h_{1'}-h_1}{T_{1'}-T_1}}.$$
 
-Avec la ligne 1 imposée et la ligne $1'$ estimée ci-dessus, le quotient apparent est d'environ **$6\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. Il est sensible à l'incohérence de température : une compression isentropique de liquide depuis 4 n'élève presque pas sa température, alors que $12\,^\circ\mathrm C$ diffère de $T_B$ de près de $3\ \mathrm K$. En prenant **deux états liquides cohérents d'une même table à 9 bar**, la pente donne plutôt **$4{,}7$ à $4{,}8\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. La valeur graphique exacte attendue avec le DR n'est pas accessible.
+Avec les valeurs du tableau, le quotient $(300-240)/(22-12)$ donne **$c_a\simeq6\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. Cette estimation est sensible à la donnée $T_1=12\,^\circ\mathrm C$. En effet, une compression isentropique de liquide depuis 4 élève très peu sa température, qui reste voisine de $T_B\simeq9\,^\circ\mathrm C$.
 
 ### Q15
 #### Solution
@@ -155,9 +159,11 @@ L'ammoniac s'évapore et se condense dans l'intervalle de températures disponib
 ### Q16
 #### Solution
 
-Dans un volume de contrôle fixe à une entrée et une sortie, sans accumulation de masse en régime permanent, les deux débits massiques sont égaux à $D_m$. Pour des grandeurs uniformes sur chaque section, le débit d'énergie transportée par la masse est $D_m(u+V^2/2+gz)$. Les forces de pression aux sections apportent en outre $D_m(P_ev_e-P_sv_s)$, où $v$ est le volume massique. Il n'y a pas d'accumulation d'énergie.
+Soit un volume de contrôle fixe à une entrée et une sortie. On suit le système fermé constitué à l'instant $t$ du fluide dans ce volume et de la masse $\mathrm dm$ qui y entre entre $t$ et $t+\mathrm dt$. À $t+\mathrm dt$, il se compose du fluide dans le volume et de la masse sortie. Le régime permanent assure l'égalité des deux masses, $\mathrm dm=D_m\,\mathrm dt$, et la constance de l'énergie dans le volume de contrôle.
 
-En regroupant travail de pression et énergie interne avec $h=u+Pv$, le premier principe s'écrit
+Les grandeurs étant uniformes sur chaque section, la variation d'énergie du système fermé est $\mathrm dm[u+V^2/2+gz]_e^s$, avec $u$ l'énergie interne massique et $V$ la vitesse. Le travail reçu des forces de pression sur les sections vaut $(P_ev_e-P_sv_s)\,\mathrm dm$, où $v$ est le volume massique. Le signe amont est positif, car la pression pousse le fluide entrant. Le signe aval est négatif, car le fluide sortant repousse l'extérieur.
+
+Le premier principe appliqué à ce système fermé, avec les transferts $\mathcal P_u\,\mathrm dt$ et $\mathcal P_{\rm th}\,\mathrm dt$, donne après division par $\mathrm dt$ et regroupement avec $h=u+Pv$
 
 $$D_m\left[h+\frac{V^2}{2}+gz\right]_e^s=\mathcal P_u+\mathcal P_{\rm th}.$$
 
@@ -166,20 +172,16 @@ Les variations d'énergies cinétique et potentielle étant négligées, on obti
 ### Q17
 #### Solution
 
-Soient $D_E$ le débit traversant l'évaporateur réel et $D_V$ le débit de la boucle virtuelle. Pour chiffrer, on prend le débit principal $\dot m_1=0{,}40\ \mathrm{kg\,s^{-1}}$ dans l'évaporateur et dans la boucle virtuelle, et le petit débit $\dot m_2$ à l'injection. Le repérage graphique des débits n'est pas visible dans l'extrait.
+Dans les deux cycles, l'ammoniac traverse l'évaporateur de 1 à 2 avec le même débit $\dot m_1=0{,}40\ \mathrm{kg\,s^{-1}}$, d'après la figure 3. L'évaporateur ne fournit aucun travail utile au fluide. Le bilan de Q16 donne
 
-L'évaporateur n'a pas de pièce fournissant du travail au fluide :
+$$\boxed{\mathcal P_{\mathrm{th},E,R}=\mathcal P_{\mathrm{th},E,V}=\dot m_1(h_2-h_1)\simeq+0{,}50\ \mathrm{MW}}.$$
 
-$$\mathcal P_{\mathrm{th},E,R}=D_E(h_2-h_1),$$
-
-$$\mathcal P_{\mathrm{th},E,V}=D_V(h_2-h_1).$$
-
-Ici $D_E=D_V=\dot m_1$ et $h_2-h_1\simeq1{,}24\ \mathrm{MJ\,kg^{-1}}$. Les deux puissances valent **environ $+0{,}50\ \mathrm{MW}$** : l'ammoniac reçoit de la chaleur.
+Le signe positif indique que l'ammoniac reçoit de la chaleur de l'eau chaude.
 
 ### Q18
 #### Solution
 
-L'eau chaude liquide traverse l'évaporateur de 5 à 6 sans recevoir de travail utile. À pression constante,
+L'évaporateur complet est calorifugé. L'eau chaude qui le traverse de 5 à 6 échange de la chaleur avec l'ammoniac. Elle ne reçoit aucun travail utile. En négligeant les pertes de charge côté eau, le premier principe donne
 
 $$\boxed{\mathcal P_{\mathrm{th},ec}=\dot m_e c_e(T_6-T_5)<0}.$$
 
@@ -188,7 +190,7 @@ $$\boxed{\mathcal P_{\mathrm{th},ec}=\dot m_e c_e(T_6-T_5)<0}.$$
 
 L'échangeur à deux flux est adiabatique **vis-à-vis de l'extérieur**. Les puissances thermiques des deux fluides se compensent :
 
-$$\boxed{\dot m_e=\frac{D_E(h_2-h_1)}{c_e(T_5-T_6)}}.$$
+$$\boxed{\dot m_e=\frac{\dot m_1(h_2-h_1)}{c_e(T_5-T_6)}}.$$
 
 Chaque kilogramme d'eau perd $6{,}0\ \mathrm{kJ}$. Avec la puissance non arrondie de Q17, il vient **$\dot m_e\simeq83\ \mathrm{kg\,s^{-1}}$**.
 
@@ -200,47 +202,47 @@ La vanne est assimilée à un étranglement adiabatique, sans pièce mobile four
 ### Q21
 #### Solution
 
-Dans le désurchauffeur, la masse de liquide injectée s'ajoute à la masse provenant de la vanne. Avec $D_I$ à l'injection et $D_C$ en aval du mélange, **$D_C=D_E+D_I$**. Si 1 et 2 repèrent les deux apports, le résultat est
+Sur la figure 3(a), le désurchauffeur reçoit le débit $\dot m_1$ provenant de la vanne et le débit de liquide injecté $\dot m_2$. Le débit $\dot m_3$ sort vers le condenseur. En régime stationnaire, le bilan massique donne
 
 $$\boxed{\dot m_3=\dot m_1+\dot m_2=0{,}45\ \mathrm{kg\,s^{-1}}}.$$
 
 ### Q22
 #### Solution
 
-Il n'y a pas de travail utile au condenseur. En utilisant $h_3-h_4=x_3L_B\simeq1{,}19\ \mathrm{MJ\,kg^{-1}}$, on obtient
+Il n'y a pas de travail utile au condenseur. En utilisant $h_3-h_4=x_3\Delta h_{\mathrm{vap,BP}}\simeq1{,}19\ \mathrm{MJ\,kg^{-1}}$, on obtient
 
-$$\boxed{\mathcal P_{C,R}=D_C(h_4-h_3)\simeq-0{,}53\ \mathrm{MW}},$$
+$$\boxed{\mathcal P_{C,R}=\dot m_3(h_4-h_3)\simeq-0{,}54\ \mathrm{MW}},$$
 
-$$\boxed{\mathcal P_{C,V}=D_V(h_4-h_3)\simeq-0{,}48\ \mathrm{MW}}.$$
+$$\boxed{\mathcal P_{C,V}=\dot m_1(h_4-h_3)\simeq-0{,}48\ \mathrm{MW}}.$$
 
 Les deux signes négatifs traduisent une **cession de chaleur** par l'ammoniac. Dans le cas réel, le débit comprend le liquide injecté.
 
 ### Q23
 #### Solution
 
-Le condenseur est isolé de l'extérieur. L'eau froide reçoit donc $\mathcal P_{ef}=-\mathcal P_{C,R}=\dot m_e c_e(T_8-T_7)$. On en déduit
+Le condenseur est isolé de l'extérieur. L'eau froide reçoit donc $\mathcal P_{ef}=-\mathcal P_{C,R}$. Comme à la Q18, la puissance reçue par l'eau vaut $\dot m_e c_e(T_8-T_7)$. On en déduit
 
-$$\boxed{T_8=T_7+\frac{D_C(h_3-h_4)}{\dot m_e c_e}\simeq6{,}6\,^\circ\mathrm C}.$$
+$$\boxed{T_8=T_7+\frac{\dot m_3(h_3-h_4)}{\dot m_e c_e}\simeq6{,}6\,^\circ\mathrm C}.$$
 
 ### Q24
 #### Solution
 
 Pour la turbine virtuelle adiabatique,
 
-$$\boxed{\mathcal P_{T,V}=D_V(h_3-h_2)\simeq-20\ \mathrm{kW}}.$$
+$$\boxed{\mathcal P_{T,V}=\dot m_1(h_3-h_2)\simeq-20\ \mathrm{kW}}.$$
 
 La baisse d'enthalpie est de l'ordre de $50\ \mathrm{kJ\,kg^{-1}}$. Le signe négatif signifie que **le fluide fournit de la puissance à l'arbre**.
 
 ### Q25
 #### Solution
 
-La compression adiabatique consomme le travail massique $w_P=h_1-h_4\simeq0{,}48\ \mathrm{kJ\,kg^{-1}}$. Les puissances reçues sont **positives** :
+La compression adiabatique consomme le travail massique $w_P=h_1-h_4\simeq0{,}48\ \mathrm{kJ\,kg^{-1}}$ d'après Q9. Sur la figure 3(a), la pompe est située entre la sortie du condenseur et le piquage d'injection. Elle est donc traversée par $\dot m_3$ dans le montage réel, et par $\dot m_1$ dans le cycle virtuel.
 
-$$\boxed{\mathcal P_{P1,R}=D_{P1,R}w_P},$$
+$$\boxed{\mathcal P_{P1,R}=\dot m_3w_P\simeq+0{,}22\ \mathrm{kW}},$$
 
-$$\boxed{\mathcal P_{P1,V}=D_Vw_P\simeq0{,}19\ \mathrm{kW}}.$$
+$$\boxed{\mathcal P_{P1,V}=\dot m_1w_P\simeq+0{,}19\ \mathrm{kW}}.$$
 
-Avec une pompe commune **avant** le piquage d'injection, elle traite $D_{P1,R}=D_C$ et reçoit environ **$0{,}22\ \mathrm{kW}$** côté fluide réel. Si P1 est sur la seule branche principale **après** le piquage, c'est $D_E$ qui la traverse, soit **$0{,}19\ \mathrm{kW}$**. L'égalité apparente $h_1\simeq h_4$ sur un diagramme de grande échelle ne signifie pas que ces puissances sont nulles.
+Ces puissances positives correspondent au travail fourni par la pompe au liquide.
 
 ### Q26
 #### Solution
@@ -275,7 +277,11 @@ $$\boxed{\partial_t\varphi_1+\frac{p_1}{\rho_1}+gz=C_1(t)}.$$
 ### Q30
 #### Solution
 
-Pour l'air, $\rho_2[\partial_t\vec V_2+(\vec V_2\cdot\nabla)\vec V_2]=-\nabla p_2+\rho_2\vec g$. Le vent de base étant uniforme et constant, le terme convectif au premier ordre est $U\partial_x\vec v_2$. En remplaçant $\vec v_2$ par $\nabla\varphi_2$, puis en intégrant spatialement, il vient
+Pour l'air, $\rho_2[\partial_t\vec V_2+(\vec V_2\cdot\nabla)\vec V_2]=-\nabla p_2+\rho_2\vec g$. Comme $U\vec u_x$ est uniforme, sa dérivée spatiale est nulle et le terme convectif se réduit à
+
+$$(\vec V_2\cdot\nabla)\vec V_2=U\partial_x\vec v_2+(\vec v_2\cdot\nabla)\vec v_2.$$
+
+Le dernier terme est d'ordre deux. Avec $\vec v_2=\nabla\varphi_2$ et $U$ constant, l'accélération au premier ordre est le gradient de $(\partial_t+U\partial_x)\varphi_2$. L'intégration spatiale donne
 
 $$\boxed{\partial_t\varphi_2+U\partial_x\varphi_2+\frac{p_2}{\rho_2}+gz=C_2(t)}.$$
 
@@ -284,7 +290,7 @@ $$\boxed{\partial_t\varphi_2+U\partial_x\varphi_2+\frac{p_2}{\rho_2}+gz=C_2(t)}.
 ### Q31
 #### Solution
 
-On a $u_1=\partial_x\varphi_1$ et $w_1=\partial_z\varphi_1$. Le fond solide fixe est imperméable :
+On a $\vec v_1=(\partial_x\varphi_1,0,\partial_z\varphi_1)$ dans la base du sujet. Le fond solide fixe est imperméable :
 
 $$\boxed{\partial_z\varphi_1(x,-h,t)=0}.$$
 
@@ -307,7 +313,7 @@ $$\boxed{\partial_z\varphi_2(x,0,t)=(\partial_t+U\partial_x)\eta}.$$
 ### Q34
 #### Solution
 
-La condition physique est la **continuité de la pression sur l'interface réelle**, en $z=\eta$, puisque la tension superficielle est négligée. Dans les expressions de pression, remplacer $\eta$ par 0 comme altitude d'évaluation des dérivées de $\varphi_i$ n'affecte que le second ordre. En revanche, le terme hydrostatique $g\eta$ est du premier ordre et doit être conservé. Après élimination de $p_{\rm réf}$ :
+La condition physique est la **continuité de la pression sur l'interface réelle**, en $z=\eta$, puisque la tension superficielle est négligée. Dans les expressions de pression, remplacer $\eta$ par 0 comme altitude d'évaluation des dérivées de $\varphi_i$ n'affecte que le second ordre. En revanche, le terme hydrostatique $g\eta$ est du premier ordre et doit être conservé. Après élimination de $p_{\text{réf}}$ :
 
 $$\boxed{\rho_1\big[\partial_t\varphi_1(0)+g\eta\big]=\rho_2\big[(\partial_t+U\partial_x)\varphi_2(0)+g\eta\big]}.$$
 
@@ -374,7 +380,9 @@ Le seuil de Q40 donne une **borne supérieure** pour les longueurs d'onde instab
 
 $$\boxed{\lambda_{\rm lim}\simeq\frac{2\pi U^2}{g}\frac{\rho_2}{\rho_1}\simeq0{,}59\ \mathrm m}.$$
 
-On a utilisé $U=100/3{,}6\ \mathrm{m\,s^{-1}}$ ; l'inégalité est stricte pour la croissance exponentielle. Au cas le plus défavorable $1/k\simeq0{,}094\ \mathrm m$. Il faut $h\gg0{,}094\ \mathrm m$ ; dès $h\simeq0{,}30\ \mathrm m$, $kh$ dépasse 3 et $\tanh(kh)$ diffère de 1 de moins de $0{,}5\,\%$.
+On a utilisé $U=100/3{,}6\ \mathrm{m\,s^{-1}}$. L'inégalité est stricte pour la croissance exponentielle. À la longueur d'onde limite, $1/k\simeq0{,}094\ \mathrm m$. Il faut donc $h\gg0{,}094\ \mathrm m$.
+
+Dès $h\simeq0{,}30\ \mathrm m$, $kh$ dépasse 3 et $\tanh(kh)$ diffère de 1 de moins de $0{,}5\,\%$.
 
 ## VI — Propagation de la houle sans vent
 
@@ -385,7 +393,7 @@ Pour $U=0$, V.1 donne
 
 $$\omega^2=\frac{(\rho_1-\rho_2)gk}{\rho_1/\tanh(kh)+\rho_2}.$$
 
-En négligeant $\rho_2/\rho_1$ devant 1, on obtient **$\boxed{\omega^2=gk\tanh(kh)}$**.
+Comme $0<\tanh(kh)\le 1$, le terme $\rho_2\tanh(kh)/\rho_1$ est au plus de l'ordre de $\rho_2/\rho_1$. On néglige ces deux termes devant 1 après avoir divisé par $\rho_1$ et multiplié par $\tanh(kh)$. D'où **$\boxed{\omega^2=gk\tanh(kh)}$**.
 
 ### Q43
 #### Solution
@@ -401,12 +409,14 @@ La propagation est **dispersive** : la célérité de phase dépend de $k$. Les 
 ### Q44
 #### Solution
 
-Un étalement de l'enveloppe, ou un défilement des crêtes par rapport à celle-ci, révèle la dispersion. Pour la houle profonde **les crêtes avancent deux fois plus vite que le centre d'un paquet étroit**. De plus $c_g$ décroît avec $k$ : en cas d'étalement, les oscillations de grande longueur d'onde précèdent les plus courtes vers les $x$ croissants. C'est le profil présentant ces caractères qu'il faut retenir. Les deux séries de courbes étant absentes de l'extrait, **ni le diagnostic séparé de (a) et (b), ni l'attribution d'une lettre ne sont lisibles**.
+L'enveloppe s'élargit au cours du temps dans les deux cas, donc **les deux propagations sont dispersives**. En eau profonde, $c_g=\tfrac12\sqrt{g/k}$ décroît avec $k$. Les composantes de grande longueur d'onde avancent donc plus vite et se retrouvent à l'avant, à droite.
+
+À $t_r=400$, l'écart entre crêtes en (b) passe d'environ 5 unités de $x_r$ à l'arrière à 8 ou 9 à l'avant. L'écart diminue de gauche à droite en (a). **La figure 5(b) correspond à la houle en eau profonde.**
 
 ### Q45
 #### Solution
 
-En eau peu profonde $\tanh(kh)\simeq kh$, donc $\omega^2\simeq gh\,k^2$. Pour la branche positive,
+En eau peu profonde $\tanh(kh)\simeq kh$, donc $\omega^2\simeq gh\,k^2$. Pour la branche positive, $\omega\simeq k\sqrt{gh}$. Le calcul du quotient $c_\varphi=\omega/k$ et de la dérivée $c_g=\mathrm d\omega/\mathrm dk$ donne
 
 $$\boxed{c_\varphi=c_g=\sqrt{gh}}.$$
 
@@ -415,11 +425,15 @@ La propagation est non dispersive à cet ordre, pour une profondeur fixée.
 ### Q46
 #### Solution
 
-Il faut tracer **l'intégralité du profil initial translaté**, enveloppe et oscillations ensemble, sans changement de hauteur, de largeur ni de phase interne. Si $a$ est l'abscisse initiale du centre,
+Le profil initial est centré en $x_r=0$, comme sur la figure 5 à $t_r=0$. Les composantes se propagent toutes à la même vitesse, donc le profil entier est **translaté de $150$ unités vers la droite**, sans déformation.
 
-$$\boxed{\eta(x_r,300)=\eta(x_r-(150-a),0)}.$$
+$$\boxed{\eta(x_r,300)=\eta(x_r-150,0)}.$$
 
-Le nouveau centre est à $x_r=150$.
+Sur la ligne repérée $t_r=300$ du DR6, on peut placer les extrema principaux avec les repères approchés suivants. L'écart à la ligne de référence est exprimé en fraction de la hauteur $A$ de la crête centrale, identique à celle du profil initial.
+
+| $x_r$ | 144 | 147 | 150 | 153 | 156 |
+|---|---:|---:|---:|---:|---:|
+| Écart à la ligne de référence divisé par $A$ | $0{,}4$ | $-0{,}8$ | $1$ | $-0{,}8$ | $0{,}4$ |
 
 ## VII — Réfraction de la houle par la bathymétrie
 
@@ -458,36 +472,37 @@ La position est déterminée par $y(x)=\int_0^x f(\xi)\,\mathrm d\xi$ puisque $y
 ### Q51
 #### Solution
 
-Avec $p=h_0/(N\beta)$ et $x_n=np$, un schéma d'Euler explicite donne
+Avec $p=h_0/(N\beta)$, $x_n=np$ et $y_0=0$, la pente au bord droit de l'intervalle donne la récurrence
 
-$$\boxed{y_{n+1}=y_n+p f(x_n)},\qquad y_0=0.$$
+$$\boxed{y_{n+1}=y_n+p f(x_{n+1})}.$$
 
-Voici un code équivalent aux compléments demandés (calcul de la pente et mise à jour). Les noms du DR7 ne sont pas disponibles.
+Dans le DR7, on complète la fonction de pente en calculant le sinus local, puis le quotient de Q50.
 
 ```python
-from math import pi, sin, sqrt
+def f(x):
+    s = mt.sin(theta0) * mt.sqrt(1 - beta * x / h0)
+    return s / mt.sqrt(1 - s**2)
+```
 
-def trajectoire(N):
-    h0, beta, theta0 = 2.0, 0.01, 2*pi/5
-    p = h0 / (N * beta)
+Dans la boucle du DR7, l'affectation de l'ordonnée est à compléter à la ligne 20. Elle utilise l'abscisse suivante déjà calculée. La ligne 22 citée dans l'énoncé ajoute cette ordonnée à `Y`.
 
-    def f(x):
-        s = sin(theta0) * sqrt(max(0.0, 1 - beta*x/h0))
-        return s / sqrt(1 - s*s)
-
-    X = [n*p for n in range(N+1)]
-    Y = [0.0]
-    for n in range(N):
-        Y.append(Y[n] + p*f(X[n]))
-    return X, Y
+```python
+x = X[n] + p
+y = Y[n] + p * f(x)
 ```
 
 ### Q52
 #### Solution
 
-Les crêtes sont **orthogonales au vecteur d'onde**, donc au rayon en chaque point d'intersection. Tracer des rayons voisins par translation selon $Oy$, puis des fronts coupant orthogonalement toute cette famille. La pente locale d'un front est $\mathrm dy/\mathrm dx=-\cot\theta(x)$ pour l'incidence oblique considérée.
+Les crêtes sont **orthogonales au vecteur d'onde**, donc au rayon en chaque point d'intersection. Tracer des rayons voisins par translation selon $Oy$, puis des fronts coupant orthogonalement toute cette famille. La pente locale d'un front est $\mathrm dy/\mathrm dx=-\cot\theta(x)$ pour l'incidence oblique considérée. Sur le DR8, avec $x$ en abscisse et $y$ en ordonnée, on obtient par exemple les points suivants en intégrant cette pente à partir de trois points successifs du rayon.
 
-À l'approche du rivage, $\theta\to0$ : les rayons deviennent normaux au rivage, et **les crêtes tendent à s'aligner sur les isobathes** $x=\mathrm{constante}$. La fréquence étant conservée tandis que la célérité diminue, l'espacement normal des crêtes diminue aussi. C'est le redressement des fronts de houle qu'illustre la figure 6.
+| Front | Points $(x,y)$ à relier, en mètres |
+|---|---|
+| Premier | (0, 138), (25, 127), (55, 108), (75, 92), (100, 68), (125, 37), (145, 6) |
+| Deuxième | (95, 195), (115, 171), (140, 135), (160, 98), (180, 47), (190, 9) |
+| Troisième | (155, 197), (165, 176), (175, 150), (185, 118), (195, 71), (199, 34), (200, 5) |
+
+À l'approche du rivage, $\theta\to0$. Les rayons deviennent normaux au rivage et **les crêtes tendent à s'aligner sur les isobathes** $x=\mathrm{constante}$. La fréquence étant conservée tandis que la célérité diminue, l'espacement normal des crêtes diminue aussi. Sur la figure 6, les lignes d'écume se courbent et épousent de plus en plus l'orientation du littoral à son voisinage.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment un océan dont la surface et le fond ne diffèrent que d'une vingtaine de degrés peut-il alimenter un moteur ? Pourquoi des vagues nées au large finissent-elles par présenter des crêtes presque parallèles à la plage ? Ces questions structurent les deux parties indépendantes de l'épreuve (4 heures, calculatrice autorisée).
@@ -13,7 +15,7 @@ Comment un océan dont la surface et le fond ne diffèrent que d'une vingtaine d
 
 Une organisation possible est de réserver environ 1 h 45 à A, 2 h à B et le reste aux vérifications. Q1–Q5, Q15–Q16, les conditions au fond et à l'infini, puis Q45–Q51 sont accessibles sans avoir résolu les questions les plus techniques. Une lecture de diagramme incertaine n'empêche pas de poursuivre : conserver les $h_i$ dans les expressions littérales.
 
-**Support disponible.** L'extraction ne contient pas les documents réponses ni les courbes des figures 1 et 5. Pour les questions de thermodynamique, on donne la construction attendue et, séparément, des estimations reproductibles avec les propriétés tabulées de l'ammoniac. Aucun chiffre n'est présenté comme une lecture d'une figure manquante.
+Les documents réponses figurent sur un feuillet distinct. Pour construire le cycle de l'ammoniac, placer d'abord les états de saturation, puis suivre les courbes qui correspondent aux grandeurs conservées.
 
 ## Partie A — L’énergie thermique des mers
 
@@ -56,7 +58,7 @@ Le rendement maximal s'écrit donc
 
 $$\boxed{\eta_{\rm C}=1-\frac{T_f}{T_c}=\frac{T_c-T_f}{T_c}}.$$
 
-L'écart thermique est de $21\ \mathrm K$ et la température chaude de $299{,}15\ \mathrm K$ : **$\eta_{\rm C}\simeq0{,}070$**. Sur 100 unités de chaleur prélevées, au mieux 7 sont converties en travail. C'est le rapport de l'écart à la température **absolue** qui est petit.
+L'écart thermique est de $21\ \mathrm K$ et la température chaude de $299{,}15\ \mathrm K$ : **$\eta_{\rm C}\simeq0{,}070$**. Sur 100 unités de chaleur prélevées, au mieux 7 sont converties en travail, contre plusieurs dizaines pour un moteur thermique usuel. C'est le rapport de l'écart à la température **absolue** qui est petit.
 
 ### Q3
 > [!INDICATION]
@@ -68,7 +70,7 @@ Appelons $T_s=T(0)$ la température effective en surface et $d$ la profondeur. L
 
 $$T_s-T(d)\ge20\ \mathrm K.$$
 
-Sur la figure, il faut lire $T_s$, descendre de 20 degrés sur l'axe des températures, tracer l'horizontale, puis projeter son intersection avec le profil sur l'axe des profondeurs. La première profondeur ainsi trouvée est la **profondeur minimale**. Avec $26\,^\circ\mathrm C$ en surface, par exemple, la limite est $6\,^\circ\mathrm C$. Il n'est pas possible de convertir ce seuil en mètres avec les seules graduations de la figure extraite.
+La figure 1 donne $T_s\simeq26\,^\circ\mathrm C$. On trace donc l'horizontale à $6\,^\circ\mathrm C$, puis on projette son intersection avec le profil sur l'axe des profondeurs. On lit une **profondeur minimale d'environ $900\ \mathrm m$**.
 
 ### Q4
 > [!INDICATION]
@@ -80,7 +82,7 @@ Dans une colonne au repos, l'eau supporte le poids des couches sus-jacentes. L'a
 
 $$\boxed{P(d)=P^0+\rho_1 g d}.$$
 
-Avec les données, le gradient est $9{,}8\times10^3\ \mathrm{Pa\,m^{-1}}$. Pour appliquer immédiatement une lecture graphique $d$ en mètres, utiliser **$P/\mathrm{bar}=1{,}0+0{,}098\,d/\mathrm m$**. C'est une pression absolue. L'incertitude sur la profondeur de Q3 empêche de donner une valeur unique, pas de déterminer le facteur de conversion.
+Avec les données, le gradient est $9{,}8\times10^3\ \mathrm{Pa\,m^{-1}}$, soit une augmentation d'environ $1\ \mathrm{bar}$ tous les $10\ \mathrm m$. À la profondeur lue en Q3, l'eau ajoute environ $88\ \mathrm{bar}$ à la pression atmosphérique. La **pression absolue** est donc **$P\simeq89\ \mathrm{bar}$**.
 
 ### Q5
 > [!INDICATION]
@@ -94,7 +96,7 @@ En revanche, le plafond de Carnot est déjà très bas : pour une puissance éle
 
 ## II — Centrale ETM en cycle fermé
 
-Le prototype contient un étranglement et un mélangeur, pas une turbine récupérant du travail. La sortie du mélangeur est néanmoins réglée pour reproduire **l'état** de sortie d'une turbine idéale. On notera $H$ et $B$ les saturations à haute et basse pression, et $\ell,v$ leurs branches liquide et vapeur.
+Le prototype contient un étranglement et un mélangeur, pas une turbine récupérant du travail. La sortie du mélangeur est néanmoins réglée pour reproduire **l'état** de sortie d'une turbine idéale. On note $P_H=9\ \mathrm{bar}$ et $P_B=6\ \mathrm{bar}$ les deux pressions de fonctionnement. Les indices $\ell$ et $v$ désignent le liquide et la vapeur saturés.
 
 ### Q6
 > [!INDICATION]
@@ -108,7 +110,7 @@ La première bulle apparaît sur la branche de **liquide juste saturant**, dite 
 - Sous la cloche : mélange liquide-vapeur à l'équilibre. À pression fixée, les deux phases ont une même température de saturation.
 - À droite, du côté des vapeurs : vapeur monophasée surchauffée.
 
-Les deux branches se rejoignent au **point critique**. Lorsqu'on s'en approche le long de la saturation, l'écart des volumes massiques et l'enthalpie de vaporisation tendent vers zéro. On ne distingue plus liquide et vapeur au point critique. Repères usuels de l'ammoniac : **environ $132\,^\circ\mathrm C$ et $113\ \mathrm{bar}$**. Sur un DR complet, on reporte le même état critique sur les deux diagrammes, et non les mêmes coordonnées horizontales.
+Les deux branches se rejoignent au **point critique**, au sommet de la cloche sur les DR1 et DR2. Lorsqu'on s'en approche le long de la saturation, l'écart des volumes massiques et l'enthalpie de vaporisation tendent vers zéro. On ne distingue plus liquide et vapeur au point critique. Repères de l'ammoniac : **environ $132\,^\circ\mathrm C$ et $113\ \mathrm{bar}$**. À pression et température supérieures à ces deux valeurs, le fluide est monophasé et supercritique.
 
 ### Q7
 > [!INDICATION]
@@ -118,7 +120,7 @@ Les deux branches se rejoignent au **point critique**. Lorsqu'on s'en approche l
 
 Le corps pur en équilibre liquide-vapeur ne possède qu'une seule température de vaporisation pour une pression donnée. Dans $(T,s)$, on suit l'isobare 9 bar jusqu'à sa traversée horizontale de la cloche et on lit la température. On recommence à 6 bar. Dans $(P,h)$, on identifierait l'isotherme à partir de la traversée de la cloche par l'isobare.
 
-Les températures tabulaires correspondantes, fournies ici en remplacement de la lecture, sont **$T_H\simeq21{,}5\,^\circ\mathrm C$** et **$T_B\simeq9{,}3\,^\circ\mathrm C$**. Ces valeurs sont possibles dans les échangeurs : l'eau chaude arrive à $26\,^\circ\mathrm C$, l'eau froide à $5\,^\circ\mathrm C$.
+À la précision du diagramme, on obtient **$T_{\mathrm{vap,HP}}=T_H\simeq22\,^\circ\mathrm C$** et **$T_{\mathrm{vap,BP}}=T_B\simeq9\,^\circ\mathrm C$**. Ces valeurs sont possibles dans les échangeurs : l'eau chaude arrive à $26\,^\circ\mathrm C$, l'eau froide à $5\,^\circ\mathrm C$.
 
 ### Q8
 > [!INDICATION]
@@ -128,9 +130,9 @@ Les températures tabulaires correspondantes, fournies ici en remplacement de la
 
 À la pression $P$, on part du liquide juste saturant, d'enthalpie $h_\ell(P)$, pour arriver à la vapeur juste saturante, d'enthalpie $h_v(P)$. La chaleur massique de changement d'état à pression constante est la différence d'enthalpie. On lit donc deux abscisses le long d'une horizontale du diagramme $(P,h)$ :
 
-$$L(P)=h_v(P)-h_\ell(P).$$
+$$\Delta h_{\rm vap}(P)=h_v(P)-h_\ell(P).$$
 
-Les estimations pour le R717 sont **$L_H\simeq1{,}18\ \mathrm{MJ\,kg^{-1}}$** et **$L_B\simeq1{,}23\ \mathrm{MJ\,kg^{-1}}$**. Une différence d'enthalpies ne dépend pas du choix de leur zéro.
+À 9 bar, on soustrait environ $300$ à $1\,480\ \mathrm{kJ\,kg^{-1}}$ et on obtient **$\Delta h_{\mathrm{vap,HP}}\simeq1{,}18\ \mathrm{MJ\,kg^{-1}}$**. À 6 bar, on soustrait environ $240$ à $1\,470\ \mathrm{kJ\,kg^{-1}}$ et on obtient **$\Delta h_{\mathrm{vap,BP}}\simeq1{,}23\ \mathrm{MJ\,kg^{-1}}$**. Une différence d'enthalpies ne dépend pas du choix de leur zéro.
 
 > [!PIEGE]
 > À 9 bar, $h_2-h_1$ n'est pas la seule chaleur latente : avant la vaporisation, le liquide sous-refroidi doit atteindre l'état $1'$.
@@ -141,7 +143,9 @@ Les estimations pour le R717 sont **$L_H\simeq1{,}18\ \mathrm{MJ\,kg^{-1}}$** et
 
 #### Solution
 
-Pour une masse unité de corps pur de composition fixe, $\mathrm dh=T\,\mathrm ds+v\,\mathrm dP$. La pompe est supposée réversible et adiabatique, donc $\mathrm ds=0$. Le volume massique $v$ est pratiquement constant dans le liquide :
+Sur une évolution réversible d'une masse unité de fluide fermé, la chaleur reçue est $T\,\mathrm ds$ et le travail des forces de pression est $-P\,\mathrm dv$. Leur somme donne $\mathrm du$. En différentiant $h=u+Pv$, on obtient $\mathrm dh=T\,\mathrm ds+v\,\mathrm dP$.
+
+La pompe est supposée réversible et adiabatique, donc $\mathrm ds=0$. Le volume massique $v$ est pratiquement constant dans le liquide :
 
 $$h_1-h_4\simeq v_\ell(P_H-P_B).$$
 
@@ -159,13 +163,9 @@ En ordre de grandeur, le liquide R717 a un volume massique de $1{,}6\times10^{-3
 
 #### Solution
 
-Le point 2 est l'intersection de l'isobare 9 bar avec la courbe de rosée. Sa détente dans WV2 est isenthalpique. Le point $2'$ est ainsi défini sans connaître d'abord sa température :
+Le point 2 est l'intersection de l'isobare 9 bar avec la courbe de rosée. Sa détente dans WV2 est isenthalpique. Sur le DR3, on descend donc jusqu'à $P_{2'}=6\ \mathrm{bar}$ avec $h_{2'}=h_2$.
 
-$$P_{2'}=6\ \mathrm{bar},\qquad h_{2'}=h_2=h_{vH}.$$
-
-À 6 bar, la vapeur saturée a une enthalpie un peu plus basse. Le point $2'$ est donc **à droite de la courbe de rosée**, dans la vapeur surchauffée. On peut alors lire $T_{2'}$ et $s_{2'}$ sur les réseaux de courbes ou les obtenir à partir du couple $(P_{2'},h_{2'})$ dans une table de vapeur.
-
-Pour donner une échelle numérique cohérente avec l'énoncé, on fixe $s_4=s_1$ et on raccorde $h_4$ à $h_1$ par Q9. Les estimations sont **$h_{2'}\simeq1{,}48\ \mathrm{MJ\,kg^{-1}}$**, **$T_{2'}\simeq13$ à $14\,^\circ\mathrm C$**, **$s_{2'}\simeq5{,}5\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. La vapeur s'est refroidie par rapport à 2 mais se trouve au-dessus de la température de saturation BP. « Refroidie » et « surchauffée » ne se contredisent pas.
+À 6 bar, la vapeur saturée a une enthalpie un peu plus basse. Le point $2'$ est donc **à droite de la courbe de rosée**, dans la vapeur surchauffée. On reporte l'enthalpie **$h_{2'}\simeq1\,480\ \mathrm{kJ\,kg^{-1}}$** lue sur le DR3, puis on relève sur le DR4 **$T_{2'}\simeq13\,^\circ\mathrm C$** et **$s_{2'}\simeq5{,}5\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. La vapeur s'est refroidie par rapport à 2 et reste au-dessus de la température de saturation à 6 bar.
 
 ### Q11
 > [!INDICATION]
@@ -176,7 +176,7 @@ Pour donner une échelle numérique cohérente avec l'énoncé, on fixe $s_4=s_1
 
 #### Solution
 
-La construction virtuelle impose $P_3=P_B$ et $s_3=s_2$. À basse pression cette entropie est comprise entre $s_{\ell B}$ et $s_{vB}$. Il y a coexistence de liquide et de vapeur : **la pression impose déjà $T_3=T_B$**.
+La construction virtuelle impose $P_3=P_B$ et $s_3=s_2$. Le DR3 donne **$h_3\simeq1\,430\ \mathrm{kJ\,kg^{-1}}$** et situe 3 sous la cloche. Dans le DR4, on descend à $s$ constant depuis 2 jusqu'au palier à 6 bar. La pression fixe la température du mélange, **$T_3=T_B\simeq9\,^\circ\mathrm C$**.
 
 Pour un mélange de titre massique $x$, l'entropie est $(1-x)s_\ell+xs_v$. En inversant cette relation, puis en appliquant la même pondération à l'enthalpie, on trouve
 
@@ -184,7 +184,7 @@ $$x_3=\frac{s_2-s_{\ell B}}{s_{vB}-s_{\ell B}},$$
 
 $$h_3=h_{\ell B}+x_3(h_{vB}-h_{\ell B}).$$
 
-Si la table ne donne que les chaleurs latentes, utiliser $s_v-s_\ell=L/T_{\rm sat}$ avec $T_{\rm sat}$ en kelvins. Ici **$s_3\simeq5{,}35\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$, $x_3\simeq0{,}97$, $h_3\simeq1{,}43\ \mathrm{MJ\,kg^{-1}}$ et $T_3\simeq9{,}3\,^\circ\mathrm C$**. Contrairement à la vanne, la turbine abaisse l'enthalpie : c'est cette différence qui pourra être convertie en travail.
+On peut obtenir $s_v-s_\ell$ par $\Delta h_{\rm vap}/T_{\rm sat}$, avec $T_{\rm sat}$ en kelvins. L'isentrope de détente donne **$s_3=s_2\simeq5{,}35\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. La fraction massique de vapeur vaut **$x_3\simeq0{,}97$**, ce qu'on peut vérifier par le rapport de l'écart $h_3-h_4$ à l'enthalpie de vaporisation à 6 bar. Dans la turbine, la baisse d'enthalpie fournit du travail.
 
 ### Q12
 > [!INDICATION]
@@ -212,16 +212,16 @@ Flécher les deux alternatives et donner une légende distincte au **trajet virt
 
 #### Solution
 
-Dans $(P,h)$ on relève commodément les enthalpies, et dans $(T,s)$ les températures et les entropies. Il faut conserver les égalités exactes du modèle même si deux lectures indépendantes donnent des résultats légèrement différents. Voici l'équivalent du tableau demandé, avec les estimations R717 indiquées par $\simeq$ :
+Dans $(P,h)$ on relève commodément les enthalpies, et dans $(T,s)$ les températures et les entropies. Il faut conserver les égalités exactes du modèle même si deux lectures indépendantes donnent des résultats légèrement différents. Les valeurs approchées complètent les données déjà inscrites sur le DR5.
 
 | État | $P$ (bar) | $T$ (°C) | Nature et fraction massique de vapeur | $h$ ($\mathrm{kJ\,kg^{-1}}$) | $s$ ($\mathrm{kJ\,kg^{-1}\,K^{-1}}$) |
 |---|---:|---:|---|---:|---:|
 | 1 | 9 | 12, donné | Liquide sous-refroidi, 0 | 240 | 1,15 |
-| $1'$ | 9 | $\simeq21{,}5$ | Liquide saturé, 0 | $\simeq298$ | $\simeq1{,}35$ |
-| 2 | 9 | $\simeq21{,}5$ | Vapeur saturée, 1 | $\simeq1\,480$ | $\simeq5{,}35$ |
-| $2'$ | 6 | $\simeq13$–14 | Vapeur surchauffée, 1 | $h_2$ | $\simeq5{,}5$ |
-| 3 | 6 | $\simeq9{,}3$ | Mélange, $\simeq0{,}97$ | $\simeq1\,430$ | $s_2$ |
-| 4 | 6 | $\simeq9{,}3$ | Liquide saturé, 0 | $h_1-v_\ell\Delta P\simeq240$ en unités cohérentes | $s_1$ |
+| $1'$ | 9 | $\simeq22$ | Liquide saturé, 0 | $\simeq300$ | $\simeq1{,}35$ |
+| 2 | 9 | $\simeq22$ | Vapeur saturée, 1 | $\simeq1\,480$ | $\simeq5{,}35$ |
+| $2'$ | 6 | $\simeq13$ | Vapeur surchauffée, 1 | $h_2$ | $\simeq5{,}5$ |
+| 3 | 6 | $\simeq9$ | Mélange, $\simeq0{,}97$ | $\simeq1\,430$ | $s_2$ |
+| 4 | 6 | $\simeq9$ | Liquide saturé, 0 | $h_1-v_\ell\Delta P\simeq240$ en unités cohérentes | $s_1$ |
 
 Le « titre de saturation » n'est en général tabulé que dans le domaine diphasé. Ici, si $x$ est pris au sens littéral de *fraction massique de vapeur*, il vaut bien 1 dans la vapeur surchauffée et 0 dans le liquide sous-refroidi.
 
@@ -238,9 +238,9 @@ Par définition, à pression constante, $\mathrm dh=c_p\,\mathrm dT$. De 1 à $1
 
 $$\boxed{c_a=\frac{h_{1'}-h_1}{T_{1'}-T_1}}.$$
 
-La différence de températures se calcule indifféremment en kelvins ou en degrés Celsius. Avec $h_{1'}\simeq298\ \mathrm{kJ\,kg^{-1}}$ recalé sur la sortie de la pompe et la ligne 1 de l'énoncé, on obtient un **quotient apparent de l'ordre de $6\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**.
+La différence de températures se calcule indifféremment en kelvins ou en degrés Celsius. Avec les valeurs du tableau, le quotient $(300-240)/(22-12)$ donne **$c_a\simeq6\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**.
 
-Il importe ici de préciser la limite numérique. Dans le modèle de liquide strictement incompressible de volume massique constant, une compression isentropique conserve la température ; pour le liquide réel, l'élévation reste très faible sur 3 bar. Une table précise conduit donc à une sortie de pompe très proche de $9{,}3\,^\circ\mathrm C$, et non à $12\,^\circ\mathrm C$. Si l'on évalue la **pente de l'isobare liquide dans une seule table cohérente**, on trouve environ **$4{,}7$ à $4{,}8\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. Ces deux évaluations ne sont pas deux capacités différentes : la première combine une petite différence de températures imposée par la ligne 1 et une reconstruction indépendante de $1'$.
+Dans le modèle de liquide incompressible de volume massique constant, une compression isentropique conserve la température. Pour le liquide réel, l'élévation sur 3 bar reste très faible. Une table de propriétés donne donc en sortie de pompe une température proche de $9{,}3\,^\circ\mathrm C$, tandis que l'énoncé fixe $T_1=12\,^\circ\mathrm C$. Une pente calculée entre deux états liquides cohérents à 9 bar donne environ **$4{,}7$ à $4{,}8\ \mathrm{kJ\,kg^{-1}\,K^{-1}}$**. L'écart avec l'estimation graphique vient de la sensibilité du quotient à la valeur imposée de $T_1$.
 
 ### Q15
 > [!INDICATION]
@@ -261,7 +261,7 @@ L'ammoniac, au contraire, présente dans la même plage de températures des pre
 
 #### Solution
 
-Considérons une enveloppe de contrôle fixe dans le référentiel d'étude. Le régime est stationnaire : masse et énergie contenues dans l'enveloppe ne varient pas. Pour une entrée et une sortie, il traverse donc la même masse $D_m\,\mathrm dt$ aux deux sections pendant $\mathrm dt$. On suppose qu'un état et une vitesse représentatifs peuvent être affectés à chacune.
+Considérons un volume de contrôle fixe dans le référentiel d'étude. On applique le premier principe à un **système fermé** que l'on suit pendant $\mathrm dt$. À $t$, il contient le fluide du volume et la masse qui va entrer. À $t+\mathrm dt$, il contient le fluide du volume et la masse qui vient de sortir. En régime stationnaire, la masse et l'énergie contenues dans le volume de contrôle restent constantes. Les masses entrante et sortante sont donc égales à $\mathrm dm=D_m\,\mathrm dt$. On prend les grandeurs d'état et la vitesse uniformes sur chaque section.
 
 Chaque kilogramme transporte $u+V^2/2+gz$. En amont, la pression pousse le fluide entrant, pour un travail $+P_e v_e$ par kilogramme ; en aval, le fluide repousse le milieu extérieur, pour un travail reçu $-P_s v_s$. Le bilan d'énergie, les puissances thermique et de pièces mobiles étant comptées reçues, s'écrit
 
@@ -283,13 +283,11 @@ $$\boxed{D_m(h_s-h_e)=\mathcal P_u+\mathcal P_{\rm th}}.$$
 
 L'ammoniac entre en 1, sous-refroidi, et sort en 2, vapeur juste saturante. Il ne reçoit aucun travail utile dans E. Sa chaleur massique reçue est donc $q_E=h_2-h_1$, somme de la chaleur sensible du liquide et de la chaleur latente. Les deux cycles utilisent les mêmes états extrêmes.
 
-Notons $D_E$ le débit d'ammoniac dans E dans le montage réel et $D_V$ le débit de la boucle virtuelle. On a séparément
+D'après la figure 3, le débit dans E vaut $\dot m_1=0{,}40\ \mathrm{kg\,s^{-1}}$ pour les deux cycles. Dans le montage réel, l'appoint $\dot m_2$ s'ajoute à ce débit en aval de WV2, entre $2'$ et 3. Le bilan de Q16 donne
 
-$$\mathcal P_{\mathrm{th},E,R}=D_E q_E,$$
+$$\boxed{\mathcal P_{\mathrm{th},E,R}=\mathcal P_{\mathrm{th},E,V}=\dot m_1 q_E}.$$
 
-$$\mathcal P_{\mathrm{th},E,V}=D_V q_E.$$
-
-Pour les chiffrages, on identifie $\dot m_1$ au débit principal passant par E et conservé dans la boucle virtuelle, soit $D_E=D_V=0{,}40\ \mathrm{kg\,s^{-1}}$ ; $\dot m_2$ désigne le petit apport de liquide. Ce repérage est explicité parce que les flèches de débit des schémas ne sont pas transcrites. Avec $q_E\simeq1{,}24\times10^3\ \mathrm{kJ\,kg^{-1}}$, on obtient **environ $+495\ \mathrm{kW}$ dans chaque cas**. Le signe positif correspond au sens du transfert, de l'eau chaude vers l'ammoniac.
+Avec $q_E\simeq1{,}24\times10^3\ \mathrm{kJ\,kg^{-1}}$, on obtient **environ $+0{,}50\ \mathrm{MW}$ dans chaque cas**. Le signe positif correspond au sens du transfert, de l'eau chaude vers l'ammoniac.
 
 ### Q18
 > [!INDICATION]
@@ -297,7 +295,7 @@ Pour les chiffrages, on identifie $\dot m_1$ au débit principal passant par E e
 
 #### Solution
 
-L'eau chaude arrive en 5 à $26\,^\circ\mathrm C$ et repart en 6 à $24{,}5\,^\circ\mathrm C$. Il s'agit d'un liquide dont la capacité thermique massique est prise constante. Sa variation d'enthalpie massique dans l'échangeur isobare vaut $c_e(T_6-T_5)$, et il n'y a pas de travail d'arbre. Ainsi,
+L'eau chaude arrive en 5 à $26\,^\circ\mathrm C$ et repart en 6 à $24{,}5\,^\circ\mathrm C$. L'évaporateur complet est calorifugé. La chaleur que l'eau cède est donc reçue par l'ammoniac. Pour l'eau liquide, on prend $c_e$ constante et on néglige les pertes de charge, d'où une variation d'enthalpie massique égale à $c_e(T_6-T_5)$. En l'absence de travail d'arbre, Q16 donne
 
 $$\boxed{\mathcal P_{\mathrm{th},ec}=\dot m_e c_e(T_6-T_5)}.$$
 
@@ -315,7 +313,7 @@ $$\mathcal P_{\mathrm{th},ec}+\mathcal P_{\mathrm{th},E,R}=0.$$
 
 Avec les deux questions précédentes, cela donne
 
-$$\boxed{\dot m_e=\frac{D_E(h_2-h_1)}{c_e(T_5-T_6)}}.$$
+$$\boxed{\dot m_e=\frac{\dot m_1(h_2-h_1)}{c_e(T_5-T_6)}}.$$
 
 L'eau ne se refroidit que de $1{,}5\ \mathrm K$. Chaque kilogramme ne fournit que $4{,}0\times1{,}5=6{,}0\ \mathrm{kJ}$, alors que chaque kilogramme d'ammoniac absorbe environ $1\,240\ \mathrm{kJ}$. Il faut donc un débit d'eau très supérieur à celui de travail : **environ $83\ \mathrm{kg\,s^{-1}}$**. Ce résultat explique l'importance des auxiliaires de pompage en ETM.
 
@@ -327,7 +325,7 @@ L'eau ne se refroidit que de $1{,}5\ \mathrm K$. Chaque kilogramme ne fournit qu
 
 WV2 n'est pas une turbine : le fluide ne déplace aucune pièce susceptible d'en extraire de la puissance. La détente est modélisée comme adiabatique et le régime est permanent. Entre les sections amont et aval, les variations d'énergie cinétique et potentielle sont négligées. Le premier principe pour le flux donne donc
 
-$$D_E(h_{2'}-h_2)=0.$$
+$$\dot m_1(h_{2'}-h_2)=0.$$
 
 Ainsi **$h_{2'}=h_2$**. La chute de pression s'accompagne de création d'entropie ; il n'existe pas de conservation générale de la température dans cet étranglement.
 
@@ -337,11 +335,7 @@ Ainsi **$h_{2'}=h_2$**. La chute de pression s'accompagne de création d'entropi
 
 #### Solution
 
-Ce dispositif est un **désurchauffeur** : il met en contact la vapeur issue de WV2 avec du liquide froid. Pour un mélangeur stationnaire, il ne s'accumule pas de masse. Si $D_I$ est le débit injecté et $D_C$ le débit dirigé vers le condenseur, le bilan, indépendant des propriétés thermodynamiques, est
-
-$$D_C=D_E+D_I.$$
-
-En numérotant 1 le flux principal, 2 le flux injecté et 3 le flux mélangé, on trouve
+Ce dispositif est un **désurchauffeur**. D'après la figure 3(a), il met en contact la vapeur issue de WV2, de débit $\dot m_1$, avec le liquide injecté, de débit $\dot m_2$. Le débit $\dot m_3$ sort vers le condenseur. Le bilan massique stationnaire donne
 
 $$\boxed{\dot m_3=\dot m_1+\dot m_2=0{,}45\ \mathrm{kg\,s^{-1}}}.$$
 
@@ -353,10 +347,10 @@ Le débit de la boucle virtuelle, qui ne comporte pas le mélangeur, ne reçoit 
 
 #### Solution
 
-Dans les deux cas, l'ammoniac passe d'un mélange de titre $x_3$ au liquide saturé 4, à basse pression. La chaleur cédée par kilogramme vaut $h_3-h_4=x_3L_B$ : il ne reste à condenser que la fraction vapeur. La puissance algébrique **reçue** s'obtient avec la différence dans l'autre sens, $h_4-h_3$.
+Dans les deux cas, l'ammoniac passe d'un mélange de titre $x_3$ au liquide saturé 4, à basse pression. La chaleur cédée par kilogramme vaut $h_3-h_4=x_3\Delta h_{\mathrm{vap,BP}}$ puisque seule la fraction vapeur se condense. La puissance algébrique **reçue** s'obtient avec la différence $h_4-h_3$.
 
-- **Réel :** $\mathcal P_{C,R}=D_C(h_4-h_3)$. Avec $D_C=0{,}45\ \mathrm{kg\,s^{-1}}$, on trouve environ **$-535\ \mathrm{kW}$**.
-- **Virtuel :** $\mathcal P_{C,V}=D_V(h_4-h_3)$. Avec $D_V=0{,}40\ \mathrm{kg\,s^{-1}}$, on trouve environ **$-475\ \mathrm{kW}$**.
+- Dans le cycle **réel**, $\mathcal P_{C,R}=\dot m_3(h_4-h_3)$. Avec $\dot m_3=0{,}45\ \mathrm{kg\,s^{-1}}$, on trouve environ **$-0{,}54\ \mathrm{MW}$**.
+- Dans le cycle **virtuel**, $\mathcal P_{C,V}=\dot m_1(h_4-h_3)$. Avec $\dot m_1=0{,}40\ \mathrm{kg\,s^{-1}}$, on trouve environ **$-0{,}48\ \mathrm{MW}$**.
 
 Les deux résultats sont négatifs. Le premier a une valeur absolue plus grande parce que le condenseur réel traite le **débit mélangé**.
 
@@ -366,13 +360,13 @@ Les deux résultats sont négatifs. Le premier a une valeur absolue plus grande 
 
 #### Solution
 
-Dans le prototype, la puissance reçue par l'eau froide est l'opposée de celle reçue par l'ammoniac **réel**. Comme l'eau entre en 7 et sort en 8,
+Le condenseur complet est calorifugé. Dans le prototype, la puissance reçue par l'eau froide vaut donc l'opposé de celle reçue par l'ammoniac dans le cycle **réel**. Comme à la Q18, on néglige les pertes de charge côté eau. L'eau entre en 7 et sort en 8, d'où
 
-$$\dot m_e c_e(T_8-T_7)=-\mathcal P_{C,R}.$$
+$$\mathcal P_{ef}=\dot m_e c_e(T_8-T_7)=-\mathcal P_{C,R}.$$
 
 Les deux courants d'eau ayant par hypothèse le même débit massique, la valeur de Q19 s'applique au côté froid. On en déduit
 
-$$\boxed{T_8=T_7+\frac{D_C(h_3-h_4)}{\dot m_e c_e}\simeq6{,}6\,^\circ\mathrm C}.$$
+$$\boxed{T_8=T_7+\frac{\dot m_3(h_3-h_4)}{\dot m_e c_e}\simeq6{,}6\,^\circ\mathrm C}.$$
 
 Contrôle physique : l'eau s'est réchauffée au-dessus de $5\,^\circ\mathrm C$, tout en restant plus froide que l'ammoniac qui condense vers $9$ à $10\,^\circ\mathrm C$.
 
@@ -384,7 +378,7 @@ Contrôle physique : l'eau s'est réchauffée au-dessus de $5\,^\circ\mathrm C$,
 
 La turbine virtuelle ne reçoit pas de chaleur. Contrairement à WV2, elle possède un arbre, de sorte qu'une chute d'enthalpie totale du flux peut alimenter un travail utile. Ici la variation d'énergie cinétique est négligée :
 
-$$\boxed{\mathcal P_{T,V}=D_V(h_3-h_2)}.$$
+$$\boxed{\mathcal P_{T,V}=\dot m_1(h_3-h_2)}.$$
 
 Le fluide perd environ $50\ \mathrm{kJ}$ par kilogramme, et il en passe $0{,}40\ \mathrm{kg}$ chaque seconde. La puissance **reçue par l'ammoniac est d'environ $-20\ \mathrm{kW}$** ; la turbine idéale fournit donc environ $20\ \mathrm{kW}$ au milieu extérieur. On ne doit pas attribuer cette puissance à la vanne du prototype.
 
@@ -396,11 +390,11 @@ Le fluide perd environ $50\ \mathrm{kJ}$ par kilogramme, et il en passe $0{,}40\
 
 La pompe adiabatique transfère de la puissance au liquide. La dépense massique est petite mais positive :
 
-$$w_P=h_1-h_4\simeq v_\ell(P_H-P_B)\simeq0{,}48\ \mathrm{kJ\,kg^{-1}}.$$
+$$w_P=h_1-h_4\simeq v_\ell(P_1-P_4)\simeq0{,}48\ \mathrm{kJ\,kg^{-1}}.$$
 
-Dans la boucle virtuelle, le même débit parcourt tous les composants. Ainsi **$\mathcal P_{P1,V}=D_Vw_P\simeq+0{,}19\ \mathrm{kW}$**.
+Dans la boucle virtuelle, le débit $\dot m_1$ parcourt tous les composants. Ainsi **$\mathcal P_{P1,V}=\dot m_1w_P\simeq+0{,}19\ \mathrm{kW}$**.
 
-Dans le dispositif réel, la formule est **$\mathcal P_{P1,R}=D_{P1,R}w_P$**. Pour une pompe refoulant le liquide avant la dérivation d'injection, elle traite le débit sortant du condenseur : $0{,}45\ \mathrm{kg\,s^{-1}}$, soit **$+0{,}22\ \mathrm{kW}$** environ. Si la dérivation est prise en amont de P1 et que P1 n'alimente que l'évaporateur, elle ne traite que $0{,}40\ \mathrm{kg\,s^{-1}}$ et la valeur devient **$+0{,}19\ \mathrm{kW}$**. Le texte place la prise par rapport à WV1 ; c'est la position par rapport à **P1** qu'il faudrait contrôler sur le dessin complet.
+Sur la figure 3(a), le liquide sort du condenseur et traverse P1 avant d'atteindre le piquage d'injection. La pompe reçoit donc le débit total $\dot m_3=0{,}45\ \mathrm{kg\,s^{-1}}$. Il vient **$\mathcal P_{P1,R}=\dot m_3 w_P\simeq+0{,}22\ \mathrm{kW}$**.
 
 > [!PIEGE]
 > La faible puissance de la pompe **à ammoniac liquide** ne préjuge pas des puissances des pompes **à eau de mer**. Ces dernières traitent des débits beaucoup plus élevés.
@@ -474,7 +468,9 @@ Euler s'applique à $\vec V_2=U\vec u_x+\vec v_2$ :
 
 $$\rho_2\left[\partial_t\vec V_2+(\vec V_2\cdot\nabla)\vec V_2\right]=-\nabla p_2+\rho_2\vec g.$$
 
-Les dérivées de $U\vec u_x$ sont nulles. L'advection de $\vec v_2$ par $\vec v_2$ est du second ordre, mais l'advection de $\vec v_2$ par le vent uniforme, $U\partial_x\vec v_2$, reste du premier ordre. L'accélération linéarisée est donc $(\partial_t+U\partial_x)\nabla\varphi_2$. Comme $U$ est constant, cet opérateur commute avec le gradient, et il vient
+Les dérivées de $U\vec u_x$ sont nulles. L'advection de la perturbation par elle-même est du second ordre. L'advection de la perturbation par le vent uniforme, $U\partial_x\vec v_2$, reste du premier ordre.
+
+L'accélération linéarisée est donc $(\partial_t+U\partial_x)\nabla\varphi_2$. Comme $U$ est constant, cet opérateur commute avec le gradient, et il vient
 
 $$\boxed{\partial_t\varphi_2+U\partial_x\varphi_2+\frac{p_2}{\rho_2}+gz=C_2(t)}.$$
 
@@ -491,7 +487,7 @@ Les équations dans le volume ne suffisent pas à déterminer les modes. Il faut
 
 #### Solution
 
-L'écoulement étant plan et potentiel, $u_1=\partial_x\varphi_1$ et $w_1=\partial_z\varphi_1$. Le fond est le plan $z=-h$, de normale verticale. L'eau ne le traverse pas, donc sa vitesse normale y est nulle :
+L'écoulement étant plan et potentiel, $\vec v_1=(\partial_x\varphi_1,0,\partial_z\varphi_1)$ dans la base du sujet. Le fond est le plan $z=-h$, de normale verticale. L'eau ne le traverse pas, donc sa vitesse normale y est nulle :
 
 $$\boxed{\partial_z\varphi_1(x,-h,t)=0}.$$
 
@@ -719,12 +715,11 @@ Les célérités dépendent de $k$, la houle est donc **dispersive**. On a en pa
 
 Un paquet non dispersif se retrouve translaté sans changement de sa structure interne. Un élargissement de l'enveloppe manifeste des vitesses de groupe différentes selon les composantes. Même si cet élargissement est peu marqué sur la distance observée, un mouvement des crêtes à travers l'enveloppe distingue déjà vitesse de phase et vitesse de groupe.
 
-Pour reconnaître **le paquet de houle profonde** allant vers la droite, on dispose de deux tests :
+Sur la figure 5, **les deux enveloppes s'élargissent** de $t_r=0$ à $t_r=400$. Les deux cas sont donc dispersifs.
 
-1. Les crêtes doivent avancer vers l'avant du paquet : près de $k_0$, elles se déplacent environ deux fois plus vite que son centre.
-2. Puisque $c_g(k)$ décroît avec $k$, les composantes de plus grande longueur d'onde arrivent en tête ; les oscillations plus serrées restent en queue lors de l'étalement.
+En eau profonde, $c_g(k)$ décroît avec $k$. Les composantes de plus grande longueur d'onde se déplacent plus vite et se retrouvent à droite, à l'avant du paquet.
 
-Sur les figures complètes, il faudrait appliquer le premier diagnostic de dispersion **à chacune**, puis vérifier le sens du tri des longueurs d'onde pour les départager. Ici seuls les axes et les dates sont extraits : on ne peut conclure que les deux dessins montrent effectivement une dispersion, ni attribuer avec certitude la bonne lettre. Le décalage vertical des tracés correspondant à des dates différentes n'est pas, en lui-même, un indice de dispersion.
+Pour la figure 5(b), à $t_r=400$, les crêtes à l'arrière sont espacées d'environ 5 unités de $x_r$ (vers 104, 109 et 114). À l'avant, l'écart est de 8 à 9 unités (crêtes vers 134, 142 et 151). Dans 5(a), l'écart entre crêtes diminue quand $x_r$ augmente. **La figure 5(b) correspond donc à la houle en eau profonde.**
 
 ### Q45
 > [!INDICATION]
@@ -732,7 +727,7 @@ Sur les figures complètes, il faudrait appliquer le premier diagnostic de dispe
 
 #### Solution
 
-Si $kh\ll1$, alors $\tanh(kh)=kh+O((kh)^3)$. Au premier ordre utile, $\omega^2=gh\,k^2$. Pour une onde progressive vers la droite, $\omega=k\sqrt{gh}$. On obtient donc
+Si $kh\ll1$, alors $\tanh(kh)=kh+O((kh)^3)$. Au premier ordre utile, $\omega^2=gh\,k^2$. Pour une onde progressive vers la droite, $\omega=k\sqrt{gh}$. Le quotient $c_\varphi=\omega/k$ et la dérivée $c_g=\mathrm d\omega/\mathrm dk$ donnent donc
 
 $$\boxed{c_\varphi=c_g=\sqrt{gh}}.$$
 
@@ -746,11 +741,15 @@ $$\boxed{c_\varphi=c_g=\sqrt{gh}}.$$
 
 Chaque composante vers la droite dépend de $x-ct$ avec la même valeur de $c$. Leur somme garde donc exactement sa forme au cours du déplacement. Sur le DR, il faut **recopier le profil entier** : même largeur de l'enveloppe gaussienne, même hauteur du maximum, même nombre d'oscillations, mêmes positions des crêtes relativement au centre.
 
-Si le centre initial est en $a$, la translation demandée est de $150-a$ unités réduites vers la droite :
+Le centre initial est en $x_r=0$, comme sur la figure 5 à $t_r=0$. La translation demandée est donc de $150$ unités réduites vers la droite.
 
-$$\eta(x_r,300)=\eta(x_r-150+a,0).$$
+$$\boxed{\eta(x_r,300)=\eta(x_r-150,0)}.$$
 
-En particulier, si le dessin initial est centré en 0, il suffit de le déplacer de 150 unités. Il n'y a ni élargissement du paquet ni glissement de la porteuse sous l'enveloppe.
+Sur le DR6, utiliser la ligne de référence repérée $t_r=300$. Le tableau indique les principaux points à reporter, avec $A$ la hauteur de la crête centrale mesurée depuis cette ligne. Chaque crête et chaque creux gardent le même écart à la ligne de référence que sur le profil initial.
+
+| $x_r$ | 144 | 147 | 150 | 153 | 156 |
+|---|---:|---:|---:|---:|---:|
+| Écart à la ligne de référence divisé par $A$ | $0{,}4$ | $-0{,}8$ | $1$ | $-0{,}8$ | $0{,}4$ |
 
 ## VII — Réfraction de la houle par la bathymétrie
 
@@ -816,36 +815,28 @@ Avec $y(0)=0$, la solution est la primitive de $f$ nulle en 0. Pour l'angle choi
 
 #### Solution
 
-Sur $[x_n,x_{n+1}]$, l'incrément exact est l'intégrale de $f$. En remplaçant $f$ par sa valeur à gauche de l'intervalle, on obtient la méthode d'Euler explicite :
+Sur $[x_n,x_{n+1}]$, l'incrément exact est l'intégrale de $f$. On l'approche par l'aire $p f(x_{n+1})$ d'un rectangle, ce qui utilise l'abscisse suivante déjà calculée dans le DR7.
 
-$$\boxed{y_{n+1}=y_n+p f(x_n)},$$
+$$\boxed{y_{n+1}=y_n+p f(x_{n+1})},$$
 
 avec $x_n=np$, $p=h_0/(N\beta)$ et $y_0=0$. Ici la longueur totale en abscisse est $2/0{,}01=200\ \mathrm m$ et le pas est donc $200/N$ mètres.
 
-La pente et la mise à jour ci-dessous donnent les opérations à reporter dans le programme. Le DR7 n'étant pas reproduit, les noms de variables sont locaux à cette version :
+La fonction de pente utilise les variables du DR7. On introduit le sinus local dans une variable intermédiaire pour restituer le quotient de Q50.
 
 ```python
-from math import pi, sin, sqrt
-
-def trajectoire(N):
-    h0 = 2.0
-    beta = 0.01
-    theta0 = 2*pi/5
-    p = h0 / (N*beta)
-
-    def f(x):
-        u = max(0.0, 1.0 - beta*x/h0)
-        sin_theta = sin(theta0) * sqrt(u)
-        return sin_theta / sqrt(1.0 - sin_theta**2)
-
-    X = [n*p for n in range(N+1)]
-    Y = [0.0] * (N+1)
-    for n in range(N):
-        Y[n+1] = Y[n] + p*f(X[n])
-    return X, Y
+def f(x):
+    s = mt.sin(theta0) * mt.sqrt(1 - beta * x / h0)
+    return s / mt.sqrt(1 - s**2)
 ```
 
-La borne `max` évite seulement qu'un arrondi au voisinage du dernier point ne crée un petit argument négatif ; le domaine physique ne s'étend pas au-delà du rivage. Un contrôle de convergence consiste à doubler $N$ et à vérifier que l'ordonnée finale se stabilise. Pour l'incidence donnée, la courbe doit monter de moins en moins vite. Si le quadrillage du programme affecte à chaque tranche la pente à son **bord droit**, la variante des rectangles à droite utilise $p f(x_{n+1})$ ; elle converge vers la même intégrale.
+Dans la boucle, l'affectation à compléter est celle de l'ordonnée, à la ligne 20 du DR7. Elle suit le calcul de l'abscisse suivante. La ligne 22 citée dans l'énoncé ajoute cette ordonnée à `Y`.
+
+```python
+x = X[n] + p
+y = Y[n] + p * f(x)
+```
+
+Avec $N=200$, le dernier appel à la fonction de pente se fait en $x=200\ \mathrm m$, où le sinus local s'annule et où la pente vaut bien zéro.
 
 ### Q52
 > [!INDICATION]
@@ -855,11 +846,21 @@ La borne `max` évite seulement qu'un arrondi au voisinage du dernier point ne c
 
 Une équiphase a pour normale le vecteur d'onde local. Sur le graphique, placer quelques points sur le rayon de Q51 et tracer en chacun une courte portion de crête **perpendiculaire** au rayon. Pour prolonger correctement ces portions, imaginer les rayons voisins obtenus par translation selon $Oy$ : un front doit les couper tous orthogonalement. Il ne s'agit donc pas, en général, de prolonger chaque petite portion par une droite sur toute la figure.
 
-On peut même spécifier complètement la construction sans le DR8. Au même $x$, tous les rayons ont le même angle $\theta(x)$. Leurs trajectoires ont pour pente $\tan\theta(x)$ ; les crêtes ont donc pour pente $-\cot\theta(x)$. La crête choisie pour passer par $(x_*,y_*)$ suit localement, puis de proche en proche,
+Sur le DR8, l'abscisse est $x$ et l'ordonnée est $y$, en mètres. À abscisse fixée, tous les rayons ont le même angle $\theta(x)$.
 
-$$y_{\rm crête}(x)=y_*-\int_{x_*}^{x}\cot\theta(\xi)\,\mathrm d\xi.$$
+Leurs trajectoires ont pour pente $\tan\theta(x)$ et les crêtes ont donc pour pente $-\cot\theta(x)$. Le front passant par $(x_*,y_*)$ suit alors la courbe d'équation
 
-Prendre plusieurs points de passage successifs sur le rayon donne plusieurs positions de crête. Près du rivage, $\theta\to0$ : les rayons deviennent presque horizontaux sur le graphique, les crêtes presque verticales, **parallèles aux isobathes $x=\mathrm{constante}$ et donc au rivage rectiligne du modèle**. La période ne change pas sur ce fond fixe ; la célérité diminue et la distance entre deux crêtes mesurée selon la normale diminue. Ce mécanisme explique l'orientation de la houle près d'une côte telle que celle évoquée par la figure 6.
+$$y_{\text{crête}}(x)=y_*-\int_{x_*}^{x}\cot\theta(\xi)\,\mathrm d\xi.$$
+
+On prend par exemple les points du rayon aux abscisses $55$, $115$ et $155\ \mathrm m$. En intégrant la pente de chaque front de part et d'autre de son point d'intersection, on trouve les points suivants à relier par trois courbes.
+
+| Front | Points $(x,y)$ à relier, en mètres |
+|---|---|
+| Premier | (0, 138), (25, 127), (55, 108), (75, 92), (100, 68), (125, 37), (145, 6) |
+| Deuxième | (95, 195), (115, 171), (140, 135), (160, 98), (180, 47), (190, 9) |
+| Troisième | (155, 197), (165, 176), (175, 150), (185, 118), (195, 71), (199, 34), (200, 5) |
+
+Près du rivage, $\theta\to0$. Les rayons deviennent presque horizontaux sur le graphique, les crêtes presque verticales, **parallèles aux isobathes $x=\mathrm{constante}$ et donc au rivage rectiligne du modèle**. La fréquence est conservée sur ce fond fixe. Comme la célérité diminue, la longueur d'onde diminue aussi. Sur la figure 6, on observe que les lignes d'écume se courbent et épousent de plus en plus l'orientation du littoral à son voisinage.
 
 ## Bilan
 
