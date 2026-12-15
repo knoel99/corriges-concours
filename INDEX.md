@@ -4314,6 +4314,8 @@
 | 2024 | Mines-Ponts | MP | Informatique | [md](2024/mines-ponts/mines-ponts_mp_informatique_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_mp_informatique_2024/guide.md) |
 | 2025 | Mines-Ponts | MP | Informatique | [md](2025/mines-ponts/mines-ponts_mp_informatique_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_mp_informatique_2025/guide.md) |
 | 2026 | Mines-Ponts | MP | Informatique | [md](2026/mines-ponts/mines-ponts_mp_informatique_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_mp_informatique_2026/guide.md) |
+| 2016 | Mines-Ponts | MP | Langue vivante | [md](2016/mines-ponts/mines-ponts_mp_langue-vivante_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_langue-vivante_2016/guide.md) |
+| 2017 | Mines-Ponts | MP | Langue vivante | [md](2017/mines-ponts/mines-ponts_mp_langue-vivante_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_mp_langue-vivante_2017/guide.md) |
 | 2020 | Mines-Ponts | MP | Langue vivante | [md](2020/mines-ponts/mines-ponts_mp_langue-vivante_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_mp_langue-vivante_2020/guide.md) |
 | 2015 | Mines-Ponts | MP | Maths 1 | [md](2015/mines-ponts/mines-ponts_mp_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_mp_maths-1_2015/guide.md) |
 | 2016 | Mines-Ponts | MP | Maths 1 | [md](2016/mines-ponts/mines-ponts_mp_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_mp_maths-1_2016/guide.md) |
@@ -4411,6 +4413,8 @@
 | 2024 | Mines-Ponts | PC | Chimie | [md](2024/mines-ponts/mines-ponts_pc_chimie_2024/brut.md) | [md](2024/mines-ponts/mines-ponts_pc_chimie_2024/guide.md) |
 | 2025 | Mines-Ponts | PC | Chimie | [md](2025/mines-ponts/mines-ponts_pc_chimie_2025/brut.md) | [md](2025/mines-ponts/mines-ponts_pc_chimie_2025/guide.md) |
 | 2026 | Mines-Ponts | PC | Chimie | [md](2026/mines-ponts/mines-ponts_pc_chimie_2026/brut.md) | [md](2026/mines-ponts/mines-ponts_pc_chimie_2026/guide.md) |
+| 2016 | Mines-Ponts | PC | Langue vivante | [md](2016/mines-ponts/mines-ponts_pc_langue-vivante_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_langue-vivante_2016/guide.md) |
+| 2017 | Mines-Ponts | PC | Langue vivante | [md](2017/mines-ponts/mines-ponts_pc_langue-vivante_2017/brut.md) | [md](2017/mines-ponts/mines-ponts_pc_langue-vivante_2017/guide.md) |
 | 2020 | Mines-Ponts | PC | Langue vivante | [md](2020/mines-ponts/mines-ponts_pc_langue-vivante_2020/brut.md) | [md](2020/mines-ponts/mines-ponts_pc_langue-vivante_2020/guide.md) |
 | 2015 | Mines-Ponts | PC | Maths 1 | [md](2015/mines-ponts/mines-ponts_pc_maths-1_2015/brut.md) | [md](2015/mines-ponts/mines-ponts_pc_maths-1_2015/guide.md) |
 | 2016 | Mines-Ponts | PC | Maths 1 | [md](2016/mines-ponts/mines-ponts_pc_maths-1_2016/brut.md) | [md](2016/mines-ponts/mines-ponts_pc_maths-1_2016/guide.md) |
