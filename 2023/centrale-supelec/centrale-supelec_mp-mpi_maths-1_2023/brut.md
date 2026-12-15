@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Sur le calcul ombral** — L’épreuve dure 4 heures, calculatrice autorisée. Les 49 questions conduisent de trois exemples d’opérateurs sur les polynômes à une formule de duplication des polynômes de Laguerre de paramètre $-1$. La partie II caractérise les opérateurs qui commutent aux translations ; la partie III construit les bases adaptées aux opérateurs delta ; la partie IV utilise ces bases et la dérivée de Pincherle.
@@ -119,7 +121,9 @@ $$\boxed{p(X+a)=\sum_{k=0}^{\deg p}\frac{a^k}{k!}p^{(k)}(X)}$$
 ### Q14
 #### Solution
 
-On a $(Je_k)(0)=\int_0^1 t^k/k!\,dt=1/(k+1)!$. Par Q11, pour $p\in\mathbb R[X]$,
+Si $\mathbb K=\mathbb C$, on prolonge $J$ par $Jp=\int_0^1 p(X+t)\,dt$, en intégrant coefficient par coefficient. Le calcul de Q6 montre que ce prolongement commute aussi avec les translations complexes.
+
+On a $(Je_k)(0)=\int_0^1 t^k/k!\,dt=1/(k+1)!$. Par Q11, pour $p\in\mathbb K[X]$,
 $$\boxed{Jp=\sum_{k\geq0}\frac{p^{(k)}}{(k+1)!}}$$
 
 ### Q15
@@ -171,7 +175,11 @@ La somme commence donc à $k=1$.
 
 Posons
 $$\boxed{U=\sum_{j\geq0}\alpha_{j+1}D^j}$$
-Alors $DU=T$. Par Q9, $U$ est shift-invariant ; il est inversible par Q18 car $U1=\alpha_1\neq0$. Pour tout autre facteur shift-invariant $V$, les coefficients de $DV$ sont ceux de $V$ décalés d’un rang : Q10 impose $V=U$. Pour $T=D$, **$U=I$** ; pour $T=L$, **$U=(D-I)^{-1}$** par Q15 et Q19.
+Pour tout polynôme $p$, la somme définissant $Up$ est finie. En appliquant $D$ à ses termes puis en réindexant, on retrouve $Tp$, donc $DU=T$.
+
+Par Q9, $U$ est shift-invariant. Il est inversible par Q18 car $U1=\alpha_1\neq0$. Pour tout autre facteur shift-invariant $V$, le même calcul sur chaque polynôme montre que les coefficients de $DV$ sont ceux de $V$ décalés d’un rang. Q10 impose $V=U$.
+
+Pour $T=D$, **$U=I$**. Pour $T=L$, **$U=(D-I)^{-1}$** par Q15 et Q19.
 
 ### Q22
 #### Solution
