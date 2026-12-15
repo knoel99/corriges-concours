@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 avril 2022 dure **quatre heures sans calculatrice**. Elle comprend deux parties indépendantes. La numérotation imprimée reprend à 1.1 en seconde partie.
@@ -250,36 +252,36 @@ La droite de dépense minimale touche l’isoquante en un point unique. Les pent
 
 $$\boxed{\sqrt{\frac{k}{\ell}}=\frac{w}{r}}.$$
 
-Pour les dessins, on choisit à titre d’illustration $\bar y=6$ et $w=1$. Avec $r=2$, l’isocoût minimal (`o`) de dépense 24 touche l’isoquante (`*`) en **A de coordonnées $(16,4)$**. Le dessin est limité aux 24 premières unités sur chaque axe.
+Pour les dessins, on choisit à titre d’illustration $\bar y=6$ et $w=1$. Avec $r=2$, l’isocoût minimal (`o`) de dépense 24 touche l’isoquante (`*`) en **A de coordonnées $(16,4)$**. Le tracé schématique est limité aux 24 premières unités sur chaque axe.
 
 ```text
-  k ^
- 24 |  *
-    |   *
- 22 |   *
-    |    *
- 20 |     *
-    |     *
- 18 |      *
-    |       *
- 16 |        *
-    |         *
- 14 |          *
-    |           *
- 12 |o            *
-    |    o         *
- 10 |        o       *
-    |            o     *
-  8 |                o   *
-    |                    o *
-  6 |                        o *
-    |                            o *
-  4 |                                A *
-    |                                    o *
-  2 |                                        o * *
-    |                                            o * *
-  0 +------------------------------------------------o-> l
-     0       4       8      12      16      20      24
+   k ^
+ 24  | *
+     |  *
+ 22  |  *
+     |   *
+ 20  |    *
+     |    *
+ 18  |     *
+     |      *
+ 16  |       *
+     |        *
+ 14  |         *
+     |          *
+ 12  o            *
+     |   o         *
+ 10  |       o       *
+     |           o     *
+  8  |               o   *
+     |                   o  *
+  6  |                       o*
+     |                           *
+  4  |                               A
+     |                                   *
+  2  |                                       o *
+     |                                           o   *
+  0  +-----------------------------------------------o> l
+     0       4       8       12      16      20      24
 ```
 
 Pour refaire le tracé, placer les extrémités $(0,36)$ et $(36,0)$ de l’isoquante. Entre elles, placer $(4,16)$, $(9,9)$ et $(16,4)$.
@@ -299,36 +301,36 @@ L’isocoût relie $(0,12)$ à $(24,0)$. En A, sa pente et celle de la courbe va
 
 En effet, la part $r/(w+r)$ diminue et la part $w/(w+r)$ augmente dans les racines des demandes de Q1.8. Le producteur utilise **moins de travail et plus de capital**. Le coût minimal diminue puisque l’ancien panier, qui contient du capital, coûte déjà moins cher.
 
-Dans le même exemple, si $r$ passe de 2 à $1/2$, la firme passe de A à **B de coordonnées $(4,16)$**. Le nouvel isocoût (`+`) de dépense 12 et l’ancien (`o`) sont tangents à l’isoquante (`*`) en deux points différents.
+Dans le même exemple, si $r$ passe de 2 à $1/2$, la firme passe de A à **B de coordonnées $(4,16)$**. Le nouvel isocoût (`+`) de dépense 12 et l’ancien (`o`) sont tangents à l’isoquante (`*`) en deux points différents. Les deux isocoûts se croisent en $(8,8)$, repéré par `x`.
 
 ```text
-  k ^
- 24 |+ *
-    | + *
- 22 |  +*
-    |   +*
- 20 |    +*
-    |     +
- 18 |      *
-    |       +
- 16 |        B
-    |         +
- 14 |          *
-    |           +
- 12 |o           +*
-    |    o        +*
- 10 |        o     + *
-    |            o  +  *
-  8 |                +   *
-    |                 +  o *
-  6 |                  +     o *
-    |                   +        o *
-  4 |                    +           A *
-    |                     +              o *
-  2 |                      +                 o * *
-    |                       +                    o * *
-  0 +------------------------+-----------------------o-> l
-     0       4       8      12      16      20      24
+   k ^
+ 24  + *
+     |+ *
+ 22  | +*
+     |  +*
+ 20  |   +*
+     |    *
+ 18  |     *
+     |      *
+ 16  |       B
+     |        *
+ 14  |         *
+     |          *
+ 12  o           +*
+     |   o        +*
+ 10  |       o     + *
+     |           o  +  *
+  8  |               x   *
+     |                +  o  *
+  6  |                 +     o*
+     |                  +        *
+  4  |                   +           A
+     |                    +              *
+  2  |                     +                 o *
+     |                      +                    o   *
+  0  +-----------------------+-----------------------o> l
+     0       4       8       12      16      20      24
 ```
 
 À budget inchangé, la droite passerait par $(24,0)$ et $(0,48)$. La ramener parallèlement vers l’origine jusqu’au contact en B. Elle coupe alors les axes en $(12,0)$ et $(0,24)$.
@@ -396,39 +398,39 @@ L’élasticité du coût par rapport à la production est le rapport du coût m
 
 Les plafonds délimitent un rectangle de sommet supérieur droit $(\bar\ell,\bar k)$. Seul l’arc de l’isoquante situé dans ce rectangle est admissible pour produire exactement $\bar y$. Le sommet supérieur droit produit strictement plus que la cible. Au minimum, la firme ne peut donc pas épuiser simultanément les deux stocks.
 
-Chaque stock est ici limité à 16 unités. Les étoiles marquent l’arc admissible et les points fins ses prolongements exclus. Les lettres a, b et t repèrent les isocoûts qui passent respectivement par A, B et T.
+Chaque stock est ici limité à 16 unités. Les étoiles marquent l’arc admissible et les points fins ses prolongements exclus. Les lettres a, b et t repèrent les isocoûts qui passent respectivement par A, B et T. Le symbole `x` marque le croisement de deux isocoûts.
 
 ```text
-  k ^
- 20 |     .                          |
-    |     .                          |
- 18 |      .                         |
-    |       .                        |
- 16 |--------B-----------------------+--------
-    |      t  *                      |
- 14 |         b*                     |
-    |          t*                    |
- 12 |          b  *                  |
-    |              t                 |
- 10 |           b    *               |
-    |                  T             |
-  8 |a           b       *           |
-    |        a             t         |
-  6 |             b  a       * *     |
-    |                        a t * * |
-  4 |              b                 A .
-    |                              t |   . .
-  2 |               b                |       .
-    |                                |
-  0 +----------------b---------------|---------> l
-     0       4       8      12      16      20
+   k ^
+ 20  |    .b
+     |    . b
+ 18  t     .b
+     | t    .b
+ 16  |---t---B-----------------------+
+     |     t  *                      |
+ 14  |       tb*                     |
+     |         x*                    |
+ 12  |         b t*                  |
+     |          b  *                 |
+ 10  |          b    *               |
+     |           b     T             |
+  8  a           b       *           |
+     |       a    b        t*        |
+  6  |            b  a       t*      |
+     |             b         a t *   |
+  4  |             b             t   A
+     |              b              t |   .   a
+  2  |              b                t       .
+     |               b               | t
+  0  +---------------b---------------+---t----> l
+     0       4       8       12      16      20
 ```
 
 Pour un salaire unitaire et une production de 6, chaque prix du capital donne un seul minimum.
 
-- **B, plafond de capital.** Pour $r=1/4$, l’isocoût $\ell+k/4=8$ touche l’arc à son extrémité $(4,16)$.
+- **B, plafond de capital.** Pour $r=1/4$, l’isocoût minimal $\ell+k/4=8$ rencontre l’arc à son extrémité $(4,16)$.
 - **T, tangence intérieure.** Pour $r=1$, l’isocoût $\ell+k=18$ est tangent à la courbe en $(9,9)$.
-- **A, plafond de travail.** Pour $r=4$, l’isocoût $\ell+4k=32$ touche l’arc à son extrémité $(16,4)$.
+- **A, plafond de travail.** Pour $r=4$, l’isocoût minimal $\ell+4k=32$ rencontre l’arc à son extrémité $(16,4)$.
 
 **Si la tangence libre est exclue, le minimum se déplace à l’extrémité de l’arc du côté de cette tangence.** Un plafond qui dépasse l’intersection de l’isoquante avec son axe ne retranche aucune portion de l’arc.
 
@@ -505,7 +507,7 @@ Une fois le salaire accepté, l’écart de gain entre un effort positif et l’
 
 $$G(w,e)-G(w,0)=-e^2.$$
 
-Elle est strictement négative pour tout effort positif. L’unique meilleure réponse à n’importe quel salaire fixe est donc
+Cet écart est strictement négatif pour tout effort positif. L’unique meilleure réponse à n’importe quel salaire fixe est donc
 
 $$\boxed{e^*(w)=0}.$$
 
@@ -865,7 +867,7 @@ Les gains matériels sont $G=0$ et $\pi=1\,875$. Les satisfactions altruistes so
 
 **Un altruisme partagé de poids unitaire permet de réaliser le premier rang.** Les deux objectifs se confondent alors avec $G+\pi$. Le salarié choisit l’effort 50 et la firme est indifférente au partage du surplus. Un salaire de 2 500 respecte la participation et réalise le profit de premier rang. Tout salaire entre 2 500 et 5 000 assure le même effort et deux gains matériels non négatifs.
 
-Si le salarié seul donne un poids unitaire au profit et si la firme garde un poids de moitié, l’effort reste de 50 et la firme choisit le salaire minimal de 2 500. Seul le partage change.
+Si le salarié donne un poids unitaire au profit et si la firme garde un poids de moitié, l’effort reste de 50 et le salaire minimal de 2 500 est l’unique offre optimale de la firme.
 
 ## Bilan
 
