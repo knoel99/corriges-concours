@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Droit et Économie du 12 mai 2022 dure quatre heures. Les deux parties sont indépendantes et valent chacune 10 points. Le candidat peut les traiter dans l’ordre de son choix en indiquant la partie traitée. Les questions 1 à 3 sont obligatoires en droit, avec un choix entre 4a et 4b. En économie, les questions 1 à 4 sont obligatoires, suivies d’une argumentation au choix entre 5a et 5b. Les quatre options sont traitées dans ce corrigé.
@@ -27,9 +29,9 @@ L’élevage, le restaurant et les pertes alléguées sont les mêmes en Q2 et Q
 
 #### Solution
 
-Richard et Nicole sont associés. Ils exploitent le restaurant dont ils ont fait l’acquisition il y a cinq ans. Jean exerce en son nom propre une activité d’élevage de chèvres, conformément à la réglementation. Les deux activités professionnelles sont exercées sur des sites voisins. L’exploitation agricole existait avant la création du restaurant.
+Richard et Nicole sont associés. Ils exploitent le restaurant dont ils ont fait l’acquisition il y a cinq ans. Jean exerce en son nom propre une activité d’élevage de chèvres, conformément à la réglementation. Les deux activités professionnelles sont exercées sur des sites voisins. L’exploitation agricole existait avant la création du restaurant. Richard utilise en cuisine les fromages produits par Jean.
 
-Jean a agrandi son troupeau pour faire face à la demande. Les bêlements sont devenus plus forts et les odeurs de l’élevage gênent la clientèle du restaurant. Richard et Nicole se prévalent d’une baisse de fréquentation et d’une baisse annuelle de 10 % du chiffre d’affaires relevée par l’expert-comptable. Les discussions avec Jean étant restées sans effet, Richard a fait constater les nuisances par huissier et a recueilli des témoignages de clients et des avis en ligne qui mettent en cause les odeurs.
+Jean a agrandi son troupeau pour faire face à la demande. Les bêlements sont devenus plus forts et les odeurs de l’élevage gênent la clientèle du restaurant. Richard et Nicole se prévalent d’une baisse de fréquentation et d’une baisse annuelle de 10 % du chiffre d’affaires relevée par l’expert-comptable. Les discussions avec Jean étant restées sans effet, Richard a fait constater les nuisances par huissier et a recueilli des témoignages de clients et des avis en ligne qui mettent en cause les odeurs. Ces avis négatifs peuvent aussi porter atteinte à l’image du restaurant.
 
 **Les restaurateurs invoquent un trouble anormal du voisinage et souhaitent obtenir la réparation du préjudice économique qu’ils attribuent à l’aggravation des nuisances.**
 
@@ -49,11 +51,13 @@ Jean a agrandi son troupeau pour faire face à la demande. Les bêlements sont d
 
 #### Solution
 
-En 2022, Richard et Nicole peuvent invoquer le principe jurisprudentiel selon lequel nul ne doit causer à autrui un trouble anormal du voisinage. Il permet d’engager la responsabilité civile extracontractuelle de l’auteur de nuisances sur le fondement du caractère excessif du trouble. Selon l’arrêt de Basse-Terre du 17 février 2020 (annexe 3), un trouble doit être anormal et persistant ou répétitif, même lorsqu’il provient d’une activité licite. L’article L. 214-2 du Code rural et de la pêche maritime garantit le droit de détenir des animaux sous réserve, notamment, des droits des tiers et des exigences de sécurité et d’hygiène publique (annexe 2).
+Les nuisances proviennent de l’élevage voisin et sont étrangères à l’exécution d’un éventuel contrat de vente de fromages. La responsabilité recherchée est donc extracontractuelle.
 
-En l’espèce, le champ est attenant à la ferme et borde le restaurant. Les restaurateurs invoquent l’augmentation du volume des bêlements et la présence d’odeurs après l’agrandissement du troupeau. La proximité et l’aggravation alléguée justifient d’examiner si ces nuisances dépassent ce qu’un voisin peut normalement supporter à cet endroit. Le constat d’huissier sert à objectiver les nuisances observées. Des témoignages concordants peuvent en préciser la provenance, la fréquence et l’intensité. L’arrêt de Chambéry du 3 janvier 2006 retient l’excès lié à de fortes odeurs provenant d’un poulailler proche. L’arrêt de Bordeaux du 29 février 1999 montre que la répétition et les horaires peuvent rendre un bruit animal anormal même à la campagne. L’arrêt de Paris du 8 janvier 2014 illustre la possibilité de faire cesser des nuisances établies sous astreinte (annexe 4).
+En 2022, Richard et Nicole peuvent invoquer le principe jurisprudentiel selon lequel nul ne doit causer à autrui un trouble anormal du voisinage. Il permet d’engager la responsabilité civile extracontractuelle de l’auteur de nuisances sur le fondement du caractère excessif du trouble, sans avoir à prouver une faute. Selon l’arrêt de Basse-Terre du 17 février 2020 (annexe 3), un trouble doit être anormal et persistant ou répétitif, même lorsqu’il provient d’une activité licite. L’article L. 214-2 du Code rural et de la pêche maritime garantit le droit de détenir des animaux sous réserve, notamment, des droits des tiers et des exigences de sécurité et d’hygiène publique (annexe 2).
 
-Les restaurateurs doivent aussi prouver un préjudice économique certain et directement lié au trouble. Le rapport comptable établit une baisse de 10 % du chiffre d’affaires dans l’année. Les avis et les témoignages de clients qui expliquent que les odeurs les dissuadent de revenir étayent le lien entre les nuisances et la désaffection de la clientèle. Les éléments comptables devront ensuite servir à isoler la perte imputable au trouble. En particulier, la perte de marge sur les ventes manquées tient compte des charges qui auraient été nécessaires à ces ventes et que l’établissement a économisées.
+En l’espèce, le champ est attenant à la ferme et borde le restaurant. Les restaurateurs invoquent l’augmentation du volume des bêlements et la présence d’odeurs après l’agrandissement du troupeau. L’antériorité de l’élevage ne suffit pas à écarter leur demande si les conditions d’exploitation ont changé au point d’aggraver les nuisances. La proximité et l’aggravation alléguée justifient d’examiner si ces nuisances dépassent ce qu’un voisin peut normalement supporter à cet endroit. Le constat d’huissier sert à objectiver les nuisances observées. Des témoignages concordants peuvent en préciser la provenance, la fréquence et l’intensité. L’arrêt de Chambéry du 3 janvier 2006 retient l’excès lié à de fortes odeurs provenant d’un poulailler proche. L’arrêt de Bordeaux du 29 février 1996, daté par erreur de 1999 dans l’annexe 4, montre que la répétition et les horaires peuvent rendre un bruit animal anormal même à la campagne. L’arrêt de Paris du 8 janvier 2014 illustre la possibilité de faire cesser des nuisances établies sous astreinte (annexe 4).
+
+Les restaurateurs doivent aussi prouver un préjudice économique certain et directement lié au trouble. La perte de marge est personnelle à l’exploitant et porte atteinte à un intérêt légitime, celui de tirer un revenu de son activité. Le rapport comptable établit une baisse de 10 % du chiffre d’affaires dans l’année. Les avis et les témoignages de clients qui expliquent que les odeurs les dissuadent de revenir étayent le lien entre les nuisances et la désaffection de la clientèle. Les éléments comptables devront ensuite servir à isoler la perte imputable au trouble. En particulier, la perte de marge sur les ventes manquées tient compte des charges qui auraient été nécessaires à ces ventes et que l’établissement a économisées. Une atteinte à l’image du restaurant ne pourrait être indemnisée séparément que si l’exploitant prouve un préjudice distinct de la perte de marge.
 
 L’article 1242 du Code civil pose notamment le principe de la responsabilité du fait des choses que l’on a sous sa garde. Pour l’animal, l’article 1243 prévoit une règle particulière (annexe 1). La responsabilité peut être recherchée auprès de son propriétaire ou de celui qui s’en sert pendant qu’il est à son usage, y compris lorsque l’animal était sous garde. Sur ce fondement, il faut établir le rôle causal des animaux et le préjudice qui en découle. Jean exploite le troupeau dont les bêlements et les odeurs sont en cause.
 
@@ -120,11 +124,13 @@ Le dommage est une atteinte qui peut être matérielle, corporelle ou morale. La
 Le droit prévoit plusieurs fondements pour désigner le responsable.
 
 - Entre parties à un contrat, l’inexécution ou la mauvaise exécution d’une obligation contractuelle peut engager la responsabilité du débiteur si elle cause un dommage au créancier.
-- Dans une situation extracontractuelle, l’article 1240 permet de demander réparation d’un dommage imputable à une faute. L’article 1243 du Code civil permet d’engager la responsabilité du propriétaire ou de l’utilisateur de l’animal dont le fait a causé le dommage, sans avoir à prouver une faute de ce dernier.
+- Dans une situation extracontractuelle, l’article 1240 permet de demander réparation d’un dommage imputable à une faute. L’article 1243 du Code civil permet à la victime qui établit qu’un animal a causé le dommage d’agir contre le propriétaire ou l’utilisateur de l’animal. Elle n’a pas à prouver que la personne mise en cause a commis une faute.
 
 La victime peut obtenir réparation par accord amiable ou par décision judiciaire. La **réparation en nature** vise à rétablir la situation, par exemple en remettant en état un bien endommagé. La **réparation par équivalent** consiste à verser des dommages-intérêts. La réparation intégrale couvre les postes de préjudice établis, y compris la perte subie et le gain manqué. Dans le cas du restaurant, la demande porte sur la perte d’exploitation imputable au trouble. Le juge peut, selon les circonstances, ordonner aussi une mesure destinée à faire cesser l’atteinte. L’article 9 du Code civil illustre cette possibilité pour une atteinte à la vie privée, en prévoyant des mesures de cessation en plus de la réparation du dommage.
 
 L’assurance de responsabilité peut verser l’indemnité dans les limites du risque garanti. Des fonds de garantie peuvent aussi indemniser certaines victimes dans les conditions fixées par la loi, par exemple en cas d’accident de la circulation causé par un conducteur non assuré.
+
+Si l’assureur de la victime lui rembourse les frais de réparation d’un bien endommagé, il peut exercer les droits de son assuré contre le tiers responsable à hauteur de la somme versée. C’est la subrogation. La victime peut réclamer la part restée à sa charge, sans être indemnisée deux fois pour la même perte.
 
 **Le droit organise donc la preuve et l’évaluation du préjudice, la détermination du responsable et les modalités d’indemnisation.**
 
@@ -185,7 +191,12 @@ La hiérarchie reste la même. Le taux des 25–49 ans est le plus élevé et ce
 > [!INDICATION]
 > Complétez avec l’annexe 4. Pour une entreprise, par quel mécanisme une baisse de cotisations peut-elle influer sur la décision de recruter ?
 
+> [!INDICATION]
+> Dans les annexes 2 et 3, quelles mesures les pouvoirs publics ont-ils prises face à la crise de 2020 ?
+
 #### Solution
+
+En 2020, l’État a étendu le recours au chômage partiel pour indemniser les heures non travaillées et préserver les emplois (annexe 2). L’annexe 3 mentionne les mesures d’urgence de soutien aux entreprises et aux salariés, chiffrées par le ministre à 470 milliards d’euros fin juillet, puis le plan de relance annoncé en septembre pour favoriser les créations d’emplois.
 
 Les mesures **actives** cherchent à améliorer l’accès à l’emploi et à développer les possibilités d’embauche. Les mesures **passives** protègent le revenu en cas d’absence d’emploi ou accompagnent le retrait du marché du travail. Les exemples des annexes 4 et 5 se comprennent à partir de leur objectif immédiat.
 
@@ -200,7 +211,7 @@ Les mesures **actives** cherchent à améliorer l’accès à l’emploi et à d
 | Allocations de chômage et de solidarité | Remplacer une partie du revenu en l’absence d’emploi. |
 | Préretraites | Accompagner financièrement une sortie anticipée de l’activité. |
 
-Les six premières lignes relèvent de l’action sur l’accès à l’emploi ou sur les embauches. Les deux dernières correspondent à la logique passive. Le soutien au revenu en cas d’absence d’emploi représente 45 139 millions d’euros sur les 66 282 millions de dépenses ciblées en 2017, soit environ 68 % (annexe 5). Cet écart renseigne sur le poids budgétaire des mesures.
+Les six premières lignes relèvent de l’action sur l’accès à l’emploi ou sur les embauches. Les deux dernières correspondent à la logique passive. Le soutien au revenu en cas d’absence d’emploi représente 45 139 millions d’euros sur les 66 282 millions de dépenses ciblées en 2017, soit environ 68 % (annexe 5). Cette part se calcule en divisant 45 139 par 66 282 puis en multipliant le résultat par 100.
 
 > [!PIEGE]
 > Classez les dispositifs selon leur fonction. L’allocation d’aide au retour à l’emploi remplace un revenu. L’allocation d’aide au retour à l’emploi-formation soutient le demandeur d’emploi pendant une formation destinée à améliorer ses chances d’insertion. L’annexe 5 la rattache aux dépenses de formation.
@@ -213,11 +224,16 @@ Les six premières lignes relèvent de l’action sur l’accès à l’emploi o
 > [!INDICATION]
 > Distinguez l’effet immédiat sur les heures non travaillées ou l’activité et la finalité de maintien ou de création de postes.
 
+> [!INDICATION]
+> Reprenez les exemples de la Q3. Comment distinguer une aide ciblée au recrutement d’une mesure qui stimule la demande dans l’ensemble de l’économie ?
+
 #### Solution
 
-**Le chômage partiel a une composante passive d’indemnisation.** Lors d’une réduction temporaire de la durée du travail, le salarié perçoit une indemnité pour les heures chômées. Le dispositif français décrit pour avril 2020 correspond à un taux de remplacement d’environ 84 % du salaire net (annexe 2). La prise en charge publique d’une partie du coût soulage la trésorerie de l’employeur et permet de conserver le lien d’emploi. L’instrument soutient ainsi le revenu et vise à éviter que des réductions d’horaires deviennent des suppressions de postes.
+L’aide à l’embauche des moins de 26 ans, instaurée en août 2020, relève des **politiques actives de l’emploi**. Elle réduit, sous certaines conditions, le coût du recrutement pour l’employeur. Elle facilite l’accès à l’emploi, tout comme la formation et les contrats aidés cités en Q3.
 
-**Le plan de relance du 3 septembre 2020 est une politique budgétaire de relance qui poursuit un objectif actif de création d’emplois.** L’État mobilise 100 milliards d’euros, dont 40 milliards de contributions européennes (annexe 3). À court terme, le redémarrage de la demande et de l’investissement peut augmenter les débouchés des entreprises. Si celles-ci produisent davantage et ont besoin de main-d’œuvre, elles peuvent embaucher. Le plan vise aussi à transformer l’économie, ce qui lui donne une dimension de plus long terme. On parle ici d’un soutien à l’emploi par la politique économique générale.
+**Le chômage partiel relève des politiques passives de l’emploi par sa fonction d’indemnisation.** Lors d’une réduction temporaire de la durée du travail, le salarié perçoit une indemnité pour les heures chômées. Le dispositif français décrit pour avril 2020 correspond à un taux de remplacement d’environ 84 % du salaire net (annexe 2). La prise en charge publique d’une partie du coût soulage la trésorerie de l’employeur et permet de conserver le lien d’emploi. L’instrument soutient ainsi le revenu et vise à éviter que des réductions d’horaires deviennent des suppressions de postes.
+
+**Le plan de relance du 3 septembre 2020 agit sur le chômage conjoncturel par la politique budgétaire.** L’État mobilise 100 milliards d’euros, dont 40 milliards de contributions européennes (annexe 3). À court terme, le redémarrage de la demande et de l’investissement peut augmenter les débouchés des entreprises. Si celles-ci produisent davantage et ont besoin de main-d’œuvre, elles peuvent embaucher. Le plan vise aussi à transformer l’économie, ce qui lui donne une dimension de plus long terme. On parle ici d’un soutien à l’emploi par la politique économique générale.
 
 > [!METHODE]
 > Pour justifier le classement, nommez le mécanisme puis son effet attendu. Un transfert qui indemnise les heures perdues et une relance qui accroît les débouchés peuvent tous deux soutenir l’emploi, par des voies différentes.

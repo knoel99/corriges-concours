@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Droit et Économie du 12 mai 2022 dure quatre heures. Elle comporte deux parties indépendantes, chacune sur 10 points. En droit, il faut qualifier les faits et argumenter pour les deux parties à un litige de voisinage. En économie, il faut comparer des indicateurs puis analyser les politiques de l’emploi à partir de la crise de 2020.
@@ -16,9 +18,9 @@ Le jour de l’épreuve, le candidat traite les deux parties et choisit entre le
 
 #### Solution
 
-Richard et Nicole se sont associés pour acquérir, il y a cinq ans, le restaurant qu’ils exploitent. Jean, exploitant agricole en nom propre, élève des chèvres sur l’exploitation voisine en conformité avec la réglementation. Son exploitation est antérieure à la création du restaurant.
+Richard et Nicole se sont associés pour acquérir, il y a cinq ans, le restaurant qu’ils exploitent. Jean, exploitant agricole en nom propre, élève des chèvres sur l’exploitation voisine en conformité avec la réglementation. Son exploitation est antérieure à la création du restaurant. Richard utilise en cuisine les fromages produits par Jean.
 
-L’agrandissement du troupeau a intensifié les nuisances sonores et olfactives que Richard et Nicole imputent à l’élevage. La fréquentation du restaurant a baissé et un rapport d’expert-comptable constate une diminution de 10 % du chiffre d’affaires sur l’année. À la suite de discussions infructueuses avec Jean, Richard a fait dresser un constat d’huissier et recueilli des témoignages de clients ainsi que des avis en ligne mettant en cause les odeurs.
+L’agrandissement du troupeau a intensifié les nuisances sonores et olfactives que Richard et Nicole imputent à l’élevage. La fréquentation du restaurant a baissé et un rapport d’expert-comptable constate une diminution de 10 % du chiffre d’affaires sur l’année. À la suite de discussions infructueuses avec Jean, Richard a fait dresser un constat d’huissier et recueilli des témoignages de clients ainsi que des avis en ligne mettant en cause les odeurs. Ces avis négatifs peuvent aussi porter atteinte à l’image du restaurant.
 
 **Richard et Nicole invoquent un trouble anormal du voisinage et cherchent à obtenir réparation du préjudice économique subi dans l’exploitation du restaurant.**
 
@@ -26,11 +28,13 @@ L’agrandissement du troupeau a intensifié les nuisances sonores et olfactives
 
 #### Solution
 
-La responsabilité civile extracontractuelle pour trouble anormal du voisinage peut être engagée lorsque des nuisances durables ou répétées excèdent les inconvénients ordinaires du voisinage et causent un préjudice. La cour d’appel de Basse-Terre l’apprécie même lorsque l’activité à l’origine du trouble est licite (annexe 3). L’article L. 214-2 du Code rural et de la pêche maritime subordonne par ailleurs le droit de détenir des animaux au respect des droits des tiers (annexe 2).
+Les nuisances proviennent de l’élevage voisin et sont étrangères à l’exécution d’un éventuel contrat de vente de fromages. La responsabilité recherchée est donc extracontractuelle.
 
-Richard et Nicole peuvent faire valoir que les bêlements se sont intensifiés et que les odeurs atteignent leur restaurant depuis l’agrandissement du troupeau. Ils peuvent s’appuyer sur le constat d’huissier et les témoignages pour établir l’intensité, la répétition et la provenance des nuisances. La cour d’appel de Chambéry a ainsi reconnu un trouble excessif lié à de fortes odeurs provenant d’un poulailler voisin, en milieu rural (annexe 4).
+La responsabilité civile extracontractuelle pour trouble anormal du voisinage peut être engagée sans preuve d’une faute lorsque des nuisances durables ou répétées excèdent les inconvénients ordinaires du voisinage et causent un préjudice. La cour d’appel de Basse-Terre l’apprécie même lorsque l’activité à l’origine du trouble est licite (annexe 3). L’article L. 214-2 du Code rural et de la pêche maritime subordonne par ailleurs le droit de détenir des animaux au respect des droits des tiers (annexe 2).
 
-Le rapport d’expert-comptable établit une baisse de 10 % du chiffre d’affaires. Les témoignages et avis de clients qui attribuent leur désaffection aux odeurs permettent d’étayer le lien entre les nuisances, la baisse de fréquentation et les pertes du restaurant. Il faut chiffrer la perte économique imputable au trouble, par exemple la marge perdue sur les ventes que le restaurant aurait réalisées, en tenant compte des charges évitées.
+Richard et Nicole peuvent faire valoir que les bêlements se sont intensifiés et que les odeurs atteignent leur restaurant depuis l’agrandissement du troupeau. L’antériorité de l’élevage ne suffit pas à écarter leur demande si les conditions d’exploitation ont changé au point d’aggraver les nuisances. Ils peuvent s’appuyer sur le constat d’huissier et les témoignages pour établir l’intensité, la répétition et la provenance des nuisances. La cour d’appel de Chambéry a ainsi reconnu un trouble excessif lié à de fortes odeurs provenant d’un poulailler voisin, en milieu rural (annexe 4).
+
+La perte de marge est personnelle à l’exploitant et porte atteinte à un intérêt légitime, celui de tirer un revenu de son activité. Le préjudice doit être certain et directement lié au trouble. Le rapport d’expert-comptable établit une baisse de 10 % du chiffre d’affaires. Les témoignages et avis de clients qui attribuent leur désaffection aux odeurs permettent d’étayer le lien entre les nuisances, la baisse de fréquentation et les pertes du restaurant. Il faut chiffrer la perte économique imputable au trouble, par exemple la marge perdue sur les ventes que le restaurant aurait réalisées, en tenant compte des charges évitées. Une atteinte à l’image du restaurant ne pourrait être indemnisée séparément que si l’exploitant prouve un préjudice distinct de la perte de marge.
 
 L’article 1243 du Code civil (annexe 1) offre aussi un fondement si le dommage est établi comme ayant été causé par les animaux. Jean, propriétaire ou utilisateur du troupeau, peut alors voir sa responsabilité engagée sans preuve d’une faute personnelle.
 
@@ -66,6 +70,8 @@ La responsabilité civile vise à réparer les conséquences d’un dommage mat�
 
 La réparation peut intervenir à l’amiable ou être ordonnée par le juge. Elle s’effectue en nature lorsque c’est possible, par exemple par une remise en état, ou par équivalent, au moyen de dommages-intérêts. Le principe de réparation intégrale impose d’évaluer les pertes effectivement subies et les gains manqués imputables au dommage. Une assurance de responsabilité peut prendre en charge l’indemnisation dans le cadre de la garantie. Certains fonds de garantie peuvent aussi intervenir dans les situations prévues par la loi.
 
+Si l’assureur de la victime lui rembourse les frais de réparation d’un bien endommagé, il peut exercer les droits de son assuré contre le tiers responsable à hauteur de la somme versée. C’est la subrogation. La victime peut réclamer la part restée à sa charge, sans être indemnisée deux fois pour la même perte.
+
 **Le droit permet ainsi à la victime d’obtenir une réparation adaptée au préjudice établi et de faire prendre en charge son coût par le responsable ou, selon le régime applicable, par un organisme d’indemnisation.**
 
 ## Partie économique
@@ -100,6 +106,8 @@ Sur le graphique de l’annexe 1 (PDF du sujet, page 6), on compare les ordonné
 
 #### Solution
 
+En 2020, l’État a étendu le recours au chômage partiel pour indemniser les heures non travaillées et préserver les emplois (annexe 2). L’annexe 3 mentionne les mesures d’urgence de soutien aux entreprises et aux salariés, chiffrées par le ministre à 470 milliards d’euros fin juillet, puis le plan de relance annoncé en septembre pour favoriser les créations d’emplois.
+
 Les **politiques actives de l’emploi** visent à faciliter l’accès à l’emploi et à stimuler les embauches. L’annexe 5 présente l’accompagnement et le placement par Pôle emploi ou les missions locales, la formation des demandeurs d’emploi et l’apprentissage, les incitations à l’embauche et les contrats aidés, l’emploi protégé et la réadaptation, ainsi que les aides à la création d’entreprises. Les allégements de cotisations sociales sur les bas salaires abaissent le coût du travail pour encourager l’embauche ou préserver des emplois (annexe 4).
 
 Les **politiques passives de l’emploi** amortissent les conséquences d’une absence d’emploi ou accompagnent le retrait du marché du travail. Elles comprennent les allocations de chômage ou de solidarité, dont l’allocation d’aide au retour à l’emploi, et les préretraites (annexe 5). Le soutien du revenu en cas d’absence d’emploi représente 45 139 millions d’euros sur un total de 66 282 millions de dépenses ciblées en 2017.
@@ -108,8 +116,9 @@ Les **politiques passives de l’emploi** amortissent les conséquences d’une 
 
 #### Solution
 
+- L’aide à l’embauche des moins de 26 ans, instaurée en août 2020, relève des **politiques actives de l’emploi**. Elle réduit, sous certaines conditions, le coût du recrutement pour l’employeur. Elle facilite l’accès à l’emploi, tout comme la formation et les contrats aidés cités en Q3.
 - **Le chômage partiel relève d’une logique passive d’indemnisation** (annexe 2). L’indemnité remplace une partie du salaire correspondant aux heures non travaillées. La prise en charge publique allège le coût de cette période pour l’entreprise et l’aide à maintenir le contrat de travail. En France, le taux de remplacement du salaire net est d’environ 84 % dans le dispositif décrit pour avril 2020.
-- **Le plan de relance relève d’une politique budgétaire de soutien à l’activité et poursuit un objectif actif de création d’emplois** (annexe 3). Lancé le 3 septembre 2020, il représente 100 milliards d’euros, dont 40 milliards de contributions européennes. En soutenant le redémarrage et la transformation de l’économie, la relance doit favoriser l’activité des entreprises et leurs recrutements.
+- **Le plan de relance relève d’une politique budgétaire de lutte contre le chômage conjoncturel** (annexe 3). Lancé le 3 septembre 2020, il représente 100 milliards d’euros, dont 40 milliards de contributions européennes. En soutenant le redémarrage et la transformation de l’économie, la relance doit favoriser l’activité des entreprises et leurs recrutements.
 
 ### Q5a
 
