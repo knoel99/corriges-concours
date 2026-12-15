@@ -4,17 +4,17 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans **Flexion et flambage de systèmes mécaniques**, une même mesure, la courbure, relie trois expériences. Combien de billes aimantées peut-on empiler ? À quelle longueur une bande de papier cède-t-elle sous son poids ? Que permet de mesurer le son émis par un verre ?
 
 Les **45 questions** se traitent en **quatre heures, sans calculatrice**. Les trois parties sont largement indépendantes. Une répartition possible laisse dix minutes pour la lecture et les vérifications finales.
 
-| Partie | Temps proposé | Notions et points d’appui |
-|---|---|---|
-| 1. Chaîne d’aimants, Q1 à Q25 | 1 h 45 | Champ dipolaire, roulement, énergie, stabilité. Les Q2 à Q7 et Q9 à Q11 permettent de progresser rapidement. La distinction entre angles en Q19 constitue la difficulté principale. |
-| 2. Lame, Q26 à Q38 | 1 h 15 | Loi de Hooke, développement limité, intégration sur un solide, analyse dimensionnelle. Les Q26 à Q29 sont accessibles indépendamment de la chaîne. Conserver du temps pour Q37 et Q38. |
-| 3. Verre, Q39 à Q45 | 50 min | Onde stationnaire, courbure, oscillateur, lecture d’un signal. On peut traiter Q39 et Q40 avant le calcul plus technique de Q41. |
+- **Chaîne d’aimants, Q1 à Q25 (1 h 45)**. Champ dipolaire, roulement, énergie, stabilité. Les Q2 à Q7 et Q9 à Q11 permettent de progresser rapidement. La distinction entre angles en Q19 constitue la difficulté principale.
+- **Lame, Q26 à Q38 (1 h 15)**. Loi de Hooke, développement limité, intégration sur un solide, analyse dimensionnelle. Les Q26 à Q29 sont accessibles indépendamment de la chaîne. Conserver du temps pour Q37 et Q38.
+- **Verre, Q39 à Q45 (50 min)**. Onde stationnaire, courbure, oscillateur, lecture d’un signal. On peut traiter Q39 et Q40 avant le calcul plus technique de Q41.
 
 **Pour travailler avec le guide**, essayer d’abord de définir la variable qui décrit le mouvement et de prévoir le signe de chaque contribution à l’énergie. Si un calcul bloque, ouvrir une indication, reprendre la recherche, puis confronter la solution à sa propre expression. Comme le demande le sujet, limiter les applications numériques à deux chiffres significatifs et les ordres de grandeur à un seul.
 
@@ -47,14 +47,16 @@ $$\boxed{r=C\sin^2\theta}.$$
 Le tracé est symétrique de part et d’autre de $Oz$. Les lignes **sortent du côté nord** de la bille, s’écartent de l’axe, traversent le plan équatorial vers le bas à la distance $C$, puis **rentrent du côté sud**. En effet, $B_\theta$ est positif pour $0<\theta<\pi$. Sur les deux demi-axes, le champ pointe vers $+z$.
 
 ```text
-                  z
-                  ↑
-           ↖      ↑      ↗
-       ↖      ↖   N   ↗      ↗
-     ↓       ↓   (↑)   ↓       ↓     → y
-       ↘      ↘   S   ↙      ↙
-           ↗      ↑      ↖
-                  ↑
+                    ↑ z
+                    ↑
+        ╭────←────╮   ╭────→────╮
+     ╭──╯         ╰─N─╯         ╰──╮
+     │             (↑)             │
+     ↓───────────── O ─────────────↓──→ y
+     │             ( )             │
+     ╰──╮         ╭─S─╮         ╭──╯
+        ╰────→────╯   ╰────←────╯
+                    ↑
 ```
 
 > [!METHODE]
@@ -125,7 +127,9 @@ Le signe de $V''(0)$ décide du sens de la force de rappel dans l’approximatio
 
 #### Solution
 
-Posons $a=D/2$. Sur la bille fixe, l’arc parcouru de $I_0$ au contact $I$ a pour longueur algébrique $a\theta$. Sur la bille mobile, la direction du contact a tourné de $\theta$ alors que le rayon matériel allant vers $I_1$ a tourné de $\theta_1$. Les arcs roulés se correspondent en sens opposés, d’où
+Posons $a=D/2$. Sur la bille fixe, l’arc parcouru de $I_0$ au contact $I$ a pour longueur algébrique $a\theta$.
+
+Sur la bille mobile, la direction du contact a tourné de $\theta$ alors que le rayon matériel allant vers $I_1$ a tourné de $\theta_1$. Le roulement sans glissement impose l’égalité des longueurs des arcs parcourus en sens opposés sur les deux billes. On obtient donc
 
 $$a\theta=a(\theta_1-\theta).$$
 
@@ -245,25 +249,26 @@ $$\boxed{E_{g1}=mgD(\cos\theta-1)}.$$
 
 #### Solution
 
-Les deux courbes sont paires. Le tableau donne leurs points remarquables et leur sens de variation sur les mêmes axes.
+Les deux courbes sont paires. Sur $[0,\pi]$, $E_B$ monte de zéro jusqu’à $K/2$ au milieu de l’intervalle, puis redescend à zéro. Sur ce même intervalle, $E_{g1}$ décroît de zéro à $-2mgD$ et vaut $-mgD$ au milieu.
 
-| $\theta$ | $-\pi$ | | $-\pi/2$ | | $0$ | | $\pi/2$ | | $\pi$ |
-|---|---|---|---|---|---|---|---|---|---|
-| $E_B$ | $0$ | ↗ | $K/2$ | ↘ | $0$ | ↗ | $K/2$ | ↘ | $0$ |
-| $E_{g1}$ | $-2mgD$ | ↗ | $-mgD$ | ↗ | $0$ | ↘ | $-mgD$ | ↘ | $-2mgD$ |
+Les deux courbes se rejoignent avec une **tangente horizontale en $\theta=0$**. Elles ont aussi une tangente horizontale en $\theta=\pm\pi$. Les deux maxima de $E_B$ en $\theta=\pm\pi/2$ ont eux aussi une tangente horizontale.
 
 ```text
-    Énergie
-       ↑
-   K/2 │       ╭───╮               ╭───╮       EB
-       │    ╭──╯   ╰──╮         ╭──╯   ╰──╮
-       │  ╭─╯         ╰─╮     ╭─╯         ╰─╮
-     0 ├──●─────────────╰──●──╯─────────────●──→ θ
-       │              ╭────┴────╮
-  −mgD │          ╭───╯         ╰───╮          Eg1
-       │      ╭───╯                 ╰───╮
- −2mgD │  ●───╯                         ╰───●
-         −π      −π/2      0       π/2      π
+ Énergie ↑
+     K/2 │           •••••                   •••••            E_B
+         │         ••     •                 •     ••
+         │        •        ••             ••        •
+         │       •           •           •           •
+         │      •             •         •             •
+         │  ••••               •••• ••••               ••••
+       0 ├─●───────────────────────●───────────────────────●──→ θ
+         │                 ×××××××× ××××××××
+         │               ××                 ××
+    −mgD │            ×××                     ×××             E_g1
+         │         ×××                           ×××
+         │      ×××                                 ×××
+   −2mgD │ ×××××                                       ×××××
+           −π        −π/2          0          π/2          π
 ```
 
 Les hauteurs sont schématiques. Le magnétisme favorise les deux alignements verticaux. La pesanteur favorise la position basse et déstabilise la position haute. **La stabilité en haut dépend donc des courbures des deux courbes à l’origine.**
@@ -311,7 +316,9 @@ $$\boxed{S>1}.$$
 Dans ce cas, les maxima voisins vérifient $\cos\theta=1/S$. Ils séparent le puits de la position haute des positions basses d’énergie $-2mgD$.
 
 > [!METHODE]
-> Le signe de $V''(0)$ donne une information locale. Pour décider si le puits est global, comparer sa profondeur à celle d’une autre position d’équilibre. Ici, en remplaçant $\cos\theta$ par $1/S$ dans $V$, on trouve une barrière d’énergie $mgD(S-1)^2/(2S)$.
+> Le signe de $V''(0)$ donne une information locale. Pour décider si le puits est global, comparer sa profondeur à celle d’une autre position d’équilibre.
+>
+> Ici, la barrière d’énergie est la valeur de $V$ lorsque $\cos\theta=1/S$. Elle vaut $mgD(S-1)^2/(2S)$.
 
 ### Q15
 
@@ -342,7 +349,9 @@ C’est un oscillateur harmonique de pulsation
 
 $$\boxed{\omega_1=\sqrt{\frac{5g}{7D}(S-1)}}.$$
 
-Pour $S\gg1$, on peut remplacer $S-1$ par $S$. Avec $S$ pris égal à $10^2$ et $D=13\ \mathrm{mm}$, on trouve $\omega_1\simeq 2{,}3\times10^2\ \mathrm{rad\,s^{-1}}$. La fréquence $f_1=\omega_1/(2\pi)$ vaut donc
+Pour $S\gg1$, on peut remplacer $S-1$ par $S$.
+
+Avec $S\simeq 100$ et $D=13\ \mathrm{mm}$, on trouve $\omega_1\simeq 2{,}3\times10^2\ \mathrm{rad\,s^{-1}}$. La fréquence $f_1=\omega_1/(2\pi)$ vaut donc
 
 $$\boxed{f_1\simeq 37\ \mathrm{Hz}}.$$
 
@@ -351,7 +360,7 @@ $$\boxed{f_1\simeq 37\ \mathrm{Hz}}.$$
 
 ## 1.3 — Édifice formé de N billes
 
-La chaîne comporte $N$ liaisons entre $N+1$ centres. La bille fixe ne change ni d’altitude ni d’orientation. L’angle entre liaisons successives décrit la déformation imposée, et le dessin fixe aussi la direction de la première liaison. On vérifiera en Q25 la sensibilité du résultat à cette donnée.
+La chaîne comporte $N$ liaisons entre $N+1$ centres. La bille fixe ne change ni d’altitude ni d’orientation. L’angle entre liaisons successives décrit la déformation imposée. Les flèches de la figure 4 indiquent l’inclinaison de la première liaison que l’on retient ici. La Q25 précise l’effet d’une autre convention géométrique.
 
 **Rappel de cours.** Au voisinage de zéro, le premier écart du cosinus à $1$ est quadratique et le premier écart du sinus à $x$ est cubique,
 
@@ -389,7 +398,9 @@ Le champ dipolaire et l’énergie de couplage à orientations fixées décroiss
 
 #### Solution
 
-Notons $\beta_j$ l’inclinaison de la droite orientée $O_{j-1}O_j$ et $\varphi_j$ la rotation propre de la bille $j$, toutes deux depuis la verticale. Les deux angles fléchés de la figure 4, lus sur les prolongements des liaisons, donnent $\beta_1=\alpha$, puis $\beta_2=2\alpha$. Avec $H_\alpha$,
+Notons $\beta_j$ l’inclinaison de la droite orientée $O_{j-1}O_j$ par rapport à la verticale. Notons $\varphi_j$ la rotation de la bille $j$ depuis la configuration verticale.
+
+Les deux angles fléchés de la figure 4, lus sur les prolongements des liaisons, donnent $\beta_1=\alpha$, puis $\beta_2=2\alpha$. Avec $H_\alpha$,
 
 $$\beta_j=j\alpha.$$
 
@@ -407,7 +418,9 @@ $$E_{BN}=\frac K2\sum_{j=1}^N\sin^2\eta_j,$$
 
 $$\boxed{E_{BN}\simeq\frac K2\left\lceil\frac N2\right\rceil\alpha^2}.$$
 
-**Convention géométrique.** L’égalité des angles entre cordes successives fixe leurs écarts, mais il reste à préciser l’inclinaison initiale. Si l’on impose plutôt que le rayon $AO$ soit exactement horizontal, la première corde fait le demi-angle au centre avec la verticale. En effet, les rayons $AO$ et $AO_1$ forment l’angle $\alpha$ et la corde est perpendiculaire à la bissectrice de cet angle. On a alors $\beta_1=\alpha/2$, ce qui donne $\eta_j=\alpha/2$ à chaque contact et **$E_{BN}\simeq NK\alpha^2/8$**. On conserve les angles fléchés pour la suite du calcul principal.
+**Convention géométrique.** L’égalité des angles entre cordes successives fixe leurs écarts, mais il reste à préciser l’inclinaison initiale. Si l’on impose plutôt que le rayon $AO$ soit exactement horizontal, la première corde fait le demi-angle au centre avec la verticale. En effet, les rayons $AO$ et $AO_1$ forment l’angle $\alpha$ et la corde est perpendiculaire à la bissectrice de cet angle.
+
+On a alors $\beta_1=\alpha/2$, ce qui donne $\eta_j=\alpha/2$ à chaque contact et **$E_{BN}\simeq NK\alpha^2/8$**. On conserve les angles fléchés pour la suite du calcul principal.
 
 > [!METHODE]
 > La séparation des angles peut se vérifier sur trois billes. Le premier segment s’incline de $\alpha$ et la première bille tourne de $2\alpha$. Son moment est alors dirigé le long du deuxième segment. La deuxième bille reste alignée avec elle et le deuxième contact garde son énergie de référence.
@@ -473,7 +486,7 @@ $$\boxed{E_{gN}\simeq-\frac{mgD}{24}N^4\alpha^2}.$$
 Sans l’approximation intégrale, la somme des $n(n+1)(2n+1)$ vaut $N(N+1)^2(N+2)/2$. Il suffirait donc de remplacer $N^4$ par $N(N+1)^2(N+2)$ dans ce résultat.
 
 > [!METHODE]
-> Intervertir l’ordre de sommation attribue à $j^2$ la multiplicité $N-j+1$. À la limite continue, l’intégrale de $(N-x)x^2$ entre $0$ et $N$ donne $N^4/12$. On retrouve ainsi le coefficient du résultat sans développer de polynôme de degré trois.
+> Intervertir l’ordre de sommation attribue à $j^2$ la multiplicité $N-j+1$. À la limite continue, on intègre $(N-x)x^2$ de zéro à $N$. On retrouve ainsi le coefficient $N^4/12$ sans développer de polynôme de degré trois.
 
 ### Q24
 
@@ -485,7 +498,7 @@ Sans l’approximation intégrale, la somme des $n(n+1)(2n+1)$ vaut $N(N+1)^2(N+
 
 #### Solution
 
-Pour qu’il y ait un rappel linéaire, le coefficient de $\alpha^2$ dans $E_{BN}+E_{gN}$ doit être strictement positif. Avec Q19 et Q23, cette condition s’écrit
+L’énergie potentielle est paire en $\alpha$, donc sa dérivée s’annule dans la configuration verticale. Cette configuration est un minimum local à l’ordre deux si le coefficient de $\alpha^2$ dans $E_{BN}+E_{gN}$ est strictement positif. Avec Q19 et Q23, cette condition s’écrit
 
 $$N^4<12S\left\lceil\frac N2\right\rceil.$$
 
@@ -493,7 +506,7 @@ Pour conserver seulement le terme dominant en $N$ comme dans (8), on remplace le
 
 $$\boxed{N^3<6S}.$$
 
-L’égalité marque l’annulation du rappel linéaire. La rigidité magnétique croît comme $N$ et l’effet déstabilisant du poids comme $N^4$. L’approximation intégrale **sous-estime la perte d’altitude** et surestime donc la hauteur stable. Elle est médiocre si le nombre critique est de l’ordre de dix.
+Si le terme quadratique s’annule, la stabilité dépend des termes d’ordre supérieur. La rigidité magnétique croît comme $N$ et l’effet déstabilisant du poids comme $N^4$. L’approximation intégrale **sous-estime la perte d’altitude** et surestime donc la hauteur stable. Elle est médiocre si le nombre critique est de l’ordre de dix.
 
 ### Q25
 
@@ -516,7 +529,9 @@ Elle donne sept billes mobiles stables, la huitième déstabilisant l’édifice
 
 $$\Delta z_n\simeq-\frac{D\alpha^2}{24}n(4n^2-1).$$
 
-Les deux premières variations seraient alors $-D\alpha^2/8$ et $-5D\alpha^2/4$. Le terme dominant de Q23 reste le même, mais le rappel de Q19 conduit à $N^3<3S$, soit un seuil voisin de $6{,}7$. Enfin, attribuer directement à chaque contact l’énergie $K\alpha^2/2$ de la première paire donnerait $E_{BN}\simeq NK\alpha^2/2$. Le critère serait alors $N^3<12S$, soit un seuil d’environ onze billes. Cette dernière estimation suppose des ressorts angulaires identiques sollicités chacun de $\alpha$ et omet la rotation des billes intermédiaires dans la loi de roulement.
+Les deux premières variations seraient alors $-D\alpha^2/8$ et $-5D\alpha^2/4$. Le terme dominant de Q23 reste le même, mais le rappel de Q19 conduit à $N^3<3S$, soit un seuil voisin de $6{,}7$.
+
+Enfin, attribuer directement à chaque contact l’énergie $K\alpha^2/2$ de la première paire donnerait $E_{BN}\simeq NK\alpha^2/2$. Le critère serait alors $N^3<12S$, soit un seuil d’environ onze billes. Cette dernière estimation suppose des ressorts angulaires identiques sollicités chacun de $\alpha$ et omet la rotation des billes intermédiaires dans la loi de roulement.
 
 > [!PIEGE]
 > L’égalité définit un seuil réel pour un modèle continu. L’arrondir au dixième ne permet pas de prédire à une bille près le maximum d’une expérience. L’écart entre somme et intégrale en donne une mesure.
@@ -580,7 +595,11 @@ Sur la figure 7, $L=R\theta$. La fibre repérée par $h$ décrit le même angle 
 
 $$u(h)=h\theta.$$
 
-Appliquons Q27 à la couche de section $b\,\mathrm dh$ et de longueur initiale $L$. En sommant sur les deux côtés de la surface neutre, on obtient
+Appliquons Q27 à la couche de section $b\,\mathrm dh$ et de longueur initiale $L$. Son énergie élastique vaut
+
+$$\mathrm dE_Y=\frac{Yb}{2L}u(h)^2\,\mathrm dh.$$
+
+En sommant sur les deux côtés de la surface neutre, on obtient
 
 $$E_Y=\frac{Yb\theta^2}{2L}\int_{-e/2}^{e/2}h^2\,\mathrm dh,$$
 
@@ -662,14 +681,16 @@ $$s=-p,$$
 
 $$t=-p.$$
 
-Il reste donc un unique groupe indépendant formé avec ces quatre paramètres. L’homogénéité autorise toute loi de la forme
+Il reste donc un unique groupe indépendant formé avec ces quatre paramètres. Pour le voir apparaître dans la loi cherchée, prenons $e$ pour unité de longueur, $\sqrt{e/g}$ pour unité de temps et $\rho e^3$ pour unité de masse.
+
+Dans ces unités, $e$, $g$ et $\rho$ ont pour valeur numérique 1. Seule la valeur de $Y$, égale à $Y/(\rho ge)$ dans ces unités, peut alors faire varier le rapport sans dimension $L_c/e$. L’homogénéité autorise donc toute loi de la forme
 
 $$\frac{L_c}{e}=\Phi\left(\frac{Y}{\rho ge}\right).$$
 
 **L’analyse dimensionnelle seule ne détermine ni la fonction $\Phi$, ni même l’exposant $1/3$ si l’on postule une loi de puissance.** Il faut une information mécanique sur la flexion.
 
 > [!METHODE]
-> Un contre-exemple suffit à montrer l’indétermination. En posant $X=Y/(\rho ge)$, les lois $\Phi(X)=X^{1/2}$ et $\Phi(X)=2X^{1/3}$ respectent toutes deux les unités et le sens de variation avec $Y$. C’est le calcul de l’énergie qui les départage.
+> Un contre-exemple suffit à montrer l’indétermination. Posons $X=Y/(\rho ge)$. Les lois $\Phi(X)=X^{1/2}$ et $\Phi(X)=2X^{1/3}$ respectent toutes deux les unités et le sens de variation avec $Y$. C’est le calcul de l’énergie qui les départage.
 
 ### Q33
 
@@ -687,7 +708,7 @@ Sur la figure 8, en suivant la bande courbe depuis la prise entre les doigts jus
 
 $$Y=\frac{\rho g L_c^3}{e^2}.$$
 
-On trouve environ $6\times10^9\ \mathrm{Pa}$, soit **un ordre de grandeur de $10^{10}\ \mathrm{Pa}$**. La perspective et la position des doigts rendent la lecture de la longueur incertaine. Comme $Y$ varie en $L_c^3$, une erreur relative de 10 % sur $L_c$ se traduit au premier ordre par une erreur relative de 30 % sur $Y$.
+On trouve environ $6\times10^9\ \mathrm{Pa}$, soit **un ordre de grandeur de $10^{10}\ \mathrm{Pa}$**. La perspective et la position des doigts rendent la lecture de la longueur incertaine. Comme $Y$ varie en $L_c^3$, une erreur relative de 10 % sur cette longueur se traduit au premier ordre par une erreur relative de 30 % sur le module.
 
 ### Q34
 
@@ -754,7 +775,9 @@ $$I=\frac{\rho beL^3}{20},$$
 
 $$C=\frac{be}{12L}(Ye^2-\rho gL^3).$$
 
-La conservation de l’énergie donne $I\ddot\theta+C\theta=0$. Posons $q=L/L_c$. Pour $q<1$, la pulsation est la racine positive de $C/I$. On trouve
+On dérive l’énergie mécanique constante et on simplifie par $\dot\theta$ entre les points de rebroussement. L’équation $I\ddot\theta+C\theta=0$ se prolonge par continuité en ces points.
+
+Posons $q=L/L_c$. Pour $q<1$, la pulsation est la racine positive de $C/I$. On trouve
 
 $$\boxed{\omega=\sqrt{\frac{5g}{3L}\left(q^{-3}-1\right)}}.$$
 
@@ -804,7 +827,9 @@ La coque a déjà une courbure dans sa forme naturelle. Le calcul porte maintena
 
 #### Solution
 
-Le contour et sa tangente doivent se raccorder après un tour. Pour une amplitude non nulle, il faut donc $\sin(2\pi k)=0$ et $\cos(2\pi k)=1$. Ainsi $k$ est entier positif. Pour $k=1$, l’équation polaire décrit au premier ordre un cercle de même rayon décalé de $a_0\varepsilon$ selon $Oy$. En effet, avec $x=a\cos\theta$ et $y=a\sin\theta$,
+Le contour et sa tangente doivent se raccorder après un tour. Pour une amplitude non nulle, il faut donc $\sin(2\pi k)=0$ et $\cos(2\pi k)=1$. Ainsi $k$ est entier positif.
+
+Pour $k=1$, l’équation polaire décrit au premier ordre un cercle de même rayon décalé de $a_0\varepsilon$ selon $Oy$. En effet, avec $x=a\cos\theta$ et $y=a\sin\theta$,
 
 $$x^2+(y-a_0\varepsilon)^2=a_0^2+O(a_0^2\varepsilon^2).$$
 
@@ -921,7 +946,7 @@ $$\boxed{E_c=\frac{\pi\rho bea_0^3}{2}\dot\varepsilon^2}.$$
 
 #### Solution
 
-Pendant les oscillations libres, la conservation de $E_c+E_Y$ donne au premier ordre
+Pendant les oscillations libres, on dérive l’énergie mécanique constante $E_c+E_Y$ et on simplifie par $\dot\varepsilon$ entre les points de rebroussement. On obtient au premier ordre l’équation suivante, qui se prolonge par continuité en ces points.
 
 $$\pi\rho bea_0^3\ddot\varepsilon+\frac{\pi Ybe^3}{12a_0}(k^2-1)^2\varepsilon=0.$$
 
@@ -941,7 +966,9 @@ La hauteur $b$ multiplie de la même façon les deux énergies. Le mode de flexi
 
 #### Solution
 
-La grandeur utile est l’écart temporel entre deux maxima du même signe. L’étalonnage en amplitude du microphone est ici sans effet. Sur la figure 10, entre les crêtes situées vers $-3{,}9\ \mathrm{ms}$ et $+3{,}9\ \mathrm{ms}$, on compte douze périodes. Avec $T\simeq7{,}8\ \mathrm{ms}/12$, on obtient
+On mesure l’écart temporel entre deux crêtes éloignées et on le divise par le nombre de périodes qui les séparent. L’étalonnage en amplitude du microphone est ici sans effet.
+
+Sur la figure 10, entre les crêtes situées vers $-3{,}9\ \mathrm{ms}$ et $+3{,}9\ \mathrm{ms}$, on compte douze périodes. Avec $T\simeq7{,}8\ \mathrm{ms}/12$, on obtient
 
 $$T\simeq0{,}65\ \mathrm{ms},$$
 
@@ -964,12 +991,10 @@ Le fond et la liaison au pied gênent l’ovalisation près de la base. L’ampl
 
 **Un calcul commun aux trois parties.** Ramener l’énergie à une coordonnée, puis comparer le coefficient du carré de cette coordonnée à celui du carré de sa dérivée. Les deux coefficients doivent être définis avec le même facteur $1/2$.
 
-| Système | Coordonnée | Test physique |
-|---|---|---|
-| Maillon, Q8 à Q16 | $\theta$ | Le poids abaisse l’énergie quand on s’écarte du sommet. Il réduit la pulsation. |
-| Chaîne, Q19 à Q25 | $\alpha$ | La déformation d’une liaison abaisse toutes les billes placées au-dessus. La contribution de la pesanteur finit par dominer. |
-| Lame, Q28 à Q38 | $\theta$ | Le même coefficient de rappel s’annule au seuil, puis change de signe. Les oscillations laissent place à une croissance exponentielle. |
-| Verre, Q39 à Q45 | $\varepsilon$ | Un changement de courbure coûte de l’énergie même en l’absence de pesanteur. La première ovalisation fournit le son le plus grave du modèle. |
+- **Maillon, Q8 à Q16 ($\theta$)**. Le poids abaisse l’énergie quand on s’écarte du sommet. Il réduit la pulsation.
+- **Chaîne, Q19 à Q25 ($\alpha$)**. La déformation d’une liaison abaisse toutes les billes placées au-dessus. La contribution de la pesanteur finit par dominer.
+- **Lame, Q28 à Q38 ($\theta$)**. Le même coefficient de rappel s’annule au seuil, puis change de signe. Les oscillations laissent place à une croissance exponentielle.
+- **Verre, Q39 à Q45 ($\varepsilon$)**. Un changement de courbure coûte de l’énergie même en l’absence de pesanteur. La première ovalisation fournit le son le plus grave du modèle.
 
 **Trois exercices à refaire sans indications.**
 
