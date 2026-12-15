@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Pourquoi des matrices construites à partir de lois différentes peuvent-elles avoir, après normalisation, la même répartition limite des valeurs propres ? Le sujet répond en calculant ce qui reste des coefficients dans la trace d'une grande puissance : les facteurs isolés disparaissent par centrage, et les facteurs qui déterminent la limite n'interviennent que par leur variance.
@@ -130,7 +132,7 @@ $$\boxed{\sum_{i=1}^n(a_i-b_i)^2\le\|A-B\|_F^2}$$
 
 ## Partie II — Dénombrement des mots bien parenthésés
 
-Pour lire un mot, associer $+1$ à une ouverture et $-1$ à une fermeture. La somme courante, ou hauteur, doit rester positive ou nulle et finir à zéro. Le premier retour à zéro fournit le découpage utile pour la série génératrice.
+Pour lire un mot, associer $+1$ à une ouverture et $-1$ à une fermeture. La somme courante, ou hauteur, doit rester positive ou nulle et finir à zéro. Réciproquement, dans ces conditions, on peut associer chaque fermeture à la dernière ouverture encore libre et toutes les ouvertures sont appariées à la fin. Le premier retour à zéro fournit le découpage utile pour la série génératrice.
 
 ### II.A
 
@@ -166,7 +168,7 @@ Un mot arbitraire de longueur $2n$ sur cet alphabet s'obtient par $2n$ choix ent
 > Une coupure arbitraire en deux mots bien parenthésés n'est pas unique. Choisir la coupure imposée par la première parenthèse ouvrante.
 
 #### Solution
-Lis­ons le mot jusqu'au premier retour de la hauteur à zéro. La dernière lettre de ce préfixe est la fermeture associée à la toute première ouverture. Entre ces deux lettres, la hauteur, diminuée de $1$, reste positive ou nulle et revient à zéro : l'intérieur est donc un mot bien parenthésé $m$. Le reste $m'$ du mot en est également un.
+Lisons le mot jusqu'au premier retour de la hauteur à zéro. La dernière lettre de ce préfixe est la fermeture associée à la toute première ouverture. Entre ces deux lettres, la hauteur, diminuée de $1$, reste positive ou nulle et revient à zéro : l'intérieur est donc un mot bien parenthésé $m$. Le reste $m'$ du mot en est également un.
 
 La décomposition $(m)m'$ est unique ; inversement, deux mots bien parenthésés placés ainsi en donnent toujours un. Une fois fixée la longueur $2i$ de $m$, celle de $m'$ est $2(k-1-i)$, parce qu'une paire a été réservée pour entourer $m$. Les deux choix sont libres. On en déduit
 $$\boxed{C_k=\sum_{i=0}^{k-1}C_iC_{k-1-i}}$$
@@ -412,7 +414,7 @@ Le produit a un nombre fixé de facteurs, tous de limite $1$. Ainsi **$L_n(e_{2r
 > Un polynôme est une combinaison linéaire **finie** des fonctions déjà traitées.
 
 #### Solution
-Écrivons $P=\sum_{k=0}^d c_ke_k$. Les fonctions $L_n$ sont linéaires sur les polynômes dans le cas borné, et chaque $L_n(e_k)$ tend vers $m_k$ : Q26 pour les impairs, Q29 pour les pairs. Le passage à la limite se fait dans une somme finie :
+Écrivons $P=\sum_{k=0}^d c_ke_k$. Les fonctions $L_n$ sont linéaires sur les polynômes dans le cas borné. Les limites de Q26 pour les impairs et de Q29 pour les pairs sont les moments $m_k$ calculés en Q20. Le passage à la limite se fait dans une somme finie :
 $$\begin{aligned}
 \lim_{n\to\infty} L_n(P)&=\sum_{k=0}^d c_k m_k\\
 &=\frac1{2\pi}\int_{-2}^2P(x)\sqrt{4-x^2}\,dx.
@@ -433,20 +435,19 @@ $$\boxed{\mathbb E\left[\sum_{|\Lambda_{i,n}|\ge A}|\Lambda_{i,n}|^p\right]\le A
 
 ### Q32
 > [!INDICATION]
-> Commencer par fixer $q$ et faire tendre $n$ vers l'infini. Pour exploiter ensuite le choix de $q$, penser au support de l'intégrale qui définit les moments limites.
+> Majorer le moment limite en utilisant le support de la densité. Quel choix de $q$ rend cette borne petite ? Appliquer ensuite la convergence des moments à l'ordre choisi.
 
 #### Solution
 Posons
 $$T_{n,p}(A)=\frac1n\mathbb E\left[\sum_{|\Lambda_{i,n}|\ge A}|\Lambda_{i,n}|^p\right].$$
-En divisant Q31 par $n$, le membre de droite fait intervenir $L_n(e_{2(p+q)})$. À $p,q$ fixés, cette quantité tend vers $m_{2(p+q)}$. Sur $[-2,2]$, l'intégrande du moment, hors densité, est au plus $2^{2(p+q)}$. La masse totale valant $1$, on obtient
-$$\begin{aligned}
-\limsup_{n\to\infty}T_{n,p}(A)&\le A^{-p-2q}m_{2(p+q)}\\
-&\le\frac{4^p}{A^p}\left(\frac4{A^2}\right)^q.
-\end{aligned}$$
-Le membre de gauche ne dépend pas de $q$. Or $4/A^2<1$, donc le membre de droite peut être rendu arbitrairement petit. Par positivité, **$T_{n,p}(A)$ tend vers zéro**.
+En divisant Q31 par $n$, on obtient
+$$0\le T_{n,p}(A)\le A^{-p-2q}L_n(e_{2(p+q)}).$$
+À $p,q$ fixés, le majorant tend par Q30 vers $A^{-p-2q}m_{2(p+q)}$. Sur $[-2,2]$, le monôme qui définit ce moment est au plus $2^{2(p+q)}$. La masse totale valant $1$, on obtient
+$$A^{-p-2q}m_{2(p+q)}\le\frac{4^p}{A^p}\left(\frac4{A^2}\right)^q.$$
+Pour $\varepsilon>0$, choisissons $q$ tel que cette borne soit inférieure à $\varepsilon/2$. Ce choix est possible puisque $4/A^2<1$. Pour ce $q$ fixé et $n$ assez grand, le majorant de $T_{n,p}(A)$ est inférieur à $\varepsilon$. Ainsi **$T_{n,p}(A)$ tend vers zéro**.
 
 > [!PIEGE]
-> Les moments spectraux ont été calculés à ordre fixé. On ne pourrait pas invoquer Q29 directement avec un ordre $q$ dépendant de $n$. C'est la limite supérieure déjà prise en $n$ que l'on majore pour tout $q$.
+> Les moments spectraux ont été calculés à ordre fixé. Une fois $q$ choisi en fonction de $\varepsilon$, la convergence de Q30 donne un rang à partir duquel le majorant est assez petit.
 
 ### Q33
 > [!INDICATION]
@@ -457,7 +458,7 @@ Avec $P(x)=\sum_{j=0}^p c_jx^j$, l'inégalité triangulaire donne
 $$|f(x)-P(x)|\le\|f\|_\infty+\sum_{j=0}^p|c_j||x|^j.$$
 Si $|x|\ge A>2$, les facteurs $1$ et $|x|^j$ sont tous majorés par $|x|^p$. Une constante qui convient est donc
 $$\boxed{D=\|f\|_\infty+\sum_{j=0}^p|c_j|}$$
-Elle est indépendante du point $x$ et de la taille de la matrice. Pour un polynôme constant, l'argument fonctionne avec $p=0$.
+Elle est indépendante du point $x$ et de la taille de la matrice. Seule l'écriture jusqu'au degré $p$ intervient, avec éventuellement des coefficients nuls. En particulier, $p=0$ convient pour tout polynôme constant, y compris le polynôme nul.
 
 ### Q34
 > [!INDICATION]
@@ -483,7 +484,7 @@ $$|L_n(f)-L(f)|\le L_n(|f-P|)+|L_n(P)-L(P)|+L(|P-f|).$$
 
 Dans le premier terme, chaque valeur propre de module inférieur à $A$ donne une erreur au plus $\varepsilon$. Comme on divise par $n$, leur contribution totale est au plus $\varepsilon$. Pour les valeurs propres restantes, Q34 donne une contribution qui tend vers zéro. Le deuxième terme tend vers zéro par Q30. Enfin, le troisième ne fait intervenir que $[-2,2]$, inclus dans le segment d'approximation, et $L(1)=1$ : il est au plus $\varepsilon$.
 
-La limite supérieure de la différence absolue est au plus $2\varepsilon$. On peut alors faire tendre $\varepsilon$ vers zéro. **La loi du demi-cercle est démontrée pour les coefficients uniformément bornés.**
+Pour $n$ assez grand, la somme des deux contributions qui tendent vers zéro est au plus $\varepsilon$. On obtient alors $|L_n(f)-L(f)|\le3\varepsilon$. Comme $\varepsilon$ est arbitraire, **la loi du demi-cercle est démontrée pour les coefficients uniformément bornés.**
 
 > [!METHODE]
 > Le polynôme dépend de la précision demandée. Il faut le fixer avant de faire tendre $n$ vers l'infini : les estimations extérieures n'ont pas été établies uniformément sur tous les polynômes.
@@ -588,9 +589,9 @@ Définissons $\delta_C=\sqrt{\mathbb E[(X_{11}-\widehat X_{11}(C))^2]}$. Comme l
 $$\mathbb E[\|M_n-\widehat M_n(C)\|_F^2]=n^2\delta_C^2.$$
 Cette égalité utilise la linéarité de l'espérance, **pas** une indépendance entre les $n^2$ cases. Cauchy-Schwarz donne $\mathbb E[\|M_n-\widehat M_n(C)\|_F]\le n\delta_C$. Q41 majore ainsi l'écart entre les deux moyennes spectrales par $K\delta_C$, uniformément en $n$.
 
-Maintenant $f$ est en outre bornée. Pour $C$ fixé suffisamment grand, les coefficients modifiés remplissent par Q38 toutes les hypothèses de la partie III. Q35 donne $\widehat L_{n,C}(f)\to L(f)$. On en déduit
-$$\limsup_{n\to\infty}|L_n(f)-L(f)|\le K\delta_C.$$
-On fait seulement maintenant tendre $C$ vers l'infini : Q40 donne $\delta_C\to0$. **La convergence est acquise pour toute fonction lipschitzienne bornée.**
+Maintenant $f$ est en outre bornée. Pour $\varepsilon>0$, Q40 permet de choisir $C$ assez grand pour que $K\delta_C\le\varepsilon/2$. On prend aussi $C$ assez grand pour que les coefficients modifiés remplissent, par Q38, toutes les hypothèses de la partie III.
+
+Pour ce $C$ fixé, Q35 donne $\widehat L_{n,C}(f)\to L(f)$. Pour $n$ assez grand, l'écart correspondant est donc au plus $\varepsilon/2$. Par l'inégalité triangulaire, $|L_n(f)-L(f)|\le\varepsilon$. **La convergence est acquise pour toute fonction lipschitzienne bornée.**
 
 ### IV.C
 
@@ -610,7 +611,9 @@ Cet argument n'invoque pas la convergence pour l'indicatrice, qui n'est pas cont
 
 Soit maintenant $f$ continue bornée. Sur $[-R,R]$, elle est uniformément continue. Pour $\varepsilon>0$, prenons une subdivision assez fine pour que l'oscillation de $f$ sur chaque sous-intervalle soit au plus $\varepsilon$. Soit $g$ la fonction qui interpole ses valeurs aux nœuds par des segments et que l'on prolonge constamment de chaque côté. Les valeurs interpolées sont comprises entre les deux valeurs aux nœuds. Ainsi $\|g\|_\infty\le\|f\|_\infty$ sur toute la droite et $|f-g|\le\varepsilon$ sur le segment. De plus, $g$ est globalement lipschitzienne : on peut prendre le maximum des valeurs absolues des pentes de ses finitement nombreux morceaux.
 
-Dans $L_n(|f-g|)$, la contribution du segment vaut au plus $\varepsilon$ ; celle de l'extérieur est majorée par $2\|f\|_\infty L_n(\mathbf{1}_{\{|x|\ge R\}})$ et tend vers zéro. Dans $L(|f-g|)$, il n'y a que le segment à considérer, donc l'erreur est au plus $\varepsilon$. Entre les deux s'insère $|L_n(g)-L(g)|$, qui tend vers zéro par Q42. Finalement la limite supérieure de $|L_n(f)-L(f)|$ est au plus $2\varepsilon$, pour tout $\varepsilon>0$. Cela démontre
+Dans $L_n(|f-g|)$, la contribution du segment vaut au plus $\varepsilon$. Celle de l'extérieur est majorée par $2\|f\|_\infty L_n(\mathbf{1}_{\{|x|\ge R\}})$ et tend vers zéro. Dans $L(|f-g|)$, il n'y a que le segment à considérer, donc l'erreur est au plus $\varepsilon$. Entre les deux s'insère $|L_n(g)-L(g)|$, qui tend vers zéro par Q42.
+
+Pour $n$ assez grand, la somme de la contribution extérieure et de cet écart est au plus $\varepsilon$. L'inégalité triangulaire donne alors $|L_n(f)-L(f)|\le3\varepsilon$. Comme $\varepsilon$ est arbitraire, cela démontre
 $$\boxed{\lim_{n\to\infty}\mathbb E\left[\frac1n\sum_{i=1}^n f(\Lambda_{i,n})\right]=\frac1{2\pi}\int_{-2}^2 f(x)\sqrt{4-x^2}\,dx}$$
 
 > [!METHODE]
