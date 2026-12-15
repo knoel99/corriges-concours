@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures et autorise la calculatrice dans les conditions précisées par le sujet. Les quatre exercices portent sur un QCM de calcul et de lecture (5 points), une suite définie par itération d’une fonction logarithmique (6 points), une maquette étudiée en géométrie dans l’espace (6 points) et un jeu télévisé modélisé par les probabilités (3 points).
