@@ -4,16 +4,18 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le stabilisateur doit transmettre les variations de hauteur voulues par le photographe sans transmettre celles dues à ses pas. L'épreuve (4 h, calculatrice autorisée, 28 questions) étudie successivement les mouvements à filtrer, l'équilibre d'un mécanisme à ressort, sa dynamique, une commande par motoréducteur et le choix entre les deux solutions. Les exigences des figures A et B sont lisibles ; plusieurs tracés de courbes ne sont pas conservés dans l'extraction.
+Le stabilisateur doit transmettre les variations de hauteur voulues par le photographe sans transmettre celles dues à ses pas. L'épreuve (4 h, calculatrice autorisée, 28 questions) étudie successivement les mouvements à filtrer, l'équilibre d'un mécanisme à ressort, sa dynamique, une commande par motoréducteur et le choix entre les deux solutions.
 
 ## Partie I — Analyse du mouvement de l'utilisateur et justification du cahier des charges
 
 ### Q1
 #### Solution
 
-L'association attendue est **(a) : marche ; (b) : course**. Le critère est l'abscisse du pic de plus grande amplitude : la cadence des oscillations verticales est plus élevée en course. Les fenêtres temporelles, plus courte pour (b) que pour (a), sont cohérentes avec cette attribution pour deux passages sur un même parcours. Elles ne la prouvent pas à elles seules : les pics de la figure 3 ne sont pas visibles dans l'extraction.
+Sur la figure 3, le pic dominant de (a) est vers $1{,}7\ \mathrm{Hz}$ et celui de (b) vers $2{,}7\ \mathrm{Hz}$. La fréquence des oscillations verticales est plus élevée en course. **La courbe (a) correspond à la marche et la courbe (b) à la course.**
 
 ### Q2
 #### Solution
@@ -86,12 +88,13 @@ def fonction_equilibre(m4, alpha):
 ### Q11
 #### Solution
 
-Les masses totales à considérer sont $1{,}600$ et $2{,}800\ \mathrm{kg}$. Pour chacune, la combinaison de Q6 et Q9 donne, sur la branche non dégénérée,
+La figure 5 donne $\alpha_0\simeq 18^\circ$ pour $m_4=0{,}350\ \mathrm{kg}$ et $\alpha_0\simeq -9^\circ$ pour $m_4=1{,}550\ \mathrm{kg}$. La courbe décroît entre ces masses et reste dans $[-35^\circ,45^\circ]$. **L'exigence 1.1.1 est satisfaite.**
+
+Pour retrouver ces angles par calcul si les paramètres du ressort sont connus, Q6 et Q9 donnent, sur la branche non dégénérée,
 $$\begin{aligned}
 L_e(m_{34})&=\frac{K_r L_{r0}-F_{r0}}{K_r-m_{34}g/l},\\
 \alpha_0(m_4)&=\arcsin\!\left(\frac{L^2+l^2-L_e(m_3+m_4)^2}{2Ll}\right).
 \end{aligned}$$
-On doit vérifier que les deux angles appartiennent à $[-35^\circ,45^\circ]$. Ces extrêmes suffisent : la charge équilibrée $m_{34}g=l[K_r+(F_{r0}-K_rL_{r0})/L_r]$ est monotone en $\alpha$ sur la branche étudiée. **Les deux ordonnées de la figure 5 ne sont pas lisibles**, et les caractéristiques numériques du ressort ne sont pas données pour les recalculer.
 
 ### II.B — Vérification de l'exigence relative au mouvement de l'appareil photo autour des positions d'équilibre possibles
 
@@ -102,7 +105,7 @@ Posons $h=L\sin\alpha$, partie variable de la hauteur de G. Les butées donnent 
 $$h_{\min}+20\ \mathrm{mm}\le L\sin\alpha_0\le h_{\max}-20\ \mathrm{mm}.$$
 Ainsi, avec les bornes arrondies,
 $$\boxed{-10{,}9^\circ\ \lesssim\ \alpha_0\ \lesssim\ 18{,}8^\circ.}$$
-Il faut appliquer ce test aux deux ordonnées de Q11. S'il est positif, il valide à la fois 1.1.2 et 1.1.1. **La suite du sujet tient 1.1 pour satisfaite avec le ressort initial** ; la vérification numérique indépendante aux deux masses nécessiterait la courbe de la figure 5.
+À $18^\circ$, la course disponible est d'environ $45{,}9\ \mathrm{mm}$ vers le bas et $20{,}7\ \mathrm{mm}$ vers le haut. À $-9^\circ$, elle vaut environ $21{,}7\ \mathrm{mm}$ vers le bas et $44{,}9\ \mathrm{mm}$ vers le haut. Les hauteurs d'équilibre intermédiaires sont comprises entre celles de ces deux cas. **Les exigences 1.1.2 et 1.1 sont satisfaites sur toute la plage de masses.**
 
 ## Partie III — Détermination de la loi de mouvement du système perturbé
 
@@ -145,18 +148,20 @@ A0 = np.array([angle_equilibre(m4), 0.0])
 ### Q16
 #### Solution
 
-Le déplacement simulé à comparer à la mesure est $z_{\rm pert}(t)+L[\sin\alpha(t)-\sin\alpha_0]$. Aux deux fréquences, il faut comparer amplitudes, évolution des oscillations libres et déphasages, pour la même excitation de $25\ \mathrm{mm}$ et $m_4=1\ \mathrm{kg}$. Retrouver la seule fréquence imposée ne valide pas le modèle.
+Le déplacement simulé à comparer à la mesure est $z_{\rm pert}(t)+L[\sin\alpha(t)-\sin\alpha_0]$. À $1\ \mathrm{Hz}$, la figure 6 donne une amplitude d'environ $28\ \mathrm{mm}$ en simulation et $22\ \mathrm{mm}$ en mesure, avec un léger retard de la mesure. À $2\ \mathrm{Hz}$, les excursions atteignent près de $40\ \mathrm{mm}$ dans les deux cas, mais la position et la hauteur des extrema diffèrent au cours de l'essai.
 
-**Les légendes de la figure 6 ne permettent pas de juger l'accord mesuré–simulé.** Le modèle à liaisons parfaites ne dissipe pas l'énergie des oscillations libres. Un frottement dans les pivots, modélisé par exemple par un couple visqueux opposé à $\dot\alpha$, permettrait de rendre compte d'un amortissement expérimental.
+Le modèle retrouve l'ordre de grandeur des déplacements et permet de constater l'insuffisance du filtrage à $2\ \mathrm{Hz}$. Les écarts de la figure 6 limitent sa validation quantitative pour l'exigence 1.2. Un frottement dans les pivots, modélisé par exemple par un couple visqueux opposé à $\dot\alpha$, permettrait de représenter l'amortissement des oscillations libres.
 
 ### III.C — Conclusion
 
 ### Q17
 #### Solution
 
-Pour une entrée de $25\ \mathrm{mm}$, l'amplitude forcée de sortie doit dépasser $25\,10^{-3/20}=17{,}7\ \mathrm{mm}$ dans la bande à conserver et rester inférieure à $25\,10^{-16/20}=3{,}96\ \mathrm{mm}$ dans la bande à rejeter. On compare la première ligne de la figure 7 au premier seuil, à la limite de $0{,}1\ \mathrm{Hz}$, et les deux autres lignes au second seuil, pour **les deux masses**.
+Pour une entrée de $25\ \mathrm{mm}$, l'amplitude forcée de sortie doit dépasser $25\,10^{-3/20}\simeq17{,}7\ \mathrm{mm}$ dans la bande à conserver. Elle doit rester inférieure à $25\,10^{-16/20}\simeq3{,}96\ \mathrm{mm}$ dans la bande à rejeter.
 
-**Le ressort seul ne garantit pas 1.2** : c'est le constat qui motive la modification étudiée en partie IV. Les amplitudes par cas ne sont pas restituables à partir des seules graduations de la figure 7.
+Sur la figure 7, pour les deux masses, l'amplitude vaut environ $24\ \mathrm{mm}$ à $0{,}1\ \mathrm{Hz}$ et près de $30\ \mathrm{mm}$ à $1{,}5\ \mathrm{Hz}$. Le mouvement lent est transmis et celui à $1{,}5\ \mathrm{Hz}$ est amplifié.
+
+À $2{,}8\ \mathrm{Hz}$, les réponses superposent des oscillations. Un ajustement de la composante à la fréquence d'excitation sur les tracés donne environ $22\ \mathrm{mm}$ pour les deux masses. **La solution passive ne satisfait pas l'exigence 1.2.**
 
 ## Partie IV — Étude d'avant-projet d'une solution technique avec une commande active
 
@@ -173,7 +178,7 @@ $$\boxed{C_m\simeq \frac{L}{N}F_z\cos\alpha.}$$
 ### Q19
 #### Solution
 
-Posons $P(p)=N/(Lm_{34}p^2)$. Pour $C(p)=K$, le dénominateur caractéristique est proportionnel à $p^2+KN/(Lm_{34})$. Pour $K>0$, ses racines sont imaginaires pures : **la réponse libre oscille sans décroître**, la boucle n'est pas asymptotiquement stable. Un gain négatif donne un pôle réel positif et un gain nul n'assure aucun rappel.
+Posons $P(p)=N/(Lm_{34}p^2)$. Pour $C(p)=K$, le dénominateur caractéristique est proportionnel à $p^2+KN/(Lm_{34})$. Pour $K>0$, ses racines sont imaginaires pures. Une consigne sinusoïdale à la pulsation propre excite une résonance et produit une sortie non bornée. Un gain négatif donne un pôle réel positif et un gain nul laisse les deux intégrateurs dans le transfert du poids à la position. **Aucun de ces gains ne stabilise le système.**
 
 ### Q20
 #### Solution
@@ -209,71 +214,76 @@ $$\boxed{H(p)=\frac{C(p)P(p)}{1+C(p)P(p)}=\frac{NC(p)}{Lm_{34}p^2+NC(p)}.}$$
 ### Q24
 #### Solution
 
-La FTBO de la figure 13 est $B_\tau(p)=-\tau p H(p)$. Pour $\tau_0=1\ \mathrm{s}$, le gain de $-\tau_0p$ est une droite de pente $+20\ \mathrm{dB/décade}$ et sa phase est $-90^\circ$. En notant $G_H$ le gain de $H$ en dB et $\varphi_H$ sa phase en degrés :
+La FTBO de la figure 13 est $B_\tau(p)=-\tau p H(p)$. Pour $\tau_0=1\ \mathrm{s}$, le gain de $-\tau_0p$ est une droite de pente $+20\ \mathrm{dB}$ par décade, et sa phase est une horizontale à $-90^\circ$. À chaque pulsation, on ajoute ces deux ordonnées à celles de $H$ lues sur la figure C. Les valeurs en gras sont les points de construction demandés.
 
-| $\omega$ en $\mathrm{rad\,s^{-1}}$ | Gain de $-\tau_0p$ (dB) | Gain de $B_{\tau_0}$ (dB) | Phase de $B_{\tau_0}$ |
-|---:|---:|---|---|
-| 1 | 0 | $G_H(1)$ | $\varphi_H(1)-90^\circ$ |
-| 10 | 20 | $G_H(10)+20$ | $\varphi_H(10)-90^\circ$ |
-| 100 | 40 | $G_H(100)+40$ | $\varphi_H(100)-90^\circ$ |
+| $\omega$ (rad/s) | Gain de $-\tau_0p$ (dB) | Phase de $-\tau_0p$ (°) | Gain de $B_{\tau_0}$ (dB) | Phase de $B_{\tau_0}$ (°) |
+|---:|---:|---:|---:|---:|
+| 0,1 | −20 | −90 | −20 | −90 |
+| **1** | **0** | **−90** | **0** | **−90** |
+| 3 | 9,5 | −90 | 9,5 | −89 |
+| **10** | **20** | **−90** | **21,5** | **−87** |
+| 21 | 26,4 | −90 | 32,5 | −120 |
+| 26 | 28,3 | −90 | 33,7 | −147 |
+| 40 | 32,0 | −90 | 31,7 | −180 |
+| **100** | **40** | **−90** | **29** | **−203** |
+| 300 | 49,5 | −90 | 24,7 | −233 |
+| 1000 | 60 | −90 | 16 | −257 |
 
-L'addition s'effectue à toute pulsation. **Les tracés de $H$ filtrée manquent sur la figure C extraite** : on ne peut pas renseigner leurs ordonnées numériques.
+Sur l'axe logarithmique, la courbe de gain de la FTBO monte jusqu'à environ $26\ \mathrm{rad\,s^{-1}}$, puis décroît. La phase reste proche de $-90^\circ$ en basse fréquence, puis décroît vers les valeurs du tableau.
 
 ### Q25
 #### Solution
 
 Changer $\tau$ translate le gain de Q24 de $20\log_{10}(\tau/\tau_0)$ sans changer la phase.
 
-- **Stabilité** : en partant de la boucle nominale stable, la première limite est atteinte pour $\arg H(j\omega_\pi)=-90^\circ$ et $\tau_\pi\omega_\pi\lvert H(j\omega_\pi)\rvert=1$. Prendre **$\tau<\tau_\pi$**, avec la plus petite valeur critique en cas de plusieurs intersections avec le demi-axe réel négatif.
-- **Marge de phase de $60^\circ$** : à une traversée limite de $0\ \mathrm{dB}$, la phase de $H$ est $-30^\circ$. Pour un croisement déterminant unique à $\omega_{60}$, la borne lue est
-$$\boxed{\tau_{60}=\frac{1}{\omega_{60}\lvert H(j\omega_{60})\rvert}.}$$
-Il faut vérifier **toutes** les traversées de $0\ \mathrm{dB}$ après translation ; aucune ne doit donner une marge inférieure à $60^\circ$.
+**Stabilité.** À la phase $-180^\circ$, le gain pour $\tau_0=1\ \mathrm{s}$ est d'environ $31{,}7\ \mathrm{dB}$, à $\omega_\pi\simeq40\ \mathrm{rad\,s^{-1}}$.
 
-On spécifie la borne la plus contraignante, en excluant la limite d'instabilité. Si une réserve de gain de $12\ \mathrm{dB}$ est aussi imposée à **cette boucle de robustesse**, sa borne de gain devient $10^{-12/20}\tau_\pi$. **Une constante de temps en secondes ne peut pas être chiffrée sans la figure C ou la loi du filtrage de la dérivée.**
+À partir du modèle nominal stable, la limite correspond à $\tau_\pi=\tau_0\,10^{-31{,}7/20}\simeq26\ \mathrm{ms}$. Il faut $\tau<\tau_\pi$.
+
+**Amortissement.** Une phase de $-120^\circ$ correspond à une marge de $60^\circ$ à gain unitaire. Translater le gain de $-32{,}5\ \mathrm{dB}$ placerait le premier passage à $0\ \mathrm{dB}$ à cette phase, pour $\tau\simeq24\ \mathrm{ms}$.
+
+Le second passage, vers $35\ \mathrm{rad\,s^{-1}}$, donnerait une marge d'environ $8^\circ$.
+
+Le maximum de gain, environ $33{,}7\ \mathrm{dB}$ pour $\tau_0$, se trouve déjà à une phase d'environ $-147^\circ$. Toute coupure sur le flanc décroissant se fait donc avec une marge inférieure à $60^\circ$. Il faut ramener ce maximum strictement sous $0\ \mathrm{dB}$, soit $\tau<\tau_0\,10^{-33{,}7/20}\simeq20{,}6\ \mathrm{ms}$. La boucle auxiliaire est alors sous le gain unitaire à toute pulsation.
+
+**On spécifie $\tau\le20\ \mathrm{ms}$**, en arrondissant la borne d'amortissement du côté sûr.
 
 ### IV.C — Conclusion
 
 ### Q26
 #### Solution
 
-Sur la figure 14, il faut vérifier un premier pic **au plus tard à $t=1{,}10\ \mathrm{s}$** et une convergence vers $10\ \mathrm{mm}$ pour les deux masses. Un dépassement n'est pas interdit.
+Sur la figure 14, le premier pic arrive vers $t=1{,}076\ \mathrm{s}$ pour l'appareil de $0{,}350\ \mathrm{kg}$ et vers $t=1{,}10\ \mathrm{s}$ pour celui de $1{,}550\ \mathrm{kg}$.
 
-Un contrôle par calcul est possible pour le **modèle nominal à moteur instantané**. Avec $q=Tp$ et $b=NKT^2/(2Lm_{34})$, la FTBF de poursuite vaut
-$$H_0=\frac{b(1+q)^2}{q^3+b(1+q)^2}.$$
-La première annulation de la dérivée de la réponse indicielle donne environ $0{,}070\ \mathrm{s}$ après l'échelon pour $m_4=0{,}350\ \mathrm{kg}$ et $0{,}098\ \mathrm{s}$ pour $m_4=1{,}550\ \mathrm{kg}$. Le gain statique est 1. Avec $S=1/(1+CP)$, le transfert de l'effort $F_p$ vers l'erreur vaut $S/(m_{34}p^2)$ ; il tend vers zéro à basse fréquence puisque $S$ est d'ordre trois en $p$. **L'erreur finale est donc nulle aussi pour un échelon de poids.**
+L'échelon part à $1\ \mathrm{s}$. Les délais sont donc d'environ $0{,}076$ et $0{,}10\ \mathrm{s}$, ce qui satisfait la rapidité 2.1, à la limite pour l'appareil lourd. Les oscillations s'amortissent et les deux réponses convergent vers les $10\ \mathrm{mm}$ de la consigne.
 
-La marge de phase nominale est de $45^\circ$ à la masse maximale et augmente lorsque la masse diminue. Au passage à $-180^\circ$, à $\omega=1/T$, le module de boucle vaut $2b$ : la limite est atteinte par **diminution** du gain de $20\log_{10}(2b)$, soit $12{,}3\ \mathrm{dB}$ au pire ; il n'y a pas de limite par augmentation du gain dans ce modèle idéal. Ces résultats sont cohérents avec la figure B. **Ce sont des calculs nominaux, pas des mesures sur la figure 14** : ses tracés manquent et une réponse indicielle ne mesure pas les marges de stabilité.
+Pour la précision 2.2 face à un échelon de poids, le modèle de la figure 10 donne le transfert de l'effort $F_p$ vers l'erreur $S/(m_{34}p^2)$, avec $S=1/(1+CP)$. Comme $S$ est d'ordre trois en $p$ à basse fréquence, ce transfert tend vers zéro. **L'erreur finale est nulle pour un échelon de poids dans le modèle stable.**
+
+Pour 2.3, la marge de phase nominale vaut $45^\circ$ à la masse maximale et augmente lorsque la masse diminue. Dans ce modèle, au passage à $-180^\circ$ à $\omega=1/T$, le module de boucle vaut $NKT^2/(Lm_{34})$. La frontière de stabilité est du côté des gains décroissants, avec une réserve d'au moins $12{,}3\ \mathrm{dB}$. Le modèle nominal est compatible avec les marges de la figure B. La figure 14 atteste l'amortissement de la réponse à la consigne aux deux masses. Les valeurs des marges avec l'actionneur et le filtrage effectifs restent à établir sur la boucle correspondante.
 
 ## Partie V — Synthèse
 
 ### Q27
 #### Solution
 
-Le gabarit porte sur **$Z_G/Z_{\rm pert}$** : gain supérieur à $-3\ \mathrm{dB}$ sous $0{,}628\ \mathrm{rad\,s^{-1}}$, inférieur à $-16\ \mathrm{dB}$ sur $[9{,}42\,;\,17{,}59]\ \mathrm{rad\,s^{-1}}$.
+Le gabarit de $Z_G/Z_{\rm pert}$ demande un gain supérieur à $-3\ \mathrm{dB}$ sous $0{,}628\ \mathrm{rad\,s^{-1}}$. Il doit rester sous $-16\ \mathrm{dB}$ sur $[9{,}42\,;\,17{,}59]\ \mathrm{rad\,s^{-1}}$.
 
-**Passif.** Notons $U(h)=-lF_r/L_r$ la charge verticale équilibrable à $h=L\sin\alpha$. La linéarisation de Q13 autour d'un équilibre stable donne
-$$\begin{aligned}
-\omega_n^2&=-U'(h_0)\cos^2\alpha_0/m_{34},\\
-\frac{Z_G}{Z_{\rm pert}}&=\frac{\omega_n^2+p^2\sin^2\alpha_0}{\omega_n^2+p^2}.
-\end{aligned}$$
-Le gain statique est 1, mais il existe une résonance dépendant de la charge. Si 1.1 est tenue, les hauteurs d'équilibre s'étendent sur au plus $26{,}6\ \mathrm{mm}$ (Q12) pour une variation de poids de $1{,}2g$. La pente $-U'$ atteint donc au moins $442\ \mathrm{N\,m^{-1}}$ quelque part sur la branche. À cette masse, $\omega_n\gtrsim 11{,}9\ \mathrm{rad\,s^{-1}}$ d'après Q12. À $1{,}5\ \mathrm{Hz}$, on est alors **sous la résonance**, avec un module supérieur à 1 au lieu d'être inférieur à $0{,}1585$. Le filtrage passif ne convient pas sur toute la plage de masses.
+**Passif.** Les deux courbes de la figure 15 sont proches de $0\ \mathrm{dB}$ dans la bande lente. Elles amplifient le mouvement dans la bande des pas, avec déjà un gain d'environ $+1$ à $+2\ \mathrm{dB}$ à son entrée. Les résonances dépendent de la masse et se situent vers $24$ et $31\ \mathrm{rad\,s^{-1}}$. L'exigence 1.2.1 échoue pour les deux masses.
 
-**Actif.** En régulation, la figure 10 donne $Z_G=PC(Z_{\rm pert}-Z_G)$ à perturbation de poids nulle. Le transfert nominal est donc $H_0=PC/(1+PC)$, de gain statique 1. Or $1/T\simeq12{,}4\ \mathrm{rad\,s^{-1}}$ appartient à la bande à rejeter. À cette pulsation $PC=-2b$, d'où
-$$\left|H_0(j/T)\right|=\frac{2b}{2b-1}.$$
-Le module vaut environ $1{,}16$ pour la caméra légère et $1{,}32$ pour la lourde : **la boucle nominale rapide suit encore les mouvements des mains dans la bande à filtrer**. La réussite en poursuite ne valide donc pas 1.2.1. La figure 15 sans ses courbes ne permet pas de relever les quatre gains simulés ni d'attribuer au modèle filtré des valeurs calculées pour le modèle idéal.
+**Actif.** Dans la bande lente, les deux gains restent proches de $0\ \mathrm{dB}$. Dans la bande des pas, ils décroissent, d'environ $-18$ à $-28\ \mathrm{dB}$ pour l'appareil léger et de $-22$ à $-33\ \mathrm{dB}$ pour l'appareil lourd. **Les deux courbes actives respectent l'exigence 1.2.1.**
 
 ### Q28
 #### Solution
 
 | Critère | Parallélogramme et ressort | Commande active |
 |---|---|---|
-| Performances | Équilibre sans alimentation ; filtrage tributaire de la masse et de la résonance | Précision et rapidité nominales ; réglage modifiable, mais atténuation insuffisante avec la boucle nominale étudiée |
+| Performances | Équilibre sans alimentation et transmission du mouvement lent. Atténuation des pas insuffisante aux deux masses testées. | Transmission du mouvement lent et atténuation des pas conformes aux deux masses testées. Précision et rapidité vérifiées sur la réponse à la consigne. |
 | Encombrement | Bras et course du ressort à loger | Motoréducteur, capteur, électronique et alimentation à intégrer |
 | Masse | Peu de composants embarqués | Surmasse à prévoir pour ces composants |
 | Coût | Mécanique simple | Actionneur, mesure et mise au point supplémentaires |
 | Énergie | Pas d'apport électrique pour la fonction verticale | Alimentation nécessaire ; autonomie à dimensionner |
 
-**Choix : ne qualifier aucune des deux solutions en l'état si les $16\ \mathrm{dB}$ sont impératifs.** Pour poursuivre le développement, retenir l'actif si la séparation des mouvements voulus et parasites peut être introduite dans la référence de hauteur, éventuellement en conservant un ressort de compensation du poids. Si la légèreté, le coût et l'autonomie priment et que le filtrage peut être relâché, le passif est préférable.
+**On retient la commande active.** Elle seule assure le filtrage exigé aux deux masses testées. Le motoréducteur, le capteur et l'alimentation augmentent l'encombrement, la masse, le coût et la consommation.
 
 ## Bilan
 
