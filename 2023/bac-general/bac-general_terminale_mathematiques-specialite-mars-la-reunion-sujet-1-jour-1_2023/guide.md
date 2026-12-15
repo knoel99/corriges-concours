@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Une calculatrice avec mode examen actif ou une calculatrice sans mémoire de type collège est autorisée. Les quatre exercices sont indépendants et valent chacun 5 points.
@@ -176,7 +178,7 @@ $$
 0{,}796^n\le 0{,}01.
 $$
 
-Le logarithme est strictement croissant sur les réels positifs. On obtient l’inéquation équivalente
+Le logarithme est strictement croissant sur $]0\,;+\infty[$. On obtient l’inéquation équivalente
 
 $$
 n\ln(0{,}796)\le \ln(0{,}01).
@@ -304,7 +306,7 @@ $$
 
 #### Solution
 
-Sur $]0\,;m]$, $f$ est croissante et sa limite à gauche vaut $1$. Toutes ses valeurs sur cette branche sont donc supérieures ou égales à $1$. Un zéro se trouverait nécessairement sur la branche décroissante.
+Sur $]0\,;m]$, $f$ est croissante et sa limite à droite en $0$ vaut $1$. Toutes ses valeurs sur cette branche sont donc supérieures ou égales à $1$. Un zéro se trouverait nécessairement sur la branche décroissante.
 
 On a $f(m)>0$. En prenant $x=\mathrm e^2$, on obtient
 
