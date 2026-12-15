@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le cas suit la transition écologique de Roller-Coaster, exploitant de parcs de loisirs dans douze pays européens. La direction freine les acquisitions, privilégie l’examen des rénovations et engage sa trésorerie dans la transition énergétique. Les quatorze questions prennent appui sur dix documents. La première moitié du barème réunit le choix d’une attraction à Wunderland (Q1 à Q4), la comptabilisation du terrain de Tierragua (Q5 et Q6) et la valeur de l’action du groupe (Q7 à Q11). L’autre moitié porte sur la performance globale, la motivation et la communication du changement culturel (Q12 à Q14).
@@ -12,7 +14,7 @@ L’épreuve dure quatre heures. Le Plan comptable général et la calculatrice 
 
 ## Partie 1 — Gestion financière et comptable (10 points)
 
-Les trois sous-parties sont indépendantes. Le seuil de rentabilité modélise la sensibilité du résultat à l’activité. L’actualisation ramène des flux datés à une même date. L’approche patrimoniale corrige la photographie du bilan. Identifier d’abord lequel de ces raisonnements la question appelle.
+Les trois sous-parties sont indépendantes. Le seuil de rentabilité indique à quel niveau d’activité le résultat s’annule. Le levier d’exploitation mesure la sensibilité du résultat à l’activité. L’actualisation ramène des flux datés à une même date. L’approche patrimoniale corrige la photographie du bilan. Identifier d’abord lequel de ces raisonnements la question appelle.
 
 ## Partie 1 — Choix d’une nouvelle attraction (4,5 points)
 
@@ -320,28 +322,29 @@ $$
 ### Q10
 
 > [!INDICATION]
-> Partir du total de l’actif net diminué des dettes et repérer dans les annexes les montants comptables à éliminer ou les éléments économiques à réintégrer.
+> Partir du total de la colonne « Net » de l’actif, en déduire les dettes et repérer dans les annexes les montants comptables à éliminer ou les éléments économiques à réintégrer.
 
 > [!INDICATION]
 > Utiliser la valeur nette des frais d’établissement et le résultat économique du crédit-bail. Dater la distribution annoncée avant d’en examiner l’effet par action.
 
 #### Solution
 
-L’actif net comptable se détermine par le bilan. L’actif net de 28 890 576 € et les dettes de 14 117 266 € conduisent à un actif net comptable de 14 773 310 €, également égal aux capitaux propres présentés.
+Le total de l’actif, net d’amortissements et de dépréciations, s’élève à 28 890 576 €. En déduisant les dettes de 14 117 266 €, on retrouve les capitaux propres de 14 773 310 €. Pour déterminer l’actif net comptable dans l’approche patrimoniale, on écarte les actifs fictifs.
 
 $$
-ANC=\text{actif net au bilan}-\text{dettes}
+ANC=\text{capitaux propres}-\text{valeur nette des actifs fictifs}
 $$
 
-Pour obtenir l’actif net réévalué, deux retraitements sont chiffrables avant affectation du résultat.
+Le passage des capitaux propres à l’actif net réévalué comporte ici deux retraitements avant affectation du résultat.
 
-- Les **frais d’établissement** ont une valeur comptable résiduelle de 150 000 €. Pour la trouver, déduire du brut de 250 000 € l’amortissement déjà pratiqué de 100 000 €. Dans l’évaluation patrimoniale, retirer cette valeur de l’actif net puisqu’elle représente des dépenses immobilisées qui ne constituent pas un bien à valoriser.
+- Les **frais d’établissement** ont une valeur comptable résiduelle de 150 000 €. Pour la trouver, déduire du brut de 250 000 € l’amortissement déjà pratiqué de 100 000 €. Dans l’évaluation patrimoniale, retrancher ces 150 000 € des capitaux propres puisqu’ils représentent des dépenses immobilisées qui ne constituent pas un bien à valoriser.
 - Le **crédit-bail** est traité comme la détention économique d’un bien de 5 600 000 € financé par un engagement de 4 598 309,94 €. Ajouter l’actif et retrancher l’engagement revient à ajouter une plus-value nette de 1 001 690,06 €. Les autres postes sont conservés aux montants comptables faute de données de réévaluation.
 
 | Retraitement | Montant |
 |---|---:|
-| Actif net comptable avant affectation | 14 773 310,00 € |
+| Capitaux propres avant affectation | 14 773 310,00 € |
 | Valeur nette des frais d’établissement | −150 000,00 € |
+| Actif net comptable hors actifs fictifs | 14 623 310,00 € |
 | Valeur nette du bien pris en crédit-bail | +5 600 000,00 € |
 | Valeur actuelle des redevances restantes | −4 598 309,94 € |
 | **Actif net réévalué, dividende attaché** | **15 625 000,06 €** |
@@ -373,7 +376,7 @@ Monsieur,
 
 Une diminution du dividende versé au cours des prochaines années réduit, à autres anticipations données, la valeur actualisée de ces versements. L’estimation de 250 € par action obtenue avec votre formule repose toutefois sur deux hypothèses fortes, un dividende de 12,50 € par action reconduit chaque année et un rendement exigé de 5 %. Le modèle de Fisher tient compte de tous les dividendes attendus. Une variation du coût des capitaux propres ou des perspectives à long terme peut modifier sensiblement l’estimation. Les valeurs patrimoniales, de 312,50 € dividende attaché et de 300 € après affectation, mesurent les actifs nets corrigés selon les données disponibles. La rentabilité future des parcs reste à apprécier.
 
-La réduction de la distribution sert à financer les rénovations et la transition énergétique. Les capitaux conservés peuvent préserver ou accroître la capacité future de distribution si les économies et autres gains attendus justifient le coût et le risque des projets. Nous pouvons rendre cet arbitrage vérifiable en communiquant les investissements retenus, les économies réalisées, leur effet sur la trésorerie et les conditions d’une reprise de la distribution.
+La réduction de la distribution sert à financer les rénovations et la transition énergétique. Les capitaux conservés peuvent préserver ou accroître la capacité future de distribution si les économies et autres gains attendus justifient le coût et le risque des projets. Nous pouvons rendre cet arbitrage vérifiable en communiquant les investissements retenus, les économies réalisées, leur effet sur la trésorerie et les conditions d’une remontée du dividende.
 
 La direction de Roller-Coaster
 
