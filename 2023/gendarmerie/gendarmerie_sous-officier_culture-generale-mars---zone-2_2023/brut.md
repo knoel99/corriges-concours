@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment la France peut-elle combiner ses sources d’énergie et transformer ses usages pour sortir progressivement des combustibles fossiles tout en assurant un approvisionnement fiable et abordable ?
 
 En 2022, la France a importé davantage d’électricité qu’elle n’en a exporté, selon le bilan annuel de RTE. La faible disponibilité du parc nucléaire et la sécheresse, qui a réduit la production hydraulique, ont contribué à ce retournement. Dans le même temps, la guerre en Ukraine a bouleversé les marchés européens du gaz. La crise a ainsi mis à l’épreuve des systèmes dont dépendent des services quotidiens, du chauffage des logements au transport des personnes et des marchandises.

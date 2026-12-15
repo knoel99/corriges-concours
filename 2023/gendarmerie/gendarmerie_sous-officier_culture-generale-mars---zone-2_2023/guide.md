@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe de sous-officier de gendarmerie dure trois heures. Elle est affectée du coefficient 7 et une note inférieure à 6/20 est éliminatoire. La feuille donne les consignes et un sujet unique, « quelles énergies pour la France de demain ? ». La longueur est libre. Le devoir doit articuler une introduction, des parties et une conclusion, avec une argumentation qui expose un point de vue et une attention portée à la langue française.
@@ -73,7 +75,7 @@ Le plan identifie les besoins à couvrir, justifie les sources qui peuvent y ré
 #### Solution
 
 - **II.1 — Utiliser le parc existant et examiner les décisions de long terme.** Le nucléaire fournit une électricité bas carbone dont la production peut être modulée dans les limites techniques du parc et selon la disponibilité des installations. La prolongation des réacteurs existants dépend de leur état et des exigences de sûreté. L’annonce de six EPR2 à Belfort en février 2022 relève du renouvellement à long terme des capacités. Les coûts et délais de chantier, la gestion des déchets et les importations d’uranium naturel pèsent dans ces choix.
-- **II.2 — Déployer des renouvelables électriques complémentaires.** Dans *Futurs énergétiques 2050*, RTE étudie plusieurs trajectoires électriques et prévoit une progression des renouvelables dans tous les scénarios étudiés. Le parc de Saint-Nazaire, en service complet en 2022, apporte un exemple d’éolien en mer en France. Le solaire sur toiture tire parti de surfaces bâties. La production du vent et du soleil varie selon la météo et l’heure. Les barrages de retenue, dans la limite des réserves d’eau et de leurs autres usages, peuvent fournir de l’électricité au moment où elle est demandée. Cette différence importe pour la valeur de chaque filière dans l’ensemble du système.
+- **II.2 — Déployer des renouvelables électriques complémentaires.** Dans *Futurs énergétiques 2050*, RTE étudie plusieurs trajectoires électriques et prévoit une progression des renouvelables dans tous les scénarios étudiés. Le parc de Saint-Nazaire, en service complet en 2022, apporte un exemple d’éolien en mer en France. Le solaire sur toiture tire parti de surfaces bâties. La production d’électricité des éoliennes et des panneaux photovoltaïques varie selon la météo et l’heure. Les barrages de retenue, dans la limite des réserves d’eau et de leurs autres usages, peuvent fournir de l’électricité au moment où elle est demandée. Cette différence importe pour la valeur de chaque filière dans l’ensemble du système.
 - **II.3 — Adapter la forme d’énergie aux besoins de chaleur et de l’industrie.** Le réseau de Chevilly-Larue et de L’Haÿ-les-Roses montre que la géothermie profonde peut fournir directement de la chaleur, à condition que le gisement et les débouchés soient proches. La biomasse issue de résidus peut compléter l’offre sous réserve d’une gestion durable de la ressource et de la maîtrise des émissions liées à sa combustion. L’hydrogène est un vecteur fabriqué à partir d’autres ressources. Son intérêt dépend donc de son mode de production. Un hydrogène issu d’une électrolyse alimentée par de l’électricité bas carbone peut remplacer l’hydrogène issu du gaz pour fabriquer de l’ammoniac. Les pertes de conversion imposent de comparer cette option aux autres solutions possibles pour chaque usage.
 
 *Transition.* Les sources sont complémentaires si le système peut acheminer et fournir l’énergie au moment où la demande apparaît.
@@ -132,7 +134,7 @@ La France devrait donc réduire ses besoins en énergie, remplacer progressiveme
 > Attribuer au mix énergétique total la part du nucléaire dans la production électrique efface les usages directs du pétrole et du gaz. Précisez à quel ensemble se rapporte chaque proportion citée.
 
 > [!PIEGE]
-> Déduire la sécurité du réseau d’une somme de puissances installées néglige la disponibilité réelle des moyens. Reliez les variations de production à des moments où la demande est forte, puis expliquez comment les couvrir.
+> Déduire la sécurité du réseau d’une somme de puissances installées néglige la disponibilité réelle des moyens. Reliez les variations de production à des moments où la demande est forte, puis expliquez comment couvrir cette demande.
 
 > [!PIEGE]
 > Compter un réacteur annoncé parmi les capacités disponibles fausse le calendrier. Situez les exemples à la date de l’épreuve et distinguez les installations en service, les projets et les scénarios.
