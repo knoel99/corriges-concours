@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve 22-MATJ2AN1 dure quatre heures. Le candidat choisit trois exercices parmi les quatre proposés. Chaque exercice est sur 7 points et le total est ramené sur 20. La calculatrice en mode examen et la calculatrice sans mémoire de type collège sont autorisées.
@@ -46,7 +48,7 @@ $$
 
 #### Solution
 
-La probabilité de la branche $B_1$ puis $A_2$ vaut $0{,}5\times0{,}24$. Ainsi,
+La probabilité du chemin passant par $B_1$ puis $A_2$ vaut $0{,}5\times0{,}24$. Ainsi,
 
 $$
 \begin{aligned}
