@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet de Nouvelle-Calédonie (22PROMATNC1) compte 13 pages et six exercices sur 100 points. Les réponses et les tracés se font directement sur le sujet. La calculatrice est autorisée avec le mode examen actif ou, s’il s’agit d’un modèle de type collège, sans mémoire.
@@ -332,7 +334,7 @@ Chaque pourcentage apparaît une seule fois dans le tableau. Il suffit donc de r
 ### Q3.6
 
 > [!INDICATION]
-> Isoler les deux réponses qui expriment un avis favorable et vérifier qu’un jeune appartient à une seule des deux catégories.
+> Isoler les deux réponses qui expriment un avis favorable et vérifier qu’un même jeune ne peut pas avoir choisi les deux.
 
 #### Solution
 
@@ -663,7 +665,7 @@ On place d’abord le stylo au point de départ $(200\,;\,300)$, puis on le met 
 
 ## Bilan
 
-- Pour vérifier un tableau de proportionnalité, chercher le nombre qui permet de passer d’une ligne à l’autre dans chaque colonne. Cette méthode relie le prix au poids et la distance réelle à la longueur sur la carte.
+- Pour vérifier un tableau de proportionnalité, chercher le nombre qui permet de passer d’une ligne à l’autre dans chaque colonne. Cette méthode relie le prix à la masse et la distance réelle à la longueur sur la carte.
 - Pour construire une lecture graphique, identifier l’unité de la donnée, puis suivre deux traits parallèles aux axes en passant par la droite.
 - Dans un triangle rectangle, nommer l’hypoténuse avant d’écrire Pythagore. Pour une comparaison avec un seuil, conserver la précision du calcul autant que possible.
 - Pour calculer une durée à partir d’une vitesse, vérifier les unités de la distance et de la vitesse avant de diviser, puis convertir la durée dans l’unité demandée.

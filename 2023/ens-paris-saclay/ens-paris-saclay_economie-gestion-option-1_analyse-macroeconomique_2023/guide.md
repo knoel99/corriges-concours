@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’écrit d’analyse macroéconomique du 20 avril 2023 dure quatre heures. Les calculatrices sont interdites. La dissertation porte sur un seul sujet, sans dossier documentaire ni longueur imposée dans l’énoncé. « L’innovation est-elle nécessaire pour résoudre la crise écologique ? »
@@ -62,7 +64,7 @@ Le plan examine d’abord comment l’innovation élargit l’ensemble des techn
 
 - **I.1 — Élargir les possibilités de substitution.** Chez Joseph Schumpeter, les nouvelles combinaisons modifient ce qu’une économie sait produire et la façon dont elle le produit. Une innovation de procédé peut économiser un intrant. Une innovation de produit peut déplacer la demande vers un usage moins intensif en ressources. Avec la pompe à chaleur, on compare la fourniture d’une même quantité de chaleur par deux modes, en tenant compte du bâtiment, du mix électrique et de la fabrication des équipements. Le retrait effectif d’une chaudière fossile compte dans le résultat agrégé.
 
-- **I.2 — Passer de l’intensité à la pression totale.** Pour le seul CO₂ lié à l’énergie, l’identité de Kaya relie les émissions $C$ à la population $P$, au PIB réel $Y$ et à l’énergie consommée $E$.
+- **I.2 — Passer de l’intensité à la pression totale.** Notons $C$ les émissions de CO₂ liées à l’énergie. L’identité de Kaya les relie à la population $P$, au PIB réel $Y$ et à l’énergie consommée $E$.
 
   $$
   C = P\,\frac{Y}{P}\,\frac{E}{Y}\,\frac{C}{E}
@@ -97,7 +99,7 @@ Le plan examine d’abord comment l’innovation élargit l’ensemble des techn
 
 - **II.1 — Réduire la demande de ressources et protéger directement les milieux.** L’efficacité diminue les ressources mobilisées par unité de service. La sobriété agit sur le volume ou la façon de satisfaire la demande. Prolonger la durée d’usage d’un appareil réduit le flux de renouvellement. Baisser une température de consigne dans les locaux peu utilisés réduit la demande de chauffage avec les équipements existants. Le plan de sobriété énergétique présenté en France en octobre 2022 illustre cette famille d’instruments. Pour estimer son effet propre, il faudrait tenir compte de la météo, du prix de l’énergie et du niveau d’activité, qui influencent aussi la consommation.
 
-  Le groupe III du GIEC, dans *Climate Change 2022: Mitigation of Climate Change* (résumé pour les décideurs, C.8), estime à 40–70 % le potentiel de baisse des émissions mondiales de gaz à effet de serre dans les secteurs d’usage final à l’horizon 2050, par rapport aux scénarios de référence, grâce aux mesures du côté de la demande et à de nouveaux modes de fourniture des services. Ce potentiel combine usages, infrastructures et adoption de techniques. Dans les régions où certains services essentiels manquent, une hausse ciblée de la consommation de ressources peut aussi être nécessaire.
+  Le groupe III du GIEC, dans *Climate Change 2022: Mitigation of Climate Change* (résumé pour les décideurs, C.10.2), estime à 40–70 % le potentiel de baisse des émissions mondiales de gaz à effet de serre dans trois secteurs d’usage final (bâtiments, transports terrestres et alimentation) en 2050, par rapport aux projections de deux scénarios de référence pour cette même année, grâce aux mesures du côté de la demande et à de nouveaux modes de fourniture des services. Ce potentiel combine usages, infrastructures et adoption de techniques. Dans les régions où certains services essentiels manquent, une hausse ciblée de la consommation de ressources peut aussi être nécessaire.
 
   Pour la biodiversité, une règle connue de protection peut permettre à une population de se reconstituer. À Cabo Pulmo, réserve marine créée en 1995 au Mexique, la comparaison des observations de 1999 et de 2009 par Octavio Aburto-Oropeza et ses collègues montre une forte augmentation de la biomasse de poissons. Les restrictions dans les zones sans prélèvement et l’engagement de la communauté donnent à l’exemple sa portée institutionnelle. Pour extrapoler, examiner le respect des règles, la biologie des espèces, le report possible de l’activité de pêche et les revenus des communautés.
 
@@ -111,7 +113,7 @@ Le plan examine d’abord comment l’innovation élargit l’ensemble des techn
 
   Il vaut un. Dans cet exemple, le kilométrage supplémentaire annule l’économie prévue à kilométrage constant. Un accroissement moindre du kilométrage en laisserait subsister une part. Les hypothèses de cet exemple numérique servent à faire apparaître le mécanisme. Pour mesurer un rebond réel, il faut rapporter l’écart entre économie attendue et économie réalisée à l’économie attendue et isoler la hausse d’usage causée par le changement d’efficacité.
 
-- **II.3 — Mesurer les pressions pertinentes dans la durée.** Un véhicule électrique peut diminuer les émissions de CO₂ pendant l’utilisation avec un mix électrique suffisamment décarboné. Pour apprécier l’effet global, inclure la fabrication de la batterie et du véhicule, l’électricité, la durée de vie et le véhicule effectivement remplacé. Les impacts miniers sur l’eau et les habitats demandent leurs propres indicateurs. Dans les échanges internationaux, l’inventaire territorial renseigne sur l’endroit où les émissions ont lieu. L’empreinte carbone impute à la demande finale les émissions de production intérieures et étrangères qui lui sont associées. Les deux éclairent un éventuel transfert de pressions.
+- **II.3 — Mesurer les pressions pertinentes dans la durée.** Un véhicule électrique peut diminuer les émissions de CO₂ pendant l’utilisation avec un mix électrique suffisamment décarboné. Pour apprécier l’effet global, inclure la fabrication de la batterie et du véhicule, l’électricité, la durée de vie et le véhicule effectivement remplacé. Les impacts miniers sur l’eau et les habitats demandent leurs propres indicateurs. Dans les échanges internationaux, l’inventaire territorial renseigne sur l’endroit où les émissions ont lieu. L’empreinte carbone impute à la demande finale les émissions de production intérieures et étrangères qui lui sont associées. Elle inclut aussi les émissions directes des ménages, par exemple celles dues à la combustion du carburant dans leurs véhicules. La comparaison de l’inventaire et de l’empreinte éclaire un éventuel transfert de pressions.
 
   Un budget carbone donne en outre une contrainte sur le cumul des émissions nettes de CO₂, pour un objectif de réchauffement et des hypothèses données. Une baisse trop lente peut épuiser le budget même si le niveau annuel décroît. Cette contrainte justifie des réductions immédiates à l’aide de solutions éprouvées ainsi qu’un effort de recherche dont les résultats seront disponibles plus tard. Pour les écosystèmes, la soutenabilité forte insiste sur la conservation d’éléments critiques du capital naturel. Un habitat irremplaçable doit être considéré dans l’évaluation même lorsqu’une substitution améliore le bilan carbone.
 
@@ -143,13 +145,13 @@ Le plan examine d’abord comment l’innovation élargit l’ensemble des techn
 
   l’écart oblige à élargir l’ensemble des solutions pour tenir l’objectif sous ces contraintes. L’existence d’une innovation capable de le combler reste à établir. Si la cible est accessible, une innovation supplémentaire peut avoir de la valeur par la baisse des coûts ou par la marge qu’elle apporte face à l’incertitude.
 
-  Dans la sidérurgie, soient $S_{\min}$ le besoin minimal d’acier après réemploi et réduction des usages et $R_{\max}$ la quantité maximale d’acier issue du recyclage sur la période. Si $S_{\min}$ dépasse $R_{\max}$, il faut couvrir le reste par de l’acier primaire. Avec $e_{\min}$, l’intensité minimale des émissions brutes par tonne d’acier primaire à techniques données, les émissions de cette production ont pour borne inférieure
+  Pour la sidérurgie mondiale, notons $S_{\min}$ la quantité minimale d’acier à produire sur la période après réduction des usages, réemploi et mobilisation des stocks disponibles. Notons $R_{\max}$ la quantité maximale d’acier issue du recyclage sur la même période. Si $S_{\min}$ dépasse $R_{\max}$, il faut produire au moins la différence sous forme d’acier primaire. Notons $e_{\min}$ l’intensité minimale des émissions brutes par tonne d’acier primaire à techniques données. Les émissions brutes de la production primaire vérifient donc
 
   $$
   C_{\mathrm{primaire}} \ge e_{\min}(S_{\min} - R_{\max})
   $$
 
-  Si le plafond d’émissions brutes de la filière est inférieur à cette borne, les procédés disponibles sont insuffisants même en faisant abstraction des émissions du recyclage. Lorsque l’objectif porte sur l’empreinte de la demande, les importations d’acier doivent entrer dans le même calcul. La comparaison dépend du périmètre des besoins, du calendrier et des procédés que l’on peut effectivement déployer.
+  Si le plafond d’émissions brutes de la filière est inférieur à cette borne, les procédés disponibles sont insuffisants même en faisant abstraction des émissions du recyclage. Pour abaisser cette borne, une innovation peut réduire $S_{\min}$ par une conception plus économe en acier, relever $R_{\max}$ par un meilleur tri des ferrailles ou réduire $e_{\min}$ par un nouveau procédé de production primaire. Cette dernière voie ne s’impose que si les deux premières, même combinées, restent insuffisantes. Lorsque l’objectif porte sur l’empreinte de la demande d’un pays, les importations d’acier doivent entrer dans le même calcul. La comparaison dépend du périmètre des besoins, du calendrier et des procédés que l’on peut effectivement déployer.
 
   Le même test permet de qualifier une innovation d’organisation. Rénover plus de bâtiments avec des équipes et des méthodes déjà opérationnelles relève du déploiement. Une organisation nouvelle qui résout un obstacle de coordination entre propriétaires, financeurs et corps de métier peut élargir le nombre de rénovations réalisables. Dans les deux cas, l’évaluation porte sur les pressions évitées après déploiement et sur les autres effets environnementaux.
 

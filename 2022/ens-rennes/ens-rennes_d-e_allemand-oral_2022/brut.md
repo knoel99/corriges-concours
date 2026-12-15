@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 À l’oral d’allemand du concours D-E, chaque candidat prépare en vingt minutes le résumé et le commentaire d’un article de presse germanophone. L’interrogation dure quinze minutes. Le jury recommande de consacrer six à huit minutes à l’exposé autonome, puis d’échanger avec l’examinateur.
@@ -50,7 +52,9 @@ Auch wer gemeinsam mit anderen einen Vorschlag erarbeitet, kann erleben, dass de
 
 Im *Spiegel* vom 25. März 2022 stellt Swantje Unterberg die Frage, ob ukrainische Kinder ins deutsche Schulsystem integriert werden sollen. Der Titel ordnet diese Frage in die Debatte über den Unterricht für Geflüchtete ein. Er macht damit die Organisation des Unterrichts zum Thema.
 
-Für meinen Kommentar ist zunächst entscheidend, was die Aufnahme in eine Schule für die Kinder bedeutet. Ein Schulbesuch kann nach der Flucht einen regelmäßigen Tagesablauf schaffen. Kinder lernen Gleichaltrige kennen, verwenden Deutsch im Alltag und können an das anknüpfen, was sie schon gelernt haben. Im Sport oder im Kunstunterricht kann die Teilnahme oft schon gelingen, wenn die Deutschkenntnisse noch begrenzt sind. In sprachlich anspruchsvollen Fächern brauchen viele Kinder dagegen zunächst zusätzliche Unterstützung, damit sie dem Unterricht folgen und ihr Wissen zeigen können.
+Für meinen Kommentar ist zunächst entscheidend, was die Aufnahme in eine Schule für die Kinder bedeutet. Daran schließt sich die Frage an, wie sich gemeinsamer Unterricht und gezielte Sprachförderung verbinden lassen.
+
+Ein Schulbesuch kann nach der Flucht einen regelmäßigen Tagesablauf schaffen. Kinder lernen Gleichaltrige kennen, verwenden Deutsch im Alltag und können an das anknüpfen, was sie schon gelernt haben. Im Sport oder im Kunstunterricht kann die Teilnahme oft schon gelingen, wenn die Deutschkenntnisse noch begrenzt sind. In sprachlich anspruchsvollen Fächern brauchen viele Kinder dagegen zunächst zusätzliche Unterstützung, damit sie dem Unterricht folgen und ihr Wissen zeigen können.
 
 Eine Möglichkeit besteht darin, Deutschförderung mit gemeinsamem Unterricht zu verbinden. Eine Schule könnte die Kinder früh einer Regelklasse zuordnen und mit ihnen besprechen, an welchen Stunden sie bereits teilnehmen können. Zusätzliche Sprachstunden würden den Einstieg in weitere Fächer vorbereiten. Ein regelmäßiger Blick auf die Lernfortschritte würde zeigen, wann die Teilnahme ausgeweitet werden kann. So bekämen die Kinder von Anfang an Kontakt zu ihrer Klasse und die Zeit, die sie für das Deutschlernen brauchen.
 

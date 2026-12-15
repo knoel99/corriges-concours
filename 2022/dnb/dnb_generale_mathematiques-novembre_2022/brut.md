@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de mathématiques du DNB, série générale, session de novembre 2022 (22GENMATAS1), dure 2 h et vaut 100 points. La calculatrice en mode examen ou sans mémoire est autorisée.
@@ -126,11 +128,15 @@ $$\boxed{t\approx7{,}8\,\%}$$
 
 Les lignes suivantes du tableau présentent une hausse entre 2017 et 2018, puis entre 2018 et 2019.
 
-| Type d’énergie | 2017 (TWh) | 2018 (TWh) | 2019 (TWh) |
-| --- | ---: | ---: | ---: |
-| **Éolien** | 24,1 | 27,8 | 34,1 |
-| **Solaire** | 9,2 | 10,2 | 11,6 |
-| **Bioénergies** | 9,5 | 9,7 | 9,9 |
+$$
+\begin{array}{lrrr}
+\text{Production (TWh)} & 2017 & 2018 & 2019 \\
+\hline
+\textbf{Éolien} & 24{,}1 & 27{,}8 & 34{,}1 \\
+\textbf{Solaire} & 9{,}2 & 10{,}2 & 11{,}6 \\
+\textbf{Bioénergies} & 9{,}5 & 9{,}7 & 9{,}9
+\end{array}
+$$
 
 La production thermique baisse entre 2017 et 2018. Les productions nucléaire et hydraulique baissent entre 2018 et 2019.
 
@@ -263,9 +269,9 @@ Le nombre de planches à acheter est $\frac{8}{2}$. **Il faut acheter quatre pla
 
 Il faut quatre planches, une équerre à chacun des quatre angles et huit vis par angle. Les 32 vis nécessaires sont couvertes par un lot de 100. Le coût total $C$ est
 
-$$C=(4\times5{,}60+4\times2{,}90+5{,}70)\,\text{€}$$
+$$C=(4\times5{,}60+4\times2{,}90+5{,}70)\,\text{euros}$$
 
-$$\boxed{C=39{,}70\,\text{€}}$$
+$$\boxed{C=39{,}70\,\text{euros}}$$
 
 ### Q22
 

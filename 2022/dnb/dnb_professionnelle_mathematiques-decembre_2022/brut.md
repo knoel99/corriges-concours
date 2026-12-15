@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet de Nouvelle-Calédonie (22PROMATNC1) comporte six exercices sur 100 points. Les réponses se rédigent directement sur le sujet. Après le QCM, les exercices portent sur la proportionnalité, les statistiques, la géométrie, les échelles et la lecture de programmes Scratch.

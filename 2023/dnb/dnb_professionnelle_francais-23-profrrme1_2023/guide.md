@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-La partie « Rédaction » dure 1 h 30 et vaut 40 points. Choisissez un seul sujet et rendez-le sur une copie distincte, sans signe distinctif. Le dictionnaire de langue française ou bilingue est autorisé et la calculatrice est interdite. L’énoncé ne fixe pas de longueur. Le dossier conservé après l’épreuve de compréhension contient le récit autobiographique de Georges Perec et le tableau d’Edward Hopper. Les deux plans qui suivent sont des propositions.
+La partie « Rédaction » dure 1 h 30 et vaut 40 points. Choisissez un seul sujet et rendez-le sur une copie distincte, sans signe distinctif. Le dictionnaire de langue française ou bilingue est autorisé et la calculatrice est interdite. L’énoncé ne fixe pas de longueur. Le dossier conservé après l’épreuve de compréhension contient le récit autobiographique de Georges Perec et l’image du document B. Les deux plans qui suivent sont des propositions.
 
 Sur les 90 minutes, on peut consacrer 10 minutes au choix du sujet et à la relecture du support, 15 minutes au brouillon, 55 minutes à la rédaction et 10 minutes à la relecture. Pour choisir, essayez de formuler une action qui change la relation entre les personnages ou de trouver deux raisons différentes de se raconter, chacune accompagnée d’un exemple.
 
@@ -41,7 +43,7 @@ La scène suit le temps du départ. La narration à la troisième personne adopt
 #### Partie I — Installer l’attente sur le quai
 
 > [!INDICATION]
-> Choisissez deux détails du tableau et imaginez ce que le personnage qu’on suit arrive ou évite de regarder.
+> Choisissez deux détails du tableau et imaginez ce que le personnage qu’on suit observe ou évite de regarder.
 
 ##### Solution
 
@@ -57,7 +59,7 @@ La scène suit le temps du départ. La narration à la troisième personne adopt
 ##### Solution
 
 - **II.1 — Faire entendre un souhait impossible à satisfaire.** Le garçon demande à sa mère de prendre le train avec lui jusqu’à la première gare. La réplique brève laisse entendre sa peur et son envie de retarder le départ.
-- **II.2 — Faire apparaître l’émotion de la mère.** Elle remet deux fois le col en place et sa main tremble. Le garçon comprend sa peine. Sa colère retombe et il lui demande de lui écrire. La scène passe d’un désir qu’elle ne peut satisfaire à une promesse qu’elle peut tenir.
+- **II.2 — Faire apparaître l’émotion de la mère.** Elle rabat le col de la veste du garçon, puis passe deux fois le doigt dessus pour l’aplatir. Sa main tremble. Le garçon comprend sa peine. Sa colère retombe et il lui demande de lui écrire. La scène passe d’un désir qu’elle ne peut satisfaire à une promesse qu’elle peut tenir.
 - *Transition.* Elle le serre contre elle. Puis le garçon monte avec sa valise et la vitre les sépare.
 
 #### Partie III — Donner une fin à la scène
@@ -67,14 +69,14 @@ La scène suit le temps du départ. La narration à la troisième personne adopt
 
 ##### Solution
 
-- **III.1 — Marquer la séparation.** Le train s’ébranle. Le garçon repère le chapeau de sa mère, ce qui ramène le regard vers l’un des éléments du tableau.
+- **III.1 — Marquer la séparation.** Le garçon repère le chapeau de sa mère, ce qui ramène le regard vers l’un des éléments du tableau. Le train s’ébranle.
 - **III.2 — Faire évoluer l’émotion jusqu’à la dernière phrase.** Le salut à deux doigts devient un geste partagé qui déclenche une envie de rire. Le garçon sait déjà ce qu’il lui écrira. Le récit se ferme sur cette lettre à venir.
 
 ### Références et exemples
 
 | Appui | Fonction dans la scène |
 | --- | --- |
-| Edward Hopper, *Locomotive* (1944), document B | Les deux silhouettes sur le quai et la locomotive rouge fournissent le cadre et les personnages. |
+| Document B, légendé « Edward Hopper, *Locomotive*, 1944 » | Les deux silhouettes sur le quai et la locomotive rouge fournissent le cadre et les personnages. |
 | Les doigts qui se resserrent sur l’épaule, puis la main qui tremble | Les gestes permettent de suivre l’émotion de la mère à travers le regard du garçon. |
 | L’appréhension, la colère, la tendresse | Les émotions orientent successivement ce que le garçon remarque, ce qu’il dit et le geste qu’il échange avec sa mère. |
 

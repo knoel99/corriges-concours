@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment dériver $K$ fois une somme de série quand on ne sait rien, au départ, des dérivées intermédiaires ? La dérivée d’ordre $K$ ne distingue pas deux fonctions qui diffèrent d’un polynôme de degré inférieur à $K$. Les valeurs en $K$ points distincts permettent justement de déterminer un tel polynôme. Cette observation relie les quatre parties :
@@ -21,7 +23,7 @@ On note $\|u\|_I$ la norme uniforme sur le segment $I$, et $\|u\|_\infty$ celle 
 
 Une borne sur $u'$ contrôle les **écarts** entre les valeurs de $u$, mais ne contrôle pas la constante que l’on pourrait ajouter à $u$. À l’ordre un, une valeur fixée suffit à lever cette indétermination. À l’ordre $K$, les polynômes remplacent les constantes.
 
-**I.A – Cas particulier $K=1$**
+### I.A – Cas particulier $K=1$
 
 ### Q1
 > [!INDICATION]
@@ -42,12 +44,12 @@ $$\boxed{\|f\|_\infty\le |f(x_1)|+\|f'\|_\infty}.$$
 
 Prenons $f(x)=1$ pour tout $x$. La norme de $f$ vaut $1$, sa dérivée est nulle et $f(x_1)=1$. Si (I.2) était vraie, on aurait $1\le C$. **Tout $C<1$ est donc exclu** et le choix fait en Q1 est optimal pour ce coefficient.
 
-**I.B – Cas particulier $K=2$**
+### I.B – Cas particulier $K=2$
 
 ### Q3
 > [!INDICATION]
 > Reconnaître dans le quotient de différences une pente de sécante. Quel théorème en fait une valeur de la dérivée ?
->
+
 > [!INDICATION]
 > Comparer ensuite deux valeurs de $f'$, dont l’une est prise au point fourni par ce théorème.
 
@@ -88,7 +90,7 @@ $$\begin{aligned}
 \end{aligned}$$
 Par Q4, ce dernier majorant est aussi valable pour $\|f'\|_\infty$. On peut donc prendre le maximum à gauche sans modifier le majorant de droite. **La constante $C=1+1/(x_2-x_1)$ convient.**
 
-**I.C – Cas général par interpolation de Lagrange**
+### I.C – Cas général par interpolation de Lagrange
 
 ### Q6
 > [!INDICATION]
@@ -115,13 +117,13 @@ Posons $P=\sum_{j=1}^K f(x_j)L_j$. À l’évaluation en $x_\ell$, seul le terme
 ### Q8
 > [!INDICATION]
 > Partir des zéros connus du reste $h=f-P$.
->
+
 > [!INDICATION]
 > Ordonner les zéros de la dérivée courante. Sur quels intervalles appliquer Rolle pour que les nouveaux zéros soient distincts ?
 
 #### Solution
 
-À l’ordre $0$, Q7 fournit les $K$ zéros $x_1<\cdots<x_K$ de $h$. Supposons qu’à l’ordre $k<K-1$ on ait trouvé $K-k$ zéros $z_1<\cdots<z_{K-k}$ de $h^{(k)}$. Cette fonction est continue sur chaque $[z_i,z_{i+1}]$ et dérivable à l’intérieur. Par Rolle, il existe un zéro de $h^{(k+1)}$ dans chaque intervalle **ouvert** $]z_i,z_{i+1}[$. Ces intervalles étant disjoints, les $K-k-1$ zéros obtenus sont distincts.
+Posons $h=f-P$. À l’ordre $0$, Q7 fournit les $K$ zéros $x_1<\cdots<x_K$ de $h$. Supposons qu’à l’ordre $k<K-1$ on ait trouvé $K-k$ zéros $z_1<\cdots<z_{K-k}$ de $h^{(k)}$. Cette fonction est continue sur chaque $[z_i,z_{i+1}]$ et dérivable à l’intérieur. Par Rolle, il existe un zéro de $h^{(k+1)}$ dans chaque intervalle **ouvert** $]z_i,z_{i+1}[$. Ces intervalles étant disjoints, les $K-k-1$ zéros obtenus sont distincts.
 
 La récurrence établit la propriété jusqu’à $k=K-1$, ordre auquel **il reste encore au moins un zéro**.
 
@@ -140,7 +142,7 @@ Les points $z_k$ n’ont pas à être les mêmes d’un ordre à l’autre.
 ### Q10
 > [!INDICATION]
 > Décomposer chaque dérivée de $f$ en une dérivée du reste et une dérivée de l’interpolant.
->
+
 > [!INDICATION]
 > Jusqu’à quel ordre peut-on remonter avec Q9 ? Pour l’autre terme, utiliser la base fixe construite en Q7.
 
@@ -163,7 +165,7 @@ $$\boxed{\max_{0\le k<K}\|f^{(k)}\|_\infty
 
 **Rappel de cours.** La convergence normale de $\sum u_n$ sur $I$ signifie que la série numérique $\sum\|u_n\|_I$ converge. Elle entraîne la convergence uniforme. Pour dériver une somme, l’enjeu n’est donc pas seulement de majorer chaque fonction : les majorants doivent être sommables.
 
-**II.A – Énoncé général**
+### II.A – Énoncé général
 
 ### Q11
 > [!INDICATION]
@@ -180,7 +182,7 @@ L’ordre $k=0$ est inclus : la série des fonctions elles-mêmes converge norma
 ### Q12
 > [!INDICATION]
 > Transporter à la fois les fonctions et les nœuds sur $[0,1]$.
->
+
 > [!INDICATION]
 > Pour comparer les normes, distinguer le facteur produit par la dérivation et l’effet de la bijection sur le supremum.
 
@@ -208,12 +210,12 @@ $$\boxed{F_0^{(k)}=F_k\qquad(1\le k\le K)}.$$
 > [!METHODE]
 > Pour justifier une dérivation terme à terme, on peut passer à la limite dans une **intégrale** puis dériver l’identité obtenue. La convergence uniforme des seules fonctions, sans contrôle des dérivées, ne justifierait pas de dériver leur limite.
 
-**II.B – Application sur un exemple**
+### II.B – Application sur un exemple
 
 ### Q14
 > [!INDICATION]
 > Il n’est pas nécessaire de connaître une primitive usuelle de la dérivée seconde donnée.
->
+
 > [!INDICATION]
 > Une fois une primitive seconde construite, déterminer quelle fonction on peut lui ajouter sans changer sa dérivée seconde.
 
@@ -229,7 +231,7 @@ $$\boxed{f_n(x)=u_n(x)-(x-1)u_n(2)}.$$
 ### Q15
 > [!INDICATION]
 > Le segment sur lequel on demande la convergence contient-il nécessairement les deux nœuds de Q14 ?
->
+
 > [!INDICATION]
 > Travailler sur un segment plus grand, mais dont la borne gauche reste strictement positive.
 
@@ -271,7 +273,7 @@ Comme $x-1\le1$, on a bien **$|F(x)|\le1/3$ sur $[1,2]$**. C’est le même méc
 
 Les $X_n$ sont des signes indépendants et équiprobables. Dans toute la partie, pour un bloc d’indice $j$ fixé, on utilisera les abréviations $p=\phi(j)$, $q=\phi(j+1)$ et $t=2^{-j}$. L’événement $A_j$ teste la valeur **terminale** $|S_q-S_p|$ ; l’événement $B_j$ teste le **maximum** de $|S_n-S_p|$ pour $p<n\le q$.
 
-**III.A – Construction de la suite $(\phi(j))_{j\in\mathbb N}$ et majoration de $\mathbb P(A_j)$**
+### III.A – Construction de la suite $(\phi(j))_{j\in\mathbb N}$ et majoration de $\mathbb P(A_j)$
 
 ### Q18
 > [!INDICATION]
@@ -307,7 +309,7 @@ $$\mathbb P(A_j)\le \frac{\operatorname{Var}(S_q-S_p)}{t^2}.$$
 La somme des carrés sur le bloc est au plus le reste complet au-delà de $p$, lui-même au plus $8^{-j}$ par Q18. Le facteur $t^{-2}$ vaut $4^j$. Le produit de ces deux bornes donne
 $$\boxed{\mathbb P(A_j)\le 2^{-j}}.$$
 
-**III.B – Inégalité maximale de Lévy $\mathbb P(B_j)\le 2\mathbb P(A_j)$**
+### III.B – Inégalité maximale de Lévy $\mathbb P(B_j)\le 2\mathbb P(A_j)$
 
 ### Q21
 > [!INDICATION]
@@ -335,7 +337,7 @@ $$\boxed{\mathbb P(A_j)=\sum_{m=p+1}^q \mathbb P(A_j\cap B_{j,m})}.$$
 ### Q23
 > [!INDICATION]
 > Raisonner sur les configurations de signes du bloc plutôt que sur les issues de l’espace probabilisé tout entier.
->
+
 > [!INDICATION]
 > Séparer la configuration avant et après $m$. Quelle transformation conserve l’information de premier franchissement mais change en son opposé la contribution postérieure à $m$ ?
 
@@ -357,13 +359,13 @@ $$D_m(\alpha)=B_{j,m}\cap\{|U_m+\alpha V_m|>t\}.$$
 ### Q24
 > [!INDICATION]
 > Fixer une issue qui réalise $B_j$ et prendre pour $m$ le premier franchissement.
->
+
 > [!INDICATION]
 > Comparer $U_m$ à la demi-somme des deux valeurs terminales obtenues en conservant ou en inversant les signes restants.
 
 #### Solution
 
-Sur l’issue choisie, $B_{j,m}$ est réalisé et $|U_m|>t$. Or
+Fixons une issue qui réalise $B_j$ et prenons pour $m$ le premier indice de franchissement. L’événement $B_{j,m}$ est alors réalisé et $|U_m|>t$. Or
 $$2U_m=(U_m+V_m)+(U_m-V_m).$$
 Si les deux termes de droite étaient chacun de valeur absolue au plus $t$, l’inégalité triangulaire donnerait $2|U_m|\le2t$, contradiction. Pour au moins l’une des deux valeurs $\alpha=1$ ou $\alpha=-1$, on a donc $|U_m+\alpha V_m|>t$.
 
@@ -382,7 +384,7 @@ $$\boxed{\mathbb P(B_j)\le 2\mathbb P(A_j)}.$$
 
 Le facteur $2$ vient des deux signes ; il n’y a pas de facteur proportionnel à la longueur du bloc, car la somme sur $m$ utilise une partition par **premier** franchissement.
 
-**III.C – Convergence de la série aléatoire $\sum X_na_n$**
+### III.C – Convergence de la série aléatoire $\sum X_na_n$
 
 ### Q26
 > [!INDICATION]
@@ -459,7 +461,7 @@ Les séries aux différents nœuds utilisent les mêmes signes ; aucune indépen
 ### Q32
 > [!INDICATION]
 > Comparer le reste $f_n-P_n$ à la fonction $h$ de Q8–Q10. Que reste-t-il des termes ponctuels dans l’inégalité d’interpolation ?
->
+
 > [!INDICATION]
 > Une fois l’issue fixée, les signes sont des constantes vis-à-vis de la variable de dérivation $x$.
 
@@ -478,7 +480,7 @@ Toutes les conclusions de Q32 ont donc lieu sur le même événement de probabil
 ### Q33
 > [!INDICATION]
 > Exprimer tous les $P_n$ dans une même base de Lagrange et y écrire la somme partielle de la série signée.
->
+
 > [!INDICATION]
 > Quelles sont les coordonnées dont Q31 assure la convergence ? Pour en déduire une convergence uniforme après dérivation, exploiter le fait que la base est finie et fixe.
 
@@ -503,7 +505,7 @@ C’est l’ensemble des propriétés demandées, **avec probabilité $1$**.
 ### Q34
 > [!INDICATION]
 > Écrire les fonctions comme des composées avec $x\mapsto x/n$. Repérer la puissance de $n^{-1}$ gagnée à chaque dérivation.
->
+
 > [!INDICATION]
 > Pour les valeurs aux nœuds, comparer le logarithme à son argument moins $1$, puis le sinus à son argument.
 

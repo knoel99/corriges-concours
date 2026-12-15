@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment dimensionner et contrôler les équipements d’une serre, depuis le captage de l’eau jusqu’au stockage des récoltes ? L’épreuve associe quatre études qui peuvent être abordées séparément :
@@ -114,7 +116,7 @@ Dans la forme de Bernoulli exprimée en mètres, le terme de pression supplémen
 
 $$\boxed{H=h+\frac{P_S-P_0}{\rho g}\simeq35\ \mathrm m}$$
 
-Le débit est **$3{,}6\ \mathrm{m^3\,h^{-1}}$**, ou encore $60\ \mathrm{L\,min^{-1}}$. À cette abscisse, lire la hauteur fournie par chaque pompe. On cherche une courbe qui passe par le point requis ; s’il faut choisir parmi des modèles discrets, retenir une hauteur au moins suffisante et la plus proche possible du besoin. **Les tracés et leurs numéros manquent dans la figure 2 extraite : le choix numérique du modèle reste ouvert.**
+Le débit est **$3{,}6\ \mathrm{m^3\,h^{-1}}$**, ou encore $60\ \mathrm{L\,min^{-1}}$. À cette abscisse sur la figure 2, relever la hauteur fournie par chaque pompe. La courbe n° 5 donne environ $30\ \mathrm m$ et la courbe n° 6 environ $37\ \mathrm m$. La **pompe n° 6** est la première dont la hauteur atteint le besoin de $35\ \mathrm m$.
 
 ## Partie II — Analyse de l’eau captée
 
@@ -225,24 +227,24 @@ $$\boxed{E^\circ_{\mathrm{Mn^{2+}/Mn}}\simeq-1{,}25\ \mathrm V+0{,}059\ \mathrm 
 
 Une espèce peut être thermodynamiquement stable dans l’eau si son domaine et celui de l’eau ont une partie commune. Sur le diagramme, le métal est toujours trop réducteur : il se trouve sous la droite du dihydrogène et peut réduire l’eau ou les protons. L’ion libre $\mathrm{Mn^{3+}}$, lui, est trop oxydant : il se trouve au-dessus de la droite du dioxygène et peut oxyder l’eau.
 
-Pour préciser le cas du solide $\mathrm{Mn(OH)_3}$, considérons sa frontière avec $\mathrm{Mn^{2+}}$ :
+Sur la figure 3, le domaine du solide $\mathrm{Mn(OH)_3}$ entre dans la bande de l’eau par la droite du dioxygène vers $\mathrm{pH}_*\simeq6{,}2$. Pour contrôler l’ordre de grandeur, on écrit la demi-équation de la frontière avec $\mathrm{Mn^{2+}}$.
 
 $$\mathrm{Mn(OH)_3(s)}+3\,\mathrm{H^+(aq)}+\mathrm{e^-}\rightleftharpoons\mathrm{Mn^{2+}(aq)}+3\,\mathrm{H_2O(l)}.$$
 
-La pente est $-3s$. La frontière part du voisinage de $(2{,}8\,;\,1{,}51\ \mathrm V)$. Son entrée dans la bande de l’eau se fait par la droite supérieure, à l’abscisse qui vérifie :
+La pente théorique est $-3s$. En partant du voisinage de $(2{,}8\,;\,1{,}51\ \mathrm V)$, l’intersection théorique avec la droite supérieure se calcule par l’égalité suivante.
 
-$$1{,}51\ \mathrm V-3s(\mathrm{pH}_*-2{,}8)=1{,}23\ \mathrm V-s\,\mathrm{pH}_*.$$
+$$1{,}51\ \mathrm V-3s(\mathrm{pH}-2{,}8)=1{,}23\ \mathrm V-s\,\mathrm{pH}.$$
 
-Cela donne $\mathrm{pH}_*\simeq6{,}6$. Les domaines compatibles avec l’eau sont alors les suivants, en dehors des cas de coexistence sur une frontière :
+Ce calcul donne $\mathrm{pH}\simeq6{,}6$. L’écart avec la lecture vient du caractère schématique du tracé. Sur le diagramme, les domaines compatibles avec l’eau se répartissent ainsi, hors frontières.
 
-- **En dessous d’environ 6,6**, seule la forme $\mathrm{Mn^{2+}}$ est stable.
-- **Entre environ 6,6 et 8,6**, la forme stable est $\mathrm{Mn^{2+}}$ dans la partie peu oxydante de la bande, $\mathrm{Mn(OH)_3}$ dans sa partie oxydante.
+- **En dessous d’environ 6,2**, seule la forme $\mathrm{Mn^{2+}}$ est stable.
+- **Entre environ 6,2 et 8,6**, la forme stable est $\mathrm{Mn^{2+}}$ dans la partie peu oxydante de la bande, $\mathrm{Mn(OH)_3}$ dans sa partie oxydante.
 - **Au-dessus de 8,6**, le degré II est porté par $\mathrm{Mn(OH)_2}$ au lieu de l’ion libre. L’hydroxyde(II) est stable aux potentiels bas et l’hydroxyde(III) aux potentiels élevés.
 
 > [!PIEGE]
 > Un domaine commun établit une possibilité thermodynamique, pas une vitesse de réaction. En particulier, le diagramme ne fixe pas le temps nécessaire à l’oxydation du précipité par le dioxygène.
 
-### II.B — Dosage du dioxygène dissout dans l’eau par la méthode de Winkler
+### II.B — Dosage du dioxygène dissous dans l’eau par la méthode de Winkler
 
 ### II.B.1) Première étape
 
@@ -264,7 +266,7 @@ $$\boxed{\mathrm{Mn^{2+}(aq)}+2\,\mathrm{HO^-(aq)}\longrightarrow\mathrm{Mn(OH)_
 
 #### Solution
 
-L’oxydation du solide perd un électron par atome de manganèse :
+Lors de l’oxydation, chaque atome de manganèse du solide cède un électron.
 
 $$\mathrm{Mn(OH)_2(s)}+\mathrm{HO^-(aq)}\longrightarrow\mathrm{Mn(OH)_3(s)}+\mathrm{e^-}.$$
 
@@ -392,13 +394,15 @@ Les trois tableaux `C1_sim`, `Veq_sim` et `V0_sim` ont alors la même longueur. 
 
 La ligne 23 estime la valeur centrale par la moyenne des concentrations simulées ; la ligne 24 estime l’incertitude-type par leur écart-type d’échantillon (`ddof=1`). Le rapport des volumes est sans dimension et `MO2` est en $\mathrm{g\,mol^{-1}}$ : la moyenne et l’écart-type sont donc tous deux en $\mathrm{g\,L^{-1}}$.
 
-La sortie de la figure 5 n’est pas lisible. On peut néanmoins retrouver les valeurs attendues à l’arrondi utile. La moyenne est voisine de la valeur nominale $0{,}0120\ \mathrm{g\,L^{-1}}$. Pour une grandeur proportionnelle à $C_1V_{\mathrm{eq}}/V_0$, la propagation au premier ordre de fluctuations indépendantes donne :
+La figure 5 affiche une moyenne de $0{,}011986\ \mathrm{g\,L^{-1}}$ et un écart-type de $0{,}0012095\ \mathrm{g\,L^{-1}}$. La conversion en milligrammes par litre, puis l’arrondi à la précision de l’expérience, donnent
+
+$$\boxed{c_{\mathrm{O_2}}\simeq(12{,}0\pm1{,}2)\ \mathrm{mg\,L^{-1}}\quad(k=1)}$$
+
+Pour vérifier la dispersion obtenue, on peut propager au premier ordre les fluctuations indépendantes de $C_1$, $V_{\mathrm{eq}}$ et $V_0$.
 
 $$\left(\frac{u(c)}{c}\right)^2\simeq\left(\frac{u(C_1)}{C_1}\right)^2+\left(\frac{u(V_{\mathrm{eq}})}{V_{\mathrm{eq}}}\right)^2+\left(\frac{u(V_0)}{V_0}\right)^2.$$
 
-Les incertitudes-types relatives sont respectivement $0{,}10$, $0{,}010$ et $0{,}00040$. On attend donc une dispersion relative d’environ $10\ \%$, dominée par la concentration du titrant, soit $0{,}0012\ \mathrm{g\,L^{-1}}$. Le résultat s’écrit :
-
-$$\boxed{c_{\mathrm{O_2}}\simeq(12{,}0\pm1{,}2)\ \mathrm{mg\,L^{-1}}\quad(k=1)}$$
+Les incertitudes-types relatives sont respectivement $0{,}10$, $0{,}010$ et $0{,}00040$. La dispersion relative attendue est donc d’environ $10\ \%$, dominée par la concentration du titrant. Elle correspond à $0{,}0012\ \mathrm{g\,L^{-1}}$, en accord avec la simulation.
 
 > [!PIEGE]
 > Les 10 000 tirages servent à estimer la dispersion due aux entrées incertaines. Il ne faut pas diviser l’écart-type obtenu par $\sqrt{10\,000}$ : on évaluerait alors la précision numérique de la moyenne simulée, pas l’incertitude du dosage.
@@ -646,23 +650,30 @@ L’abscisse est l’enthalpie massique $h$, l’ordonnée est la pression $P$, 
 | 6 | 256 | 2,7 |
 | 7 | 397 | 2,7 |
 
-La figure A extraite ne permet pas d’écrire sur l’abaque, mais ces coordonnées déterminent le tracé suivant, hors échelle :
+Le tracé orienté ci-dessous reprend la zone utile de la figure A. Les pointillés indiquent les bords de la cloche de saturation.
 
 ```text
-P (bar)
-11,6    5 ← 4 ←──────────────────── 3 ←── 2
-        ↓                                ↗
- 2,7    6 ──────────────────→ 7 → 1
-        ───────────────────────────────────→ h
+P (bar, échelle logarithmique)
+      ↑
+ 16,7 │                            ·                                  ·
+ 11,6 │                    5←4──────────────────←───────────────────3──←──2
+  8,0 │                 ·  │                                       ·   ╱
+  5,6 │             ·      ↓                                      ·  ↗
+  3,9 │         ·          │                                    · ╱
+  2,7 │     ·              6──────────────────→───────────────7→1
+  1,9 │  ·                                                  ·
+      └──────┬────────────┬───────────┬────────────┬───────────┬────────────┬→
+            200          250         300          350         400          450
+                                                                     h (kJ/kg)
 ```
 
-- **$1\to2$ :** suivre une isentrope de vapeur vers la haute pression ; l’enthalpie augmente.
+- **$1\to2$ :** relier les deux points par un trajet montant vers la droite. La pression et l’enthalpie augmentent pendant cette compression isentropique de la vapeur.
 - **$2\to3\to4\to5$ :** suivre l’isobare haute vers la gauche. On atteint la vapeur saturée en 3, puis le liquide saturé en 4 et le liquide sous-refroidi en 5. Le libellé « compression totale et isobare » de $3\to4$ correspond, d’après les données, à une **condensation totale**.
 - **$5\to6$ :** descendre verticalement puisque la détente conserve $h$.
 - **$6\to7\to1$ :** aller vers la droite sur l’isobare basse ; la vaporisation s’achève en 7 avant la surchauffe.
 
 > [!METHODE]
-> Dans un diagramme $(h,\log P)$, isobare et isenthalpe se tracent sans table supplémentaire. En revanche, la compression réversible adiabatique suit une isentrope du réseau : le segment oblique du schéma indique le trajet et non sa courbure exacte.
+> Dans un diagramme $(h,\log P)$, les isobares sont horizontales et les isenthalpes verticales. La compression adiabatique réversible suit une isentrope. La figure A ne trace pas les isentropes. La liaison montante de 1 à 2 représente donc approximativement le trajet.
 
 ### Q39
 > [!INDICATION]
@@ -691,15 +702,19 @@ Il n’est pas nécessaire d’interpréter l’aire du tracé : ce diagramme n�
 
 #### Solution
 
-Le point 6 est le mélange liquide-vapeur obtenu par détente du liquide. On le place à $2{,}7\ \mathrm{bar}$ et $256\ \mathrm{kJ\,kg^{-1}}$. Sur l’abaque original, on lirait ou interpolerait $x_{v,6}$ à cet endroit. Le calcul équivalent repose sur l’additivité de l’enthalpie. Si $h_\ell$ et $h_v$ sont les enthalpies du liquide et de la vapeur saturés **à cette même pression**, alors :
+Le point 6 est le mélange liquide-vapeur obtenu par détente du liquide. À $2{,}7\ \mathrm{bar}$ et $256\ \mathrm{kJ\,kg^{-1}}$, il est au voisinage de l’isotitre $x_v=0{,}30$ sur la figure A.
+
+$$\boxed{x_{v,6}\simeq0{,}30}$$
+
+On peut contrôler cette lecture par l’additivité de l’enthalpie. Si $h_\ell$ et $h_v$ sont les enthalpies du liquide et de la vapeur saturés **à cette même pression**, on a
 
 $$h_6=(1-x_{v,6})h_\ell+x_{v,6}h_v.$$
 
-L’extrémité vapeur est connue : en 7, $h_v=397\ \mathrm{kJ\,kg^{-1}}$. On en déduit, en exprimant toutes les enthalpies en $\mathrm{kJ\,kg^{-1}}$ :
+Sur l’isobare basse, le bord liquide de la cloche donne $h_\ell\simeq197\ \mathrm{kJ\,kg^{-1}}$. Le bord vapeur correspond au point 7, où $h_v=397\ \mathrm{kJ\,kg^{-1}}$. La relation précédente donne
 
-$$\boxed{x_{v,6}=\frac{256-h_\ell}{397-h_\ell}}$$
+$$x_{v,6}=\frac{h_6-h_\ell}{h_v-h_\ell}\simeq\frac{256-197}{397-197}.$$
 
-**Le réseau d’isotitres de la figure A n’est pas lisible et $h_\ell$ à $2{,}7\ \mathrm{bar}$ ne figure pas dans le tableau.** On identifie le mélange, avec $0<x_{v,6}<1$, mais pas la valeur numérique demandée.
+On retrouve un titre d’environ $0{,}295$, cohérent avec la lecture de l’isotitre.
 
 > [!PIEGE]
 > Le point 4 est bien un liquide saturé, mais à **haute** pression. Son enthalpie ne peut pas servir de borne liquide pour un mélange à basse pression.

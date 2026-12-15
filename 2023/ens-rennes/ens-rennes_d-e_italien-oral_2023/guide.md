@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le billet n° 1 demande de présenter au jury l’analyse d’un article de presse. L’extrait de 454 mots,

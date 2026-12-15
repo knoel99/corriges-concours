@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Mathématiques du concours CCINP, filière TPC, session 2022 — durée 4 h, calculatrices autorisées. Le sujet comporte **trois exercices indépendants**, soit **19 questions** (Q1 à Q19) :
@@ -13,8 +15,6 @@
 - **Exercice 3** (Q15–Q19) : $N$ machines identiques, probabilité $p$ de panne chaque jour, indépendantes ; loi géométrique $\mathcal{G}(p)$ et absence de mémoire, loi du maximum $Y = \max(X_1,\dots,X_N)$, espérance $E(Y) = \sum_{n\ge0} u_n$ avec $u_n = 1-(1-q^n)^N$, encadrement par une intégrale et équivalent $E(Y) \sim \frac{\ln N}{\ln(1/q)}$.
 
 **Notions mobilisées** : réduction des endomorphismes et calcul matriciel, produits scalaires et projections orthogonales (polynômes orthogonaux), intégration (éléments simples, intégration par parties, Riemann), séries numériques et séries entières, probabilités discrètes (loi géométrique, indépendance, espérance).
-
-*Remarque sur la source : la valeur de la Q9e est mal extraite dans le texte du sujet (« $1/\sqrt{6\cdot 5}$ ») ; le calcul donne $d = \frac{1}{6\sqrt{5}}$, lecture retenue ici (détail dans la revue).*
 
 ## Exercice 1 — Endomorphisme de $\mathbb{R}_n[X]$ et produit scalaire $\varphi$
 
@@ -37,13 +37,15 @@ $$f(X^k) = (X-X^2)\,k(k-1)X^{k-2} + (1-2X)\,kX^{k-1}$$
 $$= k(k-1)X^{k-1} - k(k-1)X^k + kX^{k-1} - 2kX^k$$
 $$\boxed{f(X^k) = k^2 X^{k-1} - k(k+1)X^k}$$
 (la formule reste valable pour $k = 1$). La colonne d'indice $j$ de la matrice de $f$ dans $B$ est formée des coordonnées de $f(X^j)$ : la colonne 0 est nulle, et pour $j \ge 1$ la colonne $j$ porte $j^2$ sur la ligne $j-1$ et $-j(j+1)$ sur la ligne $j$. D'où, en notant $A = (a_{i,j})_{0 \le i,j \le n}$ avec $a_{j-1,j} = j^2$, $a_{j,j} = -j(j+1)$ pour $j \ge 1$ et $a_{i,j} = 0$ sinon :
-$$A = \begin{pmatrix}
+$$
+A = \begin{pmatrix}
 0 & 1 & 0 & \cdots & 0 \\
 0 & -2 & 4 & \ddots & \vdots \\
-0 & 0 & -6 & \ddots & 0 \\
-\vdots & \ddots & \ddots & \ddots & n^2 \\
-0 & \cdots & 0 & -n(n-1) & -n(n+1)
-\end{pmatrix}$$
+\vdots & \ddots & \ddots & \ddots & 0 \\
+\vdots & & \ddots & -n(n-1) & n^2 \\
+0 & \cdots & \cdots & 0 & -n(n+1)
+\end{pmatrix}
+$$
 
 ### Q3
 #### Solution
@@ -59,11 +61,13 @@ $$\boxed{\varphi \text{ est un produit scalaire sur } E}$$
 ### Q4
 #### Solution
 D'après Q2 avec $n = 2$ :
-$$\boxed{A_2 = \begin{pmatrix}
+$$
+\boxed{A_2 = \begin{pmatrix}
 0 & 1 & 0 \\
 0 & -2 & 4 \\
 0 & 0 & -6
-\end{pmatrix}}$$
+\end{pmatrix}}
+$$
 
 ### Q5
 #### Solution
@@ -94,23 +98,29 @@ $$\boxed{E_0 = \mathrm{Vect}(1), \quad E_{-2} = \mathrm{Vect}(1-2X), \quad E_{-6
 ### Q8
 #### Solution
 a) Les valeurs propres ordonnées sont $\alpha = 0 > \beta = -2 > \gamma = -6$. En prenant pour colonnes de $P$ les vecteurs propres de Q7 (dans l'ordre $\alpha, \beta, \gamma$) :
-$$P = \begin{pmatrix}
+$$
+P = \begin{pmatrix}
 1 & 1 & 1 \\
 0 & -2 & -6 \\
 0 & 0 & 6
-\end{pmatrix}, \qquad \det P = -12 \ne 0$$
-$$\boxed{A_2 = P \begin{pmatrix}
+\end{pmatrix}, \qquad \det P = -12 \ne 0
+$$
+$$
+\boxed{A_2 = P \begin{pmatrix}
 0 & 0 & 0 \\
 0 & -2 & 0 \\
 0 & 0 & -6
-\end{pmatrix} P^{-1}, \quad \text{avec } \alpha = 0,\ \beta = -2,\ \gamma = -6}$$
+\end{pmatrix} P^{-1}, \quad \text{avec } \alpha = 0,\ \beta = -2,\ \gamma = -6}
+$$
 
 b) Par inversion directe (matrice triangulaire supérieure) :
-$$\boxed{P^{-1} = \begin{pmatrix}
+$$
+\boxed{P^{-1} = \begin{pmatrix}
 1 & \frac{1}{2} & \frac{1}{3} \\[2pt]
 0 & -\frac{1}{2} & -\frac{1}{2} \\[2pt]
 0 & 0 & \frac{1}{6}
-\end{pmatrix}}$$
+\end{pmatrix}}
+$$
 (vérifié par le produit $P P^{-1} = I_3$).
 
 ### Q9
@@ -130,7 +140,7 @@ $$\boxed{\|L_1\| = \frac{1}{\sqrt{3}}}$$
 c) Une base orthonormale de $\mathbb{R}_1[X] = \mathrm{Vect}(L_0, L_1)$ s'obtient en normalisant :
 $$\boxed{\big(1,\ \sqrt{3}\,(1-2X)\big) \text{ est une base orthonormale de } \mathbb{R}_1[X]}$$
 
-d) **Rappel** : $\Pi_1$ est la projection orthogonale de $E$ sur $\mathbb{R}_1[X]$ ; dans la base orthogonale $(L_0, L_1, L_2)$, la projection sur $\mathrm{Vect}(L_0, L_1)$ annule la composante selon $L_2$ :
+d) Pour tout $P \in E$, $\Pi_1(P)$ est l'unique polynôme de $\mathbb{R}_1[X]$ tel que $P-\Pi_1(P)$ soit orthogonal à $\mathbb{R}_1[X]$. Dans la base orthogonale $(L_0,L_1,L_2)$, on conserve donc les composantes selon $L_0$ et $L_1$ et on annule celle selon $L_2$. Pour $P_2=X^2$, on obtient
 $$\Pi_1(P_2) = \frac{\langle P_2, L_0\rangle}{\|L_0\|^2} L_0 + \frac{\langle P_2, L_1\rangle}{\|L_1\|^2} L_1 + 0 \cdot L_2$$
 Calculs explicites :
 $$\langle X^2, L_0\rangle = \int_0^1 x^2\,\mathrm{d}x = \frac{1}{3}$$
@@ -185,7 +195,7 @@ $$\boxed{(u_n) \text{ converge vers } \ell \in [0,1]}$$
 
 ### Q12
 #### Solution
-a) Sur $[0,1]$, $t^3 \le t$, donc $1+t \le 1+t^3$, donc
+a) Sur $[0,1]$, on a $t^3 \le t$, donc $0 < 1+t^3 \le 1+t$. Comme $x \mapsto x^{-n}$ est décroissante sur $]0,+\infty[$ pour $n \ge 1$, on obtient
 $$\boxed{\forall n \in \mathbb{N}^*, \ \forall t \in [0,1], \quad \frac{1}{(1+t)^n} \le \frac{1}{(1+t^3)^n}}$$
 
 b) Pour $n \ge 2$ :
@@ -205,7 +215,7 @@ $$\int_0^1 \frac{t^3}{(1+t^3)^{n+1}}\,\mathrm{d}t = \int_0^1 \frac{\mathrm{d}t}{
 D'où
 $$\boxed{\forall n \in \mathbb{N}^*, \quad u_n = a_n + b_n(u_n - u_{n+1}) \ \text{avec} \ a_n = 2^{-n} \ \text{et} \ b_n = 3n}$$
 
-b) La série $\sum_{n \ge 1} \frac{1}{n^2}$ converge (série de Riemann, $2 > 1$). Pour $|x| < 1$, $\ln(1-x) = -\sum_{n \ge 1} \frac{x^n}{n}$ ; en $x = \frac{1}{2}$ :
+b) Pour $|x|<1$, la série $\sum_{n\ge 1}\frac{x^n}{n}$ converge et sa somme vaut $-\ln(1-x)$. En prenant $x=\frac12$, on obtient donc la convergence de $\sum_{n\ge 1}\frac{1}{n\,2^n}$ et l'égalité
 $$\boxed{\sum_{n=1}^{+\infty} \frac{1}{n\,2^n} = -\ln\left(1-\frac{1}{2}\right) = \ln 2}$$
 
 c) D'après a), $\frac{u_n}{n} = \frac{2^{-n}}{n} + 3(u_n - u_{n+1})$. Sommons de 1 à $N$ (somme télescopique) :
@@ -218,19 +228,31 @@ $$\boxed{\sum_{n=1}^{+\infty} \frac{u_n}{n} = 2\ln 2 + \frac{\pi}{\sqrt{3}} - 3\
 ### Q14
 #### Solution
 a) Pour $n \in \mathbb{N}^*$, la fonction $t \mapsto \frac{1}{(1+t^3)^n}$ est continue et positive sur $[0, +\infty[$. Au voisinage de $+\infty$, $\frac{1}{(1+t^3)^n} \sim \frac{1}{t^{3n}}$ avec $3n \ge 3 > 1$ : l'intégrale de Riemann converge en $+\infty$. Donc
-$$\boxed{v_n \text{ est bien définie pour tout } n \in \mathbb{N}^*}$$
+$$\boxed{\text{La suite } (v_n)_{n\ge 1} \text{ est bien définie}}$$
 
 b) Une primitive de $\frac{1}{1+t^3}$ se lit sur la décomposition de Q10a et la dérivée de Q10b :
 $$F(t) = \frac{1}{3}\ln(1+t) - \frac{1}{6}\ln(t^2-t+1) + \frac{1}{\sqrt{3}}\arctan\frac{2t-1}{\sqrt{3}}$$
-Quand $t \to +\infty$, $\frac{1}{3}\ln(1+t) - \frac{1}{6}\ln(t^2-t+1) \to 0$ et $\arctan\frac{2t-1}{\sqrt{3}} \to \frac{\pi}{2}$. De plus $F(0) = \frac{1}{\sqrt{3}}\arctan\frac{-1}{\sqrt{3}} = -\frac{\pi}{6\sqrt{3}}$. Donc
+On regroupe les logarithmes avant de passer à la limite quand $t\to+\infty$.
+$$
+\frac{1}{3}\ln(1+t)-\frac{1}{6}\ln(t^2-t+1)
+= \frac{1}{6}\ln\left(\frac{(1+t)^2}{t^2-t+1}\right)
+\longrightarrow 0.
+$$
+Par ailleurs, $\arctan\frac{2t-1}{\sqrt{3}} \to \frac{\pi}{2}$. De plus $F(0) = \frac{1}{\sqrt{3}}\arctan\frac{-1}{\sqrt{3}} = -\frac{\pi}{6\sqrt{3}}$. Donc
 $$v_1 = \frac{1}{\sqrt{3}}\cdot\frac{\pi}{2} + \frac{\pi}{6\sqrt{3}} = \frac{2\pi}{3\sqrt{3}}$$
 $$\boxed{v_1 = \frac{2\pi}{3\sqrt{3}} = \frac{2\pi\sqrt{3}}{9}}$$
 
 c) On a $v_n = u_n + \int_1^{+\infty} \frac{\mathrm{d}t}{(1+t^3)^n} \ge u_n \ge 0$. Comme $\sum u_n$ diverge (Q12c), par comparaison :
 $$\boxed{\sum_{n \ge 1} v_n \text{ diverge}}$$
 
-d) Même intégration par parties qu'en Q13a, sur $[0, +\infty[$ ; le terme de bord est nul car $\frac{t}{(1+t^3)^n} \sim t^{1-3n} \to 0$ en $+\infty$ :
-$$v_n = 3n\int_0^{+\infty} \frac{t^3}{(1+t^3)^{n+1}}\,\mathrm{d}t = 3n\int_0^{+\infty} \frac{(1+t^3)-1}{(1+t^3)^{n+1}}\,\mathrm{d}t = 3n(v_n - v_{n+1})$$
+d) Pour $A>0$, l'intégration par parties de Q13a sur $[0,A]$ donne
+$$
+\int_0^A \frac{\mathrm{d}t}{(1+t^3)^n}
+= \frac{A}{(1+A^3)^n}
++ 3n\int_0^A \frac{t^3}{(1+t^3)^{n+1}}\,\mathrm{d}t.
+$$
+Quand $A\to+\infty$, le terme de bord tend vers zéro car il est équivalent à $A^{1-3n}$. En écrivant $t^3=(1+t^3)-1$, on obtient une différence de deux intégrales convergentes d'après a). Le passage à la limite donne
+$$v_n = 3n(v_n-v_{n+1}).$$
 Donc $3n\,v_{n+1} = (3n-1)v_n$ :
 $$\boxed{\forall n \in \mathbb{N}^*, \quad v_{n+1} = \frac{3n-1}{3n}\,v_n}$$
 
@@ -242,7 +264,7 @@ $$\boxed{\forall n \in \mathbb{N}\setminus\{0,1\}, \quad v_n = \frac{2 \times 5 
 
 ### Q15
 #### Solution
-a) La machine 1 tombe en panne au jour $k$ si et seulement si elle a fonctionné les jours $1, \dots, k-1$ puis est tombée en panne le jour $k$ (indépendance des jours) :
+a) Sachant que la machine 1 est encore en service au début d'un jour, elle a une probabilité $p$ de tomber en panne ce jour-là et $q=1-p$ de rester en service. Pour que $X_1=k$, elle doit fonctionner les $k-1$ premiers jours puis tomber en panne le jour $k$. Par la formule des probabilités composées, chaque entier $k\ge 1$ est donc possible et
 $$\boxed{X_1(\Omega) = \mathbb{N}^*, \qquad P(X_1 = k) = q^{k-1}p \ \text{pour } k \in \mathbb{N}^*}$$
 C'est la loi géométrique $\mathcal{G}(p)$, d'espérance :
 $$\boxed{E(X_1) = \frac{1}{p}}$$
@@ -256,10 +278,10 @@ $$\boxed{\forall k, n \in \mathbb{N}, \quad P_{X_1>n}(X_1 > k+n) = P(X_1 > k)}$$
 
 ### Q16
 #### Solution
-a) $Y = \max(X_1,\dots,X_N)$ est le numéro du jour où tombe en panne la **dernière** machine, c'est-à-dire la plus robuste. Son univers-image est :
+a) $Y = \max(X_1,\dots,X_N)$ est le numéro du jour où tombe en panne la **dernière** machine, c'est-à-dire la plus robuste. Il prend des valeurs entières strictement positives. Pour tout $k\ge 1$ entier, la probabilité que les $N$ machines tombent toutes en panne au jour $k$ vaut $(q^{k-1}p)^N>0$ par indépendance. Ainsi
 $$\boxed{Y(\Omega) = \mathbb{N}^*}$$
 
-b) Le maximum est inférieur à $k$ si et seulement si toutes les variables le sont :
+b) Le maximum est inférieur ou égal à $k$ si et seulement si chaque $X_i$ est inférieur ou égal à $k$. Ainsi
 $$(Y \le k) = \bigcap_{i=1}^{N} (X_i \le k)$$
 Par indépendance des $X_i$ et comme $P(X_i \le k) = 1 - P(X_i > k) = 1 - q^k$ (Q15b) :
 $$\boxed{P(Y \le k) = \prod_{i=1}^N (1-q^k) = (1-q^k)^N}$$
@@ -272,11 +294,11 @@ $$\boxed{P(Y = k) = P(Y \le k) - P(Y \le k-1) = (1-q^k)^N - (1-q^{k-1})^N}$$
 
 ### Q17
 #### Solution
-a) Quand $x \to 0$, $(1+x)^N - 1 \sim Nx$. Avec $x = -q^n \to 0$ quand $n \to +\infty$ :
+a) Pour $N$ fixé, la formule du binôme donne $(1+x)^N - 1 = Nx + o(x) \sim Nx$ quand $x \to 0$. Avec $x = -q^n \to 0$ quand $n \to +\infty$ :
 $$(1-q^n)^N - 1 \sim -N q^n$$
 $$\boxed{u_n = 1 - (1-q^n)^N \sim N q^n \quad (n \to +\infty)}$$
 
-b) Comme $0 < q < 1$, $u_n \sim N q^n$ est le terme général d'une série géométrique convergente (à constante près) ; par comparaison :
+b) Comme $0<q<1$, la série géométrique $\sum_{n\ge 0} Nq^n$ converge. D'après a), $u_n$ est positif et équivalent à $Nq^n$. Par comparaison des séries à termes positifs,
 $$\boxed{\sum_{n \ge 0} u_n \text{ converge}}$$
 
 c) Pour $N = 2$ : $u_n = 1 - (1-q^n)^2 = 2q^n - q^{2n}$, donc
@@ -294,41 +316,49 @@ $$\boxed{\int_0^{+\infty} f(x)\,\mathrm{d}x \text{ converge}}$$
 b) i) Avec $y = 1 - q^x$, la formule $1 - y^N = (1-y)\sum_{k=0}^{N-1} y^k$ donne :
 $$\boxed{\forall x \in \,]0,+\infty[, \quad f(x) = \sum_{k=0}^{N-1} q^x (1-q^x)^k}$$
 
-ii) Changement de variable $t = q^x$, donc $\mathrm{d}x = \frac{\mathrm{d}t}{t \ln q}$, avec $x = 0 \Leftrightarrow t = 1$ et $x \to +\infty \Leftrightarrow t \to 0$ :
+ii) La fonction $x\mapsto q^x$ est de classe $\mathcal{C}^1$ et strictement décroissante sur $[0,+\infty[$.
+
+On pose $t=q^x$, d'où $\mathrm{d}x = \frac{\mathrm{d}t}{t \ln q}$, avec $x = 0 \Leftrightarrow t = 1$ et $x \to +\infty \Leftrightarrow t \to 0$. Ainsi
 $$\int_0^{+\infty} q^x(1-q^x)^k\,\mathrm{d}x = \frac{1}{\ln q}\int_1^0 (1-t)^k\,\mathrm{d}t = -\frac{1}{(k+1)\ln q}$$
 En sommant :
 $$\int_0^{+\infty} f(x)\,\mathrm{d}x = -\frac{1}{\ln q}\sum_{k=0}^{N-1}\frac{1}{k+1}$$
 $$\boxed{\int_0^{+\infty} f(x)\,\mathrm{d}x = -\frac{1}{\ln q}\sum_{k=1}^{N}\frac{1}{k}}$$
 
-c) i) Pour $x \ge 0$ :
+c) i) Pour $x>0$, on obtient
 $$f'(x) = -N(1-q^x)^{N-1}\cdot(-q^x \ln q) = N \ln q \cdot q^x (1-q^x)^{N-1} \le 0$$
-car $\ln q < 0$. Donc :
+car $\ln q < 0$. La continuité de $f$ en $0$ étend cette décroissance à tout l'intervalle. Ainsi
 $$\boxed{f \text{ est décroissante sur } \mathbb{R}_+}$$
 
 ii) $f$ décroissante donne, pour $x \in [n, n+1]$ : $f(n+1) \le f(x) \le f(n)$, et en intégrant sur $[n, n+1]$ (avec $f(n) = u_n$) :
 $$\boxed{\forall n \in \mathbb{N}, \quad u_{n+1} \le \int_n^{n+1} f(x)\,\mathrm{d}x \le u_n}$$
 
-iii) En sommant pour $n = 0, \dots, N$ et avec $u_0 = 1 - (1-1)^N = 1$ :
-$$\sum_{n=1}^{N+1} u_n \le \int_0^{N+1} f(x)\,\mathrm{d}x \le \sum_{n=0}^{N} u_n$$
-ce qui s'écrit :
+iii) Fixons le nombre $N$ de machines et soit $M\ge 1$ un entier. En sommant l'inégalité de droite de ii) pour $n$ de $0$ à $M$, on obtient
+$$\int_0^{M+1} f(x)\,\mathrm{d}x \le \sum_{n=0}^{M} u_n.$$
+Pour l'autre borne, on somme l'inégalité de gauche pour $n$ de $0$ à $M-1$ et on utilise $u_0=1$. Il vient
+$$\sum_{n=0}^{M} u_n = 1+\sum_{n=0}^{M-1} u_{n+1} \le 1+\int_0^{M} f(x)\,\mathrm{d}x.$$
+En particulier, pour $M=N$, on retrouve l'encadrement demandé
 $$\boxed{\forall N \in \mathbb{N}^*, \quad \int_0^{N+1} f(x)\,\mathrm{d}x \le \sum_{n=0}^{N} u_n \le \int_0^{N} f(x)\,\mathrm{d}x + 1}$$
 
-iv) Les séries $\sum u_n$ (Q17b) et l'intégrale (Q18a) convergent, donc on passe à la limite $N \to +\infty$ dans iii) :
+iv) Toujours à $N$ fixé, on fait tendre $M$ vers $+\infty$ dans les deux inégalités de iii). La série converge d'après Q17b et l'intégrale converge d'après Q18a. La formule admise pour $E(Y)$ donne alors
 $$\int_0^{+\infty} f(x)\,\mathrm{d}x \le E(Y) = \sum_{n=0}^{+\infty} u_n \le 1 + \int_0^{+\infty} f(x)\,\mathrm{d}x$$
 Avec Q18b ii) :
 $$\boxed{-\frac{1}{\ln q}\sum_{k=1}^{N}\frac{1}{k} \le E(Y) \le 1 - \frac{1}{\ln q}\sum_{k=1}^{N}\frac{1}{k}}$$
 
 ### Q19
 #### Solution
-On admet $H_N = \sum_{k=1}^N \frac{1}{k} \sim \ln N$. L'encadrement de Q18c iv) donne alors :
-$$E(Y) = -\frac{H_N}{\ln q} + O(1) = -\frac{\ln N}{\ln q} + O(1)$$
-Comme $-\ln q = \ln(1/q) > 0$ :
+On admet $H_N = \sum_{k=1}^N \frac{1}{k} \sim \ln N$. Pour $N\ge 2$, on divise l'encadrement de Q18c iv) par $\ln N>0$.
+$$
+\frac{H_N}{(-\ln q)\ln N}
+\le \frac{E(Y)}{\ln N}
+\le \frac{H_N}{(-\ln q)\ln N}+\frac{1}{\ln N}.
+$$
+Les deux bornes tendent vers $\frac{1}{-\ln q}$ à $p$ fixé. Par encadrement, et puisque $-\ln q=\ln(1/q)>0$,
 $$\boxed{E(Y) \sim \frac{\ln N}{\ln(1/q)} = \log_{1/q} N \quad (N \to +\infty)}$$
-**Interprétation** : le jour de panne de la machine la plus robuste croît seulement **logarithmiquement** en le nombre $N$ de machines. Ajouter des machines augmente peu cette espérance : doubler $N$ n'ajoute qu'environ $\frac{\ln 2}{\ln(1/q)}$ jour en moyenne.
+**Interprétation** — À probabilité de panne $p$ fixée, le délai moyen jusqu'à la panne de la dernière machine croît **logarithmiquement** avec le nombre de machines. Comme $\ln(2N)/\ln N \to 1$, le gain relatif sur ce délai moyen lorsqu'on double l'effectif tend vers zéro.
 
 ## Bilan
 
 - **Exercice 1** : stabilité d'un endomorphisme par les degrés ; matrice dans la base canonique (colonne $j$ = coordonnées de $f(X^j)$) ; matrice triangulaire → déterminant et spectre ; trois valeurs propres distinctes en dimension 3 → diagonalisabilité ; produit scalaire $\int_0^1 PQ$ (intégrale nulle d'une fonction continue positive → fonction nulle) ; base orthogonale des polynômes de Legendre translatés $L_0, L_1, L_2$ ; projection orthogonale dans une base orthogonale (coefficients $\frac{\langle P, L_i\rangle}{\langle L_i, L_i\rangle}$) ; distance = norme de la composante orthogonale, ici $\frac{1}{6}\|L_2\| = \frac{1}{6\sqrt{5}}$.
 - **Exercice 2** : décomposition en éléments simples de $\frac{1}{1+t^3}$ avec la dérivée de $\arctan\frac{2t-1}{\sqrt{3}}$ ; minoration $t^3 \le t$ sur $[0,1]$ ; comparaison série/intégrale ; intégration par parties avec l'astuce $t^3 = (1+t^3)-1$ donnant la relation télescopante $u_n = 2^{-n} + 3n(u_n - u_{n+1})$ ; série entière de $\ln(1-x)$ en $x = 1/2$ ; convergence en $+\infty$ par Riemann ($3n > 1$) ; produit télescopique pour $v_n$.
-- **Exercice 3** : loi géométrique $\mathcal{G}(p)$, $P(X_1 > k) = q^k$, propriété d'absence de mémoire ; loi du maximum : $P(Y \le k) = (1-q^k)^N$ ; espérance d'une variable à valeurs dans $\mathbb{N}$ : $E(Y) = \sum P(Y > n)$ ; équivalent $(1+x)^N - 1 \sim Nx$ ; encadrement intégral d'une fonction décroissante ; équivalent final $E(Y) \sim \frac{\ln N}{\ln(1/q)}$.
+- **Exercice 3** : loi géométrique $\mathcal{G}(p)$, $P(X_1 > k) = q^k$, propriété d'absence de mémoire ; loi du maximum : $P(Y \le k) = (1-q^k)^N$ ; en Q17, on admet $E(Y) = \sum_{n\ge0} P(Y > n)$ ; équivalent $(1+x)^N - 1 \sim Nx$ ; encadrement intégral d'une fonction décroissante ; équivalent final $E(Y) \sim \frac{\ln N}{\ln(1/q)}$.
 - **Questions classiques transposables** : Q2–Q4 (matrice d'un endomorphisme de polynômes), Q7–Q8 (diagonalisation explicite en dimension 3), Q9 (Legendre translatés, projection, distance), Q10–Q13 (élément simple + IPP télescopante sur une suite intégrale), Q14 (relation de récurrence sur $v_n$, type Wallis), Q15–Q16 (géométrique, max, absence de mémoire), Q18–Q19 (encadrement intégral et équivalent logarithmique).

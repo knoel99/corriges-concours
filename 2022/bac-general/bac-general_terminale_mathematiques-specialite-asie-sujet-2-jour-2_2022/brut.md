@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat traite trois des quatre exercices proposés. Chaque exercice vaut 7 points et le total est ramené sur 20. La calculatrice en mode examen actif ou sans mémoire est autorisée.
@@ -144,10 +146,15 @@ $$\boxed{f'(x)=\frac{2x-1}{x^2-x-6}}$$
 
 **b.** Le numérateur $2x-1$ et le dénominateur $x^2-x-6$ sont strictement positifs sur $I$. Par conséquent, **$f$ est strictement croissante sur $I$**.
 
-| $x$ | $3$ | | $+\infty$ |
-| :---: | :---: | :---: | :---: |
-| $f'(x)$ | | $+$ | |
-| $f(x)$ | $-\infty$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|cccc}
+x & 3 & & & +\infty \\
+\hline
+f'(x) & \Vert & & + & \\
+\hline
+f(x) & \Vert & -\infty & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q4
 
@@ -287,15 +294,19 @@ $$\boxed{C=51\,500-850Y}$$
 
 **c.** À chaque valeur $y_i$ de $Y$ correspond le montant $51\,500-850y_i$, avec la même probabilité.
 
-| Valeur de $C$ (euros) | Probabilité |
-| ---: | ---: |
-| 51 500 | 0,94775 |
-| 50 650 | 0,03063 |
-| 49 800 | 0,01441 |
-| 48 950 | 0,00539 |
-| 48 100 | 0,00151 |
-| 47 250 | 0,00028 |
-| 46 400 | 0,00003 |
+$$
+\begin{array}{r|c}
+\text{Valeur de }C\text{ (euros)} & \text{Probabilité} \\
+\hline
+51\,500 & 0{,}94775 \\
+50\,650 & 0{,}03063 \\
+49\,800 & 0{,}01441 \\
+48\,950 & 0{,}00539 \\
+48\,100 & 0{,}00151 \\
+47\,250 & 0{,}00028 \\
+46\,400 & 0{,}00003
+\end{array}
+$$
 
 En additionnant les produits $iP(Y=i)$ pour $i$ de 0 à 6, on trouve
 

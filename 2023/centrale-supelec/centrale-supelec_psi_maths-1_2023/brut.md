@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 heures et comporte 49 questions. Sur $E=\mathcal M_n(\mathbb R)$, il s'agit de déterminer quelles applications linéaires conservent le rang, le déterminant ou le polynôme caractéristique. Les parties I et II étudient les changements de bases et des transformations candidates. La partie III fournit une forme normale de rang donné. La partie IV établit la classification pour le rang en dimension matricielle $2$ ; la partie V en déduit les deux autres classifications, en utilisant les extensions admises par l'énoncé.
@@ -226,6 +228,7 @@ La transposition est involutive. Le polynôme $(X-1)(X+1)$ annule donc $T$ ; il 
 ### Q28
 #### Solution
 
+Par Q27 et Q4, seules les racines de $X^2-1$ peuvent être des valeurs propres de $\mathcal T$.
 Les matrices fixées sont les symétriques ; celles envoyées sur leur opposée sont les antisymétriques. Ainsi
 $$
 \begin{aligned}
@@ -327,8 +330,12 @@ Posons $U=\begin{pmatrix}1&a_2\\0&b_2\end{pmatrix}$. Q36 donne $M'=\operatorname
 #### Solution
 
 Ici $b_2=0$ par Q34. La précomposition par $\mathcal T$ échange les colonnes $2$ et $3$ de $M'$ et laisse les autres en place. Par Q32 et Q34,
-$$\mathrm M_{\mathcal B_{\mathrm{ca}}}(\Phi'\circ\mathcal T)=M'T
-=\begin{pmatrix}1&a_3&a_2&0\\0&b_3&0&0\\0&c_3&c_2&c_4\\0&0&0&d_4\end{pmatrix}.$$
+$$
+\begin{aligned}
+\mathrm M_{\mathcal B_{\mathrm{ca}}}(\Phi'\circ\mathcal T)&=M'T\\
+&=\begin{pmatrix}1&a_3&a_2&0\\0&b_3&0&0\\0&c_3&c_2&c_4\\0&0&0&d_4\end{pmatrix}.
+\end{aligned}
+$$
 
 ### Q39
 #### Solution
@@ -338,7 +345,7 @@ La matrice de Q38 est inversible, donc sa deuxième ligne n'est pas nulle. Ainsi
 ### Q40
 #### Solution
 
-L'application $\Phi\circ\mathcal T$ conserve le rang. Sa normalisée $\Phi'\circ\mathcal T$ a les mêmes première et dernière colonnes que $M'$ ; le troisième coefficient de sa deuxième colonne vaut $c_3$, nul par Q39. C'est le cas de IV.C, donc $\Phi\circ\mathcal T=\Phi_{R,S}$ pour certains $R,S$ inversibles. Puisque $\mathcal T^2=\mathrm{Id}$,
+L'application $\Phi\circ\mathcal T$ conserve le rang. Comme $\mathcal T$ fixe $B_1$ et $B_4$, les mêmes facteurs qu'en Q31 la normalisent en $\Phi'\circ\mathcal T$. Dans la matrice de Q38, le troisième coefficient de la deuxième colonne vaut $c_3$, nul par Q39. C'est le cas de IV.C, donc $\Phi\circ\mathcal T=\Phi_{R,S}$ pour certains $R,S$ inversibles. Puisque $\mathcal T^2=\mathrm{Id}$,
 $$\boxed{\Phi=\Phi_{R,S}\circ\mathcal T=\Psi_{R,S}\in\mathcal L_2}$$
 
 ## Partie V — Endomorphisme de $\mathcal M_n(\mathbb R)$ conservant le déterminant ou le polynôme caractéristique
@@ -415,4 +422,4 @@ Q47 impose $QP=I_n$, donc $Q=P^{-1}$. Réciproquement, Q17 assure la conservatio
 
 ## Bilan
 
-Les transformations conservant le rang sont les multiplications à gauche et à droite par des inversibles, précédées ou non d'une transposition. Conserver le déterminant impose en plus $\det(PQ)=1$. Conserver le polynôme caractéristique impose $Q=P^{-1}$ : il reste les similitudes et les similitudes après transposition. Les deux familles sont disjointes pour $n\ge2$ ; en ordre un la transposition est l'identité.
+Les transformations conservant le rang sont les multiplications à gauche et à droite par des inversibles, précédées ou non d'une transposition. Conserver le déterminant impose en plus $\det(PQ)=1$. Conserver le polynôme caractéristique impose $Q=P^{-1}$. Il reste les conjugaisons, avec ou sans transposition préalable. Les deux familles sont disjointes pour $n\ge2$ ; en ordre un la transposition est l'identité.

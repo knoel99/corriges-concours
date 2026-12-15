@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D - 2I2D EE- polynesie-2022 MobyPost Hydrogène 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D EE, Polynésie 2022 · MobyPost et l’hydrogène · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -86,7 +88,7 @@ Le diagramme d’exigences associe chaque fonction aux équipements qui la réal
 
 #### Solution
 
-Le premier produit stocke le dihydrogène **à l’état gazeux et sous pression** dans un réservoir léger résistant mécaniquement. Le second utilise un **stockage à hydrures**, où le dihydrogène est incorporé à un matériau solide. Ce deuxième stockage fonctionne à basse pression et le DT1.4 l’associe à une gestion thermique.
+Le premier produit stocke le dihydrogène **à l’état gazeux et à haute pression** dans un réservoir léger résistant mécaniquement. Le second utilise un **stockage à hydrures**, où le dihydrogène est incorporé à un matériau solide. Ce deuxième stockage fonctionne à basse pression et le DT1.4 l’associe à une gestion thermique.
 
 ### Q2.2
 
@@ -127,7 +129,7 @@ $$2\,\mathrm{H_2O} \longrightarrow 2\,\mathrm{H_2} + \mathrm{O_2}$$
 
 #### Solution
 
-Le DT1.6 indique un débit de **1 Nm³/h**, en volume ramené aux conditions normales. Le sujet donne le débit correspondant de **0,08988 kg/h**. Avec une puissance de **5,5 kW**, l’énergie consommée en une heure est
+Le DT1.6 indique un débit massique de dihydrogène de **0,08988 kg/h**. Avec une puissance de **5,5 kW**, l’énergie consommée en une heure est
 
 $$E_{\mathrm{1h}} = P\,\Delta t$$
 
@@ -161,7 +163,7 @@ Les deux cadres portent le repère « Q2.6 » sur le document réponse. Leur pos
 ### Q3.3
 
 > [!INDICATION]
-> Repérer la ligne « Consommation H₂ (g/kWh) » de la pile AIRCELL 1000 ACS. Une fois la masse d’un kWh exprimée en kilogrammes, chercher combien de fois cette masse est contenue dans un kilogramme.
+> Repérer la ligne « Consommation H₂ (g/kWh) » de la pile AIRCELL 1000 ACS. Exprimer en kilogrammes la masse de dihydrogène nécessaire pour produire 1 kWh. Combien de fois un kilogramme contient-il cette masse ?
 
 #### Solution
 
@@ -536,7 +538,7 @@ Le premier cadre se complète par **« Lire la valeur mesurée par le détecteur
 Les losanges du DR2.1 emploient des tests stricts. Une valeur exactement égale à 0,8 % LIE emprunte donc la branche d’alarme du premier seuil. Le système reprend la mesure à chaque cycle de surveillance.
 
 > [!PIEGE]
-> Le DT2.4 associe 4 000 ppm à 0,4 % LIE et 8 000 ppm à 0,8 % LIE. Ces conversions directes de ppm donnent 0,4 % et 0,8 % **en volume**. Pour exprimer un pourcentage de la LIE, il faut rapporter une concentration à la LIE du gaz. La réalisation de l’algorigramme reprend les libellés fournis sur le DR2.1.
+> Le DT2.4 associe 4 000 ppm à 0,4 % LIE et 8 000 ppm à 0,8 % LIE. Ces conversions directes de ppm donnent 0,4 % et 0,8 % **en volume**. Pour exprimer un pourcentage de la LIE, il faut rapporter une concentration à la LIE du gaz. Les deux valeurs en ppm dépassent aussi le maximum de **2 000 ppm** de la cellule électrochimique choisie en QA.2. Pour compléter l’algorigramme, on conserve les tests imprimés sur le DR2.1.
 
 ## Partie B — Vérification de la conception détaillée de la chaîne de traction du véhicule électrique à pile à combustible (VEPAC)
 
@@ -657,7 +659,17 @@ $$E = 4\,000\times\frac{60}{43}\,\mathrm{Wh}$$
 
 $$\boxed{E \approx 5\,580\,\mathrm{Wh}}$$
 
-Cette énergie correspond à la puissance fournie par les moteurs sur le trajet. Elle sert de base à l’estimation de masse dans la question suivante.
+Cette énergie est le travail mécanique fourni par les moteurs. On peut l’assimiler à l’énergie à embarquer si l’on néglige les pertes de la chaîne de traction.
+
+La page 28 décrit quatre batteries de 12 V et 110 Ah montées en série. Les tensions s’additionnent et la capacité reste de 110 Ah. L’énergie électrique nominale du bloc vaut donc
+
+$$E_{\mathrm{nom}} = U\,Q$$
+
+$$E_{\mathrm{nom}} = (4\times 12)\times 110\,\mathrm{Wh}$$
+
+$$\boxed{E_{\mathrm{nom}} = 5\,280\,\mathrm{Wh}}$$
+
+Même sans pertes, les batteries seules ne suffisent pas pour les 60 km à la puissance imposée. La pile à combustible peut compléter cet apport, notamment en rechargeant les batteries pendant les arrêts.
 
 ### QB.6
 
@@ -666,9 +678,9 @@ Cette énergie correspond à la puissance fournie par les moteurs sur le trajet.
 
 #### Solution
 
-Les nombreux départs à faible vitesse demandent des appels de puissance. Le DT2.8 donne **2 000 à 4 500 W/kg en pointe** pour la technologie LiFeMgPO₄, ce qui est largement supérieur aux autres valeurs du tableau. Sa durée de vie de **plus de 2 000 recharges** convient à un véhicule utilisé régulièrement. Son énergie massique typique dépasse celle du plomb, avec un coût par wattheure plus élevé dans le tableau.
+Les nombreux départs à faible vitesse demandent des appels de puissance. La puissance massique de pointe indiquée dans le DT2.8 atteint **2 000 à 4 500 W/kg** pour la technologie LiFeMgPO₄, ce qui est largement supérieur aux autres valeurs du tableau. Sa durée de vie de **plus de 2 000 recharges** convient à un véhicule utilisé régulièrement. Son énergie massique typique dépasse celle du plomb, avec un coût par wattheure plus élevé dans le tableau.
 
-Pour le calcul, les **89 Wh/kg** sont la valeur de la batterie étudiée. L’énergie issue de QB.5 et cette valeur massique donnent
+Pour le calcul, on retient les **89 Wh/kg** imposés pour la batterie du véhicule. Si une batterie devait fournir seule l’énergie de traction de QB.5, en négligeant les pertes, sa masse théorique serait
 
 $$m_{\mathrm{batterie}} = \frac{E}{e_{\mathrm{massique}}}$$
 
@@ -676,8 +688,12 @@ $$m_{\mathrm{batterie}} \approx \frac{5\,581}{89}\,\mathrm{kg}$$
 
 $$\boxed{m_{\mathrm{batterie}} \approx 62{,}7\,\mathrm{kg}}$$
 
+Pour les quatre batteries décrites page 28, la même énergie massique donne une masse totale de
+
+$$\boxed{m_{\mathrm{bloc}} = \frac{5\,280}{89}\,\mathrm{kg} \approx 59{,}3\,\mathrm{kg}}$$
+
 > [!METHODE]
-> La puissance massique en W/kg renseigne sur l’aptitude à délivrer un appel de puissance. L’énergie massique en Wh/kg sert au dimensionnement d’un stock pour une durée ou une distance donnée.
+> L’en-tête de la colonne « Puissance massique en pointe » du DT2.8 indique par erreur des Wh/kg. La puissance massique en W/kg renseigne sur l’aptitude à délivrer un appel de puissance. L’énergie massique en Wh/kg sert au dimensionnement d’un stock pour une durée ou une distance donnée.
 
 ### QB.7
 

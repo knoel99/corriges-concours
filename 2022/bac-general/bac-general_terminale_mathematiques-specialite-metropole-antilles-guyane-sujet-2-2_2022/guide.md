@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le 12 mai 2022, les candidats disposaient de **4 heures** pour traiter **trois exercices au choix parmi quatre** (sujet 22-MATJ2ME1). Chaque exercice valait 7 points, le total étant ramené sur 20. La calculatrice avec mode examen actif ou sans mémoire était autorisée.
@@ -881,12 +883,7 @@ $$\tan(d_f)=f'(0).$$
 
 On cherche l’angle aigu dont la tangente vaut $0{,}822$. La colonne correspondante du tableau, ou la calculatrice, donne
 
-$$
-\begin{aligned}
-d_f&=\arctan(0{,}822)\\
-&\approx 39{,}42^\circ.
-\end{aligned}
-$$
+$$d_f\approx 39{,}42^\circ.$$
 
 L’angle de décollage vaut **environ $39{,}4^\circ$ au dixième**.
 
@@ -931,14 +928,9 @@ La balle atteint donc **environ 29,84 yards**.
 
 #### Solution
 
-**2. b.** L’énoncé donne $g'(0)=0{,}29$. La tangente de l’angle de décollage $d_g$ est donc $0{,}29$, d’où
+**2. b.** L’énoncé donne $g'(0)=0{,}29$. La tangente de l’angle de décollage $d_g$ est donc $0{,}29$. Le tableau du sujet donne
 
-$$
-\begin{aligned}
-d_g&=\arctan(0{,}29)\\
-&\approx 16{,}17^\circ.
-\end{aligned}
-$$
+$$d_g\approx 16{,}17^\circ.$$
 
 L’angle de décollage est **d’environ $16{,}2^\circ$ au dixième**. La pente au départ est plus faible que pour la parabole, ce qui concorde avec l’angle obtenu.
 
@@ -958,14 +950,9 @@ $$
 \end{aligned}
 $$
 
-En mode degrés, on trouve
+Avec la touche de tangente inverse de la calculatrice en mode degrés, on trouve
 
-$$
-\begin{aligned}
-a_g&=\arctan\bigl(0{,}121\mathrm e^{2{,}74}\bigr)\\
-&\approx 61{,}91^\circ.
-\end{aligned}
-$$
+$$a_g\approx 61{,}91^\circ.$$
 
 L’arrondi à l’unité est bien **$62^\circ$**. En utilisant directement la valeur approchée $1{,}87$ pour la tangente, on trouve environ $61{,}86^\circ$, ce qui donne le même arrondi.
 

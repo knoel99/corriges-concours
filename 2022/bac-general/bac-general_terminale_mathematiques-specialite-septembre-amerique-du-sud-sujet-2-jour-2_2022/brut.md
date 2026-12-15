@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et le sujet demande de choisir trois exercices parmi quatre. Chaque exercice vaut 7 points et le total est ramené sur 20. La calculatrice en mode examen ou sans mémoire est autorisée. Les quatre exercices sont corrigés ici.
@@ -136,7 +138,7 @@ $$
 q_n=0{,}9855^n.
 $$
 
-La suite $(q_n)$ est strictement décroissante puisque sa raison est comprise strictement entre 0 et 1. On calcule
+La suite $(q_n)$ est strictement décroissante puisque ses termes sont strictement positifs et que sa raison est comprise strictement entre 0 et 1. On calcule
 
 $$
 q_{11}\approx 0{,}8516

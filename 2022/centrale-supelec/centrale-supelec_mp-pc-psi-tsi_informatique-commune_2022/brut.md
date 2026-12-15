@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve, d’une durée de 3 heures avec calculatrice autorisée, comporte 29 questions. Les parties I et II portent sur la représentation, la validation et le tracé d’un circuit. La partie III calcule un temps minimal de parcours sous contraintes de vitesse, d’accélération et de freinage. La partie IV interroge en SQL une base de résultats sportifs. Les imports `import math, numpy as np, turtle` et les fonctions fournies par l’énoncé sont supposés disponibles.
@@ -37,26 +39,13 @@ La fonction conserve chaque avancée et remplace chaque bloc de rotations sur pl
 ### Q4
 #### Solution
 
-Pour détecter un demi-tour du trajet indépendamment de son écriture, on réduit les rotations. Dans le résultat, le seul bloc représentant un demi-tour est `["G", "G"]`.
-
-```python
-def contient_demi_tour1(c):
-    m = représentation_minimale(c)
-    return any(m[i - 1] == m[i] == "G" for i in range(1, len(m)))
-```
-
-Si l’on entend par demi-tour une **paire d’instructions écrites**, même à l’intérieur d’un bloc non minimal, le test littéral est `any(c[i-1] == c[i] != "A" for i in range(1, len(c)))`. Les deux lectures coïncident sur la représentation minimale utilisée en Q6.
-
-### Q5
-#### Solution
-
-On choisit le segment comme unité et l’est comme direction initiale. Les caps `0, 1, 2, 3` correspondent à l’est, au nord, à l’ouest et au sud.
+On réduit les blocs de rotations du trajet. La réduction code un demi-tour par `["G", "G"]`. Si le circuit est fermé, les blocs de fin et de début se rejoignent entre deux tours. S’il reste un quart de tour de même sens à chaque bord après réduction, leur somme est un demi-tour. La fonction auxiliaire met à jour la position et le cap pour vérifier la fermeture dans ce cas.
 
 ```python
 PAS = ((1, 0), (0, 1), (-1, 0), (0, -1))
 
 def étape1(x, y, cap, e):
-    """État (abscisse, ordonnée, cap) après l'instruction e."""
+    """État après e, en unités de segment et en quarts de tour depuis l'est."""
     if e == "G":
         return x, y, (cap + 1) % 4
     if e == "D":
@@ -64,6 +53,27 @@ def étape1(x, y, cap, e):
     dx, dy = PAS[cap]
     return x + dx, y + dy, cap
 
+def contient_demi_tour1(c):
+    m = représentation_minimale(c)
+    for i in range(1, len(m)):
+        if m[i - 1] == m[i] == "G":
+            return True
+    if len(m) < 2 or m[0] == "A" or m[0] != m[-1]:
+        return False
+    x = y = cap = 0
+    for e in m:
+        x, y, cap = étape1(x, y, cap, e)
+    return (x, y, cap) == (0, 0, 0)
+```
+
+Si l’on entend par demi-tour une **paire d’instructions écrites**, même à l’intérieur d’un bloc non minimal, le test linéaire littéral est `any(c[i - 1] == c[i] != "A" for i in range(1, len(c)))`.
+
+### Q5
+#### Solution
+
+La fonction `étape1` de Q4 prend le segment comme unité et l’est comme direction initiale. Les caps `0, 1, 2, 3` correspondent à l’est, au nord, à l’ouest et au sud.
+
+```python
 def est_fermé1(c):
     x = y = cap = 0
     for e in c:
@@ -76,21 +86,25 @@ def est_fermé1(c):
 
 Les segments sont des arêtes unitaires du quadrillage entier. À l’intersection d’une horizontale et d’une verticale, les deux coordonnées sont entières : le point est donc une extrémité de chacune des deux arêtes. Deux arêtes colinéaires qui se superposent sur une longueur non nulle coïncident.
 
-On enregistre le **sommet de départ de chaque avancée**. Dans une marche fermée sans demi-tour, ces sommets doivent être distincts : une répétition signale un second passage ; la reprise immédiate d’une même arête en sens inverse est déjà exclue par le test du demi-tour. L’arrivée finale à l’origine n’est pas comptée comme un nouveau départ.
+On enregistre le **sommet de départ de chaque avancée**. Dans une marche fermée sans demi-tour, ces sommets doivent être distincts : une répétition signale un second passage. Le test du demi-tour exclut la reprise immédiate d’une même arête en sens inverse. L’arrivée finale à l’origine n’est pas comptée comme un nouveau départ. Après le tri de la liste des départs, deux occurrences du même sommet seraient voisines.
 
 ```python
 def circuit_convenable1(c):
     if contient_demi_tour1(c):
         return False
-    départs = set()
+    départs = []
     x = y = cap = 0
     for e in c:
         if e == "A":
-            if (x, y) in départs:
-                return False
-            départs.add((x, y))
+            départs.append((x, y))
         x, y, cap = étape1(x, y, cap, e)
-    return (x, y, cap) == (0, 0, 0)
+    if (x, y, cap) != (0, 0, 0):
+        return False
+    départs.sort()
+    for i in range(1, len(départs)):
+        if départs[i - 1] == départs[i]:
+            return False
+    return True
 ```
 
 ### Q7
@@ -168,8 +182,8 @@ def matrot(t):
 #### Solution
 
 - `pos` est le vecteur NumPy à deux coordonnées du point d’entrée du virage.
-- `dir` est le cap à l’entrée : angle en degrés entre l’axe horizontal positif et la tangente orientée au trajet.
-- `r` est le rayon, une longueur positive exprimée dans l’unité des coordonnées de `pos`.
+- `dir` est le cap à l’entrée, un angle entier en degrés entre l’axe horizontal positif et la tangente orientée au trajet.
+- `r` est le rayon, un nombre réel strictement positif exprimé dans l’unité des coordonnées de `pos`.
 - `alpha` est l’angle orienté du virage, entier en degrés.
 
 Dans le repère de la voiture, le centre est à distance `r` sur la normale gauche si `alpha > 0`, droite si `alpha < 0`. `matrot(dir)` exprime ce déplacement dans le repère fixe ; l’addition à `pos` donne **le vecteur NumPy des coordonnées du centre**. Si `alpha == 0`, `cc` renvoie `pos` par convention et il n’y a aucun arc à parcourir.
@@ -177,7 +191,7 @@ Dans le repère de la voiture, le centre est à distance `r` sur la normale gauc
 ### Q12
 #### Solution
 
-On conserve la position géométrique non arrondie. Pour un arc de centre $C$ partant de $P$, la nouvelle position est $C+R(\alpha)(P-C)$. On arrondit uniquement les coordonnées demandées comme pixels ; le centre demandé par `arc` est un point du repère de l’écran.
+On conserve la position géométrique non arrondie. Pour un arc de centre $C$ partant de $P$, la nouvelle position est $C+R(\alpha)(P-C)$. Pour le tracé, on décale le centre comme le point de départ arrondi afin de conserver le rayon. Le même décalage s’applique à l’arrivée de l’arc dessiné. Si son pixel diffère de celui de l’arrivée géométrique, on relie les deux pixels, dont les coordonnées diffèrent d’au plus une unité sur chaque axe.
 
 ```python
 def pixel(p):
@@ -197,8 +211,14 @@ def dessine_circuit3(s, c, échelle):
             r, alpha = e
             if alpha != 0:
                 centre = cc(pos, cap, échelle * r, alpha)
-                arc(s, pixel(pos), centre, alpha)
-                pos = centre + matrot(alpha) @ (pos - centre)
+                fin = centre + matrot(alpha) @ (pos - centre)
+                début = pixel(pos)
+                décalage = début - pos
+                arc(s, début, centre + décalage, alpha)
+                fin_arc, arrivée = pixel(fin + décalage), pixel(fin)
+                if tuple(fin_arc) != tuple(arrivée):
+                    ligne(s, fin_arc, arrivée)
+                pos = fin
                 cap = (cap + alpha) % 360
 ```
 
@@ -253,7 +273,7 @@ En remplaçant les vitesses par $300/3{,}6$ et $120/3{,}6$ en mètres par second
 ### Q17
 #### Solution
 
-Il faut au moins la distance d’accélération de $v_1$ à $V$, puis la distance de freinage de $V$ à $v_2$. Leur somme est atteinte en enchaînant les deux phases :
+Il faut au moins la distance d’accélération de $v_1$ à $V$. Il faut y ajouter la distance de freinage jusqu’à $v_2$. Leur somme est atteinte en enchaînant les deux phases :
 
 $$\boxed{d_{\min}=\frac{V^2-v_1^2}{2a}+\frac{V^2-v_2^2}{2b}}$$
 
@@ -278,7 +298,7 @@ $$\boxed{T=\frac{v_3-v_1}{a}+\frac{v_3-v_2}{b}}$$
 ### Q20
 #### Solution
 
-On parcourt le circuit à rebours. Si la borne en sortie est $w$, l’entrée d’une droite de longueur $d$ est limitée par $\sqrt{w^2+2bd}$ et par $V$. Dans un virage de rayon $r$, l’entrée et la sortie ont la même vitesse : la nouvelle borne est le minimum de $w$ et de `vr(r)`.
+On parcourt le circuit à rebours. Si la borne en sortie est $w$, le freinage limite la vitesse à l’entrée d’une droite de longueur $d$ à $\sqrt{w^2+2bd}$. On applique aussi la limite $V$. Dans un virage de rayon $r$, l’entrée et la sortie ont la même vitesse : la nouvelle borne est le minimum de $w$ et de `vr(r)`. Une borne nulle sur un arc de longueur positive interdit un parcours en temps fini. Q22 traite ce cas.
 
 ```python
 def vitesses_entrée_max(c, vf):
@@ -297,21 +317,30 @@ def vitesses_entrée_max(c, vf):
 ### Q21
 #### Solution
 
-Soit $L=\min(v_2,V)$. Le freinage est insuffisant si $v_1>\sqrt{L^2+2bd}$. Sinon, la plus grande vitesse de sortie réalisable sous la borne est
+Soit $L=\min(v_2,V)$. Une borne négative est impossible à respecter. Pour $L\ge 0$, le freinage est insuffisant si $v_1>\sqrt{L^2+2bd}$. Sinon, la plus grande vitesse de sortie réalisable sous la borne est
 
 $$w=\min\!\left(L,\sqrt{v_1^2+2ad}\right).$$
 
-Une sortie plus lente ne permet pas de gagner du temps : elle ne fait que renforcer la contrainte de freinage. On appelle `vmax_droite` avec **la sortie réalisable** $w$, puis on ajoute les temps d’accélération, de freinage et de palier éventuel.
+Une sortie plus lente renforce la contrainte de freinage. On calcule directement les deux profils limites, le freinage sur toute la droite et l’accélération suivie d’un éventuel palier lorsque le plafond de sortie est atteint naturellement ou reste inactif. Dans les autres cas, `vmax_droite` donne le pic pour une sortie à la vitesse réalisable $w$.
 
 ```python
 def temps_droite(d, v1, v2):
     limite = min(v2, VMAX)
-    if v1 > math.sqrt(limite**2 - 2 * FMAX * d):
+    if limite < 0:
+        raise ValueError("borne de sortie négative")
+    entrée_max = math.sqrt(limite**2 - 2 * FMAX * d)
+    if v1 > entrée_max:
         raise ValueError("freinage insuffisant")
-    sortie = min(limite, math.sqrt(v1**2 + 2 * AMAX * d))
+    if v1 == entrée_max:
+        return (limite - v1) / FMAX, limite
+    sortie_libre = min(VMAX, math.sqrt(v1**2 + 2 * AMAX * d))
+    distance_acc = (VMAX**2 - v1**2) / (2 * AMAX)
+    if sortie_libre <= limite:
+        temps = (sortie_libre - v1) / AMAX + max(0.0, d - distance_acc) / VMAX
+        return temps, sortie_libre
+    sortie = limite
     pic = vmax_droite(d, v1, sortie)
-    seuil = ((VMAX**2 - v1**2) / (2 * AMAX)
-             + (sortie**2 - VMAX**2) / (2 * FMAX))
+    seuil = distance_acc + (sortie**2 - VMAX**2) / (2 * FMAX)
     temps = ((pic - v1) / AMAX + (sortie - pic) / FMAX
              + max(0.0, d - seuil) / VMAX)
     return temps, sortie

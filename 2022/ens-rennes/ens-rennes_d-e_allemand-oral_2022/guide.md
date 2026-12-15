@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le jury 2022 demande un résumé et un commentaire en allemand à partir d’un article de presse germanophone. Le candidat dispose de vingt minutes de préparation. Sur les quinze minutes d’interrogation, le jury recommande six à huit minutes d’exposé autonome et un temps comparable d’échange. Les repères Q1 à Q3 suivent l’ordre des trois supports proposés séparément.
@@ -92,7 +94,7 @@ Ja, wenn die Vorschläge in die Beratung eingehen und der Gemeinderat anschließ
 
 Swantje Unterberg, *Debatte über Unterricht für Geflüchtete : Sollen ukrainische Kinder ins deutsche Schulsystem integriert werden?*, *Der Spiegel*, 25 mars 2022.
 
-**Rappel de cours** — Le passif se forme avec *werden* et le participe II. *Die Schule nimmt die Kinder auf* devient *Die Kinder werden aufgenommen*. Avec un modal conjugué, le groupe verbal se place à la fin, comme dans *Sollen die Kinder aufgenommen werden?* La préposition *in* prend ici l’accusatif pour la destination (*in eine Regelklasse kommen*) et le datif pour le lieu (*in einer Regelklasse lernen*). *Die Länder* désigne les États fédérés dans le contexte scolaire allemand.
+**Rappel de cours** — Le passif d’action se forme avec *werden* et le participe II. *Die Schule nimmt die Kinder auf* devient *Die Kinder werden aufgenommen*. Dans *Sollen die Kinder aufgenommen werden?*, le modal conjugué *sollen* ouvre la question et l’infinitif passif *aufgenommen werden* la termine. Dans l’interrogative indirecte *ob die Kinder aufgenommen werden sollen*, le modal vient en dernier. La préposition *in* prend ici l’accusatif pour la destination (*in eine Regelklasse kommen*) et le datif pour le lieu (*in einer Regelklasse lernen*). *Die Länder* désigne les États fédérés dans le contexte scolaire allemand.
 
 > [!INDICATION]
 > Quel choix le verbe *sollen* met-il en débat ? Cherchez quelles décisions concrètes peuvent se cacher derrière le mot *Schulsystem*.
@@ -106,7 +108,9 @@ Swantje Unterberg, *Debatte über Unterricht für Geflüchtete : Sollen ukrainis
 
 Im *Spiegel* vom 25. März 2022 stellt Swantje Unterberg die Frage, ob ukrainische Kinder ins deutsche Schulsystem integriert werden sollen. Der Titel ordnet diese Frage in die Debatte über den Unterricht für Geflüchtete ein. Er macht damit die Organisation des Unterrichts zum Thema.
 
-Für meinen Kommentar ist zunächst entscheidend, was die Aufnahme in eine Schule für die Kinder bedeutet. Ein Schulbesuch kann nach der Flucht einen regelmäßigen Tagesablauf schaffen. Kinder lernen Gleichaltrige kennen, verwenden Deutsch im Alltag und können an das anknüpfen, was sie schon gelernt haben. Im Sport oder im Kunstunterricht kann die Teilnahme oft schon gelingen, wenn die Deutschkenntnisse noch begrenzt sind. In sprachlich anspruchsvollen Fächern brauchen viele Kinder dagegen zunächst zusätzliche Unterstützung, damit sie dem Unterricht folgen und ihr Wissen zeigen können.
+Für meinen Kommentar ist zunächst entscheidend, was die Aufnahme in eine Schule für die Kinder bedeutet. Daran schließt sich die Frage an, wie sich gemeinsamer Unterricht und gezielte Sprachförderung verbinden lassen.
+
+Ein Schulbesuch kann nach der Flucht einen regelmäßigen Tagesablauf schaffen. Kinder lernen Gleichaltrige kennen, verwenden Deutsch im Alltag und können an das anknüpfen, was sie schon gelernt haben. Im Sport oder im Kunstunterricht kann die Teilnahme oft schon gelingen, wenn die Deutschkenntnisse noch begrenzt sind. In sprachlich anspruchsvollen Fächern brauchen viele Kinder dagegen zunächst zusätzliche Unterstützung, damit sie dem Unterricht folgen und ihr Wissen zeigen können.
 
 Eine Möglichkeit besteht darin, Deutschförderung mit gemeinsamem Unterricht zu verbinden. Eine Schule könnte die Kinder früh einer Regelklasse zuordnen und mit ihnen besprechen, an welchen Stunden sie bereits teilnehmen können. Zusätzliche Sprachstunden würden den Einstieg in weitere Fächer vorbereiten. Ein regelmäßiger Blick auf die Lernfortschritte würde zeigen, wann die Teilnahme ausgeweitet werden kann. So bekämen die Kinder von Anfang an Kontakt zu ihrer Klasse und die Zeit, die sie für das Deutschlernen brauchen.
 

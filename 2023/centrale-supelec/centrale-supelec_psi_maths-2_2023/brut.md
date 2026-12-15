@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 « Quelques applications de la formule de Stirling » est un problème de 4 heures, calculatrice autorisée. Les 46 questions relient quatre résultats : la valeur de l’intégrale de Gauss, le développement de Stirling à l’ordre $1/n$, la probabilité de retour à l’origine d’une marche sur $\mathbb Z$ et la loi limite de sa dernière visite à l’origine dans le cas symétrique.
@@ -175,21 +177,22 @@ $$\boxed{\operatorname{Var}(S_n)=4npq}$$
 
 ### Q24
 #### Solution
-On fixe la pièce de paramètre `p` une fois pour toutes avec `retours = pour_piece(p)`. La fonction `retours(n)` simule alors les $n$ pas :
+On fixe au préalable la variable `p` du module au paramètre de la pièce. La fonction `retours(n)` simule alors les $n$ pas.
 
 ```python
 import random
 
-def pour_piece(p):
-    def retours(n):
-        position = 0
-        nombre = 0
-        for _ in range(n):
-            position += 1 if random.random() < p else -1
-            if position == 0:
-                nombre += 1
-        return nombre
-    return retours
+def retours(n):
+    position = 0
+    nombre = 0
+    for _ in range(0, n):
+        if random.random() < p:
+            position = position + 1
+        else:
+            position = position - 1
+        if position == 0:
+            nombre = nombre + 1
+    return nombre
 ```
 
 Le test est effectué **après** le déplacement : la position initiale n’est pas comptée.
@@ -202,7 +205,7 @@ La formule donne aussi $a_0=1$.
 
 ### Q26
 #### Solution
-Le quotient $a_{n+1}/a_n$ vaut $pq(2n+2)(2n+1)/(n+1)^2$ et tend vers $4pq$. Pour $x\ne 0$, le quotient des termes successifs de la série en $x^{2n}$ tend donc vers $4pqx^2$. Le critère de d’Alembert donne le rayon
+Le quotient $a_{n+1}/a_n$ vaut $pq(2n+2)(2n+1)/(n+1)^2$ et tend vers $4pq$. Pour $x\ne 0$, le quotient des termes successifs non nuls de la série en $x^{2n}$ tend donc vers $4pqx^2$. Par le critère de d’Alembert pour les séries numériques, la série converge absolument si $4pqx^2<1$ et diverge si $4pqx^2>1$. Elle converge aussi en $x=0$. Son rayon vaut donc
 $$\boxed{R=\frac{1}{2\sqrt{pq}}}$$
 
 ### Q27
@@ -239,7 +242,13 @@ $$\boxed{B(x)=1-\sqrt{1-4pqx^2}\qquad(-R\le x\le R)}$$
 
 ### Q32
 #### Solution
-Le radicand en $x=1$ est $(p-q)^2\ge 0$ : **l’expression est définie pour tout $p\in ]0,1[$**. La série aussi converge pour tout $p$, car les événements de premier retour $F_n$ sont disjoints et $\sum_{n\ge 1} b_n\le 1$. Comme $R\ge 1$, Q31 donne, y compris dans le cas symétrique,
+Le radicand en $x=1$ est $(p-q)^2\ge 0$ : **l’expression est définie pour tout $p\in ]0,1[$**.
+
+Le rayon de la série de $B$ vaut au moins $R$ par Q30. Il vaut exactement $R$, car un rayon plus grand rendrait $B$ dérivable en $R$. Or, d’après Q31, pour $0<r<R$,
+$$\frac{B(R)-B(r)}{R-r}=\frac{\sqrt{R+r}}{R\sqrt{R-r}},$$
+ce qui tend vers $+\infty$ quand $r$ tend vers $R$ par valeurs inférieures.
+
+Si $p\ne q$, la série converge en $1$ car $R>1$. Si $p=q$, on a $R=1$ et Q31 a établi la convergence au bord. On peut aussi établir la convergence en $1$ pour tout $p$ directement par disjonction des événements de premier retour $F_n$, qui donne $\sum_{n\ge 1} b_n\le 1$. Dans les deux cas, Q31 donne
 $$\boxed{B(1)=1-|p-q|}$$
 
 ### III.C — Probabilité de ne jamais revenir
@@ -289,7 +298,9 @@ Réciproquement, puisque $-x<0<y$, tout chemin entre ces deux derniers points pa
 
 ### Q38
 #### Solution
-Par translation, le nombre total de chemins de $(1,1)$ à $(n,x)$ vaut $N_{n-1,x-1}$. D’après Q37, ceux qui touchent l’axe sont aussi nombreux que les chemins de $(1,-1)$ à $(n,x)$, soit $N_{n-1,x+1}$. Le nombre demandé est donc
+Pour $n=1$, le chemin vide de $(1,1)$ est le seul possible si $x=1$. Il évite l’axe. Comme $x\ge 1$, la différence $N_{0,x-1}-N_{0,x+1}$ vaut bien $1$ si $x=1$ et $0$ sinon.
+
+Pour $n\ge 2$, par translation, le nombre total de chemins de $(1,1)$ à $(n,x)$ vaut $N_{n-1,x-1}$. D’après Q37, ceux qui touchent l’axe sont aussi nombreux que les chemins de $(1,-1)$ à $(n,x)$, soit $N_{n-1,x+1}$. Le nombre demandé est donc
 $$\boxed{N_{n-1,x-1}-N_{n-1,x+1}}$$
 
 ### Q39
@@ -299,7 +310,7 @@ $$\boxed{\mathbb P(E_{n,k})=\frac12\bigl(\mathbb P(S_{2n-1}=2k-1)-\mathbb P(S_{2
 
 ### Q40
 #### Solution
-Les $E_{n,k}$ sont disjoints. En sommant sur $k\ge 1$, la différence de Q39 se télescope ; les probabilités sont nulles au-delà du support. Il reste $\tfrac12\mathbb P(S_{2n-1}=1)$. Or, en distinguant le dernier pas et en utilisant la symétrie,
+Les $E_{n,k}$ sont disjoints. En sommant sur $k\ge 1$, la différence de Q39 se télescope ; les probabilités sont nulles au-delà du support. Il reste $\tfrac12\mathbb P(S_{2n-1}=1)$. Le dernier pas $X_{2n}$ est indépendant de $S_{2n-1}$, qui dépend seulement des pas précédents. En distinguant les deux valeurs du dernier pas et en utilisant la symétrie,
 $$\begin{aligned}
 \mathbb P(S_{2n}=0)
 &=\tfrac12\mathbb P(S_{2n-1}=1)+\tfrac12\mathbb P(S_{2n-1}=-1)\\

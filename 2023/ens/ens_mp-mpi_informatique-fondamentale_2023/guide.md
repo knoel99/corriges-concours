@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Concision et ambiguïté » porte sur les automates finis sans transition spontanée. Elle dure quatre heures et compte 34 questions, calculatrice interdite. L’ambiguïté concerne le nombre de calculs acceptants d’un **même** mot. La concision se mesure au nombre d’états nécessaires pour reconnaître un langage avec un type d’automate donné.
@@ -16,7 +18,7 @@ Les parties 1 et 2 peuvent être abordées indépendamment. En quatre heures, tr
 
 ## Partie 1 — Déterminisme et ambiguïté
 
-**Rappel de cours.** Un calcul sur un mot de longueur $m$ est une suite de $m+1$ états, issue d’un état initial. Il peut être bloqué avant la fin dans un automate incomplet. Un calcul qui lit le mot en entier accepte exactement quand il termine dans un état final. Le déterminisme garantit l’unicité des successeurs et de l’initial éventuel, tandis que la non-ambiguïté porte sur les calculs qui acceptent. Pour le mot vide, les calculs acceptants sont précisément les états à la fois initiaux et finaux.
+**Rappel de cours.** Un calcul sur un mot de longueur $m$ est une suite de $m+1$ états qui part d’un état initial et suit les transitions étiquetées par les lettres du mot dans l’ordre. Un chemin bloqué avant la fin ne définit un calcul que sur le préfixe lu. Le calcul est acceptant exactement quand il se termine dans un état final. Le déterminisme impose au plus un état initial et au plus un successeur par couple état-lettre, tandis que la non-ambiguïté porte sur les calculs qui acceptent. Pour le mot vide, les calculs acceptants sont précisément les états à la fois initiaux et finaux.
 
 ### Q1.1
 
@@ -110,7 +112,7 @@ Sans état initial, aucun calcul ne démarre. Sinon, deux calculs sur un même m
 ### Q1.7
 
 > [!INDICATION]
-> Traduire la co-détermination en une propriété du miroir, puis revenir à l’automate d’origine à l’aide d’une question précédente.
+> Traduire le co-déterminisme en une propriété du miroir, puis revenir à l’automate d’origine à l’aide d’une question précédente.
 
 #### Solution
 
@@ -174,7 +176,7 @@ La table donne les états accessibles de $\widehat A_1$ et leurs transitions. L�
 > Projeter chaque transition du produit sur son premier et son second état. Pour le bit, formuler une propriété portant sur les deux préfixes entiers de calcul.
 
 > [!INDICATION]
-> Pour (iv), utiliser l’hypothèse que $A$ accepte au moins un mot. Demander si ses deux projections doivent être différentes pour satisfaire le seul test sur leurs états finaux.
+> Pour (iv), utiliser l’hypothèse que $A$ accepte au moins un mot. Les deux projections de $\rho$ doivent-elles être distinctes pour être toutes deux acceptantes ?
 
 #### Solution
 
@@ -184,7 +186,9 @@ La table donne les états accessibles de $\widehat A_1$ et leurs transitions. L�
 
 **(iii)** Si $\rho$ est acceptant, ses deux coordonnées d’état finales sont dans $F$, donc les deux projections sont acceptantes.
 
-**(iv)** Puisque $L(A)\ne\varnothing$, choisissons un calcul acceptant $q_0\cdots q_n$. Dans $\widehat A$, la suite $(q_0,q_0,0)\cdots(q_n,q_n,0)$ part d’un état initial et n’emploie que des arcs de $T_1$. Ses projections sont toutes deux acceptantes, mais son bit final vaut $0$ et il est rejeté.
+**(iv)** Pour un mot $w$ fixé, l’existence d’une projection acceptante impose $w\in L(A)$. Réciproquement, prenons $w\in L(A)$, ce qui est possible puisque $L(A)\ne\varnothing$, et choisissons un calcul acceptant $q_0\cdots q_n$ sur $w$.
+
+Dans $\widehat A$, la suite $\rho=(q_0,q_0,0)\cdots(q_n,q_n,0)$ part d’un état initial et n’emploie que des arcs de $T_1$. Ses projections sont toutes deux acceptantes, mais son bit final vaut $0$, donc $\rho$ n’est pas acceptant.
 
 > [!PIEGE]
 > Deux calculs peuvent diverger puis revenir au même état. Par exemple, $V$ de Q2.1 a des coordonnées égales et garde le bit $1$. Le bon invariant compare les historiques, ce qui permet de détecter une divergence ancienne.
@@ -318,7 +322,7 @@ $$
 b'_{rs}=b_{rs}\lor\delta_{rs}
 $$
 
-Les états finaux ont leurs $k$ coordonnées dans $F$ et tous les bits à $1$. À chaque rang, le bit d’une paire signale que ses deux préfixes de calcul ont différé à un rang déjà lu. Ainsi tout calcul acceptant projette $k$ calculs acceptants deux à deux distincts. Réciproquement, tout choix ordonné de $k$ calculs acceptants distincts se relève avec les bits déterminés par ces préfixes. Pour $k=1$, il n’y a aucun bit à stocker. **L’automate reconnaît $\operatorname{Amb}_{\ge k}(A)$, qui est régulier.**
+Les états finaux ont leurs $k$ coordonnées dans $F$ et tous les bits à $1$. À chaque rang, le bit d’une paire signale que ses deux préfixes de calcul ont différé à un rang déjà lu. Ainsi tout calcul acceptant se projette sur $k$ calculs acceptants deux à deux distincts. Réciproquement, tout choix ordonné de $k$ calculs acceptants distincts se relève avec les bits déterminés par ces préfixes. Pour $k=1$, il n’y a aucun bit à stocker. **L’automate reconnaît $\operatorname{Amb}_{\ge k}(A)$, qui est régulier.**
 
 > [!METHODE]
 > Les bits concernent toutes les paires, même les paires de coordonnées qui ont le même état à l’arrivée. Pour $k$ fixé, il y a au plus $|Q|^k2^{\binom{k}{2}}$ états. La taille peut croître vite avec $k$, ce qui reste compatible avec la régularité pour chaque seuil.
@@ -339,7 +343,7 @@ $$
 Les deux langages du membre de droite sont réguliers par Q2.8. La différence s’obtient par complémentation d’un automate déterministe complet pour le second langage, puis intersection par produit avec le premier. **$\operatorname{Amb}_k(A)$ est régulier.**
 
 > [!PIEGE]
-> Pour complémenter un automate par échange des états finaux et non finaux, il faut un unique calcul sur tout mot. La déterminisation et la complétion assurent cette propriété avant l’échange.
+> L’échange des états finaux et non finaux inverse le verdict de chaque calcul. Pour qu’il inverse le verdict de chaque mot, il suffit donc que tout mot admette un unique calcul. La déterminisation et la complétion assurent cette propriété avant l’échange.
 
 ## Partie 3 — Concision des automates non ambigus
 

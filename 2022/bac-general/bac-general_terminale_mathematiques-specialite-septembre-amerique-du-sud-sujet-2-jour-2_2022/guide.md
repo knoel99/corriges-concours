@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices sur quatre. Chacun vaut 7 points et le total est ramené sur 20. La calculatrice en mode examen ou sans mémoire est autorisée. Les traces de recherche sont prises en compte. Les quatre exercices sont corrigés ici.
@@ -27,7 +29,7 @@ Le premier étage de l’arbre répartit les composants selon leur chaîne. Chaq
 > Repérez les deux informations successives dont on dispose sur un composant.
 
 > [!INDICATION]
-> Complétez d’abord la répartition entre les chaînes. Sur chaque branche, la somme des probabilités des deux issues doit valoir 1.
+> Complétez d’abord la répartition entre les chaînes. À chaque nœud $C_i$, les poids des deux branches qui en partent doivent avoir pour somme 1.
 
 #### Solution
 
@@ -119,7 +121,7 @@ Environ 55,17 % des composants défectueux proviennent donc de la chaîne 3.
 
 ## Exercice 1 — Partie B
 
-Le modèle donne une loi binomiale pour le nombre de défauts dans un lot. On calcule des probabilités dans un lot de taille fixée, puis on fait varier sa taille.
+Le modèle donne une loi binomiale pour le nombre de composants défectueux dans un lot. On calcule des probabilités dans un lot de taille fixée, puis on fait varier sa taille.
 
 **Rappel de cours.** Les paramètres de la loi binomiale sont le nombre d’essais $n$ et la probabilité de succès $p$. Une configuration avec $k$ succès a pour probabilité $p^k(1-p)^{n-k}$.
 
@@ -196,7 +198,7 @@ $$
 q_n=0{,}9855^n.
 $$
 
-La suite $(q_n)$ est strictement décroissante puisque sa raison est comprise strictement entre 0 et 1. On calcule
+La suite $(q_n)$ est strictement décroissante puisque ses termes sont strictement positifs et que sa raison est comprise strictement entre 0 et 1. On calcule
 
 $$
 q_{11}\approx 0{,}8516
@@ -525,7 +527,7 @@ En l’appliquant aux trois membres de l’encadrement, on obtient $1\,000<u_{n+
 **Par récurrence, pour tout entier naturel $n$, on a** $1\,000<u_{n+1}\leq u_n$.
 
 > [!METHODE]
-> Pour conserver un encadrement par récurrence, repérez une transformation croissante qui permet de passer au rang suivant. Une borne fixe par cette transformation se retrouve à la même place dans l’encadrement.
+> Pour conserver un encadrement par récurrence, repérez une transformation strictement croissante qui permet de passer au rang suivant. Une borne fixe par cette transformation se retrouve à la même place dans l’encadrement.
 
 ### Q4
 
@@ -875,6 +877,6 @@ Pour tout autre point $M$ du plan, le triangle $OHM$ est rectangle en $H$. Le th
 ## Bilan
 
 - **Probabilités.** Repérer la population de référence, multiplier le long d’un chemin, puis additionner les chemins compatibles avec l’événement recherché. Pour la binomiale, savoir calculer une probabilité ponctuelle et utiliser l’événement contraire. La comparaison de deux tailles consécutives dans l’exercice 1, partie B, est un modèle de question de seuil.
-- **Fonctions.** Revoir la dérivation d’un produit, les limites liées au logarithme et le théorème des valeurs intermédiaires. Dans l’exercice 2, partie A, la continuité donne l’existence du zéro et la stricte monotonie donne son unicité. Le signe du quotient obtenu en partie B se ramène ensuite au signe de son numérateur.
+- **Fonctions.** Revoir la dérivation d’un produit, les limites liées au logarithme et le théorème des valeurs intermédiaires. Dans l’exercice 2, partie A, la fonction $g$ a deux zéros. Sur $[e;+\infty[$, elle est continue et prend des valeurs de signes opposés. Elle y admet donc un zéro, unique sur cet intervalle car elle y est strictement décroissante. Le signe du quotient obtenu en partie B se ramène ensuite au signe de son numérateur.
 - **Suites.** Savoir rédiger l’initialisation et l’hérédité, décaler une suite par sa valeur d’équilibre et résoudre une inégalité faisant intervenir une puissance. Pour relier la question 6.a à la boucle de la question 6.b, vérifiez au brouillon ce que représentent le compteur et l’effectif avant chaque test.
 - **Géométrie.** Revoir les coordonnées d’un vecteur et d’un milieu, le produit scalaire, les paramètres d’une droite et l’équation d’un plan. Les deux vérifications de la question 4 de l’exercice 4 se retrouvent dans toute recherche de projeté orthogonal sur un plan.

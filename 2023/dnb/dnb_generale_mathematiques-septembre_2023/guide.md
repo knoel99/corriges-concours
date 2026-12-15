@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et compte 100 points. Elle commence par un QCM sur les nombres et la géométrie, puis fait lire des scripts Scratch et reconnaître une transformation. Les deux problèmes suivants mobilisent les fonctions affines, les statistiques, les volumes, les pourcentages et la vitesse moyenne. Le dernier exercice combine Pythagore, trigonométrie, Thalès et calcul d’aire.
@@ -65,10 +67,10 @@ $$
 Pour $x=-2$, on évalue $(-2)^2 + 3\times(-2)-5$. Le carré est positif et le produit par 3 vaut $-6$. L’expression devient donc
 
 $$
-4-6-5=-15
+4-6-5=-7
 $$
 
-**Réponse A.**
+**Réponse C.**
 
 ### Q4
 

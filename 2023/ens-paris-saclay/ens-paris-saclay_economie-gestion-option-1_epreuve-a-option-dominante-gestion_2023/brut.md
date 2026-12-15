@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le cas Roller-Coaster étudie le virage écologique d’un groupe européen de parcs de loisirs. L’épreuve dure quatre heures et comporte quatorze questions. La première partie, sur 10 points, porte sur le choix d’une attraction, la comptabilisation d’un terrain et la valorisation des actions du groupe. La seconde, également sur 10 points, mobilise la performance globale, la motivation et la culture d’entreprise à partir du même cas.
@@ -182,12 +184,13 @@ Le contrat représente une **plus-value patrimoniale de 1 001 690,06 €**.
 
 #### Solution
 
-L’actif net comptable est égal à l’actif net au bilan diminué des dettes, soit 14 773 310 €, montant des capitaux propres. Les frais d’établissement constituent un actif fictif pour l’évaluation patrimoniale. Leur valeur nette de 150 000 € est retirée. Le crédit-bail est retraité en réintégrant le bien pour 5 600 000 € et en déduisant la dette équivalente de 4 598 309,94 €. Les autres postes sont retenus à leur valeur comptable en l’absence d’indication permettant de les réévaluer.
+En déduisant les dettes de 14 117 266 € du total de la colonne « Net » de l’actif (28 890 576 €), on retrouve les capitaux propres de 14 773 310 €. Les frais d’établissement constituent un actif fictif pour l’évaluation patrimoniale. Leur valeur nette de 150 000 € est retirée. Le crédit-bail est retraité en réintégrant le bien pour 5 600 000 € et en déduisant la dette équivalente de 4 598 309,94 €. Les autres postes sont retenus à leur valeur comptable en l’absence d’indication permettant de les réévaluer.
 
 | Passage de l’actif net comptable à l’actif net réévalué | Montant |
 |---|---:|
-| Actif net comptable | 14 773 310,00 € |
+| Capitaux propres avant affectation | 14 773 310,00 € |
 | Frais d’établissement nets | −150 000,00 € |
+| Actif net comptable hors actifs fictifs | 14 623 310,00 € |
 | Valeur du bien financé en crédit-bail | +5 600 000,00 € |
 | Valeur actuelle des redevances restantes | −4 598 309,94 € |
 | **Actif net réévalué, dividende attaché** | **15 625 000,06 €** |
@@ -230,7 +233,7 @@ Le gigawattheure annuel annoncé équivaut à près de la moitié de la consomma
 
 #### Solution
 
-La motivation oriente l’effort, son intensité et sa persistance. Elle peut venir de l’intérêt du travail et du sentiment d’accomplissement, de l’adhésion à une finalité ou de récompenses externes telles que le salaire. Paola Brune exprime une fierté d’appartenir à l’entreprise et trouve du sens dans la transition. Robert Kurt souligne l’épuisement des managers, la rotation élevée et les rémunérations jugées insuffisantes. Avec Herzberg, ces conditions relèvent de facteurs dont la dégradation suscite de l’insatisfaction, tandis que l’autonomie, la reconnaissance et la responsabilité peuvent nourrir la motivation.
+La motivation oriente l’effort, son intensité et sa persistance. Elle peut venir de l’intérêt du travail et du sentiment d’accomplissement, de l’adhésion à une finalité ou de récompenses externes telles que le salaire. Paola Brune exprime une fierté d’appartenir à l’entreprise et trouve du sens dans la transition. Robert Kurt souligne l’épuisement des managers, la rotation élevée et les rémunérations jugées insuffisantes. L’épuisement et la rotation du personnel sont des signaux d’alerte. Selon Herzberg, des rémunérations insuffisantes et de mauvaises conditions de travail peuvent susciter de l’insatisfaction, tandis que l’autonomie, la reconnaissance et la responsabilité peuvent nourrir la motivation.
 
 **Les moyens matériels** passent par un diagnostic des écarts de salaire avec le marché, des ajustements justifiés, du temps de travail réservé aux projets et les moyens de couvrir la charge courante. Une prime collective peut reconnaître l’atteinte d’objectifs mesurables que l’équipe peut influencer. La théorie des attentes de Vroom invite à vérifier que le salarié croit pouvoir réussir par son effort, qu’il voit un lien crédible entre sa contribution et la récompense et qu’il accorde de la valeur à celle-ci.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment reconstruire $N$ valeurs d'un signal à partir de ses fréquences, et comment le faire sans calculer $N$ sommes indépendantes de longueur $N$ ? Ce sont les deux fils directeurs de cette épreuve de 4 heures (calculatrice autorisée). Elle comporte 43 questions en cinq parties :
@@ -53,7 +55,10 @@ Le nombre $\omega^j$ est l'exponentielle de $2i\pi j/N$. Il vaut $1$ si et seule
 
 Posons $w=\omega^k$. Comme $|w|=1$, l'identité $w\bar w=|w|^2$ montre que $\bar w$ est l'inverse de $w$. La conjugaison étant compatible avec les produits,
 
-$$\boxed{\omega^{-k}=\overline{\omega^k}=\bar\omega^{\,k}}$$
+$$\boxed{\begin{aligned}
+\omega^{-k}&=\overline{\omega^k}\\
+&=\bar\omega^{\,k}
+\end{aligned}}$$
 
 ### Q4
 > [!INDICATION]
@@ -147,7 +152,7 @@ L'hypothèse $f\in C^1$ assure que $f'$ est continue. En dérivant en $t$ l'éga
 
 #### Solution
 
-Dans l'intégrale définissant $a_k(f')$, la dérivée du cosinus fait apparaître un signe moins, qui compense celui de l'intégration par parties :
+La fonction $f$ et les fonctions trigonométriques en jeu sont de classe $C^1$. Dans l'intégration par parties de $a_k(f')$, le signe moins de la dérivée du cosinus compense celui de la formule.
 
 $$\pi a_k(f')=[f(t)\cos(kt)]_0^{2\pi}+k\int_0^{2\pi}f(t)\sin(kt)\,dt.$$
 
@@ -198,7 +203,7 @@ On commence par interpréter un décalage dans l'espace réel de dimension trois
 
 #### Solution
 
-Les colonnes de $G_3$ sont $e_3,e_1,e_2$ : elles sont orthonormées. La matrice est donc réelle orthogonale. Sa permutation est un cycle de longueur trois, de signature $+1$. L'isométrie est directe et, puisqu'elle n'est pas l'identité, c'est une rotation.
+Les colonnes de $G_3$ sont $e_3,e_1,e_2$ : elles sont orthonormées. La matrice est donc réelle orthogonale. Deux échanges de colonnes suffisent pour passer de $(e_3,e_1,e_2)$ à $(e_1,e_2,e_3)$. Chaque échange change le signe du déterminant, donc $\det G_3=1$. L'isométrie est directe et, puisqu'elle n'est pas l'identité, c'est une rotation.
 
 Un point de coordonnées $(x,y,z)$ a pour image $(y,z,x)$. Il est fixe si et seulement si $x=y=z$. L'axe est donc la droite engendrée par $a=(1,1,1)$ ; orientons-la par $a$.
 
@@ -375,7 +380,14 @@ Une matrice circulante est entièrement définie par sa première ligne. Les mat
 
 $$C(a_0,\ldots,a_{N-1})=\sum_{m=0}^{N-1}a_mG_N^m.$$
 
-Introduisons $p(X)=\sum_{m=0}^{N-1}a_mX^m$. La colonne $C_k$ est propre pour $G_N$ avec la valeur propre $\omega^{k-1}$. Chaque puissance $G_N^m$ la multiplie donc par $\omega^{(k-1)m}$, et la circulante entière par $p(\omega^{k-1})$. Les colonnes forment déjà une base par Q19. D'où la diagonalisation
+Introduisons $p(X)=\sum_{m=0}^{N-1}a_mX^m$. La colonne $C_k$ est propre pour $G_N$ avec la valeur propre $\omega^{k-1}$, et les colonnes forment une base par Q19. Dans cette base, $G_N$ est représentée par $D=\operatorname{diag}(1,\omega,\ldots,\omega^{N-1})$. Pour $m\geq0$, en calculant la puissance terme à terme sur la diagonale, on obtient
+
+$$\begin{aligned}
+P_N^{-1}G_N^mP_N&=D^m\\
+&=\operatorname{diag}\bigl(1,\omega^m,\ldots,\omega^{(N-1)m}\bigr).
+\end{aligned}$$
+
+La circulante est représentée dans cette base par $p(D)$, dont le $k$-ième coefficient diagonal est $p(\omega^{k-1})$. D'où la diagonalisation
 
 $$\boxed{C=P_N\operatorname{diag}\bigl(p(1),p(\omega),\ldots,p(\omega^{N-1})\bigr)P_N^{-1}}$$
 
@@ -438,13 +450,17 @@ $$\boxed{c'_k(N)\longrightarrow c_k\quad\text{pour tout }k\in\mathbb Z\text{ fix
 > Compter séparément les additions d'une ligne et les produits qui y ont un coefficient différent de $1$.
 
 > [!INDICATION]
-> Pour compter les indices $n$ tels que $N\mid kn$, réduire la fraction $k/N$. Que se passe-t-il si $k$ et $N$ ont un diviseur commun ?
+> Chercher le plus petit indice positif pour lequel la phase vaut $1$. Que donne la division euclidienne de $n$ par cet indice ?
 
 #### Solution
 
 La formule directe calcule chaque $\widehat u_k$ par une somme de $N$ termes, soit $N-1$ additions. Le nombre total d'additions est donc **$N(N-1)$**.
 
-Pour les produits, la ligne $0$ n'a que des facteurs $1$. Sur une ligne $k>0$, posons $d_k=\operatorname{pgcd}(k,N)$. Puisque $k/d_k$ est premier avec $N/d_k$, le produit $kn$ est divisible par $N$ exactement lorsque $n$ est multiple de $N/d_k$. De $0$ à $N-1$, il y a $d_k$ tels multiples, en comptant zéro. Ce sont exactement les indices où $\omega^{-kn}=1$.
+Pour les produits, on cherche les indices $n$ tels que $\omega^{-kn}=1$. Par Q2, cela revient à demander $N\mid kn$. Soit $p_k$ le plus petit entier strictement positif vérifiant cette condition. Il existe puisque $N$ la vérifie.
+
+Écrivons $n=qp_k+r$ avec $0\leq r<p_k$. Comme $kp_k$ est divisible par $N$, la condition équivaut à $N\mid kr$. Par le choix de $p_k$, elle est donc réalisée exactement lorsque $r=0$. Les indices cherchés sont les multiples de $p_k$. En particulier, $p_k$ divise $N$, et on compte $d_k=N/p_k$ multiples de $p_k$ entre $0$ et $N-1$, en incluant zéro.
+
+L'entier $d_k$ divise $k$, puisque $kp_k$ est un multiple de $N=d_kp_k$. De plus, si $d$ est un diviseur commun positif de $k$ et $N$, alors $k(N/d)$ est un multiple de $N$. Donc $N/d$ est un multiple de $p_k$, ce qui donne $d\mid d_k$. Ainsi $d_k=\operatorname{pgcd}(k,N)$.
 
 Avec $d_0=N$, le décompte direct, pour des données génériques, est donc
 
@@ -453,7 +469,7 @@ M_N&=\sum_{k=0}^{N-1}(N-d_k) &&\text{multiplications},\\
 A_N&=N(N-1)+M_N &&\text{opérations au total}.
 \end{aligned}$$
 
-Si l'on ne repère que la première ligne et la première colonne, on trouve **au plus $(N-1)^2$ multiplications**, donc au plus $(N-1)(2N-1)$ opérations. C'est exact pour $N$ premier, mais seulement un majorant en général. Par exemple, pour $N=4$, à la ligne $k=2$ les indices $n=0$ **et** $n=2$ donnent le facteur $1$.
+Si l'on ne repère que la première ligne et la première colonne, on trouve **au plus $(N-1)^2$ multiplications**, donc au plus $(N-1)(2N-1)$ opérations. Ce majorant est atteint pour $N$ premier et des données génériques. Pour $N=4$, à la ligne $k=2$ les indices $n=0$ **et** $n=2$ donnent le facteur $1$.
 
 Le décompte ne suppose aucune valeur spéciale des données. Si l'on connaît aussi des entrées $u_n=1$, il faut omettre les produits encore comptés sur leurs colonnes : en comptant par colonnes, le nombre de multiplications avec la seule exclusion des facteurs $1$ est $\sum_{0\leq n<N,\ u_n\ne1}(N-d_n)$.
 
@@ -470,7 +486,7 @@ Multiplions à gauche par $P_N$. D'après Q20, le résultat est $P_N\widehat U=N
 $$\boxed{u_k=\frac{1}{N}\sum_{n=0}^{N-1}\widehat u_n e^{2i\pi kn/N}\qquad(0\leq k<N)}$$
 
 > [!METHODE]
-> Tester les conventions sur un échantillon constant égal à $1$. Sa TFD vaut $N$ à l'indice zéro et zéro ailleurs d'après Q5. La division par $N$ à l'inversion redonne bien $1$ partout. Pour les échantillons de Q26, c'est $\widehat u_k/N$, et non $\widehat u_k$, qui approche $c_k$ à indice fixé.
+> Tester les conventions sur un échantillon constant égal à $1$. Sa TFD vaut $N$ à l'indice zéro et zéro ailleurs d'après Q5. La division par $N$ à l'inversion redonne bien $1$ partout. Pour l'échantillon de Q26 et pour tout indice entier fixé $k$, la formule d'Euler donne $c'_k(N)=\widehat u_{k\bmod N}/N$. Ce quotient tend vers $c_k$.
 
 ### Q30
 > [!INDICATION]
@@ -499,15 +515,13 @@ $$\begin{aligned}
 
 Posons $m=N/2$. Les indices $0$ et $m$ sont isolés ; chaque indice de $1$ à $m-1$ est apparié à un indice strictement supérieur à $m$. On calcule donc directement les $m+1$ coefficients d'indices $0,1,\ldots,m$. On complète ensuite le tableau par $m-1$ conjugaisons.
 
-Pour les lignes calculées, reprenons $d_k=\operatorname{pgcd}(k,N)$ et la convention de Q28. Voici le coût suffisant :
+Avec $d_k=\operatorname{pgcd}(k,N)$ et la convention de Q28, il suffit de compter
 
-| Opération | Nombre |
-|---|---:|
-| Additions dans les sommes | $(m+1)(N-1)$ |
-| Multiplications de coefficient différent de $1$ | $\displaystyle\sum_{k=1}^{m}(N-d_k)$ |
-| Conjugaisons | $m-1$ |
+- $(m+1)(N-1)$ additions dans les sommes
+- $\sum_{k=1}^{m}(N-d_k)$ multiplications par un coefficient différent de $1$
+- $m-1$ conjugaisons
 
-Après addition des trois lignes et substitution de $2m=N$, on trouve
+En additionnant ces trois nombres et en utilisant $2m=N$, on trouve
 
 $$\boxed{B_N=N(N+1)-2-\sum_{k=1}^{m}d_k}$$
 
@@ -658,7 +672,10 @@ Autre lecture : $N$ entiers consécutifs représentent exactement une fois chaqu
 
 À chaque $k$ fixé, le passage de $n$ à $n+N$ ne change pas $v_{n-k}$ car $v$ a pour période $N$. Comme ni les coefficients $u_k$ ni les bornes de la somme ne changent,
 
-$$(u*v)_{n+N}=\sum_{k=0}^{N-1}u_kv_{n-k}=(u*v)_n.$$
+$$\begin{aligned}
+(u*v)_{n+N}&=\sum_{k=0}^{N-1}u_kv_{n-k}\\
+&=(u*v)_n.
+\end{aligned}$$
 
 **La convolée admet donc $N$ pour période.** Il n'est pas demandé que ce soit sa plus petite période positive.
 
@@ -668,13 +685,11 @@ $$(u*v)_{n+N}=\sum_{k=0}^{N-1}u_kv_{n-k}=(u*v)_n.$$
 
 #### Solution
 
-Par périodisation, $s_{-1}=s_2=4$ et $s_{-2}=s_1=5$. Les trois calculs se lisent dans le tableau :
+Par périodisation, $s_{-1}=s_2=4$ et $s_{-2}=s_1=5$. On pondère chaque triplet $(s_n,s_{n-1},s_{n-2})$ par $(1,2,3)$.
 
-| $n$ | $(s_n,s_{n-1},s_{n-2})$ | Somme pondérée par $(1,2,3)$ |
-|---|---|---:|
-| $0$ | $(6,4,5)$ | $6+8+15=29$ |
-| $1$ | $(5,6,4)$ | $5+12+12=29$ |
-| $2$ | $(4,5,6)$ | $4+10+18=32$ |
+- Pour $n=0$, le triplet $(6,4,5)$ donne $6+8+15=29$.
+- Pour $n=1$, le triplet $(5,6,4)$ donne $5+12+12=29$.
+- Pour $n=2$, le triplet $(4,5,6)$ donne $4+10+18=32$.
 
 Le germe, dans l'ordre des indices, est **$(29,29,32)$**.
 
@@ -752,5 +767,5 @@ On remplace donc le coût quadratique de Q41 par un coût en $O(N\ln N)$ pour $N
 - **Racines de l'unité.** Avant de sommer des puissances, tester si la raison vaut $1$. L'alternative « $N$ ou zéro » de Q5 est le calcul décisif pour l'inversion.
 - **Fourier continu et discret.** Parseval et la dérivation donnent une décroissance à haute fréquence pour une fonction fixée. Les sommes de Riemann donnent, elles, une limite lorsque le nombre d'échantillons augmente à fréquence fixée. Ce ne sont pas les mêmes limites.
 - **Algèbre linéaire.** Reconnaître un polynôme en une matrice déjà diagonalisée évite de rechercher de nouveaux vecteurs propres. Les colonnes géométriques de $P_N$ rendent le décalage cyclique particulièrement simple.
-- **Coût d'un calcul.** Distinguer décompte exact, majorant et équivalent. La symétrie de conjugaison évite certaines sorties ; la séparation paire/impaire réutilise des sous-calculs entiers et change l'ordre de complexité.
+- **Coût d'un calcul.** Distinguer décompte exact, majorant et équivalent. La symétrie de conjugaison évite le calcul direct de certains coefficients. La séparation paire/impaire réutilise des sous-calculs entiers et change l'ordre de complexité.
 - **Convolution.** Pour justifier le produit en fréquences, vérifier la périodicité de tout le terme sommé après le changement d'indice. Pour revenir au germe, ne pas oublier la normalisation de l'inverse.

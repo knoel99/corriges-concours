@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment restituer les nuances de textes de presse sur l’urgence climatique, la diplomatie et les rapports entre sport et politique ?
 
 ## Présentation du sujet
@@ -48,7 +50,7 @@ Die Beteiligten machen ihren Protest auf ganz verschiedene Weise sichtbar. Die F
 
 Unter dem gemeinsamen Dach kommen zudem verschiedene Anliegen zusammen. Die Initiative lenkt die Aufmerksamkeit auf die Menschenrechtslage in Katar, auf die ausbeuterischen und lebensgefährlichen Arbeitsbedingungen beim Stadionbau und auf Korruption im Fußball. Die christliche Initiative Romero verbindet diesen Protest mit ihrer Kritik an den Arbeitsbedingungen in der weltweiten Sportartikelproduktion. Das Gelsenkirchener Projekt Back2Bolzen unterstützt und koordiniert solche Aktionen. Eine Vertreterin des Projekts erhofft sich sinkende Einschaltquoten und will vor allem erreichen, dass der Widerstand über das Turnier hinaus anhält.
 
-Die Vielfalt erklärt also, warum der Protest in so unterschiedlichen Bereichen sichtbar wird. Seine Reichweite bleibt laut Theweleit dennoch begrenzt, zumal die meisten Fanszenen außerhalb Deutschlands weniger kritisch sind.
+Die Vielfalt erklärt also, warum der Protest in so unterschiedlichen Bereichen sichtbar wird. Der Protest ist keine Massenbewegung. Dennoch setzen immer mehr Nationalverbände, Spieler und Politiker Katar unter Druck.
 
 *(248 mots)*
 

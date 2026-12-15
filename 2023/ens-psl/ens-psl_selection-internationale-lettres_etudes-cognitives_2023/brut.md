@@ -4,60 +4,87 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’écrit comporte sept questions sur « Question-answer dynamics in deductive fallacies without language », de Chung, Bade, Blanc-Cuenca et Mascarenhas (2022). Les deux versions linguistiques posent les mêmes questions. Les réponses sont demandées en français, avec la possibilité de les compléter en anglais. L’article est référencé dans l’énoncé et a été distribué séparément. Les réponses ci-dessous donnent les éléments déductibles du sujet et signalent les points qui demandent le texte de l’article.
+L’écrit comporte sept questions sur « Question-answer dynamics in deductive fallacies without language », de Chung, Bade, Blanc-Cuenca et Mascarenhas (2022). Les deux versions linguistiques posent les mêmes questions. Les réponses sont demandées en français, avec la possibilité de les compléter en anglais. L’article est référencé dans l’énoncé et a été distribué séparément.
 
 ### Q1
 
 #### Solution
 
-L’article étudie **le rôle de la dynamique des questions et des réponses dans des erreurs de déduction en situation non verbale**. Une erreur déductive consiste à traiter une conclusion comme nécessaire alors qu’une situation compatible avec les prémisses permet de la rendre fausse. La question de recherche, telle que l’indique le titre, est de savoir si l’organisation des possibilités en réponses à une question peut contribuer à de telles erreurs lorsque l’information à traiter est présentée visuellement.
+L’article étudie **le rôle de la dynamique des questions et des réponses dans des erreurs de déduction en situation non verbale**. Une erreur déductive consiste à traiter une conclusion comme nécessaire alors qu’une situation compatible avec les prémisses permet de la rendre fausse.
+
+Les auteurs cherchent à reproduire visuellement une **illusion de raisonnement par disjonction**. Des prémisses $(a \land b) \lor c$ et $a$, on croit pouvoir déduire $b$. Pourtant, les deux prémisses sont satisfaites quand les propositions $a$ et $c$ sont vraies et que $b$ est fausse. Reproduire l’illusion sans employer le mot « ou » aiderait à distinguer le rôle du raisonnement sur les possibilités de celui de l’interprétation des phrases.
 
 ### Q2
 
 #### Solution
 
-Le titre permet de dégager une hypothèse générale. Une question peut orienter le raisonnement vers certaines possibilités et rendre une conclusion invalide plausible comme réponse. Si ce mécanisme intervient avec du matériel visuel, une illusion déductive peut apparaître sans formulation verbale des prémisses.
+La première prémisse pose implicitement une question. Laquelle des deux possibilités, $a \land b$ ou $c$, se réalise ? Apprendre $a$ semble désigner la première comme réponse. En négligeant alors la seconde, on tient à tort $b$ pour certain.
 
-Pour éprouver l’explication par les questions et les réponses, il faut en outre que la distribution des erreurs entre les scénarios corresponde aux alternatives que le mécanisme est censé privilégier. **La formulation des hypothèses et les prédictions précises par scénario demandent l’article.**
+Les auteurs prévoient **davantage de « oui » erronés dans chaque scénario cible** que dans sa version sans seconde prémisse et que dans le contrôle simple où il faut répondre « non ». Ils en attendent toutefois moins que dans les études verbales, où l’interprétation de la phrase peut aussi favoriser cette réponse.
+
+Ils envisagent deux effets opposés. Dans le montage en Y, la proximité de deux vannes pourrait laisser croire que la même pression les a ouvertes. À l’inverse, la complexité du montage en losange pourrait y provoquer davantage d’erreurs.
 
 ### Q3
 
 #### Solution
 
-L’énoncé indique que l’expérience utilise **des scénarios présentés visuellement**, dont certains servent de contrôles. Pour établir le test, il faut préciser, à l’échelle d’un essai, l’information que voit le participant, la décision qu’il doit prendre et la manière dont sa réponse est enregistrée. La validité de la conclusion se détermine à partir de l’information présentée. La comparaison des réponses entre les scénarios pertinents permet ensuite de confronter les observations aux prédictions.
+Les auteurs répartissent au hasard 401 participants en quatre groupes. Après deux animations de familiarisation avec les vannes et les caches, chacun voit **un seul essai critique**, en Y ou en losange, en version cible ou de référence.
 
-L’ordre de présentation, la consigne exacte, les modalités de réponse et la répartition des essais sont à établir à partir de la section expérimentale de l’article.
+- **En Y**, les vannes sont d’abord fermées, puis masquées. L’eau se met à couler. Il faut donc que les vannes A et B, en série à gauche, soient toutes deux ouvertes ou que C, à droite, soit ouverte. Dans la cible, on découvre A ouverte. B est-elle nécessairement ouverte ?
+- **En losange**, les vannes sont d’abord ouvertes, puis masquées. L’eau ne passe plus. Les deux vannes A et B des branches parallèles se sont fermées ou la vanne C située après leur jonction s’est fermée. Dans la cible, on découvre A fermée. B est-elle nécessairement fermée ?
+
+Les propositions $a$, $b$ et $c$ désignent donc l’ouverture des vannes correspondantes en Y et leur fermeture en losange. Dans les deux versions de référence, A reste cachée. Dans les quatre groupes, la réponse correcte est **non**, car C suffit à expliquer l’observation. Les auteurs comparent les proportions de « oui ». Des contrôles animés puis trois images fixes complètent la tâche.
 
 ### Q4
 
 #### Solution
 
-Le support visuel permet de présenter des relations entre possibilités sans les exprimer sous forme de phrases. Ainsi, **si l’erreur apparaît avec ce support, elle peut se produire sans formulation verbale du problème**. La portée de ce test concerne le format de présentation. Les participants peuvent encore se redire les informations en mots, et les consignes peuvent elles-mêmes recourir au langage.
+Le support visuel permet de présenter des relations entre possibilités sans les exprimer sous forme de phrases. Ainsi, **si l’erreur apparaît avec ce support, elle peut se produire sans formulation verbale du problème**.
+
+Dans la version verbale, le lecteur peut ajouter une information implicite, ou **implicature**. Il peut comprendre que la réalisation de $c$ exclut aussi bien $a$ que $b$. Avec cette interprétation renforcée, apprendre $a$ écarte $c$ et la déduction de $b$ devient valide. L’animation conserve les possibilités logiques tout en réduisant ce risque d’interprétation.
+
+La portée de ce test concerne le format de présentation. Les participants peuvent encore se redire les informations en mots, et les consignes peuvent elles-mêmes recourir au langage. À terme, le dispositif pourrait être adapté aux nourrissons préverbaux ou à d’autres espèces.
 
 ### Q5
 
 #### Solution
 
-Un contrôle se définit **par rapport à un scénario critique et à une explication concurrente**. Un scénario à conclusion valide peut servir à vérifier que les participants comprennent le codage visuel et savent reconnaître une déduction correcte. Un scénario comparable à conclusion également invalide peut contrôler la tendance générale à accepter une conclusion, si le facteur censé déclencher l’illusion y change alors que les autres exigences de la tâche restent comparables. Ces deux comparaisons répondent à des questions différentes sur l’origine des erreurs.
+Un contrôle se définit **par rapport à un scénario critique et à une explication concurrente**.
 
-L’identification des scénarios qui remplissent effectivement ces rôles dépend de la description des conditions dans l’article.
+- Les **références en Y et en losange** conservent chacune le même circuit que leur cible, sans révéler A. Elles permettent de mesurer l’effet de cette information au-delà des biais propres au dessin.
+- Le **losange** est une seconde cible qui permet de tester deux explications possibles de l’erreur en Y. Les trois vannes sont équidistantes et A et B sont sur des branches distinctes. Cela réduit l’association due à leur proximité ou à l’idée qu’une même pression les aurait ouvertes.
+- Les **contrôles animés** vérifient la compréhension. Avec deux voies possibles, en éliminer une impose l’autre (contrôle « oui »). Avec trois voies, en éliminer une en laisse deux et aucune n’est certaine isolément (contrôle « non »). Ce dernier fournit aussi un second taux de référence pour les « oui » injustifiés.
+- Les **trois images fixes** vérifient si les participants savent quand l’eau peut circuler. Les auteurs écartent de l’analyse ceux qui échouent à ces contrôles.
 
 ### Q6
 
 #### Solution
 
-La conclusion empirique reste à établir à partir des résultats de l’article. Si une prédiction annonce un surcroît d’acceptations erronées dans une condition critique, elle est étayée dans la mesure où **l’écart observé avec le témoin approprié va dans le sens prévu et où son incertitude permet cette interprétation**. La présence d’erreurs sur du matériel visuel renseigne sur la possibilité de l’illusion dans ce format. Leur répartition entre conditions permet d’examiner l’explication proposée. Les taux observés et le degré de confirmation des prédictions demandent les données de l’étude.
+Après exclusion de 28 des 401 participants (environ 7 %), l’analyse porte sur 373 personnes. Les réponses erronées en cible atteignent **42 % en losange et 19 % en Y** (figure 8).
+
+- En losange, la cible suscite plus de « oui » que la référence sans révélation de A ($p = 0{,}0032$) et que le contrôle « non » ($p < 0{,}0001$).
+- En Y, elle dépasse le contrôle « non » ($p = 0{,}0011$), mais l’écart avec la référence sans révélation de A n’est pas significatif ($p = 0{,}1386$).
+
+La référence sans révélation de A suscite elle-même plus de « oui » que le contrôle « non ». L’écart est tout juste significatif au seuil de 5 % en losange ($p = 0{,}0481$) et non significatif en Y ($p = 0{,}1410$).
+
+**Les prédictions sont donc partiellement confirmées.** L’illusion persiste avec les images, mais elle est moins fréquente que dans les études verbales où le taux d’erreur dépassait 80 %. Les 23 points d’écart entre les cibles ($p = 0{,}0017$) vont à l’encontre de la conjecture fondée sur la proximité en Y. La complexité du losange est une explication possible. L’interaction entre montage et condition n’est pas significative, ce qui empêche de conclure que révéler A a plus d’effet en losange qu’en Y.
 
 ### Q7
 
 #### Solution
 
+Les auteurs soulignent que **l’animation reste un acte de communication**. Le participant peut juger que l’expérimentateur lui montre A pour l’aider à trancher. On ignore si la même dynamique de questions et de réponses apparaîtrait en l’absence d’intention de communiquer.
+
 Le paradigme visuel autorise une conclusion sur le **format de présentation**, avec une portée plus incertaine sur les représentations mentales des participants. Ceux-ci peuvent reformuler intérieurement les scènes. Des propriétés perceptives comme la saillance ou la disposition des éléments peuvent aussi guider les réponses. L’interprétation dépend donc de la capacité des contrôles à rendre ces facteurs comparables entre scénarios.
 
-Une erreur observée constitue un indice indirect du raisonnement suivi. L’attribution de cette erreur à une dynamique de questions et de réponses demande de mettre cette explication à l’épreuve d’autres stratégies compatibles avec les mêmes réponses. La généralisation dépend aussi des types d’inférences, des stimuli et de la population étudiés. Les limites propres à l’échantillon, aux analyses et aux conditions effectivement réalisées demandent la lecture de l’article.
+Une erreur observée constitue un indice indirect du raisonnement suivi. L’attribution de cette erreur à une dynamique de questions et de réponses demande de mettre cette explication à l’épreuve d’autres stratégies compatibles avec les mêmes réponses. Ainsi, la théorie des modèles mentaux prévoit elle aussi que l’attention se fixe sur une possibilité.
+
+Les taux verbaux proviennent d’autres études. Sans groupe verbal comparable dans cette expérience, on ne peut attribuer au seul langage l’écart entre les taux. Enfin, les deux montages testent la même inférence chez l’adulte. La généralisation à d’autres raisonnements ou à des populations sans langage reste à établir.
 
 ## Bilan
 
-La validité d’une inférence se juge sur les prémisses. L’explication d’une erreur se juge sur un contraste expérimental. Ici, le paradigme visuel permet de tester la portée du mécanisme au-delà du matériel verbal. L’évaluation empirique demande la description des scénarios et leurs résultats.
+La validité d’une inférence se juge sur les prémisses. L’explication d’une erreur se juge sur un contraste expérimental. Ici, le paradigme visuel permet de tester la portée du mécanisme au-delà du matériel verbal. Le surcroît d’erreurs par rapport au contrôle « non » apparaît dans les deux montages. Par rapport à la version où A reste cachée, il n’est statistiquement établi que dans le losange.

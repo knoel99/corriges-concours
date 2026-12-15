@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comporte 38 questions en 4 heures, calculatrice autorisée. La partie I exprime le rayon spectral d’une matrice symétrique à l’aide de sa forme quadratique. La partie II caractérise les matrices de covariance. La partie III réunit ces résultats pour déterminer des combinaisons linéaires de variance maximale.
@@ -15,7 +17,7 @@ On identifie les vecteurs colonnes réels à ceux de $\mathbb R^n$. Une valeur p
 ### Q1
 #### Solution
 
-Si $A=PDP^\top$ avec $D$ diagonale et $P$ orthogonale, alors $D^\top=D$, donc la transposition de ce produit donne $A^\top=A$.
+Supposons $A=PDP^\top$ avec $D$ diagonale et $P$ orthogonale. Puisque $D^\top=D$, la transposition de ce produit donne $A^\top=A$.
 
 Réciproquement, si $A^\top=A$, l’endomorphisme $U\mapsto AU$ est autoadjoint pour le produit scalaire canonique, car $(AU)^\top V=U^\top AV$. Par le théorème spectral, il existe une base orthonormée de vecteurs propres. La matrice $P$ de leurs colonnes est orthogonale et vérifie $AP=PD$, où $D$ est la diagonale des valeurs propres correspondantes. En multipliant à droite par $P^\top$, on obtient $A=PDP^\top$.
 
@@ -89,7 +91,7 @@ $$\boxed{\lambda=\frac{\phi(P_U,P_U)}{\|U\|^2}>0}$$
 ### Q9
 #### Solution
 
-Si $A^p=0_n$ avec $p\ge 1$, alors $A$ n’est pas inversible, sans quoi $A^p$ le serait. Donc 0 est valeur propre. Pour toute valeur propre $\lambda$ de vecteur propre $U$, on a $A^p U=\lambda^p U$. Comme $U\ne 0$, il vient $\lambda^p=0$. Ainsi le spectre est réduit à $\{0\}$ et $\boxed{\rho(A)=0}$.
+Supposons $A^p=0_n$ avec $p\ge 1$. Si $A$ était inversible, $A^p$ le serait aussi. Donc 0 est valeur propre. Pour toute valeur propre $\lambda$ de vecteur propre $U$, on a $A^p U=\lambda^p U$. Comme $U\ne 0$, il vient $\lambda^p=0$. Ainsi le spectre est réduit à $\{0\}$ et $\boxed{\rho(A)=0}$.
 
 ### Q10
 #### Solution
@@ -99,7 +101,7 @@ L’application $f:U\mapsto U^\top U$ est polynomiale en les coordonnées de $U$
 ### Q11
 #### Solution
 
-La sphère $C$ est non vide, fermée d’après Q10, et bornée. Elle est compacte en dimension finie. L’application $U\mapsto |U^\top AU|$ est continue, comme composée d’une fonction polynomiale et de la valeur absolue. **Elle atteint donc un maximum sur $C$.**
+La sphère $C$ est non vide, fermée d’après Q10, et bornée. L’application $U\mapsto |U^\top AU|$ est continue, comme composée d’une fonction polynomiale et de la valeur absolue. Par le théorème des bornes atteintes sur un fermé borné en dimension finie, **elle atteint un maximum sur $C$.**
 
 ### Q12
 #### Solution
@@ -158,12 +160,16 @@ Posons $m=\mathbb E(Y)$ et $Y_c=Y-m$. Le coefficient $(i,j)$ de $Y_cY_c^\top$ es
 
 $$\boxed{\Sigma_Y=\mathbb E(Y_cY_c^\top)}$$
 
-Pour $U$ constant, $\mathbb E(Y+U)=m+U$. Le vecteur centré correspondant est encore $Y_c$, donc $\boxed{\Sigma_{Y+U}=\Sigma_Y}$.
+Pour $U$ constant, chaque composante $Y_i+u_i$ admet pour espérance $m_i+u_i$ par linéarité. Le vecteur centré correspondant est encore $Y_c$. Les produits centrés ont donc les mêmes espérances finies que pour $Y$, d’où $\boxed{\Sigma_{Y+U}=\Sigma_Y}$.
 
 ### Q17
 #### Solution
 
-Les $Y_j$ ont des moments d’ordre deux finis puisque leurs variances et leurs espérances sont définies. Chaque composante de $Z=MY$, combinaison linéaire finie des $Y_j$, est donc de carré intégrable. Elle admet une espérance, et les produits de deux composantes sont intégrables par Cauchy-Schwarz. Par linéarité, $\boxed{\mathbb E(Z)=M\mathbb E(Y)}$.
+Les $Y_j$ ont des moments d’ordre deux finis puisque leurs variances et leurs espérances sont définies. Pour chaque ligne de $M$, on écrit $Z_k=\sum_{j=1}^n m_{k,j}Y_j$. L’inégalité de Cauchy-Schwarz donne, pour chaque issue,
+
+$$|Z_k|^2\le \left(\sum_{j=1}^n m_{k,j}^2\right)\sum_{j=1}^n Y_j^2$$
+
+Ainsi chaque $Z_k$ a un moment d’ordre deux et une espérance finie. L’inégalité $2|Z_kZ_\ell|\le Z_k^2+Z_\ell^2$ assure l’intégrabilité des produits, donc l’existence des covariances. Par linéarité, $\mathbb E(Z_k)=\sum_{j=1}^n m_{k,j}\mathbb E(Y_j)$ pour chaque $k$. On en déduit $\boxed{\mathbb E(Z)=M\mathbb E(Y)}$.
 
 Le vecteur centré de $Z$ est $MY_c$. Les matrices déterministes sortent de l’espérance calculée coefficient par coefficient :
 
@@ -190,7 +196,7 @@ $$\begin{aligned}
 ### Q19
 #### Solution
 
-La $i$-ème valeur propre de $\Sigma_Y$ sur la diagonale de $D$ est le coefficient $(i,i)$ de $\Sigma_X$, soit $\mathbb V(X_i)$. **Toutes les valeurs propres de $\Sigma_Y$ sont donc positives ou nulles.**
+Le coefficient $(i,i)$ de $D$ est une valeur propre de $\Sigma_Y$. D’après Q18, c’est aussi le coefficient diagonal correspondant de $\Sigma_X$, soit $\mathbb V(X_i)$. **Toutes les valeurs propres de $\Sigma_Y$ sont donc positives ou nulles.**
 
 ### Q20
 #### Solution
@@ -256,7 +262,7 @@ $$\boxed{\mathbb V(V_j^\top Y_c)=V_j^\top\Sigma_Y V_j=0}$$
 ### Q27
 #### Solution
 
-La variable $W_j=V_j^\top Y_c$ est centrée par linéarité de l’espérance. Sa variance étant nulle, $\mathbb E(W_j^2)=0$. La variable positive ou nulle $W_j^2$ est donc presque sûrement nulle, soit
+La variable $W_j=V_j^\top Y_c$ est centrée par linéarité de l’espérance. Sa variance étant nulle, $\mathbb E(W_j^2)=0$. Toute valeur non nulle de $W_j$ prise avec une probabilité strictement positive donnerait un terme strictement positif dans cette espérance, dont tous les termes sont positifs ou nuls. Ainsi,
 
 $$\boxed{\mathbb P(V_j^\top Y_c=0)=1}$$
 
@@ -326,7 +332,7 @@ Posons $e=(1,\ldots,1)^\top$. On a $J=ee^\top$, donc $JU=(e^\top U)e$. En partic
 ### Q34
 #### Solution
 
-Par Q32 et Q33, $\Sigma_Y$ agit sur $\mathbb R e$ par multiplication par $\sigma^2[1+(n-1)\gamma]$, et sur $e^\perp$ par multiplication par $\sigma^2(1-\gamma)$. La première valeur dépasse la seconde de $n\sigma^2\gamma>0$. Par Q31, un vecteur unitaire maximisant la variance est donc
+Par Q32 et Q33, $\Sigma_Y$ agit sur $\mathbb R e$ par multiplication par $\sigma^2[1+(n-1)\gamma]$. Sur $e^\perp$, le facteur est $\sigma^2(1-\gamma)$. La première valeur dépasse la seconde de $n\sigma^2\gamma>0$. Par Q31, un vecteur unitaire maximisant la variance est donc
 
 $$\boxed{U_0=\frac{e}{\sqrt n}}$$
 
@@ -346,7 +352,7 @@ On prend $U_0$ maximiseur **sur $C$**, comme en Q31, et on ordonne les valeurs p
 ### Q36
 #### Solution
 
-L’hyperplan $U_0^\perp$ est fermé comme noyau de la forme linéaire continue $U\mapsto U_0^\top U$. Donc $C'=C\cap U_0^\perp$ est compact comme fermé du compact $C$. Il est non vide car $n\ge 2$. La fonction $q_Y$ est continue d’après son expression polynomiale de Q23. **Elle atteint son maximum sur $C'$.**
+L’hyperplan $U_0^\perp$ est fermé comme noyau de la forme linéaire continue $U\mapsto U_0^\top U$. Donc $C'=C\cap U_0^\perp$ est fermé et, puisque $C'\subseteq C$, borné. Il est non vide car $U_0^\perp$ est de dimension $n-1\ge 1$ et contient ainsi un vecteur unitaire. La fonction $q_Y$ est continue d’après son expression polynomiale de Q23. Par le théorème des bornes atteintes, **elle atteint son maximum sur $C'$.**
 
 ### Q37
 #### Solution

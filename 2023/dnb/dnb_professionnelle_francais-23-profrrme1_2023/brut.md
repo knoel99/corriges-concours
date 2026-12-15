@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-La rédaction du DNB série professionnelle dure 1 h 30 et compte pour 40 points. Le candidat traite un seul des deux sujets sur une copie distincte et anonyme. Le dictionnaire de langue française ou bilingue est autorisé. L’imagination demande une scène de retrouvailles ou de séparation à partir des personnages du tableau *Locomotive* d’Edward Hopper (1944), avec le lexique des émotions. La réflexion invite à expliquer l’importance de se raconter, en prenant appui, entre autres, sur l’extrait de *W ou le souvenir d’enfance* de Georges Perec (1975).
+La rédaction du DNB série professionnelle dure 1 h 30 et compte pour 40 points. Le candidat traite un seul des deux sujets sur une copie distincte et anonyme. Le dictionnaire de langue française ou bilingue est autorisé. L’imagination demande une scène de retrouvailles ou de séparation à partir des personnages du document B, avec le lexique des émotions. La légende du sujet attribue *Locomotive* (1944) à Edward Hopper. La réflexion invite à expliquer l’importance de se raconter. Le candidat peut notamment s’appuyer sur l’extrait de *W ou le souvenir d’enfance* de Georges Perec (1975).
 
 **Sujet d’imagination**
 

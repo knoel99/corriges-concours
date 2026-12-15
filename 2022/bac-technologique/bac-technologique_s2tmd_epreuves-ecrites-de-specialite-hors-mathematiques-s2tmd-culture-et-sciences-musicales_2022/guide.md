@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 11 mai 2022 dure quatre heures, sans calculatrice ni document personnel. Les trois premières parties suivent un calendrier d’écoute imposé. La quatrième met en jeu le rapport entre le langage d’une œuvre, les choix de l’artiste et les conditions d’écoute.
@@ -33,19 +35,21 @@ Durant les trois minutes de lecture initiale, repérer les portées et les limit
 
 **Le mouvement commence en fa majeur et à 6/8.** À la première mesure, le violon I donne deux la en croches, séparés par un demi-soupir, puis sol–si♭–sol en trois croches liées. En dessous, la disposition de l’accord de fa majeur se lit de la basse vers le haut, fa au violoncelle, do à l’alto, fa au violon II et la au violon I. La noire pointée de l’accompagnement au second groupe confirme l’organisation en deux temps de trois croches. La partie d’alto est écrite en clé de sol sur cette feuille.
 
+Dans le relevé, **do3** désigne le do central du piano, sur la première ligne supplémentaire sous la portée en clé de sol.
+
 | Portée et mesures de la page 3 | Restitution et vérification |
 | --- | --- |
-| Violon I, mesure 3 | La croche de la puis le silence de double croche occupent le début. Les deux croches de do sous une liaison et détachées sont à la fin. L’espace à compléter vaut cinq doubles croches. Le violon II fait entendre, sur une écriture intacte au même endroit, trois doubles croches dirigées vers une croche. Ce patron et la liaison de l’élan à sa note d’arrivée sont des repères pour relever le violon I. |
-| Violon I, mesures 4 et 5 | À la mesure 4, le do et le demi-soupir sont suivis d’une croche et de trois croches ligaturées. À la mesure 5, le début comporte une noire, une double croche et deux triples croches, puis une croche. Il reste ensuite le silence de double croche et le groupe de trois doubles croches imprimés. Pour remettre les têtes, relever la direction et l’intervalle entre les attaques en conservant les hampes et les liaisons. |
-| Violon II, mesure 6 | Après le demi-soupir et le silence de double croche, la lacune vaut de nouveau cinq doubles croches. Les deux dernières croches de do sont déjà écrites. À cette mesure, la figure intacte du violon I donne un modèle rythmique de trois doubles croches suivies d’une croche et fournit des repères de placement. |
-| Violoncelle, mesure 8 | Compléter les têtes de la noire et des deux croches suivantes. Les deux demi-soupirs ferment la mesure. Vérifier le registre grave en suivant le violoncelle dès la mesure précédente, puis en retrouvant ses notes aiguës déjà notées à la mesure 9. |
-| Violon I, mesure 10 | Reporter la nuance entendue au début de ce passage. Prendre les indications piano des mesures 9 et 11 comme points de comparaison et tenir compte des autres parties à la même attaque. |
+| Violon I, mesure 3 | La croche de la puis le silence de double croche occupent le début. Les deux croches de do sous une liaison et détachées sont à la fin. L’espace à compléter vaut cinq doubles croches. **Do3–fa3–la3** en doubles croches, puis **do4** en croche, les quatre notes sous une même liaison. Le violon II joue simultanément le même rythme sur la2–do3–fa3–la3. |
+| Violon I, mesures 4 et 5 | À la mesure 4, après le do4 et le demi-soupir, **do4–ré4–mi4–fa4** en croches. À la mesure 5, **do4** noire, **si♭3** double croche trillée, **la3–si♭3** en triples croches, puis **la3** croche. Il reste ensuite le silence de double croche et le groupe de trois doubles croches imprimés. Les violons progressent en tierces parallèles sur les trois dernières croches de la mesure 4. |
+| Violon II, mesure 6 | Après le demi-soupir et le silence de double croche, la lacune vaut de nouveau cinq doubles croches. On retrouve le motif du violon I de la mesure 3. **Do3–fa3–la3** en doubles croches, puis **do4** en croche, les quatre notes sous une même liaison. Les deux dernières croches de do sont déjà écrites. |
+| Violoncelle, mesure 8 | **Sol2** noire, puis **sol1–do2** en croches. Le violoncelle descend d’une octave, puis monte d’une quarte. Les deux demi-soupirs ferment la mesure. |
+| Violon I, mesure 10 | **Forte** (*f*) dès la première note, entre les indications *piano* des mesures 9 et 11. |
 | Violoncelle, mesure 11 | Le premier fa appelle un **dièse** dans la lecture harmonique la plus cohérente. Sur la première attaque, les autres parties donnent do, la et mi♭. Fa♯ complète leur accord de septième diminuée. Sur l’attaque suivante, la basse monte au sol et les autres voix convergent vers sol et si♭. La résolution attendue de la sensible fa♯ appuie cette restitution. |
-| Violon I, mesure 12 | Relever une mesure entière, avec phrasé. Comprendre d’abord le passage de la sonorité de mi♭ au ré avec fa♯ que jouent les autres parties. Utiliser ces deux appuis harmoniques pour vérifier les points d’arrivée du violon. |
-| Violon II, mesure 12 | Reporter la nuance demandée en suivant la dynamique de cette partie entre le piano de la mesure 11 et les indications du système à la mesure 13. Les écarts de registre entre instruments peuvent modifier la perception de l’intensité. |
-| Violoncelle, mesures 14 et 15 | Remettre les deux têtes de croches à la mesure 14 et la première tête manquante à la mesure 15. Aux deux attaques de la mesure 14, les voix supérieures contiennent successivement ré–fa♯–la et do–sol. L’écoute de la basse distingue les différentes positions que ces sons permettent. |
+| Violon I, mesure 12 | Sous une même liaison, **ré4** noire, **do4** double croche pointée et **sol3** triple croche. Puis **la3** croche, un quart de soupir et **ré3–fa♯3–la3** en doubles croches, sous une liaison qui va jusqu’au ré4 initial de la mesure 13. Le premier temps vaut douze triples croches (8 + 3 + 1), le second également (4 + 2 + 6). |
+| Violon II, mesure 12 | **Pianissimo** (*pp*) dès le sol initial, après le *piano* de la mesure 11. |
+| Violoncelle, mesures 14 et 15 | **Ré2** puis **mi2** en croches, chacun sur un début de temps à la mesure 14, puis **fa2** en croche au début de la mesure 15. Aux deux attaques de la mesure 14, les voix supérieures contiennent successivement ré–fa♯–la et do–sol. |
 
-**Une mesure de 6/8 comporte deux temps de noire pointée.** Pour placer une figure rapide, subdiviser chaque temps en trois croches, puis chaque croche en deux doubles croches. L’addition donne les durées disponibles. Pour retrouver les notes, chanter mentalement la dernière hauteur imprimée de la voix demandée, suivre sa ligne, puis vérifier les arrivées avec la basse et les autres instruments. L’enregistrement de l’épreuve est nécessaire pour contrôler les hauteurs, l’articulation et les nuances effacées que la feuille laisse ouvertes.
+**Une mesure de 6/8 comporte deux temps de noire pointée.** Pour placer une figure rapide, subdiviser chaque temps en trois croches, puis chaque croche en deux doubles croches. L’addition donne les durées disponibles. Pour retrouver les notes, chanter mentalement la dernière hauteur imprimée de la voix demandée, suivre sa ligne, puis vérifier les arrivées avec la basse et les autres instruments.
 
 > [!METHODE]
 > Exploiter les cinq écoutes successivement pour repérer la pulsation, inscrire les emplacements rythmiques, relever le contour du violon, relever la basse, puis vérifier les altérations, les nuances et les liaisons. Réserver une marque au brouillon pour un intervalle qui reste à confirmer.
@@ -53,6 +57,8 @@ Durant les trois minutes de lecture initiale, repérer les portées et les limit
 ## Deuxième partie — Commentaire comparé de deux extraits d’œuvres enregistrées
 
 Les deux extraits durent 3 min 26 s et 2 min 07 s et sont diffusés l’un après l’autre à chaque écoute. Les silences intermédiaires de quatre minutes servent à garder une trace des repères sonores. Il reste environ vingt-cinq minutes après la dernière diffusion.
+
+L’extrait de 2 min 07 de l’*Air des Janissaires* n’est pas joint au sujet écrit. La comparaison s’appuie sur les caractéristiques documentées de la tradition interprétée par l’ensemble d’Erguner. Le détail des entrées instrumentales dans l’extrait reste à vérifier à l’écoute.
 
 ### Q1
 
@@ -64,19 +70,19 @@ Les deux extraits durent 3 min 26 s et 2 min 07 s et sont diffusés l’un aprè
 
 #### Solution
 
-L’ouverture de *L’Enlèvement au sérail*, écrite par Mozart en 1782, introduit l’histoire de Belmonte et de Konstanze, retenue au palais du pacha Selim. L’*Air des Janissaires*, dans la version dirigée par Kudsi Erguner que présente l’énoncé, relève d’une tradition militaire ottomane associée aux soldats d’élite de l’infanterie. Comment une qualité commune, l’éclat des attaques, peut-elle recevoir une valeur différente selon la musique et son public ?
+L’ouverture de *L’Enlèvement au sérail* de Mozart, créée avec l’opéra en 1782, introduit l’histoire de Belmonte et de Konstanze, retenue au palais du pacha Selim. L’*Air des Janissaires*, dans la version dirigée par Kudsi Erguner que présente l’énoncé, relève d’une tradition militaire ottomane associée aux soldats d’élite de l’infanterie. Comment une qualité commune, l’éclat des attaques, peut-elle recevoir une valeur différente selon la musique et son public ?
 
 Le Presto de l’ouverture repose sur des phrases brèves et des oppositions dynamiques. En ut majeur, les réponses de l’orchestre mobilisent la grosse caisse, les cymbales et le triangle. Leur attaque nette marque certains moments de la phrase et donne au tutti une couleur *alla turca*. L’Andante central en ut mineur introduit un chant plus retenu, dont le caractère s’entend d’autant mieux que le Presto revient. La percussion concourt ainsi au relief de la forme tout en évoquant, pour le public de l’opéra, le monde du sérail.
 
-La musique du *mehter*, ensemble militaire ottoman, associe traditionnellement des vents projetant la mélodie et des percussions. Une pulsation commune peut ordonner une marche, un appel répété signaler une présence et l’éclat de l’ensemble solenniser une cérémonie. Pour rattacher ces fonctions à l’*Air des Janissaires* dirigé par Erguner, on suit à l’écoute la succession des motifs et la place réelle des accents, puis on vérifie le timbre que l’on a cru reconnaître. À partir des éléments documentés, **la comparaison porte sur le rôle de l’accent et de la percussion dans l’organisation du temps et dans la représentation du caractère martial**.
+Dans l’*Air des Janissaires*, l’ensemble de l’armée de la République turque dirigé par Erguner fait revivre la tradition du *mehter*, ensemble militaire ottoman. Dans cette tradition, les cymbales participent avec les tambours à l’énoncé d’un cycle rythmique appelé *usul*. **Le retour des mêmes frappes permet aux musiciens de se situer dans le cycle. Chez Mozart, l’entrée soudaine des cymbales surprend l’auditeur et souligne la réponse de l’orchestre.**
 
-| Axe de comparaison | Dans l’écriture de Mozart | À relever dans l’Air diffusé |
+| Axe de comparaison | Dans l’écriture de Mozart | Dans la tradition du *mehter* reprise par Erguner |
 | --- | --- | --- |
-| Rythme | Figures brèves incisives et accents qui font ressortir les réponses orchestrales. | Repérer les retours d’une formule rythmique et son rapport à la pulsation. |
-| Timbre et texture | Contrastes entre passages légers et tutti colorés par les percussions. | Relever la relation entre la ligne mélodique et les percussions, ainsi que les changements de densité. |
-| Fonction | Ouverture de théâtre et évocation ottomane dans le goût des turqueries viennoises. | Relier les procédés relevés à une fonction martiale ou cérémonielle, puis tenir compte de la présentation enregistrée du répertoire. |
+| Rythme | Le motif initial de quatre mesures, joué *piano* aux cordes, se répète avant la réponse *forte* du tutti. Les percussions soulignent ce contraste. | Les frappes des tambours et des cymbales ponctuent le cycle qui sert de repère à la mélodie. |
+| Timbre et texture | Le piccolo renforce l’aigu au-dessus de la grosse caisse, des cymbales et du triangle. Dans l’Andante, les violons annoncent l’air de Belmonte. | Le timbre perçant de la *zurna*, instrument à anche double, permet à la mélodie de se détacher au-dessus des percussions. |
+| Fonction | L’ouverture évoque le sérail pour un public de théâtre sensible à la mode des turqueries. | La puissance sonore affirme la présence du groupe lors des marches et des cérémonies. L’enregistrement fait aussi découvrir ce répertoire hors de ce cadre. |
 
-Pour un public viennois du XVIIIe siècle, ces timbres peuvent donner au spectacle la saveur d’une mode. Dans un cadre militaire et cérémoniel ottoman, la force sonore peut avoir une valeur de coordination et de représentation du pouvoir. Dans une écoute enregistrée, elle devient aussi une qualité de timbre et d’interprétation à apprécier pour elle-même. **Les deux extraits montrent comment l’usage et les attentes du public orientent le goût pour des procédés sonores apparentés.** L’écoute de l’Air est nécessaire pour compléter ce commentaire par des repères précis propres à l’extrait.
+Pour un public viennois du XVIIIe siècle, ces timbres peuvent donner au spectacle la saveur d’une mode. Dans un cadre militaire et cérémoniel ottoman, la force sonore peut avoir une valeur de coordination et de représentation du pouvoir. Dans une écoute enregistrée, elle devient aussi une qualité de timbre et d’interprétation à apprécier pour elle-même. **Les deux extraits montrent comment l’usage et les attentes du public orientent le goût pour des procédés sonores apparentés.**
 
 > [!METHODE]
 > Organiser le commentaire par propriétés communes et les comparer dans les deux extraits. Pour chaque rapprochement, associer un fait audible, son effet et son rôle. Une ressemblance de timbre permet de parler d’évocation ou de stylisation. Pour établir une filiation avec un air particulier, il faut une attestation d’emprunt.
@@ -97,7 +103,7 @@ La partition de *L’Oiseau prophète*, septième des *Scènes de la forêt*, op
 
 **La pièce est en sol mineur.** L’armure commune à sol mineur et à si♭ majeur s’accorde avec l’arpège mélodique de l’anacrouse et la basse de sol des premières mesures. Le retour de l’arpège de sol mineur à la fin de la pièce confirme cette tonalité principale.
 
-Le degré s’obtient à partir de la fondamentale de l’accord. Le chiffrage dépend de la note de basse. Une triade en position fondamentale se chiffre `5`, une triade avec sa tierce à la basse se chiffre `6`. Pour la septième de dominante sur sa fondamentale, le chiffrage `+7` signale la fonction de sensible et la septième.
+Le degré s’obtient à partir de la fondamentale de l’accord. Le chiffrage dépend de la note de basse. Une triade en position fondamentale se chiffre `5`, une triade avec sa tierce à la basse se chiffre `6`. Pour la septième de dominante sur sa fondamentale, on écrit `7/+` avec le 7 au-dessus du signe +. Le 7 désigne la septième et le + la tierce de l’accord, sensible de la tonalité.
 
 | Emplacement | Fonction et chiffrage | Lecture de la figure |
 | --- | --- | --- |
@@ -107,7 +113,7 @@ Le degré s’obtient à partir de la fondamentale de l’accord. Le chiffrage d
 | Mesure 2, temps 1 et 2 | i de sol mineur, `5` sur l’arpège. | Même basse de sol et même appoggiature do♯–ré qu’au début de la mesure 1, avec arrivée sur ré dans l’aigu au deuxième temps. |
 | Mesure 2, temps 4 et mesure 3, temps 1 | i de sol mineur prolongé mélodiquement, sans chiffrage de renversement. | La main droite fait ré–do–si♭–sol puis répète le dessin une octave plus bas. Le do naturel relie ré à si♭ par degré conjoint. |
 | Mesure 3, temps 2 et 3 | vii° de fa, `6`, accord de sensible de la dominante de si♭. | La main gauche tient sol–si♭, que complète le mi♮ de la main droite. Mi–sol–si♭ est l’accord diminué fondé sur mi, et sol en est la tierce. Ré♯, avant mi♮ à chacun des deux temps, est une appoggiature inférieure. |
-| Mesure 3, temps 4 | V avec septième de si♭ majeur, `+7`. | La basse passe sur fa. La et mi♭ annoncent la fonction de dominante. Le ré naturel aigu retarde l’arrivée sur do, la quinte de l’accord. |
+| Mesure 3, temps 4 | V avec septième de si♭ majeur, `7/+`. | La basse passe sur fa. La est la sensible de si♭ majeur et mi♭ la septième de l’accord. Le ré naturel aigu est une appoggiature supérieure de do, la quinte de l’accord. |
 | Mesure 4, temps 1 et 2 | I de si♭ majeur, `5` sur l’arpège. | L’arrivée de si♭ à la basse répond à la dominante précédente. Do♯ se résout sur ré, puis la figure expose fa, si♭ puis ré. Les fa et ré de la main gauche au deuxième temps restent dans la même harmonie. |
 
 Le troisième temps des mesures 1 et 2 est un silence des deux mains. De la mesure 3 à la mesure 4, on entend une attraction momentanée de fa puis la résolution de la septième de dominante sur si♭ majeur, relatif de sol mineur. Le mi♮ fait entendre l’attraction de fa, tandis que le la et le mi♭ de la septième de dominante tendent vers si♭ et ré.
@@ -179,7 +185,7 @@ La citation inscrit ces débats dans une histoire plus longue. Un quatuor de Hay
 
 Le *Prélude en mi mineur* op. 28 n° 4 de Frédéric Chopin appartient au recueil publié en 1839. Son allure lente met en valeur un chant de la main droite, avec des notes répétées autour du si et de brefs mouvements conjoints. À la main gauche, les accords reviennent en croches régulières. Le mouvement chromatique d’une voix de l’accord transforme la couleur de l’ensemble, même quand la mélodie reste sur le même son. Une tierce, une note retenue ou un frottement provisoire peuvent ainsi changer la tension d’une phrase que le rythme d’accompagnement semble stabiliser.
 
-Le langage reste tonal, comme le montre la cadence qui ramène au mi mineur. **La liberté de Chopin consiste à organiser une grande partie du mouvement expressif à l’intérieur des accords**, par les glissements de demi-ton, et à en faire le principe d’une pièce très brève. Dans le cycle des vingt-quatre préludes, cette page a une trajectoire propre et une fin qui achève sa tension. À l’échelle d’une copie, décrire la tenue de la note mélodique en regard du changement d’accord suffit à montrer l’effet recherché.
+Le langage reste tonal, comme le montre la cadence qui ramène au mi mineur. **La liberté de Chopin consiste à organiser une grande partie du mouvement expressif à l’intérieur des accords**, par les glissements de demi-ton, et à en faire le principe d’une pièce très brève. À l’époque, le prélude sert encore souvent à installer la tonalité avant de jouer une autre œuvre. Dans le cycle des vingt-quatre préludes, cette page a une trajectoire propre et une fin qui achève sa tension.
 
 ### Q3
 

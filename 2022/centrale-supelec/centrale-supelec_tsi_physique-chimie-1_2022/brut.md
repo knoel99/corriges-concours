@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve, d'une durée de 4 heures avec calculatrice autorisée, suit la conversion d'énergie dans le projet KRUSTY. Les 53 questions portent successivement sur le cœur du réacteur (Q1–Q14), le sodium utilisé pour transporter la chaleur (Q15–Q29), le moteur Stirling (Q30–Q40) et la conversion du travail en électricité (Q41–Q53). Dans l'extrait fourni, les graduations de la figure B sont lisibles, mais pas la courbe nécessaire à la mesure de Q31.
+L'épreuve, d'une durée de 4 heures avec calculatrice autorisée, suit la conversion d'énergie dans le projet KRUSTY. Les 53 questions portent successivement sur le cœur du réacteur (Q1–Q14), le sodium utilisé pour transporter la chaleur (Q15–Q29), le moteur Stirling (Q30–Q40) et la conversion du travail en électricité (Q41–Q53).
 
 ## Partie I — Le cœur du réacteur
 
@@ -187,7 +189,7 @@ Pour Q22, la loi de Hess donne $\Delta_rH^\circ=2\Delta_fH^\circ(\mathrm{H_2O}_{
 
 ### Q25
 #### Solution
-Pour compter les ions d'une maille cubique, on pondère les sites de sommet par $1/8$, d'arête par $1/4$, de face par $1/2$ et les sites intérieurs par 1. Les positions de la figure 6 ne sont pas lisibles dans l'extrait. Le rapport est néanmoins imposé : la neutralité exige **deux ions $\mathrm{Na^+}$ pour un ion $\mathrm{O^{2-}}$**, d'où l'oxyde **$\mathrm{Na_2O}$**.
+Dans la figure 6, les ions oxyde occupent les huit sommets et les six centres de faces. Un sommet est partagé entre huit mailles et une face entre deux, ce qui donne $8\times\frac18+6\times\frac12=4$ ions $\mathrm{O^{2-}}$ par maille. Les huit ions $\mathrm{Na^+}$ sont à l'intérieur et comptent chacun pour un. Le rapport est donc de deux ions sodium par ion oxyde, d'où **$\mathrm{Na_2O}$**.
 
 ### Q26
 #### Solution
@@ -221,15 +223,15 @@ Il s'agit d'une **oxydation à l'anode**. Le gaz verdâtre est le **dichlore**.
 
 ### Q30
 #### Solution
-La détente chaude se fait à une pression en moyenne supérieure à celle de la compression froide. Le cycle se parcourt donc dans le **sens horaire** dans le plan d'abscisse $V$ et d'ordonnée $p$. Le travail indiqué fourni par le gaz, $\oint p\,\mathrm dV$, est positif : **le cycle est moteur**.
+Sur la figure B, la flèche de la branche haute indique une détente vers les volumes croissants et celle de la branche basse une compression. Le cycle se parcourt donc dans le **sens horaire** dans le plan d'abscisse $V$ et d'ordonnée $p$. Le travail indiqué fourni par le gaz, $\oint p\,\mathrm dV$, est positif : **le cycle est moteur**.
 
 ### Q31
 #### Solution
 Le travail net fourni est l'aire intérieure à la boucle :
 
-$$\boxed{W_{\mathrm{fourni}}=\int_{V_{\min}}^{V_{\max}}\big[p_{\mathrm{détente}}(V)-p_{\mathrm{compression}}(V)\big]\,\mathrm dV}$$
+$$\boxed{W_{\mathrm{fourni}}=\int_{V_{\min}}^{V_{\max}}\big[p_{\text{détente}}(V)-p_{\text{compression}}(V)\big]\,\mathrm dV}$$
 
-On peut compter les carreaux intérieurs ou intégrer par trapèzes l'écart entre les branches. Une unité sur chacune des échelles indiquées représente un produit $10^5\ \mathrm{Pa}\times10^{-3}\ \mathrm{m^3}=100\ \mathrm J$. **Sans le tracé de la boucle réelle, les graduations seules ne donnent pas de valeur numérique du travail.**
+Un petit carreau de la figure B mesure $10^{-4}\ \mathrm{m^3}$ de large et $10^5\ \mathrm{Pa}$ de haut, soit $10\ \mathrm J$. La boucle couvre environ 13,5 petits carreaux, en tenant compte des carreaux partiels. Le travail fourni est donc **d'environ $135\ \mathrm J$ par cycle**.
 
 ### III.B — Modélisation du cycle
 
@@ -245,6 +247,21 @@ Les points à placer sur la figure B sont :
 | 4 | $V_1$ | $nRT_3/V_1$ |
 
 **Tracer** $1\to2$ vers la gauche sur l'hyperbole froide, $2\to3$ verticalement vers le haut, $3\to4$ vers la droite sur l'hyperbole chaude et $4\to1$ verticalement vers le bas. L'hyperbole chaude est au-dessus de l'hyperbole froide.
+
+Sur la figure B, placer les isochores à $V_2\simeq2{,}2\times10^{-3}\ \mathrm{m^3}$ et $V_1\simeq2{,}8\times10^{-3}\ \mathrm{m^3}$. L'allure du cycle est donnée ci-dessous, sans échelle.
+
+```text
+p
+↑
+│   3 ●╲
+│     ↑ ╲
+│     │  ╲____ → ____● 4
+│     │              ↓
+│   2 ●╲             │
+│       ╲_____ ← ____● 1
+└─────┴──────────────┴──→ V
+      V₂             V₁
+```
 
 ### Q33
 #### Solution
@@ -302,13 +319,13 @@ $$\boxed{\eta_{\mathrm C}=1-\frac{T_1}{T_3}}$$
 #### Solution
 Un régénérateur idéal rend au gaz, en $2\to3$, toute la chaleur stockée en $4\to1$. Le travail du cycle ne change pas, mais la seule chaleur prélevée à la source chaude extérieure est désormais $Q_{34}$. Donc
 
-$$\boxed{\eta_{\mathrm{rég}}=\frac{nR(T_3-T_1)\ln r}{nRT_3\ln r}=1-\frac{T_1}{T_3}}$$
+$$\boxed{\eta_{\text{rég}}=\frac{nR(T_3-T_1)\ln r}{nRT_3\ln r}=1-\frac{T_1}{T_3}}$$
 
 **Le rendement atteint celui de Carnot.**
 
 ### Q40
 #### Solution
-Avec $T_3=913{,}15\ \mathrm K$ et $T_1=333{,}15\ \mathrm K$, on trouve $\eta_{\mathrm C}\simeq0{,}635$. Le rendement réel est compris entre $0{,}30\eta_{\mathrm C}$ et $0{,}50\eta_{\mathrm C}$. La conversion mécanique-électrique étant supposée parfaite, $P_{\mathrm{chaud}}=P_{\mathrm{élec}}/\eta_{\mathrm{réel}}$. Pour les deux moteurs ensemble :
+Avec $T_3=913{,}15\ \mathrm K$ et $T_1=333{,}15\ \mathrm K$, on trouve $\eta_{\mathrm C}\simeq0{,}635$. Le rendement réel est compris entre $0{,}30\eta_{\mathrm C}$ et $0{,}50\eta_{\mathrm C}$. La conversion mécanique-électrique étant supposée parfaite, $P_{\mathrm{chaud}}=P_{\text{élec}}/\eta_{\text{réel}}$. Pour les deux moteurs ensemble :
 
 $$\frac{180\ \mathrm W}{0{,}50\eta_{\mathrm C}}\le P_{\mathrm{chaud}}\le\frac{180\ \mathrm W}{0{,}30\eta_{\mathrm C}}$$
 
@@ -332,7 +349,17 @@ Le vecteur longueur doit toujours être orienté dans le sens de référence du 
 
 ### Q43
 #### Solution
-Avec $N$ en haut, $M$ en bas, $\vec v$ suivant $+\vec e_x$ et $\vec B$ suivant $+\vec e_z$, le produit $\vec v\times\vec B$ est dirigé vers $-\vec e_y$. **Sur la barre, flécher la f.é.m. et le courant de $N$ vers $M$ ; flécher la force de Laplace vers la gauche**, suivant $-\vec e_x$. Le courant revient par le rail inférieur, la résistance puis le rail supérieur. On choisit pour la suite le sens $N\to M$ comme référence positive sur la barre.
+Quand la tige avance, l'aire du circuit augmente et le flux du champ orienté vers $+\vec e_z$ augmente. D'après la loi de Lenz, le courant induit crée un champ vers $-\vec e_z$ à travers la boucle. Il circule donc dans le sens horaire vu depuis $+Oz$.
+
+**Sur la barre, la f.é.m. et le courant sont orientés de $N$ vers $M$.** Ce sens est pris comme référence positive pour la suite. La force de Laplace donnée par Q42 est alors dirigée vers la gauche, suivant $-\vec e_x$.
+
+```text
+     ┌──────→───────● N
+     ↑              │
+    [R]       F_L ← │   ↓ e(t)   ↓ i(t)
+     │              │
+     └──────←───────● M
+```
 
 ### IV.B — Étude temporelle
 
@@ -376,14 +403,17 @@ $$\boxed{v(t)=v_\infty\big(1-\mathrm e^{-t/\tau}\big)}$$
 
 ```text
 v/v∞
-1     | - - - - - - - - - - - - - - -  asymptote
-      |                   __________
-      |             _____/
-0,632 |         ●--´
-      |      .´ :
-      |   .´    :
-0     +---------|--------------------→ t
-                τ
+1     │ - - - - - - - - - - - - - - - - -   asymptote
+      │                           · · · ·
+      │                   · · · ·
+      │             · · ·
+0,632 │          ●
+      │       ·  :
+      │     ·    :
+      │   ·      :
+      │ ·        :
+0     ●──────────┼───────────────────────→ t
+                 τ
 ```
 
 La tangente à l'origine, de pente $F/m$ sur le graphe de $v$, coupe l'asymptote à l'abscisse $\tau$. La croissance vers une vitesse limite est **conforme à Q41**.

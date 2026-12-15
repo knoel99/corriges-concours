@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Trois constructions répondent à trois questions distinctes : comment **réduire le nombre d'états** d'un automate déterministe, comment **décrire tous les chemins** d'un automate par une expression rationnelle, comment **lire une expression** à l'aide d'un petit automate non déterministe ?
@@ -315,7 +317,7 @@ let numero l =
 0 code l'ensemble vide. Si $q$ est nouveau, son bit vaut 0 ; ajouter $2^q$ le met à 1 sans modifier aucun autre bit. Si $q$ a déjà été rencontré, l'accumulateur est laissé inchangé. Cet invariant prouve la correction à chaque étape et donne, sur la liste de l'énoncé, $2^1+2^2+2^5=38$.
 
 > [!PIEGE]
-> Additionner deux fois $2^q$ ne code pas deux fois le même état : la retenue créerait le bit de l'état suivant.
+> Si le bit de rang $q$ vaut déjà 1, ajouter $2^q$ le remet à 0 et propage une retenue vers les rangs supérieurs.
 
 ### Q21
 > [!INDICATION]
@@ -419,13 +421,15 @@ let determinise a =
 
 #### Solution
 
-Notons $N$ le nombre de parties accessibles et $m$ le nombre de transitions d'entrée. La pile donne lieu à $N$ traitements, pas à $2^n$ traitements systématiques. Chacun demande :
+Notons $N$ le nombre de parties accessibles. Les longueurs des listes d'états initiaux, d'états finaux et de transitions sont respectivement $\ell_I$, $\ell_F$ et $\ell_T$. La pile donne lieu à $N$ traitements, pas à $2^n$ traitements systématiques. Chacun demande les opérations suivantes.
 
-- un parcours des $m$ transitions avec opérations arithmétiques en temps constant ;
-- un parcours éventuel des états finaux, soit au plus $n$ tests ;
+- un parcours des $\ell_T$ entrées de la liste des transitions avec opérations arithmétiques en temps constant ;
+- un parcours des états finaux, soit au plus $\ell_F$ tests ;
 - deux appels à `inscrire`, chacun dominé par une recherche parmi au plus $N$ couples.
 
-La construction de la partie initiale et sa première inscription prennent $O(1+n)$. Le coût total est en $O(1+n+N(m+n+N))$. Pour chaque paire ordonnée d'états, il y a au plus deux transitions, une par lettre. Avec les listes représentant les ensembles de l'automate sans répétition, $m\leq2n^2$, d'où
+La construction de la partie initiale et sa première inscription prennent $O(1+\ell_I)$. Le coût total est en $O\bigl(1+\ell_I+N(\ell_T+\ell_F+N)\bigr)$.
+
+Si les listes codent les ensembles sans répétition, $\ell_I$ et $\ell_F$ sont majorées par $n$. Pour chaque paire ordonnée d'états, il y a au plus deux transitions, une par lettre. On a donc $\ell_T\leq2n^2$, d'où
 
 $$\boxed{O\bigl(N(n^2+N)\bigr)}.$$
 
@@ -487,7 +491,7 @@ let minimal a =
 
 Pour comprendre la minimalité, partons d'un déterministe complet reconnaissant $L$. Si deux préfixes y atteignent le même état, la décision pour tout suffixe ultérieur est identique ; les deux quotients sont donc égaux. Il faut par conséquent **au moins un état par quotient distinct**. Dans le déterministe accessible construit ici, $(*)$ assure en outre qu'un même quotient ne peut être représenté par deux états différents. La borne inférieure est atteinte.
 
-Cette affirmation concerne les **déterministes complets**, puisque notre déterminisation conserve le puits vide quand il est accessible. L'appel est écrit comme le demande l'énoncé : pour une exécution dépassant 20 états intermédiaires à coder, il faudrait changer de représentation des parties.
+Cette affirmation concerne les **déterministes complets**, puisque notre déterminisation conserve le puits vide quand il est accessible. Le code reprend la représentation des parties de Q19–Q24. On fait abstraction de la taille des automates intermédiaires, comme demandé.
 
 ## Partie II — Expression rationnelle associée à un automate
 
@@ -557,13 +561,13 @@ Une itération quelconque de mots du langage vide ou réduit au mot vide ne peut
 
 ### Q33
 > [!INDICATION]
-> Partir du $\varnothing$ terminal de la branche de droite. À quelles conditions son père, puis son grand-père, peuvent-ils disparaître ?
+> Partir de l'expression du langage vide au bout de la branche de droite. À quelles conditions son père, puis son grand-père, peuvent-ils disparaître ?
 
 #### Solution
 
-La concaténation la plus profonde est $b\cdot\varnothing$ ; une application de la règle absorbante la remplace par $\varnothing$. Une nouvelle concaténation de la même forme est alors exposée. On répète l'opération jusqu'à ce que les $n$ nœuds de concaténation aient été éliminés. Il reste $a+\varnothing$, réduit par la règle d'union.
+Notons $\mathsf{Vide}$ l'expression du langage vide. La concaténation la plus profonde est $b\cdot\mathsf{Vide}$. Une application de la règle absorbante la remplace par $\mathsf{Vide}$. Une nouvelle concaténation de la même forme est alors exposée. On répète l'opération jusqu'à ce que les $n$ nœuds de concaténation aient été éliminés. Il reste $a+\mathsf{Vide}$, réduit par la règle d'union.
 
-Cela fait **$n+1$ applications**. Ce compte est nécessaire : avant que son fils droit soit devenu $\varnothing$, aucune des concaténations supérieures ne peut être éliminée par les règles autorisées. Il faut ensuite une règle distincte pour le nœud d'union.
+Cela fait **$n+1$ applications**. Avant que son fils droit soit devenu $\mathsf{Vide}$, aucune des concaténations supérieures ne peut être éliminée par les règles autorisées. Il faut ensuite une règle distincte pour le nœud d'union.
 
 ### Q34
 > [!INDICATION]
@@ -602,7 +606,7 @@ let somme (a : mat) (b : mat) =
     Array.mapi (fun j e -> Union (e, b.(i).(j))) ligne) a
 ```
 
-Le `mapi` extérieur fournit l'indice de ligne ; le `mapi` intérieur fournit l'indice de colonne et l'entrée de `a`. Les entrées peuvent être de grandes expressions : `Union` n'en construit pas des copies, mais un nœud ayant ces entrées pour fils. Pour $n$ lignes et $p$ colonnes de dimensions positives, le coût est donc **$O(np)$**.
+Le `mapi` extérieur fournit l'indice de ligne. Le `mapi` intérieur fournit l'indice de colonne et l'entrée de `a`. Chaque appel à `Union` crée un nœud dont les fils pointent vers les entrées existantes. Avec un tableau à construire par ligne et un nœud par case, le coût est $O(1+n+np)$, soit **$O(np)$** pour des dimensions positives.
 
 ### Q36
 > [!INDICATION]
@@ -612,7 +616,8 @@ Le `mapi` extérieur fournit l'indice de ligne ; le `mapi` intérieur fournit l'
 
 ```ocaml
 let produit (a : mat) (b : mat) =
-  let p = Array.length b and q = Array.length b.(0) in
+  let p = Array.length b in
+  let q = if p = 0 then 0 else Array.length b.(0) in
   Array.init (Array.length a) (fun i ->
     Array.init q (fun j ->
       let s = ref Vide in
@@ -622,9 +627,11 @@ let produit (a : mat) (b : mat) =
       !s))
 ```
 
-On suppose les dimensions positives et compatibles. Le coefficient $(i,j)$ rassemble les choix de l'indice intermédiaire $k$. Pour chaque choix, on lit d'abord une expression issue de la ligne $i$ de `a`, puis une expression issue de la colonne $j$ de `b`. L'union initialisée à `Vide` n'introduit aucun mot supplémentaire.
+On suppose les dimensions compatibles. Le coefficient $(i,j)$ rassemble les choix de l'indice intermédiaire $k$. Pour chaque choix, on lit d'abord une expression issue de la ligne $i$ de `a`, puis une expression issue de la colonne $j$ de `b`. L'union initialisée à `Vide` n'introduit aucun mot supplémentaire.
 
-Il y a $nq$ cases et chacune demande $p$ passages à coût constant. Le temps est **$O(npq)$**. Une simplification globale des expressions après chaque opération n'est ni nécessaire ni comprise dans ce calcul.
+Un tableau sans ligne ne stocke aucune largeur. On convient qu'il représente la matrice de taille $0\times 0$. Lorsqu'il constitue le second facteur, le résultat possède $n$ lignes vides.
+
+On alloue un tableau par ligne, puis chaque case demande $p$ passages à coût constant. Le temps est $O(1+n+npq)$, soit **$O(npq)$** pour des dimensions positives. Ce calcul porte sur la construction des expressions avec partage des sous-expressions.
 
 > [!PIEGE]
 > Le langage neutre pour accumuler une **union** est $\varnothing$. Commencer à $\varepsilon$ introduirait le mot vide dans toutes les cases, même lorsqu'aucun terme du produit ne le contient.
@@ -713,7 +720,7 @@ La somme géométrique est en $O(n^3)$ et les $n^2$ feuilles ne changent pas la 
 
 #### Solution
 
-Pour $n\geq1$, soit $p$ la plus petite puissance de deux supérieure ou égale à $n$. On a $n\leq p<2n$. Une première solution est d'ajouter $p-n$ sommets isolés : on conserve la matrice d'origine en haut à gauche et on remplit le reste de $\varnothing$. Aucun chemin entre anciens sommets ne peut emprunter un nouveau sommet. On applique l'algorithme à la taille $p$ puis on extrait le bloc d'origine. Le coût est en $O(p^3)$, donc en **$O(n^3)$**.
+Pour $n\geq1$, soit $p$ la plus petite puissance de deux supérieure ou égale à $n$. On a $n\leq p<2n$. Une première solution consiste à ajouter $p-n$ sommets isolés. On conserve la matrice d'origine en haut à gauche et on remplit le reste de $\mathsf{Vide}$. Aucun chemin entre anciens sommets ne peut emprunter un nouveau sommet. Le bloc extrait après le calcul de l'étoile à la taille $p$ représente donc les mêmes langages de chemins entre sommets d'origine. Le coût est en $O(p^3)$, donc en **$O(n^3)$**.
 
 On peut éviter ce remplissage. On prend des blocs diagonaux de tailles $\lfloor n/2\rfloor$ et $\lceil n/2\rceil$. À la profondeur $j$ de l'arbre, jusqu'aux feuilles, les tailles sont majorées par $p/2^j$ et le nombre d'appels par $4^j$. La même majoration géométrique s'applique. C'est ce second choix qui est programmé en Q41.
 
@@ -748,9 +755,9 @@ Pour $n\geq2$, les deux tailles diagonales sont strictement comprises entre 0 et
 
 #### Solution
 
-Le vecteur ligne $X$ sélectionne les départs : $x_i=\varepsilon$ sur les états initiaux et $\varnothing$ ailleurs. Le vecteur colonne $Y$ sélectionne les arrivées : $y_j=\varepsilon$ sur les états finaux et $\varnothing$ ailleurs.
+Le vecteur ligne $X$ sélectionne les départs. On prend $x_i=\varepsilon$ sur les états initiaux et $\mathsf{Vide}$ ailleurs. Le vecteur colonne $Y$ sélectionne les arrivées. On prend $y_j=\varepsilon$ sur les états finaux et $\mathsf{Vide}$ ailleurs.
 
-Le coefficient $(0,0)$ du produit est une union de termes $x_i[M_A^\star]_{i,j}y_j$. Par absorption de $\varnothing$ pour la concaténation, un terme ne peut contribuer que pour un couple initial-final. Pour un tel couple, concaténer $\varepsilon$ des deux côtés ne change pas le langage ; le terme représente donc $L_{i,j}$ par la propriété admise. L'union de ces langages est précisément celle de Q9. Ainsi
+Le coefficient $(0,0)$ du produit est une union de termes $x_i[M_A^\star]_{i,j}y_j$. Le langage vide est absorbant pour la concaténation, donc un terme ne peut contribuer que pour un couple initial-final. Pour un tel couple, concaténer $\varepsilon$ des deux côtés ne change pas le langage. Le terme représente donc $L_{i,j}$ par la propriété admise. L'union de ces langages est précisément celle de Q9. Ainsi
 
 $$\boxed{\mathcal L\bigl([XM_A^\star Y]_{0,0}\bigr)=L_A}.$$
 
@@ -779,7 +786,13 @@ let langage a =
 
 La création séparée des lignes évite que l'écriture dans une case modifie une autre ligne. `su` enlève à la racine l'union initiale avec `Vide` ; plusieurs lettres entre les mêmes états sont bien réunies et non écrasées. L'absence totale d'états est traitée avant la construction des matrices.
 
-L'initialisation de `m` coûte $O(n^2)$, son remplissage $O(|T|)$ et la construction des vecteurs $O(n)$ pour des listes d'états sans répétition. L'étoile coûte $O(n^3)$. Le produit d'une ligne par cette matrice coûte $O(n^2)$ et le dernier produit ligne-colonne $O(n)$. Le total est **$O(n^3+|T|)$**, donc **$O(n^3)$ pour un alphabet fixé**.
+Notons $\ell_I$, $\ell_F$ et $\ell_T$ les longueurs des listes d'états initiaux, d'états finaux et de transitions.
+
+Pour $n\geq 1$, l'initialisation de `m` coûte $O(n^2)$ et son remplissage $O(\ell_T)$. La construction des deux vecteurs coûte $O(n+\ell_I+\ell_F)$.
+
+L'étoile coûte $O(n^3)$. Le produit d'une ligne par cette matrice coûte $O(n^2)$ et le dernier produit ligne-colonne $O(n)$. Le total est en $O(n^3+\ell_I+\ell_F+\ell_T)$.
+
+Si les listes codent des ensembles sans répétition, cela donne **$O(n^3+|T|)$**, donc **$O(n^3)$ pour un alphabet fixé**, car $|T|\leq|\Sigma|n^2$.
 
 > [!PIEGE]
 > Cette borne compte les opérations de **construction** de l'expression en mémoire, avec partage de ses sous-expressions. Développer puis écrire chaque occurrence sous forme de texte est un autre calcul, dont la sortie peut être bien plus longue.
@@ -894,7 +907,9 @@ La dernière égalité est Q46. La récurrence établit **$\mathcal L(\partial_w
 
 Notons $H_w$ l'ensemble des états atteints depuis $E$ par un chemin d'étiquette $w$. Pour le mot vide, on reste en $E$, donc $H_\varepsilon=\{E\}=\partial_\varepsilon(E)$.
 
-Si $H_u=\partial_u(E)$, un chemin étiqueté par $ux$ se compose d'un chemin menant à un état de $H_u$ puis d'une transition sur $x$. Réciproquement, chacun de ces prolongements est un chemin d'étiquette $ux$. Puisque les successeurs de $G$ par $x$ sont les éléments de $\partial_x(G)$, il vient
+Si $H_u=\partial_u(E)$, un chemin étiqueté par $ux$ se compose d'un chemin menant à un état de $H_u$ puis d'une transition sur $x$. Réciproquement, chacun de ces prolongements est un chemin d'étiquette $ux$.
+
+Pour chaque $G\in H_u$, les éléments de $\partial_x(G)$ appartiennent à $\partial_{ux}(E)$, donc à $Q$. Ils sont ainsi exactement les successeurs de $G$ par $x$. Il vient
 
 $$\begin{aligned}
 H_{ux}
@@ -931,7 +946,7 @@ La dernière ligne vient de $w\varepsilon=w$. Le raisonnement admet aussi $w=\va
 
 #### Solution
 
-**Feuilles.** Aucun mot non vide ne fournit d'expression dérivée à partir de $\varnothing$ ou de $\varepsilon$ : le cardinal vaut 0, leur nombre de lettres. Pour une lettre $x$, seule la lecture du mot $x$ fournit un état dérivé, à savoir $\varepsilon$. Le cardinal vaut donc 1.
+**Feuilles.** Aucun mot non vide ne fournit d'expression dérivée à partir de $\mathsf{Vide}$ ou de $\varepsilon$. Les deux ensembles correspondants ont pour cardinal 0, le nombre de lettres de ces expressions. Pour une lettre $x$, seule la lecture du mot $x$ fournit un état dérivé, à savoir $\varepsilon$. Le cardinal vaut donc 1.
 
 **Union.** La réunion de (III.1) sur tous les mots non vides donne $Q(G+H)=Q(G)\cup Q(H)$. Le cardinal est au plus la somme des deux cardinaux. L'hypothèse d'induction la majore par $\|G\|+\|H\|$, le nombre de lettres de $G+H$.
 

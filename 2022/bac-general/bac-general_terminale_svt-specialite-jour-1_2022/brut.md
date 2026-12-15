@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30, sans calculatrice ni dictionnaire. Le candidat indique sur sa copie
@@ -27,6 +29,10 @@ percussion du tendon rotulien étire le quadriceps. Les fuseaux neuromusculaires
 quadriceps, ce qui déclenche sa contraction réflexe. Par l’intermédiaire d’un interneurone
 inhibiteur, ils réduisent aussi l’activité des motoneurones des muscles antagonistes.
 
+Aux synapses qui aboutissent au motoneurone, l’arrivée de potentiels d’action déclenche la
+libération d’un neurotransmetteur. Sa concentration dans la fente synaptique influe sur
+l’amplitude de la variation locale du potentiel de membrane du motoneurone.
+
 Au niveau du motoneurone, une synapse excitatrice provoque une dépolarisation qui favorise
 l’émission de potentiels d’action. Une synapse inhibitrice diminue la probabilité de cette
 émission. Les effets de synapses actives en même temps s’additionnent lors de la sommation
@@ -48,8 +54,10 @@ Une concentration élevée de calcium dans le cytoplasme permet le glissement de
 d’actine et de myosine, avec consommation d’ATP. L’enregistrement mécanique d’une fibre montre
 qu’une stimulation isolée efficace déclenche une secousse. Une deuxième stimulation
 suffisamment rapprochée provoque une nouvelle libération de calcium avant la fin du
-relâchement, alors que la concentration cytoplasmique en calcium est encore élevée. La
-sommation des secousses produit une tension plus élevée que celle d’une secousse isolée.
+relâchement, alors que la concentration cytoplasmique en calcium est encore élevée. À longueur
+fixe, la sommation des secousses produit une tension plus élevée que celle d’une secousse
+isolée. Si la fibre peut se raccourcir, ces activations rapprochées prolongent le glissement
+des filaments et peuvent entraîner un raccourcissement plus important à charge égale.
 À fréquence suffisamment élevée, les secousses fusionnent en une contraction soutenue, le
 tétanos physiologique. **L’intégration des messages par le motoneurone module donc la
 contraction d’une même fibre en faisant varier la fréquence de sa commande.**

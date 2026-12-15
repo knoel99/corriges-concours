@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et autorise la calculatrice dans les conditions précisées en première page. Le candidat traite trois des quatre exercices proposés, chacun sur 7 points. Le total est ramené sur 20. Le corrigé couvre les quatre exercices, qui portent sur les probabilités, les suites, le logarithme et la géométrie dans l’espace.
@@ -30,7 +32,7 @@ Situation
 
 #### Solution
 
-**a.** La branche qui passe par $D$ donne
+**a.** Le chemin qui passe par $D$ puis $A$ donne
 
 $$
 P(D\cap A)=P(D)P_D(A)

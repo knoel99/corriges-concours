@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 2 h comporte cinq exercices indépendants sur 100 points. La calculatrice est autorisée dans les conditions précisées par le sujet. Dans ce corrigé, chaque repère Q correspond à une question ou à une sous-question, dont le numéro d’origine figure dans la solution.
@@ -55,7 +57,7 @@ On divise le numérateur et le dénominateur par 5. Les nombres 5 et 7 sont prem
 
 #### Solution
 
-**2)** Les points $G$, $A$, $R$ sont alignés dans cet ordre, de même que les points $E$, $A$, $M$. On compare le rapport des deux distances à $A$ sur chaque droite, en prenant au numérateur les distances du côté de $G$ et de $E$.
+**2)** Les points $G, A, R$ sont alignés dans cet ordre, de même que les points $E, A, M$. On compare le rapport des deux distances à $A$ sur chaque droite, en prenant au numérateur les distances du côté de $G$ et de $E$.
 
 $$
 \frac{AG}{AR}=\frac{9{,}8}{7}
@@ -117,7 +119,7 @@ Sur ce graphique, l’abscisse est la durée en heures et l’ordonnée est le p
 
 #### Solution
 
-**1)** Une situation de proportionnalité est représentée par une droite qui passe par l’origine du repère. Le tarif « liberté » est représenté par $(d_1)$, qui passe par cette origine. **Le prix payé est proportionnel au nombre d’heures.**
+**1)** Une situation de proportionnalité est représentée par une droite qui passe par l’origine du repère, et réciproquement. Le tarif « liberté » est représenté par $(d_1)$, qui passe par cette origine. **Le prix payé est proportionnel au nombre d’heures.**
 
 ### Q6
 
@@ -443,7 +445,7 @@ $$
 \tan\bigl(\widehat{RST}\bigr)=\frac{6{,}4}{12}
 $$
 
-La fonction inverse de la tangente donne environ $28{,}07^\circ$. **L’angle entre l’escalator et l’horizontale s’arrondit à 28°.**
+En mode degrés, la touche $\tan^{-1}$ de la calculatrice donne un angle d’environ $28{,}07^\circ$. **L’angle entre l’escalator et l’horizontale s’arrondit à 28°.**
 
 ### Q25
 

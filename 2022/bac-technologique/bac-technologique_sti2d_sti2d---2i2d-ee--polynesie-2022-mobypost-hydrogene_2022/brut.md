@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D - 2I2D EE- polynesie-2022 MobyPost Hydrogène 2022 · Corrigé
+# Bac technologique STI2D — 2I2D EE, Polynésie 2022 · MobyPost et l’hydrogène · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -54,7 +56,7 @@ L’emploi d’une énergie fossile carbonée pour fabriquer le dihydrogène **e
 
 Le DT1.4 présente deux technologies MAHYTEC pour le stockage du dihydrogène.
 
-- **Stockage gazeux sous pression** dans un réservoir de gaz comprimé.
+- **Stockage gazeux à haute pression** dans un réservoir de gaz comprimé.
 - **Stockage sous forme solide à basse pression** dans des réservoirs à hydrures.
 
 ### Q2.2
@@ -82,7 +84,7 @@ La fonction « Produire de l’hydrogène » est assurée par **l’électrolyse
 
 #### Solution
 
-Le DT1.6 donne un débit de **1 Nm³/h**, soit **0,08988 kg de dihydrogène par heure**, et une puissance électrique de **5,5 kW**. En une heure, la masse produite est de 0,08988 kg.
+Le DT1.6 donne un débit massique de **0,08988 kg de dihydrogène par heure** et une puissance électrique de **5,5 kW**. En une heure, la masse produite est de 0,08988 kg.
 
 $$E_{\mathrm{1h}} = P\,\Delta t$$
 
@@ -321,7 +323,7 @@ Les trois cadres à compléter sur le DR2.1 se renseignent comme suit, avec les 
 | Branche « oui » du test supérieur à 0,8 % LIE | **Activer le relais KA1 pour couper l’alimentation des électrovannes et arrêter la circulation du dihydrogène.** Les alarmes sonore et visuelle sont aussi déclenchées puisque le seuil 1 est dépassé. |
 | Branche « oui » du test supérieur à 0,4 % LIE, après un « non » au test précédent | **Déclencher les alarmes sonore et visuelle de la centrale MX32.** |
 
-Si la mesure est inférieure ou égale à 0,4 % LIE, le DR2.1 mène à la fin du cycle sans action. Les équivalences en ppm écrites dans le DT2.4 sont exprimées en pourcentage volumique lorsqu’on les convertit directement, ce qui rend leur appariement avec les valeurs affichées en % LIE incohérent.
+Si la mesure est inférieure ou égale à 0,4 % LIE, le DR2.1 mène à la fin du cycle sans action. Les équivalences du DT2.4 sont incohérentes. Les valeurs de 4 000 et 8 000 ppm correspondent à 0,4 % et 0,8 % en volume, alors que le pourcentage de la LIE rapporte la concentration à cette limite. Les deux valeurs en ppm dépassent en outre la plage de la cellule électrochimique retenue en QA.2 (0 à 2 000 ppm).
 
 ## Partie B — Vérification de la conception détaillée de la chaîne de traction du véhicule électrique à pile à combustible (VEPAC)
 
@@ -391,17 +393,29 @@ $$E = P_{\mathrm{mot}}\,t$$
 
 $$\boxed{E \approx 5\,580\,\mathrm{Wh}}$$
 
+Ces 5 580 Wh représentent le besoin mécanique du trajet. Les quatre batteries de 12 V et 110 Ah montées en série (p. 28) ont une tension totale de 48 V et une capacité de 110 Ah. Leur énergie nominale est donc
+
+$$E_{\mathrm{nom}} = U\,Q = 48\times 110\,\mathrm{Wh}$$
+
+$$\boxed{E_{\mathrm{nom}} = 5\,280\,\mathrm{Wh}}$$
+
+Les batteries seules ne couvrent pas le besoin calculé. La pile à combustible peut fournir le complément.
+
 ### QB.6
 
 #### Solution
 
-D’après DT2.8, la technologie LiFeMgPO₄ présente une **forte puissance massique en pointe** (2 000 à 4 500 W/kg), adaptée aux appels de puissance lors des démarrages répétés. Elle offre plus de 2 000 recharges et une énergie massique supérieure à celle du plomb dans le tableau.
+D’après DT2.8, la technologie LiFeMgPO₄ présente une **forte puissance massique en pointe** (2 000 à 4 500 W/kg), adaptée aux appels de puissance lors des démarrages répétés. Elle offre plus de 2 000 recharges et une énergie massique supérieure à celle du plomb dans le tableau. L’en-tête du DT2.8 comporte une erreur d’unité. Une puissance massique s’exprime en W/kg et une énergie massique en Wh/kg.
 
-Avec l’énergie calculée à la QB.5 et l’énergie massique de **89 Wh/kg** de la batterie du sujet, on obtient
+Avec l’énergie massique imposée de **89 Wh/kg**, une batterie couvrant seule le besoin de traction de la QB.5, sans pertes, aurait une masse théorique de
 
 $$m_{\mathrm{batterie}} = \frac{E}{e_{\mathrm{massique}}}$$
 
 $$\boxed{m_{\mathrm{batterie}} \approx 62{,}7\,\mathrm{kg}}$$
+
+Pour les quatre batteries décrites page 28, la même énergie massique donne une masse totale de
+
+$$\boxed{m_{\mathrm{bloc}} = \frac{5\,280}{89}\,\mathrm{kg} \approx 59{,}3\,\mathrm{kg}}$$
 
 ### QB.7
 

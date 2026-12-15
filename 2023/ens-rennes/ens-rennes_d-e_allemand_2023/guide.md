@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Les trois textes sont parus à l’automne 2022. Dans la version, Christian Stöcker part de catastrophes qui frappent trois régions du monde pour mettre en cause l’attentisme du Nord global (*Der Spiegel*, 30 octobre 2022). Le thème, tiré de l’article « Volée de critiques sur la visite d’Olaf Scholz en Chine » (*Le Monde*, 3 novembre 2022), restitue les inquiétudes que suscite la date d’un déplacement diplomatique. Dans « Die Macht des schwarzen Bildschirms », Daniel Theweleit suit une mobilisation qui associe plusieurs milieux et déborde le cadre des stades (*Frankfurter Allgemeine Zeitung*, 3 novembre 2022).
@@ -41,7 +43,7 @@ Le constat que vient de faire l’ONU est amer. Nous nous trompons. Les intentio
 | *schon 100 Kilometer weiter … als normal* | *Weiter* est un comparatif. La mesure de 100 kilomètres porte sur l’écart avec la pénétration habituelle de l’eau salée. |
 | *wenn die 1,5-Grad-Schwelle … überschritten sein wird* | *Überschritten sein* décrit l’état résultant du franchissement. Le futur antérieur français rend cet état acquis à l’échéance, sous réserve de la probabilité explicitée. |
 | *Auf die Welt kommen … Wanderungsbewegungen zu* | Dans la principale, *zu* se détache de *zukommen*. Les mouvements migratoires sont le sujet. Pour rendre *auf jemanden zukommen*, le français adopte ici le point de vue du monde qui doit s’attendre à ces mouvements. |
-| *als hätten wir noch Zeit* | Le konjunktiv II *hätten* donne à la comparaison une valeur irréelle. En français, *comme si* introduit ici l’imparfait. |
+| *als hätten wir noch Zeit* | Le *Konjunktiv II* de *haben* (*hätten*) donne à la comparaison une valeur irréelle. En français, *comme si* introduit ici l’imparfait. |
 | *zwischen den Emissionen … und denen …* | *Denen* reprend le nom *Emissionen* au datif pluriel. Dans *die wir produzieren*, *die* est le complément d’objet de *produzieren*. Le français reprend le nom par « celles ». |
 
 > [!METHODE]
@@ -105,7 +107,7 @@ Die Beteiligten machen ihren Protest auf ganz verschiedene Weise sichtbar. Die F
 
 Unter dem gemeinsamen Dach kommen zudem verschiedene Anliegen zusammen. Die Initiative lenkt die Aufmerksamkeit auf die Menschenrechtslage in Katar, auf die ausbeuterischen und lebensgefährlichen Arbeitsbedingungen beim Stadionbau und auf Korruption im Fußball. Die christliche Initiative Romero verbindet diesen Protest mit ihrer Kritik an den Arbeitsbedingungen in der weltweiten Sportartikelproduktion. Das Gelsenkirchener Projekt Back2Bolzen unterstützt und koordiniert solche Aktionen. Eine Vertreterin des Projekts erhofft sich sinkende Einschaltquoten und will vor allem erreichen, dass der Widerstand über das Turnier hinaus anhält.
 
-Die Vielfalt erklärt also, warum der Protest in so unterschiedlichen Bereichen sichtbar wird. Seine Reichweite bleibt laut Theweleit dennoch begrenzt, zumal die meisten Fanszenen außerhalb Deutschlands weniger kritisch sind.
+Die Vielfalt erklärt also, warum der Protest in so unterschiedlichen Bereichen sichtbar wird. Der Protest ist keine Massenbewegung. Dennoch setzen immer mehr Nationalverbände, Spieler und Politiker Katar unter Druck.
 
 *(248 mots)*
 
@@ -154,4 +156,4 @@ Ich befürworte daher ein Engagement, das die Rechte der Betroffenen stärkt und
 
 ## Bilan
 
-En version, reconstruisez d’abord la phrase allemande autour du verbe conjugué et des particules. Vérifiez ensuite les valeurs du comparatif, des temps et des modaux. En thème, fixez les compléments de date, situez chaque parole rapportée et assurez-vous que le verbe est à sa place dans les subordonnées. Pour l’expression écrite, choisissez des exemples qui répondent au verbe de la question. *Warum* exige une explication étayée par l’article. *Halten Sie es für richtig* demande un jugement argumenté et des critères pour l’appliquer.
+En version, reconstruisez d’abord la phrase allemande autour du verbe conjugué et des particules. Vérifiez ensuite les valeurs du comparatif, des temps et des modaux. En thème, fixez les compléments de date, situez chaque parole rapportée et assurez-vous que le verbe est à sa place dans les subordonnées. Pour l’expression écrite, choisissez des exemples adaptés à la consigne de chaque question. *Warum* exige une explication étayée par l’article. *Halten Sie es für richtig* demande un jugement argumenté et des critères pour l’appliquer.

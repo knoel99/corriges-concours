@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure deux heures et vaut 50 points. En géographie (20 points), il faut tirer des informations d’un article et d’une photographie, puis expliquer ce que ces documents révèlent des relations entre des territoires voisins dans l’Union européenne. En histoire (20 points), le développement construit demande de mobiliser un exemple étudié en classe et l’annexe vérifie trois repères historiques. En enseignement moral et civique (10 points), il faut s’appuyer sur une affiche et deux textes, puis s’adresser à ses camarades.
@@ -125,11 +127,11 @@ Le 8 mars 2018, pour la Journée internationale des droits des femmes, **la vill
 ### Q2
 
 > [!INDICATION]
-> Observez l’objet ménager et les tabliers. Quelle habitude le slogan invite-t-il à changer ?
+> Observez l’objet ménager et les figurines alignées sur son manche. Quelle habitude le slogan invite-t-il à changer ?
 
 #### Solution
 
-L’affiche dénonce **la répartition inégale des tâches ménagères entre les femmes et les hommes**. Le balai, les personnages en tablier et le slogan « Chacun son tour ! » invitent à se partager les tâches domestiques, qui pèsent encore davantage sur les femmes.
+L’affiche dénonce **la répartition inégale des tâches ménagères entre les femmes et les hommes**. Sur le manche du balai, deux figurines féminines encadrent une figurine masculine, comme sur une barre de baby-foot. Le slogan « Chacun son tour ! » invite à se partager les tâches domestiques, qui pèsent encore davantage sur les femmes.
 
 > [!METHODE]
 > Dans une campagne d’affichage, le dessin et le slogan se complètent. Partez des détails observables pour expliquer le problème précis que l’affiche met en avant.
@@ -158,7 +160,7 @@ La journée du 8 mars est consacrée **aux droits des femmes et à l’égalité
 > Commencez par dire à vos camarades ce que représente la journée. Retenez du document 2 une information sur sa portée et une autre sur son objectif.
 
 > [!INDICATION]
-> Inspirez-vous du document 1 pour proposer une action réalisable au collège. Expliquez quelle valeur cette action mettrait en pratique.
+> Inspirez-vous du document 1 pour proposer une action réalisable au collège. Expliquez quelles valeurs cette action mettrait en pratique.
 
 #### Solution
 
@@ -169,7 +171,7 @@ Le 8 mars est la **Journée internationale des droits des femmes**, reconnue par
 Au Conseil de la vie collégienne, je propose que nous créions des affiches, comme à Fleury-Mérogis, pour montrer que les filles et les garçons peuvent prendre les mêmes responsabilités, au collège comme à la maison. Nous pouvons organiser cette action au nom de **l’égalité et du respect de chacun**. Nous avons tous les mêmes droits et chacun doit pouvoir choisir ses activités sans subir de discrimination liée à son sexe.
 
 > [!METHODE]
-> Reliez la valeur à un effet concret de l’action. Des affiches peuvent ouvrir une discussion sur la façon de partager les responsabilités. Gardez la copie anonyme, y compris dans un texte destiné aux camarades.
+> Reliez chaque valeur à un effet concret de l’action. Des affiches peuvent ouvrir une discussion sur la façon de partager les responsabilités. Gardez la copie anonyme, y compris dans un texte destiné aux camarades.
 
 ## Bilan
 

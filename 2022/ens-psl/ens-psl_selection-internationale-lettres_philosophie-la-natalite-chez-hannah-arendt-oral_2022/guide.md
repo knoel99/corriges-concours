@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le feuillet du 8 février 2022 attribue au candidat 4 l’exposé « La natalité chez Hanna Arendt : sens, enjeux, limites. » Le repère Q4 reprend ce numéro. L’oral comporte **quinze minutes d’exposé et quinze minutes d’entretien**. Le feuillet ne donne aucun extrait à commenter et ne précise pas les questions de l’entretien.
+Le feuillet du 8 février 2022 attribue au candidat 4 l’exposé « La natalité chez Hanna Arendt : sens, enjeux, limites. » Le repère Q4 reprend ce numéro. L’oral comporte **quinze minutes d’exposé et quinze minutes d’entretien**. Le rapport du jury indique une heure de préparation. Le feuillet ne donne aucun extrait à commenter et ne précise pas les questions de l’entretien.
 
 Pourquoi une philosophe qui s’interroge sur la liberté politique s’intéresse-t-elle au fait d’être né ? La consigne invite à définir la natalité, à montrer ce que cette notion permet de comprendre et à discuter le passage de la naissance à la liberté.
 
@@ -35,7 +37,7 @@ Le complément *chez Hannah Arendt* oblige à répondre en suivant son argument.
 
 **Rappel de cours — Les conditions de la vie active**
 
-Dans le chapitre I de *Condition de l’homme moderne*, une condition indique ce avec quoi une existence humaine doit compter. Même rassemblées, ces conditions ne livrent pas une définition exhaustive de la nature humaine. Pour situer la natalité, partir des trois activités de la *vita activa* et poser à propos de chacune la même question. De quoi le nouveau venu aura-t-il besoin et que pourra-t-il faire lui-même ?
+Dans le chapitre I de *Condition de l’homme moderne*, une condition indique ce avec quoi une existence humaine doit compter. Arendt distingue l’ensemble de ces conditions de ce que serait une essence de l’être humain. Pour situer la natalité, partir des trois activités de la *vita activa* et poser à propos de chacune la même question. De quoi le nouveau venu aura-t-il besoin et que pourra-t-il faire lui-même ?
 
 | Activité | Condition qui lui correspond | Rapport aux nouveaux venus |
 |---|---|---|
@@ -74,7 +76,7 @@ Une objection se présente. Une chose aussi peut être unique. Un tableau sans p
 
 Que signifie ici *agir* ? Arendt distingue trois activités au sein de la vie active. Le travail entretient la vie en répondant à des besoins sans cesse renaissants, comme la faim. L’œuvre donne au monde des choses relativement durables, par exemple une table autour de laquelle plusieurs générations pourront s’asseoir. L’action se déploie directement entre des personnes, par exemple lorsque l’une d’elles fait aux autres une proposition qui modifie leurs rapports. Toutes trois concernent les nouveaux venus. Il faudra les nourrir, leur ménager un monde habitable et compter avec leurs initiatives. C’est par l’action que le nouveau venu fait à son tour commencer quelque chose.
 
-Prenons un cas où il est particulièrement difficile de dire ce qu’on a fait de neuf. Le 20 juin 1789, à Versailles, des députés trouvent fermée leur salle de réunion. Ils se rassemblent dans la salle du Jeu de paume et jurent de se réunir partout où il le faudra jusqu’à ce que la Constitution du royaume soit établie. La salle existait, la pratique du serment était ancienne et l’Assemblée s’était déjà déclarée nationale trois jours plus tôt. Où est le commencement ?
+Prenons un cas où il est particulièrement difficile de dire ce qu’on a fait de neuf. Le 20 juin 1789, à Versailles, des députés trouvent fermée leur salle de réunion. Ils se rassemblent dans la salle du Jeu de paume et jurent de rester unis et de se réunir partout où il le faudra, jusqu’à ce que la Constitution du royaume soit établie sur des bases solides. La salle existait, la pratique du serment était ancienne et l’Assemblée s’était déjà déclarée nationale trois jours plus tôt. Où est le commencement ?
 
 Il tient à ce que ces hommes peuvent désormais exiger les uns des autres au nom de la parole donnée. Que l’on ferme demain une autre porte, chacun pourra rappeler aux autres qu’ils se sont engagés à se retrouver ailleurs. La salle, œuvre de bâtisseurs, peut leur être retirée. Par leur serment, ils se donnent le pouvoir de poursuivre ensemble leurs délibérations quel que soit le lieu. Quand bien même chacun aurait décidé, dans son for intérieur, de poursuivre les travaux, aucun engagement mutuel n’aurait encore été pris. Ici, parler, c’est déjà agir.
 
@@ -90,11 +92,11 @@ On comprend pourquoi Arendt avance, au premier chapitre de son livre, que la nat
 
 Or si celui à qui je m’adresse est lui aussi un commencement, il m’échappe précisément au moment où j’ai besoin de lui. C’est la première limite de mon pouvoir d’agir. L’artisan a en tête la forme de la table qu’il veut construire et il peut juger du résultat en le comparant à son modèle. Que se passe-t-il si je lance une proposition ? Un autre la reprend, un troisième en conteste un terme et le débat change d’objet. Même si je retire ma proposition, je ne peux faire que la discussion n’ait pas eu lieu. Mon action est à la fois imprévisible dans ses suites et irréversible une fois accomplie. Je suis libre de commencer sans être souverain sur ce que je commence.
 
-Comment pourrons-nous alors continuer à agir ensemble ? À la fin du chapitre V, Arendt répond en analysant deux actes, la promesse et le pardon. La promesse donne à plusieurs un point d’appui dans un avenir incertain. Les députés peuvent se promettre de se retrouver sans savoir quelle constitution ils adopteront. S’ils prétendaient régler par serment tout ce que leurs successeurs auraient à décider, ils leur retireraient la liberté dont ils viennent d’user. Quant au pardon, il peut interrompre l’enchaînement de l’offense et de la vengeance, dans lequel chaque riposte appelle une nouvelle riposte. L’acte passé demeure, mais il cesse de dicter à lui seul l’acte suivant. Pouvoir commencer, c’est donc aussi pouvoir laisser autrui recommencer.
+Comment pourrons-nous alors continuer à agir ensemble ? À la fin du chapitre V, Arendt répond en analysant deux actes, la promesse et le pardon. La promesse donne à plusieurs un point d’appui dans un avenir incertain. Les députés peuvent se promettre de se retrouver sans savoir quelle constitution ils adopteront. Pour Arendt, une promesse perdrait sa force si l’on prétendait régler par elle tout l’avenir, jusqu’aux décisions des générations suivantes. Quant au pardon, il peut interrompre l’enchaînement de l’offense et de la vengeance, dans lequel chaque riposte appelle une nouvelle riposte. L’acte passé demeure, mais il cesse de dicter à lui seul l’acte suivant. Pouvoir commencer, c’est donc aussi pouvoir laisser autrui recommencer.
 
 J’en viens à une limite du concept de natalité lui-même. Imaginons une assemblée dont les membres s’engageraient à réserver à leurs seuls descendants le droit de délibérer. Ils auraient pris ensemble une initiative et pourraient fort bien tenir parole. Mais ils auraient employé leur liberté à fermer l’accès aux affaires communes à une partie des nouveaux venus. La nouveauté d’un acte ne suffit donc pas à en établir la justice. Il faut encore demander à qui cet acte laisse la possibilité d’agir.
 
-Dans *Les Origines du totalitarisme*, Arendt étudie le sort des apatrides de l’entre-deux-guerres. On peut conserver la faculté de parler et perdre sa place dans une communauté où les opinions ont du poids et les actes portent à conséquence. C’est la possibilité d’appartenir à une telle communauté qu’Arendt nomme le *droit d’avoir des droits*. La condition d’être né nous est commune. Les possibilités concrètes de prendre part aux affaires publiques sont très inégalement distribuées.
+Dans *Les Origines du totalitarisme*, Arendt étudie le sort des apatrides de l’entre-deux-guerres. On peut conserver la faculté de parler et perdre sa place dans une communauté où les opinions ont du poids et les actes portent à conséquence. Le *droit d’avoir des droits* désigne chez Arendt le droit d’appartenir à une telle communauté politique. La condition d’être né nous est commune. Les possibilités concrètes de prendre part aux affaires publiques sont très inégalement distribuées.
 
 Il arrive pourtant que ceux qu’on tient à l’écart s’assemblent et ouvrent eux-mêmes un espace où leur parole compte. Si la faculté de commencer nous était conférée par les seules institutions, on comprendrait mal comment des exclus peuvent entreprendre de les transformer. Mais cette faculté ne nous dit pas à elle seule quelles institutions garantiront à chacun une place durable.
 
@@ -104,7 +106,7 @@ Je reviens donc aux deux sens de *commencer*. Je n’ai pas décidé de venir au
 
 ## Repères de lecture
 
-Les numéros de paragraphes renvoient à *The Human Condition* (1958), traduit en français en 1961 sous le titre *Condition de l’homme moderne*. Les explications reformulent les arguments d’Arendt. L’application au Jeu de paume est proposée ici pour les éclairer.
+Les numéros de paragraphes renvoient à *The Human Condition* (1958), traduit en français en 1961 sous le titre *Condition de l’homme moderne*. Les explications reformulent les arguments d’Arendt. L’exposé analyse le serment du Jeu de paume à partir des catégories de ce livre. Arendt évoque elle-même le serment dans *Essai sur la révolution* (chapitre III), où elle examine les difficultés de la fondation constitutionnelle française.
 
 | Passage à revoir | Point à pouvoir expliquer sans réciter le texte |
 |---|---|
@@ -147,7 +149,7 @@ La terreur totalitaire vise à soumettre les hommes au mouvement prétendument n
 Arendt privilégie le point de vue de celui qui vient au monde. Dans l’essai *La crise de l’éducation*, repris dans *Between Past and Future* en 1961, elle reconnaît la double responsabilité des adultes envers l’enfant et envers le monde auquel ils l’introduisent. On peut pousser l’examen plus loin. Si les mêmes personnes doivent toujours s’occuper des enfants pendant que les autres délibèrent, la répartition de ces tâches décide en partie de l’accès à la vie publique. La question de leur partage devient ainsi elle-même politique. C’est une objection que je tire de sa distinction entre travail et action.
 
 > [!PIEGE]
-> Bien marquer le passage au conditionnel. L’assemblée héréditaire est une hypothèse critique. Le serment de 1789 engageait les députés à se réunir jusqu’à l’établissement de la Constitution.
+> Bien marquer le passage au conditionnel. L’assemblée héréditaire est une hypothèse critique. Le serment de 1789 engageait les députés à rester unis et à se réunir au besoin ailleurs jusqu’à l’établissement de la Constitution.
 
 > [!PIEGE]
 > Distinguer la nouveauté d’un objet et celle d’un rapport entre personnes. Une table de conception inédite relève encore de l’œuvre. À l’inverse, une formule de serment connue depuis longtemps peut engager pour la première fois ceux qui la prononcent.

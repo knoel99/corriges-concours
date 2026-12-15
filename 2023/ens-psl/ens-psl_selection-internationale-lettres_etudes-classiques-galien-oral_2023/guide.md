@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’oral de spécialité d’Études classiques et Archéologie se déroule en français, avec une heure de préparation et trente minutes de passage. Il demande une synthèse de huit extraits traduits de Galien, organisée en plusieurs parties, avec introduction et conclusion. Le sujet laisse le plan libre.
@@ -57,7 +59,7 @@ La note présente l’ocre rouge, le mélange traditionnel et l’empreinte repr
 
 La prêtresse répand du blé et de l’orge, accomplit les gestes du rite, charge la terre puis confectionne les cachets en ville. Galien interroge des gens qu’il juge instruits de l’histoire locale sur une éventuelle addition ancienne de sang. Leur rire marque l’accueil réservé dans l’île à ce qu’il a lu. Un habitant lui remet un ouvrage ancien sur les usages de la terre, et Galien acquiert vingt mille cachets avant de les expérimenter.
 
-Le détenteur du livre revendique des usages nombreux pour les blessures, les morsures et les empoisonnements, y compris après absorption du poison. Il attribue un effet vomitif à une préparation qui associe la terre lemnienne au genièvre. Galien dit avoir fait la même expérience lors d’empoisonnements par le lièvre marin et les cantharides. L’affirmation de guérison dans le cas d’un chien enragé revient à l’informateur. La portée du témoignage personnel de Galien doit être définie à partir des cas précis qu’il nomme.
+Le détenteur du livre revendique des usages nombreux pour les blessures, les morsures et les empoisonnements, y compris après absorption du poison. Il attribue un effet vomitif à une préparation qui associe la terre lemnienne au genièvre. Galien dit avoir fait la même expérience lors d’empoisonnements par le lièvre marin et les cantharides. Seul l’informateur prête à la terre lemnienne le pouvoir de guérir une personne mordue par un chien enragé. Il mentionne aussi le vin et le vinaigre, ce qui empêche d’attribuer à la terre seule la guérison alléguée. La portée du témoignage personnel de Galien doit être définie à partir des cas précis qu’il nomme.
 
 > [!METHODE]
 > Dans un récit à la première personne, soulignez les changements de locuteur. Le nom de l’auteur du texte et celui de la personne qui garantit une affirmation peuvent différer.
@@ -74,7 +76,7 @@ Au retour de Palestine, Galien acquiert du nerprun récemment importé en Phéni
 ### Document 6 — Préparation des remèdes (Galien, *De simpl. med.* IX, 3, 215)
 
 > [!INDICATION]
-> Reconstituez le lien que Galien établit entre une compétence acquise dans sa jeunesse et ses achats lors des voyages.
+> Reconstituez le lien que Galien établit entre une compétence acquise dans sa jeunesse et les provisions qu’il fait en voyage.
 
 #### Solution
 
@@ -90,7 +92,7 @@ Galien raconte son apprentissage précoce, chèrement payé, auprès d’un prat
 
 #### Solution
 
-Galien trouve dans des récipients de bois des cannelles déposées sous Trajan, Hadrien et Antonin le Pieux. Les variétés sont excellentes et leur force varie avec l’âge, ce qu’il apprécie par le goût et le parfum. À partir d’un cannelier entier venu d’un pays étranger, il fabrique pour Marc-Aurèle une thériaque qu’il juge supérieure aux autres. L’empereur veut l’utiliser avant sa maturation ordinaire, moins de deux mois après sa fabrication. Ce délai concerne la préparation déjà composée.
+Galien trouve dans des récipients de bois des cannelles déposées sous Trajan, Hadrien et Antonin le Pieux. Tous les lots sont d’excellente qualité, mais la force du goût et du parfum varie avec l’âge. À partir d’un cannelier entier venu d’un pays étranger, il fabrique pour Marc-Aurèle une thériaque qu’il juge supérieure aux autres. L’empereur veut l’utiliser avant sa maturation ordinaire, moins de deux mois après sa fabrication. Ce délai concerne la préparation déjà composée.
 
 Sous Commode, les restes de deux canneliers sont perdus. Pour répondre à la demande de Septime Sévère, qui veut retrouver le même procédé, Galien choisit dans les dépôts de Trajan et d’Hadrien et trouve les cannelles affaiblies. La note 10 rapporte les moins de trente ans à l’intervalle entre la préparation pour Marc-Aurèle et la demande de Sévère. Les lots choisis sous Sévère remontent à des règnes antérieurs à cet intervalle.
 
@@ -131,7 +133,7 @@ Le plan suit les opérations qui rendent possible l’usage du remède. Une mêm
 
 | Question de la partie | Passages à faire dialoguer | Rapprochement |
 |---|---|---|
-| Comment réunir les matières ? | Soles (1–2), commerce (5), apprentissage et achats (6), dépôts (7) | Accès direct au gisement, circulation par le commerce et constitution de réserves |
+| Comment réunir les matières ? | Soles (1–2), commerce (5), apprentissage et provisions (6), dépôts (7) | Accès direct au gisement, circulation par le commerce et constitution de réserves |
 | Comment établir la qualité d’une préparation ? | Lemnos (3–4), apprentissage (6), cannelles et thériaque (7) | Vérification d’un procédé, savoir-faire et état des ingrédients |
 | Comment apprécier ce que le remède produit ? | Diphryge (1), usages des cachets (4), thériaque (7–8) | Témoignage d’usage, effet rapporté dans des cas précis et ajustement dans la durée |
 
@@ -155,8 +157,8 @@ Le plan suit les opérations qui rendent possible l’usage du remède. Une mêm
 
 #### Solution
 
-- **II.1 — Vérifier un renseignement de lecture.** Enchaînez le problème formulé au texte 3 et l’enquête du texte 4. La proportion cherchée conduit à interroger la présence même de l’ingrédient. Galien décrit la collecte rituelle et soumet sa question à des habitants instruits. Une seconde lecture, celle du livre local, oriente ensuite l’enquête vers les usages.
-- **II.2 — Préparer est un savoir acquis.** Le récit du maître rémunéré au texte 6 fait comprendre pourquoi Galien valorise ses propres préparations. Le texte 7 précise une exigence concrète de cette compétence. Il faut apprécier le goût et le parfum d’une cannelle, y compris lorsqu’on sait que sa variété est de bonne qualité. Le choix de l’ingrédient est une opération du médecin au même titre que la confection du composé.
+- **II.1 — Vérifier un renseignement de lecture.** Enchaînez le problème formulé au texte 3 et l’enquête du texte 4. La proportion cherchée conduit à interroger la présence même de l’ingrédient. Galien décrit la collecte rituelle et soumet sa question à des habitants instruits. La remise du livre local fait passer le récit de la fabrication aux usages des cachets.
+- **II.2 — Préparer est un savoir acquis.** Le récit du maître rémunéré au texte 6 fait comprendre pourquoi Galien valorise ses propres préparations. Le texte 7 précise une exigence concrète de cette compétence. Il faut apprécier le goût et le parfum d’une cannelle, même lorsqu’on la sait de bonne qualité. Le choix de l’ingrédient est une opération du médecin au même titre que la confection du composé.
 - **II.3 — Tenir compte du temps des matières et du composé.** Le souhait de Sévère de retrouver le même procédé bute sur la perte de deux canneliers et sur l’affaiblissement des lots de remplacement. Faites jouer le rapprochement avec le texte 2, qui documente une conservation de longue durée par la présence d’un reliquat. Dans le même texte 7, Marc-Aurèle précipite l’usage de la préparation récente. Ce second épisode concerne la maturation du composé, une fois les ingrédients choisis et le remède fabriqué.
 
 *Transition.* L’appréciation de la matière et de la préparation se poursuit au moment de l’emploi, lorsque le médecin et le patient constatent des effets précis.
@@ -170,7 +172,7 @@ Le plan suit les opérations qui rendent possible l’usage du remède. Une mêm
 
 - **III.1 — Attribuer et circonscrire chaque constat.** Rapprochez l’utilité du diphryge rapportée par Galien et l’expérience qu’il revendique à propos du vomissement lors de deux types d’empoisonnement. Replacez celle-ci dans la série beaucoup plus large des usages avancés par l’informateur lemnien. La dernière affirmation sur le chien enragé est un bon point d’appui pour marquer la portée propre du témoignage de cet homme.
 - **III.2 — Suivre une réponse individuelle dans le temps.** Chez Marc-Aurèle, l’argument tient à la succession des faits. La somnolence de jour motive le retrait du pavot, puis la veille nocturne conduit à la reprise d’une préparation différente. Distinguez ces faits rapportés de leur interprétation par Galien en termes d’accoutumance et de complexion. L’empereur éprouve lui-même les qualités et les défauts du remède dans ses occupations quotidiennes.
-- **III.3 — Rapporter la force d’un ingrédient à l’effet recherché.** Le texte 7 présente une perte de force qui rend plus difficile la reproduction de l’antidote. Le texte 8 donne un cas où la diminution de l’effet d’un ingrédient prend un intérêt pratique parce que la somnolence gêne l’usager. La comparaison permet de conclure sur la qualité d’un composé, telle qu’elle s’apprécie selon son emploi et les effets du moment.
+- **III.3 — Rapporter la force d’un ingrédient à l’effet recherché.** Le texte 7 présente une perte de force qui rend plus difficile la reproduction de l’antidote. Dans le texte 8, la veille nocturne contraint Marc-Aurèle à reprendre du pavot. L’effet plus faible du pavot ancien a pu présenter un intérêt après les assoupissements diurnes, mais le récit ne précise pas le motif du choix d’un produit ancien. La comparaison permet de conclure sur la qualité d’un composé, telle qu’elle s’apprécie selon son emploi et les effets du moment.
 
 ## Pièges à éviter
 
@@ -181,7 +183,7 @@ Le plan suit les opérations qui rendent possible l’usage du remède. Une mêm
 > Attribuez le mélange sang-terre à la tradition qui déclenche l’enquête, et la guérison de la morsure du chien enragé à l’informateur lemnien. Pour les cas que Galien dit avoir expérimentés, nommez l’effet précis et les circonstances qu’il rapporte.
 
 > [!PIEGE]
-> Identifiez Antonin le Pieux pour les dépôts et Marc-Aurèle pour la préparation et les prises de thériaque. Rattachez les deux durées proches de trente ans à leurs événements respectifs, la possession du stock chypriote et l’intervalle entre la préparation pour Marc-Aurèle et la demande de Sévère.
+> Identifiez Antonin le Pieux pour les dépôts et Marc-Aurèle pour la préparation et les prises de thériaque. Galien possède encore des produits chypriotes environ trente ans après leur acquisition (texte 2). Moins de trente ans séparent la préparation pour Marc-Aurèle de la demande de Sévère (texte 7, note 10).
 
 ## Bilan
 

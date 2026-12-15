@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer d'une intégrale contenant $\min(x,t)$ à une famille de polynômes orthogonaux ? Le point de passage est la dérivation : en coupant l'intégrale en $t=x$, on découvre une équation différentielle satisfaite par toutes les images de l'opérateur. Le poids $w(t)=e^{-t}/t$ intervient deux fois : il définit le produit scalaire et permet d'écarter des solutions de l'équation différentielle.
@@ -104,7 +106,7 @@ On suppose ici $f$ de classe $\mathcal C^1$, de limite nulle en $0$, avec $|f'(x
 #### Solution
 La fonction $v(t)=e^{t/2}/\sqrt t$ est équivalente à $1/\sqrt t$ en $0$ ; elle y est donc intégrable. Sa continuité pour $t>0$ assure que $x\mapsto\int_0^x v(t)\,dt$ est de classe $\mathcal C^1$ sur $]0,+\infty[$, de dérivée $v$. En outre, l'intégrale est majorée par $2e^{x/2}\sqrt x$, donc tend vers $0$ en $0$. Le terme $H(x)=4\sqrt x\,e^{x/2}/(1+x)$ tend lui aussi vers $0$.
 
-Ainsi $\Phi=H-\int_0^x v(t)\,dt$ est de classe $\mathcal C^1$ sur l'intervalle ouvert et de limite nulle en $0$. En dérivant le quotient,
+Ainsi $\Phi(x)=H(x)-\int_0^x v(t)\,dt$ définit une fonction de classe $\mathcal C^1$ sur l'intervalle ouvert, de limite nulle en $0$. En dérivant le quotient,
 $$H'(x)=\frac{e^{x/2}}{\sqrt x}\frac{2(1+x^2)}{(1+x)^2}.$$
 Après soustraction de $v(x)$, le numérateur restant est $2(1+x^2)-(1+x)^2=(x-1)^2$. Par conséquent
 $$\Phi'(x)=\frac{e^{x/2}}{\sqrt x}\left(\frac{x-1}{x+1}\right)^2.$$
@@ -128,7 +130,7 @@ $$\boxed{|f(x)|\le4C\frac{\sqrt x\,e^{x/2}}{1+x}.}$$
 > Ne pas intégrer directement le majorant de $|f|$. Former d'abord l'intégrande exact qui définit $E$.
 
 #### Solution
-Le carré du majorant de Q7 contient le facteur $xe^x$. Celui-ci s'annule exactement contre le poids $e^{-x}/x$. Il reste
+Le carré du majorant de Q7 contient le facteur $xe^x$. Le produit de ce facteur par le poids $e^{-x}/x$ vaut $1$. Il reste
 $$0\le f(x)^2w(x)\le\frac{16C^2}{(1+x)^2}.$$
 Or une primitive de $(1+x)^{-2}$ est $-(1+x)^{-1}$ ; l'intégrale du majorant sur $]0,+\infty[$ vaut donc $16C^2$. Avec la continuité de $f$, cela établit **$f\in E$**.
 
@@ -170,7 +172,9 @@ Supposons $f(t_0)\ne0$. Comme $f^2w$ est continue et strictement positive en $t_
 #### Solution
 À $t>0$ fixé, lorsque $x$ est suffisamment petit, $\min(x,t)=x$ ; ainsi $k_x(t)\to0$. De plus, pour $0<x\le1$, la croissance de l'exponentielle et du minimum en $x$ implique $0\le k_x(t)\le k_1(t)$. D'où
 $$0\le k_x(t)^2 w(t)\le k_1(t)^2w(t).$$
-Le membre de droite est indépendant de $x$ et intégrable par Q5. Le théorème de convergence dominée donne $\|k_x\|^2\to0$. Par continuité de la racine carrée, **$\|k_x\|\to0$**.
+Le membre de droite est indépendant de $x$ et intégrable par Q5. Pour toute suite $(x_n)$ de $]0,1]$ qui tend vers $0$, le théorème de convergence dominée donne $\|k_{x_n}\|^2\to0$.
+
+Par caractérisation séquentielle de la limite, $\|k_x\|^2\to0$ lorsque $x\to0^+$. Par continuité de la racine carrée, **$\|k_x\|\to0$**.
 
 > [!PIEGE]
 > Remplacer $k_1$ par une constante non nulle dans cette domination ne conviendrait pas : le poids $w$ seul n'est pas intégrable en $0$.
@@ -328,7 +332,7 @@ On fixe $f,g\in E$. Pour prouver la symétrie de $U$, on cherche à transformer 
 #### Solution
 Par définition $F(x)=-e^{-x}u_f'(x)$. Avec Q17 on retrouve $F=-B_f$, c'est-à-dire
 $$F(x)=-\int_x^\infty f(t)w(t)\,dt.$$
-La dérivée de l'intégrale seule est $-f(x)w(x)$ ; le signe extérieur change ce signe. Donc **$F'=fw$**. Cela fournit la primitive exacte du facteur qui accompagne $u_g$ dans le produit scalaire.
+Par Q17, $B_f$ est dérivable et $B_f'(x)=-f(x)w(x)$. Puisque $F=-B_f$, on a **$F'=fw$**. Cela fournit une primitive du facteur qui accompagne $u_g$ dans le produit scalaire.
 
 ### Q25
 > [!INDICATION]
@@ -414,8 +418,8 @@ Pour $p\ne0$, on étudie $(E_p):x(y''-y')+py=0$. Le point $0$ n'est pas un point
 Le rayon infini autorise deux dérivations terme à terme. Le terme $a_{n+1}x^{n+1}$ contribue à $xf''$ par $n(n+1)a_{n+1}x^n$ pour $n\ge1$. Le terme $a_nx^n$ contribue à $-xf'$ par $-na_nx^n$. En ajoutant $pf$,
 $$x(f''-f')+pf
 =pa_0+\sum_{n\ge1}\bigl(n(n+1)a_{n+1}+(p-n)a_n\bigr)x^n.$$
-Si cette série est nulle pour tout $x>0$, tous ses coefficients sont nuls : un premier coefficient non nul fournirait un équivalent non nul au voisinage de $0^+$. Comme $p\ne0$, il vient
-$$a_0=0,\qquad n(n+1)a_{n+1}=(n-p)a_n\quad(n\ge1).$$
+Si cette série est nulle pour tout $x>0$, tous ses coefficients sont nuls : un premier coefficient non nul fournirait un équivalent non nul au voisinage de $0^+$. Comme $p\ne0$, il vient $a_0=0$ et
+$$n(n+1)a_{n+1}=(n-p)a_n\quad\text{pour tout entier }n\ge1.$$
 Réciproquement, ces conditions annulent la série du membre de gauche, donc $f$ résout $(E_p)$. **Le coefficient $a_1$ reste libre** : il n'intervient pas dans l'équation du terme constant.
 
 **IV.A — Recherche de solutions polynomiales**
@@ -544,8 +548,8 @@ Le minorant a une intégrale divergente à l'infini ; par comparaison, **$\psi\n
 > Des grandes valeurs absolues ne suffisent pas s'il y a compensation. Examiner le signe des coefficients au-delà de $q$, puis isoler les termes précédents.
 
 #### Solution
-Pour $n\ge q>p$, le facteur $(n-p)/(n(n+1))$ est strictement positif. Tous les $a_n$ à partir de $a_q$ ont donc un même signe $\sigma\in\{-1,1\}$. En séparant le début de la série,
-$$f(x)=T(x)+\sigma\psi(x),\qquad T(x)=\sum_{n=0}^{q-1}a_nx^n.$$
+Pour $n\ge q>p$, le facteur $(n-p)/(n(n+1))$ est strictement positif. Tous les $a_n$ à partir de $a_q$ ont donc un même signe $\sigma\in\{-1,1\}$. En posant $T(x)=\sum_{n=0}^{q-1}a_nx^n$, on obtient
+$$f(x)=T(x)+\sigma\psi(x).$$
 Le polynôme $T$ a un terme constant nul, donc il appartient à $E$ par Q2 (c'est immédiat s'il est nul). Si $f$ était dans $E$, la différence $f-T$ y serait aussi puisque $E$ est un espace vectoriel. Il en irait de même de $\psi=\sigma(f-T)$, en contradiction avec Q39. Ainsi **aucune de ces solutions entières non nulles n'appartient à $E$**.
 
 ## Partie V — Éléments propres de $U$
