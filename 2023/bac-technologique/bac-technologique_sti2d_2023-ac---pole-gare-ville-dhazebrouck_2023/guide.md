@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 2023-AC - Pôle Gare ville dHazebrouck 2023 · Corrigé guidé
+# Bac technologique STI2D — 2023-AC - Pôle Gare de la ville d’Hazebrouck 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -31,7 +33,7 @@ Les trois piliers sont **environnemental, social et économique**. Le dossier pe
 - **Économique** — Le parking facilite l’accès à la gare et la passerelle la relie au secteur de la gare routière. Cette meilleure desserte sert l’objectif de redynamisation du territoire affiché par la communauté de communes.
 
 > [!METHODE]
-> Pour chaque pilier illustré, nommez un aménagement précis et expliquez en une phrase son effet sur le service rendu ou sur le territoire. Le sujet demande au moins deux exemples rattachés chacun à un pilier.
+> Pour chaque pilier illustré, nommez un aménagement précis et expliquez en une phrase son effet sur le service rendu ou sur le territoire. Le sujet demande d’illustrer au moins deux piliers distincts.
 
 ### Q2
 
@@ -295,7 +297,7 @@ $$
 **L’exigence d’allongement est satisfaite à l’ELS.**
 
 > [!METHODE]
-> On peut également exprimer l’allongement mesuré en pourcentage. Le rapport entre 9,235 mm et 9 800 mm vaut environ 0,0942 %. Cette valeur se compare directement au seuil de 0,1 %.
+> On peut également exprimer l’allongement simulé en pourcentage. Le rapport entre 9,235 mm et 9 800 mm vaut environ 0,0942 %. Cette valeur se compare directement au seuil de 0,1 %.
 
 ### Q10
 
@@ -312,4 +314,4 @@ $$
 
 Pour préparer une vérification de ce type, relevez dans le diagramme des exigences la grandeur à contrôler, son seuil et le sens de la comparaison. Réunissez ensuite les documents qui permettent de calculer cette grandeur ou de la lire sur un résultat de simulation. À l’oral, citez la référence du document au moment où vous utilisez la valeur.
 
-Les passages d’unité à refaire sont le passage du kWh par mètre carré et par jour au kWh sur un an, le passage de la masse au poids en kilonewtons et la conversion d’un pourcentage d’allongement en millimètres. Dans un autre exercice de traction, le calcul de section à partir du diamètre et l’expression de la force en newtons permettent de retrouver directement la contrainte en MPa.
+Pour retrouver l’énergie annuelle, multipliez l’irradiation journalière par la surface des panneaux et le nombre de jours. Pour calculer le poids, multipliez la masse par l’intensité de la pesanteur, puis convertissez les newtons en kilonewtons. Pour obtenir l’allongement admissible en millimètres, appliquez le pourcentage à la longueur initiale exprimée en millimètres. Dans un autre exercice de traction, divisez la force en newtons par la section calculée en mm² à partir du diamètre pour obtenir directement la contrainte en MPa.
