@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Alice veut transmettre un texte à Bob. **Compresser** consiste à représenter ce texte avec peu de bits ; **décoder après transmission** consiste ici à estimer les symboles qu’Alice a émis, sachant que le canal a pu les altérer. Ces deux objectifs donnent deux parties indépendantes.
@@ -157,38 +159,38 @@ On sélectionne uniquement la colonne `auteur` ; `DISTINCT` supprime les répét
 
 #### Solution
 
-Soit $F$ l’ensemble des livres en français. En notant $n(c,L)$ l’effectif du caractère $c$ dans le livre $L$ et $n(L)$ la longueur de ce livre, la fréquence cherchée est
+Soit $C$ l’ensemble des livres du corpus et $F$ le sous-ensemble des livres en français. On note $n(c,L)$ l’effectif du caractère $c$ dans le livre $L$. On note $n(L)$ la longueur de ce livre. La fréquence demandée rapporte les occurrences françaises à la longueur de tout le corpus.
 
 $$
-f(c)=\frac{\sum_{L\in F}n(c,L)}{\sum_{L\in F}n(L)}.
+f(c)=\frac{\sum_{L\in F}n(c,L)}{\sum_{L\in C}n(L)}.
 $$
 
-Le numérateur exige de relier l’effectif au symbole et à la langue du livre. Le dénominateur est indépendant du symbole et se calcule directement dans `corpus`. On suppose le total de caractères français strictement positif.
+Le numérateur exige de relier l’effectif au symbole et à la langue du livre. Le dénominateur est indépendant du symbole et se calcule directement dans `corpus`. On suppose le total de caractères du corpus strictement positif.
 
 ```sql
 SELECT f.symbole,
        1.0 * SUM(f.nb) / (
            SELECT SUM(nombreCaracteres)
            FROM corpus
-           WHERE langue = 'Français'
        ) AS frequence
 FROM (
-    SELECT c.symbole, o.nombreOccurrences AS nb
+    SELECT c.symbole, SUM(o.nombreOccurrences) AS nb
     FROM caractere AS c
     JOIN occurrences AS o ON o.idCar = c.idCar
     JOIN corpus AS l ON l.idLivre = o.idLivre
     WHERE l.langue = 'Français'
-    UNION ALL
+    GROUP BY c.symbole
+    UNION
     SELECT symbole, 0 AS nb
     FROM caractere
 ) AS f
 GROUP BY f.symbole;
 ```
 
-La table intermédiaire `f` contient les contributions des livres français. On y ajoute une contribution nulle par symbole : cela ne modifie aucun total et garantit une ligne de fréquence zéro pour un caractère absent. `UNION ALL` est important : si deux livres ont le même nombre d’occurrences d’un caractère, leurs deux contributions doivent être comptées. Le facteur `1.0` évite une division entière.
+La première branche additionne les effectifs des livres français par symbole. On ajoute ensuite une contribution nulle par symbole, ce qui garantit une ligne de fréquence zéro pour un caractère absent. `UNION` fusionne les deux lignes d’un symbole uniquement si son total français vaut déjà zéro. Le facteur `1.0` évite une division entière.
 
 > [!PIEGE]
-> Une moyenne des fréquences calculées livre par livre donnerait le même poids à un livre court et à un livre long. Ici chaque **caractère du corpus français**, et non chaque livre, doit peser autant. Si l’on souhaite à la place rapporter les occurrences françaises au total *toutes langues confondues*, on retire seulement le `WHERE` de la sous-requête du dénominateur.
+> Une moyenne des fréquences calculées livre par livre donnerait le même poids à un livre court et à un livre long. La somme des longueurs compte chaque caractère du corpus une fois. Pour calculer la fréquence parmi les seuls caractères des livres français, on ajoute `WHERE langue = 'Français'` dans la sous-requête du dénominateur.
 
 ## 1.3 — Compression
 
@@ -294,7 +296,9 @@ On change de problème : les observations de Bob sont fixées et on doit compare
 
 #### Solution
 
-À chaque date, il y a $K$ sommets distincts. Avec $N$ dates, cela donne **$NK$ sommets internes**. Dans une jonction, chacun des $K$ sommets de départ a $K$ successeurs : il y a $K^2$ arcs. Les jonctions vont de la couche 0 à la couche 1, puis jusqu’à la jonction des couches $N-2$ et $N-1$. Il y en a donc $N-1$, soit **$(N-1)K^2$ arcs internes**.
+À chaque date, il y a $K$ sommets distincts. Avec $N$ dates, cela donne **$NK$ sommets internes**.
+
+Dans une jonction, chacun des $K$ sommets de départ a $K$ successeurs : il y a $K^2$ arcs. Il y a une jonction par paire de couches consécutives, soit $N-1$ jonctions. Le graphe compte donc **$(N-1)K^2$ arcs internes**.
 
 Pour le graphe de la question suivante, on doit ainsi trouver six sommets internes et neuf arcs internes, en plus des liaisons avec $\sigma$ et $\tau$.
 
@@ -307,7 +311,7 @@ Pour le graphe de la question suivante, on doit ainsi trouver six sommets intern
 
 #### Solution
 
-La première observation vaut 2. Les arcs issus de $\sigma$ vers $S_{0,0}$, $S_{1,0}$ et $S_{2,0}$ ont donc respectivement les poids **$0{,}1$, $0{,}1$ et $0{,}6$**. C’est toute la ligne `E[2]`.
+La première observation vaut 2. Les arcs issus de $\sigma$ ont pour poids **$(0{,}1\,;\,0{,}1\,;\,0{,}6)$**, dans l’ordre des symboles 0, 1 et 2 de la première couche. C’est toute la ligne `E[2]`.
 
 À la date suivante, on observe 0. Pour aller de $S_{i,0}$ à $S_{k,1}$, il faut prendre la transition $i\to k$ et observer 0 sachant que $k$ a été émis. Le poids est donc $P_{i,k}E_{0,k}$. Par exemple, pour aller de l’état 2 à l’état 0, on obtient $0{,}2\times0{,}7=0{,}14$.
 
@@ -321,7 +325,7 @@ $$
 \end{pmatrix}.
 $$
 
-Enfin, chacun des sommets $S_{0,1}$, $S_{1,1}$ et $S_{2,1}$ est relié à $\tau$ par **un arc de poids 1**.
+Enfin, chaque sommet de la seconde couche est relié à $\tau$ par **un arc de poids 1**.
 
 > [!PIEGE]
 > $0{,}14$ est le poids d’un **arc**, pas celui du chemin `[2, 0]`. Pour évaluer ce chemin, il faut aussi tenir compte du poids initial $0{,}6$.
@@ -408,7 +412,7 @@ Ce coût est inférieur à celui d’un examen de **tous** les arcs : le glouton
 
 #### Solution
 
-On lit la figure avec $0{,}1$ sur la diagonale $0\to1$ et $0{,}9$ sur la diagonale $1\to0$ ; cette attribution est précisée car les traits des diagonales ne sont pas reproduits dans le texte extrait.
+Dans la figure 4, la diagonale de 0 à 1 porte le poids $0{,}1$. Celle de 1 à 0 porte le poids $0{,}9$.
 
 Le glouton choisit l’entrée de poids $0{,}6$, donc l’état 0, puis l’arc de poids $0{,}5$ plutôt que celui de poids $0{,}1$. Son chemin est **$\sigma\to S_{0,0}\to S_{0,1}\to\tau$**, soit **`[0, 0]`**. Voici la comparaison complète, le dernier arc vers $\tau$ étant de poids 1 :
 

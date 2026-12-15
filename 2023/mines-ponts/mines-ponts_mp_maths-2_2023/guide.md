@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La fonction de Wallis est donnée par une intégrale dans laquelle le paramètre est un **exposant** :
@@ -54,7 +56,7 @@ $$\begin{aligned}
 -\frac{1}{n^2}\int_0^\pi P''(t)\cos(nt)\,dt.
 \end{aligned}$$
 La dernière intégrale est nulle, car $P''$ est constante. Pour obtenir le même numérateur $1$ aux rangs pairs et impairs, il faut $P'(\pi)=0$ et $P'(0)=-1$. On trouve
-$$\boxed{\alpha=\frac1{2\pi},\qquad \beta=-1}.$$
+$$\boxed{(\alpha,\beta)=\left(\frac1{2\pi},-1\right)}.$$
 
 Pour la seconde identité, la formule de différence de deux sinus donne
 $$2\sin(t/2)\cos(kt)=\sin((k+1/2)t)-\sin((k-1/2)t).$$
@@ -86,7 +88,7 @@ $$\begin{aligned}
 Le quotient de la première intégrale s'écrit
 $$\frac{P(t)}{2\sin(t/2)}
 =\frac{t/(2\pi)-1}{\sin(t/2)/(t/2)}.$$
-Le dénominateur se prolonge en une fonction lisse, non nulle sur le segment, de valeur $1$ en zéro. Le quotient prolongé satisfait donc bien l'hypothèse $C^1$. Le premier terme tend vers zéro avec la fréquence $n+1/2$. Il reste à intégrer le polynôme :
+D'après la série entière du sinus, le dénominateur se prolonge en une fonction lisse, non nulle sur le segment, de valeur $1$ en zéro. Le quotient prolongé satisfait donc bien l'hypothèse $C^1$. Le premier terme tend vers zéro avec la fréquence $n+1/2$. Il reste à intégrer le polynôme :
 $$\int_0^\pi P(t)\,dt=\left[\frac{t^3}{6\pi}-\frac{t^2}{2}\right]_0^\pi=-\frac{\pi^2}{3}.$$
 Finalement,
 $$\boxed{\sigma(1)=\frac{\pi^2}{6}}.$$
@@ -107,10 +109,12 @@ La même relation de récurrence sert deux fois : près de $-1$ elle ramène à 
 
 #### Solution
 
-Pour $x$ fixé, $(\sin t/t)^x\to1$ quand $t\to0^+$. La convergence de l'intégrale est donc celle de $t^x$ en zéro. À $\pi/2$, l'intégrande est continue, quelle que soit la valeur de $x$. On en déduit
+Pour $x$ fixé, l'intégrande est continue et strictement positive sur $]0,\pi/2]$. Comme $(\sin t/t)^x\to1$ quand $t\to0^+$, la convergence de l'intégrale est celle de $t^x$ en zéro. On en déduit
 $$\boxed{D_f=]-1,+\infty[=I}.$$
 
-Fixons $x\in I$. Dans $f(x+2)$, intégrons $(\sin t)^{x+1}\sin t$ par parties d'abord sur $[\varepsilon,\pi/2]$. Le produit $-(\sin t)^{x+1}\cos t$ est nul à droite et tend vers zéro à gauche lorsque $\varepsilon\to0^+$, car $x+1>0$. L'intégrale restante converge puisque son intégrande est en module au plus $(x+1)(\sin t)^x$. Ainsi
+Fixons $x\in I$. Dans $f(x+2)$, intégrons $(\sin t)^{x+1}\sin t$ par parties d'abord sur $[\varepsilon,\pi/2]$.
+
+Le produit $-(\sin t)^{x+1}\cos t$ est nul à droite et tend vers zéro à gauche lorsque $\varepsilon\to0^+$, car $x+1>0$. L'intégrale restante converge puisque son intégrande est en module au plus $(x+1)(\sin t)^x$. Ainsi
 $$\begin{aligned}
 f(x+2)&=(x+1)\int_0^{\pi/2}(\sin t)^x\cos^2t\,dt\\
 &=(x+1)\int_0^{\pi/2}\bigl((\sin t)^x-(\sin t)^{x+2}\bigr)\,dt.
@@ -131,8 +135,10 @@ Pour $t>0$, l'intégrande est l'exponentielle de $x\ln(\sin t)$. Sa dérivée d'
 $$(\sin t)^x(\ln(\sin t))^j.$$
 Sur un segment $[a,b]\subset I$, on a $(\sin t)^x\leq(\sin t)^a$ car la base appartient à $]0,1]$. Pour chacun des ordres $j=0,1,2$, on dispose donc du majorant indépendant de $x$
 $$M_j(t)=(\sin t)^a|\ln(\sin t)|^j.$$
-Près de zéro, il est équivalent à $t^a|\ln t|^j$. Choisissons $\eta>0$ tel que $a-\eta>-1$ : la comparaison avec $t^{a-\eta}$ assure l'intégrabilité. Il n'y a pas de difficulté à l'autre borne. Les dérivées de l'intégrande étant continues en $x$, le théorème de dérivation des intégrales à paramètre donne $f\in C^2(I)$ et
-$$f^{(j)}(x)=\int_0^{\pi/2}(\sin t)^x(\ln(\sin t))^j\,dt,\qquad j=1,2.$$
+Près de zéro, il est équivalent à $t^a|\ln t|^j$. Choisissons $\eta>0$ tel que $a-\eta>-1$ : la comparaison avec $t^{a-\eta}$ assure l'intégrabilité. Il n'y a pas de difficulté à l'autre borne.
+
+Les dérivées de l'intégrande étant continues en $x$, le théorème de dérivation des intégrales à paramètre donne $f\in C^2(I)$ et, pour $j\in\{1,2\}$,
+$$f^{(j)}(x)=\int_0^{\pi/2}(\sin t)^x(\ln(\sin t))^j\,dt.$$
 Le premier intégrande est strictement négatif sur $]0,\pi/2[$ et le second strictement positif. Ainsi **$f$ est strictement décroissante et strictement convexe** sur $I$.
 
 > [!METHODE]
@@ -144,7 +150,9 @@ Le premier intégrande est strictement négatif sur $]0,\pi/2[$ et le second str
 
 #### Solution
 
-Quand $x$ tend vers $-1$ par la droite, $x+2$ tend vers $1$, point de continuité de $f$. La relation (1) montre que $(x+1)f(x)$ tend vers $f(1)$. Or
+Quand $x$ tend vers $-1$ par la droite, $x+2$ tend vers $1$, point de continuité de $f$.
+
+La relation (1) montre que $(x+1)f(x)$ tend vers $f(1)$. Or
 $$f(1)=\int_0^{\pi/2}\sin t\,dt=1.$$
 La limite étant non nulle, elle fournit l'équivalent
 $$\boxed{f(x)\underset{x\to-1^+}{\sim}\frac1{x+1}}.$$
@@ -212,7 +220,9 @@ Le développement de l'exponentielle suggère d'intégrer les puissances de $\ln
 
 #### Solution
 
-Puisque $\sin t/t=1+O(t^2)$, on a $\ln(\sin t)=\ln t+O(t^2)$ près de zéro. Pour $n\geq1$ fixé, la valeur absolue de l'intégrande de $D_n$ est donc équivalente à $|\ln t|^n$. Cette fonction est intégrable, par exemple parce que $t^{1/2}|\ln t|^n\to0$. À $\pi/2$, l'intégrande n'a pas de singularité. Enfin $D_0$ est simplement l'intégrale de $1$, de valeur $\pi/2$.
+Puisque $\sin t/t=1+O(t^2)$, on a $\ln(\sin t)=\ln t+O(t^2)$ près de zéro. Pour $n\geq1$ fixé, la valeur absolue de l'intégrande de $D_n$ est donc équivalente à $|\ln t|^n$. Cette fonction est intégrable, par exemple parce que $t^{1/2}|\ln t|^n\to0$.
+
+À $\pi/2$, l'intégrande n'a pas de singularité. Enfin $D_0$ est simplement l'intégrale de $1$, de valeur $\pi/2$.
 
 La réflexion $u=\pi/2-t$ échange sinus et cosinus et intervertit les bornes, d'où
 $$\boxed{D_1=\int_0^{\pi/2}\ln(\cos u)\,du}.$$
@@ -240,7 +250,9 @@ $$\begin{aligned}
 f'(1)&=\int_0^{\pi/2}\sin t\ln(\sin t)\,dt\\
 &=\frac12\int_0^1\ln(1-u^2)\,du.
 \end{aligned}$$
-Écrivons $\ln(1-u^2)=\ln(1-u)+\ln(1+u)$. Le premier terme s'intègre en $-1$, par substitution $v=1-u$ et puisque $v\ln v\to0$ en zéro. Pour le second, on intègre $\ln v$ entre $1$ et $2$, ce qui donne $2\ln 2-1$. Ainsi
+Écrivons $\ln(1-u^2)=\ln(1-u)+\ln(1+u)$. Le premier terme s'intègre en $-1$, par substitution $v=1-u$ et puisque $v\ln v\to0$ en zéro.
+
+Pour le second, on intègre $\ln v$ entre $1$ et $2$, ce qui donne $2\ln 2-1$. Ainsi
 $$\boxed{f'(1)=\ln 2-1}.$$
 
 > [!METHODE]
@@ -248,19 +260,23 @@ $$\boxed{f'(1)=\ln 2-1}.$$
 
 ### Q11
 > [!INDICATION]
-> Choisir pour nouvelle variable l'opposé du logarithme élevé à la puissance $n$. Suivre la borne $t=0$ dans ce changement de variable.
+> Prendre pour nouvelle variable l'opposé de $\ln(\sin t)$. Suivre la borne $t=0$ dans ce changement de variable.
 
 > [!INDICATION]
 > Comparer le poids de la nouvelle intégrale à $e^{-u}$, dont les moments entiers se calculent par récurrence. Pour majorer l'écart, comparer $\sqrt{1-e^{-2u}}$ à $1-e^{-2u}$.
 
 #### Solution
 
-Posons $u=-\ln(\sin t)$. Quand $t$ croît de $0$ à $\pi/2$, la nouvelle variable décroît de $+\infty$ à $0$. On a $\sin t=e^{-u}$ et $\cos t=\sqrt{1-e^{-2u}}$ à l'intérieur de l'intervalle, d'où
+Posons $u=-\ln(\sin t)$. Quand $t$ croît de $0$ à $\pi/2$, la nouvelle variable décroît de $+\infty$ à $0$.
+
+On a $\sin t=e^{-u}$ et $\cos t=\sqrt{1-e^{-2u}}$ à l'intérieur de l'intervalle, d'où
 $$dt=-\frac{e^{-u}}{\sqrt{1-e^{-2u}}}\,du.$$
 En échangeant les bornes et en tenant compte de la parité de la puissance, on obtient
 $$\boxed{(-1)^nD_n=\int_0^\infty\frac{u^n}{\sqrt{e^{2u}-1}}\,du}.$$
 
-Notons $K(u)=1/\sqrt{e^{2u}-1}$. Pour estimer le moment d'ordre $n$, écrivons $K(u)=e^{-u}(1-e^{-2u})^{-1/2}$. Le nombre $s=1-e^{-2u}$ appartient à $]0,1[$ ; on a donc $1\leq1/\sqrt{s}\leq1/s$. En soustrayant $1$ et en multipliant par $e^{-u}$, il vient
+Notons $K(u)=1/\sqrt{e^{2u}-1}$. Pour estimer le moment d'ordre $n$, écrivons $K(u)=e^{-u}(1-e^{-2u})^{-1/2}$.
+
+Le nombre $s=1-e^{-2u}$ appartient à $]0,1[$, donc $1\leq1/\sqrt{s}\leq1/s$. En soustrayant $1$ et en multipliant par $e^{-u}$, il vient
 $$0\leq K(u)-e^{-u}\leq\frac{e^{-u}}{e^{2u}-1}.$$
 La convexité de l'exponentielle donne $e^{2u}-1\geq2u$. L'erreur est ainsi contrôlée par $e^{-u}/(2u)$, ce qui abaisse d'une unité l'ordre du moment à intégrer.
 
@@ -287,7 +303,7 @@ $$\begin{aligned}
 &=(\sin t)^{-|x|}.
 \end{aligned}$$
 Comme $-|x|>-1$, cette dernière fonction est intégrable ; elle majore en particulier toutes les sommes partielles en valeur absolue. On peut donc intégrer la série terme à terme :
-$$\boxed{f(x)=\sum_{n=0}^\infty\frac{D_n}{n!}x^n\quad\text{pour }-1<x<1}.$$
+$$\boxed{f(x)=\sum_{n=0}^\infty\frac{D_n}{n!}x^n}.$$
 
 Q11 donne en outre $|D_n|/n!\to1$. Pour $|x|\geq1$, le terme général ne tend pas vers zéro. Cela établit que **le rayon est $1$**, bien que $f$ elle-même soit, par exemple, parfaitement définie en $1$.
 
@@ -311,7 +327,9 @@ $$a^2\cos^2x+b^2\sin^2x=c^2(1-2\rho\cos(2x)+\rho^2).$$
 En dérivant le logarithme, le facteur constant disparaît :
 $$\Psi'(x)=\frac{4\rho\sin(2x)}{1-2\rho\cos(2x)+\rho^2}.$$
 
-Pour identifier cette expression à la série proposée, remarquons que $|b-a|<a+b$. Le nombre $z=\rho e^{2ix}$ vérifie donc $|z|<1$. Sa série géométrique à partir du rang $1$ a pour somme $z/(1-z)$. En multipliant numérateur et dénominateur par $1-\overline z$, le numérateur devient $z-|z|^2$, de même partie imaginaire que $z$. Ainsi
+Pour identifier cette expression à la série proposée, remarquons que $|b-a|<a+b$. Le nombre $z=\rho e^{2ix}$ vérifie donc $|z|<1$. Sa série géométrique à partir du rang $1$ a pour somme $z/(1-z)$.
+
+En multipliant numérateur et dénominateur par $1-\overline z$, le numérateur devient $z-|z|^2$, de même partie imaginaire que $z$. Ainsi
 $$\sum_{k=1}^\infty\rho^k\sin(2kx)=\frac{\rho\sin(2x)}{|1-\rho e^{2ix}|^2}.$$
 Le carré du module est précisément le dénominateur de $\Psi'$. Il vient
 $$\boxed{\Psi'(x)=4\sum_{k=1}^\infty\rho^k\sin(2kx)}.$$
@@ -371,7 +389,9 @@ $$\begin{aligned}
 &=8D_2.
 \end{aligned}$$
 
-Calculons la même limite par Q15. La demi-somme de $a_n$ et $b_n$ vaut $1/2$, et $\rho_n=(n-1)/(n+1)$ tend vers $1$. Grâce à la continuité de $\sigma$ **à la borne** $1$, établie en Q1, et à sa valeur calculée en Q3,
+Calculons la même limite par Q15. La demi-somme de $a_n$ et $b_n$ vaut $1/2$, et $\rho_n=(n-1)/(n+1)$ tend vers $1$.
+
+Grâce à la continuité de $\sigma$ **à la borne** $1$, établie en Q1, et à sa valeur calculée en Q3,
 $$8D_2=4\pi(\ln 2)^2+2\pi\frac{\pi^2}{6}.$$
 La dérivation sous l'intégrale de Q5 identifie $D_2$ à $f''(0)$, d'où
 $$\boxed{f''(0)=\frac{\pi}{2}(\ln 2)^2+\frac{\pi^3}{24}}.$$
@@ -385,22 +405,30 @@ La relation de pas deux propage une valeur sur une suite d'arguments, mais ne re
 
 ### Q17
 > [!INDICATION]
-> Calculer la dérivée seconde de $\ln f$. Reconnaître dans l'inégalité à établir un carré de produit scalaire d'intégrales.
+> Calculer la dérivée seconde de $\ln f$. Pour en contrôler le signe, penser à l'inégalité de Cauchy-Schwarz pour un produit scalaire intégral.
 
 #### Solution
 
 Une première condition est indispensable : $f$ est strictement positive, puisque son intégrande l'est sur $]0,\pi/2]$. On peut donc former son logarithme et écrire
 $$(\ln f)''(x)=\frac{f(x)f''(x)-f'(x)^2}{f(x)^2}.$$
-Pour un $x$ fixé dans $I$, posons $u(t)=(\sin t)^{x/2}$ et $v(t)=u(t)\ln(\sin t)$. Leurs carrés sont intégrables d'après Q5. Sur $]0,\pi/2[$, les intégrales de $u^2$, de $uv$ et de $v^2$ sont respectivement $f(x)$, $f'(x)$ et $f''(x)$. Cauchy-Schwarz donne donc
+Pour un $x$ fixé dans $I$, posons $u(t)=(\sin t)^{x/2}$ et $v(t)=u(t)\ln(\sin t)$. Appliquons Cauchy-Schwarz à ces deux fonctions sur $[\varepsilon,\pi/2]$.
+
+D'après Q5, les intégrales de $u^2$, de $uv$ et de $v^2$ convergent vers leurs intégrales sur $]0,\pi/2]$ lorsque $\varepsilon\to0^+$.
+
+Leurs limites sont respectivement $f(x)$, $f'(x)$ et $f''(x)$. On obtient donc
 $$f'(x)^2\leq f(x)f''(x).$$
-La dérivée seconde du logarithme est positive ou nulle : **$f$ est ln-convexe sur $I$**. En fait l'inégalité est stricte, puisque $v/u=\ln(\sin t)$ n'est pas constante.
+La dérivée seconde du logarithme est positive ou nulle : **$f$ est ln-convexe sur $I$**.
+
+On a même une inégalité stricte. Pour $\lambda=f'(x)/f(x)$,
+$$\int_0^{\pi/2}(v(t)-\lambda u(t))^2\,dt=f''(x)-\frac{f'(x)^2}{f(x)}.$$
+Cette intégrale est strictement positive puisque $v/u=\ln(\sin t)$ n'est pas constante et que l'intégrande est continu sur $]0,\pi/2]$.
 
 > [!PIEGE]
 > La seule inégalité $f''\geq0$ obtenue en Q5 n'établit pas la convexité du logarithme. Il faut aussi contrôler le terme $(f')^2$.
 
 ### Q18
 > [!INDICATION]
-> Appliquer (1) avec un argument pair au sens de l'écriture $2x$, puis passer au logarithme. Additionner les accroissements de pas un.
+> Appliquer (1) en $2x$, puis passer au logarithme. Additionner les accroissements de pas un.
 
 #### Solution
 
@@ -420,7 +448,11 @@ $$\boxed{F(x+p)=F(x)+\sum_{k=0}^{p-1}\ln\!\left(\frac{2x+2k+1}{2x+2k+2}\right)}.
 
 #### Solution
 
-La convexité de $\ln f$ se conserve par composition avec l'application linéaire $x\mapsto2x$, donc $F$ est convexe. Pour les points $n-1<n<n+x$, la pente de la corde de $n-1$ à $n$ est au plus celle de $n$ à $n+x$. D'autre part, puisque $n+x\leq n+p$, la pente issue de $n$ ne peut que croître en déplaçant l'extrémité droite de $n+x$ à $n+p$. Cela donne exactement
+La convexité de $\ln f$ se conserve par composition avec l'application linéaire $x\mapsto2x$, donc $F$ est convexe.
+
+Pour les points $n-1<n<n+x$, la pente de la corde de $n-1$ à $n$ est au plus celle de $n$ à $n+x$.
+
+D'autre part, puisque $n+x\leq n+p$, la pente issue de $n$ ne peut que croître en déplaçant l'extrémité droite de $n+x$ à $n+p$. Cela donne exactement
 $$\boxed{F(n)-F(n-1)
 \leq\frac{F(n+x)-F(n)}{x}
 \leq\frac{F(n+p)-F(n)}{p}}.$$
@@ -469,7 +501,9 @@ Le membre de droite ne change pas si l'on y remplace $g$ par $f$, et vaut alors 
 
 #### Solution
 
-Soit $T>0$ et soit $g$ une solution sur $]-T,+\infty[$. Posons $u(x)=g(Tx)$ pour $x\in I$. Le logarithme de $u$ est convexe, car il s'obtient en composant $\ln g$ avec une application linéaire. En substituant $t=Tx$ dans la relation donnée et en simplifiant par $T$, on obtient
+Soit $g$ une solution sur $]-T,+\infty[$. Posons $u(x)=g(Tx)$ pour $x\in I$. Le logarithme de $u$ est convexe, car il s'obtient en composant $\ln g$ avec une application linéaire.
+
+En substituant $t=Tx$ dans la relation donnée et en simplifiant par $T$, on obtient
 $$(x+1)u(x)=(x+2)u(x+2).$$
 Il ne manque que la normalisation en zéro. Comme $u(0)>0$, la fonction $v=\frac{\pi}{2u(0)}u$ est bien définie, reste ln-convexe et vérifie la même relation, qui est homogène. Cette fois $v(0)=\pi/2$, donc $v=f$ par Q20. En revenant à $t$, on obtient la famille
 $$\boxed{g(t)=C f(t/T),\qquad C>0}.$$

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 2 heures sur 100 points comporte sept exercices indépendants. Les trois premiers évaluent le calcul numérique et littéral, le tableur, la géométrie de la sphère et les statistiques. La construction géométrique et l'étude des tarifs concentrent les raisonnements en plusieurs étapes. Les deux derniers exercices portent sur des lancers de dé et sur un tracé programmé dans Scratch.
@@ -94,12 +96,12 @@ Les nombres 3, 11 et 13 sont premiers. **L'affirmation est fausse** puisque le f
 
 ## Exercice 2 — QCM (12 points)
 
-Sur la copie, il suffit d'indiquer la lettre choisie. Les calculs et rappels ci-dessous permettent de contrôler chaque choix.
+Sur la copie, il suffit d'indiquer le numéro de chaque question et la lettre choisie. Les calculs et rappels ci-dessous permettent de contrôler chaque choix.
 
 ### Q1
 
 > [!INDICATION]
-> Repère la proposition qui commence comme une formule de tableur et désigne une plage de cellules contiguës.
+> Repère les propositions qui commencent par le signe égal. Laquelle additionne les valeurs des trois cellules de la plage ?
 
 #### Solution
 

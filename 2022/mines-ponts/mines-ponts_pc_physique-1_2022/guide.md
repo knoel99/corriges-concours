@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment mesurer une séparation trop petite pour voir deux images ou deux raies distinctes ? L’épreuve propose deux expériences de Michelson. Dans la première, deux étoiles décalées sur le ciel donnent deux systèmes de franges de même interfrange, mais décalés l’un par rapport à l’autre. Dans la seconde, deux raies voisines donnent des oscillations de périodes légèrement différentes lorsqu’on déplace un miroir. Dans les deux cas, il faut savoir **additionner des éclairements**, puis interpréter une perte de contraste.
@@ -32,7 +34,9 @@ On commence dans le référentiel du barycentre, où la dynamique des deux étoi
 
 #### Solution
 
-Le vecteur $\vec e_r$ est orienté de $O$ vers $B$. Comme les étoiles ont même masse, $O$ est le milieu du segment $AB$. La source de la force sur $B$ est $A$, à distance $2r$, et l’attraction est de sens opposé à $\vec e_r$. Par conséquent,
+Le vecteur $\vec e_r$ est orienté de $O$ vers $B$. Comme les étoiles ont même masse, $O$ est le milieu du segment $AB$.
+
+La source de la force sur $B$ est $A$, à distance $2r$. L’attraction est de sens opposé à $\vec e_r$. Par conséquent,
 
 $$\boxed{\vec F_B=-\frac{GM^2}{4r^2}\vec e_r}$$
 
@@ -67,6 +71,8 @@ $$T_1^2=\frac{4\pi^2D^3}{G(2M)}$$
 À la même échelle de distance, l’année terrestre vérifie $T_0^2\simeq 4\pi^2D^3/(GM)$, la masse de la Terre étant négligeable devant celle du Soleil. Le rapport des carrés des périodes vaut donc $1/2$.
 
 $$\boxed{T_1\simeq\frac{T_0}{\sqrt{2}}\simeq0{,}71\ \mathrm{an}}$$
+
+Le calcul direct avec les valeurs arrondies de $G$, $M$ et de l’unité astronomique donne $0{,}70$ an à deux chiffres significatifs.
 
 ### Q3
 > [!INDICATION]
@@ -142,7 +148,7 @@ $$
 \end{aligned}
 $$
 
-Les constantes demandées sont **$K=-Gm_{\rm tot}$ et $n=3$**.
+Avec le signe moins déjà présent dans la relation demandée, les constantes sont **$K=Gm_{\rm tot}$ et $n=3$**.
 
 ### Q7
 > [!INDICATION]
@@ -199,7 +205,11 @@ On obtient **$L_{\max}\simeq1{,}4\times10^2\ \mathrm{AL}$**. Au-delà, aucune or
 
 D’après **Malus-Dupin**, après des réflexions ou réfractions successives, les rayons d’une onde issue d’un point restent normaux aux surfaces d’onde. Sur chacune d’elles, le chemin optique compté depuis la source est le même. En particulier, entre un point du plan focal et un front plan conjugué par la lentille, il n’est pas nécessaire de calculer le trajet à travers le verre de la lentille.
 
-L’étoile $A$ est sur l’axe ; ses rayons arrivent en phase sur les deux voies. Par symétrie, ils sont en phase en $F'$. Notons $a$ la base transverse de sortie, d’un centre de faisceau à l’autre. Prenons $x=0$ en $F'$ et $x$ croissant de la voie 1 vers la voie 2. Pour $P$ d’abscisse positive, le trajet de sortie de la voie 1 est le plus long. La projection sur la direction inclinée de $\beta$ donne $a\sin\beta$. La lentille associe à cette direction $x=f'\tan\beta$, de sorte qu’en approximation paraxiale
+L’étoile $A$ est sur l’axe et ses rayons arrivent en phase sur les deux voies. Par symétrie, ils sont en phase en $F'$. Notons $a$ la base transverse de sortie, d’un centre de faisceau à l’autre.
+
+Prenons $x=0$ en $F'$ et $x$ croissant de la voie 1 vers la voie 2. Pour $P$ d’abscisse positive, le trajet de sortie de la voie 1 est le plus long.
+
+La projection sur la direction inclinée de $\beta$ donne $a\sin\beta$. La lentille associe à cette direction $x=f'\tan\beta$, de sorte qu’en approximation paraxiale
 
 $$\boxed{\delta_A=(AM_1P)-(AM_2P)\simeq\frac{ax}{f'}}$$
 
@@ -237,11 +247,13 @@ Au centre, le résultat vaut $4I_{0A}$ : les amplitudes s’y ajoutent avant él
 
 Les processus d’émission des étoiles n’entretiennent pas de différence de phase stable. Le terme croisé entre un champ issu de $A$ et un champ issu de $B$ s’annule en moyenne : **les sources sont mutuellement incohérentes**. Cela n’annule pas les interférences de chaque étoile avec elle-même.
 
-Soit $\vec u_B$ le vecteur unitaire de propagation incidente de la lumière de $B$. Pour une onde plane, la contribution d’entrée à « voie 1 moins voie 2 » est $\vec u_B\cdot\overrightarrow{M_2M_1}$. Prenons pour sens positif de $\theta$ une inclinaison de la propagation vers $M_2$ le long de la base $M_1M_2$, de longueur $b$. Cette projection vaut $-b\sin\theta$. La partie de sortie, pour le même $P$, est inchangée :
+Soit $\vec u_B$ le vecteur unitaire de propagation incidente de la lumière de $B$. Pour une onde plane, la contribution d’entrée à « voie 1 moins voie 2 » est $\vec u_B\cdot\overrightarrow{M_2M_1}$.
 
-$$\boxed{\delta_B=\delta_A-b\sin\theta\simeq\frac{ax}{f'}-b\theta}$$
+Sur la figure 4, le rayon incident descend pour $\theta>0$. Sa composante dans le sens de $M_2$ vers $M_1$ vaut $\sin\theta$.
 
-Si l’on oriente l’angle par la direction vers l’étoile plutôt que par celle de propagation, le terme d’entrée se note avec le signe opposé. On doit garder sa convention pour les phases des deux voies ; les conditions sur le contraste seront identiques.
+La base d’entrée ayant pour longueur $b$, sa contribution à la différence de marche vaut $b\sin\theta$. La partie de sortie, pour le même point $P$, est inchangée.
+
+$$\boxed{\delta_B=\delta_A+b\sin\theta\simeq\frac{ax}{f'}+b\theta}$$
 
 ### Q12
 > [!INDICATION]
@@ -252,9 +264,11 @@ Si l’on oriente l’angle par la direction vers l’étoile plutôt que par ce
 
 #### Solution
 
-Avec la normalisation de Q10 pour chacune des étoiles, le signal de $B$ est obtenu en changeant $I_{0A}$ en $I_{0B}$ et $\delta_A$ en $\delta_B$. Posons $\phi=2\pi x/i$ et $\psi=2\pi b\sin\theta/\lambda_0$. L’incohérence mutuelle autorise la somme
+Avec la normalisation de Q10 pour chacune des étoiles, le signal de $B$ est obtenu en changeant $I_{0A}$ en $I_{0B}$ et $\delta_A$ en $\delta_B$.
 
-$$I=2(I_{0A}+I_{0B})+2\left[I_{0A}\cos\phi+I_{0B}\cos(\phi-\psi)\right]$$
+Posons $\phi=2\pi x/i$ et $\psi=2\pi b\sin\theta/\lambda_0$. L’incohérence mutuelle autorise la somme
+
+$$I=2(I_{0A}+I_{0B})+2\left[I_{0A}\cos\phi+I_{0B}\cos(\phi+\psi)\right]$$
 
 Le terme entre crochets est une seule sinusoïde en $\phi$. Le formulaire donne son amplitude $A$ par
 
@@ -303,9 +317,13 @@ Pour une largeur transverse utile $\ell_\perp$, le premier zéro de diffraction 
 
 $$\frac{X}{i}\simeq\frac{a}{\ell_\perp}$$
 
-Pour obtenir une dizaine de franges **en tout**, réparties de part et d’autre, il faut atteindre environ le cinquième ordre de chaque côté. Cela demande $5i<X$, soit une largeur projetée **inférieure à environ $a/5=0{,}50\ \mathrm m$**. Prendre un peu moins que la borne évite de placer l’ordre recherché au bord sombre du lobe.
+Pour obtenir une dizaine de franges **en tout**, réparties de part et d’autre, il faut atteindre environ le cinquième ordre de chaque côté. Cela demande $5i<X$, soit une largeur projetée $\ell_\perp<a/5=0{,}50\ \mathrm m$.
 
-Si l’objectif est une dizaine de franges **sur chaque côté**, il faut cette fois $10i<X$, soit **$\ell_\perp$ inférieure à environ $0{,}25\ \mathrm m$**. Dans ces formules, $\ell_\perp=\ell$ lorsque la largeur est spécifiée dans la pupille transverse ; une largeur mesurée sur une surface inclinée doit d’abord être projetée.
+Sur la figure 4, les miroirs auxiliaires sont à $45^\circ$ du faisceau axial. La largeur $\ell$ mesurée sur la surface du miroir a donc pour projection $\ell_\perp=\ell/\sqrt{2}$. La borne pour la largeur du miroir s’en déduit.
+
+$$\boxed{\ell<\frac{\sqrt{2}\,a}{5}\simeq0{,}71\ \mathrm m}$$
+
+Prendre un peu moins que cette borne évite de placer le cinquième ordre au bord sombre du lobe.
 
 > [!METHODE]
 > Pour compter des franges sous une enveloppe, calculer séparément l’interfrange et la demi-largeur du lobe. Le quotient donne le nombre d’intervalles **d’un seul côté**. Ici, resserrer chaque ouverture élargit l’enveloppe sans resserrer les franges.
@@ -330,7 +348,7 @@ $$\frac{\mathrm d\vec L_O}{\mathrm dt}=\vec r\times\vec F=\vec 0$$
 
 Le vecteur $\vec L_O$ conserve donc non seulement sa norme, mais aussi sa direction. Or $\vec L_O=\vec r\times m_e\vec v$ est orthogonal à $\vec r$ à tout instant. **Le rayon vecteur demeure dans le plan fixe normal à $\vec L_O$ passant par $O$.** Si $\vec L_O=\vec 0$, aucune direction normale n’est ainsi sélectionnée, mais le mouvement est radial et reste bien plan.
 
-Dans la suite on désigne par $J$ la norme du moment cinétique, pour ne pas la confondre avec une longueur.
+Comme dans l’énoncé, on note $\sigma=\|\vec L_O\|$ la norme du moment cinétique.
 
 ### Q16
 > [!INDICATION]
@@ -342,11 +360,11 @@ La force coulombienne est conservative, d’énergie potentielle $-k/r$ avec zé
 
 $$E=\frac12m_e\dot r^2+\frac12m_e r^2\dot\varphi^2-\frac{k}{r}$$
 
-Orientons l’angle dans le sens du mouvement. Comme $J=m_e r^2\dot\varphi$ est constant, le deuxième terme vaut $J^2/(2m_e r^2)$. À moment cinétique fixé, c’est désormais une fonction de la seule position radiale. On obtient l’équation recherchée :
+Orientons l’angle dans le sens du mouvement. Comme $\sigma=m_e r^2\dot\varphi$ est constant, le deuxième terme vaut $\sigma^2/(2m_e r^2)$. À moment cinétique fixé, c’est désormais une fonction de la seule position radiale. On obtient l’équation recherchée :
 
 $$\frac12m_e\dot r^2+U_{\rm eff}(r)=E$$
 
-$$\boxed{U_{\rm eff}(r)=\frac{J^2}{2m_e r^2}-\frac{e^2}{4\pi\varepsilon_0 r}}$$
+$$\boxed{U_{\rm eff}(r)=\frac{\sigma^2}{2m_e r^2}-\frac{e^2}{4\pi\varepsilon_0 r}}$$
 
 > [!METHODE]
 > Le terme positif en $1/r^2$ est de l’énergie cinétique angulaire réécrite, et non une nouvelle interaction. Cette réécriture permet de lire les distances accessibles sur l’inégalité $U_{\rm eff}(r)\leq E$.
@@ -357,19 +375,19 @@ $$\boxed{U_{\rm eff}(r)=\frac{J^2}{2m_e r^2}-\frac{e^2}{4\pi\varepsilon_0 r}}$$
 
 #### Solution
 
-À $J$ fixé, le mouvement radial est celui d’une coordonnée soumise à la force effective $-U'_{\rm eff}(r)$. Au minimum de $U_{\rm eff}$, cette force est nulle et une petite perturbation du rayon produit une force de rappel. Il s’agit d’un **équilibre radial stable**. Si le rayon est celui du minimum et que la vitesse radiale est nulle, l’électron reste à ce rayon et tourne : l’orbite est circulaire.
+À $\sigma$ fixé, le mouvement radial est celui d’une coordonnée soumise à la force effective $-U'_{\rm eff}(r)$. Au minimum de $U_{\rm eff}$, cette force est nulle et une petite perturbation du rayon produit une force de rappel. Il s’agit d’un **équilibre radial stable**. Si le rayon est celui du minimum et que la vitesse radiale est nulle, l’électron reste à ce rayon et tourne : l’orbite est circulaire.
 
 La condition d’équilibre donne
 
-$$-\frac{J^2}{m_e r_c^3}+\frac{k}{r_c^2}=0$$
+$$-\frac{\sigma^2}{m_e r_c^3}+\frac{k}{r_c^2}=0$$
 
-Il en résulte $r_c=J^2/(m_e k)$ ; on vérifie la stabilité par $U''_{\rm eff}(r_c)=k/r_c^3>0$. En revenant aux constantes électriques :
+Il en résulte $r_c=\sigma^2/(m_e k)$. La stabilité se vérifie par $U''_{\rm eff}(r_c)=k/r_c^3>0$. En revenant aux constantes électriques, on obtient
 
-$$\boxed{r_c=\frac{4\pi\varepsilon_0 J^2}{m_e e^2}}$$
+$$\boxed{r_c=\frac{4\pi\varepsilon_0 \sigma^2}{m_e e^2}}$$
 
 Au minimum, le terme angulaire vaut $k/(2r_c)$ et le terme d’attraction $-k/r_c$. Il reste $E_c=-k/(2r_c)$, soit
 
-$$\boxed{E_c=-\frac{m_e e^4}{2(4\pi\varepsilon_0)^2J^2}}$$
+$$\boxed{E_c=-\frac{m_e e^4}{2(4\pi\varepsilon_0)^2\sigma^2}}$$
 
 > [!PIEGE]
 > Un électron qui **passe** à $r_c$ avec une vitesse radiale non nulle n’est pas sur l’orbite circulaire. Il faut que l’énergie totale soit égale au minimum, pas seulement que le rayon prenne momentanément cette valeur.
@@ -383,7 +401,7 @@ $$\boxed{E_c=-\frac{m_e e^4}{2(4\pi\varepsilon_0)^2J^2}}$$
 
 #### Solution
 
-Avec $J=n\hbar$ et $\hbar=h/(2\pi)$, la formule précédente devient
+Avec $\sigma=n\hbar$ et $\hbar=h/(2\pi)$, la formule précédente devient
 
 $$E_n=-\frac{m_e e^4}{8\varepsilon_0^2h^2}\frac{1}{n^2}$$
 
@@ -405,7 +423,9 @@ L’énergie du photon est d’environ $3{,}0\times10^{-19}\ \mathrm J$. La long
 
 #### Solution
 
-Puisque $k/r$ est une énergie, $k=e^2/(4\pi\varepsilon_0)$ a la dimension d’une énergie multipliée par une longueur. D’autre part, $\hbar$ a pour unité $\mathrm{J\,s}$ et $c$ pour unité $\mathrm{m\,s^{-1}}$. Leur produit s’exprime donc aussi en $\mathrm{J\,m}$. **$\alpha=k/(\hbar c)$ est sans dimension.**
+Puisque $k/r$ est une énergie, $k=e^2/(4\pi\varepsilon_0)$ a la dimension d’une énergie multipliée par une longueur.
+
+D’autre part, $\hbar$ a pour unité $\mathrm{J\,s}$ et $c$ pour unité $\mathrm{m\,s^{-1}}$. Leur produit s’exprime donc aussi en $\mathrm{J\,m}$. **$\alpha=k/(\hbar c)$ est sans dimension.**
 
 Pour le calcul sans calculatrice, la forme de l’énoncé utilisant $h$ évite les facteurs $\pi$ :
 
@@ -438,7 +458,7 @@ La formule développée est celle de l’énergie de la particule libre à vites
 
 #### Solution
 
-L’équation radiale donne $m_e v^2=k/r$, alors que le moment cinétique est $J=m_evr$. Il en résulte $Jv=k$. En introduisant $J=n\hbar$, on obtient la vitesse réduite
+L’équation radiale donne $m_e v^2=k/r$, alors que le moment cinétique est $\sigma=m_evr$. Il en résulte $\sigma v=k$. En introduisant $\sigma=n\hbar$, on obtient la vitesse réduite
 
 $$\frac{v_n}{c}=\frac{\alpha}{n}$$
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures étudie la fonction de Wallis
@@ -41,7 +43,9 @@ $$\left|\int_0^\pi\varphi(t)\sin(xt)\,dt\right|
 \leq\frac{|\varphi(0)|+|\varphi(\pi)|+\int_0^\pi|\varphi'(t)|\,dt}{x}.$$
 L'intégrale tend donc vers zéro lorsque $x\to+\infty$.
 
-Prenons $P(t)=t^2/(2\pi)-t$. La fonction $\phi(t)=P(t)/(2\sin(t/2))$ se prolonge en une fonction de classe $C^1$ sur $[0,\pi]$ : après simplification par $t$, son dénominateur est $\sin(t/2)/(t/2)$, qui se prolonge en une fonction lisse de valeur $1$ en zéro. D'après Q2,
+Prenons $P(t)=t^2/(2\pi)-t$. Après simplification par $t$, le dénominateur de $\phi(t)=P(t)/(2\sin(t/2))$ est $\sin(t/2)/(t/2)$.
+
+D'après la série entière du sinus, ce dénominateur se prolonge en une fonction lisse de valeur $1$ en zéro. Le quotient se prolonge donc en une fonction de classe $C^1$ sur $[0,\pi]$. D'après Q2,
 $$\sum_{k=1}^n\frac1{k^2}
 =\int_0^\pi\phi(t)\sin((n+1/2)t)\,dt-\frac12\int_0^\pi P(t)\,dt.$$
 Le premier terme tend vers zéro et l'intégrale de $P$ vaut $-\pi^2/3$. Ainsi
@@ -52,7 +56,7 @@ $$\boxed{\sigma(1)=\frac{\pi^2}{6}}.$$
 ### Q4
 #### Solution
 
-Pour tout réel $x$ fixé, $(\sin t)^x\sim t^x$ en $0^+$. Il n'y a pas d'autre singularité. Le critère d'intégrabilité des puissances donne donc **$D_f=I=]-1,+\infty[$**.
+Pour tout réel $x$ fixé, l'intégrande est continue et strictement positive sur $]0,\pi/2]$, et $(\sin t)^x\sim t^x$ en $0^+$. Le critère d'intégrabilité des puissances donne donc **$D_f=I=]-1,+\infty[$**.
 
 Pour $x>-1$, on intègre par parties le produit $(\sin t)^{x+1}\sin t$ en prenant $-\cos t$ comme primitive du dernier facteur. Le terme de bord est nul, notamment en $0$ car $x+1>0$. Il vient
 $$\begin{aligned}
@@ -67,7 +71,9 @@ $$\boxed{(x+1)f(x)=(x+2)f(x+2)}.$$
 
 Sur tout segment $[a,b]\subset I$, pour $j\in\{0,1,2\}$, la dérivée d'ordre $j$ de l'intégrande par rapport à $x$ est majorée en valeur absolue par
 $$(\sin t)^a|\ln(\sin t)|^j.$$
-Ce majorant est intégrable : près de zéro il est équivalent à $t^a|\ln t|^j$, avec $a>-1$. La dérivation sous l'intégrale s'applique donc jusqu'à l'ordre deux et donne $f\in C^2(I)$ avec
+Près de zéro, ce majorant est équivalent à $t^a|\ln t|^j$. Pour $0<\eta<a+1$, les croissances comparées donnent
+$$t^a|\ln t|^j=O(t^{a-\eta}).$$
+Comme $a-\eta>-1$, le majorant est intégrable. La dérivation sous l'intégrale s'applique donc jusqu'à l'ordre deux et donne $f\in C^2(I)$ avec
 $$f^{(j)}(x)=\int_0^{\pi/2}(\sin t)^x\bigl(\ln(\sin t)\bigr)^j\,dt.$$
 Sur $]0,\pi/2[$, le logarithme est strictement négatif. Ainsi $f'<0$ et $f''>0$ sur $I$ : **$f$ est strictement décroissante et strictement convexe.**
 
@@ -117,7 +123,9 @@ L'ordonnée croît comme $1/(x+1)$ au voisinage droit de $-1$ et décroît comme
 ### Q9
 #### Solution
 
-On a $\ln(\sin t)=\ln t+O(t^2)$ en $0^+$. Pour chaque entier $n\geq1$, $|\ln t|^n=o(t^{-1/2})$ en zéro, d'où l'intégrabilité absolue de $(\ln(\sin t))^n$. Le cas $n=0$ donne $D_0=\pi/2$. Par le changement de variable $u=\pi/2-t$,
+On a $\ln(\sin t)=\ln t+O(t^2)$ en $0^+$. Pour chaque entier $n\geq1$, $|\ln t|^n=o(t^{-1/2})$ en zéro, d'où l'intégrabilité absolue de $(\ln(\sin t))^n$.
+
+Le cas $n=0$ donne $D_0=\pi/2$. Par le changement de variable $u=\pi/2-t$,
 $$\boxed{D_1=\int_0^{\pi/2}\ln(\cos u)\,du}.$$
 
 ### Q10
@@ -144,9 +152,11 @@ Le changement de variable $u=-\ln(\sin t)$ donne $dt=-du/\sqrt{e^{2u}-1}$ et ren
 $$\boxed{(-1)^nD_n=\int_0^\infty\frac{u^n}{\sqrt{e^{2u}-1}}\,du}.$$
 
 Pour $u>0$, on a $1\leq(1-e^{-2u})^{-1/2}\leq(1-e^{-2u})^{-1}$. Il s'ensuit que
-$$0\leq\frac{1}{\sqrt{e^{2u}-1}}-e^{-u}
-\leq\frac{e^{-u}}{e^{2u}-1}
-\leq\frac{e^{-u}}{2u}.$$
+$$\begin{aligned}
+0&\leq\frac{1}{\sqrt{e^{2u}-1}}-e^{-u}\\
+&\leq\frac{e^{-u}}{e^{2u}-1}\\
+&\leq\frac{e^{-u}}{2u}.
+\end{aligned}$$
 Or $\int_0^\infty u^m e^{-u}\,du=m!$ pour tout entier $m\geq0$, par intégrations par parties successives. Après multiplication par $u^n$ et intégration, pour $n\geq1$,
 $$0\leq(-1)^nD_n-n!\leq\frac{(n-1)!}{2}.$$
 En divisant par $n!$, on obtient
@@ -156,7 +166,7 @@ $$\boxed{D_n\underset{n\to\infty}{\sim}(-1)^n n!}.$$
 #### Solution
 
 Fixons $|x|<1$. Les sommes partielles du développement de $\exp(x\ln(\sin t))$ sont majorées en module par $\exp(|x|\,|\ln(\sin t)|)=(\sin t)^{-|x|}$. Cette fonction est intégrable d'après Q4. Par convergence dominée,
-$$\boxed{f(x)=\sum_{n=0}^{\infty}\frac{D_n}{n!}x^n\qquad (|x|<1)}.$$
+$$\boxed{f(x)=\sum_{n=0}^{\infty}\frac{D_n}{n!}x^n}.$$
 D'après Q11, $|D_n|/n!\to1$ : **le rayon de convergence est exactement $1$.**
 
 ## Partie IV — Convergence de suite de fonctions
@@ -164,12 +174,16 @@ D'après Q11, $|D_n|/n!\to1$ : **le rayon de convergence est exactement $1$.**
 ### Q13
 #### Solution
 
-L'argument du logarithme est lisse et minoré par $\min(a^2,b^2)>0$. Ainsi $\Psi$ est de classe $C^1$ sur $\mathbb R$. Posons $c=(a+b)/2$ ; alors $a=c(1-\rho)$ et $b=c(1+\rho)$. On a
+L'argument du logarithme est lisse et minoré par $\min(a^2,b^2)>0$. Ainsi $\Psi$ est de classe $C^1$ sur $\mathbb R$.
+
+Posons $c=(a+b)/2$. Alors $a=c(1-\rho)$ et $b=c(1+\rho)$. On a
 $$a^2\cos^2x+b^2\sin^2x=c^2(1-2\rho\cos(2x)+\rho^2).$$
 La dérivée de $\Psi$ vaut donc $4\rho\sin(2x)/(1-2\rho\cos(2x)+\rho^2)$. Comme $|\rho|<1$, la série géométrique de raison $z=\rho e^{2ix}$ donne
-$$\sum_{k=1}^{\infty}\rho^k\sin(2kx)
-=\operatorname{Im}\!\left(\frac{z}{1-z}\right)
-=\frac{\rho\sin(2x)}{1-2\rho\cos(2x)+\rho^2}.$$
+$$\begin{aligned}
+\sum_{k=1}^{\infty}\rho^k\sin(2kx)
+&=\operatorname{Im}\!\left(\frac{z}{1-z}\right)\\
+&=\frac{\rho\sin(2x)}{1-2\rho\cos(2x)+\rho^2}.
+\end{aligned}$$
 Ainsi
 $$\boxed{\Psi'(x)=4\sum_{k=1}^{\infty}\rho^k\sin(2kx)}.$$
 
@@ -184,7 +198,9 @@ $$\boxed{\Psi(x)=2\ln\!\left(\frac{a+b}{2}\right)-2\sum_{k=1}^{\infty}\frac{\rho
 ### Q15
 #### Solution
 
-Les sommes partielles de Q14, constante comprise, convergent uniformément vers $\Psi$ sur $[0,\pi]$ ; leurs carrés convergent donc uniformément vers $\Psi^2$. Pour $k,\ell\geq1$, l'intégrale de $\cos(2kx)$ sur ce segment est nulle et celle de $\cos(2kx)\cos(2\ell x)$ vaut $\frac{\pi}{2}\delta_{k\ell}$ par linéarisation. En intégrant le carré de la somme partielle puis en passant à la limite, il vient
+Le terme d'indice $k\geq1$ de la série de Q14 est majoré en module par $2|\rho|^k/k$. La série converge donc normalement sur $[0,\pi]$. Ses sommes partielles convergent uniformément vers $\Psi$ et sont uniformément bornées, ce qui donne la convergence uniforme de leurs carrés vers $\Psi^2$.
+
+Pour $k,\ell\geq1$, l'intégrale de $\cos(2kx)$ sur ce segment est nulle et celle de $\cos(2kx)\cos(2\ell x)$ vaut $\frac{\pi}{2}\delta_{k\ell}$ par linéarisation. En intégrant le carré de la somme partielle puis en passant à la limite, il vient
 $$\boxed{\int_0^\pi\Psi(x)^2\,dx
 =4\pi\left(\ln\frac{a+b}{2}\right)^2+2\pi\sigma(\rho^2)}.$$
 
@@ -206,7 +222,11 @@ $$\boxed{f''(0)=\frac{\pi}{2}(\ln 2)^2+\frac{\pi^3}{24}}.$$
 ### Q17
 #### Solution
 
-La fonction $f$ est strictement positive. Pour $x\in I$, appliquons Cauchy-Schwarz aux fonctions $t\mapsto(\sin t)^{x/2}$ et $t\mapsto(\sin t)^{x/2}\ln(\sin t)$, de carrés intégrables par Q5. Il vient
+L'intégrande de $f$ est strictement positive, donc $f>0$ sur $I$.
+
+Fixons $x\in I$. Sur $[\varepsilon,\pi/2]$, appliquons Cauchy-Schwarz aux fonctions $t\mapsto(\sin t)^{x/2}$ et $t\mapsto(\sin t)^{x/2}\ln(\sin t)$.
+
+Les trois intégrales de l'inégalité convergent lorsque $\varepsilon\to0^+$ d'après Q5. Il vient
 $$f'(x)^2\leq f(x)f''(x).$$
 Ainsi $(\ln f)''=(ff''-(f')^2)/f^2\geq0$. **La fonction $f$ est ln-convexe sur $I$.**
 
@@ -221,7 +241,9 @@ $$\boxed{\widetilde f(x+p)=\widetilde f(x)+\sum_{k=0}^{p-1}\ln\!\left(\frac{2x+2
 ### Q19
 #### Solution
 
-La fonction $\widetilde f$ est convexe sur $\mathbb R_+$ par Q17 et composition avec $x\mapsto2x$. Par croissance des pentes des sécantes d'une fonction convexe, pour $0<x\leq p$,
+La fonction $\widetilde f$ est convexe sur $\mathbb R_+$ par Q17 et composition avec $x\mapsto2x$.
+
+Pour $0<x\leq p$, la croissance des pentes s'applique d'abord aux points d'abscisses $n-1<n<n+x$, puis aux sécantes issues de $n$ et d'extrémités $n+x$ et $n+p$. On obtient
 $$\boxed{\widetilde f(n)-\widetilde f(n-1)
 \leq\frac{\widetilde f(n+x)-\widetilde f(n)}{x}
 \leq\frac{\widetilde f(n+p)-\widetilde f(n)}{p}}.$$
@@ -231,16 +253,22 @@ $$\boxed{\lim_{n\to\infty}\bigl(\widetilde f(n+x)-\widetilde f(n)\bigr)=0}.$$
 ### Q20
 #### Solution
 
-La fonction $f$ vérifie les trois propriétés demandées. Soit $g$ une autre solution, et posons $G(x)=\ln g(2x)$ pour $x\geq0$. La convexité de $G$ et ses accroissements de pas $1$, identiques à ceux de $\widetilde f$, permettent de lui appliquer le raisonnement de Q19. Ainsi $G(n+x)-G(n)\to0$ pour tout $x>0$ fixé.
+La fonction $f$ vérifie les trois propriétés demandées. Soit $g$ une autre solution, et posons $G(x)=\ln g(2x)$ pour $x\geq0$.
+
+La convexité de $G$ et ses accroissements de pas $1$, identiques à ceux de $\widetilde f$, permettent de lui appliquer le raisonnement de Q19. Ainsi $G(n+x)-G(n)\to0$ pour tout $x>0$ fixé.
 
 La différence $H=G-\widetilde f$ vérifie $H(x+1)=H(x)$ sur $\mathbb R_+$. Pour tout entier $n\geq1$,
 $$H(x)-H(0)=\bigl(G(n+x)-G(n)\bigr)-\bigl(\widetilde f(n+x)-\widetilde f(n)\bigr).$$
-Le passage à la limite donne $H(x)=H(0)$. Or $g(0)=f(0)$, donc $H(0)=0$ et $g=f$ sur $\mathbb R_+$. Enfin, pour $-1<t<0$, la relation (1) détermine $g(t)$ à partir de $g(t+2)=f(t+2)$, puisque $t+1\neq0$. Ainsi **$f$ est l'unique solution sur $I$.**
+Le passage à la limite donne $H(x)=H(0)$. Or $g(0)=f(0)$, donc $H(0)=0$ et $g=f$ sur $\mathbb R_+$.
+
+Enfin, pour $-1<t<0$, la relation (1) détermine $g(t)$ à partir de $g(t+2)=f(t+2)$, puisque $t+1\neq0$. Ainsi **$f$ est l'unique solution sur $I$.**
 
 ### Q21
 #### Solution
 
-Pour $T>0$, soit $g$ une solution. La fonction $x\mapsto g(Tx)$ est ln-convexe sur $I$ et vérifie (1), comme on le voit en posant $t=Tx$ et en divisant la relation par $T$. Multipliée par $\pi/(2g(0))$, elle a aussi la normalisation de Q20. On en déduit que toutes les solutions sont de la forme
+Pour $T>0$, soit $g$ une solution. La fonction $x\mapsto g(Tx)$ est ln-convexe sur $I$. Elle vérifie (1) en posant $t=Tx$ et en divisant la relation par $T$.
+
+Multipliée par $\pi/(2g(0))$, elle a aussi la normalisation de Q20. On en déduit que toutes les solutions sont de la forme
 $$\boxed{g(t)=C f(t/T),\qquad C>0,\quad t>-T}.$$
 Réciproquement, ces fonctions vérifient la relation par Q4 ; leur logarithme est convexe par changement d'échelle et ajout de la constante $\ln C$.
 

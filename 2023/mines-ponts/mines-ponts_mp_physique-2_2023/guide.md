@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passe-t-on d’une variation de longueur à une force mesurable ? Les 29 questions apportent trois réponses : le bilan mécanique d’un système de ressorts, le calcul de l’énergie d’un électron confiné, puis la mesure statistique des déplacements d’une plaque. Le lien entre ces parties est l’énergie quadratique d’une petite déformation.
@@ -18,7 +20,7 @@ Comment passe-t-on d’une variation de longueur à une force mesurable ? Les 29
 
 ## Partie I — Ressorts et loi de Hooke
 
-On note $\lambda=1/k$ la souplesse. Il faut distinguer trois grandeurs : la longueur d’un ressort, son allongement par rapport à sa longueur à vide, et, pour une tige, l’allongement **relatif** d’une petite tranche.
+On note $\sigma=1/k$ la souplesse et $\lambda_i$ le coefficient de frottement visqueux de la masse $m_i$. Il faut distinguer trois grandeurs : la longueur d’un ressort, son allongement par rapport à sa longueur à vide, et, pour une tige, l’allongement **relatif** d’une petite tranche.
 
 ### I.A — Mouvements d’un ressort
 
@@ -27,24 +29,24 @@ On note $\lambda=1/k$ la souplesse. Il faut distinguer trois grandeurs : la long
 > Calculer le travail lors d’un déplacement quelconque de $M$. Un changement de direction du ressort à longueur constante fait-il travailler la tension ?
 
 > [!INDICATION]
-> Identifier qui exerce la force : l’opérateur tire sur le ressort, le ressort tire en sens opposé sur son extrémité.
+> Projeter le déplacement sur $\vec u$ puis utiliser le signe de la force $\vec T$ donnée dans l’énoncé.
 
 #### Solution
 
-On écrit $\overrightarrow{OM}=\ell\vec u$. En différentiant, on obtient un terme $\vec u\,\mathrm d\ell$ et un terme $\ell\,\mathrm d\vec u$. Le second est perpendiculaire à $\vec u$, car $\vec u\cdot\vec u=1$. La traction appliquée ne travaille donc que lorsque la longueur change :
+On écrit $\overrightarrow{OM}=\ell\vec u$. En différentiant, on obtient un terme $\vec u\,\mathrm d\ell$ et un terme $\ell\,\mathrm d\vec u$. Le second est perpendiculaire à $\vec u$, car $\vec u\cdot\vec u=1$.
+
+La tension $\vec T=-T\vec u$ ne travaille donc que lorsque la longueur change :
 $$
 \begin{aligned}
-\delta W_{\mathrm{appl}}
-&=T\,\mathrm d\ell\\
-&=k(\ell-\ell_0)\,\mathrm d\ell\\
-&=\mathrm d\!\left[\frac{k}{2}(\ell-\ell_0)^2\right].
+\delta W
+&=-T\,\mathrm d\ell\\
+&=-k(\ell-\ell_0)\,\mathrm d\ell\\
+&=-\mathrm d\!\left[\frac{k}{2}(\ell-\ell_0)^2\right].
 \end{aligned}
 $$
 
-Ce travail ne dépend que des longueurs initiale et finale. Il est reçu par le ressort et stocké sous forme d’énergie élastique. Avec la référence du ressort à vide, $\ell-\ell_0=\lambda T$ conduit à
-$$\boxed{E_p(T,\lambda)=\frac{\lambda T^2}{2}}$$
-
-C’est de cette énergie que dérive **la force de rappel** $-\vec T$ : son travail vaut $-\mathrm dE_p$. Si l’on demande le potentiel de la force $+\vec T$ appliquée par l’opérateur selon la loi indiquée, cette force est également conservative, mais son potentiel vaut $-E_p$.
+Ce travail ne dépend que des longueurs initiale et finale. La tension est donc conservative et son travail vaut $-\mathrm dE_p$. Avec la référence du ressort à vide, $\ell-\ell_0=\sigma T$ conduit à
+$$\boxed{E_p(T,\sigma)=\frac{\sigma T^2}{2}}$$
 
 > [!METHODE]
 > Pour fixer le signe, imaginer que l’on étire lentement un ressort initialement à vide. Le travail de l’opérateur est positif et l’énergie stockée augmente ; le travail de la force de rappel est négatif.
@@ -55,13 +57,15 @@ C’est de cette énergie que dérive **la force de rappel** $-\vec T$ : son tra
 
 #### Solution
 
-$M$, de masse $m_1$, est à droite de $P$, de masse $m_2$. La longueur du ressort est $x_1-x_2$ ; posons $e=x_1-x_2-\ell_0$. Si $e>0$, le ressort tire $M$ vers la gauche et $P$ vers la droite. Les composantes des forces élastiques sont ainsi $-ke$ et $+ke$, expressions qui changent bien de signe si le ressort est comprimé.
+$M$, de masse $m_1$, est à droite de $P$, de masse $m_2$. La longueur du ressort est $x_1-x_2$, d’où l’allongement $e=x_1-x_2-\ell_0$.
 
-Notons $\gamma_i$ le coefficient positif tel que la force de frottement soit $-\gamma_i\vec v_i$. Le poids et la réaction normale de l’axe n’ayant pas de composante horizontale, la dynamique s’écrit :
-$$\boxed{m_1\ddot x_1=-k(x_1-x_2-\ell_0)-\gamma_1\dot x_1}$$
-$$\boxed{m_2\ddot x_2=+k(x_1-x_2-\ell_0)-\gamma_2\dot x_2}$$
+Si $e>0$, le ressort tire $M$ vers la gauche et $P$ vers la droite. Les composantes des forces élastiques sont ainsi $-ke$ et $+ke$, expressions qui changent bien de signe si le ressort est comprimé.
 
-Un contrôle de signe consiste à multiplier chaque équation par la vitesse correspondante et à additionner. Les termes élastiques donnent $-ke\dot e$, tandis que les frottements donnent une puissance $-\gamma_1\dot x_1^2-\gamma_2\dot x_2^2$, toujours négative ou nulle.
+Le poids et la réaction normale de l’axe n’ont pas de composante horizontale. Dans le référentiel galiléen $(R)$, en tenant compte des frottements $-\lambda_i\vec v_i$, la dynamique s’écrit :
+$$\boxed{m_1\ddot x_1=-k(x_1-x_2-\ell_0)-\lambda_1\dot x_1}$$
+$$\boxed{m_2\ddot x_2=+k(x_1-x_2-\ell_0)-\lambda_2\dot x_2}$$
+
+Un contrôle de signe consiste à multiplier chaque équation par la vitesse correspondante et à additionner. Les termes élastiques donnent $-ke\dot e$, tandis que les frottements donnent une puissance $-\lambda_1\dot x_1^2-\lambda_2\dot x_2^2$, toujours négative ou nulle.
 
 ### Q3
 > [!INDICATION]
@@ -85,22 +89,22 @@ Pour $\mu=0$, la décomposition en une constante et une exponentielle n’est pl
 Les dérivations temporelles multiplient l’exponentielle respectivement par $\mu$ et $\mu^2$. En simplifiant par cette exponentielle dans les deux équations de Q2, on obtient
 $$
 \begin{pmatrix}
-m_1\mu^2+\gamma_1\mu+k&-k\\
--k&m_2\mu^2+\gamma_2\mu+k
+m_1\mu^2+\lambda_1\mu+k&-k\\
+-k&m_2\mu^2+\lambda_2\mu+k
 \end{pmatrix}
 \begin{pmatrix}a_1\\a_2\end{pmatrix}
 =\begin{pmatrix}0\\0\end{pmatrix}.
 $$
 
 Une matrice inversible imposerait $a_1=a_2=0$. La condition cherchée est donc
-$$\boxed{(m_1\mu^2+\gamma_1\mu+k)(m_2\mu^2+\gamma_2\mu+k)-k^2=0}$$
+$$\boxed{(m_1\mu^2+\lambda_1\mu+k)(m_2\mu^2+\lambda_2\mu+k)-k^2=0}$$
 
 Sous forme développée :
 $$
 \begin{aligned}
-0={}&m_1m_2\mu^4+(m_1\gamma_2+m_2\gamma_1)\mu^3\\
-&+\big[k(m_1+m_2)+\gamma_1\gamma_2\big]\mu^2
-+k(\gamma_1+\gamma_2)\mu .
+0={}&m_1m_2\mu^4+(m_1\lambda_2+m_2\lambda_1)\mu^3\\
+&+\big[k(m_1+m_2)+\lambda_1\lambda_2\big]\mu^2
++k(\lambda_1+\lambda_2)\mu .
 \end{aligned}
 $$
 
@@ -144,14 +148,14 @@ Il exerce $+T_2\vec e_x$ sur $A$ et $-T_2\vec e_x$ sur $M$. Au point $A$ de mass
 $$
 \begin{aligned}
 x_M-x_P
-&=(\ell_{01}+\lambda_1T)+(\ell_{02}+\lambda_2T)\\
-&=\ell_{01}+\ell_{02}+(\lambda_1+\lambda_2)T.
+&=(\ell_{01}+\sigma_1T)+(\ell_{02}+\sigma_2T)\\
+&=\ell_{01}+\ell_{02}+(\sigma_1+\sigma_2)T.
 \end{aligned}
 $$
 
 Vue des extrémités, l’association est un ressort de longueur à vide et de souplesse
 $$\boxed{\ell_0=\ell_{01}+\ell_{02}}$$
-$$\boxed{\lambda=\lambda_1+\lambda_2}$$
+$$\boxed{\sigma=\sigma_1+\sigma_2}$$
 
 À traction donnée, le montage s’allonge davantage que chacun des ressorts pris isolément : sa raideur est bien inférieure à chacune des deux raideurs.
 
@@ -187,7 +191,9 @@ Le raisonnement en variations reste valable même si les ressorts n’ont pas la
 
 #### Solution
 
-La conductance d’un conducteur homogène est $G=\sigma s/L$, avec $\sigma$ sa conductivité. Sa résistance est $R=\rho_{\mathrm{el}}L/s$, avec $\rho_{\mathrm{el}}=1/\sigma$. On lit la même dépendance géométrique pour la raideur $k=Es/L$ que pour $G$, et pour la souplesse $\lambda=L/(Es)$ que pour $R$.
+La conductance d’un conducteur homogène est $G=\sigma_{\mathrm{el}} s/L$, avec $\sigma_{\mathrm{el}}$ sa conductivité. Sa résistance est $R=\rho_{\mathrm{el}}L/s$, avec $\rho_{\mathrm{el}}=1/\sigma_{\mathrm{el}}$.
+
+On lit la même dépendance géométrique pour la raideur $k=Es/L$ que pour $G$, et pour la souplesse $\sigma=L/(Es)$ que pour $R$.
 
 Cette analogie explique les lois d’association : mettre bout à bout deux portions de fil, c’est ajouter leurs souplesses comme on ajoute des résistances en série. Juxtaposer deux fils entre deux traverses, c’est ajouter leurs raideurs comme des conductances en parallèle.
 
@@ -208,7 +214,7 @@ La tige homogène de longueur initiale $L$ a une masse par unité de longueur $M
 $$\boxed{\mathrm dM=\frac{M}{L}\,\mathrm dr}$$
 
 Cette masse ne change pas lorsque la tranche s’allonge. Pour calculer sa raideur propre, on applique $k=Es/L$ à une tige très courte : il faut garder $s$ et remplacer $L$ par $\mathrm dr$. L’inverse de cette raideur est
-$$\boxed{\mathrm d\lambda=\frac{\mathrm dr}{Es}}$$
+$$\boxed{\mathrm d\sigma=\frac{\mathrm dr}{Es}}$$
 
 Un contrôle consiste à intégrer ces souplesses élémentaires : les tranches étant en série, on retrouve $L/(Es)$ pour toute la tige.
 
@@ -221,7 +227,7 @@ Un contrôle consiste à intégrer ces souplesses élémentaires : les tranches 
 Le rayon de la face intérieure devient $r+\xi(r)$ et celui de la face extérieure devient $r+\mathrm dr+\xi(r+\mathrm dr)$. La nouvelle longueur est donc
 $$\mathrm dr+\xi(r+\mathrm dr)-\xi(r).$$
 
-L’allongement seul est $\xi'(r)\,\mathrm dr$ au premier ordre en $\mathrm dr$. En divisant par $\mathrm d\lambda$, on obtient la tension locale :
+L’allongement seul est $\xi'(r)\,\mathrm dr$ au premier ordre en $\mathrm dr$. En divisant par $\mathrm d\sigma$, on obtient la tension locale :
 $$\boxed{T(r)=Es\,\xi'(r)}$$
 
 La force demandée est celle que la tranche exerce sur la matière située en deçà de $r$ : elle la tire vers l’extérieur, soit $+T(r)\vec e_r$.
@@ -244,12 +250,12 @@ Au premier ordre en l’épaisseur $\mathrm dr$, le bilan s’écrit
 $$T'(r)+\frac{M}{L}\omega_0^2\big[r+\xi(r)\big]=0.$$
 
 Il est important de distinguer ce passage à la limite en $\mathrm dr$ de l’approximation sur **l’amplitude de la déformation**. En utilisant Q10, définissons
-$$\boxed{\eta=\frac{M\omega_0^2}{EsL}}$$
+$$\boxed{\chi=\frac{M\omega_0^2}{EsL}}$$
 
-À ce stade, l’équation est $\xi''=-\eta(r+\xi)$. Pour une petite déformation, $|\xi(r)|\ll r$ pour $r>0$ : on évalue la charge centrifuge au rayon non déformé. On obtient alors
-$$\boxed{\xi''(r)\simeq-\eta r}$$
+À ce stade, l’équation est $\xi''=-\chi(r+\xi)$. Pour une faible déformation relative, $|\xi'|\ll1$. Puisque l’attache impose $\xi(0)=0$, on a $|\xi(r)|\ll r$ pour $r>0$. En évaluant la charge centrifuge au rayon non déformé, on obtient
+$$\boxed{\xi''(r)\simeq-\chi r}$$
 
-$\eta$ est en $\mathrm m^{-2}$, et le signe négatif a une interprétation : la tension décroît quand on s’éloigne de l’attache, puisque la quantité de matière à entraîner au-delà de la section diminue.
+$\chi$ est en $\mathrm m^{-2}$, et le signe négatif a une interprétation : la tension décroît quand on s’éloigne de l’attache, puisque la quantité de matière à entraîner au-delà de la section diminue.
 
 ### Q12
 > [!INDICATION]
@@ -260,12 +266,12 @@ $\eta$ est en $\mathrm m^{-2}$, et le signe négatif a une interprétation : la 
 La matière initialement en $O$ reste sur l’axe : $\xi(0)=0$. Au bout libre, il n’y a pas de matière extérieure exerçant une traction : $T(L)=0$. Par Q10, cette dernière condition est $\xi'(L)=0$.
 
 Intégrons l’équation linéarisée de Q11. La condition au bout libre fixe d’abord la pente :
-$$\xi'(r)=\frac{\eta}{2}(L^2-r^2).$$
+$$\xi'(r)=\frac{\chi}{2}(L^2-r^2).$$
 
 Une seconde intégration, cette fois depuis l’attache, donne
-$$\boxed{\xi(r)=\frac{\eta}{6}(3L^2r-r^3)}$$
+$$\boxed{\xi(r)=\frac{\chi}{6}(3L^2r-r^3)}$$
 
-L’extension relative locale est maximale en $r=0$ et vaut $\eta L^2/2$. La condition $\eta L^2\ll1$ assure donc la cohérence de la petite déformation. Au bout libre, la pente est nulle, mais le déplacement est maximal.
+L’extension relative locale est maximale en $r=0$ et vaut $\chi L^2/2$. La condition $\chi L^2\ll1$ assure donc la cohérence de la petite déformation. Au bout libre, la pente est nulle, mais le déplacement est maximal.
 
 Enfin, $T(0)=Es\,\xi'(0)$ conduit à
 $$\boxed{T(0)=\frac12 M\omega_0^2L}$$
@@ -348,10 +354,12 @@ La solution est un **état stationnaire**, d’énergie déterminée. Ce n’est
 Notons $x_i$ les trois coordonnées cartésiennes. En remplaçant $\phi$ par le produit des trois fonctions dans l’équation spatiale, on a, à l’intérieur,
 $$\sum_{i=1}^3\frac{F_i''(x_i)}{F_i(x_i)}=-\frac{2m}{\hbar^2}(\mathcal E-U_0).$$
 
-En faisant varier une seule coordonnée à la fois, on voit que chaque terme de gauche est constant. Les parois infinies imposent des valeurs nulles en $0$ et en $a_i$. Ni une fonction affine non nulle ni une solution exponentielle réelle de $F_i''=c F_i$ avec $c>0$ ne peuvent satisfaire ces deux conditions. On écrit donc la constante sous la forme $-q_i^2$, avec $q_i>0$.
+En faisant varier une seule coordonnée à la fois, on voit que chaque terme de gauche est constant. On obtient donc $F_i''=c_iF_i$. Les parois infinies imposent des valeurs nulles en $0$ et en $a_i$.
 
-La condition en $0$ sélectionne un sinus ; la condition en $a_i$ impose $q_i a_i=n_i\pi$. Ainsi
-$$\boxed{F_i(x_i)=A_i\sin\!\left(\frac{n_i\pi x_i}{a_i}\right),\qquad n_i=1,2,\ldots}$$
+Pour $c_i=0$, une fonction affine nulle aux deux bords est identiquement nulle. Pour $c_i>0$, la condition en zéro ne laisse qu’un multiple de $\sinh(\sqrt{c_i}x_i)$, qui ne peut s’annuler en $a_i$ que si ce multiple est nul. On écrit donc $c_i=-q_i^2$, avec $q_i>0$.
+
+La condition en $0$ sélectionne un sinus. La condition en $a_i$ impose $q_i a_i=n_i\pi$, avec $n_i\in\mathbb N^*$. Ainsi
+$$\boxed{F_i(x_i)=A_i\sin\!\left(\frac{n_i\pi x_i}{a_i}\right)}$$
 
 L’indice zéro donnerait la fonction nulle ; changer le signe de $n_i$ ne ferait que changer celui de $A_i$. La normalisation n’est pas demandée. Si l’on normalise séparément chaque facteur, on peut prendre $A_i=\sqrt{2/a_i}$.
 
@@ -452,7 +460,7 @@ $$\delta W=F(\mathrm dx_{\mathrm g}-\mathrm dx_{\mathrm d})=F\,\mathrm d(\Delta 
 Le sujet identifie ce travail à l’augmentation de l’énergie des électrons. En dérivant l’expression quadratique, on trouve
 $$\boxed{F=\frac{Ks}{aL}\,\Delta L}$$
 
-La force est donc proportionnelle au raccourcissement relatif, avec $Ks/a$ comme coefficient. On peut aussi écrire $F=Ks\,\Delta a/a^2$.
+La longueur initiale $L$ intervient aussi dans le résultat. La force est proportionnelle au raccourcissement relatif $\Delta L/L$, avec $Ks/a$ comme coefficient. On peut aussi écrire $F=Ks\,\Delta a/a^2$.
 
 > [!PIEGE]
 > Il n’y a ni facteur deux dû aux deux forces, ni égalité $\Delta E_t=F\Delta L$ avec la force finale. La force croît depuis zéro ; le travail sur toute la compression est l’aire sous la droite $F(\Delta L)$.
@@ -466,7 +474,7 @@ La force est donc proportionnelle au raccourcissement relatif, avec $Ks/a$ comme
 La raideur de la tige est $F/\Delta L=Ks/(aL)$. Or la relation (1) exprime cette même raideur sous la forme $Es/L$. Ainsi $E=K/a$. Pour la particule qui nous intéresse, $m=m_e$, donc
 $$\boxed{E=\frac{3h^2}{4m_ea^5}}$$
 
-On retrouve les trois exposants de l’analyse dimensionnelle et l’on précise la constante : $C=3/4$, bien de l’ordre de l’unité. Ce coefficient est celui du modèle à un électron par puits, pour la déformation à volume constant imposée ; l’analyse dimensionnelle seule ne pouvait pas le prédire.
+Le quotient $h^2/(m_ea^2)$ a la dimension d’une énergie. Divisé par le volume $a^3$, il donne bien la dimension d’une pression. On retrouve les trois exposants de l’analyse dimensionnelle et l’on précise la constante : $C=3/4$, bien de l’ordre de l’unité. Ce coefficient est celui du modèle à un électron par puits, pour la déformation à volume constant imposée ; l’analyse dimensionnelle seule ne pouvait pas le prédire.
 
 > [!METHODE]
 > On peut contrôler le passage de $K$ à la raideur macroscopique par les associations de la partie I : dans une file, $L/a$ cellules travaillent en série ; les $s/a^2$ files de la section travaillent en parallèle. On retrouve $Ks/(aL)$.
@@ -477,17 +485,17 @@ La pesanteur fixe un nouvel équilibre, mais ce sont les **écarts à cet équil
 
 ### Q25
 > [!INDICATION]
-> Choisir explicitement le sens de l’axe vertical. Trouver l’équilibre par les forces avant de réécrire le potentiel dans la coordonnée centrée.
+> Orienter l’axe vertical comme sur la figure 6. Trouver l’équilibre par les forces avant de réécrire le potentiel dans la coordonnée centrée.
 
 #### Solution
 
-Prenons l’origine au point d’attache et le sens positif vers le bas, de sorte que $z$ soit la longueur du ressort. Le poids a la composante $+mg$ et la force de rappel la composante $-k(z-\ell_0)$. À l’équilibre, ces forces se compensent :
-$$\boxed{z_0=\ell_0+\lambda mg}$$
+Le point d’attache est l’origine et l’axe est orienté vers le haut, comme sur la figure 6. La longueur du ressort est $-z$ et son allongement est $-z-\ell_0$. Le poids a la composante $-mg$ et la force de rappel la composante $-k(z+\ell_0)$. À l’équilibre, ces forces se compensent :
+$$\boxed{z_0=-\ell_0-\sigma mg}$$
 
-Cette position est bien au-dessous de l’extrémité du ressort à vide. Le potentiel élastique est $k(z-\ell_0)^2/2$ ; le potentiel de pesanteur est $-mgz$ à une constante près. Pour faire apparaître le rôle de l’équilibre, remplaçons $z$ par $z_0+z'$ dans leur somme. Le terme linéaire en $z'$ a pour coefficient $k(z_0-\ell_0)-mg$, qui est nul. En retranchant la valeur du potentiel en $z_0$, on obtient
-$$\boxed{E_p(z')=\frac{z'^2}{2\lambda}}$$
+Cette position est au-dessous de l’extrémité du ressort à vide. Le potentiel élastique est $k(z+\ell_0)^2/2$ et le potentiel de pesanteur est $mgz$ à une constante près.
 
-Si l’axe est choisi positif vers le haut, l’abscisse d’équilibre est $-(\ell_0+\lambda mg)$ ; l’expression quadratique dans la coordonnée centrée est inchangée.
+En remplaçant $z$ par $z_0+z'$ dans leur somme, le coefficient du terme linéaire en $z'$ est $k(z_0+\ell_0)+mg$. Il est nul d’après la condition d’équilibre. En retranchant la valeur du potentiel en $z_0$, on obtient
+$$\boxed{E_p(z')=\frac{z'^2}{2\sigma}}$$
 
 ### Q26
 > [!INDICATION]
@@ -495,22 +503,22 @@ Si l’axe est choisi positif vers le haut, l’abscisse d’équilibre est $-(\
 
 #### Solution
 
-À la température absolue $\theta$, le poids statistique d’une position est proportionnel à $\exp[-E_p(z')/(k_B\theta)]$. En identifiant avec la forme $\exp[-\alpha(\theta)z'^2]$, on trouve
-$$\boxed{\alpha(\theta)=\frac{1}{2\lambda k_B\theta}}$$
+À la température absolue $\theta$, le poids statistique d’une position est proportionnel à $\exp[-E_p(z')/(k_B\theta)]$. En identifiant avec la forme $\exp[-\gamma(\theta)z'^2]$, on trouve
+$$\boxed{\gamma(\theta)=\frac{1}{2\sigma k_B\theta}}$$
 
 Pour obtenir une densité, on divise par l’intégrale des poids. Dans le modèle harmonique, $z'$ parcourt la droite et l’intégrande est pair :
 $$
 \begin{aligned}
 \zeta(\theta)
-&=2\int_0^\infty e^{-\alpha(\theta)u^2}\,\mathrm du\\
-&=\sqrt{\frac{\pi}{\alpha(\theta)}}.
+&=2\int_0^\infty e^{-\gamma(\theta)u^2}\,\mathrm du\\
+&=\sqrt{\frac{\pi}{\gamma(\theta)}}.
 \end{aligned}
 $$
 
 Par conséquent,
-$$\boxed{\zeta(\theta)=\sqrt{2\pi\lambda k_B\theta}}$$
+$$\boxed{\zeta(\theta)=\sqrt{2\pi\sigma k_B\theta}}$$
 
-$\lambda k_B\theta$ a la dimension d’une longueur au carré. Ainsi $\alpha(\theta)z'^2$ est sans dimension et $1/\zeta(\theta)$ a l’unité d’une densité de probabilité sur un axe, soit $\mathrm m^{-1}$.
+$\sigma k_B\theta$ a la dimension d’une longueur au carré. Ainsi $\gamma(\theta)z'^2$ est sans dimension et $1/\zeta(\theta)$ a l’unité d’une densité de probabilité sur un axe, soit $\mathrm m^{-1}$.
 
 ### Q27
 > [!INDICATION]
@@ -518,7 +526,7 @@ $\lambda k_B\theta$ a la dimension d’une longueur au carré. Ainsi $\alpha(\th
 
 #### Solution
 
-Le potentiel ne dépend que du carré de l’écart. Les valeurs $u$ et $-u$ sont donc également probables et contribuent avec des signes contraires à la moyenne :
+Le potentiel ne dépend que du carré de l’écart. La densité a donc la même valeur en $u$ et en $-u$, et ces écarts contribuent avec des signes contraires à la moyenne :
 $$\boxed{\langle z'\rangle=0}$$
 
 Cela signifie que la position moyenne est $z_0$, non que la plaque reste immobile. Pour mesurer l’amplitude de ses fluctuations, il faut une grandeur qui ne s’annule pas par compensation des signes.
@@ -529,22 +537,22 @@ Cela signifie que la position moyenne est $z_0$, non que la plaque reste immobil
 
 #### Solution
 
-Notons $\alpha=\alpha(\theta)$. Le second moment s’obtient en multipliant la densité normalisée par $z'^2$ avant d’intégrer. Le numérateur et le dénominateur sont pairs ; leurs facteurs deux se simplifient :
+Notons $\gamma=\gamma(\theta)$. Le second moment s’obtient en multipliant la densité normalisée par $z'^2$ avant d’intégrer. Les intégrandes du numérateur et du dénominateur sont paires. On peut donc intégrer sur la demi-droite positive, puis simplifier les deux facteurs deux :
 $$
 \begin{aligned}
 \langle z'^2\rangle
-&=\frac{\int_0^\infty u^2 e^{-\alpha u^2}\,\mathrm du}
-        {\int_0^\infty e^{-\alpha u^2}\,\mathrm du}\\
-&=\frac{\tfrac14\sqrt{\pi/\alpha^3}}{\tfrac12\sqrt{\pi/\alpha}}\\
-&=\frac{1}{2\alpha}.
+&=\frac{\int_0^\infty u^2 e^{-\gamma u^2}\,\mathrm du}
+        {\int_0^\infty e^{-\gamma u^2}\,\mathrm du}\\
+&=\frac{\tfrac14\sqrt{\pi/\gamma^3}}{\tfrac12\sqrt{\pi/\gamma}}\\
+&=\frac{1}{2\gamma}.
 \end{aligned}
 $$
 
 Avec la valeur de Q26,
-$$\boxed{\langle z'^2\rangle=\lambda k_B\theta}$$
+$$\boxed{\langle z'^2\rangle=\sigma k_B\theta}$$
 
 La moyenne étant nulle, c’est aussi la variance des écarts. Un ressort plus souple fluctue davantage ; une température plus élevée élargit également la distribution. L’énergie potentielle moyenne vaut
-$$\boxed{\langle E_p\rangle=\frac{\langle z'^2\rangle}{2\lambda}=\frac12 k_B\theta}$$
+$$\boxed{\langle E_p\rangle=\frac{\langle z'^2\rangle}{2\sigma}=\frac12 k_B\theta}$$
 
 C’est l’énoncé de l’équipartition pour la contribution quadratique en position. Il ne faut pas lui ajouter l’énergie cinétique quand on calcule **le potentiel** moyen. Expérimentalement, une mesure de la variance avec une raideur étalonnée donne accès à $k_B=k\langle z'^2\rangle/\theta$.
 

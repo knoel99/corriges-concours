@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passe-t-on des orientations de spins individuels à une aimantation mesurable ? Le sujet propose deux modèles. Le premier donne directement une équation sur l’aimantation moyenne. Le second décrit chaque spin : il faut alors choisir une représentation des données, simuler les changements d’état et identifier les régions de même orientation.
@@ -58,7 +60,7 @@ Le résidu opposé conviendrait aussi. Ici, $f(0,t)=0$ pour toute température p
 
 #### Solution
 
-On travaille avec $a\le b$ et `eps` strictement positif. Si une borne est un zéro, la recherche est terminée. Sinon, on demande que les valeurs aux deux bornes soient de signes opposés. Par continuité, l’intervalle contient alors un zéro. L’invariant de boucle est : **les bornes encadrent toujours ce zéro avec des signes opposés**.
+On travaille avec $a\le b$ et `eps` strictement positif. Si une borne est un zéro, la recherche est terminée. Sinon, on demande que les valeurs aux deux bornes soient de signes opposés. Par continuité, l’intervalle contient alors un zéro. À chaque tour, **une borne a une image négative et l’autre une image positive ou nulle**.
 
 ```python
 def dicho(f, t, a, b, eps):
@@ -72,9 +74,9 @@ def dicho(f, t, a, b, eps):
 
     while b - a > 2 * eps:
         c = a + (b - a) / 2
+        if not a < c < b:
+            raise ValueError("Tolérance trop fine pour la dichotomie en flottants")
         fc = f(c, t)
-        if fc == 0:
-            return c
         if (fc < 0) == (fa < 0):
             a, fa = c, fc
         else:
@@ -82,7 +84,9 @@ def dicho(f, t, a, b, eps):
     return a + (b - a) / 2
 ```
 
-Si `fc` a le signe de `fa`, c’est le demi-intervalle droit qui conserve le changement de signe ; sinon c’est le gauche. Mémoriser `fa` évite de recalculer la valeur à gauche à chaque tour. Lorsque la largeur est au plus $2\varepsilon$, la distance du milieu au zéro est au plus $\varepsilon$.
+Si les deux tests `fc < 0` et `fa < 0` donnent le même booléen, on conserve le demi-intervalle droit. Dans l’autre cas, on conserve le gauche. En arithmétique exacte, si le zéro est au milieu, le demi-intervalle choisi le garde comme borne. Mémoriser `fa` évite de recalculer la valeur à gauche à chaque tour. Lorsque la largeur est au plus $2\varepsilon$, la distance du milieu au zéro est au plus $\varepsilon$.
+
+Avec des flottants, un résidu calculé nul peut résulter d’un arrondi. Le critère d’arrêt repose sur la largeur de l’intervalle. Si l’arrondi fait coïncider le milieu avec une borne avant d’atteindre la tolérance, l’instruction `raise ValueError(...)` interrompt la recherche et signale l’erreur à l’appelant.
 
 La précision sur les hypothèses est nécessaire : sur $[0,1]$, la fonction $x\mapsto(x-1/3)^2$ est continue et possède un unique zéro, mais ses valeurs aux bornes sont toutes deux positives. L’unicité annoncée dans le sujet ne suffit donc pas, à elle seule, à justifier une dichotomie par les signes.
 
@@ -99,11 +103,11 @@ Soit $L_0=b-a>0$ la largeur initiale. À chaque tour complet, elle est divisée 
 
 $$L_k=\frac{L_0}{2^k}.$$
 
-En dehors d’une découverte exacte du zéro, on s’arrête au premier entier $k\ge 0$ tel que $L_k\le 2\varepsilon$. Le nombre de tours est donc
+Lorsque la recherche est nécessaire et que la précision des calculs le permet, on s’arrête au premier entier $k\ge 0$ tel que $L_k\le 2\varepsilon$. Le nombre de tours est donc
 
 $$K=\max\left(0,\left\lceil\log_2\left(\frac{L_0}{2\varepsilon}\right)\right\rceil\right).$$
 
-Il y a deux évaluations initiales de $f$, puis une par tour. À coût constant par évaluation, le temps au pire est **$\Theta(1+K)$**, soit $\Theta(\log((b-a)/\varepsilon))$ pour un grand rapport largeur sur tolérance. Si l’intervalle est déjà assez court, le coût reste constant.
+Il y a deux évaluations initiales de $f$, puis une par tour. À coût constant par évaluation, le temps au pire est **$\Theta(1+K)$**, soit $\Theta(\log((b-a)/\varepsilon))$ pour un grand rapport largeur sur tolérance. Si l’intervalle est réduit à un point ou déjà assez court, le coût reste constant.
 
 ### Q5
 > [!INDICATION]
@@ -119,6 +123,8 @@ Pour $0\le k\le 499$, la température du point d’indice $k$ est
 $$t_k=t_1+\frac{k}{499}(t_2-t_1).$$
 
 Pour $t\ge 1$, l’énoncé donne directement $m=0$. Pour $0<t<1$, on veut la racine **strictement positive**. Avec le choix de signe de Q2, $f$ est positive juste à droite de 0 car sa dérivée en 0 vaut $1/t-1$. À droite, $f(1,t)<0$. On essaie l’intervalle demandé ; si sa borne gauche est déjà au-delà de la racine, on l’abaisse sans jamais choisir zéro.
+
+Pour justifier l’unicité nécessaire en Q3, on calcule $\partial_x f(x,t)=(1-\tanh^2(x/t))/t-1$. Cette dérivée est strictement décroissante pour $x>0$, car $\tanh(x/t)$ y est positive et croissante. S’il y avait deux racines positives, le théorème de Rolle appliqué entre les racines successives, en comptant celle en 0, donnerait deux points où la dérivée s’annule. La racine positive est donc unique.
 
 ```python
 def construction_liste_m(t1, t2):
@@ -142,7 +148,9 @@ def construction_liste_m(t1, t2):
 
 Pourquoi prévoir l’ajustement de `a` ? À $t=1$, on a $\tanh(0{,}001)<0{,}001$. Par continuité, `f(0.001, t)` peut donc être négative même avec $t<1$. En revanche, pour tout $t$ strictement compris entre 0 et 1, les divisions successives par deux finissent par atteindre la zone où $f$ est positive.
 
-L’affectation pour $t=0$ n’est utile que si cette température est demandée. Pour $t$ positif assez petit, $f(1/2,t)>0$ : la racine positive est supérieure à $1/2$, donc son quotient par $t$ tend vers l’infini lorsque $t$ tend vers zéro. L’équation donne alors la limite $m=1$.
+L’affectation pour $t=0$ prolonge la branche positive par sa limite. Pour $t$ positif assez petit, $f(1/2,t)>0$, donc la racine positive est supérieure à $1/2$.
+
+Ainsi, $m/t$ tend vers l’infini lorsque $t$ tend vers zéro. L’équation $m=\tanh(m/t)$ donne alors la limite $m=1$.
 
 > [!PIEGE]
 > Remplacer systématiquement la borne gauche par 0 ne résout pas la difficulté : `dicho` renverrait aussitôt le zéro instable, même à basse température.
@@ -255,22 +263,21 @@ L’expression construit à chaque appel une liste de longueur `n`. Ses élémen
 
 ### Q11
 > [!INDICATION]
-> Pour dessiner un damier, examiner ce qui se passe lorsqu’on fait un pas horizontal, puis lorsqu’on fait un pas vertical.
+> Dans la figure 3, comparer les flèches d’une même ligne, puis celles de deux cases superposées.
 
 #### Solution
 
-Soient $r$ la ligne et $c$ la colonne, numérotées depuis 0. La parité de $r+c$ change dans les deux types de pas. On choisit le spin $+1$ lorsque cette somme est paire et le spin $-1$ sinon.
+La figure 3 montre une première ligne de $+1$, puis une ligne de $-1$, et ainsi de suite. La liste suit l’ordre des lignes. Le motif de deux lignes se répète $h/2$ fois, puisque $h$ est pair.
 
 ```python
 def initialisation_anti():
-    return [1 if (r + c) % 2 == 0 else -1
-            for r in range(h) for c in range(h)]
+    return ([1] * h + [-1] * h) * (h // 2)
 ```
 
-La boucle sur `c` parcourt toute une ligne avant que `r` change. Comme $h$ est pair, chaque ligne contient autant de spins des deux signes et les bords opposés se raccordent en alternance. Choisir l’autre signe au coin initial inverse tout le damier sans modifier son caractère antiferromagnétique.
+La liste contient autant de lignes de chaque signe, donc l’aimantation totale est nulle. La phrase de l’énoncé sur l’alignement antiparallèle donne un damier si elle s’applique aussi aux voisins horizontaux. Pour cette variante, on choisit le signe de la case d’après la parité de $r+c$, où $r$ est la ligne et $c$ la colonne, numérotées depuis 0.
 
 > [!PIEGE]
-> Alterner simplement les valeurs d’après la parité de l’indice linéaire donne, pour $h$ pair, le même début à chaque ligne. Les voisins verticaux auraient alors le même signe.
+> Dans les deux interprétations, le signe doit changer quand on descend d’une case. Pour $h$ pair, alterner les signes selon la seule parité de l’indice linéaire ferait commencer toutes les lignes avec le même signe.
 
 ### Q12
 > [!INDICATION]
@@ -329,7 +336,9 @@ def energie(s):
     return -(total // 2)
 ```
 
-La division entière est exacte parce que la somme est paire. Pour contrôler le signe et le facteur, prenons la configuration uniforme : les $4n$ produits de la double somme valent $+1$, d’où **$E=-2n$**. Pour le damier de Q11, ils valent tous $-1$, d’où **$E=+2n$**. L’alignement est bien la configuration énergétiquement favorable parmi ces deux états.
+La division entière est exacte parce que la somme est paire. Pour contrôler le signe et le facteur, prenons la configuration uniforme. Les $4n$ produits de la double somme valent $+1$, d’où **$E=-2n$**.
+
+Pour les lignes alternées de la figure 3, chaque spin a deux voisins de même signe et deux de signe opposé, d’où **$E=0$**. Dans la variante en damier, les quatre voisins sont de signe opposé, d’où **$E=+2n$**. L’état uniforme est le plus favorable des trois.
 
 ### Q15
 > [!INDICATION]
@@ -359,15 +368,20 @@ La variable `T` du programme désigne l’énergie thermique $k_B T$ de la formu
 
 #### Solution
 
-Comptée une seule fois, la liaison entre $i$ et $j$ contribue pour $-s_i s_j$ avant le retournement. Après remplacement de $s_i$ par $-s_i$, elle contribue pour $+s_i s_j$. Sa variation est donc $2s_i s_j$. Toutes les autres liaisons que celles issues de $i$ conservent leur énergie. Il vient
+Comptée une seule fois, la liaison entre $i$ et $j$ contribue pour $-s_i s_j$ avant le retournement et pour $+s_i s_j$ après. Sa variation est donc $2s_i s_j$.
+
+Seules les liaisons issues du spin retourné changent d’énergie. On obtient
 
 $$\boxed{\Delta E=2s_i\sum_{j\in V_i}s_j}$$
 
-C’est le calcul de la seconde fonction, que l’on peut réécrire ainsi :
+C’est le calcul de la seconde fonction de l’énoncé.
 
 ```python
 def calcul_delta_e2(s, i):
-    return 2 * s[i] * sum(s[j] for j in liste_voisins(i))
+    delta_e = 0
+    for j in liste_voisins(i):
+        delta_e = delta_e + 2 * s[i] * s[j]
+    return delta_e
 ```
 
 La première version copie toute la configuration puis la parcourt deux fois pour les deux énergies : son coût est $\Theta(n)$. La seconde ne lit que le spin choisi et ses quatre voisins : **temps et espace auxiliaire constants**. Elle ne retourne pas encore le spin ; la décision appartient au test de Boltzmann.
@@ -462,7 +476,9 @@ Pour au moins un essai, on peut aussi écrire $\Theta(n\,n_{\mathrm{tests}})$.
 
 À basse température, l’alignement est favorisé : de grandes régions peuvent porter le même signe et une orientation prédomine dans un état aimanté. En chauffant, l’agitation thermique affaiblit cet ordre. **Au-dessus de la température de Curie, l’ordre ferromagnétique à longue distance disparaît : le matériau est paramagnétique.** Le seuil indiqué est $T_C=2{,}269$ dans les unités de la simulation.
 
-Pour interpréter une image, il faut comparer les proportions de cases foncées et claires : leur différence donne l’aimantation signée après division par le nombre de sites. L’absence d’aimantation spontanée ne signifie ni que les spins individuels sont nuls, ni qu’un instantané sur une grille finie contient exactement autant de spins de chaque signe.
+Dans la figure 5, les grandes plages de même signe visibles à $T=0{,}5$ se morcellent quand la température augmente. À $T=5$, le mélange des deux orientations est beaucoup plus fin.
+
+La différence entre les proportions de cases foncées et claires donne directement l’aimantation signée. Sur un instantané de la grille finie, ces proportions peuvent différer même en phase paramagnétique.
 
 ## Partie IV — Exploration des domaines de Weiss
 
@@ -545,7 +561,7 @@ def construire_domaines_weiss(s):
 
 L’exploration vide la pile, qui peut être réutilisée au prochain départ. Le site 0 reçoit bien le numéro 0 ; on n’incrémente le numéro qu’une fois par domaine. Le balayage coûte $\Theta(n)$ et, sur l’ensemble des explorations, chaque site ne fait développer son voisinage qu’une fois. **L’étiquetage complet coûte donc $\Theta(n)$ en temps.**
 
-Deux vérifications distinguent les rôles du signe et du numéro : sur l’état uniforme, le résultat est `[0] * n`. Sur le damier périodique de côté pair, aucun voisin n’a le même signe, donc chaque site forme un domaine à lui seul et le résultat est `list(range(n))`.
+Sur l’état uniforme, le résultat est `[0] * n`. Avec les lignes alternées de la figure 3, chaque ligne forme un domaine, donc `weiss[i] == i // h`. Dans la variante en damier sur une grille périodique de côté pair, aucun voisin n’a le même signe. Chaque site forme alors un domaine et le résultat est `list(range(n))`.
 
 ## Bilan
 

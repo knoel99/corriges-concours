@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve de S2I (4 h, calculatrice autorisée) porte sur le Sled, plateforme destinée à l'étude du « coup du lapin ». Les 48 questions portent sur la course et le guidage du Sled, la correction de sa boucle de vitesse, sa motorisation et la confrontation de deux modèles aux essais.
@@ -21,9 +23,9 @@ L'épreuve de S2I (4 h, calculatrice autorisée) porte sur le Sled, plateforme d
 ### Q1
 #### Solution
 
-Sur la première phase, $\dot v=a_c$. L'intégration avec $v(0)=0$ donne :
+Sur la première phase, $\dot v=a_c$. L'intégration avec $v(0)=0$ donne, pour $t$ compris entre $0$ et $T$,
 
-$$\boxed{v(t)=a_ct\qquad(0\leq t\leq T)}$$
+$$\boxed{v(t)=a_ct}$$
 
 ### Q2
 #### Solution
@@ -138,7 +140,7 @@ $$\boxed{x_{\max}+D=3{,}943\,\mathrm m<4{,}5\,\mathrm m}$$
 ### Q13
 #### Solution
 
-**A : élaboration de la consigne de vitesse** par intégration de l'accélération imposée. **B : observation du mouvement de translation en sortie** ; la vitesse simulée sert au retour unitaire et l'accélération simulée est la dérivée de cette vitesse. Les opérations équivalentes entrée/sortie sont respectivement $1/p$ et $p$ sur la figure 7.
+**A intègre la consigne d'accélération** pour former la consigne de vitesse. **B dérive la vitesse simulée** pour former l'accélération simulée. Le signal du capteur de vitesse alimente le retour unitaire en amont de B. Les blocs A et B correspondent respectivement à $1/p$ et $p$ sur la figure 7.
 
 ### Q14
 #### Solution
@@ -152,7 +154,9 @@ Donc **$H_{\mathrm{acc}}=H_{\mathrm{BF}}$**. Le réglage de la boucle fermée de
 ### Q15
 #### Solution
 
-Le maximum du gain de la BO est $-41{,}5+1{,}1=-40{,}4\,\mathrm{dB}$ : il n'y a pas de coupure à $0\,\mathrm{dB}$. La phase tend vers $-180^\circ$ sans atteindre cette valeur à pulsation finie. **La marge de gain est infinie ; il n'y a pas de marge de phase finie à lire** (notée $+\infty$ par convention en l'absence de coupure). Aucun des deux seuils de sécurité de l'exigence 1.1.1.1.1, $7\,\mathrm{dB}$ et $30^\circ$, n'est limitant.
+Sur la figure 8, le gain de la BO culmine vers $-40\,\mathrm{dB}$, en dessous de $0\,\mathrm{dB}$. Les données du sujet donnent $-41{,}5+1{,}1=-40{,}4\,\mathrm{dB}$.
+
+La phase tend vers $-180^\circ$ sans atteindre cette valeur à pulsation finie. **La marge de gain est infinie ; il n'y a pas de marge de phase finie à lire** (notée $+\infty$ par convention en l'absence de coupure). Aucun des deux seuils de sécurité de l'exigence 1.1.1.1.1, $7\,\mathrm{dB}$ et $30^\circ$, n'est limitant.
 
 ### Q16
 #### Solution
@@ -163,11 +167,13 @@ $$\xi_{\mathrm{BO}}=\sqrt{\frac{1-\sqrt{1-M_r^{-2}}}{2}}.$$
 
 Enfin, $\omega_r=\omega_{0\,\mathrm{BO}}\sqrt{1-2\xi_{\mathrm{BO}}^2}$. Avec $\omega_r=49{,}4\,\mathrm{rad\,s^{-1}}$ :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 K_{\mathrm{BO}}&\simeq 8{,}41\times10^{-3},\\
 \xi_{\mathrm{BO}}&\simeq 0{,}513,\\
 \omega_{0\,\mathrm{BO}}&\simeq 71{,}8\,\mathrm{rad\,s^{-1}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q17
 #### Solution
@@ -178,16 +184,18 @@ $$\boxed{H_{\mathrm{BF}}(p)=\frac{K}{1+K+2\xi p/\omega_0+p^2/\omega_0^2}}$$
 
 En divisant le dénominateur et le numérateur par $1+K$, on identifie :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 K_{\mathrm{BF}}&=\frac K{1+K},\\
 \omega_{0\,\mathrm{BF}}&=\omega_0\sqrt{1+K},\\
 \xi_{\mathrm{BF}}&=\frac{\xi}{\sqrt{1+K}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q18
 #### Solution
 
-Pour le second ordre de facteur d'amortissement $\xi_{\mathrm{BF}}=0{,}5$, le premier dépassement relatif à la valeur finale est :
+À $\xi_{\mathrm{BF}}=0{,}5$, l'abaque de la figure 9 donne un premier dépassement d'environ 16 %. La formule du second ordre confirme cette lecture.
 
 $$D_1=\exp\left(-\frac{\pi\xi_{\mathrm{BF}}}{\sqrt{1-\xi_{\mathrm{BF}}^2}}\right).$$
 
@@ -259,7 +267,20 @@ Pour $K_{\mathrm{corr}}>0$, en degrés :
 
 $$\varphi_C(\omega)=\arctan(\omega T_{\mathrm{corr}})-90^\circ.$$
 
-Le tracé en abscisse logarithmique a deux asymptotes horizontales : $-90^\circ$ en basse fréquence, $0^\circ$ en haute fréquence ; la cassure est $\omega_{\mathrm{corr}}=1/T_{\mathrm{corr}}$. Pour tracer la courbe réelle croissante :
+Le tracé asymptotique passe du palier $-90^\circ$ au palier $0^\circ$ à la cassure $\omega_{\mathrm{corr}}=1/T_{\mathrm{corr}}$. La courbe réelle croît continûment entre ces asymptotes.
+
+```text
+Phase (°)
+     0 │                     ┌──────────────── palier asymptotique
+       │                     │         ·●····  courbe réelle
+       │                     │    ·····  ↕ 5,7°
+   −45 │                     ●···
+       │                ·····│
+       │     ···●·······     │
+   −90 │─────────────────────┘                 palier asymptotique
+       └────────┬────────────┬──────────┬─────→ ω/ωcorr (échelle log)
+               0,1           1          10
+```
 
 | $\omega/\omega_{\mathrm{corr}}$ | $0^+$ | $0{,}1$ | $1$ | $10$ | $+\infty$ |
 |---|---:|---:|---:|---:|---:|
@@ -307,27 +328,23 @@ $$\boxed{\arctan(1/10)\simeq 5{,}71^\circ}$$
 ### Q32
 #### Solution
 
-Sur la courbe réelle de Q26, marquer le point **$(10\omega_{\mathrm{corr}},-5{,}71^\circ)$**. La distance angulaire à l'horizontale $0^\circ$ vaut $5{,}71^\circ$ : c'est le **retard de phase résiduel du PI** à la coupure visée.
+La flèche verticale sur le croquis de Q26 relie le point **$(10\omega_{\mathrm{corr}},-5{,}71^\circ)$** de la courbe réelle au palier $0^\circ$. Elle mesure le **retard de phase résiduel du PI** à la coupure visée.
 
 ### III.B.4 — Validation des exigences
 
 ### Q33
 #### Solution
 
-Il faut lire la phase à l'abscisse de l'intersection du gain corrigé avec $0\,\mathrm{dB}$. Le trait de la figure 11 n'étant pas restitué, on reconstitue ce point avec la BO de la figure 10 et le réglage retenu. En posant $u=\omega/71$ :
-
-$$L(j\omega)=354(8{,}4\times10^{-3})\frac{1-j15/\omega}{1-u^2+ju}.$$
-
-$|L|=1$ donne $\omega_c\simeq 130\,\mathrm{rad\,s^{-1}}$ ; la phase vaut environ $-149^\circ$. **La marge de phase est voisine de $31^\circ$, supérieure à $30^\circ$.** La phase n'atteint pas $-180^\circ$ à pulsation finie pour ce réglage : la marge de gain est infinie. **L'exigence 1.1.1.1.1 est satisfaite sur le modèle.**
+Sur la figure 11, le gain coupe $0\,\mathrm{dB}$ vers $111\,\mathrm{rad\,s^{-1}}$. À la même abscisse, la phase vaut environ $-142^\circ$. La marge de phase est donc voisine de **$38^\circ$**, au-dessus des $30^\circ$ requis. La phase tend vers $-180^\circ$ sans l'atteindre à pulsation finie. La marge de gain est infinie et **l'exigence 1.1.1.1.1 est satisfaite**.
 
 ### Q34
 #### Solution
 
-Il faut comparer la première crête au plateau $a_\infty=a_c$. La limite à 20 % est **$1{,}20a_c=3{,}532\,\mathrm{m\,s^{-2}}$**. La crête de la figure 12 n'est pas lisible dans l'extraction. Une évaluation **par le modèle** est possible : avec $k=354K_{\mathrm{BO}}$, $b=15\,\mathrm{s^{-1}}$, la fonction corrigée est
+Sur le zoom de la figure 12, la première crête vaut environ $3{,}56\,\mathrm{m\,s^{-2}}$ et le plateau environ $3{,}00\,\mathrm{m\,s^{-2}}$. Le dépassement est relatif au plateau de cette même courbe.
 
-$$H_{\mathrm{acc,corr}}(p)=\frac{k\omega_0^2(p+b)}{p^3+2\xi\omega_0p^2+(1+k)\omega_0^2p+kb\omega_0^2}.$$
+$$D_1\simeq\frac{3{,}56-3{,}00}{3{,}00}\simeq 18{,}7\,\%.$$
 
-Avec les paramètres arrondis du code, sa réponse à l'échelon donne une première crête d'environ $3{,}56\,\mathrm{m\,s^{-2}}$, soit **environ 21 % : légèrement au-dessus de la limite stricte**. Cette estimation proche du seuil ne constitue pas une lecture indépendante de la figure 12.
+**L'exigence 1.1.1.1.2 est satisfaite**, puisque le dépassement lu est inférieur à 20 %.
 
 ### Q35
 #### Solution
@@ -341,29 +358,34 @@ Le PI introduit un intégrateur en BO ; la boucle fermée stable vérifie $H_{\m
 ### Q36
 #### Solution
 
-La courroie C1 non croisée impose, sans glissement, $D_1\omega_1=D_2\omega_2$ :
+La courroie C1 non croisée impose, sans glissement, $D_1\omega_1=D_2\omega_2$. D'où le rapport $k=\omega_1/\omega_2$.
 
-$$\boxed{k=\frac{\omega_1}{\omega_2}=\frac{D_2}{D_1}=\frac{20}{7}\simeq 2{,}86}$$
+$$
+\begin{aligned}
+k&=\frac{D_2}{D_1},\\
+k&=\frac{20}{7}\simeq 2{,}86.
+\end{aligned}
+$$
 
 ### Q37
 #### Solution
 
-Les courroies sont supposées inextensibles et sans glissement, les poulies 2 et 3 solidaires et $S$ fixé au brin de C2. La vitesse du brin a pour module $(D_3/2)|\omega_2|$. Comme $D_3=D_2$ :
+On suppose les courroies inextensibles et sans glissement, avec les poulies 2 et 3 solidaires. La figure 14 montre que $S$ est fixé au brin supérieur de C2. Comme $\vec z_0\wedge\vec y_0=-\vec x_0$, on a $v=-D_3\omega_2/2$. Avec $D_3=D_2$ et Q36, on obtient dans les axes du sujet
 
-$$\boxed{|v|=\frac{D_1}{2}|\omega_1|}$$
-
-Pour les signes, on écrit $v=s(D_1/2)\omega_1$. **$s=-1$ pour le brin supérieur avec les rotations comptées sur $\vec z_0$**, car $\vec z_0\wedge\vec y_0=-\vec x_0$. En orientant la rotation moteur dans le sens de l'avance, la relation s'écrit avec le signe $+$.
+$$\boxed{v=-\frac{D_1}{2}\omega_1}.$$
 
 ### Q38
 #### Solution
 
 Les deux énergies de rotation et l'énergie de translation s'écrivent respectivement :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 E_c(P_1/S_0)&=\tfrac12J_{P1}\omega_1^2,\\
 E_c(P_2/S_0)&=\tfrac12\frac{J_{P2}}{k^2}\omega_1^2,\\
 E_c(S/S_0)&=\tfrac12m_S\frac{D_1^2}{4}\omega_1^2.
-\end{aligned}$$
+\end{aligned}
+$$
 
 ### Q39
 #### Solution
@@ -392,11 +414,14 @@ $$\boxed{C_m(t)=\frac{J_{\mathrm{eq}}}{\eta}\dot\omega_1(t)}$$
 ### Q41
 #### Solution
 
-En dérivant la loi cinématique de Q37 :
+En dérivant la loi cinématique de Q37 et en la reportant dans Q40, on obtient
 
-$$\boxed{C_m(t)=\alpha\dot v(t),\qquad \alpha=s\frac{2J_{\mathrm{eq}}}{\eta D_1}}$$
-
-En convention moteur positive pour l'avance, $\alpha=+2J_{\mathrm{eq}}/(\eta D_1)$.
+$$
+\begin{aligned}
+C_m(t)&=\alpha\dot v(t),\\
+\alpha&=-\frac{2J_{\mathrm{eq}}}{\eta D_1}.
+\end{aligned}
+$$
 
 ### Q42
 #### Solution
@@ -405,12 +430,15 @@ Le module du couple sur chaque phase est :
 
 $$C_*=\frac{2J_{\mathrm{eq}}a_c}{\eta D_1}\simeq 19{,}6\,\mathrm{N\,m}.$$
 
-Le tracé est un double créneau, selon la loi à rendement global demandée :
+Le couple compté sur $\vec z_0$ suit le double créneau ci-dessous, selon la loi à coefficient constant demandée.
 
-| Temps | Avant 0 | $0<t<1\,\mathrm s$ | $1<t<2\,\mathrm s$ | Après $2\,\mathrm s$ |
-|---|---:|---:|---:|---:|
-| Couple compté dans le sens moteur de l'avance ($\mathrm{N\,m}$) | 0 | $+19{,}6$ | $-19{,}6$ | 0 |
-| Couple sur $\vec z_0$ pour le brin supérieur ($\mathrm{N\,m}$) | 0 | $-19{,}6$ | $+19{,}6$ | 0 |
+```text
+ Cₘ (N·m)
+ +19,6           ┌────────┐
+     0 ─┬────────┼────────┴──────→ t (s)
+ −19,6  └────────┘
+        0        1        2
+```
 
 **Le couple s'inverse à $1\,\mathrm s$, pas la vitesse.**
 
@@ -424,42 +452,60 @@ Le tracé est un double créneau, selon la loi à rendement global demandée :
 ### Q44
 #### Solution
 
-Sur $[0,1\,\mathrm s[$, tracer la montée, repérer la **première crête** $a_1$, puis le niveau établi $a_\infty$, avant l'inversion. Le dépassement vaut :
+Sur la figure 16, on choisit l'essai 1 (trait plein). Le croquis reprend le premier pic vers $0{,}16\,\mathrm s$, le creux vers $0{,}35\,\mathrm s$ et les oscillations autour de $2{,}9\,\mathrm{m\,s^{-2}}$ avant l'inversion.
 
-$$D_1=\frac{a_1-a_\infty}{a_\infty}.$$
+```text
+a (m·s⁻²)
+4,0 │        ●
+    │       • ••
+    │           ••
+3,0 │······•······••······••••••••··••••··•••····••·····
+    │     •         ••  ••        ••    ••   •  •  ••••
+    │                 •●                      ••       •
+2,0 │    •
+    │   •
+    │  •
+1,0 │
+    │ •
+    │•
+0,0 └┬───────┬─────────┬───────────────────────────────┬→ t (s)
+     0      0,16      0,35                           1
+```
 
-**Conformité si $a_1<1{,}20a_\infty$**, soit une crête inférieure à $3{,}532\,\mathrm{m\,s^{-2}}$ pour un plateau à $0{,}3g$. Les axes mais pas les signaux de la figure 16 ont été conservés : ni la reproduction d'un essai particulier ni son verdict chiffré ne sont déterminés par ces axes.
+$$D_1\simeq\frac{3{,}84-2{,}9}{2{,}9}\simeq 32\,\%.$$
+
+**L'exigence 1.1.1.1.2 n'est pas atteinte.** Même avec un niveau de référence arrondi à $3{,}0\,\mathrm{m\,s^{-2}}$, le dépassement vaut encore environ 28 %.
 
 ### Q45
 #### Solution
 
-Pour les couples $(1,2)$, $(1,3)$ et $(2,3)$, il faut vérifier sur les deux plateaux établis :
+En régime établi, hors de la transition autour de $1\,\mathrm s$, les trois tracés de la figure 17 restent dans une bande d'environ $\pm 3\,\%$ **selon la graduation affichée**. Cette lecture donne la conformité demandée à l'exigence 1.1.1.3.1 pour les essais à 80 kg.
 
-$$\max_{i<j}\ \max_{t\ \mathrm{retenu}}\frac{|a_i(t)-a_j(t)|}{|a_i(t)|}<0{,}05.$$
-
-Autour d'un plateau de module $0{,}3g$, cela représente un écart absolu inférieur à environ **$0{,}147\,\mathrm{m\,s^{-2}}$**. Il faut exclure la transition vers $1\,\mathrm s$, notamment les passages près de zéro au dénominateur. **La conformité aux ±5 % est la conclusion annoncée par la question** pour ces trois essais à 80 kg ; les extrema mesurés nécessaires à sa vérification ne sont pas lisibles sur la figure 17 extraite.
+Les deux figures présentent toutefois une incohérence d'échelle. Vers $0{,}70\,\mathrm s$, la figure 16 donne environ $2{,}80$ et $2{,}30\,\mathrm{m\,s^{-2}}$ pour les essais 1 et 2, soit un écart relatif d'environ **18 %**. La figure 17 affiche environ $0{,}18$ pour cette paire à cet instant, sur un axe étiqueté en pourcentage. La confrontation des deux figures empêche donc de confirmer la conformité expérimentale.
 
 ### IV.C — Évolutions du modèle multiphysique
 
 ### Q46
 #### Solution
 
-Le composant à prendre en compte est **la courroie de transmission du mouvement au chariot, C2**. Sa déformabilité, absente de la transformation pignon-crémaillère parfaitement rigide du modèle n°1, introduit une dynamique élastique couplée à la masse embarquée et explique des oscillations supplémentaires. Le détail des éléments de l'ovale n'est pas lisible.
+L'ovale de la figure 21 représente **la courroie C2** qui entraîne le chariot. Le ressort et l'amortisseur en parallèle modélisent sa souplesse et son amortissement. Cette dynamique élastique, couplée à la masse embarquée, explique les oscillations supplémentaires par rapport à la transmission rigide du modèle n°1.
 
 ## Partie V — Synthèse des performances réalisées par le modèle multiphysique n°2 et évolution du prototype (ou dispositif expérimental) du Sled 0,3 g
 
 ### Q47
 #### Solution
 
-Pour chaque masse de passager, il faut relever le plateau $a_\infty$, la première crête $a_1$ et la dernière rentrée dans la bande à 5 %. Les critères directement testables sur la phase positive sont :
+Le niveau établi des courbes qui se stabilisent sur la figure 19 est voisin de $3{,}0\,\mathrm{m\,s^{-2}}$. Avec ce repère, la crête limite à 20 % est $3{,}6\,\mathrm{m\,s^{-2}}$ et la bande à 5 % est $[2{,}85\,;\,3{,}15]\,\mathrm{m\,s^{-2}}$. Les lectures sont approximatives.
 
-| Exigence | Condition d'échec |
-|---|---|
-| 1.1.1.1.2 — Dépassement | $a_1\geq 1{,}20a_\infty$ |
-| 1.1.1.2.1 — Précision | $|a_\infty-a_c|\geq 0{,}10a_c$ |
-| 1.1.1.4.1 — Rapidité | $t_{r,5\,\%}>0{,}25\,\mathrm s$ |
+| Masse du passager (kg) | 30 | 50 | 80 | 100 | 150 |
+|---|---:|---:|---:|---:|---:|
+| Première crête ($\mathrm{m\,s^{-2}}$) | 3,71 | 3,89 | 4,11 | 4,22 | 4,50 |
+| Entrée définitive dans la bande à 5 % (s) | 0,31 | 0,35 | 0,52 | 0,71 | Au-delà du tracé |
 
-Pour $a_\infty=a_c$, la bande de rapidité est $[2{,}796\,;\,3{,}090]\,\mathrm{m\,s^{-2}}$. On retient pour chaque échec la première des masses **30, 50, 80, 100 et 150 kg** qui le présente. **Les traits des cinq réponses manquent sur la figure 19 extraite** : on ne peut ni sélectionner les critères effectivement en échec ni attribuer de masses seuils. Ce ne sont pas cinq répétitions d'un même essai.
+- **Dépassement (Id 1.1.1.1.2) non validé dès 30 kg.** La crête la plus basse donne déjà environ 24 %.
+- **Rapidité (Id 1.1.1.4.1) non validée dès 30 kg.** Même la réponse la plus rapide met environ $0{,}31\,\mathrm s$ à rester dans la bande, pour un maximum admis de $0{,}25\,\mathrm s$.
+
+La précision en régime permanent est compatible avec la tolérance de 10 % pour les courbes stabilisées. À 150 kg, la réponse oscille encore en fin de tracé. Son ordonnée à $1\,\mathrm s$ ne permet pas de conclure sur l'écart permanent.
 
 ### Q48
 #### Solution
@@ -468,7 +514,7 @@ Parcours à reporter sur la figure B :
 
 1. **Début → Prédimensionnement → Modèle sans correction → initialisation** à $(n_{\mathrm{simu}},n_{\mathrm{exp}})=(0,0)$.
 2. **Écart simulé/attendu : Oui** (précision) → **Modèle avec correction**. Le P seul échoue par calcul ; le PI est retenu.
-3. Pour le réglage nominal retenu, passage aux essais par **« Non et $n_{\mathrm{exp}}=0$ » → Dispositif expérimental**. C'est la décision de réalisation relatée en fin de partie III.
+3. Les critères examinés en Q33 à Q35 sont satisfaits au réglage nominal. Suivre **« Non et $n_{\mathrm{exp}}=0$ » → Dispositif expérimental**.
 4. **Écart simulé/expérimental : Oui** pour le modèle n°1 corrigé → retour à **Modèle avec correction** ; élaboration du modèle n°2.
 5. **Entourer le test « Écart entre les performances simulées $n_{\mathrm{simu}}$ et attendues ? »** pour le modèle n°2 sur la plage de masses. Les écarts restant à traiter en Q47 renvoient vers la correction (branche **Oui**), pas vers « Fin ».
 
@@ -476,4 +522,4 @@ On en est à **un prototype** et, en comptant les versions corrigées effectivem
 
 ## Bilan
 
-Le profil idéal est compatible avec la limite de vitesse et avec une installation de $4{,}5\,\mathrm m$. L'entraxe limite est de $528\,\mathrm{mm}$ et le couple de calcul de $19{,}6\,\mathrm{N\,m}$ en module. Le PI résout le défaut majeur de précision du premier modèle ; le dépassement demeure un critère sensible. L'ajout de la souplesse de la transmission rapproche le calcul de l'essai à 80 kg, sans valoir validation sur toute la plage de masses.
+Le profil idéal est compatible avec la limite de vitesse et avec une installation de $4{,}5\,\mathrm m$. L'entraxe limite est de $528\,\mathrm{mm}$ et le couple de calcul de $19{,}6\,\mathrm{N\,m}$ en module. Le PI résout le défaut de précision du premier modèle, dont le dépassement corrigé reste sous 20 %. L'ajout de la souplesse de la transmission rapproche le calcul de l'essai à 80 kg. Dès 30 kg, la réponse du modèle n°2 présente un dépassement supérieur à 20 % et un temps de réponse supérieur à $0{,}25\,\mathrm s$.

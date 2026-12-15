@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-L’épreuve comporte 24 questions à traiter en deux heures. L’aimantation d’un matériau est d’abord calculée par dichotomie (Q1 à Q5). Quatre requêtes SQL portent ensuite sur les matériaux et leurs fournisseurs (Q6 à Q9). La simulation microscopique fait évoluer une grille périodique de spins par la méthode de Monte-Carlo (Q10 à Q21). Enfin, un parcours de graphe identifie les domaines de spins de même signe (Q22 à Q24). Le code Python n’utilise pas NumPy.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie I — Transition paramagnétique/ferromagnétique sans champ magnétique extérieur
 
@@ -47,9 +45,9 @@ def dicho(f, t, a, b, eps):
 
     while b - a > 2 * eps:
         c = a + (b - a) / 2
+        if not a < c < b:
+            raise ValueError("Tolérance trop fine pour la dichotomie en flottants")
         fc = f(c, t)
-        if fc == 0:
-            return c
         if (fc < 0) == (fa < 0):
             a, fa = c, fc
         else:
@@ -57,16 +55,16 @@ def dicho(f, t, a, b, eps):
     return a + (b - a) / 2
 ```
 
-Chaque demi-intervalle conservé contient le zéro. À la sortie de la boucle, sa largeur est au plus $2\varepsilon$ : **le milieu est à une distance au plus $\varepsilon$ du zéro**.
+En arithmétique exacte, une borne a une image négative et l’autre une image positive ou nulle. Chaque demi-intervalle conservé contient donc le zéro, y compris si celui-ci est au point de coupe. À la sortie de la boucle, sa largeur est au plus $2\varepsilon$ et **le milieu est à une distance au plus $\varepsilon$ du zéro**. En flottants, le test sur le milieu signale que l’intervalle ne peut plus être réduit, même si la tolérance demandée n’est pas atteinte.
 
 ### Q4
 #### Solution
 
-Après $k$ divisions, la largeur vaut $(b-a)/2^k$, où $a$ et $b$ sont les bornes initiales. Pour $b>a$, en l’absence de retour anticipé, le nombre de tours est
+Après $k$ divisions, la largeur vaut $(b-a)/2^k$, où $a$ et $b$ sont les bornes initiales. Pour $b>a$, si la dichotomie est nécessaire et que la précision des calculs le permet, le nombre de tours est
 
 $$K=\max\left(0,\left\lceil\log_2\left(\frac{b-a}{2\varepsilon}\right)\right\rceil\right).$$
 
-Avec une évaluation de $f$ en temps constant, le coût au pire est $\Theta(1+K)$. Il est donc **logarithmique en $(b-a)/\varepsilon$** lorsque ce rapport tend vers l’infini.
+Avec une évaluation de $f$ en temps constant, le coût au pire est $\Theta(1+K)$. Il est donc **logarithmique en $(b-a)/\varepsilon$** lorsque ce rapport tend vers l’infini. Si $a=b$, le coût est constant.
 
 ### Q5
 #### Solution
@@ -94,6 +92,8 @@ def construction_liste_m(t1, t2):
 ```
 
 L’intervalle initial est bien $[0{,}001,1]$. Exceptionnellement, pour $t$ très proche de 1 par valeurs inférieures, la racine positive se situe sous $0{,}001$. On abaisse alors la borne gauche : cela termine car $\partial_x f(0,t)=1/t-1>0$, tandis que $f(1,t)<0$. Le cas $t=0$ est un prolongement physique, non une évaluation de l’équation (2) en zéro.
+
+La dérivée $\partial_x f(x,t)=(1-\tanh^2(x/t))/t-1$ est strictement décroissante pour $x>0$. Deux racines positives, en plus du zéro en 0, donneraient par le théorème de Rolle deux zéros distincts de cette dérivée. La racine positive est donc unique.
 
 ## Partie II — Recherche dans une base de données de matériaux magnétiques
 
@@ -164,13 +164,14 @@ def initialisation():
 ### Q11
 #### Solution
 
+La figure 3 montre des lignes uniformes de signe alterné, en commençant par une ligne de $+1$. Comme $h$ est pair, on répète le motif de deux lignes.
+
 ```python
 def initialisation_anti():
-    return [1 if (r + c) % 2 == 0 else -1
-            for r in range(h) for c in range(h)]
+    return ([1] * h + [-1] * h) * (h // 2)
 ```
 
-Le passage au voisin horizontal ou vertical change la parité de $r+c$. Comme $h$ est pair, l’alternance se conserve aussi à travers les bords périodiques. Le signe du premier site est choisi égal à $+1$ ; une inversion globale donne l’autre damier.
+Si l’on suit la description de l’alignement antiparallèle pour les voisins dans les deux directions, on obtient un damier. Dans ce cas, le spin de la ligne $r$ et de la colonne $c$ vaut $+1$ si $r+c$ est pair et $-1$ sinon.
 
 ### Q12
 #### Solution
@@ -233,7 +234,10 @@ $$\boxed{\Delta E=2s_i\sum_{j\in V_i}s_j}$$
 
 ```python
 def calcul_delta_e2(s, i):
-    return 2 * s[i] * sum(s[j] for j in liste_voisins(i))
+    delta_e = 0
+    for j in liste_voisins(i):
+        delta_e = delta_e + 2 * s[i] * s[j]
+    return delta_e
 ```
 
 **`calcul_delta_e2` est la plus efficace** : quatre voisins donnent un temps $\Theta(1)$. `calcul_delta_e1` copie $n$ spins et calcule deux énergies globales, d’où un temps $\Theta(n)$ et un espace auxiliaire $\Theta(n)$.
@@ -284,6 +288,8 @@ Ce n’est pas une borne imposée à toute implémentation : dans le cas particu
 #### Solution
 
 **L’augmentation de la température détruit l’ordre ferromagnétique à longue distance.** Un retournement qui augmente l’énergie est de plus en plus facilement accepté. À basse température, une orientation peut prédominer et l’aimantation spontanée est non nulle. Au-dessus de $T_C=2{,}269$ dans les unités de la simulation, le matériau est paramagnétique : sans champ extérieur, les deux orientations se compensent en moyenne. Une configuration finie peut néanmoins présenter une aimantation instantanée non nulle.
+
+Dans la figure 5, les grandes plages de spins de même signe visibles à $T=0{,}5$ laissent place à un mélange beaucoup plus fin à $T=5$.
 
 ## Partie IV — Exploration des domaines de Weiss
 
@@ -336,7 +342,3 @@ def construire_domaines_weiss(s):
 ```
 
 Le premier parcours part de l’indice 0 et étiquette tout son domaine par 0. Chaque nouveau départ est le premier indice encore libre d’un autre domaine ; les numéros sont donc consécutifs et tous les sites sont affectés.
-
-## Bilan
-
-La dichotomie localise la racine positive sans la confondre avec la solution nulle. En SQL, la comparaison au minimum conserve les ex æquo et le filtrage après agrégation sélectionne les moyennes recherchées. Sur la grille, le voisinage périodique sert à la fois au calcul de $\Delta E$ en temps constant et à l’étiquetage de tous les domaines en temps linéaire.

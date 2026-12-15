@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve étudie le nombre $p_n$ de partitions de $n$. Sur le disque unité ouvert $D$, la partie A construit une fonction $P$ sous forme de produit. La partie B évalue $\ln P(e^{-t})$ lorsque $t\to0^+$. La partie C identifie les coefficients de $P$ aux $p_n$ ; les parties D et E contrôlent une intégrale qui permet d’en déduire une majoration de $p_n$.
@@ -49,7 +51,7 @@ Ce majorant est sommable en $n$ : **la série $\sum_{n\ge1}L(z^n)$ converge abso
 
 $P(z)$ est une exponentielle, donc ne s’annule pas. En exponentiant les sommes partielles de Q4, puis en utilisant Q3 et la continuité de l’exponentielle, on obtient
 $$\boxed{P(z)=\lim_{N\to\infty}\prod_{n=1}^{N}\frac1{1-z^n}.}$$
-Pour $t>0$, les $L(e^{-nt})$ sont réels et $P(e^{-t})>0$. D’après Q1,
+Pour $t>0$, chaque $1-e^{-nt}$ est strictement positif. D’après Q1, les $L(e^{-nt})$ sont réels et valent $-\ln(1-e^{-nt})$. Comme $P(e^{-t})$ est l’exponentielle de leur somme,
 $$\boxed{\ln P(e^{-t})=-\sum_{n=1}^{\infty}\ln(1-e^{-nt}).}$$
 
 ## Partie B — Développement asymptotique en variable réelle
@@ -93,8 +95,8 @@ $$\boxed{\int_1^\infty\frac{q(u)}u\,du=\frac{\ln(2\pi)}2-1.}$$
 ### Q10
 #### Solution
 
-Pour $u>0$, Q1 donne $-\ln(1-e^{-u})=\sum_{m\ge1}e^{-mu}/m$. Les termes sont intégrables et
-$$\sum_{m\ge1}\int_0^\infty\frac{e^{-mu}}m\,du=\sum_{m\ge1}\frac1{m^2}<\infty.$$
+Pour $u>0$, Q1 donne $-\ln(1-e^{-u})=\sum_{m\ge1}e^{-mu}/m$. La somme et les termes sont continus sur $]0,+\infty[$. Les termes sont positifs et intégrables, avec
+$$\sum_{m\ge1}\int_0^\infty\left|\frac{e^{-mu}}m\right|\,du=\sum_{m\ge1}\frac1{m^2}<\infty.$$
 Le théorème d’intégration terme à terme et la somme admise dans l’énoncé donnent
 $$\boxed{\int_0^\infty\ln(1-e^{-u})\,du=-\frac{\pi^2}{6}.}$$
 
@@ -111,7 +113,7 @@ $$\boxed{\lim_{t\to0^+}\int_0^1\ln\!\left(\frac{1-e^{-tu}}t\right)\,du=-1.}$$
 
 Pour $u>0$, notons $w_t(u)=t/(e^{tu}-1)$ si $t>0$, et $w_0(u)=1/u$. À $u$ fixé, $t\mapsto w_t(u)$ est continue sur $\mathbb R_+$ puisque $e^{tu}-1\sim tu$ en $0$. De plus, $0<w_t(u)\le1/u$ par l’inégalité $e^{tu}\ge1+tu$.
 
-Sur $I_k=[k/2,(k+1)/2]$, la fonction $u\mapsto 1/(2u)$ domine $|q(u)w_t(u)|$ et est intégrable puisque $k\ge1$. Par continuité sous le signe intégral, **$u_k$ est continue sur $\mathbb R_+$**.
+Sur $I_k=[k/2,(k+1)/2]$, l’intégrande est continu par morceaux en $u$ pour tout $t$, car $q$ l’est et $w_t$ est continu en $u$. La fonction $u\mapsto 1/(2u)$ domine $|q(u)w_t(u)|$ et est intégrable puisque $k\ge1$. Par continuité sous le signe intégral, **$u_k$ est continue sur $\mathbb R_+$**.
 
 ### Q13
 #### Solution
@@ -165,7 +167,7 @@ Ajouter une coordonnée nulle définit une injection de $\mathcal P_{n,N}$ dans 
 
 La série géométrique en $z^N$ donne $1/(1-z^N)=\sum_{j\ge0}z^{Nj}$, soit
 $$\boxed{a_{n,N}=\mathbf{1}_{\{N\mid n\}}.}$$
-Pour $N=1$, $p_{n,1}=1$ et le développement demandé est la série géométrique. Supposons-le établi au rang $N$. En multipliant par $\sum_{j\ge0}z^{(N+1)j}$, le produit de Cauchy de séries absolument convergentes sur $D$ a pour coefficient d’indice $n$ la somme
+Pour $N=1$, $p_{n,1}=1$ et le développement demandé est la série géométrique. Supposons-le établi au rang $N$. Appliquée en $|z|$, l’hypothèse de récurrence assure la convergence absolue de la série, car les $p_{n,N}$ sont positifs ou nuls. Le produit de Cauchy avec la série géométrique $\sum_{j\ge0}z^{(N+1)j}$ a alors pour coefficient d’indice $n$ la somme
 $$\sum_{j=0}^{\lfloor n/(N+1)\rfloor}p_{n-(N+1)j,N}.$$
 C’est $p_{n,N+1}$, par dénombrement selon la valeur $j$ de la dernière coordonnée. La récurrence donne
 $$\boxed{\prod_{k=1}^N\frac1{1-z^k}=\sum_{n=0}^\infty p_{n,N}z^n\qquad(z\in D).}$$
@@ -232,9 +234,9 @@ $$\boxed{R(x,\theta)\le\exp\!\left(-\frac1{3(1-x)}\right).}$$
 ### Q24
 #### Solution
 
-Par concavité de $\sin$ sur $[0,\pi/2]$, on a $\sin y\ge 2y/\pi$ sur ce segment. Ainsi, pour $|\theta|\le\pi$,
+Pour $0<y\le\pi/2$, la dérivée de $\sin(y)/y$ a le signe de $y\cos y-\sin y$. Ce numérateur s’annule en $0$ et sa dérivée $-y\sin y$ est négative ou nulle. Le quotient est donc décroissant et vaut $2/\pi$ en $\pi/2$. Ainsi $\sin y\ge 2y/\pi$ sur $[0,\pi/2]$, et pour $|\theta|\le\pi$,
 $$1-\cos\theta=2\sin^2(|\theta|/2)\ge\frac{2}{\pi^2}\theta^2.$$
-On retient $\alpha=2/\pi^2$. Pour $0<t\le t_0=\ln 2$, on a $x=e^{-t}\ge\tfrac12$ et $1-x\le t$. Dans le premier cas de Q23, avec $\beta=\alpha/6$,
+On retient $\alpha=2/\pi^2$. Pour $0<t\le t_0=\ln 2$, on a $x=e^{-t}\ge\tfrac12$. D’après Q11, $h(t)\le1$, donc $1-x\le t$. Dans le premier cas de Q23, avec $\beta=\alpha/6$,
 $$\boxed{R(e^{-t},\theta)\le e^{-\beta(t^{-3/2}\theta)^2}.}$$
 Dans le second cas, $1/[3(1-x)]\ge1/(3t)$. Comme $|\theta|\le\pi$, cette dernière quantité majore $\gamma(t^{-3/2}|\theta|)^{2/3}$ pour $\gamma=1/(3\pi^{2/3})$. On a alors
 $$\boxed{R(e^{-t},\theta)\le e^{-\gamma(t^{-3/2}|\theta|)^{2/3}}.}$$

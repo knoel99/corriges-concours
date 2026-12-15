@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve orale d’espagnol LV2 en filière D2 s’appuie sur un extrait radiophonique. En 2022, quatre candidats ont passé l’oral et deux supports issus d’émissions différentes de Radio Nacional de España ont été utilisés. Les extraits duraient entre 4 min 30 s et 5 min. Après 30 minutes de préparation, l’exposé d’environ 15 minutes associe une restitution détaillée et un commentaire. L’entretien de 15 minutes au maximum permet de préciser l’exposé et d’apprécier la capacité à dialoguer en espagnol.
 
-Le dossier local est le rapport de cette session. Il donne les titres ou mots clés des deux extraits. Les enregistrements et leurs transcriptions manquent, ce qui limite les restitutions au cadrage donné par le rapport. Les repères Q1 à Q6 suivent les trois étapes de l’oral pour chaque support. Les lignes en espagnol proposent un cadrage attesté, un exemple de commentaire rédigé et des réponses à des relances d’entraînement. Les références historiques servent l’argumentation du commentaire.
+Le rapport du jury situe les deux thèmes dans l’actualité latino-américaine de 2022. Il donne les titres ou mots clés des documents, sans préciser les passages retenus. Les enregistrements du concours et leurs transcriptions manquent au dossier. Les restitutions partielles de Q1 et Q4 s’appuient sur les notices des émissions de RNE correspondantes. Les repères Q1 à Q6 suivent les trois étapes de l’oral pour chaque support. Les commentaires et les réponses aux relances d’entraînement sont des propositions en espagnol. Les références historiques servent l’argumentation du commentaire.
 
 **Pendant la préparation.** Réserver par exemple les 12 premières minutes à l’écoute et au classement des notes, puis 8 minutes au fil de la restitution, 7 au commentaire et 3 à la vérification des noms, des chiffres et des transitions. Lors d’une éventuelle réécoute, viser en priorité le passage qui précise une cause, une donnée ou l’identité d’une voix. À l’oral, on peut viser environ six minutes pour la restitution et huit pour le commentaire, avec le reste pour l’ouverture et la transition. Ajuster cette répartition à ce que l’extrait donne à expliquer.
 
@@ -26,11 +28,15 @@ Le titre rapproche un genre musical et les rapports de genre. Le rapport du jury
 
 #### Solution
 
-**Restitución · encuadre del documento**
+**Restitución parcial · según la ficha de RNE**
 
 El documento es un fragmento de una emisión radiofónica de Radio Nacional de España. El tema indicado es la dimensión de género en el reguetón.
 
+En un reportaje de *Cinco continentes* del 28 de marzo de 2022, Tomás O’Reilly conversa con la cantante dominicana Cristabel Acevedo. Desde que el reguetón se popularizó en todo el mundo a principios de siglo, se ha criticado el machismo de muchas de sus letras. El reportaje invita a distinguir entre el ritmo del reguetón y los mensajes de sus letras. A medida que las mujeres ganan protagonismo en la música, las letras reflejan una mayor diversidad y relaciones más igualitarias.
+
 **Reconstituer la restitution à l’écoute**
+
+Le [reportage du 28 mars](https://www.rtve.es/play/audios/reportajes-5-continentes/reggaeton-dimension-genero/6469279/) dure 6 min 07 s. Il dépasse donc d’au moins 1 min 07 s la durée de l’extrait du concours. Pour s’entraîner, sélectionner un passage de 4 min 30 s à 5 min et s’en tenir aux propos entendus. Distinguer ce que le journaliste présente de ce que la chanteuse affirme elle-même. La notice résume l’angle du reportage sans attribuer chaque idée à Cristabel Acevedo.
 
 1. Repérer la question qui lance l’émission, ou l’idée qui ouvre l’extrait. Noter les changements de voix et la fonction de chacune. Un témoignage donne un point de vue situé. Une reformulation du journaliste peut préciser la portée de ce point de vue.
 2. Relever deux ou trois idées directrices selon la densité de l’extrait. À côté de chaque idée, noter un détail entendu et son rôle. Si l’extrait fournit une référence musicale, préciser par exemple ce que le locuteur en retient et à quelle idée il la rattache.
@@ -57,7 +63,7 @@ Empecemos por la letra. Si el personaje masculino toma todas las decisiones y la
 
 También importa cómo recibe el público esas representaciones. Una misma canción puede servir para bailar, para burlarse de un estereotipo o para reconocerse en una experiencia. En la recepción influyen el contexto, la edad y las conversaciones con otras personas. La popularidad de una letra indica que circula mucho. Para saber si cambia las actitudes, haría falta observar cómo la interpreta el público y qué lugar ocupa esa música entre otras influencias.
 
-La propia historia del género ofrece un ejemplo de cómo puede cambiar el punto de vista. En *Quiero bailar*, del álbum *Diva* de 2003, la artista puertorriqueña Ivy Queen adopta la voz de una mujer que decide qué cercanía acepta en el baile. El baile sigue siendo el centro de la canción. Su manera de narrarlo hace audible la voluntad de quien baila y permite discutir cómo se expresa el consentimiento en ese contexto.
+La propia historia del género ofrece un ejemplo de cómo puede cambiar el punto de vista. En *Quiero bailar*, incluida en la edición de 2004 de *Diva*, la artista puertorriqueña Ivy Queen adopta la voz de una mujer que decide qué cercanía acepta en el baile. Aceptar una invitación a bailar no la compromete a nada más. El baile sigue siendo el centro de la canción. Su manera de narrarlo hace audible la voluntad de quien baila y permite discutir cómo se expresa el consentimiento en ese contexto.
 
 La cuestión de quién toma la palabra enlaza con los movimientos feministas latinoamericanos. En Argentina, la movilización Ni Una Menos de junio de 2015 llevó al espacio público denuncias de feminicidios y otras formas de violencia machista. Una protesta colectiva y una canción tienen alcances distintos. El vínculo entre ambas está en la posibilidad de formular desde la propia experiencia qué se entiende por violencia, por autonomía o por consentimiento. Con este ejemplo se entiende por qué una disputa sobre las voces que se oyen en la música puede tener un significado más amplio.
 
@@ -103,7 +109,7 @@ El movimiento ayuda a situar la cuestión de la voz en la actualidad latinoameri
 
 **¿Cómo comprobaría si una canción refuerza un estereotipo?**
 
-Distinguiría dos preguntas. Para analizar la representación en la obra, señalaría quién toma las decisiones y cómo se presenta a cada personaje. Para estudiar sus efectos, preguntaría a distintos oyentes qué interpretación hacen y tendría en cuenta el contexto de escucha. La primera pregunta se responde con la obra. La segunda requiere investigar la recepción.
+Distinguiría dos preguntas. Para analizar la representación en la obra, señalaría quién toma las decisiones y cómo se presenta a cada personaje. Para estudiar sus efectos, preguntaría a distintos oyentes qué interpretación hacen y tendría en cuenta el contexto de escucha. La primera pregunta se responde con la obra. La segunda requiere investigar la recepción. Mediría el grado de acuerdo con el estereotipo antes y después de escuchar la canción. Para saber si aumentó más entre quienes la escucharon, compararía la evolución de sus respuestas con la de un grupo similar que no la hubiera oído.
 
 **¿Puede una persona disfrutar de un videoclip y criticar lo que muestra?**
 
@@ -126,9 +132,11 @@ Le mot *control* peut désigner plusieurs interventions publiques. Le travail co
 
 #### Solution
 
-**Restitución · encuadre del documento**
+**Restitución parcial · según la ficha de RNE**
 
 El documento es un fragmento de una emisión radiofónica de Radio Nacional de España. El tema indicado es la falta de control sobre las armas de fuego.
+
+El 25 de mayo de 2022, la sección *Mesa del mundo* del informativo *24 horas* toma como punto de partida el debate en Estados Unidos para comparar dos situaciones. Desde Ciudad de México, Íñigo Herráiz aborda el tráfico de armas. El Gobierno mexicano estimaba entonces que cada año entraba ilegalmente en el país medio millón de armas. La mayoría procedía de Estados Unidos. Desde Jerusalén, María Gámez describe la situación en Israel, donde, pese a las restricciones legales, es habitual ver a personas armadas en la calle.
 
 **Repères à renseigner pendant l’écoute**
 
@@ -141,8 +149,10 @@ El documento es un fragmento de una emisión radiofónica de Radio Nacional de E
 
 Regrouper ensuite les notes selon la logique de l’extrait. Si le passage présente d’abord un événement puis donne des explications, établir ce lien dans la restitution. Si plusieurs intervenants défendent des diagnostics différents, attribuer chaque diagnostic à la voix correspondante et préciser sur quel élément il s’appuie.
 
+Dans [la chronique du 25 mai](https://www.rtve.es/play/audios/24-horas/falta-control-armas-fuego/6548669/), d’une durée de 4 min 43 s, distinguer les deux types d’information. Pour le Mexique, *según las estimaciones del Gobierno mexicano* signale l’origine et le statut du chiffre. *Medio millón al año* désigne un flux annuel. Pour Israël, *es habitual ver…* rapporte une observation sur la vie quotidienne. Celle-ci ne fournit ni proportion ni décompte. Vérifier à l’écoute les précisions qu’apporte chaque correspondant. À la fin de la restitution, expliquer ce que ces deux éclairages apportent au débat américain.
+
 > [!PIEGE]
-> Radio Nacional de España est le diffuseur. Le pays concerné, la date de diffusion et les faits sont à établir par l’écoute. Si un nombre reste incertain, restituer la comparaison ou la tendance seulement lorsqu’on en a compris le sens.
+> Radio Nacional de España est le diffuseur. Distinguer les pays évoqués des villes d’où parlent les correspondants. La durée de la chronique se situe dans la fourchette indiquée pour les extraits, mais le rapport ne précise pas si le jury l’a diffusée en entier. Si un nombre reste incertain, restituer la comparaison ou la tendance seulement lorsqu’on en a compris le sens.
 
 ### Q5
 
@@ -157,6 +167,8 @@ Regrouper ensuite les notes selon la logique de l’extrait. Si le passage prés
 **Problématique** · ¿Qué condiciones debe reunir el control de las armas de fuego para reducir los daños y proteger a la población de manera efectiva?
 
 Hablar de falta de control plantea, ante todo, una cuestión de diagnóstico. El acceso a un arma, su tenencia y su porte en espacios públicos presentan problemas distintos. También importa saber si las autoridades pueden aplicar las reglas aprobadas. Voy a examinar qué pretende prevenir el control, qué exige su aplicación y cómo se pueden evaluar sus resultados.
+
+El contraste entre México e Israel ilustra la importancia de ese diagnóstico. En México, regular la tenencia dentro del país tiene un alcance limitado si persiste el tráfico transfronterizo. De ahí la importancia de la cooperación con Estados Unidos. En Israel, la visibilidad de las armas en la calle plantea otra pregunta. ¿Basta con ver a una persona armada para concluir que se ha incumplido una norma? Para responder habría que conocer la legislación y las circunstancias del caso.
 
 En primer lugar, la regulación busca reducir el riesgo de daños. Cuando hay un arma de fuego al alcance de alguien durante una agresión, aumenta la posibilidad de que la violencia tenga consecuencias mortales. En el ámbito doméstico, por ejemplo, si una persona denuncia amenazas, su protección exige valorar el riesgo del caso y coordinar la respuesta institucional. Una restricción de acceso puede formar parte de esa protección. También hacen falta servicios que atiendan la denuncia y medidas que respondan a la situación de la persona amenazada.
 
@@ -179,7 +191,7 @@ En conclusión, controlar las armas de fuego requiere identificar los riesgos, a
 - **Évaluation.** Un indicateur d’activité montre ce que fait l’administration. Un indicateur de résultat renseigne sur l’évolution du dommage visé. Pour imputer un changement à la politique, tenir compte de la tendance antérieure et, si possible, d’une comparaison avec un territoire aux caractéristiques proches.
 
 > [!METHODE]
-> Employer le cas argentin de 2007 pour poser une question vérifiable. Si le nombre de remises augmente, on connaît mieux la portée de l’opération. Pour apprécier ses effets sur la sécurité, ajouter une mesure des dommages et examiner le contexte de son évolution. Dans un oral, il suffit d’expliciter le raisonnement et la limite des informations dont on dispose.
+> Employer le cas argentin de 2007 pour poser une question vérifiable. Le nombre d’armes remises mesure le volume de la collecte. Une personne peut remettre plusieurs armes en une fois. Il faut donc distinguer le nombre d’armes du nombre de participants. Pour apprécier ses effets sur la sécurité, ajouter une mesure des dommages et examiner le contexte de son évolution. Dans un oral, il suffit d’expliciter le raisonnement et la limite des informations dont on dispose.
 
 ### Q6
 
@@ -204,7 +216,7 @@ Me preguntaría qué se está registrando y cómo se recoge la información. Pod
 
 **¿Qué garantías propondría para que los controles sean proporcionales?**
 
-Los criterios deben ser públicos y responder a riesgos concretos. Las decisiones individuales han de poder revisarse. También es importante que las autoridades justifiquen el uso de los datos y que publiquen resultados que permitan examinar cómo se aplica la política.
+Los criterios deben ser públicos y responder a riesgos concretos. La autoridad debe explicar por qué una medida menos restrictiva no bastaría. La persona afectada ha de poder recurrir la decisión para que se corrijan posibles errores. También es importante que las autoridades justifiquen el uso de los datos y que publiquen resultados que permitan examinar cómo se aplica la política.
 
 > [!METHODE]
 > Pour exprimer une hypothèse de façon précise, enchaîner *podría deberse a…* et *para averiguarlo, compararía…* La première expression propose une explication et la seconde annonce une vérification. Quand le jury demande une garantie, nommer le bénéficiaire et expliquer comment elle le protège.
@@ -218,7 +230,7 @@ Los criterios deben ser públicos y responder a riesgos concretos. Las decisione
 | Temps et conjugaison | *se convierte* au présent, *se convirtió* au passé simple | *El debate se convirtió en una cuestión pública.* |
 | Pronoms | *lo* reprend une proposition ou un contenu déjà mentionné | *El problema persiste y el informe lo señala.* |
 | *Por* et *para* | *por* pour la cause, *para* pour le but | *Por falta de datos, conviene esperar para evaluar la medida.* |
-| *Ser* et *estar* | *ser* pour caractériser, *estar* pour situer ou décrire un état | *Es un documento radiofónico. El debate está abierto.* |
+| *Ser* et *estar* | *ser* pour caractériser ou dire où un événement a lieu, *estar* pour décrire un état ou situer une personne ou un objet | *Es un documento radiofónico. El debate está abierto. El concierto es en San Juan. La cantante está en el escenario.* |
 | Genre des noms | *el aumento*, *la herramienta*, *los orígenes* | *La encuesta es una herramienta para estudiar la recepción.* |
 | Noms et adjectifs en *-ista* | *el artista*, *la artista*, *un discurso machista*, *una activista feminista* | *La artista participa en el debate.* |
 

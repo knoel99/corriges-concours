@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure **deux heures**, compte **six exercices indépendants** et est notée sur **100 points**. Les annexes des pages 9 et 10 sont à rendre avec la copie. Une calculatrice est autorisée dans les conditions données sur la première page.
@@ -233,7 +235,7 @@ $$
 \theta_{\text{Sous-le-Vent}} = 118^\circ - 8^\circ - 59^\circ
 $$
 
-soit **51°**. L’écart d’un degré avec l’angle du tableau absorbe l’écart dû aux arrondis. En suivant l’ordre du tableau à partir de 242°, on obtient le tracé ci-dessous.
+soit **51°**. L’écart d’un degré avec l’angle du tableau absorbe l’écart dû aux arrondis. En suivant l’ordre du tableau à partir de 242°, on obtient les graduations ci-dessous.
 
 | Secteur | De la graduation | À la graduation | Angle tracé |
 | --- | ---: | ---: | ---: |

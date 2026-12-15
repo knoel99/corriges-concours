@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité du jeudi 12 mai 2022 dure **3 h 30**, sans calculatrice. Le candidat traite **trois exercices au choix parmi cinq**, chacun sur 4 points. Les cinq sont corrigés ici. Le PDF du sujet fournit les figures et la fraction du coût OSPF que l’extraction texte a perdues.
@@ -200,7 +202,7 @@ def parcourir_pile_en_reduisant(p):
     return p
 ```
 
-Quand la première boucle s’arrête, `p` contient le suffixe qui reste à la base. Le sommet de `q` est le dernier élément déplacé, juste au-dessus de ce suffixe. On reconstitue la pile en remettant d’abord cet élément, puis tous ceux qui le précédaient.
+Si `p` contient moins de trois éléments au départ, `q` reste vide et la fonction renvoie `p` inchangée. Sinon, quand la première boucle s’arrête, `p` contient le suffixe qui reste à la base. Le sommet de `q` est le dernier élément déplacé, juste au-dessus de ce suffixe. On reconstitue la pile en remettant d’abord cet élément, puis tous ceux qui le précédaient.
 
 > [!METHODE]
 > Le transfert d’une pile vers une autre inverse l’ordre des éléments transférés. Le transfert de retour rétablit leur ordre initial.
@@ -553,7 +555,7 @@ def construire_grille(self, hauteur, longueur):
 ### Q3
 
 > [!INDICATION]
-> Dessine une cellule au-dessus de l’autre et nomme leurs deux côtés communs.
+> Dessine une cellule au-dessus de l’autre et nomme les deux murs qui se font face le long de leur côté commun.
 
 #### Solution
 

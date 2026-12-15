@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve, d’une durée de 3 heures sans calculatrice, établit un critère de stabilité exponentielle de l’équilibre $0$ du système $y'=\varphi(y)$. La partie A introduit la norme d’opérateur. La partie B relie la décroissance de l’exponentielle d’un endomorphisme au signe des parties réelles de ses valeurs propres. La partie C construit, à partir du système linéarisé, une forme quadratique qui décroît le long des solutions du système non linéaire.
+L’épreuve, d’une durée de 3 heures sans calculatrice, établit un critère de stabilité exponentielle de l’équilibre $0$ du système $y'=\varphi(y)$. La partie A introduit la norme d’opérateur. La partie B relie la décroissance de l’exponentielle d’un endomorphisme au signe des parties réelles de ses valeurs propres. La partie C construit, à partir du système linéarisé, une forme quadratique qui décroît le long des solutions du système non linéaire issues d’un voisinage suffisamment petit de $0$.
 
 ## Partie A — Étude d’une norme sur $\mathcal L(E)$
 
@@ -24,7 +26,9 @@ Si $E=\{0\}$, les deux ensembles de valeurs sont vides et n’ont pas de supremu
 ### Q2
 #### Solution
 
-Notons $N(u)$ la quantité de Q1. Elle est positive ou nulle et vérifie, pour tout $x\in E$,
+Si $E=\{0\}$, la convention de Q1 définit une norme sur $\mathcal L(E)=\{0\}$.
+
+Supposons désormais $E\ne\{0\}$ et notons $N(u)$ la quantité de Q1. Elle est positive ou nulle et vérifie, pour tout $x\in E$,
 
 $$\|u(x)\|\le N(u)\|x\|.$$
 
@@ -32,7 +36,7 @@ Par conséquent, $N(u)=0$ entraîne $u=0$, et réciproquement $N(0)=0$. Pour tou
 
 $$\|(u+v)(x)\|\le\|u(x)\|+\|v(x)\|.$$
 
-Le passage au supremum donne $N(u+v)\le N(u)+N(v)$. Ainsi, **$N$ est une norme sur $\mathcal L(E)$**, y compris sur l’espace nul avec la convention précédente.
+Le passage au supremum donne $N(u+v)\le N(u)+N(v)$. Ainsi, **$N$ est une norme sur $\mathcal L(E)$**.
 
 ### Q3
 #### Solution
@@ -111,7 +115,7 @@ Pour tout $k\ge0$, on a
 
 $$a^k=\sum_{i=1}^r q_i a_i^k p_i.$$
 
-En effet, le cas $k=0$ est Q7 et le passage au rang suivant se fait en composant à gauche par $a$ et en utilisant $a q_i=q_i a_i$.
+En effet, Q7 donne le cas $k=0$ et Q8 le cas $k=1$. Pour passer de $k\ge1$ à $k+1$, on compose à gauche par $a$ et on utilise $a q_i=q_i a_i$.
 
 Les séries exponentielles convergent absolument en norme d’opérateur d’après Q3. On multiplie l’identité précédente par $t^k/k!$ et on somme sur $k$. La somme sur $i$ est finie et l’application $u\mapsto q_iup_i$ est continue par Q5. Il vient
 

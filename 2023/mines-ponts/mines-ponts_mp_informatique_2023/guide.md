@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment retrouver les cases noires d'une image si l'on ne connaît que les longueurs des blocs noirs dans chaque ligne et chaque colonne ? Dans ce problème de 3 heures, sans calculatrice, une même distinction intervient à trois niveaux : une couleur peut être **possible**, **imposée** ou **exclue**.
@@ -52,16 +54,20 @@ La colonne centrale se lit noir-blanc et celle de droite blanc-noir : elles ont 
 
 #### Solution
 
-| $x_0$ | $x_1$ | $x_2$ | $L_0$ |
-|---|---|---|---|
-| F | F | F | F |
-| F | F | V | F |
-| F | V | F | F |
-| F | V | V | V |
-| V | F | F | F |
-| V | F | V | F |
-| V | V | F | V |
-| V | V | V | F |
+$$
+\begin{array}{ccc|c}
+x_0 & x_1 & x_2 & L_0 \\
+\hline
+\mathrm F & \mathrm F & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm F & \mathrm V & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm V & \mathrm V \\
+\mathrm V & \mathrm F & \mathrm F & \mathrm F \\
+\mathrm V & \mathrm F & \mathrm V & \mathrm F \\
+\mathrm V & \mathrm V & \mathrm F & \mathrm V \\
+\mathrm V & \mathrm V & \mathrm V & \mathrm F
+\end{array}
+$$
 
 La rangée V-F-V a deux blocs ; la rangée V-V-V a un seul bloc, mais de longueur trois. Les deux seules rangées acceptées sont F-V-V et V-V-F.
 
@@ -78,12 +84,16 @@ $$\boxed{\varphi=x_1\land\bigl((x_0\lor x_2)\land(\neg x_0\lor\neg x_2)\bigr).}$
 
 #### Solution
 
-| $x_1$ | $x_4$ | $C_1$ |
-|---|---|---|
-| F | F | F |
-| F | V | V |
-| V | F | V |
-| V | V | F |
+$$
+\begin{array}{cc|c}
+x_1 & x_4 & C_1 \\
+\hline
+\mathrm F & \mathrm F & \mathrm F \\
+\mathrm F & \mathrm V & \mathrm V \\
+\mathrm V & \mathrm F & \mathrm V \\
+\mathrm V & \mathrm V & \mathrm F
+\end{array}
+$$
 
 Le couple F-F est exclu par $x_1\lor x_4$. Le couple V-V est exclu par $\neg x_1\lor\neg x_4$. En imposant simultanément les deux clauses, on décrit le « ou exclusif » en forme normale conjonctive :
 
@@ -147,7 +157,9 @@ $$
 
 #### Solution
 
-Pour falsifier $\neg x_2$, choisissons $x_2=\mathrm V$. La première ligne F-V-V satisfait alors $\varphi$. Il reste à satisfaire $\psi'$, qui demande exactement une case vraie parmi $x_2$ et $x_5$ : prenons $x_5=\mathrm F$. Les valeurs de $x_3$ et $x_4$ ne jouent aucun rôle.
+Pour falsifier $\neg x_2$, choisissons $x_2=\mathrm V$. La première ligne F-V-V satisfait alors $\varphi$.
+
+Pour satisfaire $\psi'$, qui demande exactement une case vraie parmi $x_2$ et $x_5$, prenons $x_5=\mathrm F$. Les valeurs de $x_3$ et $x_4$ ne jouent aucun rôle.
 
 Cette valuation rend l'antécédent $\varphi\land\psi'$ vrai et la conclusion fausse. L'implication n'est donc pas une tautologie. Or les règles de la déduction naturelle sont correctes : une formule prouvable sans hypothèse est vraie sous toute valuation. **Aucune preuve de l'implication n'existe.**
 
@@ -166,11 +178,14 @@ On passe d'une grille particulière à un solveur pour $m$ lignes et $n$ colonne
 
 #### Solution
 
-Le test peut s'écrire sans filtrage, puisqu'une seule valeur doit donner `false` :
+Le filtrage distingue la case inconnue des deux couleurs fixées.
 
 ```ocaml
 let est_connu (c:couleur) : bool =
-  c <> I
+  match c with
+  | N -> true
+  | B -> true
+  | I -> false
 ```
 
 Le résultat est vrai pour `B` aussi bien que pour `N` : il porte sur l'information disponible, pas sur la noirceur de la case.
@@ -254,13 +269,18 @@ Au début du traitement de la colonne `y`, `k` compte les noirs consécutifs à 
 ```ocaml
 let trace_lig (p:presolution) (x:int) : int list =
   let ferme k acc = if k = 0 then acc else k :: acc in
+  let rec renverse reste acc =
+    match reste with
+    | [] -> acc
+    | longueur :: suite -> renverse suite (longueur :: acc)
+  in
   let rec parcours y k acc =
-    if y = n then List.rev (ferme k acc)
+    if y = n then renverse (ferme k acc) []
     else
       match get p (x * n + y) with
       | N -> parcours (y + 1) (k + 1) acc
       | B -> parcours (y + 1) 0 (ferme k acc)
-      | I -> invalid_arg "trace_lig : ligne incomplete"
+      | I -> failwith "trace_lig : ligne incomplete"
   in
   parcours 0 0 []
 ```
@@ -277,17 +297,23 @@ Une rangée satisfait le test demandé si elle est incomplète **ou bien** si sa
 
 ```ocaml
 let est_admissible (h:hanjie) (p:presolution) : bool =
+  let rec memes_longueurs (a:int list) (b:int list) : bool =
+    match a, b with
+    | [], [] -> true
+    | k :: suite_a, l :: suite_b -> k = l && memes_longueurs suite_a suite_b
+    | _ -> false
+  in
   let rec tous k borne test =
     k = borne || (test k && tous (k + 1) borne test)
   in
   tous 0 m (fun x ->
-    not (est_complete_lig p x) || trace_lig p x = h.ind_lig.(x))
+    not (est_complete_lig p x) || memes_longueurs (trace_lig p x) h.ind_lig.(x))
   &&
   tous 0 n (fun y ->
-    not (est_complete_col p y) || trace_col p y = h.ind_col.(y))
+    not (est_complete_col p y) || memes_longueurs (trace_col p y) h.ind_col.(y))
 ```
 
-Le `||` est à court-circuit et `=` compare les listes d'entiers par leur contenu. Le test ne fait aucune hypothèse sur le nombre de blocs, et accepte donc notamment une trace vide lorsque l'indication est vide.
+Le `||` est à court-circuit. L'auxiliaire `memes_longueurs` compare les longueurs deux à deux et vérifie que les deux listes se terminent ensemble. Il accepte ainsi une trace vide lorsque l'indication est vide.
 
 > [!PIEGE]
 > **Admissible** ne veut pas dire **complétable**. Par exemple, pour l'indication $[1]$, une rangée partielle `N N I` est déjà impossible à compléter, mais le test de Q13, appliqué à cette seule rangée, ne la rejette pas.
@@ -303,10 +329,17 @@ Le `||` est à court-circuit et `=` compare les listes d'entiers par leur conten
 Une extension doit conserver toute couleur déjà connue. Comme `set` ne change qu'une seule case, il suffit de vérifier cette propriété en `z` **avant** de construire la copie. On vérifie ensuite l'admissibilité **après** la fixation, car une rangée a pu devenir complète.
 
 ```ocaml
+let meme_couleur (a:couleur) (b:couleur) : bool =
+  match a, b with
+  | N, N -> true
+  | B, B -> true
+  | I, I -> true
+  | _ -> false
+
 let etend_trivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     : presolution option =
   let ancien = get p z in
-  if est_connu ancien && ancien <> c then None
+  if est_connu ancien && not (meme_couleur ancien c) then None
   else
     let p' = set p z c in
     if est_admissible h p' then Some p' else None
@@ -325,6 +358,8 @@ Si une rangée complète a une mauvaise trace, aucune extension ne pourra la ré
 
 Le paramètre `z` désigne **le prochain numéro à traiter**. L'invariant des appels issus de `resout` est que les numéros de 0 à `z - 1` sont tous fixés, c'est-à-dire `z` cases connues en préfixe. Des cases plus loin peuvent déjà être fixées par l'extenseur. On n'impose pas qu'elles soient encore inconnues.
 
+On lit donc « les $z$ premières cases » dans la précondition de l'énoncé. Avec seulement $z-1$ cases fixées, la case `z - 1` pourrait encore être inconnue. L'extenseur de Q14 ne la fixera jamais en traitant les numéros à partir de `z`.
+
 ```ocaml
 let resout (h:hanjie) (ext:extenseur) : presolution option =
   let p0 = presolution_init () in
@@ -340,7 +375,7 @@ let resout (h:hanjie) (ext:extenseur) : presolution option =
       match get p z with
       | I ->
           (match essayer N with
-           | Some _ as sol -> sol
+           | Some sol -> Some sol
            | None -> essayer B)
       | c -> essayer c
   in
@@ -367,7 +402,9 @@ Au lieu d'attendre qu'une rangée soit complète, on se demande quelles couleurs
 
 #### Solution
 
-Chaque mot est décrit par les longueurs de ses $s+1$ plages de blanc, extrémités comprises. Les deux plages extrêmes peuvent être vides ; chacune des $s-1$ plages intérieures contient au moins un blanc. Après avoir réservé les $s$ noirs et ces $s-1$ blancs obligatoires, il reste $s$ blancs libres. Les répartir entre $s+1$ plages revient à écrire une somme de $s+1$ entiers positifs ou nuls de total $s$.
+Chaque mot est décrit par les longueurs de ses $s+1$ plages de blanc, extrémités comprises. Les deux plages extrêmes peuvent être vides ; chacune des $s-1$ plages intérieures contient au moins un blanc.
+
+Après avoir réservé les $s$ noirs et ces $s-1$ blancs obligatoires, il reste $s$ blancs libres. Les répartir entre les plages revient à écrire une somme de $s+1$ entiers positifs ou nuls de total $s$.
 
 On peut voir le coefficient binomial sans formule de cours : dans le mot initial, enlevons le blanc qui suit immédiatement chacun des $s-1$ premiers noirs. Il reste un mot de longueur $2s$ qui contient $s$ noirs. N'importe quel choix des $s$ positions noires convient dans ce mot raccourci : pour revenir en arrière, on réinsère un blanc juste après chaque noir sauf le dernier. C'est une bijection, d'où :
 
@@ -405,7 +442,9 @@ Sur chaque uj : boucle B.
 Sur vs         : boucle B.
 ```
 
-Chaque flèche longue `N^tj` représente **$t_j$ flèches unitaires** portant $N$, donc $t_j-1$ états intermédiaires. En $u_1$, on lit autant de blancs initiaux que souhaité. Après $v_j$, pour $j<s$, le passage vers $u_{j+1}$ consomme un premier blanc ; il est alors possible de lire d'autres blancs grâce à la boucle de $u_{j+1}$. En $v_s$, l'unique état final, seuls les blancs de fin sont encore permis.
+Chaque flèche longue `N^tj` représente **$t_j$ flèches unitaires** portant $N$, donc $t_j-1$ états intermédiaires. En $u_1$, on lit autant de blancs initiaux que souhaité.
+
+Pour $j<s$, l'arc de $v_j$ vers $u_{j+1}$ consomme un premier blanc. La boucle sur $u_{j+1}$ permet de lire d'autres blancs. En $v_s$, l'unique état final, seuls les blancs de fin sont encore permis.
 
 Si $T=\sum_{j=1}^{s}t_j$, la chaîne principale comporte $T$ flèches noires et $s-1$ flèches blanches. Un chemin de cette longueur a **$T+s$ états**, que l'on peut numéroter à la suite depuis 0. Les boucles ne créent pas d'état. Depuis chaque état, il y a au plus un départ de chaque couleur : l'automate est déterministe.
 
@@ -443,26 +482,34 @@ L'automate de Q18 a $T+s$ états : **les deux automates reconnaissent le même l
 
 Le mot est `I N B I`. Il y a cinq couches de trois états ; dans la couche $i$, l'état de base $q$ porte le numéro $3i+q$. Au premier et au dernier passage, on conserve les deux couleurs. Au deuxième on ne recopie que les flèches $N$, et au troisième que les flèches $B$.
 
-**Limite du dessin extrait.** Les positions des étiquettes sont visibles, pas les pointes de flèche. Le relevé qui suit correspond à la lecture gauche-droite $0\xrightarrow{N}1\xrightarrow{B}2$, avec boucle blanche sur 0 et boucle noire sur 2. La numérotation et le filtrage précédents ne dépendent pas de cette lecture.
+Dans l'automate de départ, $0\xrightarrow{N}1\xrightarrow{B}2$, avec une boucle blanche sur 0 et une boucle noire sur 2. On obtient le déploiement suivant.
 
-| Passage entre couches | Arcs blancs | Arcs noirs |
-|---|---|---|
-| $0\to1$, lecture de $I$ | $0\to3$, $1\to5$ | $0\to4$, $2\to5$ |
-| $1\to2$, lecture de $N$ | — | $3\to7$, $5\to8$ |
-| $2\to3$, lecture de $B$ | $6\to9$, $7\to11$ | — |
-| $3\to4$, lecture de $I$ | $9\to12$, $10\to14$ | $9\to13$, $11\to14$ |
+```text
+    couche 0        couche 1        couche 2        couche 3        couche 4
+--> 0  -+--B------->3  -+           6  ----B------->9  -+--B------->12
+         \----N-----\    \----N-----\                    \----N-----\
+                    v               v                               v
+    1  -+           4               7  -+           10 -+           13
+         \----B-----\                    \----B-----\    \----B-----\
+                    v                               v               v
+    2  ----N------->5  ----N------->8               11 ----N------->14 -->
+```
 
 Par exemple, la boucle blanche de 0 devient l'arc $0\to3$ au premier passage. Elle **ne reste pas une boucle** dans le déploiement : une lettre du mot est consommée.
 
 Le premier marquage part du seul état initial 0. On atteint 3 et 4 ; la lecture imposée de $N$ ne permet de poursuivre que depuis 3. Pour le second marquage, on part du seul état final 14 : à la couche précédente, **10 et 11** peuvent tous deux y mener, même si l'un d'eux n'est pas accessible.
 
-| Couche | Tous les états | Accessibles depuis 0 | Co-accessibles vers 14 |
-|---|---|---|---|
-| 0 | 0, 1, 2 | 0 | 0 |
-| 1 | 3, 4, 5 | 3, 4 | 3 |
-| 2 | 6, 7, 8 | 7 | 7 |
-| 3 | 9, 10, 11 | 11 | 10, 11 |
-| 4 | 12, 13, 14 | 14 | 14 |
+$$
+\begin{array}{c|c|c}
+\text{Couche} & \text{Accessibles depuis 0} & \text{Co-accessibles vers 14} \\
+\hline
+0 & 0 & 0 \\
+1 & 3,4 & 3 \\
+2 & 7 & 7 \\
+3 & 11 & 10,11 \\
+4 & 14 & 14
+\end{array}
+$$
 
 Le chemin qui possède les deux marquages de bout en bout passe par 0, 3, 7, 11 et 14. Il lit `B N B N`. L'état 4 illustre ce qui manque à la seule accessibilité : un préfixe peut y mener sans qu'aucun suffixe accepté ne soit possible.
 
@@ -482,7 +529,7 @@ Pour réutiliser le filtrage, `iter_succ a lettre q f` applique `f` à chaque co
 ```ocaml
 let iter_succ (a:automate) (lettre:couleur) (q:int) f =
   let tester c =
-    if lettre = I || lettre = c then
+    if not (est_connu lettre) || meme_couleur lettre c then
       match Hashtbl.find_opt a.transitions.(q) c with
       | None -> ()
       | Some dest -> f c dest
@@ -491,7 +538,8 @@ let iter_succ (a:automate) (lettre:couleur) (q:int) f =
   tester N
 
 let accessible (a:automate) (w:couleur array) : bool array =
-  let l = Array.length w and r = a.r in
+  let l = Array.length w in
+  let r = a.r in
   let b = Array.make ((l + 1) * r) false in
   b.(0) <- true;
   for i = 0 to l - 1 do
@@ -533,10 +581,12 @@ Dans la dernière couche, seul l'état de base `r - 1` est co-accessible, par le
 
 ```ocaml
 let coaccessible (a:automate) (w:couleur array) : bool array =
-  let l = Array.length w and r = a.r in
+  let l = Array.length w in
+  let r = a.r in
   let b = Array.make ((l + 1) * r) false in
   b.((l + 1) * r - 1) <- true;
-  for i = l - 1 downto 0 do
+  for k = 0 to l - 1 do
+    let i = l - 1 - k in
     for q = 0 to r - 1 do
       iter_succ a w.(i) q (fun _ dest ->
         if b.((i + 1) * r + dest) then
@@ -585,29 +635,32 @@ On calcule une seule fois les marquages `ac` et `co`. Pour chaque couche `i`, on
 
 ```ocaml
 let projete (a:automate) (w:couleur array) : couleur array =
-  let r = a.r and l = Array.length w in
-  let ac = accessible a w and co = coaccessible a w in
-  if not co.(0) then invalid_arg "projete : aucun chemin acceptant"
+  let r = a.r in
+  let l = Array.length w in
+  let ac = accessible a w in
+  let co = coaccessible a w in
+  if not co.(0) then failwith "projete : aucun chemin acceptant"
   else
     Array.init l (fun i ->
-      let noir = ref false and blanc = ref false in
+      let noir = ref false in
+      let blanc = ref false in
       for q = 0 to r - 1 do
         if ac.(i * r + q) then
           iter_succ a w.(i) q (fun c dest ->
             if co.((i + 1) * r + dest) then
-              if c = N then noir := true else blanc := true)
+              if meme_couleur c N then noir := true else blanc := true)
       done;
       match !noir, !blanc with
       | true, false -> N
       | false, true -> B
       | true, true -> I
-      | false, false -> assert false)
+      | false, false -> failwith "projete : aucune couleur possible")
 ```
 
 Le test `co.(0)` exprime l'existence d'un chemin vers le final depuis l'initial. Sous l'hypothèse de la question, il est vrai et chaque position rencontre au moins une couleur. Le symbole `I` renvoyé dans le cas `true, true` signifie **deux possibilités attestées**, et non « absence de chemin ».
 
 > [!PIEGE]
-> Une arête compatible avec `w.(i)` n'est pas nécessairement utile : un préfixe impossible peut mener à sa source, ou aucun suffixe accepté ne peut partir de sa destination. Omettre l'un des deux marquages peut faire apparaître une fausse ambiguïté.
+> Même si une arête est compatible avec `w.(i)`, sa source peut être inaccessible ou sa destination peut être incapable d'atteindre le final. Omettre l'un des deux marquages peut faire apparaître une fausse ambiguïté.
 
 ### Q26
 > [!INDICATION]
@@ -640,7 +693,7 @@ Même à coût constant par mot, l'énumération intégrale a donc un coût expo
 
 ### Q27
 > [!INDICATION]
-> Après une déduction dans une ligne, quelles contraintes peuvent devenir plus fortes ? Un seul passage lignes-connes ne suffit pas nécessairement : raisonner sur un balayage complet des deux familles de rangées.
+> Après une déduction dans une ligne, quelles contraintes peuvent devenir plus fortes ? Un seul passage lignes-colonnes ne suffit pas nécessairement : raisonner sur un balayage complet des deux familles de rangées.
 
 > [!INDICATION]
 > Pour justifier la stratégie, chercher une quantité entière qui décroît à chaque progrès et une propriété que chaque projection préserve pour toutes les solutions complètes.
@@ -659,7 +712,7 @@ Cette stratégie n'exige pas que la grille reçue ait déjà été stabilisée. 
 let etend_nontrivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     : presolution option =
   let ancien = get p z in
-  if est_connu ancien && ancien <> c then None
+  if est_connu ancien && not (meme_couleur ancien c) then None
   else
     let rec passe f borne k g =
       if k = borne then Some g
@@ -670,7 +723,7 @@ let etend_nontrivial (h:hanjie) (p:presolution) (z:int) (c:couleur)
     in
     let identiques g u =
       let rec verifie k =
-        k = m * n || (get g k = get u k && verifie (k + 1))
+        k = m * n || (meme_couleur (get g k) (get u k) && verifie (k + 1))
       in
       verifie 0
     in

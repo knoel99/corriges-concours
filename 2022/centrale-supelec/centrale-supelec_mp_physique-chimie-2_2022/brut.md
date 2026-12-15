@@ -4,11 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure quatre heures, calculatrice autorisée. Ses 47 questions portent sur quatre fonctions d'une bouée houlographe : protéger sa coque de la corrosion, maintenir un accéléromètre vertical, filtrer son signal et mesurer l'inclinaison de la bouée par induction mutuelle.
-
-L'extraction conserve les légendes et les graduations, mais pas tous les tracés. On distingue ci-dessous les valeurs **calculées**, les **estimations conditionnelles** et les lectures qui exigent le document graphique. En partie IV, la géométrie et les courants sont suffisamment spécifiés pour recalculer le champ.
 
 ## Partie I — Prévention de la corrosion
 
@@ -30,12 +30,21 @@ Les potentiels croissants favorisent les degrés d'oxydation croissants. À degr
 
 Soit $E_f$ l'ordonnée de la frontière horizontale $\mathrm{Fe^{2+}/Fe}$ sur l'échelle de l'électrode standard à hydrogène (ESH). Avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$, la relation de Nernst donne
 $$E_f=E^\circ+\frac{0{,}06\ \mathrm V}{2}\log_{10}(C_{\rm tra}/c^\circ).$$
-Ainsi,
-$$\boxed{E^\circ(\mathrm{Fe^{2+}/Fe})=E_f+0{,}18\ \mathrm V}.$$
+Sur la figure A, on lit $E_f\simeq-0{,}65\ \mathrm V$. Ainsi,
+$$
+\begin{aligned}
+E^\circ(\mathrm{Fe^{2+}/Fe})&=E_f+0{,}18\ \mathrm V\\
+&\simeq-0{,}47\ \mathrm V.
+\end{aligned}
+$$
 
-Soit $p$ le pH de la frontière verticale $\mathrm{Fe^{2+}/Fe(OH)_2}$. À l'apparition du précipité, $K_s=(C_{\rm tra}/c^\circ)10^{2(p-14)}$, d'où
-$$\boxed{\mathrm pK_s=34-2p}.$$
-Les graduations seules ne donnent ni $E_f$ ni $p$ : les deux lectures numériques manquent.
+La frontière verticale $\mathrm{Fe^{2+}/Fe(OH)_2}$ se situe à $p\simeq9{,}5$. À l'apparition du précipité, $K_s=(C_{\rm tra}/c^\circ)10^{2(p-14)}$, d'où
+$$
+\begin{aligned}
+\mathrm pK_s&=34-2p\\
+&\simeq15.
+\end{aligned}
+$$
 
 ### Q3
 #### Solution
@@ -55,7 +64,12 @@ $$\boxed{4\mathrm{Fe(s)}+3\mathrm{O_2}+2\mathrm{H_2O}\longrightarrow4\mathrm{FeO
 ### Q5
 #### Solution
 
-On utilise un **potentiostat à trois électrodes**, plongeant dans la même solution de NaCl saturée en dioxygène à pH 8,2.
+On utilise un **potentiostat à trois électrodes**, plongeant dans la même solution de NaCl saturée en dioxygène à pH 8,2. Voici les connexions externes, avec l'acier comme borne commune des deux circuits.
+
+```text
+Acier ─┬── ampèremètre ── générateur commandé ── platine
+       └── voltmètre à grande impédance ──────── ECS
+```
 
 | Connexion | Électrode et fonction |
 |---|---|
@@ -75,14 +89,19 @@ Le potentiostat balaie la consigne $U=E_{\rm acier}-E_{\rm ECS}$ en ajustant le 
 ### Q7
 #### Solution
 
-Pour $p_{\mathrm{H_2}}=p^\circ$, le potentiel d'équilibre est $-0{,}06\times8{,}2=-0{,}492\ \mathrm V$ par rapport à l'ESH, soit $-0{,}742\ \mathrm V$ par rapport à l'ECS. Si $U_H$ désigne l'abscisse choisie pour le départ de la branche hydrogène,
-$$\boxed{\eta_c=U_H+0{,}742\ \mathrm V}.$$
-À titre de repère, vers $-0{,}90\ \mathrm V$ par rapport à l'ECS, dans la région étiquetée (c), la surtension vaut **environ $-0{,}16\ \mathrm V$**. L'abscisse précise de décrochage du palier ne se lit pas dans l'extraction.
+Pour $p_{\mathrm{H_2}}=p^\circ$, le potentiel d'équilibre est $-0{,}06\times8{,}2=-0{,}492\ \mathrm V$ par rapport à l'ESH, soit $-0{,}742\ \mathrm V$ par rapport à l'ECS. Le coude où le courant cathodique plonge, au début de la branche hydrogène de la figure 2, se situe vers $U_H=-0{,}95\ \mathrm V$ par rapport à l'ECS. La surtension signée est donc
+$$\boxed{\eta_c=U_H+0{,}742\ \mathrm V\simeq-0{,}21\ \mathrm V}.$$
 
 ### Q8
 #### Solution
 
-Sur **chacune des trois courbes**, entourer la portion cathodique presque horizontale : du côté des potentiels décroissants, elle se situe après le passage aux courants négatifs et avant la descente due au dégagement d'hydrogène. Le palier le plus proche de zéro correspond à l'eau immobile ; le plus négatif à $5\ \mathrm{m\,s^{-1}}$.
+Sur **chacune des trois courbes** de la figure B, entourer la portion cathodique aplatie avant la descente aux potentiels les plus négatifs. Les intervalles ci-dessous repèrent les portions à entourer. Le palier à $2\ \mathrm{m\,s^{-1}}$ reste incliné.
+
+| Vitesse ($\mathrm{m\,s^{-1}}$) | Potentiel par rapport à l'ECS ($\mathrm V$) |
+|---:|---:|
+| 0 | de $-0{,}94$ à $-0{,}79$ |
+| 2 | de $-0{,}81$ à $-0{,}73$ |
+| 5 | de $-0{,}73$ à $-0{,}69$ |
 
 ### Q9
 #### Solution
@@ -94,11 +113,12 @@ L'écoulement renouvelle la solution près du métal et amincit la couche de dif
 ### Q10
 #### Solution
 
-| Emplacement ou trajet | Espèces à porter et sens |
+| Cadre de la figure C | Espèce à inscrire |
 |---|---|
-| Interface aluminium/eau | $\mathrm{Al(s)}\longrightarrow\mathrm{Al^{3+}(aq)}+3e^-$ ; l'ion part en solution |
-| Contact métallique | Électrons $e^-$ allant **de l'aluminium vers l'acier** |
-| Interface acier/eau | $\mathrm{O_2}$ dissous arrive ; avec $\mathrm{H_2O}$ et les électrons, il donne $\mathrm{OH^-}$ qui part en solution |
+| Haut, à gauche | $\mathrm{OH^-(aq)}$, produit à la surface de l'acier |
+| Haut, au milieu | $\mathrm{O_2(aq)}$, réduit à la surface de l'acier |
+| Haut, à droite | $\mathrm{Al^{3+}(aq)}$, produit à la surface de l'aluminium |
+| Intérieur du métal | $e^-$, de l'aluminium vers l'acier |
 
 L'aluminium est l'anode consommée ; l'acier est polarisé cathodiquement. Le courant dans l'eau est ionique.
 
@@ -109,7 +129,7 @@ Au potentiel commun $U_*$, le courant extérieur est nul. Pour des surfaces éga
 $$\boxed{j_{\rm corr}=j_{\rm Al}(U_*)=-j_{\rm acier}(U_*)}.$$
 Il faut réfléchir la branche cathodique de l'acier par rapport à $j=0$ et lire l'ordonnée de son intersection avec la branche anodique de l'aluminium.
 
-Si la compensation se fait sur le palier d'oxygène en eau immobile, et si ce palier contrôle déjà la corrosion libre de l'acier, son ordre de grandeur est fourni par la première colonne du tableau 1 : **$j_{\rm corr}\sim 2\times10^{-5}\ \mathrm{A\,cm^{-2}}$**. C'est une estimation conditionnelle, non une lecture de l'intersection ; le tableau seul ne mesure pas le courant du couple acier-aluminium.
+Sur la figure 2, l'intersection se situe vers $U_*=-0{,}75\ \mathrm V$ par rapport à l'ECS. On lit **$j_{\rm corr}\simeq1{,}6\times10^{-5}\ \mathrm{A\,cm^{-2}}$**.
 
 ### Q12
 #### Solution
@@ -118,12 +138,12 @@ Pour une surface $S$, l'aluminium perdu a pour masse $\rho_{\rm Al}S\Delta e_{\r
 $$\boxed{\frac{\Delta e_{\rm Al}}{\Delta t}=\frac{M_{\rm Al}j_{\rm corr}}{3\mathcal F\rho_{\rm Al}}}.$$
 Le coefficient en unités SI vaut $3{,}43\times10^{-11}\ \mathrm{m^3\,C^{-1}}$. Pour une année,
 $$\boxed{\Delta e_{\rm Al}=0{,}108\ \mathrm{mm}\ \frac{j_{\rm corr}}{10^{-5}\ \mathrm{A\,cm^{-2}}}}.$$
-Avec l'ordre de grandeur de Q11, on trouve **environ $0{,}2\ \mathrm{mm}$ en un an**.
+Avec la valeur lue en Q11, on trouve **environ $0{,}17\ \mathrm{mm}$ en un an**.
 
 ### Q13
 #### Solution
 
-À ce rythme, la perte en trois ans serait de l'ordre de $0{,}6\ \mathrm{mm}$, très inférieure aux $30\ \mathrm{mm}$ disponibles. Consommer toute l'épaisseur en trois ans correspondrait à $10\ \mathrm{mm\,an^{-1}}$, soit environ $9{,}2\times10^{-4}\ \mathrm{A\,cm^{-2}}$ **sur l'anode**.
+À ce rythme, la perte en trois ans serait de l'ordre de $0{,}52\ \mathrm{mm}$, très inférieure aux $30\ \mathrm{mm}$ disponibles. Consommer toute l'épaisseur en trois ans correspondrait à $10\ \mathrm{mm\,an^{-1}}$, soit environ $9{,}2\times10^{-4}\ \mathrm{A\,cm^{-2}}$ **sur l'anode**.
 
 La surface géométrique de la sphère est $\pi D^2\simeq1{,}54\ \mathrm{m^2}$, soit environ 510 fois $30\ \mathrm{cm^2}$. Pour la bouée, c'est **l'intensité**, non la densité de courant, qui se conserve :
 $$S_{\rm anodes}j_{\rm Al}=S_{\rm acier,actif}|j_{\rm acier}|.$$
@@ -144,7 +164,7 @@ Lâché au repos, le solide **coule** si $\rho>\rho_\ell$ et **remonte** si $\rh
 #### Solution
 
 Dans le référentiel en translation accélérée, la force d'inertie par unité de masse est $-\vec a_e$. Le liquide au repos vérifie $\nabla p=\rho_\ell(\vec g-\vec a_e)$. La poussée est donc **l'opposée du poids apparent du fluide déplacé** :
-$$\boxed{\vec\Pi=-m_{\rm déplacé}(\vec g-\vec a_e)}.$$
+$$\boxed{\vec\Pi=-m_{\text{déplacé}}(\vec g-\vec a_e)}.$$
 Elle s'applique toujours au centre de masse du fluide déplacé.
 
 ### II.B — Horizontalité statique de la plateforme
@@ -174,7 +194,9 @@ $$\boxed{\vec\Gamma_C=M_m\overrightarrow{G_1G_2}\wedge\vec g}.$$
 ### Q19
 #### Solution
 
-Considérons un dipôle rigide portant $-q$ en $G_1$ et $+q$ en $G_2$ dans un champ électrique uniforme $\vec E$. Sa résultante électrique est nulle. Les correspondances sont $q\leftrightarrow M_m$, $\vec E\leftrightarrow\vec g$ et $\vec p=q\overrightarrow{G_1G_2}\leftrightarrow M_m\overrightarrow{G_1G_2}$. Le couple électrique **$\vec p\wedge\vec E$** correspond exactement à celui de Q18.
+Considérons un dipôle rigide portant les charges $-q$ et $+q$ respectivement en $G_1$ et $G_2$. Dans un champ électrique uniforme $\vec E$, sa résultante électrique est nulle.
+
+Les correspondances sont $q\leftrightarrow M_m$, $\vec E\leftrightarrow\vec g$ et $\vec p=q\overrightarrow{G_1G_2}\leftrightarrow M_m\overrightarrow{G_1G_2}$. Le couple électrique **$\vec p\wedge\vec E$** correspond exactement à celui de Q18.
 
 ### Q20
 #### Solution
@@ -265,16 +287,17 @@ $$\boxed{H_1(j\omega)=\frac{1}{1-\ell\omega^2/g}}.$$
 
 Avec le liquide, $f_0\simeq1/40=0{,}025\ \mathrm{Hz}$, sous la bande de houle. Sans liquide, la valeur de $\ell$ estimée en Q24 donne $f_1\simeq1{,}1\ \mathrm{Hz}$ : l'inclinaison suit presque statiquement les accélérations lentes et peut être amplifiée près de la résonance. La plateforme immergée atténue beaucoup mieux les perturbations sur la partie haute de la bande ; le gain asymptotique décroît de $40\ \mathrm{dB}$ par décade.
 
-Pour $a_0=1\ \mathrm{m\,s^{-2}}$, si $G_{\max}$ est le gain maximal **de la plateforme immergée sur $[0{,}03;1]\ \mathrm{Hz}$**,
-$$\boxed{|\theta|_{\max}=5{,}84^\circ\,10^{G_{\max}/20}}.$$
-Pour $f\ge f_0$, $|H|$ décroît : on lit donc $G_{\max}$ au bord inférieur. Avec $T_0=40\ \mathrm s$, cela donne $5{,}84^\circ/\sqrt{0{,}44^2+(1{,}2/Q)^2}$. Ni l'ordonnée de la courbe ni $Q$ ne sont disponibles pour chiffrer davantage l'angle.
+Sur la figure 6, le gain de la plateforme immergée décroît sur la bande $[0{,}03\,;\,1]\ \mathrm{Hz}$. Son maximum dans cette bande est atteint à $0{,}03\ \mathrm{Hz}$ et vaut environ $-19\ \mathrm{dB}$. Pour $a_0=1\ \mathrm{m\,s^{-2}}$, la référence statique $a_0/g$ vaut $5{,}84^\circ$. L'amplitude maximale cherchée vaut donc
+$$\boxed{|\theta|_{\max}\simeq5{,}84^\circ\,10^{-19/20}\simeq0{,}7^\circ}.$$
 
 ## Partie III — Traitement du signal
 
 ### Q31
 #### Solution
 
-Il faut un **passe-bas**. Le montage correspondant à la fonction annoncée est une échelle comportant deux résistances successives en série sur le trajet du signal, avec un condensateur vers la masse après chacune. À basse fréquence, les condensateurs sont ouverts et $U_s\simeq U$ ; à haute fréquence, le condensateur de sortie court-circuite celle-ci vers la masse. La lettre A, B ou C n'est pas identifiable sans les symboles de la figure 7.
+Le **filtre C** convient. Il comporte deux résistances en série sur le trajet du signal, avec un condensateur vers la masse après chacune. À basse fréquence, les condensateurs équivalent à des circuits ouverts et $U_s\simeq U$. À haute fréquence, le condensateur de sortie ramène celle-ci à la masse.
+
+Le condensateur en série de A bloque le signal à basse fréquence. Dans B, le condensateur en parallèle de la première résistance relie directement l'entrée à la sortie à haute fréquence.
 
 ### Q32
 #### Solution
@@ -308,8 +331,8 @@ Ce traitement élimine les composantes discrètes au-delà de $1\ \mathrm{Hz}$ ;
 ### Q35
 #### Solution
 
-Pour un signal réel, le spectre non redondant est à afficher sur
-$$\boxed{0\le f\le f_e/2=1{,}28\ \mathrm{Hz}}.$$
+Pour un signal réel, le spectre non redondant est à afficher de 0 à la fréquence de Nyquist $f_e/2$.
+$$\boxed{f\in[0\,;\,1{,}28]\ \mathrm{Hz}}.$$
 Le pas vaut $2{,}56/512=0{,}005\ \mathrm{Hz}$, soit les indices 0 à 256 inclus. On peut restreindre l'affichage utile à la houle, de $0{,}03$ à $1\ \mathrm{Hz}$.
 
 ## Partie IV — Mesure de l'inclinaison de la bouée
@@ -321,39 +344,41 @@ Le pas vaut $2{,}56/512=0{,}005\ \mathrm{Hz}$, soit les indices 0 à 256 inclus.
 
 La distribution des courants est invariante par rotation autour de $(\Omega,\vec u_3)$. Chaque plan méridien est un plan d'antisymétrie des courants : le champ magnétique y est tangent, sans composante azimutale. **Une coupe méridienne suffit donc à reconstruire le champ.**
 
-Sur l'axe, l'invariance de révolution impose un champ axial, orienté par la règle de la main droite, ici vers $+\vec u_3$. Le plan médian $x_3=0$ est un plan de symétrie des courants : le champ y est normal à ce plan, donc aussi axial. Tracer des flèches vers $+\vec u_3$ sur l'axe, notamment en $\Omega$ ; dans le plan médian, loin des bobines, le champ de retour est de sens opposé.
+Sur l'axe, l'invariance de révolution impose un champ axial, orienté par la règle de la main droite vers $+\vec u_3$. Le plan médian $x_3=0$ est un plan de symétrie des courants : le champ y est normal à ce plan, donc aussi axial.
+
+Sur D, tracer des flèches horizontales vers la droite en $\Omega$ et aux abscisses $x_3=\pm0{,}20\ \mathrm m$ sur l'axe. Dans le plan médian, le profil $x_3=0$ de E donne une flèche vers la droite à $x_1=\pm0{,}10\ \mathrm m$ et vers la gauche à $x_1=\pm0{,}30\ \mathrm m$, où le champ revient.
 
 ### Q37
 #### Solution
 
 L'équation est **$\operatorname{div}\vec B=0$**. Le flux est constant le long d'un tube de champ. Pour un tube mince entourant l'axe et limité par une même ligne de la carte mise en révolution, on doit avoir $B_{\rm axe}(z)\pi h(z)^2\simeq\mathrm{constante}$, où $h$ est le rayon du tube et $z=x_3$.
 
-**Vérification numérique de remplacement.** Voici le calcul utilisé pour les profils dont les traits ont disparu. Posons $R=R_1$, $K=N_1i_1$, $h_\sigma=z-\sigma R/2$ et $D_\sigma=R^2+r^2+h_\sigma^2-2Rr\cos t$. Pour les deux cercles du modèle, le champ magnétostatique vaut
-$$
-\begin{pmatrix}B_3\\B_r\end{pmatrix}
-=\frac{\mu_0 K R}{4\pi}\sum_{\sigma=\pm1}\int_0^{2\pi}
-\frac{1}{D_\sigma^{3/2}}
-\begin{pmatrix}R-r\cos t\\h_\sigma\cos t\end{pmatrix}\,\mathrm dt .
-$$
-Cette quadrature s'obtient en prenant le rotationnel de l'intégrale $\vec P=(\mu_0 K/4\pi)\sum\oint \mathrm d\vec\ell'/|\vec x-\vec x'|$. En effet, par l'équation de Poisson composante par composante, $-\Delta\vec P=\mu_0\vec J$ ; $\operatorname{div}\vec P=0$ car les circuits sont fermés. Son rotationnel vérifie donc les deux équations de Maxwell de la magnétostatique et décroît à l'infini.
+Sur D, suivre la ligne qui passe par $A$ et mesurer sa distance à l'axe dans les plans de cote $z=0$ et $z=0{,}20\ \mathrm m$. Sur E, relever la valeur du champ axial aux mêmes cotes.
 
-Sur l'axe, il reste
-$$B_{\rm axe}(z)=\frac{\mu_0 K R^2}{2}\sum_{\sigma=\pm1}(R^2+h_\sigma^2)^{-3/2}.$$
-Pour les paramètres du sujet, **$B_{\rm axe}(0)\simeq4{,}50\ \mathrm{\mu T}$** et **$B_{\rm axe}(0{,}20\ \mathrm m)\simeq2{,}78\ \mathrm{\mu T}$**. Le tube doit donc s'élargir dans le rapport de rayons $\sqrt{4{,}50/2{,}78}\simeq1{,}27$. La construction sur D consiste à relever ces deux rayons sur la même ligne proche de l'axe.
+| $z$ (m) | Rayon $h$ lu sur D (cm) | $B_{\rm axe}$ lu sur E (µT) | Flux approché (Wb) |
+|---:|---:|---:|---:|
+| $0$ | $3{,}9$ | $4{,}5$ | $2{,}2\times10^{-8}$ |
+| $0{,}20$ | $5{,}0$ | $2{,}8$ | $2{,}2\times10^{-8}$ |
+
+Le tube s'élargit là où le champ diminue. Les deux estimations du flux coïncident à la précision des lectures.
 
 ### Q38
 #### Solution
 
-Le théorème d'Ampère donne $\oint_{\mathcal C}\vec B\cdot\mathrm d\vec\ell=\mu_0 I_{\rm enlacé}$. Pour un contour entourant la section d'un bobinage, la circulation attendue en valeur absolue est $\mu_0 N_1i_1=1{,}26\times10^{-6}\ \mathrm{T\,m}$. Si le tronçon intense de $0{,}12\ \mathrm m$ en fournit l'essentiel, son champ moyen doit être de l'ordre de
-$$\boxed{\frac{\mu_0 N_1i_1}{0{,}12\ \mathrm m}\simeq10\ \mathrm{\mu T}}.$$
-C'est l'ordre de grandeur du haut de l'échelle de D : **compatibilité en ordre de grandeur** avec une bobine de 1 ampère-tour. Une vérification intégrale demanderait le tracé du contour et la contribution de son reste.
+Le théorème d'Ampère donne $\oint_{\mathcal C}\vec B\cdot\mathrm d\vec\ell=\mu_0 I_{\text{enlacé}}$. La ligne fermée $\mathcal C$ enlace la section supérieure de la seule bobine $\mathcal C'_1$, en $(x_3,x_1)=(-0{,}10\,;\,0{,}20)\ \mathrm m$. La circulation attendue en valeur absolue est $\mu_0 N_1i_1=1{,}26\times10^{-6}\ \mathrm{T\,m}$.
+
+En suivant la ligne et en utilisant l'échelle de gris de D, on estime le champ moyen à $8\ \mathrm{\mu T}$ sur l'arc foncé de $D$ à $E$, et à $3\ \mathrm{\mu T}$ sur l'arc de retour, de longueur comparable. Le champ est tangent partout dans le sens de parcours choisi. La circulation vaut donc environ
+$$\left|\oint_{\mathcal C}\vec B\cdot\mathrm d\vec\ell\right|\simeq(8+3)\times10^{-6}\ \mathrm T\times0{,}12\ \mathrm m\simeq1{,}3\times10^{-6}\ \mathrm{T\,m}.$$
+Cette estimation est compatible avec le courant enlacé de $1\ \mathrm A$.
 
 ### Q39
 #### Solution
 
-Sur E, prendre le profil $B_3$ à $x_3=0{,}20\ \mathrm m$, à l'abscisse $x_1=0{,}05\ \mathrm m$, et le profil $B_r$ à $r=0{,}05\ \mathrm m$, à l'abscisse $x_3=0{,}20\ \mathrm m$. La quadrature de Q37 donne, au lieu des lectures,
-$$\boxed{B_3(A)\simeq2{,}76\ \mathrm{\mu T}},\qquad B_r(A)\simeq+0{,}45\ \mathrm{\mu T}.$$
-La pente de la tangente dans le plan $(x_3,x_1)$ vaut $B_r/B_3\simeq0{,}16$ car $x_{1A}>0$. L'angle avec l'axe vaut **environ $9^\circ$**, cohérent avec une ligne légèrement inclinée vers les $x_1$ croissants.
+Sur le second graphique de E, sélectionner le profil axial à $x_3=0{,}20\ \mathrm m$. À $x_1=0{,}05\ \mathrm m$, on lit $B_3(A)\simeq2{,}8\ \mathrm{\mu T}$.
+
+Sur le premier graphique, sélectionner le profil radial à $r=0{,}05\ \mathrm m$. À $x_3=0{,}20\ \mathrm m$, on lit $B_r(A)\simeq+0{,}45\ \mathrm{\mu T}$.
+
+Sur D, la ligne passant par $A$ monte de 0,044 à 0,060 m lorsque $x_3$ passe de 0,15 à 0,25 m. La pente d'environ $0{,}16$ est cohérente avec le rapport $B_r/B_3$ puisque $x_{1A}>0$. L'angle avec l'axe vaut **environ $9^\circ$**.
 
 ### Q40
 #### Solution
@@ -366,20 +391,20 @@ $$\boxed{B_r(r,x_3)=-\frac r2\,\frac{\mathrm dB_{\rm axe}}{\mathrm dx_3}+O(r^3)}
 ### Q41
 #### Solution
 
-Tracer la tangente à $B_{\rm axe}$ en $x_3=0{,}20\ \mathrm m$. Sa pente, recalculée par la formule axiale de Q37, est d'environ $-17{,}2\ \mathrm{\mu T\,m^{-1}}$. Le premier ordre donne alors
+Tracer sur E la tangente à $B_{\rm axe}$ en $x_3=0{,}20\ \mathrm m$. Elle passe approximativement par $(0{,}15\ \mathrm m\,;\,3{,}6\ \mathrm{\mu T})$ et $(0{,}25\ \mathrm m\,;\,1{,}9\ \mathrm{\mu T})$. Sa pente est donc de l'ordre de $-17\ \mathrm{\mu T\,m^{-1}}$. Le premier ordre donne alors
 $$-\frac{0{,}05\ \mathrm m}{2}B'_{\rm axe}(0{,}20\ \mathrm m)\simeq+0{,}43\ \mathrm{\mu T}.$$
 **L'accord avec les quelque $0{,}45\ \mathrm{\mu T}$ de Q39 est bon**, à quelques pour cent près.
 
 ### Q42
 #### Solution
 
-Il faut diviser l'ordonnée à l'origine de $B_{\rm axe}$ par $N_1i_1=1\ \mathrm A$. La formule axiale au centre donne
-$$\boxed{\mu=\left(\frac45\right)^{3/2}\frac{\mu_0}{R_1}\simeq4{,}5\times10^{-6}\ \mathrm{T\,A^{-1}}}.$$
+Sur le premier graphique de E, on lit $B_{\rm axe}(0)\simeq4{,}5\ \mathrm{\mu T}$. On divise cette valeur par $N_1i_1=1\ \mathrm A$.
+$$\boxed{\mu\simeq4{,}5\times10^{-6}\ \mathrm{T\,A^{-1}}}.$$
 
 ### Q43
 #### Solution
 
-Sur le profil $x_3=R_1/4=0{,}050\ \mathrm m$, tracer les horizontales à $0{,}9 B_{\rm axe}(0)$ et $1{,}1 B_{\rm axe}(0)$. En partant de l'axe, c'est le niveau inférieur, environ $4{,}05\ \mathrm{\mu T}$, qui est atteint. La résolution numérique avec le champ de Q37 donne
+Sur le profil $x_3=R_1/4=0{,}050\ \mathrm m$ du second graphique de E, tracer les horizontales à $0{,}9 B_{\rm axe}(0)$ et $1{,}1 B_{\rm axe}(0)$. Le niveau inférieur, voisin de $4{,}05\ \mathrm{\mu T}$, est atteint en premier en partant de l'axe. L'abscisse positive de l'intersection donne
 $$\boxed{r_{\max}\simeq0{,}17\ \mathrm m}.$$
 Sur D, tracer le rectangle $-0{,}050\ \mathrm m\le x_3\le0{,}050\ \mathrm m$, $-0{,}17\ \mathrm m\le x_1\le0{,}17\ \mathrm m$. Sa révolution autour de l'axe $x_3$ donne le cylindre demandé.
 
@@ -390,7 +415,8 @@ Sur D, tracer le rectangle $-0{,}050\ \mathrm m\le x_3\le0{,}050\ \mathrm m$, $-
 
 Le flux totalisé dans les $N_2$ spires, dû au **seul** courant $i_1$, vaut $\Phi_{2\leftarrow1}=Mi_1$. La normale orientée de la sonde étant $\vec u_z$, le champ quasi uniforme donne
 $$\boxed{M=\mu N_1N_2\pi R_2^2\,(\vec u_3\cdot\vec u_z)}.$$
-L'inclinaison étant mesurée depuis l'horizontale, **$|M|=\mu N_1N_2\pi R_2^2|\sin\varphi|$**. Si $\vec u_3$ s'incline vers le bas pour $\varphi>0$, le produit scalaire vaut $-\sin\varphi$.
+Sur la figure 8, $\vec u_3$ bascule de l'horizontale vers le bas pour $\varphi>0$. Le produit scalaire vaut $-\sin\varphi$, donc
+$$\boxed{M=-\mu N_1N_2\pi R_2^2\sin\varphi}.$$
 
 ### Q45
 #### Solution
@@ -399,7 +425,7 @@ En convention récepteur aux deux bobines, avec $M$ algébrique cohérent avec l
 $$\boxed{u_1=\frac{\mathrm d}{\mathrm dt}(L_1i_1+Mi_2)}$$
 et
 $$\boxed{u_2=\frac{\mathrm d}{\mathrm dt}(Mi_1+L_2i_2)}.$$
-À inclinaison fixée, $M$ est constant et se place devant la dérivée des courants. Aucune des intensités n'a encore été négligée.
+À inclinaison fixée, $M$ est constant et se place devant la dérivée des courants. En régime sinusoïdal, si $Z_V$ est l'impédance d'entrée du voltmètre, la relation de charge est $\underline u_2=-Z_V\underline i_2$. Le courant dans le voltmètre, pris en convention récepteur, est opposé à $i_2$.
 
 ### Q46
 #### Solution

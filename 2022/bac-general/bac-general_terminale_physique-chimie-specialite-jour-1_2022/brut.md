@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30. L’exercice I sur le colorant E127 est obligatoire et vaut 10 points. Le candidat traite aussi deux exercices au choix parmi A, B et C, à 5 points chacun. Les trois options sont corrigées ci-dessous. Les lectures graphiques s’appuient sur les figures du sujet PDF.
@@ -16,7 +18,7 @@ L’épreuve dure 3 h 30. L’exercice I sur le colorant E127 est obligatoire et
 
 #### Solution
 
-- Groupe A — **groupe hydroxyle, de type alcool**. Comme le $-\mathrm{OH}$ est directement lié à un cycle aromatique, il s’agit précisément d’un phénol.
+- Groupe A — **phénol**. Le groupe hydroxyle $-\mathrm{OH}$ est directement lié à un carbone du cycle aromatique.
 - Groupe B — **cétone**. Le carbone du groupe carbonyle est lié à deux atomes de carbone.
 - Groupe C — **acide carboxylique**, caractérisé par le groupe $-\mathrm{COOH}$.
 
@@ -138,11 +140,11 @@ Sur la figure 2, les points de l’expérience A suivent une courbe décroissant
 
 #### Solution
 
-La figure 2 donne une concentration initiale $c_0\simeq 8{,}5\ \mathrm{\mu mol\,L^{-1}}$. Comme la forme colorée est consommée, le temps de demi-réaction correspond à
+La figure 2 donne une concentration initiale $c_0\simeq 8{,}5\ \mu\mathrm{mol\,L^{-1}}$. Comme la forme colorée est consommée, le temps de demi-réaction correspond à
 
 $$c(t_{1/2})=\frac{c_0}{2}$$
 
-On trace l’horizontale de niveau $4{,}25\ \mathrm{\mu mol\,L^{-1}}$ jusqu’à la courbe A et on projette l’intersection sur l’axe des temps.
+On trace l’horizontale de niveau $4{,}25\ \mu\mathrm{mol\,L^{-1}}$ jusqu’à la courbe A et on projette l’intersection sur l’axe des temps.
 
 $$\boxed{t_{1/2,\mathrm{A}}\simeq 150\ \mathrm{s}}$$
 
@@ -471,7 +473,7 @@ $$\tau_{\mathrm{graph}}=t_*-t_2$$
 
 $$\boxed{\tau_{\mathrm{graph}}\simeq 0{,}015\ \mathrm{s}}$$
 
-La valeur théorique $\tau_{\text{décharge}}=RC$ donne $0{,}015\ \mathrm{s}$ pour $R=10\ \mathrm{k\Omega}$ et $C=1{,}5\ \mathrm{\mu F}$. Les valeurs sont en accord à la précision de la lecture graphique.
+La valeur théorique $\tau_{\text{décharge}}=RC$ donne $0{,}015\ \mathrm{s}$ pour $R=10\ \mathrm{k}\Omega$ et $C=1{,}5\ \mu\mathrm{F}$. Les valeurs sont en accord à la précision de la lecture graphique.
 
 ### Q8
 
@@ -481,7 +483,7 @@ Après cinq constantes de temps de décharge, il reste une fraction $\mathrm{e}^
 
 $$t_{\text{décharge}}\simeq 5RC$$
 
-Pour $C=170\ \mathrm{\mu F}$, les résistances extrêmes $50\ \mathrm{\Omega}$ et $150\ \mathrm{\Omega}$ donnent des durées d’environ **$0{,}043\ \mathrm{s}$ à $0{,}13\ \mathrm{s}$**. Elles sont inférieures à la borne de $4\ \mathrm{s}$ annoncée dans la notice.
+Pour $C=170\ \mu\mathrm{F}$, les résistances extrêmes $50\ \Omega$ et $150\ \Omega$ donnent des durées d’environ **$0{,}043\ \mathrm{s}$ à $0{,}13\ \mathrm{s}$**. Elles sont inférieures à la borne de $4\ \mathrm{s}$ annoncée dans la notice.
 
 ## Bilan
 

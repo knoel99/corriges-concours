@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite d’arts du cirque dure 3 h 30. Le candidat choisit et indique sur sa copie le sujet 1, « Les clowns », ou le sujet 2, « Le Cirque Plume ». Dans chaque sujet, la première partie (Q1, 10 points) demande une analyse argumentée et la deuxième (Q2, 10 points) une proposition scénique courte. Les deux sujets sont corrigés ci-dessous.
@@ -16,7 +18,7 @@ L’épreuve écrite d’arts du cirque dure 3 h 30. Le candidat choisit et indi
 
 **Problématique** — Pourquoi le jeu du clown dépend-il de l’attention, des attentes et des réactions du public ?
 
-Dans *Le sourire au pied de l’échelle*, Auguste découvre qu’une interruption apparemment fortuite peut devenir le moment que le public attend le plus. Henry Miller montre ainsi qu’un événement sur la piste acquiert une valeur nouvelle par la réaction qu’il suscite. Philippe Goudard lie de même, dans *Le cirque entre l’élan et la chute* (2010), la puissance transgressive du burlesque à sa réception. Les spectateurs aident à faire naître le gag, entrent parfois dans le jeu lui-même et peuvent aussi en faire vaciller les règles.
+Dans *Le sourire au pied de l’échelle*, Auguste reprend ses esprits après une transe apparemment fortuite et s’aperçoit que le public l’applaudit. Henry Miller montre ainsi qu’un événement sur la piste acquiert une valeur nouvelle par la réaction qu’il suscite. Philippe Goudard lie de même, dans *Le cirque entre l’élan et la chute* (2010), la puissance transgressive du burlesque à sa réception. Les spectateurs aident à faire naître le gag, entrent parfois dans le jeu lui-même et peuvent aussi en faire vaciller les règles.
 
 Pour rire d’un écart, il faut reconnaître la règle dont le clown s’écarte. Les spectateurs connaissent le geste convenable, le salut attendu ou l’efficacité qu’un artiste paraît promettre. Le clown peut alors prendre un geste ordinaire avec un sérieux excessif et produire un décalage que chacun comprend. La photographie des Martini au Cirque Rancy, à Rouen en 1972 (document 4), montre un clown au visage blanc qui lève les bras devant ses partenaires, dont plusieurs portent des instruments. Les gradins bordent la piste. Dans cette disposition, la posture ample se donne à voir comme une adresse à l’assemblée. Un salut prolongé au-delà de ce qu’elle attendrait pourrait à lui seul devenir comique. La réaction du public donne ensuite au clown une mesure du rythme. Il peut suspendre le geste le temps d’un rire, reprendre ou déplacer l’attente par une variation.
 
@@ -24,7 +26,7 @@ L’adresse peut devenir la matière même de la scène. Dans la photographie de
 
 Le contexte règle la manière d’entrer en relation. En Tanzanie, en décembre 2015, Doriane Moretus, photographiée par Christophe Raynaud de Lage (document 6), se tient au milieu d’un groupe d’enfants, la main ouverte vers eux. L’intervention de Clowns Sans Frontières s’adresse à des réfugiés du Burundi. Le costume, le regard et la main tendue permettent une adresse visuelle immédiate. Parmi ces enfants, l’attention à un regard ou à un recul éventuel importe autant que l’initiative du geste. Le partenariat commence à cette échelle, quand l’artiste prend en compte la manière dont les personnes accueillent son approche.
 
-Le récit de Miller (document 2) montre enfin la fragilité de cet échange. Les applaudissements conduisent Auguste à reprendre délibérément son arrêt sur la chaise, au pied de l’échelle. La répétition fixe une convention entre lui et la salle. Auguste espère communiquer une joie durable, tandis que les rires répétés lui deviennent douloureux. Une nuit, le public attend trente minutes que le jeu reprenne. L’attente se change en malaise puis en méfiance, et les sifflets et les projectiles prennent le relais des applaudissements. Le même arrêt a donc pu être reçu comme un gag, puis comme la rupture d’un jeu dont la salle attendait la reprise. **L’interaction est essentielle parce que le public donne un sens et une durée à l’écart burlesque. Le clown joue avec cette réponse et s’expose à ce qu’elle transforme son intention.**
+Le récit de Miller (document 2) montre enfin la fragilité de cet échange. Les applaudissements conduisent Auguste à reprendre délibérément son arrêt sur la chaise, au pied de l’échelle. La répétition fixe une convention entre lui et la salle. Auguste espère communiquer une joie durable, tandis que les rires répétés lui deviennent douloureux. Une nuit, le public attend trente minutes que le jeu reprenne. L’attente se change en malaise puis en méfiance. Les rires font place aux moqueries et aux sifflets, puis les spectateurs lancent des projectiles. Le même arrêt a donc pu être reçu comme un gag, puis comme la rupture d’un jeu dont la salle attendait la reprise. **L’interaction est essentielle parce que le public donne un sens et une durée à l’écart burlesque. Le clown joue avec cette réponse et s’expose à ce qu’elle transforme son intention.**
 
 ### Q2
 

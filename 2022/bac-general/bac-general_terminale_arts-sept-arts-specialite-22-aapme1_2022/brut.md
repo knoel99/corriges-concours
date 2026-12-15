@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande d’analyser au moins deux des quatre œuvres de l’annexe 1 et d’élargir la réflexion à des œuvres de son choix sur l’axe « l’image et son espace de présentation ». La deuxième partie, notée sur 8 points, propose un commentaire critique de l’annexe 2 ou une note d’intention pour un projet d’exposition. Le candidat indique sur sa copie le seul sujet retenu. Les deux options sont traitées ici.
+L’épreuve d’arts plastiques dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande d’analyser au moins deux des quatre œuvres de l’annexe 1 et d’élargir la réflexion à des œuvres de son choix sur l’axe « l’image et son espace de présentation ». La deuxième partie, notée sur 8 points, propose un commentaire critique de l’annexe 2 ou une note d’intention pour un projet d’exposition. Le candidat indique sur sa copie le seul sujet retenu et rédige une à deux pages. Pour le sujet B, il doit joindre à sa note quelques schémas et croquis. Les deux options sont traitées ici.
 
 * * *
 
@@ -48,7 +50,7 @@ En juin 2019, Daphné Bétard présente sur le site de *Beaux Arts* une triennal
 
 * * *
 
-Bétard rapporte que plus de 50 millions de tonnes de marchandises transitent chaque année par Dunkerque. En ouvrant sur ce chiffre, elle situe les œuvres par rapport à des flux dont le volume dépasse les échelles familières. Les 180 artistes mentionnés constituent un deuxième indice d’ampleur. Le ton est donné par « hors norme » et « à l’assaut », qui transforment la dispersion des interventions dans les espaces publics en une entreprise de conquête. Le spectaculaire tient ainsi aux dimensions annoncées des installations, à leur nombre et à leur déploiement dans la cité. La formule des « noces de l’art et de l’industrie » présente le cadre productif du port comme un élément de l’événement. La photographie qui sert de fond à l’article fait pressentir cet usage de l’architecture en plaçant la couleur à l’échelle du bâtiment.
+Bétard rapporte que plus de 50 millions de tonnes de marchandises transitent chaque année par Dunkerque. En ouvrant sur ce chiffre, elle situe les œuvres par rapport à des flux dont le volume dépasse les échelles familières. Les 180 artistes mentionnés constituent un deuxième indice d’ampleur. Le ton est donné par « hors norme » et « à l’assaut », qui transforment la dispersion des interventions dans les espaces publics en une entreprise de conquête. Le spectaculaire tient ainsi à la démesure suggérée par le titre, au nombre d’artistes mobilisés et au déploiement des installations dans la cité. La formule des « noces de l’art et de l’industrie » présente le cadre productif du port comme un élément de l’événement. La photographie qui sert de fond à l’article fait pressentir cet usage de l’architecture en plaçant la couleur à l’échelle du bâtiment.
 
 * * *
 
@@ -76,9 +78,41 @@ Je propose de présenter *Monument* de Christian Boltanski (1987) dans une salle
 
 La salle, d’environ six mètres sur huit, est précédée d’un sas modérément éclairé. Ce passage laisse à l’œil le temps de s’adapter à un niveau lumineux plus faible. Au débouché du sas, le visiteur dispose face à l’œuvre d’un recul d’environ cinq mètres pour saisir l’organisation des trois ensembles et la répartition des lampes. Il peut ensuite s’avancer jusqu’à un repère discret au sol et examiner les visages et les câbles. L’espace de recul reste dégagé et permet l’observation assise. Une circulation latérale libre, éclairée au sol, donne accès à la sortie. Le cartel, placé dans l’espace de transition, bénéficie d’une lumière indépendante qui facilite la lecture.
 
+**Schéma de principe du parcours, en vue de dessus.**
+
+```text
+                 Mur d’accrochage
+                     Monument
+
+                ── Repère au sol ──
+                  Vue rapprochée ───────┐
+                         ↑              ↓
+                         ↑       Passage latéral
+                         ↑        éclairé au sol
+Entrée → sas → vue d’ensemble à 5 m     ↓
+         cartel                      Sortie
+```
+
 * * *
 
 Le montage reprend la disposition prescrite pour tous les éléments de l’installation, y compris la position des lampes, le réglage prévu du variateur et le passage visible des câbles. L’œuvre est montée sur un mur mat de teinte neutre selon les prescriptions du prêteur. Je prévois une salle dont les baies peuvent être occultées. L’éclairage scénographique est faible, indirect et orienté vers la circulation. Il permet de se déplacer et laisse percevoir les halos des lampes de l’œuvre sur le mur. L’alimentation de salle est tenue à l’écart du parcours, tandis que les câbles de l’œuvre restent visibles selon le montage prévu.
+
+**Croquis de face.** Les halos des lampes soulignent les gradins et entourent les trois visages.
+
+```text
+                        (*)
+                    (*) [V] (*)
+                        [ ]
+             (*)     [ ][ ][ ]     (*)
+        (*) [V] (*)  [ ][ ][ ]  (*) [V] (*)
+         (*)[ ][ ]   [ ][ ][ ]   [ ][ ](*)
+      (*)[ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ](*)
+   (*)[ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ](*)
+(*)[ ][ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ][ ](*)
+[ ][ ][ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ][ ][ ]
+
+[ ] Tirage    [V] Portrait    (*) Lampe et halo
+```
 
 Avant l’ouverture, l’équipe de conservation mesure l’éclairement au niveau des tirages en tenant compte à la fois des lampes intégrées et de la lumière ambiante. Elle vérifie aussi l’échauffement au voisinage des lampes et fixe la durée de présentation selon la sensibilité des photographies. Les réglages de la salle, les horaires et le montage sont établis avec le prêteur à partir de ces vérifications. Le cartel invite le visiteur à observer l’effet de chaque source lumineuse sur la composition. Il indique aussi que les lampes et le variateur appartiennent à l’œuvre.
 

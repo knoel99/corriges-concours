@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Les six paires de textes correspondent à **six options**, non à six travaux successifs. Dans sa langue d’inscription, le candidat doit changer deux fois de posture : d’abord rendre compte du raisonnement d’un journaliste sans lui prêter ses propres convictions ; ensuite défendre une réponse personnelle ; enfin restituer la voix d’un autre en traduisant un passage français indépendant de l’article.
+Les six paires de textes correspondent à **six options**, non à six travaux successifs. Dans sa langue d’inscription, le candidat doit changer deux fois de posture : d’abord restituer dans ses propres mots les éléments de l’article qui répondent à la première question, puis développer une réflexion personnelle argumentée et enfin traduire un passage français indépendant de l’article.
 
 **Répartition possible des 90 minutes** : 10 minutes pour lire les deux textes de sa langue et repérer les difficultés du thème ; 12 minutes pour rédiger Q1 ; 26 minutes pour construire et rédiger Q2 ; 34 minutes pour traduire ; 8 minutes pour relire et vérifier les décomptes. Le thème vaut autant que Q2 : mieux vaut ne pas le découvrir dans le dernier quart d’heure.
 
@@ -21,11 +23,11 @@ Dans *Die Zeit*, Florian Nuxoll écrit à la fois comme observateur de l’écol
 > Identifier les deux bénéficiaires que l’auteur présente successivement. Quels paragraphes répondent directement à la question, et lequel traite déjà d’un autre problème ?
 
 > [!INDICATION]
-> Pour le premier bénéficiaire, distinguer constater une erreur et comprendre son origine. Pour le second, comparer le travail qui précède le cours avec celui qui reste à faire une fois le résultat obtenu.
+> Pour le premier bénéficiaire, distinguer constater une erreur et comprendre son origine. Pour le second, repérer les tâches chronophages et expliquer quand le gain de temps est particulièrement précieux.
 
 #### Solution
 
-Florian Nuxoll sieht in der KI zunächst die Möglichkeit, im Klassenunterricht so gezielt auf einzelne Schüler einzugehen, wie das bisher nur im Privatunterricht gelang. Ein digitales Tutorsystem passt die Aufgaben an den Lernstand an und erkennt an den Antworten, welche Vorstellung hinter einem Fehler steckt. So hilft es, Missverständnisse auszuräumen. Zugleich gewinnen Lehrkräfte Zeit: Sie können sich in Sekunden Übungstexte für den Englischunterricht oder Spielpläne für ein Fußballturnier erstellen lassen. Die Ergebnisse müssen sie allerdings selbst auf ihre Eignung prüfen.
+Florian Nuxoll sieht in der KI zunächst die Möglichkeit, im Klassenunterricht so gezielt auf einzelne Schüler einzugehen, wie das bisher nur im Privatunterricht gelang. Ein digitales Tutorsystem passt die Aufgaben an den Lernstand an und erkennt an den Antworten, welche Vorstellung hinter einem Fehler steckt. So hilft es, Missverständnisse auszuräumen. Zugleich gewinnen Lehrkräfte Zeit: Sie können sich in Sekunden Übungstexte für den Englischunterricht oder Spielpläne für ein Fußballturnier erstellen lassen. Besonders bei Lehrermangel ist die Entlastung durch solche Hilfen wertvoll.
 
 *(80 Wörter)*
 
@@ -41,13 +43,17 @@ Florian Nuxoll sieht in der KI zunächst die Möglichkeit, im Klassenunterricht 
 
 #### Solution
 
-KI sollte in der Schule dort eingesetzt werden, wo sie Denkprozesse anstößt, nicht dort, wo sie den Lernenden das Denken abnimmt. Wer etwa bei einer Bruchrechnung nicht weiterkommt, sollte vom digitalen Tutor zunächst eine Rückfrage bekommen: Kann das Ergebnis größer als eins sein? Die Antwort hilft der Lehrerin zu erkennen, ob das Kind die Größenordnung versteht oder nur eine Rechenregel anwendet.
+Sprachmodelle können heute sogar Hausaufgaben lösen. Wie lässt sich KI einsetzen, damit Lernende selbst weiterdenken?
 
-Auch falsche Auskünfte eines Sprachmodells können lehrreich sein. Im Geschichtsunterricht könnte eine Klasse einen generierten Bericht über den Mauerfall mit zeitgenössischen Zeitungsartikeln vergleichen. Die Schüler müssten dann erklären, welche Behauptungen tatsächlich belegt sind und weshalb eine glaubwürdig klingende Aussage noch kein Beweis ist.
+Wer etwa bei einer Bruchrechnung nicht weiterkommt, sollte vom digitalen Tutor zunächst eine Rückfrage bekommen: Kann das Ergebnis größer als eins sein? Die Antwort hilft der Lehrerin zu erkennen, ob das Kind die Größenordnung versteht oder nur eine Rechenregel anwendet.
+
+Auch falsche Auskünfte eines Sprachmodells können lehrreich sein. Im Geschichtsunterricht oder in einem Museumsworkshop könnten Jugendliche einen generierten Bericht über den Mauerfall mit zeitgenössischen Zeitungsartikeln vergleichen. Sie müssten dann erklären, welche Behauptungen tatsächlich belegt sind und weshalb eine glaubwürdig klingende Aussage noch kein Beweis ist.
 
 Keinesfalls sollte jedoch ein Programm allein entscheiden, welche Note jemand bekommt. Es sieht den fertigen Text, aber nicht, wie viel Mühe es einen Schüler gekostet hat, einen eigenen Gedanken zu formulieren. Dafür braucht es das Gespräch. Damit solche Übungen nicht den Kindern mit einem kostenpflichtigen Zugang vorbehalten bleiben, sollten Schulen geeignete Werkzeuge selbst bereitstellen. Ebenso wichtig ist es, Lehrkräfte fortzubilden: Nur wer die Grenzen eines Systems kennt, kann begründet entscheiden, wann der Bildschirm ausgeschaltet bleiben sollte.
 
-*(180 Wörter)*
+KI sollte dort eingesetzt werden, wo sie Denkprozesse anstößt, nicht dort, wo sie den Lernenden das Denken abnimmt.
+
+*(194 Wörter)*
 
 > [!METHODE]
 > *Sollte* formule la recommandation ; *könnte* introduit un usage possible. Le passage de l’un à l’autre fait progresser la réponse : on pose un critère, puis on montre ce que ferait effectivement une classe qui l’applique.
@@ -64,13 +70,13 @@ Le récit rapporté par Alexis Michalik s’ouvre sur des actions déjà accompl
 
 #### Solution
 
-Nachdem die drei jungen Leute gegangen waren, hatte sie die Wohnung nach ihrem Atlas durchsucht. Das eigentliche Reiseziel war nicht Erzurum, sondern ein anderer Ort, ein Ort, den sie rot eingekreist hatte: der Vansee.
+Nachdem die drei jungen Leute gegangen waren, hatte sie die Wohnung nach ihrem Atlas durchsucht. Das Endziel der Reise war nicht Erzurum, sondern ein anderer Ort, ein Ort, den sie rot eingekreist hatte: der Vansee.
 
 „Der was?“, fragte Antoine.
 
 „Der Vansee. Als ich den Namen sah, fiel mir alles wieder ein. Sie hatte ihre Kindheit in einem kleinen Dorf mit Blick auf den Vansee verbracht.“
 
-„In welchem Dorf denn?“
+„Welches kleine Dorf?“
 
 „Das weiß ich nicht. Aber Charles hatte mir mehrmals davon erzählt. Sie wollte den See wiedersehen.“
 
@@ -98,29 +104,33 @@ L’article adapté du *Financial Express* part des ventes de Beyond Meat pour e
 
 #### Solution
 
-As food bills rise, shoppers who expected to save money by eating less meat see little point in buying imitation burgers that cost as much as the real thing, or more. Some buy cheaper processed meat instead; others turn to beans and lentils. Reports on heavily processed foods have made consumers question what goes into meat substitutes, while lockdowns encouraged people to cook with simple ingredients. Beyond Meat’s chief executive says pressure groups have deliberately fuelled doubts about the products.
+As household budgets tighten, shoppers who expected to save money by eating less meat see little point in buying imitation burgers that cost as much as the real thing, or more. Some buy cheaper processed meat instead; others turn to beans and lentils. Reports on ultra-processed foods have made shoppers wary of highly processed meat substitutes, while lockdowns encouraged people to cook from scratch. Beyond Meat’s chief executive says pressure groups have deliberately fuelled doubts about the products.
 
-*(80 words)*
+*(78 words)*
 
 > [!PIEGE]
 > Une baisse des ventes d’imitations industrielles n’est pas un abandon de l’alimentation végétale : les lentilles font partie des produits de remplacement. De même, l’article rapporte des **inquiétudes** sur la transformation des aliments, non la démonstration que tous ces produits sont nocifs.
 
 ### Q2
 > [!INDICATION]
-> Dans *to what extent*, chercher la limite du soutien que l’on propose. Qui peut changer les choix disponibles avant même que l’individu fasse ses courses ?
+> Partir d’une initiative qui existe déjà. Dans *to what extent*, chercher ensuite jusqu’où il serait souhaitable de la développer.
 
 > [!INDICATION]
 > Suivre une mesure jusque dans l’assiette et jusqu’à la ferme. Qui en tire un bénéfice, qui en paie le coût, et à partir de quel point l’incitation devient-elle injuste ?
 
 #### Solution
 
-Ethical eating deserves public support, but the test of a good policy is whether it gives people choices they can afford. A university that sells a tasty lentil stew for less than a burger does more for sustainable diets than a billboard urging students to save the planet. If kitchens also let diners choose smaller portions and come back for more, they can cut waste without sending anyone away hungry.
+Some canteens already offer meat-free meals. How far should public institutions go to encourage responsible eating while keeping meals affordable?
+
+A university that sells a tasty lentil stew for less than a burger does more for sustainable diets than a billboard urging students to save the planet. If kitchens also let diners choose smaller portions and come back for more, they can cut waste without sending anyone away hungry.
 
 Ethics concerns the people who produce food as well as the animals we raise. A school buying eggs could ask suppliers to document how their hens are kept and pay enough to cover the cost of giving the birds more space. Farmers cannot be expected to finance a change in public priorities out of their own pockets.
 
-I would stop short of penalising a parent for buying the cheapest dinner after a late shift. Advice that assumes everyone has time to soak beans overnight misses the point. Affordable tinned beans, clear labels and decent meals in public canteens would make a lasting change more likely than a tax that leaves poorer households with fewer options.
+I would stop short of penalising a parent for buying the cheapest dinner after a late shift. Advice that assumes everyone has time to soak beans overnight misses the point.
 
-*(185 words)*
+Affordable tinned beans, clear labels and decent meals in public canteens would make a lasting change more likely than a tax that leaves poorer households with fewer options.
+
+*(184 words)*
 
 > [!METHODE]
 > Les deux adjectifs de la question ne sont pas synonymes. La taille des portions permet de parler des ressources gaspillées ; les conditions d’élevage et le prix payé au producteur permettent d’examiner l’aspect éthique. *I would stop short of* suivi d’un verbe en *-ing* situe précisément la limite défendue.
@@ -130,18 +140,18 @@ I would stop short of penalising a parent for buying the cheapest dinner after a
 Dans le passage de Sabyl Ghoussoub, le narrateur raconte la scène de rue comme si elle se déroulait sous ses yeux. Le dernier paragraphe bascule dans un passé qui, lui, **n’a pas eu lieu**.
 
 > [!INDICATION]
-> Repérer ce que le narrateur fait, ce qu’il manque de dire et ce que la mère dit réellement. Conserver ensuite le même départ de phrase aux deux occurrences de « Je vois ».
+> Repérer ce que le narrateur fait, ce qu’il manque de dire et ce que la mère dit réellement. Conserver le même départ de phrase aux deux occurrences de « Je vois », puis situer la destruction de l’appartement par rapport au projet d’achat.
 
 > [!INDICATION]
 > Pour la dernière phrase, établir d’abord les faits : l’appartement a-t-il été acheté ? La conséquence envisagée s’est-elle produite ? Construire séparément la condition et sa conséquence passive.
 
 #### Solution
 
-Alma, her mother, her younger sister and I are crossing a ruined street in Beirut. A soldier stops me. He wants to see my ID and asks what I’m doing here. I’ve barely got my card out when he starts shoving me around. I don’t know what to say to him. I nearly said, “I’m here with my girlfriend Alma. She’s come to see what’s left of her father’s surgery.” Then her mother speaks up and yells at the policeman, “It’s his country. He can walk wherever he likes!”
+Alma, her mother, her younger sister and I are crossing a ruined street in Beirut. A soldier stops me. He wants to see my ID and asks what I’m doing here. I’ve barely got my card out when he starts shoving me around. I don’t know what to say to him. I nearly said, “I’m accompanying my girlfriend Alma, who’s come to see what’s left of her father’s surgery.” Then her mother speaks up and yells at the policeman, “It’s his country. He can walk wherever he likes!”
 
 I see the first studio flat I lived in when I moved to Beirut. (…)
 
-I see the wrecked flat I wanted to buy for my parents. Sometimes it’s a good thing when plans fall through, when you don’t make too much money. If I’d been able to afford it, my father and mother would probably have been torn to pieces in the blast.
+I see the now-wrecked flat I wanted to buy for my parents. Sometimes it’s a good thing when plans fall through, when you don’t make too much money. If I’d been able to afford it, my father and mother would probably have been torn to pieces in the blast.
 
 > [!METHODE]
 > Dans *If I’d been able to afford it*, *I’d* signifie *I had*. La conséquence prend *would have* ; le passif ajoute *been* avant le participe : *would probably have been torn*. Le degré d’incertitude de « probablement » reste ainsi distinct de l’hypothèse elle-même.
@@ -151,7 +161,7 @@ I see the wrecked flat I wanted to buy for my parents. Sometimes it’s a good t
 
 ## Arabe — Expression écrite
 
-L’article adapté d’*Al-Ghad* examine les conditions dans lesquelles les jeunes rencontrent, ou ne rencontrent plus, l’arabe standard. La seconde question change de perspective : il ne s’agit plus de restituer ce diagnostic, mais d’examiner les conséquences d’un usage institutionnel de l’arabe dialectal. Les deux réponses sont à rédiger en arabe standard.
+L’article adapté d’*Al-Ghad* examine les conditions dans lesquelles les jeunes rencontrent, ou ne rencontrent plus, l’arabe standard. La seconde question change de perspective : il ne s’agit plus de restituer ce diagnostic, mais d’examiner les conséquences d’un usage institutionnel de l’arabe dialectal. Le candidat rédige les deux réponses en arabe standard et les formule avec ses propres mots. La conjonction و ne compte pas comme mot autonome.
 
 ### Q1
 > [!INDICATION]
@@ -162,9 +172,9 @@ L’article adapté d’*Al-Ghad* examine les conditions dans lesquelles les jeu
 
 #### Solution
 
-يربط الكاتب الأزمة بنظرة بعض الشباب إلى الإنجليزية بوصفها لغة القوة والحداثة، فيقحمونها في كلامهم ولا يعتزون بلغتهم. ويعزز هذا الميل نقص الأبحاث المنشورة بالعربية وقلة ما يترجم إليها من علوم. أما المدرسة فلا تحبب الفصحى إلى التلاميذ، لأن المناهج مملة ولأن المعلمين أنفسهم لم يتلقوا الإعداد الكافي، ولا تعوض الجامعة هذا النقص. وتقل فرص الاحتكاك بالفصحى مع غلبة العامية في الإعلام وانتشار الأخطاء الإملائية والكتابة بالعربيزي على شبكات التواصل، حتى إن بعض الأخطاء يتسلل إلى المراسلات الرسمية.
+يربط الكاتب الأزمة بنظرة شائعة بين الشباب إلى الإنجليزية بوصفها لغة القوة والحداثة، فيقحمونها في كلامهم، مدفوعين بضعف الاعتزاز بهويتهم العربية. ويعزز هذا الميل ضعف الإنتاج العلمي والمعرفي بالعربية وقلة الترجمات العلمية إليها. أما المدرسة فلا تحبب الفصحى إلى التلاميذ، لأن المناهج مملة ولأن المعلمين أنفسهم لم يتلقوا الإعداد الكافي، ولا تعوض الجامعة هذا النقص. وتقل فرص الاحتكاك بالفصحى مع غلبة العامية في الإعلام، وشيوع الكتابة بالعامية وبالعربيزي وكثرة الأخطاء الإملائية على شبكات التواصل، حتى إن بعض الأخطاء يتسلل إلى الكتابة الرسمية.
 
-*(78 كلمة)*
+*(82 كلمة)*
 
 > [!METHODE]
 > Dans une réponse courte, un exemple n’a pas besoin d’une phrase entière. Ici, la mention de l’*arabizi* s’insère dans une explication : une exposition plus rare à l’écrit standard peut avoir des effets jusque dans les écrits formels.
@@ -178,13 +188,17 @@ L’article adapté d’*Al-Ghad* examine les conditions dans lesquelles les jeu
 
 #### Solution
 
-لا أرى أن علينا الاختيار بين لغة البيت ولغة الكتاب كأن إحداهما تلغي الأخرى. فالطفل الذي يسمع في أول يوم من الدراسة كلمات لا يستعملها أهله قد يفهم مسألة في الحساب إذا شرحها المعلم بلهجته، ثم يسهل عليه أن يقرأ نصها بالفصحى. أما إذا بقي الشرح والكتاب معا بالعامية فقد يجد صعوبة حين ينتقل إلى مدرسة في بلد عربي آخر أو حين يحتاج إلى مرجع علمي.
+تشيع العامية في الحياة اليومية بينما تعتمد مؤسسات عربية كثيرة الفصحى. فما أثر اعتماد العامية في التعليم والإدارة والثقافة؟
+
+الطفل الذي يسمع في أول يوم من الدراسة كلمات لا يستعملها أهله قد يفهم مسألة في الحساب إذا شرحها المعلم بلهجته، ثم يسهل عليه أن يقرأ نصها بالفصحى. أما إذا بقي الشرح والكتاب معا بالعامية فقد يجد صعوبة حين ينتقل إلى مدرسة في بلد عربي آخر أو حين يحتاج إلى مرجع علمي.
 
 وفي الإدارة ينبغي التمييز بين الحديث مع المواطن وصياغة القرار الذي يلزمه. فمن حق سيدة مسنة أن تسأل الموظف بلهجتها عن وثيقة وأن يجيبها بكلمات تفهمها. لكن تدوين شروط الحصول على تلك الوثيقة بلهجة محلية وحدها قد يحرم مواطنا من منطقة أخرى من فهم حقه. والحل هنا ليس في لغة قانونية غامضة، بل في فصحى واضحة تصاحبها شروح شفوية عند الحاجة.
 
-أما في المسرح والأغنية فاللهجة ليست مجرد وسيلة للتبسيط، إذ تحمل نبرة المكان وروح الدعابة فيه، وقد يفقد الحوار صدقه إذا فرضنا على شخصياته لسانا واحدا. لذلك أؤيد توسيع مساحة العامية حيث تقرب الناس من المعرفة أو تخدم العمل الفني، لا جعلها بديلا إلزاميا عن الفصحى. بهذا نكسب وسيلة للتعبير من غير أن نخسر لغة مشتركة.
+أما في المسرح والأغنية فاللهجة ليست مجرد وسيلة للتبسيط، إذ تحمل نبرة المكان وروح الدعابة فيه، وقد يفقد الحوار صدقه إذا فرضنا على شخصياته لسانا واحدا.
 
-*(183 كلمة)*
+لذلك أؤيد توسيع مساحة العامية حيث تقرب الناس من المعرفة أو تخدم العمل الفني، لا جعلها بديلا إلزاميا عن الفصحى. بهذا نكسب وسيلة للتعبير من غير أن نخسر لغة مشتركة.
+
+*(188 كلمة)*
 
 > [!METHODE]
 > Distinguer **introduire un usage** et **en faire l’unique usage**. La construction *أما … فـ* permet de changer de domaine sans perdre le fil. La particule *قد* devant l’inaccompli présente une conséquence possible : on n’affirme pas que tout enfant scolarisé en dialecte rencontrera nécessairement la même difficulté.
@@ -201,7 +215,7 @@ Le narrateur de Sabyl Ghoussoub reconstitue la vie d’Elias à partir de cartes
 
 #### Solution
 
-حين وصل إلياس إلى باريس، سجل اسمه في ستة تخصصات دفعة واحدة: الحقوق والتاريخ واللغات الشرقية والعلوم السياسية والهندسة والآداب الحديثة. لا أدري كيف تمكن من ذلك، لكنني عثرت بين أوراق أمي على بطاقاته الجامعية كلها. واكتشفت بينها بطاقة أخرى، هي بطاقة عضويته في الحزب الشيوعي الفرنسي. كان يقضي معظم وقته في مقر الحزب، حيث كان يعد للثورة، ثورته هو، الثورة الوحيدة التي كانت تعنيه. وكان المناضلون الفرنسيون، نساء ورجالا، يعشقونه. كان وسيما ذا حضور آسر، يتحدث الفرنسية بلكنة لبنانية. والأهم من ذلك أنه كان وحده يفقه شيئا في جغرافيا الشرق الأوسط السياسية. وسرعان ما أخذ ينقح للحزب بياناته الصحفية عن الوضع في لبنان والصراع الإسرائيلي الفلسطيني. وفي أوقات فراغه كان يقرأ ماركس وباكونين ولينين. وكان يدون ملاحظات عن قراءاته ويسطر أفكاره على الورق.
+حين وصل إلياس إلى باريس، سجل اسمه في ستة تخصصات دفعة واحدة: الحقوق والتاريخ واللغات الشرقية والعلوم السياسية والهندسة والآداب الحديثة. لا أدري كيف تمكن من ذلك، لكنني عثرت بين أوراق أمي على بطاقاته الجامعية كلها. واكتشفت بينها بطاقة أخرى، هي بطاقة عضويته في الحزب الشيوعي الفرنسي. كان يقضي معظم وقته في مقر الحزب، حيث كان يعد للثورة، ثورته هو، الثورة الوحيدة التي كانت تعنيه. وكان المناضلون الفرنسيون، نساء ورجالا، يعشقونه. كان وسيما ذا حضور آسر، يتحدث الفرنسية بلكنة لبنانية. والأهم من ذلك أنه كان وحده يفقه شيئا في الشؤون الجيوسياسية للشرق الأوسط. وسرعان ما أخذ ينقح للحزب بياناته الصحفية عن الوضع في لبنان والصراع الإسرائيلي الفلسطيني. وفي أوقات فراغه كان يقرأ ماركس وباكونين ولينين. وكان يدون ملاحظات عن قراءاته ويسطر أفكاره على الورق.
 
 > [!PIEGE]
 > Les cartes d’étudiant et la carte **de membre** du Parti ne sont pas de même nature : *بطاقة عضويته* rend le changement explicite. Pour les actions, *أخذ ينقح* marque l’entrée dans une nouvelle tâche ; *كان يقرأ* installe une habitude. Un seul temps reproduit mécaniquement ne ferait pas entendre cette différence.
@@ -215,16 +229,16 @@ L’article d’*El País* du 20 avril 2023 permet de confronter le texte d’un
 > Relever les droits qu’une communauté devrait pouvoir exercer lorsqu’un projet la concerne. Qu’est-ce qui singularise le traité par rapport à un engagement général en faveur de l’environnement ?
 
 > [!INDICATION]
-> Chercher deux écarts différents : entre deux actes juridiques accomplis par les États, puis entre deux manières de prendre part à une conférence.
+> Chercher deux écarts différents : entre la signature et l’engagement à appliquer le traité, puis entre deux manières de prendre part à une conférence.
 
 #### Solution
 
-Escazú busca que los proyectos de desarrollo respeten a las comunidades y el medio ambiente. Este tratado regional reconoce derechos de información, participación y acceso a la justicia, y protege expresamente a los defensores ambientales. Sin embargo, al celebrarse la segunda conferencia solo quince de los veinticuatro firmantes lo habían ratificado. El límite de dos asistentes por organización, la escasa difusión y el coste del viaje dificultan la intervención de comunidades indígenas y afrodescendientes: ver el debate en línea no significa tener voz.
+El tratado regional de Escazú busca conciliar desarrollo y protección socioambiental. Es el único tratado de derechos ambientales que protege expresamente a los defensores ambientales. Garantiza el acceso a la información y a la justicia, así como la participación pública. En la COP2 se registraban veinticuatro firmas y quince depósitos de ratificación o adhesión. El límite de dos asistentes por organización, la escasa difusión y el coste del viaje dificultan la intervención de comunidades indígenas y afrodescendientes: ver el debate en línea no significa tener voz.
 
-*(83 palabras)*
+*(86 palabras)*
 
 > [!PIEGE]
-> *Firmar* n’est pas *ratificar*. Les quinze ratifications sont celles dont fait état l’article **au moment de la COP2**, non un décompte actuel. La retransmission en ligne ne répond pas non plus à la demande de consultation : voir une séance ne donne pas la parole pendant celle-ci.
+> À la COP2, quinze pays avaient déposé un instrument de ratification ou d’adhésion. Ce total inclut le Chili, qui a adhéré sans signature préalable. Suivre une séance en ligne permet de s’informer, tandis que la consultation donne la parole aux participants.
 
 ### Q2
 > [!INDICATION]
@@ -235,13 +249,15 @@ Escazú busca que los proyectos de desarrollo respeten a las comunidades y el me
 
 #### Solution
 
-No basta con atribuir la violencia a la ausencia de leyes. Quien defiende un río también pone en cuestión quién puede decidir sobre el agua y quién cobra por explotarla. En Honduras, Berta Cáceres, dirigente lenca que se oponía al proyecto hidroeléctrico Agua Zarca, fue asesinada en 2016 pese a contar con medidas cautelares de la Comisión Interamericana de Derechos Humanos. Su caso muestra la distancia entre reconocer un peligro y movilizar a tiempo los recursos para evitarlo.
+Quien defiende un río en América Latina pone en cuestión quién controla el agua y quién se beneficia de explotarla. ¿Por qué quedan tan expuestas estas personas?
+
+En Honduras, Berta Cáceres, dirigente lenca que se oponía al proyecto hidroeléctrico Agua Zarca, fue asesinada en 2016 pese a contar con medidas cautelares de la Comisión Interamericana de Derechos Humanos. Veo en su caso la distancia entre reconocer un peligro y movilizar a tiempo los recursos para evitarlo.
 
 En el Cauca colombiano, Francia Márquez denunció los daños de la minería ilegal y en 2019 sobrevivió a un atentado durante una reunión con otros líderes sociales. Cuando hay intereses económicos capaces de desafiar al Estado, pedir a un vecino que presente una denuncia sin garantizarle protección significa trasladarle todo el riesgo.
 
-También importa quién participa en las decisiones. Si una comunidad solo se entera de una concesión cuando las obras ya están en marcha, sus portavoces tendrán que hacerse oír en pleno conflicto. Por eso, además de investigar las amenazas, proteger significa escuchar a las comunidades en su propio territorio antes de autorizar los proyectos.
+También importa quién participa en las decisiones. Si una comunidad solo se entera de una concesión cuando las obras ya están en marcha, sus portavoces tendrán que hacerse oír en pleno conflicto. Por eso, creo que proteger exige tanto investigar las amenazas como escuchar a las comunidades en su territorio antes de autorizar los proyectos.
 
-*(184 palabras)*
+*(183 palabras)*
 
 > [!METHODE]
 > Dans le premier exemple, *pese a* met en évidence la contradiction entre une mesure de protection et son résultat. Le second illustre le risque encouru par les représentants locaux. Ces cas ne sont pas interchangeables : Berta Cáceres a été assassinée ; Francia Márquez a survécu à l’attentat cité.
@@ -319,7 +335,7 @@ La lettre de Fus fait entendre une voix familière. Son auteur s’adresse au p�
 
 Caro pa’,
 
-quando leggerai queste parole, sarò già in viaggio. Avete tutti bisogno di riposare, non ha senso che vi sfiniate così con questi viaggi inutili. È proprio ora che vi lasci liberi. Gillou diventerà presto papà […] e a sua moglie non fa tanto piacere saperlo qui. Posso capirla. Ha di meglio da fare. Anche tu, con questo piccolino, avrai presto di meglio da fare. Insegnagli ad andare in bicicletta, vacci piano all’inizio, non c’è bisogno di farlo venire giù a rotta di collo per la discesa del Calvario come avevi fatto con me e Gillou. Con lui non avere fretta, portalo allo stadio […]. Saluta la mamma da parte mia. Dai un lungo abbraccio a mio fratello. Se ripenso alla mia vita, non ho rimpianti, almeno non per quella che abbiamo vissuto insieme. Penso che sia stata una bella vita. Gli altri diranno: una vita di merda, una vita di drammi e di dolore. Io dico: una bella vita.
+quando leggerai queste parole, sarò già in viaggio. Avete tutti bisogno di riposare, non ha senso che vi sfiniate così con questi viaggi inutili. È proprio ora che vi lasci liberi. Gillou diventerà presto papà […] e a sua moglie non fa tanto piacere saperlo qui. Posso capirla. Ha di meglio da fare. Anche tu, con questo piccolino, avrai presto di meglio da fare. Insegnagli ad andare in bicicletta, vacci piano all’inizio, non c’è bisogno di farlo venire giù a rotta di collo per la discesa del Calvario come avevi fatto con me e Gillou. Con lui non avere fretta, portalo allo stadio […]. Saluta la mamma da parte mia. Dai un lungo abbraccio a mio fratello. Non rimpiango nulla della mia vita, in ogni caso nulla di quella che abbiamo vissuto insieme. Penso che sia stata una bella vita. Gli altri diranno: una vita di merda, una vita di drammi e di dolore. Io dico: una bella vita.
 
 Ti abbraccio forte,
 
@@ -341,9 +357,9 @@ L’article des *Izvestia* du 25 novembre 2023 croise deux observations : le pro
 
 #### Solution
 
-Из-за демографического спада работодателям стало труднее находить сотрудников. После начала военных действий в Украине в профессиях, где традиционно преобладают мужчины, сократилось число кандидатов моложе сорока пяти лет. Поэтому компании стали внимательнее относиться к людям старшего возраста: у них есть образование, практические навыки и опыт, необходимый в том числе для сложной технической работы. Выросло и предложение рабочей силы: после пенсионной реформы люди дольше остаются на рынке труда, а число активных резюме соискателей в возрасте от пятидесяти пяти лет за год увеличилось на шесть процентов.
+Из-за демографического спада работодателям стало труднее находить сотрудников. После начала военных действий в Украине в профессиях, где традиционно преобладают мужчины, сократилось число кандидатов моложе сорока пяти лет. Поэтому компании чаще приглашают предпенсионеров на работу: у них есть образование, практические навыки и опыт, необходимый в том числе на должностях, требующих высокой квалификации. Выросло и предложение рабочей силы: после пенсионной реформы люди дольше остаются на рынке труда, а среднемесячное число активных резюме соискателей в возрасте от 55 лет оказалось на шесть процентов выше, чем в тот же период годом ранее.
 
-*(83 слова)*
+*(88 слова)*
 
 > [!PIEGE]
 > *Предпенсионер* désigne une personne proche de la retraite, pas forcément un retraité. L’article rapproche plusieurs populations mais ne les confond pas. Après *моложе* et *старше*, l’âge servant de terme de comparaison se met au génitif : *моложе сорока пяти лет*.
@@ -357,6 +373,8 @@ L’article des *Izvestia* du 25 novembre 2023 croise deux observations : le pro
 
 #### Solution
 
+Работодатели всё чаще рассматривают кандидатуры людей старшего возраста. Какую роль должен играть возраст при найме?
+
 Я считаю правильным приглашать на работу людей старше пятидесяти пяти лет не только тогда, когда не хватает молодых кадров. Если человек умеет выполнять нужную работу и хочет ею заниматься, дата рождения сама по себе ничего не говорит о том, справится ли он с задачей.
 
 Представим, например, инженера, который много лет обслуживал одну и ту же производственную линию. По необычному шуму он может заметить неисправность раньше, чем остановится станок. Если поставить его в пару с молодым специалистом, первый научит второго распознавать такие признаки, а второй покажет коллеге, как проверить догадку с помощью новой программы. В таком коллективе сотрудники разных поколений не вытесняют, а дополняют друг друга.
@@ -365,7 +383,7 @@ L’article des *Izvestia* du 25 novembre 2023 croise deux observations : le pro
 
 Наконец, право на труд не должно превращаться в обязанность трудиться до глубокой старости. Справедливый выбор есть лишь у того, кто может как найти достойную работу, так и спокойно выйти на пенсию.
 
-*(180 слов)*
+*(195 слов)*
 
 > [!METHODE]
 > *Представим* annonce honnêtement un exemple construit : il illustre une possibilité sans passer pour un résultat d’enquête. Le dernier paragraphe lève une ambiguïté de la prise de position : défendre le droit d’être recruté n’oblige pas à défendre le report de tout départ à la retraite.
@@ -378,17 +396,17 @@ Chez Patrick Modiano, le bruit et la lumière ramènent la pièce au présent, t
 > Distinguer les gestes ponctuels du narrateur des scènes qui se répètent dans la rue. Choisir l’aspect des verbes d’après cette différence, non d’après leur seule terminaison française.
 
 > [!INDICATION]
-> Situer l’habitation avant le départ, puis le souvenir avant la scène actuelle. Quels repères lexicaux peuvent marquer l’antériorité en russe ? Que gagne-t-on à garder la dernière phrase incomplète ?
+> Situer l’habitation avant le départ, puis le souvenir avant la scène actuelle. Quels repères lexicaux peuvent marquer l’antériorité en russe ? Comparer la phrase sur le boulevard à la toute dernière. Dans laquelle faut-il rétablir un verbe pour que le russe reste naturel ?
 
 #### Solution
 
-Стояла удушливая жара, и я открыл окно. Шум машин на бульваре и солнечные лучи, освещавшие комнату, разом перенесли эту квартиру в настоящее. Я облокотился на подоконник. Внизу легковые машины и грузовики останавливались на красный свет. Бульвар Сульта, не такой, каким его знали Риго и Ингрид, и всё же тот же самый — летними вечерами или по воскресеньям, когда он пустел. Ну конечно, я был уверен: до отъезда в Жюан-ле-Пен они какое-то время жили здесь. Ингрид намекнула на это, когда мы с ней в последний раз виделись наедине в Париже. Мы говорили об этих окраинных кварталах, где я в ту пору часто бывал, и она сказала мне, что хорошо их знает, потому что жила с отцом на улице Атлас, недалеко от парка Бют-Шомон. И даже с Риго, в маленькой квартире.
+Стояла удушливая жара, и я открыл окно. Шум машин на бульваре и солнечные лучи, освещавшие комнату, разом перенесли эту квартиру в настоящее. Я облокотился на подоконник. Внизу легковые машины и грузовики останавливались на красный свет. Теперь бульвар Сульт выглядел иначе, чем во времена Риго и Ингрид, и всё же оставался таким же летними вечерами или по воскресеньям, когда он был пустынен. Я ведь был уверен: до отъезда в Жюан-ле-Пен они какое-то время жили здесь. Ингрид намекнула на это, когда я в последний раз видел её одну в Париже. Мы говорили об этих окраинных кварталах, где я в ту пору часто бывал, и она сказала мне, что хорошо их знает, потому что жила с отцом на улице Атлас, недалеко от парка Бют Шомон. И даже с Риго, в маленькой квартире.
 
 > [!METHODE]
 > *Открыл* fixe un geste accompli ; *останавливались* saisit le mouvement répété des voitures. Le russe n’a pas besoin d’un temps particulier pour chaque plus-que-parfait français : *до отъезда* ordonne les événements et *в ту пору* désigne l’époque évoquée. « Quelque temps » exprime une durée (*какое-то время*), non une fréquence.
 
 ## Bilan
 
-- **Q1 : vérifier la provenance.** Pour chaque phrase, retrouver dans l’article le passage qui l’autorise. Si le texte rapporte l’opinion d’un acteur, conserver cette attribution ; si un chiffre mesure des CV ou des ratifications, ne pas en changer l’objet.
+- **Q1 : vérifier la provenance.** Pour chaque phrase, retrouver dans l’article le passage qui l’autorise. Si le texte rapporte l’opinion d’un acteur, conserver cette attribution ; distinguer, par exemple, le nombre de CV de celui des embauches, et les signatures des ratifications ou adhésions.
 - **Q2 : vérifier la portée.** Après chaque exemple, pouvoir achever la phrase « Cela montre que… ». Le cas le plus utile n’est pas toujours le plus spectaculaire : une portion à la cantine ou une démarche au guichet peuvent établir précisément où une politique aide et où elle exclut.
 - **Thème : faire deux relectures distinctes.** Comparer d’abord les propositions au français pour repérer un oubli, un changement de locuteur ou une hypothèse devenue un fait. Relire ensuite la traduction seule : un dialogue doit pouvoir se dire, une lettre garder son registre, une phrase de presse laisser identifier sans hésitation l’auteur de l’action.

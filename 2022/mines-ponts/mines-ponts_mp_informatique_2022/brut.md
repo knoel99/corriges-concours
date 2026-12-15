@@ -4,15 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve d'option informatique de la filière MP du concours Mines-Ponts 2022 (durée 3 h, calculatrice et tout dispositif électronique interdits, énoncé de 9 pages). Un **problème unique de 27 questions**, à traiter en **OCaml**, autour de la correction orthographique : on mesure les erreurs de saisie d'un mot « brouillé » $b$ (par ex. `corekte`) par la **distance d'édition de Levenshtein** jusqu'à un mot « ciblé » $c$ (par ex. `correct`), puis on fouille un corpus de mots ciblés stocké dans un **trie** à l'aide d'un **système de transitions** inspiré de la théorie des automates.
 
 - **Section 1 — Une mesure des erreurs de saisie (Q1–Q10)** : étude de la fonction récursive `mystere` (Q1–Q4), définition et récurrence de la distance de Levenshtein (Q5–Q6), calcul par mémoïsation dans une matrice (Q7–Q9), décomposition d'un alignement optimal (Q10).
-- **Section 2 — Fouille dans un trie (Q11–Q22)** : représentation persistante d'un trie (`trie = Node of trie char_map`), appartenance, insertion, élagage (Q11–Q18), filtrage d'un trie par un système de transitions déterministe (Q19–Q22).
+- **Section 2 — Fouille dans un trie (Q11–Q22)** : représentation persistante d'un trie (`trie = Node of trie char_map`), appartenance, insertion, élagage (Q11–Q18), filtrage des voisins (Q19), filtrage d'un trie par un système de transitions déterministe (Q20–Q22).
 - **Section 3 — Système de transitions des voisins d'un mot brouillé (Q23–Q27)** : scripts de transformation et caractérisation de $\mathrm{dist}(b,c) \le k$ (Q23–Q25), construction de l'automate non déterministe des voisins (Q26), adaptation de `trie_filter` (Q27).
-
-**Limite de la source** : la figure 1 (exemple de trie, Q11) n'est pas lisible dans l'extraction texte du sujet ; la méthode est donnée en Q11 et la limite est signalée dans la revue.
 
 ## Section 1 — Une mesure des erreurs de saisie
 
@@ -24,7 +24,11 @@ $$\boxed{\texttt{mystere : int list -> int}}$$
 
 ### Q2
 #### Solution
-Quelle que soit l'entrée $z$ respectant le typage, le calcul termine. En effet, dans le cas `a::b::y`, la liste passée à l'appel récursif est `((if a <= b then a else b)::y)`, de longueur $|z|-1$ : la longueur de la liste diminue d'exactement 1 à chaque appel récursif. Tant que la longueur vaut au moins 2, on retombe dans le cas `a::b::y` ; dès que la longueur vaut 0 ou 1, un cas de base s'applique. Pour $|z| = n$, il y a donc exactement $n-1$ appels récursifs (soit $n$ appels au total avec l'appel initial), et `mystere z` termine toujours.
+Pour toute liste finie `z`, le calcul termine. En effet, dans le cas `a::b::y`, la liste passée à l'appel récursif est `((if a <= b then a else b)::y)`, de longueur $|z|-1$. Dès que la longueur vaut 0 ou 1, un cas de base s'applique.
+
+Pour $n=|z|\ge 1$, il y a exactement $n-1$ appels récursifs, soit $n$ appels en comptant l'appel initial. Pour la liste vide, il y a **un seul appel**, sans récursion.
+
+En toute rigueur, le typage OCaml seul n'impose pas la finitude. Par exemple, `let rec z = 0 :: z;;` définit une liste cyclique de type `int list` sur laquelle `mystere` ne termine pas. Dans la suite, les listes sont supposées finies.
 
 ### Q3
 #### Solution
@@ -32,15 +36,19 @@ Commentaire : « La fonction `mystere` calcule le minimum des éléments de la l
 
 **Propriété caractérisant la valeur de retour** : pour toute liste non vide $z$, `mystere z` est le plus petit élément de $z$ ; pour $z = []$, la valeur de retour est `max_int` (élément neutre de `min`).
 
-*Démonstration* par récurrence sur $n = |z|$. Si $n = 1$, $z = [a]$ et `mystere z = a = min z`. Si $n \ge 2$, écrivons $z = a::b::y$ : `mystere z = mystere (min(a,b)::y)`. La liste `min(a,b)::y` est non vide et de longueur $n-1$, donc par hypothèse de récurrence `mystere (min(a,b)::y) = min(min(a,b), min y) = min(a, b, min y)`, qui est exactement le minimum de $z$.
+*Démonstration.* Le cas vide se lit dans la première branche. Pour les listes non vides, raisonnons par récurrence sur $n=|z|$. Si $n=1$, `mystere [a]` renvoie `a`.
+
+Si $n\ge 2$, l'appel récursif remplace les deux premiers éléments `a` et `b` par $\min(a,b)$ et conserve la queue `y`. Cette opération préserve le minimum, même si `y` est vide. Par hypothèse de récurrence, l'appel sur cette liste de longueur $n-1$ renvoie son minimum, donc celui de $z$.
 
 ### Q4
 #### Solution
-L'appel récursif est en position terminale (c'est la valeur de retour de la branche), donc la pile reste de taille constante. À l'étape $k$, on alloue une nouvelle liste de longueur $n-k$ ; l'ancienne liste devient inutilisée. La mémoire vivante à tout instant est l'entrée $z$ (longueur $n$) plus la liste intermédiaire courante (longueur au plus $n-1$), où $n = |z|$. La complexité en espace est donc :
+L'appel récursif est en position terminale, donc la pile reste de taille constante. Chaque étape alloue une seule cellule `::` et réutilise la queue `y` de la liste. En plus de l'entrée, il suffit de conserver un nombre constant de cellules intermédiaires et la valeur de retour.
 
-$$\boxed{O(n)}$$
+Pour $n=|z|$, la complexité en espace, entrée comprise, est donc
 
-C'est **optimal** : stocker l'entrée seule exige déjà un espace $O(n)$.
+$$\boxed{\Theta(n)}$$
+
+C'est **optimal** car la liste d'entrée occupe à elle seule $n$ cellules.
 
 ### Q5
 #### Solution
@@ -54,9 +62,19 @@ $$d_{0,j} = j$$
 
 ### Q6
 #### Solution
-La dernière opération d'un alignement optimal de $\mathrm{pref}_{i+1}(b)$ et $\mathrm{pref}_{j+1}(c)$ porte sur $b_{i+1}$ et $c_{j+1}$ : identité ou substitution (coût $\delta$), suppression de $b_{i+1}$, ou insertion de $c_{j+1}$. D'où la récurrence, avec $\delta = 0$ si $b_{i+1} = c_{j+1}$ et $\delta = 1$ sinon :
+Dans un alignement, on apparie des lettres des deux mots en respectant leur ordre. Une paire de lettres égales coûte 0, une paire de lettres différentes coûte 1 et chaque lettre isolée coûte 1 (suppression ou insertion).
 
-$$d_{i+1,j+1} = \min\begin{cases} d_{i,j} + \delta \\ d_{i,j+1} + 1 \\ d_{i+1,j} + 1 \end{cases}$$
+Le coût minimal d'un alignement est la distance d'édition. En effet, tout alignement donne une suite d'éditions de même coût. Réciproquement, dans une suite d'éditions, les lettres d'origine qui subsistent restent dans l'ordre. En les appariant à leurs images, chaque paire différente exige au moins une substitution, chaque lettre d'origine disparue une suppression et chaque lettre finale sans origine une insertion. L'alignement obtenu ne coûte donc pas plus que la suite d'éditions.
+
+Notons $\delta_{u,v}$ le coût d'appariement de $b_u$ et $c_v$. La dernière colonne apparie les deux dernières lettres, supprime $b_{i+1}$ ou insère $c_{j+1}$. Le reste doit être optimal pour les préfixes correspondants, et chacun de ces trois prolongements est possible. On obtient la récurrence locale utilisée en Q8.
+
+$$d_{i+1,j+1} = \min\begin{cases} d_{i,j} + \delta_{i+1,j+1} \\ d_{i,j+1} + 1 \\ d_{i+1,j} + 1 \end{cases}$$
+
+Les deux derniers termes sortent du rectangle d'indices imprimé en Q6. Pour rester dans ce rectangle, considérons la **dernière paire** de lettres de l'alignement. Il en existe une dans tout alignement optimal de ces deux préfixes non vides, car apparier deux lettres coûte moins que les laisser toutes deux isolées.
+
+Si cette paire est $(b_{u+1},c_{v+1})$, il reste $i-u$ suppressions et $j-v$ insertions. Réciproquement, on peut prolonger ainsi tout alignement optimal des préfixes de longueurs $u$ et $v$. Ainsi,
+
+$$\boxed{d_{i+1,j+1}=\min_{\substack{0\le u\le i\\0\le v\le j}}\bigl(d_{u,v}+\delta_{u+1,v+1}+(i-u)+(j-v)\bigr)}$$
 
 ### Q7
 #### Solution
@@ -74,49 +92,66 @@ let array_of_mot (w:mot) : char array =
 
 ### Q8
 #### Solution
-Mémoïsation dans une matrice $(m+1)\times(n+1)$ remplie ligne par ligne grâce à la récurrence de Q6 :
+On mémorise les distances dans une matrice de taille $(m+1)\times(n+1)$. La valeur $-1$ indique que la case reste à calculer.
 ```ocaml
 let distance (b:mot) (c:mot) : int =
   let m = List.length b and n = List.length c in
   let tb = array_of_mot b and tc = array_of_mot c in
-  let d = Array.make_matrix (m+1) (n+1) 0 in
-  for i = 0 to m do d.(i).(0) <- i done;
-  for j = 0 to n do d.(0).(j) <- j done;
-  for i = 0 to m-1 do
-    for j = 0 to n-1 do
-      let cout = if tb.(i) = tc.(j) then 0 else 1 in
-      d.(i+1).(j+1) <- min (d.(i).(j) + cout)
-                            (min (d.(i+1).(j) + 1) (d.(i).(j+1) + 1))
-    done
-  done;
-  d.(m).(n);;
+  let d = Array.make_matrix (m+1) (n+1) (-1) in
+  let rec calcul i j =
+    if d.(i).(j) = -1 then begin
+      let valeur =
+        if i = 0 then j
+        else if j = 0 then i
+        else
+          let cout = if tb.(i-1) = tc.(j-1) then 0 else 1 in
+          min (calcul (i-1) (j-1) + cout)
+              (min (calcul i (j-1) + 1) (calcul (i-1) j + 1))
+      in
+      d.(i).(j) <- valeur
+    end;
+    d.(i).(j)
+  in
+  calcul m n;;
 ```
 
 ### Q9
 #### Solution
-La double boucle remplit $(m+1)(n+1)$ cases à coût constant chacune : `distance b c` coûte $O(m\cdot n)$. Chaque mot $c$ de $\ell_c$ a une longueur $\le n_{max}$, donc `distance b c` coûte $O(m\cdot n_{max})$. Au total :
+La matrice contient $(m+1)(n+1)$ cases. Son initialisation prend un temps proportionnel à sa taille. Chaque case est calculée au plus une fois, en temps constant hors appels récursifs, avec au plus trois appels. Le coût de conversion des mots en tableaux est linéaire en $m+n$. Ainsi, même si un mot est vide, `distance b c` coûte
 
-$$\boxed{O\Big(\sum_{c\in\ell_c} m\,|c|\Big) = O\big(|\ell_c|\, m\, n_{max}\big)}$$
+$$\boxed{\Theta\bigl((m+1)(n+1)\bigr)}$$
+
+Le filtre parcourt la liste et appelle `distance` une fois par mot. Son temps d'exécution est donc
+
+$$\Theta\left(1+(m+1)\sum_{c\in\ell_c}(|c|+1)\right).$$
+
+Comme chaque mot ciblé a au plus $n_{\max}$ lettres, on obtient la majoration
+
+$$\boxed{O\bigl(1+|\ell_c|\,(m+1)(n_{\max}+1)\bigr)}$$
 
 ### Q10
 #### Solution
-Prenons un alignement optimal entre $b$ et $c$, de coût $k = \mathrm{dist}(b,c)$. Parmi ses opérations, les identités (coût 0) apparient des symboles égaux de $b$ et de $c$ ; notons $x_0, x_1, \dots, x_{r-1}$ ces symboles, dans l'ordre. Ils découpent $b$ et $c$ en blocs :
+Prenons un alignement optimal entre $b$ et $c$, de coût $k = \mathrm{dist}(b,c)$. Parmi ses opérations, les identités (coût 0) apparient des symboles égaux des deux mots. Notons $x_0, x_1, \dots, x_{r-1}$ ces symboles, dans l'ordre. Ils découpent les deux mots en blocs.
 
 $$b = b_0\,x_0\,b_1\,x_1\,\dots\,x_{r-1}\,b_r$$
 
 $$c = c_0\,x_0\,c_1\,x_1\,\dots\,x_{r-1}\,c_r$$
 
-Transformer un bloc $b_i$ de longueur $p$ en un bloc $c_i$ de longueur $q$ exige au moins $\max(p,q)$ opérations (chaque opération traite au plus un symbole de chaque bloc), et $\max(p,q)$ opérations suffisent (\,$\min(p,q)$ substitutions et $|p-q|$ insertions ou suppressions). Un script optimal minimise le coût de chaque bloc, donc :
+Dans un bloc de longueurs $p$ et $q$ ainsi délimité, **toutes les colonnes de l'alignement choisi coûtent 1**, puisqu'on a isolé toutes les identités. Il y a au moins $\max(p,q)$ colonnes, chacune contenant au plus une lettre de chaque mot.
+
+On peut aussi apparier les $\min(p,q)$ premières lettres deux à deux, puis insérer ou supprimer les $|p-q|$ lettres restantes. Le coût est alors au plus $\max(p,q)$. Si le bloc initial coûtait davantage, ce remplacement améliorerait l'alignement global. Chaque bloc coûte donc exactement ce maximum, y compris lorsqu'il n'y a aucune identité dans tout l'alignement ($r=0$). En sommant, on obtient
 
 $$\boxed{k = \sum_{i=0}^{r} \max\bigl(|b_i|,\,|c_i|\bigr)}$$
 
+## Section 2 — Fouille dans un trie
+
 ### Q11
 #### Solution
-Un mot appartient au trie si et seulement si son épellation suivie de `$` forme un chemin d'arêtes depuis la racine : **les mots du trie sont les étiquettes des chemins de la racine jusqu'à une arête étiquetée `$`**. La légende de la figure 1 annonce **9 mots** pour une taille de **28 arêtes**.
+Chaque arête `$` termine un chemin dont les lettres précédentes forment un mot. On lit ainsi les **neuf mots** de la figure 1, sans inclure le terminateur.
 
-**Limite** : l'extraction texte du sujet ne conserve pas la géométrie de la figure 1, de sorte que la liste nominative des 9 mots n'est pas récupérable avec certitude depuis le texte seul (elle est lisible sur la figure originale). Aucun mot n'est inventé ici ; la limite est signalée dans la revue.
-
-## Section 2 — Fouille dans un trie
+- Sous le préfixe `ca`, on trouve `cap`.
+- Sous le préfixe `cop`, on trouve `copie`, `copier` et `copies`.
+- Sous le préfixe `cor`, on trouve `cor`, `corde`, `corne`, `correct` et `correcte`.
 
 ### Q12
 #### Solution
@@ -168,7 +203,7 @@ let rec trie_add (c:mot) (Node tcm:trie) : trie =
 
 ### Q17
 #### Solution
-Il coexiste exactement **un seul exemplaire** de `trie_vide`. Le type `char_map` est **persistant** : `CharMap.add` renvoie un nouveau dictionnaire sans modifier l'ancien, et `trie_add` construit de nouveaux nœuds sans jamais modifier `trie_vide`. Les 9 applications de `trie_add` partagent donc tous la même valeur `trie_vide` (partage structurel) : une seule instance existe en mémoire.
+Il coexiste **un seul exemplaire** de `trie_vide`. La constante est construite une fois en Q13. À chaque insertion, la branche `[]` de `trie_add` associe la clé `'$'` à cette même valeur. La persistance permet de construire les nouveaux nœuds sans modifier ceux qui existent déjà. Les neuf arêtes terminales pointent donc toutes vers le même nœud.
 
 ### Q18
 #### Solution
@@ -184,135 +219,152 @@ let rec trie_trim (Node tcm:trie) : trie =
   Node (CharMap.filter_map filtre tcm);;
 ```
 
+Si le trie ne contient aucun mot, le résultat est le trie vide. On convient que sa racine isolée est admise, car aucune arête `$` ne peut la précéder et tout trie non vide élagué contiendrait au moins un mot.
+
 ### Q19
 #### Solution
-Tout mot $bb$ à distance $\le k$ de $b$ (avec $m = |b|$) s'obtient par un script d'au plus $k$ opérations élémentaires. Une opération est déterminée par sa position dans le mot courant (au plus $m+k$ positions) et, pour une insertion ou une substitution, par le symbole choisi (28 symboles) : il y a donc au plus $(28(m+k))^k$ scripts d'au plus $k$ opérations, et chaque script produit au plus un mot. D'où :
+Posons $m=|b|$. Tout mot de $\ell_b$ s'obtient en au plus $k$ opérations. À chaque étape, le mot a au plus $m+k$ lettres, donc il y a au plus $m+k+1$ positions possibles, intervalles d'insertion compris. Par position, on compte au plus une suppression, 27 insertions et 27 substitutions, en majorant avec tout l'alphabet $\Sigma$.
 
-$$|\ell_b| = O\bigl((m+k)^k\bigr)$$
+Chaque suite d'opérations produit au plus un mot. En comptant aussi la suite vide, on obtient
 
-Comme $k$ est fixé, on obtient $|\ell_b| = O(m^k)$.
+$$|\ell_b|\le\sum_{r=0}^{k}\bigl(55(m+k+1)\bigr)^r.$$
 
-Chaque appel `trie_mem bb t` descend dans le trie le long d'au plus $|bb|+1 \le m+k+1$ arêtes, en $O(m+k)$. La complexité totale du `List.filter` est donc $O\bigl(|\ell_b|\,(m+k)\bigr)$, soit :
+Pour $k$ fixé, on a donc $|\ell_b|=O((m+1)^k)$, soit $O(m^k)$ quand $m$ tend vers l'infini.
+
+Pour un mot `bb` de cette liste, `trie_mem bb t` effectue au plus $m+k+1$ recherches de clé en temps constant, terminateur compris. Le filtre coûte donc $O(1+|\ell_b|(m+k+1))$, soit pour $k$ fixé
 
 $$\boxed{O\bigl(m^{k+1}\bigr)}$$
 
 ### Q20
 #### Solution
-Système de transitions fini (états $0,1,2,3$, état initial $0$, **tous les états sont finals**, aucune transition depuis l'état 3 sur `'p'`) :
+L'état initial est $0$ et **tous les états sont finals**. Voici le graphe des transitions, avec les retours à l'état $0$ représentés séparément.
 
 ```text
-  δ(0, x) = 1 si x = 'c', 0 sinon
-  δ(1, x) = 2 si x = 'c', 0 sinon
-  δ(2, x) = 3 si x = 'm', 2 si x = 'c', 0 sinon
-  δ(3, x) = 1 si x = 'c', 0 sinon     (δ(3, 'p') non défini)
+                              +-+
+                              v | c
+--> (0) ---c---> (1) ---c---> (2) ---m---> (3)
+                  ^                         |
+                  +------------c------------+
 
-           x≠'c'                'c'      ┌───┐  'c'   ┌───┐  'm'   ┌───┐
-      ┌──────────┐    ┌──────►(1)◄────│   │◄───────│(2)│◄───────│(3)│
-      ▼          │    │      └───┘    │   │  ┌───┐  │   │        │   │ 'c'
-   ┌───┐        │    └───────────────┘   └───┤(0)│◄─┘   │   │        ▼
-   │(0)│◄───────┘   'c' : (2)→(2), (3)→(1)    └───┘      └───┘   (3)─'p'─► ∅
-   └───┘  x≠'c' : (1)→(0), (2)→(0), (3)→(0)
+(0) --- tout sauf c -------> (0)
+(1) --- tout sauf c -------> (0)
+(2) --- tout sauf c, m ----> (0)
+(3) --- tout sauf c, p ----> (0)
 ```
 
-L'état atteint après lecture d'un mot $w$ est la longueur du plus long préfixe de `ccmp` qui est suffixe de $w$ (tronqué à 3) ; la transition manquante depuis 3 sur `'p'` bloque exactement les mots contenant `ccmp` comme facteur.
+Il n'y a **aucune transition** depuis $3$ sur `p`.
 
 ### Q21
 #### Solution
-On garde une arête $x$ si la transition depuis l'état courant est définie, et l'on poursuit la lecture dans le sous-trie avec l'état image :
+On garde une arête de lettre si la transition depuis l'état courant est définie, et l'on poursuit dans le sous-trie avec l'état image. Le terminateur `$` ne fait pas partie du mot $c$. Dès que le chemin de $c$ a été suivi, tous les états étant finals, on conserve son éventuelle arête `$` sans consulter `delta`.
 ```ocaml
 let rec trie_filter (qchapeau:etat) (delta:syst_trans) (Node tcm:trie) : trie =
   let filtre (x:char) (y:trie) : trie option =
-    match delta qchapeau x with
-    | None -> None
-    | Some q' -> Some (trie_filter q' delta y)
+    if x = '$' then Some y
+    else
+      match delta qchapeau x with
+      | None -> None
+      | Some q' -> Some (trie_filter q' delta y)
   in
   Node (CharMap.filter_map filtre tcm);;
 ```
 
 ### Q22
 #### Solution
-Chaque arête du trie est examinée une seule fois (par `CharMap.filter_map`), avec un appel à `delta` (temps constant par hypothèse) et un appel récursif ; les dictionnaires indexés par `char` ont un domaine borné (28 clés), donc parcourir une association coûte $O(1)$. Au total :
+Chaque arête est examinée **au plus une fois**. Une transition indéfinie dispense de parcourir tout le sous-trie correspondant. Chaque dictionnaire contient au plus 27 clés et chaque appel à `delta` prend un temps constant. En comptant la racine, le temps est donc
 
-$$\boxed{O(|t|)}$$
+$$\boxed{O(1+|t|)}$$
+
+Cette borne linéaire est atteinte si toutes les transitions sont définies.
 
 ## Section 3 — Système de transitions des voisins d'un mot brouillé
 
 ### Q23
 #### Solution
-($\Rightarrow$) Si $\mathrm{dist}(b,c) \le k$, prenons un script optimal de coût $\le k$ transformant $c$ en $b$ ; en le prolongeant par `0-ins-puis-id` sur le `$` final de $c\$$, on obtient un k-script de $c\$$ vers $b\$$.
+**Sens direct.** Supposons $\mathrm{dist}(b,c)\le k$. Appliquons la Q10 dans le sens de $c$ vers $b$ et ajoutons aux lettres communes le terminateur `$` après le dernier bloc.
 
-($\Leftarrow$) Un k-script de $c\$$ vers $b\$$ de coût $\kappa \le k$ est un script d'édition de $c\$$ vers $b\$$ de coût $\kappa$, donc $\mathrm{dist}(c\$,b\$) \le \kappa \le k$. Or $\mathrm{dist}(b,c) \le \mathrm{dist}(b\$,c\$)$ : dans tout alignement de $b\$$ et $c\$$, supprimer le dernier symbole des deux mots (et les opérations qui les consomment) laisse un alignement de $b$ et $c$ de coût inférieur ou égal. L'autre inégalité est immédiate (on ajoute l'identité sur les deux `$`). On conclut :
+Dans chaque bloc, notons $p=|c_i|$ et $q=|b_i|$. Apparions les $\min(p,q)$ premières lettres deux à deux par `subs` si elles diffèrent, par `0-ins-puis-id` sinon.
 
-$$\boxed{\mathrm{dist}(b,c) \le k \iff \exists\ \text{k-script de } c\$ \text{ vers } b\$}$$
+- Si $p>q$, on supprime les $p-q$ lettres restantes de $c_i$ par `suppr`, puis on recopie la lettre commune suivante par `0-ins-puis-id`.
+- Si $p\le q$, on produit les $h=q-p$ lettres restantes de $b_i$ avec la lettre commune suivante par `h-ins-puis-id`. Dans le dernier bloc, cette lettre est `$`.
+
+Le coût du bloc, lettre commune comprise, est au plus $\max(p,q)$. Par Q10, la somme de ces majorants vaut $\mathrm{dist}(b,c)\le k$. En particulier chaque $h$ est autorisé. On obtient bien un $k$-script de `c$` vers `b$`.
+
+**Réciproque.** Un tel script donne une suite d'éditions de même coût en décomposant chaque `h-ins-puis-id` en $h$ insertions suivies d'une identité. Effaçons toutes les occurrences de `$` dans chaque mot intermédiaire. Chaque édition devient au plus une édition ordinaire, car une substitution faisant intervenir `$` devient une insertion ou une suppression. On passe ainsi de $c$ à $b$ en au plus $k$ éditions. Par symétrie, $\boxed{\mathrm{dist}(b,c)\le k}$.
 
 ### Q24
 #### Solution
-On a $b\$ = p\,s$. Pour $0 \le j < n$, les complétions possibles de $\tau$ en $\tau_{j+1}$, lisant le symbole $c_{j+1}$, sont :
+On écrit le mot prolongé `b$` sous la forme $p\,s$. Pour $0 \le j < n$, les complétions possibles de $\tau$ en lisant le symbole $c_{j+1}$ sont les suivantes.
 
 - `suppr` : toujours possible si $\kappa + 1 \le k$ ; le préfixe atteint reste $p$ ;
 - `subs` : si $s$ commence par un symbole $y \ne c_{j+1}$, possible si $\kappa + 1 \le k$ ; le préfixe atteint est $p\,y$ ;
 - `h-ins-puis-id` : pour toute factorisation $s = u\,c_{j+1}\,v$ avec $|u| = h$ (c'est-à-dire pour toute occurrence de $c_{j+1}$ dans $s$), possible si $\kappa + h \le k$ ; le préfixe atteint est $p\,u\,c_{j+1}$.
 
-Chacune de ces complétions donne bien un k-script depuis $\mathrm{pref}_{j+1}(c\$)$ vers un préfixe de $b\$$.
+Chacune de ces complétions donne bien un $k$-script depuis $\mathrm{pref}_{j+1}(c)$ vers un préfixe de `b$`. En particulier, `subs` peut produire le terminateur si `$` est le seul symbole qui reste dans $s$.
 
 ### Q25
 #### Solution
-Pour $j = n$, on lit le dernier symbole `$` de $c\$$. Comme $b\$$ se termine par `$`, on écrit $s = u\,\$$ avec $h = |u|$. Le facteur $\beta_{n+1}$ produit doit être un suffixe de $b\$$ se terminant par `$` ; comme le dernier symbole de $c\$$ est `$`, seule l'appellation `h-ins-puis-id` convient, avec $\beta_{n+1} = u\,\$$. La complétion est possible **si et seulement si** :
+Pour $j=n$, on lit le dernier symbole `$` de `c$` et le facteur $\beta_{n+1}$ doit être exactement $s$.
 
-$$\kappa + h \le k$$
-
-auquel cas $(\tau_1,\dots,\tau_{n+1})$ est un k-script de $c\$$ vers $b\$$ tout entier. (Le cas $h = 0$, $s = [\$]$, est le `0-ins-puis-id`.)
+- **Si $s=\varepsilon$**, seule `suppr` convient, à condition que $\kappa+1\le k$. Par exemple, pour $b=\varepsilon$ et $c=\mathtt{a}$ avec $k=2$, la substitution de `a` par `$` produit déjà tout `b$` au coût 1. On peut alors supprimer le terminateur de `c$`.
+- **Si $s$ est non vide**, il s'écrit `u$`. Seule `h-ins-puis-id` convient avec $h=|u|$ et $\kappa+h\le k$. La suppression ne produirait rien et la substitution produirait un symbole différent de `$`. Si $s$ se réduit à `$`, on a $h=0$.
 
 ### Q26
 #### Solution
-On pose $Q = \{(p,\kappa) : p \text{ préfixe de } b\$ \text{ et } 0 \le \kappa \le k\}$, état initial $\hat q = (\varepsilon, 0)$, **tous les états finals**, et les transitions sont celles de Q24–Q25 : depuis $(p,\kappa)$ avec $b\$ = p\,s$, en lisant $x$ :
+On représente un état par $(s,\kappa)$, où $s$ est un suffixe de `b$` restant à produire et $0\le\kappa\le k$ le coût déjà engagé. Initialement, le suffixe est `b$` tout entier et le coût est nul. **Tous les états sont finals.**
 
-- $(p,\kappa+1)$ si $\kappa+1 \le k$ (`suppr`) ;
-- $(p\,y,\kappa+1)$ si $s = y::s'$ avec $y \ne x$ et $\kappa+1 \le k$ (`subs`) ;
-- $(p\,u\,x,\kappa+|u|)$ pour toute factorisation $s = u\,x\,v$, si $\kappa+|u| \le k$ (`h-ins-puis-id`).
+La construction de Q23 permet de réserver le terminateur pour la dernière identité, sans perdre aucun mot recherché. On applique donc la Q24 aux lettres en interdisant de produire `$` par substitution. À la lecture de `$`, seule la seconde possibilité de Q25 est utilisée. Le suffixe devient vide et aucune transition n'est ensuite permise.
 
-Avec `type etat = mot * int` (préfixe produit, coût) :
 ```ocaml
-let b_etoile = b @ ['$'] ;;   (* b fixé dans toute la section *)
-
-let etat_initial (b:mot) (k:int) : etat = ([], 0);;
+let etat_initial (b:mot) (k:int) : etat = (b @ ['$'], 0);;
 
 let delta (k:int) (q:etat) (x:char) : etat list =
-  let p, cout = q in
-  let rec drop i l = if i = 0 then l else drop (i-1) (List.tl l) in
-  let s = drop (List.length p) b_etoile in
-  let res = ref [] in
-  if cout + 1 <= k then res := (p, cout + 1) :: !res;
-  (match s with
-   | y::_ when y <> x && cout + 1 <= k -> res := (p @ [y], cout + 1) :: !res
-   | _ -> ());
-  let rec scan u = function
-    | [] -> ()
-    | y::suite ->
-        if y = x then
-          let h = List.length u in
-          if cout + h <= k then res := (p @ u @ [x], cout + h) :: !res;
-        scan (u @ [y]) suite
-  in
-  scan [] s;
-  !res;;
+  let s, cout = q in
+  match s with
+  | [] -> []
+  | y::reste ->
+      (* Chaque occurrence accessible de x donne une insertion
+         de h lettres suivie d'une identité. *)
+      let rec scan h = function
+        | [] -> []
+        | z::suite ->
+            if h > k - cout then []
+            else
+              let autres = scan (h+1) suite in
+              if z = x then (suite, cout+h) :: autres else autres
+      in
+      let identites = scan 0 s in
+      if x = '$' || cout = k then identites
+      else
+        let avec_suppr = (s, cout+1) :: identites in
+        if y <> '$' && y <> x then (reste, cout+1) :: avec_suppr
+        else avec_suppr;;
 ```
 
-Le système accepte exactement les mots $w$ tels qu'il existe un k-script de $w$ vers un préfixe de $b\$$ ; d'après Q23, les mots prolongés $c\$$ acceptés sont exactement ceux avec $\mathrm{dist}(b,c) \le k$, et tout préfixe d'un tel $c\$$ est accepté (un préfixe de k-script est un k-script vers un préfixe de $b\$$).
+Un chemin lisant `c$` produit nécessairement tout `b$` par un $k$-script. Réciproquement, si $\mathrm{dist}(b,c)\le k$, le script construit en Q23 fournit un tel chemin. Tous ses préfixes sont acceptés.
+
+Enfin, tout chemin n'ayant pas encore lu `$` peut être prolongé en lisant le suffixe $s$ lui-même par des identités de coût nul. Il lit donc déjà le préfixe d'un mot prolongé admissible. Après `$`, le chemin s'arrête. Cela exclut tout autre mot.
 
 ### Q27
 #### Solution
-On associe à chaque nœud du trie une **liste d'états** : à la racine, la liste vaut `[etat_initial b k]`. Pour chaque arête $x$ menant à un sous-trie $t$ depuis un nœud portant la liste $L$, on garde l'arête si $\exists q \in L,\ \texttt{delta k q x} \ne []$, et l'on poursuit avec la liste $L' = \bigcup_{q \in L} \texttt{delta k q x}$. Tous les états étant finals, un mot du trie est accepté ssi sa liste finale est non vide, ce que reflète le filtrage des arêtes (la dernière arête lue étant `$`).
+On associe à chaque nœud du trie l'**ensemble des états accessibles** après lecture de son préfixe. À la racine, la liste vaut `[etat_initial b k]`. Pour une arête d'étiquette $x$ issue d'un nœud portant $L$, on forme, sans doublons,
 
-**Complexité** : il y a au plus $(m+1)(k+1) = O(mk)$ états (préfixes de $b\$$ $\times$ coûts), chaque appel à `delta` coûte $O(m)$ (parcours du suffixe $s$) ; chaque arête du trie teste donc $O(mk)$ états :
+$$L'=\bigcup_{q\in L}\texttt{delta k q x}.$$
 
-$$\boxed{O\bigl(|t|\, m k \cdot m\bigr) = O\bigl(|t|\, m^2\, k\bigr)}$$
+On conserve l'arête et on poursuit avec $L'$ si cet ensemble est non vide. **Cette fois, on traite aussi l'arête `$`**. La Q26 reconnaît les préfixes des mots prolongés, donc seule la lecture du terminateur permet de vérifier que le mot entier est à distance au plus $k$ de $b$.
 
-**Pourquoi adapter plutôt que déterminiser** : la déterminisation (construction par sous-ensembles) produirait jusqu'à $2^{O(mk)}$ états, c'est-à-dire un nombre **exponentiel** d'états, et le filtrage coûterait un temps exponentiel ; l'adaptation directe de `trie_filter` reste **polynomiale** en $m$, $k$ et $|t|$.
+**Complexité.** Il y a $m+2$ suffixes de `b$`, suffixe vide compris, et $k+1$ coûts possibles. On dédoublonne les successeurs dans un tableau booléen indexé par la longueur du suffixe et le coût. On conserve cette longueur avec chaque état lors du parcours. Une suppression la conserve, une substitution la diminue de 1 et `h-ins-puis-id` la diminue de $h+1$. On peut donc marquer chaque successeur en temps constant lors de sa production.
+
+Le parcours `scan` examine au plus $\min(m+1,k+1)$ positions utiles par état, puis s'arrête au plus tard à la position suivante. En comptant l'initialisation du tableau par arête et celle de l'état initial, on obtient le majorant
+
+$$\boxed{O\bigl(m+1+|t|\,(m+2)(k+1)\min(m+1,k+1)\bigr)}$$
+
+Pour $b$ et $k$ fixés, on obtient donc un coût en $O(1+|t|)$.
+
+**Intérêt de l'adaptation.** La construction générale par sous-ensembles donne $2^{|Q|}$ états potentiels. Préparer toute la table risque donc de coûter un temps et un espace exponentiels, même si le filtrage ultérieur est linéaire. Ici, seuls les ensembles rencontrés dans le trie sont calculés, avec un coût total polynomial.
 
 ## Bilan
 
-- **Section 1** : `mystere` calcule le minimum d'une liste d'entiers en $n-1$ appels récursifs terminaux (Q1–Q3), espace $O(n)$ optimal (Q4). Distance de Levenshtein : $d_{i,0}=i$, $d_{0,j}=j$, récurrence $d_{i+1,j+1} = \min(d_{i,j}+\delta,\ d_{i,j+1}+1,\ d_{i+1,j}+1)$ (Q5–Q6), calcul par mémoïsation en $O(mn)$ (Q7–Q9). Tout alignement optimal se décompose en blocs entre symboles identiques appariés, avec $k = \sum_i \max(|b_i|,|c_i|)$ (Q10).
-- **Section 2** : trie persistant `Node of trie char_map` ; `trie_mem`, `trie_add`, `trie_trim` (élagage) ; un seul exemplaire de `trie_vide` grâce à la persistance (Q17). Filtrage par automate déterministe en $O(|t|)$ (Q21–Q22). La liste des voisins à distance $\le k$ compte $O(m^k)$ mots et se filtre en $O(m^{k+1})$ (Q19).
-- **Section 3** : $\mathrm{dist}(b,c) \le k$ équivaut à l'existence d'un k-script de $c\$$ vers $b\$$ (Q23) ; les transitions d'un tel script se lisent localement sur le suffixe de $b\$$ (Q24–Q25), d'où l'automate non déterministe à états $(p,\kappa)$ (Q26) et `trie_filter` adapté en $O(|t| m^2 k)$, préférable à la déterminisation exponentielle (Q27).
-- **Limites** : la figure 1 (Q11) est illisible dans l'extraction texte ; méthode donnée, limite signalée dans la revue.
+- **Section 1** : `mystere` calcule le minimum d'une liste d'entiers en $\max(0,n-1)$ appels récursifs terminaux (Q1–Q3), espace $O(n)$ optimal (Q4). Distance de Levenshtein : $d_{i,0}=i$, $d_{0,j}=j$, récurrence à trois termes (Q5–Q6), calcul par mémoïsation en $O((m+1)(n+1))$ (Q7–Q9). Tout alignement optimal se décompose en blocs entre symboles identiques appariés, avec $k = \sum_i \max(|b_i|,|c_i|)$ (Q10).
+- **Section 2** : trie persistant `Node of trie char_map` ; `trie_mem`, `trie_add`, `trie_trim` (élagage) ; un seul exemplaire de `trie_vide` partagé par toutes les arêtes terminales (Q17). Filtrage par automate déterministe en $O(1+|t|)$ (Q21–Q22). Pour $k$ fixé, la liste des voisins à distance $\le k$ compte $O(m^k)$ mots et se filtre en $O(m^{k+1})$ (Q19).
+- **Section 3** — La condition $\mathrm{dist}(b,c)\le k$ équivaut à l'existence d'un $k$-script de `c$` vers `b$` (Q23). Les transitions se lisent sur le suffixe de `b$` restant à produire (Q24–Q25). L'automate à états $(s,\kappa)$ (Q26) permet un filtrage en $O(1+|t|)$ à mot brouillé et seuil fixés, sans déterminisation préalable (Q27).

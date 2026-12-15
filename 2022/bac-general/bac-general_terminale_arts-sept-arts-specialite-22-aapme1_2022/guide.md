@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve écrite d’arts plastiques du 11 mai 2022 dure 3 h 30. Le dossier de sept pages réunit quatre œuvres dans l’annexe 1 et une capture d’article avec sa retranscription dans l’annexe 2. Le sujet autorise le matériel graphique sur les supports fournis, dont trois feuilles blanches A4. Un croquis peut préciser le projet d’exposition si le dessin aide à comprendre son organisation.
+L’épreuve écrite d’arts plastiques du 11 mai 2022 dure 3 h 30. Le dossier de sept pages réunit quatre œuvres dans l’annexe 1 et une capture d’article avec sa retranscription dans l’annexe 2. Le sujet autorise le matériel graphique sur les supports fournis, dont trois feuilles blanches A4. Les croquis sont facultatifs en première partie.
 
 La **première partie**, obligatoire et notée sur 12 points, demande une réflexion personnelle et argumentée sur « l’image et son espace de présentation ». Il faut analyser au moins deux œuvres du corpus et mobiliser d’autres œuvres de son choix. Le dossier permet de travailler la relation entre l’image et son support, les dispositifs de présentation, la place du spectateur et la diffusion des œuvres. Le plan proposé exploite les quatre documents. Un choix plus resserré convient aussi si les rapprochements sont précis et les références extérieures développées.
 
-La **deuxième partie**, notée sur 8 points, demande de choisir entre **A**, commenter la dimension spectaculaire d’une triennale à partir de l’annexe 2, et **B**, concevoir une exposition attentive à la lumière et à l’intégrité d’une œuvre de l’annexe 1. Le candidat inscrit le sujet retenu sur sa copie. Un partage possible du temps est de 2 h 05 pour la première partie, 1 h 15 pour l’option choisie et 10 minutes pour la relecture. Le choix des œuvres ou de l’option est plus facile lorsque l’on peut déjà associer à chaque idée une observation ou une décision concrète.
+La **deuxième partie**, notée sur 8 points, demande de choisir entre **A**, commenter la dimension spectaculaire de certaines manifestations artistiques à partir de l’annexe 2, et **B**, concevoir une exposition attentive à la lumière et à l’intégrité d’une œuvre de l’annexe 1. Le candidat inscrit le sujet retenu sur sa copie et rédige une à deux pages. Pour le sujet B, **quelques schémas et croquis doivent accompagner la note d’intention**. Un partage possible du temps est de 2 h 05 pour la première partie, 1 h 15 pour l’option choisie et 10 minutes pour la relecture. Le choix des œuvres ou de l’option est plus facile lorsque l’on peut déjà associer à chaque idée une observation ou une décision concrète.
 
 ## Analyse du sujet
 
@@ -152,9 +154,9 @@ Le chiffre de plus de 50 millions de tonnes par an qualifie le transit des march
 
 #### Solution
 
-- **I — La presse donne à la triennale l’échelle du port.** Associer le titre « hors norme » aux deux nombres successifs. La donnée sur les marchandises situe un port dans une activité qui mobilise des volumes considérables. Le nombre d’artistes suggère une vaste occupation des espaces publics. L’expression « à l’assaut » donne à ce déploiement l’allure d’une conquête. L’image d’ouverture, qui articule formes colorées et architecture, condense l’association annoncée entre art et industrie.
+- **I — La presse donne à la triennale l’échelle du port.** Associer l’expression « hors norme » du titre aux deux nombres successifs. La donnée sur les marchandises situe un port dans une activité qui mobilise des volumes considérables. Le nombre d’artistes suggère une vaste occupation des espaces publics. L’expression « à l’assaut » donne à ce déploiement l’allure d’une conquête. L’image d’ouverture, qui articule formes colorées et architecture, condense l’association annoncée entre art et industrie.
 - **II — Le gigantesque peut transformer un parcours et un point de vue.** Un déploiement dans la ville change les conditions de rencontre entre une œuvre et ses publics. La taille peut agir à distance, puis engager la marche et l’approche. Le collage de JR au Louvre rend sensible cette transformation d’un lieu familier. Dans *The weather project* d’Olafur Eliasson, en 2003, le grand volume du Turbine Hall de la Tate Modern permet d’installer un demi-disque lumineux dont le reflet au plafond complète l’apparence d’un soleil. Ce réemploi de l’échelle d’une ancienne centrale électrique donne un exemple précis d’un espace industriel devenu une condition de l’expérience artistique.
-- **III — L’effet spectaculaire ouvre une enquête sur le lieu.** Les « noces de l’art et de l’industrie » donnent une tonalité favorable à leur rapprochement. Pour examiner la portée critique annoncée sur les mutations contemporaines, il faudrait décrire comment une installation mobilise un matériau, un emplacement ou un usage local. Par exemple, un parcours pourrait faire découvrir des traces du travail portuaire ou confronter le public à l’étendue des flux. Ces pistes découlent de l’extrait et demanderaient l’observation des œuvres pour être vérifiées. La photographie d’en-tête fait circuler l’événement sous la forme d’une image de presse, à une autre échelle que celle vécue sur place.
+- **III — L’effet spectaculaire ouvre une enquête sur le lieu.** Les « noces de l’art et de l’industrie » donnent une tonalité favorable à leur rapprochement. Pour comprendre ce que les œuvres révèlent des mutations contemporaines, il faudrait décrire comment une installation mobilise un matériau, un emplacement ou un usage local. Par exemple, un parcours pourrait faire découvrir des traces du travail portuaire ou confronter le public à l’étendue des flux. Ces pistes découlent de l’extrait et demanderaient l’observation des œuvres pour être vérifiées. La photographie d’en-tête fait circuler l’événement sous la forme d’une image de presse, à une autre échelle que celle vécue sur place.
 
 **Exemple de passage rédigé.** En faisant suivre le tonnage des marchandises du nombre d’artistes, Bétard donne à la triennale un étalon emprunté à l’activité du port. Le passage du chiffre à l’expression « à l’assaut » transforme ensuite l’échelle en récit. Le lecteur est invité à imaginer des œuvres qui investissent la cité. Pour comprendre ce que cette occupation change à Dunkerque, on peut se demander si les interventions révèlent des usages ordinaires de la ville ou composent, le temps d’un parcours, de nouvelles manières de la regarder.
 
@@ -214,21 +216,41 @@ L’**intégrité** engage les matériaux, l’agencement et le fonctionnement d
 
 ```text
                  Mur d’accrochage
-                      Monument
-                         ↑
-                Zone d’observation
-                         ↑
-Entrée → sas → zone de recul → circulation latérale → sortie
-         cartel
+                     Monument
+
+                ── Repère au sol ──
+                  Vue rapprochée ───────┐
+                         ↑              ↓
+                         ↑       Passage latéral
+                         ↑        éclairé au sol
+Entrée → sas → vue d’ensemble à 5 m     ↓
+         cartel                      Sortie
 ```
 
-Le croquis situe deux distances de lecture et le passage vers la sortie. Sur un dessin à la main, des flèches différentes peuvent préciser l’orientation de l’éclairage de salle et celle de la circulation. La position exacte des fixations, des lampes et des câbles est donnée par le montage de l’œuvre.
+**Croquis de face.** Les halos des lampes soulignent les gradins et entourent les trois visages.
+
+```text
+                        (*)
+                    (*) [V] (*)
+                        [ ]
+             (*)     [ ][ ][ ]     (*)
+        (*) [V] (*)  [ ][ ][ ]  (*) [V] (*)
+         (*)[ ][ ]   [ ][ ][ ]   [ ][ ](*)
+      (*)[ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ](*)
+   (*)[ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ](*)
+(*)[ ][ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ][ ](*)
+[ ][ ][ ][ ][ ][ ]   [ ][ ][ ]   [ ][ ][ ][ ][ ][ ]
+
+[ ] Tirage    [V] Portrait    (*) Lampe et halo
+```
+
+Le plan situe deux distances de lecture et le passage vers la sortie. Sur un dessin à la main, des flèches différentes peuvent préciser l’orientation de l’éclairage de salle et celle de la circulation. La position exacte des fixations, des lampes et des câbles est donnée par le montage de l’œuvre.
 
 | Lumière | Effet recherché | Vérification au montage |
 | --- | --- | --- |
 | Lampes de *Monument* | Relier les tirages, faire apparaître les halos et ponctuer les gradins. | Disposition et réglage conformes aux prescriptions de présentation. |
 | Éclairage de la salle | Rendre la circulation lisible et permettre à l’œil de s’adapter. | Visibilité du chemin et des halos depuis les positions d’observation. |
-| Éclairage du cartel | Permettre de lire avant ou après le face-à-face avec l’œuvre. | Confort de lecture dans le sas et maîtrise des apports de lumière vers la salle. |
+| Éclairage du cartel | Permettre de lire le cartel dans le sas d’entrée avant de découvrir l’œuvre. | Confort de lecture dans le sas et maîtrise des apports de lumière vers la salle. |
 
 > [!METHODE]
 > L’éclairement décrit la lumière reçue sur une surface. Pour des photographies, la durée de l’exposition à cette lumière compte aussi. Dans une note d’intention, reliez les mesures prévues à la décision qu’elles permettent de prendre sur l’éclairage et les horaires.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Comment protéger le pilote à près de onze kilomètres sous la surface, puis communiquer avec lui ?** L’épreuve de quatre heures, calculatrice autorisée, fait intervenir quatre modèles distincts. Les résultats de chacun doivent être interprétés à l’échelle de l’expédition.
@@ -17,7 +19,7 @@
 
 **Gestion du temps.** Une répartition possible est de consacrer 45 minutes à la partie I, 20 à la partie II, 30 à la partie III, 45 à la radio et 85 à l’acoustique, avec 15 minutes pour les vérifications. Q1–Q5, Q8–Q9, Q16–Q19 et Q25–Q29 sont des chaînes courtes de résultats de cours. Il est préférable d’aborder la communication même si l’on n’a pas terminé l’estimation du ballast.
 
-**Comment utiliser le guide.** Pour les questions d’initiative, chercher d’abord quelle grandeur peut être éliminée ou mesurée. Pour les lectures graphiques, les graduations de l’extraction ne remplacent pas les tracés : les calculs ci-dessous indiquent précisément quoi mesurer sur un exemplaire illustré.
+**Comment utiliser le guide.** Pour les questions d’initiative, chercher d’abord quelle grandeur peut être éliminée ou mesurée. Repérer sur chaque figure les points ou les dimensions nécessaires au calcul.
 
 ## Partie I — Pression et plongée
 
@@ -122,7 +124,7 @@ $$\boxed{P(z)=P_0-\frac{1}{\chi_T}\ln(1-\rho_0\chi_Tgz)}$$
 | Incompressible | $1{,}092\times10^8\ \mathrm{Pa}$ | environ 3,4 % par défaut |
 | Isotherme, $\chi_T$ constant | $1{,}119\times10^8\ \mathrm{Pa}$ | environ 1,0 % par défaut |
 
-**Pour estimer la charge à un pour cent près, la correction de compressibilité est utile et presque suffisante ; elle ne restitue pas tous les chiffres de la mesure.** En particulier, $\chi_T$ n’a pas de raison de conserver sa valeur de surface. Une amélioration consiste à intégrer $\mathrm dP/\mathrm dz=g\rho(P,T,S)$ avec un profil de température $T(z)$ et de salinité $S(z)$.
+**Le modèle compressible estime la pression à environ 1 % près.** Pour gagner en précision, on peut intégrer $\mathrm dP/\mathrm dz=g\rho(P,T,S)$ avec un profil de température $T(z)$ et de salinité $S(z)$, et laisser la compressibilité varier avec la pression.
 
 ### I.B – Plongée et remontée
 
@@ -135,18 +137,18 @@ $$\boxed{P(z)=P_0-\frac{1}{\chi_T}\ln(1-\rho_0\chi_Tgz)}$$
 
 #### Solution
 
-Les vitesses moyennes sont de bons estimateurs des vitesses limites si les phases d’accélération occupent une faible partie des trajets. On néglige les courants marins, l’action des propulseurs, la variation de densité et, dans un premier calcul, le volume du lest largué. La section frontale est estimée avec le diamètre équivalent, non avec la hauteur de la coque :
+Les vitesses moyennes sont de bons estimateurs des vitesses limites si les phases d’accélération occupent une faible partie des trajets. On néglige les courants marins, l’action des propulseurs, la variation de densité et, dans un premier calcul, le volume du lest largué. La figure 1 montre un véhicule allongé qui se déplace verticalement. On l’assimile à un cylindre dont l’axe est parallèle au mouvement. On estime sa section frontale avec le diamètre équivalent.
 
 $$S=\frac{\pi D_{\rm DC}^2}{4}\simeq3{,}50\ \mathrm{m^2}.$$
 
-Les vitesses en valeur absolue valent $v_d=10\,900/9000\simeq1{,}21\ \mathrm{m\,s^{-1}}$ et $v_r=10\,900/4200\simeq2{,}60\ \mathrm{m\,s^{-1}}$. En notant $A$ la poussée d’Archimède et $F_d,F_r$ les normes des traînées, le bilan des forces donne
+Les vitesses en valeur absolue valent $v_d=10\,900/9000\simeq1{,}21\ \mathrm{m\,s^{-1}}$ et $v_r=10\,900/4200\simeq2{,}60\ \mathrm{m\,s^{-1}}$. On note $M$ la masse initiale, $m_b$ la masse libérée, $A$ la poussée d’Archimède et $F_d,F_r$ les normes des traînées. Le bilan des forces donne
 
 $$\begin{aligned}
 Mg-A&=F_d &&\text{à la descente},\\
 A-(M-m_b)g&=F_r &&\text{à la remontée}.
 \end{aligned}$$
 
-**En additionnant ces deux excès de force motrice, on obtient le poids largué.** Avec la loi de traînée donnée :
+**En additionnant ces deux excès de force motrice, on obtient le poids largué.** On note $C_d$ et $C_r$ les coefficients de traînée à la descente et à la remontée. La loi de traînée donne alors
 
 $$\boxed{m_b=\frac{\rho_0S}{2g}\big(C_dv_d^2+C_rv_r^2\big)}$$
 
@@ -154,7 +156,9 @@ Le résultat numérique exploitable pour tout choix de forme est
 
 $$m_b\simeq(0{,}267\,C_d+1{,}22\,C_r)\ \mathrm t.$$
 
-Le second coefficient est le plus important car la remontée est la plus rapide. Pour situer la masse, une approximation grossière à deux faces peu profilées, avec $C_d\simeq C_r\simeq1{,}1$ comme pour une plaque du document, conduit à **environ $1{,}6\ \mathrm t$**. Le résultat établi est une échelle de masse, non l’identification du vrai $C_x$ du sous-marin : l’abaque dessiné et la silhouette détaillée ne sont pas lisibles dans l’extraction.
+Le cylindre équivalent a un allongement $H_{\rm DC}/D_{\rm DC}\simeq3{,}5$. Dans le cas (c) de la figure 2, le coefficient vaut $0{,}85$ à un allongement de 2 et $0{,}87$ à un allongement de 4. En prenant $C_d\simeq C_r\simeq0{,}87$ pour ce cylindre symétrique, on trouve **environ $1{,}3\ \mathrm t$**. Cette masse représente environ 5 % de la masse d’eau déplacée par le cylindre équivalent, $\rho_0 S H_{\rm DC}\simeq26\ \mathrm t$.
+
+La remontée, plus rapide, contribue davantage à l’estimation. La forme réelle de l’extrémité qui fend l’eau à la remontée est donc particulièrement importante pour préciser cette masse.
 
 > [!METHODE]
 > Pour tester l’hypothèse de poussée inchangée, garder deux volumes déplacés. Si le largage fait perdre un volume $\Delta V$, c’est le poids *apparent* du ballast, $(m_b-\rho_0\Delta V)g$, qui égale la somme des traînées.
@@ -209,7 +213,7 @@ $$i_\ell=\frac{\ln(P_\ell/P_{\mathrm O_2,0})}{\ln q}.$$
 
 Les deux logarithmes sont négatifs, donc le résultat est positif. Le milieu est encore respirable au sens du critère pour $i<i_\ell$. Au rang $N=\lceil i_\ell\rceil$, le seuil est atteint ou franchi ; $N-1$ cycles se terminent strictement au-dessus du seuil.
 
-Pour l’application, le volume intérieur géométrique est $\pi D^3/6\simeq0{,}678\ \mathrm{m^3}$. Si on l’attribue tout entier à l’air, on trouve $V_p/(4V)\simeq1{,}84\times10^{-4}$. Avec $P_{\mathrm O_2,0}\simeq2{,}1\times10^4\ \mathrm{Pa}$ :
+L’habitacle sphérique de la figure 1 a un volume intérieur de $\pi D^3/6\simeq0{,}678\ \mathrm{m^3}$. Si on l’attribue tout entier à l’air, on trouve $V_p/(4V)\simeq1{,}84\times10^{-4}$. Avec $P_{\mathrm O_2,0}\simeq2{,}1\times10^4\ \mathrm{Pa}$ :
 
 $$\boxed{N\simeq5{,}2\times10^3\ \text{inspirations}}$$
 
@@ -283,26 +287,41 @@ Le potentiel à employer est celui du couple de métaux **reliés**. Si seules l
 
 #### Solution
 
-On relève sur le dessin à l’échelle le rayon $a$ et la longueur $\ell$ du cylindre, ainsi que le petit rayon $r$ et le grand rayon $R$ d’un anneau. Les **deux** anneaux offrent ensemble $S_N\simeq8\pi^2rR$, si l’on néglige les portions masquées. Le rapport $S_N/S_A$ ne vaut pas nécessairement un.
+Sur le dessin à l’échelle de la figure 3, le cylindre a un rayon $a\simeq1{,}9\ \mathrm{mm}$ et une longueur exposée $\ell\simeq15\ \mathrm{mm}$. Les rayons extérieur et intérieur d’un anneau valent environ $5{,}8$ et $3{,}0\ \mathrm{mm}$. Leur demi-somme donne $R\simeq4{,}4\ \mathrm{mm}$ et leur demi-différence $r\simeq1{,}4\ \mathrm{mm}$.
+
+En négligeant les portions masquées, on obtient
+
+$$\begin{aligned}
+S_A &= 2\pi a\ell\\
+    &\simeq 1{,}8\ \mathrm{cm^2},\\[2pt]
+S_N &\simeq 8\pi^2rR\\
+    &\simeq 4{,}9\ \mathrm{cm^2}.
+\end{aligned}$$
+
+Le facteur $8\pi^2$ tient compte des deux anneaux. La surface cathodique vaut environ $2{,}7$ fois la surface anodique.
 
 En négligeant les chutes ohmiques, les branches fonctionnent au même potentiel. En régime de corrosion, le courant sortant de la tige est compensé par le courant entrant sur le nickel :
 
 $$S_Aj_{\rm AZ31}(E)+S_Nj_{\rm Ni}(E)=0.$$
 
-Pour la construction, on conserve la branche anodique et on porte en ordonnée $-(S_N/S_A)j_{\rm Ni}(E)$ pour la branche cathodique. Leur intersection donne $E_{\rm corr}$ et l’ordonnée positive $j_A$. Le courant initial vaut $S_Aj_A$.
+Pour la construction, on conserve la branche anodique et on porte en ordonnée $-(S_N/S_A)j_{\rm Ni}(E)$ pour la branche cathodique. Près de $-640\ \mathrm{mV}$, la branche du nickel vaut environ $-8{,}5\times10^{-3}\ \mathrm{A\,cm^{-2}}$.
+
+En multipliant son module par $2{,}7$, on retrouve l’ordonnée de la branche anodique, $j_A\simeq2{,}3\times10^{-2}\ \mathrm{A\,cm^{-2}}$. Le courant initial $S_Aj_A$ vaut donc environ $4{,}1\times10^{-2}\ \mathrm A$.
 
 Par mole de métal, la transformation échange deux moles d’électrons. La charge totale à faire passer est $2\mathcal F\xi_{\max}$. Dans l’approximation où le courant reste égal à sa valeur initiale :
 
 $$\boxed{t_0=\frac{2\mathcal F\xi_{\max}}{S_Aj_A}}$$
 
-En prenant la surface latérale pour $S_A$, la longueur du barreau se simplifie dans le quotient du volume par la surface. La longueur intervient encore indirectement dans le choix du point de fonctionnement, par le rapport des surfaces. La conversion numérique est
+Les dimensions relevées donnent $\xi_{\max}\simeq1{,}2\times10^{-2}\ \mathrm{mol}$ par Q12. On obtient
 
 $$\begin{aligned}
-t_0&=\frac{\mathcal F\rho_{\rm AZ31}a}{M_{\rm AZ31}j_A}\\
-&\simeq19{,}1\ \mathrm h\ \frac{a}{1\ \mathrm{mm}}\frac{10^{-2}\ \mathrm{A\,cm^{-2}}}{j_A}.
+t_0&\simeq5{,}7\times10^4\ \mathrm s\\
+   &\simeq16\ \mathrm h.
 \end{aligned}$$
 
-Les repères « 1 cm » et « 2 cm » n’identifient pas à eux seuls les dimensions des pièces ; les graduations de la figure 4 ne fixent pas l’intersection. **Il manque donc les lectures nécessaires pour annoncer le délai numérique du dispositif.** Pour le commenter, il faudrait le situer après le temps nécessaire à la mission normale et vérifier qu’il reste, sur l’autonomie annoncée de plus de 50 h en fonctionnement normal, une marge suffisante, notamment les quelque 70 minutes de remontée.
+Avec $S_A=2\pi a\ell$, le quotient de $\xi_{\max}$ par $S_A$ est indépendant de la longueur du barreau. Celle-ci intervient encore dans le choix du point de fonctionnement, par le rapport des surfaces.
+
+**L’ordre de grandeur du délai est la dizaine d’heures.** Il dépasse largement les 2 h 30 de descente et laisse la place aux 70 minutes de remontée dans les 50 h d’autonomie annoncées pour le contrôle d’atmosphère en fonctionnement normal. Cette marge suppose que le contrôle d’atmosphère reste alimenté.
 
 > [!METHODE]
 > Dans une pile à électrodes inégales, comparer des ampères à des ampères. Le croisement brut des densités donnerait le bon potentiel seulement à surfaces actives égales.
@@ -381,9 +400,9 @@ Dans le milieu de perméabilité $\mu_0$, l’équation est
 
 $$\nabla\times\vec B=\mu_0\left(\vec j+\epsilon\,\partial_t\vec E\right).$$
 
-Le premier terme dans la parenthèse est le courant de conduction volumique $\gamma\vec E$. Le second est le courant de déplacement volumique. Pour une amplitude électrique donnée, le rapport des amplitudes déplacement/conduction vaut
+Le premier terme dans la parenthèse est la densité de courant de conduction $\gamma\vec E$. Le second est la densité de courant de déplacement $\epsilon\,\partial_t\vec E$. Pour une amplitude électrique donnée, le rapport des amplitudes déplacement/conduction vaut
 
-$$\frac{j_{\rm déplacement}^{\rm amp}}{j_{\rm conduction}^{\rm amp}}=\frac{\epsilon\omega}{\gamma}.$$
+$$\frac{j_{\text{déplacement}}^{\text{amp}}}{j_{\text{conduction}}^{\text{amp}}}=\frac{\epsilon\omega}{\gamma}.$$
 
 L’égalité se produit à la pulsation
 
@@ -549,7 +568,7 @@ La continuité de la pression doit être satisfaite non seulement à l’origine
 
 #### Solution
 
-Une onde de vecteur d’onde $\vec k$ et de pulsation $\omega$ a pour valeurs propres du laplacien et de la dérivée temporelle seconde $-\|\vec k\|^2$ et $-\omega^2$. L’équation d’onde impose donc $\|\vec k\|=\omega/c$.
+Pour une onde plane harmonique de vecteur d’onde $\vec k$, le laplacien multiplie l’onde par $-\|\vec k\|^2$. La dérivée temporelle seconde la multiplie par $-\omega^2$, où $\omega$ est sa pulsation. L’équation d’onde impose donc $\|\vec k\|=\omega/c$.
 
 La pulsation est la même pour les trois ondes à cette interface fixe. L’incidente et la réfléchie se propagent toutes deux dans le milieu 1 :
 
@@ -667,7 +686,7 @@ $$\boxed{\theta_{0,\max}=\arcsin\!\left(\frac{c_0}{c_{\max}}\right)}$$
 
 On prend un angle inférieur à cette limite pour ne pas rencontrer de tangente horizontale avant le fond. Si le maximum est au fond, l’égalité décrit un rayon qui atteint le fond tangentiellement.
 
-**Lecture à effectuer.** Lire l’abscisse de la courbe à $z=0$, puis sa plus grande abscisse sur toute la colonne, et former leur rapport dans cet ordre. Dans l’extraction, le fait qu’une graduation porte la valeur 1650 ne signifie pas que la courbe prend cette valeur à $H$ ; la valeur numérique de l’angle n’est donc pas restituable.
+Sur la figure 6, l’abscisse de la courbe vaut environ $1545\ \mathrm{m\,s^{-1}}$ à la surface. Elle atteint son maximum d’environ $1650\ \mathrm{m\,s^{-1}}$ au fond. Leur rapport donne **$\theta_{0,\max}\simeq69{,}5^\circ$**.
 
 ### Q36
 > [!INDICATION]
@@ -719,9 +738,7 @@ avec
 
 $$a_1=\frac{c_h-c_0}{1000\ \mathrm m}.$$
 
-Dans le modèle usuel d’une couche de surface chaude au-dessus d’un minimum de célérité, la pente supérieure est négative. Elle s’exprime en $\mathrm{s^{-1}}$ lorsque $c$ est en $\mathrm{m\,s^{-1}}$ et $z$ en mètres.
-
-**Étalonnage de la lecture.** Une division horizontale vaut $U=50\ \mathrm{m\,s^{-1}}$. Si le déplacement algébrique de la courbe est de $d_1$ divisions, la pente est $0{,}050\,d_1\ \mathrm{s^{-1}}$. La valeur $1{,}55\ \mathrm{km\,s^{-1}}$ issue de Q28 fixe une échelle utile pour la célérité. Elle ne permet pas de déterminer la variation sur les mille premiers mètres : celle-ci doit être lue sur le tracé, absent du texte.
+Sur la figure 6, $c_0\simeq1545\ \mathrm{m\,s^{-1}}$ et $c_h\simeq1482\ \mathrm{m\,s^{-1}}$. La diminution de célérité sur les mille premiers mètres donne **$a_1\simeq-6{,}3\times10^{-2}\ \mathrm{s^{-1}}$**. Avec $z$ en mètres, cette droite donne $c(z)\simeq1545-0{,}063\,z$ en $\mathrm{m\,s^{-1}}$.
 
 ### Q40
 > [!INDICATION]
@@ -737,11 +754,7 @@ avec
 
 $$a_2=\frac{c(H)-c_h}{9900\ \mathrm m}.$$
 
-Sur la branche profonde croissante, le signe est positif. En notant $d_2=[c(H)-c_h]/U$ le déplacement sur l’axe des célérités en divisions de $50\ \mathrm{m\,s^{-1}}$, on a
-
-$$a_2=5{,}05\times10^{-3}d_2\ \mathrm{s^{-1}}.$$
-
-L’intervalle de profondeur n’est pas $10{,}9\ \mathrm{km}$, puisque la branche ne commence pas à la surface. Comme en Q39, il manque les abscisses des points **de la courbe** pour achever l’évaluation numérique.
+Entre le minimum et le fond, la figure 6 donne une augmentation de célérité de $1650-1482\simeq168\ \mathrm{m\,s^{-1}}$. Répartie sur $9900\ \mathrm m$, elle donne **$a_2\simeq1{,}7\times10^{-2}\ \mathrm{s^{-1}}$**. Avec $z$ en mètres, la droite raccordée s’écrit $c(z)\simeq1482+0{,}017(z-1000)$ en $\mathrm{m\,s^{-1}}$. Le tracé se rapproche de cette droite après le voisinage du minimum.
 
 ### Q41
 > [!INDICATION]
@@ -763,7 +776,14 @@ $$\boxed{R_1=\frac{c_0}{|a_1|\,|\sin\theta_0|}}$$
 
 $$\boxed{R_2=\frac{c_0}{|a_2|\,|\sin\theta_0|}}$$
 
-**Une courbe plane à courbure constante non nulle est un arc de cercle.** Si la pente change de signe à $h$, le premier arc se courbe dans le sens opposé au second. Ils ont la même tangente au raccord : la continuité de $c$ y assure celle de l’angle par Q33. Si l’on tend vers une pente nulle ou un départ vertical, le rayon de courbure tend vers l’infini, c’est-à-dire vers le cas rectiligne.
+Pour obtenir le centre du cercle dans une couche, notons $a$ la pente de $c(z)$ et posons $b=a\sin\theta_0/c_0$. En dérivant l’invariant, on obtient $\mathrm d(\sin\theta)/\mathrm dz=b$. Comme $\mathrm dx/\mathrm dz=\tan\theta$, il vient $\mathrm d(\cos\theta)/\mathrm dz=-b\tan\theta$. Les coordonnées
+
+$$\begin{aligned}
+x_c&=x+\frac{\cos\theta}{b},\\
+z_c&=z-\frac{\sin\theta}{b}
+\end{aligned}$$
+
+ont donc des dérivées nulles par rapport à $z$. Chaque point du trajet est à distance $1/|b|$ de ce point fixe par l’identité $\sin^2\theta+\cos^2\theta=1$. **Le trajet est un arc de cercle dans chaque couche.** Si la pente change de signe à $h$, le premier arc se courbe dans le sens opposé au second. Ils ont la même tangente au raccord : la continuité de $c$ y assure celle de l’angle par Q33. Si l’on tend vers une pente nulle ou un départ vertical, le rayon de courbure tend vers l’infini, c’est-à-dire vers le cas rectiligne.
 
 ### Q42
 > [!INDICATION]
@@ -784,7 +804,7 @@ Plus précisément, $X=\int_0^H\tan\theta(z)\,\mathrm dz$. La fonction intégré
 
 $$\boxed{\sin|\theta_0|=\frac{c_0}{c(z_*)}\sin\alpha\ \le\ \frac{c_0}{c_{\min}}\sin\alpha}$$
 
-**Choix pour une estimation : $|\theta_0|\lesssim6^\circ$.** Cette marge convient dès que le rapport $c_0/c_{\min}$ ne dépasse pas $1{,}14$ environ. C’est raisonnable pour des célérités regroupées à l’échelle indiquée, autour de $1{,}5\ \mathrm{km\,s^{-1}}$. La borne littérale permet de vérifier ce choix sur le profil complet ; le chiffre $6^\circ$ n’est pas une lecture angulaire de la figure.
+Sur la figure 6, le minimum vaut environ $1482\ \mathrm{m\,s^{-1}}$ au voisinage de $1000\ \mathrm m$, d’où $c_0/c_{\min}\simeq1{,}043$. La borne sur l’angle de départ est d’environ $5{,}47^\circ$. **On retient $6^\circ$ comme majorant.**
 
 ### Q43
 > [!INDICATION]
@@ -797,23 +817,23 @@ $$\boxed{\sin|\theta_0|=\frac{c_0}{c(z_*)}\sin\alpha\ \le\ \frac{c_0}{c_{\min}}\
 
 Pour $\theta_b=6^\circ$, on a $1/\sin\theta_b\simeq9{,}57$. Les expressions à évaluer sont donc $R_1=9{,}57c_0/|a_1|$ et $R_2=9{,}57c_0/|a_2|$. Pour un angle de départ plus petit, les rayons seraient encore plus grands.
 
-Les coefficients numériques peuvent être calculés sans attribuer de fausses coordonnées à la courbe. Avec $c_*=1{,}55\times10^3\ \mathrm{m\,s^{-1}}$ comme référence et les déplacements $d_1,d_2$ en divisions horizontales de Q39–Q40 :
+Les pentes de Q39–Q40 donnent
 
-$$\boxed{R_1(\theta_b)\simeq\frac{3{,}0\times10^2\ \mathrm{km}}{|d_1|}\frac{c_0}{c_*}}$$
+$$\boxed{R_1(\theta_b)\simeq2{,}3\times10^2\ \mathrm{km}}$$
 
-$$\boxed{R_2(\theta_b)\simeq\frac{2{,}9\times10^3\ \mathrm{km}}{|d_2|}\frac{c_0}{c_*}}$$
+$$\boxed{R_2(\theta_b)\simeq8{,}7\times10^2\ \mathrm{km}}$$
 
-Pour une variation d’une à quelques divisions sur chaque branche, cela représente de très grands rayons par rapport aux épaisseurs de $1$ et $9{,}9\ \mathrm{km}$. Le changement d’angle sur un arc est le rapport de sa longueur à son rayon ; il reste donc faible. Les deux valeurs numériques individuelles ne peuvent être rétablies sans les pentes du tracé.
+Le changement d’angle sur un arc est le rapport de sa longueur à son rayon. Pour ce rayon quasi vertical, les longueurs des arcs sont proches des épaisseurs des couches. À $6^\circ$ d’incidence, les changements d’angle valent en module environ $0{,}24^\circ$ et $0{,}65^\circ$ dans les deux couches.
 
 **Orientation : viser vers le sous-marin, à environ $5^\circ$ de la verticale descendante.** Un pointage rectiligne est une bonne première approximation, non une condition exacte. En effet, pour de petits angles exprimés en radians, Q33 donne $\tan\theta(z)\simeq[c(z)/c_0]\theta_0$. En imposant le bon déport, on obtient l’amélioration
 
 $$\boxed{\theta_0\simeq\frac{c_0X}{\displaystyle\int_0^H c(z)\,\mathrm dz}}$$
 
-Avec les deux portions affines, l’intégrale se calcule comme la somme des aires de deux trapèzes. Cette formule montre que, pour le pointage, c’est la **célérité moyenne sur la profondeur** qui importe au premier ordre, et non la seule célérité au fond.
+Avec les deux portions affines, l’intégrale se calcule comme la somme des aires de deux trapèzes. La **célérité moyenne sur la profondeur** vaut environ $1561\ \mathrm{m\,s^{-1}}$. La formule donne alors un angle d’environ $5{,}2^\circ$.
 
 ## Bilan
 
 - **Identifier ce qui se conserve.** En Q7, les deux bilans éliminent la poussée ; en Q9, un bilan de matière porte sur un cycle entier ; en Q14, les deux courants totaux se compensent ; en Q33, la stratification conserve la lenteur tangentielle.
 - **Comparer des grandeurs de même nature.** Pression partielle et pression totale, courant et densité de courant, amplitude et flux d’énergie conduisent à des résultats différents. Les unités et un retour à la définition évitent chacune de ces confusions.
 - **Vérifier une approximation avec une échelle.** Le paramètre $\chi_T\rho_0gz$ contrôle le calcul de pression ; le rapport $\omega/\omega_c$ contrôle l’équation de diffusion ; le rapport longueur d’arc/rayon de courbure contrôle l’approximation de visée directe.
-- **Rendre une estimation vérifiable.** Un coefficient de traînée supposé doit être annoncé ; un délai galvanique demande un point de fonctionnement ; une pente de profil nécessite deux points du tracé. Une formule avec son facteur numérique et la lecture manquante est plus informative qu’un nombre sans justification.
+- **Rendre une estimation vérifiable.** Justifier le coefficient de traînée par la géométrie retenue. Pour le délai galvanique, lire le point de fonctionnement après pondération des courbes. Pour une pente, indiquer les deux points lus sur le profil.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : À quelles conditions le sport peut-il encore transformer la participation à une activité commune en liens durables et en une place reconnue dans la société ?
 
 Le 12 juillet 1998, la victoire de l’équipe de France en Coupe du monde de football, au Stade de France à Saint-Denis, est célébrée dans tout le pays. Des joueurs aux parcours différents sont associés à une même réussite collective. La fête rend visible un sentiment d’appartenance dont on peut interroger la durée. Le sport désigne ici les activités physiques réglées, du loisir à la compétition. L’intégration sociale est le processus par lequel une personne noue des liens, apprend des usages communs et trouve une place reconnue dans un collectif. Dans la France du début des années 2020, le mot « encore » invite à confronter une promesse ancienne aux conditions actuelles de pratique. À quelles conditions le sport peut-il encore transformer la participation à une activité commune en liens durables et en une place reconnue dans la société ? Il faut examiner ce que les pratiquants construisent ensemble, puis les obstacles qu’ils rencontrent et les moyens d’agir sur ces obstacles.

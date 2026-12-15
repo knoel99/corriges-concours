@@ -1,14 +1,18 @@
-# ENS de Lyon Séries LA/LV/SH (A/L) — Géographie (oral) 2022 · Corrigé
+# ENS de Lyon Série Sciences humaines (A/L) — Géographie (oral) 2022 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le recueil de géographie de la **série Sciences humaines** rassemble **49 tirages indépendants**. Chacun associe une carte topographique de l’IGN au 1/25 000 à un autre document. Pour 17 tirages, il s’agit d’une édition ancienne au 1/50 000. Les 32 autres confrontent la feuille à un éclairage thématique. Les repères Q1 à Q49 suivent l’ordre des tirets du recueil, de Saint-Omer à Toulon. Chaque commentaire se suffit à lui-même.
+Le recueil rassemble **49 tirages indépendants** de l’oral de géographie de la **série Sciences humaines, spécialité histoire et géographie**. Chacun associe une carte topographique de l’IGN au 1/25 000 à un autre document. Pour 17 tirages, il s’agit d’une édition ancienne au 1/50 000. Les 32 autres confrontent la feuille à un éclairage thématique. Les repères Q1 à Q49 suivent l’ordre des tirets du recueil, de Saint-Omer à Toulon. Chaque commentaire se suffit à lui-même. [Programme officiel de la session 2022](https://www.enseignementsup-recherche.gouv.fr/fr/bo/21/Hebdo37/ESRS2127855A.htm)
 
-Les cinq pages donnent les intitulés et les références des supports. Les cartes et les pièces d’accompagnement ne sont pas reproduites. Les questions directrices sont proposées pour l’oral. Les commentaires s’appuient sur la géographie des lieux et précisent quels indices permettraient de vérifier l’interprétation. Les millésimes des annexes ne permettent pas de dater les levés de l’IGN.
+Les quatre pages qui suivent la couverture donnent les intitulés et les références des supports. Le recueil ne reproduit ni les feuilles de l’IGN ni les pièces d’accompagnement. Les questions directrices sont proposées pour l’oral. Les commentaires s’appuient sur la géographie des lieux et sur les sources des annexes lorsqu’elles ont pu être retrouvées. Les observations qui exigent les supports du tirage restent à vérifier sur ceux-ci. Les millésimes des annexes ne permettent pas de dater les levés de l’IGN.
+
+Le jury attend un commentaire centré sur la feuille de l’IGN. Il demande de situer le territoire à une échelle plus large, de choisir des exemples localisés et de montrer ce que le document complémentaire apporte à l’analyse. Lorsque les supports le permettent, une mesure ou un ordre de grandeur précise la démonstration. [Rapport du jury 2022, épreuve orale, p. 13–14](https://www.ens-lyon.fr/sites/default/files/2022-11/G%C3%A9ographie%202022.pdf#page=13)
 
 ## Série Sciences humaines
 
@@ -19,11 +23,11 @@ Les cinq pages donnent les intitulés et les références des supports. Les cart
 
 *Pourquoi faut-il à la fois drainer le marais audomarois et limiter la pression sur les ressources en eau ?*
 
-Au débouché de l’Aa dans la plaine flamande, Saint-Omer occupe le bord d’une dépression humide. Depuis les hauteurs de l’Artois, on descend vers la ville puis vers les terres basses du marais audomarois. La faiblesse de la pente y ralentit l’écoulement. Autour de Clairmarais, les fossés qui bordent les parcelles maraîchères permettent de régler le niveau de l’eau. Les maraîchers empruntent aussi ces voies d’eau pour rejoindre leurs parcelles. Cette campagne très aménagée dépend du maintien d’un niveau compatible avec les cultures.
+Au débouché de l’Aa dans la plaine flamande, Saint-Omer occupe le bord d’une dépression humide. Depuis les hauteurs de l’Artois, on descend vers la ville puis vers les terres basses du marais audomarois. La faiblesse de la pente y ralentit l’écoulement. Autour de Clairmarais, les fossés qui bordent les parcelles maraîchères permettent de régler le niveau de l’eau. Les voies d’eau assuraient autrefois l’essentiel de la desserte des parcelles maraîchères. Des chemins et des ponts permettent désormais aux engins agricoles d’accéder à une partie d’entre elles. Cette campagne très aménagée dépend du maintien d’un niveau compatible avec les cultures. [Étude de la réserve de biosphère, 2019, p. 39](https://www.mab-france.org/workspace/uploads/mab/documents/doc-3-rozanes-c-2019-marais-audomarois.pdf#page=41)
 
 Une seconde géographie se dessine en profondeur. La craie fissurée de l’Artois emmagasine une partie des précipitations infiltrées. La nappe contribue au débit des cours d’eau et fournit une ressource pour l’alimentation des populations et les activités industrielles, notamment dans la vallée vers Arques. Un captage peut donc desservir des usagers éloignés du point de prélèvement.
 
-Le schéma d’aménagement et de gestion des eaux (SAGE) permettrait de distinguer origine de l’eau, usages et volumes. Des prélèvements souterrains importants en amont pourraient réduire les apports au marais en période de basses eaux. **L’abondance d’eau en surface coexiste avec une dépendance à la recharge de la nappe à l’échelle du bassin.**
+Le schéma d’aménagement et de gestion des eaux (SAGE) publié en 2013 signale une concentration des prélèvements dans la basse vallée de l’Aa et le nord de l’Audomarois. Il indique environ 28 millions de mètres cubes prélevés en 2007 pour l’eau potable sur le territoire étudié, avec des transferts vers les régions de Dunkerque et de Lille. En période de basses eaux, l’effet d’un captage sur les apports au marais dépend de sa position dans le bassin et de ses liens avec les cours d’eau. **L’abondance d’eau en surface coexiste avec une dépendance à la recharge de la nappe à l’échelle du bassin.**
 
 ### Q2
 #### Solution
@@ -36,7 +40,7 @@ De part et d’autre de la vallée de la Meuse, le Mort-Homme, sur la rive gauch
 
 La guerre a changé la destination de terres autrefois habitées et cultivées. Dans les secteurs les plus bouleversés de la zone rouge, le boisement a succédé à la destruction de villages et de champs. À Fleury-devant-Douaumont, la persistance du nom d’un village détruit rappelle cette rupture. Sous les arbres, les formes du terrain gardent la mémoire des combats. Les chemins et lieux de mémoire ouvrent une partie de la forêt aux visiteurs.
 
-En 2018, l’Office national des forêts (ONF) signale une crise régionale. Chez l’épicéa, la sécheresse fragilise les arbres et favorise les attaques de scolytes sous l’écorce. Pour localiser le risque, il faudrait croiser les peuplements sensibles avec les foyers recensés. En enlevant les arbres infestés, les forestiers dégagent des vues sur les anciens champs de bataille. La circulation des engins de débardage peut en revanche altérer les microreliefs que le boisement a contribué à préserver. **L’histoire du reboisement lie ici le renouvellement des arbres à la conservation d’un paysage historique.**
+En 2018, l’Office national des forêts (ONF) signale une crise régionale. Les épicéas de plaine, plantés dans la zone rouge à partir de 1923, sont particulièrement vulnérables. La chaleur favorise la pullulation du scolyte typographe et la sécheresse affaiblit les arbres. Dans le périmètre de l’agence de Verdun, la plaquette signale environ 5 600 hectares de peuplements d’épicéas touchés à des degrés divers. Pour localiser les dégâts sur la feuille, il faudrait croiser les peuplements sensibles avec les foyers recensés. Les coupes sanitaires et l’enlèvement du bois peuvent ouvrir des vues sur les anciens champs de bataille. La circulation des engins de débardage peut en revanche altérer les microreliefs que le boisement a contribué à préserver. **L’histoire du reboisement lie ici le renouvellement des arbres à la conservation d’un paysage historique.**
 
 ### Q3
 #### Solution
@@ -49,7 +53,7 @@ Le Vizézy donne un axe de lecture d’ouest en est. Il descend des monts du For
 
 Le noyau resserré autour de la butte du Calvaire et de la collégiale Notre-Dame-d’Espérance forme un premier repère. En direction de Savigneux, à l’est, le terrain plus plat et la voie ferrée offrent d’autres conditions d’implantation. Grands bâtiments accessibles par la route et maisons individuelles avec jardin y trouvent plus aisément de l’espace que dans la trame serrée du centre.
 
-En orientant la photographie municipale de 2013 grâce au cours du Vizézy et aux grands édifices, on pourrait distinguer les façades jointives du centre des constructions isolées sur leurs parcelles. Une photographie unique laisse ouverte la question de la date d’apparition de ces quartiers. La question décisive est celle des liaisons à travers la voie ferrée entre Montbrison et Savigneux. **La ville tire sa centralité du contact entre monts et plaine, tandis que son extension vers la plaine déborde le cadre communal.**
+Le dossier patrimonial municipal de 2013 permet de repérer le centre dense et les boulevards qui reprennent le tracé de l’ancienne enceinte. Sur le cliché du tirage, le Vizézy et les grands édifices permettraient d’orienter la vue. Dans son emprise, on chercherait le contraste entre îlots au bâti jointif et constructions isolées sur leurs parcelles. Une photographie unique laisse ouverte la question de la date d’apparition de ces quartiers. La question décisive est celle des liaisons à travers la voie ferrée entre Montbrison et Savigneux. **La ville tire sa centralité du contact entre monts et plaine, tandis que son extension vers la plaine déborde le cadre communal.** [Rapport patrimonial de Montbrison, 2013, p. 12–13](https://ville-montbrison.fr/production/wp-content/uploads/2015/07/AVAP_Rapport_Presentation.pdf#page=14)
 
 ### Q4
 #### Solution
@@ -62,7 +66,7 @@ Entre Souillac et le Périgord noir, les méandres de la Dordogne ménagent des 
 
 Une exploitation qui propose la vente de ses produits ou un séjour à la ferme peut capter une partie des dépenses des visiteurs. La proximité d’un itinéraire entre Sarlat et la rivière, la possibilité de franchir celle-ci et la signalisation comptent alors autant que la proximité à vol d’oiseau. La ferme elle-même peut devenir une destination et attirer des visiteurs sur le plateau.
 
-Le catalogue organise cette mise en relation. Pour apprécier sa portée, il faudrait situer les adhérents par rapport aux axes et aux bourgs dans la seule partie couverte par l’édition départementale. Souillac se trouve dans le Lot. **L’accueil agricole peut diffuser les retombées du tourisme, mais la limite du catalogue introduit sa propre discontinuité dans une vallée fréquentée de part et d’autre.**
+Le catalogue organise cette mise en relation. Dans la rubrique du Sarladais, il rapproche des lieux de visite comme Beynac de fermes proposant un accueil, par exemple les campings associés à des noyeraies à Borrèze et à Groléjac. Pour apprécier la portée de cette mise en réseau, il faudrait situer les adhérents par rapport aux axes et aux bourgs dans la seule partie couverte par l’édition départementale. Souillac se trouve dans le Lot. **L’accueil agricole peut diffuser les retombées du tourisme, mais la limite du catalogue introduit sa propre discontinuité dans une vallée fréquentée de part et d’autre.**
 
 ### Q5
 #### Solution
@@ -73,7 +77,7 @@ Le catalogue organise cette mise en relation. Pour apprécier sa portée, il fau
 
 Dans le Quercy, le causse de Gramat est un plateau calcaire. L’eau chargée en dioxyde de carbone dissout la roche le long des fissures. Des dépressions fermées, les dolines, concentrent le ruissellement et des matériaux fins. L’eau s’infiltre et élargit des conduits souterrains. Le faible développement des écoulements de surface s’accorde ainsi avec un travail intense de l’eau.
 
-L’Alzou donne à cette organisation une expression spectaculaire. De Gramat à Rocamadour, sa vallée entaille le plateau. Des pertes peuvent détourner une partie du débit vers le sous-sol. L’ampleur de la gorge résulte d’une longue histoire d’incision et dépasse ce que laisserait attendre le débit visible en saison sèche. Les paysages retenus par le conseil d’architecture, d’urbanisme et de l’environnement (CAUE) du Lot seraient à situer entre fond de vallée, escarpement et surface du causse.
+L’Alzou donne à cette organisation une expression spectaculaire. De Gramat à Rocamadour, sa vallée entaille le plateau. Des pertes peuvent détourner une partie du débit vers le sous-sol. L’ampleur de la gorge résulte d’une longue histoire d’incision et dépasse ce que laisserait attendre le débit visible en saison sèche. La publication du conseil d’architecture, d’urbanisme et de l’environnement (CAUE) du Lot distingue les gorges des vallées sèches, dont l’écoulement de surface s’est reporté dans le sous-sol. Elle montre aussi des lapiaz, des rainures de dissolution dans le calcaire affleurant du plateau.
 
 À Rocamadour, le bourg et les sanctuaires s’étagent contre la paroi, sous le château. L’accueil des visiteurs gagne aussi le rebord du plateau, où l’espace est moins compté. **Le karst organise à la fois la circulation souterraine de l’eau et un remarquable étagement des usages en surface.**
 
@@ -88,7 +92,7 @@ Au sud d’Oloron-Sainte-Marie, les gaves d’Aspe et d’Ossau drainent deux va
 
 La route du Somport relie la vallée d’Aspe à l’Aragon vers Jaca. Ouvert en 2003, le tunnel routier évite la montée finale au col et réduit l’exposition de la traversée aux conditions hivernales. En Ossau, l’itinéraire du Pourtalet conserve un franchissement routier d’altitude. Le contraste est aussi sensible entre modes de transport. La reprise du service ferroviaire d’Oloron à Bedous en 2016 dessert une partie de la vallée d’Aspe sans rétablir la continuité ferroviaire vers Canfranc. Le rapprochement des deux vallées fait ressortir l’effet propre de l’ouvrage.
 
-En aval du tunnel, les véhicules empruntent encore la route de vallée. Une liaison internationale plus commode peut donc renforcer les nuisances près des habitations sans procurer autant d’arrêts dans les bourgs. Le débat s’éclaire en distinguant transporteurs, riverains et activités d’accueil. **Le gain de continuité à travers la chaîne reporte une partie des enjeux sur les accès au tunnel.**
+En aval du tunnel, les véhicules empruntent encore la RN 134. Les promoteurs de l’ouvrage y voyaient un axe de désenclavement et une source de retombées économiques. Des associations et des habitants redoutaient le bruit et la pollution dans les villages traversés. Certains opposaient au projet routier la réouverture de la ligne Pau–Canfranc. Pour situer le débat sur la feuille, suivre la RN 134 de l’entrée du tunnel aux bourgs en aval et comparer ce parcours au tracé ferroviaire. **Le gain de continuité à travers la chaîne reporte une partie des enjeux sur les accès au tunnel.** [Étude historique du conflit](https://www.isige-alumni.mines-paristech.fr/fichiers/griffe-ours-2.pdf#page=2)
 
 ### Q7
 #### Solution
@@ -101,7 +105,7 @@ Sur l’Ill, à proximité du débouché du Giessen dans la plaine d’Alsace, S
 
 Au sud-est de Sélestat, l’Ill*Wald associe forêt alluviale, prairies et cours d’eau. La circulation de l’eau renouvelle les conditions dont dépendent ces milieux. Les champs d’expansion des crues peuvent aussi retenir temporairement une partie des eaux. La route à travers la plaine et les accès depuis la ville mettent en relation des espaces qui répondent à des calendriers d’usage différents.
 
-Le dépliant de la réserve permettrait de confronter les limites de protection aux continuités hydrauliques et aux chemins ouverts au public. Une modification du drainage en dehors du périmètre pourrait agir jusque dans la réserve. **Préserver l’Ill*Wald implique de conserver les échanges d’eau qui relient la ville, les prairies et la forêt.**
+Le dépliant de la réserve présente un périmètre d’environ 1 850 hectares et souligne le rôle de la fauche dans le maintien des prairies. Sa carte permet de confronter les limites de protection aux continuités hydrauliques. Une modification du drainage en dehors du périmètre pourrait agir jusque dans la réserve. **Préserver l’Ill*Wald implique de conserver les échanges d’eau qui relient la ville, les prairies et la forêt.**
 
 ### Q8
 #### Solution
@@ -114,7 +118,7 @@ Sur la rive nord du golfe du Morbihan, Vannes s’est développée au contact d�
 
 La gare au nord du centre et la route nationale 165, sur l’axe Nantes–Lorient, donnent à l’agglomération une orientation terrestre. Vers l’ouest, l’intervalle entre Vannes et Ploeren permet de rechercher de grandes emprises d’activités liées à la desserte routière. Vers le sud, la presqu’île de Conleau offre un autre type de contact avec le golfe, lié aux loisirs et à l’habitat.
 
-Comparer le front bâti de part et d’autre de la gare, puis le long de la route de Conleau, permettrait de distinguer deux formes de croissance entre les éditions. Dans un cas, la ville pourrait avoir comblé des espaces libres entre des quartiers existants. Dans l’autre, elle aurait prolongé ses rues vers le golfe. L’état de la marée complique la comparaison des contours littoraux. **Le fond de golfe associe une centralité de portée régionale à une attraction résidentielle et récréative très sélective du rivage.**
+Comparer le front bâti de part et d’autre de la gare, puis le long de la route de Conleau, permettrait de distinguer deux formes de croissance entre les éditions. Dans un cas, la ville pourrait avoir comblé des espaces libres entre des quartiers existants. Dans l’autre, elle aurait prolongé ses rues vers le golfe. Pour comparer le rivage, il faut faire correspondre sur les deux légendes des limites définies de la même façon, par exemple la laisse des plus hautes mers. **Le fond de golfe associe une centralité de portée régionale à une attraction résidentielle et récréative très sélective du rivage.**
 
 ### Q9
 #### Solution
@@ -153,7 +157,7 @@ Du promontoire de Granville aux hauteurs d’Avranches, les points de vue embras
 
 Le passage aux terres cultivées relève aussi de décisions humaines. À l’abri de digues, les polders sont drainés par un réseau de fossés. Leur géométrie régulière contraste avec les chenaux sinueux des prés salés. L’endiguement a soustrait des surfaces à l’action de la marée et modifié la circulation des eaux.
 
-Au pied du Mont, le barrage sur le Couesnon et le pont-passerelle répondent à un autre objectif. Les lâchers d’eau aident à remobiliser les sédiments et le nouvel accès laisse davantage circuler l’eau. L’atlas permettrait de distinguer le secteur concerné des autres rives de la baie. **La recherche d’un caractère maritime autour du Mont coexiste avec le maintien de terres conquises sur la mer.**
+Au voisinage du Mont, les travaux répondent à un autre objectif. Depuis le barrage du Couesnon, près de la Caserne, les lâchers d’eau aident à remobiliser les sédiments. Le pont-passerelle laisse davantage circuler l’eau autour du rocher. L’atlas relie ces travaux au déplacement des parkings en arrière de la Caserne et à la réorganisation de l’accès des visiteurs. **La recherche d’un caractère maritime autour du Mont coexiste avec le maintien de terres conquises sur la mer.**
 
 ### Q12
 #### Solution
@@ -164,9 +168,9 @@ Au pied du Mont, le barrage sur le Couesnon et le pont-passerelle répondent à 
 
 À la sortie du massif vosgien, la Moselle coule vers le nord. Épinal en occupe les deux rives. En aval, à Golbey, le fond de vallée s’élargit et offre des terrains propices à de grandes installations. L’association de la rivière, du canal des Vosges, de la voie ferrée et des routes dessine un couloir de circulation qui déborde les limites municipales.
 
-La papeterie de Golbey permet de relier le site de vallée à une filière industrielle. Elle mobilise de l’eau, de l’énergie et des volumes importants de matières à transformer. À l’échelle de l’usine, ateliers, aires de stockage et accès pour les livraisons consomment de l’espace. À l’échelle régionale, l’industrie du papier met en relation le massif forestier et des circuits de collecte de papiers à recycler.
+La papeterie de Golbey permet de relier le site de vallée à une filière industrielle. Elle mobilise de l’eau, de l’énergie et des volumes importants de matières à transformer. À l’échelle de l’usine, ateliers, aires de stockage et accès pour les livraisons consomment de l’espace. En 2022, la papeterie utilise encore du bois et des papiers récupérés. Le projet de diversification annoncé en 2020, dont les travaux commencent en 2022, prévoit de convertir l’une des deux machines à papier journal à la production de papier pour carton ondulé à partir d’emballages récupérés. Il renforce le rôle des circuits de collecte. [Norske Skog Golbey, projet de diversification](https://norskeskog-golbey.com/norske-skog-golbey-poursuit-les-travaux-pour-son-projet-de-diversification-fev-2023/)
 
-La présentation municipale des zones industrielles servirait à identifier les établissements derrière les grandes emprises de la carte. Près des quartiers habités, le trajet entre une sortie d’usine et un grand axe révèle quels espaces supportent la circulation de desserte. **Golbey constitue un pôle productif de l’agglomération, dont les besoins fonciers et logistiques se lisent à l’échelle de toute la vallée.**
+La présentation municipale identifie la papeterie Norske Skog en zone 3 et distingue d’autres activités, dont celles du bâtiment et de la logistique. Les emprises peuvent être rapportées aux voies de desserte et aux différents quartiers. Près des quartiers habités, le trajet entre une sortie d’usine et un grand axe révèle quels espaces supportent la circulation de desserte. **Golbey constitue un pôle productif de l’agglomération, dont les besoins fonciers et logistiques se lisent à l’échelle de toute la vallée.**
 
 ### Q13
 #### Solution
@@ -192,7 +196,7 @@ Le gave de Pau sépare deux grands ensembles. Au nord, sur la rive droite, le ce
 
 Sur les hauteurs de Jurançon et vers Gan, la vigne s’insère dans une mosaïque de prairies, de bois et d’habitat dispersé. L’ensoleillement et l’écoulement de l’eau sur le versant comptent dans le choix des parcelles. Les pratiques des exploitants et la délimitation de l’appellation contribuent également à sélectionner et à maintenir certains sites.
 
-Pour apprécier cette sélection, il faudrait comparer les unités de terroir du document à la présence effective des vignes et aux alignements de maisons le long des routes de crête. Les vues sur la chaîne pyrénéenne attirent aussi des résidents. **Sur les coteaux proches de Pau, la spécialisation agricole et la demande résidentielle peuvent valoriser les mêmes positions topographiques et entrer en concurrence pour le sol.**
+Le dossier de Lacq Odyssée distingue trois terroirs. Monein se démarque par sa précocité, la Chapelle de Rousse par des conditions plus fraîches, et Lasseube par une influence pyrénéenne plus marquée. Sur la feuille, il faudrait comparer les unités représentées à la présence effective des vignes et aux alignements de maisons le long des routes de crête. Les vues sur la chaîne pyrénéenne attirent aussi des résidents. **Sur les coteaux proches de Pau, la spécialisation agricole et la demande résidentielle peuvent valoriser les mêmes positions topographiques et entrer en concurrence pour le sol.**
 
 ### Q15
 #### Solution
@@ -205,7 +209,7 @@ Pour apprécier cette sélection, il faudrait comparer les unités de terroir du
 
 Les enjeux changent en s’éloignant du pont. Vers Bourgueil, la succession de terres basses, de terrasses cultivées et de versants boisés donne de la profondeur au paysage ligérien. Au sud, l’abbaye de Fontevraud appartient à un vallon en retrait. Entre ces pôles, la continuité des espaces agricoles et les vues depuis les rives participent à la valeur du Val de Loire inscrit au patrimoine mondial en 2000.
 
-Un schéma de cohérence territoriale (SCoT) peut orienter les extensions vers les bourgs équipés et ménager des coupures entre eux. Le guide de 2017 permettrait de préciser les orientations retenues. Préserver un cône de vue vers le château, par exemple, engage aussi les choix de hauteur et d’implantation des bâtiments de la rive opposée. Bourgueil, en Indre-et-Loire, est extérieur au Grand Saumurois. **La cohérence du paysage excède le périmètre de planification et appelle une coordination entre les deux rives et les territoires voisins.**
+Un schéma de cohérence territoriale (SCoT) peut orienter les extensions vers les bourgs équipés et ménager des coupures entre eux. Le SCoT demande de préserver les composantes du paysage culturel ligérien, dont les vues sur le fleuve et le front de Loire de Saumur. Préserver un cône de vue vers le château, par exemple, engage aussi les choix de hauteur et d’implantation des bâtiments de la rive opposée. Bourgueil, en Indre-et-Loire, est extérieur au Grand Saumurois. **La cohérence du paysage excède le périmètre de planification et appelle une coordination entre les deux rives et les territoires voisins.**
 
 ### Q16
 #### Solution
@@ -214,9 +218,9 @@ Un schéma de cohérence territoriale (SCoT) peut orienter les extensions vers l
 
 *Que révèle la diversité des peuplements derrière la continuité apparente de la forêt de Montmorency ?*
 
-Au nord de l’agglomération parisienne, dans le Val-d’Oise, la forêt de Montmorency occupe une butte allongée. Le parcours depuis la vallée de Montmorency, au sud, vers la plaine de France, au nord, traverse des versants habités, des vallons et une surface sommitale boisée. La pente et la nature des terrains ont contribué à différencier les usages. La proximité des quartiers denses donne aux entrées de la forêt un rôle particulier dans les loisirs de proximité.
+Au nord de l’agglomération parisienne, dans le Val-d’Oise, la forêt de Montmorency occupe une butte allongée. Le parcours depuis la vallée de Montmorency, au sud-ouest, vers la plaine de France, à l’est, traverse des versants habités, des vallons et une surface sommitale boisée. La pente et la nature des terrains ont contribué à différencier les usages. La proximité des quartiers denses donne aux entrées de la forêt un rôle particulier dans les loisirs de proximité.
 
-La continuité du couvert recouvre une histoire d’exploitation. Le châtaignier, longtemps conduit en taillis pour produire du bois, donne un exemple de peuplement façonné par les usages. L’ONF peut décrire les parcelles par essence dominante, structure ou âge. Des limites rectilignes épousant des chemins forestiers suggéreraient un découpage de gestion, tandis qu’une succession régulière suivant les versants inviterait à examiner l’effet des sols et de l’humidité.
+La continuité du couvert recouvre une histoire d’exploitation. Le châtaignier, longtemps conduit en taillis pour produire du bois, donne un exemple de peuplement façonné par les usages. La carte des peuplements de l’ONF distingue ainsi les taillis de châtaignier et les futaies sur souche issues de la sélection de tiges dans ces taillis. La même essence occupe donc des peuplements aux structures et aux histoires différentes. Des limites rectilignes épousant des chemins forestiers suggéreraient un découpage de gestion, tandis qu’une succession régulière suivant les versants inviterait à examiner l’effet des sols et de l’humidité.
 
 Le renouvellement d’un peuplement modifie temporairement la lumière, les vues et les possibilités de promenade. Il devient particulièrement sensible près des principaux accès depuis les communes riveraines. **La forêt périurbaine est simultanément un ensemble de parcelles gérées sur le temps long et un espace quotidien pour les citadins.**
 
@@ -229,7 +233,7 @@ Le renouvellement d’un peuplement modifie temporairement la lumière, les vues
 
 Autour du Vieux-Port, la ville dense se déploie entre mer et reliefs. Vers le nord, les bassins portuaires, les voies ferrées et les grandes pénétrantes occupent de vastes emprises. La vallée de l’Huveaune ouvre un couloir d’urbanisation vers Aubagne, à l’est. Au sud, au-delà du Prado, les extensions résidentielles et les équipements universitaires de Luminy atteignent les reliefs calcaires des Calanques. Des quartiers proches à vol d’oiseau peuvent être séparés par un faisceau de voies ou une enceinte résidentielle.
 
-Ces discontinuités de circulation n’épuisent pas la question du logement. En novembre 2018, les effondrements de la rue d’Aubagne, à Noailles, ont révélé la gravité de la dégradation de certains immeubles à proximité immédiate de l’hypercentre. En périphérie, les habitants d’une résidence fermée peuvent disposer d’un accès commode à une voie rapide, tandis que la clôture oblige un voisin à un long détour vers l’arrêt de bus. La même forme urbaine produit alors des effets opposés selon la position des habitants.
+En novembre 2018, les effondrements de la rue d’Aubagne, dans le quartier central de Noailles, ont révélé la gravité de la dégradation de certains immeubles. Le dossier de Dorier et Dario situe aussi des évacuations à Belsunce et à la Belle de Mai, au nord du Vieux-Port. Il relie le manque de logements sociaux abordables au recours des ménages précaires au parc privé dégradé. Les ensembles résidentiels fermés, fréquents notamment dans les quartiers du sud, illustrent une autre forme de fragmentation. Une clôture peut imposer un détour vers un équipement tout proche.
 
 Pour confronter le dossier à l’IGN, il faut distinguer les indicateurs concernant les immeubles de ceux décrivant les ménages ou les quartiers. La taille d’un îlot ne donne pas l’état des logements. **La fragmentation marseillaise combine obstacles aux déplacements et inégalités d’habitat qui traversent aussi les espaces centraux.**
 
@@ -255,9 +259,9 @@ La comparaison des éditions porterait d’abord sur le contact entre Reims et C
 
 À l’ouest de Saint-Étienne, Firminy se situe dans la vallée de l’Ondaine, qui rejoint la Loire vers Unieux. Le fond de vallée a concentré des installations industrielles, la voie ferrée et les axes reliant les villes du bassin stéphanois. La juxtaposition d’usines, de logements ouvriers et de voies de communication a laissé peu de grands terrains libres à proximité du centre.
 
-Dans les années 1950, la municipalité conduite par Eugène Claudius-Petit engage sur les hauteurs le projet de Firminy-Vert. L’implantation d’immeubles collectifs espacés permet de loger de nombreuses familles en libérant du sol pour des espaces verts et des équipements. La Maison de la culture, le stade et l’Unité d’habitation, associés à Le Corbusier, donnent à ce quartier une fonction qui déborde le seul logement.
+Dans les années 1950, la municipalité conduite par Eugène Claudius-Petit engage sur les hauteurs le projet de Firminy-Vert. L’implantation d’immeubles collectifs espacés permet de loger de nombreuses familles en libérant du sol pour des espaces verts et des équipements. L’équipe d’André Sive, Marcel Roux, Charles Delfante et Jean Kling dessine le plan d’ensemble. La Maison de la culture et le stade, dessinés par Le Corbusier, s’organisent autour d’une ancienne carrière à l’articulation entre le nouveau quartier et la ville ancienne. L’Unité d’habitation, aussi conçue par Le Corbusier, se trouve plus haut.
 
-Le document consacré au quartier permettrait d’identifier ces édifices au sein d’une opération collective. Une coupe du fond de vallée à l’Unité d’habitation ferait ressortir l’effort nécessaire pour relier les équipements au reste de la ville. **Firminy-Vert desserre l’habitat industriel en créant une centralité sur le versant, dont l’intégration dépend des chemins qui la relient à la vallée.**
+Le document consacré au quartier éclaire le projet par le diagnostic de 1953. À cette date, environ un logement sur deux à Firminy est dépourvu d’eau courante. L’opération associe l’amélioration des logements, la création d’espaces verts et l’installation de services collectifs. Une coupe du fond de vallée à l’Unité d’habitation ferait ressortir l’effort nécessaire pour relier les équipements au reste de la ville. **Firminy-Vert desserre l’habitat industriel en créant une centralité sur le versant, dont l’intégration dépend des chemins qui la relient à la vallée.**
 
 ### Q20
 #### Solution
@@ -296,7 +300,7 @@ Sur les deux éditions, il faudrait repérer les derniers espaces libres entre l
 
 Les usages se déploient selon des géographies différentes. La pêche relie le port à des lieux de travail au large. La plaisance utilise les abris et les passages entre les pointes. Les marcheurs suivent les sentiers et se concentrent sur les belvédères. À Pen-Hir, le groupe d’îlots des Tas de Pois constitue à la fois un paysage recherché depuis la terre et un habitat pour les oiseaux marins. Plusieurs fréquentations se rencontrent sur l’estran, près des mouillages et aux abords des colonies d’oiseaux.
 
-Créé en 2007, le parc naturel marin d’Iroise offre un cadre pour articuler connaissance des milieux, protection et usages professionnels et récréatifs. Son périmètre doit être confronté au tracé du rivage avant de lui attribuer la gestion d’un site. **L’unité pertinente pour la gestion marine relie des ports, des itinéraires et des habitats qui dépassent les limites communales.**
+Créé en 2007, le parc naturel marin d’Iroise couvre les eaux et l’estran sur la façade ouest de la presqu’île et dans la baie de Douarnenez. Vers le goulet de Brest, sa limite relie la pointe du Grand Minou à celle des Capucins. Le parc repère notamment les herbiers de zostères dans les zones de mouillage pour concilier plaisance et protection des fonds marins. **L’unité pertinente pour la gestion marine relie des ports, des itinéraires et des habitats qui dépassent les limites communales.**
 
 ### Q23
 #### Solution
@@ -305,11 +309,11 @@ Créé en 2007, le parc naturel marin d’Iroise offre un cadre pour articuler c
 
 *Comment une station de haute altitude rend-elle une partie du relief accessible aux skieurs ?*
 
-Dans les Hautes-Pyrénées, Piau-Engaly est établi en haute vallée d’Aure, au sud du massif du Néouvielle, près de l’itinéraire du tunnel d’Aragnouet-Bielsa. À l’échelle régionale, l’accès se fait par la vallée. Pour atteindre la station, il faut quitter l’axe de circulation vers l’Espagne et gagner en altitude par une route qui se termine au pied du domaine.
+Dans les Hautes-Pyrénées, Piau-Engaly est établi en haute vallée d’Aure, au sud du massif du Néouvielle, près de l’itinéraire du tunnel d’Aragnouet-Bielsa. À l’échelle régionale, l’accès se fait par la vallée. Pour atteindre la station, il faut quitter l’axe de circulation vers l’Espagne et gagner en altitude par une route qui se termine au niveau des hébergements et du front de neige.
 
 Autour du front de neige se concentrent les arrivées routières, l’hébergement et les départs de remontées. Au-dessus, la possibilité d’organiser des descentes continues dépend de l’espacement des courbes de niveau, de l’exposition, des replats et des ruptures de pente. Une remontée peut franchir une pente raide que la piste contourne. L’espace utilisé pour le ski résulte donc de la combinaison entre moyens de montée et itinéraires de retour. En remontant le vallon du Badet depuis la station, on pourrait suivre le passage des secteurs desservis par remontée aux espaces de randonnée.
 
-Le support de Skiinfo permettrait de suivre un circuit et de le recaler sur les formes du terrain. La haute altitude favorise la conservation de la neige, avec des différences sensibles selon l’ensoleillement et le vent. **La station équipe une sélection de versants et reste tributaire d’un accès routier et d’un enneigement variables au cours de l’hiver.**
+Le télésiège du Pic de Piau et la Grande Bleue, repérables sur le plan de pistes de Skiinfo, permettent de suivre une montée directe et une descente plus sinueuse vers le secteur du Badet. Pour la saison 2021-2022, le dossier de presse de N’PY indique près de 700 m de dénivelé pour le circuit complet, du sommet du télésiège à la boucle du Badet par la Grande Bleue. L’IGN permet de situer les ruptures de pente sur ce trajet. La haute altitude favorise la conservation de la neige, avec des différences sensibles selon l’ensoleillement et le vent. **La station équipe une sélection de versants et reste tributaire d’un accès routier et d’un enneigement variables au cours de l’hiver.**
 
 ### Q24
 #### Solution
@@ -348,7 +352,7 @@ L’ancienne feuille permettrait de comparer, dans chacun des deux secteurs comm
 
 Entre Soulac et Montalivet, sur une portion boisée du cordon, un recul peut emporter des arbres et déplacer un accès à la plage. À distance égale du rivage, les conséquences changent sur le front urbanisé. À Soulac, logements, voies et réseaux occupent une position fixe à proximité d’une limite mobile. L’évacuation de l’immeuble Le Signal en 2014 illustre la perte d’usage qui peut précéder la disparition physique d’un bâtiment.
 
-Le reportage de 2015 donnerait une échelle locale à cette confrontation en situant le haut de plage par rapport aux constructions. Protéger un point du rivage peut modifier le transit du sable à ses abords. Reculer les installations suppose de disposer de terrains en retrait. **La gestion du risque engage tout un secteur de côte et la localisation future des usages balnéaires.**
+La légende de la photographie de la plage relie l’érosion à la dynamique de l’embouchure de la Gironde, qui influe sur la circulation des sédiments au voisinage de Soulac. À titre de comparaison, la notice d’un autre cliché du même reportage indique environ 200 m entre l’immeuble Le Signal et le rivage en 1967, contre une douzaine de mètres en 2015. Ces valeurs arrondies donnent une diminution de l’ordre de 190 m en près d’un demi-siècle. Protéger un point du rivage peut modifier le transit du sable à ses abords. Reculer les installations suppose de disposer de terrains en retrait. **La gestion du risque engage tout un secteur de côte et la localisation future des usages balnéaires.**
 
 ### Q27
 #### Solution
@@ -357,11 +361,11 @@ Le reportage de 2015 donnerait une échelle locale à cette confrontation en sit
 
 *Pourquoi la crue de l’Ouvèze du 22 septembre 1992 a-t-elle pris à Vaison-la-Romaine les dimensions d’une catastrophe urbaine ?*
 
-À l’échelle de la feuille, les eaux descendues des reliefs qui bordent les plaines du Comtat empruntent plusieurs vallées. Carpentras est sur l’Auzon et Vaison sur l’Ouvèze. En amont du passage de Vaison, le bassin de l’Ouvèze s’étend dans les Baronnies. Lors de pluies méditerranéennes intenses, les pentes des versants et la convergence rapide des écoulements peuvent faire monter brutalement les eaux bien au-delà du chenal ordinaire.
+À l’échelle de la feuille, les eaux descendues des reliefs qui bordent les plaines du Comtat empruntent plusieurs vallées. Carpentras est sur l’Auzon et Vaison sur l’Ouvèze. En amont du passage de Vaison, le bassin de l’Ouvèze s’étend dans les Baronnies. Le 22 septembre 1992, il tombe localement près de 300 mm en quelques heures sur les bassins des affluents en amont de Vaison, dont le Toulourenc. Les pentes des versants et la convergence rapide des écoulements favorisent une montée brutale des eaux au-delà du chenal ordinaire.
 
-À Vaison, le contraste entre la ville haute en rive gauche, le resserrement au pont romain et les terrains plus ouverts du fond de vallée rend compte d’expositions très différentes. À l’approche d’une section étroite, l’accumulation de troncs et de débris peut entraver le passage de l’eau et élever son niveau en amont. Là où la vallée s’élargit, le débordement menace les accès et les constructions des terrains bas. L’occupation du lit majeur place des habitants et des équipements sur le trajet de l’eau lors de crues exceptionnelles.
+À Vaison, le contraste entre la ville haute en rive gauche, le resserrement au pont romain et les terrains plus ouverts du fond de vallée rend compte d’expositions très différentes. Les deux éperons rocheux sur lesquels s’appuie le pont resserrent le lit. Le 22 septembre, l’eau submerge le pont, qui résiste. En amont du pont, le camping municipal, près du confluent du Lauzon et de l’Ouvèze, est dévasté. En aval, le lotissement de Théos et des locaux d’activités sont touchés dans le lit majeur.
 
-Les photographies réunies en 2020 permettraient de localiser des dommages de 1992 grâce aux ponts et aux façades reconnaissables. Les destructions documentent aussi la vulnérabilité des constructions et les difficultés d’évacuation. **La catastrophe tient à la rencontre entre la réponse rapide du bassin, les conditions d’écoulement dans la ville et l’occupation de secteurs submersibles.**
+Le recueil de 2020 rapproche une vue du pont prise de l’amont le lendemain de la crue et une vue des destructions en aval. Le pont sert de repère pour reporter ces observations sur la carte. **La catastrophe tient à la rencontre entre la réponse rapide du bassin, les conditions d’écoulement dans la ville et l’occupation de secteurs submersibles.**
 
 ### Q28
 #### Solution
@@ -385,9 +389,9 @@ L’intitulé Montreuil de l’édition ancienne appelle un contrôle d’empris
 
 Au sud-ouest de Paris, le plateau de Saclay s’intercale entre les vallées de la Bièvre et de l’Yvette. Les grands champs de plateau contrastent avec le chapelet urbain de la vallée de l’Yvette, de Palaiseau à Orsay. La forêt de Verrières, plus au nord, et la vallée de l’Orge vers Arpajon replacent le projet dans une périphérie parisienne où alternent espaces ouverts et axes de peuplement.
 
-Le campus d’Orsay dans la vallée de l’Yvette et l’École polytechnique sur le plateau à Palaiseau illustrent la dispersion initiale des établissements. Les opérations du Moulon et du quartier de l’École polytechnique visent à rapprocher laboratoires, écoles, logements et services. La continuité des exploitations agricoles dépend alors de la localisation des bâtiments et des voies nouvelles au bord des grandes parcelles. Pour les usagers du campus, la desserte des sites reste une difficulté. Entre une gare du RER B dans la vallée et un laboratoire situé juste au-dessus, le versant boisé peut imposer un long détour.
+Le campus d’Orsay dans la vallée de l’Yvette et l’École polytechnique sur le plateau à Palaiseau illustrent la dispersion initiale des établissements. Les opérations du Moulon, de Corbeville et du quartier de l’École polytechnique visent à rapprocher laboratoires, écoles, logements et services sur la frange sud du plateau. Corbeville se situe entre les deux autres quartiers. Le décret de 2013 fixe le périmètre de la zone de protection naturelle, agricole et forestière. La continuité des exploitations dépend aussi de la localisation des voies nouvelles et des accès aux parcelles. Pour les usagers du campus, la desserte des sites reste une difficulté. Entre une gare du RER B dans la vallée et un laboratoire situé juste au-dessus, le versant boisé peut imposer un long détour.
 
-Confronter les secteurs de projet aux champs, aux lisières et aux franchissements du rebord de plateau permettrait d’apprécier la portée de l’aménagement. En 2022, la ligne 18 du Grand Paris Express relève encore du projet en cours de réalisation. **La constitution d’un pôle scientifique dépend de la desserte quotidienne entre plateau et vallée autant que du regroupement des établissements.**
+La carte de l’aménageur replace le campus dans un ensemble de secteurs de projet qui s’étend jusqu’à Massy et à Satory, à Versailles. À l’échelle du plateau, confronter ces secteurs aux champs protégés, aux lisières et aux franchissements du rebord permet de comprendre comment ils s’insèrent dans le territoire. En 2022, la ligne 18 du Grand Paris Express est en cours de réalisation. **La constitution d’un pôle scientifique dépend de la desserte quotidienne entre plateau et vallée autant que du regroupement des établissements.**
 
 ### Q30
 #### Solution
@@ -398,7 +402,7 @@ Confronter les secteurs de projet aux champs, aux lisières et aux franchissemen
 
 Mulhouse occupe la plaine d’Alsace, au débouché de la vallée de la Doller, près de sa rencontre avec l’Ill. L’eau, puis le canal du Rhône au Rhin et les faisceaux ferroviaires, ont contribué à la fixation des activités textiles et mécaniques. Les quartiers de la Fonderie et de la Cité ouvrière témoignent de la proximité ancienne des logements et de la production au sein de la ville.
 
-À l’est, la forêt de la Hardt occupe une terrasse de matériaux grossiers déposés par le Rhin. Les sols filtrants et secs expliquent en partie le maintien de grands boisements dans une plaine très exploitée. Sur cette marge orientale, l’usine automobile de Mulhouse, implantée à Sausheim dans les années 1960, illustre une autre logique industrielle. Les chaînes de fabrication, les circulations internes et le stockage exigent de vastes surfaces accessibles au rail et à la route.
+À l’est, la forêt de la Hardt occupe une terrasse de matériaux grossiers déposés par le Rhin. Les sols filtrants et secs expliquent en partie le maintien de grands boisements dans une plaine très exploitée. Près de la zone d’activités de l’Île Napoléon, Peugeot ouvre en 1962 un site industriel à Sausheim, sur une vaste emprise dans le massif de la Hardt. Le site produit d’abord des boîtes de vitesses. Les chaînes de fabrication, les circulations internes et le stockage exigent de vastes surfaces accessibles au rail et à la route.
 
 La superposition des lisières autour du site industriel permettrait de préciser l’occupation antérieure du terrain, selon la date du 1/50 000. Dans la ville, le maintien d’une enveloppe d’usine peut masquer un changement de fonction. **Le passage des sites industriels imbriqués dans la ville aux grands établissements périphériques transforme simultanément les quartiers anciens et le contact avec la forêt.**
 
@@ -424,7 +428,7 @@ L’affiche fait de ces métiers des objets de transmission. Leur présentation 
 
 En venant du lac de Saint-Point, le Doubs gagne la cluse de Pontarlier avant de déboucher dans un espace plus ouvert où s’est établie la ville. Le château de Joux domine ce passage étroit. La disposition des plis jurassiens donne une importance particulière aux percées qui permettent de traverser les chaînons. Vers Levier, à l’ouest, les plateaux alternent pâturages, forêts et noyaux villageois.
 
-Au sud de Pontarlier, les itinéraires se distribuent vers la Suisse, notamment en direction de Vallorbe par Jougne et de Neuchâtel par Les Verrières. Les emplois suisses alimentent des mobilités résidentielles et pendulaires du côté français. La ville réunit par ailleurs des services et des commerces fréquentés au-delà de ses limites communales. Autour du lac, l’agrément des rives ajoute une demande de loisirs à la demande d’habitat.
+Au sud de Pontarlier, les itinéraires se séparent à La Cluse-et-Mijoux, au pied du château de Joux. Une route mène à Vallorbe par Jougne et l’autre à Neuchâtel par Les Verrières. Les emplois suisses alimentent des mobilités résidentielles et pendulaires du côté français. La ville réunit par ailleurs des services et des commerces fréquentés au-delà de ses limites communales. Autour du lac, l’agrément des rives ajoute une demande de loisirs à la demande d’habitat.
 
 Pour tester ces transformations, on pourrait comparer le développement des grandes emprises commerciales à l’ouest de Pontarlier, vers Houtaud, et l’évolution d’un village de la route frontalière. La croissance résidentielle seule ne donne pas le lieu de travail. **Le carrefour imposé par la cluse devient le point de rencontre d’un bassin de services français et d’un espace de mobilités transfrontalières.**
 
@@ -439,7 +443,7 @@ Entre Annecy, Chambéry et la combe de Savoie, les Bauges se présentent depuis 
 
 En montant, la forêt occupe de larges versants que dominent des pâturages d’altitude et des escarpements rocheux. Une exploitation laitière peut ainsi mobiliser des terrains éloignés et complémentaires. Le fourrage récolté en bas sert à nourrir les animaux en hiver, tandis que le pâturage estival entretient des alpages ouverts. La transformation du lait, notamment en Tome des Bauges, donne une valeur économique à cette complémentarité.
 
-L’atlas de 2018 permettrait de rapprocher les unités paysagères de la carte des chemins et des lisières. À altitude égale, une clairière encore desservie et un versant difficile d’accès peuvent évoluer différemment si la charge pastorale diminue. **L’étagement des Bauges est entretenu par des circulations saisonnières de troupeaux et par le travail agricole qui maintient les espaces ouverts.**
+L’atlas illustre cet étagement par un profil qui distingue les prés de vallée, les versants boisés et les alpages. Il relève aussi une progression de la forêt sur les anciennes parcelles pâturées en altitude et sur les pentes les plus fortes. Le réseau de chemins sur la feuille IGN permet de mettre cette évolution en relation avec l’accès aux parcelles. **L’étagement des Bauges est entretenu par des circulations saisonnières de troupeaux et par le travail agricole qui maintient les espaces ouverts.**
 
 ### Q34
 #### Solution
@@ -452,7 +456,7 @@ Arras se trouve dans la vallée de la Scarpe, à la rencontre de routes qui rayo
 
 Au contact d’Arras, les communes de Saint-Nicolas et d’Achicourt participent au tissu urbain de part et d’autre de la ville. Sur la route d’Avesnes-le-Comte, la question porte sur une autre forme de croissance. Un lotissement à la sortie d’un village ou l’allongement d’une rue le long d’une départementale peuvent accueillir des résidents travaillant en ville tout en laissant entre les localités de vastes étendues cultivées.
 
-Sur la carte ancienne, le repérage des églises et des carrefours permettrait de restituer le contour des noyaux villageois. Une progression préférentielle près des grands axes appuierait l’hypothèse résidentielle, à confronter aux fonctions propres du bourg d’Avesnes-le-Comte. **L’influence d’Arras peut modifier l’habitat bien au-delà du front urbain continu, sans faire disparaître l’organisation agricole du plateau.**
+Les églises et les carrefours servent de points de repère pour comparer les noyaux villageois sur les deux cartes. Le dessin du bâti permet de comparer leur emprise dans la limite de la précision du 1/50 000. Un allongement du bâti près des grands axes appuierait l’hypothèse d’une croissance résidentielle, à confronter aux fonctions propres du bourg d’Avesnes-le-Comte. **L’influence d’Arras peut modifier l’habitat bien au-delà du front urbain continu, sans faire disparaître l’organisation agricole du plateau.**
 
 ### Q35
 #### Solution
@@ -465,7 +469,7 @@ Courchevel appartient à la Tarentaise. Depuis Moûtiers, la route remonte la va
 
 Du Praz à Courchevel 1850, les lieux de séjour diffèrent par leur accès aux pistes, leurs équipements et la valeur de leurs adresses. À Courchevel 1850, la concentration d’hébergements de luxe, de commerces spécialisés et la proximité de l’altiport concourent à la sélection de la clientèle. Les prix, les codes sociaux et la possibilité de circuler directement entre hébergement et pistes peuvent restreindre les rencontres au sein d’un domaine pourtant connecté.
 
-L’enquête de L. Piquerey invite à rapprocher les pratiques sociales des lieux qui les rendent possibles. L’accueil haut de gamme dépend aussi des déplacements et du logement des salariés de la station. **La continuité des pistes va de pair avec une forte différenciation sociale des lieux de séjour et de travail.**
+L’enquête de L. Piquerey localise ce filtrage sur la Croisette, à Courchevel 1850. Les vitrines rendent les boutiques de luxe visibles depuis la promenade publique. Les prix et les codes sociaux sélectionnent ensuite les clients qui franchissent leur seuil. L’accueil haut de gamme dépend aussi des déplacements et du logement des salariés de la station. **La continuité des pistes va de pair avec une forte différenciation sociale des lieux de séjour et de travail.**
 
 ### Q36
 #### Solution
@@ -478,7 +482,7 @@ L’enquête de L. Piquerey invite à rapprocher les pratiques sociales des lieu
 
 Les formes du volcanisme se lisent aussi à travers la végétation. Les pâturages dégagent les profils, alors que l’extension des bois peut masquer les ruptures de pente. La proximité de l’agglomération clermontoise soutient les loisirs de plein air. Sur les matériaux meubles, la multiplication des sentiers accélère le ravinement. Le train à crémaillère du puy de Dôme, ouvert en 2012, illustre une concentration des accès au sommet.
 
-L’extrait de la charte permettrait d’identifier les engagements relatifs aux paysages et les acteurs chargés de les mettre en œuvre. L’entretien pastoral, la gestion forestière et le guidage des visiteurs répondent à des problèmes localement distincts. **Pour préserver le paysage volcanique, le parc doit à la fois maintenir certaines activités sur les versants et concentrer les passages sur des itinéraires aménagés.**
+La charte engage ses signataires et le syndicat mixte du parc à soutenir le pastoralisme pour maintenir les milieux ouverts, à préserver la lisibilité des cônes et à maîtriser la fréquentation. L’entretien pastoral, la gestion forestière et le guidage des visiteurs répondent à des problèmes localement distincts. **Préserver le paysage volcanique demande de maintenir les usages qui dégagent les formes du relief et d’aménager les parcours pour réduire la pression sur les lieux fragiles.**
 
 ### Q37
 #### Solution
@@ -491,7 +495,7 @@ L’extrait de la charte permettrait d’identifier les engagements relatifs aux
 
 Les deux axes n’offrent pas les mêmes possibilités de déplacement. À Forbach, la liaison ferroviaire et l’autoroute A320 inscrivent le passage dans le grand axe de Metz à Sarrebruck. À Sarreguemines, le tram-train de la Saarbahn rejoint Sarrebruck depuis 1997. Pour les déplacements quotidiens, la localisation des arrêts et les correspondances importent autant que la continuité matérielle des voies. Un horaire inadapté à une prise de poste ou une rupture tarifaire à la frontière peuvent ainsi freiner l’usage d’un réseau physiquement continu.
 
-À l’échelle de l’Eurodistrict SaarMoselle, la coopération donne un cadre commun à des collectivités relevant de systèmes administratifs distincts. Le document permettrait de départager les services existants et les projets visant à améliorer leur coordination. **La frontière concentre les échanges sur quelques passages et crée un besoin durable d’organisation commune des services.**
+À l’échelle de l’Eurodistrict SaarMoselle, la coopération donne un cadre commun à des collectivités relevant de systèmes administratifs distincts. La stratégie territoriale 2027 propose à la fois de mieux coordonner les services transfrontaliers de proximité et de développer le tram-train. La liaison de Sarreguemines illustre le service déjà en place sur lequel peuvent s’appuyer ces projets. **La frontière concentre les échanges sur quelques passages et crée un besoin durable d’organisation commune des services.**
 
 ### Q38
 #### Solution
@@ -500,11 +504,11 @@ Les deux axes n’offrent pas les mêmes possibilités de déplacement. À Forba
 
 *Comment une ville carrefour peut-elle se développer sans morceler les terres qui l’entourent ?*
 
-À l’ouest des reliefs calcaires de la chaîne des Côtes et au contact de la Crau, Salon-de-Provence occupe une position de passage entre basse vallée du Rhône, pays d’Aix et région marseillaise. Le centre ancien s’est développé autour du château de l’Empéri. Aujourd’hui, la rencontre des autoroutes A7 et A54 à proximité de la ville donne une valeur particulière aux terrains accessibles depuis les échangeurs.
+À l’ouest des reliefs calcaires de la chaîne des Costes et au contact de la Crau, Salon-de-Provence occupe une position de passage entre basse vallée du Rhône, pays d’Aix et région marseillaise. Le centre ancien s’est développé autour du château de l’Empéri. Aujourd’hui, la rencontre des autoroutes A7 et A54 à proximité de la ville donne une valeur particulière aux terrains accessibles depuis les échangeurs.
 
 Vers l’ouest, la plaine offre de grandes surfaces planes. Elle est aussi structurée par les canaux issus de l’aménagement de Craponne. Une extension bâtie peut soustraire des prés irrigués à l’agriculture et couper les dessertes ou les circulations d’eau dont dépendent d’autres parcelles. Au sud-est, l’emprise de l’aérodrome contribue à orienter les possibilités d’extension de la ville.
 
-Le projet d’aménagement et de développement durables (PADD) de 2015 permettrait de confronter ces contraintes aux orientations de la commune. Près d’une sortie autoroutière, un nouveau bâtiment facilite l’accès des camions mais peut interrompre une rigole d’irrigation. Le réemploi d’un terrain déjà équipé en ville ménage le réseau d’arrosage. **La capacité de Salon à préserver sa plaine se joue dans la localisation des nouvelles activités et dans la continuité des réseaux agricoles.**
+Le projet d’aménagement et de développement durables (PADD) débattu en 2015 prévoit de reclasser la Crau cultivée en zone agricole à vocation de corridor écologique et d’intégrer les canaux primaires à la trame bleue. À l’ouest de la ville, le maintien des prés et des continuités hydrauliques est donc une orientation du projet. Près d’une sortie autoroutière, le réemploi d’un terrain déjà équipé peut répondre au besoin d’accessibilité tout en ménageant le réseau d’arrosage. **La capacité de Salon à préserver sa plaine se joue dans la localisation des nouvelles activités et dans la continuité des réseaux agricoles.**
 
 ### Q39
 #### Solution
@@ -526,11 +530,11 @@ Selon l’âge de la carte ancienne, on pourrait étudier le changement de mode 
 
 *Comment le développement du port a-t-il redessiné la côte et les relations entre Dunkerque et sa plaine maritime ?*
 
-Entre Dunkerque et l’embouchure de l’Aa à Gravelines s’étend la plaine maritime flamande. Des digues protègent les terres basses et un réseau de fossés et de canaux, les watergangs, évacue l’eau vers la mer. Dans ce milieu de faible pente, toute grande transformation des terrains doit maintenir des exutoires pour les eaux continentales.
+Entre Dunkerque et l’embouchure de l’Aa à Gravelines s’étend la plaine maritime flamande. Des digues protègent les terres basses. Les fossés de drainage, appelés watergangs, rejoignent des canaux qui acheminent l’eau vers les exutoires de Gravelines et de Dunkerque. Des pompes permettent d’évacuer l’eau lorsque la marée gêne l’écoulement. Dans ce milieu de faible pente, toute grande transformation des terrains doit tenir compte de ce réseau.
 
 Aux bassins proches du centre de Dunkerque s’ajoutent vers l’ouest les grandes emprises de la sidérurgie littorale près de Grande-Synthe et les installations du port Ouest vers Loon-Plage. L’arrivée par mer du minerai et du charbon explique l’intérêt de rapprocher les hauts-fourneaux des quais. Profondeur des accès nautiques, dimensions des navires et besoins de stockage pèsent sur la taille des bassins et des terre-pleins.
 
-La comparaison porterait sur la position des jetées, les contours des bassins et le devenir des anciens canaux sous les nouvelles emprises. La comparaison des accès à la mer depuis Grande-Synthe et depuis le quartier balnéaire de Malo-les-Bains, à l’est de Dunkerque, aiderait à mesurer l’effet de coupure des installations portuaires. **En gagnant vers l’ouest, le port a fait de la maîtrise de l’eau une condition commune à l’activité maritime, à l’industrie et à l’habitat de plaine.**
+La comparaison porterait sur la position des jetées, les contours des bassins et le devenir des anciens canaux sous les nouvelles emprises. La comparaison des accès à la mer depuis Grande-Synthe et depuis le quartier balnéaire dunkerquois de Malo-les-Bains, au nord-est du centre-ville, aiderait à mesurer l’effet de coupure des installations portuaires. **En gagnant vers l’ouest, le port a fait de la maîtrise de l’eau une condition commune à l’activité maritime, à l’industrie et à l’habitat de plaine.**
 
 ### Q41
 #### Solution
@@ -556,7 +560,7 @@ Figeac, sur le Célé, se trouve près du contact de plusieurs petites régions 
 
 La vallée du Lot, vers Capdenac, rapproche les deux départements par les ponts et les voies de circulation. Les exploitations des deux rives peuvent partager des conditions de milieu et des services agricoles. À l’inverse, deux exploitations du seul département du Lot peuvent disposer de ressources fourragères très différentes.
 
-La publication de 2017 offrirait des termes de comparaison en rapportant les surfaces en herbe aux surfaces agricoles utilisées de chaque département. Les troupeaux et la structure des exploitations demanderaient un examen complémentaire. **La géographie locale des systèmes d’élevage traverse la limite départementale et requiert une lecture par terroirs et par vallées.**
+Dans la fiche aveyronnaise de 2017, les cultures fourragères et les surfaces toujours en herbe occupent ensemble 86,2 % de la surface agricole utilisée en 2015. Pour comparer cette part à celle du Lot, il faut retenir les mêmes catégories et la même année. En complément, les comptes de 2015 réunis dans *Agri’scopie Occitanie* 2017 permettent de comparer la part du chiffre d’affaires classée dans la rubrique animale, fourrages autoconsommés compris. On obtient environ 88 % pour l’Aveyron (881 millions d’euros sur 999) et 68 % pour le Lot (265 millions sur 387). La carte aveyronnaise indique par canton le système agricole majoritaire en surface agricole utilisée d’après le recensement de 2010. Elle aide à passer des moyennes départementales aux environs de Capdenac. **La géographie locale des systèmes d’élevage traverse la limite départementale et requiert une lecture par terroirs et par vallées.**
 
 ### Q43
 #### Solution
@@ -569,7 +573,7 @@ Sur le littoral du Morbihan, la presqu’île de Quiberon est reliée au contine
 
 À Penthièvre, route, voie ferrée et accès aux plages se concentrent sur un espace réduit. S’y ajoutent les circulations à destination de la gare maritime de Quiberon, point d’embarquement pour Belle-Île. La fréquentation des dunes peut ouvrir des passages dans la végétation qui retient le sable, puis le vent les élargit. Fermer un sentier sur une parcelle risque de reporter les passages sur la parcelle voisine.
 
-Le document foncier du dossier de 2017 permettrait de rechercher les limites de propriété entre le stationnement et la plage. Une convention de passage, l’entretien d’une clôture et le déplacement d’un accès peuvent mobiliser des acteurs différents sur ce court trajet. Le périmètre de Gâvres à Quiberon dépasse la seule presqu’île. **Conserver la continuité dunaire suppose d’accorder les décisions foncières et les cheminements des visiteurs à l’échelle du cordon.**
+Le dossier de 2017 distingue notamment les terrains du Conservatoire du littoral, du département du Morbihan et de l’État. À Saint-Pierre-Quiberon, le fort de Penthièvre relève du ministère des Armées. Le syndicat mixte a conclu des conventions avec les principaux propriétaires pour assurer la gestion des espaces naturels et l’accueil du public. Ce dispositif permet de coordonner les cheminements, la signalétique et l’entretien des accès au-delà de chaque propriété. Le périmètre de Gâvres à Quiberon dépasse la seule presqu’île. **Conserver la continuité dunaire suppose d’accorder les décisions foncières et les cheminements des visiteurs à l’échelle du cordon.**
 
 ### Q44
 #### Solution
@@ -578,11 +582,11 @@ Le document foncier du dossier de 2017 permettrait de rechercher les limites de 
 
 *Comment l’habitat et les activités de l’estuaire de la Loire s’articulent-ils avec les marais de Brière ?*
 
-Au nord de Saint-Nazaire et de l’estuaire de la Loire, la Brière est une dépression où quelques mètres de dénivellation suffisent à différencier les usages. Les îles de Saint-Joachim et les marges du marais portent des alignements de maisons sur les terres les moins exposées à l’eau. Les chaussées assurent des liaisons discontinues à travers des terrains humides que desservent aussi les canaux.
+Au nord de Saint-Nazaire et de l’estuaire de la Loire, la Brière est une dépression où quelques mètres de dénivellation suffisent à différencier les usages. Les îles de Saint-Joachim et les marges du marais portent des alignements de maisons sur les terres les moins exposées à l’eau. Une chaussée relie les îles habitées à travers les terres basses, également parcourues par des canaux.
 
 À l’intérieur, les prairies inondables, les roselières et les étendues d’eau libre dépendent des niveaux saisonniers et des interventions humaines. L’entretien des canaux, la coupe du roseau et le pâturage contribuent à la diversité des paysages. En périphérie, les emplois des chantiers navals et de l’industrie aéronautique nazairienne entretiennent des relations quotidiennes entre communes du marais et estuaire.
 
-Le bloc-diagramme de 2011 permettrait de remettre en relation les hauteurs habitées, les bordures agricoles et le cœur humide. L’allongement des villages sur les voies d’accès peut soustraire des prairies à l’élevage et gêner l’accès aux marais. **La préservation de la Brière dépend en partie des usages agricoles et résidentiels de ses franges, intégrées au bassin d’emploi de Saint-Nazaire.**
+Le bloc-diagramme rapproche les hauteurs habitées, les bordures agricoles et le cœur humide. L’un des enjeux qu’il synthétise est la continuité entre les pâturages des terres basses, utilisés en été, et le bocage des terres hautes qui accueille les bêtes en hiver. L’allongement des villages sur les voies d’accès peut soustraire des prairies à l’élevage et interrompre les passages entre ces espaces complémentaires. **La préservation de la Brière dépend en partie des usages agricoles et résidentiels de ses franges, intégrées au bassin d’emploi de Saint-Nazaire.**
 
 ### Q45
 #### Solution
@@ -606,9 +610,9 @@ La comparaison pourrait suivre les intervalles bâtis le long des branches du bo
 
 Au sud des reliefs calcaires des Alpilles et du site perché des Baux-de-Provence, la Crau correspond à un ancien cône d’épandage de la Durance. Les galets, la sécheresse estivale et le vent y limitent les possibilités de culture sans apport d’eau. Dans les coussouls de la Crau sèche, le pâturage ovin entretient une végétation rase. La transhumance relie ces parcours de plaine aux alpages pendant la saison chaude.
 
-À partir du XVIe siècle, le canal de Craponne et ses dérivations apportent de l’eau de la Durance. L’irrigation gravitaire des prés de fauche favorise le dépôt de particules fines et contribue à la recharge de la nappe. Les parcelles irriguées, les canaux et les alignements d’arbres de la Crau humide contrastent avec les étendues ouvertes des coussouls. Les troupeaux peuvent aussi pâturer la repousse des prés après la fauche.
+À partir du XVIe siècle, le canal de Craponne et ses dérivations apportent de l’eau de la Durance. L’irrigation gravitaire des prés de fauche favorise le dépôt de particules fines et contribue à la recharge de la nappe. Les parcelles irriguées, les canaux et les alignements d’arbres de la Crau humide contrastent avec les étendues ouvertes des coussouls. Après les coupes de foin, les troupeaux peuvent pâturer le regain à leur retour d’estive. Cette utilisation saisonnière relie les prés de fauche aux parcours pastoraux.
 
-Autour de Saint-Martin-de-Crau, l’implantation d’entrepôts sur de grandes parcelles pose la question de la continuité des parcours et du maintien des prairies. L’article de 2015 donne à cette lecture sa profondeur historique. **Le maintien de la steppe et celui des prés irrigués dépendent de pratiques agricoles distinctes, liées par l’élevage et vulnérables à la consommation d’espace.**
+Autour de Saint-Martin-de-Crau, l’implantation d’entrepôts sur de grandes parcelles pose la question de la continuité des parcours et du maintien des prairies. La perspective historique de l’article de 2015 permet d’expliquer pourquoi la disparition d’un pré change à la fois les ressources fourragères, les paysages et l’alimentation de la nappe. **Le maintien de la steppe et celui des prés irrigués dépendent de pratiques agricoles distinctes, liées par l’élevage et vulnérables à la consommation d’espace.**
 
 ### Q47
 #### Solution
@@ -617,11 +621,11 @@ Autour de Saint-Martin-de-Crau, l’implantation d’entrepôts sur de grandes p
 
 *Comment les grands massifs forestiers du sud de l’Oise orientent-ils les mobilités entre pôles locaux et région parisienne ?*
 
-Au sud de Creil et de la vallée de l’Oise, les forêts d’Halatte, de Chantilly et d’Ermenonville encadrent une succession de villes et de villages. Senlis occupe une position de carrefour entre ces massifs. Le tissu bâti s’interrompt longuement en forêt, mais des voies traversantes maintiennent les relations entre les pôles installés sur les marges.
+Dans le sud de l’Oise, Senlis occupe une position de carrefour entre les trois massifs. La forêt d’Halatte s’étend au nord de Senlis et à l’est de Creil. Les forêts de Chantilly et d’Ermenonville s’étendent au sud de Senlis, respectivement vers l’ouest et vers l’est. Le tissu bâti s’interrompt longuement en forêt, mais des voies traversantes maintiennent les relations entre les pôles installés sur les marges.
 
 La gare de Chantilly-Gouvieux sur l’axe de Paris à Creil et l’autoroute A1 près de Senlis donnent des possibilités de déplacement différentes. Le train concentre les accès autour des gares, y compris depuis les communes voisines. Les échangeurs facilitent des trajets routiers vers l’Île-de-France et le pôle de Roissy. Creil, Senlis et Chantilly offrent également des emplois susceptibles d’attirer des actifs des environs.
 
-L’atlas de 2014 permettrait de distinguer navettes internes à l’Oise et sorties du département. Les relations entre domicile et emploi renseignent sur les destinations, tandis que les franchissements des massifs éclairent les itinéraires possibles. **Le sud de l’Oise associe des bassins d’emploi locaux à des liaisons métropolitaines dont les points d’accès sont très concentrés.**
+Le découpage des zones d’emploi de 2011 rattache le sud de l’Oise à l’ensemble Roissy – Sud Picardie. D’après l’Insee, en 2017, parmi les actifs occupés résidant dans la communauté d’agglomération Creil Sud Oise, 32 % travaillent en Île-de-France. Cette part atteint 54 % dans la communauté de communes de l’Aire Cantilienne. L’atlas de 2014 permettrait de comparer les navettes entre les pôles locaux aux départs vers l’Île-de-France à l’échelle de la feuille. Dans une carte de flux, les extrémités des flèches indiquent les lieux de résidence et d’emploi. Les gares et les échangeurs de la feuille IGN éclairent les itinéraires possibles. **Le sud de l’Oise associe des pôles d’emploi locaux à des liaisons métropolitaines dont les points d’accès sont très concentrés.**
 
 ### Q48
 #### Solution
@@ -632,9 +636,9 @@ L’atlas de 2014 permettrait de distinguer navettes internes à l’Oise et sor
 
 Au pied des Pyrénées, la vallée de l’Ariège s’élargit en aval de Foix et débouche dans la plaine de Pamiers. Pamiers occupe la rive droite, au contact du lit de la rivière et des terrasses. À l’ouest, les coteaux du Terrefort contrastent avec les terrains plus plats de la plaine cultivée à l’est.
 
-Le cours d’eau, ses bras et les boisements des berges forment un axe de circulation pour les espèces des milieux aquatiques et riverains. Les petits affluents et les haies peuvent le relier aux coteaux. Dans la même direction nord-sud, le chemin de fer, la N20 vers Foix et l’A66 vers Toulouse organisent l’accessibilité de la ville. Les grandes emprises d’activités près des accès routiers peuvent interrompre des liaisons transversales entre parcelles et ruisseaux.
+Le cours d’eau, ses bras et les boisements des berges forment un axe de circulation pour les espèces des milieux aquatiques et riverains. À l’ouest, l’Estrique relie le Terrefort à l’Ariège. À l’est, le Crieu traverse la plaine agricole avant de rejoindre l’Ariège plus en aval. Dans la même direction nord-sud, le chemin de fer, la N20 vers Foix et l’A66 vers Toulouse organisent l’accessibilité de la ville. Les grandes emprises d’activités près des accès routiers peuvent interrompre des liaisons transversales entre parcelles et ruisseaux.
 
-Pour confronter le PADD de 2014 au terrain, un point décisif serait le passage d’un affluent sous une infrastructure. La continuité du lit peut y être assurée alors que celle des berges s’interrompt. **La préservation du couloir de l’Ariège passe aussi par le maintien de liaisons transversales jusque dans les marges urbanisées de Pamiers.**
+Le PADD en vigueur en 2014 vise à préserver l’équilibre entre espaces naturels, agricoles et urbains en maîtrisant les limites de la ville. Le franchissement du Crieu par l’A66 illustre la difficulté de préserver des continuités écologiques au passage des infrastructures. L’avis rendu en 2010 sur le bilan de l’autoroute relève que les travaux ont dévié le Crieu et que la végétation de ses berges se reconstituait encore lentement. Le maintien de l’écoulement et la restauration de la continuité des berges répondent à des enjeux distincts. **La préservation du couloir de l’Ariège passe aussi par le maintien de liaisons transversales jusque dans les marges urbanisées de Pamiers.**
 
 ### Q49
 #### Solution
@@ -647,7 +651,7 @@ Pour confronter le PADD de 2014 au terrain, un point décisif serait le passage 
 
 Le campus universitaire et les zones commerciales et d’activités autour de La Garde et de La Valette attirent des usagers de plusieurs communes. Plus au sud, le Plan de La Garde et du Pradet réunit des terres basses humides parcourues par l’Eygoutier. Ces terrains peuvent stocker temporairement les eaux de crue. Leur imperméabilisation accroîtrait le ruissellement et réduirait l’espace disponible pour l’expansion des eaux.
 
-Le PADD de 2018 permettrait d’examiner les choix entre renouvellement des secteurs équipés et extension vers le Plan. Suivre l’Eygoutier au-delà des limites de la commune donne la portée de l’arbitrage. **La Garde accueille des fonctions d’agglomération et conserve dans sa plaine humide un espace de régulation dont les effets dépassent son territoire.**
+Le PADD de 2018 fixe deux orientations complémentaires. Il prévoit le développement à l’intérieur de l’enveloppe urbaine existante et la protection des espaces agricoles et naturels du Plan. Pour la gestion des pluies et la qualité des cours d’eau, il appelle à une action concertée à l’échelle du bassin versant de l’Eygoutier. **La Garde accueille des fonctions d’agglomération et conserve dans sa plaine humide un espace de régulation dont les effets dépassent son territoire.**
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 2 heures et vaut 100 points. Les sept exercices portent sur le calcul, les statistiques, la géométrie, les fonctions, les probabilités et Scratch. La calculatrice en mode examen ou sans mémoire de type collège est autorisée. Les pages 7 et 8 sont à rendre avec la copie.

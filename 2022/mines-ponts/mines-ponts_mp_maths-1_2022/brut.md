@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de trois heures sans calculatrice, établit la formule asymptotique de Hardy et Ramanujan pour le nombre $p_n$ de partitions de $n$. Les parties A et B construisent la fonction génératrice $P$ sur le disque $D=\{z\in\mathbb C:|z|<1\}$ et en extraient les coefficients. Les parties C à F contrôlent l'intégrale ainsi obtenue, en module puis par approximation gaussienne. La partie G conclut à l'aide de l'équivalent admis de $P(e^{-t})$.
@@ -95,7 +97,7 @@ Le facteur entre parenthèses est borné à l'infini, d'où la même majoration 
 
 ### Q11
 #### Solution
-Pour $t>0$ fixé, le terme général de $S_{n,\alpha}(t)$ est strictement positif et équivalent, lorsque $k\to\infty$, à $k^ne^{-\alpha kt}$, terme d'une série convergente. Notons $\varphi=\varphi_{n,\alpha}$. Sur chaque intervalle $[kt,(k+1)t]$, une intégration par parties donne
+Pour $t>0$ fixé, le terme général de $S_{n,\alpha}(t)$ est strictement positif et équivalent, lorsque $k\to\infty$, à $k^ne^{-\alpha kt}$, terme d'une série convergente. Notons $\varphi=\varphi_{n,\alpha}$, prolongée en $0$ comme en Q10. Sur chaque intervalle $[kt,(k+1)t]$, une intégration par parties donne
 $$\int_{kt}^{(k+1)t}\varphi(x)\,dx=t\varphi((k+1)t)-\int_{kt}^{(k+1)t}(x-kt)\varphi'(x)\,dx.$$
 La somme des modules des intégrales correctives est majorée par $t\int_0^\infty|\varphi'(x)|\,dx$. Comme $t\sum_{k\ge1}\varphi(kt)=t^{n+1}S_{n,\alpha}(t)$, on obtient
 $$\int_0^\infty\varphi(x)\,dx=t^{n+1}S_{n,\alpha}(t)-\sum_{k\ge0}\int_{kt}^{(k+1)t}(x-kt)\varphi'(x)\,dx.$$
@@ -111,7 +113,9 @@ $$\boxed{\int_0^\infty\frac{xe^{-x}}{1-e^{-x}}\,dx=\sum_{k\ge1}\frac1{k^2}=\frac
 
 ### Q13
 #### Solution
-Notons $\Phi_X(\theta)=\mathbb E(e^{i\theta X})$. Dans la somme définissant cette espérance, l'inégalité triangulaire donne
+Écrivons $\mathbb E(e^{i\theta X})$ pour désigner $\Phi_X(\theta)=\mathbb E(\cos(\theta X))+i\mathbb E(\sin(\theta X))$. La formule de transfert appliquée au cosinus et au sinus donne
+$$\Phi_X(\theta)=\sum_{a\in X(\Omega)}e^{i\theta a}\mathbb P(X=a).$$
+L'inégalité triangulaire appliquée à cette somme donne
 $$\boxed{|\Phi_X(\theta)|\le\mathbb E(|e^{i\theta X}|)=1}$$
 
 ### Q14
@@ -207,7 +211,7 @@ $$\boxed{|h(t,\theta)|\le e^{-\beta(\sigma_t\theta)^2}\quad\text{ou}\quad |h(t,\
 
 ### Q26
 #### Solution
-Prolongeons par zéro l'intégrande restreint à $[-\pi\sigma_t,\pi\sigma_t]$, et notons $f_t$ la fonction obtenue sur $\mathbb R$. Comme $\sigma_t\to\infty$, Q24 donne $f_t(u)\to e^{-u^2/2}$ pour chaque $u$. Le facteur de phase de $j$ est de module $1$, donc Q25 assure que, pour $0<t\le t_0$,
+Prolongeons par zéro l'intégrande restreint à $[-\pi\sigma_t,\pi\sigma_t]$, et notons $f_t$ la fonction obtenue sur $\mathbb R$. La convergence normale de Q7 donne la continuité de $j(t,\cdot)$, donc $f_t$ est continue par morceaux. Comme $\sigma_t\to\infty$, Q24 donne $f_t(u)\to e^{-u^2/2}$ pour chaque $u$. Le facteur de phase de $j$ est de module $1$, donc Q25 assure que, pour $0<t\le t_0$,
 $$|f_t(u)|\le e^{-\beta u^2}+e^{-\gamma |u|^{2/3}}.$$
 Ce majorant est intégrable sur $\mathbb R$ : pour le second terme, poser $s=|u|^{2/3}$ sur chaque demi-droite. Le théorème de convergence dominée et l'intégrale gaussienne admise donnent
 $$\boxed{\int_{-\pi\sigma_t}^{\pi\sigma_t}j(t,u)\,du\longrightarrow\sqrt{2\pi}}$$

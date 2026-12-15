@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 12 mai 2022 prévoit quatre heures avec calculatrice autorisée. Les deux parties se rendent sur des copies séparées. En sciences de l’ingénieur (trois heures indicatives), la sous-partie 1 est obligatoire. Le candidat choisit ensuite A ou B et complète les documents réponses de son parcours. En sciences physiques (une heure indicative), il choisit deux exercices parmi A, B et C. Ce guide traite toutes les questions pour permettre de travailler chaque option.
@@ -65,7 +67,9 @@ Les bornes théoriques sont $\arcsin(-0{,}10)$ et $\arcsin(0{,}20)$, soit **−5
 
 #### Solution
 
-Le cadre tourne autour du point fixe $A$. Sur le DR1, tracer **l’arc de cercle de centre $A$ et de rayon $AB$** passant par le point $B$ de référence. L’arc est du côté avant du vélo. Depuis la demi-droite horizontale $[AB)$, tracer une demi-droite à **+11,54°** pour placer $B_1$ et une autre à **−5,74°** pour placer $B_2$, à leurs intersections avec l’arc. À l’échelle $1/5$, le rayon correspondant à l’empattement de 1 010 mm vaut 202 mm.
+Le cadre tourne autour du point fixe $A$. Sur le DR1, tracer **l’arc de cercle de centre $A$ et de rayon $AB$** passant par le point $B$ de référence. L’arc est du côté avant du vélo.
+
+Depuis la demi-droite horizontale $[AB)$, tracer une demi-droite à **+11,54°** pour placer $B_1$ et une autre à **−5,74°** pour placer $B_2$, à leurs intersections avec l’arc. À l’échelle $1/5$, le rayon correspondant à l’empattement de 1 010 mm vaut 202 mm.
 
 > [!METHODE]
 > Pour construire une position sur un arc de rotation, tracer d’abord le rayon dans la direction de la position voulue, puis repérer son intersection avec l’arc du côté utile.
@@ -185,7 +189,7 @@ Avec $D_{\rm poulie}=35{,}65\ \mathrm{mm}$, on trouve **$d\simeq 1{,}67\ \mathrm
 ### Q1.9
 
 > [!INDICATION]
-> Le déplacement donné est un incrément. Comment utiliser deux valeurs de la fonction de la figure 14 pour calculer la variation correspondante ?
+> Repérer la position correspondant au premier pas de la courroie. Quelle différence y a-t-il entre la déclivité lue à cette position et sa variation depuis la position de référence ?
 
 #### Solution
 
@@ -195,15 +199,21 @@ $$
 f(x)=10^{-5}x^2+0{,}1061x+0{,}0158
 $$
 
-Pour un déplacement de 1,7 mm au voisinage de la position de référence, on calcule l’écart
+Au premier pas de 1,7 mm à partir de $x=0$, l’ajustement donne **$f(1{,}7)\simeq0{,}196\,\%$**. Comme $f(0)=0{,}0158\,\%$, la variation mesurable vaut
 
 $$
 \Delta f=f(1{,}7)-f(0)
 $$
 
-On trouve **environ 0,18 point de déclivité**, inférieur au seuil de 0,2 point. La résolution de la chaîne d’acquisition convient à la précision visée. La validation de la plage d’inclinaison reste celle de Q1.6.
+On trouve **environ 0,18 point de déclivité**. Pour un pas de 1,7 mm à partir d’une position quelconque $x$, on obtient
 
-Le terme constant de l’ajustement s’élimine dans la différence. Avec la même équation, un pas de 1,7 mm vaut entre environ 0,18 et 0,19 point sur le domaine dessiné. Cette comparaison porte sur la résolution théorique de la chaîne. La précision globale dépendrait aussi des erreurs mécaniques et de l’étalonnage.
+$$
+f(x+1{,}7)-f(x)=0{,}1803989+0{,}000034x
+$$
+
+Sur le domaine de la figure 14, $x\leq250\ \mathrm{mm}$, donc cet écart reste inférieur à 0,19 point. **La résolution respecte le seuil de 0,2 point sur toute la plage étudiée.** D’après Q1.6, les deux déclivités extrêmes ne sont toutefois pas garanties avec les deux montages.
+
+Le terme constant de l’ajustement s’élimine dans la différence. Cette comparaison porte sur la résolution théorique de la chaîne. La précision globale dépendrait aussi des erreurs mécaniques et de l’étalonnage.
 
 ## Sous-partie 2 (choix A) — Assurer la mise en mouvement de l’ensemble {vélo + cycliste}
 
@@ -277,7 +287,11 @@ Les deux forces ont la même intensité et des sens opposés. Le moment statique
 
 #### Solution
 
-Sur le DR3, tracer $\vec P$ en $G$ verticalement vers le bas, $\vec C_{\mathrm{sol}\to E}$ en $C$ vers le haut sur $(CB)$, et $\vec D_{\mathrm{sol}\to E}$ en $D$ vers le haut sur le support oblique indiqué, côté arrière.
+Sur le DR3, tracer les trois actions extérieures.
+
+- En $G$, tracer $\vec P$ verticalement vers le bas.
+- En $C$, tracer $\vec C_{\mathrm{sol}\to E}$ vers le haut sur $(CB)$.
+- En $D$, tracer $\vec D_{\mathrm{sol}\to E}$ vers le haut sur le support oblique indiqué, côté arrière.
 
 Le moment de la réaction en $D$ est nul autour de $D$. Les bras de levier perpendiculaires valent 0,450 m pour le poids et 0,830 m pour la réaction en $C$. En prenant positifs les moments dans le sens antihoraire, l’équilibre donne
 
@@ -348,7 +362,7 @@ $$
 \Delta t=t_{8^\circ}-t_{4^\circ}
 $$
 
-La variation de 4° prend **0,963 s environ**. Pour le chargement modélisé, **la durée simulée respecte la limite de 1 s**.
+La variation de 4° prend **0,963 s environ**. Avec l’effort résistant de 700 N correspondant à la charge maximale de 113 kg pour l’ensemble vélo et cycliste, **la durée simulée respecte la limite de 1 s**.
 
 > [!METHODE]
 > Pour une exigence définie sur une variation donnée, calculer une différence d’abscisses entre les deux niveaux choisis. Comparer ensuite exclusivement cette durée à la limite.
@@ -375,7 +389,7 @@ $$
 \boxed{U_{\rm INC}=kV_{\rm REF}}
 $$
 
-Sur la caractéristique linéaire considérée, $k$ varie de 0 à 0,176 sur 30 points de déclivité. Pour une augmentation d’un point,
+On suppose que $k$ varie de façon affine avec la déclivité, de 0 à 0,176 sur 30 points. Pour une augmentation d’un point,
 
 $$
 \Delta U_{\rm INC}=V_{\rm REF}\,\frac{0{,}176}{30}
@@ -557,12 +571,12 @@ La trajectoire donnée est rectiligne. Les trois segments de la figure 1 corresp
 Sur la trajectoire horizontale, la récupération idéale au freinage correspond à l’énergie cinétique perdue entre la vitesse de palier $v_p$ et l’arrêt. La puissance moyenne maximale récupérable est
 
 $$
-P_{\rm récup}=\frac{m v_p^{\,2}}{2\,\Delta t_{\rm frein}}
+P_{\text{récup}}=\frac{m v_p^{\,2}}{2\,\Delta t_{\rm frein}}
 $$
 
-La figure donne $v_p=55\ \mathrm{km}\cdot\mathrm{h}^{-1}$, soit environ $15{,}3\ \mathrm{m}\cdot\mathrm{s}^{-1}$, et $\Delta t_{\rm frein}=15\ \mathrm{s}$. Avec $m=1{,}4\times10^5\ \mathrm{kg}$, on obtient **$P_{\rm récup}\simeq1{,}1\ \mathrm{MW}$**. C’est de l’ordre de la puissance de 550 bouilloires électriques de 2 kW allumées ensemble.
+La figure donne $v_p=55\ \mathrm{km}\cdot\mathrm{h}^{-1}$, soit environ $15{,}3\ \mathrm{m}\cdot\mathrm{s}^{-1}$, et $\Delta t_{\rm frein}=15\ \mathrm{s}$. Avec $m=1{,}4\times10^5\ \mathrm{kg}$, on obtient **$P_{\text{récup}}\simeq1{,}1\ \mathrm{MW}$**. C’est de l’ordre de la puissance de 550 bouilloires électriques de 2 kW allumées ensemble.
 
-Au freinage, la variation d’énergie cinétique de la rame est négative. L’énergie récupérable est la valeur positive de la perte. Avec les lectures du graphique, elle représente environ 16 MJ, en accord avec les 4,5 kWh fournis pour la question suivante.
+Au freinage, la variation d’énergie cinétique de la rame est négative. L’énergie récupérable est la valeur positive de la perte. Avec les lectures du graphique, elle représente environ 16 MJ, en accord avec les 4,5 kWh fournis avant la question 4.
 
 ### Q3
 
@@ -574,11 +588,11 @@ Au freinage, la variation d’énergie cinétique de la rame est négative. L’
 Le démarrage fait gagner la même énergie cinétique, en 10 s. Dans le modèle idéal,
 
 $$
-P_{\rm min}=\frac{m v_p^{\,2}}{2\,\Delta t_{\rm démarrage}}
+P_{\rm min}=\frac{m v_p^{\,2}}{2\,\Delta t_{\text{démarrage}}}
 $$
 
 $$
-\frac{P_{\rm min}}{P_{\rm récup}}=\frac{\Delta t_{\rm frein}}{\Delta t_{\rm démarrage}}
+\frac{P_{\rm min}}{P_{\text{récup}}}=\frac{\Delta t_{\rm frein}}{\Delta t_{\text{démarrage}}}
 $$
 
 Le rapport vaut 1,5. **La puissance moyenne minimale de démarrage, environ 1,6 MW, est supérieure à la puissance moyenne maximale récupérable.**
@@ -592,11 +606,11 @@ Le rapport vaut 1,5. **La puissance moyenne minimale de démarrage, environ 1,6 
 > Ramener l’énergie à stocker à l’unité du tableau. Combien d’éléments de chaque technologie faut-il pour atteindre cette capacité ?
 
 > [!INDICATION]
-> Une fois le nombre d’éléments trouvé, exploiter la colonne de volume.
+> Une fois le nombre d’éléments trouvé, exploiter la colonne de volume. Vérifier aussi si ces éléments peuvent recevoir l’énergie pendant la durée du freinage.
 
 #### Solution
 
-Pour stocker les $4{,}5\ \mathrm{kWh}$ indiqués, on divise cette énergie par l’énergie nominale d’un élément et on arrondit le nombre $n$ à l’entier supérieur. Le volume total vaut $nV_{\rm élément}$.
+Pour stocker les $4{,}5\ \mathrm{kWh}$ indiqués, on divise cette énergie par l’énergie nominale d’un élément et on arrondit le nombre $n$ à l’entier supérieur. Le volume total vaut $nV_{\text{élément}}$.
 
 | Stockage | Énergie par élément | Nombre d’éléments | Volume total |
 |---|---:|---:|---:|
@@ -605,6 +619,16 @@ Pour stocker les $4{,}5\ \mathrm{kWh}$ indiqués, on divise cette énergie par l
 | Volant d’inertie | 400 Wh | 12 | $1\,980\ \mathrm{dm}^3$ |
 
 **La batterie Ni-Cd est le stockage le moins encombrant pour ce seul critère de capacité énergétique.**
+
+Si l’on impose aussi d’absorber la puissance moyenne du freinage, il faut que $nP_{\text{élément}}\geq P_{\text{récup}}$. On retient le plus grand des deux effectifs requis par l’énergie et par la puissance. Avec la valeur non arrondie de Q2, on obtient les volumes suivants.
+
+| Stockage | Nombre d’éléments retenu | Volume total arrondi |
+|---|---:|---:|
+| Batterie Ni-Cd | 2 697 | 4 072 dm³ |
+| Supercondensateur | 1 030 | 958 dm³ |
+| Volant d’inertie | 34 | 5 610 dm³ |
+
+**Les supercondensateurs sont les moins encombrants sous ces deux contraintes.** Ce calcul sur la puissance moyenne ne garantit pas l’absorption de la pointe de puissance en début de freinage.
 
 > [!PIEGE]
 > Un dimensionnement doit garantir une capacité suffisante. Arrondir le nombre d’éléments vers le haut avant de calculer le volume, en utilisant les 4,5 kWh donnés.
@@ -694,28 +718,28 @@ Les raies verticales résultent des **interférences** des ondes lumineuses issu
 ### Q3
 
 > [!INDICATION]
-> Mesurer plusieurs espacements en travers des raies de la figure 2a et utiliser la flèche de cette même image.
+> Mesurer plusieurs espacements en travers des raies de la figure 2a. Utiliser la flèche pour identifier le pas du quadrillage et étalonner la mesure sur plusieurs grandes divisions.
 
 > [!INDICATION]
 > Isoler le pas des buses dans la relation d’interfrange. Mettre la distance à l’écran, l’interfrange et la longueur d’onde dans des unités compatibles.
 
 #### Solution
 
-Sur la figure 2a, mesurer horizontalement du centre de la première à celui de la septième raie visible. Avec la flèche qui représente 1 cm, la longueur $L_6$ sur l’écran vaut environ 75 mm. On divise par les six intervalles.
+Sur la figure 2a, la flèche « 1 cm » repère une grande division du quadrillage. À mi-hauteur, la distance horizontale du centre de la première raie à celui de la septième vaut environ 0,80 fois la largeur de neuf grandes divisions. Ces six intervalles couvrent donc $L_6\simeq 0{,}80\times90\ \mathrm{mm}$, soit environ 72 mm sur l’écran.
 
 $$
 i_a=\frac{L_6}{6}
 $$
 
-Avec **$i_a\simeq12{,}5\ \mathrm{mm}$**, la relation d’interfrange donne
+Avec **$i_a\simeq12{,}0\ \mathrm{mm}$**, la relation d’interfrange donne
 
 $$
 a_2=\frac{\lambda D}{i_a}
 $$
 
-Pour $\lambda=532\ \mathrm{nm}$ et $D=1{,}900\ \mathrm{m}$, **$a_2\simeq80{,}9\ \mathrm{\mu m}$**.
+Pour $\lambda=532\ \mathrm{nm}$ et $D=1{,}900\ \mathrm{m}$, **$a_2\simeq84{,}2\ \mathrm{\mu m}$**.
 
-Le pointage se fait au centre des raies brillantes. La longueur correspondant à six intervalles mesure environ 7,5 fois la flèche d’échelle. Ce rapport reste le même si le PDF est agrandi uniformément.
+Sur le tirage A4, on mesure environ 50,1 mm pour six interfranges et 62,7 mm pour neuf grandes divisions. Le rapport de ces longueurs reste le même si le PDF est agrandi uniformément. L’étalonnage sur plusieurs divisions réduit l’effet d’une erreur de pointage aux extrémités de la flèche.
 
 > [!PIEGE]
 > L’image au microscope et celle de l’écran ont des étalons différents. Reporter l’étalon de la figure effectivement mesurée.
@@ -730,19 +754,19 @@ Le pointage se fait au centre des raies brillantes. La longueur correspondant à
 
 #### Solution
 
-Sur la reproduction A4, la flèche de 1 cm sur l’écran mesure environ 6,7 mm. Une marge de pointage de l’ordre de 1 mm sur la reproduction à chaque extrémité, modélisée par une loi uniforme, donne une incertitude-type de $1/\sqrt{3}\ \mathrm{mm}$ sur chaque pointé. En supposant ces lectures indépendantes et en utilisant le facteur d’échelle $10/6{,}7$, on obtient
+Sur la reproduction A4, une grande division de 1 cm sur l’écran mesure en moyenne 7,0 mm. Une marge de pointage de l’ordre de 1 mm sur la reproduction à chaque extrémité, modélisée par une loi uniforme, donne une incertitude-type de $1/\sqrt{3}\ \mathrm{mm}$ sur chaque pointé. En supposant ces lectures indépendantes et en utilisant le facteur d’échelle $10/7{,}0$, on obtient
 
 $$
-u(i_a)\simeq\frac{10}{6{,}7}\,\frac{\sqrt{2}}{6\sqrt{3}}\ \mathrm{mm}
+u(i_a)\simeq\frac{10}{7{,}0}\,\frac{\sqrt{2}}{6\sqrt{3}}\ \mathrm{mm}
 $$
 
-L’ordre de grandeur est bien **0,2 mm**. En prenant $u(\lambda)=3\ \mathrm{nm}$ et $u(D)=0{,}001\ \mathrm{m}$,
+On trouve 0,19 mm, soit **0,2 mm** après arrondi. En prenant $u(\lambda)=3\ \mathrm{nm}$ et $u(D)=0{,}001\ \mathrm{m}$,
 
 $$
 u(a_2)=a_2\sqrt{\left(\frac{u(\lambda)}{\lambda}\right)^2+\left(\frac{u(D)}{D}\right)^2+\left(\frac{u(i_a)}{i_a}\right)^2}
 $$
 
-On obtient **$u(a_2)\simeq1{,}4\ \mathrm{\mu m}$**, principalement dû à la lecture de l’interfrange.
+On obtient **$u(a_2)\simeq1{,}5\ \mathrm{\mu m}$**. La lecture de l’interfrange est la principale source d’incertitude.
 
 Une marge maximale de 1 mm sur chaque centre de la reproduction donne une incertitude-type plus petite, car le modèle prend toutes les positions dans cette marge comme équiprobables. L’échelle de l’image est prise comme donnée. Les six intervalles divisent l’incertitude attachée à la longueur totale.
 
@@ -759,9 +783,9 @@ $$
 z=\frac{\lvert a_2-a_1\rvert}{u(a_2)}
 $$
 
-Le pointage donne **$z\simeq2{,}2$**. L’écart d’environ 3 µm **dépasse légèrement le seuil usuel de compatibilité**, fixé à deux incertitudes-types. Ce résultat proche du seuil dépend du pointage et de l’échelle des photographies.
+En conservant les valeurs non arrondies de $a_2$ et de $u(a_2)$ calculées avec $i_a=12{,}0\ \mathrm{mm}$, on obtient **$z\simeq0{,}16$**, nettement inférieur au seuil usuel de 2. **La mesure interférentielle est compatible avec la référence de 84 µm.**
 
-Avec ces chiffres arrondis, une bande de deux incertitudes-types autour de la mesure interférentielle s’étend approximativement de 78,1 à 83,7 µm. La référence de 84 µm est près de sa borne haute. Un pointage légèrement différent peut déplacer le résultat de cette comparaison.
+Avec les valeurs arrondies, l’intervalle de deux incertitudes-types de part et d’autre de la mesure s’étend de 81,2 à 87,2 µm. Il contient bien la valeur de référence.
 
 ### Q6
 

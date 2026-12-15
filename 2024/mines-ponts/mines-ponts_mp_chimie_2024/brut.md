@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve comporte 19 questions en 1 h 30, sans calculatrice. Les cinq parties portent sur la structure cristalline de l’uraninite, le dosage de l’uranium avant obtention du trioxyde, la réduction de ce trioxyde par l’ammoniac puis par le carbone, et enfin l’équilibre de formation du tétrafluorure. Les applications numériques ci-dessous utilisent les approximations des annexes.
@@ -22,13 +24,11 @@ $$\boxed{M(\mathrm U)\simeq238\,\mathrm{g\,mol^{-1}}}$$
 ### Q2
 #### Solution
 
-**La maille est de type fluorine.** Voici sa représentation par plans successifs, en coordonnées réduites :
+**La maille est de type fluorine.** On la représente par plans successifs en coordonnées réduites.
 
-| Plan $z/a$ | Ion | Positions $(x/a,y/a)$ dans le plan |
-|---|---|---|
-| $0$ et $1$ | $\mathrm{U^{4+}}$ | Les quatre coins du carré et son centre $(1/2,1/2)$ |
-| $1/4$ et $3/4$ | $\mathrm{O^{2-}}$ | $(1/4,1/4)$, $(1/4,3/4)$, $(3/4,1/4)$, $(3/4,3/4)$ |
-| $1/2$ | $\mathrm{U^{4+}}$ | $(0,1/2)$, $(1,1/2)$, $(1/2,0)$, $(1/2,1)$ |
+- Dans les plans $z/a=0$ et $z/a=1$, les ions $\mathrm{U^{4+}}$ occupent les quatre coins du carré et son centre $(1/2,1/2)$.
+- Dans les plans $z/a=1/4$ et $z/a=3/4$, les ions $\mathrm{O^{2-}}$ occupent les quatre positions du produit cartésien $\{1/4,3/4\}\times\{1/4,3/4\}$.
+- Dans le plan $z/a=1/2$, les ions $\mathrm{U^{4+}}$ occupent les milieux des quatre côtés du carré.
 
 Les cations occupent donc les sommets et les centres des faces du cube. Les anions sont aux centres des huit petits cubes d’arête $a/2$.
 
@@ -48,10 +48,8 @@ $$\boxed{a=\frac{4(r_++r_-)}{\sqrt{3}}\simeq5{,}3\times10^2\,\mathrm{pm}}$$
 
 Les huit sommets comptent chacun pour un huitième et les six centres de faces pour une moitié, soit $8/8+6/2=4$ cations. Les huit sites tétraédriques sont intérieurs à la maille. Chaque cation est au centre d’un cube de huit anions voisins ; chaque anion est au centre d’un tétraèdre de quatre cations voisins.
 
-| Ion | Nombre par maille | Coordinence avec les ions de signe opposé |
-|---|---:|---:|
-| $\mathrm{U^{4+}}$ | **4** | **8** |
-| $\mathrm{O^{2-}}$ | **8** | **4** |
+- Il y a **4 cations** $\mathrm{U^{4+}}$ par maille, chacun entouré de **8 anions**.
+- Il y a **8 anions** $\mathrm{O^{2-}}$ par maille, chacun entouré de **4 cations**.
 
 La compacité est le rapport du volume des ions au volume de la maille :
 
@@ -81,16 +79,12 @@ $$\boxed{\rho\simeq1{,}2\times10^4\,\mathrm{kg\,m^{-3}}}$$
 
 À pH fixé, les degrés d’oxydation élevés sont favorisés aux potentiels élevés. En milieu acide, on rencontre donc, par potentiel décroissant, U(VI), U(IV), U(III), puis le métal. À degré d’oxydation fixé, une augmentation du pH favorise la précipitation de l’hydroxyde.
 
-| Domaine | Espèce | Degré d’oxydation de U |
-|---|---|---:|
-| **A** | $\mathrm{UO_2^{2+}}$ aqueux | $+\mathrm{VI}$ |
-| **B** | $\mathrm{UO_2(OH)_2}$ solide | $+\mathrm{VI}$ |
-| **C** | $\mathrm{U^{4+}}$ aqueux | $+\mathrm{IV}$ |
-| **D** | $\mathrm{U(OH)_4}$ solide | $+\mathrm{IV}$ |
-| **E** | $\mathrm{U^{3+}}$ aqueux | $+\mathrm{III}$ |
-| **F** | $\mathrm U$ métallique | $0$ |
+- **A** correspond à $\mathrm{UO_2^{2+}}$ aqueux et **B** à $\mathrm{UO_2(OH)_2}$ solide. L’uranium y est au degré $+\mathrm{VI}$.
+- **C** correspond à $\mathrm{U^{4+}}$ aqueux et **D** à $\mathrm{U(OH)_4}$ solide. L’uranium y est au degré $+\mathrm{IV}$.
+- **E** correspond à $\mathrm{U^{3+}}$ aqueux, au degré $+\mathrm{III}$.
+- **F** correspond à $\mathrm U$ métallique, au degré $0$.
 
-L’espèce $\mathrm{U(OH)_3}$ citée dans l’énoncé n’a pas de domaine d’existence stable sur ce diagramme.
+Sur la figure 2, au-delà de la fermeture du domaine E, D et F partagent une frontière jusqu’à $\mathrm{pH}=14$. L’espèce $\mathrm{U(OH)_3}$ citée dans l’énoncé n’a pas de domaine d’existence stable sur ce diagramme.
 
 ### Q7
 #### Solution
@@ -219,9 +213,11 @@ $$\boxed{K_1^\circ(900\,\mathrm K)\simeq10^{37}}$$
 ### Q18
 #### Solution
 
-La perte à $440\,^\circ\mathrm C$ correspond à la formation de $\mathrm{U_3O_8}$ ; c’est celle à $590\,^\circ\mathrm C$ qui caractérise la formation de $\mathrm{UO_2}$, avec départ de $\mathrm{CO_2}$. Dans le mélange broyé, les deux marches attribuées à ces réactions valent respectivement $2{,}3\,\%$ et $4{,}7\,\%$. Le mélange non broyé présente aussi un pic à $550\,^\circ\mathrm C$, dont l’attribution n’est pas donnée.
+La perte à $440\,^\circ\mathrm C$ correspond à la formation de $\mathrm{U_3O_8}$. La perte à $590\,^\circ\mathrm C$ caractérise la formation de $\mathrm{UO_2}$, avec départ de $\mathrm{CO_2}$.
 
-**L’interprétation est que le broyage favorise cinétiquement la formation du dioxyde** : il augmente la surface de contact entre oxyde et carbone. Le critère de comparaison est le renforcement du pic de carboréduction à $590\,^\circ\mathrm C$ pour la vitesse, ou de la marche correspondante pour l’avancement. Les annotations conservées ne permettent pas de chiffrer le gain par rapport au mélange non broyé.
+Dans le mélange broyé, les deux marches attribuées à ces réactions valent respectivement $2{,}3\,\%$ et $4{,}7\,\%$. Le mélange non broyé présente aussi un pic à $550\,^\circ\mathrm C$, dont l’attribution n’est pas donnée.
+
+Sur la figure 3, vers $590\,^\circ\mathrm C$, la valeur absolue du pic de vitesse de perte de masse atteint environ $0{,}30\,\%\,\mathrm{min^{-1}}$ après broyage, contre $0{,}09\,\%\,\mathrm{min^{-1}}$ sans broyage. **Le broyage accélère la formation du dioxyde pendant la chauffe.** Il augmente la surface de contact entre les grains d’oxyde et de carbone, ce qui peut expliquer cet effet cinétique.
 
 ## Partie V — Obtention du tétrafluorure d’uranium
 
