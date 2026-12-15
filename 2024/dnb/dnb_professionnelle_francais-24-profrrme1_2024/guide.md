@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La rédaction vaut **40 points**. En **1 h 30**, vous écrivez **un seul texte**. Indiquez le sujet choisi sur une copie distincte et écrivez une ligne sur deux. Le dictionnaire est autorisé, la calculatrice interdite. La copie doit rester anonyme, y compris dans la lettre. Ne la signez pas et ne donnez ni votre nom, ni celui d’un camarade, ni celui de l’établissement.
@@ -24,7 +26,7 @@ Pour choisir, essayez d’écrire la première phrase du récit et de trouver de
 
 #### Solution
 
-Le poète est déjà dans la forêt. Dans sa dernière phrase, « Et je sais presque me taire » (l. 18), le mot **presque** lui laisse juste assez de parole pour annoncer sa décision.
+Le poète parle à la première personne. Il est déjà dans la forêt et espère que les arbres l’adopteront (l. 14-15). Il sait regarder les nuages et rester en place (l. 16-17). Dans sa dernière phrase, « Et je sais presque me taire » (l. 18), le mot **presque** lui laisse juste assez de parole pour annoncer sa décision.
 
 Il faut **raconter l’installation** en faisant se succéder des actions et **décrire les nouvelles conditions de vie**. Où dort-il ? Que mange-t-il ? Comment se procure-t-il de l’eau ? Ces détails prennent du relief quand une difficulté oblige le personnage à changer ses habitudes.
 
@@ -57,7 +59,7 @@ Le récit va du jour de l’installation à un soir, un mois plus tard. Le retou
 - **I.2 — Monter un abri.** La corde, la toile et les pierres donnent à voir la tente. Le poète cède sa place à une pousse minuscule. Ce premier déménagement fait sourire et montre sa délicatesse.
 - *Transition.* Le nouveau creux paraît idéal jusqu’à la première averse.
 
-#### Partie II — Les leçons du premier soir
+#### Partie II — Les premières difficultés et les nouvelles habitudes
 
 > [!INDICATION]
 > Cherchez un détail de confort qui aurait un tout autre sens dans une maison et sous une toile.
@@ -82,7 +84,7 @@ Le récit va du jour de l’installation à un soir, un mois plus tard. Le retou
 
 | Détail du document | Ce qu’il suggère | Place dans le récit |
 |---|---|---|
-| Jules Renard, « Une famille d’arbres », *Histoires naturelles*, l. 7-8 | Les plus jeunes sont dispersés parmi les vieux arbres. Une pousse peut passer inaperçue. | I, l’emplacement de la tente |
+| Jules Renard, « Une famille d’arbres », *Histoires naturelles*, l. 7-8 | Les arbres les plus âgés sont au milieu et les plus jeunes se trouvent un peu partout. Une pousse peut passer inaperçue. | I, l’emplacement de la tente |
 | Storm Thorgerson, *Tree of half life* (2003) | Les branches dessinent un profil tourné vers la droite. Le poète reconnaît un arbre comme on reconnaît un proche. | II, le retour du village |
 | Jules Renard, l. 3 et 11-12 | Les oiseaux connaissent la source et les arbres se touchent pour vérifier que la famille est au complet. | III, la tasse et la main tendue |
 
@@ -124,7 +126,7 @@ Nous sommes tous là.
 ### Pièges à éviter
 
 > [!PIEGE]
-> « Le poète décida de rester » fait passer le récit à la troisième personne et au passé simple. Gardez la voix du promeneur dès le premier mot. Une fois la tente dressée, il reste à raconter comment se déroule une journée ordinaire.
+> « Le poète décida de rester » fait passer le récit à la troisième personne et au passé simple. Gardez la voix du promeneur dès le premier mot. Une fois la tente dressée, décrivez ses nouvelles conditions de vie en montrant, par exemple, comment il se ravitaille.
 
 > [!METHODE]
 > Une branche remue sous l’effet du vent. Dire qu’elle « tâtonne » transforme ce mouvement en geste d’une main qui cherche quelqu’un. C’est une **personnification**.
@@ -134,7 +136,7 @@ Nous sommes tous là.
 ### Analyse du sujet
 
 > [!INDICATION]
-> Dans la consigne, soulignez votre rôle, entourez le destinataire et relevez les deux verbes qui indiquent le but de la lettre.
+> Dans la phrase qui demande d’écrire une lettre, soulignez votre rôle, entourez le destinataire et relevez les deux verbes qui indiquent le but de la lettre.
 
 > [!INDICATION]
 > Essayez de terminer deux fois la phrase « Il faudrait conserver cet arbre parce que… ». Qui bénéficie de la présence de l’arbre dans chacun des deux cas ?
@@ -143,7 +145,7 @@ Nous sommes tous là.
 
 Un **éco-délégué** écrit au **chef d’établissement**. Il parle en son nom et peut proposer une action collective. Dans cette lettre, il s’adresse à une principale, la vouvoie et lui demande de conserver l’arbre centenaire du parc.
 
-Il doit **exprimer une émotion** à l’annonce de l’abattage et **convaincre** en développant au moins deux arguments. Le souvenir du premier jour au collège rend la tristesse compréhensible. L’ombre dont profitent les élèves et l’abri qu’offre l’arbre aux animaux donnent deux raisons distinctes de le préserver.
+Il doit **exprimer une émotion** à l’annonce de l’abattage et **inviter la principale à garder l’arbre**. Pour la convaincre, il développe au moins deux arguments. Le souvenir du premier jour au collège rend la tristesse compréhensible. L’ombre dont profitent les élèves et l’abri qu’offre l’arbre aux animaux donnent deux raisons distinctes de le préserver.
 
 > [!METHODE]
 > **Rappel de cours.** La thèse est l’idée que l’on défend. L’argument explique pourquoi on la défend. L’exemple la rend concrète. Pour vérifier un paragraphe, cherchez la raison avancée, le fait qui l’illustre et la conséquence qu’aurait l’abattage.
@@ -234,7 +236,7 @@ Je vous prie d’agréer, Madame la Principale, l’expression de mon respect.
 > « Il donne de l’ombre » et « il nous protège du soleil » expriment la même idée. Pour obtenir un deuxième argument, changez de point de vue. Pensez par exemple aux êtres vivants qui dépendent de l’arbre.
 
 > [!METHODE]
-> Dans « Pourriez-vous demander… », le **conditionnel** marque la politesse. Il a un autre emploi dans « Même si nous plantions un jeune arbre […], il faudrait attendre des années ». L’imparfait après *si* exprime l’hypothèse et le conditionnel indique sa conséquence.
+> Dans « Pourriez-vous demander… », le **conditionnel** marque la politesse. Il a un autre emploi dans « Même si nous plantions un jeune arbre […], il faudrait attendre des années ». L’imparfait *plantions* exprime une hypothèse introduite par *même si*. Le conditionnel *faudrait* indique que, dans ce cas, l’attente resterait nécessaire pour retrouver la même ombre.
 
 ## Bilan
 
