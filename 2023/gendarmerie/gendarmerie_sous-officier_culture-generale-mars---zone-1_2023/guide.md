@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La composition de culture générale du concours externe de sous-officier de gendarmerie dure trois heures. Elle est affectée d’un coefficient 7 et une note strictement inférieure à 6/20 est éliminatoire. L’unique sujet est « le sport permet-il encore l’intégration sociale ? ». L’énoncé demande un devoir structuré en une introduction, des parties et une conclusion. Il insiste sur la pertinence de l’argumentation, la culture générale et la maîtrise du français.
@@ -61,7 +63,7 @@ Le plan part des relations qui se forment dans l’activité, examine ce qui peu
 #### Solution
 
 - **I.1 — De la rencontre à l’entraide.** Au basket, les joueurs apprennent à se démarquer pour offrir une solution de passe et à se coordonner en défense. La régularité du rendez-vous rend les attentes mutuelles plus prévisibles. Le même raisonnement vaut pour un groupe de course qui accueille des débutants et organise des sorties adaptées à plusieurs rythmes. Pour établir un effet d’intégration, précisez le moment où les personnes commencent à compter les unes sur les autres.
-- **I.2 — Un rôle qui donne une place.** La formation de jeunes arbitres de l’Union nationale du sport scolaire donne à des élèves la responsabilité d’appliquer les règles d’une rencontre. Justifier une décision devant les joueurs les exerce à prendre la parole et à traiter un désaccord. Le groupe peut y reconnaître une compétence utile, que les élèves pourront exercer ailleurs. Le bénévolat en club offre des occasions similaires.
+- **I.2 — Un rôle qui donne une place.** La formation de jeunes arbitres de l’Union nationale du sport scolaire donne à des élèves la responsabilité d’appliquer les règles d’une rencontre. En justifiant leurs décisions devant les joueurs, les jeunes arbitres apprennent à prendre la parole et à gérer les désaccords. Le groupe peut y reconnaître une compétence utile, que les élèves pourront exercer ailleurs. Le bénévolat en club offre des occasions similaires.
 - *Transition.* Ces effets se construisent au fil des séances. Il faut donc examiner qui a la possibilité de revenir et quelle place le groupe offre alors à ses membres.
 
 ### Partie II — L’accès, la sélection et la durée des liens mettent cette promesse à l’épreuve
@@ -77,7 +79,7 @@ Le plan part des relations qui se forment dans l’activité, examine ce qui peu
 
 #### Solution
 
-- **II.1 — Des conditions de pratique inégalement réunies.** Une famille peut disposer de matériel, d’un moyen de transport et d’un proche qui connaît le club. Une autre doit réunir ces conditions pour accéder à la même offre. Pierre Bourdieu relie, dans « Comment peut-on être sportif ? », ces ressources et ces dispositions acquises aux activités disponibles. La suspension des séances en France en 2020 a par ailleurs privé des pratiquants d’un rendez-vous social dont ils avaient déjà l’habitude.
+- **II.1 — Des conditions de pratique inégalement réunies.** Une famille peut disposer de matériel, d’un moyen de transport et d’un proche qui connaît le club. Sans ces appuis, une autre famille peut avoir plus de mal à accéder à la même activité. Pierre Bourdieu relie, dans « Comment peut-on être sportif ? », ces ressources et ces dispositions acquises aux activités disponibles. La suspension des séances en France en 2020 a par ailleurs privé des pratiquants d’un rendez-vous social dont ils avaient déjà l’habitude.
 - **II.2 — Un collectif soudé peut sélectionner ses membres.** Un club peut encourager la solidarité entre ses meilleurs joueurs et décourager les débutants en leur donnant trop peu d’occasions de jouer. Un groupe qui recrute surtout par relations s’ouvre à un public restreint. Les Jeux mondiaux féminins de Paris en 1922, impulsés par Alice Milliat, éclairent un obstacle institutionnel à l’accès. Leur organisation donne à des athlètes une occasion de concourir en public alors que l’accès à l’athlétisme olympique leur était fermé.
 - **II.3 — Le rassemblement des spectateurs et ses suites.** En 1998, la victoire au Stade de France rend visible un sentiment d’appartenance à l’échelle nationale. Pour en apprécier les effets au-delà de la compétition, il faut s’intéresser aux liens et aux possibilités de participation dans la vie quotidienne.
 - *Transition.* L’action publique et associative peut intervenir à deux moments, lorsque les personnes cherchent à accéder à la pratique et lorsqu’elles prennent une place dans le groupe.
