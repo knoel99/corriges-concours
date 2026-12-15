@@ -4,15 +4,17 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve d'informatique mutualisée CCINP / E3A-Polyttech, filière MP, session 2021 : 4 heures, calculatrices interdites, sujet de 11 pages composé de **trois parties indépendantes** et de **35 questions**.
+Épreuve d'informatique mutualisée CCINP / e3a-Polytech, filière MP, session 2021 : 4 heures, calculatrices interdites, sujet de 11 pages composé de **trois parties indépendantes** et de **35 questions**.
 
 - **Partie I (Q1–Q9, Python)** : partitions non croisées d'un sous-ensemble fini de $\mathbb{N}$, représentées par des listes de listes croissantes triées ; nombre $C_n$ de ces partitions (nombres de Catalan), obtenu par deux bijections (Q7, Q8) puis calculé en Python (Q9) ;
 - **Partie II (Q10–Q18)** : calcul propositionnel, clauses disjonctives, clauses et formules de Horn, propagation unitaire ; critère de satisfiabilité du problème Horn-Sat (Q18) ;
 - **Partie III (Q19–Q35, OCaml)** : arbres binaires de recherche (ABR), insertion d'une lettre et d'un mot, lecture préfixe, relation de S-équivalence sur les mots, classes sylvestres et produit de mélange (shuffle).
 
-Langages imposés : Python en partie I, OCaml en partie III. **Limite de la source** : les figures 1 à 4 du sujet sont des images dans le PDF ; l'extraction texte n'en donne qu'un rendu ASCII partiel (figures 3 et 4 lisibles, utilisées pour Q22) ; aucune valeur non déductible du texte n'est inventée.
+Langages imposés : Python en partie I, OCaml en partie III.
 
 ## Partie I — Étude des partitions non croisées
 
@@ -28,11 +30,6 @@ $Q = \{\{1,6\},\{2\},\{3,4,5,7\}\}$ est une partition de $\llbracket 7\rrbracket
 
 ### Q2
 #### Solution
-1. $P_1=\{\{1,3\},\{2,4,5\}\}$ : blocs non vides, disjoints, de réunion $\llbracket 5\rrbracket$ → **partition de $\llbracket 5\rrbracket$**. Mais $(1,2,3,4)$ vérifie $\mathrm{Cl}(1)=\mathrm{Cl}(3)$ et $\mathrm{Cl}(2)=\mathrm{Cl}(4)$ avec des classes distinctes → **croisée** (donc pas non croisée).
-2. $P_2=\{\{1,3\},\{1,2\},\{4,5\}\}$ : $1$ appartient à deux blocs → **pas une partition**.
-3. $P_3=\{\{1,3\}\,\{2,4\}\}$ : écriture invalide (blocs non séparés) et réunion $\{1,2,3,4\}\neq\llbracket 5\rrbracket$ → **pas une partition**.
-4. $P_4=\{\{1,4,5\},\{2,3\}\}$ : **partition de $\llbracket 5\rrbracket$**. Si $a<b<c<d$ avec $\mathrm{Cl}(a)=\mathrm{Cl}(c)$ et $\mathrm{Cl}(b)=\mathrm{Cl}(d)$ : la classe $\{2,3\}$ ne peut fournir que $(b,d)=(2,3)$, ce qui exige $a=1$ et $c>3$ avec $\mathrm{Cl}(c)=\mathrm{Cl}(1)=\{1,4,5\}$, puis $d>c\geq 4$ avec $\mathrm{Cl}(d)=\{2,3\}$, impossible ; si $(a,c)\subset\{1,4,5\}$, les cas $(1,4)$, $(1,5)$, $(4,5)$ sont exclus de même (pas de $d$ convenable). → **non croisée**.
-
 **Réponse** : $P_1$ et $P_4$ sont des partitions de $\llbracket 5\rrbracket$ ; seule $P_4$ est non croisée.
 
 ### Q3
@@ -49,12 +46,10 @@ On retrouve $C_4=14$.
 
 ### Q4
 #### Solution
-`mystere(P)` renvoie `True` si et seulement si $P$ est une partition de $A$ : blocs non vides, éléments dans $A$, chaque élément apparaissant au plus une fois (tableau de booléens `L`), et tous les éléments de $A$ couverts (`not (False in L)`).
-
-1. `mystere([[1,3],[1,5],[2,4]])` = `False` (l'élément 1 apparaît deux fois) ;
-2. `mystere([[1,3,4],[2]])` = `False` (l'élément 5 n'apparaît pas) ;
+1. `mystere([[1,3],[1,5],[2,4]])` = `False` ;
+2. `mystere([[1,3,4],[2]])` = `False` ;
 3. `mystere([[1,3,5],[2,4]])` = `True` ;
-4. `mystere([[],[1,2,3,4,5]])` = `False` (premier bloc vide).
+4. `mystere([[],[1,2,3,4,5]])` = `False`.
 
 ### Q5
 #### Solution
@@ -70,7 +65,7 @@ def classe(P, i):
 
 ### Q6
 #### Solution
-La définition 3 se teste par contraposée : si $\mathrm{Cl}(a)=\mathrm{Cl}(c)$ et $\mathrm{Cl}(b)=\mathrm{Cl}(d)$ sans que les quatre classes soient égales, la partition est croisée. Comme $A$ est triée, $a<b<c<d$ équivaut à $i<j<k<l$ sur les indices :
+On cherche un contre-exemple à la définition 3 : si $\mathrm{Cl}(a)=\mathrm{Cl}(c)$ et $\mathrm{Cl}(b)=\mathrm{Cl}(d)$ sans que les quatre classes soient égales, la partition est croisée. Comme $A$ est triée, $a<b<c<d$ équivaut à $i<j<k<l$ sur les indices :
 
 ```python
 def est_nc(P):
@@ -91,10 +86,14 @@ def est_nc(P):
 
 ### Q7
 #### Solution
-Soit $A$ fini de cardinal $n$ et posons $A' = A \cup \{x\}$ avec $x > \max A$, de cardinal $n+1$. Définissons $\Phi : NC(A) \to NCE(A')$ en ajoutant $x$ à la classe du minimum $m$ de $A$.
+Pour $n=0$, on a $C_0=1$ par convention et $D_1=1$ car l'unique partition d'un singleton est emboîtée.
+
+Supposons désormais $n\geq 1$. Soit $A$ fini de cardinal $n$ et posons $A' = A \cup \{x\}$ avec $x > \max A$, de cardinal $n+1$. Définissons $\Phi : NC(A) \to NCE(A')$ en ajoutant $x$ à la classe du minimum $m$ de $A$.
 
 - $\Phi(P)$ est une partition de $A'$ et est **emboîtée** car $\mathrm{Cl}'(m) = \mathrm{Cl}'(x)$.
-- **Non croisement** : supposons $a<b<c<d$ dans $A'$ avec $\mathrm{Cl}'(a)=\mathrm{Cl}'(c)$, $\mathrm{Cl}'(b)=\mathrm{Cl}'(d)$ et classes non toutes égales. Si $x\notin\{a,b,c,d\}$, les classes sont celles de $P$, contradiction. Sinon $d=x$ (x est le maximum) : $\mathrm{Cl}'(b)=\mathrm{Cl}'(x)$, donc $b\in\mathrm{Cl}_P(m)$. Si $a=m$, alors $\mathrm{Cl}'(c)=\mathrm{Cl}'(a)=\mathrm{Cl}'(x)$ donne $c\in\mathrm{Cl}_P(m)$, et les quatre éléments sont dans $\mathrm{Cl}'(m)=\mathrm{Cl}'(x)$ : contradiction. Si $a\neq m$, alors $a>m$, $c>m$, donc $\mathrm{Cl}'(a)=\mathrm{Cl}_P(a)$ et $\mathrm{Cl}'(c)=\mathrm{Cl}_P(c)$ ; le quadruplet $(m,a,b,c)$ de $A$ vérifie $m<a<b<c$, $\mathrm{Cl}_P(m)=\mathrm{Cl}_P(b)$ et $\mathrm{Cl}_P(a)=\mathrm{Cl}_P(c)$, donc $P$ non croisée force $\mathrm{Cl}_P(m)=\mathrm{Cl}_P(a)$ : les quatre classes de $a,b,c,d$ sont égales dans $\Phi(P)$, contradiction.
+- **Non-croisement.** Deux éléments de $A$ sont dans le même bloc de $\Phi(P)$ si et seulement s'ils étaient dans le même bloc de $P$. Un croisement $a<b<c<d$ entre deux blocs distincts devrait donc faire intervenir $x$, nécessairement en position $d$.
+
+  Alors $b$ appartient au bloc de $m$, tandis que $a$ et $c$ sont dans un autre bloc. En particulier, $a\neq m$. Le quadruplet $m<a<b<c$ formerait donc un croisement dans $P$, ce qui est impossible.
 - $\Phi$ est **bijective** : son inverse retire $x$ de sa classe (possible car $x\in\mathrm{Cl}'(m)$ par emboîtement) ; le résultat est une partition de $A$, non croisée (un croisement persisterait dans $A'$).
 
 Ainsi $|NC(A)| = |NCE(A')|$, c'est-à-dire :
@@ -103,7 +102,7 @@ $$\boxed{C_n = D_{n+1}}$$
 
 ### Q8
 #### Solution
-$\Phi_n$ est bijective de la réunion disjointe $\bigcup_{i=1}^{n+1} NCE(\llbracket i\rrbracket) \times NC(\llbracket i+1, n+1\rrbracket)$ sur $NC(\llbracket n+1\rrbracket)$. Le cardinal du domaine vaut :
+Par hypothèse, $\Phi_n$ est bijective de la réunion disjointe $\bigcup_{i=1}^{n+1} NCE(\llbracket i\rrbracket) \times NC(\llbracket i+1, n+1\rrbracket)$ sur $NC(\llbracket n+1\rrbracket)$. Les termes de la réunion sont disjoints puisque la première partition détermine $i$ par la réunion de ses blocs. Le cardinal du domaine vaut :
 
 $$\sum_{i=1}^{n+1} |NCE(\llbracket i\rrbracket)| \times |NC(\llbracket i+1, n+1\rrbracket)| = \sum_{i=1}^{n+1} D_i \, C_{n+1-i}$$
 
@@ -139,7 +138,7 @@ Complexité : $O(n^2)$ multiplications/additions. Valeurs : $C_0=1$, $C_1=1$, $C
 
 ### Q11
 #### Solution
-Une clause de Horn a **au plus un littéral positif** : $P_1$ contient $(x\vee y)$ à deux positifs → pas de Horn. $P_2$, $P_3=()$ (zéro positif) et $P_4$ (chaque clause a au plus un positif) sont des formules de Horn. **Réponse : $P_2$, $P_3$, $P_4$.**
+**Les formules de Horn sont $P_2$, $P_3$ et $P_4$.**
 
 ### Q12
 #### Solution
@@ -149,13 +148,17 @@ $$\boxed{\Pi(P) = (x_3 \vee x_4)}$$
 
 ### Q13
 #### Solution
-Une étape de propagation unitaire sur la clause unitaire $(x)$ supprime des clauses de $P$ et, dans les clauses restantes, ne retire que des littéraux $\neg x$. Toute clause de $P'$ est donc une sous-clause d'une clause de $P$ : comme $P$ est de Horn (au plus un littéral positif par clause), il en est de même de $P'$. Le nombre total de littéraux diminuant strictement à chaque étape, l'itération termine ; par récurrence sur le nombre d'étapes, **$\Pi(P)$ est une formule de Horn**.
+Notons $\ell$ le littéral de la clause unitaire et $\bar\ell$ son opposé. Si $\ell=\neg x$, alors $\bar\ell=x$. La propagation supprime les clauses contenant $\ell$ et retire toutes les occurrences de $\bar\ell$ des autres. Toute clause de $P'$ est donc une sous-clause d'une clause de $P$ : comme $P$ est de Horn (au plus un littéral positif par clause), il en est de même de $P'$. Le nombre total de littéraux diminuant strictement à chaque étape, l'itération termine ; par récurrence sur le nombre d'étapes, **$\Pi(P)$ est une formule de Horn**.
 
 ### Q14
 #### Solution
-($\Rightarrow$) Soit $I$ avec $[P]_I=V$. Si $P$ contient la clause unitaire $(x)$, alors $I(x)=V$. Soit $P'$ le résultat d'une étape de propagation sur $(x)$ : les clauses de $P$ contenant $x$ sont vraies sous $I$ ; dans les autres, retirer $\neg x$ (faux sous $I$) ne change pas la valeur. Donc $[P']_I=V$. En itérant, $[\Pi(P)]_I=V$.
+Soit $P'$ obtenue en propageant une clause unitaire $(\ell)$ de $P$.
 
-($\Leftarrow$) Par récurrence remontante : si $P'$ vient de $P$ par propagation sur $(x)$ et si $[P']_J=V$, posons $I=J$ sauf $I(x)=V$. Les clauses de $P$ contenant $x$ sont vraies sous $I$ ; pour une clause $C=D\vee\neg x$ de $P$, $[D]_J=V$ et $[D]_I=V$, donc $[C]_I=V$. Ainsi $[P]_I=V$.
+($\Rightarrow$) Si $I$ satisfait $P$, alors $\ell$ est vrai et $\bar\ell$ est faux sous $I$. Retirer toutes les occurrences de $\bar\ell$ des clauses conservées ne change donc pas leur valeur. La restriction de $I$ aux variables de $P'$ satisfait $P'$.
+
+($\Leftarrow$) Si $J$ satisfait $P'$, prolongeons cette interprétation à toutes les variables de $P$. La variable de $\ell$ a disparu de $P'$. On la fixe de façon à rendre $\ell$ vrai et on donne une valeur arbitraire aux autres variables disparues. Les clauses supprimées sont vraies puisqu'elles contiennent $\ell$. Les autres le sont également, car chacune contient tous les littéraux d'une clause de $P'$ satisfaite par $J$.
+
+En appliquant cette équivalence à chaque étape de propagation, on obtient
 
 $$\boxed{P \text{ satisfiable} \iff \Pi(P) \text{ satisfiable}}$$
 
@@ -167,7 +170,7 @@ Si $()\in\Pi(P)$, alors $[\Pi(P)]_I=F$ pour toute interprétation $I$ (la clause
 #### Solution
 Soit $C$ une clause de Horn, $C\neq()$ et $C$ non unitaire positive. $C$ a au plus un littéral positif.
 
-- Si $C$ a exactement un littéral positif $x$ : comme $C\neq(x)$, elle contient au moins un littéral négatif, disons $\neg y$. L'interprétation $I(x)=V$, $I(y)=F$ (et $F$ ailleurs) satisfait $C$.
+- Si $C$ a exactement un littéral positif $x$ : comme $C\neq(x)$, elle contient au moins un littéral négatif, disons $\neg y$. En attribuant $F$ à toutes les variables, on rend $\neg y$ vrai, même si $y=x$.
 - Si $C$ n'a aucun littéral positif : $C=\neg x_1\vee\dots\vee\neg x_k$ avec $k\geq 1$ (car $C\neq()$) ; l'interprétation « toutes les variables à $F$ » satisfait $C$.
 
 **Dans les deux cas, C est satisfiable.**
@@ -196,9 +199,9 @@ Insertions successives de f, a, n, t, a, s, t, i, q, u, e (les égalités vont �
 f
 ├── gauche : a
 │            └── droit : a
-│                         └── droit : i
-│                                      └── gauche : e
+│                         └── droit : e
 └── droit : n
+             ├── gauche : i
              └── droit : t
                           ├── gauche : s
                           │            └── gauche : q
@@ -293,15 +296,21 @@ Il suffit de montrer que la S-adjacence préserve l'ABR. Si $u=f_1 b f_2\, a c\,
 
 ### Q28
 #### Solution
-**(a)** La S-adjacence échange deux lettres (celles de $a$ et $c$) en conservant la longueur et le multiset des lettres : toute la classe $A$ de $w$ est contenue dans $\Sigma^n$, ensemble fini car $\Sigma$ est fini. **A est fini.**
+**(a)** La S-adjacence échange deux lettres en conservant la longueur : toute la classe $A$ de $w$ est contenue dans $\Sigma^n$, ensemble fini car $\Sigma$ est fini. **A est fini.**
 
 **(b)** Dans une S-adjacence $u=f_1 b f_2\, a c\, f_3 \leftrightarrow v=f_1 b f_2\, c a\, f_3$, l'échange porte sur $a$ et $c$, situés après $b$ : la première lettre (premier caractère de $f_1$ si $f_1\neq\varepsilon$, sinon $b$) est la même pour $u$ et $v$. La première lettre est donc invariante le long des chaînes : **tout mot de $A$ commence par $r$**.
 
-**(c)** Supposons $N(a)\neq\varnothing$. Soit $i_0$ le plus grand indice $i\in\llbracket 1, n-1\rrbracket$ tel qu'il existe $j>i$ avec $a_j<r\leq a_i$. Pour un tel $j$, si $j>i_0+1$, alors $a_{i_0+1}<r$ (sinon $(i_0+1, j)\in N(a)$, contredisant la maximalité de $i_0$) ; donc $(i_0, i_0+1)\in N(a)$. Comme $j\leq n-1$, on a $i_0\leq n-2$ : **il existe $k=i_0\in\llbracket 1, n-2\rrbracket$ tel que $(k,k+1)\in N(a)$**.
+**(c)** Supposons $N(a)\neq\varnothing$. Choisissons $(i_0,j)\in N(a)$ avec $i_0$ maximal. Si $j=i_0+1$, la paire convient déjà. Sinon, $a_{i_0+1}\geq r$ entraînerait $(i_0+1,j)\in N(a)$, ce qui contredirait la maximalité de $i_0$.
 
-**(d)** Supposons $N(a)=\varnothing$. Alors il n'existe pas $i<j$ avec $a_j<r\leq a_i$ : dès qu'un indice $i\geq 1$ vérifie $a_i\geq r$, tous les indices $j>i$ vérifient $a_j\geq r$. Soit $p$ le premier indice $\geq 1$ tel que $a_p\geq r$ (ou $p=n$ s'il n'existe pas). Alors $a = r\,u\,v$ avec $u=a_1\dots a_{p-1}$ (lettres toutes $<r$) et $v=a_p\dots a_{n-1}$ (lettres toutes $\geq r$).
+Dans les deux cas, $a_{i_0+1}<r\leq a_{i_0}$. Ainsi **$k=i_0$ convient**, avec $1\leq k\leq n-2$ puisque $i_0<j\leq n-1$.
 
-**(e)** $A$ étant fini (a), choisissons $a\in A$ tel que $|N(a)|$ soit minimal. Si $N(a)\neq\varnothing$, par (c) il existe $k$ avec $a_{k+1}<r\leq a_k$. Soit $a'$ le mot obtenu à partir de $a$ en échangeant $a_k$ et $a_{k+1}$. Comme $a_{k+1}<r\leq a_k$, le couple $(a, a')$ est une S-adjacence (forme $f_1 b f_2\, a c\, f_3$ avec $f_1=\varepsilon$, $b=r=a_0$, $f_2=a_1\dots a_{k-1}$, $a=a_{k+1}$, $c=a_k$) : $a'\in A$. Comparons $N(a')$ et $N(a)$ : les paires $(i,j)$ ne faisant intervenir ni $k$ ni $k+1$ ont même appartenance ; les paires $(i,k)$ de $N(a')$ ($i<k$, $a_i\geq r$) correspondent bijectivement aux paires $(i,k+1)$ de $N(a)$ ; les paires $(k+1,j)$ de $N(a')$ ($j>k+1$, $a_j<r$) correspondent bijectivement aux paires $(k,j)$ de $N(a)$ ; enfin $(k,k+1)\in N(a)$ mais $(k,k+1)\notin N(a')$. Donc $|N(a')| = |N(a)|-1$, ce qui contredit la minimalité de $a$. **Donc $N(a)=\varnothing$**, et par (d) $a = r\,u\,v$ avec les lettres de $u$ strictement inférieures à $r$ et celles de $v$ supérieures ou égales à $r$ ; comme $a\in A$, $a$ est S-équivalent à $w$.
+**(d)** Supposons $N(a)=\varnothing$. Alors il n'existe pas d'indices $1\leq i<j\leq n-1$ avec $a_j<r\leq a_i$ : dès qu'un indice $i\geq 1$ vérifie $a_i\geq r$, tous les indices $j>i$ vérifient $a_j\geq r$. Soit $p$ le premier indice $\geq 1$ tel que $a_p\geq r$ (ou $p=n$ s'il n'existe pas). Alors $a = r\,u\,v$ avec $u=a_1\dots a_{p-1}$ (lettres toutes $<r$) et $v=a_p\dots a_{n-1}$ (lettres toutes $\geq r$).
+
+**(e)** $A$ étant fini (a), choisissons $a\in A$ tel que $|N(a)|$ soit minimal. Si $N(a)\neq\varnothing$, par (c) il existe $k$ avec $a_{k+1}<r\leq a_k$. Soit $a'$ le mot obtenu à partir de $a$ en échangeant $a_k$ et $a_{k+1}$.
+
+Posons $\alpha=a_{k+1}$ et $c=a_k$. Comme $\alpha<r\leq c$, la lettre initiale $r$ joue le rôle de $b$ dans la définition 19. L'échange de $c\alpha$ en $\alpha c$ est donc une S-adjacence et $a'\in A$.
+
+Comparons $N(a')$ et $N(a)$ : les paires $(i,j)$ ne faisant intervenir ni $k$ ni $k+1$ ont même appartenance ; les paires $(i,k)$ de $N(a')$ ($i<k$, $a_i\geq r$) correspondent bijectivement aux paires $(i,k+1)$ de $N(a)$ ; les paires $(k+1,j)$ de $N(a')$ ($j>k+1$, $a_j<r$) correspondent bijectivement aux paires $(k,j)$ de $N(a)$ ; enfin $(k,k+1)\in N(a)$ mais $(k,k+1)\notin N(a')$. Donc $|N(a')| = |N(a)|-1$, ce qui contredit la minimalité de $a$. **Donc $N(a)=\varnothing$**, et par (d) $a = r\,u\,v$ avec les lettres de $u$ strictement inférieures à $r$ et celles de $v$ supérieures ou égales à $r$ ; comme $a\in A$, $a$ est S-équivalent à $w$.
 
 ### Q29
 #### Solution
@@ -315,15 +324,13 @@ $$\boxed{w \sim_S w_T}$$
 
 ($\Leftarrow$) Si $u, v\in Syl(T)$, alors $\circ\leftarrow u = \circ\leftarrow v = T$. Par Q29, $u\sim_S w_T$ et $v\sim_S w_T$ ; par symétrie et transitivité (Q25), $u\sim_S v$.
 
-**Deux mots sont S-équivalents si et seulement si ils appartiennent à une même classe sylvestre.**
+**Deux mots sont S-équivalents si et seulement s'ils appartiennent à une même classe sylvestre.**
 
 **III.3 — Construction de classes sylvestres (Q31–Q35).**
 
 ### Q31
 #### Solution
-Le mélange de `abba` et `ba` est l'ensemble des entrelacements des deux mots (les 15 choix de positions donnent 6 mots distincts) :
-
-$$\boxed{\texttt{abba} \mathbin{\Vert} \texttt{ba} = \{\texttt{ababba},\ \texttt{abbaba},\ \texttt{abbbaa},\ \texttt{bababa},\ \texttt{babbaa},\ \texttt{baabba}\}}$$
+$$\boxed{\texttt{abba} \mathbin{\sqcup\!\sqcup} \texttt{ba} = \{\texttt{ababba},\ \texttt{abbaba},\ \texttt{abbbaa},\ \texttt{bababa},\ \texttt{babbaa},\ \texttt{baabba}\}}$$
 
 ### Q32
 #### Solution
@@ -347,7 +354,7 @@ let rec shuffle u v =
 
 ### Q34
 #### Solution
-$L \mathbin{\Vert} M = \bigcup_{u\in L,\, v\in M} (u \mathbin{\Vert} v)$, et $L \mathbin{\Vert} M = \varnothing$ si l'un des deux langages est vide :
+$L \mathbin{\sqcup\!\sqcup} M = \bigcup_{u\in L,\, v\in M} (u \mathbin{\sqcup\!\sqcup} v)$, et $L \mathbin{\sqcup\!\sqcup} M = \varnothing$ si l'un des deux langages est vide :
 
 ```ocaml
 let rec shuffle_l l m =
@@ -362,7 +369,7 @@ let rec shuffle_l l m =
 
 ### Q35
 #### Solution
-D'après la formule admise $Syl(T) = r \cdot (Syl(T_g) \mathbin{\Vert} Syl(T_d))$ pour $T=(T_g, r, T_d)$, et $Syl(\circ)=\{\varepsilon\}$ :
+D'après la formule admise $Syl(T) = r \cdot (Syl(T_g) \mathbin{\sqcup\!\sqcup} Syl(T_d))$ pour $T=(T_g, r, T_d)$, et $Syl(\circ)=\{\varepsilon\}$ :
 
 ```ocaml
 let rec sylvestre_T t =
@@ -374,7 +381,6 @@ let rec sylvestre_T t =
 
 ## Bilan
 
-- **Partie I (Python)** : `mystere` teste qu'une liste de listes est une partition de $A$ (Q4) ; `classe` (Q5) et `est_nc` (Q6, quatre boucles sur les indices, contraposée de la définition 3). Dénombrement : bijection $NC(A) \to NCE(A\cup\{x\})$ par ajout du nouvel élément maximal à la classe du minimum (Q7 : $C_n=D_{n+1}$), puis décomposition $\Phi_n$ (Q8 : $C_{n+1}=\sum_{k=0}^n C_k C_{n-k}$, nombres de Catalan), calculés par `calcul_C` en $O(n^2)$ (Q9).
-- **Partie II (logique)** : satisfiabilité de exemples (Q10), clauses de Horn = au plus un littéral positif (Q11) ; propagation unitaire (Q12 : $\Pi(P)=(x_3\vee x_4)$) ; elle préserve le caractère Horn (Q13) et la satisfiabilité (Q14) ; critère final (Q18) : une formule de Horn $P$ est non satisfiable si et seulement si la clause vide $()$ apparaît dans $\Pi(P)$ — le problème Horn-Sat est décidable.
-- **Partie III (OCaml)** : insertion lettre/mot (Q20–Q21), lecture préfixe (Q22–Q23 : $w_T=\texttt{sylvestre}$ pour la figure 4), et $T$ est l'ABR associé à $w_T$ (Q24, lemme d'insertion à gauche/droite de la racine + récurrence) ; la S-équivalence est une relation d'équivalence (Q25) qui commute à l'ABR (Q26–Q27 : $T\leftarrow ac = T\leftarrow ca$ si $T$ contient $b$, $a<b\leq c$) ; Q28–Q30 : $w\sim_S w_T$, et les classes de S-équivalence sont exactement les classes sylvestres ; construction par mélange (Q31–Q35 : `ajout_lettre`, `shuffle`, `shuffle_l`, `sylvestre_T` avec $Syl(T)=r\cdot(Syl(T_g)\mathbin{\Vert}Syl(T_d))$).
-- **Limites** : figures 1–4 du sujet extraites en images ; la figure 4 a été lue sur le rendu ASCII du texte (réponse `sylvestre`) ; aucune donnée inventée.
+- **Partie I (Python)** : `mystere` teste qu'une liste de listes est une partition de $A$ (Q4) ; `classe` (Q5) et `est_nc` (Q6, quatre boucles sur les indices, recherche d'un contre-exemple à la définition 3). Dénombrement : bijection $NC(A) \to NCE(A\cup\{x\})$ par ajout du nouvel élément maximal à la classe du minimum (Q7 : $C_n=D_{n+1}$), puis décomposition $\Phi_n$ (Q8 : $C_{n+1}=\sum_{k=0}^n C_k C_{n-k}$, nombres de Catalan), calculés par `calcul_C` en $O(n^2)$ (Q9).
+- **Partie II (logique)** : satisfiabilité des exemples (Q10), clauses de Horn = au plus un littéral positif (Q11) ; propagation unitaire (Q12 : $\Pi(P)=(x_3\vee x_4)$) ; elle préserve le caractère Horn (Q13) et la satisfiabilité (Q14) ; critère final (Q18) : une formule de Horn $P$ est non satisfiable si et seulement si la clause vide $()$ apparaît dans $\Pi(P)$ — le problème Horn-Sat est décidable.
+- **Partie III (OCaml)** : insertion lettre/mot (Q20–Q21), lecture préfixe (Q22–Q23 : $w_T=\texttt{sylvestre}$ pour la figure 4), et $T$ est l'ABR associé à $w_T$ (Q24, lemme d'insertion à gauche/droite de la racine + récurrence) ; la S-équivalence est une relation d'équivalence (Q25) qui préserve l'ABR associé (Q26–Q27 : $T\leftarrow ac = T\leftarrow ca$ si $T$ contient $b$, $a<b\leq c$) ; Q28–Q30 : $w\sim_S w_T$, et les classes de S-équivalence sont exactement les classes sylvestres ; construction par mélange (Q31–Q35 : `ajout_lettre`, `shuffle`, `shuffle_l`, `sylvestre_T` avec $Syl(T)=r\cdot(Syl(T_g)\mathbin{\sqcup\!\sqcup}Syl(T_d))$).
