@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le thème italien de l’ENS de Lyon se compose d’un seul extrait de *Trois femmes puissantes* de Marie NDiaye (2009), à traduire en quatre heures, sans dictionnaire. Norah et sa sœur savent que Sony ne reviendra pas en France. Leur mère attend encore son retour. Au téléphone, elle tente d’inverser le sens du voyage proposé. Le luxe des vêtements de Sony, visible jusque sur les photos floues que reçoit la mère, laisse deviner la prospérité du père.
@@ -51,7 +53,7 @@ Gli anni passavano e la dolorosa condiscendenza della loro madre ebbe per unica 
 
 Ma lui sapeva che lei mentiva, lo sapeva anche lei e, col fiato mozzo, non poté aggiungere altro.
 
-Che il loro padre non avrebbe mai voluto accollarsi le due figlie, che non avrebbe fatto nulla per trattenerle accanto a sé, era talmente evidente che la madre permise loro di andare laggiù, mandando Norah e sua sorella come emissarie della sua immensa afflizione, del suo amore un po’ disincarnato per un ragazzo di cui il padre le mandava di tanto in tanto una foto, scattata male, sempre sfocata, in cui Sony non mancava mai di sorridere e che attestava anche la sua buona salute, la sua sorprendente bellezza, la magnificenza del suo guardaroba.
+Che il loro padre non avrebbe mai voluto accollarsi le due figlie, che non avrebbe fatto alcun tentativo di trattenerle accanto a sé, era talmente evidente che la madre permise loro di andare laggiù, mandando Norah e sua sorella come emissarie della sua immensa afflizione, del suo amore un po’ disincarnato per un ragazzo il cui padre le mandava di tanto in tanto una foto, scattata male, sempre sfocata, in cui Sony non mancava mai di sorridere e che attestava anche la sua buona salute, la sua sorprendente bellezza, la magnificenza del suo guardaroba.
 
 Perché il villaggio turistico che il loro padre aveva rilevato quando era ancora in costruzione e che aveva attrezzato di tutto punto, con gran lusso, lo stava rendendo assai ricco.
 
@@ -61,7 +63,7 @@ A Parigi, in un moto simmetrico e contrario e come se dovesse espiare la propria
 
 **Le futur dans le passé.** Au début de l’histoire, les sœurs peuvent se dire *Sony non tornerà mai*. Elles se prononcent sur l’avenir. Lorsque le récit rapporte leur pensée au passé, le futur *non tornerà mai* devient un conditionnel composé, *non sarebbe mai tornato*. Le même décalage explique *si sarebbe sempre rifiutato*. Dans les deux cas, les sœurs restent certaines de ce qu’elles prévoient.
 
-**Les conditions exprimées ou sous-entendues.** Dans *se aveva deciso*, l’indicatif présente la décision comme une possibilité réelle, antérieure aux conséquences que prévoient les filles. Au téléphone, si l’on rétablit la condition implicite, la réplique du père devient *Se venisse in Francia, tu non lo lasceresti ripartire*. L’imparfait du subjonctif *venisse* et le conditionnel présent *lasceresti* permettent d’envisager ce qui se passerait dans cette hypothèse.
+**Les conditions exprimées ou sous-entendues.** Dans *se aveva deciso*, l’indicatif présente la décision comme une possibilité réelle, antérieure aux conséquences que prévoient les filles. Au téléphone, *so che* exprime la certitude du père sur la réaction de la mère. On peut expliciter la condition dont dépend cette réaction avec *Se venisse in Francia, tu non lo lasceresti ripartire*. L’imparfait du subjonctif *venisse* et le conditionnel présent *lasceresti* permettent d’envisager ce qui se passerait dans cette hypothèse.
 
 **L’accord du participe passé.** Dans *l’avevano saputo*, le pronom reprend tout le fait annoncé en tête de phrase. On peut le développer en *lo*, et *saputo* reste au masculin singulier. Dans *l’avrebbe giudicata*, la même élision cache *la*, qui reprend *la violenza*. Avec le pronom objet direct *la* placé avant l’auxiliaire, le participe s’accorde au féminin. Le verbe reste ensuite sous-entendu devant *inevitabile ma passeggera*.
 
