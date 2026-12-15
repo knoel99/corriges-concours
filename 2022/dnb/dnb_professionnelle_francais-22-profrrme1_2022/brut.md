@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de rédaction dure 1 h 30 et vaut 40 points. Sur une copie distincte, le candidat traite l’un des deux sujets proposés. Voici une composition pour chaque choix, dans l’ordre du sujet.
@@ -54,7 +56,7 @@ Il faut aussi du temps pour progresser. La première fois que j’ai dessiné no
 
 * * *
 
-L’affiche que je dessinais hier est destinée à la collecte de livres du quartier. J’ai tracé une pile de romans et une voisine m’a aidé à placer le texte pour qu’on puisse le lire de loin. Il m’a fallu du temps pour reprendre la mise en page avec elle et faire un dessin qui donne envie de s’arrêter. Je comprends mieux, grâce à ce projet, pourquoi le père de Fanny propose de s’occuper du jardin de son voisin quand il arrive à la maison de retraite. Il trouve une façon de partager ce qu’il aime.
+L’affiche que je dessinais hier est destinée à la collecte de livres du quartier. J’ai tracé une pile de romans et une voisine m’a aidé à placer le texte pour qu’on puisse le lire de loin. Il m’a fallu du temps pour reprendre la mise en page avec elle et faire un dessin qui donne envie de s’arrêter. Je comprends mieux, grâce à ce projet, pourquoi le père de Fanny propose de s’occuper du jardin de son voisin quelques jours après son arrivée à la maison de retraite. Il trouve une façon de partager ce qu’il aime.
 
 * * *
 
