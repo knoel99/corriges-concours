@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de chimie, biologie et physiopathologie humaines du 19 juin 2024 dure quatre heures, pour un coefficient total de 16. Elle porte sur la maladie cœliaque et se compose sur deux copies séparées. La chimie (une heure, coefficient 3) comporte deux exercices indépendants sur la vitamine C et le cholestérol. La biologie et physiopathologie humaines (trois heures, coefficient 13) étudie la réponse immunitaire, la muqueuse intestinale, la régulation de la glycémie et la cancérogenèse. Le document 6C, page 17, est à rendre avec la copie de BPH.
@@ -16,9 +18,7 @@ L’épreuve de chimie, biologie et physiopathologie humaines du 19 juin 2024 du
 
 #### Solution
 
-La vitamine C, $\mathrm{C_6H_8O_6}$, est oxydée en $\mathrm{C_6H_6O_6}$. Elle cède deux électrons au diiode selon la demi-équation suivante.
-
-$$\mathrm{C_6H_8O_6} \longrightarrow \mathrm{C_6H_6O_6} + 2\,\mathrm{H^+} + 2\,\mathrm{e^-}$$
+La vitamine C, $\mathrm{C_6H_8O_6}$, figure en seconde position dans le couple oxydant/réducteur $\mathrm{C_6H_6O_6/C_6H_8O_6}$ fourni. Elle est oxydée en $\mathrm{C_6H_6O_6}$ lors du dosage.
 
 **La vitamine C est le réducteur.**
 
@@ -55,7 +55,7 @@ Avant l’équivalence, le diiode ajouté est consommé par la vitamine C et l�
 
 #### Solution
 
-Une mole de diiode réagit avec une mole de vitamine C. À l’équivalence, la quantité de vitamine C dans le prélèvement est donc la quantité de diiode versée.
+Une mole de diiode réagit avec une mole de vitamine C. La quantité de diiode versée à l’équivalence est donc égale à la quantité initiale de vitamine C dans le prélèvement.
 
 $$n_0 = C_1 V_{\mathrm E}$$
 
@@ -162,7 +162,7 @@ $$v_{\max} = \frac{c\,\Delta f}{2f_{\mathrm E}\cos(50^\circ)}$$
 
 $$v_{\max} \simeq 0{,}61\ \mathrm{m\cdot s^{-1}}$$
 
-Le document 4 donne 500 mm·s⁻¹, soit 0,500 m·s⁻¹, comme vitesse maximale dans une artère sans anomalie. Même la borne basse calculée dépasse cette valeur. **Selon le critère du document 4, la mesure indique la présence de plaques d’athérome pour tout angle compris entre 40° et 50°.**
+Le document 4 donne 500 mm·s⁻¹, soit 0,500 m·s⁻¹, comme vitesse maximale dans une artère sans anomalie. Même la borne basse calculée dépasse cette valeur. D’après ce document, le rétrécissement de l’artère par des plaques d’athérome accélère l’écoulement du sang. **La mesure est donc en faveur de la présence de plaques pour tout angle compris entre 40° et 50°.**
 
 ## Partie Biologie et physiopathologie humaines — La maladie cœliaque et pathologies associées
 
@@ -213,7 +213,7 @@ Le document 4 donne 500 mm·s⁻¹, soit 0,500 m·s⁻¹, comme vitesse maximale
 
 #### Solution
 
-Dans le puits positif, le fragment de gliadine fixé au support retient un anticorps humain anti-gliadine. Un anticorps de lapin anti-anticorps humain, porteur de peroxydase, se fixe à l’anticorps humain.
+Dans le puits positif représenté, deux fragments de gliadine fixés au support retiennent un anticorps humain anti-gliadine par ses deux sites de fixation. Un anticorps de lapin anti-anticorps humain, porteur de peroxydase, se fixe à l’anticorps humain.
 
 ```text
               ●──│           Anticorps de lapin
@@ -382,7 +382,7 @@ Les deux peptides comportent sept acides aminés. Le cinquième codon passe de `
 
 #### Solution
 
-L’inflammation chronique associée à la maladie cœliaque augmente, d’après l’énoncé, le risque de mutation du gène *P53*. Ce gène code une protéine qui peut arrêter le cycle cellulaire en cas de lésion de l’ADN. Une mutation qui altère la fonction de p53 peut donc permettre à des cellules porteuses d’anomalies de continuer à se multiplier. **L’accumulation d’anomalies et la prolifération mal contrôlée augmentent le risque de cancérisation.**
+L’inflammation chronique associée à la maladie cœliaque augmente, d’après l’énoncé, le risque de mutation du gène *P53*. Ce gène code une protéine qui peut arrêter le cycle cellulaire en cas de lésion de l’ADN. Le remplacement de l’alanine par une thréonine observé en Q4.8 peut modifier la structure de p53 et altérer cette fonction. Des cellules porteuses d’anomalies peuvent alors continuer à se multiplier. **L’accumulation d’anomalies et la prolifération mal contrôlée augmentent le risque de cancérisation.**
 
 ## 5. Bilan de la maladie cœliaque
 
