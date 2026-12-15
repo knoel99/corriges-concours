@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Physique C du concours ENS, filière PC, session 2022 (jeudi 28 avril 2022, 08h00–14h00, calculatrice interdite). Le sujet, intitulé « Effets géométriques et topologiques en physique », comporte 11 pages et **59 questions** réparties en cinq parties essentiellement indépendantes :
@@ -11,26 +13,26 @@
 - **Partie I — Pendule de Foucault (Q1–Q13)** : dynamique en référentiel terrestre tournant, force de Coriolis, rotation du plan d'oscillation, non-holonomie et angle solide balayé ;
 - **Partie II — Rotation du plan de polarisation dans une fibre optique (Q14–Q22)** : guidage (ouverture numérique, modes, fibre monomode), enroulement hélicoïdal, rotation du plan de polarisation ;
 - **Partie III — Évolution temporelle en mécanique quantique (Q23–Q35)** : approximation adiabatique, connexion et phase de Berry, boucle fermée de paramètres ;
-- **Partie IV — Monopole magnétique (Q36–Q40)** : incompatibilité avec div B = 0, potentiels vecteur Nord/Sud, corde de Dirac, flux quantifié ;
+- **Partie IV — Monopole magnétique (Q36–Q40)** : flux non nul à travers une sphère, potentiels vecteurs nord et sud, circulation sur l'équateur ;
 - **Partie V — Ondes dans l'atmosphère terrestre (Q41–Q59)** : équations en couche mince avec Coriolis, ondes de Rossby et ondes d'inertie-gravité, nombre de Chern et ondes équatoriales (Yanaï, Kelvin).
 
-Notions mobilisées : mécanique du point en référentiel non galiléen, optique géométrique et guidée, mécanique quantique adiabatique, électromagnétisme (flux, Stokes), fluide parfait en couche mince (équations d'Euler linéarisées, ondes de gravité). Le fil conducteur est la notion d'holonomie : après un cycle fermé, le système n'est pas revenu à son état initial (plan d'oscillation tourné, polarisation tournée, phase de Berry, flux de monopole).
+Notions mobilisées : mécanique du point en référentiel non galiléen, optique géométrique et guidée, mécanique quantique adiabatique, électromagnétisme (flux, Stokes), fluide parfait en couche mince (équations d'Euler linéarisées, ondes de gravité). Le fil conducteur est la notion d'holonomie : après un cycle fermé des paramètres, le plan d'oscillation, la polarisation ou la phase de l'état quantique peuvent avoir changé.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 6 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, la limite étant signalée (voir la revue).
-
-Données utiles : $g = 9{,}81\ \mathrm{m\cdot s^{-2}}$, $\Omega = 2\pi/86400 \approx 7{,}27\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}$, $\ell = 67\ \mathrm{m}$, $m = 36\ \mathrm{kg}$, latitude de Paris $\lambda = 49°$, $R_T = 6{,}4\cdot10^{6}\ \mathrm{m}$.
+Données utiles : $g = 9{,}81\ \mathrm{m\cdot s^{-2}}$, $\Omega = 2\pi/86400 \approx 7{,}27\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}$, $\ell = 67\ \mathrm{m}$, $m = 36\ \mathrm{kg}$, latitude de Paris $\lambda = 49^\circ$, $R_T = 6{,}4\cdot10^{6}\ \mathrm{m}$.
 
 ## Partie I — Pendule de Foucault
 
-*Partie 1.1 — sans Coriolis (Q1–Q4).* On note $(\vec{e_x},\vec{e_y},\vec{e_z})$ la base locale (terrestre) avec $\vec{e_z}$ verticale ascendante, $\vec{e_y}$ horizontale vers le nord, et $(\vec{e_r},\vec{e_\alpha})$ la base mobile du plan d'oscillation : $\vec{e_r} = \sin\alpha\,\vec{n} - \cos\alpha\,\vec{e_z}$ et $\vec{e_\alpha} = \cos\alpha\,\vec{n} + \sin\alpha\,\vec{e_z}$, où $\vec{n}$ est le vecteur horizontal du plan d'oscillation.
+*Partie 1.1 — sans Coriolis (Q1–Q4).* On note $(\vec{e_x},\vec{e_y},\vec{e_z})$ la base locale (terrestre) avec $\vec{e_z}$ verticale ascendante, $\vec{e_y}$ horizontale vers le nord, et $(\vec{e_r},\vec{e_\alpha})$ la base mobile du plan d'oscillation.
+
+On a $\vec{e_r} = \sin\alpha\,\vec{n} - \cos\alpha\,\vec{e_z}$ et $\vec{e_\alpha} = \cos\alpha\,\vec{n} + \sin\alpha\,\vec{e_z}$, où $\vec{n}$ est le vecteur horizontal du plan d'oscillation.
 
 ### Q1
 #### Solution
-La force d'inertie d'entraînement vaut $\vec{F}_{ie} = -m\vec{\Omega}\wedge(\vec{\Omega}\wedge\vec{r})$, de norme au plus $m\Omega^2 R_T$. Or :
+En notant $\vec r_G$ la position géocentrique de la masse, la force d'inertie d'entraînement vaut $\vec{F}_{ie} = -m\vec{\Omega}\wedge(\vec{\Omega}\wedge\vec r_G)$, de norme au plus $m\Omega^2 R_T$. Or :
 
 $$\frac{\Omega^2 R_T}{g} = \frac{(7{,}27\cdot10^{-5})^2 \times 6{,}4\cdot10^{6}}{9{,}81} \approx 3{,}4\cdot10^{-3} \ll 1$$
 
-Elle est donc négligeable devant le poids. De plus, elle est pratiquement constante à l'échelle du laboratoire et dirigée suivant la verticale : elle est absorbée dans la définition de la verticale locale (la verticale « apparente », celle du fil à plomb, inclut déjà l'effet centrifuge) ; l'écart angulaire restant entre la direction radiale et la verticale locale est au plus $\Omega^2 R_T/(2g) \approx 1{,}7\cdot10^{-3}\ \mathrm{rad} \approx 0{,}1°$, négligeable. On peut donc prendre le poids parallèle à $Oz$.
+La force d'entraînement est donc négligeable devant le poids. Dirigée perpendiculairement à l'axe des pôles et vers l'extérieur, elle a pour composante horizontale, en valeur absolue, $m\Omega^2R_T|\cos\lambda\sin\lambda|$. Au premier ordre, le fil à plomb s'écarte de la verticale radiale d'un angle au plus égal à $\Omega^2R_T/(2g)\approx 1{,}7\cdot10^{-3}\ \mathrm{rad}$. La direction radiale varie elle-même d'au plus $\ell/R_T\simeq 10^{-5}$ rad à l'échelle du pendule. On peut donc prendre le poids parallèle à $Oz$.
 
 ### Q2
 #### Solution
@@ -56,13 +58,18 @@ $$T_0 = 2\pi\sqrt{\frac{\ell}{g}} = 2\pi\sqrt{\frac{67}{9{,}81}} \approx \boxed{
 
 ### Q4
 #### Solution
-La cote de la masse est $z = -\ell\cos\alpha$, donc $\dot{z} = \ell\,\alpha\,\dot{\alpha} = O(\alpha^2)$ : au premier ordre en $\alpha$, $\dot{z} \approx 0$ et $z \approx -\ell$ (constante). **Le mouvement est horizontal au premier ordre en $\alpha$.**
+En prenant l'origine des cotes au point d'attache, $z=-\ell\cos\alpha=-\ell+\ell\alpha^2/2+O(\ell\alpha^4)$. La vitesse verticale $\dot z=\ell\sin\alpha\,\dot\alpha$ est également du second ordre en amplitude puisque $\alpha$ et $\dot\alpha$ sont du premier ordre. **Le mouvement est horizontal au premier ordre.**
 
-*Partie 1.2 — effet de la force de Coriolis (Q5–Q12).*
+*Partie 1.2 — effet de la force de Coriolis (Q5–Q13).*
 
 ### Q5
 #### Solution
-$$\omega_0 = \sqrt{\frac{9{,}81}{67}} \approx 0{,}383\ \mathrm{rad\cdot s^{-1}}, \qquad \Omega = \frac{2\pi}{86400} \approx 7{,}27\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}$$
+$$
+\begin{aligned}
+\omega_0 &= \sqrt{\frac{9{,}81}{67}} \approx 0{,}383\ \mathrm{rad\cdot s^{-1}},\\
+\Omega &= \frac{2\pi}{86400} \approx 7{,}27\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}
+\end{aligned}
+$$
 
 $$\boxed{\frac{\Omega}{\omega_0} \approx 1{,}9\cdot10^{-4} \ll 1}$$
 
@@ -74,7 +81,7 @@ $$\boxed{\vec{e_3} = \cos\lambda\,\vec{e_y} + \sin\lambda\,\vec{e_z}}$$
 
 La force de Coriolis $\vec{F}_C = -2m\vec{\Omega}\wedge\vec{v}$ avec $\vec{v} = \dot{x}\vec{e_x} + \dot{y}\vec{e_y}$ a pour composantes horizontales $2m\Omega\sin\lambda\,\dot{y}\,\vec{e_x} - 2m\Omega\sin\lambda\,\dot{x}\,\vec{e_y}$ (sa composante verticale $2m\Omega\cos\lambda\,\dot{x}\,\vec{e_z}$ est absorbée par la tension, le mouvement selon $Oz$ étant négligé). Avec $\vec{F} = -m\omega_0^2 x\,\vec{e_x} - m\omega_0^2 y\,\vec{e_y}$, on obtient bien (1) avec :
 
-$$\boxed{\tilde{\Omega} = \Omega\sin\lambda \approx 7{,}27\cdot10^{-5} \times \sin 49° \approx 5{,}5\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}}$$
+$$\boxed{\tilde{\Omega} = \Omega\sin\lambda \approx 7{,}27\cdot10^{-5} \times \sin 49^\circ \approx 5{,}5\cdot10^{-5}\ \mathrm{rad\cdot s^{-1}}}$$
 
 ### Q7
 #### Solution
@@ -94,39 +101,62 @@ $$\boxed{u(t) = x_0\, e^{-i\tilde{\Omega}t}\left[\cos(\omega t) + i\frac{\tilde{
 
 ### Q9
 #### Solution
-D'après Q5, $\tilde{\Omega}/\omega_0 \approx 1{,}9\cdot10^{-4} \ll 1$, donc $\omega \approx \omega_0$ et $\tilde{\Omega}/\omega \ll 1$ :
+D'après Q5, $\tilde{\Omega}/\omega_0 = (\Omega/\omega_0)\sin 49^\circ \approx 1{,}4\cdot10^{-4} \ll 1$, donc $\omega \approx \omega_0$ et $\tilde{\Omega}/\omega \ll 1$ :
 
 $$\boxed{u(t) \approx x_0\cos(\omega_0 t)\, e^{-i\tilde{\Omega}t}}$$
 
-**Interprétation** : la masse oscille suivant un segment de droite, d'amplitude $x_0\cos(\omega_0 t)$, dont la direction fait l'angle $-\tilde{\Omega}t$ avec $Ox$ : le plan d'oscillation tourne à la vitesse angulaire $-\tilde{\Omega} = -\Omega\sin\lambda$ dans le référentiel terrestre (sens horaire vu du dessus dans l'hémisphère nord).
+**Interprétation** : la masse oscille suivant un segment de droite, d'amplitude $|x_0|$ et d'élongation $x_0\cos(\omega_0 t)$, dont la direction fait l'angle $-\tilde{\Omega}t$ avec $Ox$ : le plan d'oscillation tourne à la vitesse angulaire $-\tilde{\Omega} = -\Omega\sin\lambda$ dans le référentiel terrestre (sens horaire vu du dessus dans l'hémisphère nord).
 
 ### Q10
 #### Solution
 En 24 h ($T = 86400\ \mathrm{s} = 2\pi/\Omega$) :
 
-$$\psi = -\tilde{\Omega}T = -2\pi\sin\lambda \approx -2\pi\sin 49° \approx \boxed{-272°}$$
+$$\psi = -\tilde{\Omega}T = -2\pi\sin\lambda \approx -2\pi\sin 49^\circ \approx \boxed{-272^\circ}$$
 
-Le plan revient à sa position initiale après 24 h si $\psi \equiv 0 \pmod{2\pi}$, c'est-à-dire $\sin\lambda = 0$ : **uniquement à l'équateur** ($\lambda = 0$). (Aux pôles, le plan tournerait de 360° en 24 h.)
+Un plan vertical **non orienté** revient sur lui-même dès que $\psi$ est un multiple de $\pi$, soit $2\sin\lambda\in\mathbb Z$. Cela se produit **à l'équateur, aux latitudes $\pm30^\circ$ et aux deux pôles**. Si l'on suit une direction orientée du plan, il faut un multiple de $2\pi$. Il reste alors l'équateur et les pôles.
 
 ### Q11
 #### Solution
-La période $T_0 = 2\pi\sqrt{\ell/g}$ ne dépend pas de $m$ : une grande longueur $\ell = 67$ m donne une période longue ($T_0 \approx 16$ s), donc une rotation du plan par période $\tilde{\Omega}T_0 \approx 9\cdot10^{-4}\ \mathrm{rad} \approx 0{,}05°$, faible mais qui s'accumule (272° en 24 h) et devient mesurable. Une masse élevée $m = 36$ kg rend l'amortissement par frottement de l'air négligeable (le temps caractéristique d'amortissement est proportionnel à $m$), donc les oscillations persistent assez longtemps pour observer la rotation ; elle autorise aussi de grandes amplitudes.
+La vitesse de précession est indépendante de $\ell$ et de $m$. Un long fil donne une grande excursion horizontale à petit angle et augmente la rotation par oscillation. Pour $\ell=67\ \mathrm m$, celle-ci vaut en valeur absolue $\tilde\Omega T_0\approx9\cdot10^{-4}\ \mathrm{rad}\approx0{,}05^\circ$ à Paris. Une masse élevée réduit l'accélération due à une même force de frottement et permet de suivre la précession plus longtemps.
 
 ### Q12
 #### Solution
-**Non, pas complètement.** La mesure de la vitesse de rotation du plan d'oscillation donne $\tilde{\Omega} = \Omega\sin\lambda$, donc la latitude $|\lambda|$ (le sens de rotation — horaire dans l'hémisphère nord — donne l'hémisphère). En revanche, rien ne dépend de la longitude : le pendule de Foucault ne permet pas de se repérer entièrement et de se diriger sur le globe, seulement de déterminer la latitude.
+**Non, pas complètement.** La mesure de la vitesse de rotation du plan d'oscillation donne $\tilde{\Omega} = \Omega\sin\lambda$, donc la latitude $|\lambda|$ (le sens de rotation — horaire dans l'hémisphère nord — donne l'hémisphère). En revanche, rien ne dépend de la longitude : le pendule de Foucault ne permet pas de se repérer entièrement et de se diriger sur le globe, seulement de déterminer la latitude. Le plan initial dépend du lâcher et n'indique aucun cap. Avec le pendule tenu à la main de la figure 2, les mouvements du support masqueraient la précession, de l'ordre de $0{,}003^\circ$ par seconde à Paris.
 
 *Non-holonomie géométrique (Q13).*
 
 ### Q13
 #### Solution
-Schéma : $\gamma$ est le parallèle de latitude $\lambda$ (cercle de centre sur l'axe des pôles, de rayon $R_T\cos\lambda$), parcouru dans le sens est en 24 h par le point d'attache $R$. La surface « entourée » est la calotte nord au-dessus de $\gamma$ :
+$\gamma$ est le parallèle de latitude $\lambda$ (cercle de centre sur l'axe des pôles, de rayon $R_T\cos\lambda$), parcouru dans le sens est en 24 h par le point d'attache $R$.
+
+```text
+                    nord
+                      ↑
+                  .---+---.
+                .' calotte '.
+             γ ( - - -+- - - ● R
+                '----→+----' / .
+              /       |    /    \
+             |        |  /       |
+             |        |/  λ      |
+             +--------O----------+ équateur
+              \       |         /
+               '.___  |  ____.'
+                    sud
+```
+
+La surface entourée est la calotte nord. Sa fraction de la surface terrestre vaut
 
 $$h(\gamma) = \frac{1}{4\pi R_T^2}\int_0^{2\pi}\!\!\int_0^{\pi/2-\lambda} R_T^2\sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$$
 
-$$\boxed{h(\gamma) = \frac{1-\sin\lambda}{2} = \frac{\chi}{4\pi} \quad\text{avec}\quad \chi = 2\pi(1-\sin\lambda) \approx 1{,}54\ \mathrm{rad} \approx 88{,}3°}$$
+$$
+\boxed{\begin{aligned}
+h(\gamma) &= \frac{1-\sin\lambda}{2} = \frac{\chi}{4\pi},\\
+\chi &= 2\pi(1-\sin\lambda) \approx 1{,}54\ \mathrm{rad} \approx 88{,}3^\circ
+\end{aligned}}
+$$
 
-Comparaison avec Q10 : $|\psi| = 2\pi\sin\lambda \approx 271{,}7° = 360° - 88{,}3°$, c'est-à-dire $\psi \equiv \chi \pmod{2\pi}$ (au signe près) : **l'angle de rotation du plan d'oscillation après un tour de la Terre est égal, modulo $2\pi$, à l'angle solide balayé par $\gamma$** — c'est la relation d'holonomie (Gauss–Bonnet sphérique).
+À Paris, l'angle solide de la calotte vaut environ $1{,}54\ \mathrm{sr}$. Sa valeur numérique donne l'angle de rotation en radians, modulo $2\pi$. En effet, avec le sens de Q10, **$\chi=\psi+2\pi$**, soit $88{,}3^\circ\simeq-271{,}7^\circ+360^\circ$.
 
 ## Partie II — Rotation du plan de polarisation dans une fibre optique
 
@@ -134,28 +164,39 @@ Comparaison avec Q10 : $|\psi| = 2\pi\sin\lambda \approx 271{,}7° = 360° - 88{
 
 ### Q14
 #### Solution
-Réfraction à l'entrée de la fibre (face perpendiculaire à l'axe) : $\sin\theta_{in} = n_1\sin\theta$, où $\theta$ est l'angle du rayon refracté avec l'axe. À l'interface cœur/gaine, l'angle d'incidence vaut $i = \frac{\pi}{2} - \theta$ ; la réflexion totale exige $\sin i > n_2/n_1$, soit $\cos\theta > n_2/n_1$, c'est-à-dire :
+Réfraction à l'entrée de la fibre (face perpendiculaire à l'axe) : $\sin\theta_{in} = n_1\sin\theta$, où $\theta$ est l'angle du rayon réfracté avec l'axe. À l'interface cœur/gaine, l'angle d'incidence vaut $i = \frac{\pi}{2} - \theta$ ; la réflexion totale exige $\sin i > n_2/n_1$, soit $\cos\theta > n_2/n_1$, c'est-à-dire :
 
 $$\sin\theta < \sqrt{1-\frac{n_2^2}{n_1^2}} \quad\Rightarrow\quad \sin\theta_{in} < \sqrt{n_1^2 - n_2^2}$$
 
-$$\boxed{\theta_{in} < \theta_c \quad\text{avec}\quad ON = \sin\theta_c = \sqrt{n_1^2 - n_2^2}}$$
+$$
+\boxed{\begin{aligned}
+\theta_{in} &< \theta_c,\\
+ON &= \sin\theta_c = \sqrt{n_1^2 - n_2^2}
+\end{aligned}}
+$$
+
+On suppose ici $\sqrt{n_1^2-n_2^2}\leq1$, comme l'exige l'existence de l'angle limite dans l'air. Au-delà, tout rayon d'entrée non rasant satisfait la condition de réflexion totale.
 
 ### Q15
 #### Solution
-Dans le cœur, $|\vec{k}| = n_1\frac{2\pi}{\lambda}$ et $k_y = n_1\frac{2\pi}{\lambda}\sin\theta$. La condition de quantification $k_y\Delta y = 2p\pi$ avec $\Delta y = 2r$ (distance transverse entre deux réflexions successives sur les faces opposées du cœur, d'après la figure 3) donne :
+On note $\lambda$ la longueur d'onde dans l'air et $\lambda_1=\lambda/n_1$ celle dans le cœur.
 
-$$\sin\theta_p = \frac{p\lambda}{2n_1 r} \quad\Rightarrow\quad \boxed{\sin\theta_{in,p} = n_1\sin\theta_p = \frac{p\lambda}{2r}}$$
+Sur la figure 3, J et K sont sur la même face. Le rayon descend de $2r$ puis remonte de $2r$, d'où **$\Delta y=4r$**. Comme $|k_y|=(2\pi/\lambda_1)\sin\theta$, la condition $|k_y|\Delta y=2p\pi$ donne pour les angles d'entrée
 
-Le guidage impose $\sin\theta_{in,p} < ON$, donc $p < \frac{2r\,ON}{\lambda}$ : le nombre de modes propagatifs est
+$$\boxed{\sin\theta_{in,p}=\frac{p n_1\lambda_1}{4r}=\frac{p\lambda}{4r}}$$
 
-$$\boxed{N \approx \frac{2r\,ON}{\lambda}}$$
+Le guidage impose $0\le p<X$ avec $X=4r\,ON/\lambda$. Les entiers admissibles vont de $0$ à $\lceil X\rceil-1$, soit
 
-(p = 0, 1, …). Fibre monomode (seul $\theta_{in} = 0$, c'est-à-dire $p = 0$) si $\frac{2r\,ON}{\lambda} < 1$, soit :
+$$\boxed{N=\left\lceil\frac{4r\,ON}{n_1\lambda_1}\right\rceil=\left\lceil\frac{4r\,ON}{\lambda}\right\rceil}$$
 
-$$\boxed{r < r_c = \frac{\lambda}{2\,ON} = \frac{\lambda}{2\sqrt{n_1^2-n_2^2}}}$$
+Si $X\leq1$, seul $p=0$ convient. La fibre est donc monomode pour $r<r_c$ et même à l'égalité, la borne sur $p$ étant stricte, avec
+
+$$\boxed{r_c=\frac{n_1\lambda_1}{4\,ON}=\frac{\lambda}{4\,ON}}$$
 
 ### Q16
 #### Solution
+L'angle $\theta_c$ demandé en Q16 est pris comme limite géométrique. La condition stricte de Q14 l'exclut des modes de Q15.
+
 Paquet axial ($\theta_{in}=0$) : il parcourt la longueur $\ell$ à la vitesse $c/n_1$ :
 
 $$t_0 = \frac{n_1\ell}{c}$$
@@ -166,11 +207,16 @@ $$t_c = \frac{n_1\ell}{c\cos\theta} = \frac{n_1^2\ell}{c\,n_2}$$
 
 Décalage temporel :
 
-$$\boxed{\Delta t = t_c - t_0 = \frac{n_1\ell}{c\,n_2}(n_1-n_2) \approx \frac{\ell\,ON^2}{2c}}$$
+$$
+\begin{aligned}
+\Delta t &= \frac{n_1\ell}{c\,n_2}(n_1-n_2)\\
+&= \frac{n_1\ell}{c}\left[\left(1-\frac{ON^2}{n_1^2}\right)^{-1/2}-1\right].
+\end{aligned}
+$$
 
-(car $n_1 - n_2 = \frac{ON^2}{n_1+n_2}$ et $n_1 \approx n_2$). Chaque paquet encode un bit : il faut une période bit $\geq \Delta t$, d'où le débit maximal :
+Pour $ON\ll n_1$, le développement $(1-x)^{-1/2}\simeq1+x/2$ donne $\Delta t\simeq\ell\,ON^2/(2cn_1)$. Dans ce modèle, pour éviter le recouvrement des bits, il faut les espacer d'au moins $\Delta t$. Le débit maximal vaut donc, avec son approximation à faible ouverture,
 
-$$\boxed{D_{max} = \frac{1}{\Delta t} \approx \frac{2c}{\ell\,ON^2}}$$
+$$\boxed{D_{\max}=\frac{1}{\Delta t}\simeq\frac{2cn_1}{\ell\,ON^2}}$$
 
 *Partie 2.2 — propriétés géométriques de la lumière guidée (Q17–Q22).* Fibre monomode enroulée sur un cylindre de rayon $R$, un tour d'hélice de pas $p$.
 
@@ -186,27 +232,44 @@ $$\boxed{\tan\theta = \frac{2\pi R}{p}}$$
 
 ### Q18
 #### Solution
-Dans le cœur, $|\vec{k}| = k = n_1\frac{2\pi}{\lambda}$ est constant et $k_z$ est constant : l'extrémité de $\vec{k}$ décrit un **cercle de la sphère de rayon $k$ à $k_z$ fixé** (un « parallèle » de la sphère des $\vec{k}$), parcouru exactement une fois par tour d'hélice. C'est la courbe $\gamma$.
+Dans le cœur, $|\vec{k}| = k = n_1\frac{2\pi}{\lambda}$ et $k_z$ sont constants.
+
+L'extrémité de $\vec{k}$ décrit un **cercle de la sphère de rayon $k$ à $k_z$ fixé** (un « parallèle » de la sphère des $\vec{k}$), parcouru exactement une fois par tour d'hélice. C'est la courbe $\gamma$.
 
 ### Q19
 #### Solution
-Schéma : sphère de rayon $k$ centrée en $O$ dans l'espace $(k_x,k_y,k_z)$ ; $\gamma$ est le parallèle de colatitude $\theta$ (angle entre $\vec{k}$ et l'axe $Oz$), parcouru dans le sens direct. L'aire de la calotte contenant le pôle nord ($k_z = k$) est :
+Sur la sphère de rayon $k$, $\gamma$ est le parallèle de colatitude $\theta$, de cote $k_z=k\cos\theta$ et de rayon $k\sin\theta$. Dans cette coupe méridienne, $k_\perp=\sqrt{k_x^2+k_y^2}$ du côté de P. Le segment pointillé représente la projection du parallèle.
 
-$$\boxed{S_\gamma = 2\pi k^2(1-\cos\theta)}$$
+```text
+                k_z
+                 ↑
+              .--+--.
+           γ ●···+···● P
+            /    |  / \
+           |     |θ/   |
+           |     |/    |
+           +-----O-----+ → k⊥
+            \    |    /
+             '.__|__.'
+```
 
-soit $g_\gamma = \frac{S_\gamma}{k^2} = 2\pi(1-\cos\theta)$.
+Comme en Q13, on intègre sur la calotte nord, de colatitude $0\leq u\leq\theta$.
+
+$$S_\gamma=\int_0^{2\pi}\!\!\int_0^\theta k^2\sin u\,\mathrm du\,\mathrm d\phi=\boxed{2\pi k^2(1-\cos\theta)}$$
+
+On obtient $g_\gamma = \frac{S_\gamma}{k^2} = 2\pi(1-\cos\theta)$.
 
 ### Q20
 #### Solution
-Pour balayer les valeurs de $g_\gamma$ à fibre et longueur d'onde fixées, on a fait varier l'angle $\theta$ de l'hélice — en enroulant la fibre sur des cylindres de rayons $R$ différents, ou avec des pas $p$ différents (ou un nombre de tours différent) — et on a mesuré l'angle de rotation $\beta$ du plan de polarisation en sortie (analyseur/polariseur tournant). Les points de la figure 5 s'alignent sur une droite passant par l'origine, de pente $-1$ :
+Pour un tour, on peut faire varier le rapport $p/R$, donc $\theta$. Si la longueur de fibre enroulée reste fixe, $p$ et $R$ sont liés par Q17. On relève la direction de polarisation avec un analyseur tournant. Sur la figure 5, la droite passe par l'origine et par le point de coordonnées voisines de $(4,4)$. Sa pente vaut donc **$+1$** à la précision des mesures.
 
-$$\boxed{\beta = -g_\gamma = -2\pi(1-\cos\theta) \pmod{2\pi}}$$
+$$\boxed{\beta\simeq g_\gamma=2\pi(1-\cos\theta)}$$
 
-(soit $\beta \approx -\pi\theta^2$ pour $\theta$ petit).
+Pour $\theta$ petit, $\beta\simeq\pi\theta^2$. La figure donne la rotation suivie continûment. Une mesure isolée de l'axe de polarisation ne donne cet angle que modulo $\pi$.
 
 ### Q21
 #### Solution
-Si $\gamma$ est l'équateur de la sphère ($\theta = \frac{\pi}{2}$, fibre bouclée dans un plan perpendiculaire à l'axe du cylindre), alors $g_\gamma = 2\pi$ et $\beta = -2\pi \equiv 0 \pmod{2\pi}$ : **aucune rotation observable du plan de polarisation** (la polarisation est inchangée entre l'entrée et la sortie).
+Si $\gamma$ est l'équateur de la sphère ($\theta = \frac{\pi}{2}$, fibre bouclée dans un plan perpendiculaire à l'axe du cylindre), alors $g_\gamma = 2\pi$ et $\beta = 2\pi \equiv 0 \pmod{2\pi}$ : **aucune rotation observable du plan de polarisation** (la polarisation est inchangée entre l'entrée et la sortie).
 
 ### Q22
 #### Solution
@@ -214,7 +277,7 @@ Si $\gamma$ est l'équateur de la sphère ($\theta = \frac{\pi}{2}$, fibre boucl
 |---|---|
 | $\gamma$ = parallèle de latitude $\lambda$ sur la sphère terrestre (trajectoire du point d'attache) | $\gamma$ = parallèle ($k_z$ = cte) sur la sphère de rayon $k$ (trajectoire de l'extrémité de $\vec{k}$) |
 | surface balayée : calotte d'aire $2\pi R_T^2(1-\sin\lambda)$ | aire $S_\gamma = 2\pi k^2(1-\cos\theta)$ |
-| holonomie = rotation du plan d'oscillation, $\psi = -2\pi\sin\lambda$ en 24 h | holonomie = rotation du plan de polarisation, $\beta = -S_\gamma/k^2$ |
+| holonomie = rotation du plan d'oscillation, $\psi = -2\pi\sin\lambda$ en 24 h | holonomie = rotation du plan de polarisation, $\beta = S_\gamma/k^2$ |
 | couplage : composante verticale $\Omega\sin\lambda$ de la rotation terrestre | couplage : angle $\theta$ de l'hélice (géométrie de l'enroulement) |
 | rotation nulle à l'équateur ($\lambda = 0$) | rotation nulle (mod $2\pi$) pour $\gamma$ = équateur ($\theta = \pi/2$) |
 
@@ -222,11 +285,18 @@ Si $\gamma$ est l'équateur de la sphère ($\theta = \frac{\pi}{2}$, fibre boucl
 
 *Partie 3.1 — approximation adiabatique (Q23–Q30).* Particule dans $V(x;\vec{\lambda})$, états stationnaires $\phi_n(x;\vec{\lambda})$, énergies $E_n(\vec{\lambda})$.
 
+On note $\langle u|v\rangle=\int_0^L u^*(x)v(x)\,\mathrm dx$. Pour projeter sur $\phi_p$, on multiplie par $\phi_p^*$ puis on intègre sur $[0,L]$.
+
 ### Q23
 #### Solution
-$\vec{\lambda}$ = cste, donc $\partial\phi_n/\partial t = 0$ et $i\hbar\partial\psi/\partial t = i\hbar\sum_n \dot{c}_n\phi_n$. La projection de l'équation de Schrödinger (5) sur $\phi_p^*$ (base orthonormée) donne :
+$\vec{\lambda}$ = cste, donc $\partial\phi_n/\partial t = 0$ et $i\hbar\partial\psi/\partial t = i\hbar\sum_n \dot{c}_n\phi_n$. La projection de l'équation de Schrödinger (5) sur $\phi_p$ (base orthonormée) donne :
 
-$$i\hbar\dot{c}_p = E_p c_p \quad\Rightarrow\quad c_p(t) = c_p(0)e^{-iE_p t/\hbar}$$
+$$
+\begin{aligned}
+i\hbar\dot{c}_p &= E_p c_p,\\
+c_p(t) &= c_p(0)e^{-iE_p t/\hbar}
+\end{aligned}
+$$
 
 $$\boxed{\psi(x,t) = \sum_{n} c_n(0)\, e^{-iE_n t/\hbar}\,\phi_n(x;\vec{\lambda})}$$
 
@@ -236,7 +306,7 @@ Si $c_n(0) = \delta_{np}$ : $\psi(x,t) = e^{-iE_p t/\hbar}\phi_p(x;\vec{\lambda}
 
 ### Q25
 #### Solution
-Le membre de gauche de (5) s'écrit $i\hbar\sum_n\left(\dot{c}_n\phi_n + c_n\frac{d\phi_n}{dt}\right)$ avec $\frac{d\phi_n}{dt} = \dot{\vec{\lambda}}\cdot\vec{\nabla}_{\!\lambda}\phi_n$. En projetant sur $\phi_p^*$ :
+Le membre de gauche de (5) s'écrit $i\hbar\sum_n\left(\dot{c}_n\phi_n + c_n\frac{d\phi_n}{dt}\right)$ avec $\frac{d\phi_n}{dt} = \dot{\vec{\lambda}}\cdot\vec{\nabla}_{\!\lambda}\phi_n$. En projetant sur $\phi_p$ :
 
 $$i\hbar\dot{c}_p = E_p c_p - \hbar\sum_n \alpha_{pn}(t)c_n$$
 
@@ -248,11 +318,20 @@ $$\boxed{\alpha_{pn}(t) = i\,\dot{\vec{\lambda}}(t)\cdot\langle\phi_p|\vec{\nabl
 #### Solution
 Si $\vec{\lambda}$ = cste, $c_n(t) = c_n(0)e^{-iE_n t/\hbar}$, donc :
 
-$$d_n(t) = c_n(t)\,e^{\frac{i}{\hbar}\int_0^t E_n\mathrm{d}t'} = c_n(0) = \text{constante}$$
+$$
+\begin{aligned}
+d_n(t) &= c_n(t)\,e^{\frac{i}{\hbar}\int_0^t E_n\mathrm{d}t'}\\
+&= c_n(0) = \text{constante}
+\end{aligned}
+$$
 
 ### Q27
 #### Solution
-En écrivant $c_n = d_n e^{-\frac{i}{\hbar}\int_0^t E_n}$ dans (6) et en simplifiant, avec $\omega_{pn} = \frac{E_p-E_n}{\hbar}$ :
+Posons $\Theta_n(t)=\hbar^{-1}\int_0^t E_n(\vec\lambda(t'))\,\mathrm dt'$. La dérivée du produit $d_p=c_p e^{i\Theta_p}$ donne
+
+$$\dot d_p=e^{i\Theta_p}\left(\dot c_p+\frac{iE_p}{\hbar}c_p\right).$$
+
+Le terme en $E_p$ s'annule grâce à (6). En remplaçant $c_n$ par $d_n e^{-i\Theta_n}$, il reste la différence de phases $\Theta_p-\Theta_n=\int_0^t\omega_{pn}(t')\,\mathrm dt'$ avec $\omega_{pn}=(E_p-E_n)/\hbar$.
 
 $$\boxed{\dot{d}_p = i\sum_n \alpha_{pn}(t)\,d_n(t)\,\exp\left(i\int_0^t \omega_{pn}(t')\,\mathrm{d}t'\right)}$$
 
@@ -264,27 +343,40 @@ $$\boxed{\dot{d}_p = i\,\alpha_{p\ell}(t)\,\exp\left(i\int_0^t \omega_{p\ell}(t'
 
 ### Q29
 #### Solution
-Si $\alpha_{p\ell}$ et $\omega_{p\ell}$ sont constants :
+Comme $p\ne\ell$, $d_p(0)=0$. Si $\alpha_{p\ell}$ et $\omega_{p\ell}$ sont constants et $\omega_{p\ell}\ne0$, l'intégration de (8) donne
 
 $$\boxed{d_p(t) = \frac{\alpha_{p\ell}}{\omega_{p\ell}}\left(e^{i\omega_{p\ell}t} - 1\right)}$$
 
 et $|d_p| \leq \frac{2|\alpha_{p\ell}|}{|\omega_{p\ell}|}$.
 
+Si $\omega_{p\ell}=0$, (8) donne directement $d_p(t)=i\alpha_{p\ell}t$.
+
 ### Q30
 #### Solution
-L'approximation (7) $|c_p| \ll 1$ ($p \neq \ell$) est contrôlée par le paramètre sans dimension :
+Puisque $|c_p|=|d_p|$, la borne de Q29 conduit, pour chaque $p\ne\ell$, au critère local
 
 $$\boxed{\frac{|\alpha_{p\ell}|}{|\omega_{p\ell}|} = \frac{\hbar\,|\dot{\vec{\lambda}}\cdot\langle\phi_p|\vec{\nabla}_{\!\lambda}\phi_\ell\rangle|}{|E_p - E_\ell|} \ll 1}$$
 
-Condition suffisante : la variation de $\vec{\lambda}$ doit être lente devant les fréquences de Bohr, c'est-à-dire $|\dot{\vec{\lambda}}| \ll \frac{|E_p-E_\ell|}{\hbar\,|\langle\phi_p|\vec{\nabla}_{\!\lambda}\phi_\ell\rangle|}$ pour tout $p \neq \ell$.
+Pour des coefficients variables, posons $a=\alpha_{p\ell}/\omega_{p\ell}$ et $\Theta(t)=\int_0^t\omega_{p\ell}(t')\,\mathrm dt'$. Au premier ordre, (8) s'écrit $\dot d_p=a\,\frac{\mathrm d}{\mathrm dt}e^{i\Theta}$. Une intégration par parties donne, pour $0\le t\le T$,
+
+$$
+\begin{aligned}
+d_p(t)&=[a e^{i\Theta}]_0^t-\int_0^t\dot a(t')e^{i\Theta(t')}\,\mathrm dt',\\
+|c_p(t)|&\le 2\max_{[0,T]}|a|+\int_0^T|\dot a(t')|\,\mathrm dt'.
+\end{aligned}
+$$
+
+Il suffit à cet ordre que ce majorant soit très petit devant $1$ pour tout $p\ne\ell$. C'est le cas si l'on parcourt assez lentement un trajet fixé $\vec\lambda(t)=\vec\Lambda(t/T)$, avec des états et énergies propres réguliers et des écarts d'énergie minorés en valeur absolue par une constante positive.
+
+En effet, $a(t)=b(t/T)/T$ avec $b$ et sa dérivée bornés indépendamment de $T$, donc les deux termes du majorant décroissent en $1/T$.
 
 *Partie 3.2 — phase de Berry (Q31–Q35).*
 
 ### Q31
 #### Solution
-Dans l'approximation adiabatique, $c_n \approx 0$ pour $n \neq \ell$, et (6) se réduit à :
+Dans l'approximation adiabatique, $c_n \approx 0$ pour $n \neq \ell$, et $\hbar\alpha_{\ell\ell}=\dot{\vec\lambda}\cdot\vec A_\ell$. L'équation (6) se réduit à
 
-$$i\hbar\dot{c}_\ell = \left(E_\ell - \hbar\,\dot{\vec{\lambda}}\cdot\vec{A}_\ell\right)c_\ell$$
+$$i\hbar\dot{c}_\ell = \left(E_\ell - \dot{\vec{\lambda}}\cdot\vec{A}_\ell\right)c_\ell$$
 
 avec la connexion de Berry $\vec{A}_\ell = i\hbar\langle\phi_\ell|\vec{\nabla}_{\!\lambda}\phi_\ell\rangle$, de composantes $A_{\ell,i} = i\hbar\langle\phi_\ell|\partial\phi_\ell/\partial\lambda_i\rangle$. Réalité : $\partial_i\langle\phi_\ell|\phi_\ell\rangle = 0$ donne $\langle\phi_\ell|\partial_i\phi_\ell\rangle^* = -\langle\phi_\ell|\partial_i\phi_\ell\rangle$ (imaginaire pur), donc **$A_{\ell,i}$ est réel**.
 
@@ -302,13 +394,18 @@ Pour un état propre unique, $|\psi|^2 = |c_\ell|^2|\phi_\ell|^2 = |\phi_\ell|^2
 
 $$|\psi|^2 = \frac{1}{2}\left(|\phi_\ell|^2 + |\phi_{\ell'}|^2\right) + \mathrm{Re}\left[\phi_\ell^*\phi_{\ell'}\,e^{i(\Phi_{\ell'}-\Phi_\ell)}\right]$$
 
-le terme d'interférence dépend de la différence des phases, donc de la différence des phases géométriques : **la phase de Berry déplace les interférences**, elle est observable sur la densité de probabilité.
+La différence des phases géométriques contribue à la phase relative. Elle **peut déplacer les interférences** là où les deux fonctions d'onde se recouvrent.
 
 ### Q34
 #### Solution
-$\vec{\lambda} \in \mathbb{R}^3$, boucle fermée $\gamma$ ($\vec{\lambda}(T) = \vec{\lambda}(0)$) : par le théorème de Stokes :
+Soit $S$ une surface orientée de bord $\gamma$ dans l'espace des paramètres de dimension trois. Si $\vec A_\ell$ est régulière sur $S$, le théorème de Stokes donne
 
-$$\boxed{\Phi_{geom} = \frac{1}{\hbar}\oint_\gamma \vec{A}_\ell\cdot\mathrm{d}\vec{\lambda} = \frac{1}{\hbar}\int_S \vec{B}_\ell\cdot\mathrm{d}\vec{S} \quad\text{avec}\quad \vec{B}_\ell = \vec{\mathrm{rot}}\,\vec{A}_\ell}$$
+$$
+\boxed{\begin{aligned}
+\Phi_{geom} &= \frac{1}{\hbar}\oint_\gamma \vec{A}_\ell\cdot\mathrm{d}\vec{\lambda} = \frac{1}{\hbar}\int_S \vec{B}_\ell\cdot\mathrm{d}\vec{S},\\
+\vec{B}_\ell &= \vec{\mathrm{rot}}\,\vec{A}_\ell
+\end{aligned}}
+$$
 
 ### Q35
 #### Solution
@@ -316,35 +413,67 @@ $$\boxed{\Phi_{geom} = \frac{1}{\hbar}\oint_\gamma \vec{A}_\ell\cdot\mathrm{d}\v
 |---|---|
 | paramètre : position sur la sphère terrestre | paramètres $\vec{\lambda} \in \mathbb{R}^m$ |
 | chemin fermé $\gamma$ = parallèle parcouru en 24 h | boucle fermée $\gamma$ dans l'espace des paramètres |
-| « connexion » : terme de Coriolis $-2\vec{\Omega}\wedge\vec{v}$ | connexion de Berry $\vec{A}_\ell = i\hbar\langle\phi_\ell|\vec{\nabla}_{\!\lambda}\phi_\ell\rangle$ |
-| holonomie = angle solide balayé → rotation du plan d'oscillation | holonomie = flux de $\vec{B}_\ell$ à travers $\gamma$ → phase géométrique |
-| aucun effet local sur le mouvement dans le plan | aucun effet local sur $|\psi|^2$ pour un état propre |
+| Pour un déplacement en longitude $\mathrm d\phi=\Omega\,\mathrm dt$, $\mathrm d\psi=-\sin\lambda\,\mathrm d\phi$ | $\mathrm d\Phi_{geom}=\vec A_\ell\cdot\mathrm d\vec\lambda/\hbar$ |
+| Après un tour, $\psi\equiv\chi\pmod{2\pi}$, où $\chi$ est l'angle solide de la calotte | Après un cycle, $\Phi_{geom}=\hbar^{-1}\int_S\vec B_\ell\cdot\mathrm d\vec S$ sous les hypothèses de Q34 |
+| La rotation du plan se mesure par rapport à la base locale | Une phase relative se mesure par interférence entre deux états |
 
 ## Partie IV — Monopole magnétique
 
 ### Q36
 #### Solution
-Schéma : lignes de champ radiales issues de $O$ dans toutes les directions, de norme $\frac{\mu_0 q_m}{4\pi r^2}$ (décroissance en $1/r^2$). Le flux à travers la sphère $S_r$ vaut :
+Les lignes de champ sont radiales. Dans toute coupe par $O$, les flèches sont sortantes pour $q_m>0$ (schéma) et entrantes pour $q_m<0$.
+
+```text
+          ↑
+      ↖   │   ↗
+        \ │ /
+    ←──── O ────→
+        / │ \
+      ↙   │   ↘
+          ↓
+```
+
+La norme vaut $\mu_0|q_m|/(4\pi r^2)$. Sur la sphère $S_r$ orientée vers l'extérieur, le champ a une composante normale constante.
 
 $$\oint_{S_r} \vec{B}_{mono}\cdot\mathrm{d}\vec{S} = \frac{\mu_0 q_m}{4\pi r^2}\times 4\pi r^2 = \mu_0 q_m \neq 0$$
 
-Or l'équation de Maxwell $\vec{\mathrm{div}}\,\vec{B} = 0$, via le théorème d'Ostrogradsky, impose un flux nul à travers toute surface fermée. **Ce champ n'est donc pas compatible avec les équations de Maxwell globales** : il faudrait $\mathrm{div}\,\vec{B} = \mu_0 q_m\delta^{(3)}(\vec{r})$.
+Pour $r>0$, $\mathrm{div}\,\vec B_{mono}=r^{-2}\partial_r(r^2 B_r)=0$. Le champ est singulier en $O$. Le flux non nul à travers une sphère entourant ce point **contredit la loi globale de Maxwell**, qui impose un flux magnétique nul à travers toute surface fermée.
 
 ### Q37
 #### Solution
-Si $\vec{B}_{mono} = \vec{\mathrm{rot}}\,\vec{A}$ existaient en tout point, on aurait :
+S'il existait un potentiel vecteur $\vec A$ régulier en tout point de l'espace, le théorème d'Ostrogradski appliqué à la boule $V_r$ donnerait
 
-$$\oint_{S_r}\vec{B}_{mono}\cdot\mathrm{d}\vec{S} = \oint_{S_r}\vec{\mathrm{rot}}\,\vec{A}\cdot\mathrm{d}\vec{S} = \int_{V_r}\vec{\mathrm{div}}(\vec{\mathrm{rot}}\,\vec{A})\,\mathrm{d}V = 0$$
+$$
+\begin{aligned}
+\oint_{S_r}\vec{B}_{mono}\cdot\mathrm{d}\vec{S} &= \oint_{S_r}\vec{\mathrm{rot}}\,\vec{A}\cdot\mathrm{d}\vec{S}\\
+&= \int_{V_r}\mathrm{div}(\vec{\mathrm{rot}}\,\vec{A})\,\mathrm{d}V = 0
+\end{aligned}
+$$
 
 (car $\mathrm{div}\,\mathrm{rot} = 0$), ce qui contredit $\mu_0 q_m \neq 0$. **Aucun potentiel vecteur global n'existe.**
 
+La contradiction subsiste si l'on suppose seulement que le potentiel est régulier sur toute la sphère. Par Stokes sur les deux hémisphères, les circulations de ce potentiel le long de l'équateur s'annuleraient, les orientations étant opposées.
+
 ### Q38
 #### Solution
-Pour un champ de la forme $A_\phi(\theta)\vec{e_\phi}$, $(\vec{\mathrm{rot}}\,\vec{A})_r = \frac{1}{r\sin\theta}\partial_\theta(\sin\theta A_\phi)$. Pour $\vec{A}_N$ : $\sin\theta A_\phi = \frac{\mu_0 q_m}{4\pi}\frac{1-\cos\theta}{r}$, donc $\partial_\theta(\sin\theta A_\phi) = \frac{\mu_0 q_m}{4\pi}\frac{\sin\theta}{r}$, d'où :
+Pour un champ de la forme $A_\phi(r,\theta)\vec{e_\phi}$, $(\vec{\mathrm{rot}}\,\vec{A})_r = \frac{1}{r\sin\theta}\partial_\theta(\sin\theta A_\phi)$. Pour $\vec{A}_N$ : $\sin\theta A_\phi = \frac{\mu_0 q_m}{4\pi}\frac{1-\cos\theta}{r}$, donc $\partial_\theta(\sin\theta A_\phi) = \frac{\mu_0 q_m}{4\pi}\frac{\sin\theta}{r}$, d'où :
 
 $$(\vec{\mathrm{rot}}\,\vec{A}_N)_r = \frac{\mu_0 q_m}{4\pi r^2}$$
 
-et de même pour $\vec{A}_S$ (avec $-1-\cos\theta$, dont la dérivée est aussi $\sin\theta$) : **les deux champs vérifient (15)**. $\vec{A}_N$ est défini sur $S_r$ privé du pôle nord ($\theta = 0$, singularité sur le demi-axe $+Oz$ — corde de Dirac) ; $\vec{A}_S$ est défini sur $S_r$ privé du pôle sud ($\theta = \pi$).
+La dérivée de $-1-\cos\theta$ est aussi $\sin\theta$, donc la composante radiale est la même pour $\vec A_S$. Pour les deux potentiels, la composante polaire du rotationnel est $-r^{-1}\partial_r(r A_\phi)=0$ et sa composante azimutale est nulle car $A_r=A_\theta=0$. **Les deux champs vérifient (15)** sur leurs domaines respectifs.
+
+Pour étudier les pôles, on utilise
+
+$$
+\begin{aligned}
+\frac{1-\cos\theta}{\sin\theta}&=\tan(\theta/2),\\
+\frac{-1-\cos\theta}{\sin\theta}&=-\cot(\theta/2).
+\end{aligned}
+$$
+
+Ainsi $\vec A_N$ se prolonge par zéro au nord et diverge au sud. Inversement, $\vec A_S$ se prolonge par zéro au sud et diverge au nord. Ces prolongements sont réguliers, car $\sin\theta\,\vec e_\phi=(-y,x,0)/r$ et l'on peut réécrire les deux facteurs sous les formes $\sin\theta/(1+\cos\theta)$ et $-\sin\theta/(1-\cos\theta)$.
+
+**Sur $S_r$, seul le pôle sud est exclu pour $\vec A_N$, seul le pôle nord pour $\vec A_S$.**
 
 ### Q39
 #### Solution
@@ -352,7 +481,7 @@ On découpe $S_r$ en calotte nord $S_N$ et calotte sud $S_S$, de frontière comm
 
 $$\oint_{S_r}\vec{B}_{mono}\cdot\mathrm{d}\vec{S} = \int_{S_N}\vec{\mathrm{rot}}\,\vec{A}_N\cdot\mathrm{d}\vec{S} + \int_{S_S}\vec{\mathrm{rot}}\,\vec{A}_S\cdot\mathrm{d}\vec{S}$$
 
-et par Stokes, avec des orientations compatibles le long de l'équateur :
+Avec la normale sortante, le bord de $S_N$ est parcouru dans le sens des $\phi$ croissants et celui de $S_S$ dans le sens opposé. En orientant les deux intégrales selon $\vec e_\phi$, Stokes donne
 
 $$\boxed{\oint_{S_r}\vec{B}_{mono}\cdot\mathrm{d}\vec{S} = \oint_{\text{équateur}}\vec{A}_N\cdot\mathrm{d}\vec{\ell} - \oint_{\text{équateur}}\vec{A}_S\cdot\mathrm{d}\vec{\ell}}$$
 
@@ -360,11 +489,11 @@ $$\boxed{\oint_{S_r}\vec{B}_{mono}\cdot\mathrm{d}\vec{S} = \oint_{\text{équateu
 #### Solution
 $$\vec{A}_N - \vec{A}_S = \frac{\mu_0 q_m}{4\pi}\frac{(1-\cos\theta)-(-1-\cos\theta)}{r\sin\theta}\vec{e_\phi} = \frac{\mu_0 q_m}{2\pi r\sin\theta}\vec{e_\phi}$$
 
-Sur l'équateur ($\theta = \pi/2$, $r = R$) : $\vec{A}_N - \vec{A}_S = \frac{\mu_0 q_m}{2\pi R}\vec{e_\phi}$, donc :
+Sur l'équateur ($\theta = \pi/2$) : $\vec{A}_N - \vec{A}_S = \frac{\mu_0 q_m}{2\pi r}\vec{e_\phi}$, donc :
 
-$$\oint_{\text{équateur}}(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell} = \frac{\mu_0 q_m}{2\pi R}\times 2\pi R = \mu_0 q_m$$
+$$\oint_{\text{équateur}}(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell} = \frac{\mu_0 q_m}{2\pi r}\times 2\pi r = \mu_0 q_m$$
 
-On retrouve exactement le flux calculé en Q36 : **la description à deux potentiels Nord/Sud est cohérente avec l'existence de la charge magnétique** (tout le flux « fuit » par la couture équatoriale, où les deux jauges diffèrent).
+On retrouve exactement le flux calculé en Q36 : **la description à deux potentiels Nord/Sud est cohérente avec l'existence de la charge magnétique**.
 
 ## Partie V — Ondes dans l'atmosphère terrestre
 
@@ -382,7 +511,12 @@ La composante selon $\vec{e_z}$ est négligée dans la suite.
 #### Solution
 Projection de (17) sur $\vec{e_z}$ ($v_z = 0$, composante verticale de $\vec{f}_{ic}$ négligée) :
 
-$$0 = -\frac{\partial p}{\partial z} - \rho g \quad\Rightarrow\quad p(x,y,z) = -\rho g z + p_2(x,y)$$
+$$
+\begin{aligned}
+0 &= -\frac{\partial p}{\partial z} - \rho g,\\
+p(x,y,z) &= -\rho g z + p_2(x,y)
+\end{aligned}
+$$
 
 avec $p_1(z) = -\rho g z$ (à une constante près).
 
@@ -390,11 +524,16 @@ avec $p_1(z) = -\rho g z$ (à une constante près).
 #### Solution
 La pression nulle à la surface libre $z = h(x,y)$ donne $p_2(x,y) = \rho g h(x,y)$, donc $p = \rho g(h - z)$. La projection horizontale de (17), divisée par $\rho$, avec $\vec{f}_{ic,\,h} = -\rho f\vec{e_z}\wedge\vec{v}$ et $f = 2\Omega\sin\lambda$, donne bien (18) :
 
-$$\boxed{\frac{\partial\vec{v}}{\partial t} + (\vec{v}\cdot\vec{\mathrm{grad}})\vec{v} + \vec{f}\wedge\vec{v} = -g\,\vec{\mathrm{grad}}\,h \quad\text{avec}\quad f = 2\Omega\sin\lambda}$$
+$$
+\boxed{\begin{aligned}
+\frac{\partial\vec{v}}{\partial t} + (\vec{v}\cdot\vec{\mathrm{grad}})\vec{v} + \vec{f}\wedge\vec{v} &= -g\,\vec{\mathrm{grad}}\,h,\\
+f &= 2\Omega\sin\lambda
+\end{aligned}}
+$$
 
 ### Q44
 #### Solution
-Vecteur densité de courant de masse : $\vec{j} = \rho\vec{v} = \rho v\,\vec{e_x}$. Bilan local de masse sur la tranche $[x, x+\mathrm{d}x]$ de hauteur $h(x)$ ($\rho$ constante) :
+Vecteur densité de courant de masse : $\vec{j} = \rho\vec{v} = \rho v\,\vec{e_x}$. Bilan local de masse par unité de largeur sur la tranche $[x, x+\mathrm{d}x]$ de hauteur $h(x)$ ($\rho$ constante) :
 
 $$\rho\frac{\partial h}{\partial t}\mathrm{d}x = \rho h(x)v(x) - \rho h(x+\mathrm{d}x)v(x+\mathrm{d}x)$$
 
@@ -404,23 +543,33 @@ $$\boxed{\frac{\partial h}{\partial t} + \frac{\partial (hv)}{\partial x} = 0}$$
 #### Solution
 Généralisation 2D :
 
-$$\boxed{\vec{J} = h\vec{v} \quad\text{et}\quad \frac{\partial h}{\partial t} + \vec{\mathrm{div}}\,\vec{J} = 0}$$
+$$
+\boxed{\begin{aligned}
+\vec{J} &= h\vec{v},\\
+\frac{\partial h}{\partial t} + \mathrm{div}\,\vec{J} &= 0
+\end{aligned}}
+$$
 
 *Partie 5.2 — ondes de Rossby (Q46–Q52).* $h = H + \eta$, $|\eta| \ll H$, vitesses petites.
 
 ### Q46
 #### Solution
-Linéarisation de (18) et (19) (on néglige $(v\cdot\mathrm{grad})v$ et on remplace $h$ par $H$ dans $\mathrm{div}(h\vec{v})$) :
+Au premier ordre, on néglige les termes quadratiques $(\vec v\cdot\vec\nabla)\vec v$ et $\mathrm{div}(\eta\vec v)$. Comme $H$ est uniforme et constant, (18) et (19) deviennent
 
 $$\boxed{\frac{\partial\vec{v}}{\partial t} + f\vec{e_z}\wedge\vec{v} = -g\,\vec{\mathrm{grad}}\,\eta}$$
 
-$$\boxed{\frac{\partial\eta}{\partial t} + H\,\vec{\mathrm{div}}\,\vec{v} = 0}$$
+$$\boxed{\frac{\partial\eta}{\partial t} + H\,\mathrm{div}\,\vec{v} = 0}$$
 
 ### Q47
 #### Solution
 Sans Coriolis ($f = 0$) : $\frac{\partial}{\partial t}(\mathrm{div}\,\vec{v}) = -g\Delta\eta$ et $\mathrm{div}\,\vec{v} = -\frac{1}{H}\frac{\partial\eta}{\partial t}$, d'où :
 
-$$\boxed{\frac{\partial^2\eta}{\partial t^2} = c^2\Delta\eta \quad\text{avec}\quad c = \sqrt{gH}}$$
+$$
+\boxed{\begin{aligned}
+\frac{\partial^2\eta}{\partial t^2} &= c^2\Delta\eta,\\
+c &= \sqrt{gH}
+\end{aligned}}
+$$
 
 C'est l'**équation de d'Alembert** (ondes de gravité en eau peu profonde, célérité $c = \sqrt{gH}$).
 
@@ -430,73 +579,190 @@ En onde plane $\eta \propto e^{i(\vec{k}\cdot\vec{r}-\omega t)}$ : $\omega^2 = c
 
 $$\boxed{\omega(k) = \pm c\,k}$$
 
-Relation affine : le milieu est **non dispersif** ($v_\phi = v_g = c$) — une perturbation se propage à la vitesse $c$ sans se déformer.
+Pour $k=\|\vec k\|\geq0$, les branches sont deux demi-droites issues de l'origine, de pentes $+c$ et $-c$.
+
+```text
+       ω
+       ↑       /  +ck
+       |     /
+       |   /
+       | /
+       O────────────→ k
+         \
+           \
+             \
+               \  −ck
+```
+
+Sur chaque branche, $\omega/k=\mathrm d\omega/\mathrm dk=\pm c$ pour $k>0$. Le milieu est **non dispersif**. Un paquet d'ondes planes se propageant dans une même direction conserve son profil à la célérité $c$.
 
 ### Q49
 #### Solution
-Avec $\tilde{\eta} = \eta/H$, $\tilde{v}_i = v_i/c$, $f_0 = f/c$, les équations de Q46 deviennent :
+Avec $\tilde{\eta} = \eta/H$, $\tilde{v}_i = v_i/c$, $f' = f/c$, les équations de Q46 deviennent :
 
-$$\boxed{\frac{\partial\vec{\tilde{v}}}{\partial t} + f_0\vec{e_z}\wedge\vec{\tilde{v}} = -c\,\vec{\mathrm{grad}}\,\tilde{\eta}}$$
+$$\boxed{\frac{\partial\vec{\tilde{v}}}{\partial t} + c f'\vec{e_z}\wedge\vec{\tilde{v}} = -c\,\vec{\mathrm{grad}}\,\tilde{\eta}}$$
 
-$$\boxed{\frac{\partial\tilde{\eta}}{\partial t} + c\,\vec{\mathrm{div}}\,\vec{\tilde{v}} = 0}$$
+$$\boxed{\frac{\partial\tilde{\eta}}{\partial t} + c\,\mathrm{div}\,\vec{\tilde{v}} = 0}$$
 
 ### Q50
 #### Solution
-Avec l'ansatz $\tilde{v}_x = \tilde{v}_{x,0}e^{i(k_x x + k_y y - \omega t)}$ (idem pour $\tilde{v}_y$, $\tilde{\eta}$), le système Q49 s'écrit $M(\tilde{\eta}_0, \tilde{v}_{x,0}, \tilde{v}_{y,0})^T = \omega(\tilde{\eta}_0, \tilde{v}_{x,0}, \tilde{v}_{y,0})^T$ avec :
+Avec la forme d'onde plane $\tilde{v}_x = \tilde{v}_{x,0}e^{i(k_x x + k_y y - \omega t)}$ (idem pour $\tilde{v}_y$, $\tilde{\eta}$), on remplace $(\partial_t,\vec\nabla)$ par $(-i\omega,i\vec k)$. Le système de Q49 s'écrit
 
-$$\boxed{M(k_x,k_y,f_0) = c\begin{pmatrix}0 & k_x & k_y\\ k_x & 0 & i f_0\\ k_y & -i f_0 & 0\end{pmatrix}}$$
+$$M(\tilde{\eta}_0, \tilde{v}_{x,0}, \tilde{v}_{y,0})^T = \omega(\tilde{\eta}_0, \tilde{v}_{x,0}, \tilde{v}_{y,0})^T$$
+
+avec
+
+$$\boxed{M(k_x,k_y,f') = c\begin{pmatrix}0 & k_x & k_y\\ k_x & 0 & i f'\\ k_y & -i f' & 0\end{pmatrix}}$$
 
 ### Q51
 #### Solution
-$\det(M - \omega I) = 0$ se ramène, avec $\lambda = \omega/c$, à $\lambda\left(\lambda^2 - k^2 - f_0^2\right) = 0$ où $k^2 = k_x^2 + k_y^2$. Les trois relations de dispersion, ordonnées, sont :
+$\det(M - \omega I) = 0$ se ramène, avec $\lambda = \omega/c$, à $\lambda\left(\lambda^2 - k^2 - (f')^2\right) = 0$ où $k^2 = k_x^2 + k_y^2$. Les trois relations de dispersion, ordonnées, sont :
 
-$$\boxed{\omega_1 = -cK, \qquad \omega_2 = 0, \qquad \omega_3 = +cK \quad\text{avec}\quad K = \sqrt{k^2 + f_0^2}}$$
+$$
+\boxed{\begin{aligned}
+\omega_1 &= -cK,\\
+\omega_2 &= 0,\\
+\omega_3 &= +cK,\\
+K &= \sqrt{k^2 + (f')^2}
+\end{aligned}}
+$$
+
+L'ordre est strict pour $K>0$. À l'origine $k_x=k_y=f'=0$, les trois pulsations s'annulent.
 
 ### Q52
 #### Solution
-Schéma (axes $k$ horizontal, $\omega$ vertical) : les deux branches $\omega = \pm c\sqrt{k^2+f_0^2}$ forment des « hyperboles » de minimum $|\omega| = cf_0$ à $k = 0$, asymptotes $\omega = \pm ck$ à grande $k$ ; la troisième branche est la droite $\omega = 0$. Lien avec Q48 : pour $f_0 = 0$, on retrouve $\omega = \pm ck$ ; la force de Coriolis crée la **branche nulle** (mode géostrophique) et un **gap** $cf_0$ (fréquence d'inertie) au voisinage de $k = 0$ sur les deux autres branches.
+Pour $f\ne0$, les branches $\omega_{1,3}=\mp\sqrt{f^2+c^2k^2}$ ont une tangente horizontale à $k=0$ et pour asymptotes $\omega=\mp ck$. Leur minimum de $|\omega|$ vaut $c|f'|=|f|$.
 
-*Partie 5.3 — ondes de Yanaï et Kelvin (Q53–Q59).* On introduit les coordonnées sphériques $(K, \theta, \phi)$ de l'espace des paramètres $(k_x, k_y, f_0)$, et le vecteur propre $\tilde{\Psi}_3$ associé à $\omega_3$ (équation (21)).
+La branche $\omega_2=0$ est confondue avec l'axe des abscisses.
+
+```text
+         ω
+         ↑                       ╱  ω₃
+         │                   ___╱
+         │              ____╱
+     |f| ├─────────────╯
+         │
+       0 ├─────────────────────────→ k   (ω₂ = 0)
+         │
+    −|f| ├─────────────╮
+         │              ‾‾‾‾╲
+         │                   ‾‾‾╲
+         │                       ╲  ω₁
+```
+
+Les deux branches propagatives sont dispersives. Aucune pulsation ne vérifie $0<|\omega|<|f|$. Quand $f=0$, elles redeviennent les demi-droites de Q48.
+
+**La branche stationnaire existe aussi sans Coriolis.** Pour $k>0$ et $f=0$, le système de Q50 admet à $\omega=0$ une vitesse transverse non nulle avec $\vec k\cdot\vec{\tilde v}_0=0$ et $\tilde\eta_0=0$. L'équation de Q48, qui porte sur la hauteur seule, ne détecte pas ce mode.
+
+*Partie 5.3 — ondes de Yanaï et Kelvin (Q53–Q59).* On introduit les coordonnées sphériques $(K, \theta, \phi)$ de l'espace des paramètres $(k_x, k_y, f')$, et le vecteur propre $\tilde{\Psi}_3$ associé à $\omega_3$ (équation (21)).
 
 ### Q53
 #### Solution
-Schéma : sphère $S_K$ de rayon $K$ centrée en $O$ dans l'espace $(k_x, k_y, f_0)$ ; pôle nord sur l'axe $+f_0$, pôle sud sur $-f_0$ ; $\theta$ = colatitude (angle entre $OP$ et $+f_0$), $\phi$ = longitude dans le plan $(k_x, k_y)$ mesurée depuis l'axe $k_x$. Un point $P$ s'écrit :
+À $K>0$ fixé, soit $H$ le projeté orthogonal de $P$ sur le plan $(k_x,k_y)$. On a $OP=K$ et $OH=k$.
 
-$$k_x = K\sin\theta\cos\phi, \qquad k_y = K\sin\theta\sin\phi, \qquad f_0 = K\cos\theta$$
+L'angle $\theta$ se mesure de l'axe $+f'$ vers $OP$, et $\phi$ de l'axe $+k_x$ vers $OH$, dans le sens direct.
+
+```text
+      Coupe méridienne             Vue du dessus
+              f′                         k_y
+              ↑                          ↑
+           .--+--.                       │      H
+         .'   │   ● P                    │     ●
+        /     │θ /│  \                   │   /
+       |      │ / │   |                  │ / φ
+       +──────O───H───+ → k              O──────────→ k_x
+        \     │      /
+         '.___│___.'
+```
+
+Les coordonnées de $P$ sont
+
+$$
+\begin{aligned}
+k_x &= K\sin\theta\cos\phi,\\
+k_y &= K\sin\theta\sin\phi,\\
+f' &= K\cos\theta
+\end{aligned}
+$$
 
 ### Q54
 #### Solution
-Aux pôles, $\sin\theta = 0$ donc $\phi$ n'est pas défini, et $\tilde{\Psi}_3$ (qui contient $\cos\phi$, $\sin\phi$) n'y admet pas de valeur unique — ce sont les seuls points de $S_K$ où $\sin\theta = 0$. Au pôle nord ($\theta = 0$) : $\tilde{\Psi}_3 = \frac{e^{i\phi}}{\sqrt{2}}(0, 1, -i)^T$, donc :
+Dans Q54, le $k_z$ du sujet désigne la troisième coordonnée $f'$. Hors des pôles, $k>0$ fixe sans ambiguïté $\cos\phi=k_x/k$ et $\sin\phi=k_y/k$ pour chaque point. L'expression (21) est donc unique.
 
-$$\boxed{\Psi_N = e^{-i\phi}\tilde{\Psi}_3 \xrightarrow[\theta=0]{} \frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\-i\end{pmatrix}}$$
+Aux pôles, $k=0$ et les limites de (21) dépendent du méridien choisi. Pour $\phi$ fixé,
+
+$$
+\begin{aligned}
+\lim_{\theta\to0}\tilde\Psi_3&=\frac{e^{i\phi}}{\sqrt2}(0,1,-i)^T,\\
+\lim_{\theta\to\pi}\tilde\Psi_3&=\frac{e^{-i\phi}}{\sqrt2}(0,1,i)^T.
+\end{aligned}
+$$
+
+Au nord, le facteur $e^{-i\phi}$ élimine la phase dépendant du méridien. Les termes restants en $\sin\theta$ et $1-\cos\theta$ tendent vers zéro uniformément en $\phi$.
+
+$$\boxed{\Psi_N = e^{-i\phi}\tilde{\Psi}_3 \xrightarrow{\theta\to0} \frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\-i\end{pmatrix}}$$
 
 valeur unique, indépendante de $\phi$.
 
 ### Q55
 #### Solution
-Au pôle sud ($\theta = \pi$) : $\tilde{\Psi}_3 = \frac{e^{-i\phi}}{\sqrt{2}}(0, 1, i)^T$. Le choix convenable est :
+Au sud, la limite trouvée en Q54 contient la phase $e^{-i\phi}$. On la compense par le facteur inverse pour obtenir une limite indépendante du méridien.
 
-$$\boxed{\Psi_S = e^{+i\phi}\tilde{\Psi}_3 \xrightarrow[\theta=\pi]{} \frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\+i\end{pmatrix}}$$
+$$\boxed{\Psi_S = e^{+i\phi}\tilde{\Psi}_3 \xrightarrow{\theta\to\pi} \frac{1}{\sqrt{2}}\begin{pmatrix}0\\1\\+i\end{pmatrix}}$$
 
 ### Q56
 #### Solution
-On calcule $\langle\tilde{\Psi}_3|\partial_\phi\tilde{\Psi}_3\rangle = i\cos\theta$. Alors $\langle\Psi_N|\partial_\phi\Psi_N\rangle = -i + i\cos\theta = -i(1-\cos\theta)$ et $\langle\Psi_S|\partial_\phi\Psi_S\rangle = +i + i\cos\theta = i(1+\cos\theta)$. D'où, d'après (23) :
+Posons $u=(\cos\phi,\sin\phi)$ et $v=(-\sin\phi,\cos\phi)$. Ces vecteurs orthonormés vérifient $\partial_\phi u=v$ et $\partial_\phi v=-u$. Les deux dernières composantes de (21) forment le vecteur $(u-i\cos\theta\,v)/\sqrt2$. Ainsi
 
-$$\boxed{\vec{A}_N = -\frac{1-\cos\theta}{K\sin\theta}\vec{e_\phi} \qquad \vec{A}_S = \frac{1+\cos\theta}{K\sin\theta}\vec{e_\phi}}$$
+$$
+\begin{aligned}
+\tilde\Psi_3^*\cdot\tilde\Psi_3&=\tfrac12(\sin^2\theta+1+\cos^2\theta)=1,\\
+\tilde\Psi_3^*\cdot\partial_\phi\tilde\Psi_3
+&=\tfrac12(u+i\cos\theta\,v)\cdot(v+i\cos\theta\,u)=i\cos\theta.
+\end{aligned}
+$$
+
+La dérivation des facteurs de phase ajoute respectivement $-i$ et $+i$ au second produit. Avec le signe $-i$ de (23), on obtient
+
+$$
+\begin{aligned}
+\vec A_N&=\frac{-i\,\tilde\Psi_3^*\cdot\partial_\phi\tilde\Psi_3-1}{K\sin\theta}\,\vec e_\phi,\\
+\vec A_S&=\frac{-i\,\tilde\Psi_3^*\cdot\partial_\phi\tilde\Psi_3+1}{K\sin\theta}\,\vec e_\phi.
+\end{aligned}
+$$
+
+$$
+\boxed{\begin{aligned}
+\vec A_N&=-\frac{1-\cos\theta}{K\sin\theta}\,\vec e_\phi,\\
+\vec A_S&=\frac{1+\cos\theta}{K\sin\theta}\,\vec e_\phi.
+\end{aligned}}
+$$
 
 $$\boxed{\vec{A}_N - \vec{A}_S = -\frac{2}{K\sin\theta}\vec{e_\phi}}$$
 
 ### Q57
 #### Solution
-Comme en partie IV, $(\vec{\mathrm{rot}}\,\vec{A})_r = \frac{1}{K\sin\theta}\partial_\theta(\sin\theta A_\phi)$. Pour $\vec{A}_N$ et $\vec{A}_S$, $\sin\theta A_\phi = \mp\frac{1\mp\cos\theta}{K}$ a pour dérivée $-\frac{\sin\theta}{K}$ dans les deux cas, donc :
+Dans les deux cas, $A_r=A_\theta=0$ et $K A_\phi$ est indépendant de $K$. Les composantes azimutale et polaire du rotationnel sont donc nulles, comme en Q38.
 
-$$\boxed{\vec{\mathrm{rot}}\,\vec{A}_N = \vec{\mathrm{rot}}\,\vec{A}_S = \vec{B} = -\frac{1}{K^2}\vec{e_r}}$$
+Il reste $(\vec{\mathrm{rot}}\,\vec{A})_r = \frac{1}{K\sin\theta}\partial_\theta(\sin\theta A_\phi)$. Pour $\vec{A}_N$ et $\vec{A}_S$, $\sin\theta A_\phi = \mp\frac{1\mp\cos\theta}{K}$ a pour dérivée $-\frac{\sin\theta}{K}$ dans les deux cas, donc :
+
+$$
+\boxed{\begin{aligned}
+\vec{\mathrm{rot}}\,\vec{A}_N &= \vec{\mathrm{rot}}\,\vec{A}_S\\
+&= \vec{B} = -\frac{1}{K^2}\vec{e_r}
+\end{aligned}}
+$$
 
 ### Q58
 #### Solution
 Par la méthode de la partie 4, le flux de $\vec{B}$ à travers $S_K$ s'obtient comme la différence des intégrales de $\vec{A}_N$ et $\vec{A}_S$ le long de l'équateur ($\theta = \pi/2$) :
 
-$$\int_{S_K}\vec{B}\cdot\mathrm{d}\vec{S} = \oint_{\text{équateur}}(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell} = -\frac{2}{K}\times 2\pi K = -4\pi$$
+$$
+\begin{aligned}
+\int_{S_K}\vec{B}\cdot\mathrm{d}\vec{S} &= \oint_{\text{équateur}}(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell}\\
+&= -\frac{2}{K}\times 2\pi K = -4\pi
+\end{aligned}
+$$
 
 Donc :
 
@@ -508,17 +774,32 @@ $$\boxed{C = -\frac{1}{2\pi}\int_{S_K}\vec{B}\cdot\mathrm{d}\vec{S} = 2}$$
 #### Solution
 | Monopole magnétique (partie IV) | Nombre de Chern (partie V) |
 |---|---|
-| sphère $S_r$ de l'espace réel $(r,\theta,\phi)$ | sphère $S_K$ de l'espace des paramètres $(k_x,k_y,f_0)$ |
+| sphère $S_r$ de l'espace réel $(r,\theta,\phi)$ | sphère $S_K$ de l'espace des paramètres $(k_x,k_y,f')$ |
 | $\vec{B}_{mono} = \frac{\mu_0 q_m}{4\pi r^2}\vec{e_r}$ | $\vec{B} = -\frac{1}{K^2}\vec{e_r}$ (courbure de Berry) |
 | $\vec{A}_N, \vec{A}_S$ : potentiels de Dirac, corde de Dirac | $\vec{A}_N, \vec{A}_S$ : connexions de Berry locales |
 | flux $\oint\vec{B}\cdot\mathrm{d}\vec{S} = \mu_0 q_m = \oint(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell}$ (équateur) | $\int\vec{B}\cdot\mathrm{d}\vec{S} = -4\pi = \oint(\vec{A}_N-\vec{A}_S)\cdot\mathrm{d}\vec{\ell}$ (équateur) |
-| quantification de Dirac de la charge $q_m$ | $C = -\frac{1}{2\pi}\int\vec{B}\cdot\mathrm{d}\vec{S} = 2$ entier = nombre d'ondes équatoriales |
+| coefficient radial $\mu_0 q_m/(4\pi)$, libre dans ce modèle | coefficient radial $-1$, d'où $C=-(-4\pi)/(2\pi)=2$ |
 
 ## Bilan
 
-- **Partie I (pendule de Foucault)** : $\omega_0 = \sqrt{g/\ell} = 0{,}383\ \mathrm{rad/s}$, $T_0 \approx 16{,}4$ s, $\Omega/\omega_0 \approx 1{,}9\cdot10^{-4}$ ; avec $u = x+iy$, $\ddot{u} + 2i\tilde{\Omega}\dot{u} + \omega_0^2 u = 0$, $\tilde{\Omega} = \Omega\sin\lambda \approx 5{,}5\cdot10^{-5}\ \mathrm{rad/s}$ ; $u \approx x_0\cos(\omega_0 t)e^{-i\tilde{\Omega}t}$ : le plan d'oscillation tourne de $\psi = -2\pi\sin\lambda \approx -272°$ en 24 h à Paris, nul à l'équateur ; holonomie = angle solide balayé : $\chi = 2\pi(1-\sin\lambda) \approx 88{,}3° \equiv \psi \pmod{2\pi}$.
-- **Partie II (fibre optique)** : $ON = \sqrt{n_1^2-n_2^2}$ ; modes discrets $\sin\theta_{in,p} = p\lambda/(2r)$, $N \approx 2r\,ON/\lambda$, monomode si $r < r_c = \lambda/(2ON)$ ; $\Delta t \approx \ell\,ON^2/(2c)$, $D_{max} \approx 2c/(\ell\,ON^2)$ ; hélice : $\ell = \sqrt{p^2+4\pi^2R^2}$, $\tan\theta = 2\pi R/p$ ; $S_\gamma = 2\pi k^2(1-\cos\theta)$ ; rotation de polarisation $\beta = -S_\gamma/k^2 = -2\pi(1-\cos\theta)$ (nulle mod $2\pi$ pour $\theta = \pi/2$).
-- **Partie III (phase de Berry)** : $i\hbar\dot{c}_p = E_p c_p - \hbar\sum_n\alpha_{pn}c_n$ ; $\dot{d}_p = i\sum_n\alpha_{pn}d_n e^{i\int\omega_{pn}}$ ; critère adiabatique $\hbar|\dot{\vec{\lambda}}\cdot\langle\phi_p|\vec{\nabla}\phi_\ell\rangle| \ll |E_p-E_\ell|$ ; $c_\ell = e^{i(\Phi_{dyn}+\Phi_{geom})}$, $\Phi_{geom} = \frac{1}{\hbar}\int_\gamma\vec{A}_\ell\cdot\mathrm{d}\vec{\lambda}$, $\vec{A}_\ell = i\hbar\langle\phi_\ell|\vec{\nabla}\phi_\ell\rangle$ réelle ; boucle fermée : $\Phi_{geom} = \frac{1}{\hbar}\int\vec{B}_\ell\cdot\mathrm{d}\vec{S}$, $\vec{B}_\ell = \mathrm{rot}\,\vec{A}_\ell$ ; aucun effet sur $|\psi|^2$ pour un état propre, effet sur les interférences d'une superposition.
-- **Partie IV (monopole)** : $\oint\vec{B}\cdot\mathrm{d}\vec{S} = \mu_0 q_m \neq 0$ contredit $\mathrm{div}\,\vec{B} = 0$ et l'existence d'un $\vec{A}$ global ; $\vec{A}_N$, $\vec{A}_S$ valides hors des pôles, $\vec{A}_N-\vec{A}_S = \frac{\mu_0 q_m}{2\pi r\sin\theta}\vec{e_\phi}$, et le flux se lit sur l'équateur : $\mu_0 q_m$.
-- **Partie V (ondes atmosphériques)** : $f = 2\Omega\sin\lambda$ ; $p = \rho g(h-z)$ ; $\partial_t\vec{v} + \vec{f}\wedge\vec{v} = -g\,\mathrm{grad}\,\eta$, $\partial_t\eta + H\mathrm{div}\,\vec{v} = 0$ ; sans Coriolis : ondes de célérité $c = \sqrt{gH}$, $\omega = \pm ck$ (non dispersif) ; avec Coriolis : $\omega \in \{0, \pm cK\}$, $K = \sqrt{k^2+f_0^2}$ ; sphère des paramètres $S_K$, $\vec{A}_N-\vec{A}_S = -\frac{2}{K\sin\theta}\vec{e_\phi}$, $\vec{B} = -\vec{e_r}/K^2$, $C = 2$ → deux ondes équatoriales (Kelvin, Yanaï).
-- **Limites** : questions appuyées sur les figures 1–6 (images non OCRisées) traitées par la méthode, réponses déductibles du texte ; hypothèses de lecture signalées dans la revue (Q15 : $\Delta y = 2r$ ; Q20 : pente de la figure 5).
+- **Partie I (pendule de Foucault)** : $\omega_0 = \sqrt{g/\ell} \approx 0{,}383\ \mathrm{rad/s}$, $T_0 \approx 16{,}4$ s, $\Omega/\omega_0 \approx 1{,}9\cdot10^{-4}$ ; avec $u = x+iy$, $\ddot{u} + 2i\tilde{\Omega}\dot{u} + \omega_0^2 u = 0$, $\tilde{\Omega} = \Omega\sin\lambda \approx 5{,}5\cdot10^{-5}\ \mathrm{rad/s}$.
+
+  $u \approx x_0\cos(\omega_0 t)e^{-i\tilde{\Omega}t}$ : le plan d'oscillation tourne de $\psi = -2\pi\sin\lambda \approx -272^\circ$ en 24 h à Paris. Le plan retrouve son orientation à l'équateur, à $\pm30^\circ$ et aux pôles ; holonomie = angle solide balayé : $\chi = 2\pi(1-\sin\lambda) \equiv \psi \pmod{2\pi}$.
+- **Partie II (fibre optique)** : $ON = \sqrt{n_1^2-n_2^2}$ ; modes discrets $\sin\theta_{in,p} = p\lambda/(4r)$, $N = \lceil 4r\,ON/\lambda\rceil$, monomode si $r < r_c = \lambda/(4ON)$.
+
+  Pour $ON\ll n_1$, $\Delta t \approx \ell\,ON^2/(2cn_1)$, $D_{max} \approx 2cn_1/(\ell\,ON^2)$.
+
+  Hélice : $\ell = \sqrt{p^2+4\pi^2R^2}$, $\tan\theta = 2\pi R/p$ ; $S_\gamma = 2\pi k^2(1-\cos\theta)$ ; rotation de polarisation $\beta = S_\gamma/k^2 = 2\pi(1-\cos\theta)$ (nulle mod $2\pi$ pour $\theta = \pi/2$).
+- **Partie III (phase de Berry)** : $i\hbar\dot{c}_p = E_p c_p - \hbar\sum_n\alpha_{pn}c_n$ ; $\dot{d}_p = i\sum_n\alpha_{pn}d_n e^{i\int\omega_{pn}}$ ; critère adiabatique local $\hbar|\dot{\vec{\lambda}}\cdot\langle\phi_p|\vec{\nabla}_\lambda\phi_\ell\rangle| \ll |E_p-E_\ell|$.
+
+  $c_\ell = e^{i(\Phi_{dyn}+\Phi_{geom})}$, $\Phi_{geom} = \frac{1}{\hbar}\int_\gamma\vec{A}_\ell\cdot\mathrm{d}\vec{\lambda}$, $\vec{A}_\ell = i\hbar\langle\phi_\ell|\vec{\nabla}_\lambda\phi_\ell\rangle$ réelle.
+
+  Sous les hypothèses de Q34, $\Phi_{geom} = \frac{1}{\hbar}\int\vec{B}_\ell\cdot\mathrm{d}\vec{S}$, $\vec{B}_\ell = \mathrm{rot}\,\vec{A}_\ell$ ; aucun effet sur $|\psi|^2$ pour un état propre, effet sur les interférences d'une superposition.
+- **Partie IV (monopole)** : $\oint\vec{B}\cdot\mathrm{d}\vec{S} = \mu_0 q_m \neq 0$ contredit $\mathrm{div}\,\vec{B} = 0$ et l'existence d'un $\vec{A}$ global.
+
+  $\vec{A}_N$ régulier sauf au sud, $\vec{A}_S$ régulier sauf au nord, $\vec{A}_N-\vec{A}_S = \frac{\mu_0 q_m}{2\pi r\sin\theta}\vec{e_\phi}$, et le flux se lit sur l'équateur : $\mu_0 q_m$.
+- **Partie V (ondes atmosphériques)** : $f = 2\Omega\sin\lambda$ ; $p = \rho g(h-z)$ ; $\partial_t\vec{v} + \vec{f}\wedge\vec{v} = -g\,\mathrm{grad}\,\eta$, $\partial_t\eta + H\mathrm{div}\,\vec{v} = 0$ ; sans Coriolis : ondes de célérité $c = \sqrt{gH}$, $\omega = \pm ck$ (non dispersif).
+
+  Avec Coriolis : $\omega \in \{0, \pm cK\}$, $K = \sqrt{k^2+(f')^2}$.
+
+  Sur la sphère des paramètres $S_K$, $\vec{A}_N-\vec{A}_S = -\frac{2}{K\sin\theta}\vec{e_\phi}$, $\vec{B} = -\vec{e_r}/K^2$, $C = 2$ → deux ondes équatoriales (Kelvin, Yanaï).
