@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Cette épreuve de trois heures, sans calculatrice, étudie des inégalités portant sur le déterminant des matrices symétriques positives. Les deux premières parties comparent trace et déterminant à partir des valeurs propres. La troisième établit la concavité de $\ln\circ\det$. Les deux dernières étudient le déterminant sur des droites de matrices, jusqu’à une inégalité locale de tangente. Dans les sommes et les produits, les valeurs propres sont comptées avec multiplicité.
+Cette épreuve de trois heures, sans calculatrice, étudie des inégalités portant sur le déterminant des matrices symétriques positives. Après les préliminaires de la première partie, la deuxième compare trace et déterminant à partir des valeurs propres. La troisième établit la concavité de $\ln\circ\det$. Les deux dernières étudient le déterminant sur des droites de matrices, jusqu’à une inégalité locale de tangente. Dans les sommes et les produits, les valeurs propres sont comptées avec multiplicité.
 
 ## Partie 1 : Questions préliminaires
 
@@ -58,7 +60,7 @@ La trace est la somme des $\lambda_i$ et le déterminant est leur produit. Si l�
 
 Sinon, tous les $\lambda_i$ sont strictement positifs. La fonction $x\mapsto-\ln x$ est convexe sur $]0,+\infty[$ car sa dérivée seconde vaut $1/x^2$. Avec les poids $1/n$, la Q4 donne
 $$\ln\left(\frac{1}{n}\sum_{i=1}^n\lambda_i\right)\ge \frac{1}{n}\sum_{i=1}^n\ln\lambda_i.$$
-En exponentiant, on obtient, dans tous les cas,
+En exponentiant, on obtient l’inégalité dans le cas inversible. Ainsi, dans les deux cas,
 $$\boxed{\frac{\operatorname{Tr}(M)}{n}\ge(\det M)^{1/n}.}$$
 
 ### Q6
