@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Cet oral pose dix questions, en français et en anglais, sur l’article de Kourtis et ses collègues, *Making sense of human interaction benefits from communicative cues* (*Scientific Reports*, 10, article 18135, 2020). Il va des hypothèses et du protocole à l’évaluation des résultats et à une proposition d’expérience. Le dossier local contient l’énoncé. Les détails empiriques exigent le texte de l’article.
+Cet oral pose dix questions, en français et en anglais, sur l’article de Kourtis et ses collègues, *Making sense of human interaction benefits from communicative cues* (*Scientific Reports*, 10, article 18135, 2020). Il va des hypothèses et du protocole à l’évaluation des résultats et à une proposition d’expérience.
 
 La distinction entre regard mutuel et pointage (Q4) peut se formuler à partir d’une scène très simple. Le point le plus exigeant consiste à justifier le passage d’une comparaison EEG à une conclusion sur la compréhension de l’action (Q5 et Q7). En préparation, cherchez d’abord la question centrale, puis relevez dans les méthodes et les résultats le contraste qui répond à chaque prédiction. Appuyez ensuite vos réponses critiques sur un exemple de biais ou sur une comparaison précise.
 
@@ -19,21 +21,27 @@ La distinction entre regard mutuel et pointage (Q4) peut se formuler à partir d
 
 #### Solution
 
-**L’article étudie comment des signaux communicatifs facilitent la compréhension d’une interaction humaine par un observateur.** Le regard mutuel et le pointage informent le tiers sur la relation entre des actions successives. Par exemple, un mouvement vers un objet peut prendre le sens d’une réponse à un geste de l’autre acteur. Dans un épisode d’attention conjointe, le bénéfice possible est de mieux déterminer ce qui coordonne les deux conduites et d’anticiper leur suite.
+**L’article étudie comment des signaux communicatifs facilitent la compréhension d’une interaction humaine par un observateur.** Le regard mutuel et le pointage informent le tiers sur la relation entre des actions successives. Par exemple, un mouvement vers un objet peut prendre le sens d’une réponse à un geste de l’autre acteur. La question est de savoir si ces signaux conduisent l’observateur à attendre que les deux partenaires regardent le même objet ou s’ils l’aident aussi à comprendre une issue où ils regardent des objets différents.
 
 ### Q2
 
 > [!INDICATION]
-> Transformez l’idée de bénéfice annoncée par le titre en une différence que l’on pourrait mesurer entre deux conditions.
+> Distinguez ce que l’observateur peut reconnaître sur la dernière image de ce qu’il doit se rappeler pour interpréter la scène.
 
 > [!INDICATION]
-> Cherchez ensuite un contraste qui indiquerait si un indice change la manière dont l’autre est utilisé.
+> Pour chaque étape, repérez la composante EEG étudiée. Dans quel cas une divergence des regards serait-elle surprenante après un échange ?
 
 #### Solution
 
-**L’hypothèse générale déductible du sujet est celle d’une facilitation par les indices communicatifs.** Si un indice permet de comprendre comment les actions sont liées, une suite cohérente devrait être mieux anticipée lorsque cet indice est présent, à scène comparable. Une tâche où l’observateur prédit quel objet sera choisi pourrait, par exemple, mesurer ce bénéfice par la proportion de réponses correctes.
+**Les auteurs supposent que les signaux communicatifs modifient la façon dont un tiers interprète l’issue de l’échange.** Ils distinguent deux étapes et associent à chacune une composante négative de l’EEG.
 
-Le rôle possible de chaque indice donne des prédictions plus ciblées. Si le pointage précise le référent, il devrait guider le choix vers l’objet désigné. Si le regard mutuel modifie la valeur communicative du pointage, le poids accordé au geste devrait varier selon que les acteurs se sont regardés ou non. L’introduction de l’article est nécessaire pour établir lesquelles de ces prédictions figuraient dans l’étude et quel effet les auteurs attendaient sur les mesures EEG.
+1. L’observateur identifierait rapidement qui regarde quoi en comparant la scène à des situations familières en mémoire à long terme. Comme deux personnes à une table regardent souvent le même objet, les auteurs prévoient une **N300** sensible à la répartition des regards, potentiellement moins ample pour un objet commun.
+2. L’observateur relierait ensuite l’image finale aux deux précédentes. Si l’absence de regard mutuel ou de pointage perçu par le destinataire complique cette intégration, la **N400** devrait être plus ample en l’absence du signal correspondant.
+
+Deux hypothèses s’opposent sur cette seconde étape. Si la communication crée une attente précise d’attention conjointe, voir le destinataire regarder l’autre tasse devrait compliquer l’interprétation et accroître la N400. Si les signaux rendent plusieurs suites plausibles, la N400 devrait être comparable pour les deux issues.
+
+> [!PIEGE]
+> À la page 2, la fin de la phrase qui expose la première hypothèse semble inverser les deux cas. Suivez le raisonnement des auteurs. Si l’observateur attend une cible commune, c’est la divergence des regards qui devrait être plus difficile à interpréter et donc accentuer la N400.
 
 ### Q3
 
@@ -45,11 +53,17 @@ Le rôle possible de chaque indice donne des prédictions plus ciblées. Si le p
 
 #### Solution
 
-Le dossier indique une situation d’observation d’interactions, avec le regard mutuel et le pointage parmi les indices étudiés, ainsi qu’un enregistrement EEG chez les participants. Un test du rôle d’un indice compare le traitement de scènes qui diffèrent par cet indice, avec des actions cibles et des propriétés visuelles aussi comparables que possible.
+Les 24 participants observent des séquences de trois photographies pendant l’enregistrement EEG. Deux acteurs sont assis à une table où se trouvent deux tasses presque identiques. La figure 1 de l’article illustre le déroulement d’un essai.
 
-À titre de schéma expérimental, on pourrait croiser deux facteurs, le regard mutuel et le pointage, chacun présent ou absent. L’observateur verrait les indices, puis l’action du partenaire. L’EEG serait enregistré pendant la présentation. Une éventuelle question sur la scène pourrait être posée après la fenêtre EEG d’intérêt pour éviter de mêler le traitement de la scène et la préparation de la réponse. La comparaison entre scènes avec et sans pointage, à niveau de regard donné, renseignerait sur l’effet du geste. Répéter cette comparaison aux deux niveaux de regard permettrait de tester si l’effet du geste dépend du regard.
+| Image et durée | Émetteur | Destinataire |
+| --- | --- | --- |
+| 1 · 1,5 s | Regarde son partenaire. | Lui rend son regard ou garde les yeux fermés. |
+| 2 · 1,8 s | Regarde une tasse et la pointe de l’index. | Voit le geste ou a les yeux fermés. |
+| 3 · 1 s | Continue à regarder la tasse désignée. | Regarde la même tasse ou l’autre. |
 
-**Le protocole réel se vérifie dans les méthodes de l’article.** Relevez le support des stimuli, la chronologie de l’essai, les conditions et la consigne. Le schéma de l’essai, s’il est disponible, aide à situer la mesure EEG.
+**Le geste est présent à chaque essai.** L’observateur le voit toujours. C’est l’accès du destinataire au geste qui varie. Les chercheurs croisent le regard mutuel, la perception du pointage par le destinataire et l’attention conjointe finale, soit $2 \times 2 \times 2 = 8$ conditions (tableau 1 de l’article).
+
+Les participants doivent suivre attentivement la séquence. Certains essais se terminent par une question oui/non sur l’une des trois images, par exemple pour indiquer si le destinataire a vu le geste. La réponse est suivie d’un retour sur son exactitude. Cette tâche vérifie l’attention portée aux images sans demander de prédire la suite.
 
 ### Q4
 
@@ -74,9 +88,17 @@ Si une personne croise le regard de son partenaire puis pointe vers une tasse, l
 
 L’EEG enregistre des différences de potentiel au cuir chevelu. Sa résolution temporelle permet de comparer le traitement de la scène entre conditions autour d’événements repérables. Un potentiel évoqué, par exemple, s’obtient en alignant des portions du signal sur un événement puis en les moyennant sur des essais comparables.
 
-**L’EEG permet de demander à quel moment l’indice modifie le traitement de l’interaction.** Une différence avant que l’action suivante soit visible est compatible avec une modulation de l’anticipation, à condition de contrôler ce que les participants ont déjà vu et l’orientation de leur attention. Une différence après l’action peut refléter le traitement de l’issue, par exemple la mise en relation de l’action avec l’indice qui l’a précédée. Une tâche qui révèle quelle suite l’observateur attend aiderait à préciser le sens d’une modulation cérébrale.
+**Les auteurs prennent pour origine l’apparition de la troisième image**, quand on découvre où regarde le destinataire. Ils enregistrent l’EEG en continu avec 63 électrodes, corrigent les effets des mouvements oculaires et rejettent les essais encore contaminés. Ils calculent une moyenne par participant et par condition, avec pour référence les 200 ms précédant la dernière image.
 
-Les méthodes doivent préciser l’événement de référence, la mesure EEG, le contraste et les fenêtres temporelles.
+Ils comparent les amplitudes crête à crête dans trois régions du cuir chevelu. Chaque mesure est l’écart entre les tensions moyennes de deux fenêtres, en millisecondes après l’apparition de l’image finale.
+
+| Composante | Fenêtres (ms) | Interprétation proposée |
+| --- | --- | --- |
+| N300 | 215–245 et 285–315 | Identification rapide des relations entre acteurs et objets. |
+| P300 | 285–315 et 370–400 | Indice complémentaire d’une mobilisation de la mémoire de travail. |
+| N400 | 370–400 et 490–520 | Intégration de l’issue au contexte de l’échange. |
+
+À issue identique, on peut ainsi tester l’effet du regard mutuel ou de la perception du pointage. À signaux antérieurs identiques, on peut comparer les issues. Les deux contrastes portent sur le traitement de l’image finale. Ces mesures ne permettent donc d’inférer qu’indirectement ce que l’observateur anticipait.
 
 > [!PIEGE]
 > Une même différence de voltage peut avoir plusieurs causes. Comparez des événements visuels appariés et examinez la possibilité que des clignements ou des mouvements des yeux du participant varient entre conditions.
@@ -88,11 +110,13 @@ Les méthodes doivent préciser l’événement de référence, la mesure EEG, l
 
 #### Solution
 
-**On juge le contrebalancement sur la distribution réelle des essais.** L’ordre des conditions peut influer sur les réponses par l’apprentissage ou la fatigue. Avec deux blocs, une moitié des participants pourrait passer dans l’ordre A puis B, et l’autre moitié dans l’ordre B puis A. Avec des essais mélangés, on peut vérifier l’équilibre des conditions tout au long de la séance et contrôler les répétitions.
+**Le contrebalancement est satisfaisant pour les principaux facteurs décrits.** Le regard est mutuel dans la moitié des essais, le destinataire voit le geste dans la moitié des essais et les regards convergent à la fin dans la moitié des essais. Les huit combinaisons sont représentées.
 
-Il faut aussi vérifier l’équilibre des propriétés des scènes. Par exemple, si les pointages allaient surtout vers une cible à gauche et les scènes témoins vers une cible à droite, la latéralité pourrait expliquer une partie de la différence. Il faut donc répartir les côtés, les cibles et les acteurs entre les conditions, en évitant qu’un type d’essai soit systématiquement associé à une touche si la tâche en comporte. Pour l’EEG, la répartition des essais retenus après exclusion d’artefacts importe également pour la précision des comparaisons.
+L’émetteur se trouve à gauche dans quatre blocs et à droite dans quatre autres. Les côtés alternent et l’ordre de départ est contrebalancé entre participants. Ainsi, la fatigue ou l’apprentissage ne favorisent pas systématiquement le même côté. L’association des réponses oui et non aux touches « m » et « z » est également contrebalancée entre participants.
 
-L’énoncé ne donne ni l’ordre ni la répartition effective. Les méthodes et, le cas échéant, les tableaux de répartition permettront de dire sur quels facteurs le contrebalancement est satisfaisant.
+Chaque participant effectue $8 \times 72 = 576$ essais expérimentaux, dont $8 \times 12 = 96$ essais de contrôle, soit un sur six. Ces contrôles sont insérés aléatoirement et les questions portent avec la même probabilité sur chaque image. Cette répartition incite à suivre toute la séquence.
+
+Pour l’EEG, la répartition des essais retenus après exclusion d’artefacts importe également pour la précision des comparaisons. Les auteurs ne donnent pas ces effectifs par condition. Les proportions annoncées pour chaque facteur ne suffisent pas à garantir huit effectifs finaux identiques.
 
 ### Q7
 
@@ -101,15 +125,20 @@ L’énoncé ne donne ni l’ordre ni la répartition effective. Les méthodes e
 
 #### Solution
 
-**Le titre annonce un bénéfice des indices communicatifs pour comprendre les interactions humaines.** Ce constat général est compatible avec l’hypothèse de facilitation. La confirmation des prédictions détaillées s’examine contraste par contraste. Voici les conclusions que des résultats de différents types autoriseraient.
+Les participants commettent en moyenne 9,46 erreurs sur 96 questions de contrôle. Le taux de bonnes réponses vaut donc $100 \times (1 - 9{,}46/96) \approx 90{,}1$ %. Il renseigne sur l’attention portée aux images. Les participants n’avaient aucune prédiction à formuler.
 
-| Résultat à vérifier | Conclusion permise s’il est établi |
-| --- | --- |
-| Meilleure exactitude avec un indice communicatif, dans des scènes comparables | Bénéfice pour la tâche comportementale considérée. |
-| Effet du pointage différent selon le niveau de regard mutuel, avec un test de cette différence | Le regard module l’effet du pointage dans ce plan expérimental. |
-| Différence EEG avant le début de l’action suivante | L’indice influe déjà sur le traitement de la scène avant l’issue. Les contrôles déterminent si l’effet peut être interprété comme anticipatoire. |
+La figure 2 de l’article permet de confronter les effets principaux aux hypothèses. Pour la N300 et la N400, une réponse plus ample correspond à une négativité plus marquée.
 
-Les valeurs, le sens des contrastes EEG et les résultats propres à chaque signal exigent la section des résultats et les figures de l’article. Pour apprécier une confirmation partielle, relevez aussi la précision des effets estimés. Une conclusion d’équivalence exige une précision compatible avec une marge définie à l’avance.
+| Mesure | Résultat | Rapport aux prédictions |
+| --- | --- | --- |
+| N300 | Plus ample pour deux tasses différentes que pour une seule cible commune ($p = 0{,}027$). Aucun effet principal significatif des deux signaux antérieurs. | Conforme à une catégorisation rapide qui favorise la configuration familière des regards convergents. |
+| N400 et signaux | Négativité atténuée après un regard mutuel ($p = 0{,}012$) et quand le destinataire a vu le pointage ($p = 0{,}025$). | Les deux effets vont dans le sens d’une intégration facilitée par l’échange préalable. |
+| N400 et issue | Pas d’effet principal significatif de l’attention conjointe ($p = 0{,}201$), ni d’interaction significative de l’issue avec les signaux. | Le résultat favorise l’hypothèse selon laquelle plusieurs issues restent interprétables. |
+| P300 | Seule la région d’enregistrement a un effet significatif. | Cette mesure complémentaire ne départage pas les scénarios. |
+
+Deux interactions nuancent ce bilan. Pour la N300, les auteurs signalent une interaction entre région, regard mutuel et perception du pointage ($p = 0{,}006$), qu’ils laissent sans interprétation. Pour la N400, l’effet de l’attention conjointe varie selon la région ($p = 0{,}011$). La plus petite des trois valeurs de $p$ régionales, 0,033, dépasse le seuil corrigé de $0{,}05/3 \approx 0{,}017$. Aucun des trois contrastes pris séparément n’est donc significatif après correction.
+
+**La dissociation entre N300 et N400 soutient l’hypothèse d’un traitement en deux temps.** La similitude des N400 moyennes ne prouve toutefois pas que les deux issues ont exactement le même coût d’interprétation. Une conclusion d’équivalence exige une précision compatible avec une marge définie à l’avance.
 
 > [!METHODE]
 > Si la prédiction porte sur une interaction entre deux facteurs, comparez directement l’effet de l’un aux différents niveaux de l’autre. Une comparaison statistiquement significative dans une condition et incertaine dans une autre laisse ouverte la différence entre les deux effets.
@@ -121,11 +150,11 @@ Les valeurs, le sens des contrastes EEG et les résultats propres à chaque sign
 
 #### Solution
 
-**La portée du résultat dépend de la validité des comparaisons et de la situation étudiée.** Un mouvement de la main ou des yeux modifie la scène visuelle et peut produire une orientation très rapide. Il faut contrôler ce guidage perceptif pour attribuer un effet à la communication. Un geste présentant une direction et une saillance comparables, dans un contexte qui change sa fonction sociale, constituerait un contrôle instructif.
+**La portée du résultat dépend de la validité des comparaisons et de la situation étudiée.** Le pointage est toujours visible pour l’observateur, ce qui limite une explication par la seule présence du geste. En revanche, ouvrir ou fermer les yeux du destinataire change à la fois les propriétés visuelles de la scène et l’information qu’il peut recevoir. Un contrôle utile consisterait à modifier ce que le destinataire voit en gardant ses yeux ouverts.
 
-Les variations de l’EEG sont des indices de traitement. Relier leur chronologie à l’interprétation de l’action exige de tenir compte des signaux visuels, des artefacts oculaires et, si possible, d’une mesure qui renseigne sur la compréhension du participant. L’observation d’une interaction a par ailleurs une portée distincte de la participation directe, qui met en jeu des ajustements réciproques au fil de l’échange.
+Les variations de l’EEG sont des indices de traitement. Les auteurs corrigent les artefacts oculaires, mais la N400 reste une mesure indirecte de l’interprétation. Les questions de contrôle portent sur ce qui vient de se passer. Elles ne révèlent pas ce que le participant attendait avant la dernière image. L’observation d’une interaction a par ailleurs une portée distincte de la participation directe, qui met en jeu des ajustements réciproques au fil de l’échange.
 
-La précision des résultats et leur généralisation à d’autres personnes ou à d’autres types de gestes se jugent en lisant l’échantillonnage, la diversité des scènes et les estimations. Le dossier local ne permet pas d’attribuer un défaut particulier sur ces points.
+Enfin, la répétition de séquences photographiques où les regards divergent une fois sur deux peut rendre cette issue familière au cours des essais. On ne sait pas si les mêmes attentes se manifesteraient dans une interaction spontanée.
 
 ### Q9
 
@@ -136,7 +165,9 @@ La précision des résultats et leur généralisation à d’autres personnes ou
 
 La question théorique est celle du **rôle de la communication non verbale dans l’interprétation et l’anticipation des actions d’autrui**. Un observateur peut exploiter la direction d’un geste pour déplacer son attention vers un objet. Il peut aussi tenir compte du fait que le geste est adressé à un partenaire, et en déduire ce que ce partenaire a lieu de regarder ou de faire. Le regard mutuel peut contribuer à établir ce caractère adressé. Le pointage peut préciser le référent de l’échange.
 
-Un avantage en présence de signaux est pertinent pour la thèse générale d’une facilitation. Pour évaluer les deux mécanismes, on comparerait des scènes où un indice oriente pareillement l’observateur alors que sa valeur informative pour le partenaire diffère. Un changement dans la prédiction de l’action du partenaire, à orientation visuelle comparable, serait un argument en faveur d’une interprétation sensible à la situation communicative. La portée des preuves obtenues dans l’étude se juge donc sur les contrôles et les contrastes effectivement réalisés.
+**La communication crée-t-elle une attente précise d’attention conjointe ou rend-elle plusieurs issues intelligibles ?** La N300 plus ample pour les regards divergents suggère une préférence initiale pour une cible commune. Plus tard, la N400 est atténuée après chacun des deux signaux sans que cette facilitation soit significativement liée à la convergence finale des regards. Ainsi, un destinataire qui regarde l’autre tasse après avoir vu le geste peut quand même sembler agir de façon intelligible.
+
+Les données appuient cette seconde lecture, mais les mesures portent sur le moment où l’issue est déjà visible. Elles ne permettent pas de savoir si le participant avait envisagé les deux suites à l’avance. Pour évaluer les deux mécanismes, on comparerait des scènes où un indice oriente pareillement l’observateur alors que sa valeur informative pour le partenaire diffère. Un changement dans la prédiction de l’action du partenaire, à orientation visuelle comparable, serait un argument en faveur d’une interprétation sensible à la situation communicative.
 
 ### Q10
 
@@ -145,9 +176,9 @@ Un avantage en présence de signaux est pertinent pour la thèse générale d’
 
 #### Solution
 
-Une extension consisterait à manipuler **ce que le destinataire du pointage peut voir**. Un court contexte établirait si, de sa place, il peut voir le geste de l’émetteur. On présenterait ensuite le même pointage vers l’un de deux objets, en équilibrant les côtés et les acteurs entre conditions. On interrompt la scène avant l’action du destinataire pour demander à l’observateur de prédire son choix. Le premier mouvement des yeux de l’observateur renseignerait sur son orientation initiale.
+L’étude fait déjà varier ce que le destinataire peut voir. On pourrait y ajouter **une prédiction explicite avant l’issue et un suivi du regard de l’observateur**. On montrerait d’abord à l’observateur qu’un écran placé entre le destinataire et la main de l’émetteur est transparent ou opaque. Le destinataire garderait les yeux ouverts et verrait les deux objets dans les deux cas. On présenterait ensuite le même pointage vers l’un des deux objets, en équilibrant les côtés et les acteurs entre conditions. On interromprait la scène avant la dernière image pour demander à l’observateur de prédire quel objet le destinataire regardera. Le premier mouvement des yeux de l’observateur renseignerait sur son orientation initiale.
 
-Une hypothèse de guidage purement directionnel prévoit un biais d’orientation vers l’objet pointé même quand le destinataire ne peut pas voir le geste. Si l’observateur tient compte de ce que le destinataire a pu apprendre, il devrait prédire plus souvent un choix de l’objet pointé quand celui-ci a vu le geste. Un changement de prédiction accompagné d’un biais d’orientation comparable dans les deux conditions appuierait l’idée que l’observateur utilise l’accès visuel du destinataire pour interpréter l’interaction.
+Une hypothèse de guidage purement directionnel prévoit un biais d’orientation vers l’objet pointé même quand le destinataire ne peut pas voir le geste. Si l’observateur tient compte de ce que le destinataire a pu apprendre, il devrait prédire plus souvent un regard vers l’objet pointé lorsque l’écran est transparent. Un changement de prédiction accompagné d’un biais d’orientation comparable dans les deux conditions appuierait l’idée que l’observateur utilise l’accès visuel du destinataire pour interpréter l’interaction.
 
 ## Bilan
 
