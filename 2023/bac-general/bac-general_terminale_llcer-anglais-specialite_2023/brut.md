@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Présentation du sujet**
 
 L’épreuve dure 3 h 30. Le candidat choisit le sujet 1 ou le sujet 2 et indique son choix sur la copie. Dans les deux cas, il rédige une synthèse d’environ 500 mots en anglais à partir de trois documents (16 points), puis traduit en français le passage désigné du document A (4 points).
@@ -48,7 +50,7 @@ In Laura Kasischke’s *Mind of Winter* (2015), Holly wakes with a sudden need t
 
 * * *
 
-For Holly, writing begins with the need to catch something she has only half perceived. The thought resembles a poem and feels like a truth demanding to be recognised. Kasischke’s close third-person narration follows the movement of her mind through exclamations, abrupt questions and repeated assertions of need. Holly imagines bringing up a swan that has lodged in her throat. Giving expression to an idea thus means enduring discomfort and releasing something into the world. Theisen captures another aspect of absorption through Hemingway’s lowered gaze and bent posture. The photograph gives the viewer access to the writer’s gestures, while the novel can follow the thoughts and sensations that bring a writer to the page.
+For Holly, writing begins with the need to catch something she has only half perceived. The thought resembles a poem and feels like a truth demanding to be recognised. Kasischke’s close third-person narration follows the movement of her mind through exclamations, abrupt questions and repeated assertions of need. Holly imagines bringing up a swan whose throat nestles inside her own. Giving expression to an idea thus means enduring discomfort and releasing something into the world. Theisen captures another aspect of absorption through Hemingway’s lowered gaze and bent posture. The photograph gives the viewer access to the writer’s gestures, while the novel can follow the thoughts and sensations that bring a writer to the page.
 
 * * *
 
