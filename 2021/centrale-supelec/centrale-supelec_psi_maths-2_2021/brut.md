@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve « Autour des fonctions hypergéométriques » comporte 40 questions en quatre heures, calculatrice autorisée. Les parties I et II étudient respectivement les récurrences hypergéométriques et la fonction $\Gamma$. La partie III construit deux familles de fonctions à partir de leurs coefficients de série entière. Les parties IV et V en donnent deux applications : les polynômes de Laguerre et la loi du nombre de boules blanches dans un tirage sans remise. On note $D=\mathbb R\setminus\{0,-1,-2,\ldots\}$.
@@ -50,7 +52,7 @@ Sur tout segment $[a,b]\subset ]0,+\infty[$, l'intégrande est continu en $x$ à
 ### Q7
 #### Solution
 
-Pour $x>0$, le produit $t^xe^{-t}$ tend vers $0$ en $0$ et en $+\infty$. En intégrant par parties sur un segment puis en passant aux limites, on obtient
+Pour $x>0$, le produit $t^xe^{-t}$ tend vers zéro aux deux bornes. On intègre par parties sur un segment, puis on passe aux limites puisque les intégrales définissant $\Gamma(x+1)$ et $\Gamma(x)$ convergent d'après Q5. On obtient
 $$\begin{aligned}
 \Gamma(x+1)&=\left[-t^xe^{-t}\right]_0^{+\infty}+x\int_0^{+\infty}t^{x-1}e^{-t}\,\mathrm dt\\
 &=x\Gamma(x).
@@ -75,7 +77,10 @@ Si $a=-m$ avec $m\in\mathbb N$, le facteur $a+m=0$ apparaît dans le produit $[a
 #### Solution
 
 En isolant le premier facteur, on obtient
-$$[a]_{n+1}=a\prod_{j=1}^{n}(a+j)=a[a+1]_n.$$
+$$\begin{aligned}
+[a]_{n+1}&=a\prod_{j=1}^{n}(a+j)\\
+&=a[a+1]_n.
+\end{aligned}$$
 Pour $n=0$, le produit suivant $a$ est vide et vaut $1$.
 
 ### Q11
@@ -112,7 +117,7 @@ La relation de Q13 est linéaire et homogène sur les coefficients. Comme $(n+1)
 
 Si $a\notin D$ ou $b\notin D$, les coefficients sont nuls à partir d'un certain rang par Q9 : **le rayon est $+\infty$**. Sinon ils sont tous non nuls et
 $$\left|\frac{h_{n+1}}{h_n}\right|=\left|\frac{(n+a)(n+b)}{(n+1)(n+c)}\right|\longrightarrow 1.$$
-Le critère de d'Alembert donne alors **un rayon égal à $1$**.
+Pour $x\neq 0$, le rapport en valeur absolue des termes successifs $h_nx^n$ tend donc vers $|x|$. Par le critère de d'Alembert, la série converge absolument pour $0<|x|<1$ et diverge pour $|x|>1$. Comme elle converge aussi en $0$, **son rayon vaut $1$**.
 
 ### Q16
 #### Solution
@@ -179,7 +184,9 @@ Dans la réunion de deux ensembles disjoints de tailles $u$ et $v$, il y a $\bin
 $$(k+1)(k+c)d_{k+1}=(k+a)d_k.$$
 Le facteur de $d_{k+1}$ ne s'annule pas. Par récurrence,
 $$d_k=d_0\frac{[a]_k}{[c]_k k!}.$$
-Si la série ne se termine pas et $d_0\neq 0$, le quotient $|d_{k+1}/d_k|$ tend vers $0$ ; dans tous les cas le rayon est infini. Réciproquement, par dérivation terme à terme, la récurrence assure que la somme satisfait (III.1) sur $\mathbb R$. Les solutions développables en série entière en $0$ forment **la droite $\mathbb R M_{a,c}$**, où
+Si la série ne se termine pas et $d_0\neq 0$, le quotient $|d_{k+1}/d_k|$ tend vers $0$ ; dans tous les cas le rayon est infini. Réciproquement, par dérivation terme à terme, la récurrence assure que la somme satisfait (III.1) sur $\mathbb R$.
+
+Toute solution sur $\mathbb R$ développable en série entière en $0$ coïncide avec cette somme au voisinage de $0$. Sur chacun des intervalles $]-\infty,0[$ et $]0,+\infty[$, on peut diviser (III.1) par $x$ et appliquer l'unicité du problème de Cauchy pour une équation linéaire à coefficients continus. La coïncidence s'étend ainsi à $\mathbb R$. Les solutions développables en série entière en $0$ forment **la droite $\mathbb R M_{a,c}$**, où
 $$\boxed{M_{a,c}(x)=\sum_{k=0}^{\infty}\frac{[a]_k}{[c]_k}\frac{x^k}{k!}.}$$
 
 ## Partie IV — Les polynômes de Laguerre
@@ -282,11 +289,11 @@ En particulier, si $C\geq n$, on a $s=0$ et $G_X(z)=u_0F_{-B,-n,C-n+1}(z)$.
 ### Q34
 #### Solution
 
-Les $n$ tirages avec remise donnent des indicatrices indépendantes de loi de Bernoulli de paramètre $p$. Leur somme $Z$ suit **la loi binomiale $\mathcal B(n,p)$**, avec
+Si $n\geq 1$, avant chaque tirage, quelle que soit l'issue des précédents, l'urne contient toujours $pA$ boules blanches parmi $A$ boules. Le tirage est équiprobable, donc la probabilité conditionnelle de tirer une blanche est toujours $p$. Les indicatrices sont ainsi indépendantes et de loi de Bernoulli de paramètre $p$. Leur somme $Z$ suit **la loi binomiale $\mathcal B(n,p)$**, avec
 $$\boxed{\mathbb E(Z)=np}$$
 et
 $$\boxed{\operatorname{Var}(Z)=npq.}$$
-Pour $n=0$, la somme est vide et vaut $0$.
+Pour $n=0$, la somme est vide. Sa loi est encore $\mathcal B(0,p)$, concentrée en zéro.
 
 ### Q35
 #### Solution
@@ -301,7 +308,8 @@ on a **$Y\sim\mathcal H(n,p,A)$**.
 #### Solution
 
 Chaque boule blanche tirée compte pour une unité, donc $Y=\sum_{i=1}^B Y_i$. Si $A>0$, la probabilité de présence d'une boule donnée est $n/A$ par symétrie : les $A$ indicatrices de présence ont même espérance et leur somme vaut $n$. Par linéarité,
-$$\boxed{\mathbb E(Y)=np=\mathbb E(Z).}$$
+$$\boxed{\mathbb E(Y)=np.}$$
+C'est aussi l'espérance de $Z$.
 Si $A=0$, on a $n=0$ et les deux tirages sont vides, avec le même résultat.
 
 ### Q37
@@ -345,7 +353,7 @@ $$\boxed{\lim_{A\to+\infty}\mathbb P(X=k)=\binom nk p^k(1-p)^{n-k}.}$$
 ### Q40
 #### Solution
 
-Sur le support fini $\{0,\ldots,n\}$, Q39 signifie que **la loi du comptage sans remise converge vers la loi binomiale du comptage avec remise**. Pour un échantillon de taille fixe, l'effet du retrait des boules s'atténue quand la population augmente. Les espérances sont déjà égales à $np$ pour tout $A$ ; comme $(A-n)/(A-1)\to 1$, la variance sans remise tend vers **$npq$**, variance avec remise.
+D'après Q39, pour chaque $k\in\{0,\ldots,n\}$, **la probabilité d'obtenir $k$ boules blanches sans remise tend vers celle du même résultat avec remise**. Pour un échantillon de taille fixe, l'effet du retrait des boules s'atténue quand la population augmente. Les espérances sont déjà égales à $np$ pour tout $A$. Comme $(A-n)/(A-1)\to 1$, la variance sans remise tend vers **$npq$**, variance avec remise.
 
 ## Bilan
 
