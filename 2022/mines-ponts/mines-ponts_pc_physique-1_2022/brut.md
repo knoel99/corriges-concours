@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Mesures optiques de propriétés mécaniques » comporte 26 questions, à traiter en 3 heures sans calculatrice. La partie I relie la dynamique d’un système de deux étoiles à la mesure de leur séparation angulaire. La partie II compare une estimation mécanique de la structure fine de la raie rouge de l’hydrogène à une mesure par interférométrie. Dans les deux expériences, l’information recherchée se lit dans le **contraste** des franges.
@@ -32,7 +34,9 @@ La force sur $B$ est radiale et son accélération est centripète. Avec $\omega
 
 $$\boxed{T_1=4\pi\sqrt{\frac{r^3}{GM}}}$$
 
-On peut aussi écrire $T_1^2=4\pi^2(2r)^3/(2GM)$. Pour $2r=1\,\mathrm{UA}$, le numérateur est celui de la loi de Kepler pour la Terre, mais la masse totale est le double de celle du Soleil, la masse terrestre étant négligeable. Ainsi $T_1=T_0/\sqrt{2}$, soit **environ $0{,}71$ an**.
+On peut aussi écrire $T_1^2=4\pi^2(2r)^3/(2GM)$. Pour $2r=1\,\mathrm{UA}$, le numérateur est celui de la loi de Kepler pour la Terre, mais la masse totale est le double de celle du Soleil, la masse terrestre étant négligeable. Ainsi $T_1\simeq T_0/\sqrt{2}$, soit **environ $0{,}71$ an**.
+
+Le calcul direct avec les valeurs arrondies de $G$, $M$ et de l’unité astronomique donne $0{,}70$ an à deux chiffres significatifs.
 
 ### Q3
 #### Solution
@@ -72,7 +76,7 @@ La soustraction des équations de Newton, chacune divisée par la masse de l’�
 
 $$\boxed{\ddot{\vec R}=\frac{\vec F_B}{m_B}-\frac{\vec F_A}{m_A}=-G(m_A+m_B)\frac{\vec R}{R^3}}$$
 
-Ainsi **$K=-G(m_A+m_B)$ et $n=3$**.
+Avec le signe moins déjà présent dans la relation demandée, on lit **$K=G(m_A+m_B)$ et $n=3$**.
 
 ### Q7
 #### Solution
@@ -103,7 +107,9 @@ $$\boxed{L_{\max}\simeq 1{,}4\times10^2\ \mathrm{AL}}$$
 
 **Théorème de Malus-Dupin :** les rayons d’un faisceau issu d’un point restent orthogonaux aux surfaces d’onde après une suite de réflexions et de réfractions. Le chemin optique depuis la source est constant sur une même surface d’onde.
 
-On note $a$ l’écartement transverse des deux faisceaux de sortie. On oriente l’abscisse $x$ du plan focal, d’origine $F'$, dans le sens de $M'_1$ vers $M'_2$. Pour $A$ sur l’axe, les voies ont même chemin jusqu’à $F'$. En remontant les rayons depuis $P$, on obtient une onde plane inclinée d’un angle $\beta$ tel que $\tan\beta=x/f'$. La différence de marche est la projection de la base de sortie sur cette direction :
+On note $a$ l’écartement transverse des deux faisceaux de sortie. On oriente l’abscisse $x$ du plan focal, d’origine $F'$, dans le sens de $M'_1$ vers $M'_2$.
+
+Pour $A$ sur l’axe, les voies ont même chemin jusqu’à $F'$. En remontant les rayons depuis $P$, on obtient une onde plane inclinée d’un angle $\beta$ tel que $\tan\beta=x/f'$. La différence de marche est la projection de la base de sortie sur cette direction.
 
 $$\boxed{\delta_A=(AM_1P)-(AM_2P)=a\sin\beta\simeq\frac{ax}{f'}}$$
 
@@ -127,18 +133,18 @@ L’éclairement varie donc entre zéro et $4I_{0A}$.
 
 **Les étoiles sont mutuellement incohérentes** : leurs émissions sont indépendantes, même à longueur d’onde identique. En revanche, chacune interfère avec elle-même par les deux voies.
 
-Soit $b$ la distance entre les centres de $M_1$ et $M_2$. Prenons $\theta>0$ lorsque la direction de **propagation incidente** a une composante de $M_1$ vers $M_2$. La contribution d’entrée à la différence « voie 1 moins voie 2 » vaut alors $-b\sin\theta$, d’où
+Soit $b$ la distance entre les centres de $M_1$ et $M_2$. Sur la figure 4, pour $\theta>0$, le rayon incident de $B$ descend dans le sens de la propagation.
 
-$$\boxed{\delta_B=\delta_A-b\sin\theta\simeq\delta_A-b\theta}$$
+Le produit scalaire de sa direction unitaire avec $\overrightarrow{M_2M_1}$ donne la contribution d’entrée $b\sin\theta$. Ainsi
 
-Orienter l’angle dans l’autre sens change le signe du terme en $b\theta$, sans modifier le contraste.
+$$\boxed{\delta_B=\delta_A+b\sin\theta\simeq\delta_A+b\theta}$$
 
 ### Q12
 #### Solution
 
 Posons $\phi=2\pi x/i$ et $\psi=2\pi b\sin\theta/\lambda_0$. Avec $I_{0B}$ rapporté à une voie comme $I_{0A}$, on additionne les éclairements :
 
-$$I(P)=2(I_{0A}+I_{0B})+2I_{0A}\cos\phi+2I_{0B}\cos(\phi-\psi)$$
+$$I(P)=2(I_{0A}+I_{0B})+2I_{0A}\cos\phi+2I_{0B}\cos(\phi+\psi)$$
 
 D’après le formulaire, le carré de l’amplitude de la somme des deux cosinus pondérés, avant le facteur 2, vaut $(I_{0A}+I_{0B})^2-4I_{0A}I_{0B}\sin^2(\psi/2)$. On obtient ainsi
 
@@ -164,11 +170,11 @@ Ce minimum n’est nul que pour des étoiles de même éclat. Plusieurs orientat
 
 Soit $\ell_\perp$ la largeur utile d’un miroir auxiliaire, projetée perpendiculairement au faisceau dans la direction des franges à compter. La demi-largeur du lobe central de diffraction est $X\simeq f'\lambda_0/\ell_\perp$. De chaque côté, les maxima d’ordres $k$ utiles vérifient $ki<X$, soit $k<a/\ell_\perp$.
 
-Pour **une dizaine en tout**, soit cinq de chaque côté, on choisit donc une largeur projetée un peu inférieure à
+Pour **une dizaine en tout**, soit cinq de chaque côté, il faut $\ell_\perp<a/5=0{,}50\ \mathrm m$. Sur la figure 4, les miroirs font un angle de $45^\circ$ avec le faisceau axial. Une largeur $\ell$ mesurée sur le miroir se projette selon $\ell_\perp=\ell/\sqrt{2}$. On choisit donc $\ell$ un peu inférieure à la borne
 
-$$\boxed{\frac{a}{5}=0{,}50\ \mathrm m}$$
+$$\boxed{\frac{\sqrt{2}\,a}{5}\simeq0{,}71\ \mathrm m}$$
 
-Si l’on exige **dix de chaque côté**, la borne devient $a/10=0{,}25\ \mathrm m$. Ces valeurs portent sur $\ell$ si celle-ci désigne, comme dans le modèle d’ouverture, la largeur transverse utile. Un maximum situé au premier zéro de diffraction n’est plus observable.
+Un maximum situé au premier zéro de diffraction n’est plus observable.
 
 ## Partie II — La raie rouge de l’hydrogène
 
@@ -179,32 +185,34 @@ Si l’on exige **dix de chaque côté**, la borne devient $a/10=0{,}25\ \mathrm
 ### Q15
 #### Solution
 
-Posons $k=e^2/(4\pi\varepsilon_0)$. La force coulombienne $\vec F=-k\vec e_r/r^2$ est centrale, donc de moment nul en $O$. Le moment cinétique $\vec L_O=\vec r\times m_e\vec v$ est constant. Puisque $\vec r$ est perpendiculaire à $\vec L_O$, **le mouvement a lieu dans le plan fixe passant par $O$ et normal à $\vec L_O$**. Si le moment cinétique est nul, le mouvement est rectiligne radial. On notera $J=\|\vec L_O\|$.
+Posons $k=e^2/(4\pi\varepsilon_0)$. La force coulombienne $\vec F=-k\vec e_r/r^2$ est centrale, donc de moment nul en $O$. Le moment cinétique $\vec L_O=\vec r\times m_e\vec v$ est constant.
+
+Puisque $\vec r$ est perpendiculaire à $\vec L_O$, **le mouvement a lieu dans le plan fixe passant par $O$ et normal à $\vec L_O$**. Si le moment cinétique est nul, le mouvement est rectiligne radial. On notera $\sigma=\|\vec L_O\|$.
 
 ### Q16
 #### Solution
 
-L’énergie mécanique est conservée, avec une énergie coulombienne $-k/r$. En coordonnées polaires orientées dans le sens du mouvement, $J=m_e r^2\dot\varphi$. En remplaçant la vitesse orthoradiale dans l’énergie cinétique, on obtient
+L’énergie mécanique est conservée, avec une énergie coulombienne $-k/r$. En coordonnées polaires orientées dans le sens du mouvement, $\sigma=m_e r^2\dot\varphi$. En remplaçant la vitesse orthoradiale dans l’énergie cinétique, on obtient
 
 $$\frac12m_e\dot r^2+U_{\rm eff}(r)=E=\text{constante}$$
 
-$$\boxed{U_{\rm eff}(r)=\frac{J^2}{2m_e r^2}-\frac{e^2}{4\pi\varepsilon_0 r}}$$
+$$\boxed{U_{\rm eff}(r)=\frac{\sigma^2}{2m_e r^2}-\frac{e^2}{4\pi\varepsilon_0 r}}$$
 
 ### Q17
 #### Solution
 
-À $J$ fixé non nul, le minimum est un **équilibre radial stable**. Si $\dot r=0$ à ce minimum, la trajectoire est circulaire. L’équation $U'_{\rm eff}(r_c)=0$ donne $kr_c=J^2/m_e$, et $U''_{\rm eff}(r_c)=k/r_c^3>0$. Ainsi
+À $\sigma$ fixé non nul, le minimum est un **équilibre radial stable**. Si $\dot r=0$ à ce minimum, la trajectoire est circulaire. L’équation $U'_{\rm eff}(r_c)=0$ donne $kr_c=\sigma^2/m_e$, et $U''_{\rm eff}(r_c)=k/r_c^3>0$. Ainsi
 
-$$\boxed{r_c=\frac{4\pi\varepsilon_0 J^2}{m_e e^2}}$$
+$$\boxed{r_c=\frac{4\pi\varepsilon_0 \sigma^2}{m_e e^2}}$$
 
 L’énergie de l’orbite est $U_{\rm eff}(r_c)=-k/(2r_c)$, soit
 
-$$\boxed{E_c=-\frac{m_e e^4}{2(4\pi\varepsilon_0)^2J^2}}$$
+$$\boxed{E_c=-\frac{m_e e^4}{2(4\pi\varepsilon_0)^2\sigma^2}}$$
 
 ### Q18
 #### Solution
 
-La quantification $J=n\hbar$ donne $E_n=-m_e e^4/(8\varepsilon_0^2h^2 n^2)$. L’énergie positive du photon émis lors du passage de $3$ à $2$ vaut
+La quantification $\sigma=n\hbar$ donne $E_n=-m_e e^4/(8\varepsilon_0^2h^2 n^2)$. L’énergie positive du photon émis lors du passage de $3$ à $2$ vaut
 
 $$\Delta E=\frac{m_e e^4}{8\varepsilon_0^2h^2}\left(\frac14-\frac19\right)$$
 
@@ -241,7 +249,9 @@ $$\boxed{\mu=\frac{3m}{8c^2}}$$
 ### Q21
 #### Solution
 
-Sur l’orbite circulaire, $m_ev^2=k/r$ et $J=m_evr$, donc $v=k/J$. Pour $J=n\hbar$, il vient $v_n/c=\alpha/n$. Le terme en $v^4$ est, relativement au terme cinétique en $v^2$, d’ordre $v^2/c^2$. L’énergie de liaison est elle-même de l’ordre de $m_ev^2$ ; l’énergie de repos disparaît des différences de niveaux. Pour les niveaux $2$ et $3$ fixés, on en déduit
+Sur l’orbite circulaire, $m_ev^2=k/r$ et $\sigma=m_evr$, donc $v=k/\sigma$. Pour $\sigma=n\hbar$, il vient $v_n/c=\alpha/n$.
+
+Le terme en $v^4$ est, relativement au terme cinétique en $v^2$, d’ordre $v^2/c^2$. L’énergie de liaison est elle-même de l’ordre de $m_ev^2$. L’énergie de repos disparaît des différences de niveaux. Pour les niveaux $2$ et $3$ fixés, on en déduit
 
 $$\boxed{p=2}$$
 
