@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Un codeur peut indiquer la position du moteur à mieux qu’un vingtième de degré sans pour autant situer la charge à un centimètre près. Le sujet CAROCA explique cet écart : entre le moteur et la charge se trouvent un réducteur, un tambour et un câble qui change à la fois d’inclinaison et de longueur sous tension. L’étude associe donc la mécanique du déplacement à la mesure et à la commande.
@@ -36,7 +38,11 @@ La géométrie utilise trois directions différentes : l’horizontale fixe, le 
 
 #### Solution
 
-$\vec u_1$ pointe vers $C$, donc vers la gauche et le haut. Mais le premier vecteur de la fermeture va de $C$ vers $M_1$. Ses composantes sont donc $+\lambda_1\sin\alpha_1$ et $-\lambda_1\cos\alpha_1$. Le bord $M_1M_3$ a pour direction $\vec x_4$, tournée de $\beta$ depuis $\vec x_0$. Enfin, le parcours de $M_3$ vers $D$ est bien celui de $\vec u_3$.
+$\vec u_1$ pointe vers $C$, donc vers la gauche et le haut. Le premier vecteur de la fermeture va de $C$ vers $M_1$. Ses composantes sont donc $+\lambda_1\sin\alpha_1$ et $-\lambda_1\cos\alpha_1$.
+
+Le bord $M_1M_3$ a pour direction $\vec x_4$, tournée de $\beta$ depuis $\vec x_0$.
+
+Enfin, le parcours de $M_3$ vers $D$ est dans le sens de $\vec u_3$.
 
 En projetant la somme de ces trois vecteurs, on doit retrouver un déplacement de $2L$ vers la droite et aucun déplacement vertical :
 $$\boxed{\lambda_1\sin\alpha_1+2\ell\cos\beta+\lambda_3\cos\alpha_3=2L}$$
@@ -56,7 +62,7 @@ $$\boxed{-\lambda_1\cos\alpha_1+2\ell\sin\beta+\lambda_3\sin\alpha_3=0}$$
 
 #### Solution
 
-De $M_1$ à $G$, on avance de $\ell$ suivant $\vec x_4$ et on descend de $h$ suivant $\vec y_4$. Or la composante horizontale de $\vec y_4$ est $-\sin\beta$. Ainsi
+Le déplacement de $M_1$ à $G$ a pour composantes $\ell$ et $-h$ dans la base de la plate-forme. La composante horizontale de $\vec y_4$ est $-\sin\beta$. Ainsi
 $$\overrightarrow{M_1G}=(\ell\cos\beta+h\sin\beta)\vec x_0+(\ell\sin\beta-h\cos\beta)\vec y_0.$$
 Le parcours depuis $A$ commence par la montée de $2H$ jusqu’à $C$. On lui ajoute le trajet le long du câble utilisé en Q1, puis le déplacement précédent :
 $$\begin{aligned}
@@ -80,7 +86,7 @@ $$\boxed{\lambda_1(x,y,\beta)=\sqrt{(x-f_1(\beta))^2+(y-f_2(\beta))^2}}$$
 
 Un solide dans le plan a deux coordonnées de translation et un angle d’orientation. Chaque longueur tendue impose une contrainte scalaire. Il en faut donc au moins trois indépendantes. On peut aussi voir pourquoi trois suffisent **localement** : fixer les deux distances de $C$ à $M_1$ et $M_2$ rend indéformable le triangle $CM_1M_2$. Sur une branche d’assemblage donnée, l’ensemble n’est plus libre que de tourner autour de $C$. Fixer une distance à $D$ lève en général cette dernière liberté.
 
-On impose donc **trois longueurs en position**, en configuration non singulière. La géométrie détermine alors la longueur compatible du quatrième câble. On commande son moteur **en effort**, de façon à maintenir une traction positive en accompagnant le mouvement du tambour.
+On impose donc **trois longueurs en position**, en configuration non singulière. La géométrie détermine alors la longueur compatible du quatrième câble équivalent. On commande ses deux moteurs **en effort** de manière coordonnée pour maintenir les deux brins sous tension pendant le mouvement.
 
 > [!PIEGE]
 > Redondant ne veut pas dire inutile. Laisser le quatrième tambour libre peut donner du mou ; lui imposer une longueur incompatible avec les trois autres peut au contraire provoquer une surtension mécanique.
@@ -134,9 +140,9 @@ $$r(\alpha_1)=\frac{\dot y}{\omega_m}=\frac{R\rho}{\cos\alpha_1}.$$
 Par substitution :
 $$\begin{aligned}
 E_c(\Sigma/R_0)&=\tfrac12(4J_m)\omega_m^2+\tfrac12 M r^2\omega_m^2\\
-&=\tfrac12 J_{\mathrm{éq}}\omega_m^2.
+&=\tfrac12 J_{\text{éq}}\omega_m^2.
 \end{aligned}$$
-$$\boxed{J_{\mathrm{éq}}=4J_m+M\frac{R^2\rho^2}{\cos^2\alpha_1}}$$
+$$\boxed{J_{\text{éq}}=4J_m+M\frac{R^2\rho^2}{\cos^2\alpha_1}}$$
 
 > [!METHODE]
 > Pour « ramener » une masse à un arbre de rotation, identifier les énergies cinétiques. Le quotient des vitesses intervient **au carré** ; $Mr^2$ a bien la dimension d’une inertie.
@@ -164,11 +170,11 @@ $$\boxed{\mathcal C=4C_m-Mg\,\frac{R\rho}{\cos\alpha_1}}$$
 #### Solution
 
 Les pertes sont négligées : la dérivée de l’énergie cinétique de Q6 est égale à la puissance de Q7. La dérivation complète donne
-$$J_{\mathrm{éq}}\omega_m\dot\omega_m+\tfrac12\dot J_{\mathrm{éq}}\omega_m^2=(4C_m-Mgr)\omega_m.$$
+$$J_{\text{éq}}\omega_m\dot\omega_m+\tfrac12\dot J_{\text{éq}}\omega_m^2=(4C_m-Mgr)\omega_m.$$
 Calculons le terme variable :
 $$\begin{aligned}
 \dot r&=r\tan\alpha_1\,\dot\alpha_1,\\
-\tfrac12\dot J_{\mathrm{éq}}&=Mr\dot r.
+\tfrac12\dot J_{\text{éq}}&=Mr\dot r.
 \end{aligned}$$
 En simplifiant l’équation de puissance par $\omega_m$ pendant le mouvement et en isolant le couple d’un seul des moteurs :
 $$\boxed{C_m=\tfrac14\left[(4J_m+Mr^2)\dot\omega_m+Mr^2\tan\alpha_1\,\dot\alpha_1\omega_m+Mgr\right]}$$
@@ -202,6 +208,38 @@ On marque le changement de phase à $1{,}41\ \mathrm s$. La vitesse monte linéa
 | Position | $y=h+a_yt^2/2$ | $y=h+d-a_y(T-t)^2/2$ |
 
 Les trois points à placer sur la courbe de position sont $(0\,;\,0{,}50)$, $(1{,}41\,;\,1{,}00)$ et $(2{,}83\,;\,1{,}50)$ en secondes et mètres. La concavité change au point intermédiaire **sans cassure de la tangente** : la vitesse y est continue. La vitesse maximale reste inférieure à la limite de $1\ \mathrm{m\,s^{-1}}$.
+
+```text
+Vitesse verticale (m/s)
+ 0,707 |                *
+       |              ** **
+       |            **     **
+       |           *         *
+       |         **           **
+       |        *               *
+       |      **                 **
+       |    **                     **
+       |   *                         *
+       | **                           **
+     0 |*                               *
+       ++---------------+---------------+>
+        0             1,41            2,83  t (s)
+
+Hauteur du centre G (m)
+   1,5 |                           ******
+       |                        ***
+       |                     ***
+       |                   **
+       |                 **
+     1 |                *
+       |              **
+       |            **
+       |         ***
+       |      ***
+   0,5 |******
+       ++---------------+---------------+>
+        0             1,41            2,83  t (s)
+```
 
 ### Q10
 > [!INDICATION]
@@ -262,7 +300,7 @@ Il s’agit d’environ $1{,}15\ \mathrm{\mu m}$, pas de $1{,}15\ \mathrm{mm}$.
 Les dix minutes d’angle désignent le jeu maximal **en sortie**. Pour convertir en arc de câble, il suffit donc de multiplier l’angle en radians par $R$ :
 $$\begin{aligned}
 \Delta\theta_{\mathrm{sortie}}&=\frac{10}{60}\,\frac{\pi}{180}\ \mathrm{rad},\\
-\Delta\lambda_{\mathrm{réd}}&=60\,\frac{\pi}{1080}\ \mathrm{mm}.
+\Delta\lambda_{\text{réd}}&=60\,\frac{\pi}{1080}\ \mathrm{mm}.
 \end{aligned}$$
 On obtient **$0{,}175\ \mathrm{mm}$ de jeu linéaire maximal**. Il serait incorrect d’appliquer à nouveau le rapport $1/40$.
 
@@ -282,7 +320,7 @@ v&=1{,}00\ \mathrm m,\\
 \end{aligned}$$
 L’angle est voisin de $70^\circ$. En appliquant le même facteur aux résultats des deux questions précédentes :
 $$\boxed{\Delta y_{\mathrm{cod}}\simeq0{,}00337\ \mathrm{mm}}$$
-$$\boxed{\Delta y_{\mathrm{réd}}\simeq0{,}511\ \mathrm{mm}}$$
+$$\boxed{\Delta y_{\text{réd}}\simeq0{,}511\ \mathrm{mm}}$$
 Le jeu domine la quantification, mais même la somme des deux bornes est inférieure à $0{,}52\ \mathrm{mm}$. **Au regard de $10\ \mathrm{mm}$, ces deux effets ne nécessitent pas à eux seuls une correction de commande.**
 
 > [!METHODE]
@@ -355,7 +393,9 @@ $$\begin{aligned}
 H_1(p)&=\frac{\tau_f p}{1+\tau_f p},\\
 H_2(p)&=\frac{1}{1+\tau_f p}.
 \end{aligned}$$
-La constante de temps $\tau_f$ est en secondes. Le pôle est $-K_f$ ; la pulsation de cassure vaut $K_f$ en $\mathrm{rad\,s^{-1}}$, soit une fréquence $K_f/(2\pi)$ en hertz. Le gain de $H_1$ aux hautes fréquences et celui de $H_2$ aux basses fréquences valent tous deux 1, sans unité.
+La constante de temps $\tau_f$ est en secondes et le pôle est $-K_f$. La pulsation de cassure vaut $K_f$ en $\mathrm{rad\,s^{-1}}$, soit une fréquence $K_f/(2\pi)$ en hertz.
+
+Le gain de $H_1$ aux hautes fréquences et celui de $H_2$ aux basses fréquences valent tous deux 1, sans unité.
 
 > [!METHODE]
 > Le mot « complémentaire » se vérifie sur les **transferts** : $H_1+H_2=1$. Si les deux voies fournissaient exactement le même angle, leur combinaison le restituerait sans déformation. Ce ne sont pas les gains en décibels qu’il faut additionner.
@@ -370,8 +410,8 @@ Prenons $s=\omega/K_f$, sans dimension. Les modules valent $s/\sqrt{1+s^2}$ pour
 
 | Fonction | Avant $K_f$ | Après $K_f$ | Type |
 |---|---|---|---|
-| $H_1$ sur $\Theta_{\mathrm{gyro}}$ | droite $20\log_{10}s$, pente $+20\ \mathrm{dB/décade}$ | horizontale à $0\ \mathrm{dB}$ | passe-haut |
-| $H_2$ sur $\Theta_{\mathrm{acc}}$ | horizontale à $0\ \mathrm{dB}$ | droite $-20\log_{10}s$, pente $-20\ \mathrm{dB/décade}$ | passe-bas |
+| $H_1$ sur $\Theta_{\mathrm{gyro}}$ | droite $20\log_{10}s$, pente $+20\ \text{dB/décade}$ | horizontale à $0\ \mathrm{dB}$ | passe-haut |
+| $H_2$ sur $\Theta_{\mathrm{acc}}$ | horizontale à $0\ \mathrm{dB}$ | droite $-20\log_{10}s$, pente $-20\ \text{dB/décade}$ | passe-bas |
 
 Les deux segments de chaque asymptote se rencontrent au point $(K_f,0\ \mathrm{dB})$. Pour tracer les courbes réelles, passer **sous** ce point : à la cassure, chaque module vaut $1/\sqrt2$. Quelques ordonnées réelles :
 
@@ -381,6 +421,48 @@ Les deux segments de chaque asymptote se rencontrent au point $(K_f,0\ \mathrm{d
 | $20\log_{10}\lvert H_2\rvert$ ($\mathrm{dB}$) | $-0{,}04$ | $-3{,}01$ | $-20{,}04$ |
 
 La voie accélérométrique donne la référence lente sans transmettre tout son bruit rapide ; la voie gyrométrique intégrée suit les variations rapides sans imposer à la sortie sa dérive à long terme.
+
+Les points `.` figurent les asymptotes, les étoiles `*` les courbes réelles et les `x` les portions confondues à l’échelle du tracé.
+
+```text
+Gain de H1 (passe-haut) (dB)
+     0 |                ......xxxxxxxxxxx
+       |               .  ****
+    -3 |             ..***
+       |            . *
+       |           .**
+       |          x*
+    -9 |         x
+       |        x
+       |      xx
+       |     x
+   -15 |    x
+       |   x
+       | .x
+       |x*
+   -21 |
+       ++---------------+---------------+>
+        0,1             1              10  ω/K_f (log)
+
+Gain de H2 (passe-bas) (dB)
+     0 |xxxxxxxxxxx......
+       |           ****  .
+    -3 |               ***..
+       |                  * .
+       |                   **.
+       |                     *x
+    -9 |                       x
+       |                        x
+       |                         xx
+       |                           x
+   -15 |                            x
+       |                             x
+       |                              x.
+       |                               *x
+   -21 |
+       ++---------------+---------------+>
+        0,1             1              10  ω/K_f (log)
+```
 
 ### Q20
 > [!INDICATION]
@@ -405,7 +487,9 @@ Ces coefficients sont sans dimension et leur somme vaut 1. La parenthèse est la
 
 **Nuance sur « Euler explicite ».** L’équation qui vient d’être résolue utilise un Euler **arrière**. Sa mise en œuvre est explicite après isolement de $\hat\theta_n$, mais l’Euler explicite au sens numérique évaluerait la dérivée au début du pas :
 $$\hat\theta_n=(1-K_fT_e)\hat\theta_{n-1}+T_e\omega_{\mathrm{gyro},n-1}+K_fT_e\theta_{\mathrm{acc},n-1}.$$
-Dans cette dernière équation, le coefficient de la vitesse n’est pas $\mathcal A T_e$. Si l’on ne conserve que le premier ordre pour des signaux réguliers, décaler les échantillons d’entrée d’un pas dans les termes en $T_e$ et remplacer $T_e$ par $(1-K_fT_e)T_e$ n’affecte que les termes d’ordre $T_e^2$. Les poids $\mathcal A\simeq1-K_fT_e$ et $\mathcal B\simeq K_fT_e$ conviennent alors à cette précision.
+Dans cette dernière équation, le coefficient de la vitesse est $T_e$. Pour des signaux réguliers, décaler les échantillons d’entrée d’un pas dans les termes en $T_e$ modifie la formule à l’ordre $T_e^2$. Remplacer $T_e$ par $(1-K_fT_e)T_e$ a le même ordre d’effet.
+
+Les poids $\mathcal A\simeq1-K_fT_e$ et $\mathcal B\simeq K_fT_e$ conviennent donc au premier ordre.
 
 ### Q21
 > [!INDICATION]
@@ -420,22 +504,24 @@ A = 1 / (1 + Kf * Te * 1e-6)
 B = 1 - A
 ```
 
-En effet, la période est de $2\ \mathrm{ms}$ et $K_f=10\ \mathrm{s^{-1}}$. Le produit $K_fT_e$ vaut $0{,}02$ : **$A\simeq0{,}98039$ et $B\simeq0{,}01961$**. Avec les poids tronqués au premier ordre de Q20, les valeurs seraient respectivement $0{,}98$ et $0{,}02$.
+La période est de $2\ \mathrm{ms}$ et $K_f=10\ \mathrm{s^{-1}}$. Le produit $K_fT_e$ vaut $0{,}02$. On obtient **$A\simeq0{,}98039$ et $B\simeq0{,}01961$**.
 
-**Transition Attente → Traitement.** `Dt` et `Te` sont ici dans la même unité. On écrit :
+Avec les poids tronqués au premier ordre de Q20, les valeurs seraient respectivement $0{,}98$ et $0{,}02$.
+
+**Transition Attente → Traitement.** `Dt` et `Te` sont ici dans la même unité.
 
 ```text
-[Dt >= Te]
+when(Dt >= Te)
 ```
 
-La condition doit rester vraie si l’horloge est consultée un peu après l’échéance. L’action de sortie `Tn = t`, déjà présente, mémorise l’instant pour le prochain calcul de durée.
+Le franchissement du seuil déclenche la transition, y compris si l’horloge est consultée un peu après l’échéance. L’action de sortie `Tn = t` mémorise l’instant pour le prochain calcul de durée.
 
-**Entrée dans Traitement.** On applique la même récurrence à chaque axe. `Dt` est la durée écoulée ; au pas périodique idéal on peut y substituer `Te`.
+**Entrée dans Traitement.** On applique à chaque axe la récurrence au pas nominal `Te`, utilisé aussi dans les coefficients $A$ et $B$.
 
 ```text
-Angle_X = A * (Angle_X + GyrX * Dt * 1e-6) + B * AccX
-Angle_Y = A * (Angle_Y + GyrY * Dt * 1e-6) + B * AccY
-Angle_Z = A * (Angle_Z + GyrZ * Dt * 1e-6) + B * AccZ
+Angle_X = A * (Angle_X + GyrX * Te * 1e-6) + B * AccX
+Angle_Y = A * (Angle_Y + GyrY * Te * 1e-6) + B * AccY
+Angle_Z = A * (Angle_Z + GyrZ * Te * 1e-6) + B * AccZ
 ```
 
 > [!PIEGE]
@@ -509,6 +595,8 @@ $$I_s=\frac{5}{2{,}22}\simeq2{,}25\ \mathrm A.$$
 
 La machine a quatre paires de pôles : il y a quatre périodes électriques par tour mécanique. La pulsation électrique est donc $898\ \mathrm{rad\,s^{-1}}$ et la fréquence
 $$f=\frac{4\omega_m}{2\pi}\simeq142{,}9\ \mathrm{Hz}.$$
+Le bilan de conversion donne aussi $C_m\omega_m=3EI_s$ pour $\psi=0$. La puissance mécanique est égale à la puissance électrique convertie, de contribution $EI_s$ par phase. On retrouve $E\simeq166\ \mathrm V$ à la précision des constantes constructeur.
+
 Ainsi $R_sI_s\simeq2{,}55\ \mathrm V$ et $\omega L_c I_s\simeq24{,}3\ \mathrm V$. La première chute doit être ajoutée à $E$ **avant** le calcul de la norme. On trouve :
 $$\boxed{V_s\simeq170{,}1\ \mathrm V\text{ par phase}}$$
 $$\boxed{U_s=\sqrt3 V_s\simeq295\ \mathrm V\text{ entre phases}}$$
@@ -539,7 +627,7 @@ $$U_{\mathrm{fond,dispo}}=0{,}67\,U_{0,\min}\simeq326\ \mathrm V.$$
 
 #### Solution
 
-Pendant une descente freinée, la machine renvoie de l’énergie électrique vers le bus continu. Si cette énergie ne repart pas vers le réseau, elle charge le condensateur et élève la tension du bus. Le circuit de freinage connecte alors $R_F$ pour convertir l’énergie excédentaire en chaleur. **La fonction électrique de la résistance est d’empêcher la surtension**, tout en laissant au moteur la possibilité d’exercer un couple de freinage.
+Pendant une descente freinée, la machine renvoie de l’énergie électrique vers le bus continu. Le pont de diodes du redresseur de la figure 9 bloque le retour vers le réseau. L’énergie récupérée charge le condensateur et élève la tension du bus. Le transistor $T_F$ connecte alors $R_F$, qui **dissipe l’excédent par effet Joule et limite la tension du bus**.
 
 ### Q27
 > [!INDICATION]
@@ -549,7 +637,7 @@ Pendant une descente freinée, la machine renvoie de l’énergie électrique ve
 
 À vitesses initiale et finale égales, il n’y a pas de variation nette d’énergie cinétique. En l’absence de pertes, toute la diminution d’énergie potentielle est récupérable électriquement. Le sujet a déjà réparti la masse entre les quatre moteurs : $154\ \mathrm{kg}$ est la masse équivalente pour **un** entraînement.
 
-$$\boxed{W_{\mathrm{réc,1}}=154\,g d\simeq1{,}51\times10^3\ \mathrm J}$$
+$$\boxed{W_{\text{réc,1}}=154\,g d\simeq1{,}51\times10^3\ \mathrm J}$$
 
 Pour la plate-forme entière, le résultat serait quatre fois supérieur, soit environ $6{,}04\ \mathrm{kJ}$. C’est le premier chiffre qui permet une comparaison avec le condensateur d’un motovariateur.
 
@@ -609,11 +697,13 @@ K&=0{,}0434\times31{,}4\times1304\simeq1777\ \mathrm{s^{-1}},\\
 H_{\mathrm{bo}}(j\omega)&=\frac{K}{j\omega(1+j\tau\omega)}.
 \end{aligned}$$
 
-**Construction du gain.** La cassure est à $\omega_b=1/\tau\simeq1{,}256\times10^3\ \mathrm{rad\,s^{-1}}$. À basse pulsation, le premier ordre a un module normalisé proche de 1 : la droite du gain est donc celle de $K/\omega$, de pente $-20\ \mathrm{dB/décade}$. À haute pulsation, le module est équivalent à $K/(\tau\omega^2)$, ce qui donne $-40\ \mathrm{dB/décade}$. Leur jonction a pour ordonnée
+**Construction du gain.** La cassure est à $\omega_b=1/\tau\simeq1{,}256\times10^3\ \mathrm{rad\,s^{-1}}$. À basse pulsation, le premier ordre a un module normalisé proche de 1 : la droite du gain est donc celle de $K/\omega$, de pente $-20\ \text{dB/décade}$. À haute pulsation, le module est équivalent à $K/(\tau\omega^2)$, ce qui donne $-40\ \text{dB/décade}$. Leur jonction a pour ordonnée
 $$G_{\mathrm{as}}(\omega_b)=20\log_{10}(K\tau)\simeq+3{,}01\ \mathrm{dB}.$$
 À cette même pulsation, le facteur du premier ordre abaisse le gain réel de $3{,}01\ \mathrm{dB}$ par rapport à l’asymptote. **La courbe réelle passe donc pratiquement par $0\ \mathrm{dB}$ à la cassure.**
 
-**Construction de la phase.** L’intégrateur donne $-90^\circ$ partout. Le premier ordre fait progressivement perdre $90^\circ$ supplémentaires. Les niveaux asymptotiques sont donc $-90^\circ$ et $-180^\circ$. Pour l’approximation en trois segments, placer la transition de $\omega_b/10$ à $10\omega_b$ avec une pente de $-45^\circ$ par décade et un passage par $-135^\circ$ à $\omega_b$.
+**Construction de la phase.** L’intégrateur donne $-90^\circ$ partout. Le premier ordre fait progressivement perdre $90^\circ$ supplémentaires. Les niveaux asymptotiques sont donc $-90^\circ$ et $-180^\circ$.
+
+Pour l’approximation en trois segments, placer la transition de $\omega_b/10$ à $10\omega_b$. Elle a une pente de $-45^\circ$ par décade et passe par $-135^\circ$ à $\omega_b$.
 
 Les expressions réelles à utiliser entre ces repères sont :
 $$\begin{aligned}
@@ -630,6 +720,62 @@ avec l’arctangente en degrés. Pour reporter les deux courbes réelles sur les
 | $1256$ | $\simeq0$ | $-135^\circ$ |
 | $10^4$ | $-33{,}1$ | $-172{,}8^\circ$ |
 | $10^5$ | $-73{,}0$ | $-179{,}3^\circ$ |
+
+Les points `.` figurent les asymptotes, les étoiles `*` les courbes réelles et les `x` les portions confondues à l’échelle du tracé.
+
+```text
+Gain (dB)
+       |xx
+    40 |  xxx
+       |     xx
+       |       xxx
+       |          xxx
+    20 |             xxx
+       |                xx
+       |                  xxx
+       |                     xx.
+     0 |                       *.
+       |                        *x
+       |                          xx
+       |                            x
+   -20 |                             xx
+       |                               x
+       |                                x
+       |                                 xx
+   -40 |                                   x
+       |                                    x
+       |                                     xx
+       |                                       x
+   -60 |                                        xx
+       |                                          x
+       |                                           x
+       |                                            x
+       ++----------+----------+----------+----------+>
+        10^1     10^2       10^3       10^4       10^5  ω (rad/s, log)
+
+Phase (°)
+   -90 |xxxxxxxxx....
+       |         ****x
+       |              xx
+  -105 |                x*
+       |                 .*
+       |                  .*
+  -120 |                   .x
+       |                     x
+       |                      x
+  -135 |                       x
+       |                        x
+       |                         x.
+  -150 |                          *.
+       |                           *.
+       |                            *.
+  -165 |                             *x.
+       |                               *x
+       |                                 x*****
+  -180 |                                  .....xxxxxx
+       ++----------+----------+----------+----------+>
+        10^1     10^2       10^3       10^4       10^5  ω (rad/s, log)
+```
 
 > [!PIEGE]
 > La cassure du premier ordre est définie par son propre dénominateur. Le passage à $0\ \mathrm{dB}$ dépend, lui, du gain total. Leur quasi-coïncidence dans cet exercice est le résultat du choix de $a$, non une propriété générale.
@@ -679,7 +825,9 @@ L’application numérique exploitable sans fixer la pente est
 $$\frac{\mu_v}{\omega_0}\simeq5{,}63\times10^{-4}\ \mathrm s.$$
 Le mouvement suit donc la rampe avec un retard équivalent de $0{,}563\ \mathrm{ms}$. À $1\ \mathrm{rad\,s^{-1}}$, cela représente une erreur d’angle de $0{,}000563\ \mathrm{rad}$ et non une erreur de vitesse de cette valeur.
 
-**Comparaison à l’exigence.** Si l’on normalise par l’angle demandé en une seconde, le pourcentage vaut $0{,}0563\,\%$, inférieur à $0{,}1\,\%$. Si la référence est la consigne instantanée $\omega_0t$, le rapport en régime établi est voisin de $1/(Kt)$ et tend vers zéro : le critère relatif est bien satisfait asymptotiquement. On ne peut en revanche comparer directement en pourcentage un angle et une pente sans spécifier de durée.
+**Comparaison à l’exigence.** Pour une pente non nulle, le critère se rapporte à la consigne angulaire instantanée $\theta_c(t)=\omega_0t$. En régime établi,
+$$\frac{|\mu_v|}{|\theta_c(t)|}=\frac{1}{Kt}\simeq\frac{5{,}63\times10^{-4}\ \mathrm s}{t}.$$
+L’erreur relative tend vers zéro. En régime établi, le seuil de $0{,}1\,\%$ est respecté pour $t>1/(0{,}001K)\simeq0{,}563\ \mathrm s$.
 
 > [!METHODE]
 > Une boucle de position avec un intégrateur peut annuler l’erreur permanente sur échelon tout en gardant un décalage constant sur rampe. Sur cette dernière, le moteur finit par tourner à la bonne vitesse : c’est sa **position** qui reste en retard.
