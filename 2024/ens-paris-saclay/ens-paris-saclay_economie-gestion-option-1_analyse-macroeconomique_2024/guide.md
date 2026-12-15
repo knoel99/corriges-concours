@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette dissertation constitue l’épreuve n° 4 d’analyse macroéconomique du concours d’admission ENS Paris-Saclay, ENSAI civil et Insee attaché statisticien, filière économie-gestion, option 1. Elle a lieu le jeudi 18 avril 2024, dure quatre heures et se déroule sans calculatrice. L’énoncé tient en un intitulé unique, « Les dettes face à l’inflation ». Le plan ci-dessous est un plan possible.
@@ -24,7 +26,7 @@ Une **dette** est ici un engagement de remboursement né d’un emprunt. L’enc
 
 Le pluriel impose d’examiner les dettes des administrations publiques, des ménages et des entreprises. La même créance figure à l’actif d’un épargnant, d’une banque ou d’un investisseur étranger. Les agents peuvent cumuler actifs et passifs nominaux. L’incidence d’une surprise inflationniste sur leur patrimoine dépend de la valeur nette de ces positions et de leurs échéances. Le statut de créancier résident ou non résident renseigne sur le bénéficiaire du paiement. La monnaie dans laquelle ce paiement est promis détermine l’exposition au change.
 
-L’**inflation** est une hausse d’ensemble du niveau des prix. Elle se mesure sur une période, à partir de l’évolution d’un indice. L’indice des prix à la consommation suit le prix d’un panier de dépenses des ménages, tandis que le déflateur du PIB se rapporte à la production finale intérieure. Une flambée du prix de l’énergie importée peut peser fortement dans le premier et avoir un effet différent sur le second. L’inflation peut aussi être anticipée lors de la signature d’un prêt ou constituer une surprise après coup. Une inflation plus faible et toujours positive correspond à une désinflation. La déflation commence avec une baisse du niveau général des prix.
+L’**inflation** est une hausse durable du niveau général des prix. Elle se mesure sur une période, à partir de l’évolution d’un indice. L’indice des prix à la consommation suit le prix d’un panier de dépenses des ménages, tandis que le déflateur du PIB se rapporte à la production finale intérieure. Une flambée du prix de l’énergie importée peut peser fortement dans le premier et avoir un effet différent sur le second. L’inflation peut aussi être anticipée lors de la signature d’un prêt ou constituer une surprise après coup. Une inflation plus faible et toujours positive correspond à une désinflation. La déflation est une baisse durable du niveau général des prix.
 
 La formulation **« face à »** invite à suivre les conditions de remboursement d’un choc de prix jusqu’à l’ajustement des revenus, des contrats et des politiques économiques. Elle amène aussi à se demander si un endettement élevé complique la réaction de la banque centrale ou de l’État. La zone euro en 2022 et 2023 offre un terrain d’analyse commun pour les dettes publiques et privées. L’après-guerre permet d’étudier un régime de taux différent. Le cas d’une dette en devises élargit la comparaison aux économies exposées au change.
 
@@ -61,7 +63,7 @@ Le plan suit le déroulement économique du choc. On part des engagements en cou
 
 #### Solution
 
-- **I.1 — La surprise inflationniste redistribue le patrimoine nominal.** Sur un versement contractuel de 100 euros, une hausse des prix de 10 % ramène le paiement à environ 91 euros au pouvoir d’achat initial. La baisse relative est d’environ 9 %. Ce calcul mesure l’effet sur une somme nominale donnée. Pour un prêt sur une période au taux nominal $i$, le rendement réel réalisé $r_t$ se calcule avec l’inflation constatée $\pi_t$.
+- **I.1 — La surprise inflationniste redistribue la richesse entre débiteurs et créanciers.** Sur un versement contractuel de 100 euros, une hausse des prix de 10 % ramène le paiement à environ 91 euros au pouvoir d’achat initial. La baisse relative est d’environ 9 %. Ce calcul mesure l’effet sur une somme nominale donnée. Pour un prêt sur une période au taux nominal $i$, le rendement réel réalisé $r_t$ se calcule avec l’inflation constatée $\pi_t$.
 
   $$
   1+r_t = \frac{1+i}{1+\pi_t}
@@ -104,7 +106,7 @@ Le plan suit le déroulement économique du choc. On part des engagements en cou
 > [!METHODE]
 > Pour une question sur la dette publique, fixez le signe du solde primaire avant de poser l’identité. Si l’excédent est positif, il se soustrait. Le taux apparent correspond au coût de l’encours hérité et le taux d’une nouvelle émission s’applique à la dette nouvellement levée.
 
-### Partie II — Les clauses, les revenus et le refinancement peuvent renchérir le service de la dette
+### Partie II — Les clauses, les revenus et le refinancement peuvent rendre le service de la dette plus difficile à assurer
 
 > [!INDICATION]
 > Comparez un titre nominal à taux fixe, un titre indexé sur les prix, un crédit à taux révisable et une dette en devise. Quel prix ou quel taux intervient à chaque échéance ?
@@ -130,7 +132,7 @@ Le plan suit le déroulement économique du choc. On part des engagements en cou
 
   Pour l’État, la TVA peut profiter de la hausse de la valeur de certaines dépenses, selon l’évolution des volumes. Les impôts sur les revenus et les bénéfices dépendent aussi des revalorisations de barèmes et de l’évolution des marges. Du côté des dépenses, les achats publics, les prestations revalorisées et les mesures énergétiques peuvent augmenter. Le bouclier tarifaire français, en 2022 et 2023, a limité la hausse immédiate de la facture des ménages en reportant une partie de la charge sur les finances publiques. Le choc énergétique rappelle enfin que l’IPC peut progresser sans que le déflateur du PIB fournisse au ratio public un effet de même ampleur.
 
-- **II.3 — Le resserrement monétaire révèle les risques de renouvellement et de bilan.** Si l’inflation persiste, les conditions des nouveaux prêts incorporent des anticipations révisées et peuvent inclure des primes de risque plus fortes. Pour freiner la demande et stabiliser les anticipations, la BCE a porté son taux de dépôt de −0,50 % en juin 2022 à 4,00 % en septembre 2023. Pour les débiteurs, le coût contractuel réagit d’abord sur les nouvelles émissions, les nouveaux crédits et les prêts révisables. Les crédits immobiliers à taux fixe en cours protègent les emprunteurs contre ce canal sur leurs mensualités. Les ménages qui achètent dans ce contexte peuvent emprunter moins à revenu égal. L’effet sur la charge d’intérêt de l’État se diffuse au rythme de la révision des taux et du remplacement des titres. Si le PIB nominal ralentit avec la désinflation alors que le taux apparent monte encore, la contribution de l’encours hérité à la variation du ratio public augmente.
+- **II.3 — Le resserrement monétaire révèle les risques de renouvellement et de bilan.** Si l’inflation persiste, les conditions des nouveaux prêts incorporent des anticipations révisées et peuvent inclure des primes de risque plus fortes. Pour freiner la demande et stabiliser les anticipations, la BCE a porté son taux de dépôt de −0,50 % en juin 2022 à 4,00 % en septembre 2023. Pour les débiteurs, le coût contractuel réagit d’abord sur les nouvelles émissions, les nouveaux crédits et les prêts révisables. Les crédits immobiliers à taux fixe en cours protègent les emprunteurs contre ce canal sur leurs mensualités. Les ménages qui achètent dans ce contexte peuvent emprunter moins à revenu égal. L’effet sur la charge d’intérêt de l’État se diffuse au rythme de la révision des taux et du remplacement des titres. Si le PIB nominal ralentit avec la désinflation alors que le taux apparent monte encore, la contribution de l’encours hérité à la variation du ratio public augmente à ratio initial donné.
 
   Un rappel sur les obligations complète le raisonnement. À flux futurs fixes, une hausse du taux d’actualisation réduit leur prix de marché. Les pertes de valeur peuvent fragiliser une banque qui doit vendre rapidement des actifs longs pour faire face à des retraits. Aux États-Unis, la faillite de Silicon Valley Bank en mars 2023 illustre l’interaction entre pertes sur titres, concentration des dépôts et retraits rapides. Les bilans des créanciers peuvent ainsi amplifier un choc en réduisant leur offre de crédit. Lorsque les problèmes de paiement provoquent des ventes forcées, une contraction du crédit et une baisse générale des prix, la dette-déflation décrite par Fisher en 1933 rend les montants nominaux dus plus lourds en termes réels.
 
@@ -162,7 +164,7 @@ Le plan suit le déroulement économique du choc. On part des engagements en cou
 
   Une entreprise peut rapprocher les monnaies de ses recettes et de ses engagements, conserver des réserves de liquidité et couvrir son exposition aux taux ou au change. Pour le crédit immobilier, la décision du Haut Conseil de stabilité financière, contraignante en France à partir de janvier 2022, encadre le taux d’effort et la durée des nouveaux prêts avec des dérogations limitées. Un test de résistance complète cette logique en faisant varier à la fois les recettes, les dépenses contraintes et les échéances des emprunteurs. À l’échelle des banques, il faut aussi examiner les échéances des dépôts et des titres. Des difficultés privées peuvent peser sur les finances publiques lorsqu’elles appellent des garanties ou des recapitalisations.
 
-  Enfin, un débiteur solvable peut manquer momentanément de liquidités à l’échéance. Un financement temporaire ou un étalement du service peut résoudre ce décalage. Si les revenus futurs rendent la dette insoutenable, baisser les intérêts, allonger les échéances ou réduire le principal dans une restructuration permet de ramener le service à une trajectoire réalisable. La restructuration fait porter une partie de la perte aux créanciers et doit tenir compte de leurs propres fragilités.
+  Enfin, un débiteur solvable peut manquer momentanément de liquidités à l’échéance. Un financement temporaire ou un étalement du service peut résoudre ce décalage. Si les revenus futurs sont insuffisants, la restructuration doit réduire la valeur actualisée des paiements à un niveau compatible avec ces revenus, par exemple en diminuant les intérêts ou le principal. Un allongement des échéances n’y contribue que si les intérêts supplémentaires ne compensent pas entièrement le report. La restructuration fait porter une partie de la perte aux créanciers et doit tenir compte de leurs propres fragilités.
 
 ## Références et exemples
 
@@ -193,7 +195,7 @@ Le plan suit le déroulement économique du choc. On part des engagements en cou
 
 En octobre 2022, les prix à la consommation augmentent de 10,6 % sur un an dans la zone euro selon l’indice harmonisé d’Eurostat. Un ménage français qui a déjà souscrit un prêt immobilier à taux fixe paie alors la mensualité prévue avant la hausse des prix. Dans le même temps, le resserrement monétaire engagé depuis l’été renchérit les nouveaux emprunts. Les effets du même épisode inflationniste diffèrent donc selon que l’on rembourse une dette ancienne ou que l’on doit emprunter aux conditions du moment.
 
-L’inflation est la hausse du niveau général des prix. Une dette financière oblige un agent à rembourser un principal et à payer les intérêts prévus au contrat selon un échéancier. Le pluriel invite à considérer les administrations publiques, les ménages et les entreprises, ainsi que les créanciers qui portent les risques de leurs engagements. Le poids de la dette s’apprécie à la fois par la valeur réelle du capital dû, par le rapport entre la dette et le revenu de l’emprunteur et par les sommes à verser à chaque échéance. Ces trois mesures peuvent évoluer en sens différents. Dans quelles conditions un allégement de l’encours en termes réels améliore-t-il la capacité de remboursement ? L’étude des engagements hérités, à partir de l’expérience de la France et de la zone euro en 2022 et 2023, éclairée par l’histoire et par les dettes en devises, permet d’abord de dégager ces conditions. On analysera ensuite les mécanismes qui renchérissent le service ou le renouvellement de la dette, puis les moyens de préserver sa soutenabilité.
+L’inflation est une hausse durable du niveau général des prix. Une dette financière oblige un agent à rembourser un principal et à payer les intérêts prévus au contrat selon un échéancier. Le pluriel invite à considérer les administrations publiques, les ménages et les entreprises, ainsi que les créanciers qui portent les risques de leurs engagements. Le poids de la dette s’apprécie à la fois par la valeur réelle du capital dû, par le rapport entre la dette et le revenu de l’emprunteur et par les sommes à verser à chaque échéance. Ces trois mesures peuvent évoluer en sens différents. Dans quelles conditions un allégement de l’encours en termes réels améliore-t-il la capacité de remboursement ? L’étude des engagements hérités, à partir de l’expérience de la France et de la zone euro en 2022 et 2023, éclairée par l’histoire et par les dettes en devises, permet d’abord de dégager ces conditions. On analysera ensuite les mécanismes qui renchérissent le service ou le renouvellement de la dette, puis les moyens de préserver sa soutenabilité.
 
 **Conclusion**
 
@@ -205,7 +207,7 @@ Une surprise inflationniste réduit davantage que prévu la valeur réelle des p
 > Un plan consacré exclusivement aux États laisse de côté les revenus, les échéances et les garanties des emprunteurs privés. Faites intervenir dès le début un prêt de ménage ou d’entreprise et le bilan de son créancier.
 
 > [!PIEGE]
-> Une hausse de l’IPC de 10 % réduit le pouvoir d’achat d’un versement nominal donné d’environ 9 %. Pour le ratio de dette publique, utilisez la croissance du PIB nominal. Ce calcul exige le déflateur du PIB, la croissance en volume et les conditions de financement.
+> Une hausse de l’IPC de 10 % réduit le pouvoir d’achat d’un versement nominal donné d’environ 9 %. Pour calculer le ratio de dette publique, divisez l’encours par le PIB nominal. Pour expliquer son évolution, distinguez la croissance en volume de la hausse du déflateur du PIB et tenez compte du taux apparent et du solde primaire.
 
 > [!PIEGE]
 > Une dette de long terme à taux fixe incorpore les conditions de sa date d’émission. Pour commenter une hausse des taux directeurs, identifiez les contrats révisables, les échéances à renouveler et le délai de transmission au taux apparent.
