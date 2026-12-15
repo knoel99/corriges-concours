@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’oral de chinois du tronc commun B/L est un **compte rendu de documents**. En 2024, l’unique candidat a reçu un article publié le **7 juin 2024** sur **le tourisme en Chine**. La notice disponible s’arrête à ces indications. Elle ne livre ni le titre ni le nom de l’auteur ni le texte. On peut donc formuler l’ouverture du compte rendu, mais la suite exigerait de lire l’article.
+L’oral de chinois du tronc commun B/L consiste en un **compte rendu de documents** suivi d’un entretien. En 2024, l’unique candidat a tiré au sort, parmi deux textes, un article de presse socio-économique publié le **7 juin 2024** sur 观察者网. Il portait sur **le développement du tourisme en Chine**. Le jury indique que le candidat a dégagé la problématique de l’article et présenté les grandes lignes d’une nouvelle politique touristique locale. Faute de titre et de texte du tirage, Q1 se limite à l’ouverture du compte rendu. [Rapport du jury](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_chinois_epreuve_commune.pdf#page=1)
 
 Les six repères sont ceux de l’entraînement. En Q1, on apprend à rendre compte d’un texte en distinguant les voix. En Q2, on défend un point de vue personnel en chinois à l’aide de trois récits de presse extérieurs au sujet. Les questions de Q3 à Q6 permettent de s’exercer à l’échange. Aucune question du jury n’est reproduite dans la notice.
 
-**Gestion du temps.** L’épreuve prévoit 1 h 30 de préparation, puis 30 minutes de passage, dont 20 minutes d’exposé. Avec le texte en main, on peut réserver 15 minutes à une première lecture, 25 au relevé des idées et des exemples, 20 au commentaire, 20 à un essai à voix haute et 10 aux reprises. Lors de l’essai, chronométrer séparément le compte rendu et le commentaire. Ici, seul le second peut être prononcé en entier.
+**Gestion du temps.** L’épreuve prévoit 1 h 30 de préparation, puis 20 minutes d’exposé et 10 minutes d’entretien. Avec le texte en main, on peut réserver 15 minutes à une première lecture, 25 au relevé des idées et des exemples, 20 au commentaire, 20 à un essai à voix haute et 10 aux reprises. Lors de l’essai, chronométrer séparément le compte rendu et le commentaire. Ici, seul le second peut être prononcé en entier.
 
 ## Compte rendu du document — ouverture
 
@@ -20,19 +22,19 @@ Les six repères sont ceux de l’entraînement. En Q1, on apprend à rendre com
 > Isoler les mots qui permettent de présenter l’article sans présumer de l’angle choisi par son auteur. À quel événement se rapporte la date ?
 
 > [!INDICATION]
-> Pour traduire « en Chine », se demander ce que l’on sait du lieu du voyage et ce que l’on sait de la personne qui voyage.
+> Repérer le nom du site de presse et le distinguer du thème de l’article.
 
 #### Solution
 
-今天我要介绍的这篇文章发表于二〇二四年六月七日，谈的是在中国旅游这一话题。
+今天我要介绍的这篇文章来自观察者网，发表于二〇二四年六月七日，谈的是中国旅游业发展这一话题。
 
-« L’article que je vais présenter a été publié le 7 juin 2024. Il traite du tourisme en Chine. »
+« L’article que je vais présenter aujourd’hui est paru le 7 juin 2024 sur le site 观察者网. Il traite du développement du tourisme en Chine. »
 
 **Rappel de cours — donner une date à l’oral.** Dans 这篇文章, 篇 (*piān*) est le classificateur du texte. Le groupe 发表于 (*fābiǎo yú*) introduit ici la date de publication. L’année se lit chiffre par chiffre, puis viennent le mois et le jour. À la lecture, marquer la pause indiquée par la barre oblique.
 
-今天我要介绍的这篇文章发表于二〇二四年六月七日 / 谈的是在中国旅游这一话题。
+今天我要介绍的这篇文章来自观察者网，发表于二〇二四年六月七日 / 谈的是中国旅游业发展这一话题。
 
-*Jīntiān wǒ yào jièshào de zhè piān wénzhāng fābiǎo yú èr líng èr sì nián liù yuè qī rì / tán de shì zài Zhōngguó lǚyóu zhè yí huàtí.*
+*Jīntiān wǒ yào jièshào de zhè piān wénzhāng láizì Guāncházhě Wǎng, fābiǎo yú èr líng èr sì nián liù yuè qī rì / tán de shì Zhōngguó lǚyóuyè fāzhǎn zhè yí huàtí.*
 
 Dans 这一话题, 一 se prononce ici *yí* devant le quatrième ton de 话.
 
@@ -47,7 +49,7 @@ Dans 这一话题, 一 se prononce ici *yí* devant le quatrième ton de 话.
 
 **Exercice sur un autre article.** Pour voir la différence entre raconter et commenter, prenons le récit de Li Xueqing paru le 29 mai 2018 sur 中国日报中文网, dans sa version adaptée. Voici un court compte rendu de ce texte distinct de celui du concours.
 
-李雪晴的文章介绍了一位美国游客写的游记。说起从北京到西安的行程，这位游客比较了几种交通方式所需的时间，又回忆了自己在北京西站取票、上车的经过。他觉得高铁的座位很舒服，下了火车以后换乘地铁也很方便。文章最后写到，这位游客原来在中国各地旅行都坐飞机，这次往返之后就改坐火车了。
+李雪晴的文章介绍了一位美国游客写的游记。说起从北京到西安的行程，这位游客比较了几种交通方式所需的时间，又回忆了自己在北京西站取票、上车的经过。他觉得高铁的座位很舒服，下了火车以后换乘地铁也很方便。文章最后写到，这位游客刚到中国时，旅行都坐飞机，这次往返之后就改坐火车了。
 
 > [!METHODE]
 > Dans 文章最后写到, on repère la place d’une information dans le récit. Dans 他觉得, on attribue l’appréciation au voyageur. Pour passer à sa propre interprétation, reprendre le détail du guichet où l’on parle anglais et commencer par 我觉得. Ce changement de sujet grammatical rend audible le changement de voix.
@@ -71,13 +73,13 @@ Dans 这一话题, 一 se prononce ici *yí* devant le quatrième ton de 话.
 
 **Un plan possible.** Les trois questions 怎么去, 待多久 et 谁来决定去哪儿 portent respectivement sur le trajet, le temps disponible et la décision. Pour chaque récit, un détail sert de point de départ à l’argument. Les trois exemples viennent de publications antérieures au 7 juin 2024.
 
-从北京到西安要多长时间？查一查时刻表，心里就大概有数了。可是，到了西安，我要是特别喜欢这座城市，想再住一晚，能不能留下来呢？这个问题，光查时刻表可回答不了。
+谈到地方旅游的发展，我想先从游客的角度看一个问题。从北京到西安要多长时间？查一查时刻表，心里就大概有数了。可是，到了西安，我要是特别喜欢这座城市，想再住一晚，能不能留下来呢？这个问题，光查时刻表可回答不了。
 
 由此我想问，在中国，出行方便了，游客就一定能按自己的意愿安排行程吗？下面我想结合另外三篇报道，谈谈三个具体的问题。怎么去？待多久？谁来决定去哪儿？
 
 先说怎么去。二〇一八年五月，中国日报中文网介绍了一位美国游客第一次在中国坐高铁的经历。按他当时列出的时间，从北京到西安，坐飞机要两个半小时，坐高铁要四个半小时。光看这两个数字，当然是飞机快。可是，坐高铁往返了一次以后，他在中国旅行就改坐火车了。这是为什么呢？
 
-他把在机场办手续、等着登机的时间也算了进去。这样一来，他觉得两种走法花的时间就差不了多少了。他还提到，下了火车，换乘地铁很方便。可见，他在意的是整个行程要花多少时间，换车方不方便。
+他把在机场过安检、登机的时间也算了进去。这样一来，他觉得两种走法花的时间就差不了多少了。他还提到，下了火车，换乘地铁很方便。可见，他在意的是整个行程要花多少时间，换车方不方便。
 
 还有个细节让我印象很深。他在网上订了票，到了北京西站，在一个能提供英语服务的窗口取了票。试想，一位不懂中文的游客头一回在中国坐火车，要是事先知道有这样一个窗口，也许就敢自己买票、自己坐车了。这样看来，一项看似很小的服务，也能让游客多一种选择。
 
@@ -102,7 +104,7 @@ Dans 这一话题, 一 se prononce ici *yí* devant le quatrième ton de 话.
 | Détail du commentaire | Interprétation et limite |
 |---|---|
 | Le voyageur compare deux heures et demie en avion à quatre heures et demie en train. | Il ajoute les formalités à sa comparaison et tient compte des correspondances. Les durées sont celles qu’il avance en 2018. |
-| Mme Zhang consacre neuf mois à son voyage en 2022. | À véhicule identique, l’obligation de rentrer le dimanche réduirait la liberté de s’arrêter. La comparaison des deux conducteurs est une hypothèse introduite par 假设. |
+| Mme Zhang consacre neuf mois à son voyage en 2022. | À véhicule identique, la reprise du travail le lundi matin peut réduire la liberté de s’arrêter. La comparaison des deux conducteurs est une hypothèse introduite par 假设. |
 | Au Yunnan, un fils aide sa mère à marcher. Lors d’un autre voyage, elle a voulu retourner au Henan. | L’aide fournie par les proches peut rendre un choix possible. Le refus de la famille de la laisser gravir une montagne montre que son choix a des limites. |
 
 **Rappel de cours — exprimer la possibilité.** Dans 待多久, 待 se lit *dāi*, « rester ». Dans 还得有时间, 得 se lit *děi*, « il faut ». Dans 走得动, la syllabe légère *de* relie le verbe au complément et indique que l’action est possible. La forme négative est 走不动, « ne pas avoir la force de marcher ». Pour parler de la possibilité d’un départ, employer 去得了 (*qù de liǎo*) ou 去不了 (*qù bu liǎo*).
@@ -169,7 +171,7 @@ Pour chaque relance, répondre d’abord en une phrase en chinois, puis justifie
 
 ## Bilan
 
-**Pour le compte rendu**, vérifier à chaque phrase qui parle et sur quel passage on s’appuie. La notice établit la date et le thème de l’article. Sa thèse et ses exemples ne peuvent se déduire de ces deux éléments.
+**Pour le compte rendu**, vérifier à chaque phrase qui parle et sur quel passage on s’appuie. Le rapport situe l’article et donne l’angle du développement touristique local. Pour restituer la thèse et les exemples, il faut disposer du texte du tirage.
 
 **Pour le commentaire**, repartir des trois décisions du voyageur. Savoir expliquer en chinois comment un guichet, du temps libre ou l’aide d’un proche peuvent modifier ses choix.
 
