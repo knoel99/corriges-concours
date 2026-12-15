@@ -4,28 +4,30 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-**Problématique** : Comment l’homme, réduit à ses comportements, en vient-il à espérer que du désordre surgisse ce qui le remplacera ?
+**Révision** · GPT-6.2 Sol Ultra standard
 
-Avant de se demander si les machines pensent, encore faudrait-il savoir si l’homme pense. Pour Skinner, seuls les comportements sont observables. Chez l’homme comme chez l’animal ou le robot, ils suivent des règles ou subissent l’influence du milieu. La machine aiderait donc à comprendre son constructeur. // (50) Les cognitivistes soupçonnent jusque dans l’intuition un calcul inconscient. Conscience et sensibilité, si mal définies, singularisent-elles l’homme ? Déterminé par son espèce et son histoire, l’homme ne serait ni plus libre ni plus responsable que ses machines.
+**Problématique** : Comment la dévalorisation de l’humain nourrit-elle les utopies posthumaines et leur confiance dans l’émergence de l’inédit ?
 
-Comment alors s’estimer ? Pourtant, qui déduirait Mozart de ses neurones ? // (100) Scientifiquement indémontrable, l’esprit se manifeste dans les œuvres et les décisions imprévisibles par lesquelles l’homme transforme le monde au nom de ses valeurs.
+Avant de se demander si les machines pensent, il faudrait savoir si l’homme pense. Pour Skinner, seuls les comportements sont observables. Chez l’homme comme chez l’animal ou le robot, ils suivent des règles ou subissent l’influence du milieu. Les automates imitent l’homme. Leur fonctionnement connu // (50) éclairerait donc le sien. Les cognitivistes soupçonnent jusque dans l’intuition un calcul inconscient. Conscience et sensibilité, mal définies, distinguent difficilement l’homme. Déterminé par son espèce et son histoire, l’homme ne serait ni plus libre ni plus responsable que ses machines.
 
-Encore faut-il le vouloir. Docile, l’homme laisse ses machines perpétuer le passé. Au téléphone, il se fait entendre de l’automate en l’imitant. // (150) Jusque dans l’amour, disposer du corps dispense d’exprimer son désir. L’intimité s’exhibe à mesure qu’elle se vide. Régression ou mutation ?
+Cette réduction nourrit la mésestime de soi. // (100) Pourtant, qui déduirait Mozart de ses neurones ? Scientifiquement indémontrable, l’esprit se manifeste dans des œuvres ou des décisions imprévisibles qui incarnent des valeurs capables de changer le monde.
 
-* * *
-
-Avant la subjectivité grecque et l’intériorité chrétienne, les hommes étaient-ils des automates ? Si seule leur complexité les distingue désormais, pourquoi prétendraient-ils dépasser leur nature ? // (200)
-
-Dissiper les illusions de l’homme sur lui-même ne suffit plus. Le posthumanisme le prépare à accueillir son successeur. Ses utopies révèlent le soulagement que cette perspective peut inspirer.
-
-Mais qui disparaîtrait ? Pour les héritiers de Hegel, la démocratie libérale universelle achèverait l’histoire en comblant le désir de reconnaissance. // (250) Rendu à ses besoins animaux, chacun consommerait, quitte à s’ennuyer.
-
-Sans annoncer de relève, Kojève imagine déjà des corps sans esprit face à un esprit devenu livre. Leroi-Gourhan envisage la perte de la station debout. Ces conjectures rejoignent Kurzweil, pour qui l’identité se réduit à une forme changeante. // (300)
+Encore faut-il le vouloir. Docile, l’homme laisse ses machines perpétuer le passé. Au téléphone, il se fait entendre en // (150) imitant l’automate. La sexualité mécanisée substitue l’usage du corps à l’expression du désir. L’intimité s’exhibe à mesure qu’elle se vide. Régression ou mutation ?
 
 * * *
 
-Lasse d’elle-même, l’humanité travaillerait ainsi à sa propre disparition. Le posthumanisme conserve des valeurs pour guider l’action tout en sacrifiant celui qui agit. La foi dans l’émergence transforme l’incertitude en espérance, que l’humanité s’élargisse au non-humain ou cède la place aux machines intelligentes. // (350)
+Avant la subjectivité grecque et l’intériorité chrétienne, les hommes étaient-ils des automates ? Si seule leur complexité les distingue désormais, // (200) pourquoi prétendre dépasser leur nature ?
 
-La prévisibilité du monde confortait autrefois les certitudes morales. Des effets semblent excéder leurs causes, et les utopistes espèrent du chaos un renouveau. Des scientifiques rappellent que l’émergence défie la raison sans invalider le déterminisme. Que de désillusions pour que seule la science du désordre paraisse ouvrir un avenir ! // (400)
+Dissiper les illusions humaines ne suffit plus. Le posthumanisme invite à accueillir une relève dont l’annonce peut susciter le soulagement.
 
-*(400 mots)*
+Mais qui disparaîtrait ? Pour les héritiers de Hegel, la démocratie libérale universelle achèverait l’histoire des luttes en comblant le désir de reconnaissance qui // (250) les animait. Rendu à ses besoins animaux, chacun consommerait au risque de s’ennuyer.
+
+Sans annoncer de relève, Kojève imagine des corps sans esprit face à un esprit devenu livre. Leroi-Gourhan envisage à terme la perte de la station debout. Ces conjectures rejoignent Kurzweil, pour qui l’identité se // (300) réduit à un motif évolutif.
+
+* * *
+
+Lasse d’elle-même, l’humanité travaillerait ainsi à sa propre disparition. Le posthumanisme conserve des valeurs pour l’action, dont le sujet ne survivrait pas intact. La foi dans l’émergence transforme l’incertitude en espérance, que l’humanité s’élargisse au non-humain // (350) ou cède la place aux machines intelligentes.
+
+La prévisibilité du monde confortait autrefois les certitudes morales. Des effets semblent excéder leurs causes et troublent cette confiance. Les utopistes y puisent leur espoir d’un chaos régénérateur. Des scientifiques rappellent que l’émergence défie la raison sans invalider l’idéal déterministe. // (400) Que de désillusions pour que seule la science du désordre paraisse éclairer l’avenir !
+
+*(414 mots)*
