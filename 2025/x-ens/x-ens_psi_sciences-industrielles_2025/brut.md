@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve XSR du 15 avril 2025 dure cinq heures, sans calculatrice. Ses 54 questions portent sur le système naval RAPIDFire. La première partie étudie un schéma cinématique puis les capacités du système. La deuxième aborde les modèles mécaniques. La troisième passe de la transmission à la mesure, à la commande et à la dynamique dans un repère mobile.
@@ -17,7 +19,7 @@ L’épreuve XSR du 15 avril 2025 dure cinq heures, sans calculatrice. Ses 54 qu
 ### Q1
 #### Solution
 
-Le graphe spatial de la page 3 a cinq sommets, dont un fixe. Il comporte trois pivots en $O$, $B$ et $D$, ainsi que deux rotules en $F$ et $H$. Le nombre d’inconnues statiques se déduit des cinq composantes d’action par pivot et des trois par rotule.
+Le graphe spatial de la page 3 a cinq sommets, dont un fixe. Les trois pivots sont en $O$, $B$ et $D$. Les deux rotules sont en $F$ et $H$. Le nombre d’inconnues statiques se déduit des cinq composantes d’action par pivot et des trois par rotule.
 
 $$N_s=3\times5+2\times3.$$
 
@@ -108,7 +110,7 @@ L’accélération peut présenter un saut. Ces conditions de raccordement ne co
 ### Q12
 #### Solution
 
-**Portée limitée.** Pour une équation différentielle linéaire homogène du second ordre à coefficients constants dont le polynôme caractéristique admet la racine double $-a$, avec $a>0$, poser $y(t)=e^{-at}u(t)$ ramène l’équation à $u''=0$. La solution générale est
+**Portée limitée.** On considère une équation différentielle linéaire homogène du second ordre à coefficients constants. Son polynôme caractéristique admet la racine double $-a$, avec $a>0$. Poser $y(t)=e^{-at}u(t)$ ramène l’équation à $u''=0$. La solution générale est
 
 $$\boxed{y(t)=(A+Bt)e^{-at}}.$$
 
@@ -128,7 +130,7 @@ C’est le régime critique, à la frontière entre racines réelles distinctes 
 ### Q14
 #### Solution
 
-**Portée limitée.** Pour un solide homogène de masse volumique $\rho$ et de section matérielle $S(x)$, une tranche de largeur $\mathrm dx$ a pour masse $\rho S(x)\,\mathrm dx$. On obtient
+**Portée limitée.** Soit un solide homogène de masse volumique $\rho$ et de section matérielle $S(x)$. Une tranche située en $x$ et de largeur $\mathrm dx$ a pour masse $\rho S(x)\,\mathrm dx$. On obtient
 
 $$m=\rho\int S(x)\,\mathrm dx.$$
 
@@ -150,7 +152,9 @@ Des tronçons d’égale longueur peuvent avoir des masses différentes. L’exp
 ### Q16
 #### Solution
 
-Sur la figure de la page 6, le point $A$ appartient à l’axe de révolution. La réflexion qui change $y$ en $-y$ conserve la distribution de masse et annule les intégrales des produits $xy$ et $yz$. La réflexion qui change $z$ en $-z$ annule celle de $xz$. Les trois produits d’inertie sont donc nuls.
+Sur la figure de la page 6, le point $A$ appartient à l’axe de révolution. La réflexion qui change $y$ en $-y$ conserve la distribution de masse. Elle annule les intégrales des produits $xy$ et $yz$.
+
+La réflexion qui change $z$ en $-z$ annule celle de $xz$. Les trois produits d’inertie sont donc nuls.
 
 Un quart de tour autour de $\vec X_3$ échange les deux directions transversales au signe près. Les moments quadratiques correspondants sont égaux, soit $B=C$. On obtient
 
@@ -207,7 +211,7 @@ L’intégrande est majoré par $E_\infty^2$, donc **$E_2\le E_\infty$**. Un fai
 
 $$B_A=B_G+ma^2.$$
 
-Le moment $B_G$ est positif ou nul. La direction de l’axe est orthogonale à $\overrightarrow{AG}$. Les données des pages 6 et 7 conduisent à un terme $ma^2$ d’environ $340\,\mathrm{kg\,m^2}$, alors que le moment annoncé en $A$ vaut $40\,\mathrm{kg\,m^2}$. **Ces données ne peuvent pas décrire simultanément le même solide** avec l’axe indiqué.
+Le moment $B_G$ est positif ou nul. La direction de l’axe est orthogonale à $\overrightarrow{AG}$. Les données des pages 6 et 7 conduisent à un terme $ma^2$ d’environ $340\,\mathrm{kg\,m^2}$. Le moment annoncé en $A$ vaut $40\,\mathrm{kg\,m^2}$. **Ces données ne peuvent pas décrire simultanément le même solide** avec l’axe indiqué.
 
 De plus, les expressions « en moins de » et « inférieurs à » définissent des contraintes strictes. Une valeur calculée sur la frontière n’est pas nécessairement admissible. Le profil de mouvement et le dimensionnement de la motorisation ne sont pas fournis.
 
@@ -238,7 +242,7 @@ Deux dentures conjuguées doivent avoir le même pas, donc le même module, à p
 ### Q24
 #### Solution
 
-Pour un système à une mobilité, on choisit la vitesse de référence $\dot q$. On exprime dans un même référentiel la vitesse du centre d’inertie de chaque solide et sa vitesse angulaire. Avec $I_{G_i}$ exprimé dans la même base que $\vec\Omega_i$, le théorème de König donne
+Pour un système à une mobilité, on choisit la position angulaire $q$ associée à la rotation de référence. On exprime dans un même référentiel la vitesse du centre d’inertie de chaque solide et sa vitesse angulaire. Avec $I_{G_i}$ exprimé dans la même base que $\vec\Omega_i$, le théorème de König donne
 
 $$2E_c=\sum_i\left(m_i\lVert\vec V_{G_i}\rVert^2+\vec\Omega_i^{\,\mathsf T}I_{G_i}\vec\Omega_i\right).$$
 
@@ -312,7 +316,7 @@ Cette borne ne couvre ni un biais d’étalonnage ni les autres erreurs de mesur
 ### Q32
 #### Solution
 
-Les enroulements ont une capacité thermique $C_{\mathrm{th}}$. Sur une durée $\tau$ courte devant leur constante de temps thermique, les échanges de chaleur avec l’extérieur sont négligeables au premier ordre. Si la résistance reste sensiblement constante, le bilan d’énergie donne
+Dans un modèle à température uniforme, les enroulements ont une capacité thermique $C_{\mathrm{th}}$. On suppose qu’ils sont initialement à la température ambiante et que la durée $\tau$ est courte devant leur constante de temps thermique. Les pertes de chaleur vers l’extérieur sont alors négligeables au premier ordre. Si la résistance reste sensiblement constante, le bilan d’énergie donne
 
 $$\boxed{C_{\mathrm{th}}\Delta T\simeq\int_0^\tau R\,i^2(t)\,\mathrm dt}.$$
 
@@ -369,7 +373,7 @@ $$Y(p)=H_U(p)U(p)+H_D(p)D(p).$$
 
 Pour définir $H_U$, on annule $D$. Pour définir $H_D$, on annule $U$. Le quotient $Y/U$ ne constitue donc pas une fonction de transfert unique si $D$ reste arbitraire.
 
-La page 11 présente en outre une incohérence numérique. Avec le moment imprimé pour un moteur, exprimé dans l’unité d’inertie correcte, $J_m=0{,}088\,\mathrm{kg\,m^2}$, et une inertie équivalente non négative, on doit avoir
+La page 11 donne au moment d’inertie d’un moteur une unité de dimension incorrecte. Si l’on corrige cette unité en conservant le nombre imprimé, on obtient $J_m=0{,}088\,\mathrm{kg\,m^2}$. L’inertie équivalente étant positive ou nulle, on doit avoir
 
 $$2J_m+J_{\mathrm{eq}}\ge 0{,}176\,\mathrm{kg\,m^2}.$$
 
@@ -380,7 +384,9 @@ $$2J_m+J_{\mathrm{eq}}\ge 0{,}176\,\mathrm{kg\,m^2}.$$
 ### Q36
 #### Solution
 
-**Portée limitée.** Deux modèles peuvent avoir une même fonction de transfert entre une entrée et une sortie et différer par leurs variables internes. Considérons deux systèmes mathématiques de même entrée $u$ et de même sortie $y$, vérifiant tous deux $y'+y=u$. Si l’un possède en plus une variable $z$ qui vérifie $z'+2z=u$ sans intervenir dans l’équation de $y$, l’observation de $y$ ne permet pas de déceler cette variable. **L’égalité des transferts observés ne prouve donc pas l’identité des dynamiques internes.** Le calcul et la comparaison des modes de commande de la tourelle sont exclus.
+**Portée limitée.** Deux modèles peuvent avoir une même fonction de transfert entre une entrée et une sortie et différer par leurs variables internes. Considérons deux systèmes mathématiques de même entrée $u$ et de même sortie $y$, vérifiant tous deux $y'+y=u$.
+
+On ajoute à l’un des systèmes une variable $z$ vérifiant $z'+2z=u$. Cette variable n’intervient pas dans l’équation de $y$. L’observation de $y$ ne permet pas de la déceler. **L’égalité des transferts observés ne prouve donc pas l’identité des dynamiques internes.** Le calcul et la comparaison des modes de commande de la tourelle sont exclus.
 
 ### Q37
 #### Solution
@@ -431,15 +437,15 @@ Ainsi $T_{r5\%}\simeq3\tau$. Une réduction à un premier ordre suppose qu’au 
 ### Q41
 #### Solution
 
-**Portée limitée.** Pour un transfert en boucle ouverte $\mathcal L$, le diagramme réel représente le gain en décibels et la phase déroulée en fonction du logarithme de la pulsation.
+**Portée limitée.** Pour un transfert en boucle ouverte $\mathcal L$, le diagramme réel représente le gain en décibels et la phase déroulée $\varphi$ en degrés en fonction du logarithme de la pulsation.
 
 $$G_{\mathrm{dB}}(\omega)=20\log_{10}\lvert\mathcal L(j\omega)\rvert.$$
 
 À une pulsation $\omega_c$ où le gain est nul en décibels, la marge de phase en degrés vaut
 
-$$\boxed{M_\varphi=180^\circ+\arg\mathcal L(j\omega_c)}.$$
+$$\boxed{M_\varphi=180^\circ+\varphi(\omega_c)}.$$
 
-À une pulsation $\omega_\pi$ où la phase atteint $-180^\circ$, la marge de gain en décibels vaut
+À une pulsation $\omega_\pi$ où $\varphi(\omega_\pi)=-180^\circ$, la marge de gain en décibels vaut
 
 $$\boxed{M_G=-G_{\mathrm{dB}}(\omega_\pi)}.$$
 
@@ -539,7 +545,7 @@ $$\sum\vec F_{\mathrm{ext}}=m\vec a(G/\mathcal R).$$
 
 $$\sum\vec M_{G,\mathrm{ext}}=\left(\frac{\mathrm d\vec\sigma_G}{\mathrm dt}\right)_{\mathcal R}.$$
 
-Dans la base propre $\mathcal B$ du solide, la matrice d’inertie en $G$ est constante. On y forme le moment cinétique $\vec\sigma_G=I_G\vec\Omega$, puis on utilise la dérivation composée.
+Dans la base propre $\mathcal B$ du solide, la matrice d’inertie en $G$ est constante. On note $\vec\Omega$ la vitesse angulaire du solide par rapport à $\mathcal R$. Dans cette base, on forme le moment cinétique $\vec\sigma_G=I_G\vec\Omega$, puis on utilise la dérivation composée.
 
 $$\left(\frac{\mathrm d\vec\sigma_G}{\mathrm dt}\right)_{\mathcal R}=\left(\frac{\mathrm d\vec\sigma_G}{\mathrm dt}\right)_{\mathcal B}+\vec\Omega\wedge\vec\sigma_G.$$
 
@@ -548,7 +554,11 @@ Pour un ensemble de solides, on précise chaque isolement, on écrit les relatio
 ### Q54
 #### Solution
 
-**Portée limitée.** Soit un repère mobile $\mathcal R'$ d’origine $O'$ et de vitesse angulaire $\vec\Omega$ par rapport à un référentiel galiléen. Pour un point matériel $P$, on note $\vec r=\overrightarrow{O'P}$ et $\vec v_{\mathrm{rel}}$ sa vitesse relative. La formule de dérivation composée appliquée deux fois donne
+**Portée limitée.** Soit un repère mobile $\mathcal R'$ d’origine $O'$ et de vitesse angulaire $\vec\Omega$ par rapport à un référentiel galiléen. Pour un point matériel $P$, on note $\vec r=\overrightarrow{O'P}$ et $\vec v_{\mathrm{rel}}$ sa vitesse relative. La dérivation composée de la position donne
+
+$$\vec v_{\mathrm{abs}}(P)=\vec v_{\mathrm{abs}}(O')+\vec v_{\mathrm{rel}}+\vec\Omega\wedge\vec r.$$
+
+En dérivant cette vitesse dans le référentiel galiléen, un terme $\vec\Omega\wedge\vec v_{\mathrm{rel}}$ provient de la dérivée de $\vec v_{\mathrm{rel}}$ et un autre de celle de $\vec\Omega\wedge\vec r$. Leur somme est l’accélération de Coriolis. On obtient
 
 $$\vec a_{\mathrm{abs}}=\vec a_{\mathrm{rel}}+\vec a_{\mathrm{ent}}+\vec a_{\mathrm{Cor}}.$$
 

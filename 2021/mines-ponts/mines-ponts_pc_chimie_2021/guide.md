@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Deux problèmes indépendants occupent les quatre heures de l'épreuve. Dans le premier (Q1–Q31), on doit reconnaître le même squelette carboné au fil de deux synthèses : suivre **l'origine de l'oxygène du cycle** aide davantage que redessiner la molécule entière à chaque étape. Le second (Q32–Q65) change plusieurs fois d'échelle : espèce dissoute, film sur une électrode, maille cristalline, jonction entre matériaux. Un bilan en moles de zinc reste utile à chacune de ces échelles.
 
 Une répartition possible est de consacrer environ 1 h 45 à la chimie organique, 2 h à la chimie du zinc et le reste aux vérifications. Les questions de protection (Q9, Q23), de comptage électronique (Q25, Q50–Q51) et les bilans Q45 et Q58 sont abordables indépendamment d'un mécanisme antérieur manqué. Sans calculatrice, garder les puissances de dix jusqu'au bout évite de compliquer les Q36–Q39.
 
-**Mode de lecture.** Chercher d'abord avec l'indication, puis comparer la solution. Les figures absentes de l'extrait ne sont pas remplacées par des lectures fictives : ainsi les constantes permettent de retrouver les frontières de la figure 3, mais pas la position du point A1 de la figure 9.
+**Mode de lecture.** Chercher d'abord avec l'indication, puis comparer la solution.
 
 ## Le zoapatanol — Questions préliminaires
 
@@ -25,17 +27,15 @@ Il faut distinguer trois informations indépendantes : la connectivité, la pers
 
 #### Solution
 
-En C2′, O1′ l'emporte d'emblée. Pour les trois carbones directement liés, la comparaison est :
+En C2′, O1′ l'emporte d'emblée. Pour les trois carbones directement liés, on compare les atomes rencontrés au rang suivant.
 
-| Voie | Atomes rencontrés au rang suivant |
-|---|---|
-| Via C3′ | O, C, H |
-| Via le méthylène de la chaîne latérale | C, H, H |
-| Via le méthyle | H, H, H |
+- Via C3′, on rencontre O, C et H.
+- Via le méthylène de la chaîne latérale, on rencontre C, H et H.
+- Via le méthyle, on rencontre H, H et H.
 
 L'ordre est donc **O1′ > C3′ > chaîne latérale > Me**. En C3′, OH est premier, H dernier. Le carbone C2′ est lié à O et à deux C, tandis que C4′ est un méthylène : **OH > C2′ > C4′ > H**.
 
-Il reste à orienter Me vers l'arrière pour C2′, H pour C3′. Dans chaque cas $1\to2\to3$ horaire se lit $R$ et antihoraire $S$ ; si le groupe 4 pointe vers soi, on inverse la lecture. **Les coins pleins ou hachurés sont perdus dans la source textuelle.** L'image miroir conserverait toutes les priorités ci-dessus en inversant les deux descripteurs.
+En C2′, le méthyle de rang 4 est représenté en arrière du plan. Le parcours d'O1′ à C3′ puis à la chaîne latérale est antihoraire. **C2′ est $S$.** En C3′, la liaison hachurée place OH derrière le plan, donc H pointe vers nous. Le parcours de OH à C2′ puis à C4′ est antihoraire sur le dessin. Comme le groupe de rang 4 pointe vers nous, on inverse la lecture. **C3′ est $R$.**
 
 > [!PIEGE]
 > « Dextrogyre » décrit le résultat d'une mesure optique sur la molécule entière. Ce n'est pas une règle de nomenclature donnant $R$ à un centre particulier.
@@ -58,11 +58,11 @@ Cette synthèse assemble deux fragments par une liaison C–C, puis ferme le cyc
 
 ### Q3
 > [!INDICATION]
-> L'une des trois doubles liaisons du dérivé du myrcène est voisine de OH. Comment faire intervenir ce groupe dans la sélection du site d'époxydation ?
+> Compter les substituants carbonés sur chacune des trois doubles liaisons. Laquelle réagit le plus facilement avec un oxygène électrophile ?
 
 #### Solution
 
-Choisir une **époxydation dirigée d'alcool allylique**, par exemple par $\mathrm{tBuOOH}$ avec $\mathrm{VO(acac)_2}$ catalytique. L'alcool peut se lier au centre métallique ; le transfert d'oxygène depuis le peroxyde activé est alors favorisé sur la double liaison voisine plutôt que sur le diène éloigné. On obtient **5**, en conservant les deux liaisons $\pi$ utiles à l'étape suivante.
+On utilise **un peracide, par exemple l'acide méta-chloroperbenzoïque (m-CPBA)**. La double liaison proche de OH porte trois substituants carbonés. Les deux doubles liaisons du diène en portent respectivement deux et un. La double liaison trisubstituée est la plus riche en électrons et réagit plus rapidement avec l'oxygène électrophile du peracide. On obtient **5**, en conservant les deux liaisons $\pi$ du diène utiles à l'étape suivante.
 
 Pour le bilan électronique, comparer les deux carbones initialement vinyliques. La perte d'une composante de liaison C–C ne change pas leur nombre d'oxydation ; en revanche, dans l'époxyde, chacun partage un doublet avec un O plus électronégatif que lui. **Chacun s'oxyde d'une unité**, soit deux unités pour le squelette organique.
 
@@ -119,7 +119,9 @@ $$\mathrm{ROH+TsCl+Et_3N\longrightarrow ROTs+Et_3NH^+Cl^-}$$
 
 #### Solution
 
-Le carbonate entretient un milieu modérément basique dans l'eau et le méthanol. Dans la voie d'hydrolyse, $\mathrm{HO^-}$ attaque $\mathrm{CH_3C(O)OR}$, donnant $\mathrm{CH_3C(OH)(O^-)(OR)}$. Le retour du doublet vers C=O expulse $\mathrm{RO^-}$. L'acide éthanoïque formé cède un proton : on obtient $\mathrm{ROH}$ et $\mathrm{CH_3CO_2^-}$. Dans le méthanol, une substitution analogue par $\mathrm{MeO^-}$ peut passer par l'acétate de méthyle.
+Le carbonate entretient un milieu modérément basique dans l'eau et le méthanol. Dans la voie d'hydrolyse, $\mathrm{HO^-}$ attaque $\mathrm{CH_3C(O)OR}$, donnant $\mathrm{CH_3C(OH)(O^-)(OR)}$. Le retour du doublet vers C=O expulse $\mathrm{RO^-}$.
+
+L'acide éthanoïque formé cède un proton à l'alcoolate, ce qui donne $\mathrm{ROH}$ et $\mathrm{CH_3CO_2^-}$. Dans le méthanol, une substitution analogue par $\mathrm{MeO^-}$ peut passer par l'acétate de méthyle.
 
 Le même bilan de **déacétylation** a lieu deux fois. **1 est $E(\mathrm{OTs,OH,OH})$**. Les deux groupes alcool ainsi révélés sont ceux qu'il faudra prendre en compte dans la stœchiométrie de Q13.
 
@@ -141,7 +143,7 @@ Ce modèle explique comment la liaison au méthanal peut se faire du côté du C
 
 #### Solution
 
-Repérons dans le DHP la séquence $\mathrm{O-C_\alpha=C_\beta}$. La protonation par l'APTS sur $C_\beta$ crée le motif $\mathrm{O-C_\alpha^+}$, en résonance avec $\mathrm{O^+=C_\alpha}$. C'est un **oxocarbénium**. La protonation sur $C_\alpha$ laisserait la charge en $\beta$, sans cette stabilisation directe.
+Repérons dans le DHP la séquence $\mathrm{O-C}_\alpha\mathrm{=C}_\beta$. La protonation par l'APTS sur $C_\beta$ crée le motif $\mathrm{O-C}_\alpha^+$, en résonance avec $\mathrm{O^+=C}_\alpha$. C'est un **oxocarbénium**. La protonation sur $C_\alpha$ laisserait la charge en $\beta$, sans cette stabilisation directe.
 
 L'alcool **10** attaque $C_\alpha$ par son oxygène. L'oxonium obtenu perd un proton et redonne le catalyseur acide. Dans **11**, le carbone attaqué est lié à la fois à l'oxygène du cycle et à l'oxygène de l'alcool : le groupe protecteur est donc **un acétal THP**. Sa sensibilité ultérieure à l'eau acide est cohérente avec ce mécanisme.
 
@@ -164,7 +166,7 @@ Lors de l'addition concertée de B–H, B se lie préférentiellement au carbone
 
 #### Solution
 
-Une possibilité est **$\mathrm{CBr_4/PPh_3}$**, réaction d'Appel. L'alcool primaire est activé en dérivé oxyphosphonium et le bromure peut le substituer au carbone primaire. On obtient **$\mathrm{THPO-CH_2-CH(Me)-CH_2-CH_2Br}$**, avec notamment l'oxyde de triphénylphosphine et le bromoforme comme coproduits.
+Comme en Q6, on active le OH primaire par **TsCl en présence de $\mathrm{Et_3N}$**. On traite ensuite le tosylate par **$\mathrm{Br^-}$**, par exemple sous forme de $\mathrm{LiBr}$ dans l'acétone. Le bromure attaque le carbone primaire par substitution $\mathrm{S_N2}$ et expulse l'ion tosylate. On obtient **$\mathrm{THPO-CH_2-CH(Me)-CH_2-CH_2Br}$**.
 
 Sur le squelette organique, la perte du groupe partant accompagnée de l'arrachement d'un H sur le carbone voisin donnerait **l'alcène terminal 11**. La substitution est favorisée sur un carbone primaire. Avec un bromurant fortement acide, une autre réaction parasite à surveiller serait la **déprotection du THP** : on perdrait la différenciation des deux extrémités.
 
@@ -176,12 +178,10 @@ Sur le squelette organique, la perte du groupe partant accompagnée de l'arrache
 
 L'insertion de Mg dans C–Br de **2** donne **16, $\mathrm{THPO-CH_2-CH(Me)-CH_2-CH_2MgBr}$**. Le fragment destiné à former la liaison C–C se termine maintenant par le carbone nucléophile de l'organomagnésien.
 
-| Condition | Justification |
-|---|---|
-| Verrerie, réactifs et solvant secs | Une source de proton transforme $\mathrm{RMgBr}$ en RH. |
-| Éther diéthylique | Solvant aprotique dont les doublets coordonnent Mg. |
-| Atmosphère inerte | Ni oxydation par l'oxygène ni carboxylation par le dioxyde de carbone de l'air. |
-| Addition contrôlée du bromure au Mg | La formation du magnésien peut démarrer après un délai et dégager rapidement de la chaleur. |
+- **Verrerie, réactifs et solvant secs.** Une source de proton transforme $\mathrm{RMgBr}$ en RH.
+- **Éther diéthylique.** Ce solvant aprotique possède des doublets qui coordonnent Mg.
+- **Atmosphère inerte.** Elle évite l'oxydation par le dioxygène et la carboxylation par le dioxyde de carbone de l'air.
+- **Addition contrôlée du bromure au Mg.** La formation du magnésien peut démarrer après un délai et dégager rapidement de la chaleur.
 
 Le groupe THP a ici un rôle précis : sans lui, la fonction alcool serait incompatible avec la préparation du magnésien.
 
@@ -218,7 +218,11 @@ Les valeurs du sujet sont **$-0{,}8$ pour $\mathrm{CF_3CO_2H}$ et $4{,}8$ pour $
 
 #### Solution
 
-Dans la notation de Q5, **17** est $E(R,\mathrm{OH},\mathrm{OH})$, avec $R$ apporté par le magnésien. Pour la fermeture désirée, le trajet est O, $\mathrm{CH_2}$, C vinylique branché, $\mathrm{CH_2}$, $\mathrm{CH_2}$, $b$, $a$, puis retour à O : sept chaînons. **Si le même O attaque $b$**, le trajet s'arrête un carbone plus tôt. On forme un cycle à six, et l'oxygène de l'ancien époxyde reste cette fois en $a$.
+Dans la notation de Q5, **17** est $E(R,\mathrm{OH},\mathrm{OH})$, avec $R$ apporté par le magnésien. La fermeture désirée suit sept chaînons, dont le carbone vinylique branché, noté $\mathrm C$ ci-dessous.
+
+$$\mathrm{O-CH_2-C-(CH_2)_2}-b-a\quad\text{puis retour à O}$$
+
+**Si le même O attaque $b$**, le trajet s'arrête un carbone plus tôt. On forme un cycle à six, et l'oxygène de l'ancien époxyde reste cette fois en $a$.
 
 Après acétylation, le cycle de **19**, écrit en partant de son O et en reliant les deux bouts de la ligne, est :
 
@@ -244,7 +248,7 @@ Il faut limiter le temps d'exposition en milieu acide pour ne pas hydrolyser inu
 
 L'organolithien est à la fois base et nucléophile. Sur le $\mathrm{CO_2H}$ terminal, une première molécule de $\mathrm{R'Li}$ ne fait **que** former le carboxylate et $\mathrm{R'H}$. Une autre s'additionne au carboxylate : le carbone porte alors deux O liés au lithium et le groupe $\mathrm{R'}$. L'hydrolyse de cet intermédiaire donne la **cétone de la chaîne latérale**.
 
-Il y a en outre **deux OAc**. Chacun peut subir une substitution d'acyle par $\mathrm{R'Li}$ qui expulse l'alcoolate du squelette ; la cétone détachée $\mathrm{MeCOR'}$ peut à son tour subir une addition. Les alcoolates du squelette deviennent les deux OH du produit lors de l'hydrolyse. L'excès est donc attendu même si **un seul groupe carboné** de l'organolithien se retrouve fixé dans le zoapatanol.
+Il y a en outre **deux OAc**. Pour chacun, une substitution d'acyle par $\mathrm{R'Li}$ expulse l'alcoolate du squelette. Un second équivalent s'additionne à la cétone détachée $\mathrm{MeCOR'}$. Les alcoolates du squelette deviennent les deux OH du produit lors de l'hydrolyse. Le bilan représente **six équivalents** d'organolithien, deux pour l'acide et quatre pour les esters. Un seul groupe carboné de l'organolithien est incorporé au zoapatanol.
 
 ## Synthèse de J. Cossy (2005)
 
@@ -270,7 +274,7 @@ Notons $\mathrm{U=TBSO-(CH_2)_3}$. La moitié $\mathrm{U-CH{=}}$ du produit vien
 
 $$\mathrm{U-CHO+Ph_3P=C(I)Me\longrightarrow U-CH=C(I)Me+Ph_3P{=}O}$$
 
-L'oxygène du carbonyle est capté par le phosphore. L'iode reste **vinylique** et disponible pour la réaction catalysée par le palladium. Cette équation justifie la connectivité ; la sélection de la géométrie désirée de la double liaison est une question distincte.
+L'oxygène du carbonyle est capté par le phosphore. L'iode reste **vinylique** et disponible pour la réaction catalysée par le palladium. L'iodure **26** obtenu avec cet ylure est **$Z$**. Sur le schéma 5, les groupes prioritaires, I et $\mathrm U$, sont du même côté de la double liaison.
 
 ### Q20
 > [!INDICATION]
@@ -278,11 +282,11 @@ L'oxygène du carbonyle est capté par le phosphore. L'iode reste **vinylique** 
 
 #### Solution
 
-Avec $\mathrm{27=R^1-CH_2-CO_2H}$, la première réaction acide-base donne $\mathrm{R^1-CH_2-CO_2Li}$ et la diisopropylamine. Elle ne crée pas de liaison C–C. Le second équivalent de LDA, base forte peu nucléophile, permet la déprotonation du carbone en $\alpha$ du carboxylate. **28** est le dianion dont deux écritures limites sont :
+**27** est l'acide propanoïque, $\mathrm{CH_3-CH_2-CO_2H}$. La première réaction acide-base donne le propanoate de lithium $\mathrm{CH_3-CH_2-CO_2Li}$ et la diisopropylamine. Le second équivalent de LDA, base forte peu nucléophile, arrache un proton au carbone en $\alpha$ du carboxylate. **28** est le dianion dont deux écritures limites sont :
 
-$$\mathrm{R^1-CH^--CO_2^-\ \longleftrightarrow\ R^1-CH=C(O^-)O^-}$$
+$$\mathrm{CH_3-CH^--CO_2^-\ \longleftrightarrow\ CH_3-CH=C(O^-)O^-}$$
 
-Il faut compter **deux contre-ions $\mathrm{Li^+}$**. La première forme rend visible le site d'alkylation carbonée ; la seconde montre la stabilisation de la charge. $\mathrm{R^1}$ désigne la partie inchangée de **27**, dont le dessin topologique n'a pas été extrait.
+Il faut compter **deux contre-ions $\mathrm{Li^+}$**. La première forme rend visible le site d'alkylation carbonée. La seconde montre la délocalisation de la charge.
 
 ### Q21
 > [!INDICATION]
@@ -290,14 +294,7 @@ Il faut compter **deux contre-ions $\mathrm{Li^+}$**. La première forme rend vi
 
 #### Solution
 
-Le dianion de Q20 attaque un halogénure d'alkyle $\mathrm{R^2X}$ par son carbone $\alpha$ ; X part et l'hydrolyse restitue $\mathrm{R^1-CH(R^2)-CO_2H}$. Pour le fragment attendu, **30 est l'acide 2-méthylpent-4-énoïque**. Les deux groupes à réunir sur le carbone $\alpha$ sont donc **Me et $\mathrm{CH_2CH=CH_2}$**.
-
-| Groupe déjà dans **27** | Groupe à faire entrer | Exemple de **29** |
-|---|---|---|
-| Allyle (acide pent-4-énoïque) | Méthyle | Iodométhane $\mathrm{CH_3I}$ |
-| Méthyle (acide propanoïque) | Allyle | Bromure d'allyle $\mathrm{BrCH_2CH=CH_2}$ |
-
-Les deux lignes donnent **le même 30**, mais il ne faut pas les intervertir pour un acide **27** donné. Sans les liaisons du premier dessin du schéma 6, le critère de choix est plus précis qu'une sélection arbitraire d'une des deux lignes.
+**30 est l'acide 2-méthylpent-4-énoïque.** Le méthyle lié au carbone $\alpha$ est déjà présent dans **28**. Il reste à introduire le groupe allyle $\mathrm{-CH_2CH=CH_2}$. On choisit donc comme **29** le **bromure d'allyle $\mathrm{BrCH_2CH=CH_2}$**. Le carbone $\alpha$ de **28** attaque le carbone porteur de Br par substitution $\mathrm{S_N2}$. L'hydrolyse finale donne $\mathrm{HO_2C-CH(Me)-CH_2-CH=CH_2}$.
 
 ### Q22
 > [!INDICATION]
@@ -368,7 +365,7 @@ Il faut partir ici du produit de couplage **34**, comme l'indique la flèche du 
 
 #### Solution
 
-L'alcool de **C3′ est secondaire**, celui de C2′ est tertiaire. Les valeurs indicatives du sujet ($pK_A$ de 16,5 contre 17) vont dans le sens d'une déprotonation préférentielle du secondaire ; son oxygène est aussi moins encombré pour la réaction de benzylation. Avec NaH, la formation d'alcoolate s'accompagne d'un dégagement de $\mathrm{H_2}$. L'alcoolate substitue alors Br sur $\mathrm{PhCH_2Br}$.
+L'alcool de **C3′ est secondaire**, celui de C2′ est tertiaire. Les valeurs indicatives du sujet ($pK_A$ de 16,5 contre 17) vont dans le sens d'une déprotonation préférentielle du secondaire. L'oxygène de son alcoolate est aussi moins encombré pour la benzylation. Avec NaH, la formation de l'alcoolate s'accompagne d'un dégagement de $\mathrm{H_2}$. L'alcoolate attaque ensuite par l'arrière le carbone benzylique primaire de $\mathrm{PhCH_2Br}$ et expulse simultanément $\mathrm{Br^-}$ selon un mécanisme $\mathrm{S_N2}$.
 
 On fixe ainsi préférentiellement **Bn sur O en C3′**, laissant disponible le OH tertiaire nécessaire à la cyclisation ultérieure. L'emploi d'un équivalent limite la double protection ; il **ne suffirait pas**, à lui seul, à expliquer lequel des deux OH réagit. La petite différence de $pK_A$ n'est pas non plus une preuve de sélectivité totale.
 
@@ -384,7 +381,7 @@ En notant $\mathrm{V=TBDPSO-CH_2-CH(Me)-(CH_2)_3-}$, on obtient la forme ouverte
 
 $$\boxed{\mathrm{V-C(Me)(OH)-CH(OBn)-CH_2-CH_2-CHO}}$$
 
-Le groupe OBn de C3′ et l'éther silylé n'interviennent pas dans cet équilibre.
+Le groupe OBn de C3′ et l'éther silylé restent en place. L'ouverture rompt une liaison en C6′ et conserve la géométrie des centres C2′ et C3′.
 
 ### Q30
 > [!INDICATION]
@@ -394,10 +391,15 @@ Le groupe OBn de C3′ et l'éther silylé n'interviennent pas dans cet équilib
 
 La transformation est $\mathrm{R-CHO\to R-CH=CH_2}$ : **39 est le méthylènetriphénylphosphorane $\mathrm{Ph_3P=CH_2}$**. La consommation de la forme ouverte déplace l'équilibre du lactol vers cette forme et permet la conversion du substrat, même si l'aldéhyde est minoritaire avant réaction.
 
-Préparation en deux étapes :
+L'ylure se prépare en deux étapes.
 
-1. la triphénylphosphine attaque le bromométhane par $\mathrm{S_N2}$, donnant le **bromure de méthyltriphénylphosphonium** ;
-2. une base forte comme $\mathrm{nBuLi}$ enlève un proton du méthyle lié à P. L'ylure peut s'écrire $\mathrm{Ph_3P^+-CH_2^-}$ ou $\mathrm{Ph_3P=CH_2}$.
+1. La triphénylphosphine attaque le bromométhane par $\mathrm{S_N2}$ et donne le **bromure de méthyltriphénylphosphonium**.
+
+   $$\mathrm{PPh_3+CH_3Br\longrightarrow [Ph_3PCH_3]^+Br^-}$$
+
+2. Une base forte comme le butyllithium enlève un proton du méthyle lié à P. L'ylure peut aussi s'écrire $\mathrm{Ph_3P^+-CH_2^-}$.
+
+   $$\mathrm{[Ph_3PCH_3]^+Br^-+C_4H_9Li\longrightarrow Ph_3P{=}CH_2+C_4H_{10}+LiBr}$$
 
 Le bilan d'oléfination libère $\mathrm{Ph_3P=O}$, comme en Q19, mais l'ylure est ici non substitué.
 
@@ -437,9 +439,17 @@ Le facteur $c^0$ distingue la constante thermodynamique, sans dimension, d'un si
 
 #### Solution
 
-Les concentrations sont proportionnelles à $1,\beta_1x,\beta_2x^2,\beta_3x^3,\beta_4x^4$. Lorsque $x$ augmente, les termes de haut degré l'emportent progressivement. On identifie **(a) $\mathrm{Zn^{2+}}$** du côté acide, **(b) $\mathrm{ZnOH^+}$**, **(c) $\mathrm{Zn(OH)_2(aq)}$**, **(d) $\mathrm{Zn(OH)_3^-}$**, enfin **(e) $\mathrm{Zn(OH)_4^{2-}}$** du côté très basique.
+Les concentrations sont proportionnelles à $1,\beta_1x,\beta_2x^2,\beta_3x^3,\beta_4x^4$. Lorsque $x$ augmente, les termes de haut degré l'emportent progressivement.
 
-On peut vérifier le cas de (c) sans le tracé : $Z_2$ l'emporte sur $Z_1$ pour $h>10{,}1$, mais $Z_3$ l'emporte déjà sur $Z_2$ pour $h>9{,}8$. Il n'y a donc pas d'intervalle où $Z_2$ domine simultanément ses deux voisins. Sa fraction peut avoir un maximum sans s'approcher de un.
+- **(a)** $\mathrm{Zn^{2+}}$, du côté acide
+- **(b)** $\mathrm{ZnOH^+}$
+- **(c)** $\mathrm{Zn(OH)_2(aq)}$
+- **(d)** $\mathrm{Zn(OH)_3^-}$
+- **(e)** $\mathrm{Zn(OH)_4^{2-}}$, du côté très basique
+
+Le faible maximum de (c) s'explique par les seuils de prédominance. $Z_2$ l'emporte sur $Z_1$ pour $h>10{,}1$, mais $Z_3$ l'emporte déjà sur $Z_2$ pour $h>9{,}8$.
+
+Il n'y a donc pas d'intervalle où $Z_2$ domine simultanément ses deux voisins.
 
 > [!PIEGE]
 > $\mathrm{Zn(OH)_2(aq)}$ et $\mathrm{Zn(OH)_2(s)}$ ont la même formule brute. Seul le premier figure dans une distribution des espèces **dissoutes**.
@@ -507,9 +517,11 @@ Toutes les formes hydroxylées contiennent Zn(II), car $\mathrm{OH^-}$ est un li
 
 #### Solution
 
-Avec une concentration imposée de $10^{-2}\ \mathrm{mol\,L^{-1}}$, il faut tracer **$y=-2$** sur la courbe de Q34. Entre les deux intersections, la solution ne peut pas garder tout le zinc dissous : **B est le domaine de $\mathrm{Zn(OH)_2(s)}$**. À gauche, la phase dissoute est dominée par **$\mathrm{Zn^{2+}}$ (A)** ; à droite, par **$\mathrm{Zn(OH)_4^{2-}}$ (C)**.
+Avec une concentration imposée de $10^{-2}\ \mathrm{mol\,L^{-1}}$, on trace **$y=-2$** sur la figure 2. Les intersections donnent **$h_{AB}\simeq6{,}8$** et **$h_{BC}\simeq13{,}4$ à $13{,}5$**.
 
-À gauche, $10^{-2}\simeq10^{-16{,}5}/x^2$, donc $\log_{10}x\simeq-7{,}25$ et **$h_{AB}\simeq6{,}75$**. À droite, $K_s\beta_4=10^{-1}$, d'où $10^{-2}\simeq10^{-1}x^2$ et **$h_{BC}\simeq13{,}5$**. Avec les complexes minoritaires, on obtiendrait environ 6,77 et 13,46 : retenir **6,8 et 13,5** à la précision d'un graphique.
+Entre les deux, la solubilité est inférieure à la concentration imposée, donc **B est le domaine de $\mathrm{Zn(OH)_2(s)}$**. À la première intersection, la figure 1 indique que **$\mathrm{Zn^{2+}}$** domine. À la seconde, c'est **$\mathrm{Zn(OH)_4^{2-}}$**. Ces espèces prédominent donc dans les domaines dissous A et C, respectivement.
+
+On peut contrôler la lecture avec Q34. À gauche, $10^{-2}\simeq10^{-16{,}5}/x^2$ donne $h_{AB}\simeq6{,}75$. À droite, $K_s\beta_4=10^{-1}$ et $10^{-2}\simeq10^{-1}x^2$ donnent $h_{BC}\simeq13{,}5$. La somme complète des formes dissoutes mène à environ 6,77 et 13,46.
 
 ### Q39
 > [!INDICATION]
@@ -519,7 +531,7 @@ Avec une concentration imposée de $10^{-2}\ \mathrm{mol\,L^{-1}}$, il faut trac
 
 La demi-équation $\mathrm{Zn^{2+}+2e^-\rightleftharpoons Zn}$ donne à $25\,^\circ\mathrm C$ :
 
-$$E=-0{,}76+0{,}030\log_{10}a(\mathrm{Zn^{2+}})$$
+$$E/\mathrm V=-0{,}76+0{,}030\log_{10}a(\mathrm{Zn^{2+}})$$
 
 - **A–D.** Le zinc dissous étant assimilé à l'ion libre, son activité vaut $10^{-2}$. On trouve **$E=-0{,}82\ \mathrm V$**.
 - **B–D.** En présence de l'hydroxyde solide, $a(\mathrm{Zn^{2+}})=K_s/x^2$. Son logarithme vaut $11{,}5-2h$. On obtient **$E=(-0{,}415-0{,}060h)\ \mathrm V$**.
@@ -536,11 +548,11 @@ $$E=-0{,}76+0{,}030\log_{10}a(\mathrm{Zn^{2+}})$$
 
 À la **limite supérieure $\mathrm d_1$**, le couple est $\mathrm{O_2/H_2O}$ :
 
-$$\mathrm{O_2+4H^++4e^-\rightleftharpoons2H_2O}$$
+$$\mathrm{O_2+4H_3O^++4e^-\rightleftharpoons6H_2O}$$
 
 À la **limite inférieure $\mathrm d_2$**, c'est le couple $\mathrm{H^+/H_2}$ :
 
-$$\mathrm{2H^++2e^-\rightleftharpoons H_2}$$
+$$\mathrm{2H_3O^++2e^-\rightleftharpoons H_2+2H_2O}$$
 
 Aux pressions standard, les potentiels sont respectivement **$1{,}23-0{,}060h$** et **$-0{,}060h$**, en volts par rapport à l'ESH. Les droites sont parallèles car le rapport « nombre de protons / nombre d'électrons » est le même. Entre elles se trouve le domaine thermodynamique de stabilité de l'eau.
 
@@ -554,7 +566,7 @@ Aux pressions standard, les potentiels sont respectivement **$1{,}23-0{,}060h$**
 
 L'hydroxyde solide se forme dans **B**. Pour la concentration utilisée dans le diagramme, cela impose un **pH interfacial** entre environ 6,8 et 13,5 et un potentiel supérieur à celui de B–D ; en dessous, on favoriserait le dépôt du métal. Il faut en même temps pouvoir réduire $\mathrm{O_2}$, donc polariser l'électrode **sous $\mathrm d_1$**. Un choix dans B et entre $\mathrm d_2$ et $\mathrm d_1$ permet cette réduction sans rendre favorable celle des protons en $\mathrm{H_2}$ aux conditions du diagramme.
 
-Le bain dans son ensemble peut rester plus acide : le document décrit justement un procédé qui déplace **localement** le pH lors du passage du courant.
+Loin de l'électrode, le bain peut rester dans les conditions du domaine A, où $\mathrm{Zn^{2+}(aq)}$ prédomine. Les ions hydroxyde produits par la réduction du dioxygène élèvent **localement** le pH.
 
 ### Q42
 > [!INDICATION]
@@ -577,22 +589,22 @@ La réduction produit deux hydroxydes pour deux électrons ; ces deux hydroxydes
 - **ZnO :** $0{,}422\ \mathrm{mg\,C^{-1}}$.
 - **$\mathrm{Zn(OH)_2}$ :** $0{,}515\ \mathrm{mg\,C^{-1}}$.
 
-Par exemple, à $600\ \mathrm{mC\,cm^{-2}}$, on attendrait respectivement **0,253 et $0{,}309\ \mathrm{mg\,cm^{-2}}$**. Ce sont deux **prédictions**, pas deux lectures. Sur la figure 4, on mesurerait de préférence une pente entre points éloignés : l'accord avec le premier coefficient plutôt qu'avec le second appuie l'identification **ZnO**. Le tracé lui-même manque dans le texte fourni.
+La figure 4 indique que la pente de la partie quasi linéaire est de **$0{,}39\ \mathrm{mg\,C^{-1}}$**. Elle est inférieure d'environ $8\,\%$ à celle prévue pour ZnO, contre $24\,\%$ à celle prévue pour $\mathrm{Zn(OH)_2}$. Pour un rendement faradique proche de l'unité, la comparaison identifie le dépôt final à **ZnO**.
 
 > [!PIEGE]
 > La légende « masse de ZnO » n'est pas la démonstration demandée. Il faut comparer des pentes ; l'interprétation suppose aussi que des réactions parasites ne consomment pas une part importante du courant.
 
 ### Q44
 > [!INDICATION]
-> Passer de la charge par unité d'aire à la masse par unité d'aire. Pour un film homogène, quelle est la masse d'un pavé de base $S$ et de hauteur $e$ ?
+> Lire sur la figure 4 la masse par unité d'aire déposée pour la charge indiquée. Pour un film homogène, quelle est la masse d'un pavé de base $S$ et de hauteur $e$ ?
 
 #### Solution
 
-La charge est **$0{,}600\ \mathrm{C\,cm^{-2}}$**, et non 600 dans les unités du faraday. Avec le coefficient de ZnO, cela représente environ $0{,}253\ \mathrm{mg\,cm^{-2}}$. Pour un film dense de masse volumique $\rho$, $m/S=\rho e$, d'où :
+À $600\ \mathrm{mC\,cm^{-2}}$, on lit environ $260\ \mu\mathrm{g\,cm^{-2}}$, soit $2{,}60\times10^{-4}\ \mathrm{g\,cm^{-2}}$. Pour un film dense, la masse est $\rho Se$, donc :
 
-$$e=\frac{81{,}41\times0{,}600}{2\times96500\times5{,}6}\ \mathrm{cm}$$
+$$e=\frac{m/S}{\rho}\simeq\frac{2{,}60\times10^{-4}}{5{,}6}\ \mathrm{cm}\simeq4{,}6\times10^{-5}\ \mathrm{cm}$$
 
-On trouve **$e\simeq4{,}5\times10^{-5}\ \mathrm{cm}=0{,}45\ \mathrm{\mu m}$**, soit environ 450 nm. C'est une estimation faradique, remplaçant ici la lecture de masse surfacique ; un film poreux de même masse aurait une épaisseur géométrique plus grande.
+L'épaisseur du film compact est donc **d'environ $0{,}46\ \mu\mathrm m$**. Un film poreux de même masse surfacique aurait une épaisseur géométrique plus grande.
 
 ### Q45
 > [!INDICATION]
@@ -616,7 +628,7 @@ Avec $M$ en $\mathrm{g\,mol^{-1}}$ et $j$ en $\mathrm{A\,cm^{-2}}$, on obtient $
 
 #### Solution
 
-Une droite de masse surfacique en fonction du temps pour $t>500\ \mathrm s$ signifie que **la pente $v_m$ est constante**. La même information doit se lire sur le plateau du module de la densité de courant, d'après Q45. Ce comportement correspond à un **régime stationnaire, d'ordre global apparent zéro** dans l'expérience. Le texte sans tracé permet d'énoncer ce diagnostic, pas de mesurer les pentes ni de vérifier leur constance. Il ne faut pas en déduire que l'ordre partiel en oxygène est zéro : sa concentration a été fixée, non modifiée.
+Après $500\ \mathrm s$, les courbes de masse surfacique de la figure 5b sont presque rectilignes et les densités de courant de la figure 5a évoluent peu à température fixée. Les deux lectures concordent d'après Q45. La vitesse $v_m$ est approximativement constante à chaque température, avec des valeurs plus élevées à $80\,^\circ\mathrm C$ qu'à $70\,^\circ\mathrm C$ ou à $60\,^\circ\mathrm C$. C'est un **régime d'ordre apparent zéro** dans les conditions de l'expérience. La concentration en oxygène dissous est fixée, de sorte que les courbes ne déterminent pas son ordre partiel.
 
 À chaque température, on relève un $v_m$ stationnaire. Pour une loi d'Arrhenius dans les mêmes conditions de composition :
 
@@ -634,7 +646,9 @@ L'étude porte d'abord sur les orbitales de $\mathrm{OH^-}$ isolé. Les électro
 
 #### Solution
 
-La $1s$ sphérique de H est de symétrie $\sigma$ autour de l'axe O–H, choisi comme axe $z$. Les orbitales **$2s$ et $2p_z$ de O** ont la bonne symétrie. Pour $2p_x$ ou $2p_y$, les contributions des deux lobes au recouvrement avec $1s$ s'annulent ; elles ne participent donc pas à la liaison $\sigma$.
+La $1s$ sphérique de H est de symétrie $\sigma$ autour de l'axe internucléaire. Les orbitales **$2s$ et $2p_z$ de O** ont la bonne symétrie.
+
+Pour $2p_x$ ou $2p_y$, les contributions des deux lobes au recouvrement avec $1s$ s'annulent. Elles ne participent donc pas à la liaison $\sigma$.
 
 La différence d'énergie avec $1s(\mathrm H)$ n'est que de **2,2 eV pour $2p_z(\mathrm O)$**, mais atteint **18,7 eV pour $2s(\mathrm O)$**. Le modèle à deux OA qui décrit le mieux la liaison proprement dite combine **$1s(\mathrm H)$ et $2p_z(\mathrm O)$**. Il ne faut pas justifier l'exclusion approximative de $2s$ par un argument de symétrie faux.
 
@@ -644,20 +658,19 @@ La différence d'énergie avec $1s(\mathrm H)$ n'est que de **2,2 eV pour $2p_z(
 
 #### Solution
 
-Voici un diagramme qualitatif de la partie valence ; les écarts verticaux ne sont pas à l'échelle.
+Le diagramme qualitatif de valence situe les orbitales moléculaires par rapport aux orbitales atomiques. Le remplissage est expliqué à la Q50.
 
-```text
-Énergie croissante vers le haut
-O                            OH−                            H
-
-                             sigma* (antiliante)
-                                                            1s  −13,6 eV
-2p  −15,8 eV                 pi_x et pi_y (non liantes)
-                             sigma (liante O–H)
-
-
-2s  −32,3 eV                 sigma_s (quasi non liante)
-```
+~~~text
+E
+^
+| OA de O              OM de OH-                       OA de H
+|                      -- sigma* (vide)
+|                                                      -- 1s (-13,6 eV)
+| -- 2p (-15,8 eV)     -- pi_x (2 e-)  -- pi_y (2 e-)
+|                      -- sigma (2 e-)
+|
+| -- 2s (-32,3 eV)     -- sigma_s (2 e-)
+~~~
 
 L'OM liante est plus basse que $2p_z(\mathrm O)$, mais pas plus basse que le niveau profond à caractère $2s$. L'antiliante est plus haute que $1s(\mathrm H)$. On a **un niveau profond, un niveau liant, deux niveaux $\pi$ dégénérés et un niveau antiliant**. Les données ne fixent pas des valeurs numériques pour les énergies des OM liantes et antiliantes.
 
@@ -667,13 +680,10 @@ L'OM liante est plus basse que $2p_z(\mathrm O)$, mais pas plus basse que le niv
 
 #### Solution
 
-| OM | Contribution principale | Interprétation |
-|---|---|---|
-| $\sigma_s$ | $2s(\mathrm O)$ presque pure | Énergie trop éloignée de $1s(\mathrm H)$ pour un fort mélange. |
-| $\sigma$ | $2p_z(\mathrm O)$ et $1s(\mathrm H)$, poids supérieur sur O | Recouvrement constructif entre noyaux ; O porte l'OA la plus basse des deux. |
-| $\pi_x$ | $2p_x(\mathrm O)$ | Pas de partenaire de symétrie convenable sur H. |
-| $\pi_y$ | $2p_y(\mathrm O)$ | Même argument, même énergie. |
-| $\sigma^\ast$ | $1s(\mathrm H)$ et $2p_z(\mathrm O)$, poids supérieur sur H | Recouvrement en opposition entre noyaux ; niveau corrélé surtout à l'OA la plus haute. |
+- **$\sigma_s$** est presque purement $2s(\mathrm O)$, car son énergie est trop éloignée de celle de $1s(\mathrm H)$ pour un fort mélange.
+- **$\sigma$** combine $2p_z(\mathrm O)$ et $1s(\mathrm H)$ par recouvrement constructif entre noyaux. Le poids est supérieur sur O, qui porte l'OA la plus basse des deux.
+- **$\pi_x$ et $\pi_y$** sont respectivement $2p_x(\mathrm O)$ et $2p_y(\mathrm O)$. Elles ont la même énergie et ne trouvent pas de partenaire de symétrie convenable sur H.
+- **$\sigma^\ast$** combine $1s(\mathrm H)$ et $2p_z(\mathrm O)$ en opposition entre noyaux. Le poids principal est celui de $1s(\mathrm H)$, l'OA la plus haute.
 
 Les trois OA de symétrie $\sigma$ peuvent en toute rigueur se mélanger ; les compositions indiquées sont les **caractères dominants**. Aucun coefficient numérique de combinaison n'est accessible avec les seules énergies atomiques.
 
@@ -695,7 +705,9 @@ La paire liante est occupée, la paire antiliante ne l'est pas : l'indice de lia
 
 #### Solution
 
-Le zinc a $Z=30$. Après les 18 électrons du cœur [Ar], on remplit $4s$ à deux électrons et $3d$ à dix électrons : **$\mathrm{Zn}:[Ar]\,3d^{10}4s^2$**. Les électrons $4s$ externes sont ceux qui sont retirés pour former le cation. Il reste 28 électrons et une sous-couche $3d$ complète : **$\mathrm{Zn^{2+}}:[Ar]\,3d^{10}$**. La configuration $3d^84s^2$ résulterait d'un retrait dans la mauvaise sous-couche.
+Le zinc a $Z=30$. Après les 18 électrons du cœur [Ar], on remplit $4s$ à deux électrons et $3d$ à dix électrons, ce qui donne **$\mathrm{Zn}:[Ar]\,3d^{10}4s^2$**.
+
+Les électrons $4s$ externes sont ceux qui sont retirés pour former le cation. Il reste 28 électrons et une sous-couche $3d$ complète, ce qui donne **$\mathrm{Zn^{2+}}:[Ar]\,3d^{10}$**. La configuration $3d^84s^2$ résulterait d'un retrait dans la mauvaise sous-couche.
 
 ### Q52
 > [!INDICATION]
@@ -747,7 +759,7 @@ On trouve **six O autour de Zn**, à la même distance $a/2$. Les six sommets co
 
 #### Solution
 
-Dans **A**, huit sommets partagés par huit mailles et six faces partagées par deux donnent **quatre ions** pour la première espèce. Pour la seconde, les douze milieux d'arête partagés par quatre et le centre du cube donnent aussi **quatre ions**. Dans la wurtzite **B**, chaque espèce forme un empilement hexagonal avec deux positions par maille élémentaire (deux couches successives). Il y a donc **deux Zn et deux O** pour le volume $V_B$ donné.
+Dans **A**, huit sommets partagés par huit mailles et six faces partagées par deux donnent **quatre ions** pour la première espèce. Pour la seconde, les douze milieux d'arête partagés par quatre et le centre du cube donnent aussi **quatre ions**. Dans la maille **B** de la figure 6, les deux O se trouvent à l'intérieur. Un Zn est intérieur et les deux Zn sur les faces basales opposées sont partagés chacun entre deux mailles. On compte donc $1+\tfrac12+\tfrac12=2$ Zn et **deux O** pour le volume $V_B$ donné.
 
 Notons $v$ la somme des volumes d'une sphère Zn et d'une sphère O. La compacité vaut $4v/V_A$ pour A, $2v/V_B$ pour B. Le volume $v$ s'élimine :
 
@@ -761,9 +773,9 @@ Ainsi **A est la plus compacte**. La comparaison des seuls volumes bruts de mail
 
 #### Solution
 
-Les volumes par formule sont $V_A/4=0{,}0196\ \mathrm{nm^3}$ et $V_B/2=0{,}0238\ \mathrm{nm^3}$. À température fixée, $\mathrm dG_m=V_m\,\mathrm dp$ : l'énergie libre molaire de **A** croît moins vite avec la pression. **Le domaine du côté des pressions élevées est celui de A ; le domaine du côté des basses pressions est celui de B.**
+Le volume par formule est de $V_A/4=0{,}0196\ \mathrm{nm^3}$ pour A et de $V_B/2=0{,}0238\ \mathrm{nm^3}$ pour B. La masse volumique $\rho=ZM_{\mathrm{ZnO}}/(N_A V)$ vaut environ $6{,}9\ \mathrm{g\,cm^{-3}}$ pour A et $5{,}7\ \mathrm{g\,cm^{-3}}$ pour B. À température fixée, $\mathrm dG_m=V_m\,\mathrm dp$. L'énergie libre molaire de la phase A, la plus dense, croît moins vite avec la pression.
 
-Pour transcrire cette conclusion en numéros (1) et (2), il faut lire leurs positions sur la figure 7. Elle manque dans l'extraction. Le critère reste applicable que l'axe des pressions soit horizontal ou vertical.
+Sur la figure 7, l'axe des pressions est vertical. Le domaine **(1)** est au-dessus de la frontière à température fixée et correspond à **A**. Le domaine **(2)** est en dessous et correspond à **B**.
 
 ### III.2. Réalisation d'une jonction ZnO sur silicium
 
@@ -801,9 +813,9 @@ $$\Delta_rS^0=117+2\times86-2\times103-48=35\ \mathrm{J\,K^{-1}\,mol^{-1}}$$
 
 #### Solution
 
-Le silicate intermédiaire attendu dans ce système est **$\mathrm{Zn_2SiO_4}$**, l'orthosilicate de zinc, de bilan de formation $\mathrm{2ZnO+SiO_2\to Zn_2SiO_4}$. Sur une échelle molaire des oxydes, sa signature est donc une **verticale à $1/3$ en silice**, ou à $2/3$ si l'axe représente la fraction de ZnO. Le rapport Zn/Si est deux, pas trois : le dénominateur trois compte toutes les moles d'oxydes de départ.
+La verticale du composé défini sur la figure 9b se trouve à **$x_{\mathrm{ZnO}}\simeq2/3$**. Deux moles de ZnO et une mole de silice donnent une mole d'orthosilicate de zinc, **$\mathrm{Zn_2SiO_4}$**, selon le bilan $\mathrm{2ZnO+SiO_2\to Zn_2SiO_4}$.
 
-Pour sa fusion congruente, solide et liquide ont la même composition : la température cherchée est **l'ordonnée du sommet du liquidus au-dessus de cette verticale**. La figure 9 est réduite à sa légende dans l'extrait. On ne peut ni lire cette ordonnée ni la remplacer par une moyenne des températures de fusion de ZnO et de $\mathrm{SiO_2}$.
+Le sommet du liquidus au-dessus de cette verticale se trouve à **environ $1790\ \mathrm K$**. La fusion est congruente puisque le solide et le liquide ont la même composition au sommet.
 
 ### Q61
 > [!INDICATION]
@@ -821,17 +833,9 @@ Une réaction entre solides est notamment limitée par le transport de matière 
 
 #### Solution
 
-Voici comment reporter les étiquettes lorsque la figure 9a est disponible :
-
-| Emplacement du numéro | État et constituants |
-|---|---|
-| Champ monophasé liquide | Un liquide contenant ZnO et $\mathrm{SiO_2}$. |
-| Champ entre liquidus et isotherme de fusion, contre un domaine solide | Ce liquide et un solide : ZnO à l'extrémité zinc, $\mathrm{SiO_2}$ à l'extrémité silice, C sur une branche de cristallisation du silicate. |
-| Champ sous l'eutectique, entre ZnO et C | Deux solides, ZnO et $\mathrm{Zn_2SiO_4}$. |
-| Champ sous l'eutectique, entre C et silice | Deux solides, $\mathrm{Zn_2SiO_4}$ et $\mathrm{SiO_2}$. |
-| Intérieur d'un dôme de démixtion liquide, si le numéro s'y trouve | Deux liquides contenant les mêmes composants à des teneurs différentes. |
-
-**La numérotation (1), (2), (3) n'est pas une convention de phase.** Sans la position des trois numéros, on ne peut pas retenir trois lignes déterminées de ce tableau. La distinction entre *deux constituants dans un liquide* et *deux phases liquides* est essentielle.
+- **(1)**, au-dessus du liquidus, contient un liquide homogène constitué de ZnO et de $\mathrm{SiO_2}$.
+- **(2)**, côté riche en ZnO, sous le liquidus et au-dessus de l'isotherme eutectique, contient un liquide constitué de ZnO et de $\mathrm{SiO_2}$ et une phase solide de ZnO.
+- **(3)**, sous l'eutectique, entre ZnO et C, contient deux phases solides, ZnO et $\mathrm{Zn_2SiO_4}$.
 
 ### Q63
 > [!INDICATION]
@@ -839,9 +843,7 @@ Voici comment reporter les étiquettes lorsque la figure 9a est disponible :
 
 #### Solution
 
-Les deux **creux** du liquidus, de part et d'autre du composé à fusion congruente, sont les **eutectiques**. À chacun, un liquide est en équilibre avec deux solides et, à pression fixée, la transformation est isotherme. Du côté ZnO, les deux solides sont ZnO et C ; du côté silice, ils sont C et $\mathrm{SiO_2}$.
-
-C'est ainsi que se nomment « Point 1 » et « Point 2 » **si les deux flèches désignent ces creux**. En revanche, un point repérant le sommet de fusion du silicate serait un **point de fusion congruente** : le solide y fond en un liquide de même composition, sans troisième phase. Les flèches de la figure 9b ne sont pas reproduites, ce qui empêche de contrôler l'affectation graphique.
+Les flèches de la figure 9b désignent les **deux points eutectiques**, aux minima du liquidus de part et d'autre de C. À chacun, un liquide est en équilibre avec deux solides. Le **Point 1**, à environ $1727\ \mathrm K$, concerne $\mathrm{SiO_2}$ et C. Le **Point 2**, à environ $1770\ \mathrm K$, concerne C et ZnO. À pression fixée, chacune de ces transformations est isotherme.
 
 ### Q64
 > [!INDICATION]
@@ -852,18 +854,13 @@ C'est ainsi que se nomment « Point 1 » et « Point 2 » **si les deux flèches
 
 #### Solution
 
-Choisissons $x=n_{\mathrm{SiO_2}}/(n_{\mathrm{ZnO}}+n_{\mathrm{SiO_2}})$ sur la base des oxydes, et $x_0$ l'abscisse de la verticale. Les **compositions des phases** sont les abscisses $x_\alpha,x_\beta$ de l'horizontale passant par A1 à ses extrémités. Les **proportions des phases** satisfont $f_\alpha+f_\beta=1$ et $f_\alpha x_\alpha+f_\beta x_\beta=x_0$. Pour $x_\alpha<x_\beta$ :
+On lit $x_0=0{,}60$ sur l'axe de la fraction molaire de ZnO et $T_{A1}\simeq1710\ \mathrm K$. L'horizontale de A1 traverse un domaine à deux solides, entre la **silice pure** ($x_{\mathrm{ZnO}}=0$) et **C**, l'orthosilicate de zinc ($x_{\mathrm{ZnO}}=2/3$).
 
-$$f_\alpha=\frac{x_\beta-x_0}{x_\beta-x_\alpha}$$
+Sur la base des moles d'oxydes constitutifs, $f_C+f_{\mathrm{SiO_2}}=1$ et $f_C(2/3)+f_{\mathrm{SiO_2}}(0)=0{,}60$. La règle des moments donne **90 % pour C et 10 % pour $\mathrm{SiO_2}$** sur cette base.
 
-$$f_\beta=\frac{x_0-x_\alpha}{x_\beta-x_\alpha}$$
+En prenant une mole d'oxydes initiale, les $0{,}60\ \mathrm{mol}$ de ZnO consomment $0{,}30\ \mathrm{mol}$ des $0{,}40\ \mathrm{mol}$ de $\mathrm{SiO_2}$ pour former $0{,}30\ \mathrm{mol}$ de C. Il reste $0{,}10\ \mathrm{mol}$ de silice.
 
-Ces fractions portent sur le nombre de moles d'**équivalents oxydes**. Dans un champ tout solide on peut aussi donner directement les quantités de **formules**. Partons d'une mole de mélange initial, soit $x_0$ mole de silice et $1-x_0$ mole de ZnO :
-
-- **Si $x_0<1/3$**, toute la silice entre dans C. Les phases sont C ($x_C=1/3$) et ZnO pur ($x=0$) ; il y a $x_0$ mole de C et $1-3x_0$ moles de ZnO restant.
-- **Si $x_0>1/3$**, tout ZnO entre dans C. Les phases sont C et silice pure ($x=1$) ; il y a $(1-x_0)/2$ mole de C et $(3x_0-1)/2$ moles de silice restante.
-
-Pour obtenir des fractions en moles de formules, on normalise les deux quantités de la ligne retenue par leur somme. Si A1 est dans un champ **liquide + solide**, on utilise au contraire la composition du liquide lue sur le liquidus à sa température. **L'abscisse et la position de A1 manquent** : les résultats numériques ne sont pas déterminés.
+Les proportions calculées en **moles de formules chimiques** sont alors $0{,}30/(0{,}30+0{,}10)=75\,\%$ pour C et $25\,\%$ pour $\mathrm{SiO_2}$. Une formule de C compte pour trois unités sur la base des oxydes constitutifs.
 
 ### Q65
 > [!INDICATION]
@@ -871,23 +868,28 @@ Pour obtenir des fractions en moles de formules, on normalise les deux quantité
 
 #### Solution
 
-À pression et puissance de chauffage constantes, tracer $T$ en ordonnée et le temps en abscisse. Pour une verticale ordinaire coupant successivement un eutectique et un liquidus, la construction est la suivante :
+On suit $x_{\mathrm{ZnO}}=0{,}60$ de A1 à A2 sur la figure 9b. À puissance de chauffage constante, on obtient l'allure suivante.
 
-```text
-T
-|                                 /  liquide
-|                              __/   coude au liquidus
-|                          ___/
-|                      ___/          liquide + un solide
-|           __________/              palier eutectique
-|          /
-|         /  deux solides
-+---------------------------------------------- temps
-```
+~~~text
+T (K)
+     ^
+1820 |                                  o A2
+     |                                 /
+     |                                /
+1765 |                               o  liquidus
+     |                         _____/
+1727 |        o---------------o         palier eutectique
+     |       /
+1710 |      o A1
+     +----------------------------------------> temps
+~~~
 
-Avant l'eutectique, la chaleur élève la température des deux solides. À l'eutectique, la chaleur fournie sert à former du liquide **à température constante** tant que les deux solides subsistent. Dès que l'un est épuisé, le solide restant fond progressivement ; la composition du liquide suit le liquidus, la température recommence à monter. À la disparition du dernier cristal, on n'a plus de chaleur de fusion à fournir : **coude, non palier**, puis échauffement du liquide seul.
+Le système possède deux constituants indépendants. À pression fixée, pour $\varphi$ phases en équilibre, la variance est $v=3-\varphi$.
 
-Si la verticale est exactement eutectique, les deux solides finissent de fondre au palier. Si c'est la verticale du composé pur à fusion congruente, on observe le palier de sa propre fusion. Enfin, si A1 ou A2 est en cours de trajet, on tronque le dessin au bon domaine. La figure 9b manquante empêche de fixer les températures et de sélectionner ces extrémités pour le mélange particulier.
+- De A1 à l'eutectique, les deux solides C et $\mathrm{SiO_2}$ se réchauffent ($\varphi=2$, $v=1$).
+- À environ $1727\ \mathrm K$, le liquide eutectique apparaît. Il coexiste avec les deux solides ($\varphi=3$, $v=0$), ce qui donne un palier. Comme la composition globale est entre celle du liquide eutectique ($x_{\mathrm{ZnO}}\simeq0{,}54$) et celle de C, la silice solide est épuisée la première.
+- Au-delà du palier, le solide C fond progressivement dans le liquide ($\varphi=2$, $v=1$). Le dernier solide disparaît vers $1765\ \mathrm K$, au franchissement du liquidus. La fin de cette fusion progressive donne une rupture de pente.
+- Le liquide seul ($\varphi=1$, $v=2$) se réchauffe jusqu'à A2 vers $1820\ \mathrm K$, à la composition imposée $x_{\mathrm{ZnO}}=0{,}60$.
 
 ## Bilan
 

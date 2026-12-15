@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve de six heures porte sur un extrait de 《贫嘴张大民的幸福生活》 de Liu Heng (刘恒), daté de 1999 dans le sujet. Au portrait de Zhang Damin, de sa femme Li Yunfang et de leur fils succèdent le souvenir du concours d’entrée à l’université et une scène d’enfance. Le commentaire en chinois porte sur les 27 lignes. La traduction en français commence à « 这么 » au milieu de la ligne 16 et va jusqu’à la fin de la ligne 27.
+L’épreuve de six heures porte sur un extrait de 《贫嘴张大民的幸福生活》 de Liu Heng (刘恒), daté de 1999 dans le sujet. Au portrait de Zhang Damin, de sa femme Li Yunfang et de leur fils succèdent le souvenir du concours d’entrée à l’université et une scène d’enfance. Le commentaire en chinois porte sur les 27 lignes. La traduction en français commence à « 这么 », après les trois titres à la ligne 16, et va jusqu’à la fin de la ligne 27.
 
 **Problématique** · Comment Liu Heng passe-t-il du regard qui prend le mari pour le fils à l’intimité des deux époux tout en gardant le même ton moqueur ?
 
@@ -23,9 +25,9 @@ L’épreuve de six heures porte sur un extrait de 《贫嘴张大民的幸福�
 
 这么一笔细账，偏偏算在一个连手指头都数不清的人身上。六岁的张大民“回回数出十一个来”，连错都错得这么准。从小学到中学，算术、代数一路跟他过不去。写到七十年代的高考，叙述人又像报身高那样，一科一科地报分数。“数学九分”在意料之中，“政治七十八分”后面紧跟着一句“张大民感到骄傲”。李云芳的总分明明比他高，叙述人却说“只比他多五分”，像是替他找补。再补上一句“政治不及格”，张大民就扳回了一局。
 
-李云芳答政治题，数目倒是对的。人家问马克思主义的“三个组成部分”，叙述人一口气报出她写下的三个篇名，一篇不多，一篇不少。毛泽东的“老三篇”，六七十年代的学生都得背。篇名她记住了，拿来回答这道题却全错了。“这么胡说八道是很能说明问题的。”把“胡说”和“说明”凑在一起，口气又这么郑重，读者不免要问，究竟说明了什么？这一段开头说“张大民不是聪明人。李云芳了解他”，到这里却成了“李云芳也不是聪明人。张大民太了解她了”。夫妻俩换了个位置，轮流出丑，也轮流替对方作证。一个“也”字把两人的聪明程度拉平了。至于多出来的那个“太”字，还得回到两人的童年去找它的来历。
+李云芳答政治题，数目倒是对的。人家问马克思主义的“三个组成部分”，叙述人一口气报出她写下的三个篇名，一篇不多，一篇不少。毛泽东的“老三篇”，六七十年代的学生都得背。篇名她记住了，拿来回答这道题却全错了。“这么胡说八道是很能说明问题的。”把“胡说”和“说明”凑在一起，口气又这么郑重，读者不免要问，究竟说明了什么？这一段开头说“张大民不是聪明人。李云芳了解他”，到这里却成了“李云芳也不是聪明人。张大民太了解她了”。夫妻俩换了个位置，轮流出丑。叙述人先说妻子了解丈夫，再说丈夫了解妻子。一个“也”字把“不聪明”这句评语也用在了李云芳身上。至于多出来的那个“太”字，还得回到两人的童年去找它的来历。
 
-“他们是青梅竹马。”这么文雅的一句话，引出来的却是两个当爹的在大树底下打架。“同属无产阶级”仿佛还在答政治题，接上“又是邻居兼酒友”，就有了街坊闲聊的味道。再听听“没事儿”，跟前面的“半扇儿猪”一样，连儿化音都带出来了。先是“杀棋”，接着“杀着杀着”便动起手来，一个“杀”字从棋盘上跑到了棋盘外。两句骂人的话，句式一模一样，连谁说的都不用交代。做饭的要拿笼屉蒸，烧锅炉的要拿锅炉涮，连骂起人来都不离本行。
+“他们是青梅竹马。”这么文雅的一句话，引出来的却是两个当爹的在大树底下打架。“同属无产阶级”仿佛还在答政治题，接上“又是邻居兼酒友”，就有了街坊闲聊的味道。再听听“没事儿”，跟前面的“半扇儿猪”一样，连儿化音都带出来了。先是“杀棋”，接着“杀着杀着”便动起手来，一个“杀”字从棋盘上跑到了棋盘外。两句骂人的话，句式一模一样，都用“老子”给自己壮声势。一个要拿笼屉蒸，一个要拿锅炉涮，连锅炉工干活的家伙也成了吓唬人的东西。
 
 孩子们也跟着起哄。眼看就要闹成一团，叙述人却从一群孩子中单挑出张大民和李云芳，郑重其事地交代了一件小事。“张大民很早就明白，李云芳的唾沫星子是酸的。”三岁“才”会说一个“吃”字，六岁还数不清手指头的张大民，偏有一件事“很早就明白”。这回读者得借张大民的舌头去尝，才能知道那个“酸”字的分量。说到“青梅竹马”，谁会想到，竟在这儿尝出了一点青梅的滋味？
 
@@ -40,13 +42,13 @@ L’épreuve de six heures porte sur un extrait de 《贫嘴张大民的幸福�
 
 Dire des âneries pareilles, ça en disait long. Li Yunfang non plus n’était pas une lumière. Zhang Damin la connaissait par cœur.
 
-Ces deux-là étaient amis depuis leur plus tendre enfance. Le père de Zhang Damin était préposé à la chaudière d’une fabrique de bouteilles isothermes et celui de Li Yunfang, cuisinier dans une fabrique de serviettes de toilette. Tous deux appartenaient au prolétariat. Ils étaient aussi voisins et compagnons de bouteille. Dès qu’ils avaient un moment, ils allaient s’accroupir au pied du grand arbre pour en découdre aux échecs. Ils avaient peu d’instruction et le sang chaud. À force d’en découdre, il leur arrivait de s’empoigner par le col et de se taper dessus.
+Ces deux-là étaient amis depuis leur plus tendre enfance. Le père de Zhang Damin était préposé à la chaudière d’une fabrique de bouteilles isothermes et celui de Li Yunfang, cuisinier dans une fabrique de serviettes de toilette. Tous deux appartenaient au prolétariat. Ils étaient aussi voisins et compagnons de bouteille. Dès qu’ils avaient un moment, ils allaient s’accroupir au pied du grand arbre pour en découdre aux échecs. Ils avaient peu d’instruction et le sang chaud. En pleine partie, il leur arrivait de s’empoigner par le col et de se taper dessus.
 
 — Je vais te faire cuire dans mon panier à vapeur, moi !
 
 — Je vais t’ébouillanter dans ma chaudière, moi !
 
-Les gamins s’en mêlaient et se mettaient à cracher. Zhang Damin avait compris très tôt que les postillons de Li Yunfang avaient un petit goût aigrelet. Quand on avait fini de cuire à la vapeur, fini d’ébouillanter, fini de cracher, les deux vieilles canailles, nulles aux échecs par-dessus le marché, se rabibochaient une fois de plus. Les gamins se ruaient en bande sur le tas de sable et de terre pour continuer à jouer. Zhang Damin bâtissait des fortins, creusait des tranchées. Li Yunfang s’accroupissait en pouffant et une demi-pissée lui suffisait pour raser la tour fortifiée.
+Les gamins s’en mêlaient et se mettaient à cracher. Zhang Damin avait compris très tôt que les postillons de Li Yunfang avaient un goût aigre. Quand on avait fini de cuire à la vapeur, fini d’ébouillanter, fini de cracher, les deux vieilles canailles, nulles aux échecs par-dessus le marché, se rabibochaient une fois de plus. Les gamins se ruaient en bande sur le tas de sable et de terre pour continuer à jouer. Zhang Damin bâtissait des fortins, creusait des tranchées. Li Yunfang s’accroupissait en pouffant et une demi-pissée lui suffisait pour raser la tour fortifiée.
 
 ## Bilan
 

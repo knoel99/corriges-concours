@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Une famille envisage de remplacer le fioul par des granulés, avec une alimentation automatique du foyer. **Une baisse des émissions de gaz à effet de serre suffit-elle à justifier le changement de chauffage ?**
@@ -74,7 +76,7 @@ Malgré sa part de 15,4 %, **le fioul contribue le plus aux émissions** des qua
 
 #### Solution
 
-En additionnant les contributions arrondies du tableau, on obtient le bilan de référence en kg éq. CO₂ par MWh utile.
+Le document de correction prend pour référence la somme des quatre contributions arrondies, en kg éq. CO₂ par MWh utile. C’est un bilan partiel, qui couvre 96,4 % des foyers.
 
 $$
 \begin{aligned}
@@ -96,9 +98,9 @@ g&\approx 81{,}9\,\%
 \end{aligned}
 $$
 
-**Le passage au bois réduirait les émissions d’environ 82 % dans ce calcul.** Les quatre colonnes couvrent 96,4 % des foyers. Le DT1 ne donne pas les facteurs des autres modes de chauffage.
+**Le gain estimé avec ce bilan est d’environ 82 %.** Pour calculer la baisse à l’échelle de tous les foyers, il faudrait aussi connaître les facteurs d’émission des modes de chauffage des 3,6 % restants.
 
-En gardant les produits non arrondis de Q1.3, on trouve 204,837 pour le bilan initial et 167,837 pour le gain, en kg éq. CO₂ par MWh utile. Les deux façons d’arrondir conduisent à la même baisse de 81,9 % au dixième de point.
+En gardant les produits non arrondis de Q1.3, on trouve 204,837 pour le bilan de référence et 167,837 pour le gain, en kg éq. CO₂ par MWh utile. Les deux façons d’arrondir conduisent à la même baisse de 81,9 % au dixième de point.
 
 ## Partie 2 — Quel est l’impact du chauffage au bois sur les émissions de particules fines ?
 
@@ -173,15 +175,14 @@ $$
 
 Toutes les autres sources restant inchangées, le total passe de 100 à 89,85, soit 10,15 points de moins sur cette base. On évite ainsi les sept huitièmes des rejets des appareils remplacés. **Le remplacement réduit de 87,5 % les émissions des appareils concernés et de 10,15 % les émissions régionales de PM10.**
 
+Après le remplacement, les inserts représentent **environ 1,61 % du nouveau total régional** ($1{,}45/89{,}85$).
+
 | Origine des émissions | Avant | Après |
 |---|---:|---:|
 | Appareils remplacés | 11,60 | 1,45 |
 | Autres appareils au bois | 11,60 | 11,60 |
 | Toutes les autres sources | 76,80 | 76,80 |
 | **Total** | **100,00** | **89,85** |
-
-> [!PIEGE]
-> Les 1,45 unités sont rapportées au total initial. Si l’on cherchait la part des nouveaux appareils dans le total après remplacement, il faudrait diviser 1,45 par 89,85. On obtiendrait alors environ 1,61 %.
 
 ## Partie 3 — Comment évaluer la consommation annuelle en granulés ?
 
@@ -534,7 +535,7 @@ n_{\mathrm{cycles}}&=5{,}6
 \end{aligned}
 $$
 
-Pour atteindre au moins **420 g**, il faut commander **6 cycles complets**. À plein remplissage, ils délivrent 450 g, soit 30 g de plus que la cible.
+En supposant la vis pleine à chaque tour, **6 cycles complets** sont nécessaires pour atteindre au moins **420 g**. Ils délivrent alors 450 g, soit 30 g de plus que la cible.
 
 Cinq cycles à pleine charge ne fourniraient que 375 g. Les six cycles retenus représentent 120 s de marche réparties sur les 600 s de chauffe. Pour obtenir exactement la moyenne demandée sur cinq intervalles de dix minutes, on pourrait répartir 28 cycles, avec trois intervalles à six cycles et deux à cinq cycles.
 
@@ -599,16 +600,9 @@ Le maximum du DT3 est de 290 m³/h. **Le moto-ventilateur peut fournir les 87,5 
 
 #### Solution
 
-On projette les deux bords de la zone idéale sur l’axe de $\lambda$. Le document de correction 21-2D2IDITECME3C fixe les seuils de régulation suivants.
+En projetant les bords de la bande grisée du DT9 sur l’axe de $\lambda$, on lit une zone idéale d’environ **1,3 à 1,5**.
 
-$$
-\begin{aligned}
-\lambda_{\min}&=1{,}2\\
-\lambda_{\max}&=1{,}4
-\end{aligned}
-$$
-
-**La plage retenue va de 1,2 à 1,4, bornes incluses.** La bande grisée du DT9 de la version candidat est décalée et se lit approximativement de 1,3 à 1,5. Les tests ci-dessous suivent le DR2 corrigé.
+Le document de correction 21-2D2IDITECME3C donne pour cette question et pour le DR2 des seuils de **1,2 et 1,4**, décalés d’environ 0,1 par rapport à la lecture du graphique.
 
 ### Q4.11
 > [!INDICATION]
@@ -619,7 +613,7 @@ $$
 
 #### Solution
 
-L’extraction des fumées commande l’entrée d’air frais. Un excès d’air appelle une diminution de la vitesse du ventilateur et un manque d’air son augmentation. Les deux losanges du DR2 portent, dans l’ordre, **$\lambda>1{,}4$** puis **$\lambda<1{,}2$**.
+L’extraction des fumées commande l’entrée d’air frais. Un excès d’air appelle une diminution de la vitesse du ventilateur et un manque d’air son augmentation. Le premier losange teste **$\lambda>\lambda_{\max}$** et le second **$\lambda<\lambda_{\min}$**. Dans le DR2 corrigé, ces tests sont **$\lambda>1{,}4$** puis **$\lambda<1{,}2$**. Avec les seuils lus sur le DT9, on teste **$\lambda>1{,}5$** puis **$\lambda<1{,}3$**.
 
 ```text
 Début
@@ -627,9 +621,9 @@ Début
     Attendre 10 s
     Tant que la chaudière est en marche
         Lire λ
-        Si λ > 1,4 alors
+        Si λ > λ_max alors
             Cv ← Cv − 10
-        Sinon si λ < 1,2 alors
+        Sinon si λ < λ_min alors
             Cv ← Cv + 10
         Fin si
         Attendre 10 s
@@ -641,7 +635,7 @@ Entre les deux seuils et aux seuils eux-mêmes, **la consigne reste inchangée**
 
 La sonde mesure l’oxygène résiduel des fumées. Lorsque l’air est excédentaire, augmenter l’extraction aggraverait l’écart. La temporisation laisse le système réagir avant la mesure suivante.
 
-Voici quatre essais indépendants, chacun avec une consigne initiale de 512.
+Voici quatre essais indépendants avec les seuils du DR2 corrigé et une consigne initiale de 512.
 
 | Valeur lue de $\lambda$ | Décision | Nouvelle consigne |
 |---:|---|---:|
@@ -690,7 +684,7 @@ Le type 4.4 ne peut contenir que 4,4 m³. Le type 5.6 atteint la capacité requi
 
 #### Solution
 
-La poche textile transmet le poids des granulés le long des quatre barres horizontales du cadre. Par symétrie, on modélise cette action par une charge verticale uniforme, dirigée vers le bas, répartie sur une longueur totale $4L$.
+La poche textile transmet le poids des granulés le long des quatre barres horizontales du cadre. Par symétrie, chaque barre reprend un quart du poids. On modélise ensuite cette action par une charge verticale uniforme, dirigée vers le bas sur toute la longueur de chaque barre. La longueur chargée totale est $4L$.
 
 $$
 \begin{aligned}
@@ -852,9 +846,9 @@ Le second choix étudie une variante de l’entraînement. Un moteur unique acti
 
 #### Solution
 
-Dans la vue côté chaîne du DRS1, **la roue (23) tourne dans le sens antihoraire**. La vis de dosage (3) a un pas à droite. Ce sens de rotation entraîne les granulés de la zone de chute sous le silo vers l’extrémité qui alimente le sas rotatif.
+Dans la vue côté chaîne du DRS1, **la roue (23) tourne dans le sens antihoraire**. Avec son pas à droite, la vis (3) reculerait vers la roue (23) si on la faisait tourner dans un écrou immobile. Dans le doseur, la vis est bloquée en translation et le conduit freine l’entraînement des granulés en rotation. Les filets poussent donc les granulés dans le sens opposé au recul de la vis, de la zone de chute sous le silo vers le sas rotatif.
 
-Sur la roue supérieure du DRS1, la flèche part du haut vers la gauche puis descend le long du bord gauche. La vis est fixe en translation. Les granulés, retenus en rotation par le conduit, progressent sous la poussée des filets.
+Sur la roue supérieure du DRS1, la flèche part du haut vers la gauche puis descend le long du bord gauche.
 
 ### QB.2
 > [!INDICATION]
@@ -1039,7 +1033,7 @@ Pour préparer le calcul, choisir l’origine au sol sous A, l’axe horizontal 
 
 #### Solution
 
-La densité apparente des granulés s’obtient en rapportant leur masse volumique à celle de l’eau.
+Pour les granulés de l’étude, on retient une masse volumique apparente de 600 kg/m³, comme au DT4 et dans les données de la partie A (3 000 kg pour 5,0 m³). On la rapporte à celle de l’eau.
 
 $$
 \begin{aligned}
@@ -1049,10 +1043,7 @@ d&=0{,}60
 \end{aligned}
 $$
 
-La densité maximale admise par le convoyeur MA40 est de 0,70 (DTS9). **Les granulés étudiés sont compatibles avec le convoyeur.**
-
-> [!PIEGE]
-> Le DTS1 indique une masse volumique apparente minimale de 600 kg/m³. La conclusion utilise la valeur de 600 kg/m³ retenue pour le stock étudié. Pour un autre lot, il faudrait vérifier que la valeur réelle ne dépasse pas 700 kg/m³.
+La densité maximale admise par le convoyeur MA40 est de 0,70 (DTS9). **Les granulés étudiés sont compatibles avec le convoyeur.** La masse volumique minimale de 600 kg/m³ indiquée par le DTS1 ne suffit pas à garantir cette compatibilité pour tout lot. La limite du convoyeur correspond à 700 kg/m³.
 
 ### QC.3
 > [!INDICATION]
@@ -1150,7 +1141,7 @@ La conclusion réunit les deux options pour la révision. Chaque choix technique
 
 **Alimentation du foyer.** La transmission par chaîne impose les rapports de vitesse. Les vis et le sas assurent un dosage régulier avec des capacités croissantes vers la combustion, ce qui réduit les risques de bourrage. Le sas compartimenté et l’acier inoxydable adapté à la chaleur contribuent à la sécurité.
 
-**Transfert automatique.** Le convoyeur flexible MA40 accepte la densité des granulés et relie le silo à la chaudière sur environ 4,8 m. Le DTS9 indique une capacité de 120 kg/h à 45°. Cette technologie déjà employée dans l’industrie réduit les manutentions. Le tube fermé limite la dispersion des poussières et le fonctionnement silencieux convient à une habitation.
+**Transfert automatique.** Le convoyeur flexible MA40 accepte la densité des granulés étudiés. Le tracé d’environ 4,8 m respecte les cotes prévues pour le modèle, avec un rayon de 0,80 m et une inclinaison de 45°. Le DTS9 indique une capacité de 120 kg/h à cette inclinaison. Cette technologie déjà employée dans l’industrie réduit les manutentions. Le tube fermé limite la dispersion des poussières et le fonctionnement silencieux convient à une habitation.
 
 **Les solutions permettent donc une alimentation autonome sur la saison étudiée**, sous réserve de disposer du local prévu et de remplir le silo en début de saison.
 

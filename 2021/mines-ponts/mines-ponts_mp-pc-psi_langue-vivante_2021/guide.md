@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve dure **1 h 30 pour une seule langue**, celle de l'inscription, à mentionner en tête de copie. Elle se passe sans document ni appareil ; l'énoncé demande d'écrire une ligne sur deux. Le texte de presse sert d'abord à une réponse courte de **72 à 88 mots** (4 points). La question suivante demande un développement de **162 à 198 mots** (8 points). Le thème littéraire, indépendant, vaut lui aussi 8 points. Ni les références ni les indications de contexte ne sont à traduire.
+L'épreuve dure **1 h 30 pour une seule langue**, celle de l'inscription, à mentionner en tête de copie. Elle se passe sans document ni appareil ; l'énoncé demande d'écrire une ligne sur deux. Le texte de presse sert d'abord à une réponse courte de **72 à 88 mots** (4 points). La question suivante demande un développement de **162 à 198 mots** (8 points). Le thème littéraire, indépendant, vaut lui aussi 8 points. Seul le passage littéraire est à traduire. Les titres, références et indications de contexte sont exclus.
 
 **Répartition possible des 90 minutes** : 8 minutes pour lire les deux questions, le document et le thème ; 13 pour rédiger la réponse courte ; 27 pour la réponse longue ; 34 pour le thème ; 8 pour les décomptes et la relecture. Dans le texte de presse, commencer par repérer qui parle : un journaliste peut rapporter une promesse, une impression ou un résultat sans leur accorder la même valeur. Dans le thème, lire d'emblée la dernière phrase : elle éclaire souvent le ton à donner à la première.
 
-La réponse longue ne se prépare pas de la même manière dans toutes les options. L'allemand, l'anglais, l'arabe et l'italien invitent à défendre un point de vue ; l'espagnol exige des exemples du monde hispanique ; le russe demande de rendre compte du refus de **l'auteur** et d'en expliquer l'enjeu. Les décomptes ci-dessous portent uniquement sur le texte de la réponse, en mots graphiques séparés par des espaces, sans compter la ponctuation isolée.
+L'allemand, l'anglais, l'arabe et l'italien invitent à défendre un point de vue. L'espagnol exige des exemples du monde hispanique. En russe, expliquer le refus de **l'auteur**, puis étayer par un exemple son propre jugement sur les dangers de cette nostalgie. Les décomptes ci-dessous portent uniquement sur le texte de la réponse, en mots graphiques séparés par des espaces, sans compter la ponctuation isolée.
 
 ## Allemand
 
@@ -21,22 +23,22 @@ Josef Joffe oppose le discours enthousiaste qui accompagne l'équipement des éc
 ### Q1
 
 > [!INDICATION]
-> Attribuer les affirmations à leurs auteurs : qui annonce des bénéfices, qui examine des résultats ? Vérifier sur quels appareils portent les études.
+> Repérer le passage où le responsable de Glasgow présente le projet. Quels bénéfices en attend-il ?
 
 > [!INDICATION]
-> Distinguer deux grandeurs : la fréquence d'utilisation d'un ordinateur et ce que l'élève a appris. Que permet de dire le faible écart de notes dans l'exemple californien ?
+> Regrouper les avantages annoncés selon qu'ils concernent les apprentissages, le travail entre élèves ou leur avenir professionnel.
 
 #### Solution
 
-Die Verantwortlichen in Glasgow versprechen sich vom Tablet aktuelle Unterrichtsmaterialien, eine leichtere Zusammenarbeit und bessere Berufschancen. Ob das iPad diese Erwartungen erfüllt, ist jedoch noch nicht systematisch untersucht worden. Die ausgewerteten Studien zu anderen Geräten zeigen vor allem, dass Schüler häufiger am Computer sitzen, nicht aber, dass sie mehr lernen. Selbst bei benachteiligten Studierenden war kein verlässlicher Notenanstieg nachweisbar. Manchmal schnitten Schüler mit Computer sogar schlechter ab, möglicherweise weil sie einen Teil der Zeit, die sie sonst für Hausaufgaben nutzten, mit Spielen verbrachten.
+Der Leiter der Glasgower Schulverwaltung verspricht sich vom Einsatz von Tablets mehrere Vorteile. Die digitale Ausstattung werde das Lernen in Schulen und Kindergärten fördern und zu besseren Leistungen führen. Mit digitalen Unterrichtsmaterialien ließen sich rasch veraltende Lehrbücher ersetzen. Die Schüler seien ständig vernetzt und könnten daher auch von verschiedenen Orten aus in Echtzeit miteinander kommunizieren und zusammenarbeiten. Außerdem werde die digitale Ausstattung ihren beruflichen Aufstieg begünstigen. Er rechne daher mit einem hohen Ertrag aus der Investition von 300 Millionen Pfund.
 
-*(83 Wörter)*
+*(80 Wörter)*
 
 > [!METHODE]
-> Le verbe *sich von etwas etwas versprechen* attribue une attente à quelqu'un ; *nachweisbar sein* dit ce que les données permettent d'établir. Ce changement de vocabulaire suffit à construire l'opposition sans recopier les formules de l'article.
+> La construction *sich von etwas etwas versprechen* permet d'attribuer les attentes à leur auteur. Le *Konjunktiv I* (*werde*, *seien*) permet ensuite de rapporter ses propos.
 
 > [!PIEGE]
-> Le gain californien de 0,15 point sur une échelle de quatre n'est pas statistiquement significatif. Ce n'est ni un succès démontré ni la preuve que toute tablette nuit aux élèves. De même, le temps passé à jouer est une explication proposée, non un mécanisme vérifié dans chaque cas.
+> La question cible les avantages évoqués dans le texte. Consacrer la réponse aux promesses de Glasgow et les présenter comme des attentes.
 
 ### Q2
 
@@ -75,7 +77,7 @@ Er blickte auf und legte seine Brille wieder hin [...]. Die Sache war ihm sehr u
 
 André war wie vor den Kopf geschlagen. Guilloteaux war, was André allerdings noch nicht wusste, für einen krankhaften Geiz bekannt, der seinesgleichen suchte.
 
-„Wissen Sie, ich habe doch jemand anderen beauftragt! Sie müssen das verstehen, mein Lieber: Sie waren verschwunden, und ich brauchte einen Artikel! Den muss ich jetzt bezahlen … Und deshalb …“
+„Wissen Sie, ich habe doch jemand anderen engagiert! Sie müssen das verstehen, mein Lieber: Sie waren verschwunden, und ich brauchte einen Artikel! Den muss ich jetzt bezahlen … Und deshalb …“
 
 Er klappte seine Brille zusammen und hielt André sein Manuskript hin. Die Lage war klar.
 
@@ -109,9 +111,9 @@ L'article de septembre 2020 porte sur l'objet d'une transaction : la NASA achèt
 
 #### Solution
 
-Rather than simply hiring firms to carry cargo, NASA wants to buy small samples of dust and rock that private operators would gather on the Moon and bring back to Earth. They would have to photograph the samples and the sites where they were collected. As part of Artemis, the purchase would help prepare astronauts to use local resources on longer missions. It would also set a contested precedent: companies could trade what they extract, although no nation may claim the ground beneath it.
+Rather than simply hiring firms to carry cargo, NASA wants to buy small samples of dust and rock that private operators would gather on the Moon and bring back to Earth. Firms would photograph the samples and their collection sites. The purchase would help future crews use local resources on longer missions. The Artemis Accords envisage safety zones around mining sites. The scheme would set a contested precedent: companies could trade what they extract, although the 1967 Outer Space Treaty bars claims of sovereignty over lunar territory.
 
-*(84 words)*
+*(87 words)*
 
 > [!METHODE]
 > Les quantités modestes annoncées, de 50 à 500 grammes, aident à comprendre l'échelle de l'opération : c'est un premier achat destiné à faire la preuve d'une possibilité. En 80 mots, expliquer ce double essai, commercial et technique, est plus utile qu'énumérer les prestataires.
@@ -129,16 +131,16 @@ Rather than simply hiring firms to carry cargo, NASA wants to buy small samples 
 
 #### Solution
 
-A few grams of lunar soil will not keep a lunar base running. What the United States would be buying is a test: can a supplier find material, identify its source and deliver it reliably? If so, American engineers could start designing missions that need fewer supplies from Earth. Scientists elsewhere could benefit too, provided that the samples and the records of their origin are made available to researchers who cannot afford a launch.
+Decades after Apollo, new analyses revealed water in samples the astronauts brought back. A commercial purchase could extend that scientific legacy while making future missions less dependent on Earth. If private suppliers can deliver well-documented samples reliably, American engineers could put lunar materials to the test before crews have to rely on them. NASA could also lend the samples to researchers abroad, as it has with Apollo rocks, giving laboratories without launch capabilities a stake in the project.
 
 My concern is that a contract between one government and one company could end up making rules for people who never had a say in them. A safety zone makes sense while a vehicle is landing. If the same zone stays closed indefinitely around a valuable deposit, other countries might reasonably see it as a territorial claim in all but name. Even the United States would lose if its crews faced rival exclusion zones wherever they went.
 
 I would therefore support the purchase as an experiment, not as a licence for permanent occupation. Publishing site records and agreeing internationally on when safety zones expire would make that distinction credible.
 
-*(183 words)*
+*(187 words)*
 
 > [!METHODE]
-> *Provided that* marque une condition réelle du bénéfice invoqué : des échantillons ne profitent pas automatiquement à tous les chercheurs. De même, l'exemple de l'atterrissage permet de discuter la durée des zones de sécurité sans prétendre que toute précaution équivaut à une appropriation.
+> Les prêts d'échantillons d'Apollo donnent un exemple concret de la façon dont d'autres pays pourraient bénéficier du programme. L'exemple de l'atterrissage permet de discuter la durée des zones de sécurité et la limite entre précaution et appropriation.
 
 ### Thème
 
@@ -150,13 +152,13 @@ I would therefore support the purchase as an experiment, not as a licence for pe
 
 #### Solution
 
-I sat down and admitted to her that, despite my best efforts, our conversations had never touched on anything personal.
+I sat down and admitted to her that, despite my efforts, I had never been able to steer our conversations towards more personal matters.
 
 Miranda seemed exasperated.
 
 “I’m his only daughter. I love him, but I know nothing about him. My father’s conduct has been exemplary, yet he’s still a stranger to me. The only thing I hold against him is this: he’s done everything for me except tell me who he was.”
 
-She pulled a bulky album out of her basket. A family of four smiled out at us from the group photographs. When Miranda turned five, Édith disappeared.
+She pulled a bulky album out of her basket. A family of four smiled in the group photographs. When Miranda turned five, Édith disappeared.
 
 “What happened to your mother?”
 
@@ -167,7 +169,7 @@ She pulled a bulky album out of her basket. A family of four smiled out at us fr
 “His parents died. He would never talk about it, like so many Jews whose families were murdered … I know nothing about my grandparents, my uncles or my aunts. He was the only one who survived.”
 
 > [!METHODE]
-> *Had never touched* marque l'antériorité par rapport à *I sat down*. Dans la bouche de Miranda, « il aura tout fait » est un bilan, rendu par *he’s done everything*, non une prédiction. Enfin, *tell me who he was* conserve l'ordre déclaratif d'une interrogation indirecte.
+> *Had never been able to* marque à la fois l'antériorité par rapport à *I sat down* et l'impossibilité exprimée par « pu ». Dans la bouche de Miranda, « il aura tout fait » dresse un bilan, rendu par *he’s done everything*. Enfin, *tell me who he was* conserve l'ordre déclaratif d'une interrogation indirecte.
 
 > [!PIEGE]
 > *I ignore my grandparents* signifierait que Miranda ne leur prête pas attention. Elle dit qu'elle ne sait rien d'eux. « Lui seul » porte sur la survie du père : il ne faut pas comprendre qu'il aurait survécu dans la solitude.
@@ -188,9 +190,9 @@ L'article distingue le premier freinage de l'épidémie, le pari économique de 
 
 #### Solution
 
-نجحت حكومة الفخفاخ في البداية في الحد من الإصابات بفضل الحجر وإيقاف الرحلات، لكنها لم تضع خطة لما بعد انحسار الوباء. فتحت الحدود في أواخر يونيو أملا في إنعاش السياحة، من غير أن تراعي انتشار العدوى في أوروبا أو تستعد لعودة أعداد كبيرة من التونسيين المقيمين في الخارج. فلم يأت السياح بالعدد المنتظر وانتشر المرض في غياب رقابة فعلية. أما حكومة المشيشي فاستهانت بالخطر وتأخرت في اتخاذ تدابير حاسمة رغم ازدياد الوفيات وإصابة العاملين في قطاع صحي يعاني أصلا من ضعف الإمكانات.
+نجحت حكومة الفخفاخ في البداية في الحد من الإصابات بفضل الحجر وإيقاف الرحلات، لكنها لم تضع خطة لما بعد انحسار الوباء. فتحت الحدود في أواخر يونيو أملا في إنعاش السياحة، من غير أن تراعي انتشار العدوى في أوروبا أو تستعد لعودة أعداد كبيرة من التونسيين المقيمين في الخارج. فلم يأت السياح بالعدد المنتظر وتفاقم الوباء مع عودة المغتربين دون رقابة حازمة. أما حكومة المشيشي فاستهانت بالخطر ولم تتخذ تدابير حاسمة رغم ازدياد الوفيات وإصابة العاملين في قطاع صحي يعاني أصلا من ضعف الإمكانات.
 
-*عدد الكلمات: 82*
+*عدد الكلمات: 83*
 
 > [!METHODE]
 > Dans une réponse causale, la construction *أما … فـ* permet d'attribuer clairement le second ensemble de décisions au bon gouvernement. Le lien exprimé par *رغم* est différent : il souligne ici l'écart entre la gravité visible de la situation et la faiblesse de la réaction.
@@ -208,16 +210,18 @@ L'article distingue le premier freinage de l'épidémie, le pari économique de 
 
 #### Solution
 
+كشفت جائحة كورونا عيوبا في سياسات الصحة العامة، فهل يتطلب إصلاحها تغييرا سياسيا شاملا؟
+
 تستطيع وزارات الصحة في بلدان عربية كثيرة أن تحسن بعض الخدمات قبل أن يتغير النظام السياسي كله. فتنظيم مواعيد المرضى في مستوصف ريفي، مثلا، قد يوفر على الأسر رحلات مكلفة إلى المدينة. ولا ينبغي أن تطلب الحكومة من المريض أن ينتظر إصلاح الدستور حتى يجد طبيبا أو دواء. لكن أزمة كورونا بينت أن النجاح في مستوصف واحد لا يكفي لضمان الحق في العلاج في جميع المناطق.
 
 فإذا كانت الاعتمادات توزع وفق قرب المسؤولين من مراكز القرار، فقد يصل جهاز جديد إلى مستشفى لا يحتاج إليه، بينما يعجز مستشفى آخر عن دفع أجور الممرضين. وليس الحل دائما زيادة الميزانية، بل أن يعرف الناس كيف أنفق المال، وأن يستطيع الطبيب الإبلاغ عن نقص المعدات من دون خوف. كما ينبغي أن يكون للمواطنين صوت في تحديد الأولويات، لأن من يقطع مسافة طويلة للوصول إلى أقرب عيادة يعرف ما لا يظهر في جداول الوزارة.
 
-لذلك لا أرى الإصلاح السياسي شرطا يسبق كل إجراء صحي، وإنما أراه شرطا لاستمرار نتائجه. ويمكن أن يبدأ الإصلاح من القطاع نفسه بنشر الحسابات ومناقشتها علنا وإلزام المسؤولين بالرد على الشكاوى. عندئذ تصبح المحاسبة ممارسة يومية لا وعدا مؤجلا إلى ما بعد الأزمة.
+لذلك يمكن إصلاح السياسات الصحية دون تغيير النظام كله، متى توافرت ضمانات الشفافية والمحاسبة. ويمكن أن يبدأ الإصلاح من القطاع نفسه بنشر الحسابات ومناقشتها علنا وإلزام المسؤولين بالرد على الشكاوى. عندئذ تصبح المحاسبة ممارسة يومية لا وعدا مؤجلا إلى ما بعد الأزمة.
 
-*عدد الكلمات: 183*
+*عدد الكلمات: 196*
 
 > [!METHODE]
-> La réponse distingue une condition préalable et une condition de durée : nul besoin de faire attendre le malade, mais distribuer équitablement les ressources suppose que les décisions puissent être discutées. L'exemple est formulé comme une possibilité, non comme une accusation indistincte visant tous les pays arabes.
+> Distinguer les améliorations locales des garanties politiques dont dépend leur déploiement durable. La discussion publique des décisions et la possibilité de demander des comptes peuvent être instaurées dans le secteur de la santé.
 
 ### Thème
 
@@ -229,9 +233,9 @@ L'article distingue le premier freinage de l'épidémie, le pari économique de 
 
 #### Solution
 
-حين استيقظت هذا الصباح لم أجد حبيبا هناك. كان قد بكر في النهوض وهمس في أذن حاتم أن عليه أن يشتري شيئا من سوق القلعة، وأنه سيلقانا بعد ذلك عند باب البساتين في الشمال الشرقي من المدينة. وليس الباب بعيدا عن الخان، فما لبثنا أن بلغناه. أجلت بصري في الجهات الأربع فلم أر لحبيب أثرا.
+حين استيقظت هذا الصباح، كان حبيب قد غادر. كان قد بكر في النهوض وهمس في أذن حاتم أن عليه أن يشتري شيئا من سوق القلعة، وأنه سيلقانا بعد ذلك عند باب البساتين في الشمال الشرقي من المدينة. وليس الباب بعيدا عن الخان، فما لبثنا أن بلغناه. أجلت بصري في الجهات الأربع فلم أر لحبيب أثرا.
 
-وبعد ساعة، وقد علت الشمس في السماء، صاح بي حاتم متظاهرا بالحماسة: «ها هو حبيب! إنه يركض ويلوح لنا. إنه فتى طيب في نهاية الأمر، حفظه الله، ودود دائما، مبتسم دائما. المهم يا مولاي أنه لم يصبه مكروه…»
+وبعد ساعة، وقد ارتفعت الشمس عاليا في السماء، صاح بي حاتم متظاهرا بالحماسة: «ها هو حبيب! إنه يركض ويلوح لنا. إنه فتى طيب في نهاية الأمر، حفظه الله، ودود دائما، مبتسم دائما. المهم يا مولاي أنه لم يصبه مكروه…»
 
 وكل تلك الثرثرة، طبعا، حتى لا أنهر حبيبا! لكنني أبيت أن يرق قلبي. ساعة كاملة ونحن ننتظره! ما كنت لأسلم عليه أو أبتسم له، بل لم أشأ حتى أن أنظر إلى الجهة التي كان قادما منها.
 
@@ -257,9 +261,9 @@ La dépêche d'Efe suit le déplacement d'une mission institutionnelle : conserv
 
 #### Solution
 
-Fundado en Santiago en 2010, el museo reúne tras su fachada de vidrio verde testimonios, cartas, fotografías y documentos judiciales que permiten reconstruir la represión bajo Pinochet y poner rostro a las víctimas. Al cumplir diez años, ya es una referencia fuera de Chile. Sin abandonar su cometido original, incorpora obras sobre las protestas contra la desigualdad y las vulneraciones de derechos humanos en democracia. Su director contempla darles un espacio permanente, aunque todavía falta que el Estado decida dónde conservar esos registros.
+Fundado en Santiago en 2010 bajo el Gobierno de Michelle Bachelet, el museo reúne tras su fachada de vidrio verde testimonios, cartas, fotografías y documentos judiciales para reconstruir la represión bajo Pinochet y poner rostro a las víctimas. Diez años después, ha inspirado la creación de instituciones en otros países. Sin abandonar su cometido original, incorpora obras sobre las protestas contra la desigualdad y las vulneraciones de derechos humanos en democracia. Su director contempla darles un espacio permanente, aunque corresponde al Estado decidir dónde conservar esos registros.
 
-*(83 palabras)*
+*(87 palabras)*
 
 > [!PIEGE]
 > Rapprocher deux périodes ne revient pas à assimiler leurs régimes politiques. De même, *contempla darles un espacio* n'implique pas qu'une salle permanente a été inaugurée : le cycle artistique existe, l'affectation d'un espace reste ouverte.
@@ -298,9 +302,9 @@ Ahora bien, una reproducción no transmite la impresión que produce enfrentarse
 
 #### Solution
 
-Él me enseñó a evitar las despedidas, a odiar los andenes. Cuando me acompañaba a la estación, fingía no acordarse de la hora de salida. Media hora antes de que saliera el tren, desaparecía y yo me inquietaba. Mi madre decía, compadeciéndose de mí: «Ya sabes, tu padre y sus promesas…». En cuanto el coche aparcaba en la acera, delante de casa, mi madre se callaba. Él abría la puerta de la calle (…) y preguntaba: «(…) ¿Estás lista?».
+Él me enseñó a evitar las despedidas, a odiar los andenes. Cuando me acompañaba a la estación, fingía no acordarse de la hora de salida. Media hora antes de que saliera el tren, desaparecía y yo me inquietaba. Mi madre decía, compadeciéndose de mí: «Ya sabes, tu padre y sus promesas…». El coche aparcaba en la acera, delante de casa, y eso hacía callar a mi madre. Él abría la puerta de la calle (…) y preguntaba: «(…) ¿Estás lista?».
 
-Echaba mi bolsa al maletero, yo me sentaba detrás, él se abrochaba el cinturón, se volvía hacia mí y esperaba a que le dijera: «A la estación, Paul, si es usted tan amable» (…). Conducía sin decir palabra; la estación estaba a diez minutos. Como nos sobraban unos minutos, aprovechaba para llevarme a tomar un café de pie, en la barra. Eso de sentarse no se hace: cosas de parados. Hasta cuando estaba en paro, él se quedaba de pie. Se anunciaba la llegada del tren. Se bebía el café de un trago y se despedía del camarero, que le daba la vuelta, nervioso, a un platillo con una propina más bien escasa. Avanzábamos por el andén.
+Echaba mi bolsa al maletero, yo subía a la parte de atrás, él se abrochaba el cinturón, se volvía hacia mí y esperaba a que le dijera: «A la estación, Paul, si es usted tan amable» (…). Conducía sin decir palabra; la estación estaba a diez minutos. Como nos sobraban unos minutos, aprovechaba para llevarme a tomar un café de pie, en la barra. Eso de sentarse no se hace: cosas de parados. Hasta cuando estaba en paro, él se quedaba de pie. Se anunciaba la llegada del tren. Se bebía el café de un trago y se despedía del camarero, que le daba vueltas nerviosamente a un platillo con una propina más bien escasa. Avanzábamos por el andén.
 
 > [!METHODE]
 > L'imparfait reconstruit le rituel ; *esperaba a que le dijera* met au subjonctif l'acte que le père attend de sa fille. À l'intérieur de ce récit passé, *no se hace* garde le présent de la règle prétendument générale.
@@ -324,12 +328,12 @@ La consultation lombarde porte sur une expérience de travail et sur la façon d
 
 #### Solution
 
-Chi lavora da casa può risparmiare il tempo degli spostamenti e organizzarsi in funzione dei risultati da raggiungere, invece di restare alla scrivania per un numero fisso di ore. Questa autonomia comporta anche una maggiore responsabilità. Nel sondaggio lombardo circa metà di chi aveva già sperimentato questa formula si sente più produttivo. Per molti diminuisce lo stress. Anche tra i principianti sei persone su dieci si dichiarano più soddisfatte e quasi tutte vorrebbero continuare, indipendentemente dai guadagni di produttività.
+Chi lavora da casa può risparmiare il tempo degli spostamenti e gestire con più autonomia la propria giornata. Lavorare per obiettivi responsabilizza i dipendenti e consente all’azienda di verificare i risultati entro scadenze prestabilite. Nel sondaggio lombardo circa metà di chi aveva già sperimentato questa formula si sente più produttivo. Per molti diminuisce lo stress. Tra i principianti sei su dieci si dicono più soddisfatti e quasi tutti vorrebbero continuare, sebbene il 57 per cento si ritenga meno produttivo o produttivo quanto prima.
 
-*(79 parole)*
+*(83 parole)*
 
 > [!METHODE]
-> Le chiffre de 51 % porte sur le sentiment de productivité des personnes expérimentées ; les 94 % chez les débutants concernent le souhait de continuer. *Si sente* et *si dichiarano* conservent le statut de ces résultats : ce sont des réponses de participants, pas des mesures de rendement de tous les salariés italiens.
+> Le chiffre de 51 % porte sur le sentiment de productivité des personnes expérimentées. Chez les débutants, 94 % souhaitent continuer et 57 % jugent leur productivité stable ou en baisse. Ces deux chiffres décrivent les réponses de l'ensemble des débutants. Ils ne renseignent pas sur les motivations de chacun.
 
 ### Q2
 
@@ -386,12 +390,12 @@ Desnitski ouvre sa chronique par un souvenir manifestement fictif de richesse pe
 
 #### Solution
 
-Речь идёт не столько о тоске по собственной молодости, сколько о вере в благополучный Советский Союз, которого в действительности не было. Молодые люди судят о нём по добрым комедиям, а старшие помнят праздники и забывают об очередях и унижениях. К тому же у советского общества была общая высокая цель, даже когда люди уже не верили в её достижение. Бедность и власть богачей после перехода к рынку словно оживили советские карикатуры на капитализм и сделали прошлое ещё привлекательнее.
+Десницкий говорит о ностальгии по воображаемому Советскому Союзу, стране всеобщего благополучия и больших возможностей. Те, кто не застал СССР, судят о нём по добрым комедиям, а многие из тех, кто там жил, помнят праздники и забывают об очередях и унижениях. К тому же у советского общества была общая высокая цель, даже когда люди уже не верили в её достижение. Бедность и власть богачей после перехода к рынку словно оживили советские карикатуры на капитализм и сделали прошлое ещё привлекательнее.
 
-*(77 слов)*
+*(78 слов)*
 
 > [!METHODE]
-> Pour répondre aux deux interrogatifs, nommer d'abord l'objet du regret, puis ses causes. Les films fournissent des images à ceux qui n'ont pas de souvenirs soviétiques ; la sélection des souvenirs opère chez les autres. La déception économique rend ensuite cette construction plus persuasive.
+> Pour répondre aux deux interrogatifs, nommer d'abord l'objet du regret, puis ses causes. Les films fournissent des images à ceux qui n'ont pas de souvenirs soviétiques. Certains de ceux qui ont vécu en URSS retiennent surtout les moments heureux. La déception économique renforce ensuite cette idéalisation.
 
 > [!PIEGE]
 > Les palais et les yachts ne sont pas des données biographiques. Pris au premier degré, l'exemple initial ferait de la satire son propre contresens.
@@ -402,18 +406,18 @@ Desnitski ouvre sa chronique par un souvenir manifestement fictif de richesse pe
 > Relever ce que le « je » reconnaît à l'expérience soviétique, puis ce qu'il ne veut pas revivre. Quel grief dépasse les seules conditions matérielles ?
 
 > [!INDICATION]
-> Pour la seconde moitié de la question, expliquer le passage d'un souvenir individuel à un choix collectif. Que cesse-t-on de voir quand on marche à reculons ?
+> Pour la seconde moitié de la question, prendre position sur le passage d'un souvenir individuel à un choix collectif. Quel exemple culturel permet d'éprouver son propre argument ?
 
 #### Solution
 
-Десницкий помнит, как напоминание о том, что ты советский человек, могло заставить тебя стыдиться недостойного поступка. Но сам он не променял бы возможность выбирать свой путь на уверенность в том, что его жизнь расписана до самой пенсии. За обещанием квартиры стояли десятилетия ожидания, а за внешним единодушием часто скрывался страх сказать то, что думаешь. Дело было не только в бытовых трудностях: если нельзя самому решить даже то, какую книгу читать, привычка притворяться становится условием повседневной жизни.
+Десницкий признаёт, что общая цель давала нравственный ориентир: слова «Вы же советский человек!» можно было сказать в ответ на недостойный поступок. Но сам он не променял бы возможность выбирать свой путь на уверенность в том, что его жизнь расписана до самой пенсии. За обещанием квартиры стояли десятилетия ожидания, а открыто высказывать свои мысли было невозможно. Дело было не только в бытовых трудностях: если нельзя самому решить даже то, какую книгу читать, привычка притворяться становится условием повседневной жизни.
 
-Опасно принимать отобранные памятью счастливые минуты за описание государственного строя. Можно дорожить добротой людей, которых знал в юности, не приписывая эту доброту политическому устройству страны. Иначе из вполне справедливого возмущения сегодняшним неравенством рождается ложный вывод, будто для борьбы с ним достаточно восстановить вчерашние порядки. Но ведь возвращать пришлось бы не одни праздники: вместе с ними вернулись бы и ограничения, о которых предпочли забыть. Кроме того, спор об утраченном рае мешает задать практический вопрос: что именно можно изменить сейчас? Именно поэтому автор сравнивает поклонника прошлого с человеком, который идёт спиной вперёд и не замечает ямы прямо перед собой.
+Думаю, опасность возникает, когда личные воспоминания подменяют оценку всего строя. В Германии, например, остальгия проявляется в интересе к фильмам и повседневным вещам из ГДР. Эти вещи могут быть дороги человеку, но по ним нельзя судить о том, насколько свободной была тогда жизнь. В России же из вполне справедливого возмущения сегодняшним неравенством может родиться ложный вывод, будто для борьбы с ним достаточно восстановить вчерашние порядки. Но ведь возвращать пришлось бы не одни праздники: вместе с ними вернулись бы и ограничения, о которых предпочли забыть. Кроме того, спор об утраченном рае мешает задать практический вопрос: что именно можно изменить сейчас? Именно поэтому автор сравнивает поклонника прошлого с человеком, который идёт спиной вперёд и не замечает ямы прямо перед собой.
 
-*(173 слова)*
+*(194 слова)*
 
 > [!METHODE]
-> Séparer le motif du refus personnel et le danger de l'idéalisation. « Il ne veut pas y retourner » exige des faits vécus ; « en quoi est-ce dangereux ? » exige une inférence : un souvenir heureux ne suffit pas à faire d'un régime disparu une solution aux difficultés présentes.
+> Appuyer le refus de l'auteur sur les faits qu'il raconte. Pour juger du danger de la nostalgie, annoncer sa position et développer un exemple. L'intérêt pour des objets de l'ex-RDA illustre ce qu'on peut conserver du passé sans vouloir restaurer le régime.
 
 ### Thème
 
@@ -425,7 +429,7 @@ Desnitski ouvre sa chronique par un souvenir manifestement fictif de richesse pe
 
 #### Solution
 
-Было начало июля. Мама не вернулась домой. Мы немного встревожились. Прежде она всегда предупреждала, если собиралась задержаться. Ближе к вечеру она ушла из магазина, не сказав, куда идёт. Мы позвонили дедушке. У него её не было. Мы уже начали ужинать без неё. Хлопнула входная дверь. Влетела мама, сущая фурия. Мы все сидели за столом. Мария подавала ужин.
+Было начало июля. Мама ещё не вернулась домой. Мы немного волновались. Она всегда предупреждала, если её не будет дома. Ближе к вечеру она ушла из магазина, не сказав, куда идёт. Мы позвонили дедушке. У него её не было. Мы уже начали ужинать без неё. Хлопнула входная дверь. Влетела мама, сущая фурия. Мы все сидели за столом. Мария подавала ужин.
 
 — Поль, в банке не хватает пяти миллионов (…)! Где они?
 
@@ -433,17 +437,17 @@ Desnitski ouvre sa chronique par un souvenir manifestement fictif de richesse pe
 
 — Куда ты их дел?
 
-Когда мама переходила на старые франки, это значило, что что-то стряслось. (…)
+Когда мама снова считала в старых франках, это значило, что что-то стряслось. (…)
 
 — Они мне понадобились.
 
 — Пять миллионов? На что?.. Ты что, издеваешься надо мной? Это были семейные деньги. Я хотела отдать их брату. Ему они нужны. Всё пропало!
 
 > [!METHODE]
-> *Встал* saisit le mouvement du père ; *стоял* le laisse debout, bouche ouverte. C'est l'opposition d'aspect qui restitue la photographie de la scène. Dans *не хватает пяти миллионов*, le groupe qui désigne la somme manquante est au génitif.
+> *Ещё* indique qu'au début de la scène, la famille attend toujours le retour de la mère. *Встал* saisit le mouvement du père, tandis que *стоял* le laisse debout, bouche ouverte. Dans *не хватает пяти миллионов*, le groupe qui désigne la somme manquante est au génitif.
 
 > [!PIEGE]
-> « On » désigne souvent la famille réunie, d'où *мы*, mais « on était début juillet » pose seulement une date. Les anciens francs expliquent l'alarme du narrateur : il ne faut ni convertir le montant ni substituer une monnaie russe.
+> « On était début juillet » situe la scène dans le temps. Dans les phrases où « on » désigne la famille réunie, employer *мы*. Le retour aux anciens francs indique que la mère juge la situation grave. Conserver le montant et la monnaie, et préciser qu'elle se remet à compter en anciens francs.
 
 ## Bilan
 

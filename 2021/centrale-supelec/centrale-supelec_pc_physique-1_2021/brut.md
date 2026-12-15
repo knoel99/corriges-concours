@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 4 heures, calculatrice autorisée. Ses 41 questions portent sur la mesure interférentielle de l’épaisseur d’un film de savon, le transport de la vorticité, la formation d’un écoulement moyen sous excitation sinusoïdale et l’émission périodique de tourbillons derrière un obstacle.
@@ -15,33 +17,63 @@ L’épreuve dure 4 heures, calculatrice autorisée. Ses 41 questions portent su
 ### Q1
 #### Solution
 
-Au point d’incidence sur la séparatrice $L$, on construit les deux trajets suivants, en appliquant l’égalité des angles d’incidence et de réflexion à chaque réflexion :
+Sur la figure A, le rayon incident rencontre la séparatrice $L$ en $J$. Notons $\ell_i$ la distance de $J$ au miroir $M_i$ et posons $u=\tan\theta$. Les points d’impact sur les deux miroirs sont
 
-| Voie | Premier passage sur $L$ | Miroir rencontré | Second passage sur $L$ |
-|---|---|---|---|
-| 1 | Réflexion vers le haut | $M_1$ | Transmission vers l’observation |
-| 2 | Transmission vers la droite | $M_2$ | Réflexion vers l’observation |
+$$\begin{aligned}
+A_1&=(\ell_1u,\ell_1),\\
+A_2&=(\ell_2,\ell_2u).
+\end{aligned}$$
 
-On déplie la voie 2 par symétrie par rapport à $L$. Le miroir $M_2$ est remplacé par son image $M'_2$, parallèle à $M_1$. Le rayon dirigé vers $M_1$, prolongé, est alors aussi le rayon incident sur $M'_2$. Construction dépliée, dans le cas où $M'_2$ est le plus éloigné de $J$ :
+Après réflexion sur chaque miroir, on prolonge le rayon jusqu’à la séparatrice, portée par la droite $y=x$. On note ces intersections $S_1$ et $S_2$.
+
+On trace $J\to A_1\to S_1$ et on prolonge le dernier segment par transmission. On trace $J\to A_2\to S_2$ et on réfléchit le dernier segment sur $L$. Les deux rayons sortent vers le bas et la droite, dans la direction $\sin\theta\,\vec e_x-\cos\theta\,\vec e_y$.
 
 ```text
-                         B
-M₂′ ─────────────────────●─────────────────
-                      ↗     ↘
-M₁  ───────────────●───────────↘───────────
-                 A    ↘           ↘  voie 2
+                                                        ╱
+         ───────────────────────A₁─────────M₁        ╱
+                                ·
+                              ↗  ·                ╱
+                                 ·             ╱                     M₂
+                             ·    ·         ╱                        │
+                                   ·     ╱S₂······                   │
+                            ·      ·  ╱    ·      ·····↖···          │
+                                    S₁     ·               ··········A₂
+                          ·        ╱·       ·               ·········│
+                                ╱    ·      ··   ····↗······         │
+                         ·   ╱        · ·········                    │
+                          ╱  ···········      ·                      │
+                    ····J····          ·       ·                     │
+         ······↗····                    ·      ·
+ ········           ╱                   ·       ·
+                 ╱                       ·      ·
+              ╱                           ↘ 1    ↘ 2
+           L
+```
+
+On déplie la voie 2 en réfléchissant le trajet $J\to A_2\to S_2$ par rapport à $L$. Le miroir $M_2$ est remplacé par son image $M'_2$, parallèle à $M_1$.
+
+Dans la construction dépliée, les deux rayons incidents sont portés par la même droite. La figure A donne $\ell_2>\ell_1$.
+
+```text
+                         A₂′
+M₂′ ─────────────────────●─────────────────  ↑
+                      ↗     ↘                │ e
+M₁  ───────────────●───────────↘───────────  ↓
+                  A₁  ↘           ↘  voie 2
                ↗         ↘  voie 1
         incidence commune
 ```
 
-Les émergents sont **parallèles**, mais décalés pour une incidence oblique. Si $\ell_i$ est la distance normale de $J$ au miroir $M_i$, l’épaisseur de la lame d’air équivalente est
+Les émergents sont **parallèles**, mais décalés pour une incidence oblique. L’épaisseur de la lame d’air équivalente est
 
 $$\boxed{e=|\ell_2-\ell_1|}$$
 
 ### Q2
 #### Solution
 
-Soient $A$ et $C$ les points où le rayon allant au miroir éloigné coupe le plan du miroir proche, à l’aller et au retour. Son trajet supplémentaire entre ces plans vaut $2e/\cos\theta$. Pour comparer les phases sur un même plan perpendiculaire aux émergents, il faut retrancher la projection $AC\sin\theta$, avec $AC=2e\tan\theta$. En indice 1 :
+Dans la direction incidente considérée, on raisonne sur une onde plane, comme si la source était à l’infini. Par retour inverse de la lumière, un point d’observation à l’infini définit une onde plane rétrograde. Le théorème de Malus donne alors un plan de comparaison perpendiculaire aux émergents, à partir duquel les deux parcours optiques jusqu’à l’observation sont égaux.
+
+Soient $A$ et $C$ les points où le rayon allant au miroir éloigné coupe le plan du miroir proche, à l’aller et au retour. Son trajet entre ces plans vaut $2e/\cos\theta$. Pour comparer les phases sur le plan passant par $C$, il faut retrancher la projection $AC\sin\theta$, avec $AC=2e\tan\theta$. En indice 1 :
 
 $$\delta=\frac{2e}{\cos\theta}-2e\tan\theta\sin\theta$$
 
@@ -91,9 +123,9 @@ En incidence quasi normale, les franges du coin d’air sont **localisées au vo
 
 Deux franges brillantes successives correspondent à une variation de différence de marche de $\lambda_0$. Comme $|\Delta\delta|=2n|\alpha|i$,
 
-$$\boxed{i=\frac{\lambda_0}{2n|\alpha|}=\frac{\lambda_0}{2|\alpha|}\quad(n=1)}$$
+$$\boxed{i=\frac{\lambda_0}{2|\alpha|}}$$
 
-Les franges se resserrent quand $|\alpha|$ augmente et s’écartent quand il diminue.
+On a pris $n=1$ pour l’air. Les franges se resserrent quand $|\alpha|$ augmente et s’écartent quand il diminue.
 
 **I.B — Interférences sur la lame de savon et drainage**
 
@@ -109,7 +141,7 @@ $$\boxed{\Delta\phi\simeq\frac{2\pi}{\lambda_0}\left(2ne+\frac{\lambda_0}{2}\rig
 ### Q9
 #### Solution
 
-Entre deux franges brillantes consécutives, l’épaisseur augmente toujours de $\Delta e=\lambda_0/(2n)$. Or cette augmentation se produit sur une distance verticale de plus en plus petite vers le bas. **La valeur absolue de la pente du profil d’épaisseur augmente donc vers le bas.** Un coin d’angle constant aurait des franges équidistantes ; le film s’épaissit au contraire de plus en plus vite avec la distance au sommet.
+Sur la figure 6, les franges sont presque horizontales et se resserrent vers le bas. Entre deux brillantes consécutives, l’épaisseur augmente toujours de $\Delta e=\lambda_0/(2n)$. Cet incrément se produit sur une distance verticale de plus en plus petite. **La valeur absolue de la pente moyenne du profil, mesurée entre deux franges, augmente donc vers le bas.** Un coin d’angle constant aurait des franges équidistantes.
 
 ### Q10
 #### Solution
@@ -123,14 +155,39 @@ En numérotant $m=1$ la première brillante à partir de l’épaisseur nulle, l
 
 $$e_m=\frac{\lambda_0}{2n}\left(m-\frac12\right)$$
 
-Pour tester la puissance, on trace $Y_m=\ln(m-1/2)$ en fonction de $X_m=\ln[(H-z_m)/(1\,\mathrm{cm})]$. Seule l’ordonnée à l’origine dépend des unités choisies.
+Pour tester la puissance, on trace sur le quadrillage de la figure B $Y_m=\ln(2ne_m/\lambda_0)$ en fonction de $X_m=\ln[(H-z_m)/(1\,\mathrm{cm})]$. D’après la condition de brillance, $Y_m=\ln(m-1/2)$. La loi proposée donne une droite de pente $\beta$.
 
 | $m$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | $X_m$ | −0,69 | −0,11 | 0,26 | 0,47 | 0,59 | 0,69 | 0,79 | 0,88 |
 | $Y_m$ | −0,69 | 0,41 | 0,92 | 1,25 | 1,50 | 1,70 | 1,87 | 2,01 |
 
-Les points sont proches de la droite $Y=1{,}71X+0{,}51$. **Une loi de puissance convient sur l’intervalle exploré**, avec
+Les points mesurés sont marqués par ● et la droite ajustée par ·.
+
+```text
+     Y
+     ↑
+     │                                   ··
+ 2,0 │                                 ·●
+     │                              ●·●
+     │                            ●·
+     │                          ··
+     │                       ··●
+ 1,0 │                     ●·
+     │                   ··
+     │                ···
+     │              ●·
+     │            ··
+ 0,0 │         ···
+     │       ··
+     │     ··
+     │  ●··
+−0,8 │··
+     └┬───────┬───────┬───────┬───────┬───┬→ X
+      −0,8    −0,4    0       0,4     0,8 1,0
+```
+
+Les points sont proches de la droite $Y=1{,}71X+0{,}51$. Les deux points extrêmes donnent aussi une pente d’environ $2{,}71/1{,}57\simeq1{,}73$. **Une loi de puissance convient sur l’intervalle exploré**, avec
 
 $$\boxed{\beta\simeq1{,}7}$$
 
@@ -153,7 +210,7 @@ Les trois termes sont des forces par unité de volume, en $\mathrm{N\,m^{-3}}$ :
 ### Q14
 #### Solution
 
-Pour le fluide homogène, sans viscosité ni force volumique imposée, on prend le rotationnel de l’équation d’Euler. Les gradients de $P/\rho$ et de $v^2/2$ ont un rotationnel nul. Il reste
+On néglige la viscosité et les forces volumiques autres que celles de pression. Comme la masse volumique du liquide homogène est constante, on peut écrire le terme de pression sous la forme $-\nabla(P/\rho)$ après division par $\rho$. On prend le rotationnel de la seconde forme de l’équation donnée dans l’énoncé. Les gradients de $P/\rho$ et de $v^2/2$ ont un rotationnel nul. Il reste
 
 $$\partial_t\vec\Omega=\nabla\times(\vec v\times\vec\Omega)$$
 
@@ -164,7 +221,7 @@ $$\boxed{\frac{D\vec\Omega}{Dt}=\partial_t\vec\Omega+(\vec v\cdot\nabla)\vec\Ome
 ### Q15
 #### Solution
 
-L’épaisseur, d’ordre micrométrique au plus en ordre de grandeur, est très petite devant les échelles planes ; son rapport à $H$ est de l’ordre de $2\times10^{-5}$ ou moins. Pour les mouvements à grande échelle dans le film, on néglige la vitesse normale et on décrit la vitesse dans le plan par un champ indépendant de $y$ : c’est l’approximation bidimensionnelle.
+L’épaisseur, de l’ordre du micromètre, est très petite devant les échelles dans le plan. Son rapport à $H$ est de quelques $10^{-5}$. Pour les mouvements à grande échelle dans le film, on néglige la vitesse normale et on décrit la vitesse dans le plan par un champ indépendant de $y$. C’est l’approximation bidimensionnelle.
 
 Avec $\vec v=v_x(x,z,t)\vec e_x+v_z(x,z,t)\vec e_z$, le rotationnel n’a qu’une composante, $\Omega_y=\partial_z v_x-\partial_x v_z$. Ainsi
 
@@ -228,7 +285,9 @@ $$\langle\mathcal P_J\rangle=S\int_0^\infty \frac{\sigma_0E_0^2}{2}e^{-2z/\delta
 
 $$\boxed{\langle\mathcal P_J\rangle=\frac{\sigma_0E_0^2 S\delta}{4}}$$
 
-À fréquence fixée, $\sigma_0\to\infty$ entraîne $\delta\to0$. **Les champs oscillants ne pénètrent plus dans le volume** ; le champ électrique intérieur est nul dans le conducteur parfait. Un champ magnétique statique initial n’est pas exclu. Le volume reste électriquement neutre ; un excès de charge éventuel et les courants de peau sont superficiels dans cette limite.
+À fréquence fixée, $\sigma_0\to\infty$ entraîne $\delta\to0$. Par l’équation de Maxwell–Faraday, l’amplitude du champ magnétique vaut $|k|/\omega$ fois celle du champ électrique. Ce facteur croît comme $1/\delta$. Le facteur commun $e^{-z/\delta}$ fait tendre les deux champs oscillants vers zéro à profondeur fixée si l’amplitude électrique de surface reste bornée.
+
+Le volume reste électriquement neutre. Un éventuel excès de charge se trouve donc en surface et le courant oscillant se concentre dans la couche de peau. Un champ magnétique statique initial peut subsister puisque l’équation de Maxwell–Faraday donne $\partial_t\vec B=\vec 0$ lorsque $\vec E=\vec 0$ dans le volume.
 
 ### Q20
 #### Solution
@@ -294,7 +353,7 @@ Pour $z\gg\delta$, **la vorticité est exponentiellement faible** : l’extérie
 ### Q27
 #### Solution
 
-Les tourbillons décrits s’étendent sur des longueurs grandes devant $d$. En attribuant la région de vorticité appréciable à la diffusion depuis le cylindre, conformément à la généralisation admise après Q26, sa portée, d’ordre $\delta$, doit être grande devant $d$. **Le régime modélisé est donc $\delta\gg d$**, ce que favorise la basse fréquence.
+Sur le schéma de la figure 7, les recirculations des quatre quadrants s’étendent à plusieurs rayons de la surface du disque gris, qui représente le cylindre. Dans le modèle admis après Q26, la vorticité diffusée par le cylindre a une portée d’ordre $\delta$. La grande extension de la région tourbillonnaire devant le diamètre $d$ correspond donc au **régime $\delta\gg d$**, favorisé par la basse fréquence.
 
 ### Q28
 #### Solution
@@ -323,7 +382,9 @@ Au voisinage du cylindre, on prend $L=d$. La condition suffisante sur la vitesse
 
 $$\boxed{v\ll\frac{\nu_c}{d}}$$
 
-Pour l’eau savonneuse, $\nu_c\simeq1{,}0\times10^{-6}\,\mathrm{m^2\,s^{-1}}$. La vitesse à laquelle comparer $v$ est donc $1{,}0\,\mathrm{mm\,s^{-1}}\times(1\,\mathrm{mm}/d)$. Il n’y a pas de valeur numérique de $d$ spécifiée dans le texte de cette expérience.
+Sur le schéma de la figure 7, les centres des rangées supérieure et inférieure de tourbillons sont séparés d’environ trois diamètres $d$. Sur la photo, la même séparation vaut environ un tiers de la hauteur du film. Si le schéma est représentatif des proportions et si la hauteur du film est de l’ordre de $5\,\mathrm{cm}$ comme en I.B, on estime $d\sim5\,\mathrm{mm}$.
+
+Avec $\nu_c\simeq10^{-6}\,\mathrm{m^2\,s^{-1}}$, on obtient $\nu_c/d\sim2\times10^{-4}\,\mathrm{m\,s^{-1}}$. Une vitesse de l’ordre de **$10^{-5}\,\mathrm{m\,s^{-1}}$** donne par exemple $Re\sim0{,}05$, ce qui est cohérent avec le régime recherché.
 
 ### Q31
 #### Solution
@@ -421,17 +482,17 @@ L’écart est de l’ordre de 5 % : **le modèle rend compte quantitativement d
 ### Q41
 #### Solution
 
-On assimile l’île à un obstacle de largeur $L$ **perpendiculaire au vent**, dans un écoulement plan de vitesse $U=5\,\mathrm{m\,s^{-1}}$. Soit $cU$ la vitesse d’advection des tourbillons par rapport à l’île. Avec $X\simeq10\,\mathrm{km}$, la fréquence vaut $f=cU/X$, d’où
+On assimile l’île à un obstacle de largeur $L$ **perpendiculaire au vent**, dans un écoulement plan de vitesse $U=5\,\mathrm{m\,s^{-1}}$. Soit $cU$ la vitesse d’advection des tourbillons par rapport à l’île. Comme les structures nuageuses sont entraînées par le vent, on prend $c\simeq1$ en première estimation. L’espacement $X\simeq10\,\mathrm{km}$ donne alors $f=cU/X\simeq5\times10^{-4}\,\mathrm{Hz}$ et
 
 $$L=\frac{St}{c}X$$
 
-En transposant l’hypothèse de laboratoire $c\simeq1/2$ et en prenant la limite à grand Reynolds $St\simeq0{,}2234$, on obtient $f\simeq2{,}5\times10^{-4}\,\mathrm{Hz}$ et
+La courbe de la figure 10 tend vers $St\simeq0{,}2234$ à grand Reynolds. On utilise d’abord cette valeur et on vérifie ensuite l’hypothèse.
 
-$$\boxed{L\simeq4{,}5\,\mathrm{km}}$$
+$$\boxed{L\simeq2{,}2\,\mathrm{km}}$$
 
-Le contrôle donne $Re=\rho_a UL/\eta_a\simeq1{,}6\times10^9$, ce qui justifie la branche choisie et rend la correction $0{,}3490/\sqrt{Re}$ négligeable.
+Le contrôle donne $Re=\rho_a UL/\eta_a\simeq8\times10^8$, ce qui justifie la branche choisie et rend la correction $0{,}3490/\sqrt{Re}$ négligeable.
 
-Sur la photo, la largeur transverse devrait donc représenter **environ 0,45 fois le repère de 10 km**. Le contour et le segment étalon ne sont pas mesurables sur l’extraction textuelle. L’estimation dépend aussi de l’advection supposée : avec $c\simeq1$ au lieu de $1/2$, on trouverait $2{,}2\,\mathrm{km}$. La conclusion robuste à ces deux hypothèses est une largeur de **quelques kilomètres**.
+Sur la figure 11, la tache sombre indiquée par la flèche « Île » mesure, perpendiculairement au vent, environ un quart du repère de $10\,\mathrm{km}$. Les contours visibles donnent une largeur de l’ordre de **2 à 3 km**, cohérente avec l’estimation. Transposer au vent le rapport $c\simeq1/2$ de l’expérience sur le film donnerait environ $4{,}5\,\mathrm{km}$, une valeur plus grande que la lecture de la photo.
 
 ## Bilan
 

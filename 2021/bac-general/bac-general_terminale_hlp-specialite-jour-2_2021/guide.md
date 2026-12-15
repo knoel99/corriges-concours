@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 21-HLPJ2ME2 d’Humanités, littérature et philosophie est daté du mardi 8 juin 2021. Il comporte quatre pages. L’épreuve dure quatre heures. La calculatrice et le dictionnaire sont interdits. Choisissez l’un des deux sujets, puis traitez ses deux parties sur des copies séparées. Chacune vaut 10 points.
@@ -112,10 +114,10 @@ Le plan peut suivre trois étapes. Chacune met à l’épreuve la promesse conte
 
 A quelles formes diverses de violence le narrateur est-il exposé ?
 
-**Rappel de cours.** Dans un récit à la première personne, on peut suivre le point de vue du narrateur à partir de ce qu’il voit, entend, sent ou touche. Le présent de narration donne à un événement passé l’impression de se produire sous nos yeux. Les verbes et leurs sujets grammaticaux révèlent parfois un déplacement de l’action. Un souvenir que l’on évoque peut devenir, dans la phrase suivante, un souvenir qui s’impose à nous.
+**Rappel de cours.** Dans un récit à la première personne, on peut suivre le point de vue du narrateur à partir de ce qu’il voit, entend, sent ou touche. Le présent de narration donne au lecteur l’impression qu’un événement passé se déroule sous ses yeux. Les verbes et leurs sujets grammaticaux révèlent parfois un déplacement de l’action. Un souvenir que l’on évoque peut devenir, dans la phrase suivante, un souvenir qui s’impose à nous.
 
 > [!INDICATION]
-> Suivez les lieux évoqués, de la table familiale au métro puis aux scènes du camp. Relevez dans chacun les gestes qui touchent le narrateur et les paroles qu’il entend.
+> Suivez les lieux évoqués, de la table familiale au métro puis aux scènes du camp. Quels gestes et quelles sensations le narrateur associe-t-il au camp ? Quelles paroles entend-il à table et dans le métro ?
 
 > [!INDICATION]
 > Relisez le passage à partir de « J’étais bien tranquille ». Repérez les temps des verbes, les détails sensoriels et le sujet des verbes qui évoquent une attaque.
@@ -144,7 +146,7 @@ La dernière phrase, « Mes vrais souvenirs, pas question de les sortir », marq
 | « c’est un type qui… » au début et à la reprise de l’anecdote | La reprise encadre le passage intérieur consacré au camp. Le lecteur reçoit les souvenirs au moment où les proches attendent l’épisode d’évasion. |
 | « une espèce de cinéma absurde » et « ça ne se raccorde plus » | Le vocabulaire du cinéma exprime la difficulté à faire tenir ensemble deux expériences successives dans la vie du narrateur. |
 | L’ordre de réciter *La Mendiante* et le succès à « la fin des repas de famille » | La reprise de la situation d’enfance donne au récit de l’adulte l’allure d’une prestation encore attendue de lui au dessert. |
-| « voyage » dans le dernier paragraphe | Le mot paraît léger à côté des cinquante mois de captivité. Cet écart donne à la phrase sa portée ironique. |
+| « voyage » dans l’avant-dernier paragraphe | Le mot paraît léger à côté des cinquante mois de captivité. Cet écart donne à la phrase sa portée ironique. |
 
 > [!PIEGE]
 > La brutalité du camp, le retour involontaire du souvenir et la pression des proches ont des causes et des effets distincts. Décrivez les gestes et les paroles qui permettent de comprendre chaque forme de violence. La curiosité de la famille et le succès de l’anecdote font partie de la scène.
@@ -172,7 +174,7 @@ L’expérience de la souffrance est-elle incommunicable ?
 
 Dans *La peau et les os*, le narrateur parvient à raconter une histoire de son camp qui satisfait sa famille, puis refuse de livrer ce qu’il appelle ses « vrais souvenirs ». Pourtant, le lecteur accède à une partie de ces souvenirs et à la manière dont ils s’imposent au narrateur. Cette différence oblige à préciser ce que signifie communiquer une souffrance. Le mot peut désigner le fait de faire ressentir à autrui l’épreuve même que l’on a vécue. Il peut aussi désigner l’effort pour lui faire comprendre ce qui a été subi, ce que cela a changé et la façon dont on en reste marqué.
 
-Au premier sens, l’expérience de la souffrance demeure celle de la personne qui l’éprouve. La douleur atteint un corps singulier. La souffrance peut aussi naître d’une humiliation, qui prend son sens dans l’histoire de celui qui l’a subie. Chez Hyvernaud, le froid de l’homme nu, le contact d’une main étrangère et la honte de son corps sont indissociables de sa condition de prisonnier. Quelqu’un peut comprendre ce que signifie avoir froid ou éprouver de la honte et rester étranger à la manière précise dont ces sensations se sont nouées à cet instant. Le narrateur lui-même ne retrouve pas toujours cette expérience de la même manière. À table, elle lui paraît irréelle, tandis qu’elle l’envahit à l’improviste dans le métro. Elle dépend donc aussi du moment auquel il tente de la dire. La possibilité de raconter les faits et celle d’en revivre l’épreuve obéissent à des conditions différentes.
+Au premier sens, l’expérience de la souffrance demeure celle de la personne qui l’éprouve. La douleur atteint un corps singulier. La souffrance peut aussi naître d’une humiliation, qui prend son sens dans l’histoire de celui qui l’a subie. Chez Hyvernaud, le froid de l’homme nu, le contact d’une main étrangère et la honte de son corps sont indissociables de sa condition de prisonnier. Quelqu’un peut comprendre ce que signifie avoir froid ou éprouver de la honte et rester étranger à la manière précise dont ces sensations se sont nouées à cet instant. Le narrateur lui-même ne retrouve pas toujours cette expérience de la même manière. À table, elle lui paraît irréelle, tandis qu’elle l’envahit à l’improviste dans le métro. Le souvenir s’impose donc avec le plus de force quand le narrateur ne cherche pas à le raconter. La possibilité de raconter les faits et celle d’en revivre l’épreuve obéissent à des conditions différentes.
 
 Il faut pourtant pouvoir exprimer que l’on souffre pour que d’autres nous répondent. Dans les *Recherches philosophiques* (1953, § 244), Ludwig Wittgenstein prend l’exemple d’un enfant qui se blesse et crie. Les adultes lui apprennent des mots et des phrases qui prennent le relais du cri. L’enfant emploie alors des mots compris par ceux qui l’entourent pour dire ce qu’il éprouve. Son interlocuteur peut prendre au sérieux une douleur et en comprendre certains effets, par exemple que celle-ci rend le sommeil impossible. Ce qu’il comprend a des conséquences réelles pour l’échange. Il peut demander à l’autre de préciser ce qu’il éprouve ou modifier sa conduite à son égard. La singularité d’une expérience est ainsi compatible avec le caractère commun des mots qui permettent de l’exprimer.
 

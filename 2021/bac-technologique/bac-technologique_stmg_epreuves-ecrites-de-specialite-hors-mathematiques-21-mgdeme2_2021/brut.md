@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de **Droit et Économie** du 8 juin 2021 dure quatre heures et a un coefficient de 16. Chaque partie vaut 10 points. Le candidat choisit un sujet juridique et un sujet économique, puis inscrit le numéro de chacun sur sa copie.
@@ -18,7 +20,7 @@ Les deux sujets juridiques portent sur la réparation d’un préjudice écologi
 
 La société anonyme Energymax, personne morale de droit privé, exploite des installations de transport et de stockage de pétrole. Des tiers, personnes physiques, y pénètrent et commettent un sabotage, **fait illicite susceptible d’engager leur responsabilité civile extracontractuelle**. Le sabotage provoque l’explosion de l’oléoduc, qui endommage la cuve. Celle-ci se rompt le lendemain.
 
-La détérioration des installations est un **dommage matériel subi par Energymax**. Le déversement de milliers de litres de pétrole dans la mer et sur le littoral normand cause une atteinte non négligeable à la faune, à la flore et aux écosystèmes. C’est un **préjudice écologique** au sens de l’article 1247 du Code civil. L’association SLP, personne morale, demande la réparation de cette atteinte à l’environnement. Elle en estime provisoirement le coût à 1 500 000 €.
+La détérioration des installations est un **dommage matériel subi par Energymax**. Le déversement de milliers de litres de pétrole dans la mer et sur le littoral normand cause une atteinte non négligeable à la faune, à la flore et aux écosystèmes. C’est un **préjudice écologique** au sens de l’article 1247 du Code civil. L’association de protection des animaux SLP, personne morale, demande à Energymax la réparation de cette atteinte à l’environnement. Elle en estime provisoirement le coût à 1 500 000 €. Energymax refuse de réparer les dégâts en invoquant le sabotage.
 
 ### Q2
 
@@ -28,7 +30,7 @@ L’article 1248 du Code civil ouvre l’action en réparation du préjudice éc
 
 Les articles 1246 et 1247 imposent à la personne responsable de réparer l’atteinte non négligeable à l’environnement. SLP peut invoquer la **responsabilité du fait des choses** prévue à l’article 1242. Energymax assure l’usage, la direction et le contrôle des installations en tant qu’exploitante. La cuve qu’elle a sous sa garde intervient dans la réalisation du dommage puisque sa rupture libère le pétrole responsable de la pollution. SLP peut donc établir le lien entre le fait de la chose et l’atteinte à l’écosystème sans avoir à prouver une faute de l’exploitante. Si elle établit une négligence ayant contribué à la pollution, elle peut également invoquer la responsabilité pour faute, sur le fondement des articles 1240 et 1241.
 
-Selon l’article 1249, SLP peut demander en priorité une **réparation en nature**, par exemple la dépollution et la remise en état du littoral. Si cette réparation est impossible ou insuffisante, des dommages et intérêts peuvent être alloués et affectés à la réparation de l’environnement. Ils reviennent à SLP si elle peut prendre les mesures utiles, à l’État dans le cas contraire. L’évaluation de 1 500 000 € reste à justifier, notamment par une expertise.
+Selon l’article 1249, SLP peut demander en priorité une **réparation en nature**, par exemple la dépollution et la remise en état du littoral. Si cette réparation est impossible ou insuffisante, le juge condamne le responsable à verser des dommages et intérêts affectés à la réparation de l’environnement. Ils reviennent à SLP si elle peut prendre les mesures utiles, à l’État dans le cas contraire. L’évaluation de 1 500 000 € reste à justifier, notamment par une expertise.
 
 ### Q3
 
@@ -48,7 +50,7 @@ Energymax doit aussi établir le caractère **irrésistible** de l’événement
 
 En responsabilité extracontractuelle, la réparation suppose que le dommage puisse être imputé au fait générateur retenu contre la personne poursuivie. Lorsqu’un événement échappant à son contrôle est imprévisible et irrésistible et constitue la cause exclusive du dommage, il **rompt le lien de causalité juridique** entre ce fait générateur et le dommage. La personne poursuivie est alors exonérée.
 
-En matière contractuelle, l’article 1218 du Code civil retient un mécanisme voisin. L’événement raisonnablement imprévisible lors de la conclusion du contrat, dont les effets ne peuvent être évités par des mesures appropriées, empêche le débiteur d’exécuter son obligation. L’inexécution ainsi causée peut être excusée.
+En matière contractuelle, l’article 1218 du Code civil retient un mécanisme voisin. L’événement, qui échappe au contrôle du débiteur, était raisonnablement imprévisible lors de la conclusion du contrat. Ses effets ne peuvent être évités par des mesures appropriées. Il empêche le débiteur d’exécuter son obligation. L’inexécution ainsi causée peut être excusée.
 
 ## Partie juridique — Sujet 2
 
@@ -58,7 +60,7 @@ En matière contractuelle, l’article 1218 du Code civil retient un mécanisme 
 
 M. Servolin est salarié de la SARL Berthou Luxe depuis douze ans. Il travaille comme vendeur de chaussures haut de gamme au contact de la clientèle. La société est son employeur et Mme Berthou en est la gérante. Après son divorce, le salarié arrive régulièrement en retard, ses relations avec la clientèle se dégradent et ses ventes baissent.
 
-Mme Berthou décide de rompre unilatéralement son contrat de travail et le convoque. Elle lui reproche des faits survenus hors du travail, notamment des épisodes d’ivresse dans le centre-ville et une altercation dont la presse locale fait état en le nommant. Ce sont des **faits relevant en principe de sa vie personnelle**, invoqués à l’appui d’un **licenciement pour motif personnel à caractère disciplinaire** si l’employeur entend les sanctionner comme des fautes.
+Mme Berthou décide de rompre unilatéralement le contrat de travail de M. Servolin et le convoque pour lui signifier son licenciement. Elle lui reproche des faits survenus hors du travail, notamment des épisodes d’ivresse dans le centre-ville et une altercation dont la presse locale fait état en le nommant. Ce sont des **faits relevant en principe de sa vie personnelle**, invoqués à l’appui d’un **licenciement pour motif personnel à caractère disciplinaire** si l’employeur entend les sanctionner comme des fautes.
 
 ### Q2
 
@@ -66,9 +68,11 @@ Mme Berthou décide de rompre unilatéralement son contrat de travail et le conv
 
 M. Servolin peut invoquer le **droit au respect de sa vie privée** protégé par l’article 8 de la Convention européenne des droits de l’homme et l’article 9 du Code civil. En vertu de l’article L. 1121-1 du Code du travail, toute restriction à ses libertés doit être justifiée par la nature de la tâche et proportionnée au but recherché. L’article L. 1232-1 exige une cause réelle et sérieuse pour tout licenciement pour motif personnel. Un fait survenu en dehors du travail peut justifier une sanction disciplinaire s’il révèle un manquement à une obligation découlant du contrat ou si les circonstances établissent son rattachement à la vie professionnelle.
 
-Les sorties et l’altercation reprochées ont lieu hors du temps et du lieu de travail. L’article de presse établit leur publicité locale. Pour les sanctionner, l’employeur doit établir un lien avec les fonctions du salarié ou une obligation professionnelle. La gérante exprime une crainte pour l’image du magasin, alors qu’un éventuel licenciement non disciplinaire supposerait un trouble objectif et suffisamment sérieux pour l’entreprise. Le salarié peut faire valoir ses douze ans d’ancienneté et la qualité de son travail jusqu’à la période récente. La baisse des ventes, prise isolément, ne caractérise pas une faute.
+Les sorties et l’altercation reprochées ont lieu hors du temps et du lieu de travail. L’article de presse cite M. Servolin à propos d’une bagarre, sans établir de lien avec son travail. Pour sanctionner ces faits, l’employeur doit établir un lien avec les fonctions du salarié ou une obligation professionnelle. La gérante exprime une crainte pour l’image du magasin, alors qu’un éventuel licenciement non disciplinaire supposerait un trouble objectif et suffisamment sérieux pour l’entreprise. Le salarié peut faire valoir ses douze ans d’ancienneté et la qualité de son travail jusqu’à la période récente. La baisse des ventes, prise isolément, ne caractérise pas une faute.
 
 **M. Servolin peut saisir le conseil de prud’hommes pour contester la cause réelle et sérieuse de son licenciement** si celui-ci repose sur les seuls faits personnels décrits.
+
+Il peut aussi contester la **régularité de la procédure** si Mme Berthou l’a convoqué uniquement pour lui annoncer une décision déjà prise. Avant de décider, l’employeur doit le convoquer à un entretien préalable pour lui exposer les motifs envisagés et recueillir ses explications (articles L. 1232-2 et L. 1232-3 du Code du travail).
 
 ### Q3
 
@@ -124,7 +128,11 @@ L’annexe 4 compare le revenu annuel en euros par unité de consommation en Fra
 | 10 % les plus aisés | 73 130 € | 56 490 € | −16 640 €, soit −22,8 % |
 | Ensemble | 26 240 € | 24 390 € | −1 850 €, soit −7,1 % |
 
-Les plus modestes reçoivent 6 960 € de prestations pour 130 € de prélèvements. Les plus aisés acquittent 16 810 € de prélèvements et reçoivent 170 € de prestations. Ainsi, **le rapport entre le revenu moyen des deux groupes extrêmes passe d’environ 22,2 à 5,6**. L’écart en euros diminue aussi, de 69 840 € à 46 380 €.
+Les plus modestes reçoivent 6 960 € de prestations pour 130 € de prélèvements. Les plus aisés acquittent 16 810 € de prélèvements et reçoivent 170 € de prestations.
+
+Les variations sont calculées à partir des lignes A et B de l’annexe 4. Pour les plus modestes et pour l’ensemble, l’écart de 10 € entre la variation du revenu et le solde des transferts peut s’expliquer par les arrondis.
+
+Ainsi, **le rapport entre le revenu moyen des deux groupes extrêmes passe d’environ 22,2 à 5,6**. L’écart en euros diminue aussi, de 69 840 € à 46 380 €.
 
 ### Q5
 
@@ -156,7 +164,7 @@ $$S_{2019} = -58{,}9$$
 
 #### Solution
 
-Un **investissement direct à l’étranger (IDE)** consiste à créer, acquérir ou prendre une participation dans une entreprise d’un autre pays pour exercer une influence durable sur sa gestion (annexe 3). Les flux entrants sont les investissements des non-résidents en France. Les flux sortants sont les investissements des résidents français à l’étranger.
+Un **investissement direct à l’étranger (IDE)** consiste à créer ou à racheter une entreprise à l’étranger, ou à prendre une participation dans son capital pour exercer une influence durable sur sa gestion (annexe 3). Les flux entrants sont les investissements des non-résidents en France. Les flux sortants sont les investissements des résidents français à l’étranger.
 
 D’après le graphique de l’annexe 2, les deux flux fluctuent. Les flux entrants sont de l’ordre de 3 milliards de dollars américains en 2014 et de 45 milliards en 2015. Ils repartent d’environ 23 milliards en 2016 et s’élèvent à environ 44 milliards en 2019. Les sortants atteignent un pic d’environ 102 milliards en 2018 et retombent autour de 30 milliards en 2019. Ils dépassent les entrants pendant la plupart des années représentées. Les exceptions sont 2013 et 2019.
 
@@ -168,7 +176,7 @@ D’après le graphique de l’annexe 2, les deux flux fluctuent. Les flux entra
 
 D’après l’annexe 4, la France dispose d’**infrastructures de qualité**, qui facilitent le transport et l’organisation de la production, et d’une électricité à coût compétitif. La formation de la main-d’œuvre, notamment celle des ingénieurs, favorise l’installation de centres de recherche et développement. La baisse des cotisations sociales des entreprises en 2019 réduit le coût du travail et renforce l’attractivité pour certaines implantations.
 
-L’article de janvier 2020 indique que la France devance alors l’Allemagne en nombre de projets d’investissement étrangers. Cette mesure illustre son attractivité pour les investisseurs à la période étudiée.
+L’article de janvier 2020 indique que produire en France coûte alors moins cher qu’en Allemagne. La France devance aussi l’Allemagne en nombre de projets d’investissement étrangers. Cette mesure illustre son attractivité pour les investisseurs à la période étudiée.
 
 ### Q4
 

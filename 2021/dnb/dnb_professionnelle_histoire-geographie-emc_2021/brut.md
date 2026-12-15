@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et vaut 50 points. Elle porte sur l’attractivité rurale de la Nièvre en géographie, sur l’extermination des Juifs et des Tziganes et les repères du premier XXe siècle en histoire, puis sur l’égalité en droits en enseignement moral et civique. L’annexe d’histoire est à joindre à la copie.
@@ -38,7 +40,7 @@ L’épreuve dure 2 heures et vaut 50 points. Elle porte sur l’attractivité r
 
 #### Solution
 
-Pour promouvoir la Nièvre, l’affiche montre **une famille de deux adultes et deux jeunes enfants au bord de l’eau**, dans un cadre boisé. Une femme se tient les pieds dans l’eau avec le plus petit enfant dans les bras. Un homme accroupi tient l’autre enfant près de lui. Deux petits bateaux en papier flottent devant eux, dans cette scène de jeu en famille.
+Pour promouvoir la Nièvre, l’affiche montre **une famille de deux adultes et deux jeunes enfants au bord de l’eau**, dans un cadre boisé. Une femme se tient les pieds dans l’eau avec le plus petit enfant dans les bras. Un homme accroupi tient l’autre enfant près de lui. De petits bateaux en papier flottent devant eux, dans cette scène de jeu en famille.
 
 ### Q5
 

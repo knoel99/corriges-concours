@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème démontre le théorème de De Moivre-Laplace à partir de la formule de Stirling. L’étude de la plus grande masse binomiale fournit un majorant ; celle des masses au voisinage de la moyenne fait apparaître la fonction $\Phi(t)=e^{-t^2/2}/\sqrt{2\pi}$. Le passage des masses aux probabilités d’intervalles se fait par intégration.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le 4 mai 2021, HEC Paris a proposé aux candidats de la BCE de contracter **un seul texte en trois heures** (sujet 303). La consigne fixe la longueur à **400 mots, avec une tolérance de 5 %**, soit **380 à 420 mots**. Il faut marquer chaque tranche de 50 mots et inscrire le total en fin de copie. La rédaction doit rester impersonnelle, restituer les idées essentielles et faire apparaître leurs articulations. L’épreuve se déroule sans document d’appui, sans calculatrice ni matériel électronique.
@@ -46,13 +48,13 @@ Le début et la fin se répondent. Le premier jour, l’enfant a changé avant d
 
 ## Plan détaillé
 
-Deux tournants guident le découpage. À la page 2 du sujet, Gusdorf étend l’expérience de la première rentrée aux suivantes. Au début de la page 4, il cherche ce que signifie l’autorité ainsi reconnue.
+Deux tournants guident le découpage. À la page 2 du sujet, Gusdorf étend l’expérience de la première rentrée aux suivantes. À la fin de la page 3, il part de l’apparente banalité de la séance inaugurale pour interroger le sens de son rituel.
 
 | Mouvement | Repères de lecture | Travail de contraction | Mots visés | Cumul |
 |---|---|---|---:|---:|
-| I | P. 1-2, du début à l’oubli de la première classe | Montrer ce qui manque à la récitation et se produit dès la première matinée | 118 | 118 |
-| II | P. 2-3, à partir de « Il est vrai que le privilège inaugural » | Relier le jugement de la classe, les limites des méthodes et le premier commandement | 132 | 250 |
-| III | P. 4-5, de « Reste à élucider » à la fin | Passer du silence de la classe à l’interrogation de chacun sur soi | 150 | 400 |
+| I | P. 1-2, du début à l’oubli de la première classe | Montrer ce qui manque à la récitation et se produit dès la première matinée | 117 | 117 |
+| II | P. 2-3, à partir de « Il est vrai que le privilège inaugural » | Relier le jugement de la classe, les limites des méthodes et le premier commandement | 133 | 250 |
+| III | P. 3-5, de « Une certaine pédagogie technique et rationnelle » à la fin | Passer de la portée du rituel de la classe à l’interrogation de chacun sur soi | 167 | 417 |
 
 ### Partie I — Que change la première matinée d’école ?
 
@@ -64,14 +66,14 @@ Deux tournants guident le découpage. À la page 2 du sujet, Gusdorf étend l’
 
 #### Solution
 
-- **I.1 — Rendre l’ironie sensible.** L’éloge du manuel se retourne contre la conception de l’enseignement qui rendrait le maître superflu. Le livre, la radio et l’horloge parlante illustrent la possibilité de répéter indéfiniment le même discours. La voix enregistrée suffit à rendre cette idée. Dans le résumé, une exclamation fait miroiter les économies possibles. La question qui suit invite à mesurer ce qu’elles coûteraient à l’éducation.
-- **I.2 — Garder les deux moments de la matinée.** Entre le départ et le retour, l’enfant a quitté la protection exclusive de sa famille et rencontré ses semblables. Le contraste entre la brièveté de l’expérience et son effet irréversible explique pourquoi la scène importe. Le soulagement des parents et le souci du maître de mettre la classe en ordre ont le même effet. Tous passent à côté de ce que vit l’enfant. La formule « les préoccupations des adultes » réunit donc ces deux réactions.
+- **I.1 — Rendre l’ironie sensible.** L’éloge du manuel se retourne contre la conception de l’enseignement qui rendrait le maître superflu. Le livre, la radio et l’horloge parlante illustrent la possibilité de répéter indéfiniment le même discours. La voix enregistrée suffit à rendre cette idée. Dans le résumé, une exclamation fait miroiter les économies possibles. Le fait qu’aucun gouvernement n’ait choisi cette solution malgré l’économie promise signale les limites du modèle. L’apprentissage pendant le sommeil pousse l’hypothèse jusqu’à l’absurde.
+- **I.2 — Garder les deux moments de la matinée.** Entre le départ et le retour, l’enfant a quitté la protection exclusive de sa famille et rencontré ses semblables. Le contraste entre la brièveté de l’expérience et son effet irréversible explique pourquoi la scène importe. Le soulagement des parents et le souci du maître de mettre la classe en ordre ont le même effet. Tous passent à côté de ce que vit l’enfant. La formule « les soucis des adultes » réunit ces deux réactions. Le souvenir s’efface alors même que la rencontre annonce toute la formation à venir.
 
-**Passage rédigé · 118 mots**
+**Passage rédigé · 117 mots**
 
-Enseigner suppose un dialogue. Pourtant, les théories pédagogiques juxtaposent le plus souvent deux monologues. Le maître expose, l’élève récite. Quelle économie si une seule voix enregistrée instruisait ainsi tout un pays ! Mais que resterait-il de l’éducation si chacun pouvait apprendre en dormant de quoi réussir tous ses examens ? // (50) Le prestige social des diplômes fait oublier que les matières enseignées servent de prétexte à une rencontre décisive.
+Enseigner suppose un dialogue. Pourtant, les théories pédagogiques le réduisent souvent à deux monologues. Le maître expose, l’élève récite. Quelle économie si une seule voix enregistrée instruisait tout un pays ! Or aucun gouvernement ne s’y est risqué. L’éducation disparaîtrait, réduite à de simples leçons apprises en dormant. // (50) Les diplômes ont une valeur sociale, mais les matières enseignées servent de prétexte à une rencontre décisive.
 
-Le premier matin d’école, l’enfant quitte la sécurité du foyer. À midi, sans avoir rien appris, il rentre changé à jamais. Il lui faut désormais se découvrir et découvrir autrui. // (100) Son désarroi, les préoccupations des adultes, puis l’habitude et l’oubli voilent la portée de cette initiation.
+Le premier matin d’école, l’enfant quitte la sécurité du foyer. À midi, sans avoir rien appris, il rentre changé à jamais. Il lui faut désormais se découvrir et découvrir autrui. Son // (100) désarroi, les soucis des adultes et l’oubli voilent ce premier contact, qui annonce toute son éducation.
 
 ### Partie II — Comment la classe décide-t-elle de l’autorité du maître ?
 
@@ -85,13 +87,13 @@ Le premier matin d’école, l’enfant quitte la sécurité du foyer. À midi, 
 
 - **II.1 — Distinguer deux sources d’autorité.** La fonction du premier instituteur suffit à lui assurer le respect de l’enfant. Avec l’expérience, les élèves peuvent accorder leur confiance à des degrés divers ou la refuser. La manière dont ils accueillent le professeur agit en retour sur sa façon de leur parler.
 - **II.2 — Expliquer le détour par les méthodes.** Un professeur chahuté s’en prend aux programmes, un autre attribue sa réussite à son procédé. Tous deux négligent la relation singulière dont dépend le résultat. Pour abréger la comparaison avec l’économie classique, on peut supprimer la mention de l’*homo œconomicus* en gardant la critique du modèle abstrait. Un professeur moyen face à une classe de niveau moyen n’existe que dans la théorie.
-- **II.3 — Retenir la preuve fournie par le récit.** L’officier détient déjà le commandement en droit. En fait, il ignore encore si le groupe lui obéira. La première obéissance crée un précédent. L’analogie éclaire le risque couru par le maître. Elle atteint sa limite dès que le silence se fait. Que signifie ce silence pour la classe ?
+- **II.3 — Saisir la portée du récit.** La hiérarchie soutient l’officier, qui ignore encore si le groupe lui obéira. La première obéissance crée un précédent. L’analogie éclaire le risque couru par le maître. Le rituel scolaire engage aussi l’attente de vérité et d’humanité que la classe place en lui.
 
-**Passage rédigé · 132 mots**
+**Passage rédigé · 133 mots**
 
-Chaque rentrée renouvelle l’épreuve. L’élève s’interroge sur ses chances et jauge son maître. L’autorité, d’abord attachée à la fonction, dépend désormais du libre assentiment de la classe. // (150) Le premier échange de regards scelle un pacte tacite qui règle la vie commune et infléchit la parole du maître autant que l’écoute des élèves.
+Chaque rentrée renouvelle l’épreuve. L’élève s’interroge sur ses chances et jauge son maître. L’autorité, d’abord attachée à la fonction, dépend désormais du libre assentiment de la classe. Le // (150) premier échange de regards scelle un pacte tacite qui règle la vie commune et infléchit la parole du maître autant que l’écoute des élèves.
 
-La meilleure méthode échoue avec un professeur chahuté, la plus rudimentaire peut réussir avec un maître estimé. Invoquer les méthodes offre un commode alibi. // (200) La pédagogie imagine un maître moyen devant une classe de niveau moyen. Elle explique tout après coup sans guère aider à agir ni à prévoir. Comme l’officier donnant son premier ordre, le professeur doit affronter seul le groupe. La première obéissance, que nul titre ne garantit, engage l’avenir. // (250)
+La meilleure méthode échoue avec un professeur chahuté, la plus rudimentaire peut réussir avec un maître estimé. Invoquer les méthodes offre un commode alibi. La // (200) pédagogie imagine un maître moyen devant une classe de niveau moyen. Elle explique tout après coup sans guère aider à agir ni à prévoir. Comme l’officier, le professeur affronte seul le groupe. La hiérarchie appuie le premier ordre sans en garantir l’exécution. La première obéissance engage l’avenir. // (250)
 
 ### Partie III — Pourquoi le dialogue met-il aussi le professeur à l’épreuve ?
 
@@ -104,18 +106,18 @@ La meilleure méthode échoue avec un professeur chahuté, la plus rudimentaire 
 #### Solution
 
 - **III.1 — Interpréter le geste de la classe.** L’auditoire d’un orateur peut protester ou sortir. Les élèves participent à l’élaboration de la parole qui les forme. Ils attribuent au professeur une infaillibilité que leurs parents ont perdue à leurs yeux. Le professeur sait qu’il peut se tromper. En se levant, la classe rend hommage à l’idéal qu’il représente, même si sa personne la déçoit.
-- **III.2 — Relier les deux inquiétudes.** Le souvenir de l’amphithéâtre donne au professeur la place occupée d’abord par l’enfant devant la porte de l’école. La référence à Hofmannsthal précise le risque de toute rencontre, celui d’en sortir transformé. Le recours à Heidegger éclaire le sens de *métaphysique* dans ce passage. Celui qui interroge est aussi celui sur qui porte l’interrogation.
+- **III.2 — Relier les deux inquiétudes.** Devant l’amphithéâtre, le professeur s’interroge sur les attentes des étudiants et sur les siennes. Son inquiétude fait écho à celle de l’enfant devant la porte de l’école. La référence à Hofmannsthal précise le risque de toute rencontre, celui d’en sortir transformé. Le recours à Heidegger éclaire le sens de *métaphysique* dans ce passage. Celui qui interroge est aussi celui sur qui porte l’interrogation.
 - **III.3 — Respecter la concession finale.** Des horaires communs sont indispensables à la vie de l’école. Ils peuvent réunir des personnes à heure fixe, sans assurer que l’échange les transformera. L’écart entre le cours prévu et la rencontre possible explique à la fois la nécessité de l’organisation scolaire et les limites de son pouvoir éducatif.
 
-**Passage rédigé · 150 mots**
+**Passage rédigé · 167 mots**
 
-Mais que signifie le silence qui s’établit alors ? La parole du maître s’élabore avec la classe qu’elle forme. Un public adulte peut contester un orateur. Les enfants attendent du maître la vérité et lui prêtent l’infaillibilité jadis reconnue aux parents. Comment avouer ses limites sans déchoir ? // (300) En se levant, les élèves saluent en tout maître, même médiocre, le garant d’un idéal d’humanité. De la maternelle à l’université, chaque leçon ranime une attente qu’aucune ne saurait combler.
+La banalité du premier cours masque un rituel qui dépasse l’épreuve de force. La parole du maître s’élabore avec la classe qu’elle forme. Un public adulte peut contester un orateur. Les enfants attendent du maître la vérité et lui prêtent l’infaillibilité jadis reconnue aux parents. Comment // (300) avouer ses limites sans déchoir ? En se levant, les élèves saluent en tout maître, même médiocre, le garant d’un idéal d’humanité. De la maternelle à l’université, chaque leçon ranime une attente qu’aucune ne saurait combler.
 
-Le professeur hésite parfois au seuil de l’amphithéâtre. Un seul mot peut bouleverser deux existences. // (350) Chacun devient pour lui-même une question. Cette épreuve métaphysique justifie les larmes de l’écolier.
+Au seuil de l’amphithéâtre, le professeur s’inquiète de ce // (350) que chacun attend de l’autre. Un échange peut bouleverser une vie et conduire chacun à s’interroger sur soi. Cette épreuve métaphysique justifie les larmes de l’écolier.
 
-Les horaires, indispensables, permettent cette rencontre sans la garantir. L’éducation passe par l’enseignement, mais s’accomplit parfois sans lui, voire malgré lui. Les leçons s’oublient. Demeure la conscience de soi lentement conquise. // (400)
+Les horaires, indispensables, ménagent la possibilité du dialogue entre maître et élève. L’éducation passe par l’enseignement, mais s’accomplit // (400) parfois sans lui, voire malgré lui. Les leçons s’oublient. Demeure la conscience de soi lentement conquise.
 
-*(400 mots)*
+*(417 mots)*
 
 ## Pièges à éviter
 
@@ -133,4 +135,4 @@ Les horaires, indispensables, permettent cette rencontre sans la garantir. L’�
 > [!METHODE]
 > **Rappel de cours — la valeur d’un exemple.** Essayer de supprimer l’exemple et de relire l’enchaînement. L’horloge parlante peut disparaître dès que l’enregistrement est évoqué. Si l’on retire la première matinée d’école, il manque en revanche la preuve qu’une formation a commencé avant toute acquisition mesurable.
 
-Le décompte reste continu. L’apostrophe sépare les mots, le trait d’union les réunit. On compte donc deux mots pour *l’élève* et un pour *lui-même*. Le premier mouvement s’achève au mot 118. Il faut encore 32 mots pour atteindre le repère 150, après *classe*. Les huit repères tombent après *examens*, *autrui*, *classe*, *alibi*, *avenir*, *déchoir*, *existences* et *conquise*. Le total est de **400 mots**.
+Le décompte reste continu d’un mouvement à l’autre. Dans cette contraction, une forme élidée comme *l’élève* compte pour deux mots. Le premier mouvement s’achève au mot 117. Il faut encore 33 mots pour atteindre le repère 150. Le huitième repère se place après *accomplit*. Il reste alors 17 mots à compter.

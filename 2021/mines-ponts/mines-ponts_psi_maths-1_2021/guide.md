@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans ce problème de 3 heures sans calculatrice, on forme une moyenne empirique alors que les variables que l’on additionne n’ont pas d’espérance finie. Que peut-on encore calculer ? L’idée est de prendre l’espérance d’une **fonction bornée** de la moyenne, ici le cosinus, plutôt que celle de la moyenne elle-même.
@@ -68,28 +70,27 @@ La condition $(D_\alpha)$ porte sur la probabilité de **dépasser ou atteindre*
 
 ### Q3
 > [!INDICATION]
-> Pour un entier positif $m$, compter les seuils entiers $k\ge1$ tels que $m\ge k$. Exploiter ce comptage dans la somme qui définit l’espérance de $|X|$.
+> Pour un entier positif $m$, compter, parmi les $K$ premiers seuils entiers, ceux que l’on atteint avec la valeur $m$. Comparer ce nombre à $m$.
 
 > [!INDICATION]
-> Une fois l’espérance exprimée à l’aide des queues de la loi, utiliser une série de référence. Pour le carré, chercher une comparaison valable sur les entiers.
+> Comparer les sommes partielles des probabilités de queue à celles d’une série de référence. Pour le carré, chercher une comparaison valable sur les entiers.
 
 #### Solution
 
-Posons $N=|X|$ et $p_m=\mathbb P(N=m)$. Une observation égale à $m$ est comptée une fois au seuil $1$, une fois au seuil $2$, et ainsi de suite jusqu’au seuil $m$. Cette observation explique l’identité suivante, où l’on peut intervertir les sommes par positivité :
+Posons $N=|X|$ et $p_m=\mathbb P(N=m)$. Fixons un entier $K\ge1$. Une observation égale à $m$ est comptée à chacun des seuils de $1$ à $\min(m,K)$. Comme la somme sur les seuils est finie, on peut écrire
 $$
 \begin{aligned}
-\mathbb E(N)
-&=\sum_{m=0}^{\infty}mp_m\\
-&=\sum_{k=1}^{\infty}\sum_{m=k}^{\infty}p_m\\
-&=\sum_{k=1}^{\infty}\mathbb P(N\ge k).
+\sum_{k=1}^{K}\mathbb P(N\ge k)
+&=\sum_{k=1}^{K}\sum_{m=k}^{\infty}p_m\\
+&=\sum_{m=0}^{\infty}\min(m,K)\,p_m.
 \end{aligned}
 $$
-L’identité vaut aussi si les deux membres sont infinis. D’après $(D_\alpha)$, la probabilité au seuil $k$ est équivalente à $\alpha/k$, avec $\alpha>0$. La série des queues diverge donc et $\mathbb E(|X|)=+\infty$. Par Q1, $X$ n’est pas d’espérance finie.
+D’après $(D_\alpha)$, la probabilité au seuil $k$ est équivalente à $\alpha/k$, avec $\alpha>0$. La somme des $K$ premières probabilités de queue tend donc vers $+\infty$. Si la série $\sum_{m\ge0}mp_m$ convergait, sa somme majorerait ces sommes partielles pour tout $K$ puisque $\min(m,K)\le m$. Cette série diverge donc. Par Q1, **$X$ n’est pas d’espérance finie**.
 
-Enfin, pour tout entier naturel $m$, on a $m^2\ge m$, y compris pour $m=0$. Ainsi $X^2\ge |X|$ et **$\mathbb E(X^2)=+\infty$**.
+Enfin, pour tout entier naturel $m$, on a $m^2\ge m$, y compris pour $m=0$. La série $\sum_{m\ge0}m^2p_m$ diverge par comparaison, donc **$X^2$ n’est pas d’espérance finie**.
 
 > [!PIEGE]
-> C’est $\mathbb E(|X|)$ qui vaut $+\infty$. On ne peut pas en déduire que $\mathbb E(X)=+\infty$, ni compenser des termes de signes opposés pour attribuer à $X$ une espérance finie.
+> La série qui définit l’espérance de $|X|$ diverge vers $+\infty$. Une compensation entre termes de signes opposés ne suffit pas à satisfaire le critère de convergence absolue pour $X$.
 
 ### Q4
 > [!INDICATION]
@@ -176,11 +177,11 @@ On a ainsi directement **l’inégalité stricte**, y compris à l’extrémité
 
 #### Solution
 
-Introduisons la fonction continue $\rho(t)=(1-t)/|1-tz|$. La question précédente assure $\rho(t)<1$ sur $]0,1]$, tandis que $\rho(0)=1$. Ainsi $\rho(t)^n\to0$ pour tout $t>0$. Comme $0\le\rho^n\le1$ et que la constante $1$ est intégrable sur $[0,1]$, le théorème de convergence dominée donne
+Introduisons la fonction continue $\rho(t)=(1-t)/|1-tz|$. La question précédente assure $\rho(t)<1$ sur $]0,1]$, tandis que $\rho(0)=1$. La limite simple de $\rho^n$ vaut donc $1$ en $0$ et $0$ sur $]0,1]$. Elle est continue par morceaux et son intégrale est nulle. Comme $0\le\rho^n\le1$ et que la constante $1$ est intégrable sur $[0,1]$, le théorème de convergence dominée donne
 $$\int_0^1\left|\frac{1-t}{1-tz}\right|^n\,dt\longrightarrow0.$$
-Le point $0$ ne modifie pas la valeur de l’intégrale. Cette majoration contrôle aussi l’intégrale de la puissance complexe sans module.
+Cette majoration contrôle aussi l’intégrale de la puissance complexe sans module.
 
-Pour traiter le dénominateur à la puissance $n+1$, posons $m_z=\min_{0\le t\le1}|1-tz|$. Ce minimum existe et est strictement positif par continuité, compacité et Q6. On a
+Pour traiter le dénominateur à la puissance $n+1$, posons $m_z=\min_{0\le t\le1}|1-tz|$. La fonction $t\mapsto|1-tz|$ est continue sur le segment $[0,1]$ et elle est strictement positive d’après Q6, donc son minimum est atteint et strictement positif. On a
 $$
 \begin{aligned}
 \left|\frac{z^{n+1}(1-t)^n}{(1-tz)^{n+1}}\right|
@@ -216,7 +217,9 @@ $$\boxed{\sum_{k=1}^{\infty}\frac{z^k}{k}=L(1).}$$
 
 L’exponentielle $t\mapsto e^{it}$, le produit, l’addition et le module sont continus. Ainsi $\gamma$ est continue sur $\mathbb R^2$.
 
-Fixons $a\in]0,\pi[$ et posons $K_a=[-a,a]\times[0,1]$. Si $1+ue^{it}=0$ sur ce rectangle, le passage aux modules donne $u=1$, puis l’équation devient $e^{it}=-1$. Les solutions en $t$ sont des multiples impairs de $\pi$, dont aucun n’appartient à $[-a,a]$. La fonction $\gamma$ est donc strictement positive sur $K_a$. Comme elle y atteint son minimum,
+Fixons $a\in]0,\pi[$ et posons $K_a=[-a,a]\times[0,1]$. Si $1+ue^{it}=0$ sur ce rectangle, le passage aux modules donne $u=1$, puis l’équation devient $e^{it}=-1$. Les solutions en $t$ sont des multiples impairs de $\pi$, dont aucun n’appartient à $[-a,a]$. La fonction $\gamma$ est donc strictement positive sur $K_a$.
+
+Ce rectangle est borné puisque ses coordonnées le sont. Il est fermé car, dans toute suite convergente de points du rectangle, chaque coordonnée a sa limite dans le segment fermé correspondant. Par le théorème des bornes atteintes, $\gamma$ atteint son minimum sur $K_a$, donc
 $$\boxed{m_a:=\min_{(t,u)\in K_a}|1+ue^{it}|>0.}$$
 C’est bien un minorant valable simultanément pour tous les points du rectangle.
 
@@ -265,7 +268,12 @@ En développant $e^{it/2}$ en cosinus et sinus, on lit
 $$\boxed{F'(t)=-\frac12\tan(t/2)+\frac i2.}$$
 
 Sur l’intervalle considéré, le cosinus du demi-angle est strictement positif. On peut donc prendre son logarithme réel : la dérivée de $\ln(\cos(t/2))$ est précisément $-\tfrac12\tan(t/2)$. La partie imaginaire de $F'$ est constante. Pour déterminer la constante d’intégration, calculons
-$$F(0)=\int_0^1\frac{du}{1+u}=\ln 2.$$
+$$
+\begin{aligned}
+F(0)&=\int_0^1\frac{du}{1+u}\\
+&=\ln 2.
+\end{aligned}
+$$
 Il en résulte
 $$\boxed{F(t)=\ln\bigl(2\cos(t/2)\bigr)+\frac{it}{2}\qquad(-\pi<t<\pi).}$$
 
@@ -367,8 +375,8 @@ $$\boxed{\Phi_X(t)=1+\sum_{n=1}^{\infty}R_n\bigl[\cos(nt)-\cos((n-1)t)\bigr].}$$
 
 Écrivons $R_n=\alpha/n+d_n$ pour $n\ge1$. L’hypothèse de dispersion dit précisément que $d_n=O(n^{-2})$, donc $\sum_{n\ge1}|d_n|$ converge. Puisque $|e^{int}|=1$, la série
 $$H(t)=\sum_{n=1}^{\infty}d_ne^{int}$$
-converge normalement sur $\mathbb R$. Les termes étant continus, sa somme est continue, notamment en $t=0$. On obtient
-$$\boxed{\lim_{t\to0^+}H(t)=C,\qquad C:=\sum_{n=1}^{\infty}d_n\in\mathbb R.}$$
+converge normalement sur $\mathbb R$. Les termes étant continus, sa somme est continue, notamment en $t=0$. Posons $C=\sum_{n=1}^{\infty}d_n$. On obtient
+$$\boxed{\lim_{t\to0^+}H(t)=C.}$$
 Le caractère réel de $C$ vient du fait que tous les $d_n$ sont réels.
 
 À présent, prenons $0<t<2\pi$. La partie $\alpha/n$ donne deux séries convergentes par Q13 ; la partie $d_n$ donne deux séries absolument convergentes. La décomposition est donc licite et donne
@@ -467,7 +475,7 @@ $$\Phi_{X_1}(t/n)=1-\frac{c|t|}{n}+o(1/n).$$
 Ici, le reste est bien $o(1/n)$ car $|t|$ est une constante. La base tend vers $1$ et est donc strictement positive pour $n$ assez grand. Si l’on note $u_n=\Phi_{X_1}(t/n)-1$, on a $u_n=O(1/n)$. La formule $\ln(1+u_n)=u_n+O(u_n^2)$ donne alors
 $$n\ln\bigl(\Phi_{X_1}(t/n)\bigr)=-c|t|+o(1).$$
 Par continuité de l’exponentielle et par Q20,
-$$\boxed{\lim_{n\to\infty}\Phi_{M_n}(t)=e^{-c|t|}=\exp\left(-\frac{\pi\alpha |t|}{2}\right).}$$
+$$\boxed{\lim_{n\to\infty}\Phi_{M_n}(t)=\exp\left(-\frac{\pi\alpha |t|}{2}\right).}$$
 Le raisonnement s’applique à chaque $t$ fixé : c’est exactement la **convergence simple**.
 
 ### Q22

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 7 juin 2021 dure trois heures. Elle porte sur le chauffage d’un four, la motorisation d’un volet de piscine, des questions indépendantes de mathématiques et, au choix, le traitement de l’eau ou un casque à réduction de bruit.
@@ -543,7 +545,7 @@ $$
 
 #### Solution
 
-Sur le graphe de la page 15, on repère les fréquences où la courbe du niveau avec casque en mode passif passe sous celle du niveau sans casque. **Une atténuation apparaît d’environ 25 à 60 Hz, surtout sous 40 Hz, puis à partir d’environ 350 Hz et jusqu’à la fin du tracé.** Dans cette seconde plage, le gain devient net au-delà d’environ 500 Hz.
+Sur le graphe de la page 15, on repère les fréquences où la courbe du niveau avec casque en mode passif passe sous celle du niveau sans casque. **Les deux principales plages d’atténuation vont d’environ 25 à 60 Hz et d’un peu plus de 300 Hz jusqu’à la fin du tracé.** Le gain est surtout net sous 40 Hz et au-delà d’environ 500 Hz. Vers 80 Hz, il reste inférieur à 1 dB.
 
 ### Q3.2
 

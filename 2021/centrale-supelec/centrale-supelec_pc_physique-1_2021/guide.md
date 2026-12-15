@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment une photographie de franges renseigne-t-elle sur un écoulement ? Deux usages de l’image sont à distinguer : les positions des franges permettent de **mesurer l’épaisseur** du film ; les variations de cette épaisseur permettent ensuite de **visualiser les tourbillons**. Le sujet relie ces observations à quatre ensembles de notions :
@@ -32,27 +34,54 @@ Deux miroirs parallèles sélectionnent des **directions** de même phase ; deux
 
 #### Solution
 
-Appelons $I$ le point où le rayon incident coupe $L$. Le rayon réfléchi en $I$ monte vers $M_1$. Après réflexion sur $M_1$, il revient sur $L$, qu’il traverse sans déviation. Le rayon transmis en $I$ continue jusqu’à $M_2$, s’y réfléchit, puis se réfléchit sur $L$ vers l’espace d’observation. Pour un rayon oblique, ne pas forcer les deux retours à passer par $I$.
+Sur la figure A, le rayon incident coupe la séparatrice $L$ en $J$. Le rayon réfléchi atteint le miroir du haut et le rayon transmis atteint le miroir de droite.
+
+Avec $\ell_i$ la distance de $J$ au miroir $M_i$ et $u=\tan\theta$, on obtient les deux points d’impact.
+
+$$\begin{aligned}
+A_1&=(\ell_1u,\ell_1),\\
+A_2&=(\ell_2,\ell_2u).
+\end{aligned}$$
+
+Après réflexion sur chaque miroir, on trace les retours jusqu’à leurs intersections respectives $S_1$ et $S_2$ avec la séparatrice, portée par la droite $y=x$.
+
+Pour la voie 1, on prolonge le segment $A_1S_1$ par transmission. Pour la voie 2, on réfléchit le segment $A_2S_2$ sur $L$. Les deux sorties sont dirigées suivant $\sin\theta\,\vec e_x-\cos\theta\,\vec e_y$.
 
 ```text
-                    réflexion sur L → M₁ → transmission sur L → sortie 1
-rayon incident → I
-                    transmission sur L → M₂ → réflexion sur L → sortie 2
+                                                        ╱
+         ───────────────────────A₁─────────M₁        ╱
+                                ·
+                              ↗  ·                ╱
+                                 ·             ╱                     M₂
+                             ·    ·         ╱                        │
+                                   ·     ╱S₂······                   │
+                            ·      ·  ╱    ·      ·····↖···          │
+                                    S₁     ·               ··········A₂
+                          ·        ╱·       ·               ·········│
+                                ╱    ·      ··   ····↗······         │
+                         ·   ╱        · ·········                    │
+                          ╱  ···········      ·                      │
+                    ····J····          ·       ·                     │
+         ······↗····                    ·      ·
+ ········           ╱                   ·       ·
+                 ╱                       ·      ·
+              ╱                           ↘ 1    ↘ 2
+           L
 ```
 
-Pour construire la lame équivalente, réfléchir dans $L$ **le trajet entre $I$, $M_2$ et le retour sur $L$**. Le rayon incident dans ce trajet déplié est porté par le rayon qui monte vers $M_1$. Comme $L$ est à 45°, $M'_2$, image du miroir vertical $M_2$, est horizontal. Le retour déplié se prolonge suivant la voie 2 réellement observée.
+Pour construire la lame équivalente, réfléchir par rapport à $L$ **le trajet $J\to A_2\to S_2$**. Le rayon incident dans ce trajet déplié prolonge le rayon qui monte vers $M_1$. Comme $L$ est à 45°, $M'_2$, image du miroir vertical $M_2$, est horizontal. Le retour déplié se prolonge suivant la voie 2 réellement observée.
 
 ```text
-                         B
-M₂′ ─────────────────────●─────────────────
-                      ↗     ↘
-M₁  ───────────────●───────────↘───────────
-                 A    ↘           ↘  sortie 2
+                         A₂′
+M₂′ ─────────────────────●─────────────────  ↑
+                      ↗     ↘                │ e
+M₁  ───────────────●───────────↘───────────  ↓
+                  A₁  ↘           ↘  sortie 2
                ↗         ↘  sortie 1
           même rayon incident
 ```
 
-Le dessin suppose $M'_2$ plus loin de $J$ que $M_1$ ; sinon, on échange les plans. Les normales étant parallèles, les deux rayons réfléchis ont la même direction. Les distances normales $\ell_1$ et $\ell_2$ à $J$ sont conservées par dépliement. La séparation entre les plans est donc
+Sur la figure A, $M'_2$ est plus loin de $J$ que $M_1$. Les normales étant parallèles, les deux rayons réfléchis ont la même direction. Le dépliement conserve les distances des miroirs à $J$. La séparation entre les plans est donc
 
 $$\boxed{e=|\ell_2-\ell_1|}$$
 
@@ -65,7 +94,11 @@ $$\boxed{e=|\ell_2-\ell_1|}$$
 
 #### Solution
 
-Notons $A$ la première intersection avec le plan proche, $B$ la réflexion sur le plan éloigné et $C$ le retour dans le plan proche. En indice 1, le trajet $ABC$ a pour longueur $2e/\cos\theta$. Or le rayon réfléchi dès $A$ parcourt, lui aussi, une certaine distance avant d’atteindre le plan perpendiculaire aux émergents passant par $C$.
+On fixe une direction incidente, ce qui revient à considérer une onde plane issue d’une source à l’infini. Pour comparer les phases des deux rayons émergents, on remonte par retour inverse de la lumière depuis leur point de rencontre à l’infini. Les fronts de l’onde plane rétrograde sont perpendiculaires aux rayons d’après le théorème de Malus. L’un de ces plans permet donc de terminer les deux trajets optiques sur des points équivalents en phase pour l’observation.
+
+Notons $A$ la première intersection avec le plan proche, $B$ la réflexion sur le plan éloigné et $C$ le retour dans le plan proche.
+
+En indice 1, le trajet $ABC$ a pour longueur $2e/\cos\theta$. Le rayon réfléchi dès $A$ parcourt lui aussi une certaine distance avant d’atteindre le plan de comparaison passant par $C$.
 
 La distance entre $A$ et $C$ est $2e\tan\theta$. Sa projection sur le rayon réfléchi en $A$ vaut $AC\sin\theta$. La différence cherchée est donc
 
@@ -186,7 +219,7 @@ $$\boxed{\Delta\phi\simeq\frac{2\pi}{\lambda_0}\left(2ne+\frac{\lambda_0}{2}\rig
 
 À incidence et indice fixés, deux brillantes consécutives sont séparées par **le même incrément d’épaisseur**, $\lambda_0/(2n)$. Dans un coin d’angle constant, l’épaisseur est une fonction affine de la position : les franges devraient être à distance constante les unes des autres.
 
-Ici, à mesure que l’on descend, le même incrément d’épaisseur est acquis sur une plus petite distance verticale. En notant $h=H-z$ la distance descendante, **$e$ croît avec $h$ et sa pente moyenne entre franges augmente**. Le profil n’est donc pas une portion de coin à faces planes. Cette conclusion repose sur l’espacement des franges, pas sur leur seul parallélisme.
+Sur la figure 6, les franges sont presque horizontales et se resserrent vers le bas. Le même incrément d’épaisseur est donc acquis sur une plus petite distance verticale. En notant $h=H-z$ la distance descendante, **$e$ croît avec $h$ et sa pente moyenne entre franges augmente**. Le profil s’écarte ainsi de celui d’un coin d’angle constant.
 
 ### Q10
 > [!INDICATION]
@@ -215,7 +248,7 @@ $$2ne_m+\frac{\lambda_0}{2}=m\lambda_0$$
 
 L’intervalle en épaisseur entre brillantes est $\lambda_0/(2n)\simeq214\,\mathrm{nm}$ ; la première est à la **moitié** de cet intervalle. Ainsi $2ne_m/\lambda_0=m-1/2$, et non $m$.
 
-La loi $e=K h^\beta$ prédit une droite si l’on met en abscisse $X=\ln[h/(1\,\mathrm{cm})]$ et en ordonnée $Y=\ln(2ne/\lambda_0)$. Le tableau suivant permet de refaire le tracé sans les graduations de l’annexe B :
+La loi $e=K h^\beta$ prédit une droite de pente $\beta$ si l’on met en abscisse $X=\ln[h/(1\,\mathrm{cm})]$ et en ordonnée $Y=\ln(2ne/\lambda_0)$. On gradue ainsi les axes sur le quadrillage de la figure B.
 
 | Rang $m$ | $h$ (cm) | $X$ | $Y$ |
 |---:|---:|---:|---:|
@@ -228,7 +261,32 @@ La loi $e=K h^\beta$ prédit une droite si l’on met en abscisse $X=\ln[h/(1\,\
 | 7 | 2,2 | 0,788 | 1,872 |
 | 8 | 2,4 | 0,875 | 2,015 |
 
-Les points s’alignent approximativement. La pente entre les deux points extrêmes est voisine de 1,73 ; l’ajustement de tous les points donne $Y\simeq1{,}71X+0{,}51$. Compte tenu de la précision des positions :
+Les points mesurés sont marqués par ● et la droite ajustée par ·.
+
+```text
+     Y
+     ↑
+     │                                   ··
+ 2,0 │                                 ·●
+     │                              ●·●
+     │                            ●·
+     │                          ··
+     │                       ··●
+ 1,0 │                     ●·
+     │                   ··
+     │                ···
+     │              ●·
+     │            ··
+ 0,0 │         ···
+     │       ··
+     │     ··
+     │  ●··
+−0,8 │··
+     └┬───────┬───────┬───────┬───────┬───┬→ X
+      −0,8    −0,4    0       0,4     0,8 1,0
+```
+
+Les points s’alignent approximativement. La pente entre les deux points extrêmes vaut environ $2{,}71/1{,}57\simeq1{,}73$. L’ajustement de tous les points donne $Y\simeq1{,}71X+0{,}51$. Compte tenu de la précision des positions :
 
 $$\boxed{\beta\simeq1{,}7}$$
 
@@ -247,7 +305,7 @@ On passe d’une observation d’épaisseur à un modèle de vitesse dans le pla
 
 #### Solution
 
-La sonde immobile mesure $\partial_t\vec v$ : c’est la variation en un point donné, ou **accélération locale**. Une particule, elle, change de point pendant la mesure. Pour sa trajectoire $\vec r(t)$, on dérive la fonction composée $\vec v(\vec r(t),t)$ avec $d\vec r/dt=\vec v$ :
+On déduit l’**accélération locale** $\partial_t\vec v$ de la variation temporelle de la vitesse mesurée par une sonde immobile. Une particule, elle, change de point pendant la mesure. Pour sa trajectoire $\vec r(t)$, on dérive la fonction composée $\vec v(\vec r(t),t)$ avec $d\vec r/dt=\vec v$ :
 
 $$\frac{D\vec v}{Dt}=\partial_t\vec v+(\vec v\cdot\nabla)\vec v$$
 
@@ -259,7 +317,7 @@ Le deuxième terme est **l’accélération convective** : il tient aux variatio
 
 #### Solution
 
-Il s’agit de trois **densités volumiques de force**, de dimension $\mathrm{N\,m^{-3}}$. La force $\vec f_v$ agit directement dans le volume, comme le poids $\rho\vec g$. Les deux autres termes proviennent de forces qui s’exercent sur la **surface** d’une petite parcelle, puis que l’on rapporte à son volume :
+Il s’agit de trois **densités volumiques de force**, exprimées en $\mathrm{N\,m^{-3}}$. Le terme $\vec f_v$ regroupe les forces exercées directement dans le volume, rapportées à l’unité de volume, par exemple $\rho\vec g$ pour la pesanteur. Les deux autres termes proviennent de forces qui s’exercent sur la **surface** d’une petite parcelle, puis que l’on rapporte à son volume :
 
 - $-\nabla P$ décrit le déséquilibre des pressions d’un côté à l’autre ; la résultante pousse vers les basses pressions ;
 - $\eta\Delta\vec v$ décrit le déséquilibre des contraintes visqueuses dues aux gradients de vitesse, dans les hypothèses de l’énoncé.
@@ -394,7 +452,9 @@ L’intégrale de la décroissance exponentielle sur le demi-espace vaut $\delta
 
 $$\boxed{\langle\mathcal P_J\rangle=\frac{\sigma_0 E_0^2S\delta}{4}}$$
 
-À fréquence fixée, l’épaisseur de peau varie comme $\sigma_0^{-1/2}$ et tend vers zéro pour un conducteur parfait. À toute profondeur intérieure fixée, le champ électrique harmonique et le champ magnétique harmonique s’annulent dans cette limite. L’intérieur est neutre ; cela n’empêche pas des **courants de surface** ni, s’il y a excès de charge, des **charges superficielles**. Il ne s’agit pas d’une disparition des porteurs du métal.
+À fréquence fixée, l’épaisseur de peau varie comme $\sigma_0^{-1/2}$ et tend vers zéro. À amplitude électrique de surface bornée, le champ électrique harmonique tend vers zéro pour tout $z>0$ fixé. L’équation de Maxwell–Faraday donne à la composante magnétique une amplitude égale à $|k|/\omega$ fois celle de la composante électrique. Ce facteur croît comme $1/\delta$, tandis que $e^{-z/\delta}$ décroît exponentiellement. Le champ magnétique oscillant tend donc lui aussi vers zéro dans le volume.
+
+Le courant oscillant se concentre dans la couche de peau à mesure qu’elle s’amincit. L’intérieur reste neutre et un éventuel excès de charge se trouve en surface.
 
 > [!PIEGE]
 > Dans le conducteur parfait, Maxwell–Faraday impose un champ magnétique intérieur indépendant du temps. On peut exclure la composante oscillante, pas un éventuel champ statique présent initialement.
@@ -435,7 +495,7 @@ En la reportant dans l’équation précédente, on obtient $\nu_c f''=\mathrm i
 
 $$\boxed{f(z)=A e^{-(1+\mathrm i)z/\delta}+B e^{(1+\mathrm i)z/\delta}}$$
 
-Le signe $+\mathrm i$ dans l’exposant spatial décroissant est cohérent avec Q17 : la dépendance spatiale de l’onde électromagnétique y était écrite $e^{-\mathrm i kz}$, et non $e^{kz}$.
+Le facteur spatial décroissant est le même qu’en Q17. En effet, $k=(1-\mathrm i)/\delta$ donne $e^{-\mathrm i kz}=e^{-(1+\mathrm i)z/\delta}$.
 
 ### Q23
 > [!INDICATION]
@@ -473,7 +533,9 @@ Pour la plaque, lorsque $\nu_c$ tend vers zéro, la vitesse tend vers zéro pour
 
 #### Solution
 
-Si la vitesse varie de l’ordre de $V$ sur $L$, le terme visqueux dans l’équation divisée par $\rho$ vaut typiquement $\nu_c V/L^2$. En le comparant à $V/\tau$, on trouve un temps $\tau\sim L^2/\nu_c$. Réciproquement, la distance affectée en un temps $t$ est d’ordre $\sqrt{\nu_c t}$ : c’est la loi d’échelle d’une **diffusion**.
+Si la vitesse varie de l’ordre de $V$ sur $L$, le terme visqueux dans l’équation divisée par $\rho$ vaut typiquement $\nu_c V/L^2$. En le comparant à $V/\tau$, on trouve un temps $\tau\sim L^2/\nu_c$.
+
+Réciproquement, la distance affectée en un temps $t$ est d’ordre $\sqrt{\nu_c t}$. C’est la loi d’échelle d’une **diffusion**.
 
 Physiquement, une couche rapide entraîne ses voisines plus lentes par les contraintes tangentielles. Il s’agit d’une diffusion **de quantité de mouvement**, distincte de l’advection par le mouvement d’ensemble. En appliquant le rotationnel à ce terme à coefficients constants, on retrouve le terme de diffusion de vorticité $\nu_c\Delta\vec\Omega$.
 
@@ -493,13 +555,13 @@ La dimension est bien celle d’une fréquence. L’amplitude est proportionnell
 
 ### Q27
 > [!INDICATION]
-> Comparer l’extension des tourbillons décrite sous la figure 7 à la portée de la vorticité admise à la fin de Q26.
+> Repérer sur le schéma de la figure 7 le cylindre et l’extension des quatre recirculations. Comparer à la portée de la vorticité admise à la fin de Q26.
 
 #### Solution
 
-Le texte précise que les tourbillons s’étendent sur des dimensions grandes devant le diamètre du cylindre. Dans l’interprétation proposée, la région tourbillonnaire témoigne d’une vorticité diffusée depuis le solide ; la zone où cette vorticité est appréciable a une portée d’ordre $\delta$. Il faut donc une **couche de grande extension à l’échelle du cylindre**, soit $\delta\gg d$.
+Sur le schéma de la figure 7, on voit les recirculations des quatre quadrants s’étendre à plusieurs rayons de la surface du disque gris. Celui-ci représente le cylindre. Dans le modèle admis après Q26, la région tourbillonnaire témoigne d’une vorticité diffusée depuis le solide et sa portée est d’ordre $\delta$. Il s’agit donc d’une **couche de grande extension à l’échelle du cylindre**, soit $\delta\gg d$.
 
-La dépendance en $\omega^{-1/2}$ rend ce régime plausible à basse fréquence. Il s’agit d’une identification d’échelles dans le modèle : la description de la figure ne fournit ni une mesure de $\delta$ ni une mesure point par point du rotationnel.
+La dépendance en $\omega^{-1/2}$ rend ce régime plausible à basse fréquence. Le schéma sert ici à comparer qualitativement les deux longueurs.
 
 ### Q28
 > [!INDICATION]
@@ -534,7 +596,7 @@ $$\boxed{Re=\frac{\rho VL}{\eta}=\frac{VL}{\nu_c}}$$
 
 ### Q30
 > [!INDICATION]
-> Appliquer le critère de Q29 près de l’obstacle. Utiliser les données de l’eau pour obtenir un seuil de vitesse en fonction de la taille de cet obstacle.
+> Appliquer le critère de Q29 près de l’obstacle. Chercher une longueur repérable à la fois sur la photo et sur le schéma de la figure 7 pour estimer la taille de l’obstacle.
 
 #### Solution
 
@@ -542,11 +604,11 @@ La longueur retenue près du cylindre est son diamètre $d$. Le critère est don
 
 $$\boxed{V\ll V_*=\frac{\eta}{\rho d}}$$
 
-Les données donnent $\nu_c\simeq10^{-6}\,\mathrm{m^2\,s^{-1}}$. Une écriture utilisable quel que soit le diamètre est
+Sur le schéma de la figure 7, la distance verticale entre les centres des deux rangées de tourbillons représente environ trois fois le diamètre du cylindre. Sur la photo, cette distance représente environ un tiers de la hauteur du film. En supposant que le schéma donne des proportions représentatives et que la hauteur du film est de l’ordre de $5\,\mathrm{cm}$ comme en I.B, on trouve $d\sim H/9$, soit quelques millimètres.
 
-$$V_*\simeq 1{,}0\,\mathrm{mm\,s^{-1}}\times\frac{1\,\mathrm{mm}}{d}$$
+Avec $d\sim5\,\mathrm{mm}$ et $\nu_c\simeq10^{-6}\,\mathrm{m^2\,s^{-1}}$, le seuil vaut environ $2\times10^{-4}\,\mathrm{m\,s^{-1}}$.
 
-Par exemple, choisir une vitesse égale au centième de ce seuil assurerait $Re_d=10^{-2}$. Le millimètre dans la formule est une **unité de comparaison**, non une mesure du cylindre. Il ne faut pas attribuer sans indication à l’expérience oscillante le diamètre de la tige de la partie IV.
+Par exemple, **$V\sim10^{-5}\,\mathrm{m\,s^{-1}}$** donne $Re_d\sim0{,}05$. Le diamètre estimé dépend de l’échelle supposée pour la photographie.
 
 ### Q31
 > [!INDICATION]
@@ -714,21 +776,21 @@ La corrélation prédirait une fréquence d’environ $1{,}06\,\mathrm{Hz}$. Un 
 
 #### Solution
 
-**Modèle.** L’île est assimilée à un obstacle dans une couche atmosphérique en écoulement plan. On cherche sa largeur projetée $L$ transverse au vent, pas sa plus grande dimension géographique. La vitesse amont est $U=5\,\mathrm{m\,s^{-1}}$. Posons $v_t=cU$ pour les tourbillons détachés. La séparation $X$ étant mesurée entre deux tourbillons de même sens, on a $f=cU/X$. En injectant dans la définition de $St$, on obtient une relation directement comparable à une photo :
+**Modèle.** L’île est assimilée à un obstacle dans une couche atmosphérique en écoulement plan. On cherche sa largeur projetée $L$ transverse au vent. La vitesse amont est $U=5\,\mathrm{m\,s^{-1}}$. Posons $v_t=cU$ pour les tourbillons détachés. La séparation $X$ étant mesurée entre deux tourbillons de même sens, on a $f=cU/X$. La définition de $St$ relie alors la largeur et l’espacement mesuré.
 
 $$\frac L X=\frac{St}{c}$$
 
-**Estimation.** Comme dans le film, prenons $c\simeq1/2$. C’est une hypothèse de transposition, pas une seconde mesure de vitesse atmosphérique. Pour $X\simeq10\,\mathrm{km}$, elle donne une période d’environ $4{,}0\times10^3\,\mathrm s$ et une fréquence voisine de $2{,}5\times10^{-4}\,\mathrm{Hz}$. À l’échelle kilométrique, on essaie la branche de grand Reynolds, soit $St\simeq0{,}2234$. On trouve
+**Estimation.** On suppose que les structures nuageuses détachées sont advectées à la vitesse du vent, soit $c\simeq1$. Pour $X\simeq10\,\mathrm{km}$, la période vaut environ $2{,}0\times10^3\,\mathrm s$ et la fréquence environ $5\times10^{-4}\,\mathrm{Hz}$. On essaie la limite à grand Reynolds de la figure 10, soit $St\simeq0{,}2234$.
 
-$$\boxed{L\simeq\frac{0{,}2234}{0{,}5}\times10\,\mathrm{km}\simeq4{,}5\,\mathrm{km}}$$
+$$\boxed{L\simeq2{,}2\,\mathrm{km}}$$
 
-Avec la masse volumique et la viscosité de l’air, le Reynolds $\rho_a U L/\eta_a$ est voisin de $1{,}6\times10^9$. La correction $0{,}3490/\sqrt{Re}$ au Strouhal est inférieure à $10^{-5}$ : l’approximation faite dans la corrélation est cohérente.
+Avec la masse volumique et la viscosité données pour l’air, le Reynolds $\rho_a U L/\eta_a$ vaut environ $8\times10^8$. La correction $0{,}3490/\sqrt{Re}$ au Strouhal est d’environ $1{,}2\times10^{-5}$, ce qui valide l’approximation à grand Reynolds.
 
-**Confrontation à l’échelle.** Sur l’image complète, on mesurerait dans la même unité graphique la largeur transverse $\ell_\perp$ de l’île et la longueur $\ell_{10}$ du repère d’environ 10 km. La lecture indépendante serait
+**Confrontation à l’échelle.** Sur la figure 11, on mesure la largeur $\ell_\perp$ de la zone sombre pointée par la flèche « Île » perpendiculairement au vent. Elle représente environ un quart de la longueur $\ell_{10}$ du repère de $10\,\mathrm{km}$.
 
 $$L_{\mathrm{photo}}\simeq10\,\mathrm{km}\,\frac{\ell_\perp}{\ell_{10}}$$
 
-Le modèle prédit une largeur **un peu inférieure à la moitié de ce repère**. L’extraction ne conserve pas le contour mesurable : on ne peut pas annoncer de rapport graphique observé. Enfin, si les tourbillons nuageux avançaient à la vitesse du vent lui-même, $c\simeq1$ donnerait plutôt $2{,}2\,\mathrm{km}$. L’incertitude sur l’advection pèse ici bien davantage que la correction de la corrélation à grand Reynolds.
+La lecture donne **environ 2 à 3 km**, compte tenu du contour peu net, et concorde avec les $2{,}2\,\mathrm{km}$ calculés. En transposant la vitesse d’advection du laboratoire avec $c\simeq1/2$, on obtiendrait environ $4{,}5\,\mathrm{km}$, soit le double de l’estimation précédente.
 
 ## Bilan
 
