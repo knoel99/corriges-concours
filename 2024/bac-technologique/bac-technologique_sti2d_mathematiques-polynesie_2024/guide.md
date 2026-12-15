@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure trois heures et totalise 20 points. La calculatrice en mode examen actif ou le modèle sans mémoire de type collège est autorisé. Le document-réponse de la page 12 est à rendre pour l’exercice 4, Q9.
@@ -45,7 +47,9 @@ On pose $g(t)=f(t)-21$. Comme $g'$ est égale à $f'$, il reste
 
 $$g'(t)=-\frac{1}{90}g(t).$$
 
-Les solutions de $y'=ay$, avec $a$ constant, sont de la forme $K\mathrm e^{at}$. Ici, $a$ vaut $-\frac1{90}$ et $K$ est la valeur de $g$ à l’instant initial.
+Les solutions de $y'=ay$, avec $a$ constant, sont de la forme $K\mathrm e^{at}$.
+
+Ici, $a=-\frac1{90}$ et $K$ est la valeur de $g$ à l’instant initial.
 
 $$K=7-21.$$
 
