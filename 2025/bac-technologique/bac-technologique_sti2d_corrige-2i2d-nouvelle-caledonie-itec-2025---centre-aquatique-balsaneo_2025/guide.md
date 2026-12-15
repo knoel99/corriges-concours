@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À Balsan’éo, dans l’Indre, il faut chauffer une halle vitrée, évacuer une pluie exceptionnelle et rendre le bassin de compétition accessible. L’étude s’appuie sur les documents techniques et leurs critères chiffrés.
@@ -61,9 +63,9 @@ Pour éviter de compter deux fois les barres les plus longues, on relève le niv
 
 Le minimum de 50 % correspond à 7 cibles sur 14. Les deux groupes en comptent 8 au total.
 
-$$f=100\,\frac{n_{\mathrm{P}}+n_{\mathrm{TP}}}{n_{\mathrm{total}}}$$
+$$f=\frac{n_{\mathrm{P}}+n_{\mathrm{TP}}}{n_{\mathrm{total}}}$$
 
-$$f=100\,\frac{8}{14}$$
+$$f=\frac{8}{14}$$
 
 $$\boxed{f\simeq 57{,}1\,\%}$$
 
@@ -84,7 +86,7 @@ $$\boxed{f\simeq 57{,}1\,\%}$$
 > Identifier la colonne incomplète de chaque ligne du DR1. Une case de la colonne $U$ peut être remplie sans connaître la surface.
 
 > [!INDICATION]
-> Quand la résistance est connue, remplacer $U$ par son expression dans la formule de $D$ pour éviter un arrondi intermédiaire.
+> Pour le vitrage du repère 10, utiliser le coefficient affiché. Pour la toiture B, partir de la résistance thermique pour éviter l’arrondi intermédiaire sur $U$.
 
 #### Solution
 
@@ -124,7 +126,7 @@ La somme des dix déperditions affichées au dixième vaut
 $$\boxed{D_{\mathrm{totpar}}=4\,094{,}4\ \mathrm{W/K}}$$
 
 > [!METHODE]
-> La valeur imprimée de $U_B$ est arrondie. Son produit par 1 829 donne 256,06 W/K, alors que le calcul à partir de la résistance donne environ 256,16 W/K. L’écart permet de retrouver l’origine du dixième de différence dans le tableau suivant.
+> La valeur imprimée de $U_B$ est arrondie. Son produit par 1 829 donne 256,06 W/K. Le calcul à partir de la résistance donne environ 256,16 W/K. Ce dixième explique l’écart entre les deux sous-totaux des toitures signalés en Q2.2.
 
 ### Q2.2
 > [!INDICATION]
@@ -135,26 +137,28 @@ $$\boxed{D_{\mathrm{totpar}}=4\,094{,}4\ \mathrm{W/K}}$$
 
 #### Solution
 
-Le tableau 2 du DR1 donne les deux premières familles. Pour les deux autres, on additionne les produits calculés avec les coefficients affichés.
+Le tableau 2 du DR1 donne les deux premières familles. Pour les deux autres, on additionne les déperditions par repère du tableau 1.
 
-$$D_{\mathrm{toitures}}=0{,}16\times3\,105+0{,}14\times1\,829$$
+$$D_{\mathrm{toitures}}=(496{,}8+256{,}2)\ \mathrm{W/K}$$
 
-$$D_{\mathrm{toitures}}=752{,}86\ \mathrm{W/K}$$
+$$D_{\mathrm{toitures}}=753{,}0\ \mathrm{W/K}$$
 
-$$D_{\mathrm{planchers}}=0{,}28\times4\,375+0{,}14\times412$$
+$$D_{\mathrm{planchers}}=(1\,225+57{,}7)\ \mathrm{W/K}$$
 
-$$D_{\mathrm{planchers}}=1\,282{,}68\ \mathrm{W/K}$$
+$$D_{\mathrm{planchers}}=1\,282{,}7\ \mathrm{W/K}$$
 
 Chaque pourcentage est rapporté au total des parois, ventilation exclue.
 
-$$f_{\mathrm{famille}}=100\,\frac{D_{\mathrm{famille}}}{D_{\mathrm{totpar}}}$$
+$$f_{\mathrm{famille}}=\frac{D_{\mathrm{famille}}}{D_{\mathrm{totpar}}}$$
 
 | Famille | Repères | Déperdition (W/K) | Part (%) |
 |---|---|---:|---:|
 | Façades | 1 et 2 | 307,2 | 7,50 |
 | Menuiseries | 10, 11, 12 et 14 | 1 751,55 | 42,78 |
-| Toitures | A et B | 752,9 | 18,39 |
+| Toitures | A et B | 753,0 | 18,39 |
 | Planchers | C et D | 1 282,7 | 31,33 |
+
+On retrouve les 752,9 W/K du corrigé fourni en calculant la déperdition de la toiture B avec le coefficient $U_B$ arrondi à 0,14 W/(m²·K). Les deux calculs donnent 18,39 % pour la part des toitures.
 
 **Les menuiseries arrivent en tête.** Leurs 1 132 m² ont des coefficients élevés, de 1,41 à 1,69 W/(m²·K), contre 0,13 et 0,23 pour les façades opaques. **Les planchers viennent ensuite** en raison de leur surface. Le plancher C couvre à lui seul 4 375 m² et perd 1 225 W par kelvin.
 
@@ -225,28 +229,22 @@ L’Indre, département 36, appartient à la zone H2. Le DT5 exprime $I_s$ en W/
 
 $$A_{\mathrm{sth}}=I_s S_{\text{vitrée}}$$
 
-Le sud, l’est et le nord sont déjà chiffrés dans le DR2. Le corrigé fourni complète l’ouest avec 37 W/m² et les vitrages horizontaux avec 57,7 W/m².
+Le sud, l’est et le nord sont déjà chiffrés dans le DR2. En janvier, le DT5 indique 37,8 W/m² à l’ouest et 57,7 W/m² à l’horizontale.
 
 | Orientation | Produit en W | Apport (W) |
 |---|---:|---:|
 | Verticale sud | $84{,}5\times292$ | 24 674 |
 | Verticale est | $37\times208$ | 7 696 |
 | Verticale nord | $21{,}8\times274$ | 5 973,2 |
-| Verticale ouest | $37\times263$ | 9 731 |
+| Verticale ouest | $37{,}8\times263$ | 9 941,4 |
 | Horizontale | $57{,}7\times193$ | 11 136,1 |
-| **Total du DR2** | | **59 210,3** |
+| **Total** | | **59 420,7** |
 
-**Vérification de la façade ouest.** La colonne « Janvier » du DT5 donne 37 W/m² pour l’est et 37,8 W/m² pour l’ouest. Avec cette dernière valeur, le calcul de la case ouest est
+En additionnant les cinq orientations, on obtient
 
-$$A_{\mathrm{ouest}}=37{,}8\times263\ \mathrm{W}$$
+$$\boxed{A_{\mathrm{sth,tot}}=59\,420{,}7\ \mathrm{W}}$$
 
-$$A_{\mathrm{ouest}}=9\,941{,}4\ \mathrm{W}.$$
-
-Les quatre autres termes restent inchangés. En remplaçant uniquement l’apport ouest, on obtient
-
-$$A_{\mathrm{sth,tot}}=59\,210{,}3-9\,731+9\,941{,}4$$
-
-$$\boxed{A_{\mathrm{sth,tot}}=59\,420{,}7\ \mathrm{W}\ \text{avec le DT5}}$$
+Le DR2 corrigé emploie à l’ouest les 37 W/m² donnés pour l’est dans le DT5. Cela explique les 9 731 W à l’ouest et les 59 210,3 W au total dans ce document.
 
 ### Q2.6
 > [!INDICATION]
@@ -256,17 +254,16 @@ $$\boxed{A_{\mathrm{sth,tot}}=59\,420{,}7\ \mathrm{W}\ \text{avec le DT5}}$$
 
 On rapporte la puissance reçue à la puissance perdue avant arrondi à 146 kW.
 
-$$f_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
+$$f_{\mathrm{sol}}=\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
 
-| Lecture de l’apport ouest | Calcul du taux (%) | Part couverte |
-|---|---:|---:|
-| DR2 corrigé | $100\times59\,210{,}3/146\,029$ | **40,5 %** |
-| DT5, janvier en H2 | $100\times59\,420{,}7/146\,029$ | **40,7 %** |
+$$f_{\mathrm{sol}}=\frac{59\,420{,}7}{146\,029}$$
 
-L’exigence 1.2 fixe un minimum d’un tiers de la puissance de chauffage, soit environ 33,3 %. **La couverture solaire de janvier est suffisante dans les deux cas.**
+$$\boxed{f_{\mathrm{sol}}\simeq 40{,}7\,\%}$$
+
+L’exigence 1.2 fixe un minimum d’un tiers de la puissance de chauffage, soit environ 33,3 %. **La couverture solaire de janvier est suffisante.** Les 40,5 % obtenus avec le total indiqué dans le DR2 corrigé dépassent également le seuil.
 
 > [!METHODE]
-> On peut vérifier la conclusion sans pourcentage. Diviser 146 029 W par trois donne un seuil voisin de 48,7 kW. Même le plus faible des deux apports le dépasse de plus de 10 kW.
+> On peut vérifier la conclusion sans pourcentage. Diviser 146 029 W par trois donne un seuil voisin de 48,7 kW. L’apport calculé le dépasse de plus de 10 kW.
 
 ## Partie 3 — Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 
@@ -534,7 +531,7 @@ On compare les six modèles du DTS1 selon l’autonomie, l’absence de batterie
 
 | Modèle | Élément décisif |
 |---|---|
-| Fauteuil mobile électrique | L’usage autonome est possible, mais l’appareil est électrique et coûte 9 935 €. |
+| Fauteuil mobile électrique | L’usage autonome est possible. Son prix de 9 935 € est supérieur à celui du siège hydraulique, qui fonctionne sans batterie. |
 | Élévateur à vérin motorisé | Il exige une manœuvre assistée et comporte un socle chargeur. |
 | Siège à treuil manuel | La manœuvre est assistée. |
 | Plateforme hydraulique | Elle est autonome et déplaçable. Son prix atteint 15 149 €. |
