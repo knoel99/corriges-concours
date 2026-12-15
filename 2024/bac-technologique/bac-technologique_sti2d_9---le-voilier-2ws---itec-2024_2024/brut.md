@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 9 - Le voilier 2WS - ITEC 2024 2024 · Corrigé
+# Bac technologique STI2D — 9 - Le voilier 2WS - ITEC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -67,7 +69,7 @@ $$
 \boxed{P_\mathrm{arbre} \approx 2{,}5\ \mathrm{kW}}
 $$
 
-**Le moteur de 2,5 kW est tout juste dimensionné pour ce point de fonctionnement en eau calme**, dans le modèle où la puissance mécanique du moteur est intégralement transmise à l'hélice. La marge éventuelle est inférieure à la précision des lectures graphiques.
+Si toute la puissance mécanique du moteur est transmise à l'hélice, **le besoin estimé en eau calme est au voisinage des 2,5 kW disponibles**. La précision des courbes ne permet pas de garantir que le moteur suffit à cette vitesse.
 
 ## Partie relative à l'enseignement spécifique
 
