@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D - Architecture et Construction - Nouvelle Calédonie - 2023 2023 · Corrigé
+# Bac technologique STI2D — Architecture et construction — Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -28,7 +30,7 @@ Si $p_i$ est la fraction du total correspondant au flux $i$, sa masse annuelle v
 ```text
 DR1 — Flux             Part  Calcul (t/an)   Masse (t/an)
 Ensemble              100 %  760 × 5 × 52         197 600
-Biodéchets (vert)      26 %  197 600 × 0,26        51 376
+Biodéchets (vert)      26 %  —                     51 376
 Recyclables (orange)   34 %  197 600 × 0,34        67 184
 Résiduels (bleu)       40 %  197 600 × 0,40        79 040
 ```
@@ -343,9 +345,9 @@ Le poteau B3 reprend les charges diverses indiquées sur le DRS1, la moitié du 
 
 ```text
 DRS1 — Origine    Calcul (N)               G (N)  Q (N)
-Charges diverses  Donnée                   1 088      0
-Demi-poutre B2    (8/2) × 10,4 × 9,81    408,096      0
-Poteau B3         1,5 × 26,2 × 9,81      385,533      0
+Charges diverses  —                        1 088      —
+Demi-poutre B2    (8/2) × 10,4 × 9,81    408,096      —
+Poteau B3         1,5 × 26,2 × 9,81      385,533      —
 Somme                                  1 881,629      0
 ```
 
