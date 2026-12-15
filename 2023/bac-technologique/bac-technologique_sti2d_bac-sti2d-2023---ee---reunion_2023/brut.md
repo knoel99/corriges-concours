@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures porte sur le Trambus électrique du Pays Basque. La partie commune, sur 12 points, examine la mobilité, le bilan carbone, le coût par voyageur, l’autonomie et la stabilité de la borne. La partie spécifique Énergies et Environnement, sur 8 points, vérifie le dimensionnement de la motorisation, des batteries et de la station de charge.
@@ -432,7 +434,7 @@ $$E_{\mathrm{traction}}=E_{\mathrm{trajet,souple}}+E_{\text{récup, souple}}$$
 
 $$\boxed{E_{\mathrm{traction}}=61\ \mathrm{kWh}}$$
 
-Dans la partie « conduite souple » du DRS4, reporter **61 kWh au pic**, **47 kWh au palier final** et **14 kWh d’énergie récupérée** entre ces deux niveaux.
+Dans la partie « conduite souple » du DRS4, reporter **61 kWh au pic**, **47 kWh au point final marqué d’une croix** et **14 kWh d’énergie récupérée** entre ces deux niveaux.
 
 ### QB.9
 
@@ -444,7 +446,7 @@ $$E_{\text{trajet, saccadé}}=E_{\mathrm{traction}}-E_{\text{récup, saccadé}}$
 
 $$\boxed{E_{\text{trajet, saccadé}}=56{,}4\ \mathrm{kWh}}$$
 
-Dans la partie « conduite saccadée » du DRS4, reporter **61 kWh au pic**, **56,4 kWh au palier final** et **4,6 kWh d’énergie récupérée** entre les deux.
+Dans la partie « conduite saccadée » du DRS4, reporter **61 kWh au pic**, **56,4 kWh au point final marqué d’une croix** et **4,6 kWh d’énergie récupérée** entre les deux.
 
 ### QB.10
 
@@ -456,15 +458,17 @@ $$E_{\mathrm{besoin}}=16\,E_{\text{trajet, saccadé}}$$
 
 $$E_{\mathrm{besoin}}=902{,}4\ \mathrm{kWh}$$
 
-Avant l’arrivée finale, on dispose de la charge initiale et de quinze recharges de 42 kWh.
+Seules les recharges entre deux trajets peuvent servir à terminer les seize trajets. On peut donc compter au mieux sur la charge initiale et quinze recharges de 42 kWh.
 
 $$E_{\mathrm{dispo}}=E_0+15\,E_{\mathrm{ch}}$$
 
 $$E_{\mathrm{dispo}}=780\ \mathrm{kWh}$$
 
-Il manque **122,4 kWh** pour terminer le service. **Les seize trajets sont impossibles en conduite saccadée avec cette recharge.**
+Il manque donc **au moins 122,4 kWh** pour terminer le service. **Les seize trajets sont impossibles en conduite saccadée avec cette recharge.**
 
-On peut **adopter une conduite souple** pour ramener l’énergie nette à 47 kWh par trajet. Les 752 kWh nécessaires laissent alors 28 kWh à l’arrivée du seizième trajet. Ce solde est le plus faible de la journée puisque chaque trajet consomme davantage que la recharge suivante.
+On peut **adopter une conduite souple** pour ramener l’énergie nette à 47 kWh par trajet. Les 752 kWh nécessaires laissent alors 28 kWh à l’arrivée du seizième trajet. C’est le plus faible des soldes à l’arrivée, car chaque trajet consomme 5 kWh de plus que la recharge suivante.
+
+Au départ du dernier trajet, il reste $150-15\times 5=75\ \mathrm{kWh}$. Même en prélevant les 61 kWh de traction avant toute récupération, on conserve une réserve de 14 kWh.
 
 ## Partie C — Les caractéristiques des composants constituant les stations de recharge aux terminus permettent-elles de délivrer la puissance de charge nécessaire ?
 
@@ -503,7 +507,7 @@ $$I_{\mathrm{4C}}=4\,\frac{C_{\mathrm{tot}}}{1\ \mathrm{h}}$$
 
 $$\boxed{I_{\mathrm{4C}}=960\ \mathrm{A}}$$
 
-La borne de 500 kW recharge sous 700 V en courant continu.
+Avec les seules données du DTS2, on obtient à la tension nominale des batteries un courant de $500\,000/625=800\ \mathrm{A}$, inférieur à 960 A. Pour la charge, l’énoncé précise juste après la question C.4 que la borne de 500 kW délivre 700 V en courant continu.
 
 $$I_{\mathrm{borne}}=\frac{P_{\mathrm{borne}}}{U_{\mathrm{charge}}}$$
 

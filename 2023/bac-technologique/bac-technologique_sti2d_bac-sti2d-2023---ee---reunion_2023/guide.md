@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures étudie le Trambus électrique du Pays Basque, un réseau de bus à haut niveau de service. Le fil directeur est le choix d’une solution de transport collectif, puis la vérification de son fonctionnement dans les conditions les plus sévères.
@@ -362,7 +364,7 @@ Sur le DR3, reporter l’abscisse 1 830 mm et l’ordonnée 2 090 mm à partir d
 ### Q5.2
 
 > [!INDICATION]
-> Additionner les masses puis convertir en newtons. Pour le tracé, diviser par le nombre de newtons que représente un centimètre.
+> Additionner les masses, puis multiplier la masse totale par l’accélération de la pesanteur pour obtenir le poids en newtons. Pour le tracé, diviser ce poids par le nombre de newtons que représente un centimètre.
 
 #### Solution
 
@@ -497,7 +499,7 @@ $$\boxed{P_{\mathrm{batt}}\simeq 257{,}8\ \mathrm{kW}}$$
 
 Sur le DRS1, reporter environ 253 kW entre le variateur et le moteur, et environ 258 kW entre les batteries et le variateur.
 
-Le variateur doit délivrer au moteur les 252,6 kW trouvés à son entrée. Les batteries fournissent une puissance supérieure, car le variateur a lui aussi des pertes. Les deux puissances sont à écrire sur les liaisons électriques, de part et d’autre du variateur.
+Les 252,6 kW absorbés à l’entrée du moteur correspondent à la puissance de sortie du variateur. Les batteries fournissent une puissance supérieure, car le variateur a lui aussi des pertes. Les deux puissances sont à écrire sur les liaisons électriques, de part et d’autre du variateur.
 
 ### QA.4
 
@@ -666,7 +668,7 @@ $$E_{\mathrm{traction}}=E_{\mathrm{trajet,souple}}+E_{\text{récup, souple}}$$
 
 $$\boxed{E_{\mathrm{traction}}=61\ \mathrm{kWh}}$$
 
-Dans la partie « conduite souple » du DRS4, reporter **61 kWh au pic**, **47 kWh au palier final** et **14 kWh d’énergie récupérée** entre ces deux niveaux.
+Dans la partie « conduite souple » du DRS4, reporter **61 kWh au pic**, **47 kWh au point final marqué d’une croix** et **14 kWh d’énergie récupérée** entre ces deux niveaux.
 
 > [!METHODE]
 > Sur une courbe d’énergie nette fournie par les batteries, une descente correspond à un apport lors du freinage. L’amplitude verticale de cette descente représente l’énergie récupérée.
@@ -684,7 +686,7 @@ $$E_{\text{trajet, saccadé}}=E_{\mathrm{traction}}-E_{\text{récup, saccadé}}$
 
 $$\boxed{E_{\text{trajet, saccadé}}=56{,}4\ \mathrm{kWh}}$$
 
-Dans la partie « conduite saccadée » du DRS4, reporter **61 kWh au pic**, **56,4 kWh au palier final** et **4,6 kWh d’énergie récupérée** entre les deux.
+Dans la partie « conduite saccadée » du DRS4, reporter **61 kWh au pic**, **56,4 kWh au point final marqué d’une croix** et **4,6 kWh d’énergie récupérée** entre les deux.
 
 ### QB.10
 
@@ -702,15 +704,17 @@ $$E_{\mathrm{besoin}}=16\,E_{\text{trajet, saccadé}}$$
 
 $$E_{\mathrm{besoin}}=902{,}4\ \mathrm{kWh}$$
 
-Avant l’arrivée finale, on dispose de la charge initiale et de quinze recharges de 42 kWh.
+Seules les recharges entre deux trajets peuvent servir à terminer les seize trajets. On peut donc compter au mieux sur la charge initiale et quinze recharges de 42 kWh.
 
 $$E_{\mathrm{dispo}}=E_0+15\,E_{\mathrm{ch}}$$
 
 $$E_{\mathrm{dispo}}=780\ \mathrm{kWh}$$
 
-Il manque **122,4 kWh** pour terminer le service. **Les seize trajets sont impossibles en conduite saccadée avec cette recharge.**
+Il manque donc **au moins 122,4 kWh** pour terminer le service. **Les seize trajets sont impossibles en conduite saccadée avec cette recharge.**
 
-On peut **adopter une conduite souple** pour ramener l’énergie nette à 47 kWh par trajet. Les 752 kWh nécessaires laissent alors 28 kWh à l’arrivée du seizième trajet. Ce solde est le plus faible de la journée puisque chaque trajet consomme davantage que la recharge suivante.
+On peut **adopter une conduite souple** pour ramener l’énergie nette à 47 kWh par trajet. Les 752 kWh nécessaires laissent alors 28 kWh à l’arrivée du seizième trajet. C’est le plus faible des soldes à l’arrivée, car chaque trajet consomme 5 kWh de plus que la recharge suivante.
+
+Au départ du dernier trajet, il reste $150-15\times 5=75\ \mathrm{kWh}$. Même en prélevant les 61 kWh de traction avant toute récupération, on conserve une réserve de 14 kWh.
 
 Le contrôle départ par départ montre où s’arrête le service. Chaque trajet saccadé suivi d’un biberonnage diminue la réserve de 14,4 kWh. Après sept trajets et sept recharges, la réserve au départ du huitième serait
 
@@ -776,7 +780,7 @@ $$I_{\mathrm{4C}}=4\,\frac{C_{\mathrm{tot}}}{1\ \mathrm{h}}$$
 
 $$\boxed{I_{\mathrm{4C}}=960\ \mathrm{A}}$$
 
-La borne de 500 kW recharge sous 700 V en courant continu.
+Avec les seules données du DTS2, on obtient à la tension nominale des batteries un courant de $500\,000/625=800\ \mathrm{A}$, inférieur à 960 A. Pour la charge, l’énoncé précise juste après la question C.4 que la borne de 500 kW délivre 700 V en courant continu.
 
 $$I_{\mathrm{borne}}=\frac{P_{\mathrm{borne}}}{U_{\mathrm{charge}}}$$
 
