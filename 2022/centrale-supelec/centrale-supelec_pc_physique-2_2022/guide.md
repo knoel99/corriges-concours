@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Comment passer d'une orbite terrestre à un rendez-vous avec Mars, et quel moteur peut fournir l'impulsion nécessaire ?** Ces deux questions structurent l'épreuve de 4 heures, calculatrice autorisée.
@@ -84,7 +86,7 @@ $$E_c=\frac{\mu_Sm}{2R}.$$
 
 La primitive correspondant à la force attractive, avec $E_p(\infty)=0$, est $E_p=-\mu_Sm/R$. L'énergie potentielle est donc négative et de valeur absolue double de l'énergie cinétique. En ajoutant les deux contributions :
 
-$$\boxed{E_{\rm méc}=-\frac{\mu_Sm}{2R}}$$
+$$\boxed{E_{\text{méc}}=-\frac{\mu_Sm}{2R}}$$
 
 Le signe est celui d'un mouvement lié. Il sera conservé lorsqu'on passera du cercle à une ellipse.
 
@@ -111,11 +113,15 @@ Sous sa forme de troisième loi de Kepler, $T^2/R^3=4\pi^2/\mu_S$. Pour la suite
 
 #### Solution
 
-Prendre $Ox$ dirigé vers la Terre au départ, avec $\vec V_T$ vers $+y$. Marquer $A=(a_T,0)$ sur le petit cercle et $B=(-a_M,0)$ sur le grand. L'ellipse de Hohmann a pour grand axe le segment $AB$ et pour foyer le Soleil. Son centre est le milieu de $AB$, du côté de $x<0$ par rapport au Soleil.
+Prendre $Ox$ dirigé vers la Terre au départ, avec $\vec V_T$ vers $+y$. Marquer $T=(a_T,0)$ sur le petit cercle et $B=(-a_M,0)$ sur le grand.
 
-Tracer l'ellipse tangente aux deux cercles en $A$ et $B$, puis **flécher l'arc de $A$ vers $B$ dans le demi-plan $y>0$**. Sur tout cet arc, le rayon croît. La construction donne immédiatement le demi-grand axe à utiliser en énergie :
+L'ellipse de Hohmann a pour grand axe le segment $TB$ et pour foyer le Soleil. Son centre est le milieu de $TB$, du côté de $x<0$ par rapport au Soleil.
+
+Tracer l'ellipse tangente aux deux cercles en $T$ et $B$, puis **flécher l'arc de $T$ vers $B$ dans le demi-plan $y>0$**. Sur tout cet arc, le rayon croît. La construction donne immédiatement le demi-grand axe à utiliser en énergie :
 
 $$a_H=\frac{a_T+a_M}{2}.$$
+
+Voir la figure A complétée en Q10.
 
 ### Q8
 > [!INDICATION]
@@ -164,6 +170,42 @@ La longitude du vaisseau à l'arrivée est $\pi$. Mars tourne uniformément à l
 $$\boxed{\alpha_0=\pi-\omega_M\Delta t\simeq44{,}5^\circ}$$
 
 Sur le cercle extérieur de la figure A, **placer Mars à $44{,}5^\circ$ en avant du rayon Soleil–Terre**. Le point diamétralement opposé à la Terre de départ est la position *finale* de Mars, et non sa position initiale.
+
+**Figure A complétée.**
+
+```text
+                           ↑ y
+                           │
+                  ...................
+              .....        │        .....
+            ... *******←********        ...
+          ..*****          :   ****       .M.
+        ..***       ::::::::::::::****      ...
+       .***      :::       │       ::**       ..
+      .**      :::         │         :***      ..
+     .**      ::           │           :**      ..
+     **      ::            │            :*       .
+    **      ::             │             **      ..
+    *       :              │              *       .
+ ───B───────:──────────────S──────────────T───────.───→ x
+    ·       :              │              ·       .
+    ··      ::             │             ··      ..
+     ··      ::            │            :·       .
+     .··      ::           │           :··      ..
+      .··      :::         │         :···      ..
+       .···      :::       │       ::··       ..
+        ..···       ::::::::::::::····      ...
+          ..·····          :   ····       ...
+            ... ················        ...
+              .....        │        .....
+                  ...................
+                           │
+
+S Soleil · T Terre au départ · M Mars au départ
+B arrivée sur l’orbite de Mars
+: orbite terrestre    . orbite martienne
+* trajet aller        · prolongement de l’ellipse
+```
 
 ### Q11
 > [!INDICATION]
@@ -228,7 +270,7 @@ Sur la figure B, reprendre les axes de Q7. Une rotation positive de $3\pi/4$ dep
 
 $$\boxed{(x_M,y_M)=\left(-\frac{a_M}{\sqrt 2},\frac{a_M}{\sqrt 2}\right)}$$
 
-Ce point n'est pas l'aphélie de la nouvelle trajectoire : il sera atteint avant la longitude $\pi$.
+Ce point n'est pas l'aphélie de la nouvelle trajectoire : il sera atteint avant la longitude $\pi$. Voir la figure B complétée en Q16.
 
 ### Q15
 > [!INDICATION]
@@ -257,6 +299,42 @@ En regroupant les termes en $e$, il vient
 $$\boxed{e=\frac{a_M-a_T}{a_T+a_M/\sqrt 2}\simeq0{,}251}$$
 
 Comme $0<e<1$, **la courbe est une ellipse**. La tracer sur B avec le Soleil pour foyer et la tangente au cercle terrestre au départ. Le rayon augmente entre $0$ et $\pi$ : la trajectoire passe par le point d'arrivée en **coupant** le cercle martien, puis, si on la prolonge, atteint un rayon maximal $p/(1-e)\simeq2{,}50\times10^{11}\ \mathrm m$. Cela fixe aussi l'autre extrémité du grand axe pour construire le dessin.
+
+**Figure B complétée.**
+
+```text
+                           ↑ y
+                           │
+                  ...................
+              ....****←****│        .....
+            *******       *******       ...
+         ··M*              :    ****      ...
+       ···.         :::::::::::::::***      ...
+      ··.        :::       │       ::**       ..
+    ··..       :::         │         :***      ..
+   ··..       ::           │           :**      ..
+   · .       ::            │            :*       .
+  ··..      ::             │             **      ..
+  · .       :              │              *       .
+ ─H─.───────:──────────────S──────────────T───────.───→ x
+  · .       :              │              ·       .
+  ··..      ::             │             ··      ..
+   · .       ::            │            :·       .
+   ··..       ::           │           :··      ..
+    ··..       :::         │         :···      ..
+      ··.        :::       │       ::··       ..
+       ···.         :::::::::::::::···      ...
+         ····              :    ····      ...
+            ·······       ·······       ...
+              ....·········│        .....
+                  ...................
+                           │
+
+S Soleil · T Terre au départ · M Mars à l’arrivée
+H aphélie du prolongement de l’ellipse
+: orbite terrestre    . orbite martienne
+* trajet aller        · prolongement de l’ellipse
+```
 
 > [!PIEGE]
 > Garder la tangence à l'orbite de Mars donnerait de nouveau l'ellipse de Hohmann. C'est précisément cette seconde tangence que l'on abandonne pour raccourcir l'aller.
@@ -343,7 +421,9 @@ Trois systèmes vont se succéder : le vaisseau qui perd de la masse, le cœur q
 
 #### Solution
 
-À $t$, la matière choisie possède la quantité de mouvement $m\vec v$. À $t+\mathrm dt$, il reste à bord $m-D\,\mathrm dt$ et il est sorti $D\,\mathrm dt$. Au premier ordre, la vitesse héliocentrique de cette dernière masse peut être prise égale à $\vec v+\vec v_1$ : une correction en $\mathrm d\vec v$ dans ce terme serait multipliée par $\mathrm dt$.
+À $t$, la matière choisie possède la quantité de mouvement $m\vec v$. À $t+\mathrm dt$, il reste à bord $m-D\,\mathrm dt$ et il est sorti $D\,\mathrm dt$.
+
+Au premier ordre, la vitesse héliocentrique de cette dernière masse peut être prise égale à $\vec v+\vec v_1$. Une correction en $\mathrm d\vec v$ dans ce terme serait multipliée par $\mathrm dt$.
 
 Les forces extérieures étant négligeables sur la phase considérée, les deux quantités de mouvement sont égales :
 
@@ -387,30 +467,38 @@ Il faut utiliser ici **$3{,}70\ \mathrm{km\,s^{-1}}$**, l'impulsion indiquée de
 
 $$\boxed{m_c=m_0\bigl(1-\exp(-\Delta V/v_1)\bigr)\simeq132\ \mathrm t}$$
 
-Est-ce logeable ? À $71{,}0\ \mathrm{kg\,m^{-3}}$, ce liquide occupe environ $1860\ \mathrm{m^3}$. Un cylindre de diamètre 10 m a une section de $78{,}5\ \mathrm{m^2}$ : une longueur cumulée d'environ **24 m à pleine section** correspond à ce volume. Une telle place pour les réservoirs est compatible en ordre de grandeur avec près de 100 m de longueur totale. Ce test ne détermine ni les volumes internes réels ni la réserve nécessaire aux autres manœuvres.
+Est-ce logeable ? À $71{,}0\ \mathrm{kg\,m^{-3}}$, ce liquide occupe environ $1860\ \mathrm{m^3}$. Un cylindre de diamètre 10 m a une section de $78{,}5\ \mathrm{m^2}$ : une longueur cumulée d'environ **24 m à pleine section** correspond à ce volume. Avec l'échelle de 96,7 m de la figure 1, les réservoirs (2) et (3) ont ensemble une longueur extérieure d'environ 45 m. Sur cette longueur, un cylindre d'environ 7,3 m de diamètre contiendrait le volume requis. Cela rend le dimensionnement plausible. La capacité utile dépend de la forme et des dimensions intérieures des réservoirs.
 
 > [!METHODE]
 > Comparer une masse d'ergol à la masse du vaisseau ne suffit pas, en particulier pour un liquide très peu dense. Un test indépendant consiste à comparer le volume nécessaire à une dimension du véhicule.
 
 ### Q25
 > [!INDICATION]
-> Comparer deux consommations à même masse initiale. Ne pas soustraire directement une impulsion héliocentrique à une impulsion depuis l'orbite basse.
+> Comparer deux consommations à même masse initiale. Pour appliquer la formule de Q24, les deux incréments de vitesse doivent être évalués au départ de l'orbite basse.
 
 > [!INDICATION]
-> Pour une estimation simple, reporter sur la manœuvre de Q24 le **supplément** d'impulsion obtenu entre les deux trajectoires de la partie I. Expliciter cette hypothèse.
+> Après une impulsion tangentielle, relier la vitesse juste après l'injection à la vitesse résiduelle loin de la Terre par conservation de l'énergie. Utiliser le cas de Hohmann pour fixer la vitesse circulaire du modèle.
 
 #### Solution
 
-Notons $u$ et $u'$ les incréments héliocentriques de Q8 et Q19. Leur différence est $\delta u\simeq0{,}596\ \mathrm{km\,s^{-1}}$. Pour l'injection de Hohmann depuis l'orbite basse, le sujet donne $b=3{,}70\ \mathrm{km\,s^{-1}}$. **Si la correction additive liée au départ terrestre est supposée identique**, l'injection raccourcie nécessite $b'=b+\delta u\simeq4{,}30\ \mathrm{km\,s^{-1}}$.
+Supposons les deux injections tangentielles depuis la même orbite terrestre circulaire, de vitesse $w$. On traite l'échappement dans le référentiel terrestre sous l'action de la seule gravitation terrestre. Loin de la Terre, la vitesse relative résiduelle est orientée dans le sens du mouvement orbital terrestre. Sa norme correspond alors à l'incrément héliocentrique de Q8, noté $u$ pour Hohmann, ou de Q19, noté $u'$ pour le trajet raccourci.
 
-Après une première variation de vitesse $b$, il reste une masse $m_0e^{-b/v_1}$, voisine de 228 t. C'est sur cette masse, non sur les 360 t initiales, que porte le coût du supplément de vitesse. On obtient
+Si le rayon de l'orbite basse est $R_b$ et la masse terrestre $M_T$, la dynamique du mouvement circulaire donne $w^2=GM_T/R_b$. Le potentiel gravitationnel massique au départ vaut donc $-w^2$. Après l'impulsion de Hohmann, la vitesse vaut $w+b$. La conservation de l'énergie jusqu'à la fin de l'échappement s'écrit
 
-$$\boxed{\delta m=m_0e^{-b/v_1}\bigl(1-e^{-\delta u/v_1}\bigr)\simeq16{,}2\ \mathrm t}$$
+$$\frac{(w+b)^2}{2}-w^2=\frac{u^2}{2}.$$
 
-La consommation passe donc **d'environ 132 t à 148 t**. Si l'on se limite strictement au modèle solaire de la partie I, on compare $u'$ à $u$, sans inclure le départ d'orbite basse dans aucun des deux cas : le supplément est alors **17,8 t**.
+La racine positive $w=b+\sqrt{2b^2-u^2}$ donne environ $8{,}03\ \mathrm{km\,s^{-1}}$ à partir de la donnée $b=3{,}70\ \mathrm{km\,s^{-1}}$. Pour le trajet raccourci, le même bilan avec $u'$ donne
+
+$$b'=\sqrt{2w^2+{u'}^2}-w\simeq3{,}86\ \mathrm{km\,s^{-1}}.$$
+
+On compare les masses finales données par Q24. La différence est la masse supplémentaire d'ergol consommée.
+
+$$\boxed{\delta m=m_0e^{-b/v_1}\bigl(1-e^{-(b'-b)/v_1}\bigr)\simeq4{,}5\ \mathrm t}$$
+
+Dans ce modèle, la consommation passe **d'environ 132 t à 137 t**. Le résultat dépend des hypothèses retenues pour raccorder l'orbite basse au transfert héliocentrique.
 
 > [!METHODE]
-> **Portée de l'estimation.** Une correction additive constante n'est pas une loi de l'échappement terrestre. Par exemple, si l'on modélise explicitement une injection tangentielle depuis une même orbite terrestre circulaire de vitesse $w$, le bilan d'énergie par unité de masse donne $(w+b)^2-2w^2=u^2$, où $u$ est la vitesse relative résiduelle loin de la Terre. Les données du cas Hohmann calibrent alors $w\simeq8{,}03\ \mathrm{km\,s^{-1}}$. Avec $u'$ on obtiendrait $b'=\sqrt{2w^2+{u'}^2}-w\simeq3{,}86\ \mathrm{km\,s^{-1}}$, soit un supplément d'environ 4,6 t. Cette autre valeur répond à une **hypothèse de départ différente**, non imposée par l'énoncé.
+> On peut aussi estimer le coût d'une manœuvre en deux temps. On effectue d'abord l'injection de Q24, puis on fournit le supplément héliocentrique $u'-u\simeq0{,}596\ \mathrm{km\,s^{-1}}$ une fois l'attraction terrestre négligeable. En assimilant la position de la seconde impulsion au point de départ héliocentrique, la même formule de masse avec $b'-b=u'-u$ donne environ 16,2 t de surplus pour cette stratégie.
 
 ### II.B — Approche thermodynamique
 
@@ -425,7 +513,7 @@ La consommation passe donc **d'environ 132 t à 148 t**. Si l'on se limite stric
 
 En régime stationnaire, il entre et sort le même débit $D_m$. Le cœur n'échange pas de travail d'arbre avec le fluide ; les pompes sont en amont. En négligeant les variations d'énergies cinétique et potentielle, le premier principe devient
 
-$$P_{\rm th}=D_m(h_0-h_{\rm entrée}).$$
+$$P_{\rm th}=D_m(h_0-h_{\text{entrée}}).$$
 
 Pour une mole, le saut d'enthalpie vaut $\Delta H_{\rm vap}$ pour la vaporisation, auquel s'ajoute $[\gamma R/(\gamma-1)](T_0-T_{\rm vap})$ pour le gaz parfait. L'enthalpie de celui-ci ne dépend que de sa température : il n'y a pas à ajouter un second terme d'enthalpie gazeuse pour la différence de pression. On divise l'enthalpie molaire obtenue par $M_{\rm H_2}$ pour former le saut massique, d'où
 
@@ -439,7 +527,7 @@ Avec $T_{\rm vap}\simeq20{,}2\ \mathrm K$ et $\Delta H_{\rm vap}=900\ \mathrm{J\
 
 #### Solution
 
-La poussée requiert le débit $D_{\rm poussée}=F/v_1$. Pour $220\ \mathrm{kN}$ et la vitesse de Q23, cela donne $27{,}2\ \mathrm{kg\,s^{-1}}$. Réciproquement, le débit thermique $D_m=27{,}4\ \mathrm{kg\,s^{-1}}$ donnerait
+La poussée requiert le débit $D_{\text{poussée}}=F/v_1$. Pour $220\ \mathrm{kN}$ et la vitesse de Q23, cela donne $27{,}2\ \mathrm{kg\,s^{-1}}$. Réciproquement, le débit thermique $D_m=27{,}4\ \mathrm{kg\,s^{-1}}$ donnerait
 
 $$D_m v_1\simeq2{,}22\times10^5\ \mathrm N.$$
 
@@ -447,7 +535,7 @@ $$D_m v_1\simeq2{,}22\times10^5\ \mathrm N.$$
 
 ### Q28
 > [!INDICATION]
-> Le débit est massique, non volumique. Calculer la densité du gaz dans les conditions de sortie du cœur avant d'utiliser la section.
+> Le débit est massique. Calculer la masse volumique du gaz dans les conditions de sortie du cœur avant d'utiliser la section.
 
 #### Solution
 
@@ -611,7 +699,7 @@ C'est l'équation d'onde à une dimension, dont la célérité est
 $$\boxed{c=\frac{1}{\sqrt{\mu_0\chi_s}}}$$
 
 > [!METHODE]
-> L'acoustique combine l'inertie, représentée par la masse volumique, et la réponse élastique du milieu, représentée par sa compressibilité. À densité donnée, plus le milieu est compressible, plus la propagation est lente.
+> L'acoustique combine l'inertie, représentée par la masse volumique, et la réponse élastique du milieu, représentée par sa compressibilité. À masse volumique donnée, plus le milieu est compressible, plus la propagation est lente.
 
 ### Q39
 > [!INDICATION]
@@ -729,12 +817,12 @@ On obtient ensuite $v=M\sqrt{\gamma rT}$, puis $S=D_m/(\mu v)$. Pour une section
 
 Au col, $M_c=1$ impose $T_c\simeq2T_0/(\gamma+1)$. À la sortie, on dispose déjà de $T_1$ et de $v_1$. Les étapes numériques sont les suivantes :
 
-| Section | $T$ (K) | $\mu$ ($\mathrm{kg\,m^{-3}}$) | $v$ ($\mathrm{km\,s^{-1}}$) | $S$ ($\mathrm{m^2}$) | $d$ (m) |
+| Section | $T$ (K) | $\mu$ (kg/m³) | $v$ (km/s) | $S$ (m²) | $d$ (m) |
 |---|---:|---:|---:|---:|---:|
 | Col | $2{,}08\times10^3$ | $0{,}427$ | $3{,}48$ | $0{,}0184$ | **$0{,}153$** |
 | Sortie | $\simeq250$ | $\simeq2{,}1\times10^{-3}$ | $8{,}09$ | $\simeq1{,}6$ | **$\simeq1{,}4$** |
 
-Le cœur a un diamètre de $0{,}60\ \mathrm m$. Le calcul prévoit donc un col d'environ **un quart** du diamètre du cœur et une sortie d'environ **2,3 fois** le diamètre du cœur. C'est ce qu'il faudrait vérifier sur la figure 2 en comparant les largeurs internes à la même échelle. L'extraction n'en fournit pas les cotes lisibles : ces rapports sont **calculés**, et non mesurés sur le plan.
+Le cœur a un diamètre de $0{,}60\ \mathrm m$. Le calcul prévoit donc un col d'environ **un quart** du diamètre du cœur et une sortie d'environ **2,3 fois** le diamètre du cœur. Sur la figure 2, la largeur intérieure du col est de l'ordre du quart de celle du cœur et la largeur de sortie en vaut un peu plus du double. Les proportions du plan sont cohérentes avec les diamètres calculés.
 
 ### Q46
 > [!INDICATION]

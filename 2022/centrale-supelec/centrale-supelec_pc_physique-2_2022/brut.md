@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure 4 heures, calculatrice autorisée. Les Q1 à Q21 déterminent la trajectoire, le calendrier et le coût en vitesse d'un transfert Terre–Mars. Les Q22 à Q46 confrontent les performances annoncées du moteur NERVA aux bilans de quantité de mouvement, de masse et d'énergie. On note $\mu_S=GM_S$ le paramètre gravitationnel solaire et $\omega_i=2\pi/T_i$ la vitesse angulaire de la planète $i$. Les angles sont orientés dans le sens du mouvement orbital.
@@ -49,13 +51,13 @@ Avec $\mu_S=1{,}334\times10^{20}\ \mathrm{m^3\,s^{-2}}$, on trouve **$V_T=29{,}8
 ### Q5
 #### Solution
 
-L'énergie cinétique se déduit de Q4 :
+En substituant $V^2=GM_S/R$ (Q4) dans $E_c=mV^2/2$, il vient
 
 $$\boxed{E_c=\frac{GM_Sm}{2R}}$$
 
 En prenant l'énergie potentielle nulle à l'infini, $E_p=-GM_Sm/R$. Ainsi,
 
-$$\boxed{E_{\rm méc}=-\frac{GM_Sm}{2R}}$$
+$$\boxed{E_{\text{méc}}=-\frac{GM_Sm}{2R}}$$
 
 ### Q6
 #### Solution
@@ -71,7 +73,9 @@ Le rapport $T^2/R^3$ est le même pour tous les objets en orbite circulaire auto
 ### Q7
 #### Solution
 
-Sur la figure A, prendre l'axe $Ox$ du Soleil vers la Terre au départ et le demi-axe $Oy$ dans le sens de $\vec V_T$. Tracer une **ellipse de foyer $O$**, de périhélie $(a_T,0)$ et d'aphélie $(-a_M,0)$. Elle est tangente aux deux cercles en ces points. Flécher la demi-ellipse aller du côté $y>0$. Son demi-grand axe vaut $a_H=(a_T+a_M)/2$.
+Sur la figure A, prendre l'axe $Ox$ du Soleil vers la Terre au départ et le demi-axe $Oy$ dans le sens de $\vec V_T$. Tracer une **ellipse de foyer $O$**, de périhélie $(a_T,0)$ et d'aphélie $(-a_M,0)$. Elle est tangente aux deux cercles en ces points.
+
+Flécher la demi-ellipse aller du côté $y>0$. Son demi-grand axe vaut $a_H=(a_T+a_M)/2$. Voir la figure A complétée en Q10.
 
 ### Q8
 #### Solution
@@ -91,7 +95,7 @@ $$\boxed{\Delta V_T=V_T\left(\sqrt{\frac{2a_M}{a_T+a_M}}-1\right)\simeq2{,}93\ \
 ### Q9
 #### Solution
 
-Le trajet relie les deux extrémités du grand axe en une demi-période. Par la troisième loi de Kepler,
+Le grand axe partage l'ellipse en deux aires égales. Par la loi des aires, le trajet entre les deux extrémités du grand axe dure donc une demi-période. La troisième loi de Kepler donne
 
 $$\boxed{\Delta t=\pi\sqrt{\frac{a_H^3}{\mu_S}}\simeq2{,}23\times10^7\ \mathrm{s}\simeq259\ \mathrm{jours}}$$
 
@@ -105,6 +109,42 @@ Mars doit avoir pour longitude $\pi$ à l'arrivée, donc $\alpha_0+\omega_M\Delt
 $$\boxed{\alpha_0=\pi-\omega_M\Delta t\simeq44{,}5^\circ}$$
 
 Sur la figure A, placer **Mars sur le cercle extérieur, en avance de $44{,}5^\circ$ sur la Terre** au lancement.
+
+**Figure A complétée.**
+
+```text
+                           ↑ y
+                           │
+                  ...................
+              .....        │        .....
+            ... *******←********        ...
+          ..*****          :   ****       .M.
+        ..***       ::::::::::::::****      ...
+       .***      :::       │       ::**       ..
+      .**      :::         │         :***      ..
+     .**      ::           │           :**      ..
+     **      ::            │            :*       .
+    **      ::             │             **      ..
+    *       :              │              *       .
+ ───B───────:──────────────S──────────────T───────.───→ x
+    ·       :              │              ·       .
+    ··      ::             │             ··      ..
+     ··      ::            │            :·       .
+     .··      ::           │           :··      ..
+      .··      :::         │         :···      ..
+       .···      :::       │       ::··       ..
+        ..···       ::::::::::::::····      ...
+          ..·····          :   ····       ...
+            ... ················        ...
+              .....        │        .....
+                  ...................
+                           │
+
+S Soleil · T Terre au départ · M Mars au départ
+B arrivée sur l’orbite de Mars
+: orbite terrestre    . orbite martienne
+* trajet aller        · prolongement de l’ellipse
+```
 
 ### Q11
 #### Solution
@@ -138,7 +178,7 @@ On obtient les durées suivantes :
 ### Q14
 #### Solution
 
-Dans le repère de Q7, placer sur la figure B le point du cercle martien à **$135^\circ$** de la direction de départ, dans le sens de $\vec V_T$. Ses coordonnées sont $(-a_M/\sqrt{2},a_M/\sqrt{2})$.
+Dans le repère de Q7, placer sur la figure B le point du cercle martien à **$135^\circ$** de la direction de départ, dans le sens de $\vec V_T$. Ses coordonnées sont $(-a_M/\sqrt{2},a_M/\sqrt{2})$. Voir la figure B complétée en Q16.
 
 ### Q15
 #### Solution
@@ -157,6 +197,42 @@ Au départ, $p=a_T(1+e)$. Au point d'arrivée, $\cos(3\pi/4)=-1/\sqrt 2$, donc $
 $$\boxed{e=\frac{a_M-a_T}{a_T+a_M/\sqrt 2}\simeq0{,}251}$$
 
 Sur la figure B, tracer **une ellipse** de foyer solaire, tangente au cercle terrestre au départ, puis coupant le cercle martien au point de Q14. Prolongée au-delà, elle atteint son aphélie sur le demi-axe $x<0$, **à l'extérieur de l'orbite martienne**.
+
+**Figure B complétée.**
+
+```text
+                           ↑ y
+                           │
+                  ...................
+              ....****←****│        .....
+            *******       *******       ...
+         ··M*              :    ****      ...
+       ···.         :::::::::::::::***      ...
+      ··.        :::       │       ::**       ..
+    ··..       :::         │         :***      ..
+   ··..       ::           │           :**      ..
+   · .       ::            │            :*       .
+  ··..      ::             │             **      ..
+  · .       :              │              *       .
+ ─H─.───────:──────────────S──────────────T───────.───→ x
+  · .       :              │              ·       .
+  ··..      ::             │             ··      ..
+   · .       ::            │            :·       .
+   ··..       ::           │           :··      ..
+    ··..       :::         │         :···      ..
+      ··.        :::       │       ::··       ..
+       ···.         :::::::::::::::···      ...
+         ····              :    ····      ...
+            ·······       ·······       ...
+              ....·········│        .....
+                  ...................
+                           │
+
+S Soleil · T Terre au départ · M Mars à l’arrivée
+H aphélie du prolongement de l’ellipse
+: orbite terrestre    . orbite martienne
+* trajet aller        · prolongement de l’ellipse
+```
 
 ### Q17
 #### Solution
@@ -206,13 +282,19 @@ $$\boxed{\Delta t'=2{,}15\,\frac{a_T}{V_T}(1+e)^{3/2}\simeq1{,}51\times10^7\ \ma
 ### Q22
 #### Solution
 
-À $t$, la quantité de mouvement du système fermé est $m\vec v$. À $t+\mathrm dt$, le vaisseau a la masse $m-D\,\mathrm dt$ et la vitesse $\vec v+\mathrm d\vec v$. La masse éjectée $D\,\mathrm dt$ a pour vitesse héliocentrique $\vec v+\vec v_1$ à l'ordre utile. Les forces extérieures étant négligées, la conservation de la quantité de mouvement donne, au premier ordre,
+À $t$, la quantité de mouvement du système fermé est $m\vec v$. À $t+\mathrm dt$, le vaisseau a la masse $m-D\,\mathrm dt$ et la vitesse $\vec v+\mathrm d\vec v$.
+
+La masse éjectée $D\,\mathrm dt$ a pour vitesse héliocentrique $\vec v+\vec v_1$ à l'ordre utile. Les forces extérieures étant négligées, le bilan de quantité de mouvement s'écrit, au premier ordre,
+
+$$(m-D\,\mathrm dt)(\vec v+\mathrm d\vec v)+D\,\mathrm dt(\vec v+\vec v_1)=m\vec v.$$
+
+En développant et en négligeant le produit $\mathrm dt\,\mathrm d\vec v$, il reste
 
 $$m\,\mathrm d\vec v+D\vec v_1\,\mathrm dt=\vec 0.$$
 
-L'équation du vaisseau est donc
+L'équation du vaisseau s'écrit donc, avec la poussée $\vec F=-D\vec v_1$,
 
-$$\boxed{m(t)\frac{\mathrm d\vec v}{\mathrm dt}=\vec F,\qquad \vec F=-D\vec v_1}$$
+$$\boxed{m(t)\frac{\mathrm d\vec v}{\mathrm dt}=\vec F}$$
 
 ### Q23
 #### Solution
@@ -230,25 +312,29 @@ La projection de Q22 donne $\mathrm dv=-v_1\,\mathrm dm/m$. Pour une masse final
 
 $$\boxed{m_c=m_0\bigl(1-\exp(-\Delta V/v_1)\bigr)\simeq1{,}32\times10^5\ \mathrm{kg}}$$
 
-Ces **132 t** représentent environ 37 % de la masse initiale. Le liquide occupe $m_c/\mu_{\rm LH2}\simeq1{,}86\times10^3\ \mathrm{m^3}$, soit une longueur de **24 m** à pleine section cylindrique de diamètre 10 m. C'est plausible pour un vaisseau de près de 100 m comportant deux réservoirs, sans que cela prouve leur capacité utile exacte.
+Ces **132 t** représentent environ 37 % de la masse initiale. Le liquide occupe $m_c/\mu_{\rm LH2}\simeq1{,}86\times10^3\ \mathrm{m^3}$, soit une longueur de **24 m** à pleine section cylindrique de diamètre 10 m. Sur la figure 1, l'échelle de 96,7 m donne un ordre de grandeur de 45 m pour la longueur cumulée des réservoirs (2) et (3). Le volume requis est plausible à cette échelle. La capacité utile dépend de leurs dimensions intérieures.
 
 ### Q25
 #### Solution
 
-Le supplément de vitesse **héliocentrique** entre Q8 et Q19 est $\delta u\simeq0{,}596\ \mathrm{km\,s^{-1}}$. Si l'on conserve la même correction additive de départ depuis l'orbite basse, l'incrément de Q24 passe de $b=3{,}70$ à $b'=b+\delta u\simeq4{,}30\ \mathrm{km\,s^{-1}}$. À masse initiale inchangée, le supplément est
+Modélisons les deux injections par une impulsion tangentielle depuis la même orbite terrestre circulaire, où la vitesse est $w$. On assimile les gains héliocentriques $u$ de Q8 et $u'$ de Q19 aux vitesses relatives à la Terre en fin d'échappement, orientées dans le sens du mouvement terrestre. Près de la Terre, on ne retient que son attraction. Le potentiel gravitationnel massique au départ vaut $-w^2$, d'après la condition d'orbite circulaire. Pour l'incrément $b$ de Q24, la conservation de l'énergie après l'impulsion donne
 
-$$\boxed{\delta m=m_0e^{-b/v_1}\bigl(1-e^{-\delta u/v_1}\bigr)\simeq16{,}2\ \mathrm{t}}$$
+$$\frac{(w+b)^2}{2}-w^2=\frac{u^2}{2}.$$
 
-Cela porte la consommation à **environ 148 t pour l'injection**. C'est une estimation : le sujet ne prescrit pas de loi reliant les deux incréments depuis l'orbite basse. Si l'on compare *uniquement* les impulsions héliocentriques de I.C et I.D, la même formule avec $b=2{,}93\ \mathrm{km\,s^{-1}}$ donne **17,8 t** de supplément.
+Avec $b=3{,}70\ \mathrm{km\,s^{-1}}$ et $u\simeq2{,}93\ \mathrm{km\,s^{-1}}$, la racine positive donne $w\simeq8{,}03\ \mathrm{km\,s^{-1}}$ dans ce modèle. L'injection rapide demande alors $b'=\sqrt{2w^2+{u'}^2}-w\simeq3{,}86\ \mathrm{km\,s^{-1}}$. La différence des consommations de Q24 vaut
+
+$$\boxed{\delta m=m_0e^{-b/v_1}\bigl(1-e^{-(b'-b)/v_1}\bigr)\simeq4{,}5\ \mathrm{t}}$$
+
+La consommation totale pour l'injection rapide est d'environ **137 t** sous ces hypothèses.
 
 ### II.B — Approche thermodynamique
 
 ### Q26
 #### Solution
 
-Pour un cœur en régime permanent, sans travail utile ni variation appréciable d'énergie cinétique ou potentielle, $P_{\rm th}=D_m(h_0-h_{\rm entrée})$. Le saut d'enthalpie massique comprend la vaporisation, puis le réchauffement du gaz parfait :
+Pour un cœur en régime permanent, sans travail utile ni variation appréciable d'énergie cinétique ou potentielle, $P_{\rm th}=D_m(h_0-h_{\text{entrée}})$. Le saut d'enthalpie massique comprend la vaporisation, puis le réchauffement du gaz parfait :
 
-$$h_0-h_{\rm entrée}=\frac{\Delta H_{\rm vap}}{M_{\rm H_2}}+c_p(T_0-T_{\rm vap}).$$
+$$h_0-h_{\text{entrée}}=\frac{\Delta H_{\rm vap}}{M_{\rm H_2}}+c_p(T_0-T_{\rm vap}).$$
 
 Avec $c_p=\gamma R/[(\gamma-1)M_{\rm H_2}]$, il vient, **par moteur**,
 
@@ -266,7 +352,7 @@ Le gaz parfait sort du cœur avec la masse volumique $\mu_0=P_0/(rT_0)$. La cons
 
 $$\boxed{v_0=\frac{D_mrT_0}{P_0S_0}\simeq1{,}45\times10^2\ \mathrm{m\,s^{-1}}}$$
 
-Cette vitesse est très inférieure aux $8{,}09\ \mathrm{km\,s^{-1}}$ requis. **La tuyère est indispensable à la performance annoncée** : elle convertit l'enthalpie du gaz chaud en énergie cinétique dirigée.
+La vitesse d'éjection requise de $8{,}09\ \mathrm{km\,s^{-1}}$ est environ 56 fois plus grande. **La tuyère est indispensable à la performance annoncée** : elle convertit l'enthalpie du gaz chaud en énergie cinétique dirigée.
 
 ### II.C — La tuyère
 
@@ -280,7 +366,7 @@ Pour la détente accélératrice recherchée, alimentée par le gaz presque au r
 ### Q30
 #### Solution
 
-En régime stationnaire unidimensionnel, l'accélération convective vaut $v\,\mathrm dv/\mathrm dx$. La projection de l'équation d'Euler donne
+En régime stationnaire, $\partial_t\vec v=\vec 0$. Comme $\vec v=v(x)\vec e_x$, l'opérateur $\vec v\cdot\vec\nabla$ se réduit à $v\,\mathrm d/\mathrm dx$. Le gradient de pression a pour seule composante $\mathrm dP/\mathrm dx$ selon $x$. La projection de l'équation d'Euler donne
 
 $$\boxed{\mu v\frac{\mathrm dv}{\mathrm dx}=-\frac{\mathrm dP}{\mathrm dx}}$$
 
@@ -386,7 +472,7 @@ La loi isentropique donne $T/T_0=(P/P_0)^{(\gamma-1)/\gamma}$. En remplaçant ce
 
 $$v^2-v_0^2=2c_p(T_0-T).$$
 
-C'est la **conservation de l'enthalpie totale** $h+v^2/2$ dans la tuyère adiabatique, sans travail utile. Par différentiation,
+C'est le premier principe en régime permanent pour la tuyère adiabatique, sans travail utile ni variation d'énergie potentielle. Il traduit la **conservation de l'enthalpie totale** $h+v^2/2$. Par différentiation,
 
 $$\boxed{\mathrm dT=-\frac{\gamma-1}{\gamma r}\,v^2\frac{\mathrm dv}{v}}$$
 
@@ -425,7 +511,7 @@ La correction de vitesse à l'entrée est inférieure à $1\ \mathrm K$. Dans l'
 - **Col :** $M_c=1$ donne $T_c\simeq2T_0/(\gamma+1)\simeq2080\ \mathrm K$, puis $v_c\simeq3{,}48\ \mathrm{km\,s^{-1}}$. Avec $\mu_c\simeq0{,}427\ \mathrm{kg\,m^{-3}}$, on trouve $S_c\simeq0{,}0184\ \mathrm{m^2}$ et **$d_c\simeq0{,}153\ \mathrm m$**.
 - **Sortie :** à environ $250\ \mathrm K$, $\mu_1\simeq2{,}1\times10^{-3}\ \mathrm{kg\,m^{-3}}$. Ainsi $S_1\simeq1{,}6\ \mathrm{m^2}$ et **$d_1\simeq1{,}4\ \mathrm m$**.
 
-Le col est environ quatre fois plus étroit en diamètre que le cœur de $0{,}60\ \mathrm m$ ; la sortie est environ neuf fois plus large que le col. Ce sont les proportions à comparer au plan de la figure 2, dont les cotes ne sont pas lisibles dans l'extrait.
+Le col mesure environ un quart du diamètre du cœur de $0{,}60\ \mathrm m$ et la sortie un peu plus du double. Les largeurs intérieures visibles sur le plan de la figure 2 donnent des proportions du même ordre.
 
 ### Q46
 #### Solution
@@ -434,7 +520,7 @@ La loi isentropique fournit
 
 $$\boxed{P_1=P_0\left(\frac{T_1}{T_0}\right)^{\gamma/(\gamma-1)}\simeq2{,}2\times10^3\ \mathrm{Pa}}$$
 
-Le rapport $P_1/P_0$ est d'environ $3{,}2\times10^{-4}$ : la détente est très importante, mais $P_1$ reste **bien supérieure à la pression du vide spatial**. L'adaptation n'est pas exacte ; le jet continue à se détendre après la sortie. À $T_1\simeq250\ \mathrm K$, très au-dessus de la température critique de l'hydrogène (environ $33\ \mathrm K$), et à cette basse pression, **le dihydrogène reste gazeux**.
+Le rapport $P_1/P_0$ est d'environ $3{,}2\times10^{-4}$ : la détente est très importante, mais $P_1$ reste **bien supérieure à la pression du vide spatial**. L'adaptation n'est pas exacte ; le jet continue à se détendre après la sortie. Sur le diagramme de phases fourni, la courbe de coexistence liquide–gaz s'arrête au point critique, vers $-240\,^\circ\mathrm C$. À environ $-23\,^\circ\mathrm C$ et $0{,}022\ \mathrm{atm}$ en sortie, **le dihydrogène reste gazeux**.
 
 ## Bilan
 
