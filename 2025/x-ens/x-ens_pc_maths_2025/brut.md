@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 14 avril 2025 dure quatre heures, sans calculatrice. Ses 27 questions étudient les **perturbations de rang un**. Les deux premières parties caractérisent les matrices de rang un, puis calculent le déterminant et l’inverse de $A+\mathbf{u}\mathbf{v}^{\mathsf T}$. La troisième étudie le déplacement des valeurs propres lorsque $A$ est symétrique et que $\mathbf{v}=\mathbf{u}$ est unitaire.
