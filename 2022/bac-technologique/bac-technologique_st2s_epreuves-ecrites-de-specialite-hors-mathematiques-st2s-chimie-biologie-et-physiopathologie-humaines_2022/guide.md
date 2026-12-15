@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du mercredi 11 mai 2022 dure quatre heures. La **chimie** (environ une heure, coefficient 3) combine lectures de graphiques, calculs et identification de groupes fonctionnels. La **biologie et physiopathologie humaines** (environ trois heures, coefficient 13) suit le devenir du paracétamol, les effets de l’ibuprofène et l’étude d’un traitement antibiotique. Les deux parties sont notées sur 20 et sont à rendre sur des copies séparées.
@@ -154,7 +156,7 @@ La formule du glucose explique ses interactions avec l’eau. Les dernières que
 ### Q1
 
 > [!INDICATION]
-> Repérez les groupements avec un atome d’oxygène. Examinez séparément les ramifications de la chaîne et son extrémité qui porte une double liaison.
+> Repérez les groupements avec un atome d’oxygène. Comparez les liaisons de l’oxygène aux deux extrémités de la chaîne carbonée.
 
 #### Solution
 
@@ -311,7 +313,7 @@ Pour une femme adulte, le document 1 indique une concentration normale comprise 
 
 #### Solution
 
-La graisse de bœuf contient principalement de la stéarine, qui est un triglycéride saturé. **La patiente peut privilégier les morceaux maigres et limiter les morceaux gras.** Elle peut aussi varier les viandes, en privilégiant par exemple la volaille, conformément au document 2.
+La stéarine étudiée à la question 1 est un exemple de triglycéride saturé présent dans la graisse de bœuf. Le document 2 conseille de réduire les apports en acides gras saturés. **La patiente peut privilégier les morceaux maigres et limiter les morceaux gras.** Elle peut aussi varier les viandes, en privilégiant par exemple la volaille, conformément au document 2.
 
 ### Q6.1
 
@@ -480,6 +482,8 @@ Le liquide filtré contient 0 g d’ammoniac, contre 0,75 g dans l’urine défi
 
 **En rouge**, tracer le trajet des produits de dégradation du foie vers le plasma, puis du plasma vers les reins et des reins vers l’extérieur, sous forme d’urine. Les deux trajets empruntent le plasma pour transporter des molécules différentes.
 
+## 1.3. Risques de la consommation excessive de paracétamol
+
 ### Q1.3.1
 
 > [!INDICATION]
@@ -511,7 +515,7 @@ La **N-acétylcystéine favorise la reconstitution du glutathion hépatique**. L
 
 ## 2. Les effets indésirables de l’utilisation de l’ibuprofène
 
-Les questions obligatoires et le choix 2A portent sur la réaction inflammatoire. Le choix 1B mobilise l’anatomie du cœur pour comprendre le contexte de l’infarctus du myocarde.
+La question obligatoire 2.1 et le choix 2A portent sur la réaction inflammatoire. Le choix 1B mobilise l’anatomie du cœur pour comprendre le contexte de l’infarctus du myocarde.
 
 ### Q2.1
 
@@ -661,7 +665,7 @@ Mélange initial : S majoritaires, R minoritaires
                      → population mixte, sans sélection par cet antibiotique
 ```
 
-Avec des vitesses de croissance comparables en l’absence d’antibiotique, les bactéries sensibles restent majoritaires puisqu’elles sont plus nombreuses au départ. Les proportions précises dépendraient de la croissance des deux groupes.
+Si les deux groupes ont le même taux de croissance en l’absence d’antibiotique, leurs proportions se maintiennent et les bactéries sensibles restent majoritaires. Si les taux diffèrent, les proportions peuvent évoluer.
 
 ### Q3.5
 
