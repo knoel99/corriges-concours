@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans « Concision et ambiguïté », on lit d'abord un même mot dans trois automates à deux états. Ils reconnaissent le même langage et ne diffèrent que par leurs boucles. Que change le nombre de façons d'accepter un mot ? Le sujet aboutit à deux écarts exponentiels sur la taille des automates.
@@ -657,7 +659,11 @@ Soit $q$ l'état commun aux coupures de $uv$ et $u'v'$. Le premier calcul part d
 
 La suite $s^r$ énumère les parties des $r$ premières lettres, chacune écrite dans l'ordre croissant. En effet, $s^0$ représente la partie vide. À l'étape $r$, les parties sans $\alpha_r$ sont suivies des mêmes parties augmentées de $\alpha_r$. Chacune apparaît une seule fois.
 
-Dans $s=s^n$, la comparaison de deux mots de la première moitié donne $M_{n-1}$. Si un seul des mots est dans la seconde moitié, $\alpha_n$ ne peut être commune et on retrouve le même bloc. Si les deux mots y sont, ils partagent $\alpha_n$. Notons $\mathbf 1_{n-1}$ la matrice carrée d'ordre $2^{n-1}$ dont tous les coefficients valent 1. On a alors
+Posons $m=2^{n-1}$ et notons $t=s^{n-1}$. Pour $0\le i<m$, on a $s_i=t_i$ et $s_{m+i}=t_i\cdot\alpha_n$.
+
+Fixons $0\le i,j<m$. Dans les blocs supérieur gauche, supérieur droit et inférieur gauche, on compare $t_i$ et $t_j$ avec la dernière lettre $\alpha_n$ ajoutée à au plus un des deux mots. Cet ajout ne change pas leurs lettres communes. Le coefficient à la position $(i,j)$ de chacun de ces blocs vaut donc $M_{n-1}[i,j]$.
+
+Dans le bloc inférieur droit, les deux mots contiennent $\alpha_n$, d'où $M_n[m+i,m+j]=1$. Notons $\mathbf 1_{n-1}$ la matrice carrée d'ordre $m$ dont tous les coefficients valent 1. On a alors
 
 $$
 \boxed{M_n=\begin{pmatrix}
@@ -830,7 +836,7 @@ $$
 La construction de Q4.3 atteint cette borne.
 
 > [!PIEGE]
-> Le rang ne compte que des états qui interviennent entre deux mots tests. Les deux unités supplémentaires doivent correspondre à des états distincts entre eux et absents du premier décompte. Le rejet de $\varepsilon$ assure la première propriété, Q4.10 la seconde.
+> Le rang donne une borne inférieure sur le nombre d'états qui interviennent aux coupures entre deux mots tests. Les deux unités supplémentaires doivent correspondre à des états distincts entre eux et absents du premier décompte. Le rejet de $\varepsilon$ assure la première propriété, Q4.10 la seconde.
 
 ## Bilan
 
@@ -845,4 +851,4 @@ La construction de Q4.3 atteint cette borne.
 | $L_n$ pour $n\ge 1$ | $n+1$ états sans ambiguïté | $2^n$ états en déterministe complet |
 | $K_n$ pour $n\ge 2$ | $n+2$ états avec ambiguïté | $2^n+1$ états sans ambiguïté |
 
-**Pour reprendre le sujet sans aide.** Refaire d'abord Q2.2 en formulant l'invariant après un préfixe, puis Q3.5 en vérifiant les deux positions extrêmes. Pour Q4.7, reconstruire $M_2$, entourer les cases portant une même coupure et expliquer pourquoi une case ne peut être comptée deux fois. Revoir au besoin le parcours en largeur, la stabilité des langages réguliers par différence, les familles génératrices et le calcul du noyau d'une matrice par blocs.
+**Pour reprendre le sujet sans aide.** Refaire d'abord Q2.2 en formulant l'invariant après un préfixe, puis Q3.5 en vérifiant les deux positions extrêmes. Pour Q4.7, reconstruire $M_2$ et utiliser l'automate de Q4.3 sur deux lettres pour entourer les cases qui partagent un état de coupure. Expliquer pourquoi une case ne peut être comptée deux fois. Revoir au besoin le parcours en largeur, la stabilité des langages réguliers par différence, les familles génératrices et le calcul du noyau d'une matrice par blocs.
