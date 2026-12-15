@@ -4,16 +4,38 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
+**Révision** · GPT-6.2 Sol Ultra standard
 
-**Corrigé incomplet. La consigne et le texte à étudier manquent.** La notice situe cette épreuve de spécialité de l’ENS de Lyon dans la série Lettres et arts. Elle renvoie à la page 6 du fascicule LC 563 de la session 2025.
+**Problématique** · Comment Aymé fait-il d’une naissance invraisemblable le révélateur comique des comportements et des discours qui règlent la vie de Claquebue ?
 
 ### Q1
 
 #### Solution
 
-La seule phrase reproduite dans la notice, « Épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. », précise la provenance du sujet. Elle ne donne ni la référence de l’œuvre ni une ligne du passage. On ne peut donc établir la situation d’énonciation, délimiter les mouvements du texte ou justifier une problématique par des citations.
+Près du début de *La Jument verte* (1933), Marcel Aymé fait surgir une curiosité dans un village des dernières années du Second Empire. Une jument verte est née chez le maquignon Jules Haudouin. La nouvelle précipite la commune vers l’écurie, le rassemblement tourne à la fête macabre, puis la renommée de l’animal gagne les environs, l’Académie des sciences et la Cour. Le récit et les paroles rapportées donnent à cette montée en importance une allure comique. Il faut d’abord examiner comment le narrateur installe l’invraisemblable, puis comment le rassemblement fait éclater les convenances, enfin comment la circulation de la nouvelle met au jour les intérêts et les prétentions des autorités.
 
-## Bilan
+**I. Une voix narrative qui accueille l’invraisemblable**
 
-**L’étude reste à rédiger.** Il faut disposer de la consigne et de l’extrait intégral à partir de la page 6 de `251113.pdf`, y compris la suite éventuelle en page 7.
+Dès l’ouverture, la nouvelle devient le sujet d’une série de verbes d’action au passé simple (l. 1–2). Le verbe « zigzagua » lui prête la mobilité d’un corps lancé à travers le paysage. Le décompte de ses trois tours, puis son mouvement circulaire sur la place de la mairie, rendent visible la propagation de la rumeur avec une précision comique. Le trajet de la nouvelle se prolonge dans la course des habitants. Le galop et les morsures aux jarrets leur prêtent une conduite animale (l. 3–5), tandis que la jument demeure dans l’écurie. L’animal extraordinaire rend ainsi perceptible l’étrangeté des humains qui se pressent pour le voir.
+
+Le récit fait attendre une confirmation. À son entrée en scène, le maquignon est saisi dans son attitude, avec ses mains ensanglantées et son hilarité (l. 14–16). Sa parole confirme la couleur extraordinaire par une comparaison avec une pomme, objet familier. Plus loin, quand le maquignon présente la bête sous deux angles (p. 7), le lecteur apprend comment elle est montrée et doit encore l’imaginer. L’économie de la description concentre l’attention sur le spectacle que donnent les spectateurs.
+
+Le narrateur traite de la même façon la mortalité soudaine des vieillards. Le premier décès est suivi d’un rire plus fort, puis les morts se multiplient (p. 6). Les articulations temporelles ordonnent ces événements tout en laissant leur relation de cause à effet incertaine. Le bilan, donné au début de la page 7 par catégories d’âge, compte onze morts en moins d’une demi-heure. Cette forme de relevé précis fait accepter au récit l’énormité de ce qu’il rapporte. Le doute exprimé plus tard par le premier savant appartient à ce personnage. La voix qui raconte laisse cohabiter sans explication une géographie ordinaire, un animal invraisemblable et une série de morts insolites. Ce ton égal éloigne la scène de l’hésitation propre au fantastique.
+
+**II. Une fête dont la farce révèle la violence**
+
+Dans la cour, les habitants prennent le prétexte de la naissance pour rejouer leurs querelles (l. 8–14). Les plus pieux sollicitent un exorcisme, les républicains apostrophent le curé et le maire reçoit un coup qui lui fait monter un discours à la gorge. Cette dernière image matérialise la parole publique. Elle semble jaillir du corps sous l’effet du coup, comme dans une farce. Les plaintes symétriques des jeunes femmes et des vieilles, opposées par la présence ou l’absence de la négation, prolongent le comique de situation. L’enchaînement rapide des cris et des gestes donne à la cour l’allure d’une scène où chaque groupe montre ses habitudes.
+
+Avec la chute du premier vieillard, la gesticulation et les cris de la foule transforment la mort en spectacle (l. 17–22). Les répliques brèves, dont l’une identifie le vieux Rousselier, ponctuent les chutes comme autant de numéros. L’atténuation « un peu » prépare le détail des coups de pied portés aux vieillards et donne à la cruauté la tournure d’un service rendu. Ce décalage produit le grotesque. Les personnages rient et participent au spectacle. Le lecteur, qui voit comment la narration présente leur conduite, mesure aussi la violence de ce divertissement.
+
+Le cri collectif à la ligne 7 se réduit à la satisfaction de voir arriver un événement. À la fin du rassemblement (p. 7), l’idée revient dans la pensée des villageois, rapportée indirectement au plus-que-parfait. La reprise fait de la satisfaction finale l’accomplissement de l’attente initiale, alors même que le spectacle a changé de nature. Le curé, qui assiste les moribonds puis monte sur un baquet pour couvrir les rires, parle de la scène comme d’un divertissement dont on clôt la première séance. Lors des funérailles, son discours sur la fragilité de la vie rétablit la solennité attendue. Le voisinage des deux prises de parole fait ressortir la façon dont les convenances reprennent leurs droits après la fête.
+
+**III. Une renommée qui met les autorités à l’épreuve**
+
+À mesure que la nouvelle se propage, l’exagération change de fonction. L’adverbe « même » (p. 7) présente l’arrivée de visiteurs des environs du chef-lieu comme un rayonnement considérable. Cette emphase donne à entendre la fierté de Claquebue. Le défilé dominical dans l’écurie profite au commerce du maquignon, qui se met aussi à fréquenter la messe « à tout hasard ». La locution suggère une dévotion de précaution et prête une couleur intéressée à la conduite du personnage. Le même enchaînement conduit à la candidature de Haudouin aux élections municipales. La menace de vendre la jument suffit à obtenir l’appui des cafetiers, dont la prospérité dépend de l’affluence. Le prestige de l’animal devient ainsi une ressource commerciale et électorale.
+
+La dispute académique transpose ce jeu d’intérêts dans le domaine du savoir (p. 7). Le professeur commence par aller voir la jument. Le premier savant, lui, se prévaut de son âge et de ses lectures pour conclure à l’impossibilité du fait. Le « donc » donne à ce déni l’apparence d’une déduction. La réponse indirectement rapportée du second savant prend appui, elle aussi, sur des livres. Il invoque les auteurs de l’Antiquité en prêtant à leurs textes des témoignages que seule une lecture forcée pourrait y découvrir. La symétrie des raisonnements rend visible leur défaut commun. Chacun décide de la valeur de l’observation en fonction de l’autorité qu’il prête à l’écrit.
+
+Le discours direct revient avec Napoléon III dans la dernière ligne. Sa question étonnée conduit à une comparaison dont le second terme, le « ministre vertueux », assimile la probité politique à une rareté. Le trait fait porter le comique sur le gouvernement que l’Empereur dirige lui-même. À l’autre bout du passage, les républicains de Claquebue avaient déjà profité de la nouvelle pour lancer leur cri contre l’Empire. La fin reprend cette rencontre inattendue entre la jument et la politique, à une autre échelle et sur le mode du mot d’esprit.
+
+**L’incipit tire ainsi son comique du sérieux avec lequel sont racontés des événements incongrus et de la diversité des discours qu’ils suscitent.** La rumeur, la farce collective et les échanges entre notables font apparaître, à partir de la même naissance, les conduites et les intérêts que les rôles sociaux recouvrent d’ordinaire.
