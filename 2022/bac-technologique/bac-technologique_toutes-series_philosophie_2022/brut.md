@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 15 juin 2022 (22 - PHTEME1) dure quatre heures et a pour coefficient 4. La
@@ -229,11 +231,11 @@ varient avec les dispositions et les croyances qui orientent le jugement.
 
 #### Solution
 
-Faire parler « de la même manière » signifie ici amener des témoins à déposer sur un même
-fait. Leur divergence de caractère, d’intérêts et de préjugés rend difficile d’attribuer
+Faire parler « de la même manière » signifie ici amener des témoins à s’accorder sur ce qui
+s’est produit. Leur divergence de caractère, d’intérêts et de préjugés rend difficile d’attribuer
 l’accord à un même penchant. Si leurs récits résultaient de leurs façons particulières de
-se tromper, ils devraient diverger comme celles-ci. Le fait lui-même fournit une cause
-commune à leur accord. Diderot retourne ainsi l’objection du sceptique. Plus les passions
+se tromper, ils devraient diverger comme celles-ci. Pour Diderot, seule la réalité du fait
+peut alors expliquer leur accord. Il retourne ainsi l’objection du sceptique. Plus les passions
 des témoins sont diverses et capricieuses, plus l’accord de leurs récits sur un fait est
 difficile à expliquer autrement que par la réalité de celui-ci.
 
@@ -363,7 +365,7 @@ en conclut avec force qu’il n’a plus à douter de la réalité du fait.
 
 * * *
 
-Les dernières phrases mettent en scène un interlocuteur qui voudrait aggraver le doute en
+La dernière phrase met en scène un interlocuteur qui voudrait aggraver le doute en
 insistant sur le caractère capricieux et déraisonnable des passions. La construction
 « Plus vous me prouverez » introduit son objection. À son « grand étonnement », la diversité
 qu’il invoque rend l’accord plus convaincant. En effet, plus il existe de manières différentes

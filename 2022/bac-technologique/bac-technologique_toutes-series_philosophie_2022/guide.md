@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 15 juin 2022 (22 - PHTEME1) dure quatre heures et a pour coefficient 4. La
@@ -142,8 +144,8 @@ difficultés soulevées à chaque étape.
 
 > [!INDICATION]
 > Comparez deux règlements identiques dans leur contenu. Dans le premier cas, l’auteur peut
-> les modifier à sa convenance. Dans le second, les personnes concernées peuvent délibérer
-> et contester leur application. Qu’est-ce qui change dans la situation de ces personnes ?
+> le modifier à sa convenance. Dans le second, les personnes concernées peuvent délibérer
+> et contester son application. Qu’est-ce qui change dans la situation de ces personnes ?
 
 ##### Solution
 
@@ -267,7 +269,7 @@ dire quel moyen est employé, contre quoi et avec quels effets.
 
 Comment défendre effectivement un droit menacé tout en préservant les exigences de justice
 qui donnent à ce droit sa valeur ? Une interdiction systématique des recours non autorisés
-laisserait sans moyens ceux à qui une loi impose précisément l’injustice qu’ils dénoncent.
+pourrait laisser sans recours effectif ceux à qui une loi impose l’injustice qu’ils dénoncent.
 Une permission illimitée les autoriserait, par exemple, à léser un tiers en invoquant leur
 cause. Il faut donc évaluer le rapport entre le moyen employé, le droit qu’il protège et le
 tort qu’il peut produire.
@@ -420,7 +422,7 @@ Le texte demande comment connaître la vérité d’un fait par la parole d’au
 « infaillible » signifie absolument certain, que « croît » signifie augmente et que
 « je puis » signifie je peux. La difficulté tient à l’usage que fait Diderot de la diversité
 des erreurs. Soulignez le passage du singulier au pluriel autour de « Mais » et repérez
-l’interlocuteur auquel l’auteur répond dans les dernières phrases.
+l’interlocuteur auquel l’auteur répond dans la dernière phrase.
 
 **Option de rédaction n° 1.** Les repères A.1 à C.2 permettent de retrouver les questions
 dans l’énoncé. Les réponses suivent l’ordre des rubriques. Dans le commentaire, partez de
@@ -561,8 +563,9 @@ d’évaluer un témoin pris seul et à l’examen de l’accord de plusieurs.
    ces tendances séparent s’accordent néanmoins sur un fait, le fait lui-même rend compte
    de la convergence.
 3. **Retourner une objection**, de « Plus vous me prouverez » à la fin. L’interlocuteur
-   invoque la déraison des passions pour aggraver le doute. Diderot montre que cette
-   diversité renforce la valeur de l’accord lorsqu’un même fait est rapporté par tous.
+   invoque la déraison des passions et la multiplicité des erreurs pour aggraver le doute.
+   Diderot montre que la diversité des sources d’erreur renforce la valeur de l’accord
+   lorsqu’un même fait est rapporté par tous.
 
 ### Q7
 
@@ -575,10 +578,10 @@ d’évaluer un témoin pris seul et à l’examen de l’accord de plusieurs.
 #### Solution
 
 L’accord de témoins aux dispositions et aux intérêts différents permet d’établir la réalité
-du fait sur lequel ils s’accordent. La diversité qui rend leurs déclarations individuelles
-sujettes à l’erreur donne à leur concordance sa force. Diderot juge que leurs causes
-particulières d’erreur conduiraient à des récits divergents et que, dans le cas décrit, la
-vérité seule explique leur accord.
+du fait sur lequel ils s’accordent. Les passions et les préjugés peuvent fausser le récit
+de chaque témoin. Leur diversité d’un témoin à l’autre donne sa force à la concordance
+des récits. Diderot juge que ces causes particulières d’erreur conduiraient à des récits
+divergents et que, dans le cas décrit, la vérité seule explique leur accord.
 
 ### C. Commentaire
 
@@ -683,8 +686,8 @@ expliquez quelle étape du raisonnement chacune permet de comprendre.
 #### Partie III — Le dernier mouvement revient sur l’objection du doute
 
 > [!INDICATION]
-> Lisez les phrases en « plus » en distinguant la preuve qu’apporterait l’interlocuteur
-> et ce que Diderot croit pouvoir en tirer.
+> Repérez les trois occurrences de « plus » dans la dernière phrase. Distinguez la preuve
+> qu’apporterait l’interlocuteur et ce que Diderot croit pouvoir en tirer.
 
 ##### Solution
 
@@ -717,7 +720,7 @@ l’auteur passe de la fiabilité individuelle à la justification d’un jugeme
 
 En dissertation, repérez le mot qui donne toute sa portée à la question. Pour le premier
 sujet, vérifiez ce qui suit si l’on étend « personne » à toutes les autorités. Pour le
-deuxième, testez la permission qu’exprime « tous » sur un procédé précis. En explication
+deuxième, testez sur un procédé précis l’idée que tous les moyens seraient permis. En explication
 de texte, repérez les changements d’objet et de destinataire. Lors de la relecture,
 vérifiez que chaque transition formule la difficulté qui rend l’étape suivante nécessaire
 et que chaque exemple sert à prouver ou à discuter un point identifié.
