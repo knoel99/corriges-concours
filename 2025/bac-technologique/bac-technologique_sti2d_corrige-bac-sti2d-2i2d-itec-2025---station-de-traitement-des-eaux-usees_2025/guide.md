@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La station de traitement des eaux usées (STEU) de la Feyssine reçoit une partie des effluents de la métropole de Lyon. À l’entrée, une grille retient les gros déchets. Plus loin, le traitement produit des boues dont la station peut tirer de l’énergie. L’épreuve du 10 septembre 2025 relie ces deux étapes à des choix de conception.
@@ -51,7 +53,7 @@ D’après le plan DT3, **le site satisfait aux quatre exigences d’implantatio
 
 - **Accès.** Le boulevard périphérique à deux fois deux voies permet l’accès des semi-remorques.
 - **Milieu récepteur.** Le Rhône borde le terrain et peut recevoir les eaux traitées.
-- **Collecte.** Le collecteur d’égout longe le site, ce qui facilite le raccordement. Une implantation en point bas favorise l’écoulement gravitaire.
+- **Collecte.** Le collecteur d’égout passe à proximité du site, ce qui facilite le raccordement. Une implantation en point bas favorise l’écoulement gravitaire.
 - **Environnement direct.** La station se trouve entre les parcs de la Feyssine et de Crépieux-Charmilles, à l’écart des habitations. Cela limite les nuisances pour les riverains.
 
 ### Q1.3
@@ -166,7 +168,7 @@ $$
 
 #### Solution
 
-Chaque kWh réinjecté évite l’émission de 0,2 kg éq. CO₂ selon la convention du sujet. L’énergie livrée est positive et son impact est négatif. À la ligne (4) du DR2, pour le type 2, on reporte **5 296 000 kWh par an** et l’impact suivant.
+Chaque kWh réinjecté évite l’émission de 0,2 kg éq. CO₂ selon la convention du sujet. L’énergie livrée est positive et son impact est négatif. L’énergie réinjectée de 5 296 000 kWh par an figure déjà à la ligne (4) du DR2. Pour reporter l’impact du type 2, inscrire **1 059 200** après le signe moins imprimé dans la case.
 
 $$
 \begin{aligned}
@@ -282,7 +284,7 @@ On peut attribuer **`172.16.50.201`** à la borne n° 2. Cette adresse appartien
 
 Le dernier octet de la plage des bornes prend toutes les valeurs de 0 à 255 incluses. Les deux adresses exclues en Q3.1 se trouvent en dehors de cette plage.
 
-La plage réservée offre 256 adresses pour les 150 bornes prévues. Leur couverture permet aux détecteurs multigaz portés par les agents de transmettre leurs mesures à la supervision. **Le suivi en temps réel des expositions aux gaz nocifs permet d’alerter rapidement les personnels en danger.**
+La plage réservée offre 256 adresses pour les 150 bornes installées. Leur couverture permet aux détecteurs multigaz portés par les agents de transmettre leurs mesures à la supervision. **Le suivi en temps réel des expositions aux gaz nocifs permet d’alerter rapidement les personnels en danger.**
 
 ## Partie 4 — Comment justifier l’utilisation d’un séparateur de boues biologiques ?
 
@@ -787,7 +789,23 @@ Le vérin fait pivoter le palonnier. Son rouleau dévie le câble central, qui o
 
 Le palonnier (9) pivote autour de $C$ par rapport au bâti (1). **La trajectoire de $B$ est un arc du cercle de centre $C$ et de rayon $CB$.**
 
-Sur le DRS2, on trace ce cercle puis on prolonge la droite $(AB)$ au-delà de $B$. Le second point d’intersection est $B'$, car la tige est sortie en position ouverte. La corde $BB'$ mesure environ 45 mm sur le dessin, à 2 mm près. À l’échelle 1:3, la course réelle vaut
+Sur le DRS2, on trace ce cercle puis on prolonge la droite $(AB)$ au-delà de $B$. Le second point d’intersection est $B'$, car la tige est sortie en position ouverte.
+
+Tracé schématique du DRS2, hors échelle.
+
+```text
+                        .-----------.
+                     .-'             '-.
+                    /                   \
+                   |          C          |
+                   |          ●          |
+                    \                   /
+A ●------------------●-----------------●---------- (AB)
+                     B \             / B'
+                        '-----------'
+```
+
+La corde $BB'$ mesure environ 45 mm sur le dessin, à 2 mm près. À l’échelle 1:3, la course réelle vaut
 
 $$
 \begin{aligned}
