@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Pourquoi une mesure de tension aux bornes d'un fil renseigne-t-elle sur la vitesse de l'air ? Le lien passe par deux lois physiques : la résistance du métal dépend de sa température et la puissance thermique évacuée par l'air dépend de sa vitesse. La difficulté est de déterminer **quelle température** et **quelle puissance** interviennent : les extrémités du fil ne sont pas à la température de son centre, et toute la chaleur produite ne passe pas nécessairement dans l'air.
@@ -11,7 +13,7 @@ Pourquoi une mesure de tension aux bornes d'un fil renseigne-t-elle sur la vites
 - **Partie I, Q1 à Q17.** Un bilan par tranche donne le profil de température. Sa dérivée aux extrémités mesure les pertes vers les supports ; son intégrale donne à la fois la résistance et la puissance cédée au fluide. La distinction entre ces deux opérations est particulièrement utile aux Q7, Q8 et Q17.
 - **Partie II, Q18 à Q24.** Le fil est traité comme un système de température uniforme mais variable dans le temps. Deux bilans successifs décrivent la chauffe puis le refroidissement. Le second fil sert à distinguer la durée de refroidissement d'un objet du temps de parcours d'une perturbation dans le fluide.
 
-**Organisation possible des trois heures, sans calculatrice.** Prévoir environ 1 h 50 pour la partie I, 50 min pour la partie II et 20 min pour la lecture et les vérifications. Les analyses d'unités de Q13–Q14 et les bilans temporels de Q18–Q20 restent abordables même si le calcul de profil n'a pas abouti. Pour les figures, on peut retrouver l'allure des profils de la figure 2 par le calcul ; les légendes des figures 4 et 5 indiquent quelles grandeurs comparer, sans donner de points numériques dans l'extrait.
+**Organisation possible des trois heures, sans calculatrice.** Prévoir environ 1 h 50 pour la partie I, 50 min pour la partie II et 20 min pour la lecture et les vérifications. Les analyses d'unités de Q13–Q14 et les bilans temporels de Q18–Q20 restent abordables même si le calcul de profil n'a pas abouti. Pour les questions graphiques, repérer sur les figures les hauteurs au centre du fil, les pentes de refroidissement et les instants des maxima reçus.
 
 ## Partie I — Étude énergétique de l’anémomètre
 
@@ -28,7 +30,9 @@ On choisit comme surface de section $S_w=\pi d_w^2/4$ et comme périmètre $p_w=
 
 #### Solution
 
-La loi d'Ohm locale d'un métal isotrope est $\vec E=\rho_w\vec j$, ou $\vec j=\sigma_w\vec E$. Le champ $\vec E$ se mesure en $\mathrm{V\,m^{-1}}$ et la densité de courant $\vec j$ en $\mathrm{A\,m^{-2}}$. Le coefficient $\rho_w$ est la résistivité en $\Omega\,\mathrm m$ ; son inverse $\sigma_w$ est la conductivité électrique en $\mathrm{S\,m^{-1}}$.
+La loi d'Ohm locale d'un métal isotrope est $\vec E=\rho_w\vec j$, ou $\vec j=\sigma_w\vec E$. Le champ $\vec E$ se mesure en $\mathrm{V\,m^{-1}}$. La densité de courant $\vec j$ se mesure en $\mathrm{A\,m^{-2}}$.
+
+Le coefficient $\rho_w$ est la résistivité en $\Omega\,\mathrm m$. Son inverse $\sigma_w$ est la conductivité électrique en $\mathrm{S\,m^{-1}}$.
 
 Le courant traverse toutes les sections en série. Sa densité a pour norme $j=I/S_w$. Sur une longueur $\mathrm dx$, la chute de tension est $\mathrm dU=\rho_w(I/S_w)\,\mathrm dx$. À résistivité uniforme, l'intégration donne $U=(\rho_w L_w/S_w)I$, donc
 
@@ -121,12 +125,12 @@ Le coefficient de $T_1$ vaut
 
 $$\boxed{K_1=\alpha K_2-\frac{4h}{\lambda_wd_w}}$$
 
-C'est bien l'identité demandée pour $\alpha K_2$. Le terme $\alpha K_2$ traduit l'augmentation de la production Joule quand le fil s'échauffe ; le terme soustrait traduit l'augmentation des pertes. Pour que $K_1$ soit négatif, il faut que $4h/(\lambda_wd_w)>\alpha K_2$. En développant $S_w$ :
+C'est bien l'identité demandée pour $\alpha K_2$. Le terme $\alpha K_2$ traduit l'augmentation de la production Joule quand le fil s'échauffe. Le terme soustrait traduit l'augmentation des pertes. Pour que $K_1$ soit négatif, il faut que $4h/(\lambda_wd_w)>\alpha K_2$. En développant $S_w$ :
 
 $$\boxed{h>\frac{4\alpha\rho_f I^2}{\pi^2d_w^3}}$$
 
 > [!METHODE]
-> Vérifier les dimensions dans l'équation spatiale : $K_1$ est en $\mathrm{m^{-2}}$, mais $K_2$ en $\mathrm{K\,m^{-2}}$. Seul $1/\sqrt{|K_1|}$ définit directement une longueur.
+> Vérifier les dimensions dans l'équation spatiale. $K_1$ est en $\mathrm{m^{-2}}$. $K_2$ est en $\mathrm{K\,m^{-2}}$. Seul $1/\sqrt{|K_1|}$ définit directement une longueur.
 
 ### Q6
 > [!INDICATION]
@@ -196,11 +200,13 @@ Le profil augmente depuis la gaine gauche jusqu'au centre, puis décroît jusqu'
 
 $$\xi=\frac{1-1/\cosh k}{1-\tanh k/k}.$$
 
-La longueur caractéristique vaut $30d_w$, soit $0{,}15\,\mathrm{mm}$, tandis que le demi-fil mesure $0{,}60\,\mathrm{mm}$. Ainsi $k=4$. Comme $\tanh k=(1-e^{-2k})/(1+e^{-2k})$, sa différence à 1 est minime ici. En revanche, $1/\cosh k$ est de l'ordre de $2e^{-k}$, soit environ $0{,}037$. On trouve
+La longueur caractéristique vaut $30d_w$, soit $0{,}15\,\mathrm{mm}$, tandis que le demi-fil mesure $0{,}60\,\mathrm{mm}$. Ainsi $k=4$.
+
+Comme $\tanh k=(1-e^{-2k})/(1+e^{-2k})$, sa différence à 1 est minime ici. En revanche, $1/\cosh k$ est de l'ordre de $2e^{-k}$, soit environ $0{,}037$. On trouve
 
 $$\boxed{\xi\simeq\frac{1-2e^{-4}}{1-1/4}\simeq1{,}3}$$
 
-**Lecture du graphe à effectuer :** l'abscisse est $x/L_w$ et l'ordonnée est la surchauffe divisée par sa moyenne. Il faut donc comparer le résultat à la hauteur du sommet en $y=0$ pour $k=4$, non à la valeur moyenne du tracé, qui est 1 par construction. Le maximum est encore sensiblement plus élevé que la moyenne.
+On compare cette valeur aux ordonnées en $y=0$ des deux courbes qui encadrent $k=4$. On lit environ $1{,}4$ pour $k=2$. Pour $k=5$, on lit environ $1{,}2$. La valeur calculée se situe entre ces deux hauteurs. Le maximum est encore sensiblement plus élevé que la moyenne.
 
 > [!PIEGE]
 > L'écart d'environ 30 % porte sur $T_w-T_f$, pas sur la température absolue $T_w$.
@@ -221,8 +227,10 @@ $$f(y)=\frac{1-\cosh(2ky)/\cosh k}{1-\tanh k/k}.$$
 
 Les courbes sont symétriques, partent de zéro aux gaines et atteignent un maximum au milieu. Leur aire sur l'intervalle $[-1/2,1/2]$ vaut 1. Deux limites expliquent le changement de forme :
 
-- Pour $k\ll1$, le numérateur est équivalent à $k^2(1-4y^2)/2$ à l'intérieur, et le dénominateur à $k^2/3$. La courbe tend vers une parabole dont le maximum vaut $3/2$. Les gaines influencent tout le fil.
-- Pour $k\gg1$, la fraction $\cosh(x/\ell_c)/\cosh k$ devient petite dès que l'on s'écarte des extrémités de plusieurs $\ell_c$. Le profil présente alors un plateau et deux zones de chute de faible étendue relative. Le maximum normalisé se rapproche de 1.
+- Pour $k\ll1$, le numérateur est équivalent à $k^2(1-4y^2)/2$ à l'intérieur, et le dénominateur à $k^2/3$. Le profil tend vers une parabole dont le maximum vaut $3/2$, comme l'illustre la courbe à $k=0{,}1$. Les gaines influencent tout le fil.
+- Pour $k\gg1$, la fraction $\cosh(x/\ell_c)/\cosh k$ devient petite dès que l'on s'écarte des extrémités de plusieurs $\ell_c$. Le profil à $k=20$ présente ainsi un plateau et deux zones de chute de faible étendue relative. Le maximum normalisé se rapproche de 1.
+
+De $k=2$ à $k=5$, le sommet s'abaisse et s'aplatit progressivement.
 
 Le critère de **fil long** est $L_w/(2\ell_c)\gg1$, et non simplement $L_w/d_w\gg1$. Sur l'essentiel du fil,
 
@@ -238,11 +246,11 @@ Cette approximation n'est pas valable au point de contact lui-même, où la temp
 
 À la température uniforme $T_f$, la résistance du fil serait $R_f=\rho_f L_w/S_w$. Lorsqu'il chauffe, il faut additionner les résistances élémentaires :
 
-$$R_{w,1}=\frac{\rho_f}{S_w}\int_{-L_w/2}^{L_w/2}\left[1+\alpha(T_w(x)-T_f)\right]\mathrm dx.$$
+$$R_{w,\infty}=\frac{\rho_f}{S_w}\int_{-L_w/2}^{L_w/2}\left[1+\alpha(T_w(x)-T_f)\right]\mathrm dx.$$
 
 La première partie de l'intégrale fournit $L_w$ et la seconde fait apparaître la moyenne spatiale. Par conséquent,
 
-$$\boxed{R_{w,1}=R_f\left[1+\alpha(\langle T_w\rangle-T_f)\right]}$$
+$$\boxed{R_{w,\infty}=R_f\left[1+\alpha(\langle T_w\rangle-T_f)\right]}$$
 
 Pour un fil long, cette moyenne est proche de la température du plateau. Mais l'intégration montre un résultat plus précis : même pour un fil non isotherme, **la résistance renseigne exactement sur la moyenne** dans le modèle affine donné. Une loi non linéaire de résistivité ne permettrait pas, en général, cette identification.
 
@@ -256,7 +264,7 @@ En régime permanent, le fil ne stocke plus d'énergie. Sa production Joule éga
 
 $$\boxed{\dot Q_j\simeq h p_wL_w(\langle T_w\rangle-T_f)}$$
 
-L'aire $p_wL_w=\pi d_wL_w$ est celle du cylindre balayée par l'air. Par ailleurs $\dot Q_j=I^2R_{w,1}$, donc aussi $\dot Q_j=I^2 R_f[1+\alpha(\langle T_w\rangle-T_f)]$. L'intérêt de disposer de ces deux expressions de la même puissance est qu'on pourra déterminer $h$ à partir de grandeurs électriques.
+L'aire $p_wL_w=\pi d_wL_w$ est celle du cylindre balayée par l'air. Par ailleurs $\dot Q_j=I^2R_{w,\infty}$, donc aussi $\dot Q_j=I^2 R_f[1+\alpha(\langle T_w\rangle-T_f)]$. L'intérêt de disposer de ces deux expressions de la même puissance est qu'on pourra déterminer $h$ à partir de grandeurs électriques.
 
 ### Q13
 > [!INDICATION]
@@ -264,7 +272,7 @@ L'aire $p_wL_w=\pi d_wL_w$ est celle du cylindre balayée par l'air. Par ailleur
 
 #### Solution
 
-En unités de base, $\mathrm{Pa\,s}=\mathrm{kg\,m^{-1}\,s^{-1}}$. Dans $\mu_fVd_w$, la masse volumique apporte $\mathrm{kg\,m^{-3}}$, la vitesse $\mathrm{m\,s^{-1}}$ et le diamètre $\mathrm m$. Leur produit a donc précisément l'unité de la viscosité dynamique $\eta$ :
+En unités de base, $\mathrm{Pa\,s}=\mathrm{kg\,m^{-1}\,s^{-1}}$. Le numérateur $\mu_fVd_w$ combine les unités de la masse volumique, de la vitesse et du diamètre. Leur produit $\mathrm{kg\,m^{-3}}\times\mathrm{m\,s^{-1}}\times\mathrm m$ donne bien l'unité de la viscosité dynamique $\eta$.
 
 $$\boxed{[\mathrm{Re}]=1}$$
 
@@ -300,11 +308,11 @@ $$\frac{4h\ell_c^2}{\lambda_wd_w}=1+\alpha K_2\ell_c^2.$$
 
 Pour un fil long, la correction en $\tanh k/k$ de Q8 est petite. On remplace donc $K_2\ell_c^2$ par $\langle T_w\rangle-T_f$ à l'ordre dominant. Q11 identifie le membre de droite au rapport de la résistance chaude à la résistance froide :
 
-$$\ell_c^2\simeq\frac{\lambda_wd_w}{4h}\frac{R_{w,1}}{R_f}.$$
+$$\ell_c^2\simeq\frac{\lambda_wd_w}{4h}\frac{R_{w,\infty}}{R_f}.$$
 
 Il reste à éliminer $h$ par $h=\lambda_f\mathrm{Nu}/d_w$. Le résultat est un carré de longueur, dont on prend la racine positive :
 
-$$\boxed{\ell_c\simeq\frac{d_w}{2}\left(\frac{1}{\mathrm{Nu}}\frac{\lambda_w}{\lambda_f}\frac{R_{w,1}}{R_f}\right)^{1/2}}$$
+$$\boxed{\ell_c\simeq\frac{d_w}{2}\left(\frac{1}{\mathrm{Nu}}\frac{\lambda_w}{\lambda_f}\frac{R_{w,\infty}}{R_f}\right)^{1/2}}$$
 
 La parenthèse est le paramètre $\theta$ de l'énoncé ; elle est sans dimension. **L'exposant demandé est $\nu=1/2$.**
 
@@ -338,23 +346,23 @@ $$\boxed{\dot Q_f=h\pi d_w L_wK_2\ell_c^2\left(1-\frac{\tanh k}{k}\right)}$$
 
 $$\frac{\dot Q_f}{\dot Q_g}=\frac{4h\ell_c^2}{\lambda_wd_w}\left(\frac{k}{\tanh k}-1\right).$$
 
-Le préfacteur est $\mathrm{Nu}(\lambda_f/\lambda_w)(2\ell_c/d_w)^2$. Avec l'estimation (4), cela donne, en ordre de grandeur, $\mathrm{Nu}(\lambda_f/\lambda_w)\theta$, c'est-à-dire le rapport $R_{w,1}/R_f$ pour le fil long. Il ne faut donc pas remplacer le préfacteur par le seul nombre $\mathrm{Nu}\simeq10$.
+Le préfacteur est $\mathrm{Nu}(\lambda_f/\lambda_w)(2\ell_c/d_w)^2$. Avec l'estimation (4), cela donne, en ordre de grandeur, $\mathrm{Nu}(\lambda_f/\lambda_w)\theta$, c'est-à-dire le rapport $R_{w,\infty}/R_f$ pour le fil long. Il ne faut donc pas remplacer le préfacteur par le seul nombre $\mathrm{Nu}\simeq10$.
 
 On dispose même d'une borne indépendante des estimations de $\theta$ et de $\mathrm{Nu}$ : le préfacteur vaut exactement $1+\alpha K_2\ell_c^2$, qui est au moins égal à 1. Or $\tanh k\leq1$. Pour $k\gg1$, on a donc $\dot Q_f/\dot Q_g\geq k-1\gg1$. **La chaleur se perd principalement par la surface latérale** ; les pertes vers les gaines sont également négligeables devant la production Joule totale. Physiquement, allonger le fil allonge la zone d'échange avec l'air, tandis que les deux flux d'extrémité tendent vers des valeurs finies à conditions de chauffage fixées.
 
 **2. Mesure électrique.** La résistance donne d'abord la surchauffe moyenne :
 
-$$\langle T_w\rangle-T_f=\frac{R_{w,1}-R_f}{\alpha R_f}.$$
+$$\langle T_w\rangle-T_f=\frac{R_{w,\infty}-R_f}{\alpha R_f}.$$
 
-Avec la puissance $I^2R_{w,1}$ et le bilan de Q12, on en tire $h$, puis $\mathrm{Nu}=hd_w/\lambda_f$. Après simplification du diamètre issu de la surface latérale, il reste
+Avec la puissance $I^2R_{w,\infty}$ et le bilan de Q12, on en tire $h$, puis $\mathrm{Nu}=hd_w/\lambda_f$. Après simplification du diamètre issu de la surface latérale, il reste
 
-$$\mathrm{Nu}=\frac{\alpha R_f I^2R_{w,1}}{\pi\lambda_f L_w(R_{w,1}-R_f)}.$$
+$$\mathrm{Nu}=\frac{\alpha R_f I^2R_{w,\infty}}{\pi\lambda_f L_w(R_{w,\infty}-R_f)}.$$
 
 Enfin, la loi de King permet de calculer $\sqrt{\mathrm{Re}}=(\mathrm{Nu}-A)/B$. Puisque $\mathrm{Re}=\mu_f Vd_w/\eta$, on obtient dans ce modèle
 
-$$\boxed{V=\frac{\eta}{\mu_f d_w B^2}\left[\frac{\alpha R_f I^2R_{w,1}}{\pi\lambda_f L_w(R_{w,1}-R_f)}-A\right]^2}$$
+$$\boxed{V=\frac{\eta}{\mu_f d_w B^2}\left[\frac{\alpha R_f I^2R_{w,\infty}}{\pi\lambda_f L_w(R_{w,\infty}-R_f)}-A\right]^2}$$
 
-À $I$ connu, mesurer la tension donne $R_{w,1}$. Il faut connaître aussi la référence $R_f$ à la température du fluide et les constantes de la loi d'échange.
+À $I$ connu, mesurer la tension donne $R_{w,\infty}$. Il faut connaître aussi la référence $R_f$ à la température du fluide et les constantes de la loi d'échange.
 
 > [!PIEGE]
 > La mise au carré ne dispense pas de vérifier le signe : $(\mathrm{Nu}-A)/B$ représente une racine carrée. Une mesure donnant une valeur négative n'est pas compatible avec cette inversion de la loi de King.
@@ -415,11 +423,13 @@ $$C\frac{\mathrm du}{\mathrm dt}=-h\pi d_wL_w u.$$
 
 Cette fois le signe correspond bien à une décroissance. Le temps de relaxation est le rapport de la capacité thermique à la conductance thermique d'échange :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \tau_2&=\frac{C}{h\pi d_wL_w}\\
 &=\frac{\mu_wc_wd_w}{4h}\\
 &=\frac{\mu_wc_wd_w^2}{4\lambda_f\mathrm{Nu}}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 Il ne dépend pas de la longueur dans ce modèle : la masse à refroidir et la surface d'échange sont toutes deux proportionnelles à $L_w$. À la coupure, la température ne saute pas ; la valeur initiale pour la relaxation est $u(\tau)=\Delta T_{e,\max}$. On obtient donc pour $t>\tau$ :
 
@@ -442,11 +452,11 @@ Pour deux vitesses différentes, on s'attend à deux valeurs de $h$ différentes
 
 #### Solution
 
-La tension sous $I_0$ donne $R_e(t)$, puis la loi affine donne $T_e(t)-T_f$. Ce qui tend vers zéro de façon exponentielle est **la surchauffe**, pas la température absolue. Par exemple, avec un logarithme népérien, Q20 donne
+La tension sous $I_0$ donne $R_e(t)$, puis la loi affine donne $T_e(t)-T_f$. L'ordonnée du graphe de droite de la figure 4 est le logarithme népérien de cette surchauffe normalisée. D'après Q20,
 
 $$\ln\left(\frac{T_e(t)-T_f}{\Delta T_{e,\max}}\right)=-\frac{t-\tau}{\tau_2}.$$
 
-On ajuste une droite pendant la relaxation. Sa pente $s$ fournit $\tau_2=-1/s$. Si l'on utilise le logarithme décimal, la pente vaut $-1/(\tau_2\ln 10)$. Une vitesse plus forte donne un meilleur échange, donc un $\tau_2$ plus petit et une pente plus forte en valeur absolue.
+On ajuste une droite pendant la relaxation. Sa pente $s$ fournit $\tau_2=-1/s$. Les régressions de la figure 4 ont une pente de plus en plus forte en valeur absolue entre $10$ et $83\,\mathrm{cm\,s^{-1}}$. Une vitesse plus forte donne un meilleur échange et donc un $\tau_2$ plus petit.
 
 La pente peut être **étalonnée directement en vitesse**. Si les paramètres sont connus, on déduit d'abord
 
@@ -460,13 +470,13 @@ puis $V$ avec la loi de King. Cette première exploitation de l'expérience puls
 
 #### Solution
 
-À l'émetteur, le pic est produit localement : montée rapide au passage du courant intense, sommet à la fin de l'impulsion, puis refroidissement au contact de l'air. Au récepteur, le chauffage électrique de lecture est négligeable ; le sommet provient de la **traînée d'air chaud**. Sur des axes de temps et d'amplitude communs, on s'attend aux différences suivantes :
+Sur le graphe de gauche de la figure 5, la température de l'émetteur monte rapidement au passage du courant intense, atteint son maximum à la fin de l'impulsion puis décroît au contact de l'air. Le chauffage électrique de lecture du récepteur étant négligeable, son pic provient de la **traînée d'air chaud**. Sur les mêmes axes de temps et d'amplitude, on observe trois différences.
 
 - **Retard.** L'air doit parcourir la distance entre les fils. Le récepteur présente donc son pic après l'émission.
 - **Atténuation.** Une partie seulement de la chaleur libérée par l'émetteur atteint le récepteur. La perturbation s'est diffusée dans l'air environnant ; le pic de surchauffe reçu est moins élevé.
 - **Étalement.** La traînée n'est pas une tranche d'air à bords nets. De plus, le récepteur a lui-même une capacité thermique : sa température monte et redescend progressivement, ce qui lisse le signal et peut retarder encore le maximum.
 
-Les deux fils finissent par revenir vers la température du fluide. Ces explications concernent les formes attendues ; elles ne fixent pas de rapport numérique entre les hauteurs ou entre les largeurs des pics.
+Les deux fils finissent par revenir vers la température du fluide.
 
 ### Q24
 > [!INDICATION]
@@ -474,13 +484,15 @@ Les deux fils finissent par revenir vers la température du fluide. Ces explicat
 
 #### Solution
 
-La normalisation du signal de $T_r$ conserve ses instants caractéristiques. On peut dater le maximum reçu par rapport à l'impulsion émise, ou repérer le passage à une fraction choisie de la hauteur sur le front montant. On emploie la **même convention de datation** à l'étalonnage et lors de la mesure inconnue.
+Sur le graphe de droite de la figure 5, le pic normalisé se resserre et son maximum avance quand la vitesse augmente. Le maximum est atteint vers $6\,\mathrm{ms}$ pour $20\,\mathrm{cm\,s^{-1}}$. Il est atteint vers $3{,}5\,\mathrm{ms}$ pour $83\,\mathrm{cm\,s^{-1}}$.
+
+On peut dater le maximum reçu par rapport à l'impulsion émise, ou repérer le passage à une fraction choisie de la hauteur sur le front montant. On emploie la **même convention de datation** à l'étalonnage et lors de la mesure inconnue.
 
 Le temps de transport d'une marque entraînée par un écoulement uniforme à vitesse $V$ sur la distance $\epsilon=0{,}5\,\mathrm{mm}$ est $\epsilon/V$. Si les deux pics se correspondaient par simple translation temporelle, leur retard donnerait donc
 
 $$\boxed{V\simeq\frac{\epsilon}{\Delta t}}$$
 
-Une réponse plus précoce est ainsi attendue pour une vitesse plus élevée. Cependant, le temps entre les maxima n'est pas rigoureusement un temps de vol : la diffusion modifie la forme de la perturbation et le récepteur ne réagit pas instantanément. En pratique, **comparer le retard ou l'ensemble du profil normalisé aux courbes de référence à vitesses connues** prend en compte ces effets. À la différence de Q22, on exploite ici la propagation de la perturbation d'un point à un autre.
+La diffusion déforme la perturbation et l'inertie du récepteur décale le maximum. On détermine donc la vitesse par **interpolation du retard entre les courbes étalonnées à vitesses connues**, ou en comparant les profils normalisés.
 
 ## Bilan
 
