@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — centres étrangers (code 24GENMATG11, durée 2 h 00, 100 points, 8 pages, annexe page 8 à rendre avec la copie). L'utilisation de la calculatrice avec mode examen actif (ou sans mémoire, « type collège ») est autorisée. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -14,19 +16,17 @@
 - **Exercice 4 (16 points)** — géométrie dans le plan : réciproque de Pythagore, trigonométrie, théorème de Thalès, homothétie ;
 - **Exercice 5 (24 points)** — un cône (chapeau de sorcier) : théorème de Pythagore, circonférence de la base, proportionnalité arc/angle pour le patron, volume du cône, réduction au milieu de la hauteur.
 
-**Notions du programme mobilisées** : écriture scientifique et vitesse moyenne (cycle 4) ; statistiques et probabilités simples ; arithmétique (facteurs premiers, PPCM) ; calcul littéral et équations produit nul ; fonctions (image par un programme de calcul, parabole) ; théorème de Pythagore et sa réciproque, cosinus, théorème de Thalès, homothétie ; grandeurs composées (circonférence, volume du cône, proportionnalité).
+**Notions du programme mobilisées** : écriture scientifique et vitesse moyenne (cycle 4) ; statistiques et probabilités simples ; arithmétique (facteurs premiers, multiples communs) ; calcul littéral et équations produit nul ; fonctions (programme de calcul, images, antécédents et lecture graphique) ; théorème de Pythagore et sa réciproque, cosinus, théorème de Thalès, homothétie ; grandeurs et mesures (circonférence, volume du cône, proportionnalité).
 
-**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 20 à 25 minutes par exercice. L'exercice 1 est un QCM rapide (environ 2 minutes par question, aucune justification demandée) : on l'enchaîne sans s'y attarder. L'exercice 2 enchaîne des calculs directs et une question de PPCM classique. L'exercice 3 est court si l'on exprime directement le programme par la fonction $g$. L'exercice 4 concentre la difficulté sur la chaîne Pythagore → cosinus → Thalès, où chaque résultat sert au suivant. L'exercice 5 mélange géométrie du cône et proportionnalité. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, les Q1 et Q2 de l'exercice 2, la Q3b de l'exercice 2 si l'on connaît le PPCM, les Q1–Q2 de la partie A et la Q1 de la partie B de l'exercice 3, la Q1 de l'exercice 4, la Q1 et la Q3a de la partie A de l'exercice 5.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; certaines figures sont des images non lisibles (la roue de la Q3 de l'exercice 1, l'organigramme du programme de calcul, les trois graphiques de la partie B de l'exercice 3, les lignes 1 et 2 du script de l'annexe). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
+**Difficulté et gestion du temps** : 2 h pour 100 points, soit environ 20 à 25 minutes par exercice. L'exercice 1 est un QCM rapide (environ 2 minutes par question, aucune justification demandée) : on l'enchaîne sans s'y attarder. L'exercice 2 enchaîne des calculs directs et une recherche de multiples communs. Dans l'exercice 3, suivre les deux branches du programme avant de faire le lien avec la fonction $g$. Dans l'exercice 4, la Q1 sert au calcul du cosinus en Q2. On peut appliquer le théorème de Thalès en Q3 indépendamment du calcul de l'angle. L'exercice 5 mélange géométrie du cône et proportionnalité. **Questions abordables à ne pas laisser passer** : tout l'exercice 1, les Q1 et Q2 de l'exercice 2, la Q3b de l'exercice 2 en listant les multiples, les Q1–Q2 de la partie A et la Q1 de la partie B de l'exercice 3, la Q1 de l'exercice 4, la Q1 et la Q3a de la partie A de l'exercice 5.
 
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
-Pour chaque question, quatre réponses sont propuestas, une seule est exacte ; aucune justification n'est demandée sur la copie. **Rappel de cours** : l'écriture scientifique d'un nombre s'écrit $a \times 10^n$ avec $1 \le a < 10$ ; la vitesse moyenne vaut $v = \frac{d}{t}$ (attention aux unités) ; dans une situation d'équiprobabilité, la probabilité d'un événement est $\frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$ ; la médiane d'une série triée est sa valeur centrale, la moyenne est la somme divisée par l'effectif, l'étendue est la différence entre les valeurs extrêmes ; une fraction d'un reste se calcule en multipliant les fractions.
+Pour chaque question, quatre réponses sont proposées, une seule est exacte ; aucune justification n'est demandée sur la copie. **Rappel de cours** : l'écriture scientifique d'un nombre strictement positif s'écrit $a \times 10^n$ avec $1 \le a < 10$ et $n$ entier ; la vitesse moyenne vaut $v = \frac{d}{t}$ (attention aux unités) ; dans une situation d'équiprobabilité, la probabilité d'un événement est $\frac{\text{nombre de cas favorables}}{\text{nombre de cas possibles}}$ ; la médiane d'une série triée d'effectif impair est sa valeur centrale, la moyenne est la somme divisée par l'effectif, l'étendue est la différence entre les valeurs extrêmes ; une fraction d'un reste se calcule en multipliant les fractions.
 
 ### Q1
 > [!INDICATION]
-> Rappel : dans l'écriture scientifique $a \times 10^n$, la mantisse $a$ doit être comprise entre 1 et 10.
+> Pour un nombre positif non nul, l'écriture scientifique $a \times 10^n$ vérifie $1 \le a < 10$.
 
 > [!INDICATION]
 > Transformer 0,193 en un nombre entre 1 et 10 : par quelle puissance de 10 faut-il le multiplier, et que devient alors la puissance de 10 globale ?
@@ -43,7 +43,7 @@ $$\boxed{0{,}193 \times 10^{-100} = 1{,}93 \times 10^{-101}}$$
 
 ### Q2
 > [!INDICATION]
-> La formule $v = \frac{d}{t}$ exige une durée en heures : convertir 42 min en fraction d'heure.
+> Pour obtenir $v = \frac{d}{t}$ en km/h avec une distance en kilomètres, exprimer la durée en heures. Quelle fraction d'heure représentent 42 min ?
 
 > [!INDICATION]
 > Effectuer le quotient et arrondir au dixième de km/h.
@@ -78,14 +78,13 @@ $$\boxed{v \approx 84{,}2\ \text{km/h}}$$
 
 #### Solution
 
-**Méthode.** Chaque secteur ayant la même probabilité $\frac{1}{n}$ d'être désigné par la flèche :
+La roue compte 15 secteurs équiprobables, dont 8 portent déjà le nombre 2. En écrivant 2 dans le secteur effacé, on obtient 9 secteurs favorables. La probabilité cherchée vaut alors
 
-- si l'on écrit **2** dans le secteur effacé : $P(2) = \frac{k+1}{n}$ ;
-- si l'on écrit **1** (ou si l'on laisse le secteur vide) : $P(2) = \frac{k}{n}$.
+$$
+\frac{9}{15} = \frac{3}{5}.
+$$
 
-Il faut donc lire sur la figure si $\frac{k+1}{n} = \frac{3}{5}$ (réponse « oui, en écrivant le nombre 2 »), si $\frac{k}{n} = \frac{3}{5}$ (réponse « oui, en écrivant le nombre 1 » ou « oui, en laissant le secteur vide »), et sinon « ce n'est pas possible ».
-
-La roue étant une image non lisible dans l'extraction textuelle, les valeurs de $n$ et de $k$ ne sont pas déductibles du texte seul : la bonne réponse se lit sur le sujet original. Aucune valeur n'est inventée ici (limite signalée dans la revue).
+**Oui, en écrivant le nombre 2** (deuxième proposition).
 
 ### Q4
 > [!INDICATION]
@@ -142,7 +141,7 @@ $$
 
 ## Exercice 2 (20 points) — deux circuits d'entraînement
 
-**Rappel de cours** : un circuit « commence à l'exercice 1 et se termine en revenant à l'exercice 1 », donc chaque exercice est suivi d'un repos, y compris le dernier. Pour décomposer un entier en produit de facteurs premiers, on le divise successivement par les nombres premiers (2, 3, 5, 7…) jusqu'à obtenir 1. Le PPCM de deux entiers s'obtient à partir de leurs décompositions : produit des facteurs premiers communs et non communs, chacun pris avec sa plus grande puissance.
+**Rappel de cours** : un circuit « commence à l'exercice 1 et se termine en revenant à l'exercice 1 », donc chaque exercice est suivi d'un repos, y compris le dernier. Pour décomposer un entier en produit de facteurs premiers, on le divise successivement par les nombres premiers (2, 3, 5, 7…) jusqu'à obtenir 1. Le plus petit multiple commun strictement positif de deux entiers positifs non nuls est appelé leur PPCM.
 
 ### Q1
 > [!INDICATION]
@@ -193,7 +192,8 @@ $$
 \end{aligned}
 $$
 
-$$\boxed{280 = 2^3 \times 5 \times 7}
+$$
+\boxed{280 = 2^3 \times 5 \times 7}
 $$
 
 $$
@@ -204,7 +204,8 @@ $$
 \end{aligned}
 $$
 
-$$\boxed{350 = 2 \times 5^2 \times 7}
+$$
+\boxed{350 = 2 \times 5^2 \times 7}
 $$
 
 ### Q3a
@@ -234,14 +235,14 @@ donc après 2 800 s, Dominique a terminé 8 tours et se trouve **au départ du c
 
 ### Q3b
 > [!INDICATION]
-> « Se retrouver en même temps au départ de leur circuit » signifie être au départ à un instant multiple commun des deux durées de tour. Le premier tel instant est le PPCM de 280 et de 350.
+> Les deux personnes doivent avoir terminé un nombre entier de tours. Quel multiple commun des deux durées faut-il chercher pour obtenir leur premier retour après le départ ?
 
 > [!INDICATION]
-> Calculer le PPCM grâce aux décompositions de la Q2, puis convertir le résultat en minutes et secondes.
+> Comparer les décompositions de la Q2. Quels facteurs faut-il ajouter à celle de 280 pour obtenir un multiple de 350 ? Convertir ensuite la durée en minutes et secondes.
 
 #### Solution
 
-Camille et Dominique sont en même temps au départ de leur circuit aux instants multiples communs de 280 et de 350. Le premier de ces instants est le PPCM :
+Le premier retour simultané de Camille et Dominique au départ correspond au plus petit multiple commun strictement positif (PPCM) de 280 et de 350. D'après la Q2, la décomposition de tout multiple positif de 280 contient déjà les facteurs $2^3$, $5$ et $7$. Pour obtenir aussi un multiple de 350, il faut et il suffit d'avoir au moins deux facteurs $5$ au total. On obtient donc
 
 $$
 \begin{aligned}
@@ -257,17 +258,17 @@ $$
 $$\boxed{\text{Il faut } 1\,400 \text{ secondes, soit } 23 \text{ min } 20 \text{ s.}}$$
 
 > [!METHODE]
-> Deux objets périodiques reviennent simultanément à leur position de départ au bout de PPCM(durée 1, durée 2) : toujours utiliser les décompositions en facteurs premiers pour calculer ce PPCM.
+> Pour vérifier le premier retour, on peut aussi lister les multiples strictement positifs de 350 dans l’ordre. Parmi 350, 700, 1 050 et 1 400, le premier multiple de 280 est $1\,400 = 5 \times 280$.
 
 ## Exercice 3 (20 points) — programme de calcul et fonction $g$
 
-**Rappel de cours** : un programme de calcul définit une fonction de la variable « nombre de départ ». Une équation produit nul $A \times B = 0$ équivaut à $A = 0$ ou $B = 0$. La courbe d'une fonction polynôme du second degré $ax^2 + bx + c$ est une parabole tournée vers le haut si $a > 0$, vers le bas si $a < 0$ ; elle coupe l'axe des abscisses aux racines du trinôme.
+**Rappel de cours** : un programme de calcul définit une fonction de la variable « nombre de départ ». Une équation produit nul $A \times B = 0$ équivaut à $A = 0$ ou $B = 0$. Les antécédents de 0 se lisent sur l'axe des abscisses aux points où la courbe rencontre cet axe.
 
-**Partie A — Le programme de calcul.** Le programme de calcul enchaîne les opérations : élever le nombre de départ au carré, soustraire le nombre de départ, soustraire 2 (programme confirmé par la question 1 et par la partie B).
+**Partie A — Le programme de calcul.** On soustrait 2 au nombre de départ dans la branche de gauche et on ajoute 1 à ce même nombre dans la branche de droite. On multiplie ensuite les deux résultats.
 
 ### Q1
 > [!INDICATION]
-> Exécuter le programme pas à pas à partir de 5 : d'abord le carré de 5, puis la soustraction du nombre de départ, puis la soustraction de 2.
+> Faire partir les deux branches du nombre 5. Quelle opération relie les deux résultats ?
 
 #### Solution
 
@@ -275,9 +276,9 @@ En choisissant 5 comme nombre de départ :
 
 $$
 \begin{aligned}
-5^2 &= 25\\
-25 - 5 &= 20\\
-20 - 2 &= 18
+5 - 2 &= 3\\
+5 + 1 &= 6\\
+3 \times 6 &= 18
 \end{aligned}
 $$
 
@@ -285,10 +286,10 @@ $$\boxed{\text{Le résultat final est } 18.}$$
 
 ### Q2
 > [!INDICATION]
-> Exécuter le même programme avec $-\frac{3}{2}$. Mettre les fractions au même dénominateur (4).
+> Écrire 2 et 1 sous forme de fractions de dénominateur 2 pour effectuer les deux calculs à partir de $-\frac{3}{2}$.
 
 > [!INDICATION]
-> Attention aux signes : le carré d'un nombre négatif est positif, et soustraire $-\frac{3}{2}$ revient à ajouter $+\frac{3}{2}$.
+> Repérer le signe de chaque facteur avant de les multiplier.
 
 #### Solution
 
@@ -296,36 +297,34 @@ En choisissant $-\frac{3}{2}$ comme nombre de départ :
 
 $$
 \begin{aligned}
-\left(-\frac{3}{2}\right)^2 &= \frac{9}{4}\\
-\frac{9}{4} - \left(-\frac{3}{2}\right) &= \frac{9}{4} + \frac{3}{2}\\
-\frac{9}{4} + \frac{3}{2} &= \frac{15}{4}\\
-\frac{15}{4} - 2 &= \frac{7}{4}
+-\frac{3}{2} - 2 &= -\frac{7}{2}\\
+-\frac{3}{2} + 1 &= -\frac{1}{2}\\
+\left(-\frac{7}{2}\right) \times \left(-\frac{1}{2}\right) &= \frac{7}{4}
 \end{aligned}
 $$
 
 $$\boxed{\text{Le résultat final est } \frac{7}{4}.}$$
 
 > [!PIEGE]
-> $\left(-\frac{3}{2}\right)^2 = +\frac{9}{4}$ (pas $-\frac{9}{4}$) et $-\left(-\frac{3}{2}\right) = +\frac{3}{2}$ : les deux signes négatifs se compensent.
+> L'addition de 1 s'effectue sur le nombre de départ $-\frac{3}{2}$. Si l'on ajoute 1 au résultat de la soustraction, on enchaîne les deux branches au lieu de les calculer séparément.
 
 ### Q3
 > [!INDICATION]
-> Chaque ligne du script traduit une étape du programme de calcul. Quelles opérations reste-t-il à écrire aux lignes 3, 4 et 5 (soustraction du nombre de départ, soustraction de 2, affichage) ?
+> La ligne 2 enregistre le nombre choisi dans `réponse`. Quels nombres faut-il soustraire et ajouter aux lignes 3 et 4 ?
 
 > [!INDICATION]
-> La dernière ligne doit afficher le résultat final : quelle instruction d'affichage utiliser ?
+> Quelles variables contiennent les deux résultats à multiplier dans le bloc « dire » ?
 
 #### Solution
 
-**Méthode.** Le script de l'annexe traduit le programme de calcul ligne par ligne : la ligne 1 lit le nombre de départ, la ligne 2 forme son carré, et les lignes 3, 4 et 5 (à compléter) traduisent les opérations restantes puis l'affichage : soustraire le nombre de départ, soustraire 2, afficher le résultat final. Avec des noms de variables usuels (si la ligne 1 stocke le nombre de départ dans `nombre` et la ligne 2 son carré dans `carre`) :
+Les lignes 3 à 5 du script Scratch se complètent ainsi.
 
-```python
-3   resultat = carre - nombre        # soustraire le nombre de depart
-4   resultat = resultat - 2           # soustraire 2
-5   print("Resultat final :", resultat)
-```
+- Ligne 3 — mettre `a` à `réponse - 2`.
+- Ligne 4 — mettre `b` à `réponse + 1`.
+- Ligne 5 — dire `a * b` pendant 2 secondes.
 
-Les lignes 1 et 2 de l'annexe étant des images non lisibles dans l'extraction textuelle, les noms exacts des variables se lisent sur le sujet original ; les opérations à écrire aux lignes 3, 4 et 5 sont celles ci-dessus (limite signalée dans la revue).
+> [!METHODE]
+> Pour vérifier le script, choisir 5 comme à la Q1. Les variables `a` et `b` doivent alors contenir 3 et 6, et le script doit annoncer 18.
 
 **Partie B — La fonction $g$.** Soit $g$ la fonction définie par $g(x) = x^2 - x - 2$.
 
@@ -368,19 +367,17 @@ $$\boxed{\text{Les antécédents de 0 par } g \text{ sont } -1 \text{ et } 2.}$$
 
 ### Q3
 > [!INDICATION]
-> Quel est le signe du coefficient de $x^2$ dans $g(x)$ ? Vers où est tournée la parabole ?
+> Sur quel axe peut-on lire les antécédents de 0 trouvés à la Q2b ?
 
 > [!INDICATION]
-> Où la parabole coupe-t-elle l'axe des abscisses (voir Q2) ? Et où se trouve son sommet ? Parmi les trois graphiques, lequel a toutes ces propriétés ?
+> Chercher la courbe qui passe par les deux points correspondants.
 
 #### Solution
 
-**Méthode.** $g$ est une fonction polynôme du second degré de coefficient $a = 1 > 0$ : sa courbe représentative est une **parabole tournée vers le haut**. D'après la Q2, elle coupe l'axe des abscisses en $-1$ et $2$. Son sommet a pour abscisse $x = \frac{1}{2}$ et pour ordonnée $g\left(\frac{1}{2}\right) = -\frac{9}{4}$.
-
-Le graphique correspondant est donc **la parabole tournée vers le haut passant par les points d'abscisses $-1$ et $2$**. Les trois graphiques étant des images non lisibles dans l'extraction textuelle, le numéro du bon graphique se lit sur le sujet original à l'aide de ces critères (limite signalée dans la revue).
+Le **graphique 3** est le seul dont la courbe coupe l'axe des abscisses en $-1$ et en $2$, les deux antécédents de 0 trouvés à la Q2b.
 
 > [!METHODE]
-> Pour reconnaître la courbe d'un trinôme : signe de $a$ (sens de la parabole), racines (abscisses des points d'intersection avec l'axe des abscisses), sommet en $x = -\frac{b}{2a}$.
+> Pour distinguer plusieurs graphiques, on peut aussi calculer une image facile à lire. Ici $g(0) = -2$, alors que les deux droites passent par le point $(0\,; 2)$.
 
 ### Q4
 > [!INDICATION]
@@ -388,7 +385,7 @@ Le graphique correspondant est donc **la parabole tournée vers le haut passant 
 
 #### Solution
 
-Le programme de calcul donne 0 comme résultat final lorsque $g(x) = 0$, c'est-à-dire d'après la Q2 :
+Pour un nombre de départ $x$, le programme multiplie $x-2$ par $x+1$. D'après la Q1, ce produit est égal à $g(x)$. Il est nul exactement pour les deux solutions trouvées à la Q2a.
 
 $$\boxed{x = -1 \text{ ou } x = 2}$$
 
@@ -396,7 +393,7 @@ $$\boxed{x = -1 \text{ ou } x = 2}$$
 
 ## Exercice 4 (16 points) — géométrie
 
-Données : E, A et F sont alignés ; E, B et D sont alignés ; (FD) ∥ (AB) ; AE = 4,4 cm ; EB = 3,3 cm ; AB = 5,5 cm ; BD = 6,6 cm. **Rappel de cours** : la réciproque du théorème de Pythagore dit que si $AB^2 = AE^2 + EB^2$, alors le triangle ABE est rectangle en E. Dans un triangle rectangle, $\cos(\text{angle}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$. Le théorème de Thalès : si E, B, D sont alignés, E, A, F sont alignés et (FD) ∥ (AB), alors $\frac{ED}{EB} = \frac{EF}{EA} = \frac{FD}{AB}$. Le rapport d'une homothétie de centre E est $\frac{\text{longueur image}}{\text{longueur antécédent}}$.
+Données : E, A et F sont alignés ; E, B et D sont alignés ; (FD) ∥ (AB) ; AE = 4,4 cm ; EB = 3,3 cm ; AB = 5,5 cm ; BD = 6,6 cm. **Rappel de cours** : la réciproque du théorème de Pythagore dit que si $AB^2 = AE^2 + EB^2$, alors le triangle ABE est rectangle en E. Pour un angle aigu d'un triangle rectangle, $\cos(\text{angle}) = \frac{\text{côté adjacent}}{\text{hypoténuse}}$. Le théorème de Thalès : si E, B, D sont alignés, E, A, F sont alignés et (FD) ∥ (AB), alors $\frac{ED}{EB} = \frac{EF}{EA} = \frac{FD}{AB}$. Pour trouver le rapport d'une homothétie de centre E, on divise une longueur de l'image par la longueur correspondante de la figure de départ. On donne à ce quotient un signe positif si un point distinct de E et son image sont du même côté de E, négatif s'ils sont de part et d'autre de E.
 
 ### Q1
 > [!INDICATION]
@@ -457,14 +454,14 @@ $$\boxed{\widehat{ABE} \approx 53^\circ}$$
 
 ### Q3
 > [!INDICATION]
-> E, B, D alignés et (FD) ∥ (AB) : on est dans une configuration de Thalès. Quels rapports de longueurs sont égaux ?
+> Repérer les deux alignements et les deux droites parallèles de la figure. Quels rapports de longueurs sont égaux d'après le théorème de Thalès ?
 
 > [!INDICATION]
 > Exprimer ED à l'aide de EB et BD, calculer le rapport $\frac{ED}{EB}$, puis en déduire FD.
 
 #### Solution
 
-Les points E, B, D sont alignés et (FD) ∥ (AB) : d'après le **théorème de Thalès** dans les triangles EAB et EFD :
+D'après la figure, $A \in [EF]$ et $B \in [ED]$. Comme $(AB) \parallel (FD)$, le **théorème de Thalès** appliqué aux triangles EAB et EFD donne
 
 $$
 \frac{FD}{AB} = \frac{ED}{EB}
@@ -489,7 +486,7 @@ $$
 
 ### Q4
 > [!INDICATION]
-> Une homothétie de centre E transforme EAB en EFD : son rapport est le quotient d'une longueur du triangle image par la longueur correspondante du triangle de départ. Lequel ? Quel est son signe (B et D sont-ils du même côté de E ?) ?
+> B et D sont-ils du même côté de E ? En déduire le signe du rapport, puis utiliser les longueurs de la Q3.
 
 #### Solution
 
@@ -509,7 +506,11 @@ $$\boxed{k = 3}$$
 
 ## Exercice 5 (24 points) — le chapeau de sorcier
 
-**Rappel de cours** : dans un cône de révolution de sommet S, de centre de base O et de rayon OM, le triangle SOM est rectangle en O, donc $SM^2 = SO^2 + OM^2$. La circonférence d'un cercle de rayon $R$ vaut $2\pi R$. La longueur d'un arc de cercle est proportionnelle à l'angle au centre : arc $= 2\pi R \times \frac{\text{angle}}{360}$. Le volume d'un cône de rayon $R$ et de hauteur $h$ vaut $V = \frac{1}{3}\pi R^2 h$. Deux solides semblables de rapport $k$ sur les longueurs ont des volumes dans le rapport $k^3$.
+**Rappel de cours** : dans un cône de révolution de sommet S, de centre de base O et de rayon OM, le triangle SOM est rectangle en O, donc $SM^2 = SO^2 + OM^2$.
+
+La circonférence d'un cercle de rayon $R$ vaut $2\pi R$. La longueur d'un arc de cercle est proportionnelle à l'angle au centre : arc $= 2\pi R \times \frac{\text{angle en degrés}}{360}$.
+
+Le volume d'un cône de rayon $R$ et de hauteur $h$ vaut $V = \frac{1}{3}\pi R^2 h$. Deux solides semblables de rapport $k$ sur les longueurs ont des volumes dans le rapport $k^3$.
 
 **Partie A — Dimensions du chapeau.** Cône de rayon OM = 9 cm et de hauteur OS = 30 cm.
 
@@ -518,7 +519,7 @@ $$\boxed{k = 3}$$
 > Le triangle SOM est rectangle en O : appliquer le théorème de Pythagore pour exprimer $MS^2$ en fonction de OM et OS.
 
 > [!INDICATION]
-> Calculer $MS = \sqrt{981}$ à la calculatrice et arrondir au dixième de centimètre.
+> Prendre la racine carrée du résultat obtenu, puis arrondir au dixième de centimètre.
 
 #### Solution
 
@@ -562,20 +563,22 @@ $$\boxed{\text{Oui, les dimensions choisies sont adaptées au tour de tête de }
 
 ### Q3a
 > [!INDICATION]
-> Le patron est un secteur de cercle de centre S et de rayon SM : la longueur du cercle complet de ce rayon vaut $2\pi \times SM$. Avec quelle valeur de SM (question 1) faut-il calculer ?
+> Le patron est un secteur de cercle de centre S et de rayon SM : la longueur du cercle complet de ce rayon vaut $2\pi \times SM$. Quelle valeur de SM figure sur le patron ?
 
 #### Solution
 
-Le cercle de centre S et de rayon SM a pour longueur :
+Avec le rayon $SM$ arrondi à $31{,}3$ cm comme sur le patron, on obtient pour la longueur $L$ du cercle de centre S
 
 $$
 \begin{aligned}
-2\pi \times SM &\approx 2 \times \pi \times 31{,}3\\
-&\approx 196{,}67
+L &= 2 \times \pi \times 31{,}3\\
+&\approx 196{,}66\ \text{cm}
 \end{aligned}
 $$
 
-$$\boxed{\approx 196{,}7\ \text{cm}}$$
+$$\boxed{L \approx 196{,}7\ \text{cm}}$$
+
+L'arrondi demandé dépend du rayon indiqué sur le patron. Avec le rayon exact $\sqrt{981}$ cm, on obtiendrait $2\pi\sqrt{981} \approx 196{,}8$ cm au dixième.
 
 ### Q3b
 > [!INDICATION]
@@ -585,9 +588,13 @@ $$\boxed{\approx 196{,}7\ \text{cm}}$$
 
 Le cercle complet (angle au centre de 360°) a pour longueur d'arc le périmètre calculé en Q3a : on place **196,7** dans la colonne « 360 » du tableau de l'annexe :
 
-| Mesure de l'angle $\widehat{M'SM}$ (en degré) | 360 | … |
-|---|---|---|
-| Longueur de l'arc $M'M'$ (valeur arrondie au dixième de centimètre) | **196,7** | 56,5 |
+$$
+\begin{array}{l|c|c}
+\text{Mesure de l'angle } \widehat{M'SM}\ \text{(en degrés)} & 360 & \ldots\\
+\hline
+\text{Longueur de l'arc } M'M\ \text{(en cm)} & \boxed{196{,}7} & 56{,}5
+\end{array}
+$$
 
 ### Q3c
 > [!INDICATION]
@@ -602,7 +609,7 @@ La longueur d'un arc est proportionnelle à l'angle au centre : d'après le tabl
 
 $$
 \begin{aligned}
-\widehat{M'SM} &= 360 \times \frac{56{,}5}{196{,}7}\\
+\widehat{M'SM} &\approx 360^\circ \times \frac{56{,}5}{196{,}7}\\
 &\approx 103{,}4^\circ
 \end{aligned}
 $$
@@ -643,7 +650,7 @@ $$\boxed{V \approx 2545\ \text{cm}^3}$$
 
 #### Solution
 
-Les bonbons atteignent le milieu de la hauteur : le cône occupé a une hauteur de 15 cm, soit la moitié de celle du chapeau. C'est un cône **semblable** au chapeau complet, de rapport de réduction :
+Les bonbons atteignent le milieu de la hauteur : le cône occupé a une hauteur de 15 cm, soit la moitié de celle du chapeau. La surface des bonbons étant parallèle à la base du chapeau, le petit cône est une **réduction** du cône initial. Le rapport de réduction vaut
 
 $$
 \begin{aligned}
@@ -668,20 +675,18 @@ Comme $12{,}5\% < 15\%$ :
 $$\boxed{\text{L'estimation de Léo est correcte : les bonbons occupent } 12{,}5\% \text{ du volume total, soit moins de } 15\%.}$$
 
 > [!PIEGE]
-> Le rapport sur les aires/volumes n'est pas le rapport sur les longueurs : un cône deux fois plus petit en hauteur a un volume $(1/2)^3 = 1/8$ du volume total, pas la moitié. Ici 12,5 % < 15 %, donc Léo a raison de penser que sa récolte n'est pas bonne.
+> Diviser la hauteur par deux ne suffit pas à déterminer le nouveau volume. Ici, la réduction divise aussi le rayon par deux. Le volume est donc divisé par huit.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **QCM (exercice 1)** : écriture scientifique (mantisse entre 1 et 10) ; vitesse moyenne $v = d/t$ avec conversion des minutes en heures décimales ; probabilité en situation d'équiprobabilité ; médiane/moyenne/étendue d'une série statistique ; fraction d'un reste partagé en plusieurs paiements.
+- **QCM (exercice 1)** : écriture scientifique $a \times 10^n$ (ici $1 \le a < 10$) ; vitesse moyenne $v = d/t$ avec conversion des minutes en heures décimales ; probabilité en situation d'équiprobabilité ; médiane/moyenne/étendue d'une série statistique ; fraction d'un reste partagé en plusieurs paiements.
 - **Arithmétique et durées (exercice 2)** : durée d'un circuit = exercices + repos ; décomposition en produit de facteurs premiers ; les rendez-vous périodiques se lisent avec les multiples communs, le premier étant le PPCM (PPCM(280, 350) = 1400 s = 23 min 20 s).
-- **Programme de calcul et fonction (exercice 3)** : un programme de calcul définit une fonction de la variable de départ ; exécution pas à pas, puis expression littérale $g(x) = x^2 - x - 2$ ; factorisation $(x-2)(x+1)$ ; équation produit nul ; antécédents = racines ; parabole tournée vers le haut (car $a = 1 > 0$), racines $-1$ et $2$, sommet $\left(\frac{1}{2}, -\frac{9}{4}\right)$.
-- **Géométrie (exercice 4)** : réciproque de Pythagore pour prouver qu'un triangle est rectangle ($4{,}4^2 + 3{,}3^2 = 5{,}5^2$) ; cosinus dans le triangle rectangle ($\cos = 0{,}6$ → angle ≈ 53°) ; théorème de Thalès avec (FD) ∥ (AB) (rapport 3 → FD = 16,5 cm) ; homothétie de rapport $k = ED/EB = 3$.
+- **Programme de calcul et fonction (exercice 3)** : un programme de calcul définit une fonction de la variable de départ ; exécution pas à pas, puis expression littérale $g(x) = x^2 - x - 2$ ; factorisation $(x-2)(x+1)$ ; équation produit nul. Les antécédents de 0 sont $-1$ et $2$. Ce sont les abscisses des points où la courbe du graphique 3 coupe l'axe des abscisses.
+- **Géométrie (exercice 4)** : réciproque de Pythagore pour prouver qu'un triangle est rectangle ($4{,}4^2 + 3{,}3^2 = 5{,}5^2$) ; cosinus dans le triangle rectangle ($\cos(\widehat{ABE}) = 0{,}6$ → angle ≈ 53°) ; théorème de Thalès avec (FD) ∥ (AB) (rapport 3 → FD = 16,5 cm) ; homothétie de rapport $k = ED/EB = 3$.
 - **Cône et proportionnalité (exercice 5)** : Pythagore dans le triangle SOM ($MS = \sqrt{981} \approx 31{,}3$ cm) ; circonférence $2\pi R = 18\pi \approx 56{,}5$ cm > 56 cm ; tableau de proportionnalité arc/angle (angle ≈ 103°) ; volume du cône $\frac{1}{3}\pi R^2 h = 810\pi \approx 2545$ cm³ ; réduction de rapport $\frac{1}{2}$ sur les longueurs → volume $\times \frac{1}{8} = 12{,}5\% < 15\%$.
 
-**Pré-requis à revoir** : écriture scientifique et vitesse moyenne ; statistiques de base et probabilités équiprobables ; division euclidienne et facteurs premiers, PPCM ; calcul littéral (double distributivité, équation produit nul) et lecture graphique d'une parabole ; Pythagore et sa réciproque, cosinus, Thalès, homothétie ; périmètre du cercle, proportionnalité, volume du cône, effet d'une réduction sur les volumes ($k^3$).
+**Prérequis à revoir** : écriture scientifique et vitesse moyenne ; statistiques de base et probabilités équiprobables ; division euclidienne et facteurs premiers et multiples communs ; calcul littéral (double distributivité, équation produit nul) et lecture graphique d'images et d'antécédents ; Pythagore et sa réciproque, cosinus, Thalès, homothétie ; périmètre du cercle, proportionnalité, volume du cône, effet d'une réduction sur les volumes ($k^3$).
 
-**Questions classiques transposables à d'autres sujets** : QCM ex. 1 (écriture scientifique, vitesse, probabilité, médiane) ; exercice 2 (PPCM de deux durées, comme pour deux clignotants ou deux bus) ; programme de calcul traduit en fonction puis équation (ex. 3) ; chaîne Pythagore → trigonométrie → Thalès (ex. 4) ; patron d'un cône par proportionnalité arc/angle et volume d'un cône tronqué par réduction (ex. 5).
-
-**Limites** : la roue de la Q3 de l'exercice 1, l'organigramme de l'exercice 3, les trois graphiques de la partie B et les lignes 1–2 du script de l'annexe sont des images non lisibles dans l'extraction textuelle du sujet : la méthode est donnée, les réponses déductibles du texte (programme de calcul, opérations du script, critères du bon graphique) sont indiquées, et aucune valeur lisible seulement sur une image n'est inventée — la revue détaille ces limites.
+**Questions classiques transposables à d'autres sujets** : QCM ex. 1 (écriture scientifique, vitesse, probabilité, médiane) ; exercice 2 (PPCM de deux durées, comme pour deux clignotants ou deux bus) ; programme de calcul traduit en fonction puis équation (ex. 3) ; réciproque de Pythagore, trigonométrie et théorème de Thalès (ex. 4) ; patron d'un cône par proportionnalité arc/angle et volume d'un cône réduit (ex. 5).
