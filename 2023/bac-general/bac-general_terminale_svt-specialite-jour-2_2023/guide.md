@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure 3 h 30, sans calculatrice ni dictionnaire. Les deux exercices sont obligatoires. Le premier (7 points) mobilise les connaissances sur la plante productrice de matière organique et la germination. Il faut construire un texte scientifique dont les affirmations sont appuyées par des observations, des expériences ou des exemples. Le dessin du haricot peut illustrer le texte. Le second (8 points) mobilise la datation au carbone 14 et la reconstitution des climats passés. Il faut croiser les documents pour expliquer une modification précise du climat au lac Salinas.
@@ -29,7 +31,7 @@ Le texte doit relier ce qui se passe dans la plante mère à ce qui se passe dan
 
 Après la fécondation, l’ovule devient une graine. La plantule et les réserves sont formées avant la dispersion de la graine. On peut expliquer leur origine puis la croissance de la jeune plante en suivant le carbone depuis le dioxyde de carbone atmosphérique.
 
-Les stomates permettent l’entrée du dioxyde de carbone dans les feuilles. Les racines prélèvent de l’eau, transportée dans la sève brute par le xylème. Dans les chloroplastes, les pigments chlorophylliens captent la lumière. La photosynthèse convertit cette énergie en énergie chimique. L’oxydation de l’eau libère du dioxygène et le carbone du dioxyde de carbone est incorporé à des molécules organiques. On résume ce bilan par la formation d’un glucide comme le glucose.
+Les stomates permettent l’entrée du dioxyde de carbone dans les feuilles. Les racines prélèvent de l’eau, transportée dans la sève brute par le xylème. Dans les chloroplastes, les pigments chlorophylliens captent la lumière. La photosynthèse convertit cette énergie en énergie chimique. L’oxydation de l’eau lors de la photolyse libère du dioxygène. Le dioxyde de carbone est réduit et son carbone est incorporé à des molécules organiques. On résume ce bilan par la formation d’un glucide comme le glucose.
 
 $$
 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \xrightarrow{\text{lumière}} \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}
