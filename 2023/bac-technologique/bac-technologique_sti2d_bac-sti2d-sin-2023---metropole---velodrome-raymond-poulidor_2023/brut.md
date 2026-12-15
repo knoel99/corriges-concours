@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures comporte deux volets indépendants. La partie commune (12 points, 2 h 30 indicatives) étudie la piste, le dôme et la maîtrise de la condensation. La partie spécifique SIN (8 points, 1 h 30 indicative) traite de l’acquisition et du traitement des mesures, de la détection d’intrusion et du stockage vidéo.
@@ -76,13 +78,13 @@ Cette valeur appartient à l’intervalle de 39,39° à 40,39° indiqué dans le
 
 #### Solution
 
-Avec la masse surfacique $\sigma$ et la surface de toile $S_{\mathrm{dôme}}$ du DT2, le poids vaut
+Avec la masse surfacique $\sigma$ et la surface de toile $S_{\text{dôme}}$ du DT2, le poids vaut
 
-$$P_{\mathrm{dôme}}=\sigma S_{\mathrm{dôme}}g$$
+$$P_{\text{dôme}}=\sigma S_{\text{dôme}}g$$
 
-$$P_{\mathrm{dôme}}=2{,}17\times 11\,158\times 9{,}81\ \mathrm{N}$$
+$$P_{\text{dôme}}=2{,}17\times 11\,158\times 9{,}81\ \mathrm{N}$$
 
-$$\boxed{P_{\mathrm{dôme}}\approx 2{,}38\times 10^5\ \mathrm{N}}$$
+$$\boxed{P_{\text{dôme}}\approx 2{,}38\times 10^5\ \mathrm{N}}$$
 
 ### Q2.2
 
