@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de spécialité Physique-Chimie et Mathématiques du 22 mars 2023 dure trois heures. Elle est notée sur 20, dont 14 points en physique-chimie et 6 en mathématiques. La calculatrice en mode examen ou la calculatrice sans mémoire de type collège est autorisée.
@@ -46,14 +48,15 @@ $$
 On place le voltmètre **en dérivation**. Sa borne V va au nœud supérieur et **sa borne COM au nœud inférieur**. En position 2, le supercondensateur se décharge dans la résistance $R$.
 
 ```text
-                     K en position 2
-(+) ───┬──────────┬────o──o────┐
-       │          │            │
-      ─┴─      borne V         │
-      ─┬─ C      (V)          [R]
-       │         COM           │
-       │          │            │
-(−) ───┴──────────┴────────────┘
+                      K en position 2
+(+) ────┬──────────┬────o──o────┐
+        ↑ i(t)     │            │
+     ↑  │          │            │
+     │ ─┴─      borne V         │
+u(t) │ ─┬─ C      (V)          [R]
+     │  │         COM           │
+        │          │            │
+(−) ────┴──────────┴────────────┘
 ```
 
 ### Q3
@@ -171,17 +174,17 @@ C=\frac{\tau}{R}
 $$
 
 $$
-C\simeq\frac{89{,}3}{0{,}235}\,\mathrm F
+C=\frac{2{,}3}{0{,}02576\times0{,}235}\,\mathrm F
 $$
 
 $$
 \boxed{C\simeq380\,\mathrm F}
 $$
 
-Le constructeur annonce $372\,\mathrm F$. L’estimation est supérieure d’environ $8\,\mathrm F$. Rapporté à la valeur nominale, cet écart vaut environ
+Le constructeur annonce $372\,\mathrm F$. L’estimation est supérieure d’environ $8\,\mathrm F$. Pour calculer l’écart relatif, on garde deux décimales sur la capacité avant de l’arrondir au farad.
 
 $$
-\frac{380-372}{372}\times100\,\%\simeq2{,}1\,\%
+\frac{379{,}94-372}{372}\times100\,\%\simeq2{,}1\,\%
 $$
 
 ## Exercice 2 (6 points)
