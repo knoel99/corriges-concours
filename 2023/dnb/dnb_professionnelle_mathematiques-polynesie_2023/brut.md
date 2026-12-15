@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Ultra standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 2 heures et comporte cinq exercices indépendants, notés sur 100 points au total. Elle couvre le calcul numérique, les probabilités, la géométrie, les statistiques, les tarifs et la programmation par blocs. Le symbole F désigne le franc CFP. Les annexes 1 et 2, pages 7 et 8, sont à rendre avec la copie.
@@ -70,7 +72,7 @@ $$\boxed{\mathcal A_2=2\,400\,\mathrm{m}^2}$$
 
 #### Solution
 
-La cote verticale donne $BE=150\,\mathrm m$, car $A$ et $B$ sont au même niveau. Comme $B$, $D$ et $E$ sont alignés dans cet ordre, $DE=BE-BD$.
+La cote verticale donne $BE=150\,\mathrm m$, car $A$ et $B$ sont au même niveau. Comme les points $B, D, E$ sont alignés dans cet ordre, $DE=BE-BD$.
 
 $$DE=(150-80)\,\mathrm m$$
 
@@ -136,7 +138,7 @@ Comme $BC$ est une longueur, on obtient **$BC=100\,\mathrm m$**.
 
 #### Solution
 
-Le contour suit les points $A$, $B$, $C$, $D$, $E$, $F$, puis revient en $A$. On utilise la longueur $EF=92\,\mathrm m$ donnée dans l’énoncé.
+Le contour suit les points $A, B, C, D, E, F$, puis revient en $A$. On utilise la longueur $EF=92\,\mathrm m$ donnée dans l’énoncé.
 
 $$P=AB+BC+CD+DE+EF+FA$$
 
@@ -296,7 +298,7 @@ La droite de $f$ est plus basse avant l’intersection et la droite de $g$ est p
 
 #### Solution
 
-Dans l’annexe 2, compléter par **« répéter 3 fois »** et **« avancer de 60 pas »**. La boucle trace un carré, relève le stylo puis avance d’une longueur de côté pour placer le carré suivant à droite du précédent.
+Dans l’annexe 2, compléter par **« répéter 3 fois »** et **« avancer de 60 pas »**. On suppose qu’à chaque appel, « Tracer carré » abaisse le stylo et termine le tracé au point de départ, le lutin orienté vers la droite. La boucle relève ensuite le stylo et fait avancer le lutin d’une longueur de côté pour placer le carré suivant à droite du précédent.
 
 ## Bilan
 
