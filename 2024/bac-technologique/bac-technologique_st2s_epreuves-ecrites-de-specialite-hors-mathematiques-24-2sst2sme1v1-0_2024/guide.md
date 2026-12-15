@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences et techniques sanitaires et sociales du 20 juin 2024 dure trois heures, sans calculatrice ni document personnel. La partie 1 mobilise les connaissances sur la veille sanitaire et vaut 6 points. La partie 2, « Santé et urbanisme », s’appuie sur cinq annexes et comprend deux questions de 7 points. La première porte sur les conditions de vie en ville et la seconde sur les politiques qui visent à réduire les écarts de santé entre territoires.
@@ -14,7 +16,7 @@ Pour répartir les trois heures, on peut consacrer 45 minutes à la première pa
 
 **Rappel de cours.** En santé publique, la surveillance suit des indicateurs dans le temps. Un signal est une information qui laisse penser qu’un événement peut présenter un risque sanitaire. L’évaluation du signal permet de déterminer si la situation justifie une alerte et une réponse.
 
-### Q1
+### Question unique
 
 > [!INDICATION]
 > Imaginez qu’un professionnel de santé observe plusieurs cas inhabituels. Qui peut prendre connaissance de cette information, la vérifier, puis décider d’agir ?
