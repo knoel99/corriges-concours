@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve demande une seule synthèse en anglais : **400 mots, titre obligatoire inclus**, avec une tolérance de 10 %. La difficulté tient au sens du mot *voice* : il peut désigner un son reconnaissable, l’expression d’une opinion ou le pouvoir de participer à une décision. Le plan proposé exploite cette distinction ; ce n’est pas le seul possible.
+L’épreuve demande une seule synthèse en anglais qui confronte les quatre documents. La longueur demandée est de **400 mots, titre obligatoire inclus**, avec une tolérance de 10 %, soit 360 à 440 mots. Le mot *voice* peut désigner un son reconnaissable, l’expression d’une opinion ou le pouvoir de participer à une décision. Le plan proposé exploite cette distinction.
 
 Sur les quatre heures, on peut consacrer 60 minutes à la lecture annotée, 40 à la confrontation des documents et au plan, 100 à la rédaction, puis 40 à la relecture et au décompte.
 
@@ -15,11 +17,11 @@ Sur les quatre heures, on peut consacrer 60 minutes à la lecture annotée, 40 �
 ### Document 1 — Patrick Chappatte, dessin de presse, Cagle Cartoons, 12 octobre 2021
 
 > [!INDICATION]
-> Distinguer ce que le crédit permet d’affirmer de ce qu’il faudrait voir pour interpréter le dessin.
+> Qui est visé par l’affiche ? Observer le rapport entre les reproches qui y figurent et la pancarte que l’homme tient devant ses yeux.
 
 #### Solution
 
-Le dessin précède de deux ans les trois articles. Ni la scène, ni d’éventuelles paroles, ni la cible du dessinateur ne sont identifiables dans l’extraction. Avec l’original, il faudrait relever un détail visuel ou une inscription, en dégager le point de vue, puis le rapprocher d’un argument précis d’un article. Ici, seul le rapprochement chronologique est possible.
+L’affiche « WANTED » accuse Facebook de propager la désinformation, d’affaiblir la démocratie et de nuire à la santé des enfants. Mark Zuckerberg, reconnaissable à son badge, se cache derrière une pancarte qui attribue la faute à l’algorithme. Une jeune fille tient un téléphone devant l’affiche. Chappatte tourne en dérision la façon dont le dirigeant se défausse sur l’outil. Le dessin pose la question de la responsabilité des plateformes dès 2021. Schaake la retrouve dans les choix de modération des entreprises et Curtis dans les choix d’investissement qui orientent le développement de l’IA.
 
 ### Document 2 — Marietje Schaake, *When it comes to AI and democracy, we cannot be careful enough*, 2 octobre 2023
 
@@ -33,11 +35,11 @@ Dans le *Financial Times*, Schaake met en garde avant les scrutins de 2024. La v
 ### Document 3 — Aaron Pressman, *Are chatbots useful tools, game changers, or a threat to democracy? All of the above, AI experts say.* (9 mars 2023)
 
 > [!INDICATION]
-> Qu’y a-t-il de commun entre répondre à un courriel dans le style de son destinataire habituel et rédiger une fausse lettre de soutien ?
+> Dans l’exemple de Wolfram, de qui le chatbot peut-il reprendre le style ? Quel rôle cette imitation pourrait-elle jouer dans une lettre de soutien fabriquée ?
 
 #### Solution
 
-Pressman ouvre son enquête du *Boston Globe* par une lettre à ChatGPT, puis interroge des spécialistes. Le logiciel produit une suite de mots plausible : il peut imiter un style sans vérifier un fait. Cette capacité rend service pour la correspondance ordinaire. Appliquée au lobbying, elle pourrait faire passer des courriers fabriqués en série pour autant d’initiatives citoyennes indépendantes.
+Pressman ouvre son enquête du *Boston Globe* par une lettre à ChatGPT, puis interroge des spécialistes. Le logiciel produit une suite de mots plausible : il peut imiter un style sans vérifier un fait. Wolfram imagine un assistant entraîné sur ses propres courriels pour répondre dans son style. Appliquée au lobbying, cette capacité d’imitation pourrait faire passer des courriers fabriqués en série pour autant d’initiatives citoyennes indépendantes.
 
 ### Document 4 — Polly Curtis, *Artificial intelligence is powering politics — but it could also reboot democracy*, 28 juillet 2023
 
@@ -62,13 +64,11 @@ Dans *The Guardian*, Curtis oppose les espoirs de décentralisation suscités pa
 
 ## Plan détaillé
 
-Le tableau compare les trois positions vérifiables. Le dessin fournit le repère de 2021, mais son crédit ne permet pas de lui attribuer une position dans le débat.
-
-| Question | Schaake | Pressman | Curtis |
-|---|---|---|---|
-| À quoi se fier ? | Une voix synthétique paraît authentique. | Une phrase plausible peut être fausse. | La confiance a déjà souffert des promesses déçues d’Internet. |
-| Qui pèse sur le débat ? | Équipes de campagne et services étrangers peuvent cibler les électeurs. | De faux courriers pourraient simuler un soutien populaire. | Les citoyens restent trop éloignés des décisions. |
-| Sur quoi agir ? | Audits indépendants et accès aux pratiques de modération. | Examen des données et des usages avant déploiement. | Information vérifiée et délibération avec les élus. |
+| Question | Chappatte | Schaake | Pressman | Curtis |
+|---|---|---|---|---|
+| À quoi se fier ? | L’affiche met en cause Facebook pour la diffusion de fausses informations. | Une voix synthétique peut paraître authentique. | Une phrase plausible peut être fausse. | L’essor d’Internet s’est accompagné d’une érosion de la confiance. |
+| Qui pèse sur le débat ? | La plateforme est accusée d’affaiblir la démocratie. | Équipes de campagne et services étrangers peuvent cibler les électeurs. | De faux courriers pourraient simuler un soutien populaire. | Les citoyens restent trop éloignés des décisions. |
+| Sur quoi agir ? | La satire ramène la responsabilité aux dirigeants des plateformes. | Audits indépendants, transparence de la modération et étude des scrutins. | Examen des données d’entraînement et des usages. | Information vérifiée et délibération avec les élus. |
 
 ### Partie I — Que prouve un message convaincant ?
 
@@ -77,8 +77,8 @@ Le tableau compare les trois positions vérifiables. Le dessin fournit le repèr
 
 #### Solution
 
-- **I.1 — L’exactitude.** Chez Pressman, la démonstration de Google montre pourquoi la qualité de l’expression ne suffit pas à garantir la vérité du contenu.
-- **I.2 — L’authenticité.** Schaake pose une autre question : même si les mots paraissent naturels, sait-on qui parle ? En outre, une apparence d’autorité peut masquer des préjugés envers les minorités.
+- **I.1 — L’exactitude.** Pressman décrit un outil qui produit des suites de mots plausibles. L’erreur sur le télescope lors de la démonstration de Google illustre le décalage entre la fluidité d’une réponse et son exactitude.
+- **I.2 — L’authenticité.** Schaake demande si l’on peut reconnaître la source d’un message qui paraît naturel. Elle relève aussi que ces systèmes peuvent reproduire et renforcer des préjugés envers les minorités.
 
 ### Partie II — Comment l’imitation fausse-t-elle la représentation ?
 
@@ -87,17 +87,20 @@ Le tableau compare les trois positions vérifiables. Le dessin fournit le repèr
 
 #### Solution
 
-- **II.1 — Vers les électeurs.** La vidéo républicaine illustre l’appropriation de l’outil par un parti. Dans les opérations d’influence, la production demande moins de personnel, tandis que la personnalisation empêche un observateur de voir tout ce qui circule.
-- **II.2 — Vers les élus.** Pressman inverse la perspective : le nombre de lettres reçues par un parlementaire pourrait ne plus rien dire du nombre de citoyens qui soutiennent réellement une cause.
+- **II.1 — Vers les électeurs.** La vidéo républicaine illustre l’appropriation de l’outil par un parti. Dans les opérations d’influence, la production demande moins de personnel. La personnalisation des messages complique les enquêtes sur la désinformation reçue par les électeurs.
+- **II.2 — Vers les élus.** Pressman inverse la perspective. Des lettres fabriquées en série pourraient donner l’impression qu’une cause bénéficie d’un large soutien populaire.
 
 ### Partie III — Comment passer de la protection à la participation ?
 
 > [!INDICATION]
 > Si tous les messages devenaient vérifiables, quel problème politique soulevé par Curtis resterait à résoudre ?
 
+> [!INDICATION]
+> Rapprocher le geste de Zuckerberg des décisions de modération rapportées par Schaake. Qui peut agir sur ces décisions ?
+
 #### Solution
 
-- **III.1 — Rendre les usages contrôlables.** Examiner les données d’entraînement, comme le proposent les spécialistes interrogés par Pressman, concerne la conception des outils. Accéder aux décisions de modération, comme le demande Schaake, permet d’en étudier les usages publics.
+- **III.1 — Rendre les usages contrôlables.** Chappatte montre un dirigeant qui se défausse sur l’algorithme. Les réductions d’effectifs et le changement de politique de YouTube rapportés par Schaake rappellent que les entreprises décident des moyens de modération. Pressman rapporte des appels à mieux examiner les données d’entraînement. Schaake propose des audits indépendants des biais, l’accès des chercheurs aux décisions de modération et l’étude des usages de l’IA dans différents scrutins.
 - **III.2 — Donner prise sur les décisions.** Pour Curtis, rendre un dossier compréhensible aide à s’informer ; examiner les arbitrages dans une assemblée aide à décider. Le second bénéfice suppose que les institutions associent effectivement les citoyens.
 
 > [!METHODE]
@@ -112,11 +115,11 @@ Le tableau compare les trois positions vérifiables. Le dessin fournit le repèr
 
 **When AI Speaks, Whose Voice Does Democracy Hear?**
 
-A 2021 Chappatte drawing from Cagle Cartoons accompanies three articles published in 2023, when ChatGPT reached a hundred million users in just two months. With major elections due in 2024, the question is whether generative artificial intelligence will give citizens a greater say in decisions or merely make their voices easier to imitate.
+In a 2021 cartoon published on Cagle Cartoons, Patrick Chappatte links Facebook to disinformation and the erosion of democracy. Three articles from 2023 explore how generative artificial intelligence might reshape public debate ahead of major elections in 2024. Will it give citizens a greater say in decisions or merely make their voices easier to imitate?
 
 * * *
 
-In *The Boston Globe*, Pressman explains why a chatbot can draft a useful reply to an email yet produce a confident falsehood: it predicts likely sequences of words rather than checking facts. A Google demonstration, for instance, gave an incorrect answer about the James Webb Telescope. Fluency is therefore no guarantee of accuracy. Nor is it proof of authorship: as Schaake notes in the *Financial Times*, people struggle to distinguish synthetic voices from authentic ones. Systems that sound authoritative can also reproduce prejudice against minorities.
+In *The Boston Globe*, Pressman explains why a chatbot can draft a useful reply to an email yet produce a confident falsehood: it predicts likely sequences of words rather than checking facts. In a Google demonstration, for instance, a chatbot gave an incorrect answer about the James Webb Telescope. Fluency is therefore no guarantee of accuracy. Nor is it proof of authorship: as Schaake notes in the *Financial Times*, people struggle to distinguish synthetic voices from authentic ones. Systems that sound authoritative can also reproduce and reinforce prejudice against minorities.
 
 * * *
 
@@ -124,13 +127,13 @@ These properties change who can exert political influence and who can detect it.
 
 * * *
 
-The response depends partly on who directs investment. Curtis recalls in *The Guardian* that hopes for a more democratic internet gave way to a loss of trust. Investors now channel talent and resources towards commercial rather than civic projects. Schaake notes that platforms have cut staff fighting disinformation; YouTube will no longer remove posts falsely alleging widespread fraud in past US presidential elections. Pressman reports calls to scrutinise training data, while Schaake wants independent bias audits and access to moderation decisions so that researchers can study AI use across elections. Curtis would go further. Systems trained to favour verified information could make complex issues accessible, and assemblies assisted by AI could help citizens weigh competing priorities alongside elected representatives.
+The response depends partly on who directs investment. Curtis recalls in *The Guardian* that hopes for a more democratic internet gave way to a loss of trust. Investors now channel talent and resources towards commercial rather than civic projects. In the cartoon, Zuckerberg evades responsibility by hiding behind a sign blaming the algorithm. Schaake points to decisions made by companies. Platforms have cut staff fighting disinformation, and YouTube will no longer remove false claims of widespread fraud in past US presidential elections. Pressman reports calls to scrutinise training data. Schaake proposes independent bias audits, access to moderation decisions for researchers and international studies of AI use in elections. Curtis would go further. Systems trained to favour verified information could make complex issues accessible, and assemblies assisted by AI could help citizens weigh competing priorities alongside elected representatives.
 
 * * *
 
 Protecting voters from deception and enabling people to participate are thus distinct tasks. The first requires oversight that keeps pace with commercial deployment; the second also requires institutions willing to give citizens a part in decisions, not merely better tools for receiving messages.
 
-*(400 mots)*
+*(425 mots)*
 
 ## Pièges à éviter
 
@@ -139,4 +142,4 @@ Protecting voters from deception and enabling people to participate are thus dis
 
 ## Bilan
 
-Pour relire la synthèse, vérifier successivement **qui parle**, **à qui** et **avec quel degré de certitude**. Compter ensuite par blocs : 8 mots pour le titre, 53 pour l’introduction, 85, 92 et 119 pour le développement, 43 pour la conclusion. Toute modification du titre ou d’un exemple impose de reprendre le décompte du bloc concerné.
+Pour relire la synthèse, vérifier successivement **qui parle**, **à qui** et **avec quel degré de certitude**. Le total de 425 mots se décompose en 8 pour le titre, 55 pour l’introduction, 90, 92 et 137 pour le développement, puis 43 pour la conclusion. Toute modification du titre ou d’un exemple impose de reprendre le décompte du bloc concerné.
