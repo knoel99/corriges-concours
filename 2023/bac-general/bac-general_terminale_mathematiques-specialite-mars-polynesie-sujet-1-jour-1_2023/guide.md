@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Elle comporte quatre exercices, à traiter avec des justifications. La calculatrice est autorisée dans les conditions précisées par le sujet.
@@ -26,7 +28,7 @@ Dans un arbre pondéré, on multiplie les probabilités le long d’un chemin po
 *Question 1 du sujet*
 
 > [!INDICATION]
-> Identifiez le chemin qui impose à la fois la tranche d’âge et l’usage professionnel. Pour sa deuxième branche, utilisez le complémentaire de l’usage pour les loisirs au sein de la tranche d’âge.
+> Identifiez le chemin qui impose à la fois la tranche d’âge et l’usage professionnel. Pour sa deuxième branche, utilisez le complémentaire de l’usage réservé aux loisirs au sein de la tranche d’âge.
 
 #### Solution
 
@@ -80,7 +82,7 @@ $$
 
 #### Solution
 
-On se place parmi les utilisateurs professionnels. La probabilité qu’un utilisateur soit jeune sachant qu’il est professionnel est donc
+On se place parmi les cyclistes qui utilisent leur vélo dans leurs déplacements professionnels. La probabilité qu’un de ces cyclistes ait moins de 35 ans est donc
 
 $$
 P(J\mid T)=\frac{P(J\cap T)}{P(T)}
@@ -141,7 +143,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour calculer une probabilité de la forme $P(X\geq m)$ à partir d’une probabilité cumulée, utilisez $m-1$ comme seuil. Gardez les décimales de la calculatrice jusqu’à la soustraction finale.
+> Pour un seuil entier $m$, calculez $P(X\geq m)$ en retranchant de 1 la probabilité cumulée jusqu’à $m-1$. Gardez les décimales de la calculatrice jusqu’à la soustraction finale.
 
 ## Exercice 2 — Géométrie dans l’espace
 
@@ -382,7 +384,7 @@ $$
 *Question 4 du sujet*
 
 > [!INDICATION]
-> Dérivez $F$ comme un produit et vérifiez séparément la valeur en zéro.
+> Dérivez le produit qui figure dans $F$ et vérifiez séparément la valeur de $F$ en zéro.
 
 #### Solution
 
@@ -504,7 +506,7 @@ $$
 > Étudiez l’argument du logarithme lorsque $x$ s’approche de $-3$ par la droite, puis évaluez-le en $-1$.
 
 > [!INDICATION]
-> Utilisez $(\ln h)'=h'/h$ pour $h$ strictement positive. Écrivez la dérivée sur un seul dénominateur pour lire son signe.
+> Utilisez $(\ln h)'=h'/h$ pour $h$ dérivable et strictement positive. Écrivez la dérivée sur un seul dénominateur pour lire son signe.
 
 #### Solution
 
@@ -660,4 +662,4 @@ Supposons que $v_k=u_k$ pour un entier naturel $k$. D’après la Q26, $u_k$ ser
 - Pour une probabilité conditionnelle, identifiez le groupe de référence avant de choisir le dénominateur. Pour une probabilité binomiale cumulée, écrivez l’événement en tenant compte du seuil entier.
 - En géométrie dans l’espace, contrôlez l’intersection et l’orthogonalité des directions pour justifier la perpendicularité. Les représentations paramétriques donnent les coordonnées à comparer et l’équation cartésienne du plan permet de trouver le point $M$.
 - Face à une forme de quotient indéterminée, factorisez par les termes dominants. Pour une fonction Python, distinguez l’état de l’accumulateur à la fin de la boucle et l’expression renvoyée.
-- L’exercice 4 combine une récurrence, la recherche d’une racine par le théorème des valeurs intermédiaires et l’encadrement de cette racine par deux termes d’une suite monotone. La première étude garantit l’unicité de la racine, et le passage entre deux rangs consécutifs exclut qu’un terme l’atteigne.
+- L’exercice 4 combine une récurrence, la recherche d’une racine par le théorème des valeurs intermédiaires et l’encadrement de cette racine par deux termes d’une suite monotone. La stricte croissance de $g$ sur $]-3\,;\,-2]$ et sa stricte positivité sur $[-2\,;\,-1]$ garantissent l’unicité de la racine. Le passage entre deux rangs consécutifs exclut qu’un terme l’atteigne.
