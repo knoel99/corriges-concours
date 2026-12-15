@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de septembre 2024) — SOG1 SEPT 2024 3 2024 · Corrigé
+# Gendarmerie Sous-officier — Culture générale (zone 2, session de septembre 2024) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Problématique** : Dans quelle mesure la France transforme-t-elle encore ses moyens d’action en une influence durable sur les décisions internationales ?
 
