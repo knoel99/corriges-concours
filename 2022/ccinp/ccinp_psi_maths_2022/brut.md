@@ -4,17 +4,21 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Mathématiques du concours CCINP, filière PSI, session 2022 (durée 4 h, calculatrices interdites). Le sujet comporte **deux problèmes indépendants**, pour 38 questions au total :
 
-- **Problème 1 — Intégrales de Gauss et théorème de Moivre-Laplace (Q1–Q17)** : intégrales de Wallis $I_m=\int_0^1(1-t^2)^{m/2}\,dt$ et récurrence d'intégration par parties (Q1–Q5), calcul de l'intégrale de Gauss $K=\int_{-\infty}^{+\infty}\frac{e^{-t^2/2}}{\sqrt{2\pi}}\,dt$ par convergence dominée (Q6–Q9), majoration par développement limité (Q10–Q12), puis convergence simple d'une suite de fonctions en escalier $h_n$ vers la densité gaussienne (Q13–Q17). Le problème se conclut par l'énoncé du théorème de Moivre-Laplace : pour $a<b$,
+- **Problème 1 — Intégrales de Gauss et théorème de Moivre-Laplace (Q1–Q17)** : intégrales de Wallis $I_m=\int_0^1(1-t^2)^{m/2}\,dt$ et récurrence d'intégration par parties (Q1–Q5), calcul de l'intégrale de Gauss $K=\int_{-\infty}^{+\infty}\frac{e^{-t^2/2}}{\sqrt{2\pi}}\,dt$ par convergence dominée (Q6–Q9), majoration d’un reste par intégration (Q10–Q12), puis convergence simple d'une suite de fonctions en escalier $h_n$ vers la densité gaussienne (Q13–Q17). Le problème se conclut par l'énoncé du théorème de Moivre-Laplace : pour $a<b$,
 $$\lim_{n\to+\infty}P(a\le Z_n\le b)=\int_a^b\frac{e^{-t^2/2}}{\sqrt{2\pi}}\,dt$$
 - **Problème 2 — Factorisation QR (Q18–Q38)** : caractérisation des matrices de rang 1 ($A=XY^T$, $A^2=\operatorname{tr}(A)A$, Q18–Q23), exemple de matrice de Householder en dimension 3 (Q24–Q28), propriétés générales des projecteurs et symétries de Householder (Q29–Q32), puis existence d'une factorisation QR pour toute matrice carrée, par récurrence (Q33–Q38).
 
-**Notations retenues.** L'extraction textuelle du sujet laisse plusieurs formules partiellement illisibles ; on adopte les définitions suivantes, cohérentes avec l'ensemble des questions (Q3–Q5, Q11–Q12, Q17) — la limite est signalée dans la revue : pour $n\in\mathbb N^*$ et $k\in\llbracket 0,2n\rrbracket$,
+**Notations du sujet.** Pour $n\in\mathbb N^*$ et $k\in\llbracket 0,2n\rrbracket$, on pose
 $$a_{k,n}=\frac{\sqrt{2n}}{2^{2n+1}}\binom{2n}{k}$$
-On pose $I_m=\int_0^1(1-t^2)^{m/2}\,dt$, $X_n\sim\mathcal B(2n,\frac12)$, $Z_n=\frac{2X_n-2n}{\sqrt{2n}}$, $t_{k,n}=\frac{2k-2n}{\sqrt{2n}}$, $J_{k,n}=\left]t_{k,n}-\frac{1}{\sqrt{2n}};t_{k,n}+\frac{1}{\sqrt{2n}}\right[$, et $h_n(t)=\frac{\sqrt{2n}}{2}P(X_n=k)$ si $t\in J_{k,n}$, $h_n(t)=0$ sinon.
+On pose $I_m=\int_0^1(1-t^2)^{m/2}\,dt$, $X_n\sim\mathcal B(2n,\frac12)$, $Z_n=\frac{2X_n-2n}{\sqrt{2n}}$, $t_{k,n}=\frac{2k-2n}{\sqrt{2n}}$. Les intervalles sont de la forme
+$$J_{k,n}=\left[t_{k,n}-\frac{1}{\sqrt{2n}};t_{k,n}+\frac{1}{\sqrt{2n}}\right[$$
+On a $h_n(t)=\frac{\sqrt{2n}}{2}P(X_n=k)$ si $t\in J_{k,n}$, $h_n(t)=0$ sinon.
 
 ## Problème 1 — Partie I : Convergence d'une suite (Q1–Q5)
 
@@ -37,15 +41,15 @@ $$\boxed{I_{m+2}=\frac{m+2}{m+3}\,I_m}$$
 #### Solution
 Par le changement de variable $t=\sin\theta$,
 $$I_m=\int_0^{\pi/2}\cos^{m+1}\theta\,d\theta$$
-Les formules usuuelles donnent
+On a $I_0=1$ et $I_1=\int_0^{\pi/2}\cos^2\theta\,d\theta=\frac{\pi}{4}$. En itérant Q2 à partir de ces deux valeurs, on obtient
 $$\begin{aligned}
 I_{2n}&=\int_0^{\pi/2}\cos^{2n+1}\theta\,d\theta\\
-&=\frac{(2n)!!}{(2n+1)!!}\\
+&=\prod_{j=1}^n\frac{2j}{2j+1}\\
 &=\frac{2^{2n}(n!)^2}{(2n+1)!}
 \end{aligned}$$
 $$\begin{aligned}
 I_{2n-1}&=\int_0^{\pi/2}\cos^{2n}\theta\,d\theta\\
-&=\frac{(2n-1)!!}{(2n)!!}\cdot\frac{\pi}{2}\\
+&=\frac{\pi}{4}\prod_{j=2}^n\frac{2j-1}{2j}\\
 &=\frac{\pi}{2}\cdot\frac{\binom{2n}{n}}{2^{2n}}
 \end{aligned}$$
 Comme $a_{n,n}=\frac{\sqrt{2n}}{2^{2n+1}}\binom{2n}{n}=\frac{\sqrt{2n}}{2}\cdot\frac{\binom{2n}{n}}{2^{2n}}$, on obtient
@@ -77,36 +81,39 @@ $$\boxed{I_{2n}\sim\frac{1}{2}\sqrt{\frac{\pi}{n}}}$$
 
 ### Q6
 #### Solution
-Par le changement de variable $t=\sqrt n\,s$ dans $J_n=\int_0^{\sqrt n}\left(1-\frac{t^2}{n}\right)^{n/2}dt$ :
+Avec le changement de variable $t=\sqrt n\,s$, on obtient
 $$\begin{aligned}
-J_n&=\sqrt n\int_0^1(1-s^2)^{n/2}\,ds\\
-&=\sqrt n\,I_n
+J_n&=\int_0^{\sqrt n}\left(1-\frac{t^2}{n}\right)^n\,dt\\
+&=\sqrt n\int_0^1(1-s^2)^n\,ds\\
+&=\sqrt n\,I_{2n}.
 \end{aligned}$$
-Pour $n=2p$ pair, Q5 donne $J_{2p}=\sqrt{2p}\,I_{2p}\to\sqrt2\cdot\frac{\sqrt\pi}{2}=\sqrt{\frac{\pi}{2}}$. Pour $n=2p+1$ impair, Q4 donne $\frac{I_{2p-1}}{I_{2p}}\to1$ et la décroissance de $(I_m)$ donne $I_{2p+1}\sim I_{2p}$, donc $J_{2p+1}\sim\sqrt{2p}\,I_{2p}\to\sqrt{\frac{\pi}{2}}$. Dans les deux cas :
-$$\boxed{\lim_{n\to+\infty}J_n=\sqrt{\frac{\pi}{2}}}$$
+L'équivalent de Q5 donne donc
+$$\boxed{\lim_{n\to+\infty}J_n=\frac{\sqrt{\pi}}{2}}$$
 
 ### Q7
 #### Solution
-Soit $t\ge0$ fixé. Pour $n\ge t^2$, $u_n(t)=\left(1-\frac{t^2}{n}\right)^{n/2}=\exp\left(\frac n2\ln\left(1-\frac{t^2}{n}\right)\right)$. Comme $\ln(1-x)=-x+O(x^2)$ au voisinage de 0,
-$$\frac n2\ln\left(1-\frac{t^2}{n}\right)=-\frac{t^2}{2}+O\left(\frac1n\right)$$
-donc $u_n(t)\to e^{-t^2/2}$. Ainsi $(u_n)$ converge simplement sur $\mathbb R_+$ vers
-$$\boxed{u:t\mapsto e^{-t^2/2}}$$
+Soit $t\ge0$ fixé. Pour $n>t^2$, on a $u_n(t)=\left(1-\frac{t^2}{n}\right)^n$. Comme $\ln(1-x)=-x+O(x^2)$ au voisinage de 0,
+$$\ln u_n(t)=n\ln\left(1-\frac{t^2}{n}\right)=-t^2+O\left(\frac1n\right).$$
+Par continuité de l'exponentielle, $(u_n)$ converge simplement sur $\mathbb R_+$ vers
+$$\boxed{u:t\mapsto e^{-t^2}}$$
 
 ### Q8
 #### Solution
-Par convexité de l'exponentielle (tangente en 0), $e^x\ge 1+x$ pour tout $x\in\mathbb R$. Pour $0\le t\le\sqrt n$, en appliquant cette inégalité à $x=-\frac{t^2}{n}$ (les deux membres de $1-\frac{t^2}{n}\le e^{-t^2/n}$ sont positifs) :
-$$u_n(t)=\left(1-\frac{t^2}{n}\right)^{n/2}\le e^{-t^2/2}$$
-Pour $t>\sqrt n$, $u_n(t)=0\le e^{-t^2/2}$. Donc
-$$\boxed{\forall t\in\mathbb R_+,\quad 0\le u_n(t)\le e^{-t^2/2}}$$
+Par convexité de l'exponentielle (tangente en 0), $e^x\ge 1+x$ pour tout $x\in\mathbb R$. Pour $0\le t\le\sqrt n$, on peut élever les membres de $0\le 1-\frac{t^2}{n}\le e^{-t^2/n}$ à la puissance $n$, d'où
+$$u_n(t)=\left(1-\frac{t^2}{n}\right)^n\le e^{-t^2}.$$
+Pour $t>\sqrt n$, $u_n(t)=0$. Ainsi, pour tout $t\in\mathbb R_+$,
+$$\boxed{0\le u_n(t)\le e^{-t^2}}$$
 
 ### Q9
 #### Solution
-La fonction $t\mapsto e^{-t^2/2}$ est continue et intégrable sur $\mathbb R$ (par exemple $e^{-t^2/2}\le e^{-|t|/2}$ pour $|t|\ge2$), donc $K$ converge. De plus $J_n=\int_0^{+\infty}u_n(t)\,dt$ (car $u_n$ est nulle au-delà de $\sqrt n$). Par Q7 et Q8, le théorème de convergence dominée sur $[0,+\infty[$ donne
-$$\lim_{n\to+\infty}J_n=\int_0^{+\infty}e^{-t^2/2}\,dt$$
-Avec Q6 : $\int_0^{+\infty}e^{-t^2/2}\,dt=\sqrt{\frac{\pi}{2}}$. Par parité,
+La fonction $t\mapsto e^{-t^2/2}$ est continue et intégrable sur $\mathbb R$ (par exemple $e^{-t^2/2}\le e^{-|t|/2}$ pour $|t|\ge2$), donc $K$ converge.
+
+Sur $[0,+\infty[$, les $u_n$ sont continues, y compris en $\sqrt n$ où elles s'annulent. Par Q7 et Q8, elles convergent simplement vers $t\mapsto e^{-t^2}$ et sont dominées par cette fonction continue, intégrable car $e^{-t^2}\le e^{-t^2/2}$. Comme $J_n=\int_0^{+\infty}u_n(t)\,dt$, la convergence dominée et Q6 donnent
+$$\int_0^{+\infty}e^{-t^2}\,dt=\lim_{n\to+\infty}J_n=\frac{\sqrt{\pi}}{2}.$$
+Par parité, puis en posant $t=\sqrt2\,s$,
 $$\begin{aligned}
-K&=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty}e^{-t^2/2}\,dt\\
-&=\frac{2\sqrt{\pi/2}}{\sqrt{2\pi}}
+K&=\frac{2}{\sqrt{2\pi}}\int_0^{+\infty}e^{-t^2/2}\,dt\\
+&=\frac{2\sqrt2}{\sqrt{2\pi}}\int_0^{+\infty}e^{-s^2}\,ds.
 \end{aligned}$$
 $$\boxed{K=1}$$
 
@@ -128,9 +135,12 @@ $$\boxed{|g(x)|\le Mx^3}$$
 #### Solution
 Pour $k\in\llbracket n+1,2n\rrbracket$, comme $a_{k,n}$ est proportionnel à $\binom{2n}{k}$ :
 $$\frac{a_{k,n}}{a_{n,n}}=\frac{\binom{2n}{k}}{\binom{2n}{n}}$$
-ce quotient se télescope :
-$$\frac{a_{k,n}}{a_{n,n}}=\prod_{i=1}^{k-n}\frac{n+1-i}{n+i}$$
-Le produit télescope : $\prod_{i=1}^{k-n}(n+1-i)=n(n-1)\cdots(2n-k+1)$ et $\prod_{i=1}^{k-n}(n+i)=(n+1)(n+2)\cdots k$, donc $\frac{a_{k,n}}{a_{n,n}}=\frac{n!\,n!}{k!\,(2n-k)!}$, ce qui se réécrit aussi
+Le produit des quotients de deux coefficients binomiaux consécutifs se télescope, d'où
+$$\begin{aligned}
+\frac{a_{k,n}}{a_{n,n}}&=\prod_{i=1}^{k-n}\frac{\binom{2n}{n+i}}{\binom{2n}{n+i-1}}\\
+&=\prod_{i=1}^{k-n}\frac{n+1-i}{n+i}.
+\end{aligned}$$
+En isolant le premier facteur $n$ du numérateur et le dernier facteur $k$ du dénominateur, on obtient
 $$\frac{a_{k,n}}{a_{n,n}}=\frac{n}{k}\prod_{i=1}^{k-n-1}\frac{n-i}{n+i}$$
 Finalement :
 $$\boxed{\frac{a_{k,n}}{a_{n,n}}=\frac{n}{k}\prod_{i=1}^{k-n-1}\frac{1-\frac{i}{n}}{1+\frac{i}{n}}}$$
@@ -147,7 +157,6 @@ $$\begin{aligned}
 où $b_{k,n}=\sum_{i=1}^{m}g(i/n)$. Comme $\sum_{i=1}^m i=\frac{m(m+1)}{2}=\frac{(k-n-1)(k-n)}{2}$ et $\sum_{i=1}^m i^3\le m^4$, on obtient
 $$\boxed{\frac{a_{k,n}}{a_{n,n}}=\frac{n}{k}\,e^{b_{k,n}}\,e^{-\frac{1}{n}(k-n-1)(k-n)}}$$
 $$\boxed{|b_{k,n}|\le\frac{M}{n^3}(k-n-1)^4}$$
-(Le facteur $\frac nk$ tend vers 1 ; il est sans conséquence pour la limite de Q17.)
 
 ## Problème 1 — Partie IV : Vers le théorème de Moivre-Laplace (Q13–Q17)
 
@@ -171,27 +180,37 @@ $$\boxed{\operatorname{Var}(Z_n)=1}$$
 
 ### Q14
 #### Solution
-Pour $n=2$ : $t_{k,2}=k-2$ pour $k=0,\dots,4$, $J_{k,2}=\left]k-\frac52;k-\frac32\right[$, et $h_2(t)=P(X_2=k)=\binom4k/16$ sur $J_{k,2}$. Valeurs : $\frac1{16},\frac14,\frac38,\frac14,\frac1{16}$ sur les intervalles successifs $]-2{,}5;-1{,}5[,\ ]-1{,}5;-0{,}5[,\ ]-0{,}5;0{,}5[,\ ]0{,}5;1{,}5[,\ ]1{,}5;2{,}5[$, et $h_2=0$ ailleurs. C'est un escalier symétrique en cloche centré en 0 :
+Pour $n=2$, on a $t_{k,2}=k-2$ et $J_{k,2}=\left[k-\frac52;k-\frac32\right[$ pour $0\le k\le4$. Sur chaque intervalle, $h_2$ vaut $P(X_2=k)=\binom4k/16$.
+
+De gauche à droite, les hauteurs sont $\frac1{16},\frac14,\frac38,\frac14,\frac1{16}$. La fonction est nulle ailleurs. Le point plein indique une borne incluse et le point creux une borne exclue.
 
 ```text
-h2
-3/8 |      +------+
-1/4 |   +--+      +--+
-1/16+--+  |      |  +--+
-    +--+--+------+--+--+---> t
-     -2.5 -1.5 -0.5 0.5 1.5 2.5
+                              h₂(t)
+                                ↑
+ 3/8                        ●───┼───○
+                                │
+ 1/4                ●───────○   │   ●───────○
+                                │
+                                │
+1/16        ●───────○           │           ●───────○
+   0  ←─────○                   ┼                   ●─────→ t
+          -2,5    -1,5    -0,5  0  0,5     1,5     2,5
 ```
 
 ### Q15
 #### Solution
-$h_n$ est nulle en dehors de l'intervalle borné $\left]-\sqrt{2n}-\frac{1}{\sqrt{2n}};\sqrt{2n}+\frac{1}{\sqrt{2n}}\right[$ (réunion des $J_{k,n}$) et n'y prend qu'un nombre fini de valeurs, donc elle y atteint son maximum. Sur $J_{k,n}$ la valeur est $h_n(t_{k,n})=a_{k,n}$, maximale pour $k=n$ (coefficient binomial central maximal). Donc
+La fonction $h_n$ prend un nombre fini de valeurs, à savoir 0 et les $a_{k,n}$ sur les intervalles $J_{k,n}$. Elle atteint donc son maximum. Pour $0\le k<2n$,
+$$\frac{a_{k+1,n}}{a_{k,n}}=\frac{2n-k}{k+1}.$$
+Ce quotient est strictement supérieur à 1 si $k<n$ et strictement inférieur à 1 si $k\ge n$. Ainsi
 $$\boxed{\max_{\mathbb R}h_n=a_{n,n}}$$
-Il est atteint pour tout $t\in J_{n,n}$, où
-$$J_{n,n}=\left]-\frac{1}{\sqrt{2n}};\frac{1}{\sqrt{2n}}\right[$$
+et ce maximum est atteint exactement sur
+$$J_{n,n}=\left[-\frac{1}{\sqrt{2n}};\frac{1}{\sqrt{2n}}\right[.$$
 
 ### Q16
 #### Solution
-Les $J_{k,n}$ sont disjoints deux à deux et leur réunion est $\left]-\sqrt{2n}-\frac{1}{\sqrt{2n}};\sqrt{2n}+\frac{1}{\sqrt{2n}}\right[$. Soit $x>0$ fixé : il existe $n_0$ tel que $\sqrt{2n_0}>x$ ; pour $n\ge n_0$, $x$ appartient à cette réunion, donc il existe un unique $k_n\in\llbracket0,2n\rrbracket$ tel que $x\in J_{k_n,n}$. Alors $|x-t_{k_n,n}|<\frac{1}{\sqrt{2n}}$, donc
+Les $J_{k,n}$ sont disjoints deux à deux et leur réunion est $\left[-\sqrt{2n}-\frac{1}{\sqrt{2n}};\sqrt{2n}+\frac{1}{\sqrt{2n}}\right[$. Pour $x>0$ fixé, choisissons $n_0$ tel que $\sqrt{2n_0}>x$.
+
+Pour $n\ge n_0$, $x$ appartient à cette réunion, donc il existe un unique $k_n\in\llbracket0,2n\rrbracket$ tel que $x\in J_{k_n,n}$. Alors $|x-t_{k_n,n}|\le \frac{1}{\sqrt{2n}}$, donc
 $$t_{k_n,n}\to x$$
 Comme $t_{k,n}=\frac{2(k-n)}{\sqrt{2n}}$, on a $k_n-n=\frac{\sqrt{2n}}{2}t_{k_n,n}$, d'où
 $$\boxed{k_n-n\sim\frac{x\sqrt{2n}}{2}}$$
@@ -205,10 +224,19 @@ $$\begin{aligned}
 h_n(t_{k,n})&=\frac{\sqrt{2n}}{2}\binom{2n}{k}2^{-2n}\\
 &=a_{k,n}
 \end{aligned}$$
-Soit $x\in\mathbb R$. Pour $n$ grand, il existe $k_n$ tel que $x\in J_{k_n,n}$ (Q16 si $x>0$ ; si $x<0$, on se ramène au cas positif par la symétrie $a_{k,n}=a_{2n-k,n}$ ; si $x=0$, $0\in J_{n,n}$), et alors $h_n(x)=h_n(t_{k_n,n})=a_{k_n,n}$. Pour $x\ne0$, quitte à remplacer $k_n$ par $2n-k_n$, on suppose $n+1\le k_n\le\frac{3n}{2}+1$ (car $k_n-n=O(\sqrt n)$ d'après Q16). Q12 donne
-$$a_{k_n,n}=a_{n,n}\cdot\frac{n}{k_n}\cdot e^{b_{k_n,n}}\cdot e^{-\frac{1}{n}(k_n-n-1)(k_n-n)}$$
-Or $a_{n,n}\to\frac{1}{\sqrt{2\pi}}$ (Q5), $\frac{n}{k_n}\to1$, $|b_{k_n,n}|\le\frac{M}{n^3}(k_n-n-1)^4=O(n^{-1})\to0$, et $\frac{1}{n}(k_n-n)^2\to\frac{x^2}{2}$ (Q16). Finalement :
-Pour tout $x\in\mathbb R$ :
+Pour $x=0$, on a $h_n(0)=a_{n,n}\to1/\sqrt{2\pi}$ d'après Q5.
+
+Fixons $x\ne0$. La réunion des $J_{k,n}$ contient $x$ dès que $\sqrt{2n}>|x|$. Pour l'unique indice $k_n$ tel que $x\in J_{k_n,n}$, on a, comme en Q16,
+$$|t_{k_n,n}-x|\le\frac{1}{\sqrt{2n}}.$$
+Posons $j_n=n+|k_n-n|$. Par symétrie des coefficients binomiaux, $h_n(x)=a_{k_n,n}=a_{j_n,n}$. Or
+$$j_n-n=\frac{\sqrt{2n}}2|t_{k_n,n}|\sim\frac{|x|\sqrt{2n}}2.$$
+Ainsi $j_n\sim n$ et $1\le j_n-n\le n/2+1$ pour $n$ assez grand. Q12 donne alors
+$$h_n(x)=a_{n,n}\cdot\frac{n}{j_n}\cdot e^{b_{j_n,n}}\cdot e^{-\frac{1}{n}(j_n-n-1)(j_n-n)}$$
+D'après Q5, $a_{n,n}\to 1/\sqrt{2\pi}$ et, d'après l'équivalent précédent, $n/j_n\to1$. De plus,
+$$|b_{j_n,n}|\le\frac{M}{n^3}(j_n-n-1)^4=O(n^{-1})$$
+et
+$$\frac{(j_n-n-1)(j_n-n)}{n}=\frac{(j_n-n)^2}{n}-\frac{j_n-n}{n}\longrightarrow\frac{x^2}{2}.$$
+Par continuité de l'exponentielle, on obtient donc pour tout $x\in\mathbb R$
 $$\boxed{h_n(x)\underset{n\to+\infty}{\longrightarrow}\frac{1}{\sqrt{2\pi}}e^{-x^2/2}}$$
 La suite $(h_n)$ converge simplement sur $\mathbb R$ vers la densité de la loi normale centrée réduite.
 
@@ -216,13 +244,16 @@ La suite $(h_n)$ converge simplement sur $\mathbb R$ vers la densité de la loi 
 
 ### Q18
 #### Solution
-Soit $A\in M_n(\mathbb R)$ de rang 1. Ses colonnes engendrent un sous-espace de dimension 1 ; soit $X\in M_{n,1}(\mathbb R)\setminus\{0\}$ un vecteur non nul de ce sous-espace (par exemple une colonne non nulle de $A$). Chaque colonne $A_j$ de $A$ s'écrit $A_j=y_jX$, donc $A=XY^T$ avec $Y=(y_1,\dots,y_n)^T\in M_{n,1}(\mathbb R)\setminus\{0\}$ (car $A\ne0$).
-avec $X,Y\in M_{n,1}(\mathbb R)\setminus\{0\}$ :
+Soit $A\in M_n(\mathbb R)$ de rang 1. Ses colonnes engendrent un sous-espace de dimension 1 ; soit $X\in M_{n,1}(\mathbb R)\setminus\{0\}$ un vecteur non nul de ce sous-espace (par exemple une colonne non nulle de $A$).
+
+Chaque colonne $A_j$ de $A$ s'écrit $A_j=y_jX$, donc $A=XY^T$ avec $Y=(y_1,\dots,y_n)^T\in M_{n,1}(\mathbb R)\setminus\{0\}$ (car $A\ne0$).
 $$\boxed{A=XY^T}$$
 
 ### Q19
 #### Solution
-Si $X,Y\ne0$, il existe $i,j$ avec $x_iy_j\ne0$, donc $XY^T\ne0$ ; et toutes les colonnes de $XY^T$ sont proportionnelles à $X$, donc $\operatorname{rg}(XY^T)\le1$. Finalement
+Si $X,Y\ne0$, il existe $i,j$ avec $x_iy_j\ne0$, donc $XY^T\ne0$.
+
+Toutes les colonnes de $XY^T$ sont proportionnelles à $X$, donc $\operatorname{rg}(XY^T)\le1$. Finalement
 $$\boxed{\operatorname{rg}(XY^T)=1}$$
 
 ### Q20
@@ -248,32 +279,41 @@ $$\boxed{\forall k\in\mathbb N^*,\ A^k=(\operatorname{tr}A)^{k-1}A}$$
 
 ### Q22
 #### Solution
-Si $\operatorname{tr}A=0$, Q20 donne $A^2=0$ : $A$ est nilpotente. Réciproquement, si $\operatorname{tr}A\ne0$, Q21 donne $A^k=(\operatorname{tr}A)^{k-1}A\ne0$ pour tout $k$ : $A$ n'est pas nilpotente.
+Si $\operatorname{tr}A=0$, Q20 donne $A^2=0$ : $A$ est nilpotente.
+
+Réciproquement, si $\operatorname{tr}A\ne0$, Q21 donne $A^k=(\operatorname{tr}A)^{k-1}A\ne0$ pour tout $k$ : $A$ n'est pas nilpotente.
 $$\boxed{A\text{ nilpotente}\iff\operatorname{tr}A=0}$$
 
 ### Q23
 #### Solution
-Le polynôme $X^2-\operatorname{tr}(A)X=X(X-\operatorname{tr}A)$ annule $A$ (Q20), donc le polynôme minimal de $A$ divise $X(X-\operatorname{tr}A)$. Si $\operatorname{tr}A\ne0$ : $A\ne0$ et $A\ne\operatorname{tr}(A)I_n$ (car $\operatorname{rg}A=1<n$), donc le polynôme minimal est exactement $X(X-\operatorname{tr}A)$, scindé à racines simples : $A$ est diagonalisable. Si $\operatorname{tr}A=0$ : $A^2=0$ avec $A\ne0$, donc $A$ est nilpotente non nulle, non diagonalisable.
+D'après Q20, le polynôme $X(X-\operatorname{tr}A)$ annule $A$. Si $\operatorname{tr}A\ne0$, ce polynôme est scindé à racines simples, donc $A$ est diagonalisable.
+
+Si $\operatorname{tr}A=0$, alors $A^2=0$. Si $A$ était diagonalisable, elle serait semblable à une matrice diagonale de carré nul, donc nulle, ce qui contredirait $\operatorname{rg}A=1$.
 $$\boxed{A\text{ diagonalisable}\iff\operatorname{tr}A\ne0}$$
 
 ## Problème 2 — Partie II : Matrices de Householder (Q24–Q32)
 
 ### Q24
 #### Solution
-$A=\frac13B$ avec $B=\begin{pmatrix}1&-2&2\\-2&1&2\\2&2&1\end{pmatrix}$. On calcule $B^2=9I_3$ (par exemple $B^2_{11}=1+4+4=9$, $B^2_{12}=-2-2+4=0$, etc.), donc
+$A=\frac13B$ avec $B=\begin{pmatrix}1&-2&2\\-2&1&2\\2&2&1\end{pmatrix}$. On calcule $B^2=9I_3$ (par exemple $(B^2)_{11}=1+4+4=9$, $(B^2)_{12}=-2-2+4=0$, etc.), donc
 $$A^2=I_3$$
 Un polynôme annulateur de $A$ est
 $$\boxed{X^2-1}$$
 
 ### Q25
 #### Solution
-$A^2=I$ entraîne que les valeurs propres de $A$ sont dans $\{\pm1\}$. Comme $\operatorname{tr}A=\frac{1+1+1}{3}=1$, la spectre est $\{1,1,-1\}$. Sous-espaces propres :
+D'après Q24, $X^2-1$ annule $A$ et est scindé à racines simples. Ainsi $A$ est diagonalisable et ses valeurs propres appartiennent à $\{-1,1\}$.
+
+Leur somme avec multiplicité vaut $\operatorname{tr}A=1$. Le spectre est donc $\{-1,1\}$, avec $1$ double et $-1$ simple.
+
+Pour $W=(1,1,-1)^T$, on lit sur la matrice que $A-I_3=-\frac23WW^T$. Ainsi $AX=X$ équivaut à $W^TX=0$ et $AW=-W$ puisque $W^TW=3$. On obtient
 $$\begin{aligned}
 E_1&=\ker(A-I)\\
-&=\{z=x+y\}\\
+&=\{(x,y,z)^T\in\mathbb R^3\mid z=x+y\}\\
 &=\operatorname{Vect}\big((1,0,1)^T,(0,1,1)^T\big)
 \end{aligned}$$
 $$E_{-1}=\ker(A+I)=\operatorname{Vect}\big((1,1,-1)^T\big)$$
+Les vecteurs propres sont les vecteurs non nuls de ces deux espaces.
 
 ### Q26
 #### Solution
@@ -296,7 +336,7 @@ $$D=\begin{pmatrix}1&0&0\\0&1&0\\0&0&-1\end{pmatrix}$$
 
 ### Q28
 #### Solution
-$A$ a pour valeurs propres 1 sur le plan $E_1:\ x+y-z=0$ et $-1$ sur la droite $E_{-1}=\operatorname{Vect}((1,1,-1)^T)$, orthogonale au plan. C'est donc la **symétrie orthogonale par rapport au plan** $x+y-z=0$ (réflexion d'axe normal $(1,1,-1)$).
+$A$ a pour valeurs propres 1 sur le plan $E_1:\ x+y-z=0$ et $-1$ sur la droite $E_{-1}=\operatorname{Vect}((1,1,-1)^T)$, orthogonale au plan. C'est donc la **symétrie orthogonale par rapport au plan** $x+y-z=0$ (réflexion de vecteur normal $(1,1,-1)$).
 
 ### Q29
 #### Solution
@@ -328,7 +368,9 @@ $$\boxed{Q_V\text{ symétrique et orthogonale}}$$
 
 ### Q32
 #### Solution
-Pour $X\in\operatorname{Vect}(V)^\perp$, $P_VX=0$ donc $Q_VX=X$ ; et $Q_VV=V-2V=-V$. Ainsi $Q_V$ fixe point par point l'hyperplan $\operatorname{Vect}(V)^\perp$ et envoie $V$ sur $-V$ :
+Pour $X\in\operatorname{Vect}(V)^\perp$, $P_VX=0$ donc $Q_VX=X$ ; et $Q_VV=V-2V=-V$.
+
+Ainsi $Q_V$ fixe point par point l'hyperplan $\operatorname{Vect}(V)^\perp$ et envoie $V$ sur $-V$ :
 $$\boxed{Q_V\text{ est la symétrie orthogonale par rapport à }\operatorname{Vect}(V)^\perp}$$
 
 ## Problème 2 — Partie III : Factorisation QR (Q33–Q38)
@@ -350,11 +392,13 @@ $$\begin{aligned}
 \langle U+V,U-V\rangle&=\|U\|^2-\|V\|^2\\
 &=0
 \end{aligned}$$
-$$\boxed{U=\frac{U-V}{2}\underset{D}{\oplus}\frac{U+V}{2}}$$
+$$\boxed{U=\underbrace{\frac{U-V}{2}}_{\in D}+\underbrace{\frac{U+V}{2}}_{\in D^\perp}}$$
 
 ### Q35
 #### Solution
-$U$ et $V$ non colinéaires, donc $U\ne V$ et $D\ne\{0\}$. D'après Q34, la projection de $U$ sur $D$ vaut $\frac{U-V}{2}$, donc
+$U$ et $V$ non colinéaires, donc $U\ne V$ et $D\ne\{0\}$.
+
+D'après Q34, la projection de $U$ sur $D$ vaut $\frac{U-V}{2}$, donc
 $$P_{U-V}U=\frac{U-V}{2}$$
 Alors
 $$\begin{aligned}
@@ -365,20 +409,32 @@ $$\boxed{Q_{U-V}U=V}$$
 
 ### Q36
 #### Solution
-Soient $U,V\in M_{n,1}(\mathbb R)\setminus\{0\}$. Si $U$ et $V$ sont colinéaires, $Q=I_n$ convient ($QU=U$ est colinéaire à $V$). Sinon, on pose $V'=\frac{\|U\|}{\|V\|}V$ : alors $\|V'\|=\|U\|$ et $U,V'$ ne sont pas colinéaires, donc Q35 donne
-$$Q_{U-V'}U=V'$$
-qui est colinéaire à $V$. Dans tous les cas, il existe $Q$ orthogonale telle que $QU$ soit colinéaire à $V$.
-$$\boxed{\forall U,V\ne0,\ \exists Q\in O_n(\mathbb R),\ QU\in\operatorname{Vect}(V)}$$
+Si $\widetilde U$ et $\widetilde V$ sont colinéaires, $Q=I_n$ convient. Cela inclut le cas où l'un des vecteurs est nul, car la famille est alors liée.
+
+Sinon, les deux vecteurs sont non nuls. Posons $U=\widetilde U$ et
+$$V=\frac{\|\widetilde U\|}{\|\widetilde V\|}\widetilde V.$$
+Les vecteurs $U$ et $V$ sont non colinéaires et de même norme. La matrice $Q=Q_{U-V}$ est orthogonale par Q31 et vérifie $Q\widetilde U=V$ par Q35. Ce vecteur est colinéaire à $\widetilde V$. Ainsi
+$$\boxed{\forall \widetilde U,\widetilde V\in M_{n,1}(\mathbb R),\ \exists Q\in O_n(\mathbb R),\ Q\widetilde U\text{ et }\widetilde V\text{ sont colinéaires}}$$
 
 ### Q37
 #### Solution
-Notons $A_1$ la première colonne de $A$. Si $A_1\ne0$, Q36 appliquée à $U=A_1$ et $V=\|A_1\|e_1$ fournit $Q_1\in O_n(\mathbb R)$ telle que $Q_1A_1$ soit colinéaire à $e_1$ ; comme $Q_1$ conserve la norme, $Q_1A_1=\alpha e_1$ avec $|\alpha|=\|A_1\|$. Si $A_1=0$, on prend $Q_1=I_n$ et $\alpha=0$. Dans les deux cas, la première colonne de $Q_1A$ est $(\alpha,0,\dots,0)^T$ :
-avec $\alpha\in\mathbb R$ et $C\in M_{n-1}(\mathbb R)$ :
+Notons $A_1$ la première colonne de $A$ et $e_1$ le premier vecteur de la base canonique de $\mathbb R^n$.
+
+Si $A_1\ne0$, Q36 appliquée à $\widetilde U=A_1$ et $\widetilde V=\|A_1\|e_1$ fournit $Q_1\in O_n(\mathbb R)$ telle que $Q_1A_1$ soit colinéaire à $e_1$.
+
+Comme $Q_1$ conserve la norme, $Q_1A_1=\alpha e_1$ avec $|\alpha|=\|A_1\|$.
+
+Si $A_1=0$, on prend $Q_1=I_n$ et $\alpha=0$. Dans les deux cas, la première colonne de $Q_1A$ est $(\alpha,0,\dots,0)^T$. On obtient donc
 $$Q_1A=\begin{pmatrix}\alpha & * \\ \mathbf{0} & C\end{pmatrix}$$
+avec $\alpha\in\mathbb R$ et $C\in M_{n-1}(\mathbb R)$.
 
 ### Q38
 #### Solution
-Montrons par récurrence sur $n\ge1$ que pour tout $A\in M_n(\mathbb R)$, il existe $Q\in O_n(\mathbb R)$ telle que $QA$ soit triangulaire supérieure. Pour $n=1$, $Q=(1)$ convient. Soit $n\ge2$ : Q37 fournit $Q_1\in O_n(\mathbb R)$ avec $Q_1A=\begin{pmatrix}\alpha&*\\\mathbf0&C\end{pmatrix}$. Par hypothèse de récurrence appliquée à $C\in M_{n-1}(\mathbb R)$, il existe $\tilde Q\in O_{n-1}(\mathbb R)$ telle que $\tilde QC$ soit triangulaire supérieure. En posant $Q_2=\begin{pmatrix}1&0\\0&\tilde Q\end{pmatrix}\in O_n(\mathbb R)$ et $Q=Q_2Q_1$, la matrice
+Montrons par récurrence sur $n\ge1$ que pour tout $A\in M_n(\mathbb R)$, il existe $Q\in O_n(\mathbb R)$ telle que $QA$ soit triangulaire supérieure. Pour $n=1$, $Q=(1)$ convient.
+
+Soit $n\ge2$ : Q37 fournit $Q_1\in O_n(\mathbb R)$ avec $Q_1A=\begin{pmatrix}\alpha&*\\\mathbf0&C\end{pmatrix}$. Par hypothèse de récurrence appliquée à $C\in M_{n-1}(\mathbb R)$, il existe $\tilde Q\in O_{n-1}(\mathbb R)$ telle que $\tilde QC$ soit triangulaire supérieure.
+
+En posant $Q_2=\begin{pmatrix}1&0\\0&\tilde Q\end{pmatrix}\in O_n(\mathbb R)$ et $Q=Q_2Q_1$, la matrice
 $$QA=\begin{pmatrix}\alpha & * \\ \mathbf{0} & \tilde QC\end{pmatrix}$$
 est triangulaire supérieure. Conclusion : pour toute matrice carrée $A$, il existe $Q$ orthogonale et $R=QA$ triangulaire supérieure telles que
 $$\boxed{A=Q^TR}$$
@@ -386,7 +442,9 @@ $$\boxed{A=Q^TR}$$
 
 ## Bilan
 
-- **Problème 1 (Wallis, Gauss, Moivre-Laplace)** : la récurrence $I_{m+2}=\frac{m+2}{m+3}I_m$ s'obtient par IPP astucieuse (Q2) ; l'encadrement $1\le\frac{I_{2n-1}}{I_{2n}}\le\frac{I_{2n-2}}{I_{2n}}$ fait apparaître $2\pi a_{n,n}^2$ et donne la limite $a_{n,n}\to\frac{1}{\sqrt{2\pi}}$ (Q4–Q5). Changement de variable $t=\sqrt n s$ pour relier $J_n$ à $I_n$ (Q6), convergence simple de $u_n$ vers $e^{-t^2/2}$ puis convergence dominée avec la domination $u_n\le e^{-t^2/2}$ (Q7–Q9) : on retrouve $K=1$. La majoration de Q10 s'écrit sous forme intégrale et fournit le développement $\frac{1-x}{1+x}=e^{-2x+O(x^3)}$, qui, appliqué au produit télescopique de Q11, donne Q12. Enfin Q16 (recouvrement de $\mathbb R$ par les $J_{k,n}$) + Q12 + Q5 donnent la convergence simple de $h_n$ vers la densité $\mathcal N(0,1)$ (Q17).
-- **Problème 2 (Householder, QR)** : une matrice de rang 1 s'écrit $XY^T$, d'où $A^2=\operatorname{tr}(A)A$ et $A^k=(\operatorname{tr}A)^{k-1}A$ (Q18–Q21) ; nilpotente $\iff\operatorname{tr}A=0$, diagonalisable $\iff\operatorname{tr}A\ne0$ (Q22–Q23). Les matrices de Householder $Q_V=I-2P_V$ sont des symétries orthogonales (Q29–Q32) ; si $\|U\|=\|V\|$, $Q_{U-V}U=V$ (Q33–Q36), ce qui permet d'envoyer une colonne sur $e_1$ (Q37) et d'obtenir la factorisation QR par récurrence (Q38).
-- **Questions classiques transposables** : Q2 (récurrence de Wallis), Q4–Q5 (équivalent de Wallis), Q6–Q9 (intégrale de Gauss par convergence dominée), Q10 (DL à l'ordre 3 sous forme intégrale), Q17 (convergence vers la gaussienne), Q20–Q23 (rang 1), Q24–Q28 (exemple de réflexion), Q35–Q38 (Householder et QR).
-- **Limite de la source** : extraction textuelle où quelques formules sont partiellement lisibles ; les définitions retenues pour $a_{k,n}$, Q3, Q11, Q12 et $h_n$ sont celles cohérentes avec l'ensemble des questions — voir la revue.
+- **Problème 1 (Wallis, Gauss, Moivre-Laplace)** : la récurrence $I_{m+2}=\frac{m+2}{m+3}I_m$ s'obtient par IPP astucieuse (Q2) ; l'encadrement $1\le\frac{I_{2n-1}}{I_{2n}}\le\frac{I_{2n-2}}{I_{2n}}$ fait apparaître $2\pi a_{n,n}^2$ et donne la limite $a_{n,n}\to\frac{1}{\sqrt{2\pi}}$ (Q4–Q5).
+  Le changement de variable $t=\sqrt n\,s$ donne $J_n=\sqrt n\,I_{2n}\to\sqrt\pi/2$ (Q6). La limite simple et la majorante de $u_n$ sont toutes deux $t\mapsto e^{-t^2}$. On en déduit $K=1$ par convergence dominée et changement d'échelle (Q7–Q9).
+  La majoration intégrale de Q10 fournit $\frac{1-x}{1+x}=e^{-2x+O(x^3)}$. Appliquée aux facteurs du produit de Q11, elle donne Q12. Enfin, tout réel fixé appartient à un palier de $h_n$ pour $n$ assez grand (Q16–Q17). Q12 et Q5 donnent alors la convergence simple vers la densité de $\mathcal N(0,1)$.
+- **Problème 2 (Householder, QR)** : une matrice de rang 1 s'écrit $XY^T$, d'où $A^2=\operatorname{tr}(A)A$ et $A^k=(\operatorname{tr}A)^{k-1}A$ (Q18–Q21) ; nilpotente $\iff\operatorname{tr}A=0$, diagonalisable $\iff\operatorname{tr}A\ne0$ (Q22–Q23).
+  Les matrices de Householder $Q_V=I-2P_V$ sont des symétries orthogonales (Q29–Q32) ; si $U\ne V$ et $\|U\|=\|V\|$, $Q_{U-V}U=V$ (Q33–Q36), ce qui permet d'envoyer une colonne sur un multiple de $e_1$ (Q37) et d'obtenir la factorisation QR par récurrence (Q38).
+- **Questions classiques transposables** : Q2 (récurrence de Wallis), Q4–Q5 (équivalent de Wallis), Q6–Q9 (intégrale de Gauss par convergence dominée), Q10 (majoration intégrale d'un reste), Q17 (convergence vers la gaussienne), Q20–Q23 (rang 1), Q24–Q28 (exemple de réflexion), Q35–Q38 (Householder et QR).
