@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure quatre heures. Le sujet indique trois heures pour les sciences de l’ingénieur, de coefficient 12, et une heure pour les sciences physiques, de coefficient 4. Les deux parties se rendent sur des copies séparées. Les documents réponses DR1 à DR3 sont à joindre à la copie de sciences de l’ingénieur.
@@ -111,11 +113,11 @@ $$
 
 #### Solution
 
-On convertit $d$, en mètres, en nombre d’impulsions avec le pas de $0{,}002\ \mathrm{m}$ indiqué pour cette question. Le codeur gauche fournit la distance parcourue depuis le départ en soustrayant son relevé initial. Les commandes du DR1 attendent des vitesses en $\mathrm{km\cdot h^{-1}}$.
+On convertit $d$, en mètres, en nombre d’impulsions avec le pas de $0{,}002\ \mathrm{m}$ indiqué pour cette question. La différence entre le relevé courant du codeur gauche et son relevé initial donne le nombre d’impulsions depuis le départ. Chaque impulsion représente ici 2 mm. Les commandes du DR1 attendent des vitesses en $\mathrm{km\cdot h^{-1}}$.
 
 ```python
 def avancer_ligne_droite(d):
-    N_impuls_d = d / 0.002
+    N_impuls_d = round(d / 0.002, 6)
     impulsions_depart = pulse_g
 
     while pulse_g < impulsions_depart + N_impuls_d:
@@ -131,6 +133,8 @@ def avancer_ligne_droite(d):
 ```
 
 Avant le seuil à 95 %, les deux roues reçoivent la vitesse maximale de $5\ \mathrm{km\cdot h^{-1}}$. Le reste du parcours se fait à demi-vitesse. Le seuil final peut être fractionnaire. Comme le compteur est entier, la boucle s’arrête au premier relevé atteignant ou dépassant ce seuil.
+
+Pour 8,05 m, la cible exacte est de 4 025 impulsions. En Python, `8.05 / 0.002` donne `4025.0000000000005`. Avec un compteur initialement nul, la boucle attendrait alors 4 026 impulsions. L’arrondi à six décimales élimine cet écart de calcul tout en conservant les fractions d’impulsion utiles au test.
 
 > [!METHODE]
 > Mémoriser le compteur au départ permet d’enchaîner plusieurs déplacements avec un compteur cumulatif. La conversion simplifiée du DR1 donne 10 000 impulsions pour 20 m. Le résultat de la Q1.2 utilise la circonférence nominale et le rapport exact donnés dans cette question.
@@ -220,15 +224,15 @@ $$
 L’intégration sur la durée du freinage donne le déplacement le long de la pente.
 
 $$
-d_{\mathrm{arrêt}}=V_{\mathrm{max}}\,t_{\mathrm{arrêt}}+\frac12 a_{Gx}\,t_{\mathrm{arrêt}}^2
+d_{\text{arrêt}}=V_{\mathrm{max}}\,t_{\text{arrêt}}+\frac12 a_{Gx}\,t_{\text{arrêt}}^2
 $$
 
 $$
-d_{\mathrm{arrêt}}\approx \left(1{,}4\times 0{,}16-\frac12\times 9\times 0{,}16^2\right)\ \mathrm{m}
+d_{\text{arrêt}}\approx \left(1{,}4\times 0{,}16-\frac12\times 9\times 0{,}16^2\right)\ \mathrm{m}
 $$
 
 $$
-\boxed{d_{\mathrm{arrêt}}\approx 0{,}11\ \mathrm{m}}
+\boxed{d_{\text{arrêt}}\approx 0{,}11\ \mathrm{m}}
 $$
 
 Avec les données de vitesse et d’accélération, le temps calculé à vitesse nulle vaut environ 0,156 s, cohérent avec les 0,16 s arrondies de l’énoncé. La figure 3 fixe une distance strictement inférieure à 0,25 m. **Le freinage remplit ce critère de l’exigence Id 1.1.3.**
@@ -246,7 +250,7 @@ Avec les données de vitesse et d’accélération, le temps calculé à vitesse
 
 | Repère de la figure 6 | Constituant | Fonction et grandeurs en jeu |
 | --- | --- | --- |
-| 1 | Batterie | Stocker et fournir l’énergie électrique. La tension et le courant en sortie sont $U_{\mathrm{batt}}$ et $I_{\mathrm{batt}}$. |
+| 1 | Batterie | Stocker l’énergie sous forme chimique et alimenter le circuit en énergie électrique. La tension et le courant en sortie sont $U_{\mathrm{batt}}$ et $I_{\mathrm{batt}}$. |
 | 2 | Hacheur | Distribuer la puissance électrique au moteur en modulant la tension moyenne $U_S$ à l’aide du rapport cyclique $\alpha$. |
 | 3 | Moteur à courant continu | Convertir la puissance électrique en puissance mécanique de rotation, caractérisée par $C_{\mathrm{mot}}$ et $\omega_{\mathrm{mot}}$. |
 | 4 | Réducteur | Adapter et transmettre la puissance mécanique à la roue en abaissant la vitesse de rotation et en augmentant le couple disponible. |
@@ -301,7 +305,7 @@ $$
 Pour chaque moteur, l’intensité de 2,5 A est maintenue pendant ces 30 s. La charge totale est la somme des charges des deux moteurs.
 
 $$
-Q_{\mathrm{déplacement}}=2\,I\,t_{\mathrm{AR}}
+Q_{\text{déplacement}}=2\,I\,t_{\mathrm{AR}}
 $$
 
 $$
@@ -392,7 +396,7 @@ La charge par mètre est d’environ $1{,}945\ \mathrm{C\cdot m^{-1}}$ en simula
 
 ## Sous-partie 3 — Permettre le transfert du pot vers le magasin
 
-**Rappel de cours.** Un point d’un solide en pivot autour d’un axe fixe décrit un cercle autour de cet axe. Dans un parallélogramme articulé, le solide opposé au bâti garde une orientation constante. Ses points peuvent suivre des trajectoires courbes pendant que le solide se translate.
+**Rappel de cours.** Lorsqu’un solide tourne autour d’un axe fixe, les points de l’axe restent immobiles et les autres décrivent des cercles centrés sur l’axe. Dans un parallélogramme articulé, le solide opposé au bâti garde une orientation constante. Ses points peuvent suivre des trajectoires courbes pendant que le solide se translate.
 
 ### Q1.15
 
@@ -427,6 +431,24 @@ Sur le DR3, tracer l’arc de centre $S$ passant par $U$ ainsi que l’arc de ce
 $$
 \overrightarrow{U'W'}=\overrightarrow{UW}
 $$
+
+Croquis sans échelle des deux trajectoires, représentées séparément, et de la pince en fin de levage.
+
+```text
+          · · · ● U'            · · · ● V'       W' ●─┬──● U'
+      · ·       │           · ·       │               │
+    ·           │         ·           │               ● V'
+   ·            │        ·            │
+  ·             │       ·             │
+ ·              │      ·              │
+ ·              │      ·              │
+·               │     ·               │
+↑               ● S   ↑               ● T
+·                     ·
+ ·                     ·
+ ·                     ·
+  ● U                   ● V
+```
 
 > [!METHODE]
 > Dans une construction de mécanisme, la trajectoire impose où le point peut se trouver. La rigidité des pièces et la configuration de départ permettent de sélectionner la position qu’il atteint sur cette trajectoire.
@@ -827,4 +849,4 @@ L’énoncé fournit une pente sans incertitude associée. La comparaison situe 
 
 Pour vérifier une exigence technique, relever d’abord la grandeur, son unité et son seuil, puis comparer une valeur obtenue pour des conditions définies. Le freinage illustre le choix du repère avant toute projection. Le levage illustre le choix de l’arbre sur lequel associer couple et vitesse dans un bilan de puissance.
 
-En acoustique, passer par les intensités pour combiner plusieurs sources, puis revenir au niveau en décibels pour tester le seuil. En mécanique orbitale, projeter l’accélération dans le repère de Frenet pour établir l’uniformité du mouvement. La pente de la représentation $T^2$ en fonction de $a^3$ donne ensuite accès à la masse de l’astre attracteur et se compare aux mesures de référence.
+En acoustique, passer par les intensités pour combiner plusieurs sources, puis revenir au niveau en décibels pour tester le seuil. En mécanique orbitale, projeter l’accélération dans le repère de Frenet pour établir l’uniformité du mouvement. La pente de la droite représentant $T^2$ en fonction de $a^3$ permet d’estimer la masse de l’astre attracteur. On compare ensuite cette masse aux mesures de référence.
