@@ -4,20 +4,25 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème d’anglais de la BEL A/L consiste à traduire un passage du français vers l’anglais. Le registre de la session 2025 situe le texte à la page 11 du fascicule de spécialité de l’ENS de Lyon, référence LC 563.
+Le thème d’anglais de la BEL A/L consiste à traduire un passage du français vers l’anglais. En 2025, le texte à traduire en entier est tiré de *Je reste roi de mes chagrins* (2019), de Philippe Forest. L’épreuve dure quatre heures et tout dictionnaire est interdit. [Sujet officiel, fascicule LC 563, p. 11](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=11)
 
 **Problématique** — Comment restituer en anglais le sens du passage, son registre et le rythme de ses phrases ?
 
 ## Thème anglais
 
-### Q1
+### Traduction
 
 #### Solution
 
-**Le passage français manque.** La notice disponible décrit la page de garde et mentionne les établissements concernés. Elle ne reproduit ni la consigne ni les phrases à traduire. Aucune traduction du passage ne peut en être déduite.
+La traduction intégrale figure dans le rapport de l’ENS de Lyon. [Proposition du jury, p. 28–29](https://www.ens-lyon.fr/sites/default/files/2025-11/Anglais%202025%20RELU.pdf#page=28)
 
-## Bilan
+**Exemples de traduction**
 
-La traduction intégrale reste à établir à partir de la page 11 de `251113.pdf` ou de sa transcription complète.
+- **L’ouverture.** *A motionless ball. He is sitting on a rock, one stone resting on another.*
+- **Le matériel du peintre.** *Perhaps he didn’t take his canvas, easel, brushes or paints with him that day.*
+- **Les tableaux déjà peints.** *So many times. It’s been going on for years!*
+- **Le portrait moral.** *Whatever he takes on and however limited his success sometimes is, he rarely admits to having got it wrong.*
