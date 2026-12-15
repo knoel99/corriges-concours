@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 1, jour 1 2024 · Corrigé guidé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 1 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -49,7 +51,7 @@ Ce produit vaut $-1$, ce qui suffit à écarter la normalité de $\vec n$. **L�
 ### Q2
 
 > [!INDICATION]
-> Vérifier que $C$ appartient aux deux droites. Il restera à établir qu’elles sont distinctes.
+> Vérifier si $C$ appartient aux deux droites. Si elles ont ce point en commun, comment savoir si elles sont distinctes ?
 
 > [!INDICATION]
 > Partir de la coordonnée $y$ de $C$ pour trouver le paramètre. Comparer $\overrightarrow{AC}$ et $\overrightarrow{AB}$ pour tester l’appartenance à $(AB)$.
@@ -324,15 +326,19 @@ $$
 
 Pour $k=0$ ou $k=3$, il y a une seule issue. Pour $k=1$, on choisit lequel des trois lancers donne Face. Pour $k=2$, on choisit lequel donne Pile. La loi de $X$ est donc la suivante.
 
-| $k$ | $0$ | $1$ | $2$ | $3$ |
-| --- | --- | --- | --- | --- |
-| $P(X=k)$ | $\frac18$ | $\frac38$ | $\frac38$ | $\frac18$ |
+$$
+\begin{array}{c|cccc}
+k & 0 & 1 & 2 & 3 \\
+\hline
+P(X=k) & \frac18 & \frac38 & \frac38 & \frac18
+\end{array}
+$$
 
 La somme des quatre probabilités vaut $1$.
 
 ## Partie B
 
-Au premier lancer, on compte les faces obtenues. Ce nombre fixe les pièces qu’il reste à relancer. Le second niveau de l’arbre contient donc des probabilités conditionnelles.
+Au premier lancer, on compte les faces obtenues. On en déduit combien de pièces il reste à relancer. Le second niveau de l’arbre contient donc des probabilités conditionnelles.
 
 ### Q1
 
@@ -393,7 +399,7 @@ Racine
 
 #### Solution
 
-Les quatre événements $A_k$ sont disjoints et couvrent tous les résultats du premier lancer. Le chemin de $A_k$ à la victoire a pour probabilité le produit $P(A_k)P_{A_k}(G)$. Il représente l’événement $A_k\cap G$. D’après la formule des probabilités totales,
+Les quatre événements $A_k$ sont disjoints et couvrent tous les résultats du premier lancer. Le chemin de la racine à $G$ en passant par $A_k$ a pour probabilité le produit $P(A_k)P_{A_k}(G)$. Il représente l’événement $A_k\cap G$. D’après la formule des probabilités totales,
 
 $$
 p=\sum_{k=0}^3 P(A_k)P_{A_k}(G).
@@ -464,7 +470,7 @@ $$
 \left(\frac{37}{64}\right)^n<0{,}05.
 $$
 
-Le logarithme est strictement croissant sur les réels positifs et transforme la puissance en produit.
+Le logarithme est strictement croissant sur $]0\,;+\infty[$ et transforme la puissance en produit.
 
 $$
 n\ln\left(\frac{37}{64}\right)<\ln(0{,}05).
@@ -499,7 +505,7 @@ def suite(n):
     return u
 ```
 
-Après $j$ passages, la variable `u` contient $u_j$. Pour `suite(0)`, la boucle effectue zéro passage et la fonction renvoie le terme initial. Pour `suite(n)`, elle renvoie $u_n$ au terme des $n$ passages.
+Après $j$ passages, la variable `u` contient $u_j$ aux erreurs d’arrondi près. Pour `suite(0)`, la boucle effectue zéro passage et la fonction renvoie le terme initial. Pour `suite(n)`, elle renvoie la valeur ainsi calculée de $u_n$ au terme des $n$ passages.
 
 > [!PIEGE]
 > Placer `return u` au même niveau que `for`. Une instruction `return` indentée dans la boucle arrêterait la fonction lors de la première itération.
@@ -638,7 +644,7 @@ Chacun des facteurs donne une racine et les deux sont dans le domaine. **L’éq
 
 #### Solution
 
-L’encadrement de la Q2 donne à la fois la décroissance de $(u_n)$ et une borne inférieure égale à $1$. Le théorème de convergence des suites monotones assure donc l’existence d’une limite réelle $\ell$. Puisque le premier terme vaut $3$ et que la suite décroît, tout terme est inférieur ou égal à $3$. On en déduit $1\le\ell\le 3$.
+L’encadrement de la Q2 montre que $(u_n)$ est décroissante et minorée par $1$. Le théorème de convergence des suites monotones assure donc l’existence d’une limite réelle $\ell$. Puisque le premier terme vaut $3$ et que la suite décroît, tout terme est inférieur ou égal à $3$. On en déduit $1\le\ell\le 3$.
 
 La fonction $f$ est continue sur $[1\,;3]$. Ainsi, $f(u_n)$ tend vers $f(\ell)$. La suite décalée $(u_{n+1})$ tend elle aussi vers $\ell$.
 
