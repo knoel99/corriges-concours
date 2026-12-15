@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Quatre heures, 39 questions, calculatrice autorisée.** L'unité du sujet est la conversion d'une propriété locale du matériau en une mesure électrique. Comment passer de la conductivité d'une piste à une résistance entre deux bornes ? D'une contrainte à une tension ? D'une aimantation saturable à une information sur un champ extérieur constant ?
@@ -12,7 +14,7 @@
 - **II, Q20–Q30.** Les relations piézoélectriques utiles sont données. La difficulté principale est celle d'un problème d'ondes : écrire la condition mécanique au bout libre, puis distinguer la phase de réflexion du déphasage de propagation.
 - **III, Q31–Q39.** Le fluxgate combine théorème d'Ampère, induction et analyse de Fourier. Il faut dériver une loi $B(H)$ **par morceaux**, puis comprendre ce que change le décalage de $H(t)$ par un champ constant.
 
-Un partage possible est de consacrer 1 h 40 à la première partie, 1 h 05 à la seconde, 1 h à la troisième, et 15 min aux lectures et contrôles. Q1, Q10–Q12, Q23–Q24 et Q38 peuvent se traiter même si une question expérimentale précédente résiste. Dans cette version extraite, plusieurs traits de figures ont disparu. Pour s'entraîner, on peut néanmoins préparer le calcul complet **jusqu'à la grandeur à lire**, en précisant son unité et le sens de sa mesure.
+Un partage possible est de consacrer 1 h 40 à la première partie, 1 h 05 à la seconde, 1 h à la troisième, et 15 min aux lectures et contrôles. Q1, Q10–Q12, Q23–Q24 et Q38 peuvent se traiter même si une question expérimentale précédente résiste.
 
 ## Partie I — Le transformateur miniaturisé
 
@@ -39,7 +41,7 @@ Le sens des variations constitue un contrôle : allonger le chemin augmente la r
 > Sur la vue de dessus, suivre le chemin qui serait parcouru par une charge. Sur la vue de profil, chercher la dimension perpendiculaire au plan qui complète la section conductrice.
 
 > [!INDICATION]
-> Une façon de contrôler une somme de longueurs est d'estimer l'aire occupée par une piste et son intervalle avec la piste suivante, sur toute la spirale.
+> Sur la figure 1, repérer les lignes médianes reliées par la cote de $25\,\mu\mathrm m$. Utiliser ce pas pour déduire les longueurs successives à partir des deux cotes de $100\,\mu\mathrm m$.
 
 #### Solution
 
@@ -47,11 +49,11 @@ Les différents segments du chemin $AB$ sont **en série**. Avec la largeur $w=1
 
 $$\frac{1}{\gamma_{\mathrm{Cu}}we_{\mathrm{Cu}}}\simeq565\,\Omega\,\mathrm{m^{-1}}.$$
 
-Sur le dessin original, on mesure les longueurs médianes entre changements de direction, jusqu'à la borne intérieure $B$. Chaque tranche de $100\,\mu\mathrm m$ ajoute $0{,}0565\,\Omega$. **La relation à appliquer au relevé est donc**
+On suit l'axe médian de la piste jusqu'à la borne intérieure $B$, en prolongeant les segments rectilignes jusqu'à leur intersection aux angles arrondis. Les longueurs successives sont 100, 100, 87,5, 75, 62,5, 50, 37,5 et 25 micromètres.
 
-$$\boxed{R_e=(0{,}0565\,\Omega)\frac{L_{AB}}{100\,\mu\mathrm m}}$$
+Leur somme vaut $537{,}5\,\mu\mathrm m$. Chaque tranche de $100\,\mu\mathrm m$ ajoute $0{,}0565\,\Omega$, d'où
 
-Pour apprécier l'ordre de grandeur, une spirale de pas $p$ balaie une aire de l'ordre de $pL_{AB}$. Si le $25\,\mu\mathrm m$ coté est le pas, une emprise de $100\,\mu\mathrm m$ de côté conduit à $L_{AB}\sim400\,\mu\mathrm m$, soit $R_e\sim0{,}2\,\Omega$. C'est une estimation à quelques dixièmes d'ohm, non une lecture exacte du chemin ; les traits de cote ne sont pas restitués.
+$$\boxed{R_e=(0{,}0565\,\Omega)\frac{L_{AB}}{100\,\mu\mathrm m}\simeq0{,}30\,\Omega}$$
 
 Deux conséquences distinctes sont la **puissance perdue par effet Joule**, qui chauffe le composant et abaisse son rendement, et la **perte de tension utile** quand le courant débité augmente.
 
@@ -91,18 +93,35 @@ $$\delta=2\pi\frac{t_e-t_s}{T}\pmod{2\pi}.$$
 
 En effet, une sinusoïde **en avance** atteint son maximum plus tôt. Comme la sortie est en volts par division et l'entrée en millivolts par division, on trouve ici la simplification
 
-$$|\underline Z|=(1000{,}0\,\Omega)\frac{2a_e\,\mathrm{mV}}{2a_s\,\mathrm V}
-=\frac{a_e}{a_s}\,\Omega.$$
+$$
+|\underline Z|=(1000{,}0\,\Omega)\frac{2a_e\,\mathrm{mV}}{2a_s\,\mathrm V}
+=\frac{a_e}{a_s}\,\Omega.
+$$
 
 À cause de l'inversion, l'impédance est $-|\underline Z|(\cos\delta-j\sin\delta)$. Finalement,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \boxed{R_e=Z_r}&=-\frac{a_e}{a_s}\cos\delta\ \Omega,\\
 Z_i&=\frac{a_e}{a_s}\sin\delta\ \Omega,\\
 \boxed{L}&=\frac{T}{2\pi}Z_i .
-\end{aligned}$$
+\end{aligned}
+$$
 
-Si $T$ est introduite en secondes et $Z_i$ en ohms, $L$ sort en henrys. Sans les deux traces, aucune mesure de $a_e/a_s$, $p$ ou $\delta$ n'est possible.
+Sur la figure 3a, on lit trois carreaux pour l'entrée et environ 2,65 carreaux pour la sortie, soit respectivement $6\,\mathrm{mV}$ et $5{,}3\,\mathrm V$.
+
+Cinq carreaux séparent deux maxima successifs d'une même courbe, donc $T=1{,}00\,\mu\mathrm s$. Le maximum de sortie précède le maximum d'entrée d'environ 1,45 carreau, d'où $\delta\simeq1{,}82\,\mathrm{rad}$. Ainsi,
+
+$$
+\begin{aligned}
+|\underline Z|&\simeq1{,}13\,\Omega,\\
+R_e=Z_r&\simeq0{,}3\,\Omega,\\
+Z_i&\simeq1{,}1\,\Omega,\\
+L&\simeq0{,}17\,\mu\mathrm H .
+\end{aligned}
+$$
+
+La composante résistive est sensible à l'incertitude sur le décalage horizontal. Elle est compatible avec l'estimation géométrique de Q2.
 
 > [!METHODE]
 > Une bobine passive modélisée en série doit donner $R_e>0$ et $L>0$. Avec la convention de phase choisie ici, le gain inverseur d'une telle bobine a une phase comprise entre $\pi/2$ et $\pi$. C'est un contrôle du signe du décalage lu.
@@ -118,9 +137,9 @@ Si $T$ est introduite en secondes et $Z_i$ en ohms, $L$ sort en henrys. Sans les
 
 $$U_{s,\mathrm{dem}}=R_{\mathrm{ref}}\frac{U_0}{|\underline Z|}.$$
 
-À $30\,\mathrm{mV}$ et $1000\,\Omega$, cette crête vaut $30\,\mathrm V$ divisé par la valeur de $|\underline Z|$ en ohms. Le domaine linéaire est donc dépassé si $|\underline Z|<2\,\Omega$. Pour une impédance aussi faible, on prévoit **une sortie écrêtée** : deux portions de la sinusoïde demanderaient des tensions au-delà des rails $\pm15\,\mathrm V$.
+À $30\,\mathrm{mV}$ et $1000\,\Omega$, cette crête vaut environ $26{,}5\,\mathrm V$ avec la valeur de $|\underline Z|$ mesurée en Q4. On prévoit donc **une sortie écrêtée** : deux portions de la sinusoïde demanderaient des tensions au-delà des rails $\pm15\,\mathrm V$.
 
-La valeur relevée en Q4 permettrait de tester directement l'inégalité. Pour garder l'entrée de $30\,\mathrm{mV}$, il faut choisir
+Pour garder l'entrée de $30\,\mathrm{mV}$ tout en évitant l'écrêtage aux rails, il faut choisir
 
 $$R_{\mathrm{ref}}<\frac{15\,\mathrm V}{U_0}|\underline Z|.$$
 
@@ -138,17 +157,20 @@ $$R_{\mathrm{ref}}<\frac{15\,\mathrm V}{U_0}|\underline Z|.$$
 
 En régime linéaire, le courant de la piste et de la contre-réaction a pour amplitude $U_0/|\underline Z|$. Changer $R_{\mathrm{ref}}$ ne change donc **rien** à ce courant demandé. En revanche, la tension nécessaire pour le faire passer dans $R'_{\mathrm{ref}}$ est dix fois plus faible qu'en Q5 :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 I_{\mathrm{dem}}&=\frac{30\,\mathrm{mA}}{|\underline Z|/(1\,\Omega)},\\
 U_{s,\mathrm{dem}}&=\frac{3\,\mathrm V}{|\underline Z|/(1\,\Omega)} .
-\end{aligned}$$
+\end{aligned}
+$$
 
-La saturation en tension aux rails est évitée si $|\underline Z|>0{,}20\,\Omega$. Il reste à comparer la courbe mesurée à cette prédiction :
+L'impédance mesurée en Q4 conduit à une sortie linéaire de $2{,}65\,\mathrm V$ et à un courant de $26{,}5\,\mathrm{mA}$. Sur la figure 3b, le signal mesuré est écrêté à environ $1{,}9$ division du zéro, soit $\pm1{,}9\,\mathrm V$. Ces plateaux se trouvent bien en deçà des rails et, aux abords de l'écrêtage, l'entrée inverseuse est pratiquement à zéro. La tension de sortie donne alors la limite de courant dans la résistance de retour :
 
-- **Sommets aplatis bien avant les rails :** rechercher une saturation en courant. À la limite du régime linéaire, l'entrée inverseuse est pratiquement à zéro et $|u_s|/R'_{\mathrm{ref}}$ mesure le courant. Un plateau à $b$ divisions, avec $1\,\mathrm V$ par division, indique **environ $10b\,\mathrm{mA}$**. On compare ce nombre à $I_{\mathrm{dem}}$.
-- **Flancs remplacés par des rampes :** mesurer la pente. Un déplacement de $b$ divisions verticales pour $q$ divisions horizontales indique $5b/q\,\mathrm{V/\mu s}$. Une limitation de vitesse est pertinente si cette pente est inférieure à $\omega U_{s,\mathrm{dem}}$.
+$$
+I_{\mathrm{lim}}\simeq\frac{1{,}9\,\mathrm V}{100\,\Omega}=19\,\mathrm{mA}.
+$$
 
-Ce sont des limites d'un **ALI réel** ; ni une intensité maximale ni une vitesse de balayage finie ne sont prescrites dans le modèle idéal. L'extraction ne contient pas la trace qui permettrait de conclure à partir de la figure 3b.
+La crête de courant demandée dépasse cette valeur. Les sommets aplatis s'expliquent par une **saturation du courant de sortie de l'ALI réel**.
 
 ### Q7
 
@@ -166,11 +188,19 @@ $$\boxed{C_p\simeq\varepsilon_0\varepsilon_r\sum_j A_j/g_j}$$
 
 Pour deux segments coplanaires parallèles, de longueur commune $\ell_j$, il faut prendre leur **hauteur** $e_{\mathrm{Cu}}$ multipliée par $\ell_j$. Si les deux flancs d'une piste voient chacun l'autre enroulement, il y a deux vis-à-vis distincts. En revanche un même intervalle ne compte pas deux fois sous prétexte qu'il a deux armatures. Le calcul est préparé numériquement par
 
-$$\varepsilon_0\varepsilon_r e_{\mathrm{Cu}}
+$$
+\varepsilon_0\varepsilon_r e_{\mathrm{Cu}}
 =(8{,}85\times10^{-12})(5\times10^4)(3\times10^{-6})\,\mathrm F
-\simeq1{,}33\,\mathrm{pF}.$$
+\simeq1{,}33\,\mathrm{pF}.
+$$
 
-Il reste à multiplier par $\sum_j\ell_j/g_j$, avec les longueurs et les écarts dans la **même unité**. Une superposition verticale, si on en étudiait une, ferait au contraire intervenir les grandes faces en recouvrement et l'épaisseur du diélectrique entre couches. L'épaisseur du cuivre n'est pas un écart isolant. La figure 4a extraite ne permet pas de relever les intervalles bord à bord et les longueurs communes.
+Sur la figure 4a, le secondaire s'intercale à mi-pas entre les pistes du primaire. Les axes voisins sont donc espacés d'environ $12{,}5\,\mu\mathrm m$. En estimant les deux largeurs à $10\,\mu\mathrm m$, il reste environ $2{,}5\,\mu\mathrm m$ de diélectrique entre les bords.
+
+En négligeant les arrondis et en estimant chaque vis-à-vis par la longueur commune des segments médians, les cinq vis-à-vis horizontaux totalisent environ $288\,\mu\mathrm m$ et les cinq verticaux $225\,\mu\mathrm m$. Le rapport longueur sur écart vaut donc environ $512{,}5/2{,}5=205$, d'où
+
+$$\boxed{C_p\simeq2{,}7\times10^{-10}\,\mathrm F}$$
+
+La précision est limitée par la géométrie schématique, l'estimation du jeu entre pistes et les effets de bord négligés.
 
 **$5\times10^4$ est une permittivité relative très élevée** : l'air est proche de l'unité, bon nombre d'isolants sont entre quelques unités et une dizaine. C'est bien la réponse **électrique** du milieu qui intervient ici, même si ce milieu a aussi un rôle magnétique.
 
@@ -201,11 +231,11 @@ $$\boxed{i_1=(1-m)i=C_p(1-m)^2\frac{\mathrm du_1}{\mathrm dt}}$$
 
 #### Solution
 
-Sur un palier, $\mathrm du_1/\mathrm dt=0$ et la capacité ne prélève pas de courant. Pour une excursion de $9\,\mathrm V$ entre les repères $1{,}00$ et $1{,}05\,\mu\mathrm s$, la durée utile est $50\,\mathrm{ns}$. Le maximum de pente sur le front linéaire est donc $9/(50\times10^{-9})\,\mathrm{V\,s^{-1}}$. Comme $(1-m)^2=0{,}01$,
+Sur un palier, $\mathrm du_1/\mathrm dt=0$ et la capacité ne prélève pas de courant. Le front linéaire dure $1{,}05-1{,}00=0{,}05\,\mu\mathrm s$. Une excursion de $9\,\mathrm V$ en $50\,\mathrm{ns}$ donne une pente maximale en valeur absolue de $1{,}8\times10^8\,\mathrm{V\,s^{-1}}$. Comme $(1-m)^2=0{,}01$,
 
 $$\boxed{|i_1|_{\max}=(1{,}8\times10^6\,\mathrm{V\,s^{-1}})\,C_p}$$
 
-Autrement dit, **chaque picofarad apporte $1{,}8\,\mu\mathrm A$** à la pointe de courant primaire. Une valeur unique suppose le résultat géométrique de Q7.
+La capacité estimée en Q7 donne **$|i_1|_{\max}\simeq0{,}49\,\mathrm{mA}$**.
 
 Le courant change de signe sur le front opposé. Sur une période, un condensateur idéal restitue l'énergie reçue ; en revanche les courants de charge et de décharge imposent des pointes au circuit de commande et dissipent de l'énergie dans ses résistances. C'est pourquoi le défaut est sensible aux **temps de commutation courts**, pas seulement à la valeur maximale de la tension.
 
@@ -218,7 +248,9 @@ Le courant change de signe sur le front opposé. Sur une période, un condensate
 
 #### Solution
 
-Une charge de valeur absolue $e$ passe en un point de l'orbite une fois par période $T=2\pi r/v$. La spire équivalente porte donc un courant de norme $e/T$. Son moment magnétique est le produit du courant par l'aire $\pi r^2$, soit $erv/2$. Le produit $rv$ est connu puisque $m_e rv=\hbar$. Il vient
+Une charge de valeur absolue $e$ passe en un point de l'orbite une fois par période $T=2\pi r/v$. La spire équivalente porte donc un courant de norme $e/T$.
+
+Son moment magnétique est le produit du courant par l'aire $\pi r^2$, soit $erv/2$. Le produit $rv$ est connu puisque $m_e rv=\hbar$. Il vient
 
 $$\boxed{\mu_e=\frac{e\hbar}{2m_e}\simeq9{,}4\times10^{-24}\,\mathrm{A\,m^2}}$$
 
@@ -261,7 +293,9 @@ Cette comparaison met en évidence ce qu'apporte le matériau : un très grand n
 
 #### Solution
 
-Les deux cercles enlacent les mêmes $N_t$ passages de courant. Leur circulation de $\vec H$ est donc la même, mais leur circonférence est $2\pi r$. La norme varie comme $1/r$. Si le tore a pour rayon moyen $R_t=\ell_t/(2\pi)$ et pour épaisseur radiale $\Delta r$, la variation relative de norme est de l'ordre de $\Delta r/R_t$.
+Les deux cercles enlacent les mêmes $N_t$ passages de courant. Leur circulation de $\vec H$ est donc la même, mais leur circonférence est $2\pi r$. La norme varie comme $1/r$.
+
+Si le tore a pour rayon moyen $R_t=\ell_t/(2\pi)$ et pour épaisseur radiale $\Delta r$, la variation relative de norme est de l'ordre de $\Delta r/R_t$.
 
 La condition cherchée est **$\Delta r\ll R_t$**. Elle s'applique aussi à $B$ pour un matériau homogène linéaire. Il s'agit d'uniformité de la **norme** : la direction du champ tourne quand on se déplace autour du tore.
 
@@ -276,10 +310,12 @@ Dans le modèle d'un bobinage uniformément réparti qui enserre la section du t
 
 L'invariance par rotation assure ensuite que la valeur de la composante azimutale ne dépend pas de $\theta$. Avec une perméabilité scalaire, excitation et induction sont colinéaires :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \vec H&=H\vec e_\theta,\\
 \vec B&=B\vec e_\theta .
-\end{aligned}$$
+\end{aligned}
+$$
 
 Cette description néglige le détail du champ au voisinage d'un fil discret.
 
@@ -345,10 +381,12 @@ La partie $\mu'_r$ fixe l'inductance équivalente, la partie $\mu''_r$ une rési
 
 L'amplitude de $H$ est $H_m=N_t I_{\max}/\ell_t=4{,}8\times10^4\,\mathrm{A\,m^{-1}}$. En posant $\theta=\omega t$ et en prenant la partie réelle de $\mu_0(\mu'_r-j\mu''_r)H_m e^{j\theta}$, on a
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 H&=H_m\cos\theta,\\
 B&=\mu_0H_m(\mu'_r\cos\theta+\mu''_r\sin\theta).
-\end{aligned}$$
+\end{aligned}
+$$
 
 Pour tracer, partir du point de droite $(H_m,\mu_0\mu'_rH_m)$. Quand $\theta$ augmente depuis zéro, $H$ commence à diminuer alors que $B$ augmente encore. On passe ensuite par $(0,+\mu_0\mu''_rH_m)$, puis par le point de gauche opposé au point de départ. La seconde demi-période complète la courbe par symétrie centrale. C'est **une ellipse inclinée parcourue dans le sens trigonométrique** ; en effet, l'élimination du temps donne
 
@@ -356,12 +394,32 @@ $$\frac{H^2}{H_m^2}+\frac{(B/\mu_0-\mu'_rH)^2}{(\mu''_rH_m)^2}=1.$$
 
 La première intersection avec l'axe vertical donne directement $B_r$. Pour celle avec l'axe horizontal, mettre $B=0$ dans l'équation de l'ellipse et résoudre en $|H|$. Avec $\mu'_r=10^3$ et $\mu''_r=4$ :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 B_r&=\mu_0\mu''_r H_m\simeq0{,}24\,\mathrm T,\\
 H_c&=H_m\frac{\mu''_r}{\sqrt{(\mu'_r)^2+(\mu''_r)^2}}\simeq192\,\mathrm{A\,m^{-1}} .
-\end{aligned}$$
+\end{aligned}
+$$
 
 **Sur la branche descendante, les intersections signées sont $+B_r$ puis $-H_c$.** Ce cycle est celui du modèle harmonique à perméabilité complexe constante, pas une description de la saturation d'un ferromagnétique réel.
+
+L'ouverture du cycle est accentuée sur le tracé. La branche supérieure est parcourue de droite à gauche.
+
+```text
+                   ↑ B
+                   │        ••••••
+                   │   ••••••    •
+                   │••••       •••
+                ••••         •••
+              •••  │       •••
+───────────•••─────┼─────•••──────────→ H
+         •••       │  •••
+       •••         ••••
+     •••       ••••│
+     •    ••••••   │
+     ••••••        │
+                   │
+```
 
 ### Q19
 
@@ -396,17 +454,21 @@ Le primaire convertit une tension en déformation ; le secondaire effectue la co
 
 #### Solution
 
-Si le réseau cationique dépasse en bas, la face inférieure est **positive** ; si c'est le réseau anionique, elle est **négative**. Ce déplacement relatif n'apparaît pas dans le texte extrait : les seuls signes « + » reproduits ne localisent pas les anions par rapport à la face. On conserve donc une densité $\sigma$ algébrique en bas et $-\sigma$ en haut.
+Dans la figure 7b, les anions sont décalés vers le bas par rapport aux cations. La face inférieure est donc **chargée négativement**. On note $\sigma<0$ la densité de charge algébrique du bas et $-\sigma$ celle du haut.
 
-Les translations parallèles aux faces laissent la distribution inchangée. La symétrie par rapport aux plans verticaux exclut une composante du champ parallèle aux faces. Le champ est donc normal et, dans chaque région sans charge, uniforme. À l'extérieur, les effets des deux nappes opposées se compensent en l'absence de champ appliqué. À travers la face inférieure, un pilulier de section $\mathcal A$ donne dans le modèle diélectrique
+Les translations parallèles aux faces laissent la distribution inchangée. La symétrie par rapport aux plans verticaux exclut une composante du champ parallèle aux faces. Le champ est donc normal aux faces et uniforme entre elles. À l'extérieur, les effets des deux nappes opposées se compensent en l'absence de champ appliqué.
 
-$$\varepsilon_0\varepsilon_r E_z\mathcal A=\sigma\mathcal A.$$
+La densité $\sigma$ représente la charge source due à la déformation. Le modèle du condensateur plan, avec une aire $\mathcal A$ et une épaisseur $d$, inclut la réponse diélectrique dans la capacité $C=\varepsilon_0\varepsilon_r\mathcal A/d$. La différence de potentiel entre le bas et le haut vaut
 
-On traite ici $\sigma$ comme la charge source due à la déformation, la réponse diélectrique étant incluse dans $\varepsilon_r$. Pour $z$ croissant du bas vers le haut, le résultat entre les faces est
+$$
+V_{\mathrm{bas}}-V_{\mathrm{haut}}=\frac{\sigma\mathcal A}{C}.
+$$
+
+Pour $z$ croissant du bas vers le haut, cette différence vaut $E_z d$. Le champ entre les faces est donc
 
 $$\boxed{\vec E=\frac{\sigma}{\varepsilon_0\varepsilon_r}\vec u_z}$$
 
-Ainsi, si la charge du bas est négative, le champ est effectivement dirigé vers le bas. Le signe de la formule n'est pas à changer en plus de celui de $\sigma$.
+Puisque $\sigma<0$, le champ est dirigé vers le bas, de la face positive vers la face négative.
 
 ### Q21
 
@@ -419,11 +481,13 @@ Le système d'électrodes porte chaque couche entre les deux potentiels du gén�
 
 $$\boxed{\vec E_2=2\vec E_{\mathrm{ext}}}$$
 
-Pour $N$ couches, la distance entre les électrodes d'une couche est $d/N$. En notant $\vec e$ le sens du champ monocouche pour $U>0$,
+Pour $N$ couches, la distance entre les électrodes d'une couche est $d/N$. Sur la figure 8, l'électrode supérieure de chacune est au potentiel le plus élevé pour $U>0$. Avec $\vec u_z$ dirigé vers le haut,
 
-$$\boxed{\vec E_N=N\vec E_{\mathrm{ext}}=\frac{NU}{d}\,\vec e}$$
+$$\boxed{\vec E_N=N\vec E_{\mathrm{ext}}=-\frac{NU}{d}\,\vec u_z}$$
 
 Le sens local est toujours de l'électrode de potentiel supérieur vers celle de potentiel inférieur. À champ, donc à déformation, fixés, **on divise la tension d'alimentation par $N$**. L'empilement sans électrodes intermédiaires câblées n'aurait pas cet effet.
+
+**II.B – Propagation de la déformation**
 
 ### Q22
 
@@ -439,8 +503,6 @@ $$|U_s|=d\,\frac{\delta_p}{|\beta|}=N|U_p|.$$
 Le **rapport de transformation en tension est $m=N$**. Cette conclusion ne fixe pas la phase de la tension secondaire.
 
 Une tension constante peut provoquer une déformation statique locale et un transitoire à la mise sous tension. Elle n'alimente pas en permanence une vibration qui transporterait de la puissance vers la charge. **Ce n'est pas un transformateur de signaux continus en régime établi.** Cela n'interdit pas à un matériau piézoélectrique sous contrainte de présenter une tension statique en circuit ouvert.
-
-**II.B – Propagation de la déformation**
 
 ### Q23
 
@@ -496,15 +558,19 @@ $$-jk A e^{-jkL}+jk B e^{jkL}=0.$$
 
 L'onde de retour a ainsi le coefficient $B=Ae^{-2jkL}$ lorsqu'on rapporte les phases à l'origine. Pour $D=1+e^{-2jkL}\ne0$, les coefficients sont
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 A&=\xi_0/D,\\
 B&=\xi_0e^{-2jkL}/D .
-\end{aligned}$$
+\end{aligned}
+$$
 
 En remplaçant dans le déplacement,
 
-$$\boxed{\underline\xi_p(x,t)=\frac{\xi_0 e^{j\omega t}}{D}
-\left[e^{-jkx}+e^{-jk(2L-x)}\right]}$$
+$$
+\boxed{\underline\xi_p(x,t)=\frac{\xi_0 e^{j\omega t}}{D}
+\left[e^{-jkx}+e^{-jk(2L-x)}\right]}
+$$
 
 Le terme en $x$ a parcouru la distance de l'origine au point d'étude ; le terme en $2L-x$ a parcouru $L$ à l'aller et $L-x$ au retour. Pour $x=L$, les deux exponentielles sont identiques : **la réflexion au bout libre se fait sans déphasage du déplacement**.
 
@@ -514,21 +580,23 @@ Le terme en $x$ a parcouru la distance de l'origine au point d'étude ; le terme
 ### Q26
 
 > [!INDICATION]
-> Chercher les fréquences pour lesquelles le déplacement imposé non nul ne peut plus être satisfait par une solution harmonique bornée. Identifier la plus petite longueur électrique $kL$ correspondante.
+> Chercher les fréquences pour lesquelles le déplacement imposé non nul ne peut plus être satisfait par une solution harmonique bornée. Identifier la plus petite valeur de la phase $kL$ correspondante.
 
 #### Solution
 
-Avec la forme précédente, l'amplitude au bout libre est $\xi_0/\cos(kL)$. Le dénominateur s'annule pour les multiples impairs de $\pi/2$. En utilisant $k=2\pi f/c$, la série des résonances est
+Avec la forme précédente, l'amplitude complexe au bout libre est $\xi_0/\cos(kL)$. Le dénominateur s'annule pour les multiples impairs de $\pi/2$. En utilisant $k=2\pi f/c$, on obtient la série des résonances, indexées par $n=1,2,\ldots$ :
 
-$$\boxed{f_n=(2n-1)\frac{c}{4L}\qquad(n=1,2,\ldots)}$$
+$$\boxed{f_n=(2n-1)\frac{c}{4L}}$$
 
 Le premier mode correspond donc à un **quart de longueur d'onde**, non à une demi-longueur d'onde. Pour le barreau proposé,
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 c&=\sqrt{\frac{2\times10^{11}}{7{,}8\times10^3}}\ \mathrm{m\,s^{-1}}
 \simeq5{,}1\times10^3\,\mathrm{m\,s^{-1}},\\
 f_{\min}&=\frac{c}{4\times0{,}020\,\mathrm m}\simeq6{,}3\times10^4\,\mathrm{Hz}.
-\end{aligned}$$
+\end{aligned}
+$$
 
 C'est la fréquence minimale appelée $f_0$ par l'énoncé. Dans le modèle idéal, la divergence signifie qu'il n'y a **pas de régime forcé harmonique borné** à cette fréquence, et non que le déplacement imposé en $x=0$ devient infini. Dans le solide réel, les grandes déformations aux ventres peuvent faire sortir du régime linéaire, fatiguer ou rompre le matériau.
 
@@ -541,8 +609,10 @@ C'est la fréquence minimale appelée $f_0$ par l'énoncé. Dans le modèle idé
 
 Dans la direction axiale, la force dissipative vaut $-(\rho S\,\mathrm dx/\tau)\partial_t\xi$. Son signe s'oppose à la vitesse. Avec la force élastique, le bilan projeté est
 
-$$\rho S\,\mathrm dx\,\partial_{tt}\xi
-=SK\,\mathrm dx\,\partial_{xx}\xi-\frac{\rho S\,\mathrm dx}{\tau}\partial_t\xi.$$
+$$
+\rho S\,\mathrm dx\,\partial_{tt}\xi
+=SK\,\mathrm dx\,\partial_{xx}\xi-\frac{\rho S\,\mathrm dx}{\tau}\partial_t\xi.
+$$
 
 D'où l'équation des ondes amorties :
 
@@ -563,10 +633,12 @@ $$\boxed{c^2 k^2=\omega^2-j\omega/\tau}$$
 
 Avec $k=k'-jk''$, l'identification des deux parties donne
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 k'^2-k''^2&=\omega^2/c^2,\\
 2k'k''&=\omega/(c^2\tau).
-\end{aligned}$$
+\end{aligned}
+$$
 
 La première équation justifie $k'\simeq\omega/c$ pour une onde vers $+x$ et un faible amortissement. La seconde fournit alors **$k''\simeq1/(2c\tau)$**.
 
@@ -594,20 +666,22 @@ La phase d'aller-retour est $2k'L$. Puisque $k'\simeq\omega/c$, les fréquences 
 
 #### Solution
 
-**a. Bilan au maximum de puissance.** Sur A(a), relever le maximum $P_*$ et son abscisse $x_*$. Le texte cite **$4{,}5\,\mathrm{mW}$ comme maximum mesuré** ; il distingue cette mesure des simulations tracées. Reporter $x_*$ sur A(c). Si le nombre lu en pour cent est $r_*$, le rendement en fraction est $\eta_*=r_*/100$. Le bilan actif est
+**a. Bilan au maximum de puissance.** La figure A(a) donne un maximum $P_*\simeq4{,}5\,\mathrm{mW}$ à $x_*\simeq1{,}70$. Comme $x=\log_{10}(R_c/(1\,\mathrm{k}\Omega))$, cela correspond à une charge d'environ $50\,\mathrm{k}\Omega$. On reporte la **même abscisse** sur A(c) et on lit un rendement de $16\,\%$, soit $\eta_*\simeq0{,}16$ dans le bilan actif :
 
-$$\begin{aligned}
-P_e&=P_*/\eta_*,\\
-P_{\mathrm{perdue}}&=P_e-P_* .
-\end{aligned}$$
+$$
+\begin{aligned}
+P_e&=P_*/\eta_*\simeq28\,\mathrm{mW},\\
+P_{\mathrm{perdue}}&=P_e-P_*\simeq24\,\mathrm{mW}.
+\end{aligned}
+$$
 
-Pour un maximum de $4{,}5\,\mathrm{mW}$, cela donnerait $P_e=(450/r_*)\,\mathrm{mW}$ et $P_{\mathrm{perdue}}=(450/r_*-4{,}5)\,\mathrm{mW}$. L'échelle visible de A(c) indique des rendements de l'ordre de la dizaine de pour cent, donc une puissance dissipée importante. L'entrée à $20\,\mathrm V$ efficaces et le courant gradué en milliampères donnent une puissance apparente de l'ordre de quelques dizaines de millivoltampères. Pour en tirer la puissance active indépendamment du rendement, il faudrait aussi le facteur de puissance.
+Environ $84\,\%$ de la puissance d'entrée est perdue à cette charge. Avec $20\,\mathrm V$ efficaces et les quelque $2{,}2\,\mathrm{mA}$ lus sur A(d), on calcule une puissance apparente d'environ $44\,\mathrm{mVA}$. Le facteur de puissance relie cette valeur à la puissance active de $28\,\mathrm{mW}$.
 
 **b. Test de cohérence.** La résistance de charge est purement résistive. À chaque abscisse $x$, prendre $R_c=10^x\,\mathrm{k}\Omega$ et lire la tension sur A(b). Puis calculer
 
-$$\boxed{P_{s,\mathrm{calculée}}(\mathrm{mW})=\frac{[U_{s,\mathrm{eff}}(\mathrm V)]^2}{10^x}}$$
+$$\boxed{\frac{P_{s,\text{calculée}}}{1\,\mathrm{mW}}=\frac{[U_{s,\mathrm{eff}}/(1\,\mathrm V)]^2}{10^x}}$$
 
-Ce nombre doit être comparé à A(a), **à la même abscisse**, à la précision de lecture près. Une façon équivalente de tester le maximum est de chercher si A(b) atteint $\sqrt{4{,}5\times10^{x_*}}\,\mathrm V$ lorsqu'on prend $4{,}5\,\mathrm{mW}$ comme puissance maximale. Il n'y a pas de facteur $1/2$ puisque la tension donnée est efficace. L'extrait ne reproduit pas les courbes sur les axes ; on ne peut donc ni attribuer une valeur à $r_*$ ni conclure numériquement sur l'accord.
+Au maximum de puissance, A(b) donne environ $15\,\mathrm V$ et le calcul donne $15^2/50\simeq4{,}5\,\mathrm{mW}$. Pour un second contrôle, à $x=2$, on lit environ $19\,\mathrm V$ et la charge vaut $100\,\mathrm{k}\Omega$. On obtient $3{,}6\,\mathrm{mW}$, en accord avec A(a) **à la même abscisse**. L'emploi de la tension efficace tient déjà compte de la moyenne temporelle.
 
 ## Partie III — Mesures de champs magnétiques avec un capteur Fluxgate
 
@@ -641,9 +715,9 @@ En régime linéaire, $\vec B=\mu_0\mu_r\vec H$. Le champ dans le barreau est do
 
 $$\vec B=\mu_0\mu_r n I_e\,\vec u_z.$$
 
-La section interceptée est $S_f=\pi D^2/4$. On oriente la mesure de f.é.m. selon $u_s=-\mathrm d(N_f S_f B)/\mathrm dt$. La dérivée du cosinus introduit un second signe moins :
+La section interceptée est $S_f=\pi D^2/4$. Sur la figure 11, parcourons le fil de mesure de gauche à droite. Le sens des spires est alors le même que pour le courant d'excitation et le flux orienté vaut $N_fS_fB$. On referme le contour de droite à gauche entre les bornes. En circuit ouvert, la circulation du champ électrique le long du fil est nulle et celle sur le segment de fermeture vaut $V_{\mathrm{droite}}-V_{\mathrm{gauche}}=-u_s$. La loi de Faraday donne donc $u_s=+N_f S_f\,\mathrm dB/\mathrm dt$, d'où
 
-$$\boxed{u_s=\mu_0\mu_r nN_f S_f I_{0e}\omega\sin(\omega t)}$$
+$$\boxed{u_s=-\mu_0\mu_r nN_f S_f I_{0e}\omega\sin(\omega t)}$$
 
 Le facteur $n$ vient de l'excitation par unité de longueur, le facteur $N_f$ du nombre de flux additionnés en sortie. Une inversion des fils du voltmètre change le signe de toute la trace, pas sa forme.
 
@@ -657,15 +731,19 @@ Le facteur $n$ vient de l'excitation par unité de longueur, le facteur $N_f$ du
 
 #### Solution
 
-Au centre, $M=(\mu_r-1)H$, donc $B=\mu_0\mu_r H$. Sur chaque branche saturée, $M$ est fixé à $+M_{\mathrm{sat}}$ ou à $-M_{\mathrm{sat}}$, donc la dérivée de $B$ par rapport au temps est encore $\mu_0\dot H$. Le gain entre $\dot H$ et la tension change brutalement à $|H|=H_0$.
+Au centre, $M=(\mu_r-1)H$, donc $B=\mu_0\mu_r H$. Sur chaque branche saturée, l'aimantation est fixée à $+M_{\mathrm{sat}}$ ou à $-M_{\mathrm{sat}}$. La dérivée de $B$ par rapport au temps est alors $\mu_0\dot H$.
+
+Le gain entre $\dot H$ et la tension change brutalement à $|H|=H_0$.
 
 Ici $H=2H_0\cos\theta$, où $\theta=\omega t$. En posant $C=2\mu_0N_fS_f H_0\omega$, la loi de Faraday avec la convention de Q32 donne
 
-$$u_s=
+$$
+u_s=
 \begin{cases}
-C\mu_r\sin\theta,&|\cos\theta|<1/2\quad\text{(linéaire)},\\
-C\sin\theta,&|\cos\theta|>1/2\quad\text{(saturé)} .
-\end{cases}$$
+-C\mu_r\sin\theta,&|\cos\theta|<1/2\quad\text{(linéaire)},\\
+-C\sin\theta,&|\cos\theta|>1/2\quad\text{(saturé)} .
+\end{cases}
+$$
 
 Les limites gauche et droite diffèrent au passage d'un seuil. **Le petit signal en saturation subsiste**, mais son facteur d'échelle est 4000 fois plus petit. Ces sauts de tension ne sont pas des sauts de $B$ : c'est la pente de $B(t)$ qui change.
 
@@ -676,19 +754,49 @@ Les limites gauche et droite diffèrent au passage d'un seuil. **Le petit signal
 
 #### Solution
 
-La décroissance de $H$ entre $0$ et $\pi$ coupe $+H_0$ en $\pi/3$, puis $-H_0$ en $2\pi/3$. À la remontée, les passages sont en $4\pi/3$ et $5\pi/3$. Pour construire quantitativement la figure B, on peut utiliser $b=B/(\mu_0 H_0)$ et $v=u_s/C$ :
+Lorsque $H$ décroît, il coupe le seuil positif en $\pi/3$, puis le seuil négatif en $2\pi/3$. À la remontée, les passages sont en $4\pi/3$ et $5\pi/3$.
+
+Pour construire quantitativement la figure B, on utilise $b=B/(\mu_0 H_0)$ et $v=u_s/C$ :
 
 | Phase $\theta$ | État | Ordonnée $b$ | Ordonnée $v$ |
 |---|---|---|---|
-| $0$ à $\pi/3$ | saturé positif | $2\cos\theta+\mu_r-1$ | $\sin\theta$ |
-| $\pi/3$ à $2\pi/3$ | linéaire | $2\mu_r\cos\theta$ | $\mu_r\sin\theta$ |
-| $2\pi/3$ à $4\pi/3$ | saturé négatif | $2\cos\theta-(\mu_r-1)$ | $\sin\theta$ |
-| $4\pi/3$ à $5\pi/3$ | linéaire | $2\mu_r\cos\theta$ | $\mu_r\sin\theta$ |
-| $5\pi/3$ à $2\pi$ | saturé positif | $2\cos\theta+\mu_r-1$ | $\sin\theta$ |
+| $0$ à $\pi/3$ | saturé positif | $2\cos\theta+\mu_r-1$ | $-\sin\theta$ |
+| $\pi/3$ à $2\pi/3$ | linéaire | $2\mu_r\cos\theta$ | $-\mu_r\sin\theta$ |
+| $2\pi/3$ à $4\pi/3$ | saturé négatif | $2\cos\theta-(\mu_r-1)$ | $-\sin\theta$ |
+| $4\pi/3$ à $5\pi/3$ | linéaire | $2\mu_r\cos\theta$ | $-\mu_r\sin\theta$ |
+| $5\pi/3$ à $2\pi$ | saturé positif | $2\cos\theta+\mu_r-1$ | $-\sin\theta$ |
 
-**Tracé de $B$.** Partir de $b=\mu_r+1$. Le premier arc varie très peu jusqu'à $b=\mu_r$. L'arc suivant traverse zéro en $\pi/2$ et atteint $-\mu_r$. Le quasi-palier négatif a son minimum $-(\mu_r+1)$ en $\pi$. Raccorder sans discontinuité et achever par symétrie.
+**Tracé de $B$.** Partir de $b=\mu_r+1$. Le premier arc varie très peu jusqu'à $b=\mu_r$. L'arc suivant traverse zéro en $\pi/2$ et atteint $-\mu_r$.
 
-**Tracé de $u_s$.** Sur le premier intervalle linéaire du matériau, dessiner une forte impulsion positive, de maximum $C\mu_r$ en $\pi/2$. Une impulsion opposée est centrée en $3\pi/2$. Sur les intervalles saturés, suivre le petit sinus. Relier les valeurs limites par des sauts aux quatre commutations.
+Le quasi-palier négatif a son minimum $-(\mu_r+1)$ en $\pi$. Raccorder sans discontinuité et achever par symétrie.
+
+**Tracé de $u_s$.** Sur le premier intervalle linéaire, dessiner une impulsion négative, de minimum $-C\mu_r$ en $\pi/2$. L'impulsion positive est centrée en $3\pi/2$. Sur les intervalles saturés, suivre la faible composante sinusoïdale. Les quatre commutations correspondent à des sauts de tension.
+
+Les pointillés verticaux marquent les sauts de tension. Les faibles variations en saturation sont imperceptibles à cette échelle.
+
+```text
+B   •••••••••                               •••••••••
+             •                             •
+              •                           •
+               •                         •
+0   ────────────•───────────────────────•────────────
+                 •                     •
+                  •                   •
+                   •                 •
+                    •••••••••••••••••
+    0      π/3    2π/3      π      4π/3    5π/3     2π   θ
+
+uₛ                                   •••••••
+                                    •       •
+                                    ┆       ┆
+                                    ┆       ┆
+0   ••••••••┆───────┆•••••••••••••••┆───────┆••••••••
+            ┆       ┆
+            ┆       ┆
+            •       •
+             •••••••
+    0      π/3    2π/3      π      4π/3    5π/3     2π   θ
+```
 
 > [!METHODE]
 > Les deux tracés ont la symétrie de demi-période $g(t+T/2)=-g(t)$. En particulier, une décomposition de Fourier idéale de $u_s$ sans champ extérieur ne doit pas contenir d'harmoniques paires. Ce contrôle prépare Q37.
@@ -713,7 +821,7 @@ Posons $h=H_{\mathrm{ext}}/H_0$. Les valeurs extrêmes de $H/H_0$ sont $h+2$ et 
 - **c : $-1<h<0$.** On conserve les deux saturations, avec un quasi-palier négatif plus long.
 - **d : $h<-1$.** Le maximum reste en dessous de $+1$ ; la saturation positive disparaît.
 
-On peut aussi regarder la première grande impulsion de $u_s$ : tant que les deux seuils sont franchis, un décalage positif de $H$ **retarde** les deux franchissements pendant la demi-période de courant décroissant ; un décalage négatif les avance. Ces critères déterminent la lettre sur le document graphique complet. **Les axes de la figure C extraite ne donnent pas les durées ni les franchissements.**
+La figure C montre deux quasi-paliers de $B$, avec un palier positif plus long que le négatif. Cela donne **la réponse b, $0<H_{\mathrm{ext}}<H_0$**. Sur la première demi-période, les deux sauts de tension se produisent après les repères $\pi/3$ et $2\pi/3$ de la figure B, ce qui confirme un décalage positif du champ.
 
 ### Q36
 
@@ -728,7 +836,9 @@ $$\boxed{h=s-2\cos\theta_s}$$
 
 Autre lecture possible : la loi d'aimantation considérée est sans hystérésis et passe par l'origine. Quand $B=0$, on a donc $H=0$ et $h=-2\cos\theta$ à cet instant. Avec plusieurs événements repérables, ces déterminations doivent être compatibles à l'incertitude de lecture près.
 
-Les repères $\pi/3$, $2\pi/3$, etc. **imprimés sur l'axe** ne sont pas des événements mesurés en présence du champ. Sans la courbe de C, il n'y a pas de rapport numérique justifié. Les champs d'essai utilisés dans le tableau spectral suivant ne sont pas annoncés comme celui de C.
+Sur la première demi-période de C, le premier saut se lit vers $\theta_s\simeq1{,}45\,\mathrm{rad}$ pour $s=+1$. Le rapport vaut alors environ $1-2\cos(1{,}45)\simeq0{,}76$. Au deuxième saut, vers $2{,}64\,\mathrm{rad}$ pour $s=-1$, on trouve $-1-2\cos(2{,}64)\simeq0{,}75$.
+
+Le passage de $B$ par zéro vers $1{,}96\,\mathrm{rad}$ donne une estimation voisine. On retient **$H_{\mathrm{ext}}/H_0\simeq0{,}75$**.
 
 ### Q37
 
@@ -740,16 +850,20 @@ Les repères $\pi/3$, $2\pi/3$, etc. **imprimés sur l'axe** ne sont pas des év
 
 #### Solution
 
-Sans champ, le fondamental a une grande amplitude, mais ce n'est pas un critère de sensibilité. Sa partie imaginaire passe de $-25{,}506$ à $-25{,}409$ entre $0$ et $+H_0/10$. Celle de **l'harmonique 2**, presque absente au départ par symétrie, passe de $0{,}006$ à $2{,}787$. L'harmonique 4, paire elle aussi, varie beaucoup moins. Il faut donc mesurer **$A_2$ à la fréquence $2f_1$**.
+Entre le champ nul et $+H_0/10$, la partie imaginaire du fondamental passe de $-25{,}506$ à $-25{,}409$. Celle de **l'harmonique 2**, presque absente à champ nul par symétrie, passe de $0{,}006$ à $2{,}787$.
+
+Pour ce changement de champ, le module de la variation du coefficient complexe vaut environ 2,78 pour l'harmonique 2. Parmi les autres coefficients, la variation la plus forte est d'environ 0,46 pour l'harmonique 5. Il faut donc mesurer **$A_2$ à la fréquence $2f_1$**.
 
 La phase de cette composante est inversée à peu près de $\pi$ entre $+H_0/10$ et $-H_0/10$ : la partie imaginaire prend alors la valeur $-2{,}775$ au lieu de $+2{,}787$. **Le signe du champ est accessible** avec une référence temporelle prise sur l'excitation. Un affichage du module du spectre ne fournirait pratiquement que $|H_{\mathrm{ext}}|$.
 
 Enfin, en notant $h=H_{\mathrm{ext}}/H_0$, le taux de variation de la partie imaginaire corrigée du résidu à zéro est
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 \frac{2{,}787-0{,}006}{0{,}1}&=27{,}81,\\
 \frac{5{,}458-0{,}006}{0{,}2}&=27{,}26 .
-\end{aligned}$$
+\end{aligned}
+$$
 
 Ces deux sensibilités, dans les unités du tableau par unité de $h$, diffèrent d'environ 2 %. **Un étalonnage linéaire local est pertinent, la proportionnalité exacte ne l'est pas.**
 
@@ -788,11 +902,13 @@ $$H_b=n i_b\simeq2{,}73\times10^{-3}\,\mathrm{A\,m^{-1}}.$$
 
 $$B_{\min}=1{,}10\,\mu_0H_b[1+4\pi\alpha(\eta)(\mu_r-1)].$$
 
-Les unités de longueur s'annulent dans $\eta=13{,}0/2{,}25\simeq5{,}78$. Dans la figure 13, on se placerait entre $1$ et $10$ en abscisse, à la fraction $\log_{10}(5{,}78)\simeq0{,}76$ de cette décade, puis on lirait l'ordonnée de la **courbe** en échelle logarithmique. Avec les données qui restent lisibles, le résultat numérique le plus précis est
+Les unités de longueur s'annulent dans $\eta=13{,}0/2{,}25\simeq5{,}78$. Sur la figure 13, cette abscisse est à environ 76 % du chemin de 1 à 10 sur l'échelle logarithmique. On lit $\alpha\simeq3{,}8\times10^{-3}$ sur la courbe.
 
-$$\boxed{B_{\min}\simeq(3{,}79\,\mathrm{nT})[1+5{,}03\times10^4\,\alpha(5{,}78)]}$$
+Le facteur de correction vaut alors environ $192$. En prenant $1{,}10\,\mu_0H_b\simeq3{,}79\,\mathrm{nT}$, on obtient
 
-Le préfacteur de $3{,}79\,\mathrm{nT}$ n'est **pas** la réponse corrigée de longueur finie. Même une petite valeur d'$\alpha$ peut avoir un effet appréciable du fait de la forte susceptibilité. La trace de l'abaque manque dans l'extraction.
+$$\boxed{B_{\min}\simeq7{,}3\times10^{-7}\,\mathrm T}$$
+
+Le seuil est de l'ordre de **$0{,}7\,\mu\mathrm T$**. La correction est importante malgré la petite valeur d'$\alpha$, car elle est multipliée par la forte susceptibilité $\mu_r-1$.
 
 ## Bilan
 
