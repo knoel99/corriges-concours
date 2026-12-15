@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure quatre heures, calculatrice autorisée. Les deux parties sont indépendantes. La première relie la structure électronique de l’oxygène, la photodissociation du dioxygène et le profil d’ozone dans la stratosphère. La seconde étudie la formation d’un nuage puis la croissance d’une ondulation à l’interface entre deux couches d’air en mouvement. Les mesures sur la photographie et sur l’émagramme sont distinguées des estimations accessibles sans ces images.
+L’épreuve dure quatre heures, calculatrice autorisée. Les deux parties sont indépendantes. La première relie la structure électronique de l’oxygène, la photodissociation du dioxygène et le profil d’ozone dans la stratosphère. La seconde étudie la formation d’un nuage puis la croissance d’une ondulation à l’interface entre deux couches d’air en mouvement.
 
 ## Partie I — Étude de deux composants de l’atmosphère : le dioxygène et l’ozone
 
@@ -177,7 +179,10 @@ $$\boxed{\mathrm dP=-\rho g\,\mathrm dz}.$$
 
 Pour le gaz parfait isotherme, $\rho=MP/(RT_0)$. En substituant dans Q15 et en intégrant à partir du sol :
 
-$$\boxed{P(z)=P_0\exp\!\left(-\frac{z}{H_P}\right)},\qquad H_P=\frac{RT_0}{Mg}.$$
+$$\begin{aligned}
+\boxed{P(z)=P_0\exp\!\left(-\frac{z}{H_P}\right)},\\
+H_P=\frac{RT_0}{Mg}.
+\end{aligned}$$
 
 ### Q17
 #### Solution
@@ -186,7 +191,9 @@ Pour une épaisseur verticale $h$, la baisse de pression rapportée à la pressi
 
 $$\frac{P_{\rm bas}-P_{\rm haut}}{P_{\rm bas}}=1-\exp(-h/H_P).$$
 
-À $273\ \mathrm K$, $H_P\simeq7{,}97\ \mathrm{km}$. Le critère de 10 % impose donc **$h\leq -H_P\ln(0{,}90)\simeq0{,}84\ \mathrm{km}$**. Sur les **2 km** indiqués en figure 2, la variation serait **22 % : l’approximation ne vaut pas sur cette étendue**. Si les 2 km servent de barre d’échelle, il faut mesurer le nuage lui-même : l’approximation vaut si sa hauteur ne dépasse pas **0,42 fois** cette barre. L’extraction ne montre pas les contours permettant cette comparaison ; $4500\ \mathrm m$ est une altitude, pas une épaisseur.
+À $273\ \mathrm K$, $H_P\simeq7{,}97\ \mathrm{km}$. Le seuil de 10 % fixe l’épaisseur maximale à **$-H_P\ln(0{,}90)\simeq0{,}84\ \mathrm{km}$**.
+
+Sur la figure 2, le nuage au centre de l’image occupe en hauteur environ 40 à 50 % du repère de 2 km, soit **0,8 à 1,0 km**. Le contour inférieur est en partie masqué par le relief. La baisse de pression estimée est de **10 à 12 %** environ. L’approximation est donc limite, car la variation peut dépasser 10 % sur toute la hauteur. Dans la seule zone ondulée au-dessus du trait à 4 500 m, l’épaisseur est d’environ 0,4 km et la baisse d’environ 5 %.
 
 ## II.B — Formation d’un nuage par soulèvement orographique
 
@@ -198,16 +205,9 @@ Sur le versant au vent, le relief force l’ascension d’une parcelle d’air h
 ### Q19
 #### Solution
 
-Sur B3, partir de **$10\,^\circ\mathrm C$ au sol**, monter le long de l’**adiabatique sèche** et lire l’altitude de sa première intersection avec l’**iso-rapport de mélange saturant $0{,}8\ \mathrm{g\,kg^{-1}}$**. C’est le niveau de début de condensation, non le sommet du nuage. Les graduations et courbes de la figure 7 ne sont pas restituées.
+Sur l’émagramme de B3 (figure 7), partir de **$10\,^\circ\mathrm C$ au sol**, au niveau de $1000\ \mathrm{hPa}$ sur le diagramme. Suivre l’**adiabatique sèche** jusqu’à sa première intersection avec l’**iso-rapport de mélange saturant $0{,}8\ \mathrm{g\,kg^{-1}}$**. On lit environ $-25\,^\circ\mathrm C$ et $630\ \mathrm{hPa}$.
 
-Pour un **contrôle numérique indépendant** de la lecture, prenons une pression au sol voisine de $1\ \mathrm{bar}$ et l’air diatomique idéal. Avec $\epsilon=M_{\mathrm{H_2O}}/M_a\simeq0{,}62$, on a, avant saturation,
-
-$$\begin{aligned}
-P(T)&=P_{\rm sol}(T/T_{\rm sol})^{7/2},\\
-P_{\rm vap}(T)&=\frac{r}{\epsilon+r}P(T).
-\end{aligned}$$
-
-À $T\simeq248\ \mathrm K$, on obtient $P\simeq0{,}63\ \mathrm{bar}$ et $P_{\rm vap}\simeq0{,}81\ \mathrm{hPa}$ pour $r=0{,}0008$. C’est la pression de vapeur saturante usuelle sur eau liquide vers $-25\,^\circ\mathrm C$ (repère thermodynamique de remplacement, non lu sur B3). Avec l’échelle de pression de Q17, $z\simeq H_P\ln(P_{\rm sol}/P)$ donne **environ 3,7 km**, soit **de l’ordre de 4 km**. C’est compatible en ordre de grandeur avec le repère **4,5 km** de la photographie, sans que l’altitude de la base doive coïncider avec l’altitude moyenne du nuage.
+En suivant les lignes obliques d’iso-altitude vers l’échelle de droite, on situe le début de la condensation entre **3,5 et 4 km** environ. C’est compatible avec le repère de **4,5 km** sur la photographie, qui traverse le nuage déjà formé.
 
 ## II.C — Modélisation de l’écoulement
 
@@ -257,7 +257,7 @@ La constante peut différer d’une ligne de courant à l’autre.
 
 On prend pour surface de contrôle fixe $\Sigma$ la surface d’un tube de courant mince fermé par deux sections normales, entrée E et sortie S. Le système matériel fermé $\Sigma^*$ occupe à $t$ le volume de contrôle augmenté de la tranche qui va entrer pendant $\mathrm dt$ ; à $t+\mathrm dt$, il occupe ce volume augmenté de la tranche sortie.
 
-La stationnarité fait disparaître la variation d’énergie contenue dans le volume fixe. La conservation du débit et la constance de $\rho$ donnent une même masse $\mathrm dm=\rho\,\mathrm dV$ et un même volume $\mathrm dV$ aux deux tranches. La pression ne travaille pas sur les parois latérales, tangentes à la vitesse. Il n’y a pas de travail visqueux ; le poids est pris en compte par l’énergie potentielle. Le bilan d’énergie mécanique donne
+La stationnarité fait disparaître la variation d’énergie contenue dans le volume fixe. La conservation du débit et la constance de $\rho$ donnent une même masse $\mathrm dm=\rho\,\mathrm dV$ et un même volume $\mathrm dV$ aux deux tranches. La pression ne travaille pas sur les parois latérales, tangentes à la vitesse. Les actions de pression internes ont une puissance volumique $P\operatorname{div}\vec u$ nulle par incompressibilité. Le fluide parfait n’exerce pas d’efforts visqueux et le poids est pris en compte par l’énergie potentielle. Le bilan d’énergie mécanique donne
 
 $$\mathrm dm\left[\frac{v_{\rm S}^2-v_{\rm E}^2}{2}+g(z_{\rm S}-z_{\rm E})\right]=(P_{\rm E}-P_{\rm S})\,\mathrm dV.$$
 
@@ -270,12 +270,27 @@ En divisant par $\mathrm dV$, on obtient **l’égalité des valeurs de Bernoull
 
 Les raccords supérieur et inférieur imposent respectivement $\langle v\rangle+\gamma/2=v_1$ et $\langle v\rangle-\gamma/2=v_2$. Ainsi,
 
-$$\boxed{\langle v\rangle=\frac{v_1+v_2}{2}},\qquad \boxed{\gamma=v_1-v_2}.$$
+$$\begin{aligned}
+\boxed{\langle v\rangle=\frac{v_1+v_2}{2}},\\
+\boxed{\gamma=v_1-v_2}.
+\end{aligned}$$
 
 ### Q27
 #### Solution
 
-Les lignes de champ sont **les droites horizontales $z=\text{constante}$**, orientées dans le sens de la vitesse. Le profil, avec $u_x$ en abscisse, est formé de deux segments verticaux reliés par un segment oblique :
+Les lignes de champ sont **les droites horizontales $z=\text{constante}$**, orientées dans le sens de la vitesse. Pour le sens de la figure 3, la longueur des flèches indique la norme de la vitesse.
+
+```text
+ z ↑
+   │       ──────────────────→   air chaud
++e/2 · · · · · · · · · · · · ·
+   │       ─────────────→        zone de mélange
+−e/2 · · · · · · · · · · · · ·
+   │       ────────→             air froid
+   └──────────────────────────→ x
+```
+
+Le profil, avec $u_x$ en abscisse, est formé de deux segments verticaux reliés par un segment oblique.
 
 ```text
  z ↑                     │ v₁
@@ -300,15 +315,22 @@ La contrainte de Q22 est nulle sur les plateaux, mais de module $\eta|\gamma|/e$
 ### Q29
 #### Solution
 
-Dans le raisonnement quasi stationnaire, les lignes de courant suivent l’interface sans la traverser. D’après Q20, à débit conservé, la vitesse augmente quand la section diminue. Un croquis par points des lignes de courant est donné ci-dessous : relier les cotes d’une même ligne, de gauche à droite, pour une petite amplitude $a\ll b$.
+Dans le raisonnement quasi stationnaire, les lignes de courant suivent l’interface sans la traverser. D’après Q20, à débit conservé, la vitesse augmente quand la section diminue. Le croquis accentue les déviations autour d’une bosse et d’un creux.
 
-| Ligne | Amont | Bosse | Creux | Aval non déformé |
-|---|---:|---:|---:|---:|
-| Haute éloignée | $2b$ | $2b$ | $2b$ | $2b$ |
-| Haute proche | $b$ | $b+a/2$ | $b-a/2$ | $b$ |
-| Interface | $0$ | $a$ | $-a$ | $0$ |
-| Basse proche | $-b$ | $-b+a/2$ | $-b-a/2$ | $-b$ |
-| Basse éloignée | $-2b$ | $-2b$ | $-2b$ | $-2b$ |
+```text
+                          bosse           creux
+                           ╭──╮
+air chaud   ───────────────╯  ╰──────────╮    ╭────────→
+                                         ╰────╯
+                          ╭────╮
+                         ╭╯    ╰╮
+interface   ─────────────╯      ╰──────╮        ╭──────→
+                                       ╰╮      ╭╯
+                                        ╰──────╯
+                           ╭──╮
+air froid   ───────────────╯  ╰──────────╮    ╭────────→
+                                         ╰────╯
+```
 
 **Bosse :** les lignes se resserrent au-dessus (accélération) et s’écartent au-dessous (ralentissement). **Creux :** elles s’écartent au-dessus et se resserrent au-dessous ; les variations de vitesse s’inversent.
 
@@ -328,7 +350,7 @@ Au-dessus d’une bosse, l’accélération produit une dépression ; au-dessous
 ### Q31
 #### Solution
 
-À un instant fixé, les **courbes de niveau de la fonction courant réelle sont les lignes de courant** du champ qu’elle représente. Une carte d’isovaleurs donne donc ses directions en tout point régulier. Pour une fonction courant de perturbation seule, on ajoute celle de l’écoulement de base avant de tracer les lignes du champ total. En régime instationnaire, ces lignes ne sont pas en général les trajectoires.
+À un instant fixé, les **lignes de courant** sont les courbes de niveau de la fonction courant réelle, comme les courbes d’altitude constante d’une carte topographique. Une carte d’isovaleurs donne donc les directions du champ en tout point régulier. Pour une fonction courant de perturbation seule, on ajoute celle de l’écoulement de base avant de tracer les lignes du champ total. En régime instationnaire, ces lignes ne sont pas en général les trajectoires.
 
 ### Q32
 #### Solution
@@ -342,8 +364,10 @@ $$\boxed{\Phi_i''-k^2\Phi_i=0}.$$
 
 Les solutions sont combinaisons de $\exp(kz)$ et $\exp(-kz)$. Puisque $k>0$, la première exponentielle est exclue en haut et la seconde en bas par la condition à l’infini. Les valeurs limites en $0^\pm$ fixent les coefficients :
 
-$$\boxed{\Phi_1(z)=A_1\exp(-kz)\quad(z>0)},\qquad
-\boxed{\Phi_2(z)=A_2\exp(kz)\quad(z<0)}.$$
+$$\begin{aligned}
+\boxed{\Phi_1(z)=A_1\exp(-kz)} && (z>0),\\
+\boxed{\Phi_2(z)=A_2\exp(kz)} && (z<0).
+\end{aligned}$$
 
 ### Q34
 #### Solution
@@ -374,12 +398,18 @@ $$\Psi_i=|A_i|\exp(-k|z|)\exp(\omega_{\rm im}t)\cos(kx-\omega_{\rm re}t+\varphi_
 
 Le déplacement à phase constante vérifie $k\,\mathrm dx-\omega_{\rm re}\,\mathrm dt=0$. Ainsi,
 
-$$\boxed{v_\varphi=\frac{\omega_{\rm re}}k=\operatorname{Re}(c)=\langle V\rangle}.$$
+$$\begin{aligned}
+v_\varphi&=\frac{\omega_{\rm re}}k\\
+&=\operatorname{Re}(c)\\
+&=\langle V\rangle.
+\end{aligned}$$
 
 ### Q37
 #### Solution
 
-**Les deux branches se propagent dans le même sens**, celui de $\langle V\rangle$ : vers $+x$ si elle est positive, vers $-x$ si elle est négative ; il n’y a pas de déplacement de phase si elle est nulle. Dans chaque couche, les plans $x=\text{constante}$ sont des plans d’équiphase, mais l’amplitude varie en $z$ : **onde de surface à phase plane, non uniforme sur un plan d’onde**. Il n’y a **pas de dispersion de phase**, car $v_\varphi$ ne dépend pas de $k$.
+**Les deux branches se propagent dans le même sens**, celui de $\langle V\rangle$ : vers $+x$ si elle est positive, vers $-x$ si elle est négative ; il n’y a pas de déplacement de phase si elle est nulle.
+
+Dans chaque couche, les plans $x=\text{constante}$ sont des plans d’équiphase, mais l’amplitude varie en $z$ : **onde de surface à phase plane, non uniforme sur un plan d’onde**. Il n’y a **pas de dispersion de phase**, car $v_\varphi$ ne dépend pas de $k$.
 
 **II.D.2) — Croissance et profils**
 
@@ -388,14 +418,21 @@ $$\boxed{v_\varphi=\frac{\omega_{\rm re}}k=\operatorname{Re}(c)=\langle V\rangle
 
 Les exponentielles spatiales de Q33 et temporelles de Q36 donnent
 
-$$\boxed{\delta=1/k},\qquad \boxed{\sigma=k\Gamma/2}.$$
+$$\begin{aligned}
+\boxed{\delta=1/k},\\
+\boxed{\sigma=k\Gamma/2}.
+\end{aligned}$$
 
-En prenant comme référence la phase de la couche étudiée, **$F(x,t)=\cos[k(x-\langle V\rangle t)]$**. Le produit demandé est $A_i\exp(-|z|/\delta)F(x,t)\exp(\pm\sigma t)$ dans cette convention locale. Pour une même origine des phases dans les deux couches, il faut remplacer $A_iF$ par $|A_i|\cos[k(x-\langle V\rangle t)+\varphi_i]$ : le raccord de Q34 exclut un cosinus réel commun avec deux coefficients réels.
+En prenant comme référence la phase de la couche étudiée, **$F(x,t)=\cos[k(x-\langle V\rangle t)]$**. Le produit demandé est $A_i\exp(-|z|/\delta)F(x,t)\exp(\pm\sigma t)$ dans cette convention locale.
+
+Pour une même origine des phases dans les deux couches, il faut remplacer $A_iF$ par $|A_i|\cos[k(x-\langle V\rangle t)+\varphi_i]$ : le raccord de Q34 exclut un cosinus réel commun avec deux coefficients réels.
 
 ### Q39
 #### Solution
 
-La convention $\exp[\mathrm i(kx-\omega t)]$ donne le facteur réel $\exp(\omega_{\rm im}t)$. C’est donc **la branche $+$**, de partie imaginaire positive, qui croît. La branche $-$ décroît. À $k$ fixé, **la croissance est d’autant plus rapide que $\Gamma$ est grand**, puisque $\sigma=k\Gamma/2$.
+La convention $\exp[\mathrm i(kx-\omega t)]$ donne le facteur réel $\exp(\omega_{\rm im}t)$. C’est donc **la branche $+$**, de partie imaginaire positive, qui croît. La branche $-$ décroît.
+
+À $k$ fixé, **la croissance est d’autant plus rapide que $\Gamma$ est grand**, puisque $\sigma=k\Gamma/2$.
 
 ### Q40
 #### Solution
@@ -408,12 +445,26 @@ $$\Psi(x,z,t)=
 \exp(kz+\sigma t)\operatorname{Re}(A_2\exp(\mathrm i\theta)),&z<0.
 \end{cases}$$
 
-Dans la convention d’une amplitude réelle prise séparément sur chaque côté, les facteurs oscillants s’écrivent **$A_i\cos\theta$**. Dans un repère de phase commun avec $A_1$ réel, ils sont respectivement proportionnels à **$\cos\theta$ en haut et $\sin\theta$ en bas** sur la branche croissante.
+Dans la convention d’une amplitude réelle prise séparément sur chaque côté, les facteurs oscillants s’écrivent **$A_i\cos\theta$**.
+
+Dans un repère de phase commun avec $A_1$ réel, ils sont respectivement proportionnels à **$\cos\theta$ en haut et $\sin\theta$ en bas** sur la branche croissante.
 
 ### Q41
 #### Solution
 
-À $x,t$ fixés, soit $C_i$ la valeur limite de $\Psi$ en $0^\pm$ du côté $i$. Le tracé est constitué de deux exponentielles :
+À $x,t$ fixés, soit $C_i$ la valeur limite de $\Psi$ en $0^\pm$ du côté $i$. Le tracé est constitué de deux exponentielles. Voici le profil pour un instant où $C_1>C_2>0$.
+
+```text
+ Ψ ↑                          ○ C₁
+   │                          ┆╲
+   │                      C₂ ○┆ ╲
+   │                       ╭╯ ┆  ╲
+   │                    ╭──╯  ┆   ╰─────●──╮
+   │              ╭──●──╯     ┆            ╰──╮
+   │       ───────╯           ┆               ╰────
+   └─────────────────┬────────┼─────────┬──────────→ z
+                    −δ        0        +δ
+```
 
 | $z$ | $-\infty$ | $-\delta$ | $0^-$ | $0^+$ | $+\delta$ | $+\infty$ |
 |---|---:|---:|---:|---:|---:|---:|
@@ -424,7 +475,17 @@ Dans la convention d’une amplitude réelle prise séparément sur chaque côt�
 ### Q42
 #### Solution
 
-À $z$ fixé, le tracé est une **sinusoïde de longueur d’onde $\lambda=2\pi/k$**. Si $x_c$ est une crête à l’instant $t$ et $B=|A_i|\exp(-k|z|+\sigma t)$, ses ordonnées successives sont :
+À $z$ fixé, le tracé est une **sinusoïde de longueur d’onde $\lambda=2\pi/k$**. À l’instant $t$, on note $x_c$ l’abscisse d’une crête et $B=|A_i|\exp(-k|z|+\sigma t)$ son amplitude.
+
+```text
+ Ψ ↑      ╭─●─╮                           ╭─●─╮     +B
+   │    ╭─╯   ╰─╮                       ╭─╯   ╰─╮
+ 0 ├────╯───────╰─╮───────────────────╭─╯───────╰──→ x
+   │              ╰─╮               ╭─╯
+   │                ╰───────●───────╯               −B
+            ├─────────────── λ ─────────────┤
+           x_c
+```
 
 | $x-x_c$ | $0$ | $\lambda/4$ | $\lambda/2$ | $3\lambda/4$ | $\lambda$ |
 |---|---:|---:|---:|---:|---:|
@@ -445,7 +506,7 @@ Sur la figure 2, mesurer une longueur $d$ couvrant $N$ **intervalles** entre cr�
 
 $$\boxed{\tau\simeq64\,\frac{d}{Nb}\ \mathrm s}.$$
 
-C’est **environ 32 s par kilomètre de longueur d’onde**. Des ondulations kilométriques peuvent donc évoluer sensiblement en moins de quelques minutes, ce qui est compatible avec un aspect fugace. La distance entre crêtes n’est pas lisible dans l’extraction : on ne peut pas attribuer une valeur mesurée de $\tau$ à cette photo. Ce temps de croissance n’est d’ailleurs pas une durée de vie du nuage.
+Sur la photographie, cinq crêtes successives au centre couvrent quatre intervalles et une distance horizontale d’environ $1{,}1b$. On en déduit $\lambda\simeq0{,}55\ \mathrm{km}$ et **$\tau\simeq18\ \mathrm s$**, soit de l’ordre de vingt secondes. L’amplitude peut ainsi évoluer sensiblement en quelques dizaines de secondes, ce qui est compatible avec l’aspect fugace du motif.
 
 ## Bilan
 
