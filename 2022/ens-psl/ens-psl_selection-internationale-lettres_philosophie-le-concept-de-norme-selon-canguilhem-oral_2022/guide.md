@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le 8 février 2022, le candidat 3 a pour sujet « Le concept de norme selon Canguilhem : sens, enjeux, limites. »
 
-L’épreuve comprend **quinze minutes d’exposé et quinze minutes d’entretien**. En l’absence d’extrait à commenter, la difficulté consiste à reconstruire l’argument de Canguilhem assez précisément pour pouvoir le discuter. Un plan possible est détaillé ci-dessous, puis l’exposé est entièrement rédigé sous **Q3**.
+Le rapport du jury indique **une heure de préparation**, suivie de **quinze minutes d’exposé et quinze minutes d’entretien**. En l’absence d’extrait à commenter, la difficulté consiste à reconstruire l’argument de Canguilhem assez précisément pour pouvoir le discuter. Un plan possible est détaillé ci-dessous, puis l’exposé est entièrement rédigé sous **Q3**.
 
 Pour un essai chronométré, réserver deux minutes à l’introduction, quatre minutes au premier mouvement, trois minutes trente au deuxième, quatre minutes trente à la discussion et une minute à la conclusion.
 
@@ -22,7 +24,7 @@ Pour un essai chronométré, réserver deux minutes à l’introduction, quatre 
 
 #### Solution
 
-**Le concept de norme.** Une voyageuse retrouve son temps de trajet d’avant la maladie. On peut comparer sa vitesse à celle des autres, son temps du jour à son temps habituel ou ses possibilités aux exigences du trajet. Un imprévu peut mettre au jour une difficulté que les deux premières comparaisons laissaient échapper.
+**Le concept de norme.** Une voyageuse encore malade retrouve son temps de trajet d’avant la maladie. On peut comparer sa vitesse à celle des autres, son temps du jour à son temps habituel ou ses possibilités aux exigences du trajet. Un imprévu peut mettre au jour une difficulté que les deux premières comparaisons laissaient échapper.
 
 **Selon Canguilhem.** Qu’est-ce qui autorise le médecin à dire qu’un état vaut mieux qu’un autre pour le malade ? Canguilhem cherche dans la vie elle-même ce qui fonde cette appréciation.
 
@@ -58,7 +60,7 @@ La première partie dégage le jugement de valeur impliqué dans l’usage médi
 #### Solution
 
 - **I.1 — Distinguer les sens du normal.** L’inversion des viscères est supposée ici sans conséquence fâcheuse. La qualifier de défaut demanderait d’identifier en quoi elle nuit à l’individu.
-- **I.2 — Éprouver l’explication quantitative.** Dans le cas du diabète étudié par Claude Bernard, marquer un temps entre *plus* et *trop*. Le second terme demande quel effet la variation a sur l’organisme entier.
+- **I.2 — Éprouver l’explication quantitative.** Claude Bernard explique la présence de glucose dans les urines par une élévation de la glycémie au-delà d’un seuil. Marquer un temps entre *plus* et *trop*. Le second terme demande quel effet la variation a sur l’organisme entier.
 - **I.3 — Expliquer la moyenne.** Les conduites peuvent se ressembler parce qu’une même règle les organise. La moyenne peut ainsi porter la trace d’un genre de vie.
 - *Transition.* Les horaires ont des auteurs. Qu’est-ce qui peut faire norme pour un vivant incapable de formuler une règle ?
 
@@ -99,7 +101,7 @@ La première partie dégage le jugement de valeur impliqué dans l’usage médi
 
 | Repère | Apport précis | Emploi |
 | --- | --- | --- |
-| Georges Canguilhem, *Essai sur quelques problèmes concernant le normal et le pathologique* (thèse de médecine, 1943), première partie | Discussion du principe de Broussais et de la position de Claude Bernard. La continuité des phénomènes rend possible la comparaison expérimentale. | I.2 |
+| Georges Canguilhem, *Essai sur quelques problèmes concernant le normal et le pathologique* (thèse de médecine, 1943), première partie | Discussion du principe de Broussais et de la position de Claude Bernard. Le cas du diabète permet de distinguer l’explication expérimentale d’un symptôme et l’appréciation de l’état du malade. | I.2 |
 | Même *Essai*, deuxième partie | Distinctions entre anomalie et anormal, norme et moyenne. La lecture de Kurt Goldstein éclaire la différence entre santé et adaptation à des conditions protégées. | I.1, I.3 et II.2 |
 | Canguilhem, « Le vivant et son milieu », dans *La Connaissance de la vie* (1952) | Le vivant constitue un milieu pertinent pour lui. L’exemple de la tique vient des travaux de Jakob von Uexküll. | II.1 |
 | Canguilhem, *Le Normal et le pathologique* (1966), « Du social au vital » dans les *Nouvelles réflexions concernant le normal et le pathologique* | Genèse des règles et différence entre organisation sociale et régulation vitale. Le volume de 1966 reprend également la thèse de 1943. | III.3 |
@@ -114,7 +116,7 @@ La première partie dégage le jugement de valeur impliqué dans l’usage médi
 
 #### Solution
 
-Imaginons une voyageuse qui, après une longue maladie, peut de nouveau prendre seule le train du matin. Elle met même, pour aller de chez elle au quai, les dix minutes qu’elle mettait autrefois. Tout est-il rentré dans l’ordre ? Il faut désormais qu’elle parte à l’heure exacte, que l’ascenseur de son quai fonctionne et qu’on ne change pas de quai au dernier moment. Autrefois, elle pouvait se permettre de partir en retard et de presser le pas.
+Imaginons une voyageuse qui, au cours d’une longue maladie, peut de nouveau prendre seule le train du matin. Elle met même, pour aller de chez elle au quai, les dix minutes qu’elle mettait autrefois. Tout est-il rentré dans l’ordre ? Il faut désormais qu’elle parte à l’heure exacte, que l’ascenseur de son quai fonctionne et qu’on ne change pas de quai au dernier moment. Autrefois, elle pouvait se permettre de partir en retard et de presser le pas.
 
 Ce qu’elle a retrouvé se mesure à la minute près. Ce qui lui manque se laisse plus difficilement saisir, puisque, les jours où tout va bien, elle n’a aucune occasion d’en faire usage. C’est la liberté de faire autrement. Or, si nous disons qu’elle a retrouvé une vie normale, de quelle norme parlons-nous ? De celle qu’impose l’horaire, de ses anciennes habitudes ou de ce qu’elle peut aujourd’hui demander à son corps ?
 
@@ -126,9 +128,9 @@ Une norme sert de référence pour préférer un état à un autre et, le cas é
 
 Supposons que, chez un individu, la disposition des viscères soit l’inverse de la disposition habituelle et qu’il vive fort bien ainsi. L’anatomiste peut décrire cette singularité avec précision. Pour conclure que cet individu se porterait mieux si son cœur se trouvait à gauche, il faudrait encore établir ce que la disposition actuelle l’empêche de faire ou de supporter. Canguilhem distingue ainsi l’*anomalie*, différence que l’on constate, de la qualification d’*anormal*, qui engage une appréciation.
 
-La difficulté subsiste lorsqu’une grandeur varie de façon continue. Dans sa thèse de médecine de 1943, l’*Essai sur quelques problèmes concernant le normal et le pathologique*, Canguilhem examine notamment les travaux de Claude Bernard sur le diabète. La présence de sucre dans le sang est un phénomène physiologique. Chez le diabétique, l’hyperglycémie consiste en une élévation de cette teneur en sucre. Bernard y voit une raison de ramener la différence entre le normal et le pathologique à une différence de degré. L’enjeu scientifique est considérable. Les mêmes lois permettent de comprendre ce qui se passe chez le malade et chez le bien portant.
+La difficulté subsiste lorsqu’une grandeur varie de façon continue. Dans sa thèse de médecine de 1943, l’*Essai sur quelques problèmes concernant le normal et le pathologique*, Canguilhem examine notamment les travaux de Claude Bernard sur le diabète. La présence de glucose dans le sang est un phénomène physiologique. Bernard explique l’apparition de glucose dans les urines du diabétique par l’élévation de la glycémie au-delà d’un certain seuil. Il y voit une raison de ramener la différence entre le normal et le pathologique à une différence de degré. L’enjeu scientifique est considérable. Les mêmes lois permettent de comprendre ce qui se passe chez le malade et chez le bien portant.
 
-Seulement, entre dire qu’il y a *plus* de sucre et dire qu’il y en a *trop*, une question s’est introduite. Trop pour quoi ? La première proposition demande un terme de comparaison. La seconde demande qu’on sache ce que la variation entraîne pour l’organisme entier. La continuité des mesures est parfaitement compatible avec une discontinuité dans la façon dont quelqu’un peut se nourrir, travailler, se déplacer. Un organisme malade obéit toujours aux lois de la physique et de la chimie. Pour comprendre en quoi il est malade, il faut pouvoir dire ce qui, pour lui, devient difficile ou risque de devenir impossible.
+Seulement, entre dire qu’il y a *plus* de sucre et dire qu’il y en a *trop*, une question s’est introduite. Trop pour quoi ? La première proposition demande un terme de comparaison. La seconde demande qu’on sache ce que la variation entraîne pour l’organisme entier. Canguilhem relève que deux patients qui ont la même glycémie peuvent éliminer des quantités très différentes de glucose dans leurs urines. La continuité des mesures est parfaitement compatible avec une discontinuité dans la façon dont quelqu’un peut se nourrir, travailler, se déplacer. Un organisme malade obéit toujours aux lois de la physique et de la chimie. Pour comprendre en quoi il est malade, il faut pouvoir dire ce qui, pour lui, devient difficile ou risque de devenir impossible.
 
 On pourrait alors confier à la moyenne le soin de fixer la bonne mesure. Mais le rapport peut s’inverser. Si chaque matin tant de voyageurs se présentent à la gare peu avant huit heures, c’est peut-être que leur train part à huit heures. La régularité observée s’explique ici par une règle déjà en vigueur. De même, une moyenne physiologique peut exprimer les habitudes alimentaires, les efforts et les rythmes de repos propres à tout un genre de vie. Elle porte alors la trace des normes dont on attendait qu’elle livre le fondement.
 
@@ -136,7 +138,7 @@ Pour les voyageurs, nous savons qui a fait l’horaire. Dans l’organisme, où 
 
 * * *
 
-Dans « Le vivant et son milieu », repris dans *La Connaissance de la vie* en 1952, Canguilhem s’intéresse aux travaux de Jakob von Uexküll. Prenons l’exemple de la tique. Une odeur particulière lui signale la présence d’un mammifère. La chaleur de la peau prend à son tour un sens pour elle au moment du contact. Un inventaire des propriétés physiques du sous-bois pourrait être parfaitement exact et laisser dans l’ombre cette différence entre ce qui compte pour la tique et ce qui la laisse indifférente.
+Dans « Le vivant et son milieu », publié dans *La Connaissance de la vie* en 1952, Canguilhem s’intéresse aux travaux de Jakob von Uexküll. Prenons l’exemple de la tique. Une odeur particulière lui signale la présence d’un mammifère. La chaleur de la peau prend à son tour un sens pour elle au moment du contact. Un inventaire des propriétés physiques du sous-bois pourrait être parfaitement exact et laisser dans l’ombre cette différence entre ce qui compte pour la tique et ce qui la laisse indifférente.
 
 C’est en ce sens que la vie est *polarisée*. Dans ses échanges avec ce qui l’entoure, un vivant recherche, évite, retient, rejette. Quelque chose peut lui être favorable ou hostile sans qu’il se le représente. La norme est donc immanente à la vie. Elle s’exprime dans une manière de vivre qui privilégie certaines conditions et en exclut d’autres. Canguilhem appelle *normativité* le pouvoir d’instituer de telles normes. Ce pouvoir s’exerce déjà chez des êtres incapables d’énoncer une règle.
 
