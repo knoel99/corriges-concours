@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — sti2d 2i2d sin mayotte 2022 2022 · Corrigé guidé
+# Bac technologique STI2D — 2I2D SIN, Mayotte 2022 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -1038,7 +1040,7 @@ Sur le plan, tracer un chemin de la colonne de droite au contrôleur principal. 
 > Délimiter les en-têtes à l’aide du DTS7 en comptant depuis le premier octet du préambule.
 
 > [!INDICATION]
-> Dans l’en-tête IP, localiser le champ source avant de relever le champ cherché. La coupure de ligne ne marque pas une limite de champ.
+> Dans l’en-tête IP, localiser le champ source avant de relever le champ cherché. Poursuivre le comptage à travers l’espace entre les deux groupes d’octets.
 
 #### Solution
 
@@ -1049,7 +1051,7 @@ Dans le découpage du DTS7, les 22 premiers octets comprennent le préambule et 
 
 On convertit chaque octet séparément. Le dernier octet `64` en hexadécimal vaut $6\times 16+4$ en base dix, soit 100.
 
-**Repérage des octets.** En comptant à partir de 1, l’en-tête IP occupe les octets 23 à 42. La destination occupe les octets 39 à 42, à cheval sur les lignes 3 et 4.
+**Repérage des octets.** En comptant à partir de 1, l’en-tête IP occupe les octets 23 à 42. La destination occupe les octets 39 à 42, les deux derniers du groupe de gauche et les deux premiers du groupe de droite sur la troisième ligne.
 
 ```text
 Octet   Conversion    Valeur
