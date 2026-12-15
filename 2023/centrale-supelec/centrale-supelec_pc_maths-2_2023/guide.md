@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment calculer une somme dont le terme général contient une puissance $n^k$, deux coefficients binomiaux, ou la probabilité d'un *premier* équilibre ? Ce sujet de quatre heures, calculatrice autorisée, fait travailler trois façons de réorganiser un calcul.
@@ -110,7 +112,7 @@ $$\boxed{\alpha_{k,k}=k!}.$$
 
 #### Solution
 
-Pour $0\le i\le j$, le produit définissant $H_i(j)$ vaut $j!/(i!(j-i)!)$. Pour $i>j$, un facteur du produit est $j-j$. On a donc $H_i(j)=\binom ji$ dans tous les cas. La décomposition évaluée en $j$, pour $1\le j\le k$, s'écrit
+Pour $0\le i\le j$, la définition de $H_i$ donne $H_i(j)=j!/(i!(j-i)!)$. Pour $i>j$, un facteur du produit est $j-j$. On a donc $H_i(j)=\binom ji$ dans tous les cas. La décomposition évaluée en $j$, pour $1\le j\le k$, s'écrit
 
 $$j^k=\sum_{i=0}^j\binom ji\alpha_{k,i}.$$
 
@@ -131,10 +133,15 @@ On suppose $0\le j\le k$. On initialise la liste avec le terme obtenu en Q6. Au 
 
 ```python
 def alpha(k, j):
-    a = [1 if k == 0 else 0]
+    if k == 0:
+        a = [1]
+    else:
+        a = [0]
     for h in range(1, j + 1):
-        deja_connu = sum(binome(h, i) * a[i] for i in range(h))
-        a.append(h**k - deja_connu)
+        somme = 0
+        for i in range(0, h):
+            somme = somme + binome(h, i) * a[i]
+        a.append(h**k - somme)
     return a[j]
 ```
 
@@ -176,17 +183,21 @@ Par le binôme de Newton, le terme de degré $h$ dans $(1-X)^{k-j}$ a pour coeff
 ```python
 def P(k):
     coeff = [0] * (k + 1)
-    for j in range(k + 1):
+    for j in range(0, k + 1):
         a = alpha(k, j)
-        for h in range(k - j + 1):
-            coeff[j + h] += a * (-1)**h * binome(k - j, h)
+        for h in range(0, k - j + 1):
+            terme = a * binome(k - j, h)
+            if h % 2 == 0:
+                coeff[j + h] = coeff[j + h] + terme
+            else:
+                coeff[j + h] = coeff[j + h] - terme
     return coeff
 ```
 
 La liste commence par le coefficient constant et se termine par celui de degré $k$. En particulier, `P(0)` renvoie `[1]`.
 
 > [!PIEGE]
-> Une affectation `=` à la place de `+=` effacerait les contributions déjà reçues par un degré. Le signe dépend de $h$, et non du degré final $j+h$.
+> Chaque mise à jour doit reprendre le coefficient déjà stocké. On ajoute la contribution si $h$ est pair et on la retranche si $h$ est impair.
 
 ### Q11
 > [!INDICATION]
@@ -668,7 +679,7 @@ $$\boxed{\operatorname{Var}(Y)=\frac{1}{p^2}}.$$
 
 ### Q35
 > [!INDICATION]
-> Lire attentivement l'instant d'observation dans la définition de $A_n$. Combien de variables de Bernoulli faut-il additionner pour compter tous les piles observés ?
+> Lire attentivement l'instant d'observation dans la définition de $A_n$. Combien de variables de Bernoulli faut-il additionner pour obtenir le nombre de piles ?
 
 #### Solution
 
@@ -676,7 +687,7 @@ $$\boxed{\operatorname{Var}(Y)=\frac{1}{p^2}}.$$
 
 $$A_n=\{S_{2n}=n\}.$$
 
-L'indice $n$ dans la mention de $X_1+\cdots+X_n$ ne peut pas être celui du dernier lancer observé. Si l'on veut faire intervenir cette première demi-somme, la formule exacte est $A_n=\{S_n+\sum_{i=n+1}^{2n}X_i=n\}$. Par exemple, après $n$ piles initiaux, $n$ faces donnent l'équilibre, mais $n$ piles ne le donnent pas : $S_n$ seul ne décide pas de $A_n$.
+L'indice $n$ dans la mention de $X_1+\cdots+X_n$ ne peut pas être celui du dernier lancer observé. Si l'on veut faire intervenir cette première demi-somme, la formule exacte est $A_n=\{S_n+\sum_{i=n+1}^{2n}X_i=n\}$. Par exemple, si les $n$ premiers lancers donnent tous pile, l'équilibre exige que les $n$ suivants donnent tous face. La variable $S_n$ seule ne détermine donc pas $A_n$.
 
 Les $2n$ variables sont indépendantes et de même loi de Bernoulli, donc $S_{2n}$ est binomiale de paramètres $2n$ et $p$. Ainsi
 
