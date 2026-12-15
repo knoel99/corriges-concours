@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Ingénierie, innovation et développement durable, enseignement spécifique Architecture et construction, dure 4 heures. Les deux parties sont obligatoires et se traitent sur des copies séparées. La partie commune (12 points) étudie le transport d’une délégation, un poteau porteur, le renouvellement d’air, le plancher lumineux et le réseau du CIME. La partie spécifique (8 points) traite de l’isolation thermique et de l’impact carbone, du risque de condensation et de l’accessibilité d’un vestiaire.
@@ -36,11 +38,11 @@ Le coût est le produit du nombre de véhicules, de la consommation unitaire sur
 
 $$C_{\mathrm{cars}}=2\times56{,}73\times1{,}90$$
 
-$$\boxed{C_{\mathrm{cars}}\simeq215{,}57\ \text{€}}$$
+$$\boxed{C_{\mathrm{cars}}\simeq215{,}57\ \text{euros}}$$
 
 $$C_{\mathrm{vans}}=13\times38{,}688\times0{,}2062$$
 
-$$\boxed{C_{\mathrm{vans}}\simeq103{,}71\ \text{€}}$$
+$$\boxed{C_{\mathrm{vans}}\simeq103{,}71\ \text{euros}}$$
 
 ### Q1.4
 
@@ -226,7 +228,7 @@ $$P=8L$$
 
 $$N_{\mathrm{blocs}}=\left\lceil\frac{P}{400}\right\rceil$$
 
-Les chevrons désignent l’arrondi à l’entier supérieur. La puissance en watts repose sur la longueur réellement posée.
+La notation $\lceil x\rceil$ désigne le plus petit entier supérieur ou égal à $x$. La puissance en watts repose sur la longueur réellement posée.
 
 | Aire de jeu | Longueur (m) | Nombre de DEL | Rubans de 5 m | Puissance (W) | Blocs 24 V / 400 W |
 |---|---:|---:|---:|---:|---:|
@@ -401,7 +403,11 @@ $$R_{\mathrm{laine\ de\ bois}}=\frac{0{,}250}{0{,}038}$$
 
 $$R_{\mathrm{laine\ de\ bois}}\simeq6{,}58\ \mathrm{m^2\,K\,W^{-1}}$$
 
-Elle dépasse les 6,33 m²·K·W⁻¹ requis pour l’isolant en conservant le reste de la paroi de la QA.4. Elle dépasse aussi les 6,47 m²·K·W⁻¹ de 220 mm de laine de roche. **La laine de bois convient donc sur les critères thermique et carbone étudiés ici.**
+Pour retrouver la résistance minimale de l’isolant, on divise l’épaisseur minimale de laine de roche calculée en QA.4 par sa conductivité.
+
+$$R_{\mathrm{isolant,min}}=\frac{0{,}21536}{0{,}034}\simeq6{,}334\ \mathrm{m^2\,K\,W^{-1}}$$
+
+La résistance des 250 mm de laine de bois dépasse ce minimum et même les 6,47 m²·K·W⁻¹ de 220 mm de laine de roche. **La laine de bois convient donc sur les critères thermique et carbone étudiés ici.**
 
 ### QA.7
 
@@ -443,7 +449,7 @@ Si de la vapeur atteint une zone assez froide de l’isolant, elle peut s’y co
 
 Le paramètre du DTS3 est le **facteur de résistance à la diffusion de vapeur d’eau $\mu$**. Plus il est élevé, plus le matériau freine la diffusion, à épaisseur égale.
 
-1. **Résistance thermique** — À 250 mm, les six matériaux peuvent atteindre les 6,33 m²·K·W⁻¹ requis pour l’isolant. Même les laines de bois et de chanvre, qui ont la conductivité la plus élevée du tableau, atteignent 6,58 m²·K·W⁻¹. Le polyuréthane atteint le seuil requis dès environ 133 mm et le polystyrène expansé dès environ 184 mm.
+1. **Résistance thermique** — À 250 mm, les six matériaux peuvent atteindre la résistance minimale de l’isolant calculée en QA.6. Même les laines de bois et de chanvre, qui ont la conductivité la plus élevée du tableau, atteignent 6,58 m²·K·W⁻¹. Avec le seuil non arrondi de la QA.6, l’épaisseur minimale de polyuréthane vaut $0{,}021\times(0{,}21536/0{,}034)\ \mathrm{m}$, soit environ 133,016 mm. Au millimètre entier supérieur, il faut donc **134 mm de polyuréthane** ou **184 mm de polystyrène expansé**.
 2. **Diffusion de vapeur** — Le polyuréthane et le polystyrène expansé sont les deux isolants du tableau à $\mu>200$. Les autres ont un $\mu$ de 1 ou 2.
 3. **Bilan carbone** — Entre ces deux options, le polyuréthane présente le bilan le plus faible, soit 16 kg éq. CO₂ par unité fonctionnelle contre 22.
 
@@ -455,6 +461,8 @@ Le paramètre du DTS3 est le **facteur de résistance à la diffusion de vapeur 
 
 #### Solution
 
+Le DTS4 donne les dimensions de passage et de demi-tour pour le cabinet d’aisance. On les utilise ici comme repères pour l’accès au vestiaire et la circulation en fauteuil.
+
 - Le DRS4 indique un passage d’entrée de **84,5 cm**, inférieur aux **90 cm** de passage pour fauteuil retenus par le DTS4.
 - Les douches en place mesurent **1,00 m × 1,00 m** en plan. Le DTS4 impose **1,20 m × 0,90 m** au minimum au sol. Il manque donc un côté d’au moins 1,20 m.
 
@@ -464,11 +472,13 @@ Le paramètre du DTS3 est le **facteur de résistance à la diffusion de vapeur 
 
 Sur la page du plan en taille d’origine, la cote réelle de 600 cm mesure environ 19,8 cm. L’échelle est le rapport de la longueur sur le plan à la longueur réelle, dans la même unité.
 
-$$\frac{L_{\mathrm{plan}}}{L_{\mathrm{réel}}}\simeq\frac{19{,}8}{600}$$
+$$\frac{L_{\mathrm{plan}}}{L_{\text{réel}}}\simeq\frac{19{,}8}{600}$$
 
 **L’échelle est voisine de 1:30.**
 
 On conserve la bande de douches de 1,00 m de profondeur et le dégagement de 1,50 m de large à côté. Le côté de 1,20 m se place donc dans la longueur de 3 m. Deux douches demandent au moins 2,40 m, trois demanderaient 3,60 m. **Deux douches sont réalisables dans la bande existante.**
+
+Si l’on impose seulement la longueur de 3 m, trois douches de 0,90 m de façade et de 1,20 m de profondeur occupent 2,70 m hors cloisons. Le dégagement en face des douches se réduit alors à 1,30 m sur les 2,50 m de largeur du vestiaire. On retient deux douches pour pouvoir y inscrire le cercle de demi-tour de 1,50 m.
 
 ### QC.3
 
@@ -476,7 +486,7 @@ On conserve la bande de douches de 1,00 m de profondeur et le dégagement de 1,5
 
 Sur le DRS4, **remplacer les trois douches par deux douches de 1,20 m × 1,00 m utiles**, le côté de 1,20 m disposé parallèlement à la cote de 3,00 m. Prévoir une hauteur libre d’au moins 1,80 m. Les 0,60 m restants sur la longueur permettent d’implanter les cloisons et de garder du dégagement.
 
-Élargir à **1,00 m de passage utile** la porte d’entrée. Orienter les accès des deux douches vers le dégagement. Déplacer le banc qui empiète sur la circulation et placer un **cercle de manœuvre de 1,50 m de diamètre** dans le dégagement libre en face des douches. Libérer le passage vers les casiers en déplaçant le banc central. Au 1:30, chaque douche mesure environ 4,0 cm × 3,3 cm sur le dessin, et le cercle de manœuvre a un diamètre de 5,0 cm.
+Élargir à **1,00 m de passage utile** la porte d’entrée en conservant son ouverture vers l’extérieur. Fermer les douches par des rideaux pour éviter tout débattement dans le passage. Adosser les deux bancs aux murs opposés dans la zone des casiers, en retirant les casiers nécessaires pour libérer l’allée centrale. Placer un **cercle de manœuvre de 1,50 m de diamètre** dans le dégagement libre en face des douches. Au 1:30, chaque douche mesure environ 4,0 cm × 3,3 cm sur le dessin, et le cercle de manœuvre a un diamètre de 5,0 cm.
 
 Croquis de la zone des douches du DRS4, vu de dessus.
 

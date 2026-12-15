@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Ingénierie, innovation et développement durable, enseignement spécifique Architecture et construction, dure 4 heures. Les deux parties sont obligatoires et indépendantes. Le sujet conseille 2 h 30 pour la partie commune (12 points) et 1 h 30 pour la partie spécifique (8 points). Il faut rendre deux copies séparées et les documents réponses. La calculatrice est autorisée dans les conditions de la page de garde.
@@ -53,11 +55,11 @@ Le coût est le produit du nombre de véhicules, de la consommation unitaire sur
 
 $$C_{\mathrm{cars}}=2\times56{,}73\times1{,}90$$
 
-$$\boxed{C_{\mathrm{cars}}\simeq215{,}57\ \text{€}}$$
+$$\boxed{C_{\mathrm{cars}}\simeq215{,}57\ \text{euros}}$$
 
 $$C_{\mathrm{vans}}=13\times38{,}688\times0{,}2062$$
 
-$$\boxed{C_{\mathrm{vans}}\simeq103{,}71\ \text{€}}$$
+$$\boxed{C_{\mathrm{vans}}\simeq103{,}71\ \text{euros}}$$
 
 > [!PIEGE]
 > Un quotient décimal avec une partie fractionnaire indique qu’il faut un véhicule supplémentaire, même si les places de ce dernier sont en partie vides. Calculez le prix avec la consommation entière de chacun des véhicules mobilisés.
@@ -282,7 +284,7 @@ Le SIE20 a le débit nominal unitaire maximal du DT4, soit 20 000 m³/h. Deux ca
 > Travaillez sur un seul caisson. Ramenez son débit à la seconde et calculez l’aire réellement ouverte au passage de l’air.
 
 > [!INDICATION]
-> Cherchez la ligne propre à l’usage sportif dans le DT5 pour interpréter le résultat.
+> Cherchez la colonne « Salle de sport » dans le DT5 pour interpréter le résultat.
 
 #### Solution
 
@@ -358,7 +360,7 @@ $$P=8L$$
 
 $$N_{\mathrm{blocs}}=\left\lceil\frac{P}{400}\right\rceil$$
 
-Les chevrons désignent l’arrondi à l’entier supérieur. La puissance en watts repose sur la longueur réellement posée.
+La notation $\lceil x\rceil$ désigne le plus petit entier supérieur ou égal à $x$. La puissance en watts repose sur la longueur réellement posée.
 
 | Aire de jeu | Longueur (m) | Nombre de DEL | Rubans de 5 m | Puissance (W) | Blocs 24 V / 400 W |
 |---|---:|---:|---:|---:|---:|
@@ -423,7 +425,7 @@ Chaque branche d’activation revient au test `X = 0 ?` après l’affectation. 
 On peut **diminuer la puissance par mètre** des rubans à visibilité de marquage suffisante. La puissance totale du tracé diminue, ce qui peut permettre d’utiliser moins de blocs de 400 W. Un **écran tactile** proposant les quatre sports et une commande d’arrêt peut piloter le plancher lumineux.
 
 > [!METHODE]
-> Avec des blocs identiques, le nombre baisse lorsqu’on descend sous un multiple de la puissance d’un bloc. Une économie trop faible pour franchir ce seuil réduit la consommation tout en conservant le même nombre de blocs. Sur l’écran de commande, le choix du sport et l’arrêt doivent rester identifiables.
+> Avec la puissance nominale retenue en Q4.2, trois blocs suffisent pour le foot dès que la puissance demandée est inférieure ou égale à 1 200 W. Si l’on tient compte de la limite de 16,5 A, le seuil est de 1 188 W. Une économie trop faible pour atteindre ce seuil réduit la consommation sans diminuer le nombre de blocs. Sur l’écran de commande, le choix du sport et l’arrêt doivent rester identifiables.
 
 ## Partie 5 — Comment le réseau informatique contribue-t-il au fonctionnement des différents systèmes pluri technologiques du bâtiment « CIME » ?
 
@@ -488,7 +490,7 @@ Le type ICMP `08` (offset `0x0022`) indique la requête émise par le portable v
 - **Adresse IPv4 source en hexadécimal** (offsets `0x001A` à `0x001D`) — `AC 10 01 0A`. Les quatre octets valent respectivement $10\times16+12$, 16, 1 et 10 en décimal, d’où **`172.16.1.10`**.
 
 > [!METHODE]
-> Pour passer de l’hexadécimal au décimal, multipliez le chiffre de gauche de l’octet par 16 et ajoutez celui de droite. Les lettres A à F codent les valeurs 10 à 15. Les champs de la trame ont chacun une longueur fixée, ce qui permet de repérer les adresses même si plusieurs champs se succèdent sur la même ligne du relevé.
+> Pour passer de l’hexadécimal au décimal, multipliez le chiffre de gauche de l’octet par 16 et ajoutez celui de droite. Les lettres A à F codent les valeurs 10 à 15. Dans le DT13, comptez six octets par adresse MAC et quatre par adresse IPv4, même si une adresse se poursuit sur la ligne suivante.
 
 ### Q5.5
 
@@ -548,7 +550,7 @@ Les deux couches de laine de roche valent individuellement environ 2,94 et 2,35 
 ### QA.2
 
 > [!INDICATION]
-> Parcourez la paroi de l’extérieur vers l’intérieur comme le ferait le flux thermique. Ajoutez les résistances des couches traversées et celles des deux surfaces.
+> Parcourez la paroi de l’extérieur vers l’intérieur en suivant la coupe du DTS1. Ajoutez les résistances des couches traversées et celles des deux surfaces.
 
 #### Solution
 
@@ -725,7 +727,7 @@ Si de la vapeur atteint une zone assez froide de l’isolant, elle peut s’y co
 
 Le paramètre du DTS3 est le **facteur de résistance à la diffusion de vapeur d’eau $\mu$**. Plus il est élevé, plus le matériau freine la diffusion, à épaisseur égale.
 
-1. **Résistance thermique** — À 250 mm, les six matériaux peuvent atteindre les 6,33 m²·K·W⁻¹ requis pour l’isolant. Même les laines de bois et de chanvre, qui ont la conductivité la plus élevée du tableau, atteignent 6,58 m²·K·W⁻¹. Le polyuréthane atteint le seuil requis dès environ 133 mm et le polystyrène expansé dès environ 184 mm.
+1. **Résistance thermique** — À 250 mm, les six matériaux peuvent atteindre la résistance minimale de l’isolant calculée en QA.6. Même les laines de bois et de chanvre, qui ont la conductivité la plus élevée du tableau, atteignent 6,58 m²·K·W⁻¹. Avec le seuil non arrondi de la QA.6, l’épaisseur minimale de polyuréthane vaut $0{,}021\times(0{,}21536/0{,}034)\ \mathrm{m}$, soit environ 133,016 mm. Au millimètre entier supérieur, il faut donc **134 mm de polyuréthane** ou **184 mm de polystyrène expansé**.
 2. **Diffusion de vapeur** — Le polyuréthane et le polystyrène expansé sont les deux isolants du tableau à $\mu>200$. Les autres ont un $\mu$ de 1 ou 2.
 3. **Bilan carbone** — Entre ces deux options, le polyuréthane présente le bilan le plus faible, soit 16 kg éq. CO₂ par unité fonctionnelle contre 22.
 
@@ -758,6 +760,8 @@ L’étude s’appuie sur les cotes de l’aménagement et sur les exigences rep
 
 #### Solution
 
+Le DTS4 donne les dimensions de passage et de demi-tour pour le cabinet d’aisance. On les utilise ici comme repères pour l’accès au vestiaire et la circulation en fauteuil.
+
 - Le DRS4 indique un passage d’entrée de **84,5 cm**, inférieur aux **90 cm** de passage pour fauteuil retenus par le DTS4.
 - Les douches en place mesurent **1,00 m × 1,00 m** en plan. Le DTS4 impose **1,20 m × 0,90 m** au minimum au sol. Il manque donc un côté d’au moins 1,20 m.
 
@@ -776,11 +780,13 @@ L’étude s’appuie sur les cotes de l’aménagement et sur les exigences rep
 
 Sur la page du plan en taille d’origine, la cote réelle de 600 cm mesure environ 19,8 cm. L’échelle est le rapport de la longueur sur le plan à la longueur réelle, dans la même unité.
 
-$$\frac{L_{\mathrm{plan}}}{L_{\mathrm{réel}}}\simeq\frac{19{,}8}{600}$$
+$$\frac{L_{\mathrm{plan}}}{L_{\text{réel}}}\simeq\frac{19{,}8}{600}$$
 
 **L’échelle est voisine de 1:30.**
 
 On conserve la bande de douches de 1,00 m de profondeur et le dégagement de 1,50 m de large à côté. Le côté de 1,20 m se place donc dans la longueur de 3 m. Deux douches demandent au moins 2,40 m, trois demanderaient 3,60 m. **Deux douches sont réalisables dans la bande existante.**
+
+Si l’on impose seulement la longueur de 3 m, trois douches de 0,90 m de façade et de 1,20 m de profondeur occupent 2,70 m hors cloisons. Le dégagement en face des douches se réduit alors à 1,30 m sur les 2,50 m de largeur du vestiaire. On retient deux douches pour pouvoir y inscrire le cercle de demi-tour de 1,50 m.
 
 > [!METHODE]
 > Une grande cote réduit l’effet d’une erreur de lecture à la règle. La cote de largeur de 250 cm, qui mesure environ 8,2 cm sur la page d’origine, confirme la même échelle à l’arrondi près. Sur une reproduction agrandie ou réduite, il faut recalculer l’échelle à partir d’une cote réelle.
@@ -797,7 +803,7 @@ On conserve la bande de douches de 1,00 m de profondeur et le dégagement de 1,5
 
 Sur le DRS4, **remplacer les trois douches par deux douches de 1,20 m × 1,00 m utiles**, le côté de 1,20 m disposé parallèlement à la cote de 3,00 m. Prévoir une hauteur libre d’au moins 1,80 m. Les 0,60 m restants sur la longueur permettent d’implanter les cloisons et de garder du dégagement.
 
-Élargir à **1,00 m de passage utile** la porte d’entrée. Orienter les accès des deux douches vers le dégagement. Déplacer le banc qui empiète sur la circulation et placer un **cercle de manœuvre de 1,50 m de diamètre** dans le dégagement libre en face des douches. Libérer le passage vers les casiers en déplaçant le banc central. Au 1:30, chaque douche mesure environ 4,0 cm × 3,3 cm sur le dessin, et le cercle de manœuvre a un diamètre de 5,0 cm.
+Élargir à **1,00 m de passage utile** la porte d’entrée en conservant son ouverture vers l’extérieur. Fermer les douches par des rideaux pour éviter tout débattement dans le passage. Adosser les deux bancs aux murs opposés dans la zone des casiers, en retirant les casiers nécessaires pour libérer l’allée centrale. Placer un **cercle de manœuvre de 1,50 m de diamètre** dans le dégagement libre en face des douches. Au 1:30, chaque douche mesure environ 4,0 cm × 3,3 cm sur le dessin, et le cercle de manœuvre a un diamètre de 5,0 cm.
 
 Croquis de la zone des douches du DRS4, vu de dessus.
 

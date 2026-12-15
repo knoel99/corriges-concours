@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 comporte deux parties à traiter sur des copies séparées en quatre heures. La première, de durée indicative trois heures, étudie la capacité de levage, l’autonomie et la commande d’un siège de relevage. Les documents réponses DR1 à DR3 sont à rendre avec la copie. La seconde, de durée indicative une heure, traite l’effet Doppler appliqué à la galaxie d’Andromède, puis le mouvement d’une pierre de curling.
@@ -167,7 +169,7 @@ $$t_{\mathrm{total}}=t_{\text{fonctionnement,montée}}+t_{\mathrm{fonctionnement
 
 $$\boxed{t_{\mathrm{total}}\simeq55\,\mathrm s}$$
 
-L’exigence 1.3 indique une minute à mi-charge. **Le cycle tient dans cet intervalle de $60\,\mathrm s$, avec environ $5\,\mathrm s$ de marge.**
+Si la minute de l’exigence 1.3 sépare deux débuts de cycle à mi-charge, **les $55\,\mathrm s$ de fonctionnement laissent environ $5\,\mathrm s$ de marge**. Les courbes seules ne permettent pas de vérifier un éventuel temps de repos entre deux cycles.
 
 ### Q1.13
 
@@ -179,7 +181,7 @@ $$Q_{\text{montée}}\simeq135\,\mathrm{A\,s}$$
 
 $$Q_{\mathrm{descente}}\simeq15\,\mathrm{A\,s}$$
 
-Une ampère-heure représente $3\,600\,\mathrm{A\,s}$. Après conversion,
+Un ampère-heure représente $3\,600\,\mathrm{A\,s}$. Après conversion,
 
 $$Q_{\text{montée}}\simeq0{,}0375\,\mathrm{A\,h}$$
 
@@ -298,7 +300,7 @@ montee = (
 
 - **3.1 — Montage correct.** L’autorisation dépend des six capteurs via `montage_correct`. Les voyants de la figure 3 signalent le bon assemblage. L’exigence est satisfaite dans la commande décrite.
 - **3.2 — Arrêt d’urgence.** Quand le cordon est retiré, la condition d’autorisation de montée devient fausse, quelle que soit la commande de l’utilisateur. L’arrêt d’urgence est ainsi pris en compte pour la montée étudiée.
-- **4.3 — Indication du niveau de batterie.** Le programme produit cinq états à LED vertes et une alerte rouge clignotante quand le code du CAN est au plus égal à 784. Le principe d’affichage est satisfait. Le scénario de la page 15 inclut la borne de 10 % dans l’alerte. La figure 4 formule une limite stricte. Avec le calcul à pleine précision, la tension donnée à 10 % produit le code 785. La correspondance exacte entre codes et pourcentages dépend donc de la convention de calibration employée.
+- **4.3 — Indication du niveau de batterie.** Le programme produit cinq états à LED vertes et une alerte rouge clignotante quand le code du CAN est au plus égal à 784. Le principe d’affichage est satisfait. Le scénario de la page 15 inclut la borne de 10 % dans l’alerte. La figure 4 formule une limite stricte. Sans tronquer $U_{\mathrm{test}}$, on obtient les codes 853 à 80 %, 816 à 40 % et 785 à 10 %. À chacune de ces trois bornes, le programme allume une LED verte de plus que prévu. À 10 %, la LED rouge reste éteinte. **Les seuils imprimés ne reproduisent donc pas exactement le scénario.**
 
 ## Partie 2 — Sciences physiques
 
@@ -397,7 +399,7 @@ Pendant le lancer, le poids vaut $P=mg$. L’équilibre vertical impose $R_n=P$.
 | Force sur la pierre | Sens | Norme |
 | --- | --- | ---: |
 | Poids $\vec P$ | Vertical, vers le bas | $196\,\mathrm N$ |
-| Réaction normale de la piste $\vec R_n$ | Vertical, vers le haut | $196\,\mathrm N$ |
+| Réaction normale de la piste $\vec R_n$ | Verticale, vers le haut | $196\,\mathrm N$ |
 | Force de poussée du joueur $\vec F$ | Horizontale, vers les $x$ croissants | $35\,\mathrm N$ |
 | Frottement de la piste $\vec f$ | Horizontal, vers les $x$ décroissants | $3{,}92\,\mathrm N$ |
 
@@ -420,7 +422,7 @@ Piste ──────────┴───←───●───┴─�
 
 #### Solution
 
-Dans le référentiel terrestre, la deuxième loi de Newton donne
+Dans le référentiel terrestre supposé galiléen, la deuxième loi de Newton donne
 
 $$m\vec a=\vec P+\vec R_n+\vec F+\vec f$$
 
@@ -452,7 +454,7 @@ $$0-\frac12mV_0^2=-\mu mgd$$
 
 $$\boxed{d=\frac{V_0^2}{2\mu g}}$$
 
-On obtient $24{,}6\,\mathrm m$ avant arrondi, soit **environ $25\,\mathrm m$** à deux chiffres significatifs.
+On obtient $24{,}642\,\mathrm m$ avant arrondi, soit **environ $25\,\mathrm m$** à deux chiffres significatifs.
 
 ### Q6
 

@@ -1,14 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D-2I2D - 2026 - AC - Station hydro-éolienne de l’île d’El Hierro - Polynésie 2026 · Corrigé
+# Bac technologique STI2D — 2I2D, architecture et construction — Station hydro-éolienne de l’île d’El Hierro, Polynésie 2026 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-El Hierro, dans les Canaries, est isolée du réseau électrique des autres îles. Ses cinq éoliennes alimentent les usagers et permettent de remonter de l’eau vers un réservoir d’altitude. En période de vent faible, la station de transfert d’énergie par pompage (STEP) restitue une partie de cette énergie.
-
-L’épreuve dure **3 h 30**. Les vingt questions communes portent sur l’eau, l’électricité, les émissions, le stockage dans les véhicules et la supervision du parc. Les dix questions d’architecture et construction concernent les murs de la salle des turbines et les poutres qui supportent les machines.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie commune (14 points) — Station hydro-éolienne de l’île d’El Hierro
 
@@ -60,7 +56,7 @@ Il reste une marge d’environ **10 714 m³** au-dessus des 350 000 m³ requis. 
 ### Q2.1
 #### Solution
 
-En turbinage, l’eau descend du réservoir supérieur et entraîne la turbine. L’arbre de celle-ci entraîne l’alternateur. Le DR1 se complète de gauche à droite.
+En turbinage, l’eau de la station de transfert d’énergie par pompage (STEP) descend du réservoir supérieur et entraîne la turbine. L’arbre de celle-ci entraîne l’alternateur. Le DR1 se complète de gauche à droite.
 
 | Fonction du DR1 | Constituant | Énergie transmise au constituant suivant |
 |---|---|---|
@@ -68,7 +64,7 @@ En turbinage, l’eau descend du réservoir supérieur et entraîne la turbine. 
 | Distribuer | Conduite forcée | Hydraulique |
 | Convertir | Turbine | Mécanique de rotation |
 | Convertir | Alternateur | Électrique |
-| Transmettre | Réseau électrique | Électrique, vers les usagers |
+| Transmettre | Réseau électrique | — |
 
 ### Q2.2
 #### Solution
@@ -507,7 +503,7 @@ M_{\mathrm{th}} &= \frac{qL^2}{8} \\
 \end{aligned}
 $$
 
-Le premier diagramme indique un effort de 22 500 N à chaque appui. La charge simulée est donc de $2\times22\,500/5$ N/m, soit 9 000 N/m. On retient **28 130 N·m** pour exploiter la simulation demandée.
+Sur le premier diagramme, l’effort tranchant vaut −22 500 N à gauche et +22 500 N à droite. La valeur absolue à chaque extrémité donne une réaction d’appui de 22 500 N. La charge simulée est donc de $2\times22\,500/5$ N/m, soit 9 000 N/m. On retient **28 130 N·m** pour exploiter la simulation demandée.
 
 ### QB.4
 #### Solution
@@ -529,10 +525,4 @@ $$
 
 L’épaisseur de semelle de l’IPE 140 vaut 6,9 mm (DTS7). La ligne des épaisseurs inférieures ou égales à 16 mm du DTS8 donne pour le S275 une limite élastique **$f_y=275\ \mathrm{MPa}$**.
 
-La contrainte de 364 MPa dépasse cette limite, de même que celle de 526 MPa calculée avec la charge annoncée. **Les poutres IPE 140 en S275 ne conviennent pas.** Il faut augmenter le module de résistance en flexion de la section. À section identique, le S355 resterait insuffisant puisque sa limite élastique de 355 MPa est inférieure à la contrainte simulée.
-
-## Bilan
-
-Le réservoir supérieur couvre le besoin agricole dans le modèle retenu. La STEP peut alimenter une pointe de **7,5 MW** et stocke l’équivalent d’environ **deux jours de consommation moyenne**. En 2024, l’île a évité environ **30 030 t éq. CO₂**, mais la part renouvelable annuelle reste proche de **50 %**. Le V2G exigerait presque une voiture disponible par habitant.
-
-Le réseau exploitant offre assez d’adresses et le réducteur reste sous le seuil d’alerte. Dans la salle des turbines, **le mur satisfait les deux critères d’isolation**. La contrainte de flexion dans les **IPE 140 en S275** dépasse la limite élastique de l’acier.
+La contrainte de 364 MPa dépasse cette limite, de même que celle de 526 MPa calculée avec la charge annoncée. **Les poutres IPE 140 en S275 ne conviennent pas.** Pour conserver le S275 et le même chargement, il faut choisir une section de module de résistance en flexion plus élevé. À section identique, le S355 resterait insuffisant puisque sa limite élastique de 355 MPa est inférieure à la contrainte simulée.

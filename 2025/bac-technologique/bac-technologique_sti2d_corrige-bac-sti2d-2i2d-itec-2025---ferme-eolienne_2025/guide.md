@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D du 18 juin 2025 étudie une ferme éolienne en Auvergne-Rhône-Alpes. Elle passe du choix du site à l’étude d’une seule pale quand le vent se renforce.
@@ -410,14 +412,14 @@ Les forces horizontales du vent sur le rotor et sur le mât créent un moment pa
 ### Q5.2
 
 > [!INDICATION]
-> Lire l’échelle de couleurs du DR7 et observer le mât de bas en haut. Pour contrôler cette lecture, comparer les bras de levier du vent selon la hauteur de la section.
+> Observer la répartition des couleurs sur le mât dans le DR7. Pour repérer la zone la plus sollicitée, comparer les bras de levier des forces du vent selon la hauteur de la section.
 
 #### Solution
 
 Sur le DR7, on entoure la **zone 1, au pied du mât**. C’est dans cette zone que la simulation indique les contraintes les plus fortes. Le bras de levier des actions du vent par rapport à la section étudiée y est maximal.
 
 > [!PIEGE]
-> Le sommet peut être le point qui se déplace le plus alors que la contrainte maximale se trouve ailleurs. La carte à exploiter est graduée en pascals, donc en unités de contrainte.
+> Le sommet peut être le point qui se déplace le plus alors que la contrainte maximale se trouve ailleurs. La question porte sur la contrainte, exprimée en pascals.
 
 ### Q5.3
 
@@ -928,7 +930,7 @@ Pour contrôler le plafond de 110 kN fixé dans l’énoncé, le raisonnement s�
 
 **Le vérin convient pour la course et l’effort de rentrée étudiés.** Sa course de 950 mm dépasse les 920 mm requis. En rentrée, l’effort de 100,1 kN dépasse les 80 kN de référence tout en restant sous la limite de 110 kN.
 
-Si la limite de 110 kN s’applique aussi en sortie, il faut contrôler la poussée. À la pleine pression de 250 bar, sa valeur théorique serait
+Le plafond de 110 kN fixé par l’énoncé concerne aussi la sortie de tige. À la pleine pression de 250 bar, la poussée théorique vaut
 
 $$
 \begin{aligned}
@@ -938,7 +940,7 @@ F_1 &= pS_1\\
 \end{aligned}
 $$
 
-**La validation dans les deux sens suppose alors de limiter l’effort en sortie à 110 kN.** La seule vérification en rentrée ne garantit pas ce plafond.
+La poussée théorique dépasse donc 110 kN. **Le choix du vérin pour les deux sens exige que l’effort en sortie soit limité à 110 kN.**
 
 Une capacité théorique à pleine pression peut être supérieure à l’effort réellement exercé sur une charge. Le dossier ne permet pas de savoir si un dispositif limite la poussée.
 

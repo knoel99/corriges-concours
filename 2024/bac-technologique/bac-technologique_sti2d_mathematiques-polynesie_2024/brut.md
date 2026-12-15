@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques dure trois heures. Elle comporte quatre exercices portant sur les transferts thermiques et les équations différentielles, la corrosion et sa prévention, les nombres complexes appliqués à un filtre RC, puis l’acoustique. La calculatrice est autorisée dans les conditions de l’énoncé. Le document-réponse de la page 12 est à rendre avec la copie.
@@ -293,9 +295,9 @@ $$\boxed{R_{\min}=47\ \mathrm{dB}.}$$
 
 Les cloisons 6 et 7 satisfont le seuil de 47 dB avec des indices respectifs de 50 dB et 64 dB. **La cloison de type 6** est la moins épaisse des deux, avec 12 cm et deux plaques BA13 de chaque côté de la laine minérale. Le niveau sonore prévu dans le séjour est
 
-$$L_{\mathrm{séjour}}=87\ \mathrm{dB}-50\ \mathrm{dB}.$$
+$$L_{\text{séjour}}=87\ \mathrm{dB}-50\ \mathrm{dB}.$$
 
-$$\boxed{L_{\mathrm{séjour}}=37\ \mathrm{dB}.}$$
+$$\boxed{L_{\text{séjour}}=37\ \mathrm{dB}.}$$
 
 Le niveau attendu est inférieur à la valeur cible de 40 dB.
 

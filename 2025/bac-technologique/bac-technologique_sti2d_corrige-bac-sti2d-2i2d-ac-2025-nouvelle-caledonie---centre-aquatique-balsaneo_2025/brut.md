@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D porte sur le centre aquatique Balsan’éo de Châteauroux Métropole. Elle dure **4 h**. Les deux parties sont indépendantes et se traitent sur des copies séparées, accompagnées des documents réponses.
@@ -78,10 +80,10 @@ $$p_j=100\,\frac{D_j}{D_{\mathrm{totpar}}}$$
 |---|---|---:|---:|
 | Façades | 1 et 2 | 307,2 | 7,50 % |
 | Menuiseries | 10, 11, 12 et 14 | 1 751,55 | **42,78 %** |
-| Toiture | A et B | 752,9 | 18,39 % |
+| Toiture | A et B | 753,0 | 18,39 % |
 | Planchers | C et D | 1 282,7 | **31,33 %** |
 
-Le tableau 2 utilise les coefficients $U$ affichés. Pour la toiture, $496{,}8+0{,}14\times1\,829$ donne ainsi 752,86 W/K.
+Pour la toiture, on reporte la somme des déperditions de Q2.1, soit $496{,}8+256{,}2$. Avec le coefficient $U_B$ arrondi à 0,14 W/(m²·K), le DR1 corrigé obtient 752,9 W/K. La part arrondie à 18,39 % est la même.
 
 **Les menuiseries et les planchers représentent ensemble 74,11 % des pertes par les parois.** Les menuiseries cumulent 1 132 m² et des coefficients élevés, de 1,41 à 1,69 W/(m²·K). Pour les planchers, le seul repère C couvre 4 375 m² et contribue pour 1 225 W/K.
 
@@ -114,16 +116,16 @@ Pour chaque orientation, on multiplie le flux solaire surfacique de janvier par 
 
 $$A_{\mathrm{sth}}=I_s S_{\text{vitrée}}$$
 
-| Orientation | Calcul du DR2 corrigé | Apport (W) |
+| Orientation | Calcul avec le DT5 | Apport (W) |
 |---|---:|---:|
 | Verticale sud | $84{,}5\times292$ | 24 674 |
 | Verticale est | $37\times208$ | 7 696 |
 | Verticale nord | $21{,}8\times274$ | 5 973,2 |
-| Verticale ouest | $37\times263$ | **9 731** |
+| Verticale ouest | $37{,}8\times263$ | **9 941,4** |
 | Horizontale | $57{,}7\times193$ | **11 136,1** |
-| **Total du DR2 corrigé** | | **59 210,3** |
+| **Total** | | **59 420,7** |
 
-Pour l’ouest, le DT5 donne **37,8 W/m²** en zone H2, tandis que le DR2 corrigé emploie 37 W/m². La lecture directe du DT5 conduit à 9 941,4 W à l’ouest et à **59 420,7 W au total**.
+En janvier, le DT5 donne 37,8 W/m² à l’ouest en zone H2. Le DR2 corrigé utilise 37 W/m², valeur de la ligne est, et obtient 9 731 W à l’ouest et 59 210,3 W au total.
 
 ### Q2.6
 #### Solution
@@ -132,7 +134,7 @@ La part solaire en pourcentage vaut
 
 $$p_{\mathrm{sol}}=100\,\frac{A_{\mathrm{sth,tot}}}{P_{\mathrm{tp}}}$$
 
-Avec les 59 210,3 W du DR2 corrigé rapportés à 146 029 W, on obtient **40,5 %**. Avec les 59 420,7 W du DT5, on obtient **40,7 %**. Les deux valeurs dépassent le tiers demandé. **L’exigence 1.2 est satisfaite en janvier.**
+Avec les 59 420,7 W calculés à partir du DT5 et les 146 029 W de Q2.4, on obtient **40,7 %**. Cette valeur dépasse le tiers demandé. **L’exigence 1.2 est satisfaite en janvier.** Le total du DR2 corrigé donne 40,5 %, ce qui mène à la même conclusion.
 
 ## Partie 3 — Comment répondre à la performance de l’objectif HQE sur la gestion de l’eau ?
 
@@ -299,22 +301,22 @@ $$V_2=L\,l\,h_2$$
 
 $$V_2=20{,}65\times11{,}98\times2{,}80\ \mathrm{m^3}$$
 
-On obtient **692,7 m³** au dixième. Le rideau tiré remplace le verre sur les 30 m² de la baie. Le DRS2 donne les surfaces de plâtre et de pin après doublage.
+On obtient **692,7 m³** au dixième. Le rideau masque les 30 m² de la baie. Le DTS3 demande de compter environ deux longueurs de tissu à cause des plis. Sur 2,50 m de hauteur, la surface développée du rideau vaut donc environ $2\times12\times2{,}50=60\ \mathrm{m^2}$. Le DRS2 donne les surfaces de plâtre et de pin après doublage.
 
 | Surface du DRS2 | $\alpha_i$ à 500 Hz | $A_i$ (m²) | $\alpha_i A_i$ (m²) |
 |---|---:|---:|---:|
-| Rideaux devant la baie | 0,50 | 30,0 | 15,0 |
+| Rideaux devant la baie | 0,50 | 60,0 | 30,0 |
 | Plâtre peint | 0,02 | 67,1 | 1,3 |
 | Panneaux en pin maritime | 0,60 | 85,7 | 51,4 |
 | Plancher bois | 0,07 | 247,4 | 17,3 |
 | Faux plafond acoustique | 0,30 | 247,4 | 74,2 |
-| **Somme des contributions arrondies** | | | **159,2** |
+| **Total calculé avant arrondi des contributions** | | | **174,3** |
 
 $$T_{r,2}=0{,}161\,\frac{V_2}{A_{\mathrm{eq},2}}$$
 
-$$T_{r,2}\simeq 0{,}161\,\frac{692{,}7}{159{,}2}\ \mathrm s$$
+$$T_{r,2}\simeq 0{,}161\,\frac{692{,}7}{174{,}3}\ \mathrm s$$
 
-**Le temps final de 0,70 s à 500 Hz respecte le maximum de 1 s fixé par le DTS3.** Le volume de 692 m³ indiqué sur le DRS2 corrigé conduit au même temps au centième.
+**Le temps final de 0,64 s à 500 Hz respecte le maximum de 1 s fixé par le DTS3.** Le DRS2 corrigé utilise la surface projetée de la baie, soit 30 m². Avec cette convention, l’aire d’absorption équivalente est d’environ 159,3 m² et le temps final vaut 0,70 s.
 
 ### QA.3
 #### Solution
@@ -343,7 +345,7 @@ $$\boxed{R_w=63\ \mathrm{dB}}$$
 ### QB.1
 #### Solution
 
-L’emprise du bassin extérieur est le produit de sa longueur par sa largeur, soit $50\times12{,}5$ ou **625 m²**. Pour le calcul du DRS3, l’acier pris en compte est celui du fond horizontal. Pour chaque élément d’épaisseur ou de profondeur moyenne $e_i$,
+L’emprise du bassin extérieur est le produit de sa longueur par sa largeur, soit $50\times12{,}5$ ou **625 m²**. Le DRS3 corrigé modélise l’acier par la tôle du fond horizontal, de même emprise que la dalle. Pour chaque élément d’épaisseur ou de profondeur moyenne $e_i$,
 
 $$V_i=S e_i$$
 
@@ -442,4 +444,4 @@ On obtient environ 29,49 N/cm², en dessous des 30 N/cm² admissibles. **La larg
 
 Huit cibles HQE atteignent au moins le niveau « performant » pour sept requises. Les apports solaires de janvier couvrent plus du tiers des pertes thermiques. La zone 1 peut stocker puis évacuer le ruissellement de la crue étudiée en moins d’une journée. Les débits d’air, la vitesse dans les gaines et les deux indicateurs relatifs à l’eau respectent les exigences vérifiées.
 
-Dans la salle polyvalente, les traitements ramènent la réverbération de **4,08 s à 0,70 s** et la paroi atteint **63 dB** d’affaiblissement estimé. Pour le bassin extérieur, les **70 cm** prévus pour la semelle dépassent les **68,8 cm** nécessaires dans le modèle de calcul.
+Dans la salle polyvalente, les traitements ramènent la réverbération de **4,08 s à 0,64 s** avec la surface développée du rideau et la paroi atteint **63 dB** d’affaiblissement estimé. Pour le bassin extérieur, les **70 cm** prévus pour la semelle dépassent les **68,8 cm** nécessaires dans le modèle de calcul.

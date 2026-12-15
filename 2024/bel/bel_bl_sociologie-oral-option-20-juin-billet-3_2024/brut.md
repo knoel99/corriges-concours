@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 À l’oral de sociologie à option de l’ENS, le billet invite à choisir un seul des deux sujets. Le premier porte sur le travail collectif d’éducation et sur ses effets. Le second interroge les conditions d’une réfutation en sociologie. Chaque intitulé donne lieu à un exposé autonome.
@@ -38,7 +40,7 @@ Les trajectoires restent diverses au sein d’un même milieu. Dans *Tableaux de
 
 * * *
 
-Il faut « tout un village » parce que l’entretien de la vie quotidienne comme les apprentissages reposent sur des interdépendances entre proches, institutions et enfants eux-mêmes. La façon dont ce travail se partage détermine qui dispose de temps, qui fixe les règles et quels apprentissages portent leurs fruits. **L’éducation est collective dans ses conditions, et ses effets varient selon l’accès aux ressources et l’autorité que chaque milieu peut exercer ou faire reconnaître.**
+Il faut « tout un village » parce que l’entretien de la vie quotidienne comme les apprentissages reposent sur des interdépendances entre proches, institutions et enfants eux-mêmes. La solidarité qu’appelle le proverbe reste partielle quand une seule personne doit coordonner tous les relais. La façon dont ce travail se partage détermine qui dispose de temps, qui fixe les règles et quels apprentissages portent leurs fruits. **L’éducation est collective dans ses conditions, et ses effets varient selon l’accès aux ressources et l’autorité que chaque milieu peut exercer ou faire reconnaître.**
 
 ## Sujet 2 — Comment prouver qu’une théorie sociologique est fausse ?
 
@@ -56,7 +58,7 @@ La valeur d’un contre-exemple dépend du type de proposition. Si une théorie 
 
 Une prédiction découle de la théorie jointe à des hypothèses sur les circonstances et sur la façon de mesurer le phénomène. En étudiant l’épreuve des théories physiques, Pierre Duhem formule ce problème dans *La Théorie physique. Son objet et sa structure* (1906). On retrouve cette difficulté en sociologie. Chez Durkheim, une appartenance confessionnelle peut servir d’indice de l’intégration. Il faut cependant examiner si elle traduit effectivement des différences de participation à la vie collective, et si le classement des décès est comparable entre les groupes. Un écart peut être lié en partie à des différences de composition par âge ou à des pratiques de déclaration. Des comparaisons au sein de contextes semblables et des mesures indépendantes de la participation collective permettent d’éprouver ces hypothèses. Une théorie gagne à être testée à partir de plusieurs observations dont la construction engage des hypothèses différentes.
 
-Le protocole est décisif lorsque la proposition est causale. Dans *The Mark of a Criminal Record* (2003), Devah Pager étudie à Milwaukee des candidatures à des postes d’entrée. Des enquêteurs jouent des candidats de qualifications comparables et alternent, au sein de paires, le rôle du candidat dont le dossier signale une condamnation antérieure. Les réponses favorables diminuent quand la candidature signale cette condamnation. L’expérience met en défaut la proposition selon laquelle, à dossier comparable, ce signal est sans effet sur l’accès à une première réponse favorable, pour les emplois et les candidatures étudiés. L’information portée au dossier varie indépendamment du parcours professionnel présenté, ce qui permet de lui attribuer l’écart observé à cette étape du recrutement.
+Le protocole est décisif lorsque la proposition est causale. Dans *The Mark of a Criminal Record* (2003), Devah Pager étudie à Milwaukee des candidatures à des postes d’entrée. Des enquêteurs jouent des candidats de qualifications comparables et alternent, au sein de paires, le rôle du candidat dont le dossier signale une condamnation antérieure. Les deux candidats déclarent la même durée d’expérience, l’un avec six mois de travail en prison, l’autre avec six mois d’intérim. Le premier profil reçoit moins souvent une réponse favorable. L’expérience met en défaut la proposition selon laquelle, à dossier comparable, ce signal est sans effet sur l’accès à une première réponse favorable, pour les emplois et les candidatures étudiés. Le test porte donc sur l’ensemble des indices du passé pénal et ne permet pas d’isoler l’effet de la seule déclaration de condamnation.
 
 Dans d’autres enquêtes, la comparaison porte sur le déroulement d’un processus. Une théorie peut faire d’un événement préalable une condition nécessaire à la formation d’un groupe. Des archives ou des observations concordantes établissant que certains groupes bien compris dans le domaine annoncé se sont formés avant cet événement mettraient cette proposition en défaut. La qualité de la chronologie et la comparabilité des cas y jouent un rôle analogue à celui du contrôle des mesures dans une enquête statistique. Ces démarches donnent du poids au démenti. Il reste à décider si celui-ci appelle l’abandon d’une proposition ou une révision de son domaine.
 
@@ -68,7 +70,7 @@ Un échec peut conduire à une théorie de portée plus circonscrite. Robert K. 
 
 * * *
 
-En sociologie, on peut donc établir la fausseté d’une proposition de portée définie à partir d’un contre-exemple fiable ou d’un ensemble de résultats incompatibles avec la régularité attendue. **La réfutation s’étend à l’explication lorsqu’elle en invalide une proposition centrale, après examen des mesures, des cas comparés et des interprétations concurrentes.** Le résultat peut imposer l’abandon du mécanisme invoqué ou conduire à formuler de nouvelles conditions, elles-mêmes soumises à l’enquête.
+En sociologie, un seul contre-exemple fiable suffit à réfuter une proposition universelle dans son domaine de validité. Pour une hypothèse probabiliste, des écarts répétés qui dépassent les fluctuations attendues peuvent justifier son rejet, avec un risque d’erreur. **La réfutation s’étend à l’explication lorsqu’elle en invalide une proposition centrale, après examen des mesures, des cas comparés et des interprétations concurrentes.** Le résultat peut imposer l’abandon du mécanisme invoqué ou conduire à formuler de nouvelles conditions, elles-mêmes soumises à l’enquête.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La métropole de Lyon doit traiter les eaux usées d’une population croissante. À la station de traitement des eaux usées (STEU) de la Feyssine, la méthanisation valorise les boues issues de l’épuration. La production de biogaz dépend notamment de la température du digesteur. Comment suivre cette température depuis la sonde jusqu’au poste de supervision ?
@@ -234,7 +236,7 @@ $$
 \begin{aligned}
 \Delta B &= B_{\text{sans}}-B_{\text{avec}} \\
 &= 391\,338\ \text{kg éq. CO}_2/\text{an} \\
-p &= \frac{\Delta B}{B_{\text{sans}}}\times 100 \\
+p &= \frac{\Delta B}{B_{\text{sans}}} \\
 &\approx \boxed{30{,}6\ \%}
 \end{aligned}
 $$
@@ -845,7 +847,7 @@ Le système surveille la température présente et ses variations. Une valeur en
 ### QC.1
 
 > [!INDICATION]
-> Identifier sur le DTS9 le dialogue avec chacune des deux tables de données. Regrouper les traitements effectués par le script entre la lecture et l’écriture.
+> Identifier sur le DTS9 le dialogue avec chacune des deux tables de données. Lire les commentaires des lignes 134 et 135 pour attribuer le calcul des variations et les tests d’alarme.
 
 #### Solution
 
@@ -854,11 +856,11 @@ Le script initialise les états à zéro puis demande l’historique des tempér
 | Ligne | Instruction Python | Messages | Rôle |
 |---|---|---|---|
 | 12 | `alarmes = [0, 0, 0, 0]` | 1 | Initialisation des quatre états |
-| 134 | `read_data_digesteur()` | 2 et 3 | Requête de lecture et retour des relevés de la dernière heure |
-| 135 | `check_alarms()` | 4, 5, 6, 7 et 8 | Calcul des variations et tests des quatre alarmes |
+| 134 | `read_data_digesteur()` | 2, 3 et 4 | Lecture des relevés de la dernière heure et calcul des variations de température |
+| 135 | `check_alarms()` | 5, 6, 7 et 8 | Tests et mise à jour des quatre alarmes |
 | 136 | `write_data_alarmes_digesteur()` | 9 | Écriture des états dans la table `alarmes_digesteur` |
 
-Le message 4 décrit le calcul des écarts sur 5 minutes et sur 1 heure. Les messages 5 à 8 correspondent successivement aux alarmes de température haute, de température basse, de variation sur 5 minutes et de variation sur 1 heure. Chaque cadre `opt` indique la condition à remplir pour que l’alarme correspondante passe à 1.
+Le commentaire de la ligne 134 lui attribue le calcul des écarts sur 5 minutes et sur 1 heure, qui correspond au message 4. Le barème rattache ce message à la ligne 135. Les messages 5 à 8 correspondent successivement aux alarmes de température haute, de température basse, de variation sur 5 minutes et de variation sur 1 heure. Chaque cadre `opt` indique la condition à remplir pour que l’alarme correspondante passe à 1.
 
 ### QC.2
 

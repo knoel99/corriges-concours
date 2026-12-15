@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du mardi 18 juin 2024 dure quatre heures. L’usage de la calculatrice et du dictionnaire est interdit. Le candidat traite un seul des trois sujets proposés. Les sujets 1 et 2 sont des dissertations. Le sujet 3 est une explication de texte dont le candidat indique l’option de rédaction au début de sa copie. Les deux options sont illustrées ci-dessous.
@@ -60,7 +62,7 @@ Dans le *Système des beaux-arts* (1920), Alain distingue la réalisation d’un
 
 Le travail de l’artiste dépend aussi de conditions qu’il n’a pas fixées à lui seul. En 1937, le gouvernement de la République espagnole commande à Pablo Picasso une œuvre pour son pavillon à l’Exposition internationale de Paris. Le lieu et la destination de l’œuvre sont déjà définis. Picasso choisit de travailler sur le bombardement de Guernica et élabore une peinture à partir de cet événement. Dans ce cas, les conditions de la commande déterminent une partie du travail. Le sujet et la réponse formelle engagent les décisions du peintre. L’indépendance de l’artiste s’exerce donc à l’intérieur de conditions matérielles et sociales qui lui sont en partie données.
 
-Le caractère imprévisible de la forme et l’existence de contraintes mettent à l’épreuve la maîtrise de l’artiste. Elles permettent aussi d’observer la manière dont il choisit au cours du travail.
+Le caractère imprévisible de la forme et l’existence de contraintes mettent à l’épreuve la maîtrise de l’artiste. Ces deux limites permettent aussi d’observer la manière dont il choisit au cours du travail.
 
 * * *
 
@@ -84,7 +86,7 @@ Kant éclaire ce point dans la *Critique de la faculté de juger* (1790). Le gé
 
 #### Solution
 
-Sans loi commune, chacun peut faire de ce qui lui plaît ou de ce qui l’avantage la seule règle de sa conduite. Aucun être humain ne possède de naissance la connaissance de ce qui est utile à la vie en société. Même celui qui acquiert cette connaissance peut céder à ses intérêts. Si deux personnes désirent la même chose, la force peut alors décider de laquelle s’en emparera. La comparaison avec « les bêtes les plus sauvages » désigne ce règne des appétits et des rapports de force. Se donner des lois et les suivre permet aux êtres humains de régler leurs actes selon une règle commune qui continue de valoir lorsque leurs désirs s’opposent.
+Sans loi commune, chacun peut faire de ce qui lui plaît ou de ce qui l’avantage la seule règle de sa conduite. Aucun être humain ne possède de naissance la connaissance de ce qui est utile à la vie en société. Même celui qui acquiert cette connaissance peut céder à ses intérêts. Si deux personnes désirent la même chose, la force peut alors décider laquelle des deux s’en emparera. La comparaison avec les « bêtes les plus sauvages » désigne ce règne des appétits et des rapports de force. Se donner des lois et les suivre permet aux êtres humains de régler leurs actes selon une règle commune qui continue de valoir lorsque leurs désirs s’opposent.
 
 ### Q2
 
@@ -120,9 +122,9 @@ Pourquoi les êtres humains doivent-ils se donner des lois et vivre conformémen
 
 Platon commence par poser la nécessité de se donner des lois et de s’y conformer. Il annonce deux difficultés, qui concernent la connaissance de ce qui est bon pour la société puis la volonté et la capacité de le faire durablement.
 
-Le passage ouvert par « Car en premier lieu » traite de la première difficulté. Il est difficile de comprendre que la politique doit viser le bien général. Platon en donne la raison en montrant que le bien général rassemble la société, ce qui assure aussi les conditions du bien particulier.
+Le passage ouvert par « Car en premier lieu » traite de la première difficulté. Il est difficile de comprendre que la politique doit viser le bien général. Platon justifie cette priorité en montrant que le bien général rassemble la société, ce qui assure aussi les conditions du bien particulier.
 
-Avec « En second lieu », il accorde par hypothèse qu’un gouvernant ait compris cette priorité. S’il exerce un pouvoir absolu et sans comptes à rendre, sa compréhension du principe ne lui garantit pas qu’il y restera fidèle toute sa vie. La fin, introduite par « En fait », explique cette défaillance. La recherche du plaisir, la fuite de la douleur et le désir d’avoir plus que les autres obscurcissent le jugement. C’est ainsi que la conduite du gouvernant peut faire le malheur du gouvernant lui-même et celui de la société.
+Avec « En second lieu », il accorde par hypothèse qu’un gouvernant ait compris cette priorité. S’il exerçait un pouvoir absolu sans avoir de comptes à rendre, ce gouvernant ne pourrait rester fidèle à ce principe toute sa vie. La fin, introduite par « En fait », explique cette défaillance. La recherche du plaisir, la fuite de la douleur et le désir d’avoir plus que les autres obscurcissent le jugement. C’est ainsi que la conduite du gouvernant peut faire le malheur du gouvernant lui-même et celui de la société.
 
 ### Q3
 
@@ -166,7 +168,7 @@ Platon introduit la première raison par « Car en premier lieu ». L’« art p
 
 * * *
 
-Dans le deuxième moment, Platon examine le cas qui semble le plus favorable. Il suppose un gouvernant assez habile pour reconnaître que le bien commun doit prévaloir. Ce gouvernant a cependant un pouvoir absolu et agit « sans rendre aucun compte ». La difficulté porte alors sur sa fidélité à ce qu’il sait, et Platon la mesure à l’échelle d’une vie entière. Une décision qui lui coûte ou qui le prive d’un avantage lui donne l’occasion de faire passer son intérêt en premier. S’il possède aussi le pouvoir de décider seul, il dispose des moyens de suivre cette préférence. L’hypothèse permet ainsi de distinguer la capacité de juger justement et la constance dans l’exécution de ce jugement.
+Dans le deuxième moment, Platon examine le cas qui semble le plus favorable. Il suppose un gouvernant assez habile pour reconnaître que le bien commun doit prévaloir. Ce gouvernant a cependant un pouvoir absolu et agit « sans rendre aucun compte ». Selon Platon, même en sachant ce qui est juste, il ne pourrait faire passer le bien commun avant son intérêt particulier toute sa vie. Une décision qui lui coûte ou qui le prive d’un avantage lui donne l’occasion de faire passer son intérêt en premier. S’il possède aussi le pouvoir de décider seul, il dispose des moyens de suivre cette préférence. L’hypothèse permet ainsi de distinguer la capacité de juger justement et la constance dans l’exécution de ce jugement.
 
 * * *
 

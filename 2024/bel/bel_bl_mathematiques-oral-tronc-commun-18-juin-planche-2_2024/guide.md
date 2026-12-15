@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Les deux exercices de cette planche sont indépendants. Le premier mobilise la récurrence, les théorèmes de convergence des suites et les comparaisons. Le second utilise les noyaux, les sommes directes et les bases de vecteurs propres pour démontrer une diagonalisabilité.

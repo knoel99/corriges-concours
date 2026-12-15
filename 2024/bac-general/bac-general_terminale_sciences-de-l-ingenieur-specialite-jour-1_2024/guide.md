@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 dure quatre heures, avec une copie par partie. La partie sciences de l’ingénieur vaut 20 points, a un coefficient de 12 et une durée indicative de trois heures. La partie sciences physiques vaut 20 points, a un coefficient de 4 et une durée indicative d’une heure. Les documents réponses DR1 à DR3 sont à rendre avec la première copie. L’usage d’une calculatrice en mode examen ou d’une calculatrice sans mémoire de type collège est autorisé.
@@ -33,7 +35,7 @@ L’exigence **1.1 « Masse de la personne soulevée »** impose **150 kg au max
 > Entourer mentalement l’ensemble $S$ et repérer, dans le texte, les actions dont l’origine est extérieure à cet ensemble.
 
 > [!INDICATION]
-> Dans chaque torseur, lire le signe de la résultante selon $\vec y$. Faire partir la flèche du point indiqué.
+> Repérer dans chaque torseur la direction de la résultante. Pour déterminer le sens des réactions, se demander si le sol peut tirer les pieds vers lui. Faire partir chaque flèche du point indiqué.
 
 #### Solution
 
@@ -277,7 +279,7 @@ $$t_{\mathrm{total}}=t_{\text{montée complète}}+t_{\mathrm{descente}}$$
 
 $$\boxed{t_{\mathrm{total}}\simeq55\,\mathrm s}$$
 
-L’intervalle d’une minute donné par l’exigence 1.3 représente $60\,\mathrm s$. Le cycle s’achève environ $5\,\mathrm s$ avant l’échéance. **Sa durée est compatible avec l’intervalle annoncé à mi-charge.**
+Si la minute de l’exigence 1.3 est comptée du début d’un cycle au début du suivant, il reste environ $5\,\mathrm s$ après la descente. **La cadence d’un cycle par minute est donc compatible avec les durées mesurées à mi-charge.** Si l’intervalle désigne un temps de repos après la descente, il faudrait connaître la date du démarrage suivant pour le vérifier.
 
 ### Q1.13
 
@@ -405,7 +407,7 @@ Pour les deux lignes à compléter, le calcul à partir de $U_{\mathrm{batt}}/3$
 | 20 % | $795{,}989\ldots$ | **795** |
 
 > [!PIEGE]
-> Arrondir $795{,}989\ldots$ avant d’en prendre la partie entière peut faire changer de code. Le DR3 mélange aussi les conventions. Ses trois exemples se retrouvent en utilisant les tensions déjà tronquées. À 20 %, partir de $3{,}88\,\mathrm V$ donne le code 794. Le seuil 795 imprimé dans le programme s’obtient avec le calcul à pleine précision.
+> Arrondir $795{,}989\ldots$ avant d’en prendre la partie entière peut faire changer de code. Le DR3 mélange aussi les conventions. Ses trois exemples se retrouvent en utilisant les tensions déjà tronquées. À 20 %, partir de $3{,}88\,\mathrm V$ donne $N_{\text{calculé}}=794{,}624$, soit le code 794. Le seuil 795 imprimé dans le programme s’obtient avec le calcul à pleine précision.
 
 ### Q1.18
 
@@ -474,7 +476,15 @@ montee = (
 
 - **3.1 — Condition de mise en marche.** La variable `montage_correct` est vraie quand les quatre pieds et les deux demi-dossiers sont tous détectés. L’équation de montée exige cette variable et les voyants de la figure 3 signalent l’assemblage correct. La condition de montage est donc prise en compte.
 - **3.2 — Arrêt d’urgence.** Le retrait du cordon met `cordon_urgence` à faux, ce qui rend `montee` fausse même si une commande reste appuyée. La fonction d’arrêt est ainsi vérifiée pour la montée commandée par l’équation.
-- **4.3 — Indication du niveau de charge.** La combinaison du pont diviseur, du CAN et du programme fournit cinq niveaux à LED vertes et un clignotement rouge au seuil bas. Sur le DR3, le rouge clignote pour les codes entiers inférieurs ou égaux à 784. Le scénario demande le rouge dès 10 % et l’exigence de la figure 4 formule une limite strictement inférieure à 10 %. Le calcul à pleine précision donne un code 785 à la tension de 10 %, qui allume encore une LED verte dans le programme fourni. **Les états d’affichage demandés sont disponibles. Leur correspondance exacte aux pourcentages dépend du choix de calibration des seuils.**
+- **4.3 — Indication du niveau de charge.** La combinaison du pont diviseur, du CAN et du programme fournit cinq niveaux à LED vertes et un clignotement rouge au seuil bas. Sur le DR3, le rouge clignote pour les codes entiers inférieurs ou égaux à 784. Le scénario demande le rouge dès 10 % et l’exigence de la figure 4 formule une limite strictement inférieure à 10 %.
+
+Avec la tension $U_{\mathrm{batt}}/3$ non tronquée, on peut tester directement les seuils du programme.
+
+- À 80 %, le code 853 dépasse 851. Cinq LED vertes s’allument au lieu de quatre.
+- À 40 %, le code 816 dépasse 815. Trois LED vertes s’allument au lieu de deux.
+- À 10 %, le code 785 dépasse 784. Une LED verte reste allumée et la LED rouge reste éteinte.
+
+**Les états d’affichage demandés sont disponibles, mais les seuils imprimés ne reproduisent pas exactement le scénario de la page 15 à ces trois bornes.**
 
 ## Partie 2 — Sciences physiques
 

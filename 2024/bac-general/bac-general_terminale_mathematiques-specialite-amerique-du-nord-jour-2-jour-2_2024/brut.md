@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord jour 2, jour 2 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Amérique du Nord, jour 2 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 

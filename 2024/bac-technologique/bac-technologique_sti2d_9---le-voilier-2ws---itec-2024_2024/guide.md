@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 9 - Le voilier 2WS - ITEC 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 9 - Le voilier 2WS - ITEC 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -110,7 +112,7 @@ $$
 \boxed{P_\mathrm{arbre} \approx 2{,}5\ \mathrm{kW}}
 $$
 
-En assimilant la puissance mécanique du moteur à celle transmise sur l'arbre de l'hélice, **le moteur de 2,5 kW couvre tout juste le besoin estimé dans les conditions calmes du DTR3**. L'écart éventuel entre les deux valeurs est trop faible pour être résolu par le graphique. Des pertes de transmission augmenteraient la puissance à fournir par le moteur pour le même point de fonctionnement.
+À 680 tr/min, on obtient environ 2,49 kW avec 35 N·m. Une lecture de 35,5 N·m, également compatible avec le graphique, donnerait environ 2,53 kW. **Les courbes ne permettent donc pas de garantir que les 2,5 kW du moteur suffisent à 2,5 m/s en eau calme**, même en supposant la transmission sans pertes. Des pertes de transmission augmenteraient la puissance à fournir par le moteur pour le même point de fonctionnement.
 
 > [!PIEGE]
 > Le produit $Tv$ correspond à la puissance utile d'avancement de la coque. Le produit $C\omega$ donne la puissance sur l'arbre, à comparer aux 2,5 kW du moteur dans le modèle retenu.

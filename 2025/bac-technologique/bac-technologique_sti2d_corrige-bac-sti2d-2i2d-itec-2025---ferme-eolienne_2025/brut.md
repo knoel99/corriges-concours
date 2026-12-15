@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de 2I2D du 18 juin 2025 porte sur un projet de ferme éolienne en Auvergne-Rhône-Alpes. Elle dure **4 heures** et comporte **45 questions** réparties en deux études indépendantes.
@@ -593,7 +595,7 @@ $$
 
 **Le vérin convient pour la course et l’effort de rentrée étudiés.** Sa course de 950 mm dépasse les 920 mm requis. En rentrée, l’effort de 100,1 kN dépasse les 80 kN de référence tout en restant sous la limite de 110 kN.
 
-Si la limite de 110 kN s’applique aussi en sortie, il faut contrôler la poussée. À la pleine pression de 250 bar, sa valeur théorique serait
+Le plafond de 110 kN fixé par l’énoncé concerne aussi la sortie de tige. À la pleine pression de 250 bar, la poussée théorique vaut
 
 $$
 \begin{aligned}
@@ -603,7 +605,7 @@ F_1 &= pS_1\\
 \end{aligned}
 $$
 
-**La validation dans les deux sens suppose alors de limiter l’effort en sortie à 110 kN.** La seule vérification en rentrée ne garantit pas ce plafond.
+La poussée théorique dépasse donc 110 kN. **Le choix du vérin pour les deux sens exige que l’effort en sortie soit limité à 110 kN.** Le schéma ne précise pas si cette limitation est assurée.
 
 ## Partie C — La liaison moyeu/pale résiste-t-elle à l’effort axial ?
 
@@ -689,4 +691,4 @@ $$
 
 Le projet à cinq éoliennes de 2,4 MW respecte la contrainte d’implantation et obtient le meilleur bilan d’impact. La production estimée par le facteur de charge équivaut à la consommation annuelle de **7 227 foyers** hors chauffage et eau chaude sanitaire. Avec l’hypothèse de vente de 25 000 MWh par an, l’investissement est récupéré en **9,2 ans**.
 
-Le mât satisfait au critère de flexion. Le profil conique économise **environ 20 % d’acier**. Le réseau et le codage permettent la surveillance prévue. Le rotor est de type rapide et respecte la limite de 300 km/h. Le vérin assure la course de 920 mm et l’effort en rentrée, sous la réserve indiquée en QB.9 pour la poussée. La liaison moyeu/pale est la plus sollicitée en position basse et respecte la limite de 1 000 kN.
+Le mât satisfait au critère de flexion. Le profil conique économise **environ 20 % d’acier**. Le réseau et le codage permettent la surveillance prévue. Le rotor est de type rapide et respecte la limite de 300 km/h. Le vérin assure la course de 920 mm et l’effort en rentrée. Sa validation pour les deux sens dépend de la limitation de l’effort en sortie. La liaison moyeu/pale est la plus sollicitée en position basse et respecte la limite de 1 000 kN.

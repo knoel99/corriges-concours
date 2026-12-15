@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Sur l’île d’El Hierro, cinq éoliennes alimentent un réseau isolé. Quand leur production dépasse la demande, une station de transfert d’énergie par pompage (STEP) remonte de l’eau vers un réservoir d’altitude. Cette eau peut ensuite redescendre en entraînant des turbines.
@@ -64,7 +66,7 @@ La marge se réduit à environ 10 714 m³. **Le volume estimé reste suffisant p
 
 #### Solution
 
-En turbinage, l’eau descend et entraîne l’arbre de l’alternateur. Le **DR1** se complète dans le sens suivant.
+En turbinage, l’eau en descente entraîne la turbine, qui fait tourner l’arbre de l’alternateur. Le **DR1** se complète dans le sens suivant.
 
 | Fonction | Constituant | Énergie en sortie |
 |---|---|---|
@@ -100,7 +102,9 @@ $$
 
 Un MWh vaut $3{,}6\times10^9\ \mathrm{J}$. Après conversion,
 
-$$\boxed{W_{p,\max}=269{,}775\ \mathrm{MWh}}$$
+$$
+\boxed{W_{p,\max}=269{,}775\ \mathrm{MWh}}
+$$
 
 ### Q2.3
 
@@ -167,9 +171,11 @@ Sur l’ensemble des deux années, le **maximum est en août 2024** et le **mini
 
 #### Solution
 
-Le DT5 distingue les productions diesel et éolienne. L’électricité restituée par la STEP provient d’une énergie déjà comptée. La part renouvelable à reporter au **DR2** vaut donc, en pourcentage,
+Le DT5 distingue les productions diesel et éolienne. L’électricité restituée par la STEP provient d’une énergie déjà comptée. La part renouvelable à reporter au **DR2** est donc le rapport suivant, exprimé en pourcentage dans le tableau.
 
-$$r=100\,\frac{E_{\text{éolien}}}{E_{\text{total}}}$$
+$$
+r=\frac{E_{\text{éolien}}}{E_{\text{total}}}
+$$
 
 | Période | Production totale (MWh) | Éolien (MWh) | Part renouvelable |
 |---|---:|---:|---:|
@@ -185,7 +191,9 @@ Juillet atteint le seuil de 80 %. Décembre reste en dessous et la part annuelle
 
 Le DT6 indique **956 g éq. CO₂/kWh pour le diesel** et **13 g éq. CO₂/kWh pour l’éolien**. Pour une énergie $E$ en MWh et une intensité carbone $i$ dans ces unités, la masse en tonnes vaut
 
-$$m=\frac{Ei}{1\,000}$$
+$$
+m=\frac{Ei}{1\,000}
+$$
 
 En effet, on multiplie par 1 000 pour passer aux kWh et on divise par un million pour convertir les grammes en tonnes. Avec les productions annuelles du DT5,
 
@@ -342,6 +350,8 @@ Sur le DT8, l’interface de l’éolienne 5 reliée au réseau **exploitant** p
 
 #### Solution
 
+Le DT1 prévoit jusqu’à 2 500 machines par réseau. Avec 11 bits d’hôte, on ne disposerait que de $2^{11}-2$, soit 2 046 adresses utilisables. Il faut au moins 12 bits d’hôte, comme le prévoit le préfixe `/20` du DT8.
+
 Le préfixe `/20` réserve 20 bits au réseau. Le masque binaire `11111111.11111111.11110000.00000000` vaut **`255.255.240.0`**. Les quatre bits de poids faible du troisième octet peuvent varier, ce qui donne les valeurs de 32 à 47.
 
 | Repère | Adresse IPv4 |
@@ -437,9 +447,13 @@ $$
 
 Le DTS1 indique d’abord le débit maximal, puis le débit minimal. Les valeurs unitaires sont
 
-$$\boxed{Q_{p,\min}=0{,}138\ \mathrm{m^3/s}}$$
+$$
+\boxed{Q_{p,\min}=0{,}138\ \mathrm{m^3/s}}
+$$
 
-$$\boxed{Q_{p,\max}=0{,}46\ \mathrm{m^3/s}}$$
+$$
+\boxed{Q_{p,\max}=0{,}46\ \mathrm{m^3/s}}
+$$
 
 Sur le DRS2, on trace l’horizontale à 660 m de colonne d’eau et les verticales aux deux débits. Les deux intersections se situent dans le domaine des **pompes centrifuges**.
 
@@ -507,10 +521,10 @@ En traction, la batterie alimente le moteur par l’intermédiaire du modulateur
 
 | Fonction technique | Composant | Puissance en sortie |
 |---|---|---|
-| Alimenter | Batterie | Électrique |
-| Moduler | Modulateur | Électrique modulée |
-| Convertir | Moteur | Mécanique de rotation |
-| Transmettre et adapter | Réducteur | Mécanique de rotation adaptée |
+| Alimenter | (batterie) | Électrique |
+| Moduler | (modulateur) | Électrique modulée |
+| Convertir | (moteur) | Mécanique de rotation |
+| Transmettre et adapter | (réducteur) | Mécanique de rotation adaptée |
 
 ### QB.2
 
@@ -541,9 +555,10 @@ Sur le DTS2, les 123,3 Ah relevés à 30 s correspondent à une décharge interm
 
 $$
 \begin{aligned}
-\mathrm{DoD}_{\text{trajet}} &= 100\,\frac{Q_0-Q_{\text{fin}}}{Q_0}\\
-&\approx 100\,\frac{0{,}4}{123{,}5}\\
-&\approx 0{,}32\ \%
+\mathrm{DoD}_{\text{trajet}} &= \frac{Q_0-Q_{\text{fin}}}{Q_0}\\
+&\approx \frac{0{,}4}{123{,}5}\\
+&\approx 0{,}0032\\
+&= 0{,}32\ \%
 \end{aligned}
 $$
 
@@ -551,7 +566,9 @@ La charge utilisable est de $0{,}80\times123{,}5$, soit 98,8 Ah. À raison de 0,
 
 Avant la récupération, la charge descend jusqu’à environ 122,9 Ah, soit un prélèvement maximal de 0,6 Ah. Pour respecter la limite à tout instant du trajet numéro $n$,
 
-$$(n-1)\times0{,}4+0{,}6\leq 98{,}8$$
+$$
+(n-1)\times0{,}4+0{,}6\leq 98{,}8
+$$
 
 Avec ces lectures au dixième d’Ah, on obtient **246 trajets complets** sans franchissement temporaire, soit un ordre de grandeur de **250 trajets**. Le graphique ne permet pas de garantir le résultat à un trajet près.
 
@@ -561,9 +578,13 @@ Avec ces lectures au dixième d’Ah, on obtient **246 trajets complets** sans f
 
 On relève $N$ sur la courbe de vitesse moteur du DTS2. Les conversions à appliquer sont
 
-$$\Omega=\frac{2\pi N}{60}$$
+$$
+\Omega=\frac{2\pi N}{60}
+$$
 
-$$P_{\text{méca}}\ (\mathrm{kW})=\frac{C\Omega}{1\,000}$$
+$$
+P_{\text{méca}}\ (\mathrm{kW})=\frac{C\Omega}{1\,000}
+$$
 
 Le tableau du **DRS4** conserve les points 1 et 3 fournis. Comme dans ces deux colonnes, on garde la partie entière de la vitesse en rad/s avant de calculer la puissance.
 
@@ -611,16 +632,16 @@ Les axes sont inversés entre les deux documents. Les points du quadrant Q4 du D
 
 #### Solution
 
-Pendant la **décélération avec freinage récupératif**, les roues entraînent la machine. Le couple résistant et le courant de batterie deviennent négatifs. La machine fonctionne en générateur et recharge la batterie.
+Pendant la **décélération avec freinage récupératif**, les roues entraînent la machine. Le couple devient négatif alors que la vitesse de rotation reste positive. La puissance mécanique $C\Omega$ est donc négative et la machine fonctionne en générateur. Le courant de batterie négatif indique une recharge.
 
 | DRS5 | 0 à 10 s | 10 à 55 s | 55 à 90 s | 90 à 100 s |
 |---|:---:|:---:|:---:|:---:|
 | Batterie | $\rule{1.4em}{0.2em}$ | $\textcolor{red}{\rule{6.3em}{0.2em}}$ | $\textcolor{green}{\rule{4.9em}{0.2em}}$ | $\rule{1.4em}{0.2em}$ |
 | État | Repos | Décharge | Recharge | Repos |
 | Motorisation | $\rule{1.4em}{0.2em}$ | $\textcolor{red}{\rule{6.3em}{0.2em}}$ | $\textcolor{green}{\rule{4.9em}{0.2em}}$ | $\rule{1.4em}{0.2em}$ |
-| Mode | Inactive | Moteur | Générateur | Inactive |
+| Mode | Inactive | Moteur | Générateur | Activité faible, puis arrêt |
 
-Sur les deux lignes, le **rouge** correspond à la traction et le **vert** à la récupération. Les traits noirs repèrent les intervalles de courant nul ou négligeable. Les limites sont approximatives. La vitesse commence à baisser vers 50 s, le courant change de signe vers 55 s et le véhicule s’immobilise vers 93 s.
+Sur les deux lignes, le **rouge** correspond à la traction et le **vert** à la récupération. Les traits noirs repèrent les intervalles où les échanges d’énergie sont nuls ou négligeables. Les limites sont approximatives. La vitesse commence à baisser vers 50 s, le courant change de signe vers 55 s et le véhicule s’immobilise vers 93 s.
 
 ## Bilan
 

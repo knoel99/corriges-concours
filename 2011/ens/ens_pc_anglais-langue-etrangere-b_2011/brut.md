@@ -1,0 +1,53 @@
+# ENS PC — Anglais (langue étrangère B) 2011 · Corrigé
+
+*Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
+
+**Rédaction** · GPT-6.3 Astra Ultra standard
+
+## Présentation du sujet
+
+L’épreuve de deux heures, commune aux ENS de Paris et de Cachan, comprend une version française d’un article d’Ian Sample sur le voyage vers Mars (15 points) et une question d’expression écrite en anglais (5 points).
+
+**Problématique** — À quelles conditions un voyage vers une autre planète peut-il profiter à ceux qui restent sur Terre ?
+
+## Version
+
+### Q1
+
+#### Solution
+
+**Pourquoi vous devriez éviter de tomber enceinte en route pour Mars**
+
+L’Agence spatiale européenne et l’équipage de la mission la plus insolite qu’elle ait jamais entreprise ont vécu aujourd’hui un moment décisif. À 10 heures, heure britannique, trois hommes en combinaison spatiale ont franchi non sans peine un sas et ont, pour la première fois, posé le pied sur une étendue de sable rouge parsemée de rochers. On aurait dit Mars. Enfin, un peu. Ce sol d’un autre monde n’était pourtant qu’un bout de terrain de la taille d’un court de tennis, dans un hangar à Moscou.
+
+Voilà donc la mission *Mars500* à mi-parcours. Il s’agit d’une simulation très élaborée d’un aller-retour entre la Terre et la planète rouge. Grâce à cette mission, […] les scientifiques espèrent se faire une idée de la façon dont les voyageurs de l’espace vont, eh bien, supporter le voyage, une fois confinés à bord et propulsés pour de bon vers Mars. Ayez une pensée pour les membres de l’équipage. Ils sont enfermés pour 520 jours dans la réplique d’un vaisseau spatial et n’ont que leurs coéquipiers pour leur tenir compagnie. […]
+
+Dans son étude, Tore Straume, responsable des sciences de la vie au centre de recherche Ames de la NASA, en Californie, a examiné les effets des rayonnements sur le cerveau, l’organisme et le déroulement de la grossesse. Pour résumer à très gros traits les conclusions de l’équipe, il ne semble guère indiqué de faire des enfants en route pour Mars. Faire l’amour, c’est une autre affaire.
+
+Straume et ses collègues se sont penchés sur le problème du rayonnement cosmique. Privés de la protection du champ magnétique terrestre, les voyageurs de l’espace baigneraient dans un rayonnement de forte intensité tout au long du trajet vers Mars, qui durerait huit mois avec les moyens techniques actuels. Ces particules de haute énergie brisent les molécules d’ADN et augmenteraient vraisemblablement la fréquence des cancers. Mais le rayonnement pourrait aussi provoquer des lésions génétiques si graves que les enfants naîtraient stériles, concluent les scientifiques. La seule bonne nouvelle, c’est qu’il y a sur la planète assez de régolithe, autrement dit de terre martienne, pour construire dès l’arrivée des abris contre les rayonnements.
+
+« Sur Mars, on devrait pouvoir protéger le fœtus en utilisant le régolithe disponible sur place pour faire écran. En revanche, il serait difficile d’assurer au fœtus la protection nécessaire pendant le trajet », écrivent les auteurs. L’un des problèmes, c’est que les matériaux qui servent de bouclier sont si denses et si lourds que tout vaisseau spatial conçu pour protéger son équipage des rayonnements aurait bien du mal à décoller.
+
+Ian Sample, texte adapté d’un article paru dans *The Guardian* le 14 février 2011.
+
+## Question
+
+*Do you believe that travelling to other planets such as Mars can be useful to mankind?*
+
+### Q2
+
+#### Solution
+
+The first person to find evidence of past life on Mars might never leave Earth. It could be a scientist examining a rock brought back from the planet. I believe such journeys can benefit us all, since even a tiny fossil could settle the age-old question of whether life has ever existed beyond Earth.
+
+But do we need to send people to collect the rocks? If we knew exactly where to look, I would send a robot. There would be little point in exposing a crew to months of cosmic radiation just to collect samples from sites chosen in advance.
+
+The trouble is that we may only discover which sites matter once we get there. Imagine a geologist who spots a thin band of sediment in a cliff face. She could follow it along the valley, test a hunch and change her plans on the spot, without waiting for instructions from Earth. That narrow strip might turn out to be part of an ancient lake bed, a promising place to look for traces of life. Such freedom to pursue an unexpected lead could justify the extra risk and expense of sending a crew.
+
+I would insist, though, that the samples be shared with laboratories around the world. What one team takes for a fossil, another might recognise as a pattern left by growing crystals. The scientist who settles the question might well come from a country that could never afford to launch a spacecraft.
+
+## Bilan
+
+Sur Mars, le régolithe pourrait servir de bouclier. Pour le voyage, il faudrait emporter de quoi faire écran, au risque de compromettre le décollage.
+
+**Une mission habitée peut servir l’humanité si le jugement des explorateurs sur le terrain justifie le risque pris et si les chercheurs du monde entier ont accès aux échantillons.**

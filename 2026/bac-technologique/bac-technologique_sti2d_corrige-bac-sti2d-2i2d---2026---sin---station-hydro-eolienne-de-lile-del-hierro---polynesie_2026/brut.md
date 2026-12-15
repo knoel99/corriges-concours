@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À El Hierro, les éoliennes alimentent le réseau et, en cas d’excédent, les pompes qui remontent l’eau dans un réservoir. Lorsque le vent faiblit, la station de transfert d’énergie par pompage (STEP) restitue de l’électricité en turbinant cette eau.
@@ -52,7 +54,7 @@ La marge est encore d’environ **10 714 m³**. Dans ce modèle, **l’exigence 
 | Distribuer | Conduite forcée | Hydraulique |
 | Convertir | Turbine | Mécanique de rotation |
 | Convertir | Alternateur | Électrique |
-| Transmettre | Réseau électrique | Électrique, vers les usagers |
+| Transmettre | Réseau électrique | Fin de la chaîne du DR1 |
 
 ### Q2.2
 #### Solution
@@ -333,7 +335,7 @@ Dans la capture, la suite des trois champs de vent est `30113 22165 31128`. Le D
 ### QA.6
 #### Solution
 
-**DRS2 — Fonction de calcul.** L’arctangente est ici exprimée en degrés et l’affectation à `direction` arrondit au degré le plus proche.
+**DRS2 — Fonction de calcul.** L’arctangente est exprimée en degrés et `arrondir` donne l’entier le plus proche.
 
 ```text
 FONCTION Calcul
@@ -349,11 +351,11 @@ FONCTION Calcul
     V_NS ← (distance / T1 - distance / T2) / 2
     V_EW ← (distance / T3 - distance / T4) / 2
     vitesse ← racine(V_NS^2 + V_EW^2)
-    direction ← arctan(V_EW / V_NS)
+    direction ← arrondir(arctan(V_EW / V_NS))
 FIN FONCTION
 ```
 
-Avec les durées du DRS1, la fonction donne **13,8 m/s et 60°**.
+Avec les deux composantes positives du DRS1, la fonction donne **13,8 m/s et 60°**. Pour couvrir tous les quadrants, il faudrait aussi traiter les signes des composantes et le cas où `V_NS` est nul.
 
 ### QA.7
 #### Solution

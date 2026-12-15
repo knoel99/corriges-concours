@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La station de traitement des eaux usées (STEU) de la Feyssine doit soulager celle de Saint-Fons et valoriser les boues produites. La partie commune étudie le choix du procédé, le bilan carbone, la surveillance des personnels, la centrifugation et l’implantation d’une torchère. La partie ITEC porte sur le dégrilleur qui retient les déchets de plus de 5 cm à l’entrée de la station.
@@ -28,7 +30,7 @@ D’après le plan DT3, **le site satisfait aux quatre exigences d’implantatio
 
 - **Accès.** Le boulevard périphérique à deux fois deux voies permet l’accès des semi-remorques.
 - **Milieu récepteur.** Le Rhône borde le terrain et peut recevoir les eaux traitées.
-- **Collecte.** Le collecteur d’égout longe le site, ce qui facilite le raccordement. Une implantation en point bas favorise l’écoulement gravitaire.
+- **Collecte.** Le collecteur d’égout passe à proximité du site, ce qui facilite le raccordement. Une implantation en point bas favorise l’écoulement gravitaire.
 - **Environnement direct.** La station se trouve entre les parcs de la Feyssine et de Crépieux-Charmilles, à l’écart des habitations. Cela limite les nuisances pour les riverains.
 
 ### Q1.3
@@ -107,7 +109,7 @@ $$
 ### Q2.3
 #### Solution
 
-La production réinjectée évite des émissions comptées avec un signe négatif. À la ligne (4) du DR2, pour le type 2, on reporte **5 296 000 kWh par an** et l’impact suivant.
+La production réinjectée évite des émissions comptées avec un signe négatif. L’énergie réinjectée de 5 296 000 kWh par an figure déjà à la ligne (4) du DR2. Pour reporter l’impact du type 2, inscrire **1 059 200** après le signe moins imprimé dans la case.
 
 $$
 \begin{aligned}
@@ -178,7 +180,7 @@ On peut attribuer **`172.16.50.201`** à la borne n° 2. Cette adresse appartien
 ### Q3.3
 #### Solution
 
-La plage réservée offre 256 adresses pour les 150 bornes prévues. Leur couverture permet aux détecteurs multigaz portés par les agents de transmettre leurs mesures à la supervision. **Le suivi en temps réel des expositions aux gaz nocifs permet d’alerter rapidement les personnels en danger.**
+La plage réservée offre 256 adresses pour les 150 bornes installées. Leur couverture permet aux détecteurs multigaz portés par les agents de transmettre leurs mesures à la supervision. **Le suivi en temps réel des expositions aux gaz nocifs permet d’alerter rapidement les personnels en danger.**
 
 ## Partie 4 — Comment justifier l’utilisation d’un séparateur de boues biologiques ?
 
@@ -533,7 +535,23 @@ $$
 
 Le palonnier (9) pivote autour de $C$ par rapport au bâti (1). **La trajectoire de $B$ est un arc du cercle de centre $C$ et de rayon $CB$.**
 
-Sur le DRS2, on trace ce cercle puis on prolonge la droite $(AB)$ au-delà de $B$. Le second point d’intersection est $B'$, car la tige est sortie en position ouverte. La corde $BB'$ mesure environ 45 mm sur le dessin, à 2 mm près. À l’échelle 1:3, la course réelle vaut
+Sur le DRS2, on trace ce cercle puis on prolonge la droite $(AB)$ au-delà de $B$. Le second point d’intersection est $B'$, car la tige est sortie en position ouverte.
+
+Tracé schématique du DRS2, hors échelle.
+
+```text
+                        .-----------.
+                     .-'             '-.
+                    /                   \
+                   |          C          |
+                   |          ●          |
+                    \                   /
+A ●------------------●-----------------●---------- (AB)
+                     B \             / B'
+                        '-----------'
+```
+
+La corde $BB'$ mesure environ 45 mm sur le dessin, à 2 mm près. À l’échelle 1:3, la course réelle vaut
 
 $$
 \begin{aligned}

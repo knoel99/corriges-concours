@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du mardi 18 juin 2024 dure quatre heures. L’énoncé propose deux dissertations et une explication de texte. Le candidat choisit un seul sujet. Pour le texte de Platon, il choisit aussi une manière de rédiger et indique au début de sa copie « option n°1 » ou « option n°2 ». La calculatrice et le dictionnaire sont interdits. L’énoncé ne fixe aucune longueur chiffrée.
@@ -191,7 +193,7 @@ L’ordre du plan suit la difficulté soulevée par le mot « maître ». On ét
 
 - **II.1 — L’exécution peut faire surgir l’idée.** Dans le *Système des beaux-arts*, Alain compare l’exécution selon un modèle déterminé et l’invention qui se poursuit pendant l’exécution. Dans le portrait, une ombre peut faire apparaître l’expression qu’une esquisse laissait vague. Le peintre a alors une raison de reprendre les zones voisines. Le mot « modèle » désigne ici une forme déjà conçue avec assez de précision pour guider les opérations. Le contraste porte sur deux façons de travailler qu’une même personne peut connaître à différents moments de son activité.
 - **II.2 — Le travail se déroule dans un cadre en partie donné.** *Guernica* est lié à la commande du gouvernement de la République espagnole pour son pavillon à l’Exposition internationale à Paris en 1937. La destination est définie avant l’achèvement de la toile. Le bombardement auquel Picasso réagit et la commande font partie des circonstances à partir desquelles il choisit le sujet et construit la composition. L’exemple montre jusqu’où les conditions d’une œuvre peuvent dépendre de décisions et d’événements extérieurs à l’artiste.
-- *Transition.* Les contraintes expliquent pourquoi le résultat ne procède pas entièrement d’un plan initial. Elles donnent aussi à l’artiste des situations dans lesquelles il doit évaluer et décider.
+- *Transition.* L’invention en cours de travail limite ce que l’artiste peut prévoir, tandis que la commande limite son indépendance. Comment exerce-t-il son jugement dans ces conditions ?
 
 #### Partie III — La maîtrise comme jugement et reprise de l’œuvre
 
@@ -322,7 +324,7 @@ Les deux termes qualifient ce qui doit guider le jugement de celui qui décide. 
 > Soulignez les expressions qui annoncent un nouveau mouvement. Cherchez de quoi parle chaque mouvement et ce qu’il permet de démontrer.
 
 > [!INDICATION]
-> Dans le second mouvement, relevez ce que l’auteur accorde par hypothèse. Pourquoi le fait d’accorder ce point rend-il l’argument plus fort ?
+> Dans le passage introduit par « En second lieu », relevez ce que l’auteur accorde par hypothèse. Pourquoi le fait d’accorder ce point rend-il l’argument plus fort ?
 
 #### Solution
 
@@ -341,7 +343,7 @@ Il est aussi possible de présenter cette dernière explication comme un quatri�
 
 #### Solution
 
-**Une vie humaine commune exige des lois effectivement suivies parce que le bien général est difficile à connaître et que même celui qui le connaît peut cesser de le faire passer au premier rang.** Dans le cas d’un gouvernant absolu, rien dans sa fonction ne l’oblige à rendre compte des décisions qu’il prend sous l’influence de ses intérêts. La règle commune apporte un principe de stabilité. L’exigence de s’y conformer rappelle que sa seule existence écrite serait insuffisante.
+**Une vie humaine commune exige des lois effectivement suivies parce que le bien général est difficile à connaître et que même un gouvernant éclairé, s’il échappait à tout contrôle, ne pourrait le faire passer au premier rang toute sa vie.** Dans le cas d’un gouvernant absolu, rien dans sa fonction ne l’oblige à rendre compte des décisions qu’il prend sous l’influence de ses intérêts. La règle commune apporte un principe de stabilité. L’exigence de s’y conformer rappelle que sa seule existence écrite serait insuffisante.
 
 > [!METHODE]
 > Distinguez la question, l’idée principale et le chemin de l’argumentation. Une bonne synthèse reformule la thèse avec ses raisons décisives. La présentation des étapes explique comment le texte fait passer de l’une aux autres.
@@ -406,7 +408,7 @@ Platon introduit la première raison par « Car en premier lieu ». L’« art p
 
 * * *
 
-Dans le deuxième moment, Platon examine le cas qui semble le plus favorable. Il suppose un gouvernant assez habile pour reconnaître que le bien commun doit prévaloir. Ce gouvernant a cependant un pouvoir absolu et agit « sans rendre aucun compte ». La difficulté porte alors sur sa fidélité à ce qu’il sait, et Platon la mesure à l’échelle d’une vie entière. Une décision qui lui coûte ou qui le prive d’un avantage lui donne l’occasion de faire passer son intérêt en premier. S’il possède aussi le pouvoir de décider seul, il dispose des moyens de suivre cette préférence. L’hypothèse permet ainsi de distinguer la capacité de juger justement et la constance dans l’exécution de ce jugement.
+Dans le deuxième moment, Platon examine le cas qui semble le plus favorable. Il suppose un gouvernant assez habile pour reconnaître que le bien commun doit prévaloir. Ce gouvernant a cependant un pouvoir absolu et agit « sans rendre aucun compte ». Selon Platon, même en sachant ce qui est juste, il ne pourrait faire passer le bien commun avant son intérêt particulier toute sa vie. Une décision qui lui coûte ou qui le prive d’un avantage lui donne l’occasion de faire passer son intérêt en premier. S’il possède aussi le pouvoir de décider seul, il dispose des moyens de suivre cette préférence. L’hypothèse permet ainsi de distinguer la capacité de juger justement et la constance dans l’exécution de ce jugement.
 
 * * *
 

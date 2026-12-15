@@ -1,8 +1,10 @@
-# BTS CIM — e4 bts cim — gant bionique 2025 3 2025 · Corrigé
+# BTS CIM — Épreuve E4, Gant bionique, session 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -249,39 +251,20 @@ $$
 
 #### Solution
 
-Le TD3 exige désormais au moins 6 200 tr/min sous un couple de 3 mN·m. Pour établir le tableau du DR2 avec les données du DT13, on applique les trois critères suivants au point demandé.
+Le TD3 exige désormais au moins 6 200 tr/min sous un couple de 3 mN·m. La tension nominale doit être au plus de 15 V et le couple demandé doit rester inférieur à $C_d/2$. La vitesse en charge doit atteindre 6 200 tr/min et dépasser $N_0/2$.
 
-$$
-\begin{aligned}
-U_m &\leq 15\,\mathrm{V} \\
-3\,\mathrm{mN\,m} &< \frac{C_d}{2} \\
-6\,200\,\mathrm{tr/min} &> \frac{N_0}{2}.
-\end{aligned}
-$$
-
-| Moteur | Tension | $C_d/2$ en mN·m et critère de couple | $N_0/2$ en tr/min | Critère de vitesse |
-|---|---|---:|---:|:---:|
-| SR 1016 012 | 12 V, oui | 1,16 — non | 7 050 | Non |
-| CXR 1741 | 12 V, oui | 13,95 — oui | 3 800 | Oui |
-| CR 2657 012 | 12 V, oui | 139 — oui | 3 150 | Oui |
-| S/G 1624 012S | 12 V, oui | 2,115 — non | 6 500 | Non |
-
-Pour les deux moteurs admissibles, la droite couple-vitesse à tension nominale permet de contrôler la vitesse en charge.
+On estime la vitesse en charge par la droite couple-vitesse à tension nominale, à partir des données du DT13. Si le couple demandé dépasse $C_d$, le moteur ne peut pas atteindre ce point.
 
 $$
 N(C_m)\simeq N_0\left(1-\frac{C_m}{C_d}\right)
 $$
 
-À 3 mN·m, les vitesses calculées sont
-
-$$
-\begin{aligned}
-N_{\mathrm{CXR}} &\simeq 7\,600\left(1-\frac{3}{27{,}9}\right)\,\mathrm{tr/min} \\
-N_{\mathrm{CXR}} &\simeq 6\,780\,\mathrm{tr/min} \\
-N_{\mathrm{CR}} &\simeq 6\,300\left(1-\frac{3}{278}\right)\,\mathrm{tr/min} \\
-N_{\mathrm{CR}} &\simeq 6\,230\,\mathrm{tr/min}.
-\end{aligned}
-$$
+| Moteur | Tension | $C_d/2$ en mN·m et critère de couple | $N_0/2$ en tr/min | Vitesse estimée à 3 mN·m en tr/min | Critères de vitesse |
+|---|---|---:|---:|---:|:---:|
+| SR 1016 012 | 12 V, oui | 1,16 — non | 7 050 | Point inaccessible | Non |
+| CXR 1741 | 12 V, oui | 13,95 — oui | 3 800 | 6 780 | Oui |
+| CR 2657 012 | 12 V, oui | 139 — oui | 3 150 | 6 230 | Oui |
+| S/G 1624 012S | 12 V, oui | 2,115 — non | 6 500 | 3 780 | Non |
 
 Le CXR est plus compact (Ø 17 mm, longueur 41 mm contre Ø 26 mm, longueur 57 mm) et offre la plus grande marge de vitesse. **On choisit le Faulhaber 1741U012CXR.**
 
@@ -329,7 +312,7 @@ La tension nominale du moteur de 12 V est inférieure aux 36 V admissibles par l
 
 #### Solution
 
-**Proposition de montage sur DR3**, à reporter en coupe C-C à l’échelle 2/1, avec le support avant côté poulies. Les cotes ci-dessous sont réelles, en millimètres.
+La coupe C-C, la vue de bout et la coupe I-I du dessin d’ensemble figurent dans les éléments de correction. La variante ci-dessous utilise un palier arrière libre et des poulies fixées par vis de pression. La coupe de principe est à reporter sur DR3 à l’échelle 2/1, support avant côté poulies. Les cotes données sont celles des pièces, en millimètres. [Dessin d’ensemble, p. 6 des éléments de correction](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/18620/18620-elements-de-correction-e4-gant-bionique-2025.pdf#page=6)
 
 ```text
 Arrière                  Coupe C-C de principe                    Avant
@@ -347,8 +330,8 @@ Arrière                  Coupe C-C de principe                    Avant
 | Vis et roulements | Conserver les deux portées Ø 5 H7/p6 du DR3 pour les bagues intérieures. Usiner deux logements coaxiaux dans les supports. | À l’avant, immobiliser la bague intérieure sur la portée serrée avec arrêts axiaux minces et la bague extérieure entre épaulement et couvercle. À l’arrière, laisser coulisser axialement la bague extérieure dans un alésage glissant avec jeu en fond. |
 | Supports avant et arrière | Appuyer chaque flasque sur la face d’extrémité du tube. Un centrage court adapté au profil assure le positionnement transversal et angulaire. | Quatre vis autotaraudeuses par flasque, dans les canaux d’angle du profilé. Têtes en appui sur le flasque, trous de passage avec jeu. Pour un profilé en métal tendre, choisir le bout plat F du DT12. |
 | Moteur | Plaquer la face du moteur sur une platine solidaire du support avant. Centrer le bossage Ø 6 dans un alésage Ø 6 H7 (DT14). | Trois vis M1,6 à 120° sur le cercle Ø 10, engagement limité à la profondeur taraudée de 3,5 mm. Noyer les têtes côté poulie. Bloquer la platine après réglage de l’entraxe par lumières. |
-| Poulies et courroie | Monter la poulie de 21 dents sur l’arbre moteur Ø 2 et celle de 40 dents sur le bout réduit de vis estimé à Ø 3 sur DR3. Aligner les dentures dans le même plan. | Immobiliser chaque moyeu par vis de pression sur méplat, avec jeu entre les faces tournantes et le support. Courroie ouverte de 72 dents au pas de 1 mm, largeur 3 mm, entre les flasques des poulies (DT11). |
-| Écrou et crochet | Centrer l’écrou $5\times2$ du DT9, Ø 10 g6, longueur 14, dans un porte-écrou alésé Ø 10 H7. Engager une languette dans la rainure de longueur 8, de largeur 2 et de profondeur 1, avec jeu en fond. | Retenir les faces de l’écrou par épaulement et plaque annulaire. Relier la chape du porte-écrou au crochet par deux axes retenus dans ses perçages d’extrémité. Laisser un jeu de glissement dans la fente longitudinale du tube. |
+| Poulies et courroie | Emmancher avec un faible jeu de montage la poulie de 21 dents sur l’arbre moteur Ø 2 et celle de 40 dents sur le bout de vis Ø 3. Aligner les dentures dans le même plan. | Immobiliser chaque moyeu par vis de pression sur méplat, avec jeu entre les faces tournantes et le support. Courroie fermée de 72 dents au pas de 1 mm, largeur 3 mm, montée sans croisement entre les flasques des poulies (DT11). |
+| Écrou et crochet | Centrer l’écrou $5\times2$ du DT9, Ø 10 g6, longueur 14, dans un porte-écrou alésé Ø 10 H7. Engager une languette dans la rainure de longueur 8, de largeur 2 et de profondeur 1, avec jeu en fond. | Retenir les faces de l’écrou par épaulement et plaque annulaire. Dégager le pied du crochet au droit de l’écrou et placer les axes de la chape hors du volume balayé par la vis. Laisser un jeu de glissement dans la fente longitudinale du tube. |
 
 **Détails à reporter sur les vues locales.** Les coupes de principe suivantes distinguent les pièces qui reçoivent la poussée axiale et les pièces qui doivent rester libres.
 
@@ -370,14 +353,16 @@ Axe ─────────────── portée Ø 5 serrée ───
 
 Sur la vue en bout, les vis de fixation du tube sont décalées par rapport à C-C. Dans une coupe passant par un canal d’angle, représenter une tête en appui, la tige libre dans le flasque puis le filetage dans le profilé. Ne hachurer ni les vis coupées dans leur longueur ni les billes.
 
-Sur DR3, le diamètre du bout de vis représente environ trois cinquièmes de celui de la portée de 5 mm. Les références de poulies du DT11 correspondant au montage sont les suivantes.
+En coupe transversale au droit de l’écrou, le crochet débouche entre les deux lèvres de la fente. Le porte-écrou entoure l’écrou sous les lèvres. Ses oreilles remontent de part et d’autre du pied du crochet, qui est évidé pour dégager l’écrou. Reporter les deux axes dans les perçages d’extrémité du crochet, en avant et en arrière de cette coupe. Ils ne traversent ni l’écrou ni la vis.
+
+Le bout de vis Ø 3 se lit sur le dessin complété. Les références de poulies du DT11 correspondant au montage sont les suivantes.
 
 | Arbre | Référence | Diamètre extérieur (mm) | Longueur totale (mm) |
 |---|---|---:|---:|
 | Moteur | **6A18M021DF3002** | 6,5 | 11 |
 | Vis | **6A18M040DF3003** | 13 | 11 |
 
-Orienter les moyeux vers les supports en plaçant les vis de pression dans la zone de recouvrement avec les arbres. La fente du tube empêche la rotation du crochet et de l’écrou. Laisser le passage du crochet sur les 150 mm de course et dégager les pièces tournantes des couvercles.
+Orienter les moyeux vers les supports en plaçant les vis de pression dans la zone de recouvrement avec les arbres. Sur la vue de bout, tracer les deux brins tangents aux poulies, entre leurs flasques. La fente du tube empêche la rotation du crochet et de l’écrou. Vérifier le passage du crochet et du porte-écrou sur les 150 mm de course, ainsi que le jeu entre les pièces tournantes et les couvercles.
 
 ## Problématique 3 — Choisir la batterie en rapport avec l’autonomie indiquée dans le cahier des charges tout en minimisant l’encombrement
 
@@ -513,7 +498,7 @@ Les trois colonnes du DR4 se déduisent des lignes de marche et de freinage lent
 | MODE | X | 1 | X |
 | nSLEEP | 1 | 1 | 1 |
 
-À l’arrêt, on peut fixer PHASE à 1. Le freinage lent met les bornes du moteur au même potentiel, **sans placer le pont en haute impédance**.
+Le freinage lent met les deux bornes du moteur au même potentiel. La dernière ligne du DT16 comporte une coquille qui attribue aussi un freinage rapide à MODE = 1. La fiche constructeur donne MODE = 0 dans ce cas. PHASE est donc indifférent en freinage lent. Si l’on utilise le seul tableau imprimé, fixer PHASE à 1 dans la colonne « Arrêt » lève l’ambiguïté. [Table de commande du DRV8800](https://www.ti.com/lit/ds/symlink/drv8800.pdf?ts=1780067597204#page=13)
 
 ### Q29
 
@@ -541,24 +526,26 @@ $$
 
 #### Solution
 
-Le premier test strict est imprimé sur DR4. On complète les branches « non » par les seuils de 60 %, 40 % et 20 % du TD7. Les codes de PORTB conservent la notation de l’énoncé.
+Le premier test strict est imprimé sur DR4. On complète les branches « non » par les seuils du TD7. Le dernier test est `NCAN > 735` pour que le code 736, associé à 20 %, allume une LED blanche. Les valeurs de PORTB ci-dessous sont écrites en décimal.
 
 ```text
 Lire NCAN
 Si NCAN > 828 alors
-    PORTB ← $15
+    PORTB ← 15
 Sinon si NCAN > 796 alors
-    PORTB ← $7
+    PORTB ← 7
 Sinon si NCAN > 767 alors
-    PORTB ← $3
-Sinon si NCAN > 736 alors
-    PORTB ← $1
+    PORTB ← 3
+Sinon si NCAN > 735 alors
+    PORTB ← 1
 Sinon
-    PORTB ← $16
+    PORTB ← 16
 Fin si
 ```
 
-De gauche à droite, le DR4 commande successivement **4, 3, 2 puis 1 LED blanche**. La dernière branche allume **la LED rouge seule**. Avec les tests stricts de DR4, une égalité descend au palier inférieur. Si la LED rouge doit être réservée aux charges strictement inférieures à 20 %, le dernier test devient `NCAN > 735` pour inclure 736 dans le palier à une LED blanche.
+De gauche à droite, le DR4 commande successivement **4, 3, 2 puis 1 LED blanche**. La dernière branche allume **la LED rouge seule**. Les égalités à 40 %, 60 % et 80 % vont au palier inférieur. Les éléments de correction utilisent 736 dans le dernier test, ce qui allume aussi le rouge à 20 %.
+
+Sur DR4, recopier les étiquettes `$15`, `$7`, `$3`, `$1`, `$16` du TD7. Si le préfixe `$` indique l’hexadécimal dans un programme, les masques de quatre LED blanches et de la LED rouge seule s’écrivent respectivement `$0F` et `$10`.
 
 ## 5.2 — Acquisition de la force de serrage
 

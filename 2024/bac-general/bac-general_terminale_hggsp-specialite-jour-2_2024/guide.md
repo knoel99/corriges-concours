@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 20 juin 2024 propose deux dissertations sans dossier documentaire. Le candidat en choisit **une seule**, indique son numéro sur sa copie et traite également **l’étude critique de document**, commune à tous. Chaque exercice vaut 10 points. L’épreuve dure quatre heures, sans calculatrice ni dictionnaire. Chaque plan ci-dessous est une proposition.
@@ -351,7 +353,7 @@ Le raisonnement part de la production du diagnostic et de sa traduction en objec
 ### Pièges à éviter
 
 > [!PIEGE]
-> Le texte présente une valeur cible et une projection conditionnelle. Gardez à la prévision de 2,8 °C la condition formulée par Guterres. Traitez également le pacte au G20 comme une proposition dont l’application reste à négocier.
+> Le texte présente une valeur cible et une projection conditionnelle. Associez la hausse de 2,8 °C à la condition formulée par Guterres aux l. 4–5. Traitez également le pacte au G20 comme une proposition dont l’application reste à négocier.
 
 > [!PIEGE]
 > Une liste d’acteurs laisse leur rôle inexpliqué. Partez d’une proposition du texte, précisez qui décide ou finance, puis indiquez de quoi dépend l’effet attendu. Pour les entreprises, attribuez précisément à l’orateur les accusations qu’il formule et limitez-les aux producteurs qu’il vise.

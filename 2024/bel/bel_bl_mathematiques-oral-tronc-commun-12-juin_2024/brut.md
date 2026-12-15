@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La planche du 12 juin de l’oral de l’ENS Paris, voie B/L, comprend deux exercices à présenter dans l’ordre de son choix. Le premier étudie une probabilité binomiale et sa limite par la loi faible des grands nombres. Le second porte sur les vecteurs propres et la diagonalisation à partir d’un modèle d’évolution de populations. L’énoncé prévoit 90 minutes de préparation et environ 30 minutes d’interrogation.
@@ -173,6 +175,8 @@ $$
 $$
 
 Ces colonnes forment une base propre de $A$, car elles sont associées aux quatre valeurs propres distinctes, dans l’ordre $(2,5,\tfrac12,4)$.
+
+Cette base montre que $3$ n’est pas une valeur propre de $A$. La matrice de la question (4) ne peut donc vérifier $Av=3v$ pour un vecteur non nul $v$. On traite ainsi la question (4) indépendamment des hypothèses initiales sur les populations.
 
 Soit $T$ la matrice qui échange les coordonnées 2 et 3. L’échange de ces deux lignes et de ces deux colonnes de $A$ donne $A'$, donc
 

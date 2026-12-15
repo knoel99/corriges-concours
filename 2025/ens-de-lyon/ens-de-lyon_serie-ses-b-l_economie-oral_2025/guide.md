@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le fascicule d’oral de la série SES présente **21 dossiers d’économie indépendants**. Les repères Q1 à Q21 reprennent les numéros des sujets. Chacun se travaille séparément. Les solutions proposent une façon de mener l’exposé, suivie d’une question d’approfondissement pour s’entraîner à l’entretien.
@@ -16,13 +18,15 @@ Le fascicule d’oral de la série SES présente **21 dossiers d’économie ind
 | Les modèles et les méthodes | 7, 10, 13, 15 | Préciser les hypothèses et proposer une observation susceptible de les contredire |
 | L’organisation de la production | 21 | Distinguer autorité, contrôle et pouvoir effectif |
 
-**Préparer un exposé.** Le fascicule ne précise pas de durée. On peut consacrer un premier quart de la préparation à délimiter les termes et à trouver un exemple qui mette en difficulté la réponse spontanée. Garder environ la moitié pour développer deux ou trois mécanismes, chacun avec ses hypothèses. Utiliser le dernier quart pour vérifier les enchaînements, préparer la première et la dernière phrase et anticiper une objection. Les sujets 4, 9 et 19 se prêtent bien à un premier entraînement par des budgets chiffrés.
+**Préparer un exposé.** L’exposé dure au plus 15 minutes et l’entretien dure 15 minutes. Le jury attend une question économique précise, une argumentation qui articule mécanismes et faits, puis une conclusion de synthèse. [Rapport du jury 2025, p. 3–4](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=3)
 
-**Travailler avec les documents.** Quinze sujets n’annoncent aucune pièce. Pour les six autres, les pages d’économie donnent des références, parfois une légende ou un titre informatif. On peut préparer la lecture des pièces sans leur prêter de résultats. En Q16, le titre donne deux chiffres utilisables. Les exemples numériques ajoutés pour l’entraînement sont fictifs et ne reconstituent aucune série.
+On peut consacrer un premier quart de la préparation à délimiter les termes et à trouver un exemple qui mette en difficulté la réponse spontanée. Garder environ la moitié pour développer deux ou trois mécanismes, chacun avec ses hypothèses. Utiliser le dernier quart pour vérifier les enchaînements, préparer la première et la dernière phrase et anticiper une objection. Les sujets 4, 9 et 19 se prêtent bien à un premier entraînement par des budgets chiffrés.
+
+**Travailler avec les documents.** Quinze sujets n’annoncent aucune pièce. Pour les six autres, les pages d’économie donnent des références, parfois une légende ou un titre informatif. Les solutions complètent ces notices par les résultats vérifiables dans les publications originales. Les exemples fictifs sont signalés et servent à s’entraîner au calcul.
 
 ## Sujet 1 — Construction européenne et inégalités économiques.
 
-**Rappel de cours.** Un marché commun organise la circulation des biens et des facteurs. L’union monétaire va plus loin en partageant la monnaie et la politique monétaire. Les deux ensembles n’ont pas le même périmètre. Le niveau de vie est le revenu disponible par unité de consommation, après impôts directs et prestations.
+**Rappel de cours.** Un marché commun organise la libre circulation des biens, des services, des personnes et des capitaux. L’union monétaire va plus loin en partageant la monnaie et la politique monétaire. Les deux ensembles n’ont pas le même périmètre. Le niveau de vie est le revenu disponible par unité de consommation, après impôts directs et prestations.
 
 ### Q1
 
@@ -72,9 +76,9 @@ Le rapport entre les niveaux de vie moyens des pays A et B passe de la moitié a
 
 #### Solution
 
-Deux entrepreneuses détiennent chacune la totalité du capital de leur société. À bénéfice identique, l’une se verse un dividende et l’autre laisse les sommes en réserve. Leurs revenus personnels déclarés diffèrent, alors que la seconde conserve, à travers ses titres, un droit sur le bénéfice accumulé. Quelle contribution demander aux foyers qui concentrent les plus grandes fortunes si leur revenu imposable rend imparfaitement compte de leur capacité contributive ?
+Deux entrepreneuses détiennent chacune la totalité du capital de leur société. À bénéfice identique, l’une se verse un dividende et l’autre laisse les sommes en réserve. Leurs revenus personnels déclarés diffèrent, alors que, chez la seconde, la mise en réserve peut accroître la valeur des titres qu’elle détient. Quelle contribution demander aux foyers qui concentrent les plus grandes fortunes si leur revenu imposable rend imparfaitement compte de leur capacité contributive ?
 
-Le document du *Monde* du 6 juin 2023 porte sur la France en 2016. Il s’intéresse au dixième supérieur des foyers fiscaux classés selon le revenu fiscal ou le revenu économique. Être au sommet de la distribution du patrimoine ne garantit pas le même rang dans ces deux classements. Il faut distinguer trois opérations. On classe les foyers, on détermine les prélèvements qui leur sont imputés et on divise ces prélèvements par le revenu retenu. Intégrer au revenu économique la part des bénéfices non distribués qui revient à un actionnaire peut modifier son rang et abaisser son taux moyen à prélèvements donnés. Imputer aussi l’impôt sur les sociétés modifie le numérateur. La légende seule ne donne ni les taux ni le sens de leur évolution au sommet.
+Le document du *Monde* du 6 juin 2023 porte sur la France en 2016. Il s’intéresse au dixième supérieur des foyers fiscaux classés selon le revenu fiscal ou le revenu économique. Être au sommet de la distribution du patrimoine ne garantit pas le même rang dans ces deux classements. Il faut distinguer trois opérations. On classe les foyers, on détermine les prélèvements qui leur sont imputés et on divise ces prélèvements par le revenu retenu. Intégrer au revenu économique la part des bénéfices non distribués qui revient à un actionnaire peut modifier son rang et abaisser son taux moyen à prélèvements donnés. Imputer aussi l’impôt sur les sociétés modifie le numérateur. Dans l’étude citée par *Le Monde*, le taux d’imposition directe rapporté au revenu économique atteint environ 46 % au seuil d’entrée dans le groupe des 0,1 % de foyers au revenu économique le plus élevé en 2016. Il retombe à 26 % pour les 75 foyers tout en haut de ce classement. Le calcul impute aux actionnaires l’impôt payé sur les bénéfices des entreprises qu’ils contrôlent. Selon cette mesure, le taux moyen devient donc régressif au sommet. [Note de l’Institut des politiques publiques, juin 2023](https://www.ipp.eu/publication/note-ipp-n92-quels-impots-les-milliardaires-paient-ils/)
 
 Si la collectivité valorise davantage un euro supplémentaire pour un ménage modeste, redistribuer peut accroître le bien-être social. La concentration des ressources au sommet permet aussi de lever des recettes pour financer des services publics, dans la mesure où l’assiette réagit peu à la taxe. L’égalité devant l’impôt justifie de rapprocher le traitement de ressources économiquement comparables. Enfin, taxer la transmission de grandes fortunes peut réduire l’inégalité des chances. Le choix de l’instrument dépend de l’objectif privilégié.
 
@@ -111,17 +115,17 @@ On obtient 26 %. Les trois taux répondent à trois questions. Le dernier change
 
 #### Solution
 
-La pénurie d’un composant peu coûteux peut immobiliser une chaîne automobile entière. Sa part dans la valeur ajoutée mesure mal le coût de son indisponibilité. Le regain des politiques industrielles, ces interventions qui orientent la transformation du système productif, pose donc une question de critère. Quand le choix public de développer certaines capacités procure-t-il un gain collectif supérieur aux ressources engagées ?
+La pénurie d’un composant peu coûteux peut immobiliser une chaîne automobile entière. Le poids de la branche qui le fabrique dans la valeur ajoutée totale mesure mal le coût de son indisponibilité. Le regain des politiques industrielles, ces interventions qui orientent la transformation du système productif, pose donc une question de critère. Quand le choix public de développer certaines capacités procure-t-il un gain collectif supérieur aux ressources engagées ?
 
 Les grands programmes de l’après-guerre ont cherché à coordonner des investissements lourds. La place ensuite accordée à la concurrence et aux mesures générales de formation ou de recherche n’a pas fait disparaître les interventions sélectives. Avec les ruptures d’approvisionnement et la décarbonation, la sécurité des approvisionnements et les technologies propres reprennent une place explicite dans les choix publics. Le plan France 2030, lancé en 2021, soutient par exemple la production de véhicules électriques et la décarbonation de sites industriels.
 
-Le document annoncé sur les comptes nationaux de l’Insee pour 2024, en base 2020, invite à rapporter la valeur ajoutée des branches industrielles à celle de l’ensemble des branches. La valeur ajoutée retranche les consommations intermédiaires de la production. Externaliser l’informatique d’une usine peut déplacer de la valeur ajoutée vers les services sans réduire le nombre de machines. Une seule année, dont les montants ne sont pas reproduits, ne permet d’établir ni un recul en volume ni le succès d’une politique.
+Le document annoncé invite à comparer les valeurs ajoutées par branche en 2024. Les comptes de l’Insee en base 2020 reproduits par Agreste donnent 356,5 milliards d’euros pour l’industrie hors construction, sur 2 611,1 milliards pour l’ensemble des branches, soit environ 13,7 % à prix courants. La valeur ajoutée retranche les consommations intermédiaires de la production. Externaliser l’informatique d’une usine peut déplacer de la valeur ajoutée vers les services sans réduire le nombre de machines. Une seule année ne permet d’établir ni un recul en volume ni le succès d’une politique. [Agreste, *Mémento 2025*, p. 18](https://www.agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/MemSta2025/M%C3%A9mento%20France_2025.pdf#page=18)
 
 L’aide se justifie si une entreprise qui forme des techniciens ou expérimente un procédé transmet à ses concurrentes des connaissances qu’elle ne peut facturer. Elle investit alors trop peu au regard du rendement social. Dans les batteries, chacun peut aussi attendre les engagements des autres, du producteur de cellules au constructeur automobile. Des plateformes d’essai communes et des engagements de commande peuvent débloquer ces investissements complémentaires. Pour la sécurité, diversifier les fournisseurs ou constituer des stocks peut coûter moins cher que relocaliser toute la filière.
 
 La puissance publique connaît imparfaitement les technologies et risque de prolonger l’aide aux producteurs les mieux organisés. Il faut estimer ce que les investissements supplémentaires apportent en apprentissage, en émissions évitées et en continuité de production. Ces gains doivent couvrir le coût du financement et la valeur des autres usages possibles des ressources mobilisées. Des appels ouverts, des étapes vérifiables et une possibilité d’arrêt facilitent cette comparaison.
 
-**Le retour est gagnant si l’intervention crée des capacités socialement utiles qui auraient manqué sans elle.** Le montant des subventions et les emplois annoncés chez les bénéficiaires ne mesurent pas ce gain net.
+**Le retour est gagnant si les capacités supplémentaires créées procurent des bénéfices collectifs supérieurs au coût total de l’intervention.** Le montant des subventions et les emplois annoncés chez les bénéficiaires ne mesurent pas ce gain net.
 
 **À l’entretien — Comment lire un changement de poids industriel ?**
 
@@ -152,11 +156,11 @@ Dans un exemple fictif, une usine produit pour 100, consomme pour 40 d’intrant
 
 Un emploi peut accroître le revenu d’un ménage sans lui permettre de payer un logement proche du poste. Une augmentation du salaire brut peut aussi laisser peu de revenu disponible supplémentaire. Le mot « encore » oblige à examiner à la fois le gain de la reprise d’emploi, la rémunération de l’effort supplémentaire et leur évolution en pouvoir d’achat.
 
-Pour une reprise d’emploi, la bonne comparaison porte sur le même ménage avec et sans emploi. Au salaire net s’ajoutent les prestations conservées ou nouvelles, dont la prime d’activité en France. Il faut retrancher les prestations perdues, le supplément d’impôts directs et les frais supplémentaires de garde et de transport. Dans un exemple fictif, un salaire net de 1 200 euros par mois, une baisse nette des prestations de 350 euros et des frais nouveaux de 250 euros, à impôt inchangé, laissent **600 euros de gain mensuel**. Le temps de loisir ou de travail domestique sacrifié peut avoir lui aussi une valeur.
+Pour une reprise d’emploi, la bonne comparaison porte sur le même ménage avec et sans emploi. Au gain de salaire net s’ajoutent les prestations nouvelles ou en hausse, par exemple la prime d’activité si le ménage y devient éligible. Il faut retrancher les baisses ou pertes de prestations, le supplément d’impôts directs et les frais supplémentaires de garde et de transport. Les prestations inchangées s’annulent dans la comparaison. Dans un exemple fictif, un salaire net de 1 200 euros par mois, une baisse nette des prestations de 350 euros et des frais nouveaux de 250 euros, à impôt inchangé, laissent **600 euros de gain mensuel**. Le temps de loisir ou de travail domestique sacrifié peut avoir lui aussi une valeur.
 
 Pour un salarié déjà en poste, la question devient marginale. Si les prestations diminuent quand le salaire augmente, seule une fraction de la hausse reste disponible. Du côté de l’employeur, la diminution des allégements de cotisations au fil de la progression salariale peut renchérir une augmentation. Les deux mécanismes peuvent ainsi freiner les carrières près du bas de la distribution.
 
-Le temps change néanmoins la comparaison. Un premier emploi peut donner accès à une formation, à des droits à retraite et à des emplois ultérieurs mieux rémunérés. Inversement, un temps partiel subi et des contrats discontinus limitent le revenu annuel. En France, pendant la poussée inflationniste de 2022, les revalorisations automatiques du salaire minimum ont limité les pertes de pouvoir d’achat au bas de l’échelle. Les salaires immédiatement supérieurs ne bénéficient pas de la même indexation, d’où un risque de tassement de la hiérarchie salariale. Pour apprécier une dégradation, il faudrait comparer des budgets déflatés à situation familiale et durée du travail comparables. La référence à l’article de *La Croix* du 30 janvier 2024 sur les annonces de Gabriel Attal situe le débat politique. Le titre seul ne chiffre aucun gain.
+Le temps change néanmoins la comparaison. Un premier emploi peut donner accès à une formation, à des droits à retraite et à des emplois ultérieurs mieux rémunérés. Inversement, un temps partiel subi et des contrats discontinus limitent le revenu annuel. En France, pendant la poussée inflationniste de 2022, les revalorisations automatiques du salaire minimum ont limité les pertes de pouvoir d’achat au bas de l’échelle. Les salaires immédiatement supérieurs ne bénéficient pas de la même indexation, d’où un risque de tassement de la hiérarchie salariale. Pour apprécier une dégradation, il faudrait comparer des budgets déflatés à situation familiale et durée du travail comparables. La référence à l’article de *La Croix* du 30 janvier 2024 situe le débat politique. Dans sa déclaration de politique générale du même jour, Gabriel Attal annonce une réforme des allégements de cotisations pour rendre la progression au-delà du Smic moins coûteuse. Il s’agit d’une annonce, dont l’effet sur les budgets des ménages reste à évaluer. [Assemblée nationale, séance du 30 janvier 2024](https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024)
 
 **Le travail peut procurer un gain immédiat et différé tout en payant trop peu pour sortir de la pauvreté ou progresser.** Lisser le retrait des prestations, rendre la garde accessible et ouvrir des perspectives de qualification agissent sur trois obstacles distincts.
 
@@ -238,7 +242,7 @@ Lorsqu’une entreprise manque de clients et dispose de machines inutilisées, u
 
 Quand les postes vacants deviennent difficiles à pourvoir, les salaires progressent plus vite. Si les gains de productivité et une baisse des marges n’absorbent pas le surcoût, les entreprises relèvent leurs prix. La courbe de Phillips augmentée des anticipations, dans la lignée des travaux de Phelps et de Friedman, éclaire la limite d’une relance permanente. Si le chômage est maintenu sous le niveau compatible avec une inflation stable, les salariés finissent par intégrer la hausse des prix aux négociations suivantes. Entretenir l’écart par la demande seule risque alors d’exiger une inflation accélérée. Ce seuil de stabilité du taux d’inflation est incertain, dépend des institutions et peut laisser à l’écart des personnes prêtes à travailler.
 
-La coexistence de postes vacants et de chômeurs appelle d’autres réponses. Une formation adaptée aux postes vacants et le financement de modes de garde facilitent l’appariement, avec un coût budgétaire et des délais. L’activité partielle française en 2020 a permis de préserver des relations de travail pendant les fermetures. La maintenir indéfiniment dans des activités durablement déclinantes freinerait les réaffectations.
+La coexistence de postes vacants et de chômeurs appelle d’autres réponses. Une formation adaptée aux postes vacants et le financement de modes de garde facilitent l’appariement, avec un coût budgétaire et des délais. L’activité partielle française en 2020 a permis de préserver des relations de travail pendant les fermetures. La maintenir indéfiniment dans des activités durablement déclinantes freinerait les réaffectations. Une hausse de l’emploi portée par des contrats courts ou du temps partiel subi fait reculer le chômage mesuré tout en laissant des besoins d’heures et de stabilité insatisfaits.
 
 **Le coût du plein emploi dépend du chemin suivi.** Il est limité lorsque le soutien de la demande mobilise des ressources inutilisées et que l’offre peut suivre. Taux d’emploi, sous-emploi, salaires réels et stabilité des contrats permettent de vérifier que le recul du chômage ne s’achète pas par des sorties d’activité ou une précarité accrue.
 
@@ -273,9 +277,9 @@ Une personne choisit un trajet plus long pour accompagner un voisin. Est-elle ir
 
 Dans le modèle du consommateur, des préférences complètes permettent de comparer deux paniers et la transitivité assure la cohérence du classement. Sous les hypothèses usuelles de continuité, une fonction d’utilité représente cet ordre. Le consommateur choisit le panier le mieux classé parmi ceux que son revenu lui permet d’acquérir. L’utilité peut dépendre du bien-être d’autrui. Si le choix est intérieur et les préférences régulières, le taux auquel il accepte de substituer un bien à l’autre coïncide avec leur prix relatif.
 
-Cette représentation implique des restrictions observables. Supposons que l’optimum soit unique et que les préférences et l’information restent inchangées. Si un ménage choisit le panier A alors que B est accessible, il révèle qu’il préfère A à B. Choisir ensuite B dans un budget qui permet encore d’acheter A contredirait ce classement. En revanche, une issue malheureuse ne suffit pas à réfuter la rationalité. En situation de risque, un individu peut comparer les utilités des issues possibles pondérées par leurs probabilités. Une dépense de formation peut accroître cette espérance d’utilité au moment du choix, même si l’emploi espéré ne se matérialise pas.
+Cette représentation implique des restrictions observables. Supposons que l’optimum soit unique et que les préférences et l’information restent inchangées. Si un ménage choisit le panier A alors que B est accessible, il révèle qu’il préfère A à B. Choisir ensuite B dans un budget qui permet encore d’acheter A contredirait ce classement. En revanche, une issue malheureuse ne suffit pas à réfuter la rationalité. Dans le modèle de l’utilité espérée, un individu compare les sommes des utilités des issues possibles pondérées par leurs probabilités. Le classement des issues certaines ne suffit pas à déterminer ces sommes. Une dépense de formation peut accroître cette espérance d’utilité au moment du choix, même si l’emploi espéré ne se matérialise pas.
 
-Le classement de toutes les solutions suppose cependant des informations et des capacités de calcul coûteuses. Pour Herbert Simon, un individu peut fixer un seuil d’acceptabilité et interrompre sa recherche à la première option satisfaisante. L’ordre de découverte des logements disponibles influence alors la location choisie. D’autres observations touchent à la stabilité des préférences elles-mêmes. Les travaux de 1979 de Daniel Kahneman et Amos Tversky sur les choix risqués montrent l’importance d’un point de référence et la sensibilité particulière aux pertes.
+Le classement de toutes les solutions suppose cependant des informations et des capacités de calcul coûteuses. Pour Herbert Simon, un individu peut fixer un seuil d’acceptabilité et interrompre sa recherche à la première option satisfaisante. L’ordre de découverte des logements disponibles influence alors la location choisie. D’autres observations mettent à l’épreuve le modèle standard de l’utilité espérée. Les travaux de 1979 de Daniel Kahneman et Amos Tversky montrent que la façon de présenter une même issue comme un gain ou une perte par rapport à un point de référence peut modifier les choix risqués.
 
 Le mode de présentation des options peut aussi peser sur le choix. L’inscription automatique à un dispositif d’épargne, avec possibilité d’en sortir, peut modifier la participation à options finales identiques. Il faut alors départager coût de la démarche, inattention et interprétation de l’option par défaut comme un conseil.
 
@@ -309,7 +313,7 @@ Les deux achats épuisent le budget. Pourtant, chaque panier écarté est strict
 
 #### Solution
 
-Une cimenterie connaît ses fours et les procédés susceptibles de réduire ses émissions. Elle ne connaît pas à elle seule la valeur que la collectivité attribue à une tonne de carbone évitée. Lui revient-il de choisir les techniques, de fixer l’ambition environnementale et d’en supporter le coût ?
+Une cimenterie connaît ses fours et les procédés susceptibles de réduire ses émissions. Elle ne connaît pas à elle seule la valeur que la collectivité attribue à une tonne de CO₂ évitée. Lui revient-il de choisir les techniques, de fixer l’ambition environnementale et d’en supporter le coût ?
 
 L’entreprise décide de l’équipement, des matériaux, du dessin des produits et des relations avec ses fournisseurs. Ces choix engagent parfois plusieurs décennies d’émissions. Réduire les consommations d’énergie peut diminuer les coûts, tandis qu’un produit réparable peut attirer une nouvelle clientèle. Les salariés et les investisseurs peuvent aussi préférer une entreprise moins polluante. Anticiper un durcissement des normes évite enfin d’investir dans un équipement qui devrait fermer prématurément.
 
@@ -330,7 +334,7 @@ Deux usines fictives émettent chacune au moins deux tonnes. Sur les deux premi�
 | Une tonne chacune | 20 € | 80 € | 100 € |
 | Deux tonnes chez A | 40 € | 0 € | 40 € |
 
-Si chacune doit initialement éviter une tonne et que les quotas sont échangeables, un prix de 50 euros permet à A de vendre un quota à B en évitant une tonne de plus. A gagne 30 euros nets sur cette opération et B économise 30 euros. Le paiement du quota est un transfert. L’économie de ressources est de 60 euros. Il faut que la localisation des émissions soit indifférente pour le dommage considéré, ce qui convient mieux au carbone qu’à une pollution locale.
+Si chacune doit initialement éviter une tonne et que les quotas sont échangeables, un prix de 50 euros permet à A de vendre un quota à B en évitant une tonne de plus. A gagne 30 euros nets sur cette opération et B économise 30 euros. Le paiement du quota est un transfert. L’économie de ressources est de 60 euros. Il faut que la localisation des émissions soit indifférente pour le dommage considéré, ce qui convient aux émissions de CO₂, dont l’effet climatique est global.
 
 > [!PIEGE]
 > Un quota reçu gratuitement et revendable a un coût d’opportunité. L’utiliser prive l’entreprise du produit de sa vente. Séparer l’incitation à éviter une tonne de la distribution initiale de la valeur des quotas.
@@ -400,7 +404,7 @@ $$
 \widehat{\delta}=\Delta E_T-\Delta E_C.
 $$
 
-Dans un exemple fictif, l’emploi gagne deux unités en zone traitée et trois en zone témoin. La hausse observée dans la première correspond à un écart relatif de moins une unité. Interpréter ce résultat comme un effet causal suppose notamment des tendances parallèles sans réforme et l’absence d’effets de celle-ci sur le témoin. Ces nombres ne sont pas ceux de l’étude de Card et Krueger.
+Dans un exemple fictif, l’emploi gagne deux unités en zone traitée et trois en zone témoin. La double différence est de −1 unité d’emploi par établissement. Interpréter ce résultat comme un effet causal suppose notamment des tendances parallèles sans réforme et l’absence d’effets de celle-ci sur le témoin. Ces nombres ne sont pas ceux de l’étude de Card et Krueger.
 
 > [!PIEGE]
 > Des effectifs stables peuvent masquer une diminution des heures ou un remplacement de postes peu qualifiés. Avant de parler d’une contradiction entre études, vérifier si elles mesurent les personnes employées, les équivalents temps plein ou les heures totales.
@@ -425,7 +429,7 @@ Cette différence ne donne pas directement le montant des économies à voter. L
 
 Un effort brutal sur les achats publics ou sur les revenus des ménages qui consomment presque tout peut réduire fortement la demande. Les entreprises diminuent leur production, les recettes fiscales déçoivent et le PIB au dénominateur progresse moins. Ce multiplicateur est particulièrement préoccupant en période de sous-emploi, surtout si les partenaires européens consolident simultanément leurs budgets. Tout reporter laisse cependant s’accumuler les intérêts et expose à une correction tardive plus coûteuse.
 
-Je proposerais dès 2025 une programmation jusqu’en 2029 portant sur toutes les administrations. Elle engagerait d’abord la suppression progressive des dépenses fiscales et des subventions dont l’effet additionnel est faible, avec un calendrier d’extinction. Elle associerait un réexamen des achats publics à un élargissement des assiettes de prélèvement. Par exemple, remplacer un avantage fiscal sectoriel bénéficiant largement aux ménages aisés par un soutien ciblé aux ménages modestes dégagerait une recette nette si le transfert coûte moins que l’avantage supprimé. Les gains de gestion seraient comptés à mesure de leur réalisation. Entretien des infrastructures, formation et investissements à rendement social élevé seraient protégés pour préserver la croissance potentielle.
+Je proposerais dès 2025 une programmation jusqu’en 2029 portant sur toutes les administrations. Elle engagerait d’abord la suppression progressive des dépenses fiscales et des subventions dont l’effet additionnel est faible, avec un calendrier d’extinction. Elle associerait un réexamen des achats publics à un élargissement des assiettes de prélèvement. Par exemple, remplacer un avantage fiscal sectoriel bénéficiant largement aux ménages aisés par un soutien ciblé aux ménages modestes améliorerait le solde public, à comportements inchangés, si le transfert coûte moins que l’avantage supprimé. Les gains de gestion seraient comptés à mesure de leur réalisation. Entretien des infrastructures, formation et investissements à rendement social élevé seraient protégés pour préserver la croissance potentielle.
 
 Un suivi annuel comparerait le rendement observé au scénario initial. Un transfert de charge de l’État aux collectivités serait neutralisé dans le calcul des économies globales. En expansion, les recettes supplémentaires accéléreraient la réduction du déficit. En récession, laisser jouer temporairement les stabilisateurs automatiques limiterait l’amplification du choc, avec réexamen public des mesures restantes.
 
@@ -468,13 +472,15 @@ Le conflit est net quand des coûts fixes de recherche élevés semblent justifi
 
 La coordination industrielle peut aussi élargir la concurrence. Une infrastructure d’essai ouverte abaisse le coût d’entrée, un standard commun facilite le changement de fournisseur. En 2019, la Commission a autorisé des soutiens publics à un projet important d’intérêt européen commun sur les batteries. Une coopération sur la recherche peut diffuser des connaissances tout en laissant les entreprises fixer séparément leurs prix et se disputer les commandes.
 
-Les références à l’étude *Enseignements des politiques industrielles passées* de *Trésor-Éco* du 13 février 2025 et aux *Tendances de l’OCDE sur la concurrence 2023* invitent à distinguer les effets productifs des aides et l’exercice du contrôle concurrentiel. Sans l’extrait, on ne peut chiffrer ces effets. Une hausse du nombre de décisions peut tenir au renforcement des contrôles, indépendamment du degré de rivalité.
+Les deux publications citées éclairent cette articulation. Dans sa comparaison d’expériences historiques, la direction générale du Trésor associe la réussite de certains programmes à la mise en concurrence des entreprises et des techniques, à des débouchés repérés tôt et à des exigences de performance. Cette comparaison suggère des conditions de réussite. [Trésor-Éco, février 2025](https://www.tresor.economie.gouv.fr/Articles/2025/02/13/enseignements-des-politiques-industrielles-passees)
+
+L’OCDE mesure notamment l’activité des autorités de la concurrence. Parmi les juridictions de sa base CompStats, 182 décisions d’entente portent en 2021 sur des soumissions concertées, soit 34 % des décisions d’entente. La fréquence des décisions dépend des contrôles et de la détection des pratiques. Elle ne suffit donc pas à mesurer la rivalité sur les marchés. Le fascicule ne reproduit pas l’extrait constitué à partir de ces deux sources. [OCDE, *Tendances de l’OCDE sur la concurrence 2023*](https://www.oecd.org/fr/publications/tendances-de-l-ocde-sur-la-concurrence-2023_a6892327-fr.html)
 
 **Les deux politiques se complètent lorsque le soutien corrige un défaut précis de coordination et laisse les innovations concurrentes accéder au marché.** Il faut comparer la restriction de concurrence aux gains vérifiables et rechercher une solution moins restrictive, comme une recherche commune sans fusion.
 
 **À l’entretien — Comment savoir si la grande taille est nécessaire ?**
 
-Un gain d’échelle doit être mesuré par rapport à une solution réalisable sans la concentration. Si le coût de conception d’une plateforme est fixe, le répartir sur deux fois plus d’unités diminue son montant moyen par unité. Encore faut-il que les ventes réunies puissent effectivement utiliser la même plateforme. Si une licence croisée procure la même économie, il reste à justifier la disparition de deux offres commerciales indépendantes.
+Un gain d’échelle doit être mesuré par rapport à une solution réalisable sans la concentration. Si le coût de conception d’une plateforme est fixe, le répartir sur deux fois plus d’unités diminue son montant moyen par unité. Encore faut-il que les ventes réunies puissent effectivement utiliser la même plateforme. Si une licence croisée procure la même économie, il reste à justifier la perte de la rivalité entre les deux offres.
 
 | Question à instruire | Information utile |
 |---|---|
@@ -484,7 +490,7 @@ Un gain d’échelle doit être mesuré par rapport à une solution réalisable 
 | Le gain bénéficie-t-il à d’autres acteurs ? | Accès aux résultats, diffusion des procédés et prix proposés aux clients |
 
 > [!PIEGE]
-> Une subvention est un instrument, une dépense de recherche est un moyen et une amélioration de productivité est un résultat possible. Aucune des deux références indiquées ne fournit ici un tableau permettant de les relier. Éviter aussi d’assimiler position dominante et abus de cette position.
+> Une subvention est un instrument, une dépense de recherche est un moyen et une amélioration de productivité est un résultat possible. Le nombre de décisions des autorités de concurrence ne mesure pas le gain de productivité d’une aide. Éviter aussi d’assimiler position dominante et abus de cette position.
 
 ## Sujet 13 — Le concept d’équilibre en économie.
 
@@ -549,7 +555,7 @@ L’écart diminue à chaque tour. Cette stabilité résulte de la règle d’aj
 > Comparer ce que paient deux locataires, l’un installé et l’autre encore en recherche. Quels effets une moyenne des loyers signés peut-elle manquer ?
 
 > [!INDICATION]
-> Pour comparer les deux séries annoncées, choisir une date postérieure à la mesure et relever les deux loyers à cette date. Revenir ensuite à la période antérieure et examiner la composition des logements.
+> Pour comparer les deux séries, choisir une période postérieure à la mesure et relever les deux loyers moyens sur cette période. Revenir ensuite à la période antérieure et examiner la composition des logements.
 
 #### Solution
 
@@ -557,7 +563,7 @@ Un loyer peut augmenter moins vite grâce à une réglementation tout en continu
 
 Le logement est durable et immobile. Près des emplois, la rareté du foncier et les délais de construction rendent l’offre peu sensible au prix à court terme. Un loyer élevé peut exprimer cette rareté. D’autres mécanismes justifient une intervention pour améliorer l’allocation. Si un bailleur finance l’isolation alors que son locataire bénéficie des économies d’énergie, le bailleur risque de renoncer à des travaux pourtant rentables pour les deux pris ensemble. Un logement insalubre peut nuire à la santé du voisinage. Enfin, même sur un marché concurrentiel, les ressources d’une famille peuvent l’exclure d’un logement décent. Cet argument d’équité demeure distinct de celui des externalités.
 
-À Paris, l’encadrement réintroduit en juillet 2019 limite, pour les baux concernés et sous réserve des compléments admis, le loyer de base par référence à des logements comparables. Le document annoncé, tiré de l’évaluation du CESAER, du LéP, de SeLoger et de l’Apur (2025, p. 11), compare depuis 2018 le loyer mensuel moyen constaté et celui estimé sans mesure. À date identique, la différence entre le premier et le second estime l’effet si le scénario sans encadrement est crédible. Un écart négatif indiquerait une modération. La notice ne permet d’en lire ni le signe ni l’ampleur.
+À Paris, l’encadrement réintroduit en juillet 2019 limite, pour les baux concernés et sous réserve des compléments admis, le loyer de base par référence à des logements comparables. Le graphique du CESAER, du LéP, de SeLoger et de l’Apur compare les loyers mensuels moyens affichés dans les annonces parisiennes et ceux estimés sans encadrement. Entre le premier semestre 2018 et la dernière période observée, de juillet 2023 à juin 2024, le loyer moyen affiché a augmenté de 5,4 %, contre 14,8 % dans le scénario sans mesure. Sur cette dernière période, l’écart est de 141 euros par mois, soit 8,2 % du loyer contrefactuel. L’estimation compare Paris à huit villes sans dispositif équivalent. Elle suppose qu’en l’absence d’encadrement les loyers auraient suivi des tendances parallèles et que la mesure parisienne n’a pas d’effet sur les villes témoins. [Apur, juin 2025, p. 10–11](https://www.apur.org/sites/default/files/2025-06/16p276_impact_encadrement_loyers_paris_2024.pdf?openfile_analytics=18255#page=11)
 
 Quand un plafond est contraignant, la demande peut excéder l’offre. La sélection par les garanties, une baisse de l’entretien ou un retrait du parc locatif peuvent réduire le gain collectif. Si des bailleurs disposent d’un pouvoir de marché, une limitation modérée peut aussi comprimer des rentes sans retrait important. Il faut suivre à qualité comparable les annonces, les baux conclus et les délais de recherche.
 
@@ -567,20 +573,13 @@ Les aides personnelles améliorent la solvabilité mais risquent d’être capt�
 
 **À l’entretien — Comment commenter un écart malgré une hausse du loyer ?**
 
-Dans cet exemple entièrement fictif, les loyers sont mensuels et les logements de qualité constante.
-
-| Situation | Loyer observé | Loyer estimé sans mesure |
-|---|---|---|
-| Avant la mesure | 1 000 € | 1 000 € |
-| Après la mesure | 1 050 € | 1 100 € |
-
-Le loyer observé a augmenté de 50 euros. À la seconde date, il est pourtant inférieur de 50 euros au scénario sans mesure. L’écart relatif doit avoir pour dénominateur le loyer contrefactuel.
+Le graphique donne un loyer mensuel moyen de 1 499 euros au premier semestre 2018. De juillet 2023 à juin 2024, les annonces parisiennes affichent 1 580 euros en moyenne, tandis que l’étude estime à 1 721 euros le loyer moyen sans encadrement. À période identique, l’écart relatif doit avoir pour dénominateur le loyer contrefactuel.
 
 $$
 e=\frac{L_{\text{observé}}-L_{\text{sans mesure}}}{L_{\text{sans mesure}}}.
 $$
 
-On obtient environ −4,5 %. Le signe négatif vaut uniquement pour cet exemple. Pour Paris, il faudrait connaître la construction du témoin, vérifier la proximité des trajectoires avant juillet 2019 et examiner les chocs propres à Paris survenus ensuite. Un changement de surface moyenne ou le retrait des logements les plus chers peut modifier la moyenne sans que le loyer d’un même bien ne change.
+Le calcul donne environ −8,2 %, soit 141 euros de moins par mois que dans le scénario estimé sans encadrement. Pour apprécier cette estimation, vérifier la proximité des trajectoires de Paris et des villes témoins avant juillet 2019 et rechercher les chocs propres à Paris survenus ensuite. Un changement de surface moyenne ou le retrait des logements les plus chers peut modifier la moyenne sans que le loyer d’un même bien ne change.
 
 > [!METHODE]
 > Associer un indicateur de quantité à chaque indicateur de prix. Le nombre d’offres, leur durée de publication et les mises en location renseignent sur l’accès au marché. Séparer loyers demandés et loyers effectivement signés.
@@ -603,7 +602,7 @@ L’égalité comptable entre ressources et emplois a-t-elle le même statut que
 
 Une identité comptable est exacte par construction. Dans une économie fermée, l’épargne nationale réalisée est égale à l’investissement réalisé, variations de stocks comprises. Cette égalité ne dit pas si un désir d’épargner davantage finance une accumulation supplémentaire ou réduit l’activité et les revenus. Pour répondre, il faut ajouter des hypothèses sur les décisions et l’ajustement.
 
-La loi de la demande possède un contenu plus précis une fois isolés les mécanismes. À satisfaction constante, le renchérissement relatif d’un bien pousse le consommateur à le remplacer, lorsque c’est possible. À revenu monétaire donné, le même renchérissement réduit aussi le pouvoir d’achat. Pour un bien normal, les deux effets vont dans le même sens. Pour un bien inférieur occupant une grande part du budget, l’appauvrissement peut obliger à renoncer à des aliments coûteux et à acheter davantage de l’aliment de base qui a renchéri. C’est le cas limite d’un bien de Giffen. La portée de la loi dépend donc de ce que l’on tient constant.
+La loi de la demande possède un contenu plus précis une fois isolés les mécanismes. À satisfaction constante, le renchérissement relatif d’un bien pousse le consommateur à le remplacer, lorsque c’est possible. À revenu monétaire donné, le même renchérissement réduit aussi le pouvoir d’achat. Pour un bien normal, les deux effets vont dans le même sens. Pour un bien inférieur occupant une grande part du budget, l’appauvrissement peut obliger à renoncer à des aliments coûteux et à acheter davantage de l’aliment de base qui a renchéri. Lorsque cet effet de revenu l’emporte sur l’effet de substitution, la demande augmente avec le prix. C’est le cas d’un bien de Giffen. La portée de la loi dépend donc de ce que l’on tient constant.
 
 Une régularité statistique peut en outre changer de régime. La relation négative relevée par William Phillips en 1958 entre chômage et variation des salaires nominaux au Royaume-Uni ne fournit pas un menu permanent de couples inflation-chômage. Anticipations, règles d’indexation et chocs sur les coûts modifient les comportements. La critique de Robert Lucas en 1976 vise précisément la projection inchangée de relations estimées sous une politique quand on change les règles de cette politique.
 
@@ -636,7 +635,7 @@ Pour approcher la pente de la demande, on chercherait plutôt une variation du c
 
 En France, selon les *Informations rapides* de l’Insee du 13 juin 2025 (n° 144), l’indice des prix à la consommation (IPC) diminue de 0,1 % en mai par rapport à avril et augmente de 0,7 % par rapport à mai 2024. Ces deux comparaisons sont compatibles. L’inflation annuelle demeure positive. Après les tensions de 2022, le risque à apprécier au printemps 2025 est celui d’une nouvelle accélération générale et durable des prix.
 
-Le glissement annuel compare le niveau d’un indice à celui du même mois un an plus tôt. Il peut remonter même si les prix restent stables entre deux mois consécutifs, dès lors qu’ils avaient baissé entre ces deux mêmes mois l’année précédente. C’est un effet de base. L’indice d’inflation sous-jacente (ISJ) écarte notamment des prix volatils et administrés et neutralise certaines mesures fiscales. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. La notice de l’Insee annonce les trois séries mais ne livre pas les valeurs de ces deux dernières. La cible de 2 % de la Banque centrale européenne concerne l’indice harmonisé de la zone euro à moyen terme.
+Le glissement annuel compare le niveau d’un indice à celui du même mois un an plus tôt. Il peut remonter même si les prix restent stables entre deux mois consécutifs, dès lors qu’ils avaient baissé entre ces deux mêmes mois l’année précédente. C’est un effet de base. L’indice d’inflation sous-jacente (ISJ) écarte notamment des prix volatils et administrés et neutralise certaines mesures fiscales. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. En mai 2025, les glissements annuels ralentissent sur les trois séries françaises. L’IPC passe de +0,8 % en avril à +0,7 %, l’ISJ de +1,3 % à +1,1 % et l’IPCH d’environ +0,9 % à +0,6 %. L’inflation sous-jacente reste plus élevée que l’inflation d’ensemble. La cible de 2 % de la Banque centrale européenne concerne l’indice harmonisé de la zone euro à moyen terme. [Insee, graphique des glissements annuels](https://www.insee.fr/fr/statistiques/8584563)
 
 Un renchérissement de l’énergie importée augmente directement certaines dépenses et indirectement les coûts de transport et de fabrication. Si la hausse du prix de l’énergie ne se répète pas, sa contribution directe à l’inflation annuelle finit par s’effacer, même si le niveau des prix reste élevé. En revanche, des révisions répétées des salaires et des marges, facilitées par une demande soutenue et des anticipations de hausse, peuvent diffuser puis prolonger le choc. Une demande globale qui progresse plus vite que les capacités de production constitue un autre risque.
 
@@ -661,7 +660,7 @@ Pour illustrer le calcul, fixons l’indice de mai 2024 à 100 et traitons les t
 Pour détecter une diffusion du choc, on comparerait ensuite le glissement de l’indice d’ensemble à celui de l’indice sous-jacent et on regarderait les contributions des différents postes.
 
 > [!PIEGE]
-> L’inflation sous-jacente reste sensible aux effets indirects du coût de l’énergie. Une hausse persistante des coûts de transport peut atteindre les prix de produits retenus dans cet indice. Le titre fourni ne donne le glissement annuel ni de l’ISJ ni de l’IPCH.
+> L’inflation sous-jacente reste sensible aux effets indirects du coût de l’énergie. Une hausse persistante des coûts de transport peut atteindre les prix de produits retenus dans cet indice. Le graphique donne les glissements annuels des trois séries pour la France. Pour apprécier la cible de la BCE, il faut observer l’IPCH de l’ensemble de la zone euro.
 
 ## Sujet 17 — Ajustement par les prix ou ajustement par les quantités ?
 
@@ -734,7 +733,7 @@ Si $d$ tend vers zéro, la quantité offerte devient presque fixe. Si $d$ devien
 
 L’éclairage d’une rue et une place en classe sont tous deux accessibles sans paiement direct dans de nombreuses communes. Pourtant, éclairer un passant supplémentaire ne prive personne de lumière, tandis qu’accueillir un élève dans une classe pleine mobilise des moyens nouveaux. Quand le prix demandé à l’usager doit-il être nul ou très inférieur au coût de production ?
 
-Un bien collectif pur est non rival et non excluable. Si chacun espère bénéficier de l’éclairage payé par ses voisins, les contributions volontaires risquent de ne pas financer un projet dont les bénéfices cumulés dépassent le coût. Le financement obligatoire résout ce problème de passager clandestin. Une fois la rue éclairée, décourager un passant par un tarif ferait perdre un bénéfice pour une économie de ressources négligeable. La décision d’éclairer une rue supplémentaire doit toutefois comparer son coût aux avantages procurés à tous.
+Un bien collectif pur est non rival et non excluable. Si chacun espère bénéficier de l’éclairage payé par ses voisins, les contributions volontaires risquent de ne pas financer un projet dont les bénéfices cumulés dépassent le coût. Une fois le projet décidé, le financement obligatoire permet de réunir les contributions même si chacun espère laisser les autres payer. Une fois la rue éclairée, décourager un passant par un tarif ferait perdre un bénéfice pour une économie de ressources négligeable. La décision d’éclairer une rue supplémentaire doit toutefois comparer son coût aux avantages procurés à tous.
 
 L’enseignement présente une logique différente. Les compétences acquises bénéficient à l’élève, mais aussi à ses futurs collègues et à la collectivité. Les familles ne peuvent pas toujours emprunter sur les revenus futurs de l’enfant. Externalités positives, contrainte de crédit et égalité des chances justifient alors une prise en charge publique. Un avantage externe justifie une subvention dont l’ampleur dépend de cet avantage. La gratuité complète se défend particulièrement pour garantir l’accès à un socle commun. En France, la gratuité de l’enseignement primaire public instaurée en 1881 réduit ainsi le coût direct de la scolarisation, un an avant que l’instruction ne devienne obligatoire.
 
@@ -746,9 +745,9 @@ L’administration peut financer la prestation et en confier la production à un
 
 **À l’entretien — Pourquoi additionner les dispositions à payer pour un bien collectif ?**
 
-Imaginons que deux riverains attribuent respectivement une valeur de 35 et de 30 euros à une heure supplémentaire d’éclairage commun. Elle coûte 50 euros. Aucun des deux n’a intérêt à tout financer seul. Comme la même heure profite simultanément aux deux, le gain total atteint 65 euros et l’excédent collectif 15 euros. À contributions égales, chacun paierait 25 euros et y gagnerait. Chacun pourrait pourtant préférer laisser l’autre payer en dissimulant son intérêt.
+Imaginons que deux riverains attribuent respectivement une valeur de 35 et de 30 euros à une heure supplémentaire d’éclairage commun. Elle coûte 50 euros. Aucun des deux n’a intérêt à tout financer seul. Comme la même heure profite simultanément aux deux, le gain total atteint 65 euros et l’excédent collectif 15 euros. À contributions égales, chacun paierait 25 euros et y gagnerait. Chacun pourrait pourtant dissimuler son intérêt pour réduire sa part du financement.
 
-Pour deux places individuelles dans un autobus saturé, la place occupée par l’un n’est plus disponible pour l’autre. Additionner les deux dispositions à payer pour justifier l’attribution d’une seule place compterait un avantage impossible à fournir simultanément.
+S’il reste une seule place dans un autobus, un seul des deux voyageurs peut l’occuper. Additionner les deux dispositions à payer pour justifier l’attribution d’une seule place compterait un avantage impossible à fournir simultanément.
 
 > [!METHODE]
 > Pour un transport gratuit, identifier le mode de déplacement abandonné par les nouveaux usagers. Le bénéfice environnemental diffère si ces personnes utilisaient auparavant une voiture, la marche ou le vélo. Comparer la gratuité au renforcement des fréquences à budget égal.
@@ -792,7 +791,7 @@ Un dividende encaissé et réinvesti est déjà dans l’épargne s’il est inc
 Deux patrimoines de 10 et de 100 qui progressent tous deux de 5 % deviennent 10,5 et 105. L’écart absolu augmente et le rapport reste de dix. Pour expliquer un accroissement de la concentration relative, il faut préciser, par exemple, comment varient les taux de rendement, les transmissions ou les apports d’épargne selon le niveau de richesse initial.
 
 > [!PIEGE]
-> Comparer aujourd’hui des ménages jeunes et âgés mélange effets d’âge et effets de génération. Pour isoler le cycle de vie, suivre des cohortes ou comparer plusieurs générations au même âge, en tenant compte des prix immobiliers auxquels elles ont pu acheter.
+> Comparer aujourd’hui des ménages jeunes et âgés mélange effets d’âge et effets de génération. Suivre une cohorte décrit l’évolution de son patrimoine à mesure qu’elle vieillit. Comparer plusieurs cohortes au même âge met en évidence des écarts entre générations observées à des dates différentes. Pour attribuer un écart au cycle de vie, il faut aussi tenir compte des chocs de période, comme une hausse générale des prix immobiliers.
 
 ## Sujet 20 — Le salaire est-il un prix comme les autres ?
 
@@ -831,7 +830,7 @@ Si la recette supplémentaire est de 130, cette embauche n’est pas rentable da
 
 ## Sujet 21 — Qui dirige l’entreprise ?
 
-**Rappel de cours.** L’autorité formelle est le droit reconnu de décider. L’autorité réelle dépend de la maîtrise de l’information utile et de la capacité à faire appliquer une décision. Une relation d’agence apparaît lorsqu’un mandant délègue une tâche à un agent dont l’action est imparfaitement observable et les objectifs potentiellement différents.
+**Rappel de cours.** L’autorité formelle est le droit reconnu de décider. L’autorité réelle dépend de la maîtrise de l’information utile et de la capacité à faire appliquer une décision. Une relation d’agence apparaît lorsqu’un mandant délègue une décision à un agent. Si leurs intérêts divergent et que le mandant observe mal l’action de l’agent, la délégation pose un problème d’incitation.
 
 ### Q21
 
@@ -847,7 +846,7 @@ Un actionnaire peut contribuer à révoquer un dirigeant sans pouvoir donner d�
 
 Dans *The Nature of the Firm* (1937), Ronald Coase explique que négocier un contrat de marché pour chaque tâche est coûteux. Une relation d’autorité permet, dans les limites du contrat de travail, d’adapter les tâches sans renégocier chaque échange. L’entrepreneur individuel peut réunir financement, décision et contrôle. La grande société distingue davantage ces fonctions.
 
-Dans une société anonyme française à conseil d’administration, les actionnaires détiennent des titres de la société. Réunis en assemblée, ils nomment en règle générale les administrateurs, sous réserve notamment des sièges dévolus aux représentants des salariés. Le conseil détermine les orientations et contrôle leur mise en œuvre. Il nomme le directeur général, qui assure la direction opérationnelle avec ses équipes. Un actionnaire de contrôle peut peser sur la composition du conseil. Lorsque le capital est dispersé, chaque petit porteur a peu intérêt à financer une surveillance dont tous profiteraient.
+Dans une société anonyme française à conseil d’administration, les actionnaires détiennent des titres de la société. Réunis en assemblée, ils nomment en règle générale les administrateurs, sous réserve notamment des sièges dévolus aux représentants des salariés. Le conseil détermine les orientations et contrôle leur mise en œuvre. Il choisit de confier la direction générale à son président ou de nommer un directeur général distinct. Celui qui exerce cette fonction assure la direction opérationnelle avec ses équipes. Un actionnaire de contrôle peut peser sur la composition du conseil. Lorsque le capital est dispersé, chaque petit porteur a peu intérêt à financer une surveillance dont tous profiteraient.
 
 Cette délégation crée une relation d’agence. Les dirigeants connaissent mieux les projets que les investisseurs et peuvent rechercher le prestige d’une acquisition peu rentable. Le contrôle du conseil, l’audit et une rémunération liée aux résultats rapprochent certains intérêts. Une prime indexée sur le résultat annuel peut cependant inciter à sacrifier la recherche de long terme.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité du 12 septembre 2024 (24-2D2IDSINME3) étudie le parc photovoltaïque flottant de Saint-Élix-le-Château. Elle dure 4 h. La partie commune (12 points, 2 h 30 indicatives) traite des impacts environnementaux, de la production, de la flottaison, des ancrages et du réseau de communication. La partie spécifique SIN (8 points, 1 h 30 indicative) porte sur l’acquisition de l’irradiance, la liaison Modbus, le diagnostic de production et la vidéosurveillance. Les deux parties sont indépendantes et sont à rendre sur des copies séparées, avec tous les documents réponses.
@@ -419,8 +421,8 @@ Réponse    [40] [03] [02] [08] [C2] [44] [FF]
 
 L’octet C2 s’écrit 1100 0010 en binaire, poids fort à gauche. Le poids faible passe en premier sur la liaison. Les données contiennent trois bits à 1, donc le bit de parité paire vaut 1.
 
-| Temps de gauche à droite | Repos | Start | $b_0$ | $b_1$ | $b_2$ | $b_3$ | $b_4$ | $b_5$ | $b_6$ | $b_7$ | Parité | Stop |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Temps de gauche à droite | Repos | Start | b₀ | b₁ | b₂ | b₃ | b₄ | b₅ | b₆ | b₇ | Parité | Stop |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Niveau logique | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
 
 Sur le DRS4, maintenir chaque niveau pendant une durée de bit et faire les transitions aux limites des cases. La ligne reste à 1 après le stop jusqu’au prochain start.
@@ -586,7 +588,7 @@ $$\boxed{t_{\mathrm{enr}}\approx79{,}6\ \mathrm{h}}$$
 
 #### Solution
 
-**Les caméras permettent la surveillance de jour et de nuit dans les conditions de l’étude.** Le canal thermique fonctionne aussi de nuit et le DTS5 prévoit une fonction de détection d’incendie avec alarme. Chaque carte peut enregistrer environ 79,6 h en continu au débit calculé, ce qui couvre 24 h. Une surveillance continue au-delà de cette capacité nécessite d’enregistrer en boucle ou de transférer les vidéos pour libérer l’espace.
+**Les caméras permettent la surveillance de jour et de nuit dans les conditions de l’étude.** Le canal thermique fonctionne aussi de nuit et le DTS5 prévoit une fonction de détection d’incendie avec alarme. Chaque carte peut enregistrer environ 79,6 h en continu au débit calculé, ce qui couvre 24 h. Lorsque la carte est pleine, la surveillance en direct reste possible. Pour continuer à enregistrer, on peut transférer les vidéos vers un autre support ou enregistrer en boucle en remplaçant les vidéos les plus anciennes.
 
 ## Bilan
 

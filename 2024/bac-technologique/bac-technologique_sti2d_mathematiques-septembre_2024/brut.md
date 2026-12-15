@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve commune de physique-chimie et mathématiques du 11 septembre 2024 (24-2DPCMAME3) dure trois heures. Une calculatrice en mode examen ou une calculatrice sans mémoire est autorisée. Les quatre exercices portent sur l’isolation phonique (4 points), l’altération et le nettoyage du calcaire (7 points), des calculs de mathématiques indépendants (4 points) et le décollage puis la télécommande d’un drone (5 points).

@@ -4,9 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La version latine est une épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. La notice de la session 2025 renvoie à la page 4 du fascicule LC 563.
+
+Le passage est tiré de l’*Achilléide* de Stace (I, 350–378). Thétis présente au roi Lycomède Achille déguisé en jeune fille.
 
 **Problématique** — Comment restituer en français l’enchaînement des propositions et le rythme de la phrase latine sans modifier le sens du passage ?
 
@@ -16,8 +20,8 @@ La version latine est une épreuve de spécialité de l’ENS de Lyon, série Le
 
 #### Solution
 
-**Le passage latin manque dans le fichier fourni.** La seule phrase de la notice identifie la série du concours. Elle ne donne ni l’auteur, ni la référence de l’œuvre, ni les premiers et derniers mots de l’extrait. Aucune phrase du texte à traduire ne peut être établie.
+« Cette jeune fille que voici, dit Thétis, c’est la sœur de notre Achille. Ne vois-tu pas, ô roi, comme elle a le visage farouche et comme elle est de taille à égaler son frère ? C’est à toi que je la confie. Pleine d’ardeur, elle voulait porter des armes et un arc sur ses épaules et repousser le mariage à la manière des Amazones. Mais mon fils me donne assez de soucis. Qu’elle porte les corbeilles et les objets sacrés. Toi, dompte son indocilité en la gouvernant et veille à ce qu’elle observe la conduite attendue d’une jeune fille jusqu’à l’âge du mariage, où elle devra se départir de sa réserve. Ne lui permets ni de se livrer à de fougueux exercices de lutte ni d’errer dans les recoins des bois. Élève-la à l’intérieur du palais et tiens-la à l’écart avec les autres jeunes filles. Prends surtout soin de l’écarter du rivage et du port. Tu viens de voir les voiles des Phrygiens. Les navires qui ont franchi la mer ont déjà appris à violer les obligations réciproques de l’hospitalité. »
 
-## Bilan
+Le vieillard accède à sa demande et accueille l’Éacide, que l’habileté de sa mère a dissimulé (qui pourrait résister aux ruses des dieux ?). De lui-même, il va jusqu’à rendre hommage à Thétis, la main droite tendue en signe de supplication, et la remercie de l’avoir choisi. La troupe des pieuses filles de Scyros ne cesse de fixer d’un regard insistant le visage de la nouvelle venue. Comme elle les dépasse, avec son cou élancé et sa chevelure ! Comme ses épaules et sa poitrine sont larges ! Puis elles l’invitent à se joindre à leurs danses et à prendre part à leurs rites chastes. Elles lui font place et se réjouissent de la toucher.
 
-La traduction intégrale reste à rédiger à partir de la page 4 de `251113.pdf` ou de sa transcription complète, avec la consigne et les éventuelles notes.
+Ainsi, lorsque les oiseaux d’Idalie, unis depuis longtemps dans les airs comme au nid, fendent les nuages légers, si un oiseau venu d’une autre contrée joint ses ailes aux leurs, tous s’étonnent et s’effraient d’abord. Bientôt, ils volent de plus en plus près de lui et, en plein ciel, l’adoptent peu à peu. Tout joyeux, ils l’entourent de battements d’ailes en signe de bienvenue et le conduisent vers leurs nids haut perchés.
