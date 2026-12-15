@@ -4,9 +4,7 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-L'épreuve dure 4 heures, calculatrice autorisée. Les 46 questions portent sur les matrices nilpotentes (partie I), les matrices à coefficients aléatoires indépendants de signes équiprobables (partie II), la simulation d'un processus matriciel en Python (partie III) et l'existence de familles de vecteurs unitaires presque orthogonaux (partie IV).
+**Révision** · GPT-6.2 Sol Ultra standard
 
 On identifie une matrice colonne réelle de hauteur $n$ à un vecteur de $\mathbb R^n$. On note $\mathcal S=\mathcal V_{n,1}$ l'ensemble des colonnes de signes et $\mathcal R$ la loi uniforme sur $\{-1,1\}$.
 
@@ -35,7 +33,7 @@ Cette expression est bilinéaire et symétrique. Pour $B=A$, c'est une somme de 
 ### Q3
 #### Solution
 
-Si $A^\top A=0_n$, alors $\operatorname{tr}(A^\top A)=0$. Par définition positive du produit scalaire de Q2, **$A=0_n$**.
+Si $A^\top A=0_n$, alors $\operatorname{tr}(A^\top A)=0$. Comme le produit scalaire de Q2 est défini positif, **$A=0_n$**.
 
 **I.B – Quelques propriétés de $\mathcal N_n$**
 
@@ -161,7 +159,7 @@ Changer le signe de toute la première ligne préserve la loi de $M_n$, car les 
 
 Posons $s_n=\mathbb E(\delta_n^2)$, qui est la variance cherchée par Q21. On a $s_1=1$. Pour $n\ge 2$, notons $D_j$ le déterminant obtenu en supprimant la première ligne et la colonne $j$. Le développement suivant la première ligne donne
 $$\delta_n=\sum_{j=1}^n(-1)^{1+j}m_{1j}D_j.$$
-Pour $j\ne k$, la première ligne est indépendante de l'ensemble des autres lignes, donc
+Pour $j\ne k$, le produit $m_{1j}m_{1k}$ dépend de la première ligne et $D_jD_k$ dépend des autres lignes. Le lemme des coalitions assure l'indépendance de ces deux produits, puisqu'ils sont fonctions de groupes disjoints de coefficients mutuellement indépendants. Les coefficients $m_{1j}$ et $m_{1k}$ étant eux-mêmes indépendants et centrés, il vient
 $$\begin{aligned}
 \mathbb E(m_{1j}m_{1k}D_jD_k)
 &=\mathbb E(m_{1j}m_{1k})\,\mathbb E(D_jD_k)\\
@@ -173,13 +171,15 @@ $$\boxed{\mathbb V(\delta_n)=n!}.$$
 ### Q23
 #### Solution
 
-Écrivons $M_2=\begin{pmatrix}a&b\\c&d\end{pmatrix}$. La trace est nulle si et seulement si $d=-a$. Sous cette condition, le déterminant est nul si et seulement si $bc=-1$, soit $c=-b$. Par Q9, la nilpotence est l'intersection des événements $\{d=-a\}$ et $\{c=-b\}$. Ces événements indépendants portent sur deux couples disjoints de signes ; chacun a probabilité $1/2$. Par conséquent,
+Écrivons $M_2=\begin{pmatrix}a&b\\c&d\end{pmatrix}$. La trace est nulle si et seulement si $d=-a$. Sous cette condition, le déterminant est nul si et seulement si $bc=-1$, soit $c=-b$.
+
+Par Q9, la nilpotence est l'intersection des événements $\{ad=-1\}$ et $\{bc=-1\}$. Ils sont indépendants par le lemme des coalitions, car ils portent sur deux couples disjoints de signes indépendants. Chacun a probabilité $1/2$ d'après Q19. Par conséquent,
 $$\boxed{\mathbb P(M_2\in\mathcal N_2)=\tfrac14}.$$
 
 ### Q24
 #### Solution
 
-Le déterminant est non nul si et seulement si $ad\ne bc$. Par Q19 et le lemme des coalitions, $ad$ et $bc$ sont deux signes équiprobables indépendants. Ils diffèrent avec probabilité $1/2$. Ainsi
+Le déterminant est non nul si et seulement si $ad\ne bc$. Par Q19, les produits $ad$ et $bc$ sont des signes équiprobables. Ils sont indépendants par le lemme des coalitions, car ils portent sur deux groupes disjoints de coefficients indépendants. Ils diffèrent avec probabilité $1/2$. Ainsi
 $$\boxed{\mathbb P(M_2\in\mathrm{GL}_2(\mathbb R))=\tfrac12}.$$
 
 **II.D – Une généralisation**
@@ -200,7 +200,7 @@ Pour chaque issue, $C$ et $C'$ sont non nulles. Elles sont liées exactement lor
 ### Q27
 #### Solution
 
-Sachant $C=v$, la colonne indépendante $C'$ est uniforme sur $\mathcal S$ par Q25. Les deux possibilités favorables de Q26 sont $v$ et $-v$, distinctes. La probabilité conditionnelle ne dépend pas de $v$, donc
+Les événements $\{C=v\}$ et $\{C'=w\}$ sont indépendants par le lemme des coalitions, car leurs indicatrices dépendent de groupes disjoints de signes indépendants. Ainsi, sachant $C=v$, la colonne $C'$ reste uniforme sur $\mathcal S$ par Q25. Les deux possibilités favorables de Q26 sont $v$ et $-v$, distinctes. La probabilité conditionnelle ne dépend pas de $v$, donc
 $$\boxed{\mathbb P\bigl((C,C')\text{ est liée}\bigr)=2^{1-n}}.$$
 
 **II.D.2)**
@@ -223,7 +223,9 @@ $$\boxed{\mathbb P(M_n\notin\mathrm{GL}_n(\mathbb R))\le\sum_{j=1}^{n-1}\mathbb 
 ### Q30
 #### Solution
 
-Pour $v=(v_1,\ldots,v_j)\in\mathcal S^j$, posons $F_v=\bigcap_{\ell=1}^j\{C_\ell=v_\ell\}$ et $H_v=\operatorname{Vect}(v_1,\ldots,v_j)$. Les $F_v$ forment une partition. Sur $F_v$, l'événement $E_j$ revient à $\{C_{j+1}\in H_v\}$. Ce dernier est indépendant de $F_v$, les colonnes concernées étant disjointes et constituées de coefficients indépendants. En sommant,
+Pour $v=(v_1,\ldots,v_j)\in\mathcal S^j$, posons $F_v=\bigcap_{\ell=1}^j\{C_\ell=v_\ell\}$ et $H_v=\operatorname{Vect}(v_1,\ldots,v_j)$. Les $F_v$ forment une partition.
+
+Sur $F_v$, l'événement $E_j$ revient à $\{C_{j+1}\in H_v\}$. Ce dernier est indépendant de $F_v$ par le lemme des coalitions, car leurs indicatrices dépendent de groupes disjoints de coefficients mutuellement indépendants. En sommant,
 $$\boxed{\mathbb P(E_j)=\sum_{v\in\mathcal S^j}\mathbb P(C_{j+1}\in H_v)\,\mathbb P(F_v)}.$$
 
 ### Q31
@@ -240,7 +242,7 @@ Les poids $\mathbb P(F_v)$ de Q30 ont pour somme $1$. Ainsi $\boxed{\mathbb P(E_
 ### Q32
 #### Solution
 
-Par Q29 et Q31,
+Par Q29 et Q31, on majore la probabilité de singularité par une somme géométrique de raison $2$.
 $$\begin{aligned}
 \mathbb P(M_n\notin\mathrm{GL}_n(\mathbb R))
 &\le 2^{-n}\sum_{j=1}^{n-1}2^j\\
@@ -282,7 +284,7 @@ def nb_tours(p, n):
     return k
 ```
 
-Le compteur renvoie le **premier rang d'atteinte** de la matrice voulue.
+À chaque test, `A` représente $A_k$. Le compteur renvoie donc le **premier rang d'atteinte** de la matrice voulue. Après $k$ étapes, la probabilité qu'il reste au moins un $1$ est majorée par $n^2(1-p)^k$, car chaque case est encore positive avec probabilité $(1-p)^k$. Cette borne tend vers zéro, donc la boucle termine avec probabilité $1$.
 
 ### Q35
 #### Solution
@@ -291,9 +293,10 @@ Chaque appel à `nb_tours` repart de la matrice initiale. Pour obtenir la **moye
 
 ```python
 def moyenne_tours(p, n, nbe):
-    if nbe <= 0:
-        raise ValueError("Il faut au moins un essai.")
-    return sum(nb_tours(p, n) for _ in range(nbe)) / nbe
+    total = 0
+    for _ in range(nbe):
+        total += nb_tours(p, n)
+    return total / nbe
 ```
 
 ## Partie IV — Vecteurs aléatoires unitaires
@@ -323,7 +326,9 @@ $$\begin{aligned}
 ### Q39
 #### Solution
 
-Posons $Z_i=X_iY_i$. Par Q19, ces variables suivent la loi $\mathcal R$ ; elles sont mutuellement indépendantes par le lemme des coalitions appliqué aux couples disjoints. Or $\langle X\mid Y\rangle=n^{-1}\sum_i Z_i$. Pour tout réel $s$, l'espérance de $e^{sZ_i}$ vaut $(e^s+e^{-s})/2$. Ainsi, en factorisant l'espérance,
+Posons $Z_i=X_iY_i$. Par Q19, ces variables suivent la loi $\mathcal R$. Or $\langle X\mid Y\rangle=n^{-1}\sum_i Z_i$. Pour tout réel $s$, l'espérance de $e^{sZ_i}$ vaut $(e^s+e^{-s})/2$.
+
+Pour factoriser l'espérance du produit des exponentielles, on applique successivement le lemme des coalitions. À chaque étape, le dernier facteur et le produit des facteurs précédents dépendent de groupes disjoints de signes mutuellement indépendants. Avec $s=t/n$, on obtient
 $$\boxed{\mathbb E\bigl(e^{t\langle X\mid Y\rangle}\bigr)=\bigl(\operatorname{ch}(t/n)\bigr)^n}.$$
 
 ### Q40
@@ -335,7 +340,7 @@ $$\boxed{\mathbb E\bigl(e^{t\langle X\mid Y\rangle}\bigr)\le\exp\left(\frac{t^2}
 ### Q41
 #### Solution
 
-Pour $t>0$, l'événement $\{Z\ge\lambda\}$ s'écrit $\{e^{tZ}\ge e^{t\lambda}\}$. L'inégalité de Markov appliquée à la variable positive $e^{tZ}$ donne
+Pour $t>0$, l'événement $\{Z\ge\lambda\}$ s'écrit $\{e^{tZ}\ge e^{t\lambda}\}$. La variable $e^{tZ}$ est positive et d'espérance finie par hypothèse. L'inégalité de Markov au seuil $e^{t\lambda}>0$ donne
 $$\begin{aligned}
 \mathbb P(Z\ge\lambda)
 &\le e^{-t\lambda}\mathbb E(e^{tZ})\\
@@ -374,7 +379,3 @@ $$\mathbb P\left(\bigcup_{i<j}B_{ij}\right)\le\frac{N-1}{N}<1.$$
 Si $2\le N\le\exp(n\varepsilon^2/4)$, alors $\varepsilon>0$ et l'hypothèse de Q45 est vérifiée. L'événement complémentaire de la réunion de Q44 a une probabilité strictement positive ; choisissons-y une issue $\omega$. Les $u_i=X^i(\omega)$ sont unitaires, car chacune de leurs $n$ coordonnées a pour carré $1/n$. Pour chaque paire distincte, $|\langle u_i\mid u_j\rangle|<\varepsilon$. Le maximum sur les paires vérifie donc **$C(u)<\varepsilon$, en particulier $C(u)\le\varepsilon$**.
 
 Pour $N=1$, on choisit n'importe quel vecteur unitaire : la condition sur les paires est vide. La définition de Q36 suppose au moins deux indices ; si l'on veut parler de cohérence pour un singleton, on la prolonge par $0$. Cela couvre $\varepsilon=0$, où seul $N=1$ est possible parmi les entiers strictement positifs. Si l'on inclut $N=0$, la même convention s'applique à la famille vide.
-
-## Bilan
-
-En ordre deux, trace et déterminant nuls caractérisent la nilpotence. Pour les matrices de signes indépendants, le deuxième moment du déterminant est $n!$, tandis que le comptage des colonnes de signes dans un sous-espace fournit le minorant d'inversibilité $2^{1-n}$. Pour les vecteurs unitaires de signes normalisés, c'est la majoration exponentielle du produit scalaire de **deux** vecteurs qui, sommée sur les paires, prouve l'existence de la famille cherchée.
