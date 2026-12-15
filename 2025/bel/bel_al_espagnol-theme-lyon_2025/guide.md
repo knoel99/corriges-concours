@@ -4,39 +4,39 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’espagnol. La notice renvoie à la page 14 du fascicule LC 563 de 2025. **Le passage et sa consigne manquent dans le fichier fourni.** Les indications et les rappels de cours portent donc sur la méthode du thème. Les formes espagnoles données en exemple sont indépendantes du sujet.
+Le thème de spécialité de l’ENS de Lyon demande de traduire du français vers l’espagnol. À la page 14 du fascicule LC 563, le passage à traduire est tiré de *Ravage* de René Barjavel (1943). L’épreuve dure quatre heures et l’usage de tout dictionnaire est interdit.
 
 ## Thème espagnol
 
 ### Q1
 > [!INDICATION]
-> Délimiter le passage d’après la consigne. À la première lecture, relever qui parle, à qui et à quel moment. Quels mots permettent de retrouver ces repères quand la voix change ?
+> À la première lecture, relever qui parle, à qui et à quel moment. Dans le récit, quels verbes font avancer l’action ? Lesquels décrivent une situation ou une suite de gestes répétés ?
 
 > [!INDICATION]
-> Si le texte rapporte des paroles, essayer de les rétablir au discours direct. La personne qui parle rapporte-t-elle un fait, annonce-t-elle un événement à venir ou cherche-t-elle à obtenir quelque chose de son interlocuteur ?
+> Dans les paroles de François à Pierrot, suivre le trajet du ruisseau au fleuve. À quoi renvoient « celui », « elle » et « la » ? Repérer ensuite les verbes qui prescrivent une action et les subordonnées qui donnent une limite encore à venir.
 
 #### Solution
 
-La notice identifie l’épreuve et la page du fascicule. La seule phrase qu’elle contient décrit la couverture. **Aucune traduction du passage de 2025 ne peut se déduire de cette indication.**
+En el silencio que había caído sobre los cuerpos desplomados se alzó un ruido extraño: a Teste le rechinaban los dientes. Colette lo hizo callar de una bofetada. Un guardia corpulento se echó a llorar. Los dos caballos, tendidos con las patas rígidas, respiraban deprisa.
 
-**Rappel de cours — Le point de vue sur le passé.** Avec *decía*, on saisit une parole en cours ou habituelle. Avec *dijo*, on présente la prise de parole dans son ensemble. Avec *había dicho*, on situe les paroles avant un autre moment du passé.
+François se puso en pie. Mientras le quedara un ápice de vida, no se daría por vencido. Entre las provisiones que quedaban había dos latas de cinco kilos de granos de soja en salsa. Desenvolvió los paquetes. Sus compañeros, desplomados, lo oyeron mover las latas. Al fin halló lo que buscaba, perforó las tapas y fue de garganta en garganta. Se inclinaba, sacudía una masa oscura, susurraba «¡Abre la boca!», buscaba la abertura entre los labios y dejaba que por ella corriera un hilo del preciado líquido. En la oscuridad de la noche reconoció la voz de Blanche, que le dijo «¡Gracias!», y a la señora Durillot, que estaba junto a su marido. Le dio una ración mayor a la joven embarazada. Cuando terminó, abrió del todo las latas e intentó comer, pero no pudo. Aquellas pocas gotas de bebida espesa parecían haber devuelto algo de vida a sus compañeros. Seguro de que todos lo oían, se dirigió en voz alta a Pierre:
 
-**Rappel de cours — Le discours indirect.** Le français distingue « dire à quelqu’un que » et « dire à quelqu’un de ». En espagnol, les deux constructions peuvent commencer par *le dije que*. Le temps et le mode de la subordonnée permettent alors de préciser le sens.
+—Pierrot, de los dos caballos vas a montar el que todavía puede arrastrarse y vas a salir en busca de agua. Estoy seguro de que tú sí volverás por tu mujer y por el pequeño que lleva en el vientre. Bajarás por el cauce del arroyo. Te va a llevar al del río. Quizá haya recibido un afluente en la otra orilla y encuentres agua allí. Si no, lo seguirás rumbo al sur. Lo seguirás hasta que encuentres agua, si es preciso hasta algún río mayor en el que deba desembocar. Te llevarás estas dos latas vacías. Si no encuentras un recipiente más práctico, tráenos en ellas lo que puedas.
 
-| Exemple de grammaire | Traduction espagnole | Ce que marque le verbe |
-|---|---|---|
-| Je lui ai dit que j’étais revenu. | *Le dije que había vuelto.* | Le retour précède les paroles. |
-| Je lui ai dit que je reviendrais. | *Le dije que volvería.* | Le conditionnel exprime le futur vu depuis le passé. |
-| Je lui ai dit de revenir. | *Le dije que volviera.* | L’imparfait du subjonctif présente le retour comme l’action demandée. |
+»Nosotros, después de haber dormido unas horas, caminaremos siguiendo tus huellas. Caminaremos mientras podamos. Nuestras vidas dependen de ti. Besa a tu mujer y vete…
+
+**Rappel de cours — Le point de vue sur le passé.** Avec *decía*, on saisit une parole en cours ou habituelle. Avec *dijo*, on présente la prise de parole dans son ensemble. Avec *había dicho*, on situe les paroles avant un autre moment du passé. Dans le passage, *había caído* situe le silence avant le bruit, *perforó* fait avancer le récit et *se inclinaba* ouvre la série de gestes répétés.
 
 > [!METHODE]
-> Dans les deux dernières phrases, rétablir les paroles prononcées. « Je reviendrai » conduit à *volvería*. « Reviens » conduit à *volviera*. Ce test oblige à vérifier qui est censé revenir.
+> Dans le récit au passé, *mientras le quedara* pose une limite envisagée et se combine avec le conditionnel *no se daría por vencido*. Dans le dialogue, les futurs *bajarás* et *seguirás* donnent les instructions. Les limites encore à venir se mettent au subjonctif présent dans *hasta que encuentres agua* et *mientras podamos*. Le tutoiement se retrouve dans les impératifs *abre*, *tráenos*, *besa* et *vete*. Dans *tráenos*, le pronom *nos* se soude à *trae* et l’accent écrit conserve la place de l’accent tonique.
 
 > [!PIEGE]
-> Dans *se lo dije*, *lo* peut reprendre le contenu des paroles. Devant *lo*, *la*, *los* ou *las*, le pronom complément indirect *le* ou *les* prend la forme *se*. Pour choisir entre « je le lui ai dit » et « je le leur ai dit », il faut retrouver les destinataires dans le contexte.
+> Dans *al del río*, le nom *cauce* est sous-entendu après l’article masculin *el*, contracté avec *a*. Dans *lo seguirás*, le pronom reprend *río*. Les couvercles que François perce permettent de reconnaître des boîtes de conserve (*latas*). Pierrot doit partir avec les deux boîtes (*te llevarás*) puis rapporter de l’eau au groupe (*tráenos*).
 
 ## Bilan
 
-Une première relecture, texte français en regard, permet de vérifier chaque changement de locuteur, les négations et l’ordre des événements. Une seconde lecture en espagnol seul permet de repérer les pronoms ambigus et les ruptures de ton. Ces contrôles restent à appliquer au passage de la page 14.
+Une première relecture, texte français en regard, permet de vérifier chaque changement de locuteur, les négations et l’ordre des événements. Une seconde lecture en espagnol seul permet de repérer les pronoms ambigus et les ruptures de ton.
