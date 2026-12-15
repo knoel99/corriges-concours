@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Il s’agit de rédiger une **note d’aide à la décision**. Le lecteur doit savoir, au terme de la première page, ce qu’il peut décider pour Châteauroux, ce qu’il ne peut pas autoriser et quelles vérifications conditionnent son soutien. Le dossier réunit des textes juridiques, un contrat sportif, des descriptions de projets, des sources naturalistes et des analyses économiques. Leur difficulté tient moins à leur technicité qu’à leur portée inégale : un arrêté s’impose, un contrat oblige ses parties, une estimation renseigne, une critique met en garde.
+Vous êtes secrétaire général de la préfecture de l’Indre et sous-préfet de l’arrondissement de Châteauroux. Le préfet vous demande une **note d’aide à la décision**. L’épreuve dure cinq heures, coefficient 6, et s’appuie sur 17 documents répartis sur 25 pages. L’énoncé fixe cette limite au dossier. Le plan ci-dessous est une réponse possible, située en 2023 avant les Jeux.
 
-La page de commande n’est pas lisible dans l’extrait. La note au préfet de l’Indre et le plan ci-dessous constituent **une proposition fondée sur les pièces**, non la restitution de consignes absentes. On raisonne en 2023, avant les Jeux. Ni la durée ni un volume de rédaction imposé ne peuvent être déduits de l’extrait.
+Le parking P1 et son cheminement sont réservés aux délégations, aux compétiteurs, aux responsables sportifs et aux représentants des États. Le projet à arbitrer est une aire publique de 100 places sur un bois et des prairies entre P3 et P4. Indre Nature y a signalé quatre espèces rares. L’évaluation environnementale jugée nécessaire par la direction départementale des territoires (DDT) prendrait au moins quatre mois et empêcherait de livrer les travaux à temps. Le préfet veut savoir si une dispense serait possible et opportune, quelles solutions il peut engager et dans quels autres cas le pouvoir de dérogation peut servir.
 
-Pour s’entraîner, réserver environ un quart du temps à la lecture croisée. Sur le brouillon, ouvrir deux colonnes, « tir » et « voltige », puis noter pour chacune : engagement déjà pris, emprise nécessaire, règle en cause, autorité compétente, fait manquant. Rédiger l’arbitrage avant de développer le droit ; garder la fin du temps pour vérifier chiffres, compétences et échéances.
+Pour s’entraîner, réserver environ un quart du temps à la lecture croisée. Sur le brouillon, comparer le maintien du parking avec dispense, le maintien avec évaluation et la desserte sur des emprises déjà aménagées. Pour chaque option, noter le délai, la règle en cause, le coût, les effets sur les usagers et la biodiversité, les acteurs compétents et les vérifications nécessaires. Préparer le calendrier d’action avant de rédiger.
 
 ## Analyse du dossier
 
@@ -39,7 +41,7 @@ Les sept matières sont les aides publiques ; l’aménagement du territoire et 
 
 #### Solution
 
-La décision du 17 juin 2019, n° 421871, citée par l’instruction, éclaire le champ de l’expérimentation. Les requêtes nos 440871 et 441069 portent, elles, sur le décret de généralisation. Le Conseil d’État relève que celui-ci ne permet pas de déroger à une règle réglementaire garantissant un principe consacré par la loi. Le moyen tiré de la méconnaissance du principe de non-régression environnementale ne conduit donc pas à l’annulation du décret.
+La décision du 17 juin 2019, n° 421871, citée par l’instruction, éclaire le champ de l’expérimentation. Les requêtes nos 440871 et 441069, jugées le 21 mars 2022, portent sur le décret de généralisation. Le Conseil d’État relève que celui-ci ne permet pas de déroger à une règle réglementaire garantissant un principe consacré par la loi. Le moyen tiré de la méconnaissance du principe de non-régression environnementale ne conduit donc pas à l’annulation du décret.
 
 La même distinction vaut pour l’égalité. Des circonstances locales peuvent justifier une décision particulière ; elles ne permettent pas, dans le ressort du préfet, de traiter différemment des situations analogues. Le juge n’a pas certifié d’avance la légalité des futurs arrêtés. **Application à la note :** conserver la trace des faits propres à chaque projet et de la raison pour laquelle la mesure envisagée est nécessaire dans ce cas précis.
 
@@ -57,13 +59,13 @@ Ce partage commande un travail commun sur le site de Châteauroux, mais il ne se
 ### Le centre de tir et les championnats de voltige — p. 9
 
 > [!INDICATION]
-> Souligner les verbes qui décrivent une décision acquise et ceux qui expriment une possibilité future. À quelle manifestation le texte rattache-t-il l’extension des installations ?
+> À quels besoins d’accueil les chiffres du centre de tir se rapportent-ils ? Que peut-on retenir de la fréquentation d’une autre manifestation ?
 
 #### Solution
 
-Le choix du Centre national de tir sportif a été validé en juillet 2022. L’équipement de la Fédération française de tir existe depuis 2018 et a été agrandi en 2022. Les 340 athlètes olympiques, puis les 160 athlètes paralympiques, ne constituent pas un effectif présent simultanément. Les 15 et 13 épreuves imposent de préparer deux séquences d’accueil, notamment leurs conditions d’accès. Le texte ne dit pas qu’il faut étendre l’aéroport pour organiser le tir.
+Le choix du Centre national de tir sportif a été validé en juillet 2022. L’équipement de la Fédération française de tir existe depuis 2018 et a été agrandi en 2022. Les 340 athlètes olympiques, puis les 160 athlètes paralympiques, ne constituent pas un effectif présent simultanément. Les 15 et 13 épreuves imposent de préparer deux séquences d’accueil, notamment leurs conditions d’accès. Pour dimensionner la desserte du public, il faut des prévisions de fréquentation propres à chaque créneau.
 
-La voltige bénéficie d’un savoir-faire local : délégations étrangères, mobilisation de bénévoles, public nombreux. L’estimation de 140 000 à 150 000 spectateurs vient des organisateurs ; un passage n’est pas nécessairement un visiteur distinct ni un séjour marchand. La précision ajoutée pour l’épreuve lie la réussite d’une **nouvelle candidature**, envisageable pour 2025, à une extension sur des prairies. Il ne faut ni effacer cette contrainte du scénario proposé, ni présenter la manifestation comme attribuée. Un format qui ne nécessiterait pas cette extension serait une **variante à négocier**, non le projet décrit.
+La voltige bénéficie d’un savoir-faire local, avec des délégations étrangères, des bénévoles et un public nombreux. L’estimation de 140 000 à 150 000 spectateurs vient des organisateurs et ne permet pas de dénombrer les visiteurs distincts ni les séjours marchands. L’ajout entre crochets associe une éventuelle candidature pour 2025 à une extension de l’aéroport. Cet exemple peut éclairer la réflexion générale sur l’instruction des futurs projets.
 
 ### L’atlas de biodiversité et Indre Nature — p. 10 et 11
 
@@ -74,7 +76,7 @@ La voltige bénéficie d’un savoir-faire local : délégations étrangères, m
 
 L’atlas de biodiversité couvre quatorze communes sur dix-huit mois. Son coût de 250 000 euros, financé à 80 % par l’Office français de la biodiversité, concerne **l’atlas**, pas les aménagements sportifs. Les 230 jours d’inventaires et les 74 jours d’animations traduisent deux fonctions différentes : documenter les milieux et associer les habitants. Biotope, Indre Nature et le CPIE Brenne-Berry constituent des interlocuteurs immédiatement identifiables.
 
-Indre Nature est une association agréée pour la protection de l’environnement. Ses naturalistes et sa base Obs’Indre apportent une expertise locale ; les observations des habitants peuvent signaler une station à vérifier. Les quelque 700 000 données mentionnées concernent la base de l’association, non les seules prairies aéroportuaires. On peut donc **commencer l’instruction sans attendre l’atlas achevé**, mais pas conclure à l’absence d’une plante parce qu’aucune observation n’est encore enregistrée sur la parcelle. L’association éclaire la décision ; elle ne délivre pas l’autorisation.
+Indre Nature est une association agréée pour la protection de l’environnement. Ses naturalistes et sa base Obs’Indre apportent une expertise locale. Les quelque 700 000 données mentionnées couvrent le territoire étudié par l’association. On peut donc **commencer l’instruction sans attendre l’atlas achevé**, en cartographiant les signalements du site P3–P4 et en confrontant les données disponibles aux emprises des variantes.
 
 ### Les deux listes de plantes protégées — p. 12 et 13
 
@@ -83,12 +85,23 @@ Indre Nature est une association agréée pour la protection de l’environnemen
 
 #### Solution
 
-Le premier arrêté protège en région Centre les spécimens sauvages des espèces énumérées. Il mentionne par exemple *Anacamptis pyramidalis*, l’orchis pyramidal. Le second arrêté énumère des interdictions sur le territoire métropolitain pour les espèces de son annexe I, où figure par exemple *Marsilea quadrifolia*. Son article 2 vise la destruction des spécimens sauvages des espèces de l’annexe II, à l’exception des parcelles habituellement cultivées. Ces exemples illustrent la lecture des textes ; **aucun des deux noms ne vaut constat de présence sur un site sportif**.
+L’arrêté du 12 mai 1993 protège en région Centre les spécimens sauvages de la linaigrette à feuilles larges (*Eriophorum latifolium*) et du rhynchospore brun (*Rhynchospora fusca*). L’ophioglosse des Açores (*Ophioglossum azoricum*) figure à l’annexe I de l’arrêté du 20 janvier 1982, qui interdit notamment la destruction des spécimens sauvages en métropole. Son article 2 vise la destruction des spécimens sauvages des espèces de l’annexe II, à l’exception des parcelles habituellement cultivées.
 
-L’exception relative à l’exploitation courante des fonds ruraux, lorsqu’elle est prévue, ne couvre pas un chantier aéroportuaire. Une interdiction valable en tout temps ne disparaît pas si l’on programme le chantier hors floraison. Surtout, « régional » décrit ici un champ géographique, non une norme que le préfet pourrait librement écarter.
+L’exception relative à l’exploitation courante des fonds ruraux ne couvre pas la construction du parking. La programmation du chantier hors floraison ne lève pas une interdiction valable en tout temps. L’arrêté à portée régionale reste un arrêté ministériel pris pour protéger les espèces.
 
 > [!METHODE]
-> Pour passer de la botanique à la décision : faire confirmer le taxon ; dater et localiser l’observation ; la superposer aux emprises permanentes et temporaires ; vérifier le statut de protection et l’acte susceptible de porter atteinte aux spécimens. Les pages 14 à 16 ne livrent pas de données exploitables : on ne peut sauter aucune de ces vérifications sur leur fondement.
+> Faire confirmer l’espèce, dater et localiser l’observation, la reporter sur les emprises permanentes et temporaires, puis vérifier le statut de protection et la nature de l’atteinte.
+
+### L’azuré du sanguisorbe et l’évaluation environnementale — p. 14 à 16
+
+> [!INDICATION]
+> Relever les éléments dont dépend le cycle du papillon, puis chercher comment l’évaluation environnementale permet de comparer les implantations.
+
+#### Solution
+
+Le suivi présenté par Indre Nature montre que l’azuré du sanguisorbe (*Phengaris teleius*) dépend de la grande pimprenelle pour la ponte et d’une fourmi hôte pour le développement de la chenille. Les observations historiques à Thizay et Saint-Aoustrille éclairent la fragilité de l’espèce. Pour le parking, le signalement à prendre en compte est celui de l’énoncé, entre P3 et P4. L’azuré est protégé par l’article 2 de l’arrêté du 23 avril 2007, qui couvre aussi, dans les conditions fixées par le texte, ses sites de reproduction et aires de repos. [Arrêté relatif aux insectes protégés](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006263827)
+
+L’évaluation environnementale porte sur l’ensemble du projet et ses incidences, y compris indirectes et cumulées. L’étude d’impact compare les variantes et suit la séquence « éviter, réduire, compenser ». L’avis de l’autorité environnementale et la participation du public éclairent la décision. Une aire publique d’au moins 50 places relève de l’examen au cas par cas selon la rubrique 41 de la nomenclature en vigueur en 2023. Pour l’aire de 100 places, l’énoncé donne la conclusion de l’instruction préalable de la DDT, qui juge l’évaluation nécessaire. [Nomenclature annexée à l’article R. 122-2 en 2023](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074220/LEGISCTA000006108640/2023-01-26)
 
 ### Le bilan expérimental et sa critique — p. 17 à 22
 
@@ -110,71 +123,69 @@ Le bilan met en avant des subventions débloquées et des travaux accélérés. 
 
 Le texte de la page 23 rapproche les réserves de Philippe Augier sur les évaluations de candidature et l’analyse de Wladimir Andreff sur les incitations à publier des prévisions optimistes. Une hausse d’activité pendant les épreuves peut coexister avec des charges durables d’entretien. Un gain pour un hôtelier n’est pas une recette équivalente pour la collectivité qui finance la desserte.
 
-La présentation du rapport de la Cour des comptes publiée le 18 janvier 2023 distingue 6,9 milliards d’euros en phase de candidature, 7 milliards dans les premiers budgets des organisateurs et des ouvrages, puis une estimation susceptible d’atteindre 8,8 milliards après révision. Elle indique un financement public proche de 2,4 milliards. Ni les 8,8 milliards ni les 2,4 milliards ne donnent le coût public consolidé ; il faut notamment identifier les dépenses de sécurité et de transport. Aucun de ces montants ne chiffre Châteauroux.
+La présentation du rapport de la Cour des comptes publiée le 18 janvier 2023 distingue 6,9 milliards d’euros en phase de candidature, 7 milliards dans les premiers budgets des organisateurs et des ouvrages, puis une estimation susceptible d’atteindre 8,8 milliards après révision. Elle indique un financement public proche de 2,4 milliards. Le coût public consolidé restait à établir en intégrant notamment les dépenses de sécurité et de transport. Un chiffrage propre à Châteauroux est nécessaire.
 
-Les intertitres de l’extrait BRED du 27 avril 2023 signalent un pic d’activité attendu pour les professionnels de l’organisation et des pronostics touristiques favorables, à nuancer. Les valeurs annoncées sous l’intertitre relatif au Centre de droit et d’économie du sport ne sont pas lisibles. L’opposition utile pour la note porte donc sur **prévision et résultat mesuré**, pas sur un montant local introuvable.
+Le tableau de l’extrait BRED du 27 avril 2023 reprend les projections du Centre de droit et d’économie du sport. Il indique environ 3,5 milliards d’euros d’impact pour le tourisme, 5,4 pour l’organisation et 1,8 pour la construction, avec 247 000 emplois et 15 millions de visiteurs attendus selon ces estimations. Ces ordres de grandeur, à l’échelle des Jeux, permettent de repérer des secteurs bénéficiaires. Un arbitrage local exige les prévisions propres à Châteauroux et des coûts chiffrés par payeur.
 
 ## Problématique
 
 > [!INDICATION]
-> Chercher une question qui oblige à comparer les deux projets tout en appliquant la même règle de droit. Une question à laquelle il suffirait de répondre « les Jeux sont importants » est trop large.
+> Quel besoin doit absolument être satisfait à la date des Jeux ? Quelle décision précise le préfet doit-il prendre sur l’aménagement proposé ?
 
 #### Solution
 
-**Comment le préfet de l’Indre peut-il faciliter les épreuves de Paris 2024 et apprécier une candidature pour 2025 sans transformer un pouvoir de simplification en dispense de protection des espèces ?**
+**Comment accueillir le public au centre de tir dans les délais de Paris 2024, tout en sécurisant les délégations et en respectant les obligations environnementales ?**
 
-Cette formulation distingue le but, qui est la réussite d’un projet recevable, de l’instrument, qui peut être la simple coordination des services plutôt qu’une dérogation. Une variante serait : **quels soutiens l’État peut-il engager dès maintenant et lesquels doivent rester conditionnés à la preuve de leur légalité, de leur faisabilité écologique et de leur financement ?**
+L’accueil peut être organisé par d’autres moyens que la construction d’une aire entre P3 et P4. Une variante de problématique consiste à demander si le décret permet d’écarter l’évaluation dans ce cas et quelle solution garantit la desserte à temps si la dispense est écartée.
 
 ## Plan détaillé
 
-Un plan en trois parties permet de passer du pouvoir reconnu au préfet aux différences entre les projets, puis aux décisions d’exécution. Le tableau sert de brouillon de confrontation, non de sommaire à recopier.
+Le plan part des enjeux du stationnement, examine les options au regard du droit, puis détaille l’organisation de la desserte et les conditions d’un recours futur au décret.
 
 | Question d’arbitrage | Pièces à rapprocher | Ce que la note doit produire |
 |---|---|---|
-| Que peut-on simplifier ? | Décret, instruction, décisions du Conseil d’État, bilan et critique | Une règle précise à examiner ou le constat qu’aucune n’est identifiée |
-| Pourquoi distinguer les projets ? | Contrat de ville hôte, centre déjà équipé, candidature de voltige | Deux décisions motivées, non deux niveaux de protection |
-| Que faut-il établir avant d’engager des travaux ? | Atlas, expertise associative, listes de protection | Une emprise vérifiée, des variantes et une décision sur les impacts résiduels |
-| Qui bénéficie et qui paie ? | Fréquentation locale, évaluations économiques, réserves de la Cour | Un budget par payeur et des indicateurs mesurables après l’événement |
+| Pourquoi faut-il une autre desserte ? | Énoncé, contrat de ville hôte, centre de tir | Des flux distincts pour les délégations et le public et un délai impératif |
+| Peut-on dispenser le projet de son évaluation ? | Décret, instruction, Conseil d’État, dossier naturaliste et procédure d’évaluation | Un avis motivé sur la légalité et l’opportunité de la dispense |
+| Quelle solution permet d’accueillir le public à temps ? | Énoncé, expertise associative, contrat et analyses économiques | Une desserte accessible, des pilotes et des échéances, un budget par payeur |
+| Quand le décret reste-t-il utile ? | Instruction, bilan expérimental et critique | Des critères de recours au cas par cas et une procédure de décision |
 
-### Partie I — Qualifier l’obstacle avant d’envisager une dérogation
-
-> [!INDICATION]
-> Essayer de compléter la phrase : « Pour prendre telle décision individuelle, le préfet devrait normalement appliquer telle disposition… »
+### Partie I — Le calendrier des Jeux et la sensibilité du site imposent de revoir l’accès
 
 > [!INDICATION]
-> Si la phrase peut être complétée, rechercher ensuite l’intérêt que protège la disposition. Que perdrait-on en l’écartant ?
+> Quel changement dans l’utilisation du P1 est à l’origine de la demande ? À qui incombe la sécurité ?
+
+> [!INDICATION]
+> Pour chaque enjeu, repérer un élément du dossier qui permet de l’étayer à l’échelle de Châteauroux.
 
 #### Solution
 
-- **I.1 — Commencer par la compétence et le droit commun.** Identifier le bénéficiaire, la décision finale, l’auteur compétent et la disposition réglementaire de l’État. Si la pièce demandée résulte seulement d’une habitude du service, il suffit de revoir cette pratique. Si la décision appartient à une autre autorité, le décret n’autorise pas le préfet à la prendre à sa place.
-- **I.2 — Séparer recevabilité et opportunité.** Pour une mesure juridiquement admissible, documenter intérêt général, circonstances locales, finalité, proportionnalité et égalité. Pour une aide économique, vérifier également les engagements européens en matière d’aides d’État. Une perspective de retombées élevées n’a pas pour effet de rendre disponible une garantie législative.
-- **Transition —** La règle de droit est la même pour les deux manifestations. Ce sont la réalité de l’engagement, les installations disponibles et les conséquences d’un refus qui diffèrent.
+- **I.1 — Sécurité et accueil.** Le contrat de ville hôte répartit les responsabilités entre organisateurs et autorités du pays hôte. La réservation du P1 et de son cheminement explique le besoin de desserte du public. Le centre est équipé pour les épreuves et l’échéance est fixe.
+- **I.2 — Biodiversité, attractivité et coûts.** Nommer les quatre espèces signalées entre P3 et P4 et expliquer ce que l’artificialisation peut compromettre. Mettre en regard les perspectives pour le tourisme et la visibilité du territoire, les dépenses d’accueil et les nuisances possibles pour les habitants. Les Mondiaux de voltige éclairent la capacité de mobilisation locale. Les réserves de la Cour des comptes justifient un chiffrage des dépenses propres au site.
 
-### Partie II — Préparer les épreuves attribuées et réserver la décision sur la candidature
-
-> [!INDICATION]
-> Dans chaque colonne du brouillon, décrire ce qui se passerait si le préfet ne signait aucun arrêté de dérogation.
+### Partie II — La dispense d’évaluation doit être écartée pour le parking P3–P4
 
 > [!INDICATION]
-> Distinguer les variantes qui permettent de tenir l’événement de celles qui supposent de modifier la candidature elle-même.
+> Pour chaque condition du décret, citer un fait précis et chercher l’objectif protégé par la procédure dont la dispense est envisagée.
+
+> [!INDICATION]
+> Comparer le calendrier et les risques si le parking est maintenu, puis chercher comment réduire le besoin de stationnement au centre.
 
 #### Solution
 
-- **II.1 — Tir et para tir : traiter le besoin résiduel, non rouvrir le choix du site.** Demander au COJO et à la fédération un plan des accès, services aux délégations, installations provisoires et besoins d’accessibilité. Utiliser en priorité les installations existantes. Un calendrier commun et l’instruction en parallèle des démarches indépendantes peuvent suffire. Si une formalité éligible bloque encore une décision déterminée, en mesurer le délai réel et proposer, le cas échéant, une dérogation strictement circonscrite.
-- **II.2 — Voltige : comparer avant de s’engager.** Demander à l’exploitant et aux organisateurs ce qui est indispensable pour le format envisagé, ce qui pourrait être déplacé et ce que coûterait l’entretien de chaque aménagement. Comparer le projet présenté, une configuration revue avec eux et la non-candidature. Une manifestation passée démontre une capacité d’accueil ; elle ne démontre pas la nécessité de travaux futurs sur une prairie donnée.
-- **II.3 — Opposer la même limite aux deux projets.** Si l’inventaire révèle une station protégée menacée, privilégier un changement d’emprise. Si un acte interdit ne peut être évité, vérifier auprès de l’autorité compétente la possibilité d’une dérogation **spéciale** et ses conditions propres. L’absence d’autre solution satisfaisante doit être démontrée, non affirmée. À défaut de solution légale, reprendre la conception ou ne pas soutenir le projet. Le calendrier olympique change l’urgence de ce travail, pas son résultat juridique.
+- **II.1 — Appliquer les conditions du décret au projet.** L’environnement relève des matières énumérées. La tenue des épreuves et la séparation des flux justifient l’intérêt général, la réservation du P1 et le calendrier renseignent les circonstances locales, et la dispense réduirait le délai d’instruction. Il faut encore une décision relevant de la compétence du préfet, le respect des normes supérieures et une mesure proportionnée, compatible avec la sécurité et l’égalité de traitement.
+- **II.2 — Comparer les conséquences.** La dispense rapprocherait le stationnement du site et ferait gagner du temps sur la procédure. Écarter l’évaluation requise au vu des incidences du projet méconnaîtrait toutefois la directive 2011/92/UE et exposerait à une suspension des travaux, avec un risque pour la biodiversité et l’acceptabilité des Jeux. Maintenir l’évaluation protégerait les milieux et la participation du public, mais les quatre mois au moins estimés par la DDT rendent cette implantation incompatible avec l’échéance. Recommander une desserte sur des parkings existants et depuis la gare, avec navettes accessibles. Elle évite l’emprise sensible et oblige à dimensionner les rotations et à en financer l’exploitation. [Directive 2011/92/UE, art. 2 et 4 et annexe II](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A02011L0092-20140515)
+- **II.3 — Vérifier séparément la protection des espèces.** Si, après évitement et réduction, un risque suffisamment caractérisé d’atteinte interdite demeure, une dérogation au titre de l’article L. 411-2 du code de l’environnement requiert un motif légal, l’absence d’autre solution satisfaisante et le maintien des populations dans un état de conservation favorable dans leur aire de répartition naturelle. Ces conditions sont cumulatives. [Conseil d’État, 9 décembre 2022, n° 463563](https://www.legifrance.gouv.fr/ceta/id/CETATEXT000046732849)
 
-### Partie III — Organiser les vérifications, la décision et son évaluation
+### Partie III — Arrêter la desserte en deux semaines et réserver la dérogation aux cas justifiés
 
 > [!INDICATION]
 > Pour chaque proposition, inscrire en marge un pilote, le moment où il doit intervenir et le document qu’il remettra au préfet.
 
 #### Solution
 
-- **III.1 — Dès l’instruction : établir les faits opposables au projet.** Sous la coordination du secrétariat général, faire travailler la DDT et la DREAL avec les porteurs de projet, l’agglomération et les naturalistes. Le résultat attendu est un plan des emprises confronté à des observations datées, assorti de variantes, et non une simple mention « biodiversité prise en compte ». Associer les habitants et les associations assez tôt pour que leurs observations puissent encore modifier le projet.
-- **III.2 — Avant tout engagement : faire apparaître le coût complet.** Demander un tableau distinguant qui finance les investissements, qui supporte les services pendant l’épreuve et qui entretiendra les installations. Pour les Jeux, stabiliser avec les organisateurs les besoins de sécurité privée et de transports accessibles sans dégrader les services aux autres usagers. Pour la voltige, ne pas valoriser comme un actif durable une extension dont l’usage futur ne serait pas établi. Proposer, avec les acteurs du tourisme, des offres de séjour et suivre les nuitées réellement additionnelles plutôt que les seuls passages.
-- **III.3 — Avant signature : assurer la légalité de l’acte.** Joindre au projet la norme visée, les raisons de ne pas s’en tenir au droit commun, les circonstances locales, les garanties maintenues et le bilan des risques. La DMAT transmet aux secrétariats généraux intéressés ; ceux-ci disposent de quinze jours à réception pour faire des observations. Il s’agit d’un avis simple, non d’un visa ni d’une autorisation tacite. Si la dispense porte sur une étape intermédiaire, prendre l’arrêté avant de poursuivre ; si elle concerne une pièce du dossier d’attribution, elle peut être motivée dans l’arrêté final. Publier au recueil des actes administratifs en protégeant les secrets couverts par la loi.
-- **III.4 — Après la manifestation : comparer prévision et réalisation.** Rapprocher dépenses par payeur, fréquentation distincte, nuitées supplémentaires, durée des emplois et état des emprises après remise en état. Distinguer activité nouvelle et déplacement d’activité au détriment d’une autre période ou d’autres usagers. Présenter les enseignements en suivi préfectoral ; un obstacle réglementaire récurrent appelle une remontée au ministère, non une série de dispenses identiques.
+- **III.1 — Dès l’arbitrage puis sous une semaine, vérifier les capacités.** Le secrétariat général coordonne. Le COJO et la fédération renseignent les flux par épreuve. L’agglomération et les opérateurs recensent les places et les véhicules disponibles, préparent les parcours depuis la gare et les parkings relais et prévoient un point de dépose accessible. La DDT et la DREAL vérifient les obligations applicables à la desserte et les emprises au regard des signalements. Les services chargés de la sécurité vérifient la séparation des flux, la réservation du P1 et l’accès des secours. Recueillir les observations des communes et des riverains sur les reports de circulation.
+- **III.2 — Sous deux semaines, valider les moyens et les responsabilités.** Soumettre au préfet les capacités, les engagements du COJO et des collectivités et le budget par payeur pour les véhicules, les conducteurs, le jalonnement, l’accueil et la sécurité. Adapter les créneaux et les rotations si la capacité est insuffisante. Informer les spectateurs avec la billetterie dès validation, puis tester les parcours en pointe avant les épreuves. Après les Jeux, comparer les coûts, les temps d’attente, la fréquentation et les nuitées aux prévisions en tenant compte des effets de report.
+- **III.3 — Pour les autres demandes, privilégier les marges du droit commun.** Si un obstacle subsiste et qu’une dérogation est juridiquement envisageable, documenter la compétence, la norme visée, le gain attendu, les circonstances locales et les intérêts des tiers. La DMAT transmet le projet aux secrétariats généraux intéressés, qui disposent de quinze jours à réception pour faire des observations. Leur avis est simple. Si la dispense porte sur une étape intermédiaire, prendre l’arrêté avant de poursuivre. Une dispense portant sur une pièce d’attribution d’une aide peut être motivée dans l’arrêté final. Publier au recueil des actes administratifs en protégeant les secrets couverts par la loi. Un obstacle récurrent peut justifier une proposition de révision au ministère.
 
 ## Pièges à éviter
 
@@ -182,11 +193,14 @@ Un plan en trois parties permet de passer du pouvoir reconnu au préfet aux diff
 > **Confondre la protection et la procédure qui l’entoure.** Écarter un avis préalable, lorsque c’est juridiquement possible, n’autorise pas l’acte sur lequel cet avis devait porter. Inversement, toute démarche environnementale n’est pas, par son seul objet, exclue du décret : il faut examiner sa base et sa fonction.
 
 > [!PIEGE]
-> **Traiter l’égalité comme une obligation de donner deux réponses identiques.** Une épreuve attribuée sur un centre existant et une candidature exigeant une extension ne présentent pas les mêmes faits. Il faut expliquer la différence de soutien sans inventer une protection moins exigeante pour les Jeux.
+> **Déduire une évaluation systématique du seuil de 50 places.** Distinguer le seuil d’examen au cas par cas de la conclusion de la DDT sur les incidences du projet. L’analyse porte sur l’ensemble de ses emprises et de ses effets.
 
 > [!PIEGE]
 > **Produire un bénéfice net fictif.** Les passages à un meeting, les budgets nationaux des Jeux et les ventes d’un hôtel local ne sont ni additionnables ni directement comparables. Un gain de chiffre d’affaires privé ne rembourse pas automatiquement une dépense publique.
 
+> [!JURY]
+> Le jury valorise la comparaison objective des options, l’identification de la contrainte européenne et un calendrier avec des pilotes. Il relève que les solutions de transport collectif sont souvent les plus réalistes et qu’une succession de réunions peut faire perdre le temps que le préfet cherche à gagner. [Rapport du jury 2023, p. 71 à 73](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_mme_hayet_zeggar_presidente_des_jurys_de_concours_2023.pdf#page=71)
+
 ## Bilan
 
-La méthode tient en quatre opérations : **nommer la décision**, **qualifier la règle**, **comparer les solutions**, **désigner le responsable de la prochaine vérification**. Pour contrôler sa copie, relire seulement la première et la dernière phrase de la note : elles doivent permettre au préfet de savoir ce qu’il peut lancer aujourd’hui, ce qu’il doit suspendre et à quelles conditions il pourra réexaminer le dossier. Ici, l’action immédiate consiste à organiser les Jeux et à documenter les emprises, non à signer d’avance une dérogation.
+La méthode tient en quatre opérations. **Nommer la décision**, **qualifier la règle**, **comparer les solutions**, puis **désigner le pilote et fixer les échéances**. La note proposée écarte la dispense et l’emprise P3–P4 pour les Jeux. Elle engage la desserte du centre sur des emprises existantes et prévoit un arbitrage sur ses capacités, son accessibilité et son financement sous deux semaines.
