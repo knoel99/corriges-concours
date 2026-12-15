@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de management, sciences de gestion et numérique du 20 mars 2023 (23-MGMSGNME1, 4 heures, coefficient 16) étudie le groupe Ankama. Le premier dossier examine sa diversification et la maîtrise de sa chaîne de valeur. Le deuxième mesure la performance économique d’un tirage de bandes dessinées. Le troisième étudie la culture d’entreprise, le style de direction et l’influence des outils numériques sur l’identité des organisations.
@@ -28,7 +30,7 @@ Cette diversification est principalement liée au métier de création artistiqu
 | --- | --- |
 | Ressources humaines | Entre 300 et 350 salariés, dont des informaticiens, des graphistes et des animateurs. Les équipes spécialisées des filiales couvrent plusieurs métiers de la création et de l’édition. |
 | Ressources matérielles | Les locaux de travail et les serveurs utilisés pour faire fonctionner *Dofus* (documents 3 et 6). |
-| Ressources financières | Les apports initiaux des trois fondateurs s’élèvent à 9 000 €. En 2021, l’activité dégage 38 millions d’euros de chiffre d’affaires, dont 70 % viennent des jeux vidéo. Ces ventes constituent une source de recettes pour le développement du groupe. |
+| Ressources financières | Les apports initiaux des trois fondateurs s’élèvent à 9 000 €. Ankama peut réinvestir les recettes qui restent disponibles après paiement des dépenses. Le chiffre d’affaires de 38 millions d’euros en 2021 mesure les ventes, sans indiquer le montant disponible pour investir. |
 | Ressources immatérielles | Le Krosmoz, la notoriété de *Dofus*, le catalogue d’œuvres, la communauté de joueurs fidèles et le logiciel Ankama Launcher (documents 2, 4 et 6). |
 
 Ankama sait programmer des jeux en ligne, concevoir des univers graphiques, réaliser des animations et éditer des BD. Le combat au tour par tour de *Dofus* illustre son savoir-faire en conception de jeux. Le groupe possède aussi une compétence collective de coordination. Ses équipes savent développer des récits complémentaires et les diffuser sur une plateforme commune. La mini-série du comte Lance Durn et le webtoon qui la complète illustrent cette capacité (documents 5 à 7).
@@ -153,7 +155,7 @@ Les pratiques internes rendent ces valeurs visibles. Le tutoiement et les moment
 
 Le style de direction d’Anthony Roux est **à dominante paternaliste**. Il fait confiance à ses salariés, cultive des relations proches avec eux et veille à leur bien-être. Les CDI fréquents, la crèche, les aménagements sportifs et l’absence de jour de carence illustrent cette attention (documents 3 et 12).
 
-Cette proximité s’accompagne d’un suivi personnel de l’activité. Anthony Roux passe d’un projet à l’autre, vérifie l’avancement des équipes, donne des conseils et teste une version de *Waven*. Cette association d’une attitude protectrice et d’une autorité personnelle caractérise la direction paternaliste.
+Cette proximité s’accompagne d’un suivi personnel de l’activité. Anthony Roux passe d’un projet à l’autre, vérifie l’avancement des équipes, donne des conseils et teste une version de *Waven*. Son attitude protectrice et ce contrôle personnel des projets suggèrent une direction paternaliste. Les documents ne précisent pas dans quelle mesure les salariés participent aux décisions.
 
 ### Q3.3
 
