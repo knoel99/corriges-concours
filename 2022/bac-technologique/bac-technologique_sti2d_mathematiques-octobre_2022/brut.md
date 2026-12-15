@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques (22-2DPCMANC1) dure trois heures. Elle étudie la chute d’un parachutiste, le rendement d’un électrolyseur et le refroidissement d’une pièce en acier. L’exercice 4 propose un choix entre les ondes radio utilisées par une carte RFID et le refroidissement de deux maisons.
