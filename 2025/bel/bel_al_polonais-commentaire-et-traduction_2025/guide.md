@@ -4,75 +4,91 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve commune associe un commentaire en polonais et une version française. La garde du fascicule LCU 562 prévoit la traduction de tout ou partie du texte. Pour le polonais, les pages à vérifier sont les pages 16 et 17, avant le début du portugais à la page 18.
+L’épreuve commune associe un commentaire en polonais et une version française. Le sujet propose un extrait de *Jolanta* de Sylwia Chutnik (2015). Le commentaire porte sur les lignes 1 à 72. La version commence avec la description de la cité, ligne 49, et s’arrête à l’ascension du père, ligne 64.
 
-**Corrigé incomplet.** La notice disponible ne reproduit ni l’extrait ni la consigne de version. Les exemples grammaticaux du guide servent à s’entraîner. Aucun n’est tiré du sujet.
+Le passage va du deuil de Jolanta aux scènes de voisinage, puis revient à un souvenir d’enfance. Le commentaire demande de relier ces changements de point de vue et de registre. La version fait entendre une voix familière et exaspérée, puis adopte le regard d’une enfant. L’épreuve dure six heures et autorise le dictionnaire unilingue. Prévoir une relecture distincte pour vérifier le polonais du commentaire et la fidélité de la version.
 
 ## Commentaire en polonais
 
-### Q1
-> [!INDICATION]
-> Pour repérer qui parle, relever les verbes conjugués, y compris dans les propositions sans pronom sujet. Où la personne grammaticale change-t-elle ?
+### Analyse de l’ensemble de l’extrait
 
 > [!INDICATION]
-> Comparer *pamiętam* et *ja pamiętam*. Que reste-t-il de l’information sur la personne quand on retire *ja* ? Chercher dans les phrases voisines ce qui pourrait motiver sa présence.
+> Repérer ce que Jolanta cherche dans les premières lignes. Relever ensuite les passages où l’ascenseur est évoqué. Qui s’y trouve ou en parle à chaque fois ?
+
+> [!INDICATION]
+> Comparer ce que le frère conseille de faire des chutes de tissu et ce que la mère en faisait. Qu’est-ce que cette reprise permet de comprendre dans la situation de Jolanta ?
+
+> [!INDICATION]
+> Dans les dernières lignes, marquer les transitions du passé au présent puis du présent au passé. À chaque transition, se demander ce que le récit emprunte à la perception de Jola.
 
 #### Solution
 
-**La notice ne permet pas de formuler la problématique du commentaire.** Pour travailler l’énonciation en attendant de disposer de l’extrait, on peut étudier l’effet d’un pronom sujet en polonais.
+**Problématique** — Jak Sylwia Chutnik wiąże doświadczenie żałoby Jolanty z życiem na blokowisku i podważa baśniową obietnicę ocalenia?
 
-**Rappel de cours — La personne et le point de vue**
+Po śmierci matki Jolanta szuka kogoś, kto powiedziałby jej, jak żyć. Otacza ją jednak świat, w którym sąsiedzi spierają się o żarówki i śmieci, a brat wyznacza jej przyszłość, licząc koszty utrzymania. W tym samym świecie pięcioletnia Jola może sobie jeszcze wyobrazić, że ojciec wybije pięścią otwór w ścianie windy i wydostanie się aż do nieba. Chutnik zestawia żałobę z codzienną przemocą blokowiska, a niezwykłą przygodę w windzie opowiada tak, by pokazać zarówno siłę dziecięcej wiary w ratunek, jak i jej kruchość.
 
-En polonais, la terminaison de *pamiętam* (« je me souviens ») indique déjà la première personne du singulier. Le pronom *ja* peut attirer l’attention sur celui qui parle. Pour savoir s’il oppose son souvenir à celui de quelqu’un d’autre, il faut chercher un second point de vue dans le contexte.
+Już w pierwszym zdaniu brat zostaje oceniony przez porównanie z rodzicami. Znika na całe dni i rzadko zostawia pieniądze. Tymczasem Jolanta nocą widzi własny pogrzeb, a po szkole chodzi na cmentarz, lecz ani razu nie dociera do grobu matki (w. 1–9). Powtarzające się czasowniki niedokonane nadają jej wędrówkom rytm, w którym kolejne próby nie przynoszą ulgi. Dziewczyna przechodzi od cmentarza do kościoła, od kościoła do śmietników, potem zamyka się w domu. Jej rozpacz wyraża się w kopaniu puszki i zrzucaniu przedmiotów z półek. W zdaniu o specjalnym wydaniu wiadomości narracja zbliża się do jej myśli. Jolanta spodziewa się po bezosobowym głosie radia wskazówki na własne życie i gotowa jest ją nawet zanotować. Zderzenie nadzwyczajnej wiadomości z tak samotną prośbą odsłania skalę utraty.
 
-On peut formuler ce raisonnement en polonais à partir des deux formes étudiées.
+Brat oferuje gotową odpowiedź w postaci zawodu krawcowej (w. 10–19). Z kanapy poucza siostrę i uzasadnia swoje żądania kosztami wyżywienia. Określenie „dwie gęby” sprowadza potrzeby domowników do jednej pozycji w rachunku, a zdanie o próżnowaniu sugeruje z góry, że Jolanta będzie chciała żyć na cudzy koszt. Jego rady o wyglądzie i dorabianiu określają, na jaką samodzielność może sobie pozwolić młoda kobieta. Jolanta przypomina współczesnego Kopciuszka. Możliwość odmiany losu zostaje w książkach, do których odsyła ją brat, kwitując sprawę posagu. Inny sens mają skrawki tkanin w scenie z matką (w. 20–22). To z nich powstaje pokaz mody dla lalek, a domowe firanki mogą się zmienić w welon. Ten sam gest szycia, który brat podporządkowuje konieczności zarobku, był kiedyś wspólną zabawą. Co więcej, uczestniczki same rozdzielają role weselne, a papieros wnosi do zabawy zwyczajny, nieco komiczny szczegół. Wspomnienie o matce pozwala więc dostrzec, jak wiele swobody straciła Jolanta.
 
-*Końcówka czasownika „pamiętam” wskazuje już na pierwszą osobę liczby pojedynczej. Co wnosi zaimek „ja”? Gdyby z poprzedniego zdania wynikało, że inni o czymś zapomnieli, zaimek ten uwydatniałby kontrast między pamięcią jednej osoby a niepamięcią pozostałych. Sam zaimek nie wystarcza jednak, by przypisać wypowiedzi ton polemiczny.*
+Zdanie o śmierci matki łączy wspomnienie z opisem bloku (w. 23–31). Powtórzenie „nadal” podkreśla, że w życiu sąsiadów nic się właściwie nie zmienia. To napięcie między ludźmi każe drgać żarówce windy, jak gdyby kłótnie oddziaływały bezpośrednio na instalację elektryczną. W nawiasach mnożą się wykroczenia, miejsca i przedmioty. Sucha drobiazgowość tego spisu przypomina protokół, w którym zarówno brud, jak i wtargnięcie w cudzą przestrzeń dają się zapisać jako kolejne pozycje. Gdy blok sam zaczyna przemieniać mieszkańców w „żywe roboty” (w. 32–35), staje się sprawcą ich mechanicznej egzystencji. Pytania o hałas pokazują, jak drobne odgłosy, od szurania kapciami po dźwięk telewizora, naruszają resztki prywatności.
+
+Jolanta obserwuje komin zza szyby, a głosy sąsiadów wypełniają opowieść (w. 36–47). Za zamkniętymi drzwiami dochodzi do przemocy, na zewnątrz zaś obowiązuje rytuał powitań. Rym między „Uszanowanie” a „Sranie” rozbija tę fasadę i obnaża agresję obecną w codziennych kontaktach. Po przerwie w tekście obraz przygarbionych drobin ludzkich i pospieszne urywki zdań oddają ruch, w którym nikt nie zważa na innych (w. 49–53). Widać to w groteskowej historii kobiety, która ciągnie martwego psa na smyczy i nawet się nie odwraca. Zderzenie wulgarnego czasownika z urzędowo brzmiącym słowem „pośmiertnie” sprawia, że obraz zaniedbania jest równocześnie odpychający i absurdalny.
+
+Winda skupia w sobie te sprzeczności (w. 54–58). Pozwala przemieszczać się po bloku, a wskutek ścisku i zabawy przyciskami zamienia się w pułapkę. Czas teraźniejszy utrwala powtarzalny cykl ruchu, zastoju i paniki. Wzmianka o Supermanie ośmiesza oczekiwanie, że ktoś rozwiąże problem mieszkańców. Zarazem prowadzi do wspomnienia pięcioletniej Joli (w. 59–72), dla której takim wybawcą jest tata. Opowieść zaczyna się w czasie przeszłym, ale po pytaniu dziecka ojciec już na oczach czytelnika przemienia się w bohatera. Uścisk i dotyk szorstkiego zarostu są bliskie codziennemu doświadczeniu dziewczynki. Przebicie ściany, wspinaczka ku niebu i wyczyny godne Rambo ukazują, jak wyobraźnia nadaje ojcowskiej opiece nadludzką moc. W książce Ludwika Jerzego Kerna hotelowa kabina z psem Ferdynandem Wspaniałym wylatuje ponad dach. To porównanie zapowiada cudowną podróż, a po scenie z martwym psem kieruje wyobraźnię ku światu, w którym zwierzę samo może przeżywać niezwykłe przygody.
+
+Po ruchu w górę następuje spadanie kabiny, a pochwałę niezwyciężonego taty zamyka jego praktyczny zakaz samotnej jazdy. Ostatnie pytanie, co zrobi Jola, jeśli ojca nie będzie w pobliżu, wyznacza granicę tej fantazji. Fragment zaczyna się od nieobecności opiekunów i wraca do możliwości ich utraty. **Baśniowy ratunek daje dziecku chwilowe poczucie bezpieczeństwa, a groteska wydobywa przemoc i obojętność świata, w którym to poczucie tak łatwo znika.**
 
 > [!METHODE]
-> Pour passer d’une observation à une interprétation, essayer une reformulation minimale. Si la phrase reste grammaticale, préciser ce que la variante fait perdre au lecteur. Vérifier cette hypothèse sur une seconde occurrence ou sur une réplique voisine.
+> Partir d’un détail avant de formuler une interprétation. Aux lignes 23 à 24, la répétition signale que la vie collective continue malgré la mort de la mère. Le rapprochement entre la lumière qui vacille et les tensions du voisinage inscrit ensuite ces conflits dans le décor matériel du bloc.
 
 > [!PIEGE]
-> Le *je* d’une traduction française peut correspondre à la seule terminaison du verbe polonais. Compter les *je* de la version pour conclure à une insistance de la voix qui parle fausserait le commentaire.
+> Le blocage de l’ascenseur avec le père ouvre un souvenir. Les exploits qui suivent relèvent de l’imagination enfantine. Pour distinguer les deux plans, s’appuyer sur le changement de temps et sur le retour à la prudence dans la dernière phrase.
+
+> [!JURY]
+> Le rapport invite à dépasser le portrait descriptif des habitants. Il attend une analyse de l’immeuble comme lieu d’enfermement, du mélange des registres et de la façon dont le récit détourne les motifs du conte pour éclairer la situation de Jolanta. [Rapport du jury, p. 2–9](https://www.ens-lyon.fr/sites/default/files/2025-11/Polonais%202025%20OK%20Lyon%20RELU.pdf#page=2)
 
 ## Traduction en français
 
-### Q2
-> [!INDICATION]
-> Délimiter la version d’après la consigne propre au polonais. Si elle commence en cours de texte, remonter jusqu’aux noms que reprennent les premiers pronoms.
+### Version des lignes 49 à 64
 
 > [!INDICATION]
-> Au passé, distinguer le genre que marque le verbe polonais de celui que révèle le complément. En français, quel mot commande l’accord du participe passé employé avec *avoir* ?
+> Délimiter le passage d’après la consigne. Repérer les fragments de phrase du premier paragraphe et déterminer à quoi chacun se rattache.
+
+> [!INDICATION]
+> Aux lignes 54 à 64, distinguer les incidents répétés, le souvenir du blocage et la scène héroïque que l’enfant imagine. Comparer les temps des verbes dans ces trois moments.
+
+> [!INDICATION]
+> Comparer le registre des mots employés pour désigner les habitants, raconter l’incident du chien et évoquer la réaction de la petite Jola. Quels écarts le français doit-il faire entendre ?
 
 #### Solution
 
-**Aucune phrase de la version ne peut être établie à partir de la notice.** La page indiquée dans le lien sert à retrouver la langue choisie. Seule la consigne permet de décider où commencer et où s’arrêter.
+La cité, un amas de particules humaines qui se voûtent sous des plafonds bas. Qui vont quelque part en traînant les pieds dès le matin. Ou qui se précipitent en claquant les portes. Si au moins ils savaient où ils courent comme ça, sans même avoir le temps de retenir la porte. Un jour, une bonne femme était tellement pressée que son chien a crevé au bout de sa laisse, et elle le traînait par terre parce qu’elle n’avait pas le temps de se retourner. La caboche du chien cognait contre les marches. Et il a pissé dans l’ascenseur, à titre posthume.
 
-**Rappel de cours — Le genre et l’accord**
+Et puis, cet ascenseur. Ça démarre, ça s’arrête, de quoi devenir dingue. Les citoyens restent coincés dedans parce qu’ils appuient sur plusieurs boutons à la fois pour s’amuser. Et après, ils martèlent la porte à coups de poing et appuient frénétiquement sur le bouton d’alarme, en espérant on ne sait quoi, Superman peut-être. Pourquoi avoir joué avec les boutons, pourquoi s’entasser à dix dans la cabine, c’est trop demander d’attendre ?
 
-En polonais, les formes du passé *widziałam* et *widziałem* renseignent sur la personne qui parle. En français, dans *je l’ai vu* ou *je l’ai vue*, le participe s’accorde avec le complément d’objet direct *l’* placé avant l’auxiliaire. Les deux exemples suivants supposent que le pronom désigne une personne et que le récit appelle le passé composé.
+Un jour, l’ascenseur s’est bloqué avec Jolanta et son père dedans. Jola avait cinq ans. À cet âge, quand il y a un problème, on attrape un adulte par la main et on fait la moue, la bouche en fer à cheval.
 
-| Forme polonaise | Qui voit ? | Qui est vu ? | Version française |
-|---|---|---|---|
-| *Widziałam go.* | Une femme | Un homme | Je l’ai vu. |
-| *Widziałem ją.* | Un homme | Une femme | Je l’ai vue. |
+— Papa, et maintenant ?
 
-Le premier exemple fait apparaître une perte d’information possible. En français, *je* ne renseigne plus sur le genre de la personne qui parle. Ajouter « moi, une femme » introduirait une insistance absente de la forme polonaise.
-
-**Rappel de cours — L’aspect et les temps du récit**
-
-L’imperfectif *czytać* peut présenter la lecture en cours ou permettre d’en mesurer la durée. Le perfectif *przeczytać* présente la lecture comme menée à son terme. Comparer les deux groupes suivants.
-
-- *Czytałam książkę przez godzinę* se traduit par « J’ai lu le livre pendant une heure ». On ignore si la lectrice l’a terminé.
-- *Przeczytałam książkę w godzinę* se traduit par « J’ai lu le livre en une heure ». Cette fois, la durée indiquée est celle qu’il a fallu pour finir le livre.
-
-Les deux traductions emploient le passé composé. C’est ici le choix entre « pendant » et « en » qui restitue la différence d’aspect.
+Et aussitôt papa se change en super-héros, vous prend dans ses bras, vous râpe la joue de sa barbe et défonce la paroi d’un coup de poing. Ensuite, il bondit sur le toit de la cabine et grimpe le long des câbles poisseux de graisse. Comme Ferdinand le Magnifique, tout en haut, jusqu’au ciel.
 
 > [!METHODE]
-> Relire d’abord la version seule pour vérifier qu’on sait à qui renvoie chaque pronom français. Revenir ensuite au polonais et contrôler, verbe par verbe, qui agit, sur qui porte l’action et ce que l’on sait de son achèvement.
+> Aux lignes 49 à 53, « la cité » situe l’ensemble d’immeubles, tandis que « particules humaines » conserve la réduction des habitants à de minuscules éléments. Les phrases détachées du début reproduisent les à-coups de leurs déplacements. Dans la scène du chien, « a pissé » et « à titre posthume » gardent le heurt entre expression crue et formule solennelle.
+
+> [!METHODE]
+> Le passage de l’imparfait et du passé composé au présent accompagne le changement de perspective dans le souvenir. Avec « la bouche en fer à cheval », la moue reste un geste visible. « Défonce la paroi » traduit le résultat du coup de poing. « Ferdinand le Magnifique » reprend le titre français publié du livre de Kern. [Notice bibliographique](https://bcd.ville-issy.fr/index.php?id=1512&lvl=coll_see)
+
+> [!PIEGE]
+> Le récit se poursuit après l’image de l’ascension. La réplique de Jola à son père qui suit cette image relève du commentaire, au-delà de la borne finale de la version.
+
+> [!JURY]
+> Le rapport demande de conserver la précision des images, le rythme haché et la crudité du texte. Il relève aussi le risque de décalage entre ce registre familier et un argot contemporain trop marqué. [Rapport du jury, p. 10–12](https://www.ens-lyon.fr/sites/default/files/2025-11/Polonais%202025%20OK%20Lyon%20RELU.pdf#page=10)
 
 ## Bilan
 
-Une même terminaison polonaise peut fournir au commentaire un indice sur la voix qui parle et poser un problème d’accord en version. Pour vérifier les deux exercices ensemble, comparer les personnes identifiées dans le commentaire aux sujets et aux compléments retenus en français. Cette vérification reste à faire sur l’extrait de 2025.
+Pour le commentaire, relier les reprises d’un motif aux changements de voix ou de temps. Pour la version, relire d’abord le français seul, puis revenir au polonais pour vérifier qui agit, sur qui porte l’action et ce que le verbe dit de son achèvement. La scène de l’ascenseur demande ces deux lectures à la fois.
