@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve *Culture et Sciences Chorégraphiques* du mercredi 19 juin 2024 dure quatre heures, sans document ni calculatrice. Elle comporte deux parties de même poids, avec deux heures indicatives pour chacune. La première demande d’analyser un extrait vidéo par cinq questions à deux points. La seconde porte sur l’histoire de l’art chorégraphique et demande de choisir entre une dissertation sur les collaborations artistiques et trois questions sur la *postmodern dance*.
@@ -62,7 +64,7 @@ Chercher ensuite le **rapport entre les deux organisations temporelles**. La syn
 
 La **structure** est le parcours de l’extrait. Décrire la situation initiale, puis distinguer les séquences à partir de changements précis de formation, de matériau, de rythme ou d’espace. Un retour de motif peut faire reconnaître une reprise. La qualifier de variée si un paramètre change, par exemple la direction, le niveau ou le nombre d’interprètes. Justifier le découpage et préciser le rapport entre les séquences, par exemple une continuité, une opposition ou une transformation progressive.
 
-Les **principes de composition** sont les opérations à l’œuvre dans ces séquences. Une répétition réitère un mouvement ou une phrase. Une accumulation ajoute des éléments au matériau. L’unisson réunit plusieurs interprètes dans un même mouvement exécuté simultanément. Le canon organise des reprises décalées du même passage. Pour retenir l’un de ces procédés, expliquer sur quel motif identifiable il porte et quel effet produit son mode de répartition dans le groupe. Le découpage vaut pour la portion visionnée.
+Les **principes de composition** sont les opérations à l’œuvre dans ces séquences. Une répétition réitère un mouvement ou une phrase. Une accumulation ajoute des éléments au matériau. L’unisson réunit plusieurs interprètes dans un même mouvement exécuté simultanément. Dans un canon, plusieurs danseurs ou groupes exécutent la même phrase avec des départs décalés, de sorte que les reprises se chevauchent. Pour retenir l’un de ces procédés, expliquer sur quel motif identifiable il porte et quel effet produit son mode de répartition dans le groupe. Le découpage vaut pour la portion visionnée.
 
 > [!METHODE]
 > Lorsque le premier état d’un motif revient transformé, noter à côté du repère le paramètre modifié. La comparaison des deux occurrences donne une justification directe de la variation.
@@ -94,7 +96,7 @@ Les **matériaux dansés** sont les actions et qualités de mouvement que la com
 
 #### Solution
 
-L’identification s’appuie sur un **faisceau d’indices**. Associer des traits liés au vocabulaire, à l’écriture de groupe, à l’usage du plateau et au rapport au son. Les confronter à des œuvres, à des méthodes de composition ou à des pratiques scéniques situées dans le temps. Une hypothèse de période ou de courant doit expliquer plusieurs traits du fragment. À titre de comparaison, des gestes ordinaires conduisent à examiner la piste de Judson si la présence de tâches réglées ou le traitement du lieu la renforce également.
+L’identification s’appuie sur un **faisceau d’indices**. Associer des traits liés au vocabulaire, à l’écriture de groupe, à l’usage du plateau et au rapport au son. Les confronter à des œuvres, à des méthodes de composition ou à des pratiques scéniques situées dans le temps. S’appuyer sur plusieurs traits du fragment pour proposer à la fois une période et un courant. À titre de comparaison, des gestes ordinaires conduisent à examiner la piste de Judson si la présence de tâches réglées ou le traitement du lieu la renforce également.
 
 L’attribution à un chorégraphe précis exige des indices distinctifs supplémentaires, par exemple le rapprochement argumenté avec une pièce connue. Formuler le résultat au degré de certitude permis par le fragment. La partie écrite ne livre aucun élément d’attribution de l’extrait. **Son époque, son courant et son auteur restent indéterminables sur cette seule base.**
 
@@ -255,9 +257,9 @@ Les choix de présenter des corps dans des activités courantes ou de partager l
 
 #### Solution
 
-**Origines.** Au début des années 1960, Robert Dunn anime des ateliers de composition au studio de Merce Cunningham. L’influence de John Cage se lit dans la recherche de procédures et de partitions ouvertes, ainsi que dans l’usage possible du hasard. Les ateliers donnent aux participants des outils pour essayer et discuter une proposition. En amont du premier concert de Judson, Simone Forti explore déjà la composition par tâches dans *Huddle* (1961). Les participants forment un groupe compact et se relaient pour le gravir et le rejoindre. La règle produit un ensemble de prises, de déplacements et de rééquilibrages.
+**Origines.** Dès l’automne 1960, Robert Dunn anime des ateliers de composition au studio de Merce Cunningham. L’influence de John Cage se lit dans la recherche de procédures et de partitions ouvertes, ainsi que dans l’usage possible du hasard. Les ateliers donnent aux participants des outils pour essayer et discuter une proposition. Simone Forti, qui participe au premier atelier, explore la composition par tâches dans *Huddle* (1961). Les participants forment un groupe compact et se relaient pour le gravir et le rejoindre. La règle produit un ensemble de prises, de déplacements et de rééquilibrages.
 
-**Place dans l’histoire.** Le premier concert à la Judson Memorial Church a lieu en juillet 1962, à New York. De 1962 à 1964, le Judson Dance Theater rassemble des propositions diverses d’artistes comme Yvonne Rainer, Trisha Brown, Steve Paxton ou Lucinda Childs. Auparavant, une chorégraphe comme Martha Graham avait mis au point une technique moderne au service de la tension dramatique. Cunningham a ouvert d’autres voies en travaillant l’autonomie de la danse par rapport à la musique et la composition par procédures. À Judson, les gestes quotidiens, la répartition des actions entre interprètes et les choix de lieux peuvent constituer le projet d’une pièce. Le collectif donne une visibilité commune à ces expériences.
+**Place dans l’histoire.** Le 6 juillet 1962, des participants aux ateliers de Dunn présentent leurs travaux lors du premier concert à la Judson Memorial Church, à New York. De 1962 à 1964, le Judson Dance Theater rassemble des propositions diverses d’artistes comme Yvonne Rainer, Trisha Brown, Steve Paxton ou Lucinda Childs. Auparavant, une chorégraphe comme Martha Graham avait mis au point une technique moderne au service de la tension dramatique. Cunningham a ouvert d’autres voies en travaillant l’autonomie de la danse par rapport à la musique et la composition par procédures. À Judson, les gestes quotidiens, la répartition des actions entre interprètes et les choix de lieux peuvent constituer le projet d’une pièce. Le collectif donne une visibilité commune à ces expériences.
 
 **Prolongements.** Dans *Man Walking Down the Side of a Building* (1970), Trisha Brown fait marcher un interprète équipé d’un harnais sur la façade d’un bâtiment. Une action familière devient un problème de gravité et de lieu. En 1972, les recherches de Steve Paxton amorcent le *contact improvisation*. Les transferts de poids, les appuis et les réactions à un partenaire donnent des ressources à l’invention du mouvement. Dans *Dance* (1979), Lucinda Childs agence des motifs dansés répétés en relation avec la musique de Philip Glass et le film conçu par Sol LeWitt. La projection sur un écran transparent fait coexister le mouvement filmé et la danse en scène, et permet au regard de suivre autrement les récurrences et les différences. Ces trois exemples suivent directement les trajectoires de membres de Judson.
 
