@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 À El Hierro, le vent peut souffler très fort quand l’île consomme peu. À l’inverse, une pointe de demande peut survenir quand les éoliennes tournent au ralenti. **Comment décaler dans le temps l’utilisation de l’électricité produite ?** La station de transfert d’énergie par pompage (STEP) stocke de l’eau en altitude. Les véhicules électriques offrent une autre possibilité de stockage.
@@ -101,7 +103,7 @@ La STEP se comporte comme une réserve rechargeable. Il faut vérifier séparém
 > Suivre l’eau du bassin amont jusqu’à la turbine. À partir de la turbine, suivre ce qui tourne, puis ce qui transporte l’électricité.
 
 > [!INDICATION]
-> Sur le DR1, les deux cases « Convertir » sont séparées par une flèche déjà renseignée. Quelle forme d’énergie la première machine communique-t-elle à la seconde ?
+> Sur le DR1, la flèche entre les deux cases « Convertir » porte déjà la mention « énergie mécanique ». Quelle machine reçoit cette énergie et la transforme en électricité ?
 
 #### Solution
 
@@ -140,7 +142,7 @@ h &= z_{\text{sup}}-z_{\text{inf}}\\
 \end{aligned}
 $$
 
-Même après les travaux, le bassin supérieur contient plus d’eau que le bassin inférieur ne peut en recevoir. La capacité du bassin inférieur, **150 000 m³**, fixe donc la limite du transfert en une vidange.
+Même après les travaux, le réservoir supérieur peut contenir plus d’eau que le bassin inférieur. La capacité du bassin inférieur, **150 000 m³**, fixe donc le volume maximal turbinable.
 
 $$
 \begin{aligned}
@@ -174,7 +176,9 @@ $$
 
 La chute de l’eau fournit l’énergie d’entrée. La production électrique est l’énergie utile. Le rendement vaut
 
-$$\eta=\frac{W_{e,\max}}{W_{p,\max}}$$
+$$
+\eta=\frac{W_{e,\max}}{W_{p,\max}}
+$$
 
 Il suffit de multiplier les deux membres par l’énergie potentielle pour isoler la production électrique.
 
@@ -273,16 +277,19 @@ Pour les 24 mois réunis, on retient **août 2024 au maximum et novembre 2024 au
 
 Dans le bilan du DT5, l’éolien est la source renouvelable. L’eau remontée grâce au vent restitue une partie de l’énergie déjà produite. Ajouter l’électricité de turbinage à l’éolien conduirait à compter deux fois une partie de la production.
 
-La part renouvelable en pourcentage s’écrit
+La part renouvelable est le rapport suivant, à exprimer en pourcentage.
 
-$$r=100\,\frac{E_{\text{éolien}}}{E_{\text{total}}}$$
+$$
+r=\frac{E_{\text{éolien}}}{E_{\text{total}}}
+$$
 
 Pour juillet, on obtient par exemple
 
 $$
 \begin{aligned}
-r_{\text{juillet}} &= 100\times\frac{4\,911}{6\,119}\\
-&\approx 80{,}26\ \%
+r_{\text{juillet}} &= \frac{4\,911}{6\,119}\\
+&\approx 0{,}8026\\
+&= 80{,}26\ \%
 \end{aligned}
 $$
 
@@ -313,7 +320,9 @@ Le DT6 donne **956 g éq. CO₂/kWh pour le diesel** et **13 g éq. CO₂/kWh po
 
 Pour obtenir des tonnes à partir des MWh du DT5, il reste à diviser le produit par 1 000.
 
-$$m\ (\mathrm{t})=\frac{E\ (\mathrm{MWh})\times i\ (\mathrm{g/kWh})}{1\,000}$$
+$$
+m\ (\mathrm{t})=\frac{E\ (\mathrm{MWh})\times i\ (\mathrm{g/kWh})}{1\,000}
+$$
 
 Pour la production diesel,
 
@@ -575,6 +584,8 @@ L’éolienne a deux interfaces. Le trait en tirets rejoint le réseau exploitan
 
 #### Solution
 
+Le DT1 prévoit jusqu’à 2 500 machines par réseau. Avec 11 bits d’hôte, les deux adresses réservées laissent $2^{11}-2$, soit 2 046 adresses utilisables. Il faut donc au moins 12 bits d’hôte. C’est ce que fournit le préfixe `/20` relevé sur le DT8.
+
 Le masque du réseau exploitant s’obtient en regroupant les bits par huit.
 
 | Octet | Écriture binaire du masque | Valeur décimale |
@@ -667,9 +678,13 @@ En turbinage, la hauteur de chute permet de produire de l’électricité. En po
 
 Le bloc détaillé « Turbine » du DTS1 donne, pour **une seule machine**,
 
-$$Q_t=0{,}50\ \mathrm{m^3/s}$$
+$$
+Q_t=0{,}50\ \mathrm{m^3/s}
+$$
 
-$$P_{\text{unitaire}}=2{,}83\ \mathrm{MW}$$
+$$
+P_{\text{unitaire}}=2{,}83\ \mathrm{MW}
+$$
 
 Sur le DRS1, on procède en deux traits.
 
@@ -727,9 +742,13 @@ $$
 
 Dans le bloc « Pompe », le premier nombre est le débit maximal. En les classant par ordre croissant, on trouve
 
-$$Q_{p,\min}=0{,}138\ \mathrm{m^3/s}$$
+$$
+Q_{p,\min}=0{,}138\ \mathrm{m^3/s}
+$$
 
-$$Q_{p,\max}=0{,}46\ \mathrm{m^3/s}$$
+$$
+Q_{p,\max}=0{,}46\ \mathrm{m^3/s}
+$$
 
 Le DRS2 porte le **débit en abscisse** et la **hauteur manométrique en ordonnée**. La hauteur de refoulement vaut 660 m de colonne d’eau.
 
@@ -888,7 +907,7 @@ Les deux appels de courant apparaissent **pendant les accélérations**. Le mote
 
 #### Solution
 
-La profondeur de décharge, ou DoD, mesure la fraction de la charge initiale qui a été prélevée. Sur le DTS2, les lectures au dixième d’Ah donnent les ordres de grandeur suivants.
+La profondeur de décharge, ou DoD, rapporte la charge prélevée à la capacité de la batterie pleine. Sur le DTS2, la batterie part pleine et les lectures au dixième d’Ah donnent les ordres de grandeur suivants.
 
 | Moment du trajet | Charge disponible | Charge prélevée depuis le départ |
 |---|---:|---:|
@@ -901,9 +920,10 @@ La récupération restitue environ 0,2 Ah après le minimum. La décharge nette 
 
 $$
 \begin{aligned}
-\mathrm{DoD}_{\text{trajet}} &= 100\,\frac{Q_0-Q_{\text{fin}}}{Q_0}\\
-&\approx 100\,\frac{123{,}5-123{,}1}{123{,}5}\\
-&\approx \boxed{0{,}32\ \%}
+\mathrm{DoD}_{\text{trajet}} &= \frac{Q_0-Q_{\text{fin}}}{Q_0}\\
+&\approx \frac{123{,}5-123{,}1}{123{,}5}\\
+&\approx 0{,}0032\\
+&= \boxed{0{,}32\ \%}
 \end{aligned}
 $$
 
@@ -945,11 +965,15 @@ Avec les lectures retenues, **246 trajets entiers** respectent le seuil à tout 
 
 Un tour représente $2\pi$ radians et une minute dure 60 secondes. Si $N$ est exprimée en tr/min, la vitesse angulaire en rad/s est
 
-$$\Omega=\frac{2\pi N}{60}$$
+$$
+\Omega=\frac{2\pi N}{60}
+$$
 
 Le produit d’un couple en N·m par une vitesse angulaire en rad/s donne des watts. On divise par 1 000 pour répondre en kW.
 
-$$P_{\text{méca}}\ (\mathrm{kW})=\frac{C\Omega}{1\,000}$$
+$$
+P_{\text{méca}}\ (\mathrm{kW})=\frac{C\Omega}{1\,000}
+$$
 
 Les colonnes 1 et 3 fournies sur le DRS4 gardent la partie entière de la vitesse angulaire. On applique la même convention aux sept points à compléter.
 
@@ -1050,16 +1074,16 @@ Les points 0 et 6 sont sur les axes, à puissance mécanique nulle. Les quadrant
 
 #### Solution
 
-La phase cherchée est la **décélération avec freinage récupératif**. Les roues entraînent la machine qui oppose un couple au mouvement. Elle transforme une partie de l’énergie mécanique du véhicule en énergie électrique. Le courant change de signe et la charge de la batterie remonte.
+La phase cherchée est la **décélération avec freinage récupératif**. Les roues entraînent la machine qui oppose un couple au mouvement. Le couple est négatif et la vitesse de rotation est positive. Le produit $C\Omega$ est donc négatif en mode générateur. La machine transforme une partie de l’énergie mécanique du véhicule en énergie électrique. Le courant change de signe et la charge de la batterie remonte.
 
-Sur les deux lignes du **DRS5**, les intervalles sont approximatifs. On laisse les segments de repos en noir.
+Sur les deux lignes du **DRS5**, les intervalles sont approximatifs. On laisse en noir les segments où les échanges d’énergie sont nuls ou négligeables.
 
 | DRS5 | 0 à 10 s | 10 à 55 s | 55 à 90 s | 90 à 100 s |
 |---|:---:|:---:|:---:|:---:|
 | Batterie | $\rule{1.4em}{0.2em}$ | $\textcolor{red}{\rule{6.3em}{0.2em}}$ | $\textcolor{green}{\rule{4.9em}{0.2em}}$ | $\rule{1.4em}{0.2em}$ |
 | État | Repos | Décharge | Recharge | Repos |
 | Motorisation | $\rule{1.4em}{0.2em}$ | $\textcolor{red}{\rule{6.3em}{0.2em}}$ | $\textcolor{green}{\rule{4.9em}{0.2em}}$ | $\rule{1.4em}{0.2em}$ |
-| Mode | Inactive | Moteur | Générateur | Inactive |
+| Mode | Inactive | Moteur | Générateur | Activité faible, puis arrêt |
 
 - **En rouge**, entre environ 10 et 55 s, le courant est positif. La batterie se décharge et la machine fournit de l’énergie mécanique aux roues.
 - **En vert**, entre environ 55 et 90 s, le courant est négatif. La machine fonctionne en générateur et la batterie se recharge.
