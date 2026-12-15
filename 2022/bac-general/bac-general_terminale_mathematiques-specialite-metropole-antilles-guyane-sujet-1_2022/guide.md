@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures demande de choisir trois exercices parmi quatre. Chacun est noté sur 7 points et le total est ramené sur 20. Le corrigé traite les quatre exercices. Les repères Q1 à Q39 suivent l’ordre des sous-questions et chaque titre est suivi du numéro d’origine dans l’exercice ou la partie.
@@ -11,7 +13,7 @@ Cette épreuve de quatre heures demande de choisir trois exercices parmi quatre.
 - **Exercice 1.** Les deux protocoles se traitent séparément. Le premier mobilise l’exponentielle, la dérivation et le théorème des valeurs intermédiaires. Le second mène d’une récurrence affine à une suite géométrique, puis à un calcul de seuil avec le logarithme.
 - **Exercice 2.** Le fil conducteur est le projeté orthogonal d’un point sur une droite. On le détermine par une intersection droite-plan, puis par un produit scalaire, avant de l’utiliser dans un calcul d’aire.
 - **Exercice 3.** On passe de la lecture de pourcentages à un arbre conditionnel, puis à la loi binomiale et au calcul de probabilités cumulées. Le taux moyen d’augmentation des salaires se calcule directement à partir des proportions de salariés.
-- **Exercice 4.** Six questions indépendantes testent les limites, les primitives, la convexité et les équations exponentielles. Sur la copie d’examen, l’indication de la lettre suffit.
+- **Exercice 4.** Six questions indépendantes testent les limites, les primitives, la convexité et les équations exponentielles. Sur la copie d’examen, le numéro de la question et la lettre choisie suffisent.
 
 On peut consacrer dix minutes au choix des exercices, environ soixante-dix minutes à chacun et vingt minutes à la relecture. Les questions de mise en place, comme trouver le vecteur directeur ou compléter l’arbre, se traitent rapidement. Les arguments à détailler concernent surtout l’unicité du seuil, l’hérédité de la récurrence et le choix de la hauteur du tétraèdre. En entraînement, chercher chaque question avant d’ouvrir une indication, puis reprendre le raisonnement avant de lire la solution.
 
@@ -116,7 +118,7 @@ $$
 **2.b — Durée d’efficacité**
 
 > [!INDICATION]
-> Cherchez quand la quantité est au-dessus du seuil en utilisant le sens de variation de part et d’autre du maximum.
+> Cherchez quand la quantité atteint ou dépasse le seuil en utilisant le sens de variation de part et d’autre du maximum.
 
 > [!INDICATION]
 > Calculez le temps écoulé entre les deux passages au seuil, puis convertissez-le en minutes.
@@ -140,7 +142,7 @@ $$
 **La durée d’efficacité, à la minute près, est de 146 minutes, soit 2 h 26 min.**
 
 > [!PIEGE]
-> Une différence d’heures décimales se convertit en minutes par multiplication par $60$. Pour encadrer la différence, soustrayez la borne haute de $\alpha$ à la borne basse de $\beta$ pour le minimum, puis prenez les deux autres bornes pour le maximum.
+> Une différence d’heures décimales se convertit en minutes par multiplication par $60$. Pour obtenir la borne inférieure de la différence, soustrayez la borne haute de $\alpha$ à la borne basse de $\beta$. Utilisez les deux autres bornes pour obtenir la borne supérieure.
 
 ## Partie B — Étude du deuxième protocole
 
@@ -277,7 +279,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour une récurrence affine $u_{n+1}=au_n+b$, cherchez une valeur $L$ vérifiant $L=aL+b$. La différence des deux relations donne $u_{n+1}-L=a(u_n-L)$. L’écart à $L$ évolue géométriquement.
+> Pour une récurrence affine $u_{n+1}=au_n+b$ avec $a\ne 1$, cherchez une valeur $L$ vérifiant $L=aL+b$. La différence des deux relations donne $u_{n+1}-L=a(u_n-L)$. L’écart à $L$ évolue géométriquement.
 
 ### Q12
 
@@ -586,7 +588,7 @@ $$
 **L’aire du triangle $ACH$ vaut une unité d’aire.**
 
 > [!METHODE]
-> Les faces sont toutes utilisables comme base dans la formule du volume. Choisissez celle dont vous connaissez la distance au sommet opposé. Ici, la droite orthogonale au plan de la base fournit cette distance.
+> Les faces sont toutes utilisables comme base dans la formule du volume. Choisissez une face pour laquelle vous connaissez la distance du sommet opposé au plan qui la contient. Ici, la droite orthogonale au plan de la base fournit cette distance.
 
 ## Exercice 3 — Probabilités
 
@@ -830,7 +832,7 @@ La moyenne doit se situer entre $2\,\%$ et $5\,\%$. Les salariés bénéficiant 
 
 ## Exercice 4 — Fonctions numériques
 
-Pour le QCM, l’énoncé demande d’indiquer une lettre par question. Les solutions expliquent comment établir chaque choix.
+Pour chaque question du QCM, l’énoncé demande d’indiquer son numéro et la lettre de la réponse choisie. Les solutions expliquent comment établir chaque choix.
 
 **Rappels de cours.** Un quotient de polynômes se simplifie à l’infini en divisant ses deux termes par la puissance dominante. Une limite finie en l’infini donne une asymptote horizontale. Pour relier une primitive à sa fonction, on dérive la primitive. Pour reconnaître une fonction convexe, on étudie les variations de sa dérivée.
 
@@ -950,5 +952,5 @@ Seule la racine $3$ est strictement positive. L’équation $\mathrm e^x=3$ donn
 
 - **Analyse.** Pour dater le franchissement d’un seuil, établissez les variations, justifiez chaque passage au niveau demandé et gardez assez de précision pour le dernier arrondi. Dans le QCM, distinguez les variations d’une fonction, celles de sa dérivée et le signe de cette dérivée.
 - **Suites.** Préparez une récurrence à partir de ce que la transformation conserve. Pour obtenir une formule explicite, l’écart à la valeur fixée par la transformation constitue un bon choix de suite auxiliaire. Revoir aussi le sens des inégalités quand on divise par un logarithme négatif.
-- **Géométrie.** Pour trouver un projeté, on peut combiner une équation de droite et une équation de plan, ou décomposer un vecteur en deux composantes orthogonales. Refaire ensuite le calcul d’aire en repérant dans la figure quelle distance sert de hauteur.
+- **Géométrie.** Pour trouver un projeté, on peut combiner une équation de droite et une équation de plan, ou décomposer un vecteur en deux composantes orthogonales. Refaire ensuite le calcul d’aire en justifiant pourquoi $BH$ est la hauteur relative à la base $ACH$.
 - **Probabilités.** Identifier d’abord la population de référence pour chaque pourcentage. Avec une loi binomiale, traduire précisément « exactement », « au plus » et « au moins » avant de calculer ou de choisir une fonction de la calculatrice.
