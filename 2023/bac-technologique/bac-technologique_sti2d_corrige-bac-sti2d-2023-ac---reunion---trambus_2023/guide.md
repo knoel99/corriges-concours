@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Trambus du Pays basque peut-il réduire la circulation automobile tout en assurant le service du vendredi sur la ligne T2 ? Au terminus de Garròs, comment choisir un mur de soutènement et éclairer le parc relais ? Ces deux études indépendantes composent l’épreuve de 4 h d’ingénierie, innovation et développement durable, spécialité architecture et construction.
@@ -13,7 +15,7 @@ Le Trambus du Pays basque peut-il réduire la circulation automobile tout en ass
 
 Commencer par les lectures de documents et les conversions de Q1.2, Q2.1 à Q2.3 et QC.2. Réserver du temps au bilan entre deux recharges, aux cases du planning et au contrôle du devis. Sur les deux copies séparées, renvoyer aux documents réponses concernés et joindre toutes les feuilles demandées.
 
-**Repères de lecture.** Le document de correction fourni porte le millésime 2022. Ses 43 repères sont conservés. Dans l’énoncé Réunion 2023, les questions 5.2, 5.3 et 5.4 correspondent ici aux Q5.3, Q5.4 et Q5.5. Les Q6.1 à Q6.4 sur le réseau figurent dans la correction fournie. La synthèse de la question 6.1 de 2023 se trouve ici en Q7.1.
+**Repères de lecture.** Le PDF fourni est la correction de la session 2022 (22-2D2IDACME2C). Ce corrigé en conserve les 43 repères et indique les écarts avec l’énoncé Réunion 2023 (23-2D2IDACLR1, 39 questions). Pour cet énoncé, lire les 5.2, 5.3 et 5.4 aux repères Q5.3, Q5.4 et Q5.5 ci-dessous. La synthèse 6.1 se trouve en Q7.1. Les quatre questions sur le réseau portent sur la correction de 2022.
 
 ## Partie commune — Le Trambus du Pays Basque
 
@@ -30,7 +32,7 @@ Le DT1 associe une prévision à dix ans, une mesure de fréquentation estivale 
 
 #### Solution
 
-Le DT1 distingue deux échelles de temps. La prévision à dix ans concerne l’évolution du parc automobile. L’histogramme décrit l’écart saisonnier de population.
+Le DT1 distingue deux échelles de temps. La prévision à dix ans concerne l’évolution du parc automobile. Le diagramme en barres décrit l’écart saisonnier de population.
 
 Sans changement, l’agglomération prévoit **30 % de voitures supplémentaires en dix ans**. La forte fréquentation touristique en été aggrave le risque de saturation des voies.
 
@@ -63,8 +65,8 @@ $$
 
 $$
 \begin{aligned}
-t &= \frac{\Delta N}{N_{\text{hors saison}}}\times 100 \\
-&= \frac{205\,274}{160\,000}\times 100 \\
+t &= \frac{\Delta N}{N_{\text{hors saison}}} \\
+&= \frac{205\,274}{160\,000} \\
 &\approx 128{,}3\,\%
 \end{aligned}
 $$
@@ -206,13 +208,13 @@ La distance parcourue détermine le gain cumulé. Pour exprimer la réduction en
 
 $$
 \begin{aligned}
-g &= \frac{\Delta M}{M_{\mathrm{diesel}}}\times100 \\
-&= \frac{1\,138{,}8}{1\,352{,}544}\times100 \\
+g &= \frac{\Delta M}{M_{\mathrm{diesel}}} \\
+&= \frac{1\,138{,}8}{1\,352{,}544} \\
 &\approx 84{,}2\,\%
 \end{aligned}
 $$
 
-En circulation, le moteur électrique ne rejette **aucun CO₂ à l’échappement** et réduit le bruit de motorisation. Les voyageurs gagnent en confort. En tenant compte des coûts sanitaires du bruit et de la pollution, le DT2 relève aussi un avantage économique pour la collectivité.
+En circulation, le moteur électrique ne rejette **aucun CO₂ à l’échappement** et réduit le bruit de motorisation. Les voyageurs gagnent en confort. Le DT2 relève aussi un avantage économique pour la collectivité quand on tient compte des coûts sanitaires du bruit et de la pollution ainsi que de l’impact climatique de l’exploitation.
 
 La fabrication des batteries et la production d’électricité contribuent au bilan. Sur les 876 000 km étudiés, le VEB réduit néanmoins l’empreinte d’environ **84 %** par rapport au diesel. **Le choix est donc écologiquement pertinent** dans les conditions du DT2.
 
@@ -412,7 +414,7 @@ Quatorze batteries fourniraient 700 kWh, soit un manque de 40 kWh. Quinze fourni
 
 La vue de dessus et le rectangle de référence sont à la même échelle. Il suffit de comparer les encombrements sur le dessin. Le pantographe, les auxiliaires et les systèmes de refroidissement occupent déjà les autres zones.
 
-La grande dimension d’une batterie occupe la largeur de la zone 5. Dans le sens de la longueur du bus, on peut juxtaposer trois gabarits, sans place pour un quatrième. Le toit reçoit donc **au maximum trois batteries**.
+La grande dimension d’une batterie occupe la largeur de la zone 5. Dans le sens de la longueur du bus, on peut juxtaposer trois gabarits. Une mesure sur le DT6, à taille d’origine, donne environ 29 mm sur 19 mm pour la zone et 9 mm sur 19 mm pour un gabarit. Quatre gabarits occuperaient donc une aire supérieure à celle de la zone, même en les faisant pivoter. Le toit reçoit donc **au maximum trois batteries**.
 
 $$
 \begin{aligned}
@@ -529,7 +531,7 @@ On étudie la borne dans le plan du DR3. **Rappel de cours.** À l’équilibre,
 
 L’origine est en bas à gauche du DR3. L’abscisse augmente vers la droite et l’ordonnée vers le haut. Le centre de gravité d’une borne courbe peut se situer en dehors de son enveloppe matérielle.
 
-**Le centre de gravité est le point $G_1$.** C’est le seul des trois points d’abscisse 1 830 mm et d’ordonnée voisine de 2,1 m. Il se situe à gauche de la verticale passant par le pied $A$.
+**Le centre de gravité est le point $G_1$.** Son abscisse de 1 830 mm représente environ les trois quarts de celle de $A$, qui vaut 2 500 mm. Parmi les trois points proposés, $G_1$ est à cette position, à gauche de la verticale passant par le pied $A$.
 
 Dans l’énoncé 2023, l’ordonnée fournie est de 2 090 mm. Le DR3 annoté de la correction indique 2 050 mm. L’abscisse suffit pour identifier le point et calculer le moment du poids.
 
@@ -619,7 +621,7 @@ Le sol doit exercer une réaction verticale ascendante et un couple de sens oppo
 > [!METHODE]
 > Dans le modèle plan, le poids situé à gauche du pied tend à faire tourner la borne dans le sens antihoraire. Le couple de réaction est horaire. Une liaison pivot idéale en $A$ laisserait cette rotation libre.
 
-## Partie 6 — Réseau informatique du Trambus
+## Partie 6 de la correction 2022 — Réseau informatique du Trambus
 
 Le DT7 représente les équipements à bord et les liaisons avec l’extérieur. On étudie la capacité d’adressage IPv4 du réseau à bord d’un seul véhicule.
 
@@ -858,7 +860,7 @@ Dix chargements livrent 120 blocs et le onzième apporte les cinq derniers. Il f
 
 #### Solution
 
-Dans un diagramme de Gantt, chaque case active représente ici une journée de travail. Deux lignes peuvent être remplies le même jour lorsque les équipes travaillent sur des portions différentes. L’installation et le terrassement sont communs aux deux solutions.
+Dans les lignes du DRS2 à compléter, chaque case non grisée correspond à une journée de travail disponible. Deux tâches peuvent être planifiées le même jour lorsque les équipes travaillent sur des portions différentes. L’installation et le terrassement sont communs aux deux solutions.
 
 Pour la solution 2, la durée est le quotient de la quantité à réaliser par la production journalière. Le fond de forme avance à 15 m par jour et la pose à 21 blocs par jour.
 
@@ -878,7 +880,7 @@ t_{\text{pose}} &= \frac{n_2}{r_{\text{pose}}} \\
 \end{aligned}
 $$
 
-Le fond de forme commence à J11 et la pose à J12. Après les deux tâches communes déjà placées, les cases du DRS2 à remplir sont les suivantes.
+Le fond de forme commence à J11 et la pose à J12. Le DTS4 prévoit ensuite six jours pour le drain, les remblais et le compactage, puis deux jours pour le repliement. Après les deux tâches communes déjà placées, les cases du DRS2 à remplir sont les suivantes.
 
 | Tâche de la solution 2 | Jours travaillés | Durée |
 |---|---|---:|
@@ -1009,14 +1011,14 @@ $$
 
 Chaque coût est le produit de la quantité facturée par le prix unitaire. Le tableau reprend les heures de levage et de manœuvres déjà chiffrées sur le DRS4.
 
-| Poste de la solution 1 | Calcul du coût en euros | Coût à l’euro près |
-|---|---|---:|
-| Panneaux préfabriqués | $120\times400$ | 48 000 € |
-| Béton de longrine | $2{,}44728\times90$ | 220 € |
-| Location du matériel de levage | $32\times300$ | 9 600 € |
-| Manœuvres | $32\times22$ | 704 € |
-| Préparateur béton | $2{,}44728\times1{,}3\times25$ | 80 € |
-| **Déboursé sec** | **Somme des cinq postes** | **58 604 €** |
+| Poste de la solution 1 | Quantité du DRS4 | Calcul du coût en euros | Coût à l’euro près |
+|---|---:|---:|---:|
+| Panneaux préfabriqués | 120 m² | $120\times400$ | 48 000 € |
+| Béton de longrine | 2,44728 m³ | $2{,}44728\times90$ | 220 € |
+| Location du matériel de levage | 32 h | $32\times300$ | 9 600 € |
+| Manœuvres | 32 h | $32\times22$ | 704 € |
+| Préparateur béton | 2,44728 m³ | $2{,}44728\times1{,}3\times25$ | 80 € |
+| **Déboursé sec** | | **Somme des cinq postes** | **58 604 €** |
 
 Le béton coûte 220,2552 € et sa préparation 79,5366 € avant arrondi. En additionnant les cinq lignes sans arrondi intermédiaire, on trouve 58 603,7918 €, soit 58 603,79 € au centime et 58 604 € à l’euro.
 
@@ -1032,7 +1034,7 @@ Le béton coûte 220,2552 € et sa préparation 79,5366 € avant arrondi. En a
 
 La comparaison doit porter sur le même ouvrage de 30 m sur 4 m. Regrouper la préparation du béton avec les manœuvres permet de comparer toute la main-d’œuvre d’une solution à celle de l’autre.
 
-En reprenant les totaux imprimés dans le DRS4 et le DTS5, on obtient la comparaison suivante.
+On compare le déboursé calculé en QB.3 pour les panneaux au déboursé donné par le DTS5 pour les blocs.
 
 | Poste | Solution 1, panneaux | Solution 2, blocs |
 |---|---:|---:|
@@ -1215,8 +1217,6 @@ Cette moyenne dépasse 15 lx et 7,5 lx. **Les deux exigences de moyenne sont sat
 
 #### Solution
 
-Le DRS5 du document de correction présente l’ensemble du site avec une échelle graphique. Le DRS5 de 2023 agrandit la zone de stationnement. Pour passer de l’un à l’autre, on reprend la position des îlots et on recalcule le rayon sur la feuille utilisée.
-
 Sur le DRS5 de 2023 au 1/500, les 7 m de rayon imposés pour le tracé deviennent
 
 $$
@@ -1227,7 +1227,11 @@ R_{\text{plan}} &= \frac{R_{\text{réel en cm}}}{500} \\
 \end{aligned}
 $$
 
-Sur la vue d’ensemble du DRS5 corrigé, le rayon représente les sept dixièmes de l’intervalle entre 0 et 10 m sur l’échelle graphique. La proposition comporte **10 lampadaires**. Chaque croix ci-dessous représente le centre d’un disque de rayon 7 m. Le schéma restitue la disposition, sans échelle.
+**Implantation sur le DRS5 de 2023.** Prendre comme origine l’angle inférieur droit du parking, à l’intersection du bord droit et de la limite du bas. Tracer à partir de ce point un quadrillage de mailles carrées de 1,9 cm, parallèles aux bords de la feuille, vers le haut et la gauche. Dans chaque maille qui empiète sur une place, une allée ou le cheminement vers le terminus, placer une croix au centre et tracer un cercle de 1,4 cm de rayon autour de cette croix. Les voies extérieures et les espaces verts peuvent rester hors du quadrillage utile.
+
+La distance du centre au coin d’une maille vaut $0{,}95\sqrt 2\ \mathrm{cm}$, soit environ 1,34 cm. Le disque de rayon 1,4 cm couvre donc toute la maille. Si un mât doit être décalé vers une bordure, vérifier sur le tracé que les places et les cheminements restent couverts. Cette vérification porte sur la couverture géométrique dans le modèle de l’exercice. L’éclairement ponctuel dépend aussi de la répartition réelle du flux.
+
+**Repère pour le DRS5 de la correction 2022.** Sur sa vue d’ensemble, le rayon représente les sept dixièmes de l’intervalle entre 0 et 10 m sur l’échelle graphique. La proposition de 2022 comporte **10 lampadaires**. Le schéma ci-dessous restitue leur disposition sans échelle. Sur le plan de 2023, les axes des îlots sont espacés d’environ 3,4 cm, davantage que les 2,8 cm du diamètre d’une zone de diffusion. Des croix sur ces seuls axes laissent des intervalles non couverts.
 
 ```text
 Haut du plan                           Voie du Trambus
@@ -1243,10 +1247,10 @@ Haut du plan                           Voie du Trambus
 Bas du plan
 ```
 
-Répartir les deux premières croix sur la bande centrale de l’îlot court et les deux séries de trois sur les bandes des îlots longs. En bas, placer une croix près des dernières places horizontales et l’autre à droite vers le passage d’accès au terminus. **Tracer autour de chaque croix un cercle de 1,4 cm de rayon** sur le plan au 1/500.
+Dans la proposition de 2022, les deux premières croix sont sur la bande centrale de l’îlot court et les deux séries de trois sur les bandes des îlots longs. En bas, une croix est près des dernières places horizontales et l’autre, à droite, vers le passage d’accès au terminus.
 
 > [!PIEGE]
-> Un diamètre de 14 m correspond à 2,8 cm sur le dessin. Deux mâts espacés de ce diamètre donnent des disques simplement tangents. Vérifier aussi les zones entre les rangées et les cheminements. Les dix croix constituent une proposition d’implantation, sans preuve de couverture intégrale ni d’optimalité.
+> Un diamètre de 14 m correspond à 2,8 cm sur le dessin. Deux mâts espacés de ce diamètre donnent des disques simplement tangents. Lors du report sur le plan de 2023, contrôler en particulier les bords des allées et le cheminement vers le terminus.
 
 ### QC.5
 
@@ -1261,7 +1265,7 @@ La visibilité dépend de l’emplacement des points lumineux autant que de leur
 
 Les luminaires à LED de 45 W dirigent le flux utile vers le sol. Un espacement adapté limite les zones d’ombre, l’éblouissement et les recouvrements excessifs. On cherche ainsi à **satisfaire les exigences d’éclairement en limitant la consommation et la lumière perdue**.
 
-Pour les dix luminaires proposés, la puissance électrique installée est
+Pour les dix luminaires de la proposition de 2022, la puissance électrique installée est
 
 $$
 \begin{aligned}
