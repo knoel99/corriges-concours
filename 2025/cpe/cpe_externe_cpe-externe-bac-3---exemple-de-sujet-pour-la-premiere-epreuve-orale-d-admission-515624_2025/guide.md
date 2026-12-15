@@ -1,8 +1,10 @@
-# CPE Externe — CPE externe bac + 3 - Exemple de sujet pour la première épreuve orale d'admission-515624 2025 · Corrigé guidé
+# CPE externe bac + 3 — Première épreuve orale d’admission, exemple de la session 2026 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -14,7 +16,7 @@ L’exemple daté d’avril 2026 indique « Session 2026 ». L’annexe de l’a
 
 **Pour préparer l’oral**, on peut consacrer 10 minutes au cadre et aux consignes, 25 à la lecture croisée des cinq documents, 15 à l’analyse des chiffres et des enjeux, 25 à la construction des actions et 15 à une répétition chronométrée. Sur la feuille d’exposé, réserver une ligne à ce qui relie chaque constat à une décision. Garder le détail des calculs pour l’entretien.
 
-Une répartition possible donne une minute à l’entrée en matière, cinq à Q1, huit à Q2 et une à la conclusion. L’enjeu est de passer de l’aide apportée à un élève aux décisions qui concernent tout le collège. Pour l’introduction, partir des entretiens au collège X, de la convergence des observations de plusieurs professionnels et du taux d’absence en hausse. Annoncer ensuite le passage de l’analyse de ces signes aux décisions que l’équipe peut prendre.
+Une répartition possible donne une minute à l’entrée en matière, cinq à Q1, huit à Q2 et une à la conclusion. Pour l’introduction, partir des entretiens au collège X, de la convergence des observations de plusieurs professionnels et du taux d’absence en hausse. Formuler la difficulté propre au cas étudié. Quand les passages pendant les cours se multiplient, comment accueillir les élèves qui vont mal tout en préparant leur retour en classe et en agissant sur les difficultés qu’ils y rencontrent ? Annoncer ensuite le passage de l’analyse de ces signes aux décisions que l’équipe peut prendre.
 
 ## Bien-être des élèves à l’École
 
@@ -23,7 +25,7 @@ Une répartition possible donne une minute à l’entrée en matière, cinq à Q
 > Relire la dernière ligne du tableau et la comparer aux mots employés dans la situation initiale. Que faudrait-il connaître pour parler de la proportion d’élèves concernés ?
 
 > [!INDICATION]
-> Dans les deux dernières colonnes, chercher successivement le motif le plus fréquent et celui dont l’effectif a le plus augmenté. Quel risque prendrait-on à s’en tenir au premier classement ?
+> Dans les deux dernières colonnes, chercher successivement le motif le plus fréquent et celui pour lequel le nombre de passages a le plus augmenté. Quel risque prendrait-on à s’en tenir au premier classement ?
 
 > [!INDICATION]
 > Suivre mentalement un élève depuis la veille d’un contrôle jusqu’à son retour après une absence. Utiliser les documents 3 et 4 pour varier les points de vue. À quels moments la manière de faire des adultes peut-elle changer la suite ?
@@ -70,7 +72,7 @@ Ces dimensions interagissent. Imaginons un élève qui dort mal avant une évalu
 J’en déduis trois enjeux pour le collège X. **Protéger** suppose d’entendre aussi l’élève isolé et de traiter toute alerte. **Préserver les apprentissages** conduit à se préoccuper du cours suivant dès l’accueil en vie scolaire. **Assurer l’égalité d’accès à l’aide** oblige à aller vers les familles et les élèves qui utilisent peu les dispositifs du collège. La mention d’une zone urbaine sensible justifie de s’informer sur les ressources et les obstacles réels du territoire. Elle ne renseigne ni sur les difficultés d’une famille précise ni sur un éventuel classement du collège en éducation prioritaire.
 
 > [!METHODE]
-> Comparer les effectifs à leur part dans le total. Les exclusions passent de 77 à 85. Leur part dans les accueils passe pourtant de 26,2 % à 23,8 %, car le total augmente plus vite. Le premier indicateur renseigne sur la charge du service, le second sur la répartition des motifs. Pour mesurer le taux d’absence, il faudrait des données sur le temps de scolarité prévu et le temps manqué.
+> Pour un motif donné, comparer le nombre de passages et sa part dans le total. Les exclusions passent de 77 à 85. Leur part dans les accueils passe pourtant de 26,2 % à 23,8 %, car le total augmente plus vite. Le premier indicateur renseigne sur la charge du service, le second sur la répartition des motifs. Pour mesurer le taux d’absence, il faudrait des données sur le temps de scolarité prévu et le temps manqué.
 
 > [!PIEGE]
 > Une suspicion de harcèlement, un conflit et une crise émotionnelle correspondent à des motifs de passage. Le tableau ne donne ni le résultat des vérifications ni une évaluation clinique. On peut protéger un élève et transmettre une alerte dès les premiers signes, en laissant ouvertes les hypothèses sur leur origine.
@@ -106,9 +108,9 @@ La notice ministérielle de juin 2025 (document 2) distingue cinq étapes. Voici
 |---|---|
 | **Repérer** | Chaque membre du personnel peut relever un changement, même discret. L’AED consigne la date, le lieu, le refus observé et les paroles utiles de l’élève. |
 | **Alerter** | L’adulte qui repère alerte les personnels sociaux et de santé de vive voix ou, si le protocole local le prévoit, par une fiche d’alerte. Je vérifie que le relais est assuré. |
-| **Évaluer** | Les personnels sociaux et de santé apprécient la situation avec leurs outils. Je leur communique les éléments de scolarité utiles. |
+| **Évaluer** | Les personnels sociaux et de santé, dont le psychologue de l’Éducation nationale, apprécient la situation selon leurs compétences. Je leur communique les éléments de scolarité utiles. |
 | **Adresser** | Ces professionnels organisent si nécessaire un relais interne ou externe, par exemple vers un centre médico-psychologique ou une maison des adolescents. |
-| **Assurer un suivi** | L’équipe éducative et pédagogique maintient le lien avec l’élève, organise les aménagements nécessaires et en vérifie les effets avec les personnels concernés. |
+| **Assurer un suivi** | L’équipe éducative et pédagogique maintient le lien avec l’élève, organise les aménagements nécessaires et en vérifie les effets. Si l’élève bénéficie d’un accompagnement extérieur, elle adapte le suivi scolaire avec les personnels sociaux et de santé. |
 
 L’infirmier est un interlocuteur pour les difficultés de santé et l’assistante sociale pour les obstacles sociaux ou familiaux. Je sollicite le psychologue de l’Éducation nationale pour comprendre les difficultés de l’élève dans sa scolarité. Mon rôle de CPE consiste à organiser l’accompagnement éducatif, sans poser de diagnostic clinique. Avec l’élève et le professeur principal, nous convenons d’un accueil le lendemain et d’un point dans la semaine. J’écoute les responsables légaux et leur propose de faire le point sur la reprise, en tenant compte de la protection de l’élève. Si les propos recueillis font craindre un danger dans le cadre familial, je sollicite sans délai les professionnels compétents et la direction pour appliquer le circuit de protection de l’enfance.
 
@@ -118,9 +120,11 @@ L’élève sait qui va le revoir et quand. Au professeur qui le retrouve, j’i
 
 **Préserver le temps d’étude et préparer la reprise.** Dans la semaine, je réunis les AED. Nous simulons un accueil avec l’infirmier, vérifions qui peut prendre le relais en son absence et répartissons les postes pour maintenir la surveillance pendant un entretien. Avec la direction, je vérifie la composition de l’équipe ressource en santé mentale et la diffusion du protocole. Je propose de présenter aux classes et aux familles les adultes à joindre et de leur montrer comment demander un entretien discret. La notice ministérielle relie ainsi la formation des adultes et l’information des familles à la promotion de la santé mentale.
 
-Je propose aux enseignants de nous pencher sur quelques parcours anonymisés d’élèves exclus de cours. À quel moment la situation s’est-elle dégradée ? Quel travail a été possible durant l’accueil ? Comment s’est déroulé le cours suivant ? Nous cherchons des réponses graduées aux tensions. Si une exclusion ponctuelle s’impose, elle reste exceptionnelle, avec prise en charge organisée et travail donné par le professeur. Nous reprenons ensuite avec l’élève les faits, la règle et les conditions de retour. Le professeur s’accorde avec lui sur une première tâche à réaliser dès la reprise. Je vérifie qu’il a pu la commencer.
+Je propose aux enseignants de nous pencher sur quelques parcours anonymisés d’élèves exclus de cours. À quel moment la situation s’est-elle dégradée ? Quel travail a été possible durant l’accueil ? Comment s’est déroulé le cours suivant ? Nous cherchons des réponses graduées aux tensions. Si l’enseignant décide d’une exclusion ponctuelle de cours, cette punition reste exceptionnelle, avec prise en charge organisée et travail donné par le professeur. Celui-ci informe le CPE et la direction par écrit. Je veille à ce que les responsables légaux reçoivent aussi une information écrite. Nous reprenons ensuite avec l’élève les faits, la règle et les conditions de retour. Le professeur s’accorde avec lui sur une première tâche à réaliser dès la reprise. Je vérifie qu’il a pu la commencer.
 
-Pour une absence inexpliquée, je veille au contact rapide avec les responsables légaux. Lorsque les absences se répètent, nous reprenons ensemble l’emploi du temps et les moments où l’élève parvient encore à venir. Si retrouver sa classe avec plusieurs devoirs en retard lui semble insurmontable, je propose au professeur principal de coordonner les priorités de rattrapage. En cas de risque de décrochage, je mobilise le groupe de prévention du décrochage scolaire (GPDS) pour organiser un accompagnement avec un référent, une première échéance et un retour à la famille.
+Pour une absence inexpliquée, je veille à ce que les responsables légaux soient contactés immédiatement. Lorsque les absences se répètent, nous reprenons ensemble l’emploi du temps et les moments où l’élève parvient encore à venir. Si retrouver sa classe avec plusieurs devoirs en retard lui semble insurmontable, je propose au professeur principal de coordonner les priorités de rattrapage.
+
+Lorsque l’élève a manqué au moins quatre demi-journées de classe dans le mois sans motif légitime ni excuse valable, le chef d’établissement réunit les membres concernés de la commission éducative et transmet le dossier au directeur académique des services de l’Éducation nationale (articles L. 131-8 et R. 131-7 du code de l’éducation). Je prépare les éléments d’assiduité et contribue aux mesures prévues, qui sont formalisées dans un écrit signé avec les responsables légaux. Si le défaut d’assiduité persiste, le chef d’établissement désigne un référent pour le suivi du dispositif d’aide. Le groupe de prévention du décrochage scolaire (GPDS) peut contribuer à cet accompagnement, avec une première échéance et un retour à la famille.
 
 **Modifier les conditions de vie et d’apprentissage.** Dès les premières semaines, je croise les relevés d’assiduité et de passages avec des observations des AED, puis je présente les tendances anonymisées au chef d’établissement. Je propose de réunir le comité d’éducation à la santé, à la citoyenneté et à l’environnement (CESCE) autour d’objectifs communs, avec les représentants des parents et des élèves. Le comité peut coordonner et évaluer les actions de prévention. Avec la direction, je prépare leur inscription dans le volet éducatif du projet d’établissement soumis au conseil d’administration. Les situations personnelles se traitent avec les seuls professionnels concernés.
 
@@ -135,7 +139,7 @@ Je propose de construire avec l’infirmier et des professeurs un cycle pendant 
 1. Après un temps de formation, les adultes préparent ensemble une courte scène fictive. Dans un groupe, un élève reprend la feuille d’un autre et modifie sa réponse. Chacun peut observer la scène sans livrer une expérience personnelle.
 2. Les élèves cherchent plusieurs explications possibles au geste et distinguent ce qu’ils ont vu de ce qu’ils ont supposé. Ils exercent une compétence cognitive.
 3. Ils repèrent l’émotion que pourrait ressentir le personnage et essaient une façon de suspendre sa réaction. Ils travaillent la régulation émotionnelle.
-4. Par deux, ils rejouent la scène en reformulant le désaccord et en faisant une demande précise. Les observateurs relèvent ce qui a permis de reprendre le travail. C’est la composante sociale.
+4. Par deux, ils rejouent la scène en reformulant le désaccord et en faisant une demande précise. Si le désaccord persiste dans la scène, ils s’exercent à solliciter l’aide d’un adulte en expliquant ce qu’ils ont déjà essayé. Les observateurs relèvent ce qui a permis de reprendre le travail. C’est la composante sociale.
 5. Les adultes donnent eux-mêmes l’exemple en reformulant la remarque d’un élève avant de lui répondre, en classe comme en étude. Lors d’une autre séance, les élèves s’exercent sur une situation différente. L’équipe regarde si la compétence est réutilisée et ajuste les séances avec les élèves.
 
 **Évaluer et décider.** Je fixe avec le chef d’établissement un premier rendez-vous à six semaines, puis un bilan pour la rentrée. Je propose de vérifier en priorité que chaque alerte a reçu une suite et que les retours convenus se réalisent. Pour mesurer les progrès, nous choisissons une période de référence de même durée et gardons les mêmes définitions en tenant compte des effectifs.
