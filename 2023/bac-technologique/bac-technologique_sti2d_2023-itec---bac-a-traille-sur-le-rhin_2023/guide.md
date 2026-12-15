@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'oral de contrôle 2023-28-ITEC étudie le bac qui franchit le Rhin entre Seltz et Plittersdorf. Les Q1 à Q6 portent sur l'intérêt de la liaison, sa propulsion et le bilan électrique. Les Q7 à Q10 relèvent de l'enseignement spécifique d'innovation technologique et éco-conception. Elles mobilisent un abaque de traînée, un calcul de résistance à la traction et une conclusion sur l'autonomie.
@@ -25,10 +27,7 @@ Le courant met le bac en mouvement. Les appareils de bord, dont le chauffage, on
 
 Le service relie la rive française et la rive allemande en trois minutes de traversée. Le dossier annonce une capacité allant jusqu'à 70 personnes, 25 vélos et 6 véhicules légers.
 
-| Trajet | Réseau routier seul | Itinéraire avec le bac | Distance gagnée |
-| --- | ---: | ---: | ---: |
-| Seltz – Plittersdorf | 16 km | 4,1 km | 11,9 km |
-| Seltz – Rastatt | 18 km | 9,3 km | 8,7 km |
+Avec le bac, le trajet de Seltz à Plittersdorf passe de 16 km à 4,1 km, soit **11,9 km de moins**. De Seltz à Rastatt, il passe de 18 km à 9,3 km, soit **8,7 km de moins**.
 
 - **Intérêt social.** Le franchissement facilite les déplacements transfrontaliers du quotidien et l'accès aux loisirs. L'embarquement des vélos permet aussi de poursuivre le trajet à bicyclette sur l'autre rive.
 - **Intérêt environnemental.** Les distances réduites limitent les kilomètres routiers pour les véhicules embarqués. Elles peuvent diminuer la consommation de carburant et les émissions associées à ces déplacements.

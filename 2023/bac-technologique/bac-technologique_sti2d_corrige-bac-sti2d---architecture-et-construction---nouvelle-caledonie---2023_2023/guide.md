@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D - Architecture et Construction - Nouvelle Calédonie - 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Architecture et construction — Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -39,12 +41,12 @@ $$M=m_j J$$
 
 $$M=760\times260\ \mathrm{t}$$
 
-On collecte **197 600 t par an**. Pour une part $p$ écrite en pourcentage, la masse de la catégorie correspondante vaut $M\times p/100$.
+On collecte **197 600 t par an**. Pour une catégorie représentant $p\,\%$ du total, sa masse vaut $M\times p/100$.
 
 ```text
 DR1 — Flux             Part  Calcul (t/an)   Masse (t/an)
 Ensemble              100 %  760 × 5 × 52         197 600
-Biodéchets (vert)      26 %  197 600 × 0,26        51 376
+Biodéchets (vert)      26 %  —                     51 376
 Recyclables (orange)   34 %  197 600 × 0,34        67 184
 Résiduels (bleu)       40 %  197 600 × 0,40        79 040
 ```
@@ -498,7 +500,7 @@ L’économie vaut **3,886 t de CO₂ par an** dans cette comparaison.
 
 #### Solution
 
-**Sur le plan environnemental**, les 420 m² de toiture disponibles permettent de produire de l’électricité à partir du rayonnement solaire. Avec le facteur donné, la production simulée évite environ **3,9 t de CO₂ par an**. Ce calcul porte sur la production électrique remplacée. Un bilan sur tout le cycle de vie demanderait aussi les émissions de fabrication, d’installation et de fin de vie.
+**Sur le plan environnemental**, les panneaux occupent 420 m² de toiture et produisent de l’électricité à partir du rayonnement solaire. Avec le facteur donné, la production simulée évite environ **3,9 t de CO₂ par an**. Ce calcul porte sur la production électrique remplacée. Un bilan sur tout le cycle de vie demanderait aussi les émissions de fabrication, d’installation et de fin de vie.
 
 **Sur le plan économique**, les ventes annuelles représentent environ **9 229 €**. L’investissement est important et le retour simple exige un peu plus de **16 ans**. Pour que le projet dégage un gain net, il faut que les ventes cumulées dépassent à la fois l’investissement initial et les frais d’exploitation, y compris les éventuels remplacements. La durée de fonctionnement et ces frais restent à connaître pour chiffrer ce gain.
 
@@ -508,7 +510,7 @@ La vis tourne dans une auge supportée par une poutre B2 entre deux poteaux B1 e
 
 ## Partie A — Le dimensionnement de la poutre métallique B2 est-il conforme aux conditions de sécurité ?
 
-**Rappel de cours.** En flexion, le moment fléchissant mesure la sollicitation, la contrainte renseigne sur la résistance du matériau et la flèche mesure la déformation de la pièce. Les deux critères de vérification se traitent séparément.
+**Rappel de cours.** En flexion, le moment fléchissant mesure la sollicitation, la contrainte se compare à la limite d’élasticité de l’acier et la flèche mesure la déformation de la pièce. Les deux critères de vérification se traitent séparément.
 
 ### QA.1
 
@@ -607,9 +609,9 @@ Les deux poids propres sont des charges permanentes $G$. Les charges d’exploit
 
 ```text
 DRS1 — Origine    Calcul (N)               G (N)  Q (N)
-Charges diverses  Donnée                   1 088      0
-Demi-poutre B2    (8/2) × 10,4 × 9,81    408,096      0
-Poteau B3         1,5 × 26,2 × 9,81      385,533      0
+Charges diverses  —                        1 088      —
+Demi-poutre B2    (8/2) × 10,4 × 9,81    408,096      —
+Poteau B3         1,5 × 26,2 × 9,81      385,533      —
 Somme                                  1 881,629      0
 ```
 

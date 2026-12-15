@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole ITEC 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Polynésie, École ITEC 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -49,7 +51,7 @@ Il s’agit d’une rénovation d’un bâtiment existant construit après 1948.
 
 #### Solution
 
-Le **besoin bioclimatique** $B_{\mathrm{bio}}$ concerne les besoins de chauffage, de rafraîchissement et d’éclairage artificiel liés à la conception du bâti. Le coefficient $U_{\mathrm{bât}}$ donne une mesure de sa performance d’isolation. La **consommation d’énergie primaire** $C_{\mathrm{ep}}$ regroupe le chauffage, le refroidissement, la ventilation, l’éclairage, l’eau chaude sanitaire et les auxiliaires. Pour le projet, elle doit présenter une baisse d’au moins 30 % et rester sous la référence réglementaire du dossier. La **température opérative d’été** $T_{\mathrm{ic}}$ doit rester sous sa valeur de référence lors d’un jour chaud en période d’occupation. Il faut aussi satisfaire les performances minimales des composants, appelées garde-fous.
+Le **besoin bioclimatique** $B_{\mathrm{bio}}$ concerne les besoins de chauffage, de rafraîchissement et d’éclairage artificiel liés à la conception du bâti. Le coefficient $U_{\text{bât}}$ donne une mesure de sa performance d’isolation. La **consommation d’énergie primaire** $C_{\mathrm{ep}}$ regroupe le chauffage, le refroidissement, la ventilation, l’éclairage, l’eau chaude sanitaire et les auxiliaires. Pour le projet, elle doit présenter une baisse d’au moins 30 % et rester sous la référence réglementaire du dossier. La **température opérative d’été** $T_{\mathrm{ic}}$ doit rester sous sa valeur de référence lors d’un jour chaud en période d’occupation. Il faut aussi satisfaire les performances minimales des composants, appelées garde-fous.
 
 Pour l’état initial, le DT4 indique 253,69 kWh d’énergie primaire par m². Le seuil correspondant à la baisse de 30 % vaut environ 177,58 kWh d’énergie primaire par m². On compare également chaque scénario à sa propre référence.
 
@@ -58,7 +60,7 @@ Pour l’état initial, le DT4 indique 253,69 kWh d’énergie primaire par m².
 | 1 | 171,04 | 144,26 | Baisse de 32,58 % et référence dépassée |
 | 2 | 99,43 | 133,47 | Baisse de 60,81 % et référence respectée |
 
-Dans le scénario 2, $U_{\mathrm{bât}}$ atteint 0,576 W·m⁻²·K⁻¹, sous le maximum de 0,934 W·m⁻²·K⁻¹. Le moteur de calcul valide aussi les garde-fous et la température opérative. **Le scénario 2 est retenu**. Il comprend l’isolation des murs et de la toiture, le remplacement des menuiseries, l’installation d’une VMC double flux et le remplacement des systèmes d’éclairage.
+Dans le scénario 2, $U_{\text{bât}}$ atteint 0,576 W·m⁻²·K⁻¹, sous le maximum de 0,934 W·m⁻²·K⁻¹. Le moteur de calcul valide aussi les garde-fous et la température opérative. **Le scénario 2 est retenu**. Il comprend l’isolation des murs et de la toiture, le remplacement des menuiseries, l’installation d’une VMC double flux et le remplacement des systèmes d’éclairage.
 
 ### Q1.4
 
@@ -91,7 +93,7 @@ En divisant l’épaisseur en mètres par la conductivité en watts par mètre-k
 
 En série, on additionne les résistances du béton, du polystyrène et du panneau. On ajoute les échanges superficiels sur les deux faces, représentés par $R_i$ et $R_e$. Selon le DR1, la lame d’air et la vêture en brique sont écartées à cause de la non-étanchéité de cet ensemble à l’air.
 
-$$R_{\mathrm{therm}}=R_i+R_{\mathrm{béton}}+R_{\mathrm{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
+$$R_{\mathrm{therm}}=R_i+R_{\text{béton}}+R_{\text{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
 
 $$R_{\mathrm{therm}}=\left(0{,}13+\frac{0{,}20}{2{,}3}+\frac{0{,}05}{0{,}05}+\frac{0{,}14}{0{,}022}+0{,}04\right)\mathrm{m^2\,K\,W^{-1}}$$
 
@@ -144,7 +146,7 @@ $$t=n\tau$$
 | Avant rénovation | 23 | 7 015 |
 | Après rénovation | 5 | 1 525 |
 
-$$R_t=\frac{t_{\mathrm{avant}}}{t_{\mathrm{après}}}$$
+$$R_t=\frac{t_{\mathrm{avant}}}{t_{\text{après}}}$$
 
 $$R_t=\frac{23\times305}{5\times305}$$
 
@@ -152,7 +154,7 @@ $$\boxed{R_t=4{,}6}$$
 
 Dans le scénario 2 du DT4, la colonne « Chauffage » indique 188,176 kWh d’énergie primaire par m² dans l’état initial et 53,841 pour le projet.
 
-$$R_c=\frac{E_{\mathrm{avant}}}{E_{\mathrm{après}}}$$
+$$R_c=\frac{E_{\mathrm{avant}}}{E_{\text{après}}}$$
 
 $$R_c=\frac{188{,}176}{53{,}841}$$
 
@@ -250,7 +252,7 @@ $$\boxed{S\approx15{,}68\,\mathrm{m^2}}$$
 
 Un luminaire produit environ 140 lx selon le modèle de calcul. Le DT1 impose 300 lx sur les plans d’activité. **Le luminaire convient si le recouvrement des contributions de plusieurs appareils permet d’atteindre l’exigence.** Le facteur nécessaire vaut le rapport de l’éclairement demandé à celui d’un appareil.
 
-$$F=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$F=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$F\approx\frac{300}{140{,}306}$$
 
@@ -309,25 +311,25 @@ $$\boxed{g=33{,}75\,\%}$$
 
 L’ouverture représente 5 journées de 10 h par semaine pendant 36 semaines. La durée d’ouverture est donc de 1 800 h par an. Le DT9 donne une puissance absorbée de 20,5 W par luminaire. Pour 30 luminaires, la puissance totale vaut 615 W, soit 0,615 kW. La consommation de référence des DEL pendant l’ouverture est la suivante.
 
-$$E_{\mathrm{réf}}=P_{\mathrm{tot}}t_{\mathrm{ouverture}}$$
+$$E_{\text{réf}}=P_{\mathrm{tot}}t_{\mathrm{ouverture}}$$
 
-$$E_{\mathrm{réf}}=0{,}615\times1800\,\mathrm{kWh}$$
+$$E_{\text{réf}}=0{,}615\times1800\,\mathrm{kWh}$$
 
-$$E_{\mathrm{réf}}=1107\,\mathrm{kWh}$$
+$$E_{\text{réf}}=1107\,\mathrm{kWh}$$
 
 La gestion intelligente réduit cette consommation de 60 %. La part consommée est de 40 %.
 
-$$E_{\mathrm{gérée}}=0{,}40E_{\mathrm{réf}}$$
+$$E_{\text{gérée}}=0{,}40E_{\text{réf}}$$
 
-$$\boxed{E_{\mathrm{gérée}}=442{,}8\,\mathrm{kWh\,an^{-1}}}$$
+$$\boxed{E_{\text{gérée}}=442{,}8\,\mathrm{kWh}}$$
 
 L’énergie économisée s’élève à 664,2 kWh. Au tarif de 0,20 € par kWh, on trouve le gain suivant.
 
-$$G=(E_{\mathrm{réf}}-E_{\mathrm{gérée}})p_{\mathrm{kWh}}$$
+$$G=(E_{\text{réf}}-E_{\text{gérée}})p_{\mathrm{kWh}}$$
 
-$$G=664{,}2\times0{,}20\,\text{€}$$
+$$G=664{,}2\times0{,}20\,\text{euros}$$
 
-$$\boxed{G=132{,}84\,\text{€ par an}}$$
+$$\boxed{G=132{,}84\,\text{euros sur un an}}$$
 
 ### Q1.17
 
@@ -383,7 +385,7 @@ $$\boxed{V_{\max}\leq15\,\mathrm{cm\,s^{-1}}}$$
 
 À l’arrêt, l’écart vertical entre le plateau et le niveau du palier doit être au plus de 10 mm.
 
-$$\boxed{\lvert z_{\mathrm{arrêt}}-z_{\mathrm{palier}}\rvert\leq10\,\mathrm{mm}}$$
+$$\boxed{\lvert z_{\text{arrêt}}-z_{\mathrm{palier}}\rvert\leq10\,\mathrm{mm}}$$
 
 ### QA.4
 

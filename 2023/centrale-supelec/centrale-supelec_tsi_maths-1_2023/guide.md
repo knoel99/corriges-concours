@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 4 heures, calculatrice autorisée, comprend 46 questions. Son fil directeur est le suivant : une intégrale peut transformer une équation différentielle en équation algébrique, mais à quelle condition la résolution de la seconde permet-elle de retrouver la fonction de départ ?
@@ -91,7 +93,9 @@ Le monôme $t\mapsto t^n$ est continu, et positif ou nul sur la demi-droite. Fix
 $$
 t^ne^{-pt}=(t^ne^{-pt/2})e^{-pt/2}.
 $$
-Par croissances comparées, le premier facteur tend vers $0$. Il est donc inférieur à $1$ à partir d’un certain rang en $t$. L’intégrande est alors majoré par $e^{-pt/2}$, d’intégrale finie sur $\mathbb R_+$. Sur le segment restant il est continu. Ceci vaut pour chaque $p>0$, donc **$f_n\in E$ pour tout $n\in\mathbb N$**.
+Par croissances comparées, le premier facteur tend vers $0$. Il est donc inférieur à $1$ pour $t$ assez grand. L’intégrande est alors majoré par $e^{-pt/2}$, d’intégrale finie sur $\mathbb R_+$.
+
+Sur le segment restant il est continu. Ceci vaut pour chaque $p>0$, donc **$f_n\in E$ pour tout $n\in\mathbb N$**.
 
 > [!PIEGE]
 > La seule limite $t^ne^{-pt}\to0$ ne serait pas un critère d’intégrabilité. C’est la comparaison avec une fonction intégrable qui conclut.
@@ -117,7 +121,9 @@ $$
 
 #### Solution
 
-Une primitive de $e^{-pt}$ est $-e^{-pt}/p$. Pour $n\ge1$, son produit avec $t^n$ est nul en $0$ ; il tend aussi vers $0$ en $+\infty$ par croissances comparées. Les conditions pour utiliser Q1 sont réunies. On trouve
+Une primitive de $e^{-pt}$ est $-e^{-pt}/p$.
+
+Pour $n\ge1$, son produit avec $t^n$ est nul en $0$ et tend vers zéro à l’infini par croissances comparées. Les conditions pour utiliser Q1 sont réunies. On trouve
 $$
 \begin{aligned}
 F_n(p)&=\left[-\frac{t^ne^{-pt}}p\right]_0^\infty+\frac1p\int_0^\infty nt^{n-1}e^{-pt}\,dt\\
@@ -197,7 +203,9 @@ $$
 
 #### Solution
 
-Il existe $M\ge0$ tel que $|f(t)|\le M$ sur $\mathbb R_+$. Pour chaque $p>0$, l’intégrande positif $|f(t)|e^{-pt}$ est majoré par $Me^{-pt}$. L’intégrale du majorant vaut $M/p$ d’après Q5. La continuité est acquise par hypothèse : **$f$ appartient à $E$**.
+Il existe $M\ge0$ tel que $|f(t)|\le M$ sur $\mathbb R_+$. Pour chaque $p>0$, l’intégrande positif $|f(t)|e^{-pt}$ est majoré par $Me^{-pt}$.
+
+L’intégrale du majorant vaut $M/p$ d’après Q5. Par comparaison, et puisque $f$ est continue, **$f$ appartient à $E$**.
 
 ### Q11
 > [!INDICATION]
@@ -232,7 +240,9 @@ $$
 
 #### Solution
 
-La fonction $f'$ est de classe $\mathcal C^1$, sa dérivée $f''$ appartient à $E$ et $f'(t)e^{-pt}$ tend vers $0$. Avec l’appartenance de $f'$ à $E$ déjà supposée, on peut appliquer la formule précédente :
+La fonction $f'$ est de classe $\mathcal C^1$, sa dérivée $f''$ appartient à $E$ et $f'(t)e^{-pt}$ tend vers $0$.
+
+Avec l’appartenance de $f'$ à $E$ déjà supposée, on peut appliquer la formule précédente.
 $$
 \begin{aligned}
 \mathcal L(f'')(p)&=p\mathcal L(f')(p)-f'(0)\\
@@ -367,7 +377,10 @@ $$
 
 Posons $D_n=S_n/n-t$. Sa moyenne vaut
 $$
-\mathbb E(D_n)=\frac{\mathbb E(S_n)}n-t=0.
+\begin{aligned}
+\mathbb E(D_n)&=\frac{\mathbb E(S_n)}n-t\\
+&=0.
+\end{aligned}
 $$
 Le moment d’ordre deux cherché est donc $\mathbb V(D_n)$ d’après Q17. Une translation ne change pas la variance ; une multiplication par $1/n$ la multiplie par $1/n^2$. Avec Q19, cela donne
 $$
@@ -380,7 +393,7 @@ En particulier, le résultat reste valable pour $t=0$ et $t=1$, cas où la propo
 
 ### Q21
 > [!INDICATION]
-> Faire intervenir d’abord la compacité du segment, puis un théorème reliant une différence de valeurs à la dérivée entre les deux points.
+> Utiliser d’abord la continuité de la dérivée sur le segment, puis un théorème reliant une différence de valeurs à la dérivée entre les deux points.
 
 #### Solution
 
@@ -444,7 +457,7 @@ $$
 
 #### Solution
 
-Le polynôme $w$ est continu sur le compact $[0,1]$, donc le théorème des bornes atteintes garantit l’existence d’un maximum. Pour le déterminer, écrivons
+Le polynôme $w$ est continu sur le segment $[0,1]$, donc le théorème des bornes atteintes garantit l’existence d’un maximum. Pour le déterminer, écrivons
 $$
 w(t)=\frac14-\left(t-\frac12\right)^2.
 $$
@@ -531,7 +544,9 @@ La division par $p$ donne l’identité annoncée. En particulier, **$\mathcal L
 
 #### Solution
 
-Sur $(0,1]$, $u\mapsto-\ln u$ est continue à valeurs dans $\mathbb R_+$ et $g$ est continue. Leur composée $\varphi$ est donc continue sur cet intervalle. Pour $u\to0^+$, l’argument $-\ln u$ tend vers $+\infty$. Or la définition même de l’intégrale généralisée donne
+Sur $(0,1]$, $u\mapsto-\ln u$ est continue à valeurs dans $\mathbb R_+$ et $g$ est continue. Leur composée $\varphi$ est donc continue sur cet intervalle.
+
+Pour $u\to0^+$, l’argument $-\ln u$ tend vers $+\infty$. Or la définition même de l’intégrale généralisée donne
 $$
 \lim_{t\to\infty}g(t)=\int_0^\infty f(s)e^{-s}\,ds.
 $$
@@ -545,7 +560,9 @@ Cette intégrale existe et vaut $\mathcal L(f)(1)$. La définition de $\varphi(0
 
 Le **théorème de changement de variable pour les intégrales généralisées** s’énonce notamment ainsi : si $\theta$ est un changement de variable bijectif de classe $\mathcal C^1$, strictement monotone et de dérivée non nulle à l’intérieur, avec les limites appropriées aux bornes, on peut transporter une intégrale de $h$ continue par cette substitution. Avec des bornes rangées en ordre croissant, l’intégrande transporté est $(h\circ\theta)|\theta'|$ ; les deux intégrales sont de même nature et ont la même valeur en cas de convergence.
 
-Ici $\theta(u)=-\ln u$ est une telle bijection décroissante de $(0,1]$ sur $[0,\infty)$. Sa dérivée est $-1/u$. La borne $t=0$ correspond à $u=1$, et $t\to\infty$ à $u\to0^+$. Comme $e^{-p\theta(u)}=u^p$, l’identité sur un intervalle tronqué est
+Ici $\theta(u)=-\ln u$ est une telle bijection décroissante de $(0,1]$ sur $[0,\infty)$. Sa dérivée est $-1/u$.
+
+La borne $t=0$ correspond à $u=1$, et $t\to\infty$ à $u\to0^+$. Comme $e^{-p\theta(u)}=u^p$, l’identité sur un intervalle tronqué est
 $$
 \int_0^R g(t)e^{-pt}\,dt=\int_{e^{-R}}^1\varphi(u)u^{p-1}\,du.
 $$
@@ -591,7 +608,7 @@ $$
 $$
 prouve que $P_n$ converge uniformément vers $\varphi$.
 
-La différence des intégrales demandée est celle de $(P_n-\varphi)\varphi$ avec zéro. Puisque le segment est de longueur $1$,
+La différence des deux intégrales est l’intégrale de $(P_n-\varphi)\varphi$. Puisque le segment est de longueur $1$,
 $$
 \left|\int_0^1 P_n(t)\varphi(t)\,dt-\int_0^1\varphi(t)^2\,dt\right|
 \le \|P_n-\varphi\|_\infty\|\varphi\|_\infty.
@@ -607,13 +624,19 @@ La seconde norme est une constante finie et la première tend vers zéro. **La d
 
 #### Solution
 
-Avec les seuls polynômes $P_n$ de Q32, on obtient par Q31 que l’intégrale de $\varphi^2$ est nulle. Pour traiter le cas complexe, prenons maintenant les polynômes $Q_n$ dont les coefficients sont ceux de $P_n$ conjugués. Pour $t$ réel, $Q_n(t)=\overline{P_n(t)}$ ; par conséquent $Q_n$ converge uniformément vers $\overline\varphi$. Q31 donne encore $\int_0^1 Q_n\varphi=0$ pour tout $n$. En passant à la limite avec l’estimation de Q32, cette fois pour $Q_n-\overline\varphi$, il vient
+Avec les seuls polynômes $P_n$ de Q32, on obtient par Q31 que l’intégrale de $\varphi^2$ est nulle. Pour traiter le cas complexe, prenons maintenant les polynômes $Q_n$ dont les coefficients sont ceux de $P_n$ conjugués.
+
+Pour $t$ réel, $Q_n(t)=\overline{P_n(t)}$. Par conséquent $Q_n$ converge uniformément vers $\overline\varphi$.
+
+Q31 donne encore $\int_0^1 Q_n\varphi=0$ pour tout $n$. En passant à la limite avec l’estimation de Q32, cette fois pour $Q_n-\overline\varphi$, il vient
 $$
 \int_0^1|\varphi(t)|^2\,dt=0.
 $$
 Si $|\varphi|^2$ était strictement positive en un point, elle serait, par continuité, minorée par un nombre strictement positif sur un sous-intervalle de longueur non nulle. Son intégrale serait alors strictement positive. Ainsi $\varphi$ est identiquement nulle.
 
-Pour $t\ge0$, le point $e^{-t}$ appartient à $(0,1]$, et la définition de $\varphi$ donne $g(t)=\varphi(e^{-t})=0$. On dérive cette identité : $g'(t)=0$. Or $g'(t)=f(t)e^{-t}$ et l’exponentielle ne s’annule pas. **On a donc $f=0$.**
+Pour $t\ge0$, le point $e^{-t}$ appartient à $(0,1]$, et la définition de $\varphi$ donne $g(t)=\varphi(e^{-t})$. Ainsi $g$ est identiquement nulle et sa dérivée est nulle.
+
+Or $g'(t)=f(t)e^{-t}$ et l’exponentielle ne s’annule pas. **On a donc $f=0$.**
 
 > [!PIEGE]
 > L’exemple $u\mapsto e^{2i\pi u}$ a un carré d’intégrale nulle sur $[0,1]$ sans s’annuler nulle part. C’est la possibilité de tester **tout** polynôme en Q31, et non la seule valeur de l’intégrale de $\varphi^2$, qui fait aboutir la preuve.
@@ -624,7 +647,9 @@ Pour $t\ge0$, le point $e^{-t}$ appartient à $(0,1]$, et la définition de $\va
 
 #### Solution
 
-Supposons que $y_1,y_2\in E$ vérifient $\mathcal L(y_1)=\mathcal L(y_2)$. Comme $E$ est un espace vectoriel, $f=y_1-y_2$ est dans $E$. Par Q3, sa transformée est nulle. Or Q26–Q33 ont montré que toute fonction de $E$ de transformée nulle est elle-même nulle. On a donc $y_1=y_2$ : **$\mathcal L$ est injective sur $E$**.
+Supposons que $y_1,y_2\in E$ vérifient $\mathcal L(y_1)=\mathcal L(y_2)$. Comme $E$ est un espace vectoriel, $f=y_1-y_2$ est dans $E$. Par Q3, sa transformée est nulle.
+
+Or Q26–Q33 ont montré que toute fonction de $E$ de transformée nulle est elle-même nulle. On a donc $y_1=y_2$, ce qui prouve que **$\mathcal L$ est injective sur $E$**.
 
 ### IV.B — Problème de Cauchy (IV.1)
 
@@ -677,7 +702,9 @@ $$
 
 #### Solution
 
-Écrivons $Y(p)=\mathcal L(y)(p)$. Les hypothèses de II.C sont ici supposées. Q12, avec $y(0)=0$, donne $\mathcal L(y')(p)=pY(p)$. Q13, avec de plus $y'(0)=1$, donne $\mathcal L(y'')(p)=p^2Y(p)-1$. Par Q7, les transformées de $t\mapsto t$ et de la constante $1$ sont respectivement $1/p^2$ et $1/p$.
+Écrivons $Y(p)=\mathcal L(y)(p)$. Les hypothèses de II.C sont ici supposées. Q12, avec $y(0)=0$, donne $\mathcal L(y')(p)=pY(p)$. Q13, avec de plus $y'(0)=1$, donne $\mathcal L(y'')(p)=p^2Y(p)-1$.
+
+Par Q7, les transformées de $t\mapsto t$ et de la constante $1$ sont respectivement $1/p^2$ et $1/p$.
 
 On transforme donc l’équation différentielle en
 $$
@@ -706,7 +733,7 @@ Réciproquement, ces valeurs assurent l’identité des numérateurs, donc celle
 
 ### Q39
 > [!INDICATION]
-> Pour chacun des deux dénominateurs de Q38, chercher une fonction de la partie II.B dont c’est la transformée à un facteur près.
+> Reconnaître dans chacun des deux termes de Q38 une transformée de la partie II.B à un facteur constant près.
 
 #### Solution
 
@@ -763,9 +790,14 @@ La résolution classique sépare les deux équations dans une base de vecteurs p
 
 La matrice $A=\begin{pmatrix}2&-3\\6&-7\end{pmatrix}$ a pour trace $-5$ et déterminant $4$. Son polynôme caractéristique est
 $$
-\chi_A(\lambda)=\lambda^2+5\lambda+4=(\lambda+1)(\lambda+4).
+\begin{aligned}
+\chi_A(\lambda)&=\lambda^2+5\lambda+4\\
+&=(\lambda+1)(\lambda+4).
+\end{aligned}
 $$
-Pour $\lambda=-1$, les deux lignes de l’équation $(A+I)X=0$ imposent la même condition $x=y$. Un vecteur propre est donc de coordonnées $(1,1)$. Pour $\lambda=-4$, les lignes de $A+4I$ imposent $2x=y$ ; on peut prendre le vecteur de coordonnées $(1,2)$.
+Pour $\lambda=-1$, les deux lignes de l’équation $(A+I)X=0$ imposent la même condition $x=y$. Un vecteur propre est donc de coordonnées $(1,1)$.
+
+Pour $\lambda=-4$, les lignes de $A+4I$ imposent $2x=y$. On peut prendre le vecteur de coordonnées $(1,2)$.
 
 On place les coordonnées de ces vecteurs dans les colonnes de
 $$
@@ -784,7 +816,10 @@ $$
 
 Puisque $P^{-1}$ est constante, la dérivation de $U=P^{-1}X$ donne
 $$
-U'=P^{-1}APU=DU.
+\begin{aligned}
+U'&=P^{-1}APU\\
+&=DU.
+\end{aligned}
 $$
 Pour fixer les constantes des deux équations découplées, calculons l’image du vecteur initial :
 $$
@@ -812,7 +847,9 @@ $$
 
 #### Solution
 
-Pour un $p>0$ fixé, notons $L_x=\mathcal L(x)(p)$ et $L_y=\mathcal L(y)(p)$. Q12 transforme $x'$ en $pL_x$ car $x(0)=0$, mais transforme $y'$ en $pL_y-1$ puisque $y(0)=1$. En ramenant les inconnues à gauche, on obtient
+Pour un $p>0$ fixé, notons $L_x=\mathcal L(x)(p)$ et $L_y=\mathcal L(y)(p)$.
+
+Avec $x(0)=0$, Q12 transforme $x'$ en $pL_x$. Comme $y(0)=1$, la transformée de $y'$ vaut $pL_y-1$. En ramenant les inconnues à gauche, on obtient
 $$
 \begin{aligned}
 (p-2)L_x+3L_y&=0,\\
@@ -826,7 +863,11 @@ $$
 &=(p+1)(p+4).
 \end{aligned}
 $$
-Il est strictement positif sur le domaine de calcul. Par la règle de Cramer, le numérateur de $L_x$ vaut $0\cdot(p+7)-3\cdot1=-3$, celui de $L_y$ vaut $(p-2)\cdot1-0=p-2$. Ainsi
+Il est strictement positif sur le domaine de calcul. La première équation donne $3L_y=-(p-2)L_x$. En substituant cette expression dans la seconde équation multipliée par $3$, on obtient
+$$
+\big((p-2)(p+7)+18\big)L_x=-3.
+$$
+On divise par $\Delta$ pour obtenir $L_x$, puis on revient à la première équation pour obtenir $L_y$. Ainsi
 $$
 \boxed{L_x=\frac{-3}{(p+1)(p+4)}}
 $$
@@ -866,7 +907,9 @@ Les substitutions aux valeurs négatives ont porté sur les numérateurs, jamais
 
 #### Solution
 
-La formule de Q8 à fréquence nulle associe $t\mapsto e^{-at}$ à $p\mapsto1/(p+a)$ pour $a\ge0$. Les deux dénominateurs de Q44 correspondent donc aux fonctions $t\mapsto e^{-t}$ et $t\mapsto e^{-4t}$, toutes deux dans $E$. Les coefficients de Q44 et la linéarité donnent des fonctions ayant les mêmes transformées que $x$ et $y$. L’injectivité sur $E$ impose alors
+La formule de Q8 à fréquence nulle associe $t\mapsto e^{-at}$ à $p\mapsto1/(p+a)$ pour $a\ge0$. Les deux dénominateurs de Q44 correspondent donc aux fonctions $t\mapsto e^{-t}$ et $t\mapsto e^{-4t}$, toutes deux dans $E$.
+
+Les coefficients de Q44 et la linéarité donnent des fonctions ayant les mêmes transformées que $x$ et $y$. L’injectivité sur $E$ impose alors
 $$
 \boxed{x(t)=-e^{-t}+e^{-4t}}
 $$

@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers jour 2, jour 2 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Centres étrangers, jour 2 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -93,12 +95,16 @@ Les trois numéros sont au plus égaux à $8$. Pour que leur somme vaille $24$, 
 
 Pour un tirage gagnant, la somme des trois écarts des numéros à $8$ vaut $0$, $1$ ou $2$. Cela donne toutes les possibilités suivantes.
 
-| Somme des numéros | Triplet à l’ordre près | Nombre d’ordres distincts |
-| --- | --- | --- |
-| $24$ | $(8;8;8)$ | $1$ |
-| $23$ | $(7;8;8)$ | $3$ |
-| $22$ | $(6;8;8)$ | $3$ |
-| $22$ | $(7;7;8)$ | $3$ |
+$$
+\begin{array}{c|c|c}
+\text{Somme } S & \text{Triplet à l’ordre près} & \text{Effectif} \\
+\hline
+24 & (8;8;8) & 1 \\
+23 & (7;8;8) & 3 \\
+22 & (6;8;8) & 3 \\
+22 & (7;7;8) & 3
+\end{array}
+$$
 
 Pour chaque triplet à deux numéros égaux, on a trois choix pour la position du numéro différent. On compte donc **exactement $10$ tirages gagnants**.
 
@@ -158,10 +164,15 @@ $$
 
 Sur $]-\infty;1[$, le facteur $x-2$ est strictement négatif. Les deux facteurs $e^x$ et $(x-1)^2$ sont strictement positifs. La dérivée est donc strictement négative et **$f$ est strictement décroissante sur $]-\infty;1[$**.
 
-| $x$ | $-\infty$ | | $1^-$ |
-| --- | --- | :---: | --- |
-| Signe de $f'(x)$ | | $-$ | |
-| Variations de $f$ | $0$ | $\searrow$ | $-\infty$ |
+$$
+\begin{array}{c|ccc}
+x & -\infty & & 1^- \\
+\hline
+\text{Signe de } f'(x) & & - & \\
+\hline
+\text{Variations de } f & 0 & \searrow & -\infty
+\end{array}
+$$
 
 ### Q4a
 
@@ -247,11 +258,15 @@ En prenant les moyennes des coordonnées, on obtient **$I\left(\frac12;0;0\right
 
 À partir des points $E(0;0;1)$, $F(1;0;1)$ et $H(0;1;1)$, on calcule les coordonnées des vecteurs utiles.
 
-| Vecteur | Coordonnées |
-| --- | --- |
-| $\overrightarrow{EJ}$ | $\left(1;1;-\frac12\right)$ |
-| $\overrightarrow{FH}$ | $(-1;1;0)$ |
-| $\overrightarrow{FI}$ | $\left(-\frac12;0;-1\right)$ |
+$$
+\begin{array}{c|c}
+\text{Vecteur} & \text{Coordonnées} \\
+\hline
+\overrightarrow{EJ} & \left(1;1;-\frac12\right) \\
+\overrightarrow{FH} & (-1;1;0) \\
+\overrightarrow{FI} & \left(-\frac12;0;-1\right)
+\end{array}
+$$
 
 Le produit scalaire de $\overrightarrow{EJ}$ avec $\overrightarrow{FH}$ vaut $-1+1$. Celui avec $\overrightarrow{FI}$ vaut $-\frac12+\frac12$. Les deux produits sont nuls.
 
@@ -421,14 +436,18 @@ $$
 
 Après $i$ tours de boucle, la variable `u` contient $u_i$. Pour `seuil(2)`, on s’arrête au premier écart strictement inférieur à $10^{-2}$. Les écarts calculés sont les suivants, arrondis à $10^{-5}$.
 
-| Rang $i$ | $\lvert u_i-\ell\rvert$ |
-| --- | --- |
-| $0$ | $3{,}38197$ |
-| $1$ | $0{,}83146$ |
-| $2$ | $0{,}23925$ |
-| $3$ | $0{,}07232$ |
-| $4$ | $0{,}02219$ |
-| $5$ | $0{,}00684$ |
+$$
+\begin{array}{c|c}
+\text{Rang } i & \lvert u_i-\ell\rvert \\
+\hline
+0 & 3{,}38197 \\
+1 & 0{,}83146 \\
+2 & 0{,}23925 \\
+3 & 0{,}07232 \\
+4 & 0{,}02219 \\
+5 & 0{,}00684
+\end{array}
+$$
 
 Le premier écart inférieur à $0{,}01$ est obtenu au rang $5$. **`seuil(2)` renvoie $5$.**
 

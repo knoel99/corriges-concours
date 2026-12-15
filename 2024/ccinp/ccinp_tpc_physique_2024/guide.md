@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de Physique du concours CCINP, filière TPC, session 2024 (TPC2P, **durée 4 h**, calculatrices **autorisées**, sujet de 20 pages). Le sujet comporte **deux problèmes indépendants et 59 questions** (Q1 à Q59).
@@ -15,11 +17,11 @@
 
 **Difficulté et gestion du temps** : 4 h pour 59 questions, soit environ 4 minutes par question en moyenne — il faut avancer sans s'arrêter. Les questions de calcul direct rapportent vite : Q3, Q6, Q16–Q17, Q25, Q33, Q45, Q51, Q56–Q57. Les questions « lecture graphique » (figures 5, 6, 8, 10, 11, 20, 21) se préparent en lisant l'axe et l'échelle avant de relever une valeur. **Questions abordables à ne pas manquer** : Q2–Q3 (statique), Q6, Q8–Q9 (équation différentielle classique), Q18–Q21 (atmosphère), Q23, Q25, Q29–Q34 (moments et tri), Q35–Q38 (Couette), Q44–Q45 (Coulomb), Q46–Q51 (chocs), Q55–Q56 (acoustique).
 
-**Limite de la source** : extraction texte sans OCR ; les figures (photos, schémas, courbes) sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte, avec la limite signalée (voir la revue).
-
 ## Problème 1 (Autocuiseur) — Partie I : La soupape
 
 Cette partie établit la pression de fonctionnement de l'autocuiseur à partir de l'équilibre mécanique de la soupape. **Rappel de cours** : une force de pression uniforme sur une surface plane de section $S$ a pour résultante $PS$, normale à la surface ; à l'équilibre, la résultante des forces appliquées à un solide est nulle (relation fondamentale de la statique). Une incertitude obtenue à partir d'une notice constructeur est de **type B** (a priori) ; une incertitude obtenue par statistique sur des mesures répétées est de **type A**.
+
+**I.1 — Masse de la soupape.**
 
 ### Q1
 > [!INDICATION]
@@ -32,27 +34,40 @@ Cette partie établit la pression de fonctionnement de l'autocuiseur à partir d
 > L'incertitude provient-elle d'une série de mesures répétées (type A) ou d'une donnée du constructeur (type B) ?
 
 #### Solution
-La balance affiche la masse de la soupape (figure 3a) ; la notice (figure 3b) indique la **précision de l'affichage**, qui fixe le nombre de chiffres avec lesquels on écrit le résultat :
+La balance affiche 39 g (figure 3a). La notice indique une précision de l'ordre du gramme (figure 3b). On retient donc, avec cette marge indicative,
 
-$$m = (\text{valeur affichée sur la figure 3a})$$
+$$\boxed{m = (39 \pm 1)\ \text{g}}$$
 
 L'évaluation de l'incertitude-type associée est de **type B** : elle provient de la notice du constructeur (donnée a priori), et non d'une série statistique de mesures répétées, qui serait de type A. Aucun calcul d'incertitude n'est demandé par la suite.
 
-(La valeur affichée figurant sur une image non OCRisée, elle n'est pas reproductible dans ce texte ; la revue signale cette limite.)
+**I.2 — Équilibre de pression.**
 
 ### Q2
 > [!INDICATION]
-> Quelles sont les actions mécaniques qui s'exercent sur la soupape ? Penser au poids et aux deux pressions d'air (intérieure et extérieure) sur les deux faces de section $S$.
+> Distinguer les actions de la vapeur et de l'air extérieur sur la soupape. Quelle force faut-il encore prendre en compte ?
 
 > [!INDICATION]
 > La soupape est à l'équilibre à hauteur constante : écrire la relation fondamentale de la statique selon la verticale.
 
 #### Solution
-Schéma (à tracer) : le cylindre-soupape posé sur le conduit vertical ; à l'équilibre, trois forces s'exercent sur lui :
+En régime permanent, la soupape reste soulevée à hauteur constante. On représente les résultantes de pression sur la section efficace $S$ du conduit (figure 2c).
 
-- son **poids** $m\vec g$, vertical descendant, appliqué au centre de gravité ;
-- la **force de pression extérieure** $P_{ext}S$, verticale descendante, sur la face supérieure (section $S$) ;
-- la **force de pression intérieure** $P_{int}S$, verticale ascendante, sur la face inférieure.
+```text
+             P_ext S
+                ↓
+          ┌─────┴─────┐
+          │     G     │  soupape
+          │     ↓ mg  │
+          └─────┬─────┘
+                ↑
+                │ P_int S
+             │     │
+             │     │  conduit
+```
+
+- Le **poids** $m\vec g$ s'applique en $G$, verticalement vers le bas.
+- La **résultante de la pression extérieure** $P_{ext}S$ est dirigée vers le bas. Les contributions opposées sur les faces exposées à l'air hors de la section $S$ se compensent.
+- La **force de pression intérieure** $P_{int}S$ s'exerce sur la face inférieure, verticalement vers le haut.
 
 La relation fondamentale de la statique selon la verticale (sans frottement) donne :
 
@@ -70,32 +85,34 @@ D'après Q2 :
 
 $$\boxed{P_{int} = P_{ext} + \frac{mg}{S}}$$
 
-Application numérique : $S = 7{,}00\ \text{mm}^2 = 7{,}00\times 10^{-6}\ \text{m}^2$, $g = 9{,}81\ \text{m/s}^2$, $P_{ext} = 1{,}01\times 10^{5}\ \text{Pa}$ :
+On utilise $S = 7{,}00\ \text{mm}^2 = 7{,}00\times 10^{-6}\ \text{m}^2$, $g = 9{,}81\ \text{m/s}^2$, $P_{ext} = 1{,}01\times 10^{5}\ \text{Pa}$.
 
-$$\frac{g}{S} = \frac{9{,}81}{7{,}00\times 10^{-6}} = 1{,}40\times 10^{6}\ \text{Pa/kg}$$
+Avec $m = 0{,}039\ \text{kg}$, on trouve la surpression
 
-$$\boxed{P_{int} = 1{,}01\times 10^{5}\ \text{Pa} + 1{,}40\times 10^{6}\, m\ \text{Pa}}$$
+$$\frac{mg}{S} = \frac{0{,}039\times 9{,}81}{7{,}00\times 10^{-6}}\ \text{Pa} \approx 54{,}7\ \text{kPa}.$$
 
-(avec $m$ exprimée en kg). La valeur numérique se déduit de la masse $m$ lue en Q1 (figure 3, image — limite signalée dans la revue).
+La pression absolue vaut donc
+
+$$\boxed{P_{int} \approx 1{,}56\times 10^5\ \text{Pa} = 1{,}56\ \text{bar}.}$$
 
 > [!METHODE]
 > Soupape/piston : la surpression créée par le poids vaut $\frac{mg}{S}$ ; c'est elle qui règle la pression de cuisson.
 
 ### Q4
 > [!INDICATION]
-> Comparer la valeur de $P_{int}$ aux deux indications de pression gravées sur l'autocuiseur (figure 4).
+> Les indications de la figure 4 sont-elles des pressions absolues ou des surpressions par rapport à l'atmosphère ?
 
 > [!INDICATION]
 > L'une de ces pressions est celle réglée par la soupape (fonctionnement) ; à quoi peut bien servir l'autre, plus élevée ?
 
 #### Solution
-L'autocuiseur porte deux indications de pression et une indication de volume gravées (figure 4). L'indication égale à la valeur de $P_{int}$ trouvée en Q3 (à la lecture près) est la **pression de fonctionnement** réglée par la soupape : elle confirme le résultat de Q3. L'autre indication de pression, plus élevée, correspond vraisemblablement au **tarage de la soupape de sécurité** (pression maximale admissible avant ouverture du dispositif de sécurité). L'indication de volume est la capacité de la cuve.
+L'inscription **PF 55 kPa** de la figure 4 donne la surpression de fonctionnement. Elle concorde avec $P_{int}-P_{ext}\approx 54{,}7\ \text{kPa}$ (Q3).
 
-(Les valeurs gravées figurant sur une image, la comparaison numérique se fait à la lecture de la figure 4 — limite signalée dans la revue.)
+L'indication **PS 100 kPa** correspond vraisemblablement à la surpression maximale admissible pour la sécurité de l'autocuiseur. L'indication de volume est la capacité de la cuve.
 
 ## Problème 1 (Autocuiseur) — Partie II : Mesures dans l'autocuiseur et exploitation
 
-Cette partie modélise la montée en température de l'autocuiseur (deux modèles successifs), exploite le régime permanent de cuisson et en déduit le débit de vapeur, puis étend le modèle à la haute altitude. **Rappel de cours** : pour un système incompressible de capacité thermique $C$, $dU = C\,dT$ ; un bilan thermique pendant $dt$ s'écrit $\frac{dU}{dt} = \sum P_{reçues}$. Une équation différentielle linéaire du premier ordre $\frac{dT}{dt} + \frac{T}{\tau} = f(t)$ a pour solution la somme d'une solution particulière et de $B e^{-t/\tau}$. En régime permanent, un bilan enthalpique s'écrit $\sum P = 0$. Pour un corps pur diphasé en équilibre, fixer la pression fixe la température (saturation).
+Cette partie modélise la montée en température de l'autocuiseur (deux modèles successifs), exploite le régime permanent de cuisson et en déduit le débit de vapeur, puis étend le modèle à la haute altitude. **Rappel de cours** : pour l'eau liquide et la cuve de capacité thermique totale $C$, sans changement d'état, $dU = C\,dT$ ; un bilan thermique pendant $dt$ s'écrit $\frac{dU}{dt} = \sum P_{\text{reçues}}$. Une équation différentielle linéaire du premier ordre $\frac{dT}{dt} + \frac{T}{\tau} = f(t)$ a pour solution la somme d'une solution particulière et de $B e^{-t/\tau}$. Au palier de cuisson, la puissance nette reçue sert à vaporiser de l'eau. Pour un corps pur diphasé en équilibre, fixer la pression fixe la température (saturation).
 
 **II.1 — Premier modèle.**
 
@@ -107,8 +124,6 @@ Cette partie modélise la montée en température de l'autocuiseur (deux modèle
 Lecture de la figure 5 à $t = 0$ (température initiale du système {eau + autocuiseur}) :
 
 $$\boxed{T_i \approx 20\ {}^\circ\text{C}}$$
-
-(température ambiante ; lecture graphique sur la figure 5, image — limite signalée dans la revue).
 
 ### Q6
 > [!INDICATION]
@@ -133,15 +148,15 @@ $$\boxed{\Delta t = \frac{5{,}41\times 10^{3}\times 80}{1{,}50\times 10^{3}} \ap
 > Sur la figure 5, la température de 100 °C est-elle atteinte avant ou après la durée $\Delta t$ calculée ?
 
 > [!INDICATION]
-> Citer deux phénomènes négligés dans le premier modèle : les pertes vers l'extérieur, et la puissance réellement transmise à la cuve.
+> Examiner les transferts thermiques aux parois et au contact de la plaque.
 
 #### Solution
-**Non** : sur la figure 5, la température de 100 °C est atteinte expérimentalement plus tard que 289 s (le régime permanent n'est atteint qu'au-delà de 500 s). Le modèle sans pertes sous-estime donc la durée de chauffe.
+**Non.** Sur la figure 5, la courbe de température de l'eau atteint 100 °C vers **345 s** (échelle de droite). Le modèle sans pertes sous-estime donc la durée de chauffe d'environ 55 s.
 
 Deux arguments justifiant cet écart :
 
-1. **les pertes thermiques vers l'extérieur** : une partie de la puissance chauffe l'environnement (fuites), elle n'est pas transmise au système — c'est précisément ce que prend en compte le second modèle (II.2) ;
-2. **le rendement de la plaque chauffante** : la puissance réellement transmise à la cuve est inférieure à $P_{th}$ (pertes au contact plaque/cuve), et la capacité thermique des aliments n'est pas comptée dans $C$.
+1. **Les pertes thermiques vers l'extérieur.** Les parois chaudes de l'autocuiseur cèdent de l'énergie à l'air ambiant. Le second modèle en tient compte.
+2. **Le rendement de la plaque chauffante.** Une partie de la puissance de la plaque peut être dissipée avant même de parvenir à la cuve.
 
 **II.2 — Second modèle.**
 
@@ -164,7 +179,7 @@ avec :
 $$\boxed{\tau = \frac{m_e c_e + C_a}{k}}$$
 
 > [!METHODE]
-> Toute équation thermique linéaire du premier ordre se ramène à $\frac{dT}{dt} + \frac{1}{\tau}T = \text{constante}$ : la constante de temps est le rapport capacité thermique / conductance ($\tau = C/k$).
+> Pour une puissance de chauffe et une température extérieure constantes, le modèle de Q8 se ramène à $\frac{dT}{dt} + \frac{1}{\tau}T = \text{constante}$. La constante de temps est le rapport de la capacité thermique à la conductance thermique, $\tau = C/k$.
 
 ### Q9
 > [!INDICATION]
@@ -191,11 +206,13 @@ $$\boxed{B = T_i - T_{ext} - \frac{P_{th}}{k}}$$
 > Comparer $\Delta t'$ à $\Delta t$ de Q6 (les pertes allongent-elles la chauffe ?) et à la valeur expérimentale lue sur la figure 5.
 
 #### Solution
-Sur la figure 6 (tracé de la solution de l'équation (1)), on relève la date $\Delta t'$ où la courbe coupe la droite horizontale $T_f = 100\ {}^\circ\text{C}$ (lecture graphique).
+Sur la figure 6, l'horizontale $T_f=100\ {}^\circ\text{C}$ coupe la courbe à mi-chemin environ entre 300 et 350 s. On lit
 
-**Cohérence avec $\Delta t$** : on a $\Delta t' > \Delta t$, puisque les pertes ralentissent la chauffe ; la valeur lue est de l'ordre de quelques centaines de secondes et proche de la date expérimentale lue sur la figure 5. Le modèle avec pertes est donc cohérent avec le premier modèle (qui donnait une durée minimale) et avec la mesure.
+$$\boxed{\Delta t' \approx 325\ \text{s}.}$$
 
-**Caractère satisfaisant** : oui, à condition que la courbe de la figure 6 épouse les enregistrements de la figure 5 (même date de passage à 100 °C et même température de régime permanent $T_\infty = T_{ext} + P_{th}/k$) : le second modèle est alors validé. (Lectures graphiques sur les figures 5 et 6, images — limite signalée dans la revue.)
+**Cohérence avec le premier modèle.** On a bien $\Delta t' > \Delta t \approx 289\ \text{s}$ puisque les pertes ralentissent la chauffe.
+
+**Comparaison avec l'expérience.** L'estimation est satisfaisante pour la montée à 100 °C. L'écart avec les 345 s de la figure 5 tombe à environ 20 s, soit 6 %. Le modèle ne décrit toutefois pas la cuisson ultérieure. Sa courbe continue à monter au-delà de 200 °C, alors que la figure 5 présente un palier lié à la vaporisation et à l'ouverture de la soupape.
 
 **II.3 — Augmentation de la vitesse de cuisson.**
 
@@ -207,13 +224,13 @@ Sur la figure 6 (tracé de la solution de l'équation (1)), on relève la date $
 > Vérifier la cohérence avec la courbe de vapeur saturante de la figure 7.
 
 #### Solution
-Lecture de la figure 5 en régime permanent (au-delà de 500 s) :
+Au-delà de 500 s, on lit les valeurs des paliers de la figure 5. La température se lit sur l'axe de droite et la pression sur l'axe de gauche (courbe en tirets).
 
-$$\boxed{T_p \approx 120\ {}^\circ\text{C}}$$
+$$\boxed{T_p \approx 112\ {}^\circ\text{C}}$$
 
-$$\boxed{P_p \approx 2{,}0\ \text{bar}}$$
+$$\boxed{P_p \approx 1{,}52\times 10^5\ \text{Pa} = 1{,}52\ \text{bar}}$$
 
-Ces valeurs sont cohérentes avec la courbe de vapeur saturante de la figure 7, puisque $P_{sat}(120\ {}^\circ\text{C}) \approx 2\ \text{bar}$ (lectures graphiques, images — limite signalée dans la revue).
+Cette pression est proche des 1,56 bar prévus par le modèle de la soupape en Q3.
 
 ### Q12
 > [!INDICATION]
@@ -227,52 +244,68 @@ En régime permanent, la soupape évacue la vapeur en excès : la pression inté
 
 ### Q13
 > [!INDICATION]
-> Reproduire la courbe de la figure 7 ; y placer le point $\left(100\ {}^\circ\text{C},\ 1{,}01\ \text{bar}\right)$.
+> Repérer d'abord le point de cuisson à l'air libre à partir de la température d'ébullition et de la pression atmosphérique.
 
 > [!INDICATION]
 > Où se place le point de cuisson en autocuiseur $\left(T_p, P_p\right)$ par rapport à la courbe de vapeur saturante ?
 
 #### Solution
-Sur la courbe $P_{sat} = f(T)$ de la figure 7 (température en abscisse, pression en ordonnée, courbe croissante) :
+La courbe de pression de vapeur saturante de la figure 7 est croissante et convexe. On y reporte les deux points de cuisson à la précision de lecture près.
 
-- le point de cuisson à ébullition sous pression ambiante $\left(T_a, P_a\right) = \left(100\ {}^\circ\text{C},\ 1{,}01\ \text{bar}\right)$ est placé **sur la courbe** ;
-- le point de cuisson en autocuiseur $\left(T_p, P_p\right) \approx \left(120\ {}^\circ\text{C},\ 2{,}0\ \text{bar}\right)$ est placé **sur la courbe**, en haut à droite du précédent.
+```text
+     P (bar)
+     ↑
+2,0  │                                       ··
+1,9  │                                    ···
+1,8  │                                ····
+1,7  │                             ···
+1,6  │                         ····
+1,5  │                     ···P
+1,4  │                 ····
+1,3  │            ·····
+1,2  │       ·····
+1,1  │  ·····
+1,0  A··
+     └─────────┬─────────┬─────────┬─────────┬──→ T (°C)
+    100       105       110       115       120
+```
 
-Les deux points appartiennent à la courbe de vapeur saturante, la vapeur de l'autocuiseur étant saturante en régime permanent.
+- **A**, à l'air libre, correspond à $(T_a,P_a)=(100\ {}^\circ\text{C},\,1{,}01\ \text{bar})$.
+- **P**, en autocuiseur, correspond à $(T_p,P_p)\approx(112\ {}^\circ\text{C},\,1{,}52\ \text{bar})$ (Q11).
+
+Le point mesuré P est légèrement sous la courbe. À 1,52 bar, celle-ci donne une température de saturation entre 111 et 112 °C, en accord avec la figure 5 à moins d'un degré près.
 
 ### Q14
 > [!INDICATION]
 > Lire le facteur de cuisson $F$ à $T_p$ sur la figure 8 ; la durée de cuisson est inversement proportionnelle à $F$.
 
 #### Solution
-Le facteur de cuisson $F(T)$ lu sur la figure 8 à $T_p \approx 120\ {}^\circ\text{C}$ vaut $F \approx 4$ (lecture graphique ; cohérent avec l'exemple de l'énoncé, $F(80\ {}^\circ\text{C}) = 0{,}25$, soit un doublement du facteur par tranche de 10 °C : $0{,}25 \to 0{,}5 \to 1 \to 2 \to 4$).
+À $T_p \approx 112\ {}^\circ\text{C}$, on lit sur la figure 8 un facteur de cuisson $F \approx 2{,}5$.
 
 La durée de cuisson est inversement proportionnelle au facteur de cuisson :
 
 $$t = \frac{20{,}0\ \text{min}}{F}$$
 
-$$\boxed{t = \frac{20{,}0}{4} \approx 5{,}0\ \text{min}}$$
-
-(lecture du facteur sur la figure 8, image — limite signalée dans la revue).
+$$\boxed{t \approx \frac{20{,}0}{2{,}5}\ \text{min} = 8{,}0\ \text{min}.}$$
 
 **II.4 — Estimation du débit de vapeur.**
 
 ### Q15
 > [!INDICATION]
-> Que devient une vapeur saturante à 2 bar qui se détend jusqu'à 1 bar (détente = refroidissement) ?
+> À la sortie de la soupape, le jet se mélange à l'air ambiant. Comment évolue sa température ?
 
 > [!INDICATION]
-> À 1 bar, la vapeur à 120 °C est-elle encore saturante ?
+> Comparer la pression partielle de vapeur d'eau à la pression de vapeur saturante à la température du mélange.
 
 #### Solution
-À la sortie de la soupape, la vapeur saturante à $\left(P_p, T_p\right) \approx \left(2\ \text{bar},\ 120\ {}^\circ\text{C}\right)$ subit une **détente** jusqu'à la pression atmosphérique (1,01 bar). Cette détente la refroidit en dessous de la température de saturation à 1 bar (100 °C) : la vapeur devient sursaturée et se **condensé partiellement en fines gouttelettes** (brouillard), d'où le jet blanc observé à la sortie de la soupape.
+La vapeur saturante à environ 112 °C se détend jusqu'à la pression atmosphérique puis se mélange à l'air ambiant plus froid. Le refroidissement du jet abaisse fortement la pression de vapeur saturante. Là où la pression partielle de vapeur d'eau dépasse cette limite, **une partie de la vapeur se condense en fines gouttelettes** qui diffusent la lumière. La seule baisse de pression ne suffit pas à établir qu'il y a condensation.
 
 ### Q16
 > [!INDICATION]
 > Bilan enthalpique en régime permanent sur l'autocuiseur : $\sum P = 0$.
 
 > [!INDICATION]
-> La puissance disponible pour la vaporisation est $P_{th} - P_f$ ; elle vaut $D_m\,\Delta_{vap}h$.
+> Pour une masse vaporisée pendant une durée donnée, exprimer l'énergie nécessaire à l'aide de l'enthalpie massique de vaporisation.
 
 #### Solution
 Bilan enthalpique en régime permanent : l'autocuiseur reçoit $P_{th}$ de la plaque, cède $P_f$ vers l'extérieur, et vaporise le débit massique $D_m$ (chaleur latente $\Delta_{vap}h$) :
@@ -293,11 +326,11 @@ $$\boxed{D_m = \frac{250}{2{,}23\times 10^{6}} = 1{,}12\times 10^{-4}\ \text{kg/
 #### Solution
 Masse d'eau perdue pendant une cuisson de 10,0 min :
 
-$$\Delta m = D_m \times 600\ \text{s} = 1{,}12\times 10^{-4}\times 600$$
+$$\Delta m = D_m \times 600\ \text{s}$$
 
-$$\boxed{\Delta m \approx 6{,}7\times 10^{-2}\ \text{kg} \approx 67\ \text{g} \approx 67\ \text{mL}}$$
+$$\boxed{\Delta m \approx 6{,}7\times 10^{-2}\ \text{kg} \approx 67\ \text{g}}$$
 
-soit environ 6,7 % de la masse d'eau initiale (1,00 kg) : l'hypothèse $\mathcal{H}$ (volume d'eau liquide constant, égal à $V_e$) est encore raisonnable sur 10,0 min.
+Cela représente environ 6,7 % de la masse initiale. Avec $\rho_e \approx 1{,}00\ \text{kg/L}$, le volume perdu vaut $\Delta V = \Delta m/\rho_e \approx 67\ \text{mL}$. L'hypothèse $\mathcal{H}$ (volume d'eau liquide constant, égal à $V_e$) est encore raisonnable sur 10,0 min.
 
 Sur 30,0 min, la perte serait triplée : $\Delta m \approx 0{,}20\ \text{kg}$, soit 0,20 L, c'est-à-dire **20 % du volume d'eau initial** : l'hypothèse $\mathcal{H}$ n'est alors plus vraiment vérifiée sur les durées de cuisson usuelles de 30 min.
 
@@ -320,9 +353,9 @@ $$\boxed{\rho(z) = \frac{M_a\,P(z)}{R\,T(z)}}$$
 > Faire tendre $dz$ vers 0 pour obtenir l'équation différentielle.
 
 #### Solution
-La tranche d'air, supposée en équilibre à l'altitude $z$, est soumise à son poids et aux forces de pression. Les faces latérales (normales à $Ox$ et $Oz$) se compensent ; il reste les deux faces horizontales (normales à $Oz$, $z$ vertical ascendant) et le poids :
+La tranche d'air, supposée en équilibre à l'altitude $z$, est soumise à son poids et aux forces de pression. Les forces de pression sur les faces latérales, normales à $Ox$ et $Oy$, se compensent deux à deux. En projection sur $Oz$ vertical ascendant, les pressions sur les deux faces horizontales et le poids donnent
 
-$$p(z)\,dx\,dy - p(z+dz)\,dx\,dy - \rho(z)\,g\,dx\,dy\,dz = 0$$
+$$P(z)\,dx\,dy - P(z+dz)\,dx\,dy - \rho(z)\,g\,dx\,dy\,dz = 0$$
 
 $$-\frac{dP}{dz}\,dz\,dx\,dy - \rho(z)\,g\,dx\,dy\,dz = 0$$
 
@@ -354,10 +387,10 @@ $$\boxed{\alpha = \frac{M_a\,g}{a\,R}}$$
 > Intégrer l'équation (3) terme à terme entre 0 et $z$.
 
 > [!INDICATION]
-> Remarquer que $\frac{-a\,dz}{T_0 - az} = d\ln(T_0 - az)$ ; utiliser $P(0) = P_0$.
+> Poser $u=T_0-az$ et utiliser $P(0)=P_0$.
 
 #### Solution
-L'équation (3) s'intègre terme à terme, car $\frac{-a\,dz}{T_0 - az} = \frac{d(T_0 - az)}{T_0 - az} = d\ln(T_0 - az)$ :
+On intègre l'équation (3) entre 0 et $z$ avec $P(0)=P_0$ et $T_0-az>0$. En posant $u=T_0-az$, on a $du=-a\,dz$, d'où
 
 $$\ln\frac{P(z)}{P_0} = \alpha\ln\frac{T_0 - az}{T_0}$$
 
@@ -365,7 +398,7 @@ $$\boxed{P(z) = P_0\left(1 - \frac{a\,z}{T_0}\right)^{\alpha}}$$
 
 ### Q22
 > [!INDICATION]
-> La soupape maintient la même surpression $\Delta P = mg/S$ à toute altitude : exprimer $P_{int}'$ à 0,70 bar avec $P_p$ lue en Q11.
+> Quelle différence de pression l'équilibre de la soupape en Q3 impose-t-il à toute altitude ?
 
 > [!INDICATION]
 > Lire sur la figure 7 la température de saturation à cette pression.
@@ -374,53 +407,51 @@ $$\boxed{P(z) = P_0\left(1 - \frac{a\,z}{T_0}\right)^{\alpha}}$$
 > Vérification d'ordre de grandeur : l'écart $\Delta T = T_p - 100\ {}^\circ\text{C}$ est-il conservé ?
 
 #### Solution
-**Démarche** : la soupape maintient la même surpression $\Delta P = mg/S = P_{int} - P_{ext}$ à toute altitude (Q3). Au niveau de la mer, $P_{int} = P_p$ (Q11, figure 5). À l'altitude considérée, $P_{ext}' = 0{,}70\ \text{bar}$ (et l'eau y bout à 90 °C, donnée de l'énoncé), donc :
+La soupape maintient la même surpression $\Delta P=mg/S$ à toute altitude puisque $g$ est supposé uniforme. D'après Q3, cette surpression vaut environ 0,547 bar, en accord avec l'inscription de la figure 4. À l'altitude où $P_{ext}'=0{,}70\ \text{bar}$, on obtient
 
-$$P_{int}' = 0{,}70 + (P_p - 1{,}01)\ \text{bar} \approx 0{,}70 + (2{,}0 - 1{,}01) = 1{,}7\ \text{bar}$$
+$$P_{int}' = P_{ext}' + \frac{mg}{S} \approx (0{,}70+0{,}547)\ \text{bar} \approx 1{,}25\ \text{bar}.$$
 
-La température d'ébullition dans l'autocuiseur à cette altitude est la température de saturation à cette pression, lue sur la **figure 7** :
+À cette pression, on lit sur la **figure 7** la température d'ébullition de l'eau dans l'autocuiseur.
 
-$$P_{sat}(T') = P_{int}' \approx 1{,}7\ \text{bar}$$
+$$\boxed{T' \approx 106\ {}^\circ\text{C}}$$
 
-$$\boxed{T' \approx 115\ {}^\circ\text{C}}$$
-
-(Cohérent avec l'estimation plus grossière $T' \approx 90 + (T_p - 100) \approx 110\ {}^\circ\text{C}$, qui revient à supposer conservé l'écart $\Delta T \approx 20\ {}^\circ\text{C}$ apporté par l'autocuiseur.)
-
-**Informations utilisées** : formule de la soupape (Q3), lecture de $P_p$ (Q11, figure 5), courbe de vapeur saturante (figure 7), données 0,70 bar et 90 °C de l'énoncé.
-
-**Conclusion** : en altitude, l'autocuiseur porte encore l'eau à environ 110–115 °C, bien au-dessus des 90 °C de l'ébullition à l'air libre : il reste utile, quoique moins qu'au niveau de la mer (120 °C). (Lectures de $P_p$ et de la figure 7 : limite signalée dans la revue.)
+L'eau bout à 90 °C à l'air libre à cette altitude. **L'autocuiseur permet donc de gagner environ 16 °C**, contre environ 12 °C en plaine (Q11). Il est particulièrement utile en altitude, où il permet même de dépasser la température d'ébullition à l'air libre au niveau de la mer.
 
 ## Problème 2 (Chant des dunes) — Partie I : Action du vent
 
-Cette partie quantifie l'action du vent sur un grain de sable (traînée, portance), en déduit les conditions de mise en mouvement et de soulèvement du grain, puis le tri des grains par le vent. **Rappel de cours** : analyse dimensionnelle (on identifie les puissances des grandeurs de base M, L, T des deux membres) ; nombre de Reynolds $Re = \frac{\rho d U}{\eta}$ (rapport des effets d'inertie aux effets visqueux) ; loi de Stokes $F_t = 6\pi\eta R U$ valable à petit $Re$ ; à grand $Re$, $C_x$ est constant et la traînée est quadratique en $U$. Pour un solide, le moment d'une force $\vec F$ appliquée en $P$ par rapport à un point $I$ vaut $\overrightarrow{IP}\wedge\vec F$ ; un solide est en équilibre si la résultante des forces et la résultante des moments en un point sont nulles.
+Cette partie quantifie l'action du vent sur un grain de sable (traînée, portance), en déduit les conditions de mise en mouvement et de soulèvement du grain, puis le tri des grains par le vent. **Rappel de cours** : analyse dimensionnelle (on identifie les puissances des grandeurs de base M, L, T des deux membres) ; nombre de Reynolds $Re = \frac{\rho d U}{\eta}$ (rapport des effets d'inertie aux effets visqueux) ; loi de Stokes $F_t = 6\pi\eta R U$ valable à petit $Re$ ; sur le plateau à grand $Re$, $C_x$ est presque constant et la traînée est quadratique en $U$.
+
+Pour un solide, le moment d'une force $\vec F$ appliquée en $P$ par rapport à un point $I$ vaut $\overrightarrow{IP}\wedge\vec F$ ; l'équilibre d'un solide exige que la résultante des forces et la résultante des moments en un point soient nulles.
 
 **I.1 — Écoulement de l'air autour d'un grain de sable.**
 
 ### Q23
 > [!INDICATION]
-> Écrire les dimensions de chaque facteur de $F_t = C_x\frac{\rho}{2}\pi R^{\alpha}U^{\beta}\eta^{\gamma}$ ($C_x$ sans unité).
+> Écrire les dimensions de chaque facteur de $F_t=\frac{\pi}{2}C_x R^\alpha U^\beta \rho^\gamma$, sachant que $C_x$ est sans dimension.
 
 > [!INDICATION]
 > Identifier séparément les puissances de M, de L et de T dans $[F_t] = MLT^{-2}$.
 
 #### Solution
-Analyse dimensionnelle de $F_t = C_x\frac{\rho}{2}\pi R^{\alpha}U^{\beta}\eta^{\gamma}$ ($C_x$ sans unité ; $\eta$ viscosité dynamique) :
+L'énoncé propose $F_t=\frac{\pi}{2}C_x R^\alpha U^\beta \rho^\gamma$, où $C_x$ est sans dimension. On doit donc avoir
 
 $$[F_t] = M\,L\,T^{-2}$$
 
-$$\left[C_x\frac{\rho}{2}\pi R^{\alpha}U^{\beta}\eta^{\gamma}\right] = (M L^{-3})\,L^{\alpha}\,(L T^{-1})^{\beta}\,(M L^{-1}T^{-1})^{\gamma}$$
+$$\begin{aligned}
+\left[R^\alpha U^\beta \rho^\gamma\right]
+&= L^\alpha(LT^{-1})^\beta(ML^{-3})^\gamma\\
+&= M^\gamma L^{\alpha+\beta-3\gamma} T^{-\beta}.
+\end{aligned}$$
 
-$$= M^{1+\gamma}\,L^{-3+\alpha+\beta-\gamma}\,T^{-\beta-\gamma}$$
+L'identification des exposants de $M$, $T$ et $L$ impose respectivement $\gamma=1$, $-\beta=-2$ et $\alpha+\beta-3\gamma=1$. On obtient
 
-Identification, avec $M$ : $1+\gamma = 1$ ; avec $T$ : $\beta+\gamma = 2$ ; avec $L$ : $-3+\alpha+\beta-\gamma = 1$, d'où :
-
-$$\boxed{\gamma = 0}$$
+$$\boxed{\gamma = 1}$$
 
 $$\boxed{\beta = 2}$$
 
 $$\boxed{\alpha = 2}$$
 
-La traînée est proportionnelle à $\rho$, à $R^2$ (une section) et à $U^2$.
+À $C_x$ fixé, la traînée est proportionnelle à $\rho$, à $R^2$ (une section) et à $U^2$.
 
 > [!METHODE]
 > En analyse dimensionnelle, poser d'abord la dimension du membre de gauche, développer celle du membre de droite, puis résoudre le petit système linéaire sur les exposants.
@@ -430,8 +461,8 @@ La traînée est proportionnelle à $\rho$, à $R^2$ (une section) et à $U^2$.
 > Nommer le régime d'écoulement selon que $Re$ est petit devant 1 ou grand devant 1.
 
 #### Solution
-- $Re \lesssim 1$ : régime **laminaire** (écoulement de Stokes, traînée dominée par la viscosité) ;
-- $Re \gg 1$ : régime **turbulent** (traînée de pression, quadratique en $U$).
+- Pour $Re \ll 1$, l'écoulement de Stokes est **laminaire** et dominé par la viscosité.
+- Pour $Re \gg 1$, l'inertie domine. À très grand nombre de Reynolds, le sillage de la sphère est **turbulent**.
 
 ### Q25
 > [!INDICATION]
@@ -449,18 +480,16 @@ Avec le nombre de Reynolds $Re = \frac{\rho d U}{\eta} = \frac{2\rho R U}{\eta}$
 
 $$\boxed{C_x = \frac{24}{Re}}$$
 
-Sur le graphe log-log de la figure 10, $C_x = 24/Re$ est une droite de pente $-1$ : c'est bien la branche observée aux faibles nombres de Reynolds. Accord avec le graphe.
+Sur le graphe log-log de la figure 10, $C_x=24/Re$ est une droite de pente $-1$. On retrouve cette pente à faible nombre de Reynolds et, pour $Re=0{,}1$, une valeur proche des 240 prévus.
 
 ### Q26
 > [!INDICATION]
 > Sur la figure 10, que vaut $C_x$ lorsque $Re \gg 1$ (allure de la courbe) ?
 
 #### Solution
-Pour $Re \gg 1$, la courbe de la figure 10 présente un **plateau** : $C_x$ y est approximativement constante, lue à $C_x \approx 0{,}4$. La traînée vaut alors :
+À l'extrémité droite de la figure 10, pour $Re$ de l'ordre de $10^4$ à $10^5$, le coefficient de traînée atteint un quasi-plateau à $C_x \approx 0{,}4$. D'après Q23,
 
-$$\boxed{F_t = C_x\,\frac{\rho}{2}\,\pi R^2 U^2}$$
-
-avec $C_x \approx 0{,}4$ constante (plateau de la figure 10).
+$$\boxed{F_t \approx 0{,}2\,\rho\pi R^2 U^2.}$$
 
 C'est la traînée **quadratique** en $U$ (régime de Newton).
 
@@ -480,22 +509,22 @@ Lecture de la figure 10 à $Re \approx 10$ :
 
 $$\boxed{C_x \approx 4{,}3}$$
 
-(valeur reprise dans les données de la Q33 ; la lecture de $d$ sur la figure 11 est une lecture graphique — limite signalée dans la revue).
+Cette valeur est reprise dans les données de Q33.
 
 > [!PIEGE]
 > Toujours convertir les vitesses en m/s (SI) avant le calcul d'un nombre de Reynolds.
 
 ### Q28
 > [!INDICATION]
-> Lister les quatre actions mécaniques sur le grain, avec leur point d'application (G pour le poids, la traînée et la portance ; I pour le contact).
+> Distinguer les actions exercées à distance, celles de l'air et le contact entre grains. Repérer les points d'application sur la figure 12.
 
 #### Solution
 Bilan des quatre forces agissant sur le grain :
 
 - le **poids** $m\vec g$, appliqué au centre de gravité $G$ ;
 - la **traînée** $\vec F_t = F_t\vec u_x$ (horizontale, selon le vent), appliquée en $G$ ;
-- la **portance** $\vec F_p = \alpha F_t\,\vec u_z$ (verticale ascendante), appliquée au centre du grain, donc en $G$ ;
-- l'**action de contact** du support (les autres grains), de résultante $\vec R = R_N\vec u_z + R_T\vec u_x$, appliquée au seul point de contact $I$.
+- la **portance** $\vec F_p = \alpha F_t\,\vec u_y$ (verticale ascendante), appliquée au centre du grain, donc en $G$.
+- l'**action de contact** du support, de résultante $\vec R_I$ appliquée en $I$. La normale au contact est portée par la droite $(IG)$.
 
 ### Q29
 > [!INDICATION]
@@ -518,7 +547,7 @@ En projetant sur l'axe du moment (noté $\vec u_z$ dans l'énoncé, positif dans
 
 $$\mathcal{M}_{poids} = mg\,\frac{R}{2}$$
 
-$$\mathcal{M}_{traînée} = -F_t\,\frac{R\sqrt{3}}{2}$$
+$$\mathcal{M}_{\text{traînée}} = -F_t\,\frac{R\sqrt{3}}{2}$$
 
 $$\mathcal{M}_{portance} = -\alpha F_t\,\frac{R}{2}$$
 
@@ -544,13 +573,10 @@ $$\boxed{m < \frac{1}{2g}(\sqrt{3}+\alpha)\,C_x\rho\pi R^2 U^2}$$
 
 ### Q31
 > [!INDICATION]
-> Au point de séparation (crête), le grain est soulevé si la portance seule vainc le poids : $\alpha F_t R > mgR$.
-
-> [!INDICATION]
-> Les grains qui restent ou retombent vérifient l'inégalité contraire.
+> Au point de séparation, quelle composante de la résultante des forces détermine si un grain libre retombe ?
 
 #### Solution
-Au point de séparation (crête de la dune), le grain est soulevé et emporté si la portance seule peut vaincre le poids (mêmes bras de levier $R$ pour ces deux forces verticales) : $\alpha F_t R > mgR$, soit $m < \frac{\alpha}{g}F_t$. Les grains qui retombent derrière la crête ou restent en place vérifient donc l'inégalité contraire :
+Au point de séparation, après la crête (figure 13), la traînée est horizontale. Pour un grain libre, la projection verticale de la relation fondamentale de la dynamique donne $ma_y=\alpha F_t-mg$. Dans ce modèle, le grain retombe ou reste au sol si le poids l'emporte sur la portance. L'égalité marque le seuil de soulèvement. En imposant $mg>\alpha F_t$, on obtient
 
 $$\boxed{m > \frac{\alpha}{2g}\,C_x\rho\pi R^2 U^2}$$
 
@@ -572,7 +598,7 @@ Inégalité de Q30 : $\mu\frac{\pi}{6}d^3 < \frac{\sqrt{3}+\alpha}{2g}C_x\rho\pi
 
 $$\boxed{\kappa_{max} = \frac{3(\sqrt{3}+\alpha)C_x\rho U^2}{4g}}$$
 
-Les grains déposés derrière la crête ont donc leur produit $\kappa = \mu d$ dans l'intervalle :
+Les conditions strictes donnent $\kappa_{min}<\kappa<\kappa_{max}$. En incluant les deux seuils pour délimiter la bande demandée, on obtient
 
 $$\boxed{\kappa \in [\kappa_{min}\ ;\ \kappa_{max}]}$$
 
@@ -608,22 +634,20 @@ Transposé au tri des grains par le vent :
 
 $$\boxed{Q = \frac{\kappa_0}{\Delta\kappa} = \frac{2\alpha+\sqrt{3}}{2\sqrt{3}} \approx 6{,}0}$$
 
-La bande relative vaut $\Delta\kappa/\kappa_0 \approx 1/6 \approx 17\ \%$ : elle est étroite. **Le vent effectue donc un tri de bonne sélectivité** ($Q \approx 6 \gg 1$), ce qui explique la distribution de tailles resserrée des grains déposés derrière la crête.
+La largeur relative vaut $\Delta\kappa/\kappa_0 \approx 1/6 \approx 17\ \%$. **Le vent effectue donc un tri assez sélectif sur le produit $\mu d$.** À masse volumique donnée, ce tri resserre la distribution des diamètres.
 
 **I.2 — Profil de vitesse au-dessus d'une dune.**
 
-**Rappel de cours** : l'accélération particulaire d'un écoulement vaut $\vec a = \frac{\partial\vec v}{\partial t} + (\vec v\cdot\nabla)\vec v$ ; un écoulement stationnaire, unidirectionnel et invariant selon sa propre direction a une accélération nulle. La relation fondamentale de la dynamique appliquée à une particule de fluide fait intervenir le poids, la résultante des forces de pression et la force de viscosité $\delta\vec F = \pm\eta\frac{dv_x}{dy}dS\,\vec u_x$. En régime turbulent, on remplace $\eta$ par une viscosité turbulente $\eta(y)$ (modèle de la longueur de mélange).
+**Rappel de cours.** Pour connaître l'accélération d'une particule de fluide, on suit sa vitesse le long de sa trajectoire. La relation fondamentale de la dynamique appliquée à une particule de fluide fait intervenir le poids, la résultante des forces de pression et la force de viscosité $\delta\vec F = \pm\eta\frac{dv_x}{dy}dS\,\vec u_x$. Dans le modèle turbulent du sujet, on remplace $\eta$ par une viscosité turbulente $\eta(y)$ (modèle de la longueur de mélange).
 
 ### Q35
 > [!INDICATION]
-> Calculer l'accélération particulaire : que valent $\partial\vec v/\partial t$ (stationnaire) et $(\vec v\cdot\nabla)\vec v$ (unidirectionnel invariant selon $Ox$) ?
+> Quelle est la trajectoire d'une particule lorsque $\vec v=v_x(y)\vec u_x$ ? L'altitude de cette particule peut-elle changer ?
 
 #### Solution
-L'écoulement est stationnaire ($\partial\vec v/\partial t = \vec 0$) et le champ de vitesse est unidirectionnel et invariant selon $Ox$ : $\vec v = v_x(y)\vec u_x$. L'accélération particulaire vaut :
+La vitesse $\vec v=v_x(y)\vec u_x$ n'a pas de composante selon $Oy$. Chaque particule se déplace donc à altitude $y$ constante. L'écoulement étant stationnaire et invariant selon $Ox$, la vitesse garde la même valeur et la même direction tout au long de la trajectoire. Ainsi,
 
-$$\vec a = \frac{\partial\vec v}{\partial t} + (\vec v\cdot\nabla)\vec v = v_x\frac{\partial v_x}{\partial x}\vec u_x = \vec 0$$
-
-car $\partial v_x/\partial x = 0$. La particule de fluide est donc en équilibre ($\vec a = \vec 0$).
+$$\boxed{\vec a=\vec 0.}$$
 
 ### Q36
 > [!INDICATION]
@@ -635,10 +659,22 @@ car $\partial v_x/\partial x = 0$. La particule de fluide est donc en équilibre
 #### Solution
 La particule de fluide est soumise à trois forces :
 
-- son **poids** : $-\rho g\,dx\,dy\,dz\,\vec u_y$ ;
-- la **résultante des forces de pression** : les faces normales à $Ox$ et $Oz$ se compensent ($p$ ne dépend que de $y$) ; il reste $-
-\frac{dp}{dy}dx\,dy\,dz\,\vec u_y$ ;
-- la **force de viscosité** (faces normales à $Oy$) : $\eta\frac{d^2v_x}{dy^2}dx\,dy\,dz\,\vec u_x$.
+- Son **poids** vaut $-\rho g\,dx\,dy\,dz\,\vec u_y$.
+- Les **forces de pression** sur les faces normales à $Ox$ et $Oz$ se compensent car $p$ ne dépend que de $y$. Les deux autres faces donnent
+
+$$\begin{aligned}
+\delta\vec F_{\text{pression}}
+&=[p(y)-p(y+dy)]\,dx\,dz\,\vec u_y\\
+&\simeq-\frac{dp}{dy}\,dx\,dy\,dz\,\vec u_y.
+\end{aligned}$$
+
+- Les **forces de viscosité** sur les faces supérieure et inférieure interviennent avec des signes opposés. Au premier ordre,
+
+$$\begin{aligned}
+\delta\vec F_{\text{visc}}
+&=\eta\big[v_x'(y+dy)-v_x'(y)\big]\,dx\,dz\,\vec u_x\\
+&\simeq\eta\,v_x''(y)\,dx\,dy\,dz\,\vec u_x.
+\end{aligned}$$
 
 Projections : selon $\vec u_x$ seule la viscosité agit ; selon $\vec u_y$ agissent le poids et la pression ; selon $\vec u_z$ aucune force.
 
@@ -666,17 +702,17 @@ $$\boxed{v_x(y) = \frac{U}{D}\,y}$$
 
 ### Q39
 > [!INDICATION]
-> Évaluer $v_x$ à l'échelle d'un grain : $y \sim d \ll D$, donc $v_x \approx U\,d/D$.
+> À quelle hauteur se situe le centre d'un grain de diamètre donné par la figure 11 ?
 
 > [!INDICATION]
-> Ordre de grandeur : $D \sim 1\ \text{mm}$, $d \sim 0{,}1$–0,3 mm, $U \sim 20\ \text{km/h}$.
+> Comparer cette hauteur à l'épaisseur de la couche limite, puis appliquer le profil de Q38.
 
 #### Solution
-Près du sol, à l'échelle d'un grain ($y \sim d \ll D$), le profil linéaire donne $v_x \approx U\,d/D$. Avec $D \sim 1\ \text{mm}$, $d \sim 0{,}1$ à $0{,}3\ \text{mm}$ et $U \sim 20\ \text{km/h}$ :
+On estime la vitesse de l'air à hauteur du centre du grain. Avec $d \approx 0{,}30\ \text{mm}$ (figure 11), on prend $y \approx d/2 \approx 0{,}15\ \text{mm}$. Ici $U$ désigne la vitesse du vent libre, soit environ 20 km/h. D'après Q38, pour $D=1\ \text{mm}$,
 
-$$v_x \approx 20\times \frac{0{,}1\ \text{mm}}{1\ \text{mm}} \approx 2\ \text{km/h}$$
+$$v_x(d/2)=U\frac{d}{2D}\approx 20\times\frac{0{,}15}{1}\ \text{km/h}=3\ \text{km/h}.$$
 
-L'ordre de grandeur retenu en I.1 (2 km/h) est donc justifié : au voisinage d'un grain posé sur la dune, la vitesse de l'air est environ dix fois plus faible que la vitesse moyenne du vent dans le désert.
+On retrouve l'ordre de grandeur des **2 km/h** retenus en I.1. Une épaisseur de 1,5 mm, elle aussi de l'ordre du millimètre, donnerait précisément cette valeur.
 
 ### Q40
 > [!INDICATION]
@@ -686,7 +722,19 @@ L'ordre de grandeur retenu en I.1 (2 km/h) est donc justifié : au voisinage d'u
 > Comparer la forme (linéaire) à celle de la figure 14 (courbe).
 
 #### Solution
-Schéma : dans le plan $(y, v_x)$, une **droite** passant par $(0,0)$ et $(D, U)$ — profil linéaire en triangle.
+Dans le plan $(y,v_x)$, le profil de Couette est le segment de droite joignant $(0,0)$ à $(D,U)$.
+
+```text
+v_x
+ ↑
+U│                    ●
+ │                ╱   ⋮
+ │            ╱       ⋮
+ │        ╱           ⋮
+ │    ╱               ⋮
+0└────────────────────┴──→ y
+ 0                    D
+```
 
 Commentaire : le profil réel de la figure 14 est **courbe** (concave), avec un fort gradient près du sol puis une croissance lente. Le modèle de Couette ne reproduit que l'ordre de grandeur de la vitesse à une altitude donnée, pas la forme du profil.
 
@@ -698,7 +746,11 @@ Commentaire : le profil réel de la figure 14 est **courbe** (concave), avec un 
 > La contrainte turbulente vaut $\beta[y\,v_x'(y)]^2$ (loi de l'énoncé) : en déduire l'équation différentielle.
 
 #### Solution
-Avec la viscosité turbulente $\eta(y)$, la force de viscosité sur la particule s'écrit $\frac{d}{dy}\left[\eta(y)\frac{dv_x}{dy}\right]dx\,dy\,dz\,\vec u_x$. La RFD selon $Ox$ ($a_x = 0$) donne :
+Comme en Q36, on soustrait les contraintes sur les deux faces, cette fois en tenant compte de la variation de $\eta$ avec $y$. En posant $\sigma(y)=\eta(y)v_x'(y)$, on obtient
+
+$$\delta\vec F_{\text{visc}}=[\sigma(y+dy)-\sigma(y)]\,dx\,dz\,\vec u_x\simeq\sigma'(y)\,dx\,dy\,dz\,\vec u_x.$$
+
+La relation fondamentale de la dynamique selon $Ox$ impose $\sigma'(y)=0$ puisque $a_x=0$. Ainsi,
 
 $$\frac{d}{dy}\left[\eta(y)\frac{dv_x}{dy}\right] = 0$$
 
@@ -708,40 +760,55 @@ $$\boxed{\frac{d}{dy}\left[\left(y\frac{dv_x}{dy}\right)^2\right] = 0}$$
 
 ### Q42
 > [!INDICATION]
-> L'équation de Q41 implique $y\frac{dv_x}{dy} = A$ (constante) : intégrer.
+> Quel est le signe de $v_x'(y)$ pour le profil croissant de la figure 14 ? Qu'en déduit-on pour $yv_x'(y)$ ?
 
 > [!INDICATION]
 > La condition $v_x(y_0) = V_0$ fixe la constante d'intégration.
 
 #### Solution
-L'équation de Q41 donne $y\frac{dv_x}{dy} = A$, avec $A$ constante positive :
+D'après Q41, le carré de $yv_x'(y)$ est constant. Pour le profil croissant de la figure 14, on retient la racine positive $yv_x'(y)=A$. Ainsi,
 
-$$\frac{dv_x}{dy} = \frac{A}{y}$$
+$$\frac{dv_x}{dy} = \frac{A}{y}.$$
 
-$$v_x(y) = A\ln y + C$$
-
-La condition $v_x(y_0) = V_0$ fixe $C = V_0 - A\ln y_0$ :
+On intègre entre les altitudes positives $y_0$ et $y$, avec $v_x(y_0)=V_0$.
 
 $$\boxed{v_x(y) = V_0 + A\ln\frac{y}{y_0}}$$
 
 ### Q43
 > [!INDICATION]
-> Allure de la fonction $\ln$ : où est la pente maximale ?
+> Comment varie la pente du profil logarithmique lorsque $y$ augmente ? La formule a-t-elle un sens à la paroi ?
 
 > [!INDICATION]
 > Comparer au profil réel de la figure 14.
 
 #### Solution
-Tracé : courbe logarithmique, de pente $A/y$ décroissante — concave, avec un fort gradient au voisinage de $y_0$ puis une croissance de plus en plus lente vers la vitesse du vent libre.
+Le profil passe par $(y_0,V_0)$. Sa pente $A/y$ est positive et décroissante. La courbe est donc **croissante et concave**.
 
-Commentaire : ce profil logarithmique est **qualitativement conforme** au profil réel de la figure 14 (contrairement au profil linéaire de Couette) : il reproduit la couche limite turbulente, avec une vitesse qui croît vite près du sol et se raccorde lentement à la vitesse $U$ de l'air libre.
+```text
+v_x
+  ↑
+ U│                        ·····●
+  │                  ······     ⋮
+  │             ·····           ⋮
+  │         ····                ⋮
+V₀│·······●                     ⋮
+  │     · ⋮                     ⋮
+  │    ·  ⋮                     ⋮
+  │   ·   ⋮                     ⋮
+  └───────┴─────────────────────┴──→ y
+  0       y₀                    D
+```
+
+Comme sur la figure 14, la vitesse augmente rapidement près du sol puis plus lentement jusqu'au bord de la couche limite, où $v_x(D)=U$. L'accord est qualitatif. La loi logarithmique ne s'applique pas jusqu'à la paroi, car elle tend vers $-\infty$ quand $y\to 0^+$ alors que l'adhérence impose $v_x(0)=0$.
 
 > [!METHODE]
-> Profil de couche limite turbulente = profil logarithmique (loi de paroi), contre profil linéaire pour l'écoulement de Couette laminaire : le test visuel est la courbure.
+> Pour comparer ces deux profils, suivre la pente $dv_x/dy$. Elle est constante pour l'écoulement de Couette et décroît comme $1/y$ dans la zone où le modèle logarithmique s'applique.
 
 ## Problème 2 (Chant des dunes) — Partie II : Le chant des dunes
 
-Cette partie explique le chant des dunes : avalanche de sable (angle de talus), chocs successifs d'un grain sur la pente (vitesse limite), fréquence du son émis, puis intensité acoustique. **Rappel de cours** : lois de Coulomb du frottement solide ($R_T \le f R_N$ sans glissement, $R_T = f R_N$ au glissement) ; conservation de l'énergie mécanique pour un système conservatif ; une suite récurrente $u_{n+1} = a u_n + b$ converge vers son point fixe $\frac{b}{1-a}$ si $|a| < 1$ ; pour une onde plane progressive harmonique, $P_{ma} = ZV_{ma}$ avec $Z = \rho c$, intensité $I = \frac{1}{2}\rho c V_{ma}^2$, niveau $L_{dB} = 10\log_{10}(I/I_0)$.
+Cette partie explique le chant des dunes : avalanche de sable (angle de talus), chocs successifs d'un grain sur la pente (vitesse limite), fréquence du son émis, puis intensité acoustique. **Rappel de cours** : lois de Coulomb du frottement solide ($R_T \le f R_N$ sans glissement, $R_T = f R_N$ au glissement) ; conservation de l'énergie mécanique pour un système conservatif ; une suite récurrente $u_{n+1} = a u_n + b$ converge vers son point fixe $\frac{b}{1-a}$ si $|a| < 1$.
+
+Pour une onde plane progressive harmonique, $P_{ma} = ZV_{ma}$ avec $Z = \rho c$, intensité $I = \frac{1}{2}\rho c V_{ma}^2$, niveau $L_{dB} = 10\log_{10}(I/I_0)$.
 
 **II.1 — Avalanche de sable.**
 
@@ -778,16 +845,16 @@ $$\boxed{\varphi_c = \arctan(0{,}72) \approx 35{,}8^{\circ} \approx 36^{\circ}}$
 #### Solution
 Par définition du coefficient de restitution effectif : $E_c(t_A^+) = \varepsilon E_c(t_A^-)$, soit :
 
-$$\frac{1}{2}m\,v_A^{+2} = \varepsilon\,\frac{1}{2}m\,v_A^{-2}$$
+$$\frac{1}{2}m\,v_{A^+}^2 = \varepsilon\,\frac{1}{2}m\,v_{A^-}^2$$
 
-$$\boxed{v_A^{+} = \sqrt{\varepsilon}\,v_A^{-}}$$
+$$\boxed{v_{A^+} = \sqrt{\varepsilon}\,v_{A^-}}$$
 
 ### Q47
 > [!INDICATION]
 > Entre deux chocs successifs, de combien le grain avance-t-il le long de la pente (figure 17) ?
 
 #### Solution
-Entre deux chocs successifs, le grain avance d'un diamètre $d$ le long de la pente inclinée de $\varphi_c$ (figure 17) ; la dénivelée correspondante est :
+Les sphères fixes sont tangentes, donc leurs centres sont espacés de $d$ le long de la pente. D'un creux au suivant, le centre du grain mobile retrouve la même position relative par rapport aux deux grains qui le portent (figure 17). Ainsi, $\overrightarrow{AB}$ est parallèle à la pente, de longueur $d$ et dirigé vers le bas. Sa projection verticale donne
 
 $$\boxed{y_A - y_B = d\sin\varphi_c}$$
 
@@ -798,9 +865,15 @@ $$\boxed{y_A - y_B = d\sin\varphi_c}$$
 #### Solution
 Entre $t_A^+$ et $t_B^-$, conservation de l'énergie mécanique :
 
-$$\frac{1}{2}m\,v_B^{-2} = \frac{1}{2}m\,v_A^{+2} + mg\,(y_A - y_B)$$
+$$\frac{1}{2}m\,v_{B^-}^2 = \frac{1}{2}m\,v_{A^+}^2 + mg\,(y_A-y_B).$$
 
-$$v_B^{-2} = \varepsilon\,v_A^{-2} + 2g\,d\sin\varphi_c$$
+Avec la dénivelée de Q47, il vient
+
+$$\boxed{v_{B^-}^2 = v_{A^+}^2 + 2gd\sin\varphi_c.}$$
+
+Le coefficient $\varepsilon$ n'intervient que si l'on remonte au choc en A. En utilisant Q46, on obtient
+
+$$v_{B^-}^2 = \varepsilon\,v_{A^-}^2 + 2gd\sin\varphi_c.$$
 
 ### Q49
 > [!INDICATION]
@@ -813,19 +886,28 @@ $$\boxed{v_{n+1}^2 = \varepsilon\,v_n^2 + 2gd\sin\varphi_c}$$
 
 ### Q50
 > [!INDICATION]
-> La figure 18 montre un plateau : $v_n$ tend vers une valeur limite $v_\lambda$.
+> Repérer le palier de la figure 18. À quelle grandeur appliquer la formule des suites arithmético-géométriques ?
 
 > [!INDICATION]
 > Écrire la condition de point fixe de la récurrence de Q49.
 
 #### Solution
-La figure 18 montre que la suite $v_n$ converge vers une valeur limite $v_\lambda$ (régime établi, plateau). À la limite, $v_{n+1} = v_n = v_\lambda$ : $v_\lambda$ est le point fixe de la récurrence de Q49 :
+Le plateau de la figure 18 suggère une vitesse limite voisine de $0{,}083\ \text{m/s}$ pour la simulation représentée. Pour des chocs dissipatifs, $0\leq\varepsilon<1$. Le point fixe $w$ de la récurrence sur les vitesses au carré vérifie
 
-$$v_\lambda^2 = \varepsilon\,v_\lambda^2 + 2gd\sin\varphi_c$$
+$$w=\varepsilon w+2gd\sin\varphi_c.$$
 
-$$v_\lambda^2 = \frac{2gd\sin\varphi_c}{1-\varepsilon}$$
+En retranchant cette égalité de la relation de Q49, on obtient une suite géométrique.
 
-$$\boxed{v_\lambda = \Omega\sqrt{gd}}$$
+$$\begin{aligned}
+v_{n+1}^2-w &= \varepsilon(v_n^2-w),\\
+v_n^2-w &= \varepsilon^n(v_0^2-w)\xrightarrow[n\to\infty]{}0.
+\end{aligned}$$
+
+Les vitesses étant positives ou nulles, $v_n$ converge vers $v_\ell=\sqrt{w}$, avec
+
+$$v_\ell^2 = \frac{2gd\sin\varphi_c}{1-\varepsilon}.$$
+
+$$\boxed{v_\ell = \Omega\sqrt{gd}}$$
 
 $$\boxed{\Omega = \sqrt{\frac{2\sin\varphi_c}{1-\varepsilon}}}$$
 
@@ -833,17 +915,19 @@ $$\boxed{\Omega = \sqrt{\frac{2\sin\varphi_c}{1-\varepsilon}}}$$
 
 ### Q51
 > [!INDICATION]
-> Entre deux chocs, le grain parcourt $d$ à la vitesse limite $v_\lambda$ : $\Delta t = d/v_\lambda$.
+> À quel déplacement du grain correspond un cycle complet de montée et de descente de la couche d'air (figure 19b) ?
 
 > [!INDICATION]
-> La fréquence des chocs est $f = 1/\Delta t$ ; utiliser $v_\lambda = \Omega\sqrt{gd}$ avec $\Omega \approx 0{,}4$.
+> Utiliser la valeur de $v_\ell$ fournie au début de la partie II.2 pour relier la période au diamètre.
 
 #### Solution
-Entre deux chocs successifs, le grain parcourt la distance $d$ le long de la pente à la vitesse limite $v_\lambda$ (constante) : $\Delta t = d/v_\lambda$. La fréquence des chocs — donc du son émis — vaut :
+**Remarque sur l'énoncé.** D'après Q45 et Q50, $\Omega\geq\sqrt{2\sin\varphi_c}\approx 1{,}08$ pour $0\leq\varepsilon<1$. La valeur 0,4 donnée en partie II.2 est donc incompatible avec ce modèle de chocs. Pour la suite, on prend $v_\ell\simeq 0{,}4\sqrt{gd}$ comme une nouvelle donnée du sujet.
 
-$$f = \frac{1}{\Delta t} = \frac{v_\lambda}{d} = \Omega\sqrt{\frac{g}{d}}$$
+À la vitesse constante $v_\ell$, le grain avance d'un diamètre le long de la pente entre deux chocs. Il s'écoule donc
 
-Avec $\Omega \approx 0{,}4$ :
+$$\boxed{\Delta t=\frac{d}{v_\ell}\simeq 2{,}5\sqrt{\frac{d}{g}}.}$$
+
+Ce déplacement correspond à un cycle complet de montée et de descente de l'air (figure 19b). La fréquence fondamentale du son vaut $f=1/\Delta t=v_\ell/d$, d'où
 
 $$\boxed{f = 0{,}4\sqrt{\frac{g}{d}}}$$
 
@@ -852,24 +936,27 @@ $$\boxed{f = 0{,}4\sqrt{\frac{g}{d}}}$$
 
 ### Q52
 > [!INDICATION]
-> Sur la figure 20, lire pour chaque dune la fréquence de la raie (sonogramme) et le diamètre des grains (photo avec échelle).
+> Pour chaque dune, relever le diamètre central $d_0$ sur l'histogramme de la figure 20 et la fréquence de la raie principale sur le sonogramme.
 
 > [!INDICATION]
-> Vérifier que $f \approx 0{,}4\sqrt{g/d}$ : évaluer par exemple pour $d \approx 0{,}25\ \text{mm}$.
+> Convertir chaque diamètre en mètres avant d'appliquer la relation de Q51. Comparer les deux prévisions aux mesures correspondantes.
 
 #### Solution
-Pour chaque dune de la figure 20, on lit sur le sonogramme la fréquence $f$ de la raie et sur la photo (échelle) le diamètre $d$ des grains, puis on vérifie la relation $f \approx 0{,}4\sqrt{g/d}$. Par exemple, $d \approx 0{,}25\ \text{mm}$ donne :
+La figure 20 donne un diamètre central $d_0$ pour chaque dune. En appliquant à chacun la loi de Q51, $f=0{,}4\sqrt{g/d_0}$, on trouve les fréquences suivantes.
 
-$$f = 0{,}4\sqrt{\frac{9{,}81}{2{,}5\times 10^{-4}}} \approx 79\ \text{Hz}$$
+- **Al-Wagan.** Pour $d_0=226\ \mu\text{m}$, on calcule $f=0{,}4\sqrt{9{,}81/(226\times 10^{-6})}\ \text{Hz}\approx 83\ \text{Hz}$. La raie principale se situe vers 80 Hz.
+- **Omega1.** Pour $d_0=170\ \mu\text{m}$, on calcule $f=0{,}4\sqrt{9{,}81/(170\times 10^{-6})}\ \text{Hz}\approx 96\ \text{Hz}$. La raie principale se situe entre 95 et 100 Hz.
 
-de l'ordre des raies observées (quelques dizaines à environ 100 Hz) sur les sonogrammes d'Al-Wagan et d'Omega1 : **la modélisation est cohérente avec les relevés de terrain**. (Lecture de la figure 20, image — limite signalée dans la revue.)
+**Le modèle rend bien compte des deux fréquences principales.** La seconde raie d'Omega1, vers 190 Hz, demande une explication supplémentaire.
 
 ### Q53
 > [!INDICATION]
-> Compter les populations de grains visibles sur les photos de la figure 20 (distribution uni- ou bimodale).
+> Comparer la forme des grains sur les deux photos et le rapport des fréquences des deux raies d'Omega1. Que peut produire un mouvement périodique qui n'est pas sinusoïdal ?
 
 #### Solution
-La photo des grains d'Omega1 montre **deux populations de tailles** (distribution bimodale) : chaque population émet à sa fréquence propre $f_i = 0{,}4\sqrt{g/d_i}$, d'où **deux raies** distinctes sur le sonogramme. La dune Al-Wagan présente une seule population de grains, de taille bien triée : **une seule raie**.
+Les grains d'Al-Wagan sont plutôt arrondis. Ceux d'Omega1 paraissent plus anguleux et irréguliers. Leur passage d'un creux à l'autre peut donc imposer à l'air un mouvement moins sinusoïdal. La raie vers 190 Hz, proche du double de la fréquence principale de 95 Hz, s'interprète alors comme **le deuxième harmonique**. À Al-Wagan, seul le fondamental ressort nettement.
+
+Cette interprétation est qualitative. L'histogramme d'Omega1 montre un seul maximum. Si la raie à 190 Hz était le fondamental d'une seconde population, la loi de Q51 donnerait $d=0{,}16g/f^2\approx 43\ \mu\text{m}$, loin des tailles observées.
 
 ### Q54
 > [!INDICATION]
@@ -885,11 +972,9 @@ $$V_{ma} = \frac{3d}{2}\times 2\pi f$$
 
 $$\boxed{V_{ma} = 3\pi f d}$$
 
-Application numérique pour Al-Wagan (valeurs $f$ et $d$ lues sur la figure 20, par exemple $f \approx 80\ \text{Hz}$ et $d \approx 0{,}25\ \text{mm}$) :
+Pour Al-Wagan, on utilise la fréquence mesurée $f\approx 80\ \text{Hz}$ et le diamètre central $d_0=226\ \mu\text{m}$ de la figure 20.
 
-$$\boxed{V_{ma} = 3\pi\times 80\times 2{,}5\times 10^{-4} \approx 0{,}19\ \text{m/s}}$$
-
-(lecture de la figure 20, image — limite signalée dans la revue).
+$$\boxed{V_{ma} \approx 3\pi\times 80\times 226\times 10^{-6}\ \text{m/s} \approx 0{,}17\ \text{m/s}.}$$
 
 ### Q55
 > [!INDICATION]
@@ -902,10 +987,16 @@ $$\boxed{P_{ma} = Z\,V_{ma}}$$
 
 ### Q56
 > [!INDICATION]
-> Intensité d'une OPPH = valeur moyenne de $p\,v$ = $\frac{1}{2}P_{ma}V_{ma}$ ; remplacer $P_{ma}$ par $ZV_{ma}$ et $Z$ par $\rho c$.
+> Écrire la surpression et la vitesse sous forme sinusoïdale. Quelle est la moyenne sur une période du carré d'un cosinus ?
 
 #### Solution
-L'intensité acoustique d'une OPPH est la valeur moyenne du produit $p\,v$ : $I = \frac{1}{2}P_{ma}V_{ma}$. Avec $P_{ma} = ZV_{ma}$ et $Z = \rho c$ :
+L'intensité acoustique est la moyenne du produit de la surpression $p$ et de la vitesse $v$ projetée dans le sens de propagation. Les deux sinusoïdes sont en phase et la moyenne de $\cos^2$ sur une période vaut $1/2$.
+
+On a donc
+
+$$I=\langle p\,v\rangle=\frac{1}{2}P_{ma}V_{ma}.$$
+
+Avec $P_{ma}=ZV_{ma}$ et $Z=\rho c$, on obtient
 
 $$I = \frac{1}{2}Z\,V_{ma}^2$$
 
@@ -916,15 +1007,15 @@ $$\boxed{I = \frac{1}{2}\rho c\,V_{ma}^2}$$
 > $L_{dB} = 10\log_{10}(I/I_0)$ avec $I_0 = 10^{-12}\ \text{W/m}^2$ ; utiliser $I$ de Q56 avec $\rho = 1{,}1\ \text{kg/m}^3$ et $c = 340\ \text{m/s}$.
 
 #### Solution
-Avec $\rho = 1{,}1\ \text{kg/m}^3$, $c = 340\ \text{m/s}$ et $V_{ma} \approx 0{,}19\ \text{m/s}$ (Q54) :
+Avec $\rho = 1{,}1\ \text{kg/m}^3$, $c = 340\ \text{m/s}$ et $V_{ma} \approx 0{,}17\ \text{m/s}$ (Q54), on trouve
 
-$$I = \frac{1}{2}\times 1{,}1\times 340\times (0{,}19)^2 \approx 6{,}8\ \text{W/m}^2$$
+$$I \approx \frac{1}{2}\times 1{,}1\times 340\times (0{,}17)^2\ \text{W/m}^2 \approx 5{,}4\ \text{W/m}^2.$$
 
-$$L_{dB} = 10\log_{10}\frac{I}{I_0} = 10\log_{10}\frac{6{,}8}{10^{-12}}$$
+$$L_{dB} = 10\log_{10}\frac{I}{I_0} \approx 10\log_{10}\frac{5{,}4}{10^{-12}}$$
 
-$$\boxed{L_{dB} \approx 128\ \text{dB}}$$
+$$\boxed{L_{dB} \approx 127\ \text{dB}}$$
 
-**Commentaire** : c'est nettement plus que les 110 dB d'un TGV à pleine vitesse à quelques mètres du train : le chant des dunes est un son d'une intensité extrême, audible de très loin, ce qui pouvait effrayer les caravaniers. (Valeur numérique liée aux lectures de la figure 20 — limite signalée dans la revue.)
+Le niveau d'intensité sonore estimé au voisinage de la dune dépasse d'environ **17 dB** les 110 dB indiqués à quelques mètres du TGV. Cela correspond à une intensité environ $10^{17/10}\approx 50$ fois plus élevée.
 
 > [!PIEGE]
 > Ne pas confondre niveau sonore $L_{dB}$ (en dB, échelle logarithmique) et intensité $I$ (en W/m²) : on passe de l'une à l'autre par $10\log_{10}(I/I_0)$.
@@ -934,47 +1025,53 @@ $$\boxed{L_{dB} \approx 128\ \text{dB}}$$
 > Lire sur le spectre de la figure 21 les fréquences des deux pics.
 
 > [!INDICATION]
-> Inverser le modèle de Q51 : $d = \frac{0{,}16\,g}{f^2}$ ; associer gros grains et felspath, petits grains et minerai de fer.
+> Isoler $d$ dans la loi de Q51. À quelle fréquence doit correspondre le grain le plus dense d'après le tableau du sujet ?
 
 #### Solution
-La figure 21 donne le spectre sonore de la dune Cerro Bramador : deux pics, de fréquences $f_1$ et $f_2$ (lecture graphique). Le modèle de Q51, $f = 0{,}4\sqrt{g/d}$, s'inverse en :
+Les deux pics repérés sur la figure 21 sont à $f_1\approx 60\ \text{Hz}$ et $f_2\approx 80\ \text{Hz}$. Le modèle de Q51, $f = 0{,}4\sqrt{g/d}$, s'inverse en
 
 $$d = \frac{0{,}16\,g}{f^2} \approx \frac{1{,}57}{f^2}\ \text{m} \quad (f \text{ en Hz})$$
 
-- le plus grand diamètre $d_1$ (pic de basse fréquence) correspond aux **gros grains : le felspath** ($\mu = 2600\ \text{kg/m}^3$) ;
-- le plus petit diamètre $d_2$ (pic de haute fréquence) correspond aux **petits grains : le minerai de fer** ($\mu = 5000\ \text{kg/m}^3$).
+- À 60 Hz, on trouve le plus grand diamètre, celui du **feldspath** (gros grains du tableau).
 
-(Les fréquences des pics figurant sur une image, les valeurs numériques de $d_1$ et $d_2$ dépendent de la lecture de la figure 21 — limite signalée dans la revue.)
+$$\boxed{d_1=\frac{0{,}16\,g}{f_1^2}\approx 4{,}36\times 10^{-4}\ \text{m}=436\ \mu\text{m}.}$$
+
+- À 80 Hz, on trouve le plus petit diamètre, celui du **minerai de fer**.
+
+$$\boxed{d_2=\frac{0{,}16\,g}{f_2^2}\approx 2{,}45\times 10^{-4}\ \text{m}=245\ \mu\text{m}.}$$
 
 ### Q59
 > [!INDICATION]
 > Calculer $\kappa = \mu d$ pour chaque type de grain.
 
 > [!INDICATION]
-> Lien avec Q34 : les deux $\kappa$ doivent tomber dans la bande $[\kappa_{min}\ ;\ \kappa_{max}]$ ; en déduire le rapport attendu $d_2/d_1$.
+> Comparer les deux produits aux bornes calculées en Q33. Que sélectionne le filtre de Q34 ?
 
 #### Solution
 Produit $\kappa = \mu d$ de chaque type de grain :
 
-$$\kappa_{felspath} = 2600\,d_1\ \text{kg/m}^2$$
+$$\boxed{\kappa_{\text{feldspath}}\approx 2\,600\times 436\times 10^{-6}\ \text{kg/m}^2\approx 1{,}13\ \text{kg/m}^2.}$$
 
-$$\kappa_{fer} = 5000\,d_2\ \text{kg/m}^2$$
+$$\boxed{\kappa_{\text{fer}}\approx 5\,000\times 245\times 10^{-6}\ \text{kg/m}^2\approx 1{,}23\ \text{kg/m}^2.}$$
 
-**Commentaire (lien avec Q34)** : le tri effectué par le vent retient les grains dont le produit $\kappa = \mu d$ tombe dans la bande $[\kappa_{min}\ ;\ \kappa_{max}] \approx [1{,}06\ ;\ 1{,}25]\ \text{kg/m}^2$ (Q33). Les deux types de grains coexistent derrière la crête parce que leurs produits $\mu d$ sont voisins, c'est-à-dire parce que $\frac{d_2}{d_1} \approx \frac{\mu_{felspath}}{\mu_{fer}} = \frac{2600}{5000} \approx 0{,}52$ : les petits grains de minerai de fer (denses) ont le même $\kappa$ que les gros grains de felspath (légers). C'est le tri sur $\kappa = \mu d$ — et non sur $\mu$ ou $d$ séparément — qui explique la composition de la dune chantante.
+**Les deux produits appartiennent à la bande de 1,06 à 1,25 kg/m² obtenue en Q33.** Le diamètre plus petit des grains de minerai de fer compense en grande partie leur masse volumique plus élevée. La présence des deux types de grains est donc cohérente avec le tri sélectif sur $\kappa=\mu d$ décrit en Q34.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- Statique des fluides et des solides : forces de pression ($PS$, normale à la surface), équilibre d'un solide (résultante nulle), moment en un point de contact pour les problèmes de renversement (Q2–Q3, Q29–Q31).
-- Thermique : bilan d'énergie sur un système de capacité thermique $C$ ($dU = C\,dT$), équation différentielle du premier ordre avec pertes, constante de temps $\tau = C/k$, solution $A + B e^{-t/\tau}$ fixée par la condition initiale (Q6–Q10) ; bilan enthalpique en régime permanent, débit de vaporisation $D_m = (P_{th}-P_f)/\Delta_{vap}h$ (Q16–Q17) ; saturation liquide-vapeur : à $P$ fixée, $T = T_{sat}(P)$ (Q11–Q13).
+- Statique des fluides et des solides : forces de pression ($PS$, normale à la surface), équilibre d'un solide (résultante et moment résultant nuls), moment en un point de contact pour les problèmes de renversement (Q2–Q3, Q29–Q30).
+- Thermique : bilan d'énergie sur un système de capacité thermique $C$ ($dU = C\,dT$), équation différentielle du premier ordre avec pertes, constante de temps $\tau = C/k$, solution $A + B e^{-t/\tau}$ fixée par la condition initiale (Q6–Q10).
+- Bilan enthalpique en régime permanent, débit de vaporisation $D_m = (P_{th}-P_f)/\Delta_{vap}h$ (Q16–Q17).
+- Saturation liquide-vapeur : à $P$ fixée, $T = T_{sat}(P)$ (Q11–Q13).
 - Atmosphère : loi de la statique des fluides $\frac{dP}{dz} + \rho g = 0$, gaz parfait $\rho = \frac{M_aP}{RT}$, intégration avec gradient thermique $T = T_0 - az$ → loi barométrique $P(z) = P_0(1-az/T_0)^{M_ag/(aR)}$ (Q18–Q22).
-- Aérodynamique des grains : analyse dimensionnelle ($F_t \propto \rho R^2 U^2$), $C_x = 24/Re$ à petit $Re$ (Stokes), $C_x \approx$ cte à grand $Re$ (Q23–Q27) ; tri des grains par $\kappa = \mu d \in [\kappa_{min};\kappa_{max}]$, facteur de qualité $Q \approx 6$ (analogie filtre passe-bande) (Q28–Q34).
+- Aérodynamique des grains : analyse dimensionnelle ($F_t = C_x \rho\pi R^2 U^2/2$), $C_x = 24/Re$ à petit $Re$ (Stokes), $C_x$ presque constant à très grand $Re$ (Q23–Q27).
+- Tri des grains par $\kappa = \mu d \in [\kappa_{min};\kappa_{max}]$, facteur de qualité $Q \approx 6$ (analogie filtre passe-bande) (Q28–Q34).
 - Couche limite : accélération particulaire nulle pour un écoulement stationnaire unidirectionnel invariant ; Couette plan $v_x = Uy/D$ ; avec viscosité turbulente, profil logarithmique $v_x = V_0 + A\ln(y/y_0)$ (Q35–Q43).
-- Granulaire et acoustique : lois de Coulomb, angle de talus $\tan\varphi_c = f$ (Q44–Q45) ; chocs : $v_{n+1}^2 = \varepsilon v_n^2 + 2gd\sin\varphi_c$, point fixe $v_\lambda = \Omega\sqrt{gd}$ (Q46–Q50) ; fréquence du chant $f = 0{,}4\sqrt{g/d}$ (Q51–Q53) ; OPPH : $P_{ma} = ZV_{ma}$, $I = \frac{1}{2}\rho cV_{ma}^2$, $L_{dB} = 10\log_{10}(I/I_0)$ (Q54–Q57).
+- Granulaire et acoustique : lois de Coulomb, angle de talus $\tan\varphi_c = f$ (Q44–Q45).
+- Chocs : $v_{n+1}^2 = \varepsilon v_n^2 + 2gd\sin\varphi_c$, point fixe $v_\ell = \Omega\sqrt{gd}$ (Q46–Q50) ; fréquence du chant avec la loi fournie en II.2 $f = 0{,}4\sqrt{g/d}$ (Q51–Q53).
+- OPPH : $P_{ma} = ZV_{ma}$, $I = \frac{1}{2}\rho cV_{ma}^2$, $L_{dB} = 10\log_{10}(I/I_0)$ (Q54–Q57).
 
 **Pré-requis à revoir** : statique des fluides et moments des forces ; bilans thermique et enthalpique, équations différentielles du premier ordre ; thermodynamique des changements d'état (courbe de vapeur saturante, variance) ; analyse dimensionnelle et nombre de Reynolds, lois de Stokes et de traînée quadratique ; lois de Coulomb et angle de talus ; suites récurrentes et point fixe ; ondes acoustiques planes (impédance, intensité, décibels).
 
 **Questions classiques transposables** : Q3 (surpression d'une soupape), Q8–Q9 (montée en température avec pertes), Q16–Q17 (débit de vaporisation), Q19–Q21 (modèle barométrique), Q23–Q25 (traînée d'une sphère), Q29–Q34 (tri granulaire, facteur de qualité), Q37–Q38 et Q41–Q42 (profils de Couette et logarithmique), Q45 (angle de talus), Q49–Q51 (chocs et fréquence), Q56–Q57 (intensité et niveau sonores).
-
-**Limites** : les questions appuyées sur des documents images non OCRisés (figures 3, 4, 5, 6, 7, 8, 10, 11, 18, 20, 21) ont été traitées par la méthode, avec des lectures graphiques indicatives là où le texte ne permet pas de conclure ; la revue détaille ces limites.

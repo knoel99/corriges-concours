@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 4 heures comporte 26 questions. La calculatrice est autorisée selon les modalités de l’énoncé. Les deux parties se traitent dans l’ordre de son choix, sur des copies séparées. Les documents réponses sont à rendre.
@@ -11,7 +13,7 @@ Cette épreuve de 4 heures comporte 26 questions. La calculatrice est autorisée
 - **Partie commune, 12 points et 2 h 30 conseillées.** Le Q.RAD transforme la chaleur dégagée par les processeurs en service de chauffage. L’étude enchaîne analyse fonctionnelle, modélisation des pertes par la fenêtre, régulation par seuils, décodage d’un relevé de consommation et comparaison des dissipateurs.
 - **Partie spécifique ITEC, 8 points et 1 h 30 conseillée.** Le drone d’intérieur sert de support à un bilan de forces, au tracé de la montée, à l’étude des rendements et au dimensionnement d’une grille de protection.
 
-Les questions de calcul direct Q2.2, Q2.6 et QB.1 permettent d’avancer rapidement. Prévoir du temps pour compléter les tracés de Q2.5 et QB.2 et pour reporter le symbole de pivot aux quatre emplacements de QA.2. Les résultats tributaires d’une lecture graphique sont donnés à la précision permise par les courbes du sujet.
+Les questions de calcul direct Q2.2, Q2.6 et QB.1 permettent d’avancer rapidement. Prévoir du temps pour compléter les tracés de Q2.5 et QB.2 et pour compléter le schéma cinématique de QA.2. Les résultats tributaires d’une lecture graphique sont donnés à la précision permise par les courbes du sujet.
 
 ## Partie commune — Le radiateur numérique Q.RAD, une solution de chauffage innovante
 
@@ -148,7 +150,9 @@ Le modèle de la fenêtre du DT1.5 contient deux blocs de conduction. Dans « Co
 
 #### Solution
 
-Dans le DT1.7, **la température intérieure reste proche de la consigne tracée**. Elle lui est légèrement inférieure une grande partie de la journée et la dépasse un peu au milieu de l’après-midi. La température extérieure varie davantage. Elle descend vers 3 à 4 °C au petit matin et avoisine 19,5 °C au maximum, moment où les courbes intérieure et extérieure se rejoignent presque.
+Dans le DT1.7, **la température intérieure reste proche de la consigne tracée**, voisine de 19 °C. Elle lui est légèrement inférieure une grande partie de la journée et la dépasse un peu au milieu de l’après-midi. Elle varie entre 18 et 19,5 °C environ. Les 19,5 °C souhaités par l’occupant ne sont donc pas maintenus toute la journée.
+
+La température extérieure varie davantage. Elle descend vers 3 à 4 °C au petit matin et avoisine 19,5 °C au maximum, moment où les courbes intérieure et extérieure se rejoignent presque.
 
 Pour la conduction dans une vitre, la puissance thermique transférée en valeur absolue, à écart de température $|\Delta\theta|$ fixé entre ses faces, s’écrit avec la conductivité $\lambda$, la surface $S$ et l’épaisseur $e$.
 
@@ -417,6 +421,8 @@ L’envoi des vidéos et le visionnage en direct servent à vérifier une alerte
 
 Sur le DRS2.1, les stators sont solidaires de la base $D$. Chacun des ensembles hélice-rotor est en **liaison pivot avec la base**, suivant un axe vertical passant par le centre de son moteur et parallèle à $Oy$.
 
+Sur chacun des quatre cylindres déjà dessinés, tracer l’axe du rotor et marquer les deux arrêts axiaux par un trait transversal de chaque côté du cylindre, comme sur le symbole de pivot du DTS2.3. Indiquer le sens de rotation par une flèche courbe en prenant pour référence la flèche du DRS2.1.
+
 | Ensemble | Emplacement en projection sur le plan horizontal | Sens de rotation indiqué |
 | --- | --- | --- |
 | H1 | Côté $x$ négatif, $z$ positif | Positif |
@@ -430,11 +436,13 @@ $$P = mg$$
 
 $$\boxed{P \simeq 5{,}40\ \mathrm{N}}$$
 
+Le DRS2.1 ne repère pas le centre de gravité $G$. Avec les cotes du DTS2.4, on le place dans le plan $(Oxy)$, à 9 mm vers les $x$ négatifs et à 18 mm vers le bas à partir de $O$.
+
 Sur le schéma, tracer **depuis le centre de gravité $G$** une flèche verticale dirigée vers le bas, dans le sens opposé à $\vec{y}$.
 
 $$\vec{P} = -mg\,\vec{y}$$
 
-Un pivot laisse une seule mobilité, la rotation autour de l’axe du rotor. Orienter le symbole en prenant la flèche de sens positif du DRS2.1 comme référence.
+Un pivot laisse une seule mobilité, la rotation autour de l’axe du rotor.
 
 > [!METHODE]
 > L’origine $O$ définit le repère. Une force se représente depuis son point d’application. Placer la flèche du poids en $G$ et l’orienter avec la verticale du schéma. Pour le modèle centré des deux questions suivantes, la ligne d’action du poids suit l’axe $Oy$.
@@ -499,7 +507,7 @@ Dans le modèle centré et symétrique, la poussée résultante passe par la ver
 
 #### Solution
 
-Les relations données fixent les poussées totales aux points $A$ et $B$. Chaque poussée de paire est partagée également entre ses deux hélices dans le modèle symétrique suivant $z$.
+Les relations données, avec des coefficients arrondis au dixième, fixent les poussées totales aux points $A$ et $B$. Chaque poussée de paire est partagée également entre ses deux hélices dans le modèle symétrique suivant $z$.
 
 | Point et ensembles | Poussée totale de la paire | Poussée par hélice |
 | --- | --- | --- |
@@ -512,7 +520,15 @@ On peut observer l’équilibre des moments autour de $G$. Si $d_A$ et $d_B$ son
 
 $$F_A d_A = F_B d_B$$
 
-Les valeurs du sujet donnent directement les résultantes de paire et leur somme est le poids. La répartition égale à l’intérieur d’une paire s’appuie sur la symétrie conservée de part et d’autre du plan $(Oxy)$.
+D’après le DTS2.4, $G$ est décalé horizontalement de 9 mm vers $A$. Les bras de levier sont donc $d_A = 33{,}4\ \mathrm{mm}$ et $d_B = 51{,}4\ \mathrm{mm}$.
+
+Puisque $F_A+F_B=mg$, l’équilibre des moments donne la part de la poussée totale fournie en $A$.
+
+$$\frac{F_A}{mg} = \frac{d_B}{d_A+d_B}$$
+
+On obtient environ 0,606 en $A$ et 0,394 en $B$. On retrouve ainsi les coefficients arrondis de l’énoncé.
+
+La répartition égale à l’intérieur d’une paire s’appuie sur la symétrie conservée de part et d’autre du plan $(Oxy)$.
 
 ## Partie B — Mise en mouvement du drone
 
@@ -601,7 +617,7 @@ $$\boxed{\eta_\mathrm{global} = 45{,}9\,\%}$$
 
 Par définition, le rendement est le rapport de la puissance utile de sortie à la puissance reçue en entrée.
 
-$$\eta = \frac{P_\mathrm{utile}}{P_\mathrm{entrée}}$$
+$$\eta = \frac{P_\mathrm{utile}}{P_{\text{entrée}}}$$
 
 Chaque étage prélève sa fraction sur la puissance reçue du précédent. Avec plusieurs branches moteur-hélice identiques, on additionne les puissances utiles des branches et on les rapporte à la somme de leurs puissances reçues. Le taux de la conversion reste le même que pour une branche, à rendements égaux.
 

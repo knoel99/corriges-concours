@@ -1,8 +1,10 @@
-# Bac général Terminale — Mathématiques (spécialité) — Polynésie jour 2, jour 2 2024 · Corrigé
+# Bac général Terminale — Mathématiques (spécialité) — Polynésie, jour 2, session 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -153,7 +155,7 @@ $$
 
 #### Solution
 
-À chaque passage dans la boucle, `S` reçoit le terme courant avant que `u` soit mis à jour. Pour `k = 10`, la fonction renvoie **la somme des dix premiers termes**, de $u_0$ à $u_9$.
+À chaque passage dans la boucle, le terme courant est ajouté à `S` avant que `u` soit mis à jour. Pour `k = 10`, la fonction renvoie **la somme des dix premiers termes**, de $u_0$ à $u_9$.
 
 ### Q1.c
 

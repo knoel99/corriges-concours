@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 1 - Rénovation énergétique d’un habitat - AC 2024 2024 · Corrigé
+# Bac technologique STI2D — 1 - Rénovation énergétique d’un habitat - AC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -73,16 +75,16 @@ F_{B,\mathrm{lu}} = (10{,}6 \times 12)\ \mathrm{N}
 $$
 
 $$
-\boxed{F_{B,\mathrm{lu}} = 127{,}2\ \mathrm{N}}
+F_{B,\mathrm{lu}} = 127{,}2\ \mathrm{N}
 $$
 
-Le poids indiqué vaut cependant 120 daN, soit 1 200 N. Puisque l’effort en A est horizontal, la composante verticale de l’effort en B équilibre à elle seule ce poids. Le côté du poids mesure environ 10 cm sur le triangle. L’échelle cohérente avec ce poids est donc de **12 daN par centimètre**. Elle donne 127,2 daN, soit **environ 127 daN** pour l’effort en B.
+Le poids indiqué vaut cependant 120 daN, soit 1 200 N. Puisque l’effort en A est horizontal, la composante verticale de l’effort en B équilibre à elle seule ce poids. Un effort de 127,2 N est donc insuffisant. Le côté du poids mesure environ 10 cm sur le triangle. L’échelle cohérente avec ce poids est donc de **12 daN par centimètre**. Elle donne 127,2 daN, soit **environ 127 daN** pour l’effort en B.
 
 ### Q5
 
 #### Solution
 
-La droite d’action en A est perpendiculaire au mur. La fixation en **A est en traction axiale**. En **B, la sollicitation est oblique**, avec une composante axiale et une composante de cisaillement, ce qui correspond par sa direction à la catégorie « traction oblique » du DTR6. Le sens donné par l’équilibre précise qu’en B, l’effort de la VMC sur le mur a une composante axiale dirigée vers le béton, en appui.
+Pour équilibrer le poids, l’effort du mur sur la VMC en B doit être dirigé vers le haut et la droite d’après le DTR4. En A, le mur agit donc horizontalement vers la gauche. Par action réciproque, la VMC exerce une **traction axiale en A**. En **B, l’effort oblique combine un cisaillement vers le bas et un appui contre le mur**. La « traction oblique » du DTR6 supposerait une composante d’arrachement.
 
 Pour le choix de cheville, l’énoncé borne l’effort à 130 daN. Dans le béton de classe au moins C20/25, le DTR7 donne 110 daN pour la DUOPOWER 8 × 40 et 215 daN pour la DUOPOWER 10 × 50. La **DUOPOWER 10 × 50** est le plus petit modèle adapté à la charge retenue. Le tableau prévoit une vis de 8 mm de diamètre et une distance minimale au bord de 65 mm.
 
@@ -179,7 +181,7 @@ $$
 $$
 
 $$
-\boxed{\Delta E_{\text{élec}} \simeq 509{,}8\ \mathrm{kWh\cdot an^{-1}}}
+\boxed{\Delta E_{\text{élec}} \simeq 509{,}8\ \mathrm{kWh}}
 $$
 
 ### Q9

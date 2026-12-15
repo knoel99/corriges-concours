@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**L’intitulé et les documents du dossier 1 manquent.** Le calendrier de l’ENS identifie l’entrée « Sociologie 1 » du 12 juin 2024. La notice signale une erreur HTTP 404 pour le fichier correspondant. Ce guide se limite à la méthode de l’oral commun de sociologie. Les exemples de lecture sont indépendants du sujet manquant.
+**Agriculteurs et agricultrices.** Cet intitulé est identifié par recoupement du calendrier de l’ENS, des couvertures des dix autres dossiers et de la liste du rapport du jury. Le rapport indique que chaque dossier réunit six documents statistiques et un extrait de recherche. Le PDF du dossier 1 reste inaccessible. Ce guide se limite à la préparation de l’oral et les exemples de lecture sont génériques. [Calendrier de la session](https://www.ens.psl.eu/sujets-des-epreuves-orales-du-concours-bl-session-2024) · [Rapport du jury, p. 2 et 4–5](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf)
 
-L’extrait du rapport de l’épreuve commune de 2024 indique **1 h 30 de préparation**. Une répartition possible consiste à consacrer 15 minutes au libellé et au survol des pièces, 35 minutes à leur analyse, 25 minutes à la construction du raisonnement et 15 minutes à la préparation de l’introduction, des transitions et de la conclusion.
+Le rapport de l’épreuve commune de 2024 indique **1 h 30 de préparation**, puis **15 minutes d’exposé et 15 minutes d’entretien**. Aucun ouvrage ni calculatrice n’est autorisé. Une répartition possible consiste à consacrer 15 minutes au libellé et au survol des pièces, 35 minutes à leur analyse, 25 minutes à la construction du raisonnement et 15 minutes à la préparation de l’introduction, des transitions et de la conclusion. [Rapport du jury, p. 1](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf#page=1)
 
 ## Analyse du sujet
 
@@ -17,7 +19,7 @@ L’extrait du rapport de l’épreuve commune de 2024 indique **1 h 30 de prép
 
 #### Solution
 
-Une fois le dossier disponible, recopier l’intitulé exact. Souligner les termes qui appellent une définition. Pour chacun, relever la manière dont les enquêtes le rendent observable. Si deux sources emploient le même mot, vérifier les critères d’inclusion avant de rapprocher leurs résultats.
+Souligner les termes du sujet qui appellent une définition. Pour chacun, relever la manière dont les enquêtes le rendent observable. Pour ce dossier, vérifier par exemple quels statuts professionnels les sources incluent dans la population agricole. Si deux sources emploient le même mot, vérifier les critères d’inclusion avant de rapprocher leurs résultats.
 
 **Rappel de cours.** Le champ d’une enquête désigne la population qu’elle couvre. L’unité d’observation est l’entité sur laquelle porte chaque relevé. Une enquête peut décrire des ménages ou des personnes. Les ménages de grande taille pèsent davantage dans une statistique calculée par personne que dans une statistique où chaque ménage compte une fois.
 
@@ -28,11 +30,13 @@ Une fois le dossier disponible, recopier l’intitulé exact. Souligner les term
 
 #### Solution
 
-Écrire chaque constat en une phrase, en précisant son champ. Si les mesures portent sur des populations différentes, expliquer d’abord comment cette différence affecte la comparaison. Si la difficulté subsiste à champ comparable, formuler la question qui permettrait de la résoudre. Le choix d’une problématique pour le 12 juin dépend du libellé et des résultats effectivement fournis.
+Écrire chaque constat en une phrase, en précisant son champ. Si les mesures portent sur des populations différentes, expliquer d’abord comment cette différence affecte la comparaison. Si la difficulté subsiste à champ comparable, formuler la question qui permettrait de la résoudre. Le choix d’une problématique pour le 12 juin dépend des résultats effectivement fournis. Dans l’introduction, partir d’une accroche, formuler le questionnement, présenter brièvement les documents en les rapprochant selon leur apport à la problématique, puis annoncer le plan. [Rapport du jury, p. 2](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf#page=2)
 
 ## Plan détaillé
 
 Le canevas suivant peut servir si les pièces permettent de décrire une différence entre groupes et d’en discuter les causes. Son application au dossier 1 reste à établir.
+
+Dans le développement, mobiliser chaque document au moins une fois. Rapprocher les résultats statistiques entre eux et avec l’extrait de recherche lorsque leur champ ou les mécanismes étudiés le permettent. [Rapport du jury, p. 2–3](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_sociologie_epreuve_commune.pdf#page=2)
 
 ### Partie I — Établir la différence observée
 
@@ -75,4 +79,4 @@ Le canevas suivant peut servir si les pièces permettent de décrire une différ
 
 ## Bilan
 
-Pour répéter l’exposé, associer à chaque argument un constat vérifiable, la pièce qui l’étaye et une limite précise. Reprendre ensuite les termes du sujet pour formuler la réponse finale. **Cette dernière étape exige le libellé et les documents du dossier 1.**
+Pour répéter l’exposé, associer à chaque argument un constat vérifiable, la pièce qui l’étaye et une limite précise. Reprendre ensuite les termes du sujet pour formuler la réponse finale. **Cette dernière étape exige les documents du dossier 1.**

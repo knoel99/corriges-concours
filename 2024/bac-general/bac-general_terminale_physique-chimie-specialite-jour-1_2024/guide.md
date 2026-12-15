@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet du 19 juin 2024 comporte trois exercices indépendants à traiter en 3 h 30. La calculatrice en mode examen ou sans mémoire est autorisée. L’annexe de la lunette, page 12 du sujet, se rend avec la copie.
@@ -42,7 +44,7 @@ La formule semi-développée du thymol est représentée ci-dessous. Les crochet
                 \   //
                   C
                   |
-                  CH(CH3)2
+              H3C—CH—CH3
 ```
 
 **Le groupe caractéristique est le groupe hydroxyle –OH. Porté par un carbone du cycle aromatique, il caractérise ici la fonction phénol.**
@@ -278,7 +280,7 @@ Au voisinage du saut de pH, la figure 5 montre que les formes présentes en prop
 D’après les figures 6 et 7, $\mathrm{BTH}^-$ absorbe surtout vers $440\,\mathrm{nm}$, dans le violet. La couleur observée est le jaune, complémentaire du violet. $\mathrm{BT}^{2-}$ absorbe surtout vers $600\,\mathrm{nm}$, dans l’orange. Sa couleur observée est le bleu, complémentaire de l’orange. **Quand on ajoute la base, le virage se fait du jaune au bleu.**
 
 > [!METHODE]
-> Le saut de pH se lit en suivant la courbe sur l’axe des volumes. Une large variation de pH sur un très petit intervalle de volumes signifie que les deux teintes se succèdent près de l’équivalence. Le cercle chromatique sert à associer la lumière principalement absorbée à la couleur complémentaire observée.
+> Repère la partie presque verticale de la courbe près du volume équivalent. Lis sur l’axe des ordonnées les valeurs de pH qui délimitent le saut. Si la zone de virage est comprise dans cet intervalle, les deux teintes se succèdent près de l’équivalence. Le cercle chromatique sert à associer la lumière principalement absorbée à la couleur complémentaire observée.
 
 ### Q15
 
@@ -446,7 +448,9 @@ $$\boxed{f_{\mathrm E}=f_0\frac{c}{c+v}}$$
 
 La proposition A donne des rapports sans dimension pour des fréquences. La proposition C donnerait une fréquence d’approche inférieure à celle d’éloignement, à l’inverse des mesures.
 
-Pour départager B et D, considérons deux fronts d’onde émis à une période $T_0$ d’intervalle. Le premier front parcourt $cT_0$ et la source avance de $vT_0$ vers l’observateur. À l’approche, leur écart est donc $(c-v)T_0$. Avec $f_{\mathrm A}=c/\lambda_{\mathrm A}$ et $T_0=1/f_0$, on retrouve le dénominateur $c-v$. Le terme $2v$ de D est injustifié.
+Pour départager B et D, considérons deux fronts d’onde émis à une période $T_0$ d’intervalle. Le premier front parcourt $cT_0$ et la source avance de $vT_0$ vers l’observateur. À l’approche, leur écart est donc $(c-v)T_0$.
+
+Avec $f_{\mathrm A}=c/\lambda_{\mathrm A}$ et $T_0=1/f_0$, on retrouve le dénominateur $c-v$. Le terme $2v$ de D est injustifié.
 
 > [!METHODE]
 > Dessine la position de la source à l’émission du premier front puis une période plus tard. Le déplacement de la source pendant cet intervalle suffit à retrouver le signe et le coefficient du terme en $v$.
@@ -565,7 +569,7 @@ La figure 2 montre une accélération verticale qui augmente, d’environ $-9{,}
 
 #### Solution
 
-**La courbe A représente l’énergie potentielle de pesanteur.** Cette énergie vaut $mgz$. Elle est proche de $mgh$ au début et diminue avec l’altitude.
+**La courbe A représente l’énergie potentielle de pesanteur.** Cette énergie vaut $mgz$. Elle est proche de $mgh$ au début et diminue lorsque l’altitude baisse.
 
 **La courbe B représente l’énergie cinétique.** Elle est quasi nulle au lâcher et augmente à mesure que le téléphone prend de la vitesse.
 

@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’unique candidat à l’oral commun de chinois B/L a reçu un article sur **le tourisme en Chine**, publié le **7 juin 2024**. L’épreuve de compte rendu de documents prévoit 1 h 30 de préparation et 30 minutes de passage, dont 20 minutes d’exposé.
+L’unique candidat à l’oral commun de chinois B/L a tiré au sort, parmi deux textes, un article de presse socio-économique sur **le développement du tourisme en Chine**, publié le **7 juin 2024** sur 观察者网. L’épreuve prévoit 1 h 30 de préparation, puis 20 minutes d’exposé et 10 minutes d’entretien. [Rapport du jury](https://www.ens.psl.eu/sites/default/files/2024_bl_rapport_oral_chinois_epreuve_commune.pdf#page=1)
 
-**Limite du compte rendu.** La notice donne le thème et la date de publication. En l’absence du texte, seule l’entrée en matière de Q1 peut être établie. Le point de vue de l’auteur et le déroulement de l’article restent inconnus.
+**Limite du compte rendu.** Le jury indique que le candidat a dégagé la problématique de l’article et présenté les grandes lignes d’une nouvelle politique touristique locale. Faute de titre et de texte du tirage, Q1 se limite à l’ouverture du compte rendu.
 
 Les repères Q1 à Q6 servent à l’entraînement. Le commentaire personnel de Q2 fait appel à trois autres récits de presse. Les relances de Q3 à Q6 sont proposées pour l’exercice.
 
@@ -20,7 +22,7 @@ Les repères Q1 à Q6 servent à l’entraînement. Le commentaire personnel de 
 
 #### Solution
 
-今天我要介绍的这篇文章发表于二〇二四年六月七日，谈的是在中国旅游这一话题。
+今天我要介绍的这篇文章来自观察者网，发表于二〇二四年六月七日，谈的是中国旅游业发展这一话题。
 
 ## Commentaire personnel
 
@@ -28,13 +30,13 @@ Les repères Q1 à Q6 servent à l’entraînement. Le commentaire personnel de 
 
 #### Solution
 
-从北京到西安要多长时间？查一查时刻表，心里就大概有数了。可是，到了西安，我要是特别喜欢这座城市，想再住一晚，能不能留下来呢？这个问题，光查时刻表可回答不了。
+谈到地方旅游的发展，我想先从游客的角度看一个问题。从北京到西安要多长时间？查一查时刻表，心里就大概有数了。可是，到了西安，我要是特别喜欢这座城市，想再住一晚，能不能留下来呢？这个问题，光查时刻表可回答不了。
 
 由此我想问，在中国，出行方便了，游客就一定能按自己的意愿安排行程吗？下面我想结合另外三篇报道，谈谈三个具体的问题。怎么去？待多久？谁来决定去哪儿？
 
 先说怎么去。二〇一八年五月，中国日报中文网介绍了一位美国游客第一次在中国坐高铁的经历。按他当时列出的时间，从北京到西安，坐飞机要两个半小时，坐高铁要四个半小时。光看这两个数字，当然是飞机快。可是，坐高铁往返了一次以后，他在中国旅行就改坐火车了。这是为什么呢？
 
-他把在机场办手续、等着登机的时间也算了进去。这样一来，他觉得两种走法花的时间就差不了多少了。他还提到，下了火车，换乘地铁很方便。可见，他在意的是整个行程要花多少时间，换车方不方便。
+他把在机场过安检、登机的时间也算了进去。这样一来，他觉得两种走法花的时间就差不了多少了。他还提到，下了火车，换乘地铁很方便。可见，他在意的是整个行程要花多少时间，换车方不方便。
 
 还有个细节让我印象很深。他在网上订了票，到了北京西站，在一个能提供英语服务的窗口取了票。试想，一位不懂中文的游客头一回在中国坐火车，要是事先知道有这样一个窗口，也许就敢自己买票、自己坐车了。这样看来，一项看似很小的服务，也能让游客多一种选择。
 

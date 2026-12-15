@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 12 - Oxymètre de pouls - SIN 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 12 - Oxymètre de pouls - SIN 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -225,5 +227,5 @@ La capture confirme qu’une requête adressée au serveur `192.168.1.20` part d
 ## Bilan
 
 - Pour vérifier une autonomie ou une pression, choisir le cas défavorable, écrire la relation littérale, convertir les unités, puis comparer la valeur au seuil dans le bon sens.
-- Pour identifier un destinataire, situer d’abord l’en-tête IPv4 dans la trame et lire les quatre octets du champ. Le rôle du client ou du serveur dépend du sens de l’échange.
+- Pour identifier un destinataire, situer d’abord l’en-tête IPv4 dans la trame et lire les quatre octets du champ. Dans la requête HTTP, l’adresse de destination est celle du serveur. Dans la réponse, c’est celle du client.
 - Pour vérifier que les données sont conservées au cours du transfert, lire la spécification de chaque format. Dans ce sujet, la même mesure passe d’un champ numérique BCI à une suite de caractères ASCII dans la requête.

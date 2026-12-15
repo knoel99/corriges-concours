@@ -4,52 +4,56 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de la BEL A/L demande une traduction du français vers l’anglais. Pour la session 2025, le registre renvoie à la page 11 du fascicule LC 563 de l’ENS de Lyon.
+Le thème de spécialité de la BEL A/L demande une traduction du français vers l’anglais. En 2025, le texte à traduire en entier est tiré de *Je reste roi de mes chagrins* (2019), de Philippe Forest. L’épreuve dure quatre heures et tout dictionnaire est interdit. [Sujet officiel, fascicule LC 563, p. 11](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=11)
 
-**Le passage français et sa consigne manquent dans la source disponible.** Les indications et les rappels ci-dessous donnent une méthode de thème. Les formes anglaises servent uniquement à illustrer des faits de langue.
+Le narrateur décrit un peintre de dos sur une photographie. Son regard suit la pente jusqu’au bassin, puis le texte passe du paysage au travail du peintre et à l’idée qu’il se fait de lui-même.
 
 **Problématique** — Comment restituer en anglais le sens du passage, son registre et le rythme de ses phrases ?
 
 ## Thème anglais
 
-### Q1
+### Traduction
 
 > [!INDICATION]
-> Lire le passage d’un trait. Pour chaque changement de paragraphe, se demander qui parle, à qui et à quel moment. Repérer les mots qui permettent de le savoir.
+> Lire le passage d’un trait. Repérer ce que le narrateur voit sur la photographie, ce qu’il imagine et ce qu’il rapporte des habitudes du peintre. Où passe-t-il de l’observation à la supposition ?
 
 > [!INDICATION]
-> Sur une phrase longue, souligner le verbe principal et lui rattacher son sujet. Mettre provisoirement les incises entre parenthèses. Quel renseignement le lecteur ne reçoit-il qu’en fin de phrase ?
+> Sur une phrase longue, souligner le verbe principal et lui rattacher son sujet. Mettre provisoirement les incises entre parenthèses. Dans la phrase qui descend vers le bassin, quels repères le regard traverse-t-il avant d’atteindre le sujet grammatical ?
 
 > [!INDICATION]
-> Avant de choisir les temps anglais, placer les faits sur une ligne du temps. Distinguer ce qui se produit au moment de référence, ce qui a déjà eu lieu et ce qui se prolonge jusqu’à ce moment.
+> Avant de choisir les temps anglais, placer les faits sur une ligne du temps. Distinguer la préparation du prochain tableau, l’hypothèse sur le matériel apporté ce jour précis et les tableaux déjà peints qui éclairent la scène présente.
 
 #### Solution
 
-**La traduction suivie ne peut pas être établie.** Les seules phrases françaises de la notice portent sur les établissements mentionnés en couverture. Le texte de la page 11 de `251113.pdf` est indispensable pour identifier les voix, fixer la chronologie et traduire chaque alinéa.
+La traduction intégrale figure dans le rapport de l’ENS de Lyon. [Proposition du jury, p. 28–29](https://www.ens-lyon.fr/sites/default/files/2025-11/Anglais%202025%20RELU.pdf#page=28)
 
-#### Rappels de cours
+**Exemples de traduction**
 
-**Les valeurs de l’imparfait.** Un même temps français appelle plusieurs constructions anglaises. Pour choisir, on peut essayer d’ajouter mentalement « à cet instant », « habituellement » ou « depuis » et vérifier quelle lecture le contexte autorise.
+- **L’ouverture.** *A motionless ball. He is sitting on a rock, one stone resting on another.*
+- **Le matériel du peintre.** *Perhaps he didn’t take his canvas, easel, brushes or paints with him that day.*
+- **Les tableaux déjà peints.** *So many times. It’s been going on for years!*
+- **Le portrait moral.** *Whatever he takes on and however limited his success sometimes is, he rarely admits to having got it wrong.*
 
-| Sens à rendre | Construction anglaise possible | Point à vérifier |
-|---|---|---|
-| État passé | Prétérit simple, comme dans *knew* | Un verbe d’état tel que *know* au sens de « savoir » se prête mal à la forme progressive. |
-| Action en cours à un instant passé | *was* ou *were* suivi du verbe en *-ing* | Le lecteur saisit l’action en cours de déroulement. Sa fin reste hors champ. |
-| Habitude passée | Prétérit simple avec un repère de fréquence, ou *used to* suivi de la base verbale | *Used to* suggère que l’habitude a cessé. Le contexte doit permettre cette nuance. |
-| Activité commencée plus tôt et toujours en cours au moment passé considéré | *had been* suivi du verbe en *-ing* | *For* introduit la durée, *since* le point de départ. |
+#### Choix de traduction
 
-**Les pronoms et les possessifs.** Pour traduire « son », « sa » ou « ses », retrouver d’abord le possesseur. En anglais, le choix entre *his*, *her*, *its* et *their* dépend de ce référent. Un changement de sujet au milieu de la phrase peut rendre le possessif ambigu. Relire alors les deux propositions ensemble avant de décider s’il faut répéter un nom.
+- **Du portrait au bassin.** Le fragment nominal de l’ouverture arrête le regard sur la silhouette. Le couple *rock/stone* garde la distinction entre le siège et la pierre à laquelle le peintre est comparé. Employer le présent progressif pour le regard saisi sur le vif et le présent simple pour la disposition des arbres. Dans la phrase du bassin, *as though he might roll down* rend un mouvement imaginé, tandis que *its surface apparently reflecting the sky* traduit une impression visuelle. Garder les repères qui mènent des pieds du peintre au pied de la pente.
+- **De la photographie au prochain tableau.** Le repère *that day* justifie le prétérit en situant la première hypothèse à un moment révolu. Après *perhaps*, le sujet garde sa place avant le verbe. Un passif convient pour signaler que le matériel est invisible sur le cliché. Le présent progressif situe l’attente supposée et la préparation mentale au moment où le peintre contemple le bassin.
+- **Du tableau à l’anecdote.** Le *present perfect* relie les tableaux déjà peints au paysage que l’artiste regarde encore. Les deux phrases brèves marquent l’insistance sur la répétition et la durée. Un passif permet de laisser dans l’ombre les personnes qui transmettent l’anecdote. Garder le passage du présent au futur et la durée annoncée de cette transmission.
+- **Le portrait moral.** Le peintre estime qu’il lui reste à travailler sur ce motif. Conserver cette référence par un complément dans la phrase anglaise. Le présent simple (*takes on*, *admits*) convient aux actes répétés. *Having got it wrong* rend une erreur antérieure à l’aveu, dans un registre courant.
 
-**Les interrogatives indirectes.** Après un verbe comme *wonder*, une question portant sur le lieu suit l’ordre *where + sujet + verbe*. Si la réponse attendue est oui ou non, *whether* ou *if* peut introduire la subordonnée. L’inversion de la question directe disparaît.
+> [!JURY]
+> Les commentaires suivent le texte phrase par phrase. Le jury relève notamment la fusion des fragments initiaux et la perte des petits mots qui précisent la durée ou renforcent une comparaison. [Rapport du jury, p. 23–28](https://www.ens-lyon.fr/sites/default/files/2025-11/Anglais%202025%20RELU.pdf#page=23)
 
 > [!PIEGE]
-> « Ne… que » exprime une restriction. Pour placer *only*, isoler le groupe sur lequel porte « que ». Selon sa place, la restriction peut viser la personne qui agit, l’objet de l’action ou le moment où elle a lieu.
+> Dans la dernière phrase, le français met deux noms au pluriel. L’anglais garde *regrets* au pluriel et emploie *remorse* comme nom indénombrable.
 
 > [!METHODE]
 > Réserver deux relectures distinctes. Avec le français sous les yeux, pointer chaque proposition et vérifier les négations, les quantités et les marques de doute. Puis masquer le français et lire l’anglais à voix basse. Si une phrase oblige à revenir en arrière, vérifier d’abord la distance entre le sujet et le verbe, puis la place des incises.
 
 ## Bilan
 
-Pour départager deux formulations anglaises, préciser ce que chacune fait comprendre au lecteur. Une habitude a-t-elle cessé ? Une action était-elle encore en cours ? Qui possède l’objet évoqué ? C’est le contexte français qui permet de trancher. L’application de ces vérifications au thème de 2025 reste suspendue à la lecture de la page 11.
+Pour départager deux formulations anglaises, préciser ce que chacune fait comprendre au lecteur. Dans ce thème, les formes verbales distinguent le tableau en cours de conception, les œuvres déjà réalisées et les habitudes du peintre. Dans les phrases descriptives, la ponctuation règle le rythme auquel le lecteur découvre le paysage.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment un robot peut-il boucher les trous d’une clarinette, régler son souffle, puis produire la note voulue ? Le sujet relie ces opérations à des modèles que l’on peut tester : un bilan de forces donne la longueur d’un ressort à couper ; un manomètre à eau transforme une consigne électronique en pression mesurable ; un calcul de fréquence permet de mettre à l’épreuve un modèle de tuyau sonore.
@@ -13,11 +15,11 @@ Comment un robot peut-il boucher les trous d’une clarinette, régler son souff
 - **I.C, le support (Q29–Q48)** : structure moléculaire, bilans de réaction, solubilité, acido-basicité et cinétique. Il faut distinguer les constantes qui décrivent un **équilibre** de celle qui décrit une **vitesse**.
 - **II, les cavités (Q49–Q62)** : partir des équations de Maxwell, choisir une forme d’onde compatible avec les parois, puis transposer la quantification à l’acoustique.
 
-**Gestion possible des 4 h :** 60 min pour I.A, 35 min pour I.B, 70 min pour I.C, 55 min pour II et 20 min de vérifications. Q16–Q18, Q23–Q27, Q43–Q47 et Q54–Q58 sont des séries courtes qu’on peut aborder même après un blocage ailleurs. Dans cet extrait, les chiffres des figures 14 et 19 ne sont pas lisibles : il importe, dans ces deux cas, de séparer une lecture expérimentale d’une valeur usuelle ou calculée.
+**Gestion possible des 4 h :** 60 min pour I.A, 35 min pour I.B, 70 min pour I.C, 55 min pour II et 20 min de vérifications. Q16–Q18, Q23–Q27, Q43–Q47 et Q54–Q58 sont des séries courtes qu’on peut aborder même après un blocage ailleurs.
 
 ## Partie I — Le robot
 
-La pression exercée par un doigt, celle de l’air dans la bouche et la température du matériau se traitent par des bilans différents. Dans chaque sous-partie, préciser d’abord ce qu’on isole et ce qui est imposé de l’extérieur.
+L’effort exercé par un doigt, la pression de l’air dans la bouche et l’échauffement de la bobine se traitent par des bilans différents. Dans chaque sous-partie, préciser d’abord ce qu’on isole et ce qui est imposé de l’extérieur.
 
 ## I.A — Les doigts
 
@@ -31,7 +33,7 @@ La pression exercée par un doigt, celle de l’air dans la bouche et la tempér
 > Sur le piston, distinguer la force qu’il exerce sur la clarinette de celle qu’il en reçoit.
 
 #### Solution
-Le cylindre est immobile en position de fermeture. Suivant son axe, l’attraction résiduelle est équilibrée par le câble ; la tension vaut donc $T=1{,}4\ \mathrm N$. On néglige les frottements et on traite le câble comme un transmetteur idéal de tension.
+Le cylindre est immobile en position de fermeture, une fois l’impulsion terminée. On néglige le poids des pièces mobiles et les frottements. Suivant l’axe du cylindre, l’attraction résiduelle est équilibrée par le câble ; la tension vaut donc $T=1{,}4\ \mathrm N$. On traite le câble comme un transmetteur idéal de tension.
 
 Isolons maintenant **le piston** et choisissons positif le sens de fermeture. La clarinette exerce sur le piston une réaction opposée à la poussée de $5\ \mathrm N$ qu’elle reçoit. La traction du câble tire également le piston en sens inverse de la fermeture. L’équilibre s’écrit $F_{\mathrm{ressort}}-T-5\ \mathrm N=0$. Il faut donc :
 
@@ -45,7 +47,9 @@ $$\boxed{F_{\mathrm{ressort}}=6{,}4\ \mathrm N}$$
 > Choisir un vecteur unitaire dont le sens ne dépend pas de l’état de compression ou d’extension. Tester ensuite le signe de la formule sur un ressort étiré.
 
 #### Solution
-On fixe l’extrémité $A$ et on note $M$ le point d’attache au système. Le vecteur $\vec u_{AM}$ est unitaire de $A$ vers $M$. La longueur courante est $\ell=AM$, la longueur à vide est $\ell_0$ et la raideur $k>0$ s’exprime en $\mathrm{N\,m^{-1}}$ en unités SI. La loi de Hooke donne, pour l’action du ressort sur le système :
+On fixe l’extrémité $A$ et on note $M$ le point d’attache au système. Le vecteur $\vec u_{AM}$ est unitaire de $A$ vers $M$.
+
+La longueur courante est $\ell=AM$, la longueur à vide est $\ell_0$ et la raideur $k>0$ s’exprime en $\mathrm{N\,m^{-1}}$ en unités SI. La loi de Hooke donne, pour l’action du ressort sur le système,
 
 $$\boxed{\vec F_{\mathrm{ressort}\to M}=-k(\ell-\ell_0)\vec u_{AM}}$$
 
@@ -85,10 +89,12 @@ $$\boxed{k=\frac{k_1k_2}{k_1+k_2}}$$
 #### Solution
 Le produit « raideur × longueur à vide » est conservé par la coupe du ressort homogène. Pour un tronçon de longueur libre $\ell_c$, on a donc $k_c=k\ell_0/\ell_c$. La poussée suivant le vecteur de Q2 vaut $k_c(\ell_c-x)$. On en tire :
 
-$$\begin{aligned}
+$$
+\begin{aligned}
 F&=\frac{k\ell_0}{\ell_c}(\ell_c-x),\\
 (k\ell_0-F)\ell_c&=k\ell_0 x.
-\end{aligned}$$
+\end{aligned}
+$$
 
 D’où :
 
@@ -114,7 +120,7 @@ C’est la longueur **à garder**, non la longueur à retirer. Avec environ $32\
 > Chercher, dans le modèle infini, un plan de symétrie des courants contenant $M$. Tenir compte du fait que le champ magnétique est un vecteur axial.
 
 #### Solution
-Le courant des spires circule autour de $Oz$. La réflexion dans le plan transversal d’altitude $z_M$ laisse cette distribution inchangée : elle échange les spires situées à égale distance du plan, sans renverser leur courant azimutal. En un point d’un plan de symétrie des courants, le champ magnétique est perpendiculaire à ce plan.
+On modélise le bobinage infini par une nappe uniforme de courant azimutal autour de $Oz$. La réflexion dans le plan transversal d’altitude $z_M$ laisse cette distribution inchangée : elle conserve le sens du courant et échange des portions de nappe identiques. En un point d’un plan de symétrie des courants, le champ magnétique est perpendiculaire à ce plan.
 
 **Le champ intérieur en $M$ est axial**, donc porté par $\vec e_z$. Pour connaître son sens, on enroule les doigts de la main droite dans le sens du courant : le pouce indique le sens du champ. Vu depuis le côté $+z$, un courant trigonométrique donne un champ vers $+z$.
 
@@ -126,9 +132,9 @@ Le courant des spires circule autour de $Oz$. La réflexion dans le plan transve
 > Le courant enlacé dépend de la longueur axiale du contour : ce ne sont pas nécessairement les $N$ spires entières qui le traversent.
 
 #### Solution
-Dans le modèle infini, les rotations et translations axiales ne changent pas le bobinage. Le champ intérieur, déjà identifié comme axial, a donc une norme qui peut a priori dépendre seulement de la distance $r$ à l’axe. Choisissons un rectangle dans un plan méridien. Son côté intérieur, de longueur $b$, suit le champ ; le côté parallèle extérieur est dans une région de champ nul. Sur les côtés de raccordement, le produit scalaire du champ avec le déplacement est nul.
+Les rotations autour de l’axe et les translations le long de l’axe laissent la nappe de courant inchangée. Le champ intérieur, déjà identifié comme axial, a donc une norme qui peut a priori dépendre seulement de la distance $r$ à l’axe. Choisissons un rectangle dans un plan méridien. Son côté intérieur, de longueur $b$, suit le champ ; le côté parallèle extérieur est dans une région de champ nul. Sur les côtés de raccordement, le produit scalaire du champ avec le déplacement est nul.
 
-Pour un sens de parcours cohérent avec le courant, le théorème d’Ampère donne :
+Avec $N/\ell$ spires par unité de longueur, le courant enlacé vaut $(N/\ell)bI$ pour un sens de parcours cohérent avec le courant. Le théorème d’Ampère donne alors
 
 $$B(r)b=\mu_0\frac{N}{\ell}bI.$$
 
@@ -166,9 +172,9 @@ $$\boxed{I(0^+)=0}$$
 > Chercher une solution constante, lui ajouter la solution de l’équation homogène, puis déterminer la constante d’intégration.
 
 #### Solution
-À courant constant, la chute de tension inductive est nulle, donc la solution particulière vaut $I_\infty=E/r$. L’équation sans second membre donne une exponentielle de constante de temps $\tau=L/r$. La forme générale est $I(t)=I_\infty+C e^{-t/\tau}$. L’annulation du courant à l’origine fixe $C=-I_\infty$. Finalement :
+À courant constant, la chute de tension inductive est nulle, donc la solution particulière vaut $I_\infty=E/r$. L’équation sans second membre donne une exponentielle de constante de temps $\tau=L/r$. La forme générale est $I(t)=I_\infty+C e^{-t/\tau}$. L’annulation du courant à l’origine fixe $C=-I_\infty$. On obtient, pour $0\le t\le t_0$,
 
-$$\boxed{I(t)=\frac Er\left(1-e^{-t/\tau}\right),\qquad \tau=\frac Lr,\quad 0\le t\le t_0}$$
+$$\boxed{I(t)=\frac Er\left(1-e^{-t/\tau}\right)}$$
 
 La pente initiale vaut $E/L$, ce que l’on retrouve directement dans l’équation différentielle avec $I(0)=0$.
 
@@ -184,16 +190,16 @@ L’écart relatif à $I_\infty$ à la date $t_0$ vaut $e^{-t_0/\tau}$. Pour que
 
 $$\boxed{L\ll rt_0=0{,}24\ \mathrm H}$$
 
-Si le cahier des charges impose seulement un écart relatif inférieur à $\varepsilon$ **au moment de la coupure**, la borne précise est $L\le rt_0/\ln(1/\varepsilon)$. Par exemple, choisir $t_0\ge5\tau$ conduit à $\boxed{L\le48\ \mathrm{mH}}$ pour atteindre au moins $99{,}3\,\%$ du plateau à cette date. Un plateau exigé bien avant la coupure impose de choisir une valeur plus petite.
+Si le cahier des charges impose seulement un écart relatif inférieur ou égal à $\varepsilon$ **au moment de la coupure**, la borne précise est $L\le rt_0/\ln(1/\varepsilon)$ pour $0<\varepsilon<1$. Par exemple, choisir $t_0\ge5\tau$ conduit à $\boxed{L\le48\ \mathrm{mH}}$ pour atteindre au moins $99{,}3\,\%$ du plateau à cette date. Un plateau exigé bien avant la coupure impose de choisir une valeur plus petite.
 
 ### Q12
 > [!INDICATION]
 > Après la coupure du palier, la source idéale impose zéro volt ; elle n’ouvre pas le circuit. Quelle valeur initiale faut-il prendre pour cette seconde phase ?
 
 #### Solution
-La loi des mailles devient $L\,\mathrm dI/\mathrm dt+rI=0$. L’origine de temps la plus commode est maintenant $t_0$. Le courant y vaut toujours celui de la fin de la montée, car la tension n’a pas d’impulsion infinie. On a donc $I(t)=I(t_0)e^{-(t-t_0)/\tau}$, soit :
+La loi des mailles devient $L\,\mathrm dI/\mathrm dt+rI=0$. L’origine de temps la plus commode est maintenant $t_0$. Le courant y vaut toujours celui de la fin de la montée, car la tension n’a pas d’impulsion infinie. On a donc $I(t)=I(t_0)e^{-(t-t_0)/\tau}$. Pour $t\ge t_0$, cela donne
 
-$$\boxed{I(t)=\frac Er\left(1-e^{-t_0/\tau}\right)e^{-(t-t_0)/\tau},\qquad t\ge t_0}$$
+$$\boxed{I(t)=\frac Er\left(1-e^{-t_0/\tau}\right)e^{-(t-t_0)/\tau}}$$
 
 Si $t_0\gg\tau$, la décroissance part pratiquement de $E/r$. L’expression exacte évite de faire apparaître un saut artificiel au raccordement.
 
@@ -208,11 +214,11 @@ Notons $I_\infty=E/r\simeq1{,}67\ \mathrm A$. La première branche croît avec u
 I
 E/r ┤            ··············B
     │       ·····               ·
-    │    A··                     ·
-    │  ··                         C
-    │ ·                            ···
-  0 O─────────────────────────────────······················→ t
-    0    τ                     t₀                         2t₀
+    │    A··                     ··
+    │  ··                          ·C
+    │ ·                              ·····················
+  0 O────┬─────────────────────┬────┬─────────────────────┬─→ t
+    0    τ                     t₀   t₀+τ                  2t₀
 ```
 
 | Point | Abscisse | Ordonnée |
@@ -332,8 +338,10 @@ Le signe a un sens physique : monter dans le liquide revient à diminuer la haut
 #### Solution
 L’eau a une masse volumique constante, donc $P+\rho_{\mathrm{eau}}gz$ a la même valeur en tout point de l’eau connectée du tube. Du côté de la bouche, la pression à l’interface est $P_{\mathrm{bouche}}$, et à l’autre interface elle est $P_{\mathrm{atm}}$ si l’on néglige les gradients dans l’air et les effets capillaires différentiels. Ainsi :
 
-$$P_{\mathrm{bouche}}+\rho_{\mathrm{eau}}g z_{\mathrm{bouche}}
-=P_{\mathrm{atm}}+\rho_{\mathrm{eau}}g z_{\mathrm{atm}}.$$
+$$
+P_{\mathrm{bouche}}+\rho_{\mathrm{eau}}g z_{\mathrm{bouche}}
+=P_{\mathrm{atm}}+\rho_{\mathrm{eau}}g z_{\mathrm{atm}}.
+$$
 
 Le niveau est plus bas du côté où l’air pousse le plus. Avec $\Delta h=z_{\mathrm{atm}}-z_{\mathrm{bouche}}$ :
 
@@ -416,7 +424,7 @@ $$\Delta h=\frac{\Delta P}{\rho_{\mathrm{eau}}g}\simeq0{,}30581\ \mathrm m.$$
 
 On utilise ensuite $305{,}81\ \mathrm{mm}$ avec la pente en millimètres par unité de commande. La valeur continue idéale est $x_*=\Delta h/a\simeq472{,}3$. Comme la pression du modèle croît linéairement avec l’entier $x$, il suffit d’arrondir au plus proche :
 
-$$\boxed{x_{\mathrm{envoyé}}=472}$$
+$$\boxed{x_{\text{envoyé}}=472}$$
 
 Cette commande est bien dans la plage **testée** de 350 à 750 : la réponse relève d’une interpolation et non d’une extrapolation.
 
@@ -451,7 +459,7 @@ L’énoncé donne des numéros atomiques erronés : le carbone a 6 protons et l
 
 Le **moment dipolaire physique** est orienté de la charge négative vers la charge positive. Son support est la droite CN et son sens va de N vers C :
 
-$$\boxed{\mathrm C^{\delta+}\ \xleftarrow{\ \vec p_{\mathrm{CN}}\ }\ \mathrm N^{\delta-}}$$
+$$\boxed{\mathrm{H}{-}\mathrm{C}^{\delta+}\overset{\xleftarrow{\ \vec p_{\mathrm{CN}}\ }}{\equiv}\mathrm{N}^{\delta-}\mathord{:}}$$
 
 > [!PIEGE]
 > La flèche de polarisation à queue barrée souvent dessinée en chimie pointe vers l’atome le plus électronégatif. Elle représente le déplacement de densité électronique, avec un sens opposé à celui du vecteur moment dipolaire physique.
@@ -514,11 +522,11 @@ En prenant l’activité du solvant égale à 1 :
 
 $$K_a=a_{\mathrm{H_3O^+}}\frac{a_{\mathrm{SO_4^{2-}}}}{a_{\mathrm{HSO_4^-}}}.$$
 
-Dans le modèle des solutions diluées, le rapport des activités est assimilé au rapport des concentrations. À la frontière de prédominance celui-ci vaut 1. En prenant le logarithme décimal négatif, on trouve :
+Dans le modèle des solutions diluées, le rapport des activités est assimilé au rapport des concentrations. À la frontière de prédominance celui-ci vaut 1. En prenant le logarithme décimal négatif, on trouve $pK_a=\mathrm{pH}$ à cette frontière.
 
-$$\boxed{pK_a=\mathrm{pH}\ \text{à la séparation des deux domaines}}$$
+Sur la figure 14, le point d’intersection des deux courbes est à $50\,\%$. En le projetant sur l’axe des pH, on lit une valeur légèrement inférieure à 2 :
 
-Il faudrait lire cette abscisse sur la figure 14 pour donner le nombre imprimé. **Cette graduation manque dans l’extrait.** Le repère chimique usuel pour cette deuxième acidité est un $pK_a$ voisin de 2 ; il ne faut pas lui attribuer la précision d’une lecture de la figure.
+$$\boxed{pK_a\simeq1{,}9}$$
 
 ### Q37
 > [!INDICATION]
@@ -650,7 +658,9 @@ Si $v_p$ s’exprime en $\mathrm{mol\,L^{-1}\,s^{-1}}$ et la concentration en $\
 > Traduire une vitesse de disparition positive en dérivée de concentration, puis séparer les variables.
 
 #### Solution
-Posons $C(t)=[\mathrm{MMA}](t)$. Avec le coefficient stœchiométrique demandé, $v_p=-\mathrm dC/\mathrm dt$. La combinaison avec Q45 donne $\mathrm dC/\mathrm dt=-kC$. À température fixée, $k$ est constant. L’intégration de $\mathrm dC/C=-k\,\mathrm dt$ entre l’état initial et la date $t$ donne $\ln(C(t)/C_0)=-kt$, soit :
+Posons $C(t)=[\mathrm{MMA}](t)$. À volume constant, avec le coefficient stœchiométrique demandé, $v_p=-\mathrm dC/\mathrm dt$. La combinaison avec Q45 donne $\mathrm dC/\mathrm dt=-kC$.
+
+À température fixée, $k$ est constant. L’intégration de $\mathrm dC/C=-k\,\mathrm dt$ entre l’état initial et la date $t$ donne $\ln(C(t)/C_0)=-kt$, soit
 
 $$\boxed{[\mathrm{MMA}](t)=[\mathrm{MMA}]_0e^{-kt}}$$
 
@@ -742,9 +752,11 @@ La phase est $\omega t-kx$. Cela permet de justifier les quatre qualificatifs su
 > Calculer les deux dérivées secondes du cosinus, puis réinjecter dans l’équation d’onde en gardant la solution non nulle.
 
 #### Solution
-Le champ dépend de l’espace seulement par $x$, donc $\Delta\vec E=\partial_x^2\vec E=-k^2\vec E$. De même, $\partial_t^2\vec E=-\omega^2\vec E$. L’équation de d’Alembert s’écrit alors $(-k^2+\mu_0\varepsilon_0\omega^2)\vec E=\vec0$. Puisque le champ n’est pas identiquement nul, le facteur scalaire doit être nul. Avec les conventions positives pour $k$ et $\omega$ :
+Le champ dépend de l’espace seulement par $x$, donc $\Delta\vec E=\partial_x^2\vec E=-k^2\vec E$. De même, $\partial_t^2\vec E=-\omega^2\vec E$. L’équation de d’Alembert s’écrit alors $(-k^2+\mu_0\varepsilon_0\omega^2)\vec E=\vec0$. Puisque le champ n’est pas identiquement nul, le facteur scalaire doit être nul.
 
-$$\boxed{k=\frac{\omega}{c},\qquad c=\frac1{\sqrt{\mu_0\varepsilon_0}}}$$
+En posant $c=1/\sqrt{\mu_0\varepsilon_0}$ et en prenant $k,\omega>0$, on obtient
+
+$$\boxed{k=\frac{\omega}{c}}$$
 
 La vitesse de déplacement de la phase, trouvée en Q51, vaut donc $c$.
 
@@ -777,15 +789,23 @@ Au bord gauche, le facteur spatial vaut $\sin(0)=0$. Ainsi :
 $$\boxed{\vec E(0,t)=\vec0\quad\text{pour tout }t}$$
 
 Le champ du vide a donc la même composante tangentielle nulle que celui du conducteur. Ici le champ est purement tangentiel, si bien que sa composante normale est également nulle de part et d’autre. La première paroi est un nœud, sans avoir à choisir de valeur particulière pour $k$.
+La relation de passage est satisfaite avec une densité de charge surfacique $\sigma=0$, déterminée par ce saut nul du champ normal.
 
 ### Q56
 > [!INDICATION]
 > Appliquer à la seconde paroi la condition trouvée à la première. Le facteur temporel peut-il garantir à lui seul cette condition à tout instant ?
 
 #### Solution
-En $x=L$, il faut $2E_0\sin(\omega t)\sin(kL)=0$ pour tout $t$. L’amplitude est non nulle et l’on cherche un champ oscillant. Il faut donc $\sin(kL)=0$, soit $kL=n\pi$. Le choix $n=0$ annulerait le champ partout ; on retient les entiers $n$ strictement positifs pour $k>0$. Ainsi :
+En $x=L$, il faut $2E_0\sin(\omega t)\sin(kL)=0$ pour tout $t$. L’amplitude est non nulle et l’on cherche un champ oscillant. Il faut donc $\sin(kL)=0$, soit $kL=n\pi$.
 
-$$\boxed{k_n=\frac{n\pi}{L},\qquad \omega_n=ck_n=\frac{n\pi c}{L}}$$
+Le choix $n=0$ annulerait le champ partout. On retient les entiers $n$ strictement positifs pour $k>0$. Comme $\omega=ck$, les valeurs permises sont
+
+$$
+\boxed{\begin{aligned}
+k_n&=\frac{n\pi}{L}\\
+\omega_n&=\frac{n\pi c}{L}
+\end{aligned}}
+$$
 
 En remplaçant $k_n$ par $2\pi/\lambda_n$, on obtient :
 
@@ -803,9 +823,9 @@ L’analogie porte ici sur les conditions aux limites : une extrémité ouverte 
 > Utiliser la quantification donnée et la relation entre fréquence, longueur d’onde et célérité. Quelle célérité faut-il prendre dans cette partie ?
 
 #### Solution
-Le tube ouvert–ouvert contient $n$ demi-longueurs d’onde, d’où $\lambda_n=2L/n$. La fréquence est le nombre de périodes par seconde et la célérité est la distance $\lambda_n$ parcourue en une période : $f_n=c_{\mathrm{son}}/\lambda_n$. On obtient :
+Le tube ouvert–ouvert contient $n$ demi-longueurs d’onde, d’où $\lambda_n=2L/n$. La fréquence est le nombre de périodes par seconde et la célérité est la distance $\lambda_n$ parcourue en une période : $f_n=c_{\mathrm{son}}/\lambda_n$. On obtient, pour $n\ge1$,
 
-$$\boxed{f_n=n\frac{c_{\mathrm{son}}}{2L},\qquad n=1,2,\ldots}$$
+$$\boxed{f_n=n\frac{c_{\mathrm{son}}}{2L}}$$
 
 Les fréquences permises sont les multiples entiers du fondamental. La célérité est désormais celle du **son dans l’air**, non celle d’une onde électromagnétique dans le vide.
 
@@ -822,12 +842,12 @@ Ce calcul est celui du modèle géométrique du sujet ; il ne fait pas interveni
 
 ### Q59
 > [!INDICATION]
-> Comparer la fréquence à celle des notes voisines. À défaut de table lisible, partir du diapason usuel et utiliser le rapport de fréquences d’un demi-ton tempéré.
+> Comparer la fréquence à celle des notes voisines dans le tableau de la figure 20.
 
 #### Solution
-Dans la convention française usuelle, la3 vaut $440\ \mathrm{Hz}$. Une octave, soit douze demi-tons, multiplie la fréquence par 2. Le rapport par demi-ton est donc $2^{1/12}$. Le si de l’octave située sous le la3, c’est-à-dire le si2, est dix demi-tons sous ce la. Sa fréquence vaut $440\times2^{-10/12}\ \mathrm{Hz}\simeq246{,}94\ \mathrm{Hz}$.
+Dans le tableau de la figure 20, la fréquence la plus proche de $247\ \mathrm{Hz}$ est celle du si de l’octave 2, à $246{,}94\ \mathrm{Hz}$. On peut retrouver cette valeur à partir du la3 à $440\ \mathrm{Hz}$, situé dix demi-tons au-dessus du si2. Le rapport de fréquences par demi-ton vaut $2^{1/12}$, d’où $440\times2^{-10/12}\ \mathrm{Hz}\simeq246{,}94\ \mathrm{Hz}$.
 
-**La note cherchée est le si2** (B3 dans la notation scientifique qui appelle A4 le la à 440 Hz). L’identification est ainsi possible sans prétendre lire les entrées de la figure 20.
+**La note cherchée est le si2** (B3 dans la notation scientifique qui appelle A4 le la à 440 Hz).
 
 **II.B.1) Trous « anti-résonance parasite »**
 
@@ -858,26 +878,22 @@ On change maintenant d’objet : c’est **la clarinette** et non le tube extér
 > Une fois le fondamental identifié, inverser la relation II.4. Ne pas utiliser comme entrée la longueur réelle : elle doit rester disponible pour le test de Q62.
 
 #### Solution
-Appelons $f_{\mathrm{sp}}$ la fréquence fondamentale du son. Sur la figure originale, il faudrait lire l’abscisse de la raie fondamentale et vérifier sa cohérence avec les fréquences des harmoniques visibles. Le fondamental n’est pas défini comme la raie d’amplitude maximale. Dans le modèle ouvert–ouvert, l’estimation recherchée serait :
+Le fondamental correspond à la première raie de la figure 19. On lit son abscisse sur l’axe gradué en kilohertz, soit $f_{\mathrm{sp}}\simeq0{,}15\ \mathrm{kHz}=150\ \mathrm{Hz}$. Pour estimer la longueur, on inverse la relation II.4 avec $n=1$.
 
-$$\boxed{L_{\mathrm{ouvert}}=\frac{346\ \mathrm{m\,s^{-1}}}{2f_{\mathrm{sp}}}}$$
-
-Autrement dit, on divise 173 par la valeur de $f_{\mathrm{sp}}$ en hertz pour obtenir une longueur en mètres. **Aucune abscisse de raie n’est lisible dans la figure 19 extraite.** La relation d’inversion est donc déterminée, mais pas son application numérique indépendante à partir du spectre.
+$$\boxed{L_{\mathrm{ouvert}}=\frac{c_{\mathrm{son}}}{2f_{\mathrm{sp}}}\simeq\frac{346}{2\times150}\ \mathrm m\simeq1{,}15\ \mathrm m}$$
 
 ### Q62
 > [!INDICATION]
 > Faire le test également dans le sens direct : quelle fréquence le modèle essayé exigerait-il pour la longueur géométrique connue ? Réfléchir ensuite au rôle de l’anche.
 
 #### Solution
-Pour un tube ouvert aux deux bouts de longueur $0{,}588\ \mathrm m$, le fondamental devrait être :
+La longueur estimée en Q61 est environ le double de la longueur réelle de $0{,}588\ \mathrm m$. On peut aussi faire la comparaison sur les fréquences. Avec la longueur réelle, le modèle du tube ouvert aux deux bouts prédit
 
 $$f_{1,\mathrm{oo}}=\frac{346}{2\times0{,}588}\ \mathrm{Hz}\simeq294\ \mathrm{Hz}.$$
 
-Le test expérimental consiste à comparer **le fondamental**, et pas n’importe quelle raie du spectre, à cette valeur. Une fréquence nettement différente exclut le modèle.
+La valeur prédite est presque deux fois supérieure au fondamental lu sur le spectre, qui vaut environ $150\ \mathrm{Hz}$. **Le modèle ouvert aux deux extrémités est incompatible avec le spectre de la clarinette tous trous bouchés.**
 
-Du côté du pavillon, une variation de pression proche de zéro est un bon modèle d’extrémité ouverte. Du côté de l’anche, l’air ne débouche pas librement dans l’atmosphère : l’extrémité se rapproche d’une fermeture et présente plutôt un ventre de pression. La distance entre un ventre et le nœud voisin est un quart de longueur d’onde. Le modèle fermé–ouvert conduit donc à $f_{1,\mathrm{fo}}=c_{\mathrm{son}}/(4L)\simeq147\ \mathrm{Hz}$. Si le fondamental expérimental est de cet ordre, Q61 rend environ $1{,}18\ \mathrm m$, au lieu de $0{,}588\ \mathrm m$.
-
-**Le modèle ouvert–ouvert n’est donc pas le modèle physique approprié à la clarinette tous trous bouchés ; on lui préfère le modèle fermé–ouvert.** Le facteur deux est expliqué par les conditions aux limites. La valeur de $147\ \mathrm{Hz}$ ci-dessus est une prédiction, pas une mesure que l’on pourrait extraire du texte fourni.
+Du côté du pavillon, une variation de pression proche de zéro est un bon modèle d’extrémité ouverte. Du côté de l’anche, l’extrémité se rapproche d’une fermeture et présente plutôt un ventre de pression. La distance entre un ventre et le nœud voisin est un quart de longueur d’onde. Le modèle fermé–ouvert conduit donc à $f_{1,\mathrm{fo}}=c_{\mathrm{son}}/(4L)\simeq147\ \mathrm{Hz}$, en accord avec le fondamental lu sur le spectre. Ce changement de conditions aux limites explique le facteur deux.
 
 ## Bilan
 

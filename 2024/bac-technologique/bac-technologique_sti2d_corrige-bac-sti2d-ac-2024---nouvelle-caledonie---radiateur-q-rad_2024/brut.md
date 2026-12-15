@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable dure 4 h. Ses deux parties indépendantes comportent 28 questions. La partie commune (2 h 30, 12 points) étudie la récupération de la chaleur des processeurs du Q.RAD et la rentabilité du service de calcul. La partie spécifique Architecture et Construction (1 h 30, 8 points) porte sur le plancher, l’éclairage et la cloison vitrée d’un terrarium tropical.
@@ -47,7 +49,9 @@ Le signe « + » désigne l’appareil le plus avantageux sur le critère consid
 | Économies pour l’occupant | + Électricité remboursée | − Électricité à sa charge |
 | Prix d’achat | − (4 000 €) | + (400 à 2 000 €) |
 
-**Le Q.RAD couvre en moyenne 3,5 m² de plus et le chauffage est gratuit pour l’occupant.** Les économies à l’usage peuvent amortir le surcoût initial. Le remboursement ne permet pas, à lui seul, de chiffrer une économie d’énergie.
+La ligne « Économies d’énergie » du DR1.1 est formulée « Économies pour le consommateur » dans le corrigé de référence. Les signes du tableau comparent le coût d’usage. Les données ne permettent pas de départager les appareils en kilowattheures pour les mêmes conditions de chauffe.
+
+**Le Q.RAD couvre en moyenne 3,5 m² de plus et le chauffage est gratuit pour l’occupant.** Les économies à l’usage peuvent amortir le surcoût initial.
 
 ### Q1.3
 #### Solution
@@ -102,7 +106,7 @@ Les deux valeurs à saisir sont **1,87 m² pour la surface** et **0,04 m pour l�
 ### Q2.3
 #### Solution
 
-Sur le DT1.7, la température extérieure passe d’un minimum voisin de 3 à 4 °C à près de 20 °C. **La température intérieure reste proche de la consigne**, entre environ 18 et 20 °C. Elle est légèrement inférieure à la consigne le matin et la dépasse un peu l’après-midi.
+Sur le DT1.7, la température extérieure passe d’un minimum voisin de 3 à 4 °C à près de 20 °C. La consigne est annoncée à 19,5 °C dans l’énoncé et représentée vers 19 °C sur le graphique. **La température intérieure reste proche de la consigne tracée**, entre environ 18 et 20 °C. Elle est légèrement inférieure à cette ligne le matin et la dépasse un peu l’après-midi.
 
 Pour un écart de température donné, la puissance thermique traversant une vitre plane vaut en valeur absolue
 
@@ -263,7 +267,7 @@ $$
 ### Q2.9
 #### Solution
 
-Sur le diagramme du DT1.9, on retient les matériaux de conductivité au moins égale à 100 W/(m·K) et de prix strictement inférieur à 10 €/kg. La zone recherchée est sur ou au-dessus de l’horizontale 100 et strictement à gauche de la verticale 10. Les familles retenues sont les **alliages d’aluminium, de cuivre et de magnésium**.
+Sur le diagramme du DT1.9, on retient les matériaux de conductivité au moins égale à 100 W/(m·K) et de prix strictement inférieur à 10 €/kg. La zone recherchée est sur ou au-dessus de l’horizontale 100 et strictement à gauche de la verticale 10. Les domaines des familles sont peu lisibles sur le diagramme fourni. Le corrigé de référence retient des **alliages d’aluminium, de cuivre et de magnésium**.
 
 ### Q2.10
 #### Solution
@@ -380,7 +384,7 @@ $$
 ### QA.4
 #### Solution
 
-La flèche est prise en valeur absolue sur les déformées du DTS2.3. Pour une portée $L$ exprimée en millimètres, la limite est
+Les flèches de la petite portée sont données dans le DRS2.3. Celles de la grande portée sont relevées en valeur absolue sur les déformées du DTS2.3. Pour une portée $L$ exprimée en millimètres, la limite est
 
 $$
 f_{\mathrm{adm}}=\frac{L}{200}.
@@ -402,7 +406,7 @@ $$
 ### QA.5
 #### Solution
 
-Les valeurs extrêmes des contraintes normales de flexion du DTS2.3 donnent les maxima en valeur absolue.
+Les contraintes maximales de la petite portée sont données dans le DRS2.3. Pour la grande portée, on prend la plus grande valeur absolue des contraintes normales de flexion lues sur les cartes du DTS2.3.
 
 | Portée du DRS2.3 | Sans terrarium (MPa) | Avec terrarium (MPa) | Limite (MPa) |
 |---|---:|---:|---:|

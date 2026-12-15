@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Quatre heures, 36 questions, calculatrice autorisée, programmation en OCaml.** Dans un arbre couvrant, l'ensemble des sommets est imposé. Dans un arbre de Steiner, seuls les terminaux sont imposés : le choix des autres sommets fait partie de l'optimisation. Cette différence explique le passage d'un algorithme exact efficace à une réduction de satisfaisabilité, puis à un algorithme approché.
@@ -84,9 +86,13 @@ Ces implications prouvent **l'équivalence**, sans supposer à l'avance que tout
 
 L'énoncé omet la **connexité**. Deux sommets sans arête n'ont pas d'arbre couvrant, bien que la pondération soit injective. Supposons donc $G$ connexe. On obtient un arbre couvrant en enlevant des arêtes de cycles sans déconnecter le graphe. La famille finie des arbres couvrants n'est alors pas vide : le minimum est atteint.
 
-Pour l'unicité, soient $T$ et $U$ deux arbres optimaux distincts. Prenons l'arête $a$ de poids minimal parmi toutes celles qui sont présentes dans un seul des deux arbres. On peut nommer les arbres de sorte que $a$ soit dans $T$. Les extrémités de $a$ appartiennent aux deux composantes distinctes de $T-a$.
+Pour l'unicité, soient $T$ et $U$ deux arbres optimaux distincts. Prenons l'arête $a$ de poids minimal parmi toutes celles qui sont présentes dans un seul des deux arbres.
 
-Dans $U$, il existe une chaîne entre ces mêmes extrémités ; elle possède une arête $b$ qui franchit la coupure. Cette arête ne peut être dans $T$ : la seule arête de $T$ entre ces deux composantes est $a$. Ainsi $b$ faisait aussi partie des arêtes parmi lesquelles on a minimisé le poids. Par injectivité, $b$ est **strictement plus lourde** que $a$. Dans $U+a$, enlever $b$ casse le cycle créé par $a$ sans déconnecter le graphe. L'arbre obtenu est moins lourd que $U$, contradiction.
+On peut nommer les arbres de sorte que $a$ soit dans $T$. Les extrémités de $a$ appartiennent aux deux composantes distinctes de $T-a$.
+
+Dans $U$, une chaîne entre ces mêmes extrémités possède une arête $b$ qui franchit la coupure. Cette arête ne peut être dans $T$, car la seule arête de $T$ entre ces deux composantes est $a$. Ainsi $b$ faisait aussi partie des arêtes parmi lesquelles on a minimisé le poids.
+
+Par injectivité, $b$ est **strictement plus lourde** que $a$. Dans $U+a$, enlever $b$ casse le cycle créé par $a$ sans déconnecter le graphe. L'arbre obtenu est moins lourd que $U$, contradiction.
 
 > [!PIEGE]
 > Des poids d'arêtes distincts ne garantissent pas que toutes les sommes de poids soient distinctes. C'est l'échange d'une arête contre une autre qui donne la contradiction stricte.
@@ -171,15 +177,19 @@ Avec des ensembles disjoints représentés par des arbres et l'union par taille,
 
 ### Q10
 > [!INDICATION]
-> Sur une figure complète, prendre deux couleurs : une pour barrer les arêtes effectivement supprimées, l'autre pour marquer celles qui ont été examinées mais sont indispensables.
+> Sur la figure 4, partir de l'arête de poids 14. Avant de barrer une arête, chercher un détour dans le graphe restant entre ses deux extrémités.
 
 #### Solution
 
-Sur le dessin original, on partirait de l'arête étiquetée 14, puis on descendrait jusqu'à 1. Pour chaque arête, on cherche un détour entre **ses deux extrémités** dans le graphe encore présent. S'il en existe un, on barre l'arête.
+```text
+s0 --3-- s1 --7-- s4 --12-- s5 --4-- s6 --9-- s8 --2-- s7
+                  |         |
+                  5         1
+                  |         |
+                  s2        s3
+```
 
-Les données lisibles donnent neuf sommets et quatorze poids distincts. Il restera donc **huit arêtes** et il y aura eu **six suppressions**. L'arbre est unique par Q4. Les arêtes de poids 1 et 2 restent : pour que l'une d'elles soit éliminée, il faudrait un détour formé d'arêtes plus légères ; ce détour aurait au moins deux arêtes dans le graphe simple, ce qui est impossible pour ces deux poids.
-
-En revanche, les traits de la figure 4 ne figurent pas dans l'extraction. Contrairement à $G_2$, $G_3$ n'est pas redonné sous forme de listes. **Il manque les incidences pour tracer l'arbre précis** ; la proximité d'un nombre et d'un nom de sommet ne donne pas ses deux extrémités.
+Les arêtes supprimées ont pour poids 14, 13, 11, 10, 8 et 6, dans cet ordre. Les huit arêtes restantes ont un **poids total de 43**. Seul le dessin était demandé.
 
 ### Q11
 > [!INDICATION]
@@ -298,7 +308,9 @@ Ce poids est au plus $f(U)$ et ne peut être strictement inférieur à l'optimum
 
 #### Solution
 
-Il y a une extraction d'arêtes, un tri, puis **un test pour chacune des $m$ arêtes**, même si l'arbre de sortie n'en contient que $n-1$. Le coût du tri est $O(m\log(m+1))$, celui de chaque test est $O(n+m)$. Pour $n\geq 2$ et $G$ connexe, le parcours répété domine et donne **$O(m(n+m))$, soit $O(m^2)$**.
+Il y a une extraction d'arêtes, un tri, puis **un test pour chacune des $m$ arêtes**, même si l'arbre de sortie n'en contient que $n-1$. Le coût du tri est $O(m\log(m+1))$, celui de chaque test est $O(n+m)$.
+
+Pour $n\geq 2$ et $G$ connexe, le parcours répété domine et donne **$O(m(n+m))$**. La connexité permet d'écrire cette borne sous la forme **$O(m^2)$**.
 
 Cette estimation ne traduit pas seulement une addition pessimiste. Prenons un graphe dense et donnons les poids les plus légers aux arêtes d'un arbre couvrant. Pour chacune des nombreuses arêtes plus lourdes, la composante accessible sous le seuil contient tous les sommets ; le code de Q12 inspecte toutes leurs listes. On peut ainsi atteindre l'ordre quadratique en $m$. Kruskal ordinaire, qui ne refait pas ces parcours, se contente de $O(m\log n)$.
 
@@ -312,7 +324,11 @@ Cette fois, l'objectif n'est pas de couvrir tout $S$. Il faut choisir un ensembl
 
 #### Solution
 
-Le seul voisin de $s_5$ est $s_2$. Comme il y a d'autres terminaux à atteindre, $s_2$ est imposé. Pour sortir de $s_4$, il faut passer soit par $s_0$, soit par $s_3$. Aucun de ces sommets n'est $s_2$ et aucun n'est terminal. Il y a donc **au moins deux sommets de Steiner**.
+La figure 3 omet $s_5$ et l'arête $s_2s_5$. On utilise la définition écrite de $G_1$.
+
+Le seul voisin de $s_5$ est $s_2$. Comme il y a d'autres terminaux à atteindre, $s_2$ est imposé.
+
+Pour sortir de $s_4$, il faut passer soit par $s_0$, soit par $s_3$. Aucun de ces sommets n'est $s_2$ et aucun n'est terminal. Il y a donc **au moins deux sommets de Steiner**.
 
 Ce minimum est atteint :
 
@@ -320,7 +336,7 @@ Ce minimum est atteint :
 s5 -- s2 -- s1 -- s3 -- s4
 ```
 
-Les quatre arêtes sont respectivement $s_2s_5$, $s_1s_2$, $s_1s_3$ et $s_3s_4$. Les seuls ajouts aux terminaux sont $s_2$ et $s_3$. La demande « moins de 2 » est **impossible** avec les arêtes données. En particulier « moins de 1 », c'est-à-dire aucun sommet de Steiner, est également impossible.
+Les quatre arêtes de la chaîne sont toutes dans $G_1$. Les seuls ajouts aux terminaux sont $s_2$ et $s_3$. La demande « moins de 2 » est **impossible** avec les arêtes données. En particulier « moins de 1 », c'est-à-dire aucun sommet de Steiner, est également impossible.
 
 ### III.A — De la satisfaisabilité au stable
 
@@ -330,7 +346,7 @@ Les quatre arêtes sont respectivement $s_2s_5$, $s_1s_2$, $s_1s_3$ et $s_3s_4$.
 
 #### Solution
 
-Le triplet **$\{s_1,s_4,s_5\}$** convient : aucune des trois paires qu'il contient n'est dans la liste d'arêtes. Pour exclure tous les stables de taille quatre ou plus, répartissons les sommets en trois groupes :
+Pour le graphe défini par la liste d'arêtes de l'énoncé, le triplet **$\{s_1,s_4,s_5\}$** convient : aucune des trois paires qu'il contient n'est dans cette liste. Pour exclure tous les stables de taille quatre ou plus, répartissons les sommets en trois groupes :
 
 - $s_0$ et $s_4$ ;
 - $s_1$ et $s_3$ ;
@@ -368,7 +384,13 @@ a──c──h     d──f──i     b──e
                         g──j
 ```
 
-Les deux triangles et les deux segments du haut interdisent de prendre deux sommets d'une même clause. En bas, pour $v_0$, l'occurrence positive $c$ s'oppose à $a$ et à $h$. Pour $v_1$, $f$ s'oppose à $d$ et à $i$. Pour $v_2$, chacun de $b,j$ s'oppose à chacun de $e,g$, d'où les quatre côtés du rectangle. Cela donne huit arêtes de clauses et huit arêtes entre clauses.
+Les deux triangles et les deux segments du haut interdisent de prendre deux sommets d'une même clause.
+
+En bas, l'occurrence positive de $v_0$ est le sommet $c$. Ses deux opposés sont $a$ et $h$.
+
+Pour $v_1$, le sommet positif est $f$. Ses deux opposés sont $d$ et $i$.
+
+Pour $v_2$, chacun de $b,j$ s'oppose à chacun de $e,g$, d'où les quatre côtés du rectangle. Cela donne huit arêtes de clauses et huit arêtes entre clauses.
 
 ### Q20
 > [!INDICATION]
@@ -401,9 +423,11 @@ Dans chacune des $m$ clauses, choisissons **une** occurrence vraie sous le modè
 
 Soit $I$ un stable de cardinal $k$. Son complémentaire $D$ **couvre les arêtes** : toute arête a au moins une extrémité dans $D$. Dans le cas contraire, elle relierait deux sommets de $I$.
 
-Dans $G'$, les anciens sommets sont tous adjacents entre eux. En particulier, si $D$ n'est pas vide, on peut prendre une étoile sur $D$, ou le sommet seul si $D$ est un singleton. Pour chaque arête $a$ du graphe initial, choisissons une de ses extrémités dans $D$. Le nouveau sommet $s_a$ est adjacent à cette extrémité : attachons-le par cette **seule** arête. Il devient une feuille et la construction reste un arbre à chaque ajout.
+Dans $G'$, les anciens sommets sont tous adjacents entre eux. En particulier, si $D$ n'est pas vide, on peut prendre une étoile sur $D$, ou le sommet seul si $D$ est un singleton.
 
-Tous les $s_a$ sont présents. Les sommets non terminaux sont précisément les éléments de $D$, au nombre de **$|S|-k$**. Dans le cas limite $D$ vide, il n'y a ni arêtes à couvrir ni terminaux ; obtenir zéro sommet suppose alors d'admettre la solution vide.
+Pour chaque arête $a$ du graphe initial, choisissons une de ses extrémités dans $D$. Le nouveau sommet $s_a$ est adjacent à cette extrémité. L'ajouter par cette **seule** arête en fait une feuille et préserve la structure d'arbre.
+
+Tous les $s_a$ sont présents. Les sommets non terminaux sont précisément les éléments de $D$, au nombre de **$|S|-k$**. Si $D$ est vide, $A$ et $X$ le sont aussi. Le graphe vide convient d'après les définitions du sujet, puisqu'il est connexe par vacuité et sans cycle.
 
 ### Q23
 > [!INDICATION]
@@ -519,9 +543,19 @@ let floyd_warshall mat =
   (dist, pred)
 ```
 
-Au départ, si l'on peut aller de $s$ à $t$ distincts, c'est en une arête et le prédécesseur de $t$ est $s$. Une case inaccessible reste à $-1$. Sur la diagonale il n'y a pas non plus de prédécesseur ; on choisit la même sentinelle, et Q30 reconnaîtra la chaîne triviale par l'égalité des extrémités.
+Au départ, si l'on peut aller de $s$ à $t$ distincts, c'est en une arête. Le prédécesseur de $t$ est alors $s$. Une case inaccessible reste à $-1$. Sur la diagonale, on choisit la même sentinelle et Q30 reconnaîtra la chaîne triviale par l'égalité des extrémités.
 
-À pivot $k$ fixé, la mise à jour de la distance de $s$ à $k$ la comparerait à elle-même plus zéro. De même pour la distance de $k$ à $t$. Ces deux sources d'information ne bougent donc pas, ce qui justifie le calcul en place. Si une amélioration stricte est trouvée, le nouveau chemin se termine exactement comme celui de $k$ à $t$ : on recopie son prédécesseur. À la fin, tous les intermédiaires ont été autorisés ; `dist` contient les distances sans contrainte. La matrice d'entrée reste disponible car on en a copié **chaque ligne**.
+À pivot $k$ fixé, la mise à jour de la distance de $s$ à $k$ la comparerait à elle-même plus zéro. De même pour la distance de $k$ à $t$. Ces deux sources d'information ne bougent donc pas, ce qui justifie le calcul en place. La ligne $k$ des prédécesseurs reste elle aussi inchangée, car seules les améliorations strictes remplacent un prédécesseur.
+
+Supposons que les prédécesseurs reconstruisent des chaînes minimales avant l'étape $k$. Si une chaîne minimale de $s$ à $t$ existait et que la distance ne diminue pas, aucun préfixe de cette chaîne ne peut être amélioré. Un préfixe plus court, raccordé à l'ancien suffixe, donnerait une chaîne plus courte jusqu'à $t$ après suppression des répétitions comme en Q27.
+
+Si la distance diminue via $k$, suivons l'ancienne chaîne du pivot à $t$. Tout sommet situé après $k$ sur cette chaîne voit aussi sa distance depuis $s$ diminuer.
+
+Si l'un de ces sommets gardait son ancienne distance, on pourrait l'atteindre sans le nouveau pivot, puis emprunter le suffixe vers $t$. On obtiendrait ainsi, après suppression des répétitions, une ancienne chaîne admissible dont le poids serait au plus la nouvelle distance jusqu'à $t$, ce qui est impossible.
+
+Les prédécesseurs copiés depuis la ligne $k$ font donc remonter cette chaîne jusqu'à $k$. Les prédécesseurs de l'ancienne chaîne de $s$ à $k$, dont la distance n'a pas baissé, complètent la reconstruction.
+
+À la fin, tous les intermédiaires ont été autorisés. `dist` contient les distances sans contrainte et `pred` permet de reconstruire les chaînes minimales correspondantes. La matrice d'entrée reste disponible car on en a copié **chaque ligne**.
 
 > [!PIEGE]
 > Affecter systématiquement `k` comme prédécesseur serait faux : entre `k` et `t`, il peut y avoir plusieurs arêtes. Éviter aussi un test `<=` qui écraserait des prédécesseurs corrects à distance inchangée, notamment pour `k = t`.
@@ -555,7 +589,7 @@ let chaine_min pred s t =
 
 Après avoir quitté $t$, le suffixe contient déjà $t$. Au pas suivant, on lui préfixe son prédécesseur, et ainsi de suite jusqu'à $s$. Le suffixe est donc dans le bon ordre, même si les lectures se font en sens inverse. Avec les prédécesseurs cohérents produits par Q28, le coût est linéaire en la taille de la chaîne rendue pour un couple accessible.
 
-Le test `u = s` passe **avant** la lecture de la sentinelle. Il garantit `[s]` pour la chaîne triviale, qu'il ne faut pas confondre avec `[]` pour une destination inaccessible.
+Le test `u = s` passe **avant** la lecture de la sentinelle. Il garantit `[s]` pour la chaîne triviale, qu'il ne faut pas confondre avec `[]` pour une destination inaccessible. La cohérence des prédécesseurs démontrée en Q28 est importante : si deux sommets sont reliés à $s$ par des arêtes de poids 1 et entre eux par une arête de poids 0, chacun peut être le prédécesseur de l'autre sur une chaîne minimale distincte. Les choisir simultanément ferait boucler la remontée.
 
 ### IV.B — Solution approchée
 
@@ -565,7 +599,7 @@ Le test `u = s` passe **avant** la lecture de la sentinelle. Il garantit `[s]` p
 
 #### Solution
 
-Les terminaux étaient reliés par $T_1$. Chaque liaison conservée est une arête de $G$ ; chaque liaison remplacée devient une chaîne de $G$ entre les **mêmes extrémités**. Les terminaux restent donc reliés dans $H_2$. Tout sommet ajouté appartient à l'une de ces chaînes et est relié à ses extrémités. Par conséquent, $H_2$ est connexe.
+Si $X=\varnothing$, la construction donne le graphe vide, connexe par vacuité et sans cycle. Sinon, les terminaux étaient reliés par $T_1$. Chaque liaison conservée est une arête de $G$ ; chaque liaison remplacée devient une chaîne de $G$ entre les **mêmes extrémités**. Les terminaux restent donc reliés dans $H_2$. Tout sommet ajouté appartient à l'une de ces chaînes et est relié à ses extrémités. Par conséquent, $H_2$ est connexe.
 
 Prendre un arbre couvrant de $H_2$ ne fait perdre aucun sommet de $Y$. Le résultat est un arbre, sous-graphe de $G$, et contient $X$ : c'est exactement un **arbre de Steiner de terminaux $X$**. Cette conclusion ne dit encore rien sur son poids.
 
@@ -602,7 +636,7 @@ La distance de $u$ à $v$ vaut 2, donc $g(T_1)=2$. L'arête de poids 10 étant p
 
 **Correction de la construction.** Développons toute arête de $T_1$ en une chaîne minimale de $G$. Une arête directe peut rester telle quelle si elle réalise la distance. La somme des poids de toutes les chaînes, avant identification des arêtes communes, vaut exactement $g(T_1)$. Leur union $H_2$ ne compte chaque arête qu'une fois ; comme les poids sont non négatifs, elle ne coûte pas plus. En passant à $T$, on ne conserve qu'une partie des arêtes de l'union. Cela prouve **$f(T)\leq g(T_1)$** pour cette construction.
 
-**Comparaison à l'optimum.** Partons d'un terminal dans $T^*$ et faisons un parcours en profondeur avec retour le long de chaque arête. Son coût est exactement $2f(T^*)$ car chaque arête est suivie une fois à l'aller et une fois au retour. Notons les terminaux dans l'ordre de leur première rencontre. Entre deux rencontres successives de nouveaux terminaux, le poids de la marche est au moins la distance dans $G$ entre ces deux terminaux. Ces tronçons ne se recouvrent pas dans la suite des pas de la marche.
+**Comparaison à l'optimum.** Si $X=\varnothing$, l'arbre renvoyé a un poids nul et la borne est immédiate. Sinon, partons d'un terminal dans $T^*$ et faisons un parcours en profondeur avec retour le long de chaque arête. Son coût est exactement $2f(T^*)$ car chaque arête est suivie une fois à l'aller et une fois au retour. Notons les terminaux dans l'ordre de leur première rencontre. Entre deux rencontres successives de nouveaux terminaux, le poids de la marche est au moins la distance dans $G$ entre ces deux terminaux. Ces tronçons ne se recouvrent pas dans la suite des pas de la marche.
 
 Joindre les terminaux dans cet ordre donne donc dans $H_1$ une chaîne couvrante de poids au plus $2f(T^*)$. Cette chaîne est elle-même un arbre couvrant, donc $T_1$, minimal parmi de tels arbres, ne coûte pas davantage. En réunissant les deux comparaisons, on obtient pour l'algorithme corrigé :
 
@@ -733,7 +767,7 @@ Le test sur `mat` donne **la version littérale demandée** : une arête directe
 marque (chaine_min pred u v)
 ```
 
-Dans les deux versions, `utilise` empêche de payer deux fois un tronçon commun. Le graphe final est sur $Y$ renuméroté suivant `ny`, non sur tout $S$ avec des sommets isolés ; si l'on devait restituer les étiquettes d'origine à un appelant, il faudrait lui fournir aussi la correspondance, ce que la signature ne demande pas. Un terminal unique est bien conservé grâce à l'initialisation de `y`. Pour aucun terminal, la sortie est vide par convention.
+Dans les deux versions, `utilise` empêche de payer deux fois un tronçon commun. Le graphe final est sur $Y$ renuméroté suivant `ny`, non sur tout $S$ avec des sommets isolés ; si l'on devait restituer les étiquettes d'origine à un appelant, il faudrait lui fournir aussi la correspondance, ce que la signature ne demande pas. Un terminal unique est bien conservé grâce à l'initialisation de `y`. En l'absence de terminaux, la fonction renvoie l'arbre vide de Q31.
 
 > [!PIEGE]
 > $H_2$ n'est pas nécessairement le sous-graphe **induit** par $Y$. Une arête de $G$ peut joindre deux sommets utilisés sans figurer sur aucune chaîne développée. On ne l'insère pas lors de la relecture de `g`.
@@ -744,7 +778,9 @@ Dans les deux versions, `utilise` empêche de payer deux fois un tronçon commun
 
 #### Solution
 
-Notons $q=|X|$, $y=|Y|$ et $e_2=|A_2|$. Dans `acpm`, pour une arête essayée sur un graphe à $v$ sommets et $e$ arêtes, les deux filtrages coûtent au plus $O(e)$ et le test de parcours au plus $O(v+e)$. On essaie les $e$ arêtes. En incluant le tri initial et les initialisations, cela fait **$O(v+e(v+e))$** sur un graphe connexe.
+Notons $q=|X|$, $y=|Y|$ et $e_2=|A_2|$.
+
+Analysons `acpm` sur un graphe à $v$ sommets et $e$ arêtes. À chaque essai, les deux filtrages coûtent au plus $O(e)$ et le test de parcours au plus $O(v+e)$. On essaie les $e$ arêtes. En incluant le tri initial et les initialisations, cela fait **$O(v+e(v+e))$** sur un graphe connexe.
 
 | Phase | Justification | Temps |
 |---|---|---|
@@ -754,7 +790,7 @@ Notons $q=|X|$, $y=|Y|$ et $e_2=|A_2|$. Dans `acpm`, pour une arête essayée su
 | Développement et construction de $H_2$ | Matrice de marques, au plus $q-1$ chaînes si $q\geq1$, relecture des listes initiales | $O(n^2+qn+m)$ |
 | Arbre couvrant de $H_2$ | Kruskal inversé sur le seul réseau développé | $O(y+e_2(y+e_2))$ |
 
-Une chaîne minimale reconstruite utilise au plus $n$ sommets. De plus, $H_2$ est un sous-graphe de $G$, d'où $y\leq n$ et $e_2\leq m$. En majorant avec les seuls paramètres demandés, on obtient :
+Une chaîne minimale reconstruite utilise au plus $n$ sommets. De plus, $H_2$ est un sous-graphe de $G$. On a donc $y\leq n$ et $e_2\leq m$. En majorant avec les seuls paramètres demandés, on obtient :
 
 $$\boxed{O\bigl(n^3+q^4+m(n+m)\bigr).}$$
 

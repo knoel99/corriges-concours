@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique de mathématiques de la filière TSI, durée 4 heures, calculatrices interdites. Le sujet comporte un exercice et deux problèmes indépendants, soit 44 questions au total.
@@ -12,7 +14,7 @@
 - **Problème 1 (Q10 à Q27)** : matrices tridiagonales $M_n$ à diagonale unité vérifiant $a_k b_k = -1$ — exemple $n = 3$ (polynôme caractéristique, valeurs propres, vecteurs propres, conjugaison), cas $n = 2$ (diagonalisabilité dans $\mathbb{R}$ puis dans $\mathbb{C}$, déterminant), suite de Fibonacci et fonction Python récursive (schéma d'appels, complexité, version itérative), puis déterminant $d_n = \det M_n = F_n$.
 - **Problème 2 (Q28 à Q44)** : minimum $m = \inf_{(a,b) \in \mathbb{R}^2} \int_0^1 \frac{(x^2 - ax - b)^2}{1+x}\,\mathrm{d}x$ — étude des intégrales $I_n = \int_0^1 \frac{x^n}{1+x}\,\mathrm{d}x$, produit scalaire $\langle P, Q \rangle = \int_0^1 \frac{P(x)Q(x)}{1+x}\,\mathrm{d}x$ et projection orthogonale de $X^2$ sur $\mathbb{R}_1[X]$, puis méthode par fonction de deux variables (point critique unique, minimum atteint).
 
-Notions mobilisées : séries numériques (séries de Riemann), convexité de l'exponentielle, probabilités discrètes (loi de Bernoulli, linéarité de l'espérance), réduction des matrices (polynôme caractéristique, diagonalisabilité, conjugaison), suites récurrentes linéaires d'ordre 2, algorithmique et complexité, déterminants, intégration, produits scalaires et projection orthogonale, fonctions de deux variables (points critiques, coercivité).
+Notions mobilisées : séries numériques (séries de Riemann), étude des variations de fonctions, probabilités discrètes (loi de Bernoulli, linéarité de l'espérance), réduction des matrices (polynôme caractéristique, diagonalisabilité, conjugaison), suites récurrentes linéaires d'ordre 2, algorithmique et complexité, déterminants, intégration, produits scalaires et projection orthogonale, fonctions de deux variables (points critiques et condition nécessaire d'extremum).
 
 ## Exercice — Autour de la série harmonique
 
@@ -42,7 +44,7 @@ $$\boxed{\forall x \in \mathbb{R},\ e^x \geq 1 + x.}$$
 
 #### Solution
 
-Appliquée à $x = \frac{1}{k}$ (Q3), l'inégalité $e^x \geq 1 + x$ donne $e^{1/k} \geq 1 + \frac{1}{k}$ pour tout $k \geq 1$. En passant au produit sur $k = 1, \dots, n$ :
+Appliquée à $x = \frac{1}{k}$ (Q3), l'inégalité $e^x \geq 1 + x$ donne $e^{1/k} \geq 1 + \frac{1}{k}$ pour tout $k \geq 1$. Les facteurs étant positifs, on peut multiplier ces inégalités pour $k = 1, \dots, n$.
 
 $$e^{H_n} = \prod_{k=1}^{n} e^{1/k} \geq \prod_{k=1}^{n} \left(1 + \frac{1}{k}\right).$$
 
@@ -109,6 +111,8 @@ d'où $H_{54} > 4$.
 $$\boxed{n = 54 \text{ convient : on obtient en moyenne plus de 4 fois la boule noire.}}$$
 
 ## Problème 1 — Étude de matrices tridiagonales particulières
+
+L'énoncé indique que $k$ va de $1$ à $n$. On retient $1 \leq k \leq n-1$, car chacune des deux diagonales voisines de la diagonale principale comporte $n-1$ coefficients.
 
 Pour $n \geq 2$, on considère $n-1$ couples $(a_k, b_k) \in \mathbb{C}^2$ vérifiant $a_k b_k = -1$ et la matrice
 
@@ -222,13 +226,13 @@ $$\boxed{\left\{ \begin{pmatrix} 1 \\ i\sqrt{2} \\ -1 \end{pmatrix} \right\}.}$$
 
 #### Solution
 
-Soit $N \in M_3(\mathbb{R})$ (ou plus généralement $M_n(\mathbb{R})$), $z \in \mathbb{C}$ et $X \in M_{3,1}(\mathbb{C})$ tels que $NX = zX$. En passant au conjugué (les coefficients de $N$ sont réels, donc $\overline{N} = N$) :
+Soit $N \in M_3(\mathbb{R})$ et soit $X \in M_{3,1}(\mathbb{C})$ un vecteur propre de $N$ associé à $z \in \mathbb{C}$. Alors $X \neq 0$ et $NX = zX$. En passant au conjugué (les coefficients de $N$ sont réels, donc $\overline{N} = N$) :
 
 $$N\overline{X} = \overline{NX} = \overline{zX} = \overline{z}\,\overline{X}.$$
 
-Donc $\overline{X}$ est vecteur propre de $N$ associé à la valeur propre $\overline{z}$.
+Comme $X \neq 0$, on a $\overline{X} \neq 0$. Ainsi $\overline{X}$ est vecteur propre de $N$ associé à la valeur propre $\overline{z}$.
 
-Appliqué à $N = M_3$ (matrice réelle), $z = \mu = 1 + i\sqrt{2}$ et $X = (1, i\sqrt{2}, -1)^T$ (Q16), le vecteur $\overline{X} = \begin{pmatrix} 1 \\ -i\sqrt{2} \\ -1 \end{pmatrix}$ est vecteur propre de $M_3$ pour $\overline{\mu} = 1 - i\sqrt{2}$. Une base de $E_{\overline{\mu}}(M_3)$ est donc
+Pour $N = M_3$ (matrice réelle), $z = \mu = 1 + i\sqrt{2}$ et $X = (1, i\sqrt{2}, -1)^T$ (Q16), on en déduit que le vecteur $\overline{X} = \begin{pmatrix} 1 \\ -i\sqrt{2} \\ -1 \end{pmatrix}$ est vecteur propre de $M_3$ pour $\overline{\mu} = 1 - i\sqrt{2}$. Une base de $E_{\overline{\mu}}(M_3)$ est donc
 
 $$\boxed{\left\{ \begin{pmatrix} 1 \\ -i\sqrt{2} \\ -1 \end{pmatrix} \right\}.}$$
 
@@ -321,13 +325,9 @@ Fibo(4)
     `-- Fibo(0) -> 1
 ```
 
-**b)** Notons $c(n)$ le nombre total d'appels (nœuds de l'arbre) engendrés par `Fibo(n)`. Alors $c(0) = c(1) = 1$ et, pour $n \geq 2$, chaque appel engendre deux sous-appels :
+**b)** Dans l'arbre de `Fibo(4)`, `Fibo(2)` est appelé à la fois directement et via `Fibo(3)`. La fonction ne garde pas en mémoire le résultat du premier appel. Pour de grandes valeurs de $n$, elle recalcule ainsi des sous-arbres entiers à de nombreux niveaux, ce qui multiplie les appels.
 
-$$c(n) = c(n-1) + c(n-2) + 1.$$
-
-En posant $d(n) = c(n) + 1$, on obtient $d(n) = d(n-1) + d(n-2)$ avec $d(0) = d(1) = 2$, donc $d(n) = 2F_n$ et $c(n) = 2F_n - 1$. Comme $F_n \sim \frac{\varphi^{n+1}}{\sqrt{5}}$ (Q23, avec $|\psi| < 1$), le nombre d'appels croît **exponentiellement** en $\varphi^n$ : la complexité de `Fibo` est en $O(\varphi^n)$. Les mêmes sous-problèmes (par exemple `Fibo(2)`) sont recalculés de nombreuses fois.
-
-**c)** Version itérative, de coût linéaire en $n$ et constant en mémoire :
+**c)** La boucle effectue une seule addition par nouveau terme et conserve seulement les deux derniers termes de la suite. Le nombre d'additions est donc linéaire en $n$ et le nombre de variables est constant.
 
 ```python
 def FiboV2(n):
@@ -373,9 +373,9 @@ Soit $n \geq 1$. La dernière ligne de $M_{n+2}$ est $(0, \dots, 0, a_{n+1}, 1)$
 
 $$d_{n+2} = a_{n+1} \cdot C_{n+2,\,n+1} + 1 \cdot C_{n+2,\,n+2},$$
 
-où $C_{i,j} = (-1)^{i+j} \Delta_{i,j}$ désigne le cofacteur. On a $C_{n+2,\,n+2} = d_{n+1}$ (mineur = $M_{n+1}$).
+où $C_{i,j} = (-1)^{i+j} \Delta_{i,j}$ désigne le cofacteur. On a $C_{n+2,\,n+2} = d_{n+1}$ car la sous-matrice obtenue en supprimant la dernière ligne et la dernière colonne est $M_{n+1}$.
 
-Le mineur $\Delta_{n+2,\,n+1}$ est le déterminant de la matrice obtenue en supprimant la dernière ligne et l'avant-dernière colonne de $M_{n+2}$ ; sa dernière colonne est $(0, \dots, 0, b_{n+1})^T$, et en développant par rapport à cette colonne, il ne reste que le terme $b_{n+1} d_n$. Ainsi $\Delta_{n+2,\,n+1} = b_{n+1} d_n$, et comme $(-1)^{(n+2)+(n+1)} = -1$ :
+Le mineur $\Delta_{n+2,\,n+1}$ est le déterminant de la matrice obtenue en supprimant la dernière ligne et l'avant-dernière colonne de $M_{n+2}$ ; la dernière colonne de cette sous-matrice est $(0, \dots, 0, b_{n+1})^T$, et en développant par rapport à cette colonne, il ne reste que le terme $b_{n+1} d_n$. Ainsi $\Delta_{n+2,\,n+1} = b_{n+1} d_n$, et comme $(-1)^{(n+2)+(n+1)} = -1$ :
 
 $$
 \begin{aligned}
@@ -517,10 +517,12 @@ $$\forall (P, Q) \in E^2,\ \langle P, Q \rangle = \int_0^1 \frac{P(x)Q(x)}{1+x}\
 
 #### Solution
 
+Pour tous $P,Q \in E$, la fonction $x \mapsto \frac{P(x)Q(x)}{1+x}$ est continue sur $[0,1]$ car $1+x \geq 1$ sur ce segment. L'intégrale est donc bien définie.
+
 - **Bilinéarité** : linéarité de l'intégrale par rapport à $P$ et à $Q$ (le dénominateur $1+x$ ne dépend pas de $P, Q$).
 - **Symétrie** : $P(x)Q(x) = Q(x)P(x)$.
 - **Positivité** : $\langle P, P \rangle = \int_0^1 \frac{P(x)^2}{1+x}\,\mathrm{d}x \geq 0$.
-- **Caractère défini** : si $\langle P, P \rangle = 0$, la fonction continue et positive $x \mapsto \frac{P(x)^2}{1+x}$ a une intégrale nulle sur $[0,1]$, donc est nulle sur $[0,1]$ ; ainsi $P$ s'annule sur $[0,1]$, segment infini, donc $P = 0$ (polynôme nul).
+- **Caractère défini** : si $\langle P, P \rangle = 0$, la fonction continue et positive $x \mapsto \frac{P(x)^2}{1+x}$ a une intégrale nulle sur $[0,1]$, donc est nulle sur $[0,1]$ ; ainsi $P$ possède une infinité de racines, donc $P = 0$ (polynôme nul).
 
 C'est un **produit scalaire** sur $E = \mathbb{R}[X]$. On note $\|\cdot\|$ la norme associée.
 
@@ -578,7 +580,13 @@ $$X^2 - aX - b = \underbrace{X^2 - L(X^2)}_{\perp \mathbb{R}_1[X]} + \underbrace
 
 Par le théorème de Pythagore :
 
-$$\|X^2 - aX - b\|^2 = \|X^2 - L(X^2)\|^2 + \|L(X^2) - aX - b\|^2 \geq \|X^2 - L(X^2)\|^2 = \|X^2 - \alpha X - \beta\|^2,$$
+$$
+\begin{aligned}
+\|X^2 - aX - b\|^2 &= \|X^2 - L(X^2)\|^2 + \|L(X^2) - aX - b\|^2 \\
+&\geq \|X^2 - L(X^2)\|^2 \\
+&= \|X^2 - \alpha X - \beta\|^2,
+\end{aligned}
+$$
 
 avec égalité si et seulement si $L(X^2) = aX + b$, c'est-à-dire $(a, b) = (\alpha, \beta)$ (la famille $(X, 1)$ est libre). Par conséquent :
 
@@ -611,7 +619,7 @@ $$\boxed{f(a, b) = a^2 I_2 + b^2 I_0 + 2ab I_1 - 2a I_3 - 2b I_2 + I_4.}$$
 
 #### Solution
 
-D'après Q41, $f$ est un **polynôme en les deux variables $(a, b)$** (les $I_k$ sont des constantes), donc $f$ est de classe $C^\infty$ sur $\mathbb{R}^2$, a fortiori de classe $C^1$.
+D'après Q41, $f$ est un **polynôme en les deux variables $(a, b)$** (les $I_k$ sont des constantes), donc ses dérivées partielles sont elles-mêmes polynomiales et continues. Ainsi $f$ est de classe $C^1$ sur $\mathbb{R}^2$.
 
 ### Q43
 
@@ -619,9 +627,14 @@ D'après Q41, $f$ est un **polynôme en les deux variables $(a, b)$** (les $I_k$
 
 Les dérivées partielles de $f$ (Q41) sont :
 
-$$\frac{\partial f}{\partial a}(a, b) = 2a I_2 + 2b I_1 - 2I_3, \qquad \frac{\partial f}{\partial b}(a, b) = 2b I_0 + 2a I_1 - 2I_2.$$
+$$
+\begin{aligned}
+\frac{\partial f}{\partial a}(a, b) &= 2a I_2 + 2b I_1 - 2I_3, \\
+\frac{\partial f}{\partial b}(a, b) &= 2b I_0 + 2a I_1 - 2I_2.
+\end{aligned}
+$$
 
-Un point critique $(a, b)$ vérifie donc le système linéaire :
+Ainsi, $(a,b)$ est un point critique si et seulement si les deux dérivées partielles s'y annulent, ce qui équivaut au système
 
 $$
 \begin{cases}
@@ -645,24 +658,27 @@ Comme $\ln 2 \in [0.68, 0.7]$, on a $D \in [\frac{3}{2} \times 0.68 - 1,\ \frac{
 
 #### Solution
 
-La partie quadratique de $f$ est $Q(a, b) = a^2 I_2 + 2ab I_1 + b^2 I_0$, de matrice $\begin{pmatrix} I_2 & I_1 \\ I_1 & I_0 \end{pmatrix}$ dans la base canonique. Son déterminant est $D = \frac{3}{2}\ln 2 - 1 > 0$ (Q43) et $I_0 = \ln 2 > 0$, donc $Q$ est **définie positive** : il existe $c > 0$ tel que $Q(a, b) \geq c(a^2 + b^2)$. Par conséquent $f(a, b) \to +\infty$ quand $\|(a,b)\| \to +\infty$ ($f$ est coercive), et comme $f$ est continue, elle atteint son minimum global sur $\mathbb{R}^2$, nécessairement en un point critique. D'après Q43, ce point critique est unique : c'est le minimiseur.
+L'énoncé admet que $f$ atteint son minimum en un couple $(a^*,b^*)$. Comme $f$ est de classe $C^1$ sur l'ouvert $\mathbb{R}^2$ (Q42), ses deux dérivées partielles s'y annulent en ce couple. Il s'agit donc de l'unique point critique trouvé en Q43.
 
-En résolvant le système de Q43 par Cramer :
+Notons $L_1$ et $L_2$ les deux équations de Q43, dans cet ordre. Les combinaisons $I_0 L_1 - I_1 L_2$ et $I_2 L_2 - I_1 L_1$ donnent respectivement
 
-$$a^* = \frac{I_0 I_3 - I_1 I_2}{D} = \frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1}, \qquad b^* = \frac{I_2^2 - I_1 I_3}{D} = \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}.$$
+$$
+\begin{aligned}
+D a^* &= I_0 I_3 - I_1 I_2, \\
+D b^* &= I_2^2 - I_1 I_3.
+\end{aligned}
+$$
 
-Numériquement ($\ln 2 \approx 0.693$) :
+En remplaçant les intégrales par leurs valeurs (Q28 et Q30) et en divisant par $D > 0$, on obtient
 
-$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right) \approx (0.954,\ -0.144).}$$
+$$\boxed{(a^*, b^*) = \left(\frac{\frac{1}{2} - \frac{2}{3}\ln 2}{\frac{3}{2}\ln 2 - 1},\ \frac{\frac{5}{6}\ln 2 - \frac{7}{12}}{\frac{3}{2}\ln 2 - 1}\right).}$$
 
-Le couple cherché est ce couple unique, et la borne inférieure est atteinte en ce couple :
-
-$$\boxed{m = f(a^*, b^*) = \|X^2 - a^* X - b^*\|^2.}$$
+Pour vérification, avec $\ln 2 \approx 0{,}693147$, on trouve $(a^*, b^*) \approx (0{,}954,\,-0{,}144)$. La borne inférieure vaut $m = f(a^*, b^*)$.
 
 ## Bilan
 
-- **Exercice** : la minoration $e^x \geq 1+x$ (convexité, tangente en $0$) appliquée à $x = 1/k$ et le produit télescopique $\prod \frac{k+1}{k} = n+1$ donnent $e^{H_n} \geq n+1$, d'où la divergence de la série harmonique ; dans l'urne, $X_k \sim \mathcal{B}(1/k)$, $\mathbb{E}(Z_n) = H_n$, et $n = 54$ garantit $\mathbb{E}(Z_n) > 4$ via $e^4 < 55$.
-- **Problème 1** : pour $M_3$, $\chi_{M_3}(X) = (X-1)(X^2-2X+3)$, valeurs propres $1$, $1 \pm i\sqrt{2}$, $\det M_3 = 3$, diagonalisable dans $\mathbb{C}$ seulement ; la conjugaison des vecteurs propres vient des coefficients réels. Pour $M_2$, $\chi_{M_2}(X) = (X-1)^2+1$ : ni diagonalisable ni trigonalisable dans $\mathbb{R}$, diagonalisable dans $\mathbb{C}$, $\det M_2 = 2$. Fibonacci : $F_n = \frac{\varphi^{n+1} - \psi^{n+1}}{\sqrt{5}}$ ; `Fibo` a un coût exponentiel ($c(n) = 2F_n - 1$ appels), `FiboV2` itératif est en $O(n)$. Enfin $d_{n+2} = d_{n+1} + d_n$ (développement selon la dernière ligne) avec $d_1 = 1$, $d_2 = 2$, donc $d_n = F_n$.
-- **Problème 2** : $I_n + I_{n+1} = \frac{1}{n+1}$ entraîne $I_0 = \ln 2$, $I_1 = 1 - \ln 2$, $I_2 = \ln 2 - \frac{1}{2}$, $I_3 = \frac{5}{6} - \ln 2$, $I_4 = \ln 2 - \frac{7}{12}$, la décroissance, la limite nulle, la somme $\sum \frac{(-1)^n}{n} = -\ln 2$, et l'équivalent $I_n \sim \frac{1}{2n}$. Le produit scalaire $\int_0^1 \frac{PQ}{1+x}$ fait de la minimisation une projection orthogonale de $X^2$ sur $\mathbb{R}_1[X]$ : $m = \|X^2 - \alpha X - \beta\|^2$ avec $(\alpha, \beta)$ solution du système de Q39. Par la fonction $f$, le point critique est unique car $I_0 I_2 - I_1^2 = \frac{3}{2}\ln 2 - 1 > 0$, et $f$ coercive assure que c'est le minimum global : $(a^*, b^*) \approx (0.954, -0.144)$.
+- **Exercice** : la minoration $e^x \geq 1+x$ (étude des variations en Q3) appliquée à $x = 1/k$ et le produit télescopique $\prod_{k=1}^n \frac{k+1}{k} = n+1$ donnent $e^{H_n} \geq n+1$, d'où la divergence de la série harmonique ; dans l'urne, $X_k \sim \mathcal{B}(1/k)$, $\mathbb{E}(Z_n) = H_n$, et $n = 54$ garantit $\mathbb{E}(Z_n) > 4$ via $e^4 < 55$.
+- **Problème 1** : pour $M_3$, $\chi_{M_3}(X) = (X-1)(X^2-2X+3)$, valeurs propres $1$, $1 \pm i\sqrt{2}$, $\det M_3 = 3$, diagonalisable dans $\mathbb{C}$ seulement ; la conjugaison des vecteurs propres vient des coefficients réels. Pour $M_2$, $\chi_{M_2}(X) = (X-1)^2+1$ : ni diagonalisable ni trigonalisable dans $\mathbb{R}$ lorsque ses coefficients sont réels, diagonalisable dans $\mathbb{C}$, $\det M_2 = 2$. Fibonacci : $F_n = \frac{\varphi^{n+1} - \psi^{n+1}}{\sqrt{5}}$ ; `Fibo` recalcule des sous-arbres entiers tandis que `FiboV2` effectue un nombre linéaire d'additions. Enfin $d_{n+2} = d_{n+1} + d_n$ (développement selon la dernière ligne) avec $d_1 = 1$, $d_2 = 2$, donc $d_n = F_n$.
+- **Problème 2** : on calcule $I_0 = \ln 2$, puis la relation $I_n + I_{n+1} = \frac{1}{n+1}$ donne $I_1 = 1 - \ln 2$, $I_2 = \ln 2 - \frac{1}{2}$, $I_3 = \frac{5}{6} - \ln 2$ et $I_4 = \ln 2 - \frac{7}{12}$. La comparaison des intégrandes établit la décroissance de $(I_n)$. Avec la relation de récurrence, on en déduit la limite nulle et l'équivalent $I_n \sim \frac{1}{2n}$. L'identité de Q33 donne alors $\sum_{n\geq 1} \frac{(-1)^n}{n} = -\ln 2$. Le produit scalaire $\int_0^1 \frac{PQ}{1+x}$ fait de la minimisation une projection orthogonale de $X^2$ sur $\mathbb{R}_1[X]$ : $m = \|X^2 - \alpha X - \beta\|^2$ avec $(\alpha, \beta)$ solution du système de Q39. La fonction $f$ admet un unique point critique car $I_0 I_2 - I_1^2 = \frac{3}{2}\ln 2 - 1 > 0$. Le minimum étant atteint par hypothèse en partie III, il l'est en ce point $(a^*, b^*) \approx (0{,}954, -0{,}144)$.
 
-Méthodes à retenir : minoration $e^x \geq 1+x$ et produit télescopique (Q3-Q5) ; loi de Bernoulli dans une urne et linéarité de l'espérance (Q7-Q8) ; déterminant d'une matrice tridiagonale par développement selon la dernière ligne (Q26) ; conjugaison des vecteurs propres d'une matrice réelle (Q17) ; récurrence linéaire d'ordre 2 et équation caractéristique (Q23) ; complexité d'un algorithme récursif naïf vs itératif (Q24) ; relation $I_n + I_{n+1} = \frac{1}{n+1}$ pour télescoper (Q29-Q35) ; Pythagore pour réduire une minimisation à une projection orthogonale (Q40) ; point critique unique + coercivité pour conclure au minimum global (Q43-Q44).
+Méthodes à retenir : minoration $e^x \geq 1+x$ et produit télescopique (Q3-Q5) ; loi de Bernoulli dans une urne et linéarité de l'espérance (Q7-Q8) ; déterminant d'une matrice tridiagonale par développement selon la dernière ligne (Q26) ; conjugaison des vecteurs propres d'une matrice réelle (Q17) ; récurrence linéaire d'ordre 2 et équation caractéristique (Q23) ; complexité d'un algorithme récursif naïf vs itératif (Q24) ; relation $I_n + I_{n+1} = \frac{1}{n+1}$ pour télescoper (Q29-Q35) ; Pythagore pour réduire une minimisation à une projection orthogonale (Q40) ; identification du minimiseur par l'unique point critique lorsque le minimum est atteint (Q43-Q44).

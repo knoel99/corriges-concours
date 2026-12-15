@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Le sujet 24-HLPJ1ME1 du 19 juin 2024 dure quatre heures. Il demande une interprétation littéraire et un essai philosophique, sur deux copies séparées, pour 10 points chacun. La calculatrice et le dictionnaire sont interdits. Les trois pages donnent à lire « Classe 17 », de Louis Aragon, publié dans *Le Roman inachevé* (1956), accompagné de quatre notes. L’épreuve relève de l’entrée « Histoire et violence » du thème « L’humanité en question ».
+Le sujet 24-HLPJ1ME1 du 19 juin 2024 dure quatre heures. Il demande une interprétation littéraire et un essai philosophique, sur deux copies séparées, pour 10 points chacun. La calculatrice et le dictionnaire sont interdits. Les trois pages donnent à lire « Classe 17 », de Louis Aragon, publié dans *Le Roman inachevé* (1956), accompagné de quatre notes. L’épreuve relève de l’entrée « Histoire et violence » du thème « L’Humanité en question ».
 
 Le poème exige une attention particulière aux changements de temps et de voix. L’essai demande de préciser ce que signifie « perdre » quand le mot désigne une transformation de la personne ou de sa situation. Les solutions qui suivent proposent une démarche possible pour chaque exercice.
 

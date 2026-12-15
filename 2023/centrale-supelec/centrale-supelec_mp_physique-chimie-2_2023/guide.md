@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Deux observations ressemblent à des signatures astrophysiques. Comment savoir si l’on observe l’astre ou l’environnement du télescope ? La partie I fournit deux tests physiques bien différents : comparer une **loi de dispersion** à une trace radio, puis comparer un **temps d’amortissement** à la durée du phénomène. La partie II part de raies correctement identifiées comme celles du potassium : cette identification est exacte, mais ne dit pas où se trouve le potassium.
@@ -60,9 +62,11 @@ $$\boxed{\Delta\vec E-\frac{1}{c^2}\partial_t^2\vec E=\vec 0.}$$
 
 #### Solution
 
-Les plans d’onde sont $x=\mathrm{constante}$. Pour suivre une crête, on impose $\omega t-kx=\mathrm{constante}$ ; elle avance avec $\mathrm dx/\mathrm dt=\omega/k>0$. La propagation se fait **vers $+x$**. En un point fixe, l’extrémité de $\vec E$ oscille sur une droite parallèle à $Oy$ : la polarisation est **rectiligne selon $Oy$**.
+Les plans d’onde sont $x=\mathrm{constante}$. Une crête vérifie $\omega t-kx=\mathrm{constante}$ et avance à la vitesse $\mathrm dx/\mathrm dt=\omega/k>0$. La propagation se fait **vers $+x$**.
 
-Dans l’équation de d’Alembert, la dérivée seconde en $x$ multiplie le champ par $-k^2$ et celle en $t$ par $-\omega^2$. Pour une onde non nulle, $k^2=\omega^2/c^2$, donc **$k=\omega/c$** avec le choix $k>0$ du sujet.
+En un point fixe, l’extrémité de $\vec E$ oscille sur une droite parallèle à $Oy$. La polarisation est **rectiligne selon $Oy$**.
+
+Dans l’équation de d’Alembert, les dérivées secondes spatiale et temporelle multiplient le champ respectivement par $-k^2$ et $-\omega^2$. Pour une onde non nulle, on obtient $k^2=\omega^2/c^2$. Avec $k>0$, on trouve **$k=\omega/c$**.
 
 ### Q4
 > [!INDICATION]
@@ -120,7 +124,7 @@ L’origine de Q6 est sur la plaque. À la position de l’antenne, il faut donc
 $$U(d)=2\alpha E_0^2\sin^2\!\big(k(d-D)\big),$$
 où $\alpha$ est le coefficient de détection. Deux minima correspondent à un changement de $k(d-D)$ de $\pi$ : l’interfrange est $\pi/k=\lambda/2$. La valeur approximative de $D$ n’a pas d’incidence sur ce pas.
 
-Les cinq creux discernables sur la figure 3 délimitent quatre pas, sur environ $5{,}5\ \mathrm{cm}$ à la précision de lecture de l’extrait. On en déduit $\lambda\simeq2{,}75\ \mathrm{cm}$, puis
+Les cinq creux de la figure 3 délimitent quatre pas. On lit environ $37{,}3\ \mathrm{cm}$ et $42{,}8\ \mathrm{cm}$ pour les deux creux extrêmes, soit un écart de $5{,}5\ \mathrm{cm}$. On en déduit $\lambda\simeq2{,}75\ \mathrm{cm}$, puis
 $$\boxed{f=\frac{4c}{2\Delta d}\simeq10{,}9\ \mathrm{GHz},}$$
 soit environ $11\ \mathrm{GHz}$. Ce sont les abscisses des creux qui importent : des hauteurs de pics variables n’empêchent pas cette estimation.
 
@@ -198,13 +202,15 @@ Ce courant est une densité **surfacique**, en $\mathrm{A\,m^{-1}}$. Les charges
 Notons $\vec s$ la direction des fils. Un courant peut se former le long de $\vec s$ et assurer la réflexion de la composante électrique correspondante. Dans le modèle admis, rien de tel n’est possible perpendiculairement aux fils. L’amplitude transmise est donc la projection de l’amplitude incidente sur la direction perpendiculaire aux barreaux dans leur plan :
 $$\boxed{\vec E_t=E_0\big[\vec u_y-(\vec u_y\cdot\vec s)\vec s\big]\cos(\omega t-kx).}$$
 
-| Orientation des barreaux | Observation derrière la grille |
-|---|---|
-| Selon $Oy$, parallèles au champ | Pas d’onde transmise dans le modèle idéal. |
-| Selon $Oz$, perpendiculaires au champ | Onde incidente intégralement transmise : même phase, même amplitude et même polarisation. |
-| Cas n°3, à $45^\circ$ | Onde vers $+x$, d’amplitude $E_0/\sqrt 2$, polarisée à angle droit des barreaux dans le plan $yOz$. |
+| Cas de la figure 5 | Orientation des barreaux | Observation derrière la grille |
+|---|---|---|
+| 1 | Selon $Oy$, parallèles au champ | Champ transmis nul dans le modèle idéal. |
+| 2 | Selon $Oz$, perpendiculaires au champ | Onde incidente intégralement transmise, avec la même phase, la même amplitude et la même polarisation. |
+| 3 | Selon $\vec u_y-\vec u_z$, à $45^\circ$ de $Oy$ | Onde vers $+x$, d’amplitude $E_0/\sqrt 2$, polarisée à angle droit des barreaux dans le plan $yOz$. |
 
-Dans le troisième cas, si les fils suivent $\vec u_y+\vec u_z$, le champ transmis a pour amplitude vectorielle $E_0(\vec u_y-\vec u_z)/2$. On change le signe devant $\vec u_z$ pour l’inclinaison symétrique des fils. La puissance transmise vaut la moitié de la puissance incidente. Pour les cas n°1 et n°2, le tableau donne les réponses sans supposer un ordre entre les deux dessins dont les traits ont disparu de l’extraction.
+Dans le troisième cas, $\vec u_y\cdot\vec s=1/\sqrt 2$. La projection dans le plan de la grille donne
+$$\vec E_t=\frac{E_0}{2}(\vec u_y+\vec u_z)\cos(\omega t-kx).$$
+La puissance transmise vaut la moitié de la puissance incidente.
 
 ### Q14
 > [!INDICATION]
@@ -250,7 +256,7 @@ Les ions, immobiles, ont conservé leur densité $n_c=n$. Comme $\rho=e(n_c-n_e)
 
 L’équation linéarisée du mouvement sous la seule force électrique est $m\partial_t\vec v=-e\vec E$. Avec la convention temporelle de l’énoncé,
 $$\underline{\vec v}=-\frac{e}{im\omega}\underline{\vec E}.$$
-La densité de courant est le produit de la densité numérique, de la charge et de la vitesse. Seuls les électrons bougent ; il vient $\underline{\vec j}=-ne\underline{\vec v}$. D’où
+La densité de courant est le produit de la densité numérique, de la charge et de la vitesse. Seuls les électrons bougent, d’où $\underline{\vec j}=-ne\underline{\vec v}$. Ainsi $\underline{\vec j}=\underline{\theta}_B\underline{\vec E}$ avec
 $$\boxed{\underline{\theta}_B=\frac{ne^2}{im\omega}=-i\frac{ne^2}{m\omega}.}$$
 La conductivité est purement imaginaire : le courant est en quadrature avec le champ. Sans collisions dans ce modèle, il n’y a pas de puissance moyenne dissipée par ce courant.
 
@@ -265,7 +271,12 @@ $$\Delta\vec E=\mu_0\partial_t\vec j+c^{-2}\partial_t^2\vec E.$$
 Sur l’onde plane, $\Delta$ multiplie par $-k^2$ et $\partial_t$ par $i\omega$. Après division par l’amplitude commune,
 $$-k^2=i\mu_0\omega\underline{\theta}_B-\frac{\omega^2}{c^2}.$$
 Le premier terme du second membre est réel et positif, égal à $\mu_0ne^2/m$. On utilise enfin $\mu_0 c^2=1/\varepsilon_0$ :
-$$\boxed{k^2=\frac{\omega^2-\omega_p^2}{c^2},\qquad \omega_p^2=\frac{ne^2}{m\varepsilon_0}.}$$
+$$
+\begin{aligned}
+k^2&=\frac{\omega^2-\omega_p^2}{c^2},\\
+\omega_p^2&=\frac{ne^2}{m\varepsilon_0}.
+\end{aligned}
+$$
 
 > [!METHODE]
 > Tester la limite $n\to0$ : le terme de matière doit disparaître et on doit retrouver la relation du vide.
@@ -348,7 +359,7 @@ Le facteur $4\pi^2$ provenant de $\omega^2=(2\pi f)^2$ est essentiel. Cette vale
 
 #### Solution
 
-Une haute fréquence a un retard plus faible ; elle atteint donc le récepteur en premier. En traçant la fréquence reçue en fonction du temps, on attend une dérive **des hautes vers les basses fréquences**, comme celle décrite pour le péritio. L’accord est qualitatif. Pour tester spécifiquement la loi en $1/f^2$, il faudrait comparer plusieurs dates à la loi et pas seulement constater que la fréquence décroît.
+Une composante de haute fréquence a un retard plus faible. Si toutes les composantes sont émises simultanément, elle atteint donc le récepteur en premier. La crête descendante de la figure 6 montre bien une dérive **des hautes vers les basses fréquences**. L’accord est qualitatif. Pour tester spécifiquement la loi en $1/f^2$, on peut comparer plusieurs dates à la loi.
 
 ### Q27
 > [!INDICATION]
@@ -359,21 +370,20 @@ Une haute fréquence a un retard plus faible ; elle atteint donc le récepteur e
 
 #### Solution
 
-On suit la crête du signal dans le diagramme temps-fréquence. Appelons $t_h$ la date correspondant à une fréquence haute $f_h$ et $t_b$ celle correspondant à une fréquence basse $f_b$. La loi à tester est $t_{\rm reçu}(f)=t_0+A\,\mathrm{DM}/f^2$, avec une constante $t_0$ inconnue. La différence des dates fixe directement le coefficient :
+On suit la crête du signal dans le diagramme temps-fréquence. Appelons $t_h$ la date correspondant à une fréquence haute $f_h$ et $t_b$ celle correspondant à une fréquence basse $f_b$. La loi à tester est $t_{\text{reçu}}(f)=t_0+A\,\mathrm{DM}/f^2$, avec une constante $t_0$ inconnue. La différence des dates fixe directement le coefficient :
 $$\boxed{\mathrm{DM}_{\rm SI}=\frac{t_b-t_h}{A(f_b^{-2}-f_h^{-2})}.}$$
 Les deux différences sont positives. On introduit les dates en secondes et les fréquences en hertz. Comme $1\ \mathrm{pc\,cm^{-3}}$ correspond à $3{,}086\times10^{16}\times10^6\ \mathrm{m^{-2}}$, la valeur en unités astronomiques est la valeur SI divisée par $3{,}086\times10^{22}$.
 
-**Ce que l’on peut chiffrer sans la crête de la figure 6.** Le texte donne une ancienne bande de réception de $400\ \mathrm{MHz}$ centrée sur $1382\ \mathrm{MHz}$. Si le signal balaie toute cette bande, la différence des inverses des carrés des fréquences extrêmes vaut environ $0{,}316\ \mathrm{GHz^{-2}}$. Les deux expressions correspondantes sont alors
+La figure 6 donne, par exemple, $f_h\simeq1480\ \mathrm{MHz}$ à $t_h\simeq200\ \mathrm{ms}$ et $f_b\simeq1320\ \mathrm{MHz}$ à $t_b\simeq400\ \mathrm{ms}$. La différence des dates vaut environ $0{,}20\ \mathrm s$ et celle des inverses des carrés des fréquences environ $1{,}17\times10^{-19}\ \mathrm{Hz^{-2}}$. On obtient
 $$
 \begin{aligned}
-\mathrm{DM}_{\rm SI}&\simeq 2{,}36\times10^{25}\frac{t_b-t_h}{1\ \mathrm s}\ \mathrm{m^{-2}},\\
-\mathrm{DM}&\simeq \frac{t_b-t_h}{1{,}31\ \mathrm{ms}}\ \mathrm{pc\,cm^{-3}}.
+\mathrm{DM}_{\rm SI}&\simeq1{,}3\times10^{25}\ \mathrm{m^{-2}},\\
+\mathrm{DM}&\simeq4{,}1\times10^2\ \mathrm{pc\,cm^{-3}}.
 \end{aligned}
 $$
-Pour une dérive de quelques centaines de millisecondes, cela place l’échelle vers $10^{25}\ \mathrm{m^{-2}}$, soit quelques centaines de $\mathrm{pc\,cm^{-3}}$. La bande **disponible** n’est toutefois pas nécessairement la bande **balayée**. Ni le couple de fréquences ni le délai ne peuvent être lus sur la figure extraite : cette estimation conditionnelle ne remplace pas leur mesure.
 
 > [!METHODE]
-> Avec plusieurs points de la crête, ajuster une droite à $t_{\rm reçu}$ en fonction de $1/f^2$. La pente donne $A\,\mathrm{DM}$ et les écarts à la droite renseignent sur la pertinence du modèle.
+> Avec plusieurs points de la crête, ajuster une droite à $t_{\text{reçu}}$ en fonction de $1/f^2$. La pente donne $A\,\mathrm{DM}$ et les écarts à la droite renseignent sur la pertinence du modèle.
 
 ### Q28
 > [!INDICATION]
@@ -381,7 +391,7 @@ Pour une dérive de quelques centaines de millisecondes, cela place l’échelle
 
 #### Solution
 
-L’échelle du retard n’est pas manifestement incompatible avec une dispersion de quelques centaines de $\mathrm{pc\,cm^{-3}}$. **On ne peut pas exclure une origine extragalactique sur ce seul critère.** Inversement, la loi de temps de vol a été déduite en supposant des composantes émises ensemble. Une source locale qui change de fréquence au cours du temps peut imiter une dispersion.
+La mesure de dispersion estimée en Q27 vaut environ $410\ \mathrm{pc\,cm^{-3}}$, du même ordre que celles des sources extragalactiques données par l’énoncé. **On ne peut pas exclure une origine extragalactique sur ce seul critère.** La loi de temps de vol suppose des composantes émises ensemble. Une source locale qui change de fréquence au cours du temps peut imiter une dispersion.
 
 Les directions sous l’horizon et la concentration des événements pendant les heures de bureau constituent des tests d’une autre nature : ils portent sur la localisation et l’activité de la source, pas seulement sur la forme de son signal.
 
@@ -397,8 +407,16 @@ On change deux fois de modèle. Les parois parfaites permettent de trouver les m
 
 #### Solution
 
-Sur les parois $x=0$ et $x=a$, ce sont $E_y$ et $E_z$ qui sont tangents, non $E_x$. La forme proposée assure déjà l’annulation en $x=0$ grâce au facteur $\sin(k_x x)$. L’annulation sur la seconde face impose $\sin(k_xa)=0$ pour des composantes tangentielles non identiquement nulles. Si seule la composante normale $E_x$ existe, la divergence nulle impose son indépendance en $x$, soit $k_x=0$. Le raisonnement est le même pour les autres axes :
-$$\boxed{k_x=m\pi/a,\qquad k_y=n\pi/b,\qquad k_z=\ell\pi/d.}$$
+Sur les parois $x=0$ et $x=a$, les composantes tangentielles sont $E_y$ et $E_z$. Le facteur $\sin(k_x x)$ assure déjà leur annulation sur la première face. L’annulation sur la seconde impose $\sin(k_xa)=0$ si l’une de ces composantes est non identiquement nulle.
+
+Si seule la composante normale $E_x$ existe, la divergence nulle impose son indépendance en $x$, soit $k_x=0$. Pour les trois axes, on obtient
+$$
+\begin{aligned}
+k_x&=\frac{m\pi}{a},\\
+k_y&=\frac{n\pi}{b},\\
+k_z&=\frac{\ell\pi}{d}.
+\end{aligned}
+$$
 Les indices sont entiers non négatifs. Si l’un est nul, seule peut survivre la composante normale aux faces correspondantes. Deux indices nuls rendraient le champ proposé identiquement nul. Lorsque les trois sont positifs, la divergence fournit aussi la contrainte $k_xE_1+k_yE_2+k_zE_3=0$.
 
 > [!PIEGE]
@@ -425,21 +443,20 @@ La formule additionne **des carrés** : on n’additionne pas les fréquences de
 
 Les zones bleues ont été assez chauffées pour déshydrater le sel. Elles repèrent donc des régions de fort champ électrique, avec un effet de seuil ; elles ne constituent pas une mesure calibrée de $E$. Dans une direction de longueur $a$, par exemple, un facteur $\sin^2(m\pi x/a)$ présente $m$ ventres espacés de $a/m$. Il faut compter des répétitions de la **même famille** de taches : deux composantes différentes peuvent produire deux familles intercalées.
 
-Le test fréquentiel seul est insuffisant. Avec les trois dimensions en mètres, Q30 donne notamment :
+Sur la paroi $y=0$, la seule composante électrique possible est la normale $E_y$. Ses facteurs suivant $Ox$ et $Oz$ sont respectivement $\sin(k_x x)$ et $\sin(k_z z)$.
 
-| Triplet | Fréquence calculée | Compatible avec la fréquence arrondie $2{,}45\ \mathrm{GHz}$ ? |
-|---|---:|---|
-| $(3,2,3)$ | $2{,}451\ \mathrm{GHz}$ | Oui |
-| $(5,1,2)$ | $2{,}452\ \mathrm{GHz}$ | Oui |
+Les trois taches suivant $Oz$ sur le bord inférieur de 8b donnent $\ell=3$. Les trois qui longent le bord inférieur de 8c donnent $m=3$. La disposition en trois rangées et trois colonnes sur 8a confirme ces deux indices.
 
-Voici comment les départager sur la figure. Pour ces deux modes, $m$ est impair. À mi-largeur, $\cos(m\pi/2)=0$ et $\sin^2(m\pi/2)=1$. Le champ $E_x$ ne contribue donc pas à la figure 8b ; les deux autres composantes, orthogonales, donnent
+Comme $m=3$, on a $\cos(m\pi/2)=0$ et $\sin^2(m\pi/2)=1$. Sur la coupe 8b, $E_x$ s’annule. Les deux autres composantes, orthogonales, donnent
 $$2\langle E^2\rangle=E_2^2\cos^2(k_y y)\sin^2(k_z z)+E_3^2\sin^2(k_y y)\cos^2(k_z z).$$
 
-- Sur $y=0$, $E_z$ est tangentiel et nul. L’intensité due à $E_y$ est maximale en $z=(j+1/2)d/\ell$, pour $j=0,\ldots,\ell-1$ : il y a **$\ell$ ventres** sur ce bord si la composante est excitée.
-- Sur $z=0$, $E_y$ est tangentiel et nul. Cette fois les maxima de $E_z$ se trouvent en $y=(j+1/2)b/n$ : il y a **$n$ ventres** sur ce bord si la composante est excitée.
-- Au coin des deux parois, aucun des deux champs ne subsiste. Dans la coupe, les maxima du premier terme correspondent à des minima du second et réciproquement : les familles sont décalées suivant $y$ et $z$.
+- Sur $y=0$, le champ $E_z$, tangentiel à la paroi, est nul. L’intensité due à $E_y$ est maximale pour $z=d/6$, $d/2$ et $5d/6$.
 
-Trois ventres sur le premier bord et deux sur le second indiqueraient $(3,2,3)$ parmi les deux candidats. Deux ventres puis un indiqueraient $(5,1,2)$. Le nombre de répétitions suivant $x$ se contrôle sur les coupes 8a ou 8c. **Les taches ne figurent pas dans le texte extrait** : le mode observé ne peut pas être désigné de façon fiable en choisissant simplement la fréquence calculée la plus proche.
+  Les rangées visibles à $y=0$, $b/2$ et $b$ correspondent aux maxima de $\cos^2(k_y y)$. Leur espacement $b/2$ donne **$n=2$**.
+- Sur $z=0$, le champ $E_y$, tangentiel à la paroi, est nul. Seul $E_z$ peut subsister, avec des ventres éventuels à $y=b/4$ et $3b/4$. L’absence de taches nettes à ces positions indique que cet échauffement reste sous le seuil de coloration.
+- Au coin $y=z=0$, les deux composantes s’annulent. Les maxima des contributions de $E_y$ et $E_z$ sont décalés d’une demi-période suivant $y$ et suivant $z$.
+
+On identifie donc **$(m,n,\ell)=(3,2,3)$**. Avec les dimensions de la cavité en mètres, Q30 donne $f_{323}\simeq2{,}451\ \mathrm{GHz}$, en accord avec les $2{,}45\ \mathrm{GHz}$ du klystron.
 
 **I.C.2)**
 
@@ -452,7 +469,12 @@ Trois ventres sur le premier bord et deux sur le second indiqueraient $(3,2,3)$ 
 Notons $k=n\pi/a$. Seule la composante suivant $Oz$ du rotationnel électrique est non nulle, et elle vaut $\partial_x E_y$. On en déduit
 $$\partial_t B_z=-kE_0\cos(kx)\sin(\omega t).$$
 L’intégration en temps donne un cosinus avec un signe positif. Sans composante statique additionnelle, et puisque $\omega=ck$ pour ce mode à une dimension, on trouve
-$$\boxed{\vec B=B_0\cos(kx)\cos(\omega t)\vec u_z,\qquad B_0=E_0/c.}$$
+$$
+\begin{aligned}
+\vec B&=B_0\cos(kx)\cos(\omega t)\vec u_z,\\
+B_0&=\frac{E_0}{c}.
+\end{aligned}
+$$
 Un ventre magnétique se trouve sur chacune des deux parois, là où le champ électrique tangentiel est nul.
 
 ### Q33
@@ -493,7 +515,12 @@ Cette approximation concerne les **parois**, pas le vide de la cavité.
 #### Solution
 
 Le double rotationnel de $\vec B$ se réduit à $-\Delta\vec B$ puisque $\nabla\cdot\vec B=0$. À droite, pour un métal homogène, il apparaît $\mu_0\sigma\nabla\times\vec E=-\mu_0\sigma\partial_t\vec B$. On trouve l’équation de **diffusion magnétique** :
-$$\boxed{\partial_t\vec B=D_m\Delta\vec B,\qquad D_m=\frac{1}{\mu_0\sigma}.}$$
+$$
+\begin{aligned}
+\partial_t\vec B&=D_m\Delta\vec B,\\
+D_m&=\frac{1}{\mu_0\sigma}.
+\end{aligned}
+$$
 Avec $D_m>0$, une modulation spatiale sinusoïdale libre s’atténue au lieu de se reconstituer. Sous $t\mapsto-t$, la dérivée première change de signe et l’équation ne garde pas sa forme : l’évolution est irréversible. L’équation de la chaleur présente la même structure avec la diffusivité thermique.
 
 ### Q36
@@ -506,7 +533,9 @@ Il faut d’abord lever une incohérence de direction : une solution strictement
 
 L’amplitude complexe $f(x)$ vérifie
 $$f''-i\mu_0\sigma\omega f=0.$$
-Puisque $(1+i)^2=2i$, on pose $\delta=\sqrt{2/(\mu_0\sigma\omega)}$. Les solutions élémentaires sont alors $\exp[\pm(1+i)x/\delta]$. Dans le demi-espace $x>0$, on écarte l’exponentielle croissante ; la condition $f(0)=B_0$ fixe le coefficient de l’autre. En prenant la partie réelle du champ complexe,
+Puisque $(1+i)^2=2i$, on pose $\delta=\sqrt{2/(\mu_0\sigma\omega)}$. Les solutions élémentaires sont alors $\exp[\pm(1+i)x/\delta]$. Dans le demi-espace $x>0$, on écarte l’exponentielle croissante. La condition $f(0)=B_0$ donne
+$$f(x)=B_0\exp[-(1+i)x/\delta].$$
+En prenant la partie réelle du champ complexe,
 $$\boxed{\vec B=B_0e^{-x/\delta}\cos(\omega t-x/\delta)\vec u_t.}$$
 
 ### Q37
@@ -515,7 +544,9 @@ $$\boxed{\vec B=B_0e^{-x/\delta}\cos(\omega t-x/\delta)\vec u_t.}$$
 
 #### Solution
 
-À mesure que $x$ augmente, la phase locale retarde de $x/\delta$ radians et l’amplitude est multipliée par $e^{-x/\delta}$. Il s’agit d’un champ harmonique fortement atténué dans le métal. À $x=\delta$, son amplitude vaut $B_0/e$ : **$\delta$ est l’épaisseur de peau**. Elle décroît comme $1/\sqrt{\omega}$ : à plus haute fréquence, le champ pénètre moins profondément.
+À mesure que $x$ augmente, la phase locale retarde de $x/\delta$ radians et l’amplitude est multipliée par $e^{-x/\delta}$. Il s’agit d’un champ harmonique fortement atténué dans le métal.
+
+À $x=\delta$, son amplitude vaut $B_0/e$. La longueur $\delta$ est **l’épaisseur de peau**. Elle décroît comme $1/\sqrt{\omega}$, de sorte qu’à plus haute fréquence le champ pénètre moins profondément.
 
 > [!PIEGE]
 > Le carré de l’amplitude décroît comme $e^{-2x/\delta}$. C’est cette seconde exponentielle qu’il faudra intégrer pour une puissance.
@@ -543,7 +574,7 @@ Pour un champ selon $Oz$, $\underline j_y=-\partial_x\underline B_z/\mu_0$. En n
 $$\underline j_y=\frac{(1+i)B_0}{\mu_0\delta}\exp[-(1+i)x/\delta].$$
 Le module carré apporte un facteur $|1+i|^2=2$, qui compense le $1/2$ de la moyenne harmonique. D’où
 $$\langle p_v(x)\rangle=\frac{B_0^2}{\sigma\mu_0^2\delta^2}e^{-2x/\delta}.$$
-L’intégrale en profondeur de l’exponentielle vaut $\delta/2$. La puissance dissipée dans **une** paroi de section $S$ est donc $SB_0^2/(2\sigma\mu_0^2\delta)$. À l’autre paroi, le champ peut être de signe opposé mais a la même amplitude : $\cos(n\pi)=(-1)^n$. Les puissances s’additionnent. Avec $\delta^2=2/(\mu_0\sigma\omega)$, on obtient
+Pour une paroi épaisse devant $\delta$, on intègre en profondeur jusqu’à l’infini. L’intégrale de l’exponentielle vaut $\delta/2$. La puissance dissipée dans **une** paroi de section $S$ est donc $SB_0^2/(2\sigma\mu_0^2\delta)$. À l’autre paroi, le champ peut être de signe opposé mais a la même amplitude : $\cos(n\pi)=(-1)^n$. Les puissances s’additionnent. Avec $\delta^2=2/(\mu_0\sigma\omega)$, on obtient
 $$\boxed{\langle P\rangle=\frac{SB_0^2}{\sigma\mu_0^2\delta}=\frac{SB_0^2\omega\delta}{2\mu_0}.}$$
 
 > [!METHODE]
@@ -578,7 +609,12 @@ La perte relative par période, $2\pi/Q$, est petite : la séparation entre calc
 L’amplitude varie lentement sur une période. La formule $Q=\omega W/\langle P\rangle$ reste donc utilisable localement en temps pour l’enveloppe de l’énergie. Le bilan sans apport extérieur s’écrit
 $$\frac{\mathrm dW}{\mathrm dt}=-\frac{\omega}{Q}W.$$
 La solution est une décroissance exponentielle :
-$$\boxed{W(t)=W(0)e^{-t/\tau},\qquad \tau=\frac Q\omega.}$$
+$$
+\begin{aligned}
+W(t)&=W(0)e^{-t/\tau},\\
+\tau&=\frac Q\omega.
+\end{aligned}
+$$
 
 > [!PIEGE]
 > Il s’agit du temps de décroissance de l’énergie. Comme l’énergie est proportionnelle au carré de l’amplitude, le temps de décroissance de l’amplitude est $2\tau$.
@@ -657,24 +693,19 @@ $$\boxed{A:\mathrm{Cl^-}\ ;\quad B:\mathrm{Cl_2}\ ;\quad C:\mathrm{HClO}\ ;\quad
 > Chercher une frontière faisant intervenir le couple dont le potentiel standard est donné. La pression conventionnelle du gaz simplifie l’équation de Nernst.
 
 > [!INDICATION]
-> Si le trait horizontal est illisible, utiliser le fait que le point où le domaine B disparaît appartient aussi à la frontière A/C.
+> Lire l’ordonnée du palier entre A et B sur la figure 10.
 
 #### Solution
 
 Pour $\mathrm{Cl_2}+2e^-\rightleftharpoons2\mathrm{Cl^-}$, la loi de Nernst s’écrit, à $25\,^\circ\mathrm C$ et en volts,
 $$E=1{,}36+0{,}03\log_{10}\!\left(\frac{p_{\mathrm{Cl_2}}/p^\circ}{a_{\mathrm{Cl^-}}^2}\right).$$
-Sur la frontière A/B, le rapport de pressions vaut 1 et l’activité du chlorure est assimilée à $c_0/c^\circ$. On devrait lire le potentiel $E_{AB}$ du palier et calculer
-$$\boxed{c_0=c^\circ\,10^{(1{,}36-E_{AB})/0{,}06}.}$$
-
-**Recoupement permis par le texte.** Q49 situe la disparition de B vers $\mathrm{pH}=2{,}5$ et la frontière acide-base vers $\mathrm pK_a=7{,}5$. Au point A/B/C, $[\mathrm{HClO}]=[\mathrm{Cl^-}]$. L’équilibre acide-base donne alors $[\mathrm{ClO^-}]/[\mathrm{Cl^-}]=10^{\mathrm{pH}-\mathrm pK_a}$. Pour le couple $\mathrm{ClO^-/Cl^-}$, la demi-équation de réduction fait intervenir deux protons et deux électrons. Son potentiel au point triple est donc
+Sur la frontière A/B, le rapport de pressions vaut 1 et l’activité du chlorure est assimilée à $c_0/c^\circ$. Le palier horizontal de la figure 10 se lit à environ $1{,}42\ \mathrm V$. Avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$, on obtient
 $$
 \begin{aligned}
-E_{AB}&=1{,}73+0{,}03\log_{10}\!\left(\frac{a_{\mathrm{ClO^-}}a_{\mathrm H^+}^2}{a_{\mathrm{Cl^-}}}\right)\\
-&\simeq 1{,}73-0{,}03(\mathrm{pH}+\mathrm pK_a)\\
-&\simeq 1{,}43\ \mathrm V.
+c_0&=c^\circ\,10^{(1{,}36-E_{AB})/0{,}06}\\
+   &\simeq0{,}10\ \mathrm{mol\,L^{-1}}.
 \end{aligned}
 $$
-Cela donne environ $0{,}07\ \mathrm{mol\,L^{-1}}$, soit une concentration de tracé **de l’ordre de $0{,}1\ \mathrm{mol\,L^{-1}}$**. Pour comparaison, $0{,}10\ \mathrm{mol\,L^{-1}}$ correspond à un palier à $1{,}42\ \mathrm V$. Les centièmes de volt comptent ici : on ne peut pas certifier une ordonnée plus précise du trait absent à partir des seuls pH et potentiels arrondis.
 
 ### Q49
 > [!INDICATION]
@@ -688,7 +719,7 @@ Avant la frontière acide-base, l’espèce à $+\mathrm I$ est l’acide :
 $$\mathrm{Cl_2}+\mathrm H_2\mathrm O\longrightarrow\mathrm{HClO}+\mathrm{Cl^-}+\mathrm H^+.$$
 Au-delà de $\mathrm{pH}\simeq7{,}5$, elle est sous forme de base conjuguée. Le bilan écrit avec les ions hydroxyde est
 $$\mathrm{Cl_2}+2\mathrm{OH^-}\longrightarrow\mathrm{ClO^-}+\mathrm{Cl^-}+\mathrm H_2\mathrm O.$$
-Dans les deux bilans, **les deux atomes de chlore d’une même molécule ont des devenirs redox différents**.
+Dans les deux bilans, **le chlore se répartit en proportions égales entre les degrés d’oxydation $-\mathrm I$ et $+\mathrm I$.**
 
 ### Q50
 > [!INDICATION]
@@ -696,7 +727,7 @@ Dans les deux bilans, **les deux atomes de chlore d’une même molécule ont de
 
 #### Solution
 
-Pour ne pas être réduit en chlorure, l’hypochlorite doit se trouver à potentiel assez élevé. Pour ne pas être oxydé en chlorate, il doit se trouver à potentiel assez bas. Dans le domaine basique, la limite imposée par $\mathrm{ClO^-/Cl^-}$ est au-dessus de celle de $\mathrm{ClO_3^-/ClO^-}$ : il n’y a pas d’intervalle commun. On peut le vérifier sans lire les traits de la figure 11. Les potentiels des deux couples ont la même pente en pH sur ces frontières à concentrations égales, mais leurs ordonnées à l’origine sont respectivement $1{,}73$ et $1{,}32\ \mathrm V$.
+Pour ne pas être réduit en chlorure, l’hypochlorite doit se trouver à potentiel assez élevé. Pour ne pas être oxydé en chlorate, il doit se trouver à potentiel assez bas. Dans le domaine basique, la figure 11 montre que la limite $\mathrm{ClO^-/Cl^-}$ (trait plein) est au-dessus de celle de $\mathrm{ClO_3^-/ClO^-}$ (pointillés). Il n’y a donc pas d’intervalle commun. Les relations de Nernst à concentrations égales donnent la même pente pour ces deux frontières, avec des termes constants de $1{,}73$ et $1{,}32\ \mathrm V$.
 
 La réduction d’un hypochlorite en chlorure consomme deux électrons, l’oxydation d’un hypochlorite en chlorate en fournit quatre. En multipliant la réduction par deux, les électrons, les protons et l’eau s’éliminent :
 $$\boxed{3\mathrm{ClO^-}\longrightarrow2\mathrm{Cl^-}+\mathrm{ClO_3^-}.}$$
@@ -711,8 +742,8 @@ La transformation est donc très favorisée à l’équilibre. Cette conclusion 
 #### Solution
 
 Dans le sens de formation du solide, il y a un produit, $\mathrm{KClO_3(s)}$, et deux réactifs aqueux. La loi de Hess donne
-$$\Delta_{\rm préc}H^\circ=-397{,}7+252{,}4+104{,}0=-41{,}3\ \mathrm{kJ\,mol^{-1}}.$$
-La précipitation est exothermique. Plus précisément, $\mathrm d\ln K_{\rm préc}/\mathrm dT=\Delta_{\rm préc}H^\circ/(RT^2)$ est négative. Si on baisse la température, la constante de précipitation augmente : **l’équilibre est déplacé en faveur du solide**. En sens inverse, c’est le produit de solubilité qui diminue.
+$$\Delta_{\text{préc}}H^\circ=-397{,}7+252{,}4+104{,}0=-41{,}3\ \mathrm{kJ\,mol^{-1}}.$$
+La précipitation est exothermique. Plus précisément, $\mathrm d\ln K_{\text{préc}}/\mathrm dT=\Delta_{\text{préc}}H^\circ/(RT^2)$ est négative. Si on baisse la température, la constante de précipitation augmente : **l’équilibre est déplacé en faveur du solide**. En sens inverse, c’est le produit de solubilité qui diminue.
 
 ### Q52
 > [!INDICATION]
@@ -737,7 +768,7 @@ avec $T$ en kelvins et les énergies en joules par mole. L’activité du solide
 
 | $T$ | $K_s$ | $s$ en $\mathrm{mol\,L^{-1}}$ | $Ms$ en $\mathrm{g\,L^{-1}}$ |
 |---|---:|---:|---:|
-| $348{,}15\ \mathrm K$ | $1{,}45$ | $1{,}20$ | **environ $148$** |
+| $348{,}15\ \mathrm K$ | $1{,}45$ | $1{,}20$ | **environ $147$** |
 | $283{,}15\ \mathrm K$ | $0{,}0547$ | $0{,}234$ | **environ $28{,}7$** |
 
 La solubilité est plus faible à froid, conformément à Q51. Ces nombres sont ceux du **modèle idéal en eau pure** ; en particulier, une concentration de l’ordre de la mole par litre ne garantit pas des coefficients d’activité proches de 1.
@@ -746,6 +777,6 @@ La solubilité est plus faible à froid, conformément à Q51. Ces nombres sont 
 
 - **Champs et mesures :** imposer la condition aux limites sur la somme des champs ; identifier ensuite ce que moyenne le détecteur. Un facteur 2 dans une période spatiale peut provenir d’un carré du champ ou d’un trajet aller-retour.
 - **Dispersion :** passer de $k(\omega)$ à la vitesse de groupe, puis intégrer l’inverse de cette vitesse. Une différence de dates élimine l’origine temporelle inconnue. Toujours convertir ensemble fréquence, distance et densité.
-- **Énergie et pertes :** intégrer d’abord l’énergie sur le volume, puis les pertes moyennes sur les régions où circulent les courants. $Q$ compte des oscillations ; seul $Q/\omega$ est un temps d’amortissement de l’énergie.
+- **Énergie et pertes :** intégrer d’abord l’énergie sur le volume, puis les pertes moyennes sur les régions où circulent les courants. L’énergie décroît d’un facteur $e$ au bout de $Q/(2\pi)$ périodes, soit une durée $Q/\omega$.
 - **Chimie :** fixer le sens de réaction avant tout calcul de potentiel, d’enthalpie ou de constante. Un domaine de stabilité, une vitesse d’électrode et une solubilité sont trois informations différentes.
 - **Conclusion expérimentale :** un accord d’ordre de grandeur peut rendre une hypothèse plausible ; un désaccord de cinq ordres de grandeur peut écarter un mécanisme précis. Ni l’un ni l’autre ne doit être étendu à une affirmation que le modèle ne teste pas.

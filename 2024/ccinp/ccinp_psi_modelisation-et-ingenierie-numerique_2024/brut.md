@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique PSI (PSI3MO), session 2024 : durée 4 h, **calculatrices interdites**, sujet de 22 pages + 2 annexes (formulaire de trigonométrie et de signaux périodiques, recueil de fonctions Python numpy/matplotlib). Trois parties :
@@ -13,8 +15,6 @@
 - **Partie III — Contrôle du correcteur par Intelligence Artificielle** (Q24–Q42) : installation domestique, perceptron multicouche 4–4–4–1, fonction sigmoïde, inférence matricielle, rétropropagation du gradient, apprentissage supervisé (données d'entraînement et de test).
 
 Tension réseau modélisée par $v(t) = \hat V \cos(2\pi f t)$ avec $\hat V = \sqrt{2}\times 230 \simeq 325$ V et $f = 50$ Hz ($T = 20$ ms).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures (chronogrammes, spectres, schémas à ALI, réseau de neurones) et les tableaux 2, 3 et 5 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée, avec la limite signalée (voir la revue).
 
 ## Partie I — Redresseur à capacité en tête
 
@@ -28,13 +28,29 @@ $$\boxed{u_{ch}(t) = |v(t)| = \hat V\,|\cos(2\pi f t)|}$$
 
 Allure : sinusoïde **redressée double alternance**, de période $T/2 = 10$ ms, comprise entre 0 et $\hat V \simeq 325$ V, de valeur moyenne $\langle u_{ch}\rangle = \frac{2\hat V}{\pi} \approx 207$ V.
 
+```text
+u_ch (V)
+325 ┤──╮              ╭───╮              ╭──
+    │   ╲            ╱     ╲            ╱
+    │    ╲          ╱       ╲          ╱
+    │     ╲        ╱         ╲        ╱
+    │      ╲      ╱           ╲      ╱
+    │       ╲    ╱             ╲    ╱
+    │        ╲  ╱               ╲  ╱
+    │         ╲╱                 ╲╱
+  0 └─────────┴─────────┴─────────┴─────────► t (ms)
+    0         5        10        15        20
+```
+
 ### Q2
 #### Solution
-Entre deux rechargements par le pont (intervalle de durée $T/2$), le condensateur se décharge dans R avec la constante de temps $\tau = RC$. La tension est quasi constante si la décharge est négligeable pendant $T/2$ :
+Entre deux rechargements par le pont (intervalle de durée voisine de $T/2$), le condensateur se décharge dans R avec la constante de temps $\tau = RC$. La tension est quasi constante si la décharge est négligeable pendant $T/2$ :
 
 $$\boxed{RC \gg \frac{T}{2}} \qquad \text{(soit } C \gg \frac{T}{2R}\text{)}$$
 
 car alors $\frac{\Delta U_{ch}}{U_{ch}} \approx \frac{T}{2RC} \ll 1$.
+
+**I.2 — Spectre du courant de ligne.**
 
 ### Q3
 #### Solution
@@ -55,10 +71,10 @@ freq = np.arange(N // 2 + 1) * Fe / N
 # Tracé du spectre
 plt.figure(1,figsize=(8,6))
 plt.plot(freq,mod_fft_courant,color='gray',linewidth=2)
-plt.xlim(0,500)
+plt.xlim(0,700)
 plt.xlabel('Fréquence (Hz)',fontsize=16)
-plt.ylim(0,max(mod_fft_courant))
-plt.ylabel('Amplitude (A)',fontsize=16)
+plt.ylim(0,3.5)
+plt.ylabel('Courant (A)',fontsize=16)
 plt.tick_params(axis='both',labelsize=16)
 plt.grid()
 plt.show()
@@ -66,7 +82,15 @@ plt.show()
 
 ### Q4
 #### Solution
-Sur le spectre en amplitude (figure 3, obtenu par le programme de Q3), chaque coefficient $\hat I_n$ se lit comme la **hauteur de la raie à la fréquence $n f = 50n$ Hz** (en A, après le facteur $2/N$). Le spectre montre une raie dominante à 50 Hz et des raies décroissantes aux harmoniques impairs (150 Hz, 250 Hz, 350 Hz, …) ; les valeurs exactes se lisent graphiquement sur la figure 3 (image non OCRisée — limite signalée dans la revue).
+La hauteur de la raie à la fréquence $nf=50n$ Hz donne $\hat I_n$. On lit approximativement sur la figure 3 les valeurs suivantes.
+
+$$
+\begin{array}{c|rrrrrrr}
+n & 1 & 3 & 5 & 7 & 9 & 11 & 13\\
+nf\;(\mathrm{Hz}) & 50 & 150 & 250 & 350 & 450 & 550 & 650\\
+\hat I_n\;(\mathrm{A}) & 3{,}0 & 1{,}3 & 0{,}55 & 0{,}42 & 0{,}30 & 0{,}11 & 0{,}11
+\end{array}
+$$
 
 **Les harmoniques pairs sont nuls** ($\hat I_n = 0$ pour $n$ pair) : ils sont absents du spectre.
 
@@ -76,9 +100,11 @@ La symétrie de glissement $i(t) = -i(t - T/2)$, soit $i(t + T/2) = -i(t)$, s'é
 
 $$i(t+T/2) = \sum_{n\geq1} \hat I_n \cos(2\pi n f t + \varphi_n + n\pi) = \sum_{n\geq1} (-1)^n \hat I_n \cos(2\pi n f t + \varphi_n)$$
 
-L'égalité $i(t+T/2) = -i(t)$ impose $(-1)^n = -1$ pour tout $n$ tel que $\hat I_n \neq 0$, donc :
+Par orthogonalité des harmoniques de rangs différents, l'égalité $i(t+T/2) = -i(t)$ impose $(-1)^n = -1$ pour tout $n$ tel que $\hat I_n \neq 0$, donc :
 
 $$\boxed{\hat I_n = 0 \text{ pour tout } n \text{ pair}}$$
+
+**I.3 — Puissance moyenne fournie par le réseau.**
 
 ### Q6
 #### Solution
@@ -90,63 +116,71 @@ Seul le terme $n = 1$ est non nul, avec $\langle \cos(2\pi f t)\cos(2\pi f t+\va
 
 $$\boxed{P = \frac{\hat V \hat I_1}{2}\cos\varphi_1}$$
 
-**Commentaire** : seule la composante fondamentale du courant contribue à la puissance moyenne (puissance active) ; les harmoniques $n \geq 2$ ne créent que de la puissance déformante, de moyenne nulle.
+**Seule la composante fondamentale du courant contribue à la puissance active.** Pour chaque harmonique de rang $n\geq 2$, le produit de sa composante de courant par $v(t)$ a une moyenne nulle. Ces harmoniques augmentent cependant les pertes en ligne (Q10).
 
 ### Q7
 #### Solution
-Avec $\varphi_1 = 0$ :
+Avec $\varphi_1=0$ et $\hat I_1\simeq 3{,}0$ A d'après la Q4, on obtient
 
-$$P = \frac{\hat V \hat I_1}{2} = \frac{325}{2}\,\hat I_1$$
+$$\boxed{P = \frac{\hat V \hat I_1}{2} \simeq \frac{325 \times 3{,}0}{2}\,\mathrm{W} \simeq 4{,}9\times 10^2\,\mathrm{W}}$$
 
-$$\boxed{P \approx 162{,}5\; \hat I_1 \ \text{W} \quad (\hat I_1 \text{ en A, lu sur la figure 3})}$$
-
-(la valeur numérique complète dépend de $\hat I_1$, lu graphiquement sur la figure 3, image non OCRisée).
+**I.4 — Modélisation du réseau.**
 
 ### Q8
 #### Solution
-D'après le modèle de la figure 4, la maille du réseau donne $e(t) = v(t) + r\, i(t) + \lambda\, \frac{di}{dt}$. Pour enregistrer $e(t)$ avec un oscilloscope numérique : on mesure simultanément $v(t)$ sur la voie 1 (sonde aux bornes du réseau) et une image de $i(t)$ sur la voie 2 — tension $u_r = r\,i$ aux bornes du résistor $r$, ou sonde de courant — puis on utilise la fonction de calcul (« math ») de l'oscilloscope pour tracer :
+La loi des mailles du modèle de la figure 4 donne
 
-$$\boxed{e(t) = v(t) + r\, i(t) + \lambda\, \frac{di}{dt}}$$
+$$e(t) = v(t) + r\,i(t) + \lambda\,\frac{di}{dt}.$$
 
-(avec $\lambda \approx 0$ ensuite, cf. Q9 : $e \approx v + r i$).
+On relève la tension **à vide**, le pont de Graetz étant déconnecté. Le courant est alors nul en permanence, donc les deux chutes de tension internes s'annulent. L'oscilloscope numérique, muni d'une sonde différentielle adaptée à la tension du réseau, enregistre ainsi $\boxed{v_{\text{à vide}}(t)=e(t)}$.
 
 ### Q9
 #### Solution
-Sur la figure 5, les chronogrammes de $e(t) - v(t)$ et de $i(t)$ sont **en phase** (les maxima coïncident) et proportionnels : $e - v = r\, i$. Il n'apparaît pas de terme en quadrature avec $i$, qui serait la contribution $\lambda\, di/dt$ de la bobine. Donc, en première approximation :
+Les impulsions de $e-v$ et de $i$ sur la figure 5 ont sensiblement la même forme et leurs crêtes sont presque simultanées. Une contribution importante de $\lambda\,di/dt$ produirait des écarts surtout sur les fronts, de signes opposés à la montée et à la descente. En première approximation, on peut donc prendre **$\lambda\simeq 0$** et écrire $e-v\simeq ri$.
 
-$$\boxed{\lambda \approx 0}$$
+Vers $t=18{,}8$ ms, on lit environ $21$ V sur l'axe de gauche et $5{,}7$ A sur celui de droite. On en déduit
 
-On évalue alors $r$ comme le rapport des amplitudes lues sur la figure 5 :
+$$\boxed{r \simeq \frac{e-v}{i} \simeq \frac{21}{5{,}7}\,\Omega \simeq 3{,}7\,\Omega}$$
 
-$$\boxed{r = \frac{\text{amplitude de } e - v}{\text{amplitude de } i}}$$
-
-(valeurs lisibles sur la figure 5 uniquement, image non OCRisée — limite signalée dans la revue).
+**I.5 — Pertes en ligne.**
 
 ### Q10
 #### Solution
 La puissance moyenne fournie par la source $e(t)$ vaut $\langle e\, i\rangle$, d'où :
 
-$$P_{pertes} = \langle e\, i\rangle - P = \langle (v + r i + \lambda\, \tfrac{di}{dt})\, i\rangle - P = r\langle i^2\rangle + \lambda\left\langle \frac{d(i^2/2)}{dt}\right\rangle$$
+$$
+\begin{aligned}
+P_{pertes} &= \langle e\,i\rangle-P\\
+&= \left\langle \left(v+ri+\lambda\,\frac{di}{dt}\right)i\right\rangle-P\\
+&= r\langle i^2\rangle+\lambda\left\langle\frac{d(i^2/2)}{dt}\right\rangle.
+\end{aligned}
+$$
 
 Le second terme est nul en régime périodique, et $\langle v i\rangle = P$. Avec Parseval ($\langle i^2\rangle = \sum_{n\geq1} \hat I_n^2/2$, pas de composante continue) :
 
 $$\boxed{P_{pertes} = r\,\langle i^2\rangle = \frac{r}{2}\sum_{n\geq1} \hat I_n^2}$$
 
-**Obtention de 21 W** : on calcule $\frac{r}{2}\sum_n \hat I_n^2$ en sommant sur toutes les raies $\hat I_n$ lues à la Q4 sur la figure 3, avec $r$ évalué à la Q9 (figure 5) — les deux jeux de valeurs étant des images non OCRisées, la somme numérique n'est pas reproduite ici.
+En sommant les carrés des sept amplitudes lues à la Q4, on trouve environ $11{,}3\,\mathrm{A}^2$. Les autres raies étant négligées, la résistance estimée à la Q9 donne bien
+
+$$P_{pertes}\simeq \frac{3{,}7}{2}\times 11{,}3\,\mathrm{W}\simeq 21\,\mathrm{W}.$$
 
 ### Q11
 #### Solution
-Pour une puissance moyenne $P$ fixée, seul le fondamental du courant contribue : $P = \frac{\hat V \hat I_1}{2}\cos\varphi_1$. La valeur efficace au carré, $\langle i^2\rangle = \sum_n \hat I_n^2/2$, augmente avec tous les harmoniques. Les pertes en ligne étant $P_{pertes} = r\langle i^2\rangle$, un courant **sinusoïdal en phase** (un seul terme dans la somme, $\varphi_1 = 0$) minimise $\langle i^2\rangle$ à $P$ égale, donc minimise les pertes en ligne.
+Pour une puissance moyenne $P$ fixée, seul le fondamental du courant contribue : $P = \frac{\hat V \hat I_1}{2}\cos\varphi_1$. Ainsi $\hat I_1\geq 2P/\hat V$, avec égalité pour $\varphi_1=0$.
+
+La valeur efficace au carré, $\langle i^2\rangle = \sum_n \hat I_n^2/2$, augmente avec tous les harmoniques. Les pertes en ligne étant $P_{pertes} = r\langle i^2\rangle$, un courant **sinusoïdal en phase** (un seul terme dans la somme, $\varphi_1 = 0$) minimise $\langle i^2\rangle$ à $P$ égale, donc minimise les pertes en ligne.
 
 Si le courant était sinusoïdal en phase avec $v$, d'amplitude $\hat I = 2P/\hat V$ (car $P = \hat V\hat I/2$), les pertes deviendraient :
 
-$$P_{pertes,sin} = \frac{r\hat I^2}{2} = \frac{2 r P^2}{\hat V^2} = \frac{r}{2}\hat I_1^2 \quad \text{(avec } \varphi_1 = 0\text{)}$$
+$$P_{pertes,sin} = \frac{r\hat I^2}{2} = \frac{2rP^2}{\hat V^2}.$$
 
-Réduction relative :
+Avec $\varphi_1=0$ comme à la Q7, le courant sinusoïdal a pour amplitude $\hat I=\hat I_1\simeq 3{,}0$ A. Les pertes tombent à environ $16{,}7$ W. En utilisant les mêmes lectures pour les deux courants, la réduction relative vaut
 
-$$\boxed{\frac{P_{pertes} - P_{pertes,sin}}{P_{pertes}} = 1 - \frac{\hat I_1^2}{\sum_{n\geq1} \hat I_n^2}}$$
-
-soit, en pourcentage, $100\times\left(1 - \hat I_1^2/\sum_n \hat I_n^2\right)$ avec $P_{pertes} \simeq 21$ W et les $\hat I_n$ de la figure 3 (image non OCRisée — pourcentage non reproduit ici).
+$$
+\boxed{\frac{P_{pertes}-P_{pertes,sin}}{P_{pertes}}
+= 1-\frac{\hat I_1^2}{\sum_{n\geq 1}\hat I_n^2}
+\simeq 1-\frac{9}{11{,}3}\simeq 20\,\%}
+$$
 
 ## Partie II — Correcteur de facteur de puissance
 
@@ -158,9 +192,15 @@ Pour $t \in [0, \alpha T_H[$ : Tr fermé, donc $u_{Tr} = 0$. Maille d'entrée : 
 
 $$u_L(t) = U_0$$
 
-La diode est soumise à $u_D = u_{Tr} - U_{ch} = -U_{ch} < 0$ : elle est **bloquée** ($i_D = 0$) — sinon, si elle était passante, on aurait $u_D = 0$ donc $u_{Tr} = U_{ch} > 0$, contradictoire avec Tr fermé. Loi des nœuds au nœud A : $i_L = i_{Tr} + i_D$, donc :
+La diode est soumise à $u_D = u_{Tr} - U_{ch} = -U_{ch} < 0$ : elle est **bloquée** ($i_D = 0$) — sinon, si elle était passante, on aurait $u_D = 0$ donc $u_{Tr} = U_{ch} > 0$, contradictoire avec Tr fermé. Au point commun à la bobine, au transistor et à la diode, la loi des nœuds donne $i_L = i_{Tr} + i_D$. On obtient ainsi
 
-$$i_{Tr}(t) = i_L(t), \qquad i_D(t) = 0, \qquad u_D(t) = -U_{ch}$$
+$$
+\begin{aligned}
+i_{Tr}(t) &= i_L(t)\\
+i_D(t) &= 0\\
+u_D(t) &= -U_{ch}
+\end{aligned}
+$$
 
 et la bobine impose $L\frac{di_L}{dt} = u_L = U_0 > 0$ :
 
@@ -168,25 +208,64 @@ $$\boxed{i_L(t) = I_{min} + \frac{U_0}{L}\, t \ \text{(croissance linéaire)}}$$
 
 ### Q13
 #### Solution
-Pour $t \in [\alpha T_H, T_H]$ : Tr ouvert, donc $i_{Tr} = 0$. La continuité du courant dans la bobine ($i_L(\alpha T_H) = I_{max} > 0$) impose $i_D = i_L > 0$ : la diode est **passante** ($u_D = 0$) — si elle était bloquée, on aurait $i_L = i_{Tr} + i_D = 0$, impossible. Alors $u_{Tr} = U_{ch}$ et :
+Pour $t \in [\alpha T_H, T_H]$ : Tr ouvert, donc $i_{Tr} = 0$. La conduction continue ($i_L(\alpha T_H) = I_{max} > 0$) impose $i_D = i_L > 0$ : la diode est **passante** ($u_D = 0$) — si elle était bloquée, on aurait $i_L = i_{Tr} + i_D = 0$, impossible.
 
-$$u_L(t) = U_0 - U_{ch} < 0, \qquad u_D(t) = 0, \qquad i_{Tr}(t) = 0, \qquad i_D(t) = i_L(t)$$
+Alors $u_{Tr} = U_{ch}$ et :
+
+$$
+\begin{aligned}
+u_L(t) &= U_0 - U_{ch} < 0\\
+u_D(t) &= 0\\
+i_{Tr}(t) &= 0\\
+i_D(t) &= i_L(t)
+\end{aligned}
+$$
 
 $$\boxed{i_L(t) = I_{max} + \frac{U_0 - U_{ch}}{L}\,(t - \alpha T_H) \ \text{(décroissance linéaire)}}$$
 
 ### Q14
 #### Solution
-Allures sur une période $T_H$ :
+Allures sur une période $T_H$, avec $\alpha=1/2$ pour le tracé.
 
+```text
+               0   αTH  TH    → t
+               ┊    ┊    ┊
+uTr      Uch  ─┐    ┌────┐
+           0   └────┘    └─
+
+uD         0  ─┐    ┌────┐
+        −Uch   └────┘    └─
+
+uL        U0   ┌────┐    ┌─
+      U0−Uch  ─┘    └────┘
+
+iL      Imax        ●
+                   ╱ ╲
+                  ╱   ╲
+                 ╱     ╲
+                ╱       ╲
+        Imin   ●         ●
+           0   ···········
+
+iTr     Imax        ●
+                   ╱│
+                  ╱ │
+                 ╱  │
+                ╱   │
+        Imin   ●    │    ●
+           0  ─┘    └────┘
+
+iD      Imax        ●
+                    │╲
+                    │ ╲
+                    │  ╲
+                    │   ╲
+        Imin   ●    │    ●
+           0   └────┘    └─
+               0   αTH  TH    → t
 ```
-uTr :  0 sur [0,αTH[   puis  Uch sur [αTH,TH]     (créneau 0 / Uch)
-uD  : -Uch sur [0,αTH[  puis  0   sur [αTH,TH]    (créneau -Uch / 0)
-uL  :  U0 sur [0,αTH[   puis  U0-Uch (< 0)       (créneau U0 / U0-Uch)
-iL  :  dents de scie triangulaires entre Imin et Imax,
-       pente +U0/L sur [0,αTH[, pente (U0-Uch)/L sur [αTH,TH[
-iTr :  = iL sur [0,αTH[, puis 0
-iD  :  0 sur [0,αTH[, puis = iL
-```
+
+Les traits verticaux représentent les commutations. Le courant $i_L$ reste continu et strictement positif. Sa rampe montante, de pente $U_0/L$, passe dans le transistor. Sa rampe descendante, de pente $(U_0-U_{ch})/L$, passe dans la diode.
 
 ### Q15
 #### Solution
@@ -204,39 +283,51 @@ $$L = \frac{U_0\, \alpha\, T_H}{\Delta I} = \frac{80 \times 0{,}50 \times 1{,}0\
 
 $$\boxed{L = 8{,}0\times10^{-2}\ \text{H} = 80\ \text{mH}}$$
 
-**II.2 — Principe du correcteur et commande du transistor.** On remplace $U_0$ par le réseau + pont de Graetz (figure 7) ; on veut $i_L(t) \approx i_{L,cons}(t) = |\hat I \cos(2\pi f t)|$, avec $v_{iL,cons} = k\, i_{L,cons}$ et $v_{iL,mes} = k\, i_L$ ($k = 1{,}0$ V·A⁻¹). Loi de commande à hystérésis de paramètre $\Delta > 0$ ; $u_c = -V_{sat}$ → Tr passant, $u_c = +V_{sat}$ → Tr bloqué.
+**II.2 — Principe du correcteur et commande du transistor.** On remplace $U_0$ par le réseau + pont de Graetz (figure 7) ; on veut $i_L(t) \approx i_{L,cons}(t) = |\hat I \cos(2\pi f t)|$, avec $v_{iL,cons} = k\, i_{L,cons}$ et $v_{iL,mes} = k\, i_L$ ($k = 1{,}0$ V·A⁻¹).
+
+Loi de commande à hystérésis de paramètre $\Delta > 0$ ; $u_c = -V_{sat}$ → Tr passant, $u_c = +V_{sat}$ → Tr bloqué.
 
 ### Q17
 #### Solution
-Il faut deux des trois montages de la figure 8 : un **soustracteur** (ALI) qui forme $\varepsilon = v_{iL,mes} - v_{iL,cons}$, puis un **comparateur à hystérésis non inverseur** (trigger de Schmitt) qui délivre $u_c = +V_{sat}$ si $\varepsilon > \Delta$, $u_c = -V_{sat}$ si $\varepsilon < -\Delta$, et garde son état sinon. Ce comportement est exactement la loi de commande voulue ($+V_{sat}$ → Tr bloqué quand $v_{iL,mes} - v_{iL,cons} > \Delta$ ; $-V_{sat}$ → Tr passant quand $< -\Delta$).
+Le soustracteur du bas de la figure 8 reçoit $e_1=v_{iL,cons}$ et $e_2=v_{iL,mes}$. Sa sortie $\varepsilon=e_2-e_1$ alimente le **comparateur à hystérésis non inverseur** du haut.
 
-Avec le Schmitt réalisé par un pont diviseur $R_1$ (entrée $+$ vers la masse) / $R_2$ (contre-réaction sortie → entrée $+$), les seuils sont $\pm V_{sat}\frac{R_1}{R_1+R_2}$, d'où :
+L'entrée inverseuse est à la masse. L'entrée non inverseuse est reliée à $\varepsilon$ par $R_1$ et à la sortie $u_c$ par $R_2$. Au basculement, son potentiel passe par zéro. La loi des nœuds donne alors
 
-$$\boxed{\Delta = V_{sat}\,\frac{R_1}{R_1 + R_2}}$$
+$$\frac{\varepsilon}{R_1}+\frac{u_c}{R_2}=0.$$
 
-(les trois montages de la figure 8 étant une image non OCRisée, les rôles retenus — soustracteur et comparateur à hystérésis — sont ceux qu'impose la loi de commande ; les labels exacts des résistances se lisent sur la figure).
+En partant de $u_c=-V_{sat}$, la sortie bascule à $+V_{sat}$ quand $\varepsilon$ franchit $+\Delta$ en montant, ce qui bloque le transistor. En sens inverse, le franchissement de $-\Delta$ le rend passant. Entre les seuils, l'état est conservé, avec
+
+$$\boxed{\Delta=\frac{R_1}{R_2}V_{sat}}$$
+
+**II.3 — Mise en œuvre.**
 
 ### Q18
 #### Solution
-Sur la figure 9, $v(t)$ est sinusoïdale et $i(t)$ est un courant impulsionnel dont l'enveloppe suit $|\hat I\cos(2\pi f t)|$ (allure redressée) : le correcteur asservit la valeur moyenne du courant de ligne sur une sinusoïde redressée.
+Sur la figure 9, le courant de ligne $i(t)$ change de signe avec $v(t)$. Il oscille autour d'une sinusoïde de 50 Hz, sensiblement en phase avec la tension. C'est le courant $i_L$ du côté redressé qui suit la valeur absolue de cette sinusoïde.
 
-Le paramètre $\Delta$ se manifeste comme la **demi-largeur de la bande d'hystérésis** dans laquelle $v_{iL,mes}$ (donc $i_L$) oscille autour de $v_{iL,cons}$ : les commutations de Tr ont lieu quand $v_{iL,mes}$ sort de $[v_{iL,cons}-\Delta,\, v_{iL,cons}+\Delta]$. Comme $k = 1$ V/A, en courant la bande vaut $\pm\Delta/k = \pm\Delta$ A. La valeur de $\Delta_1$ se lit comme la demi-largeur verticale de l'ondulation de $i(t)$ sur la figure 9 (image non OCRisée — méthode donnée) :
+Les commutations maintiennent $i_L$ autour de sa consigne dans une bande de demi-largeur $\Delta/k$. Vers $20$ ms, la consigne varie peu et l'axe de droite donne un creux voisin de $2{,}3$ A et un sommet proche de $3{,}8$ A. Avec $k=1{,}0\,\mathrm{V/A}$, on estime
 
-$$\boxed{\Delta_1 = k \times \frac{\text{largeur de la bande d'ondulation de } i_L}{2}}$$
+$$\boxed{\Delta_1 \simeq k\,\frac{3{,}8-2{,}3}{2}\,\mathrm{A}\simeq 0{,}75\,\mathrm{V}}$$
 
 De la figure 9 à la figure 11, la bande se resserre : **le paramètre $\Delta$ diminue** (suivi plus fin de la consigne, au prix de commutations plus fréquentes).
 
 ### Q19
 #### Solution
-Le spectre en amplitude de $i(t)$ comporte : la raie fondamentale à 50 Hz (proche de la sinusoïde idéale visée) ; des **harmoniques de rang faible** (150 Hz, 250 Hz, … — partie « basses fréquences »), résidus de la poursuite imparfaite de la consigne ; et un **spectre de commutation** autour de la fréquence moyenne de commutation $f_{cm}$ et de ses harmoniques (partie « hautes fréquences »).
+**Basses fréquences.** La raie à 50 Hz domine et reste voisine de l'amplitude de consigne quand $\Delta$ diminue. Les éventuels harmoniques de bas rang restent faibles devant le fondamental.
 
-Quand $\Delta$ passe de $\Delta_1$ (figure 9) à $\Delta_3$ (figure 11), $\Delta$ diminue donc $f_{cm}$ augmente (figure 12) : les harmoniques de basses fréquences **diminuent** (meilleur suivi de la consigne), tandis que le contenu haute fréquence **augmente et s'étale** (commutations plus nombreuses et plus rapides).
+**Hautes fréquences.** Les oscillations dues aux commutations se superposent au fondamental. De la figure 9 à la figure 11, elles sont plus rapides et de plus faible amplitude, car leur excursion est de l'ordre de $2\Delta/k$. Le contenu spectral correspondant se déplace donc vers des fréquences plus élevées et son amplitude globale diminue.
 
 ### Q20
 #### Solution
-C'est le **slew rate** (vitesse maximale de balayage de la sortie, en V/µs) des ALI — ainsi que leur bande passante (produit gain-bande) — qui limite la rapidité de basculement du comparateur : en dessous d'une certaine valeur de $\Delta$, l'ALI ne peut plus suivre, ce qui borne la diminution de $\Delta$.
+La **vitesse limite de balayage** $S$ de l'ALI borne la variation de sa tension de sortie par unité de temps. Pour passer d'une saturation à l'autre, le comparateur met au moins $2V_{sat}/S$. Quand $\Delta$ diminue, les commutations se rapprochent et l'ALI finit par ne plus pouvoir suivre.
 
-**II.4 — Dissipation thermique dans le transistor.** Le transistor commute $K$ fois par période $T$, fréquence moyenne $f_{cm} = K/T$, fonction décroissante de $\Delta$ (figure 12). Pertes par conduction $P_{cond}$ (fonction du courant efficace) et par commutation $P_{com} = E_{on/off}\, f_{cm}$ (énergie $E_{on/off}$ à chaque commutation). Régression affine : $T_{dis} = a f_{cm} + b$ avec $a = 5{,}5$ °C·kHz⁻¹ et $b = 40$ °C ; précision ±1 °C. Données : $T_{air} = 20$ °C, $R_{th,Tr-dis} = 1{,}0$ SI, $R_{th,dis-air} = 4{,}0$ SI.
+**II.4 — Dissipation thermique dans le transistor.** Le transistor commute $K$ fois par période $T$, fréquence moyenne $f_{cm} = K/T$, fonction décroissante de $\Delta$ (figure 12).
+
+Pertes par conduction $P_{cond}$ (fonction du courant efficace) et par commutation $P_{com} = E_{on/off}\, f_{cm}$ (énergie $E_{on/off}$ à chaque commutation).
+
+Régression affine : $T_{dis} = a f_{cm} + b$ avec $a = 5{,}5$ °C·kHz⁻¹ et $b = 40$ °C ; précision ±1 °C.
+
+Données : $T_{air} = 20$ °C, $R_{th,Tr-dis} = 1{,}0$ SI, $R_{th,dis-air} = 4{,}0$ SI.
 
 ### Q21
 #### Solution
@@ -246,15 +337,12 @@ C'est le **slew rate** (vitesse maximale de balayage de la sortie, en V/µs) des
 #### Solution
 Schéma électrique équivalent (régime permanent) : une **source de courant** égale aux pertes totales $P_{cond} + E_{on/off}\, f_{cm}$ injectée au nœud « jonction » à la température $T_{Tr}$, relié à la surface du dissipateur ($T_{dis}$) par $R_{th,Tr-dis}$, elle-même reliée à l'air ambiant ($T_{air}$) par $R_{th,dis-air}$ :
 
-```
-        Pcond + Eon/off * fcm  (source de courant)
-                    │
-                   ┌┴──────────────────┐
-                  ─┴─ Rth,Tr-dis       │
-                   │                   │
-                  T_Tr                ─┴─ Rth,dis-air
-                                      │
-                                     T_dis ─── T_air (masse thermique)
+```text
+       T_Tr                 T_dis                 T_air
+        ●───[Rth,Tr-dis]──────●───[Rth,dis-air]─────●
+        │                                           │
+       (↑)  Pcond + Eon/off × fcm                   │
+        └───────────────────────────────────────────┘
 ```
 
 En régime permanent, le flux thermique traverse les deux résistances en série ; la surface du dissipateur vaut :
@@ -263,7 +351,9 @@ $$T_{dis} = T_{air} + R_{th,dis-air}\,(P_{cond} + E_{on/off}\, f_{cm})$$
 
 Par identification avec $T_{dis} = a f_{cm} + b$ :
 
-$$\boxed{a = R_{th,dis-air}\, E_{on/off}} \qquad \boxed{b = T_{air} + R_{th,dis-air}\, P_{cond}}$$
+$$\boxed{a = R_{th,dis-air}\,E_{on/off}}$$
+
+$$\boxed{b = T_{air} + R_{th,dis-air}\,P_{cond}}$$
 
 ($R_{th,Tr-dis}$ n'intervient que dans la température de jonction $T_{Tr} = T_{dis} + R_{th,Tr-dis}\,(P_{cond}+E_{on/off}f_{cm})$, pas dans $T_{dis}$.)
 
@@ -271,7 +361,13 @@ $$\boxed{a = R_{th,dis-air}\, E_{on/off}} \qquad \boxed{b = T_{air} + R_{th,dis-
 #### Solution
 Conversion : $a = 5{,}5$ °C/kHz $= 5{,}5\times10^{-3}$ °C/Hz. D'après Q22 :
 
-$$E_{on/off} = \frac{a}{R_{th,dis-air}} = \frac{5{,}5\times10^{-3}}{4{,}0} = 1{,}375\times10^{-3}\ \text{J}$$
+$$
+\begin{aligned}
+E_{on/off} &= \frac{a}{R_{th,dis-air}}\\
+ &= \frac{5{,}5\times10^{-3}}{4{,}0}\\
+ &= 1{,}375\times10^{-3}\ \text{J}
+\end{aligned}
+$$
 
 $$\boxed{E_{on/off} \approx 1{,}4\ \text{mJ} \text{ par commutation}}$$
 
@@ -295,7 +391,7 @@ $$\boxed{i(t) = \frac{\hat V}{R}\cos(2\pi f t)}$$
 
 ### Q26
 #### Solution
-Ordres de grandeur usuels pour un studio : radiateur électrique $\approx 1$ à $2$ kW (1000–2000 W) ; chauffe-eau $\approx 2$ à $3$ kW (1500–3000 W).
+Ordres de grandeur usuels pour un studio : radiateur électrique $\approx 1$ à $2$ kW (1000–2000 W) ; chauffe-eau $\approx 2$ à $3$ kW (2000–3000 W).
 
 ### Q27
 #### Solution
@@ -307,28 +403,34 @@ $$\boxed{3^4 = 81 \text{ combinaisons possibles}}$$
 #### Solution
 Si $x_1 = 0$ et $x_2 = 0$, la box et l'éclairage sont éteints : il ne reste que le radiateur et le chauffe-eau, qui sont **purement résistifs**. Le courant de ligne est alors déjà sinusoïdal et en phase avec $v(t)$, donc les pertes en ligne sont déjà à leur minimum ; activer le correcteur n'apporterait **aucun gain** sur les pertes en ligne, mais ajouterait les pertes dissipées dans le transistor Tr ($P_{cond}$ et pertes de commutation). Il est donc préférable de connecter l'installation directement au réseau :
 
-$$\boxed{\Delta_{opt} = -1 \text{ (correcteur désactivé) quand } x_1 = x_2 = 0}$$
+$$\boxed{\Delta_{opt} = -1 \text{ (correcteur désactivé)}}$$
 
 ### Q29
 #### Solution
-Pour $(x_1,x_2,x_3,x_4) = (2,2,2,2)$, tous les appareils fonctionnent au niveau maximal : la consommation est maximale et **dominée par les deux charges résistives** (radiateur et chauffe-eau à fond), la part impulsionnelle (box, éclairage) ne représentant qu'une faible fraction du courant total. Le gain relatif que le correcteur apporterait sur les pertes en ligne est alors faible, tandis que ses propres pertes dans Tr restent à payer : au total, les pertes sont plus faibles en désactivant le correcteur, d'où $\Delta_{opt} = -1$.
+Pour $(2,2,2,2)$, le radiateur et le chauffe-eau absorbent ensemble plusieurs kilowatts, contre $200+100=300$ W pour la box et l'éclairage (tableau 2). Les charges résistives dominent donc et le gain **relatif** sur les pertes en ligne est faible.
+
+La correction ne peut économiser que les pertes dues à la déformation et au déphasage du courant. Le correcteur doit traiter la puissance de toute l'installation. Le courant efficace dans le transistor augmente, ce qui accroît ses pertes de conduction. Le choix empirique **$\Delta_{opt}=-1$** du tableau 3 indique que les pertes du correcteur l'emportent ici sur l'économie réalisable.
+
+**III.2 — Contrôle du paramètre $\Delta$ avec un réseau de neurones.** Le tableau 3 fournit des paires entrée/sortie $(X_\ell, t_\ell)$ avec $X_\ell = (x_1,x_2,x_3,x_4)$ et $t_\ell = \Delta_{opt}$ ; $N = 9$ données d'entraînement, 5 données de test.
 
 ### Q30
 #### Solution
 Les appareils transmettent leur mode $x_i$ au contrôleur par une liaison de communication courte portée : par exemple **Wi-Fi, Bluetooth ou Zigbee** (liaison domotique sans fil), ou **CPL (courant porteur en ligne)** sur le câblage 230 V existant. Aucun détail technique n'étant exigé, toute proposition de protocole de communication entre objets connectés convient.
 
-**III.2 — Contrôle du paramètre $\Delta$ avec un réseau de neurones.** Le tableau 3 fournit des paires entrée/sortie $(X_\ell, t_\ell)$ avec $X_\ell = (x_1,x_2,x_3,x_4)$ et $t_\ell = \Delta_{opt}$ ; $N = 9$ données d'entraînement, 5 données de test.
-
 ### Q31
 #### Solution
 **Avantages** : le réseau de neurones apprend la relation $(x_1,\dots,x_4) \mapsto \Delta_{opt}$ directement à partir des données, sans modèle physique a priori ; une fois entraîné, l'inférence est très rapide (calcul matriciel), donc utilisable en temps réel ; il peut généraliser à des combinaisons non vues en entraînement.
-**Inconvénients** : c'est une « boîte noire » (résultat non interprétable physiquement) ; il lui faut des données d'entraînement fiables et assez nombreuses (ici seulement 9 sur 81 combinaisons) ; l'entraînement est itératif, coûteux, avec convergence vers un optimum local et réglage empirique du taux d'apprentissage ; risque de surapprentissage ; les prédictions sont approchées (exemple du sujet : $\Delta = 0{,}59$ V calculé au lieu de $\Delta_{opt} = 0{,}18$ V avant entraînement).
+**Inconvénients** : c'est une « boîte noire » (résultat non interprétable physiquement) ; il lui faut des données d'entraînement fiables et assez nombreuses (ici seulement 9 sur 81 combinaisons) ; l'entraînement est itératif, coûteux, avec risque de convergence vers un minimum local et réglage empirique du taux d'apprentissage ; risque de surapprentissage ; les prédictions sont approchées, comme le montre le cas de la box seule en veille (tableau 5).
 
 ### Q32
 #### Solution
 **Oui**, l'apprentissage supervisé est pertinent : le tableau 3 fournit exactement des paires (entrée $X_\ell$, cible $t_\ell = \Delta_{opt}$ connue) ; le réseau est entraîné à minimiser l'erreur quadratique $(t_\ell - \Delta_\ell)^2$ entre sa sortie et la cible — c'est le cadre classique de la **régression supervisée**. (Ce n'est ni du non-supervisé — les cibles sont connues — ni du renforcement.)
 
-**III.3 — Définition du perceptron.** Réseau 4–4–4–1 (figure 16) : entrée $X = (x_1,x_2,x_3,x_4)^T$, deux couches cachées de 4 neurones, sortie $\Delta$ (1 neurone). Notations : $w_{ij}$ poids entrée $j$ → neurone $i$, $b_i$ biais, $f$ activation sigmoïde $f(x) = \frac{1}{1+e^{-x}}$, appliquée à $\sum_j w_{ij}x_j + b_i$. Sortie globale : $\Delta = f(W_3\,(f(W_2\, f(W_1 X + B_1) + B_2) + b_3))$.
+**III.3 — Définition du perceptron.** Réseau 4–4–4–1 (figure 16) : entrée $X = (x_1,x_2,x_3,x_4)^T$, deux couches cachées de 4 neurones, sortie $\Delta$ (1 neurone).
+
+Notations : $w_{ij}$ poids entrée $j$ → neurone $i$, $b_i$ biais.
+
+La fonction d'activation est la sigmoïde $f(x) = \frac{1}{1+e^{-x}}$, appliquée à $\sum_j w_{ij}x_j + b_i$.
 
 ### Q33
 #### Solution
@@ -349,11 +451,22 @@ La couche 2 (4 neurones) reçoit la couche 1 (4 neurones) ; la couche de sortie 
 
 $$\boxed{W_2 : 4\times 4, \qquad W_3 : 1\times 4, \qquad B_2 : 4\times 1, \qquad b_3 : 1\times 1 \ \text{(scalaire)}}$$
 
+Le biais scalaire du dernier neurone s'ajoute **après** le produit par $W_3$, conformément à la figure 17. Il faut donc rectifier les parenthèses de la formule de la page 18 et lire
+
+$$\Delta=f\!\left(W_3 f\!\left(W_2 f(W_1X+B_1)+B_2\right)+b_3\right).$$
+
 ### Q35
 #### Solution
-La relation demandée est $y_i = x_i + b_i$ (chaque neurone de la première couche recopie son entrée) : $W_1$ est la **matrice identité** $4\times4$ :
+D'après la figure 17, $y_i=\sum_{j=1}^4 w_{ij}x_j+b_i$. La ligne $i$ contient donc les quatre poids qui relient les entrées au neurone $i$.
 
-$$W_1 = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}$$
+$$
+\boxed{W_1=\begin{pmatrix}
+w_{11}&w_{12}&w_{13}&w_{14}\\
+w_{21}&w_{22}&w_{23}&w_{24}\\
+w_{31}&w_{32}&w_{33}&w_{34}\\
+w_{41}&w_{42}&w_{43}&w_{44}
+\end{pmatrix}}
+$$
 
 ### Q36
 #### Solution
@@ -372,9 +485,14 @@ $$Y = WX = \begin{pmatrix} 0{,}2 \\ -0{,}3 \\ 0{,}3 \\ -0{,}75 \end{pmatrix}$$
 
 (chaque $y_i$ est le produit de la ligne $i$ de $W$ par $X$, par ex. $y_1 = 0{,}3\times0 + 0{,}2\times1 + 0{,}25\times0 - 0{,}04\times0 = 0{,}2$). Puis $A = f(Y)$ élément par élément :
 
-$$a_1 = \frac{1}{1+e^{-0{,}2}} \approx 0{,}550 \qquad a_2 = \frac{1}{1+e^{0{,}3}} \approx 0{,}426$$
-
-$$a_3 = \frac{1}{1+e^{-0{,}3}} \approx 0{,}574 \qquad a_4 = \frac{1}{1+e^{0{,}75}} \approx 0{,}321$$
+$$
+\begin{aligned}
+a_1 &= \frac{1}{1+e^{-0{,}2}} \approx 0{,}550\\
+a_2 &= \frac{1}{1+e^{0{,}3}} \approx 0{,}426\\
+a_3 &= \frac{1}{1+e^{-0{,}3}} \approx 0{,}574\\
+a_4 &= \frac{1}{1+e^{0{,}75}} \approx 0{,}321
+\end{aligned}
+$$
 
 $$\boxed{A = f(Y) \approx \begin{pmatrix} 0{,}550 \\ 0{,}426 \\ 0{,}574 \\ 0{,}321 \end{pmatrix}}$$
 
@@ -382,7 +500,7 @@ $$\boxed{A = f(Y) \approx \begin{pmatrix} 0{,}550 \\ 0{,}426 \\ 0{,}574 \\ 0{,}3
 
 ### Q38
 #### Solution
-Par la règle de la chaîne, avec $a_i = f(y_i)$ et $y_i = \sum_j w_{ij}x_j + b_i$ (donc $\frac{\partial a_i}{\partial w_{ij}} = f'(y_i)\, x_j$) :
+Pour $k\ne i$, la sortie $a_k$ ne dépend pas de $w_{ij}$. Seul le terme d'indice $i$ subsiste donc dans la somme de la règle de la chaîne donnée page 20. Comme $\partial y_i/\partial w_{ij}=x_j$, on a $\partial a_i/\partial w_{ij}=f'(y_i)x_j$, d'où
 
 $$\boxed{\frac{\partial L}{\partial w_{ij}} = \frac{\partial L}{\partial a_i}\, f'(y_i)\, x_j}$$
 
@@ -392,12 +510,22 @@ En notant $\odot$ le produit terme à terme, la relation matricielle s'écrit :
 
 $$\boxed{\frac{\partial L}{\partial W} = \left(\frac{\partial L}{\partial A} \odot f'(Y)\right) X^{T}}$$
 
-et comme $Y = WX + B$ :
+On remplace ensuite $Y$ par $WX+B$. Pour le biais, $\partial y_i/\partial b_i=1$ et les autres neurones sont indépendants de $b_i$, donc
 
-$$\boxed{\frac{\partial L}{\partial W} = \left(\frac{\partial L}{\partial A} \odot f'(WX+B)\right) X^{T}, \qquad \frac{\partial L}{\partial B} = \frac{\partial L}{\partial A} \odot f'(WX+B)}$$
+$$\boxed{\frac{\partial L}{\partial W} = \left(\frac{\partial L}{\partial A} \odot f'(WX+B)\right) X^{T}}$$
+
+$$\boxed{\frac{\partial L}{\partial B} = \frac{\partial L}{\partial A} \odot f'(WX+B)}$$
 
 ### Q40
 #### Solution
+Posons $G=E_a\odot f'(Y)$, avec $E_a=\partial L/\partial A$. Chaque $x_j$ intervient dans **tous** les $y_i$, avec $\partial y_i/\partial x_j=w_{ij}$. La règle de la chaîne donne donc
+
+$$\frac{\partial L}{\partial x_j}=\sum_i w_{ij}G_i.$$
+
+Avec les vecteurs colonnes de l'énoncé, la formule de la page 21 doit se lire $\boxed{E_X=W^T G}$. Seul le calcul de $G$ utilise un produit terme à terme. On calcule $E_X$ avec les poids **avant** leur mise à jour.
+
+Pour des vecteurs colonnes, `np.outer(G, X)` forme le tableau des produits $G_i x_j$, ce qui revient à écrire `np.dot(G, X.T)` avec les opérations de l’annexe 2.
+
 ```python
 def retropropagation_couche(X, W, B, Ea, alpha):
     Y  = np.dot(W, X) + B
@@ -414,15 +542,27 @@ def retropropagation_couche(X, W, B, Ea, alpha):
 
 ### Q41
 #### Solution
-La figure 19 montre que $L_{tot}$ décroît fortement puis atteint un **plateau** après environ 100 itérations : l'entraînement a convergé et l'écart est faible sur les 9 données d'entraînement. Le réseau est donc **capable de bien prédire $\Delta_{opt}$**, y compris qualitativement le cas $\Delta_{opt} = -1$ lorsque $x_1 = x_2 = 0$ ; sur les 5 données de test (tableau 5), la prédiction reste correcte mais **approchée**, avec des écarts ponctuels : la généralisation est limitée par le faible nombre de données d'entraînement (9 seulement, pour 81 combinaisons possibles). (Tableau 5 et figure 19 étant des images non OCRisées, l'analyse quantitative ligne par ligne n'est pas reproduite — limite signalée dans la revue.)
+La figure 19 montre un coût déjà proche de zéro après une quinzaine d'itérations sur les 100 effectuées. Sur les neuf exemples d'entraînement du tableau 5, l'écart absolu maximal vaut $0{,}039$.
+
+Sur les cinq exemples de test, les écarts absolus dans l'ordre du tableau sont respectivement $0{,}081$, $0{,}023$, $0{,}022$, $0{,}205$ et $0{,}008$. Si l'on interprète une sortie négative comme une désactivation, les cinq décisions sont correctes.
+
+Pour $(2,2,1,0)$, la prédiction de $0{,}412$ V est proche des $0{,}42$ V attendus.
+
+Pour $(1,0,0,0)$, le réseau propose seulement $0{,}015$ V au lieu de $0{,}22$ V, soit environ $93\,\%$ d'erreur. **Le réglage optimal n'est donc pas prédit de façon fiable dans tous les cas.**
+
+**Incohérence de l'énoncé.** La sigmoïde de sortie impose $0<\Delta<1$. Elle ne peut produire les valeurs négatives du tableau 5. Pour chacune des six cibles d'entraînement égales à $-1$, l'erreur quadratique serait supérieure à 1, d'où $L_{tot}>6/9$, en contradiction avec la figure 19. Il faudrait par exemple un décodage de la sortie ou une autre activation finale. Le sujet ne précise pas comment ces valeurs ont été obtenues.
 
 ### Q42
 #### Solution
-**Ni l'un ni l'autre** n'est le bon levier : augmenter le nombre d'itérations est inutile car la courbe de coût a déjà atteint son plateau (figure 19) — poursuivre risquerait surtout le surapprentissage ; augmenter le nombre de données de **test** n'améliore pas le modèle, ces données ne servant qu'à évaluer la généralisation, pas à apprendre. Pour améliorer les prédictions, il faut augmenter le **nombre de données d'entraînement** ($N = 9$ est faible devant les 81 combinaisons possibles).
+Des deux options, **seules des itérations supplémentaires peuvent modifier les poids et les biais**. Le plateau de la figure 19 laisse toutefois espérer peu de gain, avec un risque de surapprentissage. Ajouter des données de **test** permet de mieux évaluer la généralisation sans modifier le modèle.
+
+Pour améliorer les prédictions, il faudrait d'abord rendre la sortie compatible avec le code de désactivation (Q41), puis enrichir les **données d'entraînement**, qui couvrent seulement 9 des 81 combinaisons.
 
 ## Bilan
 
-- **Partie I (redresseur à capacité en tête)** : pont de Graetz → $u_{ch} = |v|$, période $T/2$ ; condensateur de filtrage si $RC \gg T/2$ ; spectre par FFT (`np.fft.rfft`, facteur $2/N$, fréquences $nF_e/N$) ; symétrie de glissement $i(t+T/2) = -i(t)$ → harmoniques pairs nuls ; puissance moyenne $P = \frac{\hat V \hat I_1}{2}\cos\varphi_1$ (seul le fondamental contribue) ; pertes en ligne $P_{pertes} = r\langle i^2\rangle = \frac{r}{2}\sum \hat I_n^2$, minimisées par un courant sinusoïdal en phase.
-- **Partie II (correcteur de facteur de puissance)** : hacheur survolteur en conduction continue → $U_{ch} = U_0/(1-\alpha)$, $\Delta I = U_0\alpha T_H/L$ ($L = 80$ mH) ; commande par hystérésis (soustracteur + Schmitt, $\Delta = V_{sat}R_1/(R_1+R_2)$) ; compromis $\Delta$ petit → meilleur facteur de puissance mais $f_{cm}$ grand ; pertes thermiques $T_{dis} = a f_{cm} + b$ avec $a = R_{th,dis-air}E_{on/off}$, $b = T_{air} + R_{th,dis-air}P_{cond}$ → $E_{on/off} \approx 1{,}4$ mJ, $P_{cond} = 5{,}0$ W.
-- **Partie III (réseau de neurones)** : perceptron 4–4–4–1, sigmoïde $f'(x) = f(x)(1-f(x))$, inférence $A = f(WX+B)$, rétropropagation $\frac{\partial L}{\partial W} = (\frac{\partial L}{\partial A}\odot f'(Y))X^T$, $\frac{\partial L}{\partial X} = W^T(\frac{\partial L}{\partial A}\odot f'(Y))$ ; apprentissage supervisé pertinent (paires entrée/cible connues), 9 données d'entraînement + 5 de test, coût quadratique décroissant (plateau atteint) ; pour améliorer : plus de données d'entraînement, pas plus d'itérations ni de test.
-- **Limites** : questions appuyées sur des images non OCRisées (figures 2, 3, 5, 8, 9–13, 15–19 ; tableaux 2, 3, 5) → méthode donnée et réponse déductible du texte ; lectures graphiques ($\hat I_n$, $r$, $\Delta_1$, tableau 5) non reproduites numériquement, signalées dans la revue.
+- **Partie I (redresseur à capacité en tête)** : pont de Graetz → $u_{ch} = |v|$, période $T/2$ ; condensateur de filtrage si $RC \gg T/2$ ; spectre par FFT (`np.fft.rfft`, facteur $2/N$, fréquences $nF_e/N$) ; symétrie de glissement $i(t+T/2) = -i(t)$ → harmoniques pairs nuls.
+  La puissance moyenne vaut $P = \frac{\hat V \hat I_1}{2}\cos\varphi_1$ (seul le fondamental contribue).
+  Les pertes en ligne valent $P_{pertes} = r\langle i^2\rangle = \frac{r}{2}\sum \hat I_n^2$ et sont minimisées par un courant sinusoïdal en phase.
+- **Partie II (correcteur de facteur de puissance)** : hacheur survolteur en conduction continue → $U_{ch} = U_0/(1-\alpha)$, $\Delta I = U_0\alpha T_H/L$ ($L = 80$ mH) ; commande par hystérésis (soustracteur + Schmitt non inverseur, $\Delta = V_{sat}R_1/R_2$) ; compromis $\Delta$ petit → meilleur facteur de puissance mais $f_{cm}$ grand.
+  Modèle thermique du dissipateur $T_{dis} = a f_{cm} + b$ avec $a = R_{th,dis-air}E_{on/off}$, $b = T_{air} + R_{th,dis-air}P_{cond}$ → $E_{on/off} \approx 1{,}4$ mJ, $P_{cond} = 5{,}0$ W.
+- **Partie III (réseau de neurones)** : perceptron 4–4–4–1, sigmoïde $f'(x) = f(x)(1-f(x))$, inférence $A = f(WX+B)$, rétropropagation $\frac{\partial L}{\partial W} = (\frac{\partial L}{\partial A}\odot f'(Y))X^T$, $\frac{\partial L}{\partial X} = W^T(\frac{\partial L}{\partial A}\odot f'(Y))$ ; apprentissage supervisé pertinent (paires entrée/cible connues), 9 données d'entraînement + 5 de test, coût quadratique décroissant (plateau atteint) ; la généralisation reste à vérifier sur davantage de cas et le codage de la sortie doit permettre la désactivation.

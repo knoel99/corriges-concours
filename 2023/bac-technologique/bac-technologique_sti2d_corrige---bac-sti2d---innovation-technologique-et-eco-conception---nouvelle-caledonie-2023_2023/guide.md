@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé - Bac STI2D - Innovation Technologique et Eco-Conception - Nouvelle Calédonie 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Innovation technologique et éco-conception, Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -107,7 +109,7 @@ $$r\simeq\frac{1\,950\,000-400\,000}{1\,950\,000}$$
 
 $$\boxed{r\simeq 79\,\%}$$
 
-La production de biométhane compense ensuite la consommation restante. Sur ce périmètre, la collecte est donc à énergie positive. Le gain total s’obtient en soustrayant le bilan multiflux du bilan classique.
+Le crédit d’énergie non renouvelable lié au biométhane dépasse la consommation du transport. Le gain total s’obtient en soustrayant le bilan multiflux du bilan classique.
 
 $$\Delta B=B_{\mathrm{classique}}-B_{\mathrm{multiflux}}$$
 
@@ -459,7 +461,7 @@ Pour un tarif $t$ de 0,19 € par kWh, la recette annuelle $G$ est
 
 $$G=E_{\mathrm{an}}t$$
 
-$$G=48\,575\times0{,}19\ \text{euros}$$
+$$G=48\,575\times0{,}19\ \text{euros par an}$$
 
 $$\boxed{G=9\,229{,}25\ \text{euros par an}}$$
 
@@ -493,7 +495,7 @@ $$\boxed{m_{\mathrm{CO_2}}=3\,886\ \mathrm{kg}}$$
 L’économie sur une année est donc de **3,886 t de CO₂**, soit environ **3,89 t**.
 
 > [!METHODE]
-> Faire un contrôle avec 50 000 kWh. Ce volume donnerait exactement 4 t de CO₂ au facteur imposé. La production du DT8 est légèrement inférieure, le résultat doit donc être juste en dessous de 4 t.
+> Faire un contrôle avec 50 000 kWh. Cette quantité d’énergie donnerait exactement 4 t de CO₂ au facteur imposé. La production du DT8 est légèrement inférieure, le résultat doit donc être juste en dessous de 4 t.
 
 ### Q4.4
 > [!INDICATION]
@@ -588,10 +590,10 @@ Le fond de l’auge subit le frottement de la vis et celui des sacs. Une dureté
 
 ### QA.4
 > [!INDICATION]
-> Identifier la grandeur et l’unité en haut de chaque légende. Relever séparément la limite d’élasticité et les valeurs visées par les flèches.
+> Identifier la grandeur et l’unité de chaque légende. Lire les maxima en haut des échelles et repérer à part la limite d’élasticité du matériau.
 
 > [!INDICATION]
-> Vérifier deux conditions indépendantes. Si les nuances de gris prêtent à discussion, tester aussi la valeur la plus élevée de chaque échelle.
+> Vérifier deux conditions indépendantes. Comparer chaque maximum au seuil qui lui correspond.
 
 #### Solution
 
@@ -601,18 +603,15 @@ La flèche sous la légende du DTS3 donne
 
 $$\boxed{R_e=1{,}724\times10^8\ \mathrm{N\cdot m^{-2}}}$$
 
-La lecture des zones fléchées fournit les estimations suivantes pour les maxima de contrainte et de déplacement.
-
-- **Contrainte, DTS3** — $1{,}563\times10^7\ \mathrm{N\cdot m^{-2}}$ pour une limite de $1{,}724\times10^8\ \mathrm{N\cdot m^{-2}}$.
-- **Déplacement, DTS4** — $4{,}926\times10^{-1}\ \mathrm{mm}$ pour une limite de 2 mm.
-
-En mégapascals, la première comparaison porte sur 15,63 MPa pour une limite de 172,4 MPa. La seconde porte sur 0,4926 mm pour 2 mm autorisés. Les deux critères sont satisfaits dans les zones indiquées.
-
-Les échelles s’étendent au-delà des valeurs pointées. Pour vérifier la structure entière sans supposer que le centre des zones repérées donne le maximum absolu, on compare aussi les valeurs en haut des échelles aux seuils.
+Les maxima affichés par la simulation se lisent en haut des échelles. La contrainte de von Mises atteint environ 20,83 MPa sur le DTS3, pour une limite de 172,4 MPa.
 
 $$2{,}083\times10^7\ \mathrm{N\cdot m^{-2}}<1{,}724\times10^8\ \mathrm{N\cdot m^{-2}}$$
 
-$$0{,}657\ \mathrm{mm}<2\ \mathrm{mm}$$
+Le déplacement atteint environ 0,6568 mm sur le DTS4, pour une limite de 2 mm.
+
+$$0{,}6568\ \mathrm{mm}<2\ \mathrm{mm}$$
+
+Les flèches relient les zones entourées à des plages de valeurs sur les échelles. Les repères de 15,63 MPa et 0,4926 mm repris dans le corrigé officiel se situent dans ces plages.
 
 **La résistance et la rigidité de l’auge sont suffisantes pour le chargement simulé. Sa forme peut être conservée.**
 
@@ -699,7 +698,7 @@ $$\omega=\frac{2\pi\times37}{60}\ \mathrm{rad\cdot s^{-1}}$$
 
 $$\boxed{\omega\simeq 3{,}87\ \mathrm{rad\cdot s^{-1}}}$$
 
-**Lecture du DRS2.** Placer 3,87 entre les graduations 3,5 et 4 de l’axe horizontal. Monter verticalement jusqu’à la droite, puis rejoindre horizontalement l’axe des vitesses. On lit une avance d’**environ 0,30 m/s**.
+**Lecture du DRS2.** Placer 3,87 entre les graduations 3,5 et 4 de l’axe horizontal. Monter verticalement jusqu’à la droite, puis rejoindre horizontalement l’axe des vitesses. On lit une avance d’**environ 0,29 m/s**.
 
 **Contrôle par le pas.** La vis fait avancer les sacs d’un pas $p$ par tour dans le modèle du DTS6. On convertit les 510 mm du pas en 0,510 m. Pour un radian, la valeur absolue du facteur de transformation vaut
 
@@ -719,7 +718,7 @@ $$v=\frac{0{,}510\times37}{60}\ \mathrm{m\cdot s^{-1}}$$
 
 $$\boxed{v=0{,}3145\ \mathrm{m\cdot s^{-1}}}$$
 
-On inscrit donc **environ 0,31 m/s** dans la colonne A du DRS3. La précision supplémentaire vient du calcul. La vitesse d’avance désigne celle communiquée aux sacs par la vis, dont l’arbre reste fixe en position axiale.
+La pente de la droite du DRS2 donne une avance inférieure d’environ 0,02 m/s à celle obtenue avec le pas du DTS9. On inscrit la valeur calculée, **environ 0,31 m/s**, dans la colonne A du DRS3. La vitesse d’avance désigne celle communiquée aux sacs par la vis, dont l’arbre reste fixe en position axiale.
 
 > [!METHODE]
 > Le pas donne des mètres par tour, tandis que le facteur de transformation donne des mètres par radian. Associer au premier des tours par seconde et au second des radians par seconde. Les deux calculs doivent aboutir à la même avance.
@@ -758,7 +757,7 @@ Vitesse d’avance    0,31 m/s  ≈       0,3145 m/s  Oui
 Couple sur la vis  1 800 N·m  <        2 407 N·m  Oui
 ```
 
-Le modèle 1 est **adapté en vitesse et en couple**. Sa réserve de couple est voisine de 600 N·m. En revanche, l’écart relatif au minimum d’avance de la partie commune est faible.
+D’après le calcul et le DTS9, le modèle 1 est **adapté en vitesse et en couple**. Sa réserve de couple est voisine de 600 N·m. En revanche, l’écart relatif au minimum d’avance de la partie commune est faible.
 
 $$r_v=\frac{v_1-v_{\min}}{v_{\min}}$$
 
@@ -783,7 +782,7 @@ Le calcul idéal ne prend en compte que l’effet de la pesanteur sur les sacs. 
 - **Les sacs glissent dans l’auge et contre les spires.** Les frottements s’opposent au déplacement et le glissement peut réduire l’avance effective par tour.
 - **La vis possède une inertie de rotation.** Au démarrage, il faut accélérer la spirale et mettre les sacs en mouvement. Le couple demandé peut alors dépasser celui du régime établi.
 
-Ces effets expliquent **la réserve de couple prévue sur le modèle 1**. Leur quantification demanderait des données de frottement et de démarrage supplémentaires.
+Ces effets peuvent expliquer **la réserve de couple du modèle 1**. Leur quantification demanderait des données de frottement et de démarrage supplémentaires.
 
 ## Bilan
 

@@ -4,11 +4,15 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **L’énoncé de l’oral d’option manque.** La notice de la session 2024 indique que le sommaire de l’ENS-PSL annonce les sujets et le rapport sans donner de lien direct vers ces documents. Elle ne reproduit aucune consigne ni aucun support.
 
-Le repère Q1 désigne ici l’exposé en anglais. La notice ne précise ni le nombre ni la numérotation des sujets proposés.
+L’oral d’option consiste en une explication de texte en anglais suivie d’un entretien avec le jury. L’épreuve est sans programme spécifique, de coefficient 3, avec 1 h 30 de préparation et 30 minutes de passage au total. [Arrêté du 3 novembre 2022, art. 4, II, 7.3](https://www.enseignementsup-recherche.gouv.fr/fr/bo/22/Hebdo44/ESRS2231918A.htm).
+
+Le repère Q1 désigne ici l’explication de texte. La notice ne précise ni le nombre ni la numérotation des sujets proposés.
 
 ## Exposé en anglais
 

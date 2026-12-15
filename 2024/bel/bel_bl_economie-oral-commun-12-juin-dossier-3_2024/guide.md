@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Le dossier 3 du 12 juin 2024 est absent de la source disponible.** Le calendrier identifie le tirage. La notice signale une erreur HTTP 404 pour le PDF et ne reproduit ni la question ni les documents. Les indications qui suivent servent à préparer l’oral commun d’économie. Elles ne permettent pas de reconstituer le thème de ce tirage.
@@ -16,16 +18,18 @@ Le candidat dispose de **1 h 30 de préparation** pour traiter une question à p
 > Relire le libellé avant de parcourir les documents. Quels mots déterminent ce qu’il faudra avoir démontré à la fin de l’exposé ?
 
 > [!INDICATION]
-> Pour chaque pièce, relever une observation utilisable à l’oral et chercher ce qui manquerait pour l’interpréter. Une autre pièce apporte-t-elle cette précision ?
+> Pour chaque document qui renseigne la question, relever un élément utilisable à l’oral et chercher ce qui manquerait pour l’interpréter. Une autre pièce apporte-t-elle cette précision ?
 
 #### Solution
 
 | Temps de préparation proposé | Travail au brouillon |
 |---|---|
 | 10 min | Recopier le libellé. Définir les termes décisifs et repérer les agents, la période et le champ géographique lorsqu’ils sont précisés. |
-| 30 min | Pour chaque document, relever la source, la date, le champ et le constat principal. Lire chaque chiffre retenu dans une phrase avec son unité. Pour une proportion, préciser sur quel ensemble elle est calculée. |
+| 30 min | Pour chaque document à analyser, relever la source, la date, le champ et le constat principal. Lire chaque chiffre retenu dans une phrase avec son unité. Pour une proportion, préciser sur quel ensemble elle est calculée. |
 | 30 min | Rapprocher les constats qui appellent une explication commune. Préciser le mécanisme économique envisagé et chercher dans le dossier un élément qui en limite la portée. |
-| 20 min | Formuler la réponse en une phrase, préparer l’introduction et les transitions, puis vérifier que chaque pièce a été exploitée. Réserver une objection pour s’entraîner à l’entretien. |
+| 20 min | Formuler la réponse en une phrase, préparer l’introduction et les transitions, puis vérifier que tous les documents à analyser ont été mobilisés. Réserver une objection pour s’entraîner à l’entretien. |
+
+Le jury dispense de commenter pour elles-mêmes les illustrations qui servent uniquement d’appui visuel.
 
 Pour ouvrir l’exposé, partir d’un fait précis dont l’explication pose problème. Définir les termes qui permettent de comprendre cette difficulté, puis énoncer la question à résoudre. Dans le développement, expliquer **qui prend quelle décision, sous quelle contrainte et avec quel effet attendu**. Confronter cette prédiction à une observation du dossier. La conclusion reprend les termes de la question et indique dans quelles conditions la réponse tient.
 
@@ -56,7 +60,7 @@ $$
 R_1-R_0 = (p_1-p_0)(r_A-r_B)
 $$
 
-Si le taux est plus élevé dans le groupe A et que son poids augmente, le produit est positif. **Le taux d’ensemble augmente alors que le taux de chaque groupe reste inchangé.** Pour apprécier le rôle de la composition lorsque les taux des groupes varient aussi, on peut recalculer le taux final avec les poids de la date initiale. Cette comparaison exige des catégories définies de la même façon aux deux dates.
+Si le taux est plus élevé dans le groupe A et que son poids augmente, le produit est positif. **Le taux d’ensemble augmente alors que le taux de chaque groupe reste inchangé.** Pour apprécier le rôle de la composition lorsque les taux des groupes varient aussi, on peut recalculer le taux final avec les poids de la date initiale. Soustraire ce taux recalculé au taux final observé donne l’écart dû au changement des poids, à taux des groupes fixés à leurs valeurs finales. Cette comparaison exige des catégories définies de la même façon aux deux dates.
 
 > [!PIEGE]
 > Même à composition constante, une évolution ne suffit pas à prouver l’effet d’une mesure. Il faudrait pouvoir estimer ce qui se serait passé en son absence. C’est le rôle du **contrefactuel**.

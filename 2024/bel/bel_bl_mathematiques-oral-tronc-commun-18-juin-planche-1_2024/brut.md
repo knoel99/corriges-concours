@@ -4,16 +4,26 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve orale de mathématiques du concours 2024 d'entrée à l'ENS Paris, voie B/L (banque d'épreuves littéraires), planche 1 du mardi 18 juin 2024. Le candidat traite **les deux exercices** et les présente tous deux, dans l'ordre de son choix : 90 minutes de préparation, puis une interrogation d'environ 30 minutes (présentation des résultats sans intervention du jury, interrompue au bout de 15 minutes, puis échange avec le jury).
+Épreuve orale de mathématiques du concours 2024 d'entrée à l'ENS Paris, voie B/L, planche 1 du mardi 18 juin 2024. Le candidat traite **les deux exercices** et les présente tous deux, dans l'ordre de son choix : 90 minutes de préparation, puis une interrogation d'environ 30 minutes (présentation des résultats sans intervention du jury, interrompue au bout de 15 minutes, puis échange avec le jury).
 
-- **Exercice 1 — Analyse** : étude de $F(x) = \int_0^x \frac{dt}{\sqrt{1+t^4}}$ sur $[0,+\infty[$ — dérivabilité et monotonie sans calculer $F$ (Q1), majoration par $F(1)+1$ et limite finie $\ell$ en $+\infty$ (Q2), valeur $\ell = 2F(1)$ (Q3), puis encadrement de $F(1)$ par les sommes de Riemann $s_n$ et $S_n$ de $f(t) = 1/\sqrt{1+t^4}$ sur $[0,1]$ (Q4, Q5).
-- **Exercice 2 — Algèbre linéaire et probabilités** : $X$ matrice colonne $(X_1,\dots,X_n)$ de variables aléatoires réelles indépendantes, d'espérance nulle et de variance $\sigma^2$ ; $P$ matrice, dans la base canonique de $\mathbb{R}^n$, de la projection orthogonale sur un sous-espace $H$ de dimension $k$ — on calcule $E[(PX)_i]$ (Q6), $E[\|X\|^2]$ (Q7), on vérifie ${}^tP = P = P^2$ et $\operatorname{tr}(P) = k$ (Q8), on établit $\|PX\|^2 = {}^tX P X$ et $E[\|PX\|^2]$ (Q9), puis $E[\|(I-P)X\|^2]$ par Pythagore (Q10).
+- **Exercice 1 — Analyse** : étude de $F(x) = \int_0^x \frac{dt}{\sqrt{1+t^4}}$ sur $[0,+\infty[$.
+
+  Dérivabilité et monotonie sans calculer $F$ (Q1), majoration par $F(1)+1$ et limite finie $\ell$ en $+\infty$ (Q2), valeur $\ell = 2F(1)$ (Q3).
+
+  On encadre ensuite $F(1)$ par les sommes de Riemann $s_n$ et $S_n$ de $f(t) = 1/\sqrt{1+t^4}$ sur $[0,1]$ (Q4, Q5).
+- **Exercice 2 — Algèbre linéaire et probabilités** : la matrice colonne $X={}^t(X_1,\dots,X_n)$ est formée de variables aléatoires réelles indépendantes, d'espérance nulle et de variance $\sigma^2$.
+
+  $P$ est la matrice, dans la base canonique de $\mathbb{R}^n$, de la projection orthogonale sur un sous-espace $H$ de dimension $k$.
+
+  On calcule $E[(PX)_i]$ (Q6), $E[\|X\|^2]$ (Q7), on vérifie ${}^tP = P = P^2$ et $\operatorname{tr}(P) = k$ (Q8).
+
+  On établit $\|PX\|^2 = {}^tX P X$ et $E[\|PX\|^2]$ (Q9), puis $E[\|(I-P)X\|^2]$ par Pythagore (Q10).
 
 **Notions mobilisées** : théorème fondamental de l'analyse, comparaison d'intégrales, changement de variable, limite monotone, sommes de Riemann (sommes de Darboux d'une fonction monotone) ; linéarité de l'espérance, variance, indépendance, matrice d'une projection orthogonale dans une base orthonormée, trace, identité de Pythagore.
-
-**Limite de la source** : dans l'extraction texte du sujet, la matrice colonne $X$, la norme $\|X\|$, la transposée ${}^tP$ et le symbole de la limite $\ell$ sont partiellement illisibles ; la méthode et les réponses restent déductibles du texte. Cette limite est signalée en détail dans la revue.
 
 ## Exercice 1 — Fonction $F$ et sommes de Riemann
 
@@ -21,7 +31,7 @@
 
 #### Solution
 
-Posons $f(t) = \frac{1}{\sqrt{1+t^4}}$. La fonction $f$ est continue et strictement positive sur $[0,+\infty[$. D'après le théorème fondamental de l'analyse, $F$ est de classe $C^1$ sur $[0,+\infty[$ et :
+Posons $f(t) = \frac{1}{\sqrt{1+t^4}}$. La fonction $f$ est continue et strictement positive sur $[0,+\infty[$. D'après le théorème fondamental de l'analyse, $F$ est de classe $C^1$ sur $[0,+\infty[$. En zéro, la dérivée s'entend à droite. On a
 
 $$F'(x) = f(x) = \frac{1}{\sqrt{1+x^4}}$$
 
@@ -43,9 +53,14 @@ $$F(x) = F(1) + \int_1^x f(t)\,dt \le F(1) + \int_1^x \frac{dt}{t^2}$$
 
 Or :
 
-$$\int_1^x \frac{dt}{t^2} = \left[-\frac{1}{t}\right]_1^x = 1 - \frac{1}{x} \le 1$$
+$$\begin{aligned}
+\int_1^x \frac{dt}{t^2} &= \left[-\frac{1}{t}\right]_1^x \\
+&= 1 - \frac{1}{x} \le 1.
+\end{aligned}$$
 
-Donc $F(x) \le F(1)+1$ pour tout $x \ge 1$. Pour $0 \le x \le 1$, la croissance de $F$ (Q1) donne $F(x) \le F(1) \le F(1)+1$. Ainsi, $F$ est majorée par $F(1)+1$ sur $[0,+\infty[$. Étant croissante et majorée, $F$ admet une limite finie en $+\infty$ :
+Donc $F(x) \le F(1)+1$ pour tout $x \ge 1$. Pour $0 \le x \le 1$, la croissance de $F$ (Q1) donne $F(x) \le F(1) \le F(1)+1$.
+
+Ainsi, $F$ est majorée par $F(1)+1$ sur $[0,+\infty[$. Étant croissante et majorée, $F$ admet une limite finie en $+\infty$ :
 
 $$\boxed{\ell = \lim_{x\to+\infty} F(x) \in \mathbb{R}}$$
 
@@ -55,11 +70,11 @@ avec $\ell \le F(1)+1$.
 
 #### Solution
 
-Par définition de $\ell$ comme limite de $F$ :
+Pour $x>1$, écrivons
 
-$$\ell = \int_0^{+\infty} f(t)\,dt = F(1) + \int_1^{+\infty} \frac{dt}{\sqrt{1+t^4}}$$
+$$F(x)-F(1)=\int_1^x f(t)\,dt.$$
 
-Dans l'intégrale sur $[1,+\infty[$, posons $t = \frac{1}{u}$, c'est-à-dire $dt = -\frac{du}{u^2}$. Pour $u > 0$ :
+Sur ce segment, posons $t = \frac{1}{u}$, donc $dt = -\frac{du}{u^2}$. Pour $u > 0$,
 
 $$\sqrt{1+t^4} = \sqrt{1+\frac{1}{u^4}} = \frac{\sqrt{1+u^4}}{u^2}$$
 
@@ -67,11 +82,14 @@ d'où :
 
 $$\frac{dt}{\sqrt{1+t^4}} = -\frac{du}{\sqrt{1+u^4}}$$
 
-Les bornes se lisent $t = 1 \leftrightarrow u = 1$ et $t \to +\infty \leftrightarrow u \to 0^+$, donc :
+Quand $t$ va de $1$ à $x$, $u$ décroît de $1$ à $1/x$. Le signe moins permet d'inverser les bornes.
 
-$$\int_1^{+\infty} \frac{dt}{\sqrt{1+t^4}} = \int_0^1 \frac{du}{\sqrt{1+u^4}} = F(1)$$
+$$\begin{aligned}
+F(x)-F(1) &= \int_{1/x}^1 \frac{du}{\sqrt{1+u^4}} \\
+           &= F(1)-F(1/x).
+\end{aligned}$$
 
-Finalement :
+Quand $x\to+\infty$, la continuité de $F$ en zéro donne $F(1/x)\to F(0)=0$. On obtient donc $\ell-F(1)=F(1)$.
 
 $$\boxed{\ell = F(1) + F(1) = 2F(1)}$$
 
@@ -101,11 +119,14 @@ $$\boxed{s_n \le F(1) \le S_n}$$
 
 Les deux sommes ne diffèrent que par leurs termes extrêmes :
 
-$$S_n - s_n = \frac{1}{n}\left(\sum_{k=0}^{n-1} f\left(\frac{k}{n}\right) - \sum_{k=1}^{n} f\left(\frac{k}{n}\right)\right)$$
+$$\begin{aligned}
+S_n-s_n &= \frac{1}{n}\left(\sum_{k=0}^{n-1} f\left(\frac{k}{n}\right) - \sum_{k=1}^{n} f\left(\frac{k}{n}\right)\right) \\
+        &= \frac{f(0)-f(1)}{n}.
+\end{aligned}$$
 
 Comme $f(0) = 1$ et $f(1) = \frac{1}{\sqrt{2}}$ :
 
-$$\boxed{S_n - s_n = \frac{f(0)-f(1)}{n} = \frac{1}{n}\left(1 - \frac{1}{\sqrt{2}}\right)}$$
+$$\boxed{S_n - s_n = \frac{1}{n}\left(1 - \frac{1}{\sqrt{2}}\right)}$$
 
 ## Exercice 2 — Projection orthogonale et espérances
 
@@ -137,19 +158,32 @@ $$E[X_i^2] = \operatorname{Var}(X_i) + E[X_i]^2 = \sigma^2$$
 
 Par linéarité de l'espérance :
 
-$$\boxed{E[\|X\|^2] = \sum_{i=1}^n E[X_i^2] = n\sigma^2}$$
+$$\boxed{\begin{aligned}
+E[\|X\|^2] &= \sum_{i=1}^n E[X_i^2] \\
+           &= n\sigma^2.
+\end{aligned}}$$
 
 ### Q8 — Exercice 2.(3a) : ${}^tP = P = P^2$, trace de $P$
 
 #### Solution
 
-Notons $p$ la projection orthogonale sur $H$. Elle vérifie $p \circ p = p$ et est autoadjointe : $\langle p(x), y \rangle = \langle x, p(y) \rangle$ pour tous $x, y$. Comme la base canonique de $\mathbb{R}^n$ est orthonormée, sa matrice $P$ vérifie donc :
+Soit $(u_1,\dots,u_k)$ une base orthonormée de $H$. Notons $U$ la matrice dont les colonnes sont ces vecteurs. Leur orthonormalité donne ${}^tU U=I_k$.
 
-$$P^2 = P$$
+Pour tout $x\in\mathbb R^n$, la formule de projection orthogonale donne
 
-$${}^tP = P$$
+$$\begin{aligned}
+Px &= \sum_{j=1}^k \langle u_j,x\rangle u_j \\
+   &= U\,{}^tU x.
+\end{aligned}$$
 
-Les valeurs propres de $P$ sont $1$ sur $H$ (dimension $k$) et $0$ sur $H^\perp$ (dimension $n-k$) ; la trace, invariante par changement de base, vaut la somme des valeurs propres :
+Ainsi $P=U\,{}^tU$, d'où
+
+$$\begin{aligned}
+{}^tP &= U\,{}^tU = P,\\
+P^2 &= U({}^tU U){}^tU = P.
+\end{aligned}$$
+
+La trace d'un produit est inchangée quand on permute les deux facteurs. On obtient donc $\operatorname{tr}(P)=\operatorname{tr}({}^tU U)=\operatorname{tr}(I_k)$, y compris lorsque $k=n$.
 
 $$\boxed{\operatorname{tr}(P) = k}$$
 
@@ -165,17 +199,19 @@ Avec ${}^tP = P$ et $P^2 = P$ (Q8) :
 
 $$\boxed{\|PX\|^2 = {}^tX P X}$$
 
-En développant le produit matriciel :
+On développe le produit matriciel, puis on applique la linéarité de l'espérance.
 
-$${}^tX P X = \sum_{i=1}^n \sum_{j=1}^n P_{ij} X_i X_j$$
-
-Par linéarité de l'espérance :
-
-$$E[\|PX\|^2] = \sum_{i=1}^n \sum_{j=1}^n P_{ij}\,E[X_i X_j]$$
+$$\begin{aligned}
+{}^tX P X &= \sum_{i=1}^n \sum_{j=1}^n P_{ij} X_i X_j, \\
+E[\|PX\|^2] &= \sum_{i=1}^n \sum_{j=1}^n P_{ij}\,E[X_i X_j].
+\end{aligned}$$
 
 Pour $i \ne j$, l'indépendance donne $E[X_iX_j] = E[X_i]E[X_j] = 0$ ; pour $i = j$, $E[X_i^2] = \sigma^2$ (Q7). Il reste :
 
-$$E[\|PX\|^2] = \sigma^2 \sum_{i=1}^n P_{ii} = \sigma^2 \operatorname{tr}(P)$$
+$$\begin{aligned}
+E[\|PX\|^2] &= \sigma^2 \sum_{i=1}^n P_{ii} \\
+            &= \sigma^2 \operatorname{tr}(P).
+\end{aligned}$$
 
 $$\boxed{E[\|PX\|^2] = k\sigma^2}$$
 
@@ -199,6 +235,15 @@ $$\boxed{E[\|(I-P)X\|^2] = (n-k)\sigma^2}$$
 
 ## Bilan
 
-- **Exercice 1** : pour étudier $F(x) = \int_0^x f$ sans la calculer, on dérive (théorème fondamental : $F' = f > 0$, donc $F$ strictement croissante) puis on majore $f$ par une fonction intégrable en $+\infty$ ($f(t) \le 1/t^2$ pour $t \ge 1$), ce qui majore $F$ par $F(1)+1$ et donne la limite finie $\ell$ (limite monotone). Le changement de variable $t = 1/u$ échange $[0,1]$ et $[1,+\infty[$ car $\frac{dt}{\sqrt{1+t^4}} = -\frac{du}{\sqrt{1+u^4}}$, d'où $\ell = 2F(1)$. Enfin, $f$ étant décroissante, $s_n$ et $S_n$ sont les sommes de Darboux inférieure et supérieure sur $[0,1]$ : $s_n \le F(1) \le S_n$, d'amplitude $S_n - s_n = \frac{f(0)-f(1)}{n} = \frac{1}{n}\left(1-\frac{1}{\sqrt{2}}\right)$, qui tend vers 0.
-- **Exercice 2** : les trois propriétés de la matrice d'une projection orthogonale dans une base orthonormée — $P^2 = P$, ${}^tP = P$, $\operatorname{tr}(P) = k$ — suffisent à tout calculer. Résultats : $E[(PX)_i] = 0$, $E[\|X\|^2] = n\sigma^2$, $E[\|PX\|^2] = \sigma^2\operatorname{tr}(P) = k\sigma^2$, et par Pythagore $E[\|(I-P)X\|^2] = (n-k)\sigma^2$ : en espérance, le carré de la norme se répartit au prorata des dimensions de $H$ et $H^\perp$.
-- **Limites** : le sujet ne comporte aucune figure ; seuls quelques symboles (matrice colonne $X$, norme, transposée, limite $\ell$) sont partiellement illisibles dans l'extraction texte, sans effet sur les méthodes ni les réponses (voir la revue).
+- **Exercice 1** : pour étudier $F(x) = \int_0^x f$ sans la calculer, on dérive (théorème fondamental : $F' = f > 0$, donc $F$ strictement croissante).
+
+  On majore $f$ par une fonction intégrable en $+\infty$ ($f(t) \le 1/t^2$ pour $t \ge 1$), ce qui majore $F$ par $F(1)+1$.
+
+  La croissance de $F$ donne alors l'existence de la limite finie $\ell$.
+
+  Le changement de variable $t = 1/u$ échange $]0,1]$ et $[1,+\infty[$. Comme $\frac{dt}{\sqrt{1+t^4}} = -\frac{du}{\sqrt{1+u^4}}$, on obtient $\ell = 2F(1)$.
+
+  Enfin, $f$ étant décroissante, $s_n$ et $S_n$ sont les sommes de Darboux inférieure et supérieure sur $[0,1]$ : $s_n \le F(1) \le S_n$, d'amplitude $S_n - s_n = \frac{f(0)-f(1)}{n} = \frac{1}{n}\left(1-\frac{1}{\sqrt{2}}\right)$, qui tend vers 0.
+- **Exercice 2** : les trois propriétés de la matrice d'une projection orthogonale dans une base orthonormée — $P^2 = P$, ${}^tP = P$, $\operatorname{tr}(P) = k$ — se combinent avec le centrage, la variance commune et l'indépendance des variables.
+
+  On obtient $E[(PX)_i] = 0$, $E[\|X\|^2] = n\sigma^2$, $E[\|PX\|^2] = \sigma^2\operatorname{tr}(P) = k\sigma^2$, et par Pythagore $E[\|(I-P)X\|^2] = (n-k)\sigma^2$ : en espérance, le carré de la norme se répartit au prorata des dimensions de $H$ et $H^\perp$.

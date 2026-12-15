@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Présentation du sujet**
 
 L’épreuve du 20 juin 2024 dure 3 h 30. Le candidat indique le numéro du sujet qu’il choisit. Pour chacun des deux sujets, la synthèse des trois documents se rédige en anglais en 500 mots environ et vaut 16 points. La traduction en français d’un passage du document A vaut 4 points. Le dictionnaire unilingue non encyclopédique est autorisé.
@@ -48,7 +50,7 @@ Jamie Grierson’s article in *The Guardian* (2021), Richard Davies and Roger Ho
 
 * * *
 
-Education can give learners possibilities they had yet to imagine. Grierson opens with Adele’s televised tribute, in which caring about a subject and feeling cared for go hand in hand. Sophie Smith-Tong recalls a classroom turned into a police station for drama and her first professional theatre production at the Edinburgh festival. Her teacher’s belief in her helped her see university as a possibility. Rockwell, too, places an attentive adult behind a child, whose book and torch evoke the knowledge education can offer. The song recalls an apparently worthwhile promise too, when the speaker is sent away to learn to be sensible and responsible.
+Education can give learners possibilities they have yet to imagine. Grierson opens with Adele’s televised tribute, in which caring about a subject and feeling cared for go hand in hand. Sophie Smith-Tong recalls a classroom turned into a police station for drama and her first professional theatre production at the Edinburgh festival. Her teacher’s belief in her helped her see university as a possibility. Rockwell, too, places an attentive adult behind a child, whose book and torch evoke the knowledge education can offer. The song recalls an apparently worthwhile promise too, when the speaker is sent away to learn to be sensible and responsible.
 
 * * *
 

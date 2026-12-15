@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 3 - Ombrière de parking - AC 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 3 - Ombrière de parking - AC 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -55,14 +57,14 @@ $$S_{\mathrm{parking}}=11{,}20(4\times24{,}10+2\times21{,}70)\ \mathrm{m^2}$$
 
 $$\boxed{S_{\mathrm{parking}}=1\,565{,}76\ \mathrm{m^2}}$$
 
-L’article 40 reproduit dans le DTR3 vise les parcs extérieurs de superficie strictement supérieure à $1\,500\ \mathrm{m^2}$. **Le parking est donc concerné dans le cas étudié.** La superficie minimale à couvrir avec des ombrières intégrant un procédé de production d’énergies renouvelables s’obtient en prenant la moitié de la superficie calculée.
+L’article 40 reproduit dans le DTR3 vise les parcs extérieurs de superficie strictement supérieure à $1\,500\ \mathrm{m^2}$. Le dossier ne signale aucun des cas d’exemption prévus au II de cet article. **Le parking est donc concerné dans le cas étudié.** La superficie minimale à couvrir avec des ombrières intégrant un procédé de production d’énergies renouvelables s’obtient en prenant la moitié de la superficie calculée.
 
 $$S_{\min}=\frac{S_{\mathrm{parking}}}{2}$$
 
 $$\boxed{S_{\min}=782{,}88\ \mathrm{m^2}}$$
 
 > [!METHODE]
-> Le seuil s’applique à la surface du parking. Une fois le seuil franchi, le taux de couverture s’applique à l’ensemble de cette surface.
+> Le seuil s’applique à la surface du parking. Si le parking dépasse ce seuil et ne bénéficie d’aucune exemption, le taux de couverture s’applique à l’ensemble de cette surface.
 
 ### Q3
 

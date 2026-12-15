@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Manta est un projet de catamaran capable de récupérer les plastiques flottants, puis de les trier et de les valoriser à bord. À quai, le bateau reçoit aussi du public. Comment évaluer l’effet réel de la collecte et vérifier que le bateau peut assurer ces missions ?
@@ -67,14 +69,14 @@ $$\boxed{M_{\mathrm{rejets}}=8\,935\,200\ \mathrm t}$$
 
 La mise en situation fixe un objectif de 500 t par an. On rapporte cette quantité à la masse rejetée pendant la même année.
 
-$$r=100\,\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
+$$r=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
 
-$$r=100\times\frac{500}{8\,935\,200}$$
+$$r=\frac{500}{8\,935\,200}\simeq 0{,}000056$$
 
 $$\boxed{r\simeq 0{,}0056\,\%}$$
 
 > [!PIEGE]
-> La fraction et le pourcentage diffèrent d’un facteur 100. Pour contrôler l’ordre de grandeur, calculer la masse rejetée en une demi-heure. Elle est déjà voisine de la collecte annuelle visée.
+> Pour écrire le rapport en pourcentage, multiplier sa valeur décimale par 100 puis ajouter le signe %. Pour contrôler l’ordre de grandeur, calculer la masse rejetée en une demi-heure. Elle est déjà voisine de la collecte annuelle visée.
 
 ### Q1.3
 
@@ -105,7 +107,7 @@ Même si le bateau atteint 500 t par an, il récupère à peine **0,006 % des re
 
 Les missions scientifiques aident à cibler les zones d’intervention. À quai, l’éducation du public et la démonstration de solutions de traitement peuvent contribuer à limiter les rejets futurs. **L’intérêt global du Manta tient à l’association du nettoyage, de la recherche et de la prévention.**
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 Pour les filets, le déplacement du bateau permet de calculer une aire, puis une masse. Il faut ensuite vérifier que l’usine embarquée peut suivre le rythme de l’ensemble des moyens de collecte.
 
@@ -167,15 +169,15 @@ $$M=\sigma_d S_R\Delta t$$
 
 Avec la densité de 250 kg/km² et la surface horaire arrondie de Q2.2, on obtient en une heure
 
-$$M_h=250\times0{,}269\times1\ \mathrm{kg}$$
+$$M_h\simeq 250\times0{,}269\times1\ \mathrm{kg}$$
 
 $$\boxed{M_h\simeq 67{,}3\ \mathrm{kg}}$$
 
 Les filets fonctionnent 20 h sur 24. En gardant les 67,25 kg obtenus avant l’arrondi au dixième, la masse quotidienne en tonnes est
 
-$$M_j=\frac{67{,}25\times20}{1\,000}\ \mathrm t$$
+$$M_j\simeq\frac{67{,}25\times20}{1\,000}\ \mathrm t$$
 
-$$\boxed{M_j=1{,}345\ \mathrm t}$$
+$$\boxed{M_j\simeq 1{,}345\ \mathrm t}$$
 
 Le calcul avec 0,269265 km²/h donne 67,31625 kg en une heure et 1,346325 t en vingt heures. Dans les deux cas, **les filets seuls récupèrent environ 1,35 t par jour**.
 
@@ -232,7 +234,7 @@ L’usine a la capacité de traiter toute cette masse d’après Q2.4. **L’obj
 > [!METHODE]
 > Pour vérifier un objectif de production, examiner successivement l’approvisionnement et la capacité de traitement. Multiplier la capacité maximale par le nombre de jours ne suffit pas à établir qu’on disposera d’assez de matière.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 On complète d’abord le DR2 pour un transit de 21 jours. On évalue ensuite la dépense de fioul que la production embarquée permet d’éviter et le temps nécessaire pour récupérer l’investissement.
 
@@ -368,9 +370,9 @@ $$\boxed{C_0=23\,650\ \text{euros par transit}}$$
 
 À partir de cette question, l’énoncé donne **72 MWh** de production embarquée. On utilise cette nouvelle donnée pour calculer la part des 110 MWh qu’elle fournit. Les deux énergies sont dans la même unité.
 
-$$\tau=100\,\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
+$$\tau=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
 
-$$\tau=100\times\frac{72}{110}$$
+$$\tau=\frac{72}{110}\simeq 0{,}655$$
 
 $$\boxed{\tau\simeq 65{,}5\,\%}$$
 
@@ -468,7 +470,7 @@ Le DR3 corrigé attribue à l’acier −1 aux chocs et +1 à l’entretien. Les
 
 Cette partie suit le trajet d’un visiteur qui embarque puis étudie les conditions de vie de l’équipage. Les données des documents DTS1 à DTS7 suffisent pour la traiter indépendamment de la partie commune.
 
-## Partie A — Comment rendre accessible le Manta pour les utilisateurs et les visiteurs ?
+## Partie A — Comment rendre accessible le Manta par les utilisateurs et les visiteurs ?
 
 Pour la passerelle, on contrôle d’abord le passage dans le sens transversal, puis la pente dans le sens de la marche. La pente varie avec la marée.
 
@@ -501,11 +503,11 @@ $$\boxed{p_{\max}=5\,\%}$$
 
 **Rappel de cours.** La pente en pourcentage exprime le dénivelé pour 100 unités de déplacement horizontal. Pour un contrôle d’accessibilité, on retient la valeur absolue du dénivelé, quel que soit le sens de parcours.
 
-$$p=100\,\frac{|\Delta z|}{L_{\mathrm{horizontal}}}$$
+$$p=\frac{|\Delta z|}{L_{\mathrm{horizontal}}}$$
 
 Pour une variation de marée de 0,30 m, le dénivelé vaut 300 mm. Sur la seconde vue du DTS2, la projection horizontale de la passerelle mesure 7 552 mm.
 
-$$p_{0{,}30}=100\times\frac{300}{7\,552}$$
+$$p_{0{,}30}=\frac{300}{7\,552}\simeq 0{,}0397$$
 
 $$\boxed{p_{0{,}30}\simeq 3{,}97\,\%}$$
 

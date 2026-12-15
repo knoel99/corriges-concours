@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 12 septembre 2024 dure quatre heures. Les quatre exercices sont obligatoires et valent chacun cinq points. L’énoncé autorise la calculatrice en mode examen ou une calculatrice sans mémoire de type collège.
@@ -131,14 +133,14 @@ $$
 **2.a — Vecteur normal au plan $(FIJ)$**
 
 > [!INDICATION]
-> Choisir deux vecteurs non colinéaires dirigés par le plan $(FIJ)$. Les questions 1.b et 1.c fournissent deux directions à examiner.
+> Choisir deux vecteurs non colinéaires du plan $(FIJ)$. Les questions 1.b et 1.c fournissent deux directions à examiner.
 
 > [!INDICATION]
-> Calculer le produit scalaire de chacune de ces directions avec $\vec u$.
+> Calculer le produit scalaire de chacun de ces vecteurs avec $\vec u$.
 
 #### Solution
 
-Les vecteurs $\overrightarrow{IJ}$ et $\overrightarrow{NF}$ dirigent le plan $(FIJ)$, car ils sont non nuls, orthogonaux et formés de points de ce plan. Pour le vecteur $\vec u$ de coordonnées $(4,-1,-2)$, on calcule
+Les vecteurs $\overrightarrow{IJ}$ et $\overrightarrow{NF}$ dirigent le plan $(FIJ)$, car ils sont non nuls, orthogonaux et définis par des couples de points de ce plan. Pour le vecteur $\vec u$ de coordonnées $(4,-1,-2)$, on calcule
 
 $$
 \vec u\cdot\overrightarrow{IJ}=2-1-1
@@ -541,10 +543,15 @@ $$
 
 La dérivée est strictement positive sur $\mathbb R$, donc $f$ est strictement croissante. Quand $x$ tend vers $-\infty$, $1+5e^{-x}$ tend vers $+\infty$, donc $f(x)$ tend vers $0$. Sa limite en $+\infty$ vaut $6$.
 
-| $x$ | $-\infty$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: |
-| $f'(x)$ | | $+$ | |
-| $f(x)$ | $0$ | $\nearrow$ | $6$ |
+$$
+\begin{array}{c|ccc}
+x & -\infty & & +\infty \\
+\hline
+f'(x) & & + & \\
+\hline
+f(x) & 0 & \nearrow & 6
+\end{array}
+$$
 
 > [!PIEGE]
 > Les valeurs inscrites sous $-\infty$ et $+\infty$ sont des limites. Pour tout $x$ réel, le numérateur est positif et le dénominateur est strictement supérieur à $1$. L’ordonnée de la courbe reste ainsi entre $0$ et $6$.

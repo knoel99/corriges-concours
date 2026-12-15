@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le feuillet du 15 juin réunit douze billets pour l’oral de philosophie du concours B/L. Chaque billet propose deux sujets au choix, séparés par une barre oblique. Les repères Q1 à Q12 suivent l’ordre du feuillet. Chacun des vingt-quatre intitulés reçoit un exposé rédigé sous une forme condensée.
@@ -16,7 +18,7 @@ Le feuillet du 15 juin réunit douze billets pour l’oral de philosophie du con
 
 **Problématique** — Quel engagement puis-je trahir quand celui qui le renie et celui qui subit la trahison sont une seule personne ?
 
-Un salarié s’est engagé publiquement à signaler toute irrégularité dans ses comptes. Pour obtenir une promotion, il dissimule celle qu’il vient de découvrir. Même si personne ne démasque la fraude, il peut se reprocher d’avoir trahi quelque chose qu’il reconnaissait comme sien. La trahison implique une fidélité due. Comment cette fidélité peut-elle m’obliger alors que j’ai pouvoir de changer mes engagements ?
+Un salarié s’est engagé publiquement à signaler toute irrégularité dans ses comptes. Pour obtenir une promotion, il dissimule celle qu’il vient de découvrir. Il peut se trahir par un lapsus qui révèle la fraude. Mais même si personne ne le démasque, il peut se reprocher d’avoir trahi quelque chose qu’il reconnaissait comme sien. Dans ce second sens, la trahison implique une fidélité due. Comment cette fidélité peut-elle m’obliger alors que j’ai pouvoir de changer mes engagements ?
 
 Le sujet se rapporte à lui-même dans le temps. Son engagement antérieur trace une ligne de conduite à laquelle ses actions présentes peuvent rester fidèles. Il se trahit s’il continue de reconnaître la valeur de cet engagement tout en s’accordant une exception que justifie seulement son intérêt. La trahison est donc possible en un sens moral, même si en un sens numérique je demeure la même personne.
 
@@ -32,11 +34,11 @@ La fidélité à soi admet toutefois la révision. Si je découvre que le groupe
 
 Dire que le jour s’est assombri pendant une éclipse décrit un changement. Expliquer ce changement, c’est montrer comment la Lune a intercepté la lumière solaire pour un observateur situé dans une certaine région de la Terre. La description indique ce qu’il faut expliquer. La mise en relation de plusieurs phénomènes rend compte de ce qui aurait été différent si l’un d’eux avait varié.
 
-Dans le cas d’une éclipse, la géométrie des positions relatives permet de rendre compte de l’étendue et de la durée du phénomène. Une table établie d’après des régularités peut déjà annoncer l’éclipse. L’explication apporte une prise supplémentaire sur le phénomène. Elle permet de comprendre pourquoi l’éclipse est totale en un lieu et partielle ailleurs, et de soumettre ces conséquences à l’observation.
+Dans les *Seconds Analytiques* (II, 1), Aristote distingue deux questions à propos d’une éclipse. A-t-elle lieu ? Pourquoi a-t-elle lieu ? Une table établie d’après des régularités peut déjà annoncer l’éclipse. La géométrie des positions relatives du Soleil, de la Lune et de l’observateur permet de comprendre pourquoi l’éclipse est totale en un lieu et partielle ailleurs. La durée de la totalité dépend aussi de la vitesse à laquelle l’ombre de la Lune se déplace au sol. On peut soumettre ces conséquences de l’explication à l’observation.
 
 Expliquer une action appelle une autre enquête. Dans *Économie et société* (1922, publication posthume), Max Weber associe la compréhension du sens de l’activité sociale à l’explication causale de son déroulement et de ses effets. Pour expliquer une grève, je peux établir que les salariés ont compris une baisse de salaire comme une rupture d’engagement. Il faut encore savoir comment cette interprétation a circulé, permis une coordination et débouché sur l’arrêt du travail. Une raison devient explicative si l’enquête montre le rôle qu’elle a effectivement joué.
 
-Toute explication sélectionne enfin ses facteurs en fonction de la question. Expliquer le déclenchement de la grève et expliquer sa durée peuvent exiger des enquêtes différentes. La sélection est justifiée quand elle rend compte de la différence précise qui demande à être expliquée, par exemple l’échec d’une tentative de mobilisation soumise à une baisse analogue.
+Toute explication sélectionne enfin ses facteurs en fonction de la question. Expliquer le déclenchement de la grève et expliquer sa durée peuvent exiger des enquêtes différentes. La sélection est justifiée quand elle rend compte de la différence précise qui demande à être expliquée, par exemple le succès d’une mobilisation dans une entreprise et son échec dans une autre où les salariés subissent une baisse de salaire analogue.
 
 **Expliquer, c’est établir, par des raisons que l’on peut examiner, les dépendances pertinentes qui rendent un fait intelligible.** Les critères de l’enquête s’ajustent au fait étudié et à la question posée.
 
@@ -92,7 +94,7 @@ Une organisation du travail peut toutefois séparer la conception de l’exécut
 
 **Problématique** — Comment condamner la barbarie de certains actes sans ériger les usages de notre société en mesure de l’humanité ?
 
-Le terme de barbarie peut servir à désigner un peuple dont on ignore les usages. Il peut aussi nommer des actes qui soulèvent une condamnation justifiée. La difficulté est de conserver la force de cette condamnation après avoir reconnu ce que l’étiquette doit souvent au point de vue de celui qui l’emploie.
+Le terme de barbarie peut servir à disqualifier les usages d’un peuple au seul motif qu’ils nous sont étrangers. Il peut aussi nommer des actes qui soulèvent une condamnation justifiée. La difficulté est de conserver la force de cette condamnation après avoir reconnu ce que l’étiquette doit souvent au point de vue de celui qui l’emploie.
 
 Dans « Des cannibales » (livre I des *Essais*, 1580), Montaigne déplace le jugement de ses lecteurs. Il rapproche un rite qui leur fait horreur des supplices infligés dans l’Europe des guerres de Religion. Le rapprochement oblige à appliquer à ses propres usages la sévérité dont on use à l’égard de ceux des autres. Le degré de familiarité d’un acte fournit une explication de nos réactions et laisse ouverte la question de sa justification.
 
@@ -148,7 +150,7 @@ Dans *De l’amour* (1822), Stendhal appelle cristallisation le travail de l’i
 
 L’amour peut néanmoins corriger une vision sommaire. Dans *La Souveraineté du Bien* (1970), Iris Murdoch imagine une belle-mère qui travaille à voir plus justement sa belle-fille. Elle réexamine les traits qu’elle jugeait vulgaires et devient attentive à la simplicité et à la spontanéité de la jeune femme. La transformation morale porte sur le regard. Elle montre comment l’effort pour se dégager de ses propres catégories peut rendre visibles des traits que le premier jugement écrasait.
 
-Cette attention mérite le nom de connaissance si elle peut être corrigée par les actes, la parole et les changements de l’autre. Aimer quelqu’un peut donner accès à des confidences et à des habitudes qui enrichissent le jugement. La connaissance de sa singularité se vérifie aussi à la capacité de reconnaître qu’il est devenu différent et qu’il peut contester ce que l’on croit savoir de lui.
+Pour que cette attention conduise à une connaissance, encore faut-il que le jugement qu’elle inspire soit vrai et fondé. Si le silence de l’autre tient à la seule fatigue, je me trompe en y lisant de l’inquiétude, même si je suis prêt à me corriger. Aimer quelqu’un peut donner accès à des confidences et à des habitudes qui enrichissent le jugement. La connaissance de sa singularité se vérifie aussi à la capacité de reconnaître qu’il est devenu différent et qu’il peut contester ce que l’on croit savoir de lui.
 
 **L’amour peut disposer à connaître autrui en rendant l’attention plus patiente et plus fine.** Il y parvient quand cette attention accepte l’épreuve de ce que l’autre manifeste, y compris lorsqu’il déjoue nos attentes.
 
@@ -222,11 +224,11 @@ Pour que la correction demeure juste, il importe que l’exception soit motivée
 
 L’odeur d’un aliment avarié provoque un recul qui devance souvent toute réflexion. Une réaction comparable peut être suscitée par un plat inconnu que d’autres apprécient. Le dégoût paraît d’abord signaler une propriété de la chose. La variation des objets qui le déclenchent invite à examiner la part de nos habitudes et de nos jugements.
 
-Dans *Le Dégoût* (1929), Aurel Kolnai analyse la manière dont certaines matières, notamment organiques et en décomposition, sollicitent les sens par une proximité ressentie comme envahissante. Le dégoût mobilise une distance au contact, à l’odeur ou à l’ingestion. Il peut avoir un rôle protecteur face à un aliment altéré. Sa vivacité renseigne directement sur notre réaction, tandis que l’estimation du danger demande d’autres indices.
+Dans *Le Dégoût* (1929), Aurel Kolnai analyse la manière dont certaines matières, notamment organiques et en décomposition, sollicitent les sens par une proximité ressentie comme envahissante. Le dégoût incite à se tenir à distance de l’objet, à éviter de le toucher, d’en respirer l’odeur ou de l’ingérer. Il peut avoir un rôle protecteur face à un aliment altéré. Sa vivacité renseigne directement sur notre réaction, tandis que l’estimation du danger demande d’autres indices.
 
 Mary Douglas, dans *De la souillure* (1966 pour l’édition originale), examine les liens entre la souillure et la perturbation d’un ordre de classement. De la terre dans un jardin et la même terre dans une assiette suscitent des jugements différents. La place dans un ensemble de pratiques varie avec le lieu et l’usage. Le dégoût peut ainsi défendre un ordre appris et tirer de la force du corps le sentiment que cet ordre va de soi.
 
-On parle aussi de dégoût devant une humiliation publique. L’affect invite alors à chercher ce qui appelle la condamnation, par exemple le tort fait à quelqu’un qu’on livre à la risée des autres. Si des manières nous paraissent répugnantes parce qu’elles nous sont étrangères, il reste à établir en quoi elles causeraient un tort. Une ressemblance entre les réactions corporelles suffit à expliquer le rapprochement des mots.
+On parle aussi de dégoût devant une humiliation publique. L’affect invite alors à chercher ce qui appelle la condamnation, par exemple le tort fait à quelqu’un qu’on livre à la risée des autres. Si des manières nous paraissent répugnantes parce qu’elles nous sont étrangères, il reste à établir en quoi elles causeraient un tort. La ressemblance des réactions corporelles peut expliquer l’emploi du même mot sans suffire à justifier la condamnation morale.
 
 **Le dégoût est un affect de rejet qui signale une proximité éprouvée comme intolérable.** Comprendre ce signal exige d’examiner tantôt le risque de contact, tantôt l’ordre social ou le jugement moral qu’il exprime.
 
@@ -254,7 +256,7 @@ Une architecture fédérale mondiale pourrait attribuer aux institutions commune
 
 Une bibliothèque peut ranger ses livres par auteur ou par domaine. Chaque classement rend certaines recherches faciles et en complique d’autres. Classer suppose une règle qui permet de rapprocher des éléments sous un même rapport. Cette règle sélectionne des traits dont la pertinence dépend de l’usage qu’on en fait.
 
-Dans les sciences, un classement peut toutefois révéler plus que la commodité de ses conventions. Le tableau périodique proposé par Mendeleïev en 1869 rapproche des éléments d’après des régularités auxquelles contribuent leurs propriétés chimiques. Des places laissées vacantes acquièrent une valeur de prédiction. La découverte du gallium par Lecoq de Boisbaudran en 1875 donne un exemple de la fécondité de cette démarche. La classification se soumet à l’examen de propriétés indépendantes de l’intérêt du classement pour celui qui la propose.
+Dans les sciences, un classement peut toutefois révéler plus que la commodité de ses conventions. Le tableau périodique proposé par Mendeleïev en 1869 rapproche des éléments d’après des régularités auxquelles contribuent leurs propriétés chimiques. Des places laissées vacantes acquièrent une valeur de prédiction. En 1871, Mendeleïev prédit pour un élément encore inconnu, l’éka-aluminium, une masse atomique relative voisine de 68. Celle du gallium, découvert par Lecoq de Boisbaudran en 1875, est d’environ 69,7. La classification se soumet à l’examen de propriétés indépendantes de l’intérêt du classement pour celui qui la propose.
 
 Lorsqu’un classement porte sur des personnes, il peut aussi modifier la situation qu’il prétend décrire. Dans *The Social Construction of What?* (1999), Ian Hacking étudie les interactions entre certaines catégories et les personnes ou institutions qui en font usage. Une catégorie scolaire destinée à repérer une difficulté peut donner accès à un appui. Elle peut aussi infléchir les attentes des adultes et restreindre la formation proposée. Le classement produit alors une partie des régularités que l’observation ultérieure croit simplement enregistrer.
 
@@ -288,7 +290,7 @@ Un pouvoir peut obtenir qu’un ordre soit exécuté grâce à la menace. Le dro
 
 Au troisième chapitre du livre I de *Du contrat social* (1762), Rousseau examine l’idée d’un droit du plus fort. Se soumettre à un brigand armé relève de la prudence. Dès qu’il perd la capacité de contraindre, la raison immédiate de lui céder disparaît. Une obligation que l’on invoque même dans l’absence du surveillant a besoin d’un autre fondement. La capacité du fort suffit à expliquer l’obéissance de fait et laisse entière la question de son titre à commander.
 
-Dans les *Pensées* (1670, publication posthume), Pascal met en regard la faiblesse d’une justice privée de force et le danger d’une force dépourvue de justice. Un juge peut reconnaître, après examen d’un contrat litigieux, qu’une somme est due. Si l’application du jugement dépend du seul bon vouloir de celui qui perd, la protection égale promise par la règle demeure fragile. La mise à exécution donne à l’obligation reconnue une réalité publique.
+Dans le fragment 103 des *Pensées* (numérotation Lafuma), Pascal met en regard la faiblesse d’une justice privée de force et le danger d’une force dépourvue de justice. Un juge peut reconnaître, après examen d’un contrat litigieux, qu’une somme est due. Si l’application du jugement dépend du seul bon vouloir de celui qui perd, la protection égale promise par la règle demeure fragile. La mise à exécution donne à l’obligation reconnue une réalité publique.
 
 Mais l’autorité qui exécute la décision doit à son tour répondre de ses actes. Une décision motivée, un contrôle indépendant et des moyens de contrainte proportionnés permettent de distinguer l’exécution d’une règle de l’exercice d’une emprise privée. Ces garanties peuvent elles-mêmes demeurer insuffisantes si la règle distribue inégalement les droits. L’usage régulier de la force et la justice de la règle qui l’autorise sont deux questions à examiner.
 
@@ -304,9 +306,9 @@ Mais l’autorité qui exécute la décision doit à son tour répondre de ses a
 
 Un repas peut satisfaire l’appétit. Un dîner peut aussi avoir été désiré pour le prestige qu’il confère, et ce prestige paraît insuffisant dès qu’un rival le dépasse. Une limite physique, un seuil de satisfaction et un terme donné à la poursuite de l’objet désignent ainsi des choses différentes.
 
-Dans la *Lettre à Ménécée*, Épicure distingue des désirs naturels et nécessaires, des désirs naturels et non nécessaires qui laissent place à la variation des plaisirs, et des désirs vains. Certains objets correspondent à un besoin dont on peut éprouver l’apaisement. D’autres, comme la richesse recherchée pour un prestige indéfini, doivent leur attrait à des opinions qui permettent toujours de déplacer le seuil du suffisant. La distinction rend possible un examen de ce qu’il faut à chaque désir pour avoir obtenu son objet.
+Dans la *Lettre à Ménécée* (§ 127), Épicure distingue des désirs naturels et nécessaires, des désirs naturels et non nécessaires et des désirs vains. La scholie qui accompagne la maxime XXIX des *Maximes capitales* précise que les désirs du deuxième groupe, comme celui d’un mets raffiné, font varier le plaisir. Certains objets correspondent à un besoin dont on peut éprouver l’apaisement. D’autres, comme la richesse recherchée pour un prestige indéfini, doivent leur attrait à des opinions qui permettent toujours de déplacer le seuil du suffisant. La distinction rend possible un examen de ce qu’il faut à chaque désir pour avoir obtenu son objet.
 
-Une poursuite devient indéfinie lorsque sa mesure est empruntée à la comparaison des personnes. Dans le *Discours sur l’origine et les fondements de l’inégalité parmi les hommes* (1755), Rousseau distingue l’amour de soi, lié à la conservation, et l’amour-propre, relatif au jugement d’autrui. Si mon but est de compter davantage qu’un autre, chaque réussite reste exposée à l’apparition d’une nouvelle comparaison. L’objet acquis apaise éventuellement un désir et relance la poursuite de la distinction.
+Une poursuite peut devenir indéfinie lorsque sa mesure est empruntée à la comparaison des personnes. Égaler un record donné fixe un terme. Rester en tête oblige à se mesurer aussi aux performances à venir. Dans le *Discours sur l’origine et les fondements de l’inégalité parmi les hommes* (1755), Rousseau distingue l’amour de soi, lié à la conservation, et l’amour-propre, relatif au jugement d’autrui. Si mon but est de compter davantage qu’un autre, chaque réussite reste exposée à l’apparition d’une nouvelle comparaison. L’objet acquis apaise éventuellement un désir et relance la poursuite de la distinction.
 
 Il existe néanmoins des activités à la fois ouvertes et capables de satisfaction. Un musicien peut avoir achevé un morceau qui lui donne satisfaction et désirer en apprendre un autre. Chaque projet a un terme que l’on peut reconnaître. L’ensemble de la pratique reste ouvert à de nouveaux possibles. La mesure d’un désir peut donc procéder des fins que le sujet se donne dans une activité durable.
 
@@ -338,7 +340,7 @@ Une articulation légitime des deux tâches se juge alors à l’usage possible 
 
 Au début du *Manuel*, Épictète distingue les événements soumis à la fortune et ce qui dépend de nous, notamment nos jugements et nos impulsions. Une décision imposée peut laisser ouverte la manière de l’apprécier et de s’y rapporter. Le pouvoir ainsi mis en évidence porte sur une dimension déterminée de l’action. Il permet de comprendre qu’une soumission extérieure puisse coexister avec un jugement qui refuse de reconnaître la règle comme juste.
 
-Cette ressource intérieure peut être difficile à mobiliser et laisser intactes des contraintes décisives. Une personne empêchée de faire entendre sa demande par une procédure inaccessible à ses moyens dispose de moins de prises pour modifier son sort. Dans *Pour une morale de l’ambiguïté* (1947), Simone de Beauvoir pense la liberté dans des situations où des projets peuvent être soutenus ou étouffés par d’autres. Il faut examiner la réalité des moyens et le coût des issues pour savoir de quel choix quelqu’un dispose.
+Cette ressource intérieure peut être difficile à mobiliser et laisser intactes des contraintes décisives. Supposons que le seul moyen de contester une décision soit de déposer un recours en ligne et que le service reste inaccessible pendant tout le délai prévu. La personne concernée peut juger la décision injuste, mais elle ne peut plus choisir de déposer son recours à temps. Dans *Pour une morale de l’ambiguïté* (1947), Simone de Beauvoir pense la liberté dans des situations où des projets peuvent être soutenus ou étouffés par d’autres. Il faut examiner la réalité des moyens et le coût des issues pour savoir de quel choix quelqu’un dispose.
 
 L’existence d’une marge de manœuvre est donc une question à poser pour chaque décision. On peut distinguer le jugement que la personne peut encore exercer, les actes qu’elle peut matériellement accomplir et les options dont les coûts lui laissent une alternative effective. Reconnaître ces degrés permet d’apprécier les responsabilités et d’identifier ce qui élargirait les possibilités d’action.
 
@@ -350,7 +352,7 @@ L’existence d’une marge de manœuvre est donc une question à poser pour cha
 
 Un témoin dit avoir vu une agression. Interrogé sur ce qu’il a perçu, il se rappelle avoir entendu un choc, puis vu quelqu’un tomber. Il a réuni une perception et une interprétation en un seul souvenir apparemment évident. La confusion peut être éprouvée comme un désordre. Elle peut aussi donner une impression de clarté.
 
-Dans les *Principes de la philosophie* (1644 pour l’édition latine), Descartes distingue, au livre I, § 45, la clarté d’une perception présente à l’esprit attentif et la distinction qui en délimite précisément le contenu. Une douleur peut s’imposer avec clarté tandis que l’on mêle à sa perception un jugement incertain sur sa cause. L’attention donnée à l’expérience est ici un point de départ. Il faut encore examiner ce que l’on y a effectivement perçu.
+Dans les *Principes de la philosophie* (1644 pour l’édition latine), Descartes distingue, au livre I, § 45, la clarté d’une perception présente à l’esprit attentif et la distinction qui en délimite précisément le contenu. Au § 46, celui qui sent clairement une douleur peut confondre cette sensation avec la croyance erronée qu’il existe dans la partie blessée quelque chose de semblable à ce qu’il ressent. L’attention donnée à l’expérience est ici un point de départ. Il faut encore examiner ce que l’on y a effectivement perçu.
 
 Défaire la confusion suppose de dissocier les éléments selon ce qu’on cherche à établir. Dans le cas du témoin, identifier successivement le bruit, la chute et l’hypothèse d’une initiative volontaire permet de décider quelles questions adresser à d’autres observations. Un second témoin placé ailleurs pourrait préciser l’ordre des événements. La distinction a ici un effet sur la conduite de l’enquête.
 
@@ -388,7 +390,7 @@ La disparition de l’État peut aussi être pensée comme l’effet d’une tra
 
 Il faut dès lors demander comment des collectivités trancheraient les conflits persistants sur les biens communs et comment elles feraient valoir la décision à l’égard de ceux qui la refusent. La pluralité des mécanismes d’arbitrage est concevable. La disparition d’un gouvernement déterminé apporte à elle seule peu d’éléments sur la capacité de ces mécanismes à protéger durablement les personnes.
 
-**La fin de l’État comme pouvoir institué dépend des conditions dans lesquelles sa finalité pourrait être assumée autrement.** La dissolution d’un pouvoir, le remplacement d’un État et le dépérissement de la forme étatique soulèvent à cet égard des problèmes distincts.
+**Un État peut disparaître en laissant ses membres sans protection. Pour que la forme étatique devienne superflue, il faudrait pouvoir assurer autrement les fonctions qui demeurent nécessaires.** La dissolution d’un pouvoir, le remplacement d’un État et le dépérissement de la forme étatique soulèvent à cet égard des problèmes distincts.
 
 ## Bilan
 

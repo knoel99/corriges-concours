@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve d’arts plastiques du lundi 20 mars 2023 dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande une réflexion sur la représentation et son rapport au réel à partir d’au moins deux des quatre œuvres de l’annexe 1 et d’autres références. La seconde partie vaut 8 points. Le candidat indique et traite **un seul sujet**, A ou B. Une proposition est rédigée ci-dessous pour chacune des options.
+L’épreuve d’arts plastiques du lundi 20 mars 2023 dure 3 h 30. La première partie, obligatoire et notée sur 12 points, demande une réflexion sur la représentation et son rapport au réel à partir d’au moins deux des quatre œuvres de l’annexe 1 et d’autres références. La seconde partie vaut 8 points. Le candidat indique et traite **un seul sujet**, A ou B, en une à deux pages de rédaction. Pour le sujet B, la note s’accompagne obligatoirement de quelques schémas et croquis. Une proposition est rédigée ci-dessous pour chacune des options.
 
 **Première partie — La représentation et son rapport au réel**
 
@@ -18,7 +20,7 @@ Devant l’*Amandier en fleurs* de Vincent Van Gogh, il suffit de quelques ramif
 
 Dans l’huile sur toile de Van Gogh, peinte en 1890, la branche entre par le bas et s’étend sur un fond bleu presque continu. Plusieurs rameaux atteignent les bords du tableau. Le ciel occupe les intervalles entre les fleurs et les branches. L’absence de sol et de ligne d’horizon fait de cette ramure un motif qui se déploie à la surface de la toile. Le spectateur peut prolonger les branches en pensée et restituer un arbre dont il ne voit qu’une partie. L’image lui donne ainsi quelque chose à reconnaître et lui montre sous quel angle y prêter attention.
 
-Dans l’estampe *Sous la vague au large de Kanagawa*, vers 1831, Katsushika Hokusai règle lui aussi notre perception en disposant les éléments dans le cadre. Le mont Fuji, minuscule au loin, apparaît sous la masse de la vague qui menace les embarcations. La différence d’échelle entre ce qui est proche et lointain donne à la vague une force que le seul nom de « vague » ne dirait pas. Chez Van Gogh, le cadrage rapproche les fleurs et disperse l’attention le long des rameaux. Chez Hokusai, la composition dirige l’œil du déferlement au mont Fuji. **Une image figurative sélectionne dans le visible de quoi faire naître un regard.**
+Dans l’estampe *Sous la vague au large de Kanagawa*, publiée au Japon vers 1831, Katsushika Hokusai règle lui aussi notre perception en disposant les éléments dans le cadre. Le mont Fuji, minuscule au loin, apparaît sous la masse de la vague qui menace les embarcations. La différence d’échelle entre ce qui est proche et lointain donne à la vague une force que le seul nom de « vague » ne dirait pas. Chez Van Gogh, le cadrage rapproche les fleurs et disperse l’attention le long des rameaux. Chez Hokusai, la composition dirige l’œil du déferlement au mont Fuji. **Une image figurative sélectionne dans le visible de quoi faire naître un regard.**
 
 * * *
 
@@ -28,9 +30,9 @@ Claude Monet donne une autre portée à ce travail sur la perception dans le *Cy
 
 * * *
 
-Une image peut également prêter à une scène construite les signes d’un événement survenu. Les deux volets de *The Dreadful Details* présentent des façades, des gravats et des groupes de personnages. La fumée à gauche et les silhouettes en tenue militaire à droite font penser à une scène prise sur le vif. Le grand format, de 209 × 375 cm, permet au regard d’examiner les détails et de passer d’un volet à l’autre. La coupure entre les deux tirages rend perceptible une articulation dans l’ensemble que l’on lit d’abord comme un seul lieu. Or la notice précise que cette commande du Centre national des arts plastiques a été réalisée près de Los Angeles, dans un décor de western. La photographie enregistre bien quelque chose qui a existé devant l’objectif, à savoir des personnes et un décor réunis pour la prise de vue. La scène de conflit que ces éléments nous font imaginer relève, elle, d’une mise en scène.
+Une image peut également prêter à une scène construite les signes d’un événement survenu. Les deux volets de *The Dreadful Details* présentent des façades, des gravats et des groupes de personnages. La fumée à gauche et les silhouettes en tenue militaire à droite font penser à une scène prise sur le vif. Le grand format, de 209 × 375 cm, permet au regard d’examiner les détails et de passer d’un volet à l’autre. La coupure entre les deux tirages rend perceptible une articulation dans l’ensemble que l’on lit d’abord comme un seul lieu. Or la notice précise que cette commande du Centre national des arts plastiques a été réalisée près de Los Angeles, dans un décor de western. Les prises de vue successives enregistrent bien les personnages dans ce décor. Leur montage donne l’impression que tous les gestes ont eu lieu au même instant. La scène de conflit que ces éléments nous font imaginer relève, elle, d’une mise en scène.
 
-Dans *La Trahison des images* de René Magritte, en 1929, l’inscription sous la pipe peinte oblige à distinguer l’objet que l’on nomme de l’image sur la toile. Chez Baudelaire, la question porte sur ce dont une photographie est la trace. Celui qui reconnaît les signes d’une guerre peut être tenté d’en déduire qu’un fait précis est attesté. L’information sur la fabrication de l’image transforme cette première lecture. Elle incite à chercher comment le décor, la disposition des figures et le format donnent à la fiction son apparence de document.
+Dans *La Trahison des images* de René Magritte, peinte en 1929 et conservée au musée d’art du comté de Los Angeles, l’inscription sous la pipe peinte oblige à distinguer l’objet que l’on nomme de l’image sur la toile. Chez Baudelaire, la question porte sur ce dont une photographie est la trace. Celui qui reconnaît les signes d’une guerre peut être tenté d’en déduire qu’un fait précis est attesté. L’information sur la fabrication de l’image transforme cette première lecture. Elle incite à chercher comment le décor, la disposition des figures et le format donnent à la fiction son apparence de document.
 
 * * *
 
@@ -74,13 +76,47 @@ J’intitule l’exposition *Décor* et je la construis autour de *The Dreadful 
 
 * * *
 
-Au seuil, un panneau porte le titre et situe brièvement la mise en scène. La première salle donne sur un mur frontal de sept mètres de large. Je propose de centrer le diptyque sur ce mur et de ménager environ cinq mètres de recul sur son axe. On peut ainsi embrasser les deux volets ensemble, puis s’approcher pour examiner les détails de l’architecture, les groupes et la séparation entre les tirages. Un banc sur le côté permet de prolonger l’observation en laissant libre le passage. Le cartel latéral donne l’auteur, le titre, les dimensions, la technique et la collection. Il rappelle le lieu et les conditions de la prise de vue. L’éclairage doux et réparti des deux volets sera réglé sur place pour maîtriser les reflets en tenant compte des conditions fixées par le prêteur.
+Au seuil, un panneau porte le titre et situe brièvement la mise en scène. La première salle donne sur un mur frontal de sept mètres de large. Je propose de centrer le diptyque sur ce mur et de ménager environ cinq mètres de recul sur son axe. On peut ainsi embrasser les deux volets ensemble, puis s’approcher pour examiner les détails de l’architecture, les groupes et la séparation entre les tirages. Un banc sur le côté permet de prolonger l’observation en laissant libre le passage. Le cartel latéral donne l’auteur, le titre, les dimensions, la technique et la collection. Il rappelle le lieu et les conditions des prises de vue. L’éclairage doux et réparti des deux volets sera réglé sur place pour maîtriser les reflets en tenant compte des conditions fixées par le prêteur.
 
 La régie convient du transport, du constat d’état, de la fixation et des conditions de conservation avec le Centre national des arts plastiques. Le mur et le système d’accrochage seront validés pour la charge des tirages encadrés. Les deux volets seront présentés entiers, dans leur ordre, avec leurs cadres et selon l’écartement validé par le prêteur. Une limite d’approche discrète protège l’œuvre tout en laissant une circulation latérale. Les supports de médiation et le décor de la seconde salle ont leurs propres emplacements et leur propre éclairage.
+
+**Croquis d’accrochage — Mur de 7 m vu de face**
+
+```text
+┌───────────────────────────────────────────┐
+│          ←────── 3,75 m ───────→          │
+│        ↑ ┌─────────┐ ┌─────────┐          │
+│        │ │         │ │         │          │
+│ 2,09 m │ │  gauche │ │ droite  │ □ cartel │
+│        │ │         │ │         │          │
+│        ↓ └─────────┘ └─────────┘          │
+│                                           │
+└───────────────────────────────────────────┘
+```
 
 * * *
 
 Dans la seconde salle, le visiteur rencontre une courte façade peinte pour l’exposition, composée d’une arcade et de deux pans de mur. Une ouverture verticale pratiquée dans une cloison autoportante cadre d’abord sa face à hauteur de regard, assis comme debout. Le visiteur contourne ensuite la façade par un passage dégagé et découvre sa faible profondeur, les chants des panneaux et l’ossature qui les maintient. L’installation rend sensible, avec un simple motif architectural, le passage d’un morceau de décor matériel à l’image d’un lieu apparemment continu. La façade repose sur un bâti stable et le détour est possible en fauteuil roulant. Les éléments construits portent une légende qui les identifie comme matériel de médiation.
+
+**Schéma du parcours — Vue de dessus, sans échelle**
+
+```text
+       Salle 1                   Salle 2
+                            Sortie
+┌────══════ ══════────┬───    ↑    ───────────────┐
+│       diptyque      │       └── pupitre ←────┐  │
+│   ···············   │        ossature        ↑  │
+│          ↑          │      ═════════════     │  │
+│ banc     ⋮          │         façade         │  │
+│        ≈ 5 m        │            ⋮           │  │
+│          ⋮          │      ─────   ─────     ↑  │
+│          ○ ────────────────────→ ○ ──────────┘  │
+└──────    ↑    ──────┴───────────────────────────┘
+        Entrée
+
+○  Point d’observation    ⋮  Axe du regard
+···  Limite d’approche    ───   ───  Cloison percée
+```
 
 * * *
 

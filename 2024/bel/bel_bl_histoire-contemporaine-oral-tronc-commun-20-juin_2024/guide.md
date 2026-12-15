@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Le feuillet d’histoire du 20 juin 2024 réunit huit couples d’intitulés. Dans chaque couple, un sujet porte sur la France et l’autre sur l’Europe ou le monde. Les seize sujets donnent ici lieu à des exposés indépendants, dans l’ordre du feuillet. Les numéros servent de repères de lecture. Le feuillet tient sur une page et se compose de la liste des intitulés.
+Le feuillet d’histoire du 20 juin 2024 réunit huit couples d’intitulés. Dans chaque couple, un sujet porte sur la France et l’autre sur l’Europe ou le monde. Avant d’entrer en salle de préparation, vous choisissez un seul des deux sujets proposés. Les seize sujets donnent ici lieu à des exposés indépendants, dans l’ordre du feuillet. Les numéros servent de repères de lecture. Pour les intitulés sans dates précises, le programme commence en 1870 pour la France et en 1918 pour le monde. Dans les deux cas, il va jusqu’au début des années 1990.
 
-L’index du dépôt reproduit le début du rapport de l’oral commun d’histoire 2024. Il indique une préparation d’une heure trente et un passage de trente minutes devant le jury. En entraînement, consacrez par exemple quinze minutes à définir et borner l’intitulé, quarante à organiser la démonstration, vingt-cinq à vérifier les exemples et dix à préparer l’introduction, les transitions et la conclusion. Entraînez-vous ensuite à développer les exemples à voix haute à partir du plan.
+D’après le rapport du jury de 2024, vous disposez d’une heure trente de préparation, puis de vingt minutes d’exposé suivies de dix minutes d’entretien. En entraînement, consacrez par exemple quinze minutes à définir et borner l’intitulé, quarante à organiser la démonstration, vingt-cinq à vérifier les exemples et dix à préparer l’introduction, les transitions et la conclusion. Les réponses du corrigé brut sont condensées. Entraînez-vous à développer les exemples à voix haute en équilibrant les trois parties. L’atlas fourni peut vous servir aussi pendant l’exposé. Pour préparer l’entretien, repérez un point de votre argumentation à préciser et un cas qui pourrait la nuancer.
 
 Chaque plan est une proposition. Pour tester votre propre raisonnement, formulez la question centrale et essayez de trouver un exemple par argument avant de déplier les solutions. Les sujets français mobilisent l’histoire des régimes, des organisations, du travail et des sociabilités. Les sujets internationaux demandent aussi de changer d’échelle et de choisir des comparaisons pertinentes.
 
@@ -16,7 +18,7 @@ Chaque plan est une proposition. Pour tester votre propre raisonnement, formulez
 
 ### Présentation du sujet
 
-Sujet de longue durée sur les familles politiques et leurs bases sociales. L’absence de dates oblige à expliciter le début de la Troisième République et la fin des années 1980 comme bornes de travail. Au brouillon, distinguez la chronologie des alliances électorales de celle des grèves et des réformes. Le Front populaire donne un cas où elles se rejoignent.
+Sujet de longue durée sur les familles politiques et leurs bases sociales. L’absence de dates oblige à expliciter le début de la Troisième République et le début des années 1990 comme bornes de travail. Au brouillon, distinguez la chronologie des alliances électorales de celle des grèves et des réformes. Le Front populaire donne un cas où elles se rejoignent.
 
 ### Analyse du sujet
 
@@ -59,7 +61,7 @@ Le plan mêle chronologie et analyse des formes d’unité. Les césures de 1920
 ##### Solution
 
 - **II.1 — Front populaire et réformes sociales.** L’antifascisme rapproche radicaux, socialistes et communistes après le 6 février 1934. Distinguez la victoire électorale, le gouvernement et les occupations. Le PCF soutient Blum à la Chambre. Les salariés qui occupent leurs établissements modifient les conditions de négociation, d’où l’utilité de distinguer les accords Matignon des lois sur les quarante heures et les congés payés. La non-intervention en Espagne divise les partenaires sur la portée de leur engagement antifasciste.
-- **II.2 — Acquis de la Libération et nouveaux clivages.** Le CNR adopte son programme en 1944 avec une pluralité de partis et d’organisations. Les ordonnances de 1945 sur la Sécurité sociale donnent un caractère institutionnel à la solidarité. En mai 1947, le renvoi des ministres communistes rompt la formule tripartite. L’Algérie déplace ensuite le clivage. En 1956, le vote des pouvoirs spéciaux au gouvernement de Guy Mollet, auquel s’associent les députés communistes, montre que les positions sur la guerre traversent aussi les partis de gauche.
+- **II.2 — Acquis de la Libération et nouveaux clivages.** Le CNR adopte son programme en 1944 avec une pluralité de partis et d’organisations. Les ordonnances de 1945 sur la Sécurité sociale organisent une solidarité financée, dans le régime général, par les cotisations des employeurs et des salariés. En mai 1947, le renvoi des ministres communistes rompt la formule tripartite. L’Algérie déplace ensuite le clivage. En 1956, les députés communistes votent les pouvoirs spéciaux au gouvernement du Front républicain dirigé par Guy Mollet. Au sein de la SFIO, les désaccords sur la guerre se doublent en 1958 d’une division sur le retour de De Gaulle. Des opposants à la ligne de Mollet fondent le Parti socialiste autonome.
 - *Transition.* La crise du régime liée à la guerre d’Algérie et la mise en place d’un nouvel exécutif obligent les gauches à changer de stratégie électorale.
 
 #### Partie III — La conquête de la présidence réorganise les gauches
@@ -70,7 +72,7 @@ Le plan mêle chronologie et analyse des formes d’unité. Les césures de 1920
 ##### Solution
 
 - **III.1 — Construire une candidature et un programme.** En 1965, Mitterrand, soutenu par différentes formations de gauche, affronte de Gaulle au second tour de la présidentielle. Mai 1968 et les débats sur l’autogestion montrent la diversité des attentes syndicales et militantes. Après Épinay en 1971, le Programme commun de 1972 organise la coopération entre socialistes, communistes et radicaux de gauche, alors que leur hiérarchie électorale reste en jeu. La rupture des négociations en 1977 fait apparaître cette concurrence.
-- **III.2 — Gouverner dans un cadre européen.** L’alternance de 1981 associe libertés publiques et décisions économiques. Les lois Auroux de 1982 étoffent les droits des salariés à l’intérieur de l’entreprise. En 1983, les dévaluations et la décision de rester dans le SME conduisent à infléchir la politique économique. Les ministres communistes quittent le gouvernement en 1984. La prééminence nouvelle du PS modifie ainsi le rapport entre unité électorale, politique économique et mobilisation sociale.
+- **III.2 — Gouverner dans un cadre européen.** À l’abolition de la peine de mort en 1981 succèdent les nationalisations de février 1982. Les lois Auroux de 1982 étoffent les droits des salariés à l’intérieur de l’entreprise. En mars 1983, la troisième dévaluation du franc depuis 1981 et le choix de rester dans le SME accompagnent le tournant de la rigueur. Les ministres communistes quittent le gouvernement en 1984. Comparez le financement du régime général en 1945 avec la création, sous Michel Rocard en 1990, de la contribution sociale généralisée, qui touche aussi les revenus du patrimoine. La prééminence nouvelle du PS modifie ainsi le rapport entre unité électorale, politique économique et mobilisation sociale.
 - *Vers la conclusion.* Les ruptures de coalition ont souvent laissé subsister des réformes durables que des gouvernements ultérieurs ont reprises ou adaptées.
 
 ### Références et exemples
@@ -89,9 +91,9 @@ Le plan mêle chronologie et analyse des formes d’unité. Les césures de 1920
 
 ##### Solution
 
-**Introduction.** En juin 1981, après l’élection de François Mitterrand et la victoire législative de la gauche, quatre ministres communistes entrent au gouvernement. Cette participation, la première depuis 1947, réunit des partis séparés par soixante ans de concurrence. Le pluriel « les gauches » renvoie à des traditions qui se reconnaissent à des degrés divers dans l’égalité politique et sociale, de la gauche républicaine et radicale aux socialistes, communistes et courants de la gauche issue des mobilisations des années 1960. Leurs frontières bougent avec la place prise par la République et par la question sociale. Depuis les débuts de la Troisième République jusqu’à la fin des années 1980, on peut suivre leur formation, les épreuves de l’unité au gouvernement, puis la recomposition qui débouche sur l’alternance de 1981.
+**Introduction.** En juin 1981, après l’élection de François Mitterrand et la victoire législative de la gauche, quatre ministres communistes entrent au gouvernement. Cette participation, la première depuis 1947, réunit des partis séparés par soixante ans de concurrence. Le pluriel « les gauches » renvoie à des traditions qui se reconnaissent à des degrés divers dans l’égalité politique et sociale, de la gauche républicaine et radicale aux socialistes, communistes et courants de la gauche issue des mobilisations des années 1960. Leurs frontières bougent avec la place prise par la République et par la question sociale. Depuis les débuts de la Troisième République jusqu’au début des années 1990, on peut suivre leur formation, les épreuves de l’unité au gouvernement, puis la recomposition qui débouche sur l’alternance de 1981.
 
-**Conclusion.** La gauche républicaine a contribué à définir les libertés du régime, puis les coalitions du Front populaire, de la Libération et de 1981 ont élargi les droits sociaux et les moyens d’action de l’État. Chacune de ces transformations a dépendu d’alliances dont les composantes gardaient leur propre projet. À la fin des années 1980, la gauche de gouvernement s’est durablement installée dans la Cinquième République, tandis que les effets de la crise industrielle et les contraintes européennes rouvrent le débat sur la portée de son projet social.
+**Conclusion.** La gauche républicaine a contribué à définir les libertés du régime, puis les coalitions du Front populaire, de la Libération et de 1981 ont élargi les droits sociaux et les moyens d’action de l’État. Chacune de ces transformations a dépendu d’alliances dont les composantes gardaient leur propre projet. Au début des années 1990, la gauche de gouvernement s’est durablement installée dans la Cinquième République, tandis que les effets de la crise industrielle et les contraintes européennes rouvrent le débat sur la portée de son projet social.
 
 ### Pièges à éviter
 
@@ -148,7 +150,7 @@ Les trois moments mettent successivement l’accent sur les stratégies d’acc�
 
 ##### Solution
 
-- **II.1 — Nationaliser pour modifier le partage des revenus.** En Iran en 1951, le choix de contrôler l’industrie pétrolière se heurte à la capacité britannique d’entraver l’écoulement de la production. Le renversement de Mossadegh en 1953 révèle une asymétrie diplomatique supplémentaire. En 1971, la nationalisation du cuivre chilien fait de l’indemnisation des compagnies américaines un différend interétatique. Ces situations montrent comment une question de propriété devient un enjeu de crédit, de commerce et de relations extérieures.
+- **II.1 — Nationaliser pour modifier le partage des revenus.** En Iran, la nationalisation de l’industrie pétrolière, votée en mars 1951 puis mise en œuvre par le gouvernement de Mossadegh, se heurte à la capacité britannique d’entraver l’écoulement de la production. Le renversement de Mossadegh en 1953 révèle une asymétrie diplomatique supplémentaire. En 1971, la nationalisation du cuivre chilien fait de l’indemnisation des compagnies américaines un différend interétatique. Ces situations montrent comment une question de propriété devient un enjeu de crédit, de commerce et de relations extérieures.
 - **II.2 — Négocier collectivement.** La fondation de l’OPEP en 1960 à Bagdad permet de coordonner des producteurs dont les intérêts restent distincts. La résolution 1803 votée par l’Assemblée générale de l’ONU en 1962 donne une formulation juridique générale à la revendication de souveraineté permanente sur les ressources naturelles. Distinguez la portée d’une déclaration de principe et la capacité concrète à peser sur les prix ou les concessions.
 - *Transition.* Les années 1970 révèlent la force de cette recomposition et les possibilités de réaction dont disposent les clients.
 
@@ -159,8 +161,8 @@ Les trois moments mettent successivement l’accent sur les stratégies d’acc�
 
 ##### Solution
 
-- **III.1 — Pression, choc d’offre et adaptation.** En 1973, la guerre israélo-arabe donne un motif politique à l’embargo des exportateurs arabes. La hausse des prix implique aussi l’Iran, membre de l’OPEP. En 1979, la révolution iranienne désorganise la production. L’Agence internationale de l’énergie, créée en 1974, aide des pays consommateurs à préparer une réponse collective en cas de rupture d’approvisionnement. L’essor de la mer du Nord, les économies d’énergie et la concurrence entre producteurs aident à comprendre le reflux des prix en 1986.
-- **III.2 — Régler des usages qui s’étendent au-delà d’une frontière.** Le traité de l’Indus de 1960 répartit les usages principaux des trois rivières de l’Est au bénéfice de l’Inde et des trois rivières de l’Ouest au bénéfice du Pakistan, avec des usages réservés ou autorisés. Dans l’Atlantique Nord, le Royaume-Uni et l’Islande sortent du dernier conflit de la morue en 1976 après la reconnaissance de la zone islandaise de pêche de deux cents milles. La convention de Montego Bay de 1982 codifie ensuite des prérogatives sur les ressources maritimes à travers le régime de la zone économique exclusive.
+- **III.1 — Pression, choc d’offre et adaptation.** En 1973, la guerre israélo-arabe donne un motif politique à l’embargo des exportateurs arabes. La hausse des prix implique aussi l’Iran, membre de l’OPEP. En 1979, la révolution iranienne désorganise la production. L’Agence internationale de l’énergie, créée en 1974, aide des pays consommateurs à préparer une réponse collective en cas de rupture d’approvisionnement. L’essor de la mer du Nord, les économies d’énergie et la concurrence entre producteurs aident à comprendre le reflux des prix en 1986. La crise du Golfe de 1990-1991 permet de mesurer l’évolution de la coopération entre importateurs. En janvier 1991, l’Agence coordonne un plan qui prévoit notamment de puiser dans les stocks pétroliers.
+- **III.2 — Régler des usages qui s’étendent au-delà d’une frontière.** Le traité de l’Indus de 1960 répartit les usages principaux des trois rivières de l’Est au bénéfice de l’Inde et des trois cours d’eau de l’Ouest, dont l’Indus lui-même, au bénéfice du Pakistan, avec des usages réservés ou autorisés. Dans l’Atlantique Nord, le Royaume-Uni et l’Islande sortent du dernier conflit de la morue en 1976 après la reconnaissance de la zone islandaise de pêche de deux cents milles. La convention de Montego Bay de 1982 codifie ensuite des prérogatives sur les ressources maritimes à travers le régime de la zone économique exclusive.
 - *Vers la conclusion.* La nature physique de la ressource explique la forme de l’accord, tandis que le rapport de force détermine qui peut l’obtenir et à quelles conditions.
 
 ### Références et exemples
@@ -196,7 +198,7 @@ Pour comparer deux ressources, relevez le lieu d’extraction ou de prélèvemen
 
 ### Présentation du sujet
 
-Le sujet croise histoire d’un mouvement, institutions et trajectoires de ses membres. Les bornes retenues vont de 1940 à la première cohabitation et à la fin des années 1980. Au brouillon, placez à côté des dates de la carrière de De Gaulle une seconde série portant sur les partis, les élections et ses successeurs.
+Le sujet croise histoire d’un mouvement, institutions et trajectoires de ses membres. Les bornes retenues vont de 1940 au référendum sur le traité de Maastricht en 1992. Au brouillon, placez à côté des dates de la carrière de De Gaulle une seconde série portant sur les partis, les élections et ses successeurs.
 
 ### Analyse du sujet
 
@@ -250,7 +252,7 @@ Les césures de 1958 et de 1969 font passer d’un mouvement cherchant une forme
 ##### Solution
 
 - **III.1 — Organiser la succession à droite.** Pompidou conserve une présidence forte, mais rend possible l’adhésion britannique à la CEE à partir de 1973. En 1974, le soutien de Jacques Chirac à Giscard d’Estaing alors que Chaban-Delmas se présente met en lumière la concurrence des stratégies au sein du camp gaulliste. Le RPR fondé en 1976 donne à Chirac un appareil propre pour reconstruire sa force politique auprès des élus et des militants.
-- **III.2 — Composer avec la cohabitation et l’alternance.** En 1986, la majorité parlementaire de droite permet à Chirac de gouverner avec un président socialiste. Les privatisations rendent visible l’évolution d’une partie des gaullistes vers une pratique économique plus libérale. La cohabitation éprouve la souplesse des institutions de 1958. La candidature et le succès présidentiel de Mitterrand dès 1981 avaient déjà montré que les adversaires de l’origine pouvaient s’y installer durablement.
+- **III.2 — Composer avec la cohabitation et l’alternance.** En 1986, la majorité parlementaire de droite permet à Chirac de gouverner avec un président socialiste. Les privatisations rendent visible l’évolution d’une partie des gaullistes vers une pratique économique plus libérale. La cohabitation éprouve la souplesse des institutions de 1958. La candidature et le succès présidentiel de Mitterrand dès 1981 avaient déjà montré que les adversaires de l’origine pouvaient s’y installer durablement. En 1992, le référendum sur Maastricht divise le RPR entre Chirac, favorable à la ratification, et Séguin et Pasqua, opposés aux transferts de souveraineté.
 - *Vers la conclusion.* Mesurez séparément ce qui survit dans les institutions de la République et ce que les organisations gaullistes continuent à défendre.
 
 ### Références et exemples
@@ -269,7 +271,7 @@ Les césures de 1958 et de 1969 font passer d’un mouvement cherchant une forme
 
 ##### Solution
 
-**Introduction.** En avril 1969, après le rejet par référendum de son projet de régionalisation et de réforme du Sénat, Charles de Gaulle démissionne. Deux mois plus tard, un autre gaulliste, Georges Pompidou, accède à la présidence. Cette succession révèle les deux dimensions de l’intitulé. Le gaullisme désigne une conception de l’État et de l’indépendance nationale issue d’un itinéraire singulier. Les gaullistes sont des résistants, des élus, des militants et des dirigeants qui ont investi cet héritage avec des priorités différentes. De 1940 à la fin des années 1980, leur relation se construit d’abord dans la Résistance puis dans l’opposition, se fixe à la tête de l’État en 1958 et se transforme avec la succession.
+**Introduction.** En avril 1969, après le rejet par référendum de son projet de régionalisation et de réforme du Sénat, Charles de Gaulle démissionne. Deux mois plus tard, un autre gaulliste, Georges Pompidou, accède à la présidence. Cette succession révèle les deux dimensions de l’intitulé. Le gaullisme désigne une conception de l’État et de l’indépendance nationale issue d’un itinéraire singulier. Les gaullistes sont des résistants, des élus, des militants et des dirigeants qui ont investi cet héritage avec des priorités différentes. De 1940 au début des années 1990, leur relation se construit d’abord dans la Résistance puis dans l’opposition, se fixe à la tête de l’État en 1958 et se transforme avec la succession.
 
 **Conclusion.** La guerre a donné à de Gaulle une autorité que ses partisans ont transformée en mouvement puis en majorité. Les ruptures sur l’Algérie, la compétition pour sa succession et les choix de gouvernement des années 1980 montrent que les gaullistes ont donné des contenus différents à cet engagement. La Cinquième République constitue le legs le plus largement partagé, y compris par les adversaires du gaullisme, tandis que son projet économique et social continue de diviser ses héritiers.
 
@@ -286,7 +288,7 @@ Un courant politique peut se mesurer par son personnel, ses organisations et ses
 
 ### Présentation du sujet
 
-Sujet d’histoire économique mondiale qui exige d’expliquer le fonctionnement des régimes de change. La période retenue va de l’après-1918 à la fin des années 1980. Au brouillon, pour chaque régime, inscrivez l’actif de réserve, la règle de conversion et les moyens de financement d’un déficit extérieur.
+Sujet d’histoire économique mondiale qui exige d’expliquer le fonctionnement des régimes de change. La période retenue va de l’après-1918 au début des années 1990. Au brouillon, pour chaque régime, inscrivez l’actif de réserve, la règle de conversion et les moyens de financement d’un déficit extérieur.
 
 ### Analyse du sujet
 
@@ -308,7 +310,7 @@ Le système monétaire international organise les relations entre monnaies pour 
 
 ### Plan détaillé
 
-La progression suit les changements de règle, car ce qui doit être garanti et par qui se modifie. La dernière partie étudie le financement et la coopération européenne et mondiale pour comprendre comment un système continue de fonctionner sous différents régimes de change.
+La progression suit les changements de règle. Pour chaque période, précisez quelle garantie est offerte et qui la fournit. La dernière partie étudie le financement et la coopération européenne et mondiale pour comprendre comment un système continue de fonctionner sous différents régimes de change.
 
 #### Partie I — Une restauration de l’or mise en échec par la crise
 
@@ -340,7 +342,7 @@ La progression suit les changements de règle, car ce qui doit être garanti et 
 ##### Solution
 
 - **III.1 — Réorienter les financements et le rôle du FMI.** Les accords de la Jamaïque de 1976 reconnaissent plusieurs régimes de change. Le dollar reste recherché pour les placements et le financement international. Les banques recyclent une partie des revenus du pétrole dans des prêts, puis le durcissement monétaire américain augmente le poids des dettes. La crise mexicaine de 1982 entraîne une intervention du FMI avec des conditions d’ajustement. La question de l’autonomie des politiques nationales se pose désormais aussi du côté des pays emprunteurs.
-- **III.2 — Restreindre la volatilité par des accords.** Le SME de 1979 crée des marges de fluctuation autour de cours centraux pour les monnaies participantes. L’ECU sert d’unité de compte à partir d’un panier de monnaies. Au-delà de l’Europe, le Plaza en 1985 montre la faculté de plusieurs grandes puissances à coordonner leur action sur le cours du dollar, avec un objectif conjoncturel. Ces deux réponses diffèrent par leurs participants, leurs outils et la durée de la coordination.
+- **III.2 — Restreindre la volatilité par des accords.** Le SME de 1979 crée des marges de fluctuation autour de cours centraux pour les monnaies participantes. L’ECU sert d’unité de compte à partir d’un panier de monnaies. En septembre 1992, la tension entre stabilité du change et autonomie monétaire réapparaît. Le Royaume-Uni et l’Italie suspendent leur participation au mécanisme de change européen et abaissent leurs taux d’intérêt. Au-delà de l’Europe, le Plaza en 1985 montre la faculté de plusieurs grandes puissances à coordonner leur action sur le cours du dollar, avec un objectif conjoncturel. Ces deux réponses diffèrent par leurs participants, leurs outils et la durée de la coordination.
 - *Vers la conclusion.* Les fonctions de l’ancien compromis se répartissent entre plusieurs institutions et accords, avec une place durable pour la monnaie américaine.
 
 ### Références et exemples
@@ -359,7 +361,7 @@ La progression suit les changements de règle, car ce qui doit être garanti et 
 
 ##### Solution
 
-**Introduction.** En août 1971, Richard Nixon suspend la conversion du dollar en or. Une décision nationale change les conditions de règlement et les anticipations de l’ensemble des États qui accumulent des dollars. Le système monétaire international désigne les règles de change, les moyens de paiement et de réserve et les institutions grâce auxquels les pays règlent leurs transactions. Son fonctionnement dépend de la confiance dans les actifs qui servent de réserve et des moyens dont disposent les pays pour financer ou résorber leurs déséquilibres extérieurs. L’entre-deux-guerres met à l’épreuve la restauration de l’or. L’accord de Bretton Woods construit ensuite une stabilité autour du dollar. Les années 1970 et 1980 voient se recomposer la coopération dans un régime de changes plus flexibles.
+**Introduction.** En août 1971, Richard Nixon suspend la conversion du dollar en or. Une décision nationale change les conditions de règlement et les anticipations de l’ensemble des États qui accumulent des dollars. Le système monétaire international désigne les règles de change, les moyens de paiement et de réserve et les institutions grâce auxquels les pays règlent leurs transactions. Son fonctionnement dépend de la confiance dans les actifs qui servent de réserve et des moyens dont disposent les pays pour financer ou résorber leurs déséquilibres extérieurs. L’entre-deux-guerres met à l’épreuve la restauration de l’or. L’accord de Bretton Woods construit ensuite une stabilité autour du dollar. Des années 1970 au début des années 1990, la coopération se recompose dans un régime de changes plus flexibles.
 
 **Conclusion.** L’expérience de l’entre-deux-guerres a montré le coût de parités rigides lorsque l’activité et les paiements se contractent. Bretton Woods a combiné des changes ajustables, des crédits de soutien et une monnaie de réserve nationale, dont le succès même a fragilisé la convertibilité en or. Le régime qui se forme après 1973 répartit la recherche de stabilité entre le FMI, des arrangements régionaux et des interventions concertées. La centralité du dollar continue toutefois de transmettre aux autres pays les effets des choix monétaires américains.
 
@@ -381,7 +383,7 @@ Sujet à la jonction de l’histoire politique et de la sociologie électorale. 
 ### Analyse du sujet
 
 > [!INDICATION]
-> Interrogez les mots « vote » et « ouvrier ». Quelles personnes travaillent dans une usine mais ne figurent pas, selon les périodes, dans ses listes électorales locales ?
+> Interrogez les mots « vote » et « ouvrier ». Quelles personnes travaillent dans une usine mais ne figurent pas, selon les périodes, sur les listes électorales de leur commune de résidence pour les scrutins politiques ?
 
 ##### Solution
 
@@ -407,7 +409,7 @@ Le plan distingue la construction des médiations, leur période de forte effica
 
 ##### Solution
 
-- **I.1 — Passer d’une expérience de travail à une candidature.** À Carmaux, la grève de 1892 autour du renvoi du maire et mineur Calvignac met en rapport l’autorité dans la mine et le droit des travailleurs à exercer un mandat. La victoire de Jaurès en 1893 traduit cette mobilisation dans une circonscription. À Roubaix la même année, l’élection de Jules Guesde témoigne d’un autre enracinement industriel, dans le textile. Un exemple doit préciser qui mobilise et quel grief trouve une issue électorale.
+- **I.1 — Passer d’une expérience de travail à une candidature.** À Carmaux, la grève de 1892 autour du renvoi de Calvignac, ajusteur à la compagnie des mines et maire de la commune, met en rapport l’autorité dans la mine et le droit des travailleurs à exercer un mandat. La victoire de Jaurès en 1893 traduit cette mobilisation dans une circonscription. À Roubaix la même année, l’élection de Jules Guesde témoigne d’un autre enracinement industriel, dans le textile. Un exemple doit préciser qui mobilise et quel grief trouve une issue électorale.
 - **I.2 — Différencier les canaux de représentation.** La SFIO créée en 1905 et les organisations syndicales offrent des formes d’engagement qui peuvent se renforcer ou garder des priorités propres. Les initiatives du catholicisme social signalent d’autres espaces de mobilisation dans les milieux ouvriers. Sous le suffrage masculin, une ouvrière peut contribuer à un conflit et à la sociabilité militante sans avoir accès à l’urne. Ce décalage conduit à examiner les limites juridiques du groupe observé.
 - *Transition.* Après 1920, plusieurs partis revendiquent la représentation du même milieu social, avec des relais d’inégale densité.
 
@@ -430,7 +432,7 @@ Le plan distingue la construction des médiations, leur période de forte effica
 ##### Solution
 
 - **III.1 — Transformer les milieux du vote.** Les conflits de la sidérurgie lorraine de 1979 manifestent des solidarités fortes au moment où l’emploi industriel se contracte. Les départs, les reconversions et le chômage modifient ensuite le nombre et le rôle des militants sur les lieux de travail. De jeunes salariés peuvent entrer dans des emplois moins stables et dans des collectifs moins denses. Ces évolutions interrogent la transmission du vote de classe plutôt que l’existence même de revendications ouvrières.
-- **III.2 — Comparer des offres et des choix distincts.** En 1981, comparez la capacité d’attraction des candidatures socialiste et communiste. Aux européennes de 1984, le succès national du FN atteste le changement de l’offre, à compléter par des enquêtes sur les catégories d’électeurs. Distinguez le maintien du vote à gauche, la dispersion des voix et l’abstention. Entre deux élections, les votants peuvent changer au sein du même électorat inscrit.
+- **III.2 — Comparer des offres et des choix distincts.** Au premier tour de la présidentielle de 1981, les sondages cités par Jacques Capdevielle dans le cahier du CEVIPOF n° 21 donnent environ 30 % à Mitterrand et 28 % à Marchais parmi les personnes interrogées vivant dans un ménage ouvrier. Au second tour, 72 % des ouvriers eux-mêmes déclarent avoir voté Mitterrand. Précisez à chaque fois le tour et la population étudiée. Un ménage ouvrier peut comprendre des personnes exerçant d’autres métiers. Aux européennes de 1984, le succès national du FN atteste le changement de l’offre, à compléter par des enquêtes sur les catégories d’électeurs. Distinguez le maintien du vote à gauche, la dispersion des voix et l’abstention. Entre deux élections, les votants peuvent changer au sein du même électorat inscrit.
 - *Vers la conclusion.* Une explication convaincante relie les transformations du vote à celles des milieux ouvriers et à l’évolution des partis disponibles.
 
 ### Références et exemples
@@ -449,7 +451,7 @@ Le plan distingue la construction des médiations, leur période de forte effica
 
 ##### Solution
 
-**Introduction.** En 1892, à Carmaux, le renvoi du mineur Jean-Baptiste Calvignac, devenu maire, déclenche une grève. L’élection de Jean Jaurès comme député du Tarn en 1893 prolonge ce conflit sur un autre terrain. Cet épisode relie la condition ouvrière à un vote pour un candidat qui la représente. Les ouvriers forment un ensemble de salariés manuels aux qualifications, métiers et attaches différents. Étudier leur vote suppose de tenir compte des droits politiques, de la participation et du choix entre les candidats. De la fin du XIXe siècle aux années 1980, on peut suivre la formation d’un vote de classe, son organisation autour de plusieurs partis de gauche, puis les effets des recompositions du travail sur les comportements électoraux.
+**Introduction.** En 1892, à Carmaux, le renvoi de Jean-Baptiste Calvignac, ajusteur à la compagnie des mines et nouveau maire de la commune, déclenche une grève. L’élection de Jean Jaurès comme député du Tarn en 1893 prolonge ce conflit sur un autre terrain. Cet épisode relie la condition ouvrière à un vote pour un candidat qui la représente. Les ouvriers forment un ensemble de salariés manuels aux qualifications, métiers et attaches différents. Étudier leur vote suppose de tenir compte des droits politiques, de la participation et du choix entre les candidats. De la fin du XIXe siècle aux années 1980, on peut suivre la formation d’un vote de classe, son organisation autour de plusieurs partis de gauche, puis les effets des recompositions du travail sur les comportements électoraux.
 
 **Conclusion.** Le vote de classe s’est formé par la rencontre d’expériences de travail, de droits politiques et d’organisations capables de représenter ces expériences. Il a été particulièrement visible là où les usines, le tissu résidentiel et les réseaux politiques se recouvraient. À la fin de la période, la désindustrialisation et les changements de l’offre électorale affaiblissent une partie de ces liens. Les trajectoires qui en résultent vont du maintien de fidélités à gauche à l’abstention ou à d’autres choix.
 
@@ -498,7 +500,7 @@ La Seconde Guerre mondiale constitue une césure commune, puis la comparaison en
 ##### Solution
 
 - **I.1 — Reconstruire les empires après 1918.** Les mandats sur des territoires de l’ancien Empire ottoman placent le Royaume-Uni et la France en position de gouverner sous un cadre international qui prévoit l’évolution de ces territoires. Dans les métropoles, l’Exposition coloniale de Vincennes en 1931 donne une représentation favorable de la domination en valorisant l’espace et les productions de l’empire. La contre-exposition de 1931, organisée à Paris par des militants anticolonialistes, indique que l’adhésion métropolitaine au projet impérial est disputée.
-- **I.2 — Comprendre ce que contestent les mobilisations.** Au Kenya, la question des terres met en jeu l’installation de colons et le contrôle des populations établies. En Inde, la marche du sel de 1930 conteste un monopole par des gestes que des habitants de régions différentes peuvent reproduire. L’administration britannique doit faire face à un mouvement coordonné. Les revendications apprennent à changer d’échelle, de l’accès à un bien courant à la capacité d’un peuple à gouverner ses propres affaires.
+- **I.2 — Comprendre ce que contestent les mobilisations.** Au Kenya, la question des terres met en jeu l’installation de colons et le contrôle des populations établies. En Inde, la marche du sel de 1930 conteste un monopole par des gestes que des habitants de régions différentes peuvent reproduire. L’administration britannique doit faire face à un mouvement coordonné. Les militants relient ainsi une revendication sur l’accès à un bien courant à celle du droit d’un peuple à se gouverner.
 - *Transition.* Les empires sont étendus et disputés quand la guerre modifie le rapport de force en Afrique et en Asie.
 
 #### Partie II — La guerre et les réformes impériales ouvrent des issues concurrentes
@@ -598,9 +600,9 @@ Trois positions structurent la démonstration. Clemenceau agit d’abord en élu
 
 ##### Solution
 
-- **II.1 — Accompagner des transformations du régime.** Ministre de l’Intérieur en 1906 puis président du Conseil la même année, Clemenceau gouverne au début de la mise en œuvre de la Séparation. La création du ministère du Travail et de la Prévoyance sociale en octobre 1906 institutionnalise une partie de l’action de l’État dans le domaine du travail. Le radicalisme au gouvernement dispose d’un appareil pour organiser des réformes qui vont au-delà de ses campagnes parlementaires.
+- **II.1 — Accompagner des transformations du régime.** Ministre de l’Intérieur dans le cabinet Sarrien en mars 1906 puis président du Conseil en octobre, Clemenceau gouverne au début de la mise en œuvre de la Séparation. La création du ministère du Travail et de la Prévoyance sociale en octobre 1906 institutionnalise une partie de l’action de l’État dans le domaine du travail. Le radicalisme au gouvernement dispose d’un appareil pour organiser des réformes qui vont au-delà de ses campagnes parlementaires.
 - **II.2 — Fixer les limites de la contestation.** Dans le bassin minier du Pas-de-Calais après Courrières en 1906, le ministre est confronté à un conflit sur fond de catastrophe industrielle. Il combine intervention auprès des acteurs et maintien de l’ordre par la troupe. Les violences et les arrestations lors de la crise de Draveil et Villeneuve-Saint-Georges en 1908 accusent la rupture avec des militants de la CGT. La comparaison permet de préciser en quoi l’usage de l’autorité recompose les alliances du radicalisme.
-- *Transition.* Le passage de 1906-1909 à 1917 conserve l’expérience d’un exécutif fort, qui s’exerce désormais dans une crise militaire et nationale.
+- *Transition.* De 1915 à 1917, Clemenceau préside la commission de l’Armée du Sénat. Il passe ainsi du contrôle parlementaire de l’effort de guerre à sa direction politique.
 
 #### Partie III — Conduire la guerre et négocier la sécurité de la France
 
@@ -688,7 +690,7 @@ La reconstruction pose d’abord la question des lieux et des rendez-vous commun
 
 ##### Solution
 
-- **II.1 — Disposer de temps libre et de lieux de pratique.** La troisième semaine de congés payés en France en 1956 élargit les disponibilités pour des loisirs, dont le ski prend une part croissante dans des stations aménagées. Les coûts du déplacement et du matériel sélectionnent les publics. À un autre niveau, la campagne *Trimm dich* lancée en RFA en 1970 par la fédération nationale des sports cherche à toucher des personnes éloignées de la compétition, en les invitant à pratiquer pour leur santé.
+- **II.1 — Disposer de temps libre et de lieux de pratique.** En France, la troisième semaine de congés payés en 1956 libère du temps pour les loisirs. L’aménagement de stations de sports d’hiver favorise la diffusion du ski. Les coûts du déplacement et du matériel sélectionnent les publics. À un autre niveau, la campagne *Trimm dich* lancée en RFA en 1970 par la fédération nationale des sports cherche à toucher des personnes éloignées de la compétition, en les invitant à pratiquer pour leur santé.
 - **II.2 — Faire reconnaître les catégories de pratiquants.** Les Jeux de Rome de 1960, reconnus rétrospectivement comme les premiers Jeux paralympiques, donnent une visibilité internationale au sport pratiqué par des personnes handicapées. La reconnaissance du football féminin par la FFF en 1970 fournit aux joueuses un accès aux structures fédérales. Pour mesurer l’effet d’une décision, examinez la possibilité de s’entraîner, de participer à des compétitions et d’être visible dans les médias.
 - *Transition.* L’élargissement du nombre de pratiquants et l’audience du spectacle sportif ouvrent de nouveaux débouchés commerciaux et posent des problèmes d’organisation.
 
@@ -768,7 +770,7 @@ La progression chronologique mesure les réorganisations du travail à trois mom
 ##### Solution
 
 - **I.1 — Produire en ménage et vendre au-delà du village.** La polyculture familiale et les vignobles du Midi engagent des répartitions différentes du travail et du risque. Le chemin de fer élargit le marché du vin. La reconstitution du vignoble après le phylloxéra requiert de nouveaux investissements et des savoir-faire. À Maraussan en 1901, la vente coopérative accroît la capacité de négociation de petits producteurs. Elle éclaire les liens entre le geste de travail, son financement et le bénéfice que le ménage peut en tirer.
-- **I.2 — Rendre visibles les circulations et le travail familial.** Les migrants saisonniers du bâtiment venus de la Creuse articulent un revenu obtenu hors du village et une vie familiale qui peut rester rurale. Dans les fermes, les femmes contribuent de longue date à la production, à la vente et aux soins du ménage. Les absences masculines après la mobilisation de 1914 leur donnent souvent de nouvelles responsabilités de conduite de l’exploitation sans que cela se traduise uniformément dans la propriété ou les statuts.
+- **I.2 — Rendre visibles les circulations et le travail familial.** Les migrants saisonniers du bâtiment venus de la Creuse articulent un revenu obtenu hors du village et une vie familiale qui peut rester rurale. Dans les fermes, les femmes contribuent de longue date à la production, à la vente et aux soins du ménage. Les absences masculines après la mobilisation de 1914 leur donnent souvent de nouvelles responsabilités de conduite de l’exploitation sans que cela se traduise uniformément dans la propriété ou les statuts. Dans les années 1920, le recrutement sous contrat de salariés agricoles polonais, facilité par la convention franco-polonaise de 1919, illustre une autre mobilité. Les écarts de salaire favorisent ensuite des départs vers les mines.
 - *Transition.* Les relations avec les marchés existent déjà lorsqu’après 1945 des interventions publiques et des transformations techniques en accélèrent les effets.
 
 #### Partie II — La modernisation accélère la spécialisation et transforme les métiers
@@ -789,7 +791,7 @@ La progression chronologique mesure les réorganisations du travail à trois mom
 
 ##### Solution
 
-- **III.1 — Adapter le travail à de nouvelles contraintes.** Les quotas laitiers de 1984 bornent la production par une pénalisation des dépassements, tandis que la réforme de la PAC en 1992 baisse certains prix garantis et accorde des aides compensatoires. En Bretagne, les problèmes de pollution de l’eau par les nitrates font intervenir des collectivités et des usagers dans les débats sur l’élevage intensif. Les producteurs consacrent davantage de temps à des démarches commerciales, techniques et administratives. La vente directe et l’accueil sont des options qui demandent des compétences et des débouchés propres.
+- **III.1 — Adapter le travail à de nouvelles contraintes.** Les quotas laitiers de 1984 soumettent à un prélèvement les quantités livrées ou vendues directement au-delà des seuils prévus, tandis que la réforme de la PAC en 1992 baisse certains prix garantis et accorde des aides compensatoires. En Bretagne, les problèmes de pollution de l’eau par les nitrates font intervenir des collectivités et des usagers dans les débats sur l’élevage intensif. Les producteurs consacrent davantage de temps à des démarches commerciales, techniques et administratives. La vente directe et l’accueil sont des options qui demandent des compétences et des débouchés propres.
 - **III.2 — Recomposer les rapports entre habitat et emploi.** La demande touristique stimule les activités d’accueil dans certains territoires. La périurbanisation accroît les trajets entre domicile rural et emploi en ville, tout en suscitant des besoins locaux de services et de construction. Dans des bourgs éloignés, la fermeture d’établissements industriels ou de commerces peut freiner cette diversification. Les campagnes connaissent donc des perspectives différentes selon leur accessibilité, leur équipement et leur tissu d’activités.
 - *Vers la conclusion.* Une baisse du nombre d’exploitants peut s’accompagner d’une réorganisation économique locale qui dépend des autres types d’emploi et de la proximité urbaine.
 
@@ -948,7 +950,7 @@ La succession des cadres d’exercice compte autant que les grandes dates de con
 ##### Solution
 
 - **I.1 — Occuper et négocier.** En 1936, les occupations donnent aux salariés un lieu pour tenir la mobilisation et contraignent employeurs et gouvernement à négocier. Les accords Matignon, négociés dans la nuit du 7 au 8 juin, portent notamment sur les salaires, la liberté syndicale et les conventions collectives. Les lois de juin relatives aux congés payés et aux quarante heures transforment une autre partie des demandes en règles générales. Le cas explique la force d’une mobilisation dont les résultats se jouent à plusieurs niveaux.
-- **I.2 — Faire grève sous contrainte d’interdiction et de répression.** En mai-juin 1941, dans le Nord et le Pas-de-Calais, les mineurs obtiennent une mobilisation collective autour de questions de ravitaillement et de salaire dans une zone sous autorité allemande. Les arrestations et déportations révèlent le prix élevé de ce mode d’action. La Charte du travail de Vichy interdit ensuite la grève dans un projet d’organisation professionnelle qui encadre les rapports de travail.
+- **I.2 — Faire grève sous contrainte d’interdiction et de répression.** En mai-juin 1941, dans le Nord et le Pas-de-Calais, les mineurs se mobilisent pour le ravitaillement et les salaires dans une zone sous autorité allemande. Les arrestations et déportations révèlent le prix élevé de ce mode d’action. La Charte du travail de Vichy du 4 octobre 1941 interdit ensuite la grève dans un projet d’organisation professionnelle qui encadre les rapports de travail.
 - *Transition.* La reconnaissance de 1946 change le cadre juridique, tandis que le rapport de force autour de l’usage du droit demeure un enjeu politique.
 
 #### Partie II — La reconnaissance du droit et la diversité de son exercice
@@ -1015,7 +1017,7 @@ Sujet de politique et de relations internationales sur une idée qui circule ent
 
 ##### Solution
 
-Le panarabisme est un projet d’unité politique ou de solidarité fondé sur une appartenance arabe commune. La langue et l’histoire partagées y occupent une place importante. Les justifications religieuses varient et des chrétiens comme Michel Aflak participent à des formulations laïques du nationalisme arabe. La Ligue arabe est une organisation interétatique. La République arabe unie constitue une tentative de fusion. La Palestine agit comme cause fédératrice, tandis que les organisations palestiniennes construisent leur propre représentation. 1919 correspond à l’ouverture d’un processus de partage territorial après la fin de l’Empire ottoman. 1990 permet d’éprouver les solidarités autour de l’invasion du Koweït.
+Le panarabisme est un projet d’unité politique ou de solidarité fondé sur une appartenance arabe commune. La langue et l’histoire partagées y occupent une place importante. Les justifications religieuses varient et des chrétiens comme Michel Aflak participent à des formulations laïques du nationalisme arabe. La Ligue arabe est une organisation interétatique. La République arabe unie constitue une tentative de fusion. La Palestine agit comme cause fédératrice, tandis que les organisations palestiniennes construisent leur propre représentation. En 1919, la conférence de la paix ouvre les négociations sur le sort des provinces arabes après la défaite ottomane de 1918. Le sultanat subsiste jusqu’en 1922. 1990 permet d’éprouver les solidarités autour de l’invasion du Koweït.
 
 ### Problématique
 
@@ -1030,14 +1032,14 @@ Le panarabisme est un projet d’unité politique ou de solidarité fondé sur u
 
 Le plan distingue l’émergence de projets d’unité sous la contrainte des mandats, l’apogée de l’expérience nassérienne puis la dissociation des solidarités et des stratégies d’État. Les crises de 1956 et de 1967 sont des tests de crédibilité à des moments différents.
 
-#### Partie I — Un idéal d’unité après la disparition de l’Empire ottoman
+#### Partie I — Un idéal d’unité face au partage des provinces arabes de l’Empire ottoman
 
 > [!INDICATION]
 > Prenez une revendication faite au lendemain de la guerre, puis une institution créée par des gouvernements déjà constitués.
 
 ##### Solution
 
-- **I.1 — Revendiquer une souveraineté contre la tutelle.** Fayçal défend la cause de l’indépendance arabe à Paris en 1919. À Damas en 1920, l’éviction du royaume arabe après Maysaloun confirme l’installation du mandat français. La Palestine fait circuler des solidarités, notamment lors de la révolte de 1936-1939. Les frontières et les mandats donnent à l’idée de communauté arabe un adversaire commun tout en multipliant les cadres administratifs de l’action politique.
+- **I.1 — Revendiquer une souveraineté contre la tutelle.** Fayçal défend la cause de l’indépendance arabe à Paris en 1919. Distinguez l’attribution du mandat sur la Syrie et le Liban à la France à San Remo en avril 1920, la chute du royaume de Fayçal après Maysaloun en juillet et l’entrée en vigueur du mandat en 1923. La Palestine fait circuler des solidarités, notamment lors de la révolte de 1936-1939. Les frontières et les mandats donnent à l’idée de communauté arabe un adversaire commun tout en multipliant les cadres administratifs de l’action politique.
 - **I.2 — Définir les cadres de l’action commune.** La Ligue arabe de 1945 réunit des États qui entendent garder leur souveraineté. Le Baas fondé en 1947 donne à l’unité un contenu social et politique plus exigeant, lié à la transformation des sociétés arabes. La guerre de 1948 révèle les divergences entre les États qui se mobilisent autour de la Palestine. Nommez la nature de chaque organisation avant de juger de sa capacité à décider.
 - *Transition.* Sous Nasser, un État arabe devient le relais d’un discours d’unité qui rencontre une audience au-delà de ses frontières.
 
@@ -1048,7 +1050,7 @@ Le plan distingue l’émergence de projets d’unité sous la contrainte des ma
 
 ##### Solution
 
-- **II.1 — De la puissance égyptienne à une audience arabe.** Le régime issu des Officiers libres en 1952 cherche une autonomie extérieure. La nationalisation du canal en juillet 1956 et le retrait des forces étrangères renforcent la légitimité de Nasser. La radio *La Voix des Arabes* relaie cette victoire politique. L’émission traverse les frontières et permet à des publics de se reconnaître dans une cause anticoloniale commune sans déplacer l’autorité de leurs gouvernements.
+- **II.1 — De la puissance égyptienne à une audience arabe.** Le régime issu des Officiers libres en 1952 cherche une autonomie extérieure. La nationalisation de la compagnie du canal de Suez en juillet 1956 et le retrait des forces étrangères renforcent la légitimité de Nasser. La radio *La Voix des Arabes* relaie cette victoire politique. L’émission traverse les frontières et permet à des publics de se reconnaître dans une cause anticoloniale commune sans déplacer l’autorité de leurs gouvernements.
 - **II.2 — Éprouver l’unité par l’exercice du pouvoir.** En 1958, l’Égypte et la Syrie forment la République arabe unie. Le poids du pouvoir central au Caire mécontente des élites syriennes et le retrait de la Syrie en 1961 dissout l’union. À partir de 1962, les soutiens opposés de l’Égypte et de l’Arabie saoudite dans le conflit du Yémen matérialisent une rivalité sur la nature des régimes dans la région. Ces cas rendent compte des difficultés politiques concrètes de la fusion et de la coopération.
 - *Transition.* Le revers de 1967 remet en cause la capacité de l’Égypte à incarner le projet, même lorsque certaines solidarités demeurent.
 
@@ -1060,7 +1062,7 @@ Le plan distingue l’émergence de projets d’unité sous la contrainte des ma
 ##### Solution
 
 - **III.1 — Agir ensemble sur des objectifs définis.** La défaite de 1967 affaiblit la prétention du nassérisme à libérer les territoires occupés. La guerre d’octobre 1973 et les mesures pétrolières prises par des pays arabes montrent des possibilités de coordination. En 1974, le sommet de Rabat reconnaît l’OLP comme seul représentant légitime du peuple palestinien. L’autonomie de cette représentation souligne la différence entre soutien arabe et prise en charge du projet palestinien par un État tiers.
-- **III.2 — Voir l’écart entre la communauté proclamée et la sécurité des régimes.** Les branches au pouvoir en Syrie et en Irak se réclament du Baas et se font concurrence. Le traité entre l’Égypte et Israël en 1979 se traduit par la suspension égyptienne de la Ligue. En août 1990, l’Irak envahit le Koweït. La divergence des réactions arabes confirme que chaque gouvernement arbitre ses engagements régionaux selon ses propres intérêts de sécurité et ses alliances.
+- **III.2 — Voir l’écart entre la communauté proclamée et la sécurité des régimes.** Les branches au pouvoir en Syrie et en Irak se réclament du Baas et se font concurrence. Après la signature du traité de paix avec Israël en 1979, la Ligue arabe suspend l’Égypte jusqu’en 1989. En août 1990, l’Irak envahit le Koweït. La divergence des réactions arabes confirme que chaque gouvernement arbitre ses engagements régionaux selon ses propres intérêts de sécurité et ses alliances.
 - *Vers la conclusion.* Les décisions communes relèvent souvent d’une question précise et laissent aux États des capacités de choix propres qui limitent les projets de fusion.
 
 ### Références et exemples
@@ -1096,7 +1098,7 @@ Dans l’histoire d’un projet d’unité, distinguez audience sociale, organis
 
 ### Présentation du sujet
 
-Sujet d’histoire politique locale qui s’étend au siècle entier, de la formation des réseaux socialistes à la recomposition de la fin des années 1990. L’implantation communiste se mesure en voix, en sièges, en militants et en pouvoirs municipaux. Préparez une comparaison entre une banlieue, un bassin industriel et un espace rural.
+Ce sujet d’histoire politique locale part des réseaux socialistes du début du XXe siècle dont héritent les communistes en 1920. Dans les bornes du programme, suivez les implantations jusqu’au début des années 1990. L’implantation communiste se mesure en voix, en sièges, en militants et en pouvoirs municipaux. Préparez une comparaison entre une banlieue, un bassin industriel et un espace rural.
 
 ### Analyse du sujet
 
@@ -1139,18 +1141,18 @@ Les étapes de fondation, de consolidation et d’érosion donnent un fil chrono
 ##### Solution
 
 - **II.1 — Articuler mémoire et relations de travail.** Dans le Limousin, les maquis associés à Georges Guingouin lient la mémoire de la Résistance à des mobilisations rurales. À Sallaumines, dans le bassin minier du Pas-de-Calais, les relations à la mine, au syndicat et dans le logement minier donnent d’autres supports aux fidélités. Le rôle de la mémoire se conjugue ici avec des activités et des relations encore présentes après la Libération.
-- **II.2 — Utiliser l’échelon municipal pour durer.** Les municipalités interviennent par le logement social, les équipements sportifs et les services destinés aux familles. La cité de la Maladrerie à Aubervilliers, conçue à partir des années 1970 avec Renée Gailhoustet, donne un cas de réalisation associant cadre de vie et logement social. L’accès à un service de la commune et la familiarité avec des élus peuvent entretenir des liens électoraux au-delà de l’adhésion explicite à la doctrine nationale.
+- **II.2 — Utiliser l’échelon municipal pour durer.** En première couronne parisienne, le nombre de municipalités communistes passe de 46 en 1971 à 54 en 1977. Distinguez cet apogée municipal du succès électoral national de la Libération. Les municipalités interviennent par le logement social, les équipements sportifs et les services destinés aux familles. La cité de la Maladrerie à Aubervilliers, conçue à partir des années 1970 avec Renée Gailhoustet, donne un cas de réalisation associant cadre de vie et logement social. L’accès à un service de la commune et la familiarité avec des élus peuvent entretenir des liens électoraux au-delà de l’adhésion explicite à la doctrine nationale.
 - *Transition.* L’effacement progressif de certains cadres d’emploi atteint les implantations de manière inégale, selon le poids propre acquis par les services et les élus locaux.
 
 #### Partie III — Érosion des bases industrielles et différenciation des trajectoires locales
 
 > [!INDICATION]
-> Comparez deux communes autrefois communistes et relevez ce qui change dans l’emploi, la composition de l’électorat et les ressources des élus.
+> Comparez deux communes dirigées par le PCF à la veille des municipales de 1983 et relevez ce qui change dans l’emploi, la composition de l’électorat et les ressources des élus.
 
 ##### Solution
 
 - **III.1 — Perdre des lieux de recrutement et recomposer les publics.** Les fermetures de mines et d’usines réduisent le nombre de lieux d’organisation communs aux syndicats et au parti. Les arrivées de nouveaux habitants modifient les réseaux locaux, alors que l’accès à l’urne dépend de la citoyenneté et des inscriptions. La concurrence socialiste réduit aussi le poids d’un vote communiste autrefois dominant dans plusieurs secteurs à gauche. Distinguez ces changements d’offre politique et de composition sociale.
-- **III.2 — Comparer les défaites et les continuités.** En 1995, la droite emporte Le Havre après trente ans de direction communiste, tandis qu’Ivry conserve sa mairie communiste. Cette différence donne une mesure de l’autonomie des trajectoires municipales. La participation du PCF à la gauche plurielle à partir de 1997 rappelle que la participation au gouvernement se joue sur un autre terrain que la conservation des bastions.
+- **III.2 — Comparer les défaites et les continuités.** En 1983, la liste de droite menée par Patrick Balkany bat celle du maire communiste Parfait Jans à Levallois-Perret. À Ivry, Jacques Laloë est reconduit et le PCF conserve la mairie au début des années 1990. Comparez la capacité de la droite à surmonter ses divisions à Levallois et la continuité des liens tissés à Ivry par les services municipaux.
 - *Vers la conclusion.* Les implantations tiennent à la combinaison des réseaux locaux, des élus et des transformations nationales. Des évolutions semblables de l’emploi peuvent donc avoir des effets politiques différents.
 
 ### Références et exemples
@@ -1160,7 +1162,7 @@ Les étapes de fondation, de consolidation et d’érosion donnent un fil chrono
 | Élection de Georges Marrane à la mairie d’Ivry-sur-Seine, 1925 | Une force militante conquiert des responsabilités locales et crée de nouveaux relais. | I.1 |
 | Annie Fourcaut, *Bobigny, banlieue rouge*, 1986 | L’étude locale permet de reconstituer les liens entre installation populaire, réseaux et conquête municipale. | I.1 et II.2 |
 | Maquis de Georges Guingouin en Limousin pendant l’Occupation | La Résistance est une ressource d’implantation qui intervient aussi en milieu rural. | II.1 |
-| Élections municipales au Havre et à Ivry-sur-Seine, 1995 | La comparaison montre des trajectoires locales différentes dans la même conjoncture nationale. | III.2 |
+| Élections municipales à Levallois-Perret et à Ivry-sur-Seine, 1983 | La comparaison montre des trajectoires locales différentes dans la même conjoncture nationale. | III.2 |
 
 ### Introduction et conclusion rédigées
 
@@ -1169,9 +1171,9 @@ Les étapes de fondation, de consolidation et d’érosion donnent un fil chrono
 
 ##### Solution
 
-**Introduction.** En 1925, Georges Marrane devient maire d’Ivry-sur-Seine. La municipalité acquise aux communistes donne au parti une assise dans les communes industrielles qui entourent Paris. D’autres implantations durables se forment dans des villes minières, des ports et des campagnes. Les « banlieues rouges » désignent des communes populaires où l’enracinement communiste se traduit par des votes, des réseaux militants et, souvent, une administration municipale. Les « terres communistes » renvoient plus largement à des territoires de fidélité politique, parfois ruraux. Au XXe siècle, la formation de ces implantations, leur apogée au lendemain de la guerre et leurs fragilisations lors des dernières décennies montrent comment se construit une réussite politique à l’échelle locale.
+**Introduction.** En 1925, Georges Marrane devient maire d’Ivry-sur-Seine. La municipalité acquise aux communistes donne au parti une assise dans les communes industrielles qui entourent Paris. D’autres implantations durables se forment dans des villes minières, des ports et des campagnes. Les « banlieues rouges » désignent des communes populaires où l’enracinement communiste se traduit par des votes, des réseaux militants et, souvent, une administration municipale. Les « terres communistes » renvoient plus largement à des territoires de fidélité politique, parfois ruraux. De la scission de Tours en 1920 au début des années 1990, la formation de ces implantations, leur consolidation à la Libération et leur évolution contrastée après les municipales de 1977 montrent comment se construit et se maintient une influence politique locale.
 
-**Conclusion.** Les territoires communistes ont été construits à partir de liens entre organisation politique, conditions de travail, mémoires et action municipale. L’existence de terres rurales, industrielles ou portuaires interdit de ramener ce phénomène à la seule banlieue parisienne. Dans les dernières décennies du siècle, les bases sociales de plusieurs implantations se fragilisent. La permanence de certains élus et services locaux permet cependant à des fidélités de se prolonger au-delà du moment de plus grande influence du parti.
+**Conclusion.** Les territoires communistes ont été construits à partir de liens entre organisation politique, conditions de travail, mémoires et action municipale. L’existence de terres rurales, industrielles ou portuaires interdit de ramener ce phénomène à la seule banlieue parisienne. À partir des années 1970, les bases sociales de plusieurs implantations se fragilisent. La permanence de certains élus et services locaux permet cependant à des fidélités de se prolonger au-delà du moment de plus grande influence du parti.
 
 ### Pièges à éviter
 
@@ -1229,7 +1231,7 @@ Le plan part des premières appropriations visibles dans l’entre-deux-guerres,
 ##### Solution
 
 - **II.1 — Organiser et négocier les transferts.** Le plan Marshall à partir de 1948 facilite l’achat de matériel et la reconstruction. Des missions de productivité conduisent des responsables européens à observer les méthodes américaines, puis à sélectionner ce qu’ils peuvent mettre en place. Dans le cinéma, les dispositions des accords Blum-Byrnes de 1946 relatives aux écrans français ouvrent des possibilités supplémentaires à Hollywood et sont contestées par des professionnels français. Commerce, politique d’alliance et défense d’une production nationale se rencontrent dans ce cas.
-- **II.2 — Transformer des techniques en biens et services adaptés.** En Italie, la Fiat 500 de 1957 donne à l’automobile de masse une taille et un prix adaptés au marché. En France, l’hypermarché Carrefour ouvert en 1963 dans l’Essonne combine libre-service, stationnement et assortiment étendu de produits. L’élévation des revenus, les politiques publiques d’équipement et la densité des villes expliquent la forme et le rythme de ces transformations autant que l’existence d’un modèle étranger.
+- **II.2 — Transformer des techniques en biens et services adaptés.** En Italie, la Fiat Nuova 500 de 1957 donne à l’automobile de masse une taille et un prix adaptés au marché. En France, l’hypermarché Carrefour ouvert en 1963 à Sainte-Geneviève-des-Bois, alors en Seine-et-Oise, combine libre-service, stationnement et assortiment étendu de produits. L’élévation des revenus, les politiques publiques d’équipement et la densité des villes expliquent la forme et le rythme de ces transformations autant que l’existence d’un modèle étranger.
 - *Transition.* La diffusion de biens et de pratiques en fait un terrain de rivalité politique et un répertoire dont les Européens peuvent reprendre ou contester les usages.
 
 #### Partie III — Revendiquer, contester et réexporter des éléments du modèle
@@ -1249,7 +1251,7 @@ Le plan part des premières appropriations visibles dans l’entre-deux-guerres,
 | --- | --- | --- |
 | Georges Duhamel, *Scènes de la vie future*, 1930 | L’image des États-Unis sert à discuter la standardisation et le devenir de l’Europe. | I.2 |
 | Accords Blum-Byrnes, mai 1946 | Les conditions de diffusion des films résultent d’arbitrages économiques et politiques. | II.1 |
-| Fiat 500, 1957, et hypermarché Carrefour de Sainte-Geneviève-des-Bois, 1963 | Entreprises italienne et française transforment localement des principes de production et de vente de masse. | II.2 |
+| Fiat Nuova 500, 1957, et hypermarché Carrefour de Sainte-Geneviève-des-Bois, 1963 | Les deux entreprises transforment localement des principes de production et de vente de masse. | II.2 |
 | Exposition nationale américaine à Moscou, 1959 | L’accès au confort est présenté comme un argument dans la rivalité des systèmes. | III.1 |
 
 ### Introduction et conclusion rédigées
@@ -1366,7 +1368,7 @@ Pour toute question sur la laïcité, distinguez la règle de droit, ses modalit
 
 ### Présentation du sujet
 
-Sujet d’histoire économique et sociale à l’échelle d’un siècle entier. Comparez plusieurs périodes par des pratiques mesurables ou observables, comme la manière d’acheter, d’équiper le foyer, de se déplacer ou de choisir un loisir. Incluez des situations de pénurie et de rationnement, ainsi que plusieurs régimes économiques.
+Pour ce sujet européen, le XXe siècle s’étudie dans les bornes du programme mondial, de 1918 au début des années 1990. Comparez plusieurs périodes par des pratiques mesurables ou observables, comme la manière d’acheter, d’équiper le foyer, de se déplacer ou de choisir un loisir. Incluez des situations de pénurie et de rationnement, ainsi que plusieurs régimes économiques.
 
 ### Analyse du sujet
 
@@ -1375,7 +1377,7 @@ Sujet d’histoire économique et sociale à l’échelle d’un siècle entier.
 
 ##### Solution
 
-Consommer désigne l’acquisition et l’usage de biens et de services, liés aux besoins et aux goûts. Le revenu, le temps, le travail domestique, le crédit et la distribution conditionnent l’accès aux biens. Les choix contribuent aux appartenances et aux différences sociales. En Europe, la consommation peut être organisée par des mécanismes de marché et par des dispositifs administratifs, comme le rationnement ou l’allocation de biens rares. L’opposition institutionnelle entre Est et Ouest compte à partir de 1945, avec des écarts importants à l’intérieur de chaque ensemble. Le siècle entier inclut les formes commerciales du début des années 1900, les guerres, la croissance d’après-guerre et les recompositions de la fin des années 1990.
+Consommer désigne l’acquisition et l’usage de biens et de services, liés aux besoins et aux goûts. Le revenu, le temps, le travail domestique, le crédit et la distribution conditionnent l’accès aux biens. Les choix contribuent aux appartenances et aux différences sociales. En Europe, la consommation peut être organisée par des mécanismes de marché et par des dispositifs administratifs, comme le rationnement ou l’allocation de biens rares. L’opposition institutionnelle entre Est et Ouest compte à partir de 1945, avec des écarts importants à l’intérieur de chaque ensemble. Les formes commerciales antérieures à 1918 éclairent les pratiques de l’entre-deux-guerres. Suivez ensuite les effets des pénuries, de la croissance d’après-guerre et de l’ouverture des marchés au début des années 1990.
 
 ### Problématique
 
@@ -1388,7 +1390,7 @@ Consommer désigne l’acquisition et l’usage de biens et de services, liés a
 
 ### Plan détaillé
 
-La première partie suit l’essor des circuits marchands jusque dans une période marquée par la pénurie. La deuxième compare les élargissements de l’accès aux biens à l’Ouest et à l’Est. La troisième situe des formes de protection et de différenciation des consommateurs dans les marchés de la fin du siècle.
+La première partie suit l’essor des circuits marchands jusque dans une période marquée par la pénurie. La deuxième compare les élargissements de l’accès aux biens à l’Ouest et à l’Est. La troisième situe des formes de protection et de différenciation des consommateurs dans des marchés en expansion jusqu’au début des années 1990.
 
 #### Partie I — Nouveaux marchés, fortes inégalités et pénuries de guerre
 
@@ -1397,7 +1399,7 @@ La première partie suit l’essor des circuits marchands jusque dans une pério
 
 ##### Solution
 
-- **I.1 — Rendre les marchandises visibles et accessibles.** Le grand magasin Selfridges à Londres en 1909 met en scène les marchandises et la visite. Les catalogues de Manufrance permettent de commander à distance depuis une commune éloignée. Les coopératives britanniques donnent une place différente aux acheteurs dans la distribution. Comparez ces formes par le coût d’accès, la gamme des produits et la place des petits budgets. Le cinéma et la radio illustrent, à une autre échelle, la diffusion de loisirs pendant l’entre-deux-guerres.
+- **I.1 — Rendre les marchandises visibles et accessibles.** En 1918, les Londoniens connaissent déjà la mise en scène des marchandises dans les grands magasins comme Selfridges, ouvert en 1909. Les catalogues de Manufrance permettent de commander à distance depuis une commune éloignée. Les coopératives britanniques donnent une place différente aux acheteurs dans la distribution. Comparez ces formes par le coût d’accès, la gamme des produits et la place des petits budgets. Le cinéma et la radio illustrent, à une autre échelle, la diffusion de loisirs pendant l’entre-deux-guerres.
 - **I.2 — Satisfaire des besoins quand les revenus ou les biens font défaut.** Les crises de chômage des années 1930 resserrent les dépenses des ménages sur les postes indispensables. Les deux guerres posent la question de la répartition de biens rares. Au Royaume-Uni, le rationnement alimentaire se prolonge après 1945 et les dernières restrictions prennent fin en 1954. Cette chronologie permet d’identifier les mécanismes qui restreignent l’accès à la consommation, du manque de revenu en temps de crise au contingentement des produits.
 - *Transition.* La reconstruction des capacités de production et la hausse des revenus ouvrent la voie à des achats réguliers de biens durables, dans des systèmes économiques différents.
 
@@ -1415,22 +1417,22 @@ La première partie suit l’essor des circuits marchands jusque dans une pério
 #### Partie III — Différencier les choix et réguler des marchés élargis
 
 > [!INDICATION]
-> Dans la comparaison de 1989-1990 et des années 1990, séparez les effets sur les magasins, les revenus et les droits de l’acheteur.
+> Entre l’ouverture du mur de Berlin en 1989 et la mise en place du marché unique en 1993, séparez les effets sur les magasins, les revenus et les droits de l’acheteur.
 
 ##### Solution
 
 - **III.1 — Recomposer les dépenses et l’information des ménages.** La montée du chômage dans les années 1970 et 1980 fragilise la progression de la consommation pour une part des ménages. L’essor de la grande distribution modifie la centralité des commerces et la variété des produits. La *Consumers’ Association*, à travers *Which?* depuis 1957, diffuse des essais comparatifs pour permettre aux ménages d’arbitrer entre marques et qualités. D’autres dispositifs informent sur les conséquences de l’achat, comme l’écolabel allemand Ange bleu créé en 1978.
-- **III.2 — Ouvrir les marchés et garantir les achats.** L’union monétaire allemande de 1990 accélère l’ouverture des magasins de l’Est aux produits occidentaux. Le passage au deutschemark modifie aussi les conditions de concurrence et l’emploi des entreprises est-allemandes. Le marché unique européen, entré en vigueur en 1993, contribue à la circulation des produits au sein des États membres. La directive de 1999 sur la vente et les garanties des biens de consommation fixe un socle commun de droits. Deux changements distincts apparaissent, dans la disponibilité des biens et dans la protection du consommateur.
+- **III.2 — Ouvrir les marchés et garantir les achats.** L’union monétaire allemande de 1990 accélère l’ouverture des magasins de l’Est aux produits occidentaux. Le passage au deutschemark modifie aussi les conditions de concurrence et l’emploi des entreprises est-allemandes. Le marché unique européen, entré en vigueur en 1993, contribue à la circulation des produits entre les États membres. La directive de 1993 prévoit que les clauses abusives des contrats conclus avec un professionnel ne lient pas les consommateurs. Deux changements distincts apparaissent, dans la disponibilité des biens et dans la protection du consommateur.
 - *Vers la conclusion.* L’abondance relative ne résout pas à elle seule les questions de revenu, de choix informé et de qualité de l’accès aux biens.
 
 ### Références et exemples
 
 | Référence ou exemple | Ce qu’il permet d’établir | Place dans le plan |
 | --- | --- | --- |
-| Ouverture de Selfridges à Londres, 1909 | Les circuits commerciaux transforment la manière de découvrir et d’acheter les produits. | I.1 |
+| Selfridges à Londres, ouvert en 1909 et déjà établi en 1918 | Les circuits commerciaux transforment la manière de découvrir et d’acheter les produits. | I.1 |
 | Fiat 600, 1955, et Trabant à la fin des années 1950 | La motorisation familiale peut être promue dans des systèmes de vente et de distribution différents. | II |
 | Premier numéro de *Which?*, Royaume-Uni, 1957 | Des acheteurs se dotent d’organisations pour comparer produits et prestations. | III.1 |
-| Directive 1999/44/CE sur certains aspects de la vente et des garanties des biens de consommation | La circulation accrue des produits est accompagnée d’une garantie commune pour les acheteurs. | III.2 |
+| Directive 93/13/CEE du 5 avril 1993 sur les clauses abusives | Des règles communes protègent les consommateurs dans leurs rapports contractuels avec les professionnels. | III.2 |
 
 ### Introduction et conclusion rédigées
 
@@ -1439,9 +1441,9 @@ La première partie suit l’essor des circuits marchands jusque dans une pério
 
 ##### Solution
 
-**Introduction.** En 1990, l’union monétaire allemande donne aux habitants de la République démocratique allemande accès au deutschemark et reconfigure les échanges avec la République fédérale. Les produits ouest-allemands deviennent plus accessibles dans les magasins de l’Est, tandis que la transformation des entreprises menace de nombreux emplois. Le cas montre que consommer suppose aussi un revenu, une distribution et des règles publiques. Le sujet porte sur l’acquisition et l’usage des biens et services, ainsi que sur la signification sociale des choix des ménages. Au XXe siècle, l’essor de nouveaux circuits de vente reste d’abord lié à de fortes inégalités et aux contraintes des guerres. La croissance d’après-guerre élargit la consommation selon des voies différenciées à l’Ouest et à l’Est. Les crises et l’intégration économique à la fin du siècle changent ensuite ses formes et ses régulations.
+**Introduction.** Le 1er juillet 1990, l’union monétaire allemande fait du deutschemark la monnaie officielle de la République démocratique allemande et reconfigure les échanges avec la République fédérale. Les produits ouest-allemands deviennent plus accessibles dans les magasins de l’Est, tandis que la transformation des entreprises menace de nombreux emplois. Le cas montre que consommer suppose aussi un revenu, une distribution et des règles publiques. Le sujet porte sur l’acquisition et l’usage des biens et services, ainsi que sur la signification sociale des choix des ménages. De 1918 au début des années 1990, l’essor des circuits de vente se heurte d’abord aux inégalités héritées du début du siècle et aux pénuries de guerre. La croissance d’après-guerre élargit la consommation selon des voies différenciées à l’Ouest et à l’Est. Les crises et l’intégration économique changent ensuite ses formes et ses régulations.
 
-**Conclusion.** Consommer en Europe au XXe siècle est devenu une manière plus répandue d’organiser le quotidien, de se déplacer et d’affirmer des goûts. La production en série, l’action des États et le développement de la distribution ont ouvert de nouvelles possibilités, que la classe sociale, le genre, le lieu de résidence et le régime économique ont distribuées inégalement. La fin du siècle élargit les marchés et le choix des produits, tout en rendant plus visible le besoin de revenus stables et de droits communs pour en tirer parti.
+**Conclusion.** Consommer en Europe au XXe siècle est devenu une manière plus répandue d’organiser le quotidien, de se déplacer et d’affirmer des goûts. La production en série, l’action des États et le développement de la distribution ont ouvert de nouvelles possibilités, que la classe sociale, le genre, le lieu de résidence et le régime économique ont distribuées inégalement. Au début des années 1990, l’ouverture des marchés élargit le choix des produits, tout en rendant plus visible le besoin de revenus stables et de droits communs pour en tirer parti.
 
 ### Pièges à éviter
 

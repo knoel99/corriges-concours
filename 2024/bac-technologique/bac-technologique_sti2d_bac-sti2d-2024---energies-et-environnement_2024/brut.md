@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D 2024 - Energies et Environnement 2024 · Corrigé
+# Bac technologique STI2D — Énergies et Environnement 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique d'informatique de la filière TSI, session 2024 : durée 3 heures, sans calculatrice, réponses à rendre directement sur le Document Réponse (programmes à compléter en Python, réponses SQL à rédiger). Le sujet comporte deux parties indépendantes et 31 questions.
@@ -11,15 +13,15 @@
 - **Partie I (Q1 à Q27)** : coloration de graphes en Python. On représente un graphe non orienté (matrice d'adjacence, liste d'adjacence), on teste la validité d'une coloration, puis on construit plusieurs algorithmes gloutons de coloration — ordre croissant des sommets, ordre arbitraire, variante de Welsh-Powell (tri par degré décroissant), algorithme DSATUR (degré de saturation recalculé à chaque étape) — et on minore le nombre de couleurs nécessaires par la taille de la plus grande clique.
 - **Partie II (Q28 à Q31)** : quatre requêtes SQL sur une base de données géographiques à quatre tables (Continents, Pays, Inclusion, Frontieres).
 
-Notions du programme mobilisées : listes Python (construction, parcours, test d'appartenance `in`, `len`, `append`, `extend`), complexité temporelle dans le pire des cas, tri par répartition, graphes non orientés (sommet, arête, voisin, degré, clique, degré de saturation), `itertools.combinations`, modèle relationnel (clé primaire, clé étrangère) et requêtes SQL (SELECT, WHERE, JOIN, IN, SUM).
+Notions et outils mobilisés : listes Python (construction, parcours, test d'appartenance `in`, `len`, `append`, `extend`), complexité temporelle dans le pire des cas, tri par répartition, graphes non orientés (sommet, arête, voisin, degré, clique, degré de saturation), `itertools.combinations`, modèle relationnel (clé primaire, clé étrangère) et requêtes SQL (SELECT, WHERE, JOIN, UNION, SUM).
 
 Questions abordables à ne pas laisser passer : Q1 à Q11 (représentations et premier glouton), Q13 à Q17 (fonctions-outils du tri par répartition), Q23, Q25, Q28 à Q31. Questions plus techniques : Q7, Q18, Q19 (complexités), Q22, Q24 (DSATUR), Q27 (recherche exhaustive des cliques). Gestion du temps : la Partie I concentre la difficulté ; prévoir environ 2 h 15 pour elle et 45 min pour la Partie II.
 
-**Précision sur les figures.** Les figures 1 (carte de pays) et 2 (graphe $G_{ex}$) sont des images du PDF, non reproduites dans le texte extrait du sujet. La matrice d'adjacence pré-remplie du Document Réponse (Q1) et les exemples numériques de l'énoncé (Q9, Q10, Q25) déterminent toutes les arêtes de $G_{ex}$ sauf deux : la présence des arêtes $\{0,3\}$ et $\{2,3\}$ ne se lit que sur la figure 2, et le texte impose seulement que l'une au moins des deux existe. Pour Q1, Q2, Q4, Q12 et Q20, les indications et solutions donnent la méthode et tout ce qui est déductible du texte ; les valeurs qui dépendent de la figure sont marquées d'un point d'interrogation — aucune valeur n'est inventée.
-
 ## Partie I — Des algorithmes pour colorer un graphe
 
-Rappel de cours : un graphe non orienté $G = (S, A)$ est formé de sommets reliés deux à deux par des arêtes (non ordonnées). Le degré d'un sommet $s$ est le nombre de ses voisins. Deux représentations en mémoire sont usuelles : la matrice d'adjacence $M$ ($M[i][j] = 1$ ssi $\{i,j\}$ est une arête) et la liste d'adjacence $LA$ ($LA[i]$ = liste des voisins de $i$). Une coloration attribue une couleur (un entier) à chaque sommet ; elle est valide si deux sommets adjacents n'ont jamais la même couleur.
+Rappel de cours : un graphe non orienté $G = (S, A)$ est défini par un ensemble de sommets $S$ et un ensemble $A$ d'arêtes. Chaque arête relie deux sommets sans distinction d'ordre. Le degré d'un sommet $s$ est le nombre de ses voisins.
+
+Deux représentations en mémoire sont usuelles : la matrice d'adjacence $M$ ($M[i][j] = 1$ ssi $\{i,j\}$ est une arête) et la liste d'adjacence $LA$ ($LA[i]$ = liste des voisins de $i$). Une coloration attribue une couleur (un entier) à chaque sommet ; elle est valide si deux sommets adjacents n'ont jamais la même couleur.
 
 **I.1 — Introduction sur un exemple**
 
@@ -35,20 +37,22 @@ Rappel de cours : un graphe non orienté $G = (S, A)$ est formé de sommets reli
 
 Principe : $M[i][j] = 1$ si et seulement si les sommets $i$ et $j$ sont reliés par une arête, et $M[i][j] = 0$ sinon. La matrice est symétrique ($M[i][j] = M[j][i]$) et sa diagonale est nulle (pas de boucle).
 
-Processus de construction : on parcourt les sommets $i$ de $0$ à $n-1$ ; pour chaque sommet $i$, on lit sur le graphe la liste de ses voisins $j$ et l'on pose $M[i][j] = M[j][i] = 1$ ; toutes les autres cases valent $0$.
+On initialise la matrice à zéro. Pour chaque arête $\{i,j\}$ lue sur la figure 2, on inscrit un 1 dans les cases $(i,j)$ et $(j,i)$.
 
-Application à $G_{ex}$ (les deux points d'interrogation sont les seules cases que le texte extrait ne permet pas de trancher ; elles se lisent sur la figure 2, et l'exemple de Q10 impose qu'au moins l'une des deux vaut 1) :
+Dans $G_{ex}$, le sommet 3 est relié à 0, 1, 2 et 4. On obtient donc la matrice suivante.
 
-$$M=\begin{pmatrix}
-0&1&0&?&1&0&1&1\\
+$$
+M=\begin{pmatrix}
+0&1&0&1&1&0&1&1\\
 1&0&1&1&0&0&0&0\\
-0&1&0&?&0&0&0&0\\
-?&1&?&0&1&0&0&0\\
+0&1&0&1&0&0&0&0\\
+1&1&1&0&1&0&0&0\\
 1&0&0&1&0&1&1&1\\
 0&0&0&0&1&0&1&1\\
 1&0&0&0&1&1&0&1\\
 1&0&0&0&1&1&1&0
-\end{pmatrix}$$
+\end{pmatrix}
+$$
 
 > [!METHODE]
 > Toujours remplir une matrice d'adjacence par symétrie : poser M[i][j] et M[j][i] en même temps évite les erreurs de recopie.
@@ -67,10 +71,10 @@ La liste d'adjacence de $G_{ex}$, les voisins étant listés dans l'ordre croiss
 
 ```python
 LA = [
-    [1, 4, 6, 7],      # voisins de 0 (ajouter 3 si l'arête {0, 3} est sur la figure 2)
+    [1, 3, 4, 6, 7],   # voisins de 0
     [0, 2, 3],         # voisins de 1
-    [1],               # voisins de 2 (ajouter 3 si l'arête {2, 3} est sur la figure 2)
-    [1, 4],            # voisins de 3 (ajouter 0 et/ou 2 selon la figure 2)
+    [1, 3],            # voisins de 2
+    [0, 1, 2, 4],      # voisins de 3
     [0, 3, 5, 6, 7],   # voisins de 4
     [4, 6, 7],         # voisins de 5
     [0, 4, 5, 7],      # voisins de 6
@@ -88,8 +92,8 @@ LA = [
 
 #### Solution
 
-- **Matrice d'adjacence** — avantage : le test « $i$ et $j$ sont-ils voisins ? » se fait en $O(1)$ par simple lecture de $M[i][j]$ (de plus, les puissances $M^k$ dénombrent les chemins de longueur $k$). Inconvénient : la mémoire occupée est $O(n^2)$ même pour un graphe creux, et parcourir tous les voisins d'un sommet coûte $O(n)$.
-- **Liste d'adjacence** — avantage : la mémoire est $O(n + m)$ où $m$ est le nombre d'arêtes, et le parcours des voisins du sommet $i$ coûte $O(\deg i)$. Inconvénient : le test d'adjacence entre $i$ et $j$ coûte $O(\deg i)$, soit $O(n)$ dans le pire des cas.
+- **Matrice d'adjacence** — avantage : le test d'adjacence se fait en $O(1)$ par simple lecture de $M[i][j]$. Inconvénient : la mémoire occupée est $O(n^2)$ même pour un graphe creux, et parcourir tous les voisins d'un sommet coûte $O(n)$.
+- **Liste d'adjacence** — avantage : la mémoire est $O(n + m)$ où $m$ est le nombre d'arêtes, et le parcours des voisins du sommet `i` coûte $O(\deg i)$. Inconvénient : le test `j in LA[i]` coûte $O(\deg i)$, soit $O(n)$ dans le pire des cas.
 
 > [!METHODE]
 > Règle de choix à retenir : graphe dense → matrice d'adjacence ; graphe creux → liste d'adjacence.
@@ -103,11 +107,16 @@ LA = [
 
 Le degré de $s$ est $\deg s = \sum_{j} M[s][j] = \mathrm{len}(LA[s])$ :
 
-| Sommet | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-|---|---|---|---|---|---|---|---|---|
-| Degré | $4$ ou $5$ | $3$ | $1$ ou $2$ | $2$, $3$ ou $4$ | $5$ | $3$ | $4$ | $4$ |
+$$
+\begin{array}{c|cccccccc}
+\text{Sommet} & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\
+\hline
+\text{Degré} & 5 & 3 & 2 & 4 & 5 & 3 & 4 & 4
+\end{array}
+$$
 
-Précisément : $\deg 0 = 4 + M[0][3]$, $\deg 2 = 1 + M[2][3]$, $\deg 3 = 2 + M[0][3] + M[2][3]$ ; les deux valeurs inconnues se lisent sur la figure 2.
+> [!METHODE]
+> La somme des degrés vaut $30$. On retrouve bien les $15$ arêtes de la figure 2, chacune comptée à ses deux extrémités.
 
 **I.2 — Tester si une coloration est valide**
 
@@ -150,10 +159,10 @@ def coloration_valide(LA, C):
     return True
 ```
 
-Grâce à la condition `j > i`, chaque arête n'est examinée qu'une seule fois (sinon, chaque arête serait vue deux fois, une fois depuis chaque extrémité).
+Chaque arête figure dans deux listes de voisins. La condition `j > i` permet de comparer les couleurs de ses extrémités une seule fois.
 
 > [!PIEGE]
-> Ne pas oublier la condition `j > i` (ou une convention équivalente) : sinon le parcours reste correct mais double, ce qui fausse le compte de complexité de Q7.
+> Sans `j > i`, une coloration valide entraîne deux comparaisons de couleurs par arête. L'ordre de grandeur du coût reste le même.
 
 ### Q7
 
@@ -165,24 +174,32 @@ Grâce à la condition `j > i`, chaque arête n'est examinée qu'une seule fois 
 
 #### Solution
 
-La double boucle parcourt chaque arête une fois, soit un coût $O(m)$ où $m$ est le nombre d'arêtes. Dans le pire des cas (graphe complet, $m = \frac{n(n-1)}{2}$) :
+Pour une coloration valide, la fonction parcourt les $n$ listes, même vides, et leurs $2m$ entrées, où $m$ est le nombre d'arêtes. Le coût est donc en $O(n+m)$. Un conflit peut écourter le parcours.
+
+Le maximum est atteint sur un graphe complet dont les sommets ont tous des couleurs distinctes. Il y a alors $m = n(n-1)/2$ arêtes, d'où une complexité **quadratique** dans le pire des cas.
 
 $$\boxed{O(n^2)}$$
 
+> [!METHODE]
+> Pour vérifier le terme en $n$, considérer un graphe sans arêtes. La boucle extérieure s'exécute encore $n$ fois.
+
 **I.3 — Un algorithme intuitif de coloration**
 
-Rappel de cours : dans une liste Python, `[-1] * n` construit une liste de $n$ éléments égaux à $-1$ (la multiplication de liste duplique les références, ce qui est sans danger pour un entier, mais dangereux pour une liste). L'algorithme glouton consiste à colorier les sommets un par un, en attribuant à chacun la plus petite couleur non utilisée par ses voisins déjà colorés.
+L'algorithme glouton consiste à colorier les sommets un par un, en attribuant à chacun la plus petite couleur non utilisée par ses voisins déjà colorés.
 
 ### Q8
 
 > [!INDICATION]
-> Comment construire en une instruction une liste de n éléments tous égaux à -1 ?
+> Quel opérateur permet de répéter une liste à un élément ?
 
 #### Solution
 
 ```python
 C = [-1] * n
 ```
+
+> [!METHODE]
+> La répétition d'une liste duplique les références. Ici, l'entier partagé est immuable et l'affectation d'une couleur ne remplace que la référence de la case choisie.
 
 ### Q9
 
@@ -209,7 +226,7 @@ def colore_sommet(C, s, LA):
     C[s] = num_coul
 ```
 
-Vérification sur l'exemple de l'énoncé : avec $C = [0,1,-1,-1,-1,-1,-1,-1]$ et $s = 2$, les voisins colorés de 2 sont {1}, donc `coul_vois = [1]`, `num_coul = 0` et $C$ devient $[0,1,0,-1,-1,-1,-1,-1]$.
+Vérification sur l'exemple de l'énoncé : avec $C = [0,1,-1,-1,-1,-1,-1,-1]$ et $s = 2$, le seul voisin coloré de 2 est le sommet 1, donc `coul_vois = [1]`, `num_coul = 0` et $C$ devient $[0,1,0,-1,-1,-1,-1,-1]$.
 
 > [!METHODE]
 > Une fonction qui « ne renvoie rien mais modifie une liste » agit par effet de bord : ne pas écrire `return C`, mais bien `C[s] = num_coul`.
@@ -243,7 +260,7 @@ Sur $G_{ex}$, la fonction renvoie bien la liste $[0,1,0,2,1,0,2,3]$ annoncée pa
 #### Solution
 
 ```python
-def colorer2(LA, ordre):
+def colorer2(ordre, LA):
     n = len(LA)
     C = [-1] * n
     for s in ordre:
@@ -257,14 +274,13 @@ def colorer2(LA, ordre):
 > Dérouler colorer2 à la main sur Gex avec ordre = [7,6,5,4,3,2,1,0] : appliquer colore_sommet successivement à 7, 6, 5, 4, 3, 2, 1, 0 en ne regardant à chaque fois que les voisins déjà colorés.
 
 > [!INDICATION]
-> Les cinq premiers sommets colorés (7, 6, 5, 4, 3) ne voient que des arêtes connues ; la suite dépend de la présence éventuelle de l'arête {2, 3} sur la figure 2.
+> Au moment de colorer le sommet 0, relever les couleurs de ses voisins. Dans la liste renvoyée, où faut-il écrire la dernière couleur attribuée ?
 
 #### Solution
 
-On applique `colore_sommet` aux sommets 7, 6, 5, 4, 3, 2, 1, 0 dans cet ordre. Les cinq premières couleurs sont déterminées par les seules arêtes connues : $C[7]=0$, $C[6]=1$, $C[5]=2$, $C[4]=3$, $C[3]=0$. La fin dépend de la seule arête $\{2,3\}$, lisible sur la figure 2 :
+On applique `colore_sommet` aux sommets 7, 6, 5, 4, 3, 2, 1, 0 dans cet ordre. Les quatre premiers forment une clique et reçoivent successivement 0, 1, 2 et 3. Le sommet 3 ne voit encore que la couleur 3, donc il reçoit 0. Le sommet 2, voisin de 3, reçoit 1, puis le sommet 1, voisin de 2 et de 3, reçoit 2.
 
-- si $\{2,3\}$ est une arête : $C[2]=1$, $C[1]=2$, $C[0]=4$, donc $C = [4,2,1,0,3,2,1,0]$ et **5 couleurs** sont utilisées ;
-- si $\{2,3\}$ n'est pas une arête (auquel cas $\{0,3\}$ en est une, d'après Q10) : $C[2]=0$, $C[1]=1$, $C[0]=2$, donc $C = [2,1,0,0,3,2,1,0]$ et **4 couleurs** sont utilisées.
+Les voisins de 0 portent alors les quatre couleurs de 0 à 3. Il reçoit donc 4. En rangeant les couleurs par numéro de sommet, on obtient $C=[4,2,1,0,3,2,1,0]$, soit **5 couleurs**.
 
 > [!METHODE]
 > Morale de l'énoncé : le nombre de couleurs du glouton dépend beaucoup de l'ordre de coloration — c'est ce qui motive Welsh-Powell (I.4) puis DSATUR (I.5).
@@ -276,7 +292,7 @@ Rappel de cours : le tri par répartition (counting sort) trie des entiers compr
 ### Q13
 
 > [!INDICATION]
-> Le degré du sommet i dans une liste d'adjacence n'est autre que la longueur de LA[i] : construire la liste des len(LA[i]).
+> Quelle opération sur `LA[i]` donne le nombre de voisins du sommet `i` sans parcourir leur liste ?
 
 #### Solution
 
@@ -306,7 +322,7 @@ def init(n):
 ### Q15
 
 > [!INDICATION]
-> R[i] doit contenir les sommets de degré i : calculer les degrés (Q13), puis répartir chaque sommet s dans le seau R[degre(s)].
+> Après avoir calculé `D = degre(LA)`, utiliser le degré `D[s]` pour choisir le seau où placer le sommet `s`.
 
 #### Solution
 
@@ -345,7 +361,7 @@ Variante concise qui crée aussi une nouvelle liste : `return L[::-1]`.
 ### Q17
 
 > [!INDICATION]
-> On veut les sommets par degré décroissant : après Q15, il suffit de relire les seaux R de l'indice le plus grand au plus petit, en vidant chacun dans une liste résultat.
+> Quel objet faut-il passer à `renverse` pour parcourir les degrés du plus grand au plus petit sans changer l'ordre des sommets de même degré ?
 
 > [!INDICATION]
 > Vérifier sur l'exemple de l'énoncé que l'ordre à l'intérieur d'un seau est conservé.
@@ -356,27 +372,27 @@ Variante concise qui crée aussi une nouvelle liste : `return L[::-1]`.
 def trier_sommets(LA):
     R = ranger(LA)
     L = []
-    for i in range(len(R) - 1, -1, -1):
-        L.extend(R[i])
+    for seau in renverse(R):
+        L.extend(seau)
     return L
 ```
 
 Vérification sur l'exemple de l'énoncé : $R = [[], [4], [0], [1,2,3], []]$, donc $L = [1,2,3,0,4]$.
 
 > [!METHODE]
-> `extend` ajoute tous les éléments d'une liste à la fin d'une autre : c'est le bon outil pour vider un seau dans le résultat.
+> `L.extend(seau)` ajoute les sommets du seau à la fin de `L` dans leur ordre initial. Le seau reste intact.
 
 ### Q18
 
 > [!INDICATION]
-> Compter : combien d'opérations pour calculer les degrés ? pour remplir les seaux ? pour relire les seaux (au total, combien de sommets contient-on dans tous les seaux) ?
+> Combien d'opérations faut-il pour calculer les degrés, puis pour remplir les seaux ?
 
 > [!INDICATION]
-> Conclure que le tri par répartition est linéaire en n, quel que soit le graphe (pire cas compris).
+> Additionner les tailles des seaux pour compter tous les éléments copiés par les appels à `extend`.
 
 #### Solution
 
-`degre`, `ranger` et la boucle finale parcourent chacun $O(n)$ éléments (les seaux contiennent au total $n$ sommets, et `len` est en $O(1)$) : la complexité dans le pire des cas est **linéaire** :
+`degre` coûte $O(n)$ car `len` lit chaque longueur en temps constant. `init` crée les $n$ seaux, puis `ranger` effectue $n$ ajouts. `renverse` copie les $n$ références aux seaux. La boucle finale visite chaque seau une fois et copie au total $n$ sommets avec `extend`. La complexité dans le pire des cas est donc **linéaire**.
 
 $$\boxed{O(n)}$$
 
@@ -399,12 +415,20 @@ def colorer3(LA):
     return C
 ```
 
-Complexité : `trier_sommets` coûte $O(n)$. Pour un sommet $s$, `colore_sommet` construit `coul_vois` en $O(\deg s)$, puis la boucle `while` itère au plus $\deg s + 1$ fois avec un test d'appartenance `in` en $O(\deg s)$ : $O((\deg s)^2)$ au pire. Au total $O\left(\sum_s (\deg s)^2\right) \leq O(n\Delta^2)$, où $\Delta$ est le degré maximal ; dans le pire des cas (graphe complet, $\Delta = n-1$) :
+L'initialisation et `trier_sommets` coûtent $O(n)$. Pour un sommet de degré $d$, `colore_sommet` parcourt ses $d$ voisins.
+
+La liste `coul_vois` contient au plus $d$ éléments, donc l'une des $d+1$ couleurs de 0 à $d$ est libre. La boucle `while` effectue au plus $d+1$ tests d'appartenance, chacun comparant au plus $d$ éléments.
+
+Le coût par sommet est donc en $O(1+d^2)$, y compris pour un sommet isolé. Au total, il est en $O\bigl(n+\sum_s(\deg s)^2\bigr)$. Comme chaque degré est au plus $n-1$, ce coût est au plus cubique.
+
+Dans le graphe complet, les sommets sont traités par numéro croissant. Au sommet $k$, les $k$ précédents ont reçu les couleurs de 0 à $k-1$, dans cet ordre. Les tests réussis demandent $1+2+\cdots+k=k(k+1)/2$ comparaisons.
+
+Pour la seconde moitié des sommets, ce nombre est de l'ordre de $n^2$ par sommet. Le pire cas est donc **cubique**.
 
 $$\boxed{O(n^3)}$$
 
 > [!PIEGE]
-> Le test `num_coul in coul_vois` sur une liste n'est pas en O(1) : c'est lui qui fait passer le coût d'un sommet de O(deg) à O(deg²). Avec un ensemble (`set`), le coût par sommet tomberait à $O(\deg s)$ et le total à $O(m) = O(n^2)$.
+> Chaque test `num_coul in coul_vois` peut parcourir toute la liste. Il faut compter à la fois le nombre de tests et le coût de chacun.
 
 ### Q20
 
@@ -412,19 +436,20 @@ $$\boxed{O(n^3)}$$
 > Dérouler colorer3 sur Gex : calculer les degrés (Q4), les trier par ordre décroissant (Q17), puis appliquer colore_sommet dans cet ordre. Compter le nombre de couleurs utilisées.
 
 > [!INDICATION]
-> Pour savoir si ce nombre est optimal, penser à la clique {4,5,6,7} de Q25 et se demander si une 5-clique existe.
+> En cas d'égalité des degrés, dans quel ordre `ranger` place-t-elle les sommets dans un même seau ?
 
 #### Solution
 
-On colorie les sommets dans l'ordre décroissant de leur degré (Q17), en attribuant à chacun la plus petite couleur disponible (Q9). Les degrés étant ceux de Q4, l'ordre dépend des deux mêmes arêtes de la figure 2 ; dans tous les cas le déroulement donne une coloration en **4 couleurs** :
+D'après Q4, les sommets de degré 5 sont 0 et 4, ceux de degré 4 sont 3, 6 et 7, ceux de degré 3 sont 1 et 5. Le sommet 2 est de degré 2. À degré égal, Q17 conserve l'ordre croissant des numéros.
 
-- si $\{0,3\}$ est une arête : $C = [0,1,0,2,1,0,2,3]$ ;
-- sinon (donc si $\{2,3\}$ est une arête) : $C = [1,0,2,1,0,1,2,3]$.
+Dans l'ordre `[0,4,3,6,7,1,5,2]`, Q9 attribue successivement les couleurs `[0,1,2,2,3,1,0,0]`. La liste renvoyée, indexée par numéro de sommet, est donc
 
-Ces 4 couleurs sont optimales : la clique $\{4,5,6,7\}$ impose $n_c \geq 4$, et il n'existe pas de 5-clique (tout sommet hors de $\{4,5,6,7\}$ est non adjacent à l'un au moins de ces quatre sommets), donc $n_c = 4$.
+$$\boxed{C=[0,1,0,2,1,0,2,3]}$$
+
+Ces **4 couleurs** sont optimales puisque les quatre sommets de la clique $\{4,5,6,7\}$ doivent recevoir des couleurs distinctes.
 
 > [!METHODE]
-> Dès qu'une coloration utilise n_c couleurs, elle est optimale (Q25) : c'est le critère à retenir pour juger un résultat glouton.
+> Dès qu'une coloration valide utilise autant de couleurs qu'une clique compte de sommets, elle est optimale (Q25).
 
 **I.5 — Algorithme DSATUR**
 
@@ -433,16 +458,18 @@ Rappel de cours : le degré de saturation d'un sommet non coloré est le nombre 
 ### Q21
 
 > [!INDICATION]
-> Le degré de saturation de s est le nombre de couleurs distinctes parmi les C[v] pour v voisin de s et C[v] != -1. Penser à éliminer les doublons (set) avant de compter.
+> Quelles valeurs de `C[v]` faut-il ignorer pour ne compter que les couleurs déjà attribuées, chacune une seule fois ?
 
 #### Solution
 
 ```python
 def degre_satur(LA, s, C):
-    return len(set(C[v] for v in LA[s] if C[v] != -1))
+    couleurs = []
+    for v in LA[s]:
+        if C[v] != -1 and C[v] not in couleurs:
+            couleurs.append(C[v])
+    return len(couleurs)
 ```
-
-Ou, sans `set` : construire la liste des couleurs distinctes des voisins colorés de $s$ (en n'ajoutant une couleur que si elle n'y est pas déjà) et renvoyer sa longueur.
 
 > [!PIEGE]
 > Ne pas compter deux fois la même couleur : c'est le nombre de couleurs distinctes qui compte, pas le nombre de voisins colorés.
@@ -488,10 +515,10 @@ def pas_fini(C):
 ### Q24
 
 > [!INDICATION]
-> Compléter le squelette du DR : n = len(LA), D = degre(LA), C = [-1]*n, et la boucle while porte sur pas_fini(C).
+> Quelles données sont fixées avant la boucle et lesquelles dépendent des couleurs déjà attribuées ? S'aider des Q8, Q13 et Q23.
 
 > [!INDICATION]
-> Dans la boucle : Ls = liste_satur(LA, C) ; en cas d'égalité, choisir dans Ls le sommet de degré maximal (parcours de Ls en comparant D[v]) ; puis colorier ce sommet avec colore_sommet.
+> Partir des candidats de Q22. Parmi eux, comparer les degrés du graphe pour départager les ex æquo, puis utiliser Q9.
 
 #### Solution
 
@@ -518,7 +545,7 @@ def colorer4(LA):
 
 **I.6 — Un minorant du nombre de couleurs nécessaires**
 
-Rappel de cours : une clique est un ensemble de sommets deux à deux adjacents ; $n_c$ est le cardinal de la plus grande clique. Le nombre chromatique $\chi(G)$ est le nombre minimal de couleurs d'une coloration valide. On a toujours $n_c \leq \chi(G) \leq \Delta + 1$. `itertools.combinations(S, i)` énumère tous les sous-ensembles de taille $i$ de la liste $S$, sous forme de tuples.
+Rappel de cours : une clique est un ensemble de sommets deux à deux adjacents ; $n_c$ est le cardinal de la plus grande clique. Le nombre chromatique $\chi(G)$ est le nombre minimal de couleurs d'une coloration valide. `itertools.combinations(S, i)` énumère tous les sous-ensembles de taille $i$ de la liste $S$, sous forme de tuples.
 
 ### Q25
 
@@ -530,11 +557,13 @@ Rappel de cours : une clique est un ensemble de sommets deux à deux adjacents ;
 
 #### Solution
 
-Soit $K$ une clique de cardinal $n_c$. Deux sommets quelconques de $K$ étant adjacents, ils doivent recevoir des couleurs deux à deux distinctes : il faut donc **au moins** $n_c$ couleurs, d'où $\chi(G) \geq n_c$.
+Soit $K$ une clique de cardinal $n_c$. Deux sommets quelconques de $K$ étant adjacents, les couleurs des sommets de la clique sont deux à deux distinctes. Il faut donc **au moins** $n_c$ couleurs, d'où $\chi(G) \geq n_c$.
 
-Pour la seconde inégalité : soit $s$ un sommet de $K$ ; les $n_c - 1$ autres sommets de $K$ sont des voisins de $s$, donc $n_c - 1 \leq \deg s \leq \max\{\deg u,\ u \in G\}$, d'où :
+Pour un graphe non vide, soit $s$ un sommet de $K$. Ses voisins comprennent les $n_c-1$ autres sommets de la clique. Ainsi $n_c-1 \leq \deg s \leq \Delta$, où $\Delta$ est le degré maximal. On obtient bien
 
 $$\boxed{n_c \leq 1 + \max\{\deg s,\ s \in G\}}$$
+
+De plus, à chaque étape de Q10, les voisins déjà colorés interdisent au plus $\Delta$ couleurs. Il reste donc toujours une couleur disponible parmi les $\Delta+1$ premières, d'où $\chi(G)\leq \Delta+1$.
 
 ### Q26
 
@@ -556,15 +585,15 @@ def est_clique(LA, K):
 ```
 
 > [!PIEGE]
-> Ne pas oublier que K est un tuple (produit de combinations) : on y accède par indices, K[i], et non par parcours direct des paires.
+> `i` et `j` sont des positions dans le tuple. Les numéros des sommets à passer à `voisins` sont `K[i]` et `K[j]`.
 
 ### Q27
 
 > [!INDICATION]
-> Principe : essayer les tailles i de n à 1 ; pour chaque taille, énumérer les combinaisons de i sommets avec combinations(S, i) et tester est_clique ; renvoyer le premier i trouvé (le plus grand, puisque les tailles sont essayées par ordre décroissant).
+> Dans quel ordre essayer les tailles de cliques pour que le premier succès donne la plus grande taille possible ?
 
 > [!INDICATION]
-> Compléter le squelette du DR : n = len(LA), S = [k for k in range(n)], i = n, puis décrémenter i tant qu'aucune clique de taille i n'a été trouvée.
+> Que doit valoir `test` dès qu'une clique est trouvée ? Tenir compte de la décrémentation de `i` déjà écrite dans le document réponse.
 
 #### Solution
 
@@ -575,22 +604,24 @@ def minoration_nb_couleurs(LA):
     n = len(LA)                    # nombre de sommets du graphe
     S = [k for k in range(n)]      # liste des sommets du graphe
     i = n
-    while i >= 1:
+    test = True
+    while test:
         for K in combinations(S, i):
             if est_clique(LA, K):
-                return i
+                test = False
+                break
         i = i - 1
-    return 1
+    return i + 1
 ```
 
-On essaie les tailles $i$ de $n$ à 1 ; dès qu'une combinaison de $i$ sommets forme une clique, on renvoie $i$ (c'est la plus grande, puisque les tailles sont essayées par ordre décroissant).
+On essaie les tailles par ordre décroissant à partir de $n$. À la première clique trouvée, toutes les tailles supérieures ont été écartées. `break` quitte la boucle `for`, puis `i` diminue encore de 1 avant la sortie du `while`. Le cardinal cherché vaut donc `i + 1`. Un singleton est toujours une clique et, pour le graphe vide, `combinations([], 0)` fournit le tuple vide, accepté par Q26. La fonction renvoie alors 0.
 
 > [!PIEGE]
-> La recherche est exhaustive : elle énumère $\binom{n}{i}$ combinaisons, donc elle est exponentielle en $n$ — inutilisable sur de grands graphes. C'est un minorant théorique, pas un algorithme industriel.
+> Sur un graphe complet, le premier essai réussit. Sur un graphe sans arêtes, il faut tester tous les sous-ensembles d'au moins deux sommets, soit $2^n-n-1$ candidats. La recherche est donc exponentielle dans le pire des cas.
 
 ## Partie II — Interrogation d'une base de données géographiques
 
-Rappel de cours : dans le modèle relationnel, chaque table a une clé primaire (ici `code_pays` dans Pays) et des clés étrangères (dans Inclusion et Frontieres) qui référencent cette clé. Syntaxe SQL utile ici : `SELECT ... FROM ... WHERE ...` ; jointure `FROM A JOIN B ON A.cle = B.cle` ; sous-requête avec `IN (SELECT ...)` ; agrégat `SUM(colonne)`. Attention : dans Frontieres, chaque frontière n'est stockée qu'une fois, avec `code_pays1 < code_pays2` — un pays donné peut donc apparaître dans l'une ou l'autre colonne.
+Dans `Pays`, la clé primaire `code_pays` identifie chaque pays. Les clés étrangères `Inclusion.code_pays`, `Frontieres.code_pays1` et `Frontieres.code_pays2` renvoient à cet identifiant. Dans `Frontieres`, chaque frontière n'est stockée qu'une fois, avec `code_pays1 < code_pays2`. Un pays donné peut donc apparaître dans l'une ou l'autre colonne.
 
 ### Q28
 
@@ -613,23 +644,14 @@ WHERE nom = 'France';
 #### Solution
 
 ```sql
-SELECT Pays.nom
+SELECT DISTINCT Pays.nom
 FROM Pays
 JOIN Inclusion ON Pays.code_pays = Inclusion.code_pays
 WHERE Inclusion.continent = 'Europe';
 ```
 
-Ou, de façon équivalente avec une sous-requête :
-
-```sql
-SELECT nom
-FROM Pays
-WHERE code_pays IN (SELECT code_pays FROM Inclusion
-                    WHERE continent = 'Europe');
-```
-
 > [!METHODE]
-> Jointure et sous-requête IN sont interchangeables ici ; la sous-requête est souvent plus lisible quand la condition porte sur une seule table.
+> Le filtre porte sur `Inclusion.continent` et la colonne demandée est `Pays.nom`. La jointure les réunit sur une même ligne. `DISTINCT` évite de répéter un nom.
 
 ### Q30
 
@@ -652,25 +674,30 @@ WHERE code_pays1 = 'F' OR code_pays2 = 'F';
 ### Q31
 
 > [!INDICATION]
-> Les pays frontaliers de 'F' sont ceux dont le code apparaît dans l'autre colonne d'une ligne de Frontieres où 'F' figure : deux sous-requêtes IN, une par colonne, reliées par OR.
+> Pour chaque position possible du code 'F', identifier la colonne qui contient le code du voisin. Comment réunir les résultats des deux recherches ?
 
 #### Solution
 
 ```sql
-SELECT nom
+SELECT Pays.nom
 FROM Pays
-WHERE code_pays IN (SELECT code_pays2 FROM Frontieres WHERE code_pays1 = 'F')
-   OR code_pays IN (SELECT code_pays1 FROM Frontieres WHERE code_pays2 = 'F');
+JOIN Frontieres ON Pays.code_pays = Frontieres.code_pays2
+WHERE Frontieres.code_pays1 = 'F'
+UNION
+SELECT Pays.nom
+FROM Pays
+JOIN Frontieres ON Pays.code_pays = Frontieres.code_pays1
+WHERE Frontieres.code_pays2 = 'F';
 ```
 
 > [!METHODE]
-> On peut aussi écrire la requête avec deux jointures et DISTINCT ; la version par sous-requêtes IN évite les doublons et reflète bien la structure « l'autre extrémité de la frontière ».
+> Chaque jointure associe à la frontière le nom du pays situé à l'autre extrémité. `UNION` réunit les deux listes de noms sans doublons.
 
 ## Bilan
 
 - **Représentations d'un graphe** : matrice d'adjacence (test d'adjacence en $O(1)$, mémoire $O(n^2)$) ou liste d'adjacence (mémoire $O(n+m)$, voisins parcourus en $O(\deg)$) — le choix dépend de la densité du graphe ; la matrice est symétrique et à diagonale nulle.
-- **Validité d'une coloration** : parcourir chaque arête une seule fois (condition `j > i`), en $O(m)$, soit $O(n^2)$ dans le pire des cas (graphe complet).
+- **Validité d'une coloration** — On parcourt les listes en $O(n+m)$ et on compare les couleurs au plus une fois par arête grâce à `j > i`. Le coût est en $O(n^2)$ dans le pire des cas.
 - **Coloration gloutonne** : attribuer à chaque sommet la plus petite couleur absente chez ses voisins déjà colorés ; le résultat dépend beaucoup de l'ordre des sommets (comparer Q10 et Q12). Welsh-Powell : trier les sommets par degré décroissant par tri par répartition, en $O(n)$ ; DSATUR : recalculer les degrés de saturation après chaque coloration et choisir un sommet de saturation maximale, à degré maximal en cas d'égalité.
 - **Pièges classiques de Python** : `[[]] * n` (liste partagée), fonction qui modifie une liste en place sans renvoyer, test `in` sur une liste en $O(\mathrm{len})$.
-- **Minorant** : $n_c \leq \chi(G) \leq \Delta + 1$ ; la recherche de la plus grande clique par `itertools.combinations` est exhaustive (exponentielle). Une coloration en $n_c$ couleurs est optimale.
-- **SQL** : jointures et sous-requêtes `IN` pour relier les tables ; `SUM` pour un agrégat. Comme une frontière est stockée une seule fois avec `code_pays1 < code_pays2`, il faut tester les deux colonnes (Q30, Q31).
+- **Minorant** : $n_c \leq \chi(G) \leq \Delta + 1$ ; la recherche de la plus grande clique par `itertools.combinations` est exponentielle dans le pire des cas. Une coloration en $n_c$ couleurs est optimale.
+- **SQL** — Les jointures relient les tables, `SUM` additionne les longueurs et `UNION` réunit les résultats des deux requêtes. Comme une frontière est stockée une seule fois avec `code_pays1 < code_pays2`, il faut tester les deux colonnes (Q30, Q31).

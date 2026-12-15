@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet 23-HGGSPJ1ME1 du lundi 20 mars 2023 comporte quatre pages. En quatre heures, vous devez traiter **une dissertation au choix** et **l’étude critique de documents obligatoire**. Indiquez sur la copie le numéro de la dissertation choisie. La dissertation et l’étude valent chacune 10 points. La longueur est libre. L’usage de la calculatrice et du dictionnaire est interdit.
@@ -63,7 +65,7 @@ Le plan part des ressources nécessaires à la production. Il suit les moyens pa
 ##### Solution
 
 - **I.1 — L’élargissement de l’instruction modifie les conditions de transmission.** La loi de 1882 rend l’instruction primaire obligatoire en France pour les filles comme pour les garçons. L’école diffuse les compétences de lecture et d’écriture à un public plus large. Les enseignements demeurent partiellement différenciés et la poursuite d’études constitue un autre seuil. Distinguez bien la date de la loi et les effets progressifs de sa mise en œuvre.
-- **I.2 — Une mobilité peut donner accès à un milieu scientifique.** Maria Skłodowska part de Varsovie pour étudier à Paris en 1891. Le rapprochement entre départ, formation et annonce de la découverte du polonium avec Pierre Curie en 1898 montre ce qu’un déplacement peut rendre possible. À l’échelle des institutions, la concentration des instruments, des financements et des équipes attire les chercheurs vers des pôles bien équipés. La mobilité suppose des moyens et des conditions d’accueil.
+- **I.2 — Une mobilité peut donner accès à un milieu scientifique.** L’université de Varsovie étant alors fermée aux femmes, Maria Skłodowska part étudier à Paris en 1891. Le rapprochement entre départ, formation et annonce de la découverte du polonium avec Pierre Curie en 1898 montre ce qu’un déplacement peut rendre possible. À l’échelle des institutions, la concentration des instruments, des financements et des équipes attire les chercheurs vers des pôles bien équipés. La mobilité suppose des moyens et des conditions d’accueil.
 - *Transition.* La concentration des ressources fait naître un intérêt pour la coopération entre chercheurs et entre institutions.
 
 #### Partie II — Les réseaux rendent possibles la production commune et la diffusion des résultats
@@ -76,7 +78,7 @@ Le plan part des ressources nécessaires à la production. Il suit les moyens pa
 
 ##### Solution
 
-- **II.1 — La coopération met en commun des capacités de recherche.** Le CERN, créé en 1954 près de Genève, mutualise des moyens coûteux. Les États rendent possible le financement collectif des équipements et les chercheurs élaborent ensemble des résultats. La mise à disposition du logiciel du Web en 1993 illustre un autre élargissement. Une solution conçue pour faciliter la communication entre équipes devient un moyen de publication et de consultation pour des publics extérieurs.
+- **II.1 — La coopération met en commun des capacités de recherche.** Le CERN, créé en 1954 près de Genève, mutualise des moyens coûteux. Les États rendent possible le financement collectif des équipements et les chercheurs élaborent ensemble des résultats. Le logiciel du Web circule dès 1991 et le CERN le place dans le domaine public en 1993. Une solution conçue pour faciliter la communication entre équipes devient un moyen de publication et de consultation pour des publics extérieurs.
 - **II.2 — La diffusion peut devenir une règle du travail scientifique.** Dans le Projet génome humain, entre 1990 et 2003, des laboratoires de plusieurs pays produisent des résultats que le consortium public rend accessibles au cours de la recherche. Les principes de partage formulés aux Bermudes à partir de 1996 expliquent ce fonctionnement. Distinguez les pays qui abritent les équipes du public potentiellement capable de réutiliser les résultats. La formation et l’équipement continuent de compter pour interpréter les données.
 - *Transition.* Quand un résultat ou une technique possède un intérêt stratégique, les conditions du partage deviennent un enjeu de pouvoir.
 
@@ -100,7 +102,7 @@ Le plan part des ressources nécessaires à la production. Il suit les moyens pa
 | --- | --- | --- |
 | France, loi du 28 mars 1882 | L’instruction obligatoire élargit la transmission de savoirs élémentaires. Les possibilités de poursuivre des études restent différenciées. | I.1 |
 | De Varsovie à Paris en 1891, découverte du polonium en 1898 | Une mobilité et l’accès à un milieu de recherche rendent possible une contribution scientifique. | I.2 |
-| CERN, création en 1954 et mise à disposition du logiciel du Web en 1993 | La mutualisation facilite la production et les choix d’ouverture élargissent le public d’un outil. | II.1 |
+| CERN, création en 1954 et entrée du logiciel du Web dans le domaine public en 1993 | La mutualisation facilite la production et les choix d’ouverture élargissent le public d’un outil. | II.1 |
 | Projet génome humain, 1990–2003, principes des Bermudes à partir de 1996 | Des institutions décident de partager des données en cours de production pour permettre leur réutilisation. | II.2 |
 | Projet Manhattan, États-Unis, à partir de 1942 | Le secret rend la circulation de résultats sélective au sein d’une coopération internationale. | III.1 |
 | Contrôles américains sur certaines exportations vers la Chine, octobre 2022 | Un État peut limiter l’accès à des équipements importants pour la maîtrise d’une technique. | III.1 |
@@ -113,7 +115,7 @@ Le plan part des ressources nécessaires à la production. Il suit les moyens pa
 
 ##### Solution
 
-En 1993, le CERN rend librement utilisable le logiciel du World Wide Web, conçu pour faciliter le partage d’informations entre chercheurs. Cette décision donne une portée mondiale à une innovation née dans un laboratoire. Produire de la connaissance, c’est élaborer et éprouver des savoirs. Les faire circuler, c’est les transmettre à d’autres personnes, qui peuvent à leur tour les utiliser et les enrichir. Les frontières de ces activités sont territoriales et politiques, mais aussi sociales, linguistiques ou techniques. De la fin du XIXe siècle au début du XXIe siècle, l’essor de l’instruction, des coopérations scientifiques et du numérique multiplie les possibilités d’échange. Pourquoi les savoirs franchissent-ils certaines frontières alors que les moyens de les produire, de les partager et de les utiliser restent inégalement accessibles ? Il faut examiner la répartition de ces moyens, puis les réseaux qui permettent les échanges, avant d’étudier les choix politiques qui les orientent.
+En 1993, le CERN rend librement utilisable le logiciel du World Wide Web, conçu pour faciliter le partage d’informations entre chercheurs. Cette décision accélère la diffusion mondiale d’une innovation née dans un laboratoire. Produire de la connaissance, c’est élaborer et éprouver des savoirs. Les faire circuler, c’est les transmettre à d’autres personnes, qui peuvent à leur tour les utiliser et les enrichir. Les frontières de ces activités sont territoriales et politiques, mais aussi sociales, linguistiques ou techniques. De la fin du XIXe siècle au début du XXIe siècle, l’essor de l’instruction, des coopérations scientifiques et du numérique multiplie les possibilités d’échange. Pourquoi les savoirs franchissent-ils certaines frontières alors que les moyens de les produire, de les partager et de les utiliser restent inégalement accessibles ? Il faut examiner la répartition de ces moyens, puis les réseaux qui permettent les échanges, avant d’étudier les choix politiques qui les orientent.
 
 **La production et la circulation des connaissances franchissent des frontières grâce à l’instruction, aux mobilités, aux coopérations et au partage des résultats. Elles restent structurées par la répartition inégale des ressources et par les choix des acteurs qui contrôlent les accès.** L’ouverture dépend autant des règles de partage que des moyens donnés aux publics pour s’approprier les savoirs.
 
@@ -146,11 +148,11 @@ Cette dissertation relève du thème « Faire la guerre, faire la paix : formes 
 ##### Solution
 
 - **La guerre** désigne ici un affrontement armé organisé qui engage des groupes poursuivant des objectifs politiques. Un attentat peut s’inscrire dans une stratégie de guerre ou déclencher une intervention. Pour caractériser la forme d’un conflit, il faut le replacer dans un affrontement plus large et identifier les adversaires, leurs objectifs et la durée de leur engagement.
-- **Les formes** se lisent dans le type d’acteurs, les méthodes et les échelles. Une guerre interétatique oppose des États, généralement par leurs armées régulières. Une guerre est dite asymétrique quand les forces en présence ont des capacités très inégales. Une insurrection peut recevoir des soutiens étrangers et un groupe transnational administrer un territoire. Ces catégories décrivent des dimensions qui peuvent se cumuler.
+- **Les formes** se lisent dans le type d’acteurs, les méthodes et les échelles. Une guerre interétatique oppose des États, généralement par leurs armées régulières. On parle de dissymétrie lorsque deux armées régulières ont des capacités très inégales. Une guerre asymétrique oppose des acteurs dont la nature et les modes d’action diffèrent, par exemple une armée régulière et des groupes insurgés. Une insurrection peut recevoir des soutiens étrangers et un groupe transnational administrer un territoire. Ces catégories décrivent des dimensions qui peuvent se cumuler.
 - **Les ruptures et continuités** se mesurent à partir de critères explicites. La présence de forces étrangères dans un conflit intérieur permet de discuter son internationalisation. La persistance de fronts et de sièges éclaire la place du territoire. Les communications et l’information permettent d’apprécier des transformations techniques et médiatiques.
 - **Depuis la fin du XXe siècle** invite à choisir une entrée historique. Le tournant de 1989–1991 correspond à la fin de l’ordre bipolaire et encadre le début de l’analyse. Un exemple antérieur, comme le Vietnam, sert de comparaison ponctuelle pour apprécier la nouveauté d’un phénomène. Les repères plus récents vont jusqu’à l’invasion russe à grande échelle de 2022.
 
-**Rappel de cours.** Dans *De la guerre*, publié après sa mort en 1832, Carl von Clausewitz analyse le lien entre l’emploi de la force et le but politique. Ce cadre aide à comparer des formes différentes. Un acteur peut viser la défense de la souveraineté, la prise d’un territoire ou l’exercice de l’autorité sur une population.
+**Rappel de cours.** Dans *De la guerre*, publié à titre posthume de 1832 à 1834, Carl von Clausewitz analyse le lien entre l’emploi de la force et le but politique. Ce cadre aide à comparer des formes différentes. Un acteur peut viser la défense de la souveraineté, la prise d’un territoire ou l’exercice de l’autorité sur une population.
 
 ### Problématique
 
@@ -193,7 +195,7 @@ L’argumentation examine les transformations des acteurs et des échelles, puis
 
 ##### Solution
 
-- **II.1 — Des forces conventionnelles s’affrontent pour la souveraineté.** L’invasion du Koweït par l’Irak en août 1990 entraîne une réponse internationale. La coalition autorisée par le Conseil de sécurité met fin à l’occupation au début de 1991. Une coalition peut mener une guerre interétatique et disposer de moyens très supérieurs à ceux de l’adversaire. La guerre entre l’Éthiopie et l’Érythrée, de 1998 à 2000, donne un autre cas de conflit frontalier.
+- **II.1 — Des forces conventionnelles s’affrontent pour la souveraineté.** L’invasion du Koweït par l’Irak en août 1990 entraîne une réponse internationale. La coalition autorisée par le Conseil de sécurité met fin à l’occupation au début de 1991. Cette guerre interétatique est dissymétrique puisque les armées régulières de la coalition disposent de moyens très supérieurs à ceux de l’armée irakienne. La guerre entre l’Éthiopie et l’Érythrée, de 1998 à 2000, donne un autre cas de conflit frontalier.
 - **II.2 — La conquête et la défense du terrain restent des objectifs.** Distinguez l’annexion russe de la Crimée et le début des combats dans le Donbass en 2014 de l’invasion russe à grande échelle de février 2022. Le siège de Marioupol au printemps 2022 montre la place des villes et les conséquences de la guerre pour les civils. La lecture de Clausewitz permet de rapporter les actions militaires à la souveraineté, à la défense ou au contrôle politique d’un territoire.
 - *Transition.* Un objectif territorial constant peut être poursuivi par des forces et des techniques qui changent au cours de l’affrontement.
 
@@ -207,7 +209,7 @@ L’argumentation examine les transformations des acteurs et des échelles, puis
 
 ##### Solution
 
-- **III.1 — Le déroulement d’une guerre fait évoluer sa forme.** En Irak en 2003, la coalition remporte la phase d’invasion contre les forces de Saddam Hussein. La phase d’occupation implique ensuite des insurrections, des violences entre groupes irakiens et des objectifs de contrôle durable. La comparaison avec le Vietnam, où guérilla et combats conventionnels avaient déjà coexisté avant 1975, permet de mesurer la continuité de cette combinaison. La rupture dans le cas irakien tient au passage rapide d’un type d’adversaire à plusieurs, avec des enjeux différents.
+- **III.1 — Le déroulement d’une guerre fait évoluer sa forme.** En Irak en 2003, la coalition remporte la phase d’invasion contre les forces de Saddam Hussein. Sous l’occupation, l’affrontement entre les armées régulières de la coalition et les groupes insurgés prend une forme asymétrique. À cette lutte pour le contrôle durable du pays s’ajoutent des violences entre groupes irakiens. La comparaison avec le Vietnam, où guérilla et combats conventionnels avaient déjà coexisté avant 1975, permet de mesurer la continuité de cette combinaison. La rupture dans le cas irakien tient au passage rapide d’un type d’adversaire à plusieurs, avec des enjeux différents.
 - **III.2 — Les techniques étendent les lieux et les publics de l’affrontement.** En Ukraine en 2022, l’observation par drones, les communications satellitaires fournies en partie par des acteurs privés et les campagnes en ligne prennent place dans un conflit où l’artillerie, l’infanterie et les positions au sol restent déterminantes. Comparez la couverture télévisée internationale de la guerre du Golfe aux publications continues de gouvernements, de journalistes et de témoins en 2022. La diversification des producteurs d’images transforme la visibilité du conflit et la compétition pour interpréter les événements.
 - *Transition vers la conclusion.* Cette coexistence de moyens aide à expliquer pourquoi l’invasion de 2022 peut illustrer à la fois la continuité de la guerre interétatique et une transformation de sa conduite.
 
@@ -219,7 +221,7 @@ L’argumentation examine les transformations des acteurs et des échelles, puis
 | 11 septembre 2001 et Afghanistan, 2001–2021 | La réponse à un réseau transnational débouche sur une intervention puis sur une guerre durable. | I.2 |
 | Daech, prise de Mossoul en 2014 | Un réseau transnational peut aussi rechercher l’exercice d’un pouvoir territorial. | I.2 |
 | Golfe, 1990–1991, et frontière entre Éthiopie et Érythrée, 1998–2000 | La souveraineté et le contrôle des frontières restent des enjeux de guerres entre États. | II.1 |
-| Carl von Clausewitz, *De la guerre*, 1832 | La poursuite d’un but politique par les armes donne un critère de comparaison entre des formes de guerre diverses. | II.2 |
+| Carl von Clausewitz, *De la guerre*, 1832–1834 | La poursuite d’un but politique par les armes donne un critère de comparaison entre des formes de guerre diverses. | II.2 |
 | Ukraine, repères de 2014 et 2022 | Le contrôle territorial demeure central et les communications transforment la conduite d’une guerre entre États. | II.2 et III.2 |
 | Irak, à partir de 2003 | Le renversement d’un régime, l’occupation et les insurrections produisent différentes configurations de guerre. | III.1 |
 
@@ -266,7 +268,7 @@ La consigne demande de montrer comment la spécificité du patrimoine français 
 
 ##### Solution
 
-La légende établit qu’il s’agit d’un dîner d’État à Versailles le 1er juin 1961. Elle nomme Yvonne de Gaulle, John Fitzgerald Kennedy, Charles de Gaulle et Jackie Kennedy. Elle attribue la photographie à Cornell Capa et indique comme référence le Centre international de la photographie à New York. Ces renseignements suffisent à établir que le pouvoir exécutif français a utilisé un lieu historique pour accueillir le président d’un pays allié. La guerre froide en donne le contexte diplomatique.
+La légende établit qu’il s’agit d’un dîner d’État à Versailles le 1er juin 1961. Elle nomme Yvonne de Gaulle, John Fitzgerald Kennedy, Charles de Gaulle et Jackie Kennedy. Elle attribue la photographie à Cornell Capa et indique comme référence le Centre international de la photographie à New York. Le contexte de la guerre froide éclaire le choix de ce lieu historique pour recevoir le président américain. En 1961, la France et les États-Unis sont alliés au sein de l’OTAN.
 
 Sur la photographie en page 3 du sujet, les grandes arcades et les miroirs identifient la galerie des Glaces. La table garnie et la proximité des chefs d’État et de leurs épouses rendent visibles le cérémonial et le prestige du lieu. Avec la seule transcription, la démarche consiste à partir de la légende et à interpréter le choix du lieu à l’aide du cours. La composition et le décor demandent l’examen du cliché. Le cadre et les personnes sont établis par le dossier. Les objectifs précis de la visite, l’audience du cliché et l’effet de la réception sur les rapports franco-américains demanderaient d’autres sources.
 
@@ -331,7 +333,7 @@ Le raisonnement va de la construction d’un patrimoine national à ses usages i
 
 ##### Solution
 
-- **II.1 — Le cérémonial fait du patrimoine une ressource diplomatique.** Le dîner de 1961 rassemble les deux chefs d’État dans un site qui symbolise l’histoire du pouvoir en France. Les noms de leurs épouses et le décor décrit dans le document visible permettent de commenter le caractère solennel de l’accueil. La photographie donne une forme transmissible à l’événement. La réception de Vladimir Poutine par Emmanuel Macron en 2017, liée à une exposition sur la visite de Pierre le Grand en 1717, donne un repère ultérieur de cet usage.
+- **II.1 — Le cérémonial fait du patrimoine une ressource diplomatique.** Le dîner de 1961 rassemble les deux chefs d’État dans un site qui symbolise l’histoire du pouvoir en France. Au centre du cliché, les deux présidents sont assis l’un à côté de l’autre, entre Yvonne de Gaulle et Jackie Kennedy. Les candélabres et les compositions florales soulignent la solennité de l’accueil. La photographie donne une forme transmissible à l’événement. La réception de Vladimir Poutine par Emmanuel Macron en 2017, liée à une exposition sur la visite de Pierre le Grand en 1717, donne un repère ultérieur de cet usage.
 - **II.2 — L’activité professionnelle donne au rayonnement d’autres relais.** Les chefs français présents au Japon et la possibilité d’une école hôtelière à Pondichéry permettent de distinguer la mobilité des personnes et la transmission par la formation. Guy Savoy rattache aussi la notoriété gastronomique aux ventes de vin et à l’attractivité touristique. Confrontez les deux sources en reliant chaque usage à ses acteurs et à ses publics. Le dîner relève du protocole entre États, tandis que la restauration et la formation s’adressent à des clients et à des professionnels.
 - *Transition.* Le rayonnement dépend de l’intérêt des publics et des institutions capables d’entretenir ces usages.
 

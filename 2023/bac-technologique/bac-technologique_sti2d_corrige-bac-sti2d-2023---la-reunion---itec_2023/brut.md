@@ -1,18 +1,10 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2023 - La Réunion - ITEC 2023 · Corrigé
+# Bac technologique STI2D ITEC — La Réunion 2023 · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-À Bayonne, Anglet et Biarritz, deux lignes de bus électriques desservent l’agglomération. La partie commune étudie le choix du Trambus et sa recharge aux terminus (2 h 30, 12 points). La partie ITEC porte sur le pantographe qui relie le toit du bus au portique de recharge (1 h 30, 8 points).
-
-**Repères de lecture.** Les 50 questions suivent la correction fournie, dont la couverture porte « session 2022 ». Voici comment retrouver les questions de l’énoncé de La Réunion 2023 sur le même Trambus.
-
-- Les questions **1.1 à 5.1** et **A.1 à D.3** gardent les mêmes numéros.
-- Pour le poids, le bras de levier et la fixation de la borne, les questions **5.2, 5.3 et 5.4** de 2023 correspondent respectivement à **Q5.3, Q5.4 et Q5.5** ci-dessous.
-- La correction fournie ajoute quatre questions sur le réseau embarqué, **Q6.1 à Q6.4**. La synthèse, numérotée **6.1** dans l’énoncé 2023, figure donc en **Q7.1**.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie commune — Le Trambus du Pays Basque
 
@@ -40,7 +32,7 @@ $$
 
 $$
 \begin{aligned}
-t &= \frac{\Delta N}{N_0}\times 100 \\
+t &= \frac{\Delta N}{N_0} \\
 &\approx 128{,}3\,\%
 \end{aligned}
 $$
@@ -281,13 +273,13 @@ Chaque recharge restitue moins d’énergie que le trajet précédent n’en a c
 
 ## Partie 5 — Le design de la borne suffit-il à sa propre stabilité ?
 
-Le DR3 représente la borne et la verticale du point de fixation A. Le repère 5.2 est absent de la correction fournie.
+Le DR3 représente la borne et la verticale du point de fixation A.
 
 ### Q5.1
 #### Solution
-L’abscisse de 1 830 mm et l’ordonnée de 2 050 mm portées sur le DR3 annoté désignent **$G_1$**, le centre de gravité de la borne. L’ordonnée de 2 090 mm indiquée dans l’énoncé 2023 conduit au même choix.
+Sur le DR3, le point d’abscisse 1 830 mm et d’ordonnée 2 090 mm est **$G_1$**, le centre de gravité de la borne.
 
-### Q5.3
+### Q5.2
 #### Solution
 La borne complète a une masse de 264 kg. Son poids vaut
 
@@ -308,7 +300,7 @@ $$
 
 Sur le DR3, tracer en **$G_1$ une flèche verticale vers le bas de 5,2 cm**, notée $\vec P$.
 
-### Q5.4
+### Q5.3
 #### Solution
 Pour le poids vertical, le bras de levier par rapport à $A$ est horizontal. On calcule
 
@@ -322,7 +314,7 @@ $$
 
 Tracer sur le DR3 la cote **670 mm** entre $G_1$ et la verticale passant par $A$, avec une ligne de cote horizontale à deux flèches.
 
-### Q5.5
+### Q5.4
 #### Solution
 La ligne d’action du poids passe à gauche de la fixation. Le poids crée autour de $A$ un moment de valeur
 
@@ -336,59 +328,13 @@ $$
 
 Le sol doit transmettre une force verticale ascendante et un moment opposé à celui du poids. Il faut **une liaison encastrement en A, réalisée par ancrage dans une fondation**.
 
-## Partie 6 — Réseau informatique du Trambus
-
-Le plan du DT7 permet de dénombrer les adresses utilisées à bord.
+## Partie 6 — Le Trambus s’inscrit-il dans une démarche de développement durable ?
 
 ### Q6.1
 #### Solution
-Le DT7 identifie **quatre équipements dotés d’une adresse IP dans le bus**.
-
-```text
-Équipement            Adresse IPv4
-Modem Wi-Fi           192.168.16.1
-Ordinateur de bord    192.168.16.2
-Badgeuse              192.168.16.9
-Afficheur             192.168.16.10
-```
-
-### Q6.2
-#### Solution
-Le préfixe `/24` fixe les trois premiers octets. Le masque est **`255.255.255.0`**. En mettant le dernier octet à zéro, on obtient l’adresse de réseau **`192.168.16.0`**.
-
-### Q6.3
-#### Solution
-Les huit bits d’hôte donnent 256 combinaisons. On réserve `192.168.16.0` au réseau et `192.168.16.255` à la diffusion. Parmi les 254 adresses d’hôte, quatre sont occupées.
-
-$$
-\begin{aligned}
-N_{\mathrm{libres}} &= 2^8-2-N_{\text{occupées}} \\
-&= 254-4 \\
-&= \boxed{250}
-\end{aligned}
-$$
-
-### Q6.4
-#### Solution
-Avec un appareil par voyageur, les 155 voyageurs demandent 155 adresses. Il en restera
-
-$$
-\begin{aligned}
-N_{\mathrm{restantes}} &= N_{\mathrm{libres}}-N_{\mathrm{voyageurs}} \\
-&= 250-155 \\
-&= \boxed{95}
-\end{aligned}
-$$
-
-**Tous les voyageurs peuvent donc recevoir une adresse IPv4 simultanément.**
-
-## Partie 7 — Le Trambus s’inscrit-il dans une démarche de développement durable ?
-
-### Q7.1
-#### Solution
 Les parcs relais et les deux lignes offrent une solution de remplacement à la voiture pour entrer dans l’agglomération. **La qualité de vie** bénéficie de la réduction du trafic et du bruit de motorisation. **Pour la collectivité**, le Trambus coûte environ 0,50 € de moins par voyageur que le tramway à la fréquentation prévue.
 
-**Sur le plan environnemental**, le bus ne rejette pas de CO₂ à l’échappement et évite environ 1 139 t d’équivalent CO₂ sur douze ans par rapport au diesel. Le biberonnage permet d’assurer le service avec **trois batteries au lieu des quinze qu’exigerait une autonomie journalière**. Cela limite la quantité de batteries à fabriquer pour équiper le bus et la masse à déplacer. Le service dépend en contrepartie de la disponibilité des bornes à chaque terminus.
+**Sur le plan environnemental**, le bus ne rejette pas de CO₂ à l’échappement et évite environ 1 139 t d’équivalent CO₂ sur douze ans par rapport au diesel. Le biberonnage permet d’assurer le service avec **trois batteries au lieu des quinze qu’exigerait une autonomie de 200 km** dans les conditions de la Q4.3. Cela limite la quantité de batteries à fabriquer pour équiper le bus et la masse à déplacer. Le service dépend en contrepartie de la disponibilité des bornes à chaque terminus.
 
 ## Enseignement spécifique — Innovation technologique et éco-conception
 
@@ -516,7 +462,7 @@ $$
 P_{\text{méc}}=F_{\text{vérin}}v_{\mathrm{tige}}
 $$
 
-La vitesse de tige étant constante dans le modèle, **la puissance augmente avec l’effort**.
+À vitesse de tige constante, **la puissance augmente avec l’effort**, comme sur les courbes. Ce rapprochement vaut pour la tendance. Avec 2 023 N et 22 mm/s au départ, la formule donne environ 44,5 W, alors que le graphe de puissance part d’environ 34 W.
 
 ### QB.5
 #### Solution
@@ -524,7 +470,9 @@ Au déploiement, les ressorts se raccourcissent et entraînent le bras. **Le vé
 
 ### QB.6
 #### Solution
-**Les ressorts assurent le déploiement puis le maintien du contact électrique.** Le DRS3 donne en $A$ une action verticale du contacteur sur le bras de 256 N vers le bas. Par action réciproque, le bras pousse le contacteur vers le haut avec 256 N. Dans le modèle, l’effort presseur satisfait l’exigence de 250 N avec **6 N de marge**.
+**Les ressorts assurent le déploiement puis le maintien du contact électrique.** Le DRS3 donne en $A$ une action verticale du contacteur sur le bras de 256 N vers le bas. Par action réciproque, le bras pousse le contacteur vers le haut avec 256 N.
+
+Dans le modèle plan, on néglige le poids du contacteur et on prend l’action du portique verticale, comme sur le schéma. Les deux tringles transmettent des efforts suivant leur direction commune, oblique dans cette vue. L’équilibre horizontal impose donc que leur résultante dans ce plan soit nulle. L’équilibre vertical donne ainsi **256 N au contact avec le portique**, soit **6 N de marge** dans ce modèle.
 
 ## Partie C — Quel vérin choisir pour assurer la fermeture du pantographe ?
 
@@ -542,7 +490,7 @@ $$
 
 ### QC.3
 #### Solution
-La charge admissible doit atteindre au moins $4\,474\ \mathrm{N}$. La correction fournie retient **`DAxx-10B65` et `DAxx-21B65`**. Le tableau du DTS4 de 2023 permet aussi de retenir `DAxx-20B65` sur le seul critère d’effort.
+La charge admissible doit atteindre au moins $4\,474\ \mathrm{N}$. D’après le tableau du DTS4, trois familles à vis à billes satisfont ce critère.
 
 ```text
 Famille       Charge admissible     Marge
@@ -575,9 +523,11 @@ c_v &= v\Delta t \\
 \end{aligned}
 $$
 
-Dans les deux cas, la plus petite course standard suffisante est **100 mm**, soit le suffixe `M10`. Les familles 20B65 et 21B65 restent sous 16 mm/s. Parmi les modèles compatibles avec l’effort, seul le 10B65 atteint 22 mm/s sur une partie de la plage de charge. Sous 24 V, le choix proposé est donc **`DA24-10B65M10`**.
+Dans les deux cas, la plus petite course standard suffisante est **100 mm**, soit le suffixe `M10`. Les familles 20B65 et 21B65 ne dépassent pas 16 mm/s. Même pour 83,2 mm, elles demanderaient au moins 5,2 s.
 
-**Réserve sur la vitesse.** À 4 474 N, la courbe du 10B65 donne environ 19 à 20 mm/s. Le catalogue ne garantit donc pas 22 mm/s constants jusqu’à l’effort maximal.
+Entre 2 023 et 4 474 N, le DTS4 donne environ 19 à 26 mm/s pour le 10B65. En supposant que la vitesse suit cette courbe pendant le repliement, on estime la durée entre $83{,}2/26$ et $83{,}2/19$, soit **environ 3,2 à 4,4 s**. Avec les mêmes bornes de vitesse, les 94,16 mm donneraient environ 3,62 à 4,96 s. Le 10B65 est donc compatible avec la durée demandée d’après ces lectures. Sous 24 V, on retient **`DA24-10B65M10`**.
+
+À 4 474 N, la vitesse lue est de 19 à 20 mm/s. La valeur de 22 mm/s est celle de la consigne de simulation. La durée réelle dépend de l’évolution de la charge.
 
 ## Partie D — Comment dimensionner le bras du pantographe ?
 
@@ -619,12 +569,9 @@ $$
 Grandeur                 Tôle pleine    Tôle ajourée
 Contrainte maximale        74,23 MPa       71,98 MPa
 Déplacement maximal        2,196 mm        1,794 mm
-Masse du DRS4 fourni          15 kg           14 kg
-Masse du DTS5 de 2023         23 kg           19 kg
+Masse                         23 kg           19 kg
 Coefficient de sécurité      3,8             3,9
 ```
-
-Les deux versions donnent les mêmes contraintes et déplacements. **Pour remplir le DRS4 de l’épreuve 2023, les masses à relever sur son DTS5 sont 23 kg et 19 kg.**
 
 ### QD.3
 #### Solution
@@ -638,10 +585,50 @@ $$
 \end{aligned}
 $$
 
-Cette baisse représente **18,3 %** du déplacement du bras plein. Le bras ajouré est donc plus rigide. Il est aussi plus léger de 1 kg selon le DRS4 fourni, ou de 4 kg selon le DTS5 de 2023. **Je retiens le bras en tôle ajourée de 2 mm**, plus léger et plus rigide à résistance comparable.
+Cette baisse représente **18,3 %** du déplacement du bras plein. Le bras ajouré est donc plus rigide. Il est aussi plus léger de 4 kg. **Je retiens le bras en tôle ajourée de 2 mm**, plus léger et plus rigide à résistance comparable.
 
-## Bilan
+## Annexe — Adressage du réseau embarqué
 
-À la fréquentation prévue, le Trambus revient moins cher par voyageur que le tramway. Par rapport au diesel, il évite environ **1 139 t d’équivalent CO₂ par bus** sur douze ans. Trois batteries et les recharges de cinq minutes suffisent pour les huit allers-retours modélisés.
+Ces quatre exercices complémentaires exploitent le plan du DT7. Ils proviennent du document de correction portant la mention « session 2022 ».
 
-Le pantographe assure la verticalité du contacteur et un effort presseur de **256 N**. Le repliement simulé dure **4,28 s**. Le bras ajouré est préférable. Pour le vérin retenu, la vitesse à pleine charge reste à vérifier.
+### Complément 6.1
+#### Solution
+Le DT7 identifie **quatre équipements dotés d’une adresse IP dans le bus**.
+
+```text
+Équipement            Adresse IPv4
+Modem Wi-Fi           192.168.16.1
+Ordinateur de bord    192.168.16.2
+Badgeuse              192.168.16.9
+Afficheur             192.168.16.10
+```
+
+### Complément 6.2
+#### Solution
+Le préfixe `/24` fixe les trois premiers octets. Le masque est **`255.255.255.0`**. En mettant le dernier octet à zéro, on obtient l’adresse de réseau **`192.168.16.0`**.
+
+### Complément 6.3
+#### Solution
+Les huit bits d’hôte donnent 256 combinaisons. On réserve `192.168.16.0` au réseau et `192.168.16.255` à la diffusion. Parmi les 254 adresses d’hôte, quatre sont occupées.
+
+$$
+\begin{aligned}
+N_{\mathrm{libres}} &= 2^8-2-N_{\text{occupées}} \\
+&= 254-4 \\
+&= \boxed{250}
+\end{aligned}
+$$
+
+### Complément 6.4
+#### Solution
+Avec un appareil par voyageur, les 155 voyageurs demandent 155 adresses. Il en restera
+
+$$
+\begin{aligned}
+N_{\mathrm{restantes}} &= N_{\mathrm{libres}}-N_{\mathrm{voyageurs}} \\
+&= 250-155 \\
+&= \boxed{95}
+\end{aligned}
+$$
+
+**Tous les voyageurs peuvent donc recevoir une adresse IPv4 simultanément.**

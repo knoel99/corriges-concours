@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Ce billet de l’oral à option de sociologie de l’ENS, concours B/L, propose deux sujets sans dossier documentaire. Il faut en choisir un. Le premier prend la forme d’un intitulé sur la représentation. Le second soumet à la discussion une citation de Durkheim sur la formation historique des individus. Un plan possible est proposé pour chaque choix.
 
-L’extrait du rapport de la session conservé dans le dépôt indique une préparation d’une heure et demie, suivie de quinze minutes d’exposé et de quinze minutes de questions. Au début de la préparation, vérifiez que vous pouvez associer un terrain précis à chacun de vos arguments. Entraînez-vous à formuler la question directrice et à enchaîner les transitions avec vos seules notes. Lors d’un essai à voix haute, comptez environ deux minutes pour l’introduction, quatre pour chacune des trois parties et une pour la conclusion.
+Le rapport du jury de 2024 indique une préparation d’une heure et demie, suivie de quinze minutes d’exposé et de quinze minutes de questions. Au début de la préparation, vérifiez que vous pouvez associer un terrain précis à chacun de vos arguments. Entraînez-vous à formuler la question directrice et à enchaîner les transitions avec vos seules notes. Lors d’un essai à voix haute, comptez environ deux minutes pour l’introduction, quatre pour chacune des trois parties et une pour la conclusion.
 
 ## Sujet 1 — Être porte-parole
 
@@ -120,7 +122,7 @@ La démonstration suit la formation de l’autorité du porte-parole, la product
 
 **Introduction**
 
-En novembre 2018, en France, des personnes présentées dans les médias comme des porte-parole des Gilets jaunes ont vu leur légitimité contestée par d’autres participants à la mobilisation. Attribuer une revendication à l’ensemble des Gilets jaunes supposait d’être reconnu comme autorisé à parler en leur nom. Être porte-parole désigne cette position. Quelqu’un formule une parole qu’il présente comme celle d’un collectif, devant des interlocuteurs qui peuvent reconnaître ou contester cette attribution. L’autorisation peut être donnée par un mandat explicite ou s’établir par la pratique. Comment cette autorité se constitue-t-elle, et que fait-elle au groupe qui la confère ou dont le porte-parole se réclame ? On examinera la formation de cette autorité, puis le rôle du porte-parole dans la construction du collectif, avant d’étudier les tensions que crée la concentration du pouvoir de parler en son nom.
+En novembre 2018, en France, des personnes présentées dans les médias comme des porte-parole des Gilets jaunes ont vu leur légitimité contestée par d’autres participants à la mobilisation. Qui leur reconnaissait le droit d’attribuer une revendication à l’ensemble du mouvement ? Être porte-parole, c’est formuler une parole que l’on présente comme celle d’un collectif, devant des interlocuteurs qui peuvent reconnaître ou contester cette attribution. L’autorisation peut être donnée par un mandat explicite ou s’établir par la pratique. Comment cette autorité se constitue-t-elle, et que fait-elle au groupe qui la confère ou dont le porte-parole se réclame ? On examinera la formation de cette autorité, puis le rôle du porte-parole dans la construction du collectif, avant d’étudier les tensions que crée la concentration du pouvoir de parler en son nom.
 
 **Conclusion**
 
@@ -208,7 +210,7 @@ L’exposé passe de l’histoire des institutions à l’expérience des indivi
 ##### Solution
 
 - **II.1 — La confrontation à une même institution révèle des histoires sociales différentes.** Dans *Les Héritiers*, Pierre Bourdieu et Jean-Claude Passeron étudient la familiarité inégalement acquise avec la culture valorisée par l’enseignement supérieur français au début des années 1960. Avoir l’habitude de discuter des livres, de commenter des œuvres ou de s’exprimer dans des registres attendus peut favoriser l’aisance dans un exercice universitaire. Pour faire le lien avec Durkheim, identifiez l’histoire de la disposition et le contexte qui lui donne de la valeur. Le passé devient particulièrement efficace quand l’institution présente comme spontanée ou évidente une façon de faire qui a demandé des années d’exposition et d’apprentissage.
-- **II.2 — Le contenu et les conditions de la transmission varient au sein d’un même milieu.** Dans *Tableaux de familles*, Bernard Lahire étudie des familles populaires de la région lyonnaise dont les enfants connaissent des trajectoires scolaires différentes. Les listes et les calendriers domestiques fournissent un exemple d’usage ordinaire de l’écrit. Leur influence sur les apprentissages dépend de la possibilité pour l’enfant d’y prendre part et de la régularité de cette expérience. Un raisonnement sociologique distingue alors les ressources dont dispose une famille, le rapport que ses membres entretiennent avec elles et les modalités concrètes de leur transmission. Cette distinction donne un sens précis à la variabilité de la présence du passé.
+- **II.2 — Le contenu et les conditions de la transmission varient au sein d’un même milieu.** Dans *Tableaux de familles*, Bernard Lahire étudie des familles populaires de la région lyonnaise dont les enfants connaissent des trajectoires scolaires différentes. Les listes et les calendriers domestiques fournissent un exemple d’usage ordinaire de l’écrit. Leur influence sur les apprentissages dépend de la possibilité pour l’enfant d’y prendre part et de la régularité de cette expérience. Un raisonnement sociologique distingue alors les ressources dont dispose une famille, le rapport que ses membres entretiennent avec elles et les modalités concrètes de leur transmission. Distinguez ensuite la diversité des acquis et leur poids dans une situation donnée. Comment deux élèves répartissent-ils leur travail pour un même devoir à rendre dans une semaine ? Cherchez, pour chacun, ce qui tient aux habitudes familiales et ce qui tient aux consignes que l’enseignant vient de donner.
 
 *Transition.* Les dispositions acquises ont une histoire et des conditions d’exercice. Lorsque ces conditions se déplacent, une même manière d’agir peut continuer d’orienter la conduite avec d’autres conséquences.
 

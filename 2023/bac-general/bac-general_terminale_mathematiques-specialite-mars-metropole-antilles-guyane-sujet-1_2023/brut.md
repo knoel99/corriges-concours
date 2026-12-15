@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve du lundi 20 mars 2023 dure quatre heures. Les quatre exercices, obligatoires et notés chacun sur cinq points, portent sur les probabilités, l'étude d'une fonction logarithmique, la comparaison de deux modèles par des suites et la géométrie dans l'espace. Le QCM demande seulement le choix d'une réponse. Les calculs ci-dessous justifient les choix du corrigé.

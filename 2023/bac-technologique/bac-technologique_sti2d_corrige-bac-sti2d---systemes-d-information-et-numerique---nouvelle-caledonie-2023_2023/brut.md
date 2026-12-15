@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé Bac STI2D - Systèmes d'Information et Numérique - Nouvelle Calédonie 2023 2023 · Corrigé
+# Bac technologique STI2D — Systèmes d’information et numérique — Nouvelle-Calédonie 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -18,13 +20,13 @@ L’épreuve de 4 h comprend deux parties indépendantes. La partie commune (12 
 
 #### Solution
 
-D’après le DT2, le site reçoit 760 tonnes par jour de collecte, cinq jours par semaine pendant 52 semaines. La masse annuelle est le produit de la masse journalière par le nombre de jours de collecte. Chaque flux représente sa fraction de cette masse. Le site traite au total **197 600 tonnes par an**.
+D’après le DT2, le site reçoit 760 tonnes par jour de collecte, cinq jours par semaine pendant 52 semaines. La masse annuelle est le produit de la masse journalière par le nombre de jours de collecte. Chaque flux représente sa fraction de cette masse. Le site traite au total **197 600 tonnes par an**. Les 51 376 tonnes de biodéchets déjà inscrites sur le DR1 correspondent bien à 26 % de ce total.
 
 ```text
 Flux                   Taux  Calcul          Masse (t/an)
 ────────────────────  ─────  ──────────────  ────────────
 Total                 100 %  5 × 52 × 760         197 600
-Biodéchets (vert)      26 %  197 600 × 0,26        51 376
+Biodéchets (vert)      26 %  Donnée du DR1         51 376
 Recyclables (orange)   34 %  197 600 × 0,34        67 184
 Résiduels (bleu)       40 %  197 600 × 0,40        79 040
 ```
@@ -39,7 +41,7 @@ Le camion utilise du **biométhane** fourni par l’usine de méthanisation alim
 
 #### Solution
 
-Le DT3 donne les consommations d’énergie non renouvelable sur **50 ans**, en équivalents jours de consommation d’un Européen moyen. Les valeurs à inscrire sur le DR1 sont approchées.
+Le DT3 donne les consommations d’énergie non renouvelable sur **50 ans**, en équivalents jours de consommation d’un Européen moyen. Les consommations de transport sont lues approximativement sur le graphique. Le crédit de production du multiflux, −1 250 000 équivalents jours, est déjà donné sur le DR1.
 
 ```text
 Collecte      Transport  Production      Total
@@ -60,7 +62,7 @@ $$r=\frac{C_{\mathrm{classique}}-C_{\mathrm{multiflux}}}{C_{\mathrm{classique}}}
 
 $$\frac{1\,950\,000-400\,000}{1\,950\,000}\approx\boxed{79\,\%}$$
 
-Le crédit lié à la production de biométhane dépasse la consommation du transport de 850 000 équivalents jours. **Le bilan du multiflux est donc favorable.** Sur le périmètre étudié, le système est à énergie positive au sens du bilan du DT3.
+Le crédit lié à la production de biométhane dépasse de 850 000 équivalents jours la consommation d’énergie non renouvelable du transport. **La collecte simultanée est donc favorable sur cet indicateur.**
 
 ## Partie 2 — L’exigence de cadence du centre de tri multiflux est-elle vérifiée ?
 
@@ -72,7 +74,7 @@ Le diamètre de 50 cm donne un rayon de 0,25 m. Le volume maximal du sac assimil
 
 $$V_{\mathrm{sac}}=\frac{4\pi R^3}{3}$$
 
-$$\frac{4\pi(0{,}25)^3}{3}\approx\boxed{0{,}0654\ \mathrm{m^3}}$$
+$$\frac{4\pi(0{,}25\ \mathrm{m})^3}{3}\approx\boxed{0{,}0654\ \mathrm{m^3}}$$
 
 Soit **environ 65 L**.
 
@@ -94,7 +96,7 @@ Pour le dimensionnement à 1 800 sacs par remorque, le débit imposé par ligne 
 
 $$v_{\min}=\frac{d}{\Delta t}$$
 
-$$\frac{1{,}5}{5}=\boxed{0{,}30\ \mathrm{m\,s^{-1}}}$$
+$$\frac{1{,}5\ \mathrm{m}}{5\ \mathrm{s}}=\boxed{0{,}30\ \mathrm{m\,s^{-1}}}$$
 
 ### Q2.4
 
@@ -104,7 +106,7 @@ Le motoréducteur **NORD SK 9052.1 AZBH 132 LH/4 TF** entraîne la vis de pas 0,
 
 $$v=p\frac{N}{60}$$
 
-$$0{,}510\times\frac{37}{60}=\boxed{0{,}3145\ \mathrm{m\,s^{-1}}}$$
+$$0{,}510\ \mathrm{m}\times\frac{37}{60}\ \mathrm{s^{-1}}=\boxed{0{,}3145\ \mathrm{m\,s^{-1}}}$$
 
 Cette vitesse dépasse les 0,30 m/s requis. **Le modèle 1 convient.** Le modèle 2, limité à 0,2295 m/s, serait insuffisant.
 
@@ -165,7 +167,7 @@ Sur le DR3, un bit dure **104,16 µs**. Le débit binaire est l’inverse de cet
 
 $$D=\frac{1}{T_b}$$
 
-$$\frac{1}{104{,}16\times10^{-6}}\approx\boxed{9{,}60\times10^3\ \mathrm{bit\,s^{-1}}}$$
+$$\frac{1\ \mathrm{bit}}{104{,}16\times10^{-6}\ \mathrm{s}}\approx\boxed{9{,}60\times10^3\ \mathrm{bit\,s^{-1}}}$$
 
 Ici, un symbole transporte un bit. La mesure est **conforme aux 9 600 bauds** configurés.
 
@@ -248,13 +250,13 @@ Le DT8 indique une énergie annuelle en sortie d’onduleur de **48 575 kWh**, i
 
 $$G=E_{\mathrm{an}}\times p$$
 
-$$48\,575\times0{,}19=\boxed{9\,229{,}25\ \text{euros par an}}$$
+$$48\,575\ \mathrm{kWh/an}\times0{,}19\ \text{euro/kWh}=\boxed{9\,229{,}25\ \text{euros/an}}$$
 
 À recette constante et hors frais, le temps de retour simple de l’investissement $C_0$ est
 
 $$t_{\mathrm{retour}}=\frac{C_0}{G}$$
 
-$$\frac{150\,000}{9\,229{,}25}\approx\boxed{16{,}25\ \text{ans}}$$
+$$\frac{150\,000\ \text{euros}}{9\,229{,}25\ \text{euros/an}}\approx\boxed{16{,}25\ \text{ans}}$$
 
 Il faut donc environ **16 ans et 3 mois**.
 
@@ -326,7 +328,7 @@ Le DRS1 indique **20 ms** pour une prise de vue. La fréquence d’acquisition e
 
 $$f=\frac{1}{t_{\mathrm{vue}}}$$
 
-$$\frac{1}{0{,}020}=\boxed{50\ \text{images par seconde}}$$
+$$\frac{1\ \text{image}}{0{,}020\ \mathrm{s}}=\boxed{50\ \text{images par seconde}}$$
 
 Cette cadence satisfait l’exigence de vitesse du DTS1.
 
@@ -352,7 +354,7 @@ Vert        0xBE  11 × 16 + 14      190
 Bleu        0x2D   2 × 16 + 13       45
 ```
 
-Le triplet moyen **(26, 190, 45)** présente une **dominante verte**.
+Le triplet moyen **(26, 190, 45)** présente une **dominante verte**, puisque la composante verte est la plus élevée. La proportion de pixels verts reste à vérifier en QB.5.
 
 ### QB.4
 

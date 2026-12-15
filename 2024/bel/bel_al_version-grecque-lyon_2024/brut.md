@@ -4,19 +4,20 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-La version grecque est un écrit de spécialité de l’ENS de Lyon, série Lettres et arts. La notice de la session 2024 renvoie à la [page 4 du fascicule des épreuves de spécialité](https://www.ens-lyon.fr/sites/default/files/2024-11/Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=4).
+La version grecque est un écrit de spécialité de l’ENS de Lyon, série Lettres et arts. « La destruction de Smyrne » est un extrait de la *Lettre aux Empereurs au sujet de Smyrne* d’Ælius Aristide. [Fascicule des épreuves de spécialité, p. 4–5](https://ens-lyon.fr/sites/default/files/2024-11/Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=4).
 
 **Problématique de traduction** — Comment indiquer en français qui accomplit chaque action tout en préservant les liens que le grec établit entre les propositions ?
 
 ## Version grecque
 
-### Q1
-#### Solution
+Elle gît, Smyrne, gloire de l’Asie et parure de votre empire, anéantie par un incendie et des tremblements de terre. Tendez la main vers les dieux, tendez-la comme il vous sied.
 
-**Le passage grec manque en totalité.** La seule phrase de la notice identifie l’épreuve. Elle ne donne ni l’auteur, ni l’œuvre, ni les limites de l’extrait. Aucune phrase de la version française ne peut donc être établie.
+Smyrne, en effet, qui avait connu la plus grande prospérité de tout le monde grec de notre temps grâce aux dieux comme grâce à vous, empereurs et Sénat réunis à chaque fois, a, de fait, également enduré les pires malheurs dont on garde le souvenir. Pourtant, même dans ces malheurs, la divinité lui a conservé une chose, comme un gage de salut. Vous avez vu la ville, vous connaissez la perte qu’elle a subie.
 
-## Bilan
+Rappelez-vous ce que vous avez dit en chemin, les yeux tournés vers elle, rappelez-vous ce que vous avez dit une fois entrés dans la ville, comment vous y avez été accueillis et quels bienfaits vous y avez dispensés. Les Smyrniotes célébraient les Théoxénies, tandis que vous vous reposiez comme dans les plus agréables des contrées que vous possédez. Quel spectacle offert à vos yeux ne vous a pas charmés davantage ? De tout cela, qu’avez-vous contemplé en silence et sans les éloges qui vous siéent ? Même après votre départ, vous n’en avez pas perdu le souvenir.
 
-La traduction reste à rédiger à partir de la page 4 du fascicule de 2024 ou d’une transcription intégrale, avec la consigne, les éventuelles notes et toute suite du passage.
+Tout cela est maintenant dans la poussière. Ce port fameux est désormais fermé, les splendeurs de l’agora ont disparu, les ornements des rues ne se voient plus, les gymnases sont détruits avec les hommes et les enfants qui s’y trouvaient. Parmi les temples, les uns gisent à terre, les autres se sont enfoncés dans le sol. Et celle qui était la plus belle des cités à regarder et dont le nom évoquait la beauté pour tous les hommes s’est révélée le plus insoutenable des spectacles, un monticule de décombres et de cadavres.

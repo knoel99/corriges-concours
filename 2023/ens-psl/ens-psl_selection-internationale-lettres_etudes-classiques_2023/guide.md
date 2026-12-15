@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve écrite de spécialité « Études classiques et Archéologie » dure trois heures et se compose en français, sans document ni aide extérieure. Le sujet demande un exposé équivalent à une dissertation ou à un *essay*, avec une courte introduction, deux à quatre parties argumentées et une courte conclusion qui répond à la question. Les exemples sont libres et l’énoncé ne fixe aucune longueur. Le vers des *Fastes* fournit le point de départ de la réflexion.
@@ -20,7 +22,7 @@ L’enjeu est de préciser en quoi consiste la pratique du grec ancien ou du lat
 
 #### Solution
 
-Ovide associe deux attitudes d’un même « nous ». Le verbe *laudamus* exprime l’éloge, tandis que *utimur* relève de la manière de vivre. **Rappel de langue.** *Veteres*, adjectif substantivé à l’accusatif masculin pluriel, est l’objet de *laudamus*. L’ablatif *nostris annis* est régi par le déponent *utor*. La version de l’énoncé rend cette construction par « nous sommes de notre temps ». Le possessif *nostris* indique que les Romains d’Ovide avaient eux-mêmes leurs anciens. Le partage entre passé et présent se déplace avec celui qui parle.
+Dans les *Fastes*, Ovide fait parler Janus. Le « nous » inclut les dieux, dont Janus vient d’évoquer le goût pour les temples dorés (I, 223–224). Le verbe *laudamus* exprime l’éloge, tandis que *utimur* relève de la manière de vivre. **Rappel de langue.** Dans la lecture retenue par l’énoncé, *veteres*, objet de *laudamus*, est un adjectif substantivé à l’accusatif masculin pluriel qui désigne les hommes d’autrefois. L’ablatif *nostris annis* est régi par le déponent *utor*. La version de l’énoncé rend cette construction par « nous sommes de notre temps ». Le possessif *nostris* renvoie au présent de Janus, qui appartient pour nous à l’Antiquité. Le partage entre passé et présent se déplace avec celui qui parle.
 
 « Qu’est-ce qu’être » appelle une définition par des pratiques et des responsabilités. On peut décrire ce que fait la personne qui examine les formes d’un texte, décide entre deux lectures et justifie l’usage qu’elle fait d’un document. Le contexte de l’épreuve oriente « helléniste » vers l’étude du grec ancien. « Latiniste » renvoie à l’étude du latin, dont les emplois se prolongent au-delà de l’Antiquité. Le « ou » permet de dégager des exigences communes à des compétences distinctes. La copie privilégie les sources antiques et leur réception contemporaine, avec des exemples qui mobilisent le grec et le latin.
 
@@ -68,7 +70,7 @@ Le raisonnement part de ce qui autorise une interprétation, puis montre ce que 
 
 #### Solution
 
-- **II.1 — Comparer les institutions à partir de leurs conditions concrètes.** Chez Thucydide, II, 37, Périclès associe le nom de démocratie à la place du grand nombre. L’oraison funèbre telle que la rapporte l’historien donne une image de la cité à l’occasion d’un hommage public. La *Constitution d’Athènes*, 42, 1, décrit à la fin du IVᵉ siècle av. J.-C. l’inscription au dème et les conditions de naissance. **Rappel de cours.** Le dème est une unité de la cité athénienne à laquelle le citoyen est rattaché. La règle d’inscription précise qui entre dans le corps civique, tandis que l’examen de l’Assemblée précise qui peut délibérer. Cette distinction commande la comparaison avec la France. L’ordonnance du 21 avril 1944 étend le corps électoral aux femmes. Le recours à des élus relève d’un autre aspect de la comparaison, celui des modalités de la décision.
+- **II.1 — Comparer les institutions à partir de leurs conditions concrètes.** Chez Thucydide, II, 37, Périclès associe le nom de démocratie à la place du grand nombre. L’oraison funèbre telle que la rapporte l’historien donne une image de la cité à l’occasion d’un hommage public. La *Constitution d’Athènes*, 42, 1, décrit à la fin du IVᵉ siècle av. J.-C. l’inscription des jeunes hommes au dème à dix-huit ans. Elle précise qu’ils doivent être nés d’un père et d’une mère athéniens. **Rappel de cours.** Le dème est une unité de la cité athénienne à laquelle le citoyen est rattaché. La règle d’inscription précise qui entre dans le corps civique, tandis que l’examen de l’Assemblée précise qui peut délibérer. Cette distinction commande la comparaison avec la France. L’ordonnance du 21 avril 1944 étend le corps électoral aux femmes. Le recours à des élus relève d’un autre aspect de la comparaison, celui des modalités de la décision.
 - **II.2 — Enrichir le corpus en tenant compte de la conservation des traces.** Une question sur les pratiques féminines de l’écrit mène à la lettre de Claudia Severa à Sulpicia Lepidina, retrouvée à Vindolanda. On peut distinguer trois niveaux. L’invitation à un anniversaire est donnée par le texte. La présence d’une seconde main dans la formule de fin est une observation sur l’objet. L’identification de cette main à Claudia Severa est une attribution. **Rappel de cours.** La paléographie étudie les écritures, notamment pour distinguer les mains et apprécier des datations. La copie peut déduire de la lettre la participation d’une femme de l’entourage d’officiers à la circulation de l’écrit. Le milieu social du document et les conditions de préservation d’une tablette de bois bornent la généralisation.
 
 *Transition.* Les problèmes du présent font apparaître des questions nouvelles, et les témoins anciens en précisent le sens. Reste à donner accès à cette démarche à des lecteurs qui n’ont pas tous reçu la même formation.
@@ -115,7 +117,7 @@ Le raisonnement part de ce qui autorise une interprétation, puis montre ce que 
 
 **Conclusion**
 
-Être helléniste ou latiniste aujourd’hui, c’est établir et interpréter des témoignages grecs ou latins, puis rendre partageables les raisons de cette interprétation. Notre époque suscite des questions sur la citoyenneté, la circulation de l’écrit ou l’accès aux œuvres. La connaissance des langues et des contextes donne aux sources la possibilité de déplacer ces questions. On peut ainsi être de son temps, comme le disait Ovide, et faire de la distance des Anciens une occasion de mieux comprendre le présent.
+Être helléniste ou latiniste aujourd’hui, c’est établir et interpréter des témoignages grecs ou latins, puis rendre partageables les raisons de cette interprétation. Notre époque suscite des questions sur la citoyenneté, la circulation de l’écrit ou l’accès aux œuvres. La connaissance des langues et des contextes donne aux sources la possibilité de déplacer ces questions. On peut ainsi être de son temps, comme le dit Janus chez Ovide, et faire de la distance des Anciens une occasion de mieux comprendre le présent.
 
 ## Pièges à éviter
 

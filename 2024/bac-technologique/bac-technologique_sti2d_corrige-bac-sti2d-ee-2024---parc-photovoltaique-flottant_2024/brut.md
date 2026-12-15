@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D EE 2024 - Parc photovoltaïque flottant 2024 · Corrigé
+# Bac technologique STI2D — Énergies et environnement 2024 — Parc photovoltaïque flottant · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -490,7 +492,7 @@ $$
 
 #### Solution
 
-Pour la puissance maximale, le DTS2 indique un coefficient de température de $-0{,}27\,\%$ par degré Celsius. D’avril à novembre, la baisse de température de 2,5 °C donne, d’après le DTS1, le facteur multiplicatif
+Pour la puissance maximale, le DTS2 indique un coefficient de température de $-0{,}27\,\%$ par degré Celsius. Dans la formule du DTS1, $c=-0{,}27$ est la valeur du coefficient exprimée en pourcentage et $\Delta\theta=-2{,}5\ ^\circ\mathrm{C}$ la variation de température d’avril à novembre. Le facteur multiplicatif vaut
 
 $$
 \begin{aligned}
@@ -539,7 +541,7 @@ Les totaux imprimés du DRS1 de l’énoncé (1 334,4 et 1 207,5) diffèrent cha
 
 #### Solution
 
-La dernière colonne du DRS1 donne une production annuelle spécifique $e_{\mathrm{FR}}$ de 1 213,7 kWh/kWc. Pour la centrale flottante refroidie,
+La somme des douze valeurs de la dernière colonne du DRS1 complété donne une production annuelle spécifique $e_{\mathrm{FR}}$ de 1 213,7 kWh/kWc. Pour la centrale flottante refroidie,
 
 $$
 \begin{aligned}
@@ -626,7 +628,7 @@ G &= \frac{\Delta E}{E_{CF}} \\
 \end{aligned}
 $$
 
-**Le gain de 81,9 MWh par an réduit en partie l’écart dû à la faible inclinaison.** Il représente environ 0,47 point de pourcentage lorsqu’on rapporte les deux productions à la référence terrestre.
+**Le gain de 81,9 MWh par an réduit en partie l’écart avec la centrale terrestre de référence, inclinée à 38°.** Il représente environ 0,47 point de pourcentage lorsqu’on rapporte les deux productions à cette référence.
 
 ## Partie B — Quel type d’onduleur et quelle association choisir pour raccorder la centrale au réseau de distribution ?
 
@@ -827,6 +829,8 @@ U_{\text{entrée}} &= U_{\mathrm{ligne}}-\Delta U_L \\
 $$
 
 Cette tension appartient à la plage de 450 à 850 V du DTS4. Comme le courant est identique aux deux extrémités, la liaison dissipe aussi **2,75 % de la puissance de départ** à ce point de fonctionnement. Augmenter la section réduirait la résistance et les pertes.
+
+Le DTS4 indique un courant maximal de 80 A par voie de suivi du point de puissance maximale et une section de raccordement en courant continu de 25 à 120 mm². Avec 97,12 A et une section de 16 mm², la liaison étudiée ne peut pas être raccordée directement à une seule voie du P100TL.
 
 ## Partie D — Comment identifier un défaut de production ?
 

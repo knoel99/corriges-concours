@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment la maîtrise du grec ancien ou du latin permet-elle d’interroger l’Antiquité à partir du présent tout en respectant la distance qui nous en sépare ?
 
 « Nous vantons les anciens, mais nous sommes de notre temps », écrit Ovide dans les *Fastes*. À Rome déjà, l’éloge du passé se distinguait de la manière de vivre au présent. L’helléniste ou le latiniste se définit d’abord par une compétence, celle de lire en grec ancien ou en latin des textes qui donnent accès à des mondes éloignés. Mais les œuvres circulent en traduction et les questions qu’on leur pose changent avec les époques. Comment la maîtrise de ces langues permet-elle d’interroger l’Antiquité à partir du présent tout en respectant la distance qui nous en sépare ? Il faut partir du travail sur les sources, examiner comment cette enquête transforme le regard que nous portons sur le passé, puis déterminer ce qu’un spécialiste peut en transmettre aujourd’hui.
@@ -18,7 +20,7 @@ Lire ainsi consiste à rendre compte d’une formulation et des conditions dans 
 
 * * *
 
-Le mot « démocratie » invite à reconnaître dans l’Athènes classique un précédent de nos régimes. Dans l’oraison funèbre que rapporte Thucydide, Périclès rattache le nom de ce régime à la place qu’y occupe le grand nombre. Ce grand nombre a toutefois des limites précises. Au chapitre 42 de la *Constitution d’Athènes*, attribuée à Aristote et postérieure d’environ un siècle au discours, l’inscription des jeunes hommes de dix-huit ans dans leur dème est liée à la naissance de deux parents de statut civique. À Athènes, la délibération à l’Assemblée appartient aux citoyens masculins.
+Le mot « démocratie » invite à reconnaître dans l’Athènes classique un précédent de nos régimes. Dans l’oraison funèbre que rapporte Thucydide, Périclès rattache le nom de ce régime à la place qu’y occupe le grand nombre. Ce grand nombre a toutefois des limites précises. Au chapitre 42 de la *Constitution d’Athènes*, attribuée à Aristote et postérieure d’environ un siècle au discours, l’inscription des jeunes hommes de dix-huit ans dans leur dème suppose notamment qu’ils soient nés d’un père et d’une mère athéniens. À Athènes, la délibération à l’Assemblée appartient aux citoyens masculins.
 
 La proximité du vocabulaire donne son point de départ à la comparaison. En France, l’ordonnance du 21 avril 1944 reconnaît aux femmes le droit de vote et d’éligibilité dans les mêmes conditions qu’aux hommes. Le périmètre du corps électoral s’élargit. L’élection des députés met en jeu un autre aspect de la participation, la désignation de ceux qui délibèrent au nom des citoyens. Revenir à la délibération en personne, telle que la pratiquaient les Athéniens réunis en assemblée, aide à poser deux questions distinctes à nos institutions. Qui entre dans la communauté politique ? Comment ses membres exercent-ils leur pouvoir ?
 
@@ -36,4 +38,4 @@ Un accès plus large à ces textes pose alors une question de formation. On peut
 
 * * *
 
-Être helléniste ou latiniste aujourd’hui, c’est établir et interpréter des témoignages grecs ou latins, puis rendre partageables les raisons de cette interprétation. Notre époque suscite des questions sur la citoyenneté, la circulation de l’écrit ou l’accès aux œuvres. La connaissance des langues et des contextes donne aux sources la possibilité de déplacer ces questions. On peut ainsi être de son temps, comme le disait Ovide, et faire de la distance des Anciens une occasion de mieux comprendre le présent.
+Être helléniste ou latiniste aujourd’hui, c’est établir et interpréter des témoignages grecs ou latins, puis rendre partageables les raisons de cette interprétation. Notre époque suscite des questions sur la citoyenneté, la circulation de l’écrit ou l’accès aux œuvres. La connaissance des langues et des contextes donne aux sources la possibilité de déplacer ces questions. On peut ainsi être de son temps, comme le dit Janus chez Ovide, et faire de la distance des Anciens une occasion de mieux comprendre le présent.

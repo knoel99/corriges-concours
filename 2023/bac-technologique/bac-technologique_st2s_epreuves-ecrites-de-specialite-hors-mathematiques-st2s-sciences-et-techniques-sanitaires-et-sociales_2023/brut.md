@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de 3 heures, coefficient 16, comporte deux parties indépendantes. La mobilisation des connaissances (6 points) porte sur le développement social local dans un quartier. Le dossier « Sport sur Ordonnance » comporte deux questions de 7 points, consacrées aux bénéfices de l’activité physique pour les personnes malades et à la contribution du système de santé au déploiement du dispositif sur certains territoires.
 
 ## Partie 1 — Mobilisation des connaissances
 
-### Q1
+### Question unique
 
 #### Solution
 
@@ -38,7 +40,7 @@ L’APA peut aussi diminuer l’anxiété et améliorer le sommeil et l’estime
 
 #### Solution
 
-L’État donne une orientation commune et rend la prescription possible. La stratégie nationale Sport Santé 2019–2024, portée par les ministères chargés de la santé et des sports, vise à améliorer la santé par une pratique physique au quotidien, avec ou sans pathologie, à tous les âges de la vie (annexe 2A). Le décret de 2016 a permis au médecin traitant de prescrire de l’APA à des personnes en affection de longue durée (ALD). L’annexe 2B décrit ensuite l’élargissement du dispositif aux personnes atteintes de maladies chroniques ou présentant des facteurs de risque et l’ouverture de la prescription aux médecins spécialistes.
+L’État donne une orientation commune et rend la prescription possible. La stratégie nationale Sport Santé 2019–2024, portée par les ministères chargés de la santé et des sports, vise à améliorer la santé par une pratique physique au quotidien, avec ou sans pathologie, à tous les âges de la vie (annexe 2A). La loi du 26 janvier 2016 a autorisé le médecin traitant à prescrire de l’APA aux personnes atteintes d’une affection de longue durée (ALD). Le décret du 30 décembre 2016 a précisé les conditions d’encadrement des séances. L’annexe 2B décrit ensuite l’élargissement du dispositif aux personnes atteintes de maladies chroniques ou présentant des facteurs de risque et l’ouverture de la prescription aux médecins spécialistes.
 
 L’offre se construit sur les territoires. Les Maisons Sport Santé, dont l’annexe 3 présente le rôle dans l’Orne, coopèrent avec les prescripteurs locaux et orientent les personnes munies d’une prescription vers une pratique adaptée. Leur implantation vise à rapprocher l’offre des habitants. À Saint-Quentin-en-Yvelines, l’Institut de promotion de la santé organise en 2018 des séances pour des adultes du territoire, notamment ceux atteints d’une maladie chronique, avec le concours de Trappes et de Maurepas. Le médecin est consulté sur l’activité et complète un certificat de non-contre-indication. Un éducateur du Comité départemental olympique et sportif des Yvelines, formé à l’APA, encadre les séances. L’Agence régionale de santé (ARS) et la Conférence des financeurs financent le programme, ce qui rend les séances gratuites pour les bénéficiaires (annexe 4).
 

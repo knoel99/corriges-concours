@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole EE 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Polynésie 2023 · École (EE) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -49,13 +51,13 @@ L’école existe déjà et le DT1 indique qu’elle a été construite après 1
 
 #### Solution
 
-Le $B_{\mathrm{bio}}$ caractérise les besoins de chauffage, de rafraîchissement et d’éclairage liés à la conception du bâti. La conception doit limiter ces besoins. Dans les tableaux du DT4, le coefficient $U_{\mathrm{bât}}$ évalue l’isolation globale de l’enveloppe. Pour les deux projets, il vaut 0,576 W·m⁻²·K⁻¹, sous le maximum de 0,934 W·m⁻²·K⁻¹.
+Le $B_{\mathrm{bio}}$ caractérise les besoins de chauffage, de rafraîchissement et d’éclairage liés à la conception du bâti. La conception doit limiter ces besoins. Dans les tableaux du DT4, le coefficient $U_{\text{bât}}$ évalue l’isolation globale de l’enveloppe. Pour les deux projets, il vaut 0,576 W·m⁻²·K⁻¹, sous le maximum de 0,934 W·m⁻²·K⁻¹.
 
 Le $C_{\mathrm{ep}}$ totalise les consommations d’énergie primaire du chauffage, du refroidissement, de la ventilation, de l’éclairage, de l’ECS et des auxiliaires. Pour une baisse d’au moins 30 %, la première condition est
 
 $$C_{\mathrm{ep,proj}}\leq0{,}70C_{\mathrm{ep,init}}$$
 
-La deuxième condition porte sur la valeur de référence calculée pour le scénario.
+Le DT3 demande une consommation inférieure à la référence calculée pour le scénario. Le tableau du DT4 utilise le test suivant, qui admet l’égalité.
 
 $$C_{\mathrm{ep,proj}}\leq C_{\mathrm{ep,ref}}$$
 
@@ -134,11 +136,11 @@ Le DT5 fixe la résistance minimale à 2,3 m²·K·W⁻¹ pour le mur rénové. 
 
 #### Solution
 
-Avec les deux réglages, la température intérieure évolue entre 18 et 20 °C. L’écart entre les deux seuils forme une hystérésis. Entre les seuils, la commande conserve son état précédent. Le DT6 montre des refroidissements plus lents après rénovation et un premier démarrage retardé à environ 20 000 s.
+Avant comme après rénovation, la température intérieure évolue entre 18 et 20 °C. L’écart entre les deux seuils forme une hystérésis. Entre les seuils, la commande conserve son état précédent. Le DT6 montre des refroidissements plus lents après rénovation et un premier démarrage retardé à environ 20 000 s.
 
 Le signal de commande présente 23 impulsions avant travaux et 5 après. Avec une durée moyenne de 305 s, cela donne **7 015 s** et **1 525 s** de chauffe.
 
-$$R_t=\frac{t_{\mathrm{avant}}}{t_{\mathrm{après}}}$$
+$$R_t=\frac{t_{\mathrm{avant}}}{t_{\text{après}}}$$
 
 $$R_t=\frac{23\times305}{5\times305}$$
 
@@ -186,9 +188,9 @@ $$R_{\mathrm{avant}}\simeq1{,}26\ \mathrm{m^2\cdot K\cdot W^{-1}}$$
 
 Après travaux, la résistance atteint environ 7,62 m²·K·W⁻¹. À surface et écart de température identiques, la puissance traversant le mur est inversement proportionnelle à sa résistance surfacique.
 
-$$\frac{P_{\mathrm{paroi,après}}}{P_{\mathrm{paroi,avant}}}=\frac{R_{\mathrm{avant}}}{R_{\mathrm{après}}}$$
+$$\frac{P_{\text{paroi, après}}}{P_{\text{paroi, avant}}}=\frac{R_{\mathrm{avant}}}{R_{\text{après}}}$$
 
-$$\frac{P_{\mathrm{paroi,après}}}{P_{\mathrm{paroi,avant}}}\simeq0{,}165$$
+$$\frac{P_{\text{paroi, après}}}{P_{\text{paroi, avant}}}\simeq0{,}165$$
 
 **Le panneau en mousse rigide convient au projet.** Il respecte les critères thermique et de masse vérifiés, avec un impact climatique inférieur à celui de l’autre panneau sur l’unité fonctionnelle du DT7. La réduction des pertes améliore la tenue de la température entre deux chauffes et diminue les besoins énergétiques. La baisse de 83,5 % calculée porte sur la transmission par ce mur. La baisse de la facture et le temps de retour de l’investissement dépendent des autres dépenses d’énergie et du coût des travaux.
 
@@ -255,7 +257,7 @@ Cette surface sert au calcul théorique du nombre de luminaires. Pour voir comme
 
 L’exigence du DT1 est de 300 lx sur les plans d’activité. Les 140,3 lx calculés pour un seul luminaire sont insuffisants. Les contributions des luminaires peuvent s’additionner sur le plan d’activité.
 
-$$f=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$f=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$f\simeq\frac{300}{140{,}3}$$
 
@@ -327,15 +329,15 @@ $$E_0=1\,107\ \mathrm{kWh}$$
 
 La gestion économise 60 % de $E_0$. L’énergie consommée et le gain financier sont donc
 
-$$E_{\mathrm{gérée}}=0{,}40E_0$$
+$$E_{\text{gérée}}=0{,}40E_0$$
 
-$$\boxed{E_{\mathrm{gérée}}=442{,}8\ \mathrm{kWh}}$$
+$$\boxed{E_{\text{gérée}}=442{,}8\ \mathrm{kWh}}$$
 
 $$\Delta E=0{,}60E_0$$
 
 $$\Delta E=664{,}2\ \mathrm{kWh}$$
 
-$$\boxed{\text{Économie annuelle}=132{,}84\ \text{€}}$$
+$$\boxed{\text{Économie annuelle}=132{,}84\ \text{euros}}$$
 
 > [!PIEGE]
 > Les 60 % correspondent aux kWh évités. Le tarif de 0,20 € par kWh s’applique donc aux 664,2 kWh pour calculer l’économie.
@@ -360,7 +362,7 @@ On passe du service rendu, le volume d’eau chaude demandé, à l’énergie n�
 ### QA.1
 
 > [!INDICATION]
-> Dans le DTS1, chercher le type de cantine qui correspond à la remise en température de plats livrés. Utiliser ensuite le nombre de repas journaliers pour entrer dans le tableau du DTS2.
+> Dans le DTS1, chercher le type de cantine qui correspond à la remise en température de plats livrés. Calculer le volume d’eau nécessaire pour tous les repas de la journée, puis repérer la tranche correspondante dans le tableau du DTS2.
 
 #### Solution
 
@@ -552,7 +554,7 @@ Le second comparateur évalue la possibilité de transmettre de la chaleur au ba
 
 $$\Delta T_{\mathrm{solaire}}=T_{\mathrm{fluide}}-T_{\mathrm{ECS}}$$
 
-Si le fluide est plus chaud que les 55 °C du ballon, inscrire **« activée »** dans la case de la pompe. Si sa température est de 55 °C ou moins, inscrire **« arrêtée »**. Le DRS3 fournit la température d’ECS et laisse celle du fluide indéterminée. L’activation suppose donc un apport solaire disponible.
+Si le fluide est plus chaud que les 55 °C du ballon, inscrire **« activée »** dans la case de la pompe. Si sa température est de 55 °C ou moins, inscrire **« arrêtée »**. L’énoncé de la question B.3 donne la température de l’ECS et laisse celle du fluide indéterminée. L’activation suppose donc un apport solaire disponible.
 
 ### QB.4
 

@@ -1,16 +1,14 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 2024 · Corrigé
+# Gendarmerie Sous-officier — Culture générale (zone 4, sujet principal de mars 2024) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
-## Présentation du sujet
-
-Le concours externe de sous-officier de gendarmerie propose une composition de culture générale de trois heures, de coefficient 7, avec une note éliminatoire strictement inférieure à 6/20. Le sujet de mars 2024 est « La mondialisation est-elle un problème ou une solution ? »
+**Révision** · GPT-6.3 Astra Ultra standard
 
 **Problématique** : À quelles conditions l’intensification des interdépendances mondiales permet-elle de répondre à des besoins économiques et collectifs tout en limitant les risques qu’elle crée ou amplifie ?
 
-En mars 2021, l’échouement du porte-conteneurs *Ever Given* dans le canal de Suez, en Égypte, a interrompu pendant plusieurs jours le trafic sur cette route entre l’Asie et l’Europe. Un passage qui accélère l’acheminement des marchandises peut, lorsqu’il se bloque, transmettre très loin les effets d’un accident local. Ce double effet invite à examiner la mondialisation, c’est-à-dire l’intensification à l’échelle planétaire des échanges de biens, de capitaux, de personnes et d’informations, et les interdépendances qui en résultent. Le phénomène s’est accéléré à la fin du XXe siècle avec l’ouverture commerciale et l’évolution des transports et des communications. Parler de solution suppose de préciser à quelle difficulté l’ouverture répond. La qualifier de problème invite à chercher qui en supporte les coûts et à quelle échelle. À quelles conditions l’intensification des interdépendances mondiales permet-elle de répondre à des besoins économiques et collectifs tout en limitant les risques qu’elle crée ou amplifie ? Il faut examiner les possibilités qu’ouvrent ces interdépendances, comprendre comment elles distribuent les risques, puis établir les conditions dans lesquelles elles peuvent servir des objectifs communs.
+En mars 2021, l’échouement du porte-conteneurs *Ever Given* dans le canal de Suez, en Égypte, a interrompu pendant plusieurs jours le trafic sur cette route entre l’Asie et l’Europe. Un passage qui accélère l’acheminement des marchandises peut, lorsqu’il se bloque, transmettre très loin les effets d’un accident local. Ce double effet invite à examiner la mondialisation, c’est-à-dire l’intensification à l’échelle planétaire des échanges de biens, de services, de capitaux, de personnes et d’informations, et les interdépendances qui en résultent. Le phénomène s’est accéléré à la fin du XXe siècle avec l’ouverture commerciale et l’évolution des transports et des communications. Parler de solution suppose de préciser à quelle difficulté l’ouverture répond. La qualifier de problème invite à chercher qui en supporte les coûts et à quelle échelle. À quelles conditions l’intensification des interdépendances mondiales permet-elle de répondre à des besoins économiques et collectifs tout en limitant les risques qu’elle crée ou amplifie ? Il faut examiner les possibilités qu’ouvrent ces interdépendances, comprendre comment elles distribuent les risques, puis établir les conditions dans lesquelles elles peuvent servir des objectifs communs.
 
 * * *
 
@@ -41,7 +39,3 @@ Enfin, des règles communes sont nécessaires lorsque le résultat dépend de l�
 * * *
 
 La mondialisation apporte une solution quand l’accès à des marchés, à des savoirs et à des moyens communs permet de surmonter des limites locales. Elle devient un problème quand les gains reposent sur des coûts reportés sur des travailleurs, des territoires ou des milieux exposés, ou quand une rupture compromet des besoins essentiels. Sa valeur tient donc à la manière dont sont organisées les interdépendances. Répartir les responsabilités le long des chaînes de production, conserver des possibilités de remplacement et coopérer sur les dommages transfrontaliers sont les conditions d’une ouverture dont les avantages peuvent durer.
-
-## Bilan
-
-Le cas de la confection au Bangladesh réunit les deux termes du sujet. Les commandes étrangères élargissent les débouchés et donnent du travail. La protection des travailleurs entre dans l’appréciation du même échange, jusque dans les décisions des entreprises qui passent ces commandes.

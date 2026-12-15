@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure 4 heures, calculatrice autorisée. Ses deux parties sont indépendantes. Les Q1 à Q43 confrontent trois propriétés des ondes radio — réflexion, dispersion et amortissement — aux observations du radiotélescope de Parkes. Les Q44 à Q52 partent de l’identification de raies du potassium et portent sur l’oxydoréduction et les équilibres en solution. Les lectures graphiques sont données à la précision permise par l’extrait.
+L’épreuve dure 4 heures, calculatrice autorisée. Ses deux parties sont indépendantes. Les Q1 à Q43 confrontent trois propriétés des ondes radio — réflexion, dispersion et amortissement — aux observations du radiotélescope de Parkes. Les Q44 à Q52 partent de l’identification de raies du potassium et portent sur l’oxydoréduction et les équilibres en solution. Les lectures graphiques sont données à la précision des figures.
 
 ## Partie I — La chasse au péritio
 
@@ -67,7 +69,7 @@ Il s’agit d’une **onde stationnaire**, à nœuds fixes.
 
 L’antenne est à l’abscisse $x=d-D$ par rapport à la plaque. Pour une constante de détection $\alpha>0$,
 $$U(d)=2\alpha E_0^2\sin^2\!\big(k(d-D)\big).$$
-Les minima successifs sont espacés de $\lambda/2$. Sur la figure 3, on distingue cinq zones de minimum, soit quatre intervalles sur une distance $\Delta d$ de l’ordre de $5{,}5\ \mathrm{cm}$. Avec $N=4$,
+Les minima successifs sont espacés de $\lambda/2$. Sur la figure 3, les minima extrêmes se situent vers $37{,}3\ \mathrm{cm}$ et $42{,}8\ \mathrm{cm}$. Ils délimitent quatre intervalles sur $\Delta d\simeq5{,}5\ \mathrm{cm}$. Avec $N=4$,
 $$\boxed{f=\frac{Nc}{2\Delta d}\simeq 1{,}1\times10^{10}\ \mathrm{Hz}.}$$
 
 ### Q8
@@ -105,7 +107,7 @@ Les minima ne sont pas nuls. Des amplitudes différentes au récepteur, par exem
 ### Q12
 #### Solution
 
-Avec $\vec n_{\rm vide\to métal}=\vec u_x$, la relation de passage donne
+Avec $\vec n_{\mathrm{vide}\to\text{métal}}=\vec u_x$, la relation de passage donne
 $$-\frac{2E_0}{c}\cos(\omega t)\vec u_z=\mu_0\vec j_s\times\vec u_x.$$
 Le courant étant tangent à la plaque,
 $$\boxed{\vec j_s=\frac{2E_0}{\mu_0 c}\cos(\omega t)\vec u_y.}$$
@@ -117,11 +119,11 @@ $$\boxed{\vec j_s=\frac{2E_0}{\mu_0 c}\cos(\omega t)\vec u_y.}$$
 Soit $\vec s$ un vecteur unitaire porté par les barreaux. Dans le modèle idéal, la composante parallèle aux barreaux est réfléchie ; la composante perpendiculaire est transmise. Pour $x>0$,
 $$\boxed{\vec E_t=E_0\cos(\omega t-kx)\big[\vec u_y-(\vec u_y\cdot\vec s)\vec s\big].}$$
 
-- **Barreaux parallèles à $Oy$ :** champ transmis nul.
-- **Barreaux parallèles à $Oz$ :** champ transmis identique à l’onde incidente.
-- **Cas n°3, angle de $45^\circ$ :** onde progressive vers $+x$, polarisée rectilignement perpendiculairement aux barreaux, d’amplitude $E_0/\sqrt 2$. Si $\vec s=(\vec u_y+\vec u_z)/\sqrt 2$, son amplitude vectorielle est $E_0(\vec u_y-\vec u_z)/2$ ; l’autre inclinaison inverse le signe de la composante selon $Oz$.
-
-Les deux premières réponses sont repérées par l’orientation physique : les traits des barreaux permettant de leur affecter les numéros 1 et 2 ne sont pas restitués.
+- **Cas n°1, barreaux parallèles à $Oy$.** Le champ transmis est nul.
+- **Cas n°2, barreaux parallèles à $Oz$.** Le champ transmis est identique au champ incident.
+- **Cas n°3, barreaux selon $\vec s=(\vec u_y-\vec u_z)/\sqrt 2$.** Le champ transmis est
+  $$\vec E_t=\frac{E_0}{2}\cos(\omega t-kx)(\vec u_y+\vec u_z).$$
+  L’onde se propage vers $+x$. Elle est polarisée rectilignement perpendiculairement aux barreaux et son amplitude vaut $E_0/\sqrt 2$.
 
 ### Q14
 #### Solution
@@ -147,7 +149,7 @@ Pour l’onde transverse donnée, $\nabla\cdot\underline{\vec E}=-ik\underline E
 ### Q17
 #### Solution
 
-En régime harmonique de convention $\exp(i\omega t)$, $im\omega\underline{\vec v}=-e\underline{\vec E}$. Les ions ne contribuent pas au courant et $\underline{\vec j}=-ne\underline{\vec v}$. Ainsi,
+En régime harmonique de convention $\exp(i\omega t)$, $im\omega\underline{\vec v}=-e\underline{\vec E}$. Les ions ne contribuent pas au courant et $\underline{\vec j}=-ne\underline{\vec v}$. On obtient $\underline{\vec j}=\underline{\theta}_B\underline{\vec E}$ avec
 $$\boxed{\underline{\theta}_B=\frac{ne^2}{im\omega}=-i\frac{ne^2}{m\omega}.}$$
 
 ### Q18
@@ -205,7 +207,7 @@ Cette unité correspond à $\mathrm{DM}$ en $\mathrm{m^{-2}}$, $f$ en hertz et $
 ### Q26
 #### Solution
 
-**Oui, qualitativement :** à émission simultanée, les fréquences élevées sont reçues avant les fréquences basses. C’est le sens du balayage dispersif décrit pour le péritio. Le seul sens de variation ne vérifie pas l’exposant $-2$.
+**Oui, qualitativement.** Le retard décroît avec la fréquence. Pour des composantes émises simultanément, les fréquences élevées sont donc reçues en premier, comme sur la crête descendante de la figure 6. Le seul sens de variation ne vérifie pas l’exposant $-2$.
 
 ### Q27
 #### Solution
@@ -214,12 +216,18 @@ Prenons deux points de la crête du signal, aux fréquences $f_b<f_h$ et aux tem
 $$\boxed{\mathrm{DM}_{\rm SI}=\frac{t_b-t_h}{A(f_b^{-2}-f_h^{-2})}.}$$
 Avec les temps en secondes et les fréquences en hertz, le résultat est en $\mathrm{m^{-2}}$. Comme $1\ \mathrm{pc\,cm^{-3}}=3{,}086\times10^{22}\ \mathrm{m^{-2}}$, il faut **diviser la valeur SI par $3{,}086\times10^{22}$** pour la conversion.
 
-Les coordonnées de la crête manquent dans l’extrait. À titre d’échelle, **si** le balayage couvre toute l’ancienne bande, de $1{,}182$ à $1{,}582\ \mathrm{GHz}$, on trouve $\mathrm{DM}_{\rm SI}\simeq 2{,}36\times10^{25}[(t_b-t_h)/\mathrm s]\ \mathrm{m^{-2}}$. Quelques centaines de millisecondes correspondent alors à un ordre de grandeur de $10^{25}\ \mathrm{m^{-2}}$, soit quelques centaines de $\mathrm{pc\,cm^{-3}}$. Ce n’est pas une mesure de la figure 6.
+Sur la figure 6, on lit sur la crête environ $1480\ \mathrm{MHz}$ à $200\ \mathrm{ms}$ et $1320\ \mathrm{MHz}$ à $400\ \mathrm{ms}$. La différence des dates vaut environ $0{,}20\ \mathrm s$. L’application numérique donne
+$$
+\begin{aligned}
+\mathrm{DM}_{\rm SI}&\simeq1{,}3\times10^{25}\ \mathrm{m^{-2}},\\
+\mathrm{DM}&\simeq4{,}1\times10^2\ \mathrm{pc\,cm^{-3}}.
+\end{aligned}
+$$
 
 ### Q28
 #### Solution
 
-**Non, la dispersion seule ne permet pas d’exclure une origine extragalactique.** Un retard d’ordre compatible avec celui d’objets extragalactiques ne prouve pas non plus cette origine : une source locale peut émettre des fréquences successives. Les directions de détection et les horaires constituent ici des indices indépendants en faveur d’une origine terrestre.
+**Non, la dispersion seule ne permet pas d’exclure une origine extragalactique.** La valeur estimée en Q27 est bien de quelques centaines de $\mathrm{pc\,cm^{-3}}$. Une source locale peut également émettre des fréquences successives. Les directions de détection et les horaires constituent ici des indices indépendants en faveur d’une origine terrestre.
 
 ## I.C — Le four à micro-ondes
 
@@ -228,8 +236,16 @@ Les coordonnées de la crête manquent dans l’extrait. À titre d’échelle, 
 ### Q29
 #### Solution
 
-Le champ électrique tangentiel est nul sur chaque paroi. Sur $x=a$, les composantes $E_y,E_z$ contiennent $\sin(k_xa)$ ; les deux autres paires de parois donnent les conditions correspondantes en $y$ et $z$. Pour un mode non nul,
-$$\boxed{k_x=\frac{m\pi}{a},\qquad k_y=\frac{n\pi}{b},\qquad k_z=\frac{\ell\pi}{d}.}$$
+Le champ électrique tangentiel est nul sur chaque paroi. Sur $x=a$, les composantes $E_y,E_z$ contiennent $\sin(k_xa)$. Si l’une de ces composantes est non identiquement nulle, cette condition impose $\sin(k_xa)=0$.
+
+Si seule $E_x$ subsiste, la divergence nulle impose l’indépendance de cette composante en $x$, donc $k_x=0$. On raisonne de même pour les autres faces :
+$$
+\begin{aligned}
+k_x&=\frac{m\pi}{a},\\
+k_y&=\frac{n\pi}{b},\\
+k_z&=\frac{\ell\pi}{d}.
+\end{aligned}
+$$
 Les indices peuvent être pris entiers non négatifs. Deux indices nuls annuleraient toutes les composantes. Si les trois sont non nuls, $\nabla\cdot\vec E=0$ impose $k_xE_1+k_yE_2+k_zE_3=0$.
 
 ### Q30
@@ -241,18 +257,17 @@ $$\boxed{f_{mn\ell}=\frac c2\sqrt{\left(\frac m a\right)^2+\left(\frac n b\right
 ### Q31
 #### Solution
 
-Les taches chaudes repèrent les fortes valeurs de $\langle E^2\rangle$. L’espacement entre deux motifs homologues suivant $x$, $y$ ou $z$ est respectivement $a/m$, $b/n$ ou $d/\ell$, sur une coupe où la modulation correspondante est visible. **La fréquence seule n’identifie pas le triplet** : par exemple,
-$$
-\begin{aligned}
-f_{323}&\simeq2{,}451\ \mathrm{GHz},\\
-f_{512}&\simeq2{,}452\ \mathrm{GHz}.
-\end{aligned}
-$$
-Les deux sont en accord avec $2{,}45\ \mathrm{GHz}$ à la précision indiquée.
+Les taches sombres repèrent les zones de fort échauffement. Au bord $y=0$, seul le champ normal $E_y$ peut subsister. Il porte les facteurs $\sin(k_x x)$ et $\sin(k_z z)$. La figure 8b y montre trois ventres suivant $Oz$ et la figure 8c trois ventres suivant $Ox$.
 
-Pour ces deux possibilités, $m$ est impair ; en $x=a/2$, $E_x=0$. Sur cette coupe,
+On lit ainsi $\ell=3$ et $m=3$. En 8b, les rangées à $y=0$, $b/2$ et $b$ sont espacées d’une période du facteur $\cos^2(k_y y)$.
+
+On en déduit $n=2$. Pour **$(m,n,\ell)=(3,2,3)$**, Q30 donne $f_{323}\simeq2{,}451\ \mathrm{GHz}$, en accord avec $2{,}45\ \mathrm{GHz}$.
+
+Comme $m=3$ est impair, $E_x$ s’annule sur la coupe 8b en $x=a/2$. Il reste
 $$2\langle E^2\rangle=E_2^2\cos^2(k_y y)\sin^2(k_z z)+E_3^2\sin^2(k_y y)\cos^2(k_z z).$$
-Sur $y=0$, seul $E_y$, normal à la paroi, peut subsister : le bord porte $\ell$ ventres selon $z$ si $E_2\ne0$. Sur $z=0$, seul $E_z$ peut subsister : le bord porte $n$ ventres selon $y$ si $E_3\ne0$. Les deux familles sont décalées d’un demi-espacement ; au coin $y=z=0$, le champ est nul. Ainsi **trois et deux ventres** sur ces bords, dans cet ordre, désigneraient $(3,2,3)$ parmi les deux candidats ; **deux et un** désigneraient $(5,1,2)$. Les cartes de taches n’étant pas visibles, on ne peut attribuer l’une de ces lectures à l’expérience.
+Sur $y=0$, les trois taches correspondent aux ventres du champ normal $E_y$. Le facteur $\cos^2(2\pi y/b)$ explique les rangées à $y=b/2$ et $y=b$.
+
+Sur $z=0$, seul $E_z$ peut subsister. Ses ventres éventuels se situent en $y=b/4$ et $y=3b/4$, où l’absence de taches nettes indique un échauffement trop faible pour marquer le papier. Au coin $y=z=0$, les deux composantes s’annulent.
 
 **I.C.2)**
 
@@ -260,7 +275,12 @@ Sur $y=0$, seul $E_y$, normal à la paroi, peut subsister : le bord porte $\ell$
 #### Solution
 
 Posons $k=n\pi/a$. Maxwell-Faraday donne $\partial_t B_z=-kE_0\cos(kx)\sin(\omega t)$. Sans champ statique superposé et avec $\omega=ck$,
-$$\boxed{\vec B=B_0\cos(kx)\cos(\omega t)\vec u_z,\qquad B_0=\frac{E_0}{c}.}$$
+$$
+\begin{aligned}
+\vec B&=B_0\cos(kx)\cos(\omega t)\vec u_z,\\
+B_0&=\frac{E_0}{c}.
+\end{aligned}
+$$
 
 ### Q33
 #### Solution
@@ -289,7 +309,7 @@ C’est une **équation de diffusion**, non invariante par renversement du temps
 
 L’énoncé donne deux directions incompatibles pour $\vec B$ : $\vec u_z$ dans la forme cherchée, $\vec u_y$ dans la condition en surface. On note $\vec u_t$ la même direction tangentielle dans les deux expressions. L’équation scalaire est $f''=i\mu_0\sigma\omega f$. En posant
 $$\boxed{\delta=\sqrt{\frac{2}{\mu_0\sigma\omega}},}$$
-les racines caractéristiques sont $\pm(1+i)/\delta$. La solution bornée à l’infini telle que $f(0)=B_0$ donne le champ réel
+les racines caractéristiques sont $\pm(1+i)/\delta$. La solution bornée à l’infini telle que $f(0)=B_0$ est $f(x)=B_0\exp[-(1+i)x/\delta]$. Le champ réel vaut
 $$\boxed{\vec B(x,t)=B_0e^{-x/\delta}\cos(\omega t-x/\delta)\vec u_t.}$$
 
 ### Q37
@@ -301,7 +321,13 @@ Le champ pénètre dans le métal avec un retard de phase $x/\delta$ et une ampl
 #### Solution
 
 Pour les champs réels, la puissance volumique reçue du champ est
-$$\boxed{p_v=\vec j\cdot\vec E=\sigma E^2=\frac{j^2}{\sigma}.}$$
+$$
+\begin{aligned}
+p_v&=\vec j\cdot\vec E\\
+   &=\sigma E^2\\
+   &=\frac{j^2}{\sigma}.
+\end{aligned}
+$$
 Elle est dissipée par effet Joule.
 
 ### Q39
@@ -309,7 +335,7 @@ Elle est dissipée par effet Joule.
 
 Pour $\vec u_t=\vec u_z$, l’amplitude complexe du courant vaut $-\partial_x\underline B_z/\mu_0$ selon $Oy$. On en déduit
 $$\langle p_v(x)\rangle=\frac{|\underline j|^2}{2\sigma}=\frac{B_0^2}{\sigma\mu_0^2\delta^2}e^{-2x/\delta}.$$
-Les champs de surface ont même amplitude sur les deux parois. On intègre sur la profondeur de chacune :
+Les champs de surface ont même amplitude sur les deux parois. Leur épaisseur est supposée grande devant $\delta$, ce qui permet d’intégrer jusqu’à l’infini dans chacune :
 $$\boxed{\langle P\rangle=2S\int_0^\infty\langle p_v\rangle\,\mathrm dx=\frac{SB_0^2\omega\delta}{2\mu_0}.}$$
 
 ### Q40
@@ -328,7 +354,12 @@ $$\boxed{Q\simeq2{,}2\times10^4.}$$
 #### Solution
 
 Après extinction de la source, le bilan énergétique sur des durées grandes devant une période donne $\mathrm dW/\mathrm dt=-\langle P\rangle=-(\omega/Q)W$. Ainsi,
-$$\boxed{W(t)=W(0)e^{-t/\tau},\qquad \tau=\frac{Q}{\omega}.}$$
+$$
+\begin{aligned}
+W(t)&=W(0)e^{-t/\tau},\\
+\tau&=\frac{Q}{\omega}.
+\end{aligned}
+$$
 
 ### Q43
 #### Solution
@@ -376,8 +407,9 @@ Le classement des abscisses à $i_*$ est alors inverse du classement des potenti
 #### Solution
 
 Sur la frontière A/B, $p_{\mathrm{Cl_2}}=p^\circ$ et $[\mathrm{Cl^-}]=c_0$. À $25\,^\circ\mathrm C$, Nernst donne, en volts,
-$$\boxed{E_{AB}=1{,}36-0{,}06\log_{10}(c_0/c^\circ),\qquad c^\circ=1\ \mathrm{mol\,L^{-1}}.}$$
-L’ordonnée horizontale n’est pas lisible directement. On peut la reconstituer approximativement : au point A/B/C, $\mathrm{pH}\simeq2{,}5$ et $[\mathrm{HClO}]=[\mathrm{Cl^-}]$. Avec $\mathrm pK_a\simeq7{,}5$ d’après Q49, la relation de Nernst de $\mathrm{ClO^-/Cl^-}$ y donne $E_{AB}\simeq1{,}73-0{,}03(\mathrm{pH}+\mathrm pK_a)\simeq1{,}43\ \mathrm V$. Il en résulte $c_0\simeq7\times10^{-2}\ \mathrm{mol\,L^{-1}}$, **de l’ordre de $10^{-1}\ \mathrm{mol\,L^{-1}}$**. Un palier à $1{,}42\ \mathrm V$ correspond précisément à $0{,}10\ \mathrm{mol\,L^{-1}}$ ; le recoupement utilise des données arrondies.
+$$E_{AB}=1{,}36-0{,}06\log_{10}(c_0/c^\circ),$$
+avec $c^\circ=1\ \mathrm{mol\,L^{-1}}$. La figure 10 donne $E_{AB}\simeq1{,}42\ \mathrm V$ sur le palier horizontal. On en déduit
+$$\boxed{c_0=c^\circ\,10^{(1{,}36-1{,}42)/0{,}06}\simeq0{,}10\ \mathrm{mol\,L^{-1}}.}$$
 
 ### Q49
 #### Solution
@@ -392,7 +424,9 @@ $$\mathrm{Cl_2}+2\mathrm{OH^-}\longrightarrow\mathrm{Cl^-}+\mathrm{ClO^-}+\mathr
 ### Q50
 #### Solution
 
-Pour être stable vis-à-vis du chlorure, $\mathrm{ClO^-}$ doit être au-dessus de la frontière $\mathrm{ClO^-/Cl^-}$ ; pour l’être vis-à-vis du chlorate, il doit être au-dessous de la frontière $\mathrm{ClO_3^-/ClO^-}$. Ces conditions ne se recouvrent pas dans son domaine basique. En combinant deux réductions de $\mathrm{ClO^-}$ en $\mathrm{Cl^-}$ avec une oxydation de $\mathrm{ClO^-}$ en $\mathrm{ClO_3^-}$, on échange quatre électrons :
+Pour être stable vis-à-vis du chlorure, $\mathrm{ClO^-}$ doit être au-dessus de la frontière $\mathrm{ClO^-/Cl^-}$. Pour l’être vis-à-vis du chlorate, il doit être au-dessous de la frontière $\mathrm{ClO_3^-/ClO^-}$. Or, sur la figure 11, la première frontière (trait plein) est au-dessus de la seconde (pointillés) dans le domaine basique.
+
+En combinant deux réductions de l’hypochlorite en chlorure avec une oxydation de l’hypochlorite en chlorate, on échange quatre électrons :
 $$\boxed{3\mathrm{ClO^-}\longrightarrow 2\mathrm{Cl^-}+\mathrm{ClO_3^-}.}$$
 Avec les potentiels standard fournis et $RT\ln(10)/\mathcal F=0{,}06\ \mathrm V$,
 $$\log_{10}K=\frac{4(1{,}73-1{,}32)}{0{,}06}\simeq27{,}3.$$
@@ -403,7 +437,7 @@ Ainsi **$K\simeq2\times10^{27}$** : l’instabilité est thermodynamique.
 
 Pour la précipitation écrite dans l’énoncé,
 $$\Delta_r H^\circ=-397{,}7-(-252{,}4-104{,}0)=-41{,}3\ \mathrm{kJ\,mol^{-1}}.$$
-D’après la relation de van ’t Hoff, $\mathrm d\ln K_{\rm préc}/\mathrm dT=\Delta_r H^\circ/(RT^2)<0$. **Le refroidissement favorise donc la précipitation**, réaction exothermique.
+D’après la relation de van ’t Hoff, $\mathrm d\ln K_{\text{préc}}/\mathrm dT=\Delta_r H^\circ/(RT^2)<0$. **Le refroidissement favorise donc la précipitation**, réaction exothermique.
 
 ### Q52
 #### Solution
@@ -414,7 +448,7 @@ En eau pure et en assimilant les activités aux concentrations réduites, $K_s=(
 
 | Température | $s=c^\circ\sqrt{K_s}$ | Solubilité massique $Ms$ |
 |---|---:|---:|
-| $75\,^\circ\mathrm C$ | $1{,}20\ \mathrm{mol\,L^{-1}}$ | **$1{,}48\times10^2\ \mathrm{g\,L^{-1}}$** |
+| $75\,^\circ\mathrm C$ | $1{,}20\ \mathrm{mol\,L^{-1}}$ | **$1{,}47\times10^2\ \mathrm{g\,L^{-1}}$** |
 | $10\,^\circ\mathrm C$ | $0{,}234\ \mathrm{mol\,L^{-1}}$ | **$28{,}7\ \mathrm{g\,L^{-1}}$** |
 
 ## Bilan

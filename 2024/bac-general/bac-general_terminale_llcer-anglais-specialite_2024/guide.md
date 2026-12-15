@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 dure 3 h 30. Le candidat choisit le sujet 1 ou le sujet 2 et indique son numéro sur la copie. Chaque dossier comporte trois documents. La synthèse se rédige en anglais, en 500 mots environ, et compte pour 16 points. La traduction de l’extrait du document A, en français, compte pour 4 points. Le dictionnaire unilingue non encyclopédique est autorisé.
@@ -28,7 +30,7 @@ On peut consacrer 45 minutes à la lecture et au plan, 1 h 40 à la synthèse, 4
 
 #### Solution
 
-Arrivé en 1982, McCann situe le souvenir au début des années 1990, lors de son deuxième séjour. La neige fait de la 82e Rue un canyon miniature et les branches semblent tracées au pinceau. La sirène lointaine donne la mesure du silence.
+Arrivé en 1982, McCann situe le souvenir au début des années 1990, lors de son deuxième séjour. Sur le trottoir de la 82e Rue, le passage dégagé dans la neige évoque un canyon miniature et les branches semblent tracées au pinceau. La sirène lointaine donne la mesure du silence.
 
 Le déambulateur de l’inconnue occupe la largeur du passage. D’un murmure, “Shall we dance?”, elle transforme cet obstacle en rencontre. Le narrateur, qui doutait de sa place à New York, associe désormais la ville à cette inconnue. La chute, en deux phrases brèves, fait sentir la durée de cet attachement.
 
@@ -63,7 +65,7 @@ Le cadrage vertical dégage l’Empire State Building dans une ville noyée dans
 
 Grierson part de l’hommage télévisé d’Adele à Ms McDonald pour donner la parole à d’autres anciens élèves. Max Daniels raconte le geste de Miss Coyle envers sa mère après la mort de son père. Il lui doit aussi de s’être senti important à l’école.
 
-Sophie Smith-Tong évoque une salle transformée en poste de police pendant un cours de théâtre, puis sa première production professionnelle au festival d’Édimbourg à seize ans. Le discours direct permet à chaque témoin de relier un souvenir précis à ses choix d’adulte.
+Sophie Smith-Tong évoque une salle transformée en poste de police pendant un cours de théâtre, puis sa première production professionnelle au festival d’Édimbourg à seize ans. Le discours direct permet à Daniels et à Smith-Tong de relier leurs souvenirs d’école à leur vie professionnelle.
 
 ### Document B — Richard Davies et Roger Hodgson, “The Logical Song” (1979)
 
@@ -129,7 +131,7 @@ Le premier mouvement part de la ville que l’on croit reconnaître. Le deuxièm
 #### Solution
 
 - **I.1 — Comparer deux images familières.** Wolfe reprend un geste de conquérant appris chez Balzac. Erwitt rend un monument célèbre moins familier en l’isolant dans la brume. L’un part d’un modèle littéraire, l’autre d’un repère architectural.
-- **I.2 — Changer d’échelle avec McCann.** La métaphore du canyon donne au trottoir les dimensions d’un paysage. Le retour prévisible du bruit et de la neige fondue rend cette métamorphose éphémère.
+- **I.2 — Changer d’échelle avec McCann.** La métaphore du canyon donne au passage dans la neige les dimensions d’un paysage. Le retour prévisible du bruit et de la neige fondue rend cette métamorphose éphémère.
 
 ### Partie II — Qu’est-ce qui déplace le regard des artistes ?
 
@@ -161,7 +163,7 @@ Le premier mouvement part de la ville que l’on croit reconnaître. Le deuxièm
 On avait dégagé un tout petit passage dans la 82e Rue, entre Lexington Avenue et Third Avenue, tout juste assez large pour que deux personnes valides puissent s’y faufiler. La neige formait de hauts tas de chaque côté. Un petit canyon, en somme, au beau milieu du trottoir. Dans la rue — une rue d’ordinaire tranquille, si tant est qu’il y ait quelque chose de tranquille à New York — les voitures étaient ensevelies sous des congères. Les fils télégraphiques ployaient. Le dessous des branches se dessinait dans l’air comme des traits de pinceau.
 
 > [!METHODE]
-> Le plus-que-parfait « on avait dégagé » marque l’antériorité de l’action. Les imparfaits installent le décor. Le français peut passer du passif à un sujet indéfini quand l’agent importe peu. « D’ordinaire » situe le calme de la rue, puis l’incise reprend ce terme avec ironie. La phrase nominale du canyon et la comparaison picturale gardent le rythme et le regard du narrateur.
+> Le plus-que-parfait « on avait dégagé » marque l’antériorité de l’action. Les imparfaits installent le décor. Le français peut passer du passif à un sujet indéfini quand l’agent importe peu. « D’ordinaire » situe le calme de la rue. La répétition de « tranquille » restitue la reprise ironique de “quiet” dans l’incise. La phrase nominale du canyon et la comparaison picturale gardent le rythme et le regard du narrateur.
 
 ### Sujet 2 — De l’apprentissage à la construction de soi
 
@@ -227,7 +229,7 @@ Même si elle était enseignante et avait un rôle professionnel à remplir, son
 > Dans le dossier sur New York, la date d’arrivée de McCann et celle de son souvenir de neige appartiennent à deux moments distincts. Dans le dossier sur l’éducation, les paroles donnent voix à un locuteur et l’illustration montre une adulte dont la fonction reste indéterminée. Attribuez à chaque personnage, à chaque témoin et à chaque auteur ce que le dossier établit.
 
 > [!PIEGE]
-> Une traduction fluide conserve les nuances. Le passage étroit est dimensionné pour deux personnes valides et le « petit canyon » occupe le trottoir. Dans le second extrait, le dernier connecteur fait de l’attention aux autres un avantage pour le travail en commun.
+> Une traduction fluide conserve les nuances. Le « petit canyon » désigne le passage dégagé au milieu du trottoir, tout juste assez large pour deux personnes valides. Dans le second extrait, le dernier connecteur fait de l’attention aux autres un avantage pour le travail en commun.
 
 ## Bilan
 

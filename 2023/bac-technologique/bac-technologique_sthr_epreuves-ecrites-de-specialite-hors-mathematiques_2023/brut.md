@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’économie et gestion hôtelière du 20 mars 2023 (23-HREGHME1) est une étude de cas de quatre heures, de coefficient 16. À Toulouse, la cheffe d’« Ô Saveurs » expérimente deux offres estivales, le restaurant « Ô Cool » et le kiosque « Ô Pato ». Les quatre dossiers portent sur les concepts de restauration, la performance d’exploitation, le seuil de rentabilité et la gestion des ressources humaines. Les annexes A et B sont à rendre avec la copie.
@@ -108,10 +110,10 @@ Les charges variables totalisent **36 593 €**, en additionnant le coût matiè
 | Chiffre d’affaires HT | 76 590 | 100,00 % |
 | Charges variables | 36 593 | 47,78 % |
 | Marge sur coûts variables | 39 997 | 52,22 % |
-| Charges fixes | 17 955 | 23,44 % |
+| Charges fixes | 17 955 | — |
 | **Résultat** | **22 042** | **28,78 %** |
 
-Le CA HT résulte de $8\,510 \times 9$. La marge sur coûts variables s’obtient en retirant les charges variables du CA HT, soit $76\,590 - 36\,593$. On en déduit les charges fixes pour obtenir le résultat, soit $39\,997 - 17\,955$. Les pourcentages se calculent en rapportant chaque montant à 76 590 € et sont arrondis au centième.
+Le CA HT résulte de $8\,510 \times 9$. La marge sur coûts variables s’obtient en retirant les charges variables du CA HT, soit $76\,590 - 36\,593$. On en déduit les charges fixes pour obtenir le résultat, soit $39\,997 - 17\,955$. Les pourcentages demandés se calculent en rapportant les montants correspondants à 76 590 € et sont arrondis au centième. La case du pourcentage des charges fixes est barrée dans l’annexe B.
 
 ### Q3.3
 
@@ -126,7 +128,7 @@ $$
 En gardant le taux sous la forme exacte $39\,997/76\,590$, on obtient
 
 $$
-\boxed{S \simeq 34\,381{,}91\,\text{€ HT}}
+\boxed{S \simeq 34\,381{,}91\,\text{euros HT}}
 $$
 
 Avec un prix moyen HT $p$ constant et $D$ jours d’ouverture, le nombre moyen de portions par jour au seuil est
@@ -160,7 +162,7 @@ Les amplitudes horaires, les coupures, le travail le week-end et les jours féri
 
 - **Faciliter l’entrée dans l’entreprise et l’apprentissage.** Pauline diffuse une annonce en ligne et recrute aussi à l’issue de stages, comme dans le cas de Benjamin. Louise souligne la transmission des savoir-faire dans l’équipe.
 - **Donner des perspectives et reconnaître le travail.** Pauline accorde sa confiance à Benjamin, devenu chef exécutif après avoir débuté comme commis. L’équipe vit l’étoile comme une reconnaissance collective des efforts fournis.
-- **Associer les salariés au fonctionnement du restaurant.** Louise peut prendre des initiatives et proposer des améliorations du service. Sofiane participe à des choix avec les fournisseurs. La polyvalence, l’entraide lors de la mise en place et le dialogue renforcent la cohésion.
+- **Associer les salariés au fonctionnement du restaurant.** Louise peut prendre des initiatives et proposer des améliorations du service. Sofiane rencontre les fournisseurs et participe aux choix de l’équipe. La polyvalence, l’entraide lors de la mise en place et le dialogue renforcent la cohésion.
 - **Préserver la vie personnelle.** L’ouverture d’« Ô Saveurs » du mardi au vendredi laisse les week-ends libres. Louise et Sofiane y tiennent pour conserver une vie familiale ou sociale, malgré l’amplitude des journées de service.
 
 ### Q4.3
@@ -170,6 +172,7 @@ Les amplitudes horaires, les coupures, le travail le week-end et les jours féri
 - **Performance sociale.** La fidélisation stabilise les équipes et renforce la confiance et l’entraide. L’ancienneté des salariés facilite la transmission des méthodes de travail et l’intégration des nouveaux.
 - **Performance commerciale.** Une équipe expérimentée se coordonne mieux entre la salle et la cuisine. La régularité du service et la qualité de l’accueil favorisent la satisfaction, le retour des clients et la recommandation d’« Ô Saveurs ».
 - **Performance économique et financière.** Des départs moins fréquents réduisent les coûts de recherche, d’intégration et de formation des remplaçants. La maîtrise des postes réduit les erreurs et les pertes. Ces économies et les ventes soutenues par la satisfaction des clients contribuent au résultat.
+- **Performance environnementale.** Une équipe stable connaît mieux les quantités consommées selon les services. Elle peut ajuster les préparations et limiter le gaspillage alimentaire.
 
 ## Bilan
 

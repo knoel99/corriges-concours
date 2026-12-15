@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le Complexe International Multisports et Escalade (CIME), dans l’Aube, combine une structure d’escalade de niveau international et une aire multisports adaptée au handisport. L’épreuve d’ingénierie, innovation et développement durable demande de valider des choix concrets à partir de données techniques. Elle dure quatre heures. Les deux parties sont obligatoires, indépendantes et traitées sur des copies séparées. Les documents-réponses sont à rendre.
@@ -90,8 +92,8 @@ Pour la délégation, on divise l’énergie primaire par kilomètre de la flott
 
 | Mode | Calcul par passager transporté | Consommation par passager et par kilomètre |
 |---|---:|---:|
-| Cars | $2e_{\mathrm{car}}/91$ | **$0{,}0700\ \mathrm{kWh_{ep}}$** |
-| Vans | $13\times 0{,}71/91$ | **$0{,}1014\ \mathrm{kWh_{ep}}$** |
+| Cars | $2e_{\mathrm{car}}/91$ | **$0{,}0700\ \mathrm{kWh_{ep}\cdot km^{-1}}$** |
+| Vans | $13\times 0{,}71/91$ | **$0{,}1014\ \mathrm{kWh_{ep}\cdot km^{-1}}$** |
 
 À pleine capacité, le chiffre du car serait de $e_{\mathrm{car}}/61$, soit $0{,}0522\ \mathrm{kWh_{ep}}$ par place et par kilomètre. Les vans roulent pleins dans le scénario étudié.
 
@@ -171,7 +173,7 @@ Pour $L=12\ \mathrm{m}$, le volume est $V=SL$ avec $S$ en $\mathrm{m^2}$. La mas
 > Isoler la section du poteau la plus chargée. Dresser le bilan des efforts verticaux qu’elle reprend.
 
 > [!INDICATION]
-> Transformer en newtons la masse trouvée en Q2.2. Choisir l’unité de section qui donnera la contrainte directement en MPa.
+> Calculer le poids du poteau en newtons à partir de la masse trouvée en Q2.2. Choisir l’unité de section qui donnera la contrainte directement en MPa.
 
 #### Solution
 
@@ -268,7 +270,7 @@ $$Q_{\mathrm{air}}=25n_{\mathrm{sportifs}}+18n_{\mathrm{spectateurs}}$$
 
 **Le débit minimal retenu est de 54 100 m³/h**, imposé par l’escalade en configuration internationale. Si les effectifs du DT3 sont lus comme le total d’une rencontre, les lignes basket et handball donnent respectivement 9 425 et 9 350 m³/h. Le cas dimensionnant reste l’escalade.
 
-Pour l’escalade, le passage à 3 000 places porte à lui seul le débit spectateurs à 54 000 m³/h. C’est donc la fréquentation des tribunes qui dimensionne l’installation.
+Pour l’escalade, les 500 places des tribunes et les 2 500 sièges ajoutés sur l’aire multisports portent le débit pour les spectateurs à 54 000 m³/h. C’est donc le nombre total de spectateurs qui dimensionne l’installation.
 
 > [!PIEGE]
 > La colonne « Volume d’air renouvelé » donne un volume par heure. On cherche le maximum des débits parmi des configurations d’usage, chacune étudiée séparément.
@@ -376,7 +378,9 @@ $$n_{\mathrm{blocs}}=\left\lceil\frac{P}{400\ \mathrm W}\right\rceil$$
 | Hand fauteuil | 217 | **69 440** | **44** | **1 736** | **5** |
 | Tennis fauteuil | 147 | **47 040** | **30** | **1 176** | **3** |
 
-Pour le tennis, 147 m représentent 29,4 rubans de 5 m. On en achète 30 et on alimente 147 m de ruban posé, soit 1 176 W. Trois blocs peuvent fournir jusqu’à 1 200 W dans le modèle demandé.
+Le DT8 limite aussi le courant de sortie à 16,5 A par bloc, soit $24\times16{,}5=396\ \mathrm W$. En divisant chaque puissance par 396 W et en arrondissant à l’entier supérieur, on retrouve **4, 6, 5 et 3 blocs**.
+
+Pour le tennis, 147 m représentent 29,4 rubans de 5 m. On en achète 30 et on alimente 147 m de ruban posé, soit 1 176 W. Avec 49 m de ruban par bloc, chaque alimentation fournit 392 W, soit environ 16,33 A sous 24 V.
 
 > [!PIEGE]
 > La longueur achetée peut dépasser la longueur installée puisque les rubans sont découpables. Utiliser la longueur installée pour la puissance et le nombre de DEL. Les valeurs du DR4 sont obtenues à partir des longueurs totales indiquées pour les aires.
@@ -438,7 +442,7 @@ Pour contrôler l’algorigramme, on peut le faire fonctionner sur trois événe
 
 **Réduire la puissance électrique par mètre de ruban** diminue la puissance totale à fournir. On peut utiliser des rubans plus efficaces à luminosité de marquage suffisante. Une **tablette à interface tactile contrastée**, qui affiche les sports disponibles et une commande d’arrêt explicite, peut remplacer le pupitre de sélection.
 
-Pour passer à trois blocs sur le tracé de foot de 156 m, il faudrait plafonner la puissance à 1 200 W dans le calcul du DR4, soit environ 7,69 W par mètre. Ce seuil permet de comparer d’autres rubans en gardant la longueur du terrain. Sur l’interface, on peut associer à chaque bouton de sélection le nom et le pictogramme du sport.
+Pour passer à trois blocs sur le tracé de foot de 156 m, les 400 W nominaux donnent un plafond de 1 200 W. La limite de courant du DT8 ramène ce plafond à $3\times396=1\,188\ \mathrm W$, soit $1\,188/156\simeq7{,}615\ \mathrm{W\cdot m^{-1}}$. Un ruban de 7,6 W par mètre conviendrait avec 52 m par bloc. Sur l’interface, on peut associer à chaque bouton de sélection le nom et le pictogramme du sport.
 
 ## Partie 5 — Comment le réseau informatique contribue-t-il au fonctionnement des différents systèmes pluri technologiques du bâtiment « CIME » ?
 
@@ -628,7 +632,7 @@ $$347=1\times16^2+5\times16+11$$
 Le dernier chiffre est donc `B`. En binaire, on complète à gauche pour obtenir exactement dix bits. Pour relier les unités, le gain de l’étage d’adaptation est déjà inclus dans la pente de 25 mV/°C. On retrouve $\Delta T$ en divisant les 4,888 mV d’un pas par cette pente.
 
 > [!PIEGE]
-> Avec la partie entière, la température numérique peut sous-estimer la valeur d’entrée de presque un pas. Une borne simple pour le cumul de la tolérance du capteur et du pas du CAN près de 25 °C atteint environ 0,696 °C, avant même de caractériser l’adaptateur.
+> Avec la partie entière, la température numérique peut sous-estimer la valeur d’entrée de presque un pas. À 25 °C, la somme de la tolérance du capteur et du pas du CAN donne une borne d’environ 0,696 °C, avant même de caractériser l’adaptateur.
 
 ### QA.4
 
@@ -839,7 +843,7 @@ Le réglage commun à 9 600 bit/s, avec 8 bits de données et un bit d’arrêt,
 
 **Une fiabilité accrue est souhaitable pour une alerte de maintenance.** Le programme peut vérifier la réponse du modem après l’envoi, traiter les erreurs et réessayer après un délai borné. Un accusé de réception du service de maintenance permettrait de vérifier la prise en compte de l’alerte.
 
-Dans le DRS6, les réponses du terminal sont recopiées vers le moniteur série. Pour décider de relancer l’envoi, il faut que le programme lise et interprète ces réponses. Si l’entrée reste à 1, la lecture suivante écrase la remise à zéro de la variable locale `stateDefaultCTA` et le programme déclenche un nouvel envoi. Mémoriser que le défaut a déjà été signalé permettrait de limiter ces répétitions tout en gérant les échecs de transmission.
+Dans le DRS6, les réponses du terminal sont recopiées vers le moniteur série. Pour décider de relancer l’envoi, il faut que le programme lise et interprète ces réponses. À chaque appel de `loop()`, le programme recrée la variable locale `stateDefaultCTA` et l’initialise en lisant l’entrée. Si celle-ci reste à 1, le programme déclenche un nouvel envoi malgré la remise à zéro effectuée lors de l’appel précédent. Mémoriser que le défaut a déjà été signalé permettrait de limiter ces répétitions tout en gérant les échecs de transmission.
 
 ## Bilan
 

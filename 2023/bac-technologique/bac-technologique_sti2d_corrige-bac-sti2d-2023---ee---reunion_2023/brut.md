@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D 2023 - EE - Réunion 2023 · Corrigé
+# Bac technologique STI2D — Le Trambus du Pays Basque · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -10,7 +12,7 @@ Le **Trambus du Pays Basque** relie Bayonne, Anglet et Biarritz par deux lignes 
 
 L’épreuve de 4 h comprend une partie commune de 2 h 30 (12 points) et une partie spécifique **Énergies et environnement** de 1 h 30 (8 points). La première étudie les besoins de mobilité, les émissions, les coûts et les conditions d’exploitation. La seconde vérifie la puissance de traction, l’effet du freinage sur l’autonomie et les caractéristiques de la station de recharge.
 
-**Repérage des questions.** Le document de correction fourni porte la mention « session 2022 ». On conserve ses numéros, y compris le saut de Q5.1 à Q5.3. Les deux travaux graphiques du DRS1 et du DRS2 sont repérés QA.1 et QB.1 comme dans l’énoncé de La Réunion 2023.
+**Repérage des questions.** Le PDF fourni est la correction de la session 2022 (code 22-2D2IDEEME2C). Les réponses ci-dessous suivent ses repères. L’énoncé de La Réunion 2023 (code 23-2D2IDEELR1) porte sur le même cas d’étude. Il donne les repères QA.1 et QB.1 pour les travaux du DRS1 et du DRS2. Le tableau indique les différences entre les deux documents.
 
 | Travail | Énoncé Réunion 2023 | Présent corrigé |
 |---|---|---|
@@ -32,7 +34,7 @@ L’étude porte sur l’intérêt du projet pour l’agglomération et sur les 
 
 Sans nouvelle offre de transport, le DT1 prévoit **30 % de voitures supplémentaires en dix ans**. Les voies risquent de saturer, en particulier l’été lorsque la population présente augmente fortement.
 
-Le Trambus doit limiter les embouteillages, le bruit et la pollution. Il doit offrir une **alternative fiable et à coût maîtrisé**, même aux heures de pointe et en haute saison, et faciliter les correspondances entre voiture, bus, vélo et marche.
+Le Trambus doit limiter les embouteillages, le bruit et la pollution. Il doit offrir une **alternative fiable et à coût maîtrisé**, même aux heures de pointe et en haute saison, et favoriser la complémentarité du bus, du vélo et de la marche.
 
 ### Q1.2
 
@@ -45,7 +47,7 @@ $$
 \Delta N &= N_{\text{août}}-N_{\text{hors saison}} \\
 &= 365\,274-160\,000 \\
 &= \boxed{205\,274\ \text{personnes}} \\
-t &= \frac{\Delta N}{N_{\text{hors saison}}}\times 100 \\
+t &= \frac{\Delta N}{N_{\text{hors saison}}} \\
 &\approx \boxed{128{,}3\,\%}
 \end{aligned}
 $$
@@ -56,9 +58,9 @@ D’après le DT1, **81 % des touristes viennent en voiture**. C’est le mode d
 
 #### Solution
 
-Sur le DR1, je place le quatrième parc **à l’entrée sud-ouest de Biarritz, près de la gare**, sur l’axe venant de Saint-Jean-de-Luz par Guéthary et Bidart. Le DT1 y indique le flux le plus important, de l’ordre de **30 000 véhicules par jour**.
+Sur le DR1, je place le quatrième parc **à l’entrée sud-ouest de l’agglomération, près de la gare de Biarritz**, sur l’axe venant de Saint-Jean-de-Luz par Guéthary et Bidart. Le DT1 y indique le flux le plus important, de l’ordre de **30 000 véhicules par jour**.
 
-Les trois parcs entourés sur le DR1 desservent les arrivées du nord à Tarnos Mairie, du nord-est à Navarre et du sud près de Bassussarry. Le quatrième permet aux automobilistes du sud-ouest de rejoindre le Trambus avant de traverser le centre.
+Les trois parcs entourés sur le DR1 desservent des flux d’environ 15 000 véhicules par jour chacun. Tarnos Mairie capte les arrivées du nord, Navarre celles du nord-est et Harguin celles du sud, près de Bassussarry. Le quatrième permet aux automobilistes du sud-ouest de rejoindre le Trambus avant de traverser le centre.
 
 ### Q1.4
 
@@ -256,7 +258,7 @@ Il faut donc **15 batteries**, qui stockeraient 750 kWh.
 
 #### Solution
 
-Sur la vue de dessus du DT6, le grand côté du gabarit occupe la largeur utile de la zone 5. On peut juxtaposer **trois batteries au maximum** le long du bus. La surface restante est trop petite pour une quatrième.
+Sur la vue de dessus du DT6, le grand côté du gabarit occupe la largeur utile de la zone 5. On peut juxtaposer **trois batteries au maximum** le long du bus. La zone représente un peu plus de trois fois l’aire d’un gabarit et moins de quatre fois. Une quatrième batterie ne peut donc pas y tenir.
 
 $$
 \begin{aligned}
@@ -541,7 +543,7 @@ Le DRS2 se complète à partir des performances données dans le DTS1.
 
 #### Solution
 
-Les recharges partielles sont fréquentes et chaque arrêt ne dure que cinq minutes. D’après le DTS1, les accumulateurs **lithium-titanate** acceptent de forts courants de charge et des recharges rapides en moins de six minutes. Ils supportent jusqu’à **30 000 cycles de charge et de décharge**. Ces propriétés conviennent au biberonnage répété malgré une énergie massique inférieure à celle du lithium-ion.
+Les recharges partielles sont fréquentes et durent chacune cinq minutes au terminus. D’après le DTS1, les accumulateurs **lithium-titanate** acceptent de forts courants de charge et des recharges rapides en moins de six minutes. Ils supportent jusqu’à **30 000 cycles de charge et de décharge**. Ces propriétés conviennent au biberonnage répété malgré une énergie massique inférieure à celle du lithium-ion.
 
 ### QB.3
 
@@ -684,13 +686,13 @@ E_{\text{départ}}(n) &= E_0-(n-1)d \\
 \end{aligned}
 $$
 
-Le septième départ se fait avec 63,6 kWh. Il reste 7,2 kWh à l’arrivée, puis 49,2 kWh après recharge. Le huitième trajet exige 56,4 kWh. **Le bus peut donc achever sept trajets.** Diviser la réserve de départ par le seul déficit net de 14,4 kWh donnerait dix trajets entiers, en comptant à tort des recharges que le bus ne peut plus atteindre.
+Le septième départ se fait avec 63,6 kWh, de quoi fournir les 61 kWh bruts de traction même avant toute récupération. Il reste 7,2 kWh à l’arrivée, puis 49,2 kWh après recharge. Ce stock est inférieur aux 56,4 kWh nets nécessaires au huitième trajet. **Le bus peut donc achever sept trajets.** Diviser la réserve de départ par le seul déficit net de 14,4 kWh donnerait dix trajets entiers, en comptant à tort des recharges que le bus ne peut plus atteindre.
 
-Pour maintenir la conduite saccadée, on peut allonger les arrêts. Les quinze recharges utiles doivent compléter les 150 kWh initiaux. L’apport minimal par arrêt identique serait
+Pour maintenir la conduite saccadée, on peut allonger les arrêts. Les quinze recharges utiles doivent compléter les 150 kWh initiaux. Le bilan à la dernière arrivée impose le seuil d’apport suivant par arrêt
 
 $$
 \begin{aligned}
-E_{\min} &= \frac{16E_{\text{trajet}}-E_0}{15} \\
+E_{\text{seuil}} &= \frac{16E_{\text{trajet}}-E_0}{15} \\
 &= \frac{16\times56{,}4-150}{15}\ \mathrm{kWh} \\
 &= \boxed{50{,}16\ \mathrm{kWh}}
 \end{aligned}
@@ -706,7 +708,7 @@ E_{\text{apport}} &= P_{\text{borne}}\,\Delta t \\
 \end{aligned}
 $$
 
-Cet apport dépasse le minimum nécessaire et reste inférieur à la dépense d’un trajet. Les seize trajets seraient réalisables sans augmenter la capacité des batteries.
+Cet apport reste inférieur à la dépense nette d’un trajet. Le stock disponible au départ diminue donc après chaque trajet suivi d’une recharge. Il vaut encore 116,5 kWh au seizième départ, assez pour couvrir les 61 kWh bruts de traction. Les seize trajets seraient réalisables sans augmenter la capacité des batteries.
 
 ## Partie C — Les caractéristiques des composants constituant les stations de recharge aux terminus permettent-elles de délivrer la puissance de charge nécessaire ?
 

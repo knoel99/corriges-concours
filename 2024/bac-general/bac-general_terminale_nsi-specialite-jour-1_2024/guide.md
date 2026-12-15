@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 19 juin 2024 dure 3 h 30 sans calculatrice. Elle comporte trois exercices indépendants à traiter intégralement.
@@ -16,7 +18,7 @@ Un découpage possible réserve une heure à chacun des exercices à 6 points, 1
 
 ## Exercice 1 (6 points)
 
-Dans un graphe orienté, la liste des successeurs d’un sommet décrit ses arcs sortants. Celle des prédécesseurs décrit ses arcs entrants. Ici, chaque arc regroupe plusieurs liens hypertextes et son poids en donne le nombre.
+Dans un graphe orienté, la liste des successeurs d’un sommet décrit ses arcs sortants. Celle des prédécesseurs décrit ses arcs entrants. Ici, chaque arc représente un ou plusieurs liens hypertextes et son poids en donne le nombre.
 
 ### Q1
 
@@ -103,7 +105,7 @@ Le calcul peut être répété sur les mêmes listes sans ajouter une seconde fo
 
 #### Solution
 
-C’est un **parcours en largeur**. Les voisins du départ sont ajoutés à la file au traitement du départ. Les sommets découverts par la suite passent derrière ceux qui attendent déjà. Les traitements avancent ainsi par distance croissante en nombre d’arcs orientés, indépendamment des poids de citation.
+C’est un **parcours en largeur**. Lors du traitement du sommet de départ, on ajoute à la file ses successeurs encore blancs. Les sommets découverts par la suite passent derrière ceux qui attendent déjà. Les traitements avancent ainsi par distance croissante en nombre d’arcs orientés, indépendamment des poids de citation.
 
 ### Q8
 
@@ -355,7 +357,7 @@ WHERE c.nom = 'Barc'
 
 #### Solution
 
-L’identifiant 20456 donne la condition sur la clé primaire. La valeur à affecter à `nom_croisiere` est le nom exact enregistré dans `croisieres.nom`. Cette mise à jour suppose que la Croisière Puerto figure déjà dans cette relation et que la colonne de référence accepte ce nom textuel.
+L’identifiant 20456 donne la condition sur la clé primaire. La valeur à affecter à `nom_croisiere` est le nom exact enregistré dans `croisieres.nom`. Cette mise à jour suppose que la Croisière Puerto figure déjà dans cette relation et que la colonne de référence accepte ce nom textuel. Le schéma de la page 6 indique pourtant `INT` pour `reservations.nom_croisiere`. En typage strict, il faut déclarer cette colonne en `TEXT`, comme `croisieres.nom`, pour les requêtes de Q9 et Q10.
 
 ```sql
 UPDATE reservations
@@ -376,7 +378,7 @@ WHERE id_reservation = 20456;
 
 #### Solution
 
-`clients` fournit le nom, le prénom et la date de naissance. `reservations` fournit la référence qui contient le nom de la croisière. Après la jointure par `id_client`, on filtre cette dernière colonne avec `OR`.
+`clients` fournit le nom, le prénom et la date de naissance. `reservations` fournit la référence qui contient le nom de la croisière. Après la jointure par `id_client`, on filtre les valeurs de `r.nom_croisiere` avec `OR`.
 
 ```sql
 SELECT c.nom, c.prenom, c.date_naissance
@@ -651,7 +653,7 @@ eq1
 Le parcours infixe de `a_final` donne `eq11`, `eq3`, `eq4`, `eq1`, `eq10`, `eq8`, `eq9`, `eq6`, `eq7`.
 
 > [!METHODE]
-Vérifier la suppression avec l’ordre infixe. Il doit rester le classement initial privé des deux équipes supprimées.
+> Vérifier la suppression avec l’ordre infixe. Il doit rester le classement initial privé des deux équipes supprimées.
 
 ### Q14
 

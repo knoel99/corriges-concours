@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cet oral de contrôle de la session 2023 (2023-28-ITEC) porte sur le bac qui relie Seltz, sur la rive française du Rhin, à Plittersdorf, sur la rive allemande. L'épreuve dure 20 minutes après une heure de préparation.

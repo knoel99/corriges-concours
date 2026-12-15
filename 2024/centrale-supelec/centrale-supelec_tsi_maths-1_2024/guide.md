@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment passer du nombre de partitions ordonnées d’un ensemble de $n$ éléments à une formule asymptotique, puis à des coordonnées dans un espace de polynômes ? Le problème fait jouer trois rôles à un même nombre $F_n$ : c’est un cardinal, la moitié d’un moment probabiliste pour $n\ge 1$, et la valeur en zéro d’un polynôme.
@@ -128,12 +130,10 @@ Les premiers nombres, à partir du rang zéro, sont donc **$1,\ 1,\ 3,\ 13$**.
 
 Notons, par exemple, $1\mid 23$ le couple $(\{1\},\{2,3\})$. À deux blocs, il faut choisir le singleton puis sa position, avant ou après le bloc de taille deux. À trois blocs, seul l’ordre des trois singletons reste à choisir. On obtient la liste exhaustive :
 
-| Nombre de blocs | Partitions ordonnées |
-|---|---|
-| 1 | $123$ |
-| 2, singleton en premier | $1\mid 23,\;2\mid 13,\;3\mid 12$ |
-| 2, singleton en dernier | $23\mid 1,\;13\mid 2,\;12\mid 3$ |
-| 3 | $1\mid 2\mid 3,\;1\mid 3\mid 2,\;2\mid 1\mid 3,\;2\mid 3\mid 1,\;3\mid 1\mid 2,\;3\mid 2\mid 1$ |
+- **Un bloc** — $123$.
+- **Deux blocs, singleton en premier** — $1\mid 23,\;2\mid 13,\;3\mid 12$.
+- **Deux blocs, singleton en dernier** — $23\mid 1,\;13\mid 2,\;12\mid 3$.
+- **Trois blocs** — $1\mid 2\mid 3,\;1\mid 3\mid 2,\;2\mid 1\mid 3,\;2\mid 3\mid 1,\;3\mid 1\mid 2,\;3\mid 2\mid 1$.
 
 Il y a **13 partitions ordonnées** : une à un bloc, six à deux blocs et six à trois blocs.
 
@@ -227,7 +227,7 @@ $$\boxed{R\ge \ln 2}$$
 
 ### II.C — Interprétation probabiliste et minoration des nombres de Fubini
 
-Les deux fonctions sommes n’ont pas la même variable à évaluer : on cherche d’abord une dérivée de $f$ au centre de son développement, puis une valeur de $D_n$ à l’intérieur de son intervalle de convergence.
+On évalue d’abord une dérivée de $f$ au centre de son développement, puis la fonction $D_n$ en un autre point de son intervalle de convergence.
 
 ### Q13
 > [!INDICATION]
@@ -254,11 +254,11 @@ Pour $n>0$, l’ajout du terme en $k=0$ ne change rien. Pour $n=0$, il s’agit 
 
 ### Q14
 > [!INDICATION]
-> Compter les essais jusqu’au premier succès. Décrire les résultats des essais si le premier succès a lieu au rang $k$.
+> Penser à l’interprétation en termes de rang du premier succès pour retrouver le support et la formule de la loi géométrique.
 
 #### Solution
 
-Le rang du premier succès peut être n’importe quel entier strictement positif : **$X(\Omega)=\mathbb N^*$**. Pour que ce rang soit $k$, il faut $k-1$ échecs puis un succès. La loi géométrique de paramètre $p$ attribue donc à $k$ la probabilité $(1-p)^{k-1}p$. Ici,
+Par définition de la loi géométrique de paramètre $p$, **$X(\Omega)=\mathbb N^*$** et la probabilité associée à $k\ge 1$ vaut $(1-p)^{k-1}p$. Ici, $p=1/2$, d’où
 
 $$\boxed{\mathbb P(X=k)=\frac{1}{2^k}\quad (k\ge 1)}$$
 
@@ -307,7 +307,16 @@ La réponse est donc **$2^{-\lfloor a\rfloor}$**. Pour $0<a<1$, elle donne bien 
 Pour $n\ge 1$, $g_n$ est continue sur $[0,+\infty[$ et $g_n(0)=0$. Sur l’intervalle ouvert positif,
 $$g'_n(t)=t^{n-1}e^{-Lt}(n-Lt).$$
 
-Les deux premiers facteurs sont strictement positifs. Le dernier est positif avant $t_n=n/L$, nul en $t_n$ et négatif après. On a donc une croissance jusqu’à $t_n$, puis une décroissance : c’est bien un maximum **global**, même si l’intervalle n’est pas borné. Comme $Lt_n=n$,
+Les deux premiers facteurs sont strictement positifs. Le dernier est positif avant $t_n=n/L$, nul en $t_n$ et négatif après. Par croissance comparée, la limite de $g_n$ en $+\infty$ vaut $0$. On obtient le tableau suivant.
+
+$$\begin{array}{c|ccccc}
+t & 0 && t_n && +\infty\\
+\hline
+g'_n(t) && + & 0 & - &\\
+g_n(t) & 0 & \nearrow & g_n(t_n) & \searrow & 0
+\end{array}$$
+
+La croissance jusqu’à $t_n$, puis la décroissance, donnent un maximum **global** en $t_n$. Comme $Lt_n=n$,
 
 $$\boxed{M_n=g_n(t_n)=\left(\frac{n}{eL}\right)^n}$$
 
@@ -323,9 +332,6 @@ $$X^n\ge a^n\mathbf 1_{\{X\ge a\}}.$$
 Les espérances existent par Q15 et par bornitude de l’indicatrice. La croissance de l’espérance donne
 
 $$\boxed{\mathbb E(X^n)\ge a^n\mathbb P(X\ge a)}$$
-
-> [!METHODE]
-> C’est la preuve de l’inégalité de Markov, appliquée à la variable positive $X^n$ au seuil $a^n$. Ici, on s’en sert dans le sens d’une **minoration du moment**, car la probabilité de dépassement est connue.
 
 ### Q19
 > [!INDICATION]
@@ -442,10 +448,8 @@ $$\boxed{\sum_{k=N+2}^{\infty}g_n(k)\le\int_{N+1}^{\infty}g_n(t)\,dt\le\sum_{k=N
 
 Notons $S=\sum_{k=0}^{\infty}g_n(k)$ et $J=\int_N^{N+1}g_n(t)\,dt$. La somme des intégrales de Q23 et Q24 vaut $I_n-J$. Voici les indices des valeurs de $g_n$ utilisées pour l’encadrer :
 
-| Morceau de l’intégrale | Indices du minorant | Indices du majorant |
-|---|---|---|
-| De $0$ à $N$ | $0,\ldots,N-1$ | $1,\ldots,N$ |
-| De $N+1$ à l’infini | $N+2,N+3,\ldots$ | $N+1,N+2,\ldots$ |
+- De $0$ à $N$, le minorant utilise les indices $0,\ldots,N-1$ et le majorant les indices $1,\ldots,N$.
+- De $N+1$ à l’infini, le minorant utilise les indices $N+2,N+3,\ldots$ et le majorant les indices $N+1,N+2,\ldots$.
 
 Le minorant est donc $S-g_n(N)-g_n(N+1)$. Le majorant est $S-g_n(0)$, et $g_n(0)=0$ puisque $n\ge 1$. On a montré
 $$S-g_n(N)-g_n(N+1)\le I_n-J\le S.$$
@@ -704,6 +708,6 @@ $$\boxed{P=\sum_{k=0}^n\frac{(\varphi_n(P))^{(k)}(0)}{k!}\,P_k}$$
 ## Bilan
 
 - **Séries entières.** L’opérateur $x\,\frac{d}{dx}$ multiplie le coefficient de $x^k$ par $k$ sans changer l’exposant. Pour récupérer ensuite un coefficient de Taylor, on dérive au centre et on tient compte de la factorielle.
-- **Dénombrement et probabilités.** Un premier bloc distingue des classes disjointes de partitions. La formule (II.1) traduit le résultat de ce comptage en moment d’une loi discrète ; le choix du seuil dans l’inégalité de Markov exploite alors la loi de la queue.
+- **Dénombrement et probabilités.** Un premier bloc distingue des classes disjointes de partitions. Pour $n\ge 1$, la formule (II.1) et le théorème du transfert donnent $2F_n=\mathbb E(X^n)$. La probabilité de dépassement d’un seuil donne ensuite une minoration de ce moment.
 - **Asymptotique.** La fonction à sommer n’a pas besoin d’être monotone partout. Il suffit ici d’isoler l’intervalle entier qui contient son maximum et de montrer, avec Stirling, que l’erreur des rectangles est petite **relativement** à l’intégrale.
 - **Algèbre.** Pour une famille définie par des antécédents, l’injectivité donne l’unicité ; la commutation avec la dérivation identifie ensuite les dérivées sans calcul explicite des polynômes. Le produit scalaire final se comprend entièrement en lisant les coefficients des images.

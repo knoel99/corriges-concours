@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité *Culture et Sciences Chorégraphiques* du 19 juin 2024 dure quatre heures, sans document ni calculatrice. Chacune des deux parties vaut dix points, pour une durée indicative de deux heures. L’analyse d’un extrait vidéo comporte cinq questions à deux points. L’histoire de l’art chorégraphique propose deux sujets au choix. Les deux options sont traitées ci-dessous. L’extrait diffusé en salle est absent de la source disponible, qui ne donne ni son titre ni son contenu.
@@ -26,7 +28,7 @@ Identifier les couches sonores audibles (musique, voix, bruits, sons du mouvemen
 
 #### Solution
 
-Découper l’extrait en séquences à partir de ruptures ou de retours identifiables, par exemple par un changement d’effectif, de formation, de motif ou d’énergie. Décrire l’enchaînement obtenu en justifiant chaque limite. À l’intérieur des séquences, isoler un motif et suivre ce qui lui arrive (répétition, transformation, transmission entre danseurs). Un unisson se reconnaît à l’exécution simultanée d’un même mouvement. Un canon suppose la reprise d’un même matériau avec des départs décalés. **La structure décrit l’ordre des séquences, et les principes de composition expliquent comment le mouvement y est organisé.**
+Découper l’extrait en séquences à partir de ruptures ou de retours identifiables, par exemple par un changement d’effectif, de formation, de motif ou d’énergie. Décrire l’enchaînement obtenu en justifiant chaque limite. À l’intérieur des séquences, isoler un motif et suivre ce qui lui arrive (répétition, transformation, transmission entre danseurs). Un unisson se reconnaît à l’exécution simultanée d’un même mouvement. Dans un canon, plusieurs danseurs ou groupes exécutent la même phrase avec des départs décalés, de sorte que les reprises se chevauchent. **La structure décrit l’ordre des séquences, et les principes de composition expliquent comment le mouvement y est organisé.**
 
 ### Q4
 
@@ -38,7 +40,7 @@ Décrire un ou plusieurs motifs reconnaissables à partir d’actions et de zone
 
 #### Solution
 
-Confronter les indices recueillis aux quatre questions précédentes. Un rapprochement historique s’appuie sur un faisceau de traits concordants, par exemple le type de mouvement, l’organisation de l’espace, les modes de composition et le rapport sonore. Énoncer ce qui rattache l’extrait à une période ou à un courant, puis préciser sur quels traits distinctifs pourrait reposer une attribution plus fine. **L’énoncé seul ne permet de déterminer ni l’époque de l’œuvre, ni son courant, ni son auteur.**
+Confronter les indices recueillis aux quatre questions précédentes. Un rapprochement historique s’appuie sur un faisceau de traits concordants, par exemple le type de mouvement, l’organisation de l’espace, les modes de composition et le rapport sonore. Justifier à la fois la période et le courant proposés, puis, si des traits distinctifs le permettent, avancer le nom d’un chorégraphe. **L’énoncé seul ne permet de déterminer ni l’époque de l’œuvre, ni son courant, ni son auteur.**
 
 ## Deuxième partie — Histoire de l’art chorégraphique
 
@@ -66,7 +68,7 @@ Le costume peut à son tour transformer la lecture d’une action. Dans *Blanche
 
 Ces apports peuvent enfin se combiner pour déplacer le sens d’un récit ou pour organiser le regard. Dans *Roméo et Juliette* (1990), créé pour le Ballet de l’Opéra de Lyon, l’univers visuel imaginé par Enki Bilal inscrit le drame des amants dans une société oppressante. Le spectateur lit les rencontres du couple dans un espace placé sous le signe du contrôle collectif. L’écart entre l’intimité du duo et la présence du groupe porte ainsi une lecture politique du récit. Le monde dessiné par Bilal et la répartition des corps imaginée par Preljocaj contribuent ensemble à cette interprétation.
 
-Un projet commun peut aussi faire dialoguer plusieurs langages autour de la perception. Dans *Set and Reset*, Robert Rauschenberg conçoit les costumes et le dispositif visuel, qui comprend des projections. À l’échelle de la pièce, le regard est sollicité par les images, les silhouettes et les déplacements des corps entre le centre et les bords de l’espace visible. Brown règle les apparitions et les traversées en tenant compte de ces différentes sollicitations. La collaboration ouvre, dans chaque cas, des décisions proprement chorégraphiques sur la place des groupes, la durée des passages ou ce que l’on donne à voir au même instant.
+Un projet commun peut aussi faire dialoguer plusieurs langages autour de la perception. Dans *Set and Reset*, Robert Rauschenberg conçoit les costumes et le dispositif visuel, qui comprend des projections. À l’échelle de la pièce, le regard est sollicité par les images, les silhouettes et les déplacements des corps entre le centre et les bords de l’espace visible. Brown règle les apparitions et les traversées en tenant compte de ces différentes sollicitations. La collaboration oriente, dans chaque cas, des décisions proprement chorégraphiques sur la place des groupes, la durée des passages ou ce que l’on donne à voir au même instant.
 
 * * *
 
@@ -86,9 +88,9 @@ Ces expériences s’inscrivent dans les transformations de la société des Ét
 
 #### Solution
 
-Au début des années 1960, Robert Dunn anime des ateliers de composition au studio de Merce Cunningham, à New York. Les méthodes expérimentales de John Cage y inspirent l’usage de consignes, de partitions et du hasard comme moyens de composer. Des recherches proches les précèdent. Dans *Huddle* (1961), Simone Forti dispose un groupe compact que chaque participant gravit à son tour avant de réintégrer l’ensemble. **La règle de l’action produit la forme chorégraphique.**
+Dès l’automne 1960, Robert Dunn anime des ateliers de composition au studio de Merce Cunningham, à New York. Les méthodes expérimentales de John Cage y inspirent l’usage de consignes, de partitions et du hasard comme moyens de composer. Simone Forti participe au premier atelier. Dans *Huddle* (1961), elle dispose un groupe compact que chaque participant gravit à son tour avant de réintégrer l’ensemble. **La règle de l’action produit la forme chorégraphique.**
 
-À partir du premier concert de juillet 1962 à la Judson Memorial Church, le Judson Dance Theater offre à des artistes tels qu’Yvonne Rainer, Trisha Brown, Steve Paxton et Lucinda Childs un cadre pour présenter leurs essais. Martha Graham avait constitué un vocabulaire moderne à forte portée dramatique. Cunningham a ensuite fait de l’autonomie du mouvement à l’égard de la musique un principe de composition. Le collectif de Judson élargit encore ce qu’une pièce peut prendre pour matériau en donnant une place centrale aux tâches, aux corps et aux lieux ordinaires.
+Le 6 juillet 1962, des participants aux ateliers de Dunn présentent leurs travaux à la Judson Memorial Church. À partir de ce premier concert, le Judson Dance Theater offre à des artistes tels qu’Yvonne Rainer, Trisha Brown, Steve Paxton et Lucinda Childs un cadre pour présenter leurs essais. Martha Graham avait constitué un vocabulaire moderne à forte portée dramatique. Cunningham a ensuite fait de l’autonomie du mouvement à l’égard de la musique un principe de composition. Le collectif de Judson élargit encore ce qu’une pièce peut prendre pour matériau en donnant une place centrale aux tâches, aux corps et aux lieux ordinaires.
 
 Dans *Man Walking Down the Side of a Building* (1970), Brown transpose la marche sur la façade d’un bâtiment, où un harnais change le rapport du corps à la gravité. À partir de 1972, le *contact improvisation* de Paxton fait du contact et des échanges de poids des ressources pour inventer le mouvement à plusieurs. Avec *Dance* (1979), Childs poursuit la recherche sur les variations de motifs répétés. La musique de Philip Glass et le film conçu par Sol LeWitt, projeté sur un écran transparent, modifient la perception des répétitions dansées.
 

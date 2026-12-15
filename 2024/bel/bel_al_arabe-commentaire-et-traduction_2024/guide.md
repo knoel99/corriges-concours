@@ -4,71 +4,63 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Corrigé incomplet.** Le fichier fourni renvoie à la page 6 du fascicule commun. Il manque l’extrait arabe, sa référence et les consignes. Q1 et Q2 servent à distinguer le commentaire et la version. Les formes arabes étudiées ci-dessous sont des exemples de grammaire indépendants du sujet.
-
-Une même difficulté de lecture peut affecter les deux exercices. Une terminaison mal interprétée suffit à attribuer une parole à la mauvaise personne dans le commentaire et à changer le sujet d’un verbe dans la traduction.
+L’épreuve de six heures réunit un commentaire en arabe et une version française. Le rapport du jury identifie un extrait de *الشعرية العربية* (*Poétique arabe*) d’Adonis, publié à Beyrouth chez Dār al-ādāb en 1985, p. 89–92. Le commentaire ci-dessous s’appuie sur les passages documentés dans le rapport. Les pages arabes du fascicule numérisé restent à vérifier. [Notice interENS 2024, p. 30](https://ens-paris-saclay.fr/sites/default/files/CONCOURS/CONCOURS_2024/Notice_interENS_2024_Version_site_internet_06032024.pdf#page=30), [rapport du jury, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2).
 
 ## Commentaire en arabe
 
 ### Q1
 
 > [!INDICATION]
-> Relever dans le premier et dans le dernier alinéa les marques de personne. Qui prend la parole dans chacun d’eux et à qui s’adresse cette personne ?
+> Comparer les deux camps politiques évoqués. Que changent leurs objectifs respectifs dans leur manière de concevoir la vérité ?
 
 > [!INDICATION]
-> Choisir un verbe dont la lecture paraît incertaine. Chercher dans les phrases voisines un pronom, un nom ou un accord qui permette de trancher. Si la personne change, repérer le point précis où se produit le changement.
+> Relier les deux images qui structurent l’argumentation, celle de la connaissance comme reflet et celle du texte comme mesure des époques. Examiner dans chaque cas ce que l’image permet de dire de la nouveauté.
 
 #### Solution
 
-**L’absence de l’extrait empêche de proposer un commentaire rédigé.** La démarche suivante permet de passer d’une observation de langue à une hypothèse de lecture dès que le texte est disponible.
+**الإشكالية** — كيف يكشف أدونيس أثر سلطة النصّ المرجعي في إمكان التجديد الشعري؟
 
-**Rappel de cours — La personne du verbe.** En arabe, le sujet peut être indiqué par la seule conjugaison. Dans un texte sans voyelles brèves, la graphie كتبت admet notamment les lectures suivantes.
+يطرح أدونيس في كتابه *الشعرية العربية* مسألة الحداثة من داخل الثقافة العربية، فيربطها بالعلاقة بين الدين والسياسة وبالمكانة التي يحتلّها النصّ في إنتاج المعرفة. فالسؤال عن قدرة الشعر على التجديد يقتضي النظر في ما يُسمح للفكر بأن يسأل عنه وفي الجهة التي تُقرّر ما يُعَدّ حقيقة. ويكشف المقطع هذه الصلة بتتبّع أثر سلطة النصّ في السياسة ثمّ في الثقافة وفي تصوّر الزمن.
 
-| Lecture possible | Sens en français | Indice à chercher dans le contexte |
-|---|---|---|
-| كَتَبْتُ | J’ai écrit | Une prise de parole à la première personne |
-| كَتَبْتَ ou كَتَبْتِ | Tu as écrit | Une adresse à un interlocuteur ou à une interlocutrice |
-| كَتَبَتْ | Elle a écrit | Un sujet féminin, exprimé ou déjà identifié |
-| كُتِبَتْ | Elle a été écrite | Un nom féminin désignant ce qui a été écrit |
+يضع أدونيس النظام القائم ومعارضيه في طرفي مقابلة، ثمّ يكشف افتراضًا يجمعهما. فالحقيقة، في نظرهما، مقرَّرة سلفًا ومودعة في نصّ يُعَدّ مكتملًا وحاسمًا. وقد يتبدّل مضمون العقيدة، فيكون دينيًّا أو أيديولوجيًّا، كما قد تتبدّل الجهة التي تتولّى حراسة المرجع. ومع ذلك تظلّ للمعارضة، حين تسعى إلى الحلول محلّ النظام، علاقة بالحقيقة شبيهة بعلاقته بها. وتكمن قوّة هذه المقابلة في أنّها تنقل السؤال من هويّة أصحاب السلطة إلى القاعدة التي تمنحهم حقّ الكلام باسم الحقيقة.
 
-La différence entre les deux dernières lectures modifie ce que le lecteur apprend. À l’actif, la phrase peut désigner la personne qui écrit. Au passif, elle peut laisser cette personne dans l’ombre. Pour faire de cet écart un argument, il faut encore examiner ce que le lecteur sait déjà et ce qu’il découvre dans la suite du passage.
+ويتّضح أثر هذه القاعدة حين ينتقل الكاتب إلى الثقافة والشعر. فالثقافة تُكلَّف بنقل معنى سابق عليها وبتفسيره، ويُسند إلى الشعر التبليغ والتعليم أو الإخبار والإمتاع. وتكشف صورة المرآة منطق هذا التصوّر. فالمعرفة، مثل الصورة المنعكسة، تستمدّ مضمونها ممّا سبق تقريره. وحين تتعارض قراءة الإنسان مع المعنى المقرَّر، يُحمَّل القارئ مسؤوليّة الخطأ ويبقى النصّ محصّنًا من المراجعة. وفي استحضار الماوردي ينتقل أدونيس من أثر هذا المنطق في القراءة إلى نتائجه السياسيّة. فاقتران الحقيقة بالسلطة يجعل انقسام السلطة أو تبدّلها تهديدًا للحقيقة نفسها، ثمّ لوحدة الجماعة. وهذا التدرّج يبيّن كيف يتحوّل اختلاف في التأويل إلى خطر عامّ في نظر من يتبنّى هذا التصوّر.
+
+وتكتمل الحُجّة حين يصير النصّ مقياسًا للأزمنة كلّها ويُستثنى من القياس بها. ففي الصورة قلبٌ للعلاقة بين التاريخ والنصّ. للنصّ زمن ظهر فيه، لكنّ منزلته المطلقة تُخرجه، في نظر أتباعه، من شروط التغيّر التي يخضع لها كلّ ما يقيسه. ومن هنا تستمدّ المقابلة بين الانحطاط والنهضة قوّتها. فالابتعاد عن النصّ يصبح سببًا للانحطاط، ويصبح التمسّك به علامة على النهضة. ويبرز الاستفهام عن العودة إلى نصّ النبيّ أو القائد أو المعلّم المفارقة في إطلاق اسم النهضة على حركة يُفرَض عليها الرجوع الدائم إلى مرجع سابق.
+
+هكذا يربط أدونيس الحداثة الشعريّة بإمكان مساءلة ما يُعَدّ مرجعًا مطلقًا. فإذا أمكن النظر في النصّ بوصفه جزءًا من التاريخ، أمكن للقراءة أن تفتح معاني جديدة وللقصيدة أن تستكشف ما لم يُقَرَّر سلفًا. وبهذا يتّصل التجديد بتاريخ الثقافة العربية وبما يتيحه تراثها من أسئلة وإمكانات للإبداع.
 
 > [!METHODE]
-> Au brouillon, se poser trois questions en arabe. من يتكلّم؟ À qui appartient la parole ? ما الدليل في النصّ؟ Quelle forme précise le prouve ? ما أثر ذلك في فهم المقطع؟ En quoi cette observation change-t-elle la lecture du passage ? Construire le paragraphe autour de la réponse à la dernière question et l’étayer par une citation brève.
+> Pour chaque paragraphe du commentaire, retenir un procédé précis et expliquer son effet. Dans le développement sur al-Māwardī, distinguer le propos rapporté de l’usage qu’Adonis en fait pour analyser la relation entre vérité et pouvoir.
 
-> [!PIEGE]
-> Un « je » qui apparaît après un verbe de parole peut appartenir à la personne citée. Délimiter ses propos avant d’attribuer son jugement au narrateur ou à l’auteur.
+> [!JURY]
+> Le jury de 2024 relève qu’une copie s’est bornée à recopier le passage à commenter. Une citation brève doit étayer une interprétation que le paragraphe formule et justifie. [Rapport du jury, p. 2](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2).
 
 ## Traduction en français
 
 ### Q2
 
 > [!INDICATION]
-> Reporter sur le brouillon les deux bornes données par la consigne. Lire aussi ce qui précède la première pour retrouver les personnes et le moment auxquels renvoient les premières phrases.
+> Reporter au brouillon les deux bornes imprimées sur le sujet. Lire aussi ce qui précède le passage pour pouvoir nommer l’impasse à laquelle il renvoie au début.
 
 > [!INDICATION]
-> Pour chaque proposition, repérer le verbe, son sujet et les mots qui modifient sa valeur temporelle. Vérifier jusqu’où porte chaque négation.
+> Dans le passage sur la vérité et le savoir, relever les noms auxquels peuvent renvoyer les pronoms. Dans la dernière phrase de la version, repérer la portée de l’interrogation.
 
 #### Solution
 
-**La version française ne peut être établie sans le passage arabe et ses limites.** Le renvoi à une page ne permet pas de décider quelle portion du texte traduire.
+[Version proposée par le jury, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2). Les bornes imprimées et la traduction phrase par phrase restent à vérifier sur le texte arabe.
 
-**Rappel de cours — Le temps et la négation.** La particule لَمْ commande l’inaccompli au jussif et donne à la négation une valeur passée. Pour choisir le temps français, il faut lire le groupe verbal entier et retrouver le repère temporel du récit.
+Dans la traduction publiée, l’enchaînement oppose d’abord l’autorité du texte au jugement du lecteur, puis fait intervenir l’unicité divine. Les majuscules de la version française marquent une interprétation du jury. Au brouillon, indiquer le référent retenu pour chaque pronom et vérifier ce choix dans l’arabe. [Rapport du jury, p. 2–3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=2).
 
-| Forme de grammaire | Traduction possible | Point à vérifier |
-|---|---|---|
-| لَمْ يَكْتُبْ | Il n’a pas écrit. | L’action est niée dans le passé. |
-| لَمْ يَكْتُبْ بَعْدُ | Il n’a pas encore écrit. | L’action reste attendue au moment considéré. |
-| لَمْ يَعُدْ يَكْتُبُ | Il n’écrit plus. | Une activité antérieure a cessé. |
-| كَانَ قَدْ كَتَبَ | Il avait écrit. | L’action est antérieure à un autre moment du passé. |
-
-Si le récit se place déjà dans le passé, « il n’avait pas encore écrit » peut rendre la deuxième forme. Le mot « encore » reste décisif. L’omettre effacerait l’attente que le français doit restituer.
+La formule « ما معناه » introduit chez Adonis le propos d’al-Māwardī. « En substance » permet de garder en français cette marque de discours rapporté. Dans la dernière phrase de la version publiée, conserver la tournure interrogative fait entendre la mise en question d’une renaissance conçue comme retour au texte de référence. [Citation d’Adonis, p. 91, reproduite dans un mémoire](https://e-biblio.univ-mosta.dz/server/api/core/bitstreams/120782a0-7395-4157-b3ca-a5003ce76e55/content#page=56), [rapport du jury, p. 3](https://www.ens-lyon.fr/sites/default/files/2024-11/Arabe%202024%20OK.pdf#page=3).
 
 > [!METHODE]
-> Relire la version une première fois sans l’arabe pour vérifier que chaque pronom a un antécédent clair. Reprendre ensuite les deux textes côte à côte et contrôler les sujets, les changements de temps, les négations et les deux bornes du passage.
+> Relire d’abord la version seule pour contrôler les référents et la fluidité. Reprendre ensuite les textes côte à côte et vérifier la succession des sujets, les liens de cause et de conséquence et les bornes du passage.
 
 ## Bilan
 
-Le commentaire et la version se vérifient mutuellement. Si le commentaire attribue une parole à un personnage, la traduction de la même phrase doit permettre de retrouver ce locuteur. **Cette vérification et la rédaction des deux réponses restent en attente du texte de 2024.**
+Dans le commentaire, relier la forme du passage à sa réflexion sur le savoir et le pouvoir. En version, vérifier le référent des pronoms et le statut des paroles rapportées avant d’arrêter la syntaxe française.

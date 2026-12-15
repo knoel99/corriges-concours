@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 20 juin 2024 dure 3 h 30, sans calculatrice. Il faut traiter les trois exercices indépendants. Le premier examine les liens entre tables, les requêtes SQL et l’échange d’une clé de session. Dans le deuxième, le choix des marchandises illustre la différence entre une décision locale et la recherche d’un optimum. Le troisième passe des objets Python à l’énumération des chemins dans un graphe pondéré, puis interroge le choix du poids des arêtes.
@@ -103,7 +105,7 @@ Dans l’extrait, l’étagère 1 contient les albums d’Eminem et de Foo Fight
 ### Q6
 
 > [!INDICATION]
-> Avant chaque suppression, vérifier si une ligne à conserver référence encore celle à effacer.
+> Avant chaque suppression, vérifier si une ligne encore présente dans une autre table référence celle à effacer.
 
 > [!INDICATION]
 > Dessiner les deux références sous forme de flèches et repérer dans quel ordre elles peuvent disparaître.
@@ -332,6 +334,8 @@ def charge(tab: list, volume: int) -> list:
 
 Sur les quatre marchandises du sujet, il reste 60 L après l’ajout de la marchandise 3. Les 70 L de la marchandise 2 dépassent ce volume. La marchandise 1 est ensuite chargée et il reste 40 L, ce qui écarte la marchandise 4. Le chargement glouton vaut **200 €**.
 
+## Partie C — Rangement optimisé par récursivité
+
 ### Q10
 
 > [!INDICATION]
@@ -365,7 +369,7 @@ def chargeOptimale(tab: list, v_restant: int, i: int) -> list:
 
 Dans le gabarit, `option1` exclut l’objet courant et `option2` l’inclut. Les deux appels passent à l’indice `i + 1`. Dans la branche qui inclut l’objet, on réserve son volume avant de chercher le meilleur complément. Si l’objet est trop volumineux, seule la branche qui l’exclut est réalisable.
 
-Le cas de base renvoie le seul chargement possible une fois le tableau épuisé, la liste vide. Pour tout état précédent, le meilleur résultat est obtenu en comparant les meilleurs chargements des deux familles réalisables. En cas d’égalité, le code retient `option2`, qui atteint également le maximum. Sur les marchandises de la Q5, l’appel avec une capacité de 100 L et l’indice 0 retrouve le chargement des marchandises 1 et 2.
+Le cas de base renvoie le seul chargement possible une fois le tableau épuisé, la liste vide. Si l’objet tient dans le volume restant, on compare les prix des meilleurs chargements avec et sans cet objet. En cas d’égalité, le code retient `option2`, qui atteint également le maximum. Sur les marchandises de la Q5, l’appel avec une capacité de 100 L et l’indice 0 retrouve le chargement des marchandises 1 et 2.
 
 > [!METHODE]
 > Pour écrire une recherche récursive de ce type, donner un sens précis à chaque paramètre. Ici, l’indice délimite les objets encore utilisables et le volume borne les solutions possibles.

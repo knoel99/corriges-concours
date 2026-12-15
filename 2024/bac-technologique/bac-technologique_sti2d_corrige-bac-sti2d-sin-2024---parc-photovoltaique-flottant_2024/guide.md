@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le parc de Saint-Élix-le-Château produit de l’électricité sur le lac du Vignoble. Deux questions guident l’étude. Comment produire davantage avec la surface disponible tout en préservant le lac ? Comment l’exploitant peut-il distinguer un défaut d’un simple changement des conditions météorologiques ?
@@ -214,17 +216,21 @@ L’exigence du DT3 est d’au moins 13 MWc à cet horizon. La puissance garanti
 
 #### Solution
 
-Le jour, les panneaux reçoivent le rayonnement et fournissent la puissance électrique. On oriente chaque flèche de la sortie d’un bloc vers l’entrée du suivant.
+Le jour, les panneaux reçoivent le rayonnement et fournissent la puissance électrique. On oriente chaque flèche du flux électrique de la sortie d’un bloc vers l’entrée du suivant.
 
 ```text
-Soleil → Chaîne de panneaux → Onduleur → Transformateur 400 V / 20 kV
-                                             ↓
-                                      Poste de livraison
-                                             ↓
-                                  Réseau de distribution 20 kV
+Chaîne de panneaux
+        ↓
+     Onduleur
+        ↓
+Transformateur 400 V / 20 kV
+        ↓
+ Poste de livraison
+        ↓
+Réseau de distribution 20 kV
 ```
 
-Le flux principal quitte le poste de livraison et entre dans le réseau. Le départ vers les auxiliaires est dirigé du poste vers ces récepteurs. La nuit, les panneaux ne produisent plus et le réseau alimente les auxiliaires via le poste. **Le sens de l’échange entre le poste et le réseau s’inverse.**
+Le flux de jour quitte le poste de livraison et entre dans le réseau. Sur le schéma de nuit du DR4, le réseau alimente les auxiliaires via le poste. **Le sens de l’échange entre le poste et le réseau s’inverse.**
 
 ### Q2.4
 
@@ -794,7 +800,7 @@ La transmission commence par le bit de poids faible, à droite. Les huit bits de
 
 **DRS4 — Lecture de gauche à droite, un intervalle de temps par case**
 
-| Départ | $b_0$ | $b_1$ | $b_2$ | $b_3$ | $b_4$ | $b_5$ | $b_6$ | $b_7$ | Parité | Arrêt |
+| Départ | b₀ | b₁ | b₂ | b₃ | b₄ | b₅ | b₆ | b₇ | Parité | Arrêt |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
 
@@ -898,7 +904,7 @@ La puissance d’un panneau change avec la météo, même quand il fonctionne co
 
 #### Solution
 
-Le graphique inférieur du DTS3 donne la puissance en fonction de la tension à plusieurs irradiances. Les sommets se situent vers 75 à 80 W pour 200 W/m², vers 155 à 160 W pour 400 W/m² et près de 395 W pour 1 000 W/m². La puissance maximale est **approximativement proportionnelle à l’irradiance** à température donnée.
+Le graphique inférieur du DTS3 donne la puissance en fonction de la tension à cinq irradiances. On relève le sommet de chaque courbe et on reporte sa puissance en fonction de l’irradiance. Les points lus, indiqués dans le tableau, sont proches d’une droite passant par l’origine. La puissance maximale est **approximativement proportionnelle à l’irradiance** à température donnée.
 
 On choisit comme point de référence la puissance nominale du module à 1 000 W/m².
 
@@ -910,11 +916,12 @@ Avec $E$ en W/m² et $P_a$ en W, le modèle est
 
 $$\boxed{P_a\approx0{,}395\,E}$$
 
-**DRS5 — Points calculés sur la droite d’approximation**
+**DRS5 — Maxima lus sur le DTS3 et valeurs du modèle**
 
 | $E$ (W/m²) | 0 | 200 | 400 | 600 | 800 | 1 000 | 1 200 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| $P_a$ (W) | 0 | 79 | 158 | 237 | 316 | 395 | 474 |
+| Maximum lu (W) | — | ≈ 70 | ≈ 160 | ≈ 230 | ≈ 325 | ≈ 395 | — |
+| $P_a$ du modèle (W) | 0 | 79 | 158 | 237 | 316 | 395 | 474 |
 
 Tracer la droite depuis l’origine jusqu’au point de 395 W. Le DTS3 s’arrête à 1 000 W/m². On prolonge donc en pointillés jusqu’à 474 W pour 1 200 W/m², valeur extrapolée.
 

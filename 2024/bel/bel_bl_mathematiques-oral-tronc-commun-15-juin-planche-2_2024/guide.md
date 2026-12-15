@@ -4,22 +4,22 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve orale de mathématiques (tronc commun) du concours 2024 d'entrée à l'ENS Paris, voie B/L : planche 2 du 15 juin 2024. Le candidat tire une planche de **deux exercices indépendants** qu'il présente tous deux, dans l'ordre de son choix : **90 minutes de préparation**, puis une **interrogation d'environ 30 minutes** (présentation des résultats sans intervention du jury, limitée à 15 minutes, puis entretien).
+Épreuve orale de mathématiques (tronc commun) du concours 2024 d'entrée à l'ENS Paris, voie B/L : planche 2 du 15 juin 2024. Le candidat présente les **deux exercices indépendants** dans l'ordre de son choix : **90 minutes de préparation**, puis une **interrogation d'environ 30 minutes** (présentation des résultats sans intervention du jury, limitée à 15 minutes, puis entretien).
 
 **Découpage et notions mobilisées** :
 
-- **Exercice 1 — probabilités (Q1 à Q5)** : cent événements $B_k$ de probabilité $1/100$, indicatrices $X_k$, somme $S$. Notions : loi binomiale, loi de Bernoulli, linéarité de l'espérance, covariance, variance d'une somme, inclusion $A\cap B\subseteq A$. Chaque question ajoute une hypothèse ou un outil nouveau : indépendance (Q1), disjointude (Q2), aucune hypothèse (Q3–Q5).
-- **Exercice 2 — analyse (Q1a à Q2b)** : pour $n\ge 2$, étude du maximum de $f(t)=\prod_{k=0}^{n}|t-k|$ sur $[0,n]$. Notions : continuité sur un compact, symétrie, télescopage de produits, dérivation, dérivée logarithmique, stricte monotonie, théorème des valeurs intermédiaires.
+- **Exercice 1 — probabilités (Q1 à Q5)** : cent événements $B_k$ de probabilité $1/100$, indicatrices $X_k$, somme $S$. Notions : loi binomiale, loi de Bernoulli, linéarité de l'espérance, covariance, variance d'une somme, inclusion $A\cap B\subseteq A$. Seule la Q1 suppose les variables indépendantes et seule la Q2 suppose les événements deux à deux disjoints. Les Q3 à Q5 reviennent aux seules hypothèses communes.
+- **Exercice 2 — analyse (Q1a à Q2b)** : pour $n\ge 2$, étude du maximum de $f(t)=\prod_{k=0}^{n}|t-k|$ sur $[0,n]$. Notions : continuité sur un segment, symétrie, télescopage de produits, dérivation, dérivée logarithmique, stricte monotonie, théorème des valeurs intermédiaires.
 
-**Difficulté et gestion du temps** : en préparation, compter environ 40–45 minutes par exercice. **Questions abordables à ne pas laisser passer** : Q1–Q3 (exercice 1, résultats de cours directs) et Q1a–Q1b (exercice 2, continuité et symétrie). Les questions de synthèse qui rapportent le plus à l'oral sont **Q5** (cas d'égalité de $\mathbb{E}[S^2]$) et **Q2b** (unicité de $t_n$ et relation sur $t_n$). L'oral permet de présenter les deux exercices : annoncer d'emblée le plan « exercice 1 : probabilités, exercice 2 : maximum d'un produit ».
-
-**Remarque sur la source** : en exercice 2 (Q1c), l'extraction textuelle affiche l'intervalle « [1, 2] » ; on retient la lecture $[1, n/2]$ (limite signalée dans la revue).
+**Difficulté et gestion du temps** : en préparation, compter environ 40–45 minutes par exercice. **Questions abordables à ne pas laisser passer** : Q1–Q3 (exercice 1, résultats de cours directs) et Q1a–Q1b (exercice 2, continuité et symétrie). Les deux questions de synthèse sont **Q5** (cas d'égalité de $\mathbb{E}[S^2]$) et **Q2b** (unicité de $t_n$ et relation sur $t_n$). L'oral permet de présenter les deux exercices : annoncer d'emblée le plan « exercice 1 : probabilités, exercice 2 : maximum d'un produit ».
 
 ## Exercice 1
 
-Cet exercice enchaîne les trois situations classiques autour d'une somme d'indicatrices : indépendance (loi exacte), disjointude (comportement dégénéré), puis cas général (espérance, covariance, moment d'ordre 2). **Rappels de cours** : l'indicatrice $X_k=\mathbf{1}_{B_k}$ vaut 1 si $B_k$ est réalisé, 0 sinon, et $\mathbb{E}[X_k]=\mathbb{P}(B_k)$, $\mathrm{Var}(X_k)=p(1-p)$ avec $p=\mathbb{P}(B_k)$ ; une somme de $n$ variables de Bernoulli **indépendantes et de même paramètre** $p$ suit la loi binomiale $\mathcal{B}(n,p)$ ; la linéarité de l'espérance $\mathbb{E}[\sum X_k]=\sum\mathbb{E}[X_k]$ ne requiert **aucune** hypothèse ; $\mathrm{Cov}(X_i,X_j)=\mathbb{E}[X_iX_j]-\mathbb{E}[X_i]\mathbb{E}[X_j]$ et $\mathrm{Var}(\sum X_k)=\sum\mathrm{Var}(X_k)+2\sum_{i<j}\mathrm{Cov}(X_i,X_j)$.
+Cet exercice enchaîne les trois situations classiques autour d'une somme d'indicatrices : indépendance (loi exacte), disjointude (comportement dégénéré), puis cas général (espérance, covariance, moment d'ordre 2). **Rappels de cours** : l'indicatrice $X_k=\mathbf{1}_{B_k}$ vaut 1 si $B_k$ est réalisé, 0 sinon, et $\mathbb{E}[X_k]=\mathbb{P}(B_k)$, $\mathrm{Var}(X_k)=p(1-p)$ avec $p=\mathbb{P}(B_k)$ ; une somme de $n$ variables de Bernoulli **indépendantes et de même paramètre** $p$ suit la loi binomiale $\mathcal{B}(n,p)$ ; la linéarité de l'espérance $\mathbb{E}[\sum X_k]=\sum\mathbb{E}[X_k]$ ne requiert **aucune indépendance** entre les indicatrices ; $\mathrm{Cov}(X_i,X_j)=\mathbb{E}[X_iX_j]-\mathbb{E}[X_i]\mathbb{E}[X_j]$ et $\mathrm{Var}(\sum X_k)=\sum\mathrm{Var}(X_k)+2\sum_{i<j}\mathrm{Cov}(X_i,X_j)$.
 
 ### Q1
 > [!INDICATION]
@@ -77,7 +77,7 @@ $$=\sum_{k=1}^{100}\frac{1}{100}$$
 $$\boxed{\mathbb{E}[S]=1}$$
 
 > [!METHODE]
-> L'espérance d'une somme est toujours la somme des espérances ; c'est la covariance qui, elle, exige des hypothèses.
+> Pour une somme finie de variables d'espérance finie, la linéarité s'applique même si les variables sont dépendantes. Les indicatrices sont bornées, donc leur covariance existe aussi sans hypothèse d'indépendance.
 
 ### Q4
 > [!INDICATION]
@@ -113,7 +113,7 @@ $$\boxed{-\frac{1}{10000}\le \mathrm{Cov}(X_i,X_j)\le \frac{99}{10000}}$$
 > Comment exprimer $S^2$ en fonction des $X_k$ et des $X_iX_j$ ? (penser que $X_k^2=X_k$). Majorer ensuite chaque $\mathbb{P}(B_i\cap B_j)$ et compter les couples.
 
 > [!INDICATION]
-> Pour le cas d'égalité : à quelle condition a-t-on $\mathbb{P}(B_i\cap B_j)=\frac{1}{100}=\mathbb{P}(B_i)$ pour **tous** les couples $i\neq j$ ? Penser à des événements tous identiques.
+> Pour le cas d'égalité : à quelle condition a-t-on $\mathbb{P}(B_i\cap B_j)=\frac{1}{100}=\mathbb{P}(B_i)$ pour **tous** les couples $i\neq j$ ?
 
 #### Solution
 Comme $X_k^2=X_k$ (indicatrice), on a $S^2=S+2\sum_{1\le i<j\le 100}X_iX_j$, d'où :
@@ -136,27 +136,38 @@ $$=100$$
 
 **Il suffit donc que tous les $B_k$ soient un même événement de probabilité $\frac{1}{100}$.**
 
+Si $\mathbb{E}[S^2]=100$, chacune des $4950$ probabilités d'intersection doit atteindre sa borne $1/100$. Pour tout $i<j$, on a donc
+
+$$
+\begin{aligned}
+\mathbb{P}(X_i\ne X_j)&=\mathbb{P}(B_i)+\mathbb{P}(B_j)-2\mathbb{P}(B_i\cap B_j)\\
+&=0.
+\end{aligned}
+$$
+
+Les couples étant en nombre fini, toutes les indicatrices coïncident presque sûrement. Réciproquement, dans ce cas $S=100X_1$ presque sûrement et le calcul précédent s'applique.
+
 > [!PIEGE]
-> Le cas d'égalité n'est **pas** le cas indépendant de Q1 : sous indépendance, $\mathrm{Var}(S)=100\times\frac{1}{100}\times\frac{99}{100}=\frac{99}{100}$, donc $\mathbb{E}[S^2]=\mathrm{Var}(S)+\mathbb{E}[S]^2=1+\frac{99}{100}=1{,}99$, bien inférieur à 100. L'égalité correspond au cas « tous les $B_k$ confondus », où $S$ vaut 0 ou 100.
+> Le cas d'égalité n'est **pas** le cas indépendant de Q1 : sous indépendance, $\mathrm{Var}(S)=100\times\frac{1}{100}\times\frac{99}{100}=\frac{99}{100}$, donc $\mathbb{E}[S^2]=\mathrm{Var}(S)+\mathbb{E}[S]^2=1+\frac{99}{100}=1{,}99$, bien inférieur à 100. En cas d'égalité, on a presque sûrement $X_1=\dots=X_{100}$, donc $S\in\{0,100\}$ presque sûrement.
 
 #### Compléments de cours — Exercice 1 (somme d'indicatrices)
 
 **Lois usuelles.** Variable de Bernoulli de paramètre $p$ : $\mathbb{P}(X=1)=p$, $\mathbb{P}(X=0)=1-p$, $\mathbb{E}[X]=p$, $\mathrm{Var}(X)=p(1-p)$. Somme de $n$ Bernoulli **indépendantes et de même paramètre** $p$ : loi binomiale $\mathcal{B}(n,p)$, $\mathbb{P}(S=k)=\binom{n}{k}p^k(1-p)^{n-k}$, $\mathbb{E}[S]=np$, $\mathrm{Var}(S)=np(1-p)$.
 
-**Espérance et covariance.** Linéarité de l'espérance sans hypothèse. $\mathrm{Cov}(X,Y)=\mathbb{E}[XY]-\mathbb{E}[X]\mathbb{E}[Y]$ ; $\mathrm{Var}(X+Y)=\mathrm{Var}(X)+\mathrm{Var}(Y)+2\mathrm{Cov}(X,Y)$, et pour une somme de $n$ variables, $\mathrm{Var}(S)=\sum_k\mathrm{Var}(X_k)+2\sum_{i<j}\mathrm{Cov}(X_i,X_j)$.
+**Espérance et covariance.** Pour des variables à valeurs dans un ensemble fini, la linéarité de l'espérance et les formules suivantes valent sans hypothèse d'indépendance. $\mathrm{Cov}(X,Y)=\mathbb{E}[XY]-\mathbb{E}[X]\mathbb{E}[Y]$ ; $\mathrm{Var}(X+Y)=\mathrm{Var}(X)+\mathrm{Var}(Y)+2\mathrm{Cov}(X,Y)$, et pour une somme de $n$ variables, $\mathrm{Var}(S)=\sum_k\mathrm{Var}(X_k)+2\sum_{i<j}\mathrm{Cov}(X_i,X_j)$.
 
 **Inclusion et intersection.** $A\cap B\subseteq A$ et $A\cap B\subseteq B$, donc $\mathbb{P}(A\cap B)\le\min(\mathbb{P}(A),\mathbb{P}(B))$ ; si $A$ et $B$ sont disjoints, $\mathbb{P}(A\cap B)=0$ et $\mathbb{P}(A\cup B)=\mathbb{P}(A)+\mathbb{P}(B)$.
 
 ## Exercice 2
 
-Cet exercice localise le maximum d'un produit de facteurs affines sur un segment, en trois temps : existence (compacité), réduction par symétrie, puis comparaison ponctuelle $f(t-1)$ vs $f(t)$ qui repousse le maximum vers $]0,1[$ ; l'étude fine sur $]0,1[$ passe par la dérivée logarithmique. **Rappels de cours** : toute fonction continue sur un segment (compact) y atteint ses bornes ; la dérivée logarithmique d'un produit non nul : $\frac{P'}{P}=\sum\frac{u_k'}{u_k}$ ; si $g$ est continue et strictement monotone de $+\infty$ à $-\infty$, elle s'annule en un unique point (TVI + unicité par stricte monotonie).
+Cet exercice localise le maximum de la valeur absolue d'un produit de facteurs affines sur un segment, en trois temps : existence par continuité, réduction par symétrie, puis comparaison de $f(t-1)$ et $f(t)$ qui repousse le maximum vers $]0,1[$ ; l'étude fine sur $]0,1[$ passe par la dérivée logarithmique. **Rappels de cours** : toute fonction continue sur un segment y atteint ses bornes ; la dérivée logarithmique d'un produit non nul : $\frac{P'}{P}=\sum\frac{u_k'}{u_k}$ ; si $g$ est continue et strictement monotone de $+\infty$ à $-\infty$, elle s'annule en un unique point (TVI + unicité par stricte monotonie).
 
 ### Q1a
 > [!INDICATION]
 > $f$ est-elle continue sur $[0,n]$ ? Que dit le théorème des bornes atteintes sur un segment ?
 
 #### Solution
-$f$ est la valeur absolue du polynôme $t\mapsto\prod_{k=0}^{n}(t-k)$ : elle est continue sur le segment $[0,n]$. Un segment est compact et toute fonction continue sur un compact y atteint son maximum :
+$f$ est la valeur absolue du polynôme $t\mapsto\prod_{k=0}^{n}(t-k)$ : elle est continue sur le segment $[0,n]$. Le théorème des bornes atteintes sur un segment donne donc
 
 $$\boxed{f \text{ atteint son maximum sur } [0,n]}$$
 
@@ -165,7 +176,7 @@ $$\boxed{f \text{ atteint son maximum sur } [0,n]}$$
 > Dans le produit $\prod_{k=0}^{n}|n-t-k|$, poser $j=n-k$ : que devient le produit ? Que vaut $f(n-t)$ ?
 
 > [!INDICATION]
-> De $f(n-t)=f(t)$, déduire que les valeurs sur $[\frac{n}{2},n]$ sont déjà prises sur $[0,\frac{n}{2}]$, donc que le maximum est atteint sur $[0,\frac{n}{2}]$.
+> Si un maximum est atteint en $t\in[\frac{n}{2},n]$, à quel intervalle appartient $n-t$ ? Que peut-on en déduire ?
 
 #### Solution
 Pour $t\in[0,n]$, en posant $j=n-k$ dans le produit (l'indice $j$ parcourt aussi $\{0,\dots,n\}$) :
@@ -188,7 +199,7 @@ $$\boxed{\left[0,\frac{n}{2}\right]}$$
 > Exprimer $f(t-1)$ comme un produit portant sur $j=1,\dots,n+1$, puis télescoper avec le produit de $f(t)$ : il ne reste qu'un rapport de deux facteurs.
 
 > [!INDICATION]
-> Le rapport vaut $\frac{n+1-t}{t}$. Pour $t\in[1,\frac{n}{2}]$ non entier, comparer $n+1-t$ et $t$. En déduire qu'un point du maximum ne peut pas être dans $[1,\frac{n}{2}]$, donc que le maximum est sur $]0,1[$.
+> Pour $t\in[1,\frac{n}{2}]$ non entier, comparer le quotient obtenu à $1$. Un tel $t$ peut-il maximiser $f$ ? Examiner séparément les entiers, y compris $0$.
 
 #### Solution
 Soit $t\in[1,n]$ non entier, de sorte que $f(t)\neq 0$. Alors :
@@ -212,9 +223,6 @@ Soit $t^*\in[0,\frac{n}{2}]$ un point où $f$ atteint son maximum (Q1a–Q1b). S
 $$\boxed{f \text{ atteint son maximum sur } ]0,1[}$$
 
 > [!PIEGE]
-> L'extraction du sujet affiche l'intervalle « [1, 2] » ; l'intervalle utile pour la conclusion est $[1,\frac{n}{2}]$ (avec l'intervalle littéral $[1,2]$, l'inégalité serait fausse pour $n=2$ sur $]\frac{3}{2},2[$, où $\frac{3-t}{t}<1$). Limite signalée dans la revue.
-
-> [!PIEGE]
 > Ne pas oublier d'exclure les entiers : en un entier $k$, $f(k)=0$, ce qui ne peut pas être un maximum puisque $f>0$ sur chaque intervalle $]k,k+1[$.
 
 ### Q2a
@@ -222,12 +230,14 @@ $$\boxed{f \text{ atteint son maximum sur } ]0,1[}$$
 > Sur $]0,1[$, quel est le signe du polynôme $\prod_{k=0}^{n}(t-k)$ ? $f$ y est-elle dérivable et non nulle ?
 
 > [!INDICATION]
-> Dériver le logarithme de $f$ (dérivée logarithmique) : $\frac{f'}{f}=\sum_{k=0}^{n}\frac{1}{t-k}=g(t)$.
+> Écrire $f(t)$ comme un produit de facteurs positifs sur $]0,1[$. Comment transformer ce produit en somme avant de dériver ?
 
 #### Solution
-Sur $]0,1[$, le polynôme $P(t)=\prod_{k=0}^{n}(t-k)$ ne s'annule pas et garde le signe constant $(-1)^n$ : on a $f=(-1)^nP$ sur $]0,1[$. Ainsi $f$ y est dérivable (c'est un polynôme) et ne s'annule pas. Par dérivation logarithmique :
+Sur $]0,1[$, le polynôme $P(t)=\prod_{k=0}^{n}(t-k)$ ne s'annule pas et garde le signe constant $(-1)^n$ : on a $f=(-1)^nP$ sur $]0,1[$. Ainsi $f$ y est dérivable (c'est un polynôme) et ne s'annule pas. Les facteurs de $f(t)=t\prod_{k=1}^n(k-t)$ étant positifs, on obtient
 
-$$\frac{f'(t)}{f(t)}=\frac{P'(t)}{P(t)}$$
+$$\ln f(t)=\ln t+\sum_{k=1}^n\ln(k-t).$$
+
+Pour $1\le k\le n$, la dérivée de $\ln(k-t)$ vaut $-\frac{1}{k-t}=\frac{1}{t-k}$. On en déduit
 
 $$\frac{f'(t)}{f(t)}=\sum_{k=0}^{n}\frac{1}{t-k}$$
 
@@ -236,14 +246,14 @@ $$\boxed{\frac{f'(t)}{f(t)}=g(t)}$$
 pour tout $t\in]0,1[$.
 
 > [!METHODE]
-> Pour étudier le signe de la dérivée d'un produit qui ne s'annule pas : passer par $\frac{f'}{f}=\sum\frac{1}{t-k}$, beaucoup plus simple que de dériver le produit directement.
+> Pour un produit de facteurs positifs, dériver le logarithme permet de remplacer le produit par une somme. Comme $f>0$ sur $]0,1[$, le signe de $f'/f$ donne celui de $f'$.
 
 ### Q2b
 > [!INDICATION]
 > Calculer $g'(t)$ : chaque terme $\frac{1}{t-k}$ a pour dérivée $-\frac{1}{(t-k)^2}$. Quelles sont les limites de $g$ en $0^+$ et $1^-$ (termes dominants $\frac{1}{t}$ et $\frac{1}{t-1}$) ?
 
 > [!INDICATION]
-> $g$ continue strictement décroissante de $+\infty$ à $-\infty$ : il existe un unique $t_n$ avec $g(t_n)=0$ (TVI + stricte monotonie). Comme $f>0$ sur $]0,1[$, le signe de $f'$ est celui de $g$ : conclure sur le maximum de $f$. Enfin, écrire $g(t_n)=0$ pour obtenir la relation sur $t_n$.
+> Utiliser le théorème des valeurs intermédiaires et la stricte monotonie pour étudier les zéros de $g$. Relier ensuite le signe de $g$ à celui de $f'$ grâce à Q2a. Pour la dernière relation, isoler le terme d'indice $0$ dans la somme.
 
 #### Solution
 Pour tout $t\in]0,1[$ :
@@ -275,7 +285,7 @@ $$\boxed{\frac{1}{t_n}=\sum_{k=1}^{n}\frac{1}{k-t_n}}$$
 
 #### Compléments de cours — Exercice 2 (maximum d'un produit)
 
-**Existence du maximum.** Toute fonction continue sur un segment $[a,b]$ (compact) y est bornée et y atteint ses bornes.
+**Existence du maximum.** Toute fonction continue sur un segment $[a,b]$ y est bornée et y atteint ses bornes.
 
 **Dérivée logarithmique.** Si $P=\prod u_k$ avec les $u_k$ dérivables et non nulles, alors $\frac{P'}{P}=\sum\frac{u_k'}{u_k}$. Ici $u_k(t)=t-k$, d'où $\frac{P'}{P}=\sum_{k=0}^{n}\frac{1}{t-k}$.
 
@@ -285,11 +295,9 @@ $$\boxed{\frac{1}{t_n}=\sum_{k=1}^{n}\frac{1}{k-t_n}}$$
 
 **Méthodes à retenir** :
 
-- **Exercice 1** : somme d'indicatrices — loi binomiale sous indépendance (Q1) ; sous disjointude deux à deux, $S=1$ p.s. car $\sum_k\mathbb{P}(B_k)=1$ (Q2) ; linéarité de l'espérance sans hypothèse, $\mathbb{E}[S]=1$ (Q3) ; $\mathrm{Cov}(X_i,X_j)=\mathbb{P}(B_i\cap B_j)-\frac{1}{10000}$, encadrée par $-\frac{1}{10000}$ et $\frac{99}{10000}$ via $0\le\mathbb{P}(A\cap B)\le\min(\mathbb{P}(A),\mathbb{P}(B))$ (Q4) ; $S^2=S+2\sum_{i<j}X_iX_j$ donne $\mathbb{E}[S^2]\le 100$, avec égalité si et seulement si tous les $B_k$ sont confondus p.s. (Q5).
-- **Exercice 2** : continuité sur un compact pour l'existence du maximum (Q1a) ; symétrie $f(n-t)=f(t)$ pour se ramener à $[0,n/2]$ (Q1b) ; télescopage du rapport $\frac{f(t-1)}{f(t)}=\frac{n+1-t}{t}$ pour montrer $f(t-1)>f(t)$ sur $[1,n/2]$ non entier et localiser le maximum sur $]0,1[$ (Q1c) ; dérivée logarithmique $f'/f=g=\sum_k\frac{1}{t-k}$, strictement décroissante de $+\infty$ à $-\infty$, d'où un unique $t_n$ avec $g(t_n)=0$ et la relation $\frac{1}{t_n}=\sum_{k=1}^n\frac{1}{k-t_n}$ (Q2a–Q2b).
+- **Exercice 1** : somme d'indicatrices — loi binomiale sous indépendance (Q1) ; sous disjointude deux à deux, $S=1$ p.s. car $\sum_k\mathbb{P}(B_k)=1$ (Q2) ; linéarité de l'espérance sans hypothèse d'indépendance, $\mathbb{E}[S]=1$ (Q3) ; $\mathrm{Cov}(X_i,X_j)=\mathbb{P}(B_i\cap B_j)-\frac{1}{10000}$, encadrée par $-\frac{1}{10000}$ et $\frac{99}{10000}$ via $0\le\mathbb{P}(A\cap B)\le\min(\mathbb{P}(A),\mathbb{P}(B))$ (Q4) ; $S^2=S+2\sum_{i<j}X_iX_j$ donne $\mathbb{E}[S^2]\le 100$, avec égalité si et seulement si tous les $B_k$ sont confondus p.s. (Q5).
+- **Exercice 2** : continuité sur un segment pour l'existence du maximum (Q1a) ; symétrie $f(n-t)=f(t)$ pour se ramener à $[0,n/2]$ (Q1b) ; télescopage du rapport $\frac{f(t-1)}{f(t)}=\frac{n+1-t}{t}$ pour montrer $f(t-1)>f(t)$ sur $[1,n/2]$ non entier et localiser le maximum sur $]0,1[$ (Q1c) ; dérivée logarithmique $f'/f=g=\sum_k\frac{1}{t-k}$, strictement décroissante de $+\infty$ à $-\infty$, d'où un unique $t_n$ avec $g(t_n)=0$ et la relation $\frac{1}{t_n}=\sum_{k=1}^n\frac{1}{k-t_n}$ (Q2a–Q2b).
 
-**Pré-requis à revoir** : lois usuelles (Bernoulli, binomiale) et leurs moments ; linéarité de l'espérance, covariance, variance d'une somme ; inclusion et probabilité d'une intersection ; continuité sur un compact ; dérivation d'un produit, dérivée logarithmique ; TVI et stricte monotonie.
+**Pré-requis à revoir** : lois usuelles (Bernoulli, binomiale) et leurs moments ; linéarité de l'espérance, covariance, variance d'une somme ; inclusion et probabilité d'une intersection ; continuité sur un segment ; dérivation d'un produit, dérivée logarithmique ; TVI et stricte monotonie.
 
 **Questions classiques transposables à d'autres sujets** : Q1 (somme de Bernoulli i.i.d.) ; Q2 (union disjointe de probabilité totale 1) ; Q4 (encadrement de covariance d'indicatrices) ; Q5 (moment d'ordre 2 d'une somme, cas d'égalité) ; Q1b–Q1c (symétrie et télescopage d'un produit) ; Q2a–Q2b (dérivée logarithmique et unicité du maximum).
-
-**Limites** : en Q1c, l'intervalle « [1, 2] » de l'extraction textuelle est lu $[1, n/2]$ ; la méthode et la réponse sont déductibles du texte, et la limite est signalée dans la revue.

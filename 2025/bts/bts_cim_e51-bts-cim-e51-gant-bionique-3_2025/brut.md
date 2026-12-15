@@ -1,8 +1,10 @@
-# BTS CIM — e51 bts cim — e51 gant bionique 3 2025 · Corrigé
+# BTS CIM E51 — Gant bionique 2025 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -159,17 +161,18 @@ DT9 montre un remplissage complet en environ 0,723 s avec un maximum de pression
 
 #### Solution
 
-Le **plan de joint** passe par la face plane du rebord rectangulaire de 19 × 38, perpendiculairement à la direction d’ouverture. Pour les deux dispositions de DR2, le **seuil latéral** est au milieu du petit côté entre les deux trous Ø2, sur la tranche de la bride (DT9).
+Le **plan de joint** passe par la face plane du rebord rectangulaire de 19 × 38, perpendiculairement à la direction d’ouverture. Pour les deux dispositions de DR2, le **seuil latéral** est au milieu du petit côté entre les deux trous Ø2, sur la tranche de la bride (DT9). Le décrochement de la bride repère ce côté sur les coupes. Il se trouve **en haut dans la solution 1** et **en bas dans la solution 2**, où la pièce est tournée de 180°.
 
 ```text
-Coupe DR2       Solution 1                 Solution 2
-                  ◇                               ◇
-                  ↓                               ↓
-          V V V V ●───────┐ B B        V V ┌──────● B B B B
-          V V V V   V V V │ B B        V V │ B B    B B B B
-          V V V V   V V V │ B B        V V │ B B    B B B B
-          V V V V ────────┘ B B        V V └─────── B B B B
-                  ◇                               ◇
+Coupe DR2        Solution 1               Solution 2
+                   ◇                              ◇
+                   ↓                              ┆
+           V V V V ●───────┐ B B        V V ┌────── B B B B
+           V V V V   V V V │ B B        V V │ B B   B B B B
+           V V V V   V V V │ B B        V V │ B B   B B B B
+           V V V V ────────┘ B B        V V └─────● B B B B
+                   ┆                              ↑
+                   ◇                              ◇
 ```
 
 Les losanges repèrent le plan de joint et le point fléché le seuil. Le vert $\textcolor{green}{\blacksquare}$ (V) désigne le mobile à gauche, le bleu $\textcolor{blue}{\blacksquare}$ (B) le fixe à droite. Le noyau intérieur prend la couleur du demi-moule qui le porte.
@@ -188,20 +191,20 @@ Une implantation possible sur DR3 comporte **quatre éjecteurs Ø3** sur la brid
 ```text
  DR3, appuis ponctuels       DR4, surface d’appui en #
  ┌─────────────────┐         ┌─────────────────┐
- │ •      ◯      • │         │#####       #####│
- │                 │         │###           ###│
- │        Y        │         │##      Y      ##│
- │        ◯        │         │###           ###│
- │ •             • │         │####         ####│
+ │ •      ◯      • │         │#################│
+ │                 │         │###╭─────────╮###│
+ │        Y        │         │###│    Y    │###│
+ │        ◯        │         │###│         │###│
+ │ •             • │         │###╰─────────╯###│
  │ o             o │         │#o#############o#│
  └─────────────────┘         └─────────────────┘
  • Ø3    ◯ Ø6    o trou Ø2    Y bossage central
 ```
 
-Le plan de la bride reçoit les petits éjecteurs. Les deux autres traversent le noyau jusqu’au fond. Dans le second montage, les tiges de la batterie avancent la plaque autour du noyau.
+Le plan de la bride reçoit les Ø3, situés hors du plan C–C et reportés sur le croquis pour montrer leur appui. Les deux Ø6 apparaissent en C–C et traversent le noyau jusqu’au fond. Dans le second montage, les tiges de la batterie avancent la plaque autour du noyau.
 
 ```text
-DR3, tiges vers le carter       DR4, plaque autour du noyau
+DR3, C–C et report des Ø3      DR4, plaque autour du noyau
         Ø3 ─────→╞═══════╗      tige ────→██╞═══════╗
         Ø6 ─────────────→║                   noyau  ║
                   bossage╢                   bossage╢
@@ -221,24 +224,25 @@ DR3, tiges vers le carter       DR4, plaque autour du noyau
 **Coupe de principe de DR5**, pour une empreinte et le seul tubulaire 1. Les flèches dans l’alimentation indiquent l’écoulement. La batterie d’éjection avance vers la droite après ouverture.
 
 ```text
-       Partie mobile (vert)             PJ    Partie fixe (bleu)
-                                         │
-           [batterie]══ arrache en Z ══╗ ├────← carotte conique
-                                       ╚═╡
-                                         ↓ canal
-                                         ● seuil ─→ bride
-                  noyau mobile ──────────┼────┐  cavité
-                      ╔════ tube 1 ══════╡ PP │
- [semelle]────────────╫── broche Ø2,2 ───┼─┤ Ø3,5 ───[semelle]
-                      ╚════ tube 1 ══════╡ PP │
-                  noyau mobile ──────────┼────┘
-                                         │
+          Partie mobile (vert)                      PJ  Partie fixe (bleu)
+                                                     │
+       [tête Z dans la batterie]══ arrache en Z ═══╗ │
+                                                   ╚═╪══════← carotte conique
+                                                     ↓ canal
+                                                     ● seuil ─→ bride
+
+   Semelle mobile       Batterie      Noyau mobile   │  Cavité     Semelle fixe
+                    tête du tube 1                   │
+                          ╔══════ tube 1 ════════════╡ PP  ┌────────────┐
+   [tête Ø2,2]════════════╬══════ broche Ø2,2 ═══════╪═════╡ Ø3,5     [tête]
+                          ╚══════ tube 1 ════════════╡ PP  └────────────┘
+                                                     │←1mm→│
 ```
 
 - **Alimentation en violet.** La carotte s’élargit vers le plan de joint. En face, un arrache-carotte en Z solidaire de la batterie retient la grappe à l’ouverture, puis l’éjecte.
-- **Formes en orange.** Centrer le noyau par sa portée dans le porte-empreinte mobile et emprisonner sa collerette contre la contre-plaque. Côté fixe, loger la tête de la broche Ø3,5 sous la semelle. Son extrémité vient au contact de la broche Ø2,2 pour former le trou étagé sans voile.
+- **Noyau en orange, broche fixe en bleu.** Centrer le noyau par sa portée dans le porte-empreinte mobile et emprisonner sa collerette contre la contre-plaque. Côté fixe, loger la tête de la broche Ø3,5 sous la semelle. Son extrémité vient au contact de la broche Ø2,2, à 1 mm du joint côté fixe (DT7), pour former le trou étagé sans voile.
 - **Broche en rouge et tube en vert foncé.** Retenir la tête de la broche Ø2,2 dans la semelle mobile. Capturer la tête du tube entre plaque et contre-plaque d’éjection. Au repos, son bout affleure le plan de joint au droit du bossage. Il coulisse autour de la broche immobile par rapport au noyau.
-- **Ajustements.** Portée intérieure du tube sur la broche Ø2,2 H5/g6, extérieur Ø4 g6 guidé dans un alésage H7 proposé. Guider également l’arrache au voisinage du joint. Prévoir du jeu dans les traversées non guidantes et autour des têtes, avec appui axial des épaulements. Réserver les 52 mm libres devant la plaque d’éjection.
+- **Ajustements.** Au bout du tube, près de la matière, sa portée intérieure glisse sur la broche en Ø2,2 H5/g6. Son extérieur Ø4 g6 coulisse dans un alésage H7 du noyau, à réaliser coaxial à la broche. Guider également l’arrache au voisinage du joint. Prévoir du jeu dans les traversées non guidantes et autour des têtes, avec appui axial des épaulements. Réserver les 52 mm libres devant la plaque d’éjection.
 
 ### Q4.4
 
@@ -322,17 +326,18 @@ Le jeu radial est la moitié du jeu diamétral, soit **0,040 à 0,050 mm de chaq
 
 ```text
 Coupe fermée, jeu amplifié
-                 ← Ø2,200 →
-                 ┌─────────┐
-                 │ poinçon │
- bande de 1 mm ══│         │══
-               ─┐│         │┌─  face de matrice
- matrice ///////│└─────────┘│///////  pénétration 1 mm
-                │ ▒▒chute▒▒ │
-               /             \        dépouille
-              /               \
-                ←───────────→
-                Ø2,280 à 2,300
+                         ← Ø2,200 →
+                         ┌─────────┐
+                         │ poinçon │
+dessus de bande ──╔══════│         │══════╗──┐
+                  ║      │         │      ║  │ e = 1 mm
+face de matrice ──╚════╗ │         │ ╔════╝──┼
+ matrice //////////////║ │         │ ║////// │ pénétration = 1 mm
+bout du poinçon ───────║ └─────────┘ ║───────┘
+                       ║ ▒▒ chute ▒▒ ║
+                      /               \   dépouille
+                      ←───────────────→
+                        Ø2,280 à 2,300
 
  Détail d’un côté de la portée droite
  flanc du poinçon  │← jeu radial →│  alésage de matrice
@@ -423,20 +428,26 @@ L’effort requis vaut environ 44,533 kN. La presse 1 de 30 kN est insuffisante.
 
 **Dissocier l’ébauche et la finition des deux alésages Ø1 H8.** On ajoute un poste de finition après le poinçonnage des trous et avant le détourage. La bande avance vers la droite au pas de 12 mm indiqué sur DT18.
 
-```text
-                1     2     3     4     5     6     7    →
- rive haute ────●─────V─────○─────V─────○─────V─────○────
- attache        ─     ─     ─     ─     ─     ─     █
- trou du haut         ●     ●    ▌○    .○▐   .○.   .○.
-                      ●     ○    ▌○    .○▐   .○.   .○.
- axe central          ●     ○    ▌○    .○▐   .○.   .○.
-                      ●     ○    ▌○    .○▐   .○.   .○.
- trou du bas          ●     ●    ▌○    .○▐   .○.   .○.
- attache        ─     ─     ─     ─     ─     ─     █
- rive basse ────●─────V─────○─────V─────○─────V─────○────
-```
+$$
+\begin{array}{lccccccc}
+\text{Poste}&1&2&3&4&5&6&7\quad\rightarrow\\
+\hline
+\text{Rive haute}&\colorbox{white}{$\textcolor{black}{\bullet}$}&\textcolor{green}{\bullet}&\circ&\textcolor{green}{\bullet}&\circ&\textcolor{green}{\bullet}&\circ\\
+\text{Attache haute}&&&&\vert&\vert&\vert&\colorbox{white}{$\textcolor{black}{\blacksquare}$}\\
+\text{Trou du haut}&&\colorbox{white}{$\textcolor{black}{\bullet}$}&\colorbox{white}{$\textcolor{black}{\bullet}$}&\circ&\circ&\circ&\circ\\
+\text{Trou suivant}&&\colorbox{white}{$\textcolor{black}{\bullet}$}&\circ&\circ&\circ&\circ&\circ\\
+\text{Contour gauche}&&&&\colorbox{white}{$\textcolor{black}{\blacksquare}$}&\cdots&\cdots&\cdots\\
+\text{Trou central}&&\colorbox{white}{$\textcolor{black}{\bullet}$}&\circ&\circ&\circ&\circ&\circ\\
+\text{Contour droit}&&&&&\colorbox{white}{$\textcolor{black}{\blacksquare}$}&\cdots&\cdots\\
+\text{Trou suivant}&&\colorbox{white}{$\textcolor{black}{\bullet}$}&\circ&\circ&\circ&\circ&\circ\\
+\text{Trou du bas}&&\colorbox{white}{$\textcolor{black}{\bullet}$}&\colorbox{white}{$\textcolor{black}{\bullet}$}&\circ&\circ&\circ&\circ\\
+\text{Attache basse}&&&&\vert&\vert&\vert&\colorbox{white}{$\textcolor{black}{\blacksquare}$}\\
+\text{Rive basse}&\colorbox{white}{$\textcolor{black}{\bullet}$}&\textcolor{green}{\bullet}&\circ&\textcolor{green}{\bullet}&\circ&\textcolor{green}{\bullet}&\circ\\
+\hline
+\end{array}
+$$
 
-Sur DR6, les symboles pleins indiquent les poinçons à colorier en noir. Les V signalent les pilotes en vert $\textcolor{green}{\bullet}$, les cercles vides les trous déjà faits et les pointillés les contours dégagés. Les deux rives du squelette portent la pièce jusqu’à la séparation.
+Sur DR6, conserver les deux rives du squelette entre les traits horizontaux extérieurs et les silhouettes. Les points noirs représentent les poinçons de trous, les carrés noirs les poinçons de détourage et de séparation, les points verts les pilotes Ø3, et les cercles vides les trous déjà faits. Reporter les pointillés sur les contours dégagés. Les deux attaches verticales relient chaque crochet aux rives jusqu’au poste 7.
 
 - **Poste 1.** Poinçonner les deux trous Ø3 de pilotage dans les rives.
 - **Poste 2.** Engager deux pilotes Ø3. Poinçonner un Ø2,2, deux Ø1,5 et deux avant-trous Ø0,9 aux extrémités.
@@ -452,16 +463,18 @@ $$a=\frac{d_f-d_e}{2}$$
 
 $$a=\frac{1{,}000-0{,}900}{2}\ \mathrm{mm}$$
 
-L’ébauche proposée laisse **0,050 mm par côté**. La tenue de H8 se vérifie au calibre.
+L’ébauche proposée laisse **0,050 mm par côté**. Contrôler les deux trous au calibre pour les limites de 1,000 et 1,014 mm.
 
 ### Q7.2
 
 #### Solution
 
+Le texte de TD6 et de DR7 mentionne le côté gauche. DT18 et la perspective de DR7 identifient le poinçon dessiné comme celui du contour droit. On complète les vues de ce dernier.
+
 **Retenir le poinçon par une goupille transversale captive sous la plaque de choc.** Sur le profil de DR7, le logement ajusté du porte-poinçons assure le positionnement latéral et l’orientation.
 
 ```text
- Coupe suivant la goupille          Vue depuis la plaque de choc
+ Coupe A–A, suivant la goupille     Vue depuis la plaque de choc
  ─────── plaque de choc ──────       ┌────────────────────┐
  ┌─────────┬──────┬──────────┐       │         ║          │
  │   ╞═════╪══════╪═════╡    │       │  ┌──────╫───────┐  │
@@ -470,7 +483,7 @@ L’ébauche proposée laisse **0,050 mm par côté**. La tenue de H8 se vérifi
            │corps │                  └────────────────────┘
 ```
 
-Percer la tête du poinçon de part en part. Les deux extrémités de la goupille reposent dans une rainure du porte-poinçons ouverte côté plaque de choc. La plaque ferme la rainure et reprend la poussée de coupe. À la remontée, la goupille s’oppose à l’arrachement.
+Percer la tête du poinçon de part en part. Les deux extrémités de la goupille reposent dans une rainure du porte-poinçons ouverte côté plaque de choc. Sur DR7, tracer la goupille en longueur en A–A, et sa section circulaire sous la plaque de choc en B–B. La plaque ferme la rainure et reprend la poussée de coupe. À la remontée, la goupille s’oppose à l’arrachement.
 
 ### Q7.3
 
@@ -482,17 +495,18 @@ Percer la tête du poinçon de part en part. Les deux extrémités de la goupill
 
 #### Solution
 
-Sur DR8, **amorcer dans la chute au-dessus du grand côté rectiligne extérieur**. Rejoindre tangentiellement ce côté en A, suivre tout le profil, revenir en A puis ressortir dans la chute.
+Sur DR8, **amorcer le fil dans la chute au-dessus du dos rectiligne**. Rejoindre le point A sur le dos, suivre tout le contour fléché, puis ressortir dans la chute par la même branche.
 
 ```text
-                 amorce
-                    ↘
-      ┌──────→───────A──────────→──────┐
-      ↑                                ↓
-      │        ┌─────╲                 │
-      │   ┌─╮  │      ╲──────←────┐    │
-      │ ┌─┘ ╰──┘                  └──┐ │
-      └─┘                            └─┘
+                        amorce
+                          │ aller ↓  ↑ retour
+      ┌────────→──────────A────────────→──────────┐
+      ↑                                           ↓
+      │          ╭──╲___                          │
+      │    ╭─╮   │      ╲______                   │
+      │  ╭─╯ ╰───╯             ╲_____←______      │
+      └──╯                                  ╰─╮ ╭─┘
+                                              ╰─╯
 ```
 
 La trajectoire du centre du fil est décalée côté chute du rayon du fil augmenté du jeu d’étincelage. La trace de raccordement reste sur le dos non coupant, à l’écart de la pente et des formes qui donnent le profil du crochet.

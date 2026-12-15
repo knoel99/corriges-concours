@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 **Problématique** : Comment les inégalités de ressources et d’accès au logement exposent-elles au mal-logement en France, et par quels mécanismes celui-ci peut-il à son tour aggraver la précarité ?
 
 ## Présentation du sujet
@@ -18,7 +20,7 @@ Le mal-logement désigne un ensemble de situations qui touchent à l’accès à
 
 * * *
 
-La Fondation Abbé Pierre dénombre 4 156 000 personnes mal-logées sans double compte dans son rapport annuel de 2024 (document 1). Elle estime à 1 098 000 le nombre de personnes privées de logement personnel. Ce groupe comprend notamment 330 000 personnes sans domicile et 643 000 en hébergement contraint chez des tiers. Cette dernière catégorie inclut les adultes forcés de revenir chez leurs parents ou grands-parents après une période de logement autonome. La solidarité familiale peut ainsi fournir un toit tout en révélant une perte d’autonomie. Les chambres d’hôtel payées par les occupants et les habitations de fortune relèvent aussi de la privation de logement personnel dans ce décompte.
+La Fondation Abbé Pierre dénombre 4 156 000 personnes mal-logées sans double compte dans son rapport annuel de 2024 (document 1). Elle estime à 1 098 000 le nombre de personnes privées de logement personnel. Ce groupe comprend notamment 330 000 personnes sans domicile et 643 000 en hébergement contraint chez des tiers. Cette dernière catégorie inclut les adultes forcés de revenir chez leurs parents ou grands-parents après une période de logement autonome. La solidarité familiale peut ainsi fournir un toit tout en révélant une perte d’autonomie. Les habitations de fortune et les chambres d’hôtel servant de résidence principale relèvent aussi de la privation de logement personnel dans ce décompte. Pour l’hôtel, seules sont comptées les personnes qui trouvent et paient elles-mêmes leur chambre, hors hébergement institutionnel.
 
 Le rapport compte par ailleurs 2 885 000 personnes très mal logées dans leur logement, après retrait des doubles comptes entre privation de confort et surpeuplement accentué. Le total général intègre aussi de mauvaises conditions d’habitat pour une partie des gens du voyage et des résidents de foyers de travailleurs migrants non traités. La privation de confort se lit dans l’absence d’équipements comme l’eau courante ou le chauffage, ou dans l’état d’une façade très dégradée. Le peuplement est évalué d’après l’écart entre les pièces disponibles et celles qu’exige une norme tenant compte de la composition du ménage. La note du document 2 prévoit ainsi une exception pour une personne seule dans un logement d’une pièce de plus de 25 m². Le document 1 retient, pour la forme accentuée, un manque d’au moins deux pièces.
 

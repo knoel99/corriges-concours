@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences physiques et chimiques en laboratoire du 20 juin 2024 dure trois heures. Elle porte sur la fabrication de savons artisanaux. Les quatre parties indépendantes sont obligatoires. Les documents-réponses sont aux pages 13 et 14.
@@ -249,7 +251,7 @@ z=\frac{\lvert\overline{C_0}-C_{\text{réf}}\rvert}{u(\overline{C_0})}
 $$
 
 $$
-z\simeq \frac{\lvert 8{,}73-8{,}75\rvert}{0{,}031}
+z=\frac{\lvert 8{,}73-8{,}75\rvert}{0{,}094/\sqrt{9}}
 $$
 
 $$
@@ -280,7 +282,7 @@ $$
 P_2=1200\times 1{,}0\times 19\,\mathrm W
 $$
 
-Cela donne $22{,}8\,\mathrm{kW}$, soit environ **23 kW**. Cette valeur est inférieure aux $28\,\mathrm{kW}$ transférés dans E1. Avec le critère de l’énoncé, **un circuit d’eau unique est donc envisageable**.
+Cela donne $22{,}8\,\mathrm{kW}$, soit environ **23 kW**. Cette valeur est inférieure aux $28\,\mathrm{kW}$ transférés dans E1. La condition $P_1<P_2$ imposée par l’énoncé n’est donc pas satisfaite. **Selon ce critère, un circuit d’eau unique n’est pas envisageable.**
 
 ### Q20
 

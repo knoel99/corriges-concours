@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole ITEC 2023 2023 · Corrigé
+# Bac technologique STI2D — Polynésie, École ITEC 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -30,14 +32,14 @@ L’école est un bâtiment existant construit après 1948. La surface de planch
 
 #### Solution
 
-Le besoin bioclimatique $B_{\mathrm{bio}}$ caractérise les besoins du bâtiment en chauffage, rafraîchissement et éclairage artificiel. Il est à limiter par une conception adaptée. Le coefficient $U_{\mathrm{bât}}$ caractérise l’isolation globale. La consommation d’énergie primaire $C_{\mathrm{ep}}$ doit diminuer d’au moins 30 % par rapport à l’état initial et respecter sa valeur de référence. La température opérative $T_{\mathrm{ic}}$ en période d’occupation lors d’un jour chaud doit rester sous sa référence. Des performances minimales s’appliquent aussi aux composants.
+Le besoin bioclimatique $B_{\mathrm{bio}}$ caractérise les besoins du bâtiment en chauffage, rafraîchissement et éclairage artificiel. Il est à limiter par une conception adaptée. Le coefficient $U_{\text{bât}}$ caractérise l’isolation globale. La consommation d’énergie primaire $C_{\mathrm{ep}}$ doit diminuer d’au moins 30 % par rapport à l’état initial et respecter sa valeur de référence. La température opérative $T_{\mathrm{ic}}$ en période d’occupation lors d’un jour chaud doit rester sous sa référence. Des performances minimales s’appliquent aussi aux composants.
 
 | Scénario du DT4 | Baisse de la consommation primaire | Consommation du projet (kWh d’énergie primaire par m²) | Consommation de référence (même unité) |
 | --- | ---: | ---: | ---: |
 | 1 | 32,58 % | 171,04 | 144,26 |
 | 2 | 60,81 % | 99,43 | 133,47 |
 
-Le scénario 1 dépasse sa consommation de référence. Le scénario 2 satisfait les deux critères de consommation, la limite de $U_{\mathrm{bât}}$, le critère $T_{\mathrm{ic}}$ et les garde-fous. **On retient le scénario 2**, qui ajoute une VMC double flux et le remplacement de l’éclairage à la rénovation des murs, de la toiture et des menuiseries.
+Le scénario 1 dépasse sa consommation de référence. Le scénario 2 satisfait les deux critères de consommation, la limite de $U_{\text{bât}}$, le critère $T_{\mathrm{ic}}$ et les garde-fous. **On retient le scénario 2**, qui ajoute une VMC double flux et le remplacement de l’éclairage à la rénovation des murs, de la toiture et des menuiseries.
 
 ### Q1.4
 
@@ -59,7 +61,7 @@ $$R=\frac{e}{\lambda}$$
 
 On additionne les résistances des trois couches et les résistances superficielles intérieure et extérieure. Le DR1 exclut la lame d’air et la vêture en brique du calcul en raison de la non-étanchéité de l’ensemble.
 
-$$R_{\mathrm{therm}}=R_i+R_{\mathrm{béton}}+R_{\mathrm{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
+$$R_{\mathrm{therm}}=R_i+R_{\text{béton}}+R_{\text{polystyrène}}+R_{\mathrm{panneau}}+R_e$$
 
 $$R_{\mathrm{therm}}=\left(0{,}13+\frac{0{,}20}{2{,}3}+\frac{0{,}05}{0{,}05}+\frac{0{,}14}{0{,}022}+0{,}04\right)\mathrm{m^2\,K\,W^{-1}}$$
 
@@ -86,7 +88,7 @@ Sur le DR2, **B** est le cadre supérieur gauche qui contient la commande et le 
 
 Pour la même évolution de la température extérieure pendant 12 h, la régulation maintient la salle entre environ 18 et 20 °C dans les deux simulations. Après rénovation, la température intérieure descend moins vite entre deux activations du chauffage. Le DT6 montre **23 impulsions avant rénovation et 5 après**. En multipliant par la durée moyenne de 305 s par impulsion, on obtient respectivement 7 015 s et 1 525 s de chauffage.
 
-$$R_t=\frac{t_{\mathrm{avant}}}{t_{\mathrm{après}}}$$
+$$R_t=\frac{t_{\mathrm{avant}}}{t_{\text{après}}}$$
 
 $$R_t=\frac{7015}{1525}$$
 
@@ -94,7 +96,7 @@ $$\boxed{R_t=4{,}6}$$
 
 Pour le scénario 2 retenu, la colonne « Chauffage » du DT4 donne 188,176 kWh d’énergie primaire par m² à l’état initial et 53,841 après travaux.
 
-$$R_c=\frac{E_{\mathrm{avant}}}{E_{\mathrm{après}}}$$
+$$R_c=\frac{E_{\mathrm{avant}}}{E_{\text{après}}}$$
 
 $$R_c=\frac{188{,}176}{53{,}841}$$
 
@@ -156,7 +158,7 @@ $$\boxed{S\approx 15{,}68\,\mathrm{m^2}}$$
 
 Le DT1 exige **300 lx sur les plans d’activité**. Les 140 lx d’un seul luminaire sont insuffisants. On peut retenir ce modèle en combinant plusieurs luminaires.
 
-$$F=\frac{E_{\mathrm{exigé}}}{E_{\mathrm{luminaire}}}$$
+$$F=\frac{E_{\text{exigé}}}{E_{\mathrm{luminaire}}}$$
 
 $$F\approx\frac{300}{140{,}306}$$
 
@@ -194,21 +196,21 @@ $$\boxed{g=33{,}75\,\%}$$
 
 L’ouverture annuelle représente $5\times10\times36$ heures, soit 1 800 h. Chaque luminaire absorbe 20,5 W selon le DT9. Les 30 luminaires totalisent donc 615 W, soit 0,615 kW.
 
-$$E_{\mathrm{réf}}=P_{\mathrm{tot}}t_{\mathrm{ouverture}}$$
+$$E_{\text{réf}}=P_{\mathrm{tot}}t_{\mathrm{ouverture}}$$
 
-$$E_{\mathrm{réf}}=1107\,\mathrm{kWh}$$
+$$E_{\text{réf}}=1107\,\mathrm{kWh}$$
 
 Une économie de 60 % laisse 40 % de cette consommation.
 
-$$E_{\mathrm{gérée}}=(1-0{,}60)E_{\mathrm{réf}}$$
+$$E_{\text{gérée}}=(1-0{,}60)E_{\text{réf}}$$
 
-$$\boxed{E_{\mathrm{gérée}}=442{,}8\,\mathrm{kWh\,an^{-1}}}$$
+$$\boxed{E_{\text{gérée}}=442{,}8\,\mathrm{kWh}}$$
 
 Avec 664,2 kWh économisés et un prix unitaire $p_{\mathrm{kWh}}$ de 0,20 €, le gain financier est le suivant.
 
-$$G=(E_{\mathrm{réf}}-E_{\mathrm{gérée}})p_{\mathrm{kWh}}$$
+$$G=(E_{\text{réf}}-E_{\text{gérée}})p_{\mathrm{kWh}}$$
 
-$$\boxed{G=132{,}84\,\text{€ par an}}$$
+$$\boxed{G=132{,}84\,\text{euros sur un an}}$$
 
 ### Q1.17
 

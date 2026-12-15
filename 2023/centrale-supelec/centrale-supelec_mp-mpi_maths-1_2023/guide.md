@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Sur le calcul ombral** — Comment remplacer une opération sur l’indice d’un polynôme par un calcul d’opérateurs ? Le modèle est la dérivation : elle fait passer $X^n/n!$ à $X^{n-1}/(n-1)!$. Le problème identifie d’autres opérateurs qui jouent le même rôle, à condition de choisir la bonne base. La dernière question en tire une identité sur les polynômes de Laguerre.
+**Sur le calcul ombral** — Comment remplacer une opération sur l’indice d’un polynôme par un calcul d’opérateurs ? Le modèle est la dérivation : pour $n\geq1$, elle fait passer $X^n/n!$ à $X^{n-1}/(n-1)!$. Le problème identifie d’autres opérateurs qui jouent le même rôle, à condition de choisir la bonne base. La dernière question en tire une identité sur les polynômes de Laguerre.
 
 - **I, Q1 à Q5.** Trois exemples concrets : une translation, une moyenne sur un intervalle, une intégrale à poids exponentiel. Outils : binôme, primitives, intégration par parties.
 - **II, Q6 à Q24.** La commutation aux translations donne une représentation en puissances de $D$. Le premier coefficient non nul détermine le degré des images, le noyau et l’inversibilité.
@@ -110,15 +112,13 @@ $I$ commute par définition avec $E_b$. Pour $D$, les deux ordres de composition
 
 Par changement de variable, $(Jp)(x)=\int_0^1p(x+t)\,dt$. Remplacer $x$ par $x+b$ dans cette expression ou remplacer $p$ par $E_bp$ donne la même intégrale. Pour $L$, les deux ordres de composition donnent l’intégrande $-e^{-t}p'(x+b+t)$. Ainsi **tous les opérateurs cités sont shift-invariants** ; pour $J$, la vérification porte sur les translations réelles.
 
-| Opérateur | Image de $X$ | Delta ? |
-|---|---|---|
-| $I$ | $X$ | Non |
-| $D$ | $1$ | Oui |
-| $E_a$ | $X+a$ | Non |
-| $J$ | $X+\tfrac12$ | Non |
-| $L$ | $-1$ | Oui |
+- $IX=X$. L’identité n’est pas delta.
+- $DX=1$. La dérivation est delta.
+- $E_aX=X+a$. La translation n’est pas delta.
+- $JX=X+\tfrac12$. L’opérateur $J$ n’est pas delta.
+- $LX=-1$. L’opérateur $L$ est delta.
 
-La dernière colonne exige une **constante non nulle** : par exemple, le fait que $JX$ ait un terme constant non nul ne suffit pas.
+La définition exige que l’image de $X$ soit une **constante non nulle**. Par exemple, le terme constant de $JX$ est non nul, mais ce polynôme est de degré $1$.
 
 ### Q7
 > [!INDICATION]
@@ -219,14 +219,16 @@ C’est la **formule de Taylor polynomiale**, écrite au point $X$ avec accroiss
 
 #### Solution
 
+Si $\mathbb K=\mathbb C$, on prolonge $J$ par $Jp=\int_0^1 p(X+t)\,dt$, en intégrant coefficient par coefficient. Le calcul de Q6 montre que ce prolongement commute aussi avec les translations complexes.
+
 Pour $J$, le point de départ de l’intervalle d’intégration est zéro lors du calcul des coefficients. On trouve
 $$\begin{aligned}
 (Je_k)(0)&=\int_0^1\frac{t^k}{k!}\,dt\\
 &=\frac{1}{(k+1)!}.
 \end{aligned}$$
-La caractérisation Q11 donne alors, pour chaque polynôme réel,
+La caractérisation Q11 donne alors, pour tout $p\in\mathbb K[X]$,
 $$\boxed{Jp=\sum_{k\geq0}\frac{p^{(k)}}{(k+1)!}}$$
-Le terme d’ordre zéro est $p$, et tous les autres sont de degré inférieur. On retrouve ainsi la conservation du terme dominant de Q3.
+Le terme d’ordre zéro est $p$. Si $p\neq0$, les termes d’ordre positif non nuls ont tous un degré inférieur à celui de $p$. On retrouve ainsi la conservation du terme dominant de Q3.
 
 ### Q15
 > [!INDICATION]
@@ -324,9 +326,13 @@ avec $\alpha_0=0$. En particulier, un opérateur delta annule les constantes.
 
 Pour écrire $T=DU$, posons
 $$U=\sum_{j\geq0}\alpha_{j+1}D^j.$$
-Par Q9 c’est un endomorphisme shift-invariant. Son application à $1$ donne $\alpha_1$, non nul ; Q18 assure son inversibilité. La multiplication par $D$ redonne bien la série de $T$.
+Par Q9, c’est un endomorphisme shift-invariant. Son application à $1$ donne $\alpha_1$, non nul. Q18 assure son inversibilité.
 
-Si un autre facteur shift-invariant $V$ a des coefficients $v_j$, alors le coefficient de $D^{j+1}$ dans $DV$ est $v_j$. Q10 impose $v_j=\alpha_{j+1}$ pour tout $j$. Cela prouve l’unicité. Pour $D$ lui-même, le facteur est **$I$**. Pour $L$, Q15 fournit **$(D-I)^{-1}$**, shift-invariant par Q19.
+Pour chaque polynôme $p$, la somme définissant $Up$ est finie. On peut donc appliquer $D$ à chacun de ses termes, puis réindexer la somme pour retrouver $Tp$. Cela donne $DU=T$.
+
+Si un autre facteur shift-invariant $V$ a des coefficients $v_j$, le même calcul sur chaque polynôme montre que le coefficient de $D^{j+1}$ dans $DV$ est $v_j$. Q10 impose alors $v_j=\alpha_{j+1}$ à chaque rang. Cela prouve l’unicité.
+
+Pour $D$ lui-même, le facteur est **$I$**. Pour $L$, Q15 fournit **$(D-I)^{-1}$**, shift-invariant par Q19.
 
 > [!PIEGE]
 > De $DU=DV$ on ne déduit pas $U=V$ par injectivité de $D$ : $D$ n’est pas injectif. C’est la structure des facteurs shift-invariants qui donne ici l’unicité.
@@ -365,7 +371,7 @@ Pour atteindre un polynôme de degré $m$, travaillons dans l’espace de dépar
 
 ## Partie III — Suite de polynômes associée à un endomorphisme delta
 
-La suite cherchée doit reproduire la relation $De_n=e_{n-1}$. Le point de normalisation $0$ a deux fonctions : choisir un antécédent parmi une infinité en Q25, puis extraire les coordonnées d’un polynôme en Q32.
+La suite cherchée doit reproduire la relation $De_n=e_{n-1}$ pour $n\geq1$. Le point de normalisation $0$ a deux fonctions : choisir un antécédent parmi une infinité en Q25, puis extraire les coordonnées d’un polynôme en Q32.
 
 **III.A — Construction et identité d’addition**
 
@@ -486,7 +492,9 @@ C’est $h_{n-1}$, même pour $n=1$ par convention du produit vide. Par unicité
 
 L’opérateur $Q$ abaisse le degré d’une unité tant que le polynôme n’est pas nul. Pour un polynôme de degré $d$, on peut donc tronquer la somme au rang $d$, et pour le polynôme nul le résultat est nul.
 
-Par Q28, écrivons maintenant $p=\sum_{j=0}^d c_jq_j$. Fixons $k$. Si $j<k$, $Q^kq_j=0$. Si $j\geq k$, $Q^kq_j=q_{j-k}$ ; sa valeur en zéro est $1$ si $j=k$, et $0$ si $j>k$. L’évaluation de $Q^kp$ en zéro extrait donc exactement $c_k$. On obtient
+Par Q28, écrivons maintenant $p=\sum_{j=0}^d c_jq_j$. Fixons $k\in\{0,\ldots,d\}$. Si $j<k$, $Q^kq_j=0$. Si $j\geq k$, on a $Q^kq_j=q_{j-k}$.
+
+Dans ce dernier cas, sa valeur en zéro est $1$ si $j=k$, et $0$ si $j>k$. L’évaluation de $Q^kp$ en zéro extrait donc exactement $c_k$. On obtient
 $$\boxed{p=\sum_{k\geq0}(Q^kp)(0)q_k}$$
 
 > [!METHODE]

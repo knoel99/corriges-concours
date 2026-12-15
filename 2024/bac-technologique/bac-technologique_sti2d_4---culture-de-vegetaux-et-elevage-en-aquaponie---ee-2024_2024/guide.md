@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 4 - Culture de végétaux et élevage en aquaponie - EE 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 4 - Culture de végétaux et élevage en aquaponie - EE 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -259,7 +261,13 @@ $$\boxed{P_{\mathrm{am}}\approx721\,\mathrm{W}}$$
 | Commander la circulation | Les capteurs déclenchent le démarrage au niveau haut et l’arrêt sous le niveau 3/4. Le poste de supervision peut communiquer avec le contrôleur sur le réseau local. |
 | Faire circuler l’eau vers le bac de culture | La TOP5 fournit environ 9 m³/h sous 10 mCE, au-dessus des 8 m³/h demandés. Le moteur absorbe environ 0,72 kW à ce point. |
 
-**Les choix de la structure, de la commande et de la motopompe répondent aux exigences étudiées.** La vérification de la densité d’élevage sur tout le cycle se fait au niveau d’eau le plus bas, où la masse de poissons est rapportée au plus petit volume d’eau.
+**La structure respecte la limite de flèche, la commande respecte les seuils et la motopompe fournit un débit suffisant en marche.** La vérification de la densité d’élevage sur tout le cycle se fait au niveau d’eau le plus bas, où la masse de poissons est rapportée au plus petit volume d’eau.
+
+La commande de la Q4 peut interrompre le pompage. Pour vérifier que deux volumes de bassin circulent en une heure, on divise les 8 m³ exigés par le débit de 9 m³/h donné en Q9.
+
+$$t_{\min}=\frac{8\,\mathrm{m^3}}{9\,\mathrm{m^3\,h^{-1}}}$$
+
+Il faut donc au moins **53 min 20 s de marche cumulée par heure**. Le dossier ne précise pas la durée des arrêts et ne permet donc pas de confirmer le volume effectivement pompé en une heure.
 
 ## Bilan
 

@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D EE 2024 - Parc photovoltaïque flottant 2024 · Corrigé guidé
+# Bac technologique STI2D — Énergies et environnement 2024 — Parc photovoltaïque flottant · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -574,7 +576,7 @@ $$
 ### Q4.3
 
 > [!INDICATION]
-> Repérer les deux lignes qui encadrent la mesure d’essai en N·m. Laquelle reste justifiée sans extrapoler la capacité du pieu ?
+> Repérer les deux lignes qui encadrent la mesure d’essai en N·m. Quel palier permet de retenir une résistance prudente à partir du tableau ?
 
 #### Solution
 
@@ -741,7 +743,7 @@ $$
 
 #### Solution
 
-Pour la puissance maximale, le DTS2 indique un coefficient de température de $-0{,}27\,\%$ par degré Celsius. D’avril à novembre, la baisse de température de 2,5 °C donne, d’après le DTS1, le facteur multiplicatif
+Pour la puissance maximale, le DTS2 indique un coefficient de température de $-0{,}27\,\%$ par degré Celsius. Dans la formule du DTS1, $c=-0{,}27$ est la valeur du coefficient exprimée en pourcentage et $\Delta\theta=-2{,}5\ ^\circ\mathrm{C}$ la variation de température d’avril à novembre. Le facteur multiplicatif vaut
 
 $$
 \begin{aligned}
@@ -807,7 +809,7 @@ On retrouve la valeur déjà inscrite dans le DRS1. Le gain de 0,675 % s’appli
 
 #### Solution
 
-La dernière colonne du DRS1 donne une production annuelle spécifique $e_{\mathrm{FR}}$ de 1 213,7 kWh/kWc. Pour la centrale flottante refroidie,
+La somme des douze valeurs de la dernière colonne du DRS1 complété donne une production annuelle spécifique $e_{\mathrm{FR}}$ de 1 213,7 kWh/kWc. Pour la centrale flottante refroidie,
 
 $$
 \begin{aligned}
@@ -927,7 +929,7 @@ G &= \frac{\Delta E}{E_{CF}} \\
 \end{aligned}
 $$
 
-**Le gain de 81,9 MWh par an réduit en partie l’écart dû à la faible inclinaison.** Il représente environ 0,47 point de pourcentage lorsqu’on rapporte les deux productions à la référence terrestre.
+**Le gain de 81,9 MWh par an réduit en partie l’écart avec la centrale terrestre de référence, inclinée à 38°.** Il représente environ 0,47 point de pourcentage lorsqu’on rapporte les deux productions à cette référence.
 
 > [!PIEGE]
 > La différence entre deux pourcentages rapportés au même total s’exprime en points de pourcentage. Pour exprimer une augmentation relative, diviser l’énergie gagnée par l’énergie avant amélioration. Les deux valeurs n’ont donc pas le même dénominateur.
@@ -1258,7 +1260,7 @@ $$
 Le rendement de cette liaison est donc d’environ 97,25 % au courant étudié. Si le courant est divisé par deux, la chute est divisée par deux et la puissance dissipée par quatre. Le pourcentage de perte annuelle dépend donc du profil de production.
 
 > [!PIEGE]
-> La vérification en tension ne valide pas le courant de chaque voie de l’onduleur. Le DTS4 distingue trois voies de suivi pour le P100TL. Le courant global de la boîte dépasse les 80 A indiqués pour une voie unique.
+> Le P100TL dispose de trois voies de suivi. Le DTS4 indique un courant maximal de 80 A par voie de suivi du point de puissance maximale et une section de raccordement en courant continu de 25 à 120 mm². Avec 97,12 A et une section de 16 mm², la liaison étudiée ne peut pas être raccordée directement à une seule voie du P100TL.
 
 ## Partie D — Comment identifier un défaut de production ?
 

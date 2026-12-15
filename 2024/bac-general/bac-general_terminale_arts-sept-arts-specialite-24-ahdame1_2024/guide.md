@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La partie écrite d’histoire des arts du 19 juin 2024 dure 3 h 30. L’épreuve se fait sans calculatrice ni dictionnaire. Choisissez un seul des trois sujets et indiquez son numéro sur la copie. Les deux compositions s’appuient chacune sur cinq documents. La dissertation sur l’Italie se construit à partir des œuvres et des repères que vous connaissez. Chaque proposition ci-dessous suit un plan possible.
@@ -16,7 +18,7 @@ Une répartition du temps est de prendre 30 minutes pour choisir et repérer les
 
 > Dans quelle mesure Viollet-Le-Duc et les artistes de son temps ont-ils idéalisé le Moyen Âge dans leurs œuvres ?
 
-Appuyez-vous sur les cinq documents et vos connaissances. Le roman, le relevé, la photographie de Pierrefonds et la tapisserie donnent des détails précis à citer. Le plan analyse le document de Boëllmann à partir de sa notice. Les auditions permettent d’y ajouter un indice sonore.
+Appuyez-vous sur les cinq documents et vos connaissances. Le roman, le relevé, la photographie de Pierrefonds et la tapisserie donnent des détails précis à citer. Pour Boëllmann, le plan s’appuie sur la notice et sur un exemple tiré de la partition de l’œuvre. Les auditions permettent de vérifier quels éléments sont perceptibles dans l’extrait.
 
 ### Analyse du sujet
 
@@ -60,7 +62,7 @@ Le plan part des vestiges, examine les choix de restauration puis suit la réfé
 ##### Solution
 
 - **I.1 — Relever l’état d’un édifice.** L’élévation de la Madeleine de Vézelay, réalisée en avril 1840 (doc. 2, p. 4), permet de comparer la tour haute à droite, le contour irrégulier à gauche et les ouvertures réparties dans la façade. L’aquarelle individualise les parties avec une précision utile à la connaissance du bâti. Rapprochez le relevé de la politique de sauvegarde des monuments, portée par la Commission des monuments historiques créée en 1837 et par l’inspecteur Prosper Mérimée. La mise en valeur du Moyen Âge s’appuie ici sur une enquête.
-- **I.2 — Transformer un détail exact en objet d’admiration.** Hugo place une sculpture représentant Louis XI en prière dans une chapelle à l’extrémité de la grande salle du Palais (doc. 1, p. 3). Le rapprochement entre la fin du gothique et les débuts de la Renaissance introduit une continuité de formes. Analysez ensuite la métaphore « une étoile de dentelle ». L’étoile reprend le dessin rayonnant et la dentelle transpose l’ajour de la rosace dans une matière légère. La précision d’un motif architectural donne ainsi matière à l’éloge.
+- **I.2 — Transformer un détail exact en objet d’admiration.** Hugo place une sculpture représentant Louis XI en prière dans une chapelle à l’extrémité de la grande salle du Palais (doc. 1, p. 3). Le rapprochement entre la fin du gothique et les débuts de la Renaissance introduit une continuité de formes. L’expression « on eût dit » introduit la comparaison de la rosace à « une étoile de dentelle ». L’étoile reprend le dessin rayonnant et la dentelle transpose l’ajour de la rosace dans une matière légère. La précision d’un motif architectural donne ainsi matière à l’éloge.
 - *Transition.* Dès lors que la valeur d’un édifice tient aux qualités qu’on y reconnaît, ces qualités peuvent devenir des critères pour décider des formes à restituer ou à ajouter.
 
 #### Partie II — Construire un état idéal du monument
@@ -74,7 +76,7 @@ Le plan part des vestiges, examine les choix de restauration puis suit la réfé
 ##### Solution
 
 - **II.1 — Donner un programme à la salle de Pierrefonds.** La vue axiale (doc. 3, p. 5) permet de relier la longueur de la salle, son couvrement orné et la cheminée monumentale. Le groupe des Preuses sous les arcatures domine le foyer. Le sens chevaleresque précisé par la notice transforme le décor en affirmation d’un idéal de cour. Le fait que les travaux soient repris sous Napoléon III explique que le passé du château soit mobilisé pour un programme d’apparat contemporain.
-- **II.2 — Distinguer étude du bâti et projet de restauration.** Dans l’article « Restauration » du *Dictionnaire raisonné* (t. VIII, 1866), Viollet-le-Duc propose de rétablir un état complet, éventuellement sans équivalent exact dans l’histoire matérielle du bâtiment. L’élévation de Vézelay fixe un état observé. Le décor de Pierrefonds donne une forme construite à une hypothèse de cohérence. La flèche de Notre-Dame de Paris achevée en 1859 précise le raisonnement. La recherche d’une forme compatible avec le génie constructif de la cathédrale produit un ouvrage du XIXe siècle qui prend place dans un édifice médiéval.
+- **II.2 — Distinguer étude du bâti et projet de restauration.** Dans l’article « Restauration » du *Dictionnaire raisonné* (t. VIII, 1866), Viollet-le-Duc propose de rétablir un état complet, éventuellement sans équivalent exact dans l’histoire matérielle du bâtiment. L’élévation de Vézelay fixe un état observé. Le décor de Pierrefonds donne une forme construite à une hypothèse de cohérence. La flèche de Notre-Dame de Paris, édifiée entre 1858 et 1861, précise le raisonnement. La recherche d’une forme compatible avec le génie constructif de la cathédrale produit un ouvrage du XIXe siècle qui prend place dans un édifice médiéval.
 - *Transition.* Quand la référence gothique devient un langage formel disponible, elle peut servir des œuvres dont les matériaux, les sujets ou les fonctions diffèrent de ceux des monuments étudiés.
 
 #### Partie III — Réemployer le Moyen Âge dans les arts décoratifs et la musique
@@ -88,7 +90,7 @@ Le plan part des vestiges, examine les choix de restauration puis suit la réfé
 ##### Solution
 
 - **III.1 — Composer une œuvre moderne à partir de formes anciennes.** Dans *Flora* (doc. 4, p. 6), la robe claire détache l’allégorie des rinceaux et des oiseaux. Les vers écrits par Morris en 1883 sont tissés dans des bandeaux en lettres gothiques. Analysez ensemble le dessin, la matière et l’écriture. La qualité d’exécution fait partie du projet de Morris & Co. La valorisation du travail d’atelier se rattache à l’histoire d’Arts and Crafts en Grande-Bretagne. Flora étant une déesse antique, le rapprochement de plusieurs répertoires montre que la tapisserie construit sa propre image du passé.
-- **III.2 — Comprendre l’évocation du gothique dans une œuvre pour orgue.** La notice (doc. 5, p. 2) date la *Suite gothique* de 1895 et situe l’extrait de Richard Paré en 2021, à l’orgue du Palais Montcalm à Québec. Le titre et l’instrument peuvent évoquer le volume d’une église. La toccata, genre de clavier propice à la virtuosité, appartient à une autre tradition historique. Comme dans *Flora*, l’allusion au gothique naît du rapprochement de formes d’époques différentes.
+- **III.2 — Comprendre l’évocation du gothique dans une œuvre pour orgue.** La notice (doc. 5, p. 2) date la *Suite gothique* de 1895 et situe l’extrait de Richard Paré en 2021, à l’orgue du Palais Montcalm à Québec. Le titre et l’instrument peuvent évoquer le volume d’une église. Au début de la partition, un thème grave entre au pédalier sous les figures rapides des claviers. Si vous repérez ce contraste dans l’extrait, montrez comment les notes plus longues de la basse peuvent donner à l’ensemble une assise monumentale. La toccata, genre de clavier propice à la virtuosité, appartient à une autre tradition historique. Comme dans *Flora*, l’allusion au gothique naît du rapprochement de formes d’époques différentes.
 - *Vers la conclusion.* La présence commune de motifs médiévaux recouvre des usages différents. Le relevé permet d’agir sur un édifice, le décor organise un espace d’apparat, la tapisserie et la musique composent avec des références d’époques différentes.
 
 > [!METHODE]
@@ -181,7 +183,7 @@ Le plan va de l’action et de la parole dans les œuvres à la maîtrise de l�
 
 ##### Solution
 
-- **I.1 — Faire de l’action commune le centre de la peinture d’histoire.** Dans *Judith décapitant Holopherne* (doc. 4, p. 11), les bras mis en lumière convergent vers le centre de l’action, et le cadrage rapproche les trois personnages du spectateur. Judith agit avec sa servante, qui participe à l’effort. Il faut articuler le rôle des deux femmes dans le sujet biblique et l’affirmation de Gentileschi comme peintre. En construisant l’instant décisif autour de cette coordination, elle exerce une autorité sur les moyens d’un genre de prestige.
+- **I.1 — Faire de l’action commune le centre de la peinture d’histoire.** Dans *Judith décapitant Holopherne* (doc. 4, p. 11), les bras mis en lumière convergent vers le centre de l’action, et le cadrage rapproche les trois personnages du spectateur. Dans le *Livre de Judith* (13, 2–3), la servante attend à l’extérieur de la chambre. Gentileschi choisit de la faire participer à l’effort de Judith. En construisant l’instant décisif autour de cette coordination, elle exerce une autorité sur les moyens d’un genre de prestige.
 - **I.2 — Faire grandir un point de vue à la première personne.** L’anecdote du cours Désir (doc. 5, p. 12) commence par « on décida », puis s’ouvre sur les projets de l’enfant. Les possessifs dans « mon cartable, mes livres, mes cahiers, mes tâches » marquent une appropriation du quotidien. Les conditionnels situent dans le passé l’avenir imaginé par l’enfant et le rappel de la mémoire montre le travail de l’adulte qui compose le récit. Comme dans le tableau, l’affirmation se lit dans une distribution de l’initiative, cette fois à travers la syntaxe et le point de vue.
 - *Transition.* La question du pouvoir d’agir dans une œuvre conduit à examiner le pouvoir que le modèle exerce sur la manière dont il apparaît dans un portrait.
 
@@ -193,7 +195,7 @@ Le plan va de l’action et de la parole dans les œuvres à la maîtrise de l�
 ##### Solution
 
 - **II.1 — Analyser une présence mise en scène.** Man Ray photographie Peggy Guggenheim en pied dans une robe de Paul Poiret (doc. 1, p. 8). Le damier rend visible le déploiement de la robe au sol. Le visage se tourne vers l’appareil, tandis que l’ombre portée prolonge la figure sur le fond. Le portrait met en jeu plusieurs interventions. Poiret crée le vêtement, Guggenheim est le modèle et Man Ray compose la photographie. L’analyse du regard et de la pose montre comment l’image construit une présence publique.
-- **II.2 — Examiner le dédoublement de l’artiste et du modèle.** Dans *Phila I, Parktown, 2016* (doc. 3, p. 10), les silhouettes des gants gonflés attirent l’œil vers le visage de Zanele Muholi. Dans ce cadrage serré, l’effet du contraste entre le fond et les formes sombres, puis celui des yeux dirigés vers l’objectif, placent le spectateur face à l’artiste. Le contrôle de la mise en scène permet d’interroger en même temps les normes raciales et les codes de représentation du corps. Rapprochez l’autoportrait de la première personne chez Beauvoir, une autre façon de construire le regard que l’on portera sur soi.
+- **II.2 — Examiner le dédoublement de l’artiste et du modèle.** Dans *Phila I, Parktown, 2016* (doc. 3, p. 10), les silhouettes des gants gonflés attirent l’œil vers le visage de Zanele Muholi. Dans ce cadrage serré, l’effet du contraste entre le fond et les formes sombres, puis celui des yeux dirigés vers l’objectif, placent le spectateur face à l’artiste. En transformant en parure des gants qui peuvent évoquer le travail domestique, Muholi invite à remettre en cause un stéréotype qui réduit les femmes noires à ce rôle en Afrique du Sud. Le contrôle de la mise en scène permet d’interroger en même temps les normes raciales et les codes de représentation du corps. Rapprochez l’autoportrait de la première personne chez Beauvoir, une autre façon de construire le regard que l’on portera sur soi.
 - *Transition.* Même un portrait maîtrisé atteint un public par des circuits de sélection et de diffusion. La possibilité d’intervenir dans ces circuits élargit l’espace de l’affirmation.
 
 #### Partie III — Agir sur la circulation des œuvres et la reconnaissance des artistes
@@ -217,7 +219,7 @@ Le plan va de l’action et de la parole dans les œuvres à la maîtrise de l�
 
 | Référence | Détail à exploiter | Place dans le plan |
 | --- | --- | --- |
-| Artemisia Gentileschi, *Judith décapitant Holopherne*, 1612–1613, version de Naples | Les bras convergents et la lumière donnent à voir l’action commune de Judith et de sa servante. | I.1 |
+| Artemisia Gentileschi, *Judith décapitant Holopherne*, vers 1620, version des Offices de Florence reproduite p. 11 | Les bras convergents et la lumière donnent à voir l’action commune de Judith et de sa servante. | I.1 |
 | Simone de Beauvoir, *Mémoires d’une jeune fille rangée*, 1958 | La décision des adultes et les projets formulés à la première personne forment le mouvement du récit. | I.2 et II.2 |
 | Man Ray, *Peggy Guggenheim dans une robe de Paul Poiret*, 1924 | La pose, le regard et l’ombre concourent à l’autorité visuelle du portrait. | II.1 |
 | Zanele Muholi, *Phila I, Parktown, 2016*, 2016 | Cadrage, contraste et détournement d’accessoires construisent l’autoportrait. | II.2 |
@@ -242,7 +244,7 @@ L’œuvre d’art permet aux femmes de s’affirmer en leur donnant prise sur l
 ### Pièges à éviter
 
 > [!PIEGE]
-> Appuyez une analyse de Gentileschi sur les gestes, la composition et le traitement du sujet biblique. Ces éléments permettent de caractériser une décision de peintre à partir de l’œuvre.
+> La notice du document 4 (p. 7) décrit la version de Naples (1612–1613). La robe dorée et le bracelet de Judith permettent de reconnaître la version des Offices de Florence (vers 1620) sur la reproduction de la page 11. Appuyez une analyse de Gentileschi sur les gestes, la composition et le traitement du sujet biblique. Ces éléments permettent de caractériser une décision de peintre à partir de l’œuvre.
 
 > [!PIEGE]
 > Conservez le périmètre des chiffres de 1989. Le premier pourcentage concerne les artistes dans les sections d’art moderne considérées, le second les nus recensés. La différence entre les deux populations fait la force de la juxtaposition.
@@ -328,7 +330,7 @@ Le plan suit les pratiques d’étude, les conditions du séjour et les œuvres 
 
 ##### Solution
 
-- **III.1 — Passer de l’étude à une composition d’histoire ou de paysage.** David revient travailler à Rome pour *Le Serment des Horaces*, exposé au Salon de 1785. La distribution des figures entre trois arcades, la convergence des bras et la place des épées donnent au sujet romain la lisibilité d’un choix. Un siècle plus tôt, Claude Gellée a démontré la capacité du paysage à combiner des connaissances acquises à Rome avec un récit biblique. Dans *L’Embarquement de la reine de Saba* (1648), les lignes du port imaginaire organisent la profondeur jusqu’à l’horizon lumineux. La relation entre source et composition donne ici sa portée à l’apprentissage du peintre.
+- **III.1 — Passer de l’étude à une composition d’histoire ou de paysage.** David revient travailler à Rome pour *Le Serment des Horaces*, exposé au Salon de 1785. La distribution des figures entre trois arcades, la convergence des bras et la place des épées donnent au sujet romain la lisibilité d’un choix. Plus d’un siècle auparavant, Claude Gellée a démontré la capacité du paysage à combiner des connaissances acquises à Rome avec un récit biblique. Dans *L’Embarquement de la reine de Saba* (1648), les lignes du port imaginaire organisent la profondeur jusqu’à l’horizon lumineux. La relation entre source et composition donne ici sa portée à l’apprentissage du peintre.
 - **III.2 — Éprouver et transposer les effets d’un lieu.** Le *Pont de Narni* de Corot (1826), étude à l’huile sur papier, simplifie les masses de l’arche et du terrain pour saisir leur rapport sous la lumière. Comparez l’étude avec la composition développée à partir du site, présentée au Salon de 1827. Le travail d’après nature fournit des moyens à la peinture d’atelier. Pour étendre le raisonnement à la musique, mettez en relation le séjour de Berlioz après son prix de Rome en 1830 et *Harold en Italie* (1834). Dans la *Marche de pèlerins*, la superposition de la marche et de la présence individuelle de l’alto soliste permet de penser l’Italie comme une expérience mise en forme.
 - *Vers la conclusion.* Un séjour devient formateur quand les formes observées, les occasions professionnelles et les pratiques essayées se retrouvent dans des choix que l’on peut analyser dans les œuvres.
 
@@ -376,7 +378,7 @@ Du XVIIe au XIXe siècle, le voyage italien est déterminant par la concentratio
 
 ### Bilan
 
-Le raisonnement est réutilisable pour un autre foyer artistique. Partir de ce que les artistes peuvent observer, identifier les moyens qui leur permettent de séjourner et montrer ce qu’ils produisent ensuite donne une explication plus précise que la seule réputation du lieu. Les œuvres de Poussin, d’Ingres et de Corot constituent des repères pour comparer ces effets sur trois siècles.
+Le raisonnement est réutilisable pour un autre foyer artistique. Partir de ce que les artistes peuvent observer, identifier les moyens qui leur permettent de séjourner et montrer ce qu’ils produisent ensuite donne une explication plus précise que la seule réputation du lieu. Les œuvres de Poussin, de David, d’Ingres et de Corot constituent des repères pour comparer ces effets sur trois siècles.
 
 ## Bilan
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2024 — centres étrangers (code 24GENMATG11, durée 2 h 00, 100 points, 8 pages, annexe page 8 à rendre avec la copie). L'utilisation de la calculatrice avec mode examen actif (ou sans mémoire, « type collège ») est autorisée. Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix :
@@ -13,8 +15,6 @@
 - **Exercice 3 (20 points)** — un programme de calcul (partie A, script à compléter en annexe) et la fonction $g(x) = x^2 - x - 2$ (partie B : factorisation, équation produit nul, antécédents, représentation graphique) ;
 - **Exercice 4 (16 points)** — géométrie dans le plan : réciproque de Pythagore, trigonométrie, théorème de Thalès, homothétie ;
 - **Exercice 5 (24 points)** — un cône (chapeau de sorcier) : théorème de Pythagore, circonférence de la base, proportionnalité arc/angle pour le patron, volume du cône, réduction au milieu de la hauteur.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; certaines figures sont des images non lisibles (la roue de la Q3 de l'exercice 1, l'organigramme du programme de calcul, les trois graphiques de la partie B de l'exercice 3, les lignes 1 et 2 du script de l'annexe). Pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — questionnaire à choix multiple
 
@@ -53,14 +53,13 @@ $$\boxed{v \approx 84{,}2\ \text{km/h}}$$
 ### Q3
 #### Solution
 
-**Méthode.** Notons $n$ le nombre total de secteurs de la roue et $k$ le nombre de secteurs visibles portant le nombre 2. Chaque secteur ayant la même probabilité $\frac{1}{n}$ d'être désigné par la flèche :
+La roue compte 15 secteurs équiprobables, dont 8 portent déjà le nombre 2. En écrivant 2 dans le secteur effacé, on obtient 9 secteurs favorables. La probabilité cherchée vaut alors
 
-- si l'on écrit **2** dans le secteur effacé : $P(2) = \frac{k+1}{n}$ ;
-- si l'on écrit **1** (ou si l'on laisse le secteur vide) : $P(2) = \frac{k}{n}$.
+$$
+\frac{9}{15} = \frac{3}{5}.
+$$
 
-Il faut donc lire sur la figure si $\frac{k+1}{n} = \frac{3}{5}$ (réponse « oui, en écrivant le nombre 2 »), si $\frac{k}{n} = \frac{3}{5}$ (réponse « oui, en écrivant le nombre 1 » ou « oui, en laissant le secteur vide »), et sinon « ce n'est pas possible ».
-
-La roue étant une image non lisible dans l'extraction textuelle, les valeurs de $n$ et de $k$ ne sont pas déductibles du texte seul : la bonne réponse se lit sur le sujet original. Aucune valeur n'est inventée ici (limite signalée dans la revue).
+**Oui, en écrivant le nombre 2** (deuxième proposition).
 
 ### Q4
 #### Solution
@@ -141,7 +140,8 @@ $$
 \end{aligned}
 $$
 
-$$\boxed{280 = 2^3 \times 5 \times 7}
+$$
+\boxed{280 = 2^3 \times 5 \times 7}
 $$
 
 $$
@@ -152,7 +152,8 @@ $$
 \end{aligned}
 $$
 
-$$\boxed{350 = 2 \times 5^2 \times 7}
+$$
+\boxed{350 = 2 \times 5^2 \times 7}
 $$
 
 ### Q3a
@@ -177,7 +178,7 @@ donc après 2 800 s, Dominique a terminé 8 tours et se trouve **au départ du c
 ### Q3b
 #### Solution
 
-Camille et Dominique sont en même temps au départ de leur circuit aux instants qui sont des multiples communs de 280 et de 350. Le premier de ces instants est le PPCM :
+Le premier retour simultané de Camille et Dominique au départ correspond au plus petit multiple commun strictement positif (PPCM) de 280 et de 350. D'après la Q2, la décomposition de tout multiple positif de 280 contient déjà les facteurs $2^3$, $5$ et $7$. Pour obtenir aussi un multiple de 350, il faut et il suffit d'avoir au moins deux facteurs $5$ au total. On obtient donc
 
 $$
 \begin{aligned}
@@ -194,7 +195,7 @@ $$\boxed{\text{Il faut } 1\,400 \text{ secondes, soit } 23 \text{ min } 20 \text
 
 ## Exercice 3 (20 points) — programme de calcul et fonction $g$
 
-**Partie A — Le programme de calcul.** Le programme de calcul enchaîne les opérations : élever le nombre de départ au carré, soustraire le nombre de départ, soustraire 2 (programme confirmé par la question 1 et par la partie B).
+**Partie A — Le programme de calcul.** On soustrait 2 au nombre de départ dans la branche de gauche et on ajoute 1 à ce même nombre dans la branche de droite. On multiplie ensuite les deux résultats.
 
 ### Q1
 #### Solution
@@ -203,9 +204,9 @@ En choisissant 5 comme nombre de départ :
 
 $$
 \begin{aligned}
-5^2 &= 25\\
-25 - 5 &= 20\\
-20 - 2 &= 18
+5 - 2 &= 3\\
+5 + 1 &= 6\\
+3 \times 6 &= 18
 \end{aligned}
 $$
 
@@ -218,10 +219,9 @@ En choisissant $-\frac{3}{2}$ comme nombre de départ :
 
 $$
 \begin{aligned}
-\left(-\frac{3}{2}\right)^2 &= \frac{9}{4}\\
-\frac{9}{4} - \left(-\frac{3}{2}\right) &= \frac{9}{4} + \frac{3}{2}\\
-\frac{9}{4} + \frac{3}{2} &= \frac{15}{4}\\
-\frac{15}{4} - 2 &= \frac{7}{4}
+-\frac{3}{2} - 2 &= -\frac{7}{2}\\
+-\frac{3}{2} + 1 &= -\frac{1}{2}\\
+\left(-\frac{7}{2}\right) \times \left(-\frac{1}{2}\right) &= \frac{7}{4}
 \end{aligned}
 $$
 
@@ -230,15 +230,11 @@ $$\boxed{\text{Le résultat final est } \frac{7}{4}.}$$
 ### Q3
 #### Solution
 
-**Méthode.** Le script de l'annexe traduit le programme de calcul ligne par ligne : la ligne 1 lit le nombre de départ, la ligne 2 forme son carré, et les lignes 3, 4 et 5 (à compléter) traduisent les opérations restantes puis l'affichage : soustraire le nombre de départ, soustraire 2, afficher le résultat final. Avec des noms de variables usuels (si la ligne 1 stocke le nombre de départ dans `nombre` et la ligne 2 son carré dans `carre`) :
+Les lignes 3 à 5 du script Scratch se complètent ainsi.
 
-```python
-3   resultat = carre - nombre        # soustraire le nombre de depart
-4   resultat = resultat - 2           # soustraire 2
-5   print("Resultat final :", resultat)
-```
-
-Les lignes 1 et 2 de l'annexe étant des images non lisibles dans l'extraction textuelle, les noms exacts des variables se lisent sur le sujet original ; les opérations à écrire aux lignes 3, 4 et 5 sont celles ci-dessus (limite signalée dans la revue).
+- Ligne 3 — mettre `a` à `réponse - 2`.
+- Ligne 4 — mettre `b` à `réponse + 1`.
+- Ligne 5 — dire `a * b` pendant 2 secondes.
 
 **Partie B — La fonction $g$.** Soit $g$ la fonction définie par $g(x) = x^2 - x - 2$.
 
@@ -273,14 +269,12 @@ $$\boxed{\text{Les antécédents de 0 par } g \text{ sont } -1 \text{ et } 2.}$$
 ### Q3
 #### Solution
 
-**Méthode.** $g$ est une fonction polynôme du second degré de coefficient $a = 1 > 0$ : sa courbe représentative est une **parabole tournée vers le haut**. D'après la Q2, elle coupe l'axe des abscisses en $-1$ et $2$. Son sommet a pour abscisse $x = \frac{1}{2}$ et pour ordonnée $g\left(\frac{1}{2}\right) = -\frac{9}{4}$.
-
-Le graphique correspondant est donc **la parabole tournée vers le haut passant par les points d'abscisses $-1$ et $2$**. Les trois graphiques étant des images non lisibles dans l'extraction textuelle, le numéro du bon graphique se lit sur le sujet original à l'aide de ces critères (limite signalée dans la revue).
+Le **graphique 3** est le seul dont la courbe coupe l'axe des abscisses en $-1$ et en $2$, les deux antécédents de 0 trouvés à la Q2b.
 
 ### Q4
 #### Solution
 
-Le programme de calcul donne 0 comme résultat final lorsque $g(x) = 0$, c'est-à-dire d'après la Q2 :
+Pour un nombre de départ $x$, le programme multiplie $x-2$ par $x+1$. D'après la Q1, ce produit est égal à $g(x)$. Il est nul exactement pour les deux solutions trouvées à la Q2a.
 
 $$\boxed{x = -1 \text{ ou } x = 2}$$
 
@@ -335,7 +329,7 @@ $$\boxed{\widehat{ABE} \approx 53^\circ}$$
 ### Q3
 #### Solution
 
-Les points E, B, D sont alignés et (FD) ∥ (AB) : d'après le **théorème de Thalès** dans les triangles EAB et EFD :
+D'après la figure, $A \in [EF]$ et $B \in [ED]$. Comme $(AB) \parallel (FD)$, le **théorème de Thalès** appliqué aux triangles EAB et EFD donne
 
 $$
 \frac{FD}{AB} = \frac{ED}{EB}
@@ -420,25 +414,31 @@ $$\boxed{\text{Oui, les dimensions choisies sont adaptées au tour de tête de }
 ### Q3a
 #### Solution
 
-Le cercle de centre S et de rayon SM a pour longueur :
+Avec le rayon $SM$ arrondi à $31{,}3$ cm comme sur le patron, on obtient pour la longueur $L$ du cercle de centre S
 
 $$
 \begin{aligned}
-2\pi \times SM &\approx 2 \times \pi \times 31{,}3\\
-&\approx 196{,}67
+L &= 2 \times \pi \times 31{,}3\\
+&\approx 196{,}66\ \text{cm}
 \end{aligned}
 $$
 
-$$\boxed{\approx 196{,}7\ \text{cm}}$$
+$$\boxed{L \approx 196{,}7\ \text{cm}}$$
+
+L'arrondi demandé dépend du rayon indiqué sur le patron. Avec le rayon exact $\sqrt{981}$ cm, on obtiendrait $2\pi\sqrt{981} \approx 196{,}8$ cm au dixième.
 
 ### Q3b
 #### Solution
 
 Le cercle complet (angle au centre de 360°) a pour longueur d'arc le périmètre calculé en Q3a : on place **196,7** dans la colonne « 360 » du tableau de l'annexe :
 
-| Mesure de l'angle $\widehat{M'SM}$ (en degré) | 360 | … |
-|---|---|---|
-| Longueur de l'arc $M'M'$ (valeur arrondie au dixième de centimètre) | **196,7** | 56,5 |
+$$
+\begin{array}{l|c|c}
+\text{Mesure de l'angle } \widehat{M'SM}\ \text{(en degrés)} & 360 & \ldots\\
+\hline
+\text{Longueur de l'arc } M'M\ \text{(en cm)} & \boxed{196{,}7} & 56{,}5
+\end{array}
+$$
 
 ### Q3c
 #### Solution
@@ -447,7 +447,7 @@ La longueur d'un arc est proportionnelle à l'angle au centre : d'après le tabl
 
 $$
 \begin{aligned}
-\widehat{M'SM} &= 360 \times \frac{56{,}5}{196{,}7}\\
+\widehat{M'SM} &\approx 360^\circ \times \frac{56{,}5}{196{,}7}\\
 &\approx 103{,}4^\circ
 \end{aligned}
 $$
@@ -473,7 +473,7 @@ $$\boxed{V \approx 2545\ \text{cm}^3}$$
 ### Q2
 #### Solution
 
-Les bonbons atteignent le milieu de la hauteur : le cône occupé a une hauteur de 15 cm, soit la moitié de celle du chapeau. C'est un cône **semblable** au chapeau complet, de rapport de réduction :
+Les bonbons atteignent le milieu de la hauteur : le cône occupé a une hauteur de 15 cm, soit la moitié de celle du chapeau. La surface des bonbons étant parallèle à la base du chapeau, le petit cône est une **réduction** du cône initial. Le rapport de réduction vaut
 
 $$
 \begin{aligned}
@@ -499,9 +499,14 @@ $$\boxed{\text{L'estimation de Léo est correcte : les bonbons occupent } 12{,}5
 
 ## Bilan
 
-- **Exercice 1 (QCM)** : écriture scientifique (mantisse entre 1 et 10) : $0{,}193 \times 10^{-100} = 1{,}93 \times 10^{-101}$ ; vitesse moyenne $v = d/t$ après conversion en heures décimales ($5$ h $42$ min $= 5{,}7$ h) : $480/5{,}7 \approx 84{,}2$ km/h ; probabilité uniforme sur les secteurs de la roue (méthode donnée, figure image) ; médiane (10), moyenne ($\frac{57}{7}$), étendue (16) de la liste — le nombre 5 ne représente « rien de particulier » ; fraction d'un reste : $\frac{1}{3} \times \frac{4}{5} = \frac{4}{15}$.
+- **Exercice 1 (QCM)** : écriture scientifique $a \times 10^n$ (ici $1 \le a < 10$) avec $0{,}193 \times 10^{-100} = 1{,}93 \times 10^{-101}$.
+  La vitesse moyenne vaut $v = d/t$ après conversion en heures décimales (5 h 42 min = 5,7 h) : $480/5{,}7 \approx 84{,}2$ km/h.
+  Sur la roue, écrire 2 donne une probabilité de $9/15 = 3/5$.
+  Médiane (10), moyenne ($\frac{57}{7}$), étendue (16) de la liste — le nombre 5 ne représente « rien de particulier » ; fraction d'un reste : $\frac{1}{3} \times \frac{4}{5} = \frac{4}{15}$.
 - **Exercice 2** : durée d'un tour = exercices + repos (280 s et 350 s) ; décompositions $280 = 2^3 \times 5 \times 7$ et $350 = 2 \times 5^2 \times 7$ ; $2800 = 10 \times 280 = 8 \times 350$ (les deux sont au départ) ; premier rendez-vous au départ = PPCM$(280, 350) = 1400$ s $= 23$ min $20$ s.
-- **Exercice 3** : le programme de calcul correspond à $g(x) = x^2 - x - 2$ ; $g(5) = 18$ ; $g\left(-\frac{3}{2}\right) = \frac{7}{4}$ ; script : soustraire le nombre de départ, soustraire 2, afficher ; factorisation $(x-2)(x+1)$ ; équation produit nul : $x = -1$ ou $x = 2$ ; antécédents de 0 : $-1$ et $2$ ; parabole vers le haut, racines $-1$ et $2$, sommet $\left(\frac{1}{2}, -\frac{9}{4}\right)$ (graphique à identifier sur le sujet original).
+- **Exercice 3** : le programme de calcul correspond à $g(x) = x^2 - x - 2$ ; $g(5) = 18$ ; $g\left(-\frac{3}{2}\right) = \frac{7}{4}$.
+  Le script multiplie les deux résultats $x-2$ et $x+1$. Les antécédents de 0 sont $-1$ et $2$ (graphique 3).
 - **Exercice 4** : réciproque de Pythagore ($4{,}4^2 + 3{,}3^2 = 5{,}5^2$) → triangle rectangle en E ; $\cos\left(\widehat{ABE}\right) = \frac{3{,}3}{5{,}5} = 0{,}6$ → $\widehat{ABE} \approx 53^\circ$ ; Thalès : $\frac{FD}{AB} = \frac{ED}{EB} = 3$ → $FD = 16{,}5$ cm ; homothétie de centre E, rapport $k = 3$.
-- **Exercice 5** : Pythagore dans le cône : $MS = \sqrt{981} \approx 31{,}3$ cm ; circonférence de la base $18\pi \approx 56{,}5$ cm $> 56$ cm (chapeau adapté) ; cercle du patron : $2\pi \times 31{,}3 \approx 196{,}7$ cm ; angle du patron : $360 \times \frac{56{,}5}{196{,}7} \approx 103^\circ$ ; volume du cône : $\frac{1}{3}\pi R^2 h = 810\pi \approx 2545$ cm³ ; bonbons au milieu de la hauteur : volume multiplié par $\left(\frac{1}{2}\right)^3 = \frac{1}{8} = 12{,}5\% < 15\%$ (estimation de Léo correcte).
-- **Limites** : roue de la Q3 de l'exercice 1, organigramme de l'exercice 3, trois graphiques de la partie B, lignes 1–2 du script de l'annexe : images non lisibles dans l'extraction textuelle → méthode donnée, réponses déductibles du texte indiquées, aucune valeur inventée (voir la revue).
+- **Exercice 5** : Pythagore dans le cône : $MS = \sqrt{981} \approx 31{,}3$ cm ; circonférence de la base $18\pi \approx 56{,}5$ cm $> 56$ cm (chapeau adapté).
+  Avec le rayon arrondi du patron, $2\pi \times 31{,}3 \approx 196{,}7$ cm ; angle du patron : $360 \times \frac{56{,}5}{196{,}7} \approx 103^\circ$.
+  Le volume du cône vaut $\frac{1}{3}\pi R^2 h = 810\pi \approx 2545$ cm³ ; bonbons au milieu de la hauteur : volume multiplié par $\left(\frac{1}{2}\right)^3 = \frac{1}{8} = 12{,}5\% < 15\%$ (estimation de Léo correcte).

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve **Couverture minimale d’un graphe** est commune aux filières MP et MPI. En quatre heures, sans calculatrice, on cherche à choisir le moins possible de sommets de façon à toucher chaque arête. Le sujet compte **37 questions**. Le repère d’origine figure au début de chaque solution.
@@ -57,7 +59,7 @@ $$
 ### Q2
 
 > [!INDICATION]
-> Pour chaque famille, tracer les deux plus petits exemples utiles, puis donner un obstacle à une couverture de taille inférieure au budget.
+> Pour chaque famille, tracer les deux plus petits exemples utiles. Conjecturer une taille optimale, puis chercher pourquoi moins de sommets ne suffisent pas.
 
 > [!INDICATION]
 > Sur le chemin, grouper les sommets par paires consécutives. Sur le cycle, compter combien d’arêtes un sommet peut couvrir et reprendre le dessin selon la parité.
@@ -150,7 +152,7 @@ On peut exploiter l’absence de cycle de deux façons. On peut traiter une feui
 
 **Rappel de cours.** Un arbre non vide à $n$ sommets possède $n-1$ arêtes. La somme de ses degrés vaut donc $2(n-1)$, car chaque arête contribue à ses deux extrémités. Cette somme permet de borner le coût cumulé des parcours, même si un sommet particulier a beaucoup de voisins.
 
-On suppose qu’on peut énumérer les éléments de chaque ensemble `T[v]` en temps proportionnel à leur nombre, à un coût fixe près. On peut pour cela maintenir une liste des éléments avec la structure d’ensemble du sujet. La partie II est la seule où l’on travaille directement sur ce tableau de voisinages.
+On suppose qu’on peut énumérer les éléments de chaque ensemble `T[v]` en temps proportionnel à leur nombre, à un coût fixe près. Pour cela, on peut chaîner les entrées d’une structure d’ensemble à accès constant. Chaque entrée donne directement accès à son maillon dans une liste doublement chaînée, ce qui permet de le retirer en temps constant. La partie II est la seule où l’on travaille directement sur ce tableau de voisinages.
 
 ### Q6
 
@@ -628,7 +630,11 @@ Deux preuves distinctes seront utiles. L’équivalence se vérifie à chaque su
 
 #### Solution
 
-**V.1.** Calculons le noyau $(G',k')$ et posons $n'=|V(G')|$. Lorsque le seuil $f(k)$ se calcule en temps polynomial, **rejeter dès que $n'>f(k)$** est licite par contraposition de la condition (ii). Si ce test ne rejette pas l’instance, appliquer IV.1 à la sortie, équivalente à l’entrée par (i). Après traitement direct des budgets négatifs et des graphes d’au plus un sommet, (iii) donne
+**V.1.** Répondons d’abord NON si $k<0$ et OUI si $k\ge n$. Il reste le cas $0\le k<n$.
+
+Calculons le noyau $(G',k')$ et posons $n'=|V(G')|$. Si le seuil $f(k)$ se calcule en temps polynomial en $k$, **rejeter dès que $n'>f(k)$** coûte alors un temps polynomial en $n$ et est licite par contraposition de la condition (ii).
+
+Si ce test ne rejette pas l’instance, appliquer IV.1 à la sortie, équivalente à l’entrée par (i). Après traitement direct des budgets résiduels négatifs et des graphes d’au plus un sommet, (iii) donne
 
 $$
 (n')^{k'+2}\le f(k)^{k+2}

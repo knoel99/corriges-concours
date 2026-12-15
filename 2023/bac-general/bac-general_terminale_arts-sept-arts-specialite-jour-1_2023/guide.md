@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité arts du cirque du 20 mars 2023 dure 3 h 30. Le sujet compte six pages et les deux parties sont obligatoires, chacune sur 10 points. La calculatrice et le dictionnaire sont interdits. La première partie demande de discuter, à partir de Jacques Lecoq, l’idée que le ratage définit l’art clownesque. La seconde demande de proposer un court spectacle qui mobilise ce ressort, d’utiliser certains documents comme sources de création et d’expliciter le travail de mise en piste.
@@ -15,7 +17,7 @@ La difficulté de la première partie tient à l’articulation entre la maîtri
 ## Analyse du sujet
 
 > [!INDICATION]
-> Dans la phrase de Lecoq, recherchez ce qui se passe pour le clown et ce qui change pour celui qui le regarde. Quels mots de la consigne obligent à discuter cette proposition ?
+> Dans la citation de Lecoq, recherchez ce qui se passe pour le clown et ce qui change pour celui qui le regarde. Quels mots de la consigne obligent à discuter cette proposition ?
 
 > [!INDICATION]
 > Imaginez deux scènes où la même balle tombe. Dans la première, le jongleur recommence immédiatement. Dans la seconde, il marque un temps et regarde la salle. Qu’est-ce que chaque version donne à lire ?
@@ -24,7 +26,7 @@ La difficulté de la première partie tient à l’articulation entre la maîtri
 
 Le **ratage** suppose un but reconnaissable et un résultat qui s’en écarte. Le but peut être annoncé par un partenaire, rendu manifeste par un accessoire ou suggéré par une posture. Le clown qui prépare méticuleusement un lancer fait attendre une balle dans la cible. Un spectateur peut donc reconnaître le ratage avant même que l’interprète ait joué une réaction.
 
-Lecoq relie dans la même phrase l’échec du numéro, la position de supériorité du public et l’émotion ressentie. Cette supériorité peut être d’abord une avance sur la figure. Le public a compris ce qui vient de se produire tandis que le clown continue sa préparation ou salue déjà. L’interprète donne ensuite à voir le désir de garder contenance, avec un mouvement arrêté, un silence ou un regard. Ces choix font de la déconvenue une expérience dont le spectateur peut reconnaître quelque chose en lui-même.
+La première phrase de Lecoq place le spectateur en position de supériorité face au clown qui rate son numéro. La seconde précise que cet échec révèle la « nature humaine profonde » du clown et suscite à la fois l’émotion et le rire. Cette supériorité peut être d’abord une avance sur la figure. Le public a compris ce qui vient de se produire tandis que le clown continue sa préparation ou salue déjà. L’interprète donne ensuite à voir le désir de garder contenance, avec un mouvement arrêté, un silence ou un regard. Ces choix font de la déconvenue une expérience dont le spectateur peut reconnaître quelque chose en lui-même.
 
 Il faut aussi distinguer le **geste manqué dans la fiction du numéro** et le **bide éprouvé par l’interprète**. Dans le premier cas, une balle volontairement laissée au sol ou reprise au dernier moment peut produire un effet parfaitement maîtrisé. Dans le second, la salle accueille le jeu autrement que prévu. Le clown peut tenir le silence, reconnaître l’embarras et poursuivre à partir de ce qu’il entend. Dans les deux cas, l’intérêt se joue au moment où l’échec devient perceptible et reçoit une réponse, même muette.
 
@@ -48,7 +50,7 @@ Le premier membre de la question demande de montrer le travail qui transforme un
 
 ## Plan détaillé
 
-Le plan suit la transformation d’un geste. Il part de l’attente qui permet de reconnaître un échec, examine la composition qui le fait durer, puis montre comment la relation à la salle donne son sens à l’écart. Ce fil permet de faire dialoguer des documents de périodes et de supports différents.
+Le plan de l’essai demandé en **partie 1** suit la transformation d’un geste. Il part de l’attente qui permet de reconnaître un échec, examine la composition qui le fait durer, puis montre comment la relation à la salle donne son sens à l’écart. Ce fil permet de faire dialoguer des documents de périodes et de supports différents.
 
 ### Partie I — La piste rend l’échec reconnaissable
 
@@ -112,7 +114,7 @@ Les deux extraits du document 1 sont identifiés par leurs références dans le 
 
 #### Solution
 
-Au cirque, une balle qui tombe suffit à interrompre un numéro de jonglage. Si le jongleur salue pourtant avec une assurance triomphale, le public peut se mettre à rire de l’instant même où le numéro aurait dû s’arrêter. Dans *Le Corps poétique* (1997), Jacques Lecoq voit dans l’échec du clown un renversement qui place le spectateur en position de supériorité et lui fait éprouver, en même temps, la fragilité du personnage. Le ratage désigne ici l’écart entre le but que le clown donne à voir et le résultat qu’il obtient. Reste à comprendre comment cet écart peut faire la réussite du spectacle et jusqu’où il définit l’art clownesque. La piste rend d’abord l’échec sensible en promettant une prouesse. Le clown travaille ensuite cet échec jusqu’à en faire une action scénique. La relation qui se noue avec le public donne enfin au ratage sa portée et ses limites.
+Au cirque, une balle qui échappe au jongleur peut interrompre une figure. Si le jongleur salue pourtant avec une assurance triomphale, le public peut se mettre à rire au moment même où il s’attendait à le voir recommencer. Dans *Le Corps poétique* (1997), Jacques Lecoq voit dans l’échec du clown un renversement qui place le spectateur en position de supériorité et lui fait éprouver, en même temps, la fragilité du personnage. Le ratage désigne ici l’écart entre le but que le clown donne à voir et le résultat qu’il obtient. Reste à comprendre comment cet écart peut faire la réussite du spectacle et jusqu’où il définit l’art clownesque. La piste rend d’abord l’échec sensible en promettant une prouesse. Le clown travaille ensuite cet échec jusqu’à en faire une action scénique. La relation qui se noue avec le public donne enfin au ratage sa portée et ses limites.
 
 * * *
 
@@ -144,7 +146,7 @@ Je propose *La Cible*, un numéro d’environ cinq minutes pour une jongleuse cl
 
 **Réglage du geste et du regard.** En répétition, je commence par fixer le repère et la hauteur commune des lancers près de la cible. Je fais jouer une fois la démonstration et les trois essais sans le cérémonial du personnage pour ajuster la position de la table et du partenaire. Quand le mouvement est net, je compose le premier gag en distinguant quatre temps, du rattrapage au salut, puis à la présentation du gobelet et à l’ouverture de la main. Le deuxième essai reprend la position des mains au-dessus de la cible et ajoute le rythme propre au jonglage. Au dernier essai, les yeux de la jongleuse vont vers le maître de piste avant que la main de rattrapage s’ouvre. Cet ordre rend perceptible sa décision.
 
-**Essais devant des spectateurs.** Pour le premier ratage, je compare une version où la jongleuse ouvre aussitôt la main à une version où elle garde le salut jusqu’au geste du maître de piste. Je demande à quelques camarades de raconter le but compris à l’entrée, l’instant où ils ont vu le rattrapage et la raison pour laquelle, selon eux, le partenaire tend le gobelet à la fin. Si le rattrapage passe inaperçu, je le place un peu plus haut au-dessus du gobelet. S’il provoque déjà le rire, la jongleuse tient son salut le temps de la réaction. Je vérifie enfin depuis les côtés la visibilité des deux balles et de l’issue du dernier lancer. Si une balle tombe réellement, elle est reprise une fois immobile. Le regard vers le partenaire aide à revenir à l’essai en cours.
+**Essais devant des spectateurs.** Pour le premier ratage, je compare une version où la jongleuse regarde aussitôt sa main et l’ouvre à une version où elle garde le salut jusqu’au geste du maître de piste. Je demande à quelques camarades de raconter le but compris à l’entrée, l’instant où ils ont vu le rattrapage et la raison pour laquelle, selon eux, le partenaire tend le gobelet à la fin. Si le rattrapage passe inaperçu, je le place un peu plus haut au-dessus du gobelet. S’il provoque déjà le rire, la jongleuse tient son salut le temps de la réaction. Je vérifie enfin depuis les côtés la visibilité des deux balles et de l’issue du dernier lancer. Si une balle tombe réellement, elle est reprise une fois immobile. Le regard vers le partenaire aide à revenir à l’essai en cours.
 
 > [!METHODE]
 > Un emprunt au dossier devient un choix de création quand on peut nommer le détail observé, le geste qu’il inspire et l’effet à vérifier en répétition. Pour le document 3, cela revient ici à passer du costume de ballerine à une silhouette reconnaissable, puis à éprouver la durée pendant laquelle cette silhouette peut être maintenue dans le salut.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Ultra standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 « Concision et ambiguïté » est l'épreuve de quatre heures commune aux filières MP et MPI, sans calculatrice. Ses 34 questions portent sur le nombre de calculs acceptants d'un automate fini. Les deux premières parties étudient le passage au miroir et le test d'ambiguïté. Les deux dernières comparent les nombres d'états nécessaires pour reconnaître deux familles de langages.
@@ -374,7 +376,11 @@ Soit $q$ l'état commun aux coupures de $uv$ et $u'v'$. Le premier calcul part d
 
 La suite $s^r$ énumère les parties des $r$ premières lettres, chacune écrite dans l'ordre croissant. En effet, $s^0$ représente la partie vide. À l'étape $r$, les parties sans $\alpha_r$ sont suivies des mêmes parties augmentées de $\alpha_r$. Chacune apparaît une seule fois.
 
-Dans $s=s^n$, la comparaison de deux mots de la première moitié donne $M_{n-1}$. Si un seul des mots est dans la seconde moitié, $\alpha_n$ ne peut être commune et on retrouve le même bloc. Si les deux mots y sont, ils partagent $\alpha_n$. Notons $\mathbf 1_{n-1}$ la matrice carrée d'ordre $2^{n-1}$ dont tous les coefficients valent 1. On a alors
+Posons $m=2^{n-1}$ et notons $t=s^{n-1}$. Pour $0\le i<m$, on a $s_i=t_i$ et $s_{m+i}=t_i\cdot\alpha_n$.
+
+Fixons $0\le i,j<m$. Dans les blocs supérieur gauche, supérieur droit et inférieur gauche, on compare $t_i$ et $t_j$ avec la dernière lettre $\alpha_n$ ajoutée à au plus un des deux mots. Cet ajout ne change pas leurs lettres communes. Le coefficient à la position $(i,j)$ de chacun de ces blocs vaut donc $M_{n-1}[i,j]$.
+
+Dans le bloc inférieur droit, les deux mots contiennent $\alpha_n$, d'où $M_n[m+i,m+j]=1$. Notons $\mathbf 1_{n-1}$ la matrice carrée d'ordre $m$ dont tous les coefficients valent 1. On a alors
 
 $$
 \boxed{M_n=\begin{pmatrix}

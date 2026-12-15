@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'exosquelette lombaire Japet comporte deux ceintures et quatre actionneurs. Son but n'est pas d'augmenter la force musculaire : il doit **décharger la colonne tout en laissant l'utilisateur bouger**. Ces deux objectifs conduisent à dimensionner deux grandeurs différentes : la force d'assistance et la course des actionneurs. Sur le banc de mesure de l'effort, les extrémités d'un actionneur sont fixes, mais son mécanisme interne peut toujours comprimer un ressort. Cette distinction explique toute la partie dynamique.
@@ -17,8 +19,6 @@ L'exosquelette lombaire Japet comporte deux ceintures et quatre actionneurs. Son
 
 **Organisation des 4 h.** La partie III concentre l'essentiel des calculs. Il est utile de réserver du temps à la réduction des schémas-blocs, puis à la synthèse : quatre lignes argumentées sur un critère mesurable valent mieux qu'une conclusion générale sur la « stabilité ». Les Q14–Q15 et Q24–Q27 restent abordables indépendamment d'une difficulté rencontrée en mécanique. La calculatrice est autorisée.
 
-**Utilisation des figures.** Le texte fourni conserve les équations, le paramétrage géométrique et les constantes des programmes, mais pas tous les tracés. Pour les diagrammes et réponses temporelles, cherchons d'abord si l'équation permet de refaire le calcul. En revanche, aucun modèle ne permet de reconstituer trois **mesures** de pression à partir des seules graduations d'un axe.
-
 ## Partie I — Introduction
 
 **I.A et I.B — Présentation générale et pré-dimensionnement des quatre actionneurs.** La simulation biomécanique sert à choisir l'effort, et l'essai avec capteurs sert à estimer le soulagement réellement obtenu. Les ordonnées des deux expériences n'ont pas la même signification.
@@ -31,9 +31,14 @@ L'exosquelette lombaire Japet comporte deux ceintures et quatre actionneurs. Son
 
 L'abscisse de la figure 3 est la force $F_a$ exercée **par un seul actionneur**, les quatre actionneurs étant simultanément en service. Pour le disque $j$, le gain de pression obtenu en passant de 0 à $F_a$ est $P_j(0)-P_j(F_a)$. Il faut faire cette comparaison sur les deux disques, et pas seulement sur celui dont la pression initiale est la plus élevée.
 
-Le raisonnement justifiant le choix est le suivant : retenir un effort donnant déjà une décharge significative aux deux niveaux, sans augmenter la traction si le gain de pression supplémentaire ne le justifie pas. La valeur sélectionnée par le constructeur est **40 N par actionneur**. Cela correspond à une somme d'intensités de 160 N ; ce n'est pas une force de 40 N à répartir en quatre.
+Les lectures de la figure 3 donnent les valeurs approchées suivantes.
 
-Il faudrait les deux tracés pour situer le changement d'efficacité autour du point choisi. Une pression résiduelle, un pourcentage de baisse ou une pente au voisinage de 40 N ne sont pas lisibles dans l'extrait.
+| Disque | Pression à 0 N | Pression à 40 N par actionneur | Baisse relative |
+|---|---:|---:|---:|
+| L3–L4 | 0,53 MPa | 0,26 MPa | Environ 52 % |
+| L4–L5 | 0,49 MPa | 0,22 MPa | Environ 55 % |
+
+Au-delà de 40 N, la diminution ralentit sur les deux tracés. Jusqu'aux minima, le gain supplémentaire n'est plus que de l'ordre de $0{,}03$ MPa sur chaque disque, puis la pression remonte. **40 N par actionneur** donne donc l'essentiel du soulagement simulé. Les quatre actionneurs produisent ensemble une somme d'intensités de 160 N.
 
 **I.C — Validation expérimentale du pré-dimensionnement des quatre actionneurs linéaires.**
 
@@ -54,7 +59,15 @@ Elle vaut initialement 1. Il faut moyenner sur $[0{,}5\,;\,2]$ min : la durée u
 
 $$\boxed{d_j=100\left(1-\frac{1}{1{,}5}\int_{0{,}5}^{2} r_j(t)\,\mathrm dt\right)}.$$
 
-On applique le calcul une fois pour l'avant, une fois pour le milieu et une fois pour l'arrière. Sur un tracé presque horizontal, on estime directement la hauteur moyenne ; sur un tracé plus variable, on peut relever des ordonnées équidistantes et estimer l'intégrale par trapèzes. La légende et les graduations de la figure 4 ne suffisent pas à attribuer des valeurs aux trois positions. Une baisse de 25 à 50 %, **objectif** de la partie, correspondrait à des ordonnées moyennes comprises entre 0,75 et 0,50.
+Pour chaque tracé, on peut relever les ordonnées à intervalles réguliers et estimer l'intégrale par trapèzes. Les lectures de la figure 4 donnent les résultats approchés suivants.
+
+| Position du capteur | Pression normalisée moyenne | Diminution moyenne |
+|---|---:|---:|
+| Avant | 0,78 | 22 % |
+| Milieu | 0,53 | 47 % |
+| Arrière | 0,73 | 27 % |
+
+L'objectif indicatif de 25 à 50 % est atteint au milieu et à l'arrière. La baisse mesurée à l'avant est légèrement inférieure à 25 %.
 
 > [!PIEGE]
 > Les valeurs après 2 min mesurent la récupération après suppression de la traction. Les inclure dans la moyenne ferait porter le résultat sur un autre protocole.
@@ -74,7 +87,9 @@ La géométrie se traite dans le plan de la figure 7. Le point $C$ peut monter, 
 
 #### Solution
 
-Dans la base $(\vec x,\vec y)$ de la ceinture basse, $E$ a pour coordonnées $(a,0)$ et $C$ a pour coordonnées $(0,h)$. L'angle orienté de $\vec x$ vers $\vec x_3$ est $\varphi$. La fermeture géométrique s'écrit
+On utilise la base $(\vec x,\vec y)$ de la ceinture basse. Les coordonnées de $E$ sont $(a,0)$ et celles de $C$ sont $(0,h)$.
+
+L'angle orienté de $\vec x$ vers $\vec x_3$ est $\varphi$. La fermeture géométrique s'écrit
 
 $$\begin{aligned}
 \overrightarrow{ED}
@@ -243,7 +258,10 @@ $$\dot y-\lambda\frac{\mathrm{pas}}{2\pi}\omega_m=0.$$
 
 La conversion à retenir est donc
 
-$$\boxed{K_{\rm trans}=\lambda\frac{\mathrm{pas}}{2\pi},\qquad \dot y=K_{\rm trans}\omega_m}.$$
+$$\boxed{\begin{aligned}
+K_{\rm trans}&=\lambda\frac{\mathrm{pas}}{2\pi},\\
+\dot y&=K_{\rm trans}\omega_m.
+\end{aligned}}$$
 
 ### Q12
 > [!INDICATION]
@@ -273,7 +291,7 @@ $$\boxed{\ddot y+\frac{T K_{\rm trans}}{I_{\rm eq}}y=\frac{QK_{\rm trans}}{I_{\r
 
 Dans la forme canonique, le coefficient de $\dot y$ serait $2\xi\omega_n$ avec $\omega_n^2=T K_{\rm trans}/I_{\rm eq}>0$. Ce terme est absent : **$\xi=0$**.
 
-Pour un échelon $c_m=c_0$ et un départ au repos, la solution est $y(t)=(Q c_0/T)(1-\cos\omega_n t)$. Elle tourne périodiquement autour de la compression d'équilibre sans jamais s'y établir. Le rendement $\eta$ intervient sur l'amplitude de la sollicitation mais ne constitue pas un frottement visqueux dans l'équation obtenue. Cette conclusion concerne la **mécanique seule**, pas le système muni de ses boucles de commande.
+Pour un échelon $c_m=c_0$ et un départ au repos, la solution est $y(t)=(Q c_0/T)(1-\cos\omega_n t)$. Elle oscille autour de la compression d'équilibre sans jamais s'y établir. Le rendement $\eta$ intervient sur l'amplitude de la sollicitation mais ne constitue pas un frottement visqueux dans l'équation obtenue. Cette conclusion concerne la **mécanique seule**, pas le système muni de ses boucles de commande.
 
 **III.B — Étude de l'effort d'assistance nécessaire au soutien lombaire.**
 
@@ -351,9 +369,9 @@ Il s'agit d'une **valeur minimale** pour cette coupure, non de l'unique constant
 
 #### Solution
 
-Soit $A_{10}$ l'ordonnée en dB de la courbe de gain à la coupure souhaitée. La nouvelle ordonnée doit satisfaire $A_{10}+20\log_{10}K_i=0$. On a donc
+Sur le diagramme du haut de la figure 13, on lit $A_{10}\simeq79$ à $80\ \mathrm{dB}$ à la pulsation souhaitée de $10\ \mathrm{rad\,s^{-1}}$. La nouvelle ordonnée doit satisfaire $A_{10}+20\log_{10}K_i=0$. On a donc
 
-$$\boxed{K_i=10^{-A_{10}/20}}.$$
+$$\boxed{K_i=10^{-A_{10}/20}\simeq1\times10^{-4}}.$$
 
 On peut contrôler le sens de cette correction sans le graphique : un gain initial positif en dB à la pulsation visée appelle un $K_i$ inférieur à 1. On peut aussi calculer le résultat par le module complexe. À la pulsation $\omega_0$ :
 
@@ -363,7 +381,7 @@ En imposant le module unité et en utilisant la Q17, on trouve
 
 $$\boxed{\frac{K_iK_1K_3}{R I_{\rm eq}}=\omega_0\sin80^\circ\simeq9{,}85\ \mathrm{s^{-1}}}.$$
 
-C'est le **gain groupé** qui est ainsi déterminé. Le texte conserve les graduations mais pas le tracé de la figure 13, et ne donne pas les valeurs du gain moteur-modulateur et de l'inertie nécessaires pour isoler numériquement $K_i$.
+Ce calcul détermine le gain groupé. C'est la lecture de la figure 13 pour $K_i=1$ qui permet d'en déduire $K_i$ sans connaître séparément les paramètres du moteur.
 
 **III.B.3 — Simplification du modèle de connaissance.** Pour transformer les schémas-blocs, le moyen le plus sûr est d'introduire un nom pour le signal conservé, puis d'éliminer les autres signaux par les équations.
 
@@ -434,11 +452,15 @@ Le correcteur de force ne figure pas dans ce résultat : $G$ est précisément l
 > Le gain $K_{\rm cor}$ change la pulsation de coupure sans changer la phase à pulsation fixée. Traduire la marge minimale en phase à ne pas franchir à la coupure.
 
 > [!INDICATION]
-> Si le tracé de Bode manque, utiliser la fonction $G$ non simplifiée de la page 11 et le gain d'adaptation fourni plus loin dans le code. Vérifier séparément la marge de gain.
+> Utiliser la figure 16 pour régler la marge de phase, puis examiner si la courbe de phase atteint $-180^\circ$ à une pulsation finie.
 
 #### Solution
 
-Pour $K_{\rm cor}=1$ la boucle ouverte est $K_{10}G(p)$. Une marge de phase de $60^\circ$ correspond à une phase de $-120^\circ$ à la coupure. La procédure graphique est de chercher cette phase sur le diagramme du bas, puis de reporter la pulsation sur le diagramme du haut : le gain qu'il manque pour atteindre 0 dB est le gain maximal à ajouter.
+Pour $K_{\rm cor}=1$ la boucle ouverte est $K_{10}G(p)$. Une marge de phase de $60^\circ$ correspond à une phase de $-120^\circ$ à la coupure.
+
+On lit cette phase sur le diagramme du bas de la figure 16 vers $10\ \mathrm{rad\,s^{-1}}$. À la même pulsation, le diagramme du haut donne environ $-75{,}6\ \mathrm{dB}$. Pour relever le gain de $75{,}6\ \mathrm{dB}$, il faut donc choisir
+
+$$\boxed{K_{\rm cor,lim}\simeq 10^{75{,}6/20}\simeq6{,}0\times10^3\quad\text{(lecture graphique).}}$$
 
 Faisons le même calcul avec les coefficients de $G$. Posons $D(p)=a_0+a_1p+a_2p^2$ avec les coefficients donnés en III.B.3. La phase de boucle est celle de $G$ :
 
@@ -450,7 +472,7 @@ $$|G(\mathrm i\omega_*)|=\frac{1{,}2\times10^{-5}\sqrt{1+(\tau_i\omega_*)^2}}{\o
 
 Avec $K_{10}=0{,}0277$ (figure 19), le gain initial à cette pulsation est proche de $-75\ \mathrm{dB}$. La limite en gain naturel est
 
-$$\boxed{K_{\rm cor,lim}\simeq\frac{1}{1{,}77\times10^{-4}}\simeq5{,}65\times10^3}.$$
+$$K_{\rm cor,lim}\simeq\frac{1}{1{,}77\times10^{-4}}\simeq5{,}64\times10^3.$$
 
 Pour la marge de gain, on cherche un passage à $-180^\circ$. Or la partie réelle de $D(\mathrm i\omega)/(1+\mathrm i\tau_i\omega)$ est
 
@@ -471,7 +493,7 @@ Le tableau 5 impose à la fois un temps de réponse maximal et une **borne sur l
 
 Sur la réponse expérimentale de la figure 17, il faut examiner la **portion la plus raide**. Si la montée est une rampe, on choisit deux points éloignés sur sa partie rectiligne et on évalue $\Delta f/\Delta t$. Si la pente varie, c'est sa valeur maximale qu'il faut comparer à 100. Par exemple, parcourir 10 N en moins de $0{,}10\ \mathrm{s}$ montrerait nécessairement une infraction à la borne.
 
-La figure extraite ne conserve pas la rampe expérimentale. La limitation introduite ensuite est cohérente avec l'intention de représenter une montée réelle limitée, mais sa présence **dans le modèle suivant** ne démontre pas, à elle seule, le respect expérimental du critère.
+La courbe expérimentale en pointillés passe d'environ $12{,}3$ N à $36{,}5$ N entre $0{,}20$ s et $0{,}50$ s. Sur cette portion de la rampe, la pente moyenne est donc voisine de $81\ \mathrm{N\,s^{-1}}$, en dessous de 100 N/s. La montée réelle est compatible avec le critère à la précision du tracé. Une pente instantanée estimée sur deux points voisins serait très sensible aux irrégularités de mesure.
 
 **III.B.5 — Amélioration du modèle : mise en place d'une limitation en vitesse angulaire.** Une saturation agit sur un signal dans le domaine temporel. On conserve l'équation différentielle de la partie linéaire et on recalcule l'entrée de cette partie à partir de l'état courant.
 
@@ -549,11 +571,15 @@ Si la demande est comprise entre les bornes, elle est inchangée. Au-dessus de l
 > Relever une valeur finale, un maximum, un temps d'entrée **définitive** dans une bande, et une pente maximale. Quels critères du tableau 5 ne sont pas des lectures temporelles ?
 
 > [!INDICATION]
-> Pour refaire la simulation sans la figure, séparer la phase où la commande est saturée de celle où elle redevient proportionnelle à l'erreur. Au changement de régime, la force et sa dérivée sont continues.
+> Pour vérifier les lectures par le calcul, séparer la phase où la commande est saturée de celle où elle redevient proportionnelle à l'erreur. Au changement de régime, la force et sa dérivée sont continues.
 
 #### Solution
 
-Le gain sur l'erreur est $k=5400\times0{,}0277=149{,}58$. La commande est d'abord saturée à $1250\ \mathrm{rad\,s^{-1}}$. Durant cette phase, $v=\dot f$ vérifie $\dot v+18v=1{,}18\times1250$ et part de zéro. D'où
+Sur la figure 21, la force se stabilise vers 40 N après un pic d'environ $40{,}74$ N. Elle franchit 38 N vers $0{,}53$ s puis reste dans la bande à 5 %.
+
+Sur la rampe, elle monte d'environ 8 à 32,5 N entre 0,15 et 0,45 s, soit une pente voisine de $82\ \mathrm{N\,s^{-1}}$.
+
+Pour vérifier ces lectures, le gain sur l'erreur vaut $k=5400\times0{,}0277=149{,}58$. La commande est d'abord saturée à $1250\ \mathrm{rad\,s^{-1}}$. Durant cette phase, $v=\dot f$ vérifie $\dot v+18v=1{,}18\times1250$ et part de zéro. D'où
 
 $$\begin{aligned}
 v(t)&=v_L(1-\mathrm e^{-18t}),\\
@@ -600,40 +626,18 @@ Les oscillations suivantes sont trop petites pour déclencher à nouveau la satu
 
 La figure 23 distingue le commanditaire C (attendu), le laboratoire L (mesuré) et la simulation S (calculé). La figure 22 confronte S et L sur le même banc, pour quatre amplitudes de consigne. Le texte précise que **cet accord valide le modèle de connaissance**. Mais deux réponses pourraient être très proches l'une de l'autre et toutes deux trop lentes : **S–L ne suffit pas à valider la commande vis-à-vis des exigences.**
 
-Choisissons **l'écart S–C**. La commande est celle de la figure 18, avec les réglages de la figure 20. Le tableau 1 demande 40 N par actionneur, avec une flexibilité inférieure à 2,5 % ; le tableau 5 précise les exigences sur la réponse. Dans la configuration de précontrainte :
+Choisissons **l'écart S–C** en lisant les tracés continus de la figure 22, issus du modèle de la figure 11 équipé de la commande optimisée. Le tableau 1 fixe la traction nominale à 40 N par actionneur et le tableau 5 précise les performances attendues. Pour l'essai nominal, la force se stabilise à environ 40 N, sans dépassement visible, dans la bande $[39\,;\,41]$ N du tableau 1. L'erreur permanente est inférieure à $0{,}4$ N, la réponse entre définitivement dans la bande à 5 % vers $0{,}52$ s (contre 1 s au maximum) et sa pente de montée est d'environ $83\ \mathrm{N\,s^{-1}}$ (contre 100 N/s au maximum).
 
-- la force simulée s'établit à 40 N : la précision finale demandée est respectée ;
-- la force maximale simulée est proche de 40,73 N, inférieure aux 41 N autorisés en dépassement ;
-- le temps de réponse est d'environ 0,53 s contre une limite de 1 s ;
-- la plus grande pente est proche de 82 N/s contre une limite de 100 N/s.
+Les trois autres tracés simulés se stabilisent également au voisinage de leur consigne. Les dépassements relevés sur la figure 22 sont inférieurs à la limite de 2,5 %.
 
-Ces valeurs sont celles du calcul de la Q28. **La comparaison à C valide la commande au point de fonctionnement nominal**, sur le modèle dont la confrontation à L est donnée comme satisfaisante.
-
-Que peut-on étendre aux quatre essais ? Pour le vérifier sans inventer de lecture graphique, on peut faire varier la consigne dans la fonction de Cauchy de la Q27. Voici un calcul reproductible des pics du **modèle simplifié** :
-
-```python
-import numpy as np
-from scipy.integrate import odeint
-
-def pic(Fcons):
-    def cauchy(E, t):
-        demande = 5400.0 * 0.0277 * (Fcons - E[0])
-        wc = max(-1250.0, min(1250.0, demande))
-        return G(E, wc, t)
-
-    t = np.linspace(0.0, 2.0, 20001)
-    etats = odeint(cauchy, [0.0, 0.0], t)
-    return etats[:, 0].max()
-```
-
-| Consigne | Pic calculé | Dépassement relatif approximatif |
+| Consigne | Force maximale simulée lue sur la figure 22 | Dépassement relatif approximatif |
 |---:|---:|---:|
-| 10 N | 10,54 N | 5,4 % |
-| 20 N | 20,71 N | 3,6 % |
-| 30 N | 30,73 N | 2,4 % |
-| 40 N | 40,73 N | 1,8 % |
+| 10 N | 10,00 N | Aucun visible |
+| 20 N | 20,14 N | 0,7 % |
+| 30 N | 30,04 N | 0,1 % |
+| 40 N | Environ 40 N | Aucun visible |
 
-La saturation empêche d'obtenir les quatre réponses par simple changement d'échelle. Un dépassement inférieur à 1 N n'est pas nécessairement inférieur à 2,5 % de **chaque** consigne. Si l'on imposait cette dernière condition sur toute la série d'essais, on ne pourrait pas conclure à une conformité générale. Ces pics ne sont pas présentés comme des mesures sur la figure 22.
+La comparaison S–C **valide la commande pour la mise en précontrainte sur banc**. Au voisinage de l'équilibre, la limitation est inactive et le réglage $K_{\rm cor}=5400$ satisfait également les exigences de marges de la boucle linéaire vérifiées à la Q22.
 
 **IV.B — Étude du système perturbé.** La nouvelle entrée n'est pas appliquée au moteur. Elle agit directement sur la déformation qui détermine l'effort.
 
@@ -658,11 +662,13 @@ L'objectif est de passer de « l'actionneur établit 40 N sur un banc bloqué »
 
 #### Solution
 
-La légende situe la perturbation à $t=0{,}8\ \mathrm{s}$. **Avant cette date**, l'actionneur répond à l'échelon non perturbé ; pour le modèle précédent, il est déjà dans la bande de réponse à 5 %. **Pendant la variation de déplacement**, la compression totale change et la force reçoit la contribution directe $K_{\rm res}y_{\rm pert}$. Si la force devient trop grande, l'erreur de force devient négative et le moteur est commandé de façon à diminuer la compression qu'il produit lui-même ; si la force baisse, l'action correctrice est inverse.
+Sur la figure 26, l'actionneur atteint environ 40 N vers $0{,}6\ \mathrm{s}$. Sur la figure 25, le déplacement perturbateur croît en rampe de $0{,}8$ à $2{,}0\ \mathrm{s}$, puis reste constant. La force atteint brièvement environ $40{,}5$ N au départ de la rampe, se maintient près de 40 N pendant la rampe, puis passe par un minimum d'environ $39{,}4$ N à son arrêt avant de retrouver la consigne.
+
+La force reçoit la contribution directe $K_{\rm res}y_{\rm pert}$. Si la force devient trop grande, l'erreur de force devient négative et le moteur est commandé de façon à diminuer la compression qu'il produit lui-même. Si la force baisse, l'action correctrice est inverse.
 
 **Après stabilisation du déplacement**, sous réserve que la course et la commande permettent l'équilibre, le moteur peut compenser ce décalage de position. Sa vitesse finale est nulle. Pour que l'état du PI de vitesse soit constant, son erreur d'entrée doit être nulle, donc la consigne de vitesse doit également être nulle. La loi proportionnelle de force suivie de la saturation symétrique ne donne zéro que pour une erreur de force nulle. La valeur finale attendue est ainsi **40 N**, même si la position finale du mécanisme a changé.
 
-Pour juger la figure 26, il faudrait relever le minimum, le maximum et la durée de l'écart après $0{,}8\ \mathrm{s}$. Pour l'exigence Id1 du tableau 1, un écart de plus de 1 N à 40 N sortirait de la tolérance. Une valeur finale correcte ne garantit donc pas que l'assistance reste dans la tolérance **tout au long du mouvement**. Dans le texte disponible, ni le profil temporel de la figure 25 ni les excursions de la figure 26 ne sont lisibles : on peut expliquer le rejet attendu, pas certifier l'amplitude du transitoire simulé.
+Pour l'exigence Id1 du tableau 1, un écart de plus de 1 N à 40 N sortirait de la tolérance. Les deux excursions relevées restent inférieures à cette limite. **L'assistance est donc maintenue dans la bande $[39\,;\,41]$ N tout au long du mouvement simulé.**
 
 > [!PIEGE]
 > La borne sur la vitesse commandée au moteur borne la pente de force dans le modèle non perturbé de la Q28. Un déplacement extérieur qui varie rapidement agit aussi sur la force : il ne passe pas par ce limiteur de commande.

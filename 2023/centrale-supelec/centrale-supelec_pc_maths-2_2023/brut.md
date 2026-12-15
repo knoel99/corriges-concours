@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve dure quatre heures, calculatrice autorisée. Les 41 questions portent sur le calcul de sommes : séries entières et identités de coefficients en partie I, permutation de deux sommations en partie II, lois discrètes et premier retour à l'équilibre d'un jeu de pile ou face en partie III. On prend $n^0=1$ pour tout entier naturel $n$, conformément à l'évaluation du polynôme constant $X^0$.
@@ -74,9 +76,15 @@ Pour $0\le j\le k$, on calcule successivement les coefficients de la ligne d'ind
 
 ```python
 def alpha(k, j):
-    a = [1 if k == 0 else 0]
+    if k == 0:
+        a = [1]
+    else:
+        a = [0]
     for h in range(1, j + 1):
-        a.append(h**k - sum(binome(h, i) * a[i] for i in range(h)))
+        somme = 0
+        for i in range(0, h):
+            somme = somme + binome(h, i) * a[i]
+        a.append(h**k - somme)
     return a[j]
 ```
 
@@ -105,10 +113,14 @@ Dans le terme d'indice $j$ de Q9, le monôme de degré $j+h$ a pour coefficient 
 ```python
 def P(k):
     c = [0] * (k + 1)
-    for j in range(k + 1):
+    for j in range(0, k + 1):
         a = alpha(k, j)
-        for h in range(k - j + 1):
-            c[j + h] += a * (-1)**h * binome(k - j, h)
+        for h in range(0, k - j + 1):
+            terme = a * binome(k - j, h)
+            if h % 2 == 0:
+                c[j + h] = c[j + h] + terme
+            else:
+                c[j + h] = c[j + h] - terme
     return c
 ```
 
@@ -385,7 +397,7 @@ $$\boxed{\operatorname{Var}(Y)=\frac{1}{p^2}}.$$
 ### Q35
 #### Solution
 
-Notons $S_m=X_1+\cdots+X_m$. L'équilibre après $2n$ lancers s'écrit $A_n=\{S_{2n}=n\}$, ou encore $\{S_n+(X_{n+1}+\cdots+X_{2n})=n\}$. **$S_n$ seul, mentionné dans la question, ne suffit pas** : à premiers $n$ lancers identiques, les $n$ suivants peuvent réaliser ou non l'équilibre. Par indépendance, $S_{2n}$ suit la loi binomiale de paramètres $2n$ et $p$. D'où
+Notons $S_m=X_1+\cdots+X_m$. L'équilibre après $2n$ lancers s'écrit $A_n=\{S_{2n}=n\}$, ou encore $\{S_n+(X_{n+1}+\cdots+X_{2n})=n\}$. Une fois les $n$ premiers lancers fixés, les $n$ suivants peuvent donner un équilibre ou un déséquilibre. La variable $S_n$ seule, mentionnée dans la question, ne détermine donc pas $A_n$. Par indépendance, $S_{2n}$ suit la loi binomiale de paramètres $2n$ et $p$. D'où
 
 $$\boxed{\mathbb P(A_n)=\binom{2n}{n}(pq)^n}.$$
 

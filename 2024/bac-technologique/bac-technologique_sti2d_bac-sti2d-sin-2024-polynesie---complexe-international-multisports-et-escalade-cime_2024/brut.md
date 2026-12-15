@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’ingénierie, innovation et développement durable porte sur le Complexe International Multisports et Escalade (CIME), construit dans l’Aube. Elle dure quatre heures et comprend deux parties indépendantes à traiter sur des copies séparées. La partie commune (12 points, 2 h 30 indicatives) couvre le transport, la structure, la ventilation, le plancher lumineux et le réseau. La partie spécifique Systèmes d’information et numérique (8 points, 1 h 30 indicative) porte sur la régulation thermique et les alertes de maintenance par SMS.
@@ -60,8 +62,8 @@ Pour la délégation, on divise l’énergie primaire par kilomètre de la flott
 
 | Mode | Calcul par passager transporté | Consommation par passager et par kilomètre |
 |---|---:|---:|
-| Cars | $2e_{\mathrm{car}}/91$ | **$0{,}0700\ \mathrm{kWh_{ep}}$** |
-| Vans | $13\times 0{,}71/91$ | **$0{,}1014\ \mathrm{kWh_{ep}}$** |
+| Cars | $2e_{\mathrm{car}}/91$ | **$0{,}0700\ \mathrm{kWh_{ep}\cdot km^{-1}}$** |
+| Vans | $13\times 0{,}71/91$ | **$0{,}1014\ \mathrm{kWh_{ep}\cdot km^{-1}}$** |
 
 À pleine capacité, le chiffre du car serait de $e_{\mathrm{car}}/61$, soit $0{,}0522\ \mathrm{kWh_{ep}}$ par place et par kilomètre. Les vans roulent pleins dans le scénario étudié.
 
@@ -240,6 +242,8 @@ $$n_{\mathrm{blocs}}=\left\lceil\frac{P}{400\ \mathrm W}\right\rceil$$
 | Basket fauteuil | 258 | **82 560** | **52** | **2 064** | **6** |
 | Hand fauteuil | 217 | **69 440** | **44** | **1 736** | **5** |
 | Tennis fauteuil | 147 | **47 040** | **30** | **1 176** | **3** |
+
+Le DT8 limite aussi le courant de sortie à 16,5 A par bloc, soit $24\times16{,}5=396\ \mathrm W$. En divisant chaque puissance par 396 W et en arrondissant à l’entier supérieur, on retrouve **4, 6, 5 et 3 blocs**.
 
 ### Q4.3
 

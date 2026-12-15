@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 7 - Système PEP micro-centrale hydro-électrique - ITEC 2024 2024 · Corrigé
+# Bac technologique STI2D — 7 - Système PEP micro-centrale hydro-électrique - ITEC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -117,6 +119,8 @@ Le sommet du domaine de l'argent est très proche du seuil, légèrement en dess
 #### Solution
 
 On retient **un acier inoxydable d'une nuance garantissant au moins $300\ \mathrm{MPa}$ de limite élastique**. L'inox est adapté à l'environnement humide (Id 3) et le DTR10 lui attribue une empreinte de production primaire inférieure à celles des alliages d'aluminium, de nickel et de titane (Id 4). Les familles placées plus à gauche sur le diagramme demanderaient de justifier la résistance à la corrosion de la nuance ou de sa protection. Le diagramme renseigne l'empreinte par kilogramme de matériau.
+
+On lit par exemple environ 4 kg de CO₂ par kilogramme d'alliage de cuivre, contre 5,5 pour l'inox. Faute de données comparatives sur la corrosion, on ne peut pas garantir que l'inox minimise l'empreinte parmi les matériaux adaptés au milieu humide.
 
 La fermeture en $2{,}67\ \mathrm{s}$ satisfait l'Id 2. Pour l'Id 1, dans la position représentée au DTR1, la tige agit avec un bras de levier $d_A$ plus grand que celui $d_B$ de la biellette par rapport à C. L'équilibre des moments donne, pour les intensités,
 

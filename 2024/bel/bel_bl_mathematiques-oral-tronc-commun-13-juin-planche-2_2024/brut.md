@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Après 90 minutes de préparation, les candidats présentent les deux exercices dans l’ordre de leur choix. L’interrogation dure environ 30 minutes, dont 10 à 15 minutes recommandées pour l’exposé initial.
 
-L’exercice 1 (Q1 à Q4) porte sur la loi exponentielle, ses quantiles, une inégalité de probabilité et la loi d’une variable transformée. L’exercice 2 étudie la pente d’une droite de régression, d’abord sous des contraintes sur les coordonnées (Q5 et Q6), puis pour des points régulièrement espacés sur le cercle unité (Q7 à Q9).
+L’exercice 1 (Q1 à Q4) porte sur la loi exponentielle, ses quantiles, une inégalité de probabilité et la loi d’une variable transformée. L’exercice 2 étudie la pente d’une droite de régression, d’abord sous des contraintes sur les coordonnées (Q1a et Q1b), puis pour des points régulièrement espacés sur le cercle unité (Q2a à Q2c).
 
 ## Exercice 1 — Loi exponentielle
 
@@ -80,14 +82,16 @@ $$a=\frac{n\sum_k x_k y_k-\left(\sum_k x_k\right)\left(\sum_k y_k\right)}{n\sum_
 
 On note $D$ son dénominateur, supposé non nul.
 
-### Q5
+### Q1a
 #### Solution
 
-**(1a)** Puisque $\sum_k x_k=0$, le dénominateur se réduit à $n\sum_k x_k^2$. La somme des carrés est donc strictement positive et
+Puisque $\sum_k x_k=0$, le dénominateur se réduit à $n\sum_k x_k^2$. La somme des carrés est donc strictement positive et
 
 $$a=\frac{\sum_k x_k y_k}{\sum_k x_k^2}.$$
 
-Pour $x_k\ge 0$, l’ordonnée est comprise entre $x_k$ et $2x_k$. La multiplication par $x_k$ conserve le sens des inégalités. Pour $x_k<0$, l’ordonnée est comprise entre $2x_k$ et $x_k$. La multiplication par $x_k$ renverse alors les inégalités. Dans les deux cas,
+Pour $x_k\ge 0$, l’ordonnée est comprise entre $x_k$ et $2x_k$. La multiplication par $x_k$ conserve le sens des inégalités.
+
+Pour $x_k<0$, l’ordonnée est comprise entre $2x_k$ et $x_k$. La multiplication par $x_k$ renverse alors les inégalités. Dans les deux cas,
 
 $$x_k y_k\in[x_k^2,2x_k^2].$$
 
@@ -95,10 +99,10 @@ En sommant puis en divisant par $\sum_k x_k^2$, il vient
 
 $$\boxed{a\in[1,2]}.$$
 
-### Q6
+### Q1b
 #### Solution
 
-**(1b) Non.** Prenons $n-1$ fois le point $(1,2)$ et une fois le point $(2,2)$. L’ordonnée vaut le double de l’abscisse pour le premier point et lui est égale pour le second. Les contraintes sont donc satisfaites.
+**Non.** Prenons $n-1$ fois le point $(1,2)$ et une fois le point $(2,2)$. L’ordonnée vaut le double de l’abscisse pour le premier point et lui est égale pour le second. Les contraintes sont donc satisfaites.
 
 La somme des abscisses vaut $n+1$ et celle de leurs carrés vaut $n+3$. Le dénominateur $n(n+3)-(n+1)^2$ vaut donc $n-1$, strictement positif. Toutes les ordonnées valant 2, le numérateur $2n(n+1)-2n(n+1)$ est nul. Ainsi
 
@@ -106,10 +110,10 @@ $$\boxed{a=0}.$$
 
 Cette pente est hors de l’intervalle $[1,2]$.
 
-### Q7
+### Q2a
 #### Solution
 
-**(2a)** Posons $S=z+z^2+\cdots+z^n$ pour $z\in\mathbb C$. Dans la différence $zS-S$, les termes de degré 2 à $n$ s’annulent. Il reste
+Posons $S=z+z^2+\cdots+z^n$ pour $z\in\mathbb C$. Dans la différence $zS-S$, les termes de degré 2 à $n$ s’annulent. Il reste
 
 $$(z-1)S=z^{n+1}-z.$$
 
@@ -117,14 +121,14 @@ Pour $z\ne 1$, la division par $z-1$ donne
 
 $$\boxed{\sum_{k=1}^{n}z^k=\frac{z^{n+1}-z}{z-1}}.$$
 
-### Q8
+### Q2b
 #### Solution
 
-**(2b)** Posons $\theta_k=2k\pi/n$ et $\omega=e^{2i\pi/n}$. Par définition, $x_k=\cos\theta_k$ et $y_k=\sin\theta_k$. La formule d’Euler donne
+Posons $\theta_k=2k\pi/n$ et $\omega=e^{2i\pi/n}$. Par définition, $x_k=\cos\theta_k$ et $y_k=\sin\theta_k$. La formule d’Euler donne
 
 $$x_k+i y_k=\omega^k.$$
 
-Comme $n\ge 2$, on a $\omega\ne 1$. De plus, $\omega^n=1$, donc le numérateur de la formule de Q7 s’annule en $\omega$. On en déduit
+Comme $n\ge 2$, on a $\omega\ne 1$. De plus, $\omega^n=1$, donc le numérateur de la formule de Q2a s’annule en $\omega$. On en déduit
 
 $$\sum_k\omega^k=0.$$
 
@@ -132,14 +136,16 @@ En prenant la partie réelle, on trouve
 
 $$\boxed{\sum_k x_k=0}.$$
 
-### Q9
+### Q2c
 #### Solution
 
-**(2c)** D’après Q8, le dénominateur est $n\sum_k x_k^2$, strictement positif puisque $x_n=1$. Le numérateur se réduit à $n\sum_k x_k y_k$.
+D’après Q2b, le dénominateur est $n\sum_k x_k^2$, strictement positif puisque $x_n=1$. Le numérateur se réduit à $n\sum_k x_k y_k$.
 
-Le terme d’indice $n$ est nul car $y_n=0$. Pour les indices de 1 à $n-1$, les angles d’indices $k$ et $n-k$ ont pour somme $2\pi$. Ainsi $x_{n-k}=x_k$ et $y_{n-k}=-y_k$. Les produits correspondants s’annulent deux à deux. Si $n$ est pair, le terme d’indice $n/2$ est lui-même nul car $\sin\pi=0$.
+Le terme d’indice $n$ est nul car $y_n=0$.
 
-La somme des produits est donc nulle pour tout $n\ge 2$, d’où
+Pour les indices de 1 à $n-1$, considérons les angles d’indices $k$ et $n-k$. Leur somme vaut $2\pi$. Ainsi $x_{n-k}=x_k$ et $y_{n-k}=-y_k$. Les produits correspondants s’annulent deux à deux.
+
+Si $n$ est pair, le terme d’indice $n/2$ est lui-même nul car $\sin\pi=0$. La somme des produits est donc nulle pour tout $n\ge 2$, d’où
 
 $$\boxed{a=0}.$$
 

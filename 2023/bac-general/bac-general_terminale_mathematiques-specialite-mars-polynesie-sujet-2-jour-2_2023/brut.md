@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Elle comprend quatre exercices de cinq points sur les probabilités et les suites, la géométrie dans l’espace, l’étude de fonctions, puis les suites, le logarithme et l’algorithmique sous forme de vrai ou faux. La calculatrice en mode examen actif ou sans mémoire de type collège est autorisée. Toute réponse doit être justifiée, sauf mention contraire.

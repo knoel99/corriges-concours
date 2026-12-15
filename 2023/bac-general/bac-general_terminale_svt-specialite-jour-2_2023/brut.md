@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure 3 h 30. La calculatrice et le dictionnaire sont interdits. Les deux exercices sont obligatoires. Le premier, sur 7 points, demande un texte argumenté sur l’origine et le devenir des réserves de la graine. Le deuxième, sur 8 points, demande de reconstituer une évolution climatique à partir des sédiments du lac Salinas et de connaissances sur la datation et l’écologie des organismes.
@@ -16,13 +18,13 @@ L’épreuve du 21 mars 2023 dure 3 h 30. La calculatrice et le dictionnaire son
 
 Après la fécondation, l’ovule devient une graine qui contient une plantule et des réserves organiques. Ces réserves sont constituées sur la plante mère et alimentent ensuite la croissance de la plantule.
 
-Dans les feuilles de la plante mère, les chloroplastes captent l’énergie lumineuse grâce à leurs pigments chlorophylliens. L’eau prélevée par les racines arrive aux feuilles par le xylème et le dioxyde de carbone entre par les stomates. Lors de la photosynthèse, l’eau fournit le dioxygène libéré et le carbone du dioxyde de carbone est incorporé aux glucides. Le bilan simplifié exprime la production de glucose et de dioxygène.
+Dans les feuilles de la plante mère, les chloroplastes captent l’énergie lumineuse grâce à leurs pigments chlorophylliens. L’eau prélevée par les racines arrive aux feuilles par le xylème et le dioxyde de carbone entre par les stomates. Lors de la photosynthèse, la photolyse de l’eau libère du dioxygène. Grâce à l’énergie captée, le dioxyde de carbone est réduit et son carbone est incorporé aux glucides. Le bilan simplifié exprime la production de glucose et de dioxygène.
 
 $$
 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \xrightarrow{\text{lumière}} \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}
 $$
 
-Si une feuille préalablement placée à l’obscurité est partiellement masquée, puis éclairée, l’eau iodée révèle de l’amidon dans la zone éclairée après décoloration de la feuille. L’amidon formé dans cette zone témoigne d’une production de glucides grâce à la lumière.
+Si une feuille préalablement placée à l’obscurité est partiellement masquée, puis éclairée, l’eau iodée révèle de l’amidon uniquement dans la zone éclairée après décoloration de la feuille. L’amidon formé dans cette zone témoigne d’une production de glucides grâce à la lumière.
 
 Les sucres issus de la photosynthèse, transportés notamment sous forme de saccharose dans la sève élaborée du phloème, atteignent les graines en formation. Lorsqu’on fournit du dioxyde de carbone marqué à une seule feuille éclairée, on retrouve le marquage dans la matière organique des graines en croissance. Ce traçage met en évidence le transfert du carbone fixé par la feuille.
 

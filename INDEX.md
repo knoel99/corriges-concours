@@ -3635,50 +3635,59 @@
 | 2008 | ENS | MP | Allemand (LE2) | [md](2008/ens/ens_mp_allemand-le2_2008/brut.md) | [md](2008/ens/ens_mp_allemand-le2_2008/guide.md) |
 | 2009 | ENS | MP | Allemand (LE2) | [md](2009/ens/ens_mp_allemand-le2_2009/brut.md) | [md](2009/ens/ens_mp_allemand-le2_2009/guide.md) |
 | 2010 | ENS | MP | Allemand (LE2) | [md](2010/ens/ens_mp_allemand-le2_2010/brut.md) | [md](2010/ens/ens_mp_allemand-le2_2010/guide.md) |
+| 2005 | ENS | MP | Allemand (LV1) | [md](2005/ens/ens_mp_allemand-lv1_2005/brut.md) | [md](2005/ens/ens_mp_allemand-lv1_2005/guide.md) |
 | 2006 | ENS | MP | Allemand (LV1) | [md](2006/ens/ens_mp_allemand-lv1_2006/brut.md) | [md](2006/ens/ens_mp_allemand-lv1_2006/guide.md) |
 | 2007 | ENS | MP | Allemand (LV1) | [md](2007/ens/ens_mp_allemand-lv1_2007/brut.md) | [md](2007/ens/ens_mp_allemand-lv1_2007/guide.md) |
 | 2008 | ENS | MP | Allemand (LV1) | [md](2008/ens/ens_mp_allemand-lv1_2008/brut.md) | [md](2008/ens/ens_mp_allemand-lv1_2008/guide.md) |
 | 2009 | ENS | MP | Allemand (LV1) | [md](2009/ens/ens_mp_allemand-lv1_2009/brut.md) | [md](2009/ens/ens_mp_allemand-lv1_2009/guide.md) |
 | 2010 | ENS | MP | Allemand (LV1) | [md](2010/ens/ens_mp_allemand-lv1_2010/brut.md) | [md](2010/ens/ens_mp_allemand-lv1_2010/guide.md) |
 | 2011 | ENS | MP | Anglais (langue étrangère B) | [md](2011/ens/ens_mp_anglais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_anglais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Anglais (LE2) | [md](2005/ens/ens_mp_anglais-le2_2005/brut.md) | [md](2005/ens/ens_mp_anglais-le2_2005/guide.md) |
 | 2006 | ENS | MP | Anglais (LE2) | [md](2006/ens/ens_mp_anglais-le2_2006/brut.md) | [md](2006/ens/ens_mp_anglais-le2_2006/guide.md) |
 | 2007 | ENS | MP | Anglais (LE2) | [md](2007/ens/ens_mp_anglais-le2_2007/brut.md) | [md](2007/ens/ens_mp_anglais-le2_2007/guide.md) |
 | 2008 | ENS | MP | Anglais (LE2) | [md](2008/ens/ens_mp_anglais-le2_2008/brut.md) | [md](2008/ens/ens_mp_anglais-le2_2008/guide.md) |
 | 2009 | ENS | MP | Anglais (LE2) | [md](2009/ens/ens_mp_anglais-le2_2009/brut.md) | [md](2009/ens/ens_mp_anglais-le2_2009/guide.md) |
 | 2010 | ENS | MP | Anglais (LE2) | [md](2010/ens/ens_mp_anglais-le2_2010/brut.md) | [md](2010/ens/ens_mp_anglais-le2_2010/guide.md) |
+| 2005 | ENS | MP | Anglais (LV1) | [md](2005/ens/ens_mp_anglais-lv1_2005/brut.md) | [md](2005/ens/ens_mp_anglais-lv1_2005/guide.md) |
 | 2006 | ENS | MP | Anglais (LV1) | [md](2006/ens/ens_mp_anglais-lv1_2006/brut.md) | [md](2006/ens/ens_mp_anglais-lv1_2006/guide.md) |
 | 2007 | ENS | MP | Anglais (LV1) | [md](2007/ens/ens_mp_anglais-lv1_2007/brut.md) | [md](2007/ens/ens_mp_anglais-lv1_2007/guide.md) |
 | 2008 | ENS | MP | Anglais (LV1) | [md](2008/ens/ens_mp_anglais-lv1_2008/brut.md) | [md](2008/ens/ens_mp_anglais-lv1_2008/guide.md) |
 | 2009 | ENS | MP | Anglais (LV1) | [md](2009/ens/ens_mp_anglais-lv1_2009/brut.md) | [md](2009/ens/ens_mp_anglais-lv1_2009/guide.md) |
 | 2010 | ENS | MP | Anglais (LV1) | [md](2010/ens/ens_mp_anglais-lv1_2010/brut.md) | [md](2010/ens/ens_mp_anglais-lv1_2010/guide.md) |
 | 2011 | ENS | MP | Arabe (langue étrangère B) | [md](2011/ens/ens_mp_arabe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_arabe-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Arabe (LE2) | [md](2005/ens/ens_mp_arabe-le2_2005/brut.md) | [md](2005/ens/ens_mp_arabe-le2_2005/guide.md) |
 | 2006 | ENS | MP | Arabe (LE2) | [md](2006/ens/ens_mp_arabe-le2_2006/brut.md) | [md](2006/ens/ens_mp_arabe-le2_2006/guide.md) |
 | 2007 | ENS | MP | Arabe (LE2) | [md](2007/ens/ens_mp_arabe-le2_2007/brut.md) | [md](2007/ens/ens_mp_arabe-le2_2007/guide.md) |
 | 2008 | ENS | MP | Arabe (LE2) | [md](2008/ens/ens_mp_arabe-le2_2008/brut.md) | [md](2008/ens/ens_mp_arabe-le2_2008/guide.md) |
 | 2009 | ENS | MP | Arabe (LE2) | [md](2009/ens/ens_mp_arabe-le2_2009/brut.md) | [md](2009/ens/ens_mp_arabe-le2_2009/guide.md) |
 | 2010 | ENS | MP | Arabe (LE2) | [md](2010/ens/ens_mp_arabe-le2_2010/brut.md) | [md](2010/ens/ens_mp_arabe-le2_2010/guide.md) |
 | 2011 | ENS | MP | Chinois (langue étrangère B) | [md](2011/ens/ens_mp_chinois-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_chinois-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Chinois (LE2) | [md](2005/ens/ens_mp_chinois-le2_2005/brut.md) | [md](2005/ens/ens_mp_chinois-le2_2005/guide.md) |
 | 2006 | ENS | MP | Chinois (LE2) | [md](2006/ens/ens_mp_chinois-le2_2006/brut.md) | [md](2006/ens/ens_mp_chinois-le2_2006/guide.md) |
 | 2007 | ENS | MP | Chinois (LE2) | [md](2007/ens/ens_mp_chinois-le2_2007/brut.md) | [md](2007/ens/ens_mp_chinois-le2_2007/guide.md) |
 | 2008 | ENS | MP | Chinois (LE2) | [md](2008/ens/ens_mp_chinois-le2_2008/brut.md) | [md](2008/ens/ens_mp_chinois-le2_2008/guide.md) |
 | 2009 | ENS | MP | Chinois (LE2) | [md](2009/ens/ens_mp_chinois-le2_2009/brut.md) | [md](2009/ens/ens_mp_chinois-le2_2009/guide.md) |
 | 2010 | ENS | MP | Chinois (LE2) | [md](2010/ens/ens_mp_chinois-le2_2010/brut.md) | [md](2010/ens/ens_mp_chinois-le2_2010/guide.md) |
 | 2011 | ENS | MP | Espagnol (langue étrangère B) | [md](2011/ens/ens_mp_espagnol-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_espagnol-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Espagnol (LE2) | [md](2005/ens/ens_mp_espagnol-le2_2005/brut.md) | [md](2005/ens/ens_mp_espagnol-le2_2005/guide.md) |
 | 2006 | ENS | MP | Espagnol (LE2) | [md](2006/ens/ens_mp_espagnol-le2_2006/brut.md) | [md](2006/ens/ens_mp_espagnol-le2_2006/guide.md) |
 | 2007 | ENS | MP | Espagnol (LE2) | [md](2007/ens/ens_mp_espagnol-le2_2007/brut.md) | [md](2007/ens/ens_mp_espagnol-le2_2007/guide.md) |
 | 2008 | ENS | MP | Espagnol (LE2) | [md](2008/ens/ens_mp_espagnol-le2_2008/brut.md) | [md](2008/ens/ens_mp_espagnol-le2_2008/guide.md) |
 | 2009 | ENS | MP | Espagnol (LE2) | [md](2009/ens/ens_mp_espagnol-le2_2009/brut.md) | [md](2009/ens/ens_mp_espagnol-le2_2009/guide.md) |
 | 2010 | ENS | MP | Espagnol (LE2) | [md](2010/ens/ens_mp_espagnol-le2_2010/brut.md) | [md](2010/ens/ens_mp_espagnol-le2_2010/guide.md) |
+| 2005 | ENS | MP | Espagnol (LV1) | [md](2005/ens/ens_mp_espagnol-lv1_2005/brut.md) | [md](2005/ens/ens_mp_espagnol-lv1_2005/guide.md) |
 | 2006 | ENS | MP | Espagnol (LV1) | [md](2006/ens/ens_mp_espagnol-lv1_2006/brut.md) | [md](2006/ens/ens_mp_espagnol-lv1_2006/guide.md) |
 | 2007 | ENS | MP | Espagnol (LV1) | [md](2007/ens/ens_mp_espagnol-lv1_2007/brut.md) | [md](2007/ens/ens_mp_espagnol-lv1_2007/guide.md) |
 | 2008 | ENS | MP | Espagnol (LV1) | [md](2008/ens/ens_mp_espagnol-lv1_2008/brut.md) | [md](2008/ens/ens_mp_espagnol-lv1_2008/guide.md) |
 | 2009 | ENS | MP | Espagnol (LV1) | [md](2009/ens/ens_mp_espagnol-lv1_2009/brut.md) | [md](2009/ens/ens_mp_espagnol-lv1_2009/guide.md) |
 | 2010 | ENS | MP | Espagnol (LV1) | [md](2010/ens/ens_mp_espagnol-lv1_2010/brut.md) | [md](2010/ens/ens_mp_espagnol-lv1_2010/guide.md) |
+| 2005 | ENS | MP | Français | [md](2005/ens/ens_mp_francais_2005/brut.md) | [md](2005/ens/ens_mp_francais_2005/guide.md) |
 | 2006 | ENS | MP | Français | [md](2006/ens/ens_mp_francais_2006/brut.md) | [md](2006/ens/ens_mp_francais_2006/guide.md) |
 | 2007 | ENS | MP | Français | [md](2007/ens/ens_mp_francais_2007/brut.md) | [md](2007/ens/ens_mp_francais_2007/guide.md) |
 | 2008 | ENS | MP | Français | [md](2008/ens/ens_mp_francais_2008/brut.md) | [md](2008/ens/ens_mp_francais_2008/guide.md) |
 | 2009 | ENS | MP | Français | [md](2009/ens/ens_mp_francais_2009/brut.md) | [md](2009/ens/ens_mp_francais_2009/guide.md) |
 | 2010 | ENS | MP | Français | [md](2010/ens/ens_mp_francais_2010/brut.md) | [md](2010/ens/ens_mp_francais_2010/guide.md) |
+| 2005 | ENS | MP | Grec ancien (LE2) | [md](2005/ens/ens_mp_grec-ancien-le2_2005/brut.md) | [md](2005/ens/ens_mp_grec-ancien-le2_2005/guide.md) |
 | 2006 | ENS | MP | Grec ancien (LE2) | [md](2006/ens/ens_mp_grec-ancien-le2_2006/brut.md) | [md](2006/ens/ens_mp_grec-ancien-le2_2006/guide.md) |
 | 2007 | ENS | MP | Grec ancien (LE2) | [md](2007/ens/ens_mp_grec-ancien-le2_2007/brut.md) | [md](2007/ens/ens_mp_grec-ancien-le2_2007/guide.md) |
 | 2008 | ENS | MP | Grec ancien (LE2) | [md](2008/ens/ens_mp_grec-ancien-le2_2008/brut.md) | [md](2008/ens/ens_mp_grec-ancien-le2_2008/guide.md) |
@@ -3712,23 +3721,27 @@
 | 2009 | ENS | MP | Informatique | [md](2009/ens/ens_mp_informatique_2009/brut.md) | [md](2009/ens/ens_mp_informatique_2009/guide.md) |
 | 2010 | ENS | MP | Informatique | [md](2010/ens/ens_mp_informatique_2010/brut.md) | [md](2010/ens/ens_mp_informatique_2010/guide.md) |
 | 2011 | ENS | MP | Italien (langue étrangère B) | [md](2011/ens/ens_mp_italien-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_italien-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Italien (LE2) | [md](2005/ens/ens_mp_italien-le2_2005/brut.md) | [md](2005/ens/ens_mp_italien-le2_2005/guide.md) |
 | 2006 | ENS | MP | Italien (LE2) | [md](2006/ens/ens_mp_italien-le2_2006/brut.md) | [md](2006/ens/ens_mp_italien-le2_2006/guide.md) |
 | 2007 | ENS | MP | Italien (LE2) | [md](2007/ens/ens_mp_italien-le2_2007/brut.md) | [md](2007/ens/ens_mp_italien-le2_2007/guide.md) |
 | 2008 | ENS | MP | Italien (LE2) | [md](2008/ens/ens_mp_italien-le2_2008/brut.md) | [md](2008/ens/ens_mp_italien-le2_2008/guide.md) |
 | 2009 | ENS | MP | Italien (LE2) | [md](2009/ens/ens_mp_italien-le2_2009/brut.md) | [md](2009/ens/ens_mp_italien-le2_2009/guide.md) |
 | 2010 | ENS | MP | Italien (LE2) | [md](2010/ens/ens_mp_italien-le2_2010/brut.md) | [md](2010/ens/ens_mp_italien-le2_2010/guide.md) |
+| 2005 | ENS | MP | Italien (LV1) | [md](2005/ens/ens_mp_italien-lv1_2005/brut.md) | [md](2005/ens/ens_mp_italien-lv1_2005/guide.md) |
 | 2006 | ENS | MP | Italien (LV1) | [md](2006/ens/ens_mp_italien-lv1_2006/brut.md) | [md](2006/ens/ens_mp_italien-lv1_2006/guide.md) |
 | 2007 | ENS | MP | Italien (LV1) | [md](2007/ens/ens_mp_italien-lv1_2007/brut.md) | [md](2007/ens/ens_mp_italien-lv1_2007/guide.md) |
 | 2008 | ENS | MP | Italien (LV1) | [md](2008/ens/ens_mp_italien-lv1_2008/brut.md) | [md](2008/ens/ens_mp_italien-lv1_2008/guide.md) |
 | 2009 | ENS | MP | Italien (LV1) | [md](2009/ens/ens_mp_italien-lv1_2009/brut.md) | [md](2009/ens/ens_mp_italien-lv1_2009/guide.md) |
 | 2010 | ENS | MP | Italien (LV1) | [md](2010/ens/ens_mp_italien-lv1_2010/brut.md) | [md](2010/ens/ens_mp_italien-lv1_2010/guide.md) |
 | 2011 | ENS | MP | Japonais (langue étrangère B) | [md](2011/ens/ens_mp_japonais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_japonais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Japonais (LE2) | [md](2005/ens/ens_mp_japonais-le2_2005/brut.md) | [md](2005/ens/ens_mp_japonais-le2_2005/guide.md) |
 | 2006 | ENS | MP | Japonais (LE2) | [md](2006/ens/ens_mp_japonais-le2_2006/brut.md) | [md](2006/ens/ens_mp_japonais-le2_2006/guide.md) |
 | 2007 | ENS | MP | Japonais (LE2) | [md](2007/ens/ens_mp_japonais-le2_2007/brut.md) | [md](2007/ens/ens_mp_japonais-le2_2007/guide.md) |
 | 2008 | ENS | MP | Japonais (LE2) | [md](2008/ens/ens_mp_japonais-le2_2008/brut.md) | [md](2008/ens/ens_mp_japonais-le2_2008/guide.md) |
 | 2009 | ENS | MP | Japonais (LE2) | [md](2009/ens/ens_mp_japonais-le2_2009/brut.md) | [md](2009/ens/ens_mp_japonais-le2_2009/guide.md) |
 | 2010 | ENS | MP | Japonais (LE2) | [md](2010/ens/ens_mp_japonais-le2_2010/brut.md) | [md](2010/ens/ens_mp_japonais-le2_2010/guide.md) |
 | 2011 | ENS | MP | Latin (langue étrangère B) | [md](2011/ens/ens_mp_latin-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_latin-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Latin (LE2) | [md](2005/ens/ens_mp_latin-le2_2005/brut.md) | [md](2005/ens/ens_mp_latin-le2_2005/guide.md) |
 | 2006 | ENS | MP | Latin (LE2) | [md](2006/ens/ens_mp_latin-le2_2006/brut.md) | [md](2006/ens/ens_mp_latin-le2_2006/guide.md) |
 | 2007 | ENS | MP | Latin (LE2) | [md](2007/ens/ens_mp_latin-le2_2007/brut.md) | [md](2007/ens/ens_mp_latin-le2_2007/guide.md) |
 | 2008 | ENS | MP | Latin (LE2) | [md](2008/ens/ens_mp_latin-le2_2008/brut.md) | [md](2008/ens/ens_mp_latin-le2_2008/guide.md) |
@@ -3786,17 +3799,20 @@
 | 2009 | ENS | MP | Physique MPI | [md](2009/ens/ens_mp_physique-mpi_2009/brut.md) | [md](2009/ens/ens_mp_physique-mpi_2009/guide.md) |
 | 2010 | ENS | MP | Physique MPI | [md](2010/ens/ens_mp_physique-mpi_2010/brut.md) | [md](2010/ens/ens_mp_physique-mpi_2010/guide.md) |
 | 2011 | ENS | MP | Portugais (langue étrangère B) | [md](2011/ens/ens_mp_portugais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_portugais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Portugais (LE2) | [md](2005/ens/ens_mp_portugais-le2_2005/brut.md) | [md](2005/ens/ens_mp_portugais-le2_2005/guide.md) |
 | 2006 | ENS | MP | Portugais (LE2) | [md](2006/ens/ens_mp_portugais-le2_2006/brut.md) | [md](2006/ens/ens_mp_portugais-le2_2006/guide.md) |
 | 2007 | ENS | MP | Portugais (LE2) | [md](2007/ens/ens_mp_portugais-le2_2007/brut.md) | [md](2007/ens/ens_mp_portugais-le2_2007/guide.md) |
 | 2008 | ENS | MP | Portugais (LE2) | [md](2008/ens/ens_mp_portugais-le2_2008/brut.md) | [md](2008/ens/ens_mp_portugais-le2_2008/guide.md) |
 | 2009 | ENS | MP | Portugais (LE2) | [md](2009/ens/ens_mp_portugais-le2_2009/brut.md) | [md](2009/ens/ens_mp_portugais-le2_2009/guide.md) |
 | 2010 | ENS | MP | Portugais (LE2) | [md](2010/ens/ens_mp_portugais-le2_2010/brut.md) | [md](2010/ens/ens_mp_portugais-le2_2010/guide.md) |
 | 2011 | ENS | MP | Russe (langue étrangère B) | [md](2011/ens/ens_mp_russe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_mp_russe-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | MP | Russe (LE2) | [md](2005/ens/ens_mp_russe-le2_2005/brut.md) | [md](2005/ens/ens_mp_russe-le2_2005/guide.md) |
 | 2006 | ENS | MP | Russe (LE2) | [md](2006/ens/ens_mp_russe-le2_2006/brut.md) | [md](2006/ens/ens_mp_russe-le2_2006/guide.md) |
 | 2007 | ENS | MP | Russe (LE2) | [md](2007/ens/ens_mp_russe-le2_2007/brut.md) | [md](2007/ens/ens_mp_russe-le2_2007/guide.md) |
 | 2008 | ENS | MP | Russe (LE2) | [md](2008/ens/ens_mp_russe-le2_2008/brut.md) | [md](2008/ens/ens_mp_russe-le2_2008/guide.md) |
 | 2009 | ENS | MP | Russe (LE2) | [md](2009/ens/ens_mp_russe-le2_2009/brut.md) | [md](2009/ens/ens_mp_russe-le2_2009/guide.md) |
 | 2010 | ENS | MP | Russe (LE2) | [md](2010/ens/ens_mp_russe-le2_2010/brut.md) | [md](2010/ens/ens_mp_russe-le2_2010/guide.md) |
+| 2005 | ENS | MP | Russe (LV1) | [md](2005/ens/ens_mp_russe-lv1_2005/brut.md) | [md](2005/ens/ens_mp_russe-lv1_2005/guide.md) |
 | 2006 | ENS | MP | Russe (LV1) | [md](2006/ens/ens_mp_russe-lv1_2006/brut.md) | [md](2006/ens/ens_mp_russe-lv1_2006/guide.md) |
 | 2007 | ENS | MP | Russe (LV1) | [md](2007/ens/ens_mp_russe-lv1_2007/brut.md) | [md](2007/ens/ens_mp_russe-lv1_2007/guide.md) |
 | 2008 | ENS | MP | Russe (LV1) | [md](2008/ens/ens_mp_russe-lv1_2008/brut.md) | [md](2008/ens/ens_mp_russe-lv1_2008/guide.md) |
@@ -3806,28 +3822,33 @@
 | 2024 | ENS | MPI | Informatique fondamentale | [md](2024/ens/ens_mpi_informatique-fondamentale_2024/brut.md) | [md](2024/ens/ens_mpi_informatique-fondamentale_2024/guide.md) |
 | 2025 | ENS | MPI | Informatique fondamentale | [md](2025/ens/ens_mpi_informatique-fondamentale_2025/brut.md) | [md](2025/ens/ens_mpi_informatique-fondamentale_2025/guide.md) |
 | 2011 | ENS | PC | Allemand (langue étrangère B) | [md](2011/ens/ens_pc_allemand-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_allemand-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Allemand (LE2) | [md](2005/ens/ens_pc_allemand-le2_2005/brut.md) | [md](2005/ens/ens_pc_allemand-le2_2005/guide.md) |
 | 2006 | ENS | PC | Allemand (LE2) | [md](2006/ens/ens_pc_allemand-le2_2006/brut.md) | [md](2006/ens/ens_pc_allemand-le2_2006/guide.md) |
 | 2007 | ENS | PC | Allemand (LE2) | [md](2007/ens/ens_pc_allemand-le2_2007/brut.md) | [md](2007/ens/ens_pc_allemand-le2_2007/guide.md) |
 | 2008 | ENS | PC | Allemand (LE2) | [md](2008/ens/ens_pc_allemand-le2_2008/brut.md) | [md](2008/ens/ens_pc_allemand-le2_2008/guide.md) |
 | 2009 | ENS | PC | Allemand (LE2) | [md](2009/ens/ens_pc_allemand-le2_2009/brut.md) | [md](2009/ens/ens_pc_allemand-le2_2009/guide.md) |
 | 2010 | ENS | PC | Allemand (LE2) | [md](2010/ens/ens_pc_allemand-le2_2010/brut.md) | [md](2010/ens/ens_pc_allemand-le2_2010/guide.md) |
+| 2005 | ENS | PC | Allemand (LV1) | [md](2005/ens/ens_pc_allemand-lv1_2005/brut.md) | [md](2005/ens/ens_pc_allemand-lv1_2005/guide.md) |
 | 2006 | ENS | PC | Allemand (LV1) | [md](2006/ens/ens_pc_allemand-lv1_2006/brut.md) | [md](2006/ens/ens_pc_allemand-lv1_2006/guide.md) |
 | 2007 | ENS | PC | Allemand (LV1) | [md](2007/ens/ens_pc_allemand-lv1_2007/brut.md) | [md](2007/ens/ens_pc_allemand-lv1_2007/guide.md) |
 | 2008 | ENS | PC | Allemand (LV1) | [md](2008/ens/ens_pc_allemand-lv1_2008/brut.md) | [md](2008/ens/ens_pc_allemand-lv1_2008/guide.md) |
 | 2009 | ENS | PC | Allemand (LV1) | [md](2009/ens/ens_pc_allemand-lv1_2009/brut.md) | [md](2009/ens/ens_pc_allemand-lv1_2009/guide.md) |
 | 2010 | ENS | PC | Allemand (LV1) | [md](2010/ens/ens_pc_allemand-lv1_2010/brut.md) | [md](2010/ens/ens_pc_allemand-lv1_2010/guide.md) |
 | 2011 | ENS | PC | Anglais (langue étrangère B) | [md](2011/ens/ens_pc_anglais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_anglais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Anglais (LE2) | [md](2005/ens/ens_pc_anglais-le2_2005/brut.md) | [md](2005/ens/ens_pc_anglais-le2_2005/guide.md) |
 | 2006 | ENS | PC | Anglais (LE2) | [md](2006/ens/ens_pc_anglais-le2_2006/brut.md) | [md](2006/ens/ens_pc_anglais-le2_2006/guide.md) |
 | 2007 | ENS | PC | Anglais (LE2) | [md](2007/ens/ens_pc_anglais-le2_2007/brut.md) | [md](2007/ens/ens_pc_anglais-le2_2007/guide.md) |
 | 2008 | ENS | PC | Anglais (LE2) | [md](2008/ens/ens_pc_anglais-le2_2008/brut.md) | [md](2008/ens/ens_pc_anglais-le2_2008/guide.md) |
 | 2009 | ENS | PC | Anglais (LE2) | [md](2009/ens/ens_pc_anglais-le2_2009/brut.md) | [md](2009/ens/ens_pc_anglais-le2_2009/guide.md) |
 | 2010 | ENS | PC | Anglais (LE2) | [md](2010/ens/ens_pc_anglais-le2_2010/brut.md) | [md](2010/ens/ens_pc_anglais-le2_2010/guide.md) |
+| 2005 | ENS | PC | Anglais (LV1) | [md](2005/ens/ens_pc_anglais-lv1_2005/brut.md) | [md](2005/ens/ens_pc_anglais-lv1_2005/guide.md) |
 | 2006 | ENS | PC | Anglais (LV1) | [md](2006/ens/ens_pc_anglais-lv1_2006/brut.md) | [md](2006/ens/ens_pc_anglais-lv1_2006/guide.md) |
 | 2007 | ENS | PC | Anglais (LV1) | [md](2007/ens/ens_pc_anglais-lv1_2007/brut.md) | [md](2007/ens/ens_pc_anglais-lv1_2007/guide.md) |
 | 2008 | ENS | PC | Anglais (LV1) | [md](2008/ens/ens_pc_anglais-lv1_2008/brut.md) | [md](2008/ens/ens_pc_anglais-lv1_2008/guide.md) |
 | 2009 | ENS | PC | Anglais (LV1) | [md](2009/ens/ens_pc_anglais-lv1_2009/brut.md) | [md](2009/ens/ens_pc_anglais-lv1_2009/guide.md) |
 | 2010 | ENS | PC | Anglais (LV1) | [md](2010/ens/ens_pc_anglais-lv1_2010/brut.md) | [md](2010/ens/ens_pc_anglais-lv1_2010/guide.md) |
 | 2011 | ENS | PC | Arabe (langue étrangère B) | [md](2011/ens/ens_pc_arabe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_arabe-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Arabe (LE2) | [md](2005/ens/ens_pc_arabe-le2_2005/brut.md) | [md](2005/ens/ens_pc_arabe-le2_2005/guide.md) |
 | 2006 | ENS | PC | Arabe (LE2) | [md](2006/ens/ens_pc_arabe-le2_2006/brut.md) | [md](2006/ens/ens_pc_arabe-le2_2006/guide.md) |
 | 2007 | ENS | PC | Arabe (LE2) | [md](2007/ens/ens_pc_arabe-le2_2007/brut.md) | [md](2007/ens/ens_pc_arabe-le2_2007/guide.md) |
 | 2008 | ENS | PC | Arabe (LE2) | [md](2008/ens/ens_pc_arabe-le2_2008/brut.md) | [md](2008/ens/ens_pc_arabe-le2_2008/guide.md) |
@@ -3848,26 +3869,32 @@
 | 2009 | ENS | PC | Chimie | [md](2009/ens/ens_pc_chimie_2009/brut.md) | [md](2009/ens/ens_pc_chimie_2009/guide.md) |
 | 2010 | ENS | PC | Chimie | [md](2010/ens/ens_pc_chimie_2010/brut.md) | [md](2010/ens/ens_pc_chimie_2010/guide.md) |
 | 2011 | ENS | PC | Chinois (langue étrangère B) | [md](2011/ens/ens_pc_chinois-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_chinois-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Chinois (LE2) | [md](2005/ens/ens_pc_chinois-le2_2005/brut.md) | [md](2005/ens/ens_pc_chinois-le2_2005/guide.md) |
 | 2006 | ENS | PC | Chinois (LE2) | [md](2006/ens/ens_pc_chinois-le2_2006/brut.md) | [md](2006/ens/ens_pc_chinois-le2_2006/guide.md) |
 | 2007 | ENS | PC | Chinois (LE2) | [md](2007/ens/ens_pc_chinois-le2_2007/brut.md) | [md](2007/ens/ens_pc_chinois-le2_2007/guide.md) |
 | 2008 | ENS | PC | Chinois (LE2) | [md](2008/ens/ens_pc_chinois-le2_2008/brut.md) | [md](2008/ens/ens_pc_chinois-le2_2008/guide.md) |
 | 2009 | ENS | PC | Chinois (LE2) | [md](2009/ens/ens_pc_chinois-le2_2009/brut.md) | [md](2009/ens/ens_pc_chinois-le2_2009/guide.md) |
 | 2010 | ENS | PC | Chinois (LE2) | [md](2010/ens/ens_pc_chinois-le2_2010/brut.md) | [md](2010/ens/ens_pc_chinois-le2_2010/guide.md) |
 | 2011 | ENS | PC | Espagnol (langue étrangère B) | [md](2011/ens/ens_pc_espagnol-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_espagnol-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Espagnol (LE2) | [md](2005/ens/ens_pc_espagnol-le2_2005/brut.md) | [md](2005/ens/ens_pc_espagnol-le2_2005/guide.md) |
 | 2006 | ENS | PC | Espagnol (LE2) | [md](2006/ens/ens_pc_espagnol-le2_2006/brut.md) | [md](2006/ens/ens_pc_espagnol-le2_2006/guide.md) |
 | 2007 | ENS | PC | Espagnol (LE2) | [md](2007/ens/ens_pc_espagnol-le2_2007/brut.md) | [md](2007/ens/ens_pc_espagnol-le2_2007/guide.md) |
 | 2008 | ENS | PC | Espagnol (LE2) | [md](2008/ens/ens_pc_espagnol-le2_2008/brut.md) | [md](2008/ens/ens_pc_espagnol-le2_2008/guide.md) |
 | 2009 | ENS | PC | Espagnol (LE2) | [md](2009/ens/ens_pc_espagnol-le2_2009/brut.md) | [md](2009/ens/ens_pc_espagnol-le2_2009/guide.md) |
 | 2010 | ENS | PC | Espagnol (LE2) | [md](2010/ens/ens_pc_espagnol-le2_2010/brut.md) | [md](2010/ens/ens_pc_espagnol-le2_2010/guide.md) |
+| 2005 | ENS | PC | Espagnol (LV1) | [md](2005/ens/ens_pc_espagnol-lv1_2005/brut.md) | [md](2005/ens/ens_pc_espagnol-lv1_2005/guide.md) |
 | 2006 | ENS | PC | Espagnol (LV1) | [md](2006/ens/ens_pc_espagnol-lv1_2006/brut.md) | [md](2006/ens/ens_pc_espagnol-lv1_2006/guide.md) |
 | 2007 | ENS | PC | Espagnol (LV1) | [md](2007/ens/ens_pc_espagnol-lv1_2007/brut.md) | [md](2007/ens/ens_pc_espagnol-lv1_2007/guide.md) |
 | 2008 | ENS | PC | Espagnol (LV1) | [md](2008/ens/ens_pc_espagnol-lv1_2008/brut.md) | [md](2008/ens/ens_pc_espagnol-lv1_2008/guide.md) |
 | 2009 | ENS | PC | Espagnol (LV1) | [md](2009/ens/ens_pc_espagnol-lv1_2009/brut.md) | [md](2009/ens/ens_pc_espagnol-lv1_2009/guide.md) |
 | 2010 | ENS | PC | Espagnol (LV1) | [md](2010/ens/ens_pc_espagnol-lv1_2010/brut.md) | [md](2010/ens/ens_pc_espagnol-lv1_2010/guide.md) |
+| 2005 | ENS | PC | Français | [md](2005/ens/ens_pc_francais_2005/brut.md) | [md](2005/ens/ens_pc_francais_2005/guide.md) |
+| 2006 | ENS | PC | Français | [md](2006/ens/ens_pc_francais_2006/brut.md) | [md](2006/ens/ens_pc_francais_2006/guide.md) |
 | 2007 | ENS | PC | Français | [md](2007/ens/ens_pc_francais_2007/brut.md) | [md](2007/ens/ens_pc_francais_2007/guide.md) |
 | 2008 | ENS | PC | Français | [md](2008/ens/ens_pc_francais_2008/brut.md) | [md](2008/ens/ens_pc_francais_2008/guide.md) |
 | 2009 | ENS | PC | Français | [md](2009/ens/ens_pc_francais_2009/brut.md) | [md](2009/ens/ens_pc_francais_2009/guide.md) |
 | 2010 | ENS | PC | Français | [md](2010/ens/ens_pc_francais_2010/brut.md) | [md](2010/ens/ens_pc_francais_2010/guide.md) |
+| 2005 | ENS | PC | Grec ancien (LE2) | [md](2005/ens/ens_pc_grec-ancien-le2_2005/brut.md) | [md](2005/ens/ens_pc_grec-ancien-le2_2005/guide.md) |
 | 2006 | ENS | PC | Grec ancien (LE2) | [md](2006/ens/ens_pc_grec-ancien-le2_2006/brut.md) | [md](2006/ens/ens_pc_grec-ancien-le2_2006/guide.md) |
 | 2007 | ENS | PC | Grec ancien (LE2) | [md](2007/ens/ens_pc_grec-ancien-le2_2007/brut.md) | [md](2007/ens/ens_pc_grec-ancien-le2_2007/guide.md) |
 | 2008 | ENS | PC | Grec ancien (LE2) | [md](2008/ens/ens_pc_grec-ancien-le2_2008/brut.md) | [md](2008/ens/ens_pc_grec-ancien-le2_2008/guide.md) |
@@ -3882,22 +3909,32 @@
 | 2007 | ENS | PC | Informatique | [md](2007/ens/ens_pc_informatique_2007/brut.md) | [md](2007/ens/ens_pc_informatique_2007/guide.md) |
 | 2008 | ENS | PC | Informatique | [md](2008/ens/ens_pc_informatique_2008/brut.md) | [md](2008/ens/ens_pc_informatique_2008/guide.md) |
 | 2011 | ENS | PC | Italien (langue étrangère B) | [md](2011/ens/ens_pc_italien-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_italien-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Italien (LE2) | [md](2005/ens/ens_pc_italien-le2_2005/brut.md) | [md](2005/ens/ens_pc_italien-le2_2005/guide.md) |
 | 2006 | ENS | PC | Italien (LE2) | [md](2006/ens/ens_pc_italien-le2_2006/brut.md) | [md](2006/ens/ens_pc_italien-le2_2006/guide.md) |
 | 2007 | ENS | PC | Italien (LE2) | [md](2007/ens/ens_pc_italien-le2_2007/brut.md) | [md](2007/ens/ens_pc_italien-le2_2007/guide.md) |
 | 2008 | ENS | PC | Italien (LE2) | [md](2008/ens/ens_pc_italien-le2_2008/brut.md) | [md](2008/ens/ens_pc_italien-le2_2008/guide.md) |
 | 2009 | ENS | PC | Italien (LE2) | [md](2009/ens/ens_pc_italien-le2_2009/brut.md) | [md](2009/ens/ens_pc_italien-le2_2009/guide.md) |
 | 2010 | ENS | PC | Italien (LE2) | [md](2010/ens/ens_pc_italien-le2_2010/brut.md) | [md](2010/ens/ens_pc_italien-le2_2010/guide.md) |
+| 2005 | ENS | PC | Italien (LV1) | [md](2005/ens/ens_pc_italien-lv1_2005/brut.md) | [md](2005/ens/ens_pc_italien-lv1_2005/guide.md) |
 | 2006 | ENS | PC | Italien (LV1) | [md](2006/ens/ens_pc_italien-lv1_2006/brut.md) | [md](2006/ens/ens_pc_italien-lv1_2006/guide.md) |
 | 2007 | ENS | PC | Italien (LV1) | [md](2007/ens/ens_pc_italien-lv1_2007/brut.md) | [md](2007/ens/ens_pc_italien-lv1_2007/guide.md) |
 | 2008 | ENS | PC | Italien (LV1) | [md](2008/ens/ens_pc_italien-lv1_2008/brut.md) | [md](2008/ens/ens_pc_italien-lv1_2008/guide.md) |
 | 2009 | ENS | PC | Italien (LV1) | [md](2009/ens/ens_pc_italien-lv1_2009/brut.md) | [md](2009/ens/ens_pc_italien-lv1_2009/guide.md) |
 | 2010 | ENS | PC | Italien (LV1) | [md](2010/ens/ens_pc_italien-lv1_2010/brut.md) | [md](2010/ens/ens_pc_italien-lv1_2010/guide.md) |
 | 2011 | ENS | PC | Japonais (langue étrangère B) | [md](2011/ens/ens_pc_japonais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_japonais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Japonais (LE2) | [md](2005/ens/ens_pc_japonais-le2_2005/brut.md) | [md](2005/ens/ens_pc_japonais-le2_2005/guide.md) |
 | 2006 | ENS | PC | Japonais (LE2) | [md](2006/ens/ens_pc_japonais-le2_2006/brut.md) | [md](2006/ens/ens_pc_japonais-le2_2006/guide.md) |
 | 2007 | ENS | PC | Japonais (LE2) | [md](2007/ens/ens_pc_japonais-le2_2007/brut.md) | [md](2007/ens/ens_pc_japonais-le2_2007/guide.md) |
 | 2008 | ENS | PC | Japonais (LE2) | [md](2008/ens/ens_pc_japonais-le2_2008/brut.md) | [md](2008/ens/ens_pc_japonais-le2_2008/guide.md) |
 | 2009 | ENS | PC | Japonais (LE2) | [md](2009/ens/ens_pc_japonais-le2_2009/brut.md) | [md](2009/ens/ens_pc_japonais-le2_2009/guide.md) |
 | 2010 | ENS | PC | Japonais (LE2) | [md](2010/ens/ens_pc_japonais-le2_2010/brut.md) | [md](2010/ens/ens_pc_japonais-le2_2010/guide.md) |
+| 2011 | ENS | PC | Latin (langue étrangère B) | [md](2011/ens/ens_pc_latin-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_latin-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Latin (LE2) | [md](2005/ens/ens_pc_latin-le2_2005/brut.md) | [md](2005/ens/ens_pc_latin-le2_2005/guide.md) |
+| 2006 | ENS | PC | Latin (LE2) | [md](2006/ens/ens_pc_latin-le2_2006/brut.md) | [md](2006/ens/ens_pc_latin-le2_2006/guide.md) |
+| 2007 | ENS | PC | Latin (LE2) | [md](2007/ens/ens_pc_latin-le2_2007/brut.md) | [md](2007/ens/ens_pc_latin-le2_2007/guide.md) |
+| 2008 | ENS | PC | Latin (LE2) | [md](2008/ens/ens_pc_latin-le2_2008/brut.md) | [md](2008/ens/ens_pc_latin-le2_2008/guide.md) |
+| 2009 | ENS | PC | Latin (LE2) | [md](2009/ens/ens_pc_latin-le2_2009/brut.md) | [md](2009/ens/ens_pc_latin-le2_2009/guide.md) |
+| 2010 | ENS | PC | Latin (LE2) | [md](2010/ens/ens_pc_latin-le2_2010/brut.md) | [md](2010/ens/ens_pc_latin-le2_2010/guide.md) |
 | 2002 | ENS | PC | Mathématiques-informatique | [md](2002/ens/ens_pc_mathematiques-informatique_2002/brut.md) | [md](2002/ens/ens_pc_mathematiques-informatique_2002/guide.md) |
 | 2003 | ENS | PC | Mathématiques-informatique | [md](2003/ens/ens_pc_mathematiques-informatique_2003/brut.md) | [md](2003/ens/ens_pc_mathematiques-informatique_2003/guide.md) |
 | 2004 | ENS | PC | Mathématiques-informatique | [md](2004/ens/ens_pc_mathematiques-informatique_2004/brut.md) | [md](2004/ens/ens_pc_mathematiques-informatique_2004/guide.md) |
@@ -3932,6 +3969,26 @@
 | 2026 | ENS | PC | Physique-chimie | [md](2026/ens/ens_pc_physique-chimie_2026/brut.md) | [md](2026/ens/ens_pc_physique-chimie_2026/guide.md) |
 | 2009 | ENS | PC | Physique PC2 | [md](2009/ens/ens_pc_physique-pc2_2009/brut.md) | [md](2009/ens/ens_pc_physique-pc2_2009/guide.md) |
 | 2010 | ENS | PC | Physique PC2 | [md](2010/ens/ens_pc_physique-pc2_2010/brut.md) | [md](2010/ens/ens_pc_physique-pc2_2010/guide.md) |
+| 2011 | ENS | PC | Portugais (langue étrangère B) | [md](2011/ens/ens_pc_portugais-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_portugais-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Portugais (LE2) | [md](2005/ens/ens_pc_portugais-le2_2005/brut.md) | [md](2005/ens/ens_pc_portugais-le2_2005/guide.md) |
+| 2006 | ENS | PC | Portugais (LE2) | [md](2006/ens/ens_pc_portugais-le2_2006/brut.md) | [md](2006/ens/ens_pc_portugais-le2_2006/guide.md) |
+| 2007 | ENS | PC | Portugais (LE2) | [md](2007/ens/ens_pc_portugais-le2_2007/brut.md) | [md](2007/ens/ens_pc_portugais-le2_2007/guide.md) |
+| 2008 | ENS | PC | Portugais (LE2) | [md](2008/ens/ens_pc_portugais-le2_2008/brut.md) | [md](2008/ens/ens_pc_portugais-le2_2008/guide.md) |
+| 2009 | ENS | PC | Portugais (LE2) | [md](2009/ens/ens_pc_portugais-le2_2009/brut.md) | [md](2009/ens/ens_pc_portugais-le2_2009/guide.md) |
+| 2010 | ENS | PC | Portugais (LE2) | [md](2010/ens/ens_pc_portugais-le2_2010/brut.md) | [md](2010/ens/ens_pc_portugais-le2_2010/guide.md) |
+| 2011 | ENS | PC | Russe (langue étrangère B) | [md](2011/ens/ens_pc_russe-langue-etrangere-b_2011/brut.md) | [md](2011/ens/ens_pc_russe-langue-etrangere-b_2011/guide.md) |
+| 2005 | ENS | PC | Russe (LE2) | [md](2005/ens/ens_pc_russe-le2_2005/brut.md) | [md](2005/ens/ens_pc_russe-le2_2005/guide.md) |
+| 2006 | ENS | PC | Russe (LE2) | [md](2006/ens/ens_pc_russe-le2_2006/brut.md) | [md](2006/ens/ens_pc_russe-le2_2006/guide.md) |
+| 2007 | ENS | PC | Russe (LE2) | [md](2007/ens/ens_pc_russe-le2_2007/brut.md) | [md](2007/ens/ens_pc_russe-le2_2007/guide.md) |
+| 2008 | ENS | PC | Russe (LE2) | [md](2008/ens/ens_pc_russe-le2_2008/brut.md) | [md](2008/ens/ens_pc_russe-le2_2008/guide.md) |
+| 2009 | ENS | PC | Russe (LE2) | [md](2009/ens/ens_pc_russe-le2_2009/brut.md) | [md](2009/ens/ens_pc_russe-le2_2009/guide.md) |
+| 2010 | ENS | PC | Russe (LE2) | [md](2010/ens/ens_pc_russe-le2_2010/brut.md) | [md](2010/ens/ens_pc_russe-le2_2010/guide.md) |
+| 2005 | ENS | PC | Russe (LV1) | [md](2005/ens/ens_pc_russe-lv1_2005/brut.md) | [md](2005/ens/ens_pc_russe-lv1_2005/guide.md) |
+| 2006 | ENS | PC | Russe (LV1) | [md](2006/ens/ens_pc_russe-lv1_2006/brut.md) | [md](2006/ens/ens_pc_russe-lv1_2006/guide.md) |
+| 2007 | ENS | PC | Russe (LV1) | [md](2007/ens/ens_pc_russe-lv1_2007/brut.md) | [md](2007/ens/ens_pc_russe-lv1_2007/guide.md) |
+| 2008 | ENS | PC | Russe (LV1) | [md](2008/ens/ens_pc_russe-lv1_2008/brut.md) | [md](2008/ens/ens_pc_russe-lv1_2008/guide.md) |
+| 2009 | ENS | PC | Russe (LV1) | [md](2009/ens/ens_pc_russe-lv1_2009/brut.md) | [md](2009/ens/ens_pc_russe-lv1_2009/guide.md) |
+| 2010 | ENS | PC | Russe (LV1) | [md](2010/ens/ens_pc_russe-lv1_2010/brut.md) | [md](2010/ens/ens_pc_russe-lv1_2010/guide.md) |
 | 2017 | ENS | PSI | Physique U | [md](2017/ens/ens_psi_physique-u_2017/brut.md) | [md](2017/ens/ens_psi_physique-u_2017/guide.md) |
 | 2018 | ENS | PSI | Physique U | [md](2018/ens/ens_psi_physique-u_2018/brut.md) | [md](2018/ens/ens_psi_physique-u_2018/guide.md) |
 | 2019 | ENS | PSI | Physique U | [md](2019/ens/ens_psi_physique-u_2019/brut.md) | [md](2019/ens/ens_psi_physique-u_2019/guide.md) |

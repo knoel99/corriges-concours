@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 3 h 30 et comporte deux exercices obligatoires. Le premier demande un texte
@@ -24,8 +26,8 @@ organique et dans les interactions avec les animaux qui transportent le pollen o
 Les chlorophylles et les caroténoïdes sont présents dans les membranes des thylakoïdes des
 chloroplastes. Une chromatographie d’un extrait de feuille verte sépare des bandes vertes de
 chlorophylles et des bandes jaunes ou orangées de caroténoïdes. Les chlorophylles absorbent
-fortement dans le bleu et dans le rouge. Lorsqu’on éclaire une plante avec ces longueurs d’onde,
-le dégagement de dioxygène est plus important que sous lumière verte, à flux de photons comparable.
+fortement dans le bleu et dans le rouge. Pour un même faible flux de photons incidents, une feuille
+verte dégage généralement plus de dioxygène en lumière bleue ou rouge qu’en lumière verte.
 La concordance entre l’absorption et l’activité photosynthétique montre que la plante utilise
 l’énergie lumineuse captée par ses pigments.
 
@@ -43,9 +45,11 @@ notamment sous forme de saccharose, et alimentent la croissance des organes, don
 graines en développement.
 
 Dans les fleurs, les pigments des pétales participent au repérage des corolles par les insectes.
-Des anthocyanes donnent par exemple leur teinte à des fleurs roses ou pourpres de muflier. Des
-bourdons qui visitent ces fleurs se chargent de pollen au contact des anthères. Lors d’une visite
-suivante, le dépôt de grains de pollen sur un stigmate compatible assure la pollinisation. Un grain
+Des anthocyanes donnent par exemple leur teinte à des fleurs roses ou pourpres de muflier.
+Lors d’un essai en plein champ, à nombre égal de plants, les bourdons ont davantage visité les
+fleurs rouges, riches en anthocyanes, que les fleurs ivoire, dépourvues de ces pigments.
+Les bourdons se chargent de pollen au contact des anthères. Lors d’une visite suivante, le dépôt
+de grains de pollen sur un stigmate compatible assure la pollinisation. Un grain
 de pollen peut alors germer et former un tube qui achemine les gamètes mâles jusqu’à un ovule. Après
 fécondation, l’ovule donne une graine et l’ovaire se développe en fruit.
 
@@ -93,6 +97,11 @@ la stimulation électrique des neurones du plexus (EFS) provoque une hausse de l
 contraction. Cette réponse est nettement atténuée par l’atropine, qui bloque les récepteurs à
 l’acétylcholine des cellules musculaires lisses (doc. 3a). L’acétylcholine libérée par les neurones
 activés agit donc sur ces cellules et participe à leur contraction.
+
+L’arrivée de potentiels d’action aux terminaisons des neurones cholinergiques déclenche la
+libération d’acétylcholine. L’activité accrue du plexus et sa teneur plus élevée en acétylcholine
+(doc. 2b et 2c) suggèrent que les neurones pourraient en libérer davantage au voisinage des
+muscles lisses lors du stress.
 
 Dans le document 3b, le nombre de boulettes fécales émises en une heure passe, en valeur centrale,
 d’environ 6 à D0 à 12 à D4 chez les souris WAS. L’augmentation est significative. Chez les souris

@@ -4,13 +4,15 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session de septembre 2024 — sujet de Polynésie (code 24GENMATPO3, durée 2 h 00, barème sur 100 points, 7 pages dont l'annexe page 7 à rendre avec la copie). La calculatrice avec mode examen actif est autorisée, ainsi que la calculatrice « type collège ». Le sujet comporte **cinq exercices indépendants**, à traiter dans l'ordre de son choix :
 
 - **Exercice 1 (21 points)** — six questions indépendantes et courtes : divisibilité (décomposition en facteurs premiers), écriture scientifique, conversion d'unité de vitesse, équation produit nul, image par une fonction, théorème de Thalès ;
 - **Exercice 2 (20 points)** — statistiques sur les températures maximales $T_{\max}$ atteintes à Strasbourg le 25 juin de 2010 à 2018 : formule de tableur, moyenne, médiane, étendue d'une série élargie à 2019, probabilités sur 9 fiches ;
-- **Exercice 3 (17 points)** — trois triangles rectangles emboîtés de sommet commun O : trigonométrie dans le triangle rectangle, théorème de Pythagore, comparaison de triangles, agrandissement et aires ;
+- **Exercice 3 (17 points)** — trois triangles rectangles de sommet commun O : trigonométrie dans le triangle rectangle, théorème de Pythagore, comparaison de triangles, agrandissement et aires ;
 - **Exercice 4 (19 points)** — pentagone régulier DEFGH et transformations du plan : angle et angles supplémentaires, bloc de tracé « pentagone », identification de translation / symétrie centrale / rotation, homothétie (questions 2.a à 2.c sur l'annexe à rendre) ;
 - **Exercice 5 (23 points)** — vidange d'une piscine cylindrique (rayon 3,60 m, hauteur 1,50 m) par une pompe de débit 14,1 m³/h : volume du cylindre, volume restant, fonction affine $V(t)$, lectures graphiques.
 
@@ -18,11 +20,11 @@
 
 **Difficulté et gestion du temps** : 2 h pour 5 exercices, soit environ 20-25 min par exercice. L'exercice 1 est entièrement faisable rapidement (questions indépendantes, calculs directs) : ne pas s'y attarder plus de 15 min. L'exercice 5 est très guidé (les questions 1 à 3 préparent la lecture graphique de la question 4). **Questions abordables à ne pas manquer** : exercice 1 en entier, Q1-Q2 de l'exercice 3, Q1 de l'exercice 4, Q1-Q3 de l'exercice 5.
 
-**Limite de la source** : le sujet a été extrait en texte sans OCR. La feuille de calcul de l'exercice 2 et les programmes, copies d'écran et tableaux de l'annexe de l'exercice 4 sont des images non lisibles : pour ces questions, la méthode est donnée et la réponse déductible du texte est indiquée, sans inventer aucune valeur (limite détaillée dans la revue). Les figures des exercices 1, 3 et 5 fournissent dans le texte toutes les données utiles (exercice 5 : la fonction $V$ étant donnée, les lectures graphiques se retrouvent par le calcul).
-
 ## Exercice 1 (21 points)
 
-Cet exercice est une suite de six questions indépendantes, chacune sur une notion différente. **Rappel de cours** : un nombre est divisible par un entier $d$ si le reste de la division est nul ; avec la décomposition en facteurs premiers, il suffit que celle du nombre contienne celle de $d$. L'écriture scientifique d'un nombre est $a \times 10^n$ avec $1 \leq a < 10$. Pour convertir une vitesse, on convertit la distance et la durée séparément. Un produit est nul si et seulement si l'un de ses facteurs est nul. L'image de $x$ par $f$ est $f(x)$. Dans une configuration de Thalès ((AB) ∥ (ED), A, E, C alignés et B, D, C alignés), les triangles CAB et CED sont semblables et les rapports de longueurs homologues sont égaux.
+Cet exercice est une suite de six questions indépendantes, chacune sur une notion différente. **Rappel de cours** : un entier est divisible par un entier $d$ non nul si le reste de la division est nul ; avec la décomposition en facteurs premiers, il suffit que celle du nombre contienne celle de $d$.
+
+L'écriture scientifique d'un nombre positif non nul est $a \times 10^n$ avec $1 \leq a < 10$ et $n$ entier. Pour convertir une vitesse, on convertit la distance et la durée séparément. Un produit est nul si et seulement si l'un de ses facteurs est nul. L'image de $x$ par $f$ est $f(x)$. Dans une configuration de Thalès ((AB) ∥ (ED), A, E, C alignés et B, D, C alignés), les triangles CAB et CED sont semblables et les rapports de longueurs homologues sont égaux.
 
 ### Q1
 > [!INDICATION]
@@ -36,7 +38,7 @@ $21 = 3 \times 7$ : un nombre est divisible par 21 si et seulement si sa décomp
 
 $$21 = 3 \times 7$$
 
-- Nombre 1 : $2^2 \times 11 \times 2^3 = 2^5 \times 11$ — ni 3 ni 7 : **non divisible** ;
+- Nombre 1 : $2^2 \times 11 \times 23$ — ni 3 ni 7 : **non divisible** ;
 - Nombre 2 : $2^4 \times 3^4 \times 11$ — 3 présent, 7 absent : **non divisible** ;
 - Nombre 3 : $7^3 \times 13 \times 17$ — 7 présent, 3 absent : **non divisible** ;
 - Nombre 4 : $2 \times 3 \times 5 \times 7$ — 3 et 7 présents : **divisible** ;
@@ -45,21 +47,17 @@ $$21 = 3 \times 7$$
 $$\boxed{\text{Les nombres divisibles par 21 sont les nombres 4 et 5.}}$$
 
 > [!METHODE]
-> Pour tester la divisibilité par un nombre composé, décomposer ce nombre en facteurs premiers et vérifier la présence de chacun dans la décomposition du nombre étudié.
+> Pour tester la divisibilité par un nombre composé, le décomposer en facteurs premiers. Chaque facteur premier doit apparaître dans la décomposition du nombre étudié avec un exposant au moins aussi grand.
 
 ### Q2
 > [!INDICATION]
 > L'écriture scientifique $a \times 10^n$ a un seul chiffre non nul avant la virgule ; compter de combien de rangs la virgule doit être décalée vers la droite.
 
 #### Solution
-De 0,000 002 76 à 2,76, la virgule est décalée de 6 rangs vers la droite, donc l'exposant est $-6$ :
-
-$$0{,}000\,002\,76 = 2{,}76 \times 10^{-6}$$
-
 $$\boxed{2{,}76 \times 10^{-6}}$$
 
 > [!PIEGE]
-> Le signe de l'exposant est négatif quand le nombre est inférieur à 1 : autant de rangs de décalage que de zéros (plus un) avant le premier chiffre significatif.
+> Pour un nombre strictement compris entre 0 et 1, l'exposant est négatif. Ici, cinq zéros séparent la virgule du premier chiffre non nul, donc on décale la virgule de six rangs vers la droite.
 
 ### Q3
 > [!INDICATION]
@@ -84,13 +82,8 @@ $$\boxed{v = 44\,000\ \text{m/s}}$$
 #### Solution
 Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul :
 
-$$2x - 7 = 0$$
-
-$$3x + 1 = 0$$
-
-$$x = \frac{7}{2}$$
-
-$$x = -\frac{1}{3}$$
+- Si $2x - 7 = 0$, alors $x = \dfrac{7}{2}$.
+- Si $3x + 1 = 0$, alors $x = -\dfrac{1}{3}$.
 
 $$\boxed{S = \left\{-\dfrac{1}{3}\,;\,\dfrac{7}{2}\right\}}$$
 
@@ -124,7 +117,7 @@ Les points A, E, C sont alignés, les points B, D, C sont alignés, et (AB) ∥ 
 
 $$\frac{CA}{CE} = \frac{CB}{CD} = \frac{AB}{ED}$$
 
-On a $CB = CD + DB = 3 + 1 = 4$ cm, donc :
+D est entre B et C, donc $CB = CD + DB = 3 + 1 = 4$ cm. On en déduit le rapport suivant.
 
 $$\frac{AB}{DE} = \frac{CB}{CD}$$
 
@@ -133,13 +126,13 @@ $$DE = \frac{AB \times CD}{CB} = \frac{5 \times 3}{4}$$
 $$\boxed{DE = \frac{15}{4} = 3{,}75\ \text{cm}}$$
 
 > [!METHODE]
-> Thalès « papillon » : avec deux droites sécantes en C et deux parallèles (AB) et (ED), on a toujours $\dfrac{CA}{CE} = \dfrac{CB}{CD} = \dfrac{AB}{ED}$ ; penser à reconstituer les longueurs composées (ici $CB = CD + DB$).
+> Ici, les triangles CED et CAB sont emboîtés. Avec deux droites sécantes en C et deux parallèles (AB) et (ED), on a toujours $\dfrac{CA}{CE} = \dfrac{CB}{CD} = \dfrac{AB}{ED}$. Penser à reconstituer les longueurs composées (ici $CB = CD + DB$).
 
 ## Exercice 2 (20 points)
 
-Cet exercice est une étude statistique complète sur une série de 9 températures. **Rappel de cours** : la moyenne est la somme des valeurs divisée par l'effectif ; dans un tableur, la fonction `MOYENNE(plage)` effectue ce calcul. La médiane d'une série de 9 valeurs triées par ordre croissant est la 5e valeur : elle partage la série en deux groupes de 4. L'étendue est max − min. Si on tire une fiche au hasard parmi 9 fiches équiprobables, la probabilité d'un événement est (nombre de cas favorables)/9.
+Cet exercice est une étude statistique complète sur une série de 9 températures. **Rappel de cours** : la moyenne est la somme des valeurs divisée par l'effectif ; dans un tableur, la fonction `MOYENNE(plage)` effectue ce calcul. La médiane d'une série de 9 valeurs triées par ordre croissant est la 5e valeur : quatre valeurs la précèdent et quatre la suivent. L'étendue est max − min. Si on tire une fiche au hasard parmi 9 fiches équiprobables, la probabilité d'un événement est (nombre de cas favorables)/9.
 
-**Note sur la source** : le tableau des températures est une capture d'écran (image) dans le sujet extrait en texte. Les méthodes sont données ci-dessous ; les effectifs et valeurs numériques se lisent directement sur le tableau du sujet original (voir revue).
+De 2010 à 2018, les températures maximales relevées à Strasbourg le 25 juin sont, dans l'ordre, 29 °C, 23,1 °C, 22,6 °C, 17,4 °C, 23,4 °C, 25,7 °C, 25,2 °C, 26 °C et 24 °C.
 
 ### Q1
 > [!INDICATION]
@@ -149,13 +142,7 @@ Cet exercice est une étude statistique complète sur une série de 9 températu
 > La série comporte 9 températures (2010 à 2018) : la plage doit couvrir exactement ces 9 cellules.
 
 #### Solution
-La moyenne d'une série s'obtient dans un tableur avec la fonction `MOYENNE`, appliquée à la plage des neuf cellules contenant les températures. Dans la cellule B4, on saisit donc :
-
-`=MOYENNE(` suivi de la plage des 9 cellules des températures, `)`
-
-par exemple `=MOYENNE(B1:B9)` si les températures occupent les cellules B1 à B9 en colonne. L'essentiel est que la plage couvre exactement les neuf valeurs de la série.
-
-$$\boxed{\texttt{=MOYENNE(plage des 9 cellules des températures)}}$$
+Les neuf températures occupent les cellules B2 à J2. Dans la cellule B4, on saisit **`=MOYENNE(B2:J2)`**.
 
 > [!PIEGE]
 > Ne pas inclure dans la plage la cellule qui contiendra la moyenne (référence circulaire) ni les cellules d'en-tête : seules les 9 cellules de températures.
@@ -165,11 +152,7 @@ $$\boxed{\texttt{=MOYENNE(plage des 9 cellules des températures)}}$$
 > La moyenne se calcule à la main par somme des 9 valeurs divisée par 9 ; quel arrondi demande l'énoncé ?
 
 #### Solution
-La moyenne se calcule en additionnant les neuf températures du tableau et en divisant par l'effectif 9, puis on arrondit au degré Celsius près :
-
-$$\bar{T} = \frac{T_{2010} + T_{2011} + \dots + T_{2018}}{9}$$
-
-**Valeur approchée au degré Celsius près** : on lit les neuf valeurs sur la feuille de calcul, on effectue le calcul ci-dessus et on arrondit à l'entier le plus proche (les valeurs chiffrées figurent sur la capture d'écran du sujet, image non lisible en texte — voir revue).
+La moyenne des neuf températures, arrondie au degré près, est de **24 °C**.
 
 ### Q3
 > [!INDICATION]
@@ -178,27 +161,25 @@ $$\bar{T} = \frac{T_{2010} + T_{2011} + \dots + T_{2018}}{9}$$
 #### Solution
 On trie les neuf températures par ordre croissant : la médiane est la 5e valeur de cette série triée.
 
-**Interprétation** : 4 des 9 années ont une température maximale inférieure ou égale à la médiane, et 4 ont une température maximale supérieure ou égale à la médiane. La médiane est donc la température maximale atteinte le 25 juin « une année sur deux » : c'est la valeur centrale de la série.
+La médiane indiquée en B5 est **24 °C**. Sur les neuf années, la température maximale du 25 juin a été strictement inférieure à 24 °C quatre fois, égale à 24 °C une fois et strictement supérieure à 24 °C quatre fois.
 
 > [!METHODE]
-> Interpréter une médiane : « la moitié des observations sont en dessous, la moitié au-dessus » — ici, 4 années sur 9 de part et d'autre de la 5e valeur.
+> Au moins la moitié des valeurs sont inférieures ou égales à la médiane et au moins la moitié lui sont supérieures ou égales. Ici, on compte cinq années sur neuf dans chaque groupe, car l'année 2018 appartient aux deux.
 
 ### Q4
 > [!INDICATION]
 > Rappeler la définition de l'étendue. La série 2010-2019 ajoute une seule valeur à la série 2010-2018 : que peut être cette valeur pour que l'étendue vaille 18,5 °C ?
 
 > [!INDICATION]
-> Noter m le min et M le max de 2010-2018. Discuter selon que T2019 devient le nouveau maximum ou le nouveau minimum.
+> Repérer le minimum et le maximum de 2010 à 2018. Examiner les deux cas où $T_{2019}$ devient le nouveau maximum ou le nouveau minimum.
 
 #### Solution
-L'étendue d'une série est : étendue = (valeur maximale) − (valeur minimale). Notons $m$ le minimum et $M$ le maximum des températures de 2010 à 2018 (lus sur le tableau). La série 2010-2019 a pour étendue 18,5 °C. Deux cas :
+De 2010 à 2018, le minimum est de 17,4 °C et le maximum de 29 °C. L'étendue passe de 11,6 °C à 18,5 °C avec la seule valeur de 2019. Celle-ci doit donc être un nouvel extrême.
 
-- si la température de 2019 est le nouveau maximum de la série : $T_{2019} = m + 18{,}5$ ;
-- si la température de 2019 est le nouveau minimum de la série : $T_{2019} = M - 18{,}5$.
+- Si 2019 donne le nouveau maximum, on ajoute l'étendue à l'ancien minimum. On obtient $17{,}4 + 18{,}5 = 35{,}9$ °C.
+- Si 2019 donne le nouveau minimum, on retranche l'étendue à l'ancien maximum. On obtient $29 - 18{,}5 = 10{,}5$ °C.
 
-$$\boxed{T_{2019} = m + 18{,}5\ \text{°C} \text{ (si 2019 est le nouveau max) ou } T_{2019} = M - 18{,}5\ \text{°C} \text{ (si 2019 est le nouveau min)}}$$
-
-(les valeurs de $m$ et $M$ se lisent sur la capture d'écran du tableau — voir revue).
+**Les deux valeurs, 35,9 °C et 10,5 °C, sont possibles.** L'énoncé ne permet pas de trancher.
 
 > [!METHODE]
 > Étendue avec ajout d'une valeur : si la nouvelle valeur reste entre l'ancien min et l'ancien max, l'étendue ne change pas ; sinon elle devient la nouvelle valeur extrême, et l'étendue se recalcule avec elle.
@@ -208,45 +189,39 @@ $$\boxed{T_{2019} = m + 18{,}5\ \text{°C} \text{ (si 2019 est le nouveau max) o
 > Les 9 fiches sont équiprobables : la probabilité d'un événement est le nombre de fiches favorables divisé par 9. Combien de fiches portent 26 °C ?
 
 #### Solution
-Les 9 fiches ont la même probabilité d'être tirées. La probabilité que la température soit égale à 26 °C est le nombre de fiches où $T_{\max} = 26$ divisé par 9 :
+Les 9 fiches ont la même probabilité d'être tirées. On note $T$ la température en degrés Celsius inscrite sur la fiche tirée. Seule la fiche de 2017 indique 26 °C.
 
-$$P(T = 26) = \frac{n_{26}}{9}$$
-
-où $n_{26}$ est l'effectif des températures égales à 26 °C dans le tableau (lu sur la capture — voir revue).
+$$\boxed{P(T = 26) = \frac{1}{9}}$$
 
 ### Q5b
 > [!INDICATION]
 > Même principe : compter les fiches où la température est inférieure ou égale à 24 °C.
 
 #### Solution
-$$P(T \leq 24) = \frac{n_{\leq 24}}{9}$$
+Les fiches de 2011, 2012, 2013, 2014 et 2018 indiquent au plus 24 °C. On compte donc 5 fiches favorables sur 9.
 
-où $n_{\leq 24}$ est le nombre de fiches où la température est inférieure ou égale à 24 °C (effectif lu sur le tableau — voir revue).
+$$\boxed{P(T \le 24) = \frac{5}{9}}$$
 
 ### Q5c
 > [!INDICATION]
-> « Plus de 40 % de chance » se traduit par une inégalité sur la probabilité : P > 0,40. Quelle fraction de 9 dépasse 0,40 ?
+> « Plus de 40 % de chance » se traduit par une inégalité sur la probabilité : P > 0,40. Combien de fiches favorables faut-il au minimum sur les neuf ?
 
 > [!INDICATION]
 > Comparer 3/9 et 4/9 à 0,40 pour trouver le seuil sur l'effectif.
 
 #### Solution
-$$P(T > 25) = \frac{n_{> 25}}{9}$$
+Les quatre fiches de 2010, 2015, 2016 et 2017 indiquent une température strictement supérieure à 25 °C.
 
-où $n_{> 25}$ est le nombre de fiches où la température est strictement supérieure à 25 °C. « Plus de 40 % de chance » signifie $P(T > 25) > 0{,}40$. Or :
+$$P(T > 25) = \frac{4}{9} \approx 44{,}4\,\%$$
 
-$$\frac{4}{9} \approx 0{,}444 > 0{,}40$$
-
-$$\frac{3}{9} \approx 0{,}333 < 0{,}40$$
-
-**On a raison de dire que l'on a plus de 40 % de chance de prendre une fiche où la température est supérieure à 25 °C si et seulement si au moins 4 des 9 fiches portent une température strictement supérieure à 25 °C** (critère déduit du texte ; l'effectif exact se lit sur le tableau — voir revue).
+**Oui, cette probabilité dépasse 40 %.**
 
 > [!METHODE]
 > Pour comparer une fréquence $n/9$ à un pourcentage, passer le pourcentage en nombre décimal (40 % = 0,40) et comparer $n$ à $0{,}40 \times 9 = 3{,}6$ : il faut donc $n \geq 4$.
 
 ## Exercice 3 (17 points)
 
-Cet exercice enchaîne trois triangles rectangles emboîtés de sommet commun O. **Rappel de cours** : dans un triangle rectangle, $\cos(\text{angle}) = \dfrac{\text{côté adjacent}}{\text{hypoténuse}}$ et $\tan(\text{angle}) = \dfrac{\text{côté opposé}}{\text{côté adjacent}}$ ; le théorème de Pythagore s'écrit $hypoténuse^2 = \text{somme des carrés des deux autres côtés}$. Deux triangles sont égaux (superposables) si leurs côtés homologues sont deux à deux égaux. Un agrandissement de rapport $k$ multiplie les longueurs par $k$ et les aires par $k^2$.
+Cet exercice enchaîne trois triangles rectangles de sommet commun O. **Rappel de cours** : dans un triangle rectangle, $\cos(\text{angle}) = \dfrac{\text{côté adjacent}}{\text{hypoténuse}}$ et $\tan(\text{angle}) = \dfrac{\text{côté opposé}}{\text{côté adjacent}}$ ; le théorème de Pythagore s'écrit $\text{hypoténuse}^2 = \text{somme des carrés des deux autres côtés}$. Deux triangles sont égaux (superposables) si leurs côtés homologues sont deux à deux égaux. Un agrandissement de rapport $k$ multiplie les longueurs par $k$ et les aires par $k^2$.
 
 ### Q1
 > [!INDICATION]
@@ -288,16 +263,18 @@ $$OP^2 = 42{,}25 - 6{,}25 = 36$$
 $$\boxed{OP = 6\ \text{cm}}$$
 
 > [!METHODE]
-> 6,5 et 2,5 forment avec 6 un triplet pythagoricien (6 ; 2,5 ; 6,5) = (12 ; 5 ; 13) × 0,5 : reconnaître $6^2 + 2{,}5^2 = 36 + 6{,}25 = 42{,}25 = 6{,}5^2$.
+> En doublant les trois longueurs, on reconnaît le triplet pythagoricien $(12, 5, 13)$, car $12^2 + 5^2 = 13^2$.
 
 ### Q3
 > [!INDICATION]
 > Deux triangles égaux ont leurs côtés homologues égaux. Quels côtés de ONM et OPQ peut-on comparer (côtés opposés à l'angle en O, ou hypoténuses) ?
 
 #### Solution
-D'après Q1 et Q2 : $ON = OP = 6$ cm, mais $MN \approx 3{,}7$ cm et $PQ = 2{,}5$ cm, donc $MN \neq PQ$. Si les deux triangles rectangles étaient égaux (superposables), leurs côtés homologues seraient égaux, en particulier les côtés opposés à l'angle en O. Ce n'est pas le cas. On peut aussi comparer les hypoténuses :
+Les deux triangles sont rectangles et $ON = OP = 6$ cm. S'ils étaient superposables, le second côté de l'angle droit aurait aussi la même longueur dans les deux triangles. Or, d'après la question 1, $MN \approx 3{,}7$ cm, tandis que $PQ = 2{,}5$ cm. On peut aussi comparer les hypoténuses.
 
-$$OM = \frac{ON}{\cos(32°)} \approx 7{,}1\ \text{cm} \neq 6{,}5\ \text{cm} = OQ$$
+$$OM = \frac{ON}{\cos(32^\circ)} \approx 7{,}1\ \text{cm}$$
+
+Or $OQ = 6{,}5$ cm, donc $OM \neq OQ$.
 
 $$\boxed{\text{Les triangles ONM et OPQ ne sont pas des triangles égaux.}}$$
 
@@ -314,15 +291,33 @@ $$\boxed{\text{Les triangles ONM et OPQ ne sont pas des triangles égaux.}}$$
 #### Solution
 Le triangle OPQ est un agrandissement du triangle ORS : le rapport d'agrandissement est le quotient des longueurs homologues issues de O :
 
-$$k = \frac{OQ}{OS} = \frac{6{,}5}{3{,}25} = 2$$
+$$
+\begin{aligned}
+k &= \frac{OQ}{OS} \\
+  &= \frac{6{,}5}{3{,}25} \\
+  &= 2
+\end{aligned}
+$$
 
 L'aire du triangle OPQ (rectangle en P) est :
 
-$$\mathcal{A}_{OPQ} = \frac{OP \times PQ}{2} = \frac{6 \times 2{,}5}{2} = 7{,}5\ \text{cm}^2$$
+$$
+\begin{aligned}
+\mathcal{A}_{OPQ} &= \frac{OP \times PQ}{2} \\
+  &= \frac{6 \times 2{,}5}{2} \\
+  &= 7{,}5\ \text{cm}^2
+\end{aligned}
+$$
 
 Lors d'un agrandissement de rapport $k$, les aires sont multipliées par $k^2$ :
 
-$$\mathcal{A}_{ORS} = \frac{\mathcal{A}_{OPQ}}{k^2} = \frac{7{,}5}{2^2} = \frac{7{,}5}{4}$$
+$$
+\begin{aligned}
+\mathcal{A}_{ORS} &= \frac{\mathcal{A}_{OPQ}}{k^2} \\
+  &= \frac{7{,}5}{2^2} \\
+  &= \frac{7{,}5}{4}
+\end{aligned}
+$$
 
 $$\boxed{\mathcal{A}_{ORS} = 1{,}875\ \text{cm}^2}$$
 
@@ -331,21 +326,21 @@ $$\boxed{\mathcal{A}_{ORS} = 1{,}875\ \text{cm}^2}$$
 
 ## Exercice 4 (19 points)
 
-Cet exercice mêle géométrie des angles et programmation par blocs (type Scratch) autour d'un pentagone régulier. **Rappel de cours** : la somme des angles intérieurs d'un polygone à $n$ côtés vaut $(n-2) \times 180°$ ; dans un polygone régulier, chaque angle intérieur vaut cette somme divisée par $n$, et chaque angle extérieur vaut $360°/n$. Deux angles sont supplémentaires si leur somme vaut 180°. Une translation déplace chaque point d'un même vecteur (orientation conservée) ; une symétrie centrale envoie M sur M' tel que le centre soit le milieu de [MM'] ; une rotation tourne chaque point d'un angle donné autour d'un centre ; une homothétie de centre O et de rapport $k$ envoie M sur M' aligné avec O et M, avec $OM' = k \times OM$. Dans un bloc de tracé, « avancer de L pas » trace un segment de longueur L et « tourner de a degrés » change l'orientation de a degrés.
+Cet exercice mêle géométrie des angles et programmation par blocs (type Scratch) autour d'un pentagone régulier. Deux angles sont supplémentaires si leur somme vaut 180°. Dans un polygone régulier à $n$ côtés, chaque angle extérieur mesure $360^\circ/n$.
+
+Une translation déplace chaque point dans la même direction, dans le même sens et de la même distance. Une symétrie centrale envoie M sur M' de sorte que le centre soit le milieu de [MM']. Une rotation fait tourner chaque point d'un angle donné autour d'un centre. Dans une homothétie de centre O et de rapport positif $k$, l'image M' d'un point M distinct de O appartient à la demi-droite $[OM)$ et vérifie $OM' = k \times OM$.
+
+Lorsque le stylo est en position d'écriture, « avancer de L pas » trace un segment de longueur L. L'instruction « tourner de a degrés » change l'orientation de a degrés.
 
 ### Q1
 > [!INDICATION]
-> Combien vaut chaque angle intérieur d'un pentagone régulier ? Le calculer avec la formule des polygones.
+> Quelle mesure l'énoncé donne-t-il pour l'angle intérieur du pentagone en E ?
 
 > [!INDICATION]
 > E appartient à la demi-droite [Dy) : quels angles en E sont supplémentaires ? Conclure.
 
 #### Solution
-Dans un pentagone régulier, chaque angle intérieur mesure :
-
-$$\frac{(5-2) \times 180°}{5} = 108°$$
-
-Donc l'angle $\widehat{DEF} = 108°$. Le point E appartient à la demi-droite $[Dy)$, donc les points D, E et la direction $y$ sont alignés : les angles $\widehat{FED}$ et $\widehat{FEy}$ sont supplémentaires.
+D'après l'énoncé, $\widehat{FED} = 108^\circ$. Comme E appartient à la demi-droite $[Dy)$, les demi-droites $[ED)$ et $[Ey)$ sont opposées. Les angles $\widehat{FED}$ et $\widehat{FEy}$ sont donc supplémentaires.
 
 $$\widehat{FEy} = 180° - \widehat{FED}$$
 
@@ -368,9 +363,11 @@ Un pentagone régulier a 5 côtés égaux et la somme de ses angles extérieurs 
 
 ```text
 définir pentagone
+  stylo en position d'écriture
   répéter 5 fois
     avancer de (longueur) pas
-    tourner à droite de 72 degrés
+    tourner à gauche de 72 degrés
+  relever le stylo
 ```
 
 La variable « longueur » règle la longueur des côtés.
@@ -380,39 +377,50 @@ La variable « longueur » règle la longueur des côtés.
 
 ### Q2b
 > [!INDICATION]
-> Lire dans chaque programme l'instruction qui transforme le pentagone : translation de vecteur, rotation d'angle autour d'un point, ou symétrie par rapport à un point.
+> Comparer la ligne 7 des trois programmes. Entre les deux tracés, le lutin change-t-il de position ou d'orientation ?
 
 > [!INDICATION]
 > Sur chaque copie d'écran, reconnaître la transformation à la position relative des deux pentagones : même orientation et déplacé (translation), retourné par rapport à un centre (symétrie centrale), tourné (rotation).
 
 #### Solution
-**Méthode** (les trois programmes et les trois copies d'écran sont des images du sujet ; on associe chaque prénom à sa copie d'écran et à sa transformation en appliquant les critères suivants) :
-
-- **translation** : le pentagone image a la même orientation que le pentagone initial et est simplement déplacé d'un vecteur ;
-- **symétrie centrale** : le pentagone image est « retourné » par rapport à un centre (les deux pentagones sont symétriques l'un de l'autre par rapport à un point) ;
-- **rotation** : le pentagone image est tourné d'un angle autour d'un centre.
-
-Dans chaque programme, l'instruction de transformation se lit dans le code (translation de vecteur, rotation d'angle autour d'un point, symétrie par rapport à un point) ; sur chaque copie d'écran, on reconnaît la transformation à la position relative des deux pentagones. Le tableau de l'annexe se complète alors en associant Camille, Lou et Zoé aux copies d'écran 1, 2, 3 et aux trois transformations (limite de l'extraction texte signalée dans la revue).
+- **Camille — copie d'écran 3 — translation** de 120 pas vers la droite.
+- **Lou — copie d'écran 1 — rotation** de 60° dans le sens inverse des aiguilles d'une montre autour du point de départ.
+- **Zoé — copie d'écran 2 — symétrie centrale** dont le centre est le point de départ.
 
 > [!METHODE]
-> Pour distinguer les trois transformations sur une figure : translation → deux figures « parallèles », même orientation ; rotation → même figure tournée autour d'un point ; symétrie centrale → figure « retournée », le centre de symétrie est le milieu de tout segment joignant un point et son image.
+> Le bloc « pentagone » ramène le lutin à son point de départ, avec son orientation initiale et le stylo levé. Camille peut ainsi avancer sans tracer de trait. Lou et Zoé tournent sur place. Le demi-tour de Zoé réalise une symétrie centrale.
 
 ### Q2c
 > [!INDICATION]
-> Rappeler la définition d'une homothétie de centre O et de rapport k : que deviennent les coordonnées / les longueurs ?
+> Pour agrandir le pentagone en gardant le même sommet de départ et la même orientation, quelle variable faut-il modifier ?
 
 > [!INDICATION]
-> Dans le programme, quelles instructions faut-il ordonner pour obtenir le pentagone image (multiplication par k) puis le tracer ? Respecter l'ordre imposé pour les deux instructions repérées 1re et 6e.
+> Respecter les rangs 1 et 6 déjà indiqués. Où placer la multiplication de la longueur pour que les deux pentagones aient des tailles différentes ?
 
 #### Solution
-**Méthode** : une homothétie de centre O et de rapport $k$ transforme un point M en un point M' tel que O, M, M' soient alignés et $OM' = k \times OM$. Dans le programme de Sofia, le pentagone image s'obtient en multipliant par le rapport $k$ les coordonnées (ou les longueurs) du pentagone initial : on place l'instruction de multiplication par $k$ après la définition des sommets du pentagone et avant le tracé de l'image, en respectant l'ordre d'apparition imposé pour les deux instructions repérées (1re et 6e) dans le tableau de l'annexe (tableau en image — limite signalée dans la revue).
+Un ordre possible pour le programme de Sofia est le suivant.
+
+1. Quand le drapeau est cliqué
+2. Effacer tout
+3. Aller à $x = 0$, $y = 0$
+4. S'orienter à 90°
+5. Mettre « longueur » à 60
+6. Pentagone
+7. Mettre « longueur » à « longueur » × 1,5
+8. Pentagone
+
+De haut en bas, les rangs à inscrire dans le tableau de l'annexe sont **2, 4, 6, 1, 5, 3, 8, 7**.
 
 > [!PIEGE]
-> Une homothétie n'est ni une translation ni une rotation : l'image est « agrandie ou rétrécie » par rapport au centre, sans tourner ni déplacer. Dans le programme, c'est le rapport k qui multiplie les coordonnées, pas un angle ni un vecteur.
+> Si l'on effectue la multiplication avant le premier appel du bloc, les deux tracés se superposent. En la multipliant par 1,5 entre les deux appels, on passe de 60 à 90 pas par côté. Le sommet de départ reste fixe, c'est le centre de l'homothétie de rapport 1,5.
 
 ## Exercice 5 (23 points)
 
-Cet exercice modélise la vidange d'une piscine cylindrique par une pompe à débit constant. **Rappel de cours** : le volume d'un cylindre de rayon $R$ et de hauteur $h$ est $V = \pi R^2 h$. Un débit de $D$ m³/h signifie que $D$ m³ sont pompés en 1 h ; en $t$ heures, le volume pompé est $D \times t$. Pour passer de m³/h à m³/min, on divise par 60. La fonction $V(t) = 61{,}1 - 0{,}235\,t$ est affine : sa représentation graphique est une droite ; l'antécédent d'un nombre par une fonction se lit à l'intersection de la courbe avec la droite horizontale correspondante.
+Cet exercice modélise la vidange d'une piscine cylindrique par une pompe à débit constant. **Rappel de cours** : le volume d'un cylindre de rayon $R$ et de hauteur $h$ est $V = \pi R^2 h$.
+
+Un débit de $D$ m³/h signifie que $D$ m³ sont pompés en 1 h. En $t$ heures, le volume pompé est $D \times t$. Pour passer de m³/h à m³/min, on divise par 60.
+
+La fonction $V(t) = 61{,}1 - 0{,}235\,t$ est affine : sa représentation graphique est une droite ; l'antécédent d'un nombre par une fonction se lit à l'intersection de la courbe avec la droite horizontale correspondante.
 
 ### Q1
 > [!INDICATION]
@@ -439,11 +447,11 @@ La pompe débite $14{,}1\ \text{m}^3/\text{h}$. En 2 heures, le volume pompé es
 
 $$14{,}1 \times 2 = 28{,}2\ \text{m}^3$$
 
-Le volume restant à vider est :
+On reprend le volume initial arrondi au dixième de m³ pour évaluer le volume restant à vider.
 
-$$V_{\text{restant}} = 61{,}1 - 28{,}2$$
+$$V_{\text{restant}} \approx 61{,}1 - 28{,}2$$
 
-$$\boxed{V_{\text{restant}} = 32{,}9\ \text{m}^3}$$
+$$\boxed{V_{\text{restant}} \approx 32{,}9\ \text{m}^3}$$
 
 > [!METHODE]
 > Volume pompé = débit × durée : toujours vérifier la cohérence des unités (ici h avec m³/h).
@@ -460,7 +468,7 @@ Le débit de la pompe, exprimé en m³/min, est :
 
 $$\frac{14{,}1}{60} = 0{,}235\ \text{m}^3/\text{min}$$
 
-Après $t$ minutes d'utilisation, la pompe a donc vidé $0{,}235\,t$ m³. Le volume restant à vider dans le bassin est le volume initial moins le volume pompé :
+Au bout de $t$ minutes de pompage, le volume d'eau évacué est de $0{,}235\,t$ m³. Jusqu'à la vidange complète, il suffit de soustraire ce volume au volume initial arrondi à 61,1 m³.
 
 $$V(t) = 61{,}1 - 0{,}235\,t$$
 
@@ -486,19 +494,13 @@ $$\boxed{t \approx 132\ \text{min}\ \text{(à la minute près)}}$$
 
 ### Q4a
 > [!INDICATION]
-> L'antécédent de 40 par V se lit sur la courbe à l'ordonnée 40. Comme V est donnée, on peut aussi résoudre V(t) = 40.
+> Partir de 40 sur l'axe des ordonnées. Suivre l'horizontale jusqu'à la droite, puis descendre verticalement vers l'axe des abscisses.
 
 > [!INDICATION]
 > Ne pas oublier d'interpréter le résultat dans le contexte : que se passe-t-il pour la piscine à cet instant ?
 
 #### Solution
-L'antécédent de 40 par $V$ se lit graphiquement à l'intersection de la courbe avec la droite horizontale d'ordonnée 40 ; il se retrouve par le calcul :
-
-$$61{,}1 - 0{,}235\,t = 40$$
-
-$$0{,}235\,t = 21{,}1$$
-
-$$t = \frac{21{,}1}{0{,}235} \approx 89{,}8$$
+Chaque carreau représente 10 minutes en abscisse et 10 m³ en ordonnée. L'horizontale d'ordonnée 40 coupe la droite environ un carreau avant la graduation 100. L'abscisse lue est l'antécédent de 40.
 
 $$\boxed{t \approx 90\ \text{min}}$$
 
@@ -506,32 +508,24 @@ $$\boxed{t \approx 90\ \text{min}}$$
 
 ### Q4b
 > [!INDICATION]
-> La piscine est vide quand le volume restant est nul : lire l'intersection de la courbe avec l'axe des abscisses, ou résoudre V(t) = 0.
+> La piscine est vide quand le volume restant est nul. Sur quel axe se trouvent les points dont l'ordonnée vaut zéro ?
 
 #### Solution
-La pompe vide complètement le bassin lorsque $V(t) = 0$, c'est-à-dire à l'intersection de la courbe avec l'axe des abscisses. Par le calcul :
-
-$$61{,}1 - 0{,}235\,t = 0$$
-
-$$t = \frac{61{,}1}{0{,}235} = 260$$
-
-$$\boxed{t = 260\ \text{min} = 4\ \text{h}\ 20\ \text{min}}$$
+Le bassin est vide lorsque $V(t) = 0$. La droite coupe l'axe des abscisses un carreau après la graduation 250. On lit une durée d'environ **260 minutes**, soit **4 h 20 min**.
 
 > [!METHODE]
-> Lecture graphique d'une fonction affine : l'antécédent de y₀ est l'abscisse du point de la droite d'ordonnée y₀ ; la racine (V = 0) est l'intersection avec l'axe des abscisses. Ici, la droite passe par (0 ; 61,1) et (260 ; 0), de pente −0,235.
+> L'antécédent de $y_0$ est l'abscisse du point de la droite d'ordonnée $y_0$. Pour $y_0 = 0$, on lit l'abscisse du point d'intersection avec l'axe des abscisses.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- **Arithmétique et calculs de base** (exercice 1) : divisibilité via les facteurs premiers ($21 = 3 \times 7$) ; écriture scientifique (décaler la virgule, exposant négatif si nombre < 1) ; conversion d'unités ($1\ \text{km} = 1000\ \text{m}$, $1\ \text{min} = 60\ \text{s}$) ; équation produit nul ; image d'un nombre par une fonction (attention au carré d'un négatif) ; théorème de Thalès avec reconstitution des longueurs composées ($CB = CD + DB$).
+- **Arithmétique et calculs de base** (exercice 1) : divisibilité via les facteurs premiers ($21 = 3 \times 7$) ; écriture scientifique (décaler la virgule, exposant négatif pour un nombre strictement compris entre 0 et 1) ; conversion d'unités ($1\ \text{km} = 1000\ \text{m}$, $1\ \text{min} = 60\ \text{s}$) ; équation produit nul ; image d'un nombre par une fonction (attention au carré d'un négatif) ; théorème de Thalès avec reconstitution des longueurs composées ($CB = CD + DB$).
 - **Statistiques** (exercice 2) : fonction `MOYENNE(plage)` du tableur ; moyenne = somme/effectif ; médiane = valeur centrale d'une série impaire triée (5e sur 9) ; étendue = max − min, et comportement de l'étendue quand on ajoute une valeur ; probabilité sur un tirage équiprobable = effectif favorable / effectif total ; pour comparer à un pourcentage, passer en décimal ($40\,\% = 0{,}40$) et multiplier par l'effectif total.
 - **Géométrie** (exercice 3) : trigonométrie du triangle rectangle ($\tan = \text{opposé}/\text{adjacent}$) ; théorème de Pythagore ; deux triangles égaux ont leurs côtés homologues égaux (comparer MN et PQ, ou OM et OQ) ; agrandissement de rapport $k$ : longueurs × $k$, aires × $k^2$.
 - **Angles et transformations** (exercice 4) : angle intérieur d'un polygone régulier à $n$ côtés = $(n-2)×180°/n$, angle extérieur = $360°/n$ ; angles supplémentaires (somme 180°) ; bloc de tracé d'un polygone régulier (répéter $n$ fois : avancer, tourner de $360°/n$) ; reconnaître translation / symétrie centrale / rotation / homothétie sur un programme et une figure.
-- **Grandeurs et fonctions** (exercice 5) : volume du cylindre $V = \pi R^2 h$ ; débit × durée = volume pompé ; conversion m³/h → m³/min (diviser par 60) ; fonction affine $V(t) = 61{,}1 - 0{,}235\,t$ : résolution de $V(t) = y_0$ et lecture graphique (antécédent = abscisse au point d'ordonnée $y_0$, racine = intersection avec l'axe des abscisses).
+- **Grandeurs et fonctions** (exercice 5) : volume du cylindre $V = \pi R^2 h$ ; débit × durée = volume pompé ; conversion m³/h → m³/min (diviser par 60) ; fonction affine $V(t) = 61{,}1 - 0{,}235\,t$ : résolution de $V(t) = y_0$ et lecture graphique (antécédent = abscisse au point d'ordonnée $y_0$, racine = abscisse du point d'intersection avec l'axe des abscisses).
 
 **Pré-requis à revoir** : décomposition en facteurs premiers et critères de divisibilité, écriture scientifique, conversions d'unités, équations produit nul, théorème de Thalès, statistiques (moyenne, médiane, étendue, fréquence), tableur (fonction MOYENNE), trigonométrie du triangle rectangle, Pythagore, agrandissement et aires, angles des polygones réguliers, transformations usuelles, volume du cylindre, fonction affine et lecture graphique.
 
-**Questions classiques transposables à d'autres sujets** : Q1 (divisibilité par un composé), Q2 (écriture scientifique), Q3 (conversion km/min → m/s), Q4 (équation produit nul), Q6 (Thalès « papillon »), exercice 2 en entier (étude statistique complète d'une série de 9 valeurs), Q1-Q2 de l'exercice 3 (trigonométrie + Pythagore), Q4 de l'exercice 3 (agrandissement et aires), Q1 de l'exercice 4 (angle extérieur d'un polygone régulier), exercice 5 en entier (modélisation d'une vidange par une fonction affine).
-
-**Limites** : la feuille de calcul de l'exercice 2 et les documents de l'exercice 4 (programmes, copies d'écran, tableaux de l'annexe) sont des images non lisibles dans l'extraction texte : méthodes données, réponses déductibles du texte indiquées, aucune valeur inventée — la revue détaille ces limites. Les lectures graphiques de l'exercice 5 sont exactes car la fonction $V$ est fournie dans l'énoncé.
+**Questions classiques transposables à d'autres sujets** : Q1 (divisibilité par un composé), Q2 (écriture scientifique), Q3 (conversion km/min → m/s), Q4 (équation produit nul), Q6 (Thalès en configuration emboîtée), exercice 2 en entier (étude statistique complète d'une série de 9 valeurs), Q1-Q2 de l'exercice 3 (trigonométrie + Pythagore), Q4 de l'exercice 3 (agrandissement et aires), Q1 de l'exercice 4 (angle extérieur d'un polygone régulier), exercice 5 en entier (modélisation d'une vidange par une fonction affine).

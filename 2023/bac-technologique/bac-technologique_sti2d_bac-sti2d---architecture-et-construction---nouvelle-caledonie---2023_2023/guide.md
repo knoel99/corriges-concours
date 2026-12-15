@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Architecture et Construction - Nouvelle Calédonie - 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Architecture et construction — Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -279,7 +281,7 @@ $$
 \boxed{D \simeq 9{,}60 \times 10^3\ \mathrm{bit\cdot s^{-1}}}
 $$
 
-Un baud est un symbole par seconde. Ici, chaque symbole transporte un bit. **La vitesse calculée correspond aux 9 600 bauds configurés**, à l'arrondi de la durée indiquée près.
+Un baud est un symbole par seconde. Ici, chaque symbole transporte un bit. **La vitesse calculée correspond aux 9 600 bauds configurés.** À ce débit, un bit dure $104{,}166\ldots\ \mathrm{\mu s}$, valeur tronquée à 104,16 µs sur le DR3.
 
 ### Q3.6
 
@@ -349,7 +351,9 @@ $$
 
 Dans la chaîne 3, le bloc 3.1 associe **0x11 à la fermeture de la trappe orange**. Cet ordre est cohérent avec l'arrivée d'un sac bleu, car il maintient fermé l'accès au bac orange. L'ouverture de la trappe des sacs bleus relève d'une commande distincte dont le code est 0x03.
 
-**La transmission de l'octet est cohérente dans l'exemple** puisque le débit est conforme, la parité vérifiée et le contenu décodé satisfait l'exigence de fermer la trappe orange à l'arrivée d'un sac bleu. Le bit de parité détecte tout nombre impair d'inversions dans les données et la parité. Deux inversions dans ces bits, par exemple, laissent le total des 1 pair. Le champ de contrôle de la trame complète est distinct de ce contrôle par octet.
+**La transmission de l'octet est cohérente dans l'exemple** puisque le débit est conforme et que le contenu décodé satisfait l'exigence de fermer la trappe orange à l'arrivée d'un sac bleu. En Q3.7, on a calculé le bit de parité attendu. Pour vérifier la parité à la réception, il faudrait connaître le bit effectivement reçu, laissé en blanc sur le DR3.
+
+Le bit de parité détecte tout nombre impair d'inversions dans les données et la parité. Deux inversions dans ces bits, par exemple, laissent le total des 1 pair. Le champ de contrôle de la trame complète est distinct de ce contrôle par octet.
 
 ## Partie 4 — Les intérêts économiques et environnementaux des panneaux photovoltaïques sont-ils justifiés ?
 
@@ -490,7 +494,7 @@ $$
 \mu_{Gz} = 43\,800\ \mathrm{mm^3}
 $$
 
-Le module de flexion dépend de la géométrie de la section. Il s'obtient comme le moment quadratique divisé par la distance de l'axe neutre à la fibre la plus éloignée. Le rapport utilisé ici donne des newtons par millimètre carré, soit des mégapascals.
+Le module de flexion dépend de la géométrie de la section. Il s'obtient comme le moment quadratique divisé par la distance de l'axe neutre à la fibre la plus éloignée. Ce quotient s'exprime en millimètres cubes. Pour obtenir la contrainte en newtons par millimètre carré, soit en mégapascals, on divise le moment de flexion par le module relevé dans DTS2.
 
 $$
 |\sigma_f|_{\max} = \frac{|M_{fGz}|_{\max}}{\mu_{Gz}}

@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve spécifique d'informatique du concours CCINP, filière TPC, session 2023 (TPC5IN, **durée 3 h**, **calculatrices interdites**). Particularité : on répond **directement sur le Document Réponse**, en complétant des programmes Python et en écrivant des requêtes SQL — presque rien à rédiger en français, mais chaque programme doit être exact. L'énoncé autorise à utiliser les fonctions des questions précédentes même si on ne les a pas toutes implémentées : ne pas bloquer sur une question de code.
@@ -14,19 +16,17 @@
 - **Partie II — Test de carte de crédit, algorithme de Luhn (Q5–Q9)** : liste des chiffres d'un entier, indices pairs/impairs comptés depuis la droite, slicing à pas 2, dictionnaires, doublement et réduction des chiffres, test de divisibilité par 10 (Q5–Q9) ;
 - **Partie III — Tests de QR code (Q10–Q17)** : matrices comme listes de listes, image 420×420 lue par blocs de 20×20 via `getpixel`, bloc de positionnement 7×7, test pixel par pixel, rotation de 90° en place par cycles de 4 éléments (Q10–Q17) ;
 - **Partie IV — Gestion réseau, Dijkstra (Q18–Q19)** : graphe pondéré des serveurs (figure 6), exécution pas à pas dans le tableau M+ du DR, tableau des prédécesseurs, lecture du plus court chemin de A à F (Q18–Q19) ;
-- **Partie V — Requêtes SQL (Q20–Q22)** : tables `clients`, `produits`, `ventes` (annexe 2) ; filtre sur le premier chiffre d'un entier, formatage avec séparateur de milliers, `DISTINCT`, jointures, comparaison lexicographique de dates ISO (Q20–Q22).
+- **Partie V — Requêtes SQL (Q20–Q22)** : tables `clients`, `produits`, `ventes` (annexe 2) ; filtre par encadrement d'un entier à 15 chiffres, `DISTINCT`, jointures, comparaison lexicographique de dates ISO (Q20–Q22).
 
 **Difficulté et gestion du temps** : 3 h pour 22 questions, soit environ 8 minutes par question. Les parties I, II et V sont très guidées et rapportent vite (Q1–Q9 sont des fonctions courtes, Q20–Q22 des requêtes directes) ; la partie III demande du soin sur les indices et les rotations (Q13–Q17). **Questions abordables à ne pas manquer** : Q1–Q4, Q5, Q10, Q12, Q14, Q20–Q22. **Questions qui demandent du soin** : Q6 (ordre des indices), Q8 (réduction des doubles), Q11 (parcours par blocs), Q15–Q16 (cycles de la rotation).
 
-**Limite de la source** : la figure 6 (graphe des serveurs et poids des arêtes) et le tableau M+ du Document Réponse sont des images sans texte extrait. Pour Q18–Q19, la méthode est donnée et seules les valeurs déductibles du texte de l'énoncé sont indiquées ; la limite est détaillée dans la revue. Les figures 1 à 5 (QR code) sont aussi des images, mais toutes les données utiles figurent dans le texte (taille des modules, positions des blocs, motif du bloc, exemple de rotation).
-
 ## Partie I — Tests de code de sécurité sociale
 
-Cette partie enchaîne quatre fonctions très courtes autour d'un même objet, le numéro de sécurité sociale : chaîne avec espaces → entier (Q1), clé de contrôle (Q2), numéro complet (Q3), test de validité (Q4). **Rappel de cours** : en Python, `int("12345")` convertit une chaîne de chiffres en entier, mais `int` échoue si la chaîne contient un espace (annexe 3) ; `str(12345)` fait l'inverse ; `a % b` est le reste de la division euclidienne de `a` par `b` ; le slicing `ch[:13]` / `ch[13:]` découpe une chaîne.
+Cette partie enchaîne quatre fonctions très courtes autour d'un même objet, le numéro de sécurité sociale : chaîne avec espaces → entier (Q1), clé de contrôle (Q2), numéro complet (Q3), test de validité (Q4). **Rappel de cours** : en Python, `int("12345")` convertit une chaîne de chiffres en entier, mais `int` échoue si un espace sépare deux chiffres (annexe 3) ; `str(12345)` fait l'inverse ; `a % b` est le reste de la division euclidienne de `a` par `b` ; le slicing `ch[:13]` / `ch[13:]` découpe une chaîne.
 
 ### Q1
 > [!INDICATION]
-> L'annexe 3 prévient que `int` échoue sur une chaîne contenant un espace : il faut donc construire une nouvelle chaîne sans les espaces avant de convertir.
+> Que se passe-t-il si l'on applique `int` à une chaîne contenant des espaces entre les chiffres (annexe 3) ?
 
 > [!INDICATION]
 > Parcourir la chaîne caractère par caractère, ne garder que ceux qui ne sont pas des espaces, puis convertir le résultat avec `int`.
@@ -40,14 +40,14 @@ def num_secu(s):
             ch = ch + c
     return int(ch)
 ```
-On peut aussi écrire directement `int(s.replace(" ", ""))`. Vérification : `num_secu("2 91 01 75 018 002")` renvoie `2910175018002`.
+Dans la variante `int(s.replace(" ", ""))`, `replace` renvoie une nouvelle chaîne en remplaçant chaque espace par la chaîne vide. Vérification : `num_secu("2 91 01 75 018 002")` renvoie `2910175018002`.
 
 > [!METHODE]
-> Chaîne → entier : supprimer d'abord tout caractère qui fait échouer `int` (ici l'espace), puis convertir.
+> Quand le format prévoit des séparateurs entre les chiffres, les retirer avant la conversion avec `int`.
 
 ### Q2
 > [!INDICATION]
-> « Le reste de la division par 97 » se calcule avec l'opérateur `%` ; « le résultat retranché de 97 » signifie 97 moins ce reste.
+> Repérer dans l'annexe 3 l'opérateur qui donne le reste d'une division euclidienne. Vérifier le sens de la soustraction sur l'exemple du sujet.
 
 #### Solution
 ```python
@@ -62,20 +62,22 @@ Vérification : $2910175018002 \bmod 97 = 29$, donc $\mathrm{clef}(2910175018002
 
 ### Q3
 > [!INDICATION]
-> Ajouter une clé de 2 chiffres à droite d'un entier de 13 chiffres, c'est multiplier l'entier par 100 puis ajouter la clé. La clé se calcule avec la fonction de la Q2.
+> De combien de rangs faut-il décaler les chiffres du NIR pour réserver les deux dernières places, même si la clé commence par zéro ?
 
 #### Solution
 ```python
 def num_secu_complet(n):
     return n * 100 + clef(n)
 ```
+Multiplier le NIR par 100 décale ses chiffres de deux rangs. On peut alors ajouter la clé de la Q2, même si elle est inférieure à 10.
+
 $$\boxed{\mathrm{num\_secu\_complet}(n) = 100\,n + \mathrm{clef}(n)}$$
 
 Vérification : $100 \times 2910175018002 + 68 = 291017501800268$.
 
 ### Q4
 > [!INDICATION]
-> Après suppression des espaces, la chaîne fait 15 chiffres : les 13 premiers sont le NIR, les 2 derniers la clé. Le slicing `ch[:13]` et `ch[13:]` découpe la chaîne.
+> Après suppression des espaces, le numéro complet doit compter 15 chiffres : les 13 premiers sont le NIR, les 2 derniers la clé. Le slicing `ch[:13]` et `ch[13:]` découpe la chaîne.
 
 > [!INDICATION]
 > Convertir les deux morceaux en entiers et comparer la clé lue à `clef(n)` ; renvoyer le booléen de cette comparaison.
@@ -84,6 +86,8 @@ Vérification : $100 \times 2910175018002 + 68 = 291017501800268$.
 ```python
 def test_num_secu(s):
     ch = s.replace(" ", "")
+    if len(ch) != 15:
+        return False
     n = int(ch[:13])
     cle = int(ch[13:])
     return clef(n) == cle
@@ -91,18 +95,18 @@ def test_num_secu(s):
 Vérifications : `test_num_secu("2 91 01 75 018 002 68")` → `True` ; `test_num_secu("2 91 01 75 018 002 93")` → `False`.
 
 > [!PIEGE]
-> Ne pas comparer la chaîne complète à `num_secu_complet` sans tenir compte de la clé : c'est bien la clé lue (2 derniers chiffres) qu'il faut comparer à la clé calculée.
+> Une clé de valeur 5 doit occuper deux places. Vérifier la longueur avant la conversion, car `int("05")` et `int("5")` donnent tous deux 5. On peut aussi comparer le numéro complet converti en entier à `num_secu_complet(n)`, où `n` désigne le NIR seul.
 
 ## Partie II — Test de numéro de carte de crédit
 
-Cette partie met en œuvre l'algorithme de Luhn sur un entier de 16 chiffres : chiffres dans une liste (Q5), répartition en indices pairs/impairs comptés depuis la droite (Q6), puis dictionnaire (Q7), doublement des pairs (Q8) et test final (Q9). **Rappel de cours** : `str(n)` donne les chiffres du plus significatif au moins significatif ; `L.reverse()` renverse la liste en place ; `L[0::2]` prend un élément sur deux à partir de l'indice 0 ; `v // 10` et `v % 10` donnent le chiffre des dizaines et celui des unités ; un dictionnaire se construit avec `{"cle": valeur}`.
+Cette partie met en œuvre l'algorithme de Luhn sur un entier de 16 chiffres : chiffres dans une liste (Q5), répartition en indices pairs/impairs comptés depuis la droite (Q6), puis dictionnaire (Q7), doublement des chiffres d'indice pair (Q8) et test final (Q9). **Rappel de cours** : `str(n)` donne les chiffres du plus significatif au moins significatif ; `L.reverse()` renverse la liste en place ; `L[0::2]` prend un élément sur deux à partir de l'indice 0 ; pour un double `v` compris entre 0 et 18, `v // 10` et `v % 10` donnent le chiffre des dizaines et celui des unités ; un dictionnaire se construit avec `{"cle": valeur}`.
 
 ### Q5
 > [!INDICATION]
 > `str(n)` donne la chaîne des chiffres du nombre, du plus significatif au moins significatif ; il reste à convertir chaque caractère en chiffre.
 
 > [!INDICATION]
-> Une compréhension de liste `[int(c) for c in str(n)]` fait les deux opérations en une ligne.
+> Une compréhension de liste permet d'appliquer la même conversion à chaque caractère.
 
 #### Solution
 ```python
@@ -112,7 +116,7 @@ def num_en_liste(n):
 Vérification : `num_en_liste(4532015112830465)` renvoie `[4, 5, 3, 2, 0, 1, 5, 1, 1, 2, 8, 3, 0, 4, 6, 5]`.
 
 > [!METHODE]
-> Sans `str` : boucle `while n > 0` avec `L.insert(0, n % 10)` et `n = n // 10` (le chiffre des unités est `n % 10`, le quotient `n // 10`).
+> Sans `str`, traiter d'abord le cas de zéro en renvoyant `[0]`. Pour un entier positif, partir de `L = []`. Tant que `n > 0`, placer le chiffre des unités en tête avec `L.insert(0, n % 10)`, puis passer au quotient `n = n // 10`.
 
 ### Q6
 > [!INDICATION]
@@ -152,7 +156,7 @@ Vérification : `cree_dico(4532015112830465)` renvoie `{'pair': [6, 0, 8, 1, 5, 
 > Parcourir `d["pair"]`, doubler chaque chiffre ; si le double dépasse 9, remplacer par la somme de ses deux chiffres.
 
 > [!INDICATION]
-> Pour un entier v à deux chiffres au plus, la somme des chiffres vaut `v // 10 + v % 10` (12 → 3, 16 → 7). Construire un nouveau dictionnaire : `'pair'` transformée, `'impair'` inchangée.
+> Comment retrouver les dizaines et les unités d'un double à deux chiffres avec les opérateurs de division euclidienne ?
 
 #### Solution
 ```python
@@ -168,14 +172,14 @@ def traitement_nb_pairs(d):
 Vérification : `{'pair': [6, 0, 8, 1, 5, 0, 3, 4], 'impair': [5, 4, 3, 2, 1, 1, 2, 5]}` devient `{'pair': [3, 0, 7, 2, 1, 0, 6, 8], 'impair': [5, 4, 3, 2, 1, 1, 2, 5]}`.
 
 > [!METHODE]
-> Luhn : doublement des chiffres d'indice pair (comptés depuis la droite), puis « somme des chiffres » du double — pour un chiffre, le double est ≤ 18, donc `v - 9` équivaut à `v // 10 + v % 10`.
+> Si le double `v` est inférieur à 10, on le garde tel quel. Sinon, il est compris entre 10 et 18. Sa dizaine vaut 1 et son chiffre des unités vaut `v - 10`, donc leur somme vaut `v - 9`.
 
 ### Q9
 > [!INDICATION]
-> Chaîner `cree_dico` puis `traitement_nb_pairs` (l'énoncé demande d'utiliser `traitement_nb_pairs`), sommer les deux listes, et tester si le total est un multiple de 10.
+> Repérer les fonctions des Q7 et Q8 qui permettent de préparer les deux listes à sommer.
 
 > [!INDICATION]
-> « Multiple de 10 » se teste avec `total % 10 == 0` ; la fonction retourne un booléen.
+> Quel reste doit donner la division du total par 10 pour que le numéro soit valide ?
 
 #### Solution
 ```python
@@ -184,6 +188,8 @@ def test_num_carte_credit(n):
     total = sum(d["pair"]) + sum(d["impair"])
     return total % 10 == 0
 ```
+On utilise `traitement_nb_pairs` de la Q8, dont le nom est écrit au singulier en Q9. La fonction `sum` additionne les éléments d'une liste.
+
 Vérifications : pour 4532015112830465, total = 27 + 23 = 50 → `True` ; pour 4762 (exemple de l'énoncé), impairs `[2, 7]`, pairs `[6, 4]` → `[3, 8]`, total 20 → `True`.
 
 > [!PIEGE]
@@ -191,7 +197,7 @@ Vérifications : pour 4532015112830465, total = 27 + 23 = 50 → `True` ; pour 4
 
 ## Partie III — Tests de QR code
 
-Cette partie manipule une matrice 21×21 représentant un QR code version 1 : initialisation (Q10), réduction de l'image 420×420 par blocs de 20×20 (Q11), bloc de positionnement 7×7 (Q12), test pixel par pixel (Q13), test des trois blocs (Q14), puis rotation de 90° en place (Q15–Q16) et repositionnement (Q17). **Rappel de cours** : une matrice est ici une liste de listes ; `[[0] * n for _ in range(n)]` crée n lignes distinctes, alors que `[[0] * n] * n` aliase toutes les lignes sur le même objet. Le module `Gestion_QRCode` (annexe 1) fournit `open`, `show`, `size` (tuple (largeur, hauteur)) et `getpixel(x, y)` qui renvoie le triplet (r, v, b) du pixel de coordonnées x (colonne) et y (ligne). Convention du sujet : 1 = blanc, 0 = noir.
+Cette partie manipule une matrice 21×21 représentant un QR code version 1 : initialisation (Q10), réduction de l'image 420×420 par blocs de 20×20 (Q11), bloc de positionnement 7×7 (Q12), test pixel par pixel (Q13), test des trois blocs (Q14), puis rotation de 90° en place (Q15–Q16) et repositionnement (Q17). **Rappel de cours** : une matrice est ici une liste de listes ; chaque ligne doit être construite séparément pour que la modification d'une case ne se répercute pas sur les autres lignes. Le module `Gestion_QRCode` (annexe 1) fournit `open`, `show`, `size` (tuple (largeur, hauteur)) et `getpixel(x, y)` qui renvoie le triplet (r, v, b) du pixel de coordonnées x (colonne) et y (ligne). Convention du sujet : 1 = blanc, 0 = noir.
 
 ### Q10
 > [!INDICATION]
@@ -229,7 +235,7 @@ def charge_valeur(img):
 On obtient une liste de 21 listes de 21 triplets (r, v, b) : `(0, 0, 0)` pour noir, `(255, 255, 255)` pour blanc. (N'importe quel pixel du bloc convient, par exemple le centre `getpixel(x + 10, y + 10)`.)
 
 > [!METHODE]
-> Réduire une image par blocs uniformes : boucles `range(0, taille, taille_du_bloc)` et un seul échantillon par bloc.
+> Dans `range(0, taille, taille_du_bloc)`, le troisième argument donne le pas. On prélève ainsi un seul échantillon par bloc uniforme.
 
 ### Q12
 > [!INDICATION]
@@ -271,16 +277,19 @@ Construction équivalente : `bloc = [[0]*7 for _ in range(7)]`, puis mettre des 
 ```python
 def test_bloc(x, y, mat):
     bloc = cree_bloc()
+    couleurs = [(0, 0, 0), (255, 255, 255)]
     for i in range(7):
         for j in range(7):
-            if mat[x + i][y + j] != bloc[i][j]:
+            pixel = mat[x + i][y + j]
+            attendu = bloc[i][j]
+            if pixel != attendu and pixel != couleurs[attendu]:
                 return False
     return True
 ```
 Vérifications : `test_bloc(0, 0, mat1)` → `True` ; `test_bloc(1, 3, mat1)` → `False`.
 
 > [!PIEGE]
-> Si `mat` vient de `charge_valeur`, ses éléments sont des triplets RVB, pas des 0/1 : convertir d'abord (`(0, 0, 0)` → 0, `(255, 255, 255)` → 1), sinon le test est toujours faux.
+> Une comparaison directe entre un triplet RVB et un entier échoue toujours. Ici, `couleurs[attendu]` donne le triplet de la Q11 correspondant au bit de la Q12. Le même test accepte donc la matrice binaire et celle que renvoie `charge_valeur`.
 
 ### Q14
 > [!INDICATION]
@@ -295,7 +304,7 @@ Les trois positions sont (0, 0), (0, 14) et (14, 0) : un bloc 7×7 en haut à dr
 
 ### Q15
 > [!INDICATION]
-> Une rotation de 90° horaire envoie l'élément de coordonnées (x, y) en (y, n−1−x). Quels sont les trois autres éléments du cycle ? Écrire le cycle complet des quatre positions.
+> Pour une matrice de taille $n$, le dernier indice est $n-1$. Où se retrouve la case de ligne $x$ et de colonne $y$ après un quart de tour horaire ? Répéter la transformation pour trouver le cycle complet.
 
 > [!INDICATION]
 > Mémoriser les quatre valeurs dans des variables avant d'écrire (sinon on écraserait des valeurs encore utiles), puis écrire chaque ancienne valeur à la place suivante du cycle : b → place de h, h → place de o, o → place de i, i → place de b.
@@ -313,6 +322,8 @@ def tourHoraire(x, y, mat):
     mat[n - 1 - x][n - 1 - y] = h
     mat[n - 1 - y][x] = o
 ```
+Dans le code, `n` désigne la taille de la matrice. Le dernier indice vaut donc `n - 1`, noté $n$ sur la figure 5.
+
 Le cycle des quatre positions est $(x, y) \to (y, n-1-x) \to (n-1-x, n-1-y) \to (n-1-y, x) \to (x, y)$ : sur la figure 5 (matrice 4×4, exemple `tourHoraire(0, 1, mat1)`), cela correspond au cycle b → h → o → i → b. La procédure modifie la matrice en place et ne retourne rien (`None`).
 
 > [!METHODE]
@@ -323,10 +334,10 @@ Le cycle des quatre positions est $(x, y) \to (y, n-1-x) \to (n-1-x, n-1-y) \to 
 
 ### Q16
 > [!INDICATION]
-> Chaque élément de la matrice appartient à un unique cycle de 4 sous la rotation. Quels couples (x, y) faut-il passer à `tourHoraire` pour couvrir chaque cycle exactement une fois ?
+> Pour une matrice de taille impaire, quelle case reste fixe ? Comment choisir un seul représentant de chaque cycle de quatre cases ?
 
 > [!INDICATION]
-> Parcourir le « triangle » supérieur gauche : x de 0 à n//2 − 1, et pour chaque x, y de x à n−2−x. (Pour n impair, l'élément central est fixe.)
+> Décomposer la matrice en couronnes carrées concentriques. Sur le bord supérieur d'une couronne, que se passerait-il si l'on traitait les deux coins ?
 
 #### Solution
 ```python
@@ -336,7 +347,9 @@ def rotationHoraire(mat):
         for y in range(x, n - 1 - x):
             tourHoraire(x, y, mat)
 ```
-Pour $n = 21$ : 110 cycles de 4 éléments (440 éléments permutés) et l'élément central (10, 10) fixe. La matrice entière est tournée de 90° dans le sens horaire.
+Chaque couronne carrée est repérée par l'indice `x` de sa ligne supérieure. On parcourt son bord supérieur, du coin gauche inclus au coin droit exclu, donc de `y = x` à `y = n - 2 - x`. Les trois rotations de ce bord couvrent les trois autres côtés, chacun privé de son dernier coin. Chaque case de la couronne est ainsi traitée une seule fois.
+
+Pour $n = 21$, le centre $(10,10)$ reste fixe. Les 440 autres cases forment 110 cycles de quatre cases.
 
 ### Q17
 > [!INDICATION]
@@ -353,99 +366,87 @@ def QRcode_posi(mat):
             return
         rotationHoraire(mat)
 ```
-Au plus trois rotations ramènent le QR code dans la bonne position (quatre orientations possibles au total).
+Si les trois blocs sont intacts, l'une des quatre orientations convient. Comme la position initiale est testée avant toute rotation, trois quarts de tour suffisent au plus.
 
 ## Partie IV — Gestion réseau
 
-Cette partie applique l'algorithme de Dijkstra au graphe pondéré des serveurs (figure 6) : le tableau M+ du Document Réponse déroule l'algorithme étape par étape, chaque ligne marquant le sommet choisi sous la forme $s(M[s], \mathrm{Parent}[s])$. **Rappel de cours** : Dijkstra calcule les plus courts chemins depuis un sommet d : à chaque étape, on choisit hors de P le sommet s de plus petite distance courante M[s], on l'ajoute à P, puis on « relâche » ses voisins u hors de P : si $M[u] > M[s] + \mathrm{poids}(s, u)$, alors $M[u] = M[s] + \mathrm{poids}(s, u)$ et $\mathrm{Parent}[u] = s$. À la fin, M[F] est la distance du plus court chemin d → F, et le chemin se reconstruit à rebours via Parent.
+Cette partie applique l'algorithme de Dijkstra au graphe pondéré des serveurs (figure 6) : le tableau M+ du Document Réponse déroule l'algorithme étape par étape, avec la notation $s(v_p)$ pour un sommet de distance $v$ atteint par son prédécesseur $p$. **Rappel de cours** : pour des poids positifs, Dijkstra calcule les plus courts chemins depuis un sommet d : à chaque étape, on choisit hors de P le sommet s de plus petite distance courante M[s], on l'ajoute à P, puis on « relâche » ses voisins u hors de P : si $M[u] > M[s] + \mathrm{poids}(s, u)$, alors $M[u] = M[s] + \mathrm{poids}(s, u)$ et $\mathrm{Parent}[u] = s$. À la fin, M[F] est la distance du plus court chemin d → F, et le chemin se reconstruit à rebours via Parent.
 
 ### Q18
 > [!INDICATION]
-> Relire la règle de construction d'une ligne de M+ : choisir le sommet non marqué de plus petite distance courante, le marquer s(valeur, prédécesseur), puis mettre à jour ses voisins non marqués.
+> Relire la règle de construction d'une ligne de M+ : choisir le sommet non marqué de plus petite distance courante, inscrire sa distance et son prédécesseur, puis mettre à jour ses voisins non marqués.
 
 > [!INDICATION]
-> Les poids des arêtes se lisent sur la figure 6 (graphe des serveurs) ; le tableau M+ du DR donne les premières lignes. Quels éléments du texte de l'énoncé sont déductibles sans la figure ? (Indice : l'énoncé mentionne B(2A) et la valeur 3 de la colonne E.)
+> Partir de la ligne de B et examiner les deux voisins de E encore hors de P. Que prévoit le test de mise à jour en cas d'égalité ?
 
 #### Solution
-Règle de construction d'une ligne de M+ : choisir hors de P le sommet $s$ de plus petite distance courante $M[s]$, le marquer $s(M[s], \mathrm{Parent}[s])$, puis pour chaque voisin $u$ hors de P, si $M[u] > M[s] + \mathrm{poids}(s, u)$ alors $M[u] = M[s] + \mathrm{poids}(s, u)$ et $\mathrm{Parent}[u] = s$.
+Après le choix de B, les distances provisoires de C, E et F valent respectivement 5, 3 et 7. On choisit donc E, atteint par D. D'après la figure 6, passer par E donne $3+2=5$ pour C. Le test d'amélioration est strict, donc C garde B pour prédécesseur. Pour F, on obtient $3+1=4$ au lieu de 7.
 
-Seules valeurs déductibles du texte de l'énoncé : l'élément $B(2A)$, soit $M[B] = 2$ et $\mathrm{Parent}[B] = A$ (l'arête A–B pèse 2), et sur la ligne de B c'est la colonne E qui est choisie à l'étape suivante avec la valeur 3. Les trois lignes manquantes de M+ dépendent des poids de la figure 6 et du tableau du DR, images sans texte extrait : elles ne sont pas déductibles de `sujet.txt` seul et ne sont pas inventées ici.
+On choisit alors F. Le trajet par F coûterait $4+2=6$ pour atteindre C, qui conserve sa distance 5. On choisit C en dernier.
 
-Pour exécuter l'algorithme pas à pas (poids lus sur la figure 6) :
+Les trois lignes à compléter dans le tableau M+ sont les suivantes. Les tirets désignent les sommets déjà fixés et les valeurs encadrées sont à entourer sur le Document Réponse.
 
-```python
-def dijkstra(n, poids, d):
-    # poids : dictionnaire {(s, u): poids de l'arête (s, u)}, lu sur la figure 6
-    M = [float("inf")] * n
-    Parent = [-1] * n
-    P = [False] * n
-    M[d] = 0
-    for etape in range(n):
-        s = min((u for u in range(n) if not P[u]), key=lambda u: M[u])
-        P[s] = True                    # on marque s : s(M[s], Parent[s])
-        for u in range(n):
-            if not P[u] and (s, u) in poids:
-                if M[u] > M[s] + poids[(s, u)]:
-                    M[u] = M[s] + poids[(s, u)]
-                    Parent[u] = s
-    return M, Parent
-```
-
-Chaque itération produit une ligne de M+ : le sommet marqué est celui qui est choisi, et les colonnes mises à jour sur la ligne sont celles de ses voisins hors de P.
+$$
+\begin{array}{c|cccccc}
+\text{Sommet choisi} & A & B & C & D & E & F \\ \hline
+E(3_D) & - & - & 5 & - & - & \boxed{4} \\
+F(4_E) & - & - & \boxed{5} & - & - & - \\
+C(5_B) & - & - & - & - & - & -
+\end{array}
+$$
 
 > [!METHODE]
 > Dijkstra pas à pas : (1) marquer le minimum non marqué, (2) relaxer ses voisins. Ne jamais remettre à jour un sommet déjà dans P.
 
 ### Q19
 > [!INDICATION]
-> Dans M+, la colonne F à la dernière ligne contient la distance du plus court chemin A → F. Comment reconstruire le chemin lui-même ?
+> Repérer la ligne où F est choisi. À quel endroit de la ligne précédente sa distance est-elle entourée ?
 
 > [!INDICATION]
-> L'élément marqué F(v, p) donne le prédécesseur p de F ; remonter les prédécesseurs de proche en proche jusqu'à A, puis retourner la liste.
+> L'indice placé après la distance dans la première colonne donne le prédécesseur du sommet choisi. Remonter de proche en proche jusqu'à A.
 
 #### Solution
-La valeur du plus court chemin entre A et F est la dernière valeur marquée de la colonne F :
+Sur la ligne de E, la valeur 4 dans la colonne F est le minimum des distances encore provisoires. Les poids étant positifs, Dijkstra fixe cette distance au choix de F, indiqué par $F(4_E)$.
 
-$$\boxed{d(A, F) = M[F] \text{ (valeur finale marquée dans la colonne F de M+)}}$$
+En remontant les prédécesseurs, on lit F, puis E, D et A. Le **plus court chemin** est donc $A \to D \to E \to F$. Ses arêtes ont pour poids 1, 2 et 1, ce qui confirme la distance obtenue.
 
-Le chemin se lit à rebours : si la dernière ligne marque $F(v, p)$, le dernier arc est $p \to F$ avec $p = \mathrm{Parent}[F]$ ; on remonte ainsi jusqu'à A (chaque prédécesseur se lit sur la ligne où il a été marqué), puis on retourne la liste : $A \to \cdots \to p \to F$.
-
-La valeur numérique de $M[F]$ et le chemin dépendent des poids de la figure 6 (image non lisible dans le texte extrait) : ils ne sont pas déductibles de `sujet.txt` seul et ne sont pas inventés ici.
+$$\boxed{d(A,F)=4}$$
 
 > [!PIEGE]
 > Ne pas lire le chemin « en avant » dans M+ : les prédécesseurs se lisent à rebours, de F vers A.
 
 ## Partie V — Requêtes SQL
 
-Cette partie interroge la base `Gestion_Entreprise` (annexe 2) : tables `clients` (id, num_secu, nom, prenom, num_CB), `produits` (id, ref_produit, nom_produit, qrcode, prix) et `ventes` (date au format 'AAAA-MM-JJ', ref_produit → `produits.id`, num_client → `clients.id`). **Rappel de cours** : `SELECT ... FROM ... WHERE ...` projette et filtre ; `DISTINCT` élimine les doublons ; `JOIN ... ON` joint deux tables sur leurs clés ; les chaînes se comparent lexicographiquement, ce qui convient aux dates ISO ('2020-06-17' est entre '2020-06-01' et '2020-07-30') ; `CAST(x AS TEXT)` convertit un entier en chaîne (pour tester son premier chiffre avec `LIKE '2%'`) ; `printf('%,d', x)` formate un entier avec séparateurs de milliers.
+Cette partie interroge la base `Gestion_Entreprise` (annexe 2) : tables `clients` (id, num_secu, nom, prenom, num_CB), `produits` (id, ref_produit, nom_produit, qrcode, prix) et `ventes` (date au format 'AAAA-MM-JJ', ref_produit → `produits.id`, num_client → `clients.id`). **Rappel de cours** : `SELECT ... FROM ... WHERE ...` projette et filtre ; `DISTINCT` élimine les doublons ; `JOIN ... ON` joint deux tables sur leurs clés ; les chaînes se comparent lexicographiquement, ce qui convient aux dates ISO ('2020-06-17' est entre '2020-06-01' et '2020-07-30').
 
 ### Q20
 > [!INDICATION]
-> num_secu est un entier de 15 chiffres : « commencer par 2 » se teste en convertissant en chaîne et en filtrant avec `LIKE '2%'` (ou par un encadrement numérique entre 2·10^14 et 3·10^14 − 1).
+> Le champ `num_secu` contient toujours 15 chiffres. Quel est le plus petit entier de cette longueur commençant par 2 ?
 
 > [!INDICATION]
-> Pour le séparateur de milliers « _ » : formater le numéro avec `printf('%,d', num_CB)` (séparateur virgule), puis remplacer la virgule par « _ » avec `REPLACE`.
+> Déterminer de même le premier entier de 15 chiffres commençant par 3. Faut-il l'inclure dans l'intervalle ?
 
 #### Solution
 ```sql
-SELECT REPLACE(printf('%,d', num_CB), ',', '_') AS num_CB
+SELECT num_CB
 FROM clients
-WHERE CAST(num_secu AS TEXT) LIKE '2%';
+WHERE num_secu >= 200_000_000_000_000
+  AND num_secu <  300_000_000_000_000;
 ```
-D'après l'annexe 2, les clients concernés sont les id 1, 2 et 3 ; résultat attendu :
+Un entier de 15 chiffres commence par 2 exactement lorsqu'il appartient à l'intervalle $[2\times 10^{14},3\times 10^{14}[$. Le séparateur `_` demandé par l'énoncé facilite la lecture des constantes. Si le moteur SQL ne l'accepte pas, on le retire des deux bornes.
 
-| num_CB |
-|---|
-| 6_767_342_589_219_928 |
-| 2_324_563_490_665_454 |
-| 9_889_454_573_204_522 |
+Dans l'extrait de l'annexe 2, les clients concernés ont pour identifiants 1, 2 et 3. La requête renvoie les entiers `num_CB`, écrits ici avec les séparateurs de milliers demandés.
+
+- `6_767_342_589_219_928`
+- `2_324_563_490_665_454`
+- `9_889_454_573_204_522`
 
 > [!PIEGE]
-> `num_secu LIKE '2%'` ne marche pas directement sur un entier : il faut d'abord `CAST(num_secu AS TEXT)` (ou `substr(CAST(num_secu AS TEXT), 1, 1) = '2'`).
+> La condition porte sur `num_secu`, tandis que la colonne à renvoyer est `num_CB`. Les séparateurs des constantes ne modifient pas l'affichage des valeurs renvoyées.
 
 ### Q21
 > [!INDICATION]
-> « Personnes ayant effectué un achat » = clients dont l'id apparaît dans la table ventes : une sous-requête `IN (SELECT num_client FROM ventes)` ou une jointure fait le filtre.
+> Quel champ de la table `ventes` permet de retrouver dans `clients` la personne qui a effectué l'achat ?
 
 > [!INDICATION]
 > « Sans doublon » : penser à `DISTINCT` (un client avec plusieurs achats ne doit apparaître qu'une fois).
@@ -454,32 +455,34 @@ D'après l'annexe 2, les clients concernés sont les id 1, 2 et 3 ; résultat at
 ```sql
 SELECT DISTINCT nom, prenom
 FROM clients
-WHERE id IN (SELECT num_client FROM ventes);
+JOIN ventes ON ventes.num_client = clients.id;
 ```
-Équivalent avec jointure : `SELECT DISTINCT nom, prenom FROM clients JOIN ventes ON ventes.num_client = clients.id;`. D'après l'annexe 2, le résultat attendu est : Eldyn Sophie, Gomez Maria, Motreff Erwan, Settin Michel, Valérie Georges.
+La jointure retient les clients qui ont effectué au moins un achat. `DISTINCT` ne conserve qu'une occurrence de chaque couple (nom, prénom).
+
+Pour les ventes visibles dans l'annexe 2, les clients 1, 2, 5, 6 et 7 donnent respectivement Eldyn Sophie, Gomez Maria, Mottreff Erwan, Settin Michel et Valérie Georges.
 
 ### Q22
 > [!INDICATION]
-> Il faut joindre les trois tables : ventes → clients (num_client = clients.id) pour obtenir le num_CB, ventes → produits (ref_produit = produits.id, clé étrangère pointant vers la clé primaire id) pour obtenir le produit.
+> Partir de la table `ventes`. Quelles clés étrangères permettent de retrouver la carte du client et le produit vendu ?
 
 > [!INDICATION]
-> Les dates étant au format 'AAAA-MM-JJ', la comparaison lexicographique convient : filtrer avec `date >= '2020-06-01' AND date <= '2020-07-30'` (bornes incluses).
+> Les dates sont des chaînes au format `AAAA-MM-JJ`. Utiliser leur ordre lexicographique en veillant à inclure les deux dates limites.
 
 #### Solution
 ```sql
-SELECT DISTINCT c.num_CB, p.nom_produit
+SELECT c.num_CB, p.nom_produit
 FROM clients c
 JOIN ventes v ON v.num_client = c.id
 JOIN produits p ON p.id = v.ref_produit
 WHERE v.date >= '2020-06-01' AND v.date <= '2020-07-30';
 ```
-D'après l'annexe 2, les ventes de la période sont 2020-06-17 (client 1, produit 3), 2020-06-21 (client 7, produit 3) et 2020-07-19 (client 5, produit 4) ; résultat attendu :
+On conserve une ligne par vente. Un `DISTINCT` sur le numéro de carte et le seul nom du produit pourrait confondre deux produits différents portant le même nom.
 
-| num_CB | nom_produit |
-|---|---|
-| 6767342589219928 | Table ronde |
-| 8787564521392354 | Table ronde |
-| 4745342178563217 | Table ovale |
+Dans l'extrait de l'annexe 2, les trois ventes de la période donnent les couples suivants.
+
+- 17 juin 2020 (client 1, produit 3) — `6767342589219928`, Table ronde
+- 21 juin 2020 (client 7, produit 3) — `8787564521392354`, Table ronde
+- 19 juillet 2020 (client 5, produit 4) — `4745342178563217`, Table ovale
 
 > [!PIEGE]
 > Ne pas joindre `ventes.ref_produit` à `produits.ref_produit` : l'énoncé dit que la clé étrangère pointe vers la clé primaire `id` de `produits`.
@@ -489,14 +492,12 @@ D'après l'annexe 2, les ventes de la période sont 2020-06-17 (client 1, produi
 **Méthodes à retenir** :
 
 - **Clé modulo 97** (Q1–Q4) : chaîne → entier après suppression des espaces ; clé = 97 − (NIR mod 97) ; test par comparaison de la clé lue et de la clé calculée.
-- **Algorithme de Luhn** (Q5–Q9) : indices comptés depuis la droite (premier chiffre = indice impair) ; slicing à pas 2 après `reverse` ; doublement des pairs avec somme des chiffres si > 9 ; validité = somme totale multiple de 10.
+- **Algorithme de Luhn** (Q5–Q9) : indices comptés depuis la droite (premier chiffre = indice impair) ; slicing à pas 2 après `reverse` ; doublement des chiffres d'indice pair avec somme des chiffres si > 9 ; validité = somme totale multiple de 10.
 - **Matrices en listes de listes** (Q10–Q14) : initialisation par compréhension (`[[0]*n for _ in range(n)]`, jamais l'aliasing `[[0]*n]*n`) ; réduction d'image par blocs uniformes (`range(0, taille, bloc)` + un `getpixel` par bloc) ; test de motif par double boucle sur le sous-bloc 7×7 aux positions (0, 0), (0, 14), (14, 0).
-- **Rotation 90° en place** (Q15–Q17) : cycles de 4 éléments $(x, y) \to (y, n-1-x) \to (n-1-x, n-1-y) \to (n-1-y, x)$ ; parcourir le triangle $x \in [0, n/2[$, $y \in [x, n-1-x[$ pour couvrir chaque cycle une fois ; repositionnement par tests successifs et rotations (au plus 3).
-- **Dijkstra pas à pas** (Q18–Q19) : marquer le minimum non marqué $s(M[s], \mathrm{Parent}[s])$, relaxer ses voisins, lire la distance finale dans la colonne F et remonter le chemin à rebours via Parent.
-- **SQL** (Q20–Q22) : premier chiffre d'un entier par `CAST(... AS TEXT) LIKE '2%'` ; séparateur de milliers par `printf('%,d', ...)` + `REPLACE(..., ',', '_')` ; `DISTINCT` ; jointures sur clés étrangères (`ventes.num_client` → `clients.id`, `ventes.ref_produit` → `produits.id`) ; dates ISO comparées lexicographiquement.
+- **Rotation 90° en place** (Q15–Q17) : cycles de 4 éléments $(x, y) \to (y, n-1-x) \to (n-1-x, n-1-y) \to (n-1-y, x)$ ; parcourir le bord supérieur de chaque couronne sans son dernier coin pour couvrir chaque cycle une fois ; repositionnement par tests successifs et rotations (au plus 3).
+- **Dijkstra pas à pas** (Q18–Q19) — Choisir le sommet de distance minimale hors de P et mettre à jour ses voisins en cas d'amélioration stricte. Lire la distance de F à l'étape où il est choisi et remonter les prédécesseurs jusqu'à A.
+- **SQL** (Q20–Q22) : filtre par encadrement d'un entier à 15 chiffres, `DISTINCT` ; jointures sur clés étrangères (`ventes.num_client` → `clients.id`, `ventes.ref_produit` → `produits.id`) ; dates ISO comparées lexicographiquement.
 
-**Pré-requis à revoir** : conversions `str`/`int` et piège de l'espace (annexe 3), slicing de listes et chaînes à pas 2, dictionnaires, listes de listes (aliasing), lecture d'image par `getpixel`, boucles `range` à pas, SQL (filtre, `LIKE`, `CAST`, `printf`, `REPLACE`, `DISTINCT`, `JOIN`, comparaison de dates).
+**Pré-requis à revoir** : conversions `str`/`int` et piège de l'espace (annexe 3), slicing de listes et chaînes à pas 2, dictionnaires, listes de listes (aliasing), lecture d'image par `getpixel`, boucles `range` à pas, SQL (filtre, `DISTINCT`, `JOIN`, comparaison de dates).
 
-**Questions classiques transposables à d'autres sujets** : Q2/Q4 (clé de contrôle modulo), Q6/Q9 (Luhn, très fréquent en TPC/TP), Q10 (matrice sans aliasing), Q11 (réduction par blocs), Q13–Q14 (test de motif dans une matrice), Q15–Q17 (rotation en place par cycles), Q18–Q19 (Dijkstra déroulé dans un tableau), Q20–Q22 (SQL : `LIKE` sur un `CAST`, formatage, jointures, dates).
-
-**Limites** : la figure 6 (graphe des serveurs et poids) et le tableau M+ du Document Réponse sont des images non OCRisées → Q18–Q19 sont traitées en méthode, avec les seules valeurs déductibles du texte (B(2A), E choisi avec 3) ; aucune valeur numérique de chemin A → F n'est inventée. La revue détaille cette limite.
+**Questions classiques transposables à d'autres sujets** : Q2/Q4 (clé de contrôle modulo), Q6/Q9 (Luhn), Q10 (matrice sans aliasing), Q11 (réduction par blocs), Q13–Q14 (test de motif dans une matrice), Q15–Q17 (rotation en place par cycles), Q18–Q19 (Dijkstra déroulé dans un tableau), Q20–Q22 (SQL : encadrement numérique, jointures, dates).

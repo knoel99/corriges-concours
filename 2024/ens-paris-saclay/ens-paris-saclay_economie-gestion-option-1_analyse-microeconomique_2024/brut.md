@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, sans calculatrice. Elle étudie l’arbitrage entre consommation et loisir, d’abord pour une offre de travail positive, puis avec la possibilité de ne pas travailler. La dernière partie spécifie les préférences et examine la réponse au salaire, puis les effets d’une subvention salariale compensée par un impôt sur le revenu exogène.
@@ -31,6 +33,8 @@ La dépense de tout le revenu imposée par l’énoncé donne l’égalité. Le 
 ### Q1.2.1
 
 #### Solution
+
+Pour les calculs des deux premières parties, on suppose $u$ différentiable aux points étudiés. Les seuls axiomes de préférence ne garantissent pas cette propriété.
 
 Le lagrangien associé au budget, avec $\theta\ge0$, est
 
@@ -101,16 +105,16 @@ $$
 Elle a pour pente $-w/p$. Les extrémités du segment dans la fermeture du domaine sont $A=(0,Z/p)$, correspondant au travail pendant tout le temps disponible, et $B=(T,y/p)$, correspondant à l’absence de travail. Le prolongement de la droite coupe l’axe du loisir en $Z/w$, au-delà de $T$. Au point intérieur $E=(t^*,x^*)$, la courbe d’indifférence accessible la plus élevée est tangente à la droite dans le cas régulier. Le schéma la représente en pointillé.
 
 ```text
-x
-↑
-A ●      ·
-  │   ╲     ·
-  │       ╲   ·
-  │           ╲ ·
+  x
+  ↑
+A ●       ·
+  │   ╲    ·
+  │       ╲  ·
+  │           ╲·
   │               ● E
-  │               ┆   ╲  ·
-  │               ┆       ╲      · ·
-  │               ┆           ╲
+  │               ┆   ╲·
+  │               ┆       ╲ ·
+  │               ┆           ╲   ·
   │               ┆               ● B
   │               ┆               ┆
 O └───────────────┴───────────────┴──→ t
@@ -130,7 +134,9 @@ Les deux pentes au point $E$ coïncident d’après la condition de la Q1.2.3.
 
 Lorsque $w$ augmente, le point $B=(T,y/p)$ reste fixe. L’ordonnée à l’origine augmente et la pente devient plus forte en valeur absolue. La droite pivote autour de $B$ et se relève à gauche de ce point.
 
-Sur le graphique, on trace une parallèle à la nouvelle droite qui soutient la courbe d’indifférence initiale. Le point compensé offre au plus autant de loisir que le panier initial. Un panier au même niveau d’utilité avec plus de loisir coûtait déjà au moins autant que le panier initial. Au nouveau salaire, il coûterait strictement plus. L’effet de substitution accroît donc faiblement l’offre de travail. Le passage de la droite compensée à la nouvelle droite procure un gain de pouvoir d’achat, puisque le panier initial reste abordable avec une marge égale à la hausse du salaire multipliée par les heures initialement travaillées. Si le loisir est normal, cet effet de richesse accroît le loisir et réduit le travail. Si le loisir est inférieur, il agit en sens inverse.
+En supposant que les optima considérés existent, on trace sur le graphique une parallèle à la nouvelle droite qui soutient la courbe d’indifférence initiale. Le point compensé offre au plus autant de loisir que le panier initial. Un panier au même niveau d’utilité avec plus de loisir coûtait déjà au moins autant que le panier initial. Au nouveau salaire, il coûterait strictement plus. L’effet de substitution accroît donc faiblement l’offre de travail. La consommation compensée ne peut pas baisser, car avec moins de consommation et au plus autant de loisir, le panier compensé aurait coûté moins cher aux prix initiaux.
+
+Le passage de la droite compensée à la nouvelle droite procure un gain de pouvoir d’achat, puisque le panier initial reste abordable avec une marge égale à la hausse du salaire multipliée par les heures initialement travaillées. Par non-satiété locale, l’individu atteint donc une courbe d’indifférence plus élevée. Si la consommation est un bien normal, l’effet de richesse accroît aussi la consommation. Si le loisir est normal, cet effet de richesse accroît le loisir et réduit le travail. Si le loisir est inférieur, il agit en sens inverse.
 
 **L’effet total sur l’offre de travail est indéterminé.** Si le loisir est normal, l’offre augmente lorsque l’effet de substitution l’emporte sur l’effet de richesse et baisse dans le cas inverse.
 
@@ -207,16 +213,16 @@ Si $u_x'(B)=0$ et $u_t'(B)>0$, le test directionnel donne $F'(0^+)<0$ à tout sa
 Le choix de non-participation est $B=(T,y/p)$. Dans le cas régulier, la pente de la courbe d’indifférence en $B$ est $-w_R/p$. Lorsque $w<w_R$, elle est plus négative que la pente de la droite budgétaire. La courbe, en pointillé, se trouve au-dessus du segment budgétaire à gauche de $B$.
 
 ```text
-x
-↑
+  x
+  ↑
 A ●
-  │   ╲                 ·
-  │       ╲               ·
-  │           ╲             ·
-  │               ╲           ·
-  │                   ╲        ·
-  │                       ╲     ·
-  │                           ╲  ·
+  │   ╲              ·
+  │       ╲           ·
+  │           ╲        ·
+  │               ╲     ·
+  │                   ╲   ·
+  │                       ╲ ·
+  │                           ╲·
   │                               ● B
   │                               ┆
 O └───────────────────────────────┴──→ t
@@ -229,7 +235,9 @@ O └─────────────────────────
 
 #### Solution
 
-Une subvention versée par heure travaillée accroît le salaire net perçu, à $y$ et $p$ fixés. Comme le panier de non-participation $B$ reste le même, le salaire de réservation est inchangé. Il suffit que le salaire net dépasse strictement $w_R$. La droite budgétaire pivote alors assez autour de $B$ pour qu’une petite quantité de travail procure un gain d’utilité.
+Une subvention versée par heure travaillée accroît le salaire net perçu, à $y$ et $p$ fixés. Dans le cas régulier où $u_x'(B)>0$, le salaire de réservation est inchangé puisque le panier de non-participation $B$ reste le même. Il suffit que le salaire net dépasse strictement $w_R$. La droite budgétaire pivote alors assez autour de $B$ pour qu’une petite quantité de travail procure un gain d’utilité.
+
+Si $u_x'(B)=0$ et $u_t'(B)>0$, aucune subvention horaire finie ne suffit d’après la Q2.2. Si les deux dérivées s’annulent, il faut vérifier qu’au nouveau salaire un panier avec travail est strictement préféré à $B$.
 
 ## 3ème Partie — Préférences logarithmiques avec seuils
 
@@ -252,7 +260,7 @@ $$
 On maximise $\frac23\ln a+\frac13\ln b$ sous $pa+wb=M$. Il faut $M>0$ pour financer deux quantités excédentaires positives. La stricte concavité de l’objectif rend suffisantes les conditions du premier ordre. Elles donnent
 
 $$
-\frac{2b}{a}=\frac{w}{p}
+\frac{a}{2b}=\frac{w}{p}
 $$
 
 Ainsi $pa=2wb$, et le budget répartit $M$ à raison de deux tiers pour la consommation excédentaire et d’un tiers pour le loisir excédentaire. Les demandes marshalliennes et l’offre de travail sont
@@ -359,7 +367,7 @@ $$
 
 Dans ce cas, l’optimum unique est $t=T$ avec $x=y/p$. L’égalité est le seuil où l’offre intérieure calculée en Q3.2 atteint zéro. Pour $D\le0$, le coin est hors du domaine des logarithmes. Un choix avec travail existe alors si $M>0$.
 
-À revenu exogène donné, une subvention salariale suffisante peut faire passer le salaire net au-dessus du seuil de réservation. À salaire fixé, diminuer $y$ sous la borne de non-participation fait aussi entrer l’individu sur le marché du travail, pourvu que le choix reste réalisable. Un transfert exogène relève au contraire le salaire de réservation.
+À revenu exogène donné, une subvention salariale suffisante peut faire passer le salaire net au-dessus du seuil de réservation. À salaire fixé, diminuer $y$ sous la borne de non-participation fait aussi entrer l’individu sur le marché du travail, pourvu que le choix reste réalisable. Lorsque le coin est admissible, un transfert exogène relève au contraire le salaire de réservation.
 
 ### Q3.7
 
@@ -459,10 +467,15 @@ L’effet de substitution sur la consommation est $(h_x-\bar x)/(3w)$, puisque l
 
 Pour obtenir les effets de richesse, on multiplie par $l$ les dérivées par rapport au revenu exogène calculées à la Q3.5. Par unité de salaire supplémentaire, on obtient les effets suivants.
 
-| Quantité | Effet de substitution | Effet de richesse | Effet total |
-| --- | ---: | ---: | ---: |
-| Consommation $x$ | $\dfrac{2M}{9pw}$ | $\dfrac{2l}{3p}$ | $\dfrac{2A}{3p}$ |
-| Travail $l$ | $\dfrac{2M}{9w^2}$ | $-\dfrac{l}{3w}$ | $\dfrac{D}{3w^2}$ |
+$$
+\begin{array}{lcc}
+\text{Effet} & \text{Consommation } x & \text{Travail } l \\
+\hline
+\text{Substitution} & \dfrac{2M}{9pw} & \dfrac{2M}{9w^2} \\[6pt]
+\text{Richesse} & \dfrac{2l}{3p} & -\dfrac{l}{3w} \\[6pt]
+\text{Total} & \dfrac{2A}{3p} & \dfrac{D}{3w^2}
+\end{array}
+$$
 
 Le loisir devient plus cher, ce qui favorise par substitution la consommation et le travail. Le gain de richesse augmente la demande de consommation et de loisir. Les effets se renforcent donc pour $x$ et s’opposent pour $l$. Les sommes se simplifient en utilisant $l=A-M/(3w)$ et $D=M-wA$.
 
@@ -532,4 +545,4 @@ Si le revenu exogène après impôt doit rester strictement positif, la hausse d
 
 ## Bilan
 
-La hausse du salaire pivote autour du panier de non-participation, où le taux marginal de substitution détermine le salaire de réservation. Dans le modèle logarithmique, le signe de la réponse non compensée du travail dépend du revenu exogène net du coût du seuil de consommation. À utilité constante, la hausse du salaire accroît les heures travaillées et la consommation, et son financement par la taxe compensatrice laisse un déficit.
+Une hausse du salaire fait pivoter la droite budgétaire autour du panier de non-participation, où le taux marginal de substitution détermine le salaire de réservation. Dans le modèle logarithmique, le signe de la réponse non compensée du travail dépend du revenu exogène net du coût du seuil de consommation. À utilité constante, la hausse du salaire accroît les heures travaillées et la consommation, et son financement par la taxe compensatrice laisse un déficit.

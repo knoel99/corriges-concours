@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de mathématiques du diplôme national du brevet (DNB), série générale, session 2023 — sujet d'Amérique du Nord (code 23GENMATAN1, durée 2 h 00, 100 points, 7 pages). L'usage de la calculatrice avec le mode examen activé est autorisé (calculatrice « type collège » également) ; l'utilisation du dictionnaire est interdite. Le sujet comporte **cinq exercices indépendants**, que le candidat peut traiter dans l'ordre de son choix :
@@ -13,8 +15,6 @@
 - **Exercice 3 (20 points)** — partie A : lecture d'un diagramme en barres et taux d'évolution entre 2020 et 2021 ; partie B : série statistique des prix d'hôtels (étendue, moyenne, médiane) ;
 - **Exercice 4 (20 points)** — programmation par blocs (type Scratch) : construction d'un parallélogramme « pétale », puis d'un motif « Fleur » ;
 - **Exercice 5 (18 points)** — piste d'hippodrome (deux segments et deux demi-cercles) : longueur d'un tour, vitesse moyenne et conversion m/s → km/h, choix d'une marque de gazon au coût minimum.
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; plusieurs figures sont des images non lisibles (prisme de l'exercice 1 situation 4, figure de l'exercice 2, diagramme en barres de l'exercice 3 partie A, blocs de programme de l'exercice 4, schéma de la piste de l'exercice 5). Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée ; aucune valeur lisible seulement sur une image n'est inventée (limite détaillée dans la revue).
 
 ## Exercice 1 (20 points) — cinq situations indépendantes
 
@@ -46,18 +46,18 @@ $$\boxed{780 = 2^2 \times 3 \times 5 \times 13}$$
 
 Le jeu de 32 cartes contient une seule carte « 8 de pique », et le tirage est équiprobable :
 
-$$\boxed{P(\text{« 8 de pique »}) = \frac{1}{32}}$$
+$$\boxed{P(\text{8 de pique}) = \frac{1}{32}}$$
 
 ### Q2b — Situation 2.b : probabilité d'obtenir un roi ou un cœur
 #### Solution
 
-Il y a 4 rois et 8 cœurs dans le jeu, et le roi de cœur appartient aux deux : par le principe d'inclusion-exclusion, le nombre de cartes « roi ou cœur » est $4 + 8 - 1 = 11$.
+Il y a 4 rois et 8 cœurs dans le jeu, et le roi de cœur appartient aux deux : le nombre de cartes « roi ou cœur » est $4 + 8 - 1 = 11$.
 
 $$
-P(\text{« roi ou cœur »}) = \frac{11}{32}
+P(\text{roi ou cœur}) = \frac{11}{32}
 $$
 
-$$\boxed{P(\text{« roi ou cœur »}) = \frac{11}{32}}$$
+$$\boxed{P(\text{roi ou cœur}) = \frac{11}{32}}$$
 
 ### Q3 — Situation 3 : développer et réduire $A = (2x + 5)(3x - 4)$
 #### Solution
@@ -83,7 +83,17 @@ $$
 V = B \times h
 $$
 
-Ici la base est le triangle de la figure et $h$ la longueur d'une arête latérale. La figure du prisme est une image non transcrite dans le texte extrait (seules les cotes « 60 cm » et « 80 cm » y figurent en texte) : on calcule $B$ à partir des cotes du triangle et $h$ à partir de la cote de l'arête latérale lus sur la figure, puis $V = B \times h$. La valeur numérique exacte n'étant pas déductible du texte seul, elle n'est pas certifiée ici (limite signalée dans la revue).
+La base est un triangle rectangle dont les côtés de l'angle droit mesurent 60 cm et 80 cm. Son aire vaut
+
+$$
+B = \frac{60 \times 80}{2} = 2\,400\ \text{cm}^2.
+$$
+
+La hauteur du prisme est la longueur de l'arête latérale, soit 120 cm. On obtient donc
+
+$$
+\boxed{V = 2\,400 \times 120 = 288\,000\ \text{cm}^3}.
+$$
 
 ### Q4b — Situation 4.b : convertir ce volume en litres
 #### Solution
@@ -94,7 +104,9 @@ $$
 V(\text{L}) = \frac{V(\text{cm}^3)}{1\,000}
 $$
 
-**Méthode** : diviser le volume exprimé en cm³ par 1 000 pour l'exprimer en litres.
+$$
+\boxed{V = \frac{288\,000}{1\,000}\ \text{L} = 288\ \text{L}}
+$$
 
 ### Q5 — Situation 5 : aire du polygone 2
 #### Solution
@@ -109,7 +121,9 @@ $$\boxed{\mathcal{A}_2 = 99\ \text{cm}^2}$$
 
 ## Exercice 2 (22 points) — figure (triangle LNA, points O et H)
 
-On donne : $AN = 13$ cm, $LN = 5$ cm, $AL = 12$ cm, $ON = 3$ cm, avec $O \in [LN]$ et $H \in [NA]$ ; d'après la figure, les droites $(OH)$ et $(LA)$ sont parallèles.
+On donne $AN = 13$ cm, $LN = 5$ cm et $AL = 12$ cm.
+
+Le point O appartient à $[LN]$ et le point H à $[NA]$. On sait que $ON = 3$ cm. La figure code un angle droit en O, donc $(OH) \perp (LN)$.
 
 ### Q1 — Montrer que le triangle LNA est rectangle en L
 #### Solution
@@ -131,7 +145,11 @@ $$
 On constate que :
 
 $$
-LN^2 + LA^2 = 25 + 144 = 169 = AN^2
+\begin{aligned}
+LN^2 + LA^2 &= 25 + 144 \\
+             &= 169 \\
+             &= AN^2
+\end{aligned}
 $$
 
 D'après la **réciproque du théorème de Pythagore**, le triangle LNA est rectangle en L.
@@ -139,7 +157,9 @@ D'après la **réciproque du théorème de Pythagore**, le triangle LNA est rect
 ### Q2 — Montrer que la longueur OH est égale à 7,2 cm
 #### Solution
 
-Les points $O$ et $H$ appartiennent respectivement à $[LN]$ et $[NA]$, et $(OH) \parallel (LA)$ d'après la figure : d'après le **théorème de Thalès**,
+D'après la question 1, $(LA) \perp (LN)$. Comme $(OH) \perp (LN)$ également, les droites $(OH)$ et $(LA)$ sont parallèles.
+
+Les points $O$ et $H$ appartiennent respectivement à $[LN]$ et $[NA]$. Le **théorème de Thalès** donne alors
 
 $$
 \frac{ON}{LN} = \frac{OH}{LA}
@@ -152,7 +172,11 @@ $$
 Donc :
 
 $$
-OH = \frac{3}{5} \times LA = \frac{3}{5} \times 12 = \frac{36}{5}
+\begin{aligned}
+OH &= \frac{3}{5} \times LA \\
+   &= \frac{3}{5} \times 12 \\
+   &= \frac{36}{5}
+\end{aligned}
 $$
 
 $$\boxed{OH = 7{,}2\ \text{cm}}$$
@@ -176,7 +200,7 @@ $$\boxed{\widehat{LNA} \text{ vaut environ } 67° \text{ à l'unité près}}$$
 #### Solution
 
 - $O \in [LN]$ et $H \in [NA]$, donc $\widehat{LNA}$ et $\widehat{ONH}$ sont le **même angle** ;
-- $(OH) \parallel (LA)$ d'après la figure, donc $\widehat{OHN} = \widehat{ALN}$ (angles correspondants), et $\widehat{ALN} = 90°$ d'après Q1.
+- $\widehat{HON} = \widehat{ALN} = 90^\circ$ d'après le codage en O et la question 1.
 
 Les triangles LNA et ONH ont deux angles deux à deux égaux : ils sont **semblables**.
 
@@ -186,13 +210,21 @@ Les triangles LNA et ONH ont deux angles deux à deux égaux : ils sont **sembla
 Aire du triangle LNA (rectangle en L) :
 
 $$
-\mathcal{A}_{LNA} = \frac{LN \times LA}{2} = \frac{5 \times 12}{2} = 30\ \text{cm}^2
+\begin{aligned}
+\mathcal{A}_{LNA} &= \frac{LN \times LA}{2} \\
+                  &= \frac{5 \times 12}{2} \\
+                  &= 30\ \text{cm}^2
+\end{aligned}
 $$
 
 Les triangles LNA et ONH sont semblables (Q4), de rapport $\frac{ON}{LN} = \frac{3}{5}$ ; les aires sont multipliées par le carré du rapport :
 
 $$
-\mathcal{A}_{ONH} = \left(\frac{3}{5}\right)^2 \times \mathcal{A}_{LNA} = \frac{9}{25} \times 30 = 10{,}8\ \text{cm}^2
+\begin{aligned}
+\mathcal{A}_{ONH} &= \left(\frac{3}{5}\right)^2 \times \mathcal{A}_{LNA} \\
+                  &= \frac{9}{25} \times 30 \\
+                  &= 10{,}8\ \text{cm}^2
+\end{aligned}
 $$
 
 $$
@@ -219,12 +251,12 @@ $$\boxed{\text{LOHA représente } 64\ \% \text{ de l'aire du triangle LNA } \lef
 ### Q1a — Nombre de visiteurs en 2010
 #### Solution
 
-Le diagramme en barres est une image non transcrite dans le texte extrait (l'axe vertical est gradué de 50 000 en 50 000 visiteurs, de 0 à 450 000). **Méthode** : repérer la barre de l'année 2010 et lire l'ordonnée de son sommet sur l'axe vertical. La valeur exacte n'étant pas déductible du texte seul, elle n'est pas certifiée ici (limite signalée dans la revue).
+La barre de 2010 atteint la graduation **300 000 visiteurs**.
 
 ### Q1b — Année où le nombre de visiteurs a été le plus élevé
 #### Solution
 
-**Méthode** : repérer la barre la plus haute du diagramme et lire l'année correspondante sur l'axe horizontal. Même limite : la figure étant une image non transcrite, l'année du maximum n'est pas certifiée depuis le texte seul (limite signalée dans la revue).
+La barre la plus haute correspond à l'année **2019**.
 
 ### Q2 — L'objectif de +15 % entre 2020 et 2021 est-il atteint ?
 #### Solution
@@ -232,7 +264,11 @@ Le diagramme en barres est une image non transcrite dans le texte extrait (l'axe
 Taux d'évolution entre 2020 (187 216 visiteurs) et 2021 (219 042 visiteurs) :
 
 $$
-\frac{219\,042 - 187\,216}{187\,216} \times 100 = \frac{31\,826}{187\,216} \times 100 \approx 17{,}0\ \%
+\begin{aligned}
+\frac{219\,042 - 187\,216}{187\,216} &= \frac{31\,826}{187\,216} \\
+&\approx 0{,}170 \\
+&= 17{,}0\ \%
+\end{aligned}
 $$
 
 Seuil de l'objectif de 15 % :
@@ -256,7 +292,7 @@ $$
 e = 500 - 60
 $$
 
-$$\boxed{e = 440\ \text{€}}$$
+$$\boxed{e = 440\ \text{euros}}$$
 
 ### Q4 — Moyenne des prix facturés pour une nuit (arrondie à l'euro près)
 #### Solution
@@ -271,7 +307,7 @@ $$
 \bar{x} = \frac{1\,117\,000}{8\,350} \approx 133{,}77
 $$
 
-$$\boxed{\bar{x} \approx 134\ \text{€} \text{ (arrondie à l'euro près)}}$$
+$$\boxed{\bar{x} \approx 134\ \text{euros} \text{ (arrondie à l'euro près)}}$$
 
 ### Q5 — « Au moins la moitié des nuits est facturée à moins de 100 € » : vrai ou faux ?
 #### Solution
@@ -282,36 +318,38 @@ $$
 1\,200 + 1\,350 + 1\,000 + 1\,100 = 4\,650
 $$
 
-Or $4\,650 \geq 4\,175$ : plus de la moitié des nuits est facturée à moins de 100 €. (La médiane vaut d'ailleurs 90 €, puisque les 4 175e et 4 176e valeurs de la série triée sont dans la classe à 90 €.) Proportion :
+Comme $4\,650 > 4\,175$, plus de la moitié des nuits est facturée à moins de 100 €. (La médiane vaut d'ailleurs 90 €, puisque les 4 175e et 4 176e valeurs de la série triée sont dans la classe à 90 €.) Proportion :
 
 $$
 \frac{4\,650}{8\,350} \approx 0{,}557
 $$
 
-$$\boxed{\text{L'affirmation est vraie : environ } 55{,}7\ \% \text{ des nuits sont facturées à moins de } 100\ \text{€.}}$$
+$$\boxed{\text{L'affirmation est vraie : environ } 55{,}7\ \% \text{ des nuits sont facturées à moins de } 100\ \text{euros.}}$$
 
 ## Exercice 4 (20 points) — programmation par blocs et motif « Fleur »
 
-Le parallélogramme KLMN d'un pétale a pour côtés $KL = 35$ pas et $LM = 20$ pas, avec un angle de 120° en K (et 60° en M en lecture extérieure sur la figure).
+Le parallélogramme KLMN a pour côtés $KL = 35$ pas et $LM = 20$ pas. Les angles intérieurs indiqués sur la figure mesurent 120° en L et 60° en M.
 
 ### Q1a — Construire le parallélogramme KLMN (1 cm pour 5 pas)
 #### Solution
 
 Échelle : 1 cm représente 5 pas, donc $KL = 35$ pas correspond à $35 \div 5 = 7$ cm et $LM = 20$ pas à $20 \div 5 = 4$ cm.
 
-**Construction** : tracer le segment $[KL]$ de longueur 7 cm ; en K, tracer la demi-droite faisant un angle de 120° avec $[KL]$ et y placer N tel que $KN = 4$ cm ; construire M tel que KLMN soit un parallélogramme (alors $MN = 7$ cm, $LM = 4$ cm et l'angle en L vaut 60°).
+**Construction** — Tracer le segment horizontal $[KL]$ de longueur 7 cm, avec L à droite de K. En L, tracer au-dessus de $(KL)$ la demi-droite $[LM)$ telle que $\widehat{KLM} = 120^\circ$. Placer M à 4 cm de L sur cette demi-droite.
+
+Tracer par M la parallèle à $(KL)$ et par K la parallèle à $(LM)$. Leur intersection est N. On obtient ainsi le parallélogramme **KLMN**.
 
 ### Q1b — Valeurs des lignes 4, 5, 6 et 7 du bloc « Pétale »
 #### Solution
 
-En partant du point K en s'orientant vers la droite, le parallélogramme se trace côté par côté : avancer de 35 pas (K → L), tourner à gauche de 120°, avancer de 20 pas (L → M), tourner à gauche de 60°, avancer de 35 pas (M → N), tourner à gauche de 120°, avancer de 20 pas (N → K). Les lignes 4 à 7 se complètent donc, dans l'ordre :
+Le départ en K vers la droite est donné par l'énoncé. La ligne 2 place le stylo en position d'écriture et la ligne 3 répète deux fois les instructions suivantes.
 
 - ligne 4 : **avancer de 35 pas** ;
-- ligne 5 : **tourner à gauche de 120°** ;
+- ligne 5 : **tourner à gauche de 60°** ;
 - ligne 6 : **avancer de 20 pas** ;
-- ligne 7 : **tourner à gauche de 60°**.
+- ligne 7 : **tourner à gauche de 120°**.
 
-(Les lignes 1 à 3 du bloc, sur l'image, assurent le départ en K orienté vers la droite ; si elles contiennent une boucle « répéter 2 fois », ces quatre lignes referment exactement le parallélogramme, puisque $120° + 60° = 180°$ à chaque demi-tour. Limite sur l'image des lignes 1–3 signalée dans la revue.)
+Au premier passage, le lutin trace $[KL]$ et $[LM]$. Au second, il trace $[MN]$ et $[NK]$. La dernière rotation en K le réoriente vers la droite.
 
 ### Q2a — Valeur de la ligne 2 du bloc « Fleur »
 #### Solution
@@ -319,7 +357,8 @@ En partant du point K en s'orientant vers la droite, le parallélogramme se trac
 Le motif « Fleur » comporte 5 pétales, et la ligne 4 tourne de 72° avec $360 \div 72 = 5$ :
 
 $$
-\boxed{\text{Ligne 2 : répéter } 5 \text{ fois}}$$
+\boxed{\text{Ligne 2 : répéter } 5 \text{ fois}}
+$$
 
 ### Q2b — Expliquer le choix de la valeur « 72 » dans la ligne 4
 #### Solution
@@ -330,12 +369,15 @@ $$
 \frac{360°}{5} = 72°
 $$
 
-Après 5 répétitions, le lutin a tourné de $5 \times 72° = 360°$ : il retrouve sa direction de départ et le motif se referme exactement.
+Après chaque pétale, le lutin revient au centre. Les cinq rotations de la ligne 4 totalisent $5 \times 72^\circ = 360^\circ$ et lui font retrouver sa direction de départ.
 
 ### Q2c — Modifications des lignes 2 et 4 pour le nouveau motif
 #### Solution
 
-En comptant les pétales du nouveau motif (figure), soit $n$ ce nombre : la ligne 2 devient « répéter $n$ fois » et la ligne 4 « tourner de $\frac{360°}{n}$ » (degrés). **Règle** : ligne 2 = nombre de pétales du motif, ligne 4 = 360° divisé par ce nombre. Le nombre de pétales étant lisible uniquement sur l'image du nouveau motif, $n$ n'est pas certifié depuis le texte extrait (limite signalée dans la revue).
+On compte **12 pétales** sur le nouveau motif. Comme $360^\circ \div 12 = 30^\circ$, on modifie les deux lignes du bloc « Fleur ».
+
+- **Ligne 2** — répéter **12 fois**.
+- **Ligne 4** — tourner **à droite de 30°**.
 
 ## Exercice 5 (18 points) — piste d'hippodrome
 
@@ -370,13 +412,19 @@ $$\boxed{v \approx 15\ \text{m/s} \text{ (valeur approchée à l'unité près)}}
 ### Q2b — Conversion de cette vitesse en km/h
 #### Solution
 
-Comme $1\ \text{m/s} = 3{,}6\ \text{km/h}$ :
+Comme $1\ \text{m/s} = 3{,}6\ \text{km/h}$, la conversion de la valeur arrondie en 2a donne
 
 $$
-v \approx 15{,}13 \times 3{,}6 \approx 54{,}5
+\boxed{15\ \text{m/s} = (15 \times 3{,}6)\ \text{km/h} = 54\ \text{km/h}}
 $$
 
-$$\boxed{v \approx 54{,}5\ \text{km/h} \text{ (soit environ } 54\ \text{km/h à l'unité près)}}$$
+En conservant la longueur exacte du tour jusqu'à la conversion, on obtient
+
+$$
+\frac{1\,700 + 80\pi}{129} \times 3{,}6 \approx 54{,}46\ \text{km/h},
+$$
+
+soit également **54 km/h** à l'unité près.
 
 ### Q3 — Marque de gazon à choisir pour coûter le moins cher possible
 #### Solution
@@ -386,42 +434,42 @@ Il faut couvrir toute la surface de $73\,027\ \text{m}^2$ : le nombre de sacs es
 Marque A (500 m², 141,95 €) :
 
 $$
-\left\lceil \frac{73\,027}{500} \right\rceil = \lceil 146{,}054 \rceil = 147\ \text{sacs}
+\frac{73\,027}{500} = 146{,}054 \quad\text{donc il faut } 147\ \text{sacs}.
 $$
 
 $$
-147 \times 141{,}95 = 20\,866{,}65\ \text{€}
+147 \times 141{,}95 = 20\,866{,}65\ \text{euros}
 $$
 
 Marque B (400 m², 87,90 €) :
 
 $$
-\left\lceil \frac{73\,027}{400} \right\rceil = \lceil 182{,}5675 \rceil = 183\ \text{sacs}
+\frac{73\,027}{400} = 182{,}5675 \quad\text{donc il faut } 183\ \text{sacs}.
 $$
 
 $$
-183 \times 87{,}90 = 16\,085{,}70\ \text{€}
+183 \times 87{,}90 = 16\,085{,}70\ \text{euros}
 $$
 
 Marque C (300 m², 66,50 €) :
 
 $$
-\left\lceil \frac{73\,027}{300} \right\rceil = \lceil 243{,}4233 \rceil = 244\ \text{sacs}
+\frac{73\,027}{300} \approx 243{,}4233 \quad\text{donc il faut } 244\ \text{sacs}.
 $$
 
 $$
-244 \times 66{,}50 = 16\,226{,}00\ \text{€}
+244 \times 66{,}50 = 16\,226{,}00\ \text{euros}
 $$
 
-Comparaison : $16\,085{,}70\ \text{€} < 16\,226{,}00\ \text{€} < 20\,866{,}65\ \text{€}$.
+Comparaison : $16\,085{,}70\ \text{euros} < 16\,226{,}00\ \text{euros} < 20\,866{,}65\ \text{euros}$.
 
-$$\boxed{\text{Il faut choisir la marque B, pour un coût total de } 16\,085{,}70\ \text{€.}}$$
+$$\boxed{\text{Il faut choisir la marque B, pour un coût total de } 16\,085{,}70\ \text{euros.}}$$
 
 ## Bilan
 
-- **Exercice 1** : décomposition en facteurs premiers par divisions successives ; probabilité d'un événement élémentaire ($\frac{1}{32}$) et d'une union (inclusion-exclusion : $4 + 8 - 1 = 11$ sur 32) ; double distributivité ($6x^2 + 7x - 20$) ; volume d'un prisme droit $V = B \times h$ et conversion $1\ \text{L} = 1\ \text{dm}^3 = 1\,000\ \text{cm}^3$ ; agrandissement de coefficient $k$ : aires multipliées par $k^2$ (ici $9 \times 11 = 99\ \text{cm}^2$).
-- **Exercice 2** : réciproque de Pythagore ($5^2 + 12^2 = 13^2$) ; théorème de Thalès ($\frac{ON}{LN} = \frac{OH}{LA} = \frac{3}{5}$ donc $OH = 7{,}2$ cm) ; cosinus dans le triangle rectangle ($\cos = \frac{5}{13}$, angle ≈ 67°) ; similitude de triangles (deux angles égaux) et effet du rapport $k$ sur les aires ($k^2$) : LOHA = 30 − 10,8 = 19,2 cm², soit 64 % de l'aire de LNA.
-- **Exercice 3** : lecture d'un diagramme en barres ; taux d'évolution $\frac{V_{arrivée} - V_{départ}}{V_{départ}} \times 100 \approx 17{,}0\ \% \geq 15\ \%$ (objectif atteint) ; étendue = max − min = 440 € ; moyenne pondérée ≈ 134 € ; médiane/effectif cumulé : 4 650 nuits sur 8 350 à moins de 100 € → affirmation vraie.
-- **Exercice 4** : construction à l'échelle (1 cm pour 5 pas → 7 cm et 4 cm) ; bloc « Pétale » : avancer 35, tourner 120°, avancer 20, tourner 60° (boucle de 2) ; bloc « Fleur » : répéter 5 fois, tourner de $\frac{360°}{5} = 72°$ ; pour un motif à $n$ pétales : répéter $n$ fois et tourner de $\frac{360°}{n}$.
+- **Exercice 1** : décomposition en facteurs premiers par divisions successives ; probabilité d'un événement élémentaire ($\frac{1}{32}$) et décompte sans doublon ($4 + 8 - 1 = 11$ sur 32) ; double distributivité ($6x^2 + 7x - 20$).
+  Volume d'un prisme droit $V = B \times h$ et conversion $1\ \text{L} = 1\ \text{dm}^3 = 1\,000\ \text{cm}^3$ ; agrandissement de coefficient $k$ : aires multipliées par $k^2$ (ici $9 \times 11 = 99\ \text{cm}^2$).
+- **Exercice 2** : réciproque de Pythagore ($5^2 + 12^2 = 13^2$) ; théorème de Thalès ($\frac{ON}{LN} = \frac{OH}{LA} = \frac{3}{5}$ donc $OH = 7{,}2$ cm) ; cosinus dans le triangle rectangle ($\cos(\widehat{LNA}) = \frac{5}{13}$, angle ≈ 67°) ; similitude de triangles (deux angles égaux) et effet du rapport $k$ sur les aires ($k^2$) : LOHA = 30 − 10,8 = 19,2 cm², soit 64 % de l'aire de LNA.
+- **Exercice 3** : lecture d'un diagramme en barres ; taux d'évolution $\frac{31\,826}{187\,216} \approx 17{,}0\ \% \geq 15\ \%$ (objectif atteint) ; étendue = max − min = 440 € ; moyenne pondérée ≈ 134 € ; médiane/effectif cumulé : 4 650 nuits sur 8 350 à moins de 100 € → affirmation vraie.
+- **Exercice 4** : construction à l'échelle (1 cm pour 5 pas → 7 cm et 4 cm) ; bloc « Pétale » : avancer 35, tourner à gauche de 60°, avancer 20, tourner à gauche de 120° (boucle de 2) ; bloc « Fleur » : répéter 5 fois, tourner de $\frac{360°}{5} = 72°$ ; pour un motif à $n$ pétales : répéter $n$ fois et tourner de $\frac{360°}{n}$.
 - **Exercice 5** : périmètre = 2 × 850 + 2π × 40 = 1 700 + 80π ≈ 1 951 m ; vitesse moyenne $v = \frac{d}{t}$ avec $t = 129$ s → ≈ 15 m/s, et $1\ \text{m/s} = 3{,}6\ \text{km/h}$ → ≈ 54 km/h ; achat optimal : arrondi supérieur du nombre de sacs puis coût total — marque B (16 085,70 €).
-- **Limites** : questions appuyées sur des images non transcrites (prisme ex. 1 situation 4, diagramme en barres ex. 3 partie A questions 1a/1b, blocs de programme ex. 4 lignes 1–3 et motif modifié, parallélisme sur la figure ex. 2) → méthode donnée, réponses déductibles du texte indiquées, aucune valeur inventée (détail dans la revue).

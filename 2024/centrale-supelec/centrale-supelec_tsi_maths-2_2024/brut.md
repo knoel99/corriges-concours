@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve « Fonctions génératrices et applications » dure 4 heures, calculatrice autorisée. La partie I (Q1 à Q14) utilise des polynômes pour déterminer si la somme de deux dés indépendants peut être uniforme. La partie II (Q15 à Q26) relie les dérivées d’une série entière aux moments d’une variable aléatoire, puis étudie deux lois construites à partir de la loi de Poisson.
@@ -173,12 +175,12 @@ $$\boxed{f(\lambda)=\frac{e^\lambda-e^{-\lambda}}{2}}$$
 En zéro, Q20 et Q21 donnent
 $$\boxed{P(Y=0)=e^{-\lambda}+\frac{1-e^{-2\lambda}}{2}}$$
 Pour chaque entier $k\ge1$, l’événement $\{Y=k\}$ coïncide avec $\{X=2k\}$. Donc
-$$\boxed{P(Y=k)=e^{-\lambda}\frac{\lambda^{2k}}{(2k)!}\quad(k\ge1)}$$
+$$\boxed{P(Y=k)=e^{-\lambda}\frac{\lambda^{2k}}{(2k)!}}$$
 La variable $Y$ ne prend pas de valeur en dehors de $\mathbb N$.
 
 ### Q23
 #### Solution
-Comme $0\le Y\le X/2$, la variable $Y$ admet une espérance. D’après sa loi,
+Comme $0\le Y\le X/2$ et que $X$ admet une espérance finie d’après Q19, la variable $Y$ admet une espérance. D’après sa loi,
 $$\begin{aligned}
 \mathbb E(Y)&=e^{-\lambda}\sum_{k=1}^{\infty}k\frac{\lambda^{2k}}{(2k)!}\\
 &=\frac{\lambda e^{-\lambda}}{2}\sum_{k=1}^{\infty}\frac{\lambda^{2k-1}}{(2k-1)!}\\
@@ -213,4 +215,4 @@ $$\boxed{V(Z)=p\lambda+p(1-p)\lambda^2}$$
 
 ## Bilan
 
-Dans le problème des dés, l’indépendance impose deux facteurs de degré impair alors que le polynôme de la loi uniforme des sommes n’a aucune racine réelle. Pour les lois infinies, les dérivées en $1$ donnent l’espérance et le moment factoriel d’ordre deux. Les deux applications à la loi de Poisson reposent respectivement sur la séparation des indices pairs et impairs et sur la distinction des deux valeurs d’une variable de Bernoulli.
+Dans le problème des dés, l’indépendance impose deux facteurs de degré impair alors que le polynôme de la loi uniforme des sommes n’a aucune racine réelle. Lorsque le rayon de convergence est strictement supérieur à $1$, les dérivées en $1$ donnent l’espérance et le moment factoriel d’ordre deux. Les deux applications à la loi de Poisson reposent respectivement sur la séparation des indices pairs et impairs et sur la distinction des deux valeurs d’une variable de Bernoulli.

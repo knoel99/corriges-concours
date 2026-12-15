@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L'épreuve dure 4 h, calculatrice autorisée. Les 41 questions forment deux parties indépendantes : l'installation d'un écran solaire spatial (Q1 à Q24) et la rénovation énergétique d'une résidence (Q25 à Q41). Pour les figures dont seule la légende est disponible, on distingue les prévisions calculables des valeurs qui nécessitent une lecture graphique.
+L'épreuve dure 4 h, calculatrice autorisée. Les 41 questions forment deux parties indépendantes : l'installation d'un écran solaire spatial (Q1 à Q24) et la rénovation énergétique d'une résidence (Q25 à Q41).
 
 ## Partie I — Installer un écran solaire dans l'espace ?
 
@@ -67,7 +69,11 @@ Le changement $y\mapsto-y$ conserve la première équation et change le signe de
 ### Q6
 #### Solution
 
-Les équilibres sont les points stationnaires du potentiel effectif. Sur l'axe, l'ordre est **$L_3$, Soleil, $L_1$, Terre, $L_2$**. Hors de l'axe, diviser la seconde équation de Q4 par $y$ et la combiner avec la première donne $d_T=d_S=D$ : $L_4$ et $L_5$ forment chacun un triangle équilatéral avec $S$ et $T$.
+Les équilibres sont les points stationnaires du potentiel effectif. Sur la figure A, les cols sur l'axe se placent dans l'ordre **$L_3$, Soleil, $L_1$, Terre, $L_2$**. Les deux maxima hors de l'axe se repèrent à l'intérieur des courbes fermées de niveau le plus élevé.
+
+Pour $y\ne0$, on retranche à la première équation de Q4 la seconde multipliée par $x/y$. On obtient $d_T=d_S$, puis $d_T=d_S=D$ par la seconde équation.
+
+Les points $L_4$ et $L_5$ forment des triangles équilatéraux avec $S$ et $T$.
 
 Pour placer les points sur la carte A, voici les coordonnées **calculées pour la carte**, soit $a=0{,}1$. Les trois abscisses colinéaires s'obtiennent en annulant le membre de gauche de la première équation de Q4 à $y=0$.
 
@@ -79,7 +85,27 @@ Pour placer les points sur la carte A, voici les coordonnées **calculées pour 
 | $L_4$ | $0{,}40$ | $+\sqrt{3}/2$ |
 | $L_5$ | $0{,}40$ | $-\sqrt{3}/2$ |
 
-Les trois points colinéaires sont des **cols instables**. Les points triangulaires sont des maxima du potentiel effectif dans le plan ; leur stabilité dynamique ne se lit pas sur ce seul fait, à cause de la force de Coriolis. En linéarisant dans le plan avec un mode $e^{\lambda t}$, on obtient aux points triangulaires
+Soit $H$ la matrice des dérivées secondes de $-E_p/m$ dans le plan. La force de Coriolis couple les écarts selon $x$ et $y$. Un mode en $e^{\lambda t}$ vérifie le système linéarisé
+
+$$
+\begin{pmatrix}
+\lambda^2-H_{xx}&-2\omega\lambda-H_{xy}\\
+2\omega\lambda-H_{xy}&\lambda^2-H_{yy}
+\end{pmatrix}
+\binom{X}{Y}=\binom{0}{0}.
+$$
+
+L'annulation du déterminant donne $\lambda^4+(4\omega^2-\operatorname{tr}H)\lambda^2+\det H=0$. Aux cols, $\det H<0$ donne une racine positive en $\lambda^2$, d'où **l'instabilité**. Aux points triangulaires, les dérivées des accélérations de Q4 donnent
+
+$$
+\begin{aligned}
+H_{xx}&=\frac{3}{4}\omega^2,\\
+H_{yy}&=\frac{9}{4}\omega^2,\\
+H_{xy}&=\pm\frac{3\sqrt{3}}{4}(1-2a)\omega^2.
+\end{aligned}
+$$
+
+Le polynôme devient alors
 
 $$\lambda^4+\omega^2\lambda^2+\frac{27}{4}a(1-a)\omega^4=0.$$
 
@@ -112,7 +138,7 @@ Le rapport $\varepsilon/D\simeq0{,}010$ justifie le développement.
 ### Q9
 #### Solution
 
-Il faut relever l'abscisse du **maximum axial du potentiel situé juste à gauche de la Terre** et la soustraire à celle de la Terre. Le calcul prédit $x_{L_1}/D=1-a-\epsilon\simeq0{,}990$ dans le repère barycentrique, soit un écart d'environ **$0{,}010D=1{,}5$ million de kilomètres**. Le zoom de la figure 2 n'est pas lisible dans l'extrait : la comparaison graphique indépendante n'est pas chiffrable.
+Sur le zoom de la figure 2b, le **maximum axial situé juste à gauche du puits terrestre** est à $x_{L_1}/D\simeq0{,}990$. La Terre est à $x_T/D\simeq1{,}000$. On lit donc **$\varepsilon_{\text{graphe}}\simeq0{,}010D\simeq1{,}5\times10^9\ \mathrm m$**, en accord avec Q8.
 
 *I.C.2) Dynamique des flyers au voisinage de L1*
 
@@ -164,7 +190,7 @@ Les six pentes sont évaluées **au même instant $n$**. Le pas $h$ est ici un p
 ### Q14
 #### Solution
 
-Avec la borne supérieure exclue comme dans le `arange` de la figure B, le pas est $\tau_f/N$. La construction ci-dessous garantit exactement $N$ instants.
+Avec la borne supérieure exclue dans la figure B, le pas à inscrire est $\tau_f/N$.
 
 ```python
 import numpy as np
@@ -172,9 +198,11 @@ import numpy as np
 def resol(init, tau_f, N):
     global A, B, C
     h = tau_f / N
-    tau = h * np.arange(N)
-    u, v, w, up, vp, wp = np.zeros((6, N))
+    tau = np.arange(0, tau_f, h)
+    u = np.zeros(N); v = np.zeros(N); w = np.zeros(N)
+    up = np.zeros(N); vp = np.zeros(N); wp = np.zeros(N)
     u[0], v[0], w[0], up[0], vp[0], wp[0] = init
+    tau = tau[:N]
     p = 4 * np.pi
     k = 4 * np.pi**2
     for i in range(N - 1):
@@ -187,23 +215,23 @@ def resol(init, tau_f, N):
     return tau, u, v, w, up, vp, wp
 ```
 
-Si l'on veut inclure $\tau_f$ avec $N\ge2$ points, il faut prendre ensemble `tau = np.linspace(0, tau_f, N)` et `h = tau_f / (N - 1)`.
+Le découpage `tau[:N]` élimine un éventuel point de trop dû aux arrondis flottants. Si l'on veut inclure $\tau_f$ avec $N\ge2$ points, il faut prendre ensemble `tau = np.linspace(0, tau_f, N)` et `h = tau_f / (N - 1)`.
 
 ### Q15
 #### Solution
 
-Le modèle prévoit un **éloignement générique dans le plan**, malgré les oscillations verticales bornées. En posant $s=\omega t$, les modes plans proportionnels à $e^{ks}$ vérifient
+La figure 4 montre un départ depuis $L_1$ avec une vitesse non nulle. La coordonnée verticale $\gamma/\varepsilon$ atteint environ $3\times10^{-4}$ puis change de signe. Le flyer s'éloigne surtout dans le plan orbital, vers les $\alpha>0$ et $\beta<0$. À la fin du tracé, $\alpha/\varepsilon\simeq0{,}09$.
+
+En posant $s=\omega t$, les modes plans proportionnels à $e^{ks}$ vérifient
 
 $$(k^2-A)(k^2-B)+4k^2=0.$$
 
-Comme $A>0$ et $B<0$, le produit des racines en $k^2$ est négatif : il existe un mode exponentiellement croissant et une paire de modes oscillants. Une vitesse initiale qui excite le mode croissant fait quitter le voisinage de $L_1$. Une vitesse purement verticale ne l'excite pas dans ce modèle. La figure 4 n'étant pas visible, on ne peut préciser les amplitudes tracées.
+Comme $A>0$ et $B<0$, le produit des racines en $k^2$ est négatif : il existe un mode exponentiellement croissant et une paire de modes oscillants. Une vitesse initiale qui excite le mode croissant fait quitter le voisinage de $L_1$. Une vitesse purement verticale ne l'excite pas dans ce modèle.
 
 ### Q16
 #### Solution
 
-On relève le temps réduit $\tau_s$ auquel le déplacement cesse d'être petit à l'échelle choisie autour de $L_1$. La durée cherchée est **$t_s=(2\pi/\omega)\tau_s\simeq(1\ \mathrm{an})\,\tau_s$**, pour un départ à $\tau=0$.
-
-La figure 4 ne fournit pas d'abscisse lisible dans l'extrait. Une échelle calculable est le temps de multiplication par $e$ du mode instable : pour $A\simeq9$ et $B\simeq-3$, Q15 donne $k_+\simeq2{,}5$, soit $1/(k_+\omega)\simeq23$ jours. **Ce n'est pas la durée de séjour**, qui dépend de l'amplitude initiale et du seuil de sortie.
+L'oscillation verticale sert d'horloge. Le flyer part de $\gamma=0$, passe par un maximum puis recoupe $\gamma=0$ après une demi-période. À la fin du tracé, le déplacement horizontal atteint environ $0{,}1\varepsilon$ et $\gamma$ approche de son premier minimum, atteint aux trois quarts d'une période. Comme $T_z\simeq6$ mois d'après Q11, le temps pour atteindre cet éloignement est **de l'ordre de quatre mois**.
 
 *I.C.3) Effet de la pression de radiation*
 
@@ -246,11 +274,13 @@ $$\boxed{\mathrm{Ti(s)}+2\,\mathrm{H_2O(l)}\longrightarrow\mathrm{TiO_2(s)}+2\,\
 ### Q21
 #### Solution
 
-Modélisons la couche par des tubes droits de même hauteur, à parois de masse volumique $\rho$ (Q19), ouverts, avec une masse négligeable dans les vides. La fraction volumique de solide $\phi$ est alors sa fraction de surface en coupe transversale. Pour $n$ tubes de diamètres extérieur $d_o$ et intérieur $d_i$ sur une aire représentative $S_v$,
+On modélise la couche par des tubes droits, parallèles et de même hauteur, à parois compactes de masse volumique $\rho$ (Q19). On néglige la masse dans les vides et les fonds des tubes. On lit un diamètre intérieur typique $d_i\simeq30\ \mathrm{nm}$ sur la figure 7. Les barres d'échelle des vues détaillées donnent un diamètre extérieur de l'ordre de $d_o\simeq150\ \mathrm{nm}$.
 
-$$\boxed{\rho_{\rm nano}=\rho\phi,\qquad \phi=\frac{n\pi(d_o^2-d_i^2)}{4S_v}.}$$
+En supposant les tubes tangents en réseau triangulaire, on divise l'aire de la couronne par l'aire $\sqrt{3}\,d_o^2/2$ attribuée à chaque tube. La fraction solide vaut
 
-On doit compter les tubes et mesurer les sections sur la micrographie, ou mesurer directement la fraction occupée par les parois. **La figure 7 extraite ne permet pas de chiffrer $\phi$.**
+$$\phi=\frac{\pi}{2\sqrt3}\left[1-\left(\frac{d_i}{d_o}\right)^2\right]\simeq0{,}87.$$
+
+$$\boxed{\rho_{\rm nano}=\rho\phi\simeq3{,}7\times10^3\ \mathrm{kg\,m^{-3}}.}$$
 
 ### Q22
 #### Solution
@@ -263,7 +293,7 @@ Pour une couche de hauteur $H$ sur $S=3{,}14\ \mathrm{cm^2}$ (unité d'aire rét
 
 $$\boxed{\theta=\frac{\rho_{\rm nano}SH}{m_{\max}}\simeq\frac{\phi H}{3{,}50\ \mathrm{\mu m}}.}$$
 
-La hauteur et la fraction solide de la figure 7 manquent pour conclure numériquement. Un rendement inférieur à l'unité peut traduire une dissolution d'oxyde ou des réactions concurrentes.
+La figure 7 donne $H\simeq3{,}5\ \mathrm{\mu m}$. On déduit de la fraction solide estimée en Q21 une masse d'oxyde d'environ $4{,}1\ \mathrm{mg}$ et **$\theta\simeq0{,}87$**, soit environ $90\,\%$ compte tenu du modèle géométrique. Une dissolution d'oxyde ou des réactions concurrentes peuvent expliquer une efficacité inférieure à l'unité.
 
 **I.E – Coût de la mise en orbite des flyers**
 
@@ -275,11 +305,13 @@ L'asymptote verticale est à la distance **$\varepsilon\simeq1{,}5\times10^6\ \m
 ### Q24
 #### Solution
 
-On prend $\rho_s=5\ \mathrm{g\,m^{-2}}$, unité de la légende de la figure 8. Il faut lire la masse à l'intersection de cette courbe et de celle de $R=3{,}2\,\%$. Pour une ordonnée $m_9$ en milliards de kilogrammes,
+On prend l'unité de masse surfacique indiquée en légende de la figure 8.
 
-$$\boxed{C_{\rm transport}=m_9\times10^{11}\ \text{dollars}.}$$
+Les courbes $\rho_s=5\ \mathrm{g\,m^{-2}}$ et $R=3{,}2\,\%$ se croisent pour une distance à la Terre d'environ $1{,}7\times10^6\ \mathrm{km}$. On lit une ordonnée légèrement inférieure à 20, soit une masse d'environ $1{,}9\times10^{10}\ \mathrm{kg}$. Au tarif de 100 dollars par kilogramme,
 
-Les tracés de l'intersection ne sont pas lisibles. On peut néanmoins estimer l'échelle du coût : pour un petit écran central retirant la lumière de sa surface apparente, vu du centre de la Terre devant un Soleil uniforme, la fraction masquée est le rapport des angles solides. À la distance $d$ de la Terre, l'aire nécessaire est alors $A\simeq\mu\pi(dR_S/D)^2$. Sur la plage $d=1{,}5$ à $3{,}0$ millions de kilomètres de l'abaque, $\rho_s A$ est de l'ordre de $1{,}4\times10^{10}$ à $5{,}5\times10^{10}\ \mathrm{kg}$. **L'ordre de grandeur est de quelques milliers de milliards de dollars**, soit quelques pour cent du PIB mondial annuel indiqué. C'est une estimation géométrique, pas la lecture du croisement ; elle ne couvre ni la fabrication ni la maintenance.
+$$\boxed{C_{\rm transport}\simeq1{,}9\times10^{12}\ \text{dollars}.}$$
+
+Ce transport seul représente environ **$2\,\%$ du PIB mondial de 2021**. Il resterait à financer la fabrication et le maintien en position.
 
 ## Partie II — Agir sur Terre — Rénovation énergétique des bâtiments
 
@@ -290,7 +322,7 @@ Les tracés de l'intersection ne sont pas lisibles. On peut néanmoins estimer l
 ### Q25
 #### Solution
 
-La conductance totale de déperdition est $K=\sum_j U_jS_j+\psi L_{\rm ponts}$. Les contributions, en $\mathrm{W\,K^{-1}}$, sont respectivement $17\,854$, $2\,354$, $5\,791$, $4\,111$ et $3\,877$, soit $K\simeq33\,988\ \mathrm{W\,K^{-1}}$ pour toute la résidence. En régime stationnaire,
+La conductance totale de déperdition est $K=\sum_j U_jS_j+\psi L_{\rm ponts}$. Les contributions successives sont de 17 854, 2 354, 5 791, 4 111 et 3 877 watts par kelvin. Au total, $K\simeq33\,988\ \mathrm{W\,K^{-1}}$ pour toute la résidence. En régime stationnaire,
 
 $$\boxed{P_c=K(T_{i,\rm ref}-T_{e,\rm ref})\simeq884\ \mathrm{kW}.}$$
 
@@ -320,7 +352,12 @@ $$Q_m c\,[T(x)-T(x+\mathrm dx)]=g(T(x)-T_e)\,\mathrm dx.$$
 
 D'où
 
-$$\boxed{\frac{\mathrm dT}{\mathrm dx}+\frac{T}{\xi}=\frac{T_e}{\xi},\qquad \xi=Q_mcr.}$$
+$$
+\boxed{\begin{aligned}
+\frac{\mathrm dT}{\mathrm dx}+\frac{T}{\xi}&=\frac{T_e}{\xi},\\
+\xi&=Q_mcr.
+\end{aligned}}
+$$
 
 ### Q28
 #### Solution
@@ -343,16 +380,18 @@ Pour le transfert de l'eau vers l'extérieur, $r=r_1+r_2$.
 
 Posons $\kappa=r_2/r$. La température intérieure vaut $T_i(x)=T_e+\kappa(T_0-T_e)e^{-x/\xi}$ et décroît. L'entrée minimale est donc réglée par $T_i(L)=T_{\min}$. Avec $\xi=5{,}73\ \mathrm{km}$,
 
-$$\boxed{T_0=T_e+\frac{T_{\min}-T_e}{\kappa}e^{L/\xi}\simeq79{,}9\,^\circ\mathrm C.}$$
+$$\boxed{T_0=T_e+\frac{T_{\min}-T_e}{\kappa}e^{L/\xi}\simeq79{,}85\,^\circ\mathrm C.}$$
 
 Le premier logement est alors à environ $24{,}0\,^\circ\mathrm C$.
 
 ### Q31
 #### Solution
 
-Dans le réseau parfaitement équilibré, $P_{\rm eq}=L(T_{\min}-T_e)/r_2=75{,}0\ \mathrm{kW}$. Dans le réseau en série réglé selon Q30, le profil intérieur vérifie $T_i(x)-T_e=(T_{\min}-T_e)e^{(L-x)/\xi}$. L'intégration des pertes $(T_i-T_e)\,\mathrm dx/r_2$ donne $P_{\rm série}\simeq89{,}8\ \mathrm{kW}$ et
+Dans le réseau parfaitement équilibré, $P_{\rm eq}=L(T_{\min}-T_e)/r_2=75{,}0\ \mathrm{kW}$.
 
-$$\boxed{\frac{P_{\rm série}-P_{\rm eq}}{P_{\rm eq}}=\frac{e^{L/\xi}-1}{L/\xi}-1\simeq19{,}7\,\%.}$$
+Dans le réseau en série réglé selon Q30, le profil intérieur vérifie $T_i(x)-T_e=(T_{\min}-T_e)e^{(L-x)/\xi}$. L'intégration des pertes $(T_i-T_e)\,\mathrm dx/r_2$ donne $P_{\text{série}}\simeq89{,}8\ \mathrm{kW}$ et
+
+$$\boxed{\frac{P_{\text{série}}-P_{\rm eq}}{P_{\rm eq}}=\frac{e^{L/\xi}-1}{L/\xi}-1\simeq19{,}7\,\%.}$$
 
 ### Q32
 #### Solution
@@ -364,7 +403,11 @@ $$\boxed{T(J^+)=T_e+(T_0-T_e)\left[\frac{Q_1}{Q_m}e^{-x_J/\xi_1}+\frac{Q_{m,2}}{
 ### Q33
 #### Solution
 
-À **température d'entrée maintenue à celle de Q30**, on peut choisir le plus grand débit dérivé qui ne fait passer aucun logement sous $19\,^\circ\mathrm C$. Posons $q=Q_{m,2}/Q_m$, $b=L/(2\xi)$ et $E_b=e^{-b}$. Pour $x_J=L/2$, les écarts $T_i-T_e$, rapportés à $\kappa(T_0-T_e)$, ont pour minima sur les deux branches successives
+La figure 14 compare les fractions de débit dérivé 0, 0,4, 0,5 et 0,6. Pour $q=0{,}6$, la température juste avant $J$ tombe à environ $18\,^\circ\mathrm C$.
+
+Avec $q=0{,}5$, elle atteint tout juste $19\,^\circ\mathrm C$ et le dernier logement reste à environ $19{,}2\,^\circ\mathrm C$. Avec $q=0{,}4$, le refroidissement de l'eau au retour est plus marqué, ce qui augmente les pertes totales à température d'entrée fixée. On retient **$Q_{m,2}=0{,}50\ \mathrm{kg\,s^{-1}}$**.
+
+Pour le calcul des pertes à température d'entrée fixée, on utilise Q28, Q29 et Q32. Posons $q=Q_{m,2}/Q_m$, $b=L/(2\xi)$ et $E_b=e^{-b}$. Pour $x_J=L/2$, les écarts $T_i-T_e$, rapportés à $\kappa(T_0-T_e)$, ont pour minima sur les deux branches successives
 
 $$
 \begin{aligned}
@@ -373,16 +416,16 @@ g(q)&=E_b[(1-q)p(q)+q] &&\text{en }L.
 \end{aligned}
 $$
 
-$p$ décroît et $g$ croît avec $q$ : à l'aval, la dérivation réchauffe le retour et réduit la puissance soutirée. Le seuil de confort est $E_b^2$, atteint en $J^-$ pour $q=1/2$. Le réglage limite est donc **$Q_{m,2}=0{,}50\ \mathrm{kg\,s^{-1}}$**. Si l'on ajuste aussi $T_0$ pour égaliser les deux minima, $p=g$ donne **$Q_{m,2}\simeq0{,}48\ \mathrm{kg\,s^{-1}}$**. Le choix est voisin de la moitié du débit ; la liste des valeurs effectivement testées n'est pas lisible sur la figure 14.
+À température d'entrée fixée, $g$ croît avec $q$, ce qui réduit la puissance soutirée. Le seuil de confort est $E_b^2$, atteint en $J^-$ pour $q=1/2$, en accord avec la figure.
 
 ### Q34
 #### Solution
 
-À $T_0$ fixé, la puissance fournie est $Q_mc(T_0-T(L))$ ; elle est proportionnelle à $1-g(q)$. Au réglage $q=1/2$ de Q33, l'économie relative au circuit initial est donc
+Les deux courbes de la figure 14 partent de la même température. La puissance fournie est $Q_mc[T_0-T(L)]$ et est proportionnelle à $1-g(q)$ à $T_0$ fixé. Au réglage retenu en Q33, l'économie relative au circuit initial est
 
 $$\boxed{\frac{g(1/2)-E_b^2}{1-E_b^2}=\frac{E_b(1-E_b)}{2(1+E_b)}\simeq3{,}7\,\%.}$$
 
-Si l'on règle aussi $T_0$ pour que les deux minima valent $19\,^\circ\mathrm C$, la puissance est proportionnelle à $(1-g)/\min(p,g)$ ; le gain par rapport à Q30 atteint **environ $4{,}7\,\%$** à $q\simeq0{,}48$. Pour les essais exacts de la figure, il faudrait comparer les aires sous les profils de $T_i-T_e$, dont les tracés manquent.
+Une intégration graphique des aires sous les profils $q=0$ et $q=0{,}5$, mesurées à partir de la référence $T_e=7\,^\circ\mathrm C$ donne un gain du même ordre, entre $3$ et $4\,\%$.
 
 **II.C – Actions à moyen terme**
 
@@ -391,9 +434,13 @@ Si l'on règle aussi $T_0$ pour que les deux minima valent $19\,^\circ\mathrm C$
 ### Q35
 #### Solution
 
-Notons $f_m=U_m S_m/K\simeq0{,}525$ la part initiale des murs. Pour une épaisseur $e_i$ de conductivité $\lambda$, le nouveau coefficient est $U'_m=(1/U_m+e_i/\lambda)^{-1}$. Seules les pertes murales changent. En imposant $S_m(U_m-U'_m)=\mu K$, on obtient, pour $\mu<f_m$,
+Notons $f_m=U_m S_m/K\simeq0{,}525$ la part initiale des murs. Pour une épaisseur $e_i$ de conductivité $\lambda$, le nouveau coefficient est $U'_m=(1/U_m+e_i/\lambda)^{-1}$.
 
-$$\boxed{e_i=\frac{\lambda}{U_m}\frac{\mu}{f_m-\mu}\simeq0{,}070\ \mathrm m\quad(\mu=45\,\%).}$$
+Seules les pertes murales changent. En imposant $S_m(U_m-U'_m)=\mu K$, on obtient, pour $\mu<f_m$,
+
+$$\boxed{e_i=\frac{\lambda}{U_m}\frac{\mu}{f_m-\mu}.}$$
+
+Pour $\mu=45\,\%$, on trouve $e_i\simeq0{,}070\ \mathrm m$.
 
 **Une seule couche de 12 cm suffit.** Elle réduit les pertes totales de $47{,}9\,\%$, contre $50{,}1\,\%$ pour deux couches. Le gain supplémentaire n'est que de $2{,}2$ points pour environ $1{,}41$ million d'euros de panneaux en plus, hors pose : la seconde couche est peu intéressante dans ce modèle.
 
@@ -420,7 +467,25 @@ Sur le diagramme, $h$ croît vers la droite et $p$ vers le haut. Le tracé fléc
 | $3\to4$ | Descendre verticalement, à $h_4=h_3$, jusqu'à $6\ \mathrm{bar}$. |
 | $4\to1$ | Revenir horizontalement vers la droite : vaporisation puis surchauffe. |
 
-Cette construction détermine le cycle ; les graduations de la figure C ne sont pas reproduites dans le texte.
+La figure C donne les coordonnées approchées suivantes.
+
+| Point | $p$ ($\mathrm{bar}$) | $h$ ($\mathrm{kJ\,kg^{-1}}$) |
+|---|---:|---:|
+| 1 | $6$ | $415$ |
+| 2 | $32$ | $455$ |
+| 3 | $32$ | $310$ |
+| 4 | $6$ | $310$ |
+
+Tracé fléché, hors échelle :
+
+```text
+p
+^     3 <----------------------------- 2
+|     |                              /
+|     v                             /
+|     4 -------------------------> 1
++---------------------------------------> h
+```
 
 ### Q38
 #### Solution
@@ -429,16 +494,16 @@ En négligeant les variations d'énergie cinétique et potentielle, le compresse
 
 $$\boxed{\mathrm{COP}_{\rm cycle}=\frac{h_2-h_3}{h_2-h_1}.}$$
 
-Les trois enthalpies de la figure C ne sont pas lisibles. Le rapport **mesuré en priorité puissance**, $58{,}70/32{,}60\simeq1{,}80$, ne remplace pas leur lecture. Des écarts entre cycle modélisé et machine sont attendus : compression non isentropique en pratique, pertes de charge, auxiliaires électriques, conditions d'échange réelles.
+On lit environ $145\ \mathrm{kJ\,kg^{-1}}$ de chaleur cédée et $40\ \mathrm{kJ\,kg^{-1}}$ de travail reçu. Le cycle donne donc **$\mathrm{COP}_{\rm cycle}\simeq3{,}6$**, contre $1{,}76$ et $1{,}80$ pour la machine documentée à $70\,^\circ\mathrm C$. La compression réelle n'est pas isentropique, des pertes de charge et des consommations auxiliaires s'ajoutent, et les conditions d'échange avec l'air et l'eau peuvent différer de celles du cycle modélisé.
 
 ### Q39
 #### Solution
 
 Le bilan de puissance au condenseur donne, en priorité puissance à $70\,^\circ\mathrm C$,
 
-$$\boxed{D_m=\frac{58{,}70}{h_2-h_3}\ \mathrm{kg\,s^{-1}}\quad\text{si les enthalpies sont en }\mathrm{kJ\,kg^{-1}}.}$$
+$$\boxed{D_m=\frac{P_{\rm chaud}}{h_2-h_3}\simeq\frac{58{,}70}{145}\ \mathrm{kg\,s^{-1}}\simeq0{,}40\ \mathrm{kg\,s^{-1}}.}$$
 
-La différence d'enthalpie n'est pas accessible numériquement dans l'extrait. Les $7\,900\ \mathrm{kg\,h^{-1}}$ de la fiche sont un débit nominal **d'eau de chauffage**, pas le débit de frigorigène ; les $2\times5{,}5\ \mathrm{kg}$ sont une charge, pas un débit.
+Ce débit total de frigorigène correspond à environ $1{,}5\times10^3\ \mathrm{kg\,h^{-1}}$, soit environ un cinquième du débit nominal d'eau de la fiche. Les $2\times5{,}5\ \mathrm{kg}$ désignent la masse de frigorigène présente dans la machine.
 
 ### Q40
 #### Solution
@@ -447,7 +512,9 @@ Au nominal de la fiche, le nombre d'unités couvrant la puissance calculée en Q
 
 $$\boxed{N=\left\lceil\frac{883{,}7}{58{,}70}\right\rceil=16.}$$
 
-Quinze unités ne donnent que $880{,}5\ \mathrm{kW}$. **Réserve de dimensionnement :** les $58{,}70\ \mathrm{kW}$ sont annoncés à $+7\,^\circ\mathrm C$, tandis que la pointe est calculée à $-7\,^\circ\mathrm C$. Il faut la puissance unitaire à $-7\,^\circ\mathrm C$ pour garantir la couverture de cette pointe. À $+7\,^\circ\mathrm C$ même, le besoin du bâtiment à $19\,^\circ\mathrm C$ est $12K\simeq408\ \mathrm{kW}$, soit sept unités nominales.
+Quinze unités ne donnent que $880{,}5\ \mathrm{kW}$. **Réserve de dimensionnement :** les $58{,}70\ \mathrm{kW}$ sont annoncés à $+7\,^\circ\mathrm C$, tandis que la pointe est calculée à $-7\,^\circ\mathrm C$. Il faut la puissance unitaire à $-7\,^\circ\mathrm C$ pour garantir la couverture de cette pointe.
+
+À $+7\,^\circ\mathrm C$, le besoin du bâtiment à $19\,^\circ\mathrm C$ est $12K\simeq408\ \mathrm{kW}$, soit sept unités nominales.
 
 ### Q41
 #### Solution

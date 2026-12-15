@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Une fonction génératrice enregistre la loi d’une variable entière : l’exposant indique la valeur prise et le coefficient indique sa probabilité. Le sujet demande de choisir comment exploiter cette écriture : lire ses coefficients, la factoriser ou la dériver.
@@ -38,7 +40,7 @@ On convient que $t^0=1$, même en $t=0$. Les exposants sont des entiers naturels
 > Que devient le poids attribué à chaque événement de la partition lorsque l’on évalue le polynôme au point demandé ?
 
 #### Solution
-En remplaçant $t$ par $1$, chaque monôme devient $1$. La valeur du polynôme est donc la somme des masses de la loi de $X$ :
+En remplaçant $t$ par $1$, chaque puissance de $t$ vaut $1$. La valeur du polynôme est donc la somme des masses de la loi de $X$ :
 $$\boxed{G_X(1)=1}$$
 Cela fournit un contrôle immédiat pour les trois calculs suivants.
 
@@ -79,8 +81,8 @@ Cette formule est polynomiale et vaut aussi en $1$. Pour $n=1$, le produit est v
 > Partir de la probabilité de $k$ succès pour un nombre fixé d’essais. Regrouper la puissance de $t$ avec celle du paramètre de succès.
 
 #### Solution
-Une loi binomiale nécessite deux paramètres. Appelons $m$ le nombre d’essais et $p$ la probabilité de succès à chaque essai. La probabilité de $k$ succès vaut
-$$P(X=k)=\binom{m}{k}p^k(1-p)^{m-k}\qquad(0\le k\le m)$$
+Une loi binomiale nécessite deux paramètres. Appelons $m$ le nombre d’essais et $p$ la probabilité de succès à chaque essai. Pour $k\in\{0,\ldots,m\}$, la probabilité de $k$ succès vaut
+$$P(X=k)=\binom{m}{k}p^k(1-p)^{m-k}$$
 La multiplication par $t^k$ remplace $p^k$ par $(pt)^k$. On reconnaît alors le développement du binôme :
 $$\begin{aligned}
 G_X(t)&=\sum_{k=0}^{m}\binom{m}{k}(pt)^k(1-p)^{m-k}\\
@@ -251,7 +253,7 @@ $$\boxed{V(X)=G_X''(1)+G_X'(1)-\bigl(G_X'(1)\bigr)^2}$$
 
 ### Q18
 > [!INDICATION]
-> Reconnaître la série comportant une factorielle au dénominateur. Identifier la quantité entière qui est élevée à la puissance $k$ au numérateur.
+> Reconnaître la série comportant une factorielle au dénominateur. Identifier l’expression élevée à la puissance $k$ au numérateur.
 
 #### Solution
 En insérant les probabilités de la loi de Poisson dans la définition, on trouve
@@ -313,7 +315,7 @@ $$\boxed{f(\lambda)=\frac{e^\lambda-e^{-\lambda}}{2}}$$
 
 #### Solution
 La variable $Y$ est à valeurs dans $\mathbb N$. Pour $k\ge1$, aucun entier impair ne peut donner $Y=k$ ; la seule possibilité est $X=2k$. On en déduit la masse
-$$\boxed{P(Y=k)=e^{-\lambda}\frac{\lambda^{2k}}{(2k)!}\quad(k\ge1)}$$
+$$\boxed{P(Y=k)=e^{-\lambda}\frac{\lambda^{2k}}{(2k)!}}$$
 Pour la valeur zéro, il faut conserver la masse spéciale de Q20. En y remplaçant $f(\lambda)$ par l’expression de Q21, on trouve
 $$\boxed{P(Y=0)=e^{-\lambda}+\frac{1-e^{-2\lambda}}{2}}$$
 La loi est complète : zéro, les entiers impairs et les entiers pairs strictement positifs épuisent toutes les valeurs de $X$.
@@ -387,7 +389,7 @@ Après factorisation,
 $$\boxed{V(Z)=p\lambda+p(1-p)\lambda^2}$$
 
 > [!METHODE]
-> Contrôle sans fonction génératrice : puisque $Y^2=Y$, on a $Z^2=X^2Y$. L’indépendance donne alors $\mathbb E(Z^2)=p(\lambda^2+\lambda)$, ce qui redonne la variance trouvée. Pour $0<p<1$, cette variance dépasse l’espérance : $Z$ n’est donc pas une variable de Poisson de paramètre $p\lambda$.
+> Pour vérifier le second moment, on utilise les masses de Q25. La masse en zéro ne contribue pas et chaque masse en $k\ge1$ vaut $pP(X=k)$. En sommant les contributions $k^2pP(X=k)$, on obtient $\mathbb E(Z^2)=p(\lambda^2+\lambda)$ d’après Q19, ce qui redonne la variance trouvée. Pour $0<p<1$, cette variance dépasse l’espérance : $Z$ n’est donc pas une variable de Poisson de paramètre $p\lambda$.
 
 ## Bilan
 

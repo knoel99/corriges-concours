@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 3 - Ombrière de parking - AC 2024 2024 · Corrigé
+# Bac technologique STI2D — 3 - Ombrière de parking - AC 2024 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -20,7 +22,9 @@ L’ombrière **abrite les véhicules du soleil et des intempéries**. Les **pan
 
 #### Solution
 
-Le plan de masse (DTR2) comporte quatre rectangles de stationnement de $24{,}10\ \mathrm{m}$ sur $11{,}20\ \mathrm{m}$ et deux de $21{,}70\ \mathrm{m}$ sur $11{,}20\ \mathrm{m}$. En notant $L$ et $\ell$ les deux longueurs et $b$ la largeur commune, la surface totale est donnée par
+Le plan de masse (DTR2) comporte quatre rectangles de stationnement de $24{,}10\ \mathrm{m}\times 11{,}20\ \mathrm{m}$ et deux de $21{,}70\ \mathrm{m}\times 11{,}20\ \mathrm{m}$.
+
+En notant $L$ et $\ell$ les deux longueurs et $b$ la largeur commune, la surface totale est donnée par
 
 $$S_{\mathrm{parking}}=b(4L+2\ell)$$
 
@@ -28,7 +32,7 @@ $$S_{\mathrm{parking}}=11{,}20(4\times24{,}10+2\times21{,}70)\ \mathrm{m^2}$$
 
 $$\boxed{S_{\mathrm{parking}}=1\,565{,}76\ \mathrm{m^2}}$$
 
-Cette surface dépasse le seuil de $1\,500\ \mathrm{m^2}$ de l’article 40 reproduit dans le DTR3. **Le parking est concerné par l’obligation dans le cas étudié.** Les ombrières intégrant un procédé de production d’énergies renouvelables doivent couvrir au moins la moitié de la surface.
+Cette surface dépasse le seuil de $1\,500\ \mathrm{m^2}$ de l’article 40 reproduit dans le DTR3. Le dossier ne signale aucun des cas d’exemption prévus au II de cet article. **Le parking est concerné par l’obligation dans le cas étudié.** Les ombrières intégrant un procédé de production d’énergies renouvelables doivent couvrir au moins la moitié de la surface.
 
 $$S_{\min}=\frac{S_{\mathrm{parking}}}{2}$$
 

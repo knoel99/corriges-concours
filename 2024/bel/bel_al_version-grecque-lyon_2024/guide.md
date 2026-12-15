@@ -4,50 +4,49 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-La version grecque de la série Lettres et arts de l’ENS de Lyon consiste à traduire un passage du grec ancien en français. La notice de 2024 renvoie à la [page 4 du fascicule des épreuves de spécialité](https://www.ens-lyon.fr/sites/default/files/2024-11/Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=4). **Le texte à traduire manque dans le dossier disponible.** Les exemples de grammaire ci-dessous sont indépendants du sujet.
+La version grecque de la série Lettres et arts de l’ENS de Lyon consiste à traduire un passage du grec ancien en français. L’épreuve dure quatre heures et autorise les dictionnaires grec-français. Dans « La destruction de Smyrne », extrait de la *Lettre aux Empereurs au sujet de Smyrne*, Ælius Aristide appelle les empereurs à l’aide après un séisme. Il leur rappelle le souvenir de leur visite avant de peindre la ville en ruines. [Fascicule des épreuves de spécialité, p. 4–5](https://ens-lyon.fr/sites/default/files/2024-11/Epreuves%20de%20sp%C3%A9cialit%C3%A9.pdf#page=4).
 
 ## Version grecque
 
-### Q1
+### Traduire « La destruction de Smyrne »
 > [!INDICATION]
-> Dans le fascicule, repérer le début et la fin du passage à traduire. Si un titre, une référence ou des notes accompagnent le texte, quels indices donnent-ils sur la situation et les personnes en présence ?
+> Lire le titre, le chapeau et les cinq notes. Repérer à qui s’adresse Aristide et à quels endroits il évoque la visite des empereurs et ses suites.
 
 > [!INDICATION]
-> Pour chaque verbe conjugué, noter sa personne et son nombre. Quand deux verbes se suivent, quel indice permet de conserver le même sujet ou oblige à en chercher un autre ?
+> Pour chaque verbe conjugué, noter sa personne et son nombre. Dans la longue phrase qui commence par Σμύρνα, chercher le verbe principal et déterminer à quelle forme verbale se rapporte chacune des deux occurrences de μέγιστα.
 
 > [!INDICATION]
-> Si la phrase contient un participe, chercher le mot avec lequel il s’accorde en cas, en genre et en nombre. Essayer ensuite de développer le groupe participial en une proposition française avec un sujet explicite.
+> Si la phrase contient un participe, chercher le mot avec lequel il s’accorde en cas, en genre et en nombre. Dans le rappel de la visite, comparer le temps des participes ὁρῶντες et παρελθόντες et repérer quel verbe la note 3 invite à restituer.
 
 #### Solution
 
-**La notice ne reproduit aucun mot grec.** La traduction du passage de 2024 reste donc à établir. Les deux rappels suivants montrent comment la construction permet de choisir entre plusieurs traductions.
+Elle gît, Smyrne, gloire de l’Asie et parure de votre empire, anéantie par un incendie et des tremblements de terre. Tendez la main vers les dieux, tendez-la comme il vous sied.
 
-**Rappel de cours — La place de l’article**
+Smyrne, en effet, qui avait connu la plus grande prospérité de tout le monde grec de notre temps grâce aux dieux comme grâce à vous, empereurs et Sénat réunis à chaque fois, a, de fait, également enduré les pires malheurs dont on garde le souvenir. Pourtant, même dans ces malheurs, la divinité lui a conservé une chose, comme un gage de salut. Vous avez vu la ville, vous connaissez la perte qu’elle a subie.
 
-Les deux groupes suivants contiennent les mêmes mots. Pour les traduire, repérer d’abord où se place αὐτός par rapport à l’article et au nom.
+Rappelez-vous ce que vous avez dit en chemin, les yeux tournés vers elle, rappelez-vous ce que vous avez dit une fois entrés dans la ville, comment vous y avez été accueillis et quels bienfaits vous y avez dispensés. Les Smyrniotes célébraient les Théoxénies, tandis que vous vous reposiez comme dans les plus agréables des contrées que vous possédez. Quel spectacle offert à vos yeux ne vous a pas charmés davantage ? De tout cela, qu’avez-vous contemplé en silence et sans les éloges qui vous siéent ? Même après votre départ, vous n’en avez pas perdu le souvenir.
 
-| Groupe grec | Construction | Traduction |
-|---|---|---|
-| ὁ αὐτὸς ἀνήρ | Entre l’article et le nom, αὐτός marque l’identité. | le même homme |
-| αὐτὸς ὁ ἀνήρ | En tête, hors du groupe ὁ ἀνήρ, αὐτός marque l’insistance. | l’homme lui-même |
+Tout cela est maintenant dans la poussière. Ce port fameux est désormais fermé, les splendeurs de l’agora ont disparu, les ornements des rues ne se voient plus, les gymnases sont détruits avec les hommes et les enfants qui s’y trouvaient. Parmi les temples, les uns gisent à terre, les autres se sont enfoncés dans le sol. Et celle qui était la plus belle des cités à regarder et dont le nom évoquait la beauté pour tous les hommes s’est révélée le plus insoutenable des spectacles, un monticule de décombres et de cadavres.
 
-Dans le premier cas, on reconnaît un homme déjà évoqué. Dans le second, on insiste sur le fait qu’il intervient en personne.
+#### Repères de traduction
 
-**Rappel de cours — Le sujet et l’aspect du participe**
+- **Smyrne anéantie et l’appel aux empereurs.** Aristide place κεῖται en tête pour montrer la ville à terre. Le participe aoriste passif ἐκτριβεῖσα indique ce qui a produit cet état. Les deux appositions à Σμύρνα distinguent la gloire de l’Asie et la parure de l’Empire romain. L’impératif aoriste ὀρέξατε est répété et son complément χεῖρα est au singulier. Avec ce verbe, πρὸς θεῶν indique la direction. La note 1 éclaire la reprise de χεῖρα par ὅσην.
+- **De la prospérité au désastre.** Le premier μέγιστα, superlatif employé comme adverbe, porte sur εὐτυχήσασα. Le second porte sur le verbe principal πέπονθε, un parfait dont Smyrne reste le sujet. Les particules τοι et δή soulignent le constat. Ici, πρὸς introduit les auteurs de la faveur, les dieux et le pouvoir romain précisé par la note 2. Le génitif τῶν μνημονευομένων marque l’ensemble des malheurs dont on se souvient.
+- **Le gage de salut.** Le neutre ἕν est le sujet de l’aoriste passif ἐφυλάχθη. Le datif αὐτῇ désigne Smyrne et κἀν résulte de la contraction de καὶ ἐν, d’où « même dans ces malheurs ». Les deux indicatifs εἴδετε et ἴστε expliquent le gage. Les empereurs ont vu la ville et savent ce qu’elle a perdu. Le parfait ἴστε a ici un sens présent.
+- **Les souvenirs de la visite.** Le participe présent ὁρῶντες marque la simultanéité avec les paroles prononcées, tandis que les participes aoristes παρελθόντες et ἀπελθόντες situent l’entrée et le départ avant l’action du verbe dont ils dépendent. Après l’impératif ἀναμνήσθητε, le relatif ὧν prend par attraction le génitif du démonstratif sous-entendu (τούτων ἅ). À la deuxième occurrence, ἐφθέγξασθε est sous-entendu (note 3). Les deux propositions introduites par ὡς distinguent l’accueil reçu par les empereurs (διετέθητε, au passif) et les bienfaits qu’ils ont accordés (διεθήκατε, à l’actif). Les imparfaits ἦγον et ἀνεπαύεσθε opposent les Smyrniotes qui célébraient les Théoxénies aux empereurs qui se reposaient. Le génitif ὧν κέκτησθε précise ici l’ensemble des contrées parmi lesquelles on distingue les plus agréables.
+- **Les questions adressées aux empereurs.** Dans la première, ἡδίους est un comparatif attribut de ὑμᾶς. Le tour français « charmés davantage » rend le comparatif et tient compte de la note 4. Dans la seconde, πρεπούσης qualifie les éloges. Les deux relatifs de liaison qui suivent reprennent les merveilles évoquées. Le premier rappelle que les empereurs s’en souvenaient même après leur départ, tandis que le second ramène le lecteur aux ruines.
+- **La ville en ruines.** Le parfait μέμυκε décrit l’état du port. La proposition sur les ornements des rues sous-entend le verbe « être ». Le datif αὐτοῖς ἀνδράσι καὶ παισὶ indique que les gymnases ont été détruits avec leurs occupants. Le sujet de ἀποπέφανται (troisième personne du singulier, note 5) est la ville désignée par deux adjectifs, dont le superlatif féminin ὡραιοτάτη. Le complément πρὸς θέαν précise que le superlatif concerne la beauté du spectacle. Le superlatif neutre final est attribut du sujet et introduit le jugement que précise l’image du monticule.
 
-Les formes ὁρῶν et ἰδών appartiennent toutes deux au verbe ὁράω, « voir ». Au nominatif masculin singulier, elles peuvent se rapporter au sujet de la principale. Leur différence tient alors à la manière de présenter l’action.
-
-- Le participe présent **ὁρῶν** présente l’action dans son déroulement. Dans un emploi circonstanciel, « en voyant » peut rendre la simultanéité.
-- Le participe aoriste **ἰδών** présente l’action dans son ensemble. Si le récit fait de cette perception le préalable à l’action principale, on peut traduire par « après avoir vu ».
-
-> [!PIEGE]
-> Avec « après avoir vu », le lecteur comprend que celui qui voit accomplit aussi l’action principale. Si le grec donne au participe un sujet distinct, par exemple dans un génitif absolu, une subordonnée avec son propre sujet permet de conserver la distinction.
+> [!JURY]
+> Le jury a valorisé les copies qui rendaient la mise en relief de κεῖται au début du texte et celles qui reconnaissaient, dans la description finale, que les gymnases avaient été détruits avec les personnes qui s’y trouvaient. [Rapport du jury 2024, p. 2 et 4](https://www.ens-lyon.fr/sites/default/files/2024-11/Grec%202024%20OK.pdf#page=2).
 
 > [!METHODE]
 > Au brouillon, remplacer chaque pronom français par le nom de son référent. Relire la phrase en demandant qui voit, qui parle ou qui agit. Rétablir les pronoms là où le lecteur peut retrouver leur référent sans hésiter.
 
 ## Bilan
 
-L’ordre des mots peut distinguer l’identité de l’insistance. L’accord du participe aide à identifier celui qui accomplit l’action, puis l’aspect et le contexte guident le choix du tour français. Pour appliquer ces contrôles à la version de 2024, il faut disposer du passage grec intégral et de ses éventuelles notes.
+L’accord du participe aide à identifier celui qui accomplit l’action, puis l’aspect et le contexte guident le choix du tour français. La différence entre l’accueil reçu et les bienfaits accordés repose sur la voix des deux verbes grecs. Relire enfin les reprises de pronoms et le passage des souvenirs de la visite au présent des ruines.

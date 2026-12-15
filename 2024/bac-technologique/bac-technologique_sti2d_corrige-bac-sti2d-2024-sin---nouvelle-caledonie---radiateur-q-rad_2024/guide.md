@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Un centre de données doit évacuer la chaleur de ses processeurs. Le Q.RAD utilise cette chaleur pour chauffer les pièces où il exécute des calculs pour des entreprises. L’étude porte sur **240 radiateurs répartis dans quatre bâtiments** de six étages.
@@ -55,7 +57,9 @@ Le signe « + » désigne la solution la plus avantageuse, « − » l’autre e
 
 Pour la surface, on utilise le milieu de la plage annoncée dans chaque fiche.
 
-$$S_{\mathrm{moy}}=\frac{S_{\min}+S_{\max}}{2}$$
+$$
+S_{\mathrm{moy}}=\frac{S_{\min}+S_{\max}}{2}
+$$
 
 $$
 \begin{aligned}
@@ -178,11 +182,13 @@ Le DT1.6 donne directement l’épaisseur d’une vitre. Dans le DR1.3, on rense
 
 #### Solution
 
-**Lecture du DT1.7.** Vers 6 h, il fait environ 3,5 °C dehors et un peu plus de 18 °C dedans. Vers 15 h ou 16 h, on lit près de 20 °C dehors et environ 19,5 °C dedans. **La température intérieure varie peu et reste proche de la consigne**, avec un léger dépassement l’après-midi.
+**Lecture du DT1.7.** Vers 6 h, il fait environ 3,5 °C dehors et un peu plus de 18 °C dedans. Vers 15 h ou 16 h, on lit près de 20 °C dehors et environ 19,5 °C dedans. **La température intérieure varie peu et reste proche de la consigne tracée**, voisine de 19 °C, qu’elle dépasse légèrement l’après-midi. Le besoin annoncé dans l’énoncé est de 19,5 °C.
 
 Pour une paroi plane d’épaisseur $e$, de surface $S$ et de conductivité $\lambda$, la résistance thermique de conduction s’écrit
 
-$$R_{\mathrm{th}}=\frac{e}{\lambda S}$$
+$$
+R_{\mathrm{th}}=\frac{e}{\lambda S}
+$$
 
 À écart de température donné entre les faces, on en déduit la puissance thermique qui traverse la vitre.
 
@@ -215,7 +221,9 @@ Les trois lignes du DR1.3 se justifient alors directement.
 
 La grandeur qui pilote les processeurs est l’écart entre la température demandée et la température mesurée.
 
-$$\varepsilon=\theta_c-\theta_a$$
+$$
+\varepsilon=\theta_c-\theta_a
+$$
 
 Un écart positif traduit un besoin de chaleur. Si le premier test échoue, l’écart vaut au plus 2 °C. Il suffit donc de tester la limite suivante.
 
@@ -257,7 +265,9 @@ Ainsi, pour un écart de 2 °C exactement, la commande vaut 80 %. Pour 1 °C, el
 
 **Chronogramme.** À 6 h 45 la commande passe de 40 % à 100 %. Sous la consigne de 19,5 °C, on repère chaque changement de palier par la température ambiante à atteindre.
 
-$$\theta_{a,\mathrm{seuil}}=\theta_c-\varepsilon_{\mathrm{seuil}}$$
+$$
+\theta_{a,\mathrm{seuil}}=\theta_c-\varepsilon_{\mathrm{seuil}}
+$$
 
 | Seuil d’écart atteint en descendant | Température ambiante | Heure lue sur le DR1.5 | Nouvelle fréquence |
 |---|---:|---|---:|
@@ -300,13 +310,13 @@ E &= P_{\mathrm{moy}}\,t \\
 \end{aligned}
 $$
 
-On divise par la consommation moyenne de 10 kWh par jour pour un radiateur.
+On divise par la consommation moyenne $D_E$ de 10 kWh par jour pour un radiateur.
 
 $$
 \begin{aligned}
-N &= \frac{E}{E_{\mathrm{jour}}} \\
-  &= \frac{2\,125}{10} \\
-  &= \boxed{212{,}5\ \text{jours}}
+t_{\mathrm{est}} &= \frac{E}{D_E} \\
+                &= \frac{2\,125\ \mathrm{kWh}}{10\ \text{kWh par jour}} \\
+                &= \boxed{212{,}5\ \text{jours}}
 \end{aligned}
 $$
 
@@ -398,7 +408,7 @@ Le prix se lit en abscisse et la conductivité thermique en ordonnée. Les axes 
 
 La zone admissible se situe strictement à gauche de la verticale à 10 €/kg, sur ou au-dessus de l’horizontale à 100 W/(m·°C). L’argent et l’or sont trop chers. La fonte grise conduit trop peu la chaleur.
 
-**Le dossier retient les alliages d’aluminium, de cuivre et de magnésium.** La position du libellé « Alliages de cuivre » ne suffit pas à déterminer le prix d’une nuance.
+**Le corrigé officiel retient les alliages d’aluminium, de magnésium et de cuivre.** Le libellé « Alliages de cuivre » chevauche la limite de 10 €/kg et le diagramme ne délimite pas le domaine de cette famille. Sa présence dans la comparaison de Q2.10 s’appuie donc sur le corrigé officiel.
 
 ### Q2.10
 > [!INDICATION]
@@ -408,11 +418,15 @@ La zone admissible se situe strictement à gauche de la verticale à 10 €/kg, 
 
 En multipliant la masse volumique en kg/dm³ par le volume de 2,5 dm³, on obtient une masse en kilogrammes.
 
-$$m=\rho V$$
+$$
+m=\rho V
+$$
 
 Le facteur $f$ représente la masse de CO₂ émise pour produire un kilogramme d’alliage. L’empreinte de la pièce entière vaut
 
-$$B=\rho V f$$
+$$
+B=\rho V f
+$$
 
 Par exemple, pour l’aluminium,
 
@@ -454,9 +468,9 @@ La consommation passe de 10 à 6,3 kWh par jour. Dans un logement mieux isolé, 
 
 ## Partie spécifique (8 points) — Systèmes d’information et numérique
 
-## Partie A — Étude de la rentabilité de l’installation
+## Partie A — Étude de l’efficience de l’installation
 
-Pour établir l’efficience du parc, on vérifie qu’il peut traiter 55 To en 24 h et restituer les résultats.
+Pour établir l’efficience du parc, on compare les volumes traités et renvoyés en 24 h à l’objectif de 55 To.
 
 **Rappel de cours.** Le volume traité est le produit du débit par la durée. Le dossier compte 1 000 Go par To et un milliard d’octets par Go. Un octet contient huit bits.
 
@@ -483,9 +497,13 @@ $$
 
 Dans le modèle du DRS1, la fréquence et le volume traité en une heure sont proportionnels à la fraction d’utilisation $p$.
 
-$$F_u=pF_{\max}$$
+$$
+F_u=pF_{\max}
+$$
 
-$$V_{\mathrm{1h}}=pV_{\max}$$
+$$
+V_{\mathrm{1h}}=pV_{\max}
+$$
 
 | Fraction de la fréquence maximale | 100 % | 80 % | 60 % | 40 % |
 |---|---:|---:|---:|---:|
@@ -671,10 +689,16 @@ $$
 | Calcul sur l’ensemble du parc en 24 h | 55 To | Au moins 58,752 To |
 | Échanges d’un Q.RAD à pleine charge en 1 h | 40,8 Go | 43,2 Go |
 
-**Le parc est efficient dans les conditions de l’étude.** Le volume d’entrée minimal dépasse l’objectif de 3,752 To et le réseau peut acheminer les résultats, à condition que chaque radiateur dispose du débit étudié.
+**Selon la lecture du corrigé officiel, le parc est efficient dans les conditions de l’étude.** Le seuil de 55 To porte sur les données reçues puis traitées. Le volume d’entrée minimal dépasse l’objectif de 3,752 To et le réseau peut acheminer les résultats, à condition que chaque radiateur dispose du débit étudié.
 
-> [!PIEGE]
-> Les 55 To désignent ici les entrées traitées. À la charge minimale, les résultats représentent 70 % de 58,752 To, soit environ 41,13 To à renvoyer.
+À la charge minimale, les résultats représentent 70 % de 58,752 To, soit environ 41,13 To à renvoyer. Si le seuil de 55 To s’applique aussi aux résultats renvoyés, la conclusion change. Avec 21 h à 40 % et même en portant les 3 h restantes à 100 %, le volume renvoyé reste inférieur à 55 To.
+
+$$
+\begin{aligned}
+V_{\mathrm{retour,max}} &= 0{,}70\times240\times(21\times9{,}6+3\times24)\ \mathrm{Go} \\
+                        &= 45{,}9648\ \mathrm{To}
+\end{aligned}
+$$
 
 ## Partie B — Ajout d’une fonction supplémentaire au radiateur Q.RAD
 
@@ -710,7 +734,9 @@ La carte conserve sa sortie d’ordres vers le chauffage.
 
 Le DTS5 classe trois références comme numériques. Pour comparer les volumes d’encombrement, on calcule le produit des trois dimensions extérieures.
 
-$$V=L\,l\,h$$
+$$
+V=L\,l\,h
+$$
 
 | Capteur numérique | Plage du DTS5 (ppm) | Dimensions (mm) | Volume (mm³) |
 |---|---|---|---:|
@@ -758,7 +784,7 @@ Sur le bus I²C, SCL et SDA correspondent respectivement à A5 et A4. Pour l’U
 > Lire d’abord le DTS8 séparément pour chaque gaz. Dans le programme de la carte, vers quelle case descend-on lorsque les deux tests successifs sont vrais ?
 
 > [!INDICATION]
-> Imaginer un cas où les deux mesures conduisent à des couleurs différentes. Chercher une règle qui donne la même couleur finale si l’ordre d’arrivée des mesures est inversé.
+> Imaginer un cas où les deux mesures conduisent à des couleurs différentes. Quel code unique faut-il transmettre pour respecter la priorité des couleurs ?
 
 > [!INDICATION]
 > Dans le programme en blocs, examiner la propriété `Visible` de chacun des quatre indicateurs, y compris celui qui signale une erreur de connexion.
@@ -777,7 +803,7 @@ Dans chaque série de trois appels à `Serial.write`, le premier correspond au d
 
 **2. Respecter les frontières du DTS8.** Pour que 50 ppb de COV et 500 ppm de CO₂ donnent le code 2, les comparaisons extérieures du gabarit deviennent `sgp.TCOV >= 50` et `sgp.eCO2 >= 500`. Les tests de dépassement de 750 ppb et 1 000 ppm restent stricts.
 
-Voici une écriture Python équivalente pour la carte. La méthode `write` de la liaison reçoit un octet par mesure.
+**3. Envoyer le niveau global et afficher la couleur.** Le gabarit de la carte envoie deux codes successifs, alors que le programme en blocs utilise la valeur déjà traitée `valeur_recue`. Pour respecter la priorité des couleurs, la carte choisit le plus grand des deux codes du relevé et transmet ce seul code. Voici le programme Python pour une liaison série déjà initialisée.
 
 ```python
 def niveau(mesure, seuil_bas, seuil_haut):
@@ -790,19 +816,13 @@ def niveau(mesure, seuil_bas, seuil_haut):
 def transmettre(sgp, liaison):
     code_cov = niveau(sgp.TCOV, 50, 750)
     code_co2 = niveau(sgp.eCO2, 500, 1000)
-    liaison.write(bytes([code_cov]))
-    liaison.write(bytes([code_co2]))
-```
-
-**3. Déterminer ce qu’affiche le téléphone.** Le DRS4 utilise une valeur déjà traitée, `valeur_recue`. Si `code_cov` et `code_co2` désignent les deux octets valides reçus pour un même relevé, le traitement qui respecte les priorités est le suivant.
-
-```python
-valeur_recue = max(code_cov, code_co2)
+    code = max(code_cov, code_co2)
+    liaison.write(bytes([code]))
 ```
 
 Ainsi, si les COV conduisent à 3 et le CO₂ à 1, la couleur finale est rouge. Si les codes sont 1 et 2, elle est jaune. Le vert exige deux codes égaux à 1.
 
-On renseigne les blocs de visibilité dans l’ordre rouge, jaune, vert, puis problème de connexion.
+L’octet reçu fournit `valeur_recue`. On renseigne les blocs de visibilité dans l’ordre rouge, jaune, vert, puis problème de connexion.
 
 | `valeur_recue` | `emoji_rouge` | `emoji_jaune` | `emoji_vert` | `prob_de_connexion` |
 |---|---|---|---|---|
@@ -820,7 +840,7 @@ On renseigne les blocs de visibilité dans l’ordre rouge, jaune, vert, puis pr
 
 #### Solution
 
-La carte de commande vient de calculer un niveau et doit l’envoyer au HC-05. Sur le DRS3, le fil qui porte cette information part de la **sortie TX, broche 1 du microcontrôleur**, et rejoint **l’entrée RXD du module HC-05**.
+La carte de commande vient de calculer un niveau et doit l’envoyer au HC-05. Sur le DRS3, le fil qui porte cette information part de la **sortie TX, broche 1 de la carte de commande**, et rejoint **l’entrée RXD du module HC-05**.
 
 On observe donc une **liaison série asynchrone UART**. Le signal électrique du DTS9 se situe avant la transmission radio Bluetooth du module vers le téléphone.
 
@@ -849,7 +869,7 @@ N &= 1\times2^0+1\times2^1 \\
 \end{aligned}
 $$
 
-Le niveau 3 est le plus élevé de l’échelle. Même si l’autre mesure donne un code plus faible, **l’application affiche l’émoji rouge**. La seule trame observée ne permet pas de désigner le gaz qui a provoqué ce résultat.
+Le code 3 indique qu’au moins une des deux mesures dépasse son seuil haut. **L’application affiche l’émoji rouge.** La seule trame observée ne permet pas de désigner le gaz qui a provoqué ce résultat.
 
 > [!METHODE]
 > Contrôler le sens de lecture avec les codes possibles. Lire directement les bits reçus comme `11000000` donnerait 192, une valeur absente du DTS8.

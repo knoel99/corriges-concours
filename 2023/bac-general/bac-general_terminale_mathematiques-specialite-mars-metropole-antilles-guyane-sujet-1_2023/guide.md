@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de quatre heures comporte quatre exercices obligatoires de cinq points. Le QCM mobilise les probabilités conditionnelles et la loi binomiale. L'exercice 2 relie les variations d'une fonction à ses racines. L'exercice 3 compare le franchissement d'un seuil et les limites de deux suites. L'exercice 4 mène au volume d'un tétraèdre dans un cube.
@@ -676,7 +678,7 @@ $$
 
 ## Bilan
 
-- **Probabilités.** Repérez l'événement qui sert de condition et justifiez le dénominateur. Pour calculer strictement plus de deux succès, soustrayez la probabilité d'en obtenir zéro, un ou deux.
-- **Fonctions.** Utilisez le tableau de variations pour articuler trois raisonnements différents. La continuité donne l'existence d'une racine, la monotonie stricte donne son unicité et les variations permettent de retrouver le signe de la fonction de part et d'autre.
+- **Probabilités.** Repérez l'événement qui sert de condition et justifiez le dénominateur. Pour calculer la probabilité d'obtenir strictement plus de deux succès, retranchez de $1$ la probabilité d'en obtenir zéro, un ou deux.
+- **Fonctions.** Utilisez le tableau de variations pour articuler trois raisonnements différents. Si une fonction est continue sur un intervalle et y prend deux valeurs de signes opposés, elle s'annule entre les deux abscisses correspondantes. La monotonie stricte assure l'unicité de cette racine et les variations permettent de retrouver le signe de la fonction de part et d'autre.
 - **Suites.** Contrôlez le rang initial et l'unité. Un seuil strict se vérifie en examinant deux termes consécutifs, dès lors que le sens de variation est établi. Les limites indiquent les niveaux des deux modèles à long terme.
 - **Géométrie.** Identifiez un vecteur normal, puis déterminez l'intersection de la perpendiculaire avec le plan. La distance ainsi obtenue sert de hauteur dans le calcul du volume.

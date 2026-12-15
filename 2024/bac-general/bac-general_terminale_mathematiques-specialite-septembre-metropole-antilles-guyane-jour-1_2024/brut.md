@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures, avec calculatrice autorisée dans les conditions indiquées par le sujet. Les quatre exercices sont obligatoires.
@@ -314,7 +316,7 @@ Cette somme vaut environ $137{,}47$ euros. **Le bénéfice maximal est de 137 eu
 
 #### Solution
 
-Comme $q_*\approx 1{,}181$, la fonction $B$ est continue et strictement décroissante sur $[1{,}2\,;\,+\infty[$.
+La fonction $B$ est continue sur $[1{,}2\,;\,+\infty[$ puisqu’elle y est dérivable. Comme $q_*\approx 1{,}181$ est inférieur à $1{,}2$, le tableau de variation montre qu’elle y est strictement décroissante.
 
 Puisque $B(1{,}2)\approx 13{,}739$ et $B(2)\approx -5{,}542$, le théorème des valeurs intermédiaires donne une solution sur $[1{,}2\,;\,2]$. La stricte décroissance assure son unicité sur $[1{,}2\,;\,+\infty[$.
 

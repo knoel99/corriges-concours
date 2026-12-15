@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment mesurer quelques dizaines de watts de traînée en moins, puis expliquer leur origine ? L'épreuve (4 h, calculatrice autorisée, 48 questions) aborde ces deux problèmes séparément.
@@ -129,7 +131,7 @@ $$e_{i+1}\simeq(1-2av_{\rm lim}h)e_i.$$
 
 #### Solution
 
-Choisissons un seuil à 99 % du plateau : ce choix fixe le sens de « régime permanent atteint ». On exploite la courbe 1, seule à être à la fois suffisamment longue et bien résolue. À partir du programme, on obtient environ $14{,}5\,\mathrm{m\,s^{-1}}$ à $20\,\mathrm s$, $19\,\mathrm{m\,s^{-1}}$ à $40\,\mathrm s$, puis le franchissement de $19{,}8\,\mathrm{m\,s^{-1}}$ vers $58\,\mathrm s$.
+Choisissons un seuil à 99 % du plateau : ce choix fixe le sens de « régime permanent atteint ». On exploite la courbe 1, seule à être à la fois suffisamment longue et bien résolue. Sur la figure 5, on lit environ $14{,}5\,\mathrm{m\,s^{-1}}$ à $20\,\mathrm s$ et $19\,\mathrm{m\,s^{-1}}$ à $40\,\mathrm s$. Le seuil de $19{,}8\,\mathrm{m\,s^{-1}}$ est franchi vers $58\,\mathrm s$.
 
 La distance est $\int_0^{t_{\rm seuil}}v(t)\,\mathrm dt$. En découpant aux trois temps précédents, les aires des trapèzes donnent déjà environ $0{,}83\,\mathrm{km}$. Le calcul sur le maillage fin donne environ **$0{,}85\,\mathrm{km}$, soit une distance de l'ordre du kilomètre**.
 
@@ -371,12 +373,25 @@ L'enveloppe se déplace vers $-z$ et sa vitesse est inférieure à $c$. C'est ce
 
 #### Solution
 
-On peut tracer en coordonnées réduites, avec $\omega/\omega_p$ en abscisse et $V/c$ en ordonnée. Voici un tracé par tableau de variations, comportant un point intermédiaire pour placer les deux branches :
+Voici l'allure des deux courbes en coordonnées réduites, avec $\omega/\omega_p$ en abscisse et $V/c$ en ordonnée.
 
-| Abscisse | $1^+$ | jusqu'à $2$ | de $2$ à $+\infty$ |
-|---|---:|---:|---:|
-| $V_\varphi/c$ | $+\infty$ | décroît jusqu'à $2/\sqrt3$ | décroît vers $1$ |
-| $V_g/c$ | $0$ | croît jusqu'à $\sqrt3/2$ | croît vers $1$ |
+```text
+V/c
+  ^
+  |       :\  V_phi/c
+  |       : \
+  |       :  \____
+  |       :       \___________________
+1 | - - - : - - - - - - - - - - - - - -
+  |       :      _____________________
+  |       :   __/  V_g/c
+  |       : _/
+  |       :/
+0 +-------o-----------------------------> omega/omega_p
+  0       1
+```
+
+Au seuil de propagation, $V_\varphi/c$ diverge et $V_g/c$ tend vers 0. À l'abscisse 2, leurs ordonnées valent respectivement $2/\sqrt3$ et $\sqrt3/2$. La droite horizontale en pointillés représente leur asymptote commune.
 
 Il n'y a pas de branche propagative à gauche de la coupure. À droite, le produit des deux ordonnées réduites vaut 1. Pour le GPS, l'abscisse est très grande : $1-V_g/c\simeq(\omega_p/\omega)^2/2$, de l'ordre de $1{,}6\times10^{-5}$ à $\nu_1$ et de $2{,}7\times10^{-5}$ à $\nu_2$. **Presque indiscernable sur le tracé, l'écart à $c$ n'est pas nécessairement négligeable sur un trajet de plusieurs centaines de kilomètres.**
 
@@ -390,7 +405,9 @@ Pour ce champ plan, $\nabla\times\underline{\vec E}=ik\vec e_z\times\underline{\
 
 $$\boxed{\underline{\vec B}=-\frac{k}{\omega}E_0e^{i(\omega t+kz)}\vec e_y.}$$
 
-Le vecteur $\vec E\times\vec B$ est dirigé vers $-z$, conformément au sens de propagation. Pour un électron de vitesse de norme $V$, la partie magnétique de la force de Lorentz est bornée par $eVB$. Le rapport à l'échelle $eE$ de la force électrique est au plus de l'ordre de $V/V_\varphi$. Puisque $V\ll c$ et que $V_\varphi\geq c$, **l'approximation faite en Q14 est justifiée**.
+Le vecteur $\vec E\times\vec B$ est dirigé vers $-z$, conformément au sens de propagation.
+
+Pour un électron de vitesse de norme $V$, la partie magnétique de la force de Lorentz est bornée par $eVB$. Le rapport à l'échelle $eE$ de la force électrique est au plus de l'ordre de $V/V_\varphi$. Puisque $V\ll c$ et que $V_\varphi\geq c$, **l'approximation faite en Q14 est justifiée**.
 
 ### Q22
 > [!INDICATION]
@@ -404,7 +421,7 @@ $$\tau=\frac{d}{c}\left[\left(1-\frac{\omega_p^2}{\omega^2}\right)^{-1/2}-1\righ
 
 Le rapport des pulsations est petit. En utilisant $(1-x)^{-1/2}=1+x/2+O(x^2)$ :
 
-$$\boxed{\tau_{\rm zénith}\simeq\frac{d}{2c}\frac{\omega_p^2}{\omega^2}.}$$
+$$\boxed{\tau_{\text{zénith}}\simeq\frac{d}{2c}\frac{\omega_p^2}{\omega^2}.}$$
 
 Le signe est positif. La dépendance en $1/\omega^2$ signifie que deux paquets de fréquences différentes ne subissent pas le même retard.
 
@@ -449,17 +466,15 @@ Il se localise à partir de sphères dont les rayons sont donc erronés. Le fact
 
 #### Solution
 
-L'excès de distance maximal du modèle vaut environ $c\tau_{\max}=83\,\mathrm m$. Si $G$ désigne le plus grand DOP, le décalage maximal au sol est donc
+L'excès de distance maximal du modèle vaut environ $c\tau_{\max}=83\,\mathrm m$. Le plus grand DOP, lu sur la figure 8 vers 11 h, vaut $G\simeq1{,}10$. On obtient le décalage maximal au sol
 
-$$B\simeq83G\,\mathrm m.$$
-
-Les graduations de la figure 8 sont conservées dans le texte, mais pas la courbe permettant de lire son maximum. L'échelle est de l'ordre de 1. Si l'on prend **le bord supérieur $1{,}15$ comme majorant**, on trouve $B\lesssim95\,\mathrm m$ : l'ordre de grandeur est la centaine de mètres. Ce calcul ne transforme pas $1{,}15$ en valeur mesurée.
+$$B=Gc\tau_{\max}\simeq91\,\mathrm m.$$
 
 Pour exploiter un tronçon orienté, on peut adopter le modèle de type B dans lequel l'erreur de coordonnée est uniforme sur $[-B,B]$. La largeur de l'intervalle est $2B$ ; l'incertitude-type vaut
 
-$$\boxed{u_x=\frac{B}{\sqrt3}\ \lesssim\ 55\,\mathrm m.}$$
+$$\boxed{u_x=\frac{B}{\sqrt3}\simeq53\,\mathrm m.}$$
 
-Si l'on demande plutôt l'incertitude sur le **module** du décalage et qu'on le prend uniforme sur $[0,B]$, sa moyenne est $B/2$ et son incertitude-type $B/(2\sqrt3)$, au plus environ $28\,\mathrm m$ avec le même majorant. Le choix doit accompagner le nombre annoncé.
+Si l'on modélise le **module** du décalage par une loi uniforme sur $[0,B]$, sa moyenne vaut $B/2$. Son incertitude-type vaut $B/(2\sqrt3)$, soit environ $26\,\mathrm m$.
 
 ### Q26
 > [!INDICATION]
@@ -474,7 +489,7 @@ Notons $e_1,e_2$ les erreurs de position signées aux deux passages. À vitesse 
 
 $$\boxed{\frac{u(v)}{v}\simeq\frac{\sqrt2\,u_x}{L'}.}$$
 
-Avec le modèle signé et l'estimation haute de Q25, on trouve environ $1{,}6\,\%$, soit près de $0{,}29\,\mathrm{m\,s^{-1}}$ sur un essai classique. Avec des erreurs additives toutes deux prises uniformes sur $[0,B]$ et indépendantes, leur différence aurait une incertitude deux fois plus petite, soit environ $0{,}8\,\%$ en relatif. Ces estimations restent de l'ordre du pour cent.
+Avec le modèle signé et la valeur de Q25, on trouve environ $1{,}5\,\%$, soit près de $0{,}28\,\mathrm{m\,s^{-1}}$ sur un essai classique. Si les deux erreurs longitudinales indépendantes étaient uniformes sur $[0,B]$, l'incertitude sur leur différence serait deux fois plus petite, soit environ $0{,}74\,\%$ en relatif. Ces estimations restent de l'ordre du pour cent.
 
 Pour comparer des grandeurs de même nature, la répétabilité **d'un essai** vaut $0{,}114/18{,}526\simeq0{,}62\,\%$. On ne peut donc pas écarter par principe le défaut de localisation. Il s'agit toutefois d'un scénario haut : le satellite n'est pas toujours à l'horizon et les erreurs de début et de fin peuvent être corrélées. En particulier, une translation commune s'annule dans la différence. Le calcul ne démontre pas que les deux séries de casques, séparées d'environ 4 %, sont indiscernables.
 
@@ -576,11 +591,11 @@ $$\boxed{\frac{p_e}{\rho}+\frac{v_e^2}{2}=\frac{p_0}{\rho}+\frac{v_0^2}{2}.}$$
 
 #### Solution
 
-Par conservation du débit, un tube plus étroit correspond à une vitesse plus élevée. Au voisinage immédiat de la surface, la norme est $2v_0|\sin\theta|$. En allant du point d'arrêt amont au sommet, elle passe donc de 0 à $2v_0$ ; du sommet au point d'arrêt aval, elle revient à 0. Bernoulli donne le profil de pression :
+Sur la figure 12, les tubes de courant proches de la paroi se resserrent de l'amont au maître-couple, puis s'élargissent en aval. Par conservation du débit, la vitesse augmente donc, puis diminue. Sur la surface, sa norme est $2v_0|\sin\theta|$. Elle passe de 0 à $2v_0$ du point d'arrêt amont au sommet, puis revient à 0 au point d'arrêt aval. Bernoulli donne le profil de pression :
 
 $$p_e(a,\theta)=p_0+\frac{\rho v_0^2}{2}(1-4\sin^2\theta).$$
 
-Dans le sens de l'écoulement le long de la paroi, **la pression diminue pour $x<0$ et remonte pour $x>0$**. On retrouve cette évolution sur les deux côtés du cylindre. Elle est déductible du potentiel même sans le tracé des lignes. La symétrie amont–aval de cette pression explique aussi pourquoi ce modèle extérieur seul ne rend pas compte d'une traînée de pression nette.
+Dans le sens de l'écoulement le long de la paroi, **la pression diminue pour $x<0$ et remonte pour $x>0$**. On retrouve cette évolution sur les deux côtés du cylindre. La symétrie amont–aval de cette pression explique aussi pourquoi ce modèle extérieur seul ne rend pas compte d'une traînée de pression nette.
 
 ### II.B — Comportement de la couche limite
 
@@ -610,7 +625,9 @@ C'est la **viscosité cinématique**. La viscosité dynamique $\eta$, elle, n'a 
 
 #### Solution
 
-Dans l'équation de Q34, une variation de vitesse d'échelle $U$ en un temps $\tau$ donne un terme $U/\tau$. Si la distance de diffusion est $\ell$, le terme de droite est d'ordre $\nu U/\ell^2$. On en déduit $\tau_{\rm diff}(\ell)\sim\ell^2/\nu$. Le transport par convection à la vitesse $U$ sur la même distance demande $\tau_{\rm conv}(\ell)\sim\ell/U$. Par conséquent,
+Dans l'équation de Q34, une variation de vitesse d'échelle $U$ en un temps $\tau$ donne un terme $U/\tau$. Si la distance de diffusion est $\ell$, le terme de droite est d'ordre $\nu U/\ell^2$. On en déduit $\tau_{\rm diff}(\ell)\sim\ell^2/\nu$.
+
+Le transport par convection à la vitesse $U$ sur la même distance demande $\tau_{\rm conv}(\ell)\sim\ell/U$. Par conséquent,
 
 $$\boxed{\frac{\tau_{\rm diff}(\ell)}{\tau_{\rm conv}(\ell)}\sim Re_\ell.}$$
 
@@ -650,7 +667,9 @@ Il s'agit d'une épaisseur **millimétrique**, à un facteur numérique près. L
 
 #### Solution
 
-Avec $\epsilon=\delta/L\sim10^{-3}$, la couche est bien mince : c'est l'hypothèse (1). Pour (2), la continuité donne $\partial_{y'}w=-\partial_{x'}u$. En ordre de grandeur, $w$ varie donc entre la paroi et le bord d'une quantité de l'ordre de $\delta U/L$. Comme $w=0$ au mur, sa valeur caractéristique est de l'ordre de $\epsilon U$, bien plus petite que $U$.
+Avec $\epsilon=\delta/L\sim10^{-3}$, la couche est bien mince : c'est l'hypothèse (1).
+
+Pour (2), la continuité donne $\partial_{y'}w=-\partial_{x'}u$. En ordre de grandeur, $w$ varie donc entre la paroi et le bord d'une quantité de l'ordre de $\delta U/L$. Comme $w=0$ au mur, sa valeur caractéristique est de l'ordre de $\epsilon U$, bien plus petite que $U$.
 
 Pour (3), $u$ varie de l'ordre de $U$ entre la paroi et le bord. Ses échelles de dérivées vérifient
 
@@ -689,15 +708,13 @@ $$\boxed{\partial_{x'}p(x',0)=\eta\,\partial_{y'}^2u(x',0).}$$
 
 #### Solution
 
-Pour chaque station $i=A,B,C$, la quantité à lire est la courbure **au mur** du graphe de $u_i(y')$. Par exemple, pour une petite hauteur $h$, le signe est donné en première approximation par celui de $u_i(2h)-2u_i(h)$, car $u_i(0)=0$. Par Q39 :
+Pour chaque station $i=A,B,C$, la quantité à lire est la courbure **au mur** du graphe de $u_i(y')$. Par exemple, pour une petite hauteur $h$, le signe est donné en première approximation par celui de $u_i(2h)-2u_i(h)$, car $u_i(0)=0$. On compare ainsi les gains de vitesse entre deux hauteurs successives. Sur la figure 13, la lecture et le résultat de Q39 donnent :
 
-- si les accroissements de vitesse avec $y'$ diminuent dès le mur, la courbure et $\partial_{x'}p$ sont **négatifs** ;
-- si la courbure au mur est nulle, $\partial_{x'}p$ est **nul** ;
-- si les accroissements augmentent près du mur, même si le profil change ensuite de concavité, $\partial_{x'}p$ est **positif**.
+- En $A$, les accroissements diminuent dès le mur. La courbure et le gradient de pression sont **négatifs**.
+- En $B$, le profil est approximativement rectiligne près du mur. Le gradient est **nul à la précision du schéma**.
+- En $C$, les accroissements augmentent près du mur. La courbure et le gradient de pression sont **positifs**.
 
-Avec un gradient positif, la force de pression freine le fluide dans le sens longitudinal. Le fluide proche de la paroi, déjà lent, est le premier susceptible de refluer. Au décollement régulier, $\partial_{y'}u|_0=0$ ; le profil repart vers les vitesses positives au-dessus avec une courbure positive dans le cas non dégénéré. **Le mécanisme de décollement étudié nécessite un gradient adverse.** Un profil peut déjà subir un tel gradient alors que sa pente au mur reste positive et qu'il est encore attaché.
-
-L'extraction conserve les lettres $A,B,C$ mais pas les traits ni les flèches des profils. La règle ci-dessus détermine les signes sur le dessin original ; le simple ordre amont–aval des lettres ne fixe pas le triplet de signes.
+Avec un gradient positif, la force de pression freine le fluide dans le sens longitudinal. Le fluide proche de la paroi, déjà lent, est le premier susceptible de refluer. Au point de décollement $C$, la pente $\partial_{y'}u|_0$ s'annule. Le profil repart vers les vitesses positives au-dessus avec une courbure positive dans le cas non dégénéré. **Le mécanisme de décollement étudié nécessite un gradient adverse.** Un profil peut déjà subir un tel gradient alors que sa pente au mur reste positive et qu'il est encore attaché.
 
 ### Q41
 > [!INDICATION]
@@ -735,7 +752,9 @@ Sans ralentissement, le débit sur la section physique serait $\rho L_t v_e\delt
 
 $$\boxed{D_m=\rho L_t v_e(\delta-\delta^*).}$$
 
-On pourrait obtenir ce même débit en faisant circuler l'air à $v_e$ entre $y'=\delta^*$ et $y'=\delta$ : d'où l'image de la paroi **déplacée** vers le fluide. Pour un profil compris entre $0$ et $v_e$, l'épaisseur de déplacement est comprise entre $0$ et $\delta$ ; ce n'est pas l'épaisseur totale de la zone ralentie.
+On pourrait obtenir ce même débit en faisant circuler l'air à $v_e$ entre $y'=\delta^*$ et $y'=\delta$. D'où l'image de la paroi **déplacée** vers le fluide.
+
+Pour un profil compris entre $0$ et $v_e$, l'épaisseur de déplacement est comprise entre $0$ et $\delta$ ; ce n'est pas l'épaisseur totale de la zone ralentie.
 
 ### Q44
 > [!INDICATION]
@@ -761,9 +780,11 @@ $$\mathrm dm_{e,\rm sup}=L_t\,[q(s+\mathrm ds)-q(s)]\,\mathrm dt\simeq L_t q'\,\
 
 **2. Quantité de mouvement.** Le contenu commun du volume de contrôle ne contribue pas à la variation entre les deux instants. Il reste la quantité de mouvement sortante, moins les **deux** contributions entrantes. Sur le dessus, la vitesse longitudinale vaut $U$ à l'ordre utile. Après division par $\mathrm dt$ :
 
-$$\frac{\mathrm dP_{\rm fermé}}{\mathrm dt}=L_t(j'-Uq')\,\mathrm ds.$$
+$$\frac{\mathrm dP_{\text{fermé}}}{\mathrm dt}=L_t(j'-Uq')\,\mathrm ds.$$
 
-**3. Forces.** La pression agit vers l'aval sur $AB$ et vers l'amont sur $CD$. Leur résultante est $-L_t(p\delta)'\,\mathrm ds$. Sur $BC$, la composante donnée dans l'énoncé vaut $+L_t p\delta'\,\mathrm ds$ : elle annule exactement la partie due au changement de hauteur des sections droites. Il reste la force de pression $-L_t\delta p'\,\mathrm ds$ et le frottement pariétal $-L_t\tau_w\,\mathrm ds$.
+**3. Forces.** La pression agit vers l'aval sur $AB$ et vers l'amont sur $CD$. Leur résultante est $-L_t(p\delta)'\,\mathrm ds$. Sur $BC$, la composante donnée dans l'énoncé vaut $+L_t p\delta'\,\mathrm ds$. Elle annule exactement la partie due au changement de hauteur des sections droites.
+
+Il reste la force de pression $-L_t\delta p'\,\mathrm ds$ et le frottement pariétal $-L_t\tau_w\,\mathrm ds$.
 
 Le théorème de la quantité de mouvement appliqué au système fermé, puis la division par $L_t\,\mathrm ds$, donnent
 
@@ -805,7 +826,7 @@ $$\boxed{\frac{\tau_w}{\rho U^2}=\theta'+\frac{U'}{U}(\delta^*+2\theta).}$$
 
 #### Solution
 
-Notons $X=x'/L$. Pour $U$ et $\theta$ non nuls, l'annulation de $\tau_w$ entraîne celle de $S=\tau_w\theta/(\eta U)$. Le tableau donne **$\lambda_{\rm déc}=-0{,}0820$**. On utilise alors directement la définition
+Notons $X=x'/L$. Pour $U$ et $\theta$ non nuls, l'annulation de $\tau_w$ entraîne celle de $S=\tau_w\theta/(\eta U)$. Le tableau donne **$\lambda_{\text{déc}}=-0{,}0820$**. On utilise alors directement la définition
 
 $$\lambda=Re\left(\frac{\theta}{L}\right)^2\frac{\mathrm d(U/v_0)}{\mathrm dX}.$$
 
@@ -815,7 +836,7 @@ $$0{,}075\left(\frac{49{,}522}{(2-X)^6}-1\right)=0{,}0820.$$
 
 Comme $2-X$ est positif dans le domaine, on prend la racine sixième positive :
 
-$$\boxed{X_{\rm déc}=2-\left(\frac{49{,}522}{1+0{,}0820/0{,}075}\right)^{1/6}\simeq0{,}306.}$$
+$$\boxed{X_{\text{déc}}=2-\left(\frac{49{,}522}{1+0{,}0820/0{,}075}\right)^{1/6}\simeq0{,}306.}$$
 
 La valeur est bien comprise entre $0{,}1$ et $1$, ce qui vérifie après coup l'usage de la seconde loi. Le point se situe à environ **31 % de la longueur du dos à partir des épaules**, donc avant la fin du premier tiers.
 
@@ -847,7 +868,7 @@ Le casque prélève de l'air en amont et l'injecte à vitesse élevée **dans le
 
 Avec la même surface de traînée $A_{16}=0{,}25\,\mathrm{m^2}$, la puissance aérodynamique à fournir est $\rho A_{16}U^3/2$. Aux deux vitesses, elle vaut environ $193$ et $213\,\mathrm W$. La différence est
 
-$$\boxed{\Delta\mathcal P_{\rm aéro}=\frac{\rho A_{16}}{2}(U_{17}^3-U_{16}^3)\simeq20\,\mathrm W.}$$
+$$\boxed{\Delta\mathcal P_{\text{aéro}}=\frac{\rho A_{16}}{2}(U_{17}^3-U_{16}^3)\simeq20\,\mathrm W.}$$
 
 Si l'on compte aussi le roulement avec les paramètres du formulaire sur du plat, la force correspondante reste constante mais sa puissance change. Le supplément est $\mu_r mg(U_{17}-U_{16})\simeq1{,}8\,\mathrm W$, portant le total à environ $22\,\mathrm W$ dans cette variante.
 

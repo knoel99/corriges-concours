@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le CIME de Troyes associe une structure artificielle d’escalade de 18 m à une aire multisports adaptée au handisport. L’épreuve de quatre heures se compose de deux parties indépendantes, à traiter sur des copies séparées. La calculatrice est autorisée dans les conditions précisées en première page et les documents réponses sont à rendre.
@@ -108,7 +110,7 @@ $$
 E_{\mathrm p}=n\,d\,e_{\mathrm p}
 $$
 
-Les cars cumulent 372 véhicules-kilomètres, les vans 2 418. En conservant la précision du calcul du rendement pour le car, on obtient les valeurs suivantes.
+Les cars cumulent 372 véhicules-kilomètres, les vans 2 418. En conservant la consommation primaire par kilomètre du car sans l’arrondir, on obtient les valeurs suivantes.
 
 | Mode | Application (kWhₑₚ) | Énergie primaire totale |
 |---|---:|---:|
@@ -326,7 +328,7 @@ La limite du DT5 pour la salle de sport est de 4 m/s. Le seuil est respecté et 
 
 Le **filtre A7** présente les caractéristiques suivantes.
 
-- Sa classe PM2,5 permet, dans la lecture du DT6, de capter la fraction de magnésie de diamètre de 2,5 à 10 µm.
+- Pour la magnésie, la classe PM2,5 du DT6 permet de retenir les particules de diamètre $2{,}5\ \mathrm{\mu m}<d<10\ \mathrm{\mu m}$. Le DT6 ne garantit pas la capture de celles de diamètre inférieur ou égal à 2,5 µm.
 - Sa largeur et sa hauteur, 2 550 mm et 935 mm, correspondent à la section utile du caisson.
 - Son débit nominal de 22 500 m³/h couvre les 20 000 m³/h qui traversent le caisson.
 - Sa perte de charge initiale de 85 Pa est inférieure au plafond de 100 Pa.
@@ -340,7 +342,7 @@ Le filtre A5 correspond à la classe PM10 dans cette lecture. Le B7 est de large
 
 #### Solution
 
-**Trois SIE20 en parallèle, chacun équipé d’un filtre A7, satisfont les critères de l’étude.** Le débit de dimensionnement de 60 000 m³/h laisse une marge nominale de 5 900 m³/h sur le besoin maximal de 54 100 m³/h. Dans chaque branche, la vitesse de 2,33 m/s respecte le seuil sonore choisi. Le filtre de classe PM2,5 présente une perte de charge initiale de 85 Pa, sous la limite de 100 Pa.
+**Trois SIE20 en parallèle, chacun équipé d’un filtre A7, satisfont les critères de l’étude pour le renouvellement d’air et la filtration de la fraction de magnésie visée en Q3.4.** Le débit de dimensionnement de 60 000 m³/h laisse une marge nominale de 5 900 m³/h sur le besoin maximal de 54 100 m³/h. Dans chaque branche, la vitesse de 2,33 m/s reste sous la limite de 4 m/s fixée pour réduire les nuisances sonores. Le filtre de classe PM2,5 présente une perte de charge initiale de 85 Pa, sous la limite de 100 Pa.
 
 ## Partie 4 — Comment matérialiser sur l’aire multisports du bâtiment « CIME » un marquage au sol adapté au handisport ?
 
@@ -377,7 +379,7 @@ Pour le foot fauteuil, $156/5=31{,}2$ implique 32 rouleaux. La puissance des 156
 | Tennis fauteuil | 147 | **47 040** | **30** | **1 176** | **3** |
 
 > [!METHODE]
-> Le nombre de rouleaux sert à l’approvisionnement. Les DEL et la puissance se calculent sur la longueur posée. En répartissant uniformément les 147 m du tennis sur trois blocs, chaque bloc alimente 49 m, soit 392 W. Sous 24 V, cela demande environ 16,33 A, ce qui respecte aussi les 16,5 A du DT8.
+> Le nombre de rouleaux sert à l’approvisionnement. Les DEL et la puissance se calculent sur la longueur posée. Le DT8 limite la puissance utilisable par bloc à $24\times16{,}5=396\ \mathrm W$. Si on répartit la charge uniformément, c’est pour le tennis que la puissance par bloc est la plus élevée. Chacun des trois blocs alimente 49 m, soit 392 W. Sous 24 V, cela demande environ 16,33 A, ce qui respecte aussi les 16,5 A du DT8.
 
 ### Q4.3
 
@@ -440,7 +442,7 @@ Un **écran tactile** pourrait présenter une touche par sport, afficher le trac
 ### Q5.1
 
 > [!INDICATION]
-> Garder le préfixe imposé et choisir six derniers octets utilisables et différents. Avec /24, quels sont les deux derniers octets réservés ?
+> Garder le préfixe imposé et choisir six valeurs distinctes pour le dernier octet. Avec un masque /24, quelles sont les deux valeurs réservées de cet octet ?
 
 #### Solution
 
@@ -650,11 +652,11 @@ Le moteur transforme l’énergie électrique en énergie de rotation. Le réduc
 ### QB.3
 
 > [!INDICATION]
-> La caméra doit s’orienter avec une précision suffisante pour viser une direction, à une vitesse modérée. Exploiter la comparaison du DTS7 en tenant compte aussi du coût.
+> Le DTS7 compare les guidages selon quatre critères. Lesquels privilégier pour orienter la caméra ?
 
 #### Solution
 
-On peut choisir **des bagues de frottement**. Elles offrent une précision et une vitesse admissible supérieures à celles du contact direct. Le tableau du DTS7 leur attribue une bonne aptitude à transmettre les efforts, pour un coût plus favorable que celui des éléments roulants. Ce compromis convient à l’orientation lente de la coque.
+Le sujet ne précise ni la vitesse de rotation ni la priorité des critères du DTS7. Si l’on suppose une vitesse modérée et que l’on cherche à limiter le coût, on peut choisir **des bagues de frottement**. Elles offrent une précision et une vitesse admissible supérieures à celles du contact direct. Le tableau du DTS7 leur attribue une bonne aptitude à transmettre les efforts, pour un coût plus favorable que celui des éléments roulants. Si la précision et la vitesse priment sur le coût, les éléments roulants sont les mieux classés.
 
 ### QB.4
 
@@ -748,9 +750,9 @@ Les deux étages associent un pignon de 12 dents à une roue de 28 dents. Le rap
 | $Z$ (largeur) | 57,85° | +60° | La largeur est atteignable. |
 | $Y$ (longueur) | 77,59° | ±90° | La longueur est atteignable avec la course calculée de 85,96°. |
 
-L’angle obtenu autour de $Y$ reste dans la plage constructeur. Pour obtenir exactement 90° avec le rapport $9/49$, le pignon devrait tourner de 1,36 tour environ. La course de 1,3 tour suffit au balayage demandé.
+L’angle obtenu autour de $Y$ reste dans la plage constructeur. Pour obtenir exactement 90° avec le rapport $9/49$, le pignon devrait tourner de 1,36 tour environ. La course maximale de 1,3 tour suffit au balayage demandé, mais ne permet pas de valider la totalité du débattement annoncé de $\pm90^\circ$.
 
-Pour le vérifier dans toute la zone, on note $d_L$ et $d_\ell$ les distances au sol d’un point, comptées depuis l’aplomb de la caméra respectivement dans la longueur et la largeur. La rotation de la coque est définie par la projection de la visée dans le plan $XZ$.
+Pour vérifier que le balayage couvre toute la zone, on note $d_L$ et $d_\ell$ les distances au sol d’un point, comptées depuis l’aplomb de la caméra respectivement dans la longueur et la largeur. La rotation de la coque est définie par la projection de la visée dans le plan $XZ$.
 
 $$
 \tan\theta_Y=\frac{d_L}{H}

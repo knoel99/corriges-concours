@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Ingénierie, innovation et développement durable, enseignement spécifique Énergies et environnement, s’appuie sur le vélodrome Raymond Poulidor de Bonnac-la-Côte. Elle dure 4 h. La calculatrice est autorisée selon les modalités de l’énoncé. Les deux parties sont indépendantes et s’écrivent sur des copies séparées. Tous les documents réponses sont à rendre, même vierges.
@@ -156,11 +158,11 @@ $$
 La masse est d’environ 24,2 t. Avec $g$ égal à 9,81 m·s⁻², le poids vaut
 
 $$
-P_{\mathrm{dôme}} = mg
+P_{\text{dôme}} = mg
 $$
 
 $$
-\boxed{P_{\mathrm{dôme}} \simeq 2{,}38\times 10^5\,\mathrm{N}}
+\boxed{P_{\text{dôme}} \simeq 2{,}38\times 10^5\,\mathrm{N}}
 $$
 
 ### Q2.2
@@ -206,7 +208,7 @@ Le débit volumique indique quel volume d’air passe pendant une unité de temp
 ### Q3.1
 
 > [!INDICATION]
-> Employer la surpression entre l’intérieur et l’extérieur du dôme dans la formule de la vitesse. Garder l’air dans les unités indiquées par l’énoncé.
+> Employer la surpression entre l’intérieur et l’extérieur du dôme dans la formule de la vitesse. Exprimer la masse volumique de l’air en kg·m⁻³.
 
 #### Solution
 
@@ -270,7 +272,7 @@ Il faut environ 84 845 m³·h⁻¹ au total, soit environ 28 300 m³·h⁻¹ par
 ### Q3.4
 
 > [!INDICATION]
-> À chaque étape, repérer la porte ouverte. Cette porte met le sas en communication avec un seul côté.
+> À chaque étape, vérifier si une porte est ouverte. Si oui, déterminer si elle donne sur l’extérieur ou sur le vélodrome.
 
 > [!INDICATION]
 > Quand les deux portes sont fermées, suivre l’état de l’air qui vient d’être enfermé dans le sas.
@@ -284,7 +286,7 @@ Il faut environ 84 845 m³·h⁻¹ au total, soit environ 28 300 m³·h⁻¹ par
 | 4 | **Pression du dôme** ($+++$) | Après fermeture de la porte intérieure, le sas conserve la pression qu’il vient d’atteindre. |
 
 > [!METHODE]
-> Dessiner trois volumes au brouillon, extérieur, sas et dôme. À chaque mouvement de porte, reporter le niveau de pression du volume auquel le sas communique. Ce modèle du DR3 suppose l’égalisation après ouverture.
+> Dessiner trois volumes au brouillon, extérieur, sas et dôme. À l’ouverture d’une porte, reporter dans le sas la pression du volume avec lequel il communique. Ce modèle du DR3 suppose l’égalisation après ouverture.
 
 ### Q3.5
 
@@ -638,7 +640,7 @@ $$
 À 6 % de charge, la courbe du DTS5 donne une consommation $q_{\mathrm{carb}}$ d’environ 7,5 L·h⁻¹. Pour le réservoir plein de 1 100 L,
 
 $$
-t_{\mathrm{autonomie}} = \frac{V_{\mathrm{réservoir}}}{q_{\mathrm{carb}}}
+t_{\mathrm{autonomie}} = \frac{V_{\text{réservoir}}}{q_{\mathrm{carb}}}
 $$
 
 $$
@@ -769,6 +771,8 @@ $$
 $$
 
 Le résultat appartient à la plage de 135 à 160 lm·W⁻¹ du DTS11. **Le luminaire se classe en D**, qui correspond à l’ancienne classe A++ dans la grille du sujet. Le DTS10 annonce aussi une durée de vie de 100 000 h.
+
+Le modèle direct du DTS9 fournit $21\,900/197 \simeq 111{,}2$ lm·W⁻¹. **Le modèle indirect émet donc plus de flux lumineux par watt consommé.**
 
 > [!PIEGE]
 > L’efficacité lumineuse se calcule à partir des lumens émis. Les lux de la piste se lisent sur une simulation ou se mesurent sur place, après répartition et transmission de la lumière.

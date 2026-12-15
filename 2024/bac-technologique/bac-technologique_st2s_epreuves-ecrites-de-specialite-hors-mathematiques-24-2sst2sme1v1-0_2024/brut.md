@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de sciences et techniques sanitaires et sociales du 20 juin 2024 dure trois heures. Elle comprend deux parties indépendantes. La première porte sur la veille sanitaire et vaut 6 points. La seconde, intitulée « Santé et urbanisme », vaut 14 points et comporte deux questions de 7 points sur les déterminants de santé et les politiques publiques dans les quartiers prioritaires.
 
 ## Partie 1 — Mobilisation des connaissances
 
-### Q1
+### Question unique
 
 #### Solution
 
@@ -42,7 +44,7 @@ Les espaces verts et bleus illustrent d’autres effets (annexe 2B). La végéta
 
 #### Solution
 
-Les inégalités territoriales de santé sont des écarts d’état de santé entre les populations de différents territoires. Les différences d’exposition et d’accès à la prévention et aux soins contribuent à ces écarts. Les quartiers prioritaires de la politique de la ville (QPV) concentrent des populations aux revenus modestes et cumulent souvent des difficultés. D’après l’annexe 3A, le taux de pauvreté y atteint trois fois la moyenne métropolitaine et l’offre de soins est insuffisante dans de nombreux quartiers. La proximité de grands axes routiers et les logements peu performants sur le plan énergétique accentuent certaines expositions. En 2022, 70 % des habitants de QPV interrogés déclarent avoir été confrontés à des températures trop élevées en été, contre 56 % au niveau national. L’annexe 3A indique aussi des écarts de 7 points pour le diabète et de 6 points pour l’asthme en défaveur des habitants des QPV. L’annexe 3B fait apparaître des déclarations plus fréquentes de diabète et d’asthme en QPV que dans les autres quartiers des unités urbaines qui les englobent.
+Les inégalités territoriales de santé sont des écarts d’état de santé entre les populations de différents territoires. Les différences d’exposition et d’accès à la prévention et aux soins contribuent à ces écarts. Les quartiers prioritaires de la politique de la ville (QPV) concentrent des populations aux revenus modestes et cumulent souvent des difficultés. D’après l’annexe 3A, le taux de pauvreté y atteint trois fois la moyenne métropolitaine et l’offre de soins est insuffisante dans de nombreux quartiers. La proximité de grands axes routiers et les logements peu performants sur le plan énergétique accentuent certaines expositions. En 2022, 70 % des habitants de QPV interrogés déclarent avoir été confrontés à des températures trop élevées en été, contre 56 % au niveau national. Selon l’annexe 3A, la prévalence du diabète est supérieure de 7 points de pourcentage chez les habitants des QPV par rapport au reste des Français, et celle de l’asthme de 6 points. L’annexe 3B fait apparaître des déclarations plus fréquentes de diabète et d’asthme en QPV que dans les autres quartiers des unités urbaines qui les englobent.
 
 Les politiques de santé agissent sur ces écarts par la prévention et la réduction des expositions. À l’échelle nationale, le Plan national santé environnement (PNSE) fixe des orientations communes aux ministères chargés de la Santé et de l’Environnement. Il vise à limiter les effets sanitaires des nuisances et à réduire les inégalités d’exposition liées, entre autres, au territoire et à la situation sociale (annexe 4A). Le plan régional adapte ces orientations aux besoins locaux. En Île-de-France, le PRSE3 de 2017 à 2021 a notamment prévu de mieux repérer les zones de multi-exposition, de soutenir la lutte contre l’habitat indigne et les effets de la précarité énergétique et de prendre en compte la santé dans les projets d’aménagement (annexe 4B). Repérer les populations les plus exposées permet de concentrer les actions de prévention sur les territoires où les besoins sont les plus importants. Un contrat local de santé entre l’ARS et des collectivités peut aussi coordonner des actions de proximité en matière de prévention et d’accès aux soins.
 

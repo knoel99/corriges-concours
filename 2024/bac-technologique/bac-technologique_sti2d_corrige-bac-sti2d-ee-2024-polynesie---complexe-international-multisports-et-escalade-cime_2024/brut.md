@@ -1,17 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D EE 2024 Polynésie - Complexe International Multisports et Escalade CIME 2024 · Corrigé
+# Bac technologique STI2D EE, Polynésie 2024 — Complexe international multisports et escalade (CIME) · Corrigé brut
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
-## Présentation du sujet
-
-Le Complexe International Multisports et Escalade (CIME), dans l’Aube, accueille des entraînements et des compétitions de handisport. L’épreuve d’ingénierie, innovation et développement durable dure **4 h**. Ses deux volets indépendants comportent **42 questions**.
-
-- **Partie commune** (12 points, 2 h 30). Les parties 1 à 5 portent sur le déplacement d’une délégation, la structure du bâtiment, la ventilation, le marquage lumineux et le réseau informatique.
-- **Énergies et environnement** (8 points, 1 h 30). Les parties A à C étudient l’autonomie d’un fauteuil de foot, la commande de ses moteurs et la recharge entre deux matchs.
-
-Les calculs portent sur un trajet simple de 186 km et, pour le fauteuil, sur un match de 50 min avec prolongations.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie commune (12 points)
 
@@ -241,7 +234,7 @@ Cette vitesse reste inférieure à la limite de **4 m/s** fixée pour une salle 
 #### Solution
 On choisit **un filtre A7, classe PM2,5, par caisson**. D’après le DT6, ses dimensions de 2 550 × 935 × 600 mm conviennent et son débit de 22 500 m³/h couvre les 20 000 m³/h requis. Sa perte de charge initiale de **85 Pa** respecte le maximum de 100 Pa.
 
-Le filtre A5 (PM10) est trop grossier pour les particules de magnésie de taille inférieure à 10 µm. L’UF7 (PM1) est plus fin mais atteint 120 Pa. L’A7 permet de retenir notamment la fraction comprise entre 2,5 et 10 µm selon les seuils du DT6.
+Le filtre A5 (PM10) est trop grossier pour les particules de magnésie de taille inférieure à 10 µm. L’UF7 (PM1) est plus fin mais atteint 120 Pa. Selon les seuils du DT6, l’A7 retient la fraction de diamètre strictement supérieur à 2,5 µm et inférieur à 10 µm.
 
 ### Q3.5
 #### Solution
@@ -263,7 +256,11 @@ $$n_{\mathrm{rouleaux}}=\left\lceil\frac{L}{5}\right\rceil.$$
 
 $$P=8L\ \mathrm{W}.$$
 
-$$n_{\mathrm{blocs}}=\left\lceil\frac{P}{400\ \mathrm{W}}\right\rceil.$$
+Le DT8 annonce 400 W par bloc, avec un courant secondaire limité à 16,5 A sous 24 V. Cette limite donne une puissance utilisable de 396 W par bloc.
+
+$$P_{\mathrm{bloc,max}}=24\times16{,}5\ \mathrm{W}.$$
+
+$$n_{\mathrm{blocs}}=\left\lceil\frac{P}{P_{\mathrm{bloc,max}}}\right\rceil.$$
 
 ```text
 Terrain  Longueur       DEL  Rubans de 5 m   Rouleaux  Puissance  Blocs
@@ -287,7 +284,7 @@ L’entrée Stop est **active à l’état bas**.
 
 ### Q4.4
 #### Solution
-**DR5 — Programme principal.** Chaque branche positive allume le voyant du sport, commande ses rubans et mémorise la sélection.
+**DR5 — Programme principal.** Inscrire le test $X=0$ dans le premier losange vide, puis les tests d’appui dans l’ordre Foot, Basket, Hand, Tennis. Sous chaque voyant déjà indiqué, inscrire l’allumage des rubans du sport correspondant, puis l’affectation de 1 à $X$.
 
 ```text
 Début
@@ -318,7 +315,7 @@ Début
 Fin
 ```
 
-**DR5 — Programme d’interruption déclenché par l’appui sur Stop.**
+**DR5 — Programme d’interruption déclenché par l’appui sur Stop.** Dans les deux cases vides, inscrire l’extinction de tous les rubans, puis l’affectation de 0 à $X$.
 
 ```text
 Début de l’interruption
@@ -397,8 +394,6 @@ Imprimante                        OUI      NON          NON
 Serveur de stockage vidéo         NON      OUI          NON
 Automate d’éclairage              NON      NON          OUI
 ```
-
-La ligne supplémentaire « Passerelle Internet » de la version texte indique **OUI, OUI, OUI**. Cette ligne est absente du DR6 à remplir. Les masques /24 fournis ne suffisent pas à établir que les trois postes peuvent joindre cette passerelle.
 
 ## Partie spécifique — Énergies et environnement (8 points)
 
@@ -541,7 +536,7 @@ Le rapport cyclique est donc **93,75 %**, soit environ 0,94.
 
 ### QB.3
 #### Solution
-Le hacheur doit **inverser la polarité** appliquée aux moteurs. Dans le modèle proportionnel retenu, la tension moyenne est négative et sa valeur absolue est proportionnelle à la vitesse.
+Dans le modèle du sujet, le hacheur **inverse le signe de la tension de sortie** pour commander la marche arrière. La tension moyenne est alors négative et sa valeur absolue est proportionnelle à la vitesse.
 
 $$\langle V\rangle_{\mathrm{ar}}=-22{,}5\times\frac{3{,}2}{10}\ \mathrm{V}.$$
 
@@ -606,9 +601,3 @@ La recharge demande donc **47,88 min**, soit environ **47 min 53 s**.
 **Oui pour un match de 50 min avec prolongations.** Le temps disponible dépasse la durée de recharge de $50-47{,}88$ minutes, soit **2,12 min** de marge, environ 2 min 7 s.
 
 **Un match de 40 min sans prolongation ne suffit pas.** Il manque 7,88 min. La conclusion suppose que le chargeur fournit le courant calculé pendant toute la recharge.
-
-## Bilan
-
-Pour le trajet de la délégation, **les vans électriques** réduisent la facture et les émissions directes. **Les cars** demandent moins d’énergie primaire. Au CIME, le **bois lamellé-collé** arrive en tête des trois critères de choix. La ventilation repose sur **trois caissons SIE20 équipés de filtres A7**. Le plancher n’affiche qu’un sport à la fois et les communications locales étudiées restent limitées à chaque sous-réseau.
-
-Pour les 50 min de jeu simulées, le fauteuil initial manque d’énergie. **Deux BL 040 pilotés par le D51086** respectent le budget disponible. Le KC204 restitue la charge mesurée en **47,88 min** à courant constant. Le créneau de recharge suffit si le match suivant comporte les deux prolongations.

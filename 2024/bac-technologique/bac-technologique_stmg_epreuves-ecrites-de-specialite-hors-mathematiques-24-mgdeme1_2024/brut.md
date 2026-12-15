@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de droit et économie du 20 juin 2024 dure quatre heures et a un coefficient de 16. Les deux parties, indépendantes, valent chacune 10 points. La partie juridique étudie les suites d’un retard de livraison et les limites de la liberté contractuelle. La partie économique examine les effets d’une baisse des prélèvements obligatoires sur les ménages, les entreprises et la croissance.
@@ -40,6 +42,8 @@ La SARL peut aussi invoquer l’exception d’inexécution anticipée (article 1
 
 L’association peut opposer à la SARL le terme convenu. Le prix est payable à la livraison et, dès le 1er juin, c’est la SARL qui manque à son obligation. À la date du courriel, le paiement incomplet a été annoncé, mais le prix demeure inexigible tant que la livraison ne se fait pas. Le retard antérieur au 15 juin demeure imputable à la SARL. Sa durée et la proximité du gala caractérisent un manquement suffisamment grave pour que l’association puisse, en vertu des articles 1217 et 1219 du Code civil, suspendre son paiement tant que les costumes manquent et demander leur livraison.
 
+Les appels des 10 et 15 juin ne permettent pas d’établir que l’association a mis la SARL en demeure de livrer. Avant de poursuivre l’exécution forcée en nature, elle doit demander formellement à la SARL de livrer dans un délai raisonnable compte tenu de la date du gala (article 1221). Sauf inexécution définitive, cette mise en demeure est également nécessaire pour obtenir des dommages et intérêts (article 1231).
+
 L’association peut soutenir qu’en commandant pour son gala elle agit à des fins non professionnelles. Les articles L. 212-2 et R. 212-5 du Code de la consommation étendent aux contrats entre professionnels et non-professionnels la protection contre les clauses abusives. Sous cette qualification, la clause de l’article 3, qui supprime tout droit à réparation du retard du vendeur, est abusive au sens de l’article R. 212-1, 6° (annexe 3). Elle est réputée non écrite et les autres stipulations peuvent continuer à s’appliquer.
 
 D’après les articles 1231-1 et 1231-2 du Code civil, l’association peut demander la réparation de la perte directement due au retard. Le retard général dans le traitement des commandes ne suffit pas à établir la force majeure. Le contrat précise que les costumes sont destinés à un gala. Le recrutement urgent pour achever les costumes avant cette échéance permet de relier les frais supplémentaires à la livraison tardive.
@@ -52,7 +56,9 @@ $$
 \boxed{2 \times 800 = 1\,600\,\text{euros}}
 $$
 
-**L’association peut réclamer 1 600 € de dommages et intérêts si elle justifie cette dépense et son lien avec le retard.** Une éventuelle réduction du prix pour exécution imparfaite doit être proportionnée et répondre aux conditions de l’article 1223 du Code civil. Pour imputer son préjudice sur le prix, l’association peut proposer un accord amiable selon l’article 6 du contrat ou demander au juge la réparation et, s’il y a lieu, la compensation des sommes dues.
+**Sous ces réserves, l’association peut réclamer 1 600 € de dommages et intérêts si elle justifie cette dépense et son lien avec le retard.**
+
+Une éventuelle réduction du prix pour exécution imparfaite doit être proportionnée. Pour réduire le prix encore impayé, l’association doit, après mise en demeure, notifier sa décision à la SARL dans les meilleurs délais (article 1223 du Code civil). Les 1 600 € correspondent au coût des deux embauches. Rien n’établit qu’une réduction de ce montant serait proportionnée au retard. L’annonce du 15 juin ne suffit donc pas à justifier la retenue. Pour imputer son préjudice sur le prix, l’association peut proposer un accord amiable selon l’article 6 du contrat ou demander au juge la réparation et, s’il y a lieu, la compensation des sommes dues.
 
 ### Q4
 

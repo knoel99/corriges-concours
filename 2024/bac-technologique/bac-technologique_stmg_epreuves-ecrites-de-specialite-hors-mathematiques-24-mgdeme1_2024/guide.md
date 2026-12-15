@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de droit et économie du 20 juin 2024 dure quatre heures et a un coefficient de 16. Ses deux parties indépendantes valent chacune 10 points. Le candidat traite les deux dans l’ordre de son choix et indique la partie traitée. La calculatrice est autorisée si elle est en mode examen ou sans mémoire.
@@ -20,7 +22,7 @@ On peut consacrer environ une heure quarante-cinq à chaque partie et garder une
 ### Q1
 
 > [!INDICATION]
-> Repérer les noms qui figurent sous « Vendeur » et « Acheteur » à l’annexe 1. Identifier la qualité des deux personnes qui signent.
+> Repérer dans l’annexe 1 les parties désignées comme « Vendeur » et « Acheteur ». Identifier la qualité des deux personnes qui signent.
 
 > [!INDICATION]
 > Relever les prestations promises, leurs échéances et les événements intervenus ensuite. Pour chaque prestation, identifier son débiteur et son créancier.
@@ -90,6 +92,8 @@ Si l’association présente effectivement ce paiement partiel, la SARL peut sou
 
 **L’antériorité du retard et l’échéance du prix.** L’association peut invoquer la force obligatoire du contrat à son profit. La SARL devait livrer le 1er juin, tandis que l’association devait payer lors de la remise. Le retard était donc constitué avant l’annonce du 15 juin. Celle-ci ne justifie pas le retard antérieur. Pour la période suivante, l’association peut contester l’argument de la SARL en rappelant l’exigibilité du prix à la livraison et en discutant la gravité d’un paiement incomplet si la SARL invoque une suspension anticipée. Le retard de plus de deux semaines annoncé, à quelques jours du gala, permet à l’association d’invoquer elle-même l’exception d’inexécution tant que les costumes ne sont pas remis. Elle peut aussi en demander la livraison sur le fondement de l’article 1217.
 
+**La mise en demeure.** Les appels des 10 et 15 juin ne permettent pas d’établir que l’association a formellement demandé à la SARL de livrer dans un délai raisonnable. Elle peut encore le faire, par exemple par écrit, en fixant un délai qui tienne compte de la proximité du gala. Cette mise en demeure doit précéder toute demande d’exécution forcée en nature (article 1221 du Code civil). Elle est également nécessaire pour obtenir des dommages et intérêts, sauf si l’inexécution est définitive (article 1231).
+
 **Le sort de la clause d’exclusion.** Un consommateur est une personne physique agissant en dehors de son activité professionnelle. L’association est une personne morale. Il faut donc établir qu’elle agit à des fins non professionnelles, ce que permet de soutenir la commande destinée à son gala associatif. Les articles L. 212-2 et R. 212-5 du Code de la consommation étendent la protection aux contrats entre professionnels et non-professionnels. Si cette qualification est retenue, l’article R. 212-1, 6° (annexe 3), s’applique à la clause de l’article 3 du contrat. Elle supprime par avance le droit à réparation en cas de retard du vendeur, ce qui en fait une **clause abusive réputée non écrite**. Le contrat peut subsister avec ses autres stipulations.
 
 **La demande de réparation du retard.** Les articles 1231-1 et 1231-2 du Code civil (annexe 2) permettent de réclamer des dommages et intérêts à raison du retard. L’application aux faits repose sur trois éléments.
@@ -108,7 +112,11 @@ $$
 \boxed{2 \times 800 = 1\,600\,\text{euros}}
 $$
 
-**L’association peut réclamer ces 1 600 € de dommages et intérêts si elle apporte les justificatifs nécessaires.** Les articles 1217 et suivants distinguent plusieurs remèdes. La suspension du paiement est temporaire. Une réduction du prix pour exécution imparfaite doit être proportionnée à l’imperfection de la prestation. Lorsque le prix reste à payer, l’article 1223 prévoit une mise en demeure puis une notification pour y procéder. Les dépenses des couturiers correspondent ici à un préjudice dont l’association demande réparation. La déduction de cette somme sur le prix peut faire l’objet d’un accord amiable, privilégié par l’article 6 du contrat. En cas de désaccord, l’association peut demander au juge de reconnaître le préjudice et, s’il y a lieu, de prononcer la compensation.
+**Sous ces réserves, l’association peut réclamer ces 1 600 € de dommages et intérêts si elle apporte les justificatifs nécessaires.**
+
+Les articles 1217 et suivants distinguent plusieurs remèdes. La suspension du paiement est temporaire. Une réduction du prix pour exécution imparfaite doit être proportionnée à l’imperfection de la prestation. Lorsque le prix reste à payer, l’article 1223 prévoit qu’après mise en demeure, l’acheteur notifie sa décision au vendeur dans les meilleurs délais. Si le vendeur accepte la réduction, il doit le faire par écrit.
+
+La retenue annoncée par la présidente le 15 juin correspond au coût des deux embauches. Ce montant chiffre le préjudice invoqué, sans établir qu’une réduction du prix de 1 600 € serait proportionnée au retard. L’annonce téléphonique ne suffit donc pas à justifier cette retenue. La déduction de cette somme sur le prix peut faire l’objet d’un accord amiable, privilégié par l’article 6 du contrat. En cas de désaccord, l’association peut demander au juge de reconnaître le préjudice et, s’il y a lieu, de prononcer la compensation.
 
 > [!METHODE]
 > Dans un cas de responsabilité contractuelle, expliquer en une phrase concrète ce qui relie la faute à la perte. Ici, le délai de pose réduit par le retard entraîne le recours aux deux couturiers supplémentaires.

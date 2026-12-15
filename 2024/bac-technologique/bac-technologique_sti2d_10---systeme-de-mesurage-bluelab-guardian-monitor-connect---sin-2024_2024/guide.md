@@ -1,8 +1,10 @@
-# Bac technologique STI2D — 10 - Système de mesurage Bluelab Guardian Monitor Connect - SIN 2024 2024 · Corrigé guidé
+# Bac technologique STI2D — 10 - Système de mesurage Bluelab Guardian Monitor Connect - SIN 2024 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -242,7 +244,7 @@ $$D\approx 9{,}62\times10^3\,\mathrm{bit\cdot s^{-1}}$$
 Cette lecture confirme le débit nominal de **9 600 bit/s**.
 
 > [!METHODE]
-> Sur un plateau, relever le niveau au milieu de chaque créneau. Un plateau peut porter plusieurs bits identiques. Pour calculer la valeur de l’octet, additionner les poids des huit bits de données en utilisant leurs rangs.
+> Sur un plateau, relever le niveau au milieu de chaque créneau. Un plateau peut porter plusieurs bits identiques. Pour calculer la valeur de l’octet, additionner uniquement les poids des bits de données qui valent 1.
 
 ### Q9
 

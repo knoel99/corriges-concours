@@ -4,21 +4,25 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Le feuillet du 15 juin manque.** Le calendrier de l’ENS comporte bien une entrée « Français » à cette date. La notice conservée dans le dépôt signale une erreur HTTP 404 lors de la collecte de `bl_sujets_oraux_francais_15062024.pdf`. Elle ne donne ni les références des œuvres ni les passages à expliquer.
 
-L’extrait disponible du rapport de 2024 d’Olivier Bertrand et Marine Le Bail identifie l’épreuve commune comme une **explication d’un texte français**. Les repères Q1 à Q3 désignent ici la préparation et les deux temps des 30 minutes de passage. Cette numérotation est éditoriale.
+Le rapport de 2024 d’Olivier Bertrand et Marine Le Bail identifie l’épreuve commune comme une **explication d’un texte français**. Les repères Q1 à Q3 désignent ici la préparation et les deux temps des 30 minutes de passage. Cette numérotation est éditoriale.
 
 ### Q1
 #### Solution
 
-**Préparation · 1 h 30.** Le passage à étudier se définit par sa référence et par ses limites exactes. Les fiches conservées pour les autres journées distinguent les deux textes proposés et le choix du candidat. Une mention de page peut renvoyer à quelques lignes seulement. Pour le 15 juin, le nombre de fiches, les propositions et les choix restent inconnus.
+**Préparation · 1 h 30.** Chaque fiche de tirage propose deux textes de genres différents, l’un d’avant 1800 et l’autre d’après. Le candidat indique son choix au jury lors du passage. Le passage à étudier se définit par sa référence et par ses limites exactes. Les fiches conservées pour les autres journées distinguent les deux textes proposés et le choix du candidat. Une mention de page peut renvoyer à quelques lignes seulement. Pour le 15 juin, le nombre de fiches, les propositions et les choix restent inconnus.
 
 ### Q2
 #### Solution
 
-**Présentation · 20 minutes.** L’explication établit le sens du passage en suivant son mouvement. La confrontation du début et de la fin permet de formuler une question de lecture. Chaque étape de la réponse s’appuie sur des mots précis, leur construction et l’effet qu’ils produisent à cet endroit du texte. Sans les extraits du 15 juin, on ne peut justifier ni une problématique ni un découpage en mouvements pour cette séance.
+**Présentation · 20 minutes.** L’introduction situe brièvement le passage dans l’œuvre. Elle comprend une lecture intégrale à voix haute, sauf interruption par le jury, puis elle présente les mouvements du texte et la question de lecture. La confrontation du début et de la fin permet de formuler cette question.
+
+L’explication établit le sens du passage en suivant son mouvement. Chaque étape de la réponse s’appuie sur des mots précis, leur construction et l’effet qu’ils produisent à cet endroit du texte. La conclusion synthétise l’interprétation et montre ce que le passage éclaire dans l’ensemble de l’œuvre. Sans les extraits du 15 juin, on ne peut justifier ni une problématique ni un découpage en mouvements pour cette séance.
 
 ### Q3
 #### Solution

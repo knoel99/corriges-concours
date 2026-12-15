@@ -1,8 +1,10 @@
-# Gendarmerie Sous-officier — Culture générale (zone Session de mars 2024) — PRINCIPAL MARS 2024 2024 · Corrigé guidé
+# Gendarmerie Sous-officier — Culture générale (zone 4, sujet principal de mars 2024) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -91,7 +93,7 @@ Le raisonnement part de ce que les interdépendances permettent et suit leurs ef
 #### Solution
 
 - **III.1 — Agir à l’échelle de la chaîne de production.** L’accord sur la sécurité incendie et la sécurité des bâtiments au Bangladesh, conclu en 2013, a associé des marques et des organisations syndicales à des inspections indépendantes et à un programme de travaux. La portée du dispositif se juge à la couverture des usines, au suivi de la mise en sécurité et à la possibilité pour les travailleurs de faire entendre leurs préoccupations. Le cas montre pourquoi les conditions fixées par les donneurs d’ordre font partie de la réponse. À l’échelle nationale, la formation et l’accompagnement des salariés exposés à la concurrence contribuent aussi à répartir les coûts d’ajustement.
-- **III.2 — Prévenir les ruptures sur les fonctions essentielles.** En 2022, face à la réduction des livraisons de gaz russe, l’Union européenne a fixé des objectifs de remplissage des stockages avant l’hiver. Les stocks permettent de faire face à un décalage entre l’offre et la demande. La diversification répond à une dépendance plus durable si les sources de remplacement sont assez distinctes et accessibles. Pour évaluer les dépenses engagées, comparez leur coût à la gravité et à la durée d’une rupture de service.
+- **III.2 — Prévenir les ruptures sur les fonctions essentielles.** Le blocage du canal de Suez montre l’intérêt de prévoir un itinéraire de rechange, même s’il allonge le trajet. En 2022, face à la réduction des livraisons de gaz russe, l’Union européenne a fixé des objectifs de remplissage des stockages avant l’hiver. Les stocks permettent de faire face à un décalage entre l’offre et la demande. La diversification répond à une dépendance plus durable si les sources de remplacement sont assez distinctes et accessibles. Pour évaluer les dépenses engagées, comparez leur coût à la gravité et à la durée d’une rupture de service.
 - **III.3 — Mettre l’action collective à l’échelle du dommage.** Le protocole de Montréal de 1987 a organisé l’élimination progressive de substances qui appauvrissent la couche d’ozone. Des calendriers différenciés et un fonds multilatéral ont facilité la mise en œuvre dans les pays en développement. La définition d’engagements suivis donne à chacun des raisons de participer, surtout lorsqu’il peut compter sur l’effort des autres. La comparaison avec le changement climatique porte sur la coordination et le financement. Elle invite aussi à mesurer l’ampleur des changements nécessaires lorsque les émissions concernent de nombreux secteurs.
 - *Transition vers la conclusion.* La réponse dépend de la capacité à faire correspondre les moyens d’action à l’échelle des risques. Chaque condition proposée peut être évaluée sur un résultat concret, qu’il s’agisse de sécurité, de continuité ou de respect des engagements.
 
@@ -123,7 +125,7 @@ Le raisonnement part de ce que les interdépendances permettent et suit leurs ef
 
 **Introduction**
 
-En mars 2021, l’échouement du porte-conteneurs *Ever Given* dans le canal de Suez, en Égypte, a interrompu pendant plusieurs jours le trafic sur cette route entre l’Asie et l’Europe. Un passage qui accélère l’acheminement des marchandises peut, lorsqu’il se bloque, transmettre très loin les effets d’un accident local. Ce double effet invite à examiner la mondialisation, c’est-à-dire l’intensification à l’échelle planétaire des échanges de biens, de capitaux, de personnes et d’informations, et les interdépendances qui en résultent. Le phénomène s’est accéléré à la fin du XXe siècle avec l’ouverture commerciale et l’évolution des transports et des communications. Parler de solution suppose de préciser à quelle difficulté l’ouverture répond. La qualifier de problème invite à chercher qui en supporte les coûts et à quelle échelle. À quelles conditions l’intensification des interdépendances mondiales permet-elle de répondre à des besoins économiques et collectifs tout en limitant les risques qu’elle crée ou amplifie ? Il faut examiner les possibilités qu’ouvrent ces interdépendances, comprendre comment elles distribuent les risques, puis établir les conditions dans lesquelles elles peuvent servir des objectifs communs.
+En mars 2021, l’échouement du porte-conteneurs *Ever Given* dans le canal de Suez, en Égypte, a interrompu pendant plusieurs jours le trafic sur cette route entre l’Asie et l’Europe. Un passage qui accélère l’acheminement des marchandises peut, lorsqu’il se bloque, transmettre très loin les effets d’un accident local. Ce double effet invite à examiner la mondialisation, c’est-à-dire l’intensification à l’échelle planétaire des échanges de biens, de services, de capitaux, de personnes et d’informations, et les interdépendances qui en résultent. Le phénomène s’est accéléré à la fin du XXe siècle avec l’ouverture commerciale et l’évolution des transports et des communications. Parler de solution suppose de préciser à quelle difficulté l’ouverture répond. La qualifier de problème invite à chercher qui en supporte les coûts et à quelle échelle. À quelles conditions l’intensification des interdépendances mondiales permet-elle de répondre à des besoins économiques et collectifs tout en limitant les risques qu’elle crée ou amplifie ? Il faut examiner les possibilités qu’ouvrent ces interdépendances, comprendre comment elles distribuent les risques, puis établir les conditions dans lesquelles elles peuvent servir des objectifs communs.
 
 **Conclusion**
 
@@ -138,7 +140,7 @@ La mondialisation apporte une solution quand l’accès à des marchés, à des 
 > Un exemple convainc par ce qu’il permet d’établir. Le Vietnam permet d’analyser comment les débouchés extérieurs soutiennent une filière parmi d’autres facteurs. L’adhésion à l’OMC est un repère dans ce processus. Lui attribuer à elle seule la transformation de l’économie ferait disparaître le rôle des réformes, des investissements et du travail.
 
 > [!PIEGE]
-> Associer le protocole de Montréal à la protection de la couche d’ozone. L’intérêt du rapprochement avec la politique climatique tient à la coordination internationale et au partage du coût de l’action. Les substances visées et les mécanismes physiques demandent une formulation distincte.
+> Le piège serait de confondre l’appauvrissement de la couche d’ozone, visé par le protocole de Montréal de 1987, avec le réchauffement climatique. L’intérêt du rapprochement avec la politique climatique tient à la coordination internationale et au partage du coût de l’action. Les substances visées et les mécanismes physiques demandent une formulation distincte.
 
 ## Bilan
 

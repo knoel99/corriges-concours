@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures et comporte quatre exercices obligatoires de cinq points. Ils portent sur le volume d’un tétraèdre, les déplacements aléatoires d’un robot, l’étude d’une fonction et d’une équation différentielle, puis cinq affirmations à justifier. Les repères en gras reprennent la numérotation de l’énoncé.
@@ -104,7 +106,7 @@ $$
 
 #### Solution
 
-Les vecteurs $\overrightarrow{IJ}$ et $\overrightarrow{NF}$ dirigent le plan $(FIJ)$, car ils sont non nuls, orthogonaux et formés de points de ce plan. Pour le vecteur $\vec u$ de coordonnées $(4,-1,-2)$, on calcule
+Les vecteurs $\overrightarrow{IJ}$ et $\overrightarrow{NF}$ dirigent le plan $(FIJ)$, car ils sont non nuls, orthogonaux et définis par des couples de points de ce plan. Pour le vecteur $\vec u$ de coordonnées $(4,-1,-2)$, on calcule
 
 $$
 \vec u\cdot\overrightarrow{IJ}=2-1-1
@@ -394,10 +396,15 @@ $$
 
 La dérivée est strictement positive sur $\mathbb R$, donc $f$ est strictement croissante. Quand $x$ tend vers $-\infty$, $1+5e^{-x}$ tend vers $+\infty$, donc $f(x)$ tend vers $0$. Sa limite en $+\infty$ vaut $6$.
 
-| $x$ | $-\infty$ | | $+\infty$ |
-| :--- | :---: | :---: | :---: |
-| $f'(x)$ | | $+$ | |
-| $f(x)$ | $0$ | $\nearrow$ | $6$ |
+$$
+\begin{array}{c|ccc}
+x & -\infty & & +\infty \\
+\hline
+f'(x) & & + & \\
+\hline
+f(x) & 0 & \nearrow & 6
+\end{array}
+$$
 
 ### Q24
 

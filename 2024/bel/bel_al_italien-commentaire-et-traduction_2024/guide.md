@@ -4,68 +4,80 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Le commentaire et la version restent à rédiger.** La notice renvoie à la page 12 du fascicule commun de 2024. Elle ne reproduit ni le texte italien ni les consignes. Q1 et Q2 reprennent les deux exercices dans l’ordre de l’intitulé. Les formes italiennes étudiées ci-dessous servent uniquement de rappels de cours. Aucune n’est donnée comme citation du sujet.
+L’extrait de *La storia* d’Elsa Morante (1974) se déroule à Rome au printemps 1943. Il faut commenter l’ensemble du passage en italien. La version française couvre le début du texte jusqu’à la fin de la phrase où l’on apprend que Gunther était descendu boire dans la cave.
 
-Une même difficulté peut se présenter dans les deux exercices. Pour commenter un jugement, il faut savoir qui le porte. Pour le traduire, il faut parfois choisir un pronom sujet que l’italien a laissé implicite. Une première lecture de l’ensemble du texte permet de traiter ces deux problèmes avant de se concentrer sur la partie à traduire.
+Dans les deux exercices, les changements de point de vue guident la lecture. Le début va des nouvelles de la guerre à la peur d’Ida. La suite donne à entendre Blitz, Useppe et Nino, chacun avec sa façon de réagir aux alertes.
 
 ## Commentaire en italien
 
 ### Q1
 > [!INDICATION]
-> Relire le début du texte à la lumière de la dernière phrase. Qu’est-ce que la fin oblige à reconsidérer dans la première impression de lecture ?
+> Relire le début du texte à la lumière de la dernière scène. Quels mots évoquent un rôle à jouer dans les communiqués militaires et dans l’attitude de Nino au refuge ?
 
 > [!INDICATION]
-> Suivre un mot qui revient à plusieurs endroits. Qui l’emploie chaque fois ? Les mots qui l’entourent lui donnent-ils la même valeur ?
+> Suivre une alerte depuis le premier son de la sirène jusqu’à l’abri. Comparer ce que font Ida et les locataires avec les gestes et les paroles du trio formé par Nino, Useppe et Blitz.
 
 #### Solution
 
-**La notice ne permet pas de formuler la problématique du passage.** Pour en construire une à partir d’une reprise, comparer les deux emplois du mot. Une affirmation que quelqu’un reprend à son compte, par exemple, n’a pas la même portée qu’une opinion qu’il se contente de rapporter. Pour établir si cette différence existe, relever les verbes de parole et les marques de doute ou de certitude. Chercher ensuite quel effet ce changement produit sur la confiance que le lecteur accorde au propos.
+**Plan de lecture.**
 
-**Rappel de cours sur la voix et le point de vue.** Dans un récit, *Chi racconta?* et *Chi vede?* peuvent appeler deux réponses différentes. Un narrateur à la troisième personne peut limiter ce qu’il raconte aux perceptions d’un personnage. Même dans un récit à la première personne, *l’io narrante* peut savoir, au moment de raconter, ce que *l’io narrato* ignorait encore au moment des faits.
+- **I. La minaccia entra nella vita quotidiana.** La concession dans la phrase d’ouverture oppose l’optimisme joué par les communiqués aux destructions qu’ils signalent. Le départ des familles aisées pour la campagne montre que tous n’ont pas les mêmes moyens de se mettre à l’abri. En ville, la question muette que partagent les inconnus précède le resserrement du récit sur Ida. Chez elle, la comparaison mécanique dit la perte de contrôle, tandis que le corset, les économies et Useppe montrent ce qu’elle cherche à sauver. Le lecteur qui se souvient de Gunther associe le refuge à une violence antérieure.
+- **II. L’allarme cambia senso.** Le récit prête des mots à Blitz quand il gémit derrière la porte. Nino cède à son insistance et l’alerte devient, quand il est là, une sortie attendue. L’exclamation de Useppe et l’empressement du chien au moment du départ donnent un rythme de fête à la scène. Dans l’escalier, le trio laisse Ida derrière lui. La disposition des personnages traduit leur manière différente de vivre l’alerte.
+- **III. Dalla corsa collettiva allo spettacolo.** Les phrases brèves de la scène de foule détachent cris et chutes. L’image du feu d’artifice et le rire du trio donnent une autre tonalité au même péril. Une fois dans l’abri, Nino prend la pose devant les filles. Le récit laisse entendre sa voix à travers les exclamations, le ton familier et la manière de désigner le lieu d’où il parle. Le discours sur le pacte entre Churchill et le pape prend son sens dans cette mise en scène du personnage.
 
-L’écart se vérifie dans la langue. Un adverbe comme *ora* se comprend par rapport à un présent. Pour identifier ce présent, chercher quel événement est déjà accompli et lequel est encore attendu. Si les repères de temps sont ceux du personnage tandis que les verbes restent à la troisième personne, vérifier si les exclamations ou les jugements reprennent également sa manière de parler. La convergence de ces indices peut étayer une lecture au discours indirect libre, *discorso indiretto libero*.
+**Commentaire rédigé.**
+
+**Problematica.** Come riesce Morante a far convivere, nella stessa scena, la paura della guerra e l’allegria di chi si precipita al rifugio?
+
+Nel romanzo *La storia*, pubblicato nel 1974, Elsa Morante racconta la guerra attraverso la vita quotidiana di una famiglia romana. Nella primavera del 1943, quando Roma è ancora risparmiata dai bombardamenti, gli allarmi aerei scandiscono già la vita del quartiere di San Lorenzo e quella di Ida e dei suoi due figli, l’adolescente Nino, detto Ninnarieddu, e il piccolo Useppe. Con loro vive il cane Blitz. Vedremo dapprima come la minaccia collettiva entri nella vita di Ida, poi come la presenza di Nino cambi il senso dell’allarme per Useppe e Blitz, infine come la discesa nel rifugio diventi uno spettacolo in cui paura e riso coesistono.
+
+Il racconto si apre sulla moltiplicazione delle incursioni nelle città italiane. I bollettini militari recitano una parte ottimistica e lasciano ugualmente trapelare la gravità delle stragi. La paura cambia anche il modo di abitare la città. Le famiglie possidenti si sono trasferite in campagna, mentre quelli che sono rimasti si scrutano per strada, sui tram e negli uffici. La domanda che si legge negli occhi, perfino fra sconosciuti, rimane senza parole. La guerra ha già modificato i rapporti fra gli abitanti di una città ancora risparmiata.
+
+Da questa inquietudine collettiva il racconto passa a un angolo della mente di Ida che sfugge alla sua stessa comprensione. L’« estasi negativa » in cui prosegue il lavoro scolastico e domestico cede, al primo suono della sirena, al panico. Il paragone con un meccanismo che corre « in folle » rende insieme la rapidità della fuga e la perdita di controllo. Il corsetto con i risparmi e il peso di Useppe fra le braccia danno a quella paura un contenuto concreto. Il rifugio è ricavato proprio nella cantina dove un tempo era sceso a bere Gunther, il soldato tedesco da cui Ida ha avuto Useppe. Il luogo destinato a proteggerla conserva così la traccia di una violenza precedente.
+
+Prima che Nino accetti di scendere, Useppe piange in risposta al lamento di Blitz, rimasto dietro la porta. La narratrice dà un senso a quel lamento immaginando le parole del cane. La ripetizione di « tutti » fa della salvezza o della morte una sorte comune. Nino dapprima deride la madre e si rifiuta di seguirla, ma finisce per cedere all’insistenza di Blitz. È il cane, dunque, a riunire la famiglia nella cantina trasformata in rifugio. Da allora, quando Nino è in casa, la sirena è per Blitz e Useppe il segnale di una festa, soprattutto di notte. L’esclamazione infantile di Useppe e i movimenti del cane, impaziente di farsi mettere il guinzaglio, danno ritmo alla partenza. Nino porta il fratellino a cavalcioni sulle spalle e i tre corrono giù per le scale. Il loro bagaglio si riduce a volte a una pallina o a una noce. Ida viene dietro, sola, stringendo la borsa al petto. La disposizione dei corpi e il contrasto fra gli oggetti rendono visibile la distanza fra le loro reazioni.
+
+La corsa si allarga poi alle famiglie del vicinato. L’elenco di indumenti, bambini e valigie mostra la fretta con cui tutti abbandonano le case. Ai richiami delle famiglie si sovrappongono i boati degli aerei, mentre brevi frasi registrano un bambino che si perde, una caduta, le grida delle donne. Il paragone degli scoppi e dei lampi con un fuoco d’artificio prepara il riso di Nino, che trova in Useppe e Blitz il suo coro. Nel rifugio, davanti alle ragazze del quartiere, il ragazzo passa dalla parte dello spettatore a quella dell’attore. Si mette in posa, ostenta il proprio disgusto e sostiene che le bombe lo divertono più dei petardi. Nelle esclamazioni e nel tono colloquiale si riconosce la voce di Nino, ancora udibile nel discorso riferito. Il presunto patto di Churchill con il papa è la certezza che il ragazzo esibisce al suo pubblico. La formula « Chiariti questi punti » riprende ironicamente il tono di chi considera chiusa la discussione. Il lettore sa che Roma sarà presto bombardata.
+
+Seguendo le diverse reazioni alla stessa sirena, Morante dà alla minaccia della guerra una dimensione insieme intima e collettiva. Il riso di Nino, il gioco di Useppe e la gioia di Blitz fanno parte di quelle notti quanto l’affanno di Ida e il disordine del vicinato. Attraverso queste reazioni simultanee, la narratrice mostra come i personaggi continuino a vivere sotto la minaccia dei bombardamenti.
 
 > [!METHODE]
 > Dans chaque paragraphe du commentaire en italien, défendre une interprétation, citer les quelques mots qui permettent de la vérifier et expliquer l’effet du choix d’écriture. Pour éprouver une lecture, remplacer mentalement le terme décisif par un terme plus neutre. Dire ce que cette substitution ferait perdre au lecteur.
 
 > [!PIEGE]
-> Un verbe à la première personne dans une réplique n’établit pas que le récit est à la première personne. Délimiter la réplique et chercher une éventuelle incise avant d’attribuer le « je ».
+> Ninnarieddu est le surnom de Nino, le fils aîné d’Ida. Le pacte avec le pape relève des propos de Nino, qui cherche à impressionner ses auditrices.
 
 ## Traduction en français
 
 ### Q2
 > [!INDICATION]
-> Relever les mots exacts par lesquels la consigne fait commencer et finir la traduction. Si elle commence au milieu du texte, chercher en amont les personnes et les objets déjà désignés.
+> Relever la borne de la version, puis répartir les verbes en trois groupes. Lesquels marquent un changement, lesquels décrivent une habitude ou un état et lesquels renvoient à un fait antérieur ?
 
 > [!INDICATION]
-> Entourer les verbes conjugués et souligner leurs pronoms compléments. Quand le sujet est sous-entendu, que révèle la terminaison du verbe ? Que faut-il chercher dans le contexte ?
+> Dans la fuite d’Ida, identifier ce qu’elle agrafe sur son corps et ce qu’elle porte dans ses bras. Retrouver l’antécédent du relatif qui ouvre la dernière phrase et suivre le trajet jusqu’à la cave.
 
 #### Solution
 
-**L’original italien et l’étendue de la version sont inconnus.** Une fois le passage délimité, le premier travail consiste à reconstituer les relations entre les mots avant de choisir la tournure française.
+À mesure qu’avançait la belle saison, les raids aériens sur les villes italiennes se multiplièrent cette année-là, toujours plus violents. Les communiqués militaires avaient beau jouer les optimistes, ils faisaient état chaque jour de destructions et de massacres. Rome, cependant, était épargnée. Mais les gens, désormais à bout de nerfs et effrayés par les étranges nouvelles qui couraient de toutes parts, commençaient à se sentir moins en sécurité. Les familles aisées s’étaient installées à la campagne. Quant à ceux qui étaient restés (la grande majorité), lorsqu’ils se croisaient dans la rue, dans les tramways ou dans les bureaux, ils se regardaient en face, même sans se connaître, tous avec la même question absurde dans les yeux.
 
-**Rappel de cours sur les pronoms.** Devant un nom féminin pluriel, *le* est l’article « les ». Devant un verbe, le pronom *le* peut remplir deux fonctions. Pour les distinguer, rétablir la construction du verbe italien.
+Dans un recoin de l’esprit d’Ida qui échappait à sa raison, il se produisit à cette époque un petit bouleversement brutal. Il la rendit maladivement sensible aux alertes (auxquelles elle s’était accoutumée et qui jusque-là la laissaient indifférente), faisant soudain surgir en elle une réserve d’énergie presque inconcevable. Pour le reste, elle continuait comme avant son travail à l’école et à la maison, dans une sorte d’extase négative. Mais au premier retentissement de la sirène, une panique désordonnée s’emparait aussitôt d’elle, comme un mécanisme qui dévale une pente au point mort. Qu’elle soit éveillée ou endormie, à n’importe quel moment, elle agrafait en toute hâte son corset (où elle gardait toujours ses économies). Puis, après avoir pris Useppe dans ses bras, elle dévalait les escaliers avec ce fardeau, mue par une force nerveuse qui lui était étrangère, pour se mettre en sûreté dans l’abri.
 
-- *Vedere qualcuno* appelle un complément direct. Dans *le vedeva*, le pronom reprend un féminin pluriel. On obtient « il les voyait » ou « elle les voyait ».
-- *Parlare a qualcuno* appelle un complément indirect. Dans *le parlava*, le pronom désigne la personne à qui l’on parle, ici un féminin singulier. On obtient « il lui parlait » ou « elle lui parlait ».
+Cet abri, d’ailleurs, avait été aménagé pour elle et les autres locataires de sa cage d’escalier, de l’autre côté du pâté de maisons, précisément dans les locaux de cette même cave-bistrot où, trois hivers plus tôt, le jeune Allemand Gunther était descendu boire.
 
-Dans les deux cas, la terminaison indique la troisième personne du singulier. Pour choisir entre « il » et « elle », il reste à identifier dans le contexte qui voyait ou qui parlait. Le féminin du complément ne renseigne pas sur le genre du sujet.
+**Temps et syntaxe.** Le passé simple marque la multiplication des raids et le bouleversement d’Ida. L’imparfait décrit notamment la situation de Rome et les gestes répétés lors des alertes. Dans la phrase sur Rome, *venire* suivi du participe forme un passif. Le plus-que-parfait indique les faits antérieurs, comme le départ des familles aisées ou la venue de Gunther. La concession introduite par *per quanto* se rend par « avaient beau » et conserve le contraste entre le ton des communiqués et leur contenu.
 
-**Rappel de cours sur les temps.** Avec *sapere*, le passage de l’*imperfetto* au *passato remoto* peut faire passer de l’état de connaissance au moment de l’acquisition d’une information. En français, cette nuance peut exiger de changer de verbe.
+**Expressions et repères.** *In folle* désigne le point mort et *a precipizio* la précipitation d’Ida. Le *busto* est son corset et *preso in collo* indique qu’elle prend l’enfant dans ses bras. Dans la dernière phrase, le relatif reprend l’abri. La *scala* désigne la cage d’escalier qui dessert les logements et la *cantina-osteria* une cave où l’on sert à boire.
 
-| Forme italienne | Point à vérifier | Traduction possible |
-|---|---|---|
-| *sapeva* | Le sujet possédait-il déjà l’information au moment considéré ? | « il savait » ou « elle savait » |
-| *seppe* | Le récit situe-t-il le moment où l’information parvient au sujet ? | « il apprit » ou « elle apprit » |
-| *seppe* suivi d’un infinitif | S’agit-il de la capacité à accomplir une action dans une circonstance précise ? | « il sut » ou « elle sut » suivi de l’infinitif |
-
-Cette distinction a aussi une conséquence pour le commentaire. Le moment où un personnage apprend un fait peut coïncider avec celui où le lecteur le découvre, ou s’en écarter. Traduire un état de connaissance par une découverte modifierait cette chronologie.
+> [!PIEGE]
+> Vérifier les adverbes. Dans la parenthèse sur les alertes, *già* renvoie à l’habitude antérieure. Dans celle sur le corset, *sempre* signifie « toujours ». La dernière phrase ajoute avec *poi* une précision sur l’abri (« d’ailleurs ») et en souligne l’emplacement avec *proprio* (« précisément »).
 
 > [!METHODE]
 > Relire d’abord le français seul pour vérifier qu’on peut attribuer chaque action à la bonne personne. Revenir ensuite à l’italien, proposition par proposition, en contrôlant particulièrement les négations, les marques de doute et les répétitions. Une hésitation disparue dans la version peut devenir une certitude injustifiée dans le commentaire.
 
 ## Bilan
 
-Le contrôle commun aux deux exercices tient en trois questions. Qui prend la parole ? De quelles informations cette personne dispose-t-elle à cet instant ? Avec quel degré de certitude s’exprime-t-elle ? Les réponses doivent pouvoir se justifier par les mêmes indices dans le commentaire italien et dans la version française. La garde et les pages 12 et 13 du fascicule sont nécessaires pour appliquer ces vérifications au sujet de 2024.
+Le contrôle commun aux deux exercices tient en trois questions. Qui prend la parole ? De quelles informations cette personne dispose-t-elle à cet instant ? Avec quel degré de certitude s’exprime-t-elle ? Dans la version, relire en particulier le passage des nouvelles inquiétantes à la panique d’Ida. Dans le commentaire, suivre ce changement de perspective jusqu’aux différentes voix de la scène du refuge.

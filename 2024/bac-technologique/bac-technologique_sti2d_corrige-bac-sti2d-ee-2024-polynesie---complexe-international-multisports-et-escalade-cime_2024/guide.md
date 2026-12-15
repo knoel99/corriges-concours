@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — Bac STI2D EE 2024 Polynésie - Complexe International Multisports et Escalade CIME 2024 · Corrigé guidé
+# Bac technologique STI2D EE, Polynésie 2024 — Complexe international multisports et escalade (CIME) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -396,7 +398,7 @@ Cette vitesse reste inférieure à la limite de **4 m/s** fixée pour une salle 
 #### Solution
 On choisit **un filtre A7, classe PM2,5, par caisson**. D’après le DT6, ses dimensions de 2 550 × 935 × 600 mm conviennent et son débit de 22 500 m³/h couvre les 20 000 m³/h requis. Sa perte de charge initiale de **85 Pa** respecte le maximum de 100 Pa.
 
-Le filtre A5 (PM10) est trop grossier pour les particules de magnésie de taille inférieure à 10 µm. L’UF7 (PM1) est plus fin mais atteint 120 Pa. L’A7 permet de retenir notamment la fraction comprise entre 2,5 et 10 µm selon les seuils du DT6.
+Le filtre A5 (PM10) est trop grossier pour les particules de magnésie de taille inférieure à 10 µm. L’UF7 (PM1) est plus fin mais atteint 120 Pa. Selon les seuils du DT6, l’A7 retient la fraction de diamètre strictement supérieur à 2,5 µm et inférieur à 10 µm.
 
 Les références B5, B7 et UG7 sont trop étroites et limitées à 11 000 m³/h. L’A7 est le filtre le plus fin qui satisfait toutes les contraintes dans le format demandé.
 
@@ -442,7 +444,11 @@ $$n_{\mathrm{rouleaux}}=\left\lceil\frac{L}{5}\right\rceil.$$
 
 $$P=8L\ \mathrm{W}.$$
 
-$$n_{\mathrm{blocs}}=\left\lceil\frac{P}{400\ \mathrm{W}}\right\rceil.$$
+Le DT8 annonce 400 W par bloc, avec un courant secondaire limité à 16,5 A sous 24 V. Cette limite donne une puissance utilisable de 396 W par bloc.
+
+$$P_{\mathrm{bloc,max}}=24\times16{,}5\ \mathrm{W}.$$
+
+$$n_{\mathrm{blocs}}=\left\lceil\frac{P}{P_{\mathrm{bloc,max}}}\right\rceil.$$
 
 ```text
 Terrain  Longueur       DEL  Rubans de 5 m   Rouleaux  Puissance  Blocs
@@ -455,15 +461,15 @@ Tennis        147    47 040           29,4         30      1 176      3
 
 Le calcul est fait séparément pour chaque terrain de sport en fauteuil, avec des **blocs de 24 V et 400 W**. Seule la longueur posée intervient dans la consommation.
 
-**Exemple du foot fauteuil.** Avec 31 rouleaux, on couvre 155 m. Il manque 1 m, que l’on coupe dans le rouleau suivant. Il reste 4 m qui ne consomment rien sur ce tracé. Trois blocs de 400 W ne fournissent que 1 200 W, il manque donc 48 W pour ce terrain.
+**Exemple du foot fauteuil.** Avec 31 rouleaux, on couvre 155 m. Il manque 1 m, que l’on coupe dans le rouleau suivant. Il reste 4 m qui ne consomment rien sur ce tracé. Trois blocs fournissent au plus 1 188 W compte tenu de la limite de courant. Il manque donc 60 W pour ce terrain.
 
 ```text
 Terrain  Puissance divisée   Puissance par bloc
-                 par 400 W  à répartition égale
-Foot                  3,12                312 W
-Basket                5,16                344 W
-Hand                  4,34              347,2 W
-Tennis                2,94                392 W
+                 par 396 W  à répartition égale
+Foot                  3,15                312 W
+Basket                5,21                344 W
+Hand                  4,38              347,2 W
+Tennis                2,97                392 W
 ```
 
 > [!METHODE]
@@ -492,7 +498,7 @@ L’entrée Stop est **active à l’état bas**.
 > Repérer l’ordre des quatre tests et rechercher quelle action rend la sélection de nouveau possible.
 
 #### Solution
-**DR5 — Programme principal.** Chaque branche positive allume le voyant du sport, commande ses rubans et mémorise la sélection.
+**DR5 — Programme principal.** Inscrire le test $X=0$ dans le premier losange vide, puis les tests d’appui dans l’ordre Foot, Basket, Hand, Tennis. Sous chaque voyant déjà indiqué, inscrire l’allumage des rubans du sport correspondant, puis l’affectation de 1 à $X$.
 
 ```text
 Début
@@ -523,7 +529,7 @@ Début
 Fin
 ```
 
-**DR5 — Programme d’interruption déclenché par l’appui sur Stop.**
+**DR5 — Programme d’interruption déclenché par l’appui sur Stop.** Dans les deux cases vides, inscrire l’extinction de tous les rubans, puis l’affectation de 0 à $X$.
 
 ```text
 Début de l’interruption
@@ -629,7 +635,7 @@ L’ordinateur du technicien émet la requête ICMP. Les six octets de l’adres
 Dans le premier octet, A vaut 10 et C vaut 12. Le calcul $10\times16+12$ donne 172. Les octets 10, 01 et 0A en base seize donnent respectivement 16, 1 et 10 en base dix.
 
 > [!PIEGE]
-> Pour trouver la position 1A, prendre la ligne 0010 et la colonne A. L’adresse suivante, AC-10-01-C8, commence deux colonnes avant la fin de cette ligne et se poursuit à la suivante. C’est celle de l’imprimante.
+> Pour trouver la position 1A, prendre la ligne 0010 et la colonne A. L’adresse de destination AC-10-01-C8 commence en colonne E de cette ligne, à la position 1E, et se termine en colonne 1 de la ligne 0020. C’est celle de l’imprimante.
 
 ### Q5.5
 > [!INDICATION]
@@ -646,12 +652,10 @@ Serveur de stockage vidéo         NON      OUI          NON
 Automate d’éclairage              NON      NON          OUI
 ```
 
-La ligne supplémentaire « Passerelle Internet » de la version texte indique **OUI, OUI, OUI**. Cette ligne est absente du DR6 à remplir. Les masques /24 fournis ne suffisent pas à établir que les trois postes peuvent joindre cette passerelle.
-
 Le poste d’accueil et l’imprimante appartiennent à 172.16.1.0/24. La console et le serveur de stockage vidéo relèvent de 172.16.2.0/24. L’automate d’éclairage et sa console relèvent de 172.16.3.0/24.
 
 > [!METHODE]
-> Le DT12 dessine une passerelle en 172.16.0.254/16. Pour décider si une destination est locale, chaque poste applique son propre masque à l’adresse de destination. Le préfixe /16 de la passerelle ne modifie pas les masques /24 des postes.
+> Pour décider si une destination est locale, chaque poste applique son masque à l’adresse de destination et compare le préfixe obtenu à celui de son propre sous-réseau.
 
 ## Partie spécifique — Énergies et environnement (8 points)
 
@@ -913,7 +917,7 @@ Un contrôle rapide consiste à comparer 22,5 V à 24 V. Le rapport doit être p
 > Utiliser la proportionnalité entre la vitesse et la valeur absolue de la tension moyenne. Reporter la durée d’application et la durée restante à l’échelle demandée.
 
 #### Solution
-Le hacheur doit **inverser la polarité** appliquée aux moteurs. Dans le modèle proportionnel retenu, la tension moyenne est négative et sa valeur absolue est proportionnelle à la vitesse.
+Dans le modèle du sujet, le hacheur **inverse le signe de la tension de sortie** pour commander la marche arrière. La tension moyenne est alors négative et sa valeur absolue est proportionnelle à la vitesse.
 
 $$\langle V\rangle_{\mathrm{ar}}=-22{,}5\times\frac{3{,}2}{10}\ \mathrm{V}.$$
 
@@ -940,7 +944,7 @@ Le tracé utilise 1 cm pour 12 V en ordonnée et 1 cm pour 0,33 ms en abscisse. 
 $$\langle V\rangle=\frac{(-24)\times0{,}30+0\times0{,}70}{1{,}00}\ \mathrm{V}.$$
 
 > [!PIEGE]
-> La polarité porte le signe de la marche arrière. Un créneau négatif qui dure exactement un tiers de la période donnerait −8 V en moyenne. Ici la fraction calculée est de 30 %.
+> Dans ce modèle, le signe de la tension de sortie indique le sens de déplacement. Un créneau négatif qui dure exactement un tiers de la période donnerait −8 V en moyenne. Ici la fraction calculée est de 30 %.
 
 ## Partie C — Comment assurer la recharge des fauteuils roulants électriques lors des compétitions de foot fauteuil ?
 

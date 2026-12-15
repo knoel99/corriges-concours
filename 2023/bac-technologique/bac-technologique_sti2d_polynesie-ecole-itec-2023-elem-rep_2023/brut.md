@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Polynésie Ecole ITEC 2023 elem rep 2023 · Corrigé
+# Bac technologique STI2D — Polynésie, ITEC, 2023 · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -178,7 +180,7 @@ La mousse procure donc presque le double de résistance thermique.
 
 **L’isolation par l’extérieur avec 14 cm de mousse rigide est justifiée.** La paroi atteint 7,62 m²·K/W, la surcharge reste sous 10 kg/m² et le panneau a l’impact climatique le plus faible des deux solutions étudiées.
 
-Le scénario 2 réduit les consommations de chauffage et améliore le confort en ralentissant le refroidissement de la classe. Il contribue à l’objectif de baisse de 30 à 50 % de la facture. Les 60,81 % du DT4 portent sur l’énergie primaire de l’ensemble du projet. Pour chiffrer la rentabilité de l’ITE seule, il faudrait connaître les tarifs, le coût des travaux et l’effet de l’isolation sur l’ensemble des déperditions.
+La classe rénovée se refroidit plus lentement et reste dans la même plage de 18 à 20 °C avec moins de remises en chauffe. Le scénario 2 réduit les consommations de chauffage et contribue à l’objectif de baisse de 30 à 50 % de la facture. Les 60,81 % du DT4 portent sur l’énergie primaire de l’ensemble du projet. Pour chiffrer la rentabilité de l’ITE seule, il faudrait connaître les tarifs, le coût des travaux et l’effet de l’isolation sur l’ensemble des déperditions.
 
 ## Partie 2 — L’investissement dans de nouveaux luminaires de technologie LED est-il nécessaire ?
 
@@ -313,7 +315,7 @@ Le dispositif FlexStep transforme un escalier en plateforme élévatrice. Quatre
 
 #### Solution
 
-La rubrique « Accéder aux étages » du DTS1 attribue le niveau 1 au handicap moteur. Le passage du couloir à la salle à manger est donc inaccessible en fauteuil. **Il faut installer un ascenseur ou un élévateur pour personne à mobilité réduite** sur ce trajet, comme le prévoit la fiche 35. La plateforme transformable conserve l’usage de l’escalier entre deux demandes.
+La rubrique « Accéder aux étages » du DTS1 attribue le niveau 1 au handicap moteur. Le passage du couloir à la salle à manger est donc inaccessible en fauteuil. **Il faut installer un ascenseur ou un élévateur pour personne à mobilité réduite** sur ce trajet. L’appareil doit respecter les prescriptions d’accessibilité indiquées dans la fiche 35 du DTS1. La plateforme transformable conserve l’usage de l’escalier entre deux demandes.
 
 ### QA.2
 
@@ -371,15 +373,15 @@ $$X_2=5{,}25\times(9-1{,}5)\,\mathrm{cm}$$
 
 $$\boxed{X_2=39{,}375\,\mathrm{cm}}$$
 
-Avec les 3,93 cm indiqués pour la phase 3, la course totale vaut
+Avec les 3,93 cm indiqués pour la phase 3 dans les éléments de réponse, la course totale vaut
 
 $$X_T=X_1+X_2+X_3$$
 
 $$X_T=(3{,}9375+39{,}375+3{,}93)\,\mathrm{cm}$$
 
-$$\boxed{X_T=47{,}2425\,\mathrm{cm}}$$
+$$\boxed{X_T\approx47{,}24\,\mathrm{cm}}$$
 
-Avec deux rampes symétriques de 1,5 s, la phase 3 couvre 3,9375 cm et la course vaut **47,25 cm**.
+Avec les 3,94 cm du sujet candidat, la course vaut environ **47,25 cm**. Deux rampes symétriques de 1,5 s donnent la même valeur au centième de centimètre.
 
 ### QA.6
 
@@ -391,7 +393,7 @@ $$\varepsilon=X_T-H$$
 
 $$\varepsilon=(47{,}2425-47)\,\mathrm{cm}$$
 
-L’écart est de **+2,425 mm**, ou de +2,5 mm pour le profil symétrique. Dans les deux cas, sa valeur absolue est inférieure à 10 mm. **Les deux critères du DTS2 sont respectés.**
+L’écart est d’environ **+2,4 mm** avec les éléments de réponse et de +2,5 mm environ avec le sujet candidat ou le profil symétrique. Sa valeur absolue reste inférieure à 10 mm. **Les deux critères du DTS2 sont respectés.**
 
 ## Partie B — Est-il possible d’améliorer les performances déjà attendues ?
 
