@@ -1,8 +1,10 @@
-# Bac technologique STI2D — STI2D sept-2021-sujet -ITEC (septembre) 2021 · Corrigé guidé
+# Bac technologique STI2D — Innovation technologique et éco-conception (ITEC), septembre 2021 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -382,7 +384,7 @@ $$n_{\mathrm{cycles}}=\frac{m}{m_{\mathrm{cycle}}}$$
 
 $$n_{\mathrm{cycles}}=\frac{420}{75}$$
 
-Il faut l’équivalent de **5,6 cycles pleins**, soit **6 cycles** en arrondissant par excès. Pour délivrer exactement 420 g au débit calculé, le dernier cycle ne doit apporter que 45 g après les cinq cycles pleins.
+Il faut l’équivalent de **5,6 cycles pleins**, soit **6 cycles** en arrondissant par excès. À pleine capacité, six cycles de 20 s délivrent 450 g. Après cinq cycles pleins, il manque 45 g pour atteindre les 420 g demandés. À débit constant, il faudrait pouvoir limiter la sixième alimentation à $20\times45/75=12\,\mathrm{s}$.
 
 > [!PIEGE]
 > Le débit moyen concerne les dix minutes entières. Le débit de la vis pendant qu’elle tourne est déterminé par la masse par tour et la vitesse en fonctionnement. Le quotient par la masse d’un cycle plein donne une durée équivalente de fonctionnement en nombre de cycles.
@@ -397,7 +399,7 @@ Il faut l’équivalent de **5,6 cycles pleins**, soit **6 cycles** en arrondiss
 
 #### Solution
 
-À $\lambda_{\mathrm{réf}}=1{,}3$, le DT9 donne un rapport de masses $A/G$ d’environ **7,7**. On prend $m_{\mathrm{g}}=0{,}075\,\mathrm{kg}$ par cycle.
+À $\lambda_{\text{réf}}=1{,}3$, le DT9 donne un rapport de masses $A/G$ d’environ **7,7**. On prend $m_{\mathrm{g}}=0{,}075\,\mathrm{kg}$ par cycle.
 
 $$m_{\mathrm{air}}=\frac{A}{G}\,m_{\mathrm{g}}$$
 
@@ -496,7 +498,7 @@ $$q=\frac{Mg}{4a}$$
 
 $$q=\frac{3\,000\times9{,}81}{4\times2{,}20}\ \mathrm{N\,m^{-1}}$$
 
-$$\boxed{q\simeq3{,}34\ \mathrm{kN\,m^{-1}}}$$
+$$\boxed{q\simeq3{,}34\times10^3\ \mathrm{N\,m^{-1}}}$$
 
 ### QA.3
 
@@ -625,7 +627,7 @@ Au contact de la roue (23) côté droit, l’orientation antihoraire impose la m
 
 #### Solution
 
-Le mécanisme est proche de la chambre de combustion. Le DTS7 indique que la **chaîne** convient à des **températures de fonctionnement élevées** et transmet des couples importants. L’engrènement des maillons sur les pignons maintient le rapport de transmission entre les trois organes.
+Le mécanisme est proche de la chambre de combustion. Les trois types de courroies étudiés sont prévus pour des températures moyennes. Le DTS7 indique que la **chaîne** convient à des **températures de fonctionnement élevées** et transmet des couples importants. L’engrènement des maillons sur les pignons maintient le rapport de transmission entre les trois organes.
 
 ### QB.4
 
