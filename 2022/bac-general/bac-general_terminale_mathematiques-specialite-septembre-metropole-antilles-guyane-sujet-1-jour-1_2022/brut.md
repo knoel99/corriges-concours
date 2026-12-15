@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Elle propose quatre exercices indépendants sur sept points chacun. À l’examen, le candidat en choisit trois et le total est ramené sur 20. Les calculatrices en mode examen actif et les modèles sans mémoire sont autorisés. Les quatre exercices sont corrigés ici.
@@ -12,7 +14,7 @@ Le premier exercice est un QCM sur les fonctions et les suites. Le deuxième por
 
 ## Exercice 1 — Fonctions, suites
 
-Le sujet demande uniquement les lettres des réponses. Les justifications sont données ici pour vérifier les résultats.
+Le sujet demande le numéro de chaque question et la lettre de la réponse choisie. Les justifications sont données ici pour vérifier les résultats.
 
 ### Q1
 
@@ -158,9 +160,10 @@ Comme $\frac7{11}>\frac12$, **l’affirmation est exacte**.
 
 Les montants possibles sont $0$, $5$, $12$ et $17$ euros. La probabilité de visiter uniquement le musée vaut $0{,}70\times0{,}40=0{,}28$. Celle de visiter les deux sites vaut $0{,}70\times0{,}60=0{,}42$.
 
-| Montant $t$ en euros | $0$ | $5$ | $12$ | $17$ |
-| --- | ---: | ---: | ---: | ---: |
-| $p(T=t)$ | $0{,}06$ | $0{,}24$ | $0{,}28$ | $0{,}42$ |
+$$\begin{array}{c|cccc}
+\text{Montant }t\text{ en euros} & 0 & 5 & 12 & 17 \\ \hline
+p(T=t) & 0{,}06 & 0{,}24 & 0{,}28 & 0{,}42
+\end{array}$$
 
 ### Q3.b
 
@@ -170,7 +173,7 @@ On pondère chaque montant par sa probabilité.
 
 $$\begin{aligned}
 \mathbb{E}(T)&=0\times0{,}06+5\times0{,}24+12\times0{,}28+17\times0{,}42\\
-&=\boxed{11{,}70\ \text{€}}.
+&=\boxed{11{,}70\ \text{euros}}.
 \end{aligned}$$
 
 ### Q3.c
@@ -243,10 +246,11 @@ Le dénominateur $x^2$ est strictement positif. Comme le logarithme est strictem
 
 On a $f(1)=0$ et $f(e)=1/e$. Le signe de la dérivée et la limite de la Q1 donnent le tableau complet.
 
-| $x$ | $1$ |  | $e$ |  | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | ---: |
-| $f'(x)$ |  | $+$ | $0$ | $-$ |  |
-| $f(x)$ | $0$ | $\nearrow$ | $\frac1e$ | $\searrow$ | $0$ |
+$$\begin{array}{c|ccccc}
+x & 1 & & e & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & 0 & \nearrow & \frac1e & \searrow & 0
+\end{array}$$
 
 ### Q3.a
 

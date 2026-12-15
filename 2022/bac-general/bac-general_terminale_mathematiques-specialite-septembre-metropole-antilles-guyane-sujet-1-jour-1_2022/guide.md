@@ -4,13 +4,15 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Le candidat choisit trois exercices parmi les quatre proposés. Chaque exercice choisi vaut sept points, puis le total est ramené sur 20. Les calculatrices en mode examen actif et les modèles sans mémoire sont autorisés. Les quatre exercices sont traités ici.
 
-- **Exercice 1.** Six questions à choix multiples mobilisent les limites, la convexité, les suites et la vérification d’une primitive. Les calculs sont courts et les questions indépendantes. Le sujet demande la lettre de chaque réponse. Le guide fournit aussi les justifications.
+- **Exercice 1.** Six questions à choix multiples mobilisent les limites, la convexité, les suites et la vérification d’une primitive. Les calculs sont courts et les questions indépendantes. Le sujet demande le numéro de chaque question et la lettre de la réponse choisie. Le guide fournit aussi les justifications.
 - **Exercice 2.** L’arbre des visites sert à déterminer des probabilités conditionnelles, puis la loi de la dépense et son espérance. La dernière question introduit de nouveaux tirages auxquels on applique la loi binomiale.
-- **Exercice 3.** La partie A étudie les variations de $\ln x/x$ et l’existence de solutions d’une équation. La partie B établit la convergence d’une suite par récurrence. Les deux parties se rejoignent au moment d’approcher la limite.
+- **Exercice 3.** La partie A étudie les variations de $\ln x/x$ et l’existence de solutions d’une équation. La partie B montre par récurrence qu’une suite est croissante et majorée, puis en déduit sa convergence. Les deux parties se rejoignent au moment d’approcher la limite.
 - **Exercice 4.** Les coordonnées et les produits scalaires permettent de déterminer la position relative d’une droite et d’un plan, puis de calculer une distance et le volume d’un tétraèdre.
 
 Pour choisir vos trois exercices, repérez les premiers calculs que vous savez engager et les raisonnements que vous pouvez mener jusqu’au bout. Gardez du temps pour vérifier les seuils de probabilité, les valeurs approchées et le paramètre commun aux trois coordonnées d’un point.
@@ -69,7 +71,7 @@ v_{n+1}&=\frac12u_n+1-2\\
 **Réponse d.** La suite $(v_n)$ est géométrique de raison $\frac12$ et de premier terme $v_0=-2$.
 
 > [!METHODE]
-> Pour une récurrence de la forme $u_{n+1}=q\,u_n+b$, on peut chercher le point fixe $a$ vérifiant $a=qa+b$. Soustraire cette égalité à la récurrence donne une relation géométrique sur $u_n-a$.
+> Pour une récurrence de la forme $u_{n+1}=q\,u_n+b$ avec $q\ne 1$, on peut chercher le point fixe $a$. Il vérifie $a=qa+b$. Soustraire cette égalité à la récurrence donne une relation géométrique sur $u_n-a$.
 
 ### Q4
 
@@ -222,10 +224,13 @@ Cette proportion vaut environ $63{,}6\,\%$. Comme $\frac7{11}>\frac12$, **l’af
 
 Les montants possibles sont $0$, $5$, $12$ et $17$ euros. La probabilité de visiter uniquement le musée vaut $0{,}70\times0{,}40=0{,}28$. Celle de visiter les deux sites vaut $0{,}70\times0{,}60=0{,}42$.
 
-| Visites | Aucune | Grotte seule | Musée seul | Les deux |
-| --- | ---: | ---: | ---: | ---: |
-| Montant $t$ en euros | $0$ | $5$ | $12$ | $17$ |
-| $p(T=t)$ | $0{,}06$ | $0{,}24$ | $0{,}28$ | $0{,}42$ |
+$$\begin{array}{l|c|c}
+\text{Visites} & \text{Montant }t\text{ en euros} & p(T=t) \\ \hline
+\text{Aucune} & 0 & 0{,}06 \\
+\text{Grotte seule} & 5 & 0{,}24 \\
+\text{Musée seul} & 12 & 0{,}28 \\
+\text{Les deux} & 17 & 0{,}42
+\end{array}$$
 
 La somme des quatre probabilités vaut $1$.
 
@@ -240,7 +245,7 @@ On pondère chaque montant par sa probabilité.
 
 $$\begin{aligned}
 \mathbb{E}(T)&=0\times0{,}06+5\times0{,}24+12\times0{,}28+17\times0{,}42\\
-&=\boxed{11{,}70\ \text{€}}.
+&=\boxed{11{,}70\ \text{euros}}.
 \end{aligned}$$
 
 ### Q3.c
@@ -346,10 +351,11 @@ Le dénominateur $x^2$ est strictement positif. Comme le logarithme est strictem
 
 On a $f(1)=0$ et $f(e)=1/e$. Le signe de la dérivée et la limite de la Q1 donnent le tableau complet.
 
-| $x$ | $1$ |  | $e$ |  | $+\infty$ |
-| --- | ---: | :---: | :---: | :---: | ---: |
-| $f'(x)$ |  | $+$ | $0$ | $-$ |  |
-| $f(x)$ | $0$ | $\nearrow$ | $\frac1e$ | $\searrow$ | $0$ |
+$$\begin{array}{c|ccccc}
+x & 1 & & e & & +\infty \\ \hline
+f'(x) & & + & 0 & - & \\ \hline
+f(x) & 0 & \nearrow & \frac1e & \searrow & 0
+\end{array}$$
 
 La dernière colonne donne la limite en $+\infty$. Le maximum est atteint en $e$.
 
@@ -541,7 +547,7 @@ Le vecteur normal $\vec d$ donne une équation de la forme $4x-5y-2z+c=0$. Comme
 $$\boxed{4x-5y-2z+5=0}$$
 
 > [!METHODE]
-> Pour un plan dont un vecteur normal est $(a\,;b\,;c)$ et qui passe par $P(x_P\,;y_P\,;z_P)$, on peut aussi écrire directement $\overrightarrow{PX}\cdot\vec n=0$ pour le point courant $X(x\,;y\,;z)$.
+> Pour un plan de vecteur normal $\vec n=(a\,;b\,;c)$ passant par $P(x_P\,;y_P\,;z_P)$, on peut aussi écrire directement $\overrightarrow{PX}\cdot\vec n=0$ pour le point courant $X(x\,;y\,;z)$.
 
 ### Q3.a
 
@@ -631,5 +637,5 @@ V&=\frac13\mathcal{B}\,GH\\
 
 - **Fonctions et suites.** Pour une asymptote horizontale, ramener le quotient à des termes dont on connaît la limite. Pour la convexité, lire le signe de $f''$. Pour une primitive proposée, la dériver et vérifier le résultat sur l’intervalle demandé.
 - **Probabilités.** Identifier d’abord l’événement de référence dans une question conditionnelle. Sur l’arbre, calculer chaque chemin, puis regrouper les chemins suivant l’événement ou le montant étudié. Pour une loi binomiale, traduire le seuil en nombres entiers avant de choisir le cumul.
-- **Analyse.** Dans une équation $f(x)=k$ sur un segment de monotonie, justifier l’existence par la continuité et l’unicité par la stricte monotonie. Pour une suite récurrente, démontrer la monotonie et la majoration avant de chercher une approximation de sa limite.
+- **Analyse.** Pour résoudre $f(x)=k$ sur un segment, vérifier que $k$ est compris entre les images des bornes. La continuité de $f$ assure alors l’existence d’une solution et sa stricte monotonie en garantit l’unicité. Pour la suite de la partie B, démontrer qu’elle est croissante et majorée avant de chercher une approximation de sa limite.
 - **Géométrie.** Vérifier une appartenance à une droite avec un paramètre commun. Pour un projeté sur un plan, écrire l’intersection avec la perpendiculaire issue du point. La distance ainsi obtenue sert de hauteur dans un calcul de volume.
