@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de **management, sciences de gestion et numérique** dure quatre heures (coefficient 16). Le sujet compte quatorze pages et contient douze documents. Une calculatrice en mode examen ou une calculatrice sans mémoire est autorisée.
@@ -90,7 +92,7 @@ Le camping développe son offre par ses propres aménagements et par la coopéra
 ### Q1.4a
 
 > [!INDICATION]
-> Dans le document 5, relevez la nature des critères et l’identité de celui qui contrôle leur respect.
+> Dans le document 5, relevez la nature des critères. Quelle caractéristique de l’organisme chargé du contrôle rend la certification crédible ?
 
 > [!INDICATION]
 > Mettez-vous à la place d’un repreneur. Demandez-vous ce que cette preuve révèle sur l’offre actuelle et ce qui devra être vérifié pour la suite.
@@ -212,7 +214,7 @@ Une **donnée personnelle** est une information qui se rapporte à une personne 
 Plusieurs éléments illustrent les principes du **règlement général sur la protection des données (RGPD)**.
 
 - **Information et finalités.** Le formulaire précise l’utilisation des données pour la demande d’information, de disponibilité ou de réservation et la relation commerciale susceptible d’en découler. Il donne accès à la politique de confidentialité. Les mentions désignent l’établissement comme seul destinataire et annoncent que les informations ne sont pas transmises à des tiers.
-- **Expression de l’accord.** La case laissée décochée sur la capture permet une manifestation de l’accord pour les usages annoncés. La politique indique une adresse de contact permettant de retirer son consentement à tout moment.
+- **Expression de l’accord.** La case laissée décochée sur la capture permet une manifestation de l’accord pour les usages annoncés. Pour retirer son consentement à tout moment, l’internaute peut envoyer un courriel à l’adresse indiquée dans la rubrique « Éditeur du site ».
 - **Droits et protection.** L’usager peut demander l’accès aux données détenues à son sujet, leur rectification ou leur suppression. Le camping annonce aussi des mesures de sécurité et de mise à jour des informations.
 
 **Ces éléments apportent des garanties d’information et de maîtrise des données au client.** La conformité de tous les traitements supposerait de connaître les pratiques effectives, notamment la conservation des données, la base légale selon l’usage et les mesures de sécurité appliquées. La mention d’une installation éventuelle de cookies renseigne sur leur présence possible. Pour les cookies soumis au consentement, le recueil effectif du choix de l’usager demanderait une vérification propre.
@@ -261,7 +263,7 @@ Une performance s’apprécie à partir d’un objectif et d’un point de compa
 
 $$\Delta CA = CA_{2019} - CA_{2018}$$
 
-$$\Delta CA = (444\,827 - 419\,372)\,\text{€}$$
+$$\Delta CA = (444\,827 - 419\,372)\,\text{euros}$$
 
 L’augmentation est de **25 455 €**. On rapporte ensuite cette variation à la valeur de départ pour mesurer son ampleur en pourcentage.
 
@@ -308,9 +310,9 @@ Le **résultat net** mesure le bénéfice ou la perte de l’exercice. En notant
 
 $$R = P - C$$
 
-$$R_{2018} = (441\,998 - 381\,943)\,\text{€}$$
+$$R_{2018} = (441\,998 - 381\,943)\,\text{euros}$$
 
-$$R_{2019} = (459\,112 - 399\,568)\,\text{€}$$
+$$R_{2019} = (459\,112 - 399\,568)\,\text{euros}$$
 
 Le résultat est de **60 055 € en 2018** et de **59 544 € en 2019**. La baisse de 511 € s’explique par une augmentation des charges de 17 625 €, supérieure à l’augmentation des produits de 17 114 €. Les résultats restent positifs sur les deux exercices.
 
@@ -338,7 +340,7 @@ En 2018, le camping obtient **14,32 %**, soit environ 14,32 € de résultat pou
 
 La performance du Camping de La Torche se constate dans plusieurs domaines.
 Commercialement, le chiffre d’affaires augmente de 6,07 % de 2018 à 2019 et
-les avis apprécient l’accueil et le cadre. Le taux d’occupation s’élève à
+les clients apprécient l’accueil et le cadre. Le taux d’occupation s’élève à
 38,8 % en 2019, au-dessus des campings trois étoiles bretons, malgré le recul
 observé depuis 2016.
 
@@ -369,7 +371,7 @@ La **valeur perçue** est l’appréciation que les clients portent sur les bén
 
 - **Notes et classement.** Tripadvisor affiche une note de **4,5 sur 5**, qualifiée d’excellente, pour **109 avis**, et classe le camping premier sur trois hébergements spéciaux à Plomeur. Le témoignage Google est noté 5 sur 5. La capture Pitchup présente un avis avec une note globale de 10. Les deux dernières notes concernent chacune un avis reproduit dans le document.
 - **Prestations et expérience.** Les avis mentionnent le calme, la propreté des sanitaires, la piscine et la séparation des emplacements. Ils soulignent aussi un accueil chaleureux et personnalisé, l’écoute et la réactivité de l’équipe, le cadre naturel et les pratiques écologiques.
-- **Rapport qualité-prix et fidélité.** Les plateformes affichent le rapport qualité-prix parmi les critères d’évaluation. L’auteur de l’avis Pitchup indique qu’il recommanderait l’établissement et y séjournerait à nouveau. Ces intentions prolongent le jugement favorable sur l’expérience.
+- **Rapport qualité-prix et fidélité.** Tripadvisor affiche 4 sur 5 pour le rapport qualité-prix. Dans l’avis Pitchup, les cinq triangles de ce critère sont remplis. Ces appréciations indiquent que les vacanciers qui se sont exprimés jugent la prestation à la hauteur du prix payé. L’auteur de l’avis Pitchup indique qu’il recommanderait l’établissement et y séjournerait à nouveau. Ces intentions prolongent le jugement favorable sur l’expérience.
 
 **Les éléments du dossier montrent une valeur perçue élevée pour les visiteurs qui se sont exprimés.** Ils font ressortir les bénéfices recherchés par la clientèle de nature et la qualité du service rendu.
 

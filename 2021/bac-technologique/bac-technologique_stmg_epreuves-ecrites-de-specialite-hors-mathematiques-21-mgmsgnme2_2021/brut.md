@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette épreuve de management, sciences de gestion et numérique dure quatre heures et porte sur le **Camping de La Torche**, exploité par la SARL Thouzeau LM. Frédéric et Flora Thouzeau souhaitent préparer sa cession dans des conditions favorables. Les trois dossiers évaluent les choix managériaux, l’adaptation de l’offre au marché et la performance globale du camping. Le barème indicatif leur attribue respectivement 30, 30 et 40 points sur 100.
@@ -107,7 +109,7 @@ La digitalisation fluidifie les échanges à chaque étape de la relation avec l
 
 Le formulaire demande le nom, le prénom et l’adresse électronique comme champs obligatoires. Le numéro de téléphone est facultatif et un champ libre permet de préciser la demande. Ces informations sont **des données personnelles** dès lors qu’elles se rapportent à une personne physique identifiable (doc. 9).
 
-Plusieurs éléments répondent aux exigences de protection des données du RGPD. Le formulaire indique que les informations servent à traiter une demande de renseignements, de disponibilité ou de réservation, ainsi que la relation commerciale qui peut en découler. Une case à cocher permet d’exprimer son accord pour ces usages. Un lien renvoie à la politique de confidentialité, qui désigne le camping comme seul destinataire et annonce des mesures de sécurisation et de mise à jour. Elle indique comment **retirer son consentement et exercer ses droits d’accès, de rectification et d’effacement**.
+Plusieurs éléments répondent aux exigences de protection des données du RGPD. Le formulaire indique que les informations servent à traiter une demande de renseignements, de disponibilité ou de réservation, ainsi que la relation commerciale qui peut en découler. Une case à cocher permet d’exprimer son accord pour ces usages. Un lien renvoie à la politique de confidentialité, qui désigne le camping comme seul destinataire et annonce des mesures de sécurisation et de mise à jour. Elle rappelle les **droits d’accès, de rectification et d’effacement**. L’internaute peut **retirer son consentement** à tout moment par courriel à l’adresse indiquée dans la rubrique « Éditeur du site ».
 
 Le formulaire et les mentions apportent ainsi des éléments concrets d’information et de maîtrise pour l’usager. Une vérification complète demanderait notamment de connaître la durée de conservation et les mesures de sécurité effectivement mises en œuvre.
 
@@ -153,9 +155,9 @@ En notant $P$ le total des produits et $C$ celui des charges, le résultat net $
 
 $$R = P - C$$
 
-$$R_{2018} = (441\,998 - 381\,943)\,\text{€}$$
+$$R_{2018} = (441\,998 - 381\,943)\,\text{euros}$$
 
-$$R_{2019} = (459\,112 - 399\,568)\,\text{€}$$
+$$R_{2019} = (459\,112 - 399\,568)\,\text{euros}$$
 
 Les deux exercices sont **bénéficiaires à hauteur de 60 055 € en 2018 et de 59 544 € en 2019**. Le résultat recule de 511 €, les charges totales ayant augmenté davantage que les produits.
 
@@ -197,7 +199,7 @@ cession, à condition de préserver la qualité de service lors de la reprise.
 
 La **valeur perçue** correspond à l’appréciation par le client des bénéfices du séjour au regard du prix et des efforts consentis. Les avis indiquent une valeur perçue élevée (doc. 12). La capture de Tripadvisor affiche **4,5 sur 5 pour 109 avis** et la première place parmi trois hébergements spéciaux à Plomeur. Les documents reproduisent aussi un avis Google à 5 sur 5 et un avis Pitchup dont la note globale est de 10.
 
-Les vacanciers apprécient le calme, la propreté des sanitaires, la piscine et la séparation des emplacements. L’accueil personnalisé, la réactivité des propriétaires ainsi que le cadre naturel et l’engagement écologique contribuent également à la satisfaction. La rubrique du rapport qualité-prix sur les plateformes renseigne sur l’arbitrage entre la prestation et son coût. L’avis Pitchup exprime une intention de recommander et de revenir. **Les évaluations et les commentaires convergent donc vers une image favorable du camping.**
+Les vacanciers apprécient le calme, la propreté des sanitaires, la piscine et la séparation des emplacements. L’accueil personnalisé, la réactivité des propriétaires ainsi que le cadre naturel et l’engagement écologique contribuent également à la satisfaction. Le rapport qualité-prix est jugé favorablement, avec une note de 4 sur 5 sur Tripadvisor et la note maximale dans l’avis Pitchup. L’avis Pitchup exprime une intention de recommander et de revenir. **Les évaluations et les commentaires convergent donc vers une image favorable du camping.**
 
 ### Q3.4b
 
