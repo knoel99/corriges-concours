@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Présentation épreuve pratique 2I2D 2026 2025 · Corrigé guidé
+# Bac technologique STI2D — Présentation de l’épreuve pratique de 2I2D (juin 2025, session 2026) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -67,8 +69,8 @@ La compétence **CO5.8 — Concevoir** se traduit par deux opérations (diaposit
 | Enseignement spécifique | Comment justifier le choix |
 |---|---|
 | Architecture et construction (AC) | Relier la solution constructive aux attentes et aux contraintes de l’ouvrage. Définir le procédé de mise en œuvre et organiser la réalisation. |
-| Énergies et environnement (EE) | Relier le choix des constituants, la structure et les réglages de la chaîne d’énergie à la performance visée. Préciser, le cas échéant, ce qui change dans le programme de gestion. |
-| Innovation technologique et éco-conception (ITEC) | Justifier sur le modeleur numérique les formes et dimensions de la pièce par sa fonction, son matériau et son procédé de réalisation, ou justifier la modification d’un sous-ensemble mécanique. |
+| Énergies et environnement (EE) | Relier le choix des constituants, la structure et les réglages de la chaîne d’énergie à la performance visée. Préciser, le cas échéant, le fonctionnement, les paramètres et la programmation du système de gestion. |
+| Innovation technologique et éco-conception (ITEC) | Définir à l’aide d’un modeleur numérique les formes et dimensions de la pièce en tenant compte de ses contraintes fonctionnelles, de son matériau et de son procédé de réalisation. Pour un sous-ensemble mécanique, justifier les modifications modélisées par les contraintes fonctionnelles. |
 | Systèmes d’information et numérique (SIN) | Répartir les fonctions entre les constituants matériels et le logiciel. Décrire le traitement par un algorithme, puis le programmer pour obtenir la réponse voulue. |
 
 **Rappel de cours sur l’autonomie.** Considérons un fonctionnement sans apport extérieur d’énergie. On note $E_{\mathrm{disp}}$ l’énergie utilisable jusqu’à la fin du service, en wattheures, et $P_{\mathrm{moy}}$ la puissance moyenne prélevée sur cette réserve, en watts. Pour une puissance moyenne strictement positive, la durée de fonctionnement en heures vaut
@@ -147,14 +149,14 @@ Pour **CO7.6 — Expérimenter**, le raisonnement relie une observation sur le s
 1. **Identifier la performance ou la fonctionnalité.** Pour l’autonomie, préciser quand le service commence et à quel moment il cesse d’être assuré. Pour une détection, identifier les situations que le système doit reconnaître.
 2. **Mettre en œuvre le protocole.** Reprendre les conditions initiales, le matériel et les réglages du « Dossier ressources ». Pour comparer deux autonomies, reproduire le même profil d’utilisation.
 3. **Mesurer ou vérifier.** Consigner la durée et son unité, ou relever la réponse du système pour chaque entrée testée. Conserver la configuration à laquelle correspond chaque observation.
-4. **Conclure.** Comparer les durées au critère de Q3 en utilisant cette fois les valeurs mesurées. Pour une fonction, comparer chaque résultat à la réponse attendue pour le cas testé.
+4. **Conclure.** Comparer les durées mesurées avant et après modification pour établir s’il y a un gain. Si une durée minimale est exigée, vérifier séparément que la durée mesurée après modification atteint au moins ce seuil. Pour une fonction, comparer chaque résultat à la réponse attendue pour le cas testé.
 
 La nature de l’essai dépend de l’enseignement spécifique (diapositive 13).
 
 | Enseignement | Ce que l’essai permet de vérifier |
 |---|---|
-| AC | Sur un ouvrage ou une maquette physique instrumentée, observer l’usage ou le comportement d’un élément pour apprécier un choix constructif. |
-| EE | Caractériser le stockage, la production, la transformation ou la récupération d’énergie, ou mesurer les performances d’une chaîne de puissance associée à sa gestion afin d’en optimiser le fonctionnement. |
+| AC | Sur un ouvrage ou une maquette physique instrumentée, observer l’usage ou le comportement de l’ouvrage ou de l’un de ses éléments pour apprécier un choix constructif. |
+| EE | Caractériser le stockage, la production, la transformation ou la récupération d’énergie pour aider à concevoir la chaîne de puissance, ou mesurer les performances d’une chaîne de puissance associée à sa gestion afin d’en optimiser le fonctionnement. |
 | ITEC | Relier les paramètres de transformation de la matière aux caractéristiques de la pièce obtenue ou mesurer les performances d’un constituant ou d’un sous-ensemble. |
 | SIN | Tester les moyens d’acquisition, de traitement, de stockage et de restitution de l’information, ou vérifier la réponse de l’architecture matérielle et logicielle. |
 

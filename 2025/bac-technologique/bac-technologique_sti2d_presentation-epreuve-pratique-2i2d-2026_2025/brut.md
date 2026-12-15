@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Présentation épreuve pratique 2I2D 2026 2025 · Corrigé
+# Bac technologique STI2D — Présentation de l’épreuve pratique de 2I2D (juin 2025, session 2026) · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -14,13 +16,13 @@ Les 22 diapositives décrivent les modalités de l’épreuve. Les questions des
 
 | Évaluation présentée pour 2026 | Contenu | Coefficient indiqué |
 |---|---|---|
-| Innovation technologique (IT), contrôle continu en première | Développement d’un produit (O2), communication, y compris en langue étrangère (O4), projet (O5), expérimentation et prototypage (O7), expression orale | 8 |
+| Innovation technologique (IT), contrôle continu en première | Identification des facteurs qui influencent le développement d’un produit (O2), communication, y compris en langue étrangère (O4), projet (O5), expérimentation et prototypage (O7), expression orale | 8 |
 | 2I2D, écrit de 3 h 30 | Analyse, modélisation et synthèse (O1, O3, O6). Le tronc commun dure 2 h 30 et l’enseignement spécifique 1 h. | 9, à confirmer |
 | 2I2D, pratique de 2 h | Conception, simulation et expérimentation dans l’enseignement spécifique suivi en terminale | 7, à confirmer |
 
 **Organisation (diapositives 9 et 10).** L’épreuve suit le calendrier de la session et se tient si possible dans l’établissement de formation. L’examinateur est un professeur de l’enseignement spécifique évalué. Il évalue au plus trois candidats à la fois. Les élèves qu’il a eus en classe pendant l’année en cours doivent être confiés à un autre examinateur.
 
-La découverte du produit ouvre l’épreuve. La conception, la simulation et l’expérimentation peuvent ensuite se succéder **dans un ordre variable et sur des durées différentes**. Ces activités mobilisent les compétences travaillées en terminale lors des travaux pratiques et des projets. Dans les tableaux qui suivent, seule la ligne de l’enseignement spécifique du candidat le concerne.
+La découverte du produit ouvre l’épreuve. Les parties de conception, de simulation et d’expérimentation **peuvent apparaître dans un ordre variable et être de longueurs différentes**. Ces activités mobilisent les compétences travaillées en terminale lors des travaux pratiques et des projets. Dans les tableaux qui suivent, seule la ligne de l’enseignement spécifique du candidat le concerne.
 
 ## Découverte de la problématique technique et du produit support de l’épreuve
 
@@ -29,7 +31,7 @@ La découverte du produit ouvre l’épreuve. La conception, la simulation et l�
 
 La reconception porte sur un produit existant. Il peut s’agir d’un objet manufacturé, d’un système technique, d’un ouvrage ou d’une application informatique. L’étude peut se limiter à un sous-système ou à une maquette. Il faut préciser l’usage du produit, la limite rencontrée et le changement attendu. Les diapositives 15 et 16 envisagent l’autonomie énergétique, la mécanique et l’ergonomie, la connectivité et la commande, la durabilité et l’écoconception, ainsi que la sécurité.
 
-Deux exemples du document illustrent la différence entre **améliorer une performance** et **ajouter une fonctionnalité**.
+On peut illustrer la différence entre **améliorer une performance** et **ajouter une fonctionnalité** à partir de deux exemples cités à la diapositive 16.
 
 - Pour l’autonomie, la grandeur à comparer est la durée pendant laquelle le produit assure le même service dans les mêmes conditions d’usage.
 - Pour l’ajout d’une détection, le critère est la réaction du système dans chaque situation prévue, notamment en présence ou en l’absence de ce qu’il doit détecter.
@@ -46,11 +48,11 @@ La compétence **CO5.8 — Concevoir** consiste à identifier le problème techn
 | Enseignement spécifique | Décision de conception |
 |---|---|
 | Architecture et construction (AC) | Choisir une solution constructive et un procédé de mise en œuvre, puis organiser la réalisation de l’ouvrage. |
-| Énergies et environnement (EE) | Définir la structure, les constituants et les réglages de la chaîne d’énergie ou modifier et programmer sa gestion. |
-| Innovation technologique et éco-conception (ITEC) | Définir au modeleur numérique les formes et dimensions d’une pièce en fonction du matériau et du procédé, ou modifier un sous-ensemble mécanique. |
+| Énergies et environnement (EE) | Définir ou modifier la structure, les constituants et les réglages de la chaîne d’énergie. Selon le besoin, définir ou modifier le système de gestion, le paramétrer et le programmer. |
+| Innovation technologique et éco-conception (ITEC) | Au moyen d’un modeleur numérique, définir les formes et dimensions d’une pièce selon ses contraintes fonctionnelles, son matériau et son procédé de réalisation, ou définir les modifications d’un sous-ensemble mécanique selon ses contraintes fonctionnelles. |
 | Systèmes d’information et numérique (SIN) | Choisir l’architecture matérielle et logicielle, écrire l’algorithme et programmer le traitement attendu. |
 
-Sans apport extérieur d’énergie, l’autonomie est le rapport de l’énergie utilisable à la puissance moyenne prélevée. On peut donc augmenter l’énergie disponible à puissance moyenne constante ou réduire la puissance moyenne à énergie disponible constante, tout en maintenant le service. **Le choix dépend des contraintes du cahier des charges**, par exemple de l’encombrement admissible.
+Sans apport extérieur d’énergie et avec une puissance moyenne prélevée strictement positive, l’autonomie est le rapport de l’énergie utilisable à cette puissance. On peut donc augmenter l’énergie disponible à puissance moyenne constante ou réduire la puissance moyenne à énergie disponible constante, tout en maintenant le service. **Le choix dépend des contraintes du cahier des charges**, par exemple de l’encombrement admissible.
 
 ## Simulation
 
@@ -86,11 +88,11 @@ Pour **CO7.6 — Expérimenter**, on identifie la performance ou la fonctionnali
 | Enseignement | Objet de la vérification expérimentale |
 |---|---|
 | AC | Étudier l’usage ou le comportement d’un ouvrage ou de l’un de ses éléments, directement sur l’ouvrage ou sur une maquette instrumentée. |
-| EE | Caractériser un procédé de stockage, de production, de transformation ou de récupération d’énergie, ou mesurer les performances de la chaîne de puissance et de sa gestion. |
+| EE | Caractériser un procédé de stockage, de production, de transformation ou de récupération d’énergie pour aider à concevoir la chaîne de puissance, ou mesurer les performances de cette chaîne et de sa gestion pour en optimiser le fonctionnement. |
 | ITEC | Relier les paramètres de transformation de la matière à la pièce obtenue ou mesurer la performance d’un constituant ou d’un sous-ensemble. |
 | SIN | Tester l’acquisition, le traitement, le stockage ou la restitution de l’information, ou vérifier le fonctionnement d’une architecture matérielle et logicielle. |
 
-Pour l’autonomie, on compare les durées mesurées sous le même profil d’utilisation, avec des conditions initiales définies et le même critère de fin de service. Pour la détection, on confronte la sortie observée à la sortie attendue dans chaque cas prévu. **La conclusion expérimentale porte sur les situations effectivement testées.**
+Pour l’autonomie, on compare les durées mesurées avant et après modification sous le même profil d’utilisation, avec des conditions initiales définies et le même critère de fin de service, pour établir s’il y a un gain. Si une durée minimale est exigée, on vérifie séparément que la durée mesurée après modification atteint au moins ce seuil. Pour la détection, on confronte la sortie observée à la sortie attendue dans chaque cas prévu. **La conclusion expérimentale porte sur les situations effectivement testées.**
 
 ## Le dossier et la banque nationale de sujets
 
