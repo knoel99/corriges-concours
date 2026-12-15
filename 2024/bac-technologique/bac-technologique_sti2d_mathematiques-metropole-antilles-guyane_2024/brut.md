@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité Physique-Chimie et Mathématiques du 19 juin 2024 dure trois heures. Elle comprend 28 questions réparties entre quatre exercices. « Concert musical » mêle acoustique et logarithmes. « Utilisation du Cobalt 60 en médecine » porte sur la radioactivité. L’exercice de mathématiques étudie la vitesse d’un parachutiste. « Limitation de vitesse et climat » relie travail des forces, consommation d’essence et émissions de dioxyde de carbone.
@@ -146,7 +148,7 @@ $$t_{\text{négligeable}}=10\,t_{1/2}$$
 
 $$\boxed{t_{\text{négligeable}}\approx 53\,\text{ans}}$$
 
-Une demi-vie de quelques années est très courte à l’échelle géologique. **Il ne subsiste donc pas de cobalt 60 primordial dans la nature.** Le cobalt 60 utilisé dans ces sources médicales est produit artificiellement.
+Une demi-vie de quelques années est très courte à l’échelle géologique. **Il ne subsiste donc pas de cobalt 60 primordial dans la nature.** Sans production récente, la présence de cobalt 60 dans l’environnement est négligeable. Le cobalt 60 utilisé dans ces sources médicales est produit artificiellement.
 
 ## Exercice 3 — Mathématiques (4 points)
 
@@ -214,9 +216,9 @@ $$\boxed{E_c\approx 163\,\mathrm{Wh}}$$
 
 #### Solution
 
-Avec les valeurs de l’énoncé et de Q1, la diminution relative de l’énergie cinétique vaut
+Avec les valeurs arrondies de l’énoncé et de Q1, on estime la diminution relative de l’énergie cinétique par
 
-$$r_c=\frac{228-163}{228}$$
+$$r_c\approx\frac{228-163}{228}$$
 
 Elle est voisine de 29 %. **À conditions de choc comparables, il y a moins d’énergie à dissiper à 110 km/h et les dégâts possibles sont moindres.**
 
@@ -238,7 +240,7 @@ $$\boxed{W\approx -38\,\mathrm{MJ}}$$
 
 L’énergie à fournir pour compenser le frottement vaut $-W$. Elle passe donc d’environ 53 MJ à environ 38 MJ. Sa diminution relative est
 
-$$r_E=\frac{53-38}{53}$$
+$$r_E\approx\frac{53-38}{53}$$
 
 $$\boxed{r_E\approx 28\,\%}$$
 
