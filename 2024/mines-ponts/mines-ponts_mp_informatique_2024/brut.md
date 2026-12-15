@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Ce problème de 3 heures comporte 25 questions. On vérifie les axiomes d’une relation d’ordre et on construit un tri topologique. On étudie ensuite le coût de reconnaissance des chaînes et des antichaînes. Enfin, on ramène la recherche d’une couverture minimum par des chaînes à celle d’un couplage maximum.
@@ -86,10 +88,12 @@ let is_order (r:order) : bool =
 
 ```ocaml
 let outdegrees (r:order) : int array =
-  Array.map
-    (fun ligne ->
-      Array.fold_left (fun d arc -> if arc then d + 1 else d) 0 ligne)
-    r
+  let degre ligne =
+    let d = ref 0 in
+    Array.iter (fun arc -> if arc then d := !d + 1) ligne;
+    !d
+  in
+  Array.map degre r
 ```
 
 On compte les `true` sur chaque **ligne**, coefficient diagonal compris.
@@ -100,7 +104,7 @@ On compte les `true` sur chaque **ligne**, coefficient diagonal compris.
 ```ocaml
 let argmin (d:int array) : int =
   let n = Array.length d in
-  if n = 0 then invalid_arg "argmin"
+  if n = 0 then failwith "argmin : tableau vide"
   else begin
     let meilleur = ref 0 in
     for j = 1 to n - 1 do
@@ -115,7 +119,9 @@ Sur un tableau non vide, on renvoie le premier indice réalisant le minimum. Auc
 ### Q8
 #### Solution
 
-Supposons $n>0$ et posons $x=\tau^{-1}(n-1)$. Si $x\preceq j$, la propriété du tri impose $\tau(j)\ge n-1$. Ainsi $\tau(j)=n-1$ et, par injectivité, $j=x$. Le seul arc sortant de $v_x$ est donc sa boucle, qui existe par réflexivité. Tout autre sommet possède également sa boucle. Ainsi :
+Supposons $n>0$ et posons $x=\tau^{-1}(n-1)$. Si $x\preceq j$, la propriété du tri impose $\tau(j)\ge n-1$. Le dernier numéro étant le plus grand, l’injectivité de $\tau$ impose $j=x$.
+
+Le seul arc sortant de $v_x$ est donc sa boucle, qui existe par réflexivité. Tout autre sommet possède également sa boucle. On obtient la valeur suivante.
 
 $$\boxed{\delta_0=1}$$
 
@@ -152,7 +158,11 @@ La sentinelle `n + 1` exclut les sommets déjà numérotés de la recherche du m
 2. Les numéros respectent l’ordre sur $S$. Aucun sommet de $S$ n’a de successeur dans $U$.
 3. Pour $i\in U$, `d.(i)` compte les $j\in U$ tels que $i\preceq j$. Pour $i\in S$, `d.(i)` vaut `n + 1`.
 
-Initialement $S$ est vide et Q6 donne les degrés voulus. Au tour $k$, le minimum désigne un maximal $x$ de $U$. On peut lui donner le numéro $k$ : il n’a pas de successeur strict dans $U$, aucun élément de $S$ ne le précède et ses successeurs stricts déjà numérotés ont un numéro supérieur. Retirer $x$ de $U$ enlève exactement un arc sortant à chacun de ses prédécesseurs restants, d’où la mise à jour des degrés. Les invariants sont donc conservés.
+Initialement $S$ est vide et Q6 donne les degrés voulus.
+
+Au tour $k$, le minimum désigne un maximal $x$ de $U$. On peut lui donner le numéro $k$ car il n’a pas de successeur strict dans $U$, aucun élément de $S$ ne le précède et ses successeurs stricts déjà numérotés ont un numéro supérieur.
+
+Retirer $x$ de $U$ enlève exactement un arc sortant à chacun de ses prédécesseurs restants, d’où la mise à jour des degrés. Les invariants sont donc conservés.
 
 Après les $n$ tours, $U$ est vide : **le tableau est une permutation des numéros qui respecte l’ordre**.
 
@@ -244,7 +254,7 @@ Sur $\alpha$ sommets distincts de l’ordre réduit à l’égalité, toutes les
 
 Si une case hors diagonale `r.(i).(j)` n’est pas lue, changeons-la seule en `true`. La nouvelle relation est encore un ordre : elle possède une seule comparaison stricte, qui ne peut se composer avec une autre comparaison stricte. La liste n’est plus une antichaîne, mais toutes les lectures de l’algorithme sont inchangées. C’est contradictoire.
 
-Il faut donc, sur cette entrée, lire les $\alpha(\alpha-1)$ cases hors diagonale. **La borne inférieure est quadratique** ; même $O(\alpha(\log\alpha)^2)$ est exclu.
+Il faut donc, sur cette entrée, lire les $\alpha(\alpha-1)$ cases hors diagonale. **Cette borne inférieure quadratique exclut la complexité $O(\alpha\log_2\alpha)$ demandée.**
 
 ## Partie III — Couverture par des chaînes
 
@@ -308,7 +318,7 @@ let chains_of_matching (m:int array) : int list list =
 ### Q21
 #### Solution
 
-Dans chaque chaîne non vide, écrivons les indices en ordre strictement croissant $i_1,\ldots,i_t$. Pour chaque $s<t$, prenons l’arête entre $w_{i_s}$ et $w_{n+i_{s+1}}$. Elle existe par définition du graphe des poursuites.
+Dans chaque chaîne non vide, énumérons les indices selon l’ordre strict de la relation donnée, $i_1\prec\cdots\prec i_t$. Pour chaque $s<t$, prenons l’arête entre $w_{i_s}$ et $w_{n+i_{s+1}}$. Elle existe par définition du graphe des poursuites.
 
 Chaque indice a au plus un suivant et un précédent dans sa chaîne. Comme les chaînes sont disjointes, aucune copie gauche ni droite n’est utilisée deux fois. On obtient **un couplage dont les chemins sont exactement les chaînes fixées**. Les singletons ne fournissent aucune arête. D’éventuelles chaînes vides sont écartées puisqu’elles ne sont pas des parts d’une partition.
 
@@ -367,9 +377,15 @@ Par Q19 et Q22, les chaînes obtenues sont disjointes, couvrent $V$ et sont en n
 ### Q25
 #### Solution
 
-Notons $f$ le nombre d’arêtes du graphe des poursuites. Q18 coûte $\Theta(n^2)$. Dans un appel extérieur à `augmente`, chaque liste d’une gauche visitée est parcourue au plus une fois. Avec l’initialisation de `vus`, cela coûte $O(n+f)$ par tentative. Il y a $n$ tentatives. Q20 coûte $\Theta(n)$ puisque chaque sommet est placé dans une chaîne une seule fois. Le total est $O(n^2+nf)$, donc **$O(n^3)$**.
+Notons $f$ le nombre d’arêtes du graphe des poursuites. Q18 coûte $\Theta(n^2)$. Dans un appel extérieur à `augmente`, chaque liste d’une gauche visitée est parcourue au plus une fois. Avec l’initialisation de `vus`, cela coûte $O(n+f)$ par tentative.
 
-Cette borne est atteinte pour ce code. Prenons $n=2s$, avec les $s$ premiers sommets incomparables entre eux, strictement inférieurs à chacun des $s$ derniers, eux aussi incomparables entre eux. Les $s$ premières gauches ont la même liste de voisins dans le même ordre. À la $t$-ième insertion, les $t-1$ premiers voisins sont occupés. La recherche parcourt successivement des préfixes de longueurs $1,2,\ldots,t$ avant d’atteindre le premier voisin libre. La somme de ces coûts pour $t$ de 1 à $s$ est cubique. Ainsi :
+Il y a $n$ tentatives. Q20 coûte $\Theta(n)$ puisque chaque sommet est placé dans une chaîne une seule fois. Le total est $O(n^2+nf)$, donc **$O(n^3)$**.
+
+Cette borne est atteinte pour ce code. Posons $s=\lfloor n/2\rfloor$. Les $s$ premiers sommets sont incomparables entre eux et strictement inférieurs à chacun des $s$ suivants, eux aussi incomparables entre eux. Si $n$ est impair, le dernier sommet est incomparable à tous les autres.
+
+Les $s$ premières gauches ont la même liste de voisins dans le même ordre. À la $t$-ième insertion, les $t-1$ premiers voisins sont occupés. La recherche parcourt successivement des préfixes de longueurs $1,2,\ldots,t$ avant d’atteindre le premier voisin libre.
+
+La somme de ces coûts sur les $s$ insertions est de l’ordre de $s^3$. Comme $s=\lfloor n/2\rfloor$, on obtient la complexité suivante dans le pire cas.
 
 $$\boxed{T_{\mathrm{pire}}(n)=\Theta(n^3)}$$
 
