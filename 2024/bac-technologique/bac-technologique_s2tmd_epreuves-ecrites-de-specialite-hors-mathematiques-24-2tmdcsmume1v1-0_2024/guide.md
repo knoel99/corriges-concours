@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de culture et sciences musicales du 19 juin 2024 dure quatre heures. La calculatrice et les documents personnels sont interdits. Les quatre parties alternent écoute, lecture de partition et argumentation. La partition de Mozart se trouve à la page 3 du sujet, celle de Saint-Saëns aux pages 6 à 9. Le sujet demande de rendre ces cinq pages et les deux feuilles de papier à musique des pages 11 et 12 avec la copie.
@@ -15,7 +17,7 @@ L’épreuve de culture et sciences musicales du 19 juin 2024 dure quatre heures
 | Analyse musicale | 1 h, 4 points | Avant la première écoute, parcourir les quatre pages en repérant l’armure, les barres de reprise et les changements de texture. À la seconde, contrôler les limites et le retour des motifs. |
 | Histoire de la musique et des arts | 1 h 35, 7 points | Lire le texte d’Esparza de près, puis rédiger trois réponses distinctes. Un exemple historique prend son sens en précisant une fonction, une institution et un public. |
 
-Les portées sont lisibles dans le PDF du sujet. Les repères de mesure et les correspondances entre les voix s’appuient sur ces pages. Les passages qui exigent la bande sonore sont signalés au fil du corrigé et dans la revue.
+Les portées sont lisibles dans le PDF du sujet. Les repères de mesure et les correspondances entre les voix s’appuient sur ces pages. Le PDF ne contient pas les enregistrements diffusés le jour de l’épreuve. Le relevé de Mozart a été vérifié sur la partition complète du menuet. Pour le commentaire comparé, les limites exactes des extraits restent inconnues.
 
 ## Première partie — Relevé musical
 
@@ -34,23 +36,27 @@ Les blancs de la page 3 concernent tour à tour une ligne mélodique, une basse,
 
 La page 3 donne le **Menuetto** de la *Sérénade no 13* KV 525 de Mozart. La mesure est à **3/4** et la tonalité de **sol majeur**. La barre qui suit l’anacrouse initiale ouvre la mesure 1. Après la première reprise, la nouvelle anacrouse des violons ouvre le volet piano. Elle occupe la brève case entre la m. 8 et la m. 10 dans la numérotation du document. Les chiffres 6 et 12 imprimés au début des systèmes permettent de vérifier le comptage.
 
-**Restitution des hauteurs et des durées par analogie.** Le do central est noté do4. À la m. 5, les trois noires ascendantes du violon II sont celles de la m. 1. Le violoncelle reprend également sa ligne de la m. 1. Le retour inscrit à la m. 14 confirme la place de cette cellule au violon I. Aux m. 10–11, les deux violons progressent à l’octave. Le violon II, intégralement visible aux m. 12–13, donne donc le modèle du violon I dans la suite du passage. Après la m. 14, le violon I et l’alto reproduisent la fin du premier volet. Le début du violon II m. 15, un do5, correspond lui aussi à la m. 6.
+**Repères pour le relevé.** Le do central est noté do4. À la m. 5, les trois noires ascendantes du violon II sont celles de la m. 1. Le violoncelle reprend également sa ligne de la m. 1. Le retour inscrit à la m. 14 confirme la place de cette cellule au violon I. Aux m. 10–11, les deux violons progressent à l’octave. Le violon II, intégralement visible aux m. 12–13, donne donc le modèle du violon I dans la suite du passage. Après la m. 14, le violon I et l’alto reproduisent la fin du premier volet. Le début du violon II m. 15, un do5, correspond lui aussi à la m. 6.
 
 | Mesure et portée à compléter | Réponse à reporter |
 |---|---|
-| M. 5, violon I | **Sol5, la5, si5**, trois noires. |
+| M. 4, violon II | **Sol4 en petite croche d’appoggiature devant fa♯4 en noire**, puis **mi4, ré4, mi4, fa♯4** en quatre croches. Le violon II double le violon I à l’octave inférieure. |
+| M. 5, violon I | **Sol5, la5, si5**, trois noires détachées. |
+| M. 6 et 15, violoncelle | **La3, ré3, sol3**, trois noires détachées. |
+| M. 7 et 16, violoncelle | **Mi3, do3, ré3**, trois noires détachées. |
+| M. 8 et 17, violoncelle | **Sol2 puis sol3**, deux noires détachées. Sur le deuxième temps, le violoncelle joue seul. |
 | M. 12, violon I | **Sol5 naturel, fa♯5, mi5, ré5, do♯5, mi5**, six croches liées. |
 | M. 13, violon I | **Ré5, mi5, fa♯5, sol5, la5, fa♯5**, six croches liées. |
 | M. 15, violon II | Après le do5 en noire imprimé, **fa♯5 en croche avec trille, mi5 et fa♯5 en doubles croches, sol5 en noire**. La liaison commence au fa♯5 trillé et aboutit au sol5, comme à la m. 6. |
 | M. 16, violon II | **Si4 en croche avec trille, la4 et si4 en doubles croches, do5 en noire, la4 en noire**. La liaison se termine au do5, comme à la m. 7. |
 | M. 17, violon II | **Si4 en noire**, suivi du soupir déjà donné, comme à la m. 8. |
 
-**Phrasé et dynamique.** Pour les m. 10 et 11, une liaison sur les six croches de chaque mesure et sur chacune des deux portées suit le modèle des liaisons écrites au violon II aux m. 12–13. Le **forte** imprimé à la m. 14 est un indice pour la nuance d’ouverture. Le violoncelle joue les trois noires de cette cellule avec des points à la m. 14. On peut en proposer le report à la m. 1, où les parties supérieures sont également détachées. Le second volet commence **piano** aux violons, puis l’alto et le violoncelle reprennent cette nuance à leur entrée à la m. 10. Pour inscrire la nuance commune avant le retour forte de la m. 14, l’écoute doit préciser si une préparation s’entend et à quel moment elle commence. Elle doit également fixer le détail des autres articulations du violoncelle au premier système.
+**Phrasé et dynamique.** Pour les m. 10 et 11, une liaison sur les six croches de chaque mesure et sur chacune des deux portées suit le modèle des liaisons écrites au violon II aux m. 12–13. Le **forte** imprimé à la m. 14 rappelle la nuance d’ouverture, à inscrire dès l’anacrouse aux deux violons et à la m. 1 à l’alto et au violoncelle. Les trois noires détachées du violoncelle à la m. 14 donnent le modèle de l’articulation des m. 1–5. Placer un point de détaché sur chacune des quinze noires. Le second volet commence **piano** aux violons, puis l’alto et le violoncelle reprennent cette nuance à leur entrée à la m. 10. Le **crescendo** des quatre instruments commence au premier temps de la m. 13 et mène au **forte** de la m. 14.
 
-**Voix encore à relever.** À la m. 4, le repère du violon I est le fa♯ en noire précédé d’une petite note sol, puis les croches mi, ré, mi, fa♯. Travailler le violon II sur ce seul fragment, à partir de la première attaque et en contrôlant si sa ligne se déplace avec celle du violon I. La basse et l’alto signalent la dominante. Aux m. 6–8 et 15–17, partir de l’arrivée **sur sol majeur**. À la dernière noire de la m. 7, fa♯ et la aux violons s’ajoutent à do et ré à l’alto, ce qui donne la dominante septième. Sur le premier temps de la m. 8, les parties supérieures font entendre sol, si et ré. Les deux cadences donnent ainsi une borne harmonique utile pour chercher la basse en revenant en arrière. La hauteur et la durée de chaque note du violoncelle dans ces passages, ainsi que le contenu du violon II m. 4, exigent la bande sonore ou une partition complète de référence.
+**Vérification de la basse.** Aux m. 6–8 et 15–17, partir de l’arrivée **sur sol majeur**. À la dernière noire de la m. 7, fa♯ et la aux violons s’ajoutent à do et ré à l’alto, ce qui donne la dominante septième. Sur le premier temps de la m. 8, les parties supérieures font entendre sol, si et ré. Le violoncelle passe de ré3 à sol2 à cette résolution, puis monte au sol3 pendant le soupir des trois autres instruments. La même cadence revient aux m. 16–17. Dans chaque volet, la mesure finale de deux temps complète l’anacrouse d’un temps.
 
 > [!METHODE]
-> Dans une mesure à trois temps, écrire d’abord le squelette en noires et en soupirs, puis détailler les subdivisions. Une croche, deux doubles croches et une noire occupent deux temps. La noire de do déjà donnée à la m. 15 fournit le troisième.
+> Dans une mesure à trois temps, écrire d’abord le squelette en noires et en soupirs, puis détailler les subdivisions. À la m. 15 du violon II, le do5 imprimé occupe le premier temps. La croche trillée et les deux doubles croches remplissent le deuxième, puis la noire de sol occupe le troisième.
 
 > [!PIEGE]
 > Les barres qui groupent les croches indiquent la subdivision. Une liaison de phrasé peut couvrir plusieurs de ces groupes. Pour choisir sa longueur, suivre la conduite de la phrase et comparer avec une portée où elle est imprimée.
@@ -145,7 +151,7 @@ Les figures **contrastent** par leur occupation de la mesure. Le premier motif l
 
 #### Solution
 
-Le caractère vif du **scherzo** naît du rapport entre le tempo *Presto* et un 3/4 dont les accents changent de place. Le piano assène son premier accord forte, puis ménage la pause de la m. 2. Aux m. 3–5, les premiers temps reprennent leur relief. Au troisième temps de la m. 5, une noire piano prend le relais et mène au pizzicato du violoncelle. Aux m. 6–12, une réponse piquée du piano atteint le troisième temps après une attaque de violoncelle sur le premier. Le silence du deuxième temps rend cette réplique immédiatement perceptible.
+Le caractère vif du **scherzo** naît du rapport entre le tempo *Presto* et un 3/4 dont les accents changent de place. Le piano assène son premier accord forte, puis ménage la pause de la m. 2. Aux m. 3–5, les premiers temps reprennent leur relief. Au troisième temps de la m. 5, une noire piano prend le relais et mène au pizzicato du violoncelle. Aux m. 6–12, une réponse du piano, le plus souvent piquée, atteint le troisième temps après une attaque de violoncelle sur le premier. Le silence du deuxième temps rend cette réplique immédiatement perceptible.
 
 L’écriture fait aussi jouer les modes d’attaque. Le violon entre en pizzicato à la m. 14 et accroît le contraste avec les accords aigus du piano. Vers les m. 29–30, le retour à l’archet permet aux cordes de prendre le motif des notes répétées. Vers les m. 46–51, les traits en croches se déplacent dans le clavier, jusqu’au registre aigu. Après le forte de la m. 49, la nuance décroît jusqu’au piano de la m. 52. L’effet vient du contraste entre le mouvement continu des croches et la brusque raréfaction qui suit.
 
