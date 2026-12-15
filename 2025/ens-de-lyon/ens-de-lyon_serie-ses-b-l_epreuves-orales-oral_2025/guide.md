@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le fascicule rassemble des sujets d’oral indépendants. Les repères Q1 à Q142 suivent l’ordre de lecture des pages 2 à 18. Les numéros des sujets d’économie et des dossiers de sociologie figurent aussi dans leurs intitulés. Chaque exposé répond à une seule entrée.
@@ -21,15 +23,15 @@ Le fascicule rassemble des sujets d’oral indépendants. Les repères Q1 à Q14
 | Histoire contemporaine | Q111 à Q142 | 16 paires d’intitulés |
 | Mathématiques | Page 19 | Renvoi à une annexe distincte |
 
-Les notices donnent les références des documents, sans les reproduire. Les raisonnements économiques et sociologiques s’appuient sur les intitulés et les connaissances de cours. En langues, les interventions proposées commentent les titres dans la langue de l’épreuve. En géographie, elles distinguent les repères régionaux des observations qui exigeraient la carte. L’annexe de mathématiques manque.
+Les notices donnent les références des documents, sans les reproduire. Les raisonnements économiques et sociologiques s’appuient sur les intitulés, les connaissances de cours et les sources citées lorsqu’elles sont consultables. En langues, les interventions s’appuient sur les textes retrouvés ou, à défaut, sur les titres du fascicule. L’épreuve demande une explication de l’extrait distribué, suivie d’un entretien dans la même langue. En géographie, elles distinguent les repères régionaux des observations qui exigeraient la carte. Les exercices de mathématiques sont publiés dans une annexe distincte.
 
-**Pour préparer un passage**, choisir une seule entrée et tenter d’abord de répondre à voix haute. Le fascicule ne fixe pas de durée. On peut consacrer le premier quart de la préparation à délimiter le problème, la moitié à articuler deux ou trois arguments avec leurs preuves, et le dernier quart à éprouver la conclusion contre une objection. Les indications précèdent chaque proposition de réponse.
+**Pour préparer un passage**, choisir une seule entrée et tenter d’abord de répondre à voix haute. Pour la série SES, la plaquette officielle de 2025 prévoit une heure de préparation et trente minutes devant le jury. [Plaquette du concours](https://www.ens-lyon.fr/sites/default/files/2025-01/plaquette_concours_2025_280225.pdf#page=2). On peut consacrer le premier quart de la préparation à délimiter le problème, la moitié à articuler deux ou trois arguments avec leurs preuves, et le dernier quart à éprouver la conclusion contre une objection. Les indications précèdent chaque proposition de réponse.
 
 La difficulté change avec le support. Un écart statistique appelle une explication, une enquête située appelle une discussion de sa portée. Un titre de presse donne déjà un choix de mots à analyser. L’histoire demande de justifier les ruptures retenues. En géographie, toute interprétation locale doit pouvoir être montrée sur la feuille.
 
 ## Économie
 
-Les 21 sujets vont du comportement individuel à la coordination européenne. Les sujets 2, 3, 4, 12, 14 et 16 signalent un document. Les quinze autres sont sans document.
+Les 21 sujets vont du comportement individuel à la coordination européenne. Les sujets 2, 3, 4, 12, 14 et 16 signalent un document. Les quinze autres sont sans document. Le jury prévoit au plus quinze minutes d’exposé, puis quinze minutes d’entretien. Il attend une problématique explicite et un développement organisé qui relie mécanismes du programme, exemples concrets et données pertinentes. [Rapport du jury, p. 3–4](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=3).
 
 **Rappel de cours.** Un stock se mesure à une date, un flux sur une période. Une part rapporte une grandeur à un total de même nature. Pour expliquer une variation, préciser ce qui est maintenu constant. Pour évaluer une politique, construire une situation de comparaison.
 
@@ -53,11 +55,13 @@ Le marché commun agrandit les débouchés. La suppression d’un obstacle aux �
 
 Or une usine s’établit plus aisément près d’un nœud de transports et d’une main-d’œuvre formée. L’arrivée de sous-traitants y renforce cet avantage. Ailleurs, la fermeture d’un établissement concurrent peut déprécier simultanément les compétences des salariés et leur logement. Le gain moyen masque alors des pertes durables. La libre circulation aide les personnes mobiles et peut priver les territoires de départ de personnel qualifié.
 
+Dans la zone euro, une monnaie commune supprime le risque de change entre pays membres. Si une récession frappe surtout l’un d’eux, le taux directeur commun répond aux conditions de l’ensemble de la zone et ce pays ne peut plus dévaluer sa monnaie. Les divergences d’emploi pendant la crise des dettes souveraines à partir de 2010 illustrent cette limite.
+
 Les fonds de la politique de cohésion financent des infrastructures et la formation. Leur effet dépend de la capacité des entreprises locales à s’en saisir. Une voie rapide peut aussi faciliter la pénétration des produits du centre. **L’intégration ouvre une possibilité de convergence entre économies. Sa diffusion aux ménages dépend des politiques territoriales et des systèmes nationaux de redistribution.**
 
-**Deux pays peuvent-ils converger sans qu’aucun ménage pauvre ne s’enrichisse ?** Oui. Imaginons deux pays dont les revenus moyens valent 100 et 60. Dans le second, si le revenu de la moitié supérieure augmente de 20 unités et celui des autres reste stable, la moyenne passe à 70. L’écart international se réduit de 10 unités sans gain pour la moitié inférieure.
+**Deux pays peuvent-ils converger sans qu’aucun ménage pauvre ne s’enrichisse ?** Oui. Imaginons deux pays dont les revenus moyens valent 100 et 60. Si les revenus du premier pays restent stables et que, dans le second, seule la moitié supérieure gagne 20 unités de plus, la moyenne du second passe à 70. L’écart international se réduit de 10 unités sans gain pour la moitié inférieure.
 
-**Rappel de cours.** Le PIB par habitant en standards de pouvoir d’achat permet de comparer des volumes à prix comparables. Pour passer aux ménages, comparer la dispersion des revenus par unité de consommation avant redistribution à celle des revenus disponibles après impôts directs et prestations. Un indicateur pondéré par les populations répond à une autre question qu’une moyenne de pays.
+**Rappel de cours.** Le PIB par habitant en standards de pouvoir d’achat permet de comparer des volumes à prix comparables. Pour passer aux ménages, comparer la dispersion des revenus par unité de consommation avant redistribution à celle des revenus disponibles par unité de consommation après impôts directs et prestations. Un indicateur pondéré par les populations répond à une autre question qu’une moyenne de pays.
 
 ### Q2
 
@@ -73,7 +77,7 @@ Les fonds de la politique de cohésion financent des infrastructures et la forma
 
 Un ménage qui contrôle une société peut s’enrichir sans toucher de dividende. Comment apprécier sa capacité contributive et la taxer sans faire dépendre l’impôt du seul calendrier de distribution ?
 
-Le document du *Monde* du 6 juin 2023 concerne la France en 2016. Il invite à distinguer, au sein du dixième supérieur, revenu fiscal et revenu économique. Celui-ci peut inclure la part des bénéfices non distribués imputable au détenteur des titres. À prélèvements inchangés, élargir ainsi la base mesurée abaisse le taux moyen apparent. Une comparaison cohérente vérifie aussi le traitement de l’impôt sur les sociétés et le classement des foyers dans chaque série. Le titre seul ne donne ni taux ni seuil de retournement.
+Le document du *Monde* du 6 juin 2023 concerne la France en 2016. Il invite à distinguer, au sein du dixième supérieur, revenu fiscal et revenu économique. Celui-ci peut inclure la part des bénéfices non distribués imputable au détenteur des titres. À prélèvements inchangés, élargir ainsi la base mesurée abaisse le taux moyen apparent. Une comparaison cohérente vérifie aussi le traitement de l’impôt sur les sociétés et le classement des foyers dans chaque série. Dans la figure de l’IPP, une série rapporte les impôts personnels au revenu fiscal. L’autre inclut les cotisations et l’impôt sur les sociétés imputé et classe les foyers selon leur revenu économique. Sur cette seconde courbe, le taux atteint 46 % au seuil des 0,1 % supérieurs, puis tombe à 26 % pour les 0,0002 % du sommet, soit 20 points de moins. L’impôt sur les sociétés est le principal prélèvement imputé dans ce dernier groupe. [Note de l’IPP n° 92, fig. 1](https://www.ipp.eu/wp-content/uploads/2025/05/92_Note_IPP_Billionaires-version-actualisee.pdf#page=6).
 
 Une capacité contributive identique justifie un traitement comparable. La concentration des ressources et l’utilité marginale décroissante du revenu peuvent également fonder une progressivité verticale. Le rendement dépend toutefois des changements de résidence, de la valorisation des titres et du report des réalisations.
 
@@ -98,11 +102,11 @@ Taxer les plus-values à la cession ménage la trésorerie mais encourage l’at
 
 Le retour des aides ciblées, illustré par le plan France 2030 lancé en 2021, soulève un problème de preuve. Quels gains collectifs justifient que l’État favorise certaines activités ?
 
-La valeur ajoutée d’une branche mesure sa production diminuée des consommations intermédiaires. Les comptes nationaux de l’Insee pour 2024, en base 2020, permettraient de situer l’industrie dans l’économie française. Une part en valeur dépend aussi des prix relatifs. L’externalisation du nettoyage d’une usine peut la réduire à production physique inchangée. Une année de structure productive ne dit donc rien, à elle seule, de l’effet d’une aide.
+La valeur ajoutée d’une branche mesure sa production diminuée des consommations intermédiaires. Dans les comptes nationaux de l’Insee pour 2024, en base 2020 et à prix courants, les branches industrielles hors construction représentent 356,5 milliards d’euros de valeur ajoutée, sur 2 611,1 milliards pour l’ensemble des branches, soit environ 13,7 %. [Comptes nationaux de l’Insee](https://www.insee.fr/fr/statistiques/8574681?sommaire=8574832). Une part en valeur dépend aussi des prix relatifs. L’externalisation du nettoyage d’une usine peut la réduire à production physique inchangée. Une année de structure productive ne dit donc rien, à elle seule, de l’effet d’une aide.
 
 Une entreprise qui expérimente un procédé propre supporte le coût des essais tandis que ses concurrents peuvent en tirer des leçons. Elle risque d’investir trop peu. Une subvention à la recherche ou une commande initiale peut susciter l’apprentissage. Pour les batteries, la coordination entre fabricants, producteurs d’électricité et recycleurs peut lever un obstacle que chacun attend des autres de surmonter.
 
-Mais le bénéficiaire connaît mieux ses coûts que l’administration. Il peut faire financer un projet déjà décidé et entretenir sa protection. Des appels ouverts, des étapes vérifiables et une échéance obligent à comparer les résultats à ceux de projets semblables restés sans soutien. **Le retour est gagnant si les innovations, les émissions évitées et la sécurité d’approvisionnement supplémentaires valent leur coût collectif.**
+Mais le bénéficiaire connaît mieux ses coûts que l’administration. Il peut faire financer un projet déjà décidé et entretenir sa protection. Des appels ouverts, des étapes vérifiables et une échéance encadrent les aides. Pour en évaluer l’effet, il faut comparer les résultats à ceux de projets semblables restés sans soutien, en tenant compte du mode de sélection. **Le retour est gagnant si les innovations, les émissions évitées et la sécurité d’approvisionnement supplémentaires valent leur coût collectif.**
 
 **Une baisse de la part industrielle suffit-elle à établir une désindustrialisation en volume ?** Supposons une valeur ajoutée industrielle de 20 pour une valeur ajoutée totale de 100. Si les deux passent à 22 et 125, la part industrielle tombe de 20 % à 17,6 %. Même le sens de la variation en volume reste à déterminer si ces montants sont à prix courants.
 
@@ -123,9 +127,9 @@ Mais le bénéficiaire connaît mieux ses coûts que l’administration. Il peut
 
 Une personne peut gagner à reprendre un emploi et rester pauvre une fois embauchée. Que rémunère alors le travail supplémentaire, une fois pris en compte prélèvements, transferts et dépenses indispensables ?
 
-À la reprise, il faut ajouter au salaire net la variation des prestations du ménage et retrancher le supplément d’impôts, la garde d’enfants et le trajet. La diminution du RSA réduit le gain, la prime d’activité peut le relever. Pour un contrat court, les frais fixes pèsent particulièrement lourd. Un temps partiel subi peut assurer un gain positif sans procurer un revenu suffisant pour le foyer.
+À la reprise, il faut ajouter au salaire net de cotisations, avant impôt sur le revenu, la variation des prestations du ménage et retrancher le supplément d’impôts, la garde d’enfants et le trajet. La diminution du RSA réduit le gain, la prime d’activité peut le relever. Pour un contrat court, les frais fixes pèsent particulièrement lourd. Un temps partiel subi peut assurer un gain positif sans procurer un revenu suffisant pour le foyer.
 
-Passer ensuite d’un emploi au SMIC à un salaire plus élevé pose une question différente. Une fraction de la hausse peut être absorbée par la diminution des aides. Pour l’employeur, la réduction des allègements de cotisations renchérit parfois la hausse du salaire brut. Le titre de *La Croix* du 30 janvier 2024 rapporte une promesse de Gabriel Attal. Il ne permet de chiffrer aucun de ces effets.
+Passer ensuite d’un emploi au SMIC à un salaire plus élevé pose une question différente. Une fraction de la hausse peut être absorbée par la diminution des aides. Pour l’employeur, la réduction des allègements de cotisations renchérit parfois la hausse du salaire brut. L’article de *La Croix* se rapporte à la déclaration de Gabriel Attal du 30 janvier 2024. Ce jour-là, devant l’Assemblée nationale, le Premier ministre défend un revenu du travail supérieur à celui de l’inactivité et propose de revoir les allègements de cotisations pour faciliter la progression salariale au-delà du SMIC. Ces objectifs ne chiffrent pas le gain pour un ménage. [Déclaration à l’Assemblée nationale](https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024).
 
 L’emploi ouvre aussi des droits et peut accroître l’expérience. À l’inverse, un poste morcelé peut bloquer une formation. Pour juger du mot « encore », il faudrait comparer dans le temps des ménages semblables en pouvoir d’achat. **Le travail peut améliorer le revenu immédiat sans garantir l’autonomie ni offrir une forte progression. L’accès aux services de garde et la continuité des carrières modifient ce bilan.**
 
@@ -149,11 +153,11 @@ Peut-on compter sur la liberté des transactions pour maintenir la possibilité 
 
 Lorsqu’une hausse de prix attire de nouveaux producteurs et que les clients peuvent facilement changer de fournisseur, la liberté d’entrée discipline les marges. Une autorisation contingentée peut au contraire garantir une rente aux titulaires. Dans ce cas, lever la restriction renforce la concurrence et favorise la découverte de procédés moins coûteux.
 
-Toutefois, la liberté de contracter inclut la possibilité pour des entreprises de s’entendre pour se partager les clients. Des effets de réseau peuvent aussi concentrer une activité sans entente. Chacun choisit la messagerie où sont déjà ses proches, ce qui décourage l’entrée même si le logiciel concurrent est meilleur.
+Toutefois, en l’absence de contrôle des ententes, des entreprises peuvent s’accorder pour se partager les clients. Des effets de réseau peuvent aussi concentrer une activité sans entente. Chacun choisit la messagerie où sont déjà ses proches, ce qui décourage l’entrée même si le logiciel concurrent est meilleur.
 
 Le droit européen des ententes et de l’abus de position dominante borne ces stratégies. Exiger l’interopérabilité peut faciliter le changement de fournisseur. En présence d’un réseau très coûteux à dupliquer, réguler l’accès à l’infrastructure peut suffire à mettre les services en concurrence. **Il faut donc juger une règle à ses effets sur l’entrée, l’innovation et le choix des clients. L’abstention publique ne garantit pas la persistance de la rivalité.**
 
-**Pourquoi une règle peut-elle faciliter l’entrée ?** Un utilisateur qui change de banque doit prévenir plusieurs créanciers et vérifier ses paiements. En réduisant les formalités, un service de mobilité bancaire rend une baisse de tarif plus susceptible de provoquer un départ. La concurrence devient plus vive même si le nombre d’établissements reste le même.
+**Pourquoi une règle peut-elle faciliter l’entrée ?** Un utilisateur qui change de banque doit prévenir plusieurs créanciers et vérifier ses paiements. En réduisant les formalités, un service de mobilité bancaire rend une baisse de tarif chez une banque concurrente plus susceptible de provoquer un changement d’établissement. La concurrence devient plus vive même si le nombre d’établissements reste le même.
 
 > [!PIEGE]
 > Séparer structure, comportement et résultat. Un petit nombre de vendeurs suffit parfois à discipliner les prix. Une entreprise dominante peut avoir acquis sa place en innovant. Expliquer quelle pratique ferme le marché avant de proposer une sanction.
@@ -172,9 +176,9 @@ Le droit européen des ententes et de l’abus de position dominante borne ces s
 
 Le plein emploi désigne une situation où les personnes qui souhaitent travailler aux conditions en vigueur peuvent trouver un emploi dans un délai raisonnable. Il peut subsister un chômage de transition entre deux postes. L’atteindre impose-t-il d’accepter davantage d’inflation et des emplois de moindre qualité ?
 
-Quand le carnet de commandes est vide, une relance peut remettre en activité machines et travailleurs. Les revenus distribués soutiennent la consommation et une partie de la dépense revient en recettes fiscales. Éviter le chômage prolongé préserve aussi les qualifications. L’inaction a donc elle-même un coût.
+Quand le carnet de commandes est vide, une relance peut remettre en activité machines et travailleurs. Les revenus distribués soutiennent la consommation. La hausse des recettes fiscales et les économies de prestations peuvent compenser une partie du coût budgétaire initial. Éviter le chômage prolongé préserve aussi les qualifications. L’inaction a donc elle-même un coût.
 
-À l’approche des capacités disponibles, les entreprises se disputent les mêmes compétences. Des salaires progressant plus vite que la productivité élèvent le coût unitaire. Si les marges ne diminuent pas, les prix montent. À mesure que les anticipations s’ajustent, une nouvelle accélération des prix peut devenir nécessaire pour maintenir le chômage sous son niveau d’équilibre. L’arbitrage décrit par une courbe de Phillips de court terme ne se prolonge pas mécaniquement.
+À l’approche des capacités disponibles, les entreprises se disputent les mêmes compétences. Des salaires progressant plus vite que la productivité élèvent le coût unitaire. Si les autres coûts unitaires restent stables et que les entreprises répercutent la hausse de leurs coûts, les prix montent. Avec des anticipations qui s’ajustent à l’inflation passée, maintenir le chômage sous son niveau d’équilibre exige, dans ce modèle, une inflation qui s’accélère. L’arbitrage décrit par une courbe de Phillips de court terme ne se prolonge pas mécaniquement.
 
 La formation, la mobilité et les solutions de garde peuvent réduire les pénuries sans surenchère nominale. À l’inverse, multiplier des contrats de quelques heures réduit parfois le chômage mesuré en laissant subsister le sous-emploi. **Le prix du plein emploi dépend du mécanisme choisi. Soutenir la demande en récession et améliorer l’appariement ensuite permet de contenir le coût inflationniste et social.**
 
@@ -198,7 +202,7 @@ Un individu qui donne une partie de son revenu contredit-il le modèle du choix 
 
 Dans le modèle usuel, le consommateur peut comparer les paniers et ses préférences sont transitives. Il retient le panier accessible qu’il préfère. Le bien-être d’autrui peut entrer dans ses préférences. Une réaction aux prix, telle la substitution d’un trajet en train à un trajet en voiture devenu plus cher, dépend du budget autant que des goûts.
 
-Si l’on reconstruit après chaque choix une préférence qui le justifie, la théorie devient difficile à tester. À préférences stables, choisir strictement un panier plutôt qu’un autre quand les deux sont accessibles puis inverser strictement ce choix dans les mêmes conditions pose, en revanche, un problème vérifiable.
+Si l’on reconstruit après chaque choix une préférence qui le justifie, la théorie devient difficile à tester. Une préférence stricte déclarée pour un panier puis pour l’autre, à paniers et contexte identiques, contredit l’hypothèse d’un classement stable. Une alternance des choix observés peut, elle, traduire l’indifférence.
 
 Chercher de l’information coûte du temps. Herbert Simon décrit une rationalité limitée où l’on peut retenir la première solution satisfaisant un seuil d’exigence. Dans la recherche d’un logement, cette procédure économise des visites, mais rend le choix sensible à leur ordre. **La rationalité fournit une hypothèse précise de cohérence. Expliquer une décision réelle requiert aussi d’étudier les informations disponibles et la manière de les traiter.**
 
@@ -320,12 +324,16 @@ Elles peuvent se renforcer. Quand plusieurs petites entreprises ne peuvent finan
 
 La tension apparaît si une aide reconduite protège une entreprise inefficace ou si une concentration élimine l’un des rares concurrents. L’interdiction par la Commission européenne du rapprochement entre Siemens et Alstom dans le ferroviaire en 2019 illustre la difficulté de concilier l’ambition d’un champion mondial avec le maintien d’alternatives pour les clients européens.
 
-Les deux références du dossier, *Trésor-Éco* en février 2025 et les *Tendances de l’OCDE sur la concurrence 2023*, invitent à comparer bilan des aides et évolution de la rivalité. Il faudrait observer les gains de productivité, les entrées et les prix sur le marché pertinent. **La compatibilité passe par des aides temporaires liées à une difficulté précise, un accès ouvert et un contrôle des pouvoirs de marché qui subsistent.**
+La comparaison de huit pays publiée dans *Trésor-Éco* relève l’intérêt de mettre en concurrence plusieurs entreprises ou options technologiques et de lier les aides à des résultats. En Corée du Sud, certaines aides étaient ainsi liées aux performances à l’exportation. [Trésor-Éco n° 358](https://www.tresor.economie.gouv.fr/Articles/2025/02/13/enseignements-des-politiques-industrielles-passees).
+
+Pour les 65 juridictions suivies par l’OCDE, le taux moyen d’intervention dans les affaires de fusion passe de 2,5 % en 2020 à 1,6 % en 2021. Les interventions sont les interdictions ou les autorisations sous conditions. Le total des décisions augmente. Cette proportion renseigne sur le contrôle des opérations et ne mesure pas à elle seule la pression concurrentielle. [OCDE, Tendances sur la concurrence 2023, p. 28–29](https://www.oecd.org/content/dam/oecd/fr/publications/reports/2023/02/oecd-competition-trends-2023_4510a089/a6892327-fr.pdf#page=31).
+
+Pour évaluer une aide, il faudrait observer les gains de productivité, les entrées et les prix sur le marché pertinent. **La compatibilité passe par des aides temporaires liées à une difficulté précise, un accès ouvert et un contrôle des pouvoirs de marché qui subsistent.**
 
 **Que gagnerait-on à séparer recherche et commercialisation ?** Des concurrents peuvent partager une plateforme d’essais trop coûteuse pour chacun, tout en développant et vendant ensuite leurs produits séparément. Il faut examiner le prix d’accès aux équipements et la nature des données échangées. Partager un résultat technique et s’informer des futurs tarifs de vente soulèvent des enjeux différents.
 
 > [!PIEGE]
-> La taille mondiale d’un groupe et sa part d’un marché délimité par les produits substituables et la géographie mesurent des choses différentes. Commencer par les solutions de rechange d’un client concret. Les deux références bibliographiques ne livrent ici aucun indicateur chiffré.
+> La taille mondiale d’un groupe et sa part d’un marché délimité par les produits substituables et la géographie mesurent des choses différentes. Commencer par les solutions de rechange d’un client concret. Le fascicule laisse indéterminé le choix des passages distribués à l’oral.
 
 ### Q13
 
@@ -345,7 +353,7 @@ Sur un marché concurrentiel, un prix d’équilibre égalise les quantités off
 
 La définition ne garantit ni existence, ni unicité, ni convergence. Si des agriculteurs décident de la production à partir du prix passé, une pénurie peut être suivie d’un excédent. Suivant la sensibilité respective de l’offre et de la demande au prix, les oscillations peuvent s’amortir ou croître.
 
-Dans un jeu, l’équilibre de Nash impose que chaque action soit une meilleure réponse aux autres. Deux entreprises peuvent dépenser en publicité pour se disputer les mêmes clients. Supposons que, face à une rivale qui fait campagne, une entreprise perde plus de marge en renonçant à sa propre publicité qu’elle n’économise en frais publicitaires. Quand les deux font campagne, aucune ne gagne à y renoncer seule. Elles gagneraient pourtant à s’en abstenir ensemble si leurs ventes respectives restaient inchangées. De même, dans un modèle keynésien à prix rigides, l’égalité entre production et demande prévue peut laisser du chômage involontaire. **L’équilibre fournit un repère pour penser l’interdépendance. Il faut étudier séparément sa stabilité et son efficacité.**
+Dans un jeu, un équilibre de Nash est un profil où la stratégie de chaque joueur est une meilleure réponse aux stratégies des autres. Deux entreprises peuvent dépenser en publicité pour se disputer les mêmes clients. Supposons que, face à une rivale qui fait campagne, une entreprise perde plus de marge en renonçant à sa propre publicité qu’elle n’économise en frais publicitaires. Quand les deux font campagne, aucune ne gagne à y renoncer seule. Elles gagneraient pourtant à s’en abstenir ensemble si leurs ventes respectives restaient inchangées. De même, dans un modèle keynésien à prix rigides, l’égalité entre production et demande prévue peut laisser du chômage involontaire. **L’équilibre fournit un repère pour penser l’interdépendance. Il faut étudier séparément sa stabilité et son efficacité.**
 
 **Pourquoi une file d’attente peut-elle durer ?** Si le prix d’un logement est fixé et l’offre rigide, des candidats restent insatisfaits. Les contrats conclus sont compatibles avec les contraintes de chacun, mais la demande totale au prix affiché excède l’offre. Le résultat dépend du sens précis donné à l’équilibre dans le modèle retenu.
 
@@ -359,19 +367,19 @@ Dans un jeu, l’équilibre de Nash impose que chaque action soit une meilleure 
 > Séparer l’accès au logement des personnes déjà logées et celui des nouveaux candidats.
 
 > [!INDICATION]
-> Comparer les loyers parisiens observés à une même date avec et sans encadrement. Lequel faut-il estimer ?
+> Comparer à la même date le loyer parisien observé et le loyer qui prévaudrait sans encadrement. Lequel faut-il estimer ?
 
 #### Solution
 
 Le logement confère un accès à l’école, au travail et à un quartier. La rareté du foncier et la lenteur de la construction limitent les possibilités de substitution. Quelle intervention améliore l’accès sans raréfier l’offre ?
 
-Un propriétaire connaît souvent mieux la qualité du logement que le candidat. Des normes de décence réduisent cette asymétrie. Le coût collectif de l’habitat dégradé et l’exclusion des ménages modestes justifient également une action publique. Mais une aide à la demande peut être en partie captée par les bailleurs lorsque l’offre réagit peu.
+Un propriétaire connaît souvent mieux la qualité du logement que le candidat. Les diagnostics communiqués au candidat réduisent cette asymétrie. Les normes de décence fixent une qualité minimale. Le coût collectif de l’habitat dégradé et l’exclusion des ménages modestes justifient également une action publique. Mais une aide à la demande peut être en partie captée par les bailleurs lorsque l’offre réagit peu.
 
-À Paris, l’encadrement réintroduit en 2019 peut contenir les loyers des logements concernés. Dans l’étude de 2025 du CESAER, du LéP, de SeLoger et de l’Apur, la comparaison pertinente oppose le loyer moyen observé au loyer estimé sans mesure à la même date. Un loyer en hausse peut rester inférieur au contrefactuel. La période depuis 2018 aide à apprécier la situation antérieure. Sans les courbes, l’écart ne se chiffre pas.
+À Paris, l’encadrement réintroduit en 2019 peut contenir les loyers des logements concernés. Dans l’étude de 2025 du CESAER, du LéP, de SeLoger et de l’Apur, la comparaison pertinente oppose le loyer moyen observé au loyer estimé sans mesure à la même date. Un loyer en hausse peut rester inférieur au contrefactuel. Les deux courbes partent de 1 499 euros pour le premier semestre 2018. De juillet 2023 à juin 2024, le loyer moyen des annonces est de 1 580 euros, contre 1 721 euros dans le scénario sans encadrement. L’écart est de 141 euros par mois, soit 8,2 % du montant contrefactuel. Depuis début 2018, le loyer observé a augmenté de 5,4 %, contre une hausse estimée de 14,8 % en l’absence du dispositif. [Étude du CESAER, du LéP, de SeLoger et de l’Apur, p. 11](https://www.apur.org/sites/default/files/2025-06/16p276_impact_encadrement_loyers_paris_2024.pdf?openfile_analytics=18255#page=11).
 
 Un plafond contraignant peut également allonger la recherche, accentuer la sélection des dossiers ou détourner des biens de la location longue. Il faut donc suivre les volumes disponibles et la qualité. **Un encadrement évalué, associé à la construction de logements sociaux et à la mobilisation du foncier bien desservi, peut protéger les locataires tout en élargissant les possibilités d’accès.**
 
-**Une baisse des loyers est-elle nécessaire pour que le dispositif ait un effet ?** Imaginons un loyer initial de 1 000 euros, puis un loyer constaté de 1 040 euros et un loyer estimé sans mesure de 1 100 euros. Le loyer augmente de 4 % dans le temps tout en restant environ 5,5 % sous son contrefactuel. Ces valeurs sont fictives.
+**Une baisse des loyers est-elle nécessaire pour que le dispositif ait un effet ?** Dans l’étude parisienne, le loyer observé augmente de 81 euros par rapport au début de 2018. Il reste inférieur de 141 euros au loyer estimé sans encadrement. Les deux écarts prennent des points de comparaison différents.
 
 > [!METHODE]
 > Pour chiffrer l’effet relatif, diviser l’écart « observé moins contrefactuel » par le contrefactuel. Vérifier que la taille, le quartier et la qualité des biens comparés restent proches. La disparition des petites surfaces de l’échantillon modifierait la moyenne même à tarifs inchangés.
@@ -396,7 +404,7 @@ Enfin, la relation d’Okun associe croissance et variation du chômage. À croi
 **Comment maintenir l’utilité quand le prix augmente ?** Dans l’expérience de pensée, on ajuste le revenu jusqu’à permettre au consommateur d’atteindre exactement son niveau de satisfaction initial en choisissant à nouveau. Ce raisonnement isole la substitution et permet ensuite d’examiner séparément la perte de pouvoir d’achat à revenu nominal inchangé.
 
 > [!PIEGE]
-> Des prix et des quantités qui augmentent ensemble sur un marché peuvent traduire un déplacement de la demande le long de l’offre. Pour éprouver la loi de demande, chercher une variation de prix provenant de l’offre qui ne modifie pas directement les préférences.
+> Des prix et des quantités qui augmentent ensemble sur un marché peuvent traduire un déplacement de la demande le long de l’offre. Pour éprouver la loi de demande, chercher une variation de prix provenant de l’offre qui ne modifie pas directement les autres déterminants de la demande, comme le revenu, les préférences et les prix des autres biens.
 
 ### Q16
 
@@ -414,7 +422,9 @@ En mai 2025, selon l’Insee du 13 juin, l’indice français des prix à la con
 
 Un choc sur l’énergie importée élève directement certaines factures puis les coûts des transports et de la production. Si le prix de l’énergie se stabilise ensuite, l’effet direct s’efface du glissement annuel au bout d’un an. En revanche, des relèvements répétés de prix et de salaires destinés à préserver marges et pouvoir d’achat peuvent le prolonger.
 
-L’inflation sous-jacente aide à repérer la diffusion au-delà des composantes les plus volatiles. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. Le titre du graphique ne permet pas de connaître leurs trajectoires. La Banque centrale européenne apprécie sa cible de 2 % à moyen terme à l’échelle de la zone euro.
+L’inflation sous-jacente aide à repérer la diffusion au-delà des composantes les plus volatiles. L’indice des prix à la consommation harmonisé (IPCH) facilite les comparaisons européennes. Le graphique de l’Insee montre la hausse des glissements annuels des trois séries en 2022-2023 puis leur reflux. Entre avril et mai 2025, les glissements annuels de l’IPC, de l’inflation sous-jacente et de l’IPCH passent respectivement de 0,8 % à 0,7 %, de 1,3 % à 1,1 % et de 0,9 % à 0,6 %. Les trois taux indiquent une désinflation sur cette période. [Insee, Informations rapides n° 144, p. 1](https://www.insee.fr/fr/statistiques/fichier/version-html/8584563/IR144-IPCdef-mai25.pdf#page=1).
+
+La Banque centrale européenne apprécie sa cible de 2 % à moyen terme à l’échelle de la zone euro.
 
 Une inflation inattendue pénalise les détenteurs de créances nominales et les ménages qui ne peuvent renégocier leur revenu. Un resserrement préventif excessif pèserait sur l’investissement et l’emploi. **Les chiffres français de mai ne suffisent pas à annoncer une reprise inflationniste. La vigilance doit porter sur la diffusion du choc et sur les anticipations.**
 
@@ -439,7 +449,7 @@ Lorsqu’une demande se contracte, qui s’ajuste et à quelle vitesse ? Un prix
 
 Sur un marché aux enchères où la récolte du jour est fixée et périssable, la concurrence entre vendeurs peut entraîner une forte baisse du prix. Les quantités écoulées changent peu. La baisse du revenu se concentre sur les producteurs, qui adapteront les surfaces cultivées plus tard.
 
-Dans une entreprise qui a garanti ses tarifs à ses clients, une baisse des commandes gonfle d’abord les stocks. L’entreprise réduit les horaires et reporte les embauches. La diminution des revenus versés contracte à son tour la demande adressée aux autres entreprises. L’ajustement par les quantités peut ainsi amplifier le choc initial.
+Dans une entreprise qui a garanti ses tarifs à ses clients, une baisse des commandes gonfle d’abord les stocks si la production se maintient. L’entreprise peut ensuite réduire les heures rémunérées ou reporter les embauches. Si les revenus versés diminuent, la demande adressée aux autres entreprises peut à son tour se contracter. L’ajustement par les quantités peut ainsi amplifier le choc initial.
 
 À l’inverse, une hausse de la demande de logements, à loyers plafonnés, peut se traduire par des files d’attente et un tri des candidats. La construction ne réagit qu’avec retard. **Le mode d’ajustement dépend des possibilités de stockage, des règles de fixation des prix et de l’horizon. Il détermine qui supporte le choc sous forme de revenu perdu ou de demande insatisfaite.**
 
@@ -483,7 +493,7 @@ La gratuité peut néanmoins concentrer les avantages sur ceux qui disposent dé
 
 Le patrimoine net est un stock d’actifs diminué des dettes. Pourquoi les écarts de richesse peuvent-ils devenir considérables même lorsque les revenus courants sont voisins ?
 
-Une première différence vient du cycle de vie. Un jeune propriétaire ayant contracté un emprunt important possède peu de patrimoine net. À prix du logement inchangé, le remboursement du capital accroît sa richesse nette à mesure que sa dette diminue. Une comparaison instantanée mêle ainsi écarts d’âge et inégalités durables.
+Une première différence vient du cycle de vie. Un jeune ménage qui finance presque entièrement son logement à crédit peut avoir un patrimoine net faible. À prix du logement inchangé, le remboursement du capital financé par l’épargne sur le revenu courant accroît son patrimoine net. S’il puise dans son épargne déjà accumulée, ses actifs et sa dette diminuent du même montant. Une comparaison instantanée mêle ainsi écarts d’âge et inégalités durables.
 
 À âge égal, la capacité d’épargne est inégale. Un revenu élevé permet de mettre de côté une proportion souvent plus importante des ressources. Une donation précoce peut constituer l’apport exigé pour emprunter. Elle permet de bénéficier plus tôt d’une hausse immobilière, tandis qu’un ménage sans apport continue de payer un loyer. Si les prix baissent, l’endettement amplifie également la perte relativement aux fonds propres.
 
@@ -505,7 +515,7 @@ Les détenteurs de gros portefeuilles peuvent diversifier les risques et conserv
 
 #### Solution
 
-Le salaire est à la fois le coût d’une heure de travail, le revenu d’un salarié et une clause d’une relation durable. Jusqu’où le modèle du prix concurrentiel explique-t-il sa fixation ?
+Le salaire constitue le revenu du salarié et une composante du coût du travail pour l’employeur. Il est aussi une clause d’une relation durable. Jusqu’où le modèle du prix concurrentiel explique-t-il sa fixation ?
 
 L’entreprise qui prend les prix comme donnés compare ce qu’une heure supplémentaire rapporte à son coût. Le ménage arbitre entre revenu et temps libre. Une qualification rare et demandée peut ainsi être mieux rémunérée. Le salaire oriente alors les choix d’embauche et de formation.
 
@@ -523,7 +533,7 @@ Les minima de branche et le SMIC encadrent la négociation. Les conventions coll
 **Sujet 21 — Qui dirige l’entreprise ?**
 
 > [!INDICATION]
-> Dans une société cotée, suivre une décision de fermeture depuis le vote des actionnaires jusqu’à son exécution.
+> Dans une société cotée, repérer qui nomme les administrateurs, qui fixe les orientations et qui décide et exécute un projet de fermeture.
 
 > [!INDICATION]
 > Quels acteurs peuvent imposer une révision du projet sans détenir de droit de vote ?
@@ -544,7 +554,7 @@ Enfin, une réorganisation dépend des connaissances des équipes et des négoci
 
 ## Sociologie
 
-Les dossiers 1 à 24 rapprochent des enquêtes et des textes de sociologie. Les exemples de situations servent à raisonner sur les objets indiqués par les notices. Ils ne constituent ni des observations rapportées par les auteurs ni des extraits d’entretiens.
+Les dossiers 1 à 24 rapprochent des enquêtes et des textes de sociologie. Les notices du fascicule identifient les sources. L’épreuve associe des textes, des données ou des schémas à un thème. Le jury attend quinze minutes d’exposé, en deux ou trois parties annoncées et structurées par une problématique, puis quinze minutes d’entretien. À partir du dossier distribué, sélectionner les résultats et chiffres qui étayent un argument, avec des notions de sociologie et des exemples précis. Les situations hypothétiques des solutions illustrent le raisonnement. [Rapport du jury, p. 5–6](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=5).
 
 **Rappel de cours.** Une disposition est une tendance à percevoir ou à agir acquise au fil d’expériences répétées. Pour en montrer les effets, préciser comment elle se forme, quand elle est activée et ce qui peut la contrarier. Une institution classe aussi les personnes et distribue des ressources.
 
@@ -566,7 +576,9 @@ Partir d’une scène concrète, puis changer de point de vue. Dans le dossier 1
 
 L’enseignante a la responsabilité pédagogique de la classe. L’agente territoriale spécialisée des écoles maternelles, ou ATSEM, travaille notamment à l’accueil et à l’accompagnement matériel des enfants. Or préparer des formes à découper ou aider à disposer les pièces sur une feuille engage déjà une conception de ce que l’enfant doit savoir faire seul. La notion de raison graphique, mobilisée par Fabienne Montmasson-Michel, désigne ici les opérations de classement et de mise en ordre que permet l’inscription sur un support. Disposer les formes en lignes sur une feuille prépare ce type d’apprentissage.
 
-L’entrée par les dispositions de classe proposée par Arthur Imbert invite à examiner la valeur attribuée à la propreté du résultat, à l’autonomie ou à la verbalisation de la démarche. Des expériences scolaires et professionnelles différentes peuvent rendre ces critères plus ou moins évidents. Le statut donne aussi une autorité inégale pour imposer sa définition du travail réussi.
+Arthur Imbert observe que les deux groupes privilégient des critères différents dans le travail pédagogique, tandis que leurs pratiques disciplinaires sont proches. Les dispositions de classe se manifestent donc différemment selon la tâche. [Arthur Imbert, résumé de l’article](https://signal.sciencespo-lyon.fr/article/931212/Les-dispositions-de-classe-au-travail-Le-cas-du-travail-educatif-des-ATSEM-et-des-enseignantes-a-l-ecole-maternelle).
+
+La valeur attribuée à la propreté du résultat, à l’autonomie ou à la verbalisation de la démarche donne à voir ces différences. Des expériences scolaires et professionnelles différentes peuvent rendre ces critères plus ou moins évidents. Le statut donne aussi une autorité inégale pour imposer sa définition du travail réussi.
 
 **La division éducative distribue les gestes et le droit de dire lesquels instruisent. Une part des apprentissages peut ainsi demeurer invisible dans la reconnaissance professionnelle.**
 
@@ -610,9 +622,13 @@ Avec Anne Muxel, les conversations entre proches font voir une politisation qui 
 
 Comment des écarts de logement liés à l’origine se forment-ils et que devient cette inégalité quand les ménages changent de statut d’occupation ? En France, une personne immigrée est née étrangère à l’étranger et peut avoir acquis la nationalité française depuis son arrivée.
 
-Le travail de Pascale Dietrich-Ragon, Giulia Ferrari et Sorana Toma suggère de décomposer les écarts. À l’arrivée, des revenus modestes, l’absence de garant local et la méconnaissance des procédures restreignent les choix. Des proches peuvent héberger et transmettre une adresse, mais orienter vers les mêmes quartiers. Comparer les ménages à taille, ressources et marché local proches permet d’affiner l’analyse des écarts de surface ou de confort.
+Dans l’enquête Trajectoires et Origines 2, Dietrich-Ragon, Ferrari et Toma observent un désavantage résidentiel des personnes immigrées particulièrement marqué dans les grandes agglomérations, où elles occupent plus souvent des logements surpeuplés et recourent davantage au parc social. Les écarts varient avec l’origine et la position sociale. [Étude de l’Ined](https://www.ined.fr/fr/publications/editions/document-travail/ou-se-logent-les-inegalites-de-logement-liees-a-origine).
 
-La question posée par Anna Perraudin, Élise Palomares et Shirin Shahrokni déplace l’analyse vers la propriété. Acheter peut éviter des refus répétés dans le parc privé. Il faut toutefois convaincre un prêteur et parfois accepter une localisation éloignée, avec les charges de transport et d’entretien qu’elle entraîne.
+Ces écarts invitent à distinguer les contraintes d’accès au logement. À l’arrivée, des revenus modestes, l’absence de garant local et la méconnaissance des procédures restreignent les choix. Des proches peuvent héberger et transmettre une adresse, mais orienter vers les mêmes quartiers. Comparer les ménages à taille, ressources et marché local proches permet d’affiner l’analyse des écarts de surface ou de confort.
+
+Anna Perraudin, Élise Palomares et Shirin Shahrokni étudient l’accès à la propriété au moyen d’entretiens auprès d’une quinzaine de propriétaires immigrés racisés en Île-de-France. Cette enquête éclaire leurs parcours, sans renseigner sur la fréquence de l’accession à la propriété pour l’ensemble des personnes immigrées. [Enquête publiée dans *Hommes & migrations*](https://doi.org/10.4000/120p1).
+
+L’accès à la propriété déplace une partie des contraintes. Acheter peut éviter des refus répétés dans le parc privé. Il faut toutefois convaincre un prêteur et parfois accepter une localisation éloignée, avec les charges de transport et d’entretien qu’elle entraîne.
 
 **Le parcours résidentiel dépend d’une succession de sélections. Accéder à la propriété peut déplacer les contraintes et ne garantit ni une meilleure localisation ni la disparition des discriminations.**
 
@@ -681,7 +697,9 @@ La coiffure, abordée par Diane Desprat et Camille Noûs, donne accès à l’ap
 
 L’État est aussi présent dans un formulaire, une échéance et la possibilité de joindre quelqu’un. Comment ces rencontres ordinaires forment-elles des attitudes envers la puissance publique ?
 
-L’étude de Camille François sur les impayés chez un bailleur social éclaire le travail de recouvrement. Une dette de loyer place un ménage face à une organisation qui tient les comptes et peut exiger des justificatifs. Expliquer un accident de revenu, conserver les pièces et proposer un échéancier supposent des ressources inégales. Ce rapport à un organisme de logement social donne une expérience concrète de l’autorité institutionnelle, même si le bailleur ne se confond pas juridiquement avec l’État.
+L’étude de Camille François sur les impayés chez un bailleur social éclaire le travail de recouvrement. Les chargées de recouvrement utilisent les entretiens et les moyens du bailleur pour faire passer le loyer et les arriérés avant d’autres dépenses ou dettes du ménage. Une dette de loyer place ainsi le ménage face à une organisation capable d’exiger des justificatifs. [Camille François, résumé de l’étude, p. 2](https://www.pantheonsorbonne.fr/sites/default/files/2024-10/camille_francois_cv_2023_06.pdf#page=2).
+
+Expliquer un accident de revenu, conserver les pièces et proposer un échéancier supposent des ressources inégales. Ce rapport à un organisme de logement social donne une expérience concrète de l’autorité institutionnelle, même si le bailleur ne se confond pas juridiquement avec l’État.
 
 Alexis Spire rapproche contestation de l’impôt et attachement à l’État. Un contribuable peut apprécier l’école publique et considérer la répartition de la charge injuste. Selon ses ressources et sa familiarité avec les procédures, il exprimera sa défiance par une protestation, une réclamation argumentée ou le recours à un spécialiste.
 
@@ -710,7 +728,9 @@ Didier Demazière et Rémy Le Saout invitent à examiner ce que recouvre l’ind
 
 Lorsque l’activité politique devient la source principale de revenus, le maintien dans les fonctions électives constitue un enjeu professionnel. L’expérience de campagne, la maîtrise des dossiers et les réseaux partisans deviennent des ressources pour obtenir une nouvelle investiture.
 
-Julien Boelaert, Sébastien Michon et Étienne Ollion invitent à distinguer, à propos de l’Assemblée de 2017, renouvellement politique et ouverture sociale. Une assemblée de nouveaux venus peut encore recruter parmi les diplômés et les cadres. **La rémunération lève une barrière financière. L’accès au temps, aux réseaux et aux possibilités de reconversion continue de sélectionner les élus.**
+Julien Boelaert, Sébastien Michon et Étienne Ollion invitent à distinguer, à propos de l’Assemblée de 2017, renouvellement politique et ouverture sociale. En 2017, 72 % des députés sont nouveaux à l’Assemblée et 28 % n’avaient jamais tiré de revenu d’une activité politique. Les classes supérieures représentent pourtant 55 % des élus, contre 1 % pour les classes populaires. Le renouvellement des personnes et des parcours coexiste donc avec une forte sélection sociale. [Étienne Ollion, présentation de l’étude](https://www.lemonde.fr/idees/article/2018/05/17/depute-ce-dur-metier-pour-l-elite_5300535_3232.html).
+
+**La rémunération lève une barrière financière. L’accès au temps, aux réseaux et aux possibilités de reconversion continue de sélectionner les élus.**
 
 **Deux sens de la professionnalisation.** L’article de 2021 sur les rémunérations permet d’isoler la dépendance économique à un mandat. Celui de 2018 sur l’Assemblée élue en 2017 interroge le temps passé dans l’univers politique avant l’élection. Un employé de parti élu pour la première fois cumulerait nouveauté parlementaire et ancienneté politique.
 
@@ -754,7 +774,9 @@ Comment un métier devient-il masculin aux yeux de celles qui pourraient l’exe
 
 Les encouragements familiaux, les loisirs et les jugements scolaires rendent certaines techniques familières à des garçons avant même la candidature. La familiarité avec le code peut ensuite être traitée comme la preuve d’un don. Anticiper l’isolement ou devoir justifier sans cesse sa compétence pèse aussi sur les choix des filles.
 
-L’étude de Camille Dupuy et François Sarfati dans une école de la tech incite à regarder ce qui suit l’admission. Une campagne de recrutement peut attirer des candidates sans modifier les horaires, les plaisanteries jugées acceptables ni la distribution des tâches dans un projet collectif. Si les uns programment et les autres présentent, la division du travail peut recréer l’écart d’expérience.
+Camille Dupuy et François Sarfati étudient deux campus d’une école de la tech. Les actions de féminisation y rencontrent des résistances et peuvent reconduire les stéréotypes que l’école cherche à combattre. [Résumé des auteurs](https://signal.sciencespo-lyon.fr/article/931424/Don-t-mess-with-her--Des-politiques-de-feminisation-inachevees-dans-une-ecole-de-la-tech).
+
+Il faut donc regarder ce qui suit l’admission. Une campagne de recrutement peut attirer des candidates sans modifier les horaires, les plaisanteries jugées acceptables ni la distribution des tâches dans un projet collectif. Si les uns programment et les autres présentent, la division du travail peut recréer l’écart d’expérience.
 
 Le rapprochement avec Dominique Epiphane conduit à suivre l’accès au stage puis aux postes qualifiés. **L’orientation est une série de décisions encadrées par des institutions. La féminisation se mesure aussi à la possibilité d’apprendre, de rester et de faire reconnaître ses compétences.**
 
@@ -779,7 +801,9 @@ Responsabiliser suppose à la fois de reconnaître une capacité d’action et d
 
 Sophie Dubuisson-Quellier et Étienne Nouguez étudient le ciblage des comportements par l’action publique. Une politique peut définir un problème collectif en termes de conduites à modifier, proposer des repères, puis inviter chacun à se surveiller. Le choix de cette cible laisse davantage dans l’ombre l’organisation des transports ou des horaires de travail.
 
-Les réseaux Sport Santé Bienêtre abordés par Brice Favier-Ambrosini et Matthieu Delalandre permettent d’interroger le rôle du chiffre. Un relevé d’assiduité, par exemple, rend visible un progrès et facilite le suivi. Si l’organisation est évaluée sur ce seul indicateur, elle peut privilégier les personnes déjà en mesure de venir régulièrement. Une contrainte de temps se trouve alors traduite en insuffisance de motivation.
+Dans les réseaux Sport Santé Bienêtre étudiés par Brice Favier-Ambrosini et Matthieu Delalandre, les mesures de condition physique facilitent la coordination des intervenants. Ces repères communs peuvent aussi standardiser un accompagnement annoncé comme personnalisé. [Résumé de l’article](https://www.mendeley.com/catalogue/17d521fe-051e-3872-b17a-e87773e83a7e/).
+
+Un relevé d’assiduité renseigne sur la participation. Une amélioration de l’état de santé demande d’autres mesures. Si l’organisation est évaluée sur ce seul indicateur, elle peut privilégier les personnes déjà en mesure de venir régulièrement. Une contrainte de temps se trouve alors traduite en insuffisance de motivation.
 
 **L’autonomie promue par ces politiques s’appuie sur un travail collectif de définition, d’équipement et de mesure. Ses effets dépendent des ressources réellement offertes pour agir.**
 
@@ -801,7 +825,9 @@ Les réseaux Sport Santé Bienêtre abordés par Brice Favier-Ambrosini et Matth
 
 Un salarié de cinquante ans peut être jugé trop âgé pour une formation et trop jeune pour se retirer de l’emploi. Que mesure alors l’âge ?
 
-Le temps écoulé depuis la naissance donne une mesure commune, mais il ne suffit pas à décrire l’usure. L’enquête statistique de Serge Volkoff et de ses collègues sur les 45-55 ans en santé au travail invite à comparer les anciennetés, les expositions aux contraintes physiques et les possibilités d’adapter les gestes. L’expérience peut permettre d’anticiper une difficulté que l’intensification du travail rendra ensuite plus coûteuse.
+Le temps écoulé depuis la naissance donne une mesure commune, mais il ne suffit pas à décrire l’usure. L’enquête de Serge Volkoff et de ses collègues distingue trois dimensions du vieillissement perçu chez 594 salariés de 45 à 55 ans : se sentir prématurément vieilli par le travail, ressentir plus fortement ses contraintes avec l’âge et être renvoyé à son âge dans les relations de travail. Ces dimensions sont liées au parcours professionnel et à certaines expositions. [Résumé des auteurs à l’INRS](https://www.inrs.fr/inrs/recherche/etudes-publications-communications/doc/publication.html?refINRS=EL2018-013%2FP2022-132).
+
+L’expérience peut permettre d’anticiper une difficulté que l’intensification du travail rendra ensuite plus coûteuse.
 
 L’entrée « Âge » de Juliette Rennes conduit à examiner les normes qui règlent l’accès aux positions. La valeur attribuée à l’ancienneté, à la disponibilité ou à l’apparence varie selon le métier et le genre. Être écarté d’une formation au motif d’une sortie supposée proche peut produire le décalage de compétences ensuite attribué à l’âge.
 
@@ -821,7 +847,7 @@ L’entrée « Âge » de Juliette Rennes conduit à examiner les normes qui rè
 
 #### Solution
 
-Des adolescents qui déclarent tous écouter du rap ou du R’n’B ont-ils pour autant les mêmes goûts ? Florence Eloy et Tomas Legon proposent de passer des consommations déclarées aux manières de recevoir les œuvres.
+Des adolescents qui déclarent tous écouter du rap ou du R’n’B ont-ils pour autant les mêmes goûts ? Florence Eloy et Tomas Legon proposent de passer des consommations déclarées aux manières de recevoir les œuvres. Dans leur enquête, l’école contribue à légitimer certaines formes de hip-hop, comme le slam, ainsi que certaines façons de les écouter. Une même caractéristique musicale peut attirer ou rebuter selon les dispositions de l’auditeur. [Article d’Eloy et Legon](https://journals.openedition.org/volume/pdf/8603).
 
 Classer les jeunes par genre préféré révèle des appartenances collectives, mais une même catégorie rassemble des artistes, des périodes et des répertoires variés. Connaître les premiers morceaux d’un interprète, suivre seulement ses succès ou le découvrir par la danse constitue déjà trois relations différentes à sa musique.
 
@@ -915,7 +941,9 @@ Une personne qui diffère une décision, une autre qui conteste une obligation e
 
 Jeremy K. Ward étudie les rapports ordinaires aux vaccins et leur politisation pendant l’épidémie de Covid-19. Une décision jusque-là traitée dans la relation avec un professionnel peut devenir un signe d’appartenance quand les autorités fixent des règles d’accès à certaines activités. Il devient alors possible de contester l’institution qui décide tout en portant un jugement différent sur chaque intervention.
 
-La pluralité des réticences étudiée par Raphaël Challier incite à reconstituer les expériences de l’administration, les échanges dans l’entourage et les sources auxquelles les personnes accordent crédit. Une difficulté à obtenir un rendez-vous peut aussi se traduire dans les données par une absence de vaccination sans qu’un refus ait été formulé.
+Raphaël Challier rapporte les réticences observées à des rapports à la santé, aux services publics et à l’État qui précèdent souvent la pandémie. Cette diversité invite à reconstituer les expériences de l’administration, les échanges dans l’entourage et les sources auxquelles les personnes accordent crédit. [Résumé de l’article](https://www.pressesdesciencespo.fr/en/book/?gcoi=27246100991790).
+
+Une difficulté à obtenir un rendez-vous peut aussi se traduire dans les données par une absence de vaccination sans qu’un refus ait été formulé.
 
 **Expliquer le refus suppose de distinguer un acte, les justifications qui lui sont données et la manière dont il acquiert éventuellement une portée politique. Cette portée varie avec le contexte et les trajectoires.**
 
@@ -933,7 +961,9 @@ La pluralité des réticences étudiée par Raphaël Challier incite à reconsti
 
 #### Solution
 
-L’étude de Maxime Lescurieux pour la Dares souligne l’amplification des revendications salariales en 2022. Comment passe-t-on d’une perte de pouvoir d’achat ressentie individuellement à la cessation collective du travail ?
+En 2022, 2,4 % des entreprises de dix salariés ou plus du secteur privé non agricole déclarent au moins une grève, contre 1,6 % en 2021. Les rémunérations figurent parmi les revendications dans 79 % des entreprises touchées, contre 73 % un an plus tôt. Ces données de la Dares décrivent les conflits sans isoler l’effet de l’inflation. [Dares Résultats n° 24, p. 1](https://dares.travail-emploi.gouv.fr/sites/default/files/4c2779ec7b1c77696518ff11c474934e/Dares_R%C3%A9sultats_gr%C3%A8ves_2022.pdf#page=1).
+
+Comment passe-t-on d’une perte de pouvoir d’achat ressentie individuellement à la cessation collective du travail ?
 
 L’augmentation des prix fournit un point de comparaison commun pour juger une hausse salariale insuffisante. Pourtant, la grève impose une perte de revenu immédiate et le résultat d’une négociation peut bénéficier aussi à ceux qui continuent à travailler. Les motifs du conflit ne suffisent donc pas à expliquer le passage à l’acte.
 
@@ -961,7 +991,7 @@ Qu’est-ce qui fait tenir un engagement coûteux quand ses effets paraissent lo
 
 Le travail de Colin Robineau sur le militantisme autonome conduit à interroger les socialisations secondaires. Une rencontre ou une expérience d’injustice peut rendre la participation envisageable. Au contact d’un groupe, on apprend ensuite des gestes, des manières de parler et des critères du dévouement. Les amitiés nouées augmentent à la fois les satisfactions de l’activité et le coût d’une sortie.
 
-Giuseppe Cugnata, Maxime Gaborit et Yann Le Lann étudient les pratiques écologiques quotidiennes des manifestants pour le climat. Douter de la portée d’un geste isolé reste compatible avec le désir de se montrer cohérent, de soutenir les autres ou de rendre une alternative visible. La pratique peut même précéder la conviction qu’elle contribue à former.
+À partir de questionnaires en manifestation et d’entretiens, Giuseppe Cugnata, Maxime Gaborit et Yann Le Lann distinguent des manifestants plus modérés, qui valorisent l’exemple individuel, et des militants plus radicaux, qui voient dans les gestes quotidiens une forme de critique sociale et un prolongement de l’action collective. Le genre structure aussi ces pratiques. Douter de la portée d’un geste isolé est donc compatible avec plusieurs manières de lui donner un sens politique. [Article de Cugnata, Gaborit et Le Lann](https://www.crespo.be/wp-content/uploads/2024/11/faire-des-gestes-auxquels-on-ne-croit-pas.pdf#page=1).
 
 **Les dispositions initiales, les relations et les pratiques se renforcent au fil de la participation. L’engagement transforme ainsi une partie des motivations qui permettent de le poursuivre.**
 
@@ -1018,7 +1048,7 @@ La discussion épistémologique de Cyril Jayet conduit à demander ce qui reste 
 **Que peut-on sauver d’un sondage imparfait ?** Touzet (2025) permet de situer les compromis professionnels en amont de la réponse. La question épistémologique posée par Jayet (2017) appelle une conclusion proportionnée. Une série peut renseigner sur la variation des réponses à formulation constante sans révéler une opinion collective préexistante sur tous les sujets.
 
 > [!METHODE]
-> Si 45 personnes sur 100 approuvent, 35 refusent et 20 s’abstiennent, l’accord dépasse 56 % des seuls avis exprimés. Présenter les deux bases de calcul, puis demander quelle population le commentaire prétend décrire. Ces effectifs illustrent la méthode.
+> Si 45 personnes sur 100 approuvent, 35 refusent et 20 s’abstiennent, l’accord vaut 45 % parmi les 100 personnes interrogées et 56,25 % parmi les 80 ayant exprimé un avis. Demander ensuite quelle population le commentaire prétend décrire. Ces effectifs illustrent la méthode.
 
 ### Q42
 
@@ -1055,7 +1085,9 @@ Ugo Palheta interroge le décalage entre espoirs scolaires et débouchés des fi
 
 Nathalie Oria et Jérôme Camus proposent d’analyser le premier enfant comme un rite d’institution. Une annonce, les visites de proches et les formalités d’enregistrement peuvent donner publiquement un nouveau statut. Les enfants deviennent parents, leurs parents deviennent grands-parents. Les attentes relatives à la disponibilité et au partage du travail domestique s’en trouvent redéfinies.
 
-L’étude de Mérylis Darius et Jean-Hughes Déchaux de 2017 sur les familles homoparentales féminines éclaire les médiations de la conception. Accès à des services reproductifs, moyens économiques, déplacements et reconnaissance de la mère qui ne porte pas l’enfant sont des dimensions distinctes. Les conditions françaises de l’enquête précèdent l’ouverture de l’assistance médicale à la procréation aux couples de femmes en 2021.
+L’étude de Mérylis Darius et Jean-Hughes Déchaux de 2017 sur les familles homoparentales féminines éclaire les médiations de la conception. Les banques de sperme valorisent la possibilité de sélectionner certaines caractéristiques du donneur. Dans les couples enquêtés, la reconnaissance des deux mères à statut égal importe davantage que le choix de traits génétiques. [Article de Darius et Déchaux](https://shs.cairn.info/revue-ethnologie-francaise-2017-3-page-425?lang=fr).
+
+Les conditions françaises de l’enquête précèdent l’ouverture de l’assistance médicale à la procréation aux couples de femmes en 2021.
 
 **Avoir un enfant engage donc la parenté entière et des institutions qui répartissent inégalement les possibilités de concevoir, de faire reconnaître et d’exercer un rôle parental.**
 
@@ -1103,7 +1135,7 @@ Pourquoi attribuer à une personne un pouvoir extraordinaire si cette qualité c
 
 Dans *Le Prophète rouge*, Julie Pagis associe révolution, charisme et domination. L’échelle du groupe permet d’interroger la manière dont des membres relaient une parole, donnent sens aux épreuves et rendent coûteuse la contestation de celui qu’ils reconnaissent. La croyance est soutenue par les relations entre fidèles aussi bien que par la relation au dirigeant.
 
-Baptiste Coulmont propose une analyse structurale des prétentions au charisme. Sur une affiche, la taille des noms et les associations répétées entre intervenants donnent à voir des hiérarchies de présentation. Une place centrale peut procurer une visibilité qui appelle de nouvelles invitations. Elle ne prouve cependant pas à elle seule que le public obéit.
+Baptiste Coulmont propose une analyse structurale des prétentions au charisme. Sur une affiche, la taille des noms et les associations répétées entre intervenants donnent à voir des hiérarchies de présentation. Une place centrale peut procurer une visibilité qui appelle de nouvelles invitations. Dans son corpus d’affiches d’églises évangéliques et pentecôtistes africaines en région parisienne, les invitations répétées témoignent aussi d’une reconnaissance entre pairs. Cette reconnaissance ne suffit pas à établir que le public obéit. [Baptiste Coulmont, résumé de l’article](https://signal.sciencespo-lyon.fr/article/362022/Tenir-le-haut-de-l-affiche-analyse-structurale-des-pretentions-au-charisme).
 
 **Repenser le charisme consiste à expliquer la production collective d’une singularité et à distinguer l’affichage d’une prétention, sa reconnaissance et ses effets de domination.**
 
@@ -1114,11 +1146,11 @@ Baptiste Coulmont propose une analyse structurale des prétentions au charisme. 
 
 ## Allemand
 
-Die sechs Beiträge werden durch ihre Überschriften vorgestellt. Die folgenden Kommentare untersuchen deren Wortwahl und den jeweiligen Streitpunkt.
+Die Kommentare untersuchen die Wortwahl der Überschriften und beziehen nach Möglichkeit die veröffentlichten Beiträge ein.
 
 **Rappel de cours.** Dans un titre allemand, rétablir les articles et les verbes omis avant de traduire. Dans un composé, le dernier élément porte le sens principal. Le discours indirect, par exemple *Söder erklärt, man sei bereit*, marque la distance entre l’annonce et le commentaire.
 
-Pour les cinq langues, les références et les dates sont celles du fascicule. À l’oral, relever d’abord le mot qui oriente le jugement, formuler l’enjeu dans la langue du texte et défendre une réponse. Il faudrait l’extrait pour restituer les étapes de l’argumentation de l’auteur.
+Les titres suivent le fascicule. Les écarts de référence et de date établis à partir des publications originales sont signalés. À l’oral d’allemand, relever les étapes de l’argumentation et les mots qui orientent le jugement. Relier ces indices à la ligne éditoriale et à l’actualité germanophone. [Rapport du jury, p. 16–19](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=16).
 
 ### Q46
 
@@ -1132,6 +1164,8 @@ Pour les cinq langues, les références et les dates sont celles du fascicule. �
 #### Solution
 
 Wer soll Chemnitz mit anderen Augen sehen? Das Verb „anstreben“ lässt offen, ob der gewünschte Wandel gelingt. Als Europäische Kulturhauptstadt 2025 kann die sächsische Stadt ihre Industriegeschichte, ihre Kunst und ihre Nachbarschaften einem neuen Publikum zeigen.
+
+Köhler erläutert das Motto *C the Unseen*. Ein Garagenprojekt greift die Alltagsgeschichte der DDR auf. Ein geplantes Dokumentationszentrum soll an den Terror des NSU erinnern. Beide Projekte zeigen, wie das Kulturprogramm lokale Erfahrungen und politische Konflikte sichtbar machen will. [Deutschlandfunk Kultur](https://www.deutschlandfunkkultur.de/kulturhauptstadt-europas-chemnitz-c-the-unseen-100.html).
 
 Der Ruf einer Stadt entsteht jedoch auch durch politische Konflikte. Die rechtsextremen Ausschreitungen von 2018 prägen die öffentliche Erinnerung. Wer nur für ein Wochenende kommt, nimmt vielleicht eine Ausstellung wahr. Wer dort lebt, beurteilt die Stadt auch danach, wer sich im öffentlichen Raum willkommen fühlt.
 
@@ -1153,6 +1187,8 @@ Der Ruf einer Stadt entsteht jedoch auch durch politische Konflikte. Die rechtse
 
 Wie lässt sich eine langfristige Aufgabe finanzieren, wenn der Haushalt jährlich beschlossen wird? Die Schuldenbremse begrenzt die strukturelle Neuverschuldung. Ein Sondervermögen bündelt Mittel für einen bestimmten Zweck. Ob dafür zusätzliche Kredite möglich sind, hängt von den jeweiligen Regeln ab.
 
+In der *taz* lautet der Titel *Schuldenbremse und Sondervermögen* mit einem getrennten Zusatz zu den langfristigen Verteidigungsinvestitionen. Dullien befürwortet höhere Verteidigungsausgaben und für eine Übergangszeit zusätzliche Kredite. Zugleich will er Investitionen etwa in Verkehrswege und Schulen sichern, weil sie langfristig die Wirtschaftsleistung stärken. Dauerhafte Mehrausgaben werfen für ihn die Frage nach ihrer Verteilung auf. [taz, 16. März 2025](https://taz.de/Schuldenbremse-und-Sondervermoegen/!6072532/).
+
 Für Investitionen mit langer Nutzungsdauer spricht, dass auch spätere Generationen von ihnen profitieren können. Zugleich binden Zinszahlungen und laufende Ausgaben künftige Haushalte. Ein zeitlich begrenzter Fonds löst dieses Problem nur für einen Teil der Ausgaben.
 
 **Die entscheidende Frage lautet deshalb, welche Verpflichtungen nach Ablauf des Fonds bleiben und wie das Parlament sie kontrolliert.** Das Wort „langfristig“ verlangt eine Rechnung, die über das erste Haushaltsjahr hinausgeht.
@@ -1173,7 +1209,7 @@ Für Investitionen mit langer Nutzungsdauer spricht, dass auch spätere Generati
 
 Mit dem Wort „Irrweg“ legt die Überschrift bereits ein Urteil über Friedrich Merz nahe. Aber welches Ziel soll die Migrationspolitik erreichen? Wer allein die Zahl der Ankünfte betrachtet, bewertet eine Maßnahme anders als eine Gemeinde, die Wohnungen, Schulplätze und Arbeitskräfte braucht.
 
-Ein Betrieb kann offene Stellen haben, während Zugewanderte lange auf die Anerkennung ihrer Abschlüsse warten. Schnellere Verfahren könnten beiden Seiten helfen. Der Zugang zum Arbeitsmarkt und der Anspruch auf Schutz folgen dabei unterschiedlichen Kriterien. Auch eine wirtschaftlich wenig gefragte Person kann Schutz benötigen.
+Fratzscher kritisiert, dass die Bundesregierung nach einer Berliner Gerichtsentscheidung zu einem Einzelfall grundsätzlich an der Zurückweisung von Asylsuchenden festhalten will. Er verbindet Einwände zum Rechtsstaat, zur europäischen Zusammenarbeit und zum Fachkräftebedarf. Für Schutzsuchende, die bereits im Land leben, befürwortet er bessere Integrationsmöglichkeiten wie eine schnellere Anerkennung von Qualifikationen. Der Zugang zum Arbeitsmarkt und der Anspruch auf Schutz folgen dabei unterschiedlichen Kriterien. [Die Zeit, 6. Juni 2025](https://www.zeit.de/wirtschaft/2025-06/zurueckweisungen-grenze-migrationspolitik-friedrich-merz-alexander-dobrindt).
 
 **Eine überzeugende Kritik müsste zeigen, an welchem Ziel eine konkrete Entscheidung scheitert und welche Folgen sie für Betroffene und Gemeinden hat.** Das Adjektiv „gefährlich“ macht diese Begründung besonders wichtig.
 
@@ -1191,11 +1227,11 @@ Ein Betrieb kann offene Stellen haben, während Zugewanderte lange auf die Anerk
 
 #### Solution
 
-Kann ein Bundesland mit einer einzigen Einladung im internationalen Wettbewerb um Forschende gewinnen? „Wir nehmen jeden aus Harvard“ klingt zugleich großzügig und ehrgeizig. Markus Söder spricht als bayerischer Politiker. Die Formulierung lässt den Unterschied zwischen einem politischen Versprechen und der Entscheidung einer Hochschule verschwinden.
+Was kann ein Bundesland im Streit um den Zugang internationaler Studierender zu Harvard anbieten? „Wir nehmen jeden aus Harvard“ klingt zugleich großzügig und ehrgeizig. Markus Söder spricht als bayerischer Politiker. Die Formulierung lässt den Unterschied zwischen einem politischen Versprechen und der Entscheidung einer Hochschule verschwinden.
 
-Ein Wechsel nach Bayern setzt passende Stellen, verlässliche Finanzierung und die Möglichkeit voraus, eine Forschungsgruppe weiterzuführen. Auch Angehörige müssen einen Umzug organisieren können. Der Name Harvard verleiht dem Angebot Aufmerksamkeit. Er wirft zugleich die Frage auf, welche Chancen Forschende ohne berühmte Herkunftsuniversität erhalten.
+Am Tag nach der Konferenz schlug Söder öffentlich vor, in Bayern einen Campus für betroffene Studierende einzurichten. Ob eine solche Initiative trägt, hängt von Studienplätzen, Finanzierung und der Zusammenarbeit der Hochschulen ab. Der Name Harvard verschafft ihr Aufmerksamkeit und wirft die Frage auf, welche Chancen Studierende anderer Hochschulen erhalten. [n-tv, 5. Juni 2025](https://www.n-tv.de/der_tag/Soeder-will-Harvard-Exilcampus-in-Bayern-article25815057.html).
 
-**Wie attraktiv ein Wissenschaftsstandort ist, zeigt sich an der Freiheit und Verlässlichkeit der Arbeit, die er vielen Forschenden bietet.** Die zugespitzte Einladung allein schafft diese Bedingungen noch nicht.
+**Wie attraktiv ein Wissenschaftsstandort ist, zeigt sich an den Bedingungen, die er Studierenden und Forschenden dauerhaft bietet.** Die zugespitzte Einladung allein schafft diese Bedingungen noch nicht.
 
 > [!PIEGE]
 > Dans *noch was drauflegen*, *was* est une réduction familière de *etwas*. La promesse de surenchère ne donne aucun montant. La double attribution à la conférence puis à Söder doit rester audible dans la reformulation.
@@ -1204,7 +1240,7 @@ Ein Wechsel nach Bayern setzt passende Stellen, verlässliche Finanzierung und d
 
 **„Neues Verfassungsschutz-Gutachten. Warum die gesamte AfD als ‚gesichert rechtsextremistisch‘ gilt“**
 
-*Süddeutsche Zeitung* · Markus Balser, Roland Preuß · 02/02/2025
+*Süddeutsche Zeitung* · Markus Balser, Roland Preuß · 02/05/2025 (la notice indique 02/02/2025)
 
 > [!INDICATION]
 > Repérer le changement de portée introduit par *gesamte* et identifier l’institution à laquelle renvoie le titre.
@@ -1213,9 +1249,11 @@ Ein Wechsel nach Bayern setzt passende Stellen, verlässliche Finanzierung und d
 
 Warum betont die Überschrift „die gesamte AfD“? Die Beurteilung einer Partei als Organisation erfordert einen anderen Nachweis als die Beurteilung einer einzelnen Äußerung. Entscheidend wäre, wie repräsentativ bestimmte Positionen für das Handeln und die Ziele der Partei sind.
 
+Balser und Preuß berichten am 2. Mai 2025, dass das Bundesamt die Bundespartei zuvor als Verdachtsfall geführt hatte. Als einen Grund für die damalige Neueinstufung nennen sie die ethnische Vorstellung von Zugehörigkeit, die das Amt der AfD zuschrieb. [Süddeutsche Zeitung, 2. Mai 2025](https://www.sueddeutsche.de/politik/afd-verfassungsschutz-gutachten-gesichert-rechtsextrem-gruende-li.3245705).
+
 Der Ausdruck „gesichert rechtsextremistisch“ verweist auf eine behördliche Bewertung. Ihre Begründung muss öffentlich diskutiert und rechtlich überprüft werden können. Ein Parteiverbot wäre eine eigene Entscheidung des Bundesverfassungsgerichts. Auch über die persönlichen Motive sämtlicher Wähler sagt die Einstufung wenig aus.
 
-**Die demokratische Streitfrage betrifft damit die Belege für ein Urteil über die Organisation und die Grenzen der Schlussfolgerungen, die man daraus ziehen darf.** Der Titel allein liefert diese Belege nicht.
+**Die demokratische Streitfrage betrifft damit die Belege für ein Urteil über die Organisation und die Grenzen der Schlussfolgerungen, die man daraus ziehen darf.**
 
 > [!PIEGE]
 > La date reproduite est celle imprimée dans la liste. On ne peut en déduire la date d’un acte administratif ou le contenu de l’expertise. *Als etwas gelten* rapporte une qualification et n’énonce pas en soi une interdiction.
@@ -1233,16 +1271,16 @@ Der Ausdruck „gesichert rechtsextremistisch“ verweist auf eine behördliche 
 
 Ist „Hurra“ hier ein Ausdruck der Freude? Der Ausruf neben dem nüchternen Wort „Verteidigungsbudget“ macht eine ironische Lesart plausibel. „Wieder“ ruft die Geschichte der deutschen Wiederbewaffnung auf. Das „wir“ stellt eine Einigkeit her, über die gerade gestritten wird.
 
-Seit dem russischen Angriff auf die Ukraine 2022 hat die Frage nach staatlichen Prioritäten in Deutschland an Dringlichkeit gewonnen. Wer höhere Ausgaben befürwortet, kann auf gemeinsame europäische Verpflichtungen verweisen. Wer sie kritisiert, kann nach den Folgen für andere öffentliche Aufgaben fragen.
+Trojanow stellt der Aufmerksamkeit für einen möglichen Angriff auf die NATO die Klimakrise gegenüber. Er verweist auf bereits bewilligte Verteidigungsausgaben und fragt, wer für die beklagten Mängel Verantwortung trägt. Mit Eisenhower lenkt er den Blick auf die Interessen, die bei der Aufrüstung mitwirken. [taz, 12. März 2025](https://taz.de/Debatte-um-Verteidigungsbudget/!6071623/).
 
-**Die Pointe der Überschrift liegt darin, den Ton der Zustimmung selbst zum Gegenstand der Debatte zu machen.** Wie weit die Kritik reicht, wäre am Wortlaut des Beitrags zu prüfen.
+**Die Pointe der Überschrift liegt darin, den Ton der Zustimmung selbst zum Gegenstand der Debatte zu machen.**
 
 > [!METHODE]
 > Rapprocher *wieder* de la notion historique de *Wiederbewaffnung*. Distinguer une critique du ton triomphal d’un rejet de toute dépense. Chercher dans l’extrait les changements de registre qui permettraient de préciser la cible de l’ironie.
 
 ## Anglais
 
-The 46 headlines range from polling and working lives to the politics of memory. Each comment explores what the wording invites the reader to believe and what evidence would test that reading.
+The 46 entries range from polling and working lives to the politics of memory. The jury expects a twenty-minute presentation followed by ten minutes of discussion. First spend about eight minutes summarising the assigned text, including its context, structure and point of view. Then develop a separate argument in two or three parts. Choose a short passage of several lines, give the line numbers, read it aloud and explain what it contributes to your argument. The summaries below refer to the published articles where cited. The exact passage and its numbering depend on the handout. [Rapport du jury, p. 20–24](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=20).
 
 **Rappel de cours.** *May* et *might* laissent une possibilité ouverte. *Would* peut signaler une simulation. *Fear*, *warn* et *tell* invitent à identifier la source du propos. Pour reformuler prudemment, employer *The headline suggests…* puis *One way to test that claim would be…*.
 
@@ -1261,7 +1299,9 @@ Un cas concret vaut souvent mieux qu’un long préambule. Pour les titres chiff
 
 What would count as failure? A poll estimates support among a particular group at a particular time. Calling an election also requires a model of turnout and, in the United States, an assessment of individual states.
 
-A survey might give a candidate a one-point lead in a closely divided state. A narrow victory for the other candidate would produce a dramatic change on an electoral map even if the estimate was fairly close. A more troubling pattern would be repeated errors in the same direction across states, perhaps because some voters were harder to reach.
+Natalie Sherman contrasts national polls, which again tended to underestimate Trump, with battleground-state polls that were generally close to the results despite his sweep of those states. She treats underestimation and a narrow race as compatible. [BBC News, 7 November 2024](https://www.bbc.com/news/articles/cj4ve004llxo).
+
+For instance, a survey might give a candidate a one-point lead in a closely divided state. A narrow victory for the other candidate would produce a dramatic change on an electoral map even if the estimate was fairly close. A more troubling pattern would be repeated errors in the same direction across states, perhaps because some voters were harder to reach.
 
 **I would judge the polls by the size and direction of their errors, and judge the coverage by how honestly it conveyed uncertainty.**
 
@@ -1271,21 +1311,21 @@ A survey might give a candidate a one-point lead in a closely divided state. A n
 
 **“Numbers are down – but Starmer will still struggle to win on immigration”**
 
-*BBC News* · Alan Little · 22/05/2025
+*BBC News* · Allan Little · 22/05/2025 (la notice indique Alan)
 
 > [!INDICATION]
 > Que signifie *win* appliqué à un enjeu de politique intérieure ? Examiner la concession introduite par *but*.
 
 #### Solution
 
-Why might lower figures bring Keir Starmer little political credit? The headline leaves the precise measure open. Net migration subtracts departures from arrivals. It can fall because more people leave, even as a highly visible type of arrival increases.
+Why might lower figures bring Keir Starmer little political credit? Allan Little reports the provisional estimate available in May 2025: UK net migration fell from 860,000 in 2023 to 431,000 in 2024. He links Starmer’s difficulty in claiming credit to earlier policy changes and to the political salience of irregular arrivals. Net migration subtracts departures from arrivals. One route can grow even as the overall balance falls. [BBC News, 22 May 2025](https://www.bbc.com/news/articles/cyvmmldmvq4o).
 
 People may judge policy through their experience of finding housing or getting a school place. Those pressures also depend on decisions made years earlier. New national figures may take a long time to change local conditions. And voters may credit a previous government for measures whose effects were delayed.
 
 **Winning trust requires explaining which flows changed, why they changed and what residents can reasonably expect to notice.** A falling total answers only the first part of that question.
 
 > [!PIEGE]
-> Ne pas traduire *numbers are down* par la baisse d’une série nommée sans indication supplémentaire. *To win on an issue* désigne le bénéfice politique tiré d’une question. Le chiffre et le crédit revendiqué n’ont pas forcément la même temporalité.
+> Rattacher *numbers are down* au solde migratoire que l’article chiffre. Identifier la date de l’estimation et distinguer solde, entrées et sorties. *To win on an issue* désigne le bénéfice politique tiré d’une question. Le chiffre et le crédit revendiqué n’ont pas forcément la même temporalité.
 
 ### Q54
 
@@ -1299,6 +1339,8 @@ People may judge policy through their experience of finding housing or getting a
 #### Solution
 
 Why open a discussion of an industry with a single month of abstinence? Dry January offers a familiar story about personal resolutions. The informal expression “big booze” shifts attention to the power of large companies and the way they are portrayed.
+
+Felsted places Dry January alongside longer-term changes in drinking habits and pressures such as prospective tariffs. She discusses the potential for low- and no-alcohol drinks, which still represent a small market. [Bloomberg Opinion, repris par le *Las Vegas Sun*](https://lasvegassun.com/news/2025/feb/22/dry-january-is-the-least-of-big-boozes-problems/).
 
 A recurring dip in January would be a seasonal pattern. A lasting change in the social meaning of drinking would be different. For instance, people may feel less obliged to explain why they decline a drink. To distinguish the two stories, we would need evidence across several years and age groups, beyond campaign publicity.
 
@@ -1320,6 +1362,8 @@ A recurring dip in January would be a seasonal pattern. A lasting change in the 
 
 If the person who goes home remembers nothing about work, has that person achieved work-life balance? The fictional separation of memories in *Severance* makes a familiar ideal strangely unsettling.
 
+Humphries contrasts Lumon’s employees, who sort numbers without knowing their purpose, with a data-centre worker in Toronto who learned that her servers supported remote schooling. Her experience helps explain why the meaning of work matters alongside the ability to leave it behind. [Christian Science Monitor, 20 February 2025](https://www.csmonitor.com/Arts-Culture/TV/2025/0220/severance-workplace-adam-scott).
+
 The employee outside the office appears free of work worries. Yet the self who experiences each shift has no memory of leisure and little opportunity to question the arrangement. This matters outside fiction too. A worker can silence a phone in the evening and still have no say over tomorrow’s schedule.
 
 **The series invites us to measure balance by the control people have over their time and by their power to question working conditions.** Simply drawing a sharper boundary leaves that issue unresolved.
@@ -1340,9 +1384,11 @@ The employee outside the office appears free of work worries. Yet the self who e
 
 How American would a “Made in the USA” iPhone be? Assembling imported components in the United States and manufacturing every component there are very different assumptions.
 
+Leswing quotes two estimates. Wamsi Mohan of Bank of America estimates that labour costs alone could raise a 1,199-dollar iPhone to about 1,500 dollars. Dan Ives of Wedbush gives a higher estimate, about 3,500 dollars, for a US-made iPhone. The spread highlights the importance of assumptions about labour and the supply chain. [CNBC, 11 April 2025](https://www.cnbc.com/2025/04/11/heres-how-much-a-made-in-the-usa-iphone-would-cost.html).
+
 Moving final assembly would change labour and transport costs. Rebuilding an entire supplier network would also require specialised equipment, training and time. The initial cost per phone could be high while factories operated below capacity. Even a reliable production estimate would leave the retail price uncertain, since producers and distributors could absorb part of the change in their margins.
 
-**Any persuasive price tag needs a specified production process, a time horizon and an account of who bears the extra cost.** The headline supplies no amount.
+**Any persuasive price tag needs a specified production process, a time horizon and an account of who bears the extra cost.**
 
 **Rappel de cours.** Un coût fixe par unité baisse quand la production augmente à équipement donné. Distinguer *assembly*, *manufacturing cost* et *retail price*. Pour développer un scénario, employer *If assembly moved…, costs would…*.
 
@@ -1358,6 +1404,8 @@ Moving final assembly would change labour and transport costs. Rebuilding an ent
 #### Solution
 
 Can one decision undo a president’s entire record? Joe Biden’s December 2024 pardon of his son Hunter raises a conflict between loyalty to a family member and the expectation that public power be exercised impartially.
+
+Huppke argues that the pardon broke Biden’s repeated pledge and weakened his supporters’ ability to demand accountability from the incoming administration. Biden defended the decision on the grounds that his son had been treated selectively. The dispute concerns both equal treatment and presidential credibility. [Chronique de Rex Huppke, reprise par Yahoo](https://www.yahoo.com/news/selfishly-pardoning-son-hunter-joe-154520649.html).
 
 “Selfishly” makes a claim about motive. “Flat-out destroyed” makes an even larger claim about historical memory. A parent might believe a relative has been unfairly treated. Citizens can still ask whether a stranger in the same position would have received the same consideration. The pardon may damage trust even if other parts of the presidency retain their significance.
 
@@ -1379,6 +1427,8 @@ Can one decision undo a president’s entire record? Joe Biden’s December 2024
 
 Why does a local transport story read like a countdown? The reference to midnight turns a possible regulatory change into a sudden break in everyday life. Yet “fear” and the quotation marks around “hundreds” tell us whose expectations are being reported.
 
+In Greater Manchester, the end-of-2025 deadline concerned vehicle emissions standards. The cost and timing of replacing older taxis help explain drivers’ concerns. [Contexte du projet présenté par Transport for Greater Manchester](https://news.tfgm.com/press-releases/69306adb-4e65-415f-bf1e-7fd61af893a2/mayor-of-greater-manchester-calls-for-fix-to-england-s-broken-taxi-licensing-system).
+
 A common deadline can have unequal effects. A driver who has just bought a vehicle may face very different choices from a large fleet operator. Night workers could also be affected if fewer taxis were available when buses were scarce. An assessment would need the actual rule, the number of vehicles covered and any transition arrangements.
 
 **The immediate news is the drivers’ concern. The effect on Manchester’s transport system remains a question for evidence.**
@@ -1399,6 +1449,8 @@ A common deadline can have unequal effects. A driver who has just bought a vehic
 
 What does it mean for a country to deserve a president? The headline moves from “America” to “we”, drawing the reader into a moral judgment about the election. The verb can express pride as easily as blame.
 
+In the publicly quoted passage, Bernsten argues that Americans’ appetite for outrage rewarded Trump with media attention. His “we” thus includes news audiences and their habits of attention as well as voters. [Extrait présenté par RealClearPolitics](https://www.realclearpolitics.com/2024/12/30/america_gets_the_president_we_deserve_638183.html).
+
 Elections do tell us something about what voters reward and what parties make possible. But citizens differ in their choices, some cannot vote, and a presidential election aggregates votes through state contests. People who opposed the winner still live with the outcome. Treating them all as equally responsible would erase those distinctions.
 
 **The collective pronoun works best as an invitation to examine shared institutions and individual responsibilities. It is much less convincing as a judgment on every American.**
@@ -1413,18 +1465,18 @@ Elections do tell us something about what voters reward and what parties make po
 *The Atlantic* · Rose Horowitch · 20/02/2025
 
 > [!INDICATION]
-> Étudier ce que promet l’article défini dans *the secret*. Quel complément manque pour identifier l’information ?
+> Étudier ce que promet l’article défini dans *the secret*, puis repérer les deux mesures de prix qui donnent son sens au titre.
 
 #### Solution
 
 Who gets to make an informed decision about college? The headline creates curiosity by withholding the very information it says colleges should disclose. It also presumes that the institutions know something their audience has a right to know.
 
-Consider the difference between an advertised tuition fee and the amount a family pays after aid. Access to that information can determine who even thinks of applying. This is an illustration of the stakes of disclosure. The headline gives no way of identifying the particular secret at issue. And publishing individual records could conflict with legitimate privacy concerns.
+Horowitch contrasts rising advertised college costs with the lower amounts families often pay after financial aid. She reports a decline in average net costs over the previous decade and argues that the headline prices can deter students who would qualify for substantial aid. The gap between perception and what students actually pay drives her argument for clearer information. [The Atlantic, 20 February 2025](https://www.theatlantic.com/ideas/archive/2025/02/college-cheaper-sticker-price/681742/).
 
 **A good test for disclosure is whether comparable information would change an applicant’s choices while protecting individuals.**
 
 > [!PIEGE]
-> Ne pas identifier le « secret » aux frais d’inscription. Passer explicitement à l’exemple personnel par *Consider…* puis revenir à la revendication exprimée par *should*. Il faudrait le passage pour nommer la donnée en cause.
+> Distinguer *sticker price*, le montant affiché, et *net price*, le montant après aides. La baisse d’un prix net moyen ne décrit pas l’évolution des frais de chaque étudiant.
 
 ### Q61
 
@@ -1438,6 +1490,8 @@ Consider the difference between an advertised tuition fee and the amount a famil
 #### Solution
 
 Why borrow a British insult to describe the US economy? In Britain, the September 2022 mini-budget under Liz Truss became associated with a sharp loss of confidence in government policy. A risk premium is the extra return investors demand when they see greater uncertainty.
+
+Mason compares Trump’s April tariff reversal with Truss’s retreat after the 2022 mini-budget. He notes that US stocks and government bond prices both fell. Because investors often turn to government bonds when share prices fall, he reads the joint decline as a possible sign of lost confidence. [The Atlantic, 12 April 2025](https://www.theatlantic.com/economy/archive/2025/04/trump-truss-moron-premium/682421/).
 
 The analogy suggests that unpredictable decisions can make borrowing more expensive. But higher borrowing costs can also reflect inflation expectations and changes in monetary policy. The international role of the dollar further complicates a direct comparison. One would need to compare movements around specific announcements with changes in other markets.
 
@@ -1458,7 +1512,7 @@ The analogy suggests that unpredictable decisions can make borrowing more expens
 
 Why might this voter feel expected to explain a vote for Donald Trump? The headline draws its force from an assumed conflict between Mexican American identity and a particular political choice.
 
-That expectation treats ancestry as a shortcut to voting behaviour. Two people with similar family histories may assign different weights to wages, religion, immigration or local business conditions. The first person matters because it gives a voter the authority to explain an individual decision. The title stops just before that explanation. We cannot select any one of those possible motives on the writer’s behalf.
+Peterson explains his vote partly by criticising what he sees as dismissive Democratic rhetoric and by arguing that Illinois leaders should give more attention to violent crime. He sets those concerns alongside his identity as a Mexican American and his family’s experience of immigration. The first person makes clear whose account of these priorities we are reading. [Tribune du *Chicago Tribune* reprise dans le *Houston Chronicle*](https://www.houstonchronicle.com/opinion/outlook/article/mexican-american-vote-trump-19916623.php).
 
 **One testimony can challenge a stereotype. Estimating how widespread a motive is would require hearing from a much broader range of voters.**
 
@@ -1498,6 +1552,8 @@ Even a public message may reach some audiences earlier than others. Calling reci
 
 Does a billion views add up to a billion informed people? The wording puts a large audience figure beside a claim about professional practice. Those are two separate measurements.
 
+Fincham uses Dylan Page’s TikTok videos to show how news influencers make existing reporting accessible. She contrasts their reach with a UNESCO survey in which about two-thirds of the digital creators surveyed reported that they did not check information rigorously. The survey concerns creators, whereas the count of views concerns traffic. [The Conversation, 10 December 2024](https://theconversation.com/news-influencers-are-racking-up-billions-of-views-and-not-checking-their-facts-244789).
+
 The same user may account for many views, including brief encounters with a clip. Checking whether a creator consulted original sources would require a second inquiry into how the clip was made. Speed and personal familiarity can help a creator explain complex events to a new audience. They can also reward the first striking account before anyone has time to check it.
 
 **I would assess the reliability of a news account by its evidence, visible corrections and willingness to distinguish reporting from interpretation.** Reach alone settles none of these questions.
@@ -1509,18 +1565,20 @@ The same user may account for many views, including brief encounters with a clip
 
 **“Why a ‘rip-off’ degree might be worth the money after all – research study”**
 
-*The Conversation* · Sean Prophy · 22/05/2025
+*The Conversation* · Sean Brophy · 22/05/2025 (la notice indique Prophy)
 
 > [!INDICATION]
-> Comparer le revenu des diplômés à deux références possibles. Laquelle décrit ce que ces mêmes personnes auraient gagné sans diplôme ?
+> Quels indicateurs Brophy étudie-t-il ? Quelles données faudrait-il ajouter pour mesurer un rendement financier causal ?
 
 #### Solution
 
 How can a degree described as a “rip-off” still be worthwhile? The quotation marks question a label, while “might” keeps the answer conditional.
 
-Ranking degrees by average graduate salaries can favour courses that already attract students with strong family connections. A course with modest starting salaries might make a substantial difference to students whose alternatives were poorly paid. A fair comparison would include tuition, earnings forgone during study and the time over which benefits accrue. It should also leave room for the value of work that graduates find meaningful.
+Brophy analyses survey responses from over 67,500 UK graduates, fifteen months after graduation. He compares whether respondents find their work meaningful, see it fitting their plans and use skills gained at university. Across subjects, 86 per cent report meaningful work. This challenges a ranking based only on pay. [The Conversation, 22 May 2025](https://theconversation.com/why-a-rip-off-degree-might-be-worth-the-money-after-all-research-study-255537).
 
-**The relevant question is what the degree changes for those who take it.** The title mentions research but supplies neither the sample nor an effect size.
+A separate estimate of financial returns would require a comparison with what the same students might have earned without the degree, as well as tuition and earnings forgone during study.
+
+**The study broadens the criteria for judging early careers. Its survey results leave the causal effect of a degree on earnings open.**
 
 **Rappel de cours.** Le coût d’opportunité comprend ce à quoi on renonce en étudiant. Le rendement causal dépend d’un contrefactuel. *Worth the money* peut aussi ouvrir une discussion sur les bénéfices qui ne se réduisent pas aux salaires.
 
@@ -1536,6 +1594,8 @@ Ranking degrees by average graduate salaries can favour courses that already att
 #### Solution
 
 What would make Reform UK historically unusual? A challenger can win votes, displace an established party in particular constituencies or force rivals to change their policies. Each is a different kind of threat.
+
+Farr points to Reform’s council and mayoral victories and its win in the Runcorn by-election. He argues that Reform appeals to some Labour voters through its position on benefits while giving Conservative voters a new option on the right. In a fragmented contest, this combination puts formerly safe seats in doubt. [The Conversation, repris par Inkl](https://www.inkl.com/news/reform-s-threat-to-the-mainstream-parties-is-unique-in-uk-political-history).
 
 Britain has seen striking challenges before. The SDP–Liberal Alliance attracted substantial support in 1983. UKIP later put pressure on the Conservatives over Europe. Under first past the post, support spread thinly across constituencies may yield few seats while changing who wins many local contests.
 
@@ -1574,14 +1634,16 @@ A rise from four to five would be 25 per cent. Without a starting figure or a pe
 
 #### Solution
 
-Who is expected to recognise “Nigel” immediately? In British politics in spring 2025, Nigel Farage is a plausible reading. The short title relies on that recognition, turning a first name into a political reference.
+Who is expected to recognise “Nigel” immediately? The first name refers to Nigel Farage. The published subtitle asks whether his better-organised Reform UK could displace the established right. [The Economist, 24 April 2025, édition en ligne](https://www.economist.com/britain/2025/04/24/nigel-farage-leads-a-movement-that-is-hungrier-and-better-organised).
+
+The short title relies on that recognition, turning a first name into a political reference.
 
 “World” could mean a circle of supporters or a way of seeing public affairs. These possibilities matter. A politician may have limited formal power and still influence the questions other parties feel compelled to answer. Equally, intense media coverage can make a narrow circle appear representative of the entire country.
 
 **The title captures the personalisation of politics. To measure influence, I would look for changes in rivals’ priorities as well as electoral support.**
 
 > [!PIEGE]
-> Le patronyme et le contenu de ce « monde » n’apparaissent pas dans le titre. Introduire le rapprochement par *a plausible reading* et vérifier dans l’extrait si le possessif indique un entourage, une vision ou une emprise.
+> Le titre imprimé s’appuie sur un prénom. La notice en ligne identifie Nigel Farage. Chercher dans l’extrait si le possessif indique surtout un entourage, une vision ou une emprise.
 
 ### Q69
 
@@ -1595,6 +1657,8 @@ Who is expected to recognise “Nigel” immediately? In British politics in spr
 #### Solution
 
 What does a broken window tell us about public life? As an image of neglect, it suggests that small signs of damage can change what residents expect of one another and of local authorities.
+
+The report treats potholes and damaged streets as signs of pressure on local budgets. Mandatory spending on services such as social care leaves councils less money for routine maintenance. The image therefore helps explain a choice about local spending. [The Economist, 1 May 2025, édition en ligne](https://www.economist.com/britain/2025/05/01/broken-windows-and-pockmarked-roads).
 
 Consider a park where broken benches remain unrepaired. People may stop spending time there, reducing informal encounters and weakening the constituency for maintenance. Yet low investment might explain both the visible damage and the declining use of the park. The image cannot by itself prove that minor disorder causes serious crime.
 
@@ -1616,9 +1680,11 @@ Consider a park where broken benches remain unrepaired. People may stop spending
 
 When people say they cannot speak freely, what consequence do they fear? “Free speech in Britain” covers several disputes that deserve separate treatment.
 
+The report opens with the arrest of two parents over emails and WhatsApp messages criticising their daughter’s school. It asks how police enforce laws on electronic communications and whether arrest is a proportionate response. [The Economist, 15 May 2025, édition en ligne](https://www.economist.com/britain/2025/05/15/britains-police-are-restricting-speech-in-worrying-ways).
+
 A public authority imposing a penalty, a university declining to host a speaker and an audience criticising a view all affect speech through different forms of power. An invitation decision can matter greatly if one institution controls most opportunities to reach the public. At the same time, vigorous disagreement gives other speakers a voice. One controversy cannot establish a national trend.
 
-**I would ask who sets the rules, how consistently they are applied and whether those excluded can challenge the decision.** The title leaves the writer’s own position open.
+**I would ask who sets the rules, how consistently they are applied and whether those excluded can challenge the decision.**
 
 > [!METHODE]
 > Le titre nominal ne contient aucun verbe d’opinion. Construire soi-même une question avec *To what extent…?* et distinguer *a restriction*, *a refusal to host* et *criticism*. Éviter d’importer le cadre constitutionnel américain.
@@ -1636,9 +1702,11 @@ A public authority imposing a penalty, a university declining to host a speaker 
 
 Why would a political column invoke a former prime minister by his first name? “Bring back Boris” sounds like a campaign slogan. Its rhythm and familiarity make nostalgia easy to share and potentially easy to parody.
 
+Bagehot treats the call for a return ironically. Some Conservatives hope Johnson could compete with Nigel Farage, while rival parties see their own advantages in his return. The column invokes René Girard’s idea of the scapegoat to suggest that bringing him back might expose him to a verdict he avoided when he left Parliament. [The Economist, repris par BizNews](https://www.biznews.com/global-citizen/economist-return-big-dog-boris-looms-fractured-tory).
+
 Boris Johnson’s 2019 election victory offers one reason for Conservatives to remember his appeal. His departure from office in 2022 raises a different question about trust and authority within his party. Restoring a familiar figure would hardly recreate the political circumstances of Brexit or guarantee a coalition of voters with the same priorities.
 
-**The slogan invites readers to treat a leadership problem as a matter of personality. Its appeal is itself revealing, whether the column ultimately endorses or mocks it.**
+**The slogan invites readers to treat a leadership problem as a matter of personality. Its ironic use points to the unresolved question of how the party would regain someone’s trust.**
 
 > [!PIEGE]
 > Un impératif peut citer un mot d’ordre, le détourner ou le défendre. Chercher dans la chronique un décalage entre le titre et la dernière phrase avant de fixer le ton. *Bagehot* figure comme signature dans la notice.
@@ -1656,7 +1724,9 @@ Boris Johnson’s 2019 election victory offers one reason for Conservatives to r
 
 How can the National Health Service inspire both pride and embarrassment? The journey implied by “from” and “to” turns a dispute over performance into a story about national identity.
 
-The NHS was established in 1948 under a Labour government. That history makes access to care particularly important to Labour’s public credibility. A person can defend the principle of care available according to need and be deeply frustrated by the wait for an appointment. To assess change, we would need comparable measures of waiting times, outcomes, staffing and demand across the relevant services.
+The article describes England’s hospital waiting list of around 7.4 million cases and treats Wes Streeting’s proposed ten-year plan as a test of Labour’s credibility. The NHS was established in 1948 under a Labour government. [The Economist, 29 May 2025, édition en ligne](https://www.economist.com/britain/2025/05/29/where-next-for-britains-broken-national-health-service).
+
+That history makes access to care particularly important to Labour’s public credibility. A person can defend the principle of care available according to need and be deeply frustrated by the wait for an appointment. To assess change, we would need comparable measures of waiting times, outcomes, staffing and demand across the relevant services.
 
 **Attachment to the founding promise can make disappointment sharper. The contrast in the headline is a political judgment that service data could help explain.**
 
@@ -1695,6 +1765,8 @@ A seasonal labour shortage during a harvest could reduce the amount of produce a
 
 Can a family meal ease the strain of a divisive election? In November 2024 the phrase “hardened hearts” gives political estrangement a moral and emotional meaning. “We all” invites each reader to take a first step.
 
+Fiala opens with the handshake between Joe Biden and Donald Trump at the White House on 13 November 2024. He uses the gesture to ask what public courtesy can accomplish when reconciliation remains limited. Drawing on Confucius, he treats Thanksgiving as an opportunity to practise habits of civility. [Texte publié sur le site d’Andrew Fiala](https://andrewfiala.com/gratitude-grace-and-the-biden-trump-handshake/).
+
 A shared meal can remind relatives of obligations that predate the campaign. Asking someone how a decision affected their life may reveal a concern hidden behind a party label. Yet the cost of reconciliation is seldom evenly shared. A guest personally targeted by hostile remarks has good reason to set a boundary.
 
 **The appeal is most convincing as a call to listen and take responsibility for one’s own conduct. Agreement or forgiveness cannot be demanded at the dinner table.**
@@ -1715,6 +1787,8 @@ A shared meal can remind relatives of obligations that predate the campaign. Ask
 
 What would count as atonement for slavery? The headline names an Anglican group, a project in Barbados and a commitment of seven million pounds. The sum is precise, whereas the moral verb “atone” opens a much harder question.
 
+Duncan identifies the Anglican missionary society USPG and its links to the Codrington estate. The project includes support for education and land ownership. A steering committee includes local and regional representatives, and David Comissiong distinguishes the initiative from wider reparations claims. [The Guardian, 6 September 2024](https://www.theguardian.com/world/article/2024/sep/06/anglican-church-mission-project-barbados-atone-slavery).
+
 In a Caribbean society shaped by plantation slavery, a religious institution’s acknowledgement can help bring its own history into public discussion. But the meaning of a project also depends on who sets its priorities, controls resources and judges outcomes. A programme designed by an outside institution could reproduce unequal authority even when it aims to address past wrongs.
 
 **Accountability to communities in Barbados is essential to any claim of repair. Announcing a budget establishes neither its distribution nor its effects.**
@@ -1733,7 +1807,7 @@ In a Caribbean society shaped by plantation slavery, a religious institution’s
 
 #### Solution
 
-Does the headline mean that nine out of ten jars sold in Britain contain fake honey? It says that 90 per cent of the samples examined failed an authenticity test. The size and selection of the sample are crucial.
+Does the headline mean that nine out of ten jars sold in Britain contain fake honey? The article reports that a DNA-based test flagged 24 of 25 retail jars, or 96 per cent. The five beekeeper samples passed. The rounded headline and the sampling method matter when interpreting this result. [The Guardian, 9 November 2024](https://www.theguardian.com/food/2024/nov/09/nine-in-ten-honey-samples-from-uk-retailers-fail-authenticity-test).
 
 If investigators deliberately chose unusually cheap products, they might uncover a serious problem while overestimating its frequency across shops. Test accuracy matters too. A disputed result might call for confirmation by another method. Even a confirmed irregularity would leave open where in the supply chain it arose and whether anyone acted deliberately.
 
@@ -1755,6 +1829,8 @@ If investigators deliberately chose unusually cheap products, they might uncover
 
 How would a worker recognise the beginning of a new era? In September 2024, a few months after Labour came to power, the choice between historic change and “no big deal” invited a verdict on a plan still to be tested.
 
+Writing from the TUC congress, Beckett discusses proposed curbs on exploitative zero-hours contracts and fire-and-rehire practices. The first proposal leaves open which zero-hours contracts would still be permitted. This helps explain the caution in the responses he reports. [The Guardian, 13 September 2024](https://www.theguardian.com/commentisfree/2024/sep/13/keir-starmer-workers-labour-tuc-conference).
+
 Take a worker who receives shifts at very short notice. Greater predictability could make childcare and study possible. Its practical value would depend on coverage, the cost of raising a complaint and the worker’s bargaining position. A reform might transform life in one sector while having little effect on employees with established protections.
 
 **The strongest test is whether people with the least control over their working lives can actually exercise new rights.** The headline offers no final balance sheet.
@@ -1775,6 +1851,8 @@ Take a worker who receives shifts at very short notice. Greater predictability c
 
 Who can silence a speaker without issuing a formal ban? The cancellation of an anti-racism campaigner’s London book events shows why freedom of expression also has a practical dimension. The passive headline leaves the actual decision-makers unnamed.
 
+Quinn identifies the author as Joe Mulhall. After a pub cancelled, Mulhall held an event at a venue whose location was kept private. The author draws a parallel with clandestine meetings described in his book on music and resistance to racism. [The Guardian, 23 November 2024](https://www.theguardian.com/politics/2024/nov/23/anti-racism-talks-cancelled-amid-threat-of-far-right).
+
 Organisers owe consideration to staff, readers and speakers. Cancelling a particular event can be understandable in the face of a threat. Yet repeated cancellations may give those making threats influence over whose ideas circulate. Smaller organisations may have fewer resources to reschedule or sustain public discussion.
 
 **The central issue is how to protect people while preserving their opportunity to speak and be heard.** The title records cancellations amid a threat, without establishing every step in that decision.
@@ -1789,18 +1867,18 @@ Organisers owe consideration to staff, readers and speakers. Cancelling a partic
 *The Guardian* · Daniel Kennedy · 16/04/2025
 
 > [!INDICATION]
-> Repérer dans *circle* et *battle* le glissement du spectacle sportif vers un enjeu de représentation politique.
+> Repérer comment la scène du championnat universitaire articule compétition sportive, visibilité médiatique et représentation politique.
 
 #### Solution
 
-What can professional wrestling tell us about a presidential image? A wrestling audience recognises entrances, rivalries and extravagant claims. Participants can understand that a performance is staged and still invest strong emotions in its outcome.
+Daniel Kennedy opens at the NCAA men’s wrestling championships, where the broadcast cut away from champion Carter Starocci to show Donald Trump. The author, a former college wrestler, uses the scene to ask why presidential attention appealed to many people in a sport that rarely gets national coverage. [The Guardian, 16 April 2025](https://www.theguardian.com/sport/2025/apr/16/donald-trump-wrestling-masculinity).
 
-Seen in that light, Donald Trump’s public persona raises questions about what counts as authority. A display of defiance can be read as strength by some viewers and as a failure of self-control by others. Each response draws on an idea of how a man in public life ought to behave. Neither response belongs to all men.
+Kennedy contrasts the obligation to accept defeat in competitive wrestling with Trump’s refusal to concede the 2020 election. Trump nonetheless offers the sport recognition. These two observations explain why the author takes the welcome seriously while questioning the kind of authority it celebrates.
 
-**The “battle” concerns competing definitions of masculinity. The analogy helps explain a political performance, but audience research would be needed to establish its electoral effect.**
+**The “battle” concerns rival models of masculinity. Kennedy sets the discipline he learned as a wrestler against a public performance of strength and asks why the second model also appeals to wrestlers.**
 
 > [!METHODE]
-> En anglais américain, *professional wrestling* désigne ici le spectacle du catch. Distinguer le rôle joué, le sens que lui donne le spectateur et le comportement politique éventuel. Le passage de l’un à l’autre demande une preuve.
+> Distinguer *collegiate wrestling*, la lutte sportive pratiquée dans les universités, et *professional wrestling*, souvent employé pour le catch scénarisé. Suivre les valeurs que l’auteur attribue à sa propre pratique de la lutte.
 
 ### Q80
 
@@ -1814,6 +1892,8 @@ Seen in that light, Donald Trump’s public persona raises questions about what 
 #### Solution
 
 When does calling a politician by her first name signal affection, and when does it cost her authority? “Kamala” can express familiarity, make a candidate distinctive or echo a campaign’s own branding.
+
+Bink refers to a study by Stav Atir and Melissa Ferguson. Across several professional settings, people were more than twice as likely to refer to a man by surname alone as to a woman. The comparison supports a broader pattern and leaves any individual speaker’s motive open. [Étude d’Atir et Ferguson, 2018](https://pubmed.ncbi.nlm.nih.gov/29941572/).
 
 The same choice may sound patronising if a journalist routinely grants men surnames and titles while presenting women as personal acquaintances. Context matters. Supporters at a rally, opponents in a debate and broadcasters introducing candidates have different reasons for choosing a name. In the 2024 campaign, the contrast between “Kamala” and “Trump” provides a question to investigate.
 
@@ -1854,6 +1934,8 @@ The effects could extend beyond one lifetime. A degree might raise earnings, whi
 
 What exactly would a manufacturing comeback restore? Political promises often combine national production, secure jobs and the fortunes of particular towns. These goals can move in different directions.
 
+Stewart recalls the closure of a Champion plant in his hometown. He links his doubts about a factory-led jobs revival to automation and the rise of services. He argues for training workers to take on technology-enabled service jobs in the United States. [The Hill, repris par AOL](https://www.aol.com/opinion-sorry-manufacturing-isn-t-123000028.html).
+
 An automated factory can produce more goods with fewer workers. Even when it hires, the skills required may differ from those of former employees. The local impact also depends on whether the plant buys from neighbouring firms and whether its wages sustain nearby shops and services. A productive industry can therefore coexist with insecurity in the communities expected to benefit.
 
 **Industrial recovery can contribute to regional prosperity, but job quality, training and connections with the local economy determine how widely the gains are shared.**
@@ -1874,6 +1956,8 @@ An automated factory can produce more goods with fewer workers. Even when it hir
 
 What does it mean to be ready for a climate hazard? “Disaster” conveys urgency, while the closing words attribute the warning to government advisers. Neither a date nor a probability appears in the title.
 
+Beament reports that the Climate Change Committee found good progress in plans and policies in only three of 46 areas and in delivery in none. A plan can be published while exposed homes, schools and hospitals still lack protection. [The Independent, 30 April 2025](https://www.independent.co.uk/climate-change/uk-climate-change-disaster-environment-floods-b2741564.html).
+
 Consider two places exposed to similarly heavy rain. The amount of housing on flood-prone land, the state of drainage and the resources available to residents can lead to very different losses. Counting published plans tells us little about whether improvements actually reached the most exposed areas. Cutting future emissions and adapting to risks already present also involve different measures of success.
 
 **Preparedness should be judged by changes in exposure and vulnerability, with particular attention to people who have the fewest resources to recover.**
@@ -1893,12 +1977,12 @@ Consider two places exposed to similarly heavy rain. The amount of housing on fl
 
 Can the pleasure of a shopping mall be brought home? The headline attaches the American dream, often associated with owning a house, to another staple of suburban life.
 
-A mall promises choice under one roof. A household might try to recreate that abundance through possessions, décor or the ability to shop from a screen. Yet part of the mall’s appeal has always been the chance to meet friends or spend time among strangers. Buying the same goods at home changes the experience. It also makes storage space and the work of maintaining possessions more important.
+Mester recalls how her father, who grew up with very little, stocked his guest room like a hotel and kept extra supplies of everyday goods. Having the stock at home gave him the security of using things already on hand. The essay connects that habit to an ideal of prosperity expressed through the objects people buy and keep. [Los Angeles Times, 23 November 2024](https://www.latimes.com/opinion/story/2024-11-23/shopping-purchases-prosperity).
 
-**The phrase captures a tension between private abundance and the shared experience that gives a place much of its attraction.** Its precise literal meaning would depend on the article.
+**Bringing the mall home expresses a desire for security and abundance. The essay asks what happens when that desire depends on continuously accumulating goods.**
 
 > [!METHODE]
-> Tester les lectures concrète et figurée de *bringing … home*. Distinguer la maison comme bien immobilier, *house*, et le foyer comme espace vécu, *home*. Les achats en ligne constituent ici une piste de commentaire.
+> Tester les lectures concrète et figurée de *bringing … home*. Distinguer la maison comme bien immobilier, *house*, et le foyer comme espace vécu, *home*. S’appuyer sur la description de la chambre d’amis pour expliquer la sécurité que procure l’abondance domestique.
 
 ### Q85
 
@@ -1912,6 +1996,8 @@ A mall promises choice under one roof. A household might try to recreate that ab
 #### Solution
 
 If destructive fires have a long history in California, what has changed? The word “cycle” asks us to look beyond the moment of destruction and examine what happens when people rebuild.
+
+Abcarian recalls the debate after the 1993 Old Topanga fire, when state senator Tom Hayden proposed tighter zoning in exposed areas or greater financial responsibility for local governments. That example gives historical depth to the question of where to rebuild and who should pay. [Los Angeles Times, 15 January 2025](https://www.latimes.com/opinion/story/2025-01-15/californias-long-cycle-of-fiery-destruction-and-reconstruction).
 
 A family may have powerful reasons to return, including work, neighbours and attachment to a place. Across a whole region, repeated reconstruction in exposed areas can reproduce vulnerability. Housing scarcity elsewhere may also narrow what seems like a free choice. A historical comparison would need to track where homes were built, how many people were exposed and how weather conditions changed.
 
@@ -1933,6 +2019,8 @@ A family may have powerful reasons to return, including work, neighbours and att
 
 What would justify alarm about Generation Z? The word “enough” assumes that the film industry underestimates a threat. But younger viewers may be changing where they watch stories, how they discover them or how much they are willing to pay.
 
+Faughnder cites a Deloitte survey in which 56 per cent of Gen Z respondents found social-media content more relevant than traditional entertainment, compared with 43 per cent of millennials. He argues that Hollywood competes for attention with online creators as well as other studios. [Los Angeles Times, 8 April 2025](https://www.latimes.com/entertainment-arts/business/newsletter/2025-04-08/why-hollywood-is-not-alarmed-enough-about-gen-z-the-wide-shot).
+
 Fewer cinema visits could reflect ticket prices and limited student budgets. A lasting preference for short online videos would have different implications. Comparing today’s teenagers with older adults cannot separate those possibilities. We would need to follow the same viewers as they grow older and compare them with earlier generations at similar ages.
 
 **The question is whether Hollywood is losing a temporary audience, a distribution channel or a durable place in cultural life.**
@@ -1951,6 +2039,8 @@ Fewer cinema visits could reflect ticket prices and limited student budgets. A l
 #### Solution
 
 When do a technology company’s interests diverge from those of its users? The repeated verb “protect” suggests that executives devote to themselves the care that users should receive.
+
+Muha opens with the presence of Mark Zuckerberg, Jeff Bezos and Sundar Pichai at Trump’s inauguration. The scene directs attention to the relationships between technology executives and political power. [Début de l’article répertorié sur Muck Rack](https://muckrack.com/tom-muha/articles).
 
 Take a platform that earns advertising revenue when people spend longer online. A feature that prolongs attention may look successful to the business even if users say they find it hard to disengage. Yet a serious loss of trust can also cost a firm its audience. The tension depends on which outcomes management rewards and how far ahead it looks.
 
@@ -1971,6 +2061,8 @@ Take a platform that earns advertising revenue when people spend longer online. 
 #### Solution
 
 Who gets blamed when economic expectations change suddenly? The headline has already chosen a description, “chaos”, and assigned ownership to Donald Trump. Its practical wording places the piece in the world of partisan commentary.
+
+Carville contrasts Trump’s promise to cut inflation as soon as he took office with his pursuit of tariffs. His argument is that the resulting uncertainty draws voters’ attention back to that promise. [Extrait de la tribune du *New York Times*](https://www.allsides.com/news/2025-04-14-0524/politics-james-carville-how-turn-trump-s-economic-chaos-against-him).
 
 A family facing higher bills may blame a president, businesses or events abroad. A policy announcement can affect expectations before it has much impact on prices. In the US tariff debate of spring 2025, those different time horizons made attribution particularly contentious. To assess responsibility, one would have to trace a particular measure through business decisions to household costs.
 
@@ -1994,10 +2086,10 @@ How does an everyday purchase become a test of political trust? “Your pint of 
 
 Consumers depend on long chains of expertise and have little direct knowledge of production. A gap in public explanation can leave room for suspicion. Yet describing every request for information as conspiratorial risks deepening distrust. A reasonable demand for evidence differs from a claim that treats every possible response as proof of concealment.
 
-**The wording reveals a dispute over whose account deserves trust. It gives no basis for identifying or validating a particular rumour.**
+Fox-Leonard traces an online controversy sparked by a feed additive intended to reduce methane from cows. She shows how speculation about Bill Gates spread, although his investment was in a different product. **The case illustrates how a claim about a familiar purchase can acquire force through a misleading association.** [Article du *Telegraph*, repris par Yahoo](https://www.yahoo.com/news/milk-fridge-found-itself-centre-090000775.html).
 
 > [!METHODE]
-> Repérer la personnification dans *found itself*. Pour développer une critique des sources, distinguer *a claim*, *evidence* et *proof*. L’objet précis de la polémique est absent de la notice.
+> Repérer la personnification dans *found itself*. Pour développer une critique des sources, distinguer *a claim*, *evidence* et *proof*. Dans l’article, distinguer le produit effectivement en cause de celui auquel les messages en ligne l’associent.
 
 ### Q90
 
@@ -2010,7 +2102,7 @@ Consumers depend on long chains of expertise and have little direct knowledge of
 
 #### Solution
 
-Should a history class teach pupils to admire an empire? The compressed wording indicates that Bridget Phillipson was addressed by someone. It leaves the speaker unnamed and places “greatness” under scrutiny.
+Should a history class teach pupils to admire an empire? The compressed wording indicates that Bridget Phillipson was addressed by someone. The article identifies two submissions to England’s curriculum review. The Bell Foundation questions the celebratory framing of empire in optional GCSE history modules on migration. The Runnymede Trust calls for compulsory coverage of race, migration and empire. The proposals place “greatness” under scrutiny. [The Telegraph, repris par Yahoo](https://www.yahoo.com/news/pupils-not-taught-greatness-british-070000922.html).
 
 Greatness may refer to geographical reach or express moral admiration. Pupils could study the scale of imperial trade through British ports while asking whose labour and resources sustained it. Accounts of the Indian rebellion of 1857 would also allow comparison between imperial officials and people resisting British rule. Judgments would then have to confront conflicting evidence and experiences.
 
@@ -2032,6 +2124,8 @@ Greatness may refer to geographical reach or express moral admiration. Pupils co
 
 How long is “ever” in an opinion poll? The dramatic verb “sink” gives the Conservatives’ rating the force of a historical verdict. Its meaning depends on what was measured and for how long.
 
+The YouGov poll of 18–19 May put the Conservatives fourth on 16 per cent of voting intentions, down two percentage points from the previous week. It was the party’s first fourth-place result in that series since June 2019. [Tableaux YouGov](https://d3nkl3psvxxpe9.cloudfront.net/documents/VotingIntention_MRP_Results_250519_w.pdf).
+
 Voting intention, approval of a leader and confidence in a party’s competence can move independently. A change in sampling or in the treatment of undecided respondents can also create a break in a series. Even a genuine low in national support would give limited information about seats under Britain’s constituency system.
 
 **A record deserves a named series, comparable methods and a view of neighbouring polls. The headline alone cannot tell us the size or durability of the decline.**
@@ -2050,7 +2144,7 @@ Voting intention, approval of a leader and confidence in a party’s competence 
 
 #### Solution
 
-What is the difference between explaining a public institution and teaching children to value it? The headline announces an educational intention. Its passive structure leaves open who designed the lessons and what material pupils would encounter.
+What is the difference between explaining a public institution and teaching children to value it? The headline announces an educational intention. ITV, reporting on the Telegraph story, links the proposal to the Strategic Defence Review. The review later recommended cooperation between the defence and education ministries to improve pupils’ understanding of the armed forces. The recommendation itself did not set up a compulsory subject. [ITV, 30 May 2025](https://www.itv.com/news/2025-05-30/school-children-to-be-taught-value-of-armed-forces-under-new-government-plans).
 
 A civic education class might examine the place of the armed forces in democratic government, the role of Parliament and the experiences of service families. Pupils could compare accounts from people with different convictions about public service. An instruction to admire one institution would narrow the questions they felt free to ask.
 
@@ -2090,7 +2184,7 @@ The parallel can make separate disputes look like a single crisis. To test it, w
 
 #### Solution
 
-Does “half” mean half the president’s working hours? A day with a short visit and a day spent entirely at one property could each count once in a calendar of visits. The headline leaves the counting rule unspecified.
+Does “half” mean half the president’s working hours? A day with a short visit and a day spent entirely at one property could each count once in a calendar of visits. Philip Bump counts 16 of the first 31 days of Trump’s second term, including partial days spent at his properties. His figure describes how often the visits occurred. [The Washington Post, 20 February 2025](https://www.washingtonpost.com/opinions/2025/02/20/trump-second-term-golfing-resorts/).
 
 A president’s presence at properties associated with his own name raises legitimate questions about the boundary between office and private interests. Publicity, spending by accompanying parties and the purpose of visits would all be relevant. Evidence of presence alone cannot establish the amount of money involved or show what work was done there.
 
@@ -2112,6 +2206,8 @@ A president’s presence at properties associated with his own name raises legit
 
 Why might a shared holiday change how people relate to political opponents? Thanksgiving brings relatives with different voting histories into familiar roles. Preparing food together gives them a task on which cooperation can precede agreement.
 
+Morris recalls Lincoln’s 1863 proclamation to show how Thanksgiving became a shared national ritual during a political crisis. He also cites research showing that politically mixed gatherings were shorter after the 2016 election. The second example gives a limit to the first. [Time, 27 November 2024](https://time.com/7178463/thanksgiving-tribalism-essay/).
+
 A family story may also remind people that they belong to groups wider than their electoral camp. Yet rituals have boundaries. People excluded from the gathering or uneasy about a national origin story may experience the celebration differently. A pleasant meal need not change attitudes towards strangers once guests go home.
 
 **The holiday can create a temporary setting for cooperation. Any broader healing depends on whether that experience carries over into ordinary civic relationships.**
@@ -2132,11 +2228,11 @@ A family story may also remind people that they belong to groups wider than thei
 
 Who would actually pay for a tariff? The headline attributes criticism of Donald Trump’s trade policy to Senator McConnell and makes the dispute local by naming Kentuckians. “Pay the price” works both literally and politically.
 
-An importer pays the duty at the border. A foreign supplier can lower its price, the importer can accept a smaller margin, or consumers can face higher prices. Firms using imported inputs may also be affected. To interpret the 1,200-dollar figure, we need a unit, a period, the goods covered and assumptions about these responses.
+An importer pays the duty at the border. A foreign supplier can lower its price, the importer can accept a smaller margin, or consumers can face higher prices. Firms using imported inputs may also be affected. The Kentucky Chamber estimate discussed in the tariff debate was up to 1,200 dollars per year for the average Kentuckian. Interpreting that upper estimate requires knowing the tariffs covered and how much of the cost is passed on to buyers. [Kentucky Chamber estimate reported by Spectrum News](https://spectrumnews1.com/ky/louisville/news/2025/02/03/business-experts-discuss-tariff-impacts-on-kentucky).
 
 **The headline presents a projected burden. It does not establish a uniform bill for each Kentucky resident.** The distribution of costs is itself the economic question.
 
-**Rappel de cours.** La personne qui reverse un prélèvement et celle qui en supporte le coût peuvent être différentes. Cette distinction définit l’incidence économique. L’expression *will pay* donne à une estimation l’allure d’une certitude. Ne lui ajouter ni période ni unité de ménage.
+**Rappel de cours.** La personne qui reverse un prélèvement et celle qui en supporte le coût peuvent être différentes. Cette distinction définit l’incidence économique. L’expression *will pay* donne à une estimation l’allure d’une certitude. La source de l’estimation précise une période annuelle et une moyenne par habitant. Distinguer ces précisions de ce qui figure dans le titre.
 
 ### Q97
 
@@ -2151,6 +2247,8 @@ An importer pays the duty at the border. A foreign supplier can lower its price,
 
 Does getting used to new prices mean that households can afford them? “Sticker shock” describes a reaction when the price on a label exceeds what a shopper remembers. That reference point can change faster than income.
 
+De Visé reports that the share naming inflation as their chief financial problem in a Gallup survey fell from 41 to 29 per cent between April 2024 and April 2025. In a late-May CBS poll, 76 per cent said their incomes were failing to keep up with inflation. The two questions measure different experiences. [USA Today, repris par Yahoo Finance](https://finance.yahoo.com/news/sticker-shock-american-consumers-learning-090347718.html).
+
 If a basket rises from 100 dollars to 110 and then to 112, inflation has slowed, yet buying the basket costs more than before. A shopper may stop expressing surprise while switching brands, buying smaller quantities or cutting other spending. Conversely, wage growth can restore purchasing power without a return to old prices.
 
 **Adapting expectations and recovering living standards are different processes. A convincing answer needs evidence about real incomes and purchases alongside reports of consumer sentiment.**
@@ -2160,7 +2258,7 @@ If a basket rises from 100 dollars to 110 and then to 112, inflation has slowed,
 
 ## Espagnol
 
-Los cuatro titulares permiten discutir el turismo, la inmigración y la circulación de los libros.
+Los cuatro textos permiten discutir el turismo, la inmigración y la circulación de los libros. Los tres artículos de *El País* figuran en la [antología oficial de la ENS de Lyon](https://www.ens-lyon.fr/sites/default/files/2025-10/Annexe%20Sujets%20Espagnol%20session%202025.pdf#page=55).
 
 **Rappel de cours.** Distinguer le futur de prévision (*será*), le conditionnel d’hypothèse (*podría*) et le subjonctif d’une finalité (*para que los vecinos puedan quedarse*). L’article défini et les mots collectifs peuvent suggérer un consensus qu’il reste à discuter.
 
@@ -2177,12 +2275,14 @@ Los cuatro titulares permiten discutir el turismo, la inmigración y la circulac
 
 ¿En qué momento un barrio deja de funcionar como lugar de residencia aunque sus calles estén llenas de gente? La imagen del parque temático sugiere que la vida cotidiana acaba convertida en espectáculo para visitantes.
 
-En una ciudad como Barcelona, alquilar por noches puede resultar más rentable que mantener un contrato de larga duración. Si muchas viviendas cambian de uso en pocas calles, se reduce la oferta residencial y los comercios pueden orientarse hacia una clientela de paso. También hay vecinos que complementan sus ingresos alquilando una habitación. Conviene distinguir esa práctica de la explotación permanente de edificios enteros.
+La expresión del titular procede del ministro de Consumo, Pablo Bustinduy. El reportaje parte de la solicitud ministerial de retirar de Airbnb casi 66.000 anuncios que considera contrarios a la normativa del alquiler turístico. Los testimonios ilustran la dificultad de acceder a una vivienda y la plataforma cuestiona los criterios usados para identificar los anuncios irregulares. [CNN en Español, repris par KION](https://kioncentralcoast.com/t23/noticias-cnn/cnn-spanish/2025/05/30/ciudades-convertidas-en-parques-tematicos-airbnb-enfrenta-cada-vez-mas-problemas-en-espana/).
+
+Si muchas viviendas pasan del alquiler de larga duración al turístico, disminuye la oferta residencial. El efecto depende de cuántos alojamientos se destinan de forma permanente a los visitantes y de su concentración en el barrio.
 
 **El reto consiste en proteger la posibilidad de vivir en el barrio y repartir los beneficios del turismo. Para valorar el papel de una plataforma hay que comparar usos, zonas y alternativas de alojamiento.**
 
 > [!METHODE]
-> *Cada vez más* exprime une progression dont l’ampleur reste inconnue. Réemployer *alquiler de corta duración* et *vivienda habitual*. Dans le titre, les guillemets désignent une formule critique dont le locuteur reste à identifier.
+> *Cada vez más* exprime une progression dont l’ampleur reste inconnue. Réemployer *alquiler de corta duración* et *vivienda habitual*. Dans le titre, les guillemets reprennent une formule critique du ministre Pablo Bustinduy.
 
 ### Q99
 
@@ -2197,9 +2297,9 @@ En una ciudad como Barcelona, alquilar por noches puede resultar más rentable q
 
 ¿Ser el país que más turistas recibe equivale a aprovechar mejor el turismo? En un titular de junio de 2024, el año 2040 sitúa la clasificación en el terreno de las previsiones. El futuro de indicativo le da apariencia de certeza.
 
-Para comparar España, Francia y Estados Unidos habría que emplear la misma definición de llegada y aclarar cómo se cuentan los viajes repetidos. Los precios del transporte, las olas de calor o la diversificación de los destinos podrían modificar la tendencia. Además, dos estancias de duración distinta pueden generar ingresos y presiones sobre el agua muy diferentes.
+Carlos Molina se apoya en un estudio de Google y Deloitte. El cuerpo del artículo proyecta 110 millones de viajeros extranjeros en España en 2040, 105 millones en Francia y 100 millones en Estados Unidos. España superaría a Francia en cinco millones y a Estados Unidos en diez. La entradilla da cinco millones de diferencia con Estados Unidos y discrepa de los datos del cuerpo. Molina relaciona las previsiones con la recuperación de los viajes y la expansión de las clases medias. Las protestas en Canarias y Baleares introducen la cuestión del coste local del turismo masivo. [Extrait officiel, p. 55–56](https://www.ens-lyon.fr/sites/default/files/2025-10/Annexe%20Sujets%20Espagnol%20session%202025.pdf#page=55).
 
-**El primer puesto anunciado depende de hipótesis que el titular no detalla. Para juzgar el resultado social importan también los ingresos que se quedan en cada territorio y sus costes ambientales.**
+**El primer puesto anunciado depende de que se mantengan las tendencias en las que se basa el estudio. Para juzgar el resultado social importan también los ingresos que se quedan en cada territorio y sus costes ambientales.**
 
 > [!PIEGE]
 > Éviter le glissement de *será* à un classement contemporain. Reformuler avec *si se mantuvieran estas tendencias, España podría…*. Dans une comparaison internationale, conserver la même unité de compte pour les trois pays.
@@ -2217,12 +2317,12 @@ Para comparar España, Francia y Estados Unidos habría que emplear la misma def
 
 ¿A quién compromete la expresión «un reto de país»? La fórmula presenta la inmigración como un asunto compartido y deja abierta la cuestión de cómo se reparten las responsabilidades dentro de España.
 
-La llegada de nuevos habitantes puede sostener la actividad de una localidad que pierde población. Sin embargo, quienes encuentran trabajo en una zona agrícola pueden tener dificultades para conseguir vivienda estable o transporte. Las empresas contratan, los ayuntamientos organizan servicios de proximidad y las comunidades autónomas gestionan ámbitos como la educación. Sus recursos no siempre crecen al mismo ritmo que las necesidades locales.
+El editorial parte del aumento de las llegadas irregulares por la ruta canaria y de la saturación de los centros para menores no acompañados en Canarias y Ceuta. Reclama un reparto estable de la acogida entre territorios. Después amplía el foco a la inmigración regular y a su papel en la demografía y el empleo. El cambio de escala permite contrastar la urgencia en la frontera con la participación cotidiana de la población de origen extranjero en la sociedad española. [Extrait officiel, p. 57–58](https://www.ens-lyon.fr/sites/default/files/2025-10/Annexe%20Sujets%20Espagnol%20session%202025.pdf#page=57).
 
 **Una respuesta de país requiere coordinar esas escalas e incluir a las personas migrantes en las decisiones que afectan a su vida cotidiana.** El sustantivo «reto» admite tanto dificultades como posibilidades.
 
 > [!METHODE]
-> Développer une opposition d’échelles avec *mientras que* ou *a escala municipal*. Le mot *reto* peut être traduit par « défi ». Le remplacer par *amenaza* ajouterait une appréciation que cette notice ne donne pas.
+> Développer une opposition d’échelles avec *mientras que* ou *a escala municipal*. Le mot *reto* peut être traduit par « défi ». L’éditorial oppose explicitement la diversité présentée comme un défi aux discours qui en font une menace.
 
 ### Q101
 
@@ -2237,7 +2337,7 @@ La llegada de nuevos habitantes puede sostener la actividad de una localidad que
 
 ¿Cómo puede una polémica sobre cuatro libros en Argentina convertirse en un debate internacional? El titular desplaza la mirada hacia la Feria Internacional del Libro de Guadalajara, en México. Autores, editores y lectores pueden dar allí una visibilidad nueva a obras cuestionadas en otro país.
 
-«Caza de brujas» denuncia una persecución. Para evaluar esa acusación habría que identificar quién impugna las obras, qué poder tiene sobre su circulación y qué decisiones se han tomado. Una crítica pública, la retirada de una biblioteca y una prohibición de venta tendrían efectos diferentes. Los títulos de los cuatro libros no figuran en la referencia.
+«Caza de brujas» denuncia una persecución. Según el reportaje, una fundación, con el respaldo del Gobierno de Javier Milei, pide retirar cuatro libros de las escuelas de la provincia de Buenos Aires: *Las aventuras de la China Iron*, *Cometierra*, *Las primas* y *Si no fueras tan niña*. La periodista recoge las reacciones de escritores presentes en la feria y muestra que la presión sobre las autoras también puede desalentar la escritura y la publicación. La petición afecta a las escuelas. Una prohibición general de venta tendría otro alcance. [Extrait officiel, p. 59–60](https://www.ens-lyon.fr/sites/default/files/2025-10/Annexe%20Sujets%20Espagnol%20session%202025.pdf#page=59).
 
 **La feria puede transformar una disputa local en una defensa transnacional de la libertad de lectura. El alcance de la censura denunciada depende de los actos concretos.**
 
@@ -2248,7 +2348,7 @@ La llegada de nuevos habitantes puede sostener la actividad de una localidad que
 
 Due titoli formulano un giudizio esplicito sul modo in cui si esercita un’autorità.
 
-**Rappel de cours.** Une appréciation peut être attribuée par *secondo il titolo*. Pour la mettre à distance, employer *occorre chiedersi se* suivi du subjonctif. Rétablir un verbe sous-entendu dans un titre nominal aide à formuler l’enjeu.
+**Rappel de cours.** Une appréciation peut être attribuée par *secondo il titolo*. L’interrogation indirecte *occorre chiedersi se…* permet de mettre le jugement à distance. Le subjonctif convient au registre soigné. Rétablir un verbe sous-entendu dans un titre nominal aide à formuler l’enjeu.
 
 ### Q102
 
@@ -2257,18 +2357,18 @@ Due titoli formulano un giudizio esplicito sul modo in cui si esercita un’auto
 *La Stampa* · Andrea Malaguti · 01/06/2025
 
 > [!INDICATION]
-> Que produisent la juxtaposition par *e* et le passage du prénom singulier au pluriel *giudici* ?
+> Comparer *giudici* dans le fascicule et *giudizi* dans l’article. Sur qui porte alors la critique ?
 
 #### Solution
 
-Che rapporto stabilisce il titolo tra la morte di Martina e l’accusa rivolta ai giudici? Il nome proprio richiama una vicenda individuale. Il termine «femminicidio» la colloca nel dibattito sulla violenza di genere, mentre «arroganza» esprime un giudizio sul modo in cui un’istituzione esercita la propria autorità.
+Il fascicolo riporta «giudici». Il titolo pubblicato da *La Stampa* reca «giudizi». La differenza orienta la lettura verso i giudizi sulla vittima e sul modo in cui si racconta la violenza. [La Stampa, 1° giugno 2025](https://www.lastampa.it/editoriali/l-editoriale-andrea-malaguti/2025/06/01/news/il_femminicidio_di_martina_e_l_arroganza_dei_giudizi-15172553/).
 
-Per discutere seriamente questa accusa occorrerebbe distinguere le informazioni disponibili al momento delle decisioni, le motivazioni espresse e le spiegazioni fornite in seguito. Il titolo non permette di attribuire a singoli magistrati atti precisi. Permette però di interrogarsi su come un’istituzione ascolti le persone coinvolte e renda conto delle proprie scelte.
+Malaguti parte dall’incontro con Bruno Rossi, padre di Martina Rossi, e lo accosta al femminicidio di Martina Carbonaro. Nei due casi osserva come sospetti e rimproveri ricadano sulle vittime. Il passaggio dalla storia di una famiglia ai commenti pubblici coinvolge chi legge nella responsabilità di queste parole. [Éditorial repris par l’Associazione Martina Rossi](https://www.associazionemartinarossi.it/2025/06/01/il-femminicidio-di-martina-e-larroganza-dei-giudizi/).
 
-**La fiducia nella giustizia dipende anche dalla possibilità di esaminarne le ragioni, rispettando la dignità della vittima e la precisione dei fatti.**
+**Il racconto del femminicidio può contribuire a riconoscere la violenza o spostare l’attenzione sulla condotta della vittima. L’editoriale interroga questa responsabilità.**
 
 > [!METHODE]
-> Faire reformuler le nom évaluatif par *l’autore accusa…* puis poser une question de preuve avec *su quali elementi si fonda…?* Distinguer critique institutionnelle et conclusion sur une responsabilité individuelle.
+> Reformuler la critique par *l’autore critica il modo in cui…*. Expliquer la fonction du rapprochement entre les deux affaires avant de discuter la portée du jugement.
 
 ### Q103
 
@@ -2283,7 +2383,9 @@ Per discutere seriamente questa accusa occorrerebbe distinguere le informazioni 
 
 Che cosa vorrebbe dire governare «meglio di Garibaldi»? L’accostamento tra Giorgia Meloni e una figura del Risorgimento trasporta il giudizio sull’azione di governo sul terreno del racconto nazionale.
 
-Garibaldi è legato alla spedizione dei Mille del 1860 e all’unificazione italiana. Una presidente del Consiglio opera invece entro istituzioni e vincoli contemporanei. Il paragone acquista forza in un comizio proprio perché lascia indefinito il criterio del confronto. Le parole «vanterie» e «fanno a botte» segnalano già la distanza critica della giornalista. Per verificare una singola affermazione servirebbero il discorso e dati riferiti allo stesso periodo.
+Garibaldi è legato alla spedizione dei Mille del 1860 e all’unificazione italiana. Una presidente del Consiglio opera invece entro istituzioni e vincoli contemporanei. Il paragone ironico del titolo lascia aperto il criterio di confronto. Nella rubrica di verifica di Mattera, la battuta introduce uno scarto fra i vanti del comizio e i risultati da verificare. [Repubblica, 26 ottobre 2024](https://www.repubblica.it/dossier/politica/la-verit-vi-prego/2024/10/26/news/meloni_comizio_governo_premier_garibaldi_la_verita_vi_prego-423579345/).
+
+Le parole «vanterie» e «fanno a botte» segnalano già la distanza critica della giornalista. Per verificare una singola affermazione servirebbero il discorso e dati riferiti allo stesso periodo.
 
 **Il richiamo al passato può mobilitare il pubblico. Valutare l’azione di governo richiede obiettivi e risultati confrontabili.**
 
@@ -2309,16 +2411,16 @@ Garibaldi è legato alla spedizione dei Mille del 1860 e all’unificazione ital
 
 Можно ли говорить о положительных последствиях пандемии, не преуменьшая связанных с ней потерь? Через пять лет после начала пандемии важно понять, какие изменения сохранились и кому они помогли.
 
-Например, благодаря дистанционной работе некоторые люди стали тратить меньше времени на дорогу и чаще видеться с близкими. У других дом превратился в рабочее место без чёткой границы между трудом и отдыхом. Многое зависело от профессии, жилищных условий и возможности побыть в тишине. Ещё один вопрос касается взаимопомощи. Сохранились ли связи между соседями, которые поддерживали друг друга в трудный период?
+Изабель Каро приводит четыре примера: ускорение разработки вакцин, распространение гибридного обучения, переход к дистанционной работе и более пристальное внимание к психическому здоровью. Она напоминает, что закрытие школ нанесло ущерб многим детям, а результаты исследований производительности при гибридной работе неоднозначны. Психолог Элке ван Хооф называла «экспериментом» локдауны. [Би-би-си, 11 марта 2025](https://www.bbc.com/russian/articles/cvge7j1vz82o).
 
 **Метафора эксперимента подчёркивает масштаб перемен, хотя условия у всех были разными. Поэтому полезно изучать отдельные изменения и их долговременные последствия для разных групп.**
 
 > [!METHODE]
-> *С начала* suivi du génitif indique le point de départ, *через пять лет* le recul. Introduire les exemples par *например* pour les distinguer de résultats cités. La métaphore de l’expérience ne fournit ni groupe témoin ni protocole.
+> *С начала* suivi du génitif indique le point de départ, *через пять лет* le recul. Attribuer les exemples à la journaliste avec *автор приводит…*, puis préciser la portée des résultats évoqués. La métaphore de l’expérience ne fournit ni groupe témoin ni protocole.
 
 ## Géographie
 
-Les six feuilles sont annoncées au 1/25 000. Un centimètre correspond à 250 mètres sur le terrain en distance horizontale. Les localisations qui suivent situent les terrains à l’échelle régionale. Les tracés, les effectifs et les limites exactes des feuilles demanderaient les originaux.
+Les six feuilles sont annoncées au 1/25 000. Un centimètre correspond à 250 mètres sur le terrain en distance horizontale. Les localisations qui suivent situent les terrains à l’échelle régionale. À l’oral, situer le territoire par rapport aux pôles et aux axes voisins, annoncer une problématique et un plan, puis étayer chaque idée avec un figuré de la carte ou un élément du document complémentaire. Les limites exactes des feuilles et les mesures cartographiques demandent les originaux. [Rapport du jury, p. 7–10](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=7).
 
 **Rappel de cours.** À cette échelle, 4 cm représentent 1 km et un carré de 4 cm de côté représente 1 km². Pour étudier une pente, rapporter la dénivellation à la distance horizontale dans la même unité, puis multiplier par cent. Lire l’équidistance dans la légende avant de compter les intervalles entre courbes de niveau.
 
@@ -2342,14 +2444,14 @@ Entre rade de Brest et baie de Douarnenez, la presqu’île de Crozon s’avance
 
 Les pointes occidentales, les anses abritées et l’intérieur de la presqu’île se prêtent à des usages différents. Le port de Camaret-sur-Mer s’appuie sur un site abrité. Crozon occupe une position de carrefour vers les différentes extrémités, tandis que Morgat ouvre le bourg vers la baie de Douarnenez et les activités balnéaires. Les routes entre bourgs et les discontinuités du bâti permettraient de préciser cette hiérarchie.
 
-L’emploi lié à la Défense ajoute à cette organisation une fonction moins saisonnière. Un emploi localisé à Crozon ne correspond pas forcément à un ménage domicilié dans la commune. Les données de l’ADEUPA permettraient de distinguer la concentration des postes de la dispersion des domiciles. Celle-ci détermine où se reportent la demande de logements, les achats et les déplacements quotidiens.
+L’emploi lié à la Défense ajoute à cette organisation une fonction moins saisonnière. Un emploi localisé à Crozon ne correspond pas forcément à un ménage domicilié dans la commune. L’ADEUPa dénombre en 2019 3 920 emplois en équivalent temps plein pour la base de défense sur la presqu’île, principalement à Crozon et Lanvéoc. Seuls 15 % des militaires travaillant sur ce territoire y résident. Cet écart entre lieux d’emploi et lieux de résidence explique une partie des déplacements entre la presqu’île et le pays de Brest. [Étude de l’ADEUPa, p. 11](https://adeupa-brest.fr/system/files/publications/fichierjoint/114_Impact_eco_defense_2019_vfinale.pdf#page=11).
 
 L’attractivité des sites littoraux ajoute une demande touristique à celle des résidents permanents. **L’isolement de la presqu’île varie donc selon l’activité considérée. Les formes du rivage différencient les activités et les liens d’emploi inscrivent Crozon dans l’espace brestois.**
 
 **Croquis d’interprétation.** Donner le titre « Habiter et travailler au bout de la presqu’île ». Une première couche distinguerait rivages ouverts et anses abritées, une deuxième les pôles habités, une troisième les liens entre domicile et emploi. Les flux ne pourraient être gradués qu’après lecture des effectifs de l’ADEUPA.
 
 > [!METHODE]
-> Sur la feuille, comparer la densité des routes qui convergent vers le bourg à celle des accès aux extrémités littorales. Dans l’étude, calculer la part des personnes employées à Crozon qui y résident en divisant leur effectif par l’ensemble des personnes employées à Crozon dans le même champ. Rapporter le même effectif aux résidents actifs occupés de la commune renseignerait sur la place de ces emplois dans la vie locale.
+> Sur la feuille, comparer les routes qui convergent vers le bourg et les accès aux extrémités littorales. Les 15 % du rapport concernent les militaires travaillant sur le territoire de la presqu’île, tandis que les 3 920 emplois concernent la base de défense et sont comptés en équivalent temps plein. On ne peut donc pas multiplier l’un par l’autre pour obtenir un nombre de résidents.
 
 ### Q106
 
@@ -2371,7 +2473,9 @@ La vallée de l’Isère organise l’accès régional. Bourg-Saint-Maurice et A
 
 En altitude, les pistes et remontées organisent une autre continuité. Le téléphérique Vanoise Express franchit la vallée du Ponturin et relie les domaines des Arcs et de La Plagne au sein de Paradiski. La proximité touristique se mesure alors aux correspondances entre équipements autant qu’aux kilomètres de route.
 
-Les deux cartes du parc permettraient de confronter cette logique d’équipement aux espaces de protection et aux communes concernées. L’altitude et l’exposition orientent aussi la durée de l’enneigement. **La station fonctionne à plusieurs échelles. La vallée assure l’accès, les liaisons d’altitude unifient le domaine et la protection des milieux limite les usages possibles.**
+Les deux cartes du parc permettraient de confronter cette logique d’équipement au cœur du parc, soumis à une réglementation spécifique, et à l’aire formée par les communes qui adhèrent à la charte. [Parc national de la Vanoise](https://vanoise-parcnational.fr/qui-sommes-nous/la-charte-de-territoire).
+
+L’altitude et l’exposition orientent aussi la durée de l’enneigement. **La station fonctionne à plusieurs échelles. La vallée assure l’accès, les liaisons d’altitude unifient le domaine et la protection des milieux limite les usages possibles.**
 
 **Coupe de terrain.** Construire un profil de la vallée de l’Isère à Arc 1600, placer les ruptures de pente et comparer le trajet routier au lien par funiculaire. Sur un croquis distinct, suivre les relations d’altitude entre domaines. Ces deux vues répondent à deux questions différentes, arriver depuis l’extérieur et circuler entre stations.
 
@@ -2398,7 +2502,9 @@ La Côte Vermeille associe des versants raides, des caps et de petites baies. À
 
 Le littoral est également un axe de passage. La voie ferrée vers Cerbère et Portbou doit composer avec les promontoires. Plus à l’ouest, le secteur du Perthus concentre les circulations routières transfrontalières à la faveur d’un seuil. Le contraste entre accès aux stations du rivage et grand transit invite à distinguer proximité de la frontière et intensité des flux.
 
-Les photographies permettraient de rapprocher front bâti, espaces portuaires, plage et terrasses, puis de vérifier les usages visibles à la date de prise de vue. **La rareté des replats concentre habitat et tourisme, tandis que les corridors de passage et l’agriculture de pente relient ce littoral à des espaces plus vastes.**
+Le rapport du jury identifie les trois vues à Collioure, Argelès-Plage et Saint-Cyprien. Leur localisation appelle une comparaison entre le littoral rocheux de Collioure et les stations aménagées sur la côte basse, plus au nord. À l’échelle régionale, il faut aussi tenir compte de l’agriculture dans la plaine du Roussillon et de l’influence du pôle perpignanais. [Rapport du jury, p. 7–10](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=7).
+
+**La rareté des replats concentre habitat et tourisme, tandis que les corridors de passage et l’agriculture de pente relient ce littoral à des espaces plus vastes.**
 
 **Légende de croquis possible.** Distinguer les versants aménagés par la viticulture, les anses où se concentrent les fonctions urbaines et les axes de circulation. Pour tester le lien entre pente et bâti, comparer une même largeur de terrain autour d’une embouchure et sur un promontoire. Rechercher les exceptions avant de conclure.
 
@@ -2450,7 +2556,7 @@ Entre Vosges et Jura, la trouée de Belfort relie les espaces rhénans au couloi
 
 Deux vallées donnent des repères, celle de la Savoureuse à Belfort et celle de l’Allan à Montbéliard. La continuité des voies de communication ne suppose pas celle du bâti. À l’échelle de la feuille, il faudrait repérer entre les centres anciens les lotissements, les grandes parcelles d’activité et les intervalles agricoles ou boisés.
 
-L’histoire industrielle a constitué deux pôles distincts. La construction ferroviaire à Belfort s’incarne dans Alstom. À l’est de Montbéliard, le site automobile de Sochaux a organisé l’emploi et la sous-traitance. Les formes des sites, leurs accès ferroviaires et la proximité des quartiers résidentiels pourraient renseigner sur cet héritage. Le communiqué conjoint de la Ville de Belfort et d’Alstom du 23 janvier 2025 atteste une prise de parole commune. Son objet précis et ses effets sur l’emploi restent à établir.
+L’histoire industrielle a constitué deux pôles distincts. La construction ferroviaire à Belfort s’incarne dans Alstom. À l’est de Montbéliard, le site automobile de Sochaux a organisé l’emploi et la sous-traitance. Les formes des sites, leurs accès ferroviaires et la proximité des quartiers résidentiels pourraient renseigner sur cet héritage. Le communiqué conjoint du 23 janvier 2025 annonce un investissement de 10 millions d’euros pour un bâtiment sur le site belfortain. La Ville prévoit de céder pour un euro symbolique une partie du parking Meyer à une société d’économie mixte. L’annonce illustre le rôle du foncier public dans l’extension d’un site industriel en ville. Les effets sur l’emploi futur ne se déduisent pas du montant de l’investissement. [Communiqué du 23 janvier 2025](https://www.alstom.com/fr/press-releases-news/2025/1/alstom-investit-10-millions-deuros-dans-un-nouveau-batiment-belfort).
 
 L’autoroute A36 et la gare Belfort-Montbéliard TGV à Meroux renforcent les liens à d’autres échelles. **La cohérence du territoire tient à la mise en relation de pôles industriels et urbains distincts. Seules les continuités bâties et les mobilités quotidiennes permettraient d’en préciser le degré d’intégration.**
 
@@ -2477,7 +2583,7 @@ Comment une ressource ponctuelle, la source thermale, a-t-elle contribué à org
 
 Le cadre montagnard différencie les fonds de vallée, les pentes boisées et les espaces ouverts d’altitude. Les crêtes et les vallées qui entaillent le massif orientent les accès. La proximité du cours d’eau et la largeur variable des replats donnent une première explication à la forme allongée de l’urbanisation. Une coupe perpendiculaire à la vallée permettrait d’en éprouver la portée.
 
-Le développement thermal au XIXe siècle donne une autre logique à la ville. Les Grands Thermes, les hôtels et le parc Fenestre associent soins, séjour et promenade. Le plan permettrait de rapporter les franchissements de la Dordogne à ces lieux de fréquentation. Les photographies aideraient à lire les façades, l’aménagement des espaces publics et les usages contemporains des bâtiments.
+La photographie de 1872 montre un hameau au bord de la Dordogne, avec un premier hôtel. Sur le plan de 1930, les Grands Thermes, le casino, les hôtels et le parc Fenestre forment une ville de séjour. Les Grands Thermes déplacent le centre de la station vers la rive droite. Ces deux états aident à interroger la photographie contemporaine, en distinguant la permanence du bâti et les changements de fonction. [Marie-Ève Férérol, *Espaces et sociétés*, p. 54 et 59](https://www.cairn.info/load_pdf.php?ID_ARTICLE=ESP_151_0049&download=1#page=7).
 
 À l’échelle du Sancy, les excursions et les loisirs de montagne prolongent l’attractivité de la station. **La Bourboule conjugue les contraintes d’une vallée, l’urbanisme d’une ville d’eaux et la diversification touristique au sein du parc naturel régional des Volcans d’Auvergne.**
 
@@ -2488,7 +2594,7 @@ Le développement thermal au XIXe siècle donne une autre logique à la ville. L
 
 ## Histoire contemporaine
 
-Chaque paire associe deux sujets autonomes, présentés ici dans leur ordre d’apparition. Quand l’intitulé laisse les bornes ouvertes, les exposés prennent pour cadre la France depuis 1870 ou le monde depuis 1918, jusqu’au début des années 1990. Les dates plus précises de l’énoncé priment. Les sujets qui désignent le XXe siècle sont suivis jusqu’à sa fin.
+Chaque paire associe deux sujets autonomes, présentés ici dans leur ordre d’apparition. Quand l’intitulé laisse les bornes ouvertes, les exposés prennent pour cadre la France depuis 1870 ou le monde depuis 1918, jusqu’au début des années 1990. Les dates précises de l’intitulé priment. Pour les sujets qui désignent le XXe siècle, un exemple ultérieur peut prolonger la démonstration en ouverture. Le jury laisse le choix entre deux sujets, dont l’un sur la France, et demande un exposé de vingt minutes suivi d’un entretien. [Rapport du jury, p. 11–13](https://www.ens-lyon.fr/sites/default/files/2025-11/Fascicule%20SES%202025%20relu%20EB%2B%20SLG.pdf#page=11).
 
 **Rappel de cours.** Périodiser, c’est expliquer pourquoi les conditions de l’action changent. Une date institutionnelle peut ouvrir une période dont les effets sociaux seront plus tardifs. Pour une notion comme la guerre froide ou la Belle Époque, distinguer ce que les contemporains ont vécu et la manière dont leur temps a ensuite été nommé.
 
@@ -2672,10 +2778,12 @@ Sous la IIIe République, les Belges puis les Italiens participent à l’indust
 
 Après 1918, les besoins de reconstruction encouragent notamment l’arrivée d’ouvriers polonais. Les réfugiés arméniens puis espagnols donnent aussi à la France un rôle de terre d’asile. La crise des années 1930 favorise les restrictions et les renvois. Vichy aggrave l’exclusion, en particulier celle des Juifs étrangers, exposés à l’internement et à la déportation.
 
+Après 1945, l’ordonnance sur l’entrée et le séjour encadre les titres de séjour et confie le recrutement de main-d’œuvre étrangère à l’Office national d’immigration. Le logement constitue une autre condition de l’installation. Créée pour les travailleurs algériens en 1956, la Sonacotral ouvre des foyers et les accueille dans un habitat séparé. Les grèves de loyers des années 1970 dans les foyers Sonacotra attestent le rôle du logement dans les mobilisations. [Musée national de l’histoire de l’immigration, les foyers de travailleurs](https://www.histoire-immigration.fr/hommes-migrations/article/les-foyers-de-travailleurs).
+
 La croissance d’après 1945 attire travailleurs portugais et maghrébins. L’indépendance algérienne modifie le classement national de nombreuses personnes déjà présentes. La suspension de l’immigration de travail décidée en 1974 laisse subsister d’autres migrations, notamment familiales. La marche pour l’égalité de 1983 rend visibles les discriminations qui touchent aussi des Français. **La catégorie d’étranger change avec l’État et ses frontières, tandis que l’altérité assignée peut survivre à l’acquisition de la nationalité.**
 
 > [!PIEGE]
-> Distinguer nationalité, pays de naissance et origine attribuée. L’histoire des Algériens invite à séparer nationalité et pleine citoyenneté pendant la période coloniale. Les changements d’effectif tiennent aussi aux naturalisations et aux départs.
+> Distinguer nationalité, pays de naissance et origine attribuée. L’histoire des Algériens invite à séparer nationalité et pleine citoyenneté pendant la période coloniale. Les changements d’effectif tiennent aussi aux naturalisations et aux départs. Montrer ce que les papiers et les conditions de logement changent à la vie quotidienne.
 
 ### Q119
 
@@ -2832,7 +2940,7 @@ En 1919, les vainqueurs veulent confier la paix à des règles et à une organis
 
 La Société des Nations, dont le pacte est adopté en 1919, fait de la sécurité une responsabilité collective. Elle développe aussi des coopérations techniques, parallèlement à l’Organisation internationale du travail. L’absence des États-Unis et la dépendance envers les gouvernements limitent toutefois sa capacité de sanction, comme le montrent les crises de Mandchourie à partir de 1931 et d’Éthiopie en 1935.
 
-En 1945, la Charte de San Francisco associe égalité souveraine des membres de l’ONU et privilège du veto des cinq permanents. La rivalité soviéto-américaine bride l’action du Conseil. L’ONU développe cependant des opérations de maintien de la paix, notamment à Suez en 1956. Les institutions de Bretton Woods organisent une coopération économique à laquelle le bloc soviétique reste extérieur.
+En 1945, la Charte de San Francisco associe égalité souveraine des membres de l’ONU et privilège du veto des cinq permanents. La rivalité soviéto-américaine bride l’action du Conseil. L’ONU développe cependant des opérations de maintien de la paix, notamment à Suez en 1956. Les institutions de Bretton Woods organisent une coopération économique à laquelle l’URSS ne s’associe pas. La Pologne et la Tchécoslovaquie adhèrent au FMI avant de le quitter, respectivement en 1950 et à la fin de 1954. [Historique des adhésions au FMI](https://www.imf.org/external/np/sec/memdir/memdate.htm).
 
 Les indépendances donnent un poids nouveau à l’Assemblée générale. La création de la CNUCED en 1964 puis la revendication d’un nouvel ordre économique international en 1974 rendent visibles les inégalités Nord-Sud. En 1990-1991, après l’invasion du Koweït, le Conseil autorise une action menée sous direction américaine. **Les organisations stabilisent des procédures, donnent une tribune à de nouveaux États et convertissent parfois un accord entre puissances en action collective.**
 
@@ -3105,7 +3213,7 @@ Le retrait des capitaux américains atteint l’Europe centrale, comme le montre
 
 Le chômage de masse transforme les rapports politiques. Le Royaume-Uni abandonne l’or en 1931. Aux États-Unis, le New Deal de Roosevelt en 1933 engage une réforme bancaire, des secours et des programmes de travaux. Les reprises demeurent inégales et la récession américaine de 1937-1938 en souligne la fragilité. **Le krach ouvre une crise systémique parce que dettes, institutions monétaires et interdépendances commerciales transmettent et prolongent le recul de la demande.**
 
-**Rappel de cours.** Pour comprendre la déflation par la dette, supposer une annuité fixe de 100 unités. Si le revenu tombe de 1 000 à 800, sa charge passe de 10 % à 12,5 % du revenu. Les dépenses que chacun réduit pour se désendetter diminuent aussi les recettes des autres.
+**Rappel de cours.** Pour comprendre la déflation par la dette, supposer une annuité fixe de 100 unités. Si les prix baissent de 20 %, ces 100 unités valent 125 unités aux prix antérieurs. Si le revenu nominal baisse lui aussi de 1 000 à 800, l’annuité passe de 10 % à 12,5 % du revenu. Les dépenses que chacun réduit pour se désendetter diminuent aussi les recettes des autres.
 
 ### Q138
 
@@ -3119,13 +3227,13 @@ Le chômage de masse transforme les rapports politiques. Le Royaume-Uni abandonn
 
 #### Solution
 
-Du premier Tour de France en 1903 à la Coupe du monde de football organisée et remportée par la France en 1998, les compétitions deviennent des événements nationaux. La formation d’un public commun traduit-elle une démocratisation équivalente des pratiques ?
+Au XXe siècle, les compétitions sportives deviennent des événements nationaux dont l’audience dépasse celle des clubs. La formation d’un public commun traduit-elle une démocratisation équivalente des pratiques ?
 
 Au début du siècle, les sociabilités de club distinguent les milieux qui disposent de temps et d’équipements. Patronages, associations ouvrières et sociétés de gymnastique associent pratiques corporelles et projets éducatifs concurrents. Le Tour, lancé par le journal *L’Auto*, fait connaître le territoire et vendre la presse. La popularité du spectacle dépasse déjà le recrutement des clubs.
 
 Dans l’entre-deux-guerres, le football se professionnalise en 1932. Le Front populaire, avec Léo Lagrange, favorise les loisirs de plein air et l’équipement sportif. Vichy entend ensuite discipliner la jeunesse par l’éducation physique. Après 1945, les fédérations, les municipalités et l’école élargissent la pratique. Les politiques d’équipement des années 1960 accompagnent la recherche de performances internationales.
 
-La télévision et les droits de retransmission accroissent la valeur marchande des grandes compétitions. Les pratiques féminines et les loisirs individuels progressent, mais les coûts, la division du temps libre et les réputations sexuées des disciplines entretiennent des écarts. La victoire de 1998 donne lieu à un récit d’intégration nationale. **Le sport est devenu un langage commun et une industrie du spectacle tout en restant un espace de différenciation sociale.**
+La télévision et les droits de retransmission accroissent la valeur marchande des grandes compétitions. Les pratiques féminines et les loisirs individuels progressent, mais les coûts, la division du temps libre et les réputations sexuées des disciplines entretiennent des écarts. En ouverture, la victoire française à la Coupe du monde de 1998 donne lieu à un récit d’intégration nationale qui prolonge cette histoire de la médiatisation sportive. **Le sport est devenu un langage commun et une industrie du spectacle tout en restant un espace de différenciation sociale.**
 
 > [!METHODE]
 > Faire varier les sources. Une licence mesure une inscription, une enquête de loisirs peut saisir une pratique autonome et une audience mesure le spectacle. Ces indicateurs aident à éviter de faire du football télévisé le résumé de tous les sports.
@@ -3223,11 +3331,11 @@ La mobilisation de 1914 rend spectaculaire l’emploi des femmes dans des secteu
 **Pourquoi suivre le droit et les usages à des rythmes distincts ?** L’accès à un salaire, le droit d’en disposer, la liberté de choisir une profession et l’égalité de rémunération sont quatre questions différentes. L’exercice d’un métier peut précéder de plusieurs décennies la reconnaissance juridique de toute l’autonomie qui lui est associée.
 
 > [!METHODE]
-> Prendre un même service, par exemple la garde d’enfants, et observer son passage de l’activité domestique non rémunérée à l’emploi salarié. Les statistiques enregistrent une création d’emploi, alors que le travail existait déjà sous une autre forme. Cette distinction corrige le récit d’une entrée soudaine des femmes dans le travail.
+> Prendre un même service, par exemple la garde d’enfants, et observer son passage de l’activité domestique non rémunérée à l’emploi salarié. La garde salariée entre dans la mesure de l’emploi et de la production, alors que le travail existait déjà sous une forme domestique. Cette distinction corrige le récit d’une entrée soudaine des femmes dans le travail.
 
 ## Mathématiques
 
-La page 19 renvoie à l’annexe *Épreuve orale de mathématiques 2025, concours d’entrée à l’ENS de Lyon, Série Sciences économiques et sociales*. Le fascicule s’arrête à ce renvoi. Il ne contient ni planche, ni hypothèse mathématique, ni question à résoudre. **Aucun résultat de cette annexe ne peut être déduit du fascicule.**
+La page 19 renvoie à l’annexe *Épreuve orale de mathématiques 2025, concours d’entrée à l’ENS de Lyon, Série Sciences économiques et sociales*. Les planches font l’objet d’une publication distincte de l’ENS de Lyon. Les solutions des planches sont publiées séparément dans le [corrigé brut de mathématiques](https://github.com/knoel99/corriges-concours/blob/master/2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_mathematiques-oral_2025/brut.md) et le [corrigé guidé de mathématiques](https://github.com/knoel99/corriges-concours/blob/master/2025/ens-de-lyon/ens-de-lyon_serie-ses-b-l_mathematiques-oral_2025/guide.md). [Archives officielles de la session 2025, rubrique Annexe](https://www.ens-lyon.fr/formation/admission/archives-du-concours-lettres-et-sciences-humaines/concours-dentree-session-2025).
 
 ## Bilan
 
