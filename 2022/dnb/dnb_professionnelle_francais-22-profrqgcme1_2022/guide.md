@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 1 h 10 et comprend huit questions de compréhension et d’interprétation (32 points), puis trois de langue (18 points). Dans l’extrait de *Numéro Six* de Véronique Olmi (2002), Fanny évoque son père à travers un souvenir d’enfance, deux lettres de guerre et ses visites à la maison de retraite. La légende de l’herbier dit « des tranchées » éclaire le geste décrit dans la première lettre.
@@ -77,7 +79,7 @@ L’expression « tes lettres » désigne les lettres de la personne à qui Fann
 ### Q6
 
 > [!INDICATION]
-> Comparez les lieux de vie des deux hommes. Repérez l’ancien métier du voisin et relisez la note 3 pour comprendre le regard de Fanny sur son père.
+> Comparez les lieux de vie des deux hommes. Relevez les mots qui désignent le voisin à la ligne 25 et relisez la note 3 pour comprendre le regard de Fanny sur son père.
 
 #### Solution
 
@@ -111,10 +113,10 @@ L’expression « tes lettres » désigne les lettres de la personne à qui Fann
 
 **a)** L’herbier a été constitué par **Louise Gailleton**, une marraine de guerre. Les soldats qui correspondaient avec elle joignaient à leurs lettres des plantes et des fleurs, à sa demande. Ils les ramassaient sur les champs de bataille ou dans des jardins abandonnés. **La provenance des végétaux et leur envoi par des soldats** donnent à l’herbier sa particularité.
 
-**b)** **Oui, parce que les deux documents témoignent d’une même pratique.** La légende indique que des soldats joignaient à leurs lettres des plantes récoltées dans des lieux marqués par la guerre. Le père cueille une petite fleur « sur le bord de la tranchée de défense » et la joint à une lettre à ses parents. Fanny la retrouve séchée. Qu’elle soit destinée à une marraine de guerre ou à la famille, la fleur permet à un soldat de transmettre une trace de son quotidien et d’entretenir la correspondance.
+**b)** **Oui, parce que les deux documents témoignent d’une même pratique.** La légende indique que des soldats joignaient à leurs lettres des plantes récoltées dans des lieux marqués par la guerre. Le père cueille une petite fleur « sur le bord de la tranchée de défense » et la joint à une lettre à ses parents. Fanny la retrouve séchée, comme les fleurs que l’on voit sur la page de l’herbier à côté du nom « Verdun » écrit à la main. Qu’elle soit destinée à une marraine de guerre ou à la famille, la fleur permet à un soldat de transmettre une trace de son quotidien et d’entretenir la correspondance.
 
 > [!METHODE]
-> Quand vous disposez de la photographie, relevez un détail visible et employez la légende pour identifier l’objet et son origine. Reliez ensuite cette observation à un passage précis du texte.
+> Relevez un détail de la photographie et employez la légende pour identifier l’objet et son origine. Reliez ensuite cette observation à un passage précis du texte.
 
 ## Grammaire et compétences linguistiques (18 points)
 
@@ -134,7 +136,7 @@ L’expression « tes lettres » désigne les lettres de la personne à qui Fann
 ### Q10
 
 > [!INDICATION]
-> Relisez la phrase précédente. Complétez mentalement « celles des tranchées » avec un groupe nominal qui aurait le même sens, puis identifiez la nature du mot qui en tient lieu.
+> Relisez la phrase précédente. Dans « celles des tranchées », remplacez mentalement « celles » par un groupe nominal de même sens, puis identifiez la nature du mot qui en tient lieu.
 
 #### Solution
 
@@ -145,7 +147,7 @@ L’expression « tes lettres » désigne les lettres de la personne à qui Fann
 ### Q11
 
 > [!INDICATION]
-> Pour le a), repérez les trois verbes et leur temps. Changez la personne et vérifiez aussi le pronom associé au premier verbe.
+> Pour le a), repérez les trois verbes conjugués et leur temps. Changez la personne et vérifiez aussi le pronom associé au premier verbe.
 
 > [!INDICATION]
 > Pour le b), soulignez les formes au passé composé et relevez leur sujet. Conjuguez chaque verbe au présent de l’indicatif avec ce même sujet.
