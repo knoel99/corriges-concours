@@ -4,9 +4,13 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Il s’agit d’une **note d’aide à la décision sur la qualité de l’air ambiant en France**, à rédiger dans le cadre juridique et documentaire de 2022. Les seize pièces permettent d’établir pourquoi l’État doit agir, sur quelles sources il peut agir et comment il peut vérifier le résultat. Les pages d’ouverture ne livrent pas de commande lisible : le destinataire, la durée, les éventuels axes imposés et le volume prescrit ne peuvent être précisés. Le plan présenté ici est **un plan possible**, non un plan officiel.
+L’épreuve de la spécialité sciences de la matière et de l’ingénieur dure **cinq heures**, avec un coefficient 6. Le sujet place le candidat, début juin 2022, à la tête du bureau de la qualité de l’air de la direction générale de l’énergie et du climat (DGEC). La note est adressée à son sous-directeur pour préparer les arbitrages du cabinet. Le dossier compte seize pièces sur 25 pages et la commande invite aussi à mobiliser ses connaissances.
+
+La note présente les **enjeux de la qualité de l’air extérieur et le bilan des actions menées**, puis propose des **mesures à un an et à trois ans**. Elle se termine par un **plan d’actions pour les six prochains mois**, destiné au cabinet. Le corrigé propose un plan possible.
 
 La difficulté tient moins au nombre de polluants qu’au changement fréquent d’échelle et de grandeur. Le ministre prend des engagements sur des **masses émises en France** ; le juge examine des **concentrations dans une zone** ; les élus de Grenoble se donnent un objectif portant sur un **taux de mortalité attribuable**. Aucune de ces trois mesures ne remplace les deux autres.
 
@@ -34,7 +38,7 @@ L’article 23 impose un plan approprié qui limite au maximum la durée du dép
 
 L’injonction de juillet 2017 porte sur treize zones, pour le NO₂ ou les PM10. En juillet 2020, le Conseil d’État constate que huit zones sont encore en dépassement et fixe un délai de six mois, assorti d’une astreinte de 10 millions d’euros par semestre de retard. En août 2021, il **liquide** cette astreinte pour la période du 11 janvier au 11 juillet 2021.
 
-Les mesures de 2019 désignent cinq zones pour le NO₂ ; Paris figure aussi au titre des PM10. Les données provisoires de 2020 montrent des dépassements persistants à Paris et Lyon et des niveaux à peine inférieurs aux limites dans les trois autres zones, malgré les restrictions de circulation liées à la crise sanitaire. Le juge reconnaît les progrès. Il relève néanmoins l’incertitude sur les effets des actions annoncées, sur leur date de réalisation et l’absence de nouveaux PPA adoptés pour les zones concernées. **La pièce à produire pour l’exécution de l’injonction est donc un calendrier de retour sous les limites appuyé sur une évaluation**, et non la seule liste des dispositifs créés.
+Les mesures de 2019 désignent cinq zones pour le NO₂ ; Paris figure aussi au titre des PM10. Les données provisoires de 2020 montrent des dépassements persistants à Paris et Lyon et des niveaux à peine inférieurs aux limites dans les trois autres zones, malgré les restrictions de circulation liées à la crise sanitaire. Le juge reconnaît les progrès. Il relève néanmoins l’incertitude sur les effets des actions annoncées, sur leur date de réalisation et l’absence de nouveaux PPA adoptés pour les zones concernées. **Pour apprécier l’exécution de l’injonction, il faut documenter les effets des mesures mises en œuvre et le calendrier de retour sous les limites.**
 
 ### Document 3 — Code de l’environnement, articles L. 222-9, R. 221-1, D. 222-38 et D. 222-41
 
@@ -52,7 +56,7 @@ L’article R. 221-1 distingue la **valeur limite**, à atteindre dans un délai
 | PM2,5 | En moyenne annuelle : limite 25, cible 20, objectif de qualité 10 | Être sous la limite n’implique pas que l’objectif de qualité soit atteint. |
 | Ozone | Valeur cible de 120 pour le maximum journalier de la moyenne sur huit heures ; au plus 25 jours de dépassement par an en moyenne sur trois ans | Ne pas en faire une limite annuelle de 120. |
 
-Les articles relatifs au **PREPA** portent, eux, sur les émissions anthropiques. Le ministre chargé de l’environnement arrête le plan ; les schémas régionaux et les PPA prennent en compte ses objectifs et ses actions. Réévaluation tous les quatre ans et mise à jour sous dix-huit mois en cas de non-respect constaté ou projeté sont deux obligations distinctes. L’ammoniac et les COV non méthaniques figurent dans les objectifs d’émission, sans valeur limite de concentration correspondante dans l’extrait. À l’inverse, les PM10 font l’objet de limites dans l’air sans engagement national chiffré dans le tableau de l’article D. 222-38.
+Les articles relatifs au **PREPA** portent, eux, sur les émissions anthropiques. Le ministre chargé de l’environnement arrête le plan ; les schémas régionaux et les PPA prennent en compte ses objectifs et ses actions. Le cycle quadriennal comprend l’évaluation de la mise en œuvre et de l’évolution des émissions et des concentrations, ainsi que la mise à jour prévue à l’article D. 222-41. En cas d’objectif manqué ou menacé, l’article L. 222-9 impose une mise à jour sous dix-huit mois après la présentation de l’inventaire ou des projections. L’ammoniac et les COV non méthaniques figurent dans les objectifs d’émission, sans valeur limite de concentration correspondante dans l’extrait. À l’inverse, les PM10 font l’objet de limites dans l’air sans engagement national chiffré dans le tableau de l’article D. 222-38.
 
 ### Document 4 — Air Breizh, lignes directrices de l’OMS, consultation du 14 juin 2022
 
@@ -61,7 +65,9 @@ Les articles relatifs au **PREPA** portent, eux, sur les émissions anthropiques
 
 #### Solution
 
-L’OMS donne des repères sanitaires. La quasi-totalité des niveaux de référence évoqués a été abaissée ; le texte signale l’exception du dioxyde de soufre, dont le seuil augmente. Selon l’estimation rapportée, le respect des guides pourrait éviter près de 80 % des décès liés aux PM2,5. Cet ordre de grandeur justifie de continuer à réduire les expositions **après** la mise en conformité réglementaire. Il ne crée pas de sanction et ne permet pas de calculer les décès évitables en France en multipliant mécaniquement 40 000 par 80 %. Le tableau chiffré des guides n’est pas restitué dans l’extraction.
+L’OMS donne des repères sanitaires. Le tableau indique qu’en moyenne annuelle, les guides 2021 sont de **5 µg/m³ pour les PM2,5**, **15 pour les PM10** et **10 pour le NO₂**. Les limites françaises citées dans le document 3 sont respectivement de 25, 40 et 40 µg/m³. Pour le SO₂, le guide sur 24 heures passe de 20 à 40 µg/m³ entre 2005 et 2021. Pour l’ozone, le repère sur huit heures reste à 100 µg/m³.
+
+Selon l’estimation rapportée, le respect des guides pourrait éviter près de 80 % des décès liés aux PM2,5. Cet ordre de grandeur justifie de continuer à réduire les expositions **après** la mise en conformité réglementaire. Il ne crée pas de sanction et ne permet pas de calculer les décès évitables en France en multipliant mécaniquement 40 000 par 80 %.
 
 ### Document 5 — CITEPA, données d’émissions annuelles en France de 2000 à 2020, publication de 2021
 
@@ -74,7 +80,9 @@ Il faut relever, pour chaque polluant, les émissions de l’année étudiée et
 
 $$100\,\frac{E_t-E_{2005}}{E_{2005}}$$
 
-On examine ensuite les secteurs qui contribuent à cette variation. La légende distingue notamment transports, résidentiel-tertiaire et industrie ; cette dernière inclut l’énergie et le traitement centralisé des déchets. Les transports aériens et maritimes internationaux ne sont pas inclus dans la rubrique des transports. Une part sectorielle peut augmenter alors même que les émissions du secteur diminuent, si les autres baissent plus vite. **Les valeurs des graphiques ne sont pas lisibles** : on peut prescrire cette vérification, mais ni publier une ventilation chiffrée ni certifier sur cette base l’atteinte effective du palier de 2020.
+Les cinq graphiques montrent une baisse entre 2000 et 2020. Pour les NOx, la lecture donne environ 1 500 milliers de tonnes en 2005 et 650 en 2020, soit une baisse de l’ordre de **55 à 60 %**. En 2020, les transports constituent le premier poste des NOx, le résidentiel-tertiaire celui des PM2,5 primaires et l’industrie celui du SO₂. La légende précise que l’industrie inclut l’énergie et le traitement centralisé des déchets et que les transports aériens et maritimes internationaux sont exclus du poste transports. Une part sectorielle peut augmenter alors même que les émissions du secteur diminuent, si les autres baissent plus vite.
+
+La précision des graphiques donne des ordres de grandeur. Pour vérifier les engagements, il faut les chiffres exacts d’un inventaire sur le périmètre réglementaire. Le graphique couvre cinq polluants et laisse l’ammoniac hors de son champ. La crise sanitaire a réduit les déplacements en 2020, ce qui invite à vérifier la durabilité de la baisse.
 
 ### Document 6 — CITEPA, Ineris et DGEC, évaluation ex ante du projet de PREPA, 27 mars 2017
 
@@ -97,7 +105,7 @@ Le scénario tendanciel repose sur des hypothèses de croissance, de démographi
 | PM2,5 | −27 % / −42 % / −57 % | −56 % | −4,4 | ≈ −60,4 % |
 | PM10 | Pas d’engagement dans cet article | −41 % | −4,4 | ≈ −45,4 % |
 
-**L’ammoniac change le choix de politique publique.** Avant mesures nouvelles, l’écart à combler est de 17 points et non de 13 ; même après les mesures additionnelles évaluées, environ 3,2 points manquent. Il subsiste aussi des écarts pour le SO₂ et les COV non méthaniques. Pour les PM2,5 et les NOx, franchir l’objectif national dans un scénario n’assure pas le respect d’une limite locale. Les mesures concernant le fioul domestique, les appareils au bois et les émissions réelles des véhicules ont des effets modélisés ; pour les modes actifs, les contrôles industriels ou la sensibilisation, le rapport ne dispose pas d’un chiffrage comparable. **Non évalué ne signifie pas inefficace.**
+**L’ammoniac appelle des mesures nouvelles dès le palier de 2025.** Le scénario combiné donne alors +3 % moins 9,9 points, soit environ −6,9 % par rapport à 2005 et un déficit de 1,1 point vis-à-vis de l’objectif de −8 %. En 2030, avant mesures nouvelles, l’écart à combler est de 17 points. Après les mesures additionnelles évaluées, il reste environ 3,2 points à gagner pour l’ammoniac, 7,7 pour le SO₂ et 1,8 pour les COV non méthaniques. Pour les PM2,5 et les NOx, franchir l’objectif national dans un scénario n’assure pas le respect d’une limite locale. Les mesures concernant le fioul domestique, les appareils au bois et les émissions réelles des véhicules ont des effets modélisés ; pour les modes actifs, les contrôles industriels ou la sensibilisation, le rapport ne dispose pas d’un chiffrage comparable. **Non évalué ne signifie pas inefficace.**
 
 ### Document 7 — IGF, CGE et CGEDD, évaluation de la TGAP sur les émissions atmosphériques, octobre 2018
 
@@ -108,7 +116,7 @@ Le scénario tendanciel repose sur des hypothèses de croissance, de démographi
 
 Le diagnostic de la mission est défavorable sur le premier point : montant trop faible, absence de prise en compte des niveaux locaux et couverture industrielle alors que nombre de sources se trouvent dans d’autres secteurs. La réglementation a davantage contribué à la baisse des émissions industrielles. L’industrie reste néanmoins une cible importante pour le soufre et certains métaux. Sur le second point, le rendement indiqué est de **59 M€** et les dons libératoires aux AASQA représentent environ **27 M€ par an** à la date du rapport.
 
-La mission envisage une suppression à défaut de transformation. Elle écarte la fixation d’un tarif égal au dommage estimé : les évaluations du dommage divergent et une revalorisation brutale pénaliserait la compétitivité. Une autre option est de limiter l’assiette aux polluants prioritaires, relever progressivement les taux, étudier un seuil et une modulation locale, harmoniser les déclarations avec celles des installations classées et dissocier à terme le financement de la surveillance. Ces options ne sont pas du droit en vigueur. Les cartes permettraient de comparer les rejets des redevables et les zones en contentieux, mais pas d’attribuer à un site le dépassement d’une station par la seule proximité géographique.
+La mission envisage une suppression à défaut de transformation. Elle écarte la fixation d’un tarif égal au dommage estimé : les évaluations du dommage divergent et une revalorisation brutale pénaliserait la compétitivité. Une autre option est de limiter l’assiette aux polluants prioritaires, relever progressivement les taux, étudier un seuil et une modulation locale, harmoniser les déclarations avec celles des installations classées et dissocier à terme le financement de la surveillance. Ces options ne sont pas du droit en vigueur. Les cartes situent aussi de forts rejets industriels hors des zones en contentieux. Le recouvrement des deux ensembles est partiel et l’attribution d’un dépassement à un site demanderait une étude des sources et de la dispersion.
 
 ### Document 8 — Bulletin officiel des finances publiques, barème de la TGAP, 20 décembre 2021
 
@@ -135,11 +143,11 @@ Les **23 M€ pour 2022** sont proposés dans le projet de loi de finances, avan
 ### Document 10 — Atmo Nouvelle-Aquitaine, « Quels sont les enjeux de la qualité de l’air ? », 12 juin 2018
 
 > [!INDICATION]
-> Quelles dimensions du dommage peut-on établir avec les textes lisibles, sans reconstituer l’infographie ?
+> Quelles dimensions du dommage les trois infographies font-elles apparaître ? Repérer l’année et la source des estimations.
 
 #### Solution
 
-Seul l’intitulé est exploitable. On peut instruire la question qu’il pose par recoupement : atteintes respiratoires et cardiovasculaires et hospitalisations dans le document 9 ; protection de la végétation et des écosystèmes dans le document 3 ; mortalité, coûts de santé et qualité de vie dans le document 15. Par exemple, le niveau critique annuel de 30 µg/m³ fixé pour les NOx protège la végétation : il ne faut pas le présenter comme une seconde limite sanitaire pour le NO₂. Aucun classement ni montant précis ne peut être attribué à l’infographie manquante.
+Atmo Nouvelle-Aquitaine reprend une estimation de Santé publique France de 2016 de **48 000 décès prématurés par an** en France. Les pertes d’espérance de vie liées à l’exposition chronique aux PM2,5 concernent aussi les zones rurales. L’infographie relaie une estimation sénatoriale de 2015 de **101,3 milliards d’euros** pour le coût de la pollution de l’air en France. Elle relève aussi des dommages au bâti, aux sols, aux eaux, à la végétation et à la biodiversité. Présenter ces estimations avec leur source. Les 40 000 décès cités dans le document 15 proviennent d’une autre estimation, dont la comparaison avec celle de 2016 demanderait des méthodes et des périmètres homogènes.
 
 ### Document 11 — Romain Loury, « Copernicus mesure le facteur transfrontalier dans la pollution de l’air », 29 novembre 2016
 
@@ -155,11 +163,11 @@ La note peut en tirer une proposition : partager les observations et tester des 
 ### Document 12 — Copernicus, origines des PM2,5 à Paris du 24 au 27 mars 2022
 
 > [!INDICATION]
-> Repérer ce qu’il faudrait connaître, en plus du lieu et des dates, pour conclure sur l’origine dominante d’un épisode.
+> Lire la légende, comparer les diagrammes quotidiens puis situer le maximum de concentration sur la courbe.
 
 #### Solution
 
-Il faudrait lire la légende et l’unité, relever les contributions par origine pour chacune des quatre journées, les rapporter au total si elles sont exprimées en concentration, puis comparer les jours entre eux. Une part plus élevée d’une origine ne signifie pas nécessairement un apport plus élevé en masse si le total a diminué. Le titre permet d’identifier le **polluant, le lieu et la période**, non le pays ou le secteur dominant. Les pourcentages du document 11 concernent des PM10 en 2016 et ne permettent pas de remplir ce graphique. Quatre journées ne permettent pas non plus de juger du respect de la limite annuelle des PM2,5.
+La concentration totale de PM2,5 est exprimée en µg/m³ et dépasse **60 µg/m³ au maximum du 25 mars**. Dans les diagrammes quotidiens, la France hors Paris représente la première contribution le 24 mars. L’Allemagne arrive en tête les 25, 26 et 27, avec des contributions belges et néerlandaises particulièrement visibles le 25. Les parts sont lisibles par ordre de grandeur. Une contribution peut augmenter en proportion alors qu’elle diminue en µg/m³ si la concentration totale baisse. Ce résultat sur quatre jours décrit un épisode de PM2,5. Pour juger du respect de la limite annuelle, il faut des données à l’échelle de l’année.
 
 ### Document 13 — ADEME, zones à faibles émissions à travers l’Europe, septembre 2020
 
@@ -212,7 +220,7 @@ Le gain inclut des éléments qui ne sont pas des recettes : baisse de mortalit�
 
 #### Solution
 
-Le remplacement de **3 200 appareils** par le fonds Air Bois est un résultat d’exécution. Les réductions de **7 % pour les PM10 et de 10 % pour les NOx** attribuées aux actions du premier plan portent sur les émissions. Le test de conformité est différent : en 2017, la valeur limite annuelle de NO₂ était encore dépassée sur **une station sur trois**, alors que les limites des PM10 étaient respectées sur les quatre stations. Autre exemple exploitable : les poussières émises par SGL Carbon sont passées de 11 tonnes en 2010 à 7 tonnes en 2017 ; les 6 tonnes visées par l’arrêté de 2018 sont un objectif, non un résultat acquis.
+Le remplacement de **3 200 appareils** par le fonds Air Bois est un résultat d’exécution. Les réductions de **7 % pour les PM10 et de 10 % pour les NOx** attribuées aux actions du premier plan portent sur les émissions. Les mesures résidentielles représentent 64 % de cette baisse attribuée pour les PM10, et les mesures de transport routier 67 % de la baisse attribuée pour les NOx. Ces estimations portent sur les actions du plan, tandis que la courbe de 2000 à 2016 décrit l’évolution de l’ensemble des émissions de la vallée. Le test de conformité est différent : en 2017, la valeur limite annuelle de NO₂ était encore dépassée sur **une station sur trois**, alors que les limites des PM10 étaient respectées sur les quatre stations. Autre exemple exploitable : les poussières émises par SGL Carbon sont passées de 11 tonnes en 2010 à 7 tonnes en 2017 ; les 6 tonnes visées par l’arrêté de 2018 sont un objectif, non un résultat acquis.
 
 Le plan révisé donne une forme concrète à la coordination : préfet, DREAL et DDT, agences, association Atmo, collectivités, acteurs économiques et habitants ; 41 communes regroupées en cinq communautés de communes. Ses cinq axes, douze défis et trente actions associent notamment chauffage, fret, mobilité, contrôles et information. La leçon n’est pas de reproduire trente actions partout. Elle est de **confier chaque action à un pilote, l’articuler aux plans locaux de mobilité et d’aménagement, puis confronter les résultats des différents pilotes aux concentrations effectivement mesurées**.
 
@@ -227,13 +235,13 @@ Le plan révisé donne une forme concrète à la coordination : préfet, DREAL e
 
 ## Plan détaillé
 
-Le plan part des **écarts à corriger**, puis soumet chaque instrument à un test : peut-il réduire cet écart, dans ce territoire et dans un délai que l’autorité responsable peut justifier ? Cette progression évite une partie « droit », une partie « science » et une liste de propositions sans lien avec elles.
+Le plan part des **écarts à corriger** et évalue les dispositifs déjà mobilisés. Il distingue ensuite les mesures à engager d’ici juin 2023 et celles qui demandent un déploiement jusqu’en juin 2025. La note se termine sur les décisions que le cabinet doit prendre en 2022 pour lancer ces mesures.
 
 | Question de décision | Pièces à confronter | Ce qui ressort de la confrontation |
 |---|---|---|
 | Quel résultat est exigible ? | CJUE, Conseil d’État, code de l’environnement, OMS | Le respect de la limite est opposable ; la protection sanitaire justifie d’aller au-delà. |
 | Sur quel écart national agir ? | Objectifs réglementaires, inventaire CITEPA, projection du PREPA | Il faut séparer le déficit projeté de réduction et l’évolution effectivement mesurée. |
-| Quelle part est traitable localement ? | Copernicus, ADEME, PPA de l’Arve | L’action locale a prise sur certaines sources, mais la météo, la chimie et les apports extérieurs modifient le résultat. |
+| Quelle part est traitable localement ? | Copernicus, ADEME, PPA de l’Arve | Les PPA et les ZFE-m agissent sur les sources de proximité. Les variations des apports extérieurs justifient une action coordonnée avec les pays voisins. |
 | Une hausse de taxe suffit-elle ? | Mission d’inspection, barème, réponse ministérielle | Ni la couverture des sources ni le niveau du signal-prix ne le permettent ; la réforme doit préserver la surveillance. |
 | Que gagne la population et à quel prix ? | Enjeux de santé, étude MobilAir, procédure des ZFE-m | Choisir des mesures combinées, évaluer les gains d’exposition et publier aussi les coûts supportés par les usagers. |
 
@@ -248,11 +256,11 @@ Le plan part des **écarts à corriger**, puis soumet chaque instrument à un te
 #### Solution
 
 - **I.1 — Définir le résultat dont l’État doit répondre.** Partir d’un exemple de limite assortie de sa durée. Expliquer en quoi l’arrêt de la CJUE et la décision du Conseil d’État sont complémentaires : le premier établit le manquement ; la seconde traite de l’exécution d’une injonction nationale. Ne pas présenter les douze zones européennes et les treize zones de l’injonction comme deux termes d’une série identique.
-- **I.2 — Expliquer pourquoi l’amélioration moyenne masque des situations locales.** Les rejets, leur transport, leur transformation puis l’exposition des habitants sont des étapes différentes. Utiliser l’exemple parisien pour la variabilité du fond et l’Arve pour la persistance d’un dépassement à une station. Les repères de l’OMS et les dommages sanitaires empêchent de réduire la politique à la seule levée des contentieux.
-- **I.3 — Repérer les engagements nationaux les plus fragiles.** Comparer les scénarios à 2030 : l’ammoniac appelle des mesures nouvelles importantes ; le soufre et les solvants demeurent à traiter ; pour les NOx, le scénario sans action supplémentaire ne laisse aucune marge. Prévoir la confrontation avec l’inventaire réel plutôt que transformer l’évaluation de 2017 en bilan de 2022.
+- **I.2 — Expliquer pourquoi l’amélioration moyenne masque des situations locales.** Les rejets, leur transport, leur transformation puis l’exposition des habitants sont des étapes différentes. Utiliser l’exemple parisien pour la variabilité du fond et l’Arve pour la persistance d’un dépassement à une station malgré les gains du PPA. Les repères de l’OMS et les dommages sanitaires et environnementaux étayent l’intérêt de poursuivre les réductions d’exposition.
+- **I.3 — Repérer les engagements nationaux les plus fragiles.** Partir des baisses observées depuis 2000 dans les graphiques du CITEPA, puis comparer avec les projections à 2025 et 2030. L’ammoniac appelle des mesures nouvelles dès 2025. Le soufre et les solvants demeurent à traiter à l’horizon 2030. Pour les NOx, le scénario sans action supplémentaire atteint tout juste l’objectif de 2030.
 - *Transition* : les causes des écarts différant d’un territoire et d’un polluant à l’autre, un instrument uniforme ne peut apporter partout la preuve d’un retour rapide sous les limites.
 
-### Partie II — Associer à chaque source un levier, un responsable et une preuve d’effet
+### Partie II — Accélérer la conformité à un an et réduire la pollution de fond à trois ans
 
 > [!INDICATION]
 > Pour une restriction automobile, une aide au remplacement d’un appareil et une taxe, identifier qui décide et qui supporte le coût.
@@ -262,12 +270,26 @@ Le plan part des **écarts à corriger**, puis soumet chaque instrument à un te
 
 #### Solution
 
-- **II.1 — Engager les plans territoriaux sans attendre le prochain cycle national.** Le ministre conduit le PREPA ; le préfet révise le PPA avec les collectivités ; l’autorité locale compétente arrête la ZFE-m. Demander sous six mois une comparaison des options dans les zones prioritaires, sans suspendre les obligations déjà applicables. Tester la restriction du trafic avec et sans offre nouvelle de transports, contrôler les reports sur les communes voisines et combiner cette mesure avec le remplacement des appareils au bois. Aides sous conditions de ressources et solutions de mobilité sont des conditions de réalisation, non une compensation à renvoyer après l’entrée en vigueur.
-- **II.2 — Affecter les instruments nationaux aux émissions qu’ils peuvent effectivement réduire.** Instruire avec les acteurs agricoles des pratiques limitant les pertes d’ammoniac ; vérifier leur taux d’adoption et les tonnes évitées. Sur les sites industriels, associer prescriptions, contrôles, réduction du soufre et substitution de solvants. Si une réforme législative de la TGAP Air est retenue, simuler les effets par site avant de choisir assiette, modulation et trajectoire de taux. Ne pas demander au préfet de modifier lui-même un tarif national.
+- **II.1 — D’ici juin 2023, lancer les mesures territoriales les plus urgentes.** Le préfet révise le PPA avec les collectivités et lance les actions prioritaires. L’autorité locale compétente prépare les arrêtés et tient la première échéance de restrictions au 1er janvier 2023 dans les ZFE-m concernées. Tester les restrictions avec et sans offre nouvelle de transports, contrôler les reports sur les communes voisines et chiffrer le coût des aides à la mobilité et au chauffage. Mettre en place les aides et les alternatives de mobilité avant les restrictions réduit le risque d’exclure les ménages modestes.
+- **II.2 — D’ici juin 2025, déployer les mesures territoriales et nationales.** Étendre les fonds de remplacement des appareils au bois et développer les mobilités alternatives dans les bassins prioritaires. Organiser les étapes ZFE-m de 2024 et 2025 selon les régimes du document 14. Au titre du PREPA arrêté par le ministre, instruire avec le ministère de l’agriculture des pratiques limitant les pertes d’ammoniac et comparer le coût des équipements aux tonnes évitées. Sur les sites industriels, associer prescriptions, contrôles, réduction du soufre et substitution de solvants. Si une réforme législative de la TGAP Air est retenue, simuler les effets par site avant de choisir assiette, modulation et trajectoire de taux. La DGEC peut s’appuyer sur l’Ineris et la représentation permanente pour proposer aux partenaires européens des actions sectorielles à partir des scénarios Copernicus.
 - **II.3 — Financer l’observation et organiser la correction.** Prévoir un socle pluriannuel pour les AASQA et distinguer fonctionnement des stations, renouvellement des appareils et nouvelles surveillances. À scénario météorologique comparable, estimer avant décision le gain propre de chaque action ; après réalisation, confronter les hypothèses au parc observé et aux mesures de fond et de proximité. Publier chaque année concentrations, fréquences de dépassement, population exposée et coûts sociaux. Si le calendrier n’est pas tenu, examiner d’abord si la mesure a été appliquée puis, si elle l’a été, si son effet avait été surestimé. La première situation appelle un renforcement de l’exécution ; la seconde, un changement de mesure.
 
 > [!METHODE]
 > Pour apprécier une ZFE-m, suivre trois lignes distinctes. **Réalisation** : quels véhicules circulent encore dans la zone ? **Effet physique** : quelle concentration mesure-t-on en bord de voie, à météo et fond comparables ? **Effet pour les habitants** : combien de personnes ne sont plus exposées au dépassement, et à quel coût de déplacement ? Une ligne manquante limite ce que l’on peut affirmer sur la réussite du dispositif.
+
+### Partie III — Soumettre au cabinet les décisions à prendre d’ici fin 2022
+
+> [!INDICATION]
+> Remonter de l’échéance réglementaire de janvier 2023 et de la préparation du budget 2023 vers les décisions et consultations à engager dès l’été.
+
+#### Solution
+
+- **III.1 — D’ici début juillet, lancer les travaux.** Faire valider par le cabinet une instruction préparée par la DGEC pour les préfets. Faire remonter l’état des concentrations, de l’exposition et de la mise en œuvre des mesures dans les zones prioritaires, avec l’appui des AASQA.
+- **III.2 — D’ici début septembre, décider des premières mesures et du financement.** Comparer les scénarios chiffrés des préfets et des collectivités, arbitrer les aides et le socle de surveillance pour 2023, puis vérifier le calendrier des arrêtés et de l’information dans les ZFE-m concernées.
+- **III.3 — D’ici fin 2022, valider les engagements et installer le suivi.** Arrêter les calendriers et pilotes des PPA. Confier à la DGEC la préparation des mesures de réduction de l’ammoniac avec le ministère de l’agriculture, la prise de contact avec les partenaires européens et le tableau de bord trimestriel. Prévoir un réexamen des mesures si la date de conformité estimée recule.
+
+> [!JURY]
+> Le jury valorise un calendrier qui désigne les pilotes et prépare l’exécution des mesures proposées à un an et à trois ans. [Rapport du jury 2022, p. 70–72](https://www.insp.gouv.fr/files/files/concours/ressources-utiles/sujets-meilleurs-copies/sujets-copies-rapports/rapport_de_m_alain_beretz_president_des_jurys_de_concours_de_2022_0.pdf#page=70)
 
 ## Pièges à éviter
 
