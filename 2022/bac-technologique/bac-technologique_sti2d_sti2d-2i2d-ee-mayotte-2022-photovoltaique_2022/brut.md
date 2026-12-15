@@ -1,8 +1,10 @@
-# Bac technologique STI2D — sti2d 2i2d ee mayotte 2022 photovoltaique 2022 · Corrigé
+# Bac technologique STI2D — 2I2D, Énergies et Environnement · Mayotte 2022 · Centrale photovoltaïque de Porette de Nérone · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -32,7 +34,7 @@ $$\boxed{N_{\mathrm{tep}}\simeq490\,\mathrm{tep}}$$
 
 #### Solution
 
-La production annuelle s’obtient en multipliant la surface par la productivité annuelle de la culture, exprimée ici en tep par hectare.
+La production annuelle maximale s’obtient en multipliant la surface par la productivité maximale des biocarburants de deuxième génération.
 
 $$E_{\mathrm{bio}}=7{,}8\,\mathrm{ha}\times7{,}5\,\mathrm{tep/(ha\cdot an)}$$
 
@@ -130,7 +132,9 @@ Sur le DR3, pour une même inclinaison des deux panneaux, tracer la droite passa
 
 #### Solution
 
-Sur la portion de matinée représentée, le **backtracking est utilisé de 9 h à environ 10 h**. Il réduit l’inclinaison pour dégager la rangée voisine. **À partir d’environ 10 h, le tracking prend le relais** sur la suite de la plage dessinée, jusqu’au repère 14 h du DR3. Le changement de mode correspond à la disparition de l’ombre avec les panneaux inclinés à $45^\circ$ en valeur absolue.
+Sur la portion de matinée représentée, le **backtracking est utilisé de 9 h à environ 10 h**. Il réduit l’inclinaison pour dégager la rangée voisine. Vers 10 h, l’ombre disparaît même à $-45^\circ$ (Q2.3). **La commande de suivi peut alors reprendre** jusqu’au repère 14 h du DR3.
+
+Pour estimer quand les panneaux peuvent être perpendiculaires aux rayons, on prend comme référence le milieu des deux pivots, à l’aplomb du repère 14 h. Depuis ce milieu, la normale au panneau en butée à $-45^\circ$ monte vers l’est à $45^\circ$ et rencontre la trajectoire solaire vers 12 h. Avec cette lecture du DR3, les panneaux restent en butée de 10 h à environ 12 h, puis **le suivi perpendiculaire est possible d’environ 12 h à 14 h**.
 
 ## Partie 3 — Comment répartir les panneaux photovoltaïques sur le terrain ?
 
@@ -409,7 +413,7 @@ $$G_{\mathrm{centrale}}=\frac{G_{\mathrm{ap}}}{E_{\mathrm{fixe}}}\,E_{\mathrm{ce
 
 $$G_{\mathrm{centrale}}\simeq\frac{196}{1\,330}\times4\,970\,\mathrm{MWh}$$
 
-$$\boxed{G_{\mathrm{centrale}}\simeq732\,\mathrm{MWh/an}}$$
+$$\boxed{G_{\mathrm{centrale}}\simeq732\,\mathrm{MWh}}$$
 
 ### QA.4
 
@@ -419,7 +423,7 @@ Le fonctionnement cumulé par moteur représente $365\times2/60$ heures par an. 
 
 $$E_{\mathrm{acm}}=101\times4{,}680\,\mathrm{kW}\times\frac{2}{60}\,\mathrm h\times365$$
 
-$$\boxed{E_{\mathrm{acm}}\simeq5{,}75\,\mathrm{MWh/an}}$$
+$$\boxed{E_{\mathrm{acm}}\simeq5{,}75\,\mathrm{MWh}}$$
 
 ### QA.5
 
@@ -429,7 +433,7 @@ On retranche la consommation des motoréducteurs au supplément de production. E
 
 $$G_{\mathrm{net}}=G_{\mathrm{centrale}}-E_{\mathrm{acm}}$$
 
-$$\boxed{G_{\mathrm{net}}\simeq727\,\mathrm{MWh/an}}$$
+$$\boxed{G_{\mathrm{net}}\simeq727\,\mathrm{MWh}}$$
 
 Les motoréducteurs consomment environ **0,8 % de l’énergie supplémentaire**. Le tracking reste nettement avantageux dans ce bilan, avec un gain net proche de **15 %** de la production sans tracker.
 

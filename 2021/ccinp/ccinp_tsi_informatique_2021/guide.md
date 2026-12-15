@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve d'informatique de la filière TSI, durée 3 heures, calculatrices interdites. Le sujet comporte **deux parties indépendantes** et **28 questions** (Q1 à Q28). Thème de la partie I : l'**optimisation du chargement d'un camion** d'une entreprise de livraison — un problème de sac à dos 0/1 : un exemple chiffré traité à la main (I.1), une méthode gloutonne par ratios (I.2), une méthode récursive exacte (I.3) puis sa mémoïsation (I.4). Thème de la partie II : la **base de données des livraisons** de l'entreprise (clé primaire, requêtes SQL avec jointures, Q21–Q24) et le **codage binaire** des identifiants clients sur 8 bits (Q25–Q28).
@@ -11,7 +13,7 @@
 - **Partie I — Optimisation du chargement** (Q1–Q20) : énumération sur un petit exemple (Q1–Q3), listes et fonctions simples (Q4–Q5), tri par insertion et complexité (Q6–Q9), limites de la méthode intuitive (Q10) et tri parallèle (Q11–Q13), récursivité exacte (Q14–Q18), mémoïsation (Q19–Q20).
 - **Partie II — Données liées aux livraisons** (Q21–Q28) : modèle relationnel et clé primaire (Q21), requêtes SQL avec jointures (Q22–Q24), codage binaire et conversion décimale (Q25–Q28).
 
-Notions du programme mobilisées : listes et parcours en Python, tri par insertion et calcul de complexité, récursivité et mémoïsation, bases de données SQL (`SELECT`, `WHERE`, `JOIN`, `COUNT`), arithmétique binaire (poids des bits, schéma de Horner).
+Notions mobilisées : listes et parcours en Python, tri par insertion et calcul de complexité, récursivité et mémoïsation introduite par le sujet, bases de données SQL (`SELECT`, `WHERE`, `JOIN`, `COUNT`), arithmétique binaire (poids des bits, schéma de Horner).
 
 Questions abordables à ne pas laisser passer : Q1–Q5, Q7, Q9, Q12, Q16, Q18–Q19, Q22, Q25, Q28. Questions plus délicates : Q6 (déroulement pas à pas), Q8 (complexités), Q10–Q11 (perte de correspondance puis tri d'indices), Q13 (commentaire sur le glouton), Q15 (terminaison), Q17 et Q20 (compléter du code récursif), Q24 (trois conditions sur les zones), Q26 (trouver deux erreurs), Q27 (Horner). Gestion du temps : environ 1 h 30 par partie, en commençant par I.1, I.2 et les questions SQL simples.
 
@@ -19,7 +21,9 @@ Questions abordables à ne pas laisser passer : Q1–Q5, Q7, Q9, Q12, Q16, Q18�
 
 Rappel de cours : le problème posé est un **sac à dos 0/1** — chaque produit est pris entièrement ou pas du tout. On cherche $I \subseteq \{1, \dots, n\}$ tel que $\sum_{i \in I} p_i \le P_{\max}$ et $\sum_{i \in I} v_i$ soit maximal. En Python, les listes sont indexées à partir de **0** : le produit $i$ de l'énoncé (numérotation 1 à $n$) est `P[i-1]`, `V[i-1]` ; `range(1, n + 1)` parcourt les entiers de 1 à $n$ inclus.
 
-**Sous-partie I.1 — Un exemple** : $n = 4$, $P_{\max} = 8$, $P = [3, 2, 1, 4]$, $V = [4, 3, 1, 9]$ ; les trois questions se font à la main, par énumération des cargaisons possibles.
+## Sous-partie I.1 — Un exemple
+
+Ici $n = 4$, $P_{\max} = 8$, $P = [3, 2, 1, 4]$, $V = [4, 3, 1, 9]$ ; les trois questions se font à la main, par énumération des cargaisons possibles.
 
 ### Q1
 
@@ -33,7 +37,9 @@ Rappel de cours : le problème posé est un **sac à dos 0/1** — chaque produi
 
 - **Quatre produits** : la cargaison $\{1, 2, 3, 4\}$ a un poids total $3 + 2 + 1 + 4 = 10 > P_{\max} = 8$ : elle viole la contrainte (1), elle n'est pas admissible.
 - **Un produit** : la meilleure cargaison d'un seul produit est $\{4\}$, de profit $v_4 = 9$. Or $\{3, 4\}$ est admissible ($p_3 + p_4 = 1 + 4 = 5 \le 8$) et rapporte $v_3 + v_4 = 10 > 9$ : aucune cargaison d'un seul produit ne maximise le profit.
-- **Deux produits** : les paires admissibles et leurs profits sont $\{1,2\}$ : 7, $\{1,3\}$ : 5, $\{1,4\}$ : 13, $\{2,3\}$ : 4, $\{2,4\}$ : 12, $\{3,4\}$ : 10 ; le maximum est 13, atteint par $\{1,4\}$. Or le triplet $\{1,3,4\}$ est admissible ($3 + 1 + 4 = 8 \le 8$) et rapporte $4 + 1 + 9 = 14 > 13$ : aucune paire ne maximise le profit.
+- **Deux produits** : les paires admissibles et leurs profits sont $\{1,2\}$ : 7, $\{1,3\}$ : 5, $\{1,4\}$ : 13, $\{2,3\}$ : 4, $\{2,4\}$ : 12, $\{3,4\}$ : 10.
+
+  Le maximum est 13, atteint par $\{1,4\}$. Or le triplet $\{1,3,4\}$ est admissible ($3 + 1 + 4 = 8 \le 8$) et rapporte $4 + 1 + 9 = 14 > 13$ : aucune paire ne maximise le profit.
 
 > [!METHODE]
 > Pour montrer qu'une famille de cargaisons ne contient pas l'optimum, il suffit d'exhiber une cargaison admissible (hors de cette famille) de profit strictement supérieur au meilleur profit de la famille.
@@ -67,9 +73,13 @@ Les cargaisons de trois produits respectant le poids maximal sont donc $\{1,2,3\
 
 #### Solution
 
-En parcourant toutes les cargaisons admissibles — un produit : au plus 9 (Q1) ; deux produits : au plus 13 (Q1) ; trois produits : au plus 14 (Q2) ; quatre produits : aucune — la cargaison maximisant le profit est $I = \{1, 3, 4\}$, de poids $8 \le P_{\max}$.
+La cargaison vide rapporte 0. Le profit ne dépasse pas 9 pour un produit et 13 pour deux produits (Q1). Les quatre produits ensemble dépassent la capacité. Parmi les triplets admissibles (Q2), seul $I = \{1, 3, 4\}$ atteint 14, pour un poids égal à $P_{\max} = 8$. C'est donc la cargaison optimale.
 
-$$\boxed{\text{profit maximal} = v_1 + v_3 + v_4 = 14 \text{ centaines d'euros, soit } 1\,400\ \text{€}}$$
+$$\boxed{\text{profit maximal} = v_1 + v_3 + v_4 = 14 \text{ centaines d'euros, soit } 1\,400\ \text{euros}}$$
+
+## Sous-partie I.2 — Une méthode intuitive pour la résolution du problème
+
+On classe les produits par rentabilité $v_i / p_i$ décroissante, puis on les ajoute un à un dans la cargaison sans dépasser $P_{\max}$.
 
 ### Q4
 
@@ -105,8 +115,6 @@ def Ratio(P, V):
 
 `Ratio(P, V)` renvoie la liste des $v_i / p_i$, dans le même ordre que les produits.
 
-**Sous-partie I.2 — Une méthode intuitive.** Rappel de cours : le **tri par insertion** insère à l'itération $i$ l'élément $x = L[i]$ à sa place dans la partie $L[0..i-1]$ déjà triée, par décalages successifs vers la droite (`while j > 0 and x < L[j-1]`). En Python, une **chaîne de caractères est immuable** : on ne peut pas écrire `L[j] = ...` sur une chaîne, mais on peut le faire sur une liste. Rappel sur les complexités : $O(n)$ signifie « au plus de l'ordre de $n$ opérations », $O(n^2)$ « au plus de l'ordre de $n^2$ ».
-
 ### Q6
 
 > [!INDICATION]
@@ -135,7 +143,7 @@ La boucle `for i in range(1, len(L))` s'exécute pour $i = 1, 2, 3$ : il y a **3
 
 #### Solution
 
-**Non** pour une chaîne de caractères : l'affectation `L[j] = L[j-1]` est impossible sur une chaîne, qui est **immuable** en Python (elle lèverait `TypeError`). En revanche, la comparaison `x < L[j-1]` fonctionnerait entre caractères : les chiffres sont ordonnés selon leur code Unicode, avec `'0' < '1' < \dots < '9'`. Sur une **liste de caractères** — `Tri(list(chaine))` — le tri fonctionnerait donc correctement.
+**Non.** Une chaîne est **immuable** en Python. Dès que sa longueur vaut au moins deux, l'affectation `L[j] = L[j-1]` (ligne 7) ou, même sans décalage, `L[j] = x` (ligne 9) provoque une `TypeError`. En revanche, la comparaison `x < L[j-1]` fonctionne entre chiffres, car leurs codes Unicode sont croissants de `'0'` à `'9'`. Sur une **liste de caractères** — `Tri(list(chaine))` — le tri fonctionnerait donc correctement.
 
 > [!PIEGE]
 > En Python, chaîne et liste de caractères ne se comportent pas de la même manière pour les affectations par indice : `s[0] = 'a'` échoue, `l[0] = 'a'` fonctionne.
@@ -146,17 +154,20 @@ La boucle `for i in range(1, len(L))` s'exécute pour $i = 1, 2, 3$ : il y a **3
 > Reconnaître l'algorithme : à chaque itération, que fait-on de x = L[i] par rapport à la partie gauche de la liste ?
 
 > [!INDICATION]
-> Pire cas (liste décroissante) : combien de comparaisons à l'itération i, au total ? Meilleur cas (liste déjà triée) : combien de comparaisons par itération ?
+> Pire cas (liste strictement décroissante) : combien de comparaisons à l'itération i, au total ? Meilleur cas (liste déjà triée) : combien de comparaisons par itération ?
 
 #### Solution
 
-`Tri` est le **tri par insertion**.
+`Tri` est le **tri par insertion**. À l'itération $i$, l'élément $x = L[i]$ est inséré à sa place dans la partie $L[0..i-1]$, déjà triée, par décalages successifs vers la droite.
 
-- **Pire cas** (liste triée par ordre décroissant) : à l'itération $i$, $x$ est plus petit que chacun des $i$ éléments qui le précèdent, soit $i$ comparaisons ; au total $\sum_{i=1}^{n-1} i = \frac{n(n-1)}{2}$ comparaisons, soit une complexité en $O(n^2)$.
+On compte les comparaisons entre éléments (`x < L[j-1]`). Le test `j > 0` porte sur un indice.
+
+- **Pire cas** (liste strictement décroissante) : à l'itération $i$, $x$ est plus petit que tous ses prédécesseurs. On les compare donc tous à $x$, ce qui donne le maximum de $i$ comparaisons. On effectue au total $\sum_{i=1}^{n-1} i = \frac{n(n-1)}{2}$ comparaisons, soit une complexité en $O(n^2)$.
 - **Meilleur cas** (liste déjà triée par ordre croissant) : à chaque itération, le test $x < L[i-1]$ est faux dès la première comparaison, soit $n - 1$ comparaisons au total, d'où une complexité en $O(n)$.
 
 > [!METHODE]
-> Pour la complexité d'un tri par insertion, compter les comparaisons de la boucle `while` à chaque itération i : au pire i, au mieux 1.
+> À chaque insertion, compter les comparaisons entre éléments. Quand `j` atteint 0, Python s'arrête au premier test du `and` sans comparer de nouveau les valeurs.
+> La notation $O(n)$ indique une borne supérieure proportionnelle à $n$ pour les grandes tailles. Pour $O(n^2)$, la borne est proportionnelle à $n^2$.
 
 ### Q9
 
@@ -228,7 +239,7 @@ La fonction renvoie le couple `(P2, V2)` : poids et valeurs triés par ordre dé
 ### Q12
 
 > [!INDICATION]
-> Dans le squelette du document réponse, SP est le poids cumulé et SV le profit cumulé ; la boucle while doit continuer tant que l'ajout du produit i ne fait pas dépasser Pmax : écrire la condition sur SP + P2[i].
+> Avant de tester le poids qu'aurait la cargaison après l'ajout du prochain produit, comment vérifier que ce produit existe encore ?
 
 > [!INDICATION]
 > Que faut-il renvoyer à la fin : le poids cumulé ou le profit cumulé ?
@@ -241,22 +252,22 @@ def Vmax(P, V, Pmax):
     SP = 0
     SV = 0
     i = 0
-    while SP + P2[i] <= Pmax:
+    while i < len(P2) and SP + P2[i] <= Pmax:
         SP = SP + P2[i]
         SV = SV + V2[i]
         i = i + 1
     return SV
 ```
 
-La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que le poids cumulé augmenté du poids du produit suivant ne dépasse pas `Pmax` ; c'est le profit cumulé `SV` qui est renvoyé.
+Le test `i < len(P2)` empêche de lire `P2[i]` après le dernier produit. La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que le poids cumulé augmenté du poids du produit suivant ne dépasse pas `Pmax` ; c'est le profit cumulé `SV` qui est renvoyé.
 
 > [!PIEGE]
-> La condition porte sur `SP + P2[i]` (poids qu'aurait la cargaison en ajoutant le produit i), pas sur `SP` seul : avec `SP <= Pmax`, on ajouterait un produit de trop. Variante prudente : `while i < len(P2) and SP + P2[i] <= Pmax` pour éviter un dépassement d'indice si tous les produits tiennent.
+> Avec `SP <= Pmax` seul, on risque d'ajouter un produit de trop. Avec le test du poids seul, si tous les produits tiennent, la boucle finit par lire `P2[len(P2)]` et provoque une `IndexError`.
 
 ### Q13
 
 > [!INDICATION]
-> Calculer les quatre ratios v_i/p_i, les classer par ordre décroissant, puis en déduire l'ordre des produits et les listes P2, V2 renvoyées par Tri2.
+> Calculer les quatre ratios $v_i/p_i$, les classer par ordre décroissant, puis en déduire l'ordre des produits et les listes P2, V2 renvoyées par Tri2.
 
 > [!INDICATION]
 > Appliquer Vmax : quels produits sont ajoutés avant que le poids cumulé + poids du produit suivant dépasse 8 ? Quel profit obtient-on ? Le comparer à l'optimum de Q3.
@@ -265,22 +276,26 @@ La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que 
 
 Les ratios sont $\left[\frac{4}{3} \approx 1{,}33,\ \frac{3}{2} = 1{,}5,\ \frac{1}{1} = 1,\ \frac{9}{4} = 2{,}25\right]$. Par ordre décroissant : produit 4 (2,25), produit 2 (1,5), produit 1 (1,33), produit 3 (1). Donc `Tri2(P, V)` renvoie $P_2 = [4, 2, 3, 1]$ et $V_2 = [9, 3, 4, 1]$.
 
-Méthode gloutonne : on ajoute le produit 4 (poids cumulé 4, profit 9), puis le produit 2 (poids cumulé 6, profit 12) ; le produit suivant, de poids 3, porterait le poids total à $6 + 3 = 9 > 8$ : on s'arrête.
+Méthode gloutonne : on ajoute le produit 4 (poids cumulé 4, profit 9), puis le produit 2 (poids cumulé 6, profit 12) ; le produit 1, de poids 3, porterait le poids total à $6 + 3 = 9 > 8$ : la boucle du document réponse s'arrête donc avant d'examiner le produit 3.
 
 $$\boxed{\text{profit obtenu par la méthode gloutonne} = 12 \text{ centaines d'euros}}$$
 
-**Commentaire** : $12 < 14$, optimum trouvé en Q3 et atteint par $\{1, 3, 4\}$ : la méthode gloutonne par ratios **n'est pas exacte** pour le problème de sac à dos 0/1 (elle le serait pour la version fractionnaire, où l'on peut prendre une fraction d'un produit) ; sur cet exemple, elle fournit une solution sous-optimale.
+**Commentaire** : $12 < 14$, optimum trouvé en Q3 et atteint par $\{1, 3, 4\}$ : la méthode gloutonne par ratios **n'est pas exacte** pour le problème de sac à dos 0/1.
 
 > [!PIEGE]
-> Ne pas conclure que la méthode gloutonne « ne marche pas » : elle fournit une solution admissible (12), mais pas l'optimum (14). C'est le propre du sac à dos 0/1.
+> Le squelette de Q12 impose l'arrêt au premier refus. Si l'on sautait le produit 1 pour essayer le produit 3, le profit passerait à $12 + 1 = 13$. Cette variante resterait elle aussi en dessous de l'optimum.
 
-**Sous-partie I.3 — Une méthode récursive.** Rappel de cours : une fonction **récursive** s'appelle elle-même sur des arguments « plus petits » ; il faut toujours un **cas de base** qui termine la récursion. Ici $S(i, \omega)$ est la valeur maximale cumulée obtenable avec les $i$ premiers produits dans un camion de capacité $\omega$, avec la relation (3) :
+## Sous-partie I.3 — Une méthode récursive
 
-$$S(i, \omega) = \begin{cases}
+Rappel de cours : une fonction **récursive** s'appelle elle-même sur des arguments « plus petits » ; il faut toujours un **cas de base** qui termine la récursion. Ici $S(i, \omega)$ est la valeur maximale cumulée obtenable avec les $i$ premiers produits dans un camion de capacité $\omega$, avec la relation (3) :
+
+$$
+S(i, \omega) = \begin{cases}
 0 & \text{si } i = 0 \\
 S(i-1, \omega) & \text{si } i > 0 \text{ et } p_i > \omega \\
 \max\bigl(S(i-1, \omega),\ v_i + S(i-1, \omega - p_i)\bigr) & \text{si } i > 0 \text{ et } p_i \le \omega
-\end{cases}$$
+\end{cases}
+$$
 
 Attention à l'indexation : le produit $i$ de l'énoncé est `P[i-1]` en Python.
 
@@ -290,16 +305,21 @@ Attention à l'indexation : le produit $i$ de l'énoncé est `P[i-1]` en Python.
 > Cas i = 0 : combien de produits disponibles, quelle valeur maximale ?
 
 > [!INDICATION]
-> Cas p_i > ω : le produit i peut-il être pris ? que reste-t-il comme problème ?
+> Si $p_i > \omega$, le produit $i$ peut-il être pris ? Quel sous-problème reste-t-il à résoudre ?
 
 > [!INDICATION]
-> Cas p_i ≤ ω : deux choix disjoints (prendre ou non le produit i) ; si on le prend, quelle capacité reste-t-il et quelle valeur rapporte-t-il ? Le max des deux.
+> Si $p_i \le \omega$, comparer les deux choix possibles. Quelle capacité reste-t-il si l'on prend le produit $i$ et quelle valeur rapporte-t-il ?
 
 #### Solution
 
 - **Cas $i = 0$** : il n'y a aucun produit disponible, la valeur maximale cumulée est 0.
-- **Cas $i > 0$ et $p_i > \omega$** : le produit $i$ ne tient pas dans la capacité restante $\omega$ (contrainte de poids) : il est forcément exclu, et la meilleure valeur avec les $i$ premiers produits est celle obtenue avec les $i - 1$ premiers, soit $S(i-1, \omega)$.
-- **Cas $i > 0$ et $p_i \le \omega$** : deux choix, disjoints et exhaustifs : ne pas prendre le produit $i$, d'où la valeur $S(i-1, \omega)$ ; ou le prendre, ce qui rapporte $v_i$ et laisse une capacité $\omega - p_i$ pour les $i - 1$ premiers produits, d'où $v_i + S(i-1, \omega - p_i)$. Le meilleur des deux choix est $S(i, \omega)$.
+- **Cas $i > 0$ et $p_i > \omega$** : le produit $i$ ne tient pas dans la capacité restante $\omega$ (contrainte de poids) : il est forcément exclu.
+  La meilleure valeur avec les $i$ premiers produits est celle obtenue avec les $i - 1$ premiers, soit $S(i-1, \omega)$.
+- **Cas $i > 0$ et $p_i \le \omega$** : deux choix sont possibles, disjoints et exhaustifs.
+  - Ne pas prendre le produit $i$, d'où la valeur $S(i-1, \omega)$.
+  - Le prendre, ce qui rapporte $v_i$ et laisse une capacité $\omega - p_i$ pour les $i - 1$ premiers produits, d'où $v_i + S(i-1, \omega - p_i)$.
+
+  Le meilleur des deux choix est $S(i, \omega)$.
 
 ### Q15
 
@@ -307,19 +327,21 @@ Attention à l'indexation : le produit $i$ de l'énoncé est `P[i-1]` en Python.
 > Dans chaque appel récursif, comment évolue i ? Peut-il augmenter ou stagner ?
 
 > [!INDICATION]
-> i est un entier positif ou nul : que se passe-t-il au bout d'au plus n appels ? Pourquoi ω - p_i reste-t-il ≥ 0 ?
+> Combien d'appels peut-on emboîter sur une branche en partant de $i=n$ ? Pourquoi $\omega - p_i$ reste-t-il positif ou nul dans la branche où l'on prend le produit ?
 
 #### Solution
 
-À chaque appel récursif, l'indice $i$ décroît strictement de 1 (et $\omega$ ne peut que diminuer : dans le troisième cas, $\omega - p_i \ge 0$ puisque $p_i \le \omega$). Comme $i$ est un entier positif ou nul, il atteint 0 en au plus $n$ appels récursifs ; or $i = 0$ est le cas de base, qui renvoie 0 sans nouvel appel. L'algorithme termine donc toujours.
+À chaque appel récursif, l'indice $i$ décroît de 1. La capacité reste inchangée ou devient $\omega - p_i \ge 0$ lorsque $p_i \le \omega$.
+
+Sur chaque branche, après au plus $n$ appels récursifs, on atteint le cas de base $i = 0$, qui renvoie 0 sans nouvel appel. Chaque appel engendre au plus deux sous-appels. L'arbre des appels est donc fini et l'algorithme termine.
 
 > [!METHODE]
-> Pour prouver la terminaison d'un algorithme récursif : exhiber un « variant » (ici i), entier positif, qui décroît strictement à chaque appel et bloque sur le cas de base.
+> Pour prouver la terminaison d'un algorithme récursif : exhiber un « variant » (ici i), entier positif ou nul, qui décroît strictement à chaque appel et bloque sur le cas de base.
 
 ### Q16
 
 > [!INDICATION]
-> Un test `if` suffit : renvoyer a si a > b, sinon b.
+> Comment choisir la valeur à renvoyer à l'aide d'un seul test `if`, y compris en cas d'égalité ?
 
 #### Solution
 
@@ -333,7 +355,7 @@ def Max(a, b):
 ### Q17
 
 > [!INDICATION]
-> Traduire la relation (3) en Python en complétant le squelette : le cas de base i == 0 renvoie 0 ; si P[i-1] > w, on exclut le produit i ; sinon on renvoie le Max des deux choix.
+> Reprendre les trois cas de la relation (3). Dans le dernier, quelles capacités faut-il transmettre aux deux appels récursifs ?
 
 > [!INDICATION]
 > Attention : dans le squelette, le produit i de l'énoncé est P[i-1], V[i-1] (indexation Python à partir de 0).
@@ -353,7 +375,7 @@ def recur(P, V, i, w):
 ### Q18
 
 > [!INDICATION]
-> Réutiliser les données de I.1 (P, V, Pmax = 8) et appeler recur avec le premier indice i = n = 4 et ω = Pmax.
+> Réutiliser les listes de I.1. Quelles valeurs initiales de `i` et `w` permettent à `recur` de considérer tous les produits et toute la capacité du camion ?
 
 #### Solution
 
@@ -366,12 +388,14 @@ print(recur(P, V, len(P), Pmax))    # affiche 14
 
 Le résultat est le profit maximal de la sous-partie I.1, soit **14** (centaines d'euros), conforme à Q3.
 
-**Sous-partie I.4 — Amélioration par mémoïsation.** Rappel de cours : la **mémoïsation** consiste à stocker dans un tableau les résultats déjà calculés pour ne pas les recalculer. Un tableau 2D de taille $(n+1) \times (P_{\max}+1)$ se représente en Python par une **liste de listes** ; pour l'initialiser à $-1$ sans piège, utiliser une compréhension `[[−1]*(Pmax+1) for ...]` et non `[[-1]*(Pmax+1)]*(n+1)` (qui créerait n+1 alias de la même liste).
+## Sous-partie I.4 — Amélioration de la méthode récursive
+
+Rappel de cours : la **mémoïsation** consiste à stocker dans un tableau les résultats déjà calculés pour ne pas les recalculer. Un tableau 2D de taille $(n+1) \times (P_{\max}+1)$ se représente en Python par une **liste de listes**.
 
 ### Q19
 
 > [!INDICATION]
-> Une seule instruction : une compréhension de liste externe pour les n+1 lignes, et [-1] * (Pmax + 1) pour chaque ligne.
+> Comment créer une liste neuve à chaque itération d'une compréhension pour que les lignes de `Memoire` soient indépendantes ?
 
 #### Solution
 
@@ -387,12 +411,14 @@ La compréhension externe crée les $n+1$ lignes, et la liste `[-1] * (Pmax + 1)
 ### Q20
 
 > [!INDICATION]
-> Compléter le squelette étape par étape : si Memoire[i][w] > -1, renvoyer la valeur mémoïsée ; si P[i-1] > w, mémoïser l'appel sans le produit ; sinon mémoïser les deux appels (avec et sans le produit) avant de faire le max.
+> Repérer les deux instructions `return` à compléter. Où trouver le résultat déjà connu ? Où se trouve le résultat une fois le maximum calculé ?
 
 > [!INDICATION]
-> Dans le else, compléter les deux conditions `== -1` et les deux affectations d'appels récursifs, puis renvoyer Memoire[i][w] à la fin.
+> Dans le `else`, il manque l'appel récursif pour le cas où l'on écarte le produit, puis le test qui vérifie si la case correspondant à la capacité réduite est encore vide.
 
 #### Solution
+
+Le texte demande une variable globale, tandis que le document réponse et l'appel fourni passent `Memoire` en argument. On suit cette signature. Le paramètre local désigne à chaque appel le même tableau, créé en Q19 et modifié sur place.
 
 ```python
 def recur2(P, V, i, w, Memoire):
@@ -408,9 +434,9 @@ def recur2(P, V, i, w, Memoire):
             Memoire[i - 1][w] = recur2(P, V, i - 1, w, Memoire)
         if Memoire[i - 1][w - P[i - 1]] == -1:
             Memoire[i - 1][w - P[i - 1]] = recur2(P, V, i - 1, w - P[i - 1], Memoire)
-        a = max(Memoire[i - 1][w], V[i - 1] + Memoire[i - 1][w - P[i - 1]])
-        Memoire[i][w] = a
-        return Memoire[i][w]
+    a = max(Memoire[i - 1][w], V[i - 1] + Memoire[i - 1][w - P[i - 1]])
+    Memoire[i][w] = a
+    return Memoire[i][w]
 ```
 
 Avec `P = [5, 3, 3, 3]`, `V = [4, 3, 1, 1]`, `Pmax = 8` et `Memoire` de taille 5 × 9, l'appel `recur2(P, V, len(P), Pmax, Memoire)` renvoie bien **7** (par exemple les produits 1 et 2 : poids $5 + 3 = 8 \le 8$, valeur $4 + 3 = 7$).
@@ -420,7 +446,7 @@ Avec `P = [5, 3, 3, 3]`, `V = [4, 3, 1, 1]`, `Pmax = 8` et `Memoire` de taille 5
 
 ## Partie II — Données liées aux livraisons conservées par l'entreprise
 
-Rappel de cours — modèle relationnel : une **clé primaire** identifie de façon unique chaque ligne d'une table (aucun doublon possible sur la clé). Schéma de la base : `livraison(date, heure, id_client, id_local)`, `client(id, zone)`, `local(id, zone1, zone2, zone3)`. Syntaxe SQL : `SELECT colonnes FROM table WHERE condition` ; jointure `FROM A JOIN B ON A.cle = B.cle` ; agrégat `COUNT(*)`. Les dates sont des chaînes au format `"jj-mm-aaaa"` : le 10 janvier 2021 s'écrit `'10-01-2021'`.
+Rappel de cours — modèle relationnel : une **clé primaire** identifie de façon unique chaque ligne d'une table (aucun doublon possible sur la clé). Schéma de la base : `livraison(date, heure, id_client, id_local)`, `client(id, zone)`, `local(id, zone1, zone2, zone3)`. Syntaxe SQL : `SELECT colonnes FROM table WHERE condition` ; jointure `FROM A JOIN B ON A.cle = B.cle` ; agrégat `COUNT(*)`. Les dates sont des chaînes au format `"jj-mm-aaaa"`.
 
 ### Q21
 
@@ -436,7 +462,7 @@ Aucun champ de `livraison` n'est à lui seul un identifiant unique. Une **clé p
 
 $$\boxed{(\texttt{date},\ \texttt{heure},\ \texttt{id\_client})}$$
 
-sous l'hypothèse qu'un client ne reçoit au plus qu'une livraison à un instant donné. (Variantes acceptables : `(date, heure, id_local)` si un local ne fait qu'une livraison à la fois ; ou ajout d'un champ `id` artificiel auto-incrémenté.)
+si un client reçoit au plus une livraison par seconde. Cette unicité n'est pas garantie par l'énoncé. Le triplet `(date, heure, id_local)` supposerait au plus une livraison par local et par seconde. Sans une telle contrainte, on peut ajouter un identifiant unique `id` à chaque livraison.
 
 ### Q22
 
@@ -445,8 +471,10 @@ sous l'hypothèse qu'un client ne reçoit au plus qu'une livraison à un instant
 
 #### Solution
 
+Un client peut recevoir plusieurs livraisons dans la journée. `DISTINCT` permet de ne retenir son identifiant qu'une fois.
+
 ```sql
-SELECT id_client
+SELECT DISTINCT id_client
 FROM livraison
 WHERE date = '10-01-2021';
 ```
@@ -492,7 +520,7 @@ WHERE livraison.date = '03-02-2021'
 > [!PIEGE]
 > « Ne livrent que dans des zones ≤ 10 » exige que **les trois** zones soient ≤ 10 (trois `AND`), pas seulement l'une d'elles ; ne pas confondre avec la zone du client de Q23.
 
-Rappel de cours — arithmétique binaire : un nombre binaire sur 8 bits $b_7 b_6 \dots b_0$ vaut $\sum_{i=0}^{7} b_i \, 2^i$ ; le bit de poids fort est $b_7$ (poids $2^7$), celui de poids faible $b_0$ (poids $2^0$). Pour convertir un binaire en décimal sans recalculer les puissances, on utilise le **schéma de Horner** : $S \leftarrow 2S + b_i$ en lisant les bits de gauche à droite.
+Rappel de cours — arithmétique binaire : un nombre binaire sur 8 bits $b_7 b_6 \dots b_0$ vaut $\sum_{i=0}^{7} b_i \, 2^i$ ; le bit de poids fort est $b_7$ (poids $2^7$), celui de poids faible $b_0$ (poids $2^0$).
 
 ### Q25
 
@@ -513,7 +541,7 @@ $$\boxed{\texttt{00100111}}$$
 > Première erreur : quel est le type de Bin[i] ? Que fait `Bin[i] * 2**(...)` sur une chaîne, et que provoque le `S + ...` ?
 
 > [!INDICATION]
-> Deuxième erreur : le bit d'indice i a pour poids 2^(len(Bin) - 1 - i), pas 2^(len(Bin) - i) ; vérifier sur l'exemple '00010111' → 23.
+> Quel exposant doit avoir le dernier bit, celui des unités ? Remplacer `i` par `len(Bin) - 1` à la ligne 6 pour contrôler cet exposant.
 
 #### Solution
 
@@ -527,7 +555,7 @@ Avec ces corrections, `Identifiant('00010111')` renvoie bien 23 ($16 + 4 + 2 + 1
 ### Q27
 
 > [!INDICATION]
-> Éviter de recalculer 2**(...) à chaque itération : accumuler S = S * 2 + bit, en lisant les bits de gauche à droite (schéma de Horner).
+> Lire les bits de gauche à droite. Quand on ajoute un bit à droite de l'écriture déjà lue, que deviennent les poids des bits précédents ?
 
 > [!INDICATION]
 > Combien de multiplications au total, en fonction de len(Bin) ?
@@ -542,6 +570,8 @@ def Identifiant2(Bin):
     return S
 ```
 
+Au départ, `S` vaut 0 pour le préfixe vide. Ajouter un bit à droite double le poids de tous les bits précédents et ajoute la valeur du nouveau bit. Ainsi, après chaque tour, `S` est la valeur du préfixe lu.
+
 Le nombre de multiplications est `len(Bin)`, linéaire en la longueur de `Bin` (contre une puissance de 2 recalculée entièrement à chaque itération dans `Identifiant`).
 
 > [!METHODE]
@@ -553,7 +583,7 @@ Le nombre de multiplications est `len(Bin)`, linéaire en la longueur de `Bin` (
 > Les zones vont de 1 à 30 : quelle est la plus grande valeur à coder ? Combien de valeurs distinctes codent k bits ?
 
 > [!INDICATION]
-> Comparer 30 à 2^4 - 1 et 2^5 - 1.
+> Comparer 30 à $2^4 - 1$ et $2^5 - 1$.
 
 #### Solution
 
@@ -565,9 +595,9 @@ $$\boxed{5 \text{ bits}}$$
 
 - **Énumération sur un petit exemple** (Q1–Q3) : lister les cargaisons admissibles (contrainte de poids), calculer chaque profit, comparer. Sur l'exemple, l'optimum est $\{1,3,4\}$, profit 14 (centaines d'euros). Méthode générale quand n est petit : on peut tout énumérer.
 - **Tri par insertion** (Q6, Q8) : insertion de $x = L[i]$ dans la partie déjà triée ; $\frac{n(n-1)}{2}$ comparaisons au pire ($O(n^2)$), $n-1$ au mieux ($O(n)$). Chaînes immuables en Python (Q7) : le tri par insertion ne s'applique pas directement à une `str`.
-- **Méthode gloutonne** (Q4–Q13) : ratios $v_i/p_i$, tri décroissant (`Tri2` = tri des indices selon les ratios puis `Inverse`), remplissage glouton (`Vmax`). Pour réordonner plusieurs listes en parallèle, on trie les indices (Q10–Q11). **Piège** : la méthode gloutonne n'est pas exacte pour le sac à dos 0/1 (12 au lieu de 14 en Q13) ; elle l'est pour la version fractionnaire.
+- **Méthode gloutonne** (Q4–Q13) : ratios $v_i/p_i$, tri décroissant (`Tri2` = tri des indices selon les ratios puis `Inverse`), remplissage glouton (`Vmax`). Pour réordonner plusieurs listes en parallèle, on trie les indices (Q10–Q11). **Piège** : la méthode gloutonne n'est pas exacte pour le sac à dos 0/1 (12 au lieu de 14 en Q13).
 - **Récursivité et mémoïsation** (Q14–Q20) : relation (3) sur $S(i, \omega)$ ; terminaison par décroissance stricte de $i$ vers le cas de base 0 (Q15) ; `recur2` mémoïse dans un tableau $(n+1) \times (P_{\max}+1)$ initialisé à $-1$, créé par compréhension de listes pour éviter les alias (Q19).
-- **SQL** (Q21–Q24) : clé primaire composée `(date, heure, id_client)` ; jointures `JOIN ... ON` entre `livraison`, `client` et `local` ; filtre sur la date au format `jj-mm-aaaa` (`'10-01-2021'`, `'02-03-2021'`, `'03-02-2021'`) ; agrégat `COUNT(*)`. Attention à « toutes les zones ≤ 10 » = trois conditions en `AND` (Q24).
-- **Binaire** (Q25–Q28) : codage sur 8 bits (39 → `00100111`) ; dans la conversion, `Bin[i]` est une chaîne (penser à `int`) et le poids du bit i est $2^{\,\text{len}-1-i}$ (Q26) ; schéma de Horner `S = S*2 + bit` pour une complexité linéaire en len(Bin) (Q27) ; 30 zones nécessitent 5 bits car $2^4 - 1 < 30 \le 2^5 - 1$ (Q28).
+- **SQL** (Q21–Q24) : clé primaire composée `(date, heure, id_client)` si un client reçoit au plus une livraison par seconde ; jointures `JOIN ... ON` entre `livraison`, `client` et `local` ; filtre sur la date au format `jj-mm-aaaa` (`'10-01-2021'`, `'02-03-2021'`, `'03-02-2021'`) ; agrégat `COUNT(*)`. Attention à « toutes les zones ≤ 10 » = trois conditions en `AND` (Q24).
+- **Binaire** (Q25–Q28) : codage sur 8 bits (39 → `00100111`) ; dans la conversion, `Bin[i]` est une chaîne (penser à `int`) et le poids du bit i est $2^{\,\text{len}(Bin)-1-i}$ (Q26) ; schéma de Horner `S = S*2 + bit` pour une complexité linéaire en len(Bin) (Q27) ; 30 zones nécessitent 5 bits car $2^4 - 1 < 30 \le 2^5 - 1$ (Q28).
 
 Prérequis à revoir si besoin : indexation des listes Python (à partir de 0) ; tri par insertion et calcul de complexité ; récursivité (cas de base, variant) ; mémoïsation ; jointures SQL ; conversion binaire ↔ décimal et schéma de Horner.

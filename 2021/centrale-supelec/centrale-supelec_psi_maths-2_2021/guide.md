@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Quatre heures, calculatrice autorisée, pour 40 questions autour d'une même idée : **peut-on reconnaître une fonction ou une loi à partir de la relation entre deux coefficients consécutifs ?** La difficulté tient moins à la longueur des calculs qu'aux rangs où un facteur s'annule. Ces rangs peuvent libérer une condition initiale, arrêter une série ou décaler le début du support d'une loi.
@@ -53,16 +55,14 @@ Si $n+1<p$, les deux termes de la suite sont nuls. Si $n+1=p$, le terme $u_n$ es
 
 L'application qui à une suite $u$ associe la suite des écarts $P(n)u_n-Q(n)u_{n+1}$ est linéaire. Les solutions forment donc un sous-espace vectoriel : son noyau. Pour en trouver la dimension, étudions la relation dans l'ordre des rangs.
 
-| Rang $n$ | Condition sur la suite |
-|---|---|
-| $0$ | $P(0)=Q(0)=0$ : pas de lien entre $u_0$ et $u_1$. |
-| $1$ | $P(1)=0$ et $Q(1)=-1$ : nécessairement $u_2=0$. |
-| $2$ | $P(2)=Q(2)=0$ : pas de condition sur $u_3$. |
-| $n\geq 3$ | Après simplification par $n(n-2)$, on a $u_{n+1}=(n-1)u_n$. |
+- Au rang zéro, $P(0)=Q(0)=0$. La relation ne lie pas $u_0$ et $u_1$.
+- Au rang un, $P(1)=0$ et $Q(1)=-1$, donc $u_2=0$.
+- Au rang deux, $P(2)=Q(2)=0$. La relation n'impose aucune condition sur $u_3$.
+- Pour $n\geq 3$, on simplifie par $n(n-2)$ et on obtient $u_{n+1}=(n-1)u_n$.
 
 Ainsi $u_n=(n-2)!u_3$ pour $n\geq 3$. Réciproquement, quels que soient $u_0,u_1,u_3$, cette formule et $u_2=0$ construisent une solution. L'application $u\mapsto(u_0,u_1,u_3)$ est donc un isomorphisme sur $\mathbb R^3$.
 
-Les antécédents de la base canonique sont $e_0,e_1,w$, où $e_j$ vaut $1$ au seul rang $j$ et $0$ ailleurs, et où $w$ commence par $0,0,0,1,2,6,\ldots$, avec $w_n=(n-2)!$ pour $n\geq3$. **C'est une base ; la dimension est $3$.**
+Les antécédents de la base canonique sont $e_0,e_1,w$. La suite $e_j$ vaut un au rang $j$ et zéro ailleurs. La suite $w$ commence par $0,0,0,1,2,6,\ldots$. Pour $n\geq 3$, son terme général est $w_n=(n-2)!$. **La famille $(e_0,e_1,w)$ est donc une base et la dimension vaut $3$.**
 
 > [!PIEGE]
 > Simplifier d'emblée les deux polynômes par leur facteur commun $X(X-2)$ changerait l'espace des solutions : aux rangs $0$ et $2$, l'équation simplifiée imposerait des conditions absentes de l'équation initiale.
@@ -128,7 +128,7 @@ $$\boxed{\Gamma(x+1)=x\Gamma(x).}$$
 
 #### Solution
 
-Pour $x=1$, la puissance de $t$ dans l'intégrande est nulle. Ainsi $\Gamma(1)=\int_0^\infty e^{-t}\,\mathrm dt=1$. La relation fonctionnelle multiplie ensuite par $1$ pour passer à $\Gamma(2)$, par $2$ pour passer à $\Gamma(3)$, et ainsi de suite. Au rang $n\geq 1$, le dernier facteur utilisé est $n-1$ :
+Pour $x=1$, la puissance de $t$ dans l'intégrande est nulle. Ainsi $\Gamma(1)=\int_0^\infty e^{-t}\,\mathrm dt=1$. La relation fonctionnelle multiplie ensuite par $1$ pour passer à $\Gamma(2)$, puis par $2$ pour passer à $\Gamma(3)$. Pour $n\geq 2$, le dernier facteur utilisé est $n-1$. Avec la valeur initiale, on obtient pour tout $n\geq 1$
 $$\boxed{\Gamma(n)=(n-1)!.}$$
 
 > [!PIEGE]
@@ -171,6 +171,7 @@ $$\boxed{[a]_n=\frac{(a+n-1)!}{(a-1)!}.}$$
 
 Si $a\in D$, on peut appliquer (II.1) successivement en $a,a+1,\ldots,a+n-1$ : ajouter un entier naturel ne fait pas sortir de $D$. On obtient $\Gamma(a+n)=[a]_n\Gamma(a)$. Il reste à justifier la division par $\Gamma(a)$, notamment si $a<0$. Choisissons $m\in\mathbb N$ assez grand pour que $a+m>0$. La même relation exprime $\Gamma(a+m)>0$ comme le produit $[a]_m\Gamma(a)$, donc $\Gamma(a)$ ne peut pas être nul. Finalement,
 $$\boxed{[a]_n=\frac{\Gamma(a+n)}{\Gamma(a)}.}$$
+Pour $n=0$, les deux quotients valent $1$, comme $[a]_0$.
 
 > [!METHODE]
 > La positivité de $\Gamma$ a été prouvée seulement sur les réels strictement positifs. Un décalage entier suffit à établir sa **non-nullité** sur tout $D$, qui est la propriété nécessaire pour les quotients.
@@ -337,19 +338,19 @@ Chaque sélection intervient dans **une seule** classe, déterminée par $k$. La
 
 Cherchons une solution développable en série entière **en $0$**, de coefficients $d_k$. Sur l'intervalle ouvert de convergence, dérivons terme à terme et lisons le coefficient de $x^k$ :
 
-| Terme de l'équation | Contribution au coefficient de $x^k$ |
-|---|---|
-| $xy''$ | $k(k+1)d_{k+1}$ |
-| $cy'$ | $c(k+1)d_{k+1}$ |
-| $-xy'$ | $-kd_k$ |
-| $-ay$ | $-ad_k$ |
+- Le terme $xy''$ contribue pour $k(k+1)d_{k+1}$.
+- Le terme $cy'$ contribue pour $c(k+1)d_{k+1}$.
+- Le terme $-xy'$ contribue pour $-kd_k$.
+- Le terme $-ay$ contribue pour $-ad_k$.
 
 Pour $k=0$, les deux lignes provenant de termes multipliés par $x$ donnent bien zéro. L'unicité des coefficients d'un développement en série entière impose donc, dès $k=0$,
 $$(k+1)(k+c)d_{k+1}=(k+a)d_k.$$
 Comme $c\in D$, on peut toujours calculer $d_{k+1}$. L'itération multiplie au numérateur par les facteurs successifs de $[a]_k$, au dénominateur par ceux de $[c]_k$ et de $k!$. Ainsi
 $$d_k=d_0\frac{[a]_k}{[c]_k k!}.$$
 
-Si $d_0=0$ ou $a\notin D$, la série est un polynôme. Dans les autres cas, le quotient en valeur absolue de deux coefficients successifs tend vers $0$, car le numérateur de la récurrence est de degré un et son dénominateur de degré deux. Le rayon est donc **infini** dans tous les cas. Réciproquement, la série obtenue se dérive sur $\mathbb R$ ; la table de coefficients montre que le membre de gauche de (III.1) y est nul.
+Si $d_0=0$ ou $a\notin D$, la série est un polynôme. Dans les autres cas, le quotient en valeur absolue de deux coefficients successifs tend vers $0$, car le numérateur de la récurrence est de degré un et son dénominateur de degré deux. Le rayon est donc **infini** dans tous les cas. Réciproquement, la série obtenue se dérive sur $\mathbb R$. La récurrence annule tous les coefficients du membre de gauche de (III.1), qui est donc nul sur $\mathbb R$.
+
+Toute solution sur $\mathbb R$ développable en série entière en $0$ coïncide avec cette somme au voisinage de $0$. Sur $]-\infty,0[$ comme sur $]0,+\infty[$, la division de (III.1) par $x$ donne une équation linéaire à coefficients continus. L'unicité du problème de Cauchy prolonge la coïncidence sur chacun de ces deux intervalles.
 
 Prendre $d_0=1$ définit la solution normalisée
 $$\boxed{M_{a,c}(x)=\sum_{k=0}^{\infty}\frac{[a]_k}{[c]_k}\frac{x^k}{k!}.}$$
@@ -426,7 +427,7 @@ $$\boxed{L_{n+1}'=L_n'-L_n.}$$
 
 ### Q29
 > [!INDICATION]
-> Chercher deux expressions de la même dérivée de rang $n+1$. Commencer par chasser le dénominateur dans Q27.
+> Chercher deux expressions de $L_{n+1}'$. Commencer par chasser le dénominateur dans Q27.
 
 #### Solution
 
@@ -489,8 +490,7 @@ $$\boxed{\mathbb E(X)=np.}$$
 
 #### Solution
 
-Notons $u_k=\mathbb P(X=k)$. Pour avoir une masse non nulle il faut pouvoir tirer $k$ blanches et $n-k$ noires. Cela impose $k\leq B$ et $n-k\leq C$, en plus de $0\leq k\leq n$. Le support est donc l'intervalle entier de bornes
-$$s=\max(0,n-C),\qquad m=\min(n,B).$$
+Notons $u_k=\mathbb P(X=k)$. Pour avoir une masse non nulle il faut pouvoir tirer $k$ blanches et $n-k$ noires. Cela impose $k\leq B$ et $n-k\leq C$, en plus de $0\leq k\leq n$. Le support est donc l'intervalle entier de borne inférieure $s=\max(0,n-C)$ et de borne supérieure $m=\min(n,B)$.
 
 Pour $s\leq k<m$, on peut former un quotient. Passer de $k$ à $k+1$ ajoute une blanche et retire une noire ; les deux quotients de coefficients binomiaux donnent
 $$\frac{u_{k+1}}{u_k}=\frac{(B-k)(n-k)}{(k+1)(C-n+k+1)}.$$
@@ -520,13 +520,13 @@ Les paramètres supérieurs sont entiers négatifs ou nuls : la fonction de Gaus
 
 #### Solution
 
-Lorsqu'il y a un tirage à effectuer, $A>0$. Après chaque remise, il y a de nouveau $pA$ boules blanches sur $A$ boules ; les tirages équiprobables avec remise sont indépendants. À chaque tirage correspond donc une indicatrice de Bernoulli de paramètre $p$. Leur somme $Z$ suit **la loi binomiale $\mathcal B(n,p)$**.
+Lorsqu'il y a un tirage à effectuer, $A>0$. Après chaque remise, il y a de nouveau $pA$ boules blanches sur $A$ boules. Pour toute suite d'issues précédentes de probabilité non nulle, le tirage suivant est équiprobable et donne une blanche avec probabilité $p$, une noire avec probabilité $q$. Les indicatrices de tirage d'une blanche sont ainsi indépendantes et de loi de Bernoulli de paramètre $p$. Leur somme $Z$ suit **la loi binomiale $\mathcal B(n,p)$**.
 
 L'espérance d'une indicatrice vaut $p$ et sa variance vaut $p(1-p)$. Les espérances s'ajoutent par linéarité ; ici les variances s'ajoutent aussi par indépendance. On obtient
 $$\boxed{\mathbb E(Z)=np}$$
 et
 $$\boxed{\operatorname{Var}(Z)=npq.}$$
-Si $n=0$, le comptage est nul et les formules restent vraies.
+Si $n=0$, le comptage est nul. Sa loi est encore $\mathcal B(0,p)$, concentrée en zéro, et les formules restent vraies.
 
 ### Q35
 > [!INDICATION]
@@ -548,11 +548,14 @@ Un choix impossible donne zéro par la convention sur les coefficients binomiaux
 
 Dans la somme des indicatrices des $B$ boules blanches, chaque boule blanche présente compte pour $1$, les autres pour $0$. Ainsi
 $$Y=\sum_{i=1}^B Y_i.$$
-Si $n\geq 1$ et si la boule blanche $i$ est imposée, il faut compléter la sélection par $n-1$ boules parmi $A-1$. On en déduit
-$$\mathbb P(Y_i=1)=\frac{\binom{A-1}{n-1}}{\binom An}=\frac nA.$$
-C'est également son espérance puisqu'il s'agit d'une indicatrice. Par linéarité, l'espérance de $Y$ vaut $Bn/A$. Si $B=0$, la somme est vide ; si $n=0$, toutes les indicatrices sont nulles. Ces cas redonnent le même résultat final :
-$$\boxed{\mathbb E(Y)=np=\mathbb E(Z).}$$
-Ainsi, à effectif et à proportion de blanches identiques, la remise ne change pas le nombre moyen de blanches obtenues.
+Si $n\geq 1$ et $B\geq 1$, fixons une boule blanche d'indice $i$. Pour que cette boule soit tirée, il faut compléter la sélection par $n-1$ boules parmi les $A-1$ restantes. On en déduit
+$$\begin{aligned}
+\mathbb P(Y_i=1)&=\frac{\binom{A-1}{n-1}}{\binom An}\\
+&=\frac nA.
+\end{aligned}$$
+C'est également son espérance puisqu'il s'agit d'une indicatrice. Dans ce cas, par linéarité, l'espérance de $Y$ vaut $Bn/A$, soit $np$. Si $B=0$, la somme est vide. Si $n=0$, toutes les indicatrices sont nulles. Dans ces deux cas, $np=0$ également. On obtient donc
+$$\boxed{\mathbb E(Y)=np.}$$
+Q34 donne la même espérance pour $Z$. À effectif et à proportion de blanches identiques, la remise ne change donc pas le nombre moyen de blanches obtenues.
 
 ### Q37
 > [!INDICATION]
@@ -587,7 +590,7 @@ $$\begin{aligned}
 &=-\frac{n(A-n)}{A^2(A-1)}\\
 &=-\frac{h(1-h)}{A-1}.
 \end{aligned}$$
-Ce signe négatif traduit la contrainte sur le nombre de places disponibles. Il y a $B$ variances individuelles et $\binom B2$ paires non ordonnées. Dans la variance d'une somme, chaque covariance de paire est comptée deux fois. On trouve
+La covariance est strictement négative pour $0<n<A$, ce qui traduit la contrainte sur le nombre de places disponibles. Elle est nulle pour un tirage vide ou complet. Il y a $B$ variances individuelles et $\binom B2$ paires non ordonnées. Dans la variance d'une somme, chaque covariance de paire est comptée deux fois. On trouve
 $$\begin{aligned}
 \operatorname{Var}(Y)
 &=Bh(1-h)-B(B-1)\frac{h(1-h)}{A-1}\\
@@ -628,7 +631,7 @@ Les puissances d'exposant zéro valent ici $1$, y compris dans les lois détermi
 
 #### Solution
 
-Les masses de Q39 sont celles de $\mathcal B(n,p)$, loi du comptage avec remise. Comme toutes les lois considérées sont portées par le même ensemble fini $\{0,\ldots,n\}$, la convergence de ces masses donne **la convergence en loi du comptage sans remise vers le comptage binomial**. Les sommes finies qui calculent les deux premiers moments passent aussi à la limite.
+Les masses limites de Q39 sont celles de $\mathcal B(n,p)$, loi du comptage avec remise. Pour chaque $k\in\{0,\ldots,n\}$, **la probabilité d'obtenir $k$ boules blanches sans remise tend vers celle du même résultat avec remise**. Les deux premiers moments se calculent par des sommes finies dont chaque terme passe aussi à la limite.
 
 Cela concorde avec les résultats exacts : l'espérance vaut déjà $np$ quel que soit le mode de tirage, tandis que la variance $npq(A-n)/(A-1)$ tend vers $npq$ pour $n$ fixé. Pour comprendre cette approximation, imaginons le tirage sans remise effectué dans un ordre aléatoire. Après $r<n$ tirages dont $w$ blancs, la probabilité que le suivant soit blanc est $(pA-w)/(A-r)$. Son écart à $p$ est $(pr-w)/(A-r)$ : le numérateur reste borné et le dénominateur augmente. **Sur un nombre fixé de tirages, la modification des proportions devient négligeable.**
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment distinguer un signal qui s'affaiblit parce que de l'énergie est dissipée d'un signal qui s'affaiblit parce que l'énergie est partie dans une autre direction ? Cette distinction sert deux fois : pour un câble de télévision muni d'une dérivation, puis pour une onde radio incidente sur l'ionosphère.
@@ -42,7 +44,7 @@ On trouve **$4{,}8\times10^3\,\mathrm{s}$, soit environ 80 min**. Le nombre de c
 
 ## I.A — Transmission par une ligne bifilaire
 
-Une ligne répartie possède une tension et un courant qui dépendent de la position. On oriente le courant pour que $ui>0$ corresponde à un transport de puissance vers $+z$. Le symbole de la constante située sous $R_0$ dans le coefficient de $\partial_t i$ est illisible dans le texte extrait ; on l'appelle $v_0$.
+Une ligne répartie possède une tension et un courant qui dépendent de la position. Avec les orientations de la figure 1, $ui>0$ correspond à un transport de puissance vers $+z$.
 
 ### Q2
 > [!INDICATION]
@@ -53,13 +55,25 @@ Une ligne répartie possède une tension et un courant qui dépendent de la posi
 Avec l'orientation choisie, les lois de ligne sont
 
 $$\begin{aligned}
--\partial_z u&=\frac{R_0}{v_0}\partial_t i+\frac{R_0}{\ell_0}i,\\
--\partial_z i&=\frac{1}{R_0v_0}\partial_t u.
+-\partial_z u&=\frac{R_0}{\chi_0}\partial_t i+\frac{R_0}{\ell_0}i,\\
+-\partial_z i&=\frac{1}{R_0\chi_0}\partial_t u.
 \end{aligned}$$
 
-Le coefficient $R_0/v_0$ convertit des ampères par seconde en volts par mètre : c'est une inductance par unité de longueur. De même, $1/(R_0v_0)$ est une capacité par unité de longueur. Leur quotient a l'unité $\mathrm{H/F}=\Omega^2$ : c'est le carré de $R_0$. Leur produit a l'unité $\mathrm{s^2\,m^{-2}}$ : c'est l'inverse du carré de $v_0$.
+Le coefficient $l=R_0/\chi_0$ convertit des ampères par seconde en volts par mètre. C'est une inductance linéique, en $\mathrm{H\,m^{-1}}$.
 
-Le dernier coefficient, $R_0/\ell_0$, convertit des ampères en volts par mètre. C'est donc une résistance linéique, et non une résistance. **$R_0$ se mesure en $\Omega$, $v_0$ en $\mathrm{m\,s^{-1}}$ et $\ell_0$ en $\mathrm m$.**
+De même, $c_\ell=1/(R_0\chi_0)$ convertit des volts par seconde en ampères par mètre. C'est une capacité linéique, en $\mathrm{F\,m^{-1}}$.
+
+Enfin, $r=R_0/\ell_0$ convertit des ampères en volts par mètre. C'est une résistance linéique, en $\Omega\,\mathrm{m^{-1}}$.
+
+Le quotient et le produit de $l$ et $c_\ell$ permettent de résoudre le système.
+
+$$\begin{aligned}
+R_0&=\sqrt{l/c_\ell},\\
+\chi_0&=\frac{1}{\sqrt{lc_\ell}},\\
+\ell_0&=\frac{R_0}{r}.
+\end{aligned}$$
+
+Le produit d'un henry et d'un farad donne des secondes au carré. Leur quotient donne des ohms au carré. **$R_0$ se mesure en $\Omega$, $\chi_0$ en $\mathrm{m\,s^{-1}}$ et $\ell_0$ en $\mathrm m$.**
 
 ### Q3
 > [!INDICATION]
@@ -67,7 +81,7 @@ Le dernier coefficient, $R_0/\ell_0$, convertit des ampères en volts par mètre
 
 #### Solution
 
-À la station de réception, le circuit relie le fil à une prise de terre ; une autre prise de terre ferme le circuit au niveau de l'émission. **Le sol assure la fonction de conducteur de retour.** Il n'est pas nécessaire que l'aller et le retour aient la même forme pour décrire la ligne par un courant et une tension entre les deux conducteurs. Cela ne signifie pas que la résistance du sol est nulle : les valeurs des paramètres répartis doivent représenter cette installation.
+À la station de réception, le circuit relie le fil à une prise de terre ; une autre prise de terre ferme le circuit au niveau de l'émission. **Le sol assure la fonction de conducteur de retour et sert de référence à la tension du fil.** Il n'est pas nécessaire que l'aller et le retour aient la même forme pour décrire la ligne par un courant et une tension entre les deux conducteurs. Cela ne signifie pas que la résistance du sol est nulle : les valeurs des paramètres répartis doivent représenter cette installation.
 
 ### Q4
 > [!INDICATION]
@@ -80,15 +94,15 @@ Le dernier coefficient, $R_0/\ell_0$, convertit des ampères en volts par mètre
 
 La dérivation spatiale de la loi de tension donne
 
-$$\partial_z^2u=-\frac{R_0}{v_0}\partial_t(\partial_z i)-\frac{R_0}{\ell_0}\partial_z i.$$
+$$\partial_z^2u=-\frac{R_0}{\chi_0}\partial_t(\partial_z i)-\frac{R_0}{\ell_0}\partial_z i.$$
 
 On peut commuter les dérivées en $t$ et $z$ pour les signaux étudiés. Il reste à substituer la loi de courant. Les deux signes moins se compensent dans chaque terme :
 
-$$\boxed{\partial_z^2u=\frac{1}{v_0^2}\partial_t^2u+\frac{1}{v_0\ell_0}\partial_tu.}$$
+$$\boxed{\partial_z^2u=\frac{1}{\chi_0^2}\partial_t^2u+\frac{1}{\chi_0\ell_0}\partial_tu.}$$
 
 Le premier terme est celui d'une équation d'onde sans pertes ; le second provient de la résistance. Pour une solution proportionnelle à $e^{i(\omega t-\underline k z)}$, les dérivées secondes fournissent respectivement $-\underline k^2$ et $-\omega^2$, tandis que la dérivée temporelle première fournit $i\omega$. Après simplification :
 
-$$\boxed{\underline k^2=\frac{\omega^2}{v_0^2}-i\frac{\omega}{v_0\ell_0}.}$$
+$$\boxed{\underline k^2=\frac{\omega^2}{\chi_0^2}-i\frac{\omega}{\chi_0\ell_0}.}$$
 
 Le vecteur d'onde est $\underline k\,\vec e_z$. Le nombre d'onde n'a pas à être réel, puisque la tension peut s'atténuer dans l'espace à fréquence imposée.
 
@@ -98,16 +112,16 @@ Le vecteur d'onde est $\underline k\,\vec e_z$. Le nombre d'onde n'a pas à êtr
 
 #### Solution
 
-Le rapport du terme résistif au terme inductif dans la loi de tension, en module, est $\eta=v_0/(\omega\ell_0)$. L'hypothèse perturbative est $\eta\ll1$. Pour la racine correspondant à la propagation vers $+z$, le développement de $\sqrt{1+x}$ donne
+Le rapport du terme résistif au terme inductif dans la loi de tension, en module, est $\eta=\chi_0/(\omega\ell_0)$. L'hypothèse perturbative est $\eta\ll1$. Pour la racine correspondant à la propagation vers $+z$, le développement de $\sqrt{1+x}$ donne
 
 $$\begin{aligned}
-\underline k&=\frac{\omega}{v_0}\sqrt{1-i\eta}\\
-&\simeq\frac{\omega}{v_0}\left(1-\frac{i\eta}{2}\right).
+\underline k&=\frac{\omega}{\chi_0}\sqrt{1-i\eta}\\
+&\simeq\frac{\omega}{\chi_0}\left(1-\frac{i\eta}{2}\right).
 \end{aligned}$$
 
 La phase réelle est $\omega t-(\operatorname{Re}\underline k)z$. Suivre un point de phase constante fournit sa vitesse. Le courant, relié à la tension par une équation linéaire de même pulsation et de même nombre d'onde, a la même vitesse de phase :
 
-$$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq v_0.}$$
+$$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq \chi_0.}$$
 
 **Pas de dispersion au premier ordre.** Il y a pourtant une correction du premier ordre à $\underline k$ : elle est imaginaire et décrit une atténuation.
 
@@ -122,9 +136,9 @@ $$\boxed{v_\varphi=\frac{\omega}{\operatorname{Re}\underline k}\simeq v_0.}$$
 
 La condition à l'origine fixe $\underline U(0)=U_0$. Le signe de la partie imaginaire trouvé en Q5 donne
 
-$$\underline U(z)\simeq U_0 e^{-z/(2\ell_0)}e^{-i\omega z/v_0}.$$
+$$\underline U(z)\simeq U_0 e^{-z/(2\ell_0)}e^{-i\omega z/\chi_0}.$$
 
-La loi de courant, appliquée à l'onde progressive, s'écrit $-i\underline k\,\underline I=-i\omega\underline U/(R_0v_0)$. Ainsi,
+La loi de courant, appliquée à l'onde progressive, s'écrit $-i\underline k\,\underline I=-i\omega\underline U/(R_0\chi_0)$. Ainsi,
 
 $$\frac{\underline I}{\underline U}\simeq\frac{1}{R_0}\left(1+\frac{i\eta}{2}\right).$$
 
@@ -173,9 +187,16 @@ u(z,t)-u(z+dz,t)&=l_u\,dz\,\partial_t i,\\
 i(z,t)-i(z+dz,t)&=c_u\,dz\,\partial_t u.
 \end{aligned}$$
 
-Diviser par $dz$ et faire tendre $dz$ vers zéro donne $-\partial_z u=l_u\partial_t i$ et $-\partial_z i=c_u\partial_t u$. Pour obtenir l'équation de tension, on dérive la première en $z$ et on utilise la seconde ; dans l'ordre inverse on obtient l'équation de courant. Le résultat commun est
+On divise par $dz$, puis on passe à la limite.
 
-$$\boxed{\partial_z^2 f=l_uc_u\,\partial_t^2 f\qquad(f=u\ \text{ou}\ f=i).}$$
+$$\begin{aligned}
+-\partial_z u&=l_u\partial_t i,\\
+-\partial_z i&=c_u\partial_t u.
+\end{aligned}$$
+
+Pour obtenir l'équation de tension, on dérive la première en $z$ et on utilise la seconde. Dans l'ordre inverse on obtient l'équation de courant. Le résultat est le même pour $f=u$ et pour $f=i$.
+
+$$\boxed{\partial_z^2 f=l_uc_u\,\partial_t^2 f.}$$
 
 Aucun terme de dérivée temporelle première n'apparaît ici : ni une inductance idéale ni une capacité idéale ne dissipe d'énergie.
 
@@ -228,9 +249,19 @@ $$\underline i_+=\frac{\underline U_+}{Z_0}e^{i(\omega t-kz)}.$$
 
 Pour le retour, écrivons $\underline u_-=\underline U_-e^{i(\omega t+kz)}$. La dérivée en $z$ ayant changé de signe, la loi inductive donne maintenant $\underline i_-=-\underline u_-/Z_0$. Cette relation conserve le signe physique de la puissance : une onde réfléchie seule transporte de l'énergie vers les $z$ décroissants.
 
-À la charge, les facteurs spatiaux valent 1. La tension totale est $(\underline U_++\underline U_-)e^{i\omega t}$ et le courant total est $(\underline U_+-\underline U_-)e^{i\omega t}/Z_0$. En écrivant $\underline u(0,t)=\underline Z_e\,\underline i(0,t)$, on obtient le coefficient de réflexion en tension :
+À la charge, les facteurs spatiaux valent 1. La tension et le courant totaux s'écrivent
 
-$$\boxed{\underline\Gamma=\frac{\underline U_-}{\underline U_+}=\frac{\underline Z_e-Z_0}{\underline Z_e+Z_0}.}$$
+$$\begin{aligned}
+\underline u(0,t)&=(\underline U_++\underline U_-)e^{i\omega t},\\
+\underline i(0,t)&=\frac{\underline U_+-\underline U_-}{Z_0}e^{i\omega t}.
+\end{aligned}$$
+
+En écrivant $\underline u(0,t)=\underline Z_e\,\underline i(0,t)$, on obtient le coefficient de réflexion en tension.
+
+$$\boxed{\begin{aligned}
+\underline\Gamma&=\frac{\underline U_-}{\underline U_+}\\
+&=\frac{\underline Z_e-Z_0}{\underline Z_e+Z_0}.
+\end{aligned}}$$
 
 Les réponses pour les ondes réfléchies sont donc
 
@@ -250,7 +281,9 @@ Contrôle : pour un court-circuit, $\underline\Gamma=-1$ ; c'est bien la **tensi
 
 #### Solution
 
-Notons $a$ et $b$ les modules des amplitudes incidente et réfléchie. Pour le récepteur passif envisagé, $b\le a$. Décomposons l'incidente en deux ondes **en phase avec elle**, d'amplitudes $b$ et $a-b$. Les deux ondes opposées d'amplitude $b$ forment une onde stationnaire : le déphasage règle la position de ses nœuds et son amplitude à un ventre vaut $2b$. La seconde portion de l'incidente reste progressive.
+Notons $a$ et $b$ les modules des amplitudes incidente et réfléchie. Pour le récepteur passif envisagé, $b\le a$.
+
+Décomposons l'incidente en deux ondes **en phase avec elle**, d'amplitudes $b$ et $a-b$. Les deux ondes opposées d'amplitude $b$ forment une onde stationnaire : le déphasage règle la position de ses nœuds et son amplitude à un ventre vaut $2b$. La seconde portion de l'incidente reste progressive.
 
 Cette décomposition a une définition expérimentale simple. Le module de la tension totale varie entre $U_{\min}=a-b$ et $U_{\max}=a+b$, selon que les ondes sont en opposition ou en phase. On a donc
 
@@ -286,7 +319,18 @@ donnerait $U_p=|\underline U_++e^{2i\psi_s}\underline U_-|$, toujours avec $U_s=
 
 #### Solution
 
-On conserve la capacité entre âme et tresse. En série avec l'inductance sur l'âme, on ajoute $r_u\,dz$ ; sur la branche de retour, on place $r'_u\,dz$. Leurs chutes de tension **s'ajoutent dans la maille**. En posant $r=r_u+r'_u$, les deux lois deviennent
+On conserve la capacité entre âme et tresse. On place $r_u\,dz$ en série avec l'inductance sur l'âme et $r'_u\,dz$ sur la branche de retour.
+
+```text
+âme     o──[ r_u dz ]──[ l_u dz ]──o────o
+                                   │
+                               [ c_u dz ]
+                                   │
+tresse  o───────[ r'_u dz ]────────o────o
+        z                               z + dz
+```
+
+Les deux chutes de tension **s'ajoutent dans la maille**. En posant $r=r_u+r'_u$, les deux lois deviennent
 
 $$\begin{aligned}
 -\partial_z u&=l_u\partial_t i+ri,\\
@@ -304,9 +348,13 @@ $$\begin{aligned}
 &\simeq\omega\sqrt{l_uc_u}-i\frac{r}{2}\sqrt{\frac{c_u}{l_u}}.
 \end{aligned}$$
 
-Le coefficient devant $-i$ est l'atténuation de l'amplitude par unité de longueur. Comme $\sqrt{l_u/c_u}=Z_0$, on obtient
+Le coefficient devant $-i$ est l'atténuation de l'amplitude par unité de longueur. En gardant le nombre d'onde au premier ordre, l'amplitude suit la loi
 
-$$\boxed{|\underline U(z)|=|\underline U(0)|e^{-z/L_A},\qquad L_A=\frac{2Z_0}{r_u+r'_u}.}$$
+$$|\underline U(z)|\simeq|\underline U(0)|e^{-z/L_A}.$$
+
+Comme $\sqrt{l_u/c_u}=Z_0$, la longueur d'atténuation vaut
+
+$$\boxed{L_A=\frac{2Z_0}{r_u+r'_u}.}$$
 
 La longueur est d'autant plus grande que les conducteurs sont peu résistifs. Elle a bien la dimension du quotient d'une impédance par une résistance linéique.
 
@@ -385,13 +433,15 @@ On quitte la propagation guidée. Il faut maintenant distinguer trois directions
 Notons T le centre de la Terre. L'émetteur E est à la distance $R_T+h$ de T. Un récepteur proche voit E ; si l'on éloigne R le long du sol, le segment ER finit par rencontrer la Terre avant d'atteindre R. La limite est le contact tangent :
 
 ```text
-          E
-         /|
-        / |
-       /  | d_max : droite de visée
-      /   |
-     T----R
-       rayon
+                    E
+                  ╱ │
+       .--------╱.  │
+     .'       ╱   '.│ ER
+    /       ╱       │
+   |       T────────R
+    \              /
+     '.          .'
+       '--------'
 ```
 
 Le triangle TER est rectangle en R, et non en E. On en tire
@@ -467,11 +517,23 @@ les racines sont imaginaires. En écrivant $\kappa=\sqrt{\omega_p^2-\omega^2\cos
 
 #### Solution
 
-Dans la géométrie plane demandée, l'égalité des angles d'incidence et de réflexion place le point de réflexion au-dessus du milieu de la liaison, en négligeant l'altitude de l'émetteur devant $H$. La verticale a pour longueur $175\,\mathrm{km}$ et la demi-portée horizontale $1\,750\,\mathrm{km}$. L'angle est mesuré **par rapport à la verticale**, si bien que
+Dans la géométrie plane demandée, l'égalité des angles d'incidence et de réflexion place le point de réflexion au-dessus du milieu de la liaison, en négligeant l'altitude de l'émetteur devant $H$.
+
+```text
+                point d'écho
+                      ●
+                    ╱ │ ╲
+                  ╱   │ H ╲
+                ╱     │     ╲
+               E──────┴──────R  sol
+                  d/2    d/2
+```
+
+La verticale a pour longueur $175\,\mathrm{km}$ et la demi-portée horizontale $1\,750\,\mathrm{km}$. L'angle est mesuré **par rapport à la verticale**, si bien que
 
 $$\begin{aligned}
 \tan\theta&=\frac{d}{2H},\\
-\cos\theta&=\frac{1}{\sqrt{1+(d/2H)^2}}.
+\cos\theta&=\frac{1}{\sqrt{1+\left(\frac{d}{2H}\right)^2}}.
 \end{aligned}$$
 
 Ici $d/(2H)\simeq10$. On a donc $\cos\theta\simeq1/\sqrt{101}\simeq0{,}10$ et
@@ -504,25 +566,33 @@ $$\begin{aligned}
 \underline{\vec J}&=-ne\,\underline{\vec v}.
 \end{aligned}$$
 
-D'où la loi de réponse $\underline{\vec J}=\underline\sigma\,\underline{\vec E}$, avec
+D'où la loi de réponse $\underline{\vec J}=\underline\gamma(\omega)\,\underline{\vec E}$, avec
 
-$$\boxed{\underline\sigma(\omega)=-i\frac{ne^2}{m_e\omega}.}$$
+$$\boxed{\underline\gamma(\omega)=-i\frac{ne^2}{m_e\omega}.}$$
 
 C'est la **conductivité électrique complexe**. Le rapport d'une densité de courant à un champ électrique a l'unité $(\mathrm{A\,m^{-2}})/(\mathrm{V\,m^{-1}})$, soit $\mathrm{S\,m^{-1}}$, et la dimension $I^2T^3M^{-1}L^{-3}$. À la différence de la conductivité d'un conducteur ohmique ordinaire en régime continu, elle est ici purement imaginaire.
 
 ### Q22
 > [!INDICATION]
-> Pour éliminer $\vec B$, prendre le rotationnel de Maxwell-Faraday. Quel terme du double rotationnel s'annule grâce à la neutralité ?
+> Traduire les équations de Maxwell pour une onde plane harmonique. Que donne Maxwell-Gauss sur la direction du champ électrique ? Exprimer ensuite le champ magnétique à l'aide de Maxwell-Faraday.
 
 #### Solution
 
-Le plasma reste localement neutre dans le modèle : Maxwell-Gauss donne $\operatorname{div}\vec E=0$. L'identité du double rotationnel se réduit donc à $\operatorname{rot}(\operatorname{rot}\vec E)=-\Delta\vec E$. Or Maxwell-Faraday donne aussi ce double rotationnel sous la forme $-\partial_t(\operatorname{rot}\vec B)$. Avec Maxwell-Ampère, on trouve
+Pour la dépendance $e^{i(\omega t-\vec k\cdot\vec r)}$, une dérivée temporelle multiplie le champ par $i\omega$. Un rotationnel correspond au produit vectoriel par $-i\vec k$. Comme le plasma reste neutre, Maxwell-Gauss impose $\vec k\cdot\underline{\vec E}=0$. Le champ électrique est transverse.
 
-$$\Delta\vec E=\mu_0\varepsilon_0\partial_t^2\vec E+\mu_0\partial_t\vec J.$$
+On écrit les deux équations de Maxwell qui relient les champs au courant.
 
-La dynamique précédente donne directement $\partial_t\vec J=(ne^2/m_e)\vec E$ : le terme de courant est proportionnel au **champ**, et non à sa dérivée. Pour l'exponentielle plane de vecteur d'onde $\vec k$, l'équation devient
+$$\begin{aligned}
+\vec k\times\underline{\vec E}&=\omega\underline{\vec B},\\
+-i\vec k\times\underline{\vec B}&=\mu_0\underline{\vec J}+\frac{i\omega}{c^2}\underline{\vec E}.
+\end{aligned}$$
 
-$$-\vec k\cdot\vec k=-\frac{\omega^2}{c^2}+\mu_0\frac{ne^2}{m_e}.$$
+En éliminant $\underline{\vec B}$ et en remplaçant $\underline{\vec J}$ par le résultat de Q21, on obtient
+
+$$\vec k\times(\vec k\times\underline{\vec E})
+=\left(\frac{\mu_0ne^2}{m_e}-\frac{\omega^2}{c^2}\right)\underline{\vec E}.$$
+
+On peut évaluer le membre de gauche dans des axes où $\vec k=k\vec e_z$. Dans le plan transverse, $\vec e_z\times\vec e_x=\vec e_y$ et $\vec e_z\times\vec e_y=-\vec e_x$. Deux produits vectoriels successifs par $\vec k$ donnent donc $-k^2\underline{\vec E}$.
 
 En utilisant $\mu_0\varepsilon_0c^2=1$, on identifie
 
@@ -541,13 +611,18 @@ La puissance par unité de volume fournie à la matière est $\vec J\cdot\vec E$
 $$\begin{aligned}
 \left\langle\vec J\cdot\vec E\right\rangle
 &=\frac12\operatorname{Re}\!\left(\underline{\vec J}\cdot\underline{\vec E}^{\,*}\right)\\
-&=\frac12|\underline{\vec E}|^2\operatorname{Re}(\underline\sigma)\\
+&=\frac12|\underline{\vec E}|^2\operatorname{Re}(\underline\gamma)\\
 &=0.
 \end{aligned}$$
 
-Le champ et le courant sont en quadrature. Mécaniquement, le travail instantané augmente ou diminue l'énergie cinétique d'oscillation des électrons ; sur un cycle, cette énergie retrouve sa valeur initiale. **Le plasma idéal ne dissipe donc pas de puissance en moyenne.**
+Le champ et le courant sont en quadrature. Au cours du cycle, le champ fournit puis reprend de l'énergie cinétique aux électrons. **Le plasma idéal ne dissipe donc pas de puissance en moyenne.**
 
-Dans le cas d'un écho, le champ du côté plasma décroît vers zéro en profondeur. Il n'y a ni flux moyen transmis vers l'infini dans la direction normale, ni absorption dans le plasma. Le bilan de puissance à travers l'interface impose donc **un flux normal réfléchi égal en valeur absolue au flux normal incident** : la réflexion est totale.
+Dans le cas d'un écho, Maxwell-Faraday donne $\underline B_x=-k'_z\underline E_y/\omega$. Le flux moyen normal à l'interface est donné par
+
+$$\left\langle\Pi_z\right\rangle
+=-\frac{1}{2\mu_0}\operatorname{Re}(\underline E_y\underline B_x^*).$$
+
+Comme $k'_z$ est imaginaire pur, $\underline B_x$ est en quadrature avec $\underline E_y$ et ce flux est nul. Le bilan de puissance à travers l'interface impose donc **un flux normal réfléchi égal en valeur absolue au flux normal incident**. La réflexion est totale.
 
 > [!PIEGE]
 > Une amplitude qui décroît exponentiellement avec la profondeur ne signe pas à elle seule une absorption. En Q12, la résistance transforme de l'énergie en chaleur ; ici, le champ évanescent est compatible avec une dissipation moyenne nulle.
@@ -568,6 +643,6 @@ La bande FM se situe autour de $100\,\mathrm{MHz}$, soit **$10^8\,\mathrm{Hz}$**
 
 Trois vérifications permettent de transposer ce sujet à d'autres problèmes d'ondes :
 
-1. **Identifier ce que multiplie une exponentielle.** Si c'est une amplitude, la puissance met en jeu son module au carré. Cela explique le facteur deux entre les longueurs de Q6 et de Q12 selon la grandeur suivie.
+1. **Identifier ce que multiplie une exponentielle.** Pour une même ligne, la puissance met en jeu le carré du module de l'amplitude. Sa longueur d'atténuation vaut donc la moitié de celle de l'amplitude. La Q6 suit la puissance et la Q12 suit l'amplitude.
 2. **Écrire la condition au bon endroit.** Sur une ligne, la charge impose une relation entre tension et courant *totaux*. À l'interface d'un plasma, le raccord impose la même dépendance en temps et en coordonnées *tangentielles*, pas le même vecteur d'onde entier.
 3. **Fermer le bilan d'énergie.** Une résistance dissipe ; une dérivation idéale répartit ; un plasma sans collisions sous le seuil réfléchit. Une simple baisse de tension ou de champ ne permet pas de choisir entre ces mécanismes.

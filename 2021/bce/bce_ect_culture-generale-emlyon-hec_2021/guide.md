@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Dire l’animal**
@@ -14,7 +16,7 @@ Le thème de l’année, **l’animal**, fournit le complément du verbe. Pour m
 
 Le guide propose **un plan possible**. Il confronte les choix du naturaliste, qui retient quelques traits pour définir une classe, à ceux de l’écrivain, qui décide de ce qu’il peut faire dire à une bête.
 
-**Pour répartir les quatre heures**, on peut consacrer 25 minutes à la formulation du sujet et à la recherche de deux cas opposés, 35 minutes à la problématique, au plan et aux transitions, 2 h 40 à la rédaction, puis 20 minutes à la relecture. Au brouillon, réserver la ligne qui suit chaque exemple à la conclusion précise qu’il autorise. Si la ligne reste vide, l’exemple demande encore du travail.
+**Pour répartir les quatre heures**, on peut consacrer 25 minutes à l’analyse du libellé et à la recherche de deux cas opposés, 35 minutes à la problématique, au plan et aux transitions, 2 h 40 à la rédaction, puis 20 minutes à la relecture. Au brouillon, réserver la ligne qui suit chaque exemple à la conclusion précise qu’il autorise. Si la ligne reste vide, l’exemple demande encore du travail.
 
 ## Analyse du sujet
 
@@ -99,7 +101,7 @@ Le plan établit ce que nos distinctions permettent de connaître, éprouve leur
 
 #### Solution
 
-- **II.1 — Le singulier peut effacer les différences que le nom servait à établir.** Confronter les deux classements. Le terme de mammifère oriente vers un trait qu’on peut observer chez l’animal. En réunissant toutes les bêtes sous le seul prétexte qu’elles ne parlent pas comme nous, nous révélons surtout le prix que nous attachons à la parole. Derrida rend cette difficulté sensible dans l’écriture même du mot *animot*. Le pluriel s’entend, l’opération de nomination se lit. Poursuivre avec la chatte qui regarde le philosophe. Le sens du regard de cet animal singulier échappe à celui qui vient de le nommer.
+- **II.1 — Le singulier peut effacer les différences que le nom servait à établir.** Confronter les deux classements. Le terme de mammifère oriente vers un trait qu’on peut observer chez l’animal. En faisant de notre parole le signe de la raison, nous nous réservons le pouvoir de juger et définissons du même geste ce que nous tenons pour proprement humain. Derrida rend cette difficulté sensible dans l’écriture même du mot *animot*. Le pluriel *animaux* s’entend et le suffixe *mot* rappelle que l’homme fonde cette frontière sur le pouvoir de nommer les choses. Poursuivre avec la chatte qui regarde le philosophe. Le sens du regard de cet animal singulier échappe à celui qui vient de le nommer.
 
 - **II.2 — Donner des répliques aux animaux peut leur prêter nos passions.** Le renard de La Fontaine possède tout l’art de la conversation. Dans son compliment, un petit *si* suffit pour que la valeur du corbeau dépende d’une démonstration vocale. La rime de *ramage* avec *plumage* fait déjà entendre au lecteur l’harmonie que le corbeau voudra prouver. Analyser le moment où l’oiseau ouvre le bec. La réponse qui compte pour le renard est la chute du fromage. Le dispositif révèle la mécanique de la flatterie. S’en servir pour expliquer le comportement d’un corbeau réel serait prendre pour une découverte ce que le fabuliste avait lui-même attribué à son personnage.
 
@@ -123,13 +125,13 @@ Le plan établit ce que nos distinctions permettent de connaître, éprouve leur
 
 #### Solution
 
-- **III.1 — Laisser aux destinataires d’un signe le soin d’en révéler les différences.** À Amboseli, les chercheurs diffusent des enregistrements de cris d’alarme alors que les prédateurs sont absents. Selon que l’alarme est associée au léopard, à l’aigle ou au serpent, les vervets tendent à gagner les arbres, à regarder en l’air ou à examiner le sol. Ils réagissent donc à des différences entre les cris. Une traduction uniforme par *danger* écraserait cette variation. Les observations ne permettent cependant pas à elles seules de choisir entre un nom de prédateur et une consigne de fuite. On peut déjà améliorer la traduction sans en posséder le dernier mot.
+- **III.1 — Laisser aux destinataires d’un signe le soin d’en révéler les différences.** À Amboseli, les chercheurs diffusent des enregistrements de cris d’alarme alors que les prédateurs sont absents. Selon que l’alarme est associée au léopard, à l’aigle ou au serpent, les vervets qui se trouvent au sol tendent à gagner les arbres, à regarder en l’air ou à examiner le sol. Ils réagissent donc à des différences entre les cris. Une traduction uniforme par *danger* écraserait cette variation. La seule fuite vers un arbre est compatible avec *un léopard* comme avec *grimpez*. La comparaison des réactions au sol et dans les arbres conduit les chercheurs à privilégier l’idée d’un signal indiquant un type de danger. Le sens du cri se précise et sa traduction mot à mot reste incertaine.
 
 - **III.2 — Donner à l’animal une initiative dans la phrase.** Dans les *Essais*, la chatte de Montaigne peut accepter le jeu ou s’y dérober. Le renversement des rôles devient alors une possibilité sérieuse. On peut être soi-même la distraction d’une chatte. Pourquoi Montaigne garde-t-il la forme interrogative ? Affirmer qu’il sait exactement ce que sa compagne trouve amusant le ramènerait à la difficulté rencontrée chez Nagel. La question a la précision d’un geste observé et la réserve qu’impose un plaisir qu’on ne peut éprouver pour autrui.
 
-- **III.3 — Faire entendre une présence sans dicter une intention.** Retrouver le perroquet de l’introduction en distinguant ce que fait le naturaliste, ce que demande Descartes et ce que réussit Flaubert. L’oiseau possède une faculté d’imitation. Rien n’assure que les paroles qu’il reproduit soient pour lui des jugements. Le récit révèle ce qu’aucun de ces deux constats ne permettait d’anticiper. Dans la voix d’un perroquet, une femme sourde retrouve les bruits de sa rue. L’énumération les fait revenir un à un, tandis que *comme pour* maintient au rang d’hypothèse le dessein de distraire Félicité.
+- **III.3 — Faire entendre une présence sans dicter une intention.** Retrouver le perroquet de l’introduction en distinguant ce que fait le naturaliste, ce que demande Descartes et ce que réussit Flaubert. L’oiseau possède une faculté d’imitation. Rien n’assure que les paroles qu’il reproduit soient pour lui des jugements. Félicité, devenue sourde, n’entend plus que la voix de Loulou. L’énumération fait entendre au lecteur quelques bruits de son monde, tandis que *comme pour* maintient au rang d’hypothèse le dessein de distraire Félicité. Quand Loulou crie au grondement du tonnerre, le *peut-être* du narrateur invite le lecteur à imaginer que ce bruit rappelle à l’oiseau les pluies de ses forêts natales.
 
-- *Aboutissement* — En sciences, la conduite des animaux peut obliger à préciser un terme. Dans l’essai et le conte, elle peut appeler une question ou une comparaison. Les moyens changent avec l’objet du discours. Dans les trois cas, les mots restent sensibles à ce que fait cet animal particulier.
+- *Aboutissement* — En sciences, la conduite des animaux peut obliger à préciser un terme. Dans l’essai et le conte, elle peut appeler une question ou une comparaison. Les moyens changent avec l’objet du discours. Dans les trois cas, le choix des mots répond à des conduites observées ou mises en scène.
 
 > [!METHODE]
 > **Rappel de cours sur la modalisation.** Un locuteur peut inscrire dans sa phrase le degré auquel il s’engage sur ce qu’il avance. Imaginer trois versions d’une observation. *Loulou imite un bruit.* *Loulou imite un bruit pour distraire Félicité.* *Loulou imite un bruit comme pour distraire Félicité.* La première rapporte une conduite. La deuxième lui assigne un but. La troisième suggère ce but sans le tenir pour certain.
@@ -138,14 +140,14 @@ Le plan établit ce que nos distinctions permettent de connaître, éprouve leur
 
 | Référence et passage | Ce qu’il faut pouvoir expliquer | Place dans le plan |
 |---|---|---|
-| Gustave Flaubert, *Trois contes*, *Un cœur simple*, IV (1877) | Le nom de Jacquot, le répertoire sonore de Loulou et l’appel adressé à Félicité permettent de suivre un renversement entre celui qui appelle et celui qui répond. | Introduction, I.1, III.3, conclusion |
+| Gustave Flaubert, *Trois contes*, *Un cœur simple*, IV (1877) | Le nom de Jacquot et l’appel à Félicité inversent les rôles. Le répertoire sonore de Loulou et ses cris au tonnerre permettent d’étudier la réserve du narrateur. | Introduction, I.1, III.3, conclusion |
 | Carl von Linné, *Systema naturae*, 10e édition, tome I (1758) | L’allaitement rapproche la chauve-souris de l’homme malgré la ressemblance de son vol avec celui de l’hirondelle. | I.1 |
 | Aristote, *Politique*, I, 2, 1253a (IVe siècle avant notre ère) | La distinction entre voix et parole prend sens dans une enquête sur les conditions de la cité. | I.2 |
 | René Descartes, *Discours de la méthode*, cinquième partie (1637) | Les pies et les perroquets permettent d’isoler la différence entre articuler des sons et répondre à propos. | I.3, III.3 |
-| Jacques Derrida, *L’Animal que donc je suis* (2006, publication posthume) | Le jeu graphique sur *animot* dénonce une généralisation. Le regard de la chatte rend au philosophe sa place parmi les êtres regardés. | II.1 |
+| Jacques Derrida, *L’Animal que donc je suis* (2006, publication posthume) | *Animot* fait entendre la pluralité des animaux et interroge la frontière que l’homme fonde sur le pouvoir de nommer. Le regard de la chatte rend au philosophe sa place parmi les êtres regardés. | II.1 |
 | Jean de La Fontaine, *Fables*, I, 2, *Le Corbeau et le Renard* (1668) | La rime prépare le piège du flatteur. L’ouverture du bec fait avancer l’action à la place d’une réplique. | II.2 |
 | Thomas Nagel, *What Is It Like to Be a Bat?*, *The Philosophical Review* (1974) | L’écholocalisation peut être décrite du dehors. Imaginer qu’on la pratique laisse subsister la différence des points de vue. | II.3, III.2 |
-| Robert M. Seyfarth, Dorothy L. Cheney et Peter Marler, *Monkey Responses to Three Different Alarm Calls: Evidence of Predator Classification and Semantic Communication*, *Science*, vol. 210 (1980), p. 801-803 | À Amboseli, les réponses aux enregistrements permettent de différencier trois alarmes. Le choix d’une traduction littérale reste ouvert. | III.1 |
+| Robert M. Seyfarth, Dorothy L. Cheney et Peter Marler, *Monkey Responses to Three Different Alarm Calls: Evidence of Predator Classification and Semantic Communication*, *Science*, vol. 210 (1980), p. 801-803 | À Amboseli, les réponses aux enregistrements suggèrent que les trois alarmes signalent différents types de danger. Leur traduction littérale reste ouverte. | III.1 |
 | Michel de Montaigne, *Essais*, II, XII, édition posthume de 1595 | La possibilité pour la chatte de refuser le jeu justifie la permutation des rôles dans la question posée par Montaigne. | III.2 |
 
 ## Introduction et conclusion rédigées
@@ -163,7 +165,7 @@ Le perroquet de Félicité s’appelle Loulou. Chez Mme Aubain, à Pont-l’Év�
 
 **Conclusion**
 
-La parole peut donc rendre compte de la vie propre de l’animal à condition de laisser l’animal modifier ce que nous disons de lui. Il faut la généralité du nom pour découvrir des parentés, la précision d’un jugement pour distinguer ce qu’une conduite signifie de ce que nous lui prêtons. Il faut aussi que l’allure d’une phrase, son tour interrogatif ou le jeu de ses voix puissent dépendre de la rencontre avec un être singulier. Nous pouvons alors dire l’animal sans prétendre parler à sa place. On s’étonnait que le perroquet ne répondît pas à un nom qui n’était pas le sien. Lorsque la sonnette retentit, c’est Loulou qui, de la voix de Mme Aubain, appelle Félicité par son nom.
+La parole peut donc rendre compte de la vie propre de l’animal à condition de laisser l’animal modifier ce que nous disons de lui. Il faut la généralité du nom pour découvrir des parentés, la précision d’un jugement pour distinguer ce qu’une conduite signifie de ce que nous lui prêtons. Il faut aussi que l’allure d’une phrase, son tour interrogatif ou le jeu de ses voix puissent dépendre de la rencontre avec un être singulier. Ce qu’un animal fait et perçoit dans son milieu devient ainsi en partie intelligible. Ses conduites donnent aussi des indices sur ce qu’il peut éprouver. Nous n’accédons à son expérience qu’indirectement. Nous pouvons alors dire l’animal sans prétendre parler à sa place. On s’étonnait que le perroquet ne répondît pas à un nom qui n’était pas le sien. Lorsque la sonnette retentit, c’est Loulou qui, de la voix de Mme Aubain, appelle Félicité par son nom.
 
 ## Pièges à éviter
 

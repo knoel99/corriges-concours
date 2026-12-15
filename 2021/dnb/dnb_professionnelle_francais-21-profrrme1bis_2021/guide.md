@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 La rédaction dure **1 h 30** et vaut **40 points**. Le jour de l’épreuve, vous rendez **une seule composition**, sur une copie distincte et anonyme. L’anonymat s’applique au candidat, à ses camarades et à son établissement. Le dictionnaire est autorisé et la calculatrice est interdite. L’énoncé laisse la longueur libre.
@@ -53,7 +55,7 @@ Le plan suit la consigne et le déroulement d’une visite. Après l’évocatio
 
 ##### Solution
 
-- **I.1 — La rencontre avec le nom.** Le narrateur lit Saint-Malo sur une carte de Bretagne. Le geste de s’arrêter du doigt sur le nom prépare le retour à la carte dans le dernier paragraphe.
+- **I.1 — La rencontre avec le nom.** Le narrateur lit Saint-Malo sur une carte de Bretagne. Son doigt s’arrête sur le nom, ce qui prépare le retour à la carte dans le dernier paragraphe.
 - **I.2 — La description orientée par un désir.** Les toits resserrés, la pierre des remparts et la plage situent la scène. Deux photographies prises à des moments différents éveillent l’envie de voir la mer avancer.
 - *Transition.* La question laissée par les photographies donne un but à la visite.
 
@@ -76,7 +78,7 @@ Le plan suit la consigne et le déroulement d’une visite. Après l’évocatio
 ##### Solution
 
 - **III.1 — Raconter un changement.** Le narrateur reconnaît la pointe du rocher, puis une vague le recouvre. Le bruit de l’eau le fait sursauter et il sent le sel sur ses lèvres. L’étonnement prolonge cette réaction immédiate.
-- **III.2 — Donner une fin à la visite.** Le second trait montre la nouvelle position de l’eau. Le narrateur éprouve de la fierté parce qu’il a réussi à garder une trace du changement. Au retour, le carnet donne au nom de Saint-Malo le souvenir d’une scène.
+- **III.2 — Donner une fin à la visite.** Le second trait montre la nouvelle position de l’eau. Le narrateur éprouve de la fierté parce qu’il a réussi à garder une trace du changement. Au retour, quand le narrateur retrouve le nom de Saint-Malo sur la carte, les deux traits du carnet lui rappellent le rocher et le bruit de l’eau.
 
 > [!METHODE]
 > Le conditionnel présent convient à la visite projetée. Il se forme à partir du radical du futur et des terminaisons de l’imparfait. À la première personne, « je reviendrai » devient « je reviendrais ». Gardez un repère temporel lisible lorsque vous passez de la rêverie actuelle à la visite envisagée.

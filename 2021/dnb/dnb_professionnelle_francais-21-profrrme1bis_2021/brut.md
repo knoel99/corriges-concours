@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette partie de français est consacrée à la rédaction. Elle dure 1 h 30 et vaut 40 points. Le candidat compose sur une copie distincte et anonyme. Le dictionnaire est autorisé et la calculatrice est interdite.
@@ -58,4 +60,4 @@ Ma préférence va donc à l’environnement proche. Au canal, j’aimerais, lor
 
 ## Bilan
 
-Dans le récit, les deux croquis font avancer l’action et relient le paysage aux sensations et aux émotions. Dans la réflexion, le choix personnel est justifié par les découvertes que permettent des visites répétées et par la facilité d’organiser des sorties avec d’autres personnes.
+Dans le récit, le croquis réalisé en deux temps fait avancer l’action et relie le paysage aux sensations et aux émotions. Dans la réflexion, le choix personnel est justifié par les découvertes que permettent des visites répétées et par la facilité d’organiser des sorties avec d’autres personnes.

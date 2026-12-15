@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Une mesure de résistance à l'avancement d'une maquette n'est exploitable que si le chariot tient sa vitesse assez longtemps. Deux questions physiques se posent avant même de régler l'asservissement : reste-t-il assez de rail pour accélérer et freiner ? Les roues peuvent-elles transmettre l'effort correspondant sans glisser ? L'étude du batteur à houle pose ensuite un autre problème : remonter de la puissance dissipée dans l'eau à la puissance électrique qu'il faut installer.
@@ -15,8 +17,6 @@ Une mesure de résistance à l'avancement d'une maquette n'est exploitable que s
 | Q18 à Q26 | Mouvement alternatif du volet et choix hydraulique | Fermeture géométrique, linéarisation, champ des vitesses, intégration d'une puissance, rendements |
 
 **Organisation des 3 h.** On peut consacrer environ une heure à chaque étude, en réservant quelques minutes de vérification sur la dernière. Le choix du point de moment en Q4 et l'identification du système corrigé en Q14–Q15 méritent du temps. En revanche, il ne faut pas laisser une difficulté de dynamique empêcher de traiter Q7 : les coefficients d'adhérence nécessaires sont redonnés. De même, la puissance de l'eau est fournie avant Q24 ; les trois dernières questions restent accessibles indépendamment de l'intégration de Q21.
-
-Certaines figures, les feuilles à compléter et le diagramme des exigences ne sont pas lisibles dans le texte transmis. Lorsqu'une lecture manque, le corrigé indique la construction à effectuer ; lorsqu'un modèle permet de remplacer la lecture par un calcul, les deux démarches sont distinguées.
 
 ## 2 — Étude de l'exigence 1.1.1 : « Durée de l'essai »
 
@@ -43,7 +43,13 @@ $$\boxed{T_1=\frac{X_f-X_0}{V_m}-t_{\rm acq}=5\ \mathrm s.}$$
 
 La pente de la rampe est alors
 
-$$\boxed{a=\frac{V_m}{T_1}=\frac{V_m^2}{X_f-X_0-V_m t_{\rm acq}}=1{,}6\ \mathrm{m\,s^{-2}}.}$$
+$$
+\begin{aligned}
+a&=\frac{V_m}{T_1}\\
+&=\frac{V_m^2}{X_f-X_0-V_m t_{\rm acq}}
+ =\boxed{1{,}6\ \mathrm{m\,s^{-2}}.}
+\end{aligned}
+$$
 
 C'est bien un minimum si l'acquisition doit durer **au moins** dix secondes : diminuer $a$ allongerait les rampes, donc consommerait de la distance au détriment du palier.
 
@@ -178,23 +184,21 @@ L'acier sec sur acier donne seulement 0,2 et le PVC sur acier 0,5. Le Téflon es
 
 #### Solution
 
-Les noms et gains des blocs s'obtiennent sans le dessin du cahier réponses :
+Les trois blocs se complètent dans l'ordre suivant :
 
 | Bloc | Relation cinématique en module |
 |---|---|
 | Roue et vis sans fin | $\lvert\omega_{\rm roue}\rvert=(n_{\rm vis}/Z_{\rm roue})\lvert\omega_{mL}\rvert$ |
-| Réducteur de levage | $\lvert\omega_{\rm pignon}\rvert=\lvert k_L\rvert\,\lvert\omega_{\rm roue}\rvert$ |
+| Réducteur de levage | $\lvert\omega_{\rm pignon}\rvert=k_L\lvert\omega_{\rm roue}\rvert$ avec $k_L=1/40$ |
 | Pignon-crémaillère | $V_T=(d_{\rm pignon}/2)\lvert\omega_{\rm pignon}\rvert$ |
 
 La tige et la crémaillère sont solidaires : il n'y a aucun gain supplémentaire entre les deux. D'où
 
-$$V_T=\frac{d_{\rm pignon}}{2}|k_L|\frac{n_{\rm vis}}{Z_{\rm roue}}|\omega_{mL}|.$$
+$$V_T=\frac{d_{\rm pignon}}{2}k_L\frac{n_{\rm vis}}{Z_{\rm roue}}|\omega_{mL}|.$$
 
-Le moteur tourne à $200\ \mathrm{rad\,s^{-1}}$. Avec deux filets et cinquante dents, la roue tourne à $8\ \mathrm{rad\,s^{-1}}$. Le rayon primitif est de $0{,}01\ \mathrm m$, ce qui donne
+Le moteur tourne à $200\ \mathrm{rad\,s^{-1}}$. Avec deux filets et cinquante dents, la roue tourne à $8\ \mathrm{rad\,s^{-1}}$. Le réducteur ramène cette vitesse à $0{,}20\ \mathrm{rad\,s^{-1}}$ au pignon. Le rayon primitif est de $0{,}01\ \mathrm m$, ce qui donne
 
-$$\boxed{V_T=0{,}080\,|k_L|\ \mathrm{m\,s^{-1}}.}$$
-
-La fraction numérique du second réducteur est détériorée dans le texte transmis ; la vitesse finale reste proportionnelle à ce rapport.
+$$\boxed{V_T=2{,}0\times10^{-3}\ \mathrm{m\,s^{-1}}.}$$
 
 > [!PIEGE]
 > Le diamètre donné n'est pas le bras de levier. Par ailleurs, les vitesses étant déjà en radians par seconde, il ne faut pas introduire un facteur $2\pi$.
@@ -211,9 +215,9 @@ $$T_V=\frac{C_T}{V_T}.$$
 
 En substituant les gains, on obtient
 
-$$\boxed{T_V=\frac{2C_T Z_{\rm roue}}{d_{\rm pignon}|k_L|n_{\rm vis}|\omega_{mL}|}=\frac{0{,}125}{|k_L|}\ \mathrm s.}$$
+$$T_V=\frac{2C_T Z_{\rm roue}}{d_{\rm pignon}k_Ln_{\rm vis}|\omega_{mL}|}.$$
 
-Une manière pratique d'achever l'application est de lire le dénominateur $N$ si le rapport vaut $1/N$ : il suffit alors de diviser $N$ par huit pour obtenir le nombre de secondes. **La comparaison pertinente est $T_V\le T_{\rm admissible}$ pour l'exigence 3.3.2.** Ni le rapport numérique complet ni le temps admissible ne sont disponibles ici ; la conformité ne se déduit pas de la seule course de $1\ \mathrm{cm}$.
+La tige parcourt $10\ \mathrm{mm}$ à $2\ \mathrm{mm\,s^{-1}}$, d'où $T_V=5\ \mathrm s$. L'exigence 3.3.2 de l'annexe 4 impose une durée de manœuvre d'au plus $5\ \mathrm s$. **Le dispositif respecte le critère à la limite.**
 
 ## 3 — Étude de l'exigence 1.2 : « Garantir un déplacement du chariot à vitesse constante »
 
@@ -228,18 +232,16 @@ Une manière pratique d'achever l'application est de lire le dénominateur $N$ s
 
 #### Solution
 
-En valeur absolue, le roulement sans glissement d'une roue de rayon $R$ donne $V=R|\omega|$. Les sens de mesure étant choisis positifs en marche avant, il en résulte :
+Comme en Q2, les rotations sont comptées autour de $\vec z_0$. Le vecteur du centre au contact vaut $-R\vec y_0$ pour la roue motrice. L'annulation de la vitesse au contact donne $V+R\omega_R=0$. On applique la même relation avec le rayon $r$ à la roue libre. Le sens de conversion de chaque bloc donne alors
 
-- pour la **roue motrice**, $\boxed{K_8=R=0{,}25\ \mathrm{m\,rad^{-1}}}$ ;
-- pour la **roue libre**, $\boxed{K_9=1/r\simeq6{,}67\ \mathrm{rad\,m^{-1}}}$.
-
-Si l'on conserve des rotations comptées suivant $\vec z_0$, une roue avançant suivant $\vec x_0$ tourne dans le sens négatif. Dans cette convention algébrique, les gains roue-rail et rail-roue sont respectivement $-R$ et $-1/r$ ; le signe de la mesure et celui de l'adaptation doivent alors être traités en cohérence.
+- pour la **roue motrice**, $\boxed{K_8=-R=-0{,}25\ \mathrm{m\,rad^{-1}}}$,
+- pour la **roue libre**, $\boxed{K_9=-1/r\simeq-6{,}67\ \mathrm{rad\,m^{-1}}}$.
 
 La rotation de la roue libre est transmise à l'axe du capteur par le gain $K_{10}$, puis convertie en tension par $K_{11}$. La tension de mesure est donc $K_{11}K_{10}K_9 V$. La tension de consigne est $K_1V_c$. Pour que l'égalité des deux vitesses physiques donne exactement zéro volt d'écart, il faut
 
 $$\boxed{K_1=K_{11}K_{10}K_9.}$$
 
-L'unité est le volt par mètre par seconde, soit $\mathrm{V\,s\,m^{-1}}$. Cette condition est une condition d'étalonnage : elle ne prouve pas encore que la boucle atteindra $V=V_c$.
+Avec $K_{10}=1/2{,}5$ et $K_{11}=60\ \mathrm{V\,s\,rad^{-1}}$, on obtient $K_1=-160\ \mathrm{V\,s\,m^{-1}}$. Cette condition étalonne la comparaison pour que l'écart de tension représente l'écart de vitesse.
 
 **3.2 — Influence de la perturbation sur la réponse.** La force de l'eau est modélisée comme une deuxième entrée. Elle ne passe pas par le même chemin que la consigne.
 
@@ -252,19 +254,19 @@ L'unité est le volt par mètre par seconde, soit $\mathrm{V\,s\,m^{-1}}$. Cette
 
 #### Solution
 
-Au comparateur principal, l'écart est $V_c-V$. Il traverse le correcteur $C$ et le gain $K_a$. À l'entrée du moteur on retranche l'image $K_c F_{\rm res}$ de la force résistante. Le moteur et le gain $K_b$ agissent sur l'ensemble du signal obtenu :
+Au comparateur principal, l'écart est $V_c-V$. Il traverse le correcteur $C$ et le gain $K_a$. À l'entrée du moteur, on retranche l'image $K_c(1+T_e p)F_{\rm res}$ de la force résistante, donnée par la figure 8. Le moteur et le gain $K_b$ agissent sur l'ensemble du signal obtenu :
 
-$$V=K_bH_m(p)\big[C K_a(V_c-V)-K_c F_{\rm res}\big].$$
+$$V=K_bH_m(p)\big[C K_a(V_c-V)-K_c(1+T_e p)F_{\rm res}\big].$$
 
 Posons $D(p)=(1+T_e p)(1+T_m p)$, de sorte que $H_m=K_m/D$, et $K_{\rm BO}=C K_a K_b K_m$. Après multiplication par $D(p)$ et regroupement,
 
-$$\big[D(p)+K_{\rm BO}\big]V=K_{\rm BO}V_c-K_cK_bK_m F_{\rm res}.$$
+$$\big[D(p)+K_{\rm BO}\big]V=K_{\rm BO}V_c-K_cK_bK_m(1+T_e p)F_{\rm res}.$$
 
 Par identification à $V=H_1V_c-H_2F_{\rm res}$ :
 
 $$\boxed{H_1(p)=\frac{K_{\rm BO}}{D(p)+K_{\rm BO}},}$$
 
-$$\boxed{H_2(p)=\frac{K_cK_bK_m}{D(p)+K_{\rm BO}}.}$$
+$$\boxed{H_2(p)=\frac{K_cK_bK_m(1+T_e p)}{D(p)+K_{\rm BO}}.}$$
 
 Le dénominateur est commun parce que c'est la même boucle qui réagit aux deux excitations. Pour $C>0$, ses coefficients sont positifs et, étant du second degré, il est stable. Le théorème de la valeur finale appliqué aux entrées $V_0/p$ et $F_0/p$ donne alors
 
@@ -301,11 +303,11 @@ L'image de la force vaut $0{,}1\times400=40$ dans l'unité de commande, tandis q
 
 #### Solution
 
-Le procédé possède deux pôles du premier ordre, mais pas d'intégrateur. Avec le correcteur proportionnel, le gain de la boucle ouverte à fréquence nulle reste fini : il vaut $C K_V$. En retour unitaire, le transfert de la consigne vers l'écart est $1/(1+C H(p))$, où $H$ est le procédé. Pour un échelon $V_0$ :
+Le procédé possède deux pôles du premier ordre, mais pas d'intégrateur. Avec le correcteur proportionnel, le gain de la boucle ouverte à fréquence nulle reste fini : il vaut $C K_N$. En retour unitaire, le transfert de la consigne vers l'écart est $1/(1+C H(p))$, où $H$ est le procédé. Pour un échelon $V_0$ :
 
-$$\boxed{\varepsilon_\infty=\frac{V_0}{1+C K_V}.}$$
+$$\boxed{\varepsilon_\infty=\frac{V_0}{1+C K_N}.}$$
 
-Pour toute valeur finie positive de $C$ et tout échelon non nul, il subsiste un écart. **Le critère que le proportionnel ne peut satisfaire est celui d'une erreur statique nulle.** Si un cahier des charges demandait seulement un écart *borné* non nul, il faudrait au contraire comparer la formule à cette borne. L'extrait ne reproduit pas les libellés détaillés de l'annexe 4.
+Pour toute valeur finie positive de $C$ et tout échelon non nul, il subsiste un écart. **Le proportionnel ne peut donc pas satisfaire l'exigence 1.2.3**, qui impose un écart statique nul pour l'échelon de $8\ \mathrm{m\,s^{-1}}$. C'est le seul critère que la structure du correcteur exclut d'emblée.
 
 L'ajout d'une action intégrale répond précisément à cette limite : une commande permanente non nulle peut alors être maintenue avec un écart redevenu nul.
 
@@ -320,24 +322,27 @@ L'ajout d'une action intégrale répond précisément à cette limite : une comm
 
 Le PI est $C(p)=C(1+T_i p)/(T_i p)$. Le choix $T_i=T_m$ permet de simplifier le facteur $1+T_m p$ du procédé. Il reste en boucle ouverte
 
-$$L(p)=\frac{C K_V}{T_m p(1+T_e p)}.$$
+$$L(p)=\frac{C K_N}{T_m p(1+T_e p)}.$$
 
-L'intégrateur apporte $-90^\circ$, le pôle électrique apporte $-\arctan(T_e\omega)$. Une marge minimale $\Phi$ signifie qu'au passage à 0 dB la phase ne doit pas descendre au-dessous de $-180^\circ+\Phi$. La pulsation limite vérifie donc
+L'intégrateur apporte $-90^\circ$ et le pôle électrique apporte $-\arctan(T_e\omega)$. L'annexe 4 exige une marge de phase d'au moins $45^\circ$. Au passage à $0\ \mathrm{dB}$, la phase doit donc rester au moins égale à $-135^\circ$. Le Bode du cahier réponses atteint cette phase vers $2\ \mathrm{rad\,s^{-1}}$. On retrouve cette pulsation avec
 
-$$\omega_\varphi=\frac{\cot\Phi}{T_e}.$$
+$$\omega_\varphi=\frac{1}{T_e}=2\ \mathrm{rad\,s^{-1}}.$$
 
-D'autre part, la condition $|L(j\omega_c)|=1$ s'écrit
+Le module décroît avec la pulsation. Pour que la coupure survienne à cette pulsation ou avant, il faut donc que $|L(j\omega_\varphi)|\le1$. À $\omega_\varphi$, le module vaut
 
-$$C=\frac{T_m\omega_c}{K_V}\sqrt{1+(T_e\omega_c)^2}.$$
+$$|L(j\omega_\varphi)|=\frac{C K_NT_e}{\sqrt2\,T_m}.$$
 
-Une augmentation de $C$ augmente la pulsation de coupure et réduit donc la marge. On obtient la condition
+On obtient la condition
 
-$$\boxed{0<C\le C_\varphi=\frac{T_m}{K_V T_e}\frac{\cos\Phi}{\sin^2\Phi}.}$$
-
-Le facteur $T_m/(K_V T_e)$ vaut **0,50**. Il manque la valeur imposée de $\Phi$ pour obtenir la borne chiffrée finale. En revanche on peut contrôler le réglage fourni plus loin : pour $C=0{,}25$, le module vaut un à $\omega_c\simeq0{,}91\ \mathrm{rad\,s^{-1}}$, ce qui donne une marge d'environ **$65{,}5^\circ$**.
+$$
+\begin{aligned}
+0&<C\le C_\varphi\\
+C_\varphi&=\frac{\sqrt2\,T_m}{K_N T_e}\simeq0{,}71.
+\end{aligned}
+$$
 
 > [!METHODE]
-> Sur le Bode tracé pour $C=1$, partir de la phase limite, remonter à l'ordonnée de gain $G_1$ à cette même pulsation, puis imposer $G_1+20\log_{10} C_\varphi=0$. Le sens de l'inégalité se vérifie en imaginant une augmentation du gain.
+> Sur le Bode tracé pour $C=1$, partir de la phase limite et lire le gain à la même pulsation, soit environ $3\ \mathrm{dB}$. Pour amener la courbe à $0\ \mathrm{dB}$ à cette pulsation, on ajoute $20\log_{10}C_\varphi\simeq-3\ \mathrm{dB}$.
 
 ### Q15
 > [!INDICATION]
@@ -347,17 +352,17 @@ Le facteur $T_m/(K_V T_e)$ vaut **0,50**. Il manque la valeur imposée de $\Phi$
 
 La boucle est à retour unitaire négatif. La formule $L/(1+L)$ donne
 
-$$\mathrm{FTBF}(p)=\frac{C K_V}{T_m T_e p^2+T_m p+C K_V}.$$
+$$\mathrm{FTBF}(p)=\frac{C K_N}{T_m T_e p^2+T_m p+C K_N}.$$
 
 Sous forme normalisée :
 
-$$\boxed{\mathrm{FTBF}(p)=\frac{1}{1+\dfrac{T_m}{C K_V}p+\dfrac{T_m T_e}{C K_V}p^2}.}$$
+$$\boxed{\mathrm{FTBF}(p)=\frac{1}{1+\dfrac{T_m}{C K_N}p+\dfrac{T_m T_e}{C K_N}p^2}.}$$
 
 Dans la forme canonique du second ordre, le coefficient de $p^2$ est $1/\omega_0^2$ et celui de $p$ est $2\zeta/\omega_0$. On en tire
 
-$$\boxed{\omega_0=\sqrt{\frac{C K_V}{T_m T_e}},}$$
+$$\boxed{\omega_0=\sqrt{\frac{C K_N}{T_m T_e}},}$$
 
-$$\boxed{\zeta=\frac12\sqrt{\frac{T_m}{C K_V T_e}}.}$$
+$$\boxed{\zeta=\frac12\sqrt{\frac{T_m}{C K_N T_e}}.}$$
 
 Le gain statique est **unitaire** : le dénominateur et le numérateur ont le même terme constant. Avec les constantes numériques et les temps exprimés en secondes, $\omega_0=\sqrt{8C}\ \mathrm{rad\,s^{-1}}$ et $\zeta=1/\sqrt{8C}$. Augmenter $C$ accroît donc la pulsation propre, mais diminue l'amortissement.
 
@@ -370,7 +375,11 @@ Le gain statique est **unitaire** : le dénominateur et le numérateur ont le m�
 
 #### Solution
 
-Pour une réponse indicielle du second ordre, un fort amortissement ralentit la montée ; un amortissement trop faible peut faire sortir la réponse de la bande après une première entrée. Le réglage rapide à 5 % est situé près du coude où le premier dépassement atteint 5 %. On peut retrouver ce point sans lire la figure 10 : dans le régime sous-amorti, le premier dépassement relatif vaut
+La figure 10 donne le temps réduit $\omega_0 t_{5\%}$. D'après Q15, $1/\omega_0=2T_e\zeta$. Pour comparer les temps réels, on multiplie donc les ordonnées de l'abaque par $2T_e\zeta$.
+
+Le minimum se lit au pied du saut, pour un amortissement compris entre 0,69 et 0,70, où $\omega_0t_{5\%}$ est voisin de $2{,}9$. Quand l'amortissement diminue juste en dessous de cette valeur, le premier dépassement fait ressortir la réponse de la bande à 5 % et repousse la dernière entrée.
+
+Dans le régime sous-amorti, le premier dépassement relatif vaut
 
 $$D_1=\exp\left(-\frac{\pi\zeta}{\sqrt{1-\zeta^2}}\right).$$
 
@@ -378,11 +387,9 @@ La condition $D_1=0{,}05$ donne
 
 $$\zeta_5=\frac{\ln 20}{\sqrt{\pi^2+(\ln 20)^2}}\simeq0{,}69.$$
 
-Dans l'utilisation de l'abaque, l'ordonnée $\omega_0t_{5\%}$ se divise par $\omega_0$ pour obtenir des secondes ; ici $1/\omega_0=2T_e\zeta$. La branche rapide où la première entrée est définitive se termine à $\zeta_5$. On se règle près de cette limite, sans passer sensiblement en dessous en amortissement.
-
 D'après Q15,
 
-$$C=\frac{T_m}{4K_V T_e\zeta^2}.$$
+$$C=\frac{T_m}{4K_N T_e\zeta^2}.$$
 
 Le gain limite associé à $\zeta_5$ est d'environ $0{,}26$. **Le réglage pratique $C_{\rm rapid}\simeq0{,}25$** correspond à $\zeta=1/\sqrt2$, très proche de l'optimum et du côté où le premier dépassement reste dans la bande.
 
@@ -400,7 +407,18 @@ Le gain limite associé à $\zeta_5$ est d'environ $0{,}26$. **Le réglage prati
 
 Le gain statique est unitaire : la valeur finale est $8\ \mathrm{m\,s^{-1}}$, et 5 % de cette valeur représentent $0{,}4\ \mathrm{m\,s^{-1}}$. Les deux horizontales sont donc à **7,6 et $8{,}4\ \mathrm{m\,s^{-1}}$**. L'abscisse du dernier franchissement d'une de ces limites est le temps recherché.
 
-La courbe du cahier réponses n'étant pas disponible, calculons la valeur attendue. À $C=0{,}25$, la FTBF, en unités SI, est $2/(p^2+2p+2)$ ; ses pôles sont $-1\pm j$. Pour l'échelon de hauteur 8, on obtient
+Sur la courbe du cahier réponses, la vitesse atteint $7{,}6\ \mathrm{m\,s^{-1}}$ vers $2{,}1\ \mathrm s$ et reste ensuite dans la bande.
+
+L'abaque de la figure 10 confirme cette lecture. Pour $C=0{,}25$, la Q15 donne $\omega_0=\sqrt2\ \mathrm{rad\,s^{-1}}$ et $\zeta=1/\sqrt2$. Le temps réduit se lit autour de 3, d'où $t_{5\%}\simeq3/\sqrt2\ \mathrm s$.
+
+Pour contrôler le dépassement, on décompose la transformée de la réponse à l'échelon :
+
+$$
+\frac{8}{p}\frac{2}{p^2+2p+2}
+=8\left[\frac1p-\frac{p+1}{(p+1)^2+1}-\frac1{(p+1)^2+1}\right].
+$$
+
+On en déduit
 
 $$v(t)=8\left[1-e^{-t}(\cos t+\sin t)\right]\ \mathrm{m\,s^{-1}}.$$
 
@@ -408,9 +426,13 @@ Le premier maximum, à $t=\pi\ \mathrm s$, dépasse la valeur finale de $e^{-\pi
 
 $$e^{-t}(\cos t+\sin t)=0{,}05.$$
 
-D'où **$t_{5\%}\simeq2{,}07\ \mathrm s$**, soit environ $2{,}1\ \mathrm s$ à la précision d'un graphique. Ce nombre est calculé, pas lu sur un document absent.
+D'où $t_{5\%}\simeq2{,}07\ \mathrm s$ par le calcul, en accord avec la lecture graphique.
 
-**Conclusion sur l'exigence 1.2 :** l'écart permanent est nul, la boucle est stable et le texte garantit que le réglage satisfait le critère de marge de phase. Le modèle satisfait le critère temporel si le délai autorisé est au moins égal au temps trouvé. Il manque le seuil de l'annexe 4 pour transformer cette dernière comparaison en verdict inconditionnel.
+**L'exigence 1.2 est satisfaite dans le modèle étudié.**
+
+- **Rapidité** — La réponse se stabilise à 5 % en environ $2{,}1\ \mathrm s$, en deçà des $3\ \mathrm s$ imposées.
+- **Stabilité** — La coupure à $0\ \mathrm{dB}$ est à environ $0{,}91\ \mathrm{rad\,s^{-1}}$. La marge de phase vaut donc $65{,}5^\circ$ et dépasse le seuil de $45^\circ$. La phase reste supérieure à $-180^\circ$ pour toute pulsation finie. La marge de gain est donc infinie et dépasse les $12\ \mathrm{dB}$ exigés.
+- **Précision** — Le gain statique unitaire de la boucle fermée assure un écart statique nul sur l'échelon demandé.
 
 ## 4 — Étude de l'exigence 2 : « Générer une houle unidirectionnelle régulière »
 
@@ -429,16 +451,18 @@ Les vecteurs donnés décrivent la chaîne $A\to B\to D$ : $\overrightarrow{AB}=
 
 $$\lambda\vec x_9=d\vec x_0+b\vec y_0-b\vec y_7.$$
 
-Quand le repère 7 tourne de $\alpha$ autour de $\vec z_0$, son vecteur vertical devient $\vec y_7=-\sin\alpha\,\vec x_0+\cos\alpha\,\vec y_0$. Les composantes de $\overrightarrow{BD}$ sont ainsi $d+b\sin\alpha$ horizontalement et $b(1-\cos\alpha)$ verticalement. En prenant la racine positive de la somme des carrés et en regroupant les termes, on obtient
+Le repère 7 tourne de $\theta$ autour de $\vec z_0$. Dans la base du bâti, $\vec y_7=-\sin\theta\,\vec x_0+\cos\theta\,\vec y_0$.
 
-$$\boxed{\lambda=\sqrt{d^2+2bd\sin\alpha+2b^2(1-\cos\alpha)}.}$$
+Les composantes de $\overrightarrow{BD}$ sont ainsi $d+b\sin\theta$ horizontalement et $b(1-\cos\theta)$ verticalement. En prenant la racine positive de la somme des carrés et en regroupant les termes, on obtient
 
-Au voisinage de zéro, $\sin\alpha=\alpha+O(\alpha^3)$, alors que $1-\cos\alpha$ n'a pas de terme d'ordre un. On peut soit développer la racine, soit noter que $\lambda(0)=d$ et $\lambda'(0)=b$. Dans les deux cas,
+$$\boxed{\lambda=\sqrt{d^2+2bd\sin\theta+2b^2(1-\cos\theta)}.}$$
 
-$$\boxed{\lambda\simeq d+b\alpha.}$$
+Au voisinage de zéro, $\sin\theta=\theta+O(\theta^3)$, alors que $1-\cos\theta$ n'a pas de terme d'ordre un. Le radicand est donc $d^2+2bd\theta+O(\theta^2)$. En développant la racine,
+
+$$\boxed{\lambda=d+b\theta+O(\theta^2).}$$
 
 > [!METHODE]
-> Vérifier le signe avec le mouvement : pour $\alpha$ positif petit, l'attache $B$ part vers la gauche et s'éloigne de l'ancrage $D$ situé à droite. La longueur doit augmenter.
+> Vérifier le signe avec le mouvement : pour $\theta$ positif petit, l'attache $B$ part vers la gauche et s'éloigne de l'ancrage $D$ situé à droite. La longueur doit augmenter.
 
 ### Q19
 > [!INDICATION]
@@ -446,9 +470,9 @@ $$\boxed{\lambda\simeq d+b\alpha.}$$
 
 #### Solution
 
-Le déplacement utile autour du point de fonctionnement est $\lambda-d$, et le modèle linéarisé donne $\lambda-d=b\alpha$. La pente locale $b$ convertit donc une vitesse angulaire du volet en vitesse de tige. Dans le sens demandé :
+Le déplacement utile autour du point de fonctionnement est $\lambda-d$, et le modèle linéarisé donne $\lambda-d=b\theta$. La pente locale $b$ convertit donc une vitesse angulaire du volet en vitesse de tige. Dans le sens demandé :
 
-$$\boxed{\frac{\mathrm d\alpha}{\mathrm dt}=\frac1b\frac{\mathrm d\lambda}{\mathrm dt}.}$$
+$$\boxed{\frac{\mathrm d\theta}{\mathrm dt}=\frac1b\frac{\mathrm d\lambda}{\mathrm dt}.}$$
 
 C'est une relation de petits angles, non une identité pour tout le débattement du mécanisme.
 
@@ -461,17 +485,17 @@ C'est une relation de petits angles, non une identité pour tout le débattement
 
 #### Solution
 
-Soit $M$ situé à la cote $u$ le long du volet, donc $\overrightarrow{AM}=u\vec y_7$. Le point $A$ est fixe et $\vec\Omega_{7/0}=\dot\alpha\vec z_0$. Comme $\vec z_0\wedge\vec y_7=-\vec x_7$, la vitesse est
+Soit $M$ situé à la cote $u$ le long du volet, donc $\overrightarrow{AM}=u\vec y_7$. Le point $A$ est fixe et $\vec\Omega_{7/0}=\dot\theta\vec z_0$. Comme $\vec z_0\wedge\vec y_7=-\vec x_7$, la vitesse est
 
 $$\boxed{\vec V_{M\in7/0}=-\frac{u}{b}\dot\lambda\,\vec x_7.}$$
 
-Les pressions hydrostatiques se compensent sur les deux faces. Pour expliciter la loi dynamique, écrivons $\Delta p=c_p\rho\|\vec V\|^2$. Le coefficient usuel est $c_p=1/2$ ; le conserver un instant sous forme littérale évite toute ambiguïté liée à la fraction mal restituée dans l'extraction. Sur l'alternance étudiée, $\dot\alpha>0$, la vitesse est selon $-\vec x_7$. La résultante des pressions est donc selon $+\vec x_7$ et vaut sur $\mathrm dS$ :
+Les pressions hydrostatiques se compensent sur les deux faces. La différence de pression dynamique vaut $\Delta p=\tfrac12\rho\|\vec V_{M\in7/0}\|^2$ d'après l'énoncé. Sur l'alternance étudiée, $\dot\theta>0$, la vitesse est selon $-\vec x_7$. L'eau est comprimée du côté vers lequel se déplace le volet. La force de pression est donc normale à la surface et dirigée suivant $+\vec x_7$ :
 
-$$\boxed{\mathrm d\vec F=c_p\rho\left(\frac ub\right)^2\dot\lambda^2\,\mathrm dS\,\vec x_7.}$$
+$$\boxed{\mathrm d\vec F=\frac{\rho}{2}\left(\frac ub\right)^2\dot\lambda^2\,\mathrm dS\,\vec x_7.}$$
 
 La puissance élémentaire est le produit scalaire de cette force avec la vitesse **du même point** :
 
-$$\boxed{\mathrm dP=-c_p\rho\left(\frac ub\right)^3\dot\lambda^3\,\mathrm dS.}$$
+$$\boxed{\mathrm dP=-\frac{\rho}{2}\left(\frac ub\right)^3\dot\lambda^3\,\mathrm dS.}$$
 
 Le signe négatif traduit le caractère résistant. Le facteur $\Delta p$ étant déjà une *différence* entre faces, il ne faut pas multiplier cette force par deux.
 
@@ -484,19 +508,21 @@ Le signe négatif traduit le caractère résistant. Le facteur $\Delta p$ étant
 
 #### Solution
 
-La largeur du volet suivant $\vec z_0$ est $L$. Une bande entre $u$ et $u+\mathrm du$ a pour surface $L\,\mathrm du$. Au voisinage de la verticale, la limite immergée est $u\simeq h$ : remplacer $h/\cos\alpha$ par $h$ ne crée pas de terme du premier ordre en $\alpha$. Pour $\dot\alpha>0$, l'intégration de Q20 donne
+Une bande de largeur $l$ suivant $\vec z_0$ et de hauteur $\mathrm du$ a pour surface $l\,\mathrm du$. Au voisinage de la verticale, la limite immergée $h/\cos\theta$ vaut $h$ au premier ordre.
 
-$$P_{e\to7/0}=-\frac{c_p\rho L}{b^3}\dot\lambda^3\int_0^h u^3\,\mathrm du.$$
+Pour $\dot\theta>0$, l'intégration de Q20 donne
+
+$$P_{e\to7/0}=-\frac{\rho l}{2b^3}\dot\lambda^3\int_0^h u^3\,\mathrm du.$$
 
 Ainsi le résultat dépend de la **quatrième puissance** de la hauteur immergée. Pour la loi imposée, $\dot\lambda=\lambda_0\omega_B\cos(\omega_Bt)$. On trouve
 
-$$\boxed{P_{e\to7/0}(t)=-\frac{c_p\rho Lh^4}{4b^3}(\lambda_0\omega_B)^3\cos^3(\omega_Bt).}$$
+$$\boxed{P_{e\to7/0}(t)=-\frac{\rho l h^4}{8b^3}(\lambda_0\omega_B)^3\cos^3(\omega_Bt).}$$
 
 L'instant dimensionnant est le passage au milieu de la course, quand la vitesse est extrême, et non le point de rebroussement où elle est nulle. La puissance à compenser a pour valeur de crête
 
-$$\boxed{|P_{e\to7/0}|_{\max}=\frac{c_p\rho Lh^4}{4b^3}(\lambda_0\omega_B)^3.}$$
+$$\boxed{|P_{e\to7/0}|_{\max}=\frac{\rho l h^4}{8b^3}(\lambda_0\omega_B)^3.}$$
 
-Avec la convention de pression dynamique $c_p=1/2$, le coefficient est $\rho Lh^4/(8b^3)$. Sur l'alternance opposée, la force change de sens avec la vitesse, donc la puissance reste négative : la loi sur le cycle entier contient $|\cos(\omega_Bt)|^3$.
+Sur l'alternance opposée, la force change de sens avec la vitesse, donc la puissance reste négative : la loi sur le cycle entier contient $|\cos(\omega_Bt)|^3$.
 
 > [!PIEGE]
 > La « puissance maximale » pour le dimensionnement est la plus grande puissance **dissipée en valeur absolue**. Une puissance algébrique de l'eau égale à zéro est certes plus grande qu'une valeur négative, mais ne dimensionne pas l'actionneur.
@@ -513,15 +539,19 @@ Pour chaque fréquence de la grille, relever sur la figure 12 la hauteur maximal
 
 On barre la case $(f_H,a_0)$ dès que $a_0$ dépasse la limite à cette fréquence. Une fois toutes les cases hors domaine éliminées, on entoure la plus grande valeur restante de $f_Ha_0$. **Deux cases qui portent le même produit ne sont pas nécessairement toutes deux réalisables.**
 
-La suite du texte désigne le cas de calcul par $\omega_H=4\ \mathrm{rad\,s^{-1}}$ et $a_0=0{,}50\ \mathrm m$. Il faut convertir la pulsation en fréquence :
+Par exemple, à $0{,}80\ \mathrm{Hz}$, le déferlement limite la hauteur à environ $0{,}28\ \mathrm m$. On conserve donc les deux lignes à $0{,}15$ et $0{,}25\ \mathrm m$ dans cette colonne.
 
-$$f_H=\frac{\omega_H}{2\pi}\simeq0{,}64\ \mathrm{Hz}.$$
+Dans la grille, les produits sont exprimés en $\mathrm{m\,s^{-1}}$. La valeur à entourer est $0{,}27\ \mathrm{m\,s^{-1}}$, à $0{,}60\ \mathrm{Hz}$ et $0{,}45\ \mathrm m$.
 
-Le produit correspondant est donc
-
-$$\boxed{f_Ha_0\simeq0{,}32\ \mathrm{m\,s^{-1}}.}$$
-
-C'est une reconstitution à partir du cas annoncé pour la suite. Sans la grille ni les frontières graphiques, on ne peut ni reproduire les croix, ni préciser l'arrondi utilisé dans la case à entourer.
+```text
+f_H (Hz) →  0,20   0,40   0,60   0,80   1,00   1,20
+a_0 (m) ↓
+0,55          ×      ×      ×      ×      ×      ×
+0,45          ×     0,18  [0,27]   ×      ×      ×
+0,35          ×     0,14   0,21    ×      ×      ×
+0,25          ×     0,10   0,15   0,20    ×      ×
+0,15         0,03   0,06   0,09   0,12   0,15    ×
+```
 
 ### Q23
 > [!INDICATION]
@@ -538,11 +568,14 @@ $$\boxed{\lambda^*(t)=a_0|H(j\omega_H)|\sin\big(\omega_H t+\arg H(j\omega_H)\big
 
 Il s'agit du déplacement **centré** : il faudrait ajouter $d$ pour retrouver la longueur totale $\lambda(t)$. La hauteur $a_0$ est déjà l'amplitude de l'entrée dans la loi donnée ; il n'y a pas à la diviser à nouveau par deux.
 
-À l'abscisse $4\ \mathrm{rad\,s^{-1}}$ de la figure 13, il faut relever $G_{\rm dB}=20\log_{10}|H(j4)|$. L'amplitude demandée s'en déduit :
+L'axe des pulsations est logarithmique. À la graduation $4\ \mathrm{rad\,s^{-1}}$ de la figure 13, on lit $G_{\rm dB}\simeq-3{,}4\ \mathrm{dB}$. Puisque $G_{\rm dB}=20\log_{10}|H(j4)|$, l'amplitude demandée vaut
 
-$$\boxed{\lambda_0^*=0{,}50\,10^{G_{\rm dB}(4)/20}\ \mathrm m.}$$
-
-L'ordonnée manque dans la source. La vitesse maximale **admissible** de l'actionneur donnée plus loin n'est pas une mesure du gain de Bode : on ne peut pas supposer, sans information supplémentaire, que la commande atteint exactement cette limite.
+$$
+\begin{aligned}
+\lambda_0^*&=0{,}50\,10^{G_{\rm dB}/20}\ \mathrm m\\
+&\simeq0{,}50\times0{,}68\ \mathrm m\simeq\boxed{0{,}34\ \mathrm m.}
+\end{aligned}
+$$
 
 **4.4 — Vérification du dimensionnement.** Pour les trois dernières questions, la puissance maximale dissipée est donnée : $6\ \mathrm{kW}$. Il faut répondre successivement à deux questions différentes : le vérin peut-il exercer l'effort requis, et le groupe peut-il fournir la puissance requise ?
 
@@ -558,9 +591,14 @@ La dérivée de l'énergie cinétique étant négligée, le théorème de l'éne
 
 $$F_VV_V+P_{e\to7/0}=0.$$
 
-L'écriture quadratique en vitesse de la force s'obtient en divisant la valeur absolue de la puissance par $V_V$. Le facteur $1/2$ de la loi de puissance est celui qui redonne les $6\ \mathrm{kW}$ annoncés avec $\rho=1000\ \mathrm{kg\,m^{-3}}$, $K=1{,}5\ \mathrm{m^2}$ et $V_V=2\ \mathrm{m\,s^{-1}}$. Ainsi
+La partie 4.4 donne $P_{e\to7/0}=-\rho K V_V^3/2$, soit une puissance dissipée de $6\ \mathrm{kW}$. En divisant par la vitesse du point $B$, on obtient
 
-$$\boxed{F_V=\frac{|P_{e\to7/0}|}{V_V}=\frac12\rho K V_V^2=3{,}0\ \mathrm{kN}.}$$
+$$
+\begin{aligned}
+F_V&=\frac{|P_{e\to7/0}|}{V_V}\\
+&=\frac12\rho K V_V^2=\boxed{3{,}0\ \mathrm{kN}.}
+\end{aligned}
+$$
 
 Aucun rendement n'intervient encore : le système isolé est le **volet**, pas l'ensemble qui convertit l'énergie électrique en énergie mécanique.
 
@@ -595,11 +633,11 @@ $$\boxed{F_{V,\max}=\eta_3\Delta P_{V,\max}S_V\simeq40\ \mathrm{kN}.}$$
 
 Le coefficient de sécurité porte sur la puissance résistante théorique. La chaîne doit réellement pouvoir délivrer en bout de tige
 
-$$P_{\rm méc,requise}=s|P_{e\to7/0}|_{\max}=24\ \mathrm{kW}.$$
+$$P_{\text{méc, requise}}=s|P_{e\to7/0}|_{\max}=24\ \mathrm{kW}.$$
 
 En allant de l'entrée vers la sortie, le groupe convertit la puissance électrique en puissance hydraulique avec le rendement $\eta_1$ ; la distribution transmet une fraction $\eta_2$ de cette puissance ; le vérin en convertit une fraction $\eta_3$ en puissance mécanique. Le rendement global vaut donc $0{,}75\times0{,}5\times0{,}8=0{,}30$. Pour **remonter** la chaîne on divise par ce produit :
 
-$$\boxed{P_{\rm élec,réelle}=\frac{s|P_{e\to7/0}|_{\max}}{\eta_1\eta_2\eta_3}=80\ \mathrm{kW}.}$$
+$$\boxed{P_{\text{élec, réelle}}=\frac{s|P_{e\to7/0}|_{\max}}{\eta_1\eta_2\eta_3}=80\ \mathrm{kW}.}$$
 
 **Le groupe de $90\ \mathrm{kW}$ suffit pour la houle dimensionnante.** On peut vérifier la comparaison dans l'autre sens : à pleine puissance électrique, il peut délivrer $27\ \mathrm{kW}$ mécaniques, pour un besoin de $24\ \mathrm{kW}$ sécurité incluse.
 

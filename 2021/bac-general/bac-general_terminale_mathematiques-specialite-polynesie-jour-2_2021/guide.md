@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les exercices 1, 2 et 3 sont obligatoires. Le candidat indique ensuite sur sa copie lequel des deux exercices A ou B il traite. Chaque exercice vaut cinq points. Les deux options sont corrigées ici.
@@ -134,7 +136,7 @@ $$
 $$
 
 > [!METHODE]
-> Pour une récurrence de la forme $u_{n+1}=a u_n+b$, cherchez une valeur $L$ vérifiant $L=aL+b$. En étudiant l’écart $u_n-L$, on obtient une récurrence où le terme constant s’annule.
+> Pour une récurrence de la forme $u_{n+1}=a u_n+b$ avec $a\ne 1$, cherchez une valeur $L$ vérifiant $L=aL+b$. En étudiant l’écart $u_n-L$, on obtient une récurrence où le terme constant s’annule.
 
 ### Q4
 
@@ -349,18 +351,21 @@ $$
 \overrightarrow{AH}=\overrightarrow{AD}+\overrightarrow{AE}
 $$
 
-| Point | Coordonnées |
-| --- | --- |
-| $B$ | $(1\,;\,0\,;\,0)$ |
-| $D$ | $(0\,;\,1\,;\,0)$ |
-| $E$ | $(0\,;\,0\,;\,1)$ |
-| $G$ | $(1\,;\,1\,;\,1)$ |
-| $H$ | $(0\,;\,1\,;\,1)$ |
+$$
+\begin{array}{c|c}
+\text{Point} & \text{Coordonnées} \\ \hline
+B & (1\,;\,0\,;\,0) \\
+D & (0\,;\,1\,;\,0) \\
+E & (0\,;\,0\,;\,1) \\
+G & (1\,;\,1\,;\,1) \\
+H & (0\,;\,1\,;\,1)
+\end{array}
+$$
 
 ### Q2
 
 > [!INDICATION]
-> Identifiez une face du cube qui contient chacun des trois segments $[EG]$, $[GD]$ et $[DE]$. Comment calculer une diagonale de face à partir de l’arête ?
+> Pour chacun des trois segments $[EG]$, $[GD]$ et $[DE]$, identifiez la face du cube qui le contient. Comment calculer une diagonale de face à partir de l’arête ?
 
 > [!INDICATION]
 > Dans la formule d’aire fournie, remplacez $c$ par la longueur obtenue à la question a.
@@ -676,10 +681,13 @@ $$
 f(-1)=\mathrm{e}
 $$
 
-| $x$ | $-\infty$ | | $-1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | | $\nearrow$ | $\mathrm{e}$ | $\searrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & -1 & & +\infty \\ \hline
+\text{Signe de }f'(x) & & + & 0 & - & \\ \hline
+\text{Variations de }f & & \nearrow & \mathrm{e} & \searrow &
+\end{array}
+$$
 
 **Le maximum sur $\mathbb R$ vaut $\mathrm e$ et est atteint en $-1$.**
 
@@ -737,9 +745,12 @@ $$
 
 **b.** Sur l’intervalle étudié, $x$ est strictement positif. Le signe de $f'(x)$ est donc celui du numérateur, qui s’annule pour $x=\frac76$. Son coefficient directeur $-30$ est négatif. Ainsi, il est positif avant $\frac76$ et négatif après $\frac76$.
 
-| $x$ | $1$ | | $\frac76$ | | $4$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & \frac76 & & 4 \\ \hline
+\text{Signe de }f'(x) & & + & 0 & - &
+\end{array}
+$$
 
 **c.** Le signe strict de la dérivée à l’intérieur de chacun des deux intervalles donne des variations strictes. **La fonction $f$ est strictement croissante sur $\left[1\,;\,\frac76\right]$, puis strictement décroissante sur $\left[\frac76\,;\,4\right]$.**
 
@@ -789,9 +800,12 @@ $$
 
 Sur $\left[1\,;\,\frac76\right]$, la fonction est strictement positive. Pour $x\in\left[\frac76\,;\,\alpha\right[$, la décroissance stricte donne $f(x)>f(\alpha)$. Pour $x\in]\alpha\,;\,4]$, elle donne $f(x)<f(\alpha)$. Avec $f(\alpha)=0$, on obtient le tableau suivant.
 
-| $x$ | $1$ | | $\alpha$ | | $4$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f(x)$ | | $+$ | $0$ | $-$ | |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & \alpha & & 4 \\ \hline
+\text{Signe de }f(x) & & + & 0 & - &
+\end{array}
+$$
 
 ## Exercice B — Partie 2 · Optimisation
 
@@ -866,7 +880,7 @@ $$
 
 ## Bilan
 
-- Pour une suite affine, repérez une valeur stable et étudiez l’écart à cette valeur. Une fois la convergence établie, comparez la limite au seuil utile dans le problème.
+- Pour une suite vérifiant $u_{n+1}=a u_n+b$ avec $a\ne 1$, repérez une valeur stable et étudiez l’écart à cette valeur. Une fois la convergence établie, comparez la limite au seuil utile dans le problème.
 - En probabilités, identifiez le groupe de référence pour chaque probabilité conditionnelle. Pour « au moins un succès », calculez la probabilité du contraire et vérifiez le sens de l’inégalité à chaque transformation.
 - En géométrie de l’espace, passez des coordonnées aux produits scalaires, puis aux équations. Un pied de hauteur se calcule en faisant vérifier l’équation du plan à un point de la droite perpendiculaire.
 - Pour l’exercice A, maîtrisez la décomposition d’une solution d’équation différentielle en une solution particulière et une solution de l’équation homogène. Révisez aussi le lien entre dérivées, variations et convexité.

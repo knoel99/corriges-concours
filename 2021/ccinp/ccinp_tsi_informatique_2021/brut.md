@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve d'informatique de la filière TSI (durée 3 heures, calculatrices interdites) : deux parties indépendantes et 28 questions (Q1 à Q28). La partie I porte sur l'**optimisation du chargement d'un camion** de livraison — un problème de sac à dos 0/1 : un exemple chiffré traité à la main (I.1), une méthode gloutonne par ratios (I.2), une méthode récursive exacte (I.3) améliorée par mémoïsation (I.4). La partie II porte sur la **base de données des livraisons** de l'entreprise (clé primaire, requêtes SQL avec jointures, Q21–Q24) et sur le **codage binaire** des identifiants clients (Q25–Q28).
@@ -15,9 +17,13 @@ Notions mobilisées : listes et parcours en Python, tri par insertion et complex
 
 ## Partie I — Optimisation du chargement
 
-Rappel de l'énoncé : chaque camion peut charger jusqu'à un poids maximal $P_{\max}$ ; l'entreprise dispose de $n$ clients, le client $i$ proposant un produit de poids $p_i$ et de valeur $v_i$ ; on cherche $I \subseteq \{1, \dots, n\}$ tel que $\sum_{i \in I} p_i \le P_{\max}$ (contrainte (1)) et $\sum_{i \in I} v_i$ soit maximal (objectif (2)). Les poids sont donnés en centaines de kilogrammes et les valeurs en centaines d'euros.
+Rappel de l'énoncé : chaque camion peut charger jusqu'à un poids maximal $P_{\max}$ ; l'entreprise dispose de $n$ clients, le client $i$ proposant un produit de poids $p_i$ et de valeur $v_i$.
 
-**Sous-partie I.1 — Un exemple.** Ici $n = 4$, $P_{\max} = 8$, $P = [3, 2, 1, 4]$, $V = [4, 3, 1, 9]$ (le produit 2 a par exemple un poids de 2 centaines de kilogrammes et une valeur de 3 centaines d'euros).
+On cherche $I \subseteq \{1, \dots, n\}$ tel que $\sum_{i \in I} p_i \le P_{\max}$ (contrainte (1)) et $\sum_{i \in I} v_i$ soit maximal (objectif (2)). Les poids sont donnés en centaines de kilogrammes et les valeurs en centaines d'euros.
+
+## Sous-partie I.1 — Un exemple
+
+Ici $n = 4$, $P_{\max} = 8$, $P = [3, 2, 1, 4]$, $V = [4, 3, 1, 9]$ (le produit 2 a par exemple un poids de 2 centaines de kilogrammes et une valeur de 3 centaines d'euros).
 
 ### Q1
 
@@ -25,7 +31,9 @@ Rappel de l'énoncé : chaque camion peut charger jusqu'à un poids maximal $P_{
 
 - **Quatre produits** : la cargaison $\{1, 2, 3, 4\}$ a un poids total $3 + 2 + 1 + 4 = 10 > P_{\max} = 8$ : elle viole la contrainte (1), elle n'est pas admissible.
 - **Un produit** : la meilleure cargaison d'un seul produit est $\{4\}$, de profit $v_4 = 9$. Or $\{3, 4\}$ est admissible ($p_3 + p_4 = 1 + 4 = 5 \le 8$) et rapporte $v_3 + v_4 = 10 > 9$ : aucune cargaison d'un seul produit ne maximise le profit.
-- **Deux produits** : les paires admissibles et leurs profits sont $\{1,2\}$ : 7, $\{1,3\}$ : 5, $\{1,4\}$ : 13, $\{2,3\}$ : 4, $\{2,4\}$ : 12, $\{3,4\}$ : 10 ; le maximum est 13, atteint par $\{1,4\}$. Or le triplet $\{1,3,4\}$ est admissible ($3 + 1 + 4 = 8 \le 8$) et rapporte $4 + 1 + 9 = 14 > 13$ : aucune paire ne maximise le profit.
+- **Deux produits** : les paires admissibles et leurs profits sont $\{1,2\}$ : 7, $\{1,3\}$ : 5, $\{1,4\}$ : 13, $\{2,3\}$ : 4, $\{2,4\}$ : 12, $\{3,4\}$ : 10.
+
+  Le maximum est 13, atteint par $\{1,4\}$. Or le triplet $\{1,3,4\}$ est admissible ($3 + 1 + 4 = 8 \le 8$) et rapporte $4 + 1 + 9 = 14 > 13$ : aucune paire ne maximise le profit.
 
 ### Q2
 
@@ -46,9 +54,13 @@ Les cargaisons de trois produits respectant le poids maximal sont donc $\{1,2,3\
 
 #### Solution
 
-En parcourant toutes les cargaisons admissibles — un produit : au plus 9 (Q1) ; deux produits : au plus 13 (Q1) ; trois produits : au plus 14 (Q2) ; quatre produits : aucune — la cargaison maximisant le profit est $I = \{1, 3, 4\}$, de poids $8 \le P_{\max}$.
+La cargaison vide rapporte 0. Le profit ne dépasse pas 9 pour un produit et 13 pour deux produits (Q1). Les quatre produits ensemble dépassent la capacité. Parmi les triplets admissibles (Q2), seul $I = \{1, 3, 4\}$ atteint 14, pour un poids égal à $P_{\max} = 8$. C'est donc la cargaison optimale.
 
-$$\boxed{\text{profit maximal} = v_1 + v_3 + v_4 = 14 \text{ centaines d'euros, soit } 1\,400\ \text{€}}$$
+$$\boxed{\text{profit maximal} = v_1 + v_3 + v_4 = 14 \text{ centaines d'euros, soit } 1\,400\ \text{euros}}$$
+
+## Sous-partie I.2 — Une méthode intuitive pour la résolution du problème
+
+On classe les produits par rentabilité $v_i / p_i$ décroissante, puis on les ajoute un à un dans la cargaison sans dépasser $P_{\max}$.
 
 ### Q4
 
@@ -78,8 +90,6 @@ def Ratio(P, V):
 
 `Ratio(P, V)` renvoie la liste des $v_i / p_i$, dans le même ordre que les produits.
 
-**Sous-partie I.2 — Une méthode intuitive pour la résolution du problème.** On classe les produits par rentabilité $v_i / p_i$ décroissante, puis on les ajoute un à un dans la cargaison sans dépasser $P_{\max}$. La fonction `Tri` donnée dans l'énoncé est un tri par insertion croissant d'une liste de réels.
-
 ### Q6
 
 #### Solution
@@ -96,15 +106,17 @@ def Ratio(P, V):
 
 #### Solution
 
-**Non** pour une chaîne de caractères : l'affectation `L[j] = L[j-1]` est impossible sur une chaîne, qui est **immuable** en Python (elle lèverait `TypeError`). En revanche, la comparaison `x < L[j-1]` fonctionnerait entre caractères : les chiffres sont ordonnés selon leur code Unicode, avec `'0' < '1' < \dots < '9'`. Sur une **liste de caractères** — `Tri(list(chaine))` — le tri fonctionnerait donc correctement.
+**Non.** Une chaîne est **immuable** en Python. Dès que sa longueur vaut au moins deux, l'affectation `L[j] = L[j-1]` (ligne 7) ou, même sans décalage, `L[j] = x` (ligne 9) provoque une `TypeError`. En revanche, la comparaison `x < L[j-1]` fonctionne entre chiffres, car leurs codes Unicode sont croissants de `'0'` à `'9'`. Sur une **liste de caractères** — `Tri(list(chaine))` — le tri fonctionnerait donc correctement.
 
 ### Q8
 
 #### Solution
 
-`Tri` est le **tri par insertion** : à l'itération $i$, l'élément $x = L[i]$ est inséré à sa place dans la partie $L[0..i-1]$, déjà triée, par décalages successifs vers la droite.
+`Tri` est le **tri par insertion**. À l'itération $i$, l'élément $x = L[i]$ est inséré à sa place dans la partie $L[0..i-1]$, déjà triée, par décalages successifs vers la droite.
 
-- **Pire cas** (liste triée par ordre décroissant) : à l'itération $i$, $x$ est plus petit que chacun des $i$ éléments qui le précèdent, soit $i$ comparaisons ; au total $\sum_{i=1}^{n-1} i = \frac{n(n-1)}{2}$ comparaisons, soit une complexité en $O(n^2)$.
+On compte les comparaisons entre éléments (`x < L[j-1]`). Le test `j > 0` porte sur un indice.
+
+- **Pire cas** (liste strictement décroissante) : à l'itération $i$, $x$ est plus petit que tous ses prédécesseurs. On les compare donc tous à $x$, ce qui donne le maximum de $i$ comparaisons. On effectue au total $\sum_{i=1}^{n-1} i = \frac{n(n-1)}{2}$ comparaisons, soit une complexité en $O(n^2)$.
 - **Meilleur cas** (liste déjà triée par ordre croissant) : à chaque itération, le test $x < L[i-1]$ est faux dès la première comparaison, soit $n - 1$ comparaisons au total, d'où une complexité en $O(n)$.
 
 ### Q9
@@ -154,7 +166,7 @@ def Tri2(P, V):
     return P2, V2
 ```
 
-On trie la liste des indices selon les ratios (même principe que `Tri`, appliqué à la liste `R`), on inverse le résultat pour obtenir l'ordre décroissant, puis on reconstruit `P` et `V` dans ce nouvel ordre. La fonction renvoie le couple `(P2, V2)`.
+On trie la liste des indices selon les ratios (même principe que `Tri`, appliqué à `I` en comparant les ratios dans `R`), on inverse le résultat pour obtenir l'ordre décroissant, puis on reconstruit `P` et `V` dans ce nouvel ordre. La fonction renvoie le couple `(P2, V2)`.
 
 ### Q12
 
@@ -166,14 +178,14 @@ def Vmax(P, V, Pmax):
     SP = 0
     SV = 0
     i = 0
-    while SP + P2[i] <= Pmax:
+    while i < len(P2) and SP + P2[i] <= Pmax:
         SP = SP + P2[i]
         SV = SV + V2[i]
         i = i + 1
     return SV
 ```
 
-La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que le poids cumulé augmenté du poids du produit suivant ne dépasse pas `Pmax` ; c'est le profit cumulé `SV` qui est renvoyé.
+Le test `i < len(P2)` empêche de lire `P2[i]` après le dernier produit. La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que le poids cumulé augmenté du poids du produit suivant ne dépasse pas `Pmax` ; c'est le profit cumulé `SV` qui est renvoyé.
 
 ### Q13
 
@@ -181,33 +193,44 @@ La boucle ajoute chaque produit, dans l'ordre décroissant des ratios, tant que 
 
 Les ratios sont $\left[\frac{4}{3} \approx 1{,}33,\ \frac{3}{2} = 1{,}5,\ \frac{1}{1} = 1,\ \frac{9}{4} = 2{,}25\right]$. Par ordre décroissant : produit 4 (2,25), produit 2 (1,5), produit 1 (1,33), produit 3 (1). Donc `Tri2(P, V)` renvoie $P_2 = [4, 2, 3, 1]$ et $V_2 = [9, 3, 4, 1]$.
 
-Méthode gloutonne : on ajoute le produit 4 (poids cumulé 4, profit 9), puis le produit 2 (poids cumulé 6, profit 12) ; le produit suivant, de poids 3, porterait le poids total à $6 + 3 = 9 > 8$ : on s'arrête.
+Méthode gloutonne : on ajoute le produit 4 (poids cumulé 4, profit 9), puis le produit 2 (poids cumulé 6, profit 12) ; le produit 1, de poids 3, porterait le poids total à $6 + 3 = 9 > 8$ : la boucle du document réponse s'arrête donc avant d'examiner le produit 3.
 
 $$\boxed{\text{profit obtenu par la méthode gloutonne} = 12 \text{ centaines d'euros}}$$
 
-**Commentaire** : $12 < 14$, optimum trouvé en Q3 et atteint par $\{1, 3, 4\}$ : la méthode gloutonne par ratios **n'est pas exacte** pour le problème de sac à dos 0/1 (elle le serait pour la version fractionnaire, où l'on peut prendre une fraction d'un produit) ; sur cet exemple, elle fournit une solution sous-optimale.
+**Commentaire** : $12 < 14$, optimum trouvé en Q3 et atteint par $\{1, 3, 4\}$ : la méthode gloutonne par ratios **n'est pas exacte** pour le problème de sac à dos 0/1.
 
-**Sous-partie I.3 — Une méthode récursive.** Les poids des produits et $P_{\max}$ sont des entiers. Pour $i \in \{0, \dots, n\}$ et $\omega \in \{0, \dots, P_{\max}\}$, $S(i, \omega)$ est la valeur maximale cumulée des produits que l'on peut placer dans un camion de capacité $\omega$ avec les $i$ premiers produits, avec la relation de récursivité (3) :
+## Sous-partie I.3 — Une méthode récursive
 
-$$S(i, \omega) = \begin{cases}
+Les poids des produits et $P_{\max}$ sont des entiers. Pour $i \in \{0, \dots, n\}$ et $\omega \in \{0, \dots, P_{\max}\}$, $S(i, \omega)$ est la valeur maximale cumulée des produits que l'on peut placer dans un camion de capacité $\omega$ avec les $i$ premiers produits, avec la relation de récursivité (3) :
+
+$$
+S(i, \omega) = \begin{cases}
 0 & \text{si } i = 0 \\
 S(i-1, \omega) & \text{si } i > 0 \text{ et } p_i > \omega \\
 \max\bigl(S(i-1, \omega),\ v_i + S(i-1, \omega - p_i)\bigr) & \text{si } i > 0 \text{ et } p_i \le \omega
-\end{cases}$$
+\end{cases}
+$$
 
 ### Q14
 
 #### Solution
 
 - **Cas $i = 0$** : il n'y a aucun produit disponible, la valeur maximale cumulée est 0.
-- **Cas $i > 0$ et $p_i > \omega$** : le produit $i$ ne tient pas dans la capacité restante $\omega$ (contrainte de poids) : il est forcément exclu, et la meilleure valeur avec les $i$ premiers produits est celle obtenue avec les $i - 1$ premiers, soit $S(i-1, \omega)$.
-- **Cas $i > 0$ et $p_i \le \omega$** : deux choix, disjoints et exhaustifs : ne pas prendre le produit $i$, d'où la valeur $S(i-1, \omega)$ ; ou le prendre, ce qui rapporte $v_i$ et laisse une capacité $\omega - p_i$ pour les $i - 1$ premiers produits, d'où $v_i + S(i-1, \omega - p_i)$. Le meilleur des deux choix est $S(i, \omega)$.
+- **Cas $i > 0$ et $p_i > \omega$** : le produit $i$ ne tient pas dans la capacité restante $\omega$ (contrainte de poids) : il est forcément exclu.
+  La meilleure valeur avec les $i$ premiers produits est celle obtenue avec les $i - 1$ premiers, soit $S(i-1, \omega)$.
+- **Cas $i > 0$ et $p_i \le \omega$** : deux choix sont possibles, disjoints et exhaustifs.
+  - Ne pas prendre le produit $i$, d'où la valeur $S(i-1, \omega)$.
+  - Le prendre, ce qui rapporte $v_i$ et laisse une capacité $\omega - p_i$ pour les $i - 1$ premiers produits, d'où $v_i + S(i-1, \omega - p_i)$.
+
+  Le meilleur des deux choix est $S(i, \omega)$.
 
 ### Q15
 
 #### Solution
 
-À chaque appel récursif, l'indice $i$ décroît strictement de 1 (et $\omega$ ne peut que diminuer : dans le troisième cas, $\omega - p_i \ge 0$ puisque $p_i \le \omega$). Comme $i$ est un entier positif ou nul, il atteint 0 en au plus $n$ appels récursifs ; or $i = 0$ est le cas de base, qui renvoie 0 sans nouvel appel. L'algorithme termine donc toujours.
+À chaque appel récursif, l'indice $i$ décroît de 1. La capacité reste inchangée ou devient $\omega - p_i \ge 0$ lorsque $p_i \le \omega$.
+
+Sur chaque branche, après au plus $n$ appels récursifs, on atteint le cas de base $i = 0$, qui renvoie 0 sans nouvel appel. Chaque appel engendre au plus deux sous-appels. L'arbre des appels est donc fini et l'algorithme termine.
 
 ### Q16
 
@@ -249,7 +272,9 @@ print(recur(P, V, len(P), Pmax))    # affiche 14
 
 Le premier appel se fait avec $i = n = 4$ et $\omega = P_{\max} = 8$ ; le résultat est le profit maximal de la sous-partie I.1, soit **14** (centaines d'euros), conforme à Q3.
 
-**Sous-partie I.4 — Amélioration de la méthode récursive.** On stocke les valeurs $S(i, \omega)$ déjà calculées dans un tableau `Memoire` de taille $(n+1) \times (P_{\max}+1)$, initialisé à $-1$ ; si `Memoire[i][w] != -1`, la valeur est renvoyée directement, sinon elle est calculée selon I.3 puis stockée. Les tableaux sont représentés comme des listes de listes.
+## Sous-partie I.4 — Amélioration de la méthode récursive
+
+On stocke les valeurs $S(i, \omega)$ déjà calculées dans un tableau `Memoire` de taille $(n+1) \times (P_{\max}+1)$, initialisé à $-1$ ; si `Memoire[i][w] != -1`, la valeur est renvoyée directement, sinon elle est calculée selon I.3 puis stockée. Les tableaux sont représentés comme des listes de listes.
 
 ### Q19
 
@@ -265,6 +290,8 @@ Une seule instruction : la compréhension externe crée les $n+1$ lignes, et la 
 
 #### Solution
 
+Le texte demande une variable globale, tandis que le document réponse et l'appel fourni passent `Memoire` en argument. On suit cette signature. Le paramètre local désigne à chaque appel le même tableau, créé en Q19 et modifié sur place.
+
 ```python
 def recur2(P, V, i, w, Memoire):
     if i == 0:
@@ -279,9 +306,9 @@ def recur2(P, V, i, w, Memoire):
             Memoire[i - 1][w] = recur2(P, V, i - 1, w, Memoire)
         if Memoire[i - 1][w - P[i - 1]] == -1:
             Memoire[i - 1][w - P[i - 1]] = recur2(P, V, i - 1, w - P[i - 1], Memoire)
-        a = max(Memoire[i - 1][w], V[i - 1] + Memoire[i - 1][w - P[i - 1]])
-        Memoire[i][w] = a
-        return Memoire[i][w]
+    a = max(Memoire[i - 1][w], V[i - 1] + Memoire[i - 1][w - P[i - 1]])
+    Memoire[i][w] = a
+    return Memoire[i][w]
 ```
 
 Avec `P = [5, 3, 3, 3]`, `V = [4, 3, 1, 1]`, `Pmax = 8` et `Memoire` de taille 5 × 9, l'appel `recur2(P, V, len(P), Pmax, Memoire)` renvoie bien **7** (par exemple les produits 1 et 2 : poids $5 + 3 = 8 \le 8$, valeur $4 + 3 = 7$).
@@ -298,16 +325,16 @@ Aucun champ de `livraison` n'est à lui seul un identifiant unique : un même cl
 
 $$\boxed{(\texttt{date},\ \texttt{heure},\ \texttt{id\_client})}$$
 
-sous l'hypothèse qu'un client ne reçoit au plus qu'une livraison à un instant donné. (Variantes acceptables : `(date, heure, id_local)` si un local ne fait qu'une livraison à la fois ; ou ajout d'un champ `id` artificiel auto-incrémenté.)
+si un client reçoit au plus une livraison par seconde. Cette unicité n'est pas garantie par l'énoncé. Le triplet `(date, heure, id_local)` supposerait au plus une livraison par local et par seconde. Sans une telle contrainte, on peut ajouter un identifiant unique `id` à chaque livraison.
 
 ### Q22
 
 #### Solution
 
-Le format de date est `jj-mm-aaaa` : le 10 janvier 2021 s'écrit `'10-01-2021'`.
+Le format de date est `jj-mm-aaaa` : le 10 janvier 2021 s'écrit `'10-01-2021'`. `DISTINCT` évite de répéter l'identifiant d'un client livré plusieurs fois ce jour-là.
 
 ```sql
-SELECT id_client
+SELECT DISTINCT id_client
 FROM livraison
 WHERE date = '10-01-2021';
 ```
@@ -375,6 +402,8 @@ def Identifiant2(Bin):
     return S
 ```
 
+Au départ, `S` vaut 0 pour le préfixe vide. Ajouter un bit à droite double le poids de tous les bits précédents et ajoute la valeur du nouveau bit. Ainsi, après chaque tour, `S` est la valeur du préfixe lu.
+
 Le nombre de multiplications est `len(Bin)`, linéaire en la longueur de `Bin` (contre une puissance de 2 recalculée entièrement à chaque itération dans `Identifiant`).
 
 ### Q28
@@ -389,7 +418,7 @@ $$\boxed{5 \text{ bits}}$$
 
 - **Énumération sur un petit exemple** (Q1–Q3) : lister les cargaisons admissibles (contrainte de poids), calculer chaque profit, comparer. Sur l'exemple, l'optimum est $\{1,3,4\}$, profit 14 (centaines d'euros).
 - **Tri par insertion** (Q6, Q8) : insertion de $x = L[i]$ dans la partie déjà triée ; $\frac{n(n-1)}{2}$ comparaisons au pire ($O(n^2)$), $n-1$ au mieux ($O(n)$). Attention à l'immuabilité des chaînes (Q7).
-- **Méthode gloutonne** (Q4–Q13) : ratios $v_i/p_i$, tri décroissant (`Tri2` en triant les indices puis `Inverse`), remplissage glouton (`Vmax`). **Piège** : la méthode gloutonne n'est pas exacte pour le sac à dos 0/1 (12 au lieu de 14 en Q13) ; elle l'est pour la version fractionnaire.
+- **Méthode gloutonne** (Q4–Q13) : ratios $v_i/p_i$, tri décroissant (`Tri2` en triant les indices puis `Inverse`), remplissage glouton (`Vmax`). **Piège** : la méthode gloutonne n'est pas exacte pour le sac à dos 0/1 (12 au lieu de 14 en Q13).
 - **Récursivité et mémoïsation** (Q14–Q20) : relation (3) sur $S(i, \omega)$ ; terminaison car $i$ décroît strictement vers 0 ; `recur2` mémoïse dans un tableau $(n+1) \times (P_{\max}+1)$ initialisé à $-1$, créé par compréhension de listes (éviter la multiplication d'une même liste, qui créerait des alias).
-- **SQL** (Q21–Q24) : clé primaire composée `(date, heure, id_client)` ; jointures `JOIN ... ON` entre `livraison`, `client` et `local` ; filtre sur la date au format `jj-mm-aaaa` ; agrégat `COUNT(*)`.
+- **SQL** (Q21–Q24) : clé primaire composée `(date, heure, id_client)` si un client reçoit au plus une livraison par seconde ; jointures `JOIN ... ON` entre `livraison`, `client` et `local` ; filtre sur la date au format `jj-mm-aaaa` ; agrégat `COUNT(*)`.
 - **Binaire** (Q25–Q28) : codage sur 8 bits (39 → `00100111`) ; conversion par schéma de Horner (`S = S*2 + bit`), une multiplication par bit, complexité linéaire ; 30 zones nécessitent 5 bits.

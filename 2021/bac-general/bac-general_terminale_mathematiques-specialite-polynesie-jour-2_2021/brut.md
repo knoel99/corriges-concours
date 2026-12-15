@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. L’exercice 1 porte sur une suite et son interprétation démographique, l’exercice 2 sur les probabilités d’un test et l’exercice 3 sur le volume d’une pyramide dans un cube. Les trois exercices sont obligatoires. Le candidat indique ensuite lequel des exercices A (exponentielle, équations différentielles et convexité) ou B (logarithme et optimisation) il traite. Chaque exercice vaut cinq points. Les deux options sont corrigées ci-dessous.
@@ -228,13 +230,16 @@ Le quotient vaut environ $68{,}195$. **Le nombre minimal de personnes à tester 
 
 Les points B, D et E sont sur les axes du repère à une unité de A. Le point G est au-dessus de C et le point H au-dessus de D, chacun à une unité selon $\overrightarrow{AE}$. On lit les coordonnées suivantes.
 
-| Point | Coordonnées |
-| --- | --- |
-| $B$ | $(1\,;\,0\,;\,0)$ |
-| $D$ | $(0\,;\,1\,;\,0)$ |
-| $E$ | $(0\,;\,0\,;\,1)$ |
-| $G$ | $(1\,;\,1\,;\,1)$ |
-| $H$ | $(0\,;\,1\,;\,1)$ |
+$$
+\begin{array}{c|c}
+\text{Point} & \text{Coordonnées} \\ \hline
+B & (1\,;\,0\,;\,0) \\
+D & (0\,;\,1\,;\,0) \\
+E & (0\,;\,0\,;\,1) \\
+G & (1\,;\,1\,;\,1) \\
+H & (0\,;\,1\,;\,1)
+\end{array}
+$$
 
 ### Q2
 
@@ -435,10 +440,13 @@ $$
 f(-1)=\mathrm{e}
 $$
 
-| $x$ | $-\infty$ | | $-1$ | | $+\infty$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
-| Variations de $f$ | | $\nearrow$ | $\mathrm{e}$ | $\searrow$ | |
+$$
+\begin{array}{c|ccccc}
+x & -\infty & & -1 & & +\infty \\ \hline
+\text{Signe de }f'(x) & & + & 0 & - & \\ \hline
+\text{Variations de }f & & \nearrow & \mathrm{e} & \searrow &
+\end{array}
+$$
 
 **Le maximum sur $\mathbb R$ vaut $\mathrm e$ et est atteint en $-1$.**
 
@@ -476,9 +484,12 @@ $$
 
 **b.** Le dénominateur est positif sur $[1\,;\,4]$. Le numérateur, affine de coefficient directeur négatif, s’annule en $\frac76$. On obtient le tableau suivant.
 
-| $x$ | $1$ | | $\frac76$ | | $4$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f'(x)$ | | $+$ | $0$ | $-$ | |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & \frac76 & & 4 \\ \hline
+\text{Signe de }f'(x) & & + & 0 & - &
+\end{array}
+$$
 
 **c.** **La fonction $f$ est strictement croissante sur $\left[1\,;\,\frac76\right]$, puis strictement décroissante sur $\left[\frac76\,;\,4\right]$.**
 
@@ -508,9 +519,12 @@ $$
 
 La fonction $f$ est strictement positive sur $\left[1\,;\,\frac76\right]$. Sur $\left[\frac76\,;\,4\right]$, elle est strictement décroissante et s’annule en $\alpha$. D’où son tableau de signe.
 
-| $x$ | $1$ | | $\alpha$ | | $4$ |
-| --- | --- | --- | --- | --- | --- |
-| Signe de $f(x)$ | | $+$ | $0$ | $-$ | |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & \alpha & & 4 \\ \hline
+\text{Signe de }f(x) & & + & 0 & - &
+\end{array}
+$$
 
 ## Exercice B — Partie 2 · Optimisation
 

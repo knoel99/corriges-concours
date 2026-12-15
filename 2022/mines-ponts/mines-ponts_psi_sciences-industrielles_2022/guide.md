@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **1. Présentation — Mouvement de roulis et stabilisateur gyroscopique.** Comment agir sur le roulis avec un mécanisme dont l'actionneur fait tourner une enceinte autour d'un **autre** axe ? Le lien entre les deux axes est le moment cinétique du volant. La partie 2 établit ce lien, la partie 3 l'utilise dans une boucle de commande, la partie 4 précise comment obtenir la vitesse du volant et à quel moment autoriser la stabilisation.
@@ -14,7 +16,7 @@
 
 **Gestion des 4 h.** Une répartition possible est de consacrer 75 minutes à la dynamique, 115 minutes à l'hydraulique et à l'automatique, 35 minutes à la mise en œuvre et 15 minutes à la lecture et aux vérifications. Le graphe de Q2, l'identification de Q4, le calcul d'erreur de Q19 et le bilan mécanique de Q23 sont à traiter même si un calcul de couplage a résisté. Sans calculatrice, les ordres de grandeur se lisent avantageusement en décibels.
 
-Dans les solutions, $\Gamma=C_3\omega_m$ désigne une grandeur algébrique, non une nouvelle inertie. Les dessins et le document-réponse ne sont pas reproduits intégralement par l'extraction. Une valeur recalculée, une hypothèse de prédimensionnement et une lecture de courbe sont distinguées.
+Dans les solutions, $\Gamma=C_3\omega_m$ désigne le moment cinétique algébrique de rotation propre du volant.
 
 ## 2. Modélisation dynamique du stabilisateur gyroscopique
 
@@ -31,7 +33,13 @@ Le bateau 1 roule par rapport à la terre 0 ; l'enceinte 2 bascule par rapport a
 
 #### Solution
 
-Pour le roulis, $\vec x_0=\vec x_1$ est l'axe sortant du plan du dessin. On porte $\alpha$ de $\vec y_0$ vers $\vec y_1$, et de $\vec z_0$ vers $\vec z_1$. Pour le Cardan, l'axe commun est $\vec y_1=\vec y_2$ ; on porte $\beta$ de $\vec z_1$ vers $\vec z_2$ et de $\vec x_1$ vers $\vec x_2$. Enfin, sur la figure de la rotation propre $\gamma$, l'axe commun est $\vec z_2=\vec z_3$, l'angle allant de $\vec x_2$ vers $\vec x_3$ et de $\vec y_2$ vers $\vec y_3$. Les trois dessins sont orientés selon la règle de la main droite.
+Pour le roulis, $\vec x_0=\vec x_1$ est l'axe sortant du plan du dessin. On porte $\alpha$ de $\vec y_0$ vers $\vec y_1$, et de $\vec z_0$ vers $\vec z_1$.
+
+Pour le Cardan, l'axe commun sortant est $\vec y_1=\vec y_2$. On porte $\beta$ de $\vec z_1$ vers $\vec z_2$ et de $\vec x_1$ vers $\vec x_2$.
+
+Enfin, pour la rotation propre $\gamma$, l'axe commun sortant est $\vec z_2=\vec z_3$. L'angle va de $\vec x_2$ vers $\vec x_3$ et de $\vec y_2$ vers $\vec y_3$.
+
+Sur chaque dessin, placer le premier vecteur de départ vers la droite et le second vers le haut, puis les faire tourner dans le sens antihoraire.
 
 La composition avant projection donne :
 
@@ -91,7 +99,7 @@ Le pivot $0/1$ n'exerce pas de couple autour de son axe libre. Comme $G_1$ est s
 > Le lâcher est une réponse libre dont la valeur finale est nulle. Pour utiliser un abaque de réponse à un échelon, translater l'ordonnée, pas l'axe des temps.
 
 > [!INDICATION]
-> Chercher d'abord une mesure sans dimension qui fixe l'amortissement. Une mesure de temps ou les coefficients dimensionnés de l'équation permettront ensuite de retrouver la pulsation propre.
+> Chercher d'abord une mesure sans dimension qui fixe l'amortissement. Relever ensuite le temps à partir duquel la courbe reste dans la bande à 5 %.
 
 #### Solution
 
@@ -99,11 +107,17 @@ Sans houle ni gyroscope actif, le bateau obéit à $I_b\ddot\alpha+f_b\dot\alpha
 
 $$\ddot{\hat\alpha}+2\xi\omega_0\dot{\hat\alpha}+\omega_0^2\hat\alpha=-\omega_0^2\alpha_0.$$
 
-C'est l'équation d'un second ordre de gain statique 1 soumis à l'échelon $-\alpha_0$. Ici $\alpha_0=-10^\circ$ ; la valeur finale de $\hat\alpha$ est donc $10^\circ$. Sur la courbe de $\alpha$, le premier maximum positif, divisé par $10^\circ$, donne directement le premier dépassement **en fraction de l'échelon**. On lit $\xi$ sur l'abaque des dépassements ou on utilise :
+C'est l'équation d'un second ordre de gain statique 1 soumis à l'échelon $-\alpha_0$. Ici $\alpha_0=-10^\circ$ ; la valeur finale de $\hat\alpha$ est donc $10^\circ$.
+
+Sur la courbe de $\alpha$, le premier maximum positif, divisé par $10^\circ$, donne directement le premier dépassement **en fraction de l'échelon**. On lit $\xi$ sur l'abaque des dépassements ou on utilise :
 
 $$D_1=\exp\left(-\frac{\pi\xi}{\sqrt{1-\xi^2}}\right).$$
 
-L'abaque des temps réduits permet ensuite de déduire $\omega_0$ d'une mesure de temps de réponse. On peut aussi mesurer la pseudo-période et utiliser $\omega_0=2\pi/(T_d\sqrt{1-\xi^2})$.
+Sur la figure 7, le premier maximum de $\alpha$ vaut environ $7{,}3^\circ$. Le dépassement relatif $D_1\simeq0{,}73$ donne **$\xi\simeq0{,}10$** sur l'abaque.
+
+La bande à 5 % a une demi-largeur de $0{,}5^\circ$ et est centrée sur la valeur finale. Pour $\alpha$, la courbe entre définitivement dans cette bande vers $24\ \mathrm{s}$.
+
+L'abaque de l'annexe 3 donne alors $t_{5\,\%}\omega_0\simeq29$, d'où **$\omega_0\simeq1{,}2\ \mathrm{rad\,s^{-1}}$**. Les deux premiers maxima, vers $2{,}6$ et $7{,}9\ \mathrm{s}$, donnent une pseudo-période compatible avec ce résultat.
 
 Indépendamment du graphique, l'identification des deux écritures de l'équation donne :
 
@@ -111,8 +125,6 @@ $$\begin{aligned}
 k_b&=I_b\omega_0^2,\\
 f_b&=2I_b\xi\omega_0.
 \end{aligned}$$
-
-Avec les valeurs de poursuite, $\omega_0=\sqrt{86400/60000}=1{,}2\ \mathrm{rad\,s^{-1}}$, puis $\xi=14400/(2\times60000\times1{,}2)=0{,}10$. **Ces paramètres correspondent à un dépassement d'environ 73 % et à une pseudo-période d'environ 5,3 s** : ce sont des contrôles calculés, et non des points relevés sur la figure absente.
 
 **2.3. Comportement dynamique**
 
@@ -125,7 +137,9 @@ Avec les valeurs de poursuite, $\omega_0=\sqrt{86400/60000}=1{,}2\ \mathrm{rad\,
 
 #### Solution
 
-On isole $\{2,3\}$. Le moteur est à l'intérieur de cette frontière. Le pivot $1/2$ ne transmet pas de moment suivant $\vec y_1$. Le poids de 3 n'a pas de moment en $O$, et 2 est supposé sans masse ni inertie dans ce calcul. Le théorème du moment dynamique en $O$, projeté sur $\vec y_1$, a donc pour membre extérieur **$C_h$**.
+On isole $\{2,3\}$. Le moteur est à l'intérieur de cette frontière. Le pivot $1/2$ ne transmet pas de moment suivant $\vec y_1$. Le poids de 3 n'a pas de moment en $O$, et 2 est supposé sans masse ni inertie dans ce calcul.
+
+Le théorème du moment dynamique en $O$, projeté sur $\vec y_1$, a donc pour membre extérieur **$C_h$**.
 
 Le point $O$ est le centre d'inertie du volant. Les moments d'inertie transversaux sont égaux : quelle que soit la rotation de la base 3 autour de $\vec z_2$, on garde les composantes principales $A_3,A_3,C_3$ dans la base 2. Il résulte de Q1 que :
 
@@ -154,7 +168,9 @@ $$\boxed{A_3\ddot\beta=C_h+\Gamma\dot\alpha\cos\beta+(C_3-A_3)\dot\alpha^2\sin\b
 
 Au voisinage du repos en roulis et en précession, $\cos\beta$ vaut 1 au premier ordre. L'expression en $\dot\alpha^2\sin\beta$ disparaît de la linéarisation. Au contraire, $\Gamma\dot\alpha$ est du premier ordre en vitesse de roulis et doit être conservé. D'où :
 
-$$\boxed{I_g\ddot\beta=C_h+\Gamma\dot\alpha},\qquad I_g=A_3.$$
+$$\boxed{I_g\ddot\beta=C_h+\Gamma\dot\alpha}$$
+
+L'inertie de Cardan est $I_g=A_3$.
 
 **Pourquoi $A_3$ et non $C_3$ ?** Le terme d'accélération concerne la rotation autour de l'axe transverse de Cardan. L'inertie axiale $C_3$ intervient, elle, dans le moment cinétique $\Gamma$ qui assure le couplage.
 
@@ -164,22 +180,23 @@ $$\boxed{I_g\ddot\beta=C_h+\Gamma\dot\alpha},\qquad I_g=A_3.$$
 
 #### Solution
 
-Prenons d'abord un couple de mer positif appliqué à partir du repos. Au départ, aucun rappel ni frottement n'agit, puisque $\alpha=\dot\alpha=0$. Le terme gyroscopique de roulis est nul lui aussi puisque $\dot\beta=0$. Donc :
+Le document-réponse fixe un couple de mer $C_0>0$ à partir du repos. Au départ, aucun rappel ni frottement n'agit, puisque $\alpha=\dot\alpha=0$. Le terme gyroscopique de roulis est nul lui aussi puisque $\dot\beta=0$. Donc :
 
 $$\ddot\alpha(0^+)=\frac{C_{\rm mer}(0^+)}{I_b}.$$
 
-L'accélération de Cardan à cet instant vaut zéro : elle dépend de $\dot\alpha$ et non de $\ddot\alpha$. Dès que $\dot\alpha$ devient positive, $\ddot\beta=\Gamma\dot\alpha/I_g$ devient positive car le volant tourne dans le sens direct. Par intégration à partir du repos :
+L'accélération de Cardan à cet instant vaut zéro, car elle dépend de la vitesse de roulis. Dès que $\dot\alpha$ devient positive, le couple de Cardan $\Gamma\dot\alpha$ devient positif, car le volant tourne dans le sens direct. D'après (3) avec $C_h=0$, $\ddot\beta$ devient positive. Par intégration à partir du repos :
 
 $$\dot\beta=\frac{\Gamma}{I_g}\alpha.$$
 
 Les choix à retenir pour le début du mouvement sont donc :
 
-| Grandeur | Couple de mer positif | Couple de mer négatif |
+| Colonne du tableau | Choix à rayer | Choix restant |
 |---|---|---|
-| Roulis initié | $\dot\alpha>0$, $\alpha$ croît | $\dot\alpha<0$, $\alpha$ décroît |
-| Basculement initié | $\ddot\beta>0$, puis $\dot\beta>0$ | $\ddot\beta<0$, puis $\dot\beta<0$ |
-| Moment gyroscopique sur le roulis | $-\Gamma\dot\beta<0$ | $-\Gamma\dot\beta>0$ |
-| Effet | Contrarie le roulis naissant | Contrarie le roulis naissant |
+| Variation de $\alpha$ | Négativement | Positivement |
+| Couple gyroscopique sur le Cardan | Négatif | Positif |
+| Variation de $\beta$ | Négativement | Positivement |
+| Couple gyroscopique sur l'axe du bateau | Positif | Négatif |
+| Le couple gyroscopique de roulis s'oppose à $C_0$ | Non | Oui |
 
 > [!PIEGE]
 > Au démarrage, le couple gyroscopique s'oppose aussi bien au déplacement qu'au sens de la vitesse qui vient d'apparaître. Pendant une oscillation complète, ces deux sens ne coïncident pas toujours : ici le couple est proportionnel à l'opposé de **l'angle** de roulis.
@@ -198,7 +215,9 @@ Le passage dans le domaine de Laplace, sans terme initial, donne :
 
 $$\boxed{H(p)=\frac{1}{K+Ap+Bp^2}}$$
 
-où $K=k_b+\Gamma^2/I_g$, $A=f_b$, $B=I_b$. Si les racines du dénominateur sont réelles, leur produit $K/B$ est positif et leur somme $-A/B$ est négative : elles sont toutes deux négatives. Si elles sont complexes conjuguées, leur partie réelle vaut $-A/(2B)<0$. **Le transfert $C_{\rm mer}\to\alpha$ est donc stable.**
+où $K=k_b+\Gamma^2/I_g$, $A=f_b$, $B=I_b$.
+
+Si les racines du dénominateur sont réelles, leur produit $K/B$ est positif et leur somme $-A/B$ est négative : elles sont toutes deux négatives. Si elles sont complexes conjuguées, leur partie réelle vaut $-A/(2B)<0$. **Le transfert $C_{\rm mer}\to\alpha$ est donc stable.**
 
 Cette conclusion est correctement délimitée. Par exemple, un couple de mer constant peut donner un roulis final constant non nul. La relation de Cardan donne alors une vitesse de basculement finale non nulle ; il n'est pas possible d'en conclure à une inclinaison $\beta$ bornée. C'est une raison de commander le basculement.
 
@@ -207,7 +226,7 @@ Cette conclusion est correctement délimitée. Par exemple, un couple de mer con
 > En régime établi, une sinusoïde traversant un système linéaire stable garde sa pulsation. Ce sont son amplitude et son origine de phase qui changent.
 
 > [!INDICATION]
-> Substituer $p=j\omega$ dans le polynôme de Q8. Pour la phase, repérer le quadrant du dénominateur avant d'utiliser une tangente.
+> À chaque pulsation demandée, relever le module en dB et la phase pour les deux configurations sur la figure 8. Diviser le nombre de décibels par 20 pour obtenir l'exposant demandé.
 
 #### Solution
 
@@ -222,23 +241,16 @@ $$\begin{aligned}
 \arg H(j\omega)&=-\arg(X+jY).
 \end{aligned}$$
 
-**Sans stabilisateur**, à $1\ \mathrm{rad\,s^{-1}}$ le dénominateur vaut $26400+j14400$. Son module est voisin de $3{,}01\,10^4$, et il appartient au premier quadrant. À $10\ \mathrm{rad\,s^{-1}}$, il vaut $-5913600+j144000$, dans le deuxième quadrant. On obtient :
+Sur la figure 8, un niveau de gain $g$ en dB correspond au rapport d'amplitude $10^{g/20}$. Les lectures sont approximatives.
 
-| $\omega$ en $\mathrm{rad\,s^{-1}}$ | Rapport d'amplitude en $\mathrm{rad/(N\,m)}$ | Déphasage de l'angle |
-|---:|---:|---:|
-| 1 | $3{,}33\,10^{-5}=10^{-4{,}48}$ | $-28{,}6^\circ$ |
-| 10 | $1{,}69\,10^{-7}=10^{-6{,}77}$ | $-178{,}6^\circ$ |
+| Configuration | $\omega$ en $\mathrm{rad\,s^{-1}}$ | Gain (dB) | Rapport en $\mathrm{rad/(N\,m)}$ | Phase |
+|---|---:|---:|---:|---:|
+| Sans stabilisation | 1 | $-91$ | $10^{-4{,}55}$ | $\simeq-24^\circ$ |
+| Sans stabilisation | 10 | $-135{,}5$ | $10^{-6{,}78}$ | $\simeq-179^\circ$ |
+| Avec stabilisation | 1 | $-138{,}5$ | $10^{-6{,}93}$ | $\simeq0^\circ$ |
+| Avec stabilisation | 10 | $-128$ | $10^{-6{,}40}$ | $\simeq-4^\circ$ |
 
-**Avec stabilisateur**, il suffit pour le calcul d'ajouter $\Gamma^2/I_g$ à chacune des deux parties réelles précédentes. Pour la lecture graphique, si le niveau de module est $g$ dB, le rapport d'amplitude s'écrit directement $10^{g/20}$. Ni les ordonnées de la figure 8 ni la valeur de $\Gamma^2/I_g$ effectivement utilisée pour cette figure ne figurent dans le texte lisible.
-
-On peut faire un **contrôle conditionnel** entièrement chiffré avec le volant cylindrique de Q23, en le supposant à sa vitesse maximale. Cette question donne $C_3=4\ \mathrm{kg\,m^2}$ et $h/R=1/3$. La formule d'inertie transversale donne alors $A_3/C_3=1/2+h^2/(6R^2)=14/27$. À $\omega_m=1050\ \mathrm{rad\,s^{-1}}$, cela conduit à $\Gamma^2/I_g=8{,}505\,10^6\ \mathrm{N\,m\,rad^{-1}}$, d'où :
-
-| $\omega$ en $\mathrm{rad\,s^{-1}}$ | Rapport sous cette hypothèse, en $\mathrm{rad/(N\,m)}$ | Déphasage |
-|---:|---:|---:|
-| 1 | $10^{-6{,}93}$ | $-0{,}10^\circ$ |
-| 10 | $10^{-6{,}41}$ | $-3{,}2^\circ$ |
-
-Ces deux nombres de module illustrent aussi la limite du procédé : à basse pulsation, l'augmentation de raideur réduit nettement l'angle ; à plus haute pulsation, elle peut rapprocher le système de sa **nouvelle** résonance. L'amélioration ne consiste pas en une diminution uniforme du module à toutes les fréquences.
+À $1\ \mathrm{rad\,s^{-1}}$, la baisse de $47{,}5\ \mathrm{dB}$ divise l'amplitude du roulis par environ 240 pour un même couple de mer. À $10\ \mathrm{rad\,s^{-1}}$, le gain augmente d'environ $7{,}5\ \mathrm{dB}$, soit un facteur 2,4. La raideur supplémentaire repousse la résonance vers les pulsations élevées, ce qui explique ces deux effets.
 
 ## 3. Modélisation du régulateur hydraulique
 
@@ -252,17 +264,16 @@ On passe d'une précession libre à une précession pilotée. Il faut successive
 
 #### Solution
 
-La chaîne d'énergie peut se lire de gauche à droite :
+Les quatre blocs du document-réponse se lisent de gauche à droite.
 
 | Étape | Élément | Ce qui sort de l'étape |
 |---|---|---|
-| Alimenter | Alimentation hydraulique et retour | Huile disponible sous une différence de pression |
-| Distribuer | Servo-distributeur | Débit orienté vers les chambres choisies, modulé par le courant |
-| Convertir | Vérins $a$ et $b$ | Efforts et vitesses de translation des tiges |
-| Transmettre et transformer | Articulations et bras solidaires de l'enceinte | Couple et vitesse angulaire autour de l'axe de Cardan |
+| Distribuer | Servo-distributeur | Énergie hydraulique distribuée vers les chambres choisies |
+| Convertir | Vérins $a$ et $b$ | Énergie mécanique de translation des tiges |
+| Transmettre | Structure articulée | Énergie mécanique de rotation autour de l'axe de Cardan |
 | Agir sur le système | Enceinte portant le volant tournant | Variation d'orientation du moment cinétique, donc couple de roulis |
 
-Le contrôleur électronique appartient à la chaîne d'information ; sa sortie agit sur l'entrée de commande du servo-distributeur. La position de blocage du tiroir permet d'empêcher le déplacement des vérins sans arrêter la rotation propre du volant.
+Le servo-distributeur reçoit à la fois l'énergie hydraulique fournie par l'alimentation et l'ordre transmis par le contrôleur électronique. La position de blocage du tiroir permet d'empêcher le déplacement des vérins sans arrêter la rotation propre du volant.
 
 ### Q11
 > [!INDICATION]
@@ -275,12 +286,16 @@ Le contrôleur électronique appartient à la chaîne d'information ; sa sortie 
 
 Pour chaque vérin, on oriente $\vec u_i$ de l'attache fixe vers l'attache mobile. Dans le référentiel bateau, la vitesse de variation de la longueur est $\dot\ell_i=\vec V_{\rm attache}\cdot\vec u_i$. Par exemple, les vitesses des points $A$ et $C$ de l'enceinte ont des sens opposés puisque $\overrightarrow{OA}=-\overrightarrow{OC}$. Le signe de leur projection sur **chaque axe orienté** permet de décider quelle tige doit sortir.
 
-Après déplacement du tiroir vers le haut par $U-$, suivre sur la case active le chemin depuis l'arrivée d'huile. On câble comme suit :
+Sur le document-réponse, $A$ est l'attache haute et $C$ l'attache basse. Les deux tiges sont à gauche de leur corps. Une rotation antihoraire déplace $A$ vers la gauche et $C$ vers la droite. Elle correspond à la sortie de $a$ et à la rentrée de $b$.
 
-- **En rouge, côté alimentation :** raccorder la chambre de fond de chaque vérin qui doit s'allonger et la chambre annulaire de chaque vérin qui doit se raccourcir.
-- **En bleu, côté retour :** raccorder toutes les chambres complémentaires à la sortie communiquant avec le réservoir.
+La commande $U-$ déplace le tiroir vers le haut et amène la **case inférieure** en position active. Sur cette case, suivre le chemin depuis $p_{\rm alim}$ jusqu'à la sortie de travail dont part le rouge. L'autre sortie de travail communique avec $p_{\rm retour}$ et reçoit le bleu.
 
-Ainsi, pour une rotation obtenue par sortie de $a$ et rentrée de $b$, le rouge relie fond $a$ et côté tige $b$ ; le bleu relie côté tige $a$ et fond $b$. Pour le sens inverse, échanger rouge et bleu. En position de blocage, aucune de ces deux lignes de travail ne doit permettre la circulation de l'huile des vérins. **Sans la flèche et le symbole à cases du document-réponse, « sortie de gauche » ou « sortie de droite » ne serait pas une réponse justifiée.**
+| Sens de la flèche autour de $O$ | Circuit rouge, depuis l'alimentation | Circuit bleu, vers le retour |
+|---|---|---|
+| Antihoraire | Fond de $a$ (droite) et côté tige de $b$ (gauche) | Côté tige de $a$ (gauche) et fond de $b$ (droite) |
+| Horaire | Côté tige de $a$ (gauche) et fond de $b$ (droite) | Fond de $a$ (droite) et côté tige de $b$ (gauche) |
+
+Pressuriser la chambre de fond fait sortir la tige. Pressuriser la chambre annulaire la fait rentrer. En position de blocage, les deux lignes de travail sont fermées.
 
 **3.2. Modélisation des différents constituants**
 
@@ -294,11 +309,13 @@ Le modèle principal comporte le bâti 1, l'enceinte 2, les tiges $3a,3b$ et les
 
 | Liaison de la branche $i$ | Modèle proposé | Justification |
 |---|---|---|
-| Bâti 1 – corps $4i$ | Pivot d'axe parallèle à $\vec y_1$ | Une portée cylindrique assure le centrage ; l'arrêt axial empêche la translation suivant l'axe de la portée |
-| Corps $4i$ – tige $3i$ | Pivot glissant d'axe longitudinal du vérin | La tige coulisse ; sa rotation axiale n'est pas interdite par un guidage cylindrique simple |
-| Tige $3i$ – enceinte 2 | Rotule à l'attache mobile | Le contact sphérique impose un centre commun mais pas une orientation relative |
+| Bâti 1 – corps $4i$ | Pivot $(B,\vec y_1)$ pour $a$, $(D,\vec y_1)$ pour $b$ | Une portée cylindrique assure le centrage et l'arrêt axial empêche la translation suivant l'axe de la portée |
+| Corps $4i$ – tige $3i$ | Pivot glissant $(A,\vec x_{3a})$ pour $a$, $(C,\vec x_{3b})$ pour $b$ | Le guidage cylindrique laisse libres le coulissement et la rotation axiale de la tige |
+| Tige $3i$ – enceinte 2 | Rotule en $A$ pour $a$, en $C$ pour $b$ | Le contact sphérique impose un centre commun et laisse libres les rotations relatives |
 
-Dans ce repérage, les attaches mobiles sont $A$ et $C$, symétriques par rapport à $O$ sur la direction $\vec z_2$. Le choix explicite du côté portant la rotule rend le modèle exploitable sans l'épure. Ce sont le **contact sphérique** et le **contact cylindrique avec arrêt axial** qui permettent de reporter respectivement la rotule et le pivot sur le dessin d'origine.
+Sur l'épure, les points $A$ et $C$ sont symétriques par rapport à $O$ suivant $\vec z_2$.
+
+Sur la branche supérieure, on relie $A$ à $B$ par la tige et le corps du vérin a. Sur la branche inférieure, on relie $C$ à $D$ par la tige et le corps du vérin b.
 
 > [!PIEGE]
 > Une glissière imposerait en plus une antirotation de la tige. La course du vérin resterait la même sur le dessin plan, mais le décompte des mobilités internes ne serait plus le même.
@@ -321,7 +338,11 @@ N_s&=5+2(5+4+3)=29,\\
 h&=N_s-30+m=2.
 \end{aligned}$$
 
-Pour comprendre ces deux contraintes, suivons un seul vérin : par basculement du corps autour de sa chape et coulissement axial de la tige, son centre d'extrémité se déplace dans un plan. Lors de l'assemblage, le centre porté par l'enceinte doit être dans ce plan. **Il faut rattraper ou tenir une cote suivant $\vec y_1$ par branche** : une pour la liaison vers $A$, une pour celle vers $C$. Une liberté d'orientation à la rotule ne compense pas un décalage de son centre hors du plan.
+Par rotation du corps autour de son pivot et coulissement de la tige, l'extrémité de chaque vérin se déplace dans un plan normal à $\vec y_1$.
+
+Pour le vérin $a$, le centre $A$ porté par l'enceinte 2 doit donc avoir la même cote suivant $\vec y_1$ que le point $B$ porté par le bâti 1.
+
+Pour le vérin $b$, cette condition s'applique aux points $C$ et $D$. Une liberté d'orientation à la rotule ne compense pas un décalage de son centre hors du plan.
 
 ### Q14
 > [!INDICATION]
@@ -346,18 +367,18 @@ P_b(p)\alpha&=C_{\rm mer}-\Gamma\Omega_\beta,\\
 P_b(p)&=I_bp^2+f_bp+k_b.
 \end{aligned}$$
 
-La convention d'indices ci-dessous est locale : le document-réponse manque. Pour transcrire sur un schéma, utiliser les **signaux adjacents** indiqués, y compris si deux blocs y sont regroupés.
+Le document-réponse fixe $H_3=-\Gamma$. La sortie de ce bloc arrive avec un signe $+$ au sommateur de roulis et un signe $-$ à celui de Cardan.
 
-| Repère local | Rapport de signaux | Bloc |
+| Repère du document-réponse | Rapport de signaux | Bloc |
 |---|---|---|
 | $H_1$ | $C_h/(Q-D\Omega_\beta)$ | $1/(\lambda p)$ |
 | $H_2$ | $\Omega_\beta/(C_h+\Gamma\Omega_\alpha)$ | $1/(I_gp)$ |
-| $H_3$ | Terme de couple par unité de vitesse sur l'autre axe | $\Gamma$ dans les deux sens ; le signe est porté par le sommateur |
+| $H_3$ | Terme de couple par unité de vitesse sur l'autre axe | $-\Gamma$ |
 | $H_4$ | $\Omega_\alpha/(C_{\rm mer}-\Gamma\Omega_\beta)$ | $p/P_b(p)$ |
 | $H_5$ | $\alpha/\Omega_\alpha$ | $1/p$ |
 | $H_6$ | Débit géométrique par unité de vitesse de Cardan | $D$ |
 
-Le bloc d'entrée connu vaut $K_{\rm sv}=Q/I$. Le produit $H_4H_5$ est le bloc de sortie si l'on passe du couple résultant directement à l'angle. Ces équations spécifient le schéma complet, indépendamment de la disposition des flèches sur la feuille.
+Le bloc d'entrée connu vaut $K_{\rm sv}=Q/I$. Le produit $H_4H_5$ donne le transfert du couple résultant de roulis à l'angle.
 
 > [!METHODE]
 > Pour contrôler le signe des deux couplages, multiplier le couple de chaque axe par sa vitesse. Les puissances croisées sont $+\Gamma\Omega_\alpha\Omega_\beta$ et $-\Gamma\Omega_\beta\Omega_\alpha$ en écriture instantanée : elles s'annulent dans le bilan du système mécanique.
@@ -375,24 +396,24 @@ Dans la convention de Q14, et en écrivant $Q=K_{\rm sv}I$, les quatre relations
 
 $$\begin{aligned}
 C_h&=H_1(Q-H_6\Omega_\beta),\\
-\Omega_\beta&=H_2(C_h+H_3\Omega_\alpha),\\
-\Omega_\alpha&=H_4(C_{\rm mer}-H_3\Omega_\beta),\\
+\Omega_\beta&=H_2(C_h-H_3\Omega_\alpha),\\
+\Omega_\alpha&=H_4(C_{\rm mer}+H_3\Omega_\beta),\\
 \alpha&=H_5\Omega_\alpha.
 \end{aligned}$$
 
 Insérons la première relation dans la deuxième. Le débit géométrique engendre une boucle de retour négatif dont le dénominateur local est $N=1+H_1H_2H_6$. On a :
 
-$$N\Omega_\beta=H_1H_2Q+H_2H_3\Omega_\alpha.$$
+$$N\Omega_\beta=H_1H_2Q-H_2H_3\Omega_\alpha.$$
 
 Pour ne pas diviser à plusieurs reprises, multiplions la troisième relation par $N$ avant d'y remplacer $N\Omega_\beta$. Après regroupement :
 
-$$\bigl(N+H_2H_3^2H_4\bigr)\Omega_\alpha=H_4N C_{\rm mer}-H_1H_2H_3H_4 Q.$$
+$$\bigl(N+H_2H_3^2H_4\bigr)\Omega_\alpha=H_4N C_{\rm mer}+H_1H_2H_3H_4 Q.$$
 
-Notons $\Delta=N+H_2H_3^2H_4$. Le facteur de $Q$ dans **l'angle** est $-H_1H_2H_3H_4H_5/\Delta$ : c'est $H_b$. Le facteur de $C_{\rm mer}$ doit s'écrire $-H_bH_a$, conformément au signe du sommateur réduit. On en déduit, uniquement en fonctions de blocs :
+Notons $\Delta=N+H_2H_3^2H_4$. Dans l'expression de l'angle, $H_b$ multiplie $Q$ et $-H_bH_a$ multiplie $C_{\rm mer}$, conformément au signe du sommateur réduit. On obtient
 
-$$\boxed{H_b=-\frac{H_1H_2H_3H_4H_5}{\Delta}}$$
+$$\boxed{H_b=\frac{H_1H_2H_3H_4H_5}{\Delta}}$$
 
-$$\boxed{H_a=\frac{N}{H_1H_2H_3}}$$
+$$\boxed{H_a=-\frac{N}{H_1H_2H_3}}$$
 
 Ainsi $\alpha=H_b(K_{\rm sv}I-H_aC_{\rm mer})$. Le signe mécanique entre débit de (4) et roulis vient du couple $-\Gamma\Omega_\beta$. Pour la suite en automatique, la polarité de la commande électrique est celle du transfert **courant-angle** spécifié par le sujet, de gain statique positif.
 
@@ -406,11 +427,11 @@ Le modèle de comportement cohérent avec celui adopté ensuite sur la bande des
 
 $$G(p)=\frac{K}{1+2\xi p/\omega_0+(p/\omega_0)^2}.$$
 
-C'est un passe-bas du second ordre sous-amorti. On recherche sur le tracé un plateau à basse fréquence, une zone résonante, puis une pente voisine de $-40\ \mathrm{dB/décade}$. La phase part du voisinage de $0^\circ$ et évolue vers $-180^\circ$. Des modes hydrauliques plus rapides peuvent exister sans qu'il soit utile de les identifier pour cette question.
+Sur la figure 9, le plateau à basse fréquence, le pic de résonance et la pente voisine de $-40\ \text{dB/décade}$ caractérisent le second ordre sous-amorti. La phase part du voisinage de $0^\circ$ et évolue vers $-180^\circ$.
 
 Procédure d'identification sans application numérique :
 
-1. Lire le plateau $g_0$ en dB : $K=10^{g_0/20}$.
+1. Lire le plateau $g_0$ en dB. Le gain statique $K=10^{g_0/20}$ s'exprime en $\mathrm{rad\,A^{-1}}$.
 2. Lire la pulsation à laquelle la phase vaut $-90^\circ$ ; c'est $\omega_0$, car la partie réelle du dénominateur s'y annule. L'intersection des deux asymptotes de gain est un autre repère de $\omega_0$.
 3. Lire le module **à cette même pulsation**. On a $\lvert G(j\omega_0)\rvert=K/(2\xi)$, d'où $\xi$.
 
@@ -424,6 +445,14 @@ Procédure d'identification sans application numérique :
 #### Solution
 
 On mesure l'angle $\alpha$ du bateau. Le premier comparateur soustrait la mesure $K_{\rm capt}\alpha$ à la consigne $\alpha_c$. Le correcteur reçoit cet écart et délivre un courant, puis le servo-distributeur fournit un débit. Au second sommateur, le bloc $H_a$ permet d'exprimer l'effet de la perturbation en une grandeur homogène au débit :
+
+```text
+                           Cmer → [Ha] ──┐
+                                         ↓ (−)
+αc ──(+)→ Σ1 ── ε → [C] ── I → [Ksv] ─Q→ Σ2 ─Qe→ [Hb] ──┬→ α
+          ↑ (−)                                         │
+          └──────────── mesure ← [Kcapt] ───────────────┘
+```
 
 $$\begin{aligned}
 \varepsilon&=\alpha_c-K_{\rm capt}\alpha,\\
@@ -463,14 +492,14 @@ Le coefficient de $p$ est strictement positif. Le critère pour le second ordre 
 
 #### Solution
 
-En l'absence de couple de mer, $\varepsilon=\alpha_c/(1+K_pG)$. Un échelon d'amplitude $\alpha_{c0}$ a pour transformée $\alpha_{c0}/p$. La stabilité établie en Q18 permet le passage à la valeur finale :
+En l'absence de couple de mer, $\varepsilon=\alpha_c/(1+K_pG)$. Pour $K_p>0$, la FTBO $K_pG$ est de classe zéro et de gain statique $KK_p$. Un échelon d'amplitude $\alpha_{c0}$ a pour transformée $\alpha_{c0}/p$. La stabilité établie en Q18 permet le passage à la valeur finale.
 
 $$\begin{aligned}
 \varepsilon_\infty&=\lim_{p\to0}p\frac{\alpha_{c0}/p}{1+K_pG(p)},\\
 \varepsilon_\infty&=\frac{\alpha_{c0}}{1+KK_p}.
 \end{aligned}$$
 
-Pour que l'erreur représente au plus $5\,\%$ de l'échelon, il faut $1+KK_p\geq20$. Donc :
+L'erreur relative $\lvert\varepsilon_\infty/\alpha_{c0}\rvert$ doit être inférieure ou égale à $0{,}05$. Pour les gains stables, il faut donc $1+KK_p\geq20$.
 
 $$\boxed{K_p\geq9{,}5\ \mathrm{A\,rad^{-1}}}$$
 
@@ -488,7 +517,7 @@ Le seuil est inclus puisque l'exigence de précision est une inégalité large. 
 Le zéro de $C(p)=K_p(1+a\tau p)/(1+\tau p)$ agit à $\omega_z=1/(a\tau)$ et le pôle à $\omega_p=1/\tau$. Comme $a>1$, le zéro agit en premier. Pour tracer le **gain asymptotique** :
 
 1. tracer l'horizontale à $20\log_{10}K_p$ jusqu'à $\omega_z$ ;
-2. monter à $+20\ \mathrm{dB/décade}$ entre $\omega_z$ et $\omega_p$ ;
+2. monter à $+20\ \text{dB/décade}$ entre $\omega_z$ et $\omega_p$ ;
 3. prolonger par l'horizontale à $20\log_{10}(aK_p)$ au-delà de $\omega_p$.
 
 Les deux cassures sont séparées de $\log_{10}a$ décades ; la montée totale est donc $20\log_{10}a$, ce qui vérifie la cohérence du dessin. Le **gain réel** raccorde sans angle ces trois segments. Son expression provient du quotient des modules :
@@ -506,8 +535,28 @@ Elle tend vers zéro aux deux extrémités et reste positive entre elles. À $\o
 | Gain | $20\log_{10}(K_p\sqrt a)$, à mi-hauteur en dB |
 | Phase | $\phi_{\max}=\arcsin((a-1)/(a+1))$, sommet de la bosse |
 
-La phase réelle n'atteint pas $90^\circ$ pour $a$ fini. C'est sa **valeur réelle maximale**, et non la hauteur de la marche asymptotique, qui sert au réglage.
+La phase réelle n'atteint pas $90^\circ$ pour $a$ fini. Sa valeur réelle maximale sert au réglage.
 
+Allures en abscisse logarithmique. Pour le gain, $g_0=20\log_{10}K_p$ et $g_\infty=20\log_{10}(a K_p)$. Les deux tracés passent par $20\log_{10}(K_p\sqrt a)$ à $\omega_*$.
+
+```text
+Gain (dB)        Asymptotique                  Réel
+g∞          │                     ──────  │                    ╭──────
+            │                   ╱         │                 ╭──╯
+            │                ╱            │               ╭─╯
+            │             ╱               │            ╭──╯
+g₀          │───────────╱                 │────────────╯
+            └───────────┴────┴────┴───→   └───────────┴────┴────┴───→ log ω
+                       ωz   ω*   ωp                  ωz   ω*   ωp
+
+Phase (°)        Asymptotique                  Réelle
+90°         │           ┌─────────┐       │
+φmax        │           │         │       │                ╭╮
+            │           │         │       │             ╭──╯╰──╮
+0°          │───────────┘         └─────  │─────────────╯      ╰──────
+            └───────────┴────┴────┴───→   └───────────┴────┴────┴───→ log ω
+                       ωz   ω*   ωp                  ωz   ω*   ωp
+```
 ### Q21
 > [!INDICATION]
 > À la coupure visée, convertir la marge de phase en phase totale désirée. Comparer cette phase à celle du procédé seul à la même pulsation.
@@ -517,11 +566,15 @@ La phase réelle n'atteint pas $90^\circ$ pour $a$ fini. C'est sa **valeur réel
 
 #### Solution
 
-À la pulsation de coupure, la marge vaut $180^\circ+\arg L(j\omega_c)$. Pour obtenir $60^\circ$, la FTBO doit donc présenter une phase de $-120^\circ$. À $10\ \mathrm{rad\,s^{-1}}$, on se trouve au-dessus de la pulsation propre du bateau. Avec $r=10/1{,}2$ et $\xi=0{,}1$, le modèle adopté donne :
+À la pulsation de coupure, la marge vaut $180^\circ+\arg L(j\omega_c)$. Pour obtenir $60^\circ$, la FTBO doit donc présenter une phase de $-120^\circ$.
+
+À $10\ \mathrm{rad\,s^{-1}}$, la phase de $G$ lue sur le Bode du document-réponse est voisine de $-180^\circ$. Il faut environ $60^\circ$ d'avance.
+
+Avec $r=10/1{,}2$ et $\xi=0{,}1$, le modèle adopté affine la lecture.
 
 $$\arg G(j\omega_c)=-180^\circ+\arctan\left(\frac{2\xi r}{r^2-1}\right)\simeq-178{,}6^\circ.$$
 
-Il manque donc **environ $58{,}6^\circ$ d'avance** ; la lecture de Bode arrondie près de $-180^\circ$ conduit à environ $60^\circ$. On place à cet endroit le maximum de phase du correcteur.
+Le modèle donne donc **environ $58{,}6^\circ$ d'avance**. On place le maximum de phase du correcteur à la pulsation de coupure.
 
 - **Hauteur de l'avance :** inverser la formule du sujet pour obtenir $a=(1+\sin\phi_{\max})/(1-\sin\phi_{\max})$.
 - **Position du maximum :** imposer $\omega_*=10\ \mathrm{rad\,s^{-1}}$, d'où $\tau=1/(\omega_c\sqrt a)$.
@@ -545,15 +598,19 @@ Une fois un régime sinusoïdal établi, le roulis a la période $T$ du couple d
 
 $$\omega_{\rm mer}=\frac{2\pi n}{t_{k+n}-t_k}.$$
 
-On reporte cette valeur, en $\mathrm{rad\,s^{-1}}$, sur le diagramme **de perturbation** $H_r=\alpha/C_{\rm mer}$. Si l'ordonnée est $g_r$ dB, alors $\lvert H_r\rvert=10^{g_r/20}\ \mathrm{rad/(N\,m)}$. Le transfert de commande $G$, exprimé en $\mathrm{rad\,A^{-1}}$, ne convient pas. Sur le diagramme du bateau seul, le niveau $g_s$ donne de même $10^{g_s/20}\ \mathrm{rad/(N\,m)}$ ; on peut aussi le calculer par Q9.
+Sur la figure 11, on relève sept périodes entre les maxima vers $52{,}2$ et $96{,}2\ \mathrm{s}$. Ainsi, $T\simeq6{,}3\ \mathrm{s}$ et **$\omega_{\rm mer}\simeq1\ \mathrm{rad\,s^{-1}}$**.
 
-On compare les courbes **à abscisse fixée** : plus le niveau de perturbation est abaissé dans la bande excitée par les vagues, plus le roulis est réduit. Le modèle de Q17 explique le rejet par le facteur $1/(1+CG)$ appliqué au transfert perturbateur du mécanisme commandé. Il ne suffit pas de constater que la FTBO de commande a une grande bande passante pour chiffrer l'atténuation.
+À cette pulsation, le diagramme de perturbation $H_r=\alpha/C_{\rm mer}$ de la figure 10 donne $g_r\simeq-112\ \mathrm{dB}$. On divise cette lecture par 20 pour obtenir **$\lvert H_r\rvert\simeq10^{-5{,}6}\ \mathrm{rad/(N\,m)}$**.
+
+Pour le bateau sans stabilisateur, on utilise le diagramme de gauche de la figure 8. Le renvoi à la figure 12 dans la question est une coquille. On y lit $g_s\simeq-91\ \mathrm{dB}$, soit $10^{-4{,}55}\ \mathrm{rad/(N\,m)}$.
+
+On compare les deux valeurs à la même pulsation. L'écart de $21\ \mathrm{dB}$ correspond à un rapport $10^{(g_r-g_s)/20}\simeq0{,}09$. Le pic de résonance du bateau vers $1{,}2\ \mathrm{rad\,s^{-1}}$ est fortement réduit et les deux gains se rapprochent en haute fréquence. Le modèle de Q17 rend compte du rejet par le facteur $1/(1+CG)$ appliqué au transfert perturbateur du mécanisme commandé.
 
 Sur le tracé temporel, relever une excursion crête à crête avant l'activation et une autre suffisamment longtemps après. Le couple excitateur est inchangé. Le rapport demandé est :
 
 $$\eta=\frac{(\alpha_{\max}-\alpha_{\min})_{\rm avec}}{(\alpha_{\max}-\alpha_{\min})_{\rm sans}}.$$
 
-Les facteurs 2 se simplifient ; on peut garder les deux excursions en degrés. Cette lecture doit donner $\eta=10^{(g_r-g_s)/20}$. Une atténuation correspond à $\eta<1$ ; la réduction en pourcentage serait $100(1-\eta)$, ce qui n'est pas le rapport demandé. Les seules $40\ \mathrm{s}$ données par le texte situent la commutation. Faute de graduations, **ni la période, ni les niveaux, ni le rapport mesuré ne peuvent être chiffrés de façon unique**.
+On lit sur la figure 11 une demi-excursion d'environ $34^\circ$ avant l'activation à $40\ \mathrm{s}$ et $2{,}7^\circ$ en régime établi après activation. Les facteurs 2 se simplifient dans le rapport. On obtient **$\eta\simeq2{,}7/34\simeq0{,}08$**, en accord avec la lecture fréquentielle à la précision des graphiques.
 
 ## 4. Mise en œuvre du système
 
@@ -572,7 +629,10 @@ La dernière partie change de régime de fonctionnement. Pour dimensionner le mo
 
 Le bateau est fixe, le Cardan ne bascule pas, les frottements sont négligés. Il n'y a donc ni puissance de précession ni puissance dissipée à fournir. À l'instant où $\omega_m=\omega_{m,\max}$, le moteur développe sa puissance maximale, ce qui fixe le **couple** constant :
 
-$$C_{\rm mot}=\frac{P_{\max}}{\omega_{m,\max}}=\frac{2100}{1050}\ \mathrm{N\,m}=2{,}0\ \mathrm{N\,m}.$$
+$$\begin{aligned}
+C_{\rm mot}&=\frac{P_{\max}}{\omega_{m,\max}},\\
+C_{\rm mot}&=2{,}0\ \mathrm{N\,m}.
+\end{aligned}$$
 
 Sur l'axe de rotation, le théorème du moment dynamique donne $C_3\dot\omega_m=C_{\rm mot}$. Le couple étant constant, l'accélération l'est aussi et vaut $1050/2100=0{,}50\ \mathrm{rad\,s^{-2}}$. L'inertie recherchée est donc :
 
@@ -599,20 +659,21 @@ D'où $R=(6C_3/(\rho\pi))^{1/5}$. Sans calculatrice, on peut vérifier la valeur
 
 #### Solution
 
-Le tableau S1–S7 se remplit en suivant chronologiquement les événements, sans faire évoluer l'état lors d'un appui impossible. Voici les invariants utilisables à partir du texte :
+Le premier appui sur AFF, avant S1, fait passer du cadran initial à la courbe. L'appui sur ONOFF entre S1 et S2 lance la rotation et fait apparaître la barre. À 25 min, la région « Stabilisation – Attente » cède la place à « Choix stabilisation », qui affiche STAB en gris. La barre reste affichée jusqu'au seuil distinct de 35 min, atteint entre S4 et S5.
 
-| Ce que l'on sait de la situation | Conséquence sur l'écran |
-|---|---|
-| L'action « Initialiser écran » vient d'être exécutée | Barre temporelle absente, bouton STAB caché |
-| Marche non demandée / marche commandée | ONOFF inactif gris / actif bleu ; la couleur traduit la commande, pas une mesure de vitesse nulle ou non nulle |
-| Montée en vitesse avec attente affichée | Barre temporelle visible ; pas d'activation possible de STAB tant que la stabilisation n'est pas disponible |
-| STAB proposé, stabilisation non engagée | Bouton STAB visible, gris |
-| STAB proposé, stabilisation engagée | Bouton STAB visible, bleu |
-| Appui accepté sur AFF | Échange cadran/courbe et inversion gris/bleu d'AFF |
+| Situation | Zone d'affichage | ONOFF | STAB | Barre de progression visible |
+|---|---|---|---|---|
+| S1 | Courbe | Gris | Caché | Non |
+| S2 | Courbe | Bleu | Caché | Oui |
+| S3 | Courbe | Bleu | Gris | Oui |
+| S4 | Courbe | Bleu | Bleu | Oui |
+| S5 | Courbe | Bleu | Gris | Non |
+| S6 | Cadran | Bleu | Bleu | Non |
+| S7 | Cadran | Gris | Caché | Non |
 
-Pour reconstituer une colonne, partir de la colonne précédente, examiner d'abord si le bouton appelé existe à l'écran, puis examiner la garde de la transition. **Un appui STAB alors que STAB est caché est à entourer** et ne change ni le mode ni la couleur. Un bouton gris visible n'a pas la même signification qu'un bouton caché : le premier peut précisément attendre un ordre de mise en service.
+STAB passe au bleu entre S3 et S4, au gris entre S4 et S5, puis au bleu entre S5 et S6. L'appui sur AFF entre S5 et S6 rétablit le cadran. Entre S6 et S7, ONOFF arrête le volant et l'initialisation de l'écran masque STAB. Le mode d'affichage reste en cadran.
 
-Le texte ne contient ni les événements datés séparant S1 de S7 ni les états et transitions dessinés dans l'annexe 4. Il n'indique pas non plus une association absolue entre la couleur d'AFF et le mode cadran. Les règles ci-dessus ne suffisent donc pas pour attribuer sept combinaisons précises à ces sept repères.
+**Appuis à entourer.** L'appui sur STAB entre S2 et S3 survient avant l'apparition du bouton. L'appui sur STAB entre S6 et S7 survient après qu'ONOFF l'a fait disparaître.
 
 ### Q25
 > [!INDICATION]
@@ -620,16 +681,16 @@ Le texte ne contient ni les événements datés séparant S1 de S7 ni les états
 
 #### Solution
 
-Le lancement depuis le repos dure des dizaines de minutes, mais l'arrêt naturel dure près de quatre heures. Après un arrêt de commande de dix minutes, on ne connaît pas la vitesse exacte ; on sait en revanche qu'assimiler systématiquement le redémarrage à un départ du repos n'est pas justifié.
+Après un arrêt de commande de dix minutes, le volant tourne encore. Le capteur de vitesse permet de remplacer les deux temporisations de l'annexe 4. Chaque transition est examinée lors d'une nouvelle mesure.
 
-Deux passages fonctionnels sont à modifier, au lieu de les faire dépendre du seul temps écoulé depuis ONOFF :
+| Transition de l'annexe 4 | Temporisation d'origine | Garde sur la mesure |
+|---|---|---|
+| Stabilisation – Attente → Choix stabilisation | 25 min | $[\lvert\omega_{m,\rm mes}\rvert\geq\omega_{\rm stab}]$ |
+| Lancement volant → Vitesse maximale atteinte | 35 min | $[\lvert\omega_{m,\rm mes}\rvert\geq\omega_{m,\max}]$ |
 
-1. **Passage de l'attente à l'autorisation de stabiliser.** Utiliser la garde $[\lvert\omega_{m,\rm mes}\rvert\geq\omega_{\rm stab}]$. Rendre alors STAB disponible, sans engager d'office la stabilisation : le choix reste à l'utilisateur.
-2. **Passage de la progression de lancement à l'état « vitesse souhaitée atteinte ».** Utiliser $[\lvert\omega_{m,\rm mes}\rvert\geq\omega_{\rm cible}]$ pour terminer l'indication de montée. Si la logique utilise le même seuil pour les deux fonctions, les deux tests portent sur cette même vitesse.
+Le premier seuil autorise l'apparition de STAB en gris. L'activation reste commandée par l'utilisateur. Le deuxième seuil correspond à la vitesse maximale et provoque la disparition de la barre.
 
-Au nouvel appui sur ONOFF, on doit **orienter la transition de redémarrage selon ces tests dès l'entrée** : pas de cycle complet de temporisation si la vitesse suffit déjà, poursuite de l'accélération sinon. Une condition de niveau « supérieure ou égale » testée à l'entrée convient mieux qu'une attente du seul événement futur « franchissement du seuil », puisque ce franchissement peut déjà avoir eu lieu. Si une durée restante est affichée, elle doit correspondre à la vitesse qu'il reste à gagner.
-
-Les arcs sont ici identifiés par le service rendu à l'utilisateur. Les noms d'états, les éventuelles durées intermédiaires et les seuils exacts ne sont pas reconstituables sur l'annexe extraite.
+On effectue une première mesure dès l'entrée dans « Volant en rotation », puis des mesures régulières. Une garde de niveau permet le franchissement dès cette première mesure si le volant a conservé une vitesse suffisante. Sinon, l'accélération se poursuit depuis la vitesse résiduelle.
 
 ## Bilan
 

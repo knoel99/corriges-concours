@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le problème « Matrices de Hurwitz » comporte 21 questions en quatre parties. Les trois premières étudient respectivement la réduction réelle des matrices diagonalisables sur $\mathbb C$, les supplémentaires stables et un critère polynomial de Hurwitz. La dernière relie la position des valeurs propres d'une matrice réelle semi-simple à la décroissance des solutions de $X'=MX$.
@@ -21,7 +23,7 @@ $$\begin{aligned}
 \chi_A(X)&=(X-1)(X-3)+1\\
 &=(X-2)^2.
 \end{aligned}$$
-Si $A$ était diagonalisable sur $\mathbb C$, elle serait semblable à $2I_2$, donc égale à $2I_2$. Son coefficient d'indice $(1,2)$ vaut pourtant $1$. **La matrice $A$ n'est pas semi-simple.**
+Si $A$ était diagonalisable sur $\mathbb C$, elle serait semblable à $2I_2$. Elle serait alors égale à $2I_2$. Son coefficient d'indice $(1,2)$ vaut pourtant $1$. **La matrice $A$ n'est pas semi-simple.**
 
 ### Q2
 #### Solution
@@ -47,7 +49,9 @@ avec $(a,b)=(2,3)$.
 ### Q3
 #### Solution
 
-Les deux valeurs propres de $M$ étant distinctes, $M$ est diagonalisable sur $\mathbb C$. Soit $V=U+iW$ un vecteur propre pour $\mu=a+ib$, avec $U,W$ réels. Comme $M$ est réelle, $\overline V$ est propre pour $\overline\mu$. Les vecteurs $V,\overline V$ sont indépendants. Appartenant tous deux au sous-espace complexe engendré par $U,W$, ils montrent que $U,W$ forment une base de $\mathbb C^2$, donc aussi une base réelle de $\mathbb R^2$.
+Les deux valeurs propres de $M$ étant distinctes, $M$ est diagonalisable sur $\mathbb C$. Soit $V=U+iW$ un vecteur propre pour $\mu=a+ib$, avec $U,W$ réels. Comme $M$ est réelle, $\overline V$ est propre pour $\overline\mu$.
+
+Les vecteurs $V,\overline V$ sont indépendants et appartiennent tous deux au sous-espace complexe engendré par $U,W$. Ainsi $U,W$ forment une base de $\mathbb C^2$, donc aussi une base réelle de $\mathbb R^2$.
 
 L'identité $MV=\mu V$ donne
 $$\begin{aligned}
@@ -66,7 +70,9 @@ Réciproquement, supposons $M$ semi-simple. Si une racine de $\chi_M$ est non r�
 ### Q5
 #### Solution
 
-Dans une matrice presque diagonale, le bloc $D$ est déjà diagonal. Chaque bloc $M(a_j,b_j)$ a les deux valeurs propres distinctes $a_j\pm ib_j$, puisque $b_j\ne0$. En réunissant les bases propres complexes des différents blocs, prolongées par zéro sur les autres blocs, on obtient une base propre de $\mathbb C^n$. La diagonalisabilité complexe se conserve par similitude. **Ainsi $N$ est semi-simple.**
+Dans une matrice presque diagonale, le bloc $D$ est déjà diagonal. Chaque bloc $M(a_j,b_j)$ a les deux valeurs propres distinctes $a_j\pm ib_j$, puisque $b_j\ne0$. Par multiplication directe, $(1,\pm i)^{\mathsf T}$ est un vecteur propre pour $a_j\pm ib_j$, avec le même choix de signe.
+
+En réunissant les bases propres complexes des différents blocs, prolongées par zéro sur les autres blocs, on obtient une base propre de $\mathbb C^n$. La diagonalisabilité complexe se conserve par similitude. **Ainsi $N$ est semi-simple.**
 
 ### Q6
 #### Solution
@@ -79,14 +85,16 @@ Supposons $N$ semi-simple. Pour chaque $\rho_i$, une base réelle de $\ker_{\mat
 
 Pour chaque $\mu_j$, choisissons une base propre complexe $(V_{j,k})_{1\le k\le d_j}$ de son espace propre. Les conjugués forment une base de l'espace propre de $\overline{\mu_j}$. Dans la base de $\mathbb C^n$ ainsi constituée, remplaçons chaque couple $V_{j,k},\overline{V_{j,k}}$ par $\Re V_{j,k},\Im V_{j,k}$. Le changement est inversible puisque les deux vecteurs initiaux se retrouvent par somme et différence avec $i\Im V_{j,k}$ à partir de $\Re V_{j,k}$. La nouvelle base complexe est constituée de $n$ vecteurs réels : c'est une base de $\mathbb R^n$ sur $\mathbb R$.
 
-Dans cette base, chaque $\rho_i$ fournit $m_i$ entrées diagonales et, par le calcul de Q3, chaque $\mu_j$ fournit $d_j$ blocs $M(a_j,b_j)$. **$N$ est semblable sur $\mathbb R$ à une matrice presque diagonale**, avec $p=\sum_i m_i$ et $q=\sum_j d_j$.
+Dans cette base, chaque $\rho_i$ fournit $m_i$ entrées diagonales. Par le calcul de Q3, chaque $\mu_j$ fournit $d_j$ blocs $M(a_j,b_j)$. **$N$ est donc semblable sur $\mathbb R$ à une matrice presque diagonale.** Ici $p=\sum_i m_i$ et $q=\sum_j d_j$.
 
 ## Partie II — Une caractérisation des matrices diagonalisables de $M_n(\mathbb C)$
 
 ### Q7
 #### Solution
 
-Si tous les $v_k$ appartenaient à $F$, leur espace engendré $E$ serait inclus dans $F$. Il existe donc $v_k\notin F$. Aucun multiple non nul de $v_k$ ne peut appartenir à $F$, d'où
+Si tous les $v_k$ appartenaient à $F$, le sous-espace qu'ils engendrent y serait inclus. Or ils engendrent $E$. Il existe donc $v_k\notin F$.
+
+Si $c v_k\in F$ avec $c\ne0$, on peut diviser par $c$. Cela donnerait $v_k\in F$, ce qui contredit le choix du vecteur. D'où
 $$\boxed{F\cap\mathbb C v_k=\{0\}.}$$
 
 ### Q8
@@ -97,18 +105,20 @@ La droite $\mathbb C v_k$ de Q7 est stable par $u$, car $v_k$ est propre. Elle a
 ### Q9
 #### Solution
 
-Soit $H\in\mathcal A$ de dimension $r$. Si $F+H\ne E$, l'un des vecteurs de la base propre, noté $v_k$, est hors de $F+H$. Alors $H'=H\oplus\mathbb C v_k$ est stable par $u$. De plus, si $h+c v_k\in F$ avec $h\in H$, on a nécessairement $c=0$, sinon $v_k\in F+H$. Il reste $h\in F\cap H$, donc $h=0$.
+Soit $H\in\mathcal A$ de dimension $r$. Si $F+H\ne E$, l'un des vecteurs de la base propre, noté $v_k$, est hors de $F+H$. Alors $H'=H\oplus\mathbb C v_k$ est stable par $u$.
+
+Soit $h+c v_k\in F$ avec $h\in H$. Si $c\ne0$, alors $v_k\in F+H$, ce qui contredit le choix de $v_k$. Donc $c=0$. Il reste $h\in F\cap H$, donc $h=0$.
 
 Ainsi $H'\in\mathcal A$ serait de dimension $r+1$, ce qui est impossible. **On a $E=F\oplus H$ et l'on prend $G=H$.**
 
 ### Q10
 #### Solution
 
-Soit $S$ la somme des espaces propres de $u$. Si $u$ n'était pas diagonalisable, $S$ serait strictement inclus dans $E$. En complétant une base de $S$ jusqu'à $n-1$ vecteurs indépendants, on obtiendrait un hyperplan $H$ contenant $S$.
+Soit $S$ la somme des espaces propres de $u$. Si $u$ n'était pas diagonalisable, $S$ serait strictement inclus dans $E$. On pourrait alors compléter une base de $S$ jusqu'à $n-1$ vecteurs indépendants. La famille obtenue engendrerait un hyperplan $H$ contenant $S$.
 
-Par hypothèse, $H$ admet un supplémentaire stable, nécessairement une droite $\mathbb C v$. La stabilité signifie que $u(v)$ est un multiple de $v$ : le vecteur non nul $v$ appartient donc à $S$, puis à $H$. Cela contredit le caractère direct de la somme. Ainsi $u$ est diagonalisable.
+Par hypothèse, $H$ admet un supplémentaire stable, nécessairement une droite $\mathbb C v$. Par stabilité, $u(v)$ est un multiple de $v$. Le générateur $v$ est donc un vecteur propre et appartient à $S$, puis à $H$. Cela contredit le caractère direct de la somme. Ainsi $u$ est diagonalisable.
 
-La réciproque résulte de Q9, les sous-espaces $\{0\}$ et $E$ ayant respectivement pour supplémentaires stables $E$ et $\{0\}$. Par passage à l'endomorphisme canoniquement associé : **une matrice de $M_n(\mathbb C)$ est diagonalisable si et seulement si tout sous-espace de $\mathbb C^n$ admet un supplémentaire stable par cette matrice.**
+La réciproque résulte de Q9. Le sous-espace nul et $E$ ont respectivement pour supplémentaires stables $E$ et $\{0\}$. Par passage à l'endomorphisme canoniquement associé : **une matrice de $M_n(\mathbb C)$ est diagonalisable si et seulement si tout sous-espace de $\mathbb C^n$ admet un supplémentaire stable par cette matrice.**
 
 ## Partie III — Polynômes de Hurwitz
 
@@ -125,21 +135,23 @@ Soit $R$ un diviseur réel d'un polynôme de Hurwitz $S$. Il existe $H\in\mathbb
 ### Q13
 #### Solution
 
-Notons $c>0$ le coefficient dominant. Si l'irréductible $P$ est de degré $1$, il s'écrit $c(X-\rho)$ avec $\rho<0$ : ses deux coefficients sont strictement positifs.
+Notons $c>0$ le coefficient dominant. Si l'irréductible $P$ est de degré $1$, il s'écrit $c(X-\rho)$. Comme $\rho<0$, ses deux coefficients sont strictement positifs.
 
-Sinon, $P$ est de degré $2$ et a deux racines $a\pm ib$, avec $a<0$ et $b\ne0$. On a
+Sinon, $P$ est de degré $2$ et a deux racines $a\pm ib$. On a $a<0$ et $b\ne0$, d'où
 $$P(X)=c\bigl(X^2-2aX+a^2+b^2\bigr).$$
 Comme $-2a>0$ et $a^2+b^2>0$, **tous les coefficients de $P$ sont strictement positifs**.
 
 ### Q14
 #### Solution
 
-**Oui.** Pour $n=2$, les racines de $Q$, comptées avec multiplicité, sont $2z_1$, $z_1+z_2$ deux fois et $2z_2$. Si $z_1,z_2$ sont réels, Q11 appliquée à $Q$ impose $2z_1<0$ et $2z_2<0$. Sinon, puisque $P$ est réel, ses racines sont conjuguées. Leur somme est alors une racine réelle de $Q$, égale à $2\Re z_1$, donc strictement négative. Dans les deux cas, $P$ est de Hurwitz.
+**Oui.** Pour $n=2$, les racines de $Q$, comptées avec multiplicité, sont
+$$2z_1,\quad z_1+z_2,\quad z_1+z_2,\quad 2z_2.$$
+Si $z_1,z_2$ sont réels, on applique Q11 à $Q$. Elle donne $2z_1<0$ et $2z_2<0$. Sinon, puisque $P$ est réel, ses racines sont conjuguées. Leur somme est alors une racine réelle de $Q$, égale à $2\Re z_1$, donc strictement négative. Dans les deux cas, $P$ est de Hurwitz.
 
 ### Q15
 #### Solution
 
-Notons $a_i$ et $b_j$ les coefficients de $A$ et $B$, de degrés respectifs $p$ et $q$. Pour $0\le k\le p+q$, le coefficient de $X^k$ dans $AB$ vaut
+Notons $p=\deg A$ et $q=\deg B$. Leurs coefficients sont notés $a_i$ et $b_j$. Pour $0\le k\le p+q$, le coefficient de $X^k$ dans $AB$ vaut
 $$c_k=\sum_{i=\max(0,k-q)}^{\min(p,k)}a_i b_{k-i}.$$
 Cette somme est non vide : $i=\min(p,k)$ vérifie $0\le k-i\le q$. Tous ses termes étant strictement positifs, **$c_k>0$ à chaque degré de $0$ à $p+q$.**
 
@@ -148,14 +160,14 @@ Cette somme est non vide : $i=\min(p,k)$ vérifie $0\le k-i\le q$. Tous ses term
 
 Les polynômes $P$ et $Q$ définis par les produits du sujet sont unitaires. Si $P$ est de Hurwitz, toutes les sommes $z_k+z_l$ ont une partie réelle strictement négative, donc $Q$ est également de Hurwitz. Tout polynôme réel unitaire de Hurwitz est produit de facteurs irréductibles unitaires qui sont de Hurwitz par Q12. Leurs coefficients sont strictement positifs par Q13, et ceux du produit le sont par applications successives de Q15. Cela vaut pour $P$ et $Q$.
 
-Réciproquement, supposons leurs coefficients strictement positifs. Pour chaque $z_k$, la réalité de $P$ assure l'existence d'un indice $l$ tel que $z_l=\overline{z_k}$. Ainsi $2\Re z_k$ est une racine réelle de $Q$. Par Q11, elle est strictement négative. Toutes les racines de $P$ appartiennent donc au demi-plan ouvert de gauche. **L'équivalence est démontrée.**
+Réciproquement, supposons leurs coefficients strictement positifs. La réalité de $P$ assure que le conjugué de chaque racine $z_k$ est encore une racine. Choisissons un indice $l$ tel que $z_l=\overline{z_k}$. Ainsi $2\Re z_k$ est une racine réelle de $Q$. Par Q11, elle est strictement négative. Toutes les racines de $P$ appartiennent donc au demi-plan ouvert de gauche. **L'équivalence est démontrée.**
 
 ## Partie IV — Système différentiel de matrice associée semi-simple
 
 ### Q17
 #### Solution
 
-Écrivons $M=RTR^{-1}$ avec $R$ réelle inversible. Pour une solution $X$ de $(S)$, posons $Y=R^{-1}X$. Comme $R$ est constante,
+Écrivons $M=RTR^{-1}$ avec $R$ réelle inversible. Pour une solution $X$ de $(S)$, posons $Y=R^{-1}X$. La multiplication par $R^{-1}$ est une application linéaire fixe et commute avec la dérivation. On obtient
 $$\begin{aligned}
 Y'&=R^{-1}MX\\
 &=TY.
@@ -198,18 +210,20 @@ f'(t)&=2e^{2\beta t}\bigl(\beta\|\Phi(t)\|^2+\langle T\Phi(t),\Phi(t)\rangle\big
 \end{aligned}$$
 Ainsi $f(t)\le f(0)$ pour $t\ge0$. En prenant la racine carrée,
 $$\boxed{\|\Phi(t)\|\le e^{-\beta t}\|\Phi(0)\|.}$$
-C'est $A_3$ pour $(S^*)$, avec $\alpha=\beta$ et $k=1$.
+Cette estimation établit $A_3$ pour $(S^*)$. On prend $\alpha=\beta$ et $k=1$.
 
 ### Q21
 #### Solution
 
 **$A_3\Rightarrow A_2$.** Pour toute solution, le majorant de $A_3$ tend vers zéro puisque $\alpha>0$.
 
-**$A_2\Rightarrow A_1$.** Par Q6, écrivons $M=RTR^{-1}$ avec $T$ presque diagonale. Si toutes les solutions pour $M$ tendent vers zéro, il en est de même pour $T$ par Q17. Prenons une condition initiale non nulle sur un seul bloc et nulle ailleurs. Sur une droite propre de valeur propre $\rho$, la norme est multipliée par $e^{\rho t}$ ; sur un bloc $M(a,b)$, elle est multipliée par $e^{at}$ d'après Q18. La convergence impose donc $\rho<0$ sur chaque droite et $a<0$ sur chaque plan. Ainsi $\chi_M$ est de Hurwitz.
+Pour les deux implications suivantes, la semi-simplicité et Q6 permettent d'écrire $M=RTR^{-1}$ avec $T$ presque diagonale.
+
+**$A_2\Rightarrow A_1$.** Si toutes les solutions pour $M$ tendent vers zéro, il en est de même pour $T$ par Q17. Prenons une condition initiale non nulle sur un seul bloc et nulle ailleurs. Sur une droite de valeur propre $\rho$, la norme est multipliée par $e^{\rho t}$. Sur un bloc $M(a,b)$, elle est multipliée par $e^{at}$ d'après Q18. La convergence impose donc $\rho<0$ sur chaque droite et $a<0$ sur chaque plan. Ainsi $\chi_M$ est de Hurwitz.
 
 **$A_1\Rightarrow A_3$.** Posons
 $$\beta=-\max_{\lambda\in\operatorname{Sp}_{\mathbb C}(M)}\Re\lambda>0.$$
-Notons $u_i$ les coordonnées de $Y$ sur les droites de $T$ et $w_j\in\mathbb R^2$ ses composantes sur les plans. Comme $\langle M(a,b)w,w\rangle=a\|w\|^2$, on a
+Notons $u_i$ les coordonnées de $Y$ sur les droites de $T$. Notons $w_j\in\mathbb R^2$ ses composantes sur les plans. Comme $\langle M(a,b)w,w\rangle=a\|w\|^2$, on a
 $$\begin{aligned}
 \langle TY,Y\rangle
 &=\sum_i\rho_i u_i^2+\sum_j a_j\|w_j\|^2\\

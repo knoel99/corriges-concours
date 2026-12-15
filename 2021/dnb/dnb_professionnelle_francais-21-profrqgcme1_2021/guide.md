@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Dans « Voyage », Louis-Philippe Dalembert fait entendre la voix de l’enfant qu’il a été et celle du voyageur adulte. **Le rêve du poète reste-t-il le même au fil des années ?** Le sujet associe ce poème, publié dans l’*Anthologie de poésie haïtienne contemporaine* (2015), au tableau *Tout Monde* de Titouan Lamazou (Martinique, 2017).
@@ -166,10 +168,10 @@ Les quatre verbes gardent l’imparfait et prennent la terminaison **-ions**. L�
 
 #### Solution
 
-| Groupe nominal avec le nom noyau encadré | Nature de l’expansion soulignée |
-|---|---|
-| une $\boxed{\text{branche}}$ $\underline{\text{d’arbre}}$ | **Groupe prépositionnel** formé de la préposition *de*, élidée en *d’*, et du nom *arbre*. |
-| les $\boxed{\text{cailloux}}$ $\underline{\text{que j’avais oublié de semer}}$ | **Proposition subordonnée relative** introduite par le pronom relatif *que*. Elle contient le verbe conjugué *avais oublié*. |
+Les noms noyaux sont encadrés et leurs expansions soulignées.
+
+- « une $\boxed{\text{branche}}$ $\underline{\text{d’arbre}}$ » a pour expansion un **groupe prépositionnel** formé de la préposition *de*, élidée en *d’*, et du nom *arbre*.
+- « les $\boxed{\text{cailloux}}$ $\underline{\text{que j’avais oublié de semer}}$ » a pour expansion une **proposition subordonnée relative** introduite par le pronom relatif *que*. Elle contient le verbe conjugué *avais oublié*.
 
 Dans le second groupe, *que* reprend son antécédent *cailloux* et complète le verbe *semer*. L’expansion va donc jusqu’à cet infinitif.
 

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure 1 h 30, sans calculatrice. Ses cinq parties étudient la structure cristalline du dioxyde d’uranium (Q1 à Q5), le dosage de l’uranium et l’obtention du trioxyde (Q6 à Q13), la réduction du trioxyde par l’ammoniac (Q14 à Q17) ou par le carbone (Q18), puis un équilibre de formation du tétrafluorure (Q19).
@@ -38,6 +40,8 @@ Le sommet $(0,0,0)$ et le site $(1/4,1/4,1/4)$ sont distants du quart de la gran
 $$\frac{\sqrt 3}{4}a=r_++r_-.$$
 
 $$\boxed{a=\frac{4(r_++r_-)}{\sqrt 3}\simeq 5{,}3\times10^2\ \mathrm{pm}}$$
+
+À cette valeur de $a$, deux ions oxyde voisins sont distants de $a/2\simeq265\ \mathrm{pm}$, au-delà de $2r_-$. Deux ions uranium voisins sont distants de $a/\sqrt 2\simeq375\ \mathrm{pm}$, au-delà de $2r_+$. Le contact entre ions de charges opposées est donc compatible avec l’absence de recouvrement.
 
 ### Q4
 #### Solution
@@ -81,7 +85,7 @@ En milieu acide, par potentiel décroissant, on rencontre l’uranium aux nombre
 | E | $\mathrm{U^{3+}(aq)}$ | $+\mathrm{III}$ |
 | F | $\mathrm{U(s)}$ | $0$ |
 
-L’hydroxyde $\mathrm{U(OH)_3(s)}$, bien que cité parmi les espèces envisagées, **n’a pas de domaine propre** sur ce diagramme : le domaine E se ferme avant le pH de précipitation de cet hydroxyde.
+L’hydroxyde $\mathrm{U(OH)_3(s)}$ **n’a pas de domaine propre** sur la figure 2. Le domaine E se ferme vers $\mathrm{pH}=6{,}7$, alors que le seuil de précipitation à la concentration de tracé serait $\mathrm{pH}=14-19/3\simeq7{,}7$, par le même calcul qu’en Q8.
 
 ### Q7
 #### Solution
@@ -190,9 +194,9 @@ L’équilibre reste **très favorable aux produits** à 900 K.
 ### Q18
 #### Solution
 
-**Le broyage favorise la formation du dioxyde pendant la montée en température.** Pour mettre en évidence cet effet, c’est le signal vers **590 °C** qu’il faut comparer entre les deux essais : son pic de vitesse caractérise la rapidité de la réduction, et la marche de masse associée mesure la quantité de $\mathrm{CO_2}$ dégagée lors du passage de $\mathrm{U_3O_8}$ à $\mathrm{UO_2}$. Cette marche vaut 4,7 % pour le mélange broyé. La perte de 2,3 % vers 440 °C correspond, elle, à la formation de l’intermédiaire $\mathrm{U_3O_8}$.
+**Le broyage accélère la formation du dioxyde pendant la montée en température.** Sur la figure 3, au voisinage de **590 °C**, le pic associé à la formation de $\mathrm{UO_2}$ atteint environ $-0{,}3\,\%/\mathrm{min}$ pour le mélange broyé, contre environ $-0{,}1\,\%/\mathrm{min}$ pour le mélange non broyé. La marche de masse associée atteint 4,7 % pour le mélange broyé. La perte de 2,3 % vers 440 °C correspond à la formation de l’intermédiaire $\mathrm{U_3O_8}$.
 
-Le broyage rend le mélange plus intime et augmente la surface de contact entre l’oxyde et le carbone : il s’agit d’un **effet cinétique**. L’extrait ne chiffre pas la marche correspondante pour le mélange non broyé ; il ne permet pas de donner un facteur de gain.
+Le broyage rend le mélange plus intime et augmente la surface de contact entre l’oxyde et le carbone, ce qui explique cet **effet cinétique**.
 
 ## Partie V — Obtention du tétrafluorure d’uranium
 

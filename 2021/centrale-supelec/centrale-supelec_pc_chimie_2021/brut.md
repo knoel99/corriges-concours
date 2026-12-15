@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve dure 4 heures, calculatrice autorisée. Les deux parties sont indépendantes. La première (Q1 à Q27) relie la directionnalité des liaisons halogène et hydrogène à des structures cristallines, à des énergies et à des équilibres. La seconde (Q28 à Q54) étudie la préparation d’un diol chiral, son action sur une cycloaddition et la synthèse de lactones. Les lectures graphiques que ne permet pas l’extraction du sujet sont distinguées des résultats calculables.
+L’épreuve dure 4 heures, calculatrice autorisée. Les deux parties sont indépendantes. La première (Q1 à Q27) relie la directionnalité des liaisons halogène et hydrogène à des structures cristallines, à des énergies et à des équilibres. La seconde (Q28 à Q54) étudie la préparation d’un diol chiral, son action sur une cycloaddition et la synthèse de lactones.
 
 ## Partie I — Caractéristiques et applications de la liaison halogène
 
@@ -42,7 +44,7 @@ Le 1,4-dioxane présente **deux sites accepteurs distincts**, les deux oxygènes
 ### Q6
 #### Solution
 
-Dans $\mathrm{R-X\cdots B}$, B approche X **dans le prolongement de R–X** ; l’angle en X est voisin de $180^\circ$. Le contact est raccourci par rapport à la somme des rayons de Van der Waals : $\mathrm{RR}<1$. À environnement comparable, le pouvoir donneur suit généralement **$\mathrm{I>Br>Cl\gg F}$**. Le nuage plus polarisable d’un halogène lourd présente plus facilement une région axiale électrophile, le « trou $\sigma$ ». Le fluor, très électronégatif et peu polarisable, est ordinairement un mauvais donneur. La polarité globale de R–X ne suffit donc pas à prévoir le contact.
+Dans $\mathrm{R-X\cdots B}$, B approche X **dans le prolongement de R–X**. L’angle en X est voisin de $180^\circ$. Le contact est typiquement plus court que la somme des rayons de Van der Waals. Dans la figure 3, les rapports de réduction valent 1,01 pour Cl, 0,97 pour Br et 0,89 pour I. Le contact du dérivé chloré est à la limite de ce critère. Le pouvoir donneur augmente de Cl à Br puis à I. Le nuage plus polarisable d’un halogène lourd présente plus facilement une région axiale électrophile, le « trou $\sigma$ ». Le fluor, très électronégatif et peu polarisable, est ordinairement un mauvais donneur. La polarité globale de R–X ne suffit donc pas à prévoir le contact.
 
 **I.C — Aspects énergétiques des liaisons hydrogène et halogène**
 
@@ -98,7 +100,15 @@ L’eau liquide conserve donc une part importante des associations.
 ### Q11
 #### Solution
 
-Exemple : $\mathrm{H_3C-Br_d\cdots Br_a-CH_3}$, avec $\mathrm{C-Br_d\cdots Br_a}$ quasi linéaire et approche plutôt latérale de $\mathrm{Br_a}$, par sa zone riche en électrons. Dans les deux séries, le dimère bromé est plus fortement lié que le chloré : $2{,}48>1{,}03$ et $3{,}13>2{,}16$ en $\mathrm{kJ\,mol^{-1}}$. Le remplacement d’un H par F augmente aussi l’énergie de dissociation du dimère. **L’effet inductif attracteur du fluor** renforce le caractère électrophile de la région axiale de Cl ou Br.
+Dans le dimère de bromométhane, le contact est axial du côté du brome donneur et latéral du côté du brome accepteur.
+
+```text
+CH3 — Br(donneur) ··· Br(accepteur)
+                      |
+                     CH3
+```
+
+Dans les deux séries, le dimère bromé est plus fortement lié que le chloré : $2{,}48>1{,}03$ et $3{,}13>2{,}16$ en $\mathrm{kJ\,mol^{-1}}$. Le remplacement d’un H par F augmente aussi l’énergie de dissociation du dimère. **L’effet inductif attracteur du fluor** renforce le caractère électrophile de la région axiale de Cl ou Br.
 
 **I.D — Liaison halogène à caractère covalent**
 
@@ -111,34 +121,36 @@ Les 22 électrons de valence se répartissent en deux liaisons simples et neuf d
 
 $$\boxed{\mathrm{[I-I-I]^-}}$$
 
-Chaque iode porte trois doublets libres ; la charge formelle $-1$ est sur l’iode central. Celui-ci est de type $\mathrm{AX_2E_3}$. Les trois doublets libres occupent les positions équatoriales d’une bipyramide trigonale ; les deux voisins occupent les positions axiales. **L’ion est linéaire.**
+Chaque iode porte trois doublets libres. La charge formelle $-1$ est sur l’iode central. Dans le modèle d’association du sujet, $\mathrm{I^-}$ se place dans le prolongement de la liaison I–I du diiode, vers la région électrophile axiale décrite en Q6. Les trois iodes sont donc alignés.
 
 ### Q13
 #### Solution
 
 Une orbitale $\sigma$ est de symétrie axiale autour de I–I. Pour les $5p$ orientées suivant cet axe, le recouvrement frontal **en phase** est liant ; le recouvrement en opposition de phase donne $\sigma^*$, antiliante, avec un nœud entre les noyaux. L’étoile ne change pas la symétrie $\sigma$.
 
-La $p$ axiale occupée de $\mathrm{I^-}$ peut se combiner avec **les deux** orbitales de fragment de même symétrie. L’interaction donneur-accepteur caractéristique est celle de cette $p$ avec la $\sigma^*$ vacante de $\mathrm{I_2}$. On dispose en tout de trois orbitales et de quatre électrons. Le modèle minimal du triiodure symétrique donne, par énergie croissante :
+Dans le découpage de la figure 4, l’iodure occupe le centre entre les deux iodes du fragment $\mathrm{I_2}$ étiré. Les deux lobes de sa $p$ axiale occupée sont de signes opposés. Pour $\sigma$, les deux lobes internes du diiode sont de même signe, donc les contributions gauche et droite au recouvrement avec $p$ s’annulent. Pour $\sigma^*$, les deux lobes internes sont de signes opposés et les contributions s’ajoutent.
 
-| OM axiale | Propriété | Occupation |
-|---|---|---|
-| Liante | Recouvrements constructifs sur les deux contacts | 2 |
-| Non liante | Amplitude nulle sur l’iode central dans le modèle idéal | 2 |
-| Antiliante | Recouvrements destructifs sur les deux contacts | 0 |
+Seules $p$ et $\sigma^*$ se combinent. La combinaison liante reçoit deux électrons et l’antiliante est vacante. Les deux autres électrons restent dans $\sigma$.
 
-Ainsi, **la HO du modèle est non liante et la BV antiliante**. Les énergies OrbiMol indiquent un écart HO–BV de $6{,}49\ \mathrm{eV}$, mais ne renseignent pas sur les phases. Pour juger la concordance effective des deux dessins, il faut vérifier orientations, signes et nœuds ; les lobes et les traits d’interaction des figures 4 et 5 ne sont pas lisibles dans l’extraction.
+La **BV** d’OrbiMol présente des lobes de signes opposés sur les deux contacts et une contribution centrale marquée, en accord avec la combinaison antiliante de la figure 4. La **HO** d’OrbiMol a deux lobes internes de même signe sur les iodes terminaux et aucune contribution centrale visible, comme $\sigma$ seule. Elle contredit le mélange avec $p$ que propose la figure 4 pour le niveau occupé supérieur. L’écart HO–BV d’OrbiMol est de $6{,}49\ \mathrm{eV}$.
 
 ### Q14
 #### Solution
 
-La contribution de $\sigma^*(\mathrm{I_2})$ aux états occupés du complexe affaiblit la liaison du diiode initial. Dans le modèle à trois centres et quatre électrons, il reste **une liaison nette délocalisée sur deux contacts** au lieu d’une liaison entière sur un seul. L’allongement de 267 à 293 pm est cohérent avec cet affaiblissement.
+Dans le modèle d’association où l’iodure approche le diiode par une extrémité, la contribution de $\sigma^*(\mathrm{I_2})$ aux états occupés du complexe affaiblit la liaison du diiode initial. Dans le modèle à trois centres et quatre électrons, il reste **une liaison nette délocalisée sur deux contacts**. L’allongement de 267 à 293 pm est cohérent avec cet affaiblissement.
 
 **I.D.2 — Application de la liaison halogène à l’accroissement de solubilité**
 
 ### Q15
 #### Solution
 
-À saturation en présence de diiode solide, $[\mathrm{I_2}]=s$ si l’on assimile activités et concentrations rapportées à $c^\circ=1\ \mathrm{mol\,L^{-1}}$. Posons $x=[\mathrm{I_3^-}]$ et $c_0=0{,}5\ \mathrm{mol\,L^{-1}}$. La conservation de l’iodure introduit donne $[\mathrm{I^-}]=c_0-x$. Alors :
+Deux équilibres coexistent à saturation.
+
+$$\mathrm{I_2(s)\rightleftharpoons I_2(aq)}$$
+
+$$\mathrm{I_2(aq)+I^-(aq)\rightleftharpoons I_3^-(aq)}$$
+
+À saturation en présence de diiode solide, $[\mathrm{I_2}]=s$ si l’on assimile activités et concentrations rapportées à $c^\circ=1\ \mathrm{mol\,L^{-1}}$. La complexation consomme du diiode dissous, ce qui permet la dissolution de davantage de solide. Posons $x=[\mathrm{I_3^-}]$ et $c_0=0{,}5\ \mathrm{mol\,L^{-1}}$. La conservation de l’iodure introduit donne $[\mathrm{I^-}]=c_0-x$. Alors :
 
 $$K^\circ=\frac{x c^\circ}{s(c_0-x)}.$$
 
@@ -188,20 +200,22 @@ La dissociation rompt des interactions attractives ; elle est endothermique. La 
 
 $$\boxed{pK_a=\mathrm{pH}_{1/2}}$$
 
-Il faut lire **l’abscisse de la frontière verticale**, non celle du numéro de domaine. Son tracé n’est pas restitué dans le texte fourni.
+L’abscisse de la frontière verticale de la figure 6 donne **$pK_a\simeq3{,}2$**.
 
 ### Q22
 #### Solution
 
-Notons $K$ la constante de $2\,\mathrm{HF}\rightleftharpoons\mathrm{H^+}+\mathrm{HF_2^-}$ et $h=10^{-\mathrm{pH}}$. Au point triple T, les trois contributions à la concentration en fluor sont égales :
+Notons $K$ la constante de $2\,\mathrm{HF}\rightleftharpoons\mathrm{H^+}+\mathrm{HF_2^-}$ et $h=10^{-\mathrm{pH}}$. Au point triple T, les trois contributions à la concentration en fluor valent chacune $C_\mathrm T/3$.
 
-$$[\mathrm{HF}]_\mathrm T=[\mathrm{F^-}]_\mathrm T=2[\mathrm{HF_2^-}]_\mathrm T=C_\mathrm T/3.$$
+$$[\mathrm{HF}]_\mathrm T=[\mathrm{F^-}]_\mathrm T=2[\mathrm{HF_2^-}]_\mathrm T.$$
 
 En posant $L_\mathrm T=\log_{10}(C_\mathrm T/c^\circ)$, on obtient :
 
 $$\boxed{K=\frac{h_\mathrm T[\mathrm{HF_2^-}]_\mathrm T c^\circ}{[\mathrm{HF}]_\mathrm T^2}=\frac32\,10^{-\mathrm{pH}_\mathrm T-L_\mathrm T}}$$
 
-Les coordonnées de l’intersection ne sont pas lisibles dans l’extraction ; les graduations seules ne fixent pas la valeur numérique de $K$.
+La lecture du point triple $(3{,}2\,;\,-0{,}6)$ donne environ $3{,}8\times10^{-3}$. On peut aussi exploiter la branche 1/3, plus loin du point triple. À $\mathrm{pH}=0$, on lit $\log_{10}(C/c^\circ)\simeq2{,}5$ et $\mathrm{F^-}$ est négligeable.
+
+L’égalité $[\mathrm{HF}]=2[\mathrm{HF_2^-}]$ donne alors $[\mathrm{HF}]\simeq C/2$ et $[\mathrm{HF_2^-}]\simeq C/4$. On retient **$K\simeq h c^\circ/C\simeq3{,}2\times10^{-3}$**. Le tracé par segments et la précision graphique expliquent l’écart entre les deux estimations.
 
 ### Q23
 #### Solution
@@ -214,7 +228,14 @@ Ainsi $[\mathrm{HF}]/c^\circ=K_a/(2K)$ sur cette frontière. Le bilan en fluor s
 
 $$\boxed{\log_{10}(C/c^\circ)=\log_{10}\!\left[\frac{K_a}{2K}\left(1+2K_a\,10^{\mathrm{pH}}\right)\right]}$$
 
-Lorsque HF est négligeable dans le bilan, on retrouve la **droite de pente $+1$** : $\log_{10}(C/c^\circ)\simeq\mathrm{pH}-2pK_a-\log_{10}K$.
+Lorsque HF est négligeable dans le bilan, on retrouve la **droite de pente $+1$** :
+
+$$
+\begin{aligned}
+\log_{10}(C/c^\circ)&\simeq\mathrm{pH}-2pK_a-\log_{10}K\\
+&\simeq\mathrm{pH}-3{,}9.
+\end{aligned}
+$$
 
 **I.F — Ingénierie cristalline**
 
@@ -223,7 +244,16 @@ Lorsque HF est négligeable dans le bilan, on retrouve la **droite de pente $+1$
 ### Q24
 #### Solution
 
-Soit $R$ le grand rayon aux sommets et $r$ le petit rayon au centre. Le contact centre–sommet impose $\sqrt{3}\,a/2=R+r$. Le non-recouvrement sur une arête impose $a\geq2R$. Il vient :
+Le contact centre–sommet impose $\sqrt{3}\,a/2=r_++r_-$. Dans chacun des deux sous-réseaux cubiques, la distance minimale entre ions de même signe vaut $a$. La condition de non-recouvrement est donc $a\geq 2r_+$ et $a\geq 2r_-$. On en déduit :
+
+$$
+\begin{aligned}
+\frac{r_-}{r_+}&\geq\sqrt{3}-1,\\
+\frac{r_+}{r_-}&\geq\sqrt{3}-1.
+\end{aligned}
+$$
+
+Avec $r$ le petit rayon et $R$ le grand, la plus contraignante des deux conditions s’écrit :
 
 $$\boxed{\frac{r}{R}\geq\sqrt{3}-1\simeq0{,}732}$$
 
@@ -275,7 +305,7 @@ Dans $\mathrm{BF_3}$, le bore ne compte que six électrons dans sa couche de val
 ### Q31
 #### Solution
 
-Les deux liaisons entre les carbones asymétriques du tartrate et leurs oxygènes sont conservées. La fermeture du cycle ne crée pas de centre asymétrique sur le carbone acétalique, qui porte deux méthyles identiques. On obtient **3 de configuration $(4R,5R)$ par conservation**. Il n’y a pas de sélection entre deux configurations nouvellement accessibles : la pureté stéréochimique est héritée de 2.
+Les deux liaisons entre les carbones asymétriques du tartrate et leurs oxygènes sont conservées. La fermeture du cycle ne crée pas de centre asymétrique sur le carbone acétalique, qui porte deux méthyles identiques. La réaction est **non stéréosélective**. La configuration $(4R,5R)$ de 3 est héritée du tartrate énantiopur 2.
 
 ### Q32
 #### Solution
@@ -326,11 +356,13 @@ L’arrachement d’un H en C4 donne un anion allylique dont la conjugaison se p
 
 Les formes mésomères de l’intermédiaire, de contre-ion $\mathrm{Li^+}$, sont :
 
-$$\mathrm{MeO-C(=O)-CH=C(OMe)-CH_2^-}
-\ \longleftrightarrow\
-\mathrm{MeO-C(=O)-CH^--C(OMe)=CH_2}
-\ \longleftrightarrow\
-\mathrm{MeO-C(O^-)=CH-C(OMe)=CH_2}.$$
+$$
+\begin{aligned}
+&\phantom{\longleftrightarrow}\ \mathrm{MeO-C(=O)-CH=C(OMe)-CH_2^-}\\
+&\longleftrightarrow\ \mathrm{MeO-C(=O)-CH^--C(OMe)=CH_2}\\
+&\longleftrightarrow\ \mathrm{MeO-C(O^-)=CH-C(OMe)=CH_2}.
+\end{aligned}
+$$
 
 Le **LDA**, base forte encombrée et peu nucléophile, permet la déprotonation sans favoriser une addition sur l’ester. Le piégeage de la forme oxygénée par $\mathrm{Me_3SiCl}$ donne le diène silylé.
 
@@ -339,7 +371,13 @@ Le **LDA**, base forte encombrée et peu nucléophile, permet la déprotonation 
 
 Les 118 mmol d’amine et les $70\times1{,}6=112$ mmol de $n$-BuLi fournissent au plus 112 mmol de LDA. Avec les quantités annoncées en mmol, le limitant est donc **8, 100 mmol**, devant LDA et les 156 mmol de chlorosilane. Pour une stœchiométrie $1:1$ :
 
-$$\boxed{\eta=\frac{n_5}{n_{8,0}}=\frac{78}{100}=78\,\%}$$
+$$
+\begin{aligned}
+\eta&=\frac{n_5}{n_{8,0}}\\
+&=\frac{78}{100}\\
+&=\boxed{78\,\%}.
+\end{aligned}
+$$
 
 Ce résultat utilise les quantités de matière du protocole ; ses indications de masse ne leur sont pas toutes cohérentes.
 
@@ -356,12 +394,14 @@ Seule C1=C2 porte une géométrie $E/Z$. En C1, $\mathrm{OSiMe_3}$ précède OMe
 L’écart entre HO du diène et BV du benzaldéhyde est $5{,}68-(-5{,}69)=11{,}37\ \mathrm{eV}$, contre $7{,}32-(-7{,}67)=14{,}99\ \mathrm{eV}$ pour l’autre paire. L’interaction principale est **HO(diène)–BV(aldéhyde)**. Pour obtenir 6, les deux recouvrements constructifs, sur le diène en conformation s-cis, doivent être les suivants (signes de phase choisis) :
 
 ```text
-HO du diène       C1 (+)          C4 (−)
-                     ⋮               ⋮
-BV du carbonyle    O (+)           C (−)
+HO du diène        C1 (+), petit    C4 (−), grand
+                   :                :
+BV du carbonyle    O  (+), petit    C  (−), grand
 ```
 
-La fermeture donne O–C1 et C(aldéhydique)–C4 ; il reste C2=C3. **Les énergies ne choisissent pas entre les deux régioisomères.** Une grande amplitude sur C4 dans la HO et sur le carbone carbonylé dans la BV favoriserait l’orientation observée. Les lobes ne sont pas conservés dans le texte, donc leur taille relative n’y est pas vérifiable. Le modèle 5bis conserve la conjugaison et les substituants oxygénés donneurs, mais les OH n’ont ni l’encombrement ni exactement les effets électroniques de OMe et $\mathrm{OSiMe_3}$. Les deux OH de C1 sont même identiques : le modèle ne conserve pas la géométrie $E/Z$ du diène réel.
+La figure 13 montre une amplitude terminale de la HO plus importante en C4 qu’en C1 et, dans la BV du benzaldéhyde, un lobe plus développé du côté du carbone carbonylé que du côté de O. L’appariement des deux plus grands lobes favorise **la formation de 6**, avec les liaisons O–C1 et C(aldéhydique)–C4 et la double liaison résiduelle C2=C3. Les écarts d’énergie identifient les orbitales en interaction. Les tailles des lobes permettent d’en déduire la régiochimie.
+
+Le modèle 5bis conserve la conjugaison et les substituants oxygénés donneurs. Remplacer OMe et $\mathrm{OSiMe_3}$ par OH modifie toutefois l’encombrement et les effets électroniques, et supprime la distinction $E/Z$ sur C1=C2. Le conformère calculé est s-trans autour de C2–C3. L’application des amplitudes à l’approche s-cis requise pour la cycloaddition reste qualitative.
 
 ### Q41
 #### Solution
@@ -386,7 +426,7 @@ Les quatre premiers rapports R/S donnent **$(6S)$-7** majoritaire. Le cycle se l
 ### Q43
 #### Solution
 
-- À 25 °C, le passage de phényle (1) à 1-naphtyle (2) porte le rendement de 30 à 40 % et le rapport R/S de 46/53 à 25/75. À $-30\,^\circ\mathrm C$ et 0,1 équivalent, 1-naphtyle (4) est sélectif, alors que 2-naphtyle (5) donne un racémique. **L’orientation des aryles dans le site chiral compte, pas seulement leur taille.**
+- À 25 °C, le passage de phényle (1) à 1-naphtyle (2) porte le rendement de 30 à 40 % et le rapport R/S de 46/53 à 25/75. À $-30\,^\circ\mathrm C$ et 0,1 équivalent, le 1-naphtyle (4) donne 50 % d’un produit enrichi en $S$. Avec le 2-naphtyle (5), on obtient 40 % d’un racémique. **La position d’attache des aryles modifie la géométrie du site chiral.**
 - De 2 à 3, le refroidissement avec allongement de la durée s’accompagne d’un enrichissement en $S$ et d’un rendement supérieur. Une température plus basse peut accentuer la discrimination entre approches diastéréoisomères du carbonyle lié au TADDOL. L’effet du temps sur le rendement n’est pas séparé de celui de la température.
 - De 4 à 3, doubler la charge de catalyseur augmente le rendement de 50 à 70 % à temps fixé, sans changement mesurable du rapport R/S.
 
@@ -395,7 +435,7 @@ Les quatre premiers rapports R/S donnent **$(6S)$-7** majoritaire. Le cycle se l
 ### Q44
 #### Solution
 
-Schéma de principe, $\mathrm{Ar}=$ 2-naphtyle et les deux CH du dioxolane étant ceux de $(R,R)$-4c :
+Les deux bras sont placés comme dans la figure 15. Ar représente le 2-naphtyle et les deux CH du dioxolane sont ceux de $(R,R)$-4c.
 
 ```text
              C(Me)2
@@ -409,7 +449,7 @@ Schéma de principe, $\mathrm{Ar}=$ 2-naphtyle et les deux CH du dioxolane étan
            Oa–Ha···Ob–Hb···O=CHPh
 ```
 
-Le pont interne $\mathrm{O_a-H_a\cdots O_b}$ oriente les deux alcools. **C’est le proton $H_b$ du OH dirigé vers l’extérieur**, et non $H_a$ déjà engagé comme donneur interne, qui peut activer le benzaldéhyde.
+Le OH de gauche donne le pont interne $\mathrm{O_a-H_a\cdots O_b}$. **Le proton $H_b$ du OH de droite**, dirigé vers l’extérieur, peut établir la liaison hydrogène avec l’oxygène du benzaldéhyde.
 
 ### Q45
 #### Solution
@@ -428,7 +468,9 @@ Diène au-dessus : C1     C4
                      C2–C3
 ```
 
-C1 fait face à O et C4 au carbone aldéhydique. Le diène $E$ est s-cis ; Ph, du côté de C2–C3 plutôt que vers l’extérieur, est **endo**. Vu du diène, O → Ph → H est antihoraire : l’attaque porte sur la **face Si**. Avec les priorités du produit déterminées en Q42, elle conduit à **$(6S)$-7** après transformation de l’adduit.
+C1 fait face à O et C4 au carbone aldéhydique. Le diène $E$ est s-cis. Dans cette approche **endo**, le carbone ipso de Ph est dirigé vers la région C2–C3. Cela permet un contact secondaire entre les lobes de même signe sur C3 du diène et sur le carbone ipso de Ph, en plus des contacts principaux C1···O et C4···C aldéhydique.
+
+Vu du diène, O → Ph → H est antihoraire : l’attaque porte sur la **face Si**. Avec les priorités du produit déterminées en Q42, elle conduit à **$(6S)$-7** après transformation de l’adduit.
 
 ### Q46
 #### Solution
@@ -448,7 +490,7 @@ En effet, en C6, C5 du cycle précède désormais $\mathrm{CH_2CH_2Ph}$ : après
 ### Q47
 #### Solution
 
-Les priorités au centre du glycidol sont : **O époxydique > $\mathrm{CH_2}$ époxydique > $\mathrm{CH_2OH}$ > H**. Les deux carbones ont d’abord la liste $(\mathrm O,\mathrm H,\mathrm H)$, mais l’oxygène du cycle mène ensuite à un carbone et celui de l’alcool à H. Le réactif est **$(R)$-(+)-glycidol**, identification également explicite dans le titre de la référence 18. Le signe $(+)$ seul n’indique pas $R$.
+Les priorités au centre du glycidol sont : **O époxydique > $\mathrm{CH_2}$ époxydique > $\mathrm{CH_2OH}$ > H**. Les deux carbones ont d’abord la liste $(\mathrm O,\mathrm H,\mathrm H)$, mais l’oxygène du cycle mène ensuite à un carbone et celui de l’alcool à H. Dans la figure 18, la liaison du centre vers O est en coin plein et H, implicite, est à l’arrière. Le parcours O du cycle → $\mathrm{CH_2}$ du cycle → $\mathrm{CH_2OH}$ est horaire. Le réactif est **$(R)$-(+)-glycidol**.
 
 ### Q48
 #### Solution
@@ -491,14 +533,23 @@ La tritylation **protège l’alcool primaire** : son proton ne consomme pas l�
 ### Q53
 #### Solution
 
-Les deux composés ont le cycle O1–C2(=O)–C3H=C4(OMe)–C5H₂–C6H(R)–O1, avec $\mathrm{R=CH(OCH_2Ph)}$–$n$-Bu. **14a est l’éther O-benzylique de la (−)-pestalotine ; 14b celui de la (+)-épipestalotine** : il suffit de remplacer OH latéral par $\mathrm{OCH_2Ph}$ sans changer son orientation.
+Les deux composés ont le cycle O1–C2(=O)–C3H=C4(OMe)–C5H₂–C6H(R)–O1, où R est le groupe latéral $\mathrm{CH(OCH_2Ph)}$–$n$-Bu, lié à C6 par le carbone C1′. On reprend les orientations de la figure 19 en remplaçant OH par OBn, avec $\mathrm{Bn=CH_2Ph}$. Voici les projections de Fischer locales, avec les liaisons horizontales vers l’observateur.
 
-Dans la désignation usuelle de la (−)-pestalotine $(6S,1'S)$, cela donne **14a : $(6S,1'S)$ ; 14b : $(6R,1'S)$**. Le centre $1'$ de l’aldéhyde est conservé ; seul C6, issu du carbone aldéhydique, diffère. Ce sont des **diastéréoisomères, épimères en C6**.
+```text
+   14a en C6        14b en C6       C1′ commun
+       O1               O1              C6
+       |                |               |
+ C5 — C6 — H      H — C6 — C5    OBn — C1′ — H
+       |                |               |
+      C1′              C1′             n-Bu
+```
+
+Les priorités sont O1 > C1′ > C5 > H en C6 et O de OBn > C6 > $n$-Bu > H en C1′. On obtient **14a $(6S,1'S)$ et 14b $(6R,1'S)$**. Le centre C1′ issu de l’aldéhyde est conservé. Les deux composés sont **diastéréoisomères, épimères en C6**.
 
 ### Q54
 #### Solution
 
-Il faut **débenzyler l’oxygène latéral**, sans réduire C3=C4. On peut envisager une hydrogénolyse ménagée de O–$\mathrm{CH_2Ph}$ ($\mathrm{H_2}$, Pd/C, conditions douces, suivi de la conversion), sous réserve de cette chimiosélectivité. Un clivage benzylique non hydrogénant, par exemple par $\mathrm{BCl_3}$ à froid dans le dichlorométhane suivi d’hydrolyse ménagée, est une autre possibilité à contrôler. La liaison C$1'$–O est conservée : **14a donne la (−)-pestalotine et 14b la (+)-épipestalotine**.
+Il faut **débenzyler l’oxygène latéral** en conservant C3=C4. Sur chaque composé séparé, on peut réaliser l’hydrogénolyse sous $\mathrm{H_2}$ avec $\mathrm{Pd(OH)_2}$ sur charbon dans l’acétate d’éthyle, à température ambiante, comme dans la synthèse citée par le sujet. La liaison C1′–O et l’insaturation de la lactone sont conservées. **14a donne la (−)-pestalotine et 14b la (+)-épipestalotine**.
 
 ## Bilan
 

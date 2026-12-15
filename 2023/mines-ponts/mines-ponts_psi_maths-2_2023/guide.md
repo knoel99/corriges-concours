@@ -4,6 +4,8 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Deuxième épreuve de mathématiques du concours Mines-Ponts, filière PSI, session 2023 : **3 heures, calculatrice et tout dispositif électronique interdits**. Le problème comporte **22 questions en trois parties**, réunies par un thème unique : la **distance en variation totale** entre distributions de probabilités sur $\mathbb{N}$, appliquée au nombre de points fixes d'une permutation aléatoire.
@@ -14,9 +16,7 @@ Deuxième épreuve de mathématiques du concours Mines-Ponts, filière PSI, sess
 
 **Notions mobilisées** : dénombrement ; séries entières (produit de Cauchy, unicité des coefficients, rayon de convergence) ; séries numériques (série alternée, signe et majoration du reste) ; probabilités discrètes (Bernoulli, binomiale, Poisson ; espérance, variance ; fonction génératrice) ; interversion de sommes infinies (Tonelli, termes positifs).
 
-**Difficulté et gestion du temps** : la partie 1 est classique et très guidée (compter environ 1 h) ; la partie 2 demande de la rigueur sur les sommes infinies et sur le signe des restes d'une série alternée (environ 1 h 15) ; la partie 3 est plus astucieuse (Q15 : somme de coefficients binomiaux ; Q22 : masse de Dirac) pour environ 45 min. **Questions abordables à ne pas manquer** : Q1–Q7 (résultats courts, réutilisés ensuite), Q10–Q12 (calculs directs), Q16–Q17 (convolution), Q20–Q21 (théorème de Poisson).
-
-**Limite de la source** : le texte fourni est une extraction sans figures. Deux formules ont perdu des valeurs absolues à l'extraction (Q13 et Q18) ; les corrigés rétablissent la forme exacte, déductible du reste de l'énoncé (voir la revue).
+**Difficulté et gestion du temps** : la partie 1 est classique et très guidée (compter environ 1 h) ; la partie 2 demande de la rigueur sur les sommes infinies et sur le signe des restes d'une série alternée (environ 1 h 15, avec une somme de coefficients binomiaux en Q15) ; la partie 3 est plus astucieuse (masse de Dirac en Q22) pour environ 45 min. **Questions abordables à ne pas manquer** : Q1–Q7 (résultats courts, réutilisés ensuite), Q10–Q12 (calculs directs), Q16–Q17 (convolution), Q20–Q21 (théorème de Poisson).
 
 ## Partie 1 — Nombre de points fixes d'une permutation
 
@@ -34,7 +34,7 @@ Une permutation $\sigma$ de $[[1,n]]$ est déterminée par le $n$-uplet ordonné
 
 $$\boxed{|S_n| = n!}$$
 
-Le nombre $d_n$ de dérangements vérifie $0 \le d_n \le n!$, donc $|a_n| = \frac{d_n}{n!} \le 1$. La série entière converge absolument pour $|x|<1$ par comparaison à $\sum |x|^n$, d'où
+Le nombre $d_n$ de dérangements vérifie $0 \le d_n \le n!$, donc $0\le a_n = \frac{d_n}{n!} \le 1$. La série entière converge absolument pour $|x|<1$ par comparaison à $\sum |x|^n$, d'où
 
 $$\boxed{R \ge 1}$$
 
@@ -67,10 +67,10 @@ $$\boxed{P_n(X_n = k) = \frac{d_{n-k}}{k!\,(n-k)!}}$$
 > Calculer le produit de Cauchy $s(x)e^x$ ; au coefficient de $x^n$, faire apparaître $\sum_k \binom{n}{k}d_k$.
 
 > [!INDICATION]
-> Ce coefficient vaut $n!$ (Q2, après changement d'indice). Pour $R=1$ : utiliser la formule obtenue pour $s(x)$ et supposer $R>1$ pour aboutir à une contradiction.
+> Appliquer Q2 après changement d'indice, sans oublier le facteur $1/n!$ devant la somme binomiale. Si $R>1$, que peut-on dire de la continuité de $s$ en $1$ ?
 
 #### Solution
-Posons $a_n = \frac{d_n}{n!}$. Le coefficient de $x^n$ dans $s(x)e^x$ est
+Posons $a_n = \frac{d_n}{n!}$. Les séries de $s(x)$ et de $e^x$ convergent absolument pour $|x|<1$ (Q1). Par produit de Cauchy, le coefficient de $x^n$ dans $s(x)e^x$ est
 
 $$
 \begin{aligned}
@@ -80,16 +80,16 @@ $$
 \end{aligned}
 $$
 
-(car $\sum_{k=0}^{n}\binom{n}{k}d_k = n!$ d'après Q2). Donc $s(x)e^x = \sum_{n\ge0}x^n = \frac{1}{1-x}$ pour $|x|<1$ :
+(car $\sum_{k=0}^{n}\binom{n}{k}d_k = n!$ par changement d'indice dans Q2 si $n\ge 1$, et puisque $d_0=1$ si $n=0$). Donc $s(x)e^x = \sum_{n\ge0}x^n = \frac{1}{1-x}$ pour $|x|<1$ :
 
 $$\boxed{\forall x \in ]-1,1[,\quad s(x)e^x = \frac{1}{1-x}}$$
 
-On en tire $s(x) = \frac{e^{-x}}{1-x}$ sur $]-1,1[$. Si $R>1$, $s$ serait développable en série entière au voisinage de $1$, donc bornée au voisinage de $1$ ; or $s(x) \to +\infty$ quand $x \to 1^-$. Contradiction, donc $R \le 1$, et avec Q1 :
+On en tire $s(x) = \frac{e^{-x}}{1-x}$ sur $]-1,1[$. Si $R>1$, $s$ serait continue en $1$, point intérieur de son intervalle de convergence, donc bornée au voisinage de $1$ ; or $s(x) \to +\infty$ quand $x \to 1^-$. Contradiction, donc $R \le 1$, et avec Q1 :
 
 $$\boxed{R = 1}$$
 
 > [!PIEGE]
-> Ne pas conclure $R=1$ seulement de $R\ge1$ : c'est la formule explicite $s(x)=e^{-x}/(1-x)$, qui a un pôle en $1$, qui donne $R\le1$.
+> Ne pas conclure $R=1$ seulement de $R\ge1$ : c'est la formule explicite $s(x)=e^{-x}/(1-x)$, qui tend vers $+\infty$ en $1^-$, qui donne $R\le1$.
 
 ### Q4
 > [!INDICATION]
@@ -139,10 +139,10 @@ $$\boxed{\forall k \in [[0,n]],\quad P_n(X_n=k) = \frac{1}{k!}\sum_{i=0}^{n-k}\f
 > Compter les permutations telles que $\sigma(i)=i$ (resp. $\sigma(i)=i$ et $\sigma(j)=j$) : il reste à permuter librement les autres éléments.
 
 > [!INDICATION]
-> $U_iU_j$ vaut $1$ exactement quand $U_i=U_j=1$ : c'est une indicatrice, donc une Bernoulli dont le paramètre est $P(U_i=1, U_j=1)$.
+> $U_iU_j$ vaut $1$ exactement quand $U_i=U_j=1$ : c'est une indicatrice, donc une Bernoulli dont le paramètre est $P_n(U_i=1, U_j=1)$.
 
 #### Solution
-Les permutations telles que $\sigma(i)=i$ s'identifient à $S_{n-1}$ :
+On convient que $S_0$ contient l'unique permutation de l'ensemble vide. Les permutations telles que $\sigma(i)=i$ s'identifient à $S_{n-1}$ :
 
 $$
 \begin{aligned}
@@ -165,11 +165,11 @@ $$
 $$\boxed{i \ne j \ \Longrightarrow\ U_iU_j \sim \mathcal{B}\!\left(\frac{1}{n(n-1)}\right)}$$
 
 > [!PIEGE]
-> $U_i$ et $U_j$ ne sont pas indépendantes : $E(U_iU_j) = \frac{1}{n(n-1)} \ne \frac{1}{n^2} = E(U_i)E(U_j)$. C'est ce qui fait toute la question Q7.
+> Pour $i\ne j$, $U_i$ et $U_j$ ne sont pas indépendantes : $E(U_iU_j) = \frac{1}{n(n-1)} \ne \frac{1}{n^2} = E(U_i)E(U_j)$. C'est ce qui fait toute la question Q7.
 
 ### Q7
 > [!INDICATION]
-> $X_n$ compte les points fixes, c'est la somme des $U_i$. L'espérance est linéaire (pas besoin d'indépendance).
+> Quelle est la contribution de chaque indice $i$ au nombre de points fixes ? L'espérance est linéaire (pas besoin d'indépendance).
 
 > [!INDICATION]
 > Pour la variance, développer $\left(\sum U_i\right)^2$ et utiliser $U_i^2 = U_i$ ainsi que Q6.
@@ -185,6 +185,10 @@ E(X_n) &= \sum_{i=1}^{n}\frac{1}{n} \\
 \end{aligned}
 $$
 
+$$\boxed{E(X_n) = 1}$$
+
+Si $n=1$, l'unique permutation fixe $1$, donc $X_1=1$ et $V(X_1)=0$. Pour $n\ge 2$, il y a $n(n-1)$ couples ordonnés $(i,j)$ avec $i\ne j$. Comme $U_i^2=U_i$, Q6 donne
+
 $$
 \begin{aligned}
 E(X_n^2) &= \sum_{i=1}^{n}E(U_i^2) + \sum_{i\ne j}E(U_iU_j) \\
@@ -193,13 +197,11 @@ E(X_n^2) &= \sum_{i=1}^{n}E(U_i^2) + \sum_{i\ne j}E(U_iU_j) \\
 \end{aligned}
 $$
 
-$$\boxed{E(X_n) = 1}$$
+Pour $n\ge 2$, on trouve donc
 
-et, comme $E(X_n^2) = 2$ :
+$$V(X_n) = E(X_n^2) - E(X_n)^2 = 2-1.$$
 
-$$\boxed{V(X_n) = E(X_n^2) - E(X_n)^2}$$
-
-$$\boxed{V(X_n) = 1}$$
+$$\boxed{V(X_n)=\begin{cases}0 & \text{si } n=1,\\ 1 & \text{si } n\ge 2.\end{cases}}$$
 
 > [!METHODE]
 > Technique des indicatrices : $E(X_n)=\sum E(U_i)$ sans hypothèse d'indépendance ; pour la variance, il faut les produits deux à deux (Q6).
@@ -233,7 +235,7 @@ $$\boxed{Y \sim \mathcal{P}(1)}$$
 > Écrire $G_{X_n}(s) = \sum_k s^k P_n(X_n=k)$ et introduire la formule de Q5.
 
 > [!INDICATION]
-> Pour la limite : convergence simple de chaque terme (Q8), puis justifier l'interversion limite/somme par une domination : les sommes partielles de la série alternée $\sum (-1)^i/i!$ sont bornées par $1$, donc $|s^k P_n(X_n=k)| \le |s|^k/k!$ (théorème de Tannery).
+> Pour $s$ fixé, majorer $|s^k P_n(X_n=k)|$ à l'aide de Q1 et Q2. Couper la somme à un rang $K$ et utiliser Q8 sur les premiers termes. Comment contrôler le reste indépendamment de $n$ ?
 
 #### Solution
 
@@ -241,7 +243,17 @@ $$G_{X_n}(s) = \sum_{k=0}^{n}s^k P_n(X_n=k)$$
 
 $$\boxed{G_{X_n}(s) = \sum_{k=0}^{n}\frac{s^k}{k!}\sum_{i=0}^{n-k}\frac{(-1)^i}{i!}}$$
 
-Pour $s \in \mathbb{R}$ fixé, $|s^k P_n(X_n=k)| \le \frac{|s|^k}{k!}$ et $\sum \frac{|s|^k}{k!} < +\infty$ : par convergence dominée (Tannery),
+Pour $s \in \mathbb{R}$ fixé, Q1 et Q2 donnent $|s^k P_n(X_n=k)| \le |s|^k/k!$ pour $k\le n$. La série de ces majorants converge, de somme $e^{|s|}$.
+
+Pour justifier le passage à la limite, fixons un entier $K\ge 0$. Comme $P_n(X_n=k)=0$ pour $k>n$ et $y_k=e^{-1}/k!$, on a
+
+$$
+\left|G_{X_n}(s)-\sum_{k\ge0}y_k s^k\right|
+\le \sum_{k=0}^{K}|s|^k\left|P_n(X_n=k)-y_k\right|
++2\sum_{k>K}\frac{|s|^k}{k!}.
+$$
+
+On peut rendre le second terme arbitrairement petit en choisissant $K$ assez grand, puis le premier en faisant tendre $n$ vers l'infini à $K$ fixé (Q8). Ainsi
 
 $$
 \begin{aligned}
@@ -259,13 +271,13 @@ $$\boxed{\forall s\in\mathbb{R},\quad \lim_{n\to+\infty}G_{X_n}(s) = G_Y(s)}$$
 
 **Dérangements.** Le nombre $d_n$ de permutations de $[[1,n]]$ sans point fixe vérifie la formule explicite (obtenue ici par les séries entières, Q3–Q4) :
 $$d_n = n!\sum_{i=0}^{n}\frac{(-1)^i}{i!}$$
-C'est aussi la formule d'inclusion-exclusion appliquée aux événements « $i$ est fixé ». On en déduit $d_n \sim \frac{n!}{e}$.
+Comme la somme partielle tend vers $e^{-1}$, on en déduit $d_n \sim \frac{n!}{e}$.
 
-**Produit de Cauchy et unicité.** Si $\sum a_n x^n$ et $\sum b_n x^n$ ont un rayon $\ge 1$, leur produit a un rayon $\ge 1$ et $\sum_n \left(\sum_{k=0}^n a_k b_{n-k}\right)x^n$ pour $|x|<1$. Deux séries entières égales sur un intervalle ouvert non vide ont mêmes coefficients.
+**Produit de Cauchy et unicité.** Si $\sum a_n x^n$ et $\sum b_n x^n$ ont un rayon $\ge 1$, leur produit a un rayon $\ge 1$ et vaut $\sum_n \left(\sum_{k=0}^n a_k b_{n-k}\right)x^n$ pour $|x|<1$. Deux séries entières égales sur un voisinage de $0$ ont les mêmes coefficients.
 
 **Série alternée.** Pour $\sum (-1)^i u_i$ avec $u_i \ge 0$ décroissant vers $0$ : la série converge, les sommes partielles encadrent la somme, et la queue $\sum_{i\ge m}(-1)^i u_i$ est du signe de $(-1)^m u_m$ et majorée par $u_m$ en valeur absolue. C'est ce qui fera le signe de Q13.
 
-**Convergence vers la loi de Poisson $\mathcal{P}(1)$.** Q8 donne la convergence des probabilités ponctuelles ; Q9 la convergence des fonctions génératrices. Remarquer la cohérence : $E(X_n) = V(X_n) = 1$ (Q7), moyenne et variance de $\mathcal{P}(1)$.
+**Convergence vers la loi de Poisson $\mathcal{P}(1)$.** Q8 donne la convergence des probabilités ponctuelles ; Q9 la convergence des fonctions génératrices. Remarquer la cohérence : pour $n\ge 2$, $E(X_n) = V(X_n) = 1$ (Q7), moyenne et variance de $\mathcal{P}(1)$.
 
 ## Partie 2 — Convergence en variation totale
 
@@ -295,7 +307,7 @@ $d_{VT}(x,y)=0$ entraîne $x(k)=y(k)$ pour tout $k$, donc $x=y$ ; réciproquemen
 
 $$\boxed{d_{VT}(x,y)=0 \iff x=y}$$
 
-Symétrie :
+La symétrie découle de $|x(k)-y(k)|=|y(k)-x(k)|$ pour tout $k$.
 
 $$\boxed{d_{VT}(y,x)=d_{VT}(x,y)}$$
 
@@ -332,9 +344,10 @@ $$\boxed{d_{VT}(p_X,p_Y) = |\lambda-\mu|}$$
 > Écrire $2d_{VT}(p_X,\pi_\lambda)$ comme somme des écarts en $k=0$, $k=1$, et la queue $k\ge2$. Déterminer les signes : comparer $e^{-\lambda}$ à $1-\lambda$ et à $1$. La queue de Poisson vaut $1-e^{-\lambda}(1+\lambda)$.
 
 > [!INDICATION]
-> Pour la minoration par $\lambda^2$ : utiliser $e^{-\lambda} \ge 1-\lambda$.
+> Pour la majoration par $\lambda^2$ : utiliser $e^{-\lambda} \ge 1-\lambda$.
 
 #### Solution
+Pour $0<\lambda<1$, on a $1-\lambda\le e^{-\lambda}<1$. Ainsi $p_X(0)\le\pi_\lambda(0)$ et $p_X(1)>\pi_\lambda(1)$. Pour $k\ge 2$, seule la loi de Poisson a une masse non nulle. On obtient
 
 $$2d_{VT}(p_X,\pi_\lambda) = \bigl(e^{-\lambda}-(1-\lambda)\bigr) + \lambda(1-e^{-\lambda}) + \bigl(1-e^{-\lambda}-\lambda e^{-\lambda}\bigr)$$
 
@@ -352,10 +365,10 @@ $$\boxed{d_{VT}(p_X,\pi_\lambda) \le \lambda^2}$$
 > Exprimer $p_{X_n}(k)-\pi_1(k)$ avec Q5 et la somme $e^{-1}$ de la série alternée : faire apparaître la queue $S_{n-k+1} = \sum_{i\ge n-k+1}(-1)^i/i!$.
 
 > [!INDICATION]
-> Attention au signe : la queue d'une série alternée est du signe de son premier terme, donc sa valeur absolue vaut $(-1)^{n-k+1}S_{n-k+1}$. Pour $k>n$, $p_{X_n}(k)=0$ et l'écart vaut $\pi_1(k)=e^{-1}/k!$. Sommer.
+> Attention au signe : ici les valeurs absolues des termes décroissent vers $0$, donc la queue est du signe de son premier terme. Sa valeur absolue vaut $(-1)^{n-k+1}S_{n-k+1}$. Pour $k>n$, $p_{X_n}(k)=0$ et l'écart vaut $\pi_1(k)=e^{-1}/k!$. Sommer.
 
 #### Solution
-Avec $a_m = \sum_{i=0}^m \frac{(-1)^i}{i!}$ et $S_m = e^{-1}-a_{m-1}$, pour $0\le k\le n$ :
+Posons $a_m = \sum_{i=0}^m \frac{(-1)^i}{i!}$ et, pour $m\ge 1$, $S_m = e^{-1}-a_{m-1}$. Pour $0\le k\le n$, Q5 donne
 
 $$
 \begin{aligned}
@@ -364,7 +377,7 @@ p_{X_n}(k)-\pi_1(k) &= \frac{a_{n-k}-e^{-1}}{k!} \\
 \end{aligned}
 $$
 
-La queue $S_m$ de la série alternée est du signe de $(-1)^m$ et $|S_m|\le 1/m!$, donc
+Comme $1/i!$ décroît vers $0$, la queue $S_m$ de la série alternée est du signe de $(-1)^m$ et $|S_m|\le 1/m!$, donc
 
 $$
 \begin{aligned}
@@ -378,7 +391,7 @@ et pour $k\ge n+1$ : $\left|p_{X_n}(k)-\pi_1(k)\right| = \frac{e^{-1}}{k!}$. En 
 $$\boxed{2d_{VT}(p_{X_n},\pi_1) = \sum_{k=0}^{n}\frac{1}{k!}\left|\sum_{i=n-k+1}^{+\infty}\frac{(-1)^i}{i!}\right| + e^{-1}\sum_{k=n+1}^{+\infty}\frac{1}{k!}}$$
 
 > [!PIEGE]
-> Sans la valeur absolue, l'identité est fausse (vérifié pour $n=1$ : $2d_{VT}(\delta_1,\pi_1) = 2-2e^{-1}$). Dans l'extraction du sujet, la barre de valeur absolue et le facteur $e^{-1}$ de la queue ont disparu ; la relation correcte est celle ci-dessus (voir la revue).
+> Sans la valeur absolue, l'identité est fausse. Pour $n=1$, $X_1=1$ presque sûrement et $2d_{VT}(p_{X_1},\pi_1) = 2-2e^{-1}$, alors que le membre de droite sans les barres vaut $0$.
 
 ### Q14
 > [!INDICATION]
@@ -401,12 +414,13 @@ $$\boxed{r_n \sim \frac{1}{(n+1)!}}$$
 
 ### Q15
 > [!INDICATION]
-> Majorer chaque queue alternée de Q13 par son premier terme : $|S_{n-k+1}| \le \frac{1}{(n-k+1)!}$.
+> Majorer la valeur absolue de chaque reste alterné de Q13 par celle de son premier terme : $|S_{n-k+1}| \le \frac{1}{(n-k+1)!}$.
 
 > [!INDICATION]
 > Poser $j=n-k$ et reconnaître $\frac{1}{(n-j)!(j+1)!} = \frac{1}{(n+1)!}\binom{n+1}{j+1}$ ; sommer les coefficients binomiaux avec la formule du binôme. La queue $e^{-1}r_n$ est négligeable devant $\frac{2^n}{(n+1)!}$.
 
 #### Solution
+D'après la majoration du reste alterné établie en Q13, puis en posant $j=n-k$, on obtient
 
 $$
 \begin{aligned}
@@ -431,11 +445,11 @@ En particulier $d_{VT}(p_{X_n},\pi_1) \to 0$.
 
 #### Compléments de cours — Partie 2
 
-**Distance en variation totale.** Pour deux distributions $x,y$ sur $\mathbb{N}$, $d_{VT}(x,y) = \frac12\sum_k |x(k)-y(k)|$ est une distance, à valeurs dans $[0,1]$. Comme $\sum x(k) = \sum y(k) = 1$, on a aussi $d_{VT}(x,y) = \sum_{x(k)>y(k)}(x(k)-y(k))$ : seule compte la masse « en excès ». Interprétation (hors preuve ici) : c'est la probabilité que deux variables optimalement couplées diffèrent.
+**Distance en variation totale.** Pour deux distributions $x,y$ sur $\mathbb{N}$, $d_{VT}(x,y) = \frac12\sum_k |x(k)-y(k)|$ est une distance, à valeurs dans $[0,1]$. Comme $\sum x(k) = \sum y(k) = 1$, on a aussi $d_{VT}(x,y) = \sum_{x(k)>y(k)}(x(k)-y(k))$ : seule compte la masse « en excès ».
 
 **Série alternée et queue de factorielle.** Pour $r_n = \sum_{k\ge n+1}\frac{1}{k!}$, l'encadrement $\frac{1}{(n+1)!} \le r_n \le \frac{1}{(n+1)!}\cdot\frac{n+2}{n+1}$ donne $r_n \sim \frac{1}{(n+1)!}$.
 
-**De Q13 à Q15.** L'identité de Q13 exprime $2d_{VT}$ comme une somme de queues de série alternée (termes $k\le n$) plus la queue de Poisson (termes $k>n$). Les majorations de Q14–Q15 montrent que tout se concentre sur $\frac{1}{k!(n-k+1)!}$, dont la somme fait intervenir $2^{n+1}$ — d'où la vitesse $O(2^n/(n+1)!)$, bien meilleure qu'une simple convergence vers $0$.
+**De Q13 à Q15.** L'identité de Q13 exprime $2d_{VT}$ comme une somme de valeurs absolues de restes alternés pondérées par $1/k!$ (termes $k\le n$) plus la queue de Poisson (termes $k>n$). Les majorations de Q14–Q15 montrent que tout se concentre sur $\frac{1}{k!(n-k+1)!}$, dont la somme fait intervenir $2^{n+1}$ — d'où la vitesse $O(2^n/(n+1)!)$, bien meilleure qu'une simple convergence vers $0$.
 
 ## Partie 3 — Autres estimations de distances en variation totale
 
@@ -446,6 +460,7 @@ Cette partie généralise : la convolution de distributions, l'inégalité de so
 > Positivité claire. Pour la somme : développer $\sum_k (x*y)(k)$, poser $j = k-i$ et réarranger (termes positifs, Tonelli) ; faire le produit des deux sommes.
 
 #### Solution
+Chaque $(x*y)(k)$ est positif ou nul, car les produits $x(i)y(k-i)$ le sont. On peut donc sommer par paquets, d'abord selon $k=i+j$, puis selon $i$.
 
 $$
 \begin{aligned}
@@ -463,6 +478,7 @@ $$\boxed{x*y \in D_N}$$
 > Écrire $P(X+Y=k)$ en partitionnant selon la valeur de $X$ (ou de $Y$) ; utiliser l'indépendance pour factoriser.
 
 #### Solution
+Les événements $\{X=i,Y=j\}$ avec $i+j=k$ sont deux à deux disjoints et leur réunion est $\{X+Y=k\}$. Par indépendance de $X$ et $Y$, on obtient
 
 $$
 \begin{aligned}
@@ -484,6 +500,8 @@ $$\boxed{p_{X+Y} = p_X * p_Y}$$
 
 $$(x*y)(k)-(u*v)(k) = \sum_{i+j=k}y(j)(x(i)-u(i)) + \sum_{i+j=k}u(i)(y(j)-v(j))$$
 
+Comme $y(j)$ et $u(i)$ sont positifs ou nuls, l'inégalité triangulaire donne
+
 $$\boxed{\left|(x*y)(k)-(u*v)(k)\right| \le \sum_{i+j=k}y(j)|x(i)-u(i)| + \sum_{i+j=k}u(i)|y(j)-v(j)|}$$
 
 ### Q19
@@ -491,6 +509,7 @@ $$\boxed{\left|(x*y)(k)-(u*v)(k)\right| \le \sum_{i+j=k}y(j)|x(i)-u(i)| + \sum_{
 > Sommer l'inégalité de Q18 sur tous les $k$, réarranger (Tonelli) : chaque $|x(i)-u(i)|$ est multiplié par $\sum_j y(j) = 1$, et chaque $|y(j)-v(j)|$ par $\sum_i u(i) = 1$.
 
 #### Solution
+On somme l'inégalité de Q18 sur $k\ge 0$. Les termes des deux sommes majorantes sont positifs ou nuls, ce qui autorise leur regroupement selon $i$ pour la première et selon $j$ pour la seconde.
 
 $$2d_{VT}(x*y,u*v) \le \sum_{i\ge0}|x(i)-u(i)|\sum_{j\ge0}y(j) + \sum_{j\ge0}|y(j)-v(j)|\sum_{i\ge0}u(i)$$
 
@@ -503,21 +522,21 @@ $$\boxed{d_{VT}(x*y,u*v) \le d_{VT}(x,u) + d_{VT}(y,v)}$$
 
 ### Q20
 > [!INDICATION]
-> Écrire $U$ comme somme de $n$ variables de Bernoulli i.i.d. ; par Q17, $p_U$ est la convolution $n$-ième des $p_{U_i}$.
+> Reconnaître la loi de $U$ comme celle d'une somme de $n$ variables de Bernoulli indépendantes de même paramètre. Utiliser Q17 pour exprimer $p_U$ par convolution.
 
 > [!INDICATION]
 > Montrer que $\pi_\lambda * \pi_\mu = \pi_{\lambda+\mu}$ (formule du binôme), donc $\pi_{n\lambda} = \pi_\lambda^{*n}$. Appliquer Q19 en cascade, puis Q12.
 
 #### Solution
-Avec $U = U_1+\dots+U_n$, $U_i$ i.i.d. $\mathcal{B}(\lambda)$ :
+Soient $Z_1,\ldots,Z_n$ des variables indépendantes de loi $\mathcal{B}(\lambda)$. Leur somme suit la même loi binomiale que $U$. En appliquant Q17 de proche en proche pour la première égalité et la formule du binôme pour la seconde, on obtient
 
-$$p_U = p_{U_1} * \cdots * p_{U_n}, \qquad \pi_{n\lambda} = \pi_\lambda * \cdots * \pi_\lambda$$
+$$p_U = p_{Z_1} * \cdots * p_{Z_n}, \qquad \pi_{n\lambda} = \pi_\lambda * \cdots * \pi_\lambda$$
 
-(car $\pi_\lambda*\pi_\mu = \pi_{\lambda+\mu}$ : $\sum_{i=0}^k \frac{e^{-\lambda}\lambda^i}{i!}\frac{e^{-\mu}\mu^{k-i}}{(k-i)!} = \frac{e^{-(\lambda+\mu)}(\lambda+\mu)^k}{k!}$). Par Q19 en récurrence :
+(car, pour tous $\lambda,\mu>0$, $\pi_\lambda*\pi_\mu = \pi_{\lambda+\mu}$ : $\sum_{i=0}^k \frac{e^{-\lambda}\lambda^i}{i!}\frac{e^{-\mu}\mu^{k-i}}{(k-i)!} = \frac{e^{-(\lambda+\mu)}(\lambda+\mu)^k}{k!}$). On applique Q19 par récurrence, puis Q12 à chaque facteur.
 
 $$
 \begin{aligned}
-d_{VT}(p_U,\pi_{n\lambda}) &\le \sum_{i=1}^{n}d_{VT}(p_{U_i},\pi_\lambda) \\
+d_{VT}(p_U,\pi_{n\lambda}) &\le \sum_{i=1}^{n}d_{VT}(p_{Z_i},\pi_\lambda) \\
 &\le n\lambda^2
 \end{aligned}
 $$
@@ -532,6 +551,7 @@ $$\boxed{d_{VT}(p_U,\pi_{n\lambda}) \le n\lambda^2}$$
 > Passer de la convergence en variation totale à la convergence des masses ponctuelles : $|p_{B_n}(k)-\pi_\alpha(k)| \le 2d_{VT}(p_{B_n},\pi_\alpha)$.
 
 #### Solution
+Comme $n$ est entier et $n>\lfloor\alpha\rfloor$, on a $n>\alpha$. On peut donc appliquer Q20 avec $\lambda=\alpha/n\in\,]0,1[$.
 
 $$
 \begin{aligned}
@@ -555,13 +575,13 @@ $$\boxed{\forall k\in\mathbb{N},\quad \lim_{n\to+\infty}P(B_n=k) = e^{-\alpha}\f
 
 ### Q22
 > [!INDICATION]
-> Par symétrie, supposer $\beta > \alpha$ et poser $h = \beta-\alpha$. Écrire $\pi_\beta = \pi_\alpha * \pi_h$.
+> Écarter le cas $\alpha=\beta$, puis supposer par symétrie $\beta > \alpha$ et poser $h = \beta-\alpha$. Écrire $\pi_\beta = \pi_\alpha * \pi_h$.
 
 > [!INDICATION]
 > Appliquer Q19 à $(\pi_\alpha, \delta_0, \pi_\alpha, \pi_h)$ où $\delta_0$ est la masse de Dirac en $0$ (élément neutre de $*$) : il reste à calculer $d_{VT}(\delta_0,\pi_h)$, puis conclure avec $e^{-h} \ge 1-h$.
 
 #### Solution
-Avec $\delta_0 \in D_N$ (loi de la variable constante $0$) :
+Si $\alpha=\beta$, la distance est nulle. Sinon, par symétrie, on peut supposer $\beta>\alpha$. Posons $h=\beta-\alpha>0$. D'après Q20, $\pi_\beta=\pi_\alpha*\pi_h$. Comme la loi $\delta_0$ de la variable constante $0$ vérifie $\pi_\alpha*\delta_0=\pi_\alpha$, Q19 donne
 
 $$
 \begin{aligned}
@@ -595,21 +615,19 @@ $$\boxed{d_{VT}(\pi_\alpha,\pi_\beta) \le 1-e^{-|\beta-\alpha|} \le |\beta-\alph
 
 **Théorème de Poisson (loi des événements rares).** Q20–Q21 : $d_{VT}(\mathcal{B}(n,\lambda),\pi_{n\lambda}) \le n\lambda^2$, donc pour $\lambda = \alpha/n$, $d_{VT}(\mathcal{B}(n,\alpha/n),\pi_\alpha) \le \alpha^2/n \to 0$, ce qui entraîne la convergence ponctuelle $P(B_n=k) \to e^{-\alpha}\alpha^k/k!$. La borne $n\lambda^2$ est le « coût » de la comparaison Bernoulli/Poisson (Q12), accumulé sur $n$ facteurs indépendants.
 
-**Continuité de $\lambda \mapsto \pi_\lambda$.** Q22 : $d_{VT}(\pi_\alpha,\pi_\beta) \le |\beta-\alpha|$ — la famille de Poisson est 1-lipschitzienne en variation totale, via la décomposition $\pi_\beta = \pi_\alpha * \pi_{\beta-\alpha}$ et la masse de Dirac.
+**Continuité de $\lambda \mapsto \pi_\lambda$.** Q22 : $d_{VT}(\pi_\alpha,\pi_\beta) \le |\beta-\alpha|$ — la famille de Poisson est 1-lipschitzienne en variation totale. Pour $\beta>\alpha$, on utilise la décomposition $\pi_\beta = \pi_\alpha * \pi_{\beta-\alpha}$ et la masse de Dirac en $0$.
 
 ## Bilan
 
 **Méthodes à retenir** :
 
 - Partitionner les permutations selon leurs points fixes : $\binom{n}{k}d_{n-k}$ (Q2), d'où $s(x) = \frac{e^{-x}}{1-x}$, $R=1$ (Q3) et $\frac{d_n}{n!} = \sum_{i=0}^n \frac{(-1)^i}{i!}$ (Q4, produit de Cauchy + unicité des coefficients).
-- Variables indicatrices $U_i$ : loi de Bernoulli, produit deux à deux (Q6), puis $X_n = \sum U_i$, $E(X_n)=V(X_n)=1$ (Q7).
-- Série alternée : la queue est du signe de son premier terme et majorée par sa valeur absolue — penser à la valeur absolue dans Q13 ; Tannery (convergence dominée pour les séries) en Q9.
+- Variables indicatrices $U_i$ : loi de Bernoulli, produit deux à deux (Q6), puis $X_n = \sum U_i$, $E(X_n)=1$, $V(X_1)=0$ et $V(X_n)=1$ pour $n\ge 2$ (Q7).
+- Série alternée : si les termes décroissent en valeur absolue vers $0$, le reste est du signe du premier terme omis et sa valeur absolue est majorée par celle de ce terme — penser à la valeur absolue dans Q13 ; contrôle uniforme du reste en Q9.
 - $d_{VT}$ est une distance sur $D_N$ à valeurs dans $[0,1]$ (Q10) ; $d_{VT}(\mathcal{B}(\lambda),\mathcal{B}(\mu)) = |\lambda-\mu|$ (Q11) ; $d_{VT}(\mathcal{B}(\lambda),\pi_\lambda) = \lambda(1-e^{-\lambda}) \le \lambda^2$ (Q12).
 - Queue de factorielle : $r_n \sim \frac{1}{(n+1)!}$ (Q14) ; somme des $\frac{1}{k!(n-k+1)!}$ = $\frac{2^{n+1}-1}{(n+1)!}$ par les coefficients binomiaux (Q15), d'où $d_{VT}(p_{X_n},\pi_1) = O(2^n/(n+1)!) \to 0$.
-- Convolution : $x*y \in D_N$ (Q16), $p_{X+Y} = p_X*p_Y$ (Q17), sous-additivité (Q19), théorème de Poisson $d_{VT}(\mathcal{B}(n,\lambda),\pi_{n\lambda}) \le n\lambda^2$ (Q20) et $\mathcal{B}(n,\alpha/n) \to \mathcal{P}(\alpha)$ (Q21) ; continuité $d_{VT}(\pi_\alpha,\pi_\beta) \le |\beta-\alpha|$ par la masse de Dirac (Q22).
+- Convolution : $x*y \in D_N$ (Q16), $p_{X+Y} = p_X*p_Y$ si $X$ et $Y$ sont indépendantes (Q17), sous-additivité (Q19), théorème de Poisson $d_{VT}(\mathcal{B}(n,\lambda),\pi_{n\lambda}) \le n\lambda^2$ (Q20) et $\mathcal{B}(n,\alpha/n) \to \mathcal{P}(\alpha)$ (Q21) ; continuité $d_{VT}(\pi_\alpha,\pi_\beta) \le |\beta-\alpha|$ par la masse de Dirac (Q22).
 
-**Pré-requis à revoir** : produit de Cauchy et rayon d'une série entière ; série alternée (signe et reste) ; espérance/variance d'une somme de variables (indicatrices) ; fonctions génératrices et théorème de Tannery ; manipulation des sommes infinies à termes positifs (Tonelli) ; lois usuelles discrètes et stabilité de la Poisson par somme.
+**Pré-requis à revoir** : produit de Cauchy et rayon d'une série entière ; série alternée (signe et reste) ; espérance/variance d'une somme de variables (indicatrices) ; fonctions génératrices et contrôle uniforme des restes ; manipulation des sommes infinies à termes positifs (Tonelli) ; lois usuelles discrètes et stabilité de la loi de Poisson par somme de variables indépendantes.
 
-**Questions classiques transposables à d'autres sujets** : Q2 (dénombrement par points fixes), Q4 (formule des dérangements), Q7 (indicatrices), Q9 (convergence de fonctions génératrices par Tannery), Q12 (distance Bernoulli/Poisson), Q14 (équivalent d'une queue de série), Q19 (sous-additivité de la variation totale), Q20–Q21 (théorème de Poisson), Q22 (lipschitzianité de la Poisson).
-
-**Limites** : le sujet fourni est un texte sans figures ; les seules pertes d'extraction (valeurs absolues en Q13 et Q18) ont été rétablies par le calcul et sont signalées dans la revue.
+**Questions classiques transposables à d'autres sujets** : Q2 (dénombrement par points fixes), Q4 (formule des dérangements), Q7 (indicatrices), Q9 (convergence de fonctions génératrices par majoration des restes), Q12 (distance Bernoulli/Poisson), Q14 (équivalent d'une queue de série), Q19 (sous-additivité de la variation totale), Q20–Q21 (théorème de Poisson), Q22 (lipschitzianité de la Poisson).

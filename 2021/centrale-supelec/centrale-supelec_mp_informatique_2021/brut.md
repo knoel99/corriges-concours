@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-**Arbres couvrants et pavages** — Épreuve de 4 heures, en Caml. Les parties I et II traitent des représentations des graphes et de la reconnaissance des arbres. La partie III construit un arbre couvrant aléatoire par l'algorithme de Wilson. Les parties IV et V le transforment en pavage par des dominos, à l'aide du dual du quadrillage. Les dessins des Q21 et Q22 ne sont que partiellement exploitables dans l'extraction fournie.
+**Arbres couvrants et pavages** — Épreuve de 4 heures, en Caml. Les parties I et II traitent des représentations des graphes et de la reconnaissance des arbres. La partie III construit un arbre couvrant aléatoire par l'algorithme de Wilson. Les parties IV et V le transforment en pavage par des dominos, à l'aide du dual du quadrillage.
 
 ## Partie I — Quelques fonctions auxiliaires
 
@@ -43,7 +45,9 @@ Il y a $n$ listes à convertir et la somme de leurs longueurs vaut $2m$. La comp
 ### Q4
 #### Solution
 
-Soient $x$ la colonne de $s$ et $y$ sa ligne, à partir de zéro. Une arête verticale est à la position $y$ dans le bloc de la colonne $x$. Une arête horizontale est à la position $x$ dans le bloc de la ligne $y$, après toutes les verticales.
+Soient $x$ la colonne de $s$ et $y$ sa ligne, à partir de zéro.
+
+Une arête verticale est à la position $y$ dans le bloc de la colonne $x$. Une arête horizontale est à la position $x$ dans le bloc de la ligne $y$, après toutes les verticales.
 
 ```ocaml
 let rang (p, q) (s, t) =
@@ -103,7 +107,9 @@ L'ensemble des longueurs des chemins de $s$ à $t$ est une partie non vide de $\
 ### Q9
 #### Solution
 
-Si les extrémités de $a_k$ étaient déjà reliées dans $G_k$, un plus court chemin entre elles, complété par $a_k$, formerait un cycle de $G$ : les arêtes du chemin sont distinctes et $a_k$ est nouvelle. Ainsi, chaque insertion fusionne deux composantes distinctes et fait baisser leur nombre d'une unité. Pour un arbre non vide, ce nombre passe de $n$ à $1$ en $m$ insertions. Donc
+Si les extrémités de $a_k$ étaient déjà reliées dans $G_k$, un plus court chemin entre elles, complété par $a_k$, formerait un cycle de $G$. Les arêtes du chemin sont distinctes et l'arête ajoutée est nouvelle.
+
+Ainsi, chaque insertion fusionne deux composantes distinctes et fait baisser leur nombre d'une unité. Pour un arbre non vide, ce nombre passe de $n$ à $1$ en $m$ insertions. Donc
 
 $$\boxed{m=n-1}$$
 
@@ -257,24 +263,36 @@ Chaque chemin simple ne rencontre l'ancien arbre qu'en son dernier sommet. Sa gr
 ### Q21
 #### Solution
 
-On prolonge chaque domino issu d'une case noire jusqu'à la case noire suivante, puis on oublie le sens. Les indications $(2,4):S$ et $(4,2):W$ donnent les arêtes $\{9,5\}$ et $\{6,5\}$. Les dominos gris indiqués occupent les blancs $(3,4)$ et $(6,1)$ ; les arêtes $\{9,10\}$ et $\{3,7\}$ sont donc exclues. Le sommet $3$ n'a plus que $2$ pour voisin possible : **$\{2,3\}$ appartient aussi à l'arbre**.
+Dans la figure 7, on prolonge chaque domino issu d'une case noire jusqu'à la case noire suivante, puis on oublie le sens. Les indications $(2,4):S$ et $(4,2):W$ donnent par exemple les arêtes $\{9,5\}$ et $\{6,5\}$.
 
-Tracé partiel (`--` et `|` : présentes ; `x` : absentes ; `?` : indéterminées) :
+Les dominos gris indiqués occupent les blancs $(3,4)$ et $(6,1)$. Les arêtes $\{9,10\}$ et $\{3,7\}$ sont donc exclues.
+
+Le sommet $3$ n'a plus que $2$ pour voisin possible. L'arête $\{2,3\}$ appartient donc aussi à l'arbre.
+
+On obtient **l'arbre non enraciné suivant**.
 
 ```text
- 8  ?  9  x 10  ? 11
- ?     |     ?     ?
- 4  ?  5 --  6  ?  7
- ?     ?     ?     x
- 0  ?  1  ?  2 --  3
+ 8     9    10 -- 11
+ |     |           |
+ 4 --  5 --  6 --  7
+ |           |
+ 0     1 --  2 --  3
 ```
-
-Les autres dominos de la figure 7 ne sont pas lisibles ; le dessin complet n'est pas déterminé par l'extraction.
 
 ### Q22
 #### Solution
 
-Enraciner $\mathcal T_2$ en $0$. Pour chaque sommet autre que $0$, placer un domino sur sa case noire et sur le blanc au milieu de l'arête menant à son père. Les blancs restants sont ceux de l'arbre dual complémentaire : orienter ses arêtes vers la face extérieure et placer pour chacune un domino de la case grise de l'enfant au blanc traversé. On obtient **11 dominos partant du noir et 6 du gris**. Les arêtes particulières de $\mathcal T_2$ ne sont pas visibles dans la figure 8 extraite : on ne peut pas préciser leurs placements.
+Enraciner $\mathcal T_2$ en $0$. La figure 8 donne le tableau des pères `[|-1; 0; 6; 2; 0; 1; 5; 3; 9; 10; 6; 10|]`. Pour chaque sommet autre que $0$, placer un domino sur sa case noire et sur le blanc au milieu de l'arête menant à son père.
+
+Les blancs restants sont ceux de l'arbre dual complémentaire. Orienter ses arêtes vers la face extérieure et placer pour chacune un domino de la case grise de l'enfant au blanc traversé. On obtient **11 dominos partant du noir et 6 du gris**. Dans le dessin ci-dessous, les lignes vont de haut en bas, deux lettres identiques forment un domino et le point indique le coin retiré.
+
+```text
+H H I I J K K
+O O P P J Q Q
+D L E F F N G
+D L E M B N G
+. A A M B C C
+```
 
 **IV.B — Calcul de l'arbre couvrant associé à un pavage**
 
@@ -360,7 +378,9 @@ Dans chaque face du quadrillage, relier le sommet dual aux milieux des côtés d
 ### Q29
 #### Solution
 
-D'un cycle, on extrait un cycle simple en prenant une sous-marche fermée de longueur positive minimale entre deux occurrences d'un sommet. Son tracé délimite un intérieur contenant au moins une face du quadrillage, et un extérieur contenant la face non bornée. Pour relier ces deux côtés, un chemin dual devrait franchir une arête du contour. Or toutes les arêtes du contour sont dans $B$, donc aucune de leurs duales n'est dans $B^*$. **Le graphe de $B^*$ n'est pas connexe.**
+D'un cycle, on extrait un cycle simple en prenant une sous-marche fermée de longueur positive minimale entre deux occurrences d'un sommet. Pour distinguer les deux côtés de ce contour polygonal, on compte modulo deux les intersections d'une demi-droite avec le contour. On fixe une direction non parallèle aux côtés et on décale légèrement la demi-droite si elle passe par un sommet. Quand son origine se déplace sans franchir le contour, la parité reste constante. En effet, au passage de la demi-droite sur un sommet, deux intersections apparaissent ou disparaissent ensemble, ou une seule passe d'un côté incident à l'autre. Quand l'origine traverse l'intérieur d'un côté, une seule intersection est ajoutée ou retirée.
+
+Les deux faces contiguës de part et d'autre d'une arête du contour ont donc des parités différentes. Pour les relier, un chemin dual devrait franchir une arête du contour. Or toutes les arêtes du contour sont dans $B$, donc aucune de leurs duales n'est dans $B^*$. **Le graphe de $B^*$ n'est pas connexe.**
 
 ### Q30
 #### Solution
@@ -369,7 +389,11 @@ Le décompte des sommets et des arêtes donne
 
 $$m=n+n^*-2.$$
 
-Si $B$ est un arbre couvrant, il est connexe. Par Q28 et l'argument de Q29 appliqué dans l'autre sens, $B^*$ est acyclique : un cycle dual séparerait des sommets du primal. Cela vaut aussi pour un cycle formé de deux arêtes parallèles distinctes. De plus $|B|=n-1$, d'où $|B^*|=n^*-1$. Par Q10, **$B^*$ est un arbre couvrant**. Réciproquement, si $B^*$ est un arbre couvrant, sa connexité interdit tout cycle de $B$ par Q29, et son nombre d'arêtes donne $|B|=n-1$. Donc **$B$ est un arbre couvrant**.
+Si $B$ est un arbre couvrant, il est connexe. Par Q28 et l'argument de Q29 appliqué au dessin dual, un cycle de $B^*$ séparerait des faces du dual, donc des sommets du primal. Les arêtes duales peuvent être tracées par des lignes polygonales. Deux arêtes parallèles distinctes forment elles aussi un contour simple.
+
+Ainsi $B^*$ est acyclique. De plus $|B|=n-1$, d'où $|B^*|=n^*-1$. Par Q10, **$B^*$ est un arbre couvrant**.
+
+Réciproquement, si $B^*$ est un arbre couvrant, sa connexité interdit tout cycle de $B$ par Q29, et son nombre d'arêtes donne $|B|=n-1$. Donc **$B$ est un arbre couvrant**.
 
 ### Q31
 #### Solution
@@ -387,7 +411,9 @@ let vers_couple parent =
 ### Q32
 #### Solution
 
-Initialiser les pères à `-2`, sauf celui de $r$ mis à `-1`. Faire un parcours en profondeur depuis $r$. Pour chaque voisin $t$ du sommet courant $s$, calculer le rang de l'arête, en ordonnant ses extrémités. Si elle appartient à $B$ et que $t$ n'est pas découvert, inscrire $s$ comme père de $t$ puis poursuivre depuis $t$. L'arbre étant connexe, le parcours l'atteint tout entier.
+Initialiser les pères à `-2`, sauf celui de $r$ mis à `-1`. Faire un parcours en profondeur depuis $r$. Pour chaque voisin $t$ du sommet courant $s$, calculer le rang de l'arête, en ordonnant ses extrémités.
+
+Si elle appartient à $B$ et que $t$ n'est pas découvert, inscrire $s$ comme père de $t$ puis poursuivre depuis $t$. L'arbre étant connexe, le parcours l'atteint tout entier.
 
 **Le parcours se transpose au dual, mais pas le calcul du rang à partir des deux sommets.** Des arêtes parallèles ont les mêmes extrémités. On peut associer aux incidences duales leur rang primal, ou construire d'abord les listes d'adjacence de l'arbre retenu en parcourant ses rangs vrais avec `blanc_faces`, puis parcourir cet arbre.
 
@@ -472,8 +498,13 @@ Le parcours **par rang** conserve le bon blanc, même lorsque plusieurs arêtes 
 
 Pour pouvoir tirer **tous les pavages du rectangle**, on peut utiliser le rejet.
 
-- Pour $2p$ colonnes et $2q-1$ lignes, tirer sur $E'_{p+1,q}$. Conserver les colonnes $1$ à $2p$ si aucun domino ne les relie à la colonne $0$ ; sinon recommencer. La colonne écartée est un segment de $2q-2$ cases, de pavage vertical unique.
-- Pour $2p$ colonnes et $2q$ lignes, tirer sur $E'_{p+1,q+1}$. Garder le rectangle des cases $x\geq 1$, $y\geq 1$, sous la même condition de non-franchissement de son bord. Le complément est constitué d'une colonne de $2q$ cases et d'une ligne de $2p$ cases, disjointes et séparées par le coin manquant. Leur pavage est unique.
+- Pour $2p$ colonnes et $2q-1$ lignes, tirer sur $E'_{p+1,q}$. Conserver les colonnes $1$ à $2p$ si aucun domino ne les relie à la colonne $0$. Sinon, recommencer.
+
+  La colonne écartée est un segment de $2q-2$ cases, de pavage vertical unique.
+
+- Pour $2p$ colonnes et $2q$ lignes, tirer sur $E'_{p+1,q+1}$. Garder le rectangle des cases $x\geq 1$, $y\geq 1$, sous la même condition de non-franchissement de son bord.
+
+  Le complément est constitué d'une colonne de $2q$ cases et d'une ligne de $2p$ cases, disjointes et séparées par le coin manquant. Leur pavage est unique.
 
 Chaque pavage voulu s'étend donc en exactement un pavage accepté. Celui-ci a une probabilité positive : Wilson peut suivre les pères de l'arbre prescrit à chaque marche. Les essais indépendants terminent presque sûrement, et **un tirage initial uniforme conserve l'uniformité après acceptation**.
 

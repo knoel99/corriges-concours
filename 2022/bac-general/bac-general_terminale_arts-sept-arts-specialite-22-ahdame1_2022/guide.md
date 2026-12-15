@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’histoire des arts du mercredi 11 mai 2022 dure 3 h 30. Le candidat vérifie les 15 pages du sujet, choisit une seule des trois options et indique son numéro sur sa copie. Calculatrice et dictionnaire sont interdits. Chaque option est traitée ici selon un plan possible. Le sujet 1 étudie des représentations et des regards, le sujet 2 les voyages d’artistes et le sujet 3 les relations entre conception et usages.
@@ -55,7 +57,7 @@ Le plan part du geste et des moyens qui le rendent perceptible, examine ensuite 
 
 ##### Solution
 
-- **I.1 — Vermeer et la concentration dans le travail manuel.** Dans *La Dentellière*, vers 1669-1670, l’inclinaison du visage guide l’œil vers les mains. La rencontre entre les fils qui pendent au premier plan et les fils tenus par les doigts met en évidence le contrôle du geste. Le fond sobre et le petit format invitent à s’attarder sur ce travail. L’attention de la femme à son ouvrage devient une qualité que la peinture fait partager au spectateur.
+- **I.1 — Vermeer et la concentration dans le travail manuel.** Dans *La Dentellière*, vers 1669-1670, l’inclinaison du visage guide l’œil vers les mains. Le flou des fils qui s’échappent du sac à couture bleu au premier plan contraste avec la netteté des fils que la dentellière maintient tendus. Ce contraste met en évidence la précision du geste. Le fond sobre et le petit format invitent à s’attarder sur ce travail. L’attention de la femme à son ouvrage devient une qualité que la peinture fait partager au spectateur.
 - **I.2 — Degas et la mobilité du corps dans l’intimité.** Dans *Après le bain, femme nue s’essuyant la nuque* (1895-1898), le dos et le bras levé construisent une posture de toilette. Le linge dissimule une partie de la tête et les touches de pastel lient le corps au jeu de couleurs de l’intérieur. Le nu est saisi en cours d’action. Le public est ainsi invité à regarder un instant intime.
 - *Transition.* L’activité suffit à capter l’attention dans les deux scènes. Dans d’autres œuvres, les objets et les relations entre les figures révèlent aussi les conditions matérielles dans lesquelles elles vivent.
 
@@ -69,7 +71,7 @@ Le plan part du geste et des moyens qui le rendent perceptible, examine ensuite 
 
 ##### Solution
 
-- **II.1 — Lange, un visage dans la Grande Dépression.** Dans *Migrant Mother* (1936), les enfants qui détournent la tête encadrent le visage de la mère, tandis que son regard hors champ donne une direction à l’image. Le contexte du travail documentaire sur la pauvreté rurale en Californie donne une signification sociale à le rapprochement des corps. Le détail de la main près de la bouche garde à la scène la singularité d’un instant.
+- **II.1 — Lange, un visage dans la Grande Dépression.** Dans *Migrant Mother* (1936), les enfants qui détournent la tête encadrent le visage de la mère, tandis que son regard hors champ donne une direction à l’image. Le contexte du travail documentaire sur la pauvreté rurale en Californie donne une signification sociale au rapprochement des corps. Le détail de la main près de la bouche garde à la scène la singularité d’un instant.
 - **II.2 — Hanson, le chariot et la société de consommation.** Dans *Supermarket Lady* (1969-1970), la sculpture de 166 cm de haut, les cheveux, les prothèses oculaires et le chariot font entrer dans l’espace d’exposition une figure proche de la présence réelle. Décrire la quantité et la place des emballages permet de passer de la scène des courses à la consommation de masse. Le regard hésite entre reconnaître une présence familière et assigner à cette femme un type social. Cette hésitation fait partie de l’interprétation.
 - *Transition.* L’image documentaire et la sculpture exposent des rapports sociaux. L’attachement exprimé dans la chanson offre une autre manière de donner une valeur publique à une expérience privée.
 
@@ -87,7 +89,7 @@ Le plan part du geste et des moyens qui le rendent perceptible, examine ensuite 
 ##### Solution
 
 - **III.1 — La langue familière et la valorisation du quotidien.** Dans la strophe reprise, les starlettes et les magazines servent de contraste au travail en usine à Créteil. Le meublé, l’entrepôt et Saint-Ouen ancrent la chanson dans une géographie sociale. Le narrateur rapproche la conversation du couple de la poésie de Verlaine et le sourire de son amie de celui de la Vierge, dans une langue familière dont « berges » donne un exemple.
-- **III.2 — L’affection comme manière particulière de représenter.** Jean Ferrat prête sa voix au narrateur du texte de Pierre Frachet. Le « on » rassemble le couple dans certaines scènes et « ma môme » marque la relation depuis laquelle la femme est présentée. Comparer cette adresse avec le regard hors champ de *Migrant Mother* ou avec la proximité du corps chez Degas permet de préciser l’effet de chaque médium. Le public accède à une expérience selon le point de vue que l’artiste a construit.
+- **III.2 — L’affection comme manière particulière de représenter.** Jean Ferrat prête sa voix au narrateur du texte de Pierre Frachet. Le « on » rassemble le couple dans certaines scènes et « ma môme » marque la relation depuis laquelle la femme est présentée. Comparer ce portrait à la troisième personne avec le regard hors champ de *Migrant Mother* ou avec la proximité du corps chez Degas permet de préciser l’effet de chaque médium. Le public accède à une expérience selon le point de vue que l’artiste a construit.
 - *Écoute.* L’extrait de 1 min 59 s manque aux fichiers locaux. Lors de la première audition prévue par le sujet, repérer les mots que la voix détache et le moment où la strophe initiale revient. À la deuxième, écouter les rapports de la voix avec l’accompagnement aux passages retenus. À la troisième, vérifier un détail précis de diction, d’accent ou de reprise avant de l’intégrer à l’argument. La strophe répétée, les pronoms et les lieux se vérifient déjà dans les paroles écrites.
 
 ### Références et exemples
@@ -129,9 +131,11 @@ L’art s’intéresse donc aux femmes ordinaires en donnant une valeur plastiqu
 
 ## Sujet 2 — Voyages d’artistes en Italie du XVIIe au XIXe siècle
 
+*Quels bénéfices les artistes envisagent-ils en entreprenant le voyage d’Italie ?*
+
 ### Présentation du sujet
 
-La dissertation s’appuie sur une question et une citation des *Essais* de Montaigne, livre I, chapitre 26, dans l’édition de 1595 citée par le sujet. Elle mobilise des références personnelles d’histoire des arts, avec des exemples susceptibles de couvrir les trois siècles. Il faut expliquer ce que les artistes peuvent attendre du déplacement et montrer, à partir de trajectoires ou d’œuvres datées, comment ces attentes prennent des formes diverses.
+La dissertation s’appuie sur une question et une citation de Montaigne tirée du chapitre « De l’institution des enfants » des *Essais*. Elle mobilise des références personnelles d’histoire des arts, avec des exemples susceptibles de couvrir les trois siècles. Il faut expliquer ce que les artistes peuvent attendre du déplacement et montrer, à partir de trajectoires ou d’œuvres datées, comment ces attentes prennent des formes diverses.
 
 ### Analyse du sujet
 
@@ -162,7 +166,7 @@ Cette formulation relie le temps de l’étude, les conditions de reconnaissance
 
 ### Plan détaillé
 
-Le plan met en relation trois bénéfices du voyage et fait dialoguer des cas de périodes différentes dans chaque mouvement. Les dates assurent la précision historique, tandis que les rapprochements montrent comment le voyage change de rôle selon les artistes et leurs conditions de travail.
+Le plan regroupe les exemples des trois siècles selon les bénéfices du voyage. Les dates assurent la précision historique, tandis que les rapprochements montrent comment le voyage change de rôle selon les artistes et leurs conditions de travail.
 
 #### Partie I — Accéder aux œuvres et apprendre par l’étude
 
@@ -171,7 +175,7 @@ Le plan met en relation trois bénéfices du voyage et fait dialoguer des cas de
 
 ##### Solution
 
-- **I.1 — L’étude sur place.** Les reproductions donnent accès aux motifs, tandis que le travail face aux œuvres et aux monuments permet d’observer échelle, matière, proportions et modalités d’exposition. Le dessin aide à prélever des éléments utiles. Il faut distinguer l’objet étudié du travail d’appropriation que l’artiste réalise à partir de lui.
+- **I.1 — L’étude sur place.** Les reproductions donnent accès aux motifs, tandis que le travail face aux œuvres et aux monuments permet d’observer échelle, matière, proportions et modalités d’exposition. Pour son envoi de 1809, Ingres copie sur toile, aux dimensions de l’original, le *Mercure* de Raphaël et de son atelier à la villa Farnésine de Rome. Il peut ainsi étudier les proportions de la figure à l’échelle de la fresque. Le dessin aide à prélever des éléments utiles. Il faut distinguer l’objet étudié du travail d’appropriation que l’artiste réalise à partir de lui.
 - **I.2 — Du modèle à la composition.** À Rome, Poussin, installé depuis 1624, règle les attitudes des figures autour du tombeau dans *Les Bergers d’Arcadie*, vers 1638-1640. Le geste du berger qui suit l’inscription rend sensible l’action de lire et la réflexion qu’elle déclenche. Dans la première version d’*Œdipe explique l’énigme du sphinx* (1808), réalisée à Rome, Ingres organise la confrontation par l’étude et le placement du corps d’Œdipe. Les deux œuvres montrent comment le travail sur les formes sert l’invention d’une scène.
 - *Transition.* Les bénéfices de l’étude dépendent de la possibilité de séjourner longtemps et de mettre ses œuvres en circulation.
 
@@ -185,7 +189,7 @@ Le plan met en relation trois bénéfices du voyage et fait dialoguer des cas de
 
 ##### Solution
 
-- **II.1 — Le séjour soutenu par une institution.** L’Académie de France à Rome est fondée en 1666. Son installation à la Villa Médicis date de 1803. La pension permet de prolonger le temps de formation et les envois rendent compte du travail. Distinguer chez David le séjour de pensionnaire à partir de 1775 du second séjour, durant lequel il peint *Le Serment des Horaces* pour le roi de France. La convergence des bras vers les épées organise l’image d’un engagement. Le Salon de 1785 à Paris donne à cette œuvre élaborée à Rome un lieu public de réception.
+- **II.1 — Le séjour soutenu par une institution.** L’Académie de France à Rome est fondée en 1666. Son installation à la Villa Médicis date de 1803. La pension permet de prolonger le temps de formation et les envois rendent compte du travail. Distinguer chez David le séjour de pensionnaire à partir de 1775 du second séjour, durant lequel il peint *Le Serment des Horaces* pour le roi de France. La convergence des bras vers les épées organise l’image d’un engagement. La commande précède le second départ. David obtient en 1784 l’autorisation de l’exécuter à Rome, où il expose le tableau dans son atelier avant le Salon parisien de 1785. Le choix du lieu de travail lui permet de toucher deux publics.
 - **II.2 — Les débouchés liés à la circulation des voyageurs.** Le Grand Tour, pratiqué notamment par les élites britanniques au XVIIIe siècle, crée un public pour les images des lieux parcourus. Dans les *Vedute di Roma*, publiées à partir de la fin des années 1740, Piranesi transforme les édifices de Rome, où il s’est établi, en vues gravées qui peuvent s’acheter et se transporter. La mise en scène des monuments dans les estampes produit une interprétation du lieu tout en alimentant un marché.
 - *Transition.* Le séjour forme une carrière et oriente certaines productions. Il peut aussi livrer des expériences que l’artiste réélabore à distance du voyage.
 
@@ -200,16 +204,16 @@ Le plan met en relation trois bénéfices du voyage et fait dialoguer des cas de
 ##### Solution
 
 - **III.1 — Turner transforme l’expérience visuelle des sites.** Les voyages du peintre en Italie, à partir de 1819, rendent possible une observation directe. Venise offre une relation singulière entre les monuments et l’eau. Dans *Venise, le pont des Soupirs* (1840), la lumière et l’atmosphère affectent la perception des formes. Le lieu observé devient matière à expérimenter le rendu de l’eau, des reflets et de la profondeur.
-- **III.2 — Berlioz transforme des impressions de voyage en parcours musical.** Le prix de Rome donne à Berlioz un cadre de séjour en 1831-1832. En 1834, après son retour, la marche de pèlerins et la sérénade d’*Harold en Italie* associent l’évocation de scènes à une construction musicale. Le retour du motif de l’alto solo relie les épisodes. La référence à Byron rappelle aussi que la mémoire du voyage se combine à d’autres ressources de l’artiste.
+- **III.2 — Berlioz transforme des impressions de voyage en parcours musical.** Berlioz ne souhaite guère quitter Paris, mais le prix de Rome qu’il obtient en 1830 l’oblige à séjourner en Italie en 1831-1832. Distinguer cette contrainte de départ du bénéfice créatif que le compositeur tire ensuite du séjour. En 1834, après son retour, la marche de pèlerins et la sérénade d’*Harold en Italie* associent l’évocation de scènes à une construction musicale. Le retour du motif de l’alto solo relie les épisodes. La référence à Byron rappelle aussi que la mémoire du voyage se combine à d’autres ressources de l’artiste.
 - *Aboutissement.* La formation et les relations de travail commencent sur place. Les œuvres permettent ensuite d’emporter et de recomposer cette expérience dans un autre lieu ou pour un autre public.
 
 ### Références et exemples
 
 | Référence | Repère chronologique et spatial | Ce qu’elle permet de montrer |
 | --- | --- | --- |
-| Michel de Montaigne, *Essais*, I, 26, « De l’institution des enfants » | Édition de 1595 citée par le sujet | Poser la rencontre et la mise à l’épreuve des habitudes comme enjeu du voyage. |
+| Michel de Montaigne, *Essais*, livre I, « De l’institution des enfants » | Chapitre 26 selon la numérotation courante reprise par le sujet, 25 dans l’édition de 1595 | Poser la rencontre et la mise à l’épreuve des habitudes comme enjeu du voyage. |
 | Nicolas Poussin, *Les Bergers d’Arcadie* | Vers 1638-1640, après l’installation à Rome en 1624 | Mettre en relation culture antique et construction des attitudes dans un tableau. |
-| Jean Auguste Dominique Ingres, *Œdipe explique l’énigme du sphinx* | Première version de 1808, Rome | Situer un travail de pensionnaire et expliquer le rôle du dessin du corps dans la scène. |
+| Jean-Auguste-Dominique Ingres, *Œdipe explique l’énigme du sphinx* et *Mercure* d’après Raphaël | Rome, première version d’*Œdipe* en 1808 et copie pour l’envoi de 1809 | Distinguer l’invention d’une scène et l’étude d’une fresque de la Renaissance. |
 | Jacques-Louis David, *Le Serment des Horaces* | Peint à Rome lors du second séjour, présenté au Salon de Paris de 1785 | Distinguer la formation, la commande royale et la réception publique. |
 | Giovanni Battista Piranesi, *Vedute di Roma* | Publication à partir de la fin des années 1740, Rome | Relier étude du site, économie de l’estampe et circulation de l’image. |
 | J. M. W. Turner, *Venise, le pont des Soupirs* | 1840, motif vénitien | Lire l’atmosphère et les reflets comme résultats d’un travail à partir des lieux. |
@@ -318,7 +322,7 @@ Le plan suit le passage du corps et de ses gestes à l’organisation de la piè
 ##### Solution
 
 - **III.1 — Méribel, une construction qui change d’usage au fil de la journée.** Perriand reprend le principe des murs de pierre surmontés d’une charpente. Les lattes qui laissaient respirer le foin sont remplacées par le double vitrage dans les pignons. Les fermetures coulissantes ouvrent l’intérieur au soleil et au paysage lorsqu’elles s’escamotent. Les volets opaques ou translucides règlent l’intimité et la lumière le soir. Les lits clos agencent des retraits dans un étage largement libre. La cheminée en contrebas au rez-de-chaussée réunit occupants et activités autour du feu. Le récit associe chaque dispositif à un usage ou à une sensation.
-- **III.2 — Les Arcs, la relation au relief par la disposition collective.** La vue générale de *La Cascade*, présentée en 1969 et attribuée à Perriand et Guy Rey-Millet, associe des gradins et des lignes obliques à un terrain de montagne (document 5). Le document 5 bis donne à examiner sur la façade nord une autre disposition des volumes, avec des avancées répétées, des baies et un soubassement clair. La différence d’échelle avec le chalet apparaît dans le travail sur le profil d’ensemble et la répétition des travées. Attribuer à chaque vue ses indices permet de montrer comment la résidence forme un front bâti dans le relief.
+- **III.2 — Les Arcs, la relation au relief par la disposition collective.** Perriand et Guy Rey-Millet ont conçu la résidence *La Cascade*, construite en 1969. La vue générale montre les gradins de la façade sud (document 5). Chaque étage en retrait laisse le soleil atteindre la terrasse du dessous. Le document 5 bis donne à examiner sur la façade nord une autre disposition des volumes, avec des avancées répétées, des baies et un soubassement clair. Le surplomb abrite de la neige le passage des piétons au pied de la façade. La différence d’échelle avec le chalet apparaît dans le travail sur le profil d’ensemble et la répétition des travées. Attribuer à chaque vue ses indices permet de montrer comment la résidence forme un front bâti dans le relief.
 - *Aboutissement.* Au chalet, la transformation vient notamment des ouvertures que l’occupante manœuvre. Aux Arcs, la disposition collective règle d’emblée une partie du rapport des logements au terrain. Les documents mettent en jeu deux marges d’action différentes.
 
 > [!METHODE]

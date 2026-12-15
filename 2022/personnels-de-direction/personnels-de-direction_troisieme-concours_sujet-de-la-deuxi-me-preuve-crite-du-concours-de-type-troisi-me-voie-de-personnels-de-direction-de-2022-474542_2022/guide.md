@@ -1,8 +1,10 @@
-# Personnels de direction Troisième concours — sujet de la deuxi me preuve crite du concours de type troisi me voie de personnels de direction de 2022 474542 2022 · Corrigé guidé
+# Personnels de direction, troisième concours 2022 — Note de synthèse (PDT 2) · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -73,7 +75,7 @@ L’Inspection générale de l’administration et l’Inspection générale de 
 
 #### Solution
 
-En début de CE1, la Direction de l’évaluation, de la prospective et de la performance relève un creusement en 2020 des écarts entre l’éducation prioritaire et le public hors éducation prioritaire. En français, la hausse dépasse trois points pour cinq exercices, dont la lecture de texte à voix haute et l’écriture de mots. En mathématiques, elle atteint quatre points pour la lecture et l’écriture des nombres entiers. L’extrait invite également à prendre en compte la structure sociale des publics.
+En début de CE1, la Direction de l’évaluation, de la prospective et de la performance relève qu’entre 2019 et 2020, les écarts avec le public hors éducation prioritaire se creusent en défaveur des élèves de l’éducation prioritaire. En français, la hausse dépasse trois points pour cinq exercices, dont la lecture de texte à voix haute et l’écriture de mots. En mathématiques, elle atteint quatre points pour la lecture et l’écriture des nombres entiers. L’extrait invite également à prendre en compte la structure sociale des publics.
 
 ### Document 8 — DEPP, *800 000 élèves évalués en début de sixième en 2020*, note d’information n° 21.03, janvier 2021
 
@@ -82,7 +84,7 @@ En début de CE1, la Direction de l’évaluation, de la prospective et de la pe
 
 #### Solution
 
-En début de sixième, les écarts de maîtrise satisfaisante ou très bonne entre les élèves de REP+ et ceux du public hors éducation prioritaire atteignent 22,1 points en français et 34,2 en mathématiques. La hausse nationale entre 2019 et 2020 coexiste avec un creusement de l’écart en mathématiques, où les résultats restent presque stables en REP+. Le classement selon l’indice de position sociale des collèges fait apparaître un gradient de maîtrise dans les deux disciplines.
+En début de sixième en 2020, la part des élèves dont la maîtrise est satisfaisante ou très bonne est plus faible en REP+ que dans le public hors éducation prioritaire. En français, elle atteint 67,6 % contre 89,7 %, soit un écart de 22,1 points. En mathématiques, elle atteint 39,6 % contre 73,8 %, soit un écart de 34,2 points. La hausse nationale entre 2019 et 2020 coexiste avec un creusement de l’écart en mathématiques, où les résultats restent presque stables en REP+. Le classement selon l’indice de position sociale des collèges fait apparaître un gradient de maîtrise dans les deux disciplines.
 
 ### Document 9 — INJEP, *L’engagement dans le cadre du collège : une affaire de bons élèves ?*, analyses & synthèses n° 53, décembre 2021
 
@@ -91,7 +93,7 @@ En début de sixième, les écarts de maîtrise satisfaisante ou très bonne ent
 
 #### Solution
 
-L’Institut national de la jeunesse et de l’éducation populaire étudie cinq fonctions, du mandat de délégué au tutorat. À 13 ou 14 ans, 36 % des élèves déclarent en avoir exercé au moins une depuis leur entrée au collège. Le lien avec les acquis scolaires demeure à caractéristiques comparables. Le milieu social joue alors peu et l’offre d’engagement varie selon la classe et le collège. La relation brute avec les acquis est plus lâche pour le conseil de la vie collégienne que pour le mandat de délégué de classe.
+L’Institut national de la jeunesse et de l’éducation populaire étudie cinq fonctions, du mandat de délégué au tutorat. À 13 ou 14 ans, 36 % des élèves déclarent en avoir exercé au moins une depuis leur entrée au collège. À autres caractéristiques comparables, les élèves aux acquis les plus solides exercent plus souvent ces fonctions. Le milieu social joue alors peu et l’offre d’engagement varie selon la classe et le collège. La relation brute avec les acquis est plus lâche pour le conseil de la vie collégienne que pour le mandat de délégué de classe.
 
 ## Problématique
 

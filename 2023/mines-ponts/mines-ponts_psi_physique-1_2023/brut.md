@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 L'épreuve, d'une durée de 3 h sans calculatrice, comporte 27 questions en trois parties indépendantes. La première relie le débit cardiaque à la dissipation visqueuse dans les capillaires. La deuxième étudie le mouvement des électrons dans un magnétron, d'abord dans une cavité vide de charge d'espace, puis en tenant compte du champ électrique du nuage électronique. La troisième détermine la force moyenne exercée sur une bobine fermée placée au-dessus d'une bobine alimentée en courant alternatif.
@@ -13,11 +15,11 @@ L'épreuve, d'une durée de 3 h sans calculatrice, comporte 27 questions en troi
 ### Q1
 #### Solution
 
-Pour une vitesse caractéristique $U$, une dimension transversale $D$, une masse volumique $\rho$ et une viscosité dynamique $\eta$,
+Pour une vitesse caractéristique $U$ et une longueur caractéristique $D$, le temps de convection de la quantité de mouvement est de l'ordre de $t_{\rm conv}=D/U$. Le temps de diffusion visqueuse est de l'ordre de $t_{\rm diff}=D^2/\nu$, où $\nu=\eta/\rho$ est la viscosité cinématique. Leur rapport $t_{\rm diff}/t_{\rm conv}$ donne
 
-$$\boxed{\mathrm{Re}=\frac{\rho U D}{\eta}}$$
+$$\boxed{\mathrm{Re}=\frac{\rho U D}{\eta}.}$$
 
-Ce nombre sans dimension compare l'inertie convective, d'ordre $\rho U^2/D$ par unité de volume, aux forces visqueuses, d'ordre $\eta U/D^2$. Dans un tube circulaire, on prend conventionnellement pour $D$ le diamètre intérieur.
+Ce nombre sans dimension compare l'inertie convective aux effets visqueux, qui dominent pour $\mathrm{Re}\ll1$. Dans un tube circulaire, on prend conventionnellement pour $D$ le diamètre intérieur.
 
 ### Q2
 #### Solution
@@ -83,11 +85,9 @@ L'intégration du débit massique sur la section donne
 
 $$D_m=\rho\int_0^R v(r)\,2\pi r\,\mathrm dr=-\frac{\rho\pi R^4}{8\eta}\frac{\mathrm dP}{\mathrm dz}.$$
 
-La **résistance linéique positive**, définie à partir de la chute de pression par $-\mathrm dP/\mathrm dz=R_uD_m$, vaut donc
+L'énoncé définit la résistance linéique par $|\mathrm dP/\mathrm dz|=R_uD_m$. Comme la pression décroît dans le sens de l'écoulement, on obtient
 
 $$\boxed{R_u=\frac{8\eta}{\rho\pi R^4}.}$$
-
-Si l'on lit littéralement la relation de l'extrait sous la forme $\mathrm dP/\mathrm dz=R_uD_m$, le coefficient $R_u$ de cette écriture est algébrique et vaut $-8\eta/(\rho\pi R^4)$. On emploie la résistance positive dans la suite.
 
 ### Q8
 #### Solution
@@ -105,11 +105,9 @@ Le débit volumique vaut $D_m/\rho$ sur chacune des bases. La pression fournit d
 
 $$\boxed{\mathcal P_{\rm cap}=\Delta P\,\frac{D_m}{\rho}.}$$
 
-En fonction de la résistance linéique positive,
+Avec $\Delta P=R_u\ell D_m$, il vient
 
 $$\boxed{\mathcal P_{\rm cap}=\frac{R_u\ell D_m^2}{\rho}.}$$
-
-Avec la convention algébrique de Q7, il faut remplacer $R_u$ dans cette dernière formule par sa valeur absolue.
 
 ### Q10
 #### Solution
@@ -149,7 +147,7 @@ Le champ électrique est radial, de composante $E_r=-U_0/[r\ln(b/a)]$.
 ### Q13
 #### Solution
 
-Le champ électrique est radial et la force magnétique est perpendiculaire à $\vec B_0$, donc à $(Oz)$. Ainsi $m_e\ddot z=0$. Dans l'approximation d'une émission sans vitesse axiale, $\dot z=0$ à tout instant : **le mouvement a lieu dans le plan $z=z_{\rm émission}$.** Une vitesse axiale initiale non nulle serait conservée.
+Le champ électrique est radial et la force magnétique est perpendiculaire à $\vec B_0$, donc à $(Oz)$. Ainsi $m_e\ddot z=0$. Dans l'approximation d'une émission sans vitesse axiale, $\dot z=0$ à tout instant : **le mouvement a lieu dans le plan $z=z(0)$.** Une vitesse axiale initiale non nulle serait conservée.
 
 ### Q14
 #### Solution
@@ -191,7 +189,11 @@ Le signe positif correspond au trajet vers l'anode.
 
 $$\boxed{U_\ast=\frac{eB_0^2}{8m_e}\left(b-\frac{a^2}{b}\right)^2.}$$
 
-La tension nécessaire pour atteindre un rayon $r>a$ croît avec ce rayon : elle est proportionnelle à $(r-a^2/r)^2/\ln(r/a)$, soit, en posant $s=\ln(r/a)$, à $\sinh^2(s)/s$, croissante pour $s>0$. À $U_\ast$ la trajectoire touche l'anode tangentiellement ; au-dessus, elle l'atteint avec une vitesse radiale non nulle. **Il faut choisir $U_0$ très légèrement inférieure à $U_\ast$.**
+Pour $r>a$, la condition $\dot r^2\geq0$ de Q16 fixe une borne inférieure sur $U_0$, proportionnelle à $(r-a^2/r)^2/\ln(r/a)$. Avec $s=\ln(r/a)>0$, ce quotient est proportionnel à $\sinh^2(s)/s$.
+
+Cette fonction est croissante puisqu'elle est le produit de deux facteurs positifs croissants, $\sinh s$ et $\sinh(s)/s=\int_0^1\cosh(su)\,\mathrm du$. À la tension $U_\ast$, on a donc $\dot r^2>0$ pour $a<r<b$.
+
+À $U_\ast$ la trajectoire touche l'anode tangentiellement ; au-dessus, elle l'atteint avec une vitesse radiale non nulle. **Il faut choisir $U_0$ très légèrement inférieure à $U_\ast$.**
 
 ### Q18
 #### Solution
@@ -237,7 +239,7 @@ D'après Q20, elle vaut $2U_0\omega/c^2$, où $c^{-2}=\mu_0\epsilon_0$. En posan
 
 $$\frac{\delta B}{B_0}=\frac{\omega_c^2(b^2-a^2)}{c^2}x^2(1-x).$$
 
-Pour $0<x<1$, le facteur $x^2(1-x)$ est majoré par $4/27$. Avec le champ de Q15, la correction est donc **au plus de l'ordre de $6\,\%$** du champ imposé, pris comme champ extérieur à la couche. **Négliger le champ propre est raisonnable en première approximation, mais il n'est pas nul.**
+Sur $0<x<1$, la dérivée de $x^2(1-x)$ vaut $x(2-3x)$. Le maximum est donc atteint en $x=2/3$ et vaut $4/27$. Avec le champ de Q15, la correction est donc **au plus de l'ordre de $6\,\%$** du champ imposé, pris comme champ extérieur à la couche. **Négliger le champ propre est raisonnable en première approximation, mais il n'est pas nul.**
 
 ## Partie III — Lévitation magnétique
 
@@ -264,9 +266,9 @@ $$\boxed{B_0=\frac{\mu_0\mu_r}{\ell}(N_1I_1+N_2I_2).}$$
 ### Q24
 #### Solution
 
-À la faible différence de rayon près, la section du noyau est $S=\pi R^2$. Le flux total lié à l'enroulement $i$ vaut $N_iSB_0$. En identifiant les coefficients des courants propre et mutuel dans ce flux,
+À la faible différence de rayon près, la section du noyau est $S=\pi R^2$. Le flux total lié à l'enroulement $i$ vaut $N_iSB_0$. En identifiant les coefficients des courants propre et mutuel dans ce flux pour chacune des deux bobines, on obtient
 
-$$\boxed{L_i=\frac{\mu_0\mu_r N_i^2\pi R^2}{\ell}\qquad(i=1,2),}$$
+$$\boxed{L_i=\frac{\mu_0\mu_r N_i^2\pi R^2}{\ell},}$$
 
 $$\boxed{M_0=\frac{\mu_0\mu_r N_1N_2\pi R^2}{\ell}.}$$
 
@@ -292,7 +294,7 @@ $$\boxed{I_2(z,t)=I\frac{\omega GM(z)}{1+x^2}\big[\sin(\omega t)-x\cos(\omega t)
 ### Q26
 #### Solution
 
-On modélise la bobine 2 par $N_2$ tours minces, coaxiaux, de même rayon $R$ et de même altitude. À un instant fixé, le flux du champ de la bobine 1 à travers **un tour** est $\phi(z)=M(z)I_1/N_2$. Sur un cylindre de rayon $R$ entre $z$ et $z+\mathrm dz$, la conservation du flux et la symétrie de révolution donnent
+On modélise la bobine 2 par $N_2$ tours minces, coaxiaux, de même rayon $R$ et de même altitude. Dans l'approximation des régimes quasi stationnaires magnétiques, le temps de propagation à travers le dispositif est négligeable devant la période électrique. À un instant fixé, le flux du champ de la bobine 1 à travers **un tour** est alors $\phi(z)=M(z)I_1/N_2$. Sur un cylindre de rayon $R$ entre $z$ et $z+\mathrm dz$, la conservation du flux et la symétrie de révolution donnent
 
 $$\frac{\partial\phi}{\partial z}+2\pi R B_r(R,z)=0.$$
 

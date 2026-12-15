@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 **Comment mesurer le sens d'un déplacement avec deux bobines qui délivrent chacune une tension sinusoïdale d'amplitude positive ?** C'est la question qui relie les quatre parties. Le capteur LVDT ne mesure pas une position par contact électrique : le déplacement de son noyau redistribue le flux d'un primaire entre deux secondaires. L'électronique doit exploiter cette redistribution plutôt qu'une simple variation du niveau d'excitation.
@@ -16,8 +18,6 @@
 | IV — Accéléromètre | Q33–Q38 | Relier accélération absolue et déplacement relatif ; régler les pôles d'un système du second ordre. |
 
 **Organisation possible des quatre heures :** 55 minutes pour I, 25 pour II, 100 pour III, 50 pour IV et 10 pour les vérifications. Sans calculatrice, conserver les rapports trigonométriques exacts en Q29–Q30. Q1–Q4, Q12, Q23–Q28 et le bilan mécanique Q34–Q37 sont abordables même si l'on n'a pas terminé une partie précédente. La difficulté principale de III n'est pas le calcul : c'est de ne pas utiliser la même équation de circuit de part et d'autre d'un seuil.
-
-**Lecture des figures.** Les dessins ne sont pas reproduits dans le texte fourni. On distingue ci-dessous les propriétés que la physique impose, les indices qu'il faudrait lire sur les figures, et les formules qui dépendent d'une cote, d'une polarité ou d'un fil du schéma.
 
 ## Partie I — Étude de l'état de référence
 
@@ -36,7 +36,7 @@ Dans Maxwell-Ampère pour $\vec H$, les sources sont la densité de courant libr
 
 $$\operatorname{rot}\vec H=\vec j_{\mathrm{libre}}$$
 
-Ici $\vec j_{\mathrm{libre}}$ désigne le courant de conduction par unité de surface, en $\mathrm{A\,m^{-2}}$. Les courants liés à l'aimantation ne doivent pas être ajoutés à ce second membre.
+Ici $\vec j_{\mathrm{libre}}$ est la densité volumique de courant libre, en $\mathrm{A\,m^{-2}}$. Elle décrit la conduction dans les bobinages. Son flux à travers une surface orientée est l'intensité algébrique qui traverse cette surface. Les courants liés à l'aimantation ne doivent pas être ajoutés à ce second membre.
 
 Soit $\mathcal C$ un contour orienté et $\Sigma$ une surface qui s'appuie sur ce contour. On choisit la normale à $\Sigma$ conformément à l'orientation de $\mathcal C$. En intégrant la composante normale du rotationnel et en appliquant Stokes :
 
@@ -92,13 +92,11 @@ Sur $Oz$, aucune direction transversale ne peut être privilégiée : seul le ch
 
 #### Solution
 
-Sur une carte compatible :
+La figure 3 est compatible avec Q3 et Q4.
 
-- une ligne partant dans un plan méridien y reste puisque $B_\theta=0$ ;
-- à $z=0$, elle traverse le plan médian suivant $\vec u_z$ : la tangente est perpendiculaire à ce plan, et non parallèle ;
-- les formes géométriques des lignes se correspondent par réflexion gauche–droite.
-
-Ces propriétés expliquent **en quoi un tracé pour le noyau centré est compatible** avec le raisonnement de symétrie. La figure 3 n'étant fournie que par sa légende, on ne peut pas vérifier directement la tangente de telle ou telle ligne. De plus, une simple projection en deux dimensions ne suffirait pas, à elle seule, à démontrer que $B_\theta=0$.
+- Les lignes tracées restent dans le plan de coupe méridien, conformément à $B_\theta=0$.
+- Là où elles traversent le plan médian $z=0$, leurs tangentes sont parallèles à $Oz$, donc perpendiculaires au plan médian.
+- Les tracés de part et d'autre du plan médian se correspondent par réflexion.
 
 ### Q6
 > [!INDICATION]
@@ -150,7 +148,7 @@ $$\frac{B_{r,\mathrm{ext}}}{\mu_0}=\frac{B_{r,\mathrm{fer}}}{\mu_0\mu_r}$$
 
 Il s'ensuit que $B_{r,\mathrm{ext}}$ est plus faible que $B_{r,\mathrm{fer}}$ d'un facteur $\mu_r$. Dans la limite idéale, **la composante radiale extérieure s'annule à la face**. Le calcul est local : il explique la chute très près du bord, sans fixer une distance de décroissance dans l'air. En revanche, Maxwell-Flux impose la continuité de $B_z$ à cette même face.
 
-Pour rechercher le phénomène ailleurs sur la figure 3, il faut examiner l'angle entre les lignes et toute interface air–fer : côté air, les lignes sont normales au fer parfait si aucun courant libre ne circule sur l'interface. Sur le flanc cylindrique du noyau ou de la culasse, la normale est radiale ; c'est donc la composante **axiale** extérieure qui y devient très petite.
+La figure 3 montre aussi des lignes presque radiales près du flanc cylindrique du noyau et de la paroi intérieure de la culasse, dans l'espace qui les sépare. La normale y est radiale. La composante tangentielle extérieure qui devient très petite est donc **$B_z$**.
 
 ### Q9
 > [!INDICATION]
@@ -158,9 +156,9 @@ Pour rechercher le phénomène ailleurs sur la figure 3, il faut examiner l'angl
 
 #### Solution
 
-Autour du centre, le critère à lire sur la figure 5 est un profil $B_z(0,z)$ presque horizontal. Il indique que la composante axiale varie peu **longitudinalement**. Sur la figure 3, on recherche des lignes proches de droites parallèles à $Oz$, réparties sans resserrement ni évasement appréciable dans la région centrale. La composante radiale est alors faible et la carte ne fait pas apparaître de forte variation de l'intensité locale.
+Le trait plein de la figure 5 est presque horizontal près de son maximum en $z=0$. Il indique que la composante axiale varie peu **longitudinalement**. Dans la même région, les lignes de la figure 3 sont presque parallèles à $Oz$ et leur écartement varie peu. La composante radiale est donc faible. Un tube délimité par des lignes voisines y garde une section presque constante. Comme son flux se conserve, le champ moyen varie peu le long du tube.
 
-Les deux observations ensemble motivent l'approximation **$\vec B$ uniforme au voisinage du centre**. Il s'agit d'une approximation de champ, et non d'une conséquence exacte de la symétrie. Faute de tracés exploitables, on ne peut pas délimiter quantitativement ce voisinage.
+Les deux observations motivent l'approximation **$\vec B$ uniforme au voisinage du centre**.
 
 ### Q10
 > [!INDICATION]
@@ -168,11 +166,11 @@ Les deux observations ensemble motivent l'approximation **$\vec B$ uniforme au v
 
 #### Solution
 
-Lorsqu'on approche d'une extrémité, des lignes quittent le noyau vers la culasse. La section droite suivante du noyau n'est donc plus traversée par la totalité du flux qui traversait la section précédente. Du côté droit, le bilan sur une tranche entre $z$ et $z+\mathrm dz$ donne
+Sur la figure 3, les lignes s'évasent et s'inclinent lorsqu'on approche d'une extrémité. Plusieurs quittent latéralement le noyau vers la culasse. Du côté droit, le bilan sur une tranche entre $z$ et $z+\mathrm dz$ donne
 
 $$\Phi_z(z+\mathrm dz)-\Phi_z(z)+2\pi a B_r(a^-,z)\,\mathrm dz=0$$
 
-Lorsque le champ radial sort du noyau, $\Phi_z$ décroît avec $z$. La carte doit montrer des lignes qui s'évasent et s'inclinent par rapport à l'axe : **cette fuite latérale de flux explique la diminution de la composante axiale**. Le même phénomène se produit vers l'autre extrémité quand on s'éloigne du centre.
+Lorsque le champ radial sort du noyau, $\Phi_z$ décroît avec $z$. Cet évasement répartit le flux d'un tube de champ sur une section plus grande. Il explique la diminution de la composante axiale, notamment sur l'axe de la figure 5. Le phénomène est symétrique vers l'autre extrémité.
 
 > [!PIEGE]
 > Les deux échelles de la figure 4 sont annoncées indépendantes. Comparer les hauteurs graphiques de $B_r$ et de $B_z$ ne donnerait pas leur rapport physique.
@@ -189,11 +187,9 @@ $$\phi_{\mathrm{spire}}=B_m S=Ki_p S$$
 
 Pour une longueur de recouvrement $\ell$, il y a $n\ell$ spires actives : le flux totalisé est $n\ell SKi_p$. Par définition de la mutuelle, ce flux vaut $Mi_p$. Au centre, les deux secondaires se correspondent par symétrie ; leurs mutuelles sont donc égales.
 
-Dans la géométrie où la limite de course correspond à la disparition du recouvrement d'un côté, un déplacement de $L_{\max}$ doit enlever exactement le recouvrement centré. On utilise donc $\ell=L_{\max}$, d'où
+La figure 1 cote la longueur commune de recouvrement à $L_{\max}$. On obtient donc
 
 $$\boxed{M_0=nL_{\max}SK}$$
-
-La partie physique du calcul est indépendante de la cote : si seul le recouvrement $\ell$ était connu, la réponse serait $n\ell SK$. L'identification de $\ell$ à $L_{\max}$ requiert la géométrie de la figure 2 ; la seule inégalité $|z|<L_{\max}$ ne suffirait pas à la prouver.
 
 ### Q12
 > [!INDICATION]
@@ -216,7 +212,7 @@ Pour le calcul à la main, les approximations de l'énoncé donnent $\omega\sime
 
 ## Partie II — Déplacement du noyau
 
-Pour éviter de confondre deux usages de la lettre $z$, on raisonne maintenant sur le **déplacement du centre**. On adopte le repérage où le secondaire 2 gagne du recouvrement pour $z>0$, et où une tension d'enroulement se compte positivement à la borne homologue. Si la figure numérote les bobines en sens inverse, il suffit de les échanger.
+On raisonne maintenant sur le **déplacement du centre**. Sur la figure 2, le secondaire 1 est à gauche, le secondaire 2 à droite et l'axe $Oz$ est orienté vers la droite.
 
 ### Q13
 > [!INDICATION]
@@ -224,11 +220,11 @@ Pour éviter de confondre deux usages de la lettre $z$, on raisonne maintenant s
 
 #### Solution
 
-Dans le modèle conservé après translation, chaque spire primaire active enlace le même flux $Ki_p S$. Soit $N_{p,\mathrm{act}}$ le nombre de ces spires. La propriété géométrique à utiliser est que, sur la course utile, la zone de recouvrement primaire–noyau garde le même nombre de spires : la translation redistribue le flux **entre les secondaires**, sans modifier le recouvrement utile du primaire.
+La figure 1 montre que le noyau centré déborde du primaire d'au moins $L_{\max}$ de chaque côté. Pour $|z|<L_{\max}$, aucune des $N_p$ spires primaires ne perd donc le recouvrement, comme on le voit aussi sur les figures 2 et 6. Dans le modèle conservé après translation, chaque spire enlace le même flux $Ki_p S$.
 
-Le flux propre totalisé étant $N_{p,\mathrm{act}}Ki_p S$, on obtient
+Le flux propre totalisé étant $N_pKi_p S$, on obtient
 
-$$\boxed{L_p=N_{p,\mathrm{act}}KS}$$
+$$\boxed{L_p=N_pKS}$$
 
 Il n'y a pas de dépendance en $z$. Cette justification distingue bien les deux hypothèses nécessaires : le champ par unité de courant est conservé, et le nombre de spires primaires qui le captent aussi. Elle ne suppose pas que le champ simulé soit exactement inchangé en tout point.
 
@@ -262,16 +258,16 @@ La somme vaut $2M_0$, indépendante du déplacement. À la limite $z\to L_{\max}
 
 #### Solution
 
-On compare d'abord des **positions fixes** du noyau. Pour le secondaire $j$ ouvert, le flux totalisé provenant du primaire est $M_j i_p$. Avec la tension positive à la borne pointée et le courant primaire entrant par sa borne pointée, la tension secondaire vaut $M_j\dot i_p$. Il n'y a pas à ajouter une seconde inversion de signe après avoir pris la différence prescrite $u_2-u_1$.
+On compare d'abord des **positions fixes** du noyau. Pour le secondaire $j$ ouvert, on oriente le flux dans le sens associé à un courant entrant par la borne pointée. Le flux totalisé provenant du primaire est alors $M_j i_p$. Sur la figure 2, chacune des flèches $u_1$ et $u_2$ va de la borne pointée vers la borne extérieure. C'est la convention générateur par rapport au sens de courant choisi. La loi de Faraday donne donc $u_j=-M_j\dot i_p$.
 
-Les termes $M_0\dot i_p$ communs aux deux tensions se compensent. Les deux termes variables, de signes opposés dans les tensions individuelles, s'ajoutent dans la différence :
+Les termes communs $-M_0\dot i_p$ se compensent dans la différence $u_2-u_1$. Les deux termes variables s'ajoutent.
 
-$$\boxed{u_s=2M_0\frac{z}{L_{\max}}\frac{\mathrm di_p}{\mathrm dt}}$$
+$$\boxed{u_s=-2M_0\frac{z}{L_{\max}}\frac{\mathrm di_p}{\mathrm dt}}$$
 
-Le coefficient demandé est **2**, avec le signe du repérage différentiel adopté ; intervertir 1 et 2 donnerait $-2$.
+Le coefficient demandé est **$\lambda=-2$**.
 
 > [!METHODE]
-> Pour un déplacement réellement variable, revenir au flux : $u_s=\mathrm d[(M_2-M_1)i_p]/\mathrm dt$. On retrouve le terme du sujet et un terme de mouvement $2M_0 i_p\dot z/L_{\max}$. L'ARQP électromagnétique, à elle seule, ne supprime pas ce dernier terme.
+> Pour un déplacement réellement variable, revenir au flux différentiel. On a $u_s=-\mathrm d[(M_2-M_1)i_p]/\mathrm dt$. La dérivation ajoute le terme de mouvement $-2M_0 i_p\dot z/L_{\max}$.
 
 ### Q17
 > [!INDICATION]
@@ -282,16 +278,27 @@ Le coefficient demandé est **2**, avec le signe du repérage différentiel adop
 
 #### Solution
 
-Écrivons $i_p=I_p\sin(\omega t+\varphi)$. La tension utile prend la forme d'un cosinus multiplié par une grandeur **algébrique** proportionnelle à $z$. Son amplitude, par définition positive ou nulle, est
+Écrivons $i_p=I_p\sin(\omega t+\varphi)$ et posons $c=2M_0\omega I_p/L_{\max}$. D'après Q16, la tension utile est $u_s=-cz\cos(\omega t+\varphi)$. Son amplitude, positive ou nulle, vaut
 
-$$\boxed{A(z)=c|z|,\qquad c=\frac{2M_0\omega I_p}{L_{\max}}}$$
+$$\boxed{A(z)=c|z|}$$
 
-Pour tracer $A$, on descend avec la pente $-c$ depuis le côté $z<0$ jusqu'à l'origine, puis on remonte avec la pente $+c$. Les deux branches du V sont indiscernables par une simple mesure d'amplitude. En revanche, la référence $\cos(\omega t+\varphi)$ est en phase avec $u_s$ pour $z>0$ et en opposition pour $z<0$.
+```text
+          A ↑
+            │
+        ╲   │   ╱
+         ╲  │  ╱
+          ╲ │ ╱
+           ╲│╱
+────────────●───────────→ z
+            0
+```
+
+La pente du V vaut $-c$ à gauche et $+c$ à droite. L'amplitude seule donne la même valeur pour deux positions opposées. Par rapport à la référence $\cos(\omega t+\varphi)$, $u_s$ est en opposition de phase pour $z>0$ et en phase pour $z<0$.
 
 Deux procédés répondent à deux besoins différents :
 
 - **Amplitude seule :** redresser les deux alternances, puis moyenner par un passe-bas. Pour une sinusoïde idéale, la moyenne redressée vaut $2A/\pi$.
-- **Déplacement signé :** multiplier $u_s$ par $\cos(\omega t+\varphi)$, puis éliminer la composante à $2\omega$. La moyenne de $\cos^2$ vaut $1/2$ : on récupère $cz/2$.
+- **Déplacement signé :** multiplier $u_s$ par $\cos(\omega t+\varphi)$, puis éliminer la composante à $2\omega$. La moyenne de $\cos^2$ vaut $1/2$, d'où une tension moyenne $-cz/2$.
 
 L'intérêt du traitement par les deux voies secondaires dans le composant décrit ensuite est différent : leur différence **normalisée par leur somme** élimine également le facteur commun $\omega I_p$.
 
@@ -299,7 +306,7 @@ L'intérêt du traitement par les deux voies secondaires dans le composant décr
 
 Deux circuits se succèdent, avec réemploi de la notation $v_s$. En Q18–Q22, $v_s$ est la sortie en créneaux du comparateur de l'oscillateur. À partir de Q24, $v_s$ est la **sortie du conformateur à diodes**, alimenté par $v_t$.
 
-Pour le premier circuit, la figure 8 n'étant pas reproduite, on développe le branchement usuel compatible avec la succession des questions : A1 inverseur, A2 intégrateur inverseur, A3 comparateur à hystérésis inverseur, et retour $v_e=v_s$. Pour A1 on compte $R_1$ à l'entrée, $R_2$ en contre-réaction. Pour A3, on appelle $R_b$ la résistance entre l'entrée non-inverseuse et la masse, $R_h$ celle entre cette entrée et la sortie. Ce sont $R_3,R_4$ dans un ordre à lire sur le schéma original. Les réponses sur ce circuit sont conditionnelles à ces connexions.
+Sur la figure 8, le fil de retour relie la sortie d'A3 à l'entrée de l'inverseur A1. On a donc $v_e=v_s$.
 
 ### Q18
 > [!INDICATION]
@@ -309,7 +316,7 @@ Pour le premier circuit, la figure 8 n'étant pas reproduite, on développe le b
 
 Un ALI idéal ne prélève aucun courant sur ses entrées, a une impédance de sortie nulle et un gain différentiel en boucle ouverte infini. Dans le modèle du sujet, on garde les limites de tension $\pm V_{\mathrm{sat}}$. Pour une sortie en régime linéaire, une différence de potentiel d'entrée finie non nulle serait incompatible avec un gain infini, donc $v_+=v_-$. En saturation, c'est au contraire le signe de $v_+-v_-$ qui sélectionne l'état de sortie.
 
-Dans le branchement décrit, une augmentation de la sortie de A1 ou A2, toutes choses égales par ailleurs, agit en retour sur l'entrée **inverseuse** : ce sont les étages à contre-réaction, traités en régime linéaire tant que leurs excursions de sortie le permettent. Pour A3, le retour **renforce** l'état de sortie ; l'ALI fonctionne en comparateur saturé.
+Une augmentation de la sortie d'A1 ou d'A2 agit en retour sur l'entrée **inverseuse**. A2 reste en régime linéaire car son excursion est limitée par le seuil d'A3, qui vérifie $E<V_{\mathrm{sat}}$ (Q20). Pour A1, la sortie calculée en régime linéaire a pour module $(R_2/R_1)|v_e|$. Avec $|v_e|=V_{\mathrm{sat}}$, A1 fonctionne en régime linéaire si $R_2<R_1$. Pour $R_2=R_1$, la sortie atteint juste les rails. Si $R_2>R_1$, elle est écrêtée. Pour A3, le retour **renforce** l'état de sortie. L'ALI fonctionne en comparateur saturé.
 
 > [!PIEGE]
 > « ALI idéal » implique des courants d'entrée nuls dans les deux régimes. Il n'implique pas $v_+=v_-$ dans les deux régimes.
@@ -320,11 +327,11 @@ Dans le branchement décrit, une augmentation de la sortie de A1 ou A2, toutes c
 
 #### Solution
 
-À l'entrée inverseuse de A1, le potentiel est celui de son entrée non-inverseuse, ici la masse. En comptant les courants dirigés vers le nœud :
+En régime linéaire, l'entrée inverseuse d'A1 est au potentiel de son entrée non-inverseuse, ici la masse. En comptant les courants dirigés vers le nœud, avec $R_1$ à l'entrée et $R_2$ en retour, on obtient
 
 $$\frac{v_e}{R_1}+\frac{v_1}{R_2}=0$$
 
-D'où $v_1=-g v_e$, avec $g=R_2/R_1$ pour les fonctions de résistances indiquées.
+D'où $v_1=-(R_2/R_1)v_e$ tant que la valeur reste entre les rails. Dans la boucle, les rails limitent la sortie si $R_2>R_1$. Comme $v_e=v_s=\pm V_{\mathrm{sat}}$, on peut écrire $v_1=-g v_s$ dans les deux cas en posant $g=\min(R_2/R_1,1)$.
 
 Au nœud inverseur de A2, également à la masse virtuelle, le courant arrivant depuis $v_1$ vaut $v_1/R$. Il ressort dans le condensateur, dont la tension dans le sens de ce courant est $0-v_2$. Il vient
 
@@ -338,7 +345,7 @@ Entre un instant $t_0$ et l'instant $t$, la sortie est donc sa valeur initiale $
 
 #### Solution
 
-Le pont délivre $v_+=\beta v_s$ avec $\beta=R_b/(R_b+R_h)$ ; l'entrée inverseuse est à $v_2$. Posons $E=\beta V_{\mathrm{sat}}$.
+Le pont délivre $v_+=\beta v_s$, avec $\beta=R_3/(R_3+R_4)$ car $R_3$ est côté masse. L'entrée inverseuse est à $v_2$. Posons $E=\beta V_{\mathrm{sat}}$.
 
 - Si la sortie est haute, $v_+=E$. L'état est cohérent pour $v_2<E$. À la **montée** de $v_2$ au-delà de $E$, la tension différentielle devient négative et la sortie bascule en bas.
 - Si la sortie est basse, $v_+=-E$. L'état est cohérent pour $v_2>-E$. À la **descente** en dessous de $-E$, la sortie bascule en haut.
@@ -346,10 +353,10 @@ Le pont délivre $v_+=\beta v_s$ avec $\beta=R_b/(R_b+R_h)$ ; l'entrée inverseu
 Le cycle, dans le plan demandé, est donc :
 
 ```text
-v_s
-+V_sat          ┌──────────→──────────┐
+v_s ↑
++V_sat ─────────┬──────────→──────────┐
                 ↑                     ↓
-−V_sat          └──────────←──────────┘
+−V_sat          └──────────←──────────┴─────────
                −E                    +E       v₂ →
 ```
 
@@ -361,7 +368,7 @@ Pour $v_2<-E$, seule la saturation haute est possible. Pour $v_2>E$, seule la sa
 
 #### Solution
 
-Avec $v_e=v_s$, les deux inversions de Q19 donnent $\dot v_2=g v_s/(RC)$. Ainsi la sortie haute fait monter $v_2$ ; la sortie basse la fait descendre. On a bien le sens nécessaire pour atteindre **l'autre** seuil à chaque demi-cycle.
+Avec le gain effectif $g$ de Q19, les deux inversions donnent $\dot v_2=g v_s/(RC)$. La sortie haute fait monter $v_2$ et la sortie basse la fait descendre. On atteint ainsi **l'autre** seuil à chaque demi-cycle.
 
 Prenons $t=0$ juste après le passage en sortie haute, avec $v_2=-E$, et posons $q=gV_{\mathrm{sat}}/(RC)$. La sortie de l'intégrateur est continue et vérifie, sur une période,
 
@@ -371,24 +378,28 @@ $$v_2(t)=
 E-q(t-T/2) & T/2\leq t<T.
 \end{cases}$$
 
-Voici le chronogramme sur un même axe des temps ; les obliques représentent $v_2$, les paliers extrêmes représentent $v_s$ :
+Sur le chronogramme, les obliques représentent $v_2$ et les paliers extrêmes représentent $v_s$.
 
 ```text
- +V_sat  ┌───────────────┐               ┌──
-     +E  │               /\              │
-         │           /   │   \           │
-      0  │       /       │       \       │
-         │   /           │           \   │
-     −E  /               │               \
- −V_sat                  └───────────────┘
-         0              T/2              T     t →
++V_sat  ┌───────────────────┐                   ┌── v_s
++E      │                   ●                   │
+        │              ╱    │    ╲              │
+ 0      │         ╱         │         ╲         │
+        │    ╱              │              ╲    │
+−E      ●                   │                   ●
+−V_sat                      └───────────────────┘
+        0                  T/2                  T   t →
 ```
 
-Il faut un temps $2E/q$ pour aller de $-E$ à $+E$, autant pour revenir. **Le triangle est $v_t=v_2$**, tandis que $v_e$, $v_s$ et $v_1$ sont des créneaux. Après simplification par $V_{\mathrm{sat}}$ :
+Il faut un temps $2E/q$ pour aller de $-E$ à $+E$ et autant pour revenir.
 
-$$\boxed{T=\frac{4RC\beta}{g}}$$
+**Le triangle est $v_t=v_2$.** Les tensions $v_e$, $v_s$ et $v_1$ sont des créneaux.
 
-Pour $R_1$ à l'entrée de A1 et $R_b=R_3$ à la masse du pont, cela donne $4RC(R_1/R_2)R_3/(R_3+R_4)$. Si $R_4$ est à la masse, le numérateur du diviseur est $R_4$. La détermination par les fonctions des résistances évite de présumer leur place sur la figure manquante.
+Après simplification par $V_{\mathrm{sat}}$, on obtient $T=4RC\beta/g$. Lorsque $R_2\leq R_1$, cela donne
+
+$$\boxed{T=4RC\,\frac{R_1}{R_2}\frac{R_3}{R_3+R_4}}$$
+
+Lorsque $R_2>R_1$, A1 sature et $g=1$. Le facteur $R_1/R_2$ dans la formule est alors remplacé par $1$.
 
 ### Q22
 > [!INDICATION]
@@ -400,11 +411,14 @@ Pour $R_1=R_2$, le gain en module vaut un. Pour $R_3=R_4$, le pont renvoie la mo
 
 $$\boxed{C=\frac{1}{2Rf}=0{,}25\,\mathrm{\mu F}}$$
 
-La valeur est indépendante de l'affectation de $R_3$ ou $R_4$ au pied du pont lorsqu'elles sont égales. Pour donner accès au réglage de fréquence sans toucher à l'amplitude, on peut prévoir une capacité externe interchangeable ou ajuster la résistance d'intégration $R$.
+Pour donner accès au réglage de fréquence sans toucher à l'amplitude, on peut prévoir une capacité externe interchangeable ou ajuster la résistance d'intégration $R$.
 
-L'amplitude crête du triangle est la **valeur positive du seuil**, et non l'écart entre les seuils. Elle vaut $E=V_{\mathrm{sat}}R_b/(R_b+R_h)$. On peut la changer par le rapport du pont, ou par $V_{\mathrm{sat}}$ si l'alimentation le permet. Pour le rapport demandé :
+L'amplitude crête du triangle est la **valeur positive du seuil**. Elle vaut $E=V_{\mathrm{sat}}R_3/(R_3+R_4)$. On peut la changer par le rapport du pont, ou par $V_{\mathrm{sat}}$ si l'alimentation le permet. Le rapport demandé impose
 
-$$\frac{R_b}{R_h}=\frac{0{,}22}{1-0{,}22}\simeq0{,}28$$
+$$\begin{aligned}
+\frac{R_3}{R_4}&=\frac{0{,}22}{1-0{,}22}\\
+&\simeq0{,}28.
+\end{aligned}$$
 
 La résistance côté sortie doit donc être environ $3{,}5$ fois celle côté masse. L'amplitude obtenue sous $15\,\mathrm V$ de saturation est **$E=3{,}3\,\mathrm V$**. Un changement du pont affecte aussi la période ; on peut ensuite réajuster $RC$.
 
@@ -414,7 +428,7 @@ La résistance côté sortie doit donc être environ $3{,}5$ fois celle côté m
 
 #### Solution
 
-Le sinus visé passe par zéro en croissant à $\theta=0$. Sur le premier quart de période, on choisit la rampe du triangle qui va de $0$ à $E$. Sa pente en temps réduit est $E/(1/4)$, d'où
+Sur la figure 9, la première rampe du triangle part de $0$ à $\theta=0$ et atteint $E$ à $\theta=1/4$. Sa pente en temps réduit est $E/(1/4)$, d'où
 
 $$\boxed{v_t=4E\theta}$$
 
@@ -575,7 +589,7 @@ On peut **ajouter des branches à seuils échelonnés entre zéro et le plafond*
 
 ## Partie IV — Exemple d'utilisation de ce capteur : un accéléromètre asservi
 
-La grandeur lue par le LVDT est un déplacement **relatif au boîtier** ; la deuxième loi de Newton utilise l'accélération **dans le référentiel terrestre**. C'est leur différence qui fait de l'ensemble un accéléromètre. On note $b$ le coefficient de frottement fluide.
+Le ressort et l'amortisseur réagissent au mouvement de la masse relativement au boîtier. La deuxième loi de Newton utilise l'accélération de la masse dans le référentiel terrestre. Le coefficient de frottement fluide est noté $\lambda$.
 
 ### IV.A — Première étude : le boîtier est immobile
 
@@ -587,14 +601,17 @@ La grandeur lue par le LVDT est un déplacement **relatif au boîtier** ; la deu
 
 Les termes mutuels d'énergie contiennent un produit entre un courant primaire et un courant secondaire. Ici, ils sont nuls, même si les tensions secondaires ne le sont pas. Le seul terme restant est l'énergie magnétique $W_m=L_pi_p^2/2$.
 
-Dans un système magnétique linéaire, la coénergie égale l'énergie, et la force axiale s'obtient en dérivant la coénergie par rapport à la position à **courants fixés**. On a donc
+Dans ce système magnétique linéaire, on obtient la force axiale en dérivant l'énergie magnétique par rapport à la position à **courant primaire fixé**.
 
-$$F_{\mathrm{em},z}=\frac12i_p^2\frac{\mathrm dL_p}{\mathrm dz}$$
+$$\begin{aligned}
+F_{\mathrm{em},z}&=\left(\frac{\partial W_m}{\partial z}\right)_{i_p}\\
+&=\frac12i_p^2\frac{\mathrm dL_p}{\mathrm dz}.
+\end{aligned}$$
 
 Or Q13 montre que le flux primaire par unité de courant ne varie pas dans la course considérée. La force axiale est donc **nulle** dans ce modèle ; par symétrie de révolution, il n'y a pas non plus de composante transversale résultante.
 
 > [!PIEGE]
-> Une tension induite dépendant de $z$ dans un secondaire ouvert n'est pas la preuve d'une force de rappel sur le noyau. Pour le bilan de force, ce sont les courants et la variation de coénergie qui interviennent.
+> Un secondaire ouvert peut présenter une tension induite sans recevoir de puissance électrique. Dans le calcul de la force, seul le primaire contribue à l'énergie magnétique puisque les courants secondaires sont nuls.
 
 ### Q34
 > [!INDICATION]
@@ -602,11 +619,13 @@ Or Q13 montre que le flux primaire par unité de courant ne varie pas dans la co
 
 #### Solution
 
-Soit $Z_0$ l'abscisse de $G$ lorsque le ressort est à sa longueur à vide. Écarter $G$ de cette position d'une quantité $Z-Z_0$ crée une force élastique axiale $-k(Z-Z_0)$. Le boîtier étant immobile, la vitesse relative de la masse dans l'amortisseur est $\dot Z$, d'où la force $-b\dot Z$. Le poids n'a pas de projection axiale et le guidage est sans frottement sec.
+Soit $Z_0$ l'abscisse de $G$ lorsque le ressort est à sa longueur à vide. Écarter $G$ de cette position d'une quantité $Z-Z_0$ crée une force élastique axiale $-k(Z-Z_0)$.
+
+Le boîtier étant immobile, la vitesse relative de la masse dans l'amortisseur est $\dot Z$, d'où la force $-\lambda\dot Z$. Le poids n'a pas de projection axiale et le guidage est sans frottement sec.
 
 Dans le référentiel terrestre galiléen, l'accélération axiale est ici $\ddot Z$. Il vient
 
-$$\boxed{m\ddot Z+b\dot Z+k(Z-Z_0)=0}$$
+$$\boxed{m\ddot Z+\lambda\dot Z+k(Z-Z_0)=0}$$
 
 Si la longueur du ressort coïncide avec la cote $Z$, cette équation s'écrit directement avec $Z-\ell_0$ à la place de $Z-Z_0$.
 
@@ -616,13 +635,11 @@ Si la longueur du ressort coïncide avec la cote $Z$, cette équation s'écrit d
 
 #### Solution
 
-À l'arrêt, l'amortisseur n'exerce pas de force ; il n'y a pas de force électromagnétique axiale du capteur. L'équilibre impose donc un ressort non déformé. **Si $O_1G$ mesure la longueur du ressort, $Z_0=\ell_0$.** Si la figure distingue le point d'attache et $G$, on place le ressort à $\ell_0$ puis on ajoute le décalage géométrique pour lire $Z_0$ : la condition invariante est $\ell(Z_0)=\ell_0$. Aucune longueur d'attache supplémentaire n'est donnée dans le texte.
+À l'arrêt, l'amortisseur n'exerce aucune force. Le capteur non plus, d'après Q33. L'équilibre impose donc un ressort à sa longueur à vide. Dans le modèle où $G$ repère l'attache mobile du ressort, **$Z_0=\ell_0$**. Pour tenir compte du décalage dessiné entre $G$ et l'attache située au-dessous de lui, notons $d$ leur distance fixe, sans cote sur la figure 12. La longueur du ressort vaut alors $Z-d$ et **$Z_0=\ell_0+d$**.
 
-La masse et le noyau sont solidaires. Une variation de $Z$ est donc une variation de $z$ de même module. Posons $\sigma=+1$ si $\vec u_z=\vec u_Z$, et $\sigma=-1$ si les deux axes sont opposés. La mise à zéro du LVDT en $Z_0$ détermine la constante additive :
+La masse et le noyau sont solidaires, et les deux axes de la figure 12 sont orientés vers le haut. Les variations de $Z$ et de $z$ ont donc le même signe et la même valeur. Comme le LVDT est mis à zéro en $Z_0$, on obtient
 
-$$\boxed{z=\sigma(Z-Z_0)}$$
-
-Ainsi, pour un même sens positif, $z=Z-Z_0$ ; pour des sens opposés, $z=Z_0-Z$. Le facteur $\sigma$ permet de garder des résultats signés sans attribuer au dessin absent un sens de flèche arbitraire.
+$$\boxed{z=Z-Z_0}$$
 
 ### Q36
 > [!INDICATION]
@@ -632,13 +649,13 @@ Ainsi, pour un même sens positif, $z=Z-Z_0$ ; pour des sens opposés, $z=Z_0-Z$
 
 Avec $x=Z-Z_0$, l'équation est celle d'un oscillateur amorti. Les exposants de son mouvement libre sont les racines de
 
-$$mp^2+bp+k=0$$
+$$mp^2+\lambda p+k=0$$
 
-Si $b^2<4mk$, ces racines sont complexes conjuguées et le mouvement non trivial oscille en s'atténuant. Si $b^2\geq4mk$ et $b>0$, les racines sont réelles négatives : pas de terme oscillant. Le minimum est donc
+Si $0<\lambda<2\sqrt{mk}$, les racines sont complexes conjuguées et le mouvement non trivial oscille en s'atténuant. Si $\lambda\geq2\sqrt{mk}$, les racines sont réelles négatives et le retour est apériodique. Le minimum est donc
 
-$$\boxed{b_{\min}=2\sqrt{mk}}$$
+$$\boxed{\lambda_{\min}=2\sqrt{mk}}$$
 
-Au seuil, en posant $\omega_0=\sqrt{k/m}$, la réponse pour le lâcher indiqué est $x(t)=x(0)(1+\omega_0t)e^{-\omega_0t}$. Elle garde le signe de $x(0)$ et revient de façon monotone à zéro. Dans la suite, le système mécanique **sans** force de commande est suramorti puisque $b>b_{\min}$.
+Au seuil, en posant $\omega_0=\sqrt{k/m}$, la réponse pour le lâcher indiqué est $x(t)=x(0)(1+\omega_0t)e^{-\omega_0t}$. Elle garde le signe de $x(0)$ et revient de façon monotone à zéro. Dans la suite, le système mécanique **sans** force de commande est suramorti puisque $\lambda>\lambda_{\min}$.
 
 ### IV.B — Étude simplifiée du boîtier mobile
 
@@ -652,18 +669,18 @@ La position absolue de $G$ sur l'axe est $Z_1+Z$. Une puis deux dérivations don
 
 $$\begin{aligned}
 \vec v_G&=(v_1+\dot Z)\vec u_Z,\\
-\vec a_G&=(a_1+\ddot Z)\vec u_Z,
+\vec a_G&=(\gamma_1+\ddot Z)\vec u_Z,
 \end{aligned}$$
 
-où $a_1=\ddot Z_1$ est l'accélération algébrique du boîtier. L'amortisseur, lui, a une extrémité entraînée à $v_1$ et l'autre à $v_1+\dot Z$ : la vitesse à utiliser dans sa loi est toujours $\dot Z$. Le rappel élastique reste lui aussi une fonction de la position relative. En écrivant $m(a_1+\ddot Z)=-b\dot Z-k(Z-Z_0)$, on trouve
+où $\gamma_1=\ddot Z_1$ est l'accélération algébrique du boîtier. L'amortisseur a une extrémité entraînée à $v_1$ et l'autre à $v_1+\dot Z$. La vitesse à utiliser dans sa loi est donc $\dot Z$. Le rappel élastique reste lui aussi une fonction de la position relative. La deuxième loi de Newton donne
 
-$$\boxed{m\ddot Z+b\dot Z+k(Z-Z_0)=-m a_1}$$
+$$\boxed{m\ddot Z+\lambda\dot Z+k(Z-Z_0)=-m\gamma_1}$$
 
-Pour que l'on puisse parler d'une position relative finale fixe, considérons une accélération $a_1$ constante. Les dérivées de **$Z$** sont alors nulles à l'équilibre relatif, mais l'accélération absolue de $G$ est encore $a_1$. La déformation du ressort permet précisément de fournir à la masse cette accélération. Il vient
+Pour déterminer une position relative finale fixe, considérons une accélération $\gamma_1$ constante. À l'équilibre relatif, les dérivées de **$Z$** sont nulles et l'accélération absolue de $G$ vaut $\gamma_1$. La force de rappel du ressort fournit à la masse cette accélération. Il vient
 
-$$Z'_0=Z_0-\frac{m a_1}{k}$$
+$$Z'_0=Z_0-\frac{m\gamma_1}{k}$$
 
-$$z'_0=-\sigma\frac{m a_1}{k}$$
+$$z'_0=-\frac{m\gamma_1}{k}$$
 
 Une échelle convenablement graduée permet donc de lire **l'accélération et son sens**. Un mouvement uniforme du boîtier ne produit aucun déplacement final. Si l'accélération varie rapidement, le déplacement n'est plus la lecture instantanée de cette formule statique : il faut utiliser l'équation différentielle.
 
@@ -675,42 +692,51 @@ Une échelle convenablement graduée permet donc de lire **l'accélération et s
 > Remplacer d'abord la tension par le déplacement dans la force de commande. La force agit-elle comme une raideur, un amortissement ou une inertie ?
 
 > [!INDICATION]
-> Séparer le calcul statique du calcul des pôles. Pour régler la rapidité sans oscillations, suivre ce que devient le pôle lent lorsque les deux pôles réels se rapprochent.
+> Pour régler la rapidité, comparer la décroissance du transitoire en régime oscillant et en régime apériodique lorsque l'amortissement augmente.
 
 #### Solution
 
-Écrivons $V_{\mathrm{out}}=K'_s z$ et appelons $G_F$ le gain de force algébrique du moteur défini par $F_Z=G_F V_{\mathrm{out}}$. Cela rétablit un coefficient en $\mathrm{N\,V^{-1}}$ sans présumer le signe perdu dans le texte. Comme $z=\sigma(Z-Z_0)$, le moteur fournit la force $\sigma G_FK'_s(Z-Z_0)$. Pour un asservissement de rappel, elle s'oppose à $Z-Z_0$. Posons donc
+Avec $V_{\mathrm{out}}=K_{s0}z$, la force motrice projetée sur l'axe vaut $F_Z=\beta V_{\mathrm{out}}$. En remplaçant $z$ par $Z-Z_0$, on trouve une force $\beta K_{s0}(Z-Z_0)$. Elle s'ajoute à la force du ressort et donne la raideur effective
 
-$$k_{\mathrm{eff}}=k-\sigma G_FK'_s$$
+$$k_{\mathrm{eff}}=k-\beta K_{s0}$$
 
-Par exemple, si les axes sont de même sens et que le moteur exerce $F_Z=-g_F V_{\mathrm{out}}$ avec $g_F K'_s>0$, alors $k_{\mathrm{eff}}=k+g_FK'_s$. Le gain de boucle a bien la dimension d'une **raideur**, et non d'un coefficient de frottement.
+Le produit $\beta K_{s0}$ a bien la dimension d'une raideur. S'il est négatif, la force motrice s'oppose au déplacement et renforce le rappel.
 
 En ajoutant la force au second membre de Q37 et en regroupant les termes proportionnels au déplacement, on obtient successivement
 
-$$\boxed{m\ddot Z+b\dot Z+k_{\mathrm{eff}}(Z-Z_0)=-ma_1}$$
+$$\boxed{m\ddot Z+\lambda\dot Z+k_{\mathrm{eff}}(Z-Z_0)=-m\gamma_1}$$
 
-$$\boxed{m\ddot z+b\dot z+k_{\mathrm{eff}}z=-\sigma ma_1}$$
+$$\boxed{m\ddot z+\lambda\dot z+k_{\mathrm{eff}}z=-m\gamma_1}$$
 
-Pour $b>0$ et $k_{\mathrm{eff}}>0$, le système est stable. À accélération constante, dans la course utile du LVDT, il atteint l'équilibre relatif
+Pour $\lambda>0$ et $k_{\mathrm{eff}}>0$, le système est stable. À accélération constante, dans la course utile du LVDT, il atteint l'équilibre relatif
 
 $$\begin{aligned}
-z_{\mathrm{eq}}&=-\frac{\sigma m}{k_{\mathrm{eff}}}a_1,\\
-V_{\mathrm{out,eq}}&=-\frac{\sigma mK'_s}{k_{\mathrm{eff}}}a_1.
+z_{\mathrm{eq}}&=-\frac{m}{k_{\mathrm{eff}}}\gamma_1,\\
+V_{\mathrm{out,eq}}&=-\frac{mK_{s0}}{k_{\mathrm{eff}}}\gamma_1.
 \end{aligned}$$
 
 La tension finale donne l'accélération après étalonnage. Augmenter la raideur de rappel diminue le déplacement nécessaire pour mesurer cette accélération.
 
-**Réglage dynamique.** Les pôles sont les racines de $mp^2+bp+k_{\mathrm{eff}}=0$. Pour $b$ fixé et une raideur faible, l'un des pôles réels est proche de zéro : il impose un retour lent. En augmentant la raideur, on rapproche les deux pôles jusqu'au pôle double. Au-delà, on obtient des oscillations, avec la même partie réelle $-b/(2m)$ pour les deux pôles. La limite la plus rapide **sans oscillation** est donc le réglage critique :
+**Réglage dynamique.** Les pôles sont les racines de $mp^2+\lambda p+k_{\mathrm{eff}}=0$. À raideur effective fixée, tant que les pôles sont complexes, la décroissance de l'enveloppe est fixée par $\lambda/(2m)$. Elle devient donc plus rapide lorsque $\lambda$ augmente. Une fois les pôles réels, le taux de décroissance est limité par l'opposé du pôle le plus proche de zéro.
 
-$$\boxed{k_{\mathrm{eff}}=\frac{b^2}{4m}}$$
+$$-p_{\mathrm{lent}}=\frac{2k_{\mathrm{eff}}}{\lambda+\sqrt{\lambda^2-4mk_{\mathrm{eff}}}}$$
 
-Si l'on règle le gain moteur, la raideur à ajouter est $-\sigma G_FK'_s=b^2/(4m)-k$, positive puisque $b>b_{\min}$. Si l'on règle plutôt l'amortisseur à raideur donnée, la même condition s'écrit $b=2\sqrt{m k_{\mathrm{eff}}}$.
+Ce taux diminue lorsque $\lambda$ augmente en régime apériodique. La décroissance est donc la plus rapide au régime critique.
+
+$$\boxed{\lambda_{\mathrm{crit}}=2\sqrt{m(k-\beta K_{s0})}}$$
+
+Comme la suite du sujet suppose $\lambda>\lambda_{\min}$, ce réglage exige $\beta K_{s0}<0$. La commande exerce alors un rappel supplémentaire.
 
 **Temps de réponse.** Au régime critique, le transitoire est de la forme $(A+Bt)e^{-t/\tau}$ avec
 
-$$\boxed{\tau=\frac{2m}{b}=\sqrt{\frac{m}{k_{\mathrm{eff}}}}}$$
+$$\boxed{\begin{aligned}
+\tau&=\frac{2m}{\lambda_{\mathrm{crit}}}\\
+&=\sqrt{\frac{m}{k_{\mathrm{eff}}}}.
+\end{aligned}}$$
 
-La réponse s'établit en quelques $\tau$. Pour préciser la convention : à la suite d'un échelon d'accélération depuis le repos, l'écart relatif à la valeur finale est $(1+x)e^{-x}$ en module, avec $x=t/\tau$. Il atteint $0{,}05$ vers $x=4{,}7$, soit $t_{5\,\%}\simeq4{,}7\tau$. Sans tolérance imposée, seul l'ordre de grandeur du temps de réponse a un sens. Le réglage critique est celui du retour apériodique rapide, pas une règle universelle d'optimisation d'un temps à tolérance fixée si l'on autorise un dépassement.
+La réponse s'établit en quelques $\tau$. Pour un échelon d'accélération depuis le repos, l'écart relatif à la valeur finale est $(1+x)e^{-x}$ en module, avec $x=t/\tau$.
+
+Il atteint $0{,}05$ vers $x=4{,}7$, soit $t_{5\,\%}\simeq4{,}7\tau$.
 
 ## Bilan
 

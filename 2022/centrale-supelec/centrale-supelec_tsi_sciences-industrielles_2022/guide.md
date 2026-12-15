@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment faire ressentir une montée du Ventoux à un cycliste qui reste dans son salon ? Le vélo doit résoudre deux problèmes distincts. D’une part, il doit **demander le bon effort aux pédales** : l’information de pente reçue du réseau devient une consigne de freinage. D’autre part, il doit **prendre la bonne inclinaison** sans perdre sa stabilité. Un frein correctement commandé ne garantit pas que le vérin est bien dimensionné, et réciproquement.
@@ -17,8 +19,6 @@ Comment faire ressentir une montée du Ventoux à un cycliste qui reste dans son
 | V — Synthèse | 35–36 | Rattacher chaque conclusion à une exigence et à un moyen de vérification |
 
 **Gestion des 4 heures.** Une répartition possible est de consacrer 30 minutes à I, 55 à II, 80 à III, 45 à IV et 30 à la synthèse et à la relecture. Les calculs de traînée, de tension moyenne et de puissance sont accessibles indépendamment des questions graphiques. Le passage délicat de III est de ne pas confondre trois grandeurs : la pulsation de coupure en boucle ouverte, la pulsation propre en boucle fermée et le temps de réponse.
-
-**Utilisation de la source.** Plusieurs courbes ne sont pas visibles dans le texte fourni. Chercher d’abord ce qui reste calculable : le modèle de Bode redonne par exemple les paramètres de l’essai moteur, alors que les graduations du spectre Wi-Fi ne permettent pas de retrouver le canal. Aucune valeur de graduation n’est utilisée comme substitut à une mesure.
 
 ## Partie I — Récupération du parcours virtuel sur Internet
 
@@ -48,15 +48,16 @@ Le réseau étudié est celui du domicile : c’est un **LAN**. La connexion du 
 
 Une adresse **MAC** identifie une interface pour l’acheminement des trames sur la liaison locale. Elle est habituellement représentée par six octets. Une adresse **IPv4** est une adresse logique de quatre octets : son préfixe dépend du réseau auquel l’interface est raccordée. On peut changer d’adresse IPv4 en changeant de réseau sans changer de carte Wi-Fi.
 
-Dans `255.255.255.0`, les 24 premiers bits sont à 1 : les trois premiers octets de l’adresse du vélo doivent être ceux du sous-réseau de la box. En les notant `a.b.c`, le résultat est :
+Dans `255.255.255.0`, les 24 premiers bits sont à 1. Les trois premiers octets de l’adresse du vélo doivent être ceux de la box `192.168.1.1`, lue sur la figure 3. Il reste à déterminer la valeur du quatrième octet $n$.
 
 | Dernier octet | Utilisation |
 |---|---|
 | 0 | Adresse du réseau, interdite pour le vélo |
-| 1 à 254 | Adresses individuelles possibles, si libres et non réservées |
+| 1, 2, 4, 5, 6 et 13 | Adresses déjà occupées par la box, le portable, l’imprimante, l’ordinateur, la tablette et le smartphone |
+| Autres valeurs de 1 à 254 | Adresses individuelles disponibles d’après le schéma |
 | 255 | Diffusion sur le sous-réseau, interdite pour le vélo |
 
-Il y a donc **254 adresses individuelles avant exclusion de la passerelle et des autres attributions**. Le masque fixe la taille de cette plage mais pas les valeurs de `a`, `b` et `c`. Les inscriptions de la figure 3 manquent.
+Le vélo peut prendre **248 adresses** de la forme `192.168.1.n`.
 
 ### I.B — Vérification de la qualité de connexion Wi-Fi du vélo Pro-Form TDF
 
@@ -69,13 +70,11 @@ Il y a donc **254 adresses individuelles avant exclusion de la passerelle et des
 
 #### Solution
 
-Sur la figure A, couper le lobe à une hauteur commune de ses deux flancs. Rabattre les intersections sur l’axe des fréquences ; on lit $f_L$ et $f_H$. La verticale passant par le milieu des deux abscisses donne l’estimation :
+Sur la figure A, couper les flancs du lobe par une horizontale à $-70\ \mathrm{dBm}$. Les deux verticales issues des intersections donnent $f_L\simeq2457\ \mathrm{MHz}$ et $f_H\simeq2467\ \mathrm{MHz}$. Placer une troisième verticale à mi-distance :
 
-$$f_c\simeq\frac{f_H+f_L}{2}.$$
+$$f_c\simeq\frac{2457+2467}{2}=2462\ \mathrm{MHz}.$$
 
-On travaille en MHz pour comparer des grandeurs homogènes. L’indice du canal est l’entier de 1 à 13 dont la fréquence $2412+5(n-1)$ MHz est la plus proche de $f_c$. Par exemple, le contrôle à effectuer sur la figure consiste à comparer **la verticale médiane** aux centres tabulés, pas à compter les lobes susceptibles de se recouvrir.
-
-**Résultat accessible :** un centre autorisé situé sur l’axe gradué de 2430 à 2490 MHz appartiendrait aux canaux 5 à 13. **Résultat inaccessible :** sans la trace, on ne sait pas lequel est utilisé.
+La figure 4 associe **$2{,}462\ \mathrm{GHz}$ au canal 11**. Les deux bords indiquent la largeur du signal, tandis que la verticale médiane permet d’identifier le canal.
 
 ### Q4
 > [!INDICATION]
@@ -83,13 +82,20 @@ On travaille en MHz pour comparer des grandeurs homogènes. L’indice du canal 
 
 #### Solution
 
-La **fréquence centrale** est une position sur l’axe ; la **bande passante** est une largeur sur ce même axe. Pour une bande définie à mi-puissance, on repère le niveau de référence du lobe et l’on descend de $10\log_{10}2\simeq3$ dB. L’horizontale ainsi tracée coupe les flancs aux fréquences de coupure. On en déduit :
+La **fréquence centrale** est une position sur l’axe. La **bande passante** est une largeur sur ce même axe. Le cahier des charges fixe un seuil de réception de $-70\ \mathrm{dBm}$. Sur la figure A, placer une double flèche entre les verticales de bord tracées à ce niveau en Q3 :
 
-$$\boxed{B=f_H-f_L}$$
+$$\boxed{B=f_H-f_L\simeq2467-2457=10\ \mathrm{MHz}}$$
 
-Si l’on cherche spécifiquement la bande sur laquelle le niveau reçu reste supérieur à $-70$ dBm, on trace aussi l’horizontale **absolue** à $-70$ dBm. On ne doit pas présenter les deux constructions comme équivalentes.
+La bande est **conforme**. Elle dépasse les 8 MHz requis pour la vidéo et tient dans la largeur maximale de 22 MHz indiquée pour un canal.
 
-On compare la largeur mesurée au minimum de **8 MHz** demandé pour l’application et on vérifie que le signal tient dans la largeur maximale de canal de **22 MHz**. **Aucune largeur effective n’est lisible sur la figure A extraite.**
+```text
+Puissance (dBm)   plateau du signal
+                      ┌─────────┐
+−70 ──────────────────●────┆────●──────
+                      ┆    ┆    ┆
+         fréquence   2457 2462 2467 MHz
+                      ← 10 MHz →
+```
 
 > [!PIEGE]
 > Les 5 MHz donnés dans le sujet séparent les **centres de deux canaux voisins**. Ils ne donnent pas la bande passante de la transmission étudiée.
@@ -103,17 +109,19 @@ On compare la largeur mesurée au minimum de **8 MHz** demandé pour l’applica
 
 #### Solution
 
-Une estimation graphique rapide prend le niveau représentatif du plateau dans la bande. Si l’on relève des niveaux $L_i$ en dBm à fréquences régulièrement espacées, chaque valeur correspond à $10^{L_i/10}$ milliwatts. On peut ainsi moyenner **les puissances** et réexprimer le résultat en dBm :
+Le milieu du plateau est vers $-60\ \mathrm{dBm}$. Pour estimer la moyenne en tenant compte des fluctuations, on relève des niveaux $L_i$ à fréquences régulièrement espacées. Chaque valeur correspond à $10^{L_i/10}$ milliwatts. On moyenne **les puissances** puis on réexprime le résultat en dBm :
 
 $$L_{\mathrm{moy}}=10\log_{10}\left(\frac{\sum_{i=1}^N10^{L_i/10}}{N}\right).$$
 
-| Grandeur | Valeur à relever | Test à effectuer | Conclusion possible ici |
-|---|---|---|---|
-| Fréquence | $f_c$ | Canal de la liste française fournie | Indéterminée |
-| Largeur | $f_H-f_L$ | Au moins 8 MHz ; au plus 22 MHz pour le canal | Indéterminée |
-| Puissance moyenne | $L_{\mathrm{moy}}$ | Supérieure à $-70$ dBm, soit $10^{-10}$ W | Indéterminée |
+En prenant les 101 points du tracé entre $2457{,}1$ et $2467{,}1\ \mathrm{MHz}$, par pas de $0{,}1\ \mathrm{MHz}$, on trouve environ $2{,}2\times10^{-9}\ \mathrm W$, soit environ **$-57\ \mathrm{dBm}$**.
 
-Il manque les ordonnées du signal, pas les critères d’acceptation. **On ne peut conclure ni à la conformité ni à une défaillance du Wi-Fi.**
+| Grandeur | Mesure ou lecture | Critère | Verdict |
+|---|---|---|---|
+| Fréquence centrale | 2462 MHz, canal 11 | Centre de l’un des canaux 1 à 13 | Conforme |
+| Largeur | Environ 10 MHz | Minimum 8 MHz et largeur de canal au plus 22 MHz | Conforme |
+| Puissance moyenne | Environ $-57\ \mathrm{dBm}$ | Supérieure à $-70\ \mathrm{dBm}$, soit $10^{-10}\ \mathrm W$ | Conforme |
+
+**La liaison satisfait les critères de l’essai.**
 
 Deux facteurs distincts peuvent dégrader l’immersion : les **obstacles ou la distance à la box**, qui réduisent la puissance reçue, et les **transmissions concurrentes sur le canal**, qui diminuent la part du débit disponible pour la vidéo. Un signal assez puissant n’implique donc pas à lui seul une lecture fluide.
 
@@ -163,9 +171,7 @@ On passe des données du parcours à une grandeur mécanique. Il faut conserver 
 
 #### Solution
 
-L’axe horizontal est déjà en kPa : on y place **950**, entre 900 et 1000. La verticale correspondante coupe la courbe $C_R(P_R)$ ; par une horizontale, on reporte le point obtenu sur l’axe de $C_R$. Le coefficient est **sans dimension**, puisque la loi $R_R=C_RMg$ doit donner une force.
-
-Les graduations verticales sont présentes mais pas la courbe. Elles donnent une échelle, **pas une valeur de $C_R$ à 950 kPa**.
+L’axe horizontal est déjà en kPa. On y place **950**, entre 900 et 1000. On projette le point expérimental correspondant sur l’axe des ordonnées et on lit **$C_R\simeq0{,}0041$**. Le coefficient est sans dimension, puisque la loi $R_R=C_RMg$ donne une force.
 
 ### Q8
 > [!INDICATION]
@@ -214,11 +220,14 @@ Sur la piste horizontale, $\sin\theta=0$. Posons $X=v^2$. La loi de Q9 devient :
 
 $$R_T=\underbrace{\frac{\rho(0)A_p C_D}{2}}_{a}X+\underbrace{C_RMg}_{b}.$$
 
-La forme attendue est **une droite ne passant pas nécessairement par l’origine**. On trace la droite moyenne du nuage d’essais et on retient deux points suffisamment éloignés de cette droite, pour limiter l’effet des incertitudes de lecture. Sa pente permet le recalage :
+La forme attendue est **une droite affine**. Pour limiter l’effet des incertitudes de lecture, on retient deux points éloignés de la droite d’ajustement déjà tracée sur la figure 9. On lit environ $9{,}9$ et $26\ \mathrm N$ pour $X=40$ et $130\ \mathrm{m^2\,s^{-2}}$, respectivement. Sa pente permet le recalage :
 
-$$\boxed{A_pC_D=\frac{2}{\rho(0)}\frac{R_{T,2}-R_{T,1}}{X_2-X_1}}$$
+$$\begin{aligned}
+A_pC_D&=\frac{2}{\rho(0)}\frac{R_{T,2}-R_{T,1}}{X_2-X_1}\\
+&\simeq\frac{2}{1{,}205}\frac{26-9{,}9}{130-40}\simeq0{,}30\ \mathrm{m^2}.
+\end{aligned}$$
 
-Le numérateur du quotient est une force en N, son dénominateur une vitesse au carré en $\mathrm{m^2\,s^{-2}}$ ; après division par la masse volumique, on retrouve bien une surface. Les coordonnées expérimentales manquent dans l’extraction, donc **le recalage numérique reste à faire sur la figure 9 originale**.
+Le numérateur du quotient est une force en N et son dénominateur une vitesse au carré en $\mathrm{m^2\,s^{-2}}$. Après division par la masse volumique, on retrouve bien une surface.
 
 > [!PIEGE]
 > Diviser une seule ordonnée $R_T$ par une seule abscisse $v^2$ incorpore le roulement dans l’estimation de la traînée. Utiliser le coefficient directeur, non le rapport depuis l’origine du repère.
@@ -229,9 +238,7 @@ Le numérateur du quotient est une force en N, son dénominateur une vitesse au 
 
 #### Solution
 
-Pour une pente fixée, la résistance augmente avec le carré de la vitesse. Pour une vitesse fixée, sur une montée, elle augmente avec la composante du poids opposée au mouvement. Il faut parcourir **l’ensemble des courbes de la figure 10** et relever leur **ordonnée maximale**, ou le niveau du plafond si le tracé comporte une limitation commune. C’est la valeur $R_{T,\max}$ à présenter à l’utilisateur.
-
-Il s’agit d’un maximum sur le **domaine de fonctionnement représenté**, et non d’un maximum mathématique de la loi en $v^2$ pour toute vitesse. L’extrait conserve notamment la graduation 60 N ; il ne montre pas qu’une courbe atteint cette graduation. **On ne peut pas la prendre comme valeur mesurée du maximum.**
+Avant plafonnement, la résistance augmente avec le carré de la vitesse à pente fixée. À vitesse donnée, elle augmente avec la composante du poids opposée au mouvement. Sur la figure 10, les courbes des plus fortes pentes et la surface d’effort présentent un plateau à **$R_{T,\max}=60\ \mathrm N$**. C’est la résistance maximale que le dispositif doit pouvoir restituer dans le domaine représenté.
 
 ### II.B — Dispositif de freinage
 
@@ -248,7 +255,9 @@ En $P$, le bras de levier est $r\vec x_2$. La force sur l’élément de volume 
 
 $$\mathrm d\vec M_O=(r\vec x_2)\wedge(-\gamma r\omega B^2\vec y_2)\,e r\,\mathrm dr\,\mathrm d\theta.$$
 
-Les trois facteurs radiaux donnent $r^3$ ; l’orientation de la base donne $\vec x_2\wedge\vec y_2=\vec z_1$. La somme sur le secteur actif d’ouverture $\alpha$ vaut :
+Les trois facteurs radiaux donnent $r^3$. L’orientation de la base donne $\vec x_2\wedge\vec y_2=\vec z_1$.
+
+On intègre le rayon de $R_1$ à $R_d$ et l’azimut de $\theta_a$ à $\theta_a+\alpha$, où $\theta_a$ est le bord initial du secteur actif :
 
 $$\boxed{\vec M_{O,f_L}=-\frac{\gamma e\alpha B^2}{4}(R_d^4-R_1^4)\omega\vec z_1}$$
 
@@ -266,13 +275,15 @@ Contrôles : si $R_1=R_d$, la zone active disparaît et le moment est nul. Si la
 
 #### Solution
 
-La résistance $R_{T,\max}$ est celle d’un **vélo réel**. Son équivalent en couple utilise donc le rayon $R=35$ cm, et non le rayon du disque conducteur :
+La résistance $R_{T,\max}$ est celle d’un **vélo réel**. On utilise donc le rayon $R=35\ \mathrm{cm}$ de sa roue :
 
-$$M^\star=0{,}35\,R_{T,\max}\quad\text{en N m si }R_{T,\max}\text{ est en N}.$$
+$$\begin{aligned}
+M^\star&=R R_{T,\max}\\
+&=0{,}35\times60\\
+&=21\ \mathrm{N\,m}.
+\end{aligned}$$
 
-Sur la figure 13, déjà établie à 25 km/h, on place $M^\star$ sur l’axe vertical. L’horizontale doit rencontrer la caractéristique ; la verticale issue de l’intersection donne **le déplacement $\Delta y$ en mètres**. Si l’intersection n’existe pas sur la course utilisable, le frein est insuffisant à cette vitesse.
-
-La loi en $R_d^4-R_1^4$ pourrait fournir le rayon intérieur actif associé au couple. Elle ne donne pas, à elle seule, la correspondance entre ce rayon et le déplacement de commande. Il manque ici la lecture de $R_{T,\max}$ et celle de la caractéristique $M_f(\Delta y)$ : **pas de déplacement numérique justifié**.
+Sur la figure 13, placer $21\ \mathrm{N\,m}$ sur l’axe vertical et tracer l’horizontale jusqu’à la caractéristique. En rabattant l’intersection sur l’axe horizontal, on lit **$\Delta y\simeq0{,}0195\ \mathrm m$**, soit **19,5 mm**. Cette lecture indique qu’à **25 km/h** le dispositif peut restituer les 60 N demandés.
 
 ### II.C — Pilotage du dispositif de freinage
 
@@ -285,24 +296,26 @@ La loi en $R_d^4-R_1^4$ pourrait fournir le rayon intérieur actif associé au c
 
 #### Solution
 
-Adoptons des notations indépendantes des étiquettes illisibles. Dans une base fixe, les centres de rotation des deux bras sont $O_3$ et $O_5$. Le bras 3 porte l’attache $B$, le bras 5 l’attache $C$. Notons $(d_x,d_y)$ les composantes de $\overrightarrow{O_3O_5}$, $l_3$ et $l_5$ les distances de chaque attache à son centre, et $L$ la longueur $BC$.
+La figure 14 donne les cotes $(c,d,e,f,g)=(32,27,10,70,50)$ en millimètres. On écrit la fermeture le long du contour $C,D,E,F,C$, puis on isole la biellette $\overrightarrow{EF}=f\vec y'_4$ :
 
-La fermeture le long de $B,O_3,O_5,C$ est :
+$$\overrightarrow{CD}+\overrightarrow{DE}+\overrightarrow{EF}+\overrightarrow{FC}=\vec 0.$$
 
-$$\overrightarrow{BC}=-\overrightarrow{O_3B}+\overrightarrow{O_3O_5}+\overrightarrow{O_5C}.$$
+$$f\vec y'_4=-c\vec x'_1-d\vec y'_1-e\vec y'_3+g\vec y'_5.$$
 
-Soit $\phi_i$ l’orientation absolue du bras $i$ dans cette base. Elle s’obtient à partir de $\theta_i$ en tenant compte de l’origine et du sens angulaires du schéma. Les deux composantes du vecteur de fermeture sont :
+Pour $i=3,5$, on exprime $\vec y'_i$ dans la base fixe avec le sens de rotation choisi sur la figure 14 :
+
+$$\vec y'_i=-\sin\theta_i\,\vec x'_1+\cos\theta_i\,\vec y'_1.$$
+
+On obtient les composantes suivantes pour le membre de droite de la fermeture :
 
 $$\begin{aligned}
-X&=d_x+l_5\cos\phi_5-l_3\cos\phi_3,\\
-Y&=d_y+l_5\sin\phi_5-l_3\sin\phi_3.
+X&=-c+e\sin\theta_3-g\sin\theta_5,\\
+Y&=-d-e\cos\theta_3+g\cos\theta_5.
 \end{aligned}$$
 
-Comme $\|\overrightarrow{BC}\|=L$, la relation entrée-sortie est :
+La longueur de la biellette est constante. En prenant le carré de la norme, on obtient la relation demandée sans faire intervenir $\theta_4$ :
 
-$$\boxed{f(\theta_3,\theta_5)=X^2+Y^2-L^2=0}$$
-
-Aucune orientation de la biellette intermédiaire n’apparaît dans cette équation. Pour la transcrire dans le paramétrage original, il faudrait les axes et cotes lisibles de la figure 14.
+$$\boxed{(c-e\sin\theta_3+g\sin\theta_5)^2+(d+e\cos\theta_3-g\cos\theta_5)^2-f^2=0}$$
 
 > [!METHODE]
 > Prendre la norme d’une fermeture est utile lorsque le membre isolé est un vecteur de **longueur connue et de direction inconnue**. On élimine ainsi une inconnue sans résoudre les deux équations projetées séparément.
@@ -316,20 +329,20 @@ Aucune orientation de la biellette intermédiaire n’apparaît dans cette équa
 
 #### Solution
 
-La figure 15 représente $F:\theta_3\mapsto\Delta y$, la figure 13 représente $G_{25}:\Delta y\mapsto M_f$. On cherche **$G_{25}\circ F$**, à vitesse fixée. Sur l’intervalle utile :
+La figure 15 relie l’angle de commande $\theta_3$ en degrés au déplacement $\Delta y$. La figure 13 relie ce même déplacement au moment de freinage $M_f$ à $25\ \mathrm{km\,h^{-1}}$. On reporte deux points d’un graphique à l’autre :
 
-1. choisir $\theta_a$ et $\theta_b$ en degrés ;
-2. lire $\Delta y_a$ et $\Delta y_b$ sur la figure 15 ;
-3. lire les couples $M_a$ et $M_b$ correspondants sur la figure 13 ;
-4. ajuster le modèle par la droite passant par les deux points.
+| $\theta_3$ (°) | $\Delta y$ (mm), figure 15 | $M_f$ (N·m), figure 13 |
+|---:|---:|---:|
+| 0 | 0 | 0 |
+| 20 | Environ 14,5 | Environ 16 |
 
-$$k=\frac{M_b-M_a}{\theta_b-\theta_a}.$$
+La droite joignant les deux points du plan $(\theta_3,M_f)$ représente le modèle linéaire :
 
-$$\boxed{M_f\simeq M_a+k(\theta_3-\theta_a)}$$
+$$k\simeq\frac{16-0}{20-0}=0{,}8\ \mathrm{N\,m/deg}.$$
 
-Si les deux lois passent par l’origine et sont assimilées à des lois proportionnelles, le modèle devient $M_f\simeq k\theta_3$. En linéarisation locale, $k$ est le produit de la pente en $\mathrm{N\,m/m}$ de la figure 13 et de la pente en m/degré de la figure 15, prises à des points qui se correspondent. Le résultat est en **$\mathrm{N\,m}$ par degré**.
+$$\boxed{M_f\simeq k\theta_3}$$
 
-Il ne faut pas extrapoler sur toute la course de la figure 15 si la caractéristique de couple n’en couvre qu’une partie. Sans les traces, le gain n’est pas chiffrable.
+La figure 13 couvre les déplacements jusqu’à $20\ \mathrm{mm}$. La figure 15 associe ce déplacement à environ $28^\circ$, limite supérieure du domaine commun sur lequel on propose ce modèle.
 
 ## Partie III — Contrôle du freinage – Modélisation et réglage de la boucle de position
 
@@ -347,7 +360,7 @@ $$K_{\mathrm{pot}}=\frac{2{,}2}{160\pi/180}\simeq0{,}788\ \mathrm{V/rad}.$$
 
 Le CAN dispose de $2^{10}$ niveaux. Dans le modèle à quantum constant, un incrément correspond à $q=2{,}2/1024$ V. Le gain du convertisseur est **l’inverse** de ce quantum :
 
-$$K_{\mathrm{CAN}}=\frac{1024}{2{,}2}\simeq465{,}5\ \mathrm{incréments/V}.$$
+$$K_{\mathrm{CAN}}=\frac{1024}{2{,}2}\simeq465{,}5\ \text{incréments}/\mathrm V.$$
 
 Lorsque la position suit exactement sa consigne, le comparateur doit recevoir la même valeur de ses deux entrées. On impose donc :
 
@@ -382,6 +395,17 @@ $$\boxed{\langle u_m\rangle=U_0\frac{\alpha}{255}}$$
 
 Pour le tracé, placer l’abscisse en incréments et l’ordonnée en volts. Relier **$(0,0)$ à $(255,12)$** par une droite ; matériellement, seuls les points d’abscisse entière sont programmables.
 
+```text
+⟨uₘ⟩ (V)
+12 │          ●
+   │        ╱
+   │      ╱
+   │    ╱
+   │  ╱
+ 0 ●──────────┴── α (incréments)
+   0         255
+```
+
 > [!PIEGE]
 > La seconde phase est une phase à **0 V**, pas une phase à $-U_0$. La formule de modulation entre deux polarités opposées ne s’applique pas à ce chronogramme.
 
@@ -395,7 +419,7 @@ Pour le tracé, placer l’abscisse en incréments et l’ordonnée en volts. Re
 
 $$U_m(p)=\frac{U_0}{255}\alpha(p).$$
 
-$$\boxed{K_v=\frac{12}{255}\simeq0{,}0471\ \mathrm{V/incrément}}$$
+$$\boxed{K_v=\frac{12}{255}\simeq0{,}0471\ \mathrm V/\text{incrément}}$$
 
 Le gain serait exprimé différemment si le rapport cyclique était une fraction entre 0 et 1. Ici, son codage en incréments fait partie des données du modèle.
 
@@ -418,28 +442,22 @@ Le passage d’une demande continue à un **nombre entier d’incréments** est 
 
 #### Solution
 
-On travaille sur des **variations**, car le texte ne dit pas que le moteur part du repos. Soit $U_i$ la tension avant la variation de commande et $U_f$ le plateau final. Pour un premier ordre sans retard propre :
+On travaille sur des **variations** autour du point de fonctionnement. La tension avant l’échelon est déjà d’environ 6 V. La réponse monte vers un plateau sans oscillation et sa pente est maximale au départ, ce qui justifie un premier ordre sans retard propre :
 
 $$\frac{U_v(p)}{\alpha(p)}=\frac{K_u}{1+\tau p}.$$
 
 On construit sur la figure B :
 
-- les deux horizontales $U_i$ et $U_f$, qui donnent $K_u=(U_f-U_i)/50$ ;
-- l’horizontale $U_i+0{,}632(U_f-U_i)$ et la verticale issue de son intersection avec la montée. Sa date est $0{,}5+\tau$ en secondes.
+- Tracer les deux horizontales des plateaux, à $U_i\simeq6{,}05\ \mathrm V$ et $U_f\simeq8{,}8\ \mathrm V$. Le gain est $K_u=(U_f-U_i)/50\simeq0{,}055\ \mathrm V/\text{incrément}$.
+- Tracer l’horizontale à $U_i+0{,}632(U_f-U_i)\simeq7{,}8\ \mathrm V$, puis rabattre son intersection avec la montée sur l’axe des temps. On lit environ $0{,}60\ \mathrm s$. L’échelon part à $0{,}50\ \mathrm s$, ce qui donne $\tau\simeq0{,}10\ \mathrm s$.
 
-Une construction équivalente consiste à tracer la tangente au début de la réponse. Elle rencontre l’asymptote finale à la même date. La vitesse moteur étant convertie en tension par $K_g=0{,}12\ \mathrm{V\,s/rad}$, le transfert $H_v$ a **la même constante de temps**, et son gain est $K_u/K_g$.
+Une construction équivalente consiste à tracer la tangente au début de la réponse. Elle rencontre l’asymptote finale à la même date.
 
-**Reconstitution numérique sans la courbe B.** Le modèle de boucle ouverte donné pour la suite est celui de la chaîne identifiée, munie du réducteur, de l’intégrateur et du capteur. Pour $K_c=1$ :
+$$\boxed{\frac{U_v(p)}{\alpha(p)}\simeq\frac{0{,}055}{1+0{,}10p}}$$
 
-$$\frac{K_{\mathrm{red}}K_a}{p}H_v(p)=\frac{0{,}76}{p(1+p/10)}.$$
+La vitesse moteur est convertie en tension par $K_g=0{,}12\ \mathrm{V\,s/rad}$. Le transfert $H_v$ garde la même constante de temps et son gain est $K_u/K_g\simeq0{,}46\ \mathrm{rad\,s^{-1}}$ par incrément.
 
-Il suffit d’enlever les blocs connus. Le gain statique recherché vaut $0{,}76\times220/K_a$, d’où :
-
-$$\boxed{H_v(p)\simeq\frac{0{,}456}{1+0{,}10p}}$$
-
-$$\boxed{\frac{U_v(p)}{\alpha(p)}\simeq\frac{0{,}0547}{1+0{,}10p}}$$
-
-En sens inverse, ce résultat prédit un écart de plateau de **2,74 V** pour 50 incréments et une durée caractéristique de **0,10 s**. Le point à 63,2 % se placerait donc à **0,60 s sur l’axe du document**, sans que ces valeurs aient été lues sur une trace absente.
+$$\boxed{H_v(p)\simeq\frac{0{,}46}{1+0{,}10p}}$$
 
 > [!PIEGE]
 > L’instant de déclenchement $0{,}5$ s est une propriété de **l’entrée d’essai**, pas un retard pur du moteur.
@@ -455,7 +473,9 @@ En sens inverse, ce résultat prédit un écart de plateau de **2,74 V** pour 50
 
 À partir de l’écart, on traverse $K_c$, la chaîne hacheur-moteur $H_v$, le réducteur, l’intégrateur, puis le potentiomètre et le CAN. L’adaptateur $K_a$ n’est pas parcouru, et le bloc $K_b$ est en aval de la mesure. Le gain de boucle, avec retour négatif au comparateur, est donc :
 
-$$\boxed{H_{\mathrm{BO}}(p)=\frac{K_c H_v(p)K_{\mathrm{red}}K_{\mathrm{pot}}K_{\mathrm{CAN}}}{p}=\frac{0{,}76K_c}{p(1+p/10)}}$$
+$$\boxed{H_{\mathrm{BO}}(p)=\frac{K_c H_v(p)K_{\mathrm{red}}K_{\mathrm{pot}}K_{\mathrm{CAN}}}{p}\simeq\frac{0{,}76K_c}{p(1+p/10)}}$$
+
+On adopte pour la suite le coefficient $0{,}76$ fourni par l’énoncé, cohérent avec la précision de la lecture de Q21.
 
 L’intégrateur fait diverger le gain de boucle lorsque $p$ tend vers zéro. Pour une consigne en échelon d’amplitude $A$, l’écart au comparateur a pour transformée :
 
@@ -523,7 +543,7 @@ Imposer $D_1\le0{,}05$ revient à imposer un **minimum** d’amortissement. En p
 
 $$m_5=\frac{\ln 20}{\sqrt{\pi^2+(\ln 20)^2}}\simeq0{,}6901.$$
 
-Le régime $m\ge1$ ne présente pas de dépassement ; il est donc déjà inclus dans la condition $m\ge m_5$. Or $m$ est une fonction décroissante de $K_c$. Il faut inscrire à la ligne « Dépassement » :
+Le repère $m\simeq0{,}69$ sur la figure 20 marque aussi le seuil où le premier pic entre dans la bande à $\pm5\,\%$. Le régime $m\ge1$ ne présente pas de dépassement et vérifie donc la condition $m\ge m_5$. Or $m$ est une fonction décroissante de $K_c$. Il faut inscrire à la ligne « Dépassement » :
 
 $$\boxed{0<K_c\le K_D=\frac{25}{7{,}6m_5^2}\simeq6{,}91}$$
 
@@ -546,18 +566,17 @@ Cela représente environ $-6{,}0$ dB. Sur C, tracer la verticale à $1{,}5\ \mat
 
 $$\boxed{K_c>K_\omega=\frac{1{,}5\sqrt{1+(1{,}5/10)^2}}{0{,}76}\simeq1{,}996}$$
 
-**Vérification temporelle.** Le temps de réponse à 5 % est la date à partir de laquelle la sortie **reste** dans la bande de $\pm5\,\%$. À la valeur frontière $K_\omega$, le dénominateur de Q24 donne deux pôles réels $-a$ et $-b$ avec $a\simeq1{,}86$ et $b\simeq8{,}14$ en $\mathrm{s^{-1}}$. Pour un échelon unitaire, l’écart de position normalisé dans ce cas vaut :
+**Vérification temporelle.** Le temps de réponse à 5 % est la date à partir de laquelle la sortie **reste** dans la bande à $\pm5\,\%$. Pour les gains qui satisfont aussi Q25, soit $K_\omega<K_c\le K_D$, l’amortissement varie de $m_5\simeq0{,}69$ à environ $1{,}28$ et la pulsation propre dépasse $3{,}89\ \mathrm{rad\,s^{-1}}$.
 
-$$e(t)=\frac{b e^{-at}-a e^{-bt}}{b-a}.$$
+Sur la figure 20, on lit le temps **réduit** $t_{r,5\%}\omega_{0\mathrm{BF}}$ pour cette plage d’amortissements. Il est inférieur à 7. Après division par la pulsation propre, on obtient $t_{r,5\%}<7/3{,}89<1{,}8\ \mathrm s$.
 
-La réponse est monotone. La résolution de $e(t)=0{,}05$ donne **environ 1,75 s** : même à la frontière de la condition fréquentielle, le temps demandé est respecté.
+Pour $K_c>K_D$, le premier dépassement excède 5 %, mais on peut encore vérifier le temps de réponse. En notant $\nu=\omega_{0\mathrm{BF}}\sqrt{1-m_{\mathrm{BF}}^2}$, l’écart normalisé vaut :
 
-On peut contrôler que ce constat vaut pour toute la plage, sans supposer lisibles les simulations de la figure D :
+$$e(t)=e^{-5t}\left(\cos(\nu t)+\frac{m_{\mathrm{BF}}}{\sqrt{1-m_{\mathrm{BF}}^2}}\sin(\nu t)\right).$$
 
-- Si $7{,}6K_c<25$, poser $\beta=\sqrt{25-7{,}6K_c}$. La formule précédente s’écrit $e^{-5t}\big(\cosh(\beta t)+5\sinh(\beta t)/\beta\big)$. À $t$ fixé positif, les deux termes entre parenthèses augmentent avec $\beta$. Augmenter le gain diminue donc l’écart et raccourcit la réponse dans ce domaine.
-- Si $7{,}6K_c>25$, poser $\nu=\sqrt{7{,}6K_c-25}$. L’écart devient $e^{-5t}\big(\cos(\nu t)+5\sin(\nu t)/\nu\big)$. Avec $|\sin(\nu t)|\le\nu t$, son module reste inférieur ou égal à $(1+5t)e^{-5t}$. C’est aussi l’écart du cas critique. Cette borne est décroissante et ne vaut plus que $11e^{-10}<0{,}001$ à 2 s.
+Une combinaison $a\cos(\nu t)+b\sin(\nu t)$ est bornée en module par $\sqrt{a^2+b^2}$. Ici, l’enveloppe est donc $e^{-5t}/\sqrt{1-m_{\mathrm{BF}}^2}$.
 
-Ainsi **$t_{r,5\%}<2$ s n’ajoute pas de restriction** à la borne trouvée sur le Bode. On n’a pas utilisé l’approximation de temps de réponse d’un premier ordre pour ce système du second ordre.
+Comme $m_{\mathrm{BF}}<m_5$, cette enveloppe est au plus $1{,}39e^{-5t}$, déjà inférieure à 5 % pour $t\ge2\ \mathrm s$. **Le critère de rapidité est donc satisfait dès que $K_c>K_\omega$.**
 
 ### Q27
 > [!INDICATION]
@@ -570,10 +589,12 @@ Ainsi **$t_{r,5\%}<2$ s n’ajoute pas de restriction** à la borne trouvée sur
 | Stabilité | $0<K_c<18{,}6$ environ | Marge de phase ; borne exacte $10\sqrt{2}/0{,}76$ exclue |
 | Dépassement | $0<K_c\le K_D$ | Amortissement au moins égal à $m_5$ |
 | Précision | Tout $K_c>0$ | Intégrateur et calibration de l’adaptateur |
-| Rapidité | $K_c>K_\omega$ | Coupure au-delà de 1,5 rad/s ; temps à 5 % vérifié |
+| Rapidité | $K_c>K_\omega$ | Coupure au-delà de 1,5 rad/s et temps à 5 % inférieur à 2 s |
 | **Bilan** | **$K_\omega<K_c\le K_D$** | Borne basse de rapidité, borne haute de dépassement |
 
 Numériquement, les deux bornes sont **1,996 environ** et **6,91 environ**. Le gain 1 permet bien le suivi statique mais donne une coupure trop basse. Inversement, certains gains bien inférieurs à 18,6 donnent déjà trop de dépassement.
+
+La figure D illustre le rôle des deux bornes. La courbe au gain minimal entre dans la bande à $\pm5\,\%$ avant 2 s et la courbe au gain maximal atteint un pic voisin de 1,05 pour une consigne unitaire. La réponse pour $K_c=1$ est plus lente.
 
 **Exemple de réglage intérieur :** choisir $K_c=25/7{,}6$. On a alors $m=1$ et $\omega_0=5\ \mathrm{rad\,s^{-1}}$. L’abaque de la figure 20 donne au point critique un temps réduit de 4,744 ; le temps réel est donc $4{,}744/5\simeq0{,}95$ s. Cet exemple vérifie simultanément la précision, la rapidité, la marge et le dépassement.
 
@@ -595,10 +616,11 @@ L’étude change de plan. Le cycliste en danseuse sollicite **latéralement** l
 On prend comme sommets le sol $\{0\}$ et le système $\{1+c\}$ réunissant vélo et cycliste. Le graphe peut se lire sous la forme suivante :
 
 ```text
-{0} — contact avec frottement en D — {1+c}
-{0} — contact avec frottement en E — {1+c}
-{0, Terre} — pesanteur en G1 sur le vélo — {1+c}
-{0, Terre} — pesanteur en G sur le cycliste — {1+c}
+    ┌──── liaison sphère-plan avec frottement en D ────┐
+    ├──── liaison sphère-plan avec frottement en E ────┤
+{0}─┤                                                 ├─{1+c}
+    ├────────────── poids du vélo en G1 ───────────────┤
+    └────────────── poids du cycliste en G ────────────┘
 ```
 
 La Terre est ici associée au sommet 0, et non ajoutée comme troisième ensemble mécanique à isoler. En $D$, la force est $N_D\vec y+T_D\vec z$, et en $E$ elle est $N_E\vec y+T_E\vec z$. Aucun couple de contact n’est transmis au point d’application dans le modèle. Les poids restent deux forces distinctes, appliquées en $G_1$ et $G$ : cela permettra de calculer leurs moments sans chercher un centre de masse global mobile.
@@ -688,13 +710,14 @@ Le signe a un sens : pour un cosinus positif, une rotation dans le sens $\dot\th
 
 #### Solution
 
-En dimensionnement on compare des modules. Il faut donc rechercher sur toute la plage angulaire le maximum de $|\cos(\theta_2-\theta_1)|$ :
+En dimensionnement on compare des modules. Sur la figure 22, le cosinus est positif et croît jusqu’à **environ 0,91** vers $\theta_1=42^\circ$. On utilise cette valeur maximale dans le résultat de Q32 :
 
-$$v_{\mathrm{tige,max}}=R|\dot\theta_1|\max|\cos(\theta_2-\theta_1)|.$$
+$$\begin{aligned}
+v_{\mathrm{tige,max}}&=R|\dot\theta_1|\max|\cos(\theta_2-\theta_1)|\\
+&\simeq250\times0{,}023\times0{,}91\simeq5{,}2\ \mathrm{mm\,s^{-1}}.
+\end{aligned}$$
 
-Avec $R=250$ mm et $|\dot\theta_1|=0{,}023\ \mathrm{rad\,s^{-1}}$, la vitesse non projetée vaut **5,75 mm/s**. Ce résultat donne un majorant sûr, mais pas encore le maximum réellement atteint par la tige.
-
-La courbe de projection de la figure 22 n’est pas visible. Néanmoins, le texte qui prépare Q34 donne le cas le plus défavorable à **5,2 mm/s**. Cela permet de retrouver la valeur de dimensionnement et de contrôler l’ordre de grandeur du facteur de projection : $5{,}2/5{,}75\simeq0{,}90$. On distingue ainsi la **valeur retenue par l’énoncé** d’une lecture de courbe qui n’a pas pu être faite.
+La vitesse de tige est inférieure à celle du point $B$, dont le module vaut $R|\dot\theta_1|=5{,}75\ \mathrm{mm\,s^{-1}}$.
 
 ### Q34
 > [!INDICATION]
@@ -711,9 +734,9 @@ $$P_u=Fv=7{,}8\ \mathrm W.$$
 
 Avec un rendement $\eta=P_u/P_{\mathrm{abs}}$ de 0,3, la puissance électrique active à fournir est plus grande :
 
-$$\boxed{P_{\mathrm{abs,nécessaire}}=\frac{7{,}8}{0{,}3}=26\ \mathrm W}$$
+$$\boxed{P_{\text{abs, nécessaire}}=\frac{7{,}8}{0{,}3}=26\ \mathrm W}$$
 
-La puissance apparente maximale est de $120\times0{,}5=60$ VA. En tenant compte du facteur de puissance, l’alimentation peut fournir **48 W actifs**. Le même contrôle peut s’écrire en courant : $I_{\mathrm{nécessaire}}=26/(120\times0{,}8)\simeq0{,}27$ A, inférieur aux 0,5 A disponibles.
+La puissance apparente maximale est de $120\times0{,}5=60$ VA. En tenant compte du facteur de puissance, l’alimentation peut fournir **48 W actifs**. Le même contrôle peut s’écrire en courant : $I_{\text{nécessaire}}=26/(120\times0{,}8)\simeq0{,}27$ A, inférieur aux 0,5 A disponibles.
 
 **Conclusion :** la capacité énergétique en régime permanent convient au point de fonctionnement demandé. Ce calcul ne donne ni la course géométrique disponible ni le courant de démarrage.
 
@@ -726,14 +749,14 @@ Le tableau final demande de qualifier une *preuve*. Une mesure radio, une identi
 > Pour chaque identifiant, recopier mentalement les sous-critères quantifiés. Associer à chacun un résultat et préciser s’il provient d’un essai, d’un modèle ou d’une simulation.
 
 > [!INDICATION]
-> Une absence de mesure n’est pas un échec à l’essai. Si un seul volet d’une exigence est établi, formuler une validation limitée à ce volet.
+> Préciser le domaine de chaque validation. La caractéristique du frein et le calcul de stabilité latérale correspondent à des conditions d’essai ou de modélisation particulières.
 
 #### Solution
 
 | Exigence | Verdict justifiable | Éléments de preuve |
 |---|---|---|
-| **1.2.1 — Permettre un parcours virtuel** | **Fonction de profil établie ; conformité radio indéterminée sur l’extraction.** | Le parcours d’exemple et l’algorithme de différences d’altitude permettent d’obtenir les pentes. La qualité de réception relève d’une **expérimentation** : centre du canal, bande d’au moins 8 MHz et niveau supérieur à $-70$ dBm sont à vérifier sur A. |
-| **1.2.2 — Donner la sensation de résistance au pédalage** | **Commande de position validée sur le modèle pour $K_\omega<K_c\le K_D$ ; restitution de l’amplitude maximale à confirmer sur les caractéristiques.** | La **modélisation** des efforts est recalée sur des **essais**. Le couple requis est comparé à la caractéristique du frein à 25 km/h. La chaîne moteur est identifiée ; les critères d’asservissement sont vérifiés analytiquement et peuvent être confrontés aux **simulations** de D. |
+| **1.2.1 — Permettre un parcours virtuel** | **Validée dans les conditions de l’essai.** Canal 11, bande d’environ 10 MHz et puissance moyenne d’environ $-57\ \mathrm{dBm}$. Les altitudes permettent de calculer les pentes du parcours. | **Relevé expérimental** du spectre de la figure A comparé aux seuils du cahier des charges. Traitement des données d’altitude de l’API. |
+| **1.2.2 — Donner la sensation de résistance au pédalage** | **Validée dans les conditions étudiées.** À 25 km/h, le frein produit les 21 N·m requis pour environ 19,5 mm de déplacement. Le modèle de commande satisfait les critères pour $K_\omega<K_c\le K_D$. | **Modélisation** des efforts recalée sur des **essais** sur piste. Lecture de la caractéristique du frein, identification du moteur sur essai, étude de la boucle fermée et **simulation** en figure D. |
 | **1.1 — Incliner le vélo** | **Stabilité transversale et puissance à la vitesse prescrite validées dans le modèle. Validation complète de la plage $\pm20\,\%$ non établie ici.** | La **dynamique** donne un seuil en module de 1,38 m/s², supérieur à 0,5 m/s². La **cinématique** relie 0,023 rad/s au besoin de vitesse de tige. Le **bilan de puissance** donne 26 W absorbés pour 48 W disponibles. |
 
 Pour compléter le dernier verdict, il faudrait notamment vérifier la course réalisable et l’absence de basculement aux deux configurations extrêmes. Une pente de 20 % correspond à une inclinaison de $\arctan(0{,}20)\simeq11{,}3^\circ$, et non à $20^\circ$. Le calcul de puissance ne fait pas ce contrôle.

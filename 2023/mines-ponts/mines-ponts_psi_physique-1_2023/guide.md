@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 La difficulté de cette épreuve de 3 h sans calculatrice tient aux choix de bilan : sur quelle surface intégrer un débit ou un flux ? Sur quel axe projeter un moment ? Quelle partie d'une force contribue à sa puissance ? Les trois parties sont indépendantes.
@@ -22,11 +24,13 @@ Deux échelles interviennent : le cœur alimente un réseau entier, alors que le
 
 ### Q1
 > [!INDICATION]
-> Estimer deux termes de l'équation du mouvement à partir d'une vitesse et d'une longueur, sans chercher le profil exact de l'écoulement.
+> Comparer le temps de transport par l'écoulement et le temps de diffusion visqueuse sur une même distance.
 
 #### Solution
 
-Soit $U$ une vitesse caractéristique et $D$ une longueur caractéristique. Le terme d'inertie convective dans le bilan de quantité de mouvement est d'ordre $\rho U^2/D$. Le terme de viscosité est d'ordre $\eta U/D^2$, puisqu'il fait intervenir une dérivée spatiale seconde de la vitesse. Le rapport des deux ordres de grandeur est le nombre de Reynolds :
+Soit $U$ une vitesse caractéristique et $D$ une longueur caractéristique. L'écoulement transporte la quantité de mouvement sur une distance $D$ en un temps caractéristique $t_{\rm conv}=D/U$.
+
+La viscosité cinématique $\nu=\eta/\rho$ joue le rôle de coefficient de diffusion de la quantité de mouvement. Sur la même distance, le temps caractéristique de diffusion visqueuse est donc $t_{\rm diff}=D^2/\nu$. Le rapport $t_{\rm diff}/t_{\rm conv}$ définit le nombre de Reynolds.
 
 $$\boxed{\mathrm{Re}=\frac{\rho U D}{\eta}.}$$
 
@@ -138,11 +142,9 @@ Ainsi, pour un débit massique donné, la loi de pression est
 
 $$\frac{\mathrm dP}{\mathrm dz}=-\frac{8\eta}{\rho\pi R^4}D_m.$$
 
-La résistance usuelle rapporte la **perte** de pression par unité de longueur au débit :
+L'énoncé rapporte la **valeur absolue** du gradient de pression au débit massique. Il définit $R_u$ par $|p'|=R_uD_m$, d'où
 
-$$\boxed{R_u=\frac{8\eta}{\rho\pi R^4}\quad\text{pour }-p'=R_uD_m.}$$
-
-Si $R_u$ est au contraire défini par $p'=R_uD_m$, comme on pourrait le lire sur l'extrait, il est le coefficient négatif $-8\eta/(\rho\pi R^4)$. Dans les calculs suivants, $R_u$ est positif.
+$$\boxed{R_u=\frac{8\eta}{\rho\pi R^4}.}$$
 
 > [!PIEGE]
 > La loi de Poiseuille est souvent mémorisée pour le **débit volumique**. Ici, on demande la résistance associée au **débit massique** : le facteur $1/\rho$ dans $R_u$ est indispensable.
@@ -173,7 +175,7 @@ La force élémentaire de pression sur la frontière du fluide est $-P\hat n\,\m
 
 $$\boxed{\mathcal P_{\rm cap}=\Delta P\,\frac{D_m}{\rho}.}$$
 
-Comme $\Delta P=R_u\ell D_m$ dans la convention de résistance positive,
+La définition de $R_u$ donne $\Delta P=R_u\ell D_m$, d'où
 
 $$\boxed{\mathcal P_{\rm cap}=\frac{R_u\ell}{\rho}D_m^2.}$$
 
@@ -257,7 +259,9 @@ Dans un référentiel galiléen et pour un point fixe $O$ de l'axe, le théorèm
 
 $$\frac{\mathrm d\vec L_O}{\mathrm dt}=\sum\vec{\mathcal M}_O(\vec F).$$
 
-La composante axiale du moment cinétique est $L_z=m_e r^2\dot\theta$. La force électrique est radiale : son moment axial est nul. Pour la force magnétique, le terme $\dot r\hat e_r\times B_0\hat e_z$ est dirigé selon $-\hat e_\theta$ si $\dot r>0$. En multipliant par la charge $-e$, il reste $F_\theta=eB_0\dot r$. Le moment axial correspondant est $rF_\theta$.
+La composante axiale du moment cinétique est $L_z=m_e r^2\dot\theta$. La force électrique est radiale : son moment axial est nul.
+
+Pour la force magnétique, le terme $\dot r\hat e_r\times B_0\hat e_z$ est dirigé selon $-\hat e_\theta$ si $\dot r>0$. En multipliant par la charge $-e$, il reste $F_\theta=eB_0\dot r$. Le moment axial correspondant est $rF_\theta$.
 
 $$\frac{\mathrm d}{\mathrm dt}(m_e r^2\dot\theta)=\frac{eB_0}{2}\frac{\mathrm d(r^2)}{\mathrm dt}.$$
 
@@ -315,7 +319,9 @@ Le signe est $+$ tant que le rayon augmente et $-$ sur une branche de retour. Un
 
 $$\boxed{U_\ast=\frac{m_e\omega_c^2}{8e}\left(b-\frac{a^2}{b}\right)^2=\frac{eB_0^2}{8m_e}\left(b-\frac{a^2}{b}\right)^2.}$$
 
-Pour vérifier qu'il s'agit bien du **premier** rayon de retournement après le départ, on peut examiner la tension nécessaire pour atteindre tout rayon $r>a$. Elle est proportionnelle à $(r-a^2/r)^2/\ln(r/a)$. Avec $s=\ln(r/a)$, ce quotient vaut $4a^2\sinh^2(s)/s$. Il est croissant : $\sinh s$ est croissante et $\sinh(s)/s$ l'est aussi, puisque $\sinh s=\int_0^s\cosh u\,\mathrm du<s\cosh s$ pour $s>0$.
+Pour vérifier qu'il s'agit bien du **premier** rayon de retournement après le départ, on examine la condition $\dot r^2\geq0$ en Q16. Pour tout rayon $r>a$, elle fixe une borne inférieure sur $U_0$, proportionnelle à $(r-a^2/r)^2/\ln(r/a)$. Avec $s=\ln(r/a)$, ce quotient vaut $4a^2\sinh^2(s)/s$.
+
+Ce quotient est croissant, car $\sinh s$ est croissante et $\sinh(s)/s$ l'est aussi. En effet, $\sinh(s)/s=\int_0^1\cosh(su)\,\mathrm du$ croît avec $s$ pour $s>0$. La tension de contact tangent permet donc d'atteindre tous les rayons intermédiaires jusqu'à $b$.
 
 Ainsi, plus la tension est élevée, plus le rayon de retournement est grand. **Le réglage recherché est $U_0<U_\ast$, avec $U_\ast-U_0$ très faible devant $U_\ast$.** À l'égalité, même un contact tangent est déjà un contact ; bien en dessous, les électrons ne s'approchent plus suffisamment de l'anode.
 
@@ -398,7 +404,9 @@ où l'on a utilisé Q20 et $c^2=1/(\mu_0\epsilon_0)$. Avec Q19, le rapport au ch
 
 $$\frac{\delta B}{B_0}=\frac{\omega^2(b^2-a^2)}{c^2}\left(1-\frac{\omega}{\omega_c}\right).$$
 
-Ce rapport est petit dans la limite où les vitesses $\omega r$ sont petites devant $c$. On peut aussi le borner pour les données du sujet : sur l'intervalle $0<x<1$, la fonction $x^2(1-x)$ a pour maximum $4/27$, atteint pour $x=2/3$. Avec $x=\omega/\omega_c$ et le champ de Q15, on obtient
+Ce rapport est petit dans la limite où les vitesses $\omega r$ sont petites devant $c$.
+
+Pour le borner avec les données du sujet, on pose $x=\omega/\omega_c$. Sur $0<x<1$, la dérivée de $x^2(1-x)$ vaut $x(2-3x)$. Le maximum est donc atteint en $x=2/3$ et vaut $4/27$. Avec le champ de Q15, on obtient
 
 $$\frac{\delta B}{B_0}\leq \frac{4\omega_c^2(b^2-a^2)}{27c^2}\simeq 0{,}06.$$
 
@@ -455,7 +463,7 @@ $$\Phi_1=\frac{\mu_0\mu_r S}{\ell}\left(N_1^2 I_1+N_1N_2 I_2\right).$$
 
 On identifie cette expression à $L_1 I_1+M_0 I_2$. Pour la bobine 2, on multiplie le même flux d'une spire par $N_2$ et on identifie les coefficients dans $M_0 I_1+L_2 I_2$. Il vient
 
-$$\boxed{L_i=\frac{\mu_0\mu_r\pi R^2}{\ell}N_i^2\qquad(i=1,2),}$$
+$$\boxed{L_i=\frac{\mu_0\mu_r\pi R^2}{\ell}N_i^2,}$$
 
 $$\boxed{M_0=\frac{\mu_0\mu_r\pi R^2}{\ell}N_1N_2.}$$
 
@@ -503,7 +511,7 @@ $$\boxed{I_2(z,t)=I\frac{\omega GM(z)}{1+x^2}\left[\sin(\omega t)-x\cos(\omega t
 
 #### Solution
 
-On suppose les tours de la bobine 2 assez minces et rapprochés pour les assimiler à $N_2$ cercles de rayon $R$ à l'altitude $z$. Le champ de la bobine 1 est axisymétrique. À un instant donné, le flux $\phi$ de ce champ à travers **un seul cercle** vaut
+On suppose les tours de la bobine 2 assez minces et rapprochés pour les assimiler à $N_2$ cercles de rayon $R$ à l'altitude $z$. Le champ de la bobine 1 est axisymétrique. Dans l'approximation des régimes quasi stationnaires magnétiques, le temps de propagation à travers le dispositif est négligeable devant la période électrique. À un instant donné, le flux $\phi$ du champ primaire à travers **un seul cercle** vaut alors
 
 $$\phi(z,t)=\frac{M(z)I_1(t)}{N_2}.$$
 
@@ -547,7 +555,7 @@ $$\boxed{\langle\vec F\rangle=-\frac{I^2M_0^2}{2L_2}\frac{x^2}{1+x^2}f(z)f'(z)\,
 
 Le produit moyen des courants est négatif, tout comme $M'$ là où le couplage diminue : **la force moyenne est une répulsion vers le haut**. Sa dépendance en altitude est proportionnelle à $-\mathrm d(f^2)/\mathrm dz$. Une faible pente du couplage donne donc une faible force, même si le couplage lui-même reste appréciable.
 
-Si la bobine se déplace lentement à l'échelle d'une période électrique, on peut comparer cette force moyenne au poids. Une altitude d'équilibre exige $\langle F_z\rangle=mg$ ; pour un rappel vertical, il faut en outre que la force diminue au voisinage de cette altitude. La décroissance de $f$ seule ne renseigne pas suffisamment sur celle de $f|f'|$ pour garantir cette stabilité.
+Si la bobine se déplace lentement à l'échelle d'une période électrique, on peut comparer cette force moyenne au poids. Une altitude d'équilibre exige $\langle F_z\rangle=mg$. Pour qu'il y ait rappel vertical, la force moyenne doit être supérieure au poids juste sous l'équilibre et inférieure juste au-dessus. Une pente strictement négative de $\langle F_z\rangle$ à l'équilibre suffit à vérifier cette condition. La décroissance de $f$ seule ne renseigne pas suffisamment sur celle de $f|f'|$ pour garantir cette stabilité.
 
 ## Bilan
 

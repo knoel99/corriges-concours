@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures comprend trois exercices communs de cinq points chacun et un exercice de cinq points à choisir entre A et B. Les trois exercices communs portent sur l’analyse et les suites, la géométrie dans l’espace, puis le dénombrement et les probabilités. Le corrigé traite aussi les deux options, sur la croissance d’un bambou (A) et sur une suite définie à l’aide du logarithme (B).
@@ -442,10 +444,15 @@ Le dénominateur $x-1$ est positif sur le domaine. Le signe de $f'$ est celui de
 
 En utilisant la limite obtenue en $1$ et celle admise en $+\infty$, on obtient le tableau suivant.
 
-| $x$ | $1$ | | $2$ | | $+\infty$ |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| $f'(x)$ | | $-$ | $0$ | $+$ | |
-| $f$ | $+\infty$ | $\searrow$ | $2$ | $\nearrow$ | $+\infty$ |
+$$
+\begin{array}{c|ccccc}
+x & 1 & & 2 & & +\infty \\
+\hline
+f'(x) & & - & 0 & + & \\
+\hline
+f(x) & +\infty & \searrow & 2 & \nearrow & +\infty
+\end{array}
+$$
 
 ### Q2.c
 
