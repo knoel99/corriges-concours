@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Bac STI2D - Energie et environnement - Nouvelle Calédonie 2023 2023 · Corrigé guidé
+# Bac technologique STI2D — Énergies et environnement · Nouvelle-Calédonie 2023 · Corrigé guidé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.2 Sol Max standard
+
+**Révision** · GPT-6.3 Astra Ultra standard
 
 ## Présentation du sujet
 
@@ -117,7 +119,7 @@ $$N = 1\,384 \times 1{,}25$$
 
 La capacité estimée est de **1 730 sacs par remorque**. Le sujet fixe à 1 800 sacs la capacité à retenir pour la suite.
 
-La valeur fournie est cohérente avec un calcul de capacité utilisant le volume arrondi à $0{,}065\,\mathrm{m^3}$ et un arrondi à l’entier inférieur. Conserver toutes les décimales du volume géométrique modifie légèrement ce quotient. Pour la majoration, la base de calcul reste la capacité théorique annoncée dans le sujet.
+On retrouve les 1 384 sacs théoriques en divisant les 90 m³ de la remorque par le volume arrondi à $0{,}065\,\mathrm{m^3}$, puis en prenant la partie entière du quotient. Conserver toutes les décimales du volume géométrique modifie légèrement ce quotient. Pour la majoration, la base de calcul reste la capacité théorique annoncée dans le sujet.
 
 ### Q2.3
 
@@ -361,7 +363,7 @@ L’économie est de **3 886 kg de CO₂ par an**, soit environ **3,9 t/an**.
 
 **L’installation présente un intérêt économique si elle peut fonctionner au-delà d’environ 16,3 ans**, au tarif et au niveau de production retenus. Ce temps de retour simple repose sur la recette de revente et l’investissement initial. **Sur le plan environnemental**, l’électricité solaire se substitue à une production d’électricité qui émettrait environ **3,9 tonnes de CO₂ par an** d’après le facteur fourni.
 
-Le prix de revente et la production sont supposés constants pour le calcul du temps de retour. Celui-ci correspond à une recette brute cumulée. L’estimation d’émissions évitées porte sur l’énergie électrique injectée en exploitation.
+Le prix de revente et la production sont supposés constants pour le calcul du temps de retour. Au terme de cette durée, la recette brute cumulée atteint le montant de l’investissement initial. L’estimation d’émissions évitées porte sur l’énergie électrique injectée en exploitation.
 
 ## Partie spécifique — Serre pédagogique
 
@@ -422,7 +424,7 @@ $$\boxed{\eta_{\mathrm{cog}} \simeq 83{,}4\,\%}$$
 ### QA.4
 
 > [!INDICATION]
-> Les deux solutions doivent fournir les mêmes puissances utiles. Dans le DRS2, appliquez le rendement de chaque filière à sa propre sortie.
+> Les deux solutions doivent fournir les mêmes puissances utiles. Pour chaque filière du DRS2, utilisez la définition du rendement pour remonter de la puissance utile à la puissance fournie par le combustible.
 
 > [!INDICATION]
 > Pour comparer les ressources consommées, ramenez les deux filières séparées à une seule puissance totale de combustible.
@@ -506,7 +508,7 @@ La puissance disponible excède les déperditions d’environ 172 kW. **La chale
 
 #### Solution
 
-Sur le DRS4, tracer **une horizontale à 28 °C** de janvier à décembre. La température intérieure sans chauffage suit les variations saisonnières de la température extérieure et lui reste supérieure sur les douze points. Elle est inférieure à la consigne sauf en juillet (32 °C) et en août (30 °C).
+Sur le DRS4, tracer **une horizontale à 28 °C** de janvier à décembre. La température intérieure sans chauffage suit les variations saisonnières de la température extérieure et lui reste supérieure sur les douze points. L’écart entre l’intérieur et l’extérieur varie de 2,2 °C en mars à 16,7 °C en juillet. La température intérieure est inférieure à la consigne sauf en juillet (32 °C) et en août (30 °C).
 
 Le plus grand écart avec la consigne se produit en janvier, où la température intérieure sans chauffage est de 0 °C.
 
@@ -528,7 +530,7 @@ Le dépassement positif le plus fort est en juillet, avec 4 °C au-dessus de la 
 
 Selon le DTS5, le DTTH fonctionne entre −40 °C et +60 °C, ce qui inclut les 28 °C demandés. Le boîtier est **IP65**. D’après le DTS6, le chiffre 6 indique l’étanchéité à la poussière et le chiffre 5 la protection contre les jets d’eau provenant de toutes les directions.
 
-La plage de mesure s’étend de 0 à 100 % d’humidité relative (HR). La fiche fixe l’humidité ambiante admissible à **90 % HR au maximum, sans condensation**. **La température et la protection contre les jets conviennent. Le fonctionnement du transmetteur exposé à l’ambiance de 98 % HR annoncée au DTS1 reste à valider.**
+La plage de mesure s’étend de 0 à 100 % d’humidité relative (HR). La fiche fixe l’humidité ambiante admissible à **90 % HR au maximum, sans condensation**. **La température et la protection contre les jets conviennent. Un boîtier directement exposé aux 98 % HR annoncés au DTS1 serait hors des conditions d’utilisation spécifiées.**
 
 L’indication de précision d’humidité du DTS5 est de ±2 points d’humidité relative à 25 °C sur la plage de 10 à 90 % HR. Pour juger un montage en gaine, il faut vérifier les conditions auxquelles le boîtier est exposé et la précision dans l’air effectivement mesuré.
 
