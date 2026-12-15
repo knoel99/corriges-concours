@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de quatre heures comprend trois exercices communs sur les probabilités, la géométrie dans l’espace et l’étude de fonctions. Le quatrième exercice est à choisir entre les suites (A) et le logarithme (B). Les deux options sont corrigées ci-dessous. Les repères Q1 à Q36 se suivent et chaque question porte aussi son numéro dans le sujet. L’annexe de l’exercice 3 est à compléter et à rendre avec la copie.
@@ -215,7 +217,7 @@ $$
 Quand $x$ tend vers $+\infty$, le terme $-\mathrm e^{-2x}$ tend vers zéro.
 
 $$
-\boxed{\lim_{x\to+\infty}f(x)=+infty}
+\boxed{\lim_{x\to+\infty}f(x)=+\infty}
 $$
 
 ### Q13
@@ -312,7 +314,7 @@ Le dénominateur de $h'(t)$ est strictement positif. D’après le signe de $f$,
 
 Son minimum est atteint uniquement pour $t=\alpha$, au point **$A(\alpha\,;\mathrm e^{-\alpha})$** de la courbe $\mathcal C$.
 
-Sur l’annexe, repérer le zéro de $\Gamma$ sur l’axe des abscisses. À la verticale de ce zéro, placer $A$ sur la courbe $\mathcal C$. Son abscisse est proche de $0{,}43$ et son ordonnée de $0{,}65$.
+Sur l’annexe, repérer le point où $\Gamma$ coupe l’axe des abscisses. À la verticale de ce point, placer $A$ sur la courbe $\mathcal C$. Son abscisse est proche de $0{,}43$ et son ordonnée de $0{,}65$.
 
 ### Q18
 
@@ -581,7 +583,7 @@ $$
 Quand $x$ tend vers zéro par valeurs positives, $\ln(x)$ tend vers $-\infty$. Les deux termes $\bigl(\ln(x)\bigr)^2$ et $-\ln(x)$ tendent donc vers $+\infty$.
 
 $$
-\boxed{\lim_{x\to0^+}g(x)=+infty}
+\boxed{\lim_{x\to0^+}g(x)=+\infty}
 $$
 
 ### Q32
@@ -599,7 +601,7 @@ $$
 Quand $x$ tend vers $+\infty$, chacun des facteurs tend vers $+\infty$.
 
 $$
-\boxed{\lim_{x\to+\infty}g(x)=+infty}
+\boxed{\lim_{x\to+\infty}g(x)=+\infty}
 $$
 
 ### Q33

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure quatre heures. Les trois exercices communs totalisent 15 points. Sur la copie, indiquer et traiter une seule des deux options, qui vaut 5 points. Le corrigé couvre les deux options. Chaque repère Q1 à Q36 est suivi du numéro dans le sujet.
@@ -284,7 +286,7 @@ $$
 Quand $x$ tend vers $+\infty$, le terme $-\mathrm e^{-2x}$ tend vers zéro.
 
 $$
-\boxed{\lim_{x\to+\infty}f(x)=+infty}
+\boxed{\lim_{x\to+\infty}f(x)=+\infty}
 $$
 
 ### Q13
@@ -413,7 +415,7 @@ Le dénominateur de $h'(t)$ est strictement positif. D’après le signe de $f$,
 
 Son minimum est atteint uniquement pour $t=\alpha$, au point **$A(\alpha\,;\mathrm e^{-\alpha})$** de la courbe $\mathcal C$.
 
-Sur l’annexe, repérer le zéro de $\Gamma$ sur l’axe des abscisses. À la verticale de ce zéro, placer $A$ sur la courbe $\mathcal C$. Son abscisse est proche de $0{,}43$ et son ordonnée de $0{,}65$.
+Sur l’annexe, repérer le point où $\Gamma$ coupe l’axe des abscisses. À la verticale de ce point, placer $A$ sur la courbe $\mathcal C$. Son abscisse est proche de $0{,}43$ et son ordonnée de $0{,}65$.
 
 > [!METHODE]
 > Pour déduire le signe d’une dérivée écrite comme quotient, étudier d’abord le signe de son dénominateur sur tout le domaine. Dans cet exercice, sa positivité permet de réutiliser directement le tableau de signes de la partie I.
@@ -472,7 +474,7 @@ $$
 Pour la tracer, joindre $A$ au point $(1+\alpha\,;0)$ de l’axe des abscisses, d’abscisse proche de $1{,}43$.
 
 > [!METHODE]
-> Pour une fonction $g$ dérivable en $a$, l’équation de la tangente est $y=g(a)+g'(a)(x-a)$. Choisir ensuite une ordonnée ou une abscisse simple fournit un deuxième point pour tracer la droite.
+> Pour une fonction $g$ dérivable en $a$, l’équation de la tangente est $y=g(a)+g'(a)(x-a)$. Pour obtenir un deuxième point, choisir une abscisse différente de $a$ et calculer l’ordonnée. Si $g'(a)\ne 0$, on peut aussi partir d’une ordonnée différente de $g(a)$.
 
 ## Exercice A — Au choix (5 points)
 
@@ -751,7 +753,7 @@ Le signe de $f$ sert désormais à étudier les variations de $g$. Les limites a
 Quand $x$ tend vers zéro par valeurs positives, $\ln(x)$ tend vers $-\infty$. Les deux termes $\bigl(\ln(x)\bigr)^2$ et $-\ln(x)$ tendent donc vers $+\infty$.
 
 $$
-\boxed{\lim_{x\to0^+}g(x)=+infty}
+\boxed{\lim_{x\to0^+}g(x)=+\infty}
 $$
 
 ### Q32
@@ -772,7 +774,7 @@ $$
 Quand $x$ tend vers $+\infty$, chacun des facteurs tend vers $+\infty$.
 
 $$
-\boxed{\lim_{x\to+\infty}g(x)=+infty}
+\boxed{\lim_{x\to+\infty}g(x)=+\infty}
 $$
 
 > [!PIEGE]
@@ -833,7 +835,7 @@ $$
 **Question 4 du sujet**
 
 > [!INDICATION]
-> Couper le domaine au minimum. Imaginer les intersections de la droite horizontale d’ordonnée $m$ avec chacun des deux arcs de la courbe.
+> Partager le domaine à l’abscisse où $g$ atteint son minimum. Imaginer les intersections de la droite horizontale d’ordonnée $m$ avec chacun des deux arcs de la courbe.
 
 > [!INDICATION]
 > Sur chaque intervalle, appliquer le théorème des valeurs intermédiaires entre des points dont les images encadrent $m$. Mobiliser la stricte monotonie pour prouver l’unicité.
