@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Cette dictée de **20 minutes, notée sur 10 points**, est tirée de *Numéro six* de Véronique Olmi (2002). La voix qui dit « je » s’adresse à un personnage qui brûle des feuilles dans le jardin. Plusieurs propositions s’enchaînent dans la description du tas de feuilles.
