@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Le sujet associe trois exercices de langue à partir de trois textes de presse. La version, adaptée de *The Economist*, distingue les émissions produites sur un territoire de celles liées à la consommation. Le thème, adapté du *Monde*, mêle vocabulaire de l’enseignement, témoignage oral et propos rapporté sur le recrutement. Dans *The Atlantic*, un article d’opinion interroge la portée du recul de Donald Trump au sein du Parti républicain après les élections de mi-mandat de 2022.
@@ -92,7 +94,7 @@ Conservative leaders’ attitude towards Donald Trump has repeatedly shifted wit
 
 The 2022 midterms changed that calculation. Despite inflation and Joe Biden’s low approval ratings, Republicans regained the House by a narrow margin and Democrats held the Senate. Fox News promoted Florida Governor Ron DeSantis, *National Review* urged Trump to stay out of the next presidential race, and several elected Republicans voiced their doubts publicly. These reactions suggest that Trump had come to look like an electoral liability. Speaking publicly can raise the political cost of reversing course. The test would come if Republicans again saw Trump as their best chance of winning.
 
-The article links the persistence of Trumpism to the rules of American elections. The Senate represents states equally regardless of population, and the Electoral College can deliver the presidency to a candidate who loses the national popular vote. Such rules can reward Republicans for mobilizing their base in key states even when they fail to broaden their national appeal. A successor could therefore adopt the same appeals to cultural grievance and treat political rivals as illegitimate. Whether conservatives break with Trumpism depends on how they pursue power after Trump.
+The article links the persistence of Trumpism to the rules of American elections. The Senate represents states equally regardless of population, and the Electoral College can deliver the presidency to a candidate who loses the national popular vote. Such rules can reward Republicans for mobilizing their base in key states even when they fail to broaden their national appeal. A successor could therefore adopt the same appeals to cultural grievance and treat Democratic voters as illegitimate. Whether conservatives break with Trumpism depends on how they pursue power after Trump.
 
 *(262 mots)*
 
