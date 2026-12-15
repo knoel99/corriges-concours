@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Comment une loi discrète, dont chaque masse tend vers zéro, peut-elle faire apparaître une densité non nulle ? Dans cette épreuve de **3 heures, sans calculatrice**, on répond en construisant un histogramme : la largeur d’une cellule est la distance entre deux valeurs successives de la binomiale centrée réduite, et son aire est la probabilité d’une de ces valeurs. Ce sont les **hauteurs**, et non les probabilités ponctuelles, qui tendent vers $\Phi$.
@@ -384,10 +386,12 @@ $$\boxed{\int_{-\infty}^{+\infty}\Phi(t)\,dt=1.}$$
 
 Choisissons $T>\max\{|a|,|b|\}$. Pour la première demi-droite, la seule partie manquante dans $[-T,b]$ se trouve strictement à gauche de $-T$. Ainsi
 $$0\le P(Y_n\le b)-P(-T\le Y_n\le b)\le\frac1{T^2}.$$
-Pour $T$ fixé, la probabilité du segment tend vers $\int_{-T}^b\Phi(t)\,dt$. Par conséquent, la limite inférieure de $P(Y_n\le b)$ est au moins cette intégrale, et sa limite supérieure est au plus cette intégrale augmentée de $T^{-2}$. Lorsque $T\to+\infty$, les deux bornes tendent vers la même valeur :
+Soit $\varepsilon>0$. Choisissons $T$ tel que $T^{-2}<\varepsilon/3$ et que les intégrales de $\Phi$ sur les deux demi-droites extérieures à $[-T,T]$ soient chacune inférieures à $\varepsilon/3$. Ce choix est possible par Q3.
+
+Pour ce $T$ fixé, Q18 assure que l’écart entre $P(-T\le Y_n\le b)$ et $\int_{-T}^b\Phi(t)\,dt$ est inférieur à $\varepsilon/3$ en valeur absolue dès que $n$ est assez grand. En ajoutant l’erreur de troncature de la probabilité et celle de l’intégrale, on obtient un écart total inférieur à $\varepsilon$. Ainsi,
 $$\boxed{P(Y_n\le b)\longrightarrow\int_{-\infty}^b\Phi(t)\,dt.}$$
 
-Pour $[a,+\infty[$, on tronque à droite. Cette fois, la différence entre $P(Y_n\ge a)$ et $P(a\le Y_n\le T)$ est $P(Y_n>T)$, encore majorée par $T^{-2}$. Le même encadrement, suivi des mêmes passages à la limite, donne
+Pour $[a,+\infty[$, on tronque à droite. Cette fois, la différence entre $P(Y_n\ge a)$ et $P(a\le Y_n\le T)$ est $P(Y_n>T)$, encore majorée par $T^{-2}$. Le même raisonnement avec le segment $[a,T]$ et la queue d’intégrale sur $[T,+\infty[$ donne
 $$\boxed{P(Y_n\ge a)\longrightarrow\int_a^{+\infty}\Phi(t)\,dt.}$$
 
 > [!PIEGE]
