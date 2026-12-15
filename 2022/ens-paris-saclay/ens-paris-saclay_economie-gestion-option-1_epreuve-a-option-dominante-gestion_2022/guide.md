@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’option dominante gestion dure quatre heures. Le Plan comptable général et la calculatrice sont autorisés. Le cas Julien de Sachs suit une marque qui a construit sa réputation sur le rapport qualité-prix de ses vêtements formels. Ses ventes en ligne et sa nouvelle gamme décontractée l’aident à traverser la crise sanitaire. Deux scandales, liés à sa publicité et aux conditions de travail chez son principal sous-traitant, mettent ensuite en cause sa réputation et conduisent la direction à envisager l’internalisation de sa production.
+L’option dominante gestion dure quatre heures. Le Plan comptable général et la calculatrice sont autorisés. Le cas Julien de Sachs suit une marque qui a construit sa réputation sur le rapport qualité-prix de ses vêtements formels. Pendant la crise sanitaire, la hausse du trafic en ligne compense la moindre fréquentation des boutiques. La marque lance une gamme décontractée sur la même période. Deux scandales, liés à sa publicité et aux conditions de travail chez son principal sous-traitant, mettent ensuite en cause sa réputation et conduisent la direction à envisager l’internalisation de sa production.
 
 La partie financière et comptable vaut 10 points. Les documents 1 à 6 permettent de calculer les rentabilités et d’analyser l’endettement (Q1–Q2), de qualifier trois faits à la clôture (Q3), puis de comparer et financer deux investissements (Q4–Q8). Les colonnes des documents 1 et 2 se lisent dans un ordre différent. Les comptes sont en milliers d’euros et la facture de l’avocate est en euros.
 
@@ -84,7 +86,7 @@ La ligne décontractée est lancée en janvier 2020. L’exercice 2020 est donc 
 
 L’endettement à long terme a financé intégralement le lancement de la gamme. La société a ainsi pu lancer l’opération sans demander d’apport nouveau aux actionnaires. Elle supporte en contrepartie des échéances d’intérêts et de remboursement, même si les ventes de la gamme sont inférieures aux prévisions.
 
-**Rappel de cours.** Le ratio dettes financières sur capitaux propres mesure le poids du financement par dette. On retranche les disponibilités des dettes pour obtenir l’endettement net simplifié. Le ratio de couverture des intérêts mesure le poids des intérêts dans le résultat d’exploitation. Le remboursement du principal dépend de la trésorerie et du calendrier des échéances.
+**Rappel de cours.** Le ratio dettes financières sur capitaux propres mesure le poids du financement par dette. On retranche les disponibilités des dettes pour obtenir l’endettement net simplifié. Le ratio de couverture indique combien de fois le résultat d’exploitation couvre les intérêts et charges assimilées. Le remboursement du principal dépend de la trésorerie et du calendrier des échéances.
 
 | Ratio | Calcul pour 2020 | 2020 | 2021 |
 | --- | --- | ---: | ---: |
@@ -140,11 +142,11 @@ Une **dette** est certaine avec un montant et une échéance déterminés. Une *
 
 | Fait | Analyse à la clôture | Traitement de l’exercice 2021 |
 | --- | --- | --- |
-| Plainte pour la campagne publicitaire | Une condamnation pourrait entraîner une amende dont le plafond annoncé est de 750 €. L’avocate juge cette issue peu probable. | **Pas de provision.** Le litige relève des passifs éventuels. La nécessité d’une mention en annexe s’apprécie au regard de la faible probabilité et du caractère significatif de l’information, y compris qualitatif. |
-| Don envisagé de 15 000 € | La décision reste interne à la clôture. Les bénéficiaires restent à choisir et l’annonce est prévue en février 2022. Les faits ne font apparaître aucun engagement envers un tiers au 31 décembre. | **Aucune charge ni aucun passif de don à comptabiliser en 2021.** Si l’annonce intervient avant l’arrêté des comptes et a une importance significative, une information en annexe peut être pertinente. |
-| Honoraires de conseil et frais associés | Les huit heures de conseil se rapportent à 2021. Les frais figurant sur la même facture se rattachent à cette prestation. La facture du 5 janvier confirme une obligation existant déjà à la clôture. | **Charge de 1 210 € HT**, sous réserve de récupération de la TVA, et **dette fournisseur de 1 452 € TTC pour facture non parvenue**. L’exercice 2021 supporte la charge de la prestation reçue cette année-là. |
+| Plainte pour la campagne publicitaire | Une condamnation pourrait entraîner une amende dont le plafond annoncé est de 750 €. L’avocate juge cette issue peu probable. | **Pas de provision.** Le litige relève des passifs éventuels. Les passifs éventuels significatifs sont en principe mentionnés en annexe. Ici, la faible probabilité de condamnation dispense de fournir les informations détaillées sur le litige. |
+| Don envisagé de 15 000 € | La décision reste interne à la clôture. Les bénéficiaires restent à choisir et l’annonce est prévue en février 2022. Les faits ne font apparaître aucun engagement envers un tiers au 31 décembre. | **Aucune charge ni aucun passif de don à comptabiliser en 2021.** Si l’annonce intervient avant l’établissement des comptes et constitue un événement significatif, elle doit être signalée en annexe. |
+| Honoraires de conseil et frais associés | Les huit heures de conseil se rapportent à 2021. Faute de date distincte sur la facture, on suppose que les 250 € de frais et débours ont aussi été engagés en 2021. La facture du 5 janvier confirme une obligation existant déjà à la clôture. | **Charge de 1 210 € HT**, sous réserve de récupération de la TVA, et **dette fournisseur de 1 452 € TTC pour facture non parvenue**. L’exercice 2021 supporte la charge de la prestation reçue cette année-là. |
 
-Les huit heures de conseil à 120 € représentent 960 € HT. On y ajoute 250 € de frais et 242 € de TVA pour retrouver le reste à payer de 1 452 € du document 5. La taxe suit les conditions de récupération applicables.
+Les huit heures de conseil à 120 € représentent 960 € HT. On y ajoute 250 € de frais et 242 € de TVA pour retrouver le reste à payer de 1 452 € du document 5. Si la TVA est récupérable, les 242 € sont comptabilisés séparément à la clôture en TVA sur factures non parvenues.
 
 > [!METHODE]
 > Pour un fait connu après la clôture, rechercher s’il confirme une situation déjà existante à cette date ou s’il résulte d’un événement nouveau. La facture de janvier confirme la dette née de la prestation de 2021. La décision interne de don s’apprécie à partir des engagements effectivement pris envers des tiers à la clôture.
