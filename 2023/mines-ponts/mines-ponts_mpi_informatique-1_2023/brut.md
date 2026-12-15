@@ -4,13 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
-## Présentation du sujet
-
-Les 32 questions construisent une liste à accès direct en trois étapes : représenter son cardinal en binaire gauche, représenter chaque poids par un arbre parfait, puis organiser ces arbres pour que l'empilement conserve l'ordre des éléments. Les deux dernières questions portent sur le partage de la liste entre fils d'exécution.
-
-On note $w_i=2^{i+1}-1$ le poids du rang $i$, avec $w_{-1}=0$. Les opérations sur les entiers, notamment les décalages, suivent le modèle de coût unitaire de l'épreuve.
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Partie I — Représentation binaire gauche des entiers naturels
+
+On note $w_i=2^{i+1}-1$ le poids du rang $i$, avec $w_{-1}=0$. Les opérations sur les entiers, notamment les décalages, suivent le modèle de coût unitaire de l'épreuve.
 
 ### 1.1. Mise en place
 
@@ -64,16 +62,18 @@ En C standard, on peut déclarer `enum { N = 8 };` à la place de `const int N =
 #### Solution
 
 ```c
-static int poids(int h) {
-    return (1 << (h + 1)) - 1;
+int poids(int h) {
+    if (h == -1) return 0;
+    int puissance = 1 << h;
+    return puissance + (puissance - 1);
 }
 
 int rg_to_int(rg g) {
     int m = 0;
-    for (int i = 0; i < N; ++i) {
+    for (int i = 0; i < N; i = i + 1) {
         if (g.chiffres[i]) {
             int d = (i == g.position) ? 2 : 1;
-            m += d * poids(i);
+            m = m + d * poids(i);
         }
     }
     return m;
@@ -125,7 +125,7 @@ bool rg_decr(rg *s) {
     int j = s->position;
     if (j == -1) {
         j = 0;
-        while (j < N && !s->chiffres[j]) ++j;
+        while (j < N && !s->chiffres[j]) j = j + 1;
         if (j == N) return false;
     }
 
@@ -173,9 +173,11 @@ arb noeud(int v, arb ag, arb ad) {
 ### Q13
 #### Solution
 
-Pour tout $d$ de 0 à $n$, il y a $2^d$ nœuds à la profondeur $d$ : il y a une racine et chaque nœud de profondeur strictement inférieure à $n$ a deux fils. Le nombre de nœuds est donc
+Pour un arbre non vide, notons $u_d$ le nombre de nœuds à la profondeur $d$. La racine donne $u_0=1$. À toute profondeur $d<n$, chaque nœud a deux fils distincts et tout nœud de profondeur $d+1$ a un unique parent. Ainsi $u_{d+1}=2u_d$.
+
+Par récurrence, $u_d=2^d$ pour $0\le d\le n$. Le nombre de nœuds est donc
 $$\boxed{\sum_{d=0}^{n}2^d=2^{n+1}-1}$$
-pour un arbre non vide. La formule donne aussi 0 à la hauteur $-1$.
+La formule donne aussi 0 à la hauteur $-1$.
 
 ### Q14
 #### Solution
@@ -207,12 +209,12 @@ arb arb_trouve(arb a, int n, int k) {
         int debut_droit = 1 << n;
         if (k < debut_droit) {
             a = a->fils_g;
-            --k;
+            k = k - 1;
         } else {
             a = a->fils_d;
-            k -= debut_droit;
+            k = k - debut_droit;
         }
-        --n;
+        n = n - 1;
     }
     return a;
 }
@@ -221,9 +223,9 @@ arb arb_trouve(arb a, int n, int k) {
 ### Q17
 #### Solution
 
-À la profondeur $d$, il y a $2^d$ choix de nœud parmi $2^{n+1}-1$. En appliquant la sommation donnée avec $a=2$, on obtient
+À la profondeur $d$, il y a $2^d$ choix de nœud parmi $2^{n+1}-1$. En pondérant chaque profondeur par sa probabilité, on obtient
 $$\mathbb E(P)=\frac{\sum_{d=0}^{n}d\,2^d}{2^{n+1}-1}.$$
-Ainsi,
+La formule de sommation donnée, appliquée avec $a=2$, donne alors
 $$\boxed{\mathbb E(P)=\frac{(n-1)2^{n+1}+2}{2^{n+1}-1}}$$
 
 ### Q18
@@ -260,7 +262,7 @@ lg lg_init(int N) {
     lg l = { .hauteur_e = -1, .extra = NULL, .nb_arbres = N };
     l.arbres = malloc((size_t)N * sizeof *l.arbres);
     assert(l.arbres != NULL);
-    for (int i = 0; i < N; ++i) l.arbres[i] = NULL;
+    for (int i = 0; i < N; i = i + 1) l.arbres[i] = NULL;
     return l;
 }
 ```
@@ -273,8 +275,8 @@ Chaque arbre ordinaire non vide apporte le poids de son rang. L'arbre exceptionn
 ```c
 int lg_card(lg l) {
     int m = poids(l.hauteur_e);
-    for (int i = 0; i < l.nb_arbres; ++i)
-        if (l.arbres[i] != NULL) m += poids(i);
+    for (int i = 0; i < l.nb_arbres; i = i + 1)
+        if (l.arbres[i] != NULL) m = m + poids(i);
     return m;
 }
 ```
@@ -286,13 +288,13 @@ int lg_card(lg l) {
 arb lg_trouve(lg l, int k) {
     int t = poids(l.hauteur_e);
     if (k < t) return arb_trouve(l.extra, l.hauteur_e, k);
-    k -= t;
+    k = k - t;
 
-    for (int i = 0; i < l.nb_arbres; ++i) {
+    for (int i = 0; i < l.nb_arbres; i = i + 1) {
         if (l.arbres[i] != NULL) {
             t = poids(i);
             if (k < t) return arb_trouve(l.arbres[i], i, k);
-            k -= t;
+            k = k - t;
         }
     }
     return NULL;  /* inaccessible pour un indice valide */
@@ -326,7 +328,11 @@ void lg_modif(lg l, int k, int v) {
 **Réserve sur le prototype.** Avec le type `lg` du sujet, `lg_empile(int v, lg l)` reçoit le descripteur par valeur. Elle peut modifier les cases du tableau pointé, mais pas les champs `extra` et `hauteur_e` de l'appelant. Le contrat général est donc impossible avec ce prototype. On décrit l'opération sur le descripteur partagé, réalisable avec `bool lg_empile(int v, lg *l)`.
 
 - **Sans arbre exceptionnel**, créer une feuille d'étiquette $v$. Si $a_0$ est vide, y placer la feuille. Sinon, en faire l'arbre exceptionnel de hauteur 0 en conservant $a_0$.
-- **Avec un arbre exceptionnel $e$ de hauteur $p$**, renvoyer `false` sans modification si $p=N-1$ : la liste est pleine. Sinon, créer $r=\operatorname{noeud}(v,e,a_p)$, de hauteur $p+1$. Vider la case $p$ et retirer l'ancien exceptionnel. Si $a_{p+1}$ est vide, y installer $r$ et laisser l'exceptionnel vide, de hauteur $-1$. Si $a_{p+1}$ est occupé, le conserver et faire de $r$ le nouvel exceptionnel, de hauteur $p+1$.
+- **Avec un arbre exceptionnel $e$ de hauteur $p$**, la liste est pleine si $p=N-1$. Dans ce cas, renvoyer `false` sans modification.
+
+  Sinon, créer $r=\operatorname{noeud}(v,e,a_p)$, de hauteur $p+1$. Vider la case $p$ et retirer l'ancien exceptionnel.
+
+  Si $a_{p+1}$ est vide, y installer $r$ et laisser l'exceptionnel vide, de hauteur $-1$. Sinon, conserver l'arbre ordinaire et faire de $r$ le nouvel exceptionnel, de hauteur $p+1$.
 
 Les autres cases sont inchangées. Dans le second cas, le préfixe de $r$ donne successivement $v$, l'ancien $e$, puis l'ancien $a_p$, qui étaient les deux premiers blocs. **Dans chaque cas de succès, la nouvelle suite est $v,v_1,\ldots,v_m$ et on renvoie `true`.**
 
@@ -364,7 +370,7 @@ Chaque empilement ou dépilement supprime au plus un rang en tête de cette cha�
 
 Il suffit d'ajouter **une case `NULL` au rang $N$**, puis de porter `nb_arbres` à $N+1$. C'est un zéro de poids fort : aucun arbre ni aucun numéro d'élément ne change.
 
-Avec le tableau alloué au plus juste, on peut tenter `realloc` en conservant le résultat dans un pointeur temporaire. En cas d'échec, on laisse la liste inchangée. En cas de succès, on installe le nouveau pointeur et on initialise la nouvelle case. L'agrandissement peut se faire à la même adresse, mais peut aussi exiger la copie de $N$ pointeurs : **$\Theta(N)$ dans le pire cas**, sans copie des nœuds. Un agrandissement strictement sur place n'est donc pas garanti.
+Si le tableau a été alloué avec exactement $N$ cases, on ne peut pas écrire à l'indice $N$. On alloue un tableau de $N+1$ cases avec `malloc`. En cas d'échec, on laisse la liste telle quelle. En cas de succès, on recopie les $N$ pointeurs, on initialise la dernière case et on libère l'ancien tableau avant d'installer le nouveau. **Cette opération coûte $\Theta(N)$** et conserve le descripteur et les nœuds à leur adresse. Elle déplace le tableau des pointeurs.
 
 Avec une capacité physique distincte de `nb_arbres`, une case réservée permet l'opération en temps constant ; le doublement de la réserve à épuisement donne un coût **amorti** constant par ajout de case.
 
@@ -384,7 +390,7 @@ Considérons le descripteur effectivement partagé de Q25, avec $N=3$ et les chi
 ### Q32
 #### Solution
 
-On initialise avant le lancement des fils un mutex commun `verrou`, un sémaphore `libres` à $M_N$ et un sémaphore `occupes` à 0 pour la liste initialement vide. Voici le pseudo-code, avec les opérations sur le descripteur par adresse :
+On initialise avant le lancement des fils un mutex commun `verrou`, un sémaphore `libres` à $M_N$ et un sémaphore `occupes` à 0 pour la liste initialement vide. Le rappel de l'annexe doit être précisé au passage par zéro. `sem_wait` prélève un jeton disponible, y compris le dernier, ou attend qu'un jeton soit fourni par `sem_post`. Les opérations modifient le descripteur par adresse.
 
 ```text
 Producteur, pour chaque valeur v produite :
@@ -405,8 +411,4 @@ Consommateur, pour chaque valeur demandée :
     traiter(v)
 ```
 
-Chaque fil réserve une place ou un élément **avant** de prendre le mutex : il ne bloque pas l'agent qui pourrait fournir le jeton attendu. Le mutex rend la manipulation de la liste exclusive. Après chaque opération réussie, un jeton est rendu au sémaphore opposé.
-
-## Bilan
-
-L'identité $w_{p+1}=2w_p+1$ explique à la fois l'incrémentation sans propagation et la réunion de deux arbres par une racine. Le préfixe garantit l'ordre des éléments, tandis que les tailles connues permettent l'accès par indice. L'empilement est constant ; le dépilement le devient si l'on chaîne les rangs occupés. En concurrence, la disponibilité d'une ressource et l'exclusivité d'accès relèvent respectivement des sémaphores et du mutex.
+Chaque fil réserve une place ou un élément **avant** de prendre le mutex. Ainsi, une attente laisse le verrou disponible pour les autres fils. Le mutex rend la manipulation de la liste exclusive. Chaque jeton initial correspond à une place libre. Une opération ne publie le jeton opposé qu'après avoir ajouté un élément ou libéré une place. Il reste donc assez de places ou d'éléments pour les opérations en attente d'exécution dont le jeton a déjà été réservé.
