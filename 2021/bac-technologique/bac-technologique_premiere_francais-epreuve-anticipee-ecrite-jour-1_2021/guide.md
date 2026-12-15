@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du jeudi 17 juin 2021 dure quatre heures, coefficient 5. La calculatrice et le dictionnaire sont interdits. Le candidat choisit le commentaire sur 20 points ou la contraction et l’essai, chacun sur 10 points. Dans ce second cas, il traite l’option correspondant à l’œuvre étudiée et enchaîne les deux exercices.
@@ -12,7 +14,7 @@ L’épreuve du jeudi 17 juin 2021 dure quatre heures, coefficient 5. La calcula
 | --- | --- | --- |
 | Sujet 1 | Romain Gary, *La Promesse de l’aube* (1960), extrait du récit d’un essai de tennis à Nice | Commenter l’amour maternel démesuré et le regard amusé et attendri du narrateur sur son passé. |
 | Sujet 2, A | Tzvetan Todorov, « La découverte de l’Amérique » (1992), 779 mots | Contracter en 195 mots (175 à 215), puis traiter l’essai sur la rencontre des cultures à partir de « Des Cannibales » de Montaigne. Parcours « Notre monde vient d’en trouver un autre ». |
-| Sujet 2, B | Éloïse Lhérété, « Les livres ont du pouvoir » (2020), 756 mots | Contracter en 189 mots (170 à 208), puis traiter l’essai sur l’imagination à partir des livres VII à IX des *Fables* de La Fontaine. Parcours « Imagination et pensée au XVIIe siècle ». |
+| Sujet 2, B | Héloïse Lhérété, « Les livres ont du pouvoir » (2020), 756 mots | Contracter en 189 mots (170 à 208), puis traiter l’essai sur l’imagination à partir des livres VII à IX des *Fables* de La Fontaine. Parcours « Imagination et pensée au XVIIe siècle ». |
 | Sujet 2, C | Antoine Lilti, « Lumières. Peut-on éduquer le peuple ? » (2019), 793 mots | Contracter en 198 mots (178 à 218), puis traiter l’essai sur l’apprentissage de la réflexion à partir de *L’Ingénu* de Voltaire. Parcours « Voltaire, esprit des Lumières ». |
 
 Dans le commentaire, la chronologie du jeu est simple à dégager. La difficulté est d’expliquer comment le même récit produit du rire et maintient l’émotion. Pour la contraction, dégage les articulations avant de décider quels exemples garder. Pour l’essai, formule une réponse au brouillon et choisis les épisodes capables de l’étayer. Chaque plan présenté ici est un plan possible.
@@ -47,7 +49,7 @@ Le récit va de la décision de jouer (l. 1–8) à la déroute et à l’explic
 
 **Comment le narrateur transforme-t-il l’humiliation d’un mauvais joueur en un souvenir à la fois comique et tendre de l’amour de sa mère ?**
 
-La question met en relation l’attitude maternelle qui déclenche la scène et le regard qui la reconstruit. On peut aussi demander comment l’épisode transforme une défaite sportive en une scène de fidélité. Cette autre formulation permet d’étudier le rire comme une manière de raconter une relation exigeante et affectueuse.
+La question met en relation l’attitude maternelle qui déclenche la scène et le regard qui la reconstruit. On peut aussi demander comment l’épisode transforme un échec au tennis en une scène de fidélité. Cette autre formulation permet d’étudier le rire comme une manière de raconter une relation exigeante et affectueuse.
 
 ### Plan détaillé
 
@@ -59,7 +61,7 @@ On peut d’abord mettre au jour les raisons qui poussent le garçon à jouer, p
 > Observe les phrases qui suivent l’invitation royale. Quels détails la mère et le narrateur retiennent-ils respectivement ?
 
 > [!INDICATION]
-> Relie la réaction du garçon au souvenir rapporté après le match. Quel sens cette information tardive donne-t-elle aux gestes du début ?
+> Relie la réaction du garçon au souvenir rapporté après l’échange de balles. Quel sens cette information tardive donne-t-elle aux gestes du début ?
 
 ##### Solution
 
@@ -67,7 +69,7 @@ On peut d’abord mettre au jour les raisons qui poussent le garçon à jouer, p
 - **I.2 — Une épreuve acceptée dans l’embarras.** L’arrêt marqué par « J'hésitai une seconde » précède un enchaînement de gestes au passé simple. Avaler sa honte et sa peur donne une forme physique à l’effort sur soi. La formule « mon exécution » transforme cette entrée sur le terrain en épreuve redoutée. L’expression associe l’horreur comique du garçon au poids que le regard aimant exerce sur lui.
 - **I.3 — Le souvenir qui engage l’honneur.** L’anaphore de « ni » fait revenir la gifle et la voix maternelle. La note 2 permet de préciser le rapport entre les scènes. À Varsovie, le garçon avait laissé quelqu’un insulter sa mère. Sur le court, il sait que se dérober aurait, pour elle et pour lui, une signification qui dépasse le jeu.
 
-*Transition* — Une fois expliquée la gravité que le garçon prête à son engagement, le mouvement désordonné du match et le récit qu’en donne l’adulte peuvent être lus dans toute leur disproportion.
+*Transition* — Une fois expliquée la gravité que le garçon prête à son engagement, les gestes désordonnés du joueur et le récit qu’en donne l’adulte peuvent être lus dans toute leur disproportion.
 
 #### Partie II — Un souvenir mis en scène avec humour et tendresse
 
@@ -75,7 +77,7 @@ On peut d’abord mettre au jour les raisons qui poussent le garçon à jouer, p
 > Compare le rythme des gestes du joueur avec l’attitude du roi. Puis repère deux indications d’âge et demande-toi ce qui les sépare.
 
 > [!INDICATION]
-> À la fin, relève les mots de la même famille qui désignent d’abord le miracle, puis l’état d’esprit du narrateur.
+> Dans les dernières lignes, quel nom passe du singulier au pluriel ? À quoi s’applique-t-il dans chaque cas ?
 
 ##### Solution
 
@@ -108,7 +110,7 @@ Dans *La Promesse de l’aube*, roman autobiographique paru en 1960, Romain Gary
 
 **Conclusion**
 
-L’excès de confiance maternelle soumet donc l’adolescent à une épreuve qu’il affronte par loyauté et par espoir. Le narrateur, en se donnant le rôle du pantin et en rejouant sa croyance au merveilleux, fait partager le ridicule de la défaite autant que ce qui l’a rendue possible. **L’autodérision permet ainsi au récit de reconnaître la démesure de l’amour maternel tout en conservant la tendresse du souvenir.**
+L’excès de confiance maternelle soumet donc l’adolescent à une épreuve qu’il affronte par loyauté et par espoir. Le narrateur, en se donnant le rôle du pantin et en rejouant sa croyance au merveilleux, fait partager le ridicule de la scène autant que ce qui l’a rendue possible. **L’autodérision permet ainsi au récit de reconnaître la démesure de l’amour maternel tout en conservant la tendresse du souvenir.**
 
 ### Pièges à éviter
 
@@ -140,7 +142,7 @@ La démonstration mêle exemples historiques et remarques du commentateur. Le so
 
 #### Solution
 
-**Pourquoi la rencontre des Européens avec les habitants de l’Amérique a-t-elle rendu si difficile la connaissance de ces derniers ?** Elle rassemble les trois obstacles qui structurent l’extrait.
+**Pourquoi les Européens ont-ils tant de mal à connaître les peuples qu’ils rencontrent en Amérique ?** Cette question invite à dégager les trois obstacles qui structurent l’extrait.
 
 ### Plan détaillé
 
@@ -179,7 +181,7 @@ La cible de 195 mots reprend le quart des 779 mots indiqués dans le sujet, avec
 
 ##### Solution
 
-- **III.1 — Les lectures reprises.** Colomb interprète ce qu’il aperçoit à partir de son attente de l’Asie. Martyr veut confirmer des écrits antiques. Le nom de chaque voyageur compte ici davantage que l’inventaire des autorités et créatures citées.
+- **III.1 — Les lectures reprises.** Colomb interprète ce qu’il aperçoit à partir de son attente de l’Asie. Martyr veut confirmer des écrits antiques. Le nom de chaque auteur compte ici davantage que l’inventaire des autorités et créatures citées.
 - **III.2 — La cristallisation du mythe.** Les lectures et le goût d’un récit séduisant ont un effet commun. Colomb fournit des traits que Martyr rassemble en un tableau de vie selon la nature. La gradation de l’un à l’autre doit demeurer sensible.
 
 ### Pièges à éviter
@@ -199,7 +201,7 @@ La cible de 195 mots reprend le quart des 779 mots indiqués dans le sujet, avec
 
 Une question géographique se tranche, mais la connaissance des peuples progresse par degrés et reste inachevée. En Amérique, langues et gestes sont opaques de part et d’autre. Les Indiens que Colomb emmène de force pour en faire des interprètes meurent ou s’enfuient. Les Espagnols laissés sur place disparaissent. // (50) Des interprètes sont ensuite signalés, mais les sources des renseignements de Vespucci restent obscures avant la capture de deux hommes destinés à apprendre le portugais.
 
-Les ambitions des navigateurs orientent leurs récits. Pour assurer la poursuite des voyages, Colomb vante les richesses découvertes et dépeint des habitants craintifs et généreux, // (100) faciles à soumettre et à dépouiller. Vespucci cherche surtout à divertir ses lecteurs et à se faire admirer, quitte à arranger les faits.
+Les ambitions des navigateurs orientent leurs récits. Pour assurer la poursuite des voyages, Colomb prétend découvrir des trésors et dépeint des habitants craintifs et généreux, // (100) faciles à soumettre et à dépouiller. Vespucci cherche surtout à divertir ses lecteurs et à se faire admirer, quitte à arranger les faits.
 
 Les récits déjà lus orientent aussi le regard. Persuadé de se trouver en Asie, Colomb croit reconnaître des merveilles déjà racontées. Martyr veut confirmer les récits antiques. // (150) Ces lectures et le désir de séduire favorisent le mythe de l’âge d’or. Colomb le prépare en décrivant des peuples nus, sans religion ni propriété privée. Pour Martyr, ignorer les lois, les livres et l’argent témoigne d’une vie selon la nature.
 
@@ -282,7 +284,7 @@ Le développement part des moyens matériels de la rencontre. Il aborde ensuite 
 
 ### Analyse du dossier
 
-#### Document 1 — Éloïse Lhérété, « Les livres ont du pouvoir », 2020
+#### Document 1 — Héloïse Lhérété, « Les livres ont du pouvoir », 2020
 
 > [!INDICATION]
 > Suis les changements d’échelle entre la solitude du lecteur, la vie des personnages et la réputation sociale de la lecture.
@@ -525,7 +527,7 @@ Les Lumières supposent que chacun peut penser sans tutelle et que répandre le 
 
 Il faut donc des médiateurs pour transmettre la pratique du jugement critique. La censure expose certains écrivains à la prison ou à l’exil, mais prudence et anonymat permettent // (100) à d’autres de publier des idées audacieuses sans poursuites.
 
-La difficulté principale tient au nouveau public de l’imprimé. L’alphabétisation urbaine, l’abondance des publications et les pratiques nouvelles de lecture créent loin des salons un espace que les philosophes maîtrisent mal. Les philosophes atteignent davantage de lecteurs, // (150) mais la crédulité et le conformisme gagnent du terrain. Les échanges échappent au jugement des pairs qui régulait la République des lettres. Comment apprendre aux lecteurs à se repérer parmi des publications qui flattent leurs goûts ou les abusent ? Voltaire déplore la multiplication de livres sans apport réel.
+La difficulté principale tient au nouveau public de l’imprimé. L’alphabétisation urbaine, l’abondance des publications et les pratiques nouvelles de lecture créent loin des salons un espace que les philosophes maîtrisent mal. Les philosophes atteignent davantage de lecteurs, // (150) mais l’imprimé favorise le mimétisme, voire la crédulité. Les échanges échappent au jugement des pairs qui régulait la République des lettres. Comment apprendre aux lecteurs à se repérer parmi des publications qui flattent leurs goûts ou les abusent ? Voltaire déplore la multiplication de livres sans apport réel.
 
 *(198 mots)*
 
