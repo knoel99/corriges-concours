@@ -4,11 +4,13 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’oral de LV2 porte sur un seul document audio authentique. Trois extraits de DW Español ont été proposés les 3 et 4 juin 2024. Après 30 minutes de préparation, le candidat présente en espagnol un compte rendu suivi d’un commentaire argumenté, en 12 à 15 minutes au total. Vient ensuite un échange d’une dizaine de minutes.
 
-Le rapport fournit les titres et les dates reproduits ci-dessous. Les amorces de compte rendu reprennent les éléments attestés par ces titres. Une restitution détaillée requiert les extraits sonores. Les repères Q1 à Q9 correspondent aux étapes de travail. Les commentaires et les entretiens sont des propositions d’entraînement.
+Le rapport fournit les titres et les dates reproduits ci-dessous. Les amorces de compte rendu s’appuient sur ces titres. Les exemples s’appuient sur un article de contexte sur les Canaries et sur les descriptifs des émissions consacrées à l’Argentine et au Mexique. Faute d’accès aux extraits exacts, les comptes rendus restent partiels. Seuls les éléments confirmés à l’écoute peuvent figurer dans le compte rendu. Les repères Q1 à Q9 correspondent aux étapes de travail. Les commentaires et les entretiens sont des propositions d’entraînement.
 
 ## Support 1 — « Protestas en España contra el turismo de masas » (4 mai 2024)
 
@@ -19,6 +21,10 @@ Le rapport fournit les titres et les dates reproduits ci-dessous. Les amorces de
 **Accroche et amorce du compte rendu**
 
 La llegada de visitantes puede crear empleo y transformar la vida cotidiana de un barrio. El documento trata de las protestas en España contra el turismo de masas y pone en primer plano el rechazo que suscita esa forma de turismo.
+
+**Exemple tiré d’un article distinct sur les Canaries, à vérifier point par point à l’écoute**
+
+En abril de 2024, miles de personas se manifestaron en Canarias. Una de sus preocupaciones era la dificultad de encontrar una vivienda asequible. El turismo daba trabajo a muchos habitantes de las islas, pero algunos trabajadores del sector tenían dificultades para pagar el alquiler con su sueldo. Entre las reivindicaciones de los manifestantes figuraba una moratoria para frenar la expansión turística.
 
 ### Q2
 
@@ -48,9 +54,9 @@ La evaluación de estas políticas debe tener en cuenta a los residentes, a los 
 
 **Entretien d’entraînement**
 
-**¿Cómo interpreta la expresión « turismo de masas » en el título?**
+**¿Cómo interpreta la expresión «turismo de masas» en el título?**
 
-Se refiere a la escala de la actividad. Un gran número de visitantes, concentrados en determinados lugares y fechas, puede someter a mucha presión a los servicios y al espacio público. Para valorar ese efecto, importa tanto la concentración como el total anual de visitantes.
+Se refiere a la escala de la actividad. Un gran número de visitantes, concentrados en determinados lugares y fechas, puede someter a mucha presión a los servicios y al espacio público. Para valorar ese efecto, importan tanto la concentración como el total anual de visitantes.
 
 **¿Por qué podría protestar una persona que trabaja en el sector turístico?**
 
@@ -76,7 +82,11 @@ Fijaría de antemano el objetivo. Si se trata de reducir la congestión, compara
 
 **Accroche et amorce du compte rendu**
 
-Una mejora en el dato de inflación puede coincidir con un deterioro de la situación económica de los hogares. El título plantea ese problema en la Argentina de Javier Milei y presenta la desaceleración de la inflación como un resultado obtenido a costa de una severa recesión.
+Una mejora en el dato de inflación puede coincidir con un deterioro de la situación económica de los hogares. El título atribuye a Javier Milei la bajada de la inflación en Argentina y presenta la grave recesión como el precio de esa mejora.
+
+**Exemple de reformulation à vérifier à l’écoute**
+
+En abril de 2024, la inflación mensual bajó por cuarto mes consecutivo. Los precios subieron un 8,8 % con respecto a marzo. En los cuatro primeros meses del año, el aumento acumulado fue del 65 %. En abril, la tasa interanual rozó el 290 %. Algunos economistas vinculan la desaceleración con la caída del consumo y los recortes del gasto público. También señalan los despidos y la pérdida de poder adquisitivo de los asalariados y los jubilados.
 
 ### Q5
 
@@ -86,7 +96,9 @@ Una mejora en el dato de inflación puede coincidir con un deterioro de la situa
 
 Para responder, conviene aclarar primero qué significa que baje la inflación. A continuación, examinaré cómo pueden relacionarse la estabilización de los precios y la caída de la actividad. Por último, plantearé cómo evaluar el coste del ajuste y cómo limitarlo.
 
-Cuando baja una tasa de inflación que sigue siendo positiva, el nivel general de precios continúa subiendo a un ritmo menor. Pensemos en el presupuesto de una familia. Si los precios aumentan más deprisa que sus ingresos, la familia pierde poder adquisitivo. Si al mes siguiente los precios suben menos y el ingreso se mantiene, esa familia sigue soportando el encarecimiento acumulado. Para saber si está mejor, hay que observar el salario real y, si algún miembro ha perdido el trabajo o ha visto reducidas sus horas, el ingreso total del hogar. Esa distinción explica por qué un dato favorable de inflación puede tardar en traducirse en alivio para la población.
+En Argentina, según el INDEC, la tasa mensual pasó del 11 % en marzo de 2024 al 8,8 % en abril. En cambio, la tasa interanual subió del 287,9 % al 289,4 %. Por eso es importante precisar el período de comparación.
+
+Cuando baja una tasa de inflación que sigue siendo positiva, el nivel general de precios continúa subiendo a un ritmo menor. Pensemos en el presupuesto de una familia. Si los precios aumentan más deprisa que sus ingresos, la familia pierde poder adquisitivo. Si al mes siguiente los precios suben menos y el ingreso se mantiene, esa familia sigue soportando el encarecimiento acumulado. Para saber si está mejor, hay que observar el salario real y, si algún miembro ha perdido el trabajo o ha visto reducidas sus horas, el ingreso real total del hogar. Esa distinción explica por qué un dato favorable de inflación puede tardar en traducirse en alivio para la población.
 
 El vínculo con la recesión puede pasar por la demanda. Si un ajuste presupuestario reduce compras públicas o ingresos disponibles, los pedidos y las ventas de algunas empresas pueden caer. Ante esa caída, a una empresa le resulta más difícil trasladar a los clientes todos sus aumentos de costes. También puede reducir la producción, aplazar una inversión o dejar de contratar. En ese caso, la debilidad de la demanda ayuda a explicar tanto la pérdida de actividad como la menor presión sobre los precios. Si, además, el Estado dependía de la financiación monetaria para cubrir parte del déficit, una mejora de sus cuentas puede reducir esa dependencia y dar credibilidad a la estabilización.
 
@@ -136,6 +148,10 @@ Priorizaría a los hogares que tienen menos margen para afrontar una pérdida de
 
 La forma de organizar el tiempo de trabajo repercute en la vida familiar y en el funcionamiento de las empresas. El documento aborda el avance de una propuesta para reducir a cuarenta horas la jornada laboral semanal en México.
 
+**Exemple de reformulation à vérifier à l’écoute**
+
+Al iniciarse el último período de sesiones del Congreso durante la presidencia de Andrés Manuel López Obrador, uno de los temas que debían debatir los legisladores era la duración de la semana laboral. La propuesta buscaba pasar de cuarenta y ocho a cuarenta horas semanales para que los trabajadores pudieran disfrutar de un día más de descanso. En ese momento, la reforma aún estaba pendiente de aprobación.
+
 ### Q8
 
 #### Solution
@@ -148,7 +164,7 @@ Una jornada semanal más corta puede dar tiempo para descansar, formarse o cuida
 
 Desde el punto de vista de las empresas, la cuestión depende de la actividad. En un taller, una mejor organización de los turnos y la reducción de los tiempos muertos pueden elevar la producción por hora. Además, un equipo menos fatigado puede cometer menos errores. En cambio, en una actividad que exige presencia continua, la mejora de la productividad por hora resuelve solo parte del problema. Imaginemos un establecimiento que necesita cubrir cuarenta y ocho horas semanales en un puesto y en el que una persona pasa a cubrir cuarenta. Quedan ocho horas por organizar. La empresa puede redistribuir turnos, contratar o adaptar el horario de apertura. Las consecuencias para los costes y el empleo dependerán de cuál de esas opciones sea viable.
 
-Si se mantiene el salario semanal y se trabajan menos horas, sube el coste salarial por hora. Parte de ese aumento podría compensarse si se reducen las ausencias o si la plantilla gana en productividad. Una empresa con varios equipos puede tener más margen para escalonar los horarios que un pequeño comercio con dos empleados. Esa diferencia ayuda a entender por qué el mismo cambio puede pesar sobre los márgenes de una empresa y llevar a otra a buscar nuevas formas de organizar el trabajo.
+Si se mantiene el salario semanal y se trabajan menos horas, sube el coste salarial por hora. En el ejemplo anterior, pasar de cuarenta y ocho a cuarenta horas con el mismo sueldo eleva ese coste un veinte por ciento. Si un trabajador del taller fabrica en cuarenta horas tantas piezas como antes en cuarenta y ocho, la productividad por hora también aumenta un veinte por ciento. Así, el coste salarial por pieza se mantiene. Una empresa con varios equipos puede tener más margen para escalonar los horarios que un pequeño comercio con dos empleados. Esa diferencia ayuda a entender por qué el mismo cambio puede pesar sobre los márgenes de una empresa y llevar a otra a buscar nuevas formas de organizar el trabajo.
 
 También hay una cuestión de alcance. Los trabajadores cuyas horas figuran en registros y que pueden ejercer sus derechos tienen más posibilidades de beneficiarse de una reducción legal. Si la jornada se prolonga mediante horas sin registrar, la mejora será difícil de comprobar. En empleos informales o con un acceso limitado a la inspección, ejercer el derecho al descanso puede ser más complicado. Por eso conviene observar el tiempo realmente trabajado y la remuneración de las horas extraordinarias, junto con la evolución del empleo formal.
 
@@ -166,7 +182,7 @@ Una aplicación gradual puede dar margen para reorganizar los turnos y negociar 
 
 **¿Cuarenta horas semanales significarían dos días de descanso?**
 
-El límite semanal y la distribución de las horas son dos cuestiones distintas. Cinco jornadas de ocho horas sumarían cuarenta. El número de días de descanso dependería de las reglas sobre cómo se reparte la jornada.
+En la propuesta mexicana de la que se hablaba en febrero de 2024, sí. Se proponían dos días de descanso por cada cinco de trabajo. Cinco jornadas de ocho horas sumarían cuarenta. Ahora bien, el límite semanal por sí solo no determina el número de días de descanso.
 
 **¿Una jornada más corta elevaría la productividad?**
 
