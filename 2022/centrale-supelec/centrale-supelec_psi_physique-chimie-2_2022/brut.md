@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve étudie la sécurité du *Deepsea Challenger* à 10,9 km de profondeur : pression et flottabilité (Q1–Q7), atmosphère du pilote (Q8–Q10), libération du ballast par corrosion (Q11–Q15), puis communication par radio ou par ondes acoustiques (Q16–Q43). Les paramètres à lire sur les figures sont distingués des données effectivement chiffrées dans l’extraction.
+L’épreuve étudie la sécurité du *Deepsea Challenger* à 10,9 km de profondeur : pression et flottabilité (Q1–Q7), atmosphère du pilote (Q8–Q10), libération du ballast par corrosion (Q11–Q15), puis communication par radio ou par ondes acoustiques (Q16–Q43).
 
 ## Partie I — Pression et plongée
 
@@ -52,7 +54,9 @@ $$\boxed{P(z)=P_0-\frac{1}{\chi_T}\ln(1-\chi_T\rho_0gz)}$$
 ### Q6
 #### Solution
 
-À $z_{\max}$, le produit $\chi_T\rho_0gz_{\max}$ vaut $0{,}0481$. Avec $P_0\simeq 1{,}0\times10^5\ \mathrm{Pa}$, la formule de Q5 donne **$1{,}119\times10^8\ \mathrm{Pa}$**, contre $1{,}092\times10^8\ \mathrm{Pa}$ pour l’eau incompressible. La mesure est $1{,}13\times10^8\ \mathrm{Pa}$.
+À $z_{\max}$, le produit $\chi_T\rho_0gz_{\max}$ vaut $0{,}0481$. Avec $P_0\simeq 1{,}0\times10^5\ \mathrm{Pa}$, la formule de Q5 donne **$1{,}119\times10^8\ \mathrm{Pa}$**, contre $1{,}092\times10^8\ \mathrm{Pa}$ pour l’eau incompressible.
+
+Par rapport à la mesure de $1{,}13\times10^8\ \mathrm{Pa}$, les écarts relatifs sont d’environ 1,0 % avec compressibilité et 3,4 % sans compressibilité.
 
 **Le modèle compressible suffit pour une prévision à environ 1 % près**, mais sous-estime encore la pression d’environ $1{,}1\ \mathrm{MPa}$. Pour gagner en précision, on peut intégrer la loi hydrostatique avec une masse volumique dépendant de la pression, de la température et de la salinité locales, plutôt qu’avec une compressibilité constante dans une mer isotherme.
 
@@ -68,18 +72,20 @@ v_d&=\frac{z_{\max}}{2{,}5\times3600\ \mathrm{s}}\simeq1{,}21\ \mathrm{m\,s^{-1}
 v_r&=\frac{z_{\max}}{70\times60\ \mathrm{s}}\simeq2{,}60\ \mathrm{m\,s^{-1}}.
 \end{aligned}$$
 
-On prend $S=\pi D_{\rm DC}^2/4\simeq3{,}50\ \mathrm{m^2}$ et on néglige d’abord la variation du volume déplacé $V_e$. Soient $M$ la masse initiale, $m_b$ la masse libérée et $F_d,F_r$ les normes des traînées. Les bilans projetés vers le bas s’écrivent
+On assimile la silhouette allongée de la figure 1 à un cylindre dont l’axe est parallèle au mouvement. On prend $S=\pi D_{\rm DC}^2/4\simeq3{,}50\ \mathrm{m^2}$ et on néglige d’abord la variation du volume déplacé $V_e$. Soient $M$ la masse initiale, $m_b$ la masse libérée et $F_d,F_r$ les normes des traînées. Les bilans projetés vers le bas s’écrivent
 
 $$\begin{aligned}
 Mg-\rho_0gV_e-F_d&=0,\\
 (M-m_b)g-\rho_0gV_e+F_r&=0.
 \end{aligned}$$
 
-Par soustraction :
+Par soustraction, avec $C_d$ et $C_r$ les coefficients de traînée à la descente et à la remontée, on obtient
 
 $$\boxed{m_b=\frac{\rho_0S}{2g}\left(C_dv_d^2+C_rv_r^2\right)}$$
 
-Numériquement, $m_b\simeq(0{,}267\,C_d+1{,}22\,C_r)\ \mathrm{t}$. Un modèle de corps à extrémités peu profilées, avec des coefficients de l’ordre de l’unité, donne **une masse de l’ordre de la tonne** : environ $1{,}6\ \mathrm{t}$ si l’on prend dans les deux sens la valeur indicative $1{,}1$ d’une plaque. Ce n’est pas une mesure des coefficients de la coque. Si le ballast extérieur déplaçait un volume non négligeable $\Delta V$, le calcul donnerait $m_b-\rho_0\Delta V$ au lieu de $m_b$.
+Numériquement, $m_b\simeq(0{,}267\,C_d+1{,}22\,C_r)\ \mathrm{t}$. L’allongement $H_{\rm DC}/D_{\rm DC}\simeq3{,}5$ conduit à prendre $C_d\simeq C_r\simeq0{,}87$ d’après le cas (c) de la figure 2. On obtient **une masse larguée de l’ordre de la tonne, soit $1{,}3\ \mathrm t$ dans ce modèle**. Cela représente environ 5 % de la masse d’eau déplacée par le cylindre équivalent, $\rho_0 S H_{\rm DC}\simeq26\ \mathrm t$.
+
+Si le ballast extérieur déplaçait un volume non négligeable $\Delta V$, le calcul donnerait $m_b-\rho_0\Delta V$ au lieu de $m_b$.
 
 ## Partie II — Risque d’hypoxie
 
@@ -106,9 +112,9 @@ Posons $q=1-V_p/(4V)$ et $P_\ell=8{,}0\times10^3\ \mathrm{Pa}$. Le rang réel du
 
 $$i_\ell=\frac{\ln(P_\ell/P_{\mathrm O_2,0})}{\ln q}.$$
 
-La première inspiration après laquelle la pression est inférieure ou égale au seuil a pour rang $N=\lceil i_\ell\rceil$ ; la durée correspondante est $N/f$.
+La première inspiration après laquelle la pression est inférieure ou égale au seuil a pour rang $N=\lceil i_\ell\rceil$. Les $N-1$ premiers cycles se terminent strictement au-dessus du seuil. La durée jusqu’au franchissement est $N/f$.
 
-En assimilant le volume libre au volume intérieur sphérique $\pi D^3/6\simeq678\ \mathrm L$ et en prenant $P_{\mathrm O_2,0}\simeq0{,}21P_0\simeq2{,}1\times10^4\ \mathrm{Pa}$, on trouve
+En assimilant le volume libre au volume intérieur de l’habitacle sphérique de la figure 1, $\pi D^3/6\simeq678\ \mathrm L$, et en prenant $P_{\mathrm O_2,0}\simeq0{,}21P_0\simeq2{,}1\times10^4\ \mathrm{Pa}$, on trouve
 
 $$\boxed{N\simeq5{,}2\times10^3\ \text{inspirations}}$$
 
@@ -160,11 +166,19 @@ On doit donc croiser, en fonction de $E$, les courbes $j_{\rm AZ31}$ et $-(S_N/S
 
 $$\boxed{t_0=\frac{2\mathcal F\,\xi_{\max}}{i_{\rm corr}(0)}}$$
 
-Pour une attaque latérale, en notant $j_A=j_{\rm AZ31}(E_{\rm corr})$, cette estimation se réduit à $\mathcal F\rho_{\rm AZ31}a/(M_{\rm AZ31}j_A)$, soit
+L’échelle de la figure 3 donne $a\simeq1{,}9\ \mathrm{mm}$ et $\ell\simeq15\ \mathrm{mm}$. Les rayons extérieur et intérieur d’un anneau valent environ $5{,}8$ et $3{,}0\ \mathrm{mm}$, d’où $R\simeq4{,}4\ \mathrm{mm}$ et $r\simeq1{,}4\ \mathrm{mm}$. On obtient
 
-$$t_0\simeq19{,}1\ \mathrm h\ \frac{a}{1\ \mathrm{mm}}\ \frac{10^{-2}\ \mathrm{A\,cm^{-2}}}{j_A}.$$
+$$\begin{aligned}
+S_A &\simeq 1{,}8\ \mathrm{cm^2},\\
+S_N &\simeq 4{,}9\ \mathrm{cm^2},\\
+\xi_{\max} &\simeq 1{,}2\times10^{-2}\ \mathrm{mol}.
+\end{aligned}$$
 
-C’est une conversion, non une lecture de $a$ ou de $j_A$. Les contours cotés à l’échelle de la figure 3 et les tracés de la figure 4 ne sont pas restitués ; **la durée propre au dispositif ne peut pas être chiffrée de façon fiable**. Le délai doit laisser le temps de la plongée normale sans largage intempestif, mais conserver une marge pour la remontée avant épuisement de l’autonomie.
+En multipliant le module de la branche cathodique de la figure 4 par $S_N/S_A\simeq2{,}7$, on lit $E_{\rm corr}\simeq-640\ \mathrm{mV}$ et $j_{\rm AZ31}(E_{\rm corr})\simeq2{,}3\times10^{-2}\ \mathrm{A\,cm^{-2}}$. Le courant initial vaut donc environ $4{,}1\times10^{-2}\ \mathrm A$, d’où
+
+$$\boxed{t_0\simeq5{,}7\times10^4\ \mathrm s\simeq16\ \mathrm h}$$
+
+Ce délai dépasse largement les $2\ \mathrm h\ 30\ \mathrm{min}$ de descente. Même en ajoutant les $70\ \mathrm{min}$ de remontée, la durée reste inférieure aux $50\ \mathrm h$ d’autonomie du contrôle d’atmosphère en fonctionnement normal. La marge suppose que ce contrôle reste alimenté.
 
 ### Q15
 #### Solution
@@ -362,7 +376,7 @@ Notons $H=z_{\max}$ et $c_{\max}=\max_{0\le z\le H}c(z)$. Il faut que $|\sin\the
 
 $$\boxed{\theta_{0,\max}=\arcsin\!\left(\frac{c_0}{c_{\max}}\right)}$$
 
-Si la célérité maximale est atteinte au fond, le rayon limite y arrive à incidence rasante. La valeur numérique nécessite la célérité de surface et la célérité maximale **sur la courbe** de la figure 6 ; ses seules graduations ne les donnent pas.
+Sur la figure 6, on lit $c_0\simeq1545\ \mathrm{m\,s^{-1}}$. Le maximum jusqu’à $H$ est atteint au fond, avec $c_{\max}\simeq1650\ \mathrm{m\,s^{-1}}$. On obtient **$\theta_{0,\max}\simeq69{,}5^\circ$**. Le rayon limite arrive au fond à incidence rasante.
 
 ### Q36
 #### Solution
@@ -394,7 +408,7 @@ On approxime le profil supérieur par une droite. Avec $h=1000\ \mathrm m$ et $c
 
 $$\boxed{c(z)\simeq c_0+a_1z,\qquad a_1=\frac{c_h-c_0}{h}}$$
 
-Pour un profil décroissant vers un minimum à $h$, $a_1<0$. L’échelle horizontale est graduée par pas $U=50\ \mathrm{m\,s^{-1}}$. Si $d_1=(c_h-c_0)/U$ est le déplacement algébrique en graduations, alors $a_1=0{,}050\,d_1\ \mathrm{s^{-1}}$. Q28 situe la célérité à l’échelle de $1{,}55\ \mathrm{km\,s^{-1}}$ ; elle ne fournit pas la lecture des deux points du profil manquant.
+La figure 6 donne $c_0\simeq1545\ \mathrm{m\,s^{-1}}$ et $c_h\simeq1482\ \mathrm{m\,s^{-1}}$. La pente vaut donc **$a_1\simeq-6{,}3\times10^{-2}\ \mathrm{s^{-1}}$**.
 
 ### Q40
 #### Solution
@@ -403,7 +417,7 @@ Pour la couche profonde, on raccorde une deuxième approximation affine à la pr
 
 $$\boxed{c(z)\simeq c_h+a_2(z-h),\qquad a_2=\frac{c(H)-c_h}{H-h}}$$
 
-Pour la branche profonde croissante, $a_2>0$. Sur $H-h=9{,}9\ \mathrm{km}$, en posant $d_2=[c(H)-c_h]/U$, on obtient $a_2=5{,}05\times10^{-3}d_2\ \mathrm{s^{-1}}$. Le tracé de la figure 6 est nécessaire pour chiffrer $d_2$.
+Sur les $9{,}9\ \mathrm{km}$ qui séparent le raccord du fond, la célérité passe d’environ $1482$ à $1650\ \mathrm{m\,s^{-1}}$ sur la figure 6. La pente moyenne vaut donc **$a_2\simeq1{,}7\times10^{-2}\ \mathrm{s^{-1}}$**.
 
 ### Q41
 #### Solution
@@ -414,7 +428,11 @@ $$\boxed{R_1=\frac{c_0}{|a_1\sin\theta_0|}}$$
 
 $$\boxed{R_2=\frac{c_0}{|a_2\sin\theta_0|}}$$
 
-**Le trajet est un arc de cercle dans chaque couche** de gradient constant non nul, avec des courbures opposées si $a_1$ et $a_2$ sont de signes contraires. La tangente est continue au raccord car $c$ y est continue. Un rayon vertical reste rectiligne.
+Dans une couche de pente $a$, posons $b=a\sin\theta_0/c_0$. L’invariant donne $\mathrm d(\sin\theta)/\mathrm dz=b$. Comme $\mathrm dx/\mathrm dz=\tan\theta$, on a $\mathrm d(\cos\theta)/\mathrm dz=-b\,\mathrm dx/\mathrm dz$.
+
+Ainsi, pour $b\ne0$, les coordonnées $x+\cos\theta/b$ et $z-\sin\theta/b$ sont constantes. Chaque point du trajet est à distance $1/|b|$ de ce point fixe.
+
+**Le trajet est donc un arc de cercle dans chaque couche**, avec des courbures opposées si $a_1$ et $a_2$ sont de signes contraires. La tangente est continue au raccord car $c$ y est continue. Un rayon vertical reste rectiligne.
 
 ### Q42
 #### Solution
@@ -423,18 +441,18 @@ Pour un déport $X=1\ \mathrm{km}$, la direction de la corde bateau–sous-marin
 
 $$\boxed{\sin|\theta_0|\le\frac{c_0}{c_{\min}}\sin\alpha}$$
 
-Ici $c_{\min}$ est la célérité minimale traversée. **Un majorant raisonnable est $6^\circ$** : il suffit pour cela que $c_0/c_{\min}\le\sin(6^\circ)/\sin\alpha\simeq1{,}14$, contraste compatible avec l’échelle océanique de la figure. C’est une marge d’estimation ; $5{,}24^\circ$ seul n’est pas nécessairement un majorant.
+La figure 6 donne $c_{\min}\simeq1482\ \mathrm{m\,s^{-1}}$ au voisinage de $h$. Avec $c_0\simeq1545\ \mathrm{m\,s^{-1}}$, la borne donne $|\theta_0|\lesssim5{,}47^\circ$. **On retient $6^\circ$ comme majorant.**
 
 ### Q43
 #### Solution
 
-À l’incidence majorante $\theta_b=6^\circ$, les rayons de Q41 sont minimaux parmi les incidences envisagées. Avec les écarts $d_1,d_2$ mesurés en graduations de Q39–Q40 et la vitesse de référence $c_* = 1{,}55\times10^3\ \mathrm{m\,s^{-1}}$, on obtient
+À l’incidence majorante $\theta_b=6^\circ$, les rayons de Q41 sont minimaux parmi les incidences envisagées. Avec les pentes de Q39–Q40, on obtient
 
-$$\boxed{R_1(6^\circ)\simeq\frac{3{,}0\times10^2\ \mathrm{km}}{|d_1|}\frac{c_0}{c_*}}$$
+$$\boxed{R_1(6^\circ)\simeq2{,}3\times10^2\ \mathrm{km}}$$
 
-$$\boxed{R_2(6^\circ)\simeq\frac{2{,}9\times10^3\ \mathrm{km}}{|d_2|}\frac{c_0}{c_*}}$$
+$$\boxed{R_2(6^\circ)\simeq8{,}7\times10^2\ \mathrm{km}}$$
 
-Les valeurs individuelles dépendent des pentes illisibles. Pour des variations d’une à quelques graduations, ces rayons sont très grands devant les épaisseurs des couches. **On oriente donc l’émetteur presque selon la ligne de visée : vers le bas, à environ $5^\circ$ de la verticale, du côté du sous-marin.** Pour affiner le pointage, l’approximation des petits angles donne $\theta_0\simeq c_0X/\int_0^H c(z)\,\mathrm dz$ en radians.
+Les rayons sont très grands devant les épaisseurs respectives de $1$ et $9{,}9\ \mathrm{km}$. **On oriente donc l’émetteur vers le bas, à environ $5^\circ$ de la verticale, du côté du sous-marin.** Pour affiner le pointage, l’approximation des petits angles donne $\theta_0\simeq c_0X/\int_0^H c(z)\,\mathrm dz$ en radians, soit environ $5{,}2^\circ$ avec le profil affine par morceaux.
 
 ## Bilan
 
