@@ -4,11 +4,11 @@
 
 **Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le GyroLock doit limiter à **2 mm en valeur absolue** le déplacement résiduel de la zone à opérer, sous un effort sinusoïdal d’amplitude 5 N et de pulsation comprise entre 6,3 et 23 rad·s⁻¹. La marge de phase doit rester positive. L’épreuve, de 4 h avec calculatrice, comporte 29 questions : choix de la mobilité à compenser, production du couple gyroscopique, puis réglage de la commande.
-
-Dans l’extrait transmis, plusieurs graphiques ont conservé leurs graduations mais pas leurs courbes. Les résultats calculés ci-dessous à partir des modèles sont distingués des lectures expérimentales.
 
 ## Partie I — Résultats expérimentaux et modélisation du mécanisme
 
@@ -17,9 +17,14 @@ Dans l’extrait transmis, plusieurs graphiques ont conservé leurs graduations 
 ### Q1
 #### Solution
 
-Pour chaque courbe de la figure 4, il faut relever **la plus petite et la plus grande ordonnée**, puis comparer les excursions à l’intervalle $[-2,2]$ mm, et non comparer le déplacement crête à crête à 2 mm. Les quatre valeurs $u_d^{\min}$, $u_d^{\max}$, $u_f^{\min}$ et $u_f^{\max}$ ne sont pas lisibles : les graduations ne sont pas des extrema mesurés.
+On lit sur la figure 4 les ordonnées extrêmes suivantes :
 
-Le choix retenu est une **stabilisation active du mouvement dorso-ventral**, le mouvement frontal étant secondaire. L’insuffisance du maintien passif se retrouve indépendamment dans le modèle mécanique : sans compensation, celui-ci donne environ 4,8 mm d’amplitude sous 5 N à 6,3 rad·s⁻¹ (Q19–Q20). Ce calcul ne remplace pas les mesures de la figure 4.
+| Déplacement | Minimum | Maximum |
+|---|---:|---:|
+| Dorso-ventral | $u_d^{\min}\simeq-2{,}3\ \mathrm{mm}$ | $u_d^{\max}\simeq+3{,}7\ \mathrm{mm}$ |
+| Frontal signé | $u_f^{\min}\simeq-0{,}36\ \mathrm{mm}$ | $u_f^{\max}\simeq+0{,}24\ \mathrm{mm}$ |
+
+Le déplacement frontal reste dans l’intervalle $[-2\,;+2]\ \mathrm{mm}$. Le déplacement dorso-ventral en sort, ce qui impose une **stabilisation active du mouvement dorso-ventral**.
 
 ### I.B — Formulation du modèle de la liaison entre la table d’opération et le stabilisateur
 
@@ -47,9 +52,14 @@ Ainsi **$u_d\simeq-L\theta_{1x}$ et $u_f\simeq L|\theta_{1y}|$**. C’est la com
 
 $$\Delta\theta_{1x}\simeq\frac{u_d^{\max}-u_d^{\min}}{L}.$$
 
-Pour $\Delta\theta_{1y}$, on divise de même l’étendue de $u_x$ par $L$. On peut utiliser celle de $u_f$ si $\theta_{1y}$ reste de même signe ; sinon la norme ne suffit pas à restituer le débattement signé. Avec $L=0{,}30$ m, **chaque millimètre d’étendue signée correspond à $3{,}33\times10^{-3}$ rad**. Les applications aux deux étendues mesurées dépendent de la figure 4 manquante.
+La trace frontale de la figure 4 prend des valeurs négatives. On utilise son étendue comme celle de la composante signée $u_x$, qui est la seule composante frontale au premier ordre. Avec les lectures de Q1 et $L=300\ \mathrm{mm}$ :
 
-Le modèle retenu néglige **la rotation autour de $\vec y'_1$**, associée au petit déplacement frontal. La rotation autour de $\vec z_0$ étant aussi négligée, il reste une **liaison pivot d’axe $(O_0,\vec x_0)$**.
+$$\begin{aligned}
+\Delta\theta_{1x}&\simeq\frac{3{,}7-(-2{,}3)}{300}=2{,}0\times10^{-2}\ \mathrm{rad},\\
+\Delta\theta_{1y}&\simeq\frac{0{,}24-(-0{,}36)}{300}=2{,}0\times10^{-3}\ \mathrm{rad}.
+\end{aligned}$$
+
+Le débattement autour de $\vec y'_1$ est environ dix fois plus faible. En négligeant cette rotation et celle autour de $\vec z_0$, il reste une **liaison pivot d’axe $(O_0,\vec x_0)$**.
 
 ### Q4
 #### Solution
@@ -106,13 +116,9 @@ Avec la commande précédente, $M_{01}=-(L-L_{G3})f_c\tan\theta_2$. Il faut donc
 ### Q10
 #### Solution
 
-Pour la fondamentale à 1,5 Hz, la demi-période vaut $1/(2\times1{,}5)=0{,}333$ s. Un temps de réponse dix fois inférieur doit donc être **au plus de l’ordre de 33 ms**. Sur la figure 7, on cherche l’entrée définitive de la vitesse dans la bande à 5 % du plateau.
+Pour la fondamentale à 1,5 Hz, la demi-période vaut $1/(2\times1{,}5)=0{,}333\ \mathrm{s}$. Le zoom de la figure 7 montre une entrée définitive dans la bande à 5 %, de $1\,900$ à $2\,100\ \mathrm{deg\,s^{-1}}$, après **environ 11 ms**. Le maximum est voisin de $2\,070\ \mathrm{deg\,s^{-1}}$.
 
-Le tracé expérimental manque, mais le modèle non simplifié donné en III.A permet une vérification indépendante. Son gain statique est unitaire. Pour son échelon normalisé, l’erreur est majorée par $e^{-\xi\omega_0t}/\sqrt{1-\xi^2}$. Avec $\xi=0{,}7$ et $\omega_0=200$ rad·s⁻¹ :
-
-$$t_{5\%}\le\frac{\ln(1/(0{,}05\sqrt{1-\xi^2}))}{\xi\omega_0}\simeq 24\ \mathrm{ms}.$$
-
-**La condition est satisfaite par le modèle.** La dynamique de vitesse est rapide devant le mouvement à compenser ; dans cette bande, on retient **$H_2(p)\simeq K_2=1$**.
+Le temps de réponse est environ trente fois plus court que la demi-période. La condition de réactivité est satisfaite. La valeur finale et la consigne valent toutes deux environ $2\,000\ \mathrm{deg\,s^{-1}}$. À l’échelle de temps de l’effort cardiaque, on retient donc **$H_2(p)\simeq K_2\simeq1$**.
 
 ### II.B — Réglage du correcteur de la chaine d’asservissement de l’étrier
 
@@ -213,7 +219,7 @@ $$\boxed{H_1(p)=\frac{K_1}{1+2\xi_1p/\omega_1+(p/\omega_1)^2}}$$
 $$\begin{aligned}
 K_1&=\frac{L}{k}\simeq 3{,}16\times10^{-3}\ \mathrm{m/(N\,m)},\\
 \omega_1&=\sqrt{\frac{k}{J_x}}\simeq 91{,}3\ \mathrm{rad\,s^{-1}},\\
-\xi_1&=\frac{f}{2\sqrt{kJ_x}}\simeq 0{,}0308.
+\xi_1&=\frac{f}{2\sqrt{kJ_x}}\simeq 0{,}0307.
 \end{aligned}$$
 
 Le système est **stable mais très peu amorti** : le transitoire est oscillatoire et le pic de résonance, proche de 91 rad·s⁻¹, est marqué. Ce pic est au-dessus de la bande fondamentale cardiaque.
@@ -232,11 +238,11 @@ $$\boxed{H_{\mathrm{BO}}(p)=\frac{K_pK_3H_m(p)H_1(p)}{1+pK_vK_3H_m(p)H_1(p)}}$$
 ### Q22
 #### Solution
 
-Soit $g_\pi$ le gain en dB de la figure 12 à la pulsation critique où la phase passe par $-180^\circ$, pour $K_p=1$. Multiplier par $K_p>0$ translate le gain de $20\log_{10}K_p$ sans changer la phase. À la limite de stabilité :
+Pour $K_p=1$, la phase de la figure 12 passe par $-180^\circ$ vers $134\ \mathrm{rad\,s^{-1}}$. À cette pulsation, le gain vaut $g_\pi\simeq-63\ \mathrm{dB}$. Multiplier par $K_p>0$ translate le gain de $20\log_{10}K_p$ sans changer la phase. À la limite de stabilité :
 
 $$g_\pi+20\log_{10}K_{p,\mathrm{crit}}=0.$$
 
-Donc **$K_{p,\mathrm{crit}}=10^{-g_\pi/20}$** ; il faut **$K_p<K_{p,\mathrm{crit}}$** pour conserver une marge positive au passage critique. Les traces de gain et de phase ont disparu de la figure 12. La valeur numérique de $g_\pi$ n’est pas disponible, pas plus que celle de $K_3$ qui permettrait de refaire le tracé.
+On obtient $K_{p,\mathrm{crit}}=10^{-g_\pi/20}\simeq1{,}4\times10^3$. La borne correspond à une marge nulle. Le réglage stable doit satisfaire **$0<K_p<K_{p,\mathrm{crit}}$**.
 
 ### III.B — Vérification de la valeur de $K_p$
 
@@ -252,9 +258,9 @@ Cela correspond à **$-68{,}0$ dB** environ, en prenant $1\ \mathrm{m\,N^{-1}}$ 
 ### Q24
 #### Solution
 
-Sur la figure 13, il faut tracer l’horizontale d’ordonnée $4{,}0\times10^{-4}\ \mathrm{m\,N^{-1}}$ et lire la plus petite abscisse pour laquelle la courbe est **sur ou sous** cette droite. Cette abscisse est $K_{p,\min}$.
+Sur la figure 13, la courbe décroissante coupe l’horizontale d’ordonnée $4{,}0\times10^{-4}\ \mathrm{m\,N^{-1}}$ à **$K_{p,\min}\simeq2{,}8\times10^3$**. En deçà, le gain maximal dépasse le seuil autorisé.
 
-La vérification de cohérence est **$K_{p,\min}<K_{p,\mathrm{crit}}$** : l’égalité laisserait une marge de phase nulle à la limite de stabilité. Avec les seules graduations des figures 12 et 13, ni l’abscisse d’intersection ni la comparaison numérique ne sont déterminées.
+Cette valeur minimale est supérieure à la borne de stabilité d’environ $1{,}4\times10^3$ trouvée en Q22. **Les retours seuls ne satisfont pas simultanément les exigences de déplacement et de stabilité.**
 
 ### III.C — Amélioration des performances par compensation de l’effort cardiaque
 
@@ -288,24 +294,24 @@ Le correcteur est **impropre** : le numérateur est de degré trois, le dénomin
 ### Q28
 #### Solution
 
-La bande cardiaque se situe entre $\omega_m=2{,}45$ rad·s⁻¹ et $1/\tau=200$ rad·s⁻¹. Le niveau du plateau intermédiaire se déduit de Q26. Plus précisément, posons :
+La bande cardiaque se situe entre $\omega_m=2{,}45\ \mathrm{rad\,s^{-1}}$ et $1/\tau=200\ \mathrm{rad\,s^{-1}}$. Sur la figure 16, de 6,3 à $23\ \mathrm{rad\,s^{-1}}$, le gain varie d’environ 4,5 à 5,5 dB et la phase reste proche de zéro, entre $-17^\circ$ et $+2^\circ$. Un gain constant positif approche ainsi le correcteur dans la bande utile.
 
-$$R(\omega)=\frac{C_a(j\omega)}{L/K_3}=(1+j\tau\omega)\left(1-\frac{\omega_m^2}{\omega^2}-j\frac{2\xi_m\omega_m}{\omega}\right).$$
-
-Sur la bande, $|R|$ passe d’environ 0,897 à 0,998 et sa phase d’environ $-17^\circ$ à $+2^\circ$. **Un gain constant $K_a\simeq L/K_3=0{,}30/K_3$** approche donc le module à environ 1 dB près, sans viser une annulation exacte. Si $g_{\mathrm{pl}}$ est le niveau du plateau de la figure 16 en dB, sa valeur numérique en unités SI est $10^{g_{\mathrm{pl}}/20}$. Ni ce niveau ni la valeur numérique de $K_3$ ne sont fournis par l’extraction.
+Le plateau intermédiaire, voisin de 5,5 dB, correspond à **$K_a\simeq10^{5{,}5/20}\simeq1{,}9\ \mathrm{rad\,s^{-1}\,N^{-1}}$**. Il représente le facteur $L/K_3$ qui ressort de Q26 lorsque $\omega_m/\omega$ et $\tau\omega$ sont petits.
 
 ### Q29
 #### Solution
 
-**Sans commande**, le transfert effort-déplacement vaut $-L^2/D(p)$. Avec $\xi_1\simeq0{,}031$, la résonance mécanique est peu amortie. Même en dessous de la résonance, le gain dans la bande cardiaque va d’environ $9{,}5\times10^{-4}$ à $1{,}01\times10^{-3}\ \mathrm{m\,N^{-1}}$ : **l’amplitude est de 4,8 à 5,1 mm sous 5 N**, excessive.
+**Résonance.** Sans commande, le transfert effort-déplacement vaut $-L^2/D(p)$. La figure 17 montre un pic d’environ $-36\ \mathrm{dB}$ vers $91\ \mathrm{rad\,s^{-1}}$, cohérent avec le faible amortissement $\xi_1\simeq0{,}031$.
 
-**Avec retour de vitesse et de position**, dans l’approximation $H_m\simeq1$, le coefficient visqueux devient $f+LK_3K_v$ et la raideur $k+LK_3K_p$. Le retour de vitesse apporte donc de l’amortissement pour le sens de commande $K_3>0$. À réglage de retour inchangé, l’anticipation de la figure 15 ne déplace pas les pôles de la boucle : elle réduit la perturbation appliquée à la mécanique.
+Avec les retours, le pic descend à environ $-56\ \mathrm{dB}$ vers $122\ \mathrm{rad\,s^{-1}}$ sans anticipation et à environ $-55\ \mathrm{dB}$ vers $121\ \mathrm{rad\,s^{-1}}$ avec anticipation. Le retour de vitesse ajoute de l’amortissement. À gains de retour fixés, la voie d’anticipation modifie le transfert en perturbation sans déplacer les pôles de la boucle de retour.
 
-**Vérification calculable pour le réglage nominal.** Avec $K_a=L/K_3$, le transfert avec anticipation est celui sans anticipation multiplié par $1-1/R(\omega)$. Sur la bande, Q28 donne $|R-1|<0{,}30$ et $|R|>0{,}896$, donc ce facteur est inférieur à 0,34 en module. Pour $K_p=500$ et $K_v=15$, la partie réelle de $(K_p+j\omega K_v)H_m(j\omega)$ est positive, car $K_p(1-\omega_m^2/\omega^2)>2\xi_m\omega_m K_v$. Le module du transfert sans anticipation est alors majoré par $L^2/(k-J_x\,23^2)<1{,}02\times10^{-3}\ \mathrm{m\,N^{-1}}$. Sous réserve de stabilité, **l’amplitude nominale avec anticipation est ainsi inférieure à 1,8 mm** pour chacun des sinus spécifiés.
+**Bande cardiaque.** En boucle ouverte et en boucle fermée sans anticipation, le gain reste voisin de $-60\ \mathrm{dB}$, soit environ 5 mm d’amplitude sous 5 N. Avec anticipation, il vaut environ $-70\ \mathrm{dB}$ à $6{,}3\ \mathrm{rad\,s^{-1}}$ et remonte au-dessus du seuil de $-68\ \mathrm{dB}$ vers $17{,}5\ \mathrm{rad\,s^{-1}}$.
 
-Sur la figure 17, le contrôle à effectuer est le passage de toute la bande utile sous $-68$ dB ; sur la figure 18, c’est le maintien de $y$ entre $-2$ et $+2$ mm **en régime établi**, avec un angle $\theta_2$ borné, sans dérive, et suffisamment petit pour le modèle. Les courbes ne permettent pas ici de relever les pics ni les excursions du réglage effectivement simulé, annoncé seulement comme proche du réglage nominal.
+À $23\ \mathrm{rad\,s^{-1}}$, il atteint environ $-66{,}6\ \mathrm{dB}$, soit $5\times 10^{-66{,}6/20}\ \mathrm m\simeq2{,}3\ \mathrm{mm}$.
 
-**Conclusion : le modèle prévoit qu’une compensation gyroscopique avec anticipation peut assurer le maintien demandé.** Cette conclusion porte sur la bande et le modèle étudiés ; le contrôle graphique de la marge de stabilité et des excursions simulées ne peut pas être remplacé par la seule borne d’amplitude nominale.
+**Simulation temporelle.** La figure 18 montre une période d’environ 1 s et une amplitude de $y$ voisine de 1,96 mm en régime établi. C’est du même ordre que les 1,6 mm déduits de la figure 17 sous 5 N à la borne basse. L’exigence de déplacement est satisfaite dans cette simulation. L’étrier oscille sans dérive autour de zéro, avec une amplitude d’environ $54^\circ$, ce qui fragilise l’hypothèse $\theta_2\simeq0$ utilisée en Q17. Le gain $K_p=500$ est inférieur à la limite de stabilité de Q22 pour le modèle du sujet.
+
+**Conclusion.** L’anticipation améliore le maintien au bas de la bande cardiaque. Le réglage représenté dépasse toutefois la limite de déplacement vers le haut de la bande et les grandes excursions de l’étrier limitent la portée du modèle linéarisé.
 
 ## Bilan
 
