@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve dure une heure et vaut 50 points. Les sciences de la vie et de la Terre et la physique-chimie comptent chacune pour 25 points et se traitent sur la même copie. L’annexe de physique-chimie, page 8, est à rendre avec la copie.
