@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve d’Ingénierie, innovation et développement durable dure quatre heures. Elle étudie Téléo, le téléphérique urbain de Toulouse qui relie l’Université Paul Sabatier (UPS) à l’Oncopole en passant par le CHU de Rangueil. La partie commune (12 points, 2 h 30 indicatives) porte sur la mobilité, l’entraînement du câble, l’accessibilité, la vidéoprotection et la ventilation des cabines. La partie spécifique Architecture et Construction (8 points, 1 h 30 indicative) étudie l’éclairage du local vigie, les performances thermiques du garage-atelier et la traverse de toiture.
@@ -163,7 +165,7 @@ Pour le tarif $p$ de 0,075 € par kWh, le gain journalier vaut
 
 $$G=\Delta E\,p$$
 
-$$\boxed{G\simeq272{,}33\,\text{€ par jour}}$$
+$$\boxed{G\simeq272{,}33\,\text{euros par jour}}$$
 
 ### Q2.10
 
@@ -366,7 +368,15 @@ Sur le plan utile, les isovaleurs extrêmes chiffrées du DTS2 sont **500 lx** d
 
 $$E_{\min,\,\mathrm{seuil}}=0{,}759\times500\,\mathrm{lx}$$
 
-Le niveau bas lu graphiquement, de l’ordre de 500 lx, **indique un éclairement compatible avec l’exigence**. La conformité en uniformité est établie par la valeur tabulée. Une vérification numérique exacte de l’éclairement moyen demanderait le minimum ou la moyenne calculés sur le plan utile.
+La courbe à 500 lx ne donne pas à elle seule le minimum. En quadrillant le plan utile du DTS2, on estime que plus de la moitié de sa surface reçoit au moins 550 lx et que les coins sous 500 lx en occupent moins d’un dixième. Pour obtenir une estimation basse de la moyenne sur le plan, on retient donc 550 lx sur la moitié de la surface, 500 lx sur 40 % supplémentaires et le minimum sur les 10 % restants.
+
+$$E_{\mathrm{moy}}\geq 0{,}5\times 550\,\mathrm{lx}+0{,}4\times 500\,\mathrm{lx}+0{,}1 E_{\min}$$
+
+En remplaçant $E_{\min}$ par $0{,}759 E_{\mathrm{moy}}$, on obtient une borne inférieure estimée pour la moyenne.
+
+$$E_{\mathrm{moy}}\geq\frac{475\,\mathrm{lx}}{1-0{,}1\times 0{,}759}\simeq 514\,\mathrm{lx}$$
+
+**L’éclairement moyen satisfait donc le seuil de 500 lx à la précision de la lecture graphique.** La conformité en uniformité est établie par la valeur tabulée. Une vérification numérique exacte de l’éclairement moyen demanderait le minimum ou la moyenne calculés sur le plan utile.
 
 ### QA.3
 
@@ -502,6 +512,8 @@ Le rapport est inférieur à 1. **La résistance en flexion à l’ELU est véri
 #### Solution
 
 Au droit de l’appui A, les charges linéiques portées sur les schémas du DRS2 sont de 4,169 kN/m à l’ELU et de 3,069 kN/m à l’ELS.
+
+À l’ELS, la somme $G+S$ du tableau donne pourtant $1{,}442+0{,}750+0{,}127+0{,}692=3{,}011$ kN/m. L’écart dépasse les erreurs d’arrondi. Pour calculer $s$, on retient les deux valeurs directement indiquées sur les schémas à l’appui A.
 
 $$s=\frac{q_{\mathrm{ELU},A}}{q_{\mathrm{ELS},A}}$$
 
