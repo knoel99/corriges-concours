@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité de physique-chimie et mathématiques dure trois heures. Les exercices 1 et 2 étudient le refroidissement d’une boisson et le son d’un violon. Dans l’exercice 3, quatre questions de mathématiques parmi les six sont à traiter. Dans l’exercice 4, le candidat indique son choix entre la pile au méthanol (A) et la combustion du kérosène (B). Le corrigé donne les solutions de toutes les options.
@@ -139,7 +141,7 @@ Les quotients valent environ $2$ et $3$. **Les fréquences de B et C sont donc d
 ### Q6
 #### Solution
 
-**B est l’harmonique de rang 2 et C celle de rang 3.**
+**B est l’harmonique de rang 2 et C celui de rang 3.**
 
 ### Q7
 #### Solution
@@ -149,7 +151,7 @@ Le spectre du son produit par le microcontrôleur présente un pic fondamental v
 ### Q8
 #### Solution
 
-Les deux spectres présentent des pics marqués au voisinage du fondamental et dans les zones de ses premiers multiples, vers $0{,}8\,\mathrm{kHz}$ et $1{,}2\,\mathrm{kHz}$. **La présence de ces harmoniques à des fréquences voisines donne au son synthétisé un timbre proche de celui du violon.** Les hauteurs relatives des pics diffèrent.
+Les deux spectres présentent des pics marqués au voisinage du fondamental et dans les zones de ses premiers multiples, vers $0{,}8\,\mathrm{kHz}$ et $1{,}2\,\mathrm{kHz}$. Dans les deux cas, le pic du fondamental et celui proche de $0{,}8\,\mathrm{kHz}$ dominent. **Cette répartition des amplitudes explique la ressemblance des timbres**, même si les hauteurs relatives des pics diffèrent.
 
 ## Exercice 3 — Questions indépendantes (4 points)
 
