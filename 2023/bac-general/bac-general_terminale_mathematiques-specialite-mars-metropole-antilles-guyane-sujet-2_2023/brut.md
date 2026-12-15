@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve du 21 mars 2023 dure quatre heures et comporte quatre exercices obligatoires de cinq points chacun. Le QCM porte sur les probabilités conditionnelles et la loi binomiale. Les trois autres exercices étudient deux modèles d’évolution d’une population, des projections orthogonales dans l’espace et une fonction définie à l’aide du logarithme.
@@ -70,7 +72,7 @@ On cumule ces probabilités de $0$ à $n$ gains.
 
 #### Solution
 
-L’événement contraire de « gagner au moins une partie » est « perdre les dix parties ». Les parties sont indépendantes.
+L’événement contraire de « gagner au moins une partie » est « ne gagner aucune des dix parties ». Les parties sont indépendantes.
 
 $$
 \boxed{P(X\ge 1)=1-\left(\frac{13}{25}\right)^{10}}
@@ -98,7 +100,7 @@ $$
 
 #### Solution
 
-La raison $1{,}6$ est strictement supérieure à $1$ et le premier terme est positif.
+La raison $1{,}6$ est strictement supérieure à $1$ et le premier terme est strictement positif.
 
 $$
 \boxed{\lim_{n\to+\infty}u_n=+\infty}
@@ -364,7 +366,7 @@ $$
 
 #### Solution
 
-Le dénominateur $1+\mathrm e^x$ est positif, donc $f'(x)<0$ pour tout réel $x$. En reportant les limites précédentes, on obtient le tableau de variations de **$f$ strictement décroissante sur $\mathbb R$**.
+Le dénominateur $1+\mathrm e^x$ est strictement positif, donc $f'(x)<0$ pour tout réel $x$. En reportant les limites précédentes, on obtient le tableau de variations de **$f$ strictement décroissante sur $\mathbb R$**.
 
 | $x$ | $-\infty$ | | $+\infty$ |
 | --- | ---: | :---: | :--- |
@@ -407,7 +409,7 @@ $$
 
 #### Solution
 
-Pour tout réel $x$, les deux arguments du logarithme sont positifs. La différence de logarithmes donne
+Pour tout réel $x$, les deux arguments du logarithme sont strictement positifs. La différence de logarithmes donne
 
 $$
 f(x)-f(-x)=\ln\left(\frac{1+\mathrm e^{-x}}{1+\mathrm e^x}\right)
@@ -433,7 +435,7 @@ Avec $f(a)-f(-a)=-a$, cette pente vaut $-\frac12$, comme celle de $T_0$. **Les d
 
 ## Bilan
 
-- Les probabilités totales permettent de retrouver un gain conditionnel. La loi binomiale donne ensuite les probabilités ponctuelles, cumulées et complémentaires.
+- Les probabilités totales permettent de retrouver la probabilité conditionnelle de gain. La loi binomiale donne ensuite les probabilités ponctuelles, cumulées et complémentaires.
 - Un seuil pour une suite géométrique se calcule avec le logarithme. Dans le second modèle, la monotonie permet de choisir la limite parmi les points fixes et de justifier le résultat donné par la boucle.
 - En géométrie, les vecteurs normaux donnent les directions des projections sur les plans. La forme canonique du carré de la distance donne le minimum sur la droite.
 - La dérivée et la dérivée seconde donnent les variations et la convexité. L’identité entre $f(x)$ et $f(-x)$ permet de comparer la pente de la sécante à celle de la tangente.

@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de spécialité du 21 mars 2023 dure quatre heures. Les quatre exercices sont obligatoires et valent cinq points chacun.
@@ -68,13 +70,13 @@ $$
 ### Q3
 
 > [!INDICATION]
-> Calculer la probabilité d’une suite précise de six gains et quatre défaites. Compter ensuite les choix possibles des positions des six gains.
+> Calculer la probabilité d’une suite précise de six parties gagnées et quatre parties non gagnées. Compter ensuite les choix possibles des positions des six gains.
 
 #### Solution
 
 On note $X$ le nombre de parties gagnées. Le tirage avec remise autorise le modèle de dix épreuves indépendantes ayant chacune la même probabilité de succès, $\frac{12}{25}$. Ainsi $X$ suit la loi $\mathcal B\!\left(10,\frac{12}{25}\right)$.
 
-Pour une disposition donnée des six gains, on multiplie six probabilités de gain et quatre probabilités de défaite. Le facteur $\binom{10}{6}$ compte les choix des six positions gagnantes parmi les dix parties.
+Pour une disposition donnée des six gains, on multiplie six probabilités de gain et quatre probabilités de ne pas gagner. Le facteur $\binom{10}{6}$ compte les choix des six positions gagnantes parmi les dix parties.
 
 $$
 P(X=6)=\binom{10}{6}\left(\frac{12}{25}\right)^6\left(\frac{13}{25}\right)^4
@@ -113,7 +115,7 @@ Pour chaque proposition, on additionne ces probabilités du rang $0$ au rang $n$
 
 #### Solution
 
-L’événement contraire est « ne gagner aucune partie ». Il impose dix défaites. Par indépendance, sa probabilité est $\left(\frac{13}{25}\right)^{10}$. On la retranche de $1$.
+L’événement contraire est « ne gagner aucune partie ». Par indépendance, sa probabilité est $\left(\frac{13}{25}\right)^{10}$. On la retranche de $1$.
 
 $$
 \boxed{P(X\ge 1)=1-\left(\frac{13}{25}\right)^{10}}
@@ -127,9 +129,9 @@ Les suites sont exprimées en millions d’insectes. Le niveau de départ est do
 
 ## Partie A — Étude d’un premier modèle en laboratoire
 
-**Rappel de cours.** Le terme général d’une suite géométrique vaut $u_0q^n$, où $q$ est la raison et $n$ le rang. Si $q>1$ et si le terme initial est positif, la suite tend vers $+\infty$.
+**Rappel de cours.** Le terme général d’une suite géométrique vaut $u_0q^n$, où $q$ est la raison et $n$ le rang. Si $q>1$ et si le terme initial est strictement positif, la suite tend vers $+\infty$.
 
-Pour une raison positive, la formule $\ln(q^n)=n\ln q$ permet d’isoler l’indice.
+Si $q>0$ et $q\ne 1$, la formule $\ln(q^n)=n\ln q$ permet d’isoler l’indice.
 
 ### Q1
 
@@ -157,7 +159,7 @@ $$
 
 #### Solution
 
-Comme $1{,}6>1$, la puissance $1{,}6^n$ tend vers $+\infty$. Le facteur constant $0{,}1$ étant positif, on en déduit
+Comme $1{,}6>1$, la puissance $1{,}6^n$ tend vers $+\infty$. Le facteur constant $0{,}1$ étant strictement positif, on en déduit
 
 $$
 \boxed{\lim_{n\to+\infty}u_n=+\infty}
@@ -179,13 +181,13 @@ $$
 1{,}6^n>4
 $$
 
-Les deux membres sont positifs et le logarithme est strictement croissant. L’inéquation est donc équivalente à
+Les deux membres sont strictement positifs et le logarithme est strictement croissant. L’inéquation est donc équivalente à
 
 $$
 n\ln(1{,}6)>\ln 4
 $$
 
-On divise par $\ln(1{,}6)$, qui est positif puisque $1{,}6>1$. La condition devient
+On divise par $\ln(1{,}6)$, qui est strictement positif puisque $1{,}6>1$. La condition devient
 
 $$
 n>\frac{\ln 4}{\ln(1{,}6)}
@@ -207,7 +209,7 @@ Le modèle prévoit $u_3=0{,}4096$ million, soit $409\,600$ insectes au bout de 
 
 ## Partie B — Étude d’un second modèle
 
-Le nouveau modèle remplace le coefficient multiplicateur constant par une fonction $f$ qui prend la population du mois courant comme argument.
+Dans le nouveau modèle, $f(v_n)$ donne la population du mois suivant. Le coefficient multiplicateur $1{,}6(1-v_n)$ dépend de la population du mois courant.
 
 **Rappel de cours.** Une suite croissante et majorée converge. Pour une suite $(v_n)$ définie par $v_{n+1}=f(v_n)$ qui converge vers $\ell$, la continuité de $f$ en $\ell$ permet de conclure que $f(\ell)=\ell$. Cette dernière propriété est admise dans le sujet.
 
@@ -541,7 +543,7 @@ L’égalité des vecteurs de côtés opposés établit que $AH_1HH_2$ est un pa
 
 ## Exercice 4 (5 points)
 
-**Rappel de cours.** Si $u$ est dérivable et positive, la dérivée de $\ln u$ est $u'/u$. Le signe de $f'$ donne les variations et celui de $f''$ permet d’étudier la convexité. Si une fonction dérivable est convexe sur un intervalle, sa courbe se situe au-dessus de chacune de ses tangentes.
+**Rappel de cours.** Si $u$ est dérivable et strictement positive, la dérivée de $\ln u$ est $u'/u$. Le signe de $f'$ donne les variations et celui de $f''$ permet d’étudier la convexité. Si une fonction dérivable est convexe sur un intervalle, sa courbe se situe au-dessus de chacune de ses tangentes.
 
 ### Q1.a
 
