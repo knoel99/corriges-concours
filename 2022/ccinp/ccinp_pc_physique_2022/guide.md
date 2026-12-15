@@ -4,23 +4,25 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 Épreuve de Physique du concours CCINP, filière PC, session 2022 (durée 4 h, calculatrices autorisées). Le sujet, en **trois parties indépendantes** (poids ≈ 30 %, 36 %, 34 %), porte sur la **mesure de la vitesse d'un fluide** par des anémomètres : c'est un sujet de mécanique des fluides et d'optique ondulatoire appliquée, très calculatoire mais guidé.
 
 **Découpage et notions mobilisées** :
 
-- **Partie I — Anémomètres mécaniques (Q1–Q12)** : unités et analyse dimensionnelle, traînée d'un obstacle à grand nombre de Reynolds, moments et équilibre d'un solide pivotant (théorème du moment dynamique), couple de forces, frottement sec, modèle linéaire $U = \ell_0 f + U_0$, induction électromagnétique et puissance dissipée (mesure de couple résistant).
+- **Partie I — Anémomètres mécaniques (Q1–Q12)** : unités et analyse dimensionnelle, traînée d'un obstacle à grand nombre de Reynolds, moments et équilibre d'un solide pivotant (théorème du moment dynamique), couple de forces, frottement sec, loi affine $U = \ell_0 f + U_0$, induction électromagnétique et puissance dissipée (mesure de couple résistant).
 - **Partie II — Anémomètre à fil chaud (Q13–Q27)** : résistance électrique d'un conducteur, premier principe de la thermodynamique en régime permanent (loi de King), loi de Newton de la convection, gaz parfait et poussée d'Archimède, forces de viscosité et ordres de grandeur, conduction thermique (loi de Fourier) et équation de la chaleur stationnaire 1D, fonction cosinus hyperbolique.
 - **Partie III — Vélocimétrie laser à franges (Q28–Q41)** : ondes électromagnétiques (transversalité, polarisation), interférences de deux ondes lumineuses, éclairement, diffraction et focalisation d'un faisceau, effet Doppler, réseau de Bragg acousto-optique et conservation énergie/quantité de mouvement (phonon).
 
 **Difficulté et gestion du temps** : 41 questions en 4 h, soit environ 6 minutes par question en moyenne. Les questions rapides et sûres : Q1, Q3, Q4, Q13, Q18–Q22, Q28–Q31, Q36–Q38. Les questions plus longues : Q12 (modélisation avec prise d'initiative), Q25–Q26 (équation différentielle), Q33, Q39–Q41. Ne pas rester bloqué sur une lecture de courbe.
 
-**Limite de la source** : extraction texte sans OCR ; les figures (schémas des anémomètres, courbe d'étalonnage, graphe du couple, profils de température, schémas optiques) sont des images. Pour ces questions, la méthode est donnée et la réponse déductible du texte ou des formules, la limite étant signalée (voir la revue).
-
 ## Partie I — Anémomètres mécaniques
 
-Cette partie étudie deux anémomètres mécaniques : à plaque (I.1, Q1–Q4) puis à coupelles (I.2, Q5–Q12). **Rappels de cours** : le moment scalaire d'une force $\vec{F}$ appliquée en un point $A$ par rapport à un axe $(\Delta)$ passant par $O$ vaut $\mathcal{M}_{\Delta} = \vec{e}_{\Delta}\cdot(\overrightarrow{OA}\wedge\vec{F})$ ; à l'équilibre d'un solide indéformable, la somme des moments est nulle (théorème du moment dynamique avec accélération nulle). La traînée d'un obstacle à grand nombre de Reynolds $Re = \rho U d/\eta \gg 1$ vaut $F = \frac{1}{2}\rho S C_x U^2$. Un couple de forces est un torseur de résultante nulle et de moment indépendant du point.
+Cette partie étudie deux anémomètres mécaniques : à plaque (I.1, Q1–Q4) puis à coupelles (I.2, Q5–Q12). **Rappels de cours** : le moment scalaire d'une force $\vec{F}$ appliquée en un point $A$ par rapport à un axe $(\Delta)$ passant par $O$ vaut $\mathcal{M}_{\Delta} = \vec{e}_{\Delta}\cdot(\overrightarrow{OA}\wedge\vec{F})$ ; à l'équilibre d'un solide indéformable, la somme des moments est nulle (théorème du moment dynamique avec accélération nulle).
+
+La traînée d'un obstacle à grand nombre de Reynolds $Re = \rho U d/\eta \gg 1$ vaut $F = \frac{1}{2}\rho S C_x U^2$. Un couple de forces a une résultante nulle et son moment est indépendant du point choisi.
 
 ### Q1
 > [!INDICATION]
@@ -48,7 +50,7 @@ Avec une taille caractéristique $2R = 0{,}10$ m et $U \sim 2$ m·s⁻¹ :
 
 $$Re = \frac{\rho_{\mathrm{air}} U (2R)}{\eta_{\mathrm{air}}} \approx \frac{1{,}3 \times 2 \times 0{,}10}{1{,}85\cdot 10^{-5}} \approx 1{,}4\cdot 10^4 \gg 1$$
 
-À grand nombre de Reynolds, les forces de pression (inertielles, en $\rho U^2$) dominent les forces de viscosité (en $\eta U/d$) ; la traînée s'écrit $F = \frac{1}{2}\rho_{\mathrm{air}} S C_x U^2$ avec $C_x$ approximativement constant (régime de Newton), d'où :
+À ce nombre de Reynolds, la pression dynamique, d'ordre $\rho U^2$, domine la contrainte visqueuse estimée à l'échelle de la plaque, d'ordre $\eta U/(2R)$. La traînée s'écrit $F = \frac{1}{2}\rho_{\mathrm{air}} S C_x U^2$ avec $C_x$ approximativement constant (régime de Newton), d'où :
 
 $$\boxed{F \propto U^2}$$
 
@@ -57,10 +59,10 @@ $$\boxed{F \propto U^2}$$
 > Lister les trois actions mécaniques sur le système {plaque + tige} ; le centre de gravité est au centre de la plaque (tige de masse négligeable), à la distance $L$ de l'axe.
 
 > [!INDICATION]
-> Pour chaque force, projeter le moment : le poids est vertical (bras de levier $L\sin\theta$), la force aérodynamique est horizontale (bras de levier $L\cos\theta$), la réaction de l'axe a un moment nul.
+> Identifier les bras de levier du poids et de la force aérodynamique. Quel moment le pivot sans frottement peut-il transmettre selon son axe ?
 
 #### Solution
-Les moments scalaires par rapport à $(\Delta)$ sont :
+Le poids vertical a pour bras de levier $L\sin\theta$ et la force aérodynamique horizontale $L\cos\theta$. Le pivot sans frottement ne transmet aucun moment selon son axe. Avec l'orientation de $(\Delta)$ de la figure 1, on obtient
 
 $$\mathcal{M}_{\Delta}(\vec{P}) = -m g L \sin\theta$$
 
@@ -82,9 +84,9 @@ $$\mathcal{M}_{\Delta}(\vec{\mathcal{R}}) = 0$$
 
 $$\boxed{U = \sqrt{\frac{m g \tan\theta_{\mathrm{eq}}}{\mu}}}$$
 
-Application numérique ($\tan 8° \approx 0{,}1405$) :
+Application numérique ($\tan 8^\circ \approx 0{,}1405$) :
 
-$$U = \sqrt{\frac{0{,}030 \times 9{,}81 \times 0{,}1405}{1\cdot 10^{-2}}} \approx \sqrt{4{,}13}$$
+$$U \approx \sqrt{\frac{0{,}030 \times 9{,}81 \times \tan 8^\circ}{1\cdot 10^{-2}}}\ \mathrm{m\cdot s^{-1}} \approx \sqrt{4{,}14}\ \mathrm{m\cdot s^{-1}}$$
 
 $$\boxed{U \approx 2{,}0\ \mathrm{m \cdot s^{-1}}}$$
 
@@ -97,62 +99,65 @@ Cohérent avec l'ordre de grandeur annoncé dans l'énoncé (quelques m·s⁻¹)
 > En vue de dessus, les 4 coupelles sont aux extrémités de bras à 90° ; l'axe de chaque coupelle (normal à la base du cône) est tangent au cercle décrit par les coupelles. Le vent est horizontal.
 
 > [!INDICATION]
-> L'incidence $\beta$ vaut 0 pour la coupelle dont la face concave est au vent, 180° pour celle de dos, $\pm 90°$ pour les deux latérales. Quelles normes de $F_N$ en résulte, sachant que $C_N$ est maximal face concave et que $\lVert F_N(\beta)\rVert = \lVert F_N(-\beta)\rVert$ ?
+> Repérer les incidences à partir du bras vertical dirigé vers le bas dans le document 2. Comment le signe de $C_N$ fixe-t-il le sens de la force ?
 
 #### Solution
-Schéma décrit (figure 2, image non OCRisée ; vent selon $+\vec{e}_x$) :
+Dans la vue de dessus de la figure 2, les bras sont inclinés de $45^\circ$ sur la direction du vent. On note $A$ et $B$ les coupelles du haut, $C$ et $D$ celles du bas, de gauche à droite. Les flèches obliques représentent les forces normales, tangentes aux cercles décrits par les coupelles.
 
-```text
-            vent U selon +x  --->
+$$
+\begin{array}{ccccc}
+A\,\bullet^{\nearrow} & & & & \bullet_{\searrow}\,B \\
+ & \diagdown & & \diagup & \\
+\vec U\longrightarrow & & O\ \circlearrowleft & & \\
+ & \diagup & & \diagdown & \\
+C\,\bullet\!\searrow & & & & \bullet\!\nearrow\,D
+\end{array}
+$$
 
-                 coupelle B (beta = +90°)   F_N selon +y (norme intermediaire)
-                          ^
-                          |
-        coupelle D        |        coupelle A
-        (beta = 180°,     |        (beta = 0, face concave au vent)
-         dos au vent)     |         F_N selon +x, norme MAXIMALE
-        F_N selon +x,     o--------> axe vertical
-         norme MINIMALE   |
-                          v
-                 coupelle C (beta = -90°)   F_N selon -y (norme intermediaire)
-```
+Les incidences sont respectivement $-135^\circ$, $+135^\circ$, $-45^\circ$ et $+45^\circ$. D'après le document 2, $C_N(45^\circ)\simeq 1{,}6$ et $C_N(135^\circ)\simeq -0{,}2$. Par symétrie, les mêmes coefficients s'appliquent aux incidences opposées. Les forces sont donc dirigées vers la pointe du cône en bas et en sens inverse en haut.
 
-Chaque $\vec{F}_N$ est portée par l'axe de la coupelle et vaut $\frac{1}{2}\rho_{\mathrm{air}}\mathcal{A}C_N(\beta)U^2$. Comparaison :
+En notant $F_A,\ldots,F_D$ les normes, proportionnelles à $\lvert C_N\rvert$, on obtient
 
-$$\lVert \vec{F}_N \rVert_{\max} \ (\beta = 0) \ > \ \lVert \vec{F}_N \rVert_{\text{latérales}} \ (\beta = \pm 90°) \ > \ \lVert \vec{F}_N \rVert_{\min} \ (\beta = 180°)$$
-
-les deux coupelles latérales ayant des normes égales par la symétrie du document 2.
+$$\boxed{F_C=F_D\gg F_A=F_B}$$
 
 ### Q6
 > [!INDICATION]
 > Calculer la résultante des moments des quatre $\vec{F}_N$ selon l'axe vertical : est-elle nulle ?
 
 #### Solution
-Non : le moment de la coupelle face au vent (norme maximale) l'emporte sur celui de la coupelle dos au vent (norme minimale), les coupelles latérales contribuant dans le même sens. Le couple moteur est non nul : l'anémomètre se met en rotation dans le **sens qui entraîne la coupelle face au vent dans la direction du vent** (indiqué sur le schéma).
+Les quatre forces ont le même bras de levier $r$, distance de l'axe au centre d'une coupelle. En comptant positivement dans le sens antihoraire, leur moment total vaut
+
+$$\mathcal M = r(F_C+F_D-F_A-F_B)=2r(F_D-F_B)>0.$$
+
+Les deux forces du bas l'emportent sur celles du haut. L'anémomètre démarre donc dans le **sens antihoraire**, indiqué sur le schéma de Q5.
 
 > [!METHODE]
-> Pour le sens de rotation d'un rotor à coupelles : la coupelle concave, plus « freinée » par le vent, est poussée plus fort ; le rotor tourne du côté de la coupelle qui fuit le vent.
+> Pour déterminer le sens du démarrage, attribuer à chaque moment un signe selon le sens de rotation que la force tend à produire.
 
 ### Q7
 > [!INDICATION]
 > Dans quel plan se trouve $\vec{F}_T$ ? Quelles sont ses composantes radiale et verticale, et quel est le moment de chacune par rapport à l'axe vertical ?
 
 #### Solution
-$\vec{F}_T$ est tangente à la base du cône, donc dans le plan (radial, vertical) : sa composante radiale a une ligne d'action qui coupe l'axe vertical (moment nul), sa composante verticale est parallèle à l'axe (moment nul). De plus $C_T \ll C_N$. Donc $\vec{F}_T$ ne crée **aucun moment** par rapport à l'axe de rotation : elle est sans importance pour le mouvement de rotation.
+$\vec{F}_T$ est tangente à la base du cône, donc dans le plan (radial, vertical) : sa composante radiale a une ligne d'action qui coupe l'axe vertical (moment nul), sa composante verticale est parallèle à l'axe (moment nul). Donc $\vec{F}_T$ ne crée **aucun moment** par rapport à l'axe de rotation : elle est sans importance pour le mouvement de rotation.
 
 ### Q8
 > [!INDICATION]
 > Rappeler la définition d'un couple de forces (résultante, moment). La résultante des forces aérodynamiques sur les 4 coupelles, moyennée sur un tour, est-elle nulle ?
 
 #### Solution
-Un couple de forces est formé de deux forces opposées non colinéaires ; son moment $\mathcal{M} = dF$ est indépendant du point de réduction. Ici, moyennée sur un tour, la résultante des forces aérodynamiques est nulle par symétrie (les quatre coupelles balayent toutes les incidences) : l'action se réduit à un moment selon l'axe vertical. Le terme de **« couple aérodynamique » est donc bien choisi**.
+Un **couple de forces** est formé de deux forces opposées $\vec F$ et $-\vec F$ de droites d'action distinctes. Sa résultante est nulle et son moment, indépendant du point choisi, a pour norme $Fd$, où $d$ est la distance entre ces droites.
+
+Ici, le vent exerce aussi une traînée sur le rotor. En Q5, par exemple, les quatre forces normales ont une composante dans le sens du vent. La rotation ne change pas le sens du vent et aucune symétrie n'impose l'annulation de la traînée moyenne. Le mot « couple » est donc **impropre au sens strict**. Dans le document 3, $\Gamma$ désigne le **moment moyen des forces aérodynamiques par rapport à l'axe**.
 
 ### Q9
 > [!INDICATION]
 > En rotation à la fréquence $f$, quelle est la vitesse relative du vent pour la coupelle qui fuit le vent, et pour celle qui avance contre le vent ? Comment évolue le couple moteur avec $f$ ?
 
 #### Solution
-La coupelle se déplace à la vitesse tangentielle $v = 2\pi r f$ : vitesse relative $U - v$ pour la coupelle qui fuit le vent, $U + v$ pour l'autre. Comme $C_N$ est beaucoup plus grand face concave que face convexe, le couple moteur net **diminue quand $f$ augmente** ; en régime permanent il compense le couple résistant (frottements), d'où la courbe décroissante du document 3.
+À la fréquence $f$, la vitesse tangentielle d'une coupelle vaut $v=2\pi r f$. Considérons les deux positions où cette vitesse est parallèle au vent, pour $v<U$.
+
+La coupelle qui fuit le vent, face concave exposée, voit un vent relatif de vitesse $U-v$. Sa force motrice diminue donc quand $f$ augmente. Sur la coupelle opposée, le vent relatif de vitesse $U+v$ renforce au contraire le freinage. Ces deux effets expliquent la **décroissance du moment aérodynamique moyen**.
 
 ### Q10
 > [!INDICATION]
@@ -166,56 +171,76 @@ Les **frottements solides dans le palier** (roulement) : un couple de frottement
 > En négligeant $U_0$ et les frottements, l'équilibre correspond à $\Gamma = 0$ : à quelle fréquence la courbe $\Gamma(f)$ du document 3 coupe-t-elle l'axe des abscisses ? Quelle relation lie alors $f$, $U$ et $\ell_0$ ?
 
 #### Solution
-Au point de fonctionnement sans frottement, $U = \ell_0 f_{\max}$, donc $\ell_0 = U/f_{\max}$ où $f_{\max}$ est l'abscisse du point d'annulation de $\Gamma$ sur le document 3 ($U = 8{,}0$ m·s⁻¹). Lecture graphique : $f_{\max} \approx 2{,}7$ Hz (figure image non OCRisée, voir revue) :
+En régime permanent, le moment cinétique du rotor retrouve la même valeur après un tour. Le théorème du moment cinétique impose donc un moment résultant moyen nul. En négligeant les frottements, on obtient $\Gamma=0$.
 
-$$\boxed{\ell_0 = \frac{U}{f_{\max}} \approx \frac{8{,}0}{2{,}7} \approx 3{,}0\ \mathrm{m}}$$
+Pour $U=8{,}0$ m·s⁻¹, la courbe du document 3 coupe l'axe des abscisses à $f_{\mathrm{eq}}\approx 6{,}1$ Hz. En négligeant $U_0$, la relation du document 1 donne alors
 
-valeur usuelle des distances d'étalonnage (2 à 4 m).
+$$\boxed{\ell_0 \approx \frac{U}{f_{\mathrm{eq}}} \approx \frac{8{,}0}{6{,}1}\ \mathrm{m} \approx 1{,}3\ \mathrm{m}}$$
 
 > [!PIEGE]
 > Ne pas confondre : c'est l'intersection de la courbe avec $\Gamma = 0$ (et non l'ordonnée à l'origine) qui donne $U/\ell_0$.
 
 ### Q12
 > [!INDICATION]
-> Modéliser : flux sinusoïdal $\Phi(t) = \Phi_{\max}\cos(\omega t)$ dans la bobine ($\omega = 2\pi f$, une période par tour) ; f.é.m. $e = -N\,d\Phi/dt$. La bobine (L) est fermée sur l'oscilloscope ($R_{\mathrm{osc}}$) : écrire la loi des mailles en régime sinusoïdal.
+> Modéliser : flux sinusoïdal $\Phi(t) = \Phi_{\max}\cos(\omega t)$ par spire ($\omega = 2\pi f$, une période par tour) ; f.é.m. $e = -N\,d\Phi/dt$. La bobine (L) est fermée sur l'oscilloscope ($R_{\mathrm{osc}}$) : écrire la loi des mailles en régime sinusoïdal.
 
 > [!INDICATION]
-> Montrer que $L\omega \ll R_{\mathrm{osc}}$, donc la tension mesurée a pour amplitude $E = N\omega\Phi_{\max}$. Relier la puissance Joule dissipée $U^2/(2R_{\mathrm{osc}})$ au couple résistant par $P = \Gamma\omega$. Comparer à $10^{-3}$ N·m.
+> Comparer $L\omega$ à $R_{\mathrm{osc}}$. Relier la puissance moyenne dissipée dans l'oscilloscope à la puissance mécanique prélevée sur le rotor. Quelle tension utiliser pour le calcul de la puissance moyenne ?
 
 #### Solution
-**Modélisation.** Flux $\Phi(t) = \Phi_{\max}\cos(\omega t)$, $\omega = 2\pi \times 38 = 238{,}8$ rad·s⁻¹ ; f.é.m. d'amplitude $E = N\omega\Phi_{\max}$. Loi des mailles : $e = L\dfrac{di}{dt} + R_{\mathrm{osc}}i$ (résistance propre de la bobine négligée), d'où en amplitude $I = \dfrac{E}{\sqrt{R_{\mathrm{osc}}^2 + (L\omega)^2}}$ et $U = R_{\mathrm{osc}}I$. Comme $L\omega \approx 2{,}6\ \Omega \ll R_{\mathrm{osc}} = 10^6\ \Omega$, on a $U \approx E$ :
+**Modélisation.** On suppose la rotation uniforme et le flux de l'aimant à travers chaque spire sinusoïdal, $\Phi(t)=\Phi_{\max}\cos(\omega t)$. L'aimant droit produit une période par tour. Avec $f=38$ Hz, on a $\omega=2\pi f\approx 238{,}8$ rad·s⁻¹.
 
-$$E \approx 32\ \mathrm{V}, \qquad \Phi_{\max} = \frac{E}{N\omega} \approx \frac{32}{500 \times 238{,}8} \approx 2{,}7\cdot 10^{-4}\ \mathrm{Wb}$$
+Pour $N=500$ spires, la loi de Faraday donne $e=-N\,d\Phi/dt$, de valeur crête $E=N\omega\Phi_{\max}$.
 
-**Couple résistant.** Puissance dissipée : $P = \dfrac{U^2}{2R_{\mathrm{osc}}} = \dfrac{32^2}{2\cdot 10^6} \approx 5{,}1\cdot 10^{-4}$ W (l'inductance ne dissipe pas). Cette puissance provient du travail du couple résistant : $P = \Gamma_{\mathrm{res}}\omega$, donc :
+On néglige la résistance de la bobine devant celle de l'oscilloscope $R_{\mathrm{osc}}=1$ MΩ. Pour une inductance $L=11$ mH et un courant $i$ d'amplitude $I$, la loi des mailles $e=L\,di/dt+R_{\mathrm{osc}}i$ donne
 
-$$\boxed{\Gamma_{\mathrm{res}} = \frac{P}{\omega} = \frac{5{,}1\cdot 10^{-4}}{238{,}8} \approx 2{,}1\cdot 10^{-6}\ \mathrm{N \cdot m} \approx 2\ \mu\mathrm{N \cdot m}}$$
+$$I=\frac{E}{\sqrt{R_{\mathrm{osc}}^2+(L\omega)^2}}.$$
 
-Les couples aérodynamiques (document 3) sont de l'ordre du mN·m : la perturbation est environ 500 fois plus faible, donc **négligeable**.
+La tension mesurée a pour amplitude $U_m=R_{\mathrm{osc}}I=32$ V. Comme $L\omega\approx 2{,}6\ \Omega\ll R_{\mathrm{osc}}$, on a $U_m\approx E$ et donc
+
+$$\Phi_{\max}=\frac{E}{N\omega}\approx\frac{32}{500\times 238{,}8}\ \mathrm{Wb}\approx 2{,}7\cdot 10^{-4}\ \mathrm{Wb}.$$
+
+**Couple résistant.** L'inductance ne dissipe pas d'énergie. En moyenne sur un tour, la puissance prélevée sur le rotor est donc la puissance Joule dissipée dans l'oscilloscope. En notant $\Gamma_{\mathrm{res}}$ la valeur absolue du moment moyen, opposé à la rotation, on obtient
+
+$$P=\Gamma_{\mathrm{res}}\omega=\frac{U_m^2}{2R_{\mathrm{osc}}}.$$
+
+$$\boxed{\Gamma_{\mathrm{res}}=\frac{U_m^2}{4\pi f R_{\mathrm{osc}}}}$$
+
+Numériquement, $P=5{,}12\cdot10^{-4}$ W et $\Gamma_{\mathrm{res}}\approx 2{,}1\cdot10^{-6}\ \mathrm{N\cdot m}$.
+
+**Commentaire.** Ce moment est environ 500 fois plus faible que le mN·m, ordre de grandeur des variations de $\Gamma$ dans le document 3. La perturbation paraît donc **négligeable**. Cette comparaison reste indicative, le document 3 concerne un vent de 8,0 m·s⁻¹ et ne donne pas le moment à 38 Hz.
 
 > [!METHODE]
-> Mesure non destructive d'un couple résistant : dissiper électriquement une puissance connue ($P = U^2/2R$) et écrire $P = \Gamma\omega$. Vérifier toujours que l'impédance de la bobine est négligeable devant la charge.
+> Une inductance idéale stocke puis restitue de l'énergie. En régime périodique, sa puissance moyenne est nulle. La puissance dissipée dans la résistance se calcule avec la tension efficace $U_{\mathrm{eff}}=U_m/\sqrt{2}$ pour une sinusoïde d'amplitude $U_m$.
 
 #### Compléments de cours — Partie I (mécanique du solide et induction)
 
-**Moment d'une force et équilibre.** Pour un solide en rotation autour d'un axe fixe $(\Delta)$, le théorème du moment dynamique projeté donne $J_{\Delta}\ddot{\theta} = \sum \mathcal{M}_{\Delta}$ ; à l'équilibre ($\ddot{\theta} = 0$), la somme des moments est nulle (Q3–Q4). Le bras de levier d'une force est la distance entre l'axe et la droite d'action de la force : $L\sin\theta$ pour une force verticale, $L\cos\theta$ pour une force horizontale appliquées à l'extrémité d'une tige de longueur $L$ inclinée de $\theta$.
+**Moment d'une force et équilibre.** Pour un solide en rotation autour d'un axe fixe $(\Delta)$, le théorème du moment dynamique projeté donne $J_{\Delta}\ddot{\theta} = \sum \mathcal{M}_{\Delta}$ ; à l'équilibre ($\ddot{\theta} = 0$), la somme des moments est nulle (Q3–Q4).
 
-**Traînée aérodynamique.** $Re = \rho U d/\eta$ compare les effets inertiels et visqueux. À $Re \gg 1$ (régime de Newton), $F = \frac{1}{2}\rho S C_x U^2$ avec $C_x \approx$ cste : la force est proportionnelle à $U^2$ (Q2), et le coefficient $\mu$ de l'énoncé a l'unité kg·m⁻¹ (Q1).
+Le bras de levier d'une force est la distance entre l'axe et la droite d'action de la force : $L\sin\theta$ pour une force verticale, $L\cos\theta$ pour une force horizontale appliquées à l'extrémité d'une tige de longueur $L$ inclinée de $\theta$.
 
-**Rotor à coupelles.** Le couple moteur vient des forces normales $\vec{F}_N$ (selon les axes des coupelles, tangentes au cercle décrit) ; la composante tangentielle $\vec{F}_T$ est dans le plan (radial, vertical) de la base et ne crée pas de moment selon l'axe vertical (Q7). En rotation, la vitesse relative du vent sur la coupelle qui fuit le vent diminue, d'où un couple moteur décroissant avec $f$ (Q9). La distance d'étalonnage $\ell_0 = U/f(\Gamma = 0)$ se lit à l'annulation du couple (Q11) ; la vitesse de démarrage traduit le frottement sec du palier (Q10).
+**Traînée aérodynamique.** $Re = \rho U d/\eta$ compare les effets inertiels et visqueux. Pour la plaque étudiée, autour de $Re=1{,}4\cdot10^4$, $F = \frac{1}{2}\rho S C_x U^2$ avec $C_x \approx$ cste : la force est proportionnelle à $U^2$ (Q2), et le coefficient $\mu$ de l'énoncé a l'unité kg·m⁻¹ (Q1).
 
-**Induction et mesure de couple.** Bobine de $N$ spires soumise à un flux $\Phi(t)$ : f.é.m. $e = -N\,d\Phi/dt$. Fermée sur une résistance $R$, elle dissipe $P = U_{\mathrm{eff}}^2/R = U^2/(2R)$ (amplitude $U$). En régime sinusoïdal, l'inductance $L$ ajoute une impédance $L\omega$ ; ici $L\omega \ll R_{\mathrm{osc}}$ (Q12). Le couple résistant se déduit de $P = \Gamma\omega$.
+**Rotor à coupelles.** Le couple moteur vient des forces normales $\vec{F}_N$ (selon les axes des coupelles, tangentes au cercle décrit) ; la composante tangentielle $\vec{F}_T$ est dans le plan (radial, vertical) de la base et ne crée pas de moment selon l'axe vertical (Q7). En rotation, la vitesse relative du vent sur la coupelle qui fuit le vent diminue, d'où un couple moteur décroissant avec $f$ (Q9). La vitesse de démarrage traduit le frottement sec du palier (Q10). En négligeant $U_0$ et les frottements, on estime $\ell_0\approx U/f_{\mathrm{eq}}$ à la fréquence où le moment aérodynamique moyen s'annule (Q11).
+
+**Induction et mesure de couple.** Bobine de $N$ spires soumises chacune à un flux $\Phi(t)$ : f.é.m. $e = -N\,d\Phi/dt$. La résistance $R$ dissipe $P = U_{\mathrm{eff}}^2/R = U_m^2/(2R)$ (amplitude $U_m$).
+
+En régime sinusoïdal, l'impédance de l'inductance $L$ a pour module $L\omega$ ; ici $L\omega \ll R_{\mathrm{osc}}$ (Q12). La valeur absolue du moment résistant se déduit de $P = \Gamma_{\mathrm{res}}\omega$.
 
 ## Partie II — Anémomètre à fil chaud
 
-Cette partie établit la loi de King (II.1, Q13–Q17), estime la convection naturelle par ordres de grandeur (II.2, Q18–Q22), puis le profil de température le long du fil (II.3, Q23–Q27). **Rappels de cours** : premier principe en régime permanent pour un système fermé : $\dfrac{dU}{dt} = 0 = P_{\mathrm{Joule}} - P_{\mathrm{thermique\ cédé}}$ ; loi de Newton de la convection $\delta Q = h\Delta T\,S\,dt$ ; gaz parfait $\rho = PM/(RT)$ ; poussée d'Archimède = poids du fluide déplacé ; loi de Fourier $\varphi = -\lambda S\,dT/dx$ ; pour une tranche $dx$ en régime stationnaire, la divergence du flux conductif compense les apports.
+Cette partie établit la loi de King (II.1, Q13–Q17), estime la convection naturelle par ordres de grandeur (II.2, Q18–Q22), puis le profil de température le long du fil (II.3, Q23–Q27). **Rappels de cours** : premier principe en régime permanent pour le fil de la partie II.1 : $\dfrac{dE_{\mathrm{int}}}{dt} = 0 = P_{\mathrm{Joule}} - P_{\text{thermique cédée}}$ ; loi de Newton de la convection $\delta Q = h\Delta T\,S\,dt$ ; gaz parfait $\rho = PM/(RT)$ ; la poussée d'Archimède est opposée au poids du fluide déplacé ; loi de Fourier $\varphi = -\lambda S\,dT/dx$.
+
+En régime stationnaire, la différence entre les flux conductifs entrant et sortant d'une tranche de fil s'ajoute à la puissance Joule pour compenser les pertes par convection.
 
 ### Q13
 > [!INDICATION]
-> Résistance d'un conducteur : $R = \rho\ell/S$ avec $S = \pi d^2/4$ (section circulaire du fil).
+> Vérifier l'unité de $\rho_{\mathrm{Pt}}$ et exprimer la section du fil en fonction de son diamètre.
 
 #### Solution
-$$R_0 = \frac{4\rho_{\mathrm{Pt}}\,\ell}{\pi d^2} = \frac{4 \times 1{,}11\cdot 10^{-7} \times 10^{-3}}{\pi \times (10^{-6})^2}$$
+L'unité $\Omega\cdot\mathrm{m}$ indique que $\rho_{\mathrm{Pt}}$ est la **résistivité** du platine, malgré le terme « conductivité » de l'énoncé. La section du fil vaut $S=\pi d^2/4$, d'où $R_0=\rho_{\mathrm{Pt}}\ell/S$.
+
+$$R_0 = \frac{4\rho_{\mathrm{Pt}}\,\ell}{\pi d^2} = \frac{4 \times 1{,}11\cdot 10^{-7} \times 10^{-3}}{\pi \times (10^{-6})^2}\ \Omega$$
 
 $$\boxed{R_0 \approx 1{,}41\cdot 10^2\ \Omega \approx 141\ \Omega}$$
 
@@ -230,7 +255,7 @@ $$\boxed{R_0 \approx 1{,}41\cdot 10^2\ \Omega \approx 141\ \Omega}$$
 > Faire apparaître $h = a_0 + b_0\sqrt{U}$ et $S_{\mathrm{lat}} = \pi d\ell$ ; identifier $K$.
 
 #### Solution
-$0 = R_f I^2 - h(T_f - T_0)\pi d\ell$ avec $T_f - T_0 = \dfrac{R_f - R_0}{\gamma R_0}$ :
+Le premier principe appliqué au fil en régime permanent donne $0 = R_f I^2 - h(T_f - T_0)\pi d\ell$ avec $T_f - T_0 = \dfrac{R_f - R_0}{\gamma R_0}$ :
 
 $$\frac{R_f I^2}{R_f - R_0} = \frac{\pi d\ell}{\gamma R_0}\,(a_0 + b_0\sqrt{U}) = K(a_0 + b_0\sqrt{U})$$
 
@@ -239,7 +264,7 @@ $$\boxed{K = \frac{\pi d\ell}{\gamma R_0}}$$
 C'est la **loi de King**.
 
 > [!METHODE]
-> Premier principe en régime permanent sur un système parcouru par un courant : $R I^2 = $ puissance cédée. Toujours exprimer l'écart de température via la loi de résistance $R(T)$ avant de conclure.
+> Premier principe en régime permanent sur un système parcouru par un courant : la puissance Joule $R I^2$ est égale à la puissance cédée. Toujours exprimer l'écart de température via la loi de résistance $R(T)$ avant de conclure.
 
 ### Q15
 > [!INDICATION]
@@ -259,19 +284,21 @@ $$\boxed{E_f = \sqrt{K\,R_f(R_f - R_0)(a_0 + b_0\sqrt{U})}}$$
 
 ### Q17
 > [!INDICATION]
-> Étudier la pente de $E_f(U)$ : que vaut $E_f$ à grande vitesse (comportement en $U^{1/4}$) ? Que devient $\delta U = \delta E_f/(dE_f/dU)$ quand la pente diminue ?
+> Comparer les pentes de la courbe de la figure 4 à petite et à grande vitesse. Pour une même incertitude en tension, quelle plage de vitesses lit-on en abscisse ?
 
 #### Solution
-$E_f \propto (a_0 + b_0\sqrt{U})^{1/2} \sim U^{1/4}$ à grande vitesse : la pente $\dfrac{dE_f}{dU}$ diminue quand $U$ augmente (courbe de plus en plus plate, figure 4). Pour une incertitude $\delta E_f$ donnée sur la tension, $\delta U = \dfrac{\delta E_f}{dE_f/dU}$ augmente : les mesures sont **moins précises à grande vitesse**.
+À grande vitesse, $b_0\sqrt{U}$ domine $a_0$, donc $E_f$ croît comme $U^{1/4}$ : la pente $\dfrac{dE_f}{dU}$ diminue quand $U$ augmente (courbe de plus en plus plate, figure 4).
+
+Pour une incertitude $\delta E_f$ donnée sur la tension, l'incertitude absolue $\delta U \simeq \dfrac{\delta E_f}{dE_f/dU}$ augmente : les mesures sont **moins précises à grande vitesse**.
 
 > [!METHODE]
-> Lien incertitude/pente : $\delta U = \delta E_f / |dE_f/dU|$. Une courbe d'étalonnage plate = mauvaise sensibilité = grande incertitude.
+> Lien incertitude/pente : $\delta U \simeq \delta E_f / |dE_f/dU|$. Une courbe d'étalonnage plate = mauvaise sensibilité = grande incertitude.
 
-**II.2 — Convection naturelle.** Rappel : poussée d'Archimède = poids du volume de fluide déplacé ; pour un gaz parfait à pression fixée, $\rho \propto 1/T$ ; forces de viscosité $\delta\vec{F}_v = \eta\Delta\vec{v}\,\delta\tau$, à évaluer par ordres de grandeur.
+**II.2 — Convection naturelle.** Rappel : la poussée d'Archimède est l'opposé du poids du fluide déplacé ; pour un gaz parfait à pression fixée, $\rho \propto 1/T$ ; forces de viscosité $\delta\vec{F}_v = \eta\Delta\vec{v}\,\delta\tau$, à évaluer par ordres de grandeur.
 
 ### Q18
 > [!INDICATION]
-> Force de flottaison = poids de la portion d'air + poussée d'Archimède (poids du volume d'air ambiant déplacé). Les deux sont verticaux ; quel est le signe de chacune ?
+> Projeter le poids de la portion d'air et la poussée d'Archimède sur la verticale ascendante. Quelle masse volumique intervient dans chaque force ?
 
 #### Solution
 $$\delta\vec{F}_f = -\rho_f\delta\tau g\vec{e}_z + \rho_0\delta\tau g\vec{e}_z$$
@@ -289,24 +316,32 @@ $$\boxed{\delta\vec{F}_f = \rho_0\,g\,\ell d^2\,\frac{T_f - T_0}{T_f}\,\vec{e}_z
 
 ### Q20
 > [!INDICATION]
-> Ordres de grandeur du laplacien de vitesse : la vitesse varie de $u$ à 0 sur l'échelle transverse $d$, donc $\Delta\vec{v} \sim u/d^2$. Multiplier par $\eta$ et $\delta\tau = \ell d^2$. Que reste-t-il ? Pourquoi néglige-t-on les gradients selon $z$ ($d \ll \ell$) ?
+> Repérer les trois dimensions sur la figure 5. Si la vitesse varie de $u$ sur une longueur $a$, quel est l'ordre de grandeur de sa dérivée seconde ? Dans quel sens agit la viscosité ?
 
 #### Solution
-$$\lVert\delta\vec{F}_v\rVert \sim \eta\frac{u}{d^2}\,\ell d^2 = \eta\ell u$$
+D'après la figure 5, les échelles de variation de la vitesse sont $d$ selon $x$ et $z$, et $\ell$ selon $y$.
 
-La force est opposée au mouvement ; comme $d \ll \ell$, les gradients longitudinaux ($u/\ell^2$) sont négligeables devant les transverses ($u/d^2$) :
+Les dérivées secondes de la composante verticale sont donc en valeur absolue de l'ordre de $u/d^2$ dans chacune des deux directions transverses et de $u/\ell^2$ le long du fil.
 
-$$\boxed{\delta\vec{F}_v \approx -\eta_{\mathrm{air}}\ell u\vec{e}_z}$$
+L'air environnant freine la portion ascendante. Avec $\delta\vec F_v=\eta_{\mathrm{air}}\,\Delta\vec v\,\ell d^2$, on estime ainsi, à des facteurs d'ordre un près,
+
+$$\delta\vec F_v\sim -\eta_{\mathrm{air}}\,\ell d^2\,u\left(\frac{2}{d^2}+\frac{1}{\ell^2}\right)\vec e_z.$$
+
+Comme $d\ll\ell$, les termes transverses dominent. En ne retenant que l'ordre de grandeur, on obtient
+
+$$\boxed{\delta\vec F_v\approx -\eta_{\mathrm{air}}\,\ell\,u\,\vec e_z}$$
 
 > [!METHODE]
 > Raisonnement en ordres de grandeur : remplacer chaque dérivée par le quotient de la grandeur par l'échelle sur laquelle elle varie, et ne garder que le terme dominant (ici transverse, car $d \ll \ell$).
 
 ### Q21
 > [!INDICATION]
-> Égaler les deux expressions (flottaison et viscosité) et isoler $u$.
+> Comparer les normes des forces de flottaison et de viscosité, puis isoler $u$.
 
 #### Solution
-$$\rho_0 g\ell d^2\frac{T_f - T_0}{T_f} = \eta_{\mathrm{air}}\ell u$$
+La flottaison est dirigée vers le haut et la force visqueuse vers le bas. Leurs normes sont du même ordre de grandeur, donc
+
+$$\rho_0 g\ell d^2\frac{T_f - T_0}{T_f} \sim \eta_{\mathrm{air}}\ell u$$
 
 $$\boxed{u \approx \frac{\rho_0(T_f - T_0)gd^2}{T_f\eta_{\mathrm{air}}}}$$
 
@@ -315,28 +350,32 @@ $$\boxed{u \approx \frac{\rho_0(T_f - T_0)gd^2}{T_f\eta_{\mathrm{air}}}}$$
 > Application numérique avec les données ; comparer $u$ à une vitesse d'écoulement usuelle (m·s⁻¹).
 
 #### Solution
-$$u = \frac{1{,}3 \times 200 \times 9{,}81 \times 10^{-12}}{500 \times 1{,}85\cdot 10^{-5}} \approx 2{,}8\cdot 10^{-7}\ \mathrm{m\cdot s^{-1}}$$
+$$u \approx \frac{1{,}3 \times 200 \times 9{,}81 \times 10^{-12}}{500 \times 1{,}85\cdot 10^{-5}}\ \mathrm{m\cdot s^{-1}} \approx 2{,}8\cdot 10^{-7}\ \mathrm{m\cdot s^{-1}}$$
 
 $$\boxed{u \approx 2{,}8\cdot 10^{-7}\ \mathrm{m \cdot s^{-1}}}$$
 
 Négligeable devant les vitesses mesurées (ordre du m·s⁻¹) : **pas de perturbation notable**, sauf à très faible $U$ où la convection naturelle devient comparable à l'écoulement.
 
-**II.3 — Profil de température.** Rappel : loi de Fourier $\varphi = -\lambda S\,dT/dx$ ; pour une tranche $[x, x+dx]$, le transfert reçu par conduction est $\varphi(x) - \varphi(x+dx)$ ; en régime stationnaire, premier principe : conduction nette + effet Joule = convection cédée.
+**II.3 — Profil de température.** On pose $\theta_f(x)=T_f(x)-T_0$.
+
+Rappel : loi de Fourier $\varphi = -\lambda S\,dT/dx$ ; pour une tranche $[x, x+dx]$, le transfert reçu par conduction pendant $dt$ est $[\varphi(x) - \varphi(x+dx)]\,dt$ ; en régime stationnaire, premier principe : conduction nette + effet Joule = convection cédée.
 
 ### Q23
 > [!INDICATION]
 > Écrire le flux de Fourier $\varphi(x)$, puis $\delta Q_{\mathrm{cond}} = (\varphi(x) - \varphi(x+dx))dt$. Quelle dérivée seconde apparaît ?
 
 #### Solution
-Avec $S = \pi d^2/4$ :
+Avec $S = \pi d^2/4$, le flux orienté vers les $x$ croissants vaut $\varphi=-\lambda_f S\,dT_f/dx$. La tranche reçoit $[\varphi(x)-\varphi(x+dx)]\,dt\simeq-\varphi'(x)\,dx\,dt$, d'où
 
 $$\boxed{\delta Q_{\mathrm{cond}} = \lambda_f S\frac{d^2T_f}{dx^2}dx\,dt = \lambda_f\frac{\pi d^2}{4}\frac{d^2\theta_f}{dx^2}dx\,dt}$$
 
 ### Q24
 > [!INDICATION]
-> Travail électrique reçu (effet Joule) : $\delta W_e = dR\,I^2 dt$ avec $dR$ donnée dans l'énoncé.
+> Quelle puissance électrique reçoit une résistance $dR$ traversée par le courant $I$ ?
 
 #### Solution
+La tranche reçoit le travail électrique $\delta W_e=dR\,I^2\,dt$. En remplaçant $dR$ par son expression, on obtient
+
 $$\boxed{\delta W_e = \frac{R_0 I^2}{\ell}(1 + \gamma\theta_f(x))\,dx\,dt}$$
 
 ### Q25
@@ -351,7 +390,9 @@ $$\lambda_f\frac{\pi d^2}{4}\theta_f'' + \frac{R_0 I^2}{\ell}(1+\gamma\theta_f) 
 
 $$\theta_f'' - K_1\theta_f = K_2$$
 
-$$\boxed{K_1 = \frac{4h}{\lambda_f d} - \frac{4\gamma R_0 I^2}{\pi\lambda_f d^2\ell}, \qquad K_2 = -\frac{4R_0 I^2}{\pi\lambda_f d^2\ell}}$$
+$$\boxed{K_1 = \frac{4h}{\lambda_f d} - \frac{4\gamma R_0 I^2}{\pi\lambda_f d^2\ell}}$$
+
+$$\boxed{K_2 = -\frac{4R_0 I^2}{\pi\lambda_f d^2\ell}}$$
 
 > [!PIEGE]
 > Le terme Joule apporte à la fois une constante (terme source $K_2$) et un terme en $\theta_f$ (via $\gamma$), qui vient **diminuer** $K_1$. Ne pas oublier le signe de $K_2$ (négatif), utile en Q26.
@@ -361,125 +402,162 @@ $$\boxed{K_1 = \frac{4h}{\lambda_f d} - \frac{4\gamma R_0 I^2}{\pi\lambda_f d^2\
 > Poser $\ell_r = 1/\sqrt{K_1}$. Résoudre $\theta_f'' - \theta_f/\ell_r^2 = K_2$ : solution particulière constante, plus exponentielles (ou ch/sh). Les conditions aux limites sont symétriques : quelle parité pour la solution ?
 
 > [!INDICATION]
-> Imposer $\theta_f(\pm\ell/2) = 0$ pour fixer la constante ; mettre le résultat sous la forme $\theta_0(1 - \mathrm{ch}(x/\ell_r)/\mathrm{ch}(\ell/2\ell_r))$.
+> Imposer $\theta_f(\pm\ell/2) = 0$ pour fixer la constante ; mettre le résultat sous la forme $\theta_0(1 - \mathrm{ch}(x/\ell_r)/\mathrm{ch}(\ell/(2\ell_r)))$.
 
 #### Solution
-La solution générale paire s'écrit $\theta_f(x) = A\,\mathrm{ch}(x/\ell_r) - K_2\ell_r^2$ ; la condition en $\ell/2$ donne $A = K_2\ell_r^2/\mathrm{ch}(\ell/2\ell_r)$ :
+Avec $\ell_r=1/\sqrt{K_1}$, l'équation $\theta_f''-\theta_f/\ell_r^2=K_2$ admet la solution particulière constante $-K_2\ell_r^2$. La solution générale s'écrit
 
-$$\boxed{\theta_f(x) = \theta_0\left(1 - \frac{\mathrm{ch}(x/\ell_r)}{\mathrm{ch}(\ell/2\ell_r)}\right), \qquad \theta_0 = -K_2\ell_r^2 = -\frac{K_2}{K_1}}$$
+$$\theta_f(x) = A\,\mathrm{ch}(x/\ell_r)+B\,\mathrm{sh}(x/\ell_r)-K_2\ell_r^2.$$
+
+En soustrayant les deux conditions $\theta_f(\pm\ell/2)=0$, on trouve $2B\,\mathrm{sh}(\ell/(2\ell_r))=0$, donc $B=0$. La condition en $\ell/2$ donne alors $A=K_2\ell_r^2/\mathrm{ch}(\ell/(2\ell_r))$, d'où
+
+$$\boxed{\theta_f(x) = \theta_0\left(1 - \frac{\mathrm{ch}(x/\ell_r)}{\mathrm{ch}(\ell/(2\ell_r))}\right)}$$
+
+$$\boxed{\theta_0 = -K_2\ell_r^2 = -\frac{K_2}{K_1}}$$
 
 > [!METHODE]
 > Équation $\theta'' - \theta/\ell_r^2 = K_2$ : penser cosinus hyperbolique (fonction paire) quand les conditions aux limites sont symétriques ; la condition aux limites fixe l'amplitude, la constante $\theta_0$ s'exprime avec $K_2$ et $\ell_r$.
 
 ### Q27
 > [!INDICATION]
-> Analyser le rapport $\mathrm{ch}(x/\ell_r)/\mathrm{ch}(\ell/2\ell_r)$ selon que $\ell_r \ll \ell$ ou $\ell_r \gg \ell$. Dans quel cas a-t-on $\theta_f \approx \theta_0$ presque partout ?
+> Sur la figure 7, quelle courbe présente le plateau le plus étendu ? Repérer les zones où la température reste sensible au contact avec les broches.
 
 #### Solution
-Si **$\ell_r \ll \ell$**, alors $\mathrm{ch}(\ell/2\ell_r) \gg 1$ et, hors des extrémités (à mieux que $\ell_r$ près), le rapport des cosinus hyperboliques est négligeable : $\theta_f \approx \theta_0$ sur presque tout le fil, avec une chute à 0 aux bouts sur une épaisseur $\sim\ell_r$ (figure 7, image ; conclusion déduite de la formule de Q26). **Sens physique** : $\ell_r$ est la portée le long du fil de l'effet des extrémités froides (broches à $T_0$), c'est-à-dire la longueur caractéristique sur laquelle la convection refroidit le fil : la « longueur de refroidissement ».
+Sur la figure 7, la courbe $\ell_r=\ell/20$ présente un large plateau proche de $\theta_f/\theta_0=1$, tandis que les profils pour $\ell_r=\ell/4$ et $\ell_r=\ell/2$ restent arrondis. Il faut donc **$\ell_r\ll\ell$** pour que la température soit quasi uniforme sur presque tout le fil. Aux deux extrémités, elle vaut nécessairement $T_0$.
+
+**Sens physique.** La longueur $\ell_r$ caractérise la portée du refroidissement par conduction vers les broches froides. À une distance $s=\ell/2-|x|$ de la broche la plus proche, le rapport des cosinus hyperboliques de Q26 est voisin de $e^{-s/\ell_r}$ près de cette broche. L'écart au plateau devient donc faible au bout de quelques $\ell_r$.
 
 #### Compléments de cours — Partie II (thermique du fil chaud)
 
-**Loi de King.** En régime permanent, $R_f I^2 = h\theta_f S_{\mathrm{lat}}$ avec $h = a_0 + b_0\sqrt{U}$ et $\theta_f = (R_f - R_0)/(\gamma R_0)$ : $\dfrac{R_f I^2}{R_f - R_0} = K(a_0 + b_0\sqrt{U})$, $K = \pi d\ell/(\gamma R_0)$ (Q14). À $T_f$ constante, $I^2 \propto a_0 + b_0\sqrt{U}$ (Q15) et $E_f = \sqrt{K R_f(R_f - R_0)(a_0 + b_0\sqrt{U})}$ (Q16) : la pente de $E_f(U)$ décroît, d'où une précision moindre à grande vitesse (Q17).
+**Loi de King.** En régime permanent, $R_f I^2 = h\theta_f S_{\mathrm{lat}}$ avec $h = a_0 + b_0\sqrt{U}$ et $\theta_f = (R_f - R_0)/(\gamma R_0)$ : $\dfrac{R_f I^2}{R_f - R_0} = K(a_0 + b_0\sqrt{U})$, $K = \pi d\ell/(\gamma R_0)$ (Q14).
 
-**Convection naturelle (ordres de grandeur).** Flottaison $\delta F_f = (\rho_0 - \rho_f)g\delta\tau$ (Q18), et pour un gaz parfait à même pression $\rho_0 - \rho_f = \rho_0(T_f - T_0)/T_f$ (Q19). Viscosité $\delta F_v = \eta\Delta v\,\delta\tau \sim \eta(u/d^2)\ell d^2 = \eta\ell u$ (Q20, gradients transverses dominants car $d \ll \ell$). L'équilibre donne $u \approx \rho_0(T_f - T_0)gd^2/(T_f\eta)$ (Q21) ≈ 2,8·10⁻⁷ m·s⁻¹ (Q22) : négligeable sauf à très faible $U$.
+À $T_f$ constante, $I^2 \propto a_0 + b_0\sqrt{U}$ (Q15) et $E_f = \sqrt{K R_f(R_f - R_0)(a_0 + b_0\sqrt{U})}$ (Q16) : la pente de $E_f(U)$ décroît, d'où une précision moindre à grande vitesse (Q17).
 
-**Bilan sur une tranche de fil (équation de la chaleur 1D).** $\delta Q_{\mathrm{cond}} = \lambda_f S\theta_f''dx\,dt$ (Q23), $\delta W_e = \dfrac{R_0 I^2}{\ell}(1+\gamma\theta_f)dx\,dt$ (Q24), $\delta Q_{\mathrm{conv}} = h\theta_f\pi d\,dx\,dt$ ; le régime stationnaire donne $\theta_f'' - K_1\theta_f = K_2$ (Q25). Avec $\ell_r = 1/\sqrt{K_1}$ et $\theta_f(\pm\ell/2) = 0$ : $\theta_f(x) = \theta_0(1 - \mathrm{ch}(x/\ell_r)/\mathrm{ch}(\ell/2\ell_r))$, $\theta_0 = -K_2\ell_r^2$ (Q26). Profil quasi uniforme si $\ell_r \ll \ell$ (Q27).
+**Convection naturelle (ordres de grandeur).** Flottaison $\delta F_f = (\rho_0 - \rho_f)g\delta\tau$ (Q18), et pour un gaz parfait à même pression $\rho_0 - \rho_f = \rho_0(T_f - T_0)/T_f$ (Q19). Viscosité $\lVert\delta\vec F_v\rVert = \eta\lVert\Delta\vec v\rVert\,\delta\tau \sim \eta\ell u$ (Q20, dérivées secondes transverses dominantes car $d \ll \ell$). La comparaison des normes donne $u \approx \rho_0(T_f - T_0)gd^2/(T_f\eta)$ (Q21) ≈ 2,8·10⁻⁷ m·s⁻¹ (Q22) : négligeable sauf à très faible $U$.
+
+**Bilan sur une tranche de fil (équation de la chaleur 1D).** $\delta Q_{\mathrm{cond}} = \lambda_f S\theta_f''dx\,dt$ (Q23), $\delta W_e = \dfrac{R_0 I^2}{\ell}(1+\gamma\theta_f)dx\,dt$ (Q24), $\delta Q_{\mathrm{conv}} = h\theta_f\pi d\,dx\,dt$ ; le régime stationnaire donne $\theta_f'' - K_1\theta_f = K_2$ (Q25).
+
+Avec $\ell_r = 1/\sqrt{K_1}$ et $\theta_f(\pm\ell/2) = 0$ : $\theta_f(x) = \theta_0(1 - \mathrm{ch}(x/\ell_r)/\mathrm{ch}(\ell/(2\ell_r)))$, $\theta_0 = -K_2\ell_r^2$ (Q26). Profil quasi uniforme si $\ell_r \ll \ell$ (Q27).
 
 ## Partie III — Vélocimétrie laser à franges
 
-Cette partie étudie la figure d'interférences de deux faisceaux laser (III.1, Q28–Q35) puis le sens d'écoulement par cellule de Bragg (III.2, Q36–Q41). **Rappels de cours** : une onde électromagnétique est transverse ($\vec{E}\perp\vec{k}$) ; deux ondes de même polarisation interfèrent, l'éclairement vaut $\mathcal{E} = \langle E^2\rangle$ ; interfrange de deux ondes symétriques d'angle $\alpha$ : $\Delta y = \lambda_0/(2\sin\alpha)$ ; la fréquence Doppler d'une particule traversant les franges vaut $v/\Delta y$ ; diffraction à l'ouverture : le waist d'un faisceau focalisé vaut $w_0 \approx \lambda f'/(\pi W_0)$ ; réseau de Bragg : $2\Lambda\sin\theta_B = \lambda$ ; phonon : $E = hf$, $p = h/\Lambda$.
+Cette partie étudie la figure d'interférences de deux faisceaux laser (III.1, Q28–Q35) puis le sens d'écoulement par cellule de Bragg (III.2, Q36–Q41). **Rappels de cours** : dans l'air, une onde plane électromagnétique progressive est transverse ($\vec{E}\perp\vec{k}$) ; deux ondes cohérentes de même polarisation interfèrent, l'éclairement vaut $\mathcal{E} = \langle E^2\rangle$ ; interfrange de deux ondes symétriques d'angle $\alpha$ : $\Delta y = \lambda_0/(2\sin\alpha)$ ; la fréquence de passage des franges fixes vaut $\lvert v_y\rvert/\Delta y$.
+
+La diffraction limite la focalisation du faisceau ; réseau de Bragg : $2\Lambda\sin\theta_B = \lambda$ ; phonon : $E = hf$, $p = h/\Lambda$.
 
 ### Q28
 > [!INDICATION]
 > Nature de l'onde laser (électromagnétique) : la direction du champ $\vec{E}$ est-elle parallèle ou perpendiculaire à $\vec{k}$ ? Quelle direction porte $\vec{E}$ ici, pour les deux faisceaux ?
 
 #### Solution
-Onde électromagnétique donc **transverse** ($\vec{E}\perp\vec{k}$). Ici $\vec{E}_1$ et $\vec{E}_2$ sont dirigés selon $\vec{e}_z$ : les deux ondes sont **polarisées rectilignement selon $\vec{e}_z$** ; les polarisations étant parallèles, les deux ondes interfèrent.
+Les deux vecteurs d'onde sont dans le plan $(Oxy)$, tandis que les champs électriques restent dirigés selon $\vec e_z$. Chaque champ est donc perpendiculaire à sa direction de propagation et garde une direction fixe. Les deux ondes sont **transversales et polarisées rectilignement selon $\vec e_z$**.
 
 ### Q29
 > [!INDICATION]
 > Écrire $\vec{E}_1 + \vec{E}_2$ et calculer $\mathcal{E} = \langle(\vec{E}_1+\vec{E}_2)^2\rangle$ ; utiliser $\cos a\cos b = \frac{1}{2}[\cos(a+b)+\cos(a-b)]$ (formulaire) et $\langle\cos(2\omega t + \dots)\rangle = 0$.
 
 #### Solution
-$$\mathcal{E} = \langle E_1^2\rangle + \langle E_2^2\rangle + 2\langle E_1E_2\rangle = \mathcal{E}_0 + \mathcal{E}_0 + E_0^2\cos\big((\vec{k}_1 - \vec{k}_2)\cdot\vec{OM}\big)$$
+Chaque onde donne $\langle E_i^2\rangle=E_0^2/2$. Dans le double produit, l'identité du formulaire fait apparaître un terme de pulsation $2\omega_L$, de moyenne nulle, et un terme indépendant du temps. Il reste
 
-$$\boxed{\mathcal{E}(M) = 2\mathcal{E}_0\left(1 + \cos\big((\vec{k}_1 - \vec{k}_2)\cdot\vec{OM}\big)\right), \qquad \mathcal{E}_0 = \frac{E_0^2}{2}}$$
+$$
+\begin{aligned}
+\mathcal E &= \langle E_1^2\rangle + \langle E_2^2\rangle + 2\langle E_1E_2\rangle\\
+&=E_0^2+E_0^2\cos\big((\vec k_1-\vec k_2)\cdot\overrightarrow{OM}\big).
+\end{aligned}
+$$
+
+En posant $\mathcal E_0=E_0^2/2$, on retrouve
+
+$$\boxed{\mathcal{E}(M) = 2\mathcal{E}_0\left(1 + \cos\big((\vec{k}_1 - \vec{k}_2)\cdot\vec{OM}\big)\right)}$$
 
 ### Q30
 > [!INDICATION]
 > Exprimer $\vec{k}_1 - \vec{k}_2$ : les deux vecteurs ont même norme $2\pi/\lambda_0$ et sont symétriques de $\pm\alpha$ par rapport à $(Ox)$. Quelle composante de $\vec{OM}$ intervient ?
 
 > [!INDICATION]
-> Franges brillantes : phase = $2p\pi$. En déduire $y_p$ puis l'interfrange $\Delta y$ ; application numérique.
+> Pour une frange brillante, le déphasage est un multiple entier de $2\pi$. En déduire $y_p$ puis l'interfrange $\Delta y$ ; application numérique.
 
 #### Solution
-$\vec{k}_1 - \vec{k}_2 = \dfrac{4\pi\sin\alpha}{\lambda_0}\vec{e}_y$. Franges brillantes : $(\vec{k}_1-\vec{k}_2)\cdot\vec{OM} = 2p\pi$, $p\in\mathbb{Z}$ :
+Sur la figure 9, le faisceau 1 descend et le faisceau 2 monte. Leurs vecteurs d'onde ont la même composante selon $x$ et des composantes opposées selon $y$. Ainsi,
+
+$$\vec k_1-\vec k_2=-\frac{4\pi\sin\alpha}{\lambda_0}\vec e_y.$$
+
+Pour une frange brillante, le cosinus vaut 1. En numérotant les franges dans le sens des $y$ croissants, on écrit $(\vec k_1-\vec k_2)\cdot\overrightarrow{OM}=-2p\pi$ avec $p\in\mathbb Z$. Les maxima forment donc des droites parallèles à $(Ox)$, d'équations
 
 $$\boxed{y_p = p\frac{\lambda_0}{2\sin\alpha}}$$
 
-$$\Delta y = \frac{\lambda_0}{2\sin\alpha} = \frac{514{,}5\cdot 10^{-9}}{2\sin 6{,}0°}$$
+$$\Delta y = \frac{\lambda_0}{2\sin\alpha} = \frac{514{,}5\cdot 10^{-9}\ \mathrm{m}}{2\sin 6{,}0^\circ}$$
 
 $$\boxed{\Delta y \approx 2{,}46\ \mu\mathrm{m}}$$
 
 ### Q31
 > [!INDICATION]
-> La particule traversant les franges à la vitesse $v_y$ produit un signal de fréquence $f_d = v_y/\Delta y$.
+> Quelle distance la particule parcourt-elle en une période du signal ? Cette distance dépend-elle du sens de parcours ?
 
 #### Solution
-$$v_y = f_d\Delta y = 2{,}45\cdot 10^6 \times 2{,}46\cdot 10^{-6}$$
+Entre deux maxima successifs du signal, la particule parcourt un interfrange $\Delta y$ en une durée $1/f_d$. Ainsi,
 
-$$\boxed{v_y \approx 6{,}0\ \mathrm{m\cdot s^{-1}}}$$
+$$\lvert v_y\rvert = f_d\,\Delta y \approx 2{,}45\cdot 10^6 \times 2{,}46\cdot 10^{-6}\ \mathrm{m\cdot s^{-1}}.$$
+
+$$\boxed{\lvert v_y\rvert \approx 6{,}0\ \mathrm{m\cdot s^{-1}}}$$
+
+Avec des franges fixes, les deux sens de parcours donnent la même fréquence. Le signe de $v_y$ reste indéterminé.
 
 ### Q32
 > [!INDICATION]
-> Allure de l'enveloppe d'un faisceau focalisé par une lentille : avant la lentille, cylindre de rayon $W_0$ ; après, convergence vers le foyer $F'$ (waist $w_0$), puis divergence symétrique.
+> Tracer d'abord les rayons extrêmes en optique géométrique. Quel effet empêche le faisceau de se réduire à un point au foyer ?
 
 #### Solution
-Schéma décrit (figure 10, image non OCRisée) :
+Avant la lentille, le faisceau est quasi cylindrique, de diamètre $2W_0$. Après la lentille, son enveloppe se resserre jusqu'au foyer image $F'$, puis s'élargit symétriquement. La diffraction impose un rayon minimal $w_0$ non nul, mesuré de l'axe au bord du faisceau.
 
 ```text
-   faisceau incident          lentille              après la lentille
-   (cylindre, rayon W0)       convergente
-                                                        .
-      ======================   |    |              .         .
-      ======================   |    |           .               .
-                            ---|----|---------F'----------------------> axe
-      ======================   |    |           .   w0          .
-      ======================   |    |              .         .
-                                                        .
-   W0 avant la lentille ; waist w0 au foyer F' ; divergence ensuite
+              lentille
+                 ^
+   +-------------+---.                                 .---
+   |             |    '----.                     .----'
+   |             |         '----.           .----'
+   |             |              '-----+-----'
+2W0|             |                    | w0
+   | ------------+--------------------+--------------------> x
+   |             |                   F'
+   |             |              .-----------.
+   |             |         .----'           '----.
+   |             |    .----'                     '----.
+   +-------------+---'                                 '---
+                 v
 ```
 
 ### Q33
 > [!INDICATION]
-> Par diffraction, le waist vaut $w_0 \approx \lambda_0 f'/(\pi W_0)$. La zone d'intersection (losange) s'étend selon $x$ sur $2w_0/\sin\alpha$ : pourquoi (projection de la largeur du faisceau sur l'axe $x$) ?
+> Évaluer la demi-ouverture du faisceau de deux façons, par la géométrie du cône convergent et par la diffraction au voisinage du foyer.
 
 > [!INDICATION]
-> Application numérique avec $W_0 = 1$ mm et $f' = 16$ cm. Comment diminuer $\delta x$ ?
+> Sur la figure 9, exprimer la distance d'un sommet du losange à l'axe de l'un des faisceaux. Que vaut cette distance en fonction de $w_0$ ?
 
 #### Solution
-$$w_0 \approx \frac{\lambda_0 f'}{\pi W_0} = \frac{514{,}5\cdot 10^{-9} \times 0{,}16}{\pi \times 10^{-3}}$$
+Dans l'approximation des petits angles, le cône convergent a pour demi-ouverture $\varphi\simeq W_0/f'$. Par retour inverse de la lumière, cette ouverture est aussi celle que donne la diffraction à partir du rayon minimal $w_0$, soit, en ordre de grandeur, $\varphi\sim\lambda_0/w_0$. On en déduit
 
-$$\boxed{w_0 \approx 26\ \mu\mathrm{m}}$$
+$$\boxed{w_0\sim\frac{\lambda_0 f'}{W_0}}$$
 
-Résolution spatiale (extension du losange selon $x$) :
+Sur la figure 9, la distance du point $(x,0)$ à chacun des axes des faisceaux est $|x|\sin\alpha$. Aux deux sommets du losange sur $(Ox)$, elle vaut $w_0$ et $|x|=\delta x/2$. Ainsi,
 
-$$\delta x = \frac{2w_0}{\sin\alpha} = \frac{2\times 26\cdot 10^{-6}}{\sin 6{,}0°}$$
+$$\boxed{\delta x=\frac{2w_0}{\sin\alpha}}$$
 
-$$\boxed{\delta x \approx 0{,}50\ \mathrm{mm}}$$
+Pour $W_0=1$ mm et $f'=16$ cm, on estime $w_0\sim 82\ \mu\mathrm{m}$, d'où **$\delta x\sim 1{,}6\ \mathrm{mm}$**.
+
+Le facteur numérique dépend de la définition du rayon. Si l'on précise le modèle en prenant les rayons d'un faisceau gaussien à $1/e^2$ de l'intensité sur l'axe, la demi-ouverture vaut $\lambda_0/(\pi w_0)$. Cette convention donne $w_0\approx 26\ \mu\mathrm{m}$ et $\delta x\approx 0{,}50\ \mathrm{mm}$.
 
 Pour augmenter la résolution (diminuer $\delta x$) : augmenter $\alpha$, ou diminuer $w_0$ ($f'$ plus courte, ou $W_0$ plus grand).
 
 > [!PIEGE]
-> La largeur du faisceau $2w_0$ est mesurée perpendiculairement à l'axe du faisceau, incliné de $\alpha$ par rapport à $(Ox)$ : sa projection selon $x$ vaut $2w_0/\sin\alpha$ (et non $2w_0/\cos\alpha$).
+> La largeur $2w_0$ se mesure perpendiculairement au faisceau. C'est le segment de longueur $\delta x$ qu'il faut projeter sur cette normale pour retrouver $2w_0$.
 
 ### Q34
 > [!INDICATION]
 > Rôle des particules d'ensemencement : ce sont elles qui diffusent la lumière. Que se passe-t-il s'il y en a trop peu, trop ?
 
 #### Solution
-- **Trop faible** : lumière diffusée insuffisante, mesure intermittente (volume de mesure parfois vide de particule).
+- **Trop faible** : les passages de particules sont rares, ce qui rend la mesure intermittente et réduit la lumière diffusée en moyenne.
 - **Trop élevée** : atténuation des faisceaux (extinction), diffusion multiple, superposition des signaux de plusieurs particules dans le volume de mesure (signal brouillé), modification possible de l'écoulement.
 
 ### Q35
@@ -493,25 +571,33 @@ Un **filtre interférentiel passe-bande** (ou un **monochromateur à réseau de 
 
 ### Q36
 > [!INDICATION]
-> Longueur d'onde dans un milieu d'indice $n$ : $\lambda = \lambda_0/n$.
+> Quelle grandeur reste inchangée lors du passage dans le cristal, la fréquence ou la célérité ?
 
 #### Solution
+La fréquence du laser est conservée. Comme la célérité dans le cristal vaut $c/n_{\mathrm{GaP}}$, on obtient
+
 $$\lambda = \frac{\lambda_0}{n_{\mathrm{GaP}}} = \frac{514{,}5\ \mathrm{nm}}{3{,}32}$$
 
 $$\boxed{\lambda \approx 155\ \mathrm{nm}}$$
 
 ### Q37
 > [!INDICATION]
-> Deux rayons réfléchis sur des plans successifs : différence de marche $2\Lambda\sin\theta_B$ ; égale à $\lambda$ dans le milieu (soit $\lambda_0$ exprimée dans le vide). Exprimer $\Lambda = c_S/f_S$ et faire l'AN.
+> Sur la figure 12, projeter le segment vertical qui sépare deux points de réflexion sur les directions des rayons incident et réfléchi. Comment passer de la longueur géométrique au chemin optique ?
 
 #### Solution
-$\Lambda = \dfrac{c_S}{f_S} = \dfrac{4\,130}{40\cdot 10^6} \approx 103\ \mu$m. Condition de Bragg $2\Lambda\sin\theta_B = \lambda$ :
+Sur la figure 12, $\theta_B$ est mesuré par rapport aux plans du réseau. La projection de leur séparation $\Lambda$ sur chacun des deux trajets, à l'aller et au retour, donne un supplément de longueur $\Lambda\sin\theta_B$ pour le rayon réfléchi sur le plan le plus haut. La différence de marche optique à l'ordre 1 est donc
 
-$$\sin\theta_B = \frac{\lambda}{2\Lambda} = \frac{\lambda f_S}{2c_S}$$
+$$2n_{\mathrm{GaP}}\Lambda\sin\theta_B=\lambda_0.$$
 
-$$\theta_B \approx \frac{155\cdot 10^{-9}\times 40\cdot 10^6}{2\times 4\,130} \approx 7{,}5\cdot 10^{-4}\ \mathrm{rad}$$
+Avec $\lambda=\lambda_0/n_{\mathrm{GaP}}$ et $\Lambda=c_S/f_S\approx 103\ \mu\mathrm{m}$, on en déduit
 
-$$\boxed{\theta_B \approx 7{,}5\cdot 10^{-4}\ \mathrm{rad} \approx 0{,}043°}$$
+$$\sin\theta_B=\frac{\lambda}{2\Lambda}=\frac{\lambda f_S}{2c_S}.$$
+
+Ainsi $\theta_B=\arcsin\!\left(\lambda f_S/(2c_S)\right)$. L'argument étant très petit, l'angle en radians est voisin de son sinus.
+
+$$\theta_B \approx \frac{155\cdot 10^{-9} \times 40\cdot 10^6}{2 \times 4\,130} \approx 7{,}5\cdot 10^{-4}\ \mathrm{rad}$$
+
+$$\boxed{\theta_B \approx 7{,}5\cdot 10^{-4}\ \mathrm{rad} \approx 0{,}043^\circ}$$
 
 ### Q38
 > [!INDICATION]
@@ -524,15 +610,21 @@ $$\boxed{f_L' = f_L + f_S}$$
 
 ### Q39
 > [!INDICATION]
-> Conservation de $\vec{p}$ : $\vec{p}_L' = \vec{p}_L + \vec{p}_S$. Comme $f_S \ll f_L$, $\lVert\vec{p}_L\rVert \approx \lVert\vec{p}_L'\rVert = h/\lambda$ ; l'angle entre $\vec{p}_L$ et $\vec{p}_L'$ vaut $2\theta_B$, donc $\lVert\vec{p}_S\rVert = 2(h/\lambda)\sin\theta_B$.
+> Projeter le bilan de quantité de mouvement sur l'axe vertical, orienté vers le bas sur la figure 13.
 
 > [!INDICATION]
-> Identifier $\lVert\vec{p}_S\rVert = h/\Lambda$ pour retrouver $\sin\theta_B = \lambda/(2\Lambda)$.
+> Relier la norme de chaque quantité de mouvement à la longueur d'onde correspondante. Quelle approximation permet de négliger la variation de la norme de celle du photon ?
 
 #### Solution
-$$\frac{h}{\Lambda} = \frac{2h}{\lambda}\sin\theta_B \ \Rightarrow\ \sin\theta_B = \frac{\lambda}{2\Lambda} = \frac{\lambda f_S}{2c_S}$$
+La conservation de la quantité de mouvement s'écrit $\vec p_L'=\vec p_L+\vec p_S$. Comme $f_S\ll f_L$, les normes des quantités de mouvement du photon avant et après absorption sont toutes deux assimilées à $h/\lambda$.
 
-on retrouve l'angle de Bragg de Q37.
+Sur l'axe $z$ descendant de la figure 13, la composante du photon passe de $-(h/\lambda)\sin\theta_B$ à $+(h/\lambda)\sin\theta_B$. La différence est apportée par le phonon, dont la quantité de mouvement est dirigée vers le bas et vaut en norme $h/\Lambda$.
+
+$$\frac{h}{\Lambda} = \frac{2h}{\lambda}\sin\theta_B$$
+
+$$\boxed{\sin\theta_B = \frac{\lambda}{2\Lambda} = \frac{\lambda f_S}{2c_S}}$$
+
+On retrouve l'angle de Bragg de Q37.
 
 > [!METHODE]
 > Analogie photon/phonon : mêmes relations $E = hf$, $p = h/\lambda$ (avec $p = h/\Lambda$ pour le phonon). La conservation de $\vec{p}$ se traduit géométriquement par un triangle isocèle (mêmes normes avant/après), dont la base donne la condition de Bragg.
@@ -544,38 +636,49 @@ on retrouve l'angle de Bragg de Q37.
 #### Solution
 Franges brillantes : $y_p(t) = p\dfrac{\lambda_0}{2\sin\alpha} - \dfrac{\lambda_0 f_S}{2\sin\alpha}t$ : les franges **défilent selon $-\vec{e}_y$** à la vitesse :
 
-$$\boxed{v_{\mathrm{franges}} = \frac{\lambda_0 f_S}{2\sin\alpha} = f_S\Delta y \approx 40\cdot 10^6 \times 2{,}46\cdot 10^{-6} \approx 98{,}5\ \mathrm{m\cdot s^{-1}}}$$
+$$\boxed{v_{\mathrm{franges}} = \frac{\lambda_0 f_S}{2\sin\alpha} = f_S\Delta y \approx 98{,}4\ \mathrm{m\cdot s^{-1}}}$$
 
 ### Q41
 > [!INDICATION]
-> Une particule à $y = v_y t$ voit la phase $\propto (v_y + v_{\mathrm{franges}})t$ : quelle est la fréquence du signal, en fonction de $v_y$ ? Comparez-la à $f_S$.
+> Substituer $y=y_0+v_y t$ dans la phase. Comparer la fréquence du signal à celle que donnerait une particule immobile.
 
 #### Solution
-$$f_d = \frac{v_y + v_{\mathrm{franges}}}{\Delta y} = f_S + \frac{v_y}{\Delta y}$$
+Pour $y(t)=y_0+v_y t$, la phase s'écrit $2\pi y_0/\Delta y+2\pi(f_S+v_y/\Delta y)t$. La fréquence mesurée est positive ou nulle, donc
 
-- particule en sens inverse du défilement ($v_y > 0$) : $f_d > f_S$ ;
-- particule dans le sens du défilement ($v_y < 0$, $\lvert v_y\rvert \ll v_{\mathrm{franges}}$) : $f_d < f_S$.
+$$\boxed{f_d=\left|f_S+\frac{v_y}{\Delta y}\right|}$$
 
-**La comparaison de $f_d$ à $f_S = 40$ MHz donne le signe de $v_y$** : le défilement des franges lève l'indétermination de sens.
+Si $\lvert v_y\rvert<v_{\mathrm{franges}}=f_S\Delta y$, comme pour la vitesse de Q31, le terme entre barres est positif. **Le signe de $f_d-f_S$ est alors celui de $v_y$.**
+
+- Si $f_d>f_S$, la particule va vers les $y$ croissants, à contresens des franges.
+- Si $f_d<f_S$, elle va vers les $y$ décroissants, dans le sens des franges.
+- Si $f_d=f_S$, sa composante $v_y$ est nulle.
+
+Sans borne sur la vitesse, la valeur absolue peut rendre le sens ambigu.
 
 #### Compléments de cours — Partie III (optique ondulatoire et acousto-optique)
 
-**Interférences de deux ondes lumineuses.** Deux ondes de même fréquence, polarisées parallèlement, interfèrent : $\mathcal{E} = \langle E^2\rangle = 2\mathcal{E}_0(1 + \cos(\Delta\vec{k}\cdot\vec{OM}))$ avec $\mathcal{E}_0 = E_0^2/2$ (Q29). Pour deux faisceaux symétriques d'angle $\alpha$ : $\Delta y = \lambda_0/(2\sin\alpha)$ (Q30) ; une particule de vitesse $v_y$ produit un signal Doppler $f_d = v_y/\Delta y$ (Q31). La mesure ne donne que $\lvert v_y\rVert$.
+**Interférences de deux ondes lumineuses.** Les deux ondes cohérentes de même amplitude et de polarisations parallèles du sujet interfèrent : $\mathcal{E} = \langle E^2\rangle = 2\mathcal{E}_0(1 + \cos(\Delta\vec{k}\cdot\vec{OM}))$ avec $\mathcal{E}_0 = E_0^2/2$ (Q29).
 
-**Focalisation et résolution spatiale.** Waist d'un faisceau de rayon $W_0$ focalisé par une lentille de focale $f'$ : $w_0 \approx \lambda_0 f'/(\pi W_0)$ (Q33, diffraction). La zone de mesure (intersection des deux faisceaux) est un losange d'extension $\delta x = 2w_0/\sin\alpha$ selon l'axe des faisceaux (Q33) : résolution d'autant meilleure que $\alpha$ est grand et $w_0$ petit.
+Pour deux faisceaux symétriques d'angle $\alpha$ : $\Delta y = \lambda_0/(2\sin\alpha)$ (Q30) ; une particule de vitesse $v_y$ produit un signal Doppler $f_d = \lvert v_y\rvert/\Delta y$ (Q31). La mesure ne donne que $\lvert v_y\rvert$.
 
-**Cellule de Bragg et sens de l'écoulement.** Réseau acoustique de pas $\Lambda = c_S/f_S$ ; angle de Bragg $2\Lambda\sin\theta_B = \lambda$ (Q37), retrouvé par conservation de $\vec{p}$ avec $p_{\mathrm{phonon}} = h/\Lambda$ (Q39) ; l'absorption d'un phonon décale la fréquence optique de $f_S$ (Q38). Les franges défilent alors à $v_{\mathrm{franges}} = f_S\Delta y$ (Q40), et le signal d'une particule vaut $f_d = f_S + v_y/\Delta y$ : le signe de $f_d - f_S$ donne le sens de parcours (Q41).
+**Focalisation et résolution spatiale.** Le rayon minimal d'un faisceau de rayon incident $W_0$ focalisé par une lentille de focale $f'$ est de l'ordre de $\lambda_0 f'/W_0$ (Q33, diffraction).
+
+La zone de mesure (intersection des deux faisceaux) est un losange d'extension $\delta x = 2w_0/\sin\alpha$ selon la bissectrice $(Ox)$ des axes des faisceaux (Q33) : résolution d'autant meilleure que $\alpha$ est grand et $w_0$ petit.
+
+**Cellule de Bragg et sens de l'écoulement.** Réseau acoustique de pas $\Lambda = c_S/f_S$ ; angle de Bragg $2\Lambda\sin\theta_B = \lambda$ (Q37), retrouvé par conservation de $\vec{p}$ avec $p_{\mathrm{phonon}} = h/\Lambda$ (Q39) ; l'absorption d'un phonon décale la fréquence optique de $f_S$ (Q38).
+
+Les franges défilent alors à $v_{\mathrm{franges}} = f_S\Delta y$ (Q40), et la fréquence du signal vaut $f_d = \lvert f_S + v_y/\Delta y\rvert$. Si $\lvert v_y\rvert < v_{\mathrm{franges}}$, le signe de $f_d - f_S$ donne le sens de parcours (Q41).
 
 ## Bilan
 
 **Méthodes à retenir** :
 
-- Unité d'une constante empirique par analyse dimensionnelle (Q1) ; traînée en $U^2$ à grand $Re$ (Q2) ; moment d'une force et équilibre d'un solide pivotant (Q3–Q4) ; couple de forces et torseur de moment pur (Q8) ; vitesse relative d'une coupelle en rotation et couple moteur décroissant (Q9) ; frottement sec et vitesse de démarrage (Q10) ; lecture de $\Gamma = 0$ pour la distance d'étalonnage (Q11) ; mesure de couple par induction ($P = U^2/2R = \Gamma\omega$) (Q12).
-- Premier principe en régime permanent : $R_fI^2 = h\theta_f S_{\mathrm{lat}}$ → loi de King (Q14) ; lien pente d'étalonnage et incertitude (Q17) ; ordres de grandeur (laplacien $\sim u/d^2$, flottaison = poids du fluide déplacé, gaz parfait $\rho \propto 1/T$) pour la convection naturelle (Q18–Q22) ; bilan sur une tranche, loi de Fourier, équation $\theta_f'' - K_1\theta_f = K_2$ et profil en cosinus hyperbolique (Q23–Q27).
-- Interférences de deux ondes polarisées parallèlement, interfrange $\Delta y = \lambda_0/(2\sin\alpha)$, fréquence Doppler $f_d = v_y/\Delta y$ (Q29–Q31) ; diffraction et waist $w_0 \approx \lambda_0 f'/(\pi W_0)$, résolution $\delta x = 2w_0/\sin\alpha$ (Q32–Q33) ; Bragg acousto-optique $f_L' = f_L + f_S$, $\sin\theta_B = \lambda f_S/(2c_S)$, franges défilantes et levée du signe de $v_y$ (Q36–Q41).
+- Unité d'une constante empirique par analyse dimensionnelle (Q1) ; traînée en $U^2$ à grand $Re$ (Q2) ; moment d'une force et équilibre d'un solide pivotant (Q3–Q4) ; distinction entre couple de forces et moment axial (Q8) ; vitesse relative d'une coupelle en rotation et couple moteur décroissant (Q9) ; frottement sec et vitesse de démarrage (Q10) ; lecture de $\Gamma = 0$ pour la distance d'étalonnage (Q11) ; mesure de couple par induction ($P = U_m^2/(2R) = \Gamma_{\mathrm{res}}\omega$) (Q12).
+- Premier principe en régime permanent : $R_fI^2 = h\theta_f S_{\mathrm{lat}}$ → loi de King (Q14) ; lien pente d'étalonnage et incertitude (Q17) ; ordres de grandeur (laplacien $\sim u/d^2$, flottaison = poids propre + poussée d'Archimède, gaz parfait $\rho \propto 1/T$) pour la convection naturelle (Q18–Q22) ; bilan sur une tranche, loi de Fourier, équation $\theta_f'' - K_1\theta_f = K_2$ et profil en cosinus hyperbolique (Q23–Q27).
+- Interférences de deux ondes cohérentes polarisées parallèlement, interfrange $\Delta y = \lambda_0/(2\sin\alpha)$, fréquence Doppler $f_d = \lvert v_y\rvert/\Delta y$ (Q29–Q31) ; diffraction et rayon minimal $w_0$ de l'ordre de $\lambda_0 f'/W_0$, résolution $\delta x = 2w_0/\sin\alpha$ (Q32–Q33).
+
+  Bragg acousto-optique $f_L' = f_L + f_S$, $\sin\theta_B = \lambda f_S/(2c_S)$, détermination du signe de $v_y$ quand les franges défilent plus vite que la particule (Q36–Q41).
 
 **Pré-requis à revoir** : moments et équilibre du solide, nombre de Reynolds et traînée, induction (loi de Faraday) et puissance en régime sinusoïdal, premier principe et transferts thermiques (conduction, convection), gaz parfait et poussée d'Archimède, ordres de grandeur et laplacien, interférences lumineuses, diffraction, réseaux et conservation de l'énergie/quantité de mouvement.
 
 **Questions classiques transposables** : Q4 (équilibre d'un pendule soumis à une force en $U^2$), Q12 (mesure électrique d'un couple), Q14–Q16 (loi de King et étalonnage), Q20–Q22 (ordres de grandeur en mécanique des fluides), Q25–Q27 (équation de la chaleur 1D), Q29–Q31 (interfrange et Doppler), Q37–Q41 (réseau de Bragg et défilement de franges).
-
-**Limites** : les questions appuyées sur des figures images non OCRisées (figures 2, 4, 7, 9, 10, document 3) ont été traitées par la méthode et les réponses déduites du texte ou des formules ; la seule valeur chiffrée issue d'une lecture de courbe est $\ell_0 \approx 3{,}0$ m (Q11), signalée dans la revue.
