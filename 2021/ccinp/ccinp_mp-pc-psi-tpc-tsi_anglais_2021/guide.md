@@ -4,126 +4,166 @@
 
 **Rédaction** · mistral-large-4 High · vitesse non renseignée
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-Épreuve de langue vivante A — anglais (code LVA6AN), session 2021 du concours CCINP, épreuve commune aux filières MP, PC, PSI, TSI et TPC, mutualisée avec E3A-Polytitech. Durée : 3 heures ; l'usage de toute machine (calculatrice, traductrice, etc.) est strictement interdit. Le candidat doit écrire le mot FIN à la fin de sa composition et soigner clarté, précision et concision.
+Épreuve de langue vivante A — anglais (code LVA6AN), session 2021 du concours CCINP, épreuve commune aux filières MP, PC, PSI, TSI et TPC, mutualisée avec E3A-Polytech. Durée : 3 heures ; l'usage de toute machine (calculatrice, traductrice, etc.) est strictement interdit. Le candidat doit écrire le mot FIN à la fin de sa composition et soigner clarté, précision et concision.
 
-**Consignes de l'épreuve** : rédiger en anglais, et en 400 mots, une synthèse des documents proposés, qui devra obligatoirement comporter un titre ; indiquer impérativement le nombre total de mots utilisés (titre inclus) et placer un trait vertical tous les vingt mots pour en faciliter la vérification ; des points de pénalité sont soustraits hors tolérance de ± 10 %. Dans l'introduction, n'indiquer que la source et la date de chaque document ; dans le corps, désigner les documents par « doc. 1 », « doc. 2 », etc. Les quatre documents sont d'égale importance.
+**Consignes de l'épreuve** : rédiger en anglais, et en 400 mots, une synthèse des documents proposés, qui devra obligatoirement comporter un titre ; indiquer impérativement le nombre total de mots utilisés (titre inclus) et placer un trait vertical tous les vingt mots pour en faciliter la vérification ; des points de pénalité sont soustraits hors tolérance de ± 10 %. Dans l'introduction, limiter la présentation de chaque document à sa source et à sa date. Dans le corps, on peut désigner les documents par « doc. 1 », « doc. 2 », etc. Les quatre documents sont d'égale importance.
 
 **Enjeu commun du dossier** : le télétravail (telecommuting, remote work) — promesses (bonheur des salariés, flexibilité, productivité, économies) et limites (isolement, brouillage entre vie professionnelle et vie privée, contrôle des employeurs sur le domicile, articulation avec la garde d'enfants), dans un contexte marqué par la pandémie de COVID-19 (doc. 3).
 
-**Rappel de méthode — la synthèse de textes en langue** : aucune appréciation personnelle ni connaissance extérieure au dossier ; chaque document cité au moins une fois (par « doc. n » dans le corps) ; les documents sont confrontés, pas juxtaposés ; l'introduction annonce la problématique et le plan ; la conclusion répond à la problématique. **Rappel de décompte** : un mot est une suite de lettres ou de chiffres ; l'apostrophe coupe (« don't » compte pour deux mots — rédiger sans contractions rend le décompte sûr) ; le trait d'union ne coupe pas (« work-at-home » = 1 mot) ; un nombre ou une date compte pour un mot ; le titre compte dans le total.
+**Rappel de méthode — la synthèse de documents en langue**. Confronter les quatre documents autour d'une problématique annoncée dans l'introduction, à laquelle répond la conclusion. Écarter toute appréciation personnelle et toute connaissance extérieure au dossier. Le plan proposé ici est une possibilité.
 
-**Difficulté et gestion du temps** : sur 3 h, prévoir environ 30-40 minutes pour lire les quatre textes, dégager la problématique et le plan, puis 60-90 minutes pour rédiger la synthèse, et garder 15 minutes pour relire le décompte des mots (les pénalités sont automatiques hors ± 10 %) et recopier proprement avec les traits verticaux.
+**Décompte retenu dans cette copie**. L'énoncé impose d'inclure le titre, sans préciser le traitement des dates et des noms de domaine. Chaque élément séparé par une espace compte ici pour un mot, hors ponctuation et repères. Ainsi, « August 6, 2007 » compte pour trois mots, « politicalcartoons.com » pour un et « doc. 1 » pour deux.
 
-**Limite de la source** : le document 4 est un dessin de presse (cartoon) dont l'image n'a pas été extraite en texte ; seules la légende et l'adresse sont connues (Dave Granlund, « Work-at-home-dad », politicalcartoons.com, 17 juin 2009). On s'appuie sur le titre et le contexte, sans inventer de détails visuels.
+**Difficulté et gestion du temps** : sur 3 h, prévoir environ 30-40 minutes pour étudier les trois articles et le dessin, dégager la problématique et le plan, puis 60-90 minutes pour rédiger la synthèse, et garder 15 minutes pour relire le décompte des mots (les pénalités sont automatiques hors ± 10 %) et recopier proprement avec les traits verticaux.
 
 ## Analyse du dossier
 
 ### Document 1 — Jim Lanzalotto, « Telecommuting: The Secret to Employer Happiness », Computerworld, 6 août 2007
 > [!INDICATION]
-> Repérer la thèse (le télétravail rend les employés heureux sans coûter cher) et les arguments chiffrés (27 millions, 40 %, 31 %).
+> Quel intérêt un employeur peut-il trouver au télétravail ? Repérer ce que mesurent les trois chiffres donnés pour 2007.
 
 > [!INDICATION]
-> Noter les précautions de l'auteur : le télétravail n'est « ni une garde d'enfants ni des vacances », et les modalités varient selon les entreprises.
+> Distinguer le lieu de travail, le nombre de jours concernés et les usages du télétravail que l'auteur exclut.
 
 #### Solution
-Article de presse informatique à visée managériale. Thèse : un programme de télétravail « fort et flexible » augmente le bonheur des salariés sans augmenter les budgets (donc sans hausses ni primes) ; il améliore l'équilibre vie professionnelle / vie privée (work/life balance) et la productivité, le temps de trajet devenant du temps de travail. Chiffres : 27 millions d'Américains travaillent depuis chez eux, près de 40 % des entreprises ont une politique de travail à distance (étude 2007) et 31 % jugent très probable une augmentation. Rappel historique : Shamir et Salomon (1985), Gordon et Kelly (1986), 17,3 millions de participants en 1986. Précautions : le télétravail n'est pas un substitut de garde d'enfants (day care) ni du temps libre ; il varie d'une entreprise à l'autre (semaine complète ou seulement un à deux jours). Ton : optimiste, pratique. Notions-clés : happiness, productivity, work/life balance, rétention des talents (top talent).
+Article de presse informatique à visée managériale. Selon Lanzalotto, un programme de télétravail souple peut accroître la satisfaction des salariés sans augmenter les budgets et aider l'entreprise à attirer les meilleurs candidats. Il peut améliorer l'équilibre entre vie professionnelle et vie privée (*work/life balance*) et la productivité. Certains salariés consacrent au travail le temps gagné sur leurs trajets.
+
+En 2007, jusqu'à 27 millions d'Américains travaillent depuis chez eux. Près de 40 % des entreprises ont une politique de travail à distance et 31 % jugent très probable une progression du télétravail dans les deux années à venir. Le texte rappelle les travaux de Shamir et Salomon (1985), puis de Gordon et Kelly (1986). Dès 1986, 17,3 millions d'Américains participaient à des programmes de télétravail.
+
+Le télétravail peut s'exercer hors du domicile et varier d'une entreprise à l'autre (semaine complète ou seulement un à deux jours). Il ne remplace ni un mode de garde ni des congés. Le ton est optimiste et pratique.
 
 ### Document 2 — Zara Abrams, « The Future of Remote Work », American Psychological Association, 1er octobre 2019
 > [!INDICATION]
-> Repérer le double mouvement de l'article : chiffres et bénéfices d'un côté, débats et drawbacks de l'autre (isolement, brouillage des frontières).
+> Distinguer les bénéfices attendus, les résultats des études et les questions qui restent en débat.
 
 > [!INDICATION]
-> Noter quelles professions se prêtent le mieux au télétravail (knowledge workers) et ce que dit Timothy Golden sur la concentration et l'open space.
+> Pour quelles raisons les professions citées se prêtent-elles au télétravail ? Que dit Timothy Golden des interruptions dans un bureau partagé ?
 
 #### Solution
-Article de vulgarisation scientifique (APA). Entre 2005 et 2015, le nombre de télétravailleurs américains a crû de 115 % (profil : plus âgés, plus diplômés, temps plein, non syndiqués). Bénéfices : l'employeur recrute des talents géographiquement distribués et réduit ses frais généraux (overhead expenses) ; le salarié gagne en flexibilité, économise du temps, des frais de transport et une partie des frais de garde d'enfants. Mais productivité, créativité et morale restent débattues, faute d'opportunités d'échanger et de networker avec les collègues. Professions adaptées : travailleurs du savoir (programmeurs) et tâches mesurables (assureurs, opérateurs de call centers) — Ravi Gajendran ; les tâches exigeant concentration exigent du calme, difficile en open space — Timothy Golden. Revue de 2015 (Golden et collègues) : satisfaction, performance et engagement accrus, moins de stress et d'épuisement ; drawbacks : isolement social et professionnel, moins de partage d'informations, brouillage des frontières vie pro / vie perso — les obligations professionnelles débordent au-delà de la journée de travail traditionnelle et empêchent de vraiment déconnecter. Ton : mesuré, expert. Notions-clés : remote work, équipes distribuées, work-family boundaries, job satisfaction.
+Article de vulgarisation scientifique (APA). Entre 2005 et 2015, le nombre de salariés américains qui télétravaillent a crû de 115 %. Ces salariés sont en général plus âgés, plus diplômés, à temps plein et non syndiqués. L'employeur peut recruter au-delà de sa région et réduire ses frais généraux (*overhead expenses*). Le salarié gagne en flexibilité, économise du temps, des frais de transport et une partie des frais de garde d'enfants. Les effets sur la productivité, la créativité et le moral restent débattus, car les occasions d'échanger avec ses collègues et de nouer des contacts se raréfient.
+
+Ravi Gajendran distingue les métiers dont les tâches se font sur ordinateur, comme la programmation, de ceux où la productivité se mesure facilement, comme le traitement des sinistres ou le travail en centre d'appels. Timothy Golden souligne que les interruptions dans un bureau partagé peuvent gêner la concentration. Au sein d'un même métier, certaines tâches se prêtent mieux au travail en présence des collègues.
+
+La revue de 2015 de Golden et de ses collègues relève une hausse de la satisfaction, des performances et de l'engagement, ainsi qu'une tendance à la baisse du stress et de l'épuisement. Les inconvénients comprennent l'isolement social et professionnel, un moindre partage des informations et le brouillage des frontières entre vie professionnelle et vie privée. Les obligations familiales peuvent interrompre le travail. Plus souvent, les obligations professionnelles empiètent sur la vie de famille et empêchent de vraiment déconnecter. Ton mesuré, appuyé sur les recherches citées.
 
 ### Document 3 — Meagan Baskin, « COVID-19 and Telecommuting: Not The Revolution We Were Hoping For », International Business Times, 12 août 2020
 > [!INDICATION]
-> Repérer la thèse nuancée : la pandémie a forcé le télétravail, mais ce n'est pas la « révolution » espérée ; quelles en sont les raisons ?
+> Comparer les espoirs suscités par le début de la pandémie au bilan que dresse l'autrice en août 2020.
 
 > [!INDICATION]
-> Repérer le « dark side » : le contrôle organisationnel qui s'infiltre dans le domicile (tenue, temps au bureau, fond d'écran, zone « sans distraction ») et la question de la garde d'enfants pendant les fermetures d'écoles.
+> Relever les verbes qui distinguent les mesures déjà prises des formes de contrôle envisagées. Que change la fermeture des écoles pour les parents ?
 
 #### Solution
-Article d'analyse (IBT, août 2020). Au début de la pandémie, transition forcée vers le télétravail et flot de commentaires médiatiques sur une possible révolution du travail (flexibilité, équilibre vie pro / vie perso enfin accessibles). Thèse : ce n'est pas tout à fait la révolution espérée. Beaucoup d'organisations « regagnent le contrôle (et le profit) » par des politiques de télétravail strictes : contrôle légal identique à celui exercé au bureau (tenue, présence, durée au poste, esthétique du fond d'écran en visioconférence, zone « sans distraction » exigée, télétravail « pas un substitut de la garde d'enfants »). Pendant la pandémie, exiger une séparation totale entre travail et vie familiale est « déraisonnable » (écoles et crèches fermées, parents confinés, conjoint parfois en télétravail aussi). Pourtant, être trop contrôlant annule les avantages documentés du télétravail (morale, engagement, productivité, rétention, attractivité) car la flexibilité est précisément ce qui les rend possibles ; les intrusions inévitables de la vie familiale augmentent le stress des deux côtés. Ton : critique, informé juridiquement. Notions-clés : organizational control, infiltration dans le domicile, télétravail et parentalité, flexibilité.
+Article d'analyse (IBT, août 2020). Au début de la pandémie, le passage forcé au télétravail suscite l'espoir d'un meilleur équilibre entre travail et vie privée. L'autrice juge le bilan encore provisoire. Beaucoup d'organisations tentent de reprendre le contrôle et de restaurer leurs profits par des règles strictes. Baskin envisage des exigences qui pourraient porter sur l'aménagement du bureau à domicile, la tenue, les personnes présentes ou le temps passé au poste.
+
+D'après l'article, un accord de télétravail ou une fiche de poste peut encadrer le travail à domicile. Des précautions se justifient pour la sécurité du poste et la protection des données. Les demandes de limiter les distractions sonores et visuelles à l'arrière-plan des visioconférences posent un autre problème. Les employeurs peuvent rappeler que le télétravail ne remplace pas un mode de garde. Exiger une séparation totale entre travail et vie familiale devient cependant déraisonnable lorsque les écoles et les crèches ferment, parfois avec deux parents en télétravail.
+
+Une rigidité excessive risque de compromettre les bénéfices liés à la flexibilité, dont le moral, l'engagement, la productivité, la fidélisation et l'attractivité. Les exigences irréalistes réduisent l'autonomie et accroissent le stress. Le ton est critique, avec une distinction entre ce qu'un employeur peut exiger et ce qu'il a intérêt à faire.
 
 ### Document 4 — Dave Granlund, « Work-at-home-dad », politicalcartoons.com, 17 juin 2009
 > [!INDICATION]
-> L'image du cartoon n'est pas lisible dans la source textuelle : que peut-on dire du document à partir de son seul titre, de sa légende et de sa date ?
+> Dans quelle pièce le père se trouve-t-il ? Repérer les objets qui évoquent son emploi et ceux qui relèvent des tâches domestiques.
 
 > [!INDICATION]
-> Ne rien inventer sur le dessin : quel rôle ce document joue-t-il dans un dossier sur le télétravail, d'après son titre (« Work-at-home-dad ») et sa date (2009, bien avant la pandémie) ?
+> Observer la place des enfants et du chien. Que produirait une demande de calme pendant une visioconférence dans cette scène de 2009 ?
 
 #### Solution
-Dessin de presse humoristique publié le 17 juin 2009 sur politicalcartoons.com (Dave Granlund), titré « Work-at-home-dad » : le titre désigne un père travaillant à la maison. Limite de la source : l'image n'a pas été extraite en texte ; on ne décrit aucun détail visuel. Rôle dans le dossier : témoignage précoce (douze ans avant le COVID-19) et décalé — la figure satirique du « work-at-home dad » annonce, sur le ton de l'humour de presse, les questions de frontière entre vie pro et vie perso et de garde d'enfants que développent les docs 2 et 3. En synthèse, on le cite par son titre, son auteur, son site et sa date, comme illustration ancienne et humoristique du parent télétravailleur. Notions-clés : ton satirique, télétravail et parentalité, regard de la société sur le père au foyer.
+Dans la cuisine, un père en tablier tient un bébé et passe l'aspirateur. Un ordinateur ouvert sur ses courriels tient en équilibre sur son bras. Le père coince un téléphone entre son oreille et son épaule. Un autre enfant chevauche l'aspirateur et un chien s'accroche à la pantoufle du père.
+
+Le comique tient à l'accumulation de tâches simultanées. Le père a les deux mains occupées alors même qu'il est joignable par téléphone et par courriel. La scène donne corps à la réserve du doc. 1 sur la garde d'enfants. Elle montre la vie familiale qui fait irruption dans le travail, alors que les études du doc. 2 observent plus souvent le débordement inverse. Dès 2009, plus de dix ans avant l'article du doc. 3, le dessin permet de mesurer combien il serait difficile de tenir enfants et animaux hors du champ de la caméra.
 
 ## Problématique
 > [!INDICATION]
 > Quelles tensions le dossier fait-il apparaître entre les promesses du télétravail et ses risques réels ?
 
 > [!INDICATION]
-> Formuler une question qui couvre à la fois les bénéfices (docs 1-2), les limites (doc. 2), le contrôle sur le domicile (doc. 3) et la figure du parent au foyer (doc. 4).
+> Formuler une question qui couvre à la fois les bénéfices (docs 1-2), les limites (doc. 2), le contrôle sur le domicile (doc. 3) et la figure du parent en télétravail (doc. 4).
 
 #### Solution
-**Problématique retenue** : « Does remote work bring real progress or only new forms of control? » — le progrès promis (bonheur, flexibilité, productivité, docs 1-2) est interrogé par les risques (isolement, brouillage des frontières, doc. 2) et par le contrôle des employeurs sur le domicile (doc. 3), tandis que le doc. 4 rappelle, sur le ton humoristique, la figure du parent télétravailleur. **Variante acceptable** : « To what extent has telecommuting improved working conditions without creating new forms of control over employees and their homes? »
+**Problématique retenue** : « Does remote work bring real progress or only new forms of control? » — le progrès promis (bonheur, flexibilité, productivité, docs 1-2) est interrogé par les risques (isolement, brouillage des frontières, doc. 2) et par le contrôle des employeurs sur le domicile (doc. 3), tandis que le doc. 4 montre avec humour le cumul des tâches du parent en télétravail. **Variante acceptable** : « To what extent has telecommuting improved working conditions without creating new forms of control over employees and their homes? »
 
 ## Plan détaillé
 
-Tableau de confrontation (qui dit quoi sur chaque question) :
+Le croisement des documents fait apparaître trois questions.
 
-| Question | doc. 1 | doc. 2 | doc. 3 | doc. 4 |
-|---|---|---|---|---|
-| Quels bénéfices ? | bonheur, productivité, équilibre vie pro / perso, économies pour l'employeur | +115 % en dix ans, talents distribués, frais généraux réduits, satisfaction, moins de stress | avantages documentés : morale, engagement, productivité, rétention, attractivité | — |
-| Quelles limites ? | le télétravail n'est pas une garde d'enfants | isolement, brouillage des frontières, débordement horaire, productivité débattue | contrôle strict sur le domicile, règles « déraisonnables » pendant la pandémie | — |
-| Quel rôle du doc. 4 ? | — | — | — | annonce satirique (2009) du parent télétravailleur |
-| Quel bilan ? | « standard procedure », ~40 % des entreprises | débats ouverts sur productivité et morale | pas la « révolution » espérée ; la flexibilité est la condition des bénéfices | écho des débats de 2020 |
+- **À qui profite le temps gagné ?** Le doc. 1 insiste sur la productivité et le doc. 2 sur les gains de temps et d'argent pour les salariés. Le doc. 3 rappelle que la souplesse attire et fidélise les salariés.
+- **Où finit la journée de travail ?** Le temps de trajet peut devenir du temps travaillé (doc. 1). Le travail empiète alors sur la vie familiale (doc. 2). Le dessin montre aussi l'interférence inverse (doc. 4).
+- **Que peut exiger l'employeur à domicile ?** La mise en garde du doc. 1 sur la garde d'enfants prend un autre sens lorsque les écoles ferment (doc. 3). Les enfants et le chien du doc. 4 donnent une idée des distractions que certains employeurs demandent de limiter.
 
-Ce plan en trois parties évite le plan chronologique (2007 → 2020) et le plan thématique par document : il fait dialoguer les textes autour d'une tension (promesses contre contrôle).
+Ce plan en trois parties fait dialoguer les documents autour de la promesse de flexibilité et du risque de contrôle.
 
 ### Partie I — Les promesses du télétravail (docs 1 et 2)
 > [!INDICATION]
 > Quels chiffres et quels bénéfices chaque document met-il en avant ? Quels mots-clés anglais (happiness, work/life balance, productivity) ?
 
 > [!INDICATION]
-> Citer les deux documents et chiffrer (27 millions, 40 %, +115 %) ; ne pas oublier la précaution de doc. 1 (pas une garde d'enfants).
+> Distinguer les effectifs et les pourcentages. Les données des deux articles portent-elles sur la même population et sur la même période ?
 
 #### Solution
-- **I.1 — Doc. 1, la promesse managériale** : télétravail « fort et flexible » = bonheur des salariés sans hausse de budget ; équilibre vie pro / vie perso ; productivité (le trajet devient du temps de travail) ; 27 millions d'Américains, ~40 % des entreprises équipées ; précaution : ce n'est ni une garde d'enfants ni des vacances.
-- **I.2 — Doc. 2, la confirmation chiffrée et scientifique** : +115 % entre 2005 et 2015 ; bénéfices réciproques (talents distribués et frais généraux pour l'employeur ; temps, transport, garde d'enfants pour le salarié) ; revue 2015 : satisfaction, performance, engagement, moins de stress ; métiers adaptés (programmeurs, call centers, tâches mesurables).
-- *Transition* : ces bénéfices supposent la confiance ; or doc. 2 nuance déjà le tableau.
+- **I.1 — Doc. 1, la promesse managériale**. Satisfaire les salariés sans hausse de budget et améliorer la productivité. En 2007, jusqu'à 27 millions d'Américains travaillent à domicile et près de 40 % des entreprises ont une politique de télétravail.
+- **I.2 — Doc. 2, la progression et les bénéfices**. Le nombre de salariés américains qui télétravaillent augmente de 115 % entre 2005 et 2015. L'entreprise élargit son recrutement et réduit ses frais généraux. Les salariés économisent du temps et réduisent certains frais. Rapprocher les résultats de la revue de 2015 de la promesse du doc. 1, puis distinguer les tâches réalisables sur ordinateur et celles dont le résultat se mesure facilement.
+- *Transition* — À qui revient le temps gagné sur les trajets ?
 
-Rédaction type (en anglais) : « Doc. 1 presents telecommuting as a cheap way to increase happiness without raising salaries, and it improves the balance between work and private life while boosting productivity. Some twenty-seven million Americans work from home and forty percent of companies now offer remote work policies. Doc. 2 confirms the trend: between 2005 and 2015, remote work grew by one hundred and fifteen percent, and studies report higher satisfaction, performance and commitment, plus lower stress. »
-
-### Partie II — Les limites et le risque de contrôle (docs 2, 3 et 4)
+### Partie II — Les interférences entre vie privée et travail (docs 1, 2 et 4)
 > [!INDICATION]
-> Quels drawbacks doc. 2 énumère-t-il (isolement, brouillage des frontières, débordement au-delà des horaires) ?
+> Comparer le temps gagné sur le trajet dans le doc. 1 et la durée effective de la journée de travail dans le doc. 2.
 
 > [!INDICATION]
-> Quel « dark side » doc. 3 dénonce-t-il, et pourquoi la flexibilité est-elle « ce qui rend les avantages possibles » ?
+> Quels autres inconvénients (*drawbacks*) le doc. 2 relève-t-il ?
 
 > [!INDICATION]
-> Comment citer doc. 4 sans décrire une image que la source textuelle ne donne pas ?
+> Dans quel sens s'effectue le débordement dans le dessin ? Le comparer au sens le plus fréquent d'après les études du doc. 2.
 
 #### Solution
-- **II.1 — Doc. 2, les drawbacks** : isolement social et professionnel, moins d'échanges informels, brouillage des frontières vie pro / vie perso ; les obligations professionnelles débordent au-delà de la journée de travail ; productivité, créativité et morale débattues (moins de networking).
-- **II.2 — Doc. 3, le contrôle sur le domicile** : pendant la pandémie, politiques strictes (tenue, temps au poste, fond d'écran, zone « sans distraction ») ; contrôle légal identique à celui du bureau ; télétravail « pas un substitut de la garde d'enfants », exigence déraisonnable écoles fermées ; un contrôle excessif annule les bénéfices et augmente le stress.
-- **II.3 — Doc. 4, l'illustration satirique** : cartoon de 2009, « work-at-home-dad » ; on cite le titre, l'auteur, le site et la date, on ne décrit pas le dessin (image non lisible dans la source) ; le document annonce les débats sur la parentalité et le télétravail.
+- **II.1 — Docs 1 et 2, le temps de travail**. Le temps gagné sur le trajet peut servir à travailler davantage. La difficulté à déconnecter nuance le gain de productivité avancé par le doc. 1.
+- **II.2 — Doc. 2, l'isolement**. La raréfaction des échanges informels freine le partage d'informations et peut isoler les salariés.
+- **II.3 — Docs 4 et 1, l'illustration satirique**. Le père doit simultanément rester joignable, s'occuper de ses enfants et faire le ménage. Le comique de l'accumulation éclaire la réserve du doc. 1 sur la garde d'enfants.
 
-Rédaction type (en anglais) : « Yet doc. 2 tempers this optimism: morale and productivity stay debated, since home work offers fewer chances to exchange with colleagues, and boundaries blur between work and family. Doc. 3 denounces a darker side: during the pandemic, firms imposed strict rules on home workers, controlling dress, desk time and even presence at home, although telecommuting is no substitute for child care when schools close. »
-
-### Partie III — Vers quelle conciliation ? (conclusion problématisée)
+### Partie III — Les limites du contrôle à domicile (docs 3 et 4)
 > [!INDICATION]
-> La conclusion doit-elle trancher pour ou contre le télétravail ? Quelles conditions doc. 3 pose-t-il pour que le télétravail reste un progrès (flexibilité, confiance) ?
+> Que deviennent les exigences de l'employeur quand les écoles ferment ? Reprendre un détail du dessin pour éclairer la question des visioconférences.
+
+> [!INDICATION]
+> Distinguer ce qui peut justifier certaines règles des effets d'un contrôle excessif. Comment répondre alors à la problématique ?
 
 #### Solution
-- **III.1 — Le constat** : doc. 3 juge que le télétravail pandémique n'a pas été « la révolution espérée » ; doc. 4 (2009) en donnait déjà une version satirique, celle du parent au foyer.
-- **III.2 — La condition** : doc. 3 insiste — la flexibilité est ce qui rend possibles morale, productivité et rétention ; des règles trop rigides ne font qu'augmenter le stress et les intrusions réciproques.
-- **III.3 — L'ouverture** : le télétravail est un progrès réel s'il reste flexible et respectueux de la vie privée ; sinon, c'est une nouvelle forme de contrôle. L'avenir du travail dépend moins de la technologie que de la confiance accordée aux salariés.
+- **III.1 — Le constat**. En août 2020, les espoirs suscités par le passage massif au télétravail restent en partie déçus. Les enfants et le chien du dessin de 2009 illustrent la difficulté de garantir un espace sans distractions.
+- **III.2 — La condition**. Le doc. 3 admet l'intérêt de protéger les dossiers confidentiels et envisage le risque de prescriptions intrusives au domicile. La souplesse favorise le recrutement et la fidélisation. Des règles trop rigides réduisent l'autonomie et accroissent le stress.
+- **Conclusion**. Le télétravail peut faciliter la conciliation entre travail et vie privée si les salariés gardent la maîtrise de leur organisation.
 
-Rédaction type (en anglais) : « Remote work thus appears as real progress only if it stays flexible and respectful of private life, and as a new form of control otherwise. A balance between employer needs and employee autonomy therefore seems the key to a successful remote work policy based on truly mutual and lasting trust. »
+## Rédaction de la synthèse
+> [!INDICATION]
+> Compter à partir du premier mot du titre. Introduire la question dans le premier paragraphe et réserver les renvois numérotés au développement.
+
+#### Solution
+
+**Working from Home: Promises, Limits and New Forms of Control**
+
+The four documents from Computerworld (August 6, 2007), the American | Psychological Association (October 1, 2019), the International Business Times (August 12, 2020) and politicalcartoons.com (June 17, 2009) highlight a tension | between flexibility at work and privacy at home. Does remote work bring real progress or only new forms of control? |
+
+* * *
+
+Doc. 1 presents telecommuting as a way to make employees happier without raising salaries. In 2007, up to 27 million | Americans worked from home and nearly 40 percent of companies had remote work policies. Doc. 2 confirms the trend. Between | 2005 and 2015, the number of American employees who telecommuted rose by 115 percent. Firms can hire talent anywhere and | cut overhead costs, while employees save time and spend less on transport and childcare. Doc. 2 cites a 2015 review | reporting greater job satisfaction, better performance, stronger commitment and less stress. Some jobs lend themselves particularly well to telecommuting. Programmers | can work on laptops, while employers can easily measure the productivity of call center staff.
+
+* * *
+
+Yet what doc. 1 sees | as a productivity gain may come at a cost. Some employees work during the time they would otherwise spend commuting. | Doc. 2 shows how professional duties can spill beyond office hours, making it hard to switch off. Fewer opportunities to | share information with colleagues can also leave workers isolated. Conversely, family demands can interrupt work. In the cartoon (doc. 4), | a father juggles a laptop, a phone and a baby while vacuuming the kitchen floor. A second child rides the | vacuum cleaner. The scene illustrates why doc. 1 insists that telecommuting is no substitute for childcare.
+
+* * *
+
+According to doc. 3, | the sudden shift to remote work during the pandemic initially fell short of expectations. With schools and daycare centers closed, | parents could hardly guarantee the quiet workspace many employers demanded. The children and dog in the 2009 cartoon illustrate what | employers might ask parents to keep off camera during video calls. Rules protecting confidential files may be justified, but employers | could dictate what workers wear or who may be at home. Doc. 3 warns that excessive control undermines the benefits | of telecommuting. Flexibility helps firms attract and retain staff, whereas rigid rules can deprive employees of autonomy and increase stress. |
+
+* * *
+
+Remote work can therefore help reconcile work and family life only if employees retain control over how they organize both. |
+
+*(400 mots)*
+
+FIN
 
 ## Pièges à éviter
 > [!PIEGE]
@@ -133,16 +173,16 @@ Rédaction type (en anglais) : « Remote work thus appears as real progress only
 > Ne pas donner son avis personnel ni mobiliser de connaissances extérieures au dossier (aucune statistique autre que celles des textes, aucun exemple inventé).
 
 > [!PIEGE]
-> Ne pas inventer le contenu du cartoon (doc. 4) : l'image n'est pas lisible dans la source textuelle ; on s'appuie sur le titre, l'auteur, le site et la date uniquement.
+> Distinguer ce que montre le dessin de ce qu'il permet de comprendre. Le père utilise un téléphone et un ordinateur. La visioconférence est un exemple du doc. 3, à rapprocher du dessin sans l'y situer.
 
 > [!PIEGE]
-> Attention au décompte : titre inclus, tolérance ± 10 % autour de 400 mots (soit 360 à 440 mots) ; poser un trait vertical tous les 20 mots et annoncer le total en dernière ligne. En anglais, l'apostrophe coupe le mot en deux (« don't » = 2 mots) : rédiger sans contractions sécurise le décompte ; le trait d'union ne coupe pas (« work-at-home » = 1 mot) ; un nombre compte pour un mot.
+> La tolérance de ± 10 % autour de 400 mots va de 360 à 440 mots. Inclure le titre et poser un trait vertical tous les vingt mots, même si le paragraphe change entre deux traits. Indiquer le total puis écrire FIN.
 
 > [!PIEGE]
 > Dans l'introduction, n'indiquer que la source et la date de chaque document ; réserver les renvois « doc. 1 », « doc. 2 »… au corps de la synthèse.
 
-> [!JURY]
-> L'énoncé prévoit des points de pénalité en cas de non-respect du nombre total de mots (tolérance ± 10 %) : le décompte annoncé doit correspondre au texte et les traits verticaux servent à la vérification. La présentation du corpus (source et date seules en introduction) et le renvoi par « doc. n » sont des consignes formelles de l'épreuve, ainsi que le titre obligatoire de la synthèse.
+> [!METHODE]
+> L'énoncé prévoit une pénalité hors de la fourchette autorisée. Il impose un titre et limite la présentation du corpus à la source et à la date de chaque document. Les renvois du type « doc. 1 » sont facultatifs dans le développement.
 
 ## Bilan
 
@@ -152,4 +192,4 @@ Rédaction type (en anglais) : « Remote work thus appears as real progress only
 - **Transposable à d'autres sujets** : toute synthèse de dossier en langue (télétravail, intelligence artificielle au travail, entreprise et climat) suit la même méthode — analyser chaque document (thèse, ton, notions-clés), poser une problématique couvrant tout le dossier, confronter les documents partie par partie, conclure sans avis personnel, et surveiller le décompte des mots.
 
 > [!METHODE]
-> Rappel réutilisable : pour compter les mots d'une rédaction en anglais, compter les suites de lettres ou de chiffres (l'apostrophe coupe, le trait d'union ne coupe pas), poser un trait vertical tous les 20 mots en incluant le titre, et annoncer le total en dernière ligne.
+> Vérification de la copie proposée — Le titre compte 10 mots et l'introduction 50. Le premier trait suit « American » et le troisième suit la question. Les trois paragraphes de développement comptent 115, 101 et 104 mots. Avec les 20 mots de conclusion, on obtient 400 mots et vingt traits. L'annonce du total et FIN sont hors décompte.
