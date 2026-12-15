@@ -4,37 +4,50 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-Le thème de spécialité de l’ENS de Lyon consiste à traduire du français vers l’arabe. La notice de la session 2025 renvoie à la page 12 du fascicule LC 563. **Le texte français et la consigne manquent.** Les pistes ci-dessous portent sur la méthode du thème. Les formes arabes illustrent des règles de langue indépendamment du passage.
+Le thème de spécialité de l’ENS de Lyon consiste à traduire du français vers l’arabe. Le passage, tiré d’*Une vie* de Guy de Maupassant (1883), figure à la page 12 du fascicule LC 563. L’épreuve dure quatre heures et autorise un dictionnaire bilingue.
+
+À la sortie de la messe, le vicomte Julien de Lamare rencontre Jeanne et sa mère. Le récit passe des gestes de politesse au portrait physique, puis à l’effet que produisent son regard et ses paroles.
 
 **Problématique** — Comment restituer en arabe le sens, le registre et le rythme du passage français ?
 
 ## Thème
 
-### Q1
+### Traduction du passage
 > [!INDICATION]
-> À la première lecture, délimiter le passage demandé. Repérer qui parle, à qui et à quel moment. Marquer les changements de voix avant de choisir les personnes verbales.
+> Distinguer, dans la première phrase, les gestes et les paroles du vicomte, puis la manière dont le narrateur le caractérise. Qu’apprend-on de sa façon de se comporter en société ?
 
 > [!INDICATION]
-> Pour chaque possessif, retrouver le possesseur dans le contexte. Pour chaque verbe au passé, distinguer ce qui se déroule au moment considéré de ce qui a déjà eu lieu.
+> Pour chaque possessif, retrouver son référent dans le contexte. Repérer en particulier ce que désigne le singulier « le blanc ». Distinguer les actions successives du début et les traits durables décrits à l’imparfait.
+
+> [!INDICATION]
+> Repérer ce qui rend le regard éloquent, puis relever les deux scènes où il produit un effet. Dans la dernière phrase, que sait-on réellement de la pensée du vicomte ?
 
 #### Solution
 
-La seule phrase de la notice concerne la couverture du fascicule. Elle ne fait pas partie du thème. **La traduction intégrale reste à établir** à partir de la page 12 de `251113.pdf` ou de sa transcription complète.
+انحنى الفيكونت، وقال إنه يرغب منذ زمن في التعرّف إلى هاتين السيّدتين، ثم أخذ يتحدّث بيسرٍ، كرجلٍ مهذّبٍ خبر الحياة. وكان وجهه من تلك الوجوه الوسيمة التي تحلم بها النساء ويضيق بها الرجال جميعًا.
+
+كان شعره الأسود المجعّد يظلّل جبينه الأملس الأسمر، وكان حاجباه الكبيران، المنتظمان كأنّهما من صنع يد، يضفيان على عينيه الداكنتين عمقًا ورقّةً، وبدا بياضهما مشوبًا بزرقة خفيفة.
+
+وكانت أهدابه الكثيفة الطويلة تُكسب نظرته تلك البلاغة المفعمة بالعاطفة التي تُربك السيّدة الجميلة المتعالية في الصالونات، وتجعل الفتاة ذات القلنسوة تلتفت وهي تسير في الشوارع حاملةً سلّةً.
+
+وكان سحر تلك النظرة الناعسة يوهم بعمق فكره ويضفي أهميّةً على أقلّ كلماته شأنًا.
 
 #### Rappels de cours
 
-**Le possessif.** Dans « son livre », le masculin de « son » tient au nom « livre ». En arabe, le suffixe de troisième personne du singulier indique le genre du possesseur. Au nominatif, on écrit كِتَابُهُ si le livre appartient à un homme et كِتَابُهَا s’il appartient à une femme.
+**Le possessif.** Dans « son livre », le masculin de « son » tient au nom « livre ». En arabe, le suffixe de troisième personne du singulier indique le genre du possesseur. Au nominatif, on écrit كِتَابُهُ si le livre appartient à un homme et كِتَابُهَا s’il appartient à une femme. Dans le portrait, le suffixe duel de بَيَاضُهُمَا renvoie aux deux yeux, et le suffixe singulier de نَظْرَتَهُ renvoie au vicomte.
 
-**Les temps du récit.** L’accompli كَتَبَ présente le fait d’écrire comme un tout. La tournure كَانَ يَكْتُبُ peut montrer l’action en cours ou une habitude passée. La forme كَانَ قَدْ كَتَبَ marque l’antériorité par rapport à un repère passé et peut se rendre par « il avait écrit ».
+**Les temps du récit.** L’accompli marque ici les gestes successifs du vicomte, par exemple انحنى. Le portrait installe une description qui dure. Dans كان شعره الأسود المجعّد يظلّل جبينه, كان inscrit la description dans le passé et يظلّل traduit l’effet continu de la chevelure.
 
 > [!PIEGE]
-> Une négation peut modifier la forme du verbe sans changer le moment de l’action. Dans لَمْ يَكْتُبْ, la particule لَمْ régit l’inaccompli à l’apocopé. L’ensemble signifie « il n’a pas écrit ».
+> « Ayant vécu » caractérise un homme qui a l’expérience de la vie et du monde, d’où خبر الحياة. Les « figures heureuses » sont des visages séduisants. À la fin, يوهم rend l’impression créée par le regard et laisse en suspens la profondeur réelle de la pensée.
 
 > [!METHODE]
-> Relire d’abord l’arabe seul. Si deux personnes peuvent être désignées par le même suffixe, vérifier si le français laisse lui aussi planer le doute. Quand le français est univoque, reprendre le nom en arabe peut lever l’ambiguïté.
+> Relire d’abord l’arabe seul. Vérifier que بلاغة qualifie le regard et que la relative qui suit conserve les deux effets de cette éloquence. La dame est troublée dans les salons, tandis que la jeune fille se retourne dans la rue.
 
 ## Bilan
 
-La dernière lecture, en regard du français, sert à vérifier les limites de l’extrait, les changements de personne, la chronologie et la portée des négations. Ces vérifications restent en attente du texte de la session 2025.
+La dernière lecture, en regard du français, sert à vérifier la progression du portrait, le contraste entre les salons et la rue, puis le glissement du charme visible vers l’impression de profondeur que laisse le vicomte.
