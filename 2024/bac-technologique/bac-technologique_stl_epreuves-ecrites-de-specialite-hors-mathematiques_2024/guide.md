@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
 L’épreuve de sciences physiques et chimiques en laboratoire du 20 juin 2024 dure trois heures. Les quatre parties indépendantes et obligatoires suivent la fabrication d’un savon jusqu’au moulage.
@@ -372,7 +374,7 @@ z=\frac{\lvert\overline{C_0}-C_{\text{réf}}\rvert}{u(\overline{C_0})}
 $$
 
 $$
-z\simeq\frac{\lvert 8{,}73-8{,}75\rvert}{0{,}031}
+z=\frac{\lvert 8{,}73-8{,}75\rvert}{0{,}094/\sqrt{9}}
 $$
 
 $$
@@ -422,7 +424,7 @@ $$
 P_2<P_1
 $$
 
-L’eau peut recevoir dans E1 une puissance supérieure à celle qu’elle doit céder dans E2. **Un circuit d’eau unique est envisageable selon le critère du sujet.**
+Or l’énoncé exige que $P_1<P_2$. Les puissances sont dans l’ordre inverse. **Un circuit d’eau unique n’est donc pas envisageable selon le critère du sujet.**
 
 ### Q20
 
