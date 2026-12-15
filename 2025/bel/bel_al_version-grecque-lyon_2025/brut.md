@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
-La version grecque est une épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. La notice de la session 2025 renvoie à la [page 5 du fascicule LC 563](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=5).
+La version grecque est une épreuve de spécialité de l’ENS de Lyon, série Lettres et arts. L’extrait est tiré du *Ploutos* d’Aristophane, vers 230 à 252. [Sujet officiel, page 5 du fascicule LC 563](https://www.ens-lyon.fr/sites/default/files/2025-09/251113.pdf#page=5).
 
 **Problématique** — Comment restituer dans un français naturel le sens et le mouvement de chaque phrase grecque ?
 
@@ -15,8 +17,16 @@ La version grecque est une épreuve de spécialité de l’ENS de Lyon, série L
 ### Q1
 #### Solution
 
-**Le passage grec manque dans le document fourni.** La seule phrase de la notice identifie l’épreuve et la série. Elle ne donne ni l’auteur, ni la référence de l’œuvre, ni les premiers et derniers mots de l’extrait.
+**Chrémyle** — Et toi, Ploutos, le plus puissant de tous les dieux, entre donc ici avec moi ! Car c’est cette maison qu’il te faut remplir d’argent aujourd’hui, par des moyens honnêtes aussi bien que malhonnêtes.
 
-## Bilan
+**Ploutos** — Mais, par les dieux, chaque fois que j’entre dans la maison d’un autre, qu’est-ce que ça me pèse ! Car je n’en ai jamais rien tiré de bon.
 
-La traduction française reste à établir à partir de la page 5 de `251113.pdf` ou d’une transcription intégrale du passage avec sa consigne et ses éventuelles notes.
+Ainsi, s’il m’arrive d’entrer chez un avare, il m’enfouit aussitôt sous terre, tout au fond. Et si un ami, un brave homme, se présente en lui demandant quelques sous, l’avare nie m’avoir jamais vu, même une seule fois !
+
+Mais s’il m’arrive d’entrer chez un fou, il me dilapide chez les prostituées et au jeu de dés. En un rien de temps, me voilà jeté à la porte, tout nu !
+
+**Chrémyle** — C’est que tu n’es jamais tombé sur un homme qui sache garder la mesure. Moi, c’est toujours à peu près ainsi que je me comporte. J’aime en effet économiser comme pas un et, à l’inverse, dépenser quand il le faut. Allons, entrons, car je veux que tu voies à la fois ma femme et mon fils unique, qui m’est le plus cher après toi.
+
+**Ploutos** — Je te crois.
+
+**Chrémyle** — Pourquoi, en effet, ne te dirait-on pas la vérité ?
