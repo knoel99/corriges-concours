@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le **Manta** peut-il retirer 500 tonnes de déchets plastiques de l’océan chaque année et en valoriser une partie à bord ? L’étude suit les déchets jusqu’à l’unité de conversion énergétique, puis la mesure qui permet de piloter la turbine.
@@ -74,16 +76,16 @@ $$\boxed{M_{\mathrm{rejets}}=8\,935\,200\ \mathrm{t}}$$
 
 L’objectif de 500 t représente la part suivante des rejets annuels.
 
-$$p=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}\times100$$
+$$p=\frac{M_{\mathrm{objectif}}}{M_{\mathrm{rejets}}}$$
 
-$$p=\frac{500}{8\,935\,200}\times100$$
+$$p=\frac{500}{8\,935\,200}$$
 
 $$\boxed{p\approx0{,}0056\,\%}$$
 
 Ce résultat équivaut à environ une tonne collectée pour 17 870 tonnes rejetées.
 
 > [!PIEGE]
-> Avant la multiplication par 100, la fraction vaut environ $5{,}60\times10^{-5}$. Un arrondi trop précoce donnerait zéro.
+> La fraction vaut environ $5{,}60\times10^{-5}$. Pour l’exprimer en pourcentage, multiplier sa valeur numérique par 100 et écrire le symbole %. Un arrondi trop précoce donnerait zéro.
 
 ### Q1.3
 
@@ -117,7 +119,7 @@ Retirer 500 t peut améliorer l’état d’une zone côtière très polluée. R
 > [!PIEGE]
 > Le calcul de Q1.2 porte sur les apports d’une année. Évaluer la part de tout le plastique déjà présent en mer exigerait de connaître le stock accumulé.
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 Après l’inventaire des dispositifs, on évalue la collecte des filets seuls, puis celle des quatre moyens réunis.
 
@@ -212,6 +214,16 @@ Sur le DR1, laisser visibles les deux traits de construction.
 1. Après déduction de la maintenance, l’unité fonctionne **22 h**. Monter verticalement depuis cette abscisse jusqu’à la droite.
 2. Depuis l’intersection, aller horizontalement vers l’axe de gauche. On lit **environ 1,75 t**.
 
+```text
+Déchets traités (t)
+     |                         /
+1,75 +----------------------o
+     |                   /  :
+     |                /     :
+     +----------------------+--> Durée de traitement (h)
+                            22
+```
+
 La masse totale récoltée par les quatre moyens vaut 1,70 t. La marge de traitement est alors
 
 $$\Delta M=M_{\text{capacité}}-M_{\mathrm{tdr}}$$
@@ -232,7 +244,7 @@ La marge est positive. **L’unité de conversion peut traiter la récolte quoti
 
 #### Solution
 
-La récolte quotidienne $M_{\mathrm{tdr}}$ de 1,70 t est traitée intégralement. Le DT4 prévoit $n_j=300$ jours d’activité par an.
+D’après Q2.4, l’unité a une capacité suffisante pour une récolte quotidienne estimée à 1,70 t. Le DT4 prévoit $n_j=300$ jours de collecte par an.
 
 $$M_{\mathrm{tot}}=n_j M_{\mathrm{tdr}}$$
 
@@ -242,7 +254,7 @@ $$\boxed{M_{\mathrm{tot}}=510\ \mathrm{t}}$$
 
 **L’objectif de 500 t est dépassé de 10 t.** Les filets seuls fourniraient environ $300\times1{,}345$ tonnes, soit 404 t. Les autres moyens sont donc nécessaires.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 On établit le bilan du DR2, puis on évalue la rentabilité avec les données économiques du transit.
 
@@ -409,9 +421,9 @@ $$\boxed{C_0=23\,650\ \text{euros}}$$
 
 Pour la suite, l’énoncé fixe $E_{\mathrm{emb}}$ à **72 MWh**, valeur distincte du bilan du DR2. On la rapporte aux 110 MWh requis.
 
-$$p_{\mathrm{emb}}=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}\times100$$
+$$p_{\mathrm{emb}}=\frac{E_{\mathrm{emb}}}{E_{\mathrm{gl}}}$$
 
-$$p_{\mathrm{emb}}=\frac{72}{110}\times100$$
+$$p_{\mathrm{emb}}=\frac{72}{110}$$
 
 $$\boxed{p_{\mathrm{emb}}\approx65{,}5\,\%}$$
 
@@ -687,6 +699,16 @@ Le sujet fixe ici $T_{\max}$ à **1 638 °C**. Laisser deux traits visibles sur 
 1. Monter verticalement depuis 1 638 °C, un peu à droite de la graduation 1 600 °C, jusqu’au prolongement en pointillés de la caractéristique du thermocouple K.
 2. Tracer une horizontale jusqu’à l’axe des ordonnées. L’intersection est voisine du milieu de l’intervalle entre 60 et 70 mV.
 
+```text
+Vth (mV)
+     |                         ..
+  65 +----------------------o
+     |                   .  :
+     |                /     :
+     +----------------------+--> Température (°C)
+                          1 638
+```
+
 On lit donc **environ 65 mV**, soit 0,065 V. L’amplificateur vérifie
 
 $$V_e=K V_{\mathrm{th}}$$
@@ -700,6 +722,8 @@ $$K\approx\frac{10}{0{,}065}$$
 $$K\approx153{,}8$$
 
 On retient **un gain voisin de 154**, sans unité, compte tenu de la précision de la lecture graphique.
+
+Dans le modèle linéaire du DRS4, les 1 638 °C de pleine échelle correspondent alors aux codes de 0 à 16 383. En divisant cette plage de température par les 16 383 intervalles entre codes, on retrouve un pas d’environ **0,1 °C**.
 
 > [!PIEGE]
 > Régler le gain pour atteindre 10 V dès 800 °C changerait la correspondance entre les codes et les dixièmes de degré.
