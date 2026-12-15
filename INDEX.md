@@ -5006,8 +5006,15 @@
 | 2015 | X-ENS | PSI | Composition française | [md](2015/x-ens/x-ens_psi_composition-francaise_2015/brut.md) | [md](2015/x-ens/x-ens_psi_composition-francaise_2015/guide.md) |
 | 2016 | X-ENS | PSI | Composition française | [md](2016/x-ens/x-ens_psi_composition-francaise_2016/brut.md) | [md](2016/x-ens/x-ens_psi_composition-francaise_2016/guide.md) |
 | 2017 | X-ENS | PSI | Composition française | [md](2017/x-ens/x-ens_psi_composition-francaise_2017/brut.md) | [md](2017/x-ens/x-ens_psi_composition-francaise_2017/guide.md) |
+| 2015 | X-ENS | PSI | Espagnol | [md](2015/x-ens/x-ens_psi_espagnol_2015/brut.md) | [md](2015/x-ens/x-ens_psi_espagnol_2015/guide.md) |
+| 2016 | X-ENS | PSI | Espagnol | [md](2016/x-ens/x-ens_psi_espagnol_2016/brut.md) | [md](2016/x-ens/x-ens_psi_espagnol_2016/guide.md) |
+| 2017 | X-ENS | PSI | Espagnol | [md](2017/x-ens/x-ens_psi_espagnol_2017/brut.md) | [md](2017/x-ens/x-ens_psi_espagnol_2017/guide.md) |
+| 2018 | X-ENS | PSI | Espagnol | [md](2018/x-ens/x-ens_psi_espagnol_2018/brut.md) | [md](2018/x-ens/x-ens_psi_espagnol_2018/guide.md) |
+| 2019 | X-ENS | PSI | Espagnol | [md](2019/x-ens/x-ens_psi_espagnol_2019/brut.md) | [md](2019/x-ens/x-ens_psi_espagnol_2019/guide.md) |
 | 2020 | X-ENS | PSI | Espagnol | [md](2020/x-ens/x-ens_psi_espagnol_2020/brut.md) | [md](2020/x-ens/x-ens_psi_espagnol_2020/guide.md) |
 | 2021 | X-ENS | PSI | Espagnol | [md](2021/x-ens/x-ens_psi_espagnol_2021/brut.md) | [md](2021/x-ens/x-ens_psi_espagnol_2021/guide.md) |
+| 2018 | X-ENS | PSI | Français | [md](2018/x-ens/x-ens_psi_francais_2018/brut.md) | [md](2018/x-ens/x-ens_psi_francais_2018/guide.md) |
+| 2019 | X-ENS | PSI | Français | [md](2019/x-ens/x-ens_psi_francais_2019/brut.md) | [md](2019/x-ens/x-ens_psi_francais_2019/guide.md) |
 | 2020 | X-ENS | PSI | Français | [md](2020/x-ens/x-ens_psi_francais_2020/brut.md) | [md](2020/x-ens/x-ens_psi_francais_2020/guide.md) |
 | 2021 | X-ENS | PSI | Français | [md](2021/x-ens/x-ens_psi_francais_2021/brut.md) | [md](2021/x-ens/x-ens_psi_francais_2021/guide.md) |
 | 1997 | X-ENS | PSI | Maths PSI | [md](1997/x-ens/x-ens_psi_maths-psi_1997/brut.md) | [md](1997/x-ens/x-ens_psi_maths-psi_1997/guide.md) |
@@ -5194,6 +5201,24 @@
 | 2008 | X | MP-PC | Russe | [md](2008/x/x_mp-pc_russe_2008/brut.md) | [md](2008/x/x_mp-pc_russe_2008/guide.md) |
 | 2009 | X | MP-PC | Russe | [md](2009/x/x_mp-pc_russe_2009/brut.md) | [md](2009/x/x_mp-pc_russe_2009/guide.md) |
 | 2010 | X | MP-PC | Russe | [md](2010/x/x_mp-pc_russe_2010/brut.md) | [md](2010/x/x_mp-pc_russe_2010/guide.md) |
+| 2005 | X-ENS | MP | Allemand | [md](2005/x/x_mp_allemand_2005/brut.md) | [md](2005/x/x_mp_allemand_2005/guide.md) |
+| 2006 | X-ENS | MP | Allemand | [md](2006/x/x_mp_allemand_2006/brut.md) | [md](2006/x/x_mp_allemand_2006/guide.md) |
+| 2007 | X-ENS | MP | Allemand | [md](2007/x/x_mp_allemand_2007/brut.md) | [md](2007/x/x_mp_allemand_2007/guide.md) |
+| 2008 | X-ENS | MP | Allemand | [md](2008/x/x_mp_allemand_2008/brut.md) | [md](2008/x/x_mp_allemand_2008/guide.md) |
+| 2009 | X-ENS | MP | Allemand | [md](2009/x/x_mp_allemand_2009/brut.md) | [md](2009/x/x_mp_allemand_2009/guide.md) |
+| 2010 | X-ENS | MP | Allemand | [md](2010/x/x_mp_allemand_2010/brut.md) | [md](2010/x/x_mp_allemand_2010/guide.md) |
+| 2005 | X-ENS | MP | Anglais | [md](2005/x/x_mp_anglais_2005/brut.md) | [md](2005/x/x_mp_anglais_2005/guide.md) |
+| 2006 | X-ENS | MP | Anglais | [md](2006/x/x_mp_anglais_2006/brut.md) | [md](2006/x/x_mp_anglais_2006/guide.md) |
+| 2007 | X-ENS | MP | Anglais | [md](2007/x/x_mp_anglais_2007/brut.md) | [md](2007/x/x_mp_anglais_2007/guide.md) |
+| 2008 | X-ENS | MP | Anglais | [md](2008/x/x_mp_anglais_2008/brut.md) | [md](2008/x/x_mp_anglais_2008/guide.md) |
+| 2009 | X-ENS | MP | Anglais | [md](2009/x/x_mp_anglais_2009/brut.md) | [md](2009/x/x_mp_anglais_2009/guide.md) |
+| 2010 | X-ENS | MP | Anglais | [md](2010/x/x_mp_anglais_2010/brut.md) | [md](2010/x/x_mp_anglais_2010/guide.md) |
+| 2005 | X-ENS | MP | Arabe | [md](2005/x/x_mp_arabe_2005/brut.md) | [md](2005/x/x_mp_arabe_2005/guide.md) |
+| 2006 | X-ENS | MP | Arabe | [md](2006/x/x_mp_arabe_2006/brut.md) | [md](2006/x/x_mp_arabe_2006/guide.md) |
+| 2007 | X-ENS | MP | Arabe | [md](2007/x/x_mp_arabe_2007/brut.md) | [md](2007/x/x_mp_arabe_2007/guide.md) |
+| 2008 | X-ENS | MP | Arabe | [md](2008/x/x_mp_arabe_2008/brut.md) | [md](2008/x/x_mp_arabe_2008/guide.md) |
+| 2009 | X-ENS | MP | Arabe | [md](2009/x/x_mp_arabe_2009/brut.md) | [md](2009/x/x_mp_arabe_2009/guide.md) |
+| 2010 | X-ENS | MP | Arabe | [md](2010/x/x_mp_arabe_2010/brut.md) | [md](2010/x/x_mp_arabe_2010/guide.md) |
 | 2010 | X | MP | Composition de physique et sciences de l’ingénieur | [md](2010/x/x_mp_composition-de-physique-et-sciences-de-lingenieur_2010/brut.md) | [md](2010/x/x_mp_composition-de-physique-et-sciences-de-lingenieur_2010/guide.md) |
 | 2010 | X | MP | Composition de physique | [md](2010/x/x_mp_composition-de-physique_2010/brut.md) | [md](2010/x/x_mp_composition-de-physique_2010/guide.md) |
 | 1997 | X | MP | Deuxième composition de mathématiques | [md](1997/x/x_mp_deuxieme-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_mp_deuxieme-composition-de-mathematiques_1997/guide.md) |
@@ -5210,6 +5235,18 @@
 | 2008 | X | MP | Deuxième composition de mathématiques | [md](2008/x/x_mp_deuxieme-composition-de-mathematiques_2008/brut.md) | [md](2008/x/x_mp_deuxieme-composition-de-mathematiques_2008/guide.md) |
 | 2009 | X | MP | Deuxième composition de mathématiques | [md](2009/x/x_mp_deuxieme-composition-de-mathematiques_2009/brut.md) | [md](2009/x/x_mp_deuxieme-composition-de-mathematiques_2009/guide.md) |
 | 2010 | X | MP | Deuxième composition de mathématiques | [md](2010/x/x_mp_deuxieme-composition-de-mathematiques_2010/brut.md) | [md](2010/x/x_mp_deuxieme-composition-de-mathematiques_2010/guide.md) |
+| 2005 | X-ENS | MP | Espagnol | [md](2005/x/x_mp_espagnol_2005/brut.md) | [md](2005/x/x_mp_espagnol_2005/guide.md) |
+| 2006 | X-ENS | MP | Espagnol | [md](2006/x/x_mp_espagnol_2006/brut.md) | [md](2006/x/x_mp_espagnol_2006/guide.md) |
+| 2007 | X-ENS | MP | Espagnol | [md](2007/x/x_mp_espagnol_2007/brut.md) | [md](2007/x/x_mp_espagnol_2007/guide.md) |
+| 2008 | X-ENS | MP | Espagnol | [md](2008/x/x_mp_espagnol_2008/brut.md) | [md](2008/x/x_mp_espagnol_2008/guide.md) |
+| 2009 | X-ENS | MP | Espagnol | [md](2009/x/x_mp_espagnol_2009/brut.md) | [md](2009/x/x_mp_espagnol_2009/guide.md) |
+| 2010 | X-ENS | MP | Espagnol | [md](2010/x/x_mp_espagnol_2010/brut.md) | [md](2010/x/x_mp_espagnol_2010/guide.md) |
+| 2005 | X-ENS | MP | Français | [md](2005/x/x_mp_francais_2005/brut.md) | [md](2005/x/x_mp_francais_2005/guide.md) |
+| 2006 | X-ENS | MP | Français | [md](2006/x/x_mp_francais_2006/brut.md) | [md](2006/x/x_mp_francais_2006/guide.md) |
+| 2007 | X-ENS | MP | Français | [md](2007/x/x_mp_francais_2007/brut.md) | [md](2007/x/x_mp_francais_2007/guide.md) |
+| 2008 | X-ENS | MP | Français | [md](2008/x/x_mp_francais_2008/brut.md) | [md](2008/x/x_mp_francais_2008/guide.md) |
+| 2009 | X-ENS | MP | Français | [md](2009/x/x_mp_francais_2009/brut.md) | [md](2009/x/x_mp_francais_2009/guide.md) |
+| 2010 | X-ENS | MP | Français | [md](2010/x/x_mp_francais_2010/brut.md) | [md](2010/x/x_mp_francais_2010/guide.md) |
 | 1997 | X | MP | Informatique (option) | [md](1997/x/x_mp_informatique-option_1997/brut.md) | [md](1997/x/x_mp_informatique-option_1997/guide.md) |
 | 1998 | X | MP | Informatique (option) | [md](1998/x/x_mp_informatique-option_1998/brut.md) | [md](1998/x/x_mp_informatique-option_1998/guide.md) |
 | 1999 | X | MP | Informatique (option) | [md](1999/x/x_mp_informatique-option_1999/brut.md) | [md](1999/x/x_mp_informatique-option_1999/guide.md) |
@@ -5224,6 +5261,12 @@
 | 2008 | X | MP | Informatique (option) | [md](2008/x/x_mp_informatique-option_2008/brut.md) | [md](2008/x/x_mp_informatique-option_2008/guide.md) |
 | 2009 | X | MP | Informatique (option) | [md](2009/x/x_mp_informatique-option_2009/brut.md) | [md](2009/x/x_mp_informatique-option_2009/guide.md) |
 | 2010 | X | MP | Informatique (option) | [md](2010/x/x_mp_informatique-option_2010/brut.md) | [md](2010/x/x_mp_informatique-option_2010/guide.md) |
+| 2005 | X-ENS | MP | Italien | [md](2005/x/x_mp_italien_2005/brut.md) | [md](2005/x/x_mp_italien_2005/guide.md) |
+| 2006 | X-ENS | MP | Italien | [md](2006/x/x_mp_italien_2006/brut.md) | [md](2006/x/x_mp_italien_2006/guide.md) |
+| 2007 | X-ENS | MP | Italien | [md](2007/x/x_mp_italien_2007/brut.md) | [md](2007/x/x_mp_italien_2007/guide.md) |
+| 2008 | X-ENS | MP | Italien | [md](2008/x/x_mp_italien_2008/brut.md) | [md](2008/x/x_mp_italien_2008/guide.md) |
+| 2009 | X-ENS | MP | Italien | [md](2009/x/x_mp_italien_2009/brut.md) | [md](2009/x/x_mp_italien_2009/guide.md) |
+| 2010 | X-ENS | MP | Italien | [md](2010/x/x_mp_italien_2010/brut.md) | [md](2010/x/x_mp_italien_2010/guide.md) |
 | 2010 | X-ENS | MP | Maths B | [md](2010/x/x_mp_maths-b_2010/brut.md) | [md](2010/x/x_mp_maths-b_2010/guide.md) |
 | 2011 | X | MP | Maths B | [md](2011/x/x_mp_maths-b_2011/brut.md) | [md](2011/x/x_mp_maths-b_2011/guide.md) |
 | 2012 | X | MP | Maths B | [md](2012/x/x_mp_maths-b_2012/brut.md) | [md](2012/x/x_mp_maths-b_2012/guide.md) |
@@ -5246,6 +5289,12 @@
 | 2024 | X | MP | Physique et SI | [md](2024/x/x_mp_physique-et-si_2024/brut.md) | [md](2024/x/x_mp_physique-et-si_2024/guide.md) |
 | 2025 | X | MP | Physique et SI | [md](2025/x/x_mp_physique-et-si_2025/brut.md) | [md](2025/x/x_mp_physique-et-si_2025/guide.md) |
 | 2026 | X | MP | Physique et SI | [md](2026/x/x_mp_physique-et-si_2026/brut.md) | [md](2026/x/x_mp_physique-et-si_2026/guide.md) |
+| 2005 | X-ENS | MP | Portugais | [md](2005/x/x_mp_portugais_2005/brut.md) | [md](2005/x/x_mp_portugais_2005/guide.md) |
+| 2006 | X-ENS | MP | Portugais | [md](2006/x/x_mp_portugais_2006/brut.md) | [md](2006/x/x_mp_portugais_2006/guide.md) |
+| 2007 | X-ENS | MP | Portugais | [md](2007/x/x_mp_portugais_2007/brut.md) | [md](2007/x/x_mp_portugais_2007/guide.md) |
+| 2008 | X-ENS | MP | Portugais | [md](2008/x/x_mp_portugais_2008/brut.md) | [md](2008/x/x_mp_portugais_2008/guide.md) |
+| 2009 | X-ENS | MP | Portugais | [md](2009/x/x_mp_portugais_2009/brut.md) | [md](2009/x/x_mp_portugais_2009/guide.md) |
+| 2010 | X-ENS | MP | Portugais | [md](2010/x/x_mp_portugais_2010/brut.md) | [md](2010/x/x_mp_portugais_2010/guide.md) |
 | 1997 | X | MP | Première composition de mathématiques | [md](1997/x/x_mp_premiere-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_mp_premiere-composition-de-mathematiques_1997/guide.md) |
 | 1998 | X | MP | Première composition de mathématiques | [md](1998/x/x_mp_premiere-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_mp_premiere-composition-de-mathematiques_1998/guide.md) |
 | 1999 | X | MP | Première composition de mathématiques | [md](1999/x/x_mp_premiere-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_mp_premiere-composition-de-mathematiques_1999/guide.md) |
@@ -5260,6 +5309,12 @@
 | 2008 | X | MP | Première composition de mathématiques | [md](2008/x/x_mp_premiere-composition-de-mathematiques_2008/brut.md) | [md](2008/x/x_mp_premiere-composition-de-mathematiques_2008/guide.md) |
 | 2009 | X | MP | Première composition de mathématiques | [md](2009/x/x_mp_premiere-composition-de-mathematiques_2009/brut.md) | [md](2009/x/x_mp_premiere-composition-de-mathematiques_2009/guide.md) |
 | 2010 | X | MP | Première composition de mathématiques | [md](2010/x/x_mp_premiere-composition-de-mathematiques_2010/brut.md) | [md](2010/x/x_mp_premiere-composition-de-mathematiques_2010/guide.md) |
+| 2005 | X-ENS | MP | Russe | [md](2005/x/x_mp_russe_2005/brut.md) | [md](2005/x/x_mp_russe_2005/guide.md) |
+| 2006 | X-ENS | MP | Russe | [md](2006/x/x_mp_russe_2006/brut.md) | [md](2006/x/x_mp_russe_2006/guide.md) |
+| 2007 | X-ENS | MP | Russe | [md](2007/x/x_mp_russe_2007/brut.md) | [md](2007/x/x_mp_russe_2007/guide.md) |
+| 2008 | X-ENS | MP | Russe | [md](2008/x/x_mp_russe_2008/brut.md) | [md](2008/x/x_mp_russe_2008/guide.md) |
+| 2009 | X-ENS | MP | Russe | [md](2009/x/x_mp_russe_2009/brut.md) | [md](2009/x/x_mp_russe_2009/guide.md) |
+| 2010 | X-ENS | MP | Russe | [md](2010/x/x_mp_russe_2010/brut.md) | [md](2010/x/x_mp_russe_2010/guide.md) |
 | 2023 | X | MPI | Physique MPI | [md](2023/x/x_mpi_physique-mpi_2023/brut.md) | [md](2023/x/x_mpi_physique-mpi_2023/guide.md) |
 | 2024 | X | MPI | Physique MPI | [md](2024/x/x_mpi_physique-mpi_2024/brut.md) | [md](2024/x/x_mpi_physique-mpi_2024/guide.md) |
 | 1985 | X | P prime | Deuxième composition de mathématiques | [md](1985/x/x_p-prime_deuxieme-composition-de-mathematiques_1985/brut.md) | [md](1985/x/x_p-prime_deuxieme-composition-de-mathematiques_1985/guide.md) |
@@ -5285,9 +5340,33 @@
 | 1994 | X | P prime | Première composition de mathématiques | [md](1994/x/x_p-prime_premiere-composition-de-mathematiques_1994/brut.md) | [md](1994/x/x_p-prime_premiere-composition-de-mathematiques_1994/guide.md) |
 | 1995 | X | P prime | Première composition de mathématiques | [md](1995/x/x_p-prime_premiere-composition-de-mathematiques_1995/brut.md) | [md](1995/x/x_p-prime_premiere-composition-de-mathematiques_1995/guide.md) |
 | 1996 | X | P prime | Première composition de mathématiques | [md](1996/x/x_p-prime_premiere-composition-de-mathematiques_1996/brut.md) | [md](1996/x/x_p-prime_premiere-composition-de-mathematiques_1996/guide.md) |
+| 2005 | X-ENS | PC | Allemand | [md](2005/x/x_pc_allemand_2005/brut.md) | [md](2005/x/x_pc_allemand_2005/guide.md) |
+| 2006 | X-ENS | PC | Allemand | [md](2006/x/x_pc_allemand_2006/brut.md) | [md](2006/x/x_pc_allemand_2006/guide.md) |
+| 2007 | X-ENS | PC | Allemand | [md](2007/x/x_pc_allemand_2007/brut.md) | [md](2007/x/x_pc_allemand_2007/guide.md) |
+| 2008 | X-ENS | PC | Allemand | [md](2008/x/x_pc_allemand_2008/brut.md) | [md](2008/x/x_pc_allemand_2008/guide.md) |
+| 2009 | X-ENS | PC | Allemand | [md](2009/x/x_pc_allemand_2009/brut.md) | [md](2009/x/x_pc_allemand_2009/guide.md) |
+| 2010 | X-ENS | PC | Allemand | [md](2010/x/x_pc_allemand_2010/brut.md) | [md](2010/x/x_pc_allemand_2010/guide.md) |
+| 2005 | X-ENS | PC | Anglais | [md](2005/x/x_pc_anglais_2005/brut.md) | [md](2005/x/x_pc_anglais_2005/guide.md) |
+| 2006 | X-ENS | PC | Anglais | [md](2006/x/x_pc_anglais_2006/brut.md) | [md](2006/x/x_pc_anglais_2006/guide.md) |
+| 2007 | X-ENS | PC | Anglais | [md](2007/x/x_pc_anglais_2007/brut.md) | [md](2007/x/x_pc_anglais_2007/guide.md) |
+| 2008 | X-ENS | PC | Anglais | [md](2008/x/x_pc_anglais_2008/brut.md) | [md](2008/x/x_pc_anglais_2008/guide.md) |
+| 2009 | X-ENS | PC | Anglais | [md](2009/x/x_pc_anglais_2009/brut.md) | [md](2009/x/x_pc_anglais_2009/guide.md) |
+| 2010 | X-ENS | PC | Anglais | [md](2010/x/x_pc_anglais_2010/brut.md) | [md](2010/x/x_pc_anglais_2010/guide.md) |
+| 2005 | X-ENS | PC | Arabe | [md](2005/x/x_pc_arabe_2005/brut.md) | [md](2005/x/x_pc_arabe_2005/guide.md) |
+| 2006 | X-ENS | PC | Arabe | [md](2006/x/x_pc_arabe_2006/brut.md) | [md](2006/x/x_pc_arabe_2006/guide.md) |
+| 2007 | X-ENS | PC | Arabe | [md](2007/x/x_pc_arabe_2007/brut.md) | [md](2007/x/x_pc_arabe_2007/guide.md) |
+| 2008 | X-ENS | PC | Arabe | [md](2008/x/x_pc_arabe_2008/brut.md) | [md](2008/x/x_pc_arabe_2008/guide.md) |
+| 2009 | X-ENS | PC | Arabe | [md](2009/x/x_pc_arabe_2009/brut.md) | [md](2009/x/x_pc_arabe_2009/guide.md) |
+| 2010 | X-ENS | PC | Arabe | [md](2010/x/x_pc_arabe_2010/brut.md) | [md](2010/x/x_pc_arabe_2010/guide.md) |
 | 1997 | X | PC | Deuxième composition de mathématiques | [md](1997/x/x_pc_deuxieme-composition-de-mathematiques_1997/brut.md) | [md](1997/x/x_pc_deuxieme-composition-de-mathematiques_1997/guide.md) |
 | 1998 | X | PC | Deuxième composition de mathématiques | [md](1998/x/x_pc_deuxieme-composition-de-mathematiques_1998/brut.md) | [md](1998/x/x_pc_deuxieme-composition-de-mathematiques_1998/guide.md) |
 | 1999 | X | PC | Deuxième composition de mathématiques | [md](1999/x/x_pc_deuxieme-composition-de-mathematiques_1999/brut.md) | [md](1999/x/x_pc_deuxieme-composition-de-mathematiques_1999/guide.md) |
+| 2005 | X-ENS | PC | Espagnol | [md](2005/x/x_pc_espagnol_2005/brut.md) | [md](2005/x/x_pc_espagnol_2005/guide.md) |
+| 2006 | X-ENS | PC | Espagnol | [md](2006/x/x_pc_espagnol_2006/brut.md) | [md](2006/x/x_pc_espagnol_2006/guide.md) |
+| 2007 | X-ENS | PC | Espagnol | [md](2007/x/x_pc_espagnol_2007/brut.md) | [md](2007/x/x_pc_espagnol_2007/guide.md) |
+| 2008 | X-ENS | PC | Espagnol | [md](2008/x/x_pc_espagnol_2008/brut.md) | [md](2008/x/x_pc_espagnol_2008/guide.md) |
+| 2009 | X-ENS | PC | Espagnol | [md](2009/x/x_pc_espagnol_2009/brut.md) | [md](2009/x/x_pc_espagnol_2009/guide.md) |
+| 2010 | X-ENS | PC | Espagnol | [md](2010/x/x_pc_espagnol_2010/brut.md) | [md](2010/x/x_pc_espagnol_2010/guide.md) |
 | 2011 | X | PC | Physique A | [md](2011/x/x_pc_physique-a_2011/brut.md) | [md](2011/x/x_pc_physique-a_2011/guide.md) |
 | 2013 | X | PC | Physique A | [md](2013/x/x_pc_physique-a_2013/brut.md) | [md](2013/x/x_pc_physique-a_2013/guide.md) |
 | 2014 | X | PC | Physique A | [md](2014/x/x_pc_physique-a_2014/brut.md) | [md](2014/x/x_pc_physique-a_2014/guide.md) |
