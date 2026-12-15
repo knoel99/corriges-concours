@@ -1,8 +1,10 @@
-# Bac technologique STI2D — Corrigé — bac STI2D 2I2D ITEC 2025 - Bateau nettoyeur 2025 · Corrigé
+# Bac technologique STI2D — 2I2D ITEC 2025 · Le bateau nettoyeur des mers · Corrigé
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
 **Rédaction** · GPT-6.3 Astra Max standard
+
+**Révision** · GPT-6.2 Sol Ultra standard
 
 ## Présentation du sujet
 
@@ -38,13 +40,15 @@ Pour un objectif de collecte de 500 t, la fraction des rejets que le navire peut
 
 $$p=\frac{M_{\mathrm{collecte}}}{M_{\mathrm{rejets}}}.$$
 
-$$\boxed{\frac{500}{8\,935\,200}\approx 0{,}0056\,\%}$$
+$$\boxed{p=\frac{500}{8\,935\,200}\times 100\,\%\approx 0{,}0056\,\%}$$
 
 ### Q1.3
 
 #### Solution
 
-Le Manta doit **sensibiliser les populations** en accueillant du public à quai pour des conférences et des activités pédagogiques. Il doit aussi **accueillir des scientifiques** pour localiser, caractériser et quantifier les nappes de déchets. Le DT2 prévoit en outre de rejoindre les zones d’intervention en haute mer en économisant l’énergie et en limitant l’empreinte carbone, notamment grâce au vent.
+D’après le DT2, le Manta doit **naviguer en haute mer** en consommant le moins d’énergie possible, **limiter son empreinte carbone** en utilisant le vent et en produisant l’électricité de ses équipements, et **sensibiliser les populations** en accueillant du public à quai pour des conférences et des activités pédagogiques.
+
+La mise en situation ajoute l’**accueil de scientifiques** pour localiser, caractériser et quantifier les nappes de déchets. Le DT3 indique la présence d’un laboratoire à bord.
 
 ### Q1.4
 
@@ -52,7 +56,7 @@ Le Manta doit **sensibiliser les populations** en accueillant du public à quai 
 
 **La collecte a un effet local, mais sa portée mondiale reste faible.** En retirant 500 t de plastique en un an, le Manta compenserait moins de 0,006 % des rejets de cette même année. Les études scientifiques permettent de mieux cibler les interventions. La sensibilisation du public et la diffusion de procédés de traitement peuvent réduire les rejets à la source et prolonger l’action du navire.
 
-## Partie 2 — En quoi les 4 modes de collecte permettent une récupération adaptée des déchets ?
+## Partie 2 — En quoi les 4 modes de collecte permettent une récupération suffisante des déchets ?
 
 ### Q2.1
 
@@ -117,7 +121,7 @@ $$\boxed{300\times 1{,}70\ \mathrm{t}=510\ \mathrm{t}}$$
 
 La capacité quotidienne étant suffisante, **l’objectif de 500 t par an est atteint**, avec une marge de 10 t.
 
-## Partie 3 — Comment quantifier et qualifier la rentabilité des systèmes de production d’énergie renouvelable sur le Manta ?
+## Partie 3 — Comment quantifier et qualifier la rentabilité des équipements de production d’énergie renouvelable sur le Manta ?
 
 ### Q3.1
 
@@ -195,7 +199,7 @@ $$\boxed{D=23\,650\ \text{euros}}$$
 
 Pour la suite, l’énoncé fixe la production embarquée à **72 MWh**. Le taux de couverture est $p=E_{\mathrm{emb}}/E_{\mathrm{gl}}$.
 
-$$\boxed{\frac{72}{110}\approx 65{,}5\,\%}$$
+$$\boxed{p=\frac{72}{110}\times 100\,\%\approx 65{,}5\,\%}$$
 
 **La couverture est conforme à la plage annoncée de 40 % à 75 %.**
 
@@ -303,13 +307,13 @@ La somme vectorielle des actions sur le bras est nulle.
 
 $$\vec P_{\mathrm{charge}\to 1}+\vec A_{0\to 1}+\vec C_{(2+3)\to 1}=\vec 0$$
 
-On trace par F la parallèle à $(AI)$ et par E la parallèle à $(BC)$. Leur intersection G ferme le triangle dans l’ordre E, F, G, E. La norme en newtons s’obtient en multipliant la longueur en centimètres par 25 000.
+On utilise les parallèles à $(AI)$ par F et à $(BC)$ par E sur le DRS3. Leur intersection G ferme le triangle dans l’ordre E, F, G, E. On mesure les côtés sur le DRS3 et on multiplie leur longueur en centimètres par 25 000 pour reporter les normes en newtons dans le DRS2.
 
-| Côté orienté | Action | Longueur du DRS2 | Norme |
+| Côté orienté | Action | Longueur sur le DRS3 | Norme à reporter dans le DRS2 |
 |---|---|---:|---:|
 | De E vers F | Charge | 4 cm | 100 000 N |
-| De F vers G | Socle | 14,1 cm | **352 500 N** |
-| De G vers E | Vérin | 17,5 cm | **437 500 N** |
+| De F vers G | Socle | ≈ 14,1 cm | **≈ 352 500 N** |
+| De G vers E | Vérin | ≈ 17,5 cm | **≈ 437 500 N** |
 
 ### QA.6
 
@@ -335,7 +339,7 @@ $$\boxed{d_{\mathrm{piston}}\approx 160\ \mathrm{mm}}$$
 
 #### Solution
 
-Le vérin A4722ZQ de 140 mm est insuffisant avec 385 kN pour un besoin de 425 kN. Le **ZGJ321B** possède un piston de **160 mm** et une section de 20 106 mm², suffisante pour l’effort demandé à 21,14 MPa. Sa force de catalogue de 503 kN dépasse aussi les 437,5 kN du bilan statique. Le modèle ETYO21T de 250 mm pour 1 227 kN serait surdimensionné. **Le ZGJ321B est donc le plus petit vérin compatible.**
+Le vérin A4722ZQ de 140 mm est insuffisant avec 385 kN pour un besoin de 425 kN. Le **ZGJ321B** possède un piston de **160 mm** et une section de 20 106 mm², suffisante pour l’effort demandé à 21,14 MPa. Sa force de catalogue de 503 kN dépasse aussi les 437,5 kN du bilan statique. Avec cette section, le maintien du bras sous cet effort correspond à une pression d’environ 21,76 MPa. Le modèle ETYO21T de 250 mm pour 1 227 kN serait surdimensionné. **Le ZGJ321B est donc le plus petit vérin compatible.**
 
 ## Partie B — Vérifier si le coefficient de sécurité adopté lors de la conception du bras télescopique convient.
 
