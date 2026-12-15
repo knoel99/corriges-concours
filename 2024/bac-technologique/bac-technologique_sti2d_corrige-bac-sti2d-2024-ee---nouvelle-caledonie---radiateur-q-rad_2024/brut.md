@@ -4,6 +4,8 @@
 
 **Rédaction** · GPT-6.3 Astra Max standard
 
+**Révision** · GPT-6.2 Sol Ultra standard
+
 ## Présentation du sujet
 
 Le Q.RAD exécute des calculs pour des entreprises et chauffe un logement avec la chaleur dégagée par ses processeurs. L’étude porte sur les conditions dans lesquelles ces deux services peuvent être assurés simultanément.
@@ -47,6 +49,8 @@ Prix d’achat          −  4 000 €        +  400 à 2 000 €
 ```
 
 **D’après les surfaces annoncées, le Q.RAD couvre en moyenne 3,5 m² de plus et son chauffage est gratuit à l’usage pour l’occupant.** Sa puissance maximale est plus faible et son investissement initial plus élevé. Les économies sur la facture peuvent compenser ce surcoût avec le temps.
+
+La ligne « Économies d’énergie » du DR1.1 est renseignée ici du point de vue de la dépense de l’occupant, que le remboursement réduit. Pour comparer les consommations électriques en kWh, il faudrait des relevés réalisés dans les mêmes conditions de chauffage.
 
 ### Q1.3
 
@@ -158,6 +162,8 @@ Fin
 
 **Le dernier cas couvre tous les écarts inférieurs ou égaux à 0,5 °C**, y compris lorsque la pièce est plus chaude que la consigne.
 
+Malgré la formulation de la dernière ligne du tableau de l’énoncé, le DR1.4 ne prévoit aucun test supplémentaire après le seuil de 0,5 °C. Le DR1.5 corrigé le confirme à 6 h 15 avec un écart positif de 0,2 °C et une fréquence de 40 %.
+
 ### Q2.5
 
 #### Solution
@@ -260,6 +266,8 @@ $$E_{\mathrm{nouvelle}}=\frac{n}{300}\ \mathrm{kWh}$$
 
 $$\boxed{E_{\mathrm{nouvelle}}=6{,}3\ \mathrm{kWh}}$$
 
+**La nouvelle consommation est de 6,3 kWh par jour.**
+
 Pour obtenir le gain en pourcentage, on rapporte les 3,7 kWh économisés par jour aux 10 kWh consommés initialement.
 
 $$
@@ -305,7 +313,7 @@ Magnésium         1,8    4,50           23,5              105,75
 
 Dans un **logement neuf bien isolé**, les faibles déperditions limitent la durée de fonctionnement à fréquence élevée. L’occupant consomme moins d’énergie, mais Carnot Computing dispose de moins de calculs à vendre pour amortir les radiateurs.
 
-Dans un **logement ancien moins isolé**, la demande de chaleur plus soutenue permet de valoriser plus d’heures de calcul, dans la limite de la puissance de chauffe disponible.
+Dans un **logement ancien moins isolé**, la demande de chaleur plus soutenue maintient les processeurs plus longtemps à fréquence élevée. Ils peuvent ainsi effectuer davantage de calculs, dans la limite de la puissance de chauffe disponible.
 
 **Les sites à besoin thermique important et régulier sont les plus intéressants** pour cette utilisation, par exemple les halls de piscines couvertes, les établissements scolaires en période de chauffe ou les ateliers industriels ayant besoin de chaleur à basse température.
 
@@ -446,7 +454,7 @@ Q_{\min}&\approx2\,185\ \mathrm{VAh}.
 \end{aligned}
 $$
 
-La capacité de base de 1 805 VAh est insuffisante. **L’option SRT192BP2 1 de 3 610 VAh** est la première qui couvre le besoin.
+La capacité de base de 1 805 VAh est insuffisante. **L’option avec un pack SRT192BP2, de 3 610 VAh au total**, est la première qui couvre le besoin.
 
 **Le calibre de l’ASI doit aussi être revu.** Les 8 050 W utiles dépassent les 8 000 W de QB.2. Avec cette charge, il faut passer au calibre 10 kW du DTS2.3, **SRT10KXLI ou SRT10KRMXLI**.
 
@@ -589,11 +597,11 @@ Les quatre simulations du DTS2.6 ont la même consigne de 22 °C et le même gai
 
 #### Solution
 
-Les commutateurs assurent le transfert des résultats des Q.RAD et leur fournissent une partie de leur alimentation par les câbles Ethernet (PoE). L’ASI en ligne régule la tension et, en cas de coupure, la batterie prend le relais sans interruption. Avec le calibre adapté à la charge réévaluée et l’option de 3 610 VAh, le bilan permet de couvrir les 15 min nécessaires pour terminer les traitements et sauvegarder les résultats.
+Les commutateurs assurent le transfert des résultats des Q.RAD et leur fournissent une partie de leur alimentation par les câbles Ethernet (PoE). L’ASI en ligne régule la tension et, en cas de coupure, la batterie prend le relais sans interruption. Dans le modèle de QB.3, l’ASI de 10 kW et l’option de 3 610 VAh couvrent les 15 min prévues pour terminer les traitements et sauvegarder les résultats sur le serveur local.
 
 En fonctionnement normal, l’extracteur utilise d’abord l’air plus frais du garage. Le rafraîchisseur intervient ensuite. Avec le réglage n° 3, la température se stabilise vers 22 °C, sous la limite de 40 °C des appareils les plus sensibles. Les auxiliaires de refroidissement restent alimentés par le secteur, ce qui impose de vérifier la tenue thermique pendant une coupure.
 
-**La transmission à Carnot Computing pendant les 15 min est possible si toute la chaîne informatique de QB.2 est secourue et si la température reste admissible.** Si seuls les commutateurs sont secourus, le fonctionnement du serveur et la sauvegarde en cas de coupure ne sont pas garantis.
+**La sauvegarde pendant la coupure suppose que le serveur et sa liaison avec les radiateurs restent opérationnels et que la température demeure admissible.** Si seuls les commutateurs sont secourus, comme l’indique la mise en situation, le serveur peut s’arrêter. Les résultats sauvegardés peuvent être transmis à Carnot Computing pendant la coupure si la liaison externe reste disponible, ou après son rétablissement.
 
 ## Bilan
 
