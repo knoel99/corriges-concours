@@ -4,9 +4,11 @@
 
 **Rédaction** · GPT-6.2 Sol Max standard
 
+**Révision** · GPT-6.3 Astra Ultra standard
+
 ## Présentation du sujet
 
-L’épreuve du 19 juin 2024 dure quatre heures. L’interprétation littéraire et l’essai philosophique valent chacun 10 points et sont traités sur des copies séparées. L’usage de la calculatrice et du dictionnaire est interdit. Les deux questions prennent appui sur « Classe 17 », poème de Louis Aragon publié dans *Le Roman inachevé* (1956). Le sujet relève de l’entrée « Histoire et violence » du thème « L’humanité en question ».
+L’épreuve du 19 juin 2024 dure quatre heures. L’interprétation littéraire et l’essai philosophique valent chacun 10 points et sont traités sur des copies séparées. L’usage de la calculatrice et du dictionnaire est interdit. Les deux questions prennent appui sur « Classe 17 », poème de Louis Aragon publié dans *Le Roman inachevé* (1956). Le sujet relève de l’entrée « Histoire et violence » du thème « L’Humanité en question ».
 
 ## Première partie — Interprétation littéraire
 
