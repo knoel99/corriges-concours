@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille officielle contient 26 intitulés repris ci-dessous dans l’ordre du concours. Après trente minutes de préparation, le jury a observé 10 à 11 minutes d’exposé, puis 10 à 12 minutes de questions. Les intitulés reproduisent la graphie de la feuille. Aux sujets 11 et 26, le rapport donne respectivement « Phillips » et « est-elle allée » dans ses exemples.
 
