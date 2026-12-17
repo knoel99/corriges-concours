@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Dans quelle mesure le ralentissement des gains de productivité restreint-il les choix de niveau de vie, et comment la France peut-elle desserrer cette contrainte sans confondre prospérité et production par heure travaillée ?
 
