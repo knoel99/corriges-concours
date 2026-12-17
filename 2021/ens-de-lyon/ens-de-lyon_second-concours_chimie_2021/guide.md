@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les questions 1 à 34, 41, 42 et 44 à 60 sont traitées, soit 53 questions sur 60. Les questions 34, 41 et 42 énoncent uniquement des règles générales de stéréochimie et de cinétique. Les questions 35 à 40 et 43 concernant un agent de guerre chimique sont hors de cette édition.
 
