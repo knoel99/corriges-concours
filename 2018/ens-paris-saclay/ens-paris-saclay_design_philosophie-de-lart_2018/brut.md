@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : En quel sens le designer doit-il se laisser déranger par les choses pour les arranger, et à quelles conditions peut-il, à son tour, troubler les habitudes de ceux dont il cherche à faciliter l’action ?
 
