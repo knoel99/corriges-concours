@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment la guerre peut-elle dérober aux hommes jusqu’à la pensée d’y mettre fin, et que faut-il qu’ils gardent en vue pour pouvoir décider qu’ils se sont assez battus ?
 
