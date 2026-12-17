@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le jury prévoit 30 minutes de préparation et environ 10 minutes d’exposé avant les questions. Les 23 tirages sont présentés dans l’ordre du fascicule. Les relances proposées ci-dessous sont des exercices de préparation.
 
