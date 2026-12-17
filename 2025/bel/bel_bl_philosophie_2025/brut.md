@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bab718206fa68b22d083ee09fa1d88546158ad6e#diff-025a230d162c0c764bfe238d5c9cf9276a2a08f53fbe193415e5a419233d1299) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bab718206fa68b22d083ee09fa1d88546158ad6e#diff-025a230d162c0c764bfe238d5c9cf9276a2a08f53fbe193415e5a419233d1299) |
 
 Composition de philosophie, épreuve commune (BEL — ENS Ulm, Lyon, Paris-Saclay), filière B/L, session 2025 : 6 heures, coefficient 3, calculatrice non autorisée. Sujet commun : « Aimer. »
 
