@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Trois exercices indépendants : endomorphisme cyclique (Q1–Q13), fonction dilogarithme (Q14–Q25), jeu de société et espérance du nombre de tours (Q26–Q39). Les 39 questions sont traitées dans l'ordre du sujet.
 
