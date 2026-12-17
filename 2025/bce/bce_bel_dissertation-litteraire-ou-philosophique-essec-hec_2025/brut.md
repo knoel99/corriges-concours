@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f5dee1bbe02efcc1b12ee2b0a15d605e36b02485#diff-f1afac41c962b08605983c10dc4d0332ad89199b2deb2c813f91b523d64d4892) |
 
 *Le candidat traite l’un des deux sujets au choix et indique en tête de sa copie le numéro du sujet choisi.*
 
