@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Qu’est-ce qui transforme un gain de production ou d’emploi en progrès de justice sociale, et dans quelles conditions la recherche de cette justice freine-t-elle ou soutient-elle la performance économique ?
 
