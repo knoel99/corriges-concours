@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions un littoral relie-t-il des territoires à l’échelle mondiale, et pourquoi ces relations peuvent-elles être plus intenses avec des lieux lointains qu’avec les espaces voisins ?
 
