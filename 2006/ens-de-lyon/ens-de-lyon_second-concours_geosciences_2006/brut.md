@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 60 questions imprimées sont traitées. L’original passe de 3.3 à 3.5. Le renvoi de 4.6 est explicité. Les calculs de transport adoptent les 92 jours de juin à août et distinguent les deux masses volumiques du sujet. Cinq schémas originaux comprennent le report cartographique demandé en 5.6. L’archive de 2006 ne rattache pas de rapport écrit à cette épreuve.
 
