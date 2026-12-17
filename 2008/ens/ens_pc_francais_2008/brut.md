@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment la connaissance de l’histoire peut-elle nous donner prise sur le temps si nos façons de comprendre le passé ont elles-mêmes une histoire ?
 
