@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Une dilation unitaire et un polynôme produit donnent un minorant sur un petit arc du cercle. Avec une inégalité de concentration, ce minorant permet de reconstruire une suite de bits après des effacements aléatoires. [Sujet officiel](https://banques-ecoles.fr/cms/wp-content/uploads/2019/10/2019_PC_sujet_Maths.pdf) · [Rapport du jury](https://banques-ecoles.fr/cms/wp-content/uploads/2019/12/19_PC_rap_eMath.pdf)
 
