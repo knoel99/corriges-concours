@@ -2,15 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | — |
+| Révision (tour 1) | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/86645e4dec24bd8dc4423b64c0cced055e55b953#diff-584243a6e94abf3f99d33c16637a9878bc812ef00a8ddf81f454bdfadb20c434) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/86645e4dec24bd8dc4423b64c0cced055e55b953#diff-584243a6e94abf3f99d33c16637a9878bc812ef00a8ddf81f454bdfadb20c434) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f23a6179812e400f0773a35eef52f41b50930c16#diff-584243a6e94abf3f99d33c16637a9878bc812ef00a8ddf81f454bdfadb20c434) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f23a6179812e400f0773a35eef52f41b50930c16#diff-584243a6e94abf3f99d33c16637a9878bc812ef00a8ddf81f454bdfadb20c434) |
 
 Sujet de l’écrit commun de six heures, « Construire l’État, transformer les sociétés au Moyen-Orient 1920-2011 ».
 
