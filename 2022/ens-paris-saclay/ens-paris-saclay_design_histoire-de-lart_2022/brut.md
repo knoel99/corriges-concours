@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63ac7bfa784851c13994a7b2fed0d081bacf15aa#diff-11d32c145da25b70ecb0c7b4c9dc85ee50828244601c0382bfa2815c2cb84145) |
 
 **Problématique** : À quelles conditions la maîtrise technique des ambiances améliore-t-elle les manières d’habiter, et quand devient-elle une prétention à s’affranchir des milieux et de leurs ressources ?
 
