@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Chaque candidat traite uniquement la langue choisie à l’inscription. Durée de deux heures. Le thème et la compréhension valent six points chacun, l’essai huit points. Les longueurs attendues sont de 90 à 110 mots pour la compréhension et de 180 à 220 pour l’essai. Le rapport commun des langues vivantes commente les épreuves écrites de cette session. Il comporte une rubrique pour chacune des quatre options.
 
