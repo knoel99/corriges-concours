@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Algèbres d’opérateurs sur les suites à support fini.** Le décalage $E$ diminue l’indice du vecteur de base. Le quotient de la dernière partie transforme la droite entière des indices en un cycle de longueur $\ell$.
 
