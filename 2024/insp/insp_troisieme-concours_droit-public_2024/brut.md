@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ea4cf623bc30e9d868fbf00f46ec8549c3c2ee2c#diff-d2c20117f2c2f003e47fa6e047bb592b8ad878958cde9fcdd65f2cf2d23fb27b) |
 
 **Problématique** : comment réduire le temps qui sépare la contestation d’une autorisation industrielle de son règlement définitif, sans compromettre l’accès au juge ni la qualité de son contrôle ?
 
