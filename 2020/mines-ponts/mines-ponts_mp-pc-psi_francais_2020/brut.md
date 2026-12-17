@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f5faeaad6f37ca42a7809cd1e8448fe84ebbf83b#diff-4d5a6dbd0052866656bccec9461da5bc54e7c0025d7c4f3c3cd85eecd73f1476) |
 
 **Problématique** : Comment, dans un monde complexe, le citoyen peut-il rester « toujours un élève » sans laisser à ceux qui l'instruisent le soin de décider et d'agir à sa place ?
 

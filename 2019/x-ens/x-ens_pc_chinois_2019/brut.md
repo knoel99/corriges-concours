@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Alors que les Chinois vivent plus longtemps et ont moins d’enfants, comment les familles et les services de quartier se partagent-ils la prise en charge des aînés ?
 

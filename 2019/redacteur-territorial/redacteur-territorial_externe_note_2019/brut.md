@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Problématique** : comment la commune peut-elle refonder sa politique tarifaire, dans le respect du cadre juridique, en conciliant l’équilibre financier des services, l’accès de tous et la lisibilité des tarifs pour l’usager ?
 

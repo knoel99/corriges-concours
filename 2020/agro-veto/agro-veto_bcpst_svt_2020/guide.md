@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Électrophysiologie et structures géologiques à différentes échelles* · A BCPST – 0620. Les 25 questions ou sous-questions de géologie et les deux questions de biologie B8a et B8b sur l’électrophysiologie sont traitées. Les 20 autres questions de biologie, consacrées à la tétrodotoxine, restent hors couverture.
 

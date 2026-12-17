@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9d8b87ef066f814fe650131ef32f4c5b69103c28#diff-d341285337a734c451cbaee5db16a3a0036a71f12f2dc69e8bda2c514b5aee7f) |
 
 **Problématique** : À quelles conditions l’entreprise contribue-t-elle au bien commun alors que la surexploitation d’une ressource partagée peut lui être profitable ?
 

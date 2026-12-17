@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Sur les 66 questions, 62 sont entièrement traitées. A9 expose la définition générale de la constante d’équilibre. A8, A12 et A13 relatives au procédé de séparation isotopique sont exclues.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Sous-groupes matriciels et contrôle linéaire.** Les problèmes A et B sont indépendants. La fermeture d’un sous-groupe dans la question A.7 dépend de l’espace ambiant ; l’équation du problème B est comprise sous sa forme intégrale.
 

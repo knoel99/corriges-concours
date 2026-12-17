@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : L’égalité des droits des enfants exige-t-elle de transférer à l’État le service de l’aide sociale à l’enfance, ou peut-elle être mieux garantie en distinguant ce dont l’État doit répondre et ce que le département doit pouvoir décider au plus près de l’enfant ?
 

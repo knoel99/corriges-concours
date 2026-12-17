@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’ignorance des conditions sociales de la réussite fait-elle passer des différences acquises pour des inégalités de dons, et jusqu’où cette analyse éclaire-t-elle la diversité des parcours scolaires ?
 

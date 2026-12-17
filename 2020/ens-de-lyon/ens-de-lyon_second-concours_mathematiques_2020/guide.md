@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve de trois heures porte sur le polynôme cyclotomique de rang pq, puis sur l’enveloppe convexe de points tirés au hasard sur un cercle. Le problème et l’exercice ont leur propre numérotation. [Sujet officiel](https://banques-ecoles.fr/cms/wp-content/uploads/2020/11/2c2020_math.pdf) · [Rapport du jury](https://banques-ecoles.fr/cms/wp-content/uploads/2020/11/20_2CC_rap_eMath.pdf)
 

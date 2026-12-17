@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On note $\bot_\tau$ le plus petit élément du domaine de type $\tau$. Les fragments de code suivent le langage du sujet. Les lignes de la forme `P = …` donnent des noms à des termes fermés et peuvent être développées par substitution.
 

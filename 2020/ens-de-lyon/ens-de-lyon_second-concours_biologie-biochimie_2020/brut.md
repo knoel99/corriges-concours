@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a90e38b697f5b229c587e20596603650af63cdcc#diff-b75810b76f6874de92563ed9b3c86fbbaefaf9aa5decbe154bb9c8383b9b4b3e) |
 
 **Couverture.** Les 29 questions sont représentées, dont 25 entièrement. Les Q13 et Q14 couvrent les marqueurs de régénération, la fibrose et le suivi de force. Les Q11, Q12, Q21 et Q22 couvrent les témoins, les marqueurs et les limites de lecture, sans caractériser la distribution du vecteur ni quantifier les rendements de transfert ou de modification.
 

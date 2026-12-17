@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur les 63 questions de l’épreuve, 40 sont entièrement traitées et cinq en partie. Q4 attribue les huit OM sans détailler le partage du caractère liant entre les deux niveaux σ les plus bas. Q31 porte sur la conversion transmittance–absorbance et Q40, Q45 et Q47 sur les bilans ou transformations de fonctions indiqués. La partie sur les donneurs de CO se limite aux effets physiologiques, à la RMN du ligand libre et à des lectures qualitatives ou générales de spectrophotométrie. Les 18 questions hors couverture sont marquées à leur emplacement. La lecture s’appuie sur le sujet original (11 pages numérotées et feuillets de tête) et le rapport du jury de chimie A.
 

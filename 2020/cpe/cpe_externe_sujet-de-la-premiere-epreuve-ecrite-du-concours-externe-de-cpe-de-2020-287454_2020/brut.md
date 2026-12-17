@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Quelle place l’École doit-elle donner au travail que chaque élève accomplit lui-même pour qu’il contribue à la réussite de tous malgré l’inégalité des ressources pour apprendre ?
 

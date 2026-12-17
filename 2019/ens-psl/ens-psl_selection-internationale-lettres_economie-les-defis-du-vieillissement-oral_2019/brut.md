@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment les pays développés peuvent-ils préserver le niveau de vie à tous les âges et couvrir les besoins d’aide liés au grand âge quand le vieillissement modifie la part de la population en emploi et les transferts entre générations ?
 

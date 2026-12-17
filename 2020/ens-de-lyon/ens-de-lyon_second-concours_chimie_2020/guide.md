@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les questions 1 à 69 et 71 à 73 sont traitées, soit 72 questions sur 73. La question 70, qui détaille la formation d’un réactif en dégageant du monoxyde de carbone, est exclue.
 

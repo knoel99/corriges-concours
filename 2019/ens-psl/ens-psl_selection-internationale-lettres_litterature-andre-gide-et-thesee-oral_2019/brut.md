@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment Gide fait-il de la rencontre de Colone une mise à l’épreuve de la gloire héroïque, où la défaite d’Œdipe oblige Thésée à interroger ce que signifient voir et vaincre ?
 

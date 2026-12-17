@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cd8c422cbb23266f55ee9e0a14252e3a8c28dd40#diff-185c181c8b8b240cf6f8030f5b10d396493b18d8adaf77ed888242b9436febcb) |
 
 **Problématique** : Quels pouvoirs reconnaître à la littérature quand les sciences lui disputent la connaissance de l’homme et que certains écrivains contestent son utilité ?
 

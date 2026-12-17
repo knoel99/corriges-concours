@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Chant de basse fréquence du rorqual commun* · A BCPST – 0320. Les 28 questions numérotées sont traitées. Les distances de la dernière partie sont données en kilomètres ou mégamètres selon la figure officielle.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/566dbf01381c5952dfd7efe0f0b9b22b64f8dea5#diff-67b6c78943ed6dc94c77ace0cb7b322dff24288c336c250c21415bb0ddc7d2a3) |
 
 **Couverture.** Les 30 questions sont traitées. Les lectures des figures 13 et 16 distinguent les observations microscopiques, les courbes du témoin et les limites de leur interprétation clinique.
 

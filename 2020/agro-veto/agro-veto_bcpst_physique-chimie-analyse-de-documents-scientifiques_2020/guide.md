@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Une sonde fluorescente pour les ions magnésium* · BCPST 2020. Sur les 44 questions, 38 sont entièrement traitées et quatre sont partielles (A9, B7, B10, B22). A6 et B8 sont hors couverture. La contradiction de légende de la figure 2 est explicitée en B21.
 

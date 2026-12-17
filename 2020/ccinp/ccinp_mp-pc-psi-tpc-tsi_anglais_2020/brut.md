@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d926063a385515097f31fb7507b31d6b009233b3#diff-2ba2c8e46441bb1442a03eec641d45409f85fac4638eb3701220443ebe992b07) |
 
 **Problématique** : Is multiculturalism a threat to British culture or one of its foundations, and is British society becoming more open to diversity?
 

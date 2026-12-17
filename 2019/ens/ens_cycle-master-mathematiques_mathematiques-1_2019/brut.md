@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Mathématiques générales.** Les produits hermitiens sont antilinéaires en première variable. On écrit $D(T)$ pour le domaine et $C_c^\infty$ pour les fonctions lisses à support compact. La transformée de Fourier utilise le facteur $e^{-ix\xi}$ du sujet.
 

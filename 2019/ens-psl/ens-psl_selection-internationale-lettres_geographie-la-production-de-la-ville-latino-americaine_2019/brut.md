@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment les transformations urbaines et les réseaux de la planification ont-ils fait de la « ville latino-américaine » un objet commun de savoir et d’action des années 1950 aux années 1970, et pourquoi cette catégorie a-t-elle ensuite perdu sa force fédératrice ?
 

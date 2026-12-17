@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Tirages de cadeaux et distribution des revenus.** Le fascicule associe dérangements, loi de Pareto et deux ajustements sur des salaires français. En partie IV, les effectifs du premier tableau et le total annoncé diffèrent de vingt personnes.
 

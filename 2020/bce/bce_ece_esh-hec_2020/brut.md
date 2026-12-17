@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/63de2160a8d27980a73563d853a2881631beb0f2#diff-8a5796c26acddaf82a1ceea3cc07ef5be6006243770c0c26a29407d306c1d109) |
 
 **Problématique** : Peut-on soumettre la recherche du profit à des exigences de stabilité économique, de justice sociale et de préservation du milieu naturel sans renoncer à l’accumulation privée du capital ?
 

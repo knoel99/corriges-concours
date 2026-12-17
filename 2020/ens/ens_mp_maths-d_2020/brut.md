@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Les cinq parties étudient les graphes à extrémums distincts, leur réalisation polynomiale, les permutations alternantes et la stabilité des sous-niveaux. [Sujet officiel](https://www.ens.psl.eu/sites/default/files/20_mp_mathd_sujet.pdf) · [Rapport du jury](https://www.ens.psl.eu/sites/default/files/20_mp_rap_emathd.pdf)
 

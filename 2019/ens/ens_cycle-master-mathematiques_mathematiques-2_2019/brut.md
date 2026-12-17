@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le concours proposait deux sujets au choix. Les réponses P traitent la marche persistante, les réponses N les schémas pour les équations de Hamilton–Jacobi. Les numéros de partie et de question suivent chaque sujet.
 

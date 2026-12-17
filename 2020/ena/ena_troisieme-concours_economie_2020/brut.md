@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Quand une capacité de production en France ou dans l’Union européenne protège-t-elle mieux qu’un stock ou que plusieurs fournisseurs, et quelles règles commerciales permettent de garantir cette sécurité sans déplacer les coûts environnementaux et sociaux ?
 
