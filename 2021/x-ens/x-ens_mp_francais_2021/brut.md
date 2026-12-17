@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5a81aedab74a6ef513ec5daacbb68ba79a9c33ba#diff-2769d1bc00e49f955786101ed929b8707aef8c19b3415f29b5af2bf47a1b93bd) |
 
 **Problématique** : Si l’existence de l’humanité est précaire, comment ce qui nous expose à nous rater peut-il aussi nous donner la force de vivre humainement « malgré tout » ?
 
