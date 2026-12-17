@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Une première construction régularise les créneaux par convolutions successives. Le second exercice localise les valeurs propres d’une matrice et compte celles que contient un groupe de disques isolé. La garde indique une épreuve commune aux ENS Ulm et Lyon.
 
