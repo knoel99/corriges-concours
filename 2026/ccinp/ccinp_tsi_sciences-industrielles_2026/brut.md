@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f25ef22d993d120bc36d0661e375f7eeb081b463#diff-dc0eb30f09fc2d97174838364f4507b27e530643eab53eff974e010c748cd3f6) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f25ef22d993d120bc36d0661e375f7eeb081b463#diff-dc0eb30f09fc2d97174838364f4507b27e530643eab53eff974e010c748cd3f6) |
 
 Épreuve de 6 heures, calculatrice interdite. Unité de traitement plasma robotisée : 7 parties indépendantes, 58 questions. Le document réponse (DR) n'étant pas disponible, les schémas à compléter sont redessinés à part ou décrits en texte.
 
