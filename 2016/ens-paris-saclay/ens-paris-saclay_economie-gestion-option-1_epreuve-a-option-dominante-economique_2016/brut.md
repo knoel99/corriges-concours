@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelles configurations la concentration des revenus a-t-elle réduit les débouchés ou l’investissement productif en Europe et aux États-Unis au XXe siècle, et comment distinguer cet effet des transformations qui ont elles-mêmes modifié la répartition des revenus ?
 
