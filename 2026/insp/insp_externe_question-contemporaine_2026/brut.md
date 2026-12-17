@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b8daa6f25ce24598e591c6fbd58bb656e1c7dc2#diff-0c8a7107a1d7ff2f14637647ff1fafed3d49297fe169a43ef79eb8c6be69a9e7) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b8daa6f25ce24598e591c6fbd58bb656e1c7dc2#diff-0c8a7107a1d7ff2f14637647ff1fafed3d49297fe169a43ef79eb8c6be69a9e7) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b8daa6f25ce24598e591c6fbd58bb656e1c7dc2#diff-0c8a7107a1d7ff2f14637647ff1fafed3d49297fe169a43ef79eb8c6be69a9e7) |
 
 **Problématique** : la nature démocratique de l'État est-elle la cause de son impuissance, ou n'en est-elle pas plutôt le révélateur d'une puissance distincte, fondée sur le consentement, dont la crise actuelle tient moins à ses principes qu'à l'affaiblissement de ses capacités d'action ?
 
