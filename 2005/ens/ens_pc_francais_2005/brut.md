@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Si l’homme cesse d’être reconnaissable dès qu’on quitte la surface de son corps, comment discerner, jusque dans les mouvements d’une bête, la présence d’un être qui sent et qui veut ?
 
