@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/01de91050768fb0dc5efef5b38cb386c7a6d8c0a#diff-e3d4464f0a79f26d4c3f0dbf0092f421d2388e36e1bb02a4952e2e7f984d2478) |
 
 **Problématique** : Comment rendre possible l’exercice du droit de visite lorsque le parent chez qui vit l’enfant s’y oppose, sans présumer que son refus est injustifié ni exposer l’enfant ou l’un de ses parents à un danger ?
 

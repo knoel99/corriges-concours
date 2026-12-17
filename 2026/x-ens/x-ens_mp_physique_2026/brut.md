@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4c67be72a3a569341d87ec7c55d504a29b817052#diff-3e3aa7e04da7711bcfc59fd05a06c91f0c37e69409955f6558a65908e7d92f5e) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4c67be72a3a569341d87ec7c55d504a29b817052#diff-3e3aa7e04da7711bcfc59fd05a06c91f0c37e69409955f6558a65908e7d92f5e) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1f11a0b246ae74f29dce4a619dfeb2189b2c7400#diff-3e3aa7e04da7711bcfc59fd05a06c91f0c37e69409955f6558a65908e7d92f5e) |
 
 Épreuve n° 5, durée 4 h, calculatrice interdite. Sujet : *Étude des ondes mécaniques dans une plaque élastique*.
 

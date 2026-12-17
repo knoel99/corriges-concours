@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 [Document officiel](https://www.ens.psl.eu/sites/default/files/sujet_oral_1.pdf) · [Rapport du jury 2026](https://www.ens.psl.eu/sites/default/files/rapport_jury_sil_-_histoire_2026.pdf#page=2)
 

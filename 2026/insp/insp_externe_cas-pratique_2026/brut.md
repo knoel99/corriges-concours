@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/260d70f7f27da6f1cf0aafd06bf2dcc811740b87#diff-7e5df8bcae6800015f6d9e4d1bdf1ec535fbb362635fdb81357d2fef95e7640c) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/260d70f7f27da6f1cf0aafd06bf2dcc811740b87#diff-7e5df8bcae6800015f6d9e4d1bdf1ec535fbb362635fdb81357d2fef95e7640c) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/260d70f7f27da6f1cf0aafd06bf2dcc811740b87#diff-7e5df8bcae6800015f6d9e4d1bdf1ec535fbb362635fdb81357d2fef95e7640c) |
 
 5ᵉ épreuve d'admissibilité du concours externe 2026 : cas pratique portant sur les enjeux de la transition numérique, durée 4 heures, coefficient 2, dossier de 15 documents (51 pages). Le candidat conseille la ministre déléguée chargée de l'intelligence artificielle et du numérique, invitée par un quotidien régional à un temps d'échange avec un journaliste, en lien avec un projet de centre de données dans l'Est lyonnais : 2 milliards d'euros, puissance de 200 MW, surface de plancher de 40 000 m², emprise au sol de 90 000 m² sur un foncier actuellement à usage agricole, porté par un acteur américain du cloud, avec une centaine d'emplois sur site et 500 emplois indirects annoncés. Deux livrables sont attendus : une note de synthèse présentant les enjeux nationaux et territoriaux de l'IA et des infrastructures associées, puis des réponses synthétiques, claires et percutantes aux trois questions transmises à l'avance par le journaliste.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1ea3576d57c1bdcc96c3d6bd523bfb631dea82d3#diff-94c65f9a6bd00e4dcdfe2fe1de7244ec8d26ba65e0b39b003e66842b4c2dd1b5) |
 
 **Problématique** : Comment construire au collège un parcours d’orientation qui réduise le poids des déterminismes et permette à chaque élève de faire des choix éclairés et révisables ?
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d130be38c48c7ea421f8958b701cff3560997d18#diff-a35ee76293e36e16feb54eb0115393e05178709e026b5fe11cad28a36e887fb4) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9aa1bbd88d576cd15bcbb8bcb3c5130e4c56adfc#diff-a35ee76293e36e16feb54eb0115393e05178709e026b5fe11cad28a36e887fb4) |
 
 Le 15 avril 2026, les quatre filières disposaient de quatre heures pour rédiger les deux compositions en allemand, sans dictionnaire ni traducteur. La première met en relation trois articles et une infographie. La seconde répond à un cinquième document. Les plans et les exemples ci-dessous proposent une manière de traiter chaque exercice.
 

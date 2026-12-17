@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/28cfabdff62f14138cf0f0710b75e9ee342b766d#diff-0dff3113276686ab0c1212f407dafac943b16537c94fd23e86ec4413c55645e5) |
 
 **Problématique** — Comment exposer la position de la France sur les incursions aériennes, répondre à la désinformation des autorités russes et exprimer la solidarité française avec les partenaires européens ?
 

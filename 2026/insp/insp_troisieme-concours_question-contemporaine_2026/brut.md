@@ -1,10 +1,11 @@
 # INSP Troisième concours — Question contemporaine 2026 · Corrigé brut
 
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra high ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet.** L’impératif écologique est-il révélateur de l’impuissance publique ?
 

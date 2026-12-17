@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a3830ec7ba1a5dd04fe5592b580aacf13481806#diff-ce76837350aba4f91c26e2851038d07039af43a8b03f96027023f85b8c1ccdae) |
 
 **Problématique** : À quelles conditions les États d’Afrique subsaharienne peuvent-ils accroître les bénéfices que leurs populations retirent des ressources naturelles sans détruire les milieux dont elles vivent ni aliéner leurs choix futurs ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La feuille officielle demande de choisir un seul sujet, de l’indiquer et de rédiger une réponse structurée avec une introduction. Le plan est libre. Le rapport distingue deux formes de travail, le retour sur un projet de recherche et la réflexion sur une actualité juridique. La feuille numérote trois sujets puisqu’elle propose deux questions d’actualité. Les trois propositions ci-dessous peuvent se lire séparément.
 

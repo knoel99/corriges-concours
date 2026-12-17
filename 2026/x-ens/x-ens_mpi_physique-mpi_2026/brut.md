@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 27/07/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5309bb4bbbcacea7bf25f94bc542cf05ee968a33#diff-088bf302b5358b5649c6eb474dd03c4123a641a585e98f383900d825268bdeba) |
+| Révision (tour 2) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5309bb4bbbcacea7bf25f94bc542cf05ee968a33#diff-088bf302b5358b5649c6eb474dd03c4123a641a585e98f383900d825268bdeba) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5309bb4bbbcacea7bf25f94bc542cf05ee968a33#diff-088bf302b5358b5649c6eb474dd03c4123a641a585e98f383900d825268bdeba) |
 
 **Déviation d'un astéroïde par percussion.** Durée 4 h, calculatrice interdite. Données : $r_0=150\times10^6$ km et $v_0=30$ km·s$^{-1}$, orbite terrestre circulaire.
 

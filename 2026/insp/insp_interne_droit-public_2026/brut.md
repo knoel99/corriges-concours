@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9dd78ad0580347876e508c97197007718977af6e#diff-f54e2e9bf5d6a9d470a8b54fb82059f54c0e92d7f3fe7a5306b91cbc0c69140e) |
 
 **Problématique** : À quelles conditions une défaillance dans la protection des personnes vulnérables peut-elle obliger l’État à réparer un dommage ou à agir sur injonction du juge, et quelles décisions prendre avant la prochaine vague de chaleur ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Ces deux exercices portent sur « Le surréalisme, cent ans après son premier manifeste ». Le jury prévoit deux heures de préparation. Chaque exposé de vingt minutes est suivi de dix minutes d’entretien.
 

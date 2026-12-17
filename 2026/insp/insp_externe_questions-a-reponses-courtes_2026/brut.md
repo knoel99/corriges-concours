@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd6518ff07a2905349272c59c07d3c3efdca23f4#diff-1453c67d6c48e60a4d35298f419cbf07847ffe0ec4b35f6856a8b36380616a4f) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd6518ff07a2905349272c59c07d3c3efdca23f4#diff-1453c67d6c48e60a4d35298f419cbf07847ffe0ec4b35f6856a8b36380616a4f) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd6518ff07a2905349272c59c07d3c3efdca23f4#diff-1453c67d6c48e60a4d35298f419cbf07847ffe0ec4b35f6856a8b36380616a4f) |
 
 4ᵉ épreuve d'admissibilité, voie générale, durée 5 heures, coefficient 3. Trois questions à réponses courtes (7 + 6 + 7 points), interdisciplinaires (finances publiques, questions sociales, questions européennes et internationales), appuyées sur cinq documents. Les réponses ci-dessous sont celles d'une très bonne copie : diagnostic clair, raisonnement structuré, position explicite, documents exploités de manière critique.
 

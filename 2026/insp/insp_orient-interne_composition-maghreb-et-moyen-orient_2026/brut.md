@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/adde86e57c721c902facbeba34592000e2f41756#diff-341190ac341bb54b1e49ddce2f136835a736f238d6edaa4f64e18e484e99cce2) |
 
 **Problématique** : Dans quelles conditions la France parvient-elle encore à infléchir les choix des acteurs moyen-orientaux, et où s’arrête cette capacité ?
 

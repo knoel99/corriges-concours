@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/73e9697582b908a2eb7515942c1f00d7e9540ab7#diff-268d3c6d3c5e78955998fed5adda275abe54e3be6f8bb0b085402930de325f0f) |
 
 **Problématique** : À quelles conditions le droit pénal français écarte-t-il le reproche adressé à l’auteur ou reconnaît-il que son acte est justifié, et quelles conséquences attache-t-il à ces deux fondements de l’irresponsabilité ?
 

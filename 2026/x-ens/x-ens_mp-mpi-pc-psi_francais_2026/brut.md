@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c0b070e26da626217befb426f019e37f5100fa2b#diff-a0f38d83f3e50c17e6b4f0d2f2788ad5982c2a138ebc43fd1a065c14e226548f) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8fe9c59b219a0687faa2a74e73fda00ab6909075#diff-a0f38d83f3e50c17e6b4f0d2f2788ad5982c2a138ebc43fd1a065c14e226548f) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8fe9c59b219a0687faa2a74e73fda00ab6909075#diff-a0f38d83f3e50c17e6b4f0d2f2788ad5982c2a138ebc43fd1a065c14e226548f) |
 
 **Problématique** — Si le plaisir et la douleur orientent nos premiers gestes, qu’ajoute l’expérience à ces avertissements naturels, et jusqu’où peut-elle changer les fins qui nous font agir ?
 

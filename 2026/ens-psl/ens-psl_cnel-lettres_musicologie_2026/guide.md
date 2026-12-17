@@ -1,8 +1,10 @@
 # ENS-PSL, CNEL Lettres 2026 — Musicologie · Corrigé guidé partiel
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur. Le rapport atteste les deux questions. L’analyse intégrale de la partition d’examen reste suspendue à son identification.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 ## Question 1 — Construire le commentaire de l’« Air russe »
 

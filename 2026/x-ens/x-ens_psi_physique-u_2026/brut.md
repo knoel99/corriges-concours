@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b0fad2ce9ed96c298d678d7c5b908cb32d12a65f#diff-93c56af3cdfe9415e77c799a9f2117ce932910ae1a488274c6284d91355d20ee) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/55885e163caa1c730f3368209daf7e23410066a5#diff-93c56af3cdfe9415e77c799a9f2117ce932910ae1a488274c6284d91355d20ee) |
 
 Épreuve du 16 avril 2026, six heures. Les amplitudes complexes ci-dessous sont des amplitudes crêtes. Leurs parties réelles représentent les champs physiques.
 

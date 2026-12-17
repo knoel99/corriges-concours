@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c6f72e88980c2f3afd45d7bdf5d364efa0725333#diff-70b924c0dc8d1596018dc1f5c6950184860322381c1121611a99210d537326df) |
 
 **Problématique** : Comment la France peut-elle défendre les intérêts que lui crée sa proximité avec l’Afrique du Nord, alors que les États et les sociétés de la région redéfinissent leurs priorités et élargissent le choix de leurs partenaires ?
 

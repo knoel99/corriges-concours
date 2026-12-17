@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | 27/07/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4df631483cc7520f9c880ad1c838ef31d039dcc5#diff-6917fd2a6fc112220f35745d8008ce69339ae071891dc161ce34faf2944ed0cd) |
+| Révision (tour 2) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4df631483cc7520f9c880ad1c838ef31d039dcc5#diff-6917fd2a6fc112220f35745d8008ce69339ae071891dc161ce34faf2944ed0cd) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4df631483cc7520f9c880ad1c838ef31d039dcc5#diff-6917fd2a6fc112220f35745d8008ce69339ae071891dc161ce34faf2944ed0cd) |
 
 Épreuve de 4 h, calculatrice interdite. Sujet : « Eau et chimie : caractériser, traiter et prévenir la pollution organique ». Deux problèmes indépendants, 59 questions.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd9d4d32bde11ae983c3c19a4fbe48137e8c9a4d#diff-e54ecb71347043d71b9612863af639fa4fd53de6c9cfbe6db95e3d51114b085c) |
 
 **Problématique** : Comment la loi peut-elle donner effet à la volonté de la personne en fin de vie et maintenir la confiance dans le soin, lorsque les conceptions de la dignité et du rôle du médecin divergent ?
 

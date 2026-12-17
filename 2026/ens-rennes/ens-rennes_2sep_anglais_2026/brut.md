@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d5b6a5970a1e8b43204b9f6d654b6efa158fa135#diff-333da97a21e7fcf9ba1c084f2273ff92bd76a6ca2f88d28f317d2816c685748c) |
 
 L’épreuve d’admission dure deux heures trente, sans dictionnaire. La version compte pour le coefficient 0,5 et la production écrite pour 1,5. Les questions figurent sur la troisième page du PDF. Deux modèles de production sont proposés ici. Le candidat choisit **un seul** sujet et rédige de 180 à 220 mots en anglais.
 

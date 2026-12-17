@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/445739a7a180cb49eab32d33152218482643b963#diff-bb7f3267f1a24aea25914590d05a6e6c3aac42df94c0686e4d6c1121923a42b7) |
 
 **Problématique** : Comment garantir à chaque agent un accompagnement de proximité utile et confidentiel sans fragiliser les opérations de gestion dont dépend la continuité du service public ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’ENS recense 45 articles de presse et sept passages littéraires. Les 23 textes de presse reproduits dans son annexe et les sept extraits littéraires aux bornes du répertoire sont commentés. Pour 17 autres références de presse, la version publiée ou sa reproduction est disponible, sans coupe de concours vérifiable. P22 repose sur l’ouverture diffusée par l’auteur, P45 sur la version anglaise de l’article et P16, P20, P23 sur les seuls titres. Les notices précisent ce qui peut être établi pour chaque billet.
 

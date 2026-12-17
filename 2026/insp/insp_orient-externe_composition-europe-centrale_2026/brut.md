@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9f0def6eaf6b6c4356374adfe8e6913b368b723f#diff-f5be7ba2ecfe0b155eaf40081c3ee8f72d180c73a8d0e48281f438a6fc0aee7c) |
 
 **Problématique** : Dans quelle mesure les interdépendances créées par la Baltique engagent-elles ses neuf riverains dans un avenir commun, alors que plusieurs d’entre eux ont précisément cherché leur liberté ou leur sécurité en prenant leurs distances avec un voisin ?
 

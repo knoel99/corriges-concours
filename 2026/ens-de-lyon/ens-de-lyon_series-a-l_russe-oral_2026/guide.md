@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule délimite les trois billets littéraires par leurs premiers et derniers mots. Ils sont expliqués intégralement, dont les deux poèmes de Volochine sur un seul billet. Les cinq analyses de presse s’appuient sur les articles originaux publiés. L’ENS ne fournit pas les feuillets des candidats qui permettraient d’en établir les coupes.
 
