@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment les inégalités entre territoires et au sein des sociétés orientent-elles les migrations dans le monde, et à quelles conditions ces migrations réduisent-elles, déplacent-elles ou renforcent-elles les inégalités ?
 
