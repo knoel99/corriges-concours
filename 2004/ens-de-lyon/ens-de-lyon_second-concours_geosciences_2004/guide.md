@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Épreuve commune aux ENS Ulm et Lyon. Les 40 consignes sont traitées, y compris les deux planches à compléter et la coupe de synthèse. Les quatre sous-questions suivant l’introduction 1.7 portent les numéros 1.8.1 à 1.8.4 dans l’original. La question PREM est également numérotée 1.8. Les profondeurs et températures lues sur les diagrammes sont approximatives.
 
