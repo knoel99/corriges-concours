@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7d6a834829b0dfd433b167c75b9c7112b761e34f#diff-abbdd1c863675829af9ad6f747bc4f7f8397d05615dae8f69000963ba14ae058) |
 
 **Problématique** : comment la traduction et l'expression écrite en espagnol restituent-elles fidèlement trois débats de société — le retour en grâce du nucléaire face à la crise climatique, le « bouclier tarifaire » contre l'inflation et la liberté d'expression à l'université — sans trahir ni le texte source ni la langue cible ?
 
