@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Périmètre.** Le cahier CX4614 compte 53 questions sur le SPRAT. Cette édition explique les principes de roulement et d’hystérésis des questions 2.1 et 2.8, ainsi que le calcul d’aire de 5.6 et la réponse fréquentielle de 6.10 dans des exemples civils. Les sous-questions de dimensionnement et de validation du véhicule, les paramètres de mise en œuvre et les feuilles-réponses sont hors couverture.
 
