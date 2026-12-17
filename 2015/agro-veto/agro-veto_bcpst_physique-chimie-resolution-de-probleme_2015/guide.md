@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Écrit de trois heures consacré au dioxyde de carbone. 42 questions repérées. Les 40 réponses intégrales comprennent les lectures spectroscopiques, les calculs et les schémas. D1 est limitée à l’analyse du danger et D3 aux étapes fonctionnelles de la réaction.
 
