@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/87bfab99251fefbcd1d27e352be0a338e33d95a5#diff-b6fc29ed4fa6a6faaeba983589d5f2db46e0e030c62df0d03c6265842f25038c) |
 
 On identifie une matrice colonne réelle de hauteur $n$ à un vecteur de $\mathbb R^n$. On note $\mathcal S=\mathcal V_{n,1}$ l'ensemble des colonnes de signes et $\mathcal R$ la loi uniforme sur $\{-1,1\}$.
 
