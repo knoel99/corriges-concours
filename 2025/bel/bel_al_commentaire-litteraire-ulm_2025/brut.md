@@ -1,8 +1,10 @@
 # ENS Ulm, concours A/L — Commentaire littéraire 2025 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Problématique.** Comment Hugo fait-il entendre la vengeance triomphante d’un père au moment où la scène en révèle l’effroyable méprise ?
 
