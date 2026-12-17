@@ -1,8 +1,10 @@
 # École polytechnique — Composition de mathématiques (Paris, 1re série) 1855 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 ## Droites contenues dans la surface
 
