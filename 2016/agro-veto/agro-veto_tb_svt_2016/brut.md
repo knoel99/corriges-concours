@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Édition partielle présentant 19 analyses et bilans sur 23, dont les questions 1 et 2, le schéma des castes et la phylogénie. Les documents 1.6.A, 2.3.A, 2.3.B et 2.4 ne sont pas traités.
 
