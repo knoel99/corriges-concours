@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La discrépance mesure un déséquilibre dans des progressions arithmétiques. Les deux premières parties l’abordent par dénombrement et analyse de Fourier. La fonction de Buchstab intervient ensuite dans le décompte des entiers sans petits facteurs, qui fournit les moyennes par lignes et par colonnes de la matrice de Maier.
 
