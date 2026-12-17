@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’épreuve dure trois heures. À partir de la question 4, le sujet permet de choisir Caml ou Pascal. Les deux implémentations sont données, en conservant les primitives et les conventions d’indexation de chaque variante.
 
