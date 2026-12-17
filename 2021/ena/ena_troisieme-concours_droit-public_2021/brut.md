@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c934dda9b4b7bd8609949917f9dc190c1ea4421a#diff-b786065a439d765aa9ecc61caf9507d774976f302784d38fc105eb54ac23397c) |
 
 **Problématique** : Comment rendre les droits des personnes détenues effectifs dans chaque établissement, tout en donnant à l’administration les pouvoirs nécessaires à leur exercice et à la sécurité, et quelles mesures se prêtent à une expérimentation ?
 
