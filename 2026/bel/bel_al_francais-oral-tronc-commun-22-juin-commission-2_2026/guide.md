@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La deuxième commission du 22 juin imprime onze références, six le matin et cinq l’après-midi. La lettre CLXI de Laclos et l’anecdote de Brantôme paraissent chacune deux fois. Les neuf explications suivent l’ordre de première apparition. Le candidat choisissait l’un des deux textes de son billet. Le relevé ne précise pas comment ils étaient appariés.
 
