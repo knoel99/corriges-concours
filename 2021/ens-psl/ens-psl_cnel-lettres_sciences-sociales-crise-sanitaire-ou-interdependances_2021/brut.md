@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d7dc096d19f4dd0ecf90f9c1e40e53d183e87593#diff-ad64ce4b420d1658465ca7717ff917acafcfff7c1364138e338d38c1e0e43401) |
 
 L'énoncé propose **deux sujets au choix**. Le candidat n'en traite qu'un. Le projet de recherche du sujet 2 est donné à titre d'exemple.
 
