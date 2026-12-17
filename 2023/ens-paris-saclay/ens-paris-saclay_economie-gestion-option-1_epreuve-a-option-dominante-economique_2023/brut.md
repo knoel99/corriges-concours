@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a396b7b8ac2c94d9facd1a96d876903d6639e352#diff-c3d6c305dae991c9becdc8fec06d0fe8cead2b49f6619b2e62a9262a20e7b40f) |
 
 **Problématique** : À quelles conditions l’abondance de matières premières crée-t-elle une dépendance qui freine le développement des États, et comment ceux-ci peuvent-ils convertir les revenus de ces ressources en capacités durables ?
 
