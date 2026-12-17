@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition démontre un théorème de renouvellement hors réseau pour des accroissements strictement positifs. À partir de 15, le sujet restreint leur loi à un nombre fini d’atomes. L’unicité utilisée dans la partie IV est celle de 7c, parmi les solutions bornées nulles sur la demi-droite négative.
 
