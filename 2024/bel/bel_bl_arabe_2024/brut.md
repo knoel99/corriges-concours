@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/17ed2e3913ca4cf92dfd83167aa5e70b7b25297d#diff-aae4c99ad706cbd8b14f6c1559918c5c1c37a9ac8890404dfe2ca1da9b369ea5) |
 
 **كيف يتحوّل الجدل حول «الفيديو كليب» من اختلاف في الذوق إلى نزاع على حقّ الكلام باسم الجماعة؟**
 
