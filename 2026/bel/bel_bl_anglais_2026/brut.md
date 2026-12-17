@@ -2,15 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2900a4f536d7f6d5b628804f24340615f4df0de1#diff-210dc76e115921323e58f7ee52df8fbe35ec0e55e60913d1c98f454143904435) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7e864abedbde7cf93ecf0bd2cbdde169ab59cd2a#diff-210dc76e115921323e58f7ee52df8fbe35ec0e55e60913d1c98f454143904435) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a65c5edcff4eb21931eef6ad99427a59393fd9a5#diff-210dc76e115921323e58f7ee52df8fbe35ec0e55e60913d1c98f454143904435) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/62f7680f9c79f6949a2f9e6f66e3afc037d1b6d7#diff-210dc76e115921323e58f7ee52df8fbe35ec0e55e60913d1c98f454143904435) |
 
 **Question directrice** — How does everyday government change our understanding of the political uses of freedom in Britain and the United States?
 
