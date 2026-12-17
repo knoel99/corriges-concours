@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Sujet reformulé.** Les socialismes empruntent-ils aux nationalismes, et les nationalismes aux socialismes ? Ces deux évolutions ont-elles des effets comparables ?
 
