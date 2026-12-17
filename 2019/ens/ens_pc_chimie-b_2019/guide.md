@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions traitent intégralement 59 des 78 questions, dont toute la seconde partie sur les solides hybrides poreux (Q38 à Q78). Dans la première partie, Q7 identifie la famille et la structure électronique générale de l’ylure et Q8 donne le nom et le bilan fonctionnel de l’oléfination. Les deux structures substituées demandées à ces endroits et les 17 questions hors couverture sont signalées. Les réponses s’appuient sur le fascicule officiel, ses schémas et le rapport de chimie B d’Ulm.
 
