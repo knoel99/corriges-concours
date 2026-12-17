@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Un problème en cinq parties sur les temps d'attente de séquences de lettres (C, CC, CPC) générées par un automate (P avec proba $p$, C avec proba $q=1-p$) : lois géométriques et séries génératrices, décompositions en éléments simples, matrice de transition $A$ et rayon de convergence. Les 46 questions sont traitées dans l'ordre du sujet.
 
