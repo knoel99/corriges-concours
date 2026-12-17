@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c093caaedab73af18804b663ea772eb43d8501d6#diff-f8d2b83db8a669bfcff9dcfd60c91a9a54e409e35146340ff6ccb273c94e96f4) |
 
 **Problématique** : Comment la Russie et la Turquie convertissent-elles leurs ancrages inégaux en influence en Afrique et au Moyen-Orient, et jusqu’où peuvent-elles, séparément ou de concert, en fixer les équilibres ?
 
