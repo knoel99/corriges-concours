@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule numérote séparément la physique (P1 à P18) et la chimie (C1 à C31). Les deux éditions résolvent entièrement 42 des 49 questions principales, dont toute la physique et la cinétique du compartiment organique. Trois questions sont traitées en partie : C10 pour la dénomination de la séparation, C15 pour le calcul des fractions et C17 pour les rôles des électrodes et le bilan de décharge. C5, C9, C14 et C16, consacrées à la production ou à la purification industrielle des halogènes, restent hors couverture.
 
