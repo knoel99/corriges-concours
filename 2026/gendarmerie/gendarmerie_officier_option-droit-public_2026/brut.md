@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4faae6e71242a7282d014f3badd4de7216c1fcbd#diff-0efa5b526a88527c01469e8bf6b686c0fd3ee0e0c0120b4a39628f1ac9e47edf) |
 
 **Problématique** : À quelles conditions les pouvoirs publics peuvent-ils, sous la Ve République, limiter l’exercice des droits et libertés collectives au nom de l’ordre public ou d’autres exigences fondamentales sans en compromettre l’effectivité ?
 
