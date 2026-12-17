@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cce01d7334e750d9f8d4947ce93a9df59903f9de#diff-98b41bf718daae658c5446ea25e6f70e2c751e771b72f5d75d3f402aee2a6a20) |
 
 **Problématique** : Comment les États qui se réclament du Sud global peuvent-ils peser durablement sur les priorités mondiales, les décisions et leur financement tout en restant libres de choisir leurs partenaires ?
 
