@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Que peut signifier *tout faire* pour devenir heureux si le temps nous permet de conduire notre vie tout en nous exposant à des occasions et à des pertes que nous ne commandons qu’en partie ?
 
