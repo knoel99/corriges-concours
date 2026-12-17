@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La feuille officielle donne douze références et leurs dates. Sept poèmes identifiables par leur titre sont analysés sur le texte des poèmes publiés. Le rapport situe l’épisode de Radcliffe au chapitre IV sans en fournir les deux bornes. Les extraits de Kingsley, Okri, Cather et Brontë restent sans repérage. La fiche est partielle.
 
