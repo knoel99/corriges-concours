@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les coefficients de Fourier mesurent la régularité des fonctions périodiques. Les symboles décrivent ensuite les opérateurs qui changent cette régularité et permettent de résoudre une équation différentielle avec un défaut aussi régulier qu’on le souhaite.
 
