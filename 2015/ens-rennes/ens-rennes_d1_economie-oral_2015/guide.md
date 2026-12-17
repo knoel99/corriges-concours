@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille officielle contient 29 intitulés repris ci-dessous dans l’ordre du concours. Après trente minutes de préparation, le jury a observé 10 à 12 minutes d’exposé, puis 10 à 15 minutes de questions. La numérotation indique le rang de lecture sur la feuille. Les numéros 13 et 26 portent le même titre, « Les anticipations ». Les deux propositions en développent des applications différentes.
 
