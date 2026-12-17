@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3f125c421b95be9ddbe1287710d036e3080fd7e#diff-60ecdefe6ff75ec09f0484caab10f8f3f357975862b88db515833f6a27e91347) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3f125c421b95be9ddbe1287710d036e3080fd7e#diff-60ecdefe6ff75ec09f0484caab10f8f3f357975862b88db515833f6a27e91347) |
 
 **L’emploi contre la pauvreté ?**
 

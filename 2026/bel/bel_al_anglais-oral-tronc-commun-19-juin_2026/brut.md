@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La liste officielle comporte onze références. Trois poèmes sont expliqués en entier, ceux de Bradstreet, Donne et Barrett Browning. Pour Muldoon, les passages reproduits dans une thèse permettent une analyse partielle. Pour les sept œuvres de prose, les références indiquées par l’ENS ne délimitent pas les extraits du jour.
 

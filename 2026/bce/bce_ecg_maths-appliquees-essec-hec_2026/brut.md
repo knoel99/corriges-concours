@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a7d8348acb5d09e7554714c4186b851094c371c#diff-3ae9fe728a6d510524a2071b040b728b852c9db94f047205275dec5a55a4d0c7) |
+| Révision (tour 2) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a7d8348acb5d09e7554714c4186b851094c371c#diff-3ae9fe728a6d510524a2071b040b728b852c9db94f047205275dec5a55a4d0c7) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8a7d8348acb5d09e7554714c4186b851094c371c#diff-3ae9fe728a6d510524a2071b040b728b852c9db94f047205275dec5a55a4d0c7) |
 
 Épreuve de 4 heures, sans calculatrice ni document. On note $\|X\|$ la norme euclidienne de $X\in\mathcal M_{d,1}(\mathbb R)$. La matrice $A$ est une $(\varepsilon,\mathcal X)$-isométrie si, pour tout $X\in\mathcal X$, $(1-\varepsilon)\|X\|^2\le\|AX\|^2\le(1+\varepsilon)\|X\|^2$.
 

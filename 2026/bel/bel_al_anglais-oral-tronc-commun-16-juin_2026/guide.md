@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille de l’ENS cite onze titres. Quatre poèmes sont expliqués sur toute leur longueur publiée, ceux de Donne, Shelley, Kunial et Rich. Les vers disponibles du poème de Solie font l’objet d’une explication partielle. Les nouvelles de Jewett et Hawthorne sont étudiées sur leur texte publié, mais les extraits de concours restent à délimiter. Les quatre autres ouvrages sont cités sans passage identifiable.
 

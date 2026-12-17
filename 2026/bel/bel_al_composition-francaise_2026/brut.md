@@ -2,17 +2,14 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | — |
+| Révision (tour 1) | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d41584dc341865880a306efd3e6b1e3be04c71cc#diff-60cc04a825b15fe3760e9edcfbea58008ba69494e7fa384f58e8a3896dac9793) |
+| Révision (tour 2) | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d41584dc341865880a306efd3e6b1e3be04c71cc#diff-60cc04a825b15fe3760e9edcfbea58008ba69494e7fa384f58e8a3896dac9793) |
+| Révision (tour 3) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d41584dc341865880a306efd3e6b1e3be04c71cc#diff-60cc04a825b15fe3760e9edcfbea58008ba69494e7fa384f58e8a3896dac9793) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ee47248c506e9c91bf23d5152546409ae151c201#diff-60cc04a825b15fe3760e9edcfbea58008ba69494e7fa384f58e8a3896dac9793) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ee47248c506e9c91bf23d5152546409ae151c201#diff-60cc04a825b15fe3760e9edcfbea58008ba69494e7fa384f58e8a3896dac9793) |
 
 **Problématique :** comment comprendre la transformation du voyageur sans faire de tout déplacement une initiation nécessairement orientée vers l'accomplissement de soi ?
 

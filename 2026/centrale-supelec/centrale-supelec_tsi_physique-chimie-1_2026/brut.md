@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5ffbe40f99f9083523d7be7a2b1aaaddd97008ae#diff-8e86089e73103f5a18aa89d3dc20d2319b24234b756899f95a78805ce68f4c84) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5ffbe40f99f9083523d7be7a2b1aaaddd97008ae#diff-8e86089e73103f5a18aa89d3dc20d2319b24234b756899f95a78805ce68f4c84) |
 
 Épreuve de 4 heures, calculatrice autorisée. « Construction d'un bâtiment » : 52 questions en quatre parties indépendantes. Axe $(Oz)$ vertical ascendant dans la partie A ; référentiel terrestre supposé galiléen.
 

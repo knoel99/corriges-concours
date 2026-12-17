@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1ef0768a5f10607b5344f701cf8860738bbbccb7#diff-a7a8ea383d6ac861db9006b955bef68350ed7c29d22fbf2339586fe815c0bf03) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3126ab24c1f8140f193024c17cde06f890dacc9#diff-a7a8ea383d6ac861db9006b955bef68350ed7c29d22fbf2339586fe815c0bf03) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3126ab24c1f8140f193024c17cde06f890dacc9#diff-a7a8ea383d6ac861db9006b955bef68350ed7c29d22fbf2339586fe815c0bf03) |
 
 **Question directrice** — À quelles conditions le tremblement devient-il une nécessité littéraire ?
 

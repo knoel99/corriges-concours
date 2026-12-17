@@ -2,19 +2,15 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Contribution (production figures)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Retouches (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Vérification finale (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Contribution (production figures) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Retouches (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Vérification finale (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7b1b45e4a417d052ddb29b67c244720290421a89#diff-3692f9408e3941f4ffcbea070f9824a742e4ecb3e3ec54de38dc344160b97b24) |
 
 La session astra_lettres a révisé les séries communales et leur lecture avec les croquis.
 

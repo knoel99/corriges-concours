@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le rapport énumère 182 billets pour l’ensemble des commissions. Douze feuilles datées en documentent 135. Les 47 autres figurent ici, dans leur ordre au rapport et sans attribution de date. Le numéro indiqué est la position du billet depuis le début de l’annexe, à la page 6. Les billets 112–123 et 136–145 figurent à la page 8, les billets 146–147 et 160–182 à la page 9. Les deux intitulés de chaque billet reçoivent une réponse. Le sujet effectivement choisi est celui que le jury imprime en gras.
 

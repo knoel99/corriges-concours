@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7939b5eb2e0d3eda902ad87c3f476f94de9b41be#diff-083e3eb9ec0a43a7edb4543dc46e3e511a35add03a77ad3a7300c533c6ea2fbd) |
 
 **Problématique** : Comment la traduction peut-elle rapprocher les langues sans effacer leurs différences ?
 

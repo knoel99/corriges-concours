@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ebb7870447ff434aa81ac72e321f904555d7cf12#diff-eae64b8b5ad80fe99756e592c16b68d9c7c7793ea82fd21d230fc2292c8937b4) |
 
 **Problématique de l'exemple d'entraînement** — En quoi l'incipit des *Annales* de Tacite (I, 1) pose-t-il le programme d'une histoire du Principat julio-claudien ?
 

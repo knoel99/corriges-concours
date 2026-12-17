@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/38d3f8794a600a830cdeff21ac8fa6d6716cdc8f#diff-864899cfcd4cb320ca6e4264113cd54d6cffa131e0ced298e0d74a30418d4d67) |
 
 ## Partie commune (14 points) — Station hydro-éolienne de l’île d’El Hierro
 

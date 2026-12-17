@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6697603a5567788b522936484ba6b956120feb2b#diff-907335e619f1a40447c04172bc7ed09abac0880548bd1866352003c28f79f992) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8adac37fe94cdd1ffca8840776932c824f48485f#diff-907335e619f1a40447c04172bc7ed09abac0880548bd1866352003c28f79f992) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9bca23fd0d89f2b7d6794487cb094ee7adb7053c#diff-907335e619f1a40447c04172bc7ed09abac0880548bd1866352003c28f79f992) |
 
 **Question directrice** — Como se constitui a autoridade da imprensa quando mudam os meios de circulação e as figuras do público?
 

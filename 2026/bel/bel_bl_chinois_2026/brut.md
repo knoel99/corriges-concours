@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/81c7f1b0c24817b5360f30471da53652649a274e#diff-f6c2e53516089afcea2a42e3e7e24c4c91c10b66d08d58ed30ad61f356ff3b73) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0611b5e4e0b52293f88a161179253b5a0f2a3972#diff-f6c2e53516089afcea2a42e3e7e24c4c91c10b66d08d58ed30ad61f356ff3b73) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0561f913c97c66bb2cf89056002892bcbe4a0f7d#diff-f6c2e53516089afcea2a42e3e7e24c4c91c10b66d08d58ed30ad61f356ff3b73) |
 
 **Question directrice** — Qui définit les besoins de formation et comment évaluer les décisions qui en découlent ?
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ed4f4aed1459d4d03a774a5ec8cfa2307f0d5b95#diff-1a917f24ffe4a945b55fdbd1832cc42e1f96e419d64bbf383a2d1e3b4b562369) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ed4f4aed1459d4d03a774a5ec8cfa2307f0d5b95#diff-1a917f24ffe4a945b55fdbd1832cc42e1f96e419d64bbf383a2d1e3b4b562369) |
 
 Sujet : *La méthode des moindres carrés* (4 heures, calculatrice autorisée). Notations de l'énoncé : $\langle\cdot,\cdot\rangle$ et $\|\cdot\|_2$ désignent les produits scalaires et normes canoniques.
 

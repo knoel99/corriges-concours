@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule énumère 49 articles aux pages 10 à 12, sans reproduire les feuillets distribués. Les deux éditions commentent 36 textes publiés consultés en entier et proposent 11 préparations limitées aux passages, titres ou sources complémentaires identifiés. Pour les numéros 32 et 33, seule la référence du jury a été retrouvée. Les coupes exactes de l’épreuve restent inconnues.
 

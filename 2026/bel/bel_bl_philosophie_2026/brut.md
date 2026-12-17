@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/756ab8c53a43dcaa499fbdf73f58bc570f73cb97#diff-338bb82f56451ce5d5ea1213bee9cbdab743f18c3c30f52e38961d1c101f91ae) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/661805522b0f028fa9cd2fc138a3c0924258577b#diff-338bb82f56451ce5d5ea1213bee9cbdab743f18c3c30f52e38961d1c101f91ae) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/661805522b0f028fa9cd2fc138a3c0924258577b#diff-338bb82f56451ce5d5ea1213bee9cbdab743f18c3c30f52e38961d1c101f91ae) |
 
 **Sujet** — Peut-on cesser de croire ?
 

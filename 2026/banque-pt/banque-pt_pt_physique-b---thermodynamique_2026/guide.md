@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | 29/07/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/013f1b9501622b508009c08265b2b15cb72af519#diff-e4195c790bb0f80750e4ed51092d8f8faed475cfed32e13084388299be125a0a) |
+| Révision (tour 2) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/013f1b9501622b508009c08265b2b15cb72af519#diff-e4195c790bb0f80750e4ed51092d8f8faed475cfed32e13084388299be125a0a) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/013f1b9501622b508009c08265b2b15cb72af519#diff-e4195c790bb0f80750e4ed51092d8f8faed475cfed32e13084388299be125a0a) |
 
 **Corrigé partiel.** Les réponses couvrent intégralement 26 questions. Les questions 26, 29 et 30 présentent les lois générales de mesure et de transfert thermique. La question 16 est hors périmètre.
 

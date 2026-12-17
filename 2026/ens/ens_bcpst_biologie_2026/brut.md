@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b36c3b794b2ed7e13017780c778ab10fe995d6d3#diff-b667b1da38520c5614af08c5ed7884833da8784ab0a54d5d7cea486508d9ab57) |
 
 **Portée.** La synthèse A, les 11 questions de B et les questions C1 à C5 et C8 sont traitées intégralement. C6 et C7 couvrent les témoins et les comparaisons physiologiques indépendantes. Les comparaisons sous mycotoxine des sous-questions C6b et C7b sont hors périmètre.
 

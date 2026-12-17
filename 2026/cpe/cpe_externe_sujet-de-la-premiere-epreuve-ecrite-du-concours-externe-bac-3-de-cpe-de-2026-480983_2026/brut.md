@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a257b18f0b22b347d9f8928d6defafe2d340c12c#diff-461d3e334f70551215e7589f3fc75e86235f7e6354f799b381061da18b063ed3) |
 
 **Problématique** : Comment la mixité sociale et scolaire peut-elle réduire le poids de l'origine sociale sur les apprentissages et les parcours, alors que les séparations entre établissements peuvent se reproduire au sein des classes ?
 

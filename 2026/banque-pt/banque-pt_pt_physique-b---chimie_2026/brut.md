@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472cb205ca866d8aab95ecd5c9fd39faf2cfcc2b#diff-e7835c551a64bd3e274ac3236263ed89aa82dd3df687e2933da66d68ac36b6f8) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472cb205ca866d8aab95ecd5c9fd39faf2cfcc2b#diff-e7835c551a64bd3e274ac3236263ed89aa82dd3df687e2933da66d68ac36b6f8) |
 
 Épreuve de 2 h, calculatrice interdite, 28 questions réparties en trois parties indépendantes. Les applications numériques sont menées à la main, comme le jour du concours. On note $\dfrac{RT\ln 10}{F} = 0{,}06\ \text{V}$ à 298 K (donnée de l'énoncé).
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée · 13 novembre 2026
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée · 13 novembre 2026
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e69bb09d02127db5b842bbb8c0fb111f643a72ec#diff-743257a64fd848832de9891940b217f9cf52a1ac3e01a933b0fbce0f6647c727) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e69bb09d02127db5b842bbb8c0fb111f643a72ec#diff-743257a64fd848832de9891940b217f9cf52a1ac3e01a933b0fbce0f6647c727) |
 
 **Sujet.** Le court terme est-il l’ennemi du long terme ?
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/75e5daef68fae74cb414263f5102d702e9ca7c1c#diff-a5fc026f4f40b35b166ea651931eee58fa142a1326ff8104f519922d5b9661b3) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/75e5daef68fae74cb414263f5102d702e9ca7c1c#diff-a5fc026f4f40b35b166ea651931eee58fa142a1326ff8104f519922d5b9661b3) |
 
 Épreuve du 16 avril 2026, six heures sans calculatrice. Les questions 11 et 12 comportent une difficulté d’énoncé. On donne les contre-exemples puis la démonstration sous l’hypothèse d’indépendance suffisante.
 

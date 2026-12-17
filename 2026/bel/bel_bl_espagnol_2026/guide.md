@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3046703f4010e7f2cdba68109e32671d80f24b0e#diff-74e831f78d8835dc659a5e321d82d5fac82de1eee64d5ebfc6d93796a1995965) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b45f4ed5a2785e886bccb46fb7e83d2efa78409b#diff-74e831f78d8835dc659a5e321d82d5fac82de1eee64d5ebfc6d93796a1995965) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e3c39c9f1f500bdffc06dcf3acb1faea596e9504#diff-74e831f78d8835dc659a5e321d82d5fac82de1eee64d5ebfc6d93796a1995965) |
 
 **Question directrice** — ¿Quién define lo común cuando España propone reconstruir sus relaciones con sus antiguas colonias americanas?
 

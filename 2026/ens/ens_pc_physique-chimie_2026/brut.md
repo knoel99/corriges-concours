@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | — |
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | — |
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7a997a87c3965d9aee6e86f824bbb6dab4d566a2#diff-c901997561998f5e5ea7a41abc0008fb422250073483130216371d3bb7d1292f) |
 
 **Périmètre du corrigé partiel.** Les questions 1 à 51, 54, 55 et 58 sont traitées intégralement (54 sur 62). En Q62, la réponse décrit les courbes de concentration du cuivre. Les questions 52, 53, 56, 57, 59, 60 et 61 ainsi que la modélisation en Q62 sont hors périmètre. Le sujet rattache le réacteur expérimental au retraitement nucléaire.
 

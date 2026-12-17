@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Deux textes hors programme ont été proposés en LV2 dans la série Langues vivantes. Pour le premier, sur *Ne Zha 2*, le titre et le chapeau ont pu être vérifiés sur le canal de RFI. La dépêche de l’AFP fournit un contexte distinct. Le commentaire de ce premier sujet est donc partiel. Pour le second, sur l’IA comme confidente, le journal publie l’article intégral mais le fascicule de l’ENS n’indique pas les bornes de l’extrait distribué.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La première commission du 22 juin énumère onze références. Dix passages donnent lieu à une explication et à une reprise dans le guide. L’entrée 3 signale la pièce de Lamartine dont la référence ne permet pas encore d’établir le texte avec certitude. Les repères de Stendhal et de Balzac qui s’écartent du témoin consulté sont précisés dans les sections concernées.
 

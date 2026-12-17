@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le rapport Askenazy–Maurel donne, page 3, sept paires d’intitulés. Il prévoit 1 h 30 de préparation, 15 minutes d’exposé et 15 minutes d’entretien. Les documents associés aux tirages ne figurent pas dans le corpus publié utilisé ici. Ces propositions traitent les quatorze intitulés. Les chiffres des exemples pédagogiques servent à éprouver les mécanismes, sans prétendre provenir des documents remis aux candidats. Dans chaque exposé, relier une définition à un fait, expliciter les hypothèses d’un calcul et préparer l’objection qui en précise la portée. Les relances et schémas ci-dessous forment des outils d’entraînement.
 

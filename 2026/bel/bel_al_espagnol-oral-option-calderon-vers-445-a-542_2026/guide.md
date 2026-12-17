@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le jury donne les bornes de cet extrait de la première journée de *La dama duende* et demande une explication en espagnol. La préparation dure 1 h 30. L’exposé dure au plus vingt minutes, puis viennent dix minutes d’entretien. La numérotation retenue dans le titre est celle du jury. Les deux éditions de travail ont un décompte légèrement différent : le début et la fin ont été repérés par les répliques. L’explication suit la première journée, de l’appel de Luis à Ángela jusqu’à sa promesse de galanterie.
 

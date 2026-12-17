@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le jury situe ce passage d’*El entenado* aux pages 71 à 74 de l’édition du concours et donne ses deux bornes. La préparation dure 1 h 30, avec vingt minutes au plus d’exposé en espagnol et dix minutes d’entretien. Le passage s’ouvre sur la courtoisie dont le garçon cherche à comprendre les signes et s’achève sur l’immensité qu’il prête aux fleuves en retrouvant le sol.
 

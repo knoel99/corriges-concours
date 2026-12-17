@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7dbb4d3b638b80c8570b4a369e24d20f257bde71#diff-f062e22febe6cbdbbde9260b0cec221c1532d30424522df55ee103b088f32d56) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7dbb4d3b638b80c8570b4a369e24d20f257bde71#diff-f062e22febe6cbdbbde9260b0cec221c1532d30424522df55ee103b088f32d56) |
 
 Notations : $\binom{j}{i}=0$ si $i>j$ (convention de l'énoncé). Deux défauts de l'énoncé sont corrigés en place. En **Q31**, « la matrice introduite en Q25 » désigne la matrice de la figure 4, introduite en **Q26**. En **Q37**, la convention cohérente est **$b_0=1$** et non $b_0=0$.
 

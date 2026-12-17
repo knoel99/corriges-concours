@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille officielle donne douze références. Quatre poèmes nommément identifiés sont analysés dans leur texte publié. Le jury décrit aussi la scène du brick qui passe devant les naufragés chez Poe (chapitre X) et le début du roman de Doris Lessing. Les deux romans sont traités sur ces passages repérables, dont les bornes du concours restent inconnues. Les six autres extraits ne sont pas identifiés. La fiche est partielle.
 

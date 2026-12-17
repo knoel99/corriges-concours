@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5a1170256c7cd615e63c06bf222118f09e94ac2a#diff-d82e64e299999cc69fd6a908f8aa40e6ac7d331c115ac70ec1348f2100113ba7) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5a1170256c7cd615e63c06bf222118f09e94ac2a#diff-d82e64e299999cc69fd6a908f8aa40e6ac7d331c115ac70ec1348f2100113ba7) |
 
 **Problématique** : les nouvelles convoitises étrangères font-elles de l'Afrique l'objet d'une nouvelle ruée, ou les États africains, en jouant de la concurrence entre puissances, deviennent-ils les acteurs de la reconfiguration de leurs alliances, au risque de nouvelles dépendances ?
 

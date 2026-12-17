@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5025582269fb85f986a9b8d7b3796f0a1a723d52#diff-a0c6a36ce94b4ae45f42fda497002ecd640e2157afcb5952d3b1feeffb30f218) |
+| Révision (tour 2) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5025582269fb85f986a9b8d7b3796f0a1a723d52#diff-a0c6a36ce94b4ae45f42fda497002ecd640e2157afcb5952d3b1feeffb30f218) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5025582269fb85f986a9b8d7b3796f0a1a723d52#diff-a0c6a36ce94b4ae45f42fda497002ecd640e2157afcb5952d3b1feeffb30f218) |
 
 Épreuve de 4 h, sans document ni calculatrice. Thème : fonctions de répartition de couples, fonctions 2-croissantes, copules et théorème de Sklar.
 

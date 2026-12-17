@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3109bf64da7bf55bf16f0b1f0ca78c290c3e6a4c#diff-e444b50901d3521b8be7e96b2c2b990599235040c9c2a78f3a9f3a5f4e3bdd37) |
 
 L’épreuve de quatre heures relie un trajet de course à la voile, la propagation du son, une faille transformante, la thermométrie du Pacifique et un arc volcanique. Commencez par identifier ce qui est mesuré sur chaque figure. Une durée peut changer sous l’effet de la distance, de la célérité ou des deux. Le document officiel place successivement en annexe les sept figures numérotées, après les 28 questions.
 

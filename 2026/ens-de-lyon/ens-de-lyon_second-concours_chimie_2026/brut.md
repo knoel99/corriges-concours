@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a078bfe48ea79efb9ef439760815c1f89fd9c84e#diff-30ce37ac4f43f1f212c2762e45f0a44ac9c83e2f289f8932302e8bde60479bb9) |
 
 **Périmètre du corrigé.** Les questions 1 à 54, 56 et 57 sont traitées dans les deux éditions, soit 56 questions sur 57. La préparation du triflate de méthyle demandée en question 55 est hors périmètre.
 

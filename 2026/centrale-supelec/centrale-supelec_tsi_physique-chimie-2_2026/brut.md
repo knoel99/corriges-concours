@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d53441e7b6dc4538bb0acb001470e38ebca7d6de#diff-e0655e523ffaecc8134d95c67f1dcfb33d4da045c8afe9afbf8e4c5ac5b10957) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d53441e7b6dc4538bb0acb001470e38ebca7d6de#diff-e0655e523ffaecc8134d95c67f1dcfb33d4da045c8afe9afbf8e4c5ac5b10957) |
 
 **Faire face aux inondations.** Durée 4 h, calculatrice autorisée. Trois parties indépendantes, 48 questions. Questions à prise d'initiative : Q26, Q31, Q48.
 

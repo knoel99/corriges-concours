@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d97aa0131334eb1b8527418832fd2f83050aa02a#diff-d9f299ba4f5495fac06d1333b1f8a19b0b0b1a992c8ee877b366e1d0d0dd170b) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8293be127e33b5384decddcd86c7f3d9a69a00f6#diff-d9f299ba4f5495fac06d1333b1f8a19b0b0b1a992c8ee877b366e1d0d0dd170b) |
 
 **Sujet** — Que peut-on attendre d’une banque centrale ?
 

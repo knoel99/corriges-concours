@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/556f0d69206f9cf9d47f8bd3b7135fe7a67ebe11#diff-fd14b9a01ebd7ee349e756332d956741c1f05365364280ef8d9861ee096cdcf4) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/556f0d69206f9cf9d47f8bd3b7135fe7a67ebe11#diff-fd14b9a01ebd7ee349e756332d956741c1f05365364280ef8d9861ee096cdcf4) |
 
 **Problématique commune** : chaque dossier de cinq documents (trois textes de presse, deux documents iconographiques ou statistiques) confronte un progrès ou une prospérité à son revers (discriminations, climat, développement, tourisme de masse). La synthèse restitue objectivement les idées du dossier, les relie et répond à la question posée, sans avis personnel ni information extérieure.
 

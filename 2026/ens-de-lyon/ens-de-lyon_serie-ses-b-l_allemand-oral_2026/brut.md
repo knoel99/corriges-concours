@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule identifie huit articles sans fournir les feuillets distribués. Les articles de Deutschlandfunk, Focus et heise ont été lus en entier. Pour les cinq articles de Die Zeit, les explications portent sur les passages publiquement consultables. Les limites des éventuelles coupes de l’ENS restent inconnues.
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/420c016e4380951742b60c93ed3143ee7480ffe3#diff-7f65e7349b06211465851864797c231ee376f0fc2c98fac8ced7d6c206237562) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/420c016e4380951742b60c93ed3143ee7480ffe3#diff-7f65e7349b06211465851864797c231ee376f0fc2c98fac8ced7d6c206237562) |
 
 **Problématique** : *whether a university degree is still worthwhile in the UK now that it leaves most graduates heavily in debt* (coût croissant et dette d'un côté, valeur personnelle et sociale de l'autre).
 

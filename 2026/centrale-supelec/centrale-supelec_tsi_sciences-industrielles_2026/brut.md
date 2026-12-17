@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | — |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/06a90c676ff249f7b261007a4e5ff5442f8e3a77#diff-96aac8f373702fba600f2767dfcb7562f7c3fbb7a1b0a344ce956c482f1bd266) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/06a90c676ff249f7b261007a4e5ff5442f8e3a77#diff-96aac8f373702fba600f2767dfcb7562f7c3fbb7a1b0a344ce956c482f1bd266) |
 
 Épreuve de 4 heures, calculatrice autorisée, avec un document réponse (DR1 à DR5). Sujet : le télésiège débrayable « Vologne Express » (La Bresse - Hohneck). Les données numériques sont celles du tableau de fin d'énoncé :
 

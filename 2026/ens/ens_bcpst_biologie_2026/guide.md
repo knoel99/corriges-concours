@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b36c3b794b2ed7e13017780c778ab10fe995d6d3#diff-035df73fb1ca3c79fd4c6b409619e6b6cb3fb9513f9ee026b2f957ea0e89ec95) |
 
 L’épreuve dure six heures. Les durées conseillées sont de deux heures pour la synthèse, deux heures et quart pour l’intestin et une heure trois quarts pour l’extravasation. Pour chaque document, repérer d’abord la population observée, le témoin et la grandeur portée en ordonnée.
 

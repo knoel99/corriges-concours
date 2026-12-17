@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le fascicule du 19 juin donne 5 questions indépendantes. Après le tirage entre histoire grecque et histoire romaine, le candidat choisit une des deux questions proposées dans le domaine tiré. Il dispose de 1 h 30 de préparation sans ouvrage. Il présente une seule question pendant vingt minutes, puis s’entretient dix minutes avec le jury. Les réponses ci-dessous sont des propositions de leçon. [Fascicule officiel](https://www.ens.psl.eu/sites/default/files/al_option_histoire_ancienne_opt_lcl_sujets_19_juin_2026.pdf) · [Rapport de l’option](https://www.ens.psl.eu/sites/default/files/2026_al_rapport_oral_histoire_ancienne.pdf)
 

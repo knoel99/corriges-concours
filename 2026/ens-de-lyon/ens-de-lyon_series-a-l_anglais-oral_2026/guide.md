@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le répertoire officiel donne 178 références et aucune coupure de presse. Sur les 45 passages littéraires identifiables, 43 sont commentés sur le texte et deux poèmes de Brooks sur les observations du jury. Pour les 133 articles, 65 notices utilisent une version publiée et 10 un passage publié. Pour 16 autres, un document de contexte ou une notice est distingué du texte du concours. Les 42 derniers sont abordés à partir de leur intitulé. La coupe effectivement remise aux candidats reste inconnue pour les 133 articles.
 

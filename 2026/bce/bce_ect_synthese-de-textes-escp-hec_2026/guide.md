@@ -2,6 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/662ee8d1b36ead5aed69b84e51bba8c72050f151#diff-0f662daa439ec9e3cebec9e91d3a421f378b25c5bba1f4ab61f1efc1cec6c653) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/662ee8d1b36ead5aed69b84e51bba8c72050f151#diff-0f662daa439ec9e3cebec9e91d3a421f378b25c5bba1f4ab61f1efc1cec6c653) |
+
 **Rédaction initiale** · claude-opus-5-5 · configuration complémentaire non renseignée
 
 **Relecture antérieure** · configuration non renseignée
