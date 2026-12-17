@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le sujet utilise des puissances à la fois volumique et surfacique. Les indices et les unités permettent de comparer les expressions imprimées aux intégrales de Joule. Le flux de surface ainsi établi sert ensuite dans toutes les conditions thermiques.
 
