@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’oral demande six réponses en français sur l’article de Herman Cappelen et Josh Dever, *Introspective Machines: Are LLMs Better at Self-Reflection Than Humans?* Le candidat peut compléter en anglais. Les prises de position ci-dessous sont une proposition argumentée. [Sujet bilingue de l’ENS-PSL](https://www.ens.psl.eu/sites/default/files/cogsci_sujet-oral-sil-2026-1.pdf) [Article publié en 2025](https://doi.org/10.1111/phpe.12201) [Texte des auteurs en accès libre](https://philpapers.org/archive/CAPIMA.pdf)
 
