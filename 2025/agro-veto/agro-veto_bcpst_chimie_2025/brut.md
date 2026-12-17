@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le sujet « Les défenses naturelles du monde végétal » comprend 45 questions. Les numéros des composés et des documents renvoient à l’énoncé BCPST-0325.
 
