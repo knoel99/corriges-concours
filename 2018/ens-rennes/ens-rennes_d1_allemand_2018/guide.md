@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Les pages 1 et 2 du rapport identifient les problèmes de traduction, citent plusieurs segments et donnent la question de composition à la page 2. On peut recouper ces segments avec une autre adaptation de « Schluss mit der ständigen Erreichbarkeit », dans un examen madrilène. Les bornes du sujet rennais et le libellé de toutes ses phrases restent inconnus.
 
