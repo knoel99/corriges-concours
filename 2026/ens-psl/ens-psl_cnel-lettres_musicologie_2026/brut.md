@@ -1,8 +1,10 @@
 # ENS-PSL, CNEL Lettres 2026 — Musicologie · Corrigé brut partiel
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur. L’énoncé est connu par le rapport du jury. La partition distribuée et l’enregistrement de la double écoute restent à identifier.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 ## Ce que demande l’épreuve
 
