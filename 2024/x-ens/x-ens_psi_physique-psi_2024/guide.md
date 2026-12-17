@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Trois expériences ont en commun la microgravité. Dans la première, suivre la séparation entre mouvement radial et azimutal. Dans la deuxième, comparer la vitesse d’une onde longitudinale à la dispersion de la flexion. Dans la troisième, garder la même convention de phase du champ jusqu’au signe de la polarisabilité.
 
