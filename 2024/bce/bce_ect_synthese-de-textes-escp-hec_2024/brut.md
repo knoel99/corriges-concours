@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a151c95f9fcbca1947eb46e10bbc1e5e383ce94#diff-d54134790d3889c5efc92c2408b5c2ca034281288466c0585495d29fd0e3528a) |
 
 **Problématique** : La fraternité peut-elle fonder une cité ouverte à tous ?
 
