@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4809a29219a9d65f15e40c2a526ba41de726835b#diff-f4c1dc568689e5b77561bde877be9842112729f2b97e3d2ce17dae3c9350a7b7) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4809a29219a9d65f15e40c2a526ba41de726835b#diff-f4c1dc568689e5b77561bde877be9842112729f2b97e3d2ce17dae3c9350a7b7) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4809a29219a9d65f15e40c2a526ba41de726835b#diff-f4c1dc568689e5b77561bde877be9842112729f2b97e3d2ce17dae3c9350a7b7) |
 
 **Problématique** : une dette commune pérenne de l'Union européenne est-elle justifiée et soutenable, quels risques fait-elle peser sur l'Union et sur la France, et quelle position la France doit-elle défendre — avec quelles modalités, quelles contraintes et quel plan d'action — dans la négociation du prochain cadre financier pluriannuel (CFP 2028-2034) ?
 
