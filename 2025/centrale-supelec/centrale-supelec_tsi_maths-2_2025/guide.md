@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8cf55d5fefe782c270c2c23127778ddc722c4fc3#diff-80aa9b1916cacc86e9c384fe54283483175d25bee8c3707e37dae1e80aa79c26) |
 
 ## Présentation du sujet
 
