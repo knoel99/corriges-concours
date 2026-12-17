@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Le 11 septembre 1419, à Gisors, deux groupes conviennent de ce qu'il adviendra de la ville à la date du 18 septembre. John Cornwall agit par commission du duc de Clarence au nom d'Henri V d'Angleterre. Il appose son sceau à un acte dont le bénéficiaire politique est son souverain. Gisors, dans le Vexin normand, est prise dans l'entreprise anglaise de conquête de la Normandie, reprise en 1417 après la victoire anglaise d'Azincourt en 1415. Rouen est déjà tombée en janvier 1419. En France, les crises de Charles VI et l'affrontement entre Armagnacs et Bourguignons affaiblissent la conduite de la guerre. La veille de l'accord de Gisors, le duc de Bourgogne Jean sans Peur a été tué à Montereau. Cette proximité de dates situe le traité dans un royaume en crise, sans prouver que ses clauses aient été rédigées en réaction à l'événement. Conservé à la Bibliothèque nationale de France, l'acte rend possible un changement d'obéissance dans une ville déterminée. Comment une force victorieuse à l'échelle régionale obtient-elle, par un accord écrit, des engagements qu'une simple revendication dynastique ne suffit pas à lui assurer ?
 
