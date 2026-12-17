@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 47 des 53 questions ou sous-questions terminales. Les deux premières questions sont celles de l’introduction. Les questions II.2.a, II.2.c, III.B3.a, III.B6.a–b et IV.D2.d sont hors couverture. La corrosion du fer, la dureté de l’eau, le champ cristallin, la cinétique, le dosage potentiométrique et la stéréochimie des produits sont développés. L’original et le rapport commun Paris–Lyon ont été consultés.
 
