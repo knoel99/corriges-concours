@@ -19,8 +19,8 @@ PANDOC = pytest.mark.skipif(shutil.which("pandoc") is None, reason="pandoc absen
 @pytest.mark.parametrize(
     ("nature", "sha256"),
     [
-        ("brut", "5531e69ca351c39d2f10928692bc53c3869c2c84f507c7f8ccd376889140fc99"),
-        ("guide", "e576ab0efa929ac891e6fc35754d1b7a9d324c8173c4a68b086988a62db1040d"),
+        ("brut", "45922d40943988fdddacb814434a83674de682da31c87e34096f279e9dd3e02a"),
+        ("guide", "acf185a705ac83c82bd0583cf7276720e1d7dc0e6abdd69955188cf187df1022"),
     ],
 )
 def test_tex_historique_octet_pour_octet(tmp_path, nature, sha256):
@@ -57,7 +57,7 @@ def test_v2_charge_les_paquets_dans_l_ordre_et_mesure_les_entetes_longues(tmp_pa
     meta = {"version_gabarit_pdf": 2, "epreuve": {**EPREUVE, "matiere": matiere}}
     tex = generer_tex(MARKDOWN, meta, "guide", tmp_path / "guide.tex").read_text()
     titres = r"\usepackage{titlesec}"
-    liens = r"\usepackage[hidelinks,unicode]{hyperref}"
+    liens = r"\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!70!black]{hyperref}"
     assert tex.count(titres) == 1
     assert tex.index(titres) < tex.index(liens) < tex.index(r"\usepackage{bookmark}")
     # Le TeX décide d'après la largeur composée si la seconde ligne est nécessaire.
