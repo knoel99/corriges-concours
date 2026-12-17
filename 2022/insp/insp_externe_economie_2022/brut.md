@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3013e8717bad7e9482ea3dfcc571034e4b00929f#diff-ecaa3f76704d20609bff7734ba3980e58089b0249bd63ec6613b616d59b5b672) |
 
 **Problématique** : Comment l’immigration modifie-t-elle l’emploi, les revenus et les finances publiques, et de quels ajustements dépendent l’ampleur et la répartition de ses effets ?
 
