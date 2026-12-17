@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le sujet appelle dimension VC le plus grand cardinal d’une partie pulvérisée **augmenté de 1**. Nous employons cette convention dans toutes les réponses. La trace sur $U$ est la famille des intersections des hyperarêtes avec $U$.
 
