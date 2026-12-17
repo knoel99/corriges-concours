@@ -1,10 +1,11 @@
 # ENA Externe — Question contemporaine 2016 · Corrigé guidé
 
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra high ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet.** La France a-t-elle toujours vocation à porter des valeurs universelles ?
 
