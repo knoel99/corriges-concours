@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/62d6ca45e66b93ad7ab6a474ecc0bf2773558007#diff-3a3021c250c6c40d02454346ef83abd0263f778dea9842b46deb52939e930155) |
 
 **Problématique** : si la maîtrise des techniques de l'information et de la communication ne se déduit pas de l'usage quotidien que les élèves en font, comment l'école peut-elle faire de ces techniques une véritable formation de l'esprit critique, de la réflexion et de la citoyenneté ? Et à quelles conditions la politique éducative et pédagogique d'un EPLE peut-elle conduire à un usage raisonné, c'est-à-dire à la fois émancipateur et maîtrisé, des ressources numériques ?
 
