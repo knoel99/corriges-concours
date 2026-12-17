@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Au comptoir d'un fourbisseur parisien, celui qui prépare et vend des armes blanches, Louis-Sébastien Mercier choisit de regarder la femme qui sert le client. Ce détail, aux lignes 2 à 5, rend visible un travail que le titre du maître de métier risque de laisser dans l'ombre. Dans le *Tableau de Paris*, publié de 1781 à 1788, Mercier parcourt les rues, décrit des occupations ordinaires et prend parti sur les mœurs de ses contemporains. Le document est un choix d'extraits livré dans une édition de 1979. Les coupures interdisent d'y voir le chapitre intégral, tandis que le présent et la deuxième personne invitent le lecteur à regarder une scène familière. Comment cette chronique d'une économie urbaine animée par des femmes mène-t-elle à la défense d'une répartition des métiers entre les sexes ? Le comptoir donne à l'observateur des indices sur la division du travail. Il en tire des conclusions sur le pouvoir dans le couple, avant de demander à l'administration de garantir aux femmes un domaine professionnel qu'il estime naturel.
 
