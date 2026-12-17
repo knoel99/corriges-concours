@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Des files de tri aux graphes parfaits.** Le nombre optimal de files est donné par la plus longue sous-séquence décroissante. Ce résultat permet de colorer les graphes de permutation. Pour les graphes triangulés, la preuve passe par les séparateurs minimaux et l’ordre d’élimination simplicial.
 
