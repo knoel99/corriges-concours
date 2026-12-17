@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le jury donne 13 exemples de sujets tirés à la page 2 de son rapport. La feuille exhaustive des tirages manque. Les numéros ci-dessous suivent l’ordre des puces imprimées. Après trente minutes de préparation, le jury a observé 10 à 12 minutes d’exposé, puis 10 à 15 minutes de questions.
 
