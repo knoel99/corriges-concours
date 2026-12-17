@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Invariants des formes binaires.** Le degré d’un polynôme en plusieurs variables est lexicographique dans la partie III. Dans les parties IV et V, le degré total en les coefficients et le poids d’un monôme sont distingués. Le dernier argument construit explicitement la projection sur les invariants.
 
