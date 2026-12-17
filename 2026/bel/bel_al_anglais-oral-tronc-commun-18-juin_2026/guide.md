@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur les dix références de la feuille officielle, le poème de Harjo est expliqué en entier. Trois vers attestés du poème d’Armitage permettent un exercice partiel. La nouvelle de Chopin est expliquée à partir de son texte publié, sans identification des bornes de l’extrait du concours. Les sept autres passages ne sont pas délimités par la feuille officielle.
 
