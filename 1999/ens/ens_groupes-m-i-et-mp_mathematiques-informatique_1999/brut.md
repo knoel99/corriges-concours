@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Polynômes creux.** L’épreuve commune aux groupes M, I et MP compte les opérations arithmétiques et leur attribue aussi un coût égal à la somme des tailles de leurs opérandes, avec $\operatorname{taille}(u)=\log_2(2+|u|)$. La représentation creuse garde les couples $(a_j,\beta_j)$ par exposants strictement décroissants. Le cahier original compte six pages. Le registre ne rattache aucun rapport à cette composition.
 
