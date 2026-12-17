@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment des imams bénévoles en viennent-ils à tenir durablement un rôle coûteux, et pourquoi les rétributions de ce rôle ont-elles une valeur différente selon leurs positions et leurs trajectoires sociales ?
 
