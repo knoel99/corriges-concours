@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 On écrit $v_0=(0,0,1)$, $B(u,v)=3x_ux_v+3y_uy_v-z_uz_v$ et $H$ pour la nappe supérieure de $B(v,v)=-1$.
 
