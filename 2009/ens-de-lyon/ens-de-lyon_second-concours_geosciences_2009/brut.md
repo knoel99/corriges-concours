@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 26 questions sont traitées à partir du scan officiel et du rapport écrit. Les mesures de carte et de photographie sont données avec leur précision de lecture. Le gradient de la bordure à 5 kbar fait l’objet d’une estimation conditionnelle, car l’isoplèthe 0,5 imprimée ne rejoint pas cette pression. La dernière carte porte le numéro 13 dans le document et le numéro 12 dans la consigne.
 
