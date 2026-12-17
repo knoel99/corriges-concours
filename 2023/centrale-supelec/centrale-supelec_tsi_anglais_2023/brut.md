@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/06520923a19329be57b14abed84f74fe8a2c52d3#diff-19260dce8a360f385929e846ea8d0b241522eed2e29f1b5f78cdae84c6ea6836) |
 
 **Problématique** : Comment le sport peut-il rapprocher des adversaires alors que les États, les spectateurs et les athlètes ne donnent pas le même sens à la compétition ?
 
