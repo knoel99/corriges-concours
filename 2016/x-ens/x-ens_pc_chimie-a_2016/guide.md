@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions corrigent entièrement 39 des 63 questions et apportent des réponses partielles à sept autres. Q11 traite pression et température, Q18 le diagramme de phases, Q27 la sécurité des dendrites, Q46 l’interaction des orbitales, Q48 l’attribution IR et le rôle de la base, Q52 les deux bandes IR et Q61 la relation E/Z. Les 17 autres questions sont signalées hors couverture. Les figures des électrodes et des orbitales ont été relues dans le fascicule officiel, avec le rapport de chimie A 2016.
 
