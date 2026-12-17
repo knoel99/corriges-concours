@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’épreuve met en relation une équation de Schrödinger et une évolution de courbe spatiale. Le profil complexe de la première partie a une énergie conservée. Dans la dernière, la courbure et la torsion du profil géométrique déterminent explicitement la phase de la solution.
 
