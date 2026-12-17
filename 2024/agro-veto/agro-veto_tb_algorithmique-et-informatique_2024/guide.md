@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure 45 minutes et comprend trois parties indépendantes. Le rapport du jury relève que le tri par sélection et la dichotomie ont posé des difficultés. Pour les tester sur papier, utilisez une liste courte et notez l’indice conservé à chaque passage. Pour les images, choisissez un rectangle de dimensions différentes afin de repérer une inversion.
 
