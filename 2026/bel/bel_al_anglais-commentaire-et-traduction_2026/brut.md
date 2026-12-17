@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Retouches** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Retouches | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Question directrice** — How does Shelley make the limits of Victor's testimony felt in the very intensity of his account?
 
