@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 49 questions ou rubriques repérées, dont 48 traitées intégralement. Réponses partielles : 2.15.
 

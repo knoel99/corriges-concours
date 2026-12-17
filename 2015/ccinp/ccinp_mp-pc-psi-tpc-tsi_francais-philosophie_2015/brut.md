@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Dans quelle mesure la guerre relève-t-elle, selon les œuvres du programme, d'une compétition réglée et d'un jeu de hasard — et cette part ludique peut-elle subsister dans la guerre moderne ?
 

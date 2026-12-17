@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : Comment le droit peut-il, dans un établissement public local d’enseignement, garantir à chaque élève un traitement juste et lui donner les moyens de participer aux décisions collectives ?
 

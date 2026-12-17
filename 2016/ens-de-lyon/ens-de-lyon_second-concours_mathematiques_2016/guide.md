@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition et le rapport de Denis Serre étudient les polynômes de Bernstein par deux voies, l’action sur les polynômes de degré borné puis l’approximation probabiliste. Dans toutes les formules contenant un échantillon de taille n, on prend n au moins égal à un.
 

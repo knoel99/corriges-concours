@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les tâches ont une durée unitaire et les dépendances sont orientées du prédécesseur vers le successeur. Les fonctions utilisent les opérations de la bibliothèque Caml du sujet. Les parties I et V ne comportent pas de questions.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment la guerre peut-elle faire oublier les fins pour lesquelles on la mène, jusqu’à rendre sa cessation impensable, et qu’est-ce qui permet encore d’en concevoir le terme ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : Comment le service public d’éducation peut-il personnaliser les parcours pour que tous les élèves apprennent et participent à la vie commune, sans que l’aide apportée à certains les mette à l’écart ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur 78 questions imprimées, 42 sont entièrement corrigées, trois le sont en partie et 33 restent hors couverture. Le problème 1 couvre les questions 1 à 22 et 25 à 40. Le problème 2 couvre les questions 2, 13, 14 et 38. Les réponses partielles portent sur la configuration de la lysine (P2.3), le nombre d’oxydation local du carbone (P2.7) et l’interprétation indépendante du spectre de l’énone (P2.28). Chaque autre question est indiquée à sa place. La rédaction suit les dix-neuf pages du sujet et les commentaires correspondants du jury.
 

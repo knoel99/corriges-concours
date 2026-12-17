@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Deux exercices (équation différentielle et série entière ; famille sommable et loi conjointe) et un problème sur la fonction Digamma (fonction Gamma, formules de Gauss et de Weierstrass, série de la digamma, caractérisation, urne de Pólya). Les 26 questions sont traitées dans l'ordre du sujet.
 

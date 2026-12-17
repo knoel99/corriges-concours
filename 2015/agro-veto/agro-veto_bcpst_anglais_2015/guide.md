@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Le sujet rassemble trois langues obligatoires. Cette édition couvre l’anglais, pages 3 et 4 du PDF. L’épreuve dure deux heures. Le thème et la compréhension valent six points chacun, l’essai huit points. Les propositions tiennent compte de la rubrique « Anglais obligatoire » du rapport commun de 2015.
 

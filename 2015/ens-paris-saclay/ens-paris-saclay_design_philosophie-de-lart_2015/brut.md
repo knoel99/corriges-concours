@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions la mise en forme des usages par le design constitue-t-elle une fabrication de dispositifs, et quelle prise ces dispositifs laissent-ils à celles et ceux dont ils orientent la conduite ?
 

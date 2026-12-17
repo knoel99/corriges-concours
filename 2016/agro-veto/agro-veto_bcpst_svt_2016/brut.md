@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Himalaya-Tibet et couleur des fleurs, de la synthèse des pigments à la reproduction* · A–0116. Les 19 questions de géologie, les sept groupes documentaires et les deux bilans de biologie sont traités. Les schémas sont des reconstructions originales.
 

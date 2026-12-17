@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 27 supports sont repris dans leur ordre de lecture. Chaque repère thématique a été attribué à partir du passage reproduit. Le lien ouvre sa page dans le fascicule institutionnel. Le rapport demande une réflexion personnelle étayée à partir du texte et un échange sur les motivations pour intégrer le département droit-économie-management. Un point de départ concret pour cet échange est une question rencontrée en cours ou dans une lecture, la méthode avec laquelle elle pourrait être étudiée et la formation dont on aurait besoin pour le faire.
 

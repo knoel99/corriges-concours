@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : Pourquoi l’École en est-elle venue à faire d’un climat scolaire serein à la fois une condition de la réussite et une fin de l’éducation, et comment le CPE peut-il y contribuer avec l’ensemble de la communauté éducative ?
 

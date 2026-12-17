@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : La réalité du temps vécu se réduit-elle à l’instant où quelque chose arrive, ou cet instant tire-t-il lui-même sa réalité de la durée qu’il prolonge et transforme ?
 

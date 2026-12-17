@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment une intervention visant l’emploi modifie-t-elle les choix d’implantation des entreprises et des ménages, et dans quelles conditions peut-elle affaiblir l’attractivité du territoire bénéficiaire ou de ses voisins ?
 

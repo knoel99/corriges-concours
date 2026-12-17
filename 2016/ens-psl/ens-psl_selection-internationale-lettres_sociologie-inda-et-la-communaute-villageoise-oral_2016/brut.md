@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment le destin contrasté d’un même programme à El Chirimoyo permet-il à Daniele Inda d’expliquer dans quelles conditions l’action publique transforme les pratiques et les formes d’appartenance collective ?
 

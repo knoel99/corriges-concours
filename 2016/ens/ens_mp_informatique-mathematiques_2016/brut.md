@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les distributions sont des vecteurs colonnes. Au rang $k$, la lettre est $A$ si la première coordonnée de $M^kX$ atteint ou dépasse le seuil, et $B$ si elle lui est strictement inférieure. La notation $A^\omega$ désigne une suite infinie de lettres $A$.
 

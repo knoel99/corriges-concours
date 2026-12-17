@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet étudie le spectre des graphes finis, depuis le minimax jusqu’aux cisaillements de Gabber–Galil. Sauf mention contraire, une somme sur les arêtes non orientées compte chaque paire voisine une seule fois. Le rapport du jury précise deux coquilles de notation dans les définitions.
 

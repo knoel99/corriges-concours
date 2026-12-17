@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Un banc de laboratoire reproduit les mouvements relatifs des deux satellites d’un télescope. Les valeurs numériques lues sur les courbes sont arrondies. Les parties I et III du sujet présentent le système et la génération du code sans poser de question.
 

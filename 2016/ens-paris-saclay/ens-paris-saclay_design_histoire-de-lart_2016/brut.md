@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment, dans les économies d’abondance de 1953 à 2000, la publicité en vient-elle à orienter la conception des objets et des images ainsi que les conduites de leurs publics, et à quelles conditions le design garde-t-il d’autres finalités ?
 

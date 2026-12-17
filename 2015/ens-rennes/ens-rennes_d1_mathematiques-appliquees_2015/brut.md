@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les trois exercices du cahier R 15-83 portent sur les données d’emploi et de salaires, la production d’une confiserie et les antécédents d’une fonction logarithmique. Les calculs statistiques utilisent les valeurs du tableau imprimé.
 

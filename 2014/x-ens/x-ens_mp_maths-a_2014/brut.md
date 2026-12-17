@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Formes quadratiques et groupes d’isométries.** On écrit $\widetilde q$ pour la forme polaire. Le corps est de caractéristique nulle. Seule la deuxième partie utilise des propriétés propres aux réels.
 

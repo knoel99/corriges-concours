@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelles conditions la professionnalisation, en rendant possible un engagement durable sans fortune personnelle, ouvre-t-elle le recrutement politique et préserve-t-elle l’autonomie de jugement des représentants ?
 

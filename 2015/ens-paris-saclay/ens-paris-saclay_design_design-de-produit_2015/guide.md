@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le rendez-vous des feuilles est une station de cadrage à deux hauteurs pour observer les transformations d’un arbre depuis une allée de parc. Le PDF institutionnel compte deux pages et se termine par la mention de fin. Le texte décrit des images de parcs indicatives qui ne sont pas reproduites dans ce fichier. La demande autorise explicitement à traiter une autre expérience. Les 4 planches numérotées et anonymes sont au format 420 × 297 mm. Les échelles indiquées valent pour une planche seule imprimée sur A3 à 100 %.
 
