@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3fe7e14e52e6c8c509ff2c0539f7ae7ea8cdfd45#diff-a525db261ed357ce6d786ce1e053d741344ce570b6d4a938471c44e397862981) |
 
 **Périmètre.** La synthèse et les Q1, 5 et 11 à 18 sont traitées. La Q6 couvre les rôles de l’actine et du témoin de comparaison. L’attribution du fragment en Q6 et les expériences des Q2 à 4 et 7 à 10 restent hors couverture.
 
