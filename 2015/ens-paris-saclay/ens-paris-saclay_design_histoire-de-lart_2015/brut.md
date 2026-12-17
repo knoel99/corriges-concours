@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment la diversification des marchés reconfigure-t-elle la mise en visibilité des objets et des images entre 1953 et 2000, et jusqu’où cette logique marchande explique-t-elle les usages du *display* dans le graphisme et le design ?
 
