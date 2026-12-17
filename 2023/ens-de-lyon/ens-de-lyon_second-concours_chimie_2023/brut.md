@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les questions 1 à 7 et 11 à 63 sont traitées (60 questions sur 63). Les questions 8 à 10 sur le réglage d’un réacteur où se forme du sulfure d’hydrogène sont hors de la présente édition.
 
