@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Automates, points fixes et équivalence de langage.** Un état accepte un mot lorsque le parcours de ses lettres aboutit à une sortie 1. On cherche à décider si deux états acceptent les mêmes mots, puis à calculer toutes les classes en une seule fois.
 
