@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule du matin du 24 juin imprime six références. Le passage de Proust est répété aux places 4 et 6 avec les mêmes pages et les mêmes bornes. Les cinq textes différents sont expliqués dans leur ordre de première apparition. Le rapport précise que le candidat choisit un seul des deux textes de son billet. La liste ne documente pas les paires.
 
