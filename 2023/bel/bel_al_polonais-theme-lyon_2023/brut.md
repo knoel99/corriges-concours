@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/48c1cb8fb3de26c2d075453e3bcd3f763834c0e4#diff-a9be53ef6fb0aa48f4e5880cf0dd7ee9fd63005ebd59f14099a1bb439048d2a1) |
 
 **Problématique** · Comment restituer en polonais le point de vue du texte français et le déroulement des actions ?
 
