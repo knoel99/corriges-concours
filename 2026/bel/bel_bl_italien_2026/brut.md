@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c5d8d79a676a5e4d96939259a9ab9b02635f18b8#diff-ef5c45865c2d5df31e4321bbc0de15d24e17fbfbc639887bf6058a11d1a0cbda) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2f16a6715aea70f9329a963c46389a0f0a834536#diff-ef5c45865c2d5df31e4321bbc0de15d24e17fbfbc639887bf6058a11d1a0cbda) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6644a825f0d6a26a3ae8178a26522b28556127c6#diff-ef5c45865c2d5df31e4321bbc0de15d24e17fbfbc639887bf6058a11d1a0cbda) |
 
 **Question directrice** — Chi riconosce l’appartenenza italiana, e che cosa cambia quando prende la parola chi dovrebbe essere riconosciuto?
 
