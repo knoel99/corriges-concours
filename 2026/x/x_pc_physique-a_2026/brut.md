@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | 27/07/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/db541ce466692879990677fcc124acb13a384927#diff-0ba70519c1825b037764657e6882a61f24b55fa1eb5f382c1c49dd123e2b4379) |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/db541ce466692879990677fcc124acb13a384927#diff-0ba70519c1825b037764657e6882a61f24b55fa1eb5f382c1c49dd123e2b4379) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/14bea58aff5817fb771671c87a97fb969edb78fe#diff-0ba70519c1825b037764657e6882a61f24b55fa1eb5f382c1c49dd123e2b4379) |
 
 *Techniques modernes de spectrométrie de masse de molécules complexes.* Durée 4 h, calculatrice interdite. 43 questions, deux parties indépendantes.
 
