@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/922c34994a7f6fff693aef5a2e3e759d022a037b#diff-8b5c682591e8641a873d5e7829495285279e364aa53fba9396a3f21fa68077f9) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/922c34994a7f6fff693aef5a2e3e759d022a037b#diff-8b5c682591e8641a873d5e7829495285279e364aa53fba9396a3f21fa68077f9) |
 
 **Problématique** : le monde se désoccidentalise moins par un rejet de l'Occident que par l'appropriation de ses instruments ; cette émancipation, réelle mais inachevée, différenciée et réversible, met fin au monopole occidental sur la puissance et sur l'universel sans faire sortir le monde du cadre qu'il a construit.
 
