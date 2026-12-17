@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Transmission dans les arbres.** Le sujet XULC de quatre heures utilise le modèle du téléphone, avec un seul voisin par sommet et par étape. Tous les programmes utilisent OCaml. Le temps écoulé et le nombre total d’appels sont comptés séparément.
 
