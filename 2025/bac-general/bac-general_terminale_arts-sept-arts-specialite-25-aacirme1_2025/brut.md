@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b705a8dcd2190e62739547cf71e7dd0b54df4318#diff-a18058fcc3bdff5fe0b4c71fe9d4d23a59cba40dc1b7dbaeec154ecb8c96ae56) |
 
 **Problématique** : Comment le travail de l’équilibre chez Les Colporteurs fait-il du fil une image des parcours de vie ?
 
