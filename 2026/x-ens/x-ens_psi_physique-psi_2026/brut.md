@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/02a7616bb346d5481f7e7672c8c0f2f76a37c3e4#diff-9cf29e4f2fe4dd33cd6440bc8599dc4a1118db6b5fa48af8b49cc5210b44761c) |
 
 Épreuve du 15 avril 2026, quatre heures sans calculatrice. Les 47 questions portent sur la traction ferroviaire, le dimensionnement de l’entrefer et la physique des jonctions PN. Les valeurs estimées par le candidat sont explicitées aux questions 5, 23 et 31.
 
