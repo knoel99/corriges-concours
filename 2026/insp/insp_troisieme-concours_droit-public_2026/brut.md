@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5f9a13e6e377b84737896de35cfdbbb8080a814b#diff-56e9eb93b5efb5fb898f4e0113db3eaa7b336e3da4318a07bb4a2940f2bc4850) |
 
 **Problématique** : Comment distinguer un pavoisement relevant de l’action légitime d’une commune d’une prise de position incompatible avec la neutralité de la mairie, et comment faire cesser cette dernière sans rétablir de tutelle préfectorale ?
 
