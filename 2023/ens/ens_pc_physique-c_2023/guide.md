@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le travail et la chaleur sont comptés positivement pour le système qui les reçoit. Une détente fournit donc du travail au mécanisme, tandis que l’effacement de sa mémoire lui en coûte. Ce choix de signe est conservé dans le traitement de l’expérience.
 
