@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4cedf62bd57e2ff1c9fe6e5981b4a56ca25dd6cd#diff-1e66e0b5c84744a6e585623464942bc363a66045f6503bad65823b4ae19a1e47) |
 
 **Problématique** : Comment ce que nous avons en commun peut-il nous rendre singuliers, alors que l’identification à un groupe risque de nous enfermer dans une image de nous-mêmes ?
 
