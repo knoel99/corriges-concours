@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure deux heures. Le thème et la compréhension valent six points chacun, l’essai huit points. Les trois réponses sont en portugais. Pour la compréhension, la longueur demandée est de 90 à 110 mots. Pour l’essai, elle est de 180 à 220 mots.
 
