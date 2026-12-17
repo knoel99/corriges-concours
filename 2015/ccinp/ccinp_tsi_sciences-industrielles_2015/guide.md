@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Ce guide reprend le corrigé brut question par question, précédé d'une indication de méthode, et complété par des rappels de cours, des compléments de calcul et les erreurs fréquentes signalées par le rapport de jury.
 
