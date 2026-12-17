@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment l’organisation du travail à la brigade de répression du proxénétisme éclaire-t-elle la sélection genrée de ses cibles alors que le droit ne distingue pas le genre des auteurs et des victimes de l’infraction ?
 
