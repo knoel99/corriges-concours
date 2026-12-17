@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le sujet étudie les graines de melon et les effets associés à un biofilm de *Bacillus subtilis*. La description détaillée de la première partie identifie TasA comme une protéine et la fengycine comme un lipopeptide cyclique. Le corrigé développe 25 réponses intégrales. Les questions 16 et 17 présentent les principes de lecture et de comptage sur lame fixée. La question 11, qui porte sur la quantité de spores d’un champignon phytopathogène déposées sur une feuille, est hors du périmètre de cette édition.
 
