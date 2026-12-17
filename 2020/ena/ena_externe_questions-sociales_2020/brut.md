@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Comment rendre la solidarité nationale effective dans les conditions de vie et les parcours, alors que la redistribution réduit déjà fortement les écarts de revenus sans garantir à chacun les mêmes possibilités de se protéger, de progresser et de participer aux décisions ?
 
