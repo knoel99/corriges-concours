@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Langage choisi : Python. Le tableau possède deux lignes, abscisses puis ordonnées, et ses colonnes désignent les points. Les nuages ont au moins trois points et ne contiennent aucun triplet de points distincts alignés.
 
