@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet compare des familles ordonnées de points à translation et rotation près. On note les rotations par R et les matrices de configurations centrées à mesure de leur introduction.
 
