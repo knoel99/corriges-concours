@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Comment les pouvoirs publics peuvent-ils utiliser leur capacité d’emprunt pour stabiliser l’activité et financer l’avenir, sans que le refinancement de leur dette ou la prise en charge de pertes privées ne finisse par leur dicter leurs choix ?
 
