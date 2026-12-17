@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Jusqu’où le consentement aveugle d’Oreste éclaire-t-il l’action passionnée dans les trois œuvres, si le sujet peut à la fois subir la force d’un désir et prendre part à ce qu’il en fait ?
 
