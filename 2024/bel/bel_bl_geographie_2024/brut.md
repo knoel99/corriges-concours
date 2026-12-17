@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/752e996a04b812bf3bcae537d202da20ccfad4e7#diff-5724d9d820ba4ffa3901c4bdc6a921198c0a301e840daae8bfc0c3d51cc776da) |
 
 **Problématique** : Pourquoi les espaces forestiers sont-ils inégalement vulnérables aux changements globaux et à quelles conditions peuvent-ils en limiter les effets ?
 
