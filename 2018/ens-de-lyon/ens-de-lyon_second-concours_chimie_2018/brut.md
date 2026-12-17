@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 66 questions sont traitées. Les valeurs de titrage et de points de trouble sont lues sur les figures originales. La différence de pH initial selon le volume retenu et les conventions des corrections calorimétriques sont explicitées.
 
