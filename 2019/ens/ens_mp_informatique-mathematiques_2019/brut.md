@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le sujet étudie le jeu de pions des gendarmes et du voleur sur un graphe fini. On note $N(v)$ le voisinage ouvert, $N[v]=N(v)\cup\{v\}$ le voisinage fermé et $N[R]=\bigcup_{v\in R}N[v]$. On écrit $c(G)$ pour le nombre minimal de gendarmes garantissant une capture.
 
