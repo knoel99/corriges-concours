@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’approche réflexive permet-elle d’établir ce que l’on peut connaître d’un terrain quand l’ONG qui y donne accès influe aussi sur les échanges dont l’enquête tire ses données ?
 
