@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/25a3516329de37fd4df1f44ae9060939e6b76cd1#diff-cce0756d0d2ad05b4b9d097aeabbac64c56136d4a4bf8ed2d0ae57435ce3f0ed) |
 
 On note $\Psi_n=M^{(n)}\cdots M^{(1)}$ et $\|\cdot\|_{\rm op}$ la norme opérateur induite par la norme euclidienne sur $\mathbb C^d$. Les tirages sont indépendants, de même loi et de support fini contenu dans les matrices inversibles. On convient que $\log0=-\infty$ lorsque des puissances ou des coefficients peuvent s’annuler.
 
