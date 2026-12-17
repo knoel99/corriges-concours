@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5e0472b598c8b485137affdddee7c40d3c770760#diff-4d3dc2a027f82bf17f844650b961d5843909447f4a1fba02a56de1318734f9d5) |
 
 **Problématique** : Quand faut-il associer les administrés à une décision encore modifiable et quand faut-il rechercher un accord sur un différend identifié, pour prévenir les procès évitables sans restreindre le droit au juge ?
 
