@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/757551060694167a86f6439659fa1dedc866c583#diff-4afd26b3b63491eac4bc3108f0b057389f0e53ead65d0abd6df13fbd222564cd) |
 
 **Problématique** : Quelle confiance accorder au mérite pour attribuer les places et reconnaître les contributions, quand les possibilités de faire valoir ses qualités sont inégalement réparties ?
 
