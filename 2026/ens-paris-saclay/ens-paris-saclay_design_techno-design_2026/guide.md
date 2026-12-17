@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Une trame à deux distances.** Cette proposition pour un atelier de réparation textile s’organise en neuf planches A3 paysage. Les planches 1 à 4 développent l’analyse du corpus ; les planches 5 à 9 présentent les esquisses. Chaque dessin porte son titre et son numéro. Les textes qui suivent les planches explicitent la démarche.
 
