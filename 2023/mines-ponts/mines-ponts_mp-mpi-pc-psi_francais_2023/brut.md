@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4470ca924fc885277ecbbf5dc412ec362d8e8a4a#diff-b05358d5098264a7c24936200b65215d2ed29814013eb9d515f1c20b2835c77c) |
 
 **Problématique** : À quelles conditions le souci de ce que l’on produit peut-il faire du travail nécessaire à la vie une activité dont on puisse répondre avec d’autres ?
 
