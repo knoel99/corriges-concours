@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelle mesure les nouvelles façons de constituer une clientèle et de transmettre une activité déplacent-elles les frontières du fonds de commerce et affectent-elles son utilité patrimoniale ?
 
