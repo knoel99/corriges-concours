@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Reliefs de table** réunit une estrade, un pupitre et un râtelier. Le dossier graphique comprend sept planches A3 paysage anonymes et numérotées. Chaque figure vectorielle est dessinée au format physique de 420 × 297 mm. Les indications et calculs accompagnent ces planches.
 
