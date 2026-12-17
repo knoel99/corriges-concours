@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d55918df04c1f55a815d0276d78c9b112429e225#diff-21be4d842ac9e04cdf87bb5f3d67d1c8693a484f9028cc83b45a853361cc6ccc) |
 
 **Problématique** : Comment rallier les 46 membres du Conseil de l’Europe à des garanties vérifiables de l’État de droit, sans imposer un modèle constitutionnel unique ni remettre en négociation des obligations déjà souscrites ?
 
