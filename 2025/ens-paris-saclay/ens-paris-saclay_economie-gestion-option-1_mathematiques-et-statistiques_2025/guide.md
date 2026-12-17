@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve réunit trois problèmes indépendants. Les mêmes puissances de matrice se calculent par récurrence et par la formule du binôme. Le deuxième problème distingue coût minimal et production maximale. Le dernier compare trois façons d’estimer la probabilité d’un mot.
 
