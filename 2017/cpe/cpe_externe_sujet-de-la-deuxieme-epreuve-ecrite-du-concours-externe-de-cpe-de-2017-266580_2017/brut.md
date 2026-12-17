@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : Comment les enseignants et la vie scolaire peuvent-ils, dans le respect de leurs responsabilités propres, assurer la continuité des apprentissages et de la formation du citoyen, de la classe à l’internat et du collège au lycée ?
 
