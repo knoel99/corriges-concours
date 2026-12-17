@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5f675a26b41cb6133629cc2b4adec9b5af2ed677#diff-5df10974f266db9c6185b374908c6e83c4ceb20900ce72b751dc4522206ba2d9) |
 
 **Problématique** : Comment faire entrer la perte de capital naturel dans les décisions économiques françaises pour préserver la capacité de produire, sans sous-estimer les coûts de transition ni déplacer à l’étranger les activités et les dommages ?
 
