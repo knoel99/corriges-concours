@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le rapport présente les deux objectifs de la composition de trois heures, la concavité de la racine du déterminant et l’inégalité de Brunn–Minkowski dans le plan. La dernière question demande aussi la quarrabilité de la somme pour tous les compacts de la définition. Un contre-exemple en précise la limite.
 
