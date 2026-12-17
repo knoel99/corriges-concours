@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment Monfranc présente-t-il le renfermement des pauvres comme une œuvre de charité qui rétablit l’ordre à Paris, et que révèle son éloge des contraintes exercées sur les personnes prises en charge ?
 
