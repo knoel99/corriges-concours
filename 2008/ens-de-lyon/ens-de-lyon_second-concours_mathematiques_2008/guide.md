@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux exercices portent sur la variation totale puis sur une forme hermitienne qui localise les racines d’un polynôme. Dans la dernière partie, l’indépendance annoncée pour toutes les factorisations nécessite une hypothèse : le corrigé donne le contre-exemple et démontre le critère de signature.
 
