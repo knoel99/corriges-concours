@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f3a604cde685f14400dc78349856c5c9f56dfa31#diff-6ff77419a9a3f09e943ba8daa05f5e825439221714b645fb7625e1fc6e3aa151) |
 
 **Direction générale des entreprises — Sous-direction de la prospective, des études et de l’évaluation économique**
 
