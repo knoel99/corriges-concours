@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/67f1551e903802dc20a10ae88e9b789f93c18e70#diff-0a814d6dc01c0787ae3d89a9fb6c51a99f3a089e7d254240514efa7d22962725) |
 
 Dans l’exercice, chacun des deux points frontières demande une preuve particulière. Dans le problème, suivre d’abord les colonnes, puis les deux facteurs des matrices de rang un.
 
