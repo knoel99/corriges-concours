@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/52160923a8641e06542cb81b898210b9e679a194#diff-ad8a6e9f42f8753a216e017a56e1a72f0425e3629632f5df1e36f88c5242e603) |
 
 **Problématique** : Comment les règles de l’art peuvent-elles guider le travail et le jugement si l’œuvre elle-même peut changer les règles d’après lesquelles on l’apprécie ?
 
