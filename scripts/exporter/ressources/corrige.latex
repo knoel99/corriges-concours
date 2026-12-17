@@ -235,7 +235,7 @@ $if(mesurerentete)$
 $endif$
 $endif$
 \urlstyle{same}
-\newcommand{\piedcentre}{\footnotesize\shortstack{Corrigé rédigé par IA, non officiel\\Sujets et corrigés.ai · \url{https://sujet-corriges.ai}}}
+\newcommand{\piedcentre}{\footnotesize\shortstack{Corrigé rédigé par IA, non officiel\\Sujets et corrigés.ai · \href{https://sujet-corriges.ai}{https://sujet-corriges.ai}}}
 \fancyfoot[C]{\piedcentre}
 \fancyfoot[R]{\footnotesize \thepage\,/\,\pageref*{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
