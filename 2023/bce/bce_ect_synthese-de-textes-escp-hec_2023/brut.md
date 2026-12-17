@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6b81dbf147becaa9c3596109f270400f4da1163f#diff-69815e43699bf08de135b49fd9f442dbdde230fa3c78103c925ac7604504a172) |
 
 **Problématique** : Les émotions peuvent-elles renouveler nos rapports sociaux ?
 
