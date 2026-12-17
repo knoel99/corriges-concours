@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4bf8e2fc8622e8d3a0e4398d682e9072b81ca637#diff-6fc483e394944ded4b0aab56929174f91215421b431cea4513a83ffa3572b568) |
 
 **Problématique** : À quelles conditions le sport peut-il encore transformer la participation à une activité commune en liens durables et en une place reconnue dans la société ?
 
