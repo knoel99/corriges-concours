@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 29 consignes sont traitées, y compris la synthèse. Les reports demandés sur les pages 9 et 10 sont restitués sous forme de deux diagrammes originaux. Les pentes de refroidissement sont des estimations établies à partir des plages graphiques de la figure 3.7. L’archive de 2008 ne rattache pas de rapport écrit à cette épreuve.
 

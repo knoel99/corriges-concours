@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 49 des 51 questions du scan. Les questions 5.3.1 et 5.3.2 sur la protection expérimentale du thiol sont hors couverture. Les données du cycle thermodynamique et les quatre valeurs spectrophotométriques sont exploitées avec leurs unités imprimées. Les deux spectres RMN sont lus dans l’annexe. L’archive du second concours ne rattache pas de rapport écrit à cette épreuve.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La série de Fourier du noyau de Poisson fournit une approximation régulière des fonctions périodiques. Le paramètre $t>0$ fixe la largeur du noyau et le poids quadratique des coefficients détermine la vitesse de convergence.
 

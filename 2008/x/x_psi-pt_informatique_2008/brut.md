@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Lissage de vecteurs obliques.** Le langage choisi est Python. Les primitives `partieEntiere` et `peindrePixel` sont celles de l’énoncé. Le blanc est l’intensité 0 et le noir l’intensité 1. Le pixel est repéré par son coin inférieur gauche.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le premier exercice construit un opérateur d’interpolation à poids positifs et contrôle son erreur uniforme. Le second optimise un produit de moyennes pour en déduire une inégalité sur les matrices symétriques définies positives.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Si les actes accomplis sous la pression des circonstances nous constituent, pourquoi la connaissance de soi exige-t-elle encore qu’on en rende compte, et jusqu’où cet examen peut-il nous éclairer ?
 

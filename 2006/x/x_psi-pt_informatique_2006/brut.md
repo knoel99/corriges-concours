@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Alliance d’entreprises.** Le langage choisi est Python. Le nombre d’entreprises `n` est une constante globale, les chiffres d’affaires sont strictement positifs et l’objectif est atteignable. Dans la partie III, le tableau des montants est trié dans l’ordre croissant.
 

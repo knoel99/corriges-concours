@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 47 des 55 questions ou sous-questions terminales imprimées. La partie D d’osmométrie est entière. En A et B, les passages sur l’activation de l’amorceur, la reproduction du cycle catalytique ou la préparation d’une mousse (A.5, A.6, A.21, B.6, B.8, B.9) sont hors couverture, ainsi que C.1 et C.2 sur la réalisation matérielle de l’hydrolyse. Le scan saute de B.6 à B.8 et ne contient aucune B.7. Le rapport de jury et les onze pages du sujet ont été consultés.
 

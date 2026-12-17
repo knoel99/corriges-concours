@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment le bicentenaire du Code de commerce peut-il célébrer une œuvre d’unification alors que le texte de 1807 a été remplacé et qu’une partie du droit des affaires se forme en dehors du Code ?
 

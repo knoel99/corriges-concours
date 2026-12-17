@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur les 55 questions et sous-questions terminales du scan, 45 sont entièrement traitées et une partiellement. Cette dernière, V.B2, couvre le principe du reflux. Les neuf autres rubriques hors couverture sont indiquées individuellement. Les parties sur les carbonates et sur les orbitales du dioxygène sont corrigées intégralement. Les éditions distinguent les intégrales RMN du tableau des déplacements usuels, l’ordre de volatilité ortho/para et les deux valeurs possibles du calcul massique final. Aucun rapport de jury spécifique ne figure dans les sources disponibles.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On fixe un complexe non nul $q$ qui n’est pas racine de l’unité. La relation de commutation transporte les espaces propres entre eux. C’est en suivant ces déplacements que l’on retrouve les trois matrices dans une même base.
 

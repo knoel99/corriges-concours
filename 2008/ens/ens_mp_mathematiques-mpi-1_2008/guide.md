@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le produit scalaire est antilinéaire à gauche. On note $H(f)$ l’ensemble des valeurs $\langle x,fx\rangle$ pour les vecteurs unitaires. Les quatre premières parties décrivent sa géométrie, puis la dernière majore les polynômes d’une contraction.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le cahier C1783 réunit une limite par morceaux, une somme télescopique, un mélange de salaires et une inégalité de moyennes. La quatrième question est résolue en tenant compte de l’hypothèse manquante sur les exposants.
 

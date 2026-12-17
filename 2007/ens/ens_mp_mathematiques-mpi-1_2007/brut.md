@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On compte les représentations des entiers comme sommes de puissances. Les notations $g(d)$ et $G(d)$ concernent respectivement tous les entiers et les entiers assez grands. La dernière partie établit pas à pas les estimations de la méthode du cercle.
 

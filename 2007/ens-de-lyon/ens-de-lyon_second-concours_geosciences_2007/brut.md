@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 29 questions sont traitées sur le sujet officiel et le rapport de l’écrit. Les valeurs lues dans les cartes et courbes sont données à leur précision graphique. Les tracés demandés pour l’insolation et les géothermes sont fournis. La formule de 1.8 est évaluée, de même que la demi-amplitude indiquée dans la consigne.
 

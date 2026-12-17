@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : L’utilité d’une juridiction commerciale autonome justifie-t-elle le maintien de juges élus issus du monde des affaires, et à quelles conditions ce mode de justice offre-t-il aux justiciables les garanties auxquelles ils ont droit ?
 

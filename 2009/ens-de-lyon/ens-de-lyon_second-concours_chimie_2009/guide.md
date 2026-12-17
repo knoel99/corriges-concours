@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions traitent 14 des 23 questions ou sous-questions terminales. Elles couvrent les formules de Lewis, les géométries, la mésomérie, les équilibres d’un monoacide avec autoprotolyse de l’eau, les nombres d’oxydation et les deux configurations du stilbène. Les rubriques I.2, II.1 à II.4, II.5.2, III.1, III.2.2 et III.2.3 sont hors couverture. Le sujet original de quatre pages et le passage du rapport de jury consacré à l’écrit ont été consultés.
 

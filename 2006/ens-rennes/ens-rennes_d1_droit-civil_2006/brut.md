@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment le droit civil impute-t-il à l’enfant les conséquences de ses actes tout en tenant compte de sa vulnérabilité dans la réparation des dommages qu’il cause ou qu’il subit ?
 

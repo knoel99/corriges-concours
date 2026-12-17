@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’autonomie acquise par le Président de la République depuis 1875 a-t-elle déplacé l’équilibre avec le Parlement, et dans quelle mesure la responsabilité du Gouvernement devant l’Assemblée nationale conditionne-t-elle l’ascendant présidentiel sous la Ve République ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le cahier C1792 de quatre heures comporte trois exercices indépendants. La somme des rectangles s’arrête à l’indice $N-1$, tandis que l’urne entièrement rouge, de numéro $N$, participe aux observations.
 

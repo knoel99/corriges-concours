@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La série de Weierstrass superpose les fréquences $b^n$. Pour tester sa dérivabilité, on construit une ondelette dont la transformée de Fourier ne retient qu’une seule de ces fréquences à la fois.
 
