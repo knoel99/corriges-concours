@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/89e45cdb21d447cd5f043caa6ffc50957f5f435d#diff-7a4453e810b51acbb48cb98ff5f35db81b4cb74fe96d3a636127841b6076182c) |
 
 **Problématique** : Comment la France et l’Europe peuvent-elles adapter leurs infrastructures à la hausse et à la recomposition des besoins de transport d’ici à 2050, tout en préservant les gains d’accès, la sécurité des approvisionnements et la trajectoire climatique ?
 
