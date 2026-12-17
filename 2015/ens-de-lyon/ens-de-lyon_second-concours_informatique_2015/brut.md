@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Dans les programmes Python, les indices commencent à zéro. Une matrice compacte est un triplet de tableaux `(p, ligne, valeur)`, où la colonne $j$ occupe les positions $h$ telles que $p[j]\le h<p[j+1]$. Les non-zéros d’un résultat désignent les positions susceptibles d’être non nulles pour au moins un choix de valeurs autorisé.
 
