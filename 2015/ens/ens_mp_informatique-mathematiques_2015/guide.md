@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Langage choisi.** Python. Les indices du programme commencent à zéro. Un mot non accepté a pour poids $-\infty$. Les chemins vides ont poids zéro. Les opérations $\oplus$ et $\otimes$ désignent le maximum et le produit matriciel max-plus définis par le sujet.
 
