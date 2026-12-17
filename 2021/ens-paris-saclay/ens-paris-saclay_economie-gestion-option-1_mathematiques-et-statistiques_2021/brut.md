@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition d’économie-gestion option 1 dure quatre heures. Ses trois problèmes indépendants portent sur un endomorphisme de dimension trois, un estimateur calculé sur des tirages sans remise et l’inégalité de Poincaré sur un intervalle. Les références 1, 2 et 3 désignent les numéros des problèmes. [Sujet officiel](https://ens-paris-saclay.fr/sites/default/files/CONCOURS/ANNALES_1C/1C_D2_1/2021_Sujet_1A_D2-1_Maths.pdf) · [Rapport du jury](https://ens-paris-saclay.fr/sites/default/files/CONCOURS/ANNALES_1C/1C_D2_1/2021_rapport_ecrit_D2_maths_statistiques.pdf)
 
