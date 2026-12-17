@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Comment permettre aux services de retrouver des contacts antérieurs à l’identification d’une menace et de réagir à une menace immédiate, sans faire de l’historique des communications de chacun une ressource disponible à toute fin de police ?
 
