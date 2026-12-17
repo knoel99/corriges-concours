@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure trois heures. Le jury demande de démontrer le premier principe en écoulement à partir du système fermé, de distinguer les deux logarithmes et d’orienter explicitement les échanges thermiques. Ces trois points reviennent dans les calculs ci-dessous.
 
