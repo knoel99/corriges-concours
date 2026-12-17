@@ -57,7 +57,7 @@ def test_v2_charge_les_paquets_dans_l_ordre_et_mesure_les_entetes_longues(tmp_pa
     meta = {"version_gabarit_pdf": 2, "epreuve": {**EPREUVE, "matiere": matiere}}
     tex = generer_tex(MARKDOWN, meta, "guide", tmp_path / "guide.tex").read_text()
     titres = r"\usepackage{titlesec}"
-    liens = r"\usepackage[hidelinks,unicode]{hyperref}"
+    liens = r"\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!70!black]{hyperref}"
     assert tex.count(titres) == 1
     assert tex.index(titres) < tex.index(liens) < tex.index(r"\usepackage{bookmark}")
     # Le TeX décide d'après la largeur composée si la seconde ligne est nécessaire.
