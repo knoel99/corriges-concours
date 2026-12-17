@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/20b4aa4f163c0a3927dee0a624dc7df4305cddbd#diff-ee0c579ebfe9d957590403985b4c65b72e2059d99fb97bc1510488c17c321a2d) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9ca4a75974e50e7f2fb91c2c342d182b96619ce2#diff-ee0c579ebfe9d957590403985b4c65b72e2059d99fb97bc1510488c17c321a2d) |
 
 ## Wem gehört der Betrieb, wenn ein ganzer Ort von ihm lebt?
 
