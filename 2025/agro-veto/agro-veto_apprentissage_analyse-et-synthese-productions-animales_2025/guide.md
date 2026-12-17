@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le rapport commun aux trois voies demande d’analyser les relations entre les idées du document et de réserver les connaissances personnelles à la deuxième partie. Chaque partie vaut dix points.
 
