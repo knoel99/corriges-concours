@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/19889b82d20db16bed2d358d14dca91944f268f8#diff-c7142f8ba1b41199e425d202a6d98b725838902406c8a18ac899da389b36daa2) |
 
 **Problématique** : Comment pouvons-nous remettre à plus tard le moment de vivre, alors que nous vivons déjà en nous y préparant ?
 
