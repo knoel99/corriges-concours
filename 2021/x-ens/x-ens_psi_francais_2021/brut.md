@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9a963dc679eb9741fd31097ab42958662eebe3dd#diff-bb1666748c6921bfefaacef1b66397f2b20302b22c3c49cfc2ce0b6d08c5fd24) |
 
 **Problématique** : À quelles conditions une espèce dont l’existence même est hasardeuse peut-elle vivre « malgré tout » sans manquer à sa propre humanité ?
 
