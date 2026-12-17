@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les questions 1, 5, 16 à 18, 23 et 24 sont traitées intégralement. La question 19 est limitée à la différence entre moyenne et distribution de fluorescence. Les questions 2 à 4, 6 à 15 et 20 à 22, portant sur les caractérisations détaillées de systèmes de résistance, les manipulations de nucléases et la validation expérimentale de la modification après transfert viral, sont hors de cette édition.
 
