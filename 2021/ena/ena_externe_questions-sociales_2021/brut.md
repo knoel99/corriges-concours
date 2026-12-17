@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Comment reprendre la hausse de la fiscalité du tabac dès 2022 pour faire reculer la consommation, sans pénaliser les fumeurs dépendants faute d’aide à l’arrêt ni faire dépendre le financement de l’assurance maladie du maintien des ventes ?
 
