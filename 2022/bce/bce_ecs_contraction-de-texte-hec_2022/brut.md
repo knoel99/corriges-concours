@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6e701705226aca9bf3cea90954a9f60d84df63b0#diff-7e547bd420b628b8ebc9a271d02e39fa009880119afcf73a1d32879ea70474ba) |
 
 **Problématique** : Comment la perte de confiance de l’homme en lui-même le conduit-elle à placer ses espoirs dans l’émergence imprévisible du posthumain ?
 
