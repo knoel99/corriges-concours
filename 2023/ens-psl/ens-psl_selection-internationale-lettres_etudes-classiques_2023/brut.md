@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/08360a2c9dd858f171d2e50eb1dc8f7b7060b744#diff-1085fc7e0fefc280d0393fe77946b3dd730093d297b7d9813bf2cfa90660c0d4) |
 
 **Problématique** : Comment la maîtrise du grec ancien ou du latin permet-elle d’interroger l’Antiquité à partir du présent tout en respectant la distance qui nous en sépare ?
 
