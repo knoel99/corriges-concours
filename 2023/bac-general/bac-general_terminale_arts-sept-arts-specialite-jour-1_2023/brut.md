@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7bb5c1fcad08e51680711b321b38abc030304f77#diff-0b6e2e13ad2a2bb33421fc58782d37255cf73dd153903c878d42e1cc89d2c23a) |
 
 **Problématique** : Comment le clown fait-il d’un échec de piste une réussite de spectacle, et jusqu’où cette transformation permet-elle de définir son art ?
 
