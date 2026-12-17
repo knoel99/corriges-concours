@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Les 39 repères correspondent aux questions et sous-questions des deux cahiers et des deux annexes A3. Les 15 repères de géologie et 22 de biologie sont traités intégralement. B9a donne le témoin de charge, les différences de signal et le principe général d’action d’un microARN. B9c porte sur la fonction protectrice de la muqueuse.
 
