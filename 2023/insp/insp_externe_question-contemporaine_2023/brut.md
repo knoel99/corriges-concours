@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Problématique.** Comment organiser durablement la vie d’un territoire quand les décisions qui déterminent ses emplois, ses ressources et ses mobilités se prennent à plusieurs échelles ?
 
