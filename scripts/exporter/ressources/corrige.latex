@@ -231,12 +231,13 @@ $if(mesurerentete)$
   \fi}
 $endif$
 $endif$
-\fancyfoot[L]{\footnotesize Corrigé rédigé par IA, non officiel}
-\fancyfoot[C]{\footnotesize Sujets et corrigés.ai · \url{https://sujet-corriges.ai}}
+\urlstyle{same}
+\newcommand{\piedcentre}{\footnotesize\shortstack{Corrigé rédigé par IA, non officiel\\Sujets et corrigés.ai · \url{https://sujet-corriges.ai}}}
+\fancyfoot[C]{\piedcentre}
 \fancyfoot[R]{\footnotesize \thepage\,/\,\pageref*{LastPage}}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\footnotesize \thepage\,/\,\pageref*{LastPage}}\fancyfoot[L]{\footnotesize Corrigé rédigé par IA, non officiel}\fancyfoot[C]{\footnotesize Sujets et corrigés.ai · \url{https://sujet-corriges.ai}}\renewcommand{\headrulewidth}{0pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\footnotesize \thepage\,/\,\pageref*{LastPage}}\fancyfoot[C]{\piedcentre}\renewcommand{\headrulewidth}{0pt}}
 
 \begin{document}
 \thispagestyle{plain}

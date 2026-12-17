@@ -19,8 +19,8 @@ PANDOC = pytest.mark.skipif(shutil.which("pandoc") is None, reason="pandoc absen
 @pytest.mark.parametrize(
     ("nature", "sha256"),
     [
-        ("brut", "5531e69ca351c39d2f10928692bc53c3869c2c84f507c7f8ccd376889140fc99"),
-        ("guide", "e576ab0efa929ac891e6fc35754d1b7a9d324c8173c4a68b086988a62db1040d"),
+        ("brut", "2623987ca4e883913f1181abf00b8c42d926260ccfcb36e2cd3f7f68a99456e2"),
+        ("guide", "5ef540c47c56ea18da0db4f9194bf135e5875ec33a32e8ebb35333af8078c3df"),
     ],
 )
 def test_tex_historique_octet_pour_octet(tmp_path, nature, sha256):
