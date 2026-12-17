@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le fascicule officiel donne dix-neuf documents historiques et politiques sur vingt-six pages. Le candidat tire un seul document, le prépare en 1 h 30 et présente son commentaire en anglais pendant vingt minutes, avant dix minutes de questions. Les pages ci-dessous désignent les pages physiques du fascicule et permettent de retrouver les lignes analysées.
 
