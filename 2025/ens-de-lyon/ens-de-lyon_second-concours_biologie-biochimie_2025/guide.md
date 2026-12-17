@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/491c38e350cfb7c840b4f24465ce3ef181788f01#diff-c29e52e09f96ea2eb6014736ba232e3f18c1c283f7f5fde84d36710f5e035523) |
 
 **Couverture de l’épreuve (32 questions).** Les Q7, 18, 23, 31 et 32 sont traitées intégralement. Les Q1, 3, 8, 9, 21, 26 et 30 abordent uniquement des principes généraux de biochimie et de lecture des mesures. Les 20 autres questions et l’interprétation des expériences sur la virulence de Listeria monocytogenes sont hors périmètre.
 
