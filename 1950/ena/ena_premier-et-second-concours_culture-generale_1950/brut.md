@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Sujet reformulé.** Peut-on organiser rationnellement toutes les activités humaines tout en préservant les valeurs auxquelles notre civilisation tient le plus ?
 
