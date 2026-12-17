@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Entre deux visites est un bento réutilisable pour un repas froid pendant une tournée d’aide à domicile en France. Le PDF officiel se termine en page 3 par « FIN DE L’ÉPREUVE ». La garde annonce deux pages A4 d’annexe qui ne figurent pas dans ce fichier. La consigne complète, les critères et le choix libre du scénario sont reproduits dans la partie distribuée accessible. Les 4 planches numérotées et anonymes sont au format 420 × 297 mm. Les échelles indiquées valent pour une planche seule imprimée sur A3 à 100 %.
 
