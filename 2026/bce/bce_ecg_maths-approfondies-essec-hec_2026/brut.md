@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e21444e9343a8fdd3181afe3c5186c5e7bf35061#diff-dd7cd437467fa8f7dceb3cdc81667ae665891646f696201774be8981ade9771d) |
+| Révision (tour 2) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e21444e9343a8fdd3181afe3c5186c5e7bf35061#diff-dd7cd437467fa8f7dceb3cdc81667ae665891646f696201774be8981ade9771d) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e21444e9343a8fdd3181afe3c5186c5e7bf35061#diff-dd7cd437467fa8f7dceb3cdc81667ae665891646f696201774be8981ade9771d) |
 
 Épreuve de 4 h, sans document ni calculatrice. Thème : théorème de Birkhoff-Von Neumann, fonctions S-convexes, théorèmes de Davis et de Fan.
 
