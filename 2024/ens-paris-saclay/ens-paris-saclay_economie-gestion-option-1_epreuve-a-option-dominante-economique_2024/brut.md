@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0f24cd3ee8805671973872002b710e93812d86ac#diff-2181d591795e4aad0072aa3c7db12042e13190d7237c8a786c43f30d3e2e76e7) |
 
 **Problématique** : à quelles conditions la maîtrise des dépendances critiques peut-elle soutenir durablement la croissance, compte tenu du coût des moyens engagés et des gains tirés de la spécialisation internationale ?
 
