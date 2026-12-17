@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’ENS de Lyon demande une explication en langue étrangère d’un texte contemporain hors programme relatif à la civilisation d’une aire linguistique. Le jury identifie le tirage de la candidate de série SES. Le texte de travail est l’article de Piotr Andreïev publié dans Нож le 10 juin 2026. Le fascicule fournit les références de presse. Les éditions du corrigé s’appuient sur les articles publiés par les journaux. Les limites d’une éventuelle coupe dans les exemplaires remis aux candidats restent inconnues.
 
