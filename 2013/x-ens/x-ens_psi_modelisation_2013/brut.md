@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Modélisation et contrôle d’un mini-quadrirotor.** Les résultats portent sur le prototype universitaire simulé du cahier CX3612. La norme de vitesse d’une hélice est positive ; son sens de rotation est porté par $\varepsilon_i$. La variable de Laplace est $s$. La puissance demandée à la batterie est comptée positivement.
 
