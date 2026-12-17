@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule numérote séparément P1 à P31 pour la physique et C1 à C37 pour la chimie. Les deux éditions corrigent entièrement 58 des 68 questions, dont toute la physique du pendule excité, la structure des ions diatomiques, les propriétés générales des diagrammes de Frost et les mesures du colorant. C31 se limite au transport de l’eau et à l’évolution du titre, C35 à la définition du catalyseur. Les huit questions de chimie hors couverture sont repérées dans les deux textes. Les lectures ont été confrontées au fascicule (18 pages numérotées) et au rapport de l’ENS de Lyon.
 
