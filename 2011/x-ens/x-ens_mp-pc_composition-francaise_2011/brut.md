@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelle mesure le Bien, qui nous permet de reconnaître le Mal, contribue-t-il aussi à son attrait, et comment les œuvres mettent-elles notre jugement à l’épreuve de cette fascination ?
 
