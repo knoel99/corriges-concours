@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’argent peut-il donner prise sur les actions d’autrui et sur l’accès au plaisir au point de sembler gouverner la vie sociale, alors que sa puissance dépend des fins que les individus poursuivent par son intermédiaire ?
 
