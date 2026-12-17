@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5b8c74c469f36bab21933af6f971d9d78bf93552#diff-1b2f4c275932b451af9c8c7438767a2c11339baed34c7f9ef163efcdcb47351e) |
 
 **Problématique** : De 1900 à 1980, en Europe et aux États-Unis, comment expliquer que les mêmes choix de conception aient pu améliorer la vie quotidienne et dégrader l’environnement, et jusqu’où justifient-ils le pessimisme de Schnaidt ?
 
