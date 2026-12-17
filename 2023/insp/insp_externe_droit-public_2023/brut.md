@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/76255359b2facc775a6397c92344494dfe8db1d4#diff-a210ecb10565dbb3ec5c0e24f254acaf28347f26f4f215933dd2fafb0d6adb47) |
 
 **Problématique** : Comment garantir à l’usager un accès effectif au service public et une voix dans son fonctionnement, sans faire de sa demande individuelle la mesure de l’intérêt général ?
 
