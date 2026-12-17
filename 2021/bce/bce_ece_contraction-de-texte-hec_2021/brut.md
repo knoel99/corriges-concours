@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f197cf295b445e44f525e970eace1f096e7719ea#diff-b902057c26528a4309dfcba15c85473df2d3934e298f0fc9c1db94ab60943b69) |
 
 **Problématique** : Comment le dialogue entre maître et élèves peut-il conduire chacun à se découvrir au-delà des savoirs transmis ?
 
