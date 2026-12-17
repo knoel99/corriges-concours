@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La série Langues vivantes a proposé deux exercices distincts en LV1. Pour *Hakai*, les pages 346 à 348 sont délimitées dans le fascicule par la lecture de l’affiche et par la comparaison finale avec une flèche. L’édition ouverte d’Aozora conserve une orthographe ancienne mais permet de retrouver ces deux bornes. Pour l’éditorial du 8 janvier 2026, l’analyse s’appuie sur la publication originale du quotidien. Le fascicule n’en précise pas les coupures éventuelles.
 
