@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Exposant de Hölder ponctuel.** Les coefficients de Schauder mesurent l’écart entre la valeur au milieu d’une maille et la moyenne aux extrémités. L’interpolation sur les grilles successives permet de remonter de ces coefficients à la régularité ponctuelle.
 
