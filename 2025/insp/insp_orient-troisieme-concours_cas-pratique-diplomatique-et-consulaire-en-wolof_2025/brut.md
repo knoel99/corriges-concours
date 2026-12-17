@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dbcd6b8de632541d451fda95ac45098430ec691f#diff-b15d8192051abdbfcc4acd5d3505b85f2c94fcb9805b6a0a9dc301644166c2f2) |
 
 **Problématique** : Naka la Njiitu Senegaal di lëkkale jàmm, darajay nit ak yokkute ci àdduna si ak ci biir réewam ?
 
