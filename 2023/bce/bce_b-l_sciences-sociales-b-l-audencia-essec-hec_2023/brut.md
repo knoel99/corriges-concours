@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1fb67d26f50067b5db9e36723b86453ccbad6d65#diff-d971a8ceb29f63b3c17d5d456b7a34a6a46103be7f1df361397bc546338197ea) |
 
 **Problématique** : Comment une autorité peut-elle faire de la liberté de choix des gouvernés un moyen d’action collective, alors que cette liberté leur permet aussi de déjouer ses prévisions et de contester ses objectifs ?
 
