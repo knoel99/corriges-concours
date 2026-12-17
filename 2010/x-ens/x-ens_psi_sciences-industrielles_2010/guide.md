@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Transmission automobile 4Motion.** Le cahier CX0614 étudie le départ en côte enneigée, puis la pompe différentielle, la vanne et les lois de commande du coupleur Haldex. Les calculs énergétiques distinguent le cycle théorique commun des mouvements que chaque transmission peut réellement fournir.
 
