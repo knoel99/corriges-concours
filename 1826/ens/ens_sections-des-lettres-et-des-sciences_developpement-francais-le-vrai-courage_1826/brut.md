@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Un homme offensé rend le lendemain le salut de celui qui l'a offensé. Quelques témoins s'en étonnent. Ils eussent compris sa colère et lui demandent presque compte de sa tranquillité. Sur quoi donc ont-ils jugé son courage ? Il fallait, pensent-ils, que l'injure eût une suite éclatante. Mais il a passé la nuit à se défendre de la colère, il a soutenu le regard de ses amis, et il vient de rendre à un homme la paix qu'un mot avait troublée. Laquelle de ces deux résolutions lui demandait le plus d'empire sur lui-même ?
 
