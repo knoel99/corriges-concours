@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On travaille sur la branche réelle d’abscisse positive de la courbe $y^2=x^3-D^2x$, complétée par le point à l’infini. Une intégrale paramètre le groupe réel. Des valuations et une hauteur explicite établissent ensuite la finitude de la torsion et la génération finie du sous-groupe rationnel.
 
