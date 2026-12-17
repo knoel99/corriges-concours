@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Arbres combinatoires.** Le langage choisi est OCaml. Dans les parties II à V, le type est `type ac = Zero | Un | Comb of int * ac * ac`. Le constructeur `cons` et les tables de mémorisation ont les interfaces du sujet. Les listes d’entiers sont strictement croissantes.
 
