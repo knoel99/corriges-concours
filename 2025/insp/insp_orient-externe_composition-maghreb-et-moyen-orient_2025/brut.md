@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0e96bdc43af0c866bf2a9b81175cb222251ceea8#diff-2bbf57a237651df1259a4ff4333fd3a64c7925da7e6e9030238765aea4b71d91) |
 
 **Problématique** : À quelles conditions l’appartenance à un État donne-t-elle, en Afrique du Nord et au Moyen-Orient, non seulement le bénéfice de droits, mais le pouvoir de participer en égal à la définition des règles communes ?
 
