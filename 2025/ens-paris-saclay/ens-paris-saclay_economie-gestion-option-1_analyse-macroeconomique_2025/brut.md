@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5e0a2c03215eadc1a5c163f698713052792e9058#diff-701ea7fd87b17d65b7cacbe602a813e07dde7d6cfd3beb3a0e295c1a90033846) |
 
 **Problématique** : À quelles conditions les gains de productivité et d'emploi permis par la réduction des inégalités compensent-ils les effets désincitatifs que peuvent avoir les prélèvements et le retrait des prestations ?
 
