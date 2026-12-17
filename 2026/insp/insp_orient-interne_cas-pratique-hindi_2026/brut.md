@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c28373da8e61ec7d070c4378412d25fd29b5a375#diff-8f42f7cc6629ba05394c204282040ec6c99bbf6988a3556ae1326d37f7705b7a) |
 
 **Problématique** : Comment annoncer la visite présidentielle et expliquer ce que la coopération sur l’IA peut changer pour les citoyens, sans préjuger des résultats du sommet ?
 
