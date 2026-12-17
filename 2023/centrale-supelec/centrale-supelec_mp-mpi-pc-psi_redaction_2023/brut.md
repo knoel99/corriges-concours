@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3cde47483cffb095f444bf8ef977a348fad83e8f#diff-3719ecd547ef43df123b904c8cbd837c0f937505017f2ae8ed3aea2e80ae4916) |
 
 **Problématique** : De quelle liberté le travailleur dispose-t-il réellement, si ni son statut juridique ni la propriété de son entreprise ne suffisent à la définir ?
 
