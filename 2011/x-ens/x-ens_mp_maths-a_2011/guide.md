@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Valeurs singulières et inégalités de traces.** On utilise le produit hermitien linéaire à droite du sujet. Les deux listes de valeurs propres de la dernière question sont algébriques, rangées par ordre décroissant, et peuvent comporter des valeurs négatives.
 
