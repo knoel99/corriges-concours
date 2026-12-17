@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **La Tour de la Terreur.** L’axe vertical est orienté vers le haut. Les valeurs lues sur les courbes des pages 8 à 11 et 17 à 18 sont approximatives. Les schémas DR1 et DR2 sont reproduits sous forme de constructions originales aux questions 25 et 34.
 
