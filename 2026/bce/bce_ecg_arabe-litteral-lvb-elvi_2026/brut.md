@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le dossier réunit quatre documents sur l’agriculture dans le monde arabe, énumérés à la page 2 et reproduits aux pages 3 à 7. Les trois réponses sont en arabe littéral. Le décompte repose sur les mots séparés par des espaces.
 
