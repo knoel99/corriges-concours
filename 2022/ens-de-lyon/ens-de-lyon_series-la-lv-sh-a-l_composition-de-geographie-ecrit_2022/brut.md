@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b160d4bd5bff5a44b151e79876fe55982d185707#diff-55c5f352d436f7ea5c6092ba683489eed2524d49442adaa39b1e88c4d19e4191) |
 
 **Problématique** : Comment les redistributions d’activités et de population aux États-Unis se transforment-elles, dans certains territoires, en un déclin durable, et à quelle échelle peut-on en constater la fin ?
 
