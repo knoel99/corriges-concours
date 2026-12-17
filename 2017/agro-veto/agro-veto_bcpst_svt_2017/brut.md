@@ -2,7 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Géologie de la Provence et relations entre l’hôte et son microbiote intestinal* · A–0117. Les 18 questions de géologie et les quatre groupes documentaires et le bilan de biologie sur la satiété sont traités. Les cinq groupes et le bilan du premier thème biologique restent ouverts (23 éléments sur 29).
 
