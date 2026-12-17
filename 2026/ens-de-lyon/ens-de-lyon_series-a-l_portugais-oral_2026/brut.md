@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le seul sujet de portugais effectivement proposé concerne l’analyse hors programme en LV2, série Langues vivantes. Le fascicule désigne l’article de Juliana Casotti Santi et de ses collègues paru en 2024. Il ne donne pas les bornes de l’extrait remis au candidat. L’exposé prend appui sur la publication intégrale, pages 5086 à 5098, et les questions d’entretien sont proposées pour l’entraînement.
 
