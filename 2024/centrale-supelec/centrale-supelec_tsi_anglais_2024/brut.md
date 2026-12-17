@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1b233f06a711eab349b12d6f1ec2ad1c5aa2f5da#diff-74db723e0850f596f3e4c0e16662aba251027524e317a1fa9c7fdd1b2d6fbbc2) |
 
 **Problématique** : À quelles conditions l’IA générative peut-elle donner plus de poids à la parole des citoyens alors qu’elle permet aussi de la contrefaire ?
 
