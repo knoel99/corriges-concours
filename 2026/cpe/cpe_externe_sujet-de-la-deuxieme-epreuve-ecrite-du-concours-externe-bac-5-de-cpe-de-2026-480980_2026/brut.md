@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c5652a23a3b896cbf932786fd256018d819d994d#diff-f94cddd93ab4db507607f0ac5f8950e4b1fc6cbba9fd391b09e0dcd2ed32308f) |
 
 **Problématique** : comment la vie scolaire du collège XY peut-elle répondre aux besoins propres à chaque élève bénéficiant de l’ULIS tout en lui permettant d’apprendre, de participer et de trouver sa place parmi ses pairs ?
 
