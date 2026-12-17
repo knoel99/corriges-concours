@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0880255ba0e3df0db4a108b201db7bcf92df7242#diff-92e184327f3f8a5447b167d617cef22f5161aedb47bb13ac1e4c3db5ff493b10) |
 
 **Problématique** : Comment la France peut-elle combiner ses sources d’énergie et transformer ses usages pour sortir progressivement des combustibles fossiles tout en assurant un approvisionnement fiable et abordable ?
 
