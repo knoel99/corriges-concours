@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0c86b48e014f2f43873c04f655fb3514273ab25b#diff-02537a2f9b135c58543f5cfeb52e723a8fd482b6c7011f8cb0d961997cd65e70) |
 
 Le billet du 18 juin 2024 propose deux sujets au choix. Le candidat en retient un seul. Les deux propositions d'exposé sont indépendantes.
 
