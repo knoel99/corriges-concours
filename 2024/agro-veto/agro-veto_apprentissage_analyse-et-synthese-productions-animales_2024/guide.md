@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le bilan de correction BUT et BTSA-BTS de 2024 porte sur les mêmes sujets. Il recommande de faire apparaître l’analyse dans la première partie et de développer une idée précise avec des connaissances personnelles dans la seconde. Chaque partie vaut dix points.
 
