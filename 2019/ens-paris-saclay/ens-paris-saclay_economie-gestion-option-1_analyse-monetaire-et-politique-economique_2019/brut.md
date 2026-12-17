@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions une politique monétaire commune, dont la priorité est la stabilité des prix, peut-elle amortir le cycle économique de la zone euro quand les chocs et la transmission de ses décisions diffèrent selon les pays membres ?
 
