@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1a34836542dd0318c0e58f690d91d02685eb905c#diff-03ebb72456335b68f5dd0b5fbbe6f12e0bb6fb0eea15a3dfa89ce80deb274a9e) |
 
 **Problématique** : comment le design peut-il, entre 1900 et 1980, conserver les gains d’usage de l’industrialisation tout en réorganisant les relations entre les objets, les habitants et les ressources dont ils dépendent ?
 
