@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/802da00104b6d7b9e9f69ec109b8e492184d6192#diff-15df54646fd6fbb981f2c0ab1e631e1d939a86fbbe0bfbc7eba1832998cb1d11) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/802da00104b6d7b9e9f69ec109b8e492184d6192#diff-15df54646fd6fbb981f2c0ab1e631e1d939a86fbbe0bfbc7eba1832998cb1d11) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/31e92a293d33f8c295ab5e8e05959a63a099748b#diff-15df54646fd6fbb981f2c0ab1e631e1d939a86fbbe0bfbc7eba1832998cb1d11) |
 
 **Problématique commune** : les deux articles (*Courrier picard*, 20 décembre 2025 ; *The Irish Times*, 10 janvier 2026) exposent les inquiétudes des agriculteurs européens face à l'accord UE-Mercosur. La partie I en restitue la nature, en anglais et avec ses propres mots ; la partie II demande une argumentation personnelle sur l'un des deux sujets au choix, que l'on traite ici tous les deux.
 
