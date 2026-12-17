@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : À quelles conditions l’État de droit peut-il donner à l’exécutif les moyens de faire face à un péril exceptionnel sans lui abandonner la maîtrise de l’étendue et de la durée de ses propres pouvoirs ?
 
