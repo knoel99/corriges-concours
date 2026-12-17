@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/44f84d10a11fd885be283c8cc0e0b1fbb182fea7#diff-809eae2fb02f47a21db599aa18ee260314553d0ac8b446735de8dc5e14659cac) |
 
 **Problématique** : Comment utiliser les espaces avec plus de sobriété sans imposer le télétravail, fragiliser les équipes ni perdre des compétences du fait des trajets ?
 
