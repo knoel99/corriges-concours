@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions corrigent entièrement 69 questions sur 94, dont toute la première partie sur les interactions de déplétion (Q1 à Q50), ainsi que Q51 à Q62, Q64 à Q66 et Q69 à Q72. Q87 traite seulement la structure de Lewis de l’ion. Les 24 questions hors couverture sont repérées individuellement. Les calculs, les tableaux et les figures ont été confrontés aux vingt pages de l’original et au rapport de l’épreuve de chimie de l’ENS Ulm.
 
