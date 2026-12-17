@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Un homme prévoyant constitue une réserve pour l'hiver. Personne ne lui fera grief de cette attention à ses besoins futurs. Supposons pourtant qu'il se soit procuré ses provisions en gardant un dépôt qu'il avait promis de rendre. On continuera peut-être de reconnaître en lui quelque prévoyance. On cessera de le tenir pour honnête. Comment deux conduites également favorables à la subsistance peuvent-elles mériter des jugements aussi différents ? L'opinion proposée à notre discussion donne à la morale pour fin la conservation physique de l'homme. Elle prétend ensuite que la comparaison des chances d'y parvenir pourrait tenir lieu de toute règle. Il faut apprécier séparément ces deux affirmations. La vie est certainement un bien dont nos devoirs supposent l'existence. Reste à savoir si sa durée indique ce que nous devons en faire.
 
