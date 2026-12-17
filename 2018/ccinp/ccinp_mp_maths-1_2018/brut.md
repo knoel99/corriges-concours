@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Un problème en quatre parties sur les estimations numériques d'intégrales : intégrale de Gauss par série entière puis par une suite de fonctions, polynômes interpolateurs de Lagrange et erreur d'interpolation, polynômes de Legendre, méthodes de quadrature (Newton-Cotes, trapèzes, Gauss). Quatre questions d'informatique (Python). Les 25 questions sont traitées dans l'ordre du sujet.
 
