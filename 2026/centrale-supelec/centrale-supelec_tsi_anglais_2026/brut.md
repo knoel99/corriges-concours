@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 12/11/2026 | — |
+| Révision | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7eebb4827bdde6de4b5f5bce187b98ece82c00cf#diff-43ae68858c0bdcd2c4a6559831d81fdcf96ecaca2bbcc8e8239f4dde0684b2d9) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7eebb4827bdde6de4b5f5bce187b98ece82c00cf#diff-43ae68858c0bdcd2c4a6559831d81fdcf96ecaca2bbcc8e8239f4dde0684b2d9) |
 
 Épreuve de 4 heures, sans calculatrice ni système électronique. Consigne : rédiger en anglais une synthèse de 400 mots des quatre documents, avec un titre obligatoire ; indiquer à la fin le nombre de mots, titre inclus ; un écart de 10 % est accepté, soit **360 à 440 mots**.
 
