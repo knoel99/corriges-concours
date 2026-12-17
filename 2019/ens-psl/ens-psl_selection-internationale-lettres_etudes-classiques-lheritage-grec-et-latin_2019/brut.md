@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions les œuvres, les savoirs et les pratiques légués par les Grecs et les Latins peuvent-ils demeurer un bien pour des sociétés qui les reçoivent dans des conditions nouvelles ?
 
