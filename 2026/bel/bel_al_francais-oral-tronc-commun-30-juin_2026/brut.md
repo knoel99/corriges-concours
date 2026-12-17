@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La liste du 30 juin, intitulée « Français 3 », donne dix références. À l’épreuve, le candidat tire un billet à deux textes, en choisit un et en propose l’explication linéaire. La liste publique ne permet pas de reconstituer les paires de billets. Les dix textes sont expliqués ici dans l’ordre publié.
 
