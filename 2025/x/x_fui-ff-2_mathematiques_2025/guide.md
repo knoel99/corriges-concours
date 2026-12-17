@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/057560e11a92fde6d85a9cda2aef4e734d3f7959#diff-089364ef659caf9a4b1a9b104c24191943f4a9d44e9a6d95e86806e78b4dc39e) |
 
 Les deux exercices sont indépendants. Le premier fait apparaître une même équation différentielle sous deux intégrales. Le second utilise une norme adaptée pour étudier la stabilité de suites récurrentes.
 
