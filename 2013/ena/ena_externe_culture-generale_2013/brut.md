@@ -1,10 +1,11 @@
 # ENA Externe — Culture générale 2013 · Corrigé brut
 
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra high ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet.** Pensez-vous que cette phrase de Paul Valéry, énoncée en 1919 : « Nous autres, civilisations, nous savons maintenant que nous sommes mortelles » s’applique aujourd’hui à l’Europe ?
 
