@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 76 questions sont traitées. Les mécanismes sont écrits sur les centres réactifs. Les attributions RMN reprennent la numérotation de la figure 14. Le bilan de la flèche formelle de cyclisation en Q45 et la convention de L en Q68–70 sont explicités.
 
