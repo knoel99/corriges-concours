@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0a372a0438be9cb0ab472df60bd05fd8a73e0d7f#diff-521fc024d64f40a399a62bfa154fa9d576847418ca3d601c6b061a53de4b389b) |
 
 **Problématique** · Comment Aymé fait-il d’une naissance invraisemblable le révélateur comique des comportements et des discours qui règlent la vie de Claquebue ?
 
