@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a655c957047f732e15789b41c1601a8915f6a70f#diff-74a67967b1ec964f0b506758d1ad5193d9d6a3dae0930295a57a92ccd11edbda) |
 
 **Problématique** : La raréfaction de l'eau la condamne-t-elle à devenir, comme l'or, une richesse que l'on s'approprie, que l'on monnaie et pour laquelle on se bat, ou peut-elle au contraire être partagée et protégée comme un bien commun vital ?
 
