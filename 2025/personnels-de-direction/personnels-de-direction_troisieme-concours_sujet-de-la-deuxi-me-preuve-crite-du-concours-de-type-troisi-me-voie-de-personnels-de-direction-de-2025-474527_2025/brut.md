@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fc169fdcceffa16a62e9fa0332f51f03ef96d71d#diff-fdc12fa78a9d771f4a9c7fff6035df99eac50ff014e08c1c6ac74296ac408e39) |
 
 **Problématique** : Comment constituer et faire travailler un comité de pilotage représentatif afin de conduire l'auto-évaluation du lycée, première phase de l'évaluation prévue par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance ?
 
