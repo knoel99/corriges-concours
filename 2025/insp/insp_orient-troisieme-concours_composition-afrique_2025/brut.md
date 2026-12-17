@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/aeae8c74d129229a7fa13eab3a5851186319ee32#diff-f613d578112f4b4d97bc8a347777ed5549eff44b33cacbe3da543f65ae0ba58c) |
 
 **Problématique** : Pourquoi le recul de la fécondité n’empêche-t-il pas une croissance rapide de la population en Afrique subsaharienne, et de quoi dépend, selon les territoires, l’accès des générations nombreuses aux services, à l’emploi et à la représentation politique ?
 
