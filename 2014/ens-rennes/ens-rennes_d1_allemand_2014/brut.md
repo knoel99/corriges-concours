@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le rapport décrit un texte remanié de 256 mots et en donne une proposition française. Les trois paragraphes qui suivent en reprennent le contenu dans une formulation nouvelle, confrontée aux portraits originaux de Focus. Le feuillet allemand distribué et ses reformulations exactes manquent. La question de composition est reproduite à la page 3.
 
