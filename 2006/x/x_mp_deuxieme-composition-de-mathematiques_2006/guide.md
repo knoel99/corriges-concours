@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Une matrice réelle est dite s-positive lorsque sa forme quadratique est positive ou nulle. L’épreuve étudie sa résolvante, reconstruit la matrice à partir des identités de la résolvante, puis fait le lien avec le semi-groupe exponentiel.
 
