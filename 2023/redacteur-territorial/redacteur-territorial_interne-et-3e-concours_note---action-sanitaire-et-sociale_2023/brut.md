@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Problématique** : comment le CCAS peut-il faire de l'analyse des besoins sociaux, obligation réglementaire au cadre souple, un outil stratégique et partagé au service de la politique sociale communale ?
 
