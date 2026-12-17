@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Quelques apports de la chimie pour analyser et traiter l’eau* · A BCPST-0321. Les 47 questions sont numérotées. Les 46 réponses intégrales sont accompagnées d’une réponse partielle sur les caractéristiques de la préparation en Q31.
 
