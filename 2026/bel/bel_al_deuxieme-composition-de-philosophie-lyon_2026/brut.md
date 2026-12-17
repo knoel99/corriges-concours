@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/958bbe847ccb77c6afebc9868d9bd2b8925e58af#diff-bc462fec50627e3a750bf25dee37a2d050b672200ed48d458afd61769bcdb4ee) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3206e1b2c187c86c4ee99f9515beea94c07b6e02#diff-bc462fec50627e3a750bf25dee37a2d050b672200ed48d458afd61769bcdb4ee) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3206e1b2c187c86c4ee99f9515beea94c07b6e02#diff-bc462fec50627e3a750bf25dee37a2d050b672200ed48d458afd61769bcdb4ee) |
 
 **Sujet** — La matière de l’histoire
 
