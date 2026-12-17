@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve de six heures étudie les itérées d’applications de l’intervalle et le nombre de leurs branches de monotonie. Le titre « MPI » est celui de l’original de 2017. La question préliminaire conserve l’hypothèse imprimée, qui autorise les sauts. Les deux corrections de notation signalées par le jury en III.2c et IV.2 sont explicitées.
 
