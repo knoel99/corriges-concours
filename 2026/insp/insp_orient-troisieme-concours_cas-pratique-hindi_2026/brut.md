@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a32a1944a54cf2fac337a4ae47ebae621571a117#diff-78375ff7bb838295e3528946ef38fdcb87a4fe3feb2811c6847461f3c18248f9) |
 
 Comment présenter la participation française au sommet de New Delhi et montrer ce que la coopération avec l’Inde peut apporter aux usages de l’IA ?
 
