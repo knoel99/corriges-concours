@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b05162803c716696ec9a54b83404b35bee9c5fa7#diff-916be4a8b9e203bd003ed0133d52ea703a91d07925bae9ff3653ad32832a6eff) |
 
 [Sujet officiel](https://www.ens-lyon.fr/sites/default/files/2017-11/17-bel-epreuves-de-specailite-lyon_1506586608686_0.pdf#page=9) · [Rapport du jury](https://www.ens-lyon.fr/sites/default/files/2018-03/ANGLAIS_2017%20.pdf#page=11)
 
