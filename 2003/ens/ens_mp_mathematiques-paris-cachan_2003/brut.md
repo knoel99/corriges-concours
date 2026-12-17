@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le sujet relie la convexité aux entropies de Shannon et de Rényi. La caractérisation axiomatique et l’étude des densités conduisent à une borne sur l’entropie de leur convolution. Les logarithmes sont naturels.
 
