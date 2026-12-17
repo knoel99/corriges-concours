@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Quels déséquilibres des économies ouvertes justifient encore l’action publique, et à quelles conditions celle-ci peut-elle les corriger lorsque le pilotage national de la demande a perdu une partie de sa portée ?
 
