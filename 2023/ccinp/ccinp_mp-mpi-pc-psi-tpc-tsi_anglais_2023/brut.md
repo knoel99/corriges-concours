@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ee49c734385a6ea89f23fe04248285513d2cbeda#diff-b10177bcf33604ea976c2aaac58be7056ab62f2a7c34355f53c5736acfab6cfe) |
 
 **Problématique** : To what extent did the Great Resignation reflect a durable shift in workers' expectations, and what responses does it call for from employers?
 
