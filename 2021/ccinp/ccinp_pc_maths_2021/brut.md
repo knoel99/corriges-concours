@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures. Trois exercices indépendants : urnes de Pólya (Q1–Q11), équation fonctionnelle $f(x+1)+f(x)=\frac1{x^2}$ (Q12–Q24), méthode de Héron scalaire puis matricielle (Q25–Q38). Les 38 questions sont traitées dans l'ordre du sujet.
 
