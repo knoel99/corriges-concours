@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La moyenne minimise l’écart quadratique et les médianes minimisent l’écart absolu. Les quatre parties précisent la différence entre les deux critères, le rôle des masses ponctuelles et le comportement des médianes pour la convergence en moyenne.
 
