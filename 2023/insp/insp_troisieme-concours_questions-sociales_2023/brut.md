@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bbf8c674022460c2a20e5324acb8291ce8e626a7#diff-060d626c1526a455357ed4e4493a59fec00bbd368aa473c8d6c6a4782bf4e5d6) |
 
 **Problématique** : Comment garantir aux résidents d’EHPAD des soins adaptés sans les priver de la maîtrise de leur vie quotidienne, et donner aux professionnels le temps et les compétences nécessaires à cet accompagnement ?
 
