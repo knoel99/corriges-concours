@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule contient 27 sujets numérotés. Le jury accorde trente minutes de préparation et environ dix minutes de présentation, puis il interroge sur l’exposé et le reste du programme. Chaque proposition développe un raisonnement en deux parties que le candidat peut illustrer au tableau. Deux sujets supplémentaires figurent dans le rapport du jury.
 
