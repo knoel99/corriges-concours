@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/43b43b4e8aaddcc5eca8c637dd55317e61aaa9dc#diff-643f9f103b6f99382d8d8ce3a81d99fb6f7c2fdf3c29af0c0818085ccb8affd0) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/43b43b4e8aaddcc5eca8c637dd55317e61aaa9dc#diff-643f9f103b6f99382d8d8ce3a81d99fb6f7c2fdf3c29af0c0818085ccb8affd0) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/43b43b4e8aaddcc5eca8c637dd55317e61aaa9dc#diff-643f9f103b6f99382d8d8ce3a81d99fb6f7c2fdf3c29af0c0818085ccb8affd0) |
 
 **Problématique** : comment concilier la politique de concurrence de l'Union européenne avec ses politiques industrielle et de souveraineté — quelles tensions réelles entre les trois, quels instruments déjà en place, et quelles évolutions recommander au niveau européen en vue de l'entretien du ministre avec la commissaire chargée de la concurrence ?
 
