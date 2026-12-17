@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’écrit d’automne établit la formule du rayon spectral puis les théorèmes de Perron et de Frobenius. Les questions 4c–d et 13 demandent de préciser les arguments pour les hypothèses imprimées.
 
