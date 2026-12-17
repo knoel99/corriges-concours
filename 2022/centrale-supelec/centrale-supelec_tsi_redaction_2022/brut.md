@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e5a2f5655711a8b4faba863df9fa306d6a9998a8#diff-e047d16b4b258b4de707e23e0efa7dd2eb62388dce7a973dc42de269b62ebafc) |
 
 **Problématique** : Comment donner une expression à ce qui demeure en nous de l’enfance, si le récit fidèle de nos premières années ne suffit pas à le restituer ?
 
