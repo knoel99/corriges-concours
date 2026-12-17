@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Deux exercices (produit scalaire intégral, loi du max de deux géométriques) et un problème (projecteurs associés, décomposition spectrale).
 
