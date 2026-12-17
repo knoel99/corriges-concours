@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions les gains de l’ouverture restent-ils une possibilité de développement pour les nations, alors que leurs interdépendances redistribuent les revenus, propagent les chocs et contraignent certaines politiques économiques ?
 
