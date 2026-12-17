@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le cahier de trois heures comporte deux exercices indépendants. Le premier établit une formule exacte pour l’exponentielle de deux matrices dont le commutateur commute avec chacune. Le second caractérise les ensembles de sauts des fonctions croissantes.
 
