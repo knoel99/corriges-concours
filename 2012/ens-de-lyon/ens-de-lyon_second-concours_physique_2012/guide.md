@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Suivre le sens de déviation du rayon avant de passer au rayon angulaire apparent. Pour la corde puis le film, préciser les conditions aux extrémités et la nature de la grandeur à minimiser.
 
