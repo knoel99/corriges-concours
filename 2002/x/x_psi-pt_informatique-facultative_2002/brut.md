@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Mesures du rayonnement gamma d’un pulsar.** Le langage choisi est Python. Les énergies sont en keV et les dates en dixièmes de seconde. Le sujet original occupe les deux premières pages scannées du fac-similé. Le rapport de Marc Pouzet, pages 3 à 6, présente cette session comme la première édition de l’épreuve de l’École polytechnique commune aux PSI et PT.
 
