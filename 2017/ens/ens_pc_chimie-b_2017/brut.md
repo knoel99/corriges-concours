@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur les 85 questions de l’épreuve, 53 sont entièrement corrigées, dont les 45 questions de la seconde partie, du dihydrogène à la thermodynamique des protéines. Q11 traite la mesure de pureté énantiomérique et Q39 la structure et l’acidité de Lewis. Les 30 autres questions, relatives à la préparation de la gelsemine et à ses intermédiaires ou à l’attribution du spectre du produit, sont repérées hors couverture. Les figures et mesures ont été vérifiées sur les 23 pages de l’original, avec le rapport du jury de chimie Ulm 2017.
 
