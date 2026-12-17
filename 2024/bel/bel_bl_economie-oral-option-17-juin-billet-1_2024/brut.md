@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c4ecdef2f345d3e45e56a9642d2e004ed4e89eab#diff-9e3b915107501311d2e4397999c99cc07a773cb772c252e697bbce72d723d0b8) |
 
 Le candidat choisit immédiatement **un seul des deux sujets**. D'après le rapport du jury de 2024, il dispose de 1 h 30 de préparation, puis de 15 minutes d'exposé suivies de 15 minutes d'entretien.
 

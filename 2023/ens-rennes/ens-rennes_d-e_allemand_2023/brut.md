@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/adb3f154523a2b289cb588ad43f4e68007ed6e3d#diff-68ed2af4f6840b238c7916c6f98317dfe8d7296625fe59175d0ed7b52b76a02c) |
 
 **Problématique** : Comment restituer les nuances de textes de presse sur l’urgence climatique, la diplomatie et les rapports entre sport et politique ?
 

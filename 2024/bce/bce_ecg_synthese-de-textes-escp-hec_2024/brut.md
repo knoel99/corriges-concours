@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f2b3366f7c2a7cf53ffa47a072b965dbefb69a7c#diff-9e837237064e5bd8fc70a0f0aa458e05919c6ec3c112bcfe4e8771c1b5e02be0) |
 
 **Problématique** : Dans quelle mesure la fraternité peut-elle fonder une cité ouverte à tous ?
 

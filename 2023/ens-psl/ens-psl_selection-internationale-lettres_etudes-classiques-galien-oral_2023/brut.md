@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e463cad816bcf3c8aefd9e52166574d21378a602#diff-fc9a1f5cc4bac71970016cf8d988b6ffad095acfa1241882ce75ea7fbfd0e752) |
 
 **Problématique** : Comment Galien apprécie-t-il la valeur d’un remède quand varient sa provenance, l’état de ses ingrédients et ses effets chez le patient ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 La première partie ci-dessous corrige l’épreuve passée en 2024. Le sujet zéro joint aux archives est un entraînement distinct. Chaque cahier comporte dix questions de compréhension, de vocabulaire et de grammaire, puis un essai de 180 à 200 mots.
 

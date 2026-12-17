@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e0326a89525f0a31954970b5af5328306709a2c8#diff-992bb3f784a069d5569cd17afbcec5a9e28d3139f4c144629fa9538790cd6d62) |
 
 **Problématique** : Si l’on apprend à se gouverner en commun en prenant part aux décisions de la cité, faut-il déjà être citoyen pour le devenir ?
 

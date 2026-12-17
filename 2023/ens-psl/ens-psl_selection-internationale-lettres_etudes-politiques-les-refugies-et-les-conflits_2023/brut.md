@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/fb60a59edcbe2e4f3cc8c9b04d7e3c9bb0982061#diff-a25101f762e5ec7bc3b1d712d284dc0858974e778166eebc59fca9262bd7a227) |
 
 **Problématique** : Comment le refuge peut-il prolonger les rapports de force issus d’un conflit ou donner aux exilés les moyens d’en infléchir l’issue ?
 

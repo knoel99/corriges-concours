@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Édition partielle. Les parties A, B et D sont traitées en entier. La partie C couvre C5, C6, C8, C9, C11 à C15 et C19. Elle donne des éléments de compréhension pour C1 à C4, C7, C10 et C18. Les calculs de production du gaz demandés en C16, C17 et C20 restent ouverts.
 

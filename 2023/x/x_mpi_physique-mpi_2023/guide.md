@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Les nombres d’onde du sujet sont les inverses des longueurs d’onde en centimètres. Dans le modèle d’absorption, la convention temporelle est exp(+iωt). Ces deux choix fixent les facteurs de 2π et le signe de la puissance moyenne.
 

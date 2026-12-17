@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/699309023421e743797e612d57b3407e3bb343ac#diff-73c184cb35f255ded7c3f5e8bd9778ea6587dab1b91af61295fc2069b57f71ad) |
 
 **Problématique** — ¿Qué margen de autonomía pueden defender España, Chile y Cuba al buscar el apoyo de una gran potencia?
 

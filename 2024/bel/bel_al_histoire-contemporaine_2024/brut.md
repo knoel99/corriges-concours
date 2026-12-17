@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5852c2090d60555de601b8a7acb67ffdd20db37a#diff-b7605670563dd71483f6b2dc062956b9e5efbfbca69fecd8b9d753294d9c9bef) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8130e03411ce6023b027722083d8d17dd6defc7f#diff-b7605670563dd71483f6b2dc062956b9e5efbfbca69fecd8b9d753294d9c9bef) |
 
 **Problématique** — Comment les circulations du travail rapprochent-elles des économies éloignées tout en instituant des droits inégaux de partir, de s’établir et de choisir son activité ?
 

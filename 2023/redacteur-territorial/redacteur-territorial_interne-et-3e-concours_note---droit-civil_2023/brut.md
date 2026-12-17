@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Problématique** : comment la commune peut-elle réduire durablement les délais de délivrance des titres d'identité, en conjuguant l'optimisation de son propre service et les dispositifs d'accompagnement de l'État ?
 

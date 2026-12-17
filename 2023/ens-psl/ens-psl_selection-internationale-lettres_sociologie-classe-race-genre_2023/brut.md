@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a01b7cdfa74712dedb1b205ff482ddbf3dca5eac#diff-03afac0f2bf017468b027476ed9ed50b30733542f1e6c1ef55845ed414f8d270) |
 
 **Problématique** : Comment distinguer les rapports de classe, de race et de genre quand ils contribuent ensemble à former les groupes que le sociologue compare ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’onde est écrite avec le facteur temporel exp(−iωt), et la longueur L désigne un tour complet de cavité. Les sous-questions conservent leurs lettres. Les grandeurs d’amplitude et d’intensité sont distinguées à chaque passage au coupleur.
 

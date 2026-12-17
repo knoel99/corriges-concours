@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On suit la chaleur depuis le gisement industriel jusqu’à la conversion en travail. Le choix du sens des échanges détermine les signes des cycles. Pour la partie mécanique, la coordonnée croît de la plaque chaude vers la plaque froide.
 

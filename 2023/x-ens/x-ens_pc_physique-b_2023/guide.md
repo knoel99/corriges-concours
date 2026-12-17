@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les bras de l’interféromètre se distinguent par leur état électronique et par leur vitesse. Les suivre aux quatre impulsions fixe la phase de propagation. La référence des lasers intervient lorsque les atomes se déplacent sous pesanteur.
 

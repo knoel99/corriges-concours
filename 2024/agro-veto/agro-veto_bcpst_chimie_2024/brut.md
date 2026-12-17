@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le sujet « La chimie et le sport » est identifié BCPST-0324. Cette édition traite intégralement les questions 1 à 27 et 30 à 46, soit 44 questions sur 46. La question 28 est partielle et la question 29 est hors couverture.
 

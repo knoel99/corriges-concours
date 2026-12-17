@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/592141caa3bc1e2bcf07cf591ebcd26f265d51c5#diff-363ab23710100292378d0f009f97d65cd09e4ab64958b11e68b3f45e26da80a3) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/071a6aa21f0562c1d44162c36d8514c3d3766114#diff-363ab23710100292378d0f009f97d65cd09e4ab64958b11e68b3f45e26da80a3) |
 
 **Problématique** — Comment une organisation qui ouvre certains passages et en déplace d’autres produit-elle des espaces frontaliers aussi différents pour ceux qui les habitent ou les traversent ?
 

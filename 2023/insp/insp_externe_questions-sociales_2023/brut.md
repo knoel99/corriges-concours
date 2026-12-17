@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a4d64b6855d4f93ef49beeb99ed14ba1dc6c8dcd#diff-59578c48f8e79d620180b80430c074b44191463872481a0fc54269c6bfa6d6c0) |
 
 **Problématique** : quels arbitrages le comité interministériel du handicap doit-il rendre pour que les droits reconnus aux personnes handicapées se traduisent par des possibilités effectives de choisir leur lieu de vie, d’étudier, de se soigner et de travailler ?
 

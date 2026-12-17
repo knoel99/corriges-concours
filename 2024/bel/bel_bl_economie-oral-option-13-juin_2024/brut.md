@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8e0d0b4a411495e753999a64252c39058315b69a#diff-50ba834a8c961b5e94f51248ee36db6f1766771dcc2412849e88f8561cd312a5) |
 
 Oral d'option économie du concours B/L, session 2024, journée du 13 juin 2024, jury composé de Nina Guyon et Mathieu Parenti. L'épreuve propose un **sujet au choix** entre deux intitulés :
 

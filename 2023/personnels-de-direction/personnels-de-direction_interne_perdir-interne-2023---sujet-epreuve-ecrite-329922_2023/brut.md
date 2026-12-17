@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a5e4c56c3140813a49fdcb2092f1fcb473666e8f#diff-b2752e2e7d5d857dd488e2f61a1e50e0571ed6195975a5a72fafed97e20e94be) |
 
 **Problématique** : Quels leviers un chef d'établissement nouvellement nommé peut-il actionner pour mobiliser l'ensemble des ressources humaines de l'EPLE — implication, collaboration, bien-être — au service de la réussite de tous les élèves, et comment les décliner en actions opérationnelles ?
 

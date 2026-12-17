@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4f315a92c5b45d771319afb63c565e19301ef373#diff-8a44903616e8b2076fab4c59de48b5ad06750e22aa7745fd8df7e32fa8a7fc6c) |
 
 **Problématique** : Comment réduire durablement le déficit commercial français en tenant compte du choc énergétique, de la demande intérieure et des capacités productives ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a2cae916c8dbbf74c2fea6494205ed79dfd0b028#diff-7d24f0584d534b3313f46dfd04a5ed5b63ef0e2ed3b2a16b4897811d39fa6a13) |
 
 **Problématique** : Comment garantir la continuité du secours alimentaire et élargir l’accès à une alimentation saine, durable, de qualité et adaptée aux conditions de vie et aux choix des personnes ?
 

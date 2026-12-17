@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f34c9170199b1f6452bc2b2c04bd35101e3f65c2#diff-a4f846b9cfe41385c16a0d89f97c4413ed3c45e10d6ce23e7dc45b33ec27f744) |
 
 **Problématique** Comment accueillir le public au centre de tir dans les délais de Paris 2024, tout en sécurisant les délégations et en respectant les obligations environnementales ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8655263b7d2f6ee3c45ad6ebc2bdddccba01c059#diff-11e93be85d052927585ad1290d97db0bf267e75673c4880e5cb7167d1f05e0cc) |
 
 **Problématique** : Comment mieux mesurer le travail non rémunéré et agir sur son partage pour réduire les inégalités entre les femmes et les hommes ?
 

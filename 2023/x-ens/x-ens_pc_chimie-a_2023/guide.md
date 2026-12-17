@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture partielle.** Sur 65 questions, 45 sont intégralement traitées : Q1–27, Q42, Q47 et Q50–65. La Q37 présente la convention de projection de Newman, sans application à l’intermédiaire. Les Q28–36, Q38–41, Q43–46 et Q48–49, consacrées aux voies de synthèse et de sélection de l’immucilline H, restent hors couverture.
 

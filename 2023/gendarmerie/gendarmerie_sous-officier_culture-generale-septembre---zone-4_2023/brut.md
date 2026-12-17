@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3570683cd28658980edc9a31bf750648d6e226fd#diff-1ecbe6f6d262da3f5d5661080748e4250ab18c9e482e6c8b5c5307cda3a2fdfd) |
 
 **Problématique** : Comment la hausse de la part des personnes âgées redéfinit-elle la répartition du travail, des ressources et des responsabilités entre générations, et à quelles conditions une vie plus longue profite-t-elle à la collectivité ?
 

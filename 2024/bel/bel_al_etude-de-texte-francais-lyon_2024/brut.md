@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5a2b9154734f3f2b9ce7268ef4ada23c6c2171fc#diff-21eecfbac3c16dfb557af147869bc15126c9e6873bfc142c274a7e6097fb1498) |
 
 **Problématique** — Comment la double première rencontre fait-elle de l’interprétation des signes amoureux un moyen d’explorer les ressorts privés d’un événement public ?
 

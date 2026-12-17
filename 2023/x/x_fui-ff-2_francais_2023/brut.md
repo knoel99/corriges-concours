@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c5ee66aef8b477c8040bbf98c1bacd5edb16ebed#diff-60c1b024a65ec48b4d249268503ca4bf0df13dd082ef28cae46d484911cf8fc6) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3c70b3e70183126c3efe4ca1197ed786b7241e97#diff-60c1b024a65ec48b4d249268503ca4bf0df13dd082ef28cae46d484911cf8fc6) |
 
 Cette épreuve de la filière universitaire internationale de formation francophone dure deux heures. L’extrait est tiré des Deux Sources de la morale et de la religion de Bergson (1932). La compréhension et le bref essai personnel valent chacun dix points. Aucun nombre de mots n’est imposé.
 

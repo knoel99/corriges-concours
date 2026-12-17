@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ec389d919c00d199fd9cbdcced912cc1ca708b91#diff-67a4465b770bfcd032303edd424bccd394d72650da4074d9b959588bde0a0038) |
 
 **Problématique** : Wie kann die Hochschule gesellschaftliche Verantwortung übernehmen und zugleich frei über ihre Forschung, ihre Lehre und ihre eigenen Angelegenheiten entscheiden?
 

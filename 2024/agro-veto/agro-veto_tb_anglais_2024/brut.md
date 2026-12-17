@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le compte rendu et l’essai en anglais valent chacun dix points. En deux heures, le candidat rédige le compte rendu et une des deux options, en indiquant son numéro. Chaque réponse doit comporter entre 200 et 250 mots. Les deux options sont traitées ci-dessous.
 
