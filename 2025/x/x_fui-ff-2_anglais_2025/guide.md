@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d2ecc81690e4a2ae18e069ceab6e763de87f75ef#diff-da9a91da0af054aac774a1c047934f22de4dfb68850957d21f809322a813a332) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c228ab9310d897070c8e37a87e7168a97b853e0a#diff-da9a91da0af054aac774a1c047934f22de4dfb68850957d21f809322a813a332) |
 
 Le sujet propose une tribune d’Alexander Hurst, adaptée de *The Guardian* du 6 janvier 2025. L’épreuve dure deux heures. Chaque réponse de compréhension demande au moins 50 mots. Pour l’essai, la plage admise va de 360 à 440 mots. Les barres marquent chaque groupe de cinquante mots.
 
