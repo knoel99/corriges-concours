@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 57 des 59 questions. Les deux calculs de dimensionnement de gaz comprimé (C.I.4 et C.II.2) sont hors couverture. La stéréochimie de C.II.5 est donnée pour chacune des géométries initiales possibles. Les données de B.II sont ajustées numériquement. L’archive pour cet écrit de 2015 ne rattache pas de rapport de jury.
 
