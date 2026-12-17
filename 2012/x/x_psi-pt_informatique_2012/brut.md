@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture optimale.** Le langage choisi est Python. Le code emploie les primitives `allouer`, `taille`, `parite` et `quotient_div_2` définies dans le sujet. Les variables globales de la dernière partie sont la famille `f` et la taille `n` de l’univers.
 
