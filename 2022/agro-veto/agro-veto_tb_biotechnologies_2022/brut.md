@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 **Couverture partielle.** Quatre réponses complètes (Q12 à Q15) et trois réponses partielles (Q17 à Q19, définitions et calcul général) sur les 24 questions. Les Q1 à Q11, Q16 et Q20 à Q24 sont hors de cette édition.
 
