@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/61b1c9baf663229569e6bc15928c8fd16ea4fcff#diff-51a623cff8c872ee616a69c9f40dee54fe9aac999ccb1b1464fc4f5f72226fc9) |
 
 **Problématique** : Pourquoi la dépendance des riverains à l’égard de la mer de Chine nourrit-elle leurs rivalités tout en les incitant à en limiter l’escalade ?
 
