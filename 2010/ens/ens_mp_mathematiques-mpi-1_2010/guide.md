@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Groupes abéliens de torsion $p$-primaire de type cofini.** On fixe un nombre premier $p$. On note $A[m]=\{x\in A:mx=0\}$ et $U_p$ le groupe des racines complexes de l’unité dont l’ordre est une puissance de $p$.
 
