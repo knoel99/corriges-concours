@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Quels gains les institutions européennes ont-elles rendus possibles au cours du vingtième siècle, et de quoi ont dépendu leur ampleur et leur répartition entre les pays et au sein de chacun d’eux ?
 
