@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule recense 12 billets littéraires et 34 articles de presse dans quatre séries ou exercices. Les bornes des huit passages de Musil et Goethe sont vérifiées. Dix des douze poèmes d’Ausländer ont été lus dans des témoins identifiés. Pour Papier, le titre du témoin disponible reste incertain, et le texte d’Altenheim manque. Parmi les articles, 12 versions publiées ont été lues en entier et 20 notices portent sur des passages accessibles, une version dans une autre langue ou un document apparenté. Pour P3 et P28, seul le titre du fascicule est attesté. Les coupes de presse distribuées ne sont pas publiées.
 
