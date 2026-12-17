@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’équation $f'(x)=f(\gamma x)$ change de comportement avec le facteur de dilatation. Sur la droite entière on étudie les itérations intégrales, puis des séries bilatères et des raccordements sur des intervalles géométriques.
 
