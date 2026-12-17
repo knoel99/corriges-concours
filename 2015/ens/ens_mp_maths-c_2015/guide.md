@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’équation de Stein relie des espérances de fonctions tests à la loi gaussienne. Le problème l’utilise pour mesurer l’erreur d’approximation des sommes indépendantes bornées, puis obtient des bornes exponentielles pour leurs grandes déviations.
 
