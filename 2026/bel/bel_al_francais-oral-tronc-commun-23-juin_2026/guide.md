@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille du 23 juin imprime douze références, six le matin et six l’après-midi. Le passage du Misanthrope est imprimé deux fois le matin et celui des Années deux fois l’après-midi. Les dix textes sont expliqués dans leur ordre de première apparition. La commission indique que chacun choisit entre les deux textes de son billet. La feuille ne documente pas les paires.
 
