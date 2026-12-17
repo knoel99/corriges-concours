@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/805391ddd9a60c34196f2363a0afb36870cfc75c#diff-59c420ff5653241cdd99a622a57e0621fd0120637d0b79814b130b19f0f24a29) |
 
 **Couverture.** 51 questions intégralement traitées, 2 partiellement et 32 hors couverture. La lecture et l’écriture du programme d’ajustement sont traitées intégralement aux Q47, 49 et 50. La Q66 explique l’origine possible des bulles à la contre-électrode. Les Q43 et 64 restent partielles. Les questions encore absentes de l’étude enzymatique et de la voie de synthèse sont énumérées dans les métadonnées.
 
