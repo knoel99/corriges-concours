@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Géométrie des ensembles convexes.** Dans un espace euclidien de dimension finie, l’existence du point de distance minimale conduit à une séparation par hyperplan. Le dernier exercice applique un théorème de point fixe aux cocycles. L’archive officielle du concours fournit le sujet de quatre pages. Aucun rapport de jury n’y est rattaché à cet écrit de mathématiques.
 
