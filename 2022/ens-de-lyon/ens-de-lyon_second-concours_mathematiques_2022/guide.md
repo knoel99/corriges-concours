@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 On note $A^*$ l’adjointe complexe et $A^{\mathsf T}$ la transposée réelle. Les normes des entrées, des vecteurs et de l’opérateur sont distinguées dans chaque partie.
 
