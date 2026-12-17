@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a1d7d222390e8cc268d4bdf43d8ff67179aaef54#diff-d879d02fabf46740c56d3a5b5733854800ffc75178c4813540d16b2001ec6b70) |
 
 **Problématique** : Dans quelle mesure les activités humaines compromettent-elles durablement les milieux de vie, et à quelles conditions peut-on encore les préserver ?
 
