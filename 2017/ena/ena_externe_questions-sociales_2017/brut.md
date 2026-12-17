@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Comment donner aux entreprises la liberté d’ajuster leur investissement de formation tout en garantissant que les fonds mutualisés et les droits individuels bénéficient aux actifs qui accèdent le moins à la qualification ?
 
