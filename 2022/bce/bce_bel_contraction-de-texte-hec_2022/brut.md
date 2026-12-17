@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9d14a02ee748b89b4fd160c3eea73d0459435163#diff-79fb98947219be10a4075a770e451142adfa229de8aef6a583833ad0138a6d08) |
 
 **Problématique** : Comment la dévalorisation de l’humain nourrit-elle les utopies posthumaines et leur confiance dans l’émergence de l’inédit ?
 
