@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : À quel stade et sous quelles garanties l’administration peut-elle tenir compte d’un désavantage pour ouvrir l’accès aux emplois publics sans faire de l’appartenance à un groupe un titre à la nomination ?
 
