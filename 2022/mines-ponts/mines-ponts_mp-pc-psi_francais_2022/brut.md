@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/375c0ee04503727553040d6869dedb0966866a55#diff-a2ba0a86e8a368a87b45ec229623cfbbc1651c00ba5ac19ff9b0a52800171239) |
 
 **Problématique** : Le temps réduit-il l'enfance à des « ombres mouvantes » ou le regard de l'enfant peut-il encore éclairer celui de l'adulte ?
 
