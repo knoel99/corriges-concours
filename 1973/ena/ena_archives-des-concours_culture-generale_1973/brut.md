@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Dans la France de 1973, l’avantage des représentants pour délibérer des affaires publiques tient-il à une incapacité des citoyens, ou à une division du travail qui n’est féconde que si les citoyens prennent eux-mêmes part à la discussion ?
 

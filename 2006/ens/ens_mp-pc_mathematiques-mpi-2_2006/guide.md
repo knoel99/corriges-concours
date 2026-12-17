@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La décomposition dyadique partage les fréquences entre un bloc bas et des bandes d’échelles successives. La décroissance des blocs mesure la régularité de Hölder et, à l’exposant critique, celle des différences secondes.
 

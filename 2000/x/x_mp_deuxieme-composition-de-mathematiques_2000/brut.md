@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le produit scalaire définit le cône dual par des inégalités positives ou nulles. Les quatre parties relient générateurs, projections, faces et intersections de demi-espaces. La dernière question appelle une précision sur le cône réduit à zéro.
 

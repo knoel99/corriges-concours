@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les opérateurs de Dunkl associent aux dérivées des différences divisées venant des transpositions. Le sujet démontre leur commutation puis construit des fonctions propres simultanées, en contrôlant les normes des composantes homogènes.
 

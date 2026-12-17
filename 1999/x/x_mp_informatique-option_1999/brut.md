@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Arbres de décision pour les fonctions booléennes.** Les dix questions passent des tables de vérité à une affiche qui énumère des chemins acceptants. Les programmes sont écrits en OCaml et se lisent dans l’ordre des questions.
 

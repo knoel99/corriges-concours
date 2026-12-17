@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Une famille de vecteurs permet des représentations redondantes. L’opérateur autoadjoint associé détermine la représentation de norme minimale et le pas optimal pour reconstruire un vecteur par itération. La dernière partie porte sur un espace préhilbertien réel.
 

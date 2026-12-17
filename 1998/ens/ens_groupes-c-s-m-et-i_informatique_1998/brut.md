@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le cahier commun aux groupes C/S, M et I relie réseaux de Petri, configurations à compteurs, séries reconnaissables et hauteur d’un empilement. Dans un semi-anneau max-plus, le poids ordinaire zéro désigne un arc de poids nul et la valeur moins l’infini désigne l’absence d’arc.
 

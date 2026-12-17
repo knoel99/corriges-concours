@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le cahier LUC 321 étudie les automates cellulaires sur la grille entière. On note $F_q$ les configurations qui ne diffèrent de la constante $q$ qu’en un nombre fini de sites, et $P$ les configurations périodiques suivant chacun des axes. Les chemins de graphes sont indexés, de sorte que leur origine compte.
 

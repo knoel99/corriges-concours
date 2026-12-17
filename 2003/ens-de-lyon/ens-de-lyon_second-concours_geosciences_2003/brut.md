@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Épreuve commune aux ENS Ulm et Lyon. Les 29 consignes des cinq parties sont traitées, y compris les deux séries de reports demandées sur le planisphère. Les flux de carbone élémentaire et de CO₂ sont convertis explicitement. Les données anthropiques employées sont celles du problème de 2003.
 

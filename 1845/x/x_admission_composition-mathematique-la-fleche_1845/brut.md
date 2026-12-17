@@ -1,10 +1,12 @@
 # École polytechnique — Composition de mathématiques (La Flèche) 1845 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
+| Contribution (validation) (tour 1) | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 ## Tangentes parallèles à une droite donnée
 

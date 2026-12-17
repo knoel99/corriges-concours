@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’inversion d’un opérateur de Volterra construit deux solutions oscillantes d’une équation différentielle. Le développement à l’infini de l’une d’elles conduit à une série dont le rayon dépend du paramètre complexe.
 

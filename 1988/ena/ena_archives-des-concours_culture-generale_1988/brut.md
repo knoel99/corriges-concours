@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Pourquoi une collectivité attend-elle d’un seul homme son salut, et à quoi reconnaît-on que son intervention lui rend le pouvoir d’agir au lieu de l’en déposséder ? *(Concours externe — L’homme providentiel.)*
 

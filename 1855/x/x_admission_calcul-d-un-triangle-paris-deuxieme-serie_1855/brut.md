@@ -1,8 +1,10 @@
 # École polytechnique — Calcul d’un triangle (Paris, 2e série) 1855 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 ## Surface du triangle sphérique
 

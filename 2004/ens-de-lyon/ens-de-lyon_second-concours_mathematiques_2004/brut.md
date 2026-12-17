@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le modèle de stationnement séquentiel relie une équation à retard, sa transformée de Laplace et un théorème taubérien. Les sauts de la fonction intégratrice et la convention de placement en longueur exactement un interviennent dans la démonstration.
 

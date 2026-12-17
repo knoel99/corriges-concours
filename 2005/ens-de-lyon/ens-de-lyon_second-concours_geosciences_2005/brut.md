@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 43 consignes sont traitées sur les sept pages du sujet. Les deux questions imprimées 4.4.2 portent ici les repères 4.4.2a (albédo terrestre) et 4.4.2b (puissance incidente d’une planète). Le calcul du volume de magma précise la densité supposée. L’archive 2005 ne rattache pas de rapport écrit à cette épreuve.
 

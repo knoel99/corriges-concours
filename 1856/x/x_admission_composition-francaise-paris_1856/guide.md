@@ -1,6 +1,8 @@
 # École polytechnique — Composition française, Paris 1856 · Corrigé guidé
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 > Corrigé rédigé par IA. Proposition de solution non officielle.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Simulation gravitationnelle et arbres quaternaires.** La partie commune étudie la profondeur des subdivisions. Pour les deux parties de programmation, on suit le choix Caml proposé par l’énoncé. Les coordonnées sont celles du carré initial, centré en l’origine. Les masses des corps sont positives.
 

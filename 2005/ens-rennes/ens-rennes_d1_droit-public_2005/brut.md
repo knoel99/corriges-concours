@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment le droit administratif fait-il reconnaître l’illégalité d’un acte unilatéral qui demeure en principe exécutoire, et dans quelle mesure peut-il remettre en cause les effets de cet acte ?
 
