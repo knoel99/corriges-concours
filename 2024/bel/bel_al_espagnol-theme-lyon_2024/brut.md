@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/76dd0ef6adc276e77aaf5c6383c79d16b08b58ef#diff-7059d5dd9d1b0001da50c81b983edadee920b8939ac16e317a2453343979e820) |
 
 **Problématique** — Comment restituer en espagnol le sens, le rythme et le registre du passage français ?
 
