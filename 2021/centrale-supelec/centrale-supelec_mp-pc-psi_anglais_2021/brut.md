@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6528deb3804feaaf4f205f1480463302975e46d5#diff-7535f6b3e6904e6ae549c966b688d18941c8188ecf0922fd52a50d3d00c2dadf) |
 
 **Problématique** : Comment une ville peut-elle conserver la trace de ceux qu’elle a honorés sans imposer cet hommage à ses habitants d’aujourd’hui ?
 
