@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/453cfc7d04b267d75f3cfdd321495fd86161b5cd#diff-a497908e65f611fbcf9816cb8d792de23d755e36bd64374b319e2ed5d88d0ee1) |
 
 **Problématique** : Comment montrer au public israélien l’intérêt concret de la coopération énergétique franco-israélienne sans transformer une piste de recherche en annonce officielle ?
 

@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eb7ec42b3be7aa8ed665a874d40f3447f625a524#diff-5e121b242a34d861bcbbd1625367e8ff9f7e58c8adb4661c100a941fed1f42bc) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bf18c52c2a6ac5fe9ebf782522062a9cd89408d3#diff-5e121b242a34d861bcbbd1625367e8ff9f7e58c8adb4661c100a941fed1f42bc) |
 
 ## Partie A — Questionnaire de physique
 

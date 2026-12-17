@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Durée du cahier proposé au candidat, 2 heures. Le QCM et l’expression écrite comptent chacun pour 10 points sur 20. Le QCM attribue 3 points bruts par réponse juste, 0 en cas d’absence de réponse et −1 en cas de réponse fausse ou multiple. Un seul choix par question. L’essai doit comporter 180 à 200 mots, avec le décompte à la fin.
 

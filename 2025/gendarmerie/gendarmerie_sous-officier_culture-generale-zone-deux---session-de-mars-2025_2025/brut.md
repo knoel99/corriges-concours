@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c611f01f864aaa89760d1d3d56d7fa62791cdc30#diff-5744621fa0cd0a62900b814ad9dc0b75b37b8656e1ff2e5868c40969966a8a71) |
 
 **Problématique** : À quelles conditions les capacités nouvelles de l’intelligence artificielle constituent-elles un progrès durable, alors que leur diffusion peut compromettre la capacité des sociétés à décider de leur avenir ?
 

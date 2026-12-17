@@ -1,8 +1,10 @@
 # ENS Ulm, concours A/L — Commentaire philosophique 2025 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Problématique.** Comment le corps et l’âme peuvent-ils se devoir mutuellement leur vie, et que nous apprend sur leur destinée commune la sensation qu’ils perdent dès leur séparation ?
 

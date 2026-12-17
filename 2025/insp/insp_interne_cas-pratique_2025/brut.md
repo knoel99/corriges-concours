@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c69c49d03d6356ed989d1496c2ff3ab5c3b0a89f#diff-535bb504d65a9fb771fc493f26729c3de5ca4755ded5055dc12e7604bb5b0db8) |
 
 **Problématique** : comment installer en trois mois une coordination qui fasse gagner du temps aux agents, aux exploitants agricoles et aux PME, sans déplacer la charge sur l’usager ni anticiper une extension du pouvoir du préfet ?
 

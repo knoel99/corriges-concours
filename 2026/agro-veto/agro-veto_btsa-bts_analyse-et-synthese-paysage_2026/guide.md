@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure 2 h 30. L’analyse et la synthèse valent 10 points, le développement technique ou scientifique illustré vaut également 10 points. La garde porte le code 0125-PY. Le SCAV classe ce cahier dans la session 2026.
 

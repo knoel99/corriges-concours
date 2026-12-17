@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d09d185d4b6ac03773116e381be9bfc4cb0b7246#diff-97a36c14d3214ab1f9f4f4686222b8d90eabe52a979dfbb0070495d25f89665c) |
 
 **Problématique** : Comment le droit pénal français fait-il d’une condamnation antérieure un motif d’aggravation de la répression tout en préservant l’individualisation de la peine ?
 

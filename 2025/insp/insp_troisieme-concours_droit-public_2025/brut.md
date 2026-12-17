@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/10f12ca75808b044c0c86062d413f771b2908fad#diff-628eaea643f4b493bd42b79a5793ae4004e8fa4d68a5d7fc0c9492d4a93da39c) |
 
 **Problématique** : Comment faire évoluer l’organisation des services publics sans que le changement de gestionnaire, de lieu ou de canal d’accès prive une partie des usagers du bénéfice effectif du service ?
 

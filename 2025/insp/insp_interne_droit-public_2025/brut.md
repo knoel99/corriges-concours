@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c10c0c2e763658b31a3c00e1d04933124f6ed8e0#diff-955f02639a8547690b8ec25902cc06e6e9f15a72a69d3fd50564ac1e42eab073) |
 
 **Problématique** : La loi peut-elle garantir un recours utile aux personnes directement affectées par la politique extérieure de la France sans donner au juge administratif le pouvoir de décider comment celle-ci doit être conduite ?
 

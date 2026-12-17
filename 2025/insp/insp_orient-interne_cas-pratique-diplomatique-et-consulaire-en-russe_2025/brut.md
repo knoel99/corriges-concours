@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/30bc6eb37c9d28b20b2ddaaf1c854a80d1b2f8da#diff-e4abba762bb6f9b7ce64e9ccb7434d7722671804f1ffe7f62fee197463457a7b) |
 
 **Problématique** — Comment remercier les autorités ouzbèkes pour leur aide au rapatriement et faire connaître au public ouzbek les progrès de la coopération franco-ouzbèke en pleine crise sanitaire ?
 

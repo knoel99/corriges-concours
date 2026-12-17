@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/053bc77befdf050c2054975b1eead3242ae7d911#diff-d9c645ab86c26687f480daf855dfdb920456a5b38e5962a7a2d5272220c1ea52) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/053bc77befdf050c2054975b1eead3242ae7d911#diff-d9c645ab86c26687f480daf855dfdb920456a5b38e5962a7a2d5272220c1ea52) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/053bc77befdf050c2054975b1eead3242ae7d911#diff-d9c645ab86c26687f480daf855dfdb920456a5b38e5962a7a2d5272220c1ea52) |
 
 5ᵉ épreuve d'admissibilité du concours externe 2025 : cas pratique portant sur les enjeux de la transition écologique, durée 4 heures, coefficient 2. Livrable attendu : une note argumentée au préfet présentant — du point de vue local comme général — une analyse critique des intérêts en jeu et des questions soulevées par le projet d'extension, formulant et motivant explicitement la décision concrète proposée, accompagnée d'une annexe exposant les conséquences locales des deux scénarios. La proposition ci-dessous est une note complète.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/de75afa2c9aa09e0f544fa5727374e3f764f9cd0#diff-50b0257643f99e18bde60e31efea2352361a320e51af18ae96c5416d60aa0e0a) |
 
 **Problématique** : Comment mettre les personnes à l’abri et déplacer à temps les activités sans garantir sur fonds publics la valeur de tout le littoral exposé ?
 

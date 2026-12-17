@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule de 49 pages contient 21 tirages. Les numéros imprimés et les pages permettent de retrouver chaque extrait, y compris lorsque plusieurs tirages proviennent du même article. Les titres proposés ici désignent les problèmes discutés. Les développements préparent à un exposé personnel de dix minutes au maximum. Les relances sont proposées pour l’entraînement.
 

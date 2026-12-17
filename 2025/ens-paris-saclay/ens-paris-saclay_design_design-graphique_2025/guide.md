@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le jury confirme une scène nationale du Jura, l’identité existante, deux spectacles, deux affiches abribus et un support social. Les visuels, le nom indiqué dans le dossier et les deux notices de spectacle manquent. Les titres, dates, lieux et disciplines des maquettes sont fictifs.
 

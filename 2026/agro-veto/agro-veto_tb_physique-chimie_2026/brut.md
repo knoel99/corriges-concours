@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Épreuve « Physique-chimie — résolution de problèmes », 3 h, calculatrice autorisée. 42 questions, en deux parties indépendantes (A : océans sous-glaciaires d'Europe et de Ganymède ; B : moteurs-fusées de la sonde *Juice*).
 

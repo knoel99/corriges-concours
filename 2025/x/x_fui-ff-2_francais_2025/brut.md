@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4e8afa1eb39489936d28c0009367de03fdff8853#diff-fed4d2251456bf2d6fcc56fea3c2fa2279c65a75c4fa498e21786bf83cec0bcc) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f72b2bb6e78e0f6e351817d60cbc266fb2c1d7f5#diff-fed4d2251456bf2d6fcc56fea3c2fa2279c65a75c4fa498e21786bf83cec0bcc) |
 
 La formation francophone du concours universitaire international propose une épreuve de deux heures. Le texte est un extrait d’une conférence de Jean-Michel Maulpoix donnée à Aoste en 2020. Les trois réponses de compréhension sont suivies d’un bref essai libre sans limite de mots imposée.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/286e1821a34e9ddb0ba32bd538d1f6d76f8708c3#diff-34c4ba75e0ff671a7f30b12f733b5209ee05055b3f40a4ccae63f73fad3abc40) |
 
 **Problématique** : Le partage d’un lieu suffit-il à faire communauté, ou faut-il instituer ce partage, au risque de fixer chacun à la place que le groupe lui assigne ?
 

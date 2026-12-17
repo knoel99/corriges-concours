@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet numérote séparément la mécanique de l’exosquelette et la physique des structures élastiques. Les indications reprennent cette double numérotation. Dans le film smectique, les coordonnées des couches au repos servent à écrire les conditions aux limites.
 

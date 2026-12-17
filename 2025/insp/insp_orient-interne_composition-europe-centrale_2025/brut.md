@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7c7f7384eb3d577129049d522fafd841e79b0c81#diff-fbf8282d2d6f92277574317e62f09f10aa1a00b877c29bf445d59a5935f5fc48) |
 
 **Problématique** : Dans quelle mesure les langues ont-elles guidé la délimitation des États en Europe centrale, et comment l’exercice du pouvoir a-t-il, en retour, transformé la géographie des langues ?
 

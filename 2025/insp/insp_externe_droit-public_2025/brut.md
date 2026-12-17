@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9600bb1795ac436b0d4c6bc1edf7fedb244bfbf#diff-93935170a4863b8439405d910870c490a7dca6864514ff2d468e2fa0c3ff6aa1) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9600bb1795ac436b0d4c6bc1edf7fedb244bfbf#diff-93935170a4863b8439405d910870c490a7dca6864514ff2d468e2fa0c3ff6aa1) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9600bb1795ac436b0d4c6bc1edf7fedb244bfbf#diff-93935170a4863b8439405d910870c490a7dca6864514ff2d468e2fa0c3ff6aa1) |
 
 **Problématique** : le projet de régime de responsabilité administrative du fait des systèmes d'intelligence artificielle (SIA), institué par décret et subordonnant l'indemnisation à une « erreur ou carence humaine d'une gravité particulière », est-il conforme au droit en vigueur, et quelles améliorations juridiques peut-on lui apporter ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/494173d0dbd5231c61438a0d19b3a2ac55b4d353#diff-bbc96813ddb1811822c76c585d22bfd4f5bc2b3f43faa90bf9e5b96ce070a6c8) |
 
 **Problématique** : Comment la France peut-elle, avec l’Union européenne et ses partenaires, protéger les personnes, le débat public et la loyauté des échanges lorsque l’opérateur, ses données et son public relèvent de territoires différents ?
 

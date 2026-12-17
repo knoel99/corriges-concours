@@ -2,6 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
+
 **Relecture du corrigé** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
 
 **Le bois face aux changements environnementaux.** Durée de 3 h, sans calculatrice ni documents. Le feuillet A1 à légender pour la première question figure à la page 2 de l’annexe A3. [Annexe officielle](https://concours-agro-veto.fr/sites/default/files/media/2026-04/tb_0126_sp_a3.pdf)

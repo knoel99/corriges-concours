@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e6849d79387d8871ce5a2873808dac216ebce6c8#diff-1ed23ce0bbc70a98827caac98b21d7fe2cb5baae385c0a5d1aaeb1a16f64727c) |
 
 **Problématique** : comment faire du sommet de Paris une invitation à agir pour les droits des femmes et des filles, y compris pour les États qui ne revendiquent pas une diplomatie féministe ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 30 questions du volet physique portent sur un lanceur magnétique et sont hors de la présente édition. Dans le volet chimie, C1 à C6 et C11 à C36 sont intégralement traitées (32 questions). C7 à C10, qui étudient la décomposition et la surpression d’un gaz confiné, sont hors périmètre.
 

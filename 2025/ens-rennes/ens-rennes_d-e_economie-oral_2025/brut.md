@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 21 sujets suivent l’ordre du fascicule de la session. Les constats sur la France et la zone euro s’appuient sur les publications disponibles au printemps 2025. Les relances sont des exercices de préparation.
 

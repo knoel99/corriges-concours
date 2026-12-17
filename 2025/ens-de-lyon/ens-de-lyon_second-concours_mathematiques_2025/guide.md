@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’exercice étudie les fonctions qui réalisent l’égalité dans Poincaré. Le problème passe de la formule de Lie à une inégalité de traces, puis à la concentration de la plus grande valeur propre. Le jury souligne les difficultés de convergence aux bornes et la nécessité de justifier le télescopage sans commuter les matrices.
 

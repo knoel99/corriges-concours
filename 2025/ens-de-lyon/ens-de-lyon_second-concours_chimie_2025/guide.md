@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9993b2856e846e37efdaaac0a0e8c1fb51074b13#diff-caa3cbbdc7f5af4d754f16ee397da99d4a46e22f8b15576f1a9ef1c4812e30f3) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1bf1316f2540a9581d56b95b6dd8272dca52ea23#diff-caa3cbbdc7f5af4d754f16ee397da99d4a46e22f8b15576f1a9ef1c4812e30f3) |
 
 **Couverture.** 49 questions intégralement traitées, 3 partiellement et 12 hors couverture. La Q53 est entièrement traitée, avec les formes de Lewis du diazométhane, l’origine de son pouvoir alkylant et la fonction ester méthylique. Les Q46, 49 et 52 restent partielles. Les lectures analytiques et les autres questions traitées sont identifiées dans les métadonnées ; la voie de construction de la zéaralénone demeure hors couverture.
 

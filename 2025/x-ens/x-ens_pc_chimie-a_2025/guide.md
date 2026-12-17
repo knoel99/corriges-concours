@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8ad45b8129b62060c63f3bed3505095ee22999e8#diff-83ef94e4cc4ebc65dd2375f40616ee797fc0b41db8576c69e95d35bd860136d4) |
 
 **Couverture.** 45 questions intégralement traitées, 3 partiellement et 18 hors couverture. Les Q1, 7, 8, 17 et 26 à 66 sont entièrement traitées. La Q17 identifie le noyau indole. Les Q12, 18 et 19 couvrent les contraintes de conformation, l’excès énantiomérique et les principes de distinction des stéréoisomères. Les autres questions de construction des alcaloïdes restent hors couverture.
 

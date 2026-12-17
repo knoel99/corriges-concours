@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4a3b699f23af64c547004675acb44420ca52db97#diff-68cf547179c11fa624f62b360d81b0c7cf0783704d3f8528130ef85932b7d710) |
+| Révision (tour 2) | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4a3b699f23af64c547004675acb44420ca52db97#diff-68cf547179c11fa624f62b360d81b0c7cf0783704d3f8528130ef85932b7d710) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4a3b699f23af64c547004675acb44420ca52db97#diff-68cf547179c11fa624f62b360d81b0c7cf0783704d3f8528130ef85932b7d710) |
 
 Épreuve commune d'écrit d'histoire contemporaine (BEL, filière B/L), session 2025 : 6 heures, coefficient 3. Sujet : « Les femmes dans les sociétés européennes de 1918 au début des années 1980. »
 

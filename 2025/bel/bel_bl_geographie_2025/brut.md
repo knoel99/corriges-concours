@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/db177a19edb6a6c27633012a38a5bb63e663da5d#diff-27653ee3b636ba9d4ebe3fe2c5d90c1c5de05c888a10305bb80404cc1eac687a) |
 
 **Problématique** : Comment les réseaux qui font de la Méditerranée un carrefour mondial facilitent-ils certains déplacements tout en laissant subsister de fortes inégalités d'accès entre les rives et au sein de chacune d'elles ?
 

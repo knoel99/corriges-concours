@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2dbf966f247351cf20649fd172823543bfcb5ecd#diff-d0f43942a6d67835a699513e256e4d7d5731ec538377718ac9957bd95b5af130) |
 
 **Problématique** : À quelles conditions l’égalité des droits peut-elle se traduire par une rémunération égale pour un travail de même valeur et par des chances comparables à chaque étape de la carrière ?
 

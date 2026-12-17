@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/078684a831411e44824e70febe6778fb4d85cf5f#diff-0fc3ec86108ddae6ce51f39298db0f8693875090f2a2a3f6695364965e85363b) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/078684a831411e44824e70febe6778fb4d85cf5f#diff-0fc3ec86108ddae6ce51f39298db0f8693875090f2a2a3f6695364965e85363b) |
 
 **Problématique** : la lecture doit-elle nécessairement être le levier d’une introspection du lecteur, ou l’œuvre excède-t-elle ce retour à soi en ouvrant au monde, à l’autre et à une beauté qui ne sert à rien ?
 

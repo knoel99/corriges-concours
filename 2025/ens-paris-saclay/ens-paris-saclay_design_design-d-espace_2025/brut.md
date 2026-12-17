@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le rapport décrit le jardin partagé, les abris et un bâtiment collectif. Le plan de la parcelle et les prescriptions originales d’échelle et de matériaux ne figurent pas dans les pièces publiées. Les cotes et les matériaux de ces planches sont ceux du projet pédagogique.
 

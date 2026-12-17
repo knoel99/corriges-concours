@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f7a755cfacedf83cb5382112c57ef13219b350a1#diff-35acd1dac9bf6ee5349ede5fac207baa62d5f950cee4e0a91e03c12548e17ec4) |
 
 **Problématique** : Quels ajustements permettront de réduire les émissions de l’industrie française en maintenant sa capacité à produire et à investir, et lesquels supposent une action européenne plutôt qu’une aide nationale ?
 

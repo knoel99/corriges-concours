@@ -2,15 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 4)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | 07/08/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3b73be636006cf472e8f0fbf1c58442a45584cb4#diff-41a7340c67b3868f93685c0f152083edd50c0d7e9d6a50561ad8151989fde3cc) |
+| Révision (tour 2) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3b73be636006cf472e8f0fbf1c58442a45584cb4#diff-41a7340c67b3868f93685c0f152083edd50c0d7e9d6a50561ad8151989fde3cc) |
+| Révision (tour 3) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 12/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3b73be636006cf472e8f0fbf1c58442a45584cb4#diff-41a7340c67b3868f93685c0f152083edd50c0d7e9d6a50561ad8151989fde3cc) |
+| Révision (tour 4) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3b73be636006cf472e8f0fbf1c58442a45584cb4#diff-41a7340c67b3868f93685c0f152083edd50c0d7e9d6a50561ad8151989fde3cc) |
 
 **Couverture.** Les 41 sous-questions de géologie et les questions de biologie 1a, 1b et 3a reçoivent une réponse complète. La question de biologie 8a est limitée au principe de l’immunomarquage. Les 26 autres questions de biologie, consacrées aux expériences sur les interactions hôte–symbiote, aux toxines ou à la transmission, sont hors de cette édition.
 

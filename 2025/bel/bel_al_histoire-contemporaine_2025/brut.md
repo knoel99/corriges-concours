@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2f2ee7f8fb941e292b24b71a15552ecbc96fe6af#diff-a1a224e305325df0b5c1e7265608152f837960356731c8a4097b17d0060c711d) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1f1ec21ef825c69da550909444b7392682221350#diff-a1a224e305325df0b5c1e7265608152f837960356731c8a4097b17d0060c711d) |
 
 **Problématique** — Comment la présence des étrangers et leurs initiatives ont-elles contribué à déterminer qui pouvait, en France, intervenir dans les affaires communes ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/413cd7a855cebef1a7a9ce28d3a9cf0a00247798#diff-957cee7f675a444f6cab555b9b63cd3d2086e4d465adaae4044fe6d2cca650df) |
 
 **Problématique** : À quelles conditions les pays d’Asie peuvent-ils passer de l’addition de nouvelles sources d’énergie au recul des combustibles fossiles, sans compromettre la sécurité d’approvisionnement ni l’amélioration des conditions de vie ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1020490d22ec9cbe9133806299740cf7d349078a#diff-68838bdbd6033e34fc45d8da386bf3b423a14a5ea873a9ad9187dfb4ea986b0f) |
 
 **Problématique** : Comment la reconnaissance d’Israël par une partie des États de la région a-t-elle permis de pacifier certaines frontières sans régler la question palestinienne ni empêcher de nouveaux affrontements régionaux ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9bd6338e6beeafac6eb490b387904ee53c7dbc5a#diff-83d6021358ccd46dcdb59f249148c833247248933f63f7793e6173b6773269ae) |
 
 **Problématique** : Comment la Constitution articule-t-elle l’autorité du Président avec la direction d’un Gouvernement responsable devant l’Assemblée nationale, et pourquoi cet équilibre varie-t-il selon la configuration parlementaire ?
 

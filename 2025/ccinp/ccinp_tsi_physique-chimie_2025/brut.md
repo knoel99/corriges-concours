@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Contribution (copie source)** · Claude Opus 4.8 High standard
-
-**Révision** · mistral-large-4 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Contribution (copie source) | Claude Opus 4.8 | high · standard | non renseignée | — |
+| Révision | mistral-large-4 | effort non renseigné · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Quatre parties indépendantes autour d'un parc aquatique.
 

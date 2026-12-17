@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e6d0b713a7474b80616621a4d9e8a6c8fbd577f4#diff-bcd7497547045c245fa7b18b1ea0bceaecebb4b609f3cc245539a4d8d4f9be00) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/54cc678376a84d19a395260bc1c86a31cec0c9b2#diff-bcd7497547045c245fa7b18b1ea0bceaecebb4b609f3cc245539a4d8d4f9be00) |
 
 **Problématique** — À quelles conditions l’aménagement qui rend l’eau disponible aujourd’hui peut-il préserver les milieux et les droits d’accès dont dépend sa disponibilité future ?
 

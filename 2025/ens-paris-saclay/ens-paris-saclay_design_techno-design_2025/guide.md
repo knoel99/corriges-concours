@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Le huitième matin.** Dans le foyer d’un théâtre de quartier, sept représentations transforment un décor qui doit repartir tout entier avec la compagnie. La proposition occupe 8 planches A3 paysage autonomes. Les quatre premières développent l’analyse et les quatre suivantes l’esquisse. Chaque fichier de planche mesure 420 × 297 mm. Imprimé seul sur A3 à 100 %, il garde ce format, tandis que les plans reproduits dans le livret sont réduits.
 
