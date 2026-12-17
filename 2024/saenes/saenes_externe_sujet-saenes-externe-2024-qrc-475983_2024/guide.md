@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2c3bcf8809e009eaf88cfd5243fd63236ed0eec6#diff-83c8cf12b71ca2b4d6899e719b74953aee635495ce23d366feca43f83d12692f) |
 
 ## Présentation du sujet
 
