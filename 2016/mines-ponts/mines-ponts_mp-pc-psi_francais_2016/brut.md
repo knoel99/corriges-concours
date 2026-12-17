@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f10f0d82b6b72f187f0731ecc0c0e524944670ab#diff-325adccdb5387213a960b4d0c0daca588b8877b8346240f39564effb38a032d4) |
 
 **Problématique** : Toute passion en vient-elle à se nourrir de la souffrance qu'elle cause, ou faut-il pour cela que son objet prenne valeur d'absolu ?
 
