@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le problème établit le théorème de Freiman–Rusza–Chang pour les parties finies des entiers. On note |A| le cardinal de A. Le rapport du jury corrige la parité, la densité et la définition de la tension. Les cas où d’autres majorations imprimées échouent sont examinés avant la preuve finale.
 
