@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 35 des 45 questions. Les parties A et C sont entières. En B, les détails de procédé B.5 à B.7 sont hors couverture. En D, les questions D.6 à D.8, D.10, D.11, D.17 et D.18 portant sur des séquences réactionnelles sont hors couverture. La géométrie, la lecture des groupes, la stéréochimie et les propriétés spectroscopiques sont traitées. Le rapport écrit décrit les thèmes et les attendus généraux. La coquille de l’annexe sur la masse molaire de l’aluminium est explicitée en C.4.
 
