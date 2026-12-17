@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le problème relie le comptage des points entiers et primitifs au calcul de la série thêta d’un réseau. On note $V$ le covolume du réseau et on utilise la transformée de Fourier de noyau $e^{-2\pi i\langle x,y\rangle}$.
 
