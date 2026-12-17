@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/60671ba2c7238d590611ff3951e227a1c066df4b#diff-0a1b85562920db8df28407d51ab17d236969e5ef0839f0af53a0e8bfbb5c9a99) |
 
 **Problématique** : Dans quelle mesure l’apparente pauvreté d’un sujet accroît-elle le pouvoir de l’écrivain, et de quoi ce pouvoir dépend-il lorsque la matière, riche ou pauvre, impose ses propres exigences ?
 
