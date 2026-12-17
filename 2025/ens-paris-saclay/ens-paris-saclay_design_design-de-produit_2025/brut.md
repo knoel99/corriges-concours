@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le rapport établit le travail sur les briques alvéolaires et l’extrusion. La photographie de la machine, les profils fournis et le cahier des charges industriel distribué restent indisponibles. Les dimensions et paramètres retenus sont des hypothèses de prototype.
 
