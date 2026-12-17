@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d920907a7f527f06dd4aabe10f56c1aa0de229df#diff-d6d101231e61c687cfa39d914185fbd8595768df854f884ad5affd84e0b7f219) |
 
 **Problématique** : Comment donner envie aux cinéastes en Iran de solliciter une bourse de production de courts métrages, à la fois dans un discours vidéo et dans un message commun aux réseaux sociaux et au site de l’ambassade de France ?
 
