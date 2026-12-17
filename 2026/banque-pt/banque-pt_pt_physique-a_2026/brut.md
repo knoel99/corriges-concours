@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | 07/08/2026 | — |
+| Révision | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 06/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0d4535d4f5770671fa782b18fa99f22ddd529652#diff-1613dae19ef45d3a060b961414c3144e16229c95e9fef1a5502e8aed1e139d07) |
+| Révision (tour 1) | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 10/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0d4535d4f5770671fa782b18fa99f22ddd529652#diff-1613dae19ef45d3a060b961414c3144e16229c95e9fef1a5502e8aed1e139d07) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bdb22f251512559e74196c9c25ff2ed843421e49#diff-1613dae19ef45d3a060b961414c3144e16229c95e9fef1a5502e8aed1e139d07) |
 
 Épreuve de 4 h, calculatrice interdite. Sujet : *Système automatique d'irrigation maraîchère*. Les applications numériques sont menées à la main, avec un ou deux chiffres significatifs. Les pressions sont lues comme des pressions absolues, avec $P_0=1{,}0$ bar.
 
