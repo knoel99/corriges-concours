@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le problème étudie les séries de Dirichlet pondérées par le nombre de décompositions multiplicatives. Les valeurs en un se ramènent à des sommes de cotangentes et au déterminant d’une matrice. [Sujet officiel](https://www.ens.psl.eu/sites/default/files/19_mpi_mathd_sujet.pdf) · [Rapport du jury](https://www.ens.psl.eu/sites/default/files/19_mp_rap_emathd_u.pdf)
 
