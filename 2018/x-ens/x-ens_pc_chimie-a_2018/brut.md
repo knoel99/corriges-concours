@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions corrigent intégralement 52 questions sur 70. Toute la partie A est traitée sauf A.II.1, sur les protocoles d’obtention des oxydes d’azote. La partie B couvre la biochimie de l’acide gras, sa spectroscopie et des questions autonomes sur les amines et le soufre. B.II.4 traite les données spectroscopiques et B.III.2 le classement et la molécularité. Les 16 questions hors couverture sont indiquées à leur emplacement. La préparation du depsipeptide et de ses intermédiaires avancés reste hors de ce périmètre. Les résultats ont été confrontés aux 16 pages du sujet et au rapport de la commission de chimie A.
 
