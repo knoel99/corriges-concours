@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Approximation d’exponentielles et fonctions mid-convexes.** Le premier exercice évalue l’erreur de la formule du produit de Lie. Le second examine le rôle de la continuité dans le passage de l’inégalité des milieux à la convexité. Le sommaire institutionnel rattache un rapport de mathématiques à l’oral et fournit le sujet de l’écrit sans rapport associé.
 
