@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les transvections entières servent à engendrer le groupe spécial linéaire. La trace de ses éléments d’ordre fini fournit ensuite des divisibilités sur le cardinal de ses sous-groupes et la réduction modulo un nombre premier distingue les matrices.
 
