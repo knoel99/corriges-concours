@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Amortissement dans les structures spatiales.** Le sujet CX1612 étudie un modèle vibratoire à deux masses, puis le dispositif civil de support de satellites SYLDA 5. Les 44 questions distinguent calcul modal, essais en flexion et estimation statistique. Les valeurs extraites des figures expérimentales sont arrondies à leur précision de lecture.
 
