@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : À quelles conditions le partage de la parole donne-t-il aux citoyens prise sur les décisions communes, alors que l’inégalité d’écoute et d’influence peut persister jusque dans une assemblée libre de voter ?
 
