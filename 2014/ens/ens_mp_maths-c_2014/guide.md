@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Minima de Minkowski en dimension deux.** On note $\lambda_1,\lambda_2$ les deux plus petites longueurs nécessaires pour trouver deux vecteurs entiers indépendants, dans la norme associée à $M$. Les moyennes angulaires sont normalisées par la longueur de leur intervalle.
 
