@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Révision (tour 1)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Épreuve de 3 heures, calculatrice autorisée. Sujet : **« La chimie des fruits & légumes »**, trois parties largement indépendantes, 44 questions. Les données sont regroupées en fin d'énoncé. Notation : $c^\circ = 1\ \mathrm{mol\cdot L^{-1}}$ et $\dfrac{RT}{\mathcal F}\ln 10 = 0{,}06$ V à 298 K.
 
