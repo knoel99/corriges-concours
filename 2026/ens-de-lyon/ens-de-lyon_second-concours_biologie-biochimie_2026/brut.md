@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d857269c6403335ca547e552a376165e41ab8da0#diff-da372cb6cc9bf06b9e7a793ac87ceff490fa27a35e41b785bd9435a478722a87) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bdb702b9d0f9879ffced010bd430e976ce453bb5#diff-da372cb6cc9bf06b9e7a793ac87ceff490fa27a35e41b785bd9435a478722a87) |
 
 **Couverture.** Les 30 questions sont traitées. La réponse 6.1 relie la réactivation des chaînes γ au principe du traitement autologue ciblant un élément régulateur érythroïde de BCL11A.
 

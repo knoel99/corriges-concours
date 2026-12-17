@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d857269c6403335ca547e552a376165e41ab8da0#diff-ee8a001adf17f45dce52da9fce4e8ee20ecf56c39ab1075f3d144020ce1ef916) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bdb702b9d0f9879ffced010bd430e976ce453bb5#diff-ee8a001adf17f45dce52da9fce4e8ee20ecf56c39ab1075f3d144020ce1ef916) |
 
 Les trois heures de composition conduisent de la transmission familiale à une application thérapeutique. Pour chaque expérience, distinguer ce qui est manipulé, ce qui est mesuré et ce que le contrôle permet d’exclure.
 
