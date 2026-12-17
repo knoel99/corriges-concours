@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure deux heures. La compréhension et l’expression valent chacune dix points. En copie, on traite la partie I et un seul des deux sujets de la partie II. Chaque réponse doit comporter de 198 à 242 mots, avec le total en fin de texte.
 

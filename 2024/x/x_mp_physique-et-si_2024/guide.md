@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Les deux parties ont des numérotations indépendantes. Pour les rebonds, les conditions d’existence et de stabilité se déduisent de relations distinctes. Pour le robot, on fixe le sens des angles et la branche géométrique avant de dériver les relations de mouvement.
 

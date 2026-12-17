@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d13c7dfc093f88fef71efb941024f8a8a8713bbc#diff-fc4e8ef48ae0eac9a279c5dd57a9b98156872429fe8877be5879c7d271f8fee1) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b6f7361f9a2de898ac7525cd924c9cd9c59ff272#diff-fc4e8ef48ae0eac9a279c5dd57a9b98156872429fe8877be5879c7d271f8fee1) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d3c1d42299c81dc977c40762cfa283b8a73025d9#diff-fc4e8ef48ae0eac9a279c5dd57a9b98156872429fe8877be5879c7d271f8fee1) |
 
 L’épreuve dure deux heures. Le sujet demande au moins 50 mots par réponse de compréhension et un essai de 360 à 440 mots, avec une barre tous les 50 mots. Les renvois aux lignes identifient les idées reprises de l’article.
 

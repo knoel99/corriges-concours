@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/93367c9adc931834d9ffc8ca6539ebd173fcfb49#diff-67d54d409ef5bdfca61fd99978166202a1c215974bf0c4d931a116f0899874d8) |
 
 **Problématique** : Comment protéger les populations des effets déjà présents du réchauffement tout en limitant l’aggravation des risques et en donnant à chacun les moyens de s’y adapter ?
 

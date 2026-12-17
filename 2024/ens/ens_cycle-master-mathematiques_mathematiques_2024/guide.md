@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Décomposition de Bruhat, drapeaux et opérateur de Volterra.** Les deux problèmes indépendants de cette épreuve de cinq heures ont le même poids. En analyse, le produit hermitien est linéaire en son premier argument.
 

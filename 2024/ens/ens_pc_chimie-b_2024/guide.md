@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 85 questions sont traitées. Les décalages de numérotation des figures 6 et 9, les hypothèses de population des conformères en Q31 et les conventions cinétiques des Q65 et 75–78 sont explicités. Les masses molaires sont estimées par lecture graphique.
 

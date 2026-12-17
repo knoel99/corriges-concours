@@ -2,6 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+
 **Attribution archivée** · « IA (GPT-6.2 Sol), relue et révisée par IA »
 
 **Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée

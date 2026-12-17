@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d960d7e85d00377d90dc0acef0ba25d1ec7fda75#diff-6cd903d1c044645e8c121c58718cb8f657dfe173dc73513824d514470d0dde19) |
 
 ### Question 1 — L’Union européenne laisse-t-elle filer les déficits des États membres ?
 #### Solution

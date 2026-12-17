@@ -2,6 +2,17 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Rédaction | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Vérification finale (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+
 ## I.A — Les éclipses du Soleil par la Lune · Le système Soleil, Terre, Lune
 
 ### Question 1

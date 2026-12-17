@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b62b4fd72fa08bb19fe3607567b8c9db04a55b01#diff-16ac6feac64b6f0158fc90a3283c964b04f784b746fab821b90faccbf9c314e2) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f2203ab3dd78d32086ead6a8c4b03c60b3ff40a7#diff-16ac6feac64b6f0158fc90a3283c964b04f784b746fab821b90faccbf9c314e2) |
 
 Cette épreuve de la filière universitaire internationale de formation francophone dure deux heures. Le texte est un entretien de 2007 avec l’helléniste Jacqueline de Romilly. Trois réponses de compréhension précèdent un bref essai personnel sans limite de mots imposée.
 

@@ -2,6 +2,17 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Rédaction | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Vérification finale (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+
 ## Présentation du sujet
 
 L’épreuve suit un spa depuis son installation jusqu’à sa vidange. La première partie traite du gonflage, du chauffage et de la diffusion du rayonnement solaire. La deuxième construit le bilan thermique puis examine la commande du chauffage par une thermistance. La troisième relie la vitesse d’évacuation à la hauteur d’eau et estime la durée du démarrage.

@@ -2,6 +2,17 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Rédaction | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Vérification finale (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+
 ## Présentation du sujet
 
 Trois ensembles indépendants relient les éclipses à leurs conséquences dans l’atmosphère. La mécanique des orbites donne les ordres de grandeur des périodes et de la vitesse de l’ombre. La mécanique des fluides compare ondes sonores, ondes de gravité et ondes de sillage. L’électromagnétisme décrit ensuite la propagation dans un milieu partiellement ionisé et les conditions d’un écho.

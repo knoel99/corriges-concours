@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7af6620ea8924b70cc79b2da653675b14b26ec02#diff-646576e5d7ccfa5752de5dd87e05f03fdafd2793f8aa8868cb16692c8609c05e) |
 
 **Problématique** : À quelles conditions la consommation de masse peut-elle améliorer durablement les conditions de vie alors que le renouvellement des achats exerce des pressions sur les ménages et sur l’environnement ?
 

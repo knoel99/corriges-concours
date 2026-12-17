@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ba1b0125f0e557a462f43c8d23fbcdbdbf12f61e#diff-78ecebbdfc7f5ddeafa5131af3d9508af3341c324a35aaf8c090e434520d0dc0) |
 
 **Problématique** : En quoi la santé et le bien-être des élèves sont-ils des déterminants de leur réussite à l'école, et comment le collège XY peut-il mobiliser ses personnels de la vie scolaire dans une démarche d'école promotrice de santé ?
 

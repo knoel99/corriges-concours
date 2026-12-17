@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le corrigé conserve la convention du sujet pour le vecteur de Runge-Lenz, orienté vers le plus grand rayon. Les questions finales demandent deux moyennes distinctes, sur la révolution puis sur la précession. Les mesures de double excitation sont lues sur les deux graphiques originaux de la page 10.
 

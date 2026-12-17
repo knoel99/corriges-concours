@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/73356f575cc8e12933f85abe4e252288c3269043#diff-ea0567db04001a5c5681be869571e04c977aca740f9e503cbde1436416ef3bdf) |
 
 **Problématique** : Face à la destruction de la nature, la communauté politique peut-elle se limiter aux humains ?
 

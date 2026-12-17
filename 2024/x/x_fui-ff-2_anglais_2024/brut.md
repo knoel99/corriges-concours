@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/9f6ba3f583ff4e15e336f84939bf9ac201658a67#diff-c87b3fdb4086d6da627c5067bdd4b1f0f001a034925d57aaf2832086fc4683d8) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ce6a5b6669c4cfac5ce5aeb839f8f6914b03eb49#diff-c87b3fdb4086d6da627c5067bdd4b1f0f001a034925d57aaf2832086fc4683d8) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/79da68e97f085de9bcbae3498b0a01ec10f13e09#diff-c87b3fdb4086d6da627c5067bdd4b1f0f001a034925d57aaf2832086fc4683d8) |
 
 ## Reading comprehension
 

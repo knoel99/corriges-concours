@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le graphe d’incidence utilise un angle mesuré depuis la paroi. Une fois la géométrie du guide établie, les dernières questions comparent les trajectoires classiques et les états stationnaires au-dessus d’un miroir matériel.
 

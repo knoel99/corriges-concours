@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f2df66927780df0ed9b6202f5f37bb1b652cf10c#diff-f510a64037a2b89699f890536e624b2f3b468d4f5cb5d0838b8782523efa137b) |
 
 **Problématique** : Comment les rapports de genre façonnent-ils les violences et leur visibilité selon les scènes sociales, et comment ces violences contribuent-elles en retour à entretenir les inégalités ?
 

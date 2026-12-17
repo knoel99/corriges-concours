@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0807ffca4a37ca43d7630c945a5bbae636f0315a#diff-ed0df51158bbf5b3261b9deed38af7f479260f2e578a3286e27ce2b5ac9ba4db) |
 
 **Problématique** : À quelles conditions un territoire peut-il transformer la fréquentation touristique en une amélioration durable des conditions de vie de ses habitants ?
 

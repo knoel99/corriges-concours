@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d6c4ed136c30c740c8e089100307af439088b34f#diff-52368fc4b706790c1008f1892859dd84ea875d558278481282a6dea8b866a237) |
 
 **Couverture de l’épreuve (58 questions).** Les questions 1 à 6, 9 à 38, 47, 49, 51 à 54 et 57 sont traitées intégralement (43 questions). Les Q7 et Q8 présentent la démarche générale de thermodynamique. Les Q39, 42, 44 à 46, 50, 55, 56 et 58 traitent les principes indépendants de chimie et de stéréochimie (11 questions partielles au total). Les Q40, 41, 43 et 48 restent hors périmètre. En Q15, le volume de prise absent du sujet laisse la teneur en azote sous forme littérale.
 

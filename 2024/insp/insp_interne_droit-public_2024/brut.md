@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e1734a7dc1a3dec5d225f9cbca34e85c49bf7338#diff-dbd4f43ed165e7fc195d13ab55380dfe03c1f53d3f60a476f285a28890790897) |
 
 **Problématique** : Comment protéger effectivement l’agent dès l’alerte et réserver la loi aux garanties que l’employeur ne peut pas offrir à droit constant ?
 

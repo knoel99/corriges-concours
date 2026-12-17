@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure deux heures. Le QCM et l’expression écrite valent chacun 10 points sur 20. Pour le QCM, le sujet attribue 3 points bruts par réponse juste, 0 pour une question laissée vide et −1 pour une réponse fausse ou multiple. L’essai doit compter 180 à 200 mots, total indiqué en fin de copie.
 

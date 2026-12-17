@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/83c4aba54c7dd455064586be44226de1cdf87806#diff-d590b43ac67e2407a915653b2bbce41f3a3098aae7ef1122b6eb58a117d75d2d) |
 
 Nel 1997 Umberto Eco assegna agli intellettuali un primo dovere, quello di «stare zitti quando non servono a nulla» (doc. 3). Ventun anni dopo, dalle pagine della *Repubblica*, Roberto Saviano esorta i lettori a fare l’opposto. Già nel titolo del suo appello, *Rompiamo il silenzio contro la menzogna* (doc. 5), la prima persona plurale impegna chi scrive insieme a chi legge. Per Eco tacere può essere un gesto responsabile. Per Saviano, nell’Italia del 2018, chi tace acconsente.
 

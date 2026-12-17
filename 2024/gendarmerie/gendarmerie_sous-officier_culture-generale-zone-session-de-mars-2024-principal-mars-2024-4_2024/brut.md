@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bb5b6dee623afa2abf7e9259e981ada02ec72ae7#diff-4cd55492f8e12e169eac232e215ac977ee1effe7e7042795c5f67de4063c6854) |
 
 **Problématique** : Comment les savoir-faire manuels peuvent-ils continuer à répondre à des besoins collectifs et à faire vivre celles et ceux qui les exercent, alors que l’automatisation prend en charge une partie des gestes de production ?
 

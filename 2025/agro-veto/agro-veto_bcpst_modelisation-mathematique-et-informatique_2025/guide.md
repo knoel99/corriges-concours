@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 2 décembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | — |
 
 **Couverture partielle.** Sur les 45 consignes des 33 questions numérotées, 18 reçoivent une réponse complète et 3 une réponse partielle. Les questions 1, 3, 6, 8, 15, 17.1, 19 et 22 à 24 sont traitées, ainsi que les calculs de cours des questions 18, 25 et 26. Les questions 2, 4, 5, 7, 9 à 14, 16, 17.2, 20, 21 et 27 à 33 et les interprétations biologiques de 18, 25 et 26 sont hors du périmètre de cette édition.
 

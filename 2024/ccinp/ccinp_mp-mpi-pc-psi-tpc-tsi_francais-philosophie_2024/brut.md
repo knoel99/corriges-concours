@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2e0f64b0943f25536fad1b4d3199af3acabd6fbe#diff-c6c7c4f693911e405330252e93a7992b15c5ad3f9790e20b71a3327869810af1) |
 
 **Problématique** : Dans quelle mesure les paroles d'autrui orientent-elles nos jugements à notre insu, et comment pouvons-nous examiner ce qu'elles nous font croire ?
 

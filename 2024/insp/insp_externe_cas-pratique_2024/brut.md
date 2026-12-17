@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/970833b1218bf7f083033a311af0a4a546bbfe37#diff-2295c7bbfd0ebd19b26d0d169e05f058b987994f9768032ab0d3c909d73d1fa8) |
 
 **Problématique** : Comment l’État peut-il aider les grandes agglomérations à réduire l’exposition à la pollution routière sans fermer l’accès aux emplois et aux services urbains à ceux qui dépendent de leur véhicule ?
 

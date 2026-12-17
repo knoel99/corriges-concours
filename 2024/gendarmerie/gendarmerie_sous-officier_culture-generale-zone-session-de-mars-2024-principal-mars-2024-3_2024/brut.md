@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e793d7774abc7a8e9d3608c2eda845318d81e04c#diff-4bbabde67d59eea61a439c7731efecf19ac6abe076c4ee42f082eae62939e5b3) |
 
 **Problématique** : Puisque les avantages et les inconvénients des réseaux sociaux naissent des mêmes propriétés, comment profiter des premiers sans subir les seconds ?
 

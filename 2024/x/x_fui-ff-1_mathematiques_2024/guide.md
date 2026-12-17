@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 On note $\tau_a f(x)=f(x+a)$ et $A(f)=\{\tau_a f:a\in\mathbb R\}$. Le sujet caractérise les fonctions presque périodiques par la précompacité de cette orbite pour la norme uniforme.
 

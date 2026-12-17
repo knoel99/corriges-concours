@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e9b50deb884d41e96db9ec0420d05871f38f68c6#diff-e5123aeedd53a5edb5476803433c408b247126bf2ddd75ab5aaeb1157b223b59) |
 
 **Problématique** : Comment les inégalités de ressources et d’accès au logement exposent-elles au mal-logement en France, et par quels mécanismes celui-ci peut-il à son tour aggraver la précarité ?
 

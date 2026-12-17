@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le corrigé traite intégralement 29 questions sur 32. La question 29 est limitée au principe de mesure halieutique. Les questions 30 et 32 sont exclues. Les trois figures illustrent la physique de la conduction et de la réfraction dans l’air.
 

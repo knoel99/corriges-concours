@@ -2,6 +2,18 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Rédaction | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Autocontrôle | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Révision (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+| Retouches | GPT-6.2 Sol | high · standard | 18/11/2026 | — |
+| Vérification finale (tour 2) | GPT-6.2 Sol | high · vitesse non renseignée | 18/11/2026 | — |
+
 ## Présentation du sujet
 
 Les deux parties du sujet sont indépendantes. La première suit une synthèse organique à plusieurs étapes, du sucre de départ à la déprotection finale. Elle mobilise la stéréochimie, les groupes protecteurs, les additions sur carbonyles, le contrôle orbitalaire et la spectroscopie. La seconde part de l’équilibre de dissolution du dioxygène, puis combine cinétique, complexation, thermochimie, électrochimie et diffusion. Les annexes donnent notamment les données RMN, infrarouge et thermodynamiques.

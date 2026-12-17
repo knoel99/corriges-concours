@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Cinq parties indépendantes « Physique-chimie dans la cuisine » : plaque à induction (Q1–Q18), machine à eau pétillante (Q19–Q34), réfrigérateur (Q35–Q46), bouteille de vin (Q47–Q57), expérience au four micro-ondes (Q58). Les 58 questions sont traitées dans l'ordre du sujet.
 
