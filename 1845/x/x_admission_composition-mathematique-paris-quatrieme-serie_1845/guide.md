@@ -1,8 +1,11 @@
 # École polytechnique — Composition de mathématiques (Paris, 4e série) 1845 · Corrigé guidé
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
+| Contribution (validation) (tour 1) | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
 
 ## Présentation du sujet
 
