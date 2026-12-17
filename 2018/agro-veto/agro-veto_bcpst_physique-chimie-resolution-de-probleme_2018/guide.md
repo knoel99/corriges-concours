@@ -2,9 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
-
-**Retouches** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Retouches | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Retouches | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Couverture.** B12 identifie la liaison et les fonctions qui réagissent. C5 explique le critère de complexation sans application au mélange radioactif.
 
