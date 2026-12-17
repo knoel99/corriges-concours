@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e25748228813e6d51a341831921150d9ee8d7096#diff-38361ddadbb64dd8b748fa7f40ac3bd35ec9e848747ebf67491f7d76b5b6d707) |
 
 **Problématique** : Comment la révision du règlement intérieur peut-elle contribuer à restaurer le climat scolaire et la sécurité au sein du collège, et selon quelles modalités conduire cette révision ?
 
