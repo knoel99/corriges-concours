@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f48921b21aca6b43a32580173cfd24ed94d02dc2#diff-22079f810b566e358cecd5b5d8f40e2192b873e07195cd4b5708e03d7c422d0d) |
 
 **Problématique** : Comment l’unité panafricaine peut-elle donner aux États d’Afrique subsaharienne un pouvoir qu’ils n’ont pas séparément, sans réduire la souveraineté des peuples à la liberté d’action de leurs gouvernements ?
 
