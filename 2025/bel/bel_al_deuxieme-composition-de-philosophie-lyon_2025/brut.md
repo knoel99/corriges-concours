@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4e75451b3f1bef30c69706c04da1793135d36dac#diff-fd5284b83ebb929c3e4fac690634374f2868b271e97278f1fb92ea33fdad5ae5) |
 
 **Problématique** : comment répondre de ce que l’on affirme quand la vérité de ce qu’on dit ne dépend pas de nous et que nul ne peut se garantir contre l’erreur ?
 
