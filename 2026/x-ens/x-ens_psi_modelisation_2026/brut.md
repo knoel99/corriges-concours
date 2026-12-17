@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f9fd75e67f732d997d20d19f70c81dcf70761db#diff-3aef1e598ae4eb982d1e30d7c7e92f5d2e0598bf7a6c2856b7794635554dd503) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f9fd75e67f732d997d20d19f70c81dcf70761db#diff-3aef1e598ae4eb982d1e30d7c7e92f5d2e0598bf7a6c2856b7794635554dd503) |
 
 Épreuve du 17 avril 2026, cinq heures sans calculatrice. Le sujet étudie la propulsion d’un ATR 72 puis l’alimentation d’un avion hybride ou électrique. Les lectures du graphe de débit et les valeurs de l’aide numérique sont distinguées aux questions 15, 21 et 22.
 
