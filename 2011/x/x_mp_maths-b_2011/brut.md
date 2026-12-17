@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Transformation d’Euler et accélération de la convergence.** La transformée d’une série alternée convergente se démontre à l’aide de moyennes binomiales de ses restes. Pour le logarithme de deux, le sujet demande finalement les erreurs signées et leurs équivalents.
 
