@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
 
 **Problématique** : Si ce qui a cessé de faire loi règle encore les gestes des personnages, en quel sens le roman doit-il à la mémoire de cette perte le pouvoir de leur ouvrir un avenir et de nous rendre sensibles à notre propre liberté ?
 
