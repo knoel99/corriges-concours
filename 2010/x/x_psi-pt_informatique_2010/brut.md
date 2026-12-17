@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Rechercher un mot dans un texte et compter ses occurrences.** Le langage choisi est Python. Pour réaliser les tableaux indicés à partir de 1 du sujet, une liste Python réserve la case 0, `allouer(n)` produit `[None] * (n + 1)` et `taille(t)` vaut `len(t) - 1`. Les lettres sont codées de 1 à 26. On recherche des mots non vides. La primitive `afficher` écrit le compteur associé au dernier mot affiché.
 
