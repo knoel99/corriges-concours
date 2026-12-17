@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dc7f4b5d5fb92ccb4bf5d99d4b8e75d0291ca7c0#diff-4c8d070cba0c163521dd32dd4de7d8cb66e9bbb0ed200e14bb6cd2c0c7b4292b) |
 
 ## Exercice 1 — QCM (20 points)
 
