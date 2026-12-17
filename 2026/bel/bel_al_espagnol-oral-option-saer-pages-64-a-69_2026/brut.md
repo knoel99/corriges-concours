@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le jury situe ce passage d’*El entenado* aux pages 64 à 69 de l’édition du concours et donne ses deux bornes. La préparation dure 1 h 30, avec vingt minutes au plus d’exposé en espagnol et dix minutes d’entretien. Le passage suit le réveil avant l’aube, le débarquement, la mort du capitaine et la course du survivant jusqu’à l’étrangeté du paysage au repos. Les deux transcriptions consultées ajoutent le pronom « me » au début de la phrase que cite le jury.
 
