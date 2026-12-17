@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le fascicule officiel compte 69 pages. Il comprend vingt-trois textes de trois pages, numérotés de 1 à 22, puis 25. Le candidat dispose de dix minutes au maximum pour construire une réflexion personnelle et critique à partir du texte attribué. Chaque numéro propose ici un argument défendable, une application et une limite à discuter.
 
