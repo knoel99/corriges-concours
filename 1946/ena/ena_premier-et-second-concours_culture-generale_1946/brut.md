@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet reformulé.** Qu’est-ce qui, depuis la Grande Guerre, distingue durablement le monde de celui du siècle précédent ? Justifiez votre sélection des changements décisifs.
 
