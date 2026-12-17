@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le jury identifie treize billets. Les quatre textes littéraires sont expliqués entre les bornes officielles. Les neuf articles donnent lieu à des analyses de presse. Pour Ponzani et Scurati, seuls les passages consultables et les paratextes du journal ont été vérifiés. Pour les sept autres, le texte publié a été retrouvé. Les coupures de presse et l’illustration exactes du feuillet ne sont pas reproduites par l’ENS.
 
