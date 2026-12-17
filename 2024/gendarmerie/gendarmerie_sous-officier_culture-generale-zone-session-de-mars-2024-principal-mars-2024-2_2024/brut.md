@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d8ab80f2af75c5c43578a9712148db9f6b7ffeba#diff-d189d95922d9fc37db2502b25d0b4bcc193fbfd7f408591f29ba0681e5ed50a4) |
 
 **Problématique** : La violence qui inquiète aujourd’hui la société française traduit-elle une brutalisation réelle des rapports sociaux, ou bien le regard d’une société pacifiée, devenue plus sensible à des violences qu’elle tolérait autrefois ?
 
