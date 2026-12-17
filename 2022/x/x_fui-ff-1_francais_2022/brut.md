@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a590f491559df002a0a4bb8d5d6ea39ac2412c3f#diff-6337105354dac6d8dffa7b84589ef9202e28eb891463b4625fb8933807e842ec) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a48713a28de9082b168359f362cb343585db2936#diff-6337105354dac6d8dffa7b84589ef9202e28eb891463b4625fb8933807e842ec) |
 
 Cette épreuve de la filière universitaire internationale de formation francophone dure deux heures. Le texte vient du livre IV d’Émile ou De l’éducation de Jean-Jacques Rousseau (1762). Le sujet appelle une réponse d’ensemble, deux explications et un essai bref de forme libre sans limite de mots.
 
