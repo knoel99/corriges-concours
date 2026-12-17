@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7a8ea234a2a87921339337667e7513b730b48630#diff-4c5b708c4cb16f36b2cad9b3d94a698fee1d0d5ee165a1d6c8055c47951852f4) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0b3c1e5514f2ac2c122132c0dfb7237676284bf3#diff-4c5b708c4cb16f36b2cad9b3d94a698fee1d0d5ee165a1d6c8055c47951852f4) |
 
 **Couverture.** 44 questions intégralement traitées, 0 partiellement et 9 hors couverture. Le dossier sur l’eau (Q19–53) est complet. Les Q1, 2, 5–8, 10, 13 et 16 sont également traitées. La Q13 explique la formation indépendante du 1,3-dithiane à partir d’un carbonyle et d’un dithiol ; les étapes de construction et d’assemblage du produit naturel restent hors couverture.
 
