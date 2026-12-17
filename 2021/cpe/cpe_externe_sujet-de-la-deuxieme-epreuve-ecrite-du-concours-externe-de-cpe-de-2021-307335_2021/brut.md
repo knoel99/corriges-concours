@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cfaa78663502e2c8bdf2bac39bd86a5b81d6cebe#diff-7bfd7e18015d244e5ac51cd7cc5f6fb121fb43aa9fa2e02f63e9b08eb0609ac0) |
 
 **Rectification de l'énoncé (p. 2).** La date de l'arrêté relatif au référentiel se lit « 1er juillet 2013 ». Dans l'exergue, il manque « qui » devant « est d'instruire ».
 
