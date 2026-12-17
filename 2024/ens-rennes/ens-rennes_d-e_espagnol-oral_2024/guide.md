@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule reproduit les sujets 1 à 6. Le rapport désigne un septième sujet de 477 mots et un sujet de secours de 488 mots, non utilisé. Pour le n° 7, le communiqué de la CEPAL est identifié mais la coupe exacte reste inconnue. Pour le secours, le rapport attribue le texte à la Commission européenne. Le document homonyme de Carta España sert uniquement à situer le débat. Les deux feuillets manquants ne sont pas reconstitués.
 
