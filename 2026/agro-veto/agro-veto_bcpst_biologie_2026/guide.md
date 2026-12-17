@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472571ce784adf04f27290725731169223473744#diff-775271622512cb1f972bfb94493ad515d45e6b6812b0d8b2b8a932f995f7cfda) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472571ce784adf04f27290725731169223473744#diff-775271622512cb1f972bfb94493ad515d45e6b6812b0d8b2b8a932f995f7cfda) |
 
 **Les interactions protéines – ligands.** Épreuve de synthèse de trois heures avec formulaire de biochimie.
 
