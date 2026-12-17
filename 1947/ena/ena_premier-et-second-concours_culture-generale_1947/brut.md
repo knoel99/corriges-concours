@@ -1,10 +1,11 @@
 # ENA Premier et second concours — Culture générale 1947 · Corrigé brut
 
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra high ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet reformulé.** Comment l’essor des groupements, depuis le début du XIXe siècle, a-t-il transformé le fonctionnement de l’État français ?
 
