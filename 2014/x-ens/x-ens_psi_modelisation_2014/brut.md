@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Régulation du niveau en coulée continue.** Les débits sont volumétriques. Le niveau $N$ est mesuré dans la lingotière, la position $P$ règle l’admission par la busette et la vitesse $v$ règle l’extraction. La variable de Laplace est $p$.
 
