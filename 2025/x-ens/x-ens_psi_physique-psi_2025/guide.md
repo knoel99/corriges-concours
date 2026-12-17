@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le jury insiste sur les signes des courants, les différences de temps de relaxation et l’interprétation de la production d’entropie. Les flèches des figures 5 à 8 permettent de préciser la polarité de chaque mesure.
 
