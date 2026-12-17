@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment l’École française peut-elle reconnaître l’effort et les acquis sans faire du mérite le seul principe de justice scolaire, et sur quels leviers le CPE peut-il agir pour que chaque élève construise une réussite scolaire et un parcours d’insertion ?
 
