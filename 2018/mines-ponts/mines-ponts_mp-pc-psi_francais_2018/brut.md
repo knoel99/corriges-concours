@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : Si vivre, c’est avancer à la lisière de ce qu’on connaît, à quelles conditions cette avancée est-elle une aventure que l’on fait sienne plutôt qu’une épreuve que l’on subit ou que l’on impose ?
 
