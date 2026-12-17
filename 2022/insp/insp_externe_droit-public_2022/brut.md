@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7942e58b7b7da35fd0814616e838623c7c1e44c9#diff-b576de6405d7001f155542ad2fa7d0673a1e3e0e98040d6624b600925da8db1b) |
 
 **Problématique** : Comment le droit impose-t-il aux autorités publiques de tirer les conséquences des connaissances scientifiques disponibles, même incertaines, sans transférer à l’expert la compétence de décider ou de juger ?
 
