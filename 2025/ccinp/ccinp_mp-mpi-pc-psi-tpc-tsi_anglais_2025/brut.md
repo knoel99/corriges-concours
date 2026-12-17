@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b22b4e8c329f85d782f58669de1d80c817fbb4f0#diff-4d582f8cbcd2be07a04cbbbeace1f94b0f3a7aa2ed3662a6efc3c15353c202af) |
 
 **Problématique** : Quels bénéfices durables les Jeux olympiques peuvent-ils apporter à la ville hôte et à ses habitants, et à quel coût environnemental et social ?
 
