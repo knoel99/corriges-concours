@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/77a91c4e33b7be27a15c653f03b0c0115109a70c#diff-0b43406ae000f38c7a8a665d6e4bc3e623e55470d9a049b632f6fac5286f0bda) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d51337438932ac837edea32d2d038e849eb930f9#diff-0b43406ae000f38c7a8a665d6e4bc3e623e55470d9a049b632f6fac5286f0bda) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d51337438932ac837edea32d2d038e849eb930f9#diff-0b43406ae000f38c7a8a665d6e4bc3e623e55470d9a049b632f6fac5286f0bda) |
 
 **Problématique** — Comment tenir ensemble l’objectivité d’une performance et l’histoire des conditions dans lesquelles elle a pu être produite, reconnue puis récompensée ?
 
