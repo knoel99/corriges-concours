@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Des commutants des rotations à l’action d’un groupe unipotent, le problème relie irréductibilité et forme triangulaire. La dernière partie démontre sur l’espace des colonnes le théorème d’algèbre utilisé dans la troisième.
 
