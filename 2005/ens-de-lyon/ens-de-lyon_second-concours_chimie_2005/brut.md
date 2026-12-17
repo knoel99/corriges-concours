@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 43 des 46 questions ou sous-questions terminales. Toute la partie B est couverte, notamment les deux approches de l’énergie de réseau et les deux interprétations géométriques du rayon de site octaédrique. En A, les questions A.15, A.19 et A.20 sur la réalisation et le dimensionnement de la voie de synthèse restent hors couverture. Les configurations et le spectre IR ont été lus sur le scan. Les énergies de conformères ajoutées pour A.3 sont des estimations de modèle, explicitement distinguées des données de l’épreuve.
 
