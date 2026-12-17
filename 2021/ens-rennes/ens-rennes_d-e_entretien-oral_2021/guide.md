@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’archive institutionnelle réunit 23 textes, sur 47 pages au total. Les numéros 3, 5, 19 et 23 sont absents. Le jury prévoit trente minutes de préparation, dix minutes au plus pour présenter une réflexion personnelle et quinze minutes au plus d’échange, avec une discussion du projet professionnel. Les propositions ci-dessous examinent ce que chaque extrait permet de soutenir, ce qui reste à démontrer et une objection possible.
 
