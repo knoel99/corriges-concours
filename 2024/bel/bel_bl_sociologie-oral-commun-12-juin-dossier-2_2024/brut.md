@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7830797a169baeca2068dc8f0db3e5943b6e73d6#diff-9c4e4fa56879e31a3ff83acf1a2be3bb8e836ea1ad8d0c8c0588a859f7aeb0ff) |
 
 **Problématique** : Comment l’organisation de l’emploi public produit-elle des trajectoires, des positions et des conditions de travail différenciées au sein des trois fonctions publiques ?
 
