@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472cb205ca866d8aab95ecd5c9fd39faf2cfcc2b#diff-9837bea2a11b59f00f9380ddc49edfb488700c7d6708609853db26244681254b) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/472cb205ca866d8aab95ecd5c9fd39faf2cfcc2b#diff-9837bea2a11b59f00f9380ddc49edfb488700c7d6708609853db26244681254b) |
 
 [Sujet officiel](https://www.banquept.fr/documents/2026/ph_b_ch_2026_pt.pdf) · [Rapport de chimie, trois premières pages du PDF](https://www.banquept.fr/documents/ecrit/rapport/2026/rapport_phys_b_ecrit_2026.pdf#page=1)
 
