@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 58 questions des parties A et B sont traitées. Les constantes lues sur les figures 5 et 6 sont des estimations. À la question 56, la structure de 13 est présentée comme une proposition déduite du mécanisme concurrent.
 
