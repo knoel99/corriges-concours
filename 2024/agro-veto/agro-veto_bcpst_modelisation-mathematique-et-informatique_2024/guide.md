@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée · 26 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 26/11/2026 | — |
 
 **Évolution d’une population abstraite.** Le problème A porte sur des récurrences et des équilibres. Le problème B compare plusieurs lois de descendance dans un arbre de Galton–Watson, puis étudie la précision d’une estimation numérique.
 
