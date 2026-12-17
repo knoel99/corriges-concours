@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Édition partielle couvrant 18 questions sur 42 : questions 20 à 28, 32, 34 à 36 et 38 à 42. Elle traite la chute de Philae, les structures électroniques et les molécules cométaires étudiées dans ces questions.
 
