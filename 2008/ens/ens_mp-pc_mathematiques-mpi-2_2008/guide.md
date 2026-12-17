@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les trajectoires du champ homogène sont étudiées en deux temps. On note $t$ le temps physique et $s$ le temps auxiliaire. Le sens 1 autorise un nombre fini de zéros isolés, le sens 2 autorise aussi des attentes à l’origine.
 
