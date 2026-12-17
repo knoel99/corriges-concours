@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le corrigé traite intégralement 80 des 81 questions. La question 61 couvre les degrés d’oxydation, le rôle des réactifs, la demi-équation organique et la structure de 29. La demi-équation conduisant au dichlore et le bilan qui l’inclut restent hors de la couverture.
 
