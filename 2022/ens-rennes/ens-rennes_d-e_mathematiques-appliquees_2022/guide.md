@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Ajustement d’une demande, transmission binaire et lois à densité.** Les grandeurs monétaires du premier exercice sont d’abord exprimées en centaines d’euros. Dans le deuxième, une erreur inverse le message binaire.
 
