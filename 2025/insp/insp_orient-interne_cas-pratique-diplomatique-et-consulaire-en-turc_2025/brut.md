@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/75818ac7158adf3f640b8beed85ddc1172ec1697#diff-4ab95baad9a1b74abda733664bc88ff9da8f59add55015edcc07cc34bfb8bb61) |
 
 **Problématique** : Comment reconnaître les efforts de la Turquie et maintenir un dialogue utile avec Ankara sans taire la solidarité de la France avec la Grèce et la République de Chypre ?
 
