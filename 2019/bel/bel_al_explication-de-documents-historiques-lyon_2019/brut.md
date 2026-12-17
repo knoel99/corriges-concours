@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 En 1199, Eudes de Sully, évêque de Paris, fait mettre par écrit les conditions d'installation d'hôtes sur sa terre de Marnes, proche de Saint-Cloud. Le terme d'hôte désigne ici un habitant accueilli sur une exploitation concédée par un seigneur. La terre rurale, autrefois boisée, appartient à l'évêché. L'adresse à l'ensemble des fidèles et la mention finale d'un sceau encadrent des prescriptions sur la résidence, les redevances et la justice. Le document conservé dans le cartulaire de Notre-Dame de Paris organise ainsi un établissement dont les règles devront survivre à l'évêque. Comment stabiliser la présence de cultivateurs en leur donnant assez de libertés pour qu'ils s'installent, tout en garantissant au seigneur la continuité de ses revenus et de son autorité ?
 
