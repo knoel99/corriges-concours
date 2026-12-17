@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/393a4db2c2e92c015ef6d769608b265a0b570d1c#diff-5d1b1a48e54074e34d9a891f7332ac03b067d947e901244523d5acb777ad328c) |
 
 **Problématique** : Comment les dictatures ont-elles remodelé la vie ordinaire à travers le monde de 1919 à 1990, et dans quelles conditions les pratiques des populations ont-elles contribué à faire fonctionner ces régimes ou à en limiter l’emprise ?
 
