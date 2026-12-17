@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a012b87973df0c62fa2a9627d910c7de9638ee4e#diff-6a669ba36a737558101c4e965b5ad1c94a68abdbff78662327789dd98eae6621) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a012b87973df0c62fa2a9627d910c7de9638ee4e#diff-6a669ba36a737558101c4e965b5ad1c94a68abdbff78662327789dd98eae6621) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a012b87973df0c62fa2a9627d910c7de9638ee4e#diff-6a669ba36a737558101c4e965b5ad1c94a68abdbff78662327789dd98eae6621) |
 
 **Problématique** : dans quelle mesure les politiques publiques peuvent-elles cesser d'être de simples suiveuses des mutations du travail qu'elles subissent, pour en devenir les régulatrices anticipatrices, garantes d'un travail à la fois soutenable et producteur de santé ?
 
