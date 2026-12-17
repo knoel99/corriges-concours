@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Le mot le plus long et un théorème d’interpolation.** L’épreuve dure cinq heures et ses deux parties ont le même poids. Le produit de permutations est la composition et le crochet de dualité de la partie analyse est bilinéaire.
 
