@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b142cba5ec05e76babff0e0185ffc2f9a6d0e55c#diff-b931a7e372772890e9b50eea73ef63b66d372d350a2219dd349b527d8116bd48) |
 
 **Problématique** : Comment faire du Parcours Avenir un apprentissage commun qui élargisse les choix des élèves du collège X, jusque dans les conditions concrètes de leur poursuite d’études ?
 
