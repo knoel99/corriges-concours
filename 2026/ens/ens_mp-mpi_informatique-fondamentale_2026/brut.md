@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b635b11534753080c3c257344ed7bf4ecb0ca129#diff-543e6bbc1f1ee5af40afd11c113584afd17024c286783d4b75c4429835246b38) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a3a0e2e533d8844b4c53537d9f1da25469c80163#diff-543e6bbc1f1ee5af40afd11c113584afd17024c286783d4b75c4429835246b38) |
 
 Les graphes sont simples, finis, non orientés, avec $n$ sommets et $m$ arêtes. On écrit $\Delta$ pour le degré maximum, $N(v)$ pour le voisinage de $v$ et $N[v]=N(v)\cup\{v\}$. Une $k$-coloration attribue à chaque sommet une couleur parmi $1,\ldots,k$, différente de celles de ses voisins. Le nombre chromatique $\chi(G)$ est le minimum de ces $k$. Dans les trois premières parties, un mouvement change la couleur d'un seul sommet en conservant une coloration valide.
 
