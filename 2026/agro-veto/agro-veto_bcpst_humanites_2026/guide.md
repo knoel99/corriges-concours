@@ -2,6 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac9c536caf018b1e7465e6d95235deb17399fd1f#diff-dec3547908abb80eabf59a19caf56fd823399fbfac772db96a7bd81f62d964e1) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac9c536caf018b1e7465e6d95235deb17399fd1f#diff-dec3547908abb80eabf59a19caf56fd823399fbfac772db96a7bd81f62d964e1) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac9c536caf018b1e7465e6d95235deb17399fd1f#diff-dec3547908abb80eabf59a19caf56fd823399fbfac772db96a7bd81f62d964e1) |
+
 **Rédaction initiale** · modèle non renseigné · configuration complémentaire non renseignée
 
 **Relecture antérieure** · configuration non renseignée
