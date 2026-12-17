@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Cette épreuve de trois heures comporte un résumé sur 8 points, une explication de vocabulaire sur 2 points et un développement sur 10 points. Le jury demande de distinguer les règles prescrites et la coopération effective dans le passage de Dejours.
 
