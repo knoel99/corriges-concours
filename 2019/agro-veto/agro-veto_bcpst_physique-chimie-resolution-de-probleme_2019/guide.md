@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Quelques aspects de la chimie des nutriments dans les sols* · A–0319. Sur les 47 questions, 39 sont entièrement traitées et C3, C7, D3 sont partielles (structure ou raisonnement textuel). B6, B8, B9, C9 et C10 sont laissées ouvertes.
 
