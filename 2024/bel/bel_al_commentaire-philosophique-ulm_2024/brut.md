@@ -1,8 +1,10 @@
 # ENS Ulm, concours A/L — Commentaire philosophique 2024 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Problématique.** Comment l’État peut-il être à la fois la puissance à laquelle les intérêts privés sont subordonnés et l’institution dans laquelle leurs porteurs deviennent effectivement libres ?
 
