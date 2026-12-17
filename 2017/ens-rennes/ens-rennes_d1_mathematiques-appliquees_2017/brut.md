@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les trois exercices étudient des dépenses de santé, des modèles probabilistes et une famille de courbes logarithmiques. Le calcul d’un quantile d’incubation et celui d’une probabilité après contact font appel à des informations différentes.
 
