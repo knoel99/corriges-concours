@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le problème démontre le théorème de Broyden, puis son équivalence avec le théorème de Tucker et l’alternative de Farkas. La positivité est prise coordonnée par coordonnée. Les deux signes du relèvement de la question 17 sont vérifiés directement sur la matrice par blocs.
 
