@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Les valeurs propres des matrices symétriques sont répétées avec multiplicité et rangées dans l’ordre décroissant. Le principe du minimax permet de les comparer sous une perturbation et de décrire exactement les spectres possibles d’une somme en dimension deux.
 
