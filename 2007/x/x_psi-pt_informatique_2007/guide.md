@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Découpe de tissu.** Le langage choisi est Python. Les longueurs et les prix sont des entiers strictement positifs. Le tissu inutilisé peut rester en chute. Les produits ont les indices de 0 à n − 1.
 
