@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7226a227ce7dce852acdd4e9826e60c7e95c1ab1#diff-6e95c77bad7f57c5424b4e3f1e068cf86696b1acd4377b9c492c009c8aad0d66) |
 
 **Problématique** : Comment la religion peut-elle fixer les termes d’un conflit social ou politique quand sa propre autorité se joue dans ce conflit ?
 
