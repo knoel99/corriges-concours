@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/0ffd5de6f9ac988b395f078ec563ef7839f783a3#diff-af407d205e45a64099b69888fe5d8ef855912b1ba3ec94836cdef8a6dd66c1b7) |
 
 **Problématique** : À quelles conditions l’initiative que les nouvelles organisations du travail sollicitent au nom de l’efficacité permet-elle aux travailleurs de donner du sens à leur activité ?
 
