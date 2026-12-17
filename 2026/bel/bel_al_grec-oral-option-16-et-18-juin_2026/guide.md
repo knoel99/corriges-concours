@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/96e139049de805364f80ed7bd8387de3473d12bc#diff-4b868ae4a66f97fbaf17ea72d1d7cef66c57808fe59864b1c69ddfcbd1e57a36) |
 
 **Problématique** de l’exemple d’entraînement — Pourquoi le chœur d’*Antigone* proclame-t-il que « rien n’est plus redoutable que l’homme », et en quoi cette formule ambiguë éclaire-t-elle le conflit de la pièce ?
 
