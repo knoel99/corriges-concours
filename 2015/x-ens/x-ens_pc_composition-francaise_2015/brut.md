@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Pourquoi l’oubli des raisons de combattre peut-il prolonger la guerre, et à quelles conditions le but poursuivi permet-il de décider qu’on a assez combattu ?
 
