@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Partitions, matrices monomiales et groupes de Heisenberg.** Le raffinement des partitions est ordonné du bloc unique vers les singletons. Une conjugaison intérieure oublie les facteurs scalaires, distinction qui intervient dans la partie V.
 
