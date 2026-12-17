@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/12c31bee332310868fa2cb5fd91e54abbc3bfcfd#diff-fbc7ad6605b7aadb7d690f1c5d3d76973b856146d50f525bad9a0f48d5b06c02) |
 
 **Problématique** — Comment faire connaître le soutien à la production de courts métrages et orienter les cinéastes intéressés en adaptant le message aux deux supports ?
 
