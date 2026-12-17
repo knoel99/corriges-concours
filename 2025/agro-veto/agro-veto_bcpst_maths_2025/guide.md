@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 26/11/2026 | — |
 
 Le sujet comporte trois parties. Sa numérotation imprimée place la question 9 puis les questions 9.a à 9.d à la fin de la première partie. Le rapport du jury numérote ce second groupe 10 et décale ensuite les numéros d’une unité. Les repères ci-dessous suivent le sujet.
 
