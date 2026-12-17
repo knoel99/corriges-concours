@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux cahiers et leurs annexes sont corrigés. G1 à G20 désignent les questions de géologie et B1 à B14 les questions de biologie. Les schémas précisent les tracés à reporter sur les planches A3.
 
