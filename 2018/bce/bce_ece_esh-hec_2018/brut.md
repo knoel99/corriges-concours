@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : L’avance que procure le développement permet-elle à une économie de croître à la fois plus vite qu’autrefois et plus vite que les économies moins avancées, ou l’avantage de croissance dépend-il des possibilités d’innover et de rattraper ?
 
