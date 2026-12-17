@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Tournois et pronostics.** Le langage choisi est Python. Pour respecter les numéros du sujet, les vecteurs de joueurs et de rencontres réservent une case 0 inutilisée. Une ligne réelle de T est un couple Python dont les deux membres occupent les positions 0 et 1. Les matrices O et P réservent aussi leur colonne 0. Le nombre de joueurs n est global.
 
