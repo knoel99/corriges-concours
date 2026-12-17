@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d7910f9591f7b8f180992abf00b3ca61b265ead7#diff-c3899999f27ce22aeb1173ce2485889c6c9de190d1fcadbdb13778da7bf43a61) |
 
 **Problématique** — Comment Mrożek rend-il l’invitation à rentrer de plus en plus inquiétante à mesure que les nouvelles se font plus rassurantes ?
 
