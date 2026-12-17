@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Contrôle actif des vibrations dans les machines à réluctance variable.** Le cahier CX0612 suit la chaîne qui relie le courant dans une dent, la pression magnétique sur le stator et le bruit de la couronne. Le prototype emploie une paire de lames piézoélectriques pour amortir le mode de déformation dominant.
 
