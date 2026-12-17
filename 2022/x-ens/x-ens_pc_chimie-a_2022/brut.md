@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture partielle.** Les 64 questions sont traitées. La différence de descripteur en Q3, les deux comptages en Q5, le caractère approché des lectures spectrales et la distinction entre induction chirale et réduction en Q50 sont explicités.
 
