@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/df653883e36e5c2f240358c94746fc49e0733d0c#diff-c113e1d9a98b06a0250c85dca7de6bb4116778f3fbeff40d55284001cee039fe) |
 
 **Problématique** : Comment le monde peut-il me mettre à l’épreuve s’il est ce qui me permet de me reconnaître et d’agir ?
 

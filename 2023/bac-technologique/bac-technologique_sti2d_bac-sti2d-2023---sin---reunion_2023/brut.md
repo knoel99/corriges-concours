@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/74d3e69286058d88986e2b0b74ff8d79c62d7bfe#diff-c62d0dd900a516137d9e706477e215f122755b29b6ad41d7c04881c8fa9fadb7) |
 
 ## Présentation du sujet
 

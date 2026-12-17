@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Trois parties indépendantes sur l'exploration martienne : I — Perseverance (atterrissage, communication, ondes radio, Q1–Q40) ; II — expérimentation (SuperCam/laser, MOXIE/électrochimie, Ingenuity, Q41–Q74) ; III — retour (Sabatier, maille CFC du nickel, Q75–Q80). Les 80 questions sont traitées dans l'ordre du sujet.
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/09e99805dfc8d6fc7e9492002227f045002414e0#diff-1e783c3a861db0347aadd80239fdb503504ace5905d74b11cc5ce2be17057b9c) |
 
 **Problématique** : Qui peut intervenir lorsqu’un EHPAD manque à ses obligations, et quelles réformes permettraient de protéger effectivement les résidents sans attendre que la fermeture soit la seule issue ?
 

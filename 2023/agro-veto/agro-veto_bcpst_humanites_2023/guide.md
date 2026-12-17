@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 26/11/2026 | — |
 
 La dissertation de trois heures porte sur cinq vers de Joseph Ponthus dans À la ligne et les trois œuvres du programme sur le travail.
 

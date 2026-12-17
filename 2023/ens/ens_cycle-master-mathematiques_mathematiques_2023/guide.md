@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Diviseurs de polynômes et opérateur de Hardy.** Les deux parties de cinq heures au total ont le même poids. L’algèbre distingue les coefficients entiers et les réductions dans un corps fini. L’analyse considère le spectre réel et compare deux normes sur l’espace d’arrivée.
 

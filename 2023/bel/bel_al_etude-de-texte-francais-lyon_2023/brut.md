@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3e70ef91b8e5301c978884513d0d80e2b5d404c4#diff-7c3ba6c5c415fe9825ab569276b587fb4f4ea6e7298b54445160141613498cac) |
 
 **Problématique** : Comment Allais fait-il naître le comique des raisons mêmes que le lecteur aurait de croire à la mort annoncée par le titre ?
 

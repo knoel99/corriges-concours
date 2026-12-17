@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/268e6e06582745106733d85bc1f20afd1a81880c#diff-26012b7e41ed3621dd09c9d2a5c1dcd95519ae6682bdfead9601befe789ae6bb) |
 
 **Problématique** : Par quels savoirs, quelles démarches et quelle démocratie vécue à l'école, l'éducation au développement durable transforme-t-elle la compréhension d'un monde complexe en aptitude à l'engagement des élèves du second degré — et à quelles conditions échappe-t-elle au moralisme comme à la fatalité ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5559cf8921d5f03ddb5b02727f6972d40aad7866#diff-1e370e5b1f48076e39539a316356257e1a1538ed2f08b8ed80c1f62e1fc91a6c) |
 
 **Problématique** : Comment faire du bien-être de chacun une fin commune sans décider à sa place de ce qui lui convient ?
 

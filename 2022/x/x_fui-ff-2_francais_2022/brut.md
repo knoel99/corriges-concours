@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d330e69483a2a7914fb73c176f607b4f0125a64#diff-3b05b107ba5ed82b07630c09050de1875b13e90b502b98fba94c0edef0b67a8a) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/816584744068a35e7c027cd1ab1f062e48c54148#diff-3b05b107ba5ed82b07630c09050de1875b13e90b502b98fba94c0edef0b67a8a) |
 
 Cette épreuve de la filière universitaire internationale de formation francophone dure deux heures. Le sujet porte sur « Le Loup et l’Agneau » de Jean de La Fontaine (Fables, I, 10, 1668). La compréhension et l’essai valent chacun dix points. La copie traite les quatre demandes de lecture et un essai libre sans limite de mots.
 

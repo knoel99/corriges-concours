@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2d45fcb74c3a0f1d8fe3d1591ac775c62000d172#diff-d60089582e6caabbd2e5b71ad7633d560636dd3690cbc3820bff355a2aa44173) |
 
 **Problématique** : À quelles conditions nos émotions peuvent-elles transformer nos rapports avec autrui ?
 

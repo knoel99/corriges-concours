@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d4f005f4128f6cd296272c2c5510e918edf4ba7d#diff-fa15f4a30257564a44a633961a1f94c778ba8153bc74825f52f48811bb34ff33) |
 
 **Problématique** : Dans quels cas le respect des limites écologiques, à l’échelle et au rythme requis, exige-t-il d’innover une fois mobilisées les solutions déjà disponibles et les possibilités de réduire les usages ?
 

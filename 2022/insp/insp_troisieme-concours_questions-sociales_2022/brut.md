@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/329743a08dddf5f1bc3009c97c07b51555131271#diff-62a737f01d067c17ae01f863de7db79f6942a3d76230bebc8866e06b6b3e612c) |
 
 **Problématique** : Comment décliner à Paris les engagements européens de lutte contre le sans-abrisme, et avec quels partenaires et indicateurs assurer le suivi du plan ?
 

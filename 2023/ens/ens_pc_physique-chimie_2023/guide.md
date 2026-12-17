@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture partielle.** Les 33 questions de physique et les 34 de chimie sont représentées. Parmi elles, 66 sont intégralement traitées. P17 est limitée au principe de la dépendance du flux à la masse et à l’exemple hélium–néon. L’optimisation de l’enrichissement et ses applications isotopiques restent hors couverture. La donnée manquante de P12 est conservée comme paramètre.
 

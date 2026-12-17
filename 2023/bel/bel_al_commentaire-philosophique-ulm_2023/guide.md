@@ -1,8 +1,10 @@
 # ENS Ulm, concours A/L — Commentaire philosophique 2023 · Corrigé guidé
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 ## Présentation du sujet
 

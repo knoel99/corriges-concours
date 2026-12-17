@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée · 26 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 26/11/2026 | — |
 
 **Marches aléatoires et applications.** La numérotation reprend les sections du sujet. Les questions 13 à 15 sur le contrat précèdent la reprise du numéro 1 de la partie 2. Le cours du blé et les règles du contrat sont ceux de cet exercice.
 

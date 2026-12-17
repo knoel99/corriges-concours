@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9422070dc75dd4cfa539762e068e7883bf82a05#diff-3ed7be6ec0ef6192457529794d940eb62e3c9c8138e4f08b2fa66af409a01149) |
 
 L’épreuve du mardi 2 mai 2023, de 8 h à 12 h, dure **4 heures**. Le candidat traite **l’un des deux sujets au choix** et indique le numéro choisi en tête de sa copie.
 

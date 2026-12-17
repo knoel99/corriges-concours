@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 84 questions sont traitées. La face de l’hydroxylation en Q29 a été vérifiée sur les données supplémentaires de la synthèse originale. Les valeurs spectrales sont des lectures graphiques. Les incohérences du volume en Q70, du binaire en Q75 et de la relation thermodynamique en Q79–84 sont explicitées.
 

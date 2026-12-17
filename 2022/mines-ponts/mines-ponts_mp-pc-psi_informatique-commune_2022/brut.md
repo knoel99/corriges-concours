@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/471b1201a0dcdfa616b08754cd071e955b9afcba#diff-cbbfb201d93ae11d8c48d95fe6f7595f2f78b72e11b3b5d7057539dc3bc4d0c6) |
 
 ## Partie I — Transition paramagnétique/ferromagnétique sans champ magnétique extérieur
 

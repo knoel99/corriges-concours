@@ -1,8 +1,10 @@
 # ENS Ulm, concours A/L — Commentaire philosophique 2023 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra xhigh ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | xhigh · ultrafast | 04/12/2026 | — |
 
 **Problématique.** Comment deux conduites également contraires à la règle peuvent-elles procéder de caractères différents et offrir des prises inégales à la persuasion ?
 

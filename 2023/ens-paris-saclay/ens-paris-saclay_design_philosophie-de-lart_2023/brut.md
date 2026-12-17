@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Dans un café, on peut s'asseoir sur une chaise Thonet sans rien savoir du cintrage du bois. La chaise fait son office. Que saurait-on de plus sur cet objet si l'on apprenait comment il a été produit ? On pourrait répondre que l'enquête appartient à l'histoire du mobilier et qu'elle laisse le siège exactement tel qu'il était. Mais la matière courbée porte une charge, les vis tiennent les éléments ensemble et la réparation de l'ensemble dépend encore de ces choix. Gilbert Simondon soutient que la genèse appartient à l'être de l'objet technique. L'objet du design peut-il pareillement envelopper ce qui l'a fait naître ? Tout produit a des causes. La difficulté consiste à établir lesquelles demeurent agissantes dans la forme livrée et à comprendre qui peut en reprendre l'action.
 

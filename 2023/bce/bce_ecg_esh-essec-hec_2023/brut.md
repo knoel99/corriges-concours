@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/64b376c3e553b8e46c0546b7ae413f91f51468c0#diff-0ed18180c5baf7f8962af864f662e5341219902b49f19e5d6ea283cdc58448e5) |
 
 *« La décroissance peut-elle être compatible avec l’état-providence ? »*
 

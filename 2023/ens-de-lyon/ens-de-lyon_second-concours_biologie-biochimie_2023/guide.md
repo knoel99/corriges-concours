@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 > [!INDICATION]
 > Pour la synthèse, partir d’une observation de tissu et associer chaque exemple à une structure observée, un partenaire dans chacune des cellules et une fonction mesurable. Le rapport souligne notamment l’intérêt de la fécondation et de la fonction des jonctions.
