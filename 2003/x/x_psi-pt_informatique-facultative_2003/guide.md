@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Codage cyclique.** Le langage choisi est Python. Les coefficients sont rangés du plus haut degré à gauche au terme constant à droite. Le texte du sujet occupe les pages 1 à 4 du fac-similé et le rapport du correcteur Marc Pouzet les pages 5 à 8.
 
