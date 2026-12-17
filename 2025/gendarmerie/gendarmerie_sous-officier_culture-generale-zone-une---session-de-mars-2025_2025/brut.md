@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3d617e6c11994d3f4f5c6bead1263362b2915f2#diff-50af1cbf9e55ff13463b8c0ec9eb86757f212df9e2a6fdd6c28a5f92637fcc4b) |
 
 **Problématique** : Comment tirer parti des financements du sport pour élargir la pratique et soutenir la compétition tout en préservant la santé des sportifs et la sincérité des résultats ?
 
