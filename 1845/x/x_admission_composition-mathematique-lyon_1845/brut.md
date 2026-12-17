@@ -1,8 +1,11 @@
 # École polytechnique — Composition de mathématiques (Lyon) 1845 · Corrigé brut
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
+| Contribution (validation) (tour 1) | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
 
 ## Construction de la courbe
 
