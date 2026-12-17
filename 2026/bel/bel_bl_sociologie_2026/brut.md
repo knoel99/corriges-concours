@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c93ed42d65e04880e498a03cbe51482f660cd48e#diff-d56c7edaf87d043e9c30ae2eb2824030e7239edafeb917f6987d3e38f0fdd9c4) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/e43fc2bc563cbcfb6c6185e526da8e524f178b9a#diff-d56c7edaf87d043e9c30ae2eb2824030e7239edafeb917f6987d3e38f0fdd9c4) |
 
 **Sujet** — Le travail comme (re)production des rapports sociaux
 
