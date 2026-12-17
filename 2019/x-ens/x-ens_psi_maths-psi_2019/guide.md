@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le problème construit le gradient conjugué pour résoudre un système symétrique défini positif. Le nombre de composantes spectrales actives fixe son rang d’arrêt exact. [Sujet officiel](https://www.ens.psl.eu/sites/default/files/19_psi_math_sujet.pdf)
 
