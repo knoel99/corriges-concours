@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/82b7e217e5fdebe54ef881d6e41ed3d034569559#diff-1d778ce74690fb872dce2e0c5d11752ef08a185fd7fe0c25be16ce7f0bc433b4) |
 
 ## Présentation du sujet
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/af102fa895733565c26c4854da5ff541151d9c80#diff-f8b3477513de9919da90f123636685ebd7a47166b57cddb795e4a60d6942ed06) |
 
 **Problématique** : en quoi la revendication d'un suicide assisté fait-elle du moment de la mort une décision à prendre, et quelles médiations — juridiques, médicales, familiales — exige-t-elle ?
 

@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b1f1db57b75357d81dbd4d474361f583ca35e393#diff-9e6015108f31c0fd5d09ac51219e0368f830154944b21ca2a1162f47788efd30) |
 
 **Problématique** : Comment garantir à un mineur isolé la même protection quel que soit son département d’arrivée, puis la continuité de son parcours à la majorité, sans dissocier les obligations nouvelles des moyens de les exercer ?
 

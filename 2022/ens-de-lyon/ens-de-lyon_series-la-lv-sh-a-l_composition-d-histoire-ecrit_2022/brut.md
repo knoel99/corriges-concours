@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f230e75c3cfb50edaa8069ccb391a81eb93fc85a#diff-c31b40ece772da6f49ac48f4c52a15659eecbb9842acbdebb21cb4f1985fe3bf) |
 
 **Problématique** : Comment l’État a-t-il pu s’appuyer sur les différences entre les peuples pour maintenir son unité, et dans quelles circonstances ceux qui parlaient en leur nom ont-ils pu lui disputer la souveraineté ?
 

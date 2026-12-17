@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Édition partielle. 50 questions traitées sur 53 : A1 à A21, B1 à B3, B7, B8, C1 à C11 et D1 à D13. Le sujet étudie l’ATP, quelques propriétés moléculaires, les échanges thermiques et le lancer du poids.
 

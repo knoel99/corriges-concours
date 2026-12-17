@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b459e5bed2d84fab8eef278deb6e922cc77716ea#diff-9dd14c4cd9b6acddfb6a0ee517c4936fc4c0f11b4533af3fe219043f50886677) |
 
 **Problématique** : Qui gagne en liberté lorsque payer sans espèces devient possible, et qui garde le pouvoir de choisir lorsque cela devient indispensable ?
 

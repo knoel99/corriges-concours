@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ad530862e996dbe45860d4109792aec4132d7edc#diff-1a03117cfb54a4c609d19433078d7882e0616219711e42c80651513ca1042275) |
 
 **Problématique** : Comment saisir l’être à même les étants sans faire de lui un étant de plus, et jusqu’où cette distinction justifie-t-elle la priorité de l’ontologie ?
 

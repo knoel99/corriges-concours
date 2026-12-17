@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9c47134c515cefd72ba64a45666b94db541ef94#diff-5610817c5be21563a39bd06f52038af5d024775ac99792128a8f5b7825bda929) |
 
 **Problématique** : À quelles conditions la coopération permet-elle de réussir ensemble quand chacun peut gagner à se dérober et que le succès du groupe peut léser autrui ?
 

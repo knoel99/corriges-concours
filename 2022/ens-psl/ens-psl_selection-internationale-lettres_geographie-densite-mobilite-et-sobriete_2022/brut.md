@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/30255033a78b356386359cd4bd5d2732e1c4458c#diff-be88874a61bbde70ae62ffba408d26942704116247034e7563ed37600d896adb) |
 
 **Problématique** : Dans quelles conditions la densité résidentielle peut-elle favoriser des déplacements quotidiens moins énergivores tout en préservant l’accès aux emplois et aux services ?
 

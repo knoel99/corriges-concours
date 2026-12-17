@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Trois problèmes indépendants, en quatre heures et sans calculatrice. Le rapport du jury insiste sur trois justifications reprises ci-dessous : traiter l’équation fonctionnelle sans présupposer sa solution, préciser l’indépendance dans la loi du maximum et construire la bijection entre deux commutants.
 

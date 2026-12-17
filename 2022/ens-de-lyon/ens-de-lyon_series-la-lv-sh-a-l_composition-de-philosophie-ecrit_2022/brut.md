@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a4d06b1c71fd33e6a9b1fc956a0ef7faa9335340#diff-0bb7cae7f926344fc0fed781722a1cd509243822dd12aebb13f3f6b24d24d513) |
 
 **Problématique** : Comment une même chose peut-elle tantôt faire œuvre, tantôt cesser de le faire, sans que la différence soit laissée à la discrétion de chacun ?
 

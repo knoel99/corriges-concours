@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture partielle.** Les 34 questions de physique et 27 des 32 questions de chimie sont traitées intégralement. C3 et C7 exposent les principes d’interactions et de thermodynamique, C20 le raisonnement stéréochimique. Le classement des milieux pour un agent irritant et les étapes ciblées de synthèse ou d’optimisation de C19 et C21 restent hors couverture.
 

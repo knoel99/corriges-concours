@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3209fd41901631cce3452ae4fa0408b71250a7ae#diff-00bd79de6e49643514d186c8417c5a1f9e80e1b8ff8300f9339443a0b17fa3fc) |
 
 **Problématique** : Peut-on aimer en restant seul maître de ce qui compte pour soi, et qui aimerait encore si l’on se perdait tout entier ?
 

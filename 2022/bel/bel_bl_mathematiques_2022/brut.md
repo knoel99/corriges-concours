@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/369cedec27858c766091e412aa1dc0c950e15d10#diff-d4a55b2da87e066aeee9c5c8f90986ae8007784a057230e54332fc059664b83b) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/df8b393957fd3f32dc8f8c38bbcfd75b5e6a20f8#diff-d4a55b2da87e066aeee9c5c8f90986ae8007784a057230e54332fc059664b83b) |
 
 Écrit commun aux ENS Ulm, Lyon et Paris-Saclay, à l'ENSAE et à l'ENSAI. Durée de quatre heures, sans calculatrice.
 

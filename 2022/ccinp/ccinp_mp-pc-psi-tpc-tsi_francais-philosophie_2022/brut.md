@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d10f261f3f07c5d9aa59d8e7a2239100698f5a2#diff-045f8342654264b8acb8bccc5070b60058a74cec316a61104c446dd100dcc73c) |
 
 **Problématique** — L'enfance révèle-t-elle ce que tous les hommes ont en commun parce qu'elle précède les apprentissages, ou par la manière même dont l'enfant s'approprie ce qu'il apprend ?
 

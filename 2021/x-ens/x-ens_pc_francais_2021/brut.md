@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/aebac067249d39984c1097032070a47154d844ec#diff-a54b5501c6155ebb15d1292b1ad600e7403b15e91655fc124a0fdff8e8918be6) |
 
 **Problématique** : Comment un être dont la vie est si précaire peut-il, par une confiance qui l’expose à se manquer, continuer à vivre et répondre de son humanité ?
 

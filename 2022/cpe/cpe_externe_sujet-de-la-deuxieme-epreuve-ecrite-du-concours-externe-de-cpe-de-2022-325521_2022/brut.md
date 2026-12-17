@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ca6b2d7ef88230d7bffe9342961ea09c7bb22772#diff-31c86ce9e32b3b495ffab38d58faef99dff0f465ef8fd7f9bdd17141200c60eb) |
 
 ## Partie 1 — Les enjeux d'organisation et d'utilisation des espaces (note de synthèse)
 

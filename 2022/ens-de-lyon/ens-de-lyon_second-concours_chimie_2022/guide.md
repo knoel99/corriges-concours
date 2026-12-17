@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les questions 1 à 34 et 47 sont intégralement traitées (35 sur 49). La question 39 est limitée à la définition générale d’un réactif de Grignard. Les questions 35 à 38, 40 à 46 et 48 à 49, portant sur la voie de synthèse de la ritterazine B, sont hors de cette édition.
 

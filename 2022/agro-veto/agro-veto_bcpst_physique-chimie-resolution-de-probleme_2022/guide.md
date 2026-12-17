@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le sujet A BCPST-0322 est intitulé « Quelques aspects de la chimie des alcènes ». L’édition traite les questions 1 à 33 et l’exemple indépendant de la propanone en question 39, soit 34 questions sur 49. Les étapes de synthèse du molluscicide aux questions 34 à 38 et 40 à 49 restent hors couverture.
 

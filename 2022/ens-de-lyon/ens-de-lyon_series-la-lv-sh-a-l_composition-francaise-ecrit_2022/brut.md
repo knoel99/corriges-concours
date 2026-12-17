@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1a4426a57a0dafb5b556d83cf620cb9d72459e10#diff-a1637f221215f81bd22be40b1301a0ed20cb648ce79902c41929aaee0ecd6406) |
 
 **Problématique** : Comment la prose, en faisant entendre sa propre singularité, peut-elle nous rendre intimement sensible ce que l’habitude nous dérobe, et à quel titre en aurait-elle le privilège ?
 

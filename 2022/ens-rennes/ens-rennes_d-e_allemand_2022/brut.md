@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6f2e19ccf430b11438b1d8c8f840f8268cce368e#diff-98c99baf6104346b571c661ba36787a96774c2dba68788b6d5186c4e835c93a1) |
 
 **Problématique** — Comment les trois textes abordent-ils la mémoire de la déportation, le souvenir de l'inflation de 1923 et la place des diplômés du supérieur au Bundestag ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures. Trois exercices indépendants : endomorphisme « reste de la division euclidienne » sur $\mathbb C_n[X]$ (Q1–Q13), séries de pile ou face (Q14–Q27), constante d'Euler (Q28–Q39). Les 39 questions sont traitées dans l'ordre du sujet.
 

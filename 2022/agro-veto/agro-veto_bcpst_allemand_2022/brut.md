@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 En deux heures, le candidat traduit le passage français en allemand (6 points), répond en allemand à une question sur un article (6 points) puis rédige un essai en allemand (8 points). La compréhension demande 100 mots et l’essai 200 mots, avec une tolérance de 10 % et un décompte en fin de réponse.
 

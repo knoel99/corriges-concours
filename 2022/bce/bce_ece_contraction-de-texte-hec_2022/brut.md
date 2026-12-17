@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/325b30d445bafdce60212b6677bb9f74889d3931#diff-7eeaf15a9ff3630a6aa8a3625d6655f4eb980a6da5ad23983cd5bdd71f5041ba) |
 
 **Problématique** : Pourquoi l’humanité en vient-elle à espérer que du chaos surgisse ce qui lui succédera ?
 

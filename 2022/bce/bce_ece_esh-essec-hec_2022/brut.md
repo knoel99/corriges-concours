@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7ac37bb336f0b4a7a45d0eaa4eb063d81d4b07c9#diff-7ebf861c66d4676de44a8fabcd9beae86cd7e8163e6835b93bca9aef095e23d9) |
 
 **Problématique** : À quelles conditions les gains de l’échange peuvent-ils améliorer durablement la vie du plus grand nombre quand la spécialisation redistribue les revenus et oriente les investissements futurs ?
 
