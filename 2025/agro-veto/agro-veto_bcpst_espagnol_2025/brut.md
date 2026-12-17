@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6 (déclinaison non renseignée) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 L’épreuve dure deux heures. Le compte rendu en français et l’essai en espagnol valent chacun dix points. Le candidat indique le numéro de l’essai choisi et le nombre de mots à la fin de chaque réponse. Chacune doit compter de 200 à 250 mots. Les deux options sont corrigées ci-dessous.
 
