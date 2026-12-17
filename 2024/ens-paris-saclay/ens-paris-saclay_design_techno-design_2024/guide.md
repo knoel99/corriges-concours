@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **L’empreinte du geste.** Un atelier de brosses conserve des gestes de fabrication et d’entretien à travers des échantillons que les mains peuvent reprendre sur place. La proposition occupe 8 planches A3 paysage autonomes. Les quatre premières développent l’analyse et les quatre suivantes l’esquisse. Chaque fichier de planche mesure 420 × 297 mm. Imprimé seul sur A3 à 100 %, il garde ce format, tandis que les plans reproduits dans le livret sont réduits.
 
