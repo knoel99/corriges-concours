@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 5.5 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 3)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 5.5 | effort non renseigné · vitesse non renseignée | 13/11/2026 | — |
+| Révision (tour 1) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f132cf5f58f814448c42fbcbc26d8723a49701f7#diff-bb376f03574e9a33ccca5ddce210140578d32f4bbf3498514ed209d93f0cc59d) |
+| Révision (tour 2) | modèle non renseigné | effort non renseigné · vitesse non renseignée | 13/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f132cf5f58f814448c42fbcbc26d8723a49701f7#diff-bb376f03574e9a33ccca5ddce210140578d32f4bbf3498514ed209d93f0cc59d) |
+| Révision (tour 3) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/f132cf5f58f814448c42fbcbc26d8723a49701f7#diff-bb376f03574e9a33ccca5ddce210140578d32f4bbf3498514ed209d93f0cc59d) |
 
 ## Présentation du sujet
 
