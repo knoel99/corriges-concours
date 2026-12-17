@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Problématique** : Qu’admirons-nous dans la manière même d’agir, pour qu’un mouvement habile et une action généreuse puissent l’un et l’autre nous faire parler de la beauté du geste ?
 
