@@ -2,6 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6 | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd4c9c543bdbdb91f0dc9a7a9769e62402646160#diff-6bfc371cab1cfadc115cc8d594f0fada4e5a1e88fbce3591d65e593a8fb85f5f) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd4c9c543bdbdb91f0dc9a7a9769e62402646160#diff-6bfc371cab1cfadc115cc8d594f0fada4e5a1e88fbce3591d65e593a8fb85f5f) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dd4c9c543bdbdb91f0dc9a7a9769e62402646160#diff-6bfc371cab1cfadc115cc8d594f0fada4e5a1e88fbce3591d65e593a8fb85f5f) |
+
 **Rédaction initiale** · GPT-6 · effort et vitesse non renseignés
 
 **Relecture antérieure** · configuration non renseignée
