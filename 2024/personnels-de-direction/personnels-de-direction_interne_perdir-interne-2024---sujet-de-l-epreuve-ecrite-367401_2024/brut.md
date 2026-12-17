@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b205181b206156282d21744464831625a80701d5#diff-7dd8aaa88282fbbe775445837286495fff73dc2db0c1995158a388d1b3c287fc) |
 
 **Problématique** : comment un principal de collège peut-il, avec les écoles du secteur, faire évoluer les pratiques enseignantes et mobiliser les équipes autour des dispositifs d'aide et de soutien pour répondre à l'hétérogénéité des besoins et faire réussir chaque élève ?
 
