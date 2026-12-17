@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La station qui repart est une proposition documentaire et spatiale pour la mission fictive de quatre personnes sur Surtsey. Les recherches occupent deux A3 de 420 × 297 mm. Les deux planches finales ont chacune le format raisin de 650 × 500 mm prescrit par la garde. Les échelles valent sur un original imprimé à 100 %.
 
