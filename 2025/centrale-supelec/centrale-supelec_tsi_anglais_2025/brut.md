@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c58f1c1fe89d3f154ea7969a943a4986207f8a04#diff-0347d513735c88296c70627f7372dcfdcffe3ce26dc1e30e8a99ad737a956d35) |
 
 **Problématique** : À quelles conditions la visibilité donnée aux femmes en science se traduit-elle par la possibilité d’y entrer et d’y faire carrière ?
 
