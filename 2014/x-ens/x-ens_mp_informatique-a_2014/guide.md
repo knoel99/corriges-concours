@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Langage choisi.** Caml (syntaxe OCaml). Un arbre à $n$ nœuds étiquetés possède $n+1$ sous-arbres vides, d’où la taille $2n+1$ employée dans le sujet. La hauteur de l’arbre vide est 0 et les logarithmes sont en base 2.
 
