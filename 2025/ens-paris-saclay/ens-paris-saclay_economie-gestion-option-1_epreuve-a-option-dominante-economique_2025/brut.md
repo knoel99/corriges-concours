@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eccf6c71233afa3575bbdc013508bc7a21c42bc9#diff-758e669222b088624328d6ff540af81d3bcbb407de66c96a7873a454fe5b2995) |
 
 **Problématique** : Dans quelle mesure les stratégies engagées depuis 1945 ont-elles permis aux industries en retard de rivaliser durablement avec leurs concurrentes, au-delà de la seule création de capacités de production ?
 
