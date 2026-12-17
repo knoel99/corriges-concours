@@ -1,10 +1,11 @@
 # INSP Troisième concours — Question contemporaine 2023 · Corrigé guidé
 
-**Révision (tour 1)** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra high ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | high · ultrafast | 04/12/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 **Sujet.** L’action publique et l’acceptabilité sociale.
 
