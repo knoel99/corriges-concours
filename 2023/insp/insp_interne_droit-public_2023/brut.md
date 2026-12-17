@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ac0c07a3a594a318a926c42ff911af37048879f4#diff-e8cede59fc9aa56e535cba125bb9b6f9511114922951c730e6a8eddd79afcbad) |
 
 **Problématique** : Dans quels cas l’indépendance d’une autorité améliorerait-elle effectivement la protection de l’environnement ? Pour quels manquements une sanction administrative serait-elle préférable à la voie pénale, et sous quelles garanties ?
 
