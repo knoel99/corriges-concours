@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 High standard
-
-**Révision (tour 1)** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | high · standard | 17/11/2026 | — |
+| Révision (tour 1) | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d15e8a072477fc78f58fe47b122acb128a287da#diff-171626c1d9fadc46f3274bda66ae06ab9c2ed118835976c12f24ff3e0d2eb730) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d15e8a072477fc78f58fe47b122acb128a287da#diff-171626c1d9fadc46f3274bda66ae06ab9c2ed118835976c12f24ff3e0d2eb730) |
+| Révision | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/8d15e8a072477fc78f58fe47b122acb128a287da#diff-171626c1d9fadc46f3274bda66ae06ab9c2ed118835976c12f24ff3e0d2eb730) |
 
 **Problématique** : quelles obligations juridiques la France encourt-elle à l'égard d'un couple de ressortissants et de leurs deux enfants en bas âge retenus dans le nord-est syrien, et quelles options d'action ou d'inaction le cabinet peut-il retenir, avec quels risques juridiques et politiques ?
 
