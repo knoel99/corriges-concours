@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Autour des séries formelles.** Le cahier ULC contient 34 questions. On écrit $X$ pour la variable formelle après l’identification de 1.2. Les questions 1.3, 2.8, 3.8 et 3.12 précisent les hypothèses nécessaires aux affirmations imprimées.
 
