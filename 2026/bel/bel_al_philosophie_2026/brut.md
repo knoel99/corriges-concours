@@ -2,15 +2,13 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Claude Opus 4.8 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6 · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | Claude Opus 4.8 | effort non renseigné · vitesse non renseignée | 17/11/2026 | — |
+| Révision (tour 1) | GPT-6 | effort non renseigné · vitesse non renseignée | 17/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/638bbb4904d29a78279b69142e8437202d9afe1b#diff-457f7de7827537de27c81cae58094599014ba5f5f9a9fee94b74e8a0b6149f93) |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/638bbb4904d29a78279b69142e8437202d9afe1b#diff-457f7de7827537de27c81cae58094599014ba5f5f9a9fee94b74e8a0b6149f93) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/29d861543a47dab1e3f6e2f85e508e16bcf2f306#diff-457f7de7827537de27c81cae58094599014ba5f5f9a9fee94b74e8a0b6149f93) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/29d861543a47dab1e3f6e2f85e508e16bcf2f306#diff-457f7de7827537de27c81cae58094599014ba5f5f9a9fee94b74e8a0b6149f93) |
 
 Composition de philosophie (banque d'épreuves littéraires, filière AL), session 2026 : 6 heures, calculatrice non autorisée. Sujet : « L'autorité de la science ».
 
