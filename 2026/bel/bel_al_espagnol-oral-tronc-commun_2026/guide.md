@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le rapport recense 27 textes. Douze poèmes identifiables sont expliqués sur toute leur étendue publiée. Neuf entrées donnent lieu à une préparation partielle, dont les trois identifications possibles du « Nocturno » de Darío. Pour six œuvres, le passage distribué reste à identifier. Le rapport fournit les références, sans reproduire les feuillets.
 
