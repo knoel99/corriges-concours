@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/53eff561b284ba3ac93f6f6400796820a4e977bf#diff-8ca52d7c82466eaa618a594fad3e6fa99b53ee3156372a76665afd0247f19bf8) |
 
 **Problématique** : La montée des barrières commerciales depuis 2016 marque-t-elle le déclin terminal de la mondialisation libérale, ou bien la transition vers une autre mondialisation, dont le protectionnisme serait l'instrument de refondation plutôt que le fossoyeur ?
 
