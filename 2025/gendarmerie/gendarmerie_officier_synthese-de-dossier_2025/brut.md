@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · DeepSeek V4.1 Flash via Fireworks Nexus High standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | DeepSeek V4.1 Flash via Fireworks Nexus | high · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/34826a28d4c5eb3f660a9654afbaeafc9a9e76e0#diff-34fd3501b28560752932603d389055b3d12b59ac57fb0019f69d5a6ae5daefa8) |
 
 **Problématique** : Dans quelle mesure la France maîtrise-t-elle son système alimentaire, et par quels leviers renforcer cette maîtrise ?
 
