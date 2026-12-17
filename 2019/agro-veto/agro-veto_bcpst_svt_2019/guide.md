@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Biodiversité, fonctionnement des écosystèmes et croûte continentale des massifs français* · A–0619. Les 48 questions et sous-questions sont traitées. Les schémas interprétatifs sont redessinés à partir des documents et des planches du rapport.
 
