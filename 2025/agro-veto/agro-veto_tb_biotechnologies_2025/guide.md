@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · déclinaison, effort et vitesse non renseignés
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Cette édition partielle traite 10 des 29 questions du cahier. Elle couvre les questions 3, 4, 18, 21 et 24 à 29.
 
