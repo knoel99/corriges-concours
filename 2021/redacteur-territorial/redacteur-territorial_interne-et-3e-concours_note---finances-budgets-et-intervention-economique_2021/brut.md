@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Problématique** : comment les régions, devenues depuis 2014 autorités de gestion de l’essentiel des fonds structurels européens, peuvent-elles conforter ce rôle pour la programmation 2021-2027 et le prolonger par l’accompagnement des acteurs de leur territoire vers l’ensemble des financements européens ?
 
