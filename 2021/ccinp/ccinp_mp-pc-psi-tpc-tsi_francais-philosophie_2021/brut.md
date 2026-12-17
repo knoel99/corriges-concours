@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a221eb08ddd6f004d936cfc20ef0091df23f2d0c#diff-67f0ff0ac9777c3d6a14a65a98354a122f56e0d5696441976fd38babbf3073d1) |
 
 **Exercice 1 — Résumé de texte (10 points sur 30).** Vous résumerez le texte en 100 mots (± 10 %). Vous indiquerez impérativement le nombre total de mots utilisés et vous aurez soin d'en faciliter la vérification en mettant un trait vertical tous les vingt mots.
 
