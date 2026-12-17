@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Cette épreuve de quatre heures est commune aux ENS, à l’ENSAE et à l’ENSAI. Les trois problèmes portent sur les translations de polynômes, la collecte de valeurs dans une suite de tirages et l’analyse de fonctions exponentielles.
 
