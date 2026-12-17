@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : L’intérêt pour ce qui va arriver peut-il, dans l’aventure, se suffire à lui-même, ou nous engage-t-il déjà à juger de ce que les hommes se doivent les uns aux autres ?
 
