@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 2) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Les questions 1 à 27 sur la chaux sodée et le capteur à dioxygène ainsi que les questions 28 et 29 sur la stéréochimie sont traitées. Les questions 30 à 45 consacrées à la voie de synthèse de la toxine sont hors couverture.
 
