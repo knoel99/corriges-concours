@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/1466266bfd79f1e88e98a12b738e54a3abf0ff4a#diff-f2724a46c3af19f7cb933fe9e4af81ed4ebb4c0fa028fe5868a3522d713173cc) |
 
 **Problématique** : En quoi les trois textes du sujet — le récit de l'arrivée à Berlin dans les années 1950 d'une jeune fille d'origine allemande grandie en Argentine, l'article du *Monde* sur la maison de Görlitz trente ans après la réunification, et l'article de la *ZEIT* sur le retour des Allemands de l'Est — interrogent-ils les liens entre identité, mémoire et territoire ?
 
