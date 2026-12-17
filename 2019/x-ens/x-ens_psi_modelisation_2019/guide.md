@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 24 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Ce corrigé partiel traite 19 des 49 questions. Il couvre les usages civils et les changements de base (Q1 à Q3), la flottabilité et l’inertie (Q6 à Q8), les nombres sans dimension (Q13 et Q14), la métrologie de laboratoire et les statistiques (Q23 à Q32), ainsi que la perturbation d’un magnétomètre (Q34). Les questions 4, 5, 9 à 12, 15 à 22, 33 et 35 à 49 sont hors du périmètre de cette édition.
 
