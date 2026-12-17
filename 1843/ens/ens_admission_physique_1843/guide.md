@@ -1,8 +1,10 @@
 # École normale — Physique 1843 · Corrigé guidé
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
-
 *Corrigé rédigé par IA, non officiel.*
+
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 ## Présentation du sujet
 
