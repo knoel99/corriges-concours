@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions corrigent entièrement 59 des 93 questions et traitent le diagnostic thermodynamique de 1.2.20. La partie 1 comprend les 28 questions de cinétique et 21 réponses complètes de thermodynamique sur 22. La partie 2 couvre 2.1.1 à 2.1.4, 2.2.5, 2.2.7, 2.2.8, 2.2.15, 2.3.8 et 2.3.9 sur la structure, les propriétés et l’analyse spectroscopique. Les 33 autres questions de la seconde partie sont indiquées hors couverture.
 
