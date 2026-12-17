@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Le cône nilpotent et les classes de similitude.** La première partie concerne les matrices réelles de taille deux. La seconde passe sur les complexes et relie les orbites nilpotentes à l’ordre de dominance sur les partitions. Les blocs de Jordan du sujet ont leur diagonale de 1 sous la diagonale principale.
 
