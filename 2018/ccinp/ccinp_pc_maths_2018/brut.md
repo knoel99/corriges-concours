@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures, calculatrice interdite. Un problème en six parties sur les polynômes de Legendre : définition $L_n=\frac1{2^nn!}(X^2-1)^{(n)}$, racines, endomorphisme $\varphi(P)=(X^2-1)P''+2XP'$, produit scalaire et distance à $\mathbb R_n[X]$, fonction génératrice $\sum L_n(x)t^n=\frac1{\sqrt{1-2xt+t^2}}$, formule intégrale de Laplace, quadrature de Gauss et erreur d'interpolation d'Hermite. Les 44 questions sont traitées dans l'ordre du sujet.
 

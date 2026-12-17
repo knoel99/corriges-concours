@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 « Collectionner ». Le sujet invite à étayer cette dissertation de quatre heures sur les documents et sur d’autres exemples d’histoire de l’art. La proposition est rédigée en français.
 

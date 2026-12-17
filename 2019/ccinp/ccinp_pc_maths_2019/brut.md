@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
 
 Épreuve de 4 heures. Trois exercices indépendants : polynômes de Laguerre et quadrature de Gauss (Q1–Q17), équation différentielle $x^2(1-x)y''-x(1+x)y'+y=2x^3$ (Q18–Q27), marche aléatoire sur un triangle (Q28–Q39). Les 39 questions sont traitées dans l'ordre du sujet.
 

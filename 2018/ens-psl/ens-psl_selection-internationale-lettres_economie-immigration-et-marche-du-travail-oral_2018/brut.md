@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelles conditions l’immigration modifie-t-elle l’emploi et les salaires dans le pays d’accueil, et comment ces effets se répartissent-ils entre travailleurs au fil du temps ?
 

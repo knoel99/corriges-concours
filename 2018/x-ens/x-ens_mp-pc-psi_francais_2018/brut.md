@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Jusqu’où l’aventure peut-elle soustraire les actes aux règles de la vie commune, et comment cet écart renouvelle-t-il la question du juste ?
 

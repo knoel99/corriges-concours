@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
 
 **Problématique** : À quelles conditions les moyens temporaires du Grand Plan d’investissement peuvent-ils relever durablement l’emploi et la productivité, accélérer la décarbonation et améliorer le service public sans créer de charges injustifiées ?
 

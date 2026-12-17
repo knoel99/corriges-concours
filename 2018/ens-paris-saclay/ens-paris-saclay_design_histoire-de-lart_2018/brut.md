@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment les modernités du mobilier entre 1890 et 1939 mettent-elles à l’épreuve l’accord que Gallé postule entre invention contemporaine, service rendu et plaisir, et pour quels usagers cet accord se réalise-t-il ?
 

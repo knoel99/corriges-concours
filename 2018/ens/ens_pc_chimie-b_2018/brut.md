@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Sur les 83 questions de l’épreuve, 78 sont entièrement corrigées. Les deux éditions comprennent l’intégralité des parties sur l’électrochimie de la centrine humaine et sur la cellule photovoltaïque à colorant (Q39 à Q83). Q22 ne traite que le bilan théorique en hydrures et Q23 la demi-équation organique. Le montage de préparation de Q5 et les étapes de Q19 et Q20 relatives aux intermédiaires de la cyclisation restent hors couverture. Les résultats, spectres et figures ont été confrontés aux vingt pages de l’original et au rapport du jury de chimie Ulm 2018.
 

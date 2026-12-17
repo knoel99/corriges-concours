@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 On note $\sigma$ le décalage et $\Phi,\Psi$ les deux morphismes de la question 11. La distance de deux configurations distinctes est $2^{-k}$, où $k$ est la plus petite valeur absolue d’un indice de désaccord.
 

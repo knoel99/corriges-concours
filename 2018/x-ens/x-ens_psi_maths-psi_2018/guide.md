@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet compare la solution d’un problème de Dirichlet, son approximation aux différences finies et une reconstruction par les polynômes de Bernstein. [Sujet officiel](https://www.ens.psl.eu/sites/default/files/2018_psi_sujet_math.pdf)
 

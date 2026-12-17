@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment le risque de non-soutenabilité de la dette restreint-il les choix des pouvoirs publics, et à quelles conditions leurs interventions peuvent-elles préserver à la fois la capacité de remboursement, la stabilisation de l’activité et la croissance ?
 

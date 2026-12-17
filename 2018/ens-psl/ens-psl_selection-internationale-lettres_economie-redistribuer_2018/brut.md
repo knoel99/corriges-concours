@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Recevoir cent euros de salaire, en verser une partie à l'impôt, puis percevoir une allocation sont trois opérations distinctes pour le ménage qui les enregistre. Elles relèvent pourtant d'une même institution dès lors que la règle de prélèvement finance celle de versement. Redistribuer consiste à modifier l'attribution des ressources et des risques entre des personnes, des ménages ou des moments de leur vie. Le verbe semble supposer une distribution initiale donnée que l'on pourrait corriger après coup. Or la perspective d'être prélevé, aidé ou assuré contribue déjà à former des prix, des revenus et des décisions. Comment choisir une redistribution quand les ressources à partager dépendent en partie de la règle du partage ?
 

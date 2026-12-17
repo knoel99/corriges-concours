@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition retenue a eu lieu le samedi 5 mai 2018 de 9 h à 13 h. Elle minimise l’intégrale d’un polynôme positif sur un segment avec ses valeurs aux extrémités imposées. Le rapport du jury, p. 4, décrit le report de près de deux semaines. Le premier sujet, sur les zéros de solutions d’équations différentielles, a été annulé. [Sujet du 5 mai](https://banques-ecoles.fr/cms/wp-content/uploads/2018/10/18_MP_sujet_eMathB_2.pdf) · [Rapport du jury](https://banques-ecoles.fr/cms/wp-content/uploads/2018/11/18_MP_rap_eMathB.pdf) · [Sujet initial annulé](https://banques-ecoles.fr/cms/wp-content/uploads/2018/10/18_MP_sujet_eMathB_1.pdf)
 

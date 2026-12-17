@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/dfa932a46763d5df73ac3278deda2e110f5e13ed#diff-191795a4ef5ee6a379d6f3da0a53fc25c17361307f20db99f9a747a1ec330264) |
 
 **Problématique** : Dans quelle mesure l'amour qui se transforme en lutte de prestige et en tentative de domination est-il vraiment « comme une guerre » ? L'inversion des rôles entre les amants est-elle toujours destructrice ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le jury décrit trois paragraphes, donne le titre de la version et en relève quelques expressions précises. L’article intégral de la Repubblica a été retrouvé. Les passages français ci-dessous rendent les éléments repérables, complétés par leur contexte de presse. Le feuillet et ses trois paragraphes exactement délimités manquent. La question de rédaction est donnée intégralement par le jury.
 

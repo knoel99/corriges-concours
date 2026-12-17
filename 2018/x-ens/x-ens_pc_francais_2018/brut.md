@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Si l’on peut goûter l’aventure sans juger de la justice d’une cause, peut-on encore tenir la justice pour indifférente dès qu’il faut décider qui courra le risque et qui en répondra ?
 

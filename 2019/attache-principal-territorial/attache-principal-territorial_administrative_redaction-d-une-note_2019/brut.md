@@ -2,7 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · grok-4.7 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | grok-4.7 | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
+| Révision (tour 1) | grok-4.7 | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 **Relecture** · grok-4.7 · effort non renseigné · vitesse non renseignée
 

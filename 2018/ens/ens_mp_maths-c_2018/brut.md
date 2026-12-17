@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet compare la convergence vers l’équilibre pour une chaîne de Markov réversible et pour le semi-groupe d’Ornstein–Uhlenbeck. [Sujet officiel](https://www.ens.psl.eu/sites/default/files/2018_mpi_sujet_mathc.pdf) · [Rapport du jury](https://www.ens.psl.eu/sites/default/files/18_mp_rap_emathc.pdf)
 

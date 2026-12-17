@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Épreuve de quatre heures, pages physiques 3 à 10 du fascicule d’options. Le jury relève les difficultés sur la classe de surface ouverte et sur la justification de l’indépendance. Les résultats numériques suivent les arrondis de l’énoncé.
 

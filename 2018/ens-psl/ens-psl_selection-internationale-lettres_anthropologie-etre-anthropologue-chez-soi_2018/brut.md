@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment la proximité du chercheur avec son terrain et la tradition disciplinaire dans laquelle il travaille infléchissent-elles son rapport à un même objet, et comment l’enquête permet-elle d’établir leurs effets respectifs ?
 
