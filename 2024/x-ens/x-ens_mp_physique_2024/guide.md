@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle non renseigné · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle non renseigné | effort non renseigné · vitesse non renseignée | non renseignée | [voir le diff](https://github.com/knoel99/corriges-concours/commit/060cb822da18117fcbd71b72cfaeaf740c1177c1#diff-4b8b5cd88a68256d9c56bd43c7d793f7e715614568414d0f51cb2e0ca9ac038c) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/060cb822da18117fcbd71b72cfaeaf740c1177c1#diff-4b8b5cd88a68256d9c56bd43c7d793f7e715614568414d0f51cb2e0ca9ac038c) |
 
 ## Présentation du sujet
 
