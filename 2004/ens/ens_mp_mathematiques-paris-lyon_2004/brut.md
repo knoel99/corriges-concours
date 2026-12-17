@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Une action de groupe conduit à des classes de cocycles. La construction d’une matrice inversible permet de les calculer pour le groupe linéaire. Le dernier exemple montre pourquoi un noyau trivial ne suffit pas à assurer l’injectivité d’une application d’ensembles pointés.
 
