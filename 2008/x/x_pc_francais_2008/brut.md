@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment donner leur poids aux causes historiques et aux décisions tout en restituant l’incertitude des situations dont nous connaissons l’issue ?
 
