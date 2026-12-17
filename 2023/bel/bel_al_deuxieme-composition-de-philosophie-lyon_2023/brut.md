@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/4c8ed2ead662e36f3cab8dc2fb0112fe5b916827#diff-1550716850d1749b261ea971b8d24fadd0ce0c87bc142f302fb873e521359fe2) |
 
 **Problématique** : à quelles conditions des ordres distincts forment-ils réellement plusieurs mondes, alors même que nous pouvons les rapporter à une seule réalité ?
 
