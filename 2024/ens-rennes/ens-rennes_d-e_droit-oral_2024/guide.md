@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule contient vingt tirages distincts. Chacun réunit une question théorique et une situation pratique. Les solutions utilisent les textes et la jurisprudence disponibles à la session. Les relances sont proposées pour l’entraînement.
 
