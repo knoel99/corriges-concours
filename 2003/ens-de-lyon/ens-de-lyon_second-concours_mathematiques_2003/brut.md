@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le premier problème décrit des solutions polynomiales d’une équation aux dérivées partielles. Les deux suivants relient la sommation de Cesàro, la limite d’Abel et la convergence d’une série lorsque ses termes sont dominés par une constante divisée par leur rang.
 
