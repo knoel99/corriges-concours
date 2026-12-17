@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment l’argent peut-il rapprocher le sujet de ce qu’il désire en l’en séparant, et dans quelles conditions cette médiation finit-elle par transformer le désir ou par méconnaître la valeur de son objet ?
 
