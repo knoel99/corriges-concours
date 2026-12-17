@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/70d27e940e7caae5aabc804b90f8b4e75b8eed26#diff-7f75b5db0d22142e2098682496bd83f43e5987eb0e608ab4ea294de22c94f958) |
 
 **Problématique** : comment faire parvenir davantage de ressources privées aux entités de l’ESS, sous une forme adaptée à leur activité, sans dénaturer leur gouvernance ni financer sur fonds publics des apports qui auraient eu lieu de toute façon ?
 
