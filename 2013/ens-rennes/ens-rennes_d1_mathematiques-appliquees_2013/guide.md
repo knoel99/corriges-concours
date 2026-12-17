@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les trois exercices étudient une famille de logarithmes, les attentes aux guichets et des tirages dans trois urnes. Les effectifs sont distingués des densités horaires et le choix unique de l’urne est comparé à son renouvellement.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Les questions II.11 et II.14 sur la conduite avec une cargaison explosive restent hors couverture. Les résultats sur le banc d’essai portent sur la réponse linéaire du système mécanique.
 

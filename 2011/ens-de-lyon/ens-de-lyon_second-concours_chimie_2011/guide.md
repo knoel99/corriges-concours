@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux éditions couvrent 56 des 70 rubriques numérotées du PDF officiel. C.3.13 introduit une série de mesures et C.3.14 à C.3.16 en donnent l’exploitation. Les quatorze rubriques hors couverture concernent des étapes du convertissage, de la lixiviation et de la conduite de l’électrolyse, puis des applications des organométalliques. Elles sont indiquées à leur place. Les deux lectures possibles de la constante de l’oxyde cuivreux sont calculées et illustrées en C.3.1 à C.3.5. Aucun rapport de jury propre à cette épreuve ne figure dans les sources disponibles.
 

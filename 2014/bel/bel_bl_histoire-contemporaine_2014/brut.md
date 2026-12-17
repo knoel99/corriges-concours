@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra ultrafast
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · ultrafast | 04/12/2026 | — |
 
 Le 4 septembre 1958, Charles de Gaulle présente le projet de Constitution aux Français depuis la place de la République à Paris. Le lieu fournit à la scène son monument, la date rappelle la proclamation républicaine de 1870, et la parole revient à un homme que son rôle dans la France libre a déjà rendu familier. La statue allégorique, la mémoire d'une révolution et la voix d'un chef de gouvernement donnent ainsi corps à la même République. Elles ne disent pourtant pas tout à fait la même chose de l'autorité qui lui convient. Incarner la République, c'est rendre sensible une forme de souveraineté dont nul individu n'est propriétaire. Qui peut le faire, pour quels publics et avec quelle autorité, dans une France dont le régime change, dont l'empire s'étend puis se défait et dont le corps électoral s'élargit ? De la conquête républicaine des années 1870 à la parole présidentielle des années 1990, l'incarnation passe de la défiance envers le pouvoir personnel à sa légitimation électorale, tout en restant l'affaire des communes, des citoyens et de ceux qui aspirent à le devenir.
 

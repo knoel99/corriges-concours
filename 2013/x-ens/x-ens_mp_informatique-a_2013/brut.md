@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Logique temporelle.** Le langage de programmation choisi est OCaml. Les positions d’un mot sont numérotées à partir de zéro. Les formules sont évaluées sur des mots finis non vides ; une lecture hors du mot renvoie faux.
 

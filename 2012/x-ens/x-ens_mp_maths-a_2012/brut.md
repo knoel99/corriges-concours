@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Représentations de l’algèbre de Lie de SU(2).** Les deux premières parties étudient les matrices antihermitiennes de trace nulle et leur exponentielle. La dernière détermine comment les crochets imposent les valeurs propres le long d’une chaîne.
 

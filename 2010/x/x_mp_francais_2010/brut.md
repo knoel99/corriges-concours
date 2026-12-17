@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment l’argent réduit-il la distance qui sépare le sujet de ce qu’il désire, et jusqu’où la mesure commune qui rend ce rapprochement possible peut-elle transformer le désir et son objet ?
 

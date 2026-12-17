@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Image numérique d’une matrice.** Le produit hermitien est linéaire dans sa première variable. L’ellipse en dimension deux sert ensuite à démontrer la convexité en dimension quelconque par compression sur un plan. L’archive institutionnelle ne rattache pas de rapport à cet écrit.
 

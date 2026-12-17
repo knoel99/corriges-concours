@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Sous-groupes finis de $\operatorname{GL}_2(\mathbb C)$.** On note $N=|G|$. La preuve construit d’abord les projecteurs sur les invariants, puis sépare les groupes commutatifs de ceux qui échangent deux droites propres.
 

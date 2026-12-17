@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Sur quelques questions de calcul différentiel.** Les extrémums sont cherchés successivement sur la sphère et sur le groupe spécial linéaire. Le dernier calcul utilise la conjugaison pour exprimer la différentielle de l’exponentielle matricielle.
 

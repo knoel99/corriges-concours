@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les trois exercices portent sur les statistiques judiciaires, les aires sous une famille de courbes et les probabilités dans la fabrication de savons. Le dernier calcul distingue les moments de la durée de ceux de son logarithme.
 

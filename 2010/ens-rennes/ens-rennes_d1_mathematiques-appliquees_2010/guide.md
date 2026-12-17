@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les neuf exercices couvrent des statistiques descriptives, deux modèles de tirage, une fonction de demande, une loi de Pareto, deux intégrales et une récurrence. Les hypothèses requises par les données de crédit et les restrictions du dernier exercice sont explicitées.
 

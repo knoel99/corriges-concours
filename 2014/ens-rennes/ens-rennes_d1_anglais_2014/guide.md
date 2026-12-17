@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Couverture partielle.** Le rapport décrit une adaptation de 199 mots hors titre et en cite des fragments. Les traductions ci-dessous portent sur des passages repérés en croisant ces indices avec l’article de Ben Crair. Les intertitres sont rédactionnels. Le feuillet adapté et la délimitation complète de ses sept unités manquent. La question de rédaction figure à la page 3.
 

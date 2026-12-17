@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Langage choisi.** Python, autorisé par le sujet. Les exemples exécutables utilisent le groupe multiplicatif à seize éléments pour $p=17$. Les preuves combinatoires et les coûts utilisent le premier fixé $p$ du sujet, avec un produit de résidus compté pour une opération.
 

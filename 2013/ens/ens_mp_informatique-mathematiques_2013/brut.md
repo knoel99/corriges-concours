@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Quelques exemples de calculs d’entropie de langages.** Tous les logarithmes sont en base 2. Les chemins de longueur zéro sont codés par leur sommet, tandis que les langages de facteurs contiennent le mot vide. Les cinq parties suivent la numérotation du sujet original.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les cinq exercices portent sur une agence de voyage, deux protocoles d’urnes, une courbe à asymptote oblique et un modèle normal. Les 372 voyages détaillés sont distingués des 425 annoncés dans le premier tableau.
 

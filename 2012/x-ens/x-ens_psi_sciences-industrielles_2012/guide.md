@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Chariot élévateur à bateaux.** Les 40 questions conservent leur numérotation dans le cahier CX2614. La figure 25 et la dernière feuille-réponse donnent des temps de parcours incompatibles. Les deux lectures sont détaillées aux questions III.8 à III.11.
 

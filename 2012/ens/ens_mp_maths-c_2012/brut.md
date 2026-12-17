@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Nombres de Pisot.** Les déterminants de Hankel détectent les séries rationnelles. Appliqués aux entiers les plus proches de puissances géométriques, ils relient l’arithmétique de ces puissances aux produits de cosinus.
 

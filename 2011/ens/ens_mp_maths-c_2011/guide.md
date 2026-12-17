@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Diffusion sur des ensembles finis.** Le produit scalaire et la norme de variation totale comprennent le facteur $1/N$. Le vecteur constant $\pi$ vaut 1 en chaque état, et les densités étudiées ont moyenne 1.
 

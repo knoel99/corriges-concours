@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Asservissement d’un actionneur magnétique bistable.** Le cahier CX2612 confronte une loi d’effort mesurée à un modèle dipolaire, stabilise la position médiane puis étudie l’échauffement du bobinage. Les tensions sont orientées selon les figures 5 et 6. Les gains de capteur utilisés pour le réglage sont exprimés en valeur absolue.
 

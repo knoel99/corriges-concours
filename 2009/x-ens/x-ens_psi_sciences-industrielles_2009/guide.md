@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Projet astronomique Darwin.** Le cahier CX9614 étudie une plate-forme de Stewart entre un télescope et les poutres de la station. Les mouvements lents doivent orienter l’instrument. Les vibrations rapides doivent être filtrées pour préserver la mesure interférométrique.
 

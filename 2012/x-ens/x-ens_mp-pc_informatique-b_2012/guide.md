@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Langage choisi : Python. Les arguments et indices renvoyés suivent la numérotation du sujet à partir de 1. Les listes sont stockées sans case fictive. Les fonctions de la partie II peuvent modifier leur liste, les fonctions géométriques préservent l’ordre des points.
 

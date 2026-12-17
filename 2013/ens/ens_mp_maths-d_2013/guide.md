@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Polynômes hyperboliques.** On note $\lambda_1(x;a)\le\cdots\le\lambda_d(x;a)$ les racines comptées avec leurs multiplicités, et $C(p;a)$ la région où elles sont toutes positives. Les parties V et VI nécessitent la normalisation du signe de $p$ expliquée en 20.b.
 

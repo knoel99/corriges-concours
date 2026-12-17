@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les quatre exercices portent sur le dénombrement des conseils, les lois de retard, les salaires et la famille de fonctions $x^n(\ln x-1)$. Les valeurs demandées sous forme irréductible et les arrondis annuels sont distingués.
 

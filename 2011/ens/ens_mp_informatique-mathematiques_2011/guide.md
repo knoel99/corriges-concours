@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Autour des codes correcteurs.** Le cahier ULC comporte trente questions. On suit la convention $\deg 0=-\infty$. Le rayon de correction est entier. Pour la dernière partie, le domaine des indices de trois identités de la question 4.1 est précisé et les extensions impossibles sont examinées.
 

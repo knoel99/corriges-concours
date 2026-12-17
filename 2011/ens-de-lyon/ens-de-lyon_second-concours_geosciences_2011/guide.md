@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les deux parties A et B sont traitées. Les sous-titres décomposent les deux consignes du sujet. La synthèse s’appuie sur les documents 2 à 7, avec les trois coupes interprétatives demandées. Le rapport joint contient un volet écrit et un volet oral, seul le volet écrit sert ici de référence.
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Valeurs d’adhérence sur le cercle de convergence.** Les moyennes de Cesàro identifient un centre. Le théorème de Kronecker décrit ensuite les phases accessibles aux sommes partielles et détermine la forme de leur ensemble d’adhérence.
 

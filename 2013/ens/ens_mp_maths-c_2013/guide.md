@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Rotations et théorème H de Boltzmann.** La collision du sujet fait tourner un couple de vitesses dans le plan. On caractérise les produits invariants, on construit une solution locale et on détermine les cas d’égalité dans la dissipation de l’entropie.
 

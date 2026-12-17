@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le sujet traite d’abord de la dilatation d’une fonction puis des moments de produits de convolution. Le rapport de jury demande notamment de justifier les échanges de sommes en question 5 et le contrôle des queues en question 12.a.
 

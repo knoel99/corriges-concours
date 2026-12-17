@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 52 des 68 questions. Les parties A à C et D.1 sont couvertes. En D.2 et D.3 sont traitées les lectures indépendantes D.2.1, D.2.4, D.3.2, D.3.3 et D.3.5 (familles, groupes protecteurs, infrarouge, oxydation et nomenclature). Les autres questions sur la réalisation de la synthèse sont hors couverture. Le rapport du jury décrit les thèmes et les exigences de rigueur. Les valeurs usuelles de pKa et de pKe employées au dosage sont précisées dans les réponses.
 

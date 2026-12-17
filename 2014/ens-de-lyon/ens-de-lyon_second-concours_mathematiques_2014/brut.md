@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Sommes de Cesàro et d’Abel.** Pour une série de terme général $a_n$, on note $s_n$ la somme de $a_0$ à $a_n$, et $\sigma_n$ la moyenne de $s_0$ à $s_{n-1}$. Ces indices interviennent dans les formules de décalage et de produit.
 

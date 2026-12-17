@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 19 questions et les 16 documents de l’original sont traités. Les reports des figures 7 et 11 sont fournis sous forme de coupes interprétatives. Les limites de réaction et les lectures cartographiques sont approximatives. L’archive officielle de 2010 ne rattache pas de rapport écrit à cette épreuve.
 
