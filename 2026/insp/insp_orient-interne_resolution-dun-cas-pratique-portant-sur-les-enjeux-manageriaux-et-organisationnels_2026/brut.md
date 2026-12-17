@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d173329681b0a700b34164d0430b7e79bd2ea03b#diff-f2fcdc10a2c49fde9fd08df953d970d55ee5e025bf8df86e77f04fc43288a01c) |
 
 **Problématique** : comment donner aux collectivités et aux porteurs de projets un interlocuteur de l’État capable de faire aboutir une coopération, sans se substituer aux partenaires étrangers ni aux autorités qui décident des financements européens ?
 
