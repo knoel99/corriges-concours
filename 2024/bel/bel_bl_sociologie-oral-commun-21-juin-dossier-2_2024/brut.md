@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/77142c6e164665430d9f2727062cb457b4803911#diff-1e661ea692a4297891aa09f25c0a3d73470224c3faeb4354ff7d7951277674bb) |
 
 **Problématique** : Comment l’organisation des temps sociaux et les inégalités de conditions de vie façonnent-elles les horaires, la durée et la qualité du sommeil en France ?
 
