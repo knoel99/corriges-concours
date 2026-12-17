@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition du second concours, d’une durée de trois heures, comporte deux problèmes. Le premier mène de l’intégrale de Dirichlet aux intégrales de Borwein. Le second caractérise les sous-algèbres nilpotentes de dimension maximale. Les identifiants reprennent chaque problème et ses parties. [Sujet officiel](https://banques-ecoles.fr/cms/wp-content/uploads/2021/07/2c2021_math_v2.pdf) · [Rapport du jury](https://banques-ecoles.fr/cms/wp-content/uploads/2021/08/21_2CC_rap_eMath.pdf)
 
