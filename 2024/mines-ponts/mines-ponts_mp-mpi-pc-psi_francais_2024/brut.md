@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/24dc842c8a959046ef592bbde21faf70e9829db5#diff-f70c82d64f284872741a255dd6bc35b7f0b6f542db8cf93c1bd0d8eb4f4920e0) |
 
 **Problématique** : La véracité est-elle le premier de nos devoirs parce qu’elle rend les pensées transparentes, ou parce qu’elle permet à des êtres qui ne se connaissent jamais entièrement de juger ensemble d’un monde commun ?
 
