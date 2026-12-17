@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/51d2ceba8b19699e5c46094e0c325e27d36569c1#diff-d4ed4d8fe0c02eb75a03d5c94febf2281893b2261d7a7603412b9254a6e01555) |
 
 ## Présentation du sujet
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Flux d’azote et dynamique de la lithosphère océanique* · Épreuves de biologie et de géologie. Sur les 39 questions et sous-questions, 36 sont traitées, B10 est partielle et B3 et B9 sont hors couverture. Les figures reconstituent les résultats sur des tracés originaux.
 

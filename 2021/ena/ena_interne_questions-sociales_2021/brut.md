@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/525c1d7a958b35f0909cb7342d09f413c84ba930#diff-c0e3be957f55da61b8d4f1801ca369b3573aa69ac580cde430a971f6fee59a91) |
 
 **Problématique** : Comment préserver la possibilité de quitter un CDI d’un commun accord lorsque les deux signataires n’ont pas le même pouvoir de négociation et qu’un tiers, l’assurance chômage, supporte une partie du coût de leur décision ?
 

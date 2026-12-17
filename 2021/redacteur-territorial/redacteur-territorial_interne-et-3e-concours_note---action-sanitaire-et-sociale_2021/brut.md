@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille Claude) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
+| Révision (tour 1) | modèle exact non renseigné (famille Claude) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 **Problématique** : Comment le CCAS peut-il, dans le cadre de ses missions, relayer et compléter au plus près des habitants des dispositifs nationaux d'inclusion bancaire nombreux mais encore imparfaits ?
 

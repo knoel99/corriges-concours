@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3ed394aa623bc98fbbaa6e36cde01c3b869dd6b6#diff-7e588d024d201dd3aa1d34b72bb72478b05f2d45900c015ff3e20d802b3eddcf) |
 
 **Problématique** — Comment Bounine fait-il sentir, jusque dans le premier tutoiement des amants, la fragilité d’une entente qui semble se passer de mots ?
 

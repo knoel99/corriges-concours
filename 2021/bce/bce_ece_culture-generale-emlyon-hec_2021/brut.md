@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b3db456a8fd4f01f401ad6232fe6a19bae75e4b2#diff-4ba3b0476d52af3e2667484e3aa1c55a6e923d3c1fa62beb421a44154d2787f7) |
 
 **Problématique** : Comment l’homme peut-il dire l’animal avec justesse si la parole lui sert précisément à s’en distinguer ?
 

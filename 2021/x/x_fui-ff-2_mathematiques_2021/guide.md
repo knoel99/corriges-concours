@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve de printemps du concours 2021 dure trois heures. Le premier problème calcule les multiplicités des valeurs propres de la transformée discrète pour une taille impaire. Les deux suivants établissent une inversion de Fourier puis une limite gaussienne pour des variables de Bernoulli. [Sujet officiel](https://www.polytechnique.edu/admission-cycle-ingenieur/sites/admission/files/content/2021%20FUI-FF%20Session%202%20SUJET%20DE%20MATHS_0.pdf)
 

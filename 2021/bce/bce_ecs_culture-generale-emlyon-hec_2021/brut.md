@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/34762617d69b68ff3c5502db868bf3f76354b028#diff-2f0961fec340166e25d38f531402ee9083f2949c6ca08aacf51f6412eb7509c4) |
 
 **Problématique** : Comment nos mots, si prompts à dire ce que l’animal est pour nous, peuvent-ils exprimer ce qui importe à l’animal lui-même ?
 

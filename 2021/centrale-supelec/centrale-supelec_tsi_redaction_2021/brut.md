@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b572fa226ca6862d95b567145d058f740c50f4e1#diff-d707439e974f7bc89e58d82a1a2d2cad85734f500e6d7e0bb1ca2bb53a61e88b) |
 
 **Problématique** : Comment trouver dans une vie irréversible de quoi commencer à vivre autrement, et où s’arrête ce pouvoir de reprise ?
 

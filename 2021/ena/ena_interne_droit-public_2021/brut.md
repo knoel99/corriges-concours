@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/6314916f1e4eb00449a6f386ab152d7856aada01#diff-754b65bb6d3e95c997e3fd1f8966974f9d4fb9f87687cb8b1fe9878f7298e097) |
 
 **Problématique** : Comment garantir l’accès des écoliers à une restauration de qualité et ouvrir ses approvisionnements aux producteurs de proximité, sans méconnaître la liberté d’organisation des communes ni l’égalité entre les fournisseurs ?
 

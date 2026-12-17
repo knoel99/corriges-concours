@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/b99d4d208cf3a541721a0b782af3f1875b5d7d7a#diff-8b7c9feffe10d474dc7e868a9d365ec557ca36862c5eecc51a4077ccb2b51375) |
 
 **Problématique** : Comment rendre compte de la vie propre de l’animal par la parole, dont l’homme se prévaut justement pour s’en distinguer ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 99 questions sont traitées. Les expressions du taux effectif et les limites du modèle de fil sont démontrées. Les questions sur le duplex nu sont interprétées dans le cadre physicochimique de l’énoncé. Les deux synthèses sont analysées sur les figures 3 à 8.
 

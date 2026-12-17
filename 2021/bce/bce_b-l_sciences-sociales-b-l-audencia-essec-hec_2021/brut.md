@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/abd98b004fadd782a7d0a54802c9d93956f7639c#diff-6aae66241223d9c7d3cc3aa7982f82bfc760f6676a33363403b4b541a4300f11) |
 
 **Problématique** — Si la promesse de rembourser rend le crédit possible, à quelles conditions peut-il être juste et efficace de délier le débiteur de tout ou partie de son engagement ?
 

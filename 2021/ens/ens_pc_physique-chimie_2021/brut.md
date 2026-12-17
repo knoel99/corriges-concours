@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture partielle.** Les 36 questions de physique sont traitées intégralement. En chimie, 35 questions sont traitées intégralement. C29 explique le rôle du groupe mésylate et C30 la nature acétal du groupe MOM. Les deux mécanismes ciblés de fin de préparation ne sont pas développés.
 

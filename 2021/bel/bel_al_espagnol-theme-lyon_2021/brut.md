@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c4e91e73e8d2211805ab59d8234d99a3715ac362#diff-581240234ab29db84dec73b53fd2a7d12dec7a12b9e157134ad0408b4748dbd4) |
 
 **Problématique** — Comment rendre en espagnol l’ironie d’un récit où les dépenses qui entament la fortune des Évangelista persuadent tout Bordeaux de leur richesse ?
 

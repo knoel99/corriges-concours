@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/bd8efafe518520c1ecb99522603f72a2fd639542#diff-377835861f26c30b70f2e756ecffbb55fae620eca21f7978baac80d2acc46993) |
 
 **Problématique** : Comment distinguer une hausse de prix liée à la réouverture d’une inflation qui s’installerait, et quels signes justifieraient de modifier les politiques monétaire et budgétaire ?
 

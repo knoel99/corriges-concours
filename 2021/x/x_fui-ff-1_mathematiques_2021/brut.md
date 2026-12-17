@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve d’automne du concours 2021 a été composée le 19 octobre 2020, en trois heures. Les trois parties portent sur les polynômes de Bernstein, un théorème taubérien de Hardy et Littlewood et une application aux partitions. [Sujet officiel](https://www.polytechnique.edu/admission-cycle-ingenieur/sites/admission/files/content/2021FUI-FF%20Session%201%20SUJET%20de%20MATHEMATIQUES.pdf)
 

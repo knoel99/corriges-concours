@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Représentation des fonctions booléennes par diagrammes de décision.** La taille compte les sommets de décision et, dans la dernière partie, les sommets de choix non déterministe. Les terminaux ne sont pas comptés. Dans les quatre diagrammes de décision, une arête pointillée vaut 0 et une arête pleine vaut 1.
 

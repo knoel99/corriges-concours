@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/473bfbf5ec2fdd0341b88d636d6cf28d0a8377ff#diff-c06f1c60a96ac73473d35b2c8c82f566732ebd91caf1741d1414e84d2709e3f9) |
 
 **Problématique** : Comment une amitié joyeuse peut-elle rendre espoir à celui qui souffre, si la confiance en la vie est censée être naturelle et risque de nous faire oublier sa peine ?
 

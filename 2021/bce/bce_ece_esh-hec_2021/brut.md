@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c01c5da8764d4614bf0e27bbf980043930376a34#diff-80e8077fd4283063e1f329201a0a379e58a8eaaa16fef7920a81793369d5e63a) |
 
 **Problématique** : Quand peut-on attribuer une création à la destruction qui l’accompagne, et à quelles conditions cette création constitue-t-elle un progrès ?
 
