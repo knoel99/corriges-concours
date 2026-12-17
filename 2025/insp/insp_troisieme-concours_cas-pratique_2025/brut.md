@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c2cb21dafcc5042403318c4f834e8da07dbb7a2f#diff-64f23cedd8cd52121dfae47ab4c689aef2d52aa489e5661cd5fc8627a1fd984c) |
 
 **Direction générale des Finances publiques — Service de la sécurité juridique et du contrôle fiscal (SSJCF)**  
 **Émettrice :** la chargée de mission auprès de la cheffe de service  
