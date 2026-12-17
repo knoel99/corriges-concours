@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition établit le théorème de Perron pour une matrice dont chaque coefficient est strictement positif. Dans la dernière partie, les symboles d’ordre portent toujours sur les coefficients. Le produit avec un vecteur propre à gauche est bilinéaire sur le corps complexe.
 
