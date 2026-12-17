@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Dépouillement d’élections.** Le langage choisi est Python. Le tableau `a` contient des identifiants entiers positifs et sa longueur est le nombre de bulletins exprimés. Une case peut contenir un identifiant supérieur à la taille du tableau.
 
