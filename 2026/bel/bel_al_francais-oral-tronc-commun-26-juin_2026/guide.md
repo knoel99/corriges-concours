@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Le fascicule du vendredi 26 juin contient onze références. Le passage de Britannicus est imprimé deux fois, tout comme celui du Rouge et le Noir et la tirade de Lorenzaccio. Les huit explications suivent l’ordre de première apparition, les trois premières pour le matin et les cinq suivantes pour l’après-midi. Chaque candidat choisit l’un des deux textes de son billet. La feuille collective ne précise pas leur répartition.
 
