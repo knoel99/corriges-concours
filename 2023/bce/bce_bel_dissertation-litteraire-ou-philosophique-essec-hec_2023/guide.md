@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c9422070dc75dd4cfa539762e068e7883bf82a05#diff-bb3d26dd28771bc87e1c8935ad03d15b537929ebb7cb8277e6f1bf4941bae394) |
 
 Épreuve écrite de la Banque commune d’épreuves (BCE), filière littéraire (BEL), session 2023, conçue par l’ESSEC et HEC Paris (code sujet 261). L’épreuve du mardi 2 mai 2023, de 8 h à 12 h, dure **4 heures**. Le candidat traite **l’un des deux sujets au choix** et indique le numéro choisi en tête de sa copie. Aucun document, aucune calculatrice ni aucun autre matériel électronique ne sont autorisés. Il est tenu compte des **qualités de plan et d’exposition** ainsi que de la **correction de la langue**.
 
