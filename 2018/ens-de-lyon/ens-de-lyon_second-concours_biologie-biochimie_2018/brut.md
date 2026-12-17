@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 **Couverture.** Les 35 questions sont traitées à partir des treize figures du sujet. Les fréquences, seuils et amplitudes lus sur les graphiques sont donnés avec leur précision graphique. Les hypothèses sur les descendants sont distinguées des mesures effectuées.
 
