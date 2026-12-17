@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 32 des 35 questions ou sous-questions terminales. Les parties A, B.II et C sont couvertes, ainsi que B.I.2 sur l’orientation aromatique. Les mécanismes et le choix expérimental de catalyseur de B.I.1 et B.I.3.a–b sont hors couverture. Le rapport écrit du jury commun Paris–Lyon confirme les thèmes. La numérotation distingue les lettres a à e lorsqu’elles sont imprimées.
 
