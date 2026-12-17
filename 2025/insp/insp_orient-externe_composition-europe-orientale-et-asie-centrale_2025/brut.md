@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c615406279ff9b0f0dd780cb20c41ed86e93bdca#diff-df5e9e15da4f82473f4e39f70f1843ae78fc0ae8f3d950762c5b350b68c72f7e) |
 
 **Problématique** : À quelles conditions la concurrence des puissances donne-t-elle aux États du Caucase et d’Asie centrale les moyens de choisir leurs débouchés et leurs partenaires de sécurité, plutôt que de passer d’une dépendance à une autre ?
 
