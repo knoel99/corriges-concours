@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 05/12/2026 | — |
 
 Le thème, la compréhension et l’essai valent respectivement 6, 6 et 8 points. Le sujet et le rapport divergent sur la publication du texte de Tonet. La référence imprimée sur le sujet est retenue ici. Durée totale, deux heures.
 
