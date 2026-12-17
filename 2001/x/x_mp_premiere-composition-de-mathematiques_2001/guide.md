@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Une même équation différentielle apparaît sous forme de série entière puis comme équation radiale sur le demi-plan de Poincaré. Les puissances de nombres positifs utilisent le logarithme réel, même lorsque le paramètre est complexe.
 
