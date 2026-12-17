@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 **Images en gris.** Le langage choisi est Python. La primitive `allouer(H, L, P)` fournit une image neuve. On écrit `M[ligne][colonne]` pour accéder à ses tons, compris entre 0 et P bornes incluses.
 
