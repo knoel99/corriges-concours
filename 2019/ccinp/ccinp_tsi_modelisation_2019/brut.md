@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · Claude Fable 5.2 Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cab4dbd82fa368612289f1b9031f270bbb3849ce#diff-34a9da008f55ed8828ea8a2f2960f564c9f1bc6b76d4ab99699238bc6c606609) |
 
 ## Présentation du sujet
 
