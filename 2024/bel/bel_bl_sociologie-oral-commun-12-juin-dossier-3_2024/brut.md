@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/eea152eed3483c467d7b520c82d80d777300e428#diff-2ca9d42a949d17f4f08f1fef1c966b79cf3d75044cd5fad4f4c4c25c667e31e5) |
 
 **Problématique** : Comment la maîtrise accrue de la fécondité a-t-elle transformé le recours à l’IVG en France, et pourquoi celui-ci demeure-t-il fréquent, socialement différencié et soumis à des jugements ?
 
