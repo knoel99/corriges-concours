@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/7f38f84bfe87847dc66a99cd779a1965fa0e72a3#diff-919707a83027e5f812b29c83b71600148b3745b856a4224c81c7872198929c4f) |
 
 **Problématique** — Comment solliciter un entretien avec le directeur du département Europe du ministère chinois des Affaires étrangères et y proposer des suites concrètes à la visite d’État du 3 au 5 décembre 2025 ?
 
