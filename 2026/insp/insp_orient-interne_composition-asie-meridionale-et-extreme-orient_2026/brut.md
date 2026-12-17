@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Max · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | max · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cb6aad0719483056d454cda5f2de4a67f070d220#diff-54803b91bd32d5f5d1e99f1153286355596522b5373b2bde19535c3292ed1d26) |
 
 **Problématique** : Jusqu’où les États d’Asie ont-ils transformé leur expérience des catastrophes en une protection durable, y compris pour les populations les plus exposées au changement climatique ?
 
