@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d59d80f2e7e8e173efd6ba899ce84b2d472cf92f#diff-29dea98a7d8dbce37dcf59e20043bbb8cfae82f15b91f7e0239132749b13f486) |
 
 **Problématique** : Pourquoi le recul de la propriété publique et l’ouverture des marchés ont-ils si inégalement coïncidé en Europe et aux États-Unis depuis les années 1970, et à quelles conditions ces réformes ont-elles réduit le pouvoir des entreprises en place ?
 
