@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’épreuve établit la séparation des zéros et compte ceux de la solution de Sturm–Liouville normalisée à gauche. Le rapport attire l’attention sur la compacité, les choix uniformes de voisinages et le saut du compteur à une valeur propre.
 
