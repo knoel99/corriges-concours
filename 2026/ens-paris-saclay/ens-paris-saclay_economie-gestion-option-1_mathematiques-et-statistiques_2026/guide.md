@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Les trois problèmes sont indépendants. En algèbre, cherchez les plans engendrés par un vecteur et son image. En analyse, traitez séparément le raccord en zéro. En statistique, repérez le changement de plan d’enquête entre les questions 4 et 5.
 
