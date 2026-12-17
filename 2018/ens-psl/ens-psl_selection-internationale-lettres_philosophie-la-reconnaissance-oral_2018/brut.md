@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment la reconnaissance peut-elle faire droit à une réalité qui précède notre jugement, si elle contribue, lorsqu’elle porte sur une personne, à déterminer la place que celle-ci peut occuper parmi les autres ?
 
