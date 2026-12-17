@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/ad377721cfd292890de19bbad6f650174e8c862c#diff-8269719c03de069245fb8ecfef6ad1918fc4b4ad1158d297992ad214202c2b6b) |
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/02b3e09a33eaf9dee31fa86781d8756d891454eb#diff-8269719c03de069245fb8ecfef6ad1918fc4b4ad1158d297992ad214202c2b6b) |
+| Révision | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/02b3e09a33eaf9dee31fa86781d8756d891454eb#diff-8269719c03de069245fb8ecfef6ad1918fc4b4ad1158d297992ad214202c2b6b) |
 
 **Problématique** — Comment des habitants inégalement dotés peuvent-ils maintenir ou recomposer leurs liens avec ces campagnes lorsque les ressources et les activités qui les font vivre se déploient sur plusieurs lieux ?
 
