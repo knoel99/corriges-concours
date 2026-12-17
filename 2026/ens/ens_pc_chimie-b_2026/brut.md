@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c974b6364c482426d8bd274af32697c4efb29930#diff-a5c39f0b4bf847b840af8b79b1cdf5d1508258cfbae467c91ae1851d9928bce9) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/19309671aadec882d1ec9d31d724a8e8f825af6b#diff-a5c39f0b4bf847b840af8b79b1cdf5d1508258cfbae467c91ae1851d9928bce9) |
 
 **Couverture.** Les 78 questions sont traitées. En Q71, les deux étapes électroniques expliquent la méthylation de l’acide et l’identité du gaz libéré.
 
