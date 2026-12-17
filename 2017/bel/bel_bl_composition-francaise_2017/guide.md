@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille cite Simone de Beauvoir, Tout compte fait (1972), Folio, p. 212, sur la liberté du lecteur et le seuil où les valeurs admises par un auteur empêchent la lecture. Elle demande comment ce point de vue « éclaire votre propre conception du rapport à la littérature ».
 

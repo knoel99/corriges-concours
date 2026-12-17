@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment les réfugiés arméniens font-ils reconnaître leur identité dans la France des années 1920, et pourquoi cette reconnaissance prend-elle la forme d’une épreuve dans le souvenir de Verneuil ?
 

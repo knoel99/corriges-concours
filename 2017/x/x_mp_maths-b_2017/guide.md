@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet relie l’entropie relative, la variance et la concentration d’une mesure sur la droite. Le rapport insiste sur les justifications d’intégrabilité et sur la constante exacte dans 7c. Les arguments de domination ci-dessous précisent pour quelle mesure ils sont valables.
 

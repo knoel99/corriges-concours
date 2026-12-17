@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment les institutions de la colonisation ont-elles transformé la conquête de l’Afrique en un ordre de gouvernement, et comment leur réappropriation et leur contestation par les Africains ont-elles contribué à redistribuer la souveraineté jusqu’en 1962 ?
 

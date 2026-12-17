@@ -2,13 +2,12 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Lecture du rapport du jury** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Autocontrôle** · GPT-6.2 Astra Ultra · vitesse non renseignée
-
-**Révision (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Lecture du rapport du jury | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Autocontrôle | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
+| Révision (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c6893a8037e97890b453546aefe3628bd6c29358#diff-73215f43fdee3a581c61bcf8f8869999ec313086937996e4cff66971a9a9399f) |
 
 Le sujet demande de commenter la proposition de Jean-Luc Mattéoli sur l’existence et l’action de l’objet vrai, jusque dans son immobilité. L’épreuve dure six heures.
 

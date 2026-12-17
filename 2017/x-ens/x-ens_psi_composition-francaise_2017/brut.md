@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | ultra · standard | non renseignée | — |
 
 **Problématique** : Si l’on peut consentir à sa servitude et conserver sous un maître une liberté secrète, à quoi reconnaît-on une autorité qui laisse libre dans l’acte même d’obéir ?
 

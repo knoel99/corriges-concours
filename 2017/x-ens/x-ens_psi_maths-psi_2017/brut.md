@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La composition CX7611 relie une décomposition euclidienne et un problème spectral aux polynômes de Legendre. La question 14 confond deux espaces orthogonaux de dimensions différentes. On garde la formulation exacte dans l’espace image pour poursuivre les parties II et III.
 

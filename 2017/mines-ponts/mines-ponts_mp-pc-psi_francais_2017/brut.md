@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/d8d32c2f0fe7692e308565134b1a447ebb450e24#diff-56bc2ba0ebb0a616310e2b95cd2f5a7935294137528356ea6e497ad6f5c06433) |
 
 **Problématique** : Dans quelle mesure les trois œuvres montrent-elles que le pouvoir se conserve moins par la contrainte ou la persuasion que par l’art de mettre la liberté d’autrui à son service — et quelle ressource cette liberté garde-t-elle contre une telle emprise ?
 

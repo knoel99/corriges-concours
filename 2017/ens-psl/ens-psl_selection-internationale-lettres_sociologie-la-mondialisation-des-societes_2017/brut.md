@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’extension des interdépendances à l’échelle mondiale transforme-t-elle l’organisation des sociétés alors que les pratiques, les ressources et les droits se recomposent différemment selon les lieux et les groupes ?
 

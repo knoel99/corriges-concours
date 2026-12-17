@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | ultra · standard | non renseignée | — |
 
 **Problématique** : Comment l’aménagement de Cergy-Pontoise et son insertion dans les réseaux franciliens recomposent-ils l’organisation de la vallée de l’Oise autour de Pontoise et de Saint-Ouen-l’Aumône ?
 

@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment la politique budgétaire peut-elle résorber les déséquilibres hérités des crises sans compromettre la capacité des États à se financer, alors qu’un assainissement trop rapide peut lui-même affaiblir l’activité et aggraver le poids de la dette ?
 

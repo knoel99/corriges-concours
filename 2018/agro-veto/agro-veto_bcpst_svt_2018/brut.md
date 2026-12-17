@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · famille GPT-6 · effort non renseigné · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 *Sélection post-accouplement chez les drosophiles et géologie de l’océan Atlantique* · A–0118. Les 15 questions de biologie et les 15 questions numérotées de géologie sont abordées. Les légendes de B4 et le schéma de G4.3 sont fournis sur des supports distincts du fac-similé.
 

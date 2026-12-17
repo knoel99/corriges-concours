@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet commun aux quatre ENS démontre les critères d’équirépartition jusqu’au théorème de Weyl et à une estimation quantitative. La convergence uniforme pour toute fonction continue de la partie II concerne les moyennes de Fejér. Le rapport attire l’attention sur cette distinction et sur l’ordre des limites de van der Corput.
 

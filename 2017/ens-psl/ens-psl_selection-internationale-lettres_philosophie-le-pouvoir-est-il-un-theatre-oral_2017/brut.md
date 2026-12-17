@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelle mesure le pouvoir politique doit-il son efficacité à la manière dont il se donne à voir, et à quelles conditions cette représentation donne-t-elle au public une prise sur les décisions ?
 

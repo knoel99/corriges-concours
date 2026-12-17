@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · Famille GPT-6 (déclinaison, effort et vitesse non renseignés).
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 06/12/2026 | — |
 
 Épreuve de deux heures. Le thème et la compréhension valent six points chacun, l’expression huit points. Les trois réponses se rédigent en allemand. Édition fondée sur le sujet. Le registre ne recense pas de rapport de jury pour cette épreuve.
 

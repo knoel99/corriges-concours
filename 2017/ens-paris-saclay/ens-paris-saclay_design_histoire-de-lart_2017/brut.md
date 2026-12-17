@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Dans quelle mesure la nouveauté des formes, que l’Exposition de 1925 donne à voir, explique-t-elle les modernités du design entre 1890 et 1939, dès lors qu’on examine aussi la fabrication, les usages et la diffusion des objets ?
 

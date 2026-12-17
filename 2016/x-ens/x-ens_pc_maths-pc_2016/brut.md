@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 L’épreuve passe de l’entropie sur le simplexe aux lois exponentielles puis à l’optimisation sous contraintes de moments. Les probabilités peuvent s’annuler au bord du simplexe. La stricte positivité des masses d’un maximiseur est donc démontrée avant toute dérivation de leur logarithme.
 

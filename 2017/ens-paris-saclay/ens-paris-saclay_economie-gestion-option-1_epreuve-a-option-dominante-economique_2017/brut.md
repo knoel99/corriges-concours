@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment expliquer que l’ouverture commerciale ait soutenu certaines phases de croissance entre 1919 et 1995, tandis que la protection a pu, selon les cas, favoriser le rattrapage ou amplifier une récession ?
 

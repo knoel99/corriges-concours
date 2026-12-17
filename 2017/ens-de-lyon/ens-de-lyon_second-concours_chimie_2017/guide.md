@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction (tour 1)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction (tour 1) | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Ces éditions traitent 45 des 59 questions numérotées. La chromatographie, les calculs de Faraday et de cristallographie, la portée des fiches de données de sécurité et le passage du pH à l’activité sont corrigés. En C, les structures, la stéréochimie, la nomenclature de l’ester réellement dessiné, le glucose, le rendement cumulé et le principe de l’hydrolyse d’un acétal sont traités. Les questions B20 à B22, C12 à C18 et C20 à C23 restent hors couverture. Le sujet officiel et le rapport de jury ont été consultés.
 

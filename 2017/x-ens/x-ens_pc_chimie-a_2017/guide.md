@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Les 59 questions des deux problèmes sont traitées. Les valeurs tirées des courbes sont données à la précision de lecture. Pour les protons Ha et Ha′ de la question 2.2.5, les constantes fournies identifient la paire de doublets sans en fixer l’ordre.
 

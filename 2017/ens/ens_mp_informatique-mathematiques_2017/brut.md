@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 Un carré est la juxtaposition de deux copies d’un même mot non vide. Les indices des lettres commencent à 0. La notation $m[a:b]$ représente les lettres d’indices $a$ à $b-1$. Les fonctions Caml s’appuient sur les primitives de tableaux données par le sujet.
 

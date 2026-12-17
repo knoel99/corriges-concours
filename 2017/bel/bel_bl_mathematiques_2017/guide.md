@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le fascicule commun aux ENS Ulm, Lyon, Paris-Saclay, à l’ENSAE et à l’ENSAI donne la couverture en page 3 et les six pages de questions en pages 4 à 9.
 
