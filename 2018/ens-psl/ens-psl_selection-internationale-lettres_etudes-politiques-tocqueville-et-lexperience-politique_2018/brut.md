@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Sol Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Sol | max · standard | non renseignée | — |
 
 **Problématique** : Comment l’exercice des droits forme-t-il les citoyens dont la république démocratique a besoin pour durer, et à quelles conditions cette éducation politique peut-elle soutenir leur liberté de jugement ?
 
