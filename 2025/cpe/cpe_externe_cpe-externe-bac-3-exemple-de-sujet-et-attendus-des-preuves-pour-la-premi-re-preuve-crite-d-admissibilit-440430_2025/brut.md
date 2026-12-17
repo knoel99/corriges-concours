@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.3 Astra Max standard
-
-**Révision** · GPT-6.2 Sol Ultra standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.3 Astra | max · standard | non renseignée | — |
+| Révision | GPT-6.2 Sol | ultra · standard | 15/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/51e878ef398ab6e137643e7c635231c1732f6408#diff-51116ad9c629d709ab0f64d54b4f66ea9e70e816ff8628618526ed2d01ec82c8) |
 
 **Problématique** : Comment le bien-être à l’école peut-il soutenir l’engagement de tous les élèves dans les apprentissages, y compris de ceux qui ont besoin de premières réussites pour prendre confiance ?
 
