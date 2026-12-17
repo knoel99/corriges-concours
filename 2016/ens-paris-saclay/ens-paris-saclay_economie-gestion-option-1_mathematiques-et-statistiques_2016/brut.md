@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 Le sujet C1692 comporte trois problèmes indépendants. La notation des probabilités avec une barre oblique dans le fascicule est transcrite par une barre conditionnelle. Le graphique demandé en III.4 superpose les deux familles de paramètres admissibles.
 
