@@ -2,7 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | — |
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 02/12/2026 | — |
 
 Session historiques · Commission 1, rangs 36 à 46.
 
