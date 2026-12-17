@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée · 25 novembre 2026
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 L’épreuve porte sur la modélisation physique et la commande d’un banc de rééducation musculaire. Les lectures de courbes et de dimensions non cotées sont données comme des estimations. Les couples de freinage des questions 15 à 28 sont exprimés en module.
 
