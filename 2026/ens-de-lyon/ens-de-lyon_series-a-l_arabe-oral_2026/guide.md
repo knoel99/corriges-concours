@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | — |
 
 La série Langues vivantes a proposé une explication littéraire et une analyse de presse en LV1. Dans l’édition du programme, le passage d’Édouard al-Kharrat occupe les pages 101 et 102. Dans le fac-similé des éditions Dār al-Ādāb consulté ici, les mêmes bornes vont des pages imprimées 108 à 110. Le second document est un article d’Al-Mawqaʿ Post du 9 mai 2020 sur les conséquences du projet Neom pour des habitants de la région de Tabouk. Les limites du passage de presse remis aux candidats ne sont pas précisées.
 
