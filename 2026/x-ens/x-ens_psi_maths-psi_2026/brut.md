@@ -2,11 +2,11 @@
 
 *Corrigé rédigé par IA, non officiel.*
 
-**Rédaction** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 1)** · modèle exact non renseigné (famille GPT-6) · effort non renseigné · vitesse non renseignée
-
-**Révision (tour 2)** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | non renseignée | — |
+| Révision | modèle exact non renseigné (famille GPT-6) | effort non renseigné · vitesse non renseignée | 22/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/2dbcddf044061d7621670f12e47ce8da3ff7a8f6#diff-6154ace0fb37321713fbd3ea906d5d67f7932951cf0c2c44a577259784fbb537) |
+| Révision (tour 2) | GPT-6.2 Astra | ultra · vitesse non renseignée | 24/11/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/3bfae6cf0a23d63e1dfb09e78af4fcf6d2bd928d#diff-6154ace0fb37321713fbd3ea906d5d67f7932951cf0c2c44a577259784fbb537) |
 
 On note $S(f)=\{x:\nabla f(x)=0\}$. Les majuscules $X,B,\dots$ représentent des colonnes, et $M^{\mathsf T}$ désigne la transposée. Le produit scalaire et la norme sont euclidiens.
 
