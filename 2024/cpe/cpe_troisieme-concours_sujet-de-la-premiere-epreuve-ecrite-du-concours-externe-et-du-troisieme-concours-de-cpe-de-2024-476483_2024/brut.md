@@ -2,9 +2,10 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · mistral-large-4 High · vitesse non renseignée
-
-**Révision** · GPT-6.3 Astra Max standard
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | GPT-6.3 Astra | max · standard | 12/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/5cae6e50172617b4d076317ec76dfe9f741fef6b#diff-87124df864453dc2d7d3c4577ee516c9ba49e4bc490b4678e1fa837e90efc396) |
 
 **Problématique** : l'éducation à la citoyenneté ne se décrète pas : quelles conditions juridiques, organisationnelles, pédagogiques et éthiques font de l'action collective menée au sein de l'EPLE, tout au long du parcours des élèves, une véritable formation de citoyens, et non un simple discours sur les valeurs de la République ?
 
