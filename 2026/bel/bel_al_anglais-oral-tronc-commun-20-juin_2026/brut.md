@@ -2,7 +2,9 @@
 
 *Corrigé rédigé par IA, non officiel. Signalez toute erreur.*
 
-**Rédaction** · GPT-6.2 Astra Ultra · vitesse non renseignée
+| Rôle | Modèle | Réglages | Date | Modifications |
+|:--|:--|:--|:--|:--|
+| Rédaction | GPT-6.2 Astra | ultra · vitesse non renseignée | 25/11/2026 | — |
 
 La feuille officielle indique douze titres. Les deux poèmes d’Eliot et de Larkin sont expliqués sur toute leur longueur publiée. La nouvelle de Poe est disponible dans l’édition de 1838. Le commentaire de préparation mobilise plusieurs passages de la nouvelle, mais la sélection exacte du jury est inconnue. Pour les neuf autres œuvres, l’ENS donne le titre sans délimiter l’extrait.
 
