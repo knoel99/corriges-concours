@@ -38,8 +38,8 @@ Elle est donnée par $27k^2=(2h-1)(5-h)^2$ avec $h\ge1/2$. Posons $B(h)=|5-h|\sq
 
 | Position de $H$ | Intersections avec la parabole |
 |---|---|
-| $1/2<h<5$ et $|k|<B(h)$, intérieur de la boucle | Aucune réelle, quatre non réelles comptées avec multiplicité. |
-| $h>5$ et $|k|<B(h)$, entre les deux branches infinies | Quatre réelles distinctes. |
+| $1/2<h<5$ et $\vert k\vert <B(h)$, intérieur de la boucle | Aucune réelle, quatre non réelles comptées avec multiplicité. |
+| $h>5$ et $\vert k\vert <B(h)$, entre les deux branches infinies | Quatre réelles distinctes. |
 | Tous les autres centres hors frontière | Deux réelles distinctes et deux non réelles. |
 
 Pour justifier ce classement, fixons $h$. Au centre de chaque tranche, $k=0$ et l’équation en $w=t^2$ est $w^2+(4-2h)w+2h-1=0$. Son discriminant vaut $4(h-1)(h-5)$. Si $h<1/2$, les deux racines ont des signes opposés. Pour $1/2<h\le1$, aucune n’est positive, car leur somme est négative et leur produit positif. Pour $1<h<5$, elles ne sont pas réelles. Pour $h>5$, elles sont toutes deux strictement positives. Cela donne respectivement deux, zéro et quatre valeurs réelles de $t$ hors frontière.
