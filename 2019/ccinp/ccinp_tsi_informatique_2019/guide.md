@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tsi_informatique_2019/guide.md) |
 
 ## Présentation du sujet
 
@@ -17,11 +18,11 @@
 - **Partie V (Q14, Q15)** : conversions entier ↔ binaire (`bin2`, `num`).
 - **Partie VI (Q16 à Q20)** : décodage de la trame de 8 pixels cachée dans la photo par les bits de poids faible : `lettre`, `bpf`, analyse de `valeur_delta`, lecture des 7 lettres, reconstruction du code complet.
 
-Notions du programme mobilisées : chaînes et listes Python (slicing, `len`, `in`, `append`, concaténation), programmation dynamique et complexité, arithmétique binaire (`bin`, `% 2`, `&`, `<<`), modèle relationnel (clé primaire, clé étrangère) et SQL (SELECT, WHERE, JOIN, GROUP BY, COUNT, ORDER BY), images avec PIL (`Image.open`, `getpixel`, `size`).
+Notions du programme mobilisées : chaînes et listes Python (slicing, `len`, `in`, `append`, concaténation), programmation dynamique et complexité, arithmétique binaire (`bin`, `//`, `% 2`), modèle relationnel (clé primaire, clé étrangère) et SQL (SELECT, WHERE, JOIN, GROUP BY, COUNT, ORDER BY), images avec PIL (`Image.open`, `getpixel`, `size`).
 
 Questions abordables à ne pas laisser passer : Q1, Q2, Q7, Q8, Q12, Q13, Q14, Q16, Q20. Questions plus techniques : Q3 (matrice à remplir), Q5 (double boucle + effet de bord), Q9 à Q11 (SQL avec jointure, filtre sur masque, agrégat), Q18 (analyse d'intervalle), Q19 (assemblage des fonctions). Gestion du temps : les parties II et VI concentrent la difficulté (environ 1 h 30 à elles deux) ; les parties IV et V sont rapides (environ 20 min) et rapportent des points sûrs.
 
-**Précision sur les figures.** Les figures 1 (photos d'Einstein) et 2 (trame) sont des images du PDF, non reproduites dans le texte extrait du sujet. Aucune question n'en dépend : la figure 2 illustre seulement le placement des 8 blocs décrit en toutes lettres dans la partie V, et les valeurs numériques de l'exemple de la partie VI (image (277, 250), `posi = (30, 20)`, `px = (2, 57, 139)`, `bpf` = '011', `position_bloc(posi, 70, imx, 1)` = (100, 20)) sont données dans le texte. Aucune valeur n'est inventée dans ce corrigé.
+**Figures.** La figure 1 (la même photo sans code, puis avec code) est une illustration. La figure 2 schématise la trame de l'exemple : le pixel de référence, qui porte le site 3, puis les blocs D, A, B, G, E, F, C, deux blocs consécutifs étant séparés de delta. Elle concorde avec les exemples de la partie VI (`num_site` donne 3, `lecture_lettres` donne `'DABGEFC'`).
 
 ## Partie I — Présentation
 
@@ -60,7 +61,11 @@ L'entreprise compte 5 sites ($5 \leq 8$) et au plus 100 employés par site ($100
 
 ## Partie II — Distance de Levenshtein
 
-Rappel de cours : la distance de Levenshtein entre deux chaînes est le nombre minimal d'opérations élémentaires (suppression, insertion, substitution d'un seul caractère, coût 1 chacune) pour passer de l'une à l'autre. Pour la calculer, on remplit une matrice $d$ de taille $(n+1) \times (m+1)$ : $d[i,j]$ est la distance entre les $i$ premiers caractères de chaine1 et les $j$ premiers de chaine2, avec la récurrence $d[i,j] = \min(d[i-1,j]+1,\ d[i,j-1]+1,\ d[i-1,j-1]+c)$ où $c = 0$ si les caractères sont égaux, 1 sinon.
+Rappel de cours : la distance de Levenshtein entre deux chaînes est le nombre minimal d'opérations élémentaires (suppression, insertion, substitution d'un seul caractère, coût 1 chacune) pour passer de l'une à l'autre. Pour la calculer, on remplit une matrice $d$ de taille $(n+1) \times (m+1)$ : $d[i,j]$ est la distance entre les $i$ premiers caractères de chaine1 et les $j$ premiers de chaine2. On a la récurrence
+
+$$d[i,j] = \min(d[i-1,j]+1,\ d[i,j-1]+1,\ d[i-1,j-1]+c)$$
+
+où $c = 0$ si les caractères sont égaux, 1 sinon.
 
 ### Q2
 
@@ -68,7 +73,7 @@ Rappel de cours : la distance de Levenshtein entre deux chaînes est le nombre m
 > Aligner les deux chaînes caractère par caractère : 'Auttame' et 'Automne' ont le même début 'Aut' et la même fin 'e'. Quelles positions diffèrent ?
 
 > [!INDICATION]
-> Une substitution par position differing suffit. Le Document Réponse demande trois séquences : pour chacune, écrire s avant, le nom de la transformation, un code Python par slicing (forme `s = s[:k] + 'x' + s[k+1:]`), et s après.
+> Une substitution par position différente suffit. Le Document Réponse demande trois séquences : pour chacune, écrire s avant, le nom de la transformation, un code Python par slicing (forme `s = s[:k] + 'x' + s[k+1:]`), et s après.
 
 > [!INDICATION]
 > Le coût de la distance est le nombre total d'opérations élémentaires effectuées.
@@ -82,6 +87,8 @@ Les deux chaînes commencent par 'Aut' et finissent par 'e' ; seules les 4e, 5e 
 | 1 | `'Auttame'` | substitution du 4e caractère : 't' → 'o' | `s = s[:3] + 'o' + s[4:]` | `'Autoame'` |
 | 2 | `'Autoame'` | substitution du 5e caractère : 'a' → 'm' | `s = s[:4] + 'm' + s[5:]` | `'Automme'` |
 | 3 | `'Automme'` | substitution du 6e caractère : 'm' → 'n' | `s = s[:5] + 'n' + s[6:]` | `'Automne'` |
+
+Une autre suite de même coût emploie les trois opérations citées par l'énoncé : substitution 't' → 'o' (`s = s[:3] + 'o' + s[4:]`, `'Autoame'`), suppression du 'a' (`s = s[:4] + s[5:]`, `'Autome'`), puis insertion d'un 'n' (`s = s[:5] + 'n' + s[5:]`, `'Automne'`).
 
 Coût : trois opérations élémentaires de coût 1 chacune, donc
 
@@ -163,7 +170,7 @@ La matrice $d$ occupe $(n+1)(m+1)$ entiers : la complexité en mémoire est éga
 
 #### Solution
 
-Un code est « mauvais » s'il existe un autre code de la liste dont la distance de Levenshtein est inférieure ou égale à 3 ; il est alors remplacé en place par le code nul `'0000000'`. La fonction ne retourne rien (NoneType) : elle modifie la liste sur place.
+Un code est « mauvais » s'il existe un autre code de la liste dont la distance de Levenshtein est inférieure ou égale à 3 ; il est alors remplacé en place par le code nul `'0000000'`. La fonction ne retourne rien (NoneType) : elle modifie la liste sur place. (L'introduction de la partie II parle d'une distance « inférieure à la valeur 3 » ; on suit le seuil de la question, « inférieure ou égale ».)
 
 ```python
 def levenshtein(chaine1, chaine2):
@@ -200,12 +207,12 @@ def code_bon_lvs(table_code):
 > Sans la condition `i != j`, tout code serait à distance 0 de lui-même et toute la liste serait remplacée par des codes nuls.
 
 > [!METHODE]
-> Une fonction annoncée `> NoneType` agit par effet de bord : elle modifie son argument et ne retourne rien. Photographier la liste (`codes = list(table_code)`) évite de comparer des codes déjà remplacés.
+> Une fonction annoncée `-> NoneType` agit par effet de bord : elle modifie son argument et ne retourne rien. Photographier la liste (`codes = list(table_code)`) évite de comparer des codes déjà remplacés.
 
 ### Q6
 
 > [!INDICATION]
-> Compter les occurrences du code nul `'0000000'` dans la liste, diviser par la taille de la liste, multiplier par 100, arrondir à l'entier, puis construire la chaîne avec `str(...) + '%'`.
+> Un pourcentage rapporte un effectif à un total : quel effectif compter dans la liste, et quel est le total ? Le résultat est une chaîne contenant un entier : comment passer du quotient à un entier, puis de cet entier à une chaîne ?
 
 #### Solution
 
@@ -230,10 +237,10 @@ Rappel de cours : dans le modèle relationnel, `SELECT ... FROM ... WHERE ...` f
 ### Q7
 
 > [!INDICATION]
-> Les valeurs 1, 2, 4, 8, 16 sont les puissances de 2 : le site numéro $k$ (de 1 à 5) correspond au bit $k-1$. Tester si ce bit est à 1 se fait avec `valeur & (1 << (k-1))`.
+> Les valeurs 1, 2, 4, 8, 16 sont des puissances de 2 : écrire 21 en base 2 et comparer ses chiffres à l'exemple `[1, 3, 5]`. Comment lire le chiffre de rang $k$ d'un entier avec `//` et `%` ?
 
 > [!INDICATION]
-> Quelles valeurs sont « incorrectes » ? Toute valeur négative ou supérieure à 31 (= 1+2+4+8+16), puisqu seuls 5 bits sont possibles : retourner alors une liste vide.
+> Quelles valeurs sont « incorrectes » ? Chercher la plus grande valeur que peut prendre le champ avec cinq sites. Pour le résultat dans ce cas, confronter le texte de l'énoncé à l'exemple `liste_site(50)` et à la signature.
 
 #### Solution
 
@@ -243,20 +250,20 @@ def liste_site(valeur):
         return []
     sites = []
     for k in range(5):
-        if valeur & (1 << k):        # test du k-ième bit
+        if (valeur // 2**k) % 2 == 1:    # chiffre de rang k en base 2
             sites.append(k + 1)
     return sites
 ```
 
-Vérifications : `liste_site(21)` → 21 = 16 + 4 + 1 → `[1, 3, 5]` ; `liste_site(50)` → 50 > 31 → `[]` (l'énoncé parle de « chaîne vide » mais l'exemple et la signature `> list` montrent une liste vide : on retourne `[]`).
+Vérifications : `liste_site(21)` → 21 = 16 + 4 + 1 → `[1, 3, 5]` ; `liste_site(50)` → 50 > 31 → `[]` (l'énoncé parle de « chaîne vide » mais l'exemple et la signature `liste_site(int) -> list` montrent une liste vide : on retourne `[]`).
 
 > [!METHODE]
-> Décoder un masque binaire : pour chaque bit $k$, `valeur & (1 << k)` vaut 0 ou une puissance de 2, non nulle exactement quand le bit est à 1.
+> Décoder un masque binaire : le chiffre de rang $k$ de l'écriture de `valeur` en base 2 est `(valeur // 2**k) % 2` ; il vaut 1 exactement quand le site numéro $k+1$ est autorisé.
 
 ### Q8
 
 > [!INDICATION]
-> $\pi_{nom,prenom,age}\ \sigma_{age>50}(Employes)$ : la sélection $\sigma$ se traduit par `WHERE age > 50`, la projection $\pi$ par la liste des colonnes du `SELECT`.
+> Dans $\pi_{nom,prenom,age}\ \sigma_{age>50}(Employes)$, la sélection $\sigma$ filtre des lignes et la projection $\pi$ garde des colonnes : à quelles clauses SQL correspondent-elles ?
 
 #### Solution
 
@@ -291,7 +298,7 @@ WHERE site = 12;
 ### Q10
 
 > [!INDICATION]
-> Le nom est dans Employes, la catégorie dans ListeCategories : relier les deux tables par `JOIN ... ON Employes.code_categorie = ListeCategories.id`, filtrer avec `WHERE age >= 20`, trier avec `ORDER BY nom` (croissant par défaut).
+> Le nom est dans Employes, la catégorie dans ListeCategories : quelle clé étrangère relie les deux tables ? « Au moins 20 ans » : inégalité stricte ou large ? Quelle clause trie le résultat, et dans quel sens par défaut ?
 
 #### Solution
 
@@ -309,7 +316,7 @@ ORDER BY E.nom ASC;
 ### Q11
 
 > [!INDICATION]
-> « Nombre d'employés ayant le même âge » : regrouper par âge avec `GROUP BY age` et compter avec `COUNT(*)`. « Décrémentale » : `ORDER BY COUNT(*) DESC`.
+> « Nombre d'employés ayant le même âge » : il faut former un groupe de lignes par âge, puis compter les lignes de chaque groupe. Quelle clause forme les groupes, quelle fonction d'agrégation compte ? « Décrémentale » : sur quelle colonne trier, et dans quel sens ?
 
 #### Solution
 
@@ -329,7 +336,7 @@ Rappel de cours : en RGB, chaque composante R, G, B est un entier de 0 à 255 (8
 ### Q12
 
 > [!INDICATION]
-> Bleu pur : R = 0, G = 0, B = 255. Blanc : les trois composantes au maximum. Comment écrit-on 255 et 0 en hexadécimal sur deux chiffres ?
+> Bleu pur : quelle composante est au maximum, lesquelles sont nulles ? Pour le blanc, la note de bas de page rappelle que le codage va du plus foncé au plus clair. Comment écrit-on 0 et 255 en hexadécimal sur deux chiffres ?
 
 > [!INDICATION]
 > Pour (10, 10, 10), appliquer la règle de la note de bas de page de l'énoncé : composantes identiques = quelle couleur ?
@@ -358,10 +365,10 @@ Rappel de cours : la fonction `bin(n)` de Python retourne la chaîne `'0b...'` ;
 ### Q14
 
 > [!INDICATION]
-> `bin(n)` retourne `'0b101101'` pour 45 : comment ne garder que les chiffres binaires (indice à partir de 2) ?
+> `bin(45)` vaut `'0b101101'` : quelle tranche de cette chaîne faut-il garder ?
 
 > [!INDICATION]
-> Le résultat doit comporter au moins 3 digits : compléter par des '0' à gauche tant que la longueur est < 3 (boucle `while`).
+> Que donne ce traitement pour 1 ? Le résultat doit comporter au moins 3 digits : quels caractères ajouter, de quel côté pour ne pas changer la valeur, et jusqu'à quand ?
 
 #### Solution
 
@@ -381,7 +388,7 @@ Vérifications : `bin2(45)` → `bin(45) = '0b101101'` → `'101101'` ; `bin2(1)
 ### Q15
 
 > [!INDICATION]
-> Parcourir la chaîne de gauche à droite avec la règle de Horner : `n = 2*n + chiffre`. Le chiffre vaut 1 si c == '1', 0 sinon. Cas particulier : chaîne vide → retourner -1.
+> Lire la chaîne de gauche à droite : si `n` est la valeur des chiffres déjà lus, que devient-elle quand un chiffre s'ajoute à droite ? Ne pas oublier le cas particulier imposé par l'énoncé.
 
 #### Solution
 
@@ -409,15 +416,15 @@ Rappel de cours : avec PIL, `im = Image.open(...)` puis `px = im.getpixel((x, y)
 ### Q16
 
 > [!INDICATION]
-> 'A' = 001 a pour valeur décimale 1, 'G' = 111 a pour valeur 7 : le caractère associé à un triplet de valeur $v$ est la lettre située $v-1$ positions après 'A'. Convertir le triplet en décimal avec `num` (Q15), puis utiliser `chr` et `ord`.
+> Quelles sont les valeurs décimales de '001' et de '111', et quelle fonction déjà écrite les calcule ? À quel indice de la chaîne `'ABCDEFG'` se trouve la lettre associée à la valeur $v$ ?
 
 #### Solution
 
-Le caractère 'A' est associé à 001 (valeur 1), 'B' à 010 (valeur 2), …, 'G' à 111 (valeur 7) : le caractère associé à un triplet de valeur décimale $v$ est donc la lettre d'indice $v - 1$ à partir de 'A'. Avec la fonction `num` de Q15 :
+Le caractère 'A' est associé à 001 (valeur 1), 'B' à 010 (valeur 2), …, 'G' à 111 (valeur 7) : le caractère associé à un triplet de valeur décimale $v$ est donc la lettre d'indice $v - 1$ de la chaîne `'ABCDEFG'`. Avec la fonction `num` de Q15 :
 
 ```python
 def lettre(s):
-    return chr(ord('A') + num(s) - 1)
+    return 'ABCDEFG'[num(s) - 1]
 ```
 
 Vérifications : `lettre('001')` → `num('001') = 1` → `'A'` ; `lettre('101')` → `num('101') = 5` → `'E'`. (Le triplet '000', réservé au caractère 'W', n'est pas traité.)
@@ -425,7 +432,7 @@ Vérifications : `lettre('001')` → `num('001') = 1` → `'A'` ; `lettre('101')
 ### Q17
 
 > [!INDICATION]
-> `px = im.getpixel(posi)` donne le triplet (R, G, B). Le bit de poids faible de chaque composante est `px[k] % 2` : concaténer les trois résultats convertis en chaînes avec `str`.
+> `im.getpixel(posi)` donne le triplet (R, G, B). Que vaut le bit de poids faible d'un entier pair, d'un entier impair, et quelle opération le calcule ? Le résultat attendu est une chaîne de trois caractères, dans l'ordre R, G, B.
 
 #### Solution
 
@@ -438,7 +445,7 @@ def bpf(im, posi):
 Le bit de poids faible de chaque composante vaut `px[k] % 2`. Vérification : `px = (2, 57, 139)` donne `2 % 2 = 0`, `57 % 2 = 1`, `139 % 2 = 1`, soit `'011'` — conforme à l'exemple de l'énoncé.
 
 > [!METHODE]
-> `x % 2` est le test de parité, donc le bit de poids faible ; `x & 1` fait la même chose.
+> `x % 2` est le test de parité, donc le bit de poids faible ; plus généralement, `(x // 2**k) % 2` donne le bit de rang $k$ (Q7).
 
 ### Q18
 
@@ -450,19 +457,22 @@ Le bit de poids faible de chaque composante vaut `px[k] % 2`. Vérification : `p
 
 #### Solution
 
-La fonction calcule `inter = (R + G + B) % 87 + 40` (car $128 - 41 = 87$), donc `inter` est un entier de $[40, 126]$ ; si `inter` est impair elle retourne `inter + 1`, sinon `inter`. Dans les deux cas la valeur retournée est **paire** et comprise entre 40 et 126, et tout entier pair de cet intervalle est atteignable :
+La fonction calcule, à partir du pixel de référence, l'écart `delta` entre deux blocs consécutifs de la trame. Elle forme `inter = (R + G + B) % 87 + 40` (car $128 - 41 = 87$), donc `inter` est un entier de $[40, 126]$ ; si `inter` est impair elle retourne `inter + 1`, sinon `inter`. Dans les deux cas la valeur retournée est **paire** et comprise entre 40 et 126. Toutes ces valeurs sont atteintes : la somme R + G + B prend toutes les valeurs de 0 à 765, donc son reste modulo 87 toutes celles de 0 à 86.
 
 $$\boxed{\text{valeur\_delta retourne } 2\mathbb{Z} \cap [40, 126] = \{40, 42, \ldots, 126\}}$$
 
 Exemple : pour `px = (2, 57, 139)`, la somme vaut 198, $198 \bmod 87 = 24$, `inter` = 64 (pair), donc la fonction retourne 64.
 
 > [!METHODE]
-> Pour décrire l'ensemble des valeurs d'une fonction, chercher d'abord le bornes de `inter`, puis l'effet de l'ajustement de parité : ici le résultat parcourt exactement les entiers pairs de [40, 126]. C'est ce `delta` pair et borné qui espacera les blocs de la trame dans l'image.
+> Pour décrire l'ensemble des valeurs d'une fonction, chercher d'abord les bornes de `inter`, puis l'effet de l'ajustement de parité : ici le résultat parcourt exactement les entiers pairs de [40, 126]. C'est ce `delta` pair et borné qui espacera les blocs de la trame dans l'image.
 
 ### Q19
 
 > [!INDICATION]
-> Assembler les fonctions précédentes : `delta = valeur_delta(im, posi)`, puis pour chaque indice de bloc de 1 à 7, `position_bloc(posi, delta, imx, indice)` donne la position du pixel, `bpf` en extrait les 3 bits, `lettre` les convertit en lettre. Concaténer dans une chaîne `msg`.
+> Quels paramètres demande `position_bloc`, et quelles fonctions ou données du sujet les fournissent ?
+
+> [!INDICATION]
+> Pour un bloc donné, quelles fonctions enchaîner pour passer de sa position à sa lettre ? Quels indices de bloc portent les lettres ?
 
 #### Solution
 
@@ -506,7 +516,7 @@ Elle **reconstitue le code complet de l'employé sur 8 caractères** — numéro
 - **Dénombrement** : un code à $k$ positions offrant chacune $q$ choix donne $q^k$ codes ; un entier codé sur $p$ bits désigne $2^p$ valeurs (Q1).
 - **Distance de Levenshtein** : programmation dynamique sur une matrice $(n+1) \times (m+1)$, récurrence $d[i,j] = \min(d[i-1,j]+1,\ d[i,j-1]+1,\ d[i-1,j-1]+c)$ avec $c \in \{0,1\}$ selon l'égalité des caractères ; complexité $O(n \times m)$ en temps et en mémoire (Q2 à Q4). Deux codes sont jugés trop proches si leur distance vaut au plus 3 : remplacement par le code nul et pourcentage de codes nuls (Q5, Q6).
 - **Pièges classiques de Python** : oublier que les indices commencent à 0, oublier d'exclure la comparaison d'un élément à lui-même, confondre retour d'une valeur et modification en place (NoneType), oublier le cas de la chaîne vide.
-- **Masque binaire** : le champ `site` vaut la somme des puissances de 2 associées aux sites autorisés (1, 2, 4, 8, 16) ; le test du bit $k$ se fait par `valeur & (1 << k)` (Q7).
+- **Masque binaire** : le champ `site` vaut la somme des puissances de 2 associées aux sites autorisés (1, 2, 4, 8, 16) ; le bit de rang $k$ s'obtient par `(valeur // 2**k) % 2` (Q7).
 - **SQL** : projection + sélection (`SELECT … WHERE`), jointure sur clé étrangère (`JOIN … ON`), agrégat avec regroupement (`GROUP BY`, `COUNT(*)`) et tri (`ORDER BY … DESC`) (Q8 à Q11). Attention aux mots-clés comme « uniquement » qui imposent une égalité.
 - **RGB** : 8 bits par composante, $256^3 = 2^{24}$ couleurs ; composantes toutes égales = gris (Q12, Q13).
-- **Bits de poids faible** : le bit de poids faible d'une composante vaut `px % 2` (ou `px & 1`) ; la trame de 8 pixels (pixel de référence du site + 7 pixels de lettres, espacés de `delta`) se décode avec `getpixel`, `position_bloc`, `bpf`, `lettre` ; les lettres 'A'…'G' sont codées sur 3 bits ('A' = 001, …, 'G' = 111) et `valeur_delta` garantit un écart pair entre 40 et 126 (Q14 à Q20).
+- **Bits de poids faible** : le bit de poids faible d'une composante vaut `px % 2` ; la trame de 8 pixels (pixel de référence du site + 7 pixels de lettres, espacés de `delta`) se décode avec `getpixel`, `position_bloc`, `bpf`, `lettre` ; les lettres 'A'…'G' sont codées sur 3 bits ('A' = 001, …, 'G' = 111) et `valeur_delta` garantit un écart pair entre 40 et 126 (Q14 à Q20).
