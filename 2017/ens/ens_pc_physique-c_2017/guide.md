@@ -1083,7 +1083,7 @@ $$\boxed{L=\frac{(2m+1)\pi}{|\Delta k|}.}$$
 
 Les minima nuls se situent à $L=2m\pi/|\Delta k|$.
 
-| $|\Delta k|L/\pi$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+| $\vert \Delta k\vert L/\pi$ | $0$ | $1$ | $2$ | $3$ | $4$ |
 | --- | --- | --- | --- | --- | --- |
 | $I_3/I_{3,\max}$ | $0$ | $1$ | $0$ | $1$ | $0$ |
 
