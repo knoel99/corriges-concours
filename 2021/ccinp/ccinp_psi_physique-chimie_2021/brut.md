@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_psi_physique-chimie_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/daeea3df011cc0d1ac70c2fc8071ff44b360a7be#diff-5f07c1e97ec8af00c769f5e4b738422c433d982e1b6621ea89a2a0d434a2114c) |
 
 ## Présentation du sujet
 
