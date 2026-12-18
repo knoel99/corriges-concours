@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2019/ccinp/ccinp_tpc_physique_2019/guide.md) |
+| Révision | Claude Opus 5.5 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/c6019fff9e887705096d19efa479b33cf466f9a0#diff-687307a2bd37e57ee42f4006701605e52bdca6f33555946a9e0b31aff468ea9a) |
 
 ## Présentation du sujet
 
