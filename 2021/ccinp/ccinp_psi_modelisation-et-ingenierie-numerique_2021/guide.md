@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_psi_modelisation-et-ingenierie-numerique_2021/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/34197230ac9abfe0555dfb71dbb736d6ddd7dfdb#diff-3b144a58d243a3351e751dc3a994409e94c0fef565db04553c55372b003572f4) |
 
 ## Présentation du sujet
 
