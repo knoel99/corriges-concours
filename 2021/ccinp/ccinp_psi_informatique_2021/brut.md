@@ -5,6 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_psi_informatique_2021/brut.md) |
 
 ## Présentation du sujet
 
@@ -14,9 +15,7 @@
 - **Partie II — Acquisition du rythme cardiaque (Q12 à Q21)** : filtre passe-bas (équation différentielle, discrétisation par la méthode des trapèzes), détection de pics sur fenêtre glissante, transformée de Fourier discrète (TFD) et fenêtrage de Hann ;
 - **Partie III — Partage des activités (Q22 à Q24)** : requêtes SQL sur une base à deux tables (`activite`, `amis`).
 
-Le document réponse fournit des fonctions ou ébauches (`recupererGPGGA`, `testCS`, `pulsationCardiaque`, `recupDonnees`, `detectionPics`, programme de la Q19).
-
-**Limite de la source** : le sujet a été extrait en texte sans OCR ; les figures 1 à 4 et les quatre propositions de la Q20 sont des images sans texte. Pour les questions qui s'y appuient, la méthode est donnée et la réponse déductible du texte est indiquée.
+Le document réponse fournit des fonctions ou ébauches (`recupererGPGGA`, `testCS`, `recupDonnees`, `detectionPics`, `pulsationCardiaque`) et les quatre courbes de la Q20 ; l'énoncé donne le programme de la Q19 et la fonction `Hann`.
 
 ## Partie I — Acquisition et traitement des données GPS
 
@@ -77,7 +76,7 @@ def testPresence(trame):
     return presence
 ```
 
-On vérifie que tous les champs situés entre le type de trame (`'GPGGA'`, indice 0) et la somme de contrôle (dernier indice) sont présents et non vides. La trame non valide de l'exemple (`"$GPGGA,092811.00,,,0,00,99.99,,,,*65\n"`) contient des champs vides : la fonction renvoie **False** ; la trame valide renvoie **True**.
+On vérifie que tous les champs situés entre le type de trame (`'GPGGA'`, indice 0) et la somme de contrôle (dernier indice) sont présents et non vides. La trame non valide de l'exemple (`"$GPGGA,092811.00,,,,,0,00,99.99,,,,,,*65\n"`) contient des champs vides : la fonction renvoie **False** ; la trame valide renvoie **True**.
 
 ### Q5
 #### Solution
@@ -173,7 +172,7 @@ $$
 3600 \times 38 = 136\,800\ \text{octets} \approx 1{,}4 \times 10^{5}\ \text{octets}
 $$
 
- soit environ **0,14 Mo par heure** (ordre de grandeur $10^{5}$ octets). Pour 200 h d'activités :
+soit environ **0,14 Mo par heure** (ordre de grandeur $10^{5}$ octets). Pour 200 h d'activités :
 
 $$
 200 \times 136\,800 = 27\,360\,000\ \text{octets} \approx 2{,}7 \times 10^{7}\ \text{octets} \approx 27\ \text{Mo}
@@ -182,7 +181,7 @@ $$
 ### Q11
 #### Solution
 
-Le stockage de 200 h en texte représente ≈ 27 Mo, ce qui dépasse les 20 Mo de la mémoire de la montre. **Proposition : enregistrer les données en binaire plutôt qu'en ASCII** — horaire (entier 32 bits : 4 o), latitude, longitude et altitude (réels 32 bits : 4 o chacun), fréquence cardiaque (entier 16 bits : 2 o), soit 18 octets par point :
+Le stockage de 200 h en texte représente ≈ 27 Mo, ce qui dépasse les 20 Mo de la mémoire de la montre. **Proposition : enregistrer les données en binaire plutôt qu'en ASCII** — horaire (entier 32 bits : 4 o), latitude et longitude (entiers 32 bits, en millionièmes de degré, ce qui conserve les 6 décimales : 4 o chacun), altitude (entier 32 bits, en décimètres : 4 o), fréquence cardiaque (entier 16 bits : 2 o), soit 18 octets par point :
 
 $$
 200 \times 3600 \times 18 = 12\,960\,000\ \text{octets} \approx 13\ \text{Mo} < 20\ \text{Mo}
@@ -263,9 +262,10 @@ Le test du `while` est la négation de la condition de pic : on continue tant qu
 
 Commentaire ligne par ligne de `pulsationCardiaque(signal, Te, seuil)` :
 
+- `pics = []` et `deb = 0` : liste (vide au départ) des indices des pics détectés, et indice de début de la fenêtre courante ;
 - `nbPoints = int(3/Te)` : vaut 150 pour $T_e = 0{,}02$ s ; c'est la largeur de la fenêtre de travail, soit **3 s** de signal ;
 - `while deb+nbPoints < len(signal)` : parcours du signal complet par fenêtres successives de 150 points, à partir de l'indice `deb` ;
-- `deb = deb + detectionPics(signal[deb:deb+nbPoints], seuil)` : `detectionPics` renvoie l'indice **relatif** du premier pic dans la fenêtre ; en l'ajoutant à `deb`, on obtient son indice **absolu** dans `signal` ;
+- `deb = deb + detectionPics(signal[deb:deb+nbPoints], seuil)` : `detectionPics` renvoie l'indice **relatif** du premier pic dans la fenêtre ; en l'ajoutant à `deb`, on obtient son indice **absolu** dans `signal`. La fenêtre suivante commence donc à ce pic et, comme la recherche démarre à l'indice 1 de la fenêtre, c'est le pic **suivant** qui est trouvé au tour d'après ;
 - `pics.append(deb)` : mémorise l'indice absolu de chaque pic détecté ;
 - `periode_moy = (pics[-1]-pics[0])*Te/(len(pics)-1)` : période moyenne entre le premier et le dernier pic, en secondes (entre $p$ pics il y a $p-1$ intervalles) ;
 - `return 60/periode_moy` : convertit la période moyenne (en s) en fréquence.
@@ -301,7 +301,7 @@ $$
 S(0) = \sum_{n=0}^{N-1} s_n\,e^{0} = \sum_{n=0}^{N-1} s_n
 $$
 
-Le signal PPG comporte une composante continue élevée (valeur quasi constante ≈ 300 sur la figure 1 : absorption par les tissus, flux veineux et partie constante du flux artériel), donc $|S(0)| \approx 300\,N$ : pour $N = 300$ échantillons (6 s à 50 Hz), $|S(0)| \approx 9 \times 10^{4}$. C'est la composante continue (fréquence nulle) qui explique le pic très élevé observé à $f = 0$ sur la figure 2 (ordre de grandeur $10^{5}$).
+Le signal PPG comporte une composante continue élevée (valeur quasi constante ≈ 300 sur la figure 1 : absorption par les tissus, flux veineux et partie constante du flux artériel), donc $|S(0)| \approx 300\,N$ : pour $N = 300$ échantillons (6 s à 50 Hz), $|S(0)| \approx 9 \times 10^{4}$. C'est la composante continue (fréquence nulle) qui explique le pic très élevé observé à $f = 0$ sur la figure 2 (environ $1{,}1 \times 10^{5}$ : un peu plus que $300\,N$, car les pics relèvent la valeur moyenne du signal au-dessus de 300).
 
 ### Q18
 #### Solution
@@ -309,12 +309,14 @@ Le signal PPG comporte une composante continue élevée (valeur quasi constante 
 Les fréquences cardiaques retenues sont $[30 ; 220]$ bpm, soit $[0{,}5\ \text{Hz} ; 3{,}67\ \text{Hz}]$. On ne calcule $S(k)$ que pour les $k$ tels que $f_k = k f_e/N$ appartient à cet intervalle :
 
 ```python
-def TFD_bpm(signal, Te):
+def TFD(signal, Te):
     N = len(signal)
     fe = 1/Te
     fmin = 30/60     # 0,5 Hz
     fmax = 220/60    # 11/3 Hz environ 3,67 Hz
     kmin = int(fmin*N/fe)
+    if kmin*fe/N < fmin:     # int arrondit par défaut : on passe à l'indice suivant
+        kmin = kmin + 1
     kmax = int(fmax*N/fe)
     freq = []
     S = []
@@ -327,6 +329,8 @@ def TFD_bpm(signal, Te):
     return freq, S
 ```
 
+`kmin` est le plus petit indice tel que $f_k \ge 0{,}5$ Hz et `kmax` le plus grand tel que $f_k \le 220/60$ Hz. La fonction modifiée garde le nom `TFD` : c'est elle qu'appelle le programme de la Q19.
+
 ### Q19
 #### Solution
 
@@ -336,7 +340,7 @@ $$
 \Delta t = \frac{600}{50} = 12\ \text{s}
 $$
 
-- **Ligne 69** : `HR.append(60*freq[Sk.index(max(Sk))])`. `Sk.index(max(Sk))` donne l'indice du module maximal de la TFD sur la fenêtre ; `freq[...]` est la fréquence dominante $f_{dom}$ de la fenêtre (en Hz) ; `60*freq[...]` la convertit en **battements par minute** ; `HR.append(...)` ajoute cette fréquence cardiaque à la liste `HR`.
+- **Ligne 69** : `HR.append(60*freq[Sk.index(max(Sk))])`. `Sk.index(max(Sk))` donne l'indice du module maximal de la TFD sur la fenêtre ; `freq[...]` est la fréquence dominante $f_{dom}$ de la fenêtre (en Hz) ; `60*freq[...]` la convertit en **battements par minute** ; `HR.append(...)` ajoute cette fréquence cardiaque à la liste `HR`. La fonction `TFD` appelée est celle de la Q18, limitée à la bande cardiaque : sur le spectre complet, le maximum serait la composante continue de la Q17, à $f = 0$.
 - **Lignes 70 et 71** : on fait glisser la fenêtre d'une seconde, soit $f_e = 50$ points :
 
 ```python
@@ -344,10 +348,14 @@ indDepart = indDepart + fe
 indFin = indFin + fe
 ```
 
+Remarque : la ligne 68 transmet `fe` à `TFD`, dont le second argument est la période `Te` (Q16). Pour que `freq` soit bien en hertz, il faut y lire `TFD(partSignal, 1/fe)`.
+
 ### Q20
 #### Solution
 
-La fonction donnée vaut $h(0) = \frac{1}{2} - \frac{1}{2}\cos 0 = 0$, $h(T/2) = \frac{1}{2} - \frac{1}{2}\cos\pi = 1$ et $h(T) = \frac{1}{2} - \frac{1}{2}\cos 2\pi = 0$ (avec $T = t[-1]$) : c'est un **cosinus relevé**, nul aux deux extrémités de la fenêtre et maximal (égal à 1) au milieu. **C'est donc la proposition dont la courbe vaut 0 en $T_d$, monte à 1 au milieu de $[T_d, T_f]$ et redescend à 0 en $T_f$** qui correspond à la fenêtre de Hann.
+La fonction donnée vaut $h(0) = \frac{1}{2} - \frac{1}{2}\cos 0 = 0$, $h(T/2) = \frac{1}{2} - \frac{1}{2}\cos\pi = 1$ et $h(T) = \frac{1}{2} - \frac{1}{2}\cos 2\pi = 0$ (avec $T = t[-1]$) : c'est un **cosinus relevé**, nul aux deux extrémités de la fenêtre et maximal (égal à 1) au milieu.
+
+**Il faut donc entourer la courbe en haut à droite du document réponse** : c'est la seule qui vaut 0 en $T_d$, monte à 1 au milieu de $[T_d, T_f]$ et redescend à 0 en $T_f$. Les trois autres sont exclues : celle en haut à gauche part de 1 et devient négative (cosinus), celle en bas à gauche est nulle aux bords mais devient négative (sinus), celle en bas à droite vaut 1/2 aux deux bords.
 
 ### Q21
 #### Solution
@@ -376,10 +384,12 @@ SELECT Ida FROM activite WHERE Idm = 1;
 La distance est en mètres et la durée en secondes ; la vitesse moyenne en km/h vaut $3{,}6 \times \text{Distance}/\text{Temps}$ :
 
 ```sql
-SELECT Date, Distance/1000 AS Kilometrage_km, 3.6*Distance/Temps AS Vitesse_moyenne_km_h
+SELECT Date, Distance/1000.0 AS Kilometrage_km, 3.6*Distance/Temps AS Vitesse_moyenne_km_h
 FROM activite
 WHERE Idm = 1 AND Type = 'course';
 ```
+
+`Distance` et `Temps` sont des entiers : les constantes réelles `1000.0` et `3.6` évitent une division entière, qui tronquerait le résultat dans plusieurs systèmes (SQLite, PostgreSQL).
 
 ### Q24
 #### Solution
@@ -398,4 +408,3 @@ Instruction par instruction :
 - **Partie I (GPS)** : découpage d'une chaîne multi-lignes (`split('\n')` puis `split(',')`, suppression du `'$'` et du champ vide précédant la somme de contrôle) ; localisation d'une trame par boucle `while` ; contrôles de validité (champs non vides, coefficient de précision < 5, somme de contrôle = XOR des codes ASCII entre `$` et `*`, exprimée en hexadécimal) ; conversions (horaire `hhmmss.ss` → secondes, degrés-minutes → degrés décimaux signés) ; taille mémoire d'un fichier texte ASCII (38 o/ligne → 136 800 o/h → ≈ 27 Mo pour 200 h) et passage en binaire (18 o/point → ≈ 13 Mo) pour tenir dans les 20 Mo de la montre.
 - **Partie II (rythme cardiaque)** : discrétisation par la méthode des trapèzes d'un filtre passe-bas du premier ordre, donnant la récurrence $s_{k+1} = \frac{(1-G)s_k + G(e_{k+1}+e_k)}{1+G}$ avec $G = \pi f_c/f_e$ ; détection de pics sur des fenêtres glissantes de 3 s (150 points) ; TFD $S(k) = \sum_{n} s_n e^{-2i\pi kn/N}$ aux fréquences $f_k = k f_e/N$, le pic à $f=0$ provenant de la composante continue du signal ; restriction du spectre à $[0{,}5 ; 3{,}67]$ Hz (30–220 bpm) ; fenêtre de 12 s glissant de 1 s, fenêtrage de Hann (nul aux bords) pour limiter les lobes secondaires.
 - **Partie III (SQL)** : `SELECT ... WHERE` simple, vitesse moyenne $3{,}6\,D/T$, jointure avec une sous-requête `UNION` pour exploiter la relation d'amitié symétrique.
-- **Limites** : les figures 1 à 4 et les propositions de la Q20 sont des images non OCRisées ; les réponses concernées (Q17, Q19, Q20) sont déduites des formules et du texte, sans valeur inventée (voir la revue).
