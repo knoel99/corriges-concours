@@ -15,7 +15,7 @@
 | I. Raies d'émission | Q1–Q5 | photon et transition, droite de Balmer (figure 1), $E_0$, relation de Rydberg, séries spectrales |
 | II.A Énergie potentielle effective | Q6–Q9 | force de Coulomb, moment cinétique, mouvement plan, $U(r)$, orbites, cas circulaire |
 | II.B Quantification de Bohr | Q10–Q12 | $s=n\hbar$, $r_c(n)$, $p_c(n)$, $E_c(n)$, rayon de Bohr |
-| III.A États stationnaires | Q13–Q14 | interprétation de $|\underline\Psi|^2$, équation stationnaire, onde plane, $p=\sqrt{2mK}$ |
+| III.A États stationnaires | Q13–Q14 | interprétation de $\vert \underline\Psi\vert ^2$, équation stationnaire, onde plane, $p=\sqrt{2mK}$ |
 | III.B Puits infini | Q15–Q17 | ondes stationnaires, $E_n$, neutron confiné dans un noyau |
 | III.C Davisson et Germer | Q18–Q22 | montage, accélération des électrons, courant de probabilité, condition de Bragg, lecture de la figure 7 |
 | III.D Retour sur l'hydrogène | Q23–Q25 | densité radiale, résolution de Schrödinger, énergies moyennes |
