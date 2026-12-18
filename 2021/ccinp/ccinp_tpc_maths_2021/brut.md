@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/ccinp/ccinp_tpc_maths_2021/brut.md) |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/cd42a4f4e99107ee9f4122fd1207af8917669993#diff-0e09debda9d2d7d6dfd12241e257941e77d6f02997b78df8f71dfc7b2a7a1de7) |
 
 ## Présentation du sujet
 
