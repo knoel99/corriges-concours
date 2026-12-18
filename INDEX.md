@@ -2425,6 +2425,7 @@
 | 2024 | DNB | Professionnelle | Français — 24-PROFRQGCME1 | [md](2024/dnb/dnb_professionnelle_francais-24-profrqgcme1_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_francais-24-profrqgcme1_2024/guide.md) |
 | 2024 | DNB | Professionnelle | Français — 24-PROFRRME1 | [md](2024/dnb/dnb_professionnelle_francais-24-profrrme1_2024/brut.md) | [md](2024/dnb/dnb_professionnelle_francais-24-profrrme1_2024/guide.md) |
 | 2025 | DNB | Professionnelle | Français — 25-PROFRDAME1 | [md](2025/dnb/dnb_professionnelle_francais-25-profrdame1_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_francais-25-profrdame1_2025/guide.md) |
+| 2025 | DNB | Professionnelle | Français — 25-PROFRDME1 | [md](2025/dnb/dnb_professionnelle_francais-25-profrdme1_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_francais-25-profrdme1_2025/guide.md) |
 | 2025 | DNB | Professionnelle | Français — 25-PROFRQGCME1 | [md](2025/dnb/dnb_professionnelle_francais-25-profrqgcme1_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_francais-25-profrqgcme1_2025/guide.md) |
 | 2025 | DNB | Professionnelle | Français — 25-PROFRRME1 | [md](2025/dnb/dnb_professionnelle_francais-25-profrrme1_2025/brut.md) | [md](2025/dnb/dnb_professionnelle_francais-25-profrrme1_2025/guide.md) |
 | 2026 | DNB | Professionnelle | Français — 26-PROFRDAME1 | [md](2026/dnb/dnb_professionnelle_francais-26-profrdame1_2026/brut.md) | [md](2026/dnb/dnb_professionnelle_francais-26-profrdame1_2026/guide.md) |
@@ -2941,6 +2942,7 @@
 | 2019 | ENS Paris-Saclay | Économie-gestion option 1 | Analyse monétaire et politique économique | [md](2019/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2019/brut.md) | [md](2019/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2019/guide.md) |
 | 2020 | ENS Paris-Saclay | Économie-gestion option 1 | Analyse monétaire et politique économique | [md](2020/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2020/brut.md) | [md](2020/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2020/guide.md) |
 | 2021 | ENS Paris-Saclay | Économie-gestion option 1 | Analyse monétaire et politique économique | [md](2021/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2021/brut.md) | [md](2021/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2021/guide.md) |
+| 2022 | ENS Paris-Saclay | Économie-gestion option 1 | Analyse monétaire et politique économique | [md](2022/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2022/brut.md) | [md](2022/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_analyse-monetaire-et-politique-economique_2022/guide.md) |
 | 2007 | ENS Paris-Saclay | Économie-gestion option 1 | Épreuve à option — dominante économique | [md](2007/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2007/brut.md) | [md](2007/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2007/guide.md) |
 | 2016 | ENS Paris-Saclay | Économie-gestion option 1 | Épreuve à option — dominante économique | [md](2016/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2016/brut.md) | [md](2016/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2016/guide.md) |
 | 2017 | ENS Paris-Saclay | Économie-gestion option 1 | Épreuve à option — dominante économique | [md](2017/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2017/brut.md) | [md](2017/ens-paris-saclay/ens-paris-saclay_economie-gestion-option-1_epreuve-a-option-dominante-economique_2017/guide.md) |
@@ -3953,6 +3955,7 @@
 | 2017 | ENS | PC | Physique C | [md](2017/ens/ens_pc_physique-c_2017/brut.md) | [md](2017/ens/ens_pc_physique-c_2017/guide.md) |
 | 2018 | ENS | PC | Physique C | [md](2018/ens/ens_pc_physique-c_2018/brut.md) | [md](2018/ens/ens_pc_physique-c_2018/guide.md) |
 | 2019 | ENS | PC | Physique C | [md](2019/ens/ens_pc_physique-c_2019/brut.md) | [md](2019/ens/ens_pc_physique-c_2019/guide.md) |
+| 2020 | ENS | PC | Physique C | [md](2020/ens/ens_pc_physique-c_2020/brut.md) | [md](2020/ens/ens_pc_physique-c_2020/guide.md) |
 | 2021 | ENS | PC | Physique C | [md](2021/ens/ens_pc_physique-c_2021/brut.md) | [md](2021/ens/ens_pc_physique-c_2021/guide.md) |
 | 2022 | ENS | PC | Physique C | [md](2022/ens/ens_pc_physique-c_2022/brut.md) | [md](2022/ens/ens_pc_physique-c_2022/guide.md) |
 | 2023 | ENS | PC | Physique C | [md](2023/ens/ens_pc_physique-c_2023/brut.md) | [md](2023/ens/ens_pc_physique-c_2023/guide.md) |
@@ -3996,6 +3999,7 @@
 | 2017 | ENS | PSI | Physique U | [md](2017/ens/ens_psi_physique-u_2017/brut.md) | [md](2017/ens/ens_psi_physique-u_2017/guide.md) |
 | 2018 | ENS | PSI | Physique U | [md](2018/ens/ens_psi_physique-u_2018/brut.md) | [md](2018/ens/ens_psi_physique-u_2018/guide.md) |
 | 2019 | ENS | PSI | Physique U | [md](2019/ens/ens_psi_physique-u_2019/brut.md) | [md](2019/ens/ens_psi_physique-u_2019/guide.md) |
+| 2021 | ENS | PSI | Physique U | [md](2021/ens/ens_psi_physique-u_2021/brut.md) | [md](2021/ens/ens_psi_physique-u_2021/guide.md) |
 | 2023 | ENS | PSI | Physique U | [md](2023/ens/ens_psi_physique-u_2023/brut.md) | [md](2023/ens/ens_psi_physique-u_2023/guide.md) |
 | 2024 | ENS | PSI | Physique U | [md](2024/ens/ens_psi_physique-u_2024/brut.md) | [md](2024/ens/ens_psi_physique-u_2024/guide.md) |
 | 2025 | ENS | PSI | Physique U | [md](2025/ens/ens_psi_physique-u_2025/brut.md) | [md](2025/ens/ens_psi_physique-u_2025/guide.md) |
@@ -5060,6 +5064,7 @@
 | 2018 | X-ENS | PSI | Physique PSI | [md](2018/x-ens/x-ens_psi_physique-psi_2018/brut.md) | [md](2018/x-ens/x-ens_psi_physique-psi_2018/guide.md) |
 | 2019 | X-ENS | PSI | Physique PSI | [md](2019/x-ens/x-ens_psi_physique-psi_2019/brut.md) | [md](2019/x-ens/x-ens_psi_physique-psi_2019/guide.md) |
 | 2020 | X-ENS | PSI | Physique PSI | [md](2020/x-ens/x-ens_psi_physique-psi_2020/brut.md) | [md](2020/x-ens/x-ens_psi_physique-psi_2020/guide.md) |
+| 2021 | X-ENS | PSI | Physique PSI | [md](2021/x-ens/x-ens_psi_physique-psi_2021/brut.md) | [md](2021/x-ens/x-ens_psi_physique-psi_2021/guide.md) |
 | 2022 | X-ENS | PSI | Physique PSI | [md](2022/x-ens/x-ens_psi_physique-psi_2022/brut.md) | [md](2022/x-ens/x-ens_psi_physique-psi_2022/guide.md) |
 | 2023 | X-ENS | PSI | Physique PSI | [md](2023/x-ens/x-ens_psi_physique-psi_2023/brut.md) | [md](2023/x-ens/x-ens_psi_physique-psi_2023/guide.md) |
 | 2024 | X-ENS | PSI | Physique PSI | [md](2024/x-ens/x-ens_psi_physique-psi_2024/brut.md) | [md](2024/x-ens/x-ens_psi_physique-psi_2024/guide.md) |
