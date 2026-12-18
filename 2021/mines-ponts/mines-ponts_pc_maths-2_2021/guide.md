@@ -5,7 +5,7 @@
 | Rôle | Modèle | Réglages | Date | Modifications |
 |:--|:--|:--|:--|:--|
 | Rédaction | mistral-large-4 | high · vitesse non renseignée | non renseignée | — |
-| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commits/master/2021/mines-ponts/mines-ponts_pc_maths-2_2021/guide.md) |
+| Révision | Claude Fable 5.2 | max · standard | 18/12/2026 | [voir le diff](https://github.com/knoel99/corriges-concours/commit/a8df723d2b8f589d9f000b447fc2f118a27a071d#diff-d9324d4371d902861a19bd210eb7ebd3792529aa3095d7934c2e4b20c9546e7a) |
 
 ## Présentation du sujet
 
